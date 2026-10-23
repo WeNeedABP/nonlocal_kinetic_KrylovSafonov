@@ -1,0 +1,86 @@
+Use `mathematical_research_goal.md` in the selected GitHub repository as the
+research procedure for this task. Read it completely at initial setup or after
+it changes. On resumption, start with `SUMMARY.md` and follow the summary-first
+retrieval rules in Section 10.
+
+Resolve the exact problem below. Seek a complete, rigorous solution, not merely
+an approach or a literature-status answer. Preserve every hypothesis and quantifier.
+
+REPOSITORY_ROOT: .
+GIT_SYNC: COMMIT_AND_PUSH
+EXECUTION_MODE: AUTO
+PROJECT_WINDOW_BUDGET: 3 hours
+
+`REPOSITORY_ROOT` is an existing local checkout of the intended GitHub repository;
+`.` means the current checkout. Store all research files there. This launch
+authorizes ordinary commits and pushes of task-owned files to its configured
+upstream; use `GIT_SYNC: COMMIT_ONLY` if only local commits are wanted.
+
+Use that window only through genuine long-running execution with observable
+timing. Otherwise do substantive work in the available execution block and save
+a resumable checkpoint at its actual boundary. Do not invent elapsed time or
+background continuation.
+
+<TARGET_PROBLEM_BEGIN>
+
+```latex
+Fix $d\geq 1$, $s\in(0,1)$, and $0<\lambda\leq\Lambda$.
+Write $B_r=\{z\in\mathbb{R}^d:|z|<r\}$ and set
+\[
+    D=[0,1]\times B_1\times\mathbb{R}^d,
+    \qquad
+    Q=(0,1]\times B_1\times B_1.
+\]
+Let $K(t,x,v,v')\geq 0$ be a measurable kernel satisfying
+\[
+    K(t,x,v,v+w)=K(t,x,v,v-w)
+\]
+for every $(t,x,v)\in Q$ and $w\in\mathbb{R}^d\setminus\{0\}$,
+together with the ellipticity bounds
+\[
+    \lambda |v'-v|^{-d-2s}
+    \leq K(t,x,v,v')
+    \leq \Lambda |v'-v|^{-d-2s}
+\]
+for every $(t,x,v)\in Q$ and $v'\neq v$.
+No continuity or small-oscillation assumption is imposed on the
+dependence of the kernel on $(t,x,v)$.
+
+Suppose that $f:D\to\mathbb{R}$ is bounded and is a classical solution of
+\[
+    \partial_t f(t,x,v)+v\cdot\nabla_x f(t,x,v)
+    =
+    \operatorname{P.V.}\!\int_{\mathbb{R}^d}
+    \bigl(f(t,x,v')-f(t,x,v)\bigr)
+    K(t,x,v,v')\,\mathrm{d}v'
+    +h(t,x,v)
+    \qquad\text{in }Q,
+\]
+where $h\in L^\infty(Q)$ and the principal value is taken at $v'=v$.
+
+Do there exist constants $\alpha\in(0,1)$ and $C<\infty$,
+depending only on $d,s,\lambda,\Lambda$, such that every such solution
+satisfies
+\[
+    \|f\|_{C^\alpha((1/2,1)\times B_{1/2}\times B_{1/2})}
+    \leq C\left(
+        \|f\|_{L^\infty(D)}
+        +\|h\|_{L^\infty(Q)}
+    \right)?
+\]
+Establish or refute this estimate uniformly over all kernels satisfying
+the stated hypotheses.
+```
+
+<TARGET_PROBLEM_END>
+
+First preserve the exact target in the repository's `checkpoint.md` when file
+writing is available, then save this filled launch message as `launch_message.txt`.
+Maintain `SUMMARY.md` with short, current summaries of the research Markdown files.
+Keep normalization brief, perform a concrete mathematical probe, and then develop
+the strongest route. Continue beyond setup while resources remain. Distinguish
+conditional progress from a solution, and audit a complete candidate before
+claiming a resolution.
+
+Any notes or prior attempts I supply outside the target are context, not extra
+hypotheses unless I explicitly designate them as such.
