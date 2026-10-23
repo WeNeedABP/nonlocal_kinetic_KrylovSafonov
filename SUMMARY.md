@@ -9,7 +9,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: c6ca1d9cf3ac8800468f31ac97fba9d8d65659c2
+SOURCE_HASH: 7516ab04f8901f0360c2381bd297c4b5cfcaed1a
 SUMMARY: RESEARCH CHECKPOINT after the original three-hour window; full target unresolved. Three independently checked proper-subclass Holder theorems, conditional PO bridge, exact remaining obligations and final timing.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: No whole-target candidate. Need cutoff-uniform PO, actual spatial overlap, direct OS or an all-exponent counterexample.
 READ_NEXT: EXACT_TARGET; checked partial scopes; NEXT_ACTION.
@@ -165,7 +165,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fresh-context invariant_audit found no gap. P
 READ_NEXT: Two-scale limit, IM2 finite-moment recursion, IM3 lift.
 
 FILE: kakeya_occupation_interface.md
-SOURCE_HASH: 627d99d54868463fab1635fdcebab11601acc0d1
+SOURCE_HASH: 1b888de20f1eff3cbd346fdf1b18587fadf17ac6
 SUMMARY: CHECKED KI2–KI6: weighted-tube bounds, a sufficient quantitative decomposition for PO, actual tube proximity, limited fresh-window coverage and a zero-diffusion Besicovitch warning.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: kakeya_interface_audit found no gap in the scoped claims; actual measure domination and directional budget are unproved. Full dimension alone does not imply PO.
 READ_NEXT: KI3 sufficient criterion versus KI4 actual output; KI6 exact scope.
@@ -189,7 +189,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Measurable conditional mean not known to be a
 READ_NEXT: Fragile singular-measure limit and remaining interface.
 
 FILE: moment_bridge.md
-SOURCE_HASH: dda296aba6d3d0c6082ec8c76168e682c9324b4c
+SOURCE_HASH: 964c1de981eb600c2f4a7460fc57f02555db60d5
 SUMMARY: Self-checked MB1 excludes spatial atoms a.e. time by actual two-copy correlation. MB2–MB3 show finite polynomial moment hierarchies can retain singular monokinetic mass; MB4 diagnoses mean mollification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not a kinetic counterexample; singular continuous projected component remains uncontrolled.
 READ_NEXT: MB1 actual-process assumptions; MB3–MB4 limitations.

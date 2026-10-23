@@ -182,8 +182,7 @@ a_\ell=\int_{|w|\le1}w^\ell k(w)dw=\frac{2c}{\ell-\sigma}.
 \]
 Symmetric cancellation gives, for every polynomial degree \(k\le N\),
 \[
-L(v^k)=\sum_{\substack{2\le\ell\le k\\\ell\ {
-m even}}}
+L(v^k)=\sum_{\substack{2\le\ell\le k\\\ell\ {\rm even}}}
           {k\choose\ell}a_\ell v^{k-\ell}.
 \tag{MB3.1}
 \]
@@ -195,11 +194,9 @@ We construct moment densities on \((-h,h)\). Let \(F_0=1\), \(F_1=b_1\), \(F_2=b
 \[
 \begin{aligned}
 F_{k+1}(x)={}&b_{k+1}
- +\int_0^x\sum_{\substack{2\le\ell\le k\\\ell\ {
-m even}}}
+ +\int_0^x\sum_{\substack{2\le\ell\le k\\\ell\ {\rm even}}}
             {k\choose\ell}a_\ell F_{k-\ell}(y)dy\\
- &+A\,\mathbf1_{\{k\ {
-m even}\}}a_kH(x).
+ &+A\,\mathbf1_{\{k\ {\rm even}\}}a_kH(x).
 \end{aligned}
 \tag{MB3.2}
 \]
@@ -222,8 +219,7 @@ M_0=dx+A\delta_0,\qquad M_k=F_k(x)dx\quad(k\ge1).
 Differentiating (MB3.2), and using that the atom contributes to the right side only when \(k-\ell=0\), proves exactly
 \[
 \partial_tM_k+\partial_xM_{k+1}
- =\sum_{\substack{2\le\ell\le k\\\ell\ {
-m even}}}
+ =\sum_{\substack{2\le\ell\le k\\\ell\ {\rm even}}}
        {k\choose\ell}a_\ell M_{k-\ell},
 \qquad 0\le k\le N.
 \tag{MB3.4}

@@ -67,8 +67,7 @@ prescribed base point, then for every epsilon>0,
 Theorem 1.1 and definitions (1)–(5), assumes for unit delta-tubes
 
 \[
- \sup_{K\ {
-m convex}}
+ \sup_{K\ {\rm convex}}
        \frac{\sum_{T\subset K}|T|}{|K|}\le\delta^{-\eta},
  \qquad
  \frac{\sum_T|Y(T)|}{\sum_T|T|}\ge\delta^\eta.
