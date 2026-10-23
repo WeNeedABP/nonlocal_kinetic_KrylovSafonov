@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 0f3eb8a1afc610710aa86d1ac71bd14e2d072a3c
-SUMMARY: Exact target unresolved; audited conditional PO-to-Holder bridge, actual timing, user-authorized d=2,3 intermediate cases and current full-class mechanisms.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No whole-target candidate or audit. Need uniform projected occupation, actual spatial overlap, direct OS or a genuine all-exponent counterexample.
-READ_NEXT: EXACT_TARGET, current routes and NEXT_ACTION.
+SOURCE_HASH: 629238136df4feca8472fe679fee156276df0ccd
+SUMMARY: Full target unresolved; actual three-hour execution, three independently checked proper-subclass Holder theorems, complete conditional PO bridge, and exact remaining obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No whole-target candidate. Need cutoff-uniform PO, actual spatial overlap, direct OS or an all-exponent counterexample.
+READ_NEXT: EXACT_TARGET; checked partial scopes; NEXT_ACTION.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -307,3 +307,87 @@ SOURCE_HASH: 00be7abad79774cf258b2c901e7cf98cece3a160
 SUMMARY: Independent NO_GAP_FOUND for frozen KI1–KI6 auxiliary and conditional claims after explicit tube-weight, filtration and stopping clarifications.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: No actual measure domination, PO or dimensional Holder theorem established.
 READ_NEXT: Frozen version and exact source/measure-normalization checks.
+
+FILE: angular_holder.md
+SOURCE_HASH: 62e895a2a7d0db0982908ac9bca8ee460b641e0c
+SUMMARY: CHECKED AH1–AH7: actual interior Euclidean Holder estimate for radius-independent angular kernels, all dimensions, arbitrary measurable base/angular dependence.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent angular_holder_audit found no gap in the explicit local C1(t,x)/C2(v) domain; essential norms handled. Full radial target unresolved.
+READ_NEXT: AH1 exact theorem; AH3 actual approximants; AH4–AH7 comparison and iteration.
+
+FILE: angular_holder_audit.md
+SOURCE_HASH: 970d13f7606982d9971a533478f544e09ca39ca6
+SUMMARY: Independent NO_GAP_FOUND for the complete angular partial theorem at frozen proof 54209e05906e058ee9f1bef5db5f7d3e871734cf.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate written LLM review, not formal verification. Broader classical domains and unrestricted radial kernels are excluded.
+READ_NEXT: Frozen scope, error-controlled comparison and process construction.
+
+FILE: finite_partition_holder.md
+SOURCE_HASH: 53df0f3e5eb3f80d3f826ce9323b18d2f68463dc
+SUMMARY: CHECKED FP1–FP4: Holder for N fixed symmetric measurable increment cells, constants depending on N but independent of cell geometry.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: finite_partition_audit found no gap in explicit C1/C2 domain; radial-tail inverse constructs actual smooth-base processes. No uniform N limit.
+READ_NEXT: FP2 transport and FP4 comparison/scaling.
+
+FILE: local_nonlocal_barrier.md
+SOURCE_HASH: 147b3a3abb6adcc35a00bcea26993dec2df55638
+SUMMARY: CHECKED LB2–LB4: bounded projected sources give unbounded local velocity Hessians; their actual local barriers fail stable supersolution tests.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root independently checked frozen calculations. LB1 primary-source inspection remains author checked. No obstruction to a different fractional barrier.
+READ_NEXT: LB3 exact failed transfer and LB4 supporting-point scaling.
+
+FILE: positive_collision_probe.md
+SOURCE_HASH: 5325936207e8076a3e83dd7ae3488714d8192cc5
+SUMMARY: CHECKED PC1–PC4 in d=1, 1<sigma<2: full adjoint collision is a positive second-derivative potential comparable to a Riesz potential; transformed transport has same-order commutator.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: positive_collision_audit found no gap. PC5 is an annular-insertion diagnostic only; no projected occupation result.
+READ_NEXT: PC1 exact potential, PC2 commutator and PC4 moving-center limitation.
+
+FILE: positive_collision_audit.md
+SOURCE_HASH: cfa41223ec5513e8f196caa2ca0c48c3fa407c26
+SUMMARY: Independent NO_GAP_FOUND for PC1–PC4 at frozen 5325936207e8076a3e83dd7ae3488714d8192cc5, including constants, atoms and Fourier signs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Excludes PC5, process construction and full target; separate written review, not formal verification.
+READ_NEXT: Exact scope and fragile potential/Fourier reconstructions.
+
+FILE: curved_fan_probe.md
+SOURCE_HASH: 22f87ae1c43aeadc139ae6f9207bad9711befc03
+SUMMARY: CHECKED CF1–CF3: common-origin Cantor fans can retain singular occupation with small curvature, or with one symmetric martingale jump; an independent random reset regularizes the toy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: curved_fan_audit checks CF1–CF2 and separately CF3. All examples omit actual stable-like elliptic characteristics; no target counterexample.
+READ_NEXT: CF3 atomic compensator; CF2 independence; actual future-spreading obligation.
+
+FILE: curved_fan_audit.md
+SOURCE_HASH: 893dd3b3cffd58043fdc79765d0f79edb5b2d959
+SUMMARY: Root independent NO_GAP_FOUND for CF1–CF2 and separate CF3 addendum; primary Tao projection theorem directly inspected.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Toy curved paths and atomic jump law only. No actual elliptic process or target counterexample.
+READ_NEXT: Cantor slope/time transfer, reset coarea and CF3 martingale check.
+
+FILE: label_insertion_audit.md
+SOURCE_HASH: b92465dbc23ec694b64e338ad6082e581ffe0971
+SUMMARY: Independent NO_GAP_FOUND for LI1–LI2 finite-rate actual-path insertion, L2 likelihood weight and posterior-error transfer.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Already specified strong Markov evolution assumed. No spatial spreading after insertion or full-class occupation conclusion.
+READ_NEXT: Compensator reconstruction and exact scope.
+
+FILE: radial_factorization.md
+SOURCE_HASH: 2976bbe198b02b44ac166bae5c9d8d3e36d5a2d3
+SUMMARY: CHECKED RF1–RF5: summably separated radial/base-angular coefficients give entropy and Holder with additional dependence on representation norm L.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: radial_factorization_audit found no gap. Original-kernel cutoff retains L uniformly; full target supplies no bound on L.
+READ_NEXT: RF2 common weighted L2 estimate; RF3 representatives; RF4–RF5 comparison.
+
+FILE: finite_partition_audit.md
+SOURCE_HASH: 0967fe109f19d38f504036eaa57b021bc1a1cdd4
+SUMMARY: Independent NO_GAP_FOUND for complete FP1–FP4 at frozen c1f131132eb2b8abd9dac27175ff265e7dca5034, including Borel repair.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed N, all dimensions, explicit C1/C2 classical domain; excludes unrestricted radial family.
+READ_NEXT: Radial-tail reconstruction, AE1 interface and exact scope.
+
+FILE: radial_factorization_audit.md
+SOURCE_HASH: 63e4d778887ad6a6c91806b376fbbd8b32feae52
+SUMMARY: Independent NO_GAP_FOUND for complete RF1–RF5 at frozen 12f24ca31b5dd78906847859929439b9b3039508, all dimensions and summable representation norm L.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Explicit C1/C2 domain. Every-base representative and a.e. comparison repairs checked; full target remains unresolved.
+READ_NEXT: RF2 Minkowski, RF3 no-circularity repair and limit-before-covering.
+
+FILE: factorization_norm_probe.md
+SOURCE_HASH: 76ef72edc6fa19f839079f929ca190676548701c
+SUMMARY: CHECKED Hadamard-block kernels force every summable separated representation to have L at least epsilon sqrt(N)+a0/sqrt(N), at fixed strict ellipticity contrast.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: factorization_norm_audit found no gap. Rules out structural control of the extra representation norm, not Holder regularity.
+READ_NEXT: Matrix averaging and pairing proof.
+
+FILE: factorization_norm_audit.md
+SOURCE_HASH: 36943ede2a2cef66b9ad404189a70021ae4c1cd2
+SUMMARY: Root independent NO_GAP_FOUND for frozen 76ef72edc6fa19f839079f929ca190676548701c, including the infimum over all representations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or Holder verdict.
+READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
