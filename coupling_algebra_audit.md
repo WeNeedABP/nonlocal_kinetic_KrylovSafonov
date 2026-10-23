@@ -96,3 +96,48 @@ Direct integration yields
 which is KP13.2. The first \(k-1\) pairs change the difference by \(-a\), and the last changes it by \((k-1)a\); their sum is zero at each \(w\). This proves KP13.3 with no omitted drift. All these measures have finite mass and bounded increment support for each fixed \(k,a\), so no moment subtraction issue occurs. The mean value theorem gives \(R_{k,a}\asymp\lambda a^{-\sigma}k^{-1-\sigma}\) as \(k\to\infty\), hence the stated \(k^{-\sigma}\) decay of the total desired-reset rate.
 
 Finally, the even removed density \(m_{k,a}\) contributes \(\int_0^{ka/2}m_{k,a}(w)\min(\delta_{2w}\psi,0)dw\) to the original selective-reflection generator. Replacing exactly that mass by the cycle proves the subtraction KP13.4. The unused common mass and the unmatched \(|K_1-K_2|\) intensity remain accounted for.
+
+## Addendum: KP15 universal difference-tail constraint
+
+CANDIDATE_VERSION: `coupling_probe.md`, Git blob
+`d717f627f40b554eb76c7bc6947971efed6eaae9`, section KP15 only.
+VERDICT: NO_GAP_FOUND in the difference-tail lower bound and the
+necessary angular-minimum inequalities. This audit makes no global
+cost-existence, cost-impossibility, process-construction or target claim.
+
+Let \(\Pi\) have the specified one-dimensional stable marginals,
+including permitted zero-coordinate jumps. For \(R>r\), split its
+finite-mass set \(\{|w_2|>R\}\) according to whether
+\(|w_1-w_2|>r\). On the complementary part the triangle inequality
+forces \(|w_1|>R-r\). Therefore
+\[
+N(|y|>r)\ge\frac2\sigma
+ [\Lambda R^{-\sigma}-\lambda(R-r)^{-\sigma}].
+\]
+Both marginal sets have finite mass. Put
+\(q=(\lambda/\Lambda)^{1/(1+\sigma)}\). Differentiation shows that
+the bracket has its maximum at \(R=r/(1-q)\). Substitution gives
+\(r^{-\sigma}(\Lambda^{1/(1+\sigma)}-
+\lambda^{1/(1+\sigma)})^{1+\sigma}\), proving the exact constant
+in KP15.1. In particular the estimate does not require independent
+unmatched jumps or an even difference measure.
+
+At a global minimum \(z_*\) of the smooth proper positive profile,
+\(\psi'=0\) and every jump increment of \(\psi=f^\beta\) is
+nonnegative. Any drift compensation therefore vanishes at this point.
+Restricting the integral to \(|y|>r\) gives the product of KP15.1
+with \(M_*(r)\). The homogeneous transport term at the normalized
+position is \(p\beta z_*\psi(z_*)\); the derivative-dependent
+angular transport term vanishes. Properness makes \(M_*(r)>0\)
+for large \(r\). A nonpositive total generator must consequently
+have \(z_*<0\), and taking the supremum in \(r\) gives KP15.2.
+The strict sign uses \(\lambda<\Lambda\), as assumed in the section.
+
+For the narrower common-baseline coupling, the specified constant
+marginals leave exactly \((\Lambda-\lambda)\nu\) as the
+one-coordinate unmatched measure. Its cost is the integral in KP15.3,
+and the remaining controlled cost is nonnegative at the global
+minimum. This proves that additional necessary condition within its
+stated restricted construction. Neither condition bounds all possible
+angular profiles, so the final limitations in KP15 are essential and
+correct.

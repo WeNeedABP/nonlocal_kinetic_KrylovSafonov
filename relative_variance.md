@@ -351,12 +351,16 @@ a solution of that problem or of the target estimate.
 ## RV7 — Exact smoothed-label equation and its unresolved endpoint
 
 **Status: CANDIDATE auxiliary calculation, self-checked; added after the
-RV1–RV6 reviews.** Assume an actual pair of weak forward probability laws
-(P_t,Q_t), with (0\leq Q_t\leq P_t), uses the same full-class kernel
-(k_t(z,w)|w|^{-d-\sigma}), where (k_t(z,w)=k_t(z,-w)) and
-(\lambda\leq k_t\leq\Lambda). Here (Q_t) may have mass less than one.
-Use the triangular smoothing (S_h), (M_h), (B_h) of N7 in
-`source_checks.md`, with (c=\lambda/2). Fix (h>0), and set
+RV1–RV6 reviews.** Assume an actual pair of weak forward measure solutions
+\(P_t,Q_t\), with \(P_t\) a probability and \(0\leq Q_t\leq P_t\), uses the same full-class kernel
+\(k_t(z,w)|w|^{-d-\sigma}\), where \(k_t(z,w)=k_t(z,-w)\) and
+\(\lambda\leq k_t\leq\Lambda\). Here \(Q_t\) may have mass less than one.
+Use the triangular smoothing \(S_h\), \(M_h\), \(B_h\) constructed in N7
+of the source-checks file, here with reference measure
+\(\nu(dw)=|w|^{-d-\sigma}dw\) and \(c=\lambda/2\). Thus the reference
+symbol is \(\psi_r=c_{d,\sigma}|\eta-r\xi|^\sigma\), with the dimensional
+constant corresponding to this unnormalized measure; all three operators
+use this same convention throughout RV7. Fix \(h>0\), and set
 \[
 \begin{split}
 p_h&=S_hP_t,\qquad q_h=S_hQ_t,\qquad b_h=q_h/p_h,\\
@@ -364,10 +368,10 @@ a_{w,h}&=\frac{S_h(k_t(\cdot,w)P_t)}{p_h},\\
 c_{w,h}&=\frac{S_h(k_t(\cdot,w)Q_t)}{p_h}-a_{w,h}b_h.
 \end{split}
 \]
-The original label (b=dQ_t/dP_t\in[0,1]) is only needed
-(P_t)-almost everywhere. At each observation point (z), (c_{w,h}(z))
-is the covariance of that label with (k_t(\cdot,w)) under the posterior
-probability proportional to (g_h(z-y)P_t(dy)). Define
+The original label \(b=dQ_t/dP_t\in[0,1]\) is only needed
+\(P_t\)-almost everywhere. At each observation point \(z\), \(c_{w,h}(z)\)
+is the covariance of that label with \(k_t(\cdot,w)\) under the posterior
+probability proportional to \(g_h(z-y)P_t(dy)\). Define
 \[
 V_h=\frac{S_h(b^2P_t)}{p_h}-b_h^2,\qquad
 \mathscr R(t)=\int b^2dP_t,\qquad
@@ -379,8 +383,8 @@ Thus
 |c_{w,h}|\leq\frac{\Lambda-\lambda}{2}\sqrt{V_h}.
 \tag{RV7.1}
 \]
-The factor (1/2) follows from the variance bound for a random variable
-in an interval of length (\Lambda-\lambda).
+The factor \(1/2\) follows from the variance bound for a random variable
+in an interval of length \(\Lambda-\lambda\).
 
 The commutator calculation in N7 gives
 \[
@@ -392,8 +396,8 @@ Tq_h&=L_{a_h-c}^*(p_hb_h)
 \end{split}
 \tag{RV7.2}
 \]
-where (T=\partial_t+v\cdot\nabla_x),
-(\nu(dw)=|w|^{-d-\sigma}dw), and (L_{a_h-c}) has the indicated
+where \(T=\partial_t+v\cdot\nabla_x\),
+\(\nu(dw)=|w|^{-d-\sigma}dw\), and \(L_{a_h-c}\) has the indicated
 base-dependent increment coefficient. Consequently
 \[
 \begin{split}
@@ -406,9 +410,9 @@ base-dependent increment coefficient. Consequently
 \end{split}
 \tag{RV7.3}
 \]
-Here (\mathcal F_J(p,b)=\int p(z)|b(z+\ell)-b(z)|^2\nu_J(d\ell)dz),
+Here \(\mathcal F_J(p,b)=\int p(z)|b(z+\ell)-b(z)|^2\nu_J(d\ell)dz\),
 as in the scalar entropy file. The last term is interpreted by symmetric
-principal value; since (c_{w,h}=c_{-w,h}), it equals
+principal value; since \(c_{w,h}=c_{-w,h}\), it equals
 \[
 \int p_h(z)\int c_{w,h}(z)
  [b_h(z+(0,w))+b_h(z-(0,w))-2b_h(z)]\nu(dw)dz.
@@ -416,20 +420,20 @@ principal value; since (c_{w,h}=c_{-w,h}), it equals
 \]
 This evenness is essential for the small-jump estimate below.
 
-For fixed positive (h), these identities do not require an original
-Lebesgue density. Indeed, the second velocity derivatives of (g_h) are
-in (L^1), so
+For fixed positive \(h\), these identities do not require an original
+Lebesgue density. Indeed, the second velocity derivatives of \(g_h\) are
+in \(L^1\), so
 \(\int\|\delta_w^2g_h\|_1\nu(dw)<\infty\).
-The weak forward equations therefore give (L^1) right sides for the
-smoothed equations, bounded on compact (h)-intervals away from zero.
+The weak forward equations therefore give \(L^1\) right sides for the
+smoothed equations, bounded on compact \(h\)-intervals away from zero.
 The characteristic chain rule used in SE1 applies to the perspective
-(q_h^2/p_h), whose first derivatives are bounded on (0\leq q_h\leq p_h).
+\(q_h^2/p_h\), whose first derivatives are bounded on \(0\leq q_h\leq p_h\).
 All symmetric integrals above can first be truncated and then passed to
 the limit using the bounds below. These statements remain conditional
 on the stated actual weak evolution; no such evolution is constructed
 for an arbitrary target kernel here.
 
-There is a constant (C_*=C_*(d,\sigma,\lambda,\Lambda)) such that
+There is a constant \(C_*=C_*(d,\sigma,\lambda,\Lambda)\) such that
 \[
 \partial_t\mathscr R_h-\partial_h\mathscr R_h
 \leq\frac{C_*}{h}(\mathscr R-\mathscr R_h),
@@ -438,7 +442,7 @@ C_*\leq C(d,\sigma,\lambda)
  \left((\Lambda-\lambda)+\frac{(\Lambda-\lambda)^2}{\lambda}\right).
 \tag{RV7.5}
 \]
-In the auxiliary derivative, the physical laws (P_t,Q_t) are held fixed.
+In the auxiliary derivative, the physical laws \(P_t,Q_t\) are held fixed.
 Here is a proof that keeps the contrast dependence visible. N13 gives
 \(|\nabla_vg_h|\leq C h^{-1/\sigma}g_h\).
 Apply that estimate to the two convolution factors with half the
@@ -474,18 +478,18 @@ form RV7.3 and use
  +\frac4\lambda|c_{w,h}|^2.
 \]
 The first term is absorbed by half the baseline coercivity
-(a_{w,h}-c\geq\lambda/2); the second integrates to at most
+\(a_{w,h}-c\geq\lambda/2\); the second integrates to at most
 \(C(\Lambda-\lambda)^2(\lambda h)^{-1}\int p_hV_h\).
 Finally
 \(-\partial_h\mathscr R_h=\mathcal F_{B_h}(p_h,b_h)\)
-and (\nu_{B_h}\leq\nu_{M_h}\), proving RV7.5. In particular,
-(C_*\to0) as (\Lambda-\lambda\to0) with the other parameters fixed.
+and \(\nu_{B_h}\leq\nu_{M_h}\), proving RV7.5. In particular,
+\(C_*\to0\) as \(\Lambda-\lambda\to0\) with the other parameters fixed.
 
 **Exact endpoint obstruction.** Suppose additionally the unsmoothed
 identity RV2 is justified, so
 \(\mathscr R'(t)=-\mathcal E_t\).
-For a fixed terminal horizon (H), put
-\(J(t)=\mathscr R(t)-\mathscr R_{H-t}(t)\), (0\leq t<H\).
+For a fixed terminal horizon \(H\), put
+\(J(t)=\mathscr R(t)-\mathscr R_{H-t}(t)\), \(0\leq t<H\).
 Then RV7.5 gives
 \[
 J'(t)+\frac{C_*}{H-t}J(t)\geq-\mathcal E_t,
@@ -497,9 +501,9 @@ and hence
  \left(\frac H{H-u}\right)^{C_*}\mathcal E_u\,du.
 \tag{RV7.8}
 \]
-Mere convergence \(\mathscr R_h(t)\to\mathscr R(t)\) as (h\downarrow0)
+Mere convergence \(\mathscr R_h(t)\to\mathscr R(t)\) as \(h\downarrow0\)
 does not make the left side tend to zero. Even an endpoint rate
-(J(t)=O(H-t)), when separately available, does so only if (C_*<1).
+\(J(t)=O(H-t)\), when separately available, does so only if \(C_*<1\).
 Thus this calculation does not prove full-contrast observability.
 A possible small-contrast use would still need the endpoint rate,
 a justified unsmoothed dissipation, and the usual local/process
@@ -507,8 +511,8 @@ interfaces; none is silently supplied by RV7.5.
 
 ## RV8 — Pure velocity smoothing is controlled by the actual outgoing dissipation
 
-**Status: CHECKED elementary inequality by `partial_audit`; not a control of
-RV7's spatially tilted smoothing.** Let \(P\) be any probability measure on
+**Status: CHECKED elementary inequality by `partial_audit`, independently
+reviewed by `proof_route`; not a control of RV7's spatially tilted smoothing.** Let \(P\) be any probability measure on
 phase space and let \(Q=bP\), where \(0\le b\le1\) is a specified Borel
 function on all phase space. Choose a smooth probability density \(\rho\)
 supported in \(B_1\), bounded by \(A_\rho\), and set
@@ -566,3 +570,12 @@ in RV7, which also mixes spatial locations. For example a label depending
 only on position has zero loss in RV8 but can have positive triangular
 smoothing loss. Controlling that latter component through the actual
 forward evolution remains unresolved.
+
+RV8 REVIEW RECORD: `proof_route` independently reconstructed the
+posterior minimum-error identity and the mollifier domination at
+`relative_variance.md` Git blob
+`2d64ceda8edab6a3a4bbd2f5031dc71798555eec`, before this status and
+record addition. VERDICT: NO_GAP_FOUND for RV8.1, including its exact
+constant, absence of a density assumption, specified Borel extension
+and purely vertical scope. The reviewer did not author RV8; this is
+an inherited-context written audit, not formal verification.

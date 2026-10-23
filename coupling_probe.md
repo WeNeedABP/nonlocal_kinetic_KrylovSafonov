@@ -789,8 +789,10 @@ coefficients, nodes, iterations and settings:
 | Full asymmetric reset, selective leftover reflection, core radius 12 | 0.659978 |
 | Same, with KP11 tail column \(A=3\) | 0.659978 (tail coefficient zero) |
 | Same, radius 24, initial shift 6, tail column \(A=8\) | 0.625026 |
+| Same, radius 80, initial shift 20, tail column \(A=20\) | 0.801653 |
 | Monotone residual rank transport, core radius 12 | 0.814721 |
 | Finite cycles KP13, lengths 2,3,4,6,8,12,20,32 | 0.824328 |
+| Asinh-angle splines through `abs(z)=364708`, weighted objective | 1.536994 |
 
 These are failures of the displayed discretized searches, not certified
 positive lower bounds on all policies or all costs. The interval-layer probe
@@ -803,13 +805,103 @@ larger angular ranges. The former uses cubic splines in
 \(|z|\) without forcing the profile to return to its exact tail at a small
 physical angle. This matters because CT1–CT2 in `coupling_tail.md` close
 only sufficiently large angles, with a cutoff potentially exponential in
-contrast. A failed small-core search does not cover that intervening region.
+contrast. The completed asinh-angle search also retained positive sampled
+values (weighted objective 1.791877; actual maximum 1.536994 at zero). A
+failed small-core search does not cover the intervening region, and this
+one much-larger-range search still does not exhaust profiles or policies.
+
+## KP15 — A necessary angular-minimum inequality for every coupling
+
+**Status: CHECKED written argument by the author; independent review requested.**
+This is a necessary condition, not an impossibility theorem for all costs.
+It applies beyond the common-baseline decomposition. Consider the admissible
+constant instantaneous marginal measures
+\(\nu_1(dw)=\lambda|w|^{-1-\sigma}dw\) and
+\(\nu_2(dw)=\Lambda|w|^{-1-\sigma}dw\), with \(\lambda<\Lambda\).
+Let \(\Pi\) be any joint Lévy coupling, permitting one coordinate to be zero,
+and let \(N\) be its nonzero difference-jump measure under
+\((w_1,w_2)\mapsto w_1-w_2\). Then for every \(r>0\),
+\[
+N(\{|y|>r\})\ge
+\frac2\sigma
+\left(\Lambda^{1/(1+\sigma)}-\lambda^{1/(1+\sigma)}\right)^{1+\sigma}
+r^{-\sigma}.
+\tag{KP15.1}
+\]
+Indeed, for every \(R>r\), a pair with \(|w_2|>R\) and
+\(|w_1-w_2|\le r\) has \(|w_1|>R-r\). Consequently
+\[
+N(|y|>r)\ge\frac2\sigma
+ [\Lambda R^{-\sigma}-\lambda(R-r)^{-\sigma}].
+\]
+Choose \(q=(\lambda/\Lambda)^{1/(1+\sigma)}\) and
+\(R=r/(1-q)\). Substitution yields (KP15.1); equivalently this value
+maximizes the displayed lower bound. All sets being counted are bounded away
+from zero, so no subtraction of infinite masses occurs. The estimate holds
+for every dependence structure and does not assume an independent residual.
+
+Now let \(f>0\) be a smooth angular profile comparable to \(1+|z|\), let
+\(0<\beta<\sigma\), and let \(z_*\) be any global minimizer of \(f\).
+Set \(\psi=f^\beta\). At \(z_*\), every jump contribution
+\(\psi(z_*+y)-\psi(z_*)\) is nonnegative, and the linear compensation is
+zero because \(\psi'(z_*)=0\). Define
+\[
+M_*(r)=\inf_{|y|\ge r}
+ [\psi(z_*+y)-\psi(z_*)]\ge0.
+\]
+The angular jump generator of every such coupling is at least
+\(M_*(r)N(|y|>r)\). Its transport is exactly
+\(p\beta z_*\psi(z_*)\), where \(p=(1+\sigma)^{-1}\). Therefore a
+nonpositive homogeneous generator inequality uniform over all admissible
+instantaneous marginal pairs necessarily requires
+\[
+p\beta|z_*|\psi(z_*)\ge
+\frac2\sigma
+\left(\Lambda^{1/(1+\sigma)}-\lambda^{1/(1+\sigma)}\right)^{1+\sigma}
+\sup_{r>0}r^{-\sigma}M_*(r),
+\qquad z_*<0.
+\tag{KP15.2}
+\]
+The strict sign follows because the supremum is positive: properness of the
+profile makes \(M_*(r)>0\) for all sufficiently large \(r\). This conclusion
+also holds if the jump cost is infinite, in which case the proposed
+nonpositive generator inequality fails immediately.
+
+For the more restrictive common-baseline construction used in KP6–KP14,
+taking the maximal independent mismatch \((\Lambda-\lambda)\nu\) gives
+the sharper necessary condition
+\[
+p\beta|z_*|\psi(z_*)\ge
+(\Lambda-\lambda)\int_{\mathbb R}
+ [\psi(z_*+w)-\psi(z_*)]|w|^{-1-\sigma}dw.
+\tag{KP15.3}
+\]
+It follows because even the controlled common-baseline jump cost is
+nonnegative at this minimum. These formulas quantify the cost of a deep or
+narrow angular well and the requirement for incoming transport to pay it.
+They do not yield a contrast-independent bound on all possible profile
+shapes, so they do not refute the existence of a more complicated homogeneous
+cost, nor the target Hölder estimate.
+
+The usual elliptic radial-cost obstruction cannot simply be transplanted:
+at \(X=0,V\ne0\), a finite reset can send the difference exactly to the
+origin and produce an order-one loss in a small power cost. CT1–CT2 exploit
+the associated logarithmic angular gain near that axis. This leaves open
+profiles with very thin angular transition regions and also non-coadapted
+or reference-law approaches to Hölder regularity.
 
 ## Current next obligation
 
-Construct a quantitative multiscale feedback coupling which tolerates the
-unavoidable residual motion while the base points differ, or prove a global
-compact-angular Lyapunov inequality after KP1's repair. Any successful
-construction must retain the prescribed marginals, include NB3's compensation,
-and supply a quantitative coupling/exit bound strong enough to imply an
-oscillation reduction. None of KP1–KP5 supplies that missing result.
+The broad finite-dimensional policy sweeps are parked after the enlarged
+reset, reflection, layer, rank and cyclic families failed at contrast two.
+Their failure is not a no-cost theorem. KP15 is the exact necessary constraint
+produced by this investigation; a genuine high-contrast impossibility result
+would still have to bound all possible profile shapes and all admissible
+couplings, including thin transition regions near the velocity axis.
+
+Reopen this instantaneous-cost route only with a new analytic control or a
+structural argument that changes that bottleneck. A finite-duration or
+non-coadapted reference-law mixing argument remains a distinct possibility.
+Any complete Hölder proof must still provide a quantitative oscillation or
+measure-to-point estimate with all process/approximation and localization
+interfaces justified. No result in this file proves that missing statement.

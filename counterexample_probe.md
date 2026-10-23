@@ -263,3 +263,146 @@ Thus allowing the kernel to depend on spatial phase does not enlarge the pointwi
 
 
 
+
+## CP8 — No stationary degree-zero homogeneous puncture profile in dimension one
+
+**Status: CHECKED written maximum-principle argument by the author.** This is a limited obstruction to a direct self-similar counterexample, not a Liouville theorem for all bounded stationary solutions.
+
+Let `sigma=2s` and suppose `u(x,v)` is bounded, continuous on `R²\{(0,0)}`, classical there, and invariant under kinetic dilations:
+\[
+u(r^{1+\sigma}x,rv)=u(x,v),\qquad r>0.
+\]
+Assume that throughout the punctured plane it satisfies the homogeneous extremal sandwich
+\[
+\mathcal M^-u(x,v)\le v\partial_xu(x,v)\le\mathcal M^+u(x,v),
+\]
+with the strictly positive lower ellipticity bound from the target, and that the defining second-difference integrals exist. Then `u` is constant on the punctured plane. The value assigned to `u(0,0)` has no bearing on these integrals.
+
+To prove this, the kinetic unit curve
+\(\{|x|^{2/(1+\sigma)}+v^2=1\}\) is compact, so `u` attains its global maximum and minimum away from the origin. Homogeneity makes `u(0,v)` a constant `A+` for positive `v` and a constant `A−` for negative `v`.
+
+At any global maximum with `x0 != 0`, transport is zero, every velocity increment is nonpositive, and strict lower ellipticity makes `M+u(x0,v0)<0` unless the entire velocity fiber `u(x0,.)` is constant. The sandwich therefore forces that fiber to be constant. Homogeneity then makes the entire half-plane with the sign of `x0` constant. Continuity at `(0,v)` for `v != 0` shows `A+=A−` and both equal the global maximum. The same argument at a global minimum uses `M−` and yields the analogous conclusion.
+
+If `A+ != A−`, no global extremum can occur with nonzero `x`, by the preceding paragraph. The larger axis value is thus a global maximum. At its point `(0,v0)`, the classical spatial derivative is zero because this is a global maximum, but the velocity integral is strictly negative: the opposite velocity half-line has the smaller axis value and positive kernel measure. This contradicts the upper sandwich. Hence `A+=A−=:A`.
+
+If `u` were nonconstant, either its global maximum would exceed `A` or its global minimum would be below `A`. That extremum occurs with nonzero `x`, where the fiber argument forces both axis values to equal the extremum, again a contradiction. Therefore `u` is constant.
+
+This excludes a bounded, exactly degree-zero, stationary puncture profile as the source of a rescaled discontinuity in dimension one. It does not exclude profiles without exact homogeneity, temporal self-similarity, higher-dimensional angular variation, or sequences with logarithmically slow continuity. In particular it does not establish any positive Hölder exponent.
+
+## CP9 — Alternating equilibration and multifocus information inheritance
+
+**Status: CHECKED written calculations by the author; independent review requested.** These tests address persistent projected spacetime concentration. None constructs such concentration or proves a full-class occupation estimate. They sharpen the exact restrictions on the proposed mechanism rather than infer the target from its failure.
+
+### CP9a — A full joint multifocus product still has a uniformly integrable spatial occupation
+
+Take a probability density `chi(v)` on the real line with `chi in L²`, and spatial circle Haar measure `H(dx)=dx/(2pi)`. Let positive integer frequencies satisfy
+\[
+n_{j+1}\ge4n_j.
+\]
+For arbitrary measurable amplitudes `|a_j(t)|<=1`, phases `theta_j(t)`, and fixed focal times `T_j`, consider the exact joint density
+\[
+R_N(t,x,v)=\chi(v)\prod_{j=1}^N
+ \left[1+a_j(t)\cos\bigl(n_j[x+(T_j-t)v]+\theta_j(t)\bigr)\right].
+\tag{CP9.1}
+\]
+It is nonnegative and integrates to one for each time: the lacunarity makes the only zero spatial Fourier frequency the constant term. Let `r_N(t,x)=int R_N(t,x,v)dv`. Then
+\[
+\int_0^T\!\int r_N(t,x)^2\,H(dx)dt
+\le T+\frac{12\pi}{5n_1}\|\chi\|_{L^2(\mathbb R)}^2,
+\tag{CP9.2}
+\]
+uniformly in `N`, all focal times, amplitudes and phases. Thus this product mechanism cannot produce projected spacetime concentration on sets of vanishing area, even though the joint density can contain a nonvanishing factor at every scale.
+
+Here is the exact Fourier calculation. For a signed index `epsilon in {-1,0,1}^N`, put
+\[
+B_\epsilon=\sum_j\epsilon_jn_j,
+\qquad A_\epsilon=\sum_j\epsilon_jn_jT_j.
+\]
+The coefficient at `B_epsilon` is
+\[
+c_\epsilon(t)\widehat\chi(A_\epsilon-tB_\epsilon),
+\qquad
+|c_\epsilon(t)|^2\le4^{-\#\{j:\epsilon_j\ne0\}}.
+\]
+Distinct signed indices give distinct spatial frequencies: their difference has coefficients in `{-2,-1,0,1,2}`, and the largest nonzero frequency exceeds twice the sum of the preceding ones. If the largest occupied index is `j`, then `|B_epsilon|>=2n_j/3`. Plancherel on the real velocity line gives
+\[
+\int_0^T|\widehat\chi(A_\epsilon-tB_\epsilon)|^2dt
+\le\frac{2\pi}{|B_\epsilon|}\|\chi\|_2^2.
+\]
+The sum of the coefficient-square upper bounds over indices whose largest occupied index is `j` is exactly
+\[
+\frac12\left(\frac32\right)^{j-1}.
+\]
+Spatial Parseval and the geometric sum therefore give (CP9.2). This uses the exact product structure; it is not an inference from arbitrary Fourier decay.
+
+### CP9b — Piecewise retiming, including the fresh-equilibration rate
+
+The same calculation permits `T_j(t)` to be piecewise constant, with at most `M_j` changes on `[0,T]`. Put
+\[
+S_j=1+\sum_{i\le j}M_i.
+\]
+On at most `S_j` intervals, every intercept involved in a signed index with largest index `j` is constant. Hence
+\[
+\int_0^T\!\int r_N^2\,dHdt
+\le T+\frac{3\pi}{2}\|\chi\|_2^2
+\sum_{j=1}^N\left(\frac32\right)^{j-1}\frac{S_j}{n_j}.
+\tag{CP9.3}
+\]
+In particular the right side is uniform in `N` if
+\[
+M_j\le C_0 n_j^{\sigma/(1+\sigma)},\qquad0<\sigma<2.
+\tag{CP9.4}
+\]
+Indeed `S_j<=C_{sigma,C0} n_j^{sigma/(1+sigma)}`, because previous frequencies decrease geometrically. The remaining series is dominated by a constant times
+\[
+\sum_{j\ge1}
+ \left[\frac{3/2}{4^{1/(1+\sigma)}}\right]^{j-1},
+\]
+which converges for every `sigma<2`.
+
+Condition CP9.4 is an explicit hypothesis here. It follows in a fresh-equilibration schedule of the type SF4 when each retiming at scale `n_j` requires a separate block of length at least `c n_j^{-sigma/(1+sigma)}`. It is not asserted for a hierarchy that preserves old information through many faster retimings. Such information inheritance is exactly the remaining possible escape from this calculation.
+
+### CP9c — Rapidly retimed phases with bounded velocity frequency fall into the finite-rate class
+
+For the usual shell mechanism, a factor at spatial frequency `n_j` and focal coefficient `a_j(t)` is implemented on velocity increments satisfying
+\[
+1<|n_j a_j(t)w|<2.
+\]
+If every active factor has `|n_j a_j(t)|<=C_*`, all nonconstant shell modulation lies in `|w|>1/C_*`. The **entire** actual jump measure above that fixed radius has proposal rate at most
+\[
+\frac{2\Lambda}{\sigma}C_*^\sigma.
+\]
+This bounds the total rate independently of the number of factors and switches; summing their separate nominal rates would incorrectly ignore the single upper ellipticity constraint. If the kernel below that radius is additive as in the shell construction, the N15 finite-rate perturbation argument applies and gives a uniform projected spacetime modulus from the prescribed independent box-uniform initial law. Thus keeping every focus within `O(1/n_j)` of the current time cannot defeat that modulus within this shell design, however often the focus is retimed.
+
+This conclusion concerns the stated implementation. It does not say that all coefficients with complicated spatial dependence have bounded proposal rate.
+
+### CP9d — Actual frozen velocity equilibrium cannot be conditionally monokinetic
+
+Fix an increment-even velocity kernel `K(v,v+w)` between `lambda |w|^{-1-sigma}` and `Lambda |w|^{-1-sigma}`. For a real frequency `k!=0` and center `b`, evenness gives the exact identity
+\[
+L_K\cos(k(v-b))=-A_k(v)\cos(k(v-b)),
+\quad
+A_k(v)=\int(1-\cos(kw))K(v,v+w)dw,
+\]
+where, with `c_sigma=int(1-cos w)|w|^{-1-sigma}dw`,
+\[
+c_\sigma\lambda|k|^\sigma\le A_k(v)
+\le c_\sigma\Lambda|k|^\sigma.
+\tag{CP9.5}
+\]
+Let `pi` be any probability for which this cosine is stationary, or more generally let
+\[
+D_{k,b}=\left|\int L_K\cos(k(v-b))\,\pi(dv)\right|.
+\]
+Then
+\[
+\int[1-\cos(k(v-b))]\,\pi(dv)
+\ge\frac\lambda\Lambda-
+ \frac{D_{k,b}}{c_\sigma\Lambda|k|^\sigma}.
+\tag{CP9.6}
+\]
+Indeed `int A_k <= int A_k(1-cos)+D_{k,b}`, and the ellipticity bounds give the claim. The integrals are bounded, so no moment assumptions are needed. On a velocity circle the same statement applies to its integer Fourier frequencies.
+
+In exact local equilibrium the defect is zero. Therefore every such conditional velocity law has a fixed positive spread in any one chosen cosine test. Since `1-cos(k(v-b)) <= k²(v-b)²/2`, it also has the corresponding positive second-moment lower bound whenever that moment is used. This is compatible with the earlier invariant-density concentration: those invariant laws can concentrate on dense microscopic sets while retaining macroscopic velocity spread.
+
+Consequently a purported persistent-concentration construction that also asserts genuine frozen local velocity equilibrium cannot make its conditional velocity law collapse to a graph. Applying the positive-variance interaction estimate MI2 would require all of that lemma's existing-law, localization and moment hypotheses; no automatic application is asserted here. A successful escape would have to use transport-driven conditional concentration far from local equilibrium, not merely alternate independent equilibrated velocity factors and focal phases.

@@ -63,3 +63,93 @@ ISSUES: No material gap found in RV1–RV4. The remaining kinetic spatial-label 
 MOST_FRAGILE_STEP_RECONSTRUCTED: The perspective chain rule is valid at arbitrarily small positive density because its derivatives remain bounded on \(0\le Q\le p\); outgoing finite rate, rather than pair symmetry or an incoming-rate bound, makes the adjoint cancellation integrable.
 
 SOURCE_AND_HYPOTHESIS_CHECKS: The audited arguments use conditional expectation, elementary \(L^1\) evolution/chain-rule facts, Jensen, and the exact lower kernel bound. No external theorem with additional coefficient regularity is invoked.
+
+## Addendum: independent audit of RV7
+
+CANDIDATE_VERSION: `relative_variance.md`, Git blob
+`7c2703924f53f56272541745085a71607c89f6ad`, section RV7 only,
+inspected 2026-10-23. This is a later scope than the frozen RV1–RV4
+review above. The reviewer authored RV6 and RV8, but did not author
+RV7; those adjacent sections are not independently audited here.
+
+VERDICT: NO_GAP_FOUND in RV7's exact smoothed equation, covariance
+estimate, singular-scale differential inequality and stated endpoint
+limitation, conditional on the expressly assumed shared weak forward
+laws. This does not construct such laws for every target kernel or
+justify the separately conditional unsmoothed dissipation identity.
+
+First, the reference normalization is now explicit and consistent:
+the raw stable measure is used throughout RV7, and the exponent
+contains its matching dimensional constant. The coefficient interval
+for the remaining generator is therefore exactly
+\([\lambda-c,\Lambda-c]\), with \(c=\lambda/2\).
+
+For a posterior probability \(\pi_z\), the covariance is
+\(c_{w,h}=\mathbb E_{\pi_z}[(b-b_h)(k_w-a_{w,h})]\).
+The elementary bound
+\(\operatorname{Var}_{\pi_z}k_w\le(\Lambda-\lambda)^2/4\)
+gives RV7.1 with its stated factor. Integrating posterior variance
+against \(p_h\) gives \(R-R_h\), exactly, even when \(P\) is singular.
+
+In the equation for \(q_h\), decompose
+\(S_h(k_wQ)=a_{w,h}p_hb_h+p_hc_{w,h}\).
+The triangular commutator from N7 acts identically on both components.
+Applying the perspective derivative \(2b_h\,dq_h-b_h^2\,dp_h\)
+then gives a negative square for each common jump and the additional
+term \(2\int p_hc_{w,h}\delta_wb_h\). No interchange symmetry of the
+base-point kernel is used. The coefficient's increment evenness
+survives posterior averaging, so the error equals the second-difference
+form RV7.4 with no extra factor of two.
+
+The weak justification at fixed positive \(h\) is sufficient:
+\(\|\delta_w^2g_h\|_1\le
+\min(4,C_h|w|^2)\) makes the symmetric jump source integrable in
+\(w\). The triangular auxiliary generators have the same type of
+bound in their mixed displacement directions. Thus the smoothed
+right sides are \(L^1\) and the bounded perspective derivatives
+justify the characteristic chain rule. This does not require a
+positive lower bound for the original density or a velocity moment.
+
+For the delicate local estimate, split the smoothing intensity into
+two independent convolution factors. Put one velocity derivative on
+each factor and use N13's score bound. This proves the second score
+bound RV7.6. Differentiating the quotient twice gives
+\[
+\partial_{ij}b_h
+=\mathbb E_{\pi_z}[(b-b_h)g_{h,ij}/g_h]
+ -\mathbb E_{\pi_z}[g_{h,i}/g_h]\,\partial_jb_h
+ -\mathbb E_{\pi_z}[g_{h,j}/g_h]\,\partial_ib_h.
+\]
+Cauchy–Schwarz therefore gives RV7.7. The shift-ratio bound compares
+the two posterior densities in both directions; minimizing squared
+error over constants then yields \(V_h(z+(0,u))\le C V_h(z)\)
+for \(|u|\le h^{1/\sigma}\). Taylor's second-difference formula
+now gives the stated \(|w|^2h^{-2/\sigma}\sqrt{V_h(z)}\) bound.
+
+Multiplication by the covariance bound and integration over
+\(|w|\le h^{1/\sigma}\) gives precisely
+\(C(\Lambda-\lambda)h^{-1}(R-R_h)\). For the complementary jumps,
+Young's inequality in RV7 absorbs \(\lambda/4\) of the square
+term and leaves at most
+\(C(\Lambda-\lambda)^2/(\lambda h)\,(R-R_h)\).
+Since the auxiliary jump measure of \(B_h\) is bounded by that of
+\(M_h\), subtraction of \(\partial_hR_h\) leaves no positive
+uncontrolled auxiliary term. This proves RV7.5 and its stated
+vanishing-contrast dependence.
+
+Finally, along \(h=H-t\),
+\(J'=R'-(\partial_tR_h-\partial_hR_h)\).
+If the unsmoothed identity is separately valid, this is bounded below
+by \(-\mathcal E-C_*J/(H-t)\), not above. The integrating factor
+is \((H/(H-t))^{C_*}\), so the direction in RV7.8 is correct.
+Vanishing unweighted \(J\) does not control its weighted endpoint;
+even the separate rate \(J=O(H-t)\) guarantees vanishing only for
+\(C_*<1\). The source correctly leaves the full-contrast conclusion
+open.
+
+MOST_FRAGILE_STEP_RECONSTRUCTED: posterior variance at shifted
+observation points is comparable on the smoothing velocity scale,
+which turns the second derivative estimate into a same-point
+\(V_h\) bound after multiplication by the coefficient covariance.
+This supplies the small-jump estimate without an unproved derivative
+bound on the original coefficient.
