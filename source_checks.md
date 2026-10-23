@@ -10,6 +10,7 @@ The following audited byte spans are preserved unchanged so that their independe
 - **FT1–FT2: NO_GAP_FOUND**, addendum in `finite_time_audit.md`, reviewing `finite_time_nonconcentration.md` at Git blob `c61cb509a30b2a45da5fbd0838e5cfbb09bc8dc0`. This is the stronger forward spacetime non-uniform-integrability conclusion, with a fixed compact receiving box.
 - **N10.1–N10.5: NO_GAP_FOUND**, independent review in `focusing_audit.md`. The exact N10 span through immediately before N11 is 6055 bytes, Git blob `44d0fe0c8a010ef11947d7846560613621e8a0bb`. Its conclusion concerns spatial marginals at one common terminal time. The audit interprets the drift cancellation pathwise and the endpoint law as equality of measures. It does not audit N10d's external source attribution or assert spacetime projected concentration.
 - **S7/N13: NO_GAP_FOUND in the source interface and convolution reduction**, independently checked by the root worker against Hou–Zhang arXiv2410.18614v2, Theorem 1.1 and Remark 1.3, on 2026-10-23. The root opened the primary source and inspected its global derivative/density ratios and the nonnegative remainder Lévy exponent used here. This is a written mathematical check, not formal verification. The result concerns the auxiliary smoothing density, not a rough-coefficient transition density.
+- **N15: NO_GAP_FOUND**, independent review in `finite_rate_focus_audit.md`, Git blob `c54724cf1d7dc142278e7602c4bce57b061bca62`. The exact N15 span through immediately before `## Exact unresolved` is 3886 bytes, Git blob `5bc1718120b9c68d356ae4331dfcd11f5d5bbcc6`. It covers an independent Poisson proposal process with state-independent additive marks and arbitrary state-dependent acceptance. The exponential constant depends on the total proposal rate; it is not uniform over a diverging hierarchy of additional focal shells.
 
 None of these auxiliary audit verdicts establishes or refutes the exact backward Hölder target. The final unresolved-bridge paragraph uses their current scope.
 
@@ -527,6 +528,95 @@ In particular intrinsic shifts with |u_v|≤h^{1/σ} and |u_x|≤h^{1+1/σ} have
 **Status: CHECKED source interface; no transfer to the target.** Jamil Chaker, *Regularity of solutions to anisotropic nonlocal equations*, [arXiv1607.08135v3](https://arxiv.org/pdf/1607.08135), assumptions on manuscript p. 2, requires a bounded continuous invertible matrix field with bounded continuous inverse, and uniqueness of the martingale problem. Theorem 1.2 explicitly allows dependence on its modulus of continuity. Theorem 3.5 and Corollary 3.6 provide path-tube and interior-rectangle hitting. Theorem 3.8's subsequent measurable-set covering argument starts with a positive large-measure hitting seed; a tube statement alone is not that seed for the present class.
 
 The precise earlier mechanism is visible in Richard Bass and Zhen-Qing Chen, *Regularity of harmonic functions for a class of singular stable-like processes*, [arXiv0904.3518v1](https://arxiv.org/html/0904.3518v1). Proposition 2.2 requires small oscillation of the matrix field and establishes a stopped occupation bound by C|E|^{1/p₀}. Its proof freezes the generator, controls the perturbation-resolvent norm, and sums a Neumann series. Theorem 2.9 explicitly uses this proposition as well as the support theorem. Therefore this singular-axis proof does not remove the nonconcentration obligation; it obtains it perturbatively under continuity. Our sheared jump planes rotate in time and jointly span phase space, but importing their geometric support argument leaves the same unproved arbitrary-measurable-set seed. No failure of either cited theorem is asserted.
+
+## N14 — The shear-projection family and its exact auxiliary flow
+
+**Status: CHECKED algebra and auxiliary failure test; no full-class trace estimate.** For a forward kinetic law μ_t, write M_{t,a} for the law of X_t+aV_t. In the weak sense,
+
+\[
+(\partial_t-\partial_a)M_{t,a}
+=|a|^\sigma\overline{\mathscr L}_{t,a}^{\,*}M_{t,a},\qquad a\ne0.
+\tag{N14.1}
+\]
+
+The conditional increment coefficient of the operator on the right is
+
+\[
+\bar k(t,a,y,u)
+=\mathbb E[k(t,X_t,V_t,u/a)\mid X_t+aV_t=y],
+\]
+
+and remains even in u and between λ and Λ. Testing φ(X+aV) shows that the physical transport contribution and the a derivative cancel; substituting u=aw gives |a|^σ. For σ≤1 one must make this cancellation pathwise before taking expectations, or use localized weak tests, since the individual flux moments need not exist. The weak collision test is bounded by C|a|^σ for bounded C² test functions, using the upper stable bound. Conditional kernels for different a arise from the same μ and k and cannot be chosen independently. Their consistency includes
+
+\[
+\widehat M_{t,a}(\xi)=\widehat\mu_t(\xi,a\xi).
+\]
+
+Projecting the triangular smoother gives P_{h,a}=G_{\tau_h(a)}*M_a, where
+
+\[
+\tau_h(a)=c\int_0^h(1-r/h)|a-r|^\sigma\,dr,
+\quad
+\partial_h\tau_h(a)=\frac c{h^2}\int_0^h r|a-r|^\sigma dr.
+\]
+
+Let Q_{h,a,w} be the same projected smoothing of (k_w−c)μ. The exact flowed equation is
+
+\[
+(\partial_t-\partial_a)P_{h,a}
+=\frac12\int\delta_{aw}Q_{h,a,w}\,\nu(dw)
++\frac c h\left(\int_0^h|a-r|^\sigma dr\right)A_yP_{h,a}.
+\tag{N14.2}
+\]
+
+Here the normalization of A_y matches A₀ and ν. The identity follows from
+`∂a τ_h=c|a|^σ−(c/h)∫₀ʰ|a−r|^σdr`. Its final coefficient dominates the h-flow coefficient. At a=0 the collision term vanishes, but the normal a derivative still contains the cross flux responsible for N12's cancellation. Thus restricting (N14.2) to a=0 does not automatically leave a coercive spatial equation.
+
+Radon consistency plus global velocity slab control alone does not repair this gap. In N11's free-transport example X_t=tV with V a null-set Frostman probability, M_{t,a} is the law of (t+a)V, singular for almost every (t,a). Averaging over a does not make the joint (t,a,y) measure absolutely continuous, by Fubini. The smooth N11 approximations therefore also fail uniform integrability after this extra shear averaging. They are not positive-elliptic forward solutions. Any successful trace argument must use that additional diffusion structure quantitatively.
+
+## N15 — A finite-rate perturbation preserves single-focus spacetime nonconcentration
+
+**Status: CANDIDATE AUXILIARY RESULT; written proof, independent audit pending.** This extends SF1–SF2 of `spacetime_focus_probe.md` within a finite-rate scope. Keep its fixed independent uniforms X₀,V₀ on [0,P), focus τ∈(0,1), and time interval [0,τ]. Suppose the dynamics consists of a single-focus jump mechanism depending only on θ=(X+(τ−t)V) mod P, with the SF1 construction, together with arbitrary additional state-dependent accepted proposals. The extra proposal times form an independent inhomogeneous Poisson process of deterministic integrable rate R(t). Their proposed additive velocity increments are measurable functions only of the proposal time and independent external marks, with no state-dependent transformation of the increments. Acceptance probabilities lie in [0,1] and may depend on the full current state and hence on other focal phases. Put R_* =∫₀^τR(t)dt.
+
+Then, for t<τ, the real spatial law satisfies
+
+\[
+\|\rho_t^x\|_\infty
+\le\frac{\exp(\int_0^tR(r)dr)}{P(\tau-t)}.
+\tag{N15.1}
+\]
+
+Consequently every spacetime Borel set E⊂[0,τ]×R satisfies
+
+\[
+\mathbb E\int_0^\tau\mathbf1_E(t,X_t)dt
+\le\min\{\tau,\ 2\sqrt{e^{R_*}|E|/P}\}.
+\tag{N15.2}
+\]
+
+**Proof.** Keep all proposal times, increments, initial variables, and single-focus external noise, but replace every extra acceptance decision by an independent fair coin. Under this reference law, the extra accepted increments are additive noise. Therefore the entire pair (θ,J), J=V−V₀, remains a measurable function of θ₀ and external noise, independently of V₀, just as in SF1. This independence still holds conditional on all extra proposal times and marks, including their count N_t. The conditional modulo spatial density is bounded by 1/[P(τ−t)].
+
+For a realization of the external proposals and the successive extra acceptance outcomes, the original law relative to this reference law has likelihood
+
+\[
+L_t=\prod_{j\le N_t}
+[2p_j]^{b_j}[2(1-p_j)]^{1-b_j}\le2^{N_t}.
+\]
+
+Here p_j is the original acceptance probability evaluated on the state generated by the preceding outcomes, and b_j∈{0,1}. Its dependence on V₀ is allowed: only the deterministic upper bound is used. This conditional change of measure leaves the single-focus noise law unchanged and is valid even for p_j=0 or 1. Hence for every real Borel set A,
+
+\[
+\mathbb P(X_t\in A)
+\le\mathbb E_{\rm ref}[2^{N_t}\mathbf1_{\{X_t\in A\}}]
+\le\frac{|A|}{P(\tau-t)}\mathbb E[2^{N_t}]
+=\frac{e^{\int_0^tR}}{P(\tau-t)}|A|.
+\]
+
+The middle step conditions on the extra proposals, uses the retained independence of V₀, and uses the same modulo-to-real set bound as SF1. The final equality is the Poisson exponential-moment formula. This proves (N15.1). Splitting off a terminal layer of width h and optimizing `h+e^{R_*}|E|/(Ph)` proves (N15.2).
+
+There is also a cutoff formulation suitable for signed shell perturbations. If all departures from single-focus dependence occur only for |w|≥r₀ with a fixed positive r₀, remove those increments from the focus-only reference mechanism and treat the *entire* actual jump kernel above r₀ as accepted extra proposals. The upper bound supplies the deterministic rate `Λ∫_|w|≥r₀ |w|^{−1−σ}dw`, so no representation of a negative perturbation as a positive jump intensity is needed. Below r₀ the focus-only construction remains unchanged.
+
+Thus a second focal family with fixed finite proposal-rate bound cannot defeat spacetime uniform integrability by adding arbitrarily fine shells within the first focal mechanism. The estimate is not uniform as R_* tends to infinity. In a hierarchy, the older shell rates can grow like n_old^σ, so N15 does not control the proposed joint phase inheritance as all scales vary. That is its exact remaining limitation.
 
 ## Exact unresolved bridge and next test
 

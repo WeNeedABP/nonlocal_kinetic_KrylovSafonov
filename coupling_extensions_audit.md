@@ -1,0 +1,27 @@
+# Independent review of tail closure and residual transport
+
+CANDIDATE_VERSION: `coupling_tail.md`, Git blob hash `07a958a9a0716191b46dc0605526fd3804ea91a1`, CT1–CT2; and `coupling_transport.md`, Git blob hash `d633eb81d6a314d4ffc8b60f00f6ecba7047d45b`, CTM1–CTM4 including compact quadrature CTM2.2a.
+
+REVIEW_MODE_AND_ACTUAL_PROVENANCE: Written reconstruction by the separate agent `counterexample_probe`, 2026-10-23, with inherited project context. The reviewer developed earlier coupling controls, but did not author either of these two files. This is independent LLM scrutiny of the specified algebra, not a fresh-context review or formal verification.
+
+SCOPE_CHECKED_AND_NOT_CHECKED: The stated instantaneous one-dimensional generator formulas, tail estimates, exact marginal identities, convex transport inequality and compensation obstructions were checked. No numerical sign certificate, compact-angle inequality, adapted process construction, stopping/localization argument, or target Hölder estimate was checked or inferred.
+
+VERDICT: NO_GAP_FOUND within this scope.
+
+ISSUES: No material gap identified. The potentially enormous tail cutoff in CT1–CT2 is essential to the scope: a sampled negative interval which does not reach that cutoff leaves an uncontrolled intervening region. The transport optimality concerns convex residual costs only; the logarithmic angular cost is generally nonconvex.
+
+## Fragile steps reconstructed
+
+For CT1, at a point beyond twice the core radius, increments shorter than half its magnitude stay in one linear tail. Concavity of the small power makes their positive second differences vanish. A positive increment of the cost from a longer jump must land beyond the current radial magnitude, because the entire core lies below the current cost. The elementary bound `a^beta−1 <= beta log(a) a^beta` gives the displayed integrable residual constant. Resetting to velocity zero yields the logarithmic gain `1−exp(−beta L)`, which is uniformly at least `beta L0/2` for all `L>=L0` and `beta L0<=1`; it beats the residual and the doubled-velocity loss with the stated constants.
+
+For CT2, the tail curvature condition makes every small power concave on each tail, and comparability controls both long-jump ratios by `B(1+|w|/|z|)`. The displayed constant uses `B^beta <= B^min(1/2,sigma/2)` and remains finite at infinity. The transport condition is nonpositive. The same reset gain works with `f(2z)/f(z)<=2B`. The KP11 perturbation satisfies both eventual conditions: its logarithmic derivative correction is nonnegative on either tail, while `ff''/(f')^2` tends to zero.
+
+For CTM1, direct integration gives both positive tail functions; their inverses have the claimed ordered ranges. Positive rank pairing and its reflected/interchanged copy supply all four signed residual marginal pieces. Layer cake computes the finite difference first moment without subtracting divergent moments of either stable marginal. The clipped-identity proof is legitimate after the stated small-velocity cutoff: its Lipschitz constant is uniform, and paired differences are dominated by the integrable reset magnitude or rank difference. Thus the uncompensated and compensated difference generators agree exactly.
+
+For CTM2, the explicit inverses at `sigma=1` give `d=(t−1)^2/(2t)`. The derivative `dz/dt=(t^2−1)/(2t^2)` and identity `z(z+2)=(t−t^−1)^2/4` give the density `4[z(z+2)]^−3/2`. Scaling recovers the stated `a,lambda` formula. The substitution in CTM2.2a yields `z N(dz)=4lambda dr` exactly. At zero, the fixed difference of positive tails and their derivative asymptotic yield `d(u)~const u^{−(1+sigma)/sigma}`; at infinity, the lighter residual tail gives the large compensation index `1+sigma`.
+
+For CTM3, the increasing map spans the two residual support intervals and its inverse is defined throughout the second interval. For fixed first coordinate, differentiation of the proposed dual difference has the correct sign on either side of the transport graph. Its minimum therefore lies on that graph. The dual potentials vanish to order `2+sigma` at zero and grow at most linearly at the unbounded ends, so both marginal integrals are absolutely convergent despite infinite total mass. Integrating the pointwise dual inequality is consequently justified for every competing joint Lévy measure, including zero-coordinate marks.
+
+For CTM4, the second residual coordinate is bounded above by `a/2`, so every first coordinate at least `a` forces a difference at least `a/2`, with exactly the displayed tail-rate lower bound. The bounded smooth test isolates this rate and excludes a deterministic-compensation limit for the full reset. For large differences, at least one marginal coordinate exceeds half their magnitude; the lighter residual tails give the stated uniform first-moment tail estimate. The separate `sigma<1` estimate splits pairs according to whether both coordinates have size at most epsilon, and bounds the complement by epsilon times marginal tail mass. No unavailable first-moment bound is used for `sigma>=1`.
+
+SOURCE_AND_HYPOTHESIS_CHECKS: These two proofs are self-contained apart from the exact coupling-generator convention already audited in `coupling_algebra_audit.md`. The hypotheses `0<sigma<2`, positive baseline intensity, even target marginals, fixed full extracted reset for CTM4, and convexity/derivative bounds for CTM3 are retained. The checked results do not resolve the exact target.

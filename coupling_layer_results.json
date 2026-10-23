@@ -1,0 +1,21 @@
+[
+  {
+    "source": "coupling_policy_sigma1_ratio2_init2_dense4_asymmetric_reflect.json",
+    "status": "UNCERTIFIED_FINITE_LAYER_PROBE",
+    "sigma": 1.0,
+    "ratio": 2.0,
+    "angular_nodes": 407,
+    "layer_count": 66,
+    "inner_gauss": 20,
+    "residual_nodes": 3000,
+    "worst": {
+      "max_generator": 0.7209986570653336,
+      "z": -8.19,
+      "transport": 1.1797270061182958,
+      "common_control": -0.7052639845576781,
+      "residual": 0.2465356355047159,
+      "pure_reflection": -0.3028394927419041,
+      "layer_improvement": -0.40242449181577405
+    }
+  }
+]

@@ -532,6 +532,279 @@ Independent `coupling_algebra_audit.md` checks KP6 and KP8's marginal and
 generator algebra at its recorded frozen source hash. It expressly excludes
 these numerical sign tests and every global regularity conclusion.
 
+## KP10 — Use the common small jumps left by the asymmetric reset
+
+**Status: CHECKED algebra by the author; numerical test in progress.**
+The asymmetric construction in KP8 removes
+\(m_a(w)=\max(q_a(w),q_{-a}(w))\) from each marginal. For \(a>0,w>0\),
+
+\[
+\lambda\nu(w)-m_a(w)=
+\begin{cases}
+\lambda\{w^{-1-\sigma}-(a-w)^{-1-\sigma}\},&0<w<a/2,\\
+0,&w\ge a/2.
+\end{cases}
+\]
+
+This even remaining common intensity need not all be synchronized. Reflect
+it, using joint increments \((w,-w)\), precisely on the even set where
+\(\delta_{2w}\psi(V)<0\); synchronize it elsewhere. Each marginal still
+has the same prescribed jump density. The added difference-generator term
+is nonpositive and equals
+
+\[
+\lambda|a|^{-\sigma}\int_0^1
+ 2^\sigma\{u^{-1-\sigma}-(2-u)^{-1-\sigma}\}
+ \min\{\delta_{|a|u}\psi(V),0\}\,du.
+\tag{KP10.1}
+\]
+
+The integrability at zero follows from the second difference's quadratic
+vanishing and \(\sigma<2\). Formula (KP10.1) follows by substituting
+\(u=2w/|a|\); there is no compensator because the selected set is even.
+The same expression with \(\psi\) replaced by \(g=\log f\) contributes
+to the logarithmic sign test.
+
+Without any reset, selective reflection of the full common baseline gives
+the alternative control
+
+\[
+\lambda2^{\sigma-1}\int_{\mathbb R}
+\min\{\delta_w\psi(V),0\}|w|^{-1-\sigma}dw.
+\tag{KP10.2}
+\]
+
+These are additional admissible controls, not replacements for the unmatched
+kernel term. The policy script's `--coupling asymmetric_reflect` option uses
+KP8 plus (KP10.1), and also permits the pure selective-reflection option
+(KP10.2). Each policy fixes its reflection set during the linear-program
+step, then updates that set using the new cost. No global inequality is
+claimed from this algebra alone.
+
+## KP11 — Smooth cross-axis tails with favorable transport
+
+**Status: CHECKED analytic enlargement proposed by the parent researcher.**
+Exact \(|V|\) tails remove the singularity diagnosed in NB3, but they are
+not required. For \(|V|\gg |X|^{1/(1+\sigma)}\), the homogeneous expression
+
+\[
+F(X,V)=|V|-C X\operatorname{sgn}(V)|V|^{-\sigma}
+\]
+
+is smooth across \(X=0\), positive in a sufficiently narrow angular tail,
+and has favorable transport. A globally positive implementation convenient
+for the logarithmic policy search is to add
+
+\[
+C H_A(z),\qquad
+H_A(z)=-\frac{z}{(A^2+z^2)^{(\sigma+2)/2}},\qquad C\ge0,
+\tag{KP11.1}
+\]
+
+to a smooth angular log-cost whose tails otherwise equal \(\log|z|\).
+Here \(A>0\) is fixed, and exponentiating keeps \(f=e^g\) positive for
+every finite coefficient \(C\). Its derivative is
+
+\[
+H_A'(z)=\frac{(\sigma+1)z^2-A^2}
+ {(A^2+z^2)^{(\sigma+4)/2}}.
+\]
+
+Consequently the added logarithmic transport is
+\(-p C z^2 H_A'(z)\sim-C|z|^{-\sigma}\) on both tails. In original
+coordinates, away from \(V=0\), the added term in \(\log F\) is exactly
+
+\[
+-\frac{C X V}{(V^2+A^2|X|^{2/(1+\sigma)})^{(\sigma+2)/2}}.
+\tag{KP11.2}
+\]
+
+It is continuously differentiable in \(X\) across zero and smooth in \(V\)
+there; its \(X\)-derivative at zero is
+\(-C\operatorname{sgn}(V)|V|^{-1-\sigma}\). Thus
+
+\[
+F(X,V)=|V|-C X\operatorname{sgn}(V)|V|^{-\sigma}+o(X),
+\qquad
+V\partial_XF^\beta\big|_{X=0}
+=-C\beta|V|^{\beta-\sigma}.
+\tag{KP11.3}
+\]
+
+The exact-tail family KP1 is therefore a restriction, not a necessary
+regularity condition on an admissible homogeneous cost. In particular,
+heuristics based on forcing zero transport at both angular infinities do
+not rule out (KP11.1). The policy script's `--tail-a A` option adds this
+column linearly, with \(C\) optimized subject to nonnegativity. No global
+sign claim is made from the favorable tail asymptotic alone.
+
+## KP12 — Select only favorable interval components of the overlap
+
+**Status: CHECKED algebra by the author; numerical sign unresolved.**
+This gives a larger admissible family than using every component of \(q_a\).
+Fix \(a>0\). The overlap has the layer representation
+
+\[
+q_a(w)=\lambda a^{-1-\sigma}
+\int_0^\infty 1_{\{|w/a+1/2|\le b\}}
+ (1+\sigma)(b+1/2)^{-2-\sigma}\,db.
+\tag{KP12.1}
+\]
+
+For one interval layer of height one and half-width \(b\), the desired
+reset rate in scaled variables is \(2b\), and the compensating reflection
+uses positive magnitudes \(u\in[|b-1/2|,b+1/2]\). Its cost contribution is
+
+\[
+\mathcal B_{a,b}g(z)=
+2b[g(z-a)-g(z)]
++\int_{|b-1/2|}^{b+1/2}[g(z+2au)-g(z)]du.
+\tag{KP12.2}
+\]
+
+Both marginal densities removed are the same even function: on \(w>0\)
+the indicator is \(1_{\{|w/a-1/2|\le b\}}\). The first-moment balance
+holds separately for each layer, because
+\(2\int_{|b-1/2|}^{b+1/2}u\,du=2b\). Any nonnegative subcollection of
+the layers in (KP12.1) therefore remains admissible. Its centered profile is
+still decreasing away from \(-a/2\), so reflection of the unmatched pieces
+works exactly as in KP8.
+
+One can start from the full selective-reflection control KP10.2 and replace
+only favorable layers by their reset couplings. The amount of the original
+reflection generator consumed by one layer is
+
+\[
+\frac{1}{2a}
+\int_{\max(0,a(1-2b))}^{a(1+2b)}
+   \min\{\delta_u g(z),0\}\,du.
+\]
+
+Thus the net incremental contribution, before the factor
+\(\lambda a^{-\sigma}\) and the layer weight, is
+
+\[
+\mathcal D_{a,b}g(z)=\mathcal B_{a,b}g(z)
+-\frac1{2a}\int_{\max(0,a(1-2b))}^{a(1+2b)}
+\min\{\delta_u g(z),0\}\,du.
+\tag{KP12.3}
+\]
+
+Retain a layer only if (KP12.3) is negative, and reflect the remaining common
+intensity on the original negative-second-difference set. The total common
+control is then the full selective-reflection term plus a sum or integral
+of nonpositive incremental terms. Negative \(a\) is handled by reflecting
+the reset and compensation; the consumed reflection term depends on
+\(|a|\). The unmatched \(|K_1-K_2|\) term is unchanged.
+
+For a finite, explicitly admissible implementation, choose
+\(0<b_1<\cdots<b_m\), put \(Q(b)=(b+1/2)^{-1-\sigma}\), and use weights
+\(\omega_j=Q(b_j)-Q(b_{j+1})\) for \(j<m\) and
+\(\omega_m=Q(b_m)\). Then
+\(\sum_j\omega_j1_{\{r\le b_j\}}\le Q(r)\) for every \(r\ge0\), by
+telescoping on each interval between consecutive \(b_j\)'s. Hence this
+step-profile overlap lies below the exact overlap everywhere, even before
+discarding any unfavorable layer. This avoids assuming that an arbitrary
+quadrature of (KP12.1) preserves the marginal density bound.
+
+`coupling_layer_probe.py` implements this finite family, with its actual
+nodes and quadrature settings saved in the output. Its integral evaluations
+are floating point and its sampled sign is not a continuum certificate.
+
+## KP13 — Finite cyclic coupling: rarer, larger compensation
+
+**Status: CHECKED algebra by the author; independent review requested.**
+Fix an integer \(k\ge2\) and \(a>0\). For each
+\(w\in[-a/2,a/2)\), put
+\[
+w_i=w+(i-(k-1)/2)a,\qquad i=0,\ldots,k-1,
+\]
+and use the cyclic pairs \((w_i,w_{i+1})\), with the last index understood
+modulo \(k\), each at density
+\[
+q_{k,a}(w)\,dw
+=\lambda\bigl(|w|+(k-1)a/2\bigr)^{-1-\sigma}\,dw.
+\tag{KP13.1}
+\]
+This density is the minimum of \(\lambda\nu(w_i)\) over the chain, since
+the largest \(|w_i|\) is \(|w|+(k-1)a/2\). The intervals traversed by the
+\(w_i\)'s are disjoint up to endpoints. Each marginal therefore removes
+the same density \(m_{k,a}\le\lambda\nu\), supported on
+\([-ka/2,ka/2]\). It is even: reflection sends \(w\) to \(-w\) and
+index \(i\) to \(k-1-i\). All removed marginal compensation terms cancel.
+
+There are \(k-1\) difference jumps \(-a\) and one difference jump
+\((k-1)a\), each at rate
+\[
+R_{k,a}
+=\frac{\lambda2^{1+\sigma}}{\sigma}|a|^{-\sigma}
+ \left[(k-1)^{-\sigma}-k^{-\sigma}\right].
+\tag{KP13.2}
+\]
+Thus its generator on a difference cost \(\psi\) is exactly
+\[
+R_{k,a}\left\{(k-1)[\psi(V-a)-\psi(V)]
+ +\psi(V+(k-1)a)-\psi(V)\right\}.
+\tag{KP13.3}
+\]
+The difference-jump first moment is zero term by term in \(w\).
+Negative \(a\) is obtained by reversing the orientation. Desired resets have
+relative frequency \((k-1)/k\), but their total rate decays as
+\(O(\lambda|a|^{-\sigma}k^{-\sigma})\) as \(k\to\infty\).
+Consequently this does not realize arbitrarily rare compensation at a fixed
+nonzero reset rate.
+
+As in KP10, the unused common intensity can be selectively reflected. Relative
+to full selective reflection, the incremental cost is KP13.3 minus
+\[
+\int_0^{ka/2}m_{k,a}(w)\min\{\delta_{2w}\psi(V),0\}\,dw.
+\tag{KP13.4}
+\]
+This subtraction is exact: it removes precisely the reflected mass replaced
+by the cycle. The remaining unmatched marginal difference is still
+\(|K_1-K_2|\), with the same extremal positive-part upper bound as KP6.
+
+`coupling_cycle_policy.py` optimizes the logarithmic angular sufficient
+inequality over a finite list of cycle lengths and reset sizes, selecting
+reflection on the remaining common mass. Its finite quadratures and sampled
+angular inequalities remain uncertified numerical diagnostics.
+
+## KP14 — Enlarged controls tested without a general-contrast sign
+
+**Status: IDEA / floating-point diagnostics only.** The monotone residual
+transport is proved separately in `coupling_transport.md` (CTM1–CTM4).
+For \(\sigma=1\), its unit-scale compensation measure is
+\(4[z(z+2)]^{-3/2}1_{z>0}dz\). The policy script's `quantile` option uses
+\(z=y^2\), followed by \(y=t/(1-t)\), and positive Gauss quadrature. With
+200 nodes its compensation first moment was
+\(4.000000000000015\), compared with the exact value 4. This diagnostic
+checks one quadrature moment; it is not an error bound for the cost integral.
+
+At \(\sigma=1,\Lambda/\lambda=2\), the following actual finite policy
+searches retained a positive sampled maximum. Each source JSON records the
+coefficients, nodes, iterations and settings:
+
+| Policy and cost family | Final sampled maximum |
+|---|---:|
+| Full asymmetric reset, selective leftover reflection, core radius 12 | 0.659978 |
+| Same, with KP11 tail column \(A=3\) | 0.659978 (tail coefficient zero) |
+| Same, radius 24, initial shift 6, tail column \(A=8\) | 0.625026 |
+| Monotone residual rank transport, core radius 12 | 0.814721 |
+| Finite cycles KP13, lengths 2,3,4,6,8,12,20,32 | 0.824328 |
+
+These are failures of the displayed discretized searches, not certified
+positive lower bounds on all policies or all costs. The interval-layer probe
+KP12, evaluated on the first row's fixed profile, retained sampled maximum
+0.720999 on its denser evaluation grid; it was not optimized over profiles.
+
+The scripts `coupling_log_policy.py` and `coupling_policy_probe.py` also allow
+larger angular ranges. The former uses cubic splines in
+\(u=\operatorname{arsinh}z\), so a finite grid can examine much larger
+\(|z|\) without forcing the profile to return to its exact tail at a small
+physical angle. This matters because CT1–CT2 in `coupling_tail.md` close
+only sufficiently large angles, with a cutoff potentially exponential in
+contrast. A failed small-core search does not cover that intervening region.
+
 ## Current next obligation
 
 Construct a quantitative multiscale feedback coupling which tolerates the

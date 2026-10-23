@@ -55,3 +55,44 @@ ISSUES: No material issue in the audited algebra. “Admissible coupling” here
 MOST_FRAGILE_STEP_RECONSTRUCTED: KP8's finite difference mean is zero despite possibly divergent individual first moments, by the clipped-identity argument above.
 
 SOURCE_AND_HYPOTHESIS_CHECKS: No external theorem is needed for the audited identities. The calculation uses only one-dimensional even jump densities, their stable lower and upper bounds, \(0<\sigma<2\), and the stated test-cost integrability.
+
+## Addendum: KP10 selective reflection
+
+CANDIDATE_VERSION: `coupling_probe.md`, Git blob `684abf1b6ebb919ce01d1d12b970b8494467e770`, section KP10 only. The prior KP6/KP8 audit retains its own frozen scope.
+
+VERDICT: NO_GAP_FOUND in the additional marginal/generator algebra. This addendum excludes the new numerical results and every continuum sign claim.
+
+For \(a,w>0\), the removed marginal \(m_a\) equals \(\lambda(a-w)^{-1-\sigma}\) when \(w<a/2\), and \(\lambda w^{-1-\sigma}\) when \(w\ge a/2\). Therefore KP10's remaining common density is exact. It is nonnegative and even, and is dominated by the actual remaining common intensity \(\min(K_1,K_2)-m_a\).
+
+Reflecting this density on the set \(S=\{w:\delta_{2w}\psi(V)<0\}\) preserves both marginal densities because \(S=-S\). The difference generator is
+\[
+\frac12\int_S\delta_{2w}\psi(V)\,[\lambda\nu(w)-m_a(w)]dw
+=\int_0^{a/2}\min(\delta_{2w}\psi(V),0)
+\lambda[w^{-1-\sigma}-(a-w)^{-1-\sigma}]dw.
+\]
+Substitution \(w=au/2\) yields exactly KP10.1, including the factor \(2^\sigma\). The even selected intensity makes each symmetrically truncated first-moment compensation zero. Its second-difference integral near zero is integrable because \(\delta_{2w}\psi(V)=O(w^2)\) and \(\sigma<2\), at the smooth off-origin states under consideration.
+
+For the full baseline, the identical calculation and substitution \(y=2w\) give \(\lambda2^{\sigma-1}\int\min(\delta_y\psi(V),0)|y|^{-1-\sigma}dy\), proving KP10.2. Remaining common intensity is synchronized, and unmatched intensity is retained; no marginal jump rate is discarded. The reflection set is chosen at the fixed base state when evaluating this generator, so its state dependence does not introduce an extra derivative term in the stated algebra.
+
+## Addendum: KP12 interval layers and KP13 finite cycles
+
+CANDIDATE_VERSION: `coupling_probe.md`, Git blob `979524cc04f23c0c8f989e2a86e20eae53a23672`, sections KP12 and KP13 only. This does not enlarge the earlier audit to intervening numerical sign results.
+
+VERDICT: NO_GAP_FOUND in the additional marginal, compensation, rate, and cost-subtraction identities. No global sign or target conclusion is checked.
+
+For KP12, in scaled coordinates,
+\(\max(|w/a|,|w/a+1|)=|w/a+1/2|+1/2\). Integrating \((1+\sigma)(b+1/2)^{-2-\sigma}\) from \(b=|w/a+1/2|\) to infinity yields the overlap exactly. For an interval layer centered at \(-1/2\), its reflected translate centered at \(+1/2\) exceeds it on the positive half-line precisely on \([|b-1/2|,b+1/2]\). Thus the layer's reset and compensation in KP12.2 have zero total first moment, since the latter interval has \(2\int u\,du=2b\), including both cases \(b\le1/2\) and \(b\ge1/2\).
+
+Each layer removes on positive increments the indicator of \([\max(0,1/2-b),1/2+b]\). Removing its contribution from selective reflection, and changing variable from positive increment \(w\) to difference increment \(u=2w\), gives exactly the factor \(1/(2a)\) and integration limits in KP12.3. Positive subcollections remain centered and decreasing away from the overlap midpoint; on each half-line the same branch supplies every layer's maximum, so summing layers also sums their removed marginal densities. The finite step weights telescope to \(Q(b_j)\) on each intervening interval and never exceed \(Q(r)\), including \(r<b_1\) and \(r>b_m\). Thus the claimed discretization preserves the marginal bound without relying on quadrature accuracy.
+
+For KP13, the \(i\)-th increment interval is \([(i-k/2)a,(i+1-k/2)a)\); these partition \([-ka/2,ka/2)\). At every fixed \(w\), the cycle is a permutation of the same \(k\) increments in both marginals, so the marginals are identical before any integration. Their density is at most the stable baseline because \(|w_i|\le |w|+(k-1)a/2\). Reflection \((w,i)\mapsto(-w,k-1-i)\) gives evenness up to null interval endpoints.
+
+Direct integration yields
+\[
+\int_{-a/2}^{a/2}\lambda(|w|+(k-1)a/2)^{-1-\sigma}dw
+=\frac{\lambda2^{1+\sigma}}{\sigma}a^{-\sigma}
+[(k-1)^{-\sigma}-k^{-\sigma}],
+\]
+which is KP13.2. The first \(k-1\) pairs change the difference by \(-a\), and the last changes it by \((k-1)a\); their sum is zero at each \(w\). This proves KP13.3 with no omitted drift. All these measures have finite mass and bounded increment support for each fixed \(k,a\), so no moment subtraction issue occurs. The mean value theorem gives \(R_{k,a}\asymp\lambda a^{-\sigma}k^{-1-\sigma}\) as \(k\to\infty\), hence the stated \(k^{-\sigma}\) decay of the total desired-reset rate.
+
+Finally, the even removed density \(m_{k,a}\) contributes \(\int_0^{ka/2}m_{k,a}(w)\min(\delta_{2w}\psi,0)dw\) to the original selective-reflection generator. Replacing exactly that mass by the cycle proves the subtraction KP13.4. The unused common mass and the unmatched \(|K_1-K_2|\) intensity remain accounted for.
