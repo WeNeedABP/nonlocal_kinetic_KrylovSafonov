@@ -1,0 +1,236 @@
+# Counterexample probes and exact scaling restrictions
+
+Status: no counterexample to the requested existence of some positive Hölder exponent has been obtained. The results below are elementary written calculations, self-checked by the counterexample-probe worker. They neither establish nor refute the full target.
+
+## CP1 — A necessary upper bound on any possible Euclidean exponent
+
+**CHECKED (written calculation).** For every fixed admissible \(d,s,\lambda,\Lambda\), an estimate of the target form is impossible with any \(\alpha>2s/(1+2s)\). This only excludes large exponents; the target allows smaller exponents.
+
+Choose \(\phi,\psi\in C_c^\infty(\mathbb R^d)\), with \(\phi(0)=0\), \(\phi(e_1)=1\), \(\psi(0)=1\), and \(\operatorname{supp}\psi\subset B_2\). For \(0<\varepsilon<1/4\), write
+\[
+\delta=\varepsilon^{1/(1+2s)},\qquad A=\delta^{2s},
+\qquad f_\varepsilon(t,x,v)=A\phi(x/\varepsilon)\psi(v/\delta).
+\]
+Use the fixed kernel
+\[
+K(t,x,v,v')=\lambda |v'-v|^{-d-2s}.
+\]
+It satisfies every target kernel assumption, for every permitted \(\Lambda\geq\lambda\). The functions \(f_\varepsilon\) are smooth and bounded on \(D\), including all velocities, and independent of time. Define \(h_\varepsilon=v\cdot\nabla_x f_\varepsilon-Lf_\varepsilon\); then they are classical solutions with this forcing.
+
+Let
+\[
+L_0\psi(y)=\operatorname{P.V.}\int_{\mathbb R^d}
+[\psi(y+w)-\psi(y)]|w|^{-d-2s}\,dw.
+\]
+Its uniform boundedness follows directly from evenness: on \(|w|<1\), the centered second difference is bounded by \(\|D^2\psi\|_\infty |w|^2\), and on \(|w|\geq1\), it is bounded by \(4\|\psi\|_\infty\). Both radial integrals are finite because \(0<s<1\).
+
+Changing variables in the absolutely convergent second-difference representation gives
+\[
+Lf_\varepsilon(t,x,v)=\lambda A\delta^{-2s}
+\phi(x/\varepsilon)L_0\psi(v/\delta)
+=\lambda\phi(x/\varepsilon)L_0\psi(v/\delta).
+\]
+Also
+\[
+v\cdot\nabla_x f_\varepsilon
+=\frac{A\delta}{\varepsilon}\,
+(v/\delta)\cdot\nabla\phi(x/\varepsilon)\psi(v/\delta).
+\]
+Here \(A\delta/\varepsilon=1\), and \(y\psi(y)\) is bounded. Consequently
+\[
+\|f_\varepsilon\|_{L^\infty(D)}\leq \|\phi\|_\infty\|\psi\|_\infty,\qquad
+\|h_\varepsilon\|_{L^\infty(Q)}\leq
+\|\nabla\phi\|_\infty\sup_y|y\psi(y)|
++\lambda\|\phi\|_\infty\|L_0\psi\|_\infty,
+\]
+uniformly in \(\varepsilon\).
+
+At \(t=3/4\), \(v=0\), and \(x=0,\varepsilon e_1\), both points lie in the target interior and their function-value difference equals \(A\). Therefore
+\[
+[f_\varepsilon]_{C^\alpha((1/2,1)\times B_{1/2}\times B_{1/2})}
+\geq \frac{A}{\varepsilon^\alpha}
+=\varepsilon^{2s/(1+2s)-\alpha}.
+\]
+This tends to infinity exactly when \(\alpha>2s/(1+2s)\), proving the claim.
+
+**Meaning for further work.** A proposed Euclidean exponent larger than this is falsified even for a constant isotropic kernel. A proof with smaller exponent survives this test.
+
+## CP2 — Why freely transported spatial plane waves fail as counterexamples
+
+**CHECKED (written calculation).** For the same constant kernel, define the positive finite constant
+\[
+c_{d,s,\lambda}=\lambda\int_{\mathbb R^d}(1-\cos w_1)|w|^{-d-2s}\,dw.
+\]
+Rotations and scaling give \(L(e^{i\eta\cdot v})=-c_{d,s,\lambda}|\eta|^{2s}e^{i\eta\cdot v}\). For \(k\in\mathbb R^d\),
+\[
+f_k(t,x,v)=
+\exp\left[-\frac{c_{d,s,\lambda}}{1+2s}|k|^{2s}t^{1+2s}\right]
+\cos(k\cdot x-tk\cdot v)
+\]
+is a bounded smooth homogeneous solution of \(Tf=Lf\). Indeed \(T(k\cdot x-tk\cdot v)=0\), and differentiation of the amplitude supplies precisely the velocity Fourier multiplier. On \(t\geq1/2\), its amplitude decays exponentially in \(|k|^{2s}\). This obstructs the naive idea that arbitrarily rapid initial spatial oscillations survive with order-one amplitude in the requested interior.
+
+The formula is a calculation for one family, not a general regularity result.
+
+## CP3 — Increment evenness does not supply divergence-form cancellation
+
+**CHECKED (written calculation).** In \(d=1\), assume \(\lambda<\Lambda\), let
+\[
+a(v)=\begin{cases}\lambda,&v\leq0,\\\Lambda,&v>0,\end{cases}
+\qquad K(v,v')=a(v)|v'-v|^{-1-2s}.
+\]
+The target evenness and ellipticity hold. For every \(v>0\),
+\[
+\int_{\mathbb R}[K(v,v')-K(v',v)]\,dv'
+=(\Lambda-\lambda)\int_{-\infty}^{0}(v-v')^{-1-2s}\,dv'
+=\frac{\Lambda-\lambda}{2s}v^{-2s}.
+\]
+For fixed \(v>0\), the integral is absolutely convergent since the coefficient difference vanishes near \(v'=v\); it is unbounded as \(v\downarrow0\). Thus the target assumptions alone do not imply a uniform zeroth-order cancellation bound for the transpose difference. Any use of a divergence-form theorem that assumes such a bound needs a separate argument or a restriction absent from the target.
+
+This is an obstruction to one proof interface, not a counterexample to the target.
+
+## Additional diagnostic and next concrete task
+
+For a separated profile \(f=A\phi(x/\varepsilon)\psi(v/\delta)\), keeping transport and collision forcing bounded imposes the competing scales \(A\delta/\varepsilon\lesssim1\) and \(A\delta^{-2s}\lesssim1\). Balancing them gives CP1. This dimensional observation alone does not exclude cancellation between the two terms, but the exact CP1 construction does not rely on their noncancellation.
+
+A more serious coefficient-designed counterexample would have to keep order-one oscillation across shrinking kinetic scales while maintaining the extremal inequalities. Pure sinusoidal phase functions cannot do this by simple sign-changing coefficient selection: for \(f=\sin(kx+\eta v)\), every increment-even nonnegative kernel gives \(Lf=-q(t,x,v,\eta)f\) with \(q\geq c\lambda|\eta|^{2s}\), so its action cannot arbitrarily match the transport term \(kv\cos(kx+\eta v)\). Producing a nonseparable family satisfying the required sign inequalities remains open in this probe.
+
+## CP4 — Exact no-go result for homogeneous single-phase families with arbitrary admissible kernels
+
+**CHECKED (written calculation).** Consider the restricted family
+\[
+f(t,x,v)=a(t)\sin(k\cdot x+\eta(t)\cdot v),
+\quad a(t)>0,\quad k\ne0,
+\]
+with \(a,\eta\) continuously differentiable. Suppose it solves \(Tf=Lf\) on the target \(Q\) for any admissible increment-even kernel, and \(|k|>\pi\). Then its amplitude at \(t\geq1/2\) is exponentially small in \(|k|^{2s}\), relative to its initial amplitude, uniformly over the kernel.
+
+Write \(\theta=k\cdot x+\eta(t)\cdot v\). Evenness gives the exact identity
+\[
+Lf=-a(t)\sin\theta\,q(t,x,v,\eta(t)),\qquad
+q=\int_{\mathbb R^d}[1-\cos(\eta\cdot w)]K(t,x,v,v+w)\,dw .
+\]
+The integral is absolutely convergent, and
+\[
+c_{d,s}\lambda|\eta|^{2s}\leq q\leq c_{d,s}\Lambda|\eta|^{2s},
+\quad
+c_{d,s}=\int_{\mathbb R^d}(1-\cos w_1)|w|^{-d-2s}\,dw>0.
+\]
+At each fixed \(t,v\in B_1\), varying \(x\in B_1\) ranges \(k\cdot x\) over an interval of length \(2|k|>2\pi\). Thus there are interior \(x\) with \(\sin\theta=0\), \(\cos\theta=\pm1\). Evaluating the PDE there yields
+\[
+a(t)(k+\eta'(t))\cdot v=0.
+\]
+Since this holds for every \(v\in B_1\), \(\eta'(t)=-k\), so \(\eta(t)=\eta_0-tk\).
+
+Likewise choose an interior \(x\) with \(\sin\theta=1\), \(\cos\theta=0\). The equation then yields
+\[
+a'(t)=-a(t)q(t,x,v,\eta_0-tk)
+\leq-c_{d,s}\lambda|\eta_0-tk|^{2s}a(t).
+\]
+Integrating gives
+\[
+a(t)\leq a(0)\exp\left[-c_{d,s}\lambda
+\int_0^t|\eta_0-rk|^{2s}\,dr\right].
+\]
+This is valid for \(a(0)>0\); otherwise integration can start at any positive time where \(a\) is positive and use the corresponding bound.
+
+For \(t\geq1/2\), put \(b=\eta_0\cdot k/|k|^2\). Orthogonal projection shows
+\[
+\int_0^{1/2}|\eta_0-rk|^{2s}\,dr
+\geq |k|^{2s}\int_0^{1/2}|b-r|^{2s}\,dr.
+\]
+The last integral is minimized at \(b=1/4\): for \(b\in(0,1/2)\), its derivative is \(b^{2s}-(1/2-b)^{2s}\), while outside the interval it is monotone toward it. Its minimum equals
+\[
+\frac{2(1/4)^{1+2s}}{1+2s}.
+\]
+Therefore
+\[
+a(t)\leq a(0)\exp\left[-\frac{2c_{d,s}\lambda}{1+2s}
+(1/4)^{1+2s}|k|^{2s}\right],\qquad t\geq1/2.
+\]
+
+This eliminates coefficient tailoring for homogeneous single affine Fourier phases. The kernel may depend arbitrarily on \(t,x,v,w\); its evenness is what prevents a phase-quadrature term in \(Lf\). Multiple or nonlinear phases are not covered.
+
+## CP5 — Why a uniformly available tiny velocity saddle cannot be assumed
+
+**IDEA / rejected implementation, with checked obstruction.** One tempting construction is to add a tiny high-frequency velocity saddle to a large spatial oscillation, then choose \(K\) so its positive and negative second differences balance any desired transport. A bounded periodic velocity perturbation always attains a velocity maximum. At such a point all centered second differences are nonpositive, and the upper extremal operator is strictly negative unless the velocity slice is constant. Hence the proposed saddle property cannot hold everywhere for a nonconstant periodic perturbation.
+
+A concrete nonperiodic-looking attempt in \(d=3\) is
+\[
+p_\delta(v)=a\,[v_2\sin(v_1/\delta)+v_3\cos(v_1/\delta)].
+\]
+Its local Hessian in the first coordinate and transverse plane has entries
+\[
+D^2p_\delta=
+\begin{pmatrix}
+-a\delta^{-2}(v_2\sin(v_1/\delta)+v_3\cos(v_1/\delta))
+&a\delta^{-1}\cos(v_1/\delta)&-a\delta^{-1}\sin(v_1/\delta)\\
+a\delta^{-1}\cos(v_1/\delta)&0&0\\
+-a\delta^{-1}\sin(v_1/\delta)&0&0
+\end{pmatrix}.
+\]
+Although the two nonzero eigenvalues have opposite signs, their magnitudes have ratio tending to zero like \(\delta^2\) whenever the transverse linear factor remains bounded away from zero. Thus even the local second-order analogue fails to provide a saddle with a fixed ellipticity ratio. This Hessian calculation is diagnostic only: it does not establish a nonlocal extremal bound.
+
+**Remaining counterexample obligation.** Find a genuinely nonseparable bounded family satisfying the full kinetic extremal sandwich at every point, with a modulus worse than every fixed positive power and fixed ellipticity constants. No such family has been produced. The single-phase and uniformly-available-periodic-saddle mechanisms have the explicit obstructions above.
+
+## CP6 — Stationary nonlinear phases also cannot retain amplitude at high spatial frequency
+
+**CHECKED (written proof, subject to ordinary smoothness needed for the displayed PV operators).** There are constants \(C,k_0\), depending only on \(d,s,\lambda,\Lambda\), with the following restricted-family property. Let
+\[
+f(x,v)=a\sin(k\cdot x+G(v)),\qquad a>0,\quad |k|\geq k_0,
+\]
+be a stationary classical solution in \(B_1\times B_1\) for an admissible target kernel and \(\|h\|_\infty=H\). Assume \(G\) is smooth, so all expressions below can be evaluated classically. Then
+\[
+a\leq C H/|k|.
+\]
+This rules out another class of coefficient-designed counterexamples; it does not control general superpositions or velocity-dependent amplitudes.
+
+Let \(U(v)=e^{iG(v)}\), and put
+\[
+E(v)=\int_{\mathbb R^d}[1-\cos(G(v+w)-G(v))]|w|^{-d-2s}\,dw.
+\]
+At each fixed \(v\in B_1\), choose \(x\in B_1\) such that \(k\cdot x+G(v)=\pi/2\) modulo \(2\pi\); this is possible for \(|k|>\pi\). At this point \(Tf=0\), and \(f(x,v+w)-f(x,v)=-a[1-\cos(G(v+w)-G(v))]\). Ellipticity and the equation therefore imply
+\[
+E(v)\leq H/(a\lambda).                                      \tag{6.1}
+\]
+If \(h\) is specified only by an essential bound, this argument can be performed through the extremal inequalities, which extend from almost every point to every point for these smooth profiles. At a phase maximum the upper extremal operator equals \(-a\lambda E(v)\). Equivalently, first use neighboring phase points and then the smooth-profile integral bounds and Fatou's lemma. Thus no exceptional values of a representative of \(h\) are used.
+
+The identity \(|U(v+w)-U(v)|^2=2[1-\cos(G(v+w)-G(v))]\) gives a pointwise fractional energy bound. For \(v,z\in B_1\), \(r=|v-z|>0\), integrate the elementary inequality
+\[
+|U(v)-U(z)|^2\leq2|U(v)-U(y)|^2+2|U(z)-U(y)|^2
+\]
+over \(y\in B_r(v)\). Each distance to \(v,z\) is at most \(2r\), so (6.1) implies
+\[
+|U(v)-U(z)|\leq C_d\,\sqrt{H/(a\lambda)}\,r^s.             \tag{6.2}
+\]
+Only \(v,z\) need lie in \(B_1\); the integration variable \(y\) may range outside because the energy integrals use all velocities.
+
+Write \(e=k/|k|\), choose \(v_0=e/4\), and choose \(x_0\in B_1\) so \(k\cdot x_0+G(v_0)=0\) modulo \(2\pi\). Let
+\[
+R=c\min\{1,(a\lambda/H)^{1/(2s)}\},
+\]
+where \(c>0\) is small enough that \(R<1/16\) and (6.2) gives
+\(\operatorname{Re}(e^{ik\cdot x_0}U(v))\geq1/2\) throughout \(B_R(v_0)\).
+When \(H=0\), (6.1) makes \(U\) constant, and the transport equation immediately contradicts \(a>0,k\ne0\); hence suppose \(H>0\).
+
+At the fixed position \(x_0\), let \(u(v)=f(x_0,v)\). In \(B_R(v_0)\),
+\[
+v\cdot\nabla_x f
+=a|k|(v\cdot e)\operatorname{Re}(e^{ik\cdot x_0}U(v))
+\geq a|k|/16.
+\]
+Hence \(Lu\geq a|k|/16-H\) there (or the corresponding lower requirement on the upper extremal operator if handling the essential bound). Globally \(|u|\leq a\).
+
+Choose a nonnegative smooth bump \(\chi\), supported in \(B_R(v_0)\), with \(\chi(v_0)=1\) and a fixed rescaled profile. Then \(u+4a\chi\) attains a global maximum at an interior point of \(B_R(v_0)\): its value at \(v_0\) is at least \(3a\), while it is at most \(a\) outside that ball. At this maximum,
+\[
+L(u+4a\chi)\leq0,\qquad L\chi\geq-C(d,s)\Lambda R^{-2s}.
+\]
+Combining gives
+\[
+a|k|/16-H\leq C(d,s)\Lambda aR^{-2s}
+\leq C(d,s,\lambda,\Lambda)(a+H).
+\]
+For \(|k|\) larger than a fixed threshold, absorb the \(Ca\) term to obtain \(a\leq CH/|k|\).
+
+**Scope warning.** The unit-modulus structure of \(U\) is essential in (6.1). Replacing \(a\) by a velocity-dependent amplitude introduces an additional radial term, so this calculation is not a proof for general spatial Fourier modes.
+
+
+
