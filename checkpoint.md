@@ -69,27 +69,37 @@ Interactive execution with actual tools and independent workers available. Obser
 
 ## CHECKED_RESULTS
 
-ER1: exact extremal sandwich and converse measurable-kernel realization for bounded smooth functions; extremal_reduction.md. ER2: exact Galilean/fractional scaling. ER3: smooth kernels with nonuniform transpose cancellation. CP1: any valid Euclidean exponent must be at most 2s/(1+2s); counterexample_probe.md. CP2: constant-kernel transported modes decay exponentially. CP3: a single admissible step coefficient has unbounded transpose cancellation. These are written calculations self-checked by their authors; independent review pending.
+ER1–ER3 and CP1–CP3: independently reviewed with NO_GAP_FOUND in partial_audit.md, within their stated smoothness scopes. ER1 is the exact extremal sandwich/converse realization; ER2 is kinetic scaling; ER3/CP3 exclude uniform transpose cancellation. CP1 forces any possible Euclidean exponent to satisfy alpha <= 2s/(1+2s), but does not exclude smaller exponents.
+
+NB1: positivity under the extra per-(t,x)-fiber abundance condition. NB2: the stated universal bounded-global oscillation contraction OS implies the exact target via a tail-safe clipping induction and Euclidean conversion. Independent partial audit found no gap in this conditional implication; OS is unproved.
+
+SE1, scalar_entropy.md: for scalar-increment coefficients a(t,x,v)|w|^{-d-2s}, an EXISTING weak probability solution of the forward equation has a uniform spacetime nonnegative entropy bound, from arbitrary initial probability. This is an auxiliary a-priori theorem, not process existence or the target. scalar_audit.md found no gap at the recorded frozen proof version; current introduction only records that status.
+
+DO1, dyadic_obstruction.md: the general jump-labelled posterior-variance closure fails. IM1–IM3, invariant_measure_probe.md: fixed ellipticity admits smooth finite-shell invariant laws with unbounded entropy and non-uniform integrability. invariant_audit.md found no gap. N8 in source_checks.md and FT1–FT2 in finite_time_nonconcentration.md strengthen this to forward spacetime concentration from the SAME bounded initial density, including a fixed compact real kinetic receiving region. finite_time_audit.md found no gap. These are forward-law obstructions, not counterexamples to backward Holder regularity.
+
+VS1–VS4, velocity_slab.md: written direct power/capped barriers yield uniform velocity-slab occupation and a deterministic slab-source estimate for the full kernel class. Independent audit is in progress. PH1–PH2, projected_hitting.md: written conditional projected-(t,x)-occupation-to-large-set-hitting implication and confinement; the required projected occupation modulus is unproved.
 
 ## CONDITIONAL_RESULTS_AND_OPEN_OBLIGATIONS
 
-Full estimate remains unresolved. Missing: uniform kinetic oscillation reduction for extremal inequalities, or a counterexample eliminating every positive exponent at fixed parameters. Available divergence-form theorems require additional cancellation. A newly inspected local second-order measurable-coefficient result does not directly apply to jumps.
+Full estimate remains unresolved. Missing: OS, a uniform kinetic oscillation reduction for the exact extremal class, or a counterexample eliminating every positive exponent at fixed parameters. The strongest active sufficient mechanism is a uniform stopped spacetime occupation modulus for the spatial projection (t,X_t), followed by PH1 and a complete growth/oscillation argument. The process statements also require existence/representation or a justified approximation argument. Slab occupation and pointwise Fourier decay alone have not supplied the required modulus. Available divergence-form theorems need extra cancellation, and inspected local second-order results do not directly cover jumps.
 
 ## ACTIVE_ROUTES
 
-Main route: derive a nonlocal kinetic measure-to-point/occupation lemma for the exact extremal class. Alternative: construct coefficient-designed high-frequency profiles satisfying the sandwich. Last result: explicit converse realizes every smooth sandwich profile by an admissible kernel.
+Main route: derive a spatially projected measure-to-point/occupation lemma from the full-class velocity-slab barriers and transport. Concrete last result: PH1 needs only projected (t,x) nonconcentration, not full joint forward-law nonconcentration. Velocity averaging must give a relative-measure or L1 compactness bound, not merely weak Fourier decay. Alternative: coefficient-designed profiles satisfying ER1, with explicit classical solutions and bounded forcing.
 
 ## REJECTED_OR_PARKED_ROUTES
 
-Naive divergence-form application fails the cancellation interface (ER3/CP3); freely transported constant-kernel plane waves are damped (CP2). Two forced jumps plus a small residual displacement gives open-set accessibility, not arbitrary-measurable-set hitting.
+Naive divergence-form application fails the cancellation interface (ER3/CP3); freely transported constant-kernel plane waves are damped (CP2). Two forced jumps plus a small residual displacement gives open-set accessibility, not arbitrary-measurable-set hitting. A uniform full joint forward entropy or occupation-modulus route is now REFUTED by FT1–FT2, even with common bounded initial data. It must not be revived without materially different assumptions or quantities. Scalar-increment entropy works because the same posterior coefficient is used for every jump; DO1 blocks that closure in general. The full forward obstruction does not refute the projected spacetime route.
 
 ## ARTIFACTS_AND_ACTUAL_WORKER_STATE
 
-checkpoint.md created first; launch_message.txt and procedure saved next. Research: extremal_reduction.md, counterexample_probe.md, source_checks.md (being extended), proof_route.md and nonlocal_bridge.md (workers developing). Actual workers: proof_route, counterexample_probe, theorem_interface, nonlocal_bridge. Only root edits this checkpoint and SUMMARY. Local .git placeholder prevents ordinary local git operations; GitHub API can commit an explicit task-file tree while preserving existing repository files.
+checkpoint.md was created first; launch_message.txt and the complete procedure were saved next. SUMMARY.md indexes all research Markdown with source hashes. First milestone was committed and pushed on main through the GitHub API: 1c127012e9d41ffb2caf4788d7b2730ae9a86d41. Later auxiliary results are being synchronized in the next milestone. The local placeholder prevents ordinary local git operations; API tree/commit/ref updates preserve untouched repository files and use an expected-head lease.
+
+Observed checkpoint update: 2026-10-23T12:48:43Z (observed shell clock). Actual active assignments: proof_route wrote velocity_slab; finite_time_audit reviews it after completing N8/FT audits; nonlocal_bridge checks projected hitting; theorem_interface investigates terminal spatial focusing; partial_audit investigates rigorous averaging. Other reviews and counterexample probes are completed. No whole-target candidate or whole-target audit exists.
 
 ## NEXT_ACTION
 
-Derive a uniform stopped occupation estimate for stable-like kinetic jump processes, testing the weighted entropy comparison at the exact shear directions. Success would supply the missing measure lemma; failure must identify a precise mathematical obstruction.
+Prove or disprove a uniform projected spacetime occupation modulus from velocity-slab nonconcentration plus the kinetic jump equation. Test a quantitative L1/Besov velocity-averaging argument on positive measure solutions, keeping the full jump-labelled coefficient class. Success must control arbitrary small (t,x) sets; pointwise Fourier decay is insufficient. In parallel audit the full-class slab barrier and the exact conditional hitting statement.
 
 ## ALTERNATIVE_ACTION
 

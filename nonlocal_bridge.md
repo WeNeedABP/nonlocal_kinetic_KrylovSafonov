@@ -324,3 +324,154 @@ lemma strong enough to imply OS. NB1 handles genuinely uniform fiber
 abundance, but the transfer from general spacetime measure remains absent.
 The conditional iteration is already complete and need not be rediscovered
 if that missing lemma is supplied.
+
+## NB3 — Coupling reset calculation and a failed homogeneous cost
+
+**Status: CHECKED calculations; unresolved coupling route.** The following
+tests a proposed new mechanism. It does not establish a coupling estimate.
+Put `a=2s`. Use `X=X_1-X_2` and `V=V_1-V_2`; a joint jump of the two velocity
+processes by `(w,w+d)` sends `V` to `V-d`. Thus choosing
+`d=V-phi(X)` resets the velocity difference exactly to `phi(X)`.
+
+### NB3.1 A reset sub-intensity and its compensator
+
+For `d!=0`, write `nu(w)=|w|^{-d_dim-a}`, where `d_dim` denotes the spatial
+dimension in this paragraph, and set, for example,
+
+\[
+q_d(w)=\lambda\min\{\nu(w),\nu(w+d)\}
+                 1_{\{|w+d/2|\leq |d|\}}.
+\tag{NB3.1}
+\]
+
+Both marginal sub-intensities are dominated by the given kernels:
+`q_d(w)<=lambda nu(w)<=K_1(w)` and
+`q_d(w'-d)<=lambda nu(w')<=K_2(w')`. Its finite total rate is
+
+\[
+R_d=\int q_d(w)\,dw=c_{d_{dim},a}\lambda |d|^{-a}>0.
+\]
+
+Reflection about `-d/2` preserves `q_d`, so its first moment is
+
+\[
+\int w q_d(w)\,dw=-\tfrac12 dR_d.
+\tag{NB3.2}
+\]
+
+All these integrals are finite: the minimum removes the singularities at
+`0,-d`, and the support is bounded. In particular this calculation is valid
+for every `0<a<2`, without appealing to a stable process's global first moment.
+
+The residual first marginal is `K_1-q_d`; the second is
+`K_2-q_d(.-d)`. They are generally **not even**. Consequently the paired
+reset cannot be treated as a free deterministic steering term plus two even
+stable residual operators.
+
+For example, if `|d|<2/3`, both paired increments have norm below one.
+For a differentiable test cost `Psi(X,V)`, the paired component in the
+usual compensated jump generator is exactly
+
+\[
+R_d\{\Psi(X,V-d)-\Psi(X,V)
+                  +\nabla_V\Psi(X,V)\cdot d\}.
+\tag{NB3.3}
+\]
+
+Equivalently, using uncompensated finite jumps displays a reset drift
+`-dR_d`; the two residuals together supply the opposite first-moment term
+`+dR_d`. This follows directly from (NB3.2) and evenness of the original
+kernels. Dropping that residual term creates a steering force not justified
+by the prescribed marginals.
+
+There is a drift-free alternative, but it resets only on one of two branches.
+Use `q_d/2` for the paired shift `+d` and `q_{-d}/2` for the paired shift
+`-d`. The total removed intensity in each marginal is even and still
+dominated by `lambda nu`. The paired part of the difference generator is
+
+\[
+\tfrac12R_d
+\{\Psi(X,V-d)+\Psi(X,V+d)-2\Psi(X,V)\}.
+\tag{NB3.4}
+\]
+
+The residual marginals are then even. A putative proof based on this
+alternative must control the second branch `V+d=2V-phi(X)` as well as the
+desired reset branch.
+
+### NB3.2 Small exponents do not by themselves dominate residual errors
+
+Let `F>0` at two distinct difference states with `X!=0`, and set `Psi=F^beta`.
+For a finite positive ratio `b=F(X,phi(X))/F(X,V)`,
+
+\[
+\Psi(X,\phi(X))-\Psi(X,V)
+ =F(X,V)^\beta\{\beta\log b+O(\beta^2)\}.
+\tag{NB3.5}
+\]
+
+Thus the useful reset term is also of order beta in that regime. Merely
+bounding the bad residual by `C beta` and sending beta to zero does not
+prove dominance. An actual coefficient comparison or angular Lyapunov
+construction is needed. When the ratio tends to zero with the state, the
+expansion is not uniform; that special regime requires a separate analysis.
+
+### NB3.3 Exact test of a natural tilted homogeneous cost in one dimension
+
+For `x>0`, set `p=1/(1+a)`, `r=x^p`, `z=v/r`, and try
+
+\[
+F(x,v)=r\sqrt{1+\eta(z+c)^2},\qquad \eta,c>0.
+\tag{NB3.6}
+\]
+
+This is homogeneous under `(x,v)->(ell^{1+a}x,ell v)` and is minimized
+over v at the desired steering velocity `v=-cr`.
+Writing `psi(z)=(1+eta(z+c)^2)^{beta/2}`, direct differentiation gives
+
+\[
+v\partial_x F^\beta
+ =p r^{\beta-a}z\{\beta\psi-z\psi'\}
+ =p\beta r^{\beta-a}\psi(z)z
+       \frac{1+\eta c(z+c)}{1+\eta(z+c)^2}.
+\tag{NB3.7}
+\]
+
+At `z=-c`, this is `-p beta c r^{beta-a}`, a favorable sign. At that
+velocity minimum an even stable residual of coefficient A contributes
+
+\[
+A r^{\beta-a}\eta^{a/2}J_a(\beta),\qquad
+J_a(\beta)=\int_{\mathbb R}
+((1+y^2)^{\beta/2}-1)|y|^{-1-a}\,dy>0
+\tag{NB3.8}
+\]
+
+for `0<beta<a`. Dominated convergence and an integration by parts show
+
+\[
+\lim_{\beta\downarrow0}\frac{J_a(\beta)}\beta
+=\tfrac12\int_{\mathbb R}\log(1+y^2)|y|^{-1-a}\,dy
+=\frac{\pi}{a\sin(\pi a/2)}.
+\tag{NB3.9}
+\]
+
+Consequently large c can beat a fixed residual bound **at the minimum**.
+This does not extend to all states. For fixed `v!=0` and `x->0+`,
+`|z|->infinity` and the expression in (NB3.7) is asymptotic to
+
+\[
+p\beta c\eta^{\beta/2}|v|^\beta r^{-a}>0,
+\tag{NB3.10}
+\]
+
+which diverges. The reset rate is of order `|v|^{-a}` in this regime;
+its finite-jump cost does not have this `r^{-a}` blow-up. Hence this natural
+cost cannot satisfy the desired global negative-generator inequality.
+It must be modified near the angular region `|v|>>|x|^{1/(1+a)}`, for
+example by an angular cutoff, before it can support a coupling argument.
+No such repaired global inequality is supplied here.
+
+The paired-intensity construction remains an available tool. The checked
+objections above reject an omitted-compensator argument and one particular
+cost, not all possible kinetic couplings.

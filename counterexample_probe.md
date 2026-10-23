@@ -232,5 +232,34 @@ For \(|k|\) larger than a fixed threshold, absorb the \(Ca\) term to obtain \(a\
 
 **Scope warning.** The unit-modulus structure of \(U\) is essential in (6.1). Replacing \(a\) by a velocity-dependent amplitude introduces an additional radial term, so this calculation is not a proof for general spatial Fourier modes.
 
+## CP7 — A convex-geometric reduction for a general single spatial Fourier mode
+
+**CHECKED (pointwise statement only).** Let \(F:\mathbb R^d\to\mathbb R^2\) be bounded and smooth, with the centered increments integrable against \(|w|^{-d-2s}dw\) at the base velocity \(v\). Interpret \(F\) as a complex amplitude, and consider
+\[
+f(x,v)=\operatorname{Re}(e^{ik\cdot x}F(v)).
+\]
+Assume \(|k|>\pi\). At each fixed \(v\), define the compact convex set
+\[
+Z_F(v)=\left\{\frac12\int_{\mathbb R^d}\delta_w^2F(v)\,a(w)|w|^{-d-2s}\,dw:
+a(w)=a(-w),\ \lambda\leq a\leq\Lambda\right\}\subset\mathbb R^2.
+\]
+The set is compact because the coefficient interval is weak-* compact for the finite measure
+\(|\delta_w^2F(v)||w|^{-d-2s}dw\), and the displayed integral is weak-* continuous. Convexity is immediate.
+
+The target extremal inequalities for a homogeneous stationary equation at all spatial phases are equivalent, at this fixed \(v\), to
+\[
+i(k\cdot v)F(v)\in Z_F(v).
+\]
+Indeed, the available \(x\in B_1\) cover every phase. For any unit vector \(e\in\mathbb R^2\), the extremal lower and upper values of \(e\cdot z\), \(z\in Z_F(v)\), are precisely the two nonlocal extremal operators applied to \(e\cdot F\). Requiring \(e\cdot i(k\cdot v)F(v)\) to lie between these two values for every \(e\) is exactly membership in \(Z_F(v)\), by finite-dimensional convex separation.
+
+With a forcing bound \(H\), the same reasoning gives
+\[
+\operatorname{dist}(i(k\cdot v)F(v),Z_F(v))\leq H.
+\]
+Thus allowing the kernel to depend on spatial phase does not enlarge the pointwise feasible complex diffusion vector for one Fourier mode. A mode-by-mode counterexample search may seek a common complex vector in this set rather than solve a separate scalar coefficient-design problem at every phase.
+
+**Unresolved interface.** This statement is pointwise in \(v\). Assembling the selected coefficients into one jointly measurable kernel would require a measurable-selection argument; that argument has not been invoked or supplied here. This reduction also does not apply to general superpositions, since different spatial modes interact through a shared phase-dependent kernel.
+
+
 
 

@@ -48,6 +48,12 @@ where a conditional expectation of k_t given Z_t=z remains in [λ,Λ]. Thus the 
 
 This has an entire family of coefficient measures indexed by w, instead of the finite matrix-valued measure in S3.
 
+## S4 — Auxiliary hypocoercive smoothing and LlogL
+
+**Status: CHECKED primary-source interface; local second-order scope only.** Amélie Loher, Connor Mooney, Clément Mouhot, Lukas Niebel, Luis Silvestre, Yuzhe Zhu, *An Aleksandrov estimate for kinetic equations with rough coefficients*, arXiv:2610.13921v1, 9 October 2026; [HTML](https://arxiv.org/html/2610.13921v1), Sections 2 and 7, equations (32)–(42).
+
+Section 2 explains that a uniform superlinear-integrability estimate for adjoint solutions, including LlogL, suffices for the nonconcentration step in a Harnack proof. Section 7 uses an auxiliary Gaussian smoothing flow with a cross-diffusion term. Its commutator with transport produces favorable position diffusion. Two positive matrix comparisons control both the smoothing entropy and the derivatives of the averaged coefficients. The source treats second-order velocity diffusion; it gives no direct result for the target kernel family. Its mechanism motivates N7 below, an independent nonlocal construction. The coefficient-energy comparison remains essential and must not be omitted.
+
 ## N2 — Unweighted Fourier comparison survives
 
 **Status: CHECKED direct proof.** For σ∈(0,2), there is cσ>0 such that for a,b∈R^d,
@@ -125,6 +131,286 @@ The A_u^0 term can combine with the actual operator by decreasing its coefficien
 
 Thus artificial extra smoothing adds a positive entropy-production term. Absorbing it requires a new estimate linking unsupported directions to velocity jumps and transport. For arbitrary weights and functions N3 already blocks the most direct fixed-time comparison. Replacing stable smoothing with anisotropic Gaussian smoothing also introduces a backward second-order operator, which the order-σ velocity operator does not directly dominate when σ<2.
 
+## N7 — A triangular spectral smoothing with a favorable transport commutator
+
+**Status: CHECKED Fourier and Lévy-measure calculations for smooth approximations.** This repairs the sign issue in N6 for a specially chosen auxiliary flow, but not yet its coefficient-energy issue. Let σ=2s, write z=(x,v) and dual variables (ξ,η), and normalize the symmetric stable measure ν(dw) so that its velocity generator has Fourier symbol −|η|^σ. Constants can be restored by multiplying λ,Λ by the fixed normalization factor. Define
+
+\[
+\psi_r(\xi,\eta)=|\eta-r\xi|^\sigma,\qquad
+\Phi_h=c\int_0^h(1-r/h)\psi_r\,dr,\quad 0<c<\lambda.
+\]
+
+The multiplier exp(−Φ_h) is a probability convolution kernel S_h, since Φ_h is an integral of stable characteristic exponents with nonnegative weights. Put A_r for the symmetric generator with Fourier symbol −ψ_r. Differentiating in h gives the auxiliary generator
+
+\[
+B_h=\frac c{h^2}\int_0^h r A_r\,dr,
+\qquad \partial_h S_h=B_hS_h.
+\]
+
+In Fourier variables v·∇x is −ξ·∇η. Hence, for T=∂t+v·∇x,
+
+\[
+S_h(Tg)=T(S_hg)-(\xi\cdot\nabla_\eta\Phi_h)(D)S_hg.
+\]
+
+The derivative is interpreted as a Fourier multiplier and can first be verified off η=rξ, then distributionally; |·|^σ is locally integrable with its first weak derivative. Integration by parts in r yields
+
+\[
+\xi\cdot\nabla_\eta\Phi_h
+=c\psi_0-\frac c h\int_0^h\psi_r\,dr.
+\]
+
+Consequently
+
+\[
+\lambda\psi_0-\xi\cdot\nabla_\eta\Phi_h
+=(\lambda-c)\psi_0+\frac c h\int_0^h\psi_r\,dr.
+\]
+
+Both terms on the right are positive characteristic exponents. Moreover the uniform-mixture Lévy measure c h^{-1}∫₀ʰν_rdr dominates the auxiliary measure c h^{-2}∫₀ʰrν_rdr, simply because r≤h. This is genuine measure domination, not only the Fourier comparison N2.
+
+To apply this to the adjoint problem, write the normalized kernel a(z,w)∈[λ,Λ] as c+b(z,w). For a nonnegative smooth adjoint density ρ satisfying Tρ=\(\frac12\int\delta_{(0,w)}(a(\cdot,w)\rho)\nu(dw)+F\), set p=S_hρ and b_h(z,w)=S_h(b(\cdot,w)ρ)/p. Then b_h∈[λ−c,Λ−c], and the exact flowed equation is
+
+\[
+Tp=\frac12\int\delta_{(0,w)}(b_h(\cdot,w)p)\,\nu(dw)
++\frac c h\int_0^h A_rp\,dr+S_hF.
+\]
+
+The stable baseline cA₀ and the transport commutator combine to create the extra positive mixture diffusion. Thus entropy dissipation of B_h is controlled by an actual diffusion term in the flowed equation. The unresolved term is the variation of b_h(z,w) along the original vertical jump (0,w). The auxiliary B_h has no mass on the vertical jump subspace itself. A two-solution variance identity under B_h controls variations along the averaged sheared directions, so an additional restricted-posterior comparison is needed.
+
+The scaling is correct: changing r=hτ gives Φ_h(ξ,η)=ch∫₀¹(1−τ)|η−hτξ|^σdτ. The characteristic scales are v∼h^{1/σ}, x∼h^{1+1/σ}. No coefficient regularity was used in these algebraic identities.
+
+### N7a — Exact two-direction path and the repaired minimum-weight estimate
+
+For r>0,
+
+\[
+(0,w)=L_r(2w)+L_{2r}(-w).
+\]
+
+The triangle inequality with the original one-sided weight p(z) introduces a shifted weight on the second segment; N3 blocks a generic comparison of that form. However the proof worker found a stronger usable identity for the *minimum endpoint weight*. If z₂=z₀+(0,w) and z₁=z₀+L_r(2w), then
+
+\[
+\min(p(z_0),p(z_2))|a(z_2)-a(z_0)|^2
+\le2p(z_0)|a(z_1)-a(z_0)|^2
++2p(z_2)|a(z_2)-a(z_1)|^2.
+\]
+
+Integrating and reversing the second edge removes the shifted weight. Average r∈[h/4,h/2] and change jump variables 2w→w in the first edge. For a single coefficient function a, independent of the jump label w, this proves
+
+\[
+\int\!\int\min(p(z),p(z+(0,w)))|a(z+(0,w))-a(z)|^2\,\nu(dw)dz
+\le\frac{32\,2^\sigma}{c}
+\int p(z)\int|a(z+u)-a(z)|^2\,\nu_{B_h}(du)dz.
+\]
+
+The constant displayed is a safe upper bound: on r∈[h/4,h], the density cr/h² of ν_B is at least c/(4h). No translation-ratio estimate or small/large-jump split is needed. The same pointwise path inequality holds for each a_w, but after changing w variables the coefficient labels remain w-dependent. Thus the full kernel family still needs control of a diagonal integral over infinitely many coefficient functions. The root worker has a separate dyadic-shell example showing that a universal bounded-variance estimate of that form fails for arbitrary priors. This is a failure of an auxiliary entropy estimate, not a target counterexample.
+
+### N7b — Kernel, scaling, and low-order justifications
+
+**Status: CHECKED direct estimates.** For every σ∈(0,2),
+
+\[
+\int_0^1(1-r)|\eta-r\xi|^\sigma dr
+\ge c_\sigma(|\eta|^\sigma+|\xi|^\sigma).
+\]
+
+For the η term restrict to [0,1/2], where the weight is at least 1/2, and use N2 after rescaling. For the ξ term project onto ξ/|ξ| and use
+\(\inf_\beta\int_0^{1/2}|\beta-r|^\sigma dr=2^{-2\sigma-1}/(\sigma+1)\).
+Combining these two bounds gives a positive cσ. Hence
+
+\[
+\Phi_h\ge c c_\sigma h(|\eta|^\sigma+h^\sigma|\xi|^\sigma).
+\]
+
+All polynomial frequency weights times exp(−Φ_h) are integrable. Fourier inversion therefore gives a smooth bounded density g_h, tending to zero at infinity. It is nonnegative with total mass one because exp(−Φ_h) is a Lévy characteristic function. Its scaling and supremum estimate are
+
+\[
+g_h(x,v)=h^{-d(1+2/\sigma)}g_1(h^{-1-1/\sigma}x,h^{-1/\sigma}v),
+\quad \|g_h\|_\infty\le C_{d,\sigma,c}h^{-d(1+2/\sigma)}.
+\]
+
+Thus, if ρ is a nonnegative finite measure of mass at most one, p_h=S_hρ has the same upper bound. In particular the source factor log₊||p_h||∞ is integrable over h∈(0,1]. If ρ is compactly supported, p_h tends uniformly to zero as |(x,v)|→∞. The derivative of the truncated entropy η(p)=(p logp−p+1)1_{p>1} is then compactly supported in (x,v) for each fixed h. Integrating its transport term does not require a finite first velocity moment, which is important when σ≤1.
+
+The commutator identity in N7 can be justified in tempered distributions: although ∇η|η−rξ|^σ may be singular for σ≤1, integration by parts in r gives the continuous multiplier cψ₀−(c/h)∫₀ʰψ_rdr. Apply it first to smooth compactly supported ρ and then test against compactly supported functions. The two-solution variance identity used by the scalar route is a Markov-convolution identity and can be justified by truncating the jump measure and passing to the nonnegative dissipation limit; it does not require first moments either.
+
+## S5 — Additional current nonlocal DGNM paper: pair symmetry excludes the full target
+
+The primary PDF *De Giorgi–Nash–Moser theory for kinetic equations with nonlocal diffusions*, F. Anceschi, G. Palatucci and M. Piccinini, retrieved 2026-10-23 at https://cvgmt.sns.it/media/doc/paper/6687/APP25_Nonlocal-kinetic-DGNM.pdf, assumes on page 1, immediately after equation (1.2), that the kernel is symmetric in its two velocity variables. Equation (1.3) supplies pointwise fractional ellipticity. Theorem 1.1 is a local L²–L∞ estimate with an Lᵖ velocity-tail term, and Theorem 1.5 supplies the paper's Harnack result under those standing assumptions. Pair symmetry is stronger than increment-evenness and is not implied by the target. Thus this source does not close the gap. Its discussion of failures of strong Harnack under insufficient tail control also does not refute the requested bounded-solution Hölder estimate.
+
+## S6 — A relative-measure Fourier route, with a decisive coefficient restriction
+
+Loher–Mooney–Mouhot, *Döblin–Fourier cancellation and kinetic Aleksandrov estimates*, arXiv2610.03083v2 (7 October 2026), https://arxiv.org/html/2610.03083v2, treats local second-order diffusion. Theorem 1.1 assumes coefficients independent of position, or autonomous coefficients in dimension one. Section 2.5 obtains a common measure dominated by two velocity marginals using parabolic Harnack; this measure is kernel-dependent, not a fixed multiple of Lebesgue measure. Sections 2.4–2.6 select two velocity tubes with opposite accumulated spatial Fourier phases, then cancel their common velocity marginal. Section 1.3 explains why the method requires the coefficient restriction and gives an obstruction to uniform spatial Fourier decay for general position-dependent coefficients.
+
+**Inference for the present task:** the relative-measure cancellation mechanism might survive adjoint concentration and could be investigated for position-independent nonlocal kernels. A jump version would still need controlled tube survival and an applicable nonlocal parabolic Harnack comparison. This does not furnish a theorem for arbitrary (t,x,v,w)-dependence, nor does the paper prove the target.
+
+## N8 — Finite-time adjoint entropy obstruction from bounded initial data
+
+**Status: CANDIDATE AUXILIARY RESULT; direct proof below, pending a second-worker audit.** This strengthens the invariant-measure construction in `invariant_measure_probe.md`; it does not refute the target Hölder estimate. Write σ=2s∈(0,2), assume λ<Λ, and use that file's notation a₀, ε, L₀, Lₙ, q, cσ and microscopic invariant probability π. The latter is smooth, unique and non-Haar, so δ=Ent(π|H)>0.
+
+For every fixed 0≤τ<T<∞ and every integer N, one can choose N disjoint shell frequencies so that the velocity process started from Haar probability H on the circle has laws μ_{N,t} satisfying
+
+\[
+\int_\tau^T\operatorname{Ent}(\mu_{N,t}\mid H)\,dt
+\ge \tfrac12 N(T-\tau)\delta.
+\tag{N8.1}
+\]
+
+All processes have exactly the same ellipticity constants. This is a bound on actual forward solutions from the fixed bounded initial density 1, not on arbitrary stationary initial data.
+
+### N8a — Spacetime two-scale limit
+
+Fix an old finite list of frequencies and let μ_{old,t} be its process law from H. Add the shell εcos(nv)Lₙ, where n tends to infinity through integers, and call the new laws μ_{n,t}. For k∈Z put m_n(t,k)=∫e^{ikv}dμ_{n,t}. Their forward Fourier equations are the time-dependent version of (6) in `invariant_measure_probe.md`:
+
+\[
+\partial_t m_n(t,k)=-a_0c_\sigma|k|^\sigma m_n(t,k)
+-\frac\varepsilon2\sum_{j\in\mathrm{old}}q_{n_j}(k)
+ [m_n(t,k+n_j)+m_n(t,k-n_j)]
+-\frac\varepsilon2q_n(k)[m_n(t,k+n)+m_n(t,k-n)].
+\tag{N8.2}
+\]
+
+For each fixed k these are uniformly bounded and equicontinuous on [0,T], because |m_n|≤1 and qₙ(k)≤Ck²n^{σ−2}→0. A diagonal Arzelà–Ascoli extraction gives uniform-in-time convergence of every fixed Fourier mode. The limit probability curve solves the old forward equation from H. Its uniqueness follows from the Feller semigroup and the trigonometric-polynomial core established in the invariant-measure file: extend the weak equation to the generator domain in graph norm, then test against the backward semigroup of a function in the domain of the generator squared. This proves μ_{n,t}⇀μ_{old,t} uniformly in t against every continuous spatial test function.
+
+Consider the finite spacetime measures
+
+\[
+\widetilde M_n(dt,dv,dy)=dt\,\mu_{n,t}(dv)\,
+\delta_{nv\bmod2\pi}(dy),\qquad t\in[\tau,T].
+\]
+
+They converge weakly to
+
+\[
+dt\,\mu_{\mathrm{old},t}(dv)\,\pi(dy).
+\tag{N8.3}
+\]
+
+To prove this, take any weakly convergent subsequence. Its (t,v) marginal is the measure just identified. Test (N8.2) at frequency k+ℓn, multiply by a smooth time cutoff compactly supported in (τ,T), integrate in time, and divide by n^σ. The time-derivative term tends to zero, as do all old-shell terms. The remaining terms give (13) of the invariant-measure file with an arbitrary time cutoff. Disintegrating with respect to dt μ_{old,t}(dv), and using countably many k,ℓ and a countable dense collection of time cutoffs, shows that almost every conditional y-measure annihilates the microscopic generator a₀L₀+εcos(y)L₁. Its uniqueness makes that measure π. Endpoint times have zero limiting mass, since every time marginal is exactly Lebesgue measure; thus interior cutoffs suffice even if τ=0.
+
+### N8b — Entropy increase
+
+Normalize time on [τ,T] by dt/(T−τ). Apply the relative-entropy variational inequality to a continuous real test Φ(t,v,nv) for the measure dt μ_{n,t}(dv)/(T−τ) against dt H(dv)/(T−τ). Its first term converges by (N8.3). Its exponential reference integral converges to the corresponding integral against dt H(dv)H(dy)/(T−τ): this follows first for temporal continuous functions times spatial trigonometric monomials, then by uniform approximation. Taking the supremum over Φ yields
+
+\[
+\liminf_{n\to\infty}\int_\tau^T
+ \operatorname{Ent}(\mu_{n,t}\mid H)\,dt
+\ge\int_\tau^T\operatorname{Ent}(\mu_{\mathrm{old},t}\mid H)\,dt
+ +(T-\tau)\delta.
+\tag{N8.4}
+\]
+
+For each finite frequency list the densities are bounded on each finite time interval. Indeed the adjoint generator is a₀L₀ plus a bounded operator on L¹ and L∞, namely the finite sum εL_{n_j}(cos(n_jv)·); the bounded-perturbation/Duhamel construction from initial density 1 gives an L∞ bound depending on that finite list. Positivity and conservation agree with the process construction. Thus the entropies above are finite; no uniform density bound is asserted. Start with the empty list, whose laws are H, and choose each successive frequency sufficiently large for an increase of at least (T−τ)δ/2. This proves (N8.1).
+
+### N8c — Transfer to Euclidean kinetic laws
+
+The same obstruction holds for full-space kinetic forward densities in dimension d=1, started from a fixed bounded, compactly supported probability density. Let V₀ and X₀ be independent and uniform on [0,2π), let V_t have the periodic velocity kernel from N8, and set X_t=X₀+∫₀ᵗV_rdr. For each finite list this process is defined by the same small-jump Lévy process plus accepted finite-rate large-jump proposals as in the invariant-measure file. The joint law has a density ρ_{N,t}: the constant stable kinetic semigroup, perturbed by the finite sum of bounded shell adjoint operators, acts on L¹∩L∞. For each fixed N and finite T its density stays bounded.
+
+The folded law of (X_t,V_t) modulo 2π is H_x⊗μ_{N,t}. Indeed conditional on the whole velocity path, X₀+∫₀ᵗV_rdr modulo 2π is Haar, independently of that path. The folded V-law is the circle process started from H.
+
+There is a uniform bound, independent of N, on E[sup_{t≤T}(|X_t|^p+|V_t|^p)] for any fixed 0<p<min(1,σ). To verify it, split V−V₀ into the compensated martingale of jumps |w|≤1 and the uncompensated jumps |w|>1. Increment-evenness gives zero truncated drift. The martingale has quadratic variation expectation at most TΛ∫_{|w|≤1}|w|²|w|^{-1−σ}dw; Doob's L² inequality bounds its p-moment. The expected sum of p-th powers of large jumps is at most TΛ∫_{|w|>1}|w|^p|w|^{-1−σ}dw<∞. Since p≤1, these estimates bound the supremum p-moment of V, and the definition of X bounds that of X.
+
+Let C_t∈Z² be the two integer cell indices. Their discrete Shannon entropy is uniformly bounded: compare their distribution with the normalized mass q(k) proportional to (1+|k|)^{-2-p/2}, and use the preceding moment bound to bound E[−log q(C_t)]. The differential/discrete entropy chain rule for folding therefore gives
+
+\[
+\int_{\mathbb R^2}\rho_{N,t}\log\rho_{N,t}\,dx\,dv
+\ge\operatorname{Ent}(\mu_{N,t}\mid H)-2\log(2\pi)-C_{T,p,\Lambda}.
+\tag{N8.5}
+\]
+
+The chain rule is legitimate here: each density is bounded and has a finite p-moment, which makes its positive and negative entropy parts finite. Equivalently, approximate by finitely many cells and use the uniform discrete entropy bound. Integrating (N8.5) and using (N8.1) proves unbounded finite-time Euclidean kinetic entropy from the same initial density (2π)^{-2}1_{[0,2π)^2}. Its initial entropy and supremum norm are fixed. The nonnegative entropy ∫ρlog₊ρ is at least the signed entropy, so it too is unbounded.
+
+**Scope warning.** N8 refutes a universal full-class adjoint LlogL estimate with a right side depending only on ellipticity, σ, time interval, mass, initial boundedness/entropy, and the uniform moment just controlled. It does not alone refute uniform integrability: diverging entropy can be carried by a vanishing amount of mass. It also does not contradict a theorem with extra localized boundary/source terms unless those terms are controlled for this construction. Most importantly, it does not refute Hölder continuity of backward solutions in their starting variables. Such regularity and concentration of forward laws in their receiving variables are distinct properties.
+
+## N9 — Independent audit of the stationary construction
+
+**Scope:** Sections IM1–5 of `invariant_measure_probe.md` at source hash `6a4cfb6507f71fc2a4edf9dae26f977c5edc2f65`, inspected by the theorem-interface worker after the independent counterexample worker wrote them. **Verdict: NO_GAP_FOUND within that auxiliary scope.** This is not a whole-target audit.
+
+The finite-shell kernel is nonnegative, increment-even and uniformly elliptic because the shells are disjoint. For the finite-shell generator, the truncated small-jump convolution generator has trigonometric polynomials as a core, justified by Fejér convolution in graph norm; the remaining operator is bounded on C(T). A positive constant periodized large-jump component gives a uniform reset, so invariant probability is unique. The Fourier bootstrap gives a smooth invariant density without needing ellipticity regularity theorems. In the two-scale limit the old frequency list is fixed, all old shell symbols are bounded, and the new low-frequency multiplier tends to zero because σ<2; these are exactly the quantifiers needed for the first marginal and conditional microscopic stationarity. The entropy argument correctly takes fixed continuous test functions before the limit and uses equidistribution of the reference Haar graph measures. It therefore avoids an invalid direct lower-semicontinuity statement with a fixed reference measure. The conclusion is unbounded entropy of invariant densities, not a target counterexample.
+
+## N10 — Exact terminal focusing of microscopic concentration into position
+
+**Status: CANDIDATE AUXILIARY RESULT; direct reduction below, dependent on FT1 in `finite_time_nonconcentration.md`.** For every σ∈(0,2) and 0<λ<Λ, there are globally admissible, time- and position-dependent kernels in dimension one, a fixed terminal time T₀=3/4, a fixed bounded compactly supported initial probability density, and spatial sets A_N in one fixed bounded interval with |A_N|→0, such that
+
+\[
+\mathbb P(X_{T_0}\in A_N)\ge\tfrac12.
+\tag{N10.1}
+\]
+
+This refutes uniform integrability of the *fixed-time spatial marginals* over the full kernel class. It does not refute an occupation estimate integrated in time, or the target backward Hölder estimate.
+
+### N10a — Kernel and exact time change
+
+Choose strict interior bounds λ<λ̄<Λ̄<Λ, and then δ∈(0,1/2) so small that
+
+\[
+(1-\delta)\bar\lambda\ge\lambda,
+\qquad(1+\delta)\bar\Lambda\le\Lambda.
+\]
+
+Let q₀=T₀^{1+σ}/(1+σ). Apply FT1 with ellipticity bounds λ̄,Λ̄ and the fixed microscopic time interval I=[(1−δ)q₀,(1+δ)q₀]. It supplies finite-shell coefficients b_N(y,u), even in u and periodic in y, and circle sets E_N with H(E_N)→0, such that the corresponding microscopic process Z, started from H, satisfies
+
+\[
+\frac1{|I|}\int_I\mathbb P(Z_q\in E_N)\,dq\longrightarrow1.
+\]
+
+For each N select q_N∈I with P(Z_{q_N}∈E_N) at least this average, and put c_N=q_N/q₀∈[1−δ,1+δ]. Define for 0≤t<T₀
+
+\[
+K_N(t,x,v,v+w)
+=c_N b_N\bigl(x+(T_0-t)v,(T_0-t)w\bigr)|w|^{-1-\sigma}.
+\tag{N10.2}
+\]
+
+For t≥T₀ define K_N=c_Na₀|w|^{-1−σ}, where a₀ is the baseline of b_N. The coefficient remains measurable, increment-even, and between λ and Λ. Its finite nonconstant shell list stays away from w=0 uniformly over t∈[0,T₀], since its smallest possible shell radius is 1/(n_{max}T₀). Thus the process is constructed from one constant small-jump Lévy process and accepted finite-rate large-jump proposals, exactly as before. The integrated perturbation rate is finite for each N. Its initial law below is fixed; only the kernel varies.
+
+Let dX_t=V_tdt and let V have this kernel. Set Y_t=X_t+(T₀−t)V_t. Between jumps the two drift terms cancel, and a velocity jump w gives a Y-jump (T₀−t)w. For any smooth periodic φ, the generator of Y alone is therefore
+
+\[
+\begin{aligned}
+&c_N\int[\varphi(Y+(T_0-t)w)-\varphi(Y)]
+ b_N(Y,(T_0-t)w)|w|^{-1-\sigma}dw\\
+&\hspace{18mm}=c_N(T_0-t)^\sigma\,\mathscr L_{b_N}\varphi(Y).
+\end{aligned}
+\tag{N10.3}
+\]
+
+For σ≥1 the formula is read in compensated/PV form; symmetry eliminates the drift introduced by changing the symmetric truncation radius. Consequently Y modulo 2π has exactly the microscopic law at time
+
+\[
+q(t)=c_N\int_0^t(T_0-r)^\sigma dr
+=\frac{c_N}{1+\sigma}
+ \bigl[T_0^{1+\sigma}-(T_0-t)^{1+\sigma}\bigr].
+\tag{N10.4}
+\]
+
+Choose X₀,V₀ independently uniform on [0,2π), independent of the jump noise. This is the same joint density (2π)^{-2}1_{[0,2π)^2} for every N. Conditional on V₀, the variable Y₀ modulo 2π is Haar, so the microscopic initial law in (N10.4) is exactly H. At t=T₀, Y_{T₀}=X_{T₀} and q(T₀)=q_N. Hence
+
+\[
+\mathbb P(X_{T_0}\bmod2\pi\in E_N)\longrightarrow1.
+\tag{N10.5}
+\]
+
+### N10b — Fixed compact receiving sets and density interpretation
+
+The uniform moment/tail estimates in N8c use only the upper kernel bound and increment-evenness, so they also hold for (N10.2). Choose R independent of N with P(|X_{T₀}|>R)≤1/4. Set
+
+\[
+A_N=\{x\in[-R,R]:x\bmod2\pi\in E_N\}.
+\]
+
+Then |A_N|≤C_RH(E_N)→0 and (N10.5) gives (N10.1) for all sufficiently large N. For each finite N the full kinetic density exists and is bounded on the finite time interval: the constant kinetic stable semigroup is perturbed by a time-dependent bounded shell adjoint operator, with a finite time-integrated L¹ and L∞ norm. The coefficients in the base variables are smooth for t<T₀; no uniform derivative bound is required or claimed. Thus (N10.1) is an obstruction for actual spatial density functions, not merely abstract singular measures.
+
+### N10c — What this does and does not say about projected spacetime occupation
+
+The focusing time in (N10.2) is fixed in advance. Away from it, Y_t=X_t+(T₀−t)V_t, so concentration of Y does not imply concentration of X after integrating out V. FT1 supplied only an averaged microscopic time statement; selection of q_N and the harmless factor c_N above are what turn it into the fixed-time conclusion. They do not supply a time interval of projected concentration with length bounded below independently of N.
+
+A first repeated-focusing test also fails at the scaling level. For a spatial oscillation of frequency n, a linear shear interval of duration ℓ has microscopic vertical frequency of order nℓ and relaxation time of order (nℓ)^{-σ}. To create order-one microscopic relaxation within one interval one needs n^σℓ^{1+σ} at least a fixed positive number, hence ℓ at least a constant times n^{-σ/(1+σ)}. For a velocity range of fixed macroscopic width, a purely spatial phase is retained only within a terminal layer of order n^{-1}. Its relative length is at most a constant times n^{-1/(1+σ)}, which vanishes. This is a diagnostic for that particular sawtooth/shear construction, not a theorem excluding more elaborate time-dependent kernels. The proposed projected-spacetime occupation estimate remains unproved and unrefuted here.
+
+### N10d — Precise scope of the published Fourier counterexample
+
+Section 1.3 of S6 uses a local adjoint density of the form u_N=g_{t+2}(v)+εsin(Nx)q_N'''(v), with rapidly decaying q_N. Integrating q_N''' over v gives zero. Therefore its spatial marginal is exactly uniform at every time: the example only obstructs decay of the *velocity-total-variation norm* of the spatial Fourier transform, not projected spacetime uniform integrability. N10 is a separate nonlocal focusing construction and has the narrower fixed-terminal-time limitation explained above.
+
 ## Exact unresolved bridge and next test
 
-**Status: IDEA / unresolved.** Prove an L^q spacetime density estimate, q>1 depending only on d,s,λ,Λ, for the kinetic jump process (or a deterministic dual analogue), without differentiating coefficients. S3 suggests testing an entropy inequality restricted to the smoothed posterior family a=(aμ)*p/(μ*p), where p is a kinetic stable smoothing kernel; N3 does not refute this restricted statement. One must also replace the Gaussian convolution-order step used for logarithmic telescoping, since N5 refutes its literal analogue. A successful new inequality could supply the occupation estimate required by a jump-process Krylov–Safonov argument. A weaker uniform LlogL bound would already give a small-set occupation modulus tending to zero, potentially sufficient for fixed-threshold oscillation reduction; that route is being investigated by the proof worker. Failure of a naive weighted comparison does not settle the target.
+The earlier proposal to prove a universal full-class adjoint LlogL (or L^q, q>1) bound is obstructed by N8, subject to its pending independent audit. A proof of the target must either use a more restricted localized adjoint estimate whose extra terms escape N8, use a reference measure adapted to the kernel, or obtain oscillation reduction without Lebesgue-relative adjoint density bounds. The scalar-increment subclass a(z)|w|^{-d−σ} remains compatible with the N7 entropy route; N8 depends essentially on assigning different base-variable oscillations to different jump shells. None of these auxiliary statements settles the target.
