@@ -2,6 +2,17 @@
 
 Date: 2026-10-23. Worker: `/root/theorem_interface`. Procedure and exact target read in full. This file records inspected source interfaces and independent calculations, not a resolution of the target.
 
+## Current audit ledger — supersedes historical candidate labels below
+
+The following audited byte spans are preserved unchanged so that their independent reviews remain tied to exact candidates. Historical phrases such as “pending a second-worker audit” inside those spans describe their submission state, not their current status.
+
+- **N8: NO_GAP_FOUND**, independent review in `finite_time_audit.md`. The exact span from `## N8 —` through immediately before `## N9 —` is 7864 bytes, Git blob `08b80cbf34838259706d6f3121e8ff560bf253a0`. It establishes a finite-time forward entropy obstruction from common bounded initial data. The displayed moment constant suppresses its fixed σ-dependence; the audit records this notational clarification.
+- **FT1–FT2: NO_GAP_FOUND**, addendum in `finite_time_audit.md`, reviewing `finite_time_nonconcentration.md` at Git blob `c61cb509a30b2a45da5fbd0838e5cfbb09bc8dc0`. This is the stronger forward spacetime non-uniform-integrability conclusion, with a fixed compact receiving box.
+- **N10.1–N10.5: NO_GAP_FOUND**, independent review in `focusing_audit.md`. The exact N10 span through immediately before N11 is 6055 bytes, Git blob `44d0fe0c8a010ef11947d7846560613621e8a0bb`. Its conclusion concerns spatial marginals at one common terminal time. The audit interprets the drift cancellation pathwise and the endpoint law as equality of measures. It does not audit N10d's external source attribution or assert spacetime projected concentration.
+- **S7/N13: NO_GAP_FOUND in the source interface and convolution reduction**, independently checked by the root worker against Hou–Zhang arXiv2410.18614v2, Theorem 1.1 and Remark 1.3, on 2026-10-23. The root opened the primary source and inspected its global derivative/density ratios and the nonnegative remainder Lévy exponent used here. This is a written mathematical check, not formal verification. The result concerns the auxiliary smoothing density, not a rough-coefficient transition density.
+
+None of these auxiliary audit verdicts establishes or refutes the exact backward Hölder target. The final unresolved-bridge paragraph uses their current scope.
+
 ## S1 — Imbert–Silvestre does not apply from the supplied hypotheses alone
 
 **Status: CHECKED source interface.** Primary source: Cyril Imbert and Luis Silvestre, *The weak Harnack inequality for the Boltzmann equation without cut-off*, arXiv:1608.07571v3, 21 February 2019; [PDF](https://arxiv.org/pdf/1608.07571), Section 1.1, Theorem 1.5, pp. 3–4 of the manuscript (published JEMS 22 (2020), 507–592).
@@ -240,9 +251,9 @@ The primary PDF *De Giorgi–Nash–Moser theory for kinetic equations with nonl
 
 ## S6 — A relative-measure Fourier route, with a decisive coefficient restriction
 
-Loher–Mooney–Mouhot, *Döblin–Fourier cancellation and kinetic Aleksandrov estimates*, arXiv2610.03083v2 (7 October 2026), https://arxiv.org/html/2610.03083v2, treats local second-order diffusion. Theorem 1.1 assumes coefficients independent of position, or autonomous coefficients in dimension one. Section 2.5 obtains a common measure dominated by two velocity marginals using parabolic Harnack; this measure is kernel-dependent, not a fixed multiple of Lebesgue measure. Sections 2.4–2.6 select two velocity tubes with opposite accumulated spatial Fourier phases, then cancel their common velocity marginal. Section 1.3 explains why the method requires the coefficient restriction and gives an obstruction to uniform spatial Fourier decay for general position-dependent coefficients.
+Loher–Mooney–Mouhot, *Döblin–Fourier cancellation and kinetic Aleksandrov estimates*, arXiv2610.03083v2 (7 October 2026), https://arxiv.org/html/2610.03083v2, treats local diffusion with restricted coefficients (Theorem 1.1). Sections 2.4–2.6 use opposite spatial phases and a kernel-dependent common minorant of velocity marginals. Section 1.3 obstructs that Fourier estimate for general position dependence; see N10d for its precise scope.
 
-**Inference for the present task:** the relative-measure cancellation mechanism might survive adjoint concentration and could be investigated for position-independent nonlocal kernels. A jump version would still need controlled tube survival and an applicable nonlocal parabolic Harnack comparison. This does not furnish a theorem for arbitrary (t,x,v,w)-dependence, nor does the paper prove the target.
+**Inference:** relative-measure cancellation might survive adjoint concentration for position-independent jump kernels, subject to proving tube survival and a nonlocal Harnack comparison. It does not currently cover arbitrary (t,x,v,w)-dependence.
 
 ## N8 — Finite-time adjoint entropy obstruction from bounded initial data
 
@@ -411,6 +422,112 @@ A first repeated-focusing test also fails at the scaling level. For a spatial os
 
 Section 1.3 of S6 uses a local adjoint density of the form u_N=g_{t+2}(v)+εsin(Nx)q_N'''(v), with rapidly decaying q_N. Integrating q_N''' over v gives zero. Therefore its spatial marginal is exactly uniform at every time: the example only obstructs decay of the *velocity-total-variation norm* of the spatial Fourier transform, not projected spacetime uniform integrability. N10 is a separate nonlocal focusing construction and has the narrower fixed-terminal-time limitation explained above.
 
+## N11 — Global velocity slab control does not by itself give projected spacetime uniform integrability
+
+**Status: CHECKED elementary auxiliary counterexample.** This tests an abstract averaging step, not the admissible diffusion equation. Choose a compact Lebesgue-null Cantor set C⊂[1,2] carrying a probability ν with ν([a−r,a+r])≤Cr^β for some β∈(0,1), all a∈R and 0<r≤1; the usual middle-thirds Cantor probability, translated into [1,2], has this property by counting the basic intervals at scale 3^{-k}.
+
+Let V have law ν and let X_t=tV. On any fixed interval [τ,T] with τ>0 the positive kinetic measure
+
+\[
+\mu(dt,dx,dv)=dt\,\delta_{tv}(dx)\nu(dv)
+\]
+
+solves (∂t+v∂x)μ=0 in the interior. It has bounded mass and every velocity moment, and its occupation in each fixed velocity slab is at most C(T−τ)r^β. Nevertheless its projected (t,x) measure is supported on
+
+\[
+E=\{(t,tv):\tau\le t\le T,\ v\in C\}.
+\]
+
+Each time slice tC has one-dimensional Lebesgue measure zero, so |E|=0 by Fubini. The projected measure has mass T−τ on E.
+
+There is also a smooth-density version of the same obstruction. For a nonnegative compactly supported smooth probability mollifier η_ε, set
+
+\[
+f_\varepsilon(t,x,v)=(\nu*\eta_\varepsilon)(v)\,
+\eta_\varepsilon(x-tv).
+\]
+
+Then f_ε≥0, ∫f_εdx dv=1, and (∂t+v∂x)f_ε=0 exactly. Their global velocity slab bounds are uniform in ε. For r≥ε this follows directly from the Frostman bound after enlarging the interval; for r<ε use ||ν*η_ε||∞≤Cε^{β−1} and rε^{β−1}≤r^β. On [τ,T] the projected measures converge weakly to the singular measure above. Consequently their projected densities cannot be uniformly integrable on their common compact support: uniform integrability would force every weak measure limit to be absolutely continuous.
+
+Thus positivity, a bounded transport source (even zero), velocity compactness, and global power-law nonconcentration in every fixed velocity slab do not suffice for the desired projected-spacetime averaging conclusion. The missing ingredient must use the actual positive lower diffusion bound, a stronger conditional nonconcentration estimate, or equivalent additional structure. The f_ε do not satisfy the target equation with a uniformly bounded forcing for an admissible elliptic kernel; no such assertion is made.
+
+## N12 — Projecting the auxiliary smoothing cancels its apparent spatial diffusion
+
+**Status: CHECKED Fourier calculation; no projected entropy estimate obtained.** Let m(x)=∫ρ(x,v)dv and let S_h be N7's triangular smoother. Its projected density is
+
+\[
+m_h=G_{a_h}*m,\qquad
+a_h=\frac{c h^{1+\sigma}}{(1+\sigma)(2+\sigma)},
+\]
+
+where G_a is the spatial stable density with multiplier exp(−a|ξ|^σ). Integrating the smoothed equation over velocity eliminates the collision term but leaves
+
+\[
+\partial_t m_h+\operatorname{div}_x J_h
+=d_h A_xm_h+\overline{S_hF},\qquad
+d_h=\frac{c h^\sigma}{1+\sigma},\quad
+A_x=-(-\Delta_x)^{\sigma/2}.
+\tag{N12.1}
+\]
+
+The apparent favorable diffusion in (N12.1) is exactly canceled by the cross part of its flux. Indeed, using Fourier convention exp(−i(x·ξ+v·η)),
+
+\[
+\nabla_\eta\Phi_h(\xi,0)
+=-d_h\xi|\xi|^{\sigma-2},
+\quad
+\widehat J_h
+=e^{-a_h|\xi|^\sigma}\widehat j
++i d_h\xi|\xi|^{\sigma-2}\widehat m_h,
+\]
+
+where j=∫vρdv when this moment exists. Consequently div(J_h−G_{a_h}*j)=d_hA_xm_h, and (N12.1) reduces to the convolution of the original continuity equation. For σ≤1 the displayed fluxes need not be absolutely integrable in velocity; interpret this calculation distributionally away from ξ=0, or first for data and regularizations with finite moments. The cancellation identity for the continuity equation is distributional and does not assert an unavailable first moment.
+
+Thus direct projection of the triangular-flow entropy does not retain its auxiliary spatial dissipation. The remaining entropy flux involves (G_{a_h}*j)·∇log m_h. No bound for that expression follows here from the velocity collision term. A projected entropy argument would need a further conditional-velocity estimate using the positive jump structure.
+
+## S7 — A source that does apply to the auxiliary smoothing kernel
+
+**Status: CHECKED primary-source interface.** Haojie Hou and Xicheng Zhang, *Heat kernel estimates for nonlocal kinetic operators*, [arXiv2410.18614v2](https://arxiv.org/html/2410.18614v2), 4 December 2024, Theorem 1.1 and Remark 1.3, establish global logarithmic gradient bounds for the kinetic density generated by a fixed Lévy kernel κ(w)|w|^{-d−σ}, with bounded positive κ and spherical first-moment cancellation. The coefficients are independent of the state and time; Remark 1.2 does not claim the general inhomogeneous extension. This source is used only for the constant reference density in N13.
+
+## N13 — Global logarithmic gradient and shift-ratio bounds for triangular smoothing
+
+**Status: CHECKED reduction to S7.** For N7's g_h, there is C=C(d,σ,c) such that
+
+\[
+|\nabla_xg_h|\le C h^{-1-1/\sigma}g_h,
+\qquad
+|\nabla_vg_h|\le C h^{-1/\sigma}g_h.
+\tag{N13.1}
+\]
+
+To prove this, split its characteristic exponent as
+
+\[
+\Phi_h(\xi,\eta)
+=\frac c2\int_0^{h/2}|\eta-r\xi|^\sigma dr+\Psi_h(\xi,\eta).
+\]
+
+The remainder Ψ_h is a Lévy exponent: its jump weights are c(1−r/h)−c/2 on [0,h/2] and c(1−r/h) on [h/2,h], both nonnegative. Let R_h be the probability with characteristic function exp(−Ψ_h). The first exponent is the characteristic exponent of the constant-intensity kinetic stable law at time h/2, reflected in x. Denote its strictly positive smooth density by k_h. S7 gives |∇x k_h|≤C h^{−1−1/σ}k_h and |∇v k_h|≤C h^{−1/σ}k_h. Since g_h=k_h*R_h, differentiation under the probability convolution transfers both inequalities, proving (N13.1). This step requires no time-dependent extension of S7.
+
+If μ is any nonzero finite positive measure, p_h=g_h*μ is strictly positive and satisfies the same differential bounds. Integration along a segment gives the global ratio
+
+\[
+e^{-C\mathfrak n_h(u)}
+\le\frac{p_h(z+u)}{p_h(z)}
+\le e^{C\mathfrak n_h(u)},
+\qquad
+\mathfrak n_h(u)=h^{-1-1/\sigma}|u_x|+h^{-1/\sigma}|u_v|.
+\tag{N13.2}
+\]
+
+In particular intrinsic shifts with |u_v|≤h^{1/σ} and |u_x|≤h^{1+1/σ} have a uniform density ratio, for every μ. The estimate is useful for short-jump weighted path comparisons. Its exponential right side is not integrable against large stable jumps, so it does not by itself resolve the full angular-coefficient entropy comparison.
+
+## S8 — Singular-axis support methods still need a nonconcentration seed
+
+**Status: CHECKED source interface; no transfer to the target.** Jamil Chaker, *Regularity of solutions to anisotropic nonlocal equations*, [arXiv1607.08135v3](https://arxiv.org/pdf/1607.08135), assumptions on manuscript p. 2, requires a bounded continuous invertible matrix field with bounded continuous inverse, and uniqueness of the martingale problem. Theorem 1.2 explicitly allows dependence on its modulus of continuity. Theorem 3.5 and Corollary 3.6 provide path-tube and interior-rectangle hitting. Theorem 3.8's subsequent measurable-set covering argument starts with a positive large-measure hitting seed; a tube statement alone is not that seed for the present class.
+
+The precise earlier mechanism is visible in Richard Bass and Zhen-Qing Chen, *Regularity of harmonic functions for a class of singular stable-like processes*, [arXiv0904.3518v1](https://arxiv.org/html/0904.3518v1). Proposition 2.2 requires small oscillation of the matrix field and establishes a stopped occupation bound by C|E|^{1/p₀}. Its proof freezes the generator, controls the perturbation-resolvent norm, and sums a Neumann series. Theorem 2.9 explicitly uses this proposition as well as the support theorem. Therefore this singular-axis proof does not remove the nonconcentration obligation; it obtains it perturbatively under continuity. Our sheared jump planes rotate in time and jointly span phase space, but importing their geometric support argument leaves the same unproved arbitrary-measurable-set seed. No failure of either cited theorem is asserted.
+
 ## Exact unresolved bridge and next test
 
-The earlier proposal to prove a universal full-class adjoint LlogL (or L^q, q>1) bound is obstructed by N8, subject to its pending independent audit. A proof of the target must either use a more restricted localized adjoint estimate whose extra terms escape N8, use a reference measure adapted to the kernel, or obtain oscillation reduction without Lebesgue-relative adjoint density bounds. The scalar-increment subclass a(z)|w|^{-d−σ} remains compatible with the N7 entropy route; N8 depends essentially on assigning different base-variable oscillations to different jump shells. None of these auxiliary statements settles the target.
+The earlier proposal to prove a universal full-class adjoint LlogL (or L^q, q>1) bound is obstructed by the independently audited N8; FT1–FT2 additionally obstruct uniform integrability of the full forward spacetime laws in their stated fixed-data scope. A proof of the target must either use a more restricted localized adjoint estimate whose extra terms escape these constructions, use a reference measure adapted to the kernel, or obtain oscillation reduction without full-joint Lebesgue-relative adjoint bounds. N10 also excludes uniform integrability of fixed-terminal-time spatial marginals, but leaves projected spacetime occupation unresolved. The scalar-increment subclass a(z)|w|^{-d−σ} remains compatible with the N7 entropy route; N8 depends essentially on assigning different base-variable oscillations to different jump shells. None of these auxiliary statements settles the target.

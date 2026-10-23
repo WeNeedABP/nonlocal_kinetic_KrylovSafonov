@@ -1,0 +1,47 @@
+[
+  {
+    "source": "coupling_policy_sigma1_ratio1.1_init2_dense4_asymmetric.json",
+    "status": "UNCERTIFIED_DENSER_ASYMMETRIC_RECHECK",
+    "sigma": 1.0,
+    "ratio": 1.1,
+    "z_count": 2413,
+    "quadrature_order": 250,
+    "residual_nodes": 4000,
+    "mass_error": 8.881784197001252e-16,
+    "first_moment_error": 8.881784197001252e-16,
+    "beta_results": {
+      "0.0": {
+        "max_generator": -0.02013137275858657,
+        "z": 1300.0,
+        "transport": 0.0,
+        "controlled": -0.020266966138476734,
+        "residual": 0.00013559337989016304,
+        "reset": 1301.0
+      },
+      "0.001": {
+        "max_generator": -0.02005406199917997,
+        "z": 1300.0,
+        "transport": 0.0,
+        "controlled": -0.02018981415304498,
+        "residual": 0.00013575215386501006,
+        "reset": 1301.0
+      },
+      "0.01": {
+        "max_generator": -0.019374091808149863,
+        "z": 1300.0,
+        "transport": 0.0,
+        "controlled": -0.01951128716447566,
+        "residual": 0.00013719535632579778,
+        "reset": 1301.0
+      },
+      "0.05": {
+        "max_generator": -0.016668060293053375,
+        "z": 1300.0,
+        "transport": 0.0,
+        "controlled": -0.016812003747048623,
+        "residual": 0.00014394345399524876,
+        "reset": 1301.0
+      }
+    }
+  }
+]

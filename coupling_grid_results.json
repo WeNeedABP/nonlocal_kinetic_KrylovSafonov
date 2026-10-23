@@ -1,0 +1,154 @@
+{
+  "status": "UNCERTIFIED_NUMERICAL_PROBE",
+  "formula": "KP6 logarithmic beta->0 inequality; lambda normalized to 1",
+  "grid": {
+    "sigma": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "ratio": [
+      1.0,
+      2.0,
+      10.0
+    ],
+    "c": [
+      0.25,
+      1.0,
+      4.0,
+      16.0
+    ],
+    "eta": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "mscale": [
+      1.25,
+      2.0,
+      4.0
+    ],
+    "z_central": 181,
+    "w_log": 1800,
+    "reset_log": 800
+  },
+  "best_per_group": [
+    {
+      "sigma": 0.5,
+      "ratio": 1.0,
+      "c": 0.25,
+      "eta": 1.0,
+      "mscale": 2.0,
+      "max_generator": 0.31472976143972525,
+      "worst_z": 0.7777777777777777,
+      "transport": 0.31694809255784867,
+      "reset_gain": -0.0022183311181233974,
+      "residual": 0.0,
+      "min_generator": -1.4770870569693186
+    },
+    {
+      "sigma": 0.5,
+      "ratio": 2.0,
+      "c": 1.0,
+      "eta": 1.0,
+      "mscale": 4.0,
+      "max_generator": 8.221846689033605,
+      "worst_z": -1.0,
+      "transport": -0.6666666666666666,
+      "reset_gain": 0.0,
+      "residual": 8.88851335570027,
+      "min_generator": -0.27610370106982407
+    },
+    {
+      "sigma": 0.5,
+      "ratio": 10.0,
+      "c": 1.0,
+      "eta": 0.1,
+      "mscale": 4.0,
+      "max_generator": 56.619221213625366,
+      "worst_z": -0.8888888888888875,
+      "transport": -0.5984381422112609,
+      "reset_gain": 0.0,
+      "residual": 57.21765935583662,
+      "min_generator": 0.17092860897278683
+    },
+    {
+      "sigma": 1.0,
+      "ratio": 1.0,
+      "c": 0.25,
+      "eta": 1.0,
+      "mscale": 4.0,
+      "max_generator": 0.2342681306489003,
+      "worst_z": 0.7777777777777768,
+      "transport": 0.23771106941838635,
+      "reset_gain": -0.0034429387694860474,
+      "residual": 0.0,
+      "min_generator": -0.41737400213549886
+    },
+    {
+      "sigma": 1.0,
+      "ratio": 2.0,
+      "c": 1.0,
+      "eta": 1.0,
+      "mscale": 4.0,
+      "max_generator": 2.642495420190453,
+      "worst_z": -1.0,
+      "transport": -0.5,
+      "reset_gain": 0.0,
+      "residual": 3.142495420190453,
+      "min_generator": -0.1721819678920375
+    },
+    {
+      "sigma": 1.0,
+      "ratio": 10.0,
+      "c": 0.25,
+      "eta": 0.1,
+      "mscale": 4.0,
+      "max_generator": 16.17314283114849,
+      "worst_z": -6.222222222222222,
+      "transport": 5.940910988700512,
+      "reset_gain": 0.0,
+      "residual": 10.232231842447979,
+      "min_generator": -7.704354290990895
+    },
+    {
+      "sigma": 1.5,
+      "ratio": 1.0,
+      "c": 0.25,
+      "eta": 1.0,
+      "mscale": 4.0,
+      "max_generator": 0.29684234800456955,
+      "worst_z": 7.555555555555554,
+      "transport": 0.4188346870057494,
+      "reset_gain": -0.12199233900117985,
+      "residual": 0.0,
+      "min_generator": -0.31033774654916074
+    },
+    {
+      "sigma": 1.5,
+      "ratio": 2.0,
+      "c": 1.0,
+      "eta": 1.0,
+      "mscale": 4.0,
+      "max_generator": 2.5602106177915145,
+      "worst_z": -1.0,
+      "transport": -0.4,
+      "reset_gain": 0.0,
+      "residual": 2.9602106177915144,
+      "min_generator": -0.058155889127274055
+    },
+    {
+      "sigma": 1.5,
+      "ratio": 10.0,
+      "c": 0.25,
+      "eta": 0.1,
+      "mscale": 4.0,
+      "max_generator": 12.88936410239528,
+      "worst_z": -6.111111111111111,
+      "transport": 4.06665515162518,
+      "reset_gain": 0.0,
+      "residual": 8.822708950770101,
+      "min_generator": -7.771234297621841
+    }
+  ]
+}

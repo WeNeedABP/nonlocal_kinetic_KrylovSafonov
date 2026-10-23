@@ -1,0 +1,50 @@
+[
+  {
+    "source": "coupling_policy_sigma1_ratio1.json",
+    "status": "UNCERTIFIED_DENSER_RECHECK",
+    "sigma": 1.0,
+    "ratio": 1.0,
+    "z_count": 2007,
+    "reset_count": 2200,
+    "quadrature_count": 3000,
+    "worst": {
+      "max_generator": 2.124342252669848,
+      "z": 1.1049999999999986,
+      "transport": 6.437878131521262,
+      "reset": -4.313535878851414,
+      "residual": 0.0
+    }
+  },
+  {
+    "source": "coupling_policy_sigma1_ratio1.1_init2.json",
+    "status": "UNCERTIFIED_DENSER_RECHECK",
+    "sigma": 1.0,
+    "ratio": 1.1,
+    "z_count": 2007,
+    "reset_count": 2200,
+    "quadrature_count": 3000,
+    "worst": {
+      "max_generator": 0.08069976478284152,
+      "z": -1.4299999999999997,
+      "transport": -0.1412173709526926,
+      "reset": 0.0,
+      "residual": 0.22191713573553412
+    }
+  },
+  {
+    "source": "coupling_policy_sigma1_ratio2.json",
+    "status": "UNCERTIFIED_DENSER_RECHECK",
+    "sigma": 1.0,
+    "ratio": 2.0,
+    "z_count": 2007,
+    "reset_count": 2200,
+    "quadrature_count": 3000,
+    "worst": {
+      "max_generator": 0.9892751240460398,
+      "z": -12.129,
+      "transport": 1.092337711319126,
+      "reset": -0.25126219810361133,
+      "residual": 0.14819961083052519
+    }
+  }
+]

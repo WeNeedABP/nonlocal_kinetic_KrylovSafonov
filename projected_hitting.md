@@ -7,7 +7,9 @@ The process statements assume that a process with the indicated compensator
 already exists. They do not construct a process for a merely measurable
 kernel or prove a stochastic representation of the target's solution.
 
-Write `sigma=2s`. Let `V_t` be a cadlag pure-jump process whose predictable
+Write `sigma=2s`. Let `V_t` be a cadlag pure-jump semimartingale, with zero
+continuous local-martingale covariance and zero compensated velocity drift
+under symmetric truncation, whose predictable
 jump compensator, before the stated exit time, is
 
 \[

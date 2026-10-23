@@ -127,7 +127,7 @@ multiple of \(1+|v|\). On small increments use the Hessian bound
 bounded by a constant times \((1+|v|)^{q-\sigma}\leq1\).
 Localization and Dynkin's formula yield
 \[
- \mathbb E\psi_q(V_\tau)\leq\psi_q(V_0)+CT. \tag{VS3.2}
+ \mathbb E\psi_q(V_\tau)\leq\mathbb E\psi_q(V_0)+CT. \tag{VS3.2}
 \]
 Choose \(q\in(p,\sigma)\) as well. The resulting higher moment provides
 uniform integrability for \(\phi_r(e\cdot V_{\tau_n}-a)\) when the process
