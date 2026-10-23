@@ -1,6 +1,6 @@
 # Research checkpoint
 
-PROJECT_STATE_AND_TARGET_VERSION: Active research, target v1, UNRESOLVED. Several proper-subclass theorems are independently checked. No full-target candidate exists.
+PROJECT_STATE_AND_TARGET_VERSION: OUTCOME: RESEARCH CHECKPOINT; target v1, UNRESOLVED; original execution window ended. Several proper-subclass theorems are independently checked. No full-target candidate exists.
 
 REPOSITORY: /workspace/scratch/b282e7b5b8aa; GitHub lukasniebel/nonlocal_kinetic_KrylovSafonov, branch main. GIT_SYNC COMMIT_AND_PUSH. The local .git is a read-only placeholder, so authorized commits and pushes use the GitHub tree/commit/ref API with an expected-head lease, preserving untouched files.
 
@@ -65,7 +65,7 @@ Establish the displayed Euclidean interior Holder estimate for every stated kern
 
 ## EXECUTION
 
-Genuine interactive execution with tools and separate workers. Observed start 2026-10-23T12:11:42Z; original authorized three-hour deadline 2026-10-23T15:11:42Z. Recovery did not renew this budget. Last observed checkpoint update: 2026-10-23T15:05:06Z. No background continuation is assumed. The final actual boundary and synchronization state will be recorded before handoff.
+Genuine interactive execution with tools and separate workers. Observed start 2026-10-23T12:11:42Z; original authorized three-hour deadline 2026-10-23T15:11:42Z. Recovery did not renew this budget. Actual closing checkpoint clock: 2026-10-23T15:12:02Z. The original deadline has passed; mathematical research is stopped and only final persistence/verification remains. No background continuation is running or scheduled.
 
 ## CHECKED_RESULTS
 
@@ -85,7 +85,7 @@ LB2–LB4 in local_nonlocal_barrier.md are independently checked: bounded local 
 
 ## CONDITIONAL_RESULTS_AND_OPEN_OBLIGATIONS
 
-The unrestricted target remains unresolved in every dimension considered, including d=2 and d=3. A sufficient remaining task is uniform PO for the explicit cutoff processes, with a modulus independent of cutoff and radial complexity. Alternative sufficient tasks are actual two-law spatial overlap plus RV6, or direct uniform oscillation reduction OS. Failure of PO alone would not refute the target. A valid disproof still needs a bounded classical family defeating every positive Holder exponent at one fixed tuple.
+The unrestricted target remains unresolved in every dimension considered, including d=2 and d=3. A sufficient remaining task is uniform PO for the explicit cutoff processes, with a modulus independent of cutoff and radial complexity. Alternative sufficient tasks are actual two-law spatial overlap together with RV6's full-rate identity and local-exit interfaces, or direct uniform oscillation reduction OS. Failure of PO alone would not refute the target. A valid disproof still needs a bounded classical family defeating every positive Holder exponent at one fixed tuple.
 
 RF1–RF5 in radial_factorization.md give a further independently checked partial theorem: a summable expansion k(z,r theta)=sum b_j(r,theta)a_j(z,theta) gives entropy and Holder with constants additionally depending on L=sum ||b_j||_infinity ||a_j||_infinity. radial_factorization_audit.md found NO_GAP_FOUND at frozen proof 12f24ca31b5dd78906847859929439b9b3039508. The Hadamard-block calculation in factorization_norm_probe.md, independently checked in factorization_norm_audit.md, shows that even the minimum possible L is unbounded at fixed strict ellipticity contrast. Re-representing arbitrary kernels therefore cannot remove this extra parameter.
 
@@ -105,9 +105,9 @@ Do not restart naive divergence-form cancellation, joint forward entropy, fixed-
 
 The exact target was saved first in checkpoint.md, and the filled launch in launch_message.txt. The procedure mathematical_research_goal.md was read completely and remains blob 64805277286a091ae28f0cbea6b485e5fb8ce8d3. SUMMARY.md indexes every research Markdown with final-source hashes; consult it first on recovery.
 
-Successful main-branch API pushes: 1c127012e9d41ffb2caf4788d7b2730ae9a86d41; d7d24919732010c5fb8b16eff686b005b96795c2; 6fb6645eae450d999397546bf6ee25ffbf6a792e; 532e095df9a30fbd6af9360273c631e741e0de68; latest 993bb10a0306441d4dc84bbab5386294c80cc35b (observed 14:42:47Z), tree e2bc25fba541ce3247d362714e2ef72ced964f55. New partial proofs and audits await the final milestone sync. No whole-target audit_packet exists because no complete whole-target candidate exists.
+Successful main-branch API pushes: 1c127012e9d41ffb2caf4788d7b2730ae9a86d41; d7d24919732010c5fb8b16eff686b005b96795c2; 6fb6645eae450d999397546bf6ee25ffbf6a792e; 532e095df9a30fbd6af9360273c631e741e0de68; 993bb10a0306441d4dc84bbab5386294c80cc35b (observed 14:42:47Z); latest proof milestone 9f7c677179e30d006ae52dbe5964f0245c92bbc6 (observed 15:07:45Z), tree d10d8a503699a46ff7c667a8fdb1fec8a1008cd9. Remote main was independently verified at that commit. All new partial proofs and audits are pushed. Full-file tree verification identified two older notes whose final local versions are included with this closing checkpoint in the final leased update; the final closing commit is identified in the handoff response. No whole-target audit_packet exists because no complete whole-target candidate exists.
 
-Current workers are finalizing scoped audits and freezing notes before the original deadline. No unattended continuation is scheduled. Final timing and worker state will replace this active paragraph at the actual boundary.
+All separate workers are completed; no research jobs remain active. Root completed the final scope, source-hash, exact-target and Euclidean-conversion checks. The exact marked target equals the launch text byte for byte. Every research Markdown is indexed with its current hash. No unattended continuation is scheduled. Resume with SUMMARY.md, then this exact target and next obligation; the expired window is not automatically renewed.
 
 ## NEXT_ACTION
 

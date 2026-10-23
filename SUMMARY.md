@@ -9,8 +9,8 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 629238136df4feca8472fe679fee156276df0ccd
-SUMMARY: Full target unresolved; actual three-hour execution, three independently checked proper-subclass Holder theorems, complete conditional PO bridge, and exact remaining obligations.
+SOURCE_HASH: c6ca1d9cf3ac8800468f31ac97fba9d8d65659c2
+SUMMARY: RESEARCH CHECKPOINT after the original three-hour window; full target unresolved. Three independently checked proper-subclass Holder theorems, conditional PO bridge, exact remaining obligations and final timing.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: No whole-target candidate. Need cutoff-uniform PO, actual spatial overlap, direct OS or an all-exponent counterexample.
 READ_NEXT: EXACT_TARGET; checked partial scopes; NEXT_ACTION.
 
