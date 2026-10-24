@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 17d19c13168864acc8a39c7e7614c16ce694641b
-SUMMARY: Exact unchanged target and active continuation; full estimate unresolved. Four checked proper-subclass Holder theorems, including arbitrary-radial small contrast, plus current open routes and pushed milestones.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed-additive-reference extension being checked. Unrestricted contrast and signed potential flux remain open.
-READ_NEXT: CHECKED_RESULTS; ACTIVE_ROUTES; NEXT_ACTION.
+SOURCE_HASH: 3e58bccbae7aa8afc9938776655bc947457ad332
+SUMMARY: Final 2026-10-24 interactive checkpoint; exact target unresolved. Records actual clocks, reviewed small-contrast/additive-reference Holder theorems, all scope limits and precise full-class next task.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Signed Bessel entropy-flux absorption and unrestricted measurable base variation remain open. No background work or renewed three-hour claim.
+READ_NEXT: EXACT_TARGET; new checked results; NEXT_ACTION.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -393,10 +393,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: a9d01d966dfa09046be0a121f0738ff2cdb18c91
-SUMMARY: Repository navigation with exact-state links, four checked proper-subclass Holder results, intermediate calculations and audits.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target remains explicitly unresolved.
-READ_NEXT: Start here and partial-results table.
+SOURCE_HASH: 0cf242bb016688b5bf0793880e05c06118f8cf5d
+SUMMARY: Current navigation to all proofs, audits and intermediate research, including small-contrast and measurable-time additive-reference partial Holder theorems.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target visibly unresolved; additional hypotheses and review provenance explicit.
+READ_NEXT: Start here and reviewed partial-results table.
 
 FILE: refreshment_probe.md
 SOURCE_HASH: 283f37324fe8ff153fc76205b10e3a82882d86cb
@@ -559,3 +559,27 @@ SOURCE_HASH: 393a2de6914f87830610b21b7fc65e60430d9547
 SUMMARY: Author- and root-checked CC1–CC5: explicit contrast threshold, state-dependent-reference defect, cutoff likelihood degeneration, sub-order Holder perturbation obstruction and finite continuation budget.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current methods do not extend to arbitrary contrast; no impossibility theorem. CC4.1 is the precise missing stability premise.
 READ_NEXT: CC4 quantitative continuation obligation and CC5 fixed-parameter lower bound.
+
+FILE: additive_reference_holder.md
+SOURCE_HASH: 110105d0ffbbf3fdd4413367b80cbfa56182cef0
+SUMMARY: CHECKED AR1–AR4: Holder for uniformly small base-dependent perturbations of any fixed even additive stable-like reference, with arbitrary radial/angular shape and possibly large reference contrast.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: additive_reference_audit finds no gap at52bca3182baa9a51b2a881753d25ed247f6e2272. Perturbation smallness and explicit classical domain remain required.
+READ_NEXT: AR2 nonhomogeneous density family, AR4 centered extrema and SH transfer.
+
+FILE: additive_reference_audit.md
+SOURCE_HASH: 2039e6e51b45aaf73f46b0abe215456f083636d8
+SUMMARY: Separate written NO_GAP_FOUND for AR1–AR4 at frozen52bca3182baa9a51b2a881753d25ed247f6e2272.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Checks uniform rescaled Fourier density and Borel duration dependence; excludes time-dependent reference from this audit.
+READ_NEXT: Uniform weighted derivatives and precise changed classical interface.
+
+FILE: time_dependent_reference_holder.md
+SOURCE_HASH: 637abb483ddb16c1a524b6b7055de737e41ed35e
+SUMMARY: CHECKED TR1–TR4: Holder near any measurable time-dependent additive reference, arbitrary radius/direction, with uniformly small base-dependent perturbation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: time_reference_audit finds no gap atf84bd652d6ade644085a820c72e7f5bca33668a9. Small perturbation and explicit classical domain required; full target unresolved.
+READ_NEXT: TR3 last-proposed-jump absolute continuity, TR4 a.e source comparison and cutoff limit.
+
+FILE: time_reference_audit.md
+SOURCE_HASH: 6f247f8b957a43fa22f8c14b8829443b492f9c09
+SUMMARY: Separate written NO_GAP_FOUND for TR1–TR4 at frozenf84bd652d6ade644085a820c72e7f5bca33668a9.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reconstructs Borel repair, time-dependent density, actual-law null-set avoidance and inherited SH iteration. No unrestricted base-oscillation theorem.
+READ_NEXT: TR3 conditioning and TR4 limiting-order reconstruction.

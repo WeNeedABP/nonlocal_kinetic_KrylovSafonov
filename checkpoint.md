@@ -1,6 +1,6 @@
 # Research checkpoint
 
-PROJECT_STATE_AND_TARGET_VERSION: Active continuation, target v1, UNRESOLVED. Four proper-subclass Holder theorems and several auxiliary reductions are independently checked. No complete full-target candidate exists.
+PROJECT_STATE_AND_TARGET_VERSION: Interactive research checkpoint, target v1, UNRESOLVED. Four proper-subclass Holder families and their additive-reference extensions, plus several auxiliary reductions, are independently checked. No complete full-target candidate exists.
 
 REPOSITORY: /workspace/scratch/b282e7b5b8aa; GitHub lukasniebel/nonlocal_kinetic_KrylovSafonov, branch main; GIT_SYNC COMMIT_AND_PUSH. The local .git is a read-only placeholder. Authorized commits use GitHub tree/commit/ref APIs with an expected-head lease, preserving untouched files.
 
@@ -65,11 +65,13 @@ Prove the displayed Euclidean interior Holder estimate for every stated kernel a
 
 ## EXECUTION
 
-The original genuine three-hour window was 2026-10-23T12:11:42Z to 2026-10-23T15:11:42Z, with closing checkpoint at 15:12:02Z. That window is complete. User's new “Recover and continue” authorized the present interactive block, first observed 2026-10-24T14:05:55Z. It does not automatically renew a three-hour window. Actual timing is observed through shell clocks; no unattended continuation is assumed. Current milestone clock is 2026-10-24T15:13:01.868545+00:00; research is active. The small-contrast candidate has passed two written reviews; a fixed-additive-reference extension is being checked.
+The original genuine three-hour window was 2026-10-23T12:11:42Z to 2026-10-23T15:11:42Z, with closing checkpoint at 15:12:02Z. That window is complete. User's new “Recover and continue” authorized this interactive block, first observed 2026-10-24T14:05:55Z; it did not automatically renew a three-hour window. The final mathematical review was read at 2026-10-24T15:22:13Z. This checkpoint was written at 2026-10-24T15:24:06.658670+00:00. This is the end-of-response checkpoint for the available interactive continuation, not a claim that a new three-hour session elapsed or that the full research goal is complete. Only final persistence and source-hash verification follow. All research workers have completed; no background continuation is running or scheduled.
 
 ## CHECKED_RESULTS
 
 **New arbitrary-radial small-contrast Holder theorem.** SH1–SH6 in small_contrast_holder.md, with complete SCC1–SCC4 coupling in small_contrast_coupling_lemma.md, establish the target-shaped estimate in all dimensions when (Lambda-lambda)/(Lambda+lambda)<=epsilon_*(d,s). The radius, direction and base dependence are otherwise arbitrary measurable. Two separate written audits, small_contrast_holder_audit.md and small_contrast_independent_audit.md, found NO_GAP_FOUND at frozen main proof 4962c5331f142199a498714e2e0ec9a2bd78e2bb and companion 6b5f84f0efb856192bf0f1fa46554a55ecce124a. The proof uses fractional-distance contraction over shrinking synchronized blocks, own-exit Lyapunov telescoping without a false coadaptedness claim, and extremal/cutoff comparisons preserving essential norms. It has no extra radial-complexity constant, but DOES impose small contrast and the stated classical domain. This is not the unrestricted target.
+
+**Stronger additive-reference extension.** AR1–AR4 in additive_reference_holder.md extend SH to kernels uniformly close to a fixed arbitrary even reference profile k0(w) between lambda0 and Lambda0; additive_reference_audit.md checks the complete changed interfaces. TR1–TR4 in time_dependent_reference_holder.md further allow k0=k0(t,w) to depend arbitrarily measurably on time and increments, independently of x,v, provided |k-k0|<=epsilon lambda0 with epsilon<=epsilon_*(d,s,Lambda0/lambda0). The estimate is uniform over reference shapes and time variation, with constants only d,s,lambda0,Lambda0. time_reference_audit.md found NO_GAP_FOUND at frozen f84bd652d6ade644085a820c72e7f5bca33668a9. The new last-proposed-jump lemma gives qualitative endpoint/occupation absolute continuity for each cutoff, allowing actual-kernel Dynkin comparison with essential source bounds. No uniform density bound or limiting rough process is used. The reference may have large contrast, but the perturbation condition is still an additional hypothesis, so the full target remains unresolved.
 
 **Partial Holder theorems, all d including d=2,3.** AH1–AH7 in angular_holder.md prove the target-shaped estimate for radius-independent measurable base/angular coefficients, with no extra constant dependence. FP1–FP4 in finite_partition_holder.md allow N fixed symmetric measurable increment cells, with constants additionally depending on N. RF1–RF5 in radial_factorization.md allow a summable separated radial/base-angular expansion, with constants additionally depending on its representation norm L. Each has a separate written audit indexed in SUMMARY.md. These proper subclasses retain essential source/solution norms and bounded measurable exterior velocity data. factorization_norm_probe.md and its audit show that the minimum L cannot be bounded solely by ellipticity.
 
@@ -100,7 +102,7 @@ User permits proving d=2,3 first if Kakeya is needed. The quantitative Kakeya in
 
 The arbitrary-radial small-contrast shrinking-block argument is now a checked partial theorem, as recorded above. contrast_continuation_probe.md gives explicit calculations showing why scalar re-centering, a direct variable-reference coupling, the existing Holder norm, and literal iteration of the same contraction certificate do not remove the extra contrast condition. These are method obstructions, not target counterexamples.
 
-A focused extension to small perturbations of an arbitrary fixed translation-invariant even reference kernel is under construction. Its reference can have large fixed ellipticity contrast and arbitrary radial shape. The missing check is uniform weighted reference-density control after kinetic scaling without homogeneity, then the same localization/comparison interfaces. This is an extension of the proper subclass, not arbitrary base oscillation.
+The fixed and measurable-time-dependent additive-reference extensions are now complete checked partial theorems. They still require a uniformly small deviation from a reference independent of x,v. A spatially or velocity-dependent reference destroys the common additive-noise comparison; no such extension is asserted.
 
 The potential route above remains a separate active analytic mechanism. The reset route has quantitative comparison estimates, but no verified modified-law overlap.
 
@@ -112,12 +114,19 @@ Do not restart naive divergence cancellation, full joint forward entropy, fixed-
 
 The exact target was saved first; launch_message.txt preserves the filled launch. Procedure blob 64805277286a091ae28f0cbea6b485e5fb8ce8d3 remains unchanged and has been read completely. SUMMARY.md indexes research Markdown with source hashes. No full-target audit_packet.md exists because there is no complete full-target candidate.
 
-The prior block's final main commit is 61e68fa47552c2a4d718dcf1c6eae035c1dcfb03. This block pushed and verified milestones 476c021bd71f04d2e086bb0bc341aeed4ad3b8c1 and 31e8fce50f992c5f08eafadd8a2038e29de842ae. The README now exposes the research navigation, answering the user's request to store intermediate work visibly in the repo. The potential notes and audits were subsequently pushed and verified at a14c9e7cb229593fccf3615afb4c99e3ec9a62f5. Root now pushes the completed small-contrast proof, both audits and continuation obstruction. Root owns checkpoint/SUMMARY; theorem_interface writes the fixed-reference extension and small_contrast_independent_audit checks it. Other new proofs are frozen and reviewers completed. No work is promised after this execution block ends.
+The prior block's final main commit is 61e68fa47552c2a4d718dcf1c6eae035c1dcfb03. This continuation pushed and independently verified main at 476c021bd71f04d2e086bb0bc341aeed4ad3b8c1, 31e8fce50f992c5f08eafadd8a2038e29de842ae, a14c9e7cb229593fccf3615afb4c99e3ec9a62f5 and b2c04ea2de1450a40d3f011165edff338805d7be. The README now makes the research and intermediate files visible. Frozen reference candidates are retained in commit 0d7ab69c0b411c9fbe686310771ccb5e2cbb72d8, to be pushed together with their final audit/status checkpoint in one leased update. The final commit is identified in the handoff response; no own-commit hash is invented here.
+
+Root reconstructed the new proofs and owns this checkpoint and SUMMARY. The separate authors/reviewers completed their tasks and all mathematical sources are frozen. Final status-ledger edits change no mathematical proof. The exact marked target is checked against launch_message.txt. Every research Markdown is indexed with its final source hash. No full-target audit packet or resolution is claimed.
 
 ## NEXT_ACTION
 
-Complete and audit the fixed-additive-reference extension, explicitly controlling the family of rescaled Levy densities. Then retain the exact full-target bottleneck: uniform contraction/spreading for unrestricted measurable base variation, without relying on an unproved variable-reference stability estimate. All newly checked intermediate results must be pushed and indexed before handoff.
+Work on the exact signed Bessel flux remaining in BP3/PP5 for the actual stopped cutoff laws, starting with d=1, sigma approaching 2 and fixed unrestricted lambda,Lambda. Establish or refute a cutoff- and smoothing-uniform inequality
+
+    beta integral_0^T integral_epsilon^1 integral partial_v(R p_h) partial_x log(1+p_h)
+    <= theta integral_0^T H(p_epsilon) dt + C,  theta<1,
+
+where R=(1-partial_vv)^(-1), p_h=S_h J_beta mu, and all constants/initial-point quantifiers are those in PP5. A successful bound closes projected occupation in its stated parameter range; a counterexample must use these actual laws, not an arbitrary small drift. Preserve the finite-source correction when adding a stable tail to the reference generator. The existing posterior O(beta) budget alone does not control this term.
 
 ## ALTERNATIVE_ACTION
 
-Estimate the exact signed Bessel entropy flux above, using its linear resolvent structure and actual-law equation. A valid estimate must be uniform in the microscopic cutoff and auxiliary smoothing scale; arbitrary-prior pointwise drift bounds are not sufficient.
+Test the precise variable-reference stability premise CC4.1 in contrast_continuation_probe.md, retaining true state-dependent continuation. Any positive estimate must be uniform in microscopic cutoff and have enough quantitative parameter control to prevent the finite contraction budget in CC4.3 from collapsing. Otherwise seek direct oscillation reduction; existing small-contrast or reference perturbation theorems cannot simply be iterated into the unrestricted claim.

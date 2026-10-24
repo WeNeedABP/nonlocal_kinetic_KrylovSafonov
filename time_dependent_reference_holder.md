@@ -1,6 +1,6 @@
 # Holder estimates near a time-dependent additive reference
 
-**Status: complete candidate partial theorem, pending independent audit.** The exact new input is absolute continuity of each finite-perturbation endpoint law, proved from the last proposed jump. It permits a measurable time-dependent reference without upgrading an almost-everywhere operator inequality by continuity. No unrestricted-contrast target theorem is claimed.
+**Status: CHECKED PARTIAL THEOREM.** `time_reference_audit.md` reports NO_GAP_FOUND for TR1–TR4 at frozen proof blob `f84bd652d6ade644085a820c72e7f5bca33668a9`. This post-audit update changes status text only. The proof and its changed interfaces also received a complete root reconstruction. These are written LLM mathematical checks, not formal verification or external expert certification. The exact new input is absolute continuity of each finite-perturbation endpoint law, proved from the last proposed jump. It permits a measurable time-dependent reference without upgrading an almost-everywhere operator inequality by continuity. No unrestricted-contrast target theorem is claimed.
 
 Dependencies: the fixed-reference density and coupling argument AR1–AR4 in `additive_reference_holder.md`, frozen blob `52bca3182baa9a51b2a881753d25ed247f6e2272`; the localized block proof SH3–SH6 in `small_contrast_holder.md`, frozen blob `4962c5331f142199a498714e2e0ec9a2bd78e2bb`. The latter proof has two independent NO_GAP_FOUND reviews. This note supplies every changed interface before invoking its block iteration.
 

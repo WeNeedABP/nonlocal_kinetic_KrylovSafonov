@@ -17,6 +17,7 @@ The following prove the target-shaped estimate in the explicit local C1 in time 
 
 | Kernel restriction | Proof | Review | Additional constant dependence |
 | --- | --- | --- | --- |
+| Uniformly small perturbation of an arbitrary measurable time-dependent additive reference | [time_dependent_reference_holder.md](time_dependent_reference_holder.md) | [time_reference_audit.md](time_reference_audit.md) | Reference ellipticity bounds; no radial or time regularity norm |
 | Arbitrary measurable base, radius and direction; sufficiently small ellipticity contrast | [small_contrast_holder.md](small_contrast_holder.md) | [independent audit](small_contrast_independent_audit.md), [second audit](small_contrast_holder_audit.md) | None beyond d, s, lambda, Lambda within the small-contrast regime |
 | Independent of jump radius; arbitrary measurable base and angular dependence | [angular_holder.md](angular_holder.md) | [angular_holder_audit.md](angular_holder_audit.md) | None beyond d, s, lambda, Lambda |
 | N fixed symmetric measurable increment regions | [finite_partition_holder.md](finite_partition_holder.md) | [finite_partition_audit.md](finite_partition_audit.md) | N |
@@ -30,7 +31,7 @@ These are proper subclasses, in all spatial dimensions. The reviews are separate
 
 The [Kakeya interface](kakeya_occupation_interface.md) identifies the additional quantitative measure-control step that a low-dimensional argument would need. Forward-density concentration and geometric toy constructions in this repository are explicitly scoped; they are not counterexamples to the requested backward Holder estimate.
 
-Intermediate calculations, failed approaches, and audits are preserved as repository files and indexed in SUMMARY.md. The current resumed block started on 2026-10-24; its new probes will be linked in that index as they are saved. The earlier three-hour window has ended and is not silently renewed.
+Intermediate calculations, failed approaches, and audits are preserved as repository files and indexed in SUMMARY.md. The 2026-10-24 continuation is checkpointed with its actual timing and all completed proof/audit files. The earlier three-hour window ended and was not silently renewed.
 
 ### Current continuation notes
 
@@ -42,5 +43,7 @@ Intermediate calculations, failed approaches, and audits are preserved as reposi
 
 - [Small-contrast Hölder theorem](small_contrast_holder.md) and [one-block coupling](small_contrast_coupling_lemma.md): a new checked partial theorem in all dimensions, with no radial regularity assumption.
 - [Contrast continuation calculation](contrast_continuation_probe.md): exact limits of the present perturbative certificate; no refutation of arbitrary-contrast regularity.
+
+- [Fixed additive reference](additive_reference_holder.md) and [measurable time-dependent reference](time_dependent_reference_holder.md): reviewed extensions to small perturbations of references with arbitrary radial shape and possibly large ellipticity contrast.
 
 The corresponding audit files and frozen versions are listed in SUMMARY.md.
