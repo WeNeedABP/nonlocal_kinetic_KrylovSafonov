@@ -176,13 +176,16 @@ The fact that the first matrix's xx entry tends to infinity when
 theta<1 does not repair its null direction. This test is independent
 of the size of A or of the exponent theta.
 
-More generally, for `A(h)(eta-r(h)xi)^2` the transport-minus-auxiliary
+More generally, for `A(h)(eta-r(h)xi)^2` with a positive slope
+`r(h)>0` tending to zero, the transport-minus-auxiliary
 matrix from that term has zero quadratic form on `(1,r(h))`.
 Its derivative-of-direction part also has zero quadratic form there.
 The fixed Gaussian contributes `-m r(h)`, while a local vertical
 coefficient contributes `d_h r(h)^2`. Thus varying the slope alone
 does not remove the fixed-label condition `d_h>=m/r(h)` as r tends
-to zero.
+to zero through positive values. No corresponding obstruction is
+asserted here for negative slopes, for which `-m r(h)` has the
+opposite sign.
 
 ## ROG4 — What entropy renormalization would recover
 

@@ -9,8 +9,8 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 713bb73f1762324762c63b538a17bc210eb5082f
-SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; target unchanged and unresolved; seventh milestone records full-class affine barriers and exact transport/information interfaces.
+SOURCE_HASH: e5e6c6d8729db79950a98c0e9e3cc752bf2b27f5
+SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; target unchanged and unresolved; eighth milestone records reviewed graph/convex-slice bounds and continuing full-class probes.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full measurable-kernel theorem remains open; execution continues.
 READ_NEXT: Current seventh milestone and exact obligations.
 
@@ -585,7 +585,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reconstructs Borel repair, time-dependent den
 READ_NEXT: TR3 conditioning and TR4 limiting-order reconstruction.
 
 FILE: execution_window_20261024_6h.md
-SOURCE_HASH: 9d0302acff2145b7eb445e75d26219480a836ccf
+SOURCE_HASH: a657ba98dacde95dd4c26b10ba3b2da65ef8612a
 SUMMARY: Actual UTC work log through fifth mathematical milestone preparation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Hard deadline22:40:33Z; no invented duration or background continuation.
 READ_NEXT: Latest observed event.
@@ -1197,10 +1197,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen4089153b5beccdc2d1e062624ca2bb59535ef7f
 READ_NEXT: Subgradient dynamics and no generic vanishing occupation defect.
 
 FILE: rank_one_gaussian_probe.md
-SOURCE_HASH: 1046b88350e6985cbafa26bec47a02a24970c60e
-SUMMARY: CANDIDATE ROG: directional relative Fisher via KL and latent moments, renormalized projected entropy, and exact rank-one matrix obstruction.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen1046b88350e6985cbafa26bec47a02a24970c60e; separate review pending; no flux closure.
-READ_NEXT: Negative auxiliary direction and null-vector requirement m/h.
+SOURCE_HASH: c27b73d6a123b85cdb4f1ffd6ca8be27e54f559f
+SUMMARY: CHECKED ROG: directional relative Fisher via finite-mass KL, projected entropy renormalization, and exact rank-one matrix obstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole audit at corrected c27b73d6a123b85cdb4f1ffd6ca8be27e54f559f; general-slope obstruction restricted to positive slopes.
+READ_NEXT: Latent moments and actual bounded-coefficient matrix witness.
 
 FILE: terminal_affine_barrier.md
 SOURCE_HASH: 6ce31f4d13be04ac1ae7a2e307a9ce9f924656f9
@@ -1216,6 +1216,84 @@ READ_NEXT: Degenerate times, localization and graph uniformity.
 
 FILE: terminal_nonlinear_graph_bound.md
 SOURCE_HASH: fcf2fc5957e6124e56b687d773763916b551e28f
-SUMMARY: CANDIDATE TNG: full-class terminal graph-tube power bound above the kinetic spatial Holder threshold; Taylor class allows unbounded affine slope.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenfcf2fc5957e6124e56b687d773763916b551e28f under whole review; no measurable-graph conclusion.
-READ_NEXT: Last-window displacement, conditional affine barrier and exact exponent.
+SUMMARY: CHECKED TNG: full-class terminal graph-tube power bound above the kinetic spatial Holder threshold; Taylor class allows arbitrary affine slope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review found no gap at fcf2fc5957e6124e56b687d773763916b551e28f; no measurable-graph conclusion.
+READ_NEXT: Last-window displacement and exact positive exponent.
+
+FILE: terminal_nonlinear_graph_audit.md
+SOURCE_HASH: f892fce7c95acd16528603ff6d8336231b821f87
+SUMMARY: Complete separate NO_GAP_FOUND for TNG, including fixed exponent/class quantifiers and random affine freezing.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen fcf2fc5957e6124e56b687d773763916b551e28f; scope excludes arbitrary measurable graphs.
+READ_NEXT: Full review and scoped child reconstruction.
+
+FILE: convex_slice_occupation.md
+SOURCE_HASH: 76c4c55e54783146307f3bdf34d521263f9011ae
+SUMMARY: CHECKED CSO: full-class projected occupation bound for receiving sets with at most N convex spatial pieces at every time.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate whole audit; constant depends on N. Arbitrary Borel spacetime sets remain open.
+READ_NEXT: Minimal-width simplex proof and time integration.
+
+FILE: convex_slice_occupation_audit.md
+SOURCE_HASH: 38b1e9139c47e7382044052af76726eff8c6460f
+SUMMARY: Separate complete NO_GAP_FOUND for convex-slice occupation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen 76c4c55e54783146307f3bdf34d521263f9011ae; geometric restriction retained.
+READ_NEXT: Pointwise slices require no measurable slab selection.
+
+FILE: gaussian_matrix_no_go.md
+SOURCE_HASH: 7d4f0886f55050690972ddd86fe6b80ca4a895ea
+SUMMARY: CHECKED GMN: fixed independent vertical Gaussian factor and vanishing transported spatial variance obstruct bounded-coefficient instantaneous matrix absorption.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate audit; only this matrix method is excluded, not signed flux or target.
+READ_NEXT: Transported covariance congruence and necessary weighted 1/h growth.
+
+FILE: gaussian_matrix_no_go_audit.md
+SOURCE_HASH: b0f325610f9059d425bf299a2b2d104932c12c39
+SUMMARY: Separate complete NO_GAP_FOUND for GMN with additional child reconstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen 7d4f0886f55050690972ddd86fe6b80ca4a895ea; no sufficiency at critical growth.
+READ_NEXT: Endpoint passage and physical/auxiliary matrix signs.
+
+FILE: rank_one_gaussian_probe_audit.md
+SOURCE_HASH: 8f46a25f1ab2b7e2d0b208fcc53a52cc22c0405c
+SUMMARY: Separate complete NO_GAP_FOUND for ROG after positive-slope scope precision.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen c27b73d6a123b85cdb4f1ffd6ca8be27e54f559f; no full flux closure.
+READ_NEXT: Finite-mass entropy constants, matrices, and point-prior witness.
+
+FILE: radial_relay_probe.md
+SOURCE_HASH: c6d2ee13d55044886d25bfdcab9746a19d971b17
+SUMMARY: CHECKED RRP: common velocity-only latch erases fast microcodes; full-class chirped spatial-phase cancellation blocks an independently biased focus relay.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole audit at c6d2ee13d55044886d25bfdcab9746a19d971b17; correlated spatial arrays remain open.
+READ_NEXT: Write/read clock bound and real conditional Fourier-bias hypothesis.
+
+FILE: radial_relay_probe_audit.md
+SOURCE_HASH: 5d698dbd265a4963baa55361c0a76fb663bdea55
+SUMMARY: Complete separate NO_GAP_FOUND for RRP, with child reconstruction and explicit common-bit scope repair.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen c6d2ee13d55044886d25bfdcab9746a19d971b17; no arbitrary-decoder conclusion.
+READ_NEXT: SCP/TAB interfaces, corrector and occupation normalization.
+
+FILE: primary_source_recheck.md
+SOURCE_HASH: 7c47c86b300af43f39896e1a03bec2a98e899151
+SUMMARY: Focused primary-text recheck of local Doblin-Fourier mechanisms and fixed-operator nonlocal integral-ABP counterexamples.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Interface verification only; no new full-target theorem or full-paper correctness audit.
+READ_NEXT: Exact primary URLs, sections and non-applicability distinctions.
+
+FILE: nonlinear_phase_occupation.md
+SOURCE_HASH: 08972a5d854e4b7884cec3529deb61c41c15024b
+SUMMARY: CHECKED NPO: arbitrary scalar phase-image occupation modulus for smooth nonlinear submersions, with conditional Fourier and second-moment bounds.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete separate review at08972a5d854e4b7884cec3529deb61c41c15024b; arbitrary spacetime sets remain uncontrolled.
+READ_NEXT: Covector freezing, bounded primitive and conditional second moment.
+
+FILE: convex_tomography_potential.md
+SOURCE_HASH: d1133b95a39f3f5671b69f4883e905dd08d1b34f
+SUMMARY: CHECKED CTP1–6: convex shear and physical-time potentials, positive full-kernel Riesz budgets and two-copy quadratic energy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete reviewed d1133b95a39f3f5671b69f4883e905dd08d1b34f; un-killed d1, sigma>1, finite first moments. No shear-zero trace/UI.
+READ_NEXT: Physical Hessian localization and negative Sobolev-order limitation.
+
+FILE: convex_tomography_potential_audit.md
+SOURCE_HASH: 21bc9fd8045f58a3d38e4fafb4c66ef0491595f6
+SUMMARY: Complete separate NO_GAP_FOUND for CTP1–6, with explicit extension provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozend1133b95a39f3f5671b69f4883e905dd08d1b34f; no projected-density conclusion.
+READ_NEXT: CTP6 stopped product and localized second moment.
+
+FILE: nonlinear_phase_occupation_audit.md
+SOURCE_HASH: 6cbe136d2bf3bf1e25663a38cf711f9e2118696e
+SUMMARY: Complete separate NO_GAP_FOUND for NPO1–4.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen08972a5d854e4b7884cec3529deb61c41c15024b; scalar image only.
+READ_NEXT: Exact initial-layer balance, overshoots and conditional restart.

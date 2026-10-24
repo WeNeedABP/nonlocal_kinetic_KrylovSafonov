@@ -74,3 +74,7 @@ The corresponding audit files and frozen versions are listed in SUMMARY.md.
 - [Terminal affine barriers](terminal_affine_barrier.md) now give full-class spatial-slab and affine velocity-graph anti-concentration. They do not control arbitrary measurable receiving sets.
 - [Small transport tracking](small_transport_tracking_obstruction.md) rigorously blocks generic transport-error absorption; [sharp collision energy](full_class_collision_energy_sharp.md) and [Gaussian-label potential](gaussian_label_potential.md) retain exact positive information for the unresolved flux problem.
 - [Finite convex-cover profile gap](convex_cover_profile_gap.md) includes dimensions two and three, with its additional profile geometry explicit.
+
+- [Nonlinear terminal graph bounds](terminal_nonlinear_graph_bound.md) and [convex-slice occupation](convex_slice_occupation.md): reviewed full-kernel estimates with explicit receiving-geometry restrictions.
+- [Radial relay probe](radial_relay_probe.md): reviewed limits of two proposed memory mechanisms; general correlated relays remain open.
+- [General Gaussian matrix obstruction](gaussian_matrix_no_go.md): a reviewed limitation of one entropy absorption method, not a target counterexample.
