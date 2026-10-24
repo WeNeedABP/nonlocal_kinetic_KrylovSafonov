@@ -1,0 +1,21 @@
+{
+  "verified_commit": "4aaabc1c8546efe99204aaca12154e4d0aee0217",
+  "tree": "30667ccc78b0fe41ebffb4e83daf383b572d38e9",
+  "files_checked": 260,
+  "tree_truncated": false,
+  "remote_mismatches": [],
+  "stale_summary_entries": [],
+  "exact_target_matches_launch": true,
+  "missing_readme_checkpoint_links": [],
+  "control_characters": [],
+  "unindexed_markdown": [],
+  "verification_observed_utc": "2026-10-24T22:37:48Z",
+  "report_saved_utc": "2026-10-24T22:38:36Z",
+  "window_start_utc": "2026-10-24T16:40:33Z",
+  "window_deadline_utc": "2026-10-24T22:40:33Z",
+  "mathematical_outcome": "RESEARCH CHECKPOINT — unrestricted target unresolved",
+  "verification_scope": "Git blob identity, summary freshness, exact target preservation, local document links and control-character scan; not formal mathematical verification",
+  "last_whole_audit_saved_utc": "2026-10-24T22:34:53Z",
+  "last_whole_audit_read_utc": "2026-10-24T22:38:12Z",
+  "workers": "All research subagents completed; no background continuation"
+}
