@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: ddcd17a3c1a8441c6f9b01b9872247d8f18811c3
-SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; target unchanged and unresolved; tenth milestone records the reviewed all-dimensional one-affine-phase Holder theorem; unrestricted target remains open.
+SOURCE_HASH: 2075ff8ca9aaa439de89e188e7efea71f9056972
+SUMMARY: Current compact active checkpoint: exact target unresolved; reviewed all-d affine-phase and packed-switching results; TFR isolates uniform autonomous time-switching occupation UTA.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full measurable-kernel theorem remains open; execution continues.
-READ_NEXT: Current seventh milestone and exact obligations.
+READ_NEXT: Exact UTA quantifiers, next action and actual window boundary.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -393,7 +393,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: f2408326bb7bca1ff91217c3ba95787df0c6a8e8
+SOURCE_HASH: d546fe8c2b17c33e2a904654c4978da67c562047
 SUMMARY: Repository landing page links the exact target, resumable state, reviewed partial Holder theorems and intermediate calculations, with full-target unresolved status prominent.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Latest additions are position-independent arbitrary-contrast Holder in all d and stationary arbitrary-kernel Holder in d=1. No unrestricted conclusion.
 READ_NEXT: Partial-results table and active continuation notes.
@@ -585,7 +585,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reconstructs Borel repair, time-dependent den
 READ_NEXT: TR3 conditioning and TR4 limiting-order reconstruction.
 
 FILE: execution_window_20261024_6h.md
-SOURCE_HASH: 69223d80818d06b19781afa10f8a630dd3805c6e
+SOURCE_HASH: 8393fbcfc881aa9d5372afbc20fe92c7230dfb85
 SUMMARY: Actual UTC work log through fifth mathematical milestone preparation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Hard deadline22:40:33Z; no invented duration or background continuation.
 READ_NEXT: Latest observed event.
@@ -1459,3 +1459,75 @@ SOURCE_HASH: 3e00a967279e6345702fc10594edcefbf622127c
 SUMMARY: Complete separate NO_GAP_FOUND for APS1–5.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen38136a5ac3bb3ad34afb05c053070400913ac7c0; N+2 for constant time extensions.
 READ_NEXT: Whole source, scaling and fixed-N PDE interface.
+
+FILE: affine_phase_packed_switching.md
+SOURCE_HASH: 991651868e1c741cffb755a1ccae77ded86bd9ab
+SUMMARY: CHECKED APP1–6: all-dimensional Holder theorem for countably many affine-phase time pieces with scale-invariant theta-packing A.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; finite approximants and deterministic time correction avoid constructing an infinite-switch law.
+READ_NEXT: Uniform modulus A omega^(1-theta) and exact corrected comparison.
+
+FILE: affine_phase_packed_switching_audit.md
+SOURCE_HASH: f7cd9ddc14a6aa4514219c79f4bc63b4f38f6b9a
+SUMMARY: Complete separate NO_GAP_FOUND for APP1–6, plus separately attributed Cantor-example audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: APP frozen991651868e1c741cffb755a1ccae77ded86bd9ab; initial audit prefix preserved.
+READ_NEXT: Packing under coarsening, exact supersolutions and every-window Cantor bound.
+
+FILE: cantor_phase_example.md
+SOURCE_HASH: cea1a852f6c87a902c1ac65efadc9c25bc4638a7
+SUMMARY: CHECKED CPE: perfect Cantor time cuts satisfy packing for theta>log2/log3, giving an explicit all-d independent-phase class.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate audit addendum; constants depend on theta, not on phase assignments.
+READ_NEXT: Explicit every-window constant and finite-coarsening interface.
+
+FILE: phase_gap_condition.md
+SOURCE_HASH: b54e98290c2661d9f29b07e5237a433114050efb
+SUMMARY: CHECKED PGC1–3: every-window macroscopic phase fragment is equivalent to some theta-packing and gives all-d Holder with a gap parameter kappa.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; full coverage proved by recursion; extra geometric hypothesis remains.
+READ_NEXT: Tree covers every original fragment and exact constants.
+
+FILE: phase_gap_condition_audit.md
+SOURCE_HASH: 03b829cff6464031b995a4e35c2f15c9b8053956
+SUMMARY: Complete separate NO_GAP_FOUND for PGC and full APP dependency.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenb54e98290c2661d9f29b07e5237a433114050efb; child whole reconstruction disclosed.
+READ_NEXT: Coverage, attained maximum, and original-coefficient OS.
+
+FILE: affine_phase_terminal_spatial_ui.md
+SOURCE_HASH: dbcf69f20219b9e8b8d600dc0fae00cbe2e813c9
+SUMMARY: CHECKED APT1–4: killed terminal spatial UI for the same one-affine-phase custom cutoff family in every dimension, uniformly T>=T0>0.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; no joint endpoint UI or arbitrary-switch claim.
+READ_NEXT: Band-clock density to every physical terminal time via right averaging.
+
+FILE: affine_phase_terminal_spatial_ui_audit.md
+SOURCE_HASH: 1b9e2b1e43c0cc34b268c7f1b25eb039f7741066
+SUMMARY: Complete separate NO_GAP_FOUND for APT/APOD, with two whole reconstructions.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozendbcf69f20219b9e8b8d600dc0fae00cbe2e813c9; strict survival retained.
+READ_NEXT: Right-time average, killing ties and forward last-window bound.
+
+FILE: nonlinear_transport_fourier_audit.md
+SOURCE_HASH: 749ef7463acd18753a087e82a4e221452d736e07
+SUMMARY: Scoped NO_GAP_FOUND for full APO1 and its APO3 interface.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen71593f11664fcca8abe8ee32dc977b33d26ca108; not a whole APO/PDE verdict.
+READ_NEXT: Nonlinear steering, operator TV Fourier inversion and exact band law.
+
+FILE: time_freezing_reduction.md
+SOURCE_HASH: ab8a4f110f7ba2dcc190547be73a2bc157da5ce5
+SUMMARY: CHECKED TFR1–3: custom full-coefficient cutoff laws have occupation AC and fixed-cutoff path-TV time-freezing convergence. TFR4 is CONDITIONAL: uniform autonomous-piece occupation UTA implies full d1 Holder.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; UTA unproved, no uniform cutoff convergence, terminal UI is not the premise.
+READ_NEXT: Exact UTA quantifiers and fixed-cylinder limit before deterministic covering.
+
+FILE: time_freezing_reduction_audit.md
+SOURCE_HASH: 0609a7e0cfef5c4c85e6c78f6d2f1956a06c6479
+SUMMARY: Complete separate NO_GAP_FOUND for TFR1–4 with its explicitly conditional conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenab8a4f110f7ba2dcc190547be73a2bc157da5ce5; exit-triggering mismatch and deterministic support interface repaired.
+READ_NEXT: Fixed baseline occupation AC, finite proposal coupling and UTA scope.
+
+FILE: terminal_switching_obstruction.md
+SOURCE_HASH: 44aa7ea406c04b6763482bdf9d09fa409de79981
+SUMMARY: CHECKED TSO1–6: terminal spatial UI fails uniformly over finite autonomous time pieces with unbounded count in the actual TFR custom family.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; fixed initial mixture/box/ellipticity; not a UTA or Holder counterexample.
+READ_NEXT: Signed shell structure, small-jump coupling, likelihood identification and ordered limits.
+
+FILE: terminal_switching_obstruction_audit.md
+SOURCE_HASH: 2ce92f5a0971ec1e01fd52d41ee53078cc09582d
+SUMMARY: Complete separate NO_GAP_FOUND for TSO1–6 and N10/FT/TFR interfaces.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen44aa7ea406c04b6763482bdf9d09fa409de79981; terminal-only scope.
+READ_NEXT: Exact custom law, killed event and fixed-N then cutoff then time-freezing order.

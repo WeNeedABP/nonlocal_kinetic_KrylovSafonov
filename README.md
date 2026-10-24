@@ -17,6 +17,7 @@ The following prove the target-shaped estimate in the explicit local C1 in time 
 
 | Kernel restriction | Proof | Review | Additional constant dependence |
 | --- | --- | --- | --- |
+| Countably many affine-phase time pieces with uniform temporal packing; perfect Cantor cuts allowed | [affine_phase_packed_switching.md](affine_phase_packed_switching.md), [geometric gap condition](phase_gap_condition.md) | [whole audit](affine_phase_packed_switching_audit.md), [gap audit](phase_gap_condition_audit.md) | Packing A, theta, or the equivalent uniform gap fraction kappa |
 | One affine spacetime phase at+b dot x; arbitrary measurable base velocity, radius and direction, in every dimension | [affine_phase_holder_all_dimensions.md](affine_phase_holder_all_dimensions.md), [occupation theorem](affine_phase_occupation_all_dimensions.md) | [whole combined audit](affine_phase_holder_all_dimensions_audit.md) | None beyond d, s, lambda, Lambda; uniform phase direction |
 | Independent of position; arbitrary measurable time, base velocity, radius and direction, at arbitrary contrast | [spatially_homogeneous_holder.md](spatially_homogeneous_holder.md), [Fourier lemma](spatially_homogeneous_fourier.md) | [spatially_homogeneous_audit.md](spatially_homogeneous_audit.md) | None beyond d, s, lambda, Lambda |
 | Countably many prescribed closed-focus phases, including geometric accumulations | [switched_focus_holder.md](switched_focus_holder.md) | [switched_focus_holder_audit.md](switched_focus_holder_audit.md) | A uniform time-partition packing exponent theta and bound A |
@@ -84,3 +85,6 @@ The corresponding audit files and frozen versions are listed in SUMMARY.md.
 - [Convex-geometry obstruction](convex_osl_geometry_obstruction.md): a zero-diffusion example shows why moment equations and convexity alone do not supply the missing graph regularity.
 
 - [Finite affine-phase switching](affine_phase_switching.md): reviewed Holder estimate for at most N deterministic time pieces, with N-dependent constants.
+
+- [Time-freezing reduction](time_freezing_reduction.md): full d1 Holder follows conditionally from occupation uniform over the number of autonomous time pieces; that premise UTA remains unproved.
+- [Terminal-switching obstruction](terminal_switching_obstruction.md): the stronger terminal spatial estimate fails uniformly over those finite-piece families. This is not a Holder counterexample.
