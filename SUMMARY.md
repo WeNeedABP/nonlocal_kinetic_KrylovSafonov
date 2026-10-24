@@ -9,8 +9,8 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: e5e6c6d8729db79950a98c0e9e3cc752bf2b27f5
-SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; target unchanged and unresolved; eighth milestone records reviewed graph/convex-slice bounds and continuing full-class probes.
+SOURCE_HASH: fb2e1ab680ba13e79e036a05426cbe0f83a143fe
+SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; target unchanged and unresolved; ninth milestone records reviewed rough-graph bounds and an affine-phase candidate in development.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full measurable-kernel theorem remains open; execution continues.
 READ_NEXT: Current seventh milestone and exact obligations.
 
@@ -393,7 +393,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: 923fe60e6647b0c968876f881c1375a5b9533973
+SOURCE_HASH: a50a38eb661196eabe11d7e845cadfcdf0175f01
 SUMMARY: Repository landing page links the exact target, resumable state, reviewed partial Holder theorems and intermediate calculations, with full-target unresolved status prominent.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Latest additions are position-independent arbitrary-contrast Holder in all d and stationary arbitrary-kernel Holder in d=1. No unrestricted conclusion.
 READ_NEXT: Partial-results table and active continuation notes.
@@ -585,7 +585,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reconstructs Borel repair, time-dependent den
 READ_NEXT: TR3 conditioning and TR4 limiting-order reconstruction.
 
 FILE: execution_window_20261024_6h.md
-SOURCE_HASH: a657ba98dacde95dd4c26b10ba3b2da65ef8612a
+SOURCE_HASH: c61d0c1fe644910f5de1222d2f115793c7330714
 SUMMARY: Actual UTC work log through fifth mathematical milestone preparation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Hard deadline22:40:33Z; no invented duration or background continuation.
 READ_NEXT: Latest observed event.
@@ -1297,3 +1297,99 @@ SOURCE_HASH: 6cbe136d2bf3bf1e25663a38cf711f9e2118696e
 SUMMARY: Complete separate NO_GAP_FOUND for NPO1–4.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen08972a5d854e4b7884cec3529deb61c41c15024b; scalar image only.
 READ_NEXT: Exact initial-layer balance, overshoots and conditional restart.
+
+FILE: bounded_drift_scalar_barrier.md
+SOURCE_HASH: fe0f26c881efca2d6d490e785de4d57448596153
+SUMMARY: CHECKED BDS1–5: scalar terminal barriers under bounded predictable drift for sigma>=1, and a scalar dry-friction obstruction below one.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; below-one diagnostic has extra drift and is not a target example.
+READ_NEXT: Critical-order square completion and nonlinear phase.
+
+FILE: bounded_drift_scalar_barrier_audit.md
+SOURCE_HASH: 16be1cfa506a52676658018574b2a2380760ea73
+SUMMARY: Complete separate NO_GAP_FOUND for BDS1–5.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenfe0f26c881efca2d6d490e785de4d57448596153; T<=1 retained.
+READ_NEXT: Actual dry-friction construction and scalar scope.
+
+FILE: nonlinear_covector_taylor.md
+SOURCE_HASH: 8e03e2ac0cbf88b8538a9405305b51ef2710c02a
+SUMMARY: CHECKED NCT: second-order covector freezing improves nonlinear resonance and scalar-image exponents for allsigma.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root whole review; mixed displacement term retained.
+READ_NEXT: Exact affine phase and balanced kappa2.
+
+FILE: nonlinear_covector_taylor_audit.md
+SOURCE_HASH: 3803fcc8f407883a8d913d52aad4bda45c33473e
+SUMMARY: Root whole NO_GAP_FOUND for NCT1–3.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen8e03e2ac0cbf88b8538a9405305b51ef2710c02a; shared context disclosed.
+READ_NEXT: Mixed Taylor error and initial layer.
+
+FILE: dissipative_graph_barrier.md
+SOURCE_HASH: db1b2bd726171010b898ce166a739f418e6f3bbf
+SUMMARY: CHECKED DGB1–6: terminal tube bounds for arbitrary finite-valued Borel OSL vector fields in every dimension.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full frozen db1b2bd726171010b898ce166a739f418e6f3bbf reviewed; actual finite-cutoff scope only.
+READ_NEXT: Burgers resolvent and per-cutoff qualitative AC.
+
+FILE: dissipative_graph_barrier_audit.md
+SOURCE_HASH: a4abdc356c2949764dc9588343b822e1e7e39337
+SUMMARY: Complete DGB1–6 NO_GAP_FOUND, preserving earlier audit prefix.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full frozen db1b2bd726171010b898ce166a739f418e6f3bbf; shared Borel-extension derivation disclosed.
+READ_NEXT: Anchor local bound and mollification.
+
+FILE: convex_osl_geometry_obstruction.md
+SOURCE_HASH: b96e67ca4df4ae82e2c52bf05431853906b710c0
+SUMMARY: CHECKED COG: four-corner free transport has singular monokinetic convex Hessian occupation with no countable OSL graph cover.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; zero diffusion, not a target counterexample.
+READ_NEXT: Curve-null property, projection theorem and exact free moments.
+
+FILE: convex_osl_geometry_audit.md
+SOURCE_HASH: abdbf5785f194899cc58fb6b34290fa88c714c7a
+SUMMARY: Complete separate NO_GAP_FOUND for geometry-only OSL obstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenb96e67ca4df4ae82e2c52bf05431853906b710c0; primary Tao theorem inspected.
+READ_NEXT: Monokinetic inference and omitted positive collision.
+
+FILE: convex_predictor_budget.md
+SOURCE_HASH: 2142fb87c26459dc20713b7041cf7ebe378d8999
+SUMMARY: CHECKED CPB: actual predictor error is nonnegative and integrates in physical time to O(h²).
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviewed d1 sigma>1 un-killed finite-first-moment scope; no density trace.
+READ_NEXT: Convex time Taylor measure and double-shear budget.
+
+FILE: convex_predictor_budget_audit.md
+SOURCE_HASH: e3f9d6923cc4713b0fdc155ff6af688057a482bb
+SUMMARY: Complete separate NO_GAP_FOUND for CPB1–3.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen2142fb87c26459dc20713b7041cf7ebe378d8999; shared context.
+READ_NEXT: Endpoint margins and positive-potential passage.
+
+FILE: stationary_bv_graph_occupation.md
+SOURCE_HASH: ee7b38800dfc404a48a983d88df683e6c45fcb7a
+SUMMARY: CHECKED BVO1–5: stationary BV velocity-graph occupation, power for sigma>1 and logarithmic at sigma=1.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; variation is an extra receiving-graph norm. Weighted spatial estimate holds allsigma.
+READ_NEXT: Bounded velocity test, truncated hinge and BV approximation.
+
+FILE: stationary_bv_graph_occupation_audit.md
+SOURCE_HASH: 16b9a091f993ae5c81217b6d3939d3988485e983
+SUMMARY: Complete separate NO_GAP_FOUND for BVO1–5.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenee7b38800dfc404a48a983d88df683e6c45fcb7a; shared precursor discussion disclosed.
+READ_NEXT: Weighted density and critical logarithmic bound.
+
+FILE: moving_bv_graph_occupation.md
+SOURCE_HASH: 580333ed6f1a22f449ba2eda5a6db6ab2b3bc7f7
+SUMMARY: CHECKED MBV: graph-tube modulus for separable moving graphs a(t)+b(x), BV in each variable.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; costs temporal/spatial variation, not general spacetimeBV.
+READ_NEXT: Separate envelopes, smooth clamps and representatives.
+
+FILE: moving_bv_graph_occupation_audit.md
+SOURCE_HASH: 3875ccd97bd081ff3fc7e9491accb5371399b326
+SUMMARY: Complete separate NO_GAP_FOUND for MBV1–3.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen580333ed6f1a22f449ba2eda5a6db6ab2b3bc7f7; shared discussion disclosed.
+READ_NEXT: Temporal jumps and per-cutoff spatial AC.
+
+FILE: terminal_nonlinear_spatial_barrier.md
+SOURCE_HASH: 650a4bfa6d327f2176700ad209886a2999d30afc
+SUMMARY: CHECKED TNS: terminal kinetic-clock slabs for nonlinear spatial submersions, sigma>=1; Borel receiving-time families allowed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root whole review; phase regularity bounds retained.
+READ_NEXT: Transported phase and critical clock.
+
+FILE: terminal_nonlinear_spatial_barrier_audit.md
+SOURCE_HASH: ec9d9683fee85694774c0355d85fe7cab0f67a45
+SUMMARY: Root complete NO_GAP_FOUND for TNS1–4.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen650a4bfa6d327f2176700ad209886a2999d30afc; shared precursor provenance.
+READ_NEXT: Clock signs, correction and C1,1 approximation.

@@ -78,3 +78,6 @@ The corresponding audit files and frozen versions are listed in SUMMARY.md.
 - [Nonlinear terminal graph bounds](terminal_nonlinear_graph_bound.md) and [convex-slice occupation](convex_slice_occupation.md): reviewed full-kernel estimates with explicit receiving-geometry restrictions.
 - [Radial relay probe](radial_relay_probe.md): reviewed limits of two proposed memory mechanisms; general correlated relays remain open.
 - [General Gaussian matrix obstruction](gaussian_matrix_no_go.md): a reviewed limitation of one entropy absorption method, not a target counterexample.
+
+- [Borel OSL graphs](dissipative_graph_barrier.md), [stationary BV graphs](stationary_bv_graph_occupation.md), and [separable moving BV graphs](moving_bv_graph_occupation.md): reviewed full-kernel tube estimates with explicit graph hypotheses.
+- [Convex-geometry obstruction](convex_osl_geometry_obstruction.md): a zero-diffusion example shows why moment equations and convexity alone do not supply the missing graph regularity.
