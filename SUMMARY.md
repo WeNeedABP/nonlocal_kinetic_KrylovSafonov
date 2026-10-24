@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 13cd481396d65b93d8d31e4c01c4d6c4d0f843b0
-SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; exact target unresolved. Fourth milestone records closed-focus theorem and full-class tube bounds.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted kernels remain open; execution continues.
-READ_NEXT: Current fourth milestone and exact obligations.
+SOURCE_HASH: e5894ee72ba61cb25e78e844cedb8c23e5a5a8a4
+SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; target unchanged and unresolved; fifth milestone records harmonic and information advances.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full measurable-kernel theorem remains open; execution continues.
+READ_NEXT: Current fifth milestone and exact obligations.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -393,7 +393,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: d535c02ad31b36c82af0670d14832ab2e2b47b76
+SOURCE_HASH: 1257abb4f5a7ce699816b07a4b2d2284ecdc11e5
 SUMMARY: Repository landing page links the exact target, resumable state, reviewed partial Holder theorems and intermediate calculations, with full-target unresolved status prominent.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Latest additions are position-independent arbitrary-contrast Holder in all d and stationary arbitrary-kernel Holder in d=1. No unrestricted conclusion.
 READ_NEXT: Partial-results table and active continuation notes.
@@ -585,9 +585,9 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reconstructs Borel repair, time-dependent den
 READ_NEXT: TR3 conditioning and TR4 limiting-order reconstruction.
 
 FILE: execution_window_20261024_6h.md
-SOURCE_HASH: 1cc27692802e2d632dc09a08a03c99fd4df7da9d
-SUMMARY: Actual UTC work log for six-hour continuation, with four substantive milestones and verified earlier pushes.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Deadline22:40:33Z fixed; no invented time or unattended continuation.
+SOURCE_HASH: 627cab2b62e4c5f80e8c08277f299db689f847a3
+SUMMARY: Actual UTC work log through fifth mathematical milestone preparation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Hard deadline22:40:33Z; no invented duration or background continuation.
 READ_NEXT: Latest observed event.
 
 FILE: variable_reference_stability.md
@@ -835,3 +835,117 @@ SOURCE_HASH: 9362ca4efdca429ea530afd0f8beb52efb1cfdce
 SUMMARY: Root NO_GAP_FOUND for complete SOM1–SOM3, reconstructing ST2–ST4.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Shared discussion disclosed; no arbitrary-center OU or time-dependent theorem.
 READ_NEXT: Drift-family crossing, cutoff and tail induction.
+
+FILE: periodic_profile_gap.md
+SOURCE_HASH: 2f22434c107fdb73bd34dd657238fc926a60e77a
+SUMMARY: CHECKED PPG1–5: d1 periodic profiles have a power oscillation/defect gap with explicit local temporal-derivative loss.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviewed at2f22434c107fdb73bd34dd657238fc926a60e77a. Period upper bound and temporal derivative retained.
+READ_NEXT: PPG3–5 contact alignment and polynomial steering.
+
+FILE: periodic_profile_gap_audit.md
+SOURCE_HASH: 9c775b1888f75fef17f20940911bd3e534428f1c
+SUMMARY: Separate full NO_GAP_FOUND for PPG1–5, with whole child reconstruction and SOM/ST/EP dependency checks.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen2f22434...; no derivative-free general periodic theorem.
+READ_NEXT: Growing comparison box and exact phase alignment.
+
+FILE: harmonic_energy_gap.md
+SOURCE_HASH: d69e84bccf91096ae165d9d20d87ef871b98af1d
+SUMMARY: CHECKED HEG1–5: arbitrary-amplitude single harmonics in d1 satisfy sup_K|F|²<=C e/min(omega²,1), uniform at all high frequencies.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review atd69e84bccf91096ae165d9d20d87ef871b98af1d. Single harmonic and global profile hypotheses essential.
+READ_NEXT: HEG2 complex realization and HEG3–5 energy/opposite crossings.
+
+FILE: harmonic_energy_gap_audit.md
+SOURCE_HASH: e227a261d43f944f3973d4c24cffc3f5c7edee38
+SUMMARY: Separate full NO_GAP_FOUND for HEG1–5, with second-worker and child complete reconstructions separately attributed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozend69e84...; not arbitrary Fourier coefficients of a multi-mode solution.
+READ_NEXT: Stopped energy, two inverse crossing times and uniform phase mismatch.
+
+FILE: finite_harmonic_gap.md
+SOURCE_HASH: c87e9c45d3ef9e5573bce4729663128de0555998
+SUMMARY: CANDIDATE FHG1–5: fixed temporal degree N in d1 gives osc²<=C_K,N e/min(omega^(4N),1), allowing phase-dependent kernels.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen c87e9c45d3ef9e5573bce4729663128de0555998 under whole review. Constants depend N; full target open.
+READ_NEXT: Real-contact energy, separated crossings and trigonometric interpolation.
+
+FILE: multiharmonic_realization_obstruction.md
+SOURCE_HASH: dffe64c3fbb2388b99beab4dc024c44e57f2cb39
+SUMMARY: CHECKED MHR1–3: smooth local two-harmonic scalar sandwiches need not admit one autonomous realizing kernel.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root review atdffe64c3fbb2388b99beab4dc024c44e57f2cb39. Strict contrast; local diagnostic, not global counterexample.
+READ_NEXT: Exact cube from radial bumps and transport jet.
+
+FILE: multiharmonic_realization_audit.md
+SOURCE_HASH: 4b8943f3f82fa1f3a2648b1d72c56a567ed2e73d
+SUMMARY: Root shared-discussion NO_GAP_FOUND for complete MHR local obstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen dffe64...; no target or global-profile refutation.
+READ_NEXT: Uniform phase margin and normalized smooth jet.
+
+FILE: latent_bessel_probe.md
+SOURCE_HASH: c06eabce30f3f1024f16eddcfaf85e35089d923f
+SUMMARY: CHECKED LBI1–4: full-radial actual un-killed laws have an integrated variance-weighted signed compression budget.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviewed atc06eabce30f3f1024f16eddcfaf85e35089d923f. d1,sigma>1; unweighted flux and killed-source extension open.
+READ_NEXT: Gaussian positive collision bound and capped-label passage.
+
+FILE: latent_bessel_audit.md
+SOURCE_HASH: a33d1e9ad8d6b2740e627e8ba0c235e170383112
+SUMMARY: Separate parent-worker NO_GAP_FOUND for full LBI1–4; shared derivation context and source repair disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen c06eab...; weighted un-killed budget only.
+READ_NEXT: Score moments, collision sign and signed label limit.
+
+FILE: finite_label_flux.md
+SOURCE_HASH: fed3e4d50ee960f635f5acbc844901ab57a3c132
+SUMMARY: CHECKED FLF1–5: full-class actual laws have a uniform unweighted ordinary-entropy flux budget for a binary velocity convolution.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviewed atfed3e4d50ee960f635f5acbc844901ab57a3c132. d1,sigma>1; finite labels do not give continuous velocity smoothing.
+READ_NEXT: Conditional entropy, noisy-sign regularization and infinite-bit limitation.
+
+FILE: finite_label_flux_audit.md
+SOURCE_HASH: af3a248bf9dad93e0d31986a6add4c2d6e1d4f50
+SUMMARY: Separate full NO_GAP_FOUND for FLF1–5 after explicitly adding deterministic initial state.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen fed3e4...; original scope issue and repair recorded. No continuous-noise flux conclusion.
+READ_NEXT: Joint likelihood moments, A_delta and signed convergence.
+
+FILE: finite_label_amplitude.md
+SOURCE_HASH: 644af9dca82f6e1b816723983c8a9a0a300454cf
+SUMMARY: CHECKED FLA1–5: additive time-dependent laws have absolute binary-flux budget C a^(3sigma/(sigma+1)).
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviewed at644af9dca82f6e1b816723983c8a9a0a300454cf. Independent additive endpoint convolution essential; no state-dependent extension.
+READ_NEXT: Fisher benchmark by subordination and exact time/scale splits.
+
+FILE: finite_label_amplitude_audit.md
+SOURCE_HASH: 66cd12e16b5ae32c6920b4c0992f8dc1dcb972bd
+SUMMARY: Separate full NO_GAP_FOUND for additive amplitude benchmark FLA1–5.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen644af9...; does not justify summing other latent bits.
+READ_NEXT: Conditional Gaussian covariance and Fisher contraction.
+
+FILE: reset_regeneration_probe.md
+SOURCE_HASH: c1015808baff11df879ae64b163bd2730a434272
+SUMMARY: CHECKED RRG1–4: next-reset spatial minorant and fixed-finite-reset extension of VRS coefficient instability.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root review atc1015808baff11df879ae64b163bd2730a434272. Finite activity/upper cutoff; no common physical-clock minorant.
+READ_NEXT: Random-clock occupation identity and changed micro-limit.
+
+FILE: reset_regeneration_audit.md
+SOURCE_HASH: 37649e21e8f0791447f8154a9713e95f0dfcae20
+SUMMARY: Root shared-discussion NO_GAP_FOUND for RRG1–4, with acceptance-mark convention clarified before freeze.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen c10158...; different-kernel instability does not refute same-kernel mixing.
+READ_NEXT: Crossing, bounded reset perturbation and lower-cutoff order.
+
+FILE: kinetic_trace_obstruction.md
+SOURCE_HASH: 879cc55ed088fd140ed5aa1fcb0e2124df1b2dc6
+SUMMARY: CHECKED KT1–4: exact positive annular kinetic law shows transport of an AC component can carry singular velocity-emission traces.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root/full-worker and child checks at879cc55ed088fd140ed5aa1fcb0e2124df1b2dc6. Finite annulus omits full stable lower bound.
+READ_NEXT: One-jump Jacobian, positive Duhamel sum and exact limitations.
+
+FILE: kinetic_trace_audit.md
+SOURCE_HASH: d6450ac897dc7b42ab4f45dee40d0d6dac94eadb
+SUMMARY: Root NO_GAP_FOUND for complete KT finite-annular example, with other review provenance disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen879cc5...; no infinite-activity exclusion or counterexample.
+READ_NEXT: Both trace signs and exact singular component.
+
+FILE: conditional_branch_folding.md
+SOURCE_HASH: b2dfdc50168e435e4e8775abc06843f44ea15952
+SUMMARY: CHECKED CBF1–4: causal finite branches can fold both X and V and concentrate conditional occupation on a fixed time interval.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root review atb2dfdc50168e435e4e8775abc06843f44ea15952. Compatible noise events have no uniform probability lower bound.
+READ_NEXT: Two dyadic folds, Jacobian and actual even-kernel conditional embedding.
+
+FILE: conditional_branch_audit.md
+SOURCE_HASH: 9fea52fea2dbc3e92865a96b1fe131e72ad8645c
+SUMMARY: Root NO_GAP_FOUND for CBF exact folding and positive-probability noise embedding; child geometry scope disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen b2dfdc...; no unconditional occupation or Holder counterexample.
+READ_NEXT: Threshold-robust recurrence and event-probability limitation.

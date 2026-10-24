@@ -62,4 +62,7 @@ The latest explicit six-hour continuation runs from2026-10-24T16:40:33Z to22:40:
 - [Sequential focusing cascade](sequential_focusing_cascade.md) and [periodic phase probe](periodic_phase_probe.md): reviewed exclusions of precisely stated time-dependent profile mechanisms.
 - [Reset collision interaction](reset_crossing_interaction.md): actual trace estimates and an obstruction to shrinking-interval label charges.
 
+- [Harmonic energy gap](harmonic_energy_gap.md): reviewed frequency-uniform exclusion of arbitrary-amplitude single harmonics in one dimension.
+- [Finite-label flux](finite_label_flux.md) and [additive amplitude gain](finite_label_amplitude.md): checked physical-time information estimates with their smoothing and independence restrictions explicit.
+
 The corresponding audit files and frozen versions are listed in SUMMARY.md.
