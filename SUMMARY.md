@@ -9,8 +9,8 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: fb2e1ab680ba13e79e036a05426cbe0f83a143fe
-SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; target unchanged and unresolved; ninth milestone records reviewed rough-graph bounds and an affine-phase candidate in development.
+SOURCE_HASH: ddcd17a3c1a8441c6f9b01b9872247d8f18811c3
+SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; target unchanged and unresolved; tenth milestone records the reviewed all-dimensional one-affine-phase Holder theorem; unrestricted target remains open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full measurable-kernel theorem remains open; execution continues.
 READ_NEXT: Current seventh milestone and exact obligations.
 
@@ -393,7 +393,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: a50a38eb661196eabe11d7e845cadfcdf0175f01
+SOURCE_HASH: f2408326bb7bca1ff91217c3ba95787df0c6a8e8
 SUMMARY: Repository landing page links the exact target, resumable state, reviewed partial Holder theorems and intermediate calculations, with full-target unresolved status prominent.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Latest additions are position-independent arbitrary-contrast Holder in all d and stationary arbitrary-kernel Holder in d=1. No unrestricted conclusion.
 READ_NEXT: Partial-results table and active continuation notes.
@@ -585,7 +585,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reconstructs Borel repair, time-dependent den
 READ_NEXT: TR3 conditioning and TR4 limiting-order reconstruction.
 
 FILE: execution_window_20261024_6h.md
-SOURCE_HASH: c61d0c1fe644910f5de1222d2f115793c7330714
+SOURCE_HASH: 69223d80818d06b19781afa10f8a630dd3805c6e
 SUMMARY: Actual UTC work log through fifth mathematical milestone preparation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Hard deadline22:40:33Z; no invented duration or background continuation.
 READ_NEXT: Latest observed event.
@@ -1393,3 +1393,69 @@ SOURCE_HASH: ec9d9683fee85694774c0355d85fe7cab0f67a45
 SUMMARY: Root complete NO_GAP_FOUND for TNS1–4.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen650a4bfa6d327f2176700ad209886a2999d30afc; shared precursor provenance.
 READ_NEXT: Clock signs, correction and C1,1 approximation.
+
+FILE: affine_phase_occupation.md
+SOURCE_HASH: 71593f11664fcca8abe8ee32dc977b33d26ca108
+SUMMARY: CHECKED APO1–6: one fixed affine spacetime phase in d1 has uniform projected occupation for a single custom cutoff family and qualitative joint occupation AC.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Two whole reviews; one-phase restriction and lambda/2 custom cutoff retained.
+READ_NEXT: Nonlinear Fourier cancellation, dyadic velocity clock, excursions and source AC.
+
+FILE: affine_phase_occupation_audit.md
+SOURCE_HASH: e74cb880dfab27284f4af35d4c8fa8d1255a333b
+SUMMARY: Complete separate NO_GAP_FOUND for APO1–6 and full SCP/SHF interfaces.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen71593f11664fcca8abe8ee32dc977b33d26ca108; prior mechanism discussion disclosed.
+READ_NEXT: Single-family uniformity and conditional excursion integration.
+
+FILE: affine_phase_occupation_interface_audit.md
+SOURCE_HASH: 561adf8d682def738b79e6f803883a99f50e326f
+SUMMARY: Second complete NO_GAP_FOUND for APO1–6.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen71593f11664fcca8abe8ee32dc977b33d26ca108; separate PDE consequence required.
+READ_NEXT: Exact band-clock construction and joint density.
+
+FILE: affine_phase_holder.md
+SOURCE_HASH: 4c437f08517bd8adf88128e41ea43fb78b45a4c7
+SUMMARY: CHECKED AHP1–4: target-shaped Holder theorem for d1 kernels depending on one fixed affine spacetime phase, uniform in its direction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; explicit local C1 t,x/C2 v classical domain and essential norms.
+READ_NEXT: Actual custom cutoff scaling, support, comparison and NB2.
+
+FILE: affine_phase_holder_audit.md
+SOURCE_HASH: 499b00c02fc857ae684c5bdff35f4edd0e900993
+SUMMARY: Complete separate NO_GAP_FOUND for AHP1–4 with whole APO and CB/NB reconstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen4c437f08517bd8adf88128e41ea43fb78b45a4c7; child whole review disclosed.
+READ_NEXT: Floor offset, backward reflection and no extremal-selector substitution.
+
+FILE: affine_phase_occupation_all_dimensions.md
+SOURCE_HASH: e7a88741b6391056a79111948bcbe9cafe9cc1c4
+SUMMARY: CHECKED APOD1–4: one affine spacetime phase projected occupation and joint occupation AC in every d.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; extra one-phase hypothesis remains.
+READ_NEXT: Global triangular transport extension and both-exit killing.
+
+FILE: affine_phase_occupation_all_dimensions_audit.md
+SOURCE_HASH: abfe405c531b11cc48cf560e50499221f6bd9f06
+SUMMARY: Complete separate NO_GAP_FOUND for APOD1–4 and vector coupling/Fourier interface.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozene7a88741b6391056a79111948bcbe9cafe9cc1c4; shared triangular-map derivation disclosed.
+READ_NEXT: Inverse Lipschitz bound, multidimensional excursions and source AC.
+
+FILE: affine_phase_holder_all_dimensions.md
+SOURCE_HASH: 3c62551aae91f48cc898e6de96f5454d519e2c77
+SUMMARY: CHECKED APH1–3: target-shaped Holder estimate in every dimension for one affine spacetime phase, constants only d,s,lambda,Lambda.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole combined review; f,h unrestricted in variables, but kernel phase restriction essential.
+READ_NEXT: Exact all-dimensional cutoff invariance and actual-kernel PDE conclusion.
+
+FILE: affine_phase_holder_all_dimensions_audit.md
+SOURCE_HASH: ea4a694f7d12357c6c413d7d801eb1f99295f273
+SUMMARY: Complete combined NO_GAP_FOUND for APH/AHP/APOD/APO and required CB/NB interfaces.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen3c62551aae91f48cc898e6de96f5454d519e2c77; no full-target verdict.
+READ_NEXT: Every dimension, essential bounds, source correction and tail iteration.
+
+FILE: affine_phase_switching.md
+SOURCE_HASH: 38136a5ac3bb3ad34afb05c053070400913ac7c0
+SUMMARY: CHECKED APS1–5: at most N deterministic affine-phase time pieces imply the target-shaped Holder estimate in every dimension.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; constants depend on N. Unbounded switching remains outside this theorem.
+READ_NEXT: Finite actual concatenation, uniform per-piece occupation and initial-layer loss.
+
+FILE: affine_phase_switching_audit.md
+SOURCE_HASH: 3e00a967279e6345702fc10594edcefbf622127c
+SUMMARY: Complete separate NO_GAP_FOUND for APS1–5.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen38136a5ac3bb3ad34afb05c053070400913ac7c0; N+2 for constant time extensions.
+READ_NEXT: Whole source, scaling and fixed-N PDE interface.

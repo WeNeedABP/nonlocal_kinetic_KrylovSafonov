@@ -17,6 +17,7 @@ The following prove the target-shaped estimate in the explicit local C1 in time 
 
 | Kernel restriction | Proof | Review | Additional constant dependence |
 | --- | --- | --- | --- |
+| One affine spacetime phase at+b dot x; arbitrary measurable base velocity, radius and direction, in every dimension | [affine_phase_holder_all_dimensions.md](affine_phase_holder_all_dimensions.md), [occupation theorem](affine_phase_occupation_all_dimensions.md) | [whole combined audit](affine_phase_holder_all_dimensions_audit.md) | None beyond d, s, lambda, Lambda; uniform phase direction |
 | Independent of position; arbitrary measurable time, base velocity, radius and direction, at arbitrary contrast | [spatially_homogeneous_holder.md](spatially_homogeneous_holder.md), [Fourier lemma](spatially_homogeneous_fourier.md) | [spatially_homogeneous_audit.md](spatially_homogeneous_audit.md) | None beyond d, s, lambda, Lambda |
 | Countably many prescribed closed-focus phases, including geometric accumulations | [switched_focus_holder.md](switched_focus_holder.md) | [switched_focus_holder_audit.md](switched_focus_holder_audit.md) | A uniform time-partition packing exponent theta and bound A |
 | One prescribed closed-focus phase x+(Tstar-t)v, arbitrary measurable phase and increment dependence | [closed_focus_holder.md](closed_focus_holder.md), [occupation lemma](closed_focus_occupation.md) | [closed_focus_audit.md](closed_focus_audit.md) | None beyond d, s, lambda, Lambda; uniform over real Tstar |
@@ -81,3 +82,5 @@ The corresponding audit files and frozen versions are listed in SUMMARY.md.
 
 - [Borel OSL graphs](dissipative_graph_barrier.md), [stationary BV graphs](stationary_bv_graph_occupation.md), and [separable moving BV graphs](moving_bv_graph_occupation.md): reviewed full-kernel tube estimates with explicit graph hypotheses.
 - [Convex-geometry obstruction](convex_osl_geometry_obstruction.md): a zero-diffusion example shows why moment equations and convexity alone do not supply the missing graph regularity.
+
+- [Finite affine-phase switching](affine_phase_switching.md): reviewed Holder estimate for at most N deterministic time pieces, with N-dependent constants.
