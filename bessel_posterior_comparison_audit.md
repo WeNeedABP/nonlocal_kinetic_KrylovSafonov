@@ -297,3 +297,139 @@ potentially unbounded posterior label. They do not supply the
 pointwise coercivity needed by the scalar physical-entropy argument,
 and they do not control its mixed transport term. The full target
 and the relevant flux absorption remain unresolved.
+
+---
+
+## Separate addendum: BPC5–BPC6 only
+
+### CANDIDATE_VERSION
+
+New sections BPC5–BPC6 in `bessel_posterior_comparison.md`, frozen full-file Git blob `bf58b3f7d7e95126cbc4276bf6eedbc17e458a66`. The prefix before BPC5 was separately hashed and is exactly `a86d9e2fec6a02aff37ed93d497297e338aea95b`, so the earlier proof reviewed above is unchanged. The existing audit before this addendum was blob `96b09f1716fe25a5f9bf2d8d463844404a05ec92`.
+
+### REVIEW_MODE_AND_ACTUAL_PROVENANCE
+
+This addendum is by a different separately instantiated reviewer, `/root/small_contrast_independent_audit`, on 2026-10-24. The preceding BPC1–BPC4 report belongs to `/root/profile_reviewer`; its text and attribution are preserved. I read the complete current candidate and preceding audit to identify the dependencies, then independently reconstructed only BPC5–BPC6. I also inspected BP3's multiplier/transport identity for the contextual sentence about the coefficient m. The parent identified BPC5 as proposed by `theorem_interface` and reconstructed by root, and BPC6 as root-authored. Prior context and verdicts were visible, but they are not evidence for this addendum. I did not contribute to or edit these proof sections. No numerical testing, external expert review, or formal verification was performed. The executed source-prefix check verifies version identity, not mathematical truth.
+
+### SCOPE_CHECKED_AND_NOT_CHECKED
+
+BPC5 is checked for all `m,beta>0`, each finite nonnegative prior measure of mass M, every common probability convolution S, every fixed `r>1`, and every `0<theta<m/beta`. Its uniform-in-beta specialization fixes `kappa>0`, sets `m=kappa beta`, and takes `0<beta<1` with theta strictly below kappa. The coefficient-weighted variants require the stated positive bounds `lambda<=A<=Lambda`.
+
+BPC6 is checked for all positive a,b with `kappa=a/b`, and hence for the same arbitrary finite priors and common convolutions. The uniform bound fixes kappa and uses `m=kappa beta`, `0<beta<1`. The exceptional set is measured by the reference p-mass. The explicit constant 2 is checked in the original `m=beta` specialization.
+
+This addendum does not re-audit BPC1–BPC4, claim finiteness of the endpoint inverse kappa-moment, establish a pointwise lower ratio bound, control Lebesgue volume, or supply a derivative, physical transport, entropy-absorption or Holder estimate.
+
+### VERDICT
+
+**NO_GAP_FOUND** in frozen BPC5–BPC6, in the exact scope above.
+
+### ISSUES
+
+No material gap found. The constant that tends to one in BPC6 is the complete observed sublevel constant in BPC6.2. The latent constant `C_(a,b)` alone tends to `(kappa/(kappa+1))^kappa`; multiplication by the optimization factor gives one. This is consistent with the candidate's placement of the claim after BPC6.2. Endpoint sublevel control is strictly weaker than the endpoint inverse-moment assertion that the proof does not make.
+
+### BPC5 reconstruction: moments and uniformity
+
+With `a=m/2`, `b=beta/2`, the gamma densities are positive on `(0,infinity)`, and
+
+\[
+ \ell(s)=\frac{g_{a+b}(s)}{g_a(s)}
+       =\frac{\Gamma(a)}{\Gamma(a+b)}s^b.
+\]
+
+Direct integration against `g_a` gives
+
+\[
+ \mathbb E_a\ell^r
+ =\frac{\Gamma(a+rb)\Gamma(a)^{r-1}}{\Gamma(a+b)^r},
+ \qquad
+ \mathbb E_a\ell^{-\theta}
+ =\frac{\Gamma(a-\theta b)\Gamma(a+b)^\theta}
+        {\Gamma(a)^{1+\theta}}.
+\]
+
+The first integral is finite for all stated r; the second is finite exactly when `a-theta b>0`. Its integrand behaves like `s^(a-theta b-1)` near zero, explaining the strict threshold.
+
+For M>0, take an independent original point with law `mu/M`, a gamma variable of shape a, and its conditional Gaussian velocity increment of variance `2s`. Add the independent common-convolution noise to the observation. Under the reference latent law the observed distribution is `p/M`; changing its gamma shape to `a+b` gives `q/M`. The observed Radon–Nikodym derivative is
+
+\[
+ L=\mathbb E_a[\ell\mid\text{observation}]
+   =\frac{dq}{dp}.
+\]
+
+The observed measures are mutually absolutely continuous, even for singular priors. Conditional Jensen for `u^r` and for `u^(-theta)` gives the forward and inverse moment bounds with factor M. Equivalently, the reverse formula is the convex likelihood-functional data processing used in BPC3. The case M=0 is trivial.
+
+Positivity, the coefficient bounds, and the semigroup identity `J_m J_beta=J_(m+beta)` imply
+
+\[
+ \lambda q\le S J_m(AJ_\beta\mu)\le\Lambda q.
+\]
+
+Thus the forward bound acquires `Lambda^r`, and the inverse bound acquires `lambda^(-theta)`. Different total masses of the coefficient-weighted measure cause no problem: it is a nonnegative Radon–Nikodym label bounded above and below by multiples of L.
+
+For `m=kappa beta`, one has `a=kappa b` and `0<b<1/2`. Applying `Gamma(z)~1/z` to the formulas yields respectively
+
+\[
+ \frac{(\kappa+1)^r}{(\kappa+r)\kappa^{r-1}},
+ \qquad
+ \frac{\kappa^{1+\theta}}
+      {(\kappa-\theta)(\kappa+1)^\theta}.
+\]
+
+At fixed kappa, r and theta below kappa, these limits are finite. The ratios extend continuously to the compact b interval `[0,1/2]`, proving the asserted uniform bounds. One may therefore choose kappa above any prescribed finite inverse-moment order; no uniformity as theta approaches kappa is claimed.
+
+The contextual transport coefficient also checks directly: for the Bessel multiplier `m_m(eta)=(1+eta^2)^(-m/2)`, its logarithmic derivative is `-m eta/(1+eta^2)`. The corresponding flux is `-m partial_v R(J_m mu)` with the conventions of BP3. Thus the coefficient is indeed m and tends to zero when `m=kappa beta` at fixed kappa. This identity alone supplies no absorption estimate.
+
+### MOST_FRAGILE_STEP_RECONSTRUCTED: the observed endpoint sublevel
+
+For t>0, the event `ell<t` is the gamma event
+
+\[
+ S<\left(t\frac{\Gamma(a+b)}{\Gamma(a)}\right)^{1/b}.
+\]
+
+Since `exp(-s)<=1`, the shape-a gamma distribution function is bounded by `s^a/Gamma(a+1)`. Substitution gives BPC6.1 for every t>0, with
+
+\[
+ C_{a,b}=\frac{[\Gamma(a+b)/\Gamma(a)]^\kappa}
+                   {\Gamma(a+1)}.
+\]
+
+A lower-tail probability does not itself pass directly through conditional expectation. The valid intermediate quantity is the convex positive-part function: for every u>0,
+
+\[
+ \mathbb E(u-L)_+
+ \le\mathbb E(u-\ell)_+
+ =\int_0^u\mathbb P(\ell<s)\,ds
+ \le\frac{C_{a,b}}{\kappa+1}u^{\kappa+1}.
+\]
+
+The equality follows from Tonelli for a nonnegative integrand. For `u>t`, the left side is at least `(u-t) P(L<t)`. Minimizing the resulting bound in u gives `u=(kappa+1)t/kappa`, and hence
+
+\[
+ \mathbb P(L<t)
+ \le C_{a,b}\left(\frac{\kappa+1}{\kappa}\right)^\kappa
+                 t^\kappa.
+\]
+
+This proves the displayed endpoint estimate for the observed likelihood ratio. It remains valid after any of the stated common convolutions, because the same observation construction applies. Multiplication by M restores the unnormalized p-mass. If the coefficient-weighted measure Q satisfies `Q>=lambda q`, the event `{dQ/dp<t}` is contained, p-almost everywhere, in `{L<t/lambda}`, giving BPC6.3.
+
+For `a=kappa b` and b tending to zero, the complete constant is
+
+\[
+ \frac{[\Gamma((\kappa+1)b)/\Gamma(\kappa b)]^\kappa}
+      {\Gamma(\kappa b+1)}
+ \left(\frac{\kappa+1}{\kappa}\right)^\kappa
+ \longrightarrow1.
+\]
+
+It extends continuously over the compact interval `0<=b<=1/2`, so it has a finite bound depending only on kappa. When kappa=1,
+
+\[
+ C_{b,b}=\frac{\Gamma(2b)}{b\Gamma(b)^2}
+         =\frac1{b B(b,b)}\le1,
+\]
+
+because `0<b<1/2` implies `(1-s)^(b-1)>=1` on `(0,1)` and therefore `B(b,b)>=int_0^1 s^(b-1)ds=1/b`. The optimization factor equals 2, proving the claimed uniform linear bound. Integrating a bound proportional to `t^kappa` against the inverse-moment layer weight at order kappa would encounter a logarithmic endpoint divergence; no endpoint moment follows or is asserted.
+
+### SOURCE_AND_HYPOTHESIS_CHECKS
+
+The new displayed gamma identities, asymptotic constants, convex positive-part inequality, optimization and measure-relative transfer were reconstructed above without an external source shortcut. The underlying gamma/Gaussian observation mechanism is explicit in the unchanged BPC1–BPC3 prefix. The transport-coefficient check uses the displayed BP3 multiplier identity in `bessel_potential_bridge.md`, source blob `ec1a7315d199f68aac831d57d81caf6d6eebdcc7`, with beta replaced by general m; it does not reuse any unproved physical flux estimate. Finite mass, singular spatial priors, lower coefficient positivity and all strict moment thresholds are retained. The full target and physical entropy/transport obligations remain unresolved by BPC5–BPC6.

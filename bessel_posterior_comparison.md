@@ -95,3 +95,62 @@ Here F_B(p,b)=integral p(z)[b(z+ell)-b(z)]^2 nu_B(dell)dz, as in SE12. To justif
 A ratio bounded above and away from zero is not supplied. Already for a velocity atom and A=1, the unsmoothed ratio is j_(2beta)/j_beta. Near zero this ratio tends to zero for every beta in (0,1): if 2beta<1 use its power |v|^beta, if 2beta=1 the numerator is logarithmic, and if 2beta>1 it is finite while j_beta diverges. This follows directly by scaling the Gaussian-mixture integral at small v. Thus BPC3's in-measure statement cannot be silently replaced by pointwise coercivity.
 
 In the scalar-potential equation, another J_beta convolution of the positive collision potential produces exactly Q, with the existing factor 1/beta. The new bounds provide forward and reverse posterior moments and a bounded auxiliary variance functional for this double-potential coefficient. They do not control the physical mixed transport term or complete the full-class Holder argument.
+
+
+## BPC5 — Higher potential order supplies higher inverse moments
+
+This extension was proposed by theorem_interface and reconstructed by root. It is appended after the frozen BPC1–BPC4 audit; it has not yet received that independent audit.
+
+Let m,beta>0, put a=m/2 and b=beta/2, and compare J_(m+beta) to J_m through gamma shapes a+b and a. The latent ratio is ell(s)=Gamma(a)s^b/Gamma(a+b). For any r>1 and 0<theta<m/beta,
+\[
+ \int \ell^r g_a
+ =\frac{\Gamma(a+rb)\Gamma(a)^{r-1}}{\Gamma(a+b)^r},
+ \qquad
+ \int g_a^{1+\theta}g_{a+b}^{-\theta}
+ =\frac{\Gamma(a-\theta b)\Gamma(a+b)^\theta}
+ {\Gamma(a)^{1+\theta}}.
+ \tag{BPC5.1}
+\]
+The same observation and common-convolution arguments prove these forward and reverse moment bounds for p=S J_m mu and q=S J_(m+beta)mu, with a factor M for the prior mass. If Q=S J_m(A J_beta mu), lambda<=A<=Lambda, use lambda q<=Q<=Lambda q to obtain the corresponding ratio estimates.
+
+For m=kappa beta with kappa>0 fixed, the constants are uniformly finite for 0<beta<1, at each fixed r>1 and theta<kappa. Their limits as beta tends to zero are respectively
+\[
+ \frac{(\kappa+1)^r}{(\kappa+r)\kappa^{r-1}},
+ \qquad
+ \frac{\kappa^{1+\theta}}{(\kappa-\theta)(\kappa+1)^\theta}.
+ \tag{BPC5.2}
+\]
+These follow by Gamma(z)~1/z at zero and continuity on the remaining compact parameter interval. Thus one may supply any prescribed finite inverse moment by choosing kappa larger than its order. At the same time the exact Bessel transport coefficient m=kappa beta tends to zero. This is a quantitative comparison, not an absorption theorem.
+
+## BPC6 — An endpoint sublevel bound survives observation
+
+The missing endpoint inverse moment has a useful weak substitute. With a,b,kappa=a/b as above,
+\[
+ \mathbb P_{g_a}\{\ell<t\}
+ \le C_{a,b}t^\kappa,
+ \qquad
+ C_{a,b}=\frac{[\Gamma(a+b)/\Gamma(a)]^\kappa}{\Gamma(a+1)}.
+ \tag{BPC6.1}
+\]
+Indeed g_a has distribution function at s bounded by s^a/Gamma(a+1), since exp(-s)<=1. Substitute s=[t Gamma(a+b)/Gamma(a)]^(1/b).
+
+If L=E[ell|observation], convexity of (u-z)_+ and Tonelli give
+\[
+ E(u-L)_+\le E(u-\ell)_+
+ \le\frac{C_{a,b}}{\kappa+1}u^{\kappa+1}.
+\]
+On L<t the first integrand is at least u-t for u>t. Choose u=(1+1/kappa)t. Consequently
+\[
+ \mathbb P\{L<t\}
+ \le C_{a,b}\left(\frac{\kappa+1}{\kappa}\right)^\kappa t^\kappa.
+ \tag{BPC6.2}
+\]
+This applies to the observation defining q/p, even with arbitrary singular mu and a further common probability convolution. With m=kappa beta, its constant remains uniformly bounded for 0<beta<1 and tends to one as beta tends to zero. For Q>=lambda q,
+\[
+ \int_{\{Q/p<t\}}p
+ \le C_\kappa(t/\lambda)^\kappa M.
+ \tag{BPC6.3}
+\]
+In the original case m=beta, kappa=1, one may take C_1=2 uniformly: C_(b,b)=Gamma(2b)/(b Gamma(b)^2)=1/[b B(b,b)]<=1, since b<1 and (1-s)^(b-1)>=1 in the beta integral. This proves the linear sublevel bound 2t M (and 2t M/lambda for Q) without claiming finiteness of the endpoint inverse first moment.
+
+The endpoint bound is about p-mass, not Lebesgue measure. It does not allow unweighted derivative estimates to be inferred without a separate inequality. All physical transport and entropy obligations remain open.

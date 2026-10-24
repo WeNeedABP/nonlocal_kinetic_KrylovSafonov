@@ -6,7 +6,7 @@ pending.** This is a one-dimensional scalar jump-process result. It is
 not a coupling theorem for the full kinetic state, and it does not resolve
 the target estimate.
 
-## SC1 — Exact hypotheses and conclusion
+## SCP1 — Exact hypotheses and conclusion
 
 Fix sigma in (0,2), 0<lambda<=Lambda, and delta>0. Write
 nu(w)=|w|^(-1-sigma). Let
@@ -15,7 +15,7 @@ nu(w)=|w|^(-1-sigma). Let
  K(t,y,w)=\lambda\nu(w)+r(t,y,w),\qquad
  0\le r\le(\Lambda-\lambda)\nu,
  \qquad r(t,y,w)=r(t,y,-w),
- \tag{SC1.1}
+ \tag{SCP1.1}
 \]
 
 where r is Borel and vanishes for |w|<delta. Consider the scalar generator
@@ -36,7 +36,7 @@ only on sigma,lambda,Lambda, such that, for a_0=y_1-y_2,
  \mathbb P(\tau>t)
  \le \min\{1,2|a_0|^\gamma(\kappa t)^{-\gamma/\sigma}\},
  \qquad t>0,
- \tag{SC1.2}
+ \tag{SCP1.2}
 \]
 
 and, for every beta in (0,gamma),
@@ -45,14 +45,14 @@ and, for every beta in (0,gamma),
  \mathbb E\left[\sup_{0\le u\le\tau}
                    |Y_u^1-Y_u^2|^\beta\right]
  \le \frac{\gamma}{\gamma-\beta}|a_0|^\beta.
- \tag{SC1.3}
+ \tag{SCP1.3}
 \]
 
 For a_0=0 take tau=0. The constants are independent of delta and of all
 base-variable oscillations. In particular tau is finite almost surely.
 
 An extension useful for closed-shear examples is allowed: replace
-lambda nu in SC1.1 by a deterministic, base-independent, even density
+lambda nu in SCP1.1 by a deterministic, base-independent, even density
 b(t,w)>=lambda nu, retaining the total upper bound K<=Lambda nu and
 a nonnegative residual r supported on |w|>=delta. The additional
 b-lambda nu intensity is coupled synchronously and changes none of the
@@ -63,7 +63,7 @@ additive process with deterministic density b is constructed by its
 Poisson random measure; its centered small-jump integral is well defined
 under the stable upper bound.
 
-## SC2 — Exact joint jump measure
+## SCP2 — Exact joint jump measure
 
 At an off-diagonal state (y_1,y_2), put a=y_1-y_2 and define
 
@@ -87,7 +87,7 @@ The removed density m_a is even. Its two branch masses are equal:
 \[
  R(a):=\int q_a(w)dw
       =\frac{2^\sigma\lambda}{\sigma}|a|^{-\sigma}.
- \tag{SC2.1}
+ \tag{SCP2.1}
 \]
 
 To obtain the integral, for a>0 split the minimum at w=-a/2.
@@ -114,13 +114,13 @@ difference A=Y^1-Y^2 has generator, at a!=0,
  =R(a)[\psi(0)+\psi(2a)-2\psi(a)]
    +\frac12\int\Delta_w^2\psi(a)
                   |r_1(w)-r_2(w)|dw.
- \tag{SC2.2}
+ \tag{SCP2.2}
 \]
 
 In particular the two baseline branches send A to 0 and 2a at the
 same rate R(a). The synchronous jumps do not change A.
 
-## SC3 — Small powers absorb every fixed contrast
+## SCP3 — Small powers absorb every fixed contrast
 
 Put gamma_0=min(sigma/2,1/2). For 0<gamma<=gamma_0 and a!=0,
 
@@ -130,7 +130,7 @@ Put gamma_0=min(sigma/2,1/2). For 0<gamma<=gamma_0 and a!=0,
  \quad
  C_\sigma=4\sqrt2\left(\frac{2\log2}{\sigma}
                                +\frac4{\sigma^2}\right).
- \tag{SC3.1}
+ \tag{SCP3.1}
 \]
 
 By symmetry and scaling it suffices to take a=1. Concavity of x^gamma
@@ -144,7 +144,7 @@ For z=|w|>=1 its positive part is at most
 
 Integration over both signs gives the bound
 4 gamma 2^gamma [log(2)/(sigma-gamma)+1/(sigma-gamma)^2], which is
-at most C_sigma gamma. This proves SC3.1 without excluding the landing
+at most C_sigma gamma. This proves SCP3.1 without excluding the landing
 point a+w=0; that point contributes a negative second difference.
 
 Define
@@ -161,12 +161,12 @@ If Lambda>lambda choose
 \]
 
 if Lambda=lambda choose gamma=gamma_0. In both cases set
-kappa=B_sigma lambda/2. Equations SC2.2 and SC3.1 give
+kappa=B_sigma lambda/2. Equations SCP2.2 and SCP3.1 give
 
 \[
  \widetilde{\mathcal L}_t |a|^\gamma
  \le -\kappa |a|^{\gamma-\sigma},\qquad a\ne0.
- \tag{SC3.2}
+ \tag{SCP3.2}
 \]
 
 Indeed 2^gamma<=sqrt2, so the baseline contribution is at most
@@ -175,14 +175,14 @@ most (Lambda-lambda)C_sigma gamma |a|^(gamma-sigma)/2. No smallness of
 Lambda/lambda is required. The exponent, rather than the permitted
 contrast, becomes small.
 
-## SC4 — Construction through the apparent rate singularity
+## SCP4 — Construction through the apparent rate singularity
 
 Use a common marked Poisson random measure of intensity lambda nu for
 the baseline first-coordinate jumps. At a!=0, a jump with increment w
 is assigned to the first off-diagonal branch with probability
 q_a(w)/(lambda nu(w)), to the second with probability
 q_(-a)(w)/(lambda nu(w)), and is synchronous otherwise. The marginal
-and compensation calculation in SC2 specifies its second-coordinate
+and compensation calculation in SCP2 specifies its second-coordinate
 integral. Equivalently, until the next change of A, interlace the finite
 off-diagonal events with the symmetric synchronous Levy process of
 density lambda nu-m_a. The optional extra b-lambda nu is synchronous.
@@ -215,21 +215,21 @@ meeting jump, rather than an unaddressed accumulation boundary. This
 point is specific to the finite residual cutoff and the reset/doubling
 baseline coupling.
 
-## SC5 — Lyapunov stopping, meeting tail, and maximum
+## SCP5 — Lyapunov stopping, meeting tail, and maximum
 
 Stop before leaving the annulus 1/n<|A|<n, before time n, and at
 meeting. Before this stopping time the off-diagonal rates are bounded;
 the residual jump gamma-moment is finite since gamma<sigma. The
 pure-jump Dynkin formula for |A|^gamma is therefore valid, despite
-the cost not being smooth at its absorbing zero. Use SC3.2, then
-Fatou and monotone convergence as n tends to infinity. SC4 excludes
+the cost not being smooth at its absorbing zero. Use SCP3.2, then
+Fatou and monotone convergence as n tends to infinity. SCP4 excludes
 an unaccounted finite accumulation at zero. This gives
 
 \[
  \mathbb E|A_t|^\gamma+
  \kappa\mathbb E\int_0^{t\wedge\tau}|A_u|^{\gamma-\sigma}du
  \le |a_0|^\gamma.
- \tag{SC5.1}
+ \tag{SCP5.1}
 \]
 
 The same conditional argument makes |A_t|^gamma, with A absorbed at
@@ -238,18 +238,18 @@ zero, a nonnegative supermartingale. In particular, for every r>0,
 \[
  \mathbb P\left(\sup_{u\ge0}|A_u|\ge r\right)
  \le\min\{1,|a_0|^\gamma r^{-\gamma}\}.
- \tag{SC5.2}
+ \tag{SCP5.2}
 \]
 
 For a direct tail estimate let tau_r be the first time |A|>=r. Since
-gamma-sigma<0, SC5.1 stopped also at tau_r implies
+gamma-sigma<0, SCP5.1 stopped also at tau_r implies
 
 \[
  \mathbb E(t\wedge\tau\wedge\tau_r)
  \le\kappa^{-1}|a_0|^\gamma r^{\sigma-\gamma}.
 \]
 
-Separate the event tau_r<=t and use SC5.2 on that event. On
+Separate the event tau_r<=t and use SCP5.2 on that event. On
 {tau>t,tau_r>t} the stopped time in the preceding display equals t.
 Therefore
 
@@ -260,12 +260,12 @@ Therefore
 \]
 
 Taking r=(kappa t)^(1/sigma), and also using the trivial probability
-bound one, proves SC1.2. This argument permits exit overshoots: their
+bound one, proves SCP1.2. This argument permits exit overshoots: their
 terminal cost is nonnegative and is discarded, not bounded by r^gamma.
-Finally integration of SC5.2 against beta r^(beta-1)dr gives precisely
-SC1.3 for beta<gamma.
+Finally integration of SCP5.2 against beta r^(beta-1)dr gives precisely
+SCP1.3 for beta<gamma.
 
-## SC6 — Deterministic time factors and semigroup implication
+## SCP6 — Deterministic time factors and semigroup implication
 
 If the whole scalar generator is multiplied by a deterministic positive
 locally integrable factor c(t), make the operational-time change
@@ -276,7 +276,7 @@ time-reparametrized Borel coefficients. The meeting bound becomes
  \mathbb P(\tau>t)
  \le\min\{1,2|a_0|^\gamma
                       (\kappa\Theta(t))^{-\gamma/\sigma}\}.
- \tag{SC6.1}
+ \tag{SCP6.1}
 \]
 
 The maximum estimate is unchanged. In particular c>=c_*>0 gives the
@@ -297,6 +297,6 @@ This is a scalar common-part estimate, uniform in the microscopic
 cutoff and valid despite possible forward receiving-density
 concentration. A closed scalar shear variable, such as the one in
 N10, may use it after its exact generator reduction. A velocity reset
-in a genuinely kinetic pair leaves a position discrepancy, so SC2's
+in a genuinely kinetic pair leaves a position discrepancy, so SCP2's
 jump-to-zero mechanism is unavailable for the full kinetic state.
 No kinetic overlap or full-target Holder conclusion is asserted.

@@ -1,6 +1,6 @@
 # Same-kernel coupling for the closed focusing family
 
-**Status: CANDIDATE AUXILIARY RESULT.** The scalar-coupling construction used below is being independently reconstructed in `scalar_coupling_probe.md`; the kinetic calculation here is self-checked. This is a test of the N10 concentration mechanism against a same-kernel fractional-distance contraction. It is not the full target theorem: the estimate is aligned to one prescribed focusing horizon and does not supply SK1 at every later block start.
+**Status: CANDIDATE AUXILIARY RESULT.** The scalar-coupling construction used below is proved in `scalar_coupling_probe.md`, frozen `45292c4a2feb92d0188446803beb88193493c48b`, by a separate worker who was given the proposed coupling mechanism. This worker reconstructed that complete proof without finding a material gap. The kinetic calculation and the dimension extension FC5 below are self-checked; a separate audit is pending. This is a test of the N10 concentration mechanism against a same-kernel fractional-distance contraction. It is not the full target theorem: the estimate is aligned to one prescribed focusing horizon and does not supply SK1 at every later block start.
 
 Write `sigma=2s`, in `d=1`. Fix `0<lambda<=Lambda`, a horizon `T>0`, and an increment-even scalar coefficient `b(t,y,z)` between lambda and Lambda. Assume it has a deterministic, base-independent even component `b_0(t,z)>=lambda`, with `b_0<=b`, and that the nonnegative remainder `b-b_0` vanishes for `|z|<delta_0`, for some `delta_0>0`. The actual kinetic process is then explicitly constructible from a time-inhomogeneous additive component and a finite-rate remainder. The corresponding velocity cutoff is bounded below by `delta_0/T` throughout the interval. This includes the finite-shell N10 examples: take the base-independent minimum of their coefficient over the phase y, which equals their constant additive coefficient off the finitely many microscopic shells. In the simpler special case `b=lambda` below `delta_0`, one may take `b_0=lambda` everywhere.
 
@@ -45,7 +45,7 @@ Let `D_0=Delta x_0+T Delta v_0`, and let
 M_D=\sup_{0\le t\le\tau\wedge(T/2)}|D_t|.
 \]
 
-The scalar Lyapunov and stopping estimates imply, for all `p<gamma/sigma` and `q<gamma`,
+The scalar Lyapunov and stopping estimates imply, for all `0<p<gamma/sigma` and `0<q<gamma`,
 
 \[
 \mathbb P(\tau>t)
@@ -177,3 +177,63 @@ For a sufficiently large structural A, the coefficient is at most one half. All 
 The identity (FC2.1) uses two properties: Y has a closed scalar generator, and after the two Y values meet their entire future scalar kernels coincide. For a general kinetic kernel, its coefficient in Y coordinates also depends on the hidden velocity. Even at equal Y, the two coefficients can differ. Synchronous continuation then has the wrong marginal laws. OP4 in `overlap_probe.md` already gives an exact smooth scalar-increment example of this closure failure.
 
 The contraction here is also aligned to one prescribed focus horizon T. After a block restart, the same kernel has not automatically acquired a new focus at the next planned block endpoint. Consequently (FC3.5) cannot be silently iterated as SK1, and it proves neither a full-class contraction nor the local Holder estimate with arbitrary bounded source. It is a concrete positive test of the known concentration mechanism, with its hidden terminal velocity error controlled explicitly.
+
+## FC5 — The same conclusion in every dimension
+
+The preceding proof extends to every `d>=1`, with `x,v,Y in R^d` and the same kinetic metric, using the following explicit replacement for the one-dimensional scalar input. Here “scalar evolution” in FC1 means a closed Markov evolution of Y; no hidden phase coordinate is allowed, but Y itself may be vector valued.
+
+Let `nu(w)=|w|^{-d-sigma}`, `a=Y^1-Y^2!=0`, and set
+
+\[
+q_a(w)=\frac\lambda2\min\{\nu(w),\nu(w+a)\},
+\qquad m_a=q_a+q_{-a}.
+\]
+
+Exactly as in SCP2, use the two branches `(w,w+a)` and `(w,w-a)` with densities `q_a,q_{-a}`, and keep `lambda nu-m_a` synchronous. Both marginals equal `lambda nu`; `m_a` is even; the difference resets to zero or doubles. Rotation invariance and scaling give the common branch mass
+
+\[
+R(a)=c_{d,\sigma}\lambda|a|^{-\sigma},
+\quad
+c_{d,\sigma}=\frac12\int_{\mathbb R^d}
+ \min\{|w|^{-d-\sigma},|w+e_1|^{-d-\sigma}\}\,dw
+\in(0,\infty).
+\tag{FC5.1}
+\]
+
+Finiteness follows by excluding the two separated possible singularities: near each one the other entry of the minimum is bounded, and at infinity the density is integrable. Positivity follows on any ball avoiding the two points. The constant in (FC5.1) is local to this formula and is not the Fourier-normalization constant elsewhere in the repository.
+
+For `0<gamma<=gamma_0=min(1/2,sigma/2)`,
+
+\[
+\int_{\mathbb R^d}(\Delta_w^2|a|^\gamma)_+\nu(w)\,dw
+\le C_{d,\sigma}\gamma |a|^{\gamma-\sigma}.
+\tag{FC5.2}
+\]
+
+Indeed, on `|w|<=|a|/2`, Taylor's formula and
+
+\[
+\|D^2|z|^\gamma\|\le C_d\gamma|a|^{\gamma-2}
+\quad\text{when }|a|/2\le|z|\le3|a|/2
+\]
+
+bound the positive second difference by `C_d gamma |a|^(gamma-2)|w|^2`. Its integral has the claimed size. On the complement, writing `r=|w|/|a|>=1/2`, the positive second difference is at most
+
+\[
+2|a|^\gamma[(1+r)^\gamma-1]
+\le2\gamma|a|^\gamma(1+r)^{\gamma_0}\log(1+r).
+\]
+
+The radial integral against `r^{-1-sigma}dr` is finite uniformly in gamma in the stated interval. This proves (FC5.2).
+
+The unmatched even residual is coupled exactly as in SCP2 and has intensity at most `(Lambda-lambda)nu`. The difference generator applied to `|a|^gamma` is therefore bounded above by
+
+\[
+\left[c_{d,\sigma}\lambda(2^\gamma-2)
++\tfrac12 C_{d,\sigma}\gamma(\Lambda-\lambda)\right]
+|a|^{\gamma-\sigma}.
+\]
+
+Choose a sufficiently small positive structural gamma to make the bracket strictly negative. SCP4's construction is unchanged: between the finitely many residual proposal times the vector difference only resets to zero or doubles, so no off-diagonal event accumulation is possible. The additional deterministic common additive density stays synchronous. The annular stopping, supermartingale maximum, and meeting-time estimates in SCP5–SCP6 then use the Euclidean norm and are identical to those in one dimension.
+
+Finally all steps FC1–FC3 use only vector integration by parts, the triangle inequality, subadditivity of powers below one, and these scalar-valued norm estimates. Their formulas therefore remain valid for vector D, Delta V, and Delta X. This proves the focus-aligned contraction (FC3.5) in every dimension, with structural constants depending also on d. It does not change the limitations in FC4.

@@ -19,9 +19,11 @@ The deadline is a cap on real elapsed execution, not a claim of six hours of act
 ## Current mathematical obligations
 
 1. Bessel route: control the signed mixed entropy integral for actual killed cutoff laws, uniformly in cutoff, smoothing scale and deterministic interior start; begin with d=1, sigma near2, fixed full ellipticity contrast. The scalar coefficient and signed measure source are already controlled.
-2. Coupling route: prove or disprove the precise state-dependent reference stability premise CC4.1, or replace it by a quantitative mechanism that does not spend a finite unreplenished contraction budget. Existing small-contrast results do not cover arbitrary contrast.
+2. Coupling route: CC4.1 was refuted by VRS1–VRS7. Work instead on same-kernel contraction or actual reset-label observability; existing small-contrast and prescribed-focus results do not cover arbitrary contrast.
 3. Counterexample challenge: investigate nonperiodic evolving concentrating profiles beyond the already excluded stationary/selfsimilar/logperiodic classes, using the exact extremal realization and the all-exponent negation.
 
 New durable mathematical results will be written in separate repository files, summarized with hashes, audited when complete, and pushed at milestones. Prior checked results are not to be silently strengthened.
 
 - 2026-10-24T17:17:08.495569+00:00: first mathematical milestone: VRS coefficient-stability counterexample independently audited; BFA additive/scalar signed-flux benchmarks reconstructed by root; BPC posterior moments independently audited; EP evolving-profile exclusions independently audited. Same-kernel coupling and scalar/focusing probes remain conditional/candidates. All are being committed and pushed with this current index.
+
+- 2026-10-24T17:47:56.880547+00:00: independently verified milestone main fd0ebc1d7b129c9f06ce7e6bb35bd2b69c0f6910. BPC5–BPC6 higher-order and endpoint posterior comparisons, SCP/FC prescribed-focus coupling, GP1–GP4 Gaussian conditional entropy rectangle, and AB1–AB4 conditional profile-to-counterexample bridge now have separate written NO_GAP_FOUND reviews. The approximate profile family and mixed-flux absorption remain unproved. RL1–RL6 exact reset-label identities are author-checked only. New concrete d=1 stationary fixed-set crossing/hitting argument is under construction. Current execution continues; deadline unchanged.

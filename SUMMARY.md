@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 7d9272af7ecdd99ea0fdd2669bd3933bfc2bef01
-SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; exact target unchanged and unresolved. New VRS refutation, signed-flux benchmarks, posterior bounds and evolving-profile exclusions recorded.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: CC4.1 now refuted. Full-class Bessel defect and same-kernel contraction remain open; research continues.
-READ_NEXT: Current milestone, exact target and NEXT_ACTION.
+SOURCE_HASH: 502f72610bca2b6a92e4ff58f12eb0065b23b351
+SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; exact target unchanged and unresolved. Two substantive milestones record audited partials/conditional reductions and explicit remaining obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full-radial mixed flux, same-kernel contraction and approximate-profile construction remain open. Execution continues.
+READ_NEXT: Current second milestone, exact target and NEXT_ACTION.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -585,9 +585,9 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reconstructs Borel repair, time-dependent den
 READ_NEXT: TR3 conditioning and TR4 limiting-order reconstruction.
 
 FILE: execution_window_20261024_6h.md
-SOURCE_HASH: e8ffc547a649a8ede568b5ee1c1c30f8d22c838c
-SUMMARY: Actual clock/work log for six-hour continuation; recovery and first substantive mathematical milestone recorded.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Deadline22:40:33Z remains fixed. No invented elapsed time or background continuation.
+SOURCE_HASH: fee780c4491590b23aea7ba940d4d57b85ecf6fb
+SUMMARY: Actual clock/work log for six-hour continuation; two substantive milestones, verified first push and active next mathematical probe recorded.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Deadline22:40:33Z fixed. No invented elapsed time or background continuation.
 READ_NEXT: Observed events and current work obligations.
 
 FILE: variable_reference_stability.md
@@ -621,16 +621,16 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent audit pending. BF4 uses recorded 
 READ_NEXT: BF2 scope versus actual physical time; BF3–BF4 benchmarks.
 
 FILE: bessel_posterior_comparison.md
-SOURCE_HASH: a86d9e2fec6a02aff37ed93d497297e338aea95b
-SUMMARY: CHECKED BPC1–BPC4: double/single Bessel Pearson moment at most pi/2, reverse theta moments uniform in beta, lower ratio outside small prior mass, and bounded auxiliary variance.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent audit at a86d9e2fec6a02aff37ed93d497297e338aea95b. theta<1; no pointwise lower coefficient or physical flux control.
-READ_NEXT: Gamma comparison, BPC3 sublevel quantifiers and BPC4 label truncation.
+SOURCE_HASH: bf58b3f7d7e95126cbc4276bf6eedbc17e458a66
+SUMMARY: CHECKED BPC1–BPC6: gamma comparisons give all finite forward moments, inverse moments below m/beta, weak endpoint sublevels and auxiliary variance for Bessel potential ratios.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate audits cover BPC1–BPC4 and BPC5–BPC6; current proofbf58b3f7d7e95126cbc4276bf6eedbc17e458a66. No pointwise ellipticity or physical mixed-flux control.
+READ_NEXT: BPC5 higher-order family and BPC6 posterior endpoint bound.
 
 FILE: bessel_posterior_comparison_audit.md
-SOURCE_HASH: 96b09f1716fe25a5f9bf2d8d463844404a05ec92
-SUMMARY: Separate written NO_GAP_FOUND for BPC1–BPC4 at a86d9e2fec6a02aff37ed93d497297e338aea95b.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Checks arbitrary-measure RN comparisons, beta-uniform constants and unbounded-label variance passage; no Holder conclusion.
-READ_NEXT: Forward/reverse gamma moments and exact measure scopes.
+SOURCE_HASH: 5537f7279aca64b5b608a807bbc19afe423f9700
+SUMMARY: Separate written NO_GAP_FOUND for BPC1–BPC4, plus a separately attributed BPC5–BPC6 addendum at final proofbf58b3f7d7e95126cbc4276bf6eedbc17e458a66.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verifies exact prefix hashes, gamma moments, inverse threshold, endpoint optimization and arbitrary-measure observation. No target conclusion.
+READ_NEXT: New BPC5–BPC6 review and provenance.
 
 FILE: evolving_profile_probe.md
 SOURCE_HASH: b17369df0bf529857f873a6aa6822b0b2318f08a
@@ -651,13 +651,49 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Author/root checked interfaces; separate audi
 READ_NEXT: SK1.2 sole premise, SK2 last-proposal AC and SK3 actual-kernel comparison.
 
 FILE: scalar_coupling_probe.md
-SOURCE_HASH: 991761fd804e24cc427120e9387fef39bd47e366
-SUMMARY: Candidate scalar coalescent coupling at arbitrary contrast for a finite-remainder additive-baseline class, with meeting-tail and maximal-distance bounds.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Author checked; independent audit pending. Does not itself couple full kinetic states or settle the target.
-READ_NEXT: Exact process construction and stopping/moment quantifiers.
+SOURCE_HASH: 45292c4a2feb92d0188446803beb88193493c48b
+SUMMARY: CHECKED SCP1–SCP6: scalar coalescent coupling at arbitrary contrast for the finite-remainder additive-baseline class, with meeting tails and maximum moments.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full review in focusing_coupling_audit at45292c4a2feb92d0188446803beb88193493c48b, including separate scalar subreview. Does not itself couple full kinetic states.
+READ_NEXT: SCP2–SCP4 exact marginal construction and SCP5 stopping limits.
 
 FILE: focusing_coupling_probe.md
-SOURCE_HASH: 455b15ee762f24e7b701a203c0614dbb2d6248f3
-SUMMARY: Candidate focus-aligned contraction for the closed-shear N10 family using scalar coalescence; concentration alone need not obstruct same-kernel coupling.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Depends on scalar_coupling_probe, audit pending. Only a prescribed focus horizon; not the all-horizon SK1.2 premise.
-READ_NEXT: Terminal position/velocity identity and exact finite-remainder hypothesis.
+SOURCE_HASH: d23a8fa861a6001693c303b3f300c2a46d23c454
+SUMMARY: CHECKED FC1–FC5: all-dimensional focus-aligned same-kernel contraction for the closed-shear N10 family, using scalar coalescence and a hidden terminal-velocity identity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate audit atd23a8fa861a6001693c303b3f300c2a46d23c454. Only one prescribed focus horizon; not all-horizon SK1.2 or the target.
+READ_NEXT: FC1 positive moment ranges and FC3–FC5 kinetic lift and terminal costs.
+
+FILE: focusing_coupling_audit.md
+SOURCE_HASH: 479922f63f887037f8c31bab333e9554c6a4d2c7
+SUMMARY: Separate written NO_GAP_FOUND for SCP1–SCP6 and FC1–FC5, with a separate full scalar subreview and exact final frozen hashes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Checks drift, marginals, nonexplosion, annular stopping, shared clocks and kinetic lift. Prescribed-focus subclass only.
+READ_NEXT: Frozen ledger and terminal velocity/success-failure estimates.
+
+FILE: gaussian_potential_entropy.md
+SOURCE_HASH: 1250a73807037f7152c27bba472effe6ada60165
+SUMMARY: CHECKED GP1–GP4: Gaussian entropy rectangle for full radial killed cutoff laws after any fixed Bessel velocity smoothing; coefficient-gradient and negative-diffusion errors have uniform budgets.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate audit at1250a73807037f7152c27bba472effe6ada60165. d=1, s>1/2; exact mixed transport integral remains unpaid, so no Holder conclusion.
+READ_NEXT: GP2 generalized posterior KL, GP3 finite Fisher drop and GP4 sole remaining term.
+
+FILE: gaussian_potential_entropy_audit.md
+SOURCE_HASH: 8fc6fe080383cafa150bfb4564a30451444f8dd5
+SUMMARY: Separate written NO_GAP_FOUND for GP1–GP4 at1250a73807037f7152c27bba472effe6ada60165, with a separate GP1/GP3 algebraic check.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reconstructs Gaussian matrices, label clipping, deBruijn endpoint and source BV chain rule. Does not assert flux absorption.
+READ_NEXT: Exact constants, source/horizon convention and final scope.
+
+FILE: approximate_profile_bridge.md
+SOURCE_HASH: 7aa897ee0f065687cb8370d36c03b614284932e3
+SUMMARY: CONDITIONAL AB1–AB4: compact smooth global approximate OU extremal profiles with subpower oscillation/defect yield bounded classical target counterexamples for every target exponent at one fixed tuple.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate audit at7aa897ee0f065687cb8370d36c03b614284932e3. Required profile family not constructed; full target unresolved.
+READ_NEXT: AB1 exact quantifiers, AB2 smooth kernel realization and AB3 continuation through time1.
+
+FILE: approximate_profile_audit.md
+SOURCE_HASH: 857450726f2b9635e57366391073b6306a165f6f
+SUMMARY: Separate written NO_GAP_FOUND for the complete conditional AB1–AB4 bridge at7aa897ee0f065687cb8370d36c03b614284932e3.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Checks full strip, smooth annular selection, generator-domain matching and every0<alpha<1. No approximate profile family supplied.
+READ_NEXT: Classical join at focusing time and exact negation quantifiers.
+
+FILE: reset_label_observability.md
+SOURCE_HASH: 408be2578e7221a9afb96f43697bc0060a6e0515
+SUMMARY: Self-checked RL1–RL6: actual finite-activity reset-label dissipation, moment defects, quantitative spatial-to-joint overlap transfer, and corrected-position martingale bracket.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent audit pending. Global reset and finite-activity interfaces explicit; required spatial overlap/observability still unproved.
+READ_NEXT: RL5 exact overlap inequality and RL6 correction/bracket limits.
