@@ -363,7 +363,7 @@ For this finite-jump model both martingales have jump quadratic covariation; tra
 
 \[
 \mathbb E\operatorname{Var}_{[0,T]}\langle U,Z\rangle
-\le\sqrt{(A_0+D_T)\,mathbb E\langle Z\rangle_T}.
+\le\sqrt{(A_0+D_T)\,\mathbb E\langle Z\rangle_T}.
 \tag{RL6.4}
 \]
 

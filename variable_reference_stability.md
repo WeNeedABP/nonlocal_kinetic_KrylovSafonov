@@ -356,3 +356,52 @@ VRS3 applies with the following explicit changes. On the old side there is no ad
 The two limiting coarse generators are again `aL_0+kappa p_i L_M`, with `p_1-p_0>=3/4`. The same bound `D_*` in (VRS4.4), finite nested choices for both kernels, and constant-lambda replacement below one common sufficiently small delta give (VRS5.2)–(VRS5.3). The perturbation remains pointwise nonnegative after that common replacement.
 
 This proves failure of CC4.1 even if its perturbation is required to satisfy `0<=b<=1` (write the size as `2eta`). Before the common small-jump cutoff repair, the old reference has only **two increment cells**, the coarse shell and its complement; after the repair it has three. Its sole nonconstant base coefficient is the smooth bounded gate. Consequently the obstruction already applies to a reference family with a fixed finite number of radial cells and uniform starting-point Holder estimates from the checked finite-partition theorem. The old reference is allowed to vary with eta, as is required when refuting a stability modulus uniform over that family. No claim is made about continuity at one fixed reference with constants allowed to depend on its full base-variable profile.
+
+## VRS8 — The added martingale can have vanishing quadratic variation
+
+**Post-audit strengthening, separate from VRS1–VRS7 frozen at `7b1691cdb0d66a297c0daef5c15e742d4bc11ea3`.** The preceding audited construction has an additional quantitative property which excludes another tempting stability premise.
+
+Use the nonnegative pair in VRS7, including its common constant-lambda cutoff repair, and write `Delta k=k^1-k^0`. The nested frequency choice permits imposing any extra lower bound on `n_1`; in particular require `n_1` to tend to infinity along the counterexample sequence. The shell separation and `sigma<2` give
+
+\[
+\sup_v\int_{\mathbb R}w^2\Delta k(v,w)\nu(dw)
+\le C_\sigma\eta\sum_{j=1}^N n_j^{\sigma-2}
+\le \frac{C_\sigma\eta}{1-2^{\sigma-2}}
+                  n_1^{\sigma-2}
+\longrightarrow0.
+\tag{VRS8.1}
+\]
+
+The common cutoff change cancels in Delta k. Its support is contained in `|w|<=2/n_1`, and its increment density is even. Consequently, for every bounded twice continuously differentiable real-velocity test with bounded second derivative,
+
+\[
+\| (L_{k^1}-L_{k^0})\phi\|_\infty
+\le\frac12\|\phi''\|_\infty
+      \sup_v\int w^2\Delta k(v,w)\nu(dw)
+\longrightarrow0.
+\tag{VRS8.2}
+\]
+
+The convergence is uniform over the unit ball of the second-derivative seminorm; the coefficient perturbation is still uniformly small as well. Nevertheless the endpoint cosine separation from VRS5/VRS7 stays bounded below by the same structural positive constant.
+
+There is also an actual-noise interpretation. Construct the new process by the old kernel evaluated at the new process's current state, plus an independent finite proposal channel for Delta k. The sum R of accepted added increments is a square-integrable martingale, because this added kernel is even and has bounded jump support. On a fixed time interval,
+
+\[
+\mathbb E\sup_{t\le T}|R_t|^2
+\le4T\sup_v\int w^2\Delta k(v,w)\nu(dw)
+\longrightarrow0.
+\tag{VRS8.3}
+\]
+
+Thus a uniformly vanishing added martingale does not imply endpoint stability over the varying reference family. This does **not** say that the two velocity paths differ by R: the reference acceptances are evaluated at different states in the two actual evolutions, exactly as diagnosed in CC2.
+
+For `0<sigma<1`, the same finite shells also satisfy
+
+\[
+\sup_v\int |w|\Delta k(v,w)\nu(dw)
+\le \frac{C_\sigma\eta}{1-2^{\sigma-1}}
+                    n_1^{\sigma-1}\longrightarrow0.
+\tag{VRS8.4}
+\]
+
+The expected total variation of R on `[0,T]` is at most T times this bound. Even this stronger smallness does not restore a uniform endpoint modulus for the varying references. Neither statement concerns a fixed reference with its own regularity constants, and neither is a same-kernel starting-point counterexample.

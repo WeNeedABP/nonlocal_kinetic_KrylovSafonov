@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 502f72610bca2b6a92e4ff58f12eb0065b23b351
-SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; exact target unchanged and unresolved. Two substantive milestones record audited partials/conditional reductions and explicit remaining obligations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full-radial mixed flux, same-kernel contraction and approximate-profile construction remain open. Execution continues.
-READ_NEXT: Current second milestone, exact target and NEXT_ACTION.
+SOURCE_HASH: 57fcf27e7d8eb1560c99f2bd41a4a7614bfb241b
+SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; target unchanged and unresolved. New reviewed position-independent and stationary Holder theorems recorded with exact restrictions.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted time-dependent x-dependent kernels remain open. Execution continues beyond third milestone.
+READ_NEXT: Current third milestone, exact target and full-class obligations.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -393,10 +393,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: 0cf242bb016688b5bf0793880e05c06118f8cf5d
-SUMMARY: Current navigation to all proofs, audits and intermediate research, including small-contrast and measurable-time additive-reference partial Holder theorems.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target visibly unresolved; additional hypotheses and review provenance explicit.
-READ_NEXT: Start here and reviewed partial-results table.
+SOURCE_HASH: cacd59906f8ac5e5f97933f0a49e0b5910096fb7
+SUMMARY: Repository landing page links the exact target, resumable state, reviewed partial Holder theorems and intermediate calculations, with full-target unresolved status prominent.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Latest additions are position-independent arbitrary-contrast Holder in all d and stationary arbitrary-kernel Holder in d=1. No unrestricted conclusion.
+READ_NEXT: Partial-results table and active continuation notes.
 
 FILE: refreshment_probe.md
 SOURCE_HASH: 283f37324fe8ff153fc76205b10e3a82882d86cb
@@ -585,16 +585,16 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reconstructs Borel repair, time-dependent den
 READ_NEXT: TR3 conditioning and TR4 limiting-order reconstruction.
 
 FILE: execution_window_20261024_6h.md
-SOURCE_HASH: fee780c4491590b23aea7ba940d4d57b85ecf6fb
-SUMMARY: Actual clock/work log for six-hour continuation; two substantive milestones, verified first push and active next mathematical probe recorded.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Deadline22:40:33Z fixed. No invented elapsed time or background continuation.
-READ_NEXT: Observed events and current work obligations.
+SOURCE_HASH: eff0a737ff369f30a007abba2741210a2d2eb66b
+SUMMARY: Actual clock/work log for the six-hour continuation, with three substantive milestones and independently verified pushes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Deadline22:40:33Z fixed; no invented elapsed time or unattended continuation.
+READ_NEXT: Latest observed event and active probes.
 
 FILE: variable_reference_stability.md
-SOURCE_HASH: 7b1691cdb0d66a297c0daef5c15e742d4bc11ea3
-SUMMARY: CHECKED VRS1–VRS7: arbitrarily close finite-shell coefficients in any fixed strict ellipticity interval have time-one endpoint cost separated from zero; nonnegative perturbations and three-cell old references suffice.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent audit verifies frozen7b1691cdb0d66a297c0daef5c15e742d4bc11ea3. Refutes CC4.1, not starting-point Holder regularity.
-READ_NEXT: VRS3 fast-law identification, VRS5 cutoff repair, VRS7 monotone strengthening.
+SOURCE_HASH: 88f7f8ba2e73634805bc5db12243e4e862e49b84
+SUMMARY: CHECKED VRS1–VRS7 refute uniform coefficient stability; new self-checked VRS8 strengthens perturbations to vanishing quadratic-variation rate and C2 generator norm.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: VRS1–7 audit at7b1691cdb0d66a297c0daef5c15e742d4bc11ea3; VRS8 separate audit pending. Does not refute same-kernel Holder.
+READ_NEXT: VRS7 monotone construction and VRS8 exact small-noise scope.
 
 FILE: variable_reference_stability_audit.md
 SOURCE_HASH: 616f13f8947cb8be79155ac13e091f183c98caf3
@@ -693,7 +693,67 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Checks full strip, smooth annular selection, 
 READ_NEXT: Classical join at focusing time and exact negation quantifiers.
 
 FILE: reset_label_observability.md
-SOURCE_HASH: 408be2578e7221a9afb96f43697bc0060a6e0515
-SUMMARY: Self-checked RL1–RL6: actual finite-activity reset-label dissipation, moment defects, quantitative spatial-to-joint overlap transfer, and corrected-position martingale bracket.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent audit pending. Global reset and finite-activity interfaces explicit; required spatial overlap/observability still unproved.
-READ_NEXT: RL5 exact overlap inequality and RL6 correction/bracket limits.
+SOURCE_HASH: 955f6be41187618dcc24a1425aa9d038d6564c11
+SUMMARY: CHECKED RL1–RL6: actual finite-rate reset-label dissipation, moment defects, spatial-to-joint overlap transfer and corrected-position martingale bracket.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate audit at955f6be41187618dcc24a1425aa9d038d6564c11. Finite-activity/global-reset scope; spatial observability and target interfaces remain open.
+READ_NEXT: RL5 quantitative overlap transfer and RL6 bracket limits.
+
+FILE: reset_label_observability_audit.md
+SOURCE_HASH: 51806e14dbb3733bc0adf6dad1dd6e4e9e38721a
+SUMMARY: Separate written NO_GAP_FOUND for RL1–RL6 at955f6be41187618dcc24a1425aa9d038d6564c11; reviewer authored related notes, disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Checks positive-mixture FA1 extension, moments, initial-overlap term and terminal-label martingale. No infinite-activity or observability conclusion.
+READ_NEXT: Frozen scope and RL6 reconstruction.
+
+FILE: smooth_velocity_entropy.md
+SOURCE_HASH: 3253de03ad11673a6fbecbe7ab49e7a863259454
+SUMMARY: CHECKED SVE1–SVE3: fixed J4 velocity smoothing bounds the original full-radial collision entropy and negative Gaussian commutator for every0<sigma<2 in d=1.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root shared-discussion review at3253de03ad11673a6fbecbe7ab49e7a863259454. Sole signed mixed flux remains unpaid; lower ellipticity not used to establish mixing.
+READ_NEXT: SVE2 original collision pairing and SVE3 conditional rectangle.
+
+FILE: smooth_velocity_entropy_audit.md
+SOURCE_HASH: 7921bca176ef2bb4f7afeef47da94326bfcab9f0
+SUMMARY: Root shared-discussion NO_GAP_FOUND reconstruction of SVE1–SVE3 at3253de03ad11673a6fbecbe7ab49e7a863259454.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Provenance disclosed; no mixed-flux estimate or target theorem.
+READ_NEXT: Derivative bounds, self-adjoint pairing and source/entropy signs.
+
+FILE: spatially_homogeneous_fourier.md
+SOURCE_HASH: e9de79a9fab9997e16dfa03e76c0e0ac93eed51e
+SUMMARY: CHECKED SHF1–SHF6: arbitrary-contrast x-independent kernels have cutoff-uniform stretched-exponential spatial Fourier operator contraction and projected density Ct^(-d(1+sigma)/sigma).
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole-candidate and separate child reviews at e9de79a9fab9997e16dfa03e76c0e0ac93eed51e. No x-dependent extension.
+READ_NEXT: SHF3–SHF4 exact steering sublaws, coalescence and complex cancellation.
+
+FILE: spatially_homogeneous_holder.md
+SOURCE_HASH: 4f9f9b7dc6469c18380ea19ba3edc80bf86cf2ec
+SUMMARY: CHECKED XH1–XH5: target-shaped Holder estimate in every d, arbitrary contrast, for k(t,v,w) independent of position; arbitrary measurable base-velocity/radial/angular variation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole-candidate audit at4f9f9b7dc6469c18380ea19ba3edc80bf86cf2ec. Explicit classical domain; position independence is an extra hypothesis.
+READ_NEXT: XH3 projected occupation and XH4 actual-kernel essential-source comparison.
+
+FILE: spatially_homogeneous_audit.md
+SOURCE_HASH: 5390dd238389ffc1d1f07faf90875a9381ce8fb4
+SUMMARY: Separate written NO_GAP_FOUND for complete SHF1–SHF6 and XH1–XH5; separate child reconstruction of SHF also found no gap.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen hashes e9de79... and4f9f9...; proper position-independent subclass only, not full target.
+READ_NEXT: Equal-mass coupling, Fourier iteration and subclass-preserving Holder interface.
+
+FILE: stationary_crossing_gap.md
+SOURCE_HASH: fc8c32f0e09710a61a838c2486fe350408dd276f
+SUMMARY: CHECKED SCG1–SCG8: derivative-free stationary OU gap in d=1, localized constant-offset version, and power decay under an integrated normalized shape-variation budget.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate audit atfc8c32f0e09710a61a838c2486fe350408dd276f. Fixed-set crossing does not provide arbitrary spacetime occupation.
+READ_NEXT: SCG4 stopped landing count, SCG7 local contacts and SCG8 exact extra hypotheses.
+
+FILE: stationary_crossing_audit.md
+SOURCE_HASH: 9651ee1707461de06b2f0e87d9b5e7a088c4703c
+SUMMARY: Separate written NO_GAP_FOUND for SCG1–SCG6 and post-audit SCG7–SCG8, final proof fc8c32f0e09710a61a838c2486fe350408dd276f.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Checks original prefix hash, conditional proposals, measurable-set crossing, offsets and amplitude sign. No full time-dependent conclusion.
+READ_NEXT: Two review scopes and localized/shape-variation addendum.
+
+FILE: stationary_holder.md
+SOURCE_HASH: 6284deb73f74ef832b40ac7e9d3773ce692776c7
+SUMMARY: CHECKED ST1–ST6: d=1 stationary bounded classical extremal solutions have full interior Holder regularity, arbitrary contrast and radial/base dependence.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate audit at6284deb73f74ef832b40ac7e9d3773ce692776c7, with independent primary parabolic theorem check. Stationarity and d=1 are extra restrictions.
+READ_NEXT: ST4 tail induction, ST5 nonzero-velocity scaling and ST6 pairwise patching.
+
+FILE: stationary_holder_audit.md
+SOURCE_HASH: e296abd175f1835afc2514ec329a5ff978d87899
+SUMMARY: Separate written NO_GAP_FOUND for complete ST1–ST6 at6284deb73f74ef832b40ac7e9d3773ce692776c7.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independently inspected Chang Lara–Davila1109.3247v2 theorem/class and all application hypotheses. Stationary d=1 only.
+READ_NEXT: Nonzero-velocity tail normalization and exact primary-source interface.

@@ -17,6 +17,7 @@ The following prove the target-shaped estimate in the explicit local C1 in time 
 
 | Kernel restriction | Proof | Review | Additional constant dependence |
 | --- | --- | --- | --- |
+| Independent of position; arbitrary measurable time, base velocity, radius and direction, at arbitrary contrast | [spatially_homogeneous_holder.md](spatially_homogeneous_holder.md), [Fourier lemma](spatially_homogeneous_fourier.md) | [spatially_homogeneous_audit.md](spatially_homogeneous_audit.md) | None beyond d, s, lambda, Lambda |
 | Uniformly small perturbation of an arbitrary measurable time-dependent additive reference | [time_dependent_reference_holder.md](time_dependent_reference_holder.md) | [time_reference_audit.md](time_reference_audit.md) | Reference ellipticity bounds; no radial or time regularity norm |
 | Arbitrary measurable base, radius and direction; sufficiently small ellipticity contrast | [small_contrast_holder.md](small_contrast_holder.md) | [independent audit](small_contrast_independent_audit.md), [second audit](small_contrast_holder_audit.md) | None beyond d, s, lambda, Lambda within the small-contrast regime |
 | Independent of jump radius; arbitrary measurable base and angular dependence | [angular_holder.md](angular_holder.md) | [angular_holder_audit.md](angular_holder_audit.md) | None beyond d, s, lambda, Lambda |
@@ -25,6 +26,8 @@ The following prove the target-shaped estimate in the explicit local C1 in time 
 
 These are proper subclasses, in all spatial dimensions. The reviews are separate written LLM mathematical checks, not formal verification or external expert certification.
 
+There is also a reviewed [one-dimensional stationary theorem](stationary_holder.md), with arbitrary radial/base dependence and arbitrary contrast; [its audit](stationary_holder_audit.md) checks the nonzero-velocity parabolic interface against the primary source. It imposes stationarity and does not settle the time-dependent target.
+
 ## Full-class work and intermediate notes
 
 [conditional_holder_bridge.md](conditional_holder_bridge.md) proves the conditional route from a uniform projected spacetime occupation bound to Holder continuity. That occupation premise remains unproved. The alternative spatial-overlap route is recorded in [relative_variance.md](relative_variance.md) and [label_insertion.md](label_insertion.md).
@@ -32,6 +35,8 @@ These are proper subclasses, in all spatial dimensions. The reviews are separate
 The [Kakeya interface](kakeya_occupation_interface.md) identifies the additional quantitative measure-control step that a low-dimensional argument would need. Forward-density concentration and geometric toy constructions in this repository are explicitly scoped; they are not counterexamples to the requested backward Holder estimate.
 
 Intermediate calculations, failed approaches, and audits are preserved as repository files and indexed in SUMMARY.md. The 2026-10-24 continuation is checkpointed with its actual timing and all completed proof/audit files. The earlier three-hour window ended and was not silently renewed.
+
+The latest explicit six-hour continuation runs from2026-10-24T16:40:33Z to22:40:33Z. Its actual events and active status are recorded in [execution_window_20261024_6h.md](execution_window_20261024_6h.md).
 
 ### Current continuation notes
 
@@ -45,5 +50,11 @@ Intermediate calculations, failed approaches, and audits are preserved as reposi
 - [Contrast continuation calculation](contrast_continuation_probe.md): exact limits of the present perturbative certificate; no refutation of arbitrary-contrast regularity.
 
 - [Fixed additive reference](additive_reference_holder.md) and [measurable time-dependent reference](time_dependent_reference_holder.md): reviewed extensions to small perturbations of references with arbitrary radial shape and possibly large ellipticity contrast.
+
+- [Stationary crossing gap](stationary_crossing_gap.md): reviewed derivative-free one-dimensional stationary rigidity and an explicit slowly evolving profile consequence.
+- [Approximate-profile bridge](approximate_profile_bridge.md): a reviewed conditional route to actual counterexamples; the required profile family has not been constructed, and the stationary one-dimensional version is now excluded.
+- [Variable-reference stability obstruction](variable_reference_stability.md): disproves a proposed uniform coefficient-stability premise, including monotone perturbations; it is not a Holder counterexample.
+- [Gaussian potential entropy](gaussian_potential_entropy.md) and [smooth velocity entropy](smooth_velocity_entropy.md): precise conditional rectangles retaining one unbounded signed mixed term.
+- [Reset-label identities](reset_label_observability.md): reviewed actual-law moment and dissipation estimates; the required spatial overlap remains unproved.
 
 The corresponding audit files and frozen versions are listed in SUMMARY.md.
