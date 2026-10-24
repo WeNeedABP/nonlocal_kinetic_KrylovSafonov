@@ -114,8 +114,7 @@ Multiply by one half for the small-martingale event and by the positive initial 
 For a successful path define the probability measure on the phase circle
 \[
  \mu_x=\frac1n\sum_{j=1}^n
-       \delta_{\omega(q_{\rm start}-t_j(x))\ {
-m mod}\ 2\pi}.
+       \delta_{\omega(q_{\rm start}-t_j(x))\bmod 2\pi}.
 \]
 For an integer m>=1 its Fourier coefficient has the pathwise estimate
 \[

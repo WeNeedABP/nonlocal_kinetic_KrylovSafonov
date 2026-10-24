@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 2075ff8ca9aaa439de89e188e7efea71f9056972
-SUMMARY: Current compact active checkpoint: exact target unresolved; reviewed all-d affine-phase and packed-switching results; TFR isolates uniform autonomous time-switching occupation UTA.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full measurable-kernel theorem remains open; execution continues.
-READ_NEXT: Exact UTA quantifiers, next action and actual window boundary.
+SOURCE_HASH: 1899e49feeaac8e0abb6db771dd1fa33ed9130b4
+SUMMARY: Closing research checkpoint: exact target unresolved; reviewed all-d phase/interface theorems and exact unproved UTA premise.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Six-hour boundary22:40:33Z; no background continuation. Exact target retained.
+READ_NEXT: Current next action, precise UTA quantifiers and scope of partial results.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -393,7 +393,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: d546fe8c2b17c33e2a904654c4978da67c562047
+SOURCE_HASH: e7704b401af68d2ab29c4068e895a74f064dec0d
 SUMMARY: Repository landing page links the exact target, resumable state, reviewed partial Holder theorems and intermediate calculations, with full-target unresolved status prominent.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Latest additions are position-independent arbitrary-contrast Holder in all d and stationary arbitrary-kernel Holder in d=1. No unrestricted conclusion.
 READ_NEXT: Partial-results table and active continuation notes.
@@ -585,10 +585,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reconstructs Borel repair, time-dependent den
 READ_NEXT: TR3 conditioning and TR4 limiting-order reconstruction.
 
 FILE: execution_window_20261024_6h.md
-SOURCE_HASH: 8393fbcfc881aa9d5372afbc20fe92c7230dfb85
-SUMMARY: Actual UTC work log through fifth mathematical milestone preparation.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Hard deadline22:40:33Z; no invented duration or background continuation.
-READ_NEXT: Latest observed event.
+SOURCE_HASH: 51aed8b28b47e5a64966d02354156ecffffb7b4d
+SUMMARY: Actual observed six-hour window16:40:33Z–22:40:33Z, milestone pushes and closing verification record.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Timing log, not a claim of separately measured active-compute time.
+READ_NEXT: Closing record and checkpoint for current mathematics.
 
 FILE: variable_reference_stability.md
 SOURCE_HASH: 88f7f8ba2e73634805bc5db12243e4e862e49b84
@@ -1029,9 +1029,9 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separately reviewed atcaf52b5c61a8f6a28b98de5
 READ_NEXT: Exact covariance powers, auxiliary matrix and physical-time integrability.
 
 FILE: phase_variation_gap.md
-SOURCE_HASH: a3aca0c6f27527f6ffbf214f97790c5e0dbaf263
+SOURCE_HASH: 1f292e6ced9f2f0f8206dd393b796742ef801eaf
 SUMMARY: CHECKED PVG1–6: fixed-oscillation defect gap under an integrated normalized-phase variation bound, arbitrary harmonic count.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separately reviewed ata3aca0c6f27527f6ffbf214f97790c5e0dbaf263; no power dependence as oscillation vanishes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Mathematics reviewed ata3aca0c6f27527f6ffbf214f97790c5e0dbaf263; current source has only a documented mod-token typography repair. No power dependence as oscillation vanishes.
 READ_NEXT: Empirical phase discrepancy and Koksma comparison on controlled crossings.
 
 FILE: switched_focus_holder.md
@@ -1179,7 +1179,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen384d3c77360d67ce8d4062a5c64f49fd36bc5e5
 READ_NEXT: Wrapping arcs, boundary atoms and oscillation-independent discrepancy.
 
 FILE: phase_variation_gap_audit.md
-SOURCE_HASH: 13be3deab007afcb7ff3da45a8554fbfa2fa5056
+SOURCE_HASH: e8a80dc4fe79afbb42a7e93a6d5d8b018cdd7bf1
 SUMMARY: Separate complete NO_GAP_FOUND for PVG, with child complete reconstruction.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozena3aca0c6f27527f6ffbf214f97790c5e0dbaf263; fixed-oscillation gap only.
 READ_NEXT: Slow inverse-time discrepancy and integrated variation truncation.
@@ -1531,3 +1531,15 @@ SOURCE_HASH: 2ce92f5a0971ec1e01fd52d41ee53078cc09582d
 SUMMARY: Complete separate NO_GAP_FOUND for TSO1–6 and N10/FT/TFR interfaces.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen44aa7ea406c04b6763482bdf9d09fa409de79981; terminal-only scope.
 READ_NEXT: Exact custom law, killed event and fixed-N then cutoff then time-freezing order.
+
+FILE: finite_hyperplane_phase_holder.md
+SOURCE_HASH: 35cd212ea8d260aaaf67d6c6394fd0309fbb83ac
+SUMMARY: CHECKED HPP1–6: all-d Holder for at most N affine spacetime interfaces, with an arbitrary one-phase kernel on each cell.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; N-dependent constants, explicit classical domain, unrestricted target unresolved.
+READ_NEXT: Actual hysteresis modes, uniform layer bound, asymptotic PO and fixed-cylinder limits.
+
+FILE: finite_hyperplane_phase_holder_audit.md
+SOURCE_HASH: 7900de7aa669646eeee3d4af767c2969f193b311
+SUMMARY: Complete separate NO_GAP_FOUND for HPP1–6 and all load-bearing APOD/TAB/CB/NB interfaces.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen35cd212ea8d260aaaf67d6c6394fd0309fbb83ac; root mechanism and shared context disclosed.
+READ_NEXT: Finite actual construction, mu independent of stack length and limit-before-covering.

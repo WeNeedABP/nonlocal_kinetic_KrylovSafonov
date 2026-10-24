@@ -231,3 +231,8 @@ related previously reviewed sources are `harmonic_energy_gap.md`
 No external discrepancy theorem, autonomous coefficient realization,
 finite temporal Fourier degree, or full-target regularity theorem is
 used. The exact research target remains open.
+
+
+## Final persistence typography repair, 2026-10-24
+
+Root compared the indexed local source with the pushed tree and found one carriage-return byte in the empirical phase-circle subscript. Replaced that malformed mod token by the literal LaTeX command `\bmod`; no mathematical statement or proof step changed. The prior whole-review source remains a3aca0c6f27527f6ffbf214f97790c5e0dbaf263. The current source is 1f292e6ced9f2f0f8206dd393b796742ef801eaf. Root checked the exact byte replacement and scanned all research Markdown for other control characters; no others remain. This is a formatting/persistence correction, not a new independent mathematical audit.

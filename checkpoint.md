@@ -2,7 +2,7 @@
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. No complete full-target proof or counterexample and no full-target audit packet exist. This compact checkpoint supersedes older active-state prose; dated milestones remain in execution_window_20261024_6h.md and Git history.
 
-REPOSITORY: /workspace/scratch/b282e7b5b8aa; lukasniebel/nonlocal_kinetic_KrylovSafonov; main; GIT_SYNC COMMIT_AND_PUSH. The configured repository is synchronized through GitHub tree/commit/ref APIs with an expected-head lease; the local .git placeholder is not usable. Last independently verified main: 11f1ea80f8741da9f8ca79eebfbfed1f2bb2d0c0 at2026-10-24T22:10:40Z.
+REPOSITORY: /workspace/scratch/b282e7b5b8aa; lukasniebel/nonlocal_kinetic_KrylovSafonov; main; GIT_SYNC COMMIT_AND_PUSH. The configured repository is synchronized through GitHub tree/commit/ref APIs with an expected-head lease; the local .git placeholder is not usable. Last independently verified parent: 68af5b9311afd488d28dce88411c204f4dd4f587 at2026-10-24T22:30:01Z. The final persistence commit is identified in the handoff response.
 
 ## EXACT_TARGET
 
@@ -67,12 +67,13 @@ The reviewed partial PDE theorems explicitly use local C1(t,x)/C2(v) classical t
 
 ## EXECUTION
 
-Current authorized six-hour window: observed start2026-10-24T16:40:33Z; hard deadline2026-10-24T22:40:33Z. Status ACTIVE at 2026-10-24T22:25:24.800872+00:00. This is actual continuing execution, not a scheduled/background job. Preserve this deadline across resumptions. The original three-hour window and intervening interactive block are completed history; their records and the current timeline are in execution_window_20261024_6h.md and prior commits. Active-compute time has not been separately measured.
+Authorized six-hour window: observed start2026-10-24T16:40:33Z; hard deadline2026-10-24T22:40:33Z. OUTCOME: RESEARCH CHECKPOINT. Closing preparation at 2026-10-24T22:36:44.017486+00:00: mathematical work and whole-candidate reviews are complete for this window; only final persistence verification remains. The unrestricted target is unresolved. This is actual execution, not a scheduled/background job; no background continuation is running or scheduled. Active-compute time was not separately measured. Earlier windows and current observed events are retained in execution_window_20261024_6h.md and Git history.
 
 ## CHECKED_RESULTS
 
 All claims below are supported by complete written sources and separate LLM reviews indexed with frozen hashes in SUMMARY.md. These are mathematical checks, not formal verification or external expert certification.
 
+- **Finite affine spacetime interfaces, every dimension:** finite_hyperplane_phase_holder.md and its complete separate audit prove Holder when at most N hyperplanes partition spacetime and each cell has its own arbitrary affine-phase kernel. Constants depend on N, not angles or offsets. Hysteresis gives actual finite mode processes; full-class slab bounds control interface layers; fixed-cylinder approximation limits precede deterministic covering. This includes d2,3 but retains an extra finite-interface hypothesis.
 - **One affine spacetime phase, every dimension:** affine_phase_holder_all_dimensions.md and affine_phase_occupation_all_dimensions.md establish the target-shaped estimate for k=A(at+b dot x,v,w), with a²+|b|²=1, arbitrary contrast and radial/base-velocity complexity, uniformly in phase direction. Solution/source may depend on all variables. Complete review: affine_phase_holder_all_dimensions_audit.md. The actual custom cutoff, nonlinear transport Fourier estimate, dyadic clock, source AC and scaling are explicit. The one-phase restriction is additional.
 - **Countable phase switching with uniform temporal packing:** affine_phase_packed_switching.md proves the same estimate when each deterministic open time piece has its own affine phase and every interval J satisfies sum_j |J intersect I_j|^theta<=A|J|^theta, 0<theta<1. Constants additionally depend on A,theta. It uses finite actual approximants and vanishing deterministic time corrections, not an unconstructed infinitely switched law. Whole review: affine_phase_packed_switching_audit.md. cantor_phase_example.md gives an explicit perfect Cantor cut set. The finite-N version is affine_phase_switching.md, with N-dependent constants.
 - **Terminal spatial UI for one phase:** affine_phase_terminal_spatial_ui.md and its audit give uniform killed spatial terminal integrability away from initial time for the same actual one-phase cutoff family, all d. It is not full-class terminal UI.
@@ -105,7 +106,7 @@ Do not restart full joint forward UI, general terminal spatial UI, generic spati
 
 ## ARTIFACTS_AND_ACTUAL_WORKER_STATE
 
-Exact target and launch_message.txt remain byte-matched. mathematical_research_goal.md is unchanged at Git blob64805277286a091ae28f0cbea6b485e5fb8ce8d3 and has been read completely. SUMMARY.md indexes source hashes; README.md exposes the main results. All task-owned completed files are pushed at milestones. Root owns this checkpoint and index; current final audits concern the geometric packing reformulation and the stronger-terminal switching obstruction. The unrestricted target has no complete candidate, so audit_packet.md is intentionally absent.
+Exact target and launch_message.txt remain byte-matched. mathematical_research_goal.md is unchanged at Git blob64805277286a091ae28f0cbea6b485e5fb8ce8d3 and has been read completely. SUMMARY.md indexes source hashes; README.md exposes the main results. All task-owned completed files are pushed at milestones. Root owns this checkpoint and index; all research workers have completed, including the final finite-interface whole review. Terminal-switching concentration is proved in terminal_switching_obstruction.md with its audit; it refutes only the stronger terminal estimate, not UTA or Holder. The unrestricted target has no complete candidate, so audit_packet.md is intentionally absent.
 
 ## NEXT_ACTION
 

@@ -17,6 +17,7 @@ The following prove the target-shaped estimate in the explicit local C1 in time 
 
 | Kernel restriction | Proof | Review | Additional constant dependence |
 | --- | --- | --- | --- |
+| Finitely many affine spacetime interfaces; each cell has an arbitrary affine-phase kernel | [finite_hyperplane_phase_holder.md](finite_hyperplane_phase_holder.md) | [whole audit](finite_hyperplane_phase_holder_audit.md) | Number N of interfaces; uniform over angles and offsets |
 | Countably many affine-phase time pieces with uniform temporal packing; perfect Cantor cuts allowed | [affine_phase_packed_switching.md](affine_phase_packed_switching.md), [geometric gap condition](phase_gap_condition.md) | [whole audit](affine_phase_packed_switching_audit.md), [gap audit](phase_gap_condition_audit.md) | Packing A, theta, or the equivalent uniform gap fraction kappa |
 | One affine spacetime phase at+b dot x; arbitrary measurable base velocity, radius and direction, in every dimension | [affine_phase_holder_all_dimensions.md](affine_phase_holder_all_dimensions.md), [occupation theorem](affine_phase_occupation_all_dimensions.md) | [whole combined audit](affine_phase_holder_all_dimensions_audit.md) | None beyond d, s, lambda, Lambda; uniform phase direction |
 | Independent of position; arbitrary measurable time, base velocity, radius and direction, at arbitrary contrast | [spatially_homogeneous_holder.md](spatially_homogeneous_holder.md), [Fourier lemma](spatially_homogeneous_fourier.md) | [spatially_homogeneous_audit.md](spatially_homogeneous_audit.md) | None beyond d, s, lambda, Lambda |
@@ -40,7 +41,7 @@ The [Kakeya interface](kakeya_occupation_interface.md) identifies the additional
 
 Intermediate calculations, failed approaches, and audits are preserved as repository files and indexed in SUMMARY.md. The 2026-10-24 continuation is checkpointed with its actual timing and all completed proof/audit files. The earlier three-hour window ended and was not silently renewed.
 
-The latest explicit six-hour continuation runs from2026-10-24T16:40:33Z to22:40:33Z. Its actual events and active status are recorded in [execution_window_20261024_6h.md](execution_window_20261024_6h.md).
+The latest explicit six-hour continuation has start2026-10-24T16:40:33Z and boundary22:40:33Z. Its mathematical work and reviews are complete; the closing checkpoint and actual events are recorded in [execution_window_20261024_6h.md](execution_window_20261024_6h.md).
 
 ### Current continuation notes
 
