@@ -345,3 +345,12 @@ unproved full-target regularity, infinite-shell existence, or uniform
 mixing rate is used. The resulting contradiction is to CC4.1's
 cutoff-uniform operator-stability premise, including the nonnegative
 perturbation variant. The full kinetic Holder target remains unresolved.
+
+
+## Root addendum: VRS8 small-noise strengthening
+
+REVIEWED_VERSION: variable_reference_stability.md, blob88f7f8ba2e73634805bc5db12243e4e862e49b84. This addendum covers only VRS8; the prior separate-worker VRS1–VRS7 review above is unchanged. Root read and reconstructed VRS8 on2026-10-24, using the already checked VRS7 finite nested choices. Root had discussed the perturbation obstruction with the author; this is a disclosed shared-discussion check, not a fresh blinded review.
+
+VERDICT: NO_GAP_FOUND for VRS8's precise uniform-over-varying-references claim. The finite nested frequency choices allow an arbitrary lower bound for the first frequency, while preserving the terminal separation. Shell separation n_(j+1)>2n_j makes the second-moment series geometric with ratio2^(sigma-2)<1. The common small-jump repair cancels exactly in the coefficient difference. Evenness removes the linear Taylor term, giving the displayed half-second-derivative bound. The additional accepted finite-channel jump sum has zero compensated drift and predictable square bracket bounded by the same uniform second-moment integral; Doob's inequality yields the factor4T. For sigma<1 the first absolute-moment series has ratio2^(sigma-1)<1 and bounds the expected total variation.
+
+The reference channel in the new process is evaluated at the new state. It is therefore essential, and correct, that VRS8 does not identify the full process difference with the added martingale. Neither the generator convergence on C2 tests nor the vanishing added-noise variation proves a same-kernel starting-point counterexample. No extension of the conclusion to a single fixed reference is claimed.

@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 57fcf27e7d8eb1560c99f2bd41a4a7614bfb241b
-SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; target unchanged and unresolved. New reviewed position-independent and stationary Holder theorems recorded with exact restrictions.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted time-dependent x-dependent kernels remain open. Execution continues beyond third milestone.
-READ_NEXT: Current third milestone, exact target and full-class obligations.
+SOURCE_HASH: 13cd481396d65b93d8d31e4c01c4d6c4d0f843b0
+SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; exact target unresolved. Fourth milestone records closed-focus theorem and full-class tube bounds.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted kernels remain open; execution continues.
+READ_NEXT: Current fourth milestone and exact obligations.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -393,7 +393,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: cacd59906f8ac5e5f97933f0a49e0b5910096fb7
+SOURCE_HASH: d535c02ad31b36c82af0670d14832ab2e2b47b76
 SUMMARY: Repository landing page links the exact target, resumable state, reviewed partial Holder theorems and intermediate calculations, with full-target unresolved status prominent.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Latest additions are position-independent arbitrary-contrast Holder in all d and stationary arbitrary-kernel Holder in d=1. No unrestricted conclusion.
 READ_NEXT: Partial-results table and active continuation notes.
@@ -585,22 +585,22 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reconstructs Borel repair, time-dependent den
 READ_NEXT: TR3 conditioning and TR4 limiting-order reconstruction.
 
 FILE: execution_window_20261024_6h.md
-SOURCE_HASH: eff0a737ff369f30a007abba2741210a2d2eb66b
-SUMMARY: Actual clock/work log for the six-hour continuation, with three substantive milestones and independently verified pushes.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Deadline22:40:33Z fixed; no invented elapsed time or unattended continuation.
-READ_NEXT: Latest observed event and active probes.
+SOURCE_HASH: 1cc27692802e2d632dc09a08a03c99fd4df7da9d
+SUMMARY: Actual UTC work log for six-hour continuation, with four substantive milestones and verified earlier pushes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Deadline22:40:33Z fixed; no invented time or unattended continuation.
+READ_NEXT: Latest observed event.
 
 FILE: variable_reference_stability.md
 SOURCE_HASH: 88f7f8ba2e73634805bc5db12243e4e862e49b84
-SUMMARY: CHECKED VRS1–VRS7 refute uniform coefficient stability; new self-checked VRS8 strengthens perturbations to vanishing quadratic-variation rate and C2 generator norm.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: VRS1–7 audit at7b1691cdb0d66a297c0daef5c15e742d4bc11ea3; VRS8 separate audit pending. Does not refute same-kernel Holder.
-READ_NEXT: VRS7 monotone construction and VRS8 exact small-noise scope.
+SUMMARY: CHECKED VRS1–VRS8 refute uniform coefficient stability, even for nonnegative perturbations with vanishing quadratic variation and C2 generator difference.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: VRS1–7 separate review; VRS8 root addendum at88f7f8ba2e73634805bc5db12243e4e862e49b84. Not a same-kernel Holder counterexample.
+READ_NEXT: VRS7 varying references and VRS8 added-noise/full-path distinction.
 
 FILE: variable_reference_stability_audit.md
-SOURCE_HASH: 616f13f8947cb8be79155ac13e091f183c98caf3
-SUMMARY: Separate written NO_GAP_FOUND for VRS1–VRS7, including monotone perturbations and finite-partition references; frozen7b1691cdb0d66a297c0daef5c15e742d4bc11ea3.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Explicit old-shell separation repaired. Core/two-scale dependencies read; no target counterexample.
-READ_NEXT: Conditional micro-law, Dirac terminal limit and finite nested choices.
+SOURCE_HASH: da0d9de80128e900ac70ce5aff4dc043f68a164f
+SUMMARY: Separate NO_GAP_FOUND for VRS1–VRS7, plus root reconstruction of VRS8 small-noise strengthening.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen prefix7b1691... and full88f7f8...; no same-kernel conclusion.
+READ_NEXT: Shell choices and vanishing moment/generator estimates.
 
 FILE: bessel_flux_analysis.md
 SOURCE_HASH: a7265e410a756bed94787358cd61153d9688d909
@@ -757,3 +757,81 @@ SOURCE_HASH: e296abd175f1835afc2514ec329a5ff978d87899
 SUMMARY: Separate written NO_GAP_FOUND for complete ST1–ST6 at6284deb73f74ef832b40ac7e9d3773ce692776c7.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independently inspected Chang Lara–Davila1109.3247v2 theorem/class and all application hypotheses. Stationary d=1 only.
 READ_NEXT: Nonzero-velocity tail normalization and exact primary-source interface.
+
+FILE: closed_focus_occupation.md
+SOURCE_HASH: 89101a60b6afba1373f5c74e6b8c69d73a740373
+SUMMARY: CHECKED CFO1–CFO6: weighted Fourier cancellation gives projected occupation for one prescribed closed-focus phase, including crossing its focus.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate full review at89101a60b6afba1373f5c74e6b8c69d73a740373. Closed-phase structure is extra.
+READ_NEXT: CFO3–CFO5 exact transformation and focus layer.
+
+FILE: closed_focus_holder.md
+SOURCE_HASH: 9469e7ea3ff07af47f8aba7eb3bd102eaa547081
+SUMMARY: CHECKED CFH1–CFH4: target-shaped Holder estimate for closed-focus kernels, every d and contrast, uniform over real focus time.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review at9469e7ea3ff07af47f8aba7eb3bd102eaa547081. Explicit classical domain and closed-phase structure retained.
+READ_NEXT: CFH2 phase extension and CFH3 actual-source comparison.
+
+FILE: closed_focus_audit.md
+SOURCE_HASH: e1f3881c125b49de9600f0c2d4c68ed6b2ffe37e
+SUMMARY: Separate NO_GAP_FOUND for complete CFO1–CFO6 and CFH1–CFH4; child reconstructed CFO.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen sources89101a... and9469e7...; no general x-dependent theorem.
+READ_NEXT: Weighted steering, conditional identity and source interface.
+
+FILE: sequential_focusing_cascade.md
+SOURCE_HASH: cba41bb72c4f2bfd346ec8b9dc3972ec08f6b58f
+SUMMARY: CHECKED SFC1–SFC5: prescribed geometric focuses give finite-time coalescence and restricted periodic OU gap.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole scoped review atcba41bb72c4f2bfd346ec8b9dc3972ec08f6b58f. Schedule restriction essential.
+READ_NEXT: Threshold summation, accumulation time and SFC5 periodic scope.
+
+FILE: sequential_focusing_cascade_audit.md
+SOURCE_HASH: 8ae2987fa307d320cfe94591ee3476bd690f6e03
+SUMMARY: Separate NO_GAP_FOUND for SFC1–SFC5, with child and theorem-interface subreviews attributed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Candidatecba41bb72c4f2bfd346ec8b9dc3972ec08f6b58f; no arbitrary periodic-kernel conclusion.
+READ_NEXT: Cadlag limit, OU lift and periodic contacts.
+
+FILE: periodic_phase_probe.md
+SOURCE_HASH: aeed19e8efaeb3445ccdcc64b98c80f7ffe52247
+SUMMARY: CHECKED PPH1–PPH4: d=1 unit-amplitude time-harmonic profiles have quantitative defect bounds for nonseparable smooth phases.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review ataeed19e8efaeb3445ccdcc64b98c80f7ffe52247. Specified local unit plateau covered; variable amplitude excluded.
+READ_NEXT: Pointwise energy, autonomous realization and exact return.
+
+FILE: periodic_phase_audit.md
+SOURCE_HASH: 99aa806cd2b573c9f8966fccc0bedd46cda77626
+SUMMARY: Separate complete NO_GAP_FOUND for PPH1–PPH4 and local unit plateau; child scope disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Candidateaeed19e8efaeb3445ccdcc64b98c80f7ffe52247; not variable-amplitude or multiharmonic profiles.
+READ_NEXT: Frequency regimes, stopped return and energy.
+
+FILE: reset_crossing_interaction.md
+SOURCE_HASH: 6aef42e42628c8e7286078f77fcfe7cc682170f3
+SUMMARY: CHECKED RCI1–RCI5: actual reset collision trace, shrinking-interval label-charge obstruction and large-q sqrt(q) collision scale.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root shared-thread reviews ofbe54ac... prefix and6aef42e42628c8e7286078f77fcfe7cc682170f3 full source. No ordinary overlap or TV.
+READ_NEXT: RCI4 actual posterior obstruction and RCI5 L1 initial proximity.
+
+FILE: reset_crossing_interaction_audit.md
+SOURCE_HASH: c06d75639e0ed803b8b507cf3b8938ceb599bf4b
+SUMMARY: Root NO_GAP_FOUND for RCI1–RCI4 plus separately scoped RCI5 addendum.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Finite activity, upper jump cutoff, global resets and displayed moments retained.
+READ_NEXT: Collision trace versus overlap and stochastic fourth moment.
+
+FILE: terminal_velocity_barrier.md
+SOURCE_HASH: 46ebd30b42b974c06cb65a1b933ec09c62d2e3bf
+SUMMARY: CHECKED TVB1–TVB6: terminal velocity slabs, one-sided classical Burgers centers and power occupation of arbitrary deterministic Borel moving spatial tubes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Scoped audits of4cebc4... prefix and46ebd30b42b974c06cb65a1b933ec09c62d2e3bf full source. No arbitrary-set PO or random center.
+READ_NEXT: Barrier, Burgers orientation and time-pair counting.
+
+FILE: terminal_velocity_audit.md
+SOURCE_HASH: c9debc55e63f3f6fb8d5077f351ae6f7a9f66118
+SUMMARY: Separate NO_GAP_FOUND for TVB1–TVB4 and separately attributed TVB5–TVB6; exact earlier prefixes verified.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full candidate46ebd30b42b974c06cb65a1b933ec09c62d2e3bf. Actual cutoffs, not rough limiting-process existence.
+READ_NEXT: Projection, sign, powers and Borel selector.
+
+FILE: stationary_ou_modulus.md
+SOURCE_HASH: ddeef3ed6c1fed91ff93bebe571678a75192d6f9
+SUMMARY: CHECKED SOM1–SOM3: origin-centered stationary Holder modulus for a compact OU drift family, uniform under kinetic scaling.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root shared-discussion review atddeef3ed6c1fed91ff93bebe571678a75192d6f9. Origin-centered only.
+READ_NEXT: Uniform crossing and epsilon-to-epsilon*r^sigma scaling.
+
+FILE: stationary_ou_modulus_audit.md
+SOURCE_HASH: 9362ca4efdca429ea530afd0f8beb52efb1cfdce
+SUMMARY: Root NO_GAP_FOUND for complete SOM1–SOM3, reconstructing ST2–ST4.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Shared discussion disclosed; no arbitrary-center OU or time-dependent theorem.
+READ_NEXT: Drift-family crossing, cutoff and tail induction.

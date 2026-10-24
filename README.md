@@ -18,6 +18,7 @@ The following prove the target-shaped estimate in the explicit local C1 in time 
 | Kernel restriction | Proof | Review | Additional constant dependence |
 | --- | --- | --- | --- |
 | Independent of position; arbitrary measurable time, base velocity, radius and direction, at arbitrary contrast | [spatially_homogeneous_holder.md](spatially_homogeneous_holder.md), [Fourier lemma](spatially_homogeneous_fourier.md) | [spatially_homogeneous_audit.md](spatially_homogeneous_audit.md) | None beyond d, s, lambda, Lambda |
+| One prescribed closed-focus phase x+(Tstar-t)v, arbitrary measurable phase and increment dependence | [closed_focus_holder.md](closed_focus_holder.md), [occupation lemma](closed_focus_occupation.md) | [closed_focus_audit.md](closed_focus_audit.md) | None beyond d, s, lambda, Lambda; uniform over real Tstar |
 | Uniformly small perturbation of an arbitrary measurable time-dependent additive reference | [time_dependent_reference_holder.md](time_dependent_reference_holder.md) | [time_reference_audit.md](time_reference_audit.md) | Reference ellipticity bounds; no radial or time regularity norm |
 | Arbitrary measurable base, radius and direction; sufficiently small ellipticity contrast | [small_contrast_holder.md](small_contrast_holder.md) | [independent audit](small_contrast_independent_audit.md), [second audit](small_contrast_holder_audit.md) | None beyond d, s, lambda, Lambda within the small-contrast regime |
 | Independent of jump radius; arbitrary measurable base and angular dependence | [angular_holder.md](angular_holder.md) | [angular_holder_audit.md](angular_holder_audit.md) | None beyond d, s, lambda, Lambda |
@@ -56,5 +57,9 @@ The latest explicit six-hour continuation runs from2026-10-24T16:40:33Z to22:40:
 - [Variable-reference stability obstruction](variable_reference_stability.md): disproves a proposed uniform coefficient-stability premise, including monotone perturbations; it is not a Holder counterexample.
 - [Gaussian potential entropy](gaussian_potential_entropy.md) and [smooth velocity entropy](smooth_velocity_entropy.md): precise conditional rectangles retaining one unbounded signed mixed term.
 - [Reset-label identities](reset_label_observability.md): reviewed actual-law moment and dissipation estimates; the required spatial overlap remains unproved.
+
+- [Terminal velocity and moving-tube bounds](terminal_velocity_barrier.md): reviewed full-class estimates; arbitrary small receiving sets remain uncontrolled.
+- [Sequential focusing cascade](sequential_focusing_cascade.md) and [periodic phase probe](periodic_phase_probe.md): reviewed exclusions of precisely stated time-dependent profile mechanisms.
+- [Reset collision interaction](reset_crossing_interaction.md): actual trace estimates and an obstruction to shrinking-interval label charges.
 
 The corresponding audit files and frozen versions are listed in SUMMARY.md.

@@ -6,7 +6,7 @@ AUTHORIZATION: User requested “Recover and continue for 6 hours”. This expli
 
 START_UTC: 2026-10-24T16:40:33Z, observed from the shell clock.
 DEADLINE_UTC: 2026-10-24T22:40:33Z.
-CLIENT_TIME: 18:40:33 CEST on 24 October to 00:40:33 CEST on 25 October 2026, Europe/Berlin.
+CLOCK_TIMEZONE: UTC (Etc/UTC). Start and deadline above are authoritative.
 
 The deadline is a cap on real elapsed execution, not a claim of six hours of active computation. No idle sleep is counted as research and no unattended continuation is presumed. If a genuine platform boundary intervenes, preserve the actual boundary and remaining window instead of inventing continued work.
 
@@ -29,3 +29,5 @@ New durable mathematical results will be written in separate repository files, s
 - 2026-10-24T17:47:56.880547+00:00: independently verified milestone main fd0ebc1d7b129c9f06ce7e6bb35bd2b69c0f6910. BPC5–BPC6 higher-order and endpoint posterior comparisons, SCP/FC prescribed-focus coupling, GP1–GP4 Gaussian conditional entropy rectangle, and AB1–AB4 conditional profile-to-counterexample bridge now have separate written NO_GAP_FOUND reviews. The approximate profile family and mixed-flux absorption remain unproved. RL1–RL6 exact reset-label identities are author-checked only. New concrete d=1 stationary fixed-set crossing/hitting argument is under construction. Current execution continues; deadline unchanged.
 
 - 2026-10-24T18:22:45.107609+00:00: second milestone main fe03bd717066263c22f97f694c425b75d240e55d independently verified. Two new proper-subclass Holder proofs have complete separate NO_GAP_FOUND reviews: arbitrary position-independent kernels in every dimension (SHF/XH), and arbitrary stationary kernels in d=1 (ST). SCG now gives a derivative-free stationary gap and integrated-shape-variation exclusion; reset-label RL1–RL6 also reviewed. Root reconstructed SVE1–SVE3. VRS8 small-noise strengthening is author-checked, not yet separately reviewed. Work continues on the unrestricted target, with weighted closed-focus occupation and persistent time-dependent profiles as concrete new probes.
+
+- 2026-10-24T18:58:20.974086+00:00: fourth mathematical milestone. Previous main1f7a6ff0e1c93e50bb8510a5f64f99f18c19e298 verified. CFO/CFH closed-focus Holder proof now has a complete separate review, in every dimension with constants uniform in the prescribed real focus time. TVB1–TVB6 terminal velocity and deterministic moving spatial-tube bounds have scoped reviews. SFC prescribed focusing cascades, PPH constant-amplitude harmonic exclusion, and RCI1–RCI5 actual reset collision estimates are saved with audits. Root reviewed SOM origin-centered stationary OU modulus and VRS8 small-noise strengthening. Unrestricted target and arbitrary-set occupation remain unresolved. Deadline22:40:33Z unchanged; execution continues.
