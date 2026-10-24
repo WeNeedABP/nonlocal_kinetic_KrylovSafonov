@@ -73,14 +73,14 @@ Thus, for a velocity-supported stopped law, the full joint entropy of g and the 
 
 ## PP3 — Exact scalar stable equation for the stopped potential, with bounded measure source
 
-Use any of the explicit finite-cutoff processes from CB7a, with arbitrary even radial coefficient in the target ellipticity class, and stop it on leaving a fixed bounded kinetic box, or at a fixed horizon. Let mu_t be its killed law `E[1_(t<tau) delta_(X_t,V_t)]`, extended by zero as a measure outside the box. Its total mass is at most one, its pre-exit velocities lie in a fixed interval U, and the stopped jump formula gives on full phase space
+Use any of the explicit finite-cutoff processes from CB7a, with arbitrary even radial coefficient in the target ellipticity class, started at a deterministic point strictly inside the comparison box. Stop at tau equal to its first exit from the fixed bounded kinetic box or the fixed horizon T, whichever comes first. Right continuity of velocity and continuity of position give tau>0 almost surely. Let mu_t be its killed law `E[1_(t<tau) delta_(X_t,V_t)]`, extended by zero outside the box and for t>=T. Its total mass is at most one, its pre-exit velocities lie in a fixed interval U, and the stopped jump formula gives on full phase space
 
 \[
  T\mu=L_k^*\mu-\eta_{\rm exit}.
  \tag{PP3.1}
 \]
 
-Here eta_exit is the joint measure of exit time and exit state before the horizon, with mass at most one. It includes velocity overshoots and continuous boundary exits. This identity follows by subtracting the exit-state term from the usual stopped Dynkin identity; no boundary trace density is assumed.
+Here eta_exit is the joint measure of the full stopping time tau and state at tau, with mass at most one. It includes velocity overshoots, continuous boundary exits, and the atom at t=T contributed by paths surviving to the deterministic horizon. Thus PP3.1 is the distributional identity on t>0 with the killed law extended by zero after T; its initial trace is the original point mass. This identity follows by subtracting the exit-state term from the usual stopped Dynkin identity; no boundary trace density is assumed.
 
 Apply NP3 to the positive small-jump potential. With `g=J mu` and its exact posterior flux F, there is a measurable scalar `lambda<=a<=Lambda` such that
 
@@ -143,6 +143,73 @@ Convolution by J preserves convexity. Thus all convex velocity identities for g 
 
 The extra velocity variance introduced by smoothing is canceled exactly in the momentum transport flux. It cannot be counted as a new positive pressure without F. These identities retain, rather than discard, the specific structure needed by the proposed route.
 
+## PP5 — Exact conditional entropy rectangle with a signed flux integral
+
+Use the full scalar equation (PP3.2), and let S_h be the triangular probability smoothing from the scalar entropy proof, with its fixed coefficient c=lambda/2. Write
+
+\[
+ p_h=S_hg,\qquad F_h=S_hF,\qquad
+ q_h=\frac{S_h[(a-c)g]}{p_h}.
+\]
+
+At times when the subprobability g vanishes, set q_h to any admissible constant. The same commutator as SE9 gives
+
+\[
+ Tp_h=A_0(q_hp_h)+M_hp_h+\partial_xF_h+S_h\mathcal S.
+\]
+
+The coefficient energy is the scalar one, so its auxiliary-time integral is bounded by the range of one posterior variance. Probability mass one is not needed: mass at most one gives the same upper bound, with lower variance bound zero. Thus that part contributes a structural constant times T.
+
+The finite signed measure source is also controlled. For every h>0,
+
+\[
+ \|p_h(t)\|_\infty\leq C h^{-N},\qquad
+ \sup_{0\leq r\leq C h^{-N}}|\Psi'(r)|
+ \leq C(1+|\log h|),
+ \qquad N=1+2/\sigma.
+\]
+
+Convolution contracts total variation, so the absolute source cost integrated in h is at most
+
+\[
+ C\int_0^1(1+|\log h|)dh\,\|\mathcal S\|_{\rm TV}
+ \leq C\|\mathcal S\|_{\rm TV}.
+ \tag{PP5.1}
+\]
+
+If the source has atoms in physical time, this argument uses the L1 bounded-variation chain rule along kinetic characteristics: on the displayed bounded density range the entropy functional has the stated Lipschitz constant, so each source jump is bounded by that constant times its L1 jump mass. No unjustified evaluation of a representative of p_h at a source atom is needed. The absolutely continuous diffusion and smoothed flux terms have the same characteristic chain rule as in SE1. The spatial flux is smooth and L1 for fixed h, since F has finite total variation and S_h has integrable derivatives.
+
+The only term not paid by the scalar proof and PP5.1 is the **signed** physical-time/auxiliary-time integral
+
+\[
+ \mathcal I_\varepsilon
+ :=-\int_0^T\int_\varepsilon^1\int
+       F_h\,\partial_x\log(1+p_h)\,dx\,dv\,dh\,dt.
+ \tag{PP5.2}
+\]
+
+The exact scalar entropy rectangle, dropping its nonnegative terminal entropy, yields
+
+\[
+ \int_0^T\mathscr H(p_\varepsilon(t))dt
+ \leq C(1+T+\|\mathcal S\|_{\rm TV})
+       +\mathcal I_\varepsilon.
+ \tag{PP5.3}
+\]
+
+Here `H(p)=int Psi(p)`; the initial smoothing entropy has the integrable logarithmic bound even for a point-mass spatial start. Constants depend only on the stated parameters. Every fixed epsilon>0 makes the displayed flux integral finite by the kernel derivative bounds and bounded total mass of F.
+
+Consequently it would be sufficient to prove, uniformly over the actual killed cutoff laws and every epsilon in (0,1), either a structural upper bound on I_epsilon or the more flexible absorption
+
+\[
+ \mathcal I_\varepsilon
+ \leq\vartheta\int_0^T\mathscr H(p_\varepsilon(t))dt+C,
+ \qquad 0\leq\vartheta<1.
+ \tag{PP5.4}
+\]
+
+This is a conditional criterion, not a bound proved here. It allows cancellations in physical time, auxiliary time and phase space; an absolute pointwise-prior bound is not required. If it holds, PP5.3 and lower semicontinuity give uniform joint entropy for g. PP1–PP3 then give cutoff-uniform projected occupation for the original law and the existing conditional Holder conclusion in d=1 and this sigma range. The microscopic cutoff and the initial point must not enter the constants.
+
 ## Remaining analytic step
 
-PP3 reduces the full radial problem in this one-dimensional range to a scalar stable adjoint equation with uniformly bounded finite-measure source and the specific posterior flux F. PP1–PP2 show that uniform joint entropy for this g would give the required cutoff-uniform projected occupation and hence the already checked conditional Holder conclusion. The scalar coefficient energy is handled by the existing scalar method; the unresolved term is the entropy contribution of `partial_x F`, with its posterior constraint. Neither the bounded measure source nor fixed velocity smoothing reintroduces the known full-joint concentration obstruction. No bound for that remaining term is proved here.
+PP3 reduces the full radial problem in this one-dimensional range to a scalar stable adjoint equation with uniformly bounded finite-measure source and the specific posterior flux F. PP1–PP2 show that uniform joint entropy for this g would give the required cutoff-uniform projected occupation and hence the already checked conditional Holder conclusion. PP5 isolates the exact remaining signed integrated estimate; the scalar coefficient energy and finite-measure source are already controlled. Neither fixed velocity smoothing nor this conditional criterion asserts the false full-joint entropy estimate for mu. No bound of the form PP5.4 is proved here.

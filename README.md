@@ -34,7 +34,7 @@ Intermediate calculations, failed approaches, and audits are preserved as reposi
 ### Current continuation notes
 
 - [Refreshment comparison](refreshment_probe.md) and [actual/free-flight estimate](refreshment_audit_probe.md): quantitative results; modified-law overlap remains open.
-- [Potential reformulation](near_local_potential.md) and [projected-potential bridge](projected_potential_bridge.md): a positive one-dimensional route with a specific unresolved entropy term.
+- [Potential reformulation](near_local_potential.md), [projected-potential bridge](projected_potential_bridge.md), [Stein posterior estimate](posterior_flux_probe.md), and [Bessel linear-flux reduction](bessel_potential_bridge.md): audited one-dimensional reductions with a specific unresolved entropy term.
 - [Temporal profiles](temporal_profile_probe.md), [stationary profiles](stationary_profile_extension.md), and [small correctors](lacunary_corrector_probe.md): checked exclusions of particular counterexample mechanisms.
 - [Finite-cutoff overlap reduction](finite_activity_overlap.md): exact conditional inequality with explicit approximation errors.
 - [Small-contrast probe](small_contrast_probe.md): an obstruction to one linear perturbative method, not to the target estimate.

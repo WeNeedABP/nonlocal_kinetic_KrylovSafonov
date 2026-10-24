@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: d9529cc6bcd1de6f6ed85c3348c8fc45f4d4672d
-SUMMARY: Resumed 2026-10-24 after the original three-hour window; full target unresolved. Three independently checked proper-subclass Holder theorems, conditional PO bridge, exact remaining obligations and final timing.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No whole-target candidate. Need cutoff-uniform PO, actual spatial overlap, direct OS or an all-exponent counterexample.
-READ_NEXT: EXACT_TARGET; checked partial scopes; NEXT_ACTION.
+SOURCE_HASH: e66929897c19d26d6e78e3d5aa12bd99b0957dd7
+SUMMARY: Current continuation and exact unchanged target; full estimate unresolved. Records checked partial Holder theorems, new profile exclusions and potential/mixing reductions, pushed milestones and active small-contrast candidate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No whole-target candidate. Potential flux absorption and actual overlap remain open; shrinking-block coupling is unverified.
+READ_NEXT: EXACT_TARGET; ACTIVE_ROUTES; NEXT_ACTION.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -393,10 +393,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: 13efb5edd6d1dca322f7ca08bb41c8ab0601990e
-SUMMARY: Repository landing page linking the exact target, current index, partial proofs, audits and full-class open routes.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Navigation only; unrestricted target remains unresolved.
-READ_NEXT: Start here and independently reviewed partial results.
+SOURCE_HASH: f72833aae58cb9d32f9f2c01e645000a8f6c9101
+SUMMARY: Repository entry point with direct links to current state, checked proper-subclass Holder proofs, intermediate notes and audits. Full target visibly unresolved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Navigation only; partial theorem restrictions and review provenance are explicit.
+READ_NEXT: Start here and Current continuation notes.
 
 FILE: refreshment_probe.md
 SOURCE_HASH: 283f37324fe8ff153fc76205b10e3a82882d86cb
@@ -447,10 +447,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary potential identities and specifical
 READ_NEXT: Probability moments, scalar reduction, weighted flux and scope.
 
 FILE: projected_potential_bridge.md
-SOURCE_HASH: 5197283b8cec3dac4b20e5c2b3cff95d06405529
-SUMMARY: Self-checked PP1–PP4: entropy after fixed velocity smoothing matches projected entropy for velocity-supported laws; killed cutoff laws satisfy an exact scalar stable equation plus posterior flux and bounded measure source.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: d=1, 1<sigma<2. Flux entropy absorption is open; independent audit pending. This does not assert false full joint entropy of the original law.
-READ_NEXT: PP3 exact source bound and final analytic obligation.
+SOURCE_HASH: 97f18f53ff0425574eb01974ecea36dc177a4be7
+SUMMARY: CHECKED PP1–PP5: fixed velocity-potential entropy suffices for projected occupation; exact killed-law equation and entropy inequality retain one signed flux term.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: projected_potential_audit finds no gap. PP5.4 uniform flux absorption remains unproved; d=1, s>1/2 only.
+READ_NEXT: PP5.3–PP5.4 and source/terminal convention.
 
 FILE: refreshment_audit.md
 SOURCE_HASH: c39fdec208ebafff547d1bf184461ab84de7a471
@@ -499,3 +499,33 @@ SOURCE_HASH: 799c42a2f08c813e2840ce3820d9b19e9a4549e9
 SUMMARY: Independent NO_GAP_FOUND for TP1–TP4 at frozen b3f822bbc2b38a37beda157ed6cca444e0ae7c24.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Qualitative profile theorem in explicit classical domain, not full target.
 READ_NEXT: Conditional small-jump martingale, steering and logperiodic passage.
+
+FILE: projected_potential_audit.md
+SOURCE_HASH: 0326814bae50adb043e1e2531266064798801ee0
+SUMMARY: Separate written NO_GAP_FOUND for PP1–PP5 at frozen 97f18f53ff0425574eb01974ecea36dc177a4be7; reconstructs source BV chain rule, entropy rectangle and projected implication.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Correct CB dependency 2cd23572809bca17986841017590f6810fba2d10. No flux bound or Holder conclusion.
+READ_NEXT: Finite-measure source and conditional consequence.
+
+FILE: posterior_flux_probe.md
+SOURCE_HASH: 26cb7e2ec49db412fa3fbc9bc643ca8f4e638fbf
+SUMMARY: CHECKED PF1–PF4: positive Stein potential, bounded posterior coefficient, O(beta) integrated auxiliary posterior variance, exact hidden-noise shear identity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Disclosed shared-context audit in posterior_flux_audit. Splitting the mixed flux destroys cancellation; no absorption.
+READ_NEXT: PF2 variance budget and PF4 remaining term.
+
+FILE: posterior_flux_audit.md
+SOURCE_HASH: fb680123d6b140c581719727ef72827115cfe781
+SUMMARY: Written shared-context NO_GAP_FOUND for PF1–PF4 at frozen 26cb7e2ec49db412fa3fbc9bc643ca8f4e638fbf.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviewer helped propose some identities; provenance disclosed. No projected occupation or Holder theorem.
+READ_NEXT: Posterior variance reconstruction and exact limited scope.
+
+FILE: bessel_potential_bridge.md
+SOURCE_HASH: ec1a7315d199f68aac831d57d81caf6d6eebdcc7
+SUMMARY: CHECKED BP1–BP3: positive Bessel potential compresses arbitrary radial collision to a scalar reference operator and an exact linear mixed commutator, with finite signed source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Two separate reconstructions in bessel_potential_audit. d=1, s>1/2; mixed entropy integral still unestimated.
+READ_NEXT: BP3.2 and Remaining obligation.
+
+FILE: bessel_potential_audit.md
+SOURCE_HASH: da6402670b536ada0853b09dd0af48b334193ce1
+SUMMARY: Two separate written NO_GAP_FOUND reviews of BP1–BP3 and fixed-reference entropy interface; final source ec1a7315d199f68aac831d57d81caf6d6eebdcc7.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Horizon-killing convention repaired and checked. No absorption or target conclusion; not formal verification.
+READ_NEXT: Independent second reconstruction and precise scope.
