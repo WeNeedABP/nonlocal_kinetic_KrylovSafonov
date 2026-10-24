@@ -1,1 +1,32 @@
 # nonlocal_kinetic_KrylovSafonov
+
+Research on the interior Holder estimate for kinetic nonlocal equations with measurable increment-even stable-like kernels.
+
+**Current status: the unrestricted target is unresolved.** No proof or counterexample for the full kernel class is claimed, including in spatial dimensions two and three.
+
+## Start here
+
+- [SUMMARY.md](SUMMARY.md): current research index, source hashes, claim scopes, and open obligations. Read this first on resumption.
+- [checkpoint.md](checkpoint.md): exact target, execution record, current routes, and next concrete task.
+- [launch_message.txt](launch_message.txt): preserved original instructions and target.
+- [mathematical_research_goal.md](mathematical_research_goal.md): research procedure.
+
+## Independently reviewed partial results
+
+The following prove the target-shaped estimate in the explicit local C1 in time and position / C2 in velocity classical domain, with bounded measurable exterior velocity data and essential solution/source norms.
+
+| Kernel restriction | Proof | Review | Additional constant dependence |
+| --- | --- | --- | --- |
+| Independent of jump radius; arbitrary measurable base and angular dependence | [angular_holder.md](angular_holder.md) | [angular_holder_audit.md](angular_holder_audit.md) | None beyond d, s, lambda, Lambda |
+| N fixed symmetric measurable increment regions | [finite_partition_holder.md](finite_partition_holder.md) | [finite_partition_audit.md](finite_partition_audit.md) | N |
+| Summably separated radial and base/angular coefficients | [radial_factorization.md](radial_factorization.md) | [radial_factorization_audit.md](radial_factorization_audit.md) | The specified representation norm |
+
+These are proper subclasses, in all spatial dimensions. The reviews are separate written LLM mathematical checks, not formal verification or external expert certification.
+
+## Full-class work and intermediate notes
+
+[conditional_holder_bridge.md](conditional_holder_bridge.md) proves the conditional route from a uniform projected spacetime occupation bound to Holder continuity. That occupation premise remains unproved. The alternative spatial-overlap route is recorded in [relative_variance.md](relative_variance.md) and [label_insertion.md](label_insertion.md).
+
+The [Kakeya interface](kakeya_occupation_interface.md) identifies the additional quantitative measure-control step that a low-dimensional argument would need. Forward-density concentration and geometric toy constructions in this repository are explicitly scoped; they are not counterexamples to the requested backward Holder estimate.
+
+Intermediate calculations, failed approaches, and audits are preserved as repository files and indexed in SUMMARY.md. The current resumed block started on 2026-10-24; its new probes will be linked in that index as they are saved. The earlier three-hour window has ended and is not silently renewed.

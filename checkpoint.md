@@ -1,6 +1,6 @@
 # Research checkpoint
 
-PROJECT_STATE_AND_TARGET_VERSION: OUTCOME: RESEARCH CHECKPOINT; target v1, UNRESOLVED; original execution window ended. Several proper-subclass theorems are independently checked. No full-target candidate exists.
+PROJECT_STATE_AND_TARGET_VERSION: Resumed active research, target v1, UNRESOLVED; previous three-hour window completed. Several proper-subclass theorems are independently checked. No full-target candidate exists.
 
 REPOSITORY: /workspace/scratch/b282e7b5b8aa; GitHub lukasniebel/nonlocal_kinetic_KrylovSafonov, branch main. GIT_SYNC COMMIT_AND_PUSH. The local .git is a read-only placeholder, so authorized commits and pushes use the GitHub tree/commit/ref API with an expected-head lease, preserving untouched files.
 
@@ -116,3 +116,9 @@ Use LI1's actual inserted-jump law to prove a uniform quantitative residence/esc
 ## ALTERNATIVE_ACTION
 
 Seek a direct kinetic extremal oscillation reduction without Lebesgue occupation control. For a disproof attempt, use ER1 to test nonseparable bounded classical profiles at shrinking scales, keeping one fixed ellipticity ratio and quantifying failure for every positive exponent.
+
+## RESUMPTION_2026_10_24
+
+User requested “Recover and continue”. Actual first resumed shell clock: 2026-10-24T14:05:55Z (16:05:55 Europe/Berlin). SUMMARY-first recovery and every indexed source hash verified; procedure unchanged. Remote main verified at 61e68fa47552c2a4d718dcf1c6eae035c1dcfb03. This is a new interactive execution block, not an automatic renewal of the expired three-hour window. Current tasks: quantitative label mixing under frequent finite-rate velocity refreshment; actual full-kernel counterexample probes; a near-local or small-contrast unrestricted-radial route. Root retains the full target and will save the actual boundary. No background continuation is assumed.
+
+CURRENT_INTERMEDIATE_FILES (2026-10-24): refreshment_probe.md gives an author-checked finite-rate likelihood and quantitative transfer from modified-law overlap to original label loss; overlap remains open. temporal_profile_probe.md gives a confining barrier for bounded temporal focusing profiles; full maximum propagation is still being proved. near_local_potential.md gives a compact scalar-potential transformation with a small weighted commutator flux; entropy absorption remains open. These are intermediate results, not a full-target solution. User requested immediate repository persistence; README now links the research and these files are being pushed as a milestone before further work.

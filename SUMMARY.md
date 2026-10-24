@@ -9,8 +9,8 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 7516ab04f8901f0360c2381bd297c4b5cfcaed1a
-SUMMARY: RESEARCH CHECKPOINT after the original three-hour window; full target unresolved. Three independently checked proper-subclass Holder theorems, conditional PO bridge, exact remaining obligations and final timing.
+SOURCE_HASH: 9b242507c45c7845a2597b8bbdbf401e9fa0e05a
+SUMMARY: Resumed 2026-10-24 after the original three-hour window; full target unresolved. Three independently checked proper-subclass Holder theorems, conditional PO bridge, exact remaining obligations and final timing.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: No whole-target candidate. Need cutoff-uniform PO, actual spatial overlap, direct OS or an all-exponent counterexample.
 READ_NEXT: EXACT_TARGET; checked partial scopes; NEXT_ACTION.
 
@@ -391,3 +391,27 @@ SOURCE_HASH: 36943ede2a2cef66b9ad404189a70021ae4c1cd2
 SUMMARY: Root independent NO_GAP_FOUND for frozen 76ef72edc6fa19f839079f929ca190676548701c, including the infimum over all representations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or Holder verdict.
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
+
+FILE: README.md
+SOURCE_HASH: 185d7a2cfa0c4c93f3f7e91d39ec1da7a156006f
+SUMMARY: Repository landing page linking the exact target, current index, partial proofs, audits and full-class open routes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Navigation only; unrestricted target remains unresolved.
+READ_NEXT: Start here and independently reviewed partial results.
+
+FILE: refreshment_probe.md
+SOURCE_HASH: 074b553aea94c05a40d7b0c717e9da5d8efc808d
+SUMMARY: Author-checked FR1–FR3: finite-rate change of law has L2 likelihood control; modified terminal overlap quantitatively forces original posterior variance loss.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual original Markov law assumed; uniform modified overlap, exit treatment and target implication remain open.
+READ_NEXT: FR2 exact transfer and FR3 bounded-velocity refreshment.
+
+FILE: near_local_potential.md
+SOURCE_HASH: 35e416fb758618159c160bd235b6ac7eb2d13fe2
+SUMMARY: Author-checked NP1–NP3: Riesz prefactor is not automatically perturbative; compact positive potential gives scalar collision plus a weighted O(2-sigma) spatial flux.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: d=1, 1<sigma<2; existing law assumed. NP4 spatial derivative entropy absorption is unproved.
+READ_NEXT: NP3 exact transformed equation and NP4 required inequality.
+
+FILE: temporal_profile_probe.md
+SOURCE_HASH: 78f70dfb4ba909a20eb8f0d37b9d71ceb42af258
+SUMMARY: Author-checked TP1–TP2: backward-focusing profiles obey an exact extremal equation; a confining barrier forces global extrema and a constant maximum velocity fiber.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: TP3 maximum propagation is open in this snapshot. Restricted self-similar profile class, not full target.
+READ_NEXT: TP2 barrier and TP3 actual cutoff support obligation.
