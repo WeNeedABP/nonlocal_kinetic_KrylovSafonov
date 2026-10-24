@@ -585,7 +585,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reconstructs Borel repair, time-dependent den
 READ_NEXT: TR3 conditioning and TR4 limiting-order reconstruction.
 
 FILE: execution_window_20261024_6h.md
-SOURCE_HASH: 51aed8b28b47e5a64966d02354156ecffffb7b4d
+SOURCE_HASH: 0b541df3410b0c06b917ae30537c5dfb957f3799
 SUMMARY: Actual observed six-hour window16:40:33Z–22:40:33Z, milestone pushes and closing verification record.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Timing log, not a claim of separately measured active-compute time.
 READ_NEXT: Closing record and checkpoint for current mathematics.
