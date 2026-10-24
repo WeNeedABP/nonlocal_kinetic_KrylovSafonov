@@ -1,0 +1,10 @@
+User continuation request: Recover and continue for 6 hours
+
+Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov
+Root: /workspace/scratch/b282e7b5b8aa
+GIT_SYNC: COMMIT_AND_PUSH (inherited authorization)
+Original target: unchanged; preserved verbatim in checkpoint.md and launch_message.txt
+Observed new window start: 2026-10-24T16:40:33Z
+Authorized new deadline: 2026-10-24T22:40:33Z
+Client timezone: Europe/Berlin (18:40:33 CEST Oct24 to 00:40:33 CEST Oct25)
+Only actual execution counts; any real earlier execution boundary must be recorded honestly.

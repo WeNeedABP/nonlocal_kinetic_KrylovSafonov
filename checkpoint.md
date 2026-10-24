@@ -1,6 +1,6 @@
 # Research checkpoint
 
-PROJECT_STATE_AND_TARGET_VERSION: Interactive research checkpoint, target v1, UNRESOLVED. Four proper-subclass Holder families and their additive-reference extensions, plus several auxiliary reductions, are independently checked. No complete full-target candidate exists.
+PROJECT_STATE_AND_TARGET_VERSION: Active six-hour continuation, target v1, UNRESOLVED. Four proper-subclass Holder families and their additive-reference extensions, plus several auxiliary reductions, are independently checked. No complete full-target candidate exists.
 
 REPOSITORY: /workspace/scratch/b282e7b5b8aa; GitHub lukasniebel/nonlocal_kinetic_KrylovSafonov, branch main; GIT_SYNC COMMIT_AND_PUSH. The local .git is a read-only placeholder. Authorized commits use GitHub tree/commit/ref APIs with an expected-head lease, preserving untouched files.
 
@@ -65,9 +65,17 @@ Prove the displayed Euclidean interior Holder estimate for every stated kernel a
 
 ## EXECUTION
 
+NEW AUTHORIZED WINDOW: User requested “Recover and continue for 6 hours”. Observed start 2026-10-24T16:40:33Z; deadline 2026-10-24T22:40:33Z (18:40 CEST Oct24 to00:40 CEST Oct25). Current status ACTIVE. SUMMARY-first recovery verified all97 indexed hashes, the unchanged procedure, and remote main93ee8d836fa5b672a73ea6100c1ef30e9f60d220. The prior closing record below is history, not the current worker state. execution_window_20261024_6h.md records actual events; continuation_launch_20261024_6h.txt preserves this new authorization. Root and three research workers have resumed substantive mathematics. Preserve this deadline across compactions; do not invent six elapsed hours or post-response background continuation.
+
+PRIOR EXECUTION RECORD:
+
 The original genuine three-hour window was 2026-10-23T12:11:42Z to 2026-10-23T15:11:42Z, with closing checkpoint at 15:12:02Z. That window is complete. User's new “Recover and continue” authorized this interactive block, first observed 2026-10-24T14:05:55Z; it did not automatically renew a three-hour window. The final mathematical review was read at 2026-10-24T15:22:13Z. This checkpoint was written at 2026-10-24T15:24:06.658670+00:00. This is the end-of-response checkpoint for the available interactive continuation, not a claim that a new three-hour session elapsed or that the full research goal is complete. Only final persistence and source-hash verification follow. All research workers have completed; no background continuation is running or scheduled.
 
 ## CHECKED_RESULTS
+
+**Current six-hour milestone (2026-10-24).** VRS1–VRS7 in variable_reference_stability.md, independently audited in variable_reference_stability_audit.md, refute every cutoff-uniform coefficient-perturbation modulus for time-one endpoint laws, even for nonnegative perturbations and varying three-cell old references in any fixed strict ellipticity interval. Thus CC4.1 is REFUTED, not merely open; this is not a Holder counterexample. BFA1–BFA3 in bessel_flux_analysis.md, root-reconstructed in its audit, bound the signed Bessel flux for additive and scalar actual cutoff laws and identify the exact general signed defect. BPC1–BPC4 in bessel_posterior_comparison.md, independently audited, give uniform forward/reverse posterior moments and an auxiliary variance budget for double versus single Bessel potentials. EP1–EP3 in evolving_profile_probe.md, independently audited, give polynomial open-ball support and quantitative rigidity/decay for precisely restricted evolving profiles. Their extra hypotheses and remaining gaps are explicit.
+
+**Current coupling premise.** same_kernel_coupling_bridge.md weakens the sufficient coupling premise to contraction for two starts under the SAME kernel; full-class cutoff laws have qualitative endpoint/occupation absolute continuity, so actual-kernel comparison preserves essential source bounds. Its contraction SK1.2 remains unproved. Scalar/focus-aligned coupling candidates are being examined; no all-horizon full-class conclusion is claimed.
 
 **New arbitrary-radial small-contrast Holder theorem.** SH1–SH6 in small_contrast_holder.md, with complete SCC1–SCC4 coupling in small_contrast_coupling_lemma.md, establish the target-shaped estimate in all dimensions when (Lambda-lambda)/(Lambda+lambda)<=epsilon_*(d,s). The radius, direction and base dependence are otherwise arbitrary measurable. Two separate written audits, small_contrast_holder_audit.md and small_contrast_independent_audit.md, found NO_GAP_FOUND at frozen main proof 4962c5331f142199a498714e2e0ec9a2bd78e2bb and companion 6b5f84f0efb856192bf0f1fa46554a55ecce124a. The proof uses fractional-distance contraction over shrinking synchronized blocks, own-exit Lyapunov telescoping without a false coadaptedness claim, and extremal/cutoff comparisons preserving essential norms. It has no extra radial-complexity constant, but DOES impose small contrast and the stated classical domain. This is not the unrestricted target.
 
@@ -116,7 +124,7 @@ The exact target was saved first; launch_message.txt preserves the filled launch
 
 The prior block's final main commit is 61e68fa47552c2a4d718dcf1c6eae035c1dcfb03. This continuation pushed and independently verified main at 476c021bd71f04d2e086bb0bc341aeed4ad3b8c1, 31e8fce50f992c5f08eafadd8a2038e29de842ae, a14c9e7cb229593fccf3615afb4c99e3ec9a62f5 and b2c04ea2de1450a40d3f011165edff338805d7be. The README now makes the research and intermediate files visible. Frozen reference candidates are retained in commit 0d7ab69c0b411c9fbe686310771ccb5e2cbb72d8, to be pushed together with their final audit/status checkpoint in one leased update. The final commit is identified in the handoff response; no own-commit hash is invented here.
 
-Root reconstructed the new proofs and owns this checkpoint and SUMMARY. The separate authors/reviewers completed their tasks and all mathematical sources are frozen. Final status-ledger edits change no mathematical proof. The exact marked target is checked against launch_message.txt. Every research Markdown is indexed with its final source hash. No full-target audit packet or resolution is claimed.
+Root reconstructed the new proofs and owns this checkpoint and SUMMARY. The previous authors/reviewers completed their tasks and those mathematical sources are frozen. The current six-hour window has three active research workers: theorem_interface (Bessel flux), proof_route (variable-reference stability), and counterexample_probe (evolving profiles); root coordinates and conducts independent mathematical work. Final status-ledger edits change no mathematical proof. The exact marked target is checked against launch_message.txt. Every research Markdown is indexed with its final source hash. No full-target audit packet or resolution is claimed.
 
 ## NEXT_ACTION
 
@@ -129,4 +137,6 @@ where R=(1-partial_vv)^(-1), p_h=S_h J_beta mu, and all constants/initial-point 
 
 ## ALTERNATIVE_ACTION
 
-Test the precise variable-reference stability premise CC4.1 in contrast_continuation_probe.md, retaining true state-dependent continuation. Any positive estimate must be uniform in microscopic cutoff and have enough quantitative parameter control to prevent the finite contraction budget in CC4.3 from collapsing. Otherwise seek direct oscillation reduction; existing small-contrast or reference perturbation theorems cannot simply be iterated into the unrestricted claim.
+CC4.1 is now refuted by VRS1–VRS7, including nonnegative perturbations of varying finite-partition references; do not continue that route unchanged. Instead test SK1.2, the cutoff-uniform SAME-kernel contraction in same_kernel_coupling_bridge.md, or a direct oscillation reduction. The N10 focus-aligned scalar coupling probe is a concrete restricted test, not a general all-horizon theorem.
+
+CURRENT_WINDOW_MILESTONE: 2026-10-24T17:17:08.495569+00:00; hard deadline remains2026-10-24T22:40:33Z. New proofs/audits and still-incomplete probes are saved in repository files and pushed together. Remote parent verified93ee8d836fa5b672a73ea6100c1ef30e9f60d220. Root continues full-target research; no execution boundary is being claimed.
