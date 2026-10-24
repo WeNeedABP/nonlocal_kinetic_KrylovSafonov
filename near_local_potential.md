@@ -144,3 +144,54 @@ After smoothing g and F, the additional physical entropy term from NP3.3 is
 NP3.5 controls the weighted L2 size of F_h by a constant times beta. It does not by itself control the x derivative in NP4.1. The stable auxiliary dissipation has order sigma<2; an ordinary spatial Fisher-information bound is not supplied. Paying for this derivative through a smoothing-dependent inverse power can be nonintegrable at auxiliary time zero, so such a payment cannot be silently included in the entropy rectangle.
 
 The current concrete obligation is a bound for NP4.1 using the **specific posterior flux** F, the scalar coefficient dissipation, and the positive auxiliary diffusion, with an integrable remainder or a small relative coefficient when beta is small. Neither a valid absorption estimate nor a counterexample to every such estimate has been established here. NP2–NP3 are a stronger positive-potential reformulation than the infinite-mass Riesz version, but they do not yet imply projected occupation, a near-local partial theorem, or the full target.
+
+## NP5 — Generic small spatial-flux perturbations do not preserve projected occupation
+
+The posterior structure in NP3 cannot be discarded while retaining only smallness of the spatial flux. Let V be an additive symmetric stable process started from zero. For any epsilon>0 choose a smooth function b_epsilon such that
+
+\[
+ b_\varepsilon(v)=0\quad(|v|\leq\varepsilon),\qquad
+ b_\varepsilon(v)=v\quad(|v|\geq2\varepsilon),\qquad
+ |b_\varepsilon(v)-v|\leq2\varepsilon.
+\]
+
+Set `X_t=int_0^t b_epsilon(V_r)dr`, starting from X=0. Before the velocity exit time `tau_epsilon=inf{t:|V_t|>epsilon}`, the position is identically zero. Stable scaling and the usual large-jump/small-jump confinement estimate give a positive constant c, independent of epsilon, for which
+
+\[
+ \mathbb E\min(\tau_\varepsilon,c\varepsilon^\sigma)
+ \geq c'\varepsilon^\sigma>0.
+\]
+
+For example, choose c small so that the probability of exit before `c epsilon^sigma` is at most one half. Therefore the projected spacetime occupation has positive mass on the Lebesgue-null line `{x=0}`. This holds for an arbitrarily small uniform transport perturbation `b_epsilon(v)-v` and the exact stable velocity diffusion. The perturbing flux F=(v-b_epsilon)mu even satisfies `int |F|^2/mu<=4epsilon^2` in the measure sense.
+
+This process has the wrong transport and is **not** a target counterexample. It shows that a generic theorem absorbing an arbitrary small spatial flux, even one bounded pointwise relative to the density, would be false. Any use of NP3 must retain its convolution-posterior constraint or another consequence of the original exact transport.
+
+## NP6 — Failure of uniform local-barrier approximation as sigma tends to two
+
+The local source packets in LB2–LB3 also give a quantitative test of the near-local limit. Keep their smooth cutoff chi, `r_j=4^-j`, `k_j=8^j`, projected sources `0<=h_N<=2`, and nonnegative bounded local source solutions `U_N<=2`. At the source-free point `(t,x,v)=(0,0,0)`, they satisfy
+
+\[
+ U_{N,vv}=-N c_\chi,
+ \qquad TU_N=N c_\chi,
+ \qquad
+ L_{2-\beta}U_N
+ =-a_{2-\beta}d_{\chi,2-\beta}
+       \sum_{j=1}^N4^{-j\beta/2}.
+\]
+
+Here `a_sigma=int(1-cos w)|w|^(-1-sigma)dw`. Splitting at one and using the Taylor remainder of cosine shows
+
+\[
+ \beta a_{2-\beta}\longrightarrow1
+ \quad\hbox{as }\beta\downarrow0,
+\]
+
+while `d_(chi,2-beta)->c_chi>0`. The geometrically summed factor is at most `C/beta` for `0<beta<=1/2`. Hence the normalized nonlocal generator, which converges to the unit Laplacian on each fixed smooth test, obeys
+
+\[
+ [-T-\beta L_{2-\beta}]U_N(0,0,0)
+ \leq-Nc_\chi+C_\chi/\beta.
+ \tag{NP6.1}
+\]
+
+Choose `N=ceil(beta^(-2))`. The right side tends to minus infinity despite uniform bounds on the projected source and local potential. Thus local source potentials do not approximate stable supersolution barriers uniformly over bounded projected forcing, even as sigma approaches two with the correct generator normalization. The convergence on a fixed smooth test cannot be made uniform over these source solutions without an additional derivative or scale estimate. This rules out that perturbative transfer step, not near-local Holder regularity itself.

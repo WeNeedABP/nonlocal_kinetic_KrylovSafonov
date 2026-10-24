@@ -138,3 +138,98 @@ choice of the refreshment parameters. All arbitrary subsequent
 state-dependent evolution must remain in that proof. FR2.2 identifies
 exactly how such a theorem would transfer to the original label; it
 does not supply that theorem.
+
+## FR5 — Entropy improves the cost of repeated refreshment
+
+Under the same FR1 hypotheses, put
+\(F(a)=(1+a)\log(1+a)-a\). The path relative entropy satisfies
+\[
+ H(\mathbb P^g\mid\mathbb P)
+ =\mathbb E_{\mathbb P^g}\int_0^T\!\int K F(g/K)\,dw\,dt
+ \le qT\frac{F(A)}A\le qT\log(1+A),
+ \tag{FR5.1}
+\]
+with the quotient read by continuity at \(A=0\). For the identity,
+take the logarithm of FR1.2 and use the modified compensator \(K+g\).
+The relevant integrals are finite because \(a\le A\) and
+\(\int g\le q\). The first bound uses
+\((F(a)/a)'=(a-\log(1+a))/a^2\ge0\); the second uses
+\(\log(1+A)\le A\).
+
+For any loss \(E\in[0,1]\), write
+\(D=\mathbb E_{\mathbb P}E\) and suppose
+\(\mathbb E_{\mathbb P^g}E\ge c>0\). Append a Bernoulli variable
+whose conditional success probability is \(E\), identically under
+both measures. Relative-entropy contraction gives, with
+\(m=\mathbb E_{\mathbb P^g}E\),
+\[
+ H(\mathbb P^g\mid\mathbb P)
+ \ge m\log(1/D)+(1-m)\log(1/(1-D))-h(m)
+ \ge c\log(1/D)-\log2,
+\]
+where \(h\) is binary entropy. The endpoint cases follow by limits
+(and \(D=0\) is impossible when \(c>0\)). Hence FR2's equal-label
+setting also gives, whenever \(O_T^g>0\),
+\[
+ D_T\ge
+ \exp\!\left[-\frac{4}{O_T^g}
+       \left(qT\frac{F(A)}A+\log2\right)\right].
+ \tag{FR5.2}
+\]
+This may be stronger than FR2.2 when the added rate is large. For
+FR3 with fixed \(M,R,\rho_R\), \(A\) is proportional to \(q\),
+so the entropy cost is of order \(qT\log(1+q)\), instead of the
+quadratic-rate cost from the second moment. This improves the exact
+comparison; the uniform modified overlap premise remains unproved.
+
+## FR6 — A cutoff-uniform local confinement interface
+
+Use the explicit independent-clock construction in
+`refreshment_audit_probe.md`. Suppose the initial velocity and every
+reset mark lie in \(B_R\), and fix \(M>R\). For the unrestricted
+reset process, let
+\(\tau_M=\inf\{t:|V_t|\ge M\}\). The original noise satisfies
+\[
+ \mathbb P(\tau_M\le T)
+ \le\min\{1,C_{d,\sigma}\Lambda T(M-R)^{-\sigma}\},
+ \tag{FR6.1}
+\]
+independently of the reset rate and the microscopic kernel cutoff.
+
+Indeed condition on the entire independent reset clock and marks.
+On every interval \([a,b)\) between resets, the initial velocity has
+magnitude at most \(R\). For the original noise accumulated on that
+interval, split at jump size \((M-R)/2\). The large-jump event has
+probability at most \(C\Lambda(b-a)(M-R)^{-\sigma}\).
+The remaining centered martingale has quadratic moment at most
+\(C\Lambda(b-a)(M-R)^{2-\sigma}\); the maximal second-moment
+inequality gives the same bound for its supremum exceeding a fixed
+fraction of \(M-R\). Evenness removes the truncation drift. Summing
+over the finitely many clock intervals uses only
+\(\sum(b-a)=T\), and proves FR6.1 after removing the conditioning.
+The same argument includes the initial and terminal intervals.
+
+Couple this unrestricted process with FR3's bounded-base refreshment
+using identical original proposals and reset proposals. They agree up
+to \(\tau_M\), since all proposed resets are accepted while
+\(|V|<M\). Before that exit,
+\[
+ |X_t-X_0|\le Mt.
+ \tag{FR6.2}
+\]
+Consequently, assume the initial position has distance at least
+\(\ell>0\) from the cylinder's spatial boundary and choose \(M\)
+strictly below its velocity radius. Taking \(T<\ell/M\) and
+\(C\Lambda T(M-R)^{-\sigma}\le\varepsilon\) keeps both processes
+inside that cylinder up to \(T\) with probability at least
+\(1-\varepsilon\). These are fixed structural choices when the margins
+and desired \(\varepsilon>0\) are fixed. The reset amplitude can
+therefore remain strictly within the target's velocity domain. This statement
+uses the same local stopping convention for both processes and does
+not bound an overshoot after exit.
+
+Thus the distinction between unrestricted RR comparison and bounded
+FR likelihood can be handled at the level of confinement and bounded
+continuous tests. It does not close their label-overlap gap: two
+nearby spatial random variables may still support different highly
+oscillatory labels, even when both paths remain in the cylinder.

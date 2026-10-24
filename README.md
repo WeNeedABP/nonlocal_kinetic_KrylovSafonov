@@ -30,3 +30,13 @@ These are proper subclasses, in all spatial dimensions. The reviews are separate
 The [Kakeya interface](kakeya_occupation_interface.md) identifies the additional quantitative measure-control step that a low-dimensional argument would need. Forward-density concentration and geometric toy constructions in this repository are explicitly scoped; they are not counterexamples to the requested backward Holder estimate.
 
 Intermediate calculations, failed approaches, and audits are preserved as repository files and indexed in SUMMARY.md. The current resumed block started on 2026-10-24; its new probes will be linked in that index as they are saved. The earlier three-hour window has ended and is not silently renewed.
+
+### Current continuation notes
+
+- [Refreshment comparison](refreshment_probe.md) and [actual/free-flight estimate](refreshment_audit_probe.md): quantitative results; modified-law overlap remains open.
+- [Potential reformulation](near_local_potential.md) and [projected-potential bridge](projected_potential_bridge.md): a positive one-dimensional route with a specific unresolved entropy term.
+- [Temporal profiles](temporal_profile_probe.md), [stationary profiles](stationary_profile_extension.md), and [small correctors](lacunary_corrector_probe.md): checked exclusions of particular counterexample mechanisms.
+- [Finite-cutoff overlap reduction](finite_activity_overlap.md): exact conditional inequality with explicit approximation errors.
+- [Small-contrast probe](small_contrast_probe.md): an obstruction to one linear perturbative method, not to the target estimate.
+
+The corresponding audit files and frozen versions are listed in SUMMARY.md.

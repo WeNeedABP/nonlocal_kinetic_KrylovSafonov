@@ -9,7 +9,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 9b242507c45c7845a2597b8bbdbf401e9fa0e05a
+SOURCE_HASH: d9529cc6bcd1de6f6ed85c3348c8fc45f4d4672d
 SUMMARY: Resumed 2026-10-24 after the original three-hour window; full target unresolved. Three independently checked proper-subclass Holder theorems, conditional PO bridge, exact remaining obligations and final timing.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: No whole-target candidate. Need cutoff-uniform PO, actual spatial overlap, direct OS or an all-exponent counterexample.
 READ_NEXT: EXACT_TARGET; checked partial scopes; NEXT_ACTION.
@@ -393,25 +393,109 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: 185d7a2cfa0c4c93f3f7e91d39ec1da7a156006f
+SOURCE_HASH: 13efb5edd6d1dca322f7ca08bb41c8ab0601990e
 SUMMARY: Repository landing page linking the exact target, current index, partial proofs, audits and full-class open routes.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Navigation only; unrestricted target remains unresolved.
 READ_NEXT: Start here and independently reviewed partial results.
 
 FILE: refreshment_probe.md
-SOURCE_HASH: 074b553aea94c05a40d7b0c717e9da5d8efc808d
-SUMMARY: Author-checked FR1–FR3: finite-rate change of law has L2 likelihood control; modified terminal overlap quantitatively forces original posterior variance loss.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual original Markov law assumed; uniform modified overlap, exit treatment and target implication remain open.
-READ_NEXT: FR2 exact transfer and FR3 bounded-velocity refreshment.
+SOURCE_HASH: 283f37324fe8ff153fc76205b10e3a82882d86cb
+SUMMARY: CHECKED FR1–FR6: finite-rate likelihood and entropy comparisons transfer modified-law overlap to original label loss; bounded-base reset and confinement interfaces are explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: refreshment_audit records separate checks and shared-calculation provenance. Modified terminal overlap is still unproved.
+READ_NEXT: FR2/FR5 transfer costs and FR6 local geometry.
 
 FILE: near_local_potential.md
-SOURCE_HASH: 35e416fb758618159c160bd235b6ac7eb2d13fe2
-SUMMARY: Author-checked NP1–NP3: Riesz prefactor is not automatically perturbative; compact positive potential gives scalar collision plus a weighted O(2-sigma) spatial flux.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: d=1, 1<sigma<2; existing law assumed. NP4 spatial derivative entropy absorption is unproved.
-READ_NEXT: NP3 exact transformed equation and NP4 required inequality.
+SOURCE_HASH: 678204e0f5294b988b38365e4d0a6a7eed1d1013
+SUMMARY: CHECKED NP1–NP6: compact positive potential compresses full radial collision into a scalar coefficient, with a small weighted posterior spatial flux; generic drift and local-barrier shortcuts fail.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: near_local_potential_audit found no gap. d=1, 1<sigma<2; actual posterior-flux entropy control remains unproved.
+READ_NEXT: NP2–NP3 exact identities, NP4 open term, NP5–NP6 restricted obstructions.
 
 FILE: temporal_profile_probe.md
-SOURCE_HASH: 78f70dfb4ba909a20eb8f0d37b9d71ceb42af258
-SUMMARY: Author-checked TP1–TP2: backward-focusing profiles obey an exact extremal equation; a confining barrier forces global extrema and a constant maximum velocity fiber.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: TP3 maximum propagation is open in this snapshot. Restricted self-similar profile class, not full target.
-READ_NEXT: TP2 barrier and TP3 actual cutoff support obligation.
+SOURCE_HASH: b3f822bbc2b38a37beda157ed6cca444e0ae7c24
+SUMMARY: CHECKED TP1–TP4: bounded classical exact self-similar and logarithmically periodic backward-focusing profiles are constant for the full extremal class, all dimensions.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: temporal_profile_audit found no gap. Excludes those counterexample mechanisms; no quantitative oscillation or Holder estimate.
+READ_NEXT: TP2 confinement, TP3 conditional support and TP4 source limit.
+
+FILE: finite_activity_overlap.md
+SOURCE_HASH: c18dc2b5c0dbafc5797d6e0d145cb578fa65863a
+SUMMARY: CHECKED FA1–FA4: exact finite-rate posterior dissipation and fiber Poincare with explicit (delta/R)^d cutoff error; spatial overlap implies common part for that cutoff pair.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: finite_activity_overlap_audit found no gap after limiting-law wording repair. Uniform overlap, exits, exceptional sets and limiting-law identification remain open.
+READ_NEXT: FA3 exact A0 defect and FA4 limitations.
+
+FILE: finite_activity_overlap_audit.md
+SOURCE_HASH: 5479c8b5a74ef0dd46e9630c3973deef27895476
+SUMMARY: Independent NO_GAP_FOUND for FA1–FA4 at frozen c18dc2b5c0dbafc5797d6e0d145cb578fa65863a.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Finite-cutoff positive-density laws only; no whole-target or unproved limiting-law inference.
+READ_NEXT: Chain rule, receiving-volume error and repaired scope.
+
+FILE: lacunary_corrector_probe.md
+SOURCE_HASH: 066b652a5a175d49a2aff64346d7c7f470287fbe
+SUMMARY: CHECKED LC1–LC2: a dominant spatial wave F(nx1) plus any uniformly small correction forces source size at least c n-C epsilon.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: lacunary_corrector_audit found no gap. Arbitrarily oscillatory nonseparable corrections allowed; order-one velocity-dependent profiles remain open.
+READ_NEXT: LC1 compact contact and essential-source treatment.
+
+FILE: lacunary_corrector_audit.md
+SOURCE_HASH: 12d60555fb64edabc7aab7fbc12e9ef1eeacaff0
+SUMMARY: Independent NO_GAP_FOUND for LC1–LC2 at frozen 066b652a5a175d49a2aff64346d7c7f470287fbe.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No restriction on corrector derivatives; only the specified small-amplitude repair family is excluded.
+READ_NEXT: Contact compactness, tail bound and a.e.-to-pointwise repair.
+
+FILE: near_local_potential_audit.md
+SOURCE_HASH: ad27635671c39cc8131433575b46751df5476866
+SUMMARY: Independent NO_GAP_FOUND for NP1–NP6 at frozen 678204e0f5294b988b38365e4d0a6a7eed1d1013.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary potential identities and specifically limited obstructions only; no occupation or near-local Holder result.
+READ_NEXT: Probability moments, scalar reduction, weighted flux and scope.
+
+FILE: projected_potential_bridge.md
+SOURCE_HASH: 5197283b8cec3dac4b20e5c2b3cff95d06405529
+SUMMARY: Self-checked PP1–PP4: entropy after fixed velocity smoothing matches projected entropy for velocity-supported laws; killed cutoff laws satisfy an exact scalar stable equation plus posterior flux and bounded measure source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: d=1, 1<sigma<2. Flux entropy absorption is open; independent audit pending. This does not assert false full joint entropy of the original law.
+READ_NEXT: PP3 exact source bound and final analytic obligation.
+
+FILE: refreshment_audit.md
+SOURCE_HASH: c39fdec208ebafff547d1bf184461ab84de7a471
+SUMMARY: Scoped checks of FR1–FR6, including likelihood UI, entropy-cost transfer and repaired spatial margin for confinement.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: FR5 has shared-calculation verification; other provenance stated. No modified overlap or full target verdict.
+READ_NEXT: Frozen revisions, FR5 provenance and FR6 repair.
+
+FILE: refreshment_audit_probe.md
+SOURCE_HASH: 238c2c297f97f0cbcaa2fd98a2c5eb6cc5332c8f
+SUMMARY: CHECKED RR1–RR3: common independent resets couple actual full-kernel motion to free flight with p-moment position error O(q^-p) for every p<sigma.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: refreshment_coupling_audit found no gap. Unrestricted global reset scope; transport distance alone does not give label overlap.
+READ_NEXT: RR2 conditional weighted martingale and RR3 limits.
+
+FILE: refreshment_coupling_audit.md
+SOURCE_HASH: c06146b033935f7fd831accec5badedd74383102
+SUMMARY: Independent NO_GAP_FOUND for RR1–RR3 at frozen 238c2c297f97f0cbcaa2fd98a2c5eb6cc5332c8f.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual interlaced globally constructed dynamics assumed; no TV estimate or automatic bounded likelihood ratio.
+READ_NEXT: Conditioning, transformed-jump truncation and moment integration.
+
+FILE: small_contrast_probe.md
+SOURCE_HASH: 5e49725fea6159ef97d5098dcc7e250909ecfda4
+SUMMARY: CHECKED SC1–SC4: sign-selected radial coefficients defeat uniform Lp kinetic graph-norm perturbation bounds at any fixed positive contrast, for every finite p.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: small_contrast_audit found no gap. Smooth compact tests and constant-small-jump kernels suffice; not a Holder counterexample.
+READ_NEXT: SC2 annular amplification and SC4 exact failed norm inequality.
+
+FILE: small_contrast_audit.md
+SOURCE_HASH: 6eca353d361db9fea9524e3e2ce96b1491d6cd54
+SUMMARY: Independent NO_GAP_FOUND for SC1–SC4 at frozen 8bc4788423edf68141360754e1a82c54b9efb157.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the stated linear absorption/resolvent route is refuted.
+READ_NEXT: Dissociated moment bound, localization and graph-norm comparison.
+
+FILE: stationary_profile_extension.md
+SOURCE_HASH: 9d28016b82da95f1b612aa1fa9eeccbca9e6bdc5
+SUMMARY: CHECKED SP1: bounded stationary kinetic-degree-zero puncture profiles are constant in every dimension; more generally an attained maximum propagates on the punctured phase space.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: stationary_profile_audit found no gap. No quantitative modulus, nonhomogeneous limit theorem or full target conclusion.
+READ_NEXT: Two-jump skeleton avoiding the puncture and homogeneous corollary.
+
+FILE: stationary_profile_audit.md
+SOURCE_HASH: db2077069dc64c070dae4886767cfd16285f28bf
+SUMMARY: Independent NO_GAP_FOUND for SP1 at frozen 9d28016b82da95f1b612aa1fa9eeccbca9e6bdc5.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Uses audited TP3 support method; checks zero initial velocity and annular localization. Restricted qualitative theorem only.
+READ_NEXT: Forbidden affine control sets and puncture avoidance.
+
+FILE: temporal_profile_audit.md
+SOURCE_HASH: 799c42a2f08c813e2840ce3820d9b19e9a4549e9
+SUMMARY: Independent NO_GAP_FOUND for TP1–TP4 at frozen b3f822bbc2b38a37beda157ed6cca444e0ae7c24.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Qualitative profile theorem in explicit classical domain, not full target.
+READ_NEXT: Conditional small-jump martingale, steering and logperiodic passage.
