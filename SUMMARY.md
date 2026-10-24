@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: e66929897c19d26d6e78e3d5aa12bd99b0957dd7
-SUMMARY: Current continuation and exact unchanged target; full estimate unresolved. Records checked partial Holder theorems, new profile exclusions and potential/mixing reductions, pushed milestones and active small-contrast candidate.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No whole-target candidate. Potential flux absorption and actual overlap remain open; shrinking-block coupling is unverified.
-READ_NEXT: EXACT_TARGET; ACTIVE_ROUTES; NEXT_ACTION.
+SOURCE_HASH: 17d19c13168864acc8a39c7e7614c16ce694641b
+SUMMARY: Exact unchanged target and active continuation; full estimate unresolved. Four checked proper-subclass Holder theorems, including arbitrary-radial small contrast, plus current open routes and pushed milestones.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed-additive-reference extension being checked. Unrestricted contrast and signed potential flux remain open.
+READ_NEXT: CHECKED_RESULTS; ACTIVE_ROUTES; NEXT_ACTION.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -393,10 +393,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: f72833aae58cb9d32f9f2c01e645000a8f6c9101
-SUMMARY: Repository entry point with direct links to current state, checked proper-subclass Holder proofs, intermediate notes and audits. Full target visibly unresolved.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Navigation only; partial theorem restrictions and review provenance are explicit.
-READ_NEXT: Start here and Current continuation notes.
+SOURCE_HASH: a9d01d966dfa09046be0a121f0738ff2cdb18c91
+SUMMARY: Repository navigation with exact-state links, four checked proper-subclass Holder results, intermediate calculations and audits.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target remains explicitly unresolved.
+READ_NEXT: Start here and partial-results table.
 
 FILE: refreshment_probe.md
 SOURCE_HASH: 283f37324fe8ff153fc76205b10e3a82882d86cb
@@ -529,3 +529,33 @@ SOURCE_HASH: da6402670b536ada0853b09dd0af48b334193ce1
 SUMMARY: Two separate written NO_GAP_FOUND reviews of BP1–BP3 and fixed-reference entropy interface; final source ec1a7315d199f68aac831d57d81caf6d6eebdcc7.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Horizon-killing convention repaired and checked. No absorption or target conclusion; not formal verification.
 READ_NEXT: Independent second reconstruction and precise scope.
+
+FILE: small_contrast_holder.md
+SOURCE_HASH: 7aef75dccbcd68275be69ba320bcf6bf25f04c4b
+SUMMARY: CHECKED SH1–SH6: target-shaped Holder estimate in every dimension for sufficiently small ellipticity contrast, with arbitrary measurable base, radial and angular dependence.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Two written audits find no gap at frozen4962c5331f142199a498714e2e0ec9a2bd78e2bb. Explicit classical domain, essential norms; unrestricted contrast remains open.
+READ_NEXT: SH2 contraction, SH3 own-exit telescope, SH4–SH6 source/cutoff/time interfaces.
+
+FILE: small_contrast_coupling_lemma.md
+SOURCE_HASH: ade3d83b7b926f40019ab34923b5dd33f4f67bc4
+SUMMARY: CHECKED SCC1–SCC4: measurable full-path one-block fractional kinetic-distance contraction for two different rough kernels at sufficiently small contrast, uniformly in cutoff.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent audit covers frozen6b5f84f0efb856192bf0f1fa46554a55ecce124a. Coupling need not be coadapted; full Holder localization is in SH.
+READ_NEXT: SCC3 weighted Schwartz density proof and SCC4 exact filtration limitation.
+
+FILE: small_contrast_holder_audit.md
+SOURCE_HASH: 140846a8facdb28d190459830405740007db4e03
+SUMMARY: Separate shared-context written NO_GAP_FOUND for SH1–SH6 at frozen4962c5331f142199a498714e2e0ec9a2bd78e2bb.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Small contrast and stated classical domain only; proves no arbitrary-contrast statement. Mathematical source and two precision repairs reconstructed.
+READ_NEXT: Own-exit Lyapunov telescope, essential norms and final scope.
+
+FILE: small_contrast_independent_audit.md
+SOURCE_HASH: 4176efe66d8c2d2ed047a287c9c049930e76fc2f
+SUMMARY: Separately instantiated written NO_GAP_FOUND for complete SH1–SH6 and SCC1–SCC4; exact frozen hashes and provenance disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not pristine blinded context or formal verification. Small-contrast partial theorem only; source-version corrections checked by reversal hashes.
+READ_NEXT: Procedure Section9 record and Sections3–6 fragile interfaces.
+
+FILE: contrast_continuation_probe.md
+SOURCE_HASH: 393a2de6914f87830610b21b7fc65e60430d9547
+SUMMARY: Author- and root-checked CC1–CC5: explicit contrast threshold, state-dependent-reference defect, cutoff likelihood degeneration, sub-order Holder perturbation obstruction and finite continuation budget.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current methods do not extend to arbitrary contrast; no impossibility theorem. CC4.1 is the precise missing stability premise.
+READ_NEXT: CC4 quantitative continuation obligation and CC5 fixed-parameter lower bound.

@@ -1,6 +1,6 @@
 # Research checkpoint
 
-PROJECT_STATE_AND_TARGET_VERSION: Active continuation, target v1, UNRESOLVED. Three proper-subclass Holder theorems and several auxiliary reductions are independently checked. No complete full-target candidate exists.
+PROJECT_STATE_AND_TARGET_VERSION: Active continuation, target v1, UNRESOLVED. Four proper-subclass Holder theorems and several auxiliary reductions are independently checked. No complete full-target candidate exists.
 
 REPOSITORY: /workspace/scratch/b282e7b5b8aa; GitHub lukasniebel/nonlocal_kinetic_KrylovSafonov, branch main; GIT_SYNC COMMIT_AND_PUSH. The local .git is a read-only placeholder. Authorized commits use GitHub tree/commit/ref APIs with an expected-head lease, preserving untouched files.
 
@@ -65,9 +65,11 @@ Prove the displayed Euclidean interior Holder estimate for every stated kernel a
 
 ## EXECUTION
 
-The original genuine three-hour window was 2026-10-23T12:11:42Z to 2026-10-23T15:11:42Z, with closing checkpoint at 15:12:02Z. That window is complete. User's new “Recover and continue” authorized the present interactive block, first observed 2026-10-24T14:05:55Z. It does not automatically renew a three-hour window. Actual timing is observed through shell clocks; no unattended continuation is assumed. Current milestone clock is 2026-10-24T14:55:09Z; research is still active, including a new small-contrast coupling candidate.
+The original genuine three-hour window was 2026-10-23T12:11:42Z to 2026-10-23T15:11:42Z, with closing checkpoint at 15:12:02Z. That window is complete. User's new “Recover and continue” authorized the present interactive block, first observed 2026-10-24T14:05:55Z. It does not automatically renew a three-hour window. Actual timing is observed through shell clocks; no unattended continuation is assumed. Current milestone clock is 2026-10-24T15:13:01.868545+00:00; research is active. The small-contrast candidate has passed two written reviews; a fixed-additive-reference extension is being checked.
 
 ## CHECKED_RESULTS
+
+**New arbitrary-radial small-contrast Holder theorem.** SH1–SH6 in small_contrast_holder.md, with complete SCC1–SCC4 coupling in small_contrast_coupling_lemma.md, establish the target-shaped estimate in all dimensions when (Lambda-lambda)/(Lambda+lambda)<=epsilon_*(d,s). The radius, direction and base dependence are otherwise arbitrary measurable. Two separate written audits, small_contrast_holder_audit.md and small_contrast_independent_audit.md, found NO_GAP_FOUND at frozen main proof 4962c5331f142199a498714e2e0ec9a2bd78e2bb and companion 6b5f84f0efb856192bf0f1fa46554a55ecce124a. The proof uses fractional-distance contraction over shrinking synchronized blocks, own-exit Lyapunov telescoping without a false coadaptedness claim, and extremal/cutoff comparisons preserving essential norms. It has no extra radial-complexity constant, but DOES impose small contrast and the stated classical domain. This is not the unrestricted target.
 
 **Partial Holder theorems, all d including d=2,3.** AH1–AH7 in angular_holder.md prove the target-shaped estimate for radius-independent measurable base/angular coefficients, with no extra constant dependence. FP1–FP4 in finite_partition_holder.md allow N fixed symmetric measurable increment cells, with constants additionally depending on N. RF1–RF5 in radial_factorization.md allow a summable separated radial/base-angular expansion, with constants additionally depending on its representation norm L. Each has a separate written audit indexed in SUMMARY.md. These proper subclasses retain essential source/solution norms and bounded measurable exterior velocity data. factorization_norm_probe.md and its audit show that the minimum L cannot be bounded solely by ellipticity.
 
@@ -96,7 +98,9 @@ This precise signed inequality would yield PO for d=1, s>1/2 in the stated class
 
 User permits proving d=2,3 first if Kakeya is needed. The quantitative Kakeya interface in kakeya_occupation_interface.md has been checked, but actual measure domination and directional budget remain unproved; spatial d corresponds to ambient d+1. Full-dimensional Kakeya conclusions or mere path proximity cannot replace those obligations.
 
-A newly proposed arbitrary-radial SMALL-CONTRAST route couples each admissible process to additive stable noise, obtains a fractional transport contraction at a time proportional to the kinetic separation to power sigma, and iterates shrinking blocks toward finite accumulated-time meeting. Its critical interfaces are the weighted stable-density comparison, coupling two different measurable kernels, summable local exit control without an invalid joint stopping rule, essential norms and cutoff removal. This is currently an unverified candidate under construction, not a fourth partial theorem.
+The arbitrary-radial small-contrast shrinking-block argument is now a checked partial theorem, as recorded above. contrast_continuation_probe.md gives explicit calculations showing why scalar re-centering, a direct variable-reference coupling, the existing Holder norm, and literal iteration of the same contraction certificate do not remove the extra contrast condition. These are method obstructions, not target counterexamples.
+
+A focused extension to small perturbations of an arbitrary fixed translation-invariant even reference kernel is under construction. Its reference can have large fixed ellipticity contrast and arbitrary radial shape. The missing check is uniform weighted reference-density control after kinetic scaling without homogeneity, then the same localization/comparison interfaces. This is an extension of the proper subclass, not arbitrary base oscillation.
 
 The potential route above remains a separate active analytic mechanism. The reset route has quantitative comparison estimates, but no verified modified-law overlap.
 
@@ -108,11 +112,11 @@ Do not restart naive divergence cancellation, full joint forward entropy, fixed-
 
 The exact target was saved first; launch_message.txt preserves the filled launch. Procedure blob 64805277286a091ae28f0cbea6b485e5fb8ce8d3 remains unchanged and has been read completely. SUMMARY.md indexes research Markdown with source hashes. No full-target audit_packet.md exists because there is no complete full-target candidate.
 
-The prior block's final main commit is 61e68fa47552c2a4d718dcf1c6eae035c1dcfb03. This block pushed and verified milestones 476c021bd71f04d2e086bb0bc341aeed4ad3b8c1 and 31e8fce50f992c5f08eafadd8a2038e29de842ae. The README now exposes the research navigation, answering the user's request to store intermediate work visibly in the repo. Further completed potential notes and audits are being pushed before developing the new candidate. Root owns checkpoint/SUMMARY; theorem_interface writes the small-contrast candidate, proof_route independently challenges it. Other new proofs are frozen and their reviewers completed. No work is promised after this execution block ends.
+The prior block's final main commit is 61e68fa47552c2a4d718dcf1c6eae035c1dcfb03. This block pushed and verified milestones 476c021bd71f04d2e086bb0bc341aeed4ad3b8c1 and 31e8fce50f992c5f08eafadd8a2038e29de842ae. The README now exposes the research navigation, answering the user's request to store intermediate work visibly in the repo. The potential notes and audits were subsequently pushed and verified at a14c9e7cb229593fccf3615afb4c99e3ec9a62f5. Root now pushes the completed small-contrast proof, both audits and continuation obstruction. Root owns checkpoint/SUMMARY; theorem_interface writes the fixed-reference extension and small_contrast_independent_audit checks it. Other new proofs are frozen and reviewers completed. No work is promised after this execution block ends.
 
 ## NEXT_ACTION
 
-Complete or break the small-contrast shrinking-block coupling proof. Success must give a uniform bounded-solution modulus for all measurable radial coefficients in a nontrivial fixed small-contrast class, with local exits, time regularity, essential norms and cutoff limits fully justified. A Wasserstein bound alone is not success. Freeze and audit the complete candidate before calling it checked.
+Complete and audit the fixed-additive-reference extension, explicitly controlling the family of rescaled Levy densities. Then retain the exact full-target bottleneck: uniform contraction/spreading for unrestricted measurable base variation, without relying on an unproved variable-reference stability estimate. All newly checked intermediate results must be pushed and indexed before handoff.
 
 ## ALTERNATIVE_ACTION
 
