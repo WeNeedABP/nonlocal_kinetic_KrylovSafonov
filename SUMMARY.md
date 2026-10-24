@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: e5894ee72ba61cb25e78e844cedb8c23e5a5a8a4
-SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; target unchanged and unresolved; fifth milestone records harmonic and information advances.
+SOURCE_HASH: 86d1fb29afa52b5a8d9ecefe2649fab7cfdf0fa6
+SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; target unchanged and unresolved; sixth milestone records switched-focus Holder and spatial-flux advances.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full measurable-kernel theorem remains open; execution continues.
-READ_NEXT: Current fifth milestone and exact obligations.
+READ_NEXT: Current sixth milestone and exact obligations.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -585,7 +585,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reconstructs Borel repair, time-dependent den
 READ_NEXT: TR3 conditioning and TR4 limiting-order reconstruction.
 
 FILE: execution_window_20261024_6h.md
-SOURCE_HASH: 627cab2b62e4c5f80e8c08277f299db689f847a3
+SOURCE_HASH: 4205dde1afb0e9e46d91ff6523579ae851f2f2b0
 SUMMARY: Actual UTC work log through fifth mathematical milestone preparation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Hard deadline22:40:33Z; no invented duration or background continuation.
 READ_NEXT: Latest observed event.
@@ -862,9 +862,9 @@ READ_NEXT: Stopped energy, two inverse crossing times and uniform phase mismatch
 
 FILE: finite_harmonic_gap.md
 SOURCE_HASH: c87e9c45d3ef9e5573bce4729663128de0555998
-SUMMARY: CANDIDATE FHG1–5: fixed temporal degree N in d1 gives osc²<=C_K,N e/min(omega^(4N),1), allowing phase-dependent kernels.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen c87e9c45d3ef9e5573bce4729663128de0555998 under whole review. Constants depend N; full target open.
-READ_NEXT: Real-contact energy, separated crossings and trigonometric interpolation.
+SUMMARY: CHECKED FHG1–5: fixed temporal degree N gives osc²<=C_K,N e/min(omega^(4N),1), with phase-dependent kernels.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate audit at c87e9c45d3ef9e5573bce4729663128de0555998; constants depend N.
+READ_NEXT: Contact energy, separated crossings and interpolation.
 
 FILE: multiharmonic_realization_obstruction.md
 SOURCE_HASH: dffe64c3fbb2388b99beab4dc024c44e57f2cb39
@@ -949,3 +949,105 @@ SOURCE_HASH: 9fea52fea2dbc3e92865a96b1fe131e72ad8645c
 SUMMARY: Root NO_GAP_FOUND for CBF exact folding and positive-probability noise embedding; child geometry scope disclosed.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen b2dfdc...; no unconditional occupation or Holder counterexample.
 READ_NEXT: Threshold-robust recurrence and event-probability limitation.
+
+FILE: finite_harmonic_gap_audit.md
+SOURCE_HASH: d7a80ce0f4f4d1ae72a6d3fe0c33d171188718c5
+SUMMARY: Separate complete NO_GAP_FOUND for FHG1–5; second full reconstruction separately attributed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen c87e9c45d3ef9e5573bce4729663128de0555998; no uniform-in-N claim.
+READ_NEXT: One-sided contact energy and random good-set comparison.
+
+FILE: finite_label_spatial_gain.md
+SOURCE_HASH: 878f9c833ae51078c0323d983532a1ac859bdb07
+SUMMARY: CHECKED FLS1–5: x-independent actual laws have all spatial TV derivatives and a binary amplitude gain; sigma>1.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviewed at878f9c833ae51078c0323d983532a1ac859bdb07; x-independence essential.
+READ_NEXT: Three-block Fourier inversion and nonnegative Fisher interpolation.
+
+FILE: finite_label_spatial_gain_audit.md
+SOURCE_HASH: fc9b93269d56857693e65bbe458459e3d660753f
+SUMMARY: Separate NO_GAP_FOUND for FLS spatial derivative and amplitude proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen878f9c833ae51078c0323d983532a1ac859bdb07; sigma>1 scope.
+READ_NEXT: TV-valued inversion and interpolation.
+
+FILE: continuous_label_spatial_flux.md
+SOURCE_HASH: f8c971d3d74fc2e28dcf7922591c4575dcec30a9
+SUMMARY: CHECKED CLS1–3: absolute mixed flux for any finite-variance independent label and x-independent actual law.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: d1,sigma>1; un-killed laws only. Reviewed atf8c971d3d74fc2e28dcf7922591c4575dcec30a9.
+READ_NEXT: Posterior Jensen, spatial Fisher and Bessel specialization.
+
+FILE: continuous_label_spatial_flux_audit.md
+SOURCE_HASH: 8bc6a4fdb2863207a830fdf8868a897171bc004f
+SUMMARY: Separate NO_GAP_FOUND for continuous-label flux; phase-integrand absolute value retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenf8c971d3d74fc2e28dcf7922591c4575dcec30a9; no full-class claim.
+READ_NEXT: Time/auxiliary splits and no latent-bit summation.
+
+FILE: closed_focus_spatial_flux.md
+SOURCE_HASH: 2e1f2ea6efc9ef99e567250100841224fbdae53f
+SUMMARY: CHECKED CFS1–5: absolute spatial Fisher and continuous-label flux across one arbitrary real focus.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: d1,sigma>1, horizon<=1; closed-phase coefficient retained. Frozen2e1f2ea6efc9ef99e567250100841224fbdae53f.
+READ_NEXT: Direction partial_x-(Tstar-t)^(-1)partial_v and logarithmic focus layer.
+
+FILE: closed_focus_spatial_flux_audit.md
+SOURCE_HASH: 7675470bcd4d8eabfacb41251e68dd153862ba6e
+SUMMARY: Separate complete NO_GAP_FOUND for CFS1–5 including weighted terminal-state derivative input.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen2e1f2ea6efc9ef99e567250100841224fbdae53f.
+READ_NEXT: Conditional complete-state argument and integrable focus singularity.
+
+FILE: focus_flux_concatenation.md
+SOURCE_HASH: 7e6c6897b183a6686bd587a885dae37a1f96a197
+SUMMARY: CHECKED FFC1–5: short-window L^gamma absolute flux and countably many prescribed focus pieces under gamma-packing.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: d1,sigma>1; one actual driver across accumulations; no Holder consequence in this file.
+READ_NEXT: gamma=(2sigma-1)/(3sigma), packing, reversal and scaling.
+
+FILE: focus_flux_concatenation_audit.md
+SOURCE_HASH: c0c5339f80ea4f573b698a5a11dc095497e5b6b9
+SUMMARY: Separate NO_GAP_FOUND for complete FFC time-window and countable-concatenation proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen7e6c6897b183a6686bd587a885dae37a1f96a197.
+READ_NEXT: Single cutoff process and invariant packing.
+
+FILE: all_sigma_spatial_derivatives.md
+SOURCE_HASH: 142055b8bfbcb107983a4732a2078b671237db32
+SUMMARY: CHECKED ASD1–6: x-independent actual laws have all spatial TV derivatives for every 0<sigma<2.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen142055b8bfbcb107983a4732a2078b671237db32; no velocity moment needed.
+READ_NEXT: Delete large jumps, polynomial gap bound, longest-gap conditioning, then full scaling.
+
+FILE: all_sigma_spatial_derivatives_audit.md
+SOURCE_HASH: 35aff91fce8c621a37e694374e3d570f3cb04874
+SUMMARY: Separate complete NO_GAP_FOUND for all-order spatial derivative extension.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen142055b8bfbcb107983a4732a2078b671237db32; position independence retained.
+READ_NEXT: Volterra inversion and spatial derivative commutation through Borel proposal maps.
+
+FILE: characteristic_entropy_all_sigma.md
+SOURCE_HASH: 84b462917e05d9e24ddf11c0cd4ad7ee7ca29c21
+SUMMARY: CHECKED CEA1–4: un-killed SVE entropy rectangle for every sigma, without first velocity moment.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separately reviewed at84b462917e05d9e24ddf11c0cd4ad7ee7ca29c21; full mixed flux unpaid.
+READ_NEXT: Weak-to-characteristic L1-AC proof and original collision bound.
+
+FILE: adapted_gaussian_flux.md
+SOURCE_HASH: caf52b5c61a8f6a28b98de50b18271cfe49fc061
+SUMMARY: CANDIDATE AGF: adapted covariance gives all-order proper-class continuous-label flux benchmarks.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen caf52b5c61a8f6a28b98de50b18271cfe49fc061 under review; structural kernel restrictions retained.
+READ_NEXT: Exact covariance powers, auxiliary matrix and physical-time integrability.
+
+FILE: phase_variation_gap.md
+SOURCE_HASH: a3aca0c6f27527f6ffbf214f97790c5e0dbaf263
+SUMMARY: CANDIDATE PVG1–6: fixed-oscillation defect gap under an integrated normalized-phase variation bound, arbitrary harmonic count.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozena3aca0c6f27527f6ffbf214f97790c5e0dbaf263 under review; no power dependence as oscillation vanishes.
+READ_NEXT: Empirical phase discrepancy and Koksma comparison on controlled crossings.
+
+FILE: switched_focus_holder.md
+SOURCE_HASH: 3b3e4a89c6bf20629fbc7372635d87eab5b8335c
+SUMMARY: CHECKED SFH1–6: target-shaped Holder estimate for countably many prescribed focus pieces, all d and all s.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate audit at3b3e4a89c6bf20629fbc7372635d87eab5b8335c; extra theta-packing constant A required.
+READ_NEXT: Common-layer projected occupation and actual-kernel comparison.
+
+FILE: switched_focus_holder_audit.md
+SOURCE_HASH: 669db9f81a220086c47be62e45f9d6fb14e38b3f
+SUMMARY: Separate whole-candidate NO_GAP_FOUND for SFH, with earlier dependency authorship disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen3b3e4a89c6bf20629fbc7372635d87eab5b8335c; no unrestricted target verdict.
+READ_NEXT: Countable pieces, common-layer exponent and full Holder interface.
+
+FILE: characteristic_entropy_all_sigma_audit.md
+SOURCE_HASH: 834ac866010f5c7e95ca7401b2d57daa0705f79e
+SUMMARY: Separate complete NO_GAP_FOUND for all-order un-killed characteristic entropy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen84b462917e05d9e24ddf11c0cd4ad7ee7ca29c21; mixed flux remains unpaid.
+READ_NEXT: Noncompact convolution and L1 characteristic chain rule without moments.

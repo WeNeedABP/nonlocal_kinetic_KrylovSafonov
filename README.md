@@ -18,6 +18,7 @@ The following prove the target-shaped estimate in the explicit local C1 in time 
 | Kernel restriction | Proof | Review | Additional constant dependence |
 | --- | --- | --- | --- |
 | Independent of position; arbitrary measurable time, base velocity, radius and direction, at arbitrary contrast | [spatially_homogeneous_holder.md](spatially_homogeneous_holder.md), [Fourier lemma](spatially_homogeneous_fourier.md) | [spatially_homogeneous_audit.md](spatially_homogeneous_audit.md) | None beyond d, s, lambda, Lambda |
+| Countably many prescribed closed-focus phases, including geometric accumulations | [switched_focus_holder.md](switched_focus_holder.md) | [switched_focus_holder_audit.md](switched_focus_holder_audit.md) | A uniform time-partition packing exponent theta and bound A |
 | One prescribed closed-focus phase x+(Tstar-t)v, arbitrary measurable phase and increment dependence | [closed_focus_holder.md](closed_focus_holder.md), [occupation lemma](closed_focus_occupation.md) | [closed_focus_audit.md](closed_focus_audit.md) | None beyond d, s, lambda, Lambda; uniform over real Tstar |
 | Uniformly small perturbation of an arbitrary measurable time-dependent additive reference | [time_dependent_reference_holder.md](time_dependent_reference_holder.md) | [time_reference_audit.md](time_reference_audit.md) | Reference ellipticity bounds; no radial or time regularity norm |
 | Arbitrary measurable base, radius and direction; sufficiently small ellipticity contrast | [small_contrast_holder.md](small_contrast_holder.md) | [independent audit](small_contrast_independent_audit.md), [second audit](small_contrast_holder_audit.md) | None beyond d, s, lambda, Lambda within the small-contrast regime |
@@ -66,3 +67,6 @@ The latest explicit six-hour continuation runs from2026-10-24T16:40:33Z to22:40:
 - [Finite-label flux](finite_label_flux.md) and [additive amplitude gain](finite_label_amplitude.md): checked physical-time information estimates with their smoothing and independence restrictions explicit.
 
 The corresponding audit files and frozen versions are listed in SUMMARY.md.
+
+- [All-order spatial derivatives](all_sigma_spatial_derivatives.md) remove the first-moment restriction for position-independent coefficients. [Continuous-label flux](continuous_label_spatial_flux.md), [closed-focus flux](closed_focus_spatial_flux.md), and [countable concatenation](focus_flux_concatenation.md) retain their stated structural assumptions.
+- [Finite temporal degree gap](finite_harmonic_gap.md) now has a complete separate review; its constants depend on the degree.
