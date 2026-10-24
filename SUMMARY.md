@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 86d1fb29afa52b5a8d9ecefe2649fab7cfdf0fa6
-SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; target unchanged and unresolved; sixth milestone records switched-focus Holder and spatial-flux advances.
+SOURCE_HASH: 713bb73f1762324762c63b538a17bc210eb5082f
+SUMMARY: Active six-hour window16:40:33Z–22:40:33Z Oct24; target unchanged and unresolved; seventh milestone records full-class affine barriers and exact transport/information interfaces.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full measurable-kernel theorem remains open; execution continues.
-READ_NEXT: Current sixth milestone and exact obligations.
+READ_NEXT: Current seventh milestone and exact obligations.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -393,7 +393,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: 1257abb4f5a7ce699816b07a4b2d2284ecdc11e5
+SOURCE_HASH: 923fe60e6647b0c968876f881c1375a5b9533973
 SUMMARY: Repository landing page links the exact target, resumable state, reviewed partial Holder theorems and intermediate calculations, with full-target unresolved status prominent.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Latest additions are position-independent arbitrary-contrast Holder in all d and stationary arbitrary-kernel Holder in d=1. No unrestricted conclusion.
 READ_NEXT: Partial-results table and active continuation notes.
@@ -585,7 +585,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reconstructs Borel repair, time-dependent den
 READ_NEXT: TR3 conditioning and TR4 limiting-order reconstruction.
 
 FILE: execution_window_20261024_6h.md
-SOURCE_HASH: 4205dde1afb0e9e46d91ff6523579ae851f2f2b0
+SOURCE_HASH: 9d0302acff2145b7eb445e75d26219480a836ccf
 SUMMARY: Actual UTC work log through fifth mathematical milestone preparation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Hard deadline22:40:33Z; no invented duration or background continuation.
 READ_NEXT: Latest observed event.
@@ -1024,14 +1024,14 @@ READ_NEXT: Weak-to-characteristic L1-AC proof and original collision bound.
 
 FILE: adapted_gaussian_flux.md
 SOURCE_HASH: caf52b5c61a8f6a28b98de50b18271cfe49fc061
-SUMMARY: CANDIDATE AGF: adapted covariance gives all-order proper-class continuous-label flux benchmarks.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen caf52b5c61a8f6a28b98de50b18271cfe49fc061 under review; structural kernel restrictions retained.
+SUMMARY: CHECKED AGF: adapted covariance gives all-order proper-class continuous-label flux benchmarks.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separately reviewed atcaf52b5c61a8f6a28b98de50b18271cfe49fc061; structural kernel restrictions retained.
 READ_NEXT: Exact covariance powers, auxiliary matrix and physical-time integrability.
 
 FILE: phase_variation_gap.md
 SOURCE_HASH: a3aca0c6f27527f6ffbf214f97790c5e0dbaf263
-SUMMARY: CANDIDATE PVG1–6: fixed-oscillation defect gap under an integrated normalized-phase variation bound, arbitrary harmonic count.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozena3aca0c6f27527f6ffbf214f97790c5e0dbaf263 under review; no power dependence as oscillation vanishes.
+SUMMARY: CHECKED PVG1–6: fixed-oscillation defect gap under an integrated normalized-phase variation bound, arbitrary harmonic count.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separately reviewed ata3aca0c6f27527f6ffbf214f97790c5e0dbaf263; no power dependence as oscillation vanishes.
 READ_NEXT: Empirical phase discrepancy and Koksma comparison on controlled crossings.
 
 FILE: switched_focus_holder.md
@@ -1051,3 +1051,171 @@ SOURCE_HASH: 834ac866010f5c7e95ca7401b2d57daa0705f79e
 SUMMARY: Separate complete NO_GAP_FOUND for all-order un-killed characteristic entropy.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen84b462917e05d9e24ddf11c0cd4ad7ee7ca29c21; mixed flux remains unpaid.
 READ_NEXT: Noncompact convolution and L1 characteristic chain rule without moments.
+
+FILE: adapted_gaussian_flux_audit.md
+SOURCE_HASH: 5689b8ac444f0c3b89ece303da8d4c7d0d35b2eb
+SUMMARY: CHECKED separate complete review of AGF all-order adapted Gaussian and proper-class flux estimates.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen caf52b5c61a8f6a28b98de50b18271cfe49fc061; no unrestricted flux.
+READ_NEXT: Exact matrices and auxiliary exponents.
+
+FILE: conditional_information_scale.md
+SOURCE_HASH: bb0aa1d3c1fc2bec4de82d45b2c15fe1d32e9a74
+SUMMARY: CHECKED CIS: exact cosine priors obstruct pure vertical information-dissipation absorption.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Periodic velocity diagnostic, not a target counterexample; matched scales defeat additive offsets when a<2/sigma.
+READ_NEXT: Exact Fisher/stable dissipation ratio and scale quantifiers.
+
+FILE: conditional_information_scale_audit.md
+SOURCE_HASH: ecdbfa967f4d4c81fc099bca2fb85bb826dd157b
+SUMMARY: Separate NO_GAP_FOUND for full CIS, with fixed-scale versus matched-scale distinction explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen bb0aa1d3c1fc2bec4de82d45b2c15fe1d32e9a74; no full-matrix obstruction.
+READ_NEXT: Exact ratio and periodic actual-time lift.
+
+FILE: convex_cover_profile_gap.md
+SOURCE_HASH: 3dc46f03ba9424e07ee94af4bd3d3de58ced2dcc
+SUMMARY: CHECKED CCG1–5: all-d power defect gap for periodic profiles whose spatial superlevels have a fixed finite convex cover.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviewed at3dc46f03ba9424e07ee94af4bd3d3de58ced2dcc; includes d2,3 but retains geometric complexity bound.
+READ_NEXT: Robust simplex witnesses and synchronized contact paths.
+
+FILE: convex_cover_profile_gap_audit.md
+SOURCE_HASH: ade762cc8966dc69bcb081fcbfff8a76d78ffd50
+SUMMARY: Separate full NO_GAP_FOUND for CCG1–5; child complete reconstruction separately attributed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen3dc46f03ba9424e07ee94af4bd3d3de58ced2dcc; no full-target verdict.
+READ_NEXT: Moment-curve configuration, all-d support and unconditional energy.
+
+FILE: fast_switching_reduction.md
+SOURCE_HASH: 46454933dd514e354a975a64a9cd3298f19a237a
+SUMMARY: CHECKED FSR1–4: fixed-cutoff rapid focus switching approximates x-only kernels and finite convex ridge mixtures in the stated TV senses.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Constants deteriorate with cutoff; no removal of packing and no arbitrary-kernel ridge representation.
+READ_NEXT: Dyson/Bochner averaging and varying-law shear convergence.
+
+FILE: fast_switching_reduction_audit.md
+SOURCE_HASH: bd9eec34a763b880af07df89cd55d3493c71739c
+SUMMARY: Separate complete NO_GAP_FOUND for final FSR, including the unstopped occupation interface.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen46454933dd514e354a975a64a9cd3298f19a237a.
+READ_NEXT: Fixed-cutoff UI and exact modes of convergence.
+
+FILE: full_class_collision_energy.md
+SOURCE_HASH: 02c95dd7ddbbaaedb310969c7f58ccecd2d21f72
+SUMMARY: CHECKED FCE1–4: fixed Bessel smoothing retains full-class fractional velocity dissipation and controls the label velocity factor.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: All sigma; energy alone is prior-uniform and does not yield spatial mixing.
+READ_NEXT: Same-increment posterior symmetrization.
+
+FILE: full_class_collision_energy_audit.md
+SOURCE_HASH: d901412717b6319e7edc5d6be14bdab34c7ab1e8
+SUMMARY: Separate NO_GAP_FOUND for complete FCE velocity-energy proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen02c95dd7ddbbaaedb310969c7f58ccecd2d21f72.
+READ_NEXT: Ratio regimes and large/small increment limits.
+
+FILE: full_class_collision_energy_sharp.md
+SOURCE_HASH: 7de25582fa6ef63ce0ed889070de2a310fd1fa2a
+SUMMARY: CHECKED FCES1–4: sharper full-class entropy collision bound retains lambda energy with a constant independent of h.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen7de25582fa6ef63ce0ed889070de2a310fd1fa2a; spatial mixed flux still unpaid.
+READ_NEXT: Exact transpose-defect identity with p-log(1+p).
+
+FILE: full_class_collision_energy_sharp_audit.md
+SOURCE_HASH: 0ca71550a9020c8c2dbe90810584f87e7742f571
+SUMMARY: Separate NO_GAP_FOUND for sharp no-log collision-energy addendum.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen7de25582fa6ef63ce0ed889070de2a310fd1fa2a; earlier FCE unchanged.
+READ_NEXT: Finite-annulus and phase-cutoff passage.
+
+FILE: gaussian_drift_probe.md
+SOURCE_HASH: 2617548944a8d02e722720ca87bf0fffe9541e3f
+SUMMARY: CHECKED GDP: near-deterministic compact velocity priors have positive Gaussian-deficit collision production for truncated jumps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen2617548944a8d02e722720ca87bf0fffe9541e3f; transport and full stable tail unpaid.
+READ_NEXT: MMSE comparison and convex first variation.
+
+FILE: gaussian_drift_probe_audit.md
+SOURCE_HASH: bfda23819bb8eba40073090151a8c317fad4ca7b
+SUMMARY: Separate NO_GAP_FOUND for GDP compact-prior collision lemma.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Velocity-fiber scope only; no actual-time occupation conclusion.
+READ_NEXT: Uniform convexity threshold and excluded interfaces.
+
+FILE: gaussian_killed_fisher_balance.md
+SOURCE_HASH: 76367238f798a02ab06231e9cdd9434257a5cccf
+SUMMARY: CHECKED GKF: exact killed Gaussian Fisher-deficit balance with explicit compression, boundary and collision terms.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen76367238f798a02ab06231e9cdd9434257a5cccf; finite-activity scope only.
+READ_NEXT: Transport weight, exit terms and unpaid passage.
+
+FILE: gaussian_killed_fisher_balance_audit.md
+SOURCE_HASH: de9664b7124e679d95314f59efd875f0051f5002
+SUMMARY: Separate NO_GAP_FOUND for finite-activity killed Fisher balance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen76367238f798a02ab06231e9cdd9434257a5cccf; no full-rate extension.
+READ_NEXT: Exact boundary/source convention.
+
+FILE: gaussian_label_potential.md
+SOURCE_HASH: f9c03c8dd16c92e0b824d567f5297c0e6100ab10
+SUMMARY: CHECKED GLP1–4: Gaussian observation gives a positive potential-coefficient lower bound and finite KL, with a local signed mixed flux.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenf9c03c8dd16c92e0b824d567f5297c0e6100ab10; d1,sigma>1; no flux absorption.
+READ_NEXT: Cosh lower bound, finite-mass KL and conditional rectangle.
+
+FILE: gaussian_label_potential_audit.md
+SOURCE_HASH: cb96aa046e1917069cd9b6e5d8d47222412078b0
+SUMMARY: Separate complete NO_GAP_FOUND for Gaussian-label potential interface.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenf9c03c8dd16c92e0b824d567f5297c0e6100ab10; shared derivation disclosed.
+READ_NEXT: Common-flow relative energy and source costs.
+
+FILE: ordered_profile_gap.md
+SOURCE_HASH: 271474f473e990ae40947655dc17272aad0308d9
+SUMMARY: CHECKED OPG: bounded spatial level-crossing complexity gives a power periodic-profile gap with arbitrary temporal complexity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen271474f473e990ae40947655dc17272aad0308d9; d1 and bounded period retained.
+READ_NEXT: Phase synchronization and alternating ordered paths.
+
+FILE: ordered_profile_gap_audit.md
+SOURCE_HASH: ccf8b7fec976b823e9cd22ca773298dfc84c3f6a
+SUMMARY: Separate complete NO_GAP_FOUND for OPG, with scoped child check.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen271474f473e990ae40947655dc17272aad0308d9.
+READ_NEXT: Waiting, strict-sign quantifier and expected errors.
+
+FILE: phase_complexity_gap.md
+SOURCE_HASH: 384d3c77360d67ce8d4062a5c64f49fd36bc5e56
+SUMMARY: CHECKED PCG1–3: a fixed number of phase superlevel arcs gives a power gap, including arbitrarily sharp pulses.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen384d3c77360d67ce8d4062a5c64f49fd36bc5e56; no uniform unbounded-complexity result.
+READ_NEXT: Discrepancy applied to midpoint superlevels.
+
+FILE: phase_complexity_gap_audit.md
+SOURCE_HASH: aad277a292a766e40b6b5257df47f2efcdbcdbac
+SUMMARY: Separate NO_GAP_FOUND for PCG bounded-phase-complexity power gap.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen384d3c77360d67ce8d4062a5c64f49fd36bc5e56.
+READ_NEXT: Wrapping arcs, boundary atoms and oscillation-independent discrepancy.
+
+FILE: phase_variation_gap_audit.md
+SOURCE_HASH: 13be3deab007afcb7ff3da45a8554fbfa2fa5056
+SUMMARY: Separate complete NO_GAP_FOUND for PVG, with child complete reconstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozena3aca0c6f27527f6ffbf214f97790c5e0dbaf263; fixed-oscillation gap only.
+READ_NEXT: Slow inverse-time discrepancy and integrated variation truncation.
+
+FILE: small_transport_tracking_obstruction.md
+SOURCE_HASH: 4089153b5beccdc2d1e062624ca2bb59535ef7f1
+SUMMARY: CHECKED QTO1–5: arbitrarily small adapted transport errors can put nearly all occupation on a deterministic null union of lines.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen4089153b5beccdc2d1e062624ca2bb59535ef7f1; exact stable velocity but wrong transport, so not a target counterexample.
+READ_NEXT: Regulated-grid approximation, quantized capture and exact scope.
+
+FILE: small_transport_tracking_audit.md
+SOURCE_HASH: 5301153bc6d515ab1d32543ab444ca6fdf65441c
+SUMMARY: Separate complete NO_GAP_FOUND for QTO, including predictable capture and bounded small-measure supersets.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen4089153b5beccdc2d1e062624ca2bb59535ef7f1; sole separate reviewer disclosed.
+READ_NEXT: Subgradient dynamics and no generic vanishing occupation defect.
+
+FILE: rank_one_gaussian_probe.md
+SOURCE_HASH: 1046b88350e6985cbafa26bec47a02a24970c60e
+SUMMARY: CANDIDATE ROG: directional relative Fisher via KL and latent moments, renormalized projected entropy, and exact rank-one matrix obstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen1046b88350e6985cbafa26bec47a02a24970c60e; separate review pending; no flux closure.
+READ_NEXT: Negative auxiliary direction and null-vector requirement m/h.
+
+FILE: terminal_affine_barrier.md
+SOURCE_HASH: 6ce31f4d13be04ac1ae7a2e307a9ce9f924656f9
+SUMMARY: CHECKED TAB1–6: full-class terminal anti-concentration for every affine phase, stronger moving spatial tubes and affine velocity graphs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen6ce31f4d13be04ac1ae7a2e307a9ce9f924656f9; arbitrary measurable receiving sets remain uncontrolled.
+READ_NEXT: Exact clock integral |eta+u xi|^sigma and non-Markov projected barrier.
+
+FILE: terminal_affine_barrier_audit.md
+SOURCE_HASH: 529d2f51b0a15b689ec3491a262a765b19c80666
+SUMMARY: Separate whole NO_GAP_FOUND for TAB with complete TVB1 reconstruction and child check.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen6ce31f4d13be04ac1ae7a2e307a9ce9f924656f9; no moment or closed-phase assumption.
+READ_NEXT: Degenerate times, localization and graph uniformity.
+
+FILE: terminal_nonlinear_graph_bound.md
+SOURCE_HASH: fcf2fc5957e6124e56b687d773763916b551e28f
+SUMMARY: CANDIDATE TNG: full-class terminal graph-tube power bound above the kinetic spatial Holder threshold; Taylor class allows unbounded affine slope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenfcf2fc5957e6124e56b687d773763916b551e28f under whole review; no measurable-graph conclusion.
+READ_NEXT: Last-window displacement, conditional affine barrier and exact exponent.

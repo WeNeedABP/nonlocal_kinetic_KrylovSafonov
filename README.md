@@ -70,3 +70,7 @@ The corresponding audit files and frozen versions are listed in SUMMARY.md.
 
 - [All-order spatial derivatives](all_sigma_spatial_derivatives.md) remove the first-moment restriction for position-independent coefficients. [Continuous-label flux](continuous_label_spatial_flux.md), [closed-focus flux](closed_focus_spatial_flux.md), and [countable concatenation](focus_flux_concatenation.md) retain their stated structural assumptions.
 - [Finite temporal degree gap](finite_harmonic_gap.md) now has a complete separate review; its constants depend on the degree.
+
+- [Terminal affine barriers](terminal_affine_barrier.md) now give full-class spatial-slab and affine velocity-graph anti-concentration. They do not control arbitrary measurable receiving sets.
+- [Small transport tracking](small_transport_tracking_obstruction.md) rigorously blocks generic transport-error absorption; [sharp collision energy](full_class_collision_energy_sharp.md) and [Gaussian-label potential](gaussian_label_potential.md) retain exact positive information for the unresolved flux problem.
+- [Finite convex-cover profile gap](convex_cover_profile_gap.md) includes dimensions two and three, with its additional profile geometry explicit.
