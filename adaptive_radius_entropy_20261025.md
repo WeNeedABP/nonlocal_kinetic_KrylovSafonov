@@ -135,3 +135,49 @@ ARE1 identifies what a successful argument must additionally pay: the
 mixed radius-profile derivative and adverse mass Hessian. No cancellation
 with physical transport, controlled replacement entropy, or uniform
 zero-smoothing density estimate is established here.
+
+## ARE4 — A complementary exact pair-profile transport identity
+
+The following identity was supplied by `/root/uniform_switching` and
+reconstructed here. It has no optimized center and is a separate useful
+test of adaptive-radius transport. For a smooth kinetic density f(x,v)
+with m(x)>0, finite first velocity moment, and sufficient spatial flux
+decay for the displayed integrations by parts, consider only its
+transport part f_t=-v f_x. Equivalently, the local identity below holds
+on {m>0}, followed by cutoffs whose boundary fluxes are justified to
+vanish; no vacuum division is implied. Set
+
+    m=integral f_v dv,       b=m^(-1)integral v f_v dv,
+    J(x,r)=m^(-2) double_integral psi((v-w)/r)f_v f_w dvdw,
+    r=m^(-theta),           I=integral m J(x,r(m))dx.
+
+Then, with J_r denoting the derivative at fixed f,
+
+    I_t=integral m[2J+theta r J_r]b_x dx
+        -2 integral m^(-1) double_integral
+             psi((v-w)/r)(v-b)(partial_x f_v)f_w dvdw dx. (ARE4.1)
+
+To check all adaptive terms, let A=m^2J and
+P=double_integral psi((v-w)/r)(v-b)(partial_x f_v)f_w.
+Differentiation gives A_t=-2b(A_x-A_r r_x)/2-2P+A_r r_t.
+Combining this with m_t+(bm)_x=0 and
+r_t+b r_x=theta r b_x yields the local identity
+
+    partial_t(A/m)+partial_x(bA/m)
+       =m[2J+theta r J_r]b_x-2P/m,
+
+which proves ARE4.1 after boundary cutoffs. Thus spatial radius-gradient
+terms cancel in this particular integrated transport identity, but a
+new compression term remains.
+
+Writing z=(v-w)/r and zeta=1-psi, it becomes
+
+    I_t=integral m[-2 E(zeta)+theta E(-z psi'(z))]b_x dx
+       +2 integral m^(-1) double_integral
+                  zeta(v-b)(partial_x f_v)f_w dvdw dx. (ARE4.2)
+
+Here expectations use two independent draws from the local posterior.
+No sign is assigned to either compression or the last flux. Collision
+and killing terms must be added from the actual equation; ARE4 only
+isolates the exact transport contribution. Its cancellation does not
+cancel the adverse auxiliary heat Hessian in ARE1–3.

@@ -57,6 +57,8 @@ Further checked results include [moment-free joint-core escape](joint_core_escap
 
 The latest [multiscale spatial energy theorem](multiscale_spatial_energy_20261025.md) has passed a whole audit. The [normalized density interaction](normalized_density_pair_probe_20261025.md) isolates a still-unpaid signed transport term. A new [actual-time contact construction](rate_limited_tent_contacts_20261025.md) and [general finite-scale contact bound](transport_record_contact_coverage_20261025.md) also passed audits; their constants do not yet give the requested estimate.
 
+The [adaptive collision certificate](adaptive_pair_collision_20261025.md) now isolates one precise unproved signed transport bound that would complete the one-dimensional estimate. The [future-label entropy budget](partition_drift_entropy_20261025.md) and [secant-density interaction](secant_density_bony_20261025.md) are checked auxiliary tools for that remaining problem. The requested uniform estimate is still unresolved.
+
 ### Current continuation notes
 
 - [Refreshment comparison](refreshment_probe.md) and [actual/free-flight estimate](refreshment_audit_probe.md): quantitative results; modified-law overlap remains open.
