@@ -9,7 +9,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 11b0190c87ba3ced396a9937e7a32b8618679576
+SOURCE_HASH: 92c504692ce520d6d5c6febf1221e585821cd228
 SUMMARY: Current exact target and fixed new window 2026-10-25T20:31:28Z to 2026-10-26T00:31:28Z; scoped results, active workers and unresolved signed transport/overlap obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live milestone; no completed four-hour or full-target claim.
 READ_NEXT: Complete statement, proof and next-obligation sections.
@@ -393,7 +393,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: dd718e335f627c013f8253b4c985efde458f7c0f
+SOURCE_HASH: 844cc5a43104766a76c08d6735feb78fc2a7225f
 SUMMARY: Current concise overview, exact target source and strongest scoped results. Full target UNRESOLVED; latest signed-transport, actual-law radial and phase-area limits retained.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See checkpoint for fixed deadline and exact next mathematical actions.
 READ_NEXT: Complete statement, proof and next-obligation sections.
@@ -3495,7 +3495,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source 
 READ_NEXT: Complete source and associated frozen review.
 
 FILE: execution_window_20261025_4h_c.md
-SOURCE_HASH: 33376a258e5397d6a30050066fe3929aa7b3ce63
+SOURCE_HASH: f3041f16c990d784b703afbff465e7133e224144
 SUMMARY: Observed start, fixed deadline and genuine live execution milestones for the newly authorized four-hour continuation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current checkpoint and Git history identify actual persistence; active compute duration not separately measured.
 READ_NEXT: Complete statement, proof and next-obligation sections.
@@ -3555,15 +3555,15 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual dynamics, conditional selection and qu
 READ_NEXT: Complete statement, proof and next-obligation sections.
 
 FILE: phase_area_supermartingale_20261025c.md
-SOURCE_HASH: 742c106273284264135fc3968dbca38cf922b1a8
-SUMMARY: AUTHOR-CHECKED PSM dynamic actual tail-coupled phase-area supermartingale after positive age, future hitting bounds and conditional fixed-label selection. Whole review active.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No iid-path Doob transfer or spatial rank reselection for free; see exact coupling scope.
+SOURCE_HASH: 1bf4b3e110c9c44a5d50c37ec4971c46b7db6634
+SUMMARY: CHECKED PSM actual simultaneous-tail population supermartingale, positive-age hitting bound and fixed-label conditional selection.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review phase_area_supermartingale_audit_20261025c.md. No iid-path Doob or spatial rank-reselection transfer.
 READ_NEXT: Complete statement, proof and next-obligation sections.
 
 FILE: phase_area_measure_state_20261025c.md
-SOURCE_HASH: e8ecbcfdcb18034d75b34c14b4aa81ea04b2a106
-SUMMARY: AUTHOR-CHECKED degree-one convex measure-state phase-area contraction and common-clock supermartingale; N-homogeneous energy contracts under killing/restriction.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate review pending. Posterior normalization costs p^(1-N); no arbitrary-set occupation implication.
+SOURCE_HASH: b69b152f75533bd63c6c1373a9ecca55f3329206
+SUMMARY: CHECKED PMS degree-one convex measure-state contraction and common-clock supermartingale; degree-N energy contracts under restriction and killing.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review phase_area_measure_state_audit_20261025c.md. Normalized posterior restriction costs p^(1-N).
 READ_NEXT: Complete statement, proof and next-obligation sections.
 
 FILE: capped_reset_linear_energy_20261025c.md
@@ -3573,9 +3573,9 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review capped_reset_linear_ene
 READ_NEXT: Complete statement, proof and next-obligation sections.
 
 FILE: many_copy_hilbert_circulation_obstruction_20261025c.md
-SOURCE_HASH: 5c061e2b1d4f372eb1e96f39de70d4cf1f714e6f
-SUMMARY: CANDIDATE MCO: multiscale centered posterior loops claim either unbounded higher-copy MHP transport sign at constant mass/mean. Explicit loop coefficient and log-background/error separation written.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review requested; do not treat nonlinear obstruction as checked until all-k coefficient and asymptotics are audited.
+SOURCE_HASH: fefcced14b1f3dfcd4fbfb9c0f3c467f82859b0b
+SUMMARY: CHECKED MCO two-scale posterior loops produce either unbounded instantaneous higher-copy MHP transport sign at constant mass/mean, all k>=2,1<sigma<2.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review many_copy_hilbert_circulation_audit_20261025c.md and narrow contraction-word repair. No time-integrated or target counterexample.
 READ_NEXT: Complete statement, proof and next-obligation sections.
 
 FILE: capped_reset_linear_energy_audit_20261025c.md
@@ -3634,12 +3634,163 @@ READ_NEXT: Complete statement, proof and next-obligation sections.
 
 FILE: reset_clock_information_20261025c.md
 SOURCE_HASH: 02f30b4db2b4b4f474d2f3879361f8b8a182684c
-SUMMARY: Live auxiliary research artifact. Its complete source states the exact current scope and unresolved premises; no full-target conclusion is implied.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect source and any named audit before reuse.
+SUMMARY: CHECKED RCIc state-only overlap and near-extremal error force an exact conditional temporal variance; clocks are not synchronized for free.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole root review reset_clock_information_audit_20261025c.md. No bound for that variance or uniform overlap conclusion.
 READ_NEXT: Complete statement, proof and next-obligation sections.
 
-FILE: capped_reset_linear_energy_audit_20261025c.md
-SOURCE_HASH: b071819ea7c4b32fe0227748f756055ca2bf75de
-SUMMARY: Separate whole NO_GAP_FOUND for CLR actual likelihood cap, predictable crossing inclusion, density bound, path agreement, linear near-extremal energy transfer and exact overlap loss.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual-law, stopped-Dynkin and receiver interface retained; positive projected overlap unproved.
-READ_NEXT: Complete frozen proof reconstruction and scope.
+FILE: balanced_all_order_holder_20261025c.md
+SOURCE_HASH: f52659d22d110db5703c3ca297da2c3fe99158f6
+SUMMARY: CANDIDATE BAH all-order Holder theorem with only a globally distributionally balanced extension; direct first De Giorgi plus repaired even-kernel barriers.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole dependency audit active. Primary first-moment hypothesis is not automatic; this is a proof substitution, not a direct theorem application.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: balanced_sector_and_cutoff_20261025c.md
+SOURCE_HASH: 368074aafba130290435b04216d8bf0380c440c8
+SUMMARY: BSC uniform all-order sector bound under exact distributional balance, direct outgoing cutoff energy and commutator estimates; separate whole review available.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional balance hypothesis absent from exact target. Read balanced_sector_and_cutoff_audit_20261025c.md for frozen scope and verdict.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: balanced_sector_and_cutoff_audit_20261025c.md
+SOURCE_HASH: d4730f140ac690593ea54636310b6802a96b41b4
+SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: balanced_subcritical_holder_20261025c.md
+SOURCE_HASH: 0a90a58b48a5a18552d5bd61d55cacc78e66f2a9
+SUMMARY: CHECKED BSH target-shaped Holder theorem for sigma<1 with globally balanced extension and pointwise transpose PV; arbitrary radial complexity and measurable(t,x).
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review balanced_subcritical_holder_audit_20261025c.md checks primary Theorem1.5 and fixed compact kinetic-cylinder localization. Proper subclass only.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: balanced_subcritical_holder_audit_20261025c.md
+SOURCE_HASH: cd3c1b72d9ec8063af526fc3e71e9031923ead13
+SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: barrier_parameter_repair_20261025c.md
+SOURCE_HASH: 8e1c2ab75ecadcaae56ef4d977433d38855a4c95
+SUMMARY: Direct corrected outgoing all-order kinetic barrier with A=(5+1/sigma)/t0; explicit support, later plateau and finite structural parameters.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root and separate reviewer independently identified the printed source time-factor error. Whole audit within repaired BAH pending; first De Giorgi for full class still absent.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: bounded_defect_holder_20261025c.md
+SOURCE_HASH: 4a243f47153a319f42a91043f5d0e45e13ca45e0
+SUMMARY: CANDIDATE BDH extends balanced analytic inputs to a bounded distributional transpose defect D; constants additionally depend on ||D||infinity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Depends on repaired BAH proof chain and own review. D scales r^sigma under kinetic contraction; no unrestricted-kernel conclusion.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: critical_odd_power_endpoint_20261025c.md
+SOURCE_HASH: f8acdb904bf6568a1262a37dd85d28362ea0f114
+SUMMARY: CHECKED COE direct upper-only bounded-generator estimate for critical odd power at sigma<1; fractional-pressure exponent bookkeeping.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review two_copy_critical_hilbert_audit_20261025c.md. Existing FDC+APC already imply the full-class endpoint; signed transport remains open.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: many_copy_hilbert_circulation_audit_20261025c.md
+SOURCE_HASH: 97fcb8ae5af2cf0d52d49443f2e06bd73cbea998
+SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: near_extremal_clock_encoding_20261025c.md
+SOURCE_HASH: f536061e8fea489b301908db4c9a60ead82e6a57
+SUMMARY: AUTHOR-CHECKED NCE exact Cauchy solution has opposite near-extrema at one phase and nearby initial-boundary times with small actual path energy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Times approach initial boundary and reset success mass vanishes; not an interior target counterexample or structural renewal obstruction.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: optimize_quadrant_negative_part_20261025c.py
+SOURCE_HASH: 9c30eed1ff7ab032265956de5ed27ab779129a1f
+SUMMARY: Reproducible finite diagnostic or optimization artifact for the named quadrant/Hilbert investigation; numerical evidence only unless its source identifies exact algebra.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect corresponding proof note, grid/resolution and actual output. Finite computations do not establish a universal potential bound.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: phase_area_measure_state_audit_20261025c.md
+SOURCE_HASH: 2722d9703eb3d1a8ef8f0fa3dedab478629c69ff
+SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: phase_area_supermartingale_audit_20261025c.md
+SOURCE_HASH: 78f7b9fc695accebe5b39980b445c994fbe03635
+SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: posterior_balance_commutator_20261025c.md
+SOURCE_HASH: dc10405c78135ed773c848673473fb3ff434972f
+SUMMARY: CHECKED PBC exact posterior-ratio commutator and fixed-spatial-marginal Gaussian-smoother family with unsigned defect >=cN despite original balance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole root review posterior_balance_commutator_audit_20261025c.md. Leading signed pairing cancels; not an actual physical-time or target obstruction.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: posterior_balance_commutator_audit_20261025c.md
+SOURCE_HASH: 2aaf95ab4f7a9501cfea6025f51580cf5fa4078f
+SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: probe_quadrant_collision_20261025c.py
+SOURCE_HASH: 1b42d2e9caf34dd8d672b2a900612f6ee088dd3d
+SUMMARY: Reproducible finite diagnostic or optimization artifact for the named quadrant/Hilbert investigation; numerical evidence only unless its source identifies exact algebra.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect corresponding proof note, grid/resolution and actual output. Finite computations do not establish a universal potential bound.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: quadrant_collision_probe_output_20261025c.json
+SOURCE_HASH: 002b3a167b6062ae467963c368451964c9349d74
+SUMMARY: Reproducible finite diagnostic or optimization artifact for the named quadrant/Hilbert investigation; numerical evidence only unless its source identifies exact algebra.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect corresponding proof note, grid/resolution and actual output. Finite computations do not establish a universal potential bound.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: quadrant_entropy_collision_reduction_20261025c.md
+SOURCE_HASH: 85508bd1f4accb1d3499baa8bea20b34f72d8d06
+SUMMARY: AUTHOR-CHECKED QEC exact nonnegative quadrant-frequency mixture and favorable constant-mass/mean transport; scalar-rate collision reduces to a weighted negative logarithmic/CDF potential.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Algebra review requested. Negative-potential bound is unproved; arbitrary radial symbols and all mass/mean/regularization interfaces remain.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: quadrant_negative_optimization_output_20261025c.json
+SOURCE_HASH: 4dfbe3ff893273b0c2d2baae9794250ebf09b53b
+SUMMARY: Reproducible finite diagnostic or optimization artifact for the named quadrant/Hilbert investigation; numerical evidence only unless its source identifies exact algebra.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect corresponding proof note, grid/resolution and actual output. Finite computations do not establish a universal potential bound.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: quantile_log_phase_flux_20261025c.md
+SOURCE_HASH: 8e81a849ebfce4a6b5c1e96053e36b955b1e452c
+SUMMARY: CHECKED QLP exact quantile-face score covariance and smooth cK instantaneous flux with fixed O(1) global crossing/spread rates.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review quantile_log_phase_flux_audit_20261025c.md; whole-interval controls required for integrated statement. No time-integrated obstruction inferred.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: quantile_log_phase_flux_audit_20261025c.md
+SOURCE_HASH: 43e3792b37e4f466265de81581cc15c2976d5564
+SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: renewal_clock_entropy_20261025c.md
+SOURCE_HASH: 1319c5bd1ee465e2915e8779ee32d3fdd49ef451
+SUMMARY: CHECKED RCE conditional clock KL gives positive joint overlap, preserved by actual continuation; two restarted capped stages transfer energy linearly. Full-noise Cauchy test has finite KL despite unbounded clock ratios.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole root review renewal_clock_entropy_audit_20261025c.md. Full-class structural conditional clock entropy/affinity remains unproved.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: renewal_clock_entropy_audit_20261025c.md
+SOURCE_HASH: fa63d3f91681963cae1ff06a0edf08fc44fa1994
+SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: reset_clock_information_audit_20261025c.md
+SOURCE_HASH: af77c818196cc7e6e4ffb8bf0d623086c2485730
+SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: two_copy_critical_hilbert_audit_20261025c.md
+SOURCE_HASH: 814a0cf7ab7ac059d941707eb8b30e41bc76a802
+SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+
+FILE: two_copy_critical_hilbert_budget_20261025c.md
+SOURCE_HASH: a434b06d8196dda10bc35310ea32fae02ee434cd
+SUMMARY: CHECKED TCH two-copy critical Hilbert endpoint and logarithmic collision budget; favorable constant-mass/mean nonlinear shape sign matches CPL Fourier transport.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review two_copy_critical_hilbert_audit_20261025c.md. Arbitrary contrast, variable mass/mean, regularization, killing and actual-law passage remain.
+READ_NEXT: Complete statement, proof and scope; named separate review.
+

@@ -1,0 +1,222 @@
+[
+  {
+    "kind": "gaussian_mean",
+    "width_min": 0.1,
+    "width_max": 0.1,
+    "na": 512,
+    "nv": 2048,
+    "positive": 4.051733628551443,
+    "negative": 0.40949418335401905,
+    "total": 3.6422394451974243,
+    "contrast_threshold": 9.89448395912527
+  },
+  {
+    "kind": "gaussian_mean",
+    "width_min": 0.05,
+    "width_max": 0.05,
+    "na": 512,
+    "nv": 2048,
+    "positive": 5.383283044686768,
+    "negative": 0.4174961160383254,
+    "total": 4.965786928648442,
+    "contrast_threshold": 12.894211078583044
+  },
+  {
+    "kind": "gaussian_mean",
+    "width_min": 0.025,
+    "width_max": 0.025,
+    "na": 512,
+    "nv": 2048,
+    "positive": 6.739953929233159,
+    "negative": 0.4192169847452026,
+    "total": 6.320736944487956,
+    "contrast_threshold": 16.077482961072437
+  },
+  {
+    "kind": "gaussian_mean",
+    "width_min": 0.0125,
+    "width_max": 0.0125,
+    "na": 512,
+    "nv": 2048,
+    "positive": 8.110982673497304,
+    "negative": 0.41962165209025276,
+    "total": 7.691361021407051,
+    "contrast_threshold": 19.32927586814034
+  },
+  {
+    "kind": "symmetric_two",
+    "width_min": 0.1,
+    "width_max": 0.1,
+    "na": 512,
+    "nv": 2048,
+    "positive": 1.201588146388051,
+    "negative": 0.2859822812830323,
+    "total": 0.9156058651050185,
+    "contrast_threshold": 4.2016174603448855
+  },
+  {
+    "kind": "symmetric_two",
+    "width_min": 0.05,
+    "width_max": 0.05,
+    "na": 512,
+    "nv": 2048,
+    "positive": 1.8186030316155353,
+    "negative": 0.3067354519896443,
+    "total": 1.511867579625891,
+    "contrast_threshold": 5.928897425514847
+  },
+  {
+    "kind": "symmetric_two",
+    "width_min": 0.025,
+    "width_max": 0.025,
+    "na": 512,
+    "nv": 2048,
+    "positive": 2.474839692332674,
+    "negative": 0.3173009867698428,
+    "total": 2.1575387055628314,
+    "contrast_threshold": 7.799659615076526
+  },
+  {
+    "kind": "symmetric_two",
+    "width_min": 0.0125,
+    "width_max": 0.0125,
+    "na": 512,
+    "nv": 2048,
+    "positive": 3.147744909614394,
+    "negative": 0.32065583983904533,
+    "total": 2.8270890697753486,
+    "contrast_threshold": 9.81658375906835
+  },
+  {
+    "kind": "asymmetric_centered",
+    "width_min": 0.1,
+    "width_max": 0.1,
+    "na": 512,
+    "nv": 2048,
+    "positive": 1.2087123276470104,
+    "negative": 0.23066257286352432,
+    "total": 0.9780497547834861,
+    "contrast_threshold": 5.24017534635828
+  },
+  {
+    "kind": "asymmetric_centered",
+    "width_min": 0.05,
+    "width_max": 0.05,
+    "na": 512,
+    "nv": 2048,
+    "positive": 1.8704465073827372,
+    "negative": 0.2479721069130102,
+    "total": 1.6224744004697271,
+    "contrast_threshold": 7.542971387660544
+  },
+  {
+    "kind": "asymmetric_centered",
+    "width_min": 0.025,
+    "width_max": 0.025,
+    "na": 512,
+    "nv": 2048,
+    "positive": 2.575191612600572,
+    "negative": 0.2561368590583171,
+    "total": 2.3190547535422548,
+    "contrast_threshold": 10.05396732851422
+  },
+  {
+    "kind": "asymmetric_centered",
+    "width_min": 0.0125,
+    "width_max": 0.0125,
+    "na": 512,
+    "nv": 2048,
+    "positive": 3.299794431703983,
+    "negative": 0.25837956676103746,
+    "total": 3.0414148649429458,
+    "contrast_threshold": 12.771112178370515
+  },
+  {
+    "kind": "changing_width",
+    "width_min": 0.013533528323661271,
+    "width_max": 0.7389056098930651,
+    "na": 512,
+    "nv": 2048,
+    "positive": 1.4732581651151364,
+    "negative": 0.3812193513810554,
+    "total": 1.092038813734081,
+    "contrast_threshold": 3.864594385825162
+  },
+  {
+    "kind": "changing_width",
+    "width_min": 0.0067667641618306355,
+    "width_max": 0.36945280494653254,
+    "na": 512,
+    "nv": 2048,
+    "positive": 1.4747153561602704,
+    "negative": 0.3828101065469473,
+    "total": 1.091905249613323,
+    "contrast_threshold": 3.8523417510122955
+  },
+  {
+    "kind": "changing_width",
+    "width_min": 0.0033833820809153177,
+    "width_max": 0.18472640247326627,
+    "na": 512,
+    "nv": 2048,
+    "positive": 1.4751043655229676,
+    "negative": 0.38320628502432724,
+    "total": 1.0918980804986405,
+    "contrast_threshold": 3.849374144344535
+  },
+  {
+    "kind": "changing_width",
+    "width_min": 0.0016916910404576589,
+    "width_max": 0.09236320123663314,
+    "na": 512,
+    "nv": 2048,
+    "positive": 1.4867972098663258,
+    "negative": 0.38339637937679705,
+    "total": 1.1034008304895289,
+    "contrast_threshold": 3.877963616357265
+  },
+  {
+    "kind": "phase_mixtures",
+    "width_min": 0.1,
+    "width_max": 0.1,
+    "na": 512,
+    "nv": 2048,
+    "positive": 1.0438217726916021,
+    "negative": 0.20607313938013253,
+    "total": 0.8377486333114696,
+    "contrast_threshold": 5.065297572655104
+  },
+  {
+    "kind": "phase_mixtures",
+    "width_min": 0.05,
+    "width_max": 0.05,
+    "na": 512,
+    "nv": 2048,
+    "positive": 1.5767081108032028,
+    "negative": 0.2142532185495613,
+    "total": 1.3624548922536415,
+    "contrast_threshold": 7.359087165537618
+  },
+  {
+    "kind": "phase_mixtures",
+    "width_min": 0.025,
+    "width_max": 0.025,
+    "na": 512,
+    "nv": 2048,
+    "positive": 2.1852292554649377,
+    "negative": 0.21899660879635643,
+    "total": 1.9662326466685813,
+    "contrast_threshold": 9.978370292925261
+  },
+  {
+    "kind": "phase_mixtures",
+    "width_min": 0.0125,
+    "width_max": 0.0125,
+    "na": 512,
+    "nv": 2048,
+    "positive": 2.8224902386080952,
+    "negative": 0.22022288110015595,
+    "total": 2.602267357507939,
+    "contrast_threshold": 12.816516723911375
+  }
+]

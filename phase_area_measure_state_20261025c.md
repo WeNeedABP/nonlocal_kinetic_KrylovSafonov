@@ -138,15 +138,21 @@ free operation even when the prior is smooth and its energy is finite.
 
 ## PMS4. Killing preserves J, not automatically Psi
 
-An actual killed one-coordinate evolution produces a subprobability
-mu P_(s,t)^kill. If each coordinate is killed by its own specified
-stopping rule, the joint positive test is set to zero at the first
-coordinate death. Its killing jump is nonpositive, so PSM still gives
-a supermartingale for that product-survival test. Conditional on the
-common clock its expectation is J_h(mu_t^clock,kill), not Psi_h of
-that subprobability. Convexity of J_h therefore yields
+An actual killed one-coordinate evolution produces a submeasure
+mu P_(s,t)^kill<=mu P_(s,t). Monotonicity of J_h and PMS1.2 immediately yield
 
     J_h(mu P_(s,t)^kill)<=J_h(mu).                  (PMS4.1)
+
+There is also a compatible probabilistic proof, first for probability
+initial laws. Apply the same specified nonanticipative own-coordinate
+killing rule to every coordinate. Set the joint positive test to zero
+at the first coordinate death. Its killing jump is nonpositive, so PSM
+still gives a supermartingale for that product-survival test. Given the
+common clock, the surviving coordinates remain conditionally iid and
+the expectation is J_h(mu_t^clock,kill), not Psi_h of that subprobability.
+Convexity of J_h proves PMS4.1; degree-N homogeneity then extends it
+to every finite initial measure. The simpler measure-domination proof
+does not need this extra conditional-iid killing representation.
 
 The survival normalization in Psi_h multiplies J_h by a changing
 mass^(1-N), so this argument does not prove its contraction under

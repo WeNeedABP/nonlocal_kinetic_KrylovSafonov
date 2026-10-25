@@ -188,7 +188,7 @@ All q and Z are uniformly bounded. Moreover
 
     ||F||_2<=C sqrt(delta),  ||Z||_2<=C sqrt(delta), (MCO3.3)
 
-with constants independent of delta,L. Therefore H's L2 isometry gives
+with constants independent of delta,L. Therefore H's L2 contraction gives
 
     |2L<F,G HZ>|<=C L delta.                      (MCO3.4)
 
