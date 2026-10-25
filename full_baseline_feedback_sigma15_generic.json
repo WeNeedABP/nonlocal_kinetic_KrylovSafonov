@@ -1,0 +1,228 @@
+{
+  "argv": {
+    "sigma": 1.5,
+    "delta": [
+      0.04
+    ],
+    "cap": [
+      0.0004,
+      8e-05
+    ],
+    "b": 4.0,
+    "n": 20000,
+    "horizon": 0.05,
+    "threshold": [
+      0.1,
+      0.05,
+      0.025,
+      0.0125
+    ],
+    "generic": true,
+    "stopped": false,
+    "residual": 1,
+    "seed": 25100800,
+    "out": "full_baseline_feedback_sigma15_generic.json"
+  },
+  "results": [
+    {
+      "n": 20000,
+      "sigma": 1.5,
+      "residual_cutoff": 0.04,
+      "feedback_cap": 0.0004,
+      "b": 4.0,
+      "horizon": 0.05,
+      "thresholds": [
+        0.1,
+        0.05,
+        0.025,
+        0.0125
+      ],
+      "exit_radius": 4,
+      "lower": 1,
+      "upper": 2,
+      "seed": 25100800,
+      "infall": false,
+      "stopped_at_smallest_ball_or_exit": false,
+      "initial_position": 1.0,
+      "initial_velocity": 0.0,
+      "initial_radius": 1.0,
+      "full_baseline_atom_rate_each": "lambda*2**sigma/sigma*abs(q)**(-sigma)",
+      "residual_rate": 166.66666666666666,
+      "capture": {
+        "0.1": {
+          "before_exit_probability": {
+            "mean": 0.0,
+            "standard_error": 0.0
+          },
+          "mean_hit_time_given_hit": null,
+          "count": 0
+        },
+        "0.05": {
+          "before_exit_probability": {
+            "mean": 0.0,
+            "standard_error": 0.0
+          },
+          "mean_hit_time_given_hit": null,
+          "count": 0
+        },
+        "0.025": {
+          "before_exit_probability": {
+            "mean": 0.0,
+            "standard_error": 0.0
+          },
+          "mean_hit_time_given_hit": null,
+          "count": 0
+        },
+        "0.0125": {
+          "before_exit_probability": {
+            "mean": 0.0,
+            "standard_error": 0.0
+          },
+          "mean_hit_time_given_hit": null,
+          "count": 0
+        }
+      },
+      "terminal_costs": {
+        "0.05": {
+          "mean": 1.0167757971330462,
+          "standard_error": 0.00013462566322810002
+        },
+        "0.1": {
+          "mean": 1.0341954848954644,
+          "standard_error": 0.00028144461545673267
+        },
+        "0.25": {
+          "mean": 1.0907736046354288,
+          "standard_error": 0.0008117992870604255
+        }
+      },
+      "exit_probability": {
+        "mean": 0.03675,
+        "standard_error": 0.0013304361608205413
+      },
+      "minimum_radius_quantiles": {
+        "0": 0.9926537094885384,
+        "0.01": 1.0,
+        "0.05": 1.0,
+        "0.1": 1.0,
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "1": 1.0
+      },
+      "base_proposals": 35523,
+      "resets": 16107,
+      "doublings": 16146,
+      "residual_events": 166676,
+      "residual_compensator_over_simulated_exposure": 166666.66666666663,
+      "unrestricted_horizon_residual_compensator": 166666.66666666666,
+      "band_advances": 15957,
+      "iterations": 723,
+      "max_thinning_acceptance": 1.0,
+      "minimum_flight": 1.2418202705329144e-10,
+      "started_utc": "2026-10-25T10:13:39.724788+00:00",
+      "finished_utc": "2026-10-25T10:13:40.144422+00:00",
+      "elapsed_seconds": 0.4196532610003487
+    },
+    {
+      "n": 20000,
+      "sigma": 1.5,
+      "residual_cutoff": 0.04,
+      "feedback_cap": 8e-05,
+      "b": 4.0,
+      "horizon": 0.05,
+      "thresholds": [
+        0.1,
+        0.05,
+        0.025,
+        0.0125
+      ],
+      "exit_radius": 4,
+      "lower": 1,
+      "upper": 2,
+      "seed": 25100801,
+      "infall": false,
+      "stopped_at_smallest_ball_or_exit": false,
+      "initial_position": 1.0,
+      "initial_velocity": 0.0,
+      "initial_radius": 1.0,
+      "full_baseline_atom_rate_each": "lambda*2**sigma/sigma*abs(q)**(-sigma)",
+      "residual_rate": 166.66666666666666,
+      "capture": {
+        "0.1": {
+          "before_exit_probability": {
+            "mean": 0.0,
+            "standard_error": 0.0
+          },
+          "mean_hit_time_given_hit": null,
+          "count": 0
+        },
+        "0.05": {
+          "before_exit_probability": {
+            "mean": 0.0,
+            "standard_error": 0.0
+          },
+          "mean_hit_time_given_hit": null,
+          "count": 0
+        },
+        "0.025": {
+          "before_exit_probability": {
+            "mean": 0.0,
+            "standard_error": 0.0
+          },
+          "mean_hit_time_given_hit": null,
+          "count": 0
+        },
+        "0.0125": {
+          "before_exit_probability": {
+            "mean": 0.0,
+            "standard_error": 0.0
+          },
+          "mean_hit_time_given_hit": null,
+          "count": 0
+        }
+      },
+      "terminal_costs": {
+        "0.05": {
+          "mean": 1.0168671077215452,
+          "standard_error": 0.00013749154870835813
+        },
+        "0.1": {
+          "mean": 1.0343967743813787,
+          "standard_error": 0.00028861949258691207
+        },
+        "0.25": {
+          "mean": 1.0914734855403538,
+          "standard_error": 0.0008512350445265648
+        }
+      },
+      "exit_probability": {
+        "mean": 0.0379,
+        "standard_error": 0.0013502854007702136
+      },
+      "minimum_radius_quantiles": {
+        "0": 0.9947368913054027,
+        "0.01": 1.0,
+        "0.05": 1.0,
+        "0.1": 1.0,
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "1": 1.0
+      },
+      "base_proposals": 136632,
+      "resets": 65585,
+      "doublings": 65538,
+      "residual_events": 167044,
+      "residual_compensator_over_simulated_exposure": 166666.66666666663,
+      "unrestricted_horizon_residual_compensator": 166666.66666666666,
+      "band_advances": 65452,
+      "iterations": 3890,
+      "max_thinning_acceptance": 1.0,
+      "minimum_flight": 7.337951483588668e-12,
+      "started_utc": "2026-10-25T10:13:40.145035+00:00",
+      "finished_utc": "2026-10-25T10:13:41.516969+00:00",
+      "elapsed_seconds": 1.3719612100012455
+    }
+  ]
+}

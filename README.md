@@ -51,6 +51,8 @@ The current leading route is an [all-shell actual jump emission budget](annular_
 
 The proposed causal contact-only maximum estimate has been refuted by [rounded tents](causal_tent_budget_obstruction_20261025.md), including the [full all-contact source below order one](central_tent_all_contact_obstruction_20261025.md). These are audited obstructions to that proof route, not counterexamples to the requested estimate. Exact [Legendre contact measures](causal_legendre_measure_20261025.md) and [Monge–Ampere energy identities](kinetic_monge_ampere_energy_20261025.md) remain useful auxiliary results. The unrestricted theorem remains unresolved.
 
+The latest checked full-jump mechanisms are [compact-score centers](robust_kinetic_center_20261025.md), [actual core-mass damping](kinetic_core_mass_damping_20261025.md), and an [exact core-entry flux](conservative_core_entry_flux_20261025.md). [Whole-solution gap budgets](causal_dynamic_gap_budget_20261025.md) and [jump-energy control](causal_dynamic_gap_energy_20261025.md) use the PDE on noncontact branches as well. The central remaining issue is a multiscale entry/spreading estimate. [Periodic fan bounds](periodic_velocity_fan_budget_20261025.md) give a positive full-class check against one explicitly ruled-out concentration mechanism.
+
 ### Current continuation notes
 
 - [Refreshment comparison](refreshment_probe.md) and [actual/free-flight estimate](refreshment_audit_probe.md): quantitative results; modified-law overlap remains open.

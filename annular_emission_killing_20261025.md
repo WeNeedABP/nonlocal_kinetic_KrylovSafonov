@@ -25,6 +25,11 @@ Its killed generator is
  \tag{AEK1.1}
 \]
 
+In every application of AEB/MCT to this killed law choose `2r_0<R_*`, so
+each entire anchor shell lies strictly below the killing threshold. All
+actual-path expectations and receiver integrals in that application are
+restricted to `t<tau_*`.
+
 This is a subprobability killed law. Conditioning on survival does not leave
 the normalized law unchanged. Any global coefficient extension is an actual
 construction outside the PDE cylinder, not an assertion extending the PDE.
@@ -100,6 +105,51 @@ The exact equations are
 These formulas hold for any bounded nonnegative killing rate. Arbitrary
 spatial or velocity boundary exit measures are not covered by this form.
 
+### Actual-path chain rule with Borel killing coefficients
+
+Here is the time-regularity justification required for using these formulas
+on actual paths. On a bounded time interval, AEK1 supplies uniform second and
+fourth moments. The polynomial smoothing kernel and all its spatial
+derivatives are bounded. Thus `j_delta,x`, `q_(2,delta),x`, `a_(0,delta)` and
+`a_(1,delta)`, together with their first spatial derivatives, are uniformly
+bounded on compact spatial sets and are measurable in time. Applying the
+weak equations AEK2.1 to translates of the smoothing kernel gives
+
+\[
+ m_\delta(t,\cdot)=m_\delta(0,\cdot)
+  -\int_0^t(\partial_xj_\delta+a_{0,\delta})(s,\cdot)ds,
+\]
+\[
+ j_\delta(t,\cdot)=j_\delta(0,\cdot)
+  -\int_0^t(\partial_xq_{2,\delta}+a_{1,\delta})(s,\cdot)ds.
+ \tag{AEK2.6}
+\]
+
+The integrands have one further uniformly bounded spatial derivative. On
+each compact spatial interval they are strongly measurable as `C^1`-valued
+functions (use a countable dense spatial set and continuity). The displayed
+integrals are therefore locally absolutely continuous in `C^1_x`; temporal
+derivatives exist outside one null set of times, simultaneously at every
+spatial point in that compact. One can also obtain the common null set
+directly by finite spatial meshes and the uniform spatial modulus.
+
+The subprobability mass is at least `exp(-QT)`. Its spatial second moment is
+uniformly finite, since `X_t=x_0+integral_0^t V_s ds` before killing and
+Cauchy--Schwarz applies to the surviving finite-moment process. Hence a fixed
+bounded spatial interval contains a positive amount of mass, uniformly over
+`0<=t<=T`. Positivity and continuity of `phi_delta` then bound `m_delta` away
+from zero on every compact `(t,x)` set. It follows from AEK2.6 that `u_delta`
+and `log m_delta` are locally AC in time with locally bounded derivatives,
+and continuously differentiable in space with the necessary locally uniform
+bounds. Along every absolutely continuous path with bounded image on the
+time interval, the usual AC chain rule applies. Localizing an actual kinetic
+path to compact images and then increasing the localization proves the
+identities used above up to its killing time.
+
+All these statements concern the unnormalized subprobability density.
+Accordingly AEK2.4 retains the exact negative term `-qbar_delta`; dividing by
+survival probability and dropping that term would be a different equation.
+
 ## AEK3 — Tracking and expansion costs
 
 The actual-path center derivative is bounded by
@@ -164,6 +214,10 @@ uniformly over admissible kernels, small cutoffs, starting times, and starts
 exit. Assume the actual laws have the strong Markov restart property; more
 generally it suffices that AEK4.1 holds for every conditional future law at
 the stopping times used below.
+
+Assume `Omega` is nondecreasing. This is harmless: replace any bounded
+small-set modulus by `sup_(0<=a<=m) Omega(a)`, which still tends to zero as
+`m` tends to zero.
 
 Then the full law satisfies
 

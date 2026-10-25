@@ -1,0 +1,226 @@
+{
+  "argv": {
+    "sigma": 1.5,
+    "delta": [
+      0.04
+    ],
+    "cap": [
+      0.002,
+      0.0004
+    ],
+    "b": 0.25,
+    "n": 20000,
+    "horizon": null,
+    "threshold": [
+      0.1,
+      0.05,
+      0.025,
+      0.0125
+    ],
+    "generic": false,
+    "stopped": true,
+    "residual": 1,
+    "seed": 25100800,
+    "out": "full_baseline_feedback_sigma15_slow_stopped.json"
+  },
+  "results": [
+    {
+      "n": 20000,
+      "sigma": 1.5,
+      "residual_cutoff": 0.04,
+      "feedback_cap": 0.002,
+      "b": 0.25,
+      "horizon": 5.724334022399462,
+      "thresholds": [
+        0.1,
+        0.05,
+        0.025,
+        0.0125
+      ],
+      "exit_radius": 4,
+      "lower": 1,
+      "upper": 2,
+      "seed": 25100800,
+      "infall": true,
+      "stopped_at_smallest_ball_or_exit": true,
+      "initial_position": 0.5724334022399462,
+      "initial_velocity": -0.2,
+      "initial_radius": 1.0,
+      "full_baseline_atom_rate_each": "lambda*2**sigma/sigma*abs(q)**(-sigma)",
+      "residual_rate": 166.66666666666666,
+      "capture": {
+        "0.1": {
+          "before_exit_probability": {
+            "mean": 0.00495,
+            "standard_error": 0.0004962733010745872
+          },
+          "mean_hit_time_given_hit": 1.070439629062622,
+          "count": 99
+        },
+        "0.05": {
+          "before_exit_probability": {
+            "mean": 0.00125,
+            "standard_error": 0.00024984994746810035
+          },
+          "mean_hit_time_given_hit": 1.0913187397426822,
+          "count": 25
+        },
+        "0.025": {
+          "before_exit_probability": {
+            "mean": 0.00025,
+            "standard_error": 0.00011179221741692817
+          },
+          "mean_hit_time_given_hit": 0.8390199654459909,
+          "count": 5
+        },
+        "0.0125": {
+          "before_exit_probability": {
+            "mean": 0.0001,
+            "standard_error": 7.070891024120918e-05
+          },
+          "mean_hit_time_given_hit": 0.47444040679774435,
+          "count": 2
+        }
+      },
+      "stopped_costs": {
+        "0.05": {
+          "mean": 1.083936623261555,
+          "standard_error": 0.00015601141503446058
+        },
+        "0.1": {
+          "mean": 1.1754053701405216,
+          "standard_error": 0.0003510803898236254
+        },
+        "0.25": {
+          "mean": 1.503002440851142,
+          "standard_error": 0.0012787550468899942
+        }
+      },
+      "exit_probability": {
+        "mean": 0.9987,
+        "standard_error": 0.0002547915735209799
+      },
+      "minimum_radius_quantiles": {
+        "0": 0.009975648434926446,
+        "0.01": 0.14471204199808257,
+        "0.05": 0.333086736769221,
+        "0.1": 0.4798294248583872,
+        "0.25": 0.708534287623727,
+        "0.5": 0.7986974889117244,
+        "0.75": 0.8243740810770879,
+        "1": 0.9999999984509604
+      },
+      "base_proposals": 809533,
+      "resets": 241229,
+      "doublings": 241588,
+      "residual_events": 3547315,
+      "expected_residual_events": 19081113.407998204,
+      "band_advances": 247,
+      "iterations": 1354,
+      "max_thinning_acceptance": 0.9999999998963205,
+      "minimum_flight": 8.301303539212781e-10,
+      "started_utc": "2026-10-25T10:06:51.310273+00:00",
+      "finished_utc": "2026-10-25T10:06:53.348120+00:00",
+      "elapsed_seconds": 2.037862941999265
+    },
+    {
+      "n": 20000,
+      "sigma": 1.5,
+      "residual_cutoff": 0.04,
+      "feedback_cap": 0.0004,
+      "b": 0.25,
+      "horizon": 5.724334022399462,
+      "thresholds": [
+        0.1,
+        0.05,
+        0.025,
+        0.0125
+      ],
+      "exit_radius": 4,
+      "lower": 1,
+      "upper": 2,
+      "seed": 25100801,
+      "infall": true,
+      "stopped_at_smallest_ball_or_exit": true,
+      "initial_position": 0.5724334022399462,
+      "initial_velocity": -0.2,
+      "initial_radius": 1.0,
+      "full_baseline_atom_rate_each": "lambda*2**sigma/sigma*abs(q)**(-sigma)",
+      "residual_rate": 166.66666666666666,
+      "capture": {
+        "0.1": {
+          "before_exit_probability": {
+            "mean": 0.00445,
+            "standard_error": 0.0004706601226443051
+          },
+          "mean_hit_time_given_hit": 1.159219022792625,
+          "count": 89
+        },
+        "0.05": {
+          "before_exit_probability": {
+            "mean": 0.00115,
+            "standard_error": 0.0002396596479120794
+          },
+          "mean_hit_time_given_hit": 1.1272192867000015,
+          "count": 23
+        },
+        "0.025": {
+          "before_exit_probability": {
+            "mean": 0.00045,
+            "standard_error": 0.00014996999549902473
+          },
+          "mean_hit_time_given_hit": 1.1990162912503155,
+          "count": 9
+        },
+        "0.0125": {
+          "before_exit_probability": {
+            "mean": 0.0002,
+            "standard_error": 9.999249934368202e-05
+          },
+          "mean_hit_time_given_hit": 0.8468527342276235,
+          "count": 4
+        }
+      },
+      "stopped_costs": {
+        "0.05": {
+          "mean": 1.0839441258874756,
+          "standard_error": 0.00015897919247557325
+        },
+        "0.1": {
+          "mean": 1.175440330444384,
+          "standard_error": 0.0003581660735133939
+        },
+        "0.25": {
+          "mean": 1.5033333406053537,
+          "standard_error": 0.0013230030658913183
+        }
+      },
+      "exit_probability": {
+        "mean": 0.99885,
+        "standard_error": 0.0002396596479120794
+      },
+      "minimum_radius_quantiles": {
+        "0": 0.009926154426045058,
+        "0.01": 0.1464273794760075,
+        "0.05": 0.3308906358646174,
+        "0.1": 0.48147859800462534,
+        "0.25": 0.7105029268336173,
+        "0.5": 0.798662459845619,
+        "0.75": 0.8244712955903348,
+        "1": 0.9999995459324342
+      },
+      "base_proposals": 881516,
+      "resets": 274109,
+      "doublings": 274122,
+      "residual_events": 3537441,
+      "expected_residual_events": 19081113.407998204,
+      "band_advances": 33669,
+      "iterations": 1413,
+      "max_thinning_acceptance": 0.9999999989876986,
+      "minimum_flight": 1e-15,
+      "started_utc": "2026-10-25T10:06:53.348635+00:00",
+      "finished_utc": "2026-10-25T10:06:55.498191+00:00",
+      "elapsed_seconds": 2.149583652999354
+    }
+  ]
+}

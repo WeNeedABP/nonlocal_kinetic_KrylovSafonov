@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 4978d2271cb045e8644b55d3fcdacea8ca705bf4
-SUMMARY: Exact target unresolved; contact-only causal ABP refuted in its proposed scope; leading actual all-shell tracking/expansion route remains open.
+SOURCE_HASH: b7c14a76817e6e154b57dbff87781732ca8e5993
+SUMMARY: Exact target unresolved; checked full-jump core damping and whole-path gap mechanisms; multiscale core-entry and spreading still open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live deadline2026-10-25T13:12:16Z; no full-target audit packet.
-READ_NEXT: Current progress and exact multiscale obligation.
+READ_NEXT: Current progress and actual anchor-chain obligation.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -1545,9 +1545,9 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen35cd212ea8d260aaaf67d6c6394fd0309fbb83a
 READ_NEXT: Finite actual construction, mu independent of stack length and limit-before-covering.
 
 FILE: execution_window_20261025_6h.md
-SOURCE_HASH: 0e55fdda5a725654acb720994ffd48fffdfae7e8
+SOURCE_HASH: 99349dfed90fa9f339b4de2a4220abb5768b4977
 SUMMARY: Observed timing and actual milestones of the active six-hour continuation.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live work only; no separately measured active-compute duration.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live work only; active compute is not separately measured.
 READ_NEXT: Latest milestone and unchanged deadline.
 
 FILE: continuation_launch_20261025_6h.txt
@@ -1924,15 +1924,15 @@ READ_NEXT: Exact reviewed scope.
 
 FILE: mollified_center_tracking_20261025.md
 SOURCE_HASH: 4c10b689f038f73288ea71503d1bb380ad4a712b
-SUMMARY: Author-checked MCT: exact posterior-variance control of smoothed-center tracking and a correct-sign local density expansion charge.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed spatial smoothing loses delta inverse; multiscale compression/expansion and raw-center passage remain open.
-READ_NEXT: MCT2 actual pretracking count and MCT4 density drop.
+SUMMARY: CHECKED MCT: posterior variance controls smoothed-center tracking and a correct-sign density expansion charge.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole MCT/AEK review; inverse smoothing-scale loss and multiscale compression remain.
+READ_NEXT: Actual pretracking count and local log-density drop.
 
 FILE: annular_emission_killing_20261025.md
-SOURCE_HASH: 3e2254f152fd76fda190aa4555fab72b8859bea8
-SUMMARY: Author-checked AEK: killing at large jumps preserves finite moments and a covariance cancellation in center acceleration; conditional finite-rate renewal is exact.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Killing source costs Q sqrt variance; the killed-law projected occupation premise remains unproved.
-READ_NEXT: AEK2 cancellation and AEK4 uniform restart transfer.
+SOURCE_HASH: 8aed2cc2769337ac9293a911638f94e78b54a17b
+SUMMARY: CHECKED AEK: large-jump killing preserves finite moments and the covariance cancellation; conditional finite-rate renewal is exact.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole MCT/AEK review covers common-time chain rule, shell cutoff and monotone receiving modulus; killed-law PO is open.
+READ_NEXT: AEK2 source cancellation and AEK4 restart transfer.
 
 FILE: causal_legendre_measure_20261025.md
 SOURCE_HASH: 5b702ce666c262b0d5c1540ae499447bf34a2727
@@ -2041,3 +2041,123 @@ SOURCE_HASH: 79432cd7ef4061d57014eb9ec3314714af8e5643
 SUMMARY: Whole separate NO_GAP_FOUND for KME1–6 and KCS1–4 at exact smooth scope.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen da13a5ee9f4bd7cc2cab16952c9ecfd2f5903129 and a08f5252686bfbaab58c3ea6a53fb3ca23aa8cf8; no target conclusion.
 READ_NEXT: All cofactor, shear, boundary and moment checks.
+
+FILE: annular_emission_gap_interface_20261025.md
+SOURCE_HASH: 45ce9a7d972b59d7cb0d3c1889553a52cb1b935c
+SUMMARY: Author-checked AEG: one independent annular emission produces high actual receivers and a free-flight comparison with all future jumps retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only spatially thickened cone mass is bounded below; removing thickening or forcing no future jumps is not uniform.
+READ_NEXT: Exact receiving probability, moment error and missing transfer.
+
+FILE: mollified_tracking_killing_audit_20261025.md
+SOURCE_HASH: 99d0a47807a629edd51f4ce62b3d04062addf3a5
+SUMMARY: Whole separate NO_GAP_FOUND for MCT and repaired AEK, including common-time chain rules and killing covariance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen4c10b689f038f73288ea71503d1bb380ad4a712b and8aed2cc2769337ac9293a911638f94e78b54a17b; no multiscale closure.
+READ_NEXT: Exact reviewed interfaces and repairs.
+
+FILE: causal_dynamic_gap_budget_20261025.md
+SOURCE_HASH: f1efd8ef3be57b90babd405c4ccd93058280146b
+SUMMARY: CHECKED CDG: original PDE along all actual finite-cutoff paths pays envelope gap, continuous causal loss and negative curvature.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate audit; bounded stopped scope and source-representative qualification remain explicit.
+READ_NEXT: Nonsmooth path decomposition and whole-equation budget.
+
+FILE: causal_dynamic_gap_energy_20261025.md
+SOURCE_HASH: 25d80ad08c1ce3ecc6f274ff9daf0414e95f1933
+SUMMARY: CHECKED DGE: true-path gap has maximal control, all-shell square-jump energy and a stopped bad-receiver hazard.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate audit; right side still contains actual projected source occupation.
+READ_NEXT: Nonnegative semimartingale loss and receiving-fiber estimate.
+
+FILE: causal_dynamic_gap_audit_20261025.md
+SOURCE_HASH: 3c68e877a09ffb6d5ef2bb5d292ea87d17c5d522
+SUMMARY: Whole separate NO_GAP_FOUND for CDG and DGE in bounded-source compact-stopped finite-cutoff scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenf1efd8ef3be57b90babd405c4ccd93058280146b and25d80ad08c1ce3ecc6f274ff9daf0414e95f1933; no spreading theorem.
+READ_NEXT: Exit jumps, source representatives and maximal/energy signs.
+
+FILE: multiscale_center_coherence_20261025.md
+SOURCE_HASH: 612e708e741ea91a2bdadbd6b6ecd1dd4bec3e60
+SUMMARY: CHECKED MSC: adjacent posterior centers cohere on low-variance tails; arbitrary annular multiplicity costs normalized center increments.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; true-path two-copy variance budget is density-weighted and does not supply the required scale relation.
+READ_NEXT: MSC3 multiplicity and MSC4 exact interaction.
+
+FILE: multiscale_center_coherence_audit_20261025.md
+SOURCE_HASH: bde3d1a3a7d8703e2bd1fc3990d1eb999266daa2
+SUMMARY: Whole separate NO_GAP_FOUND for MSC1–5, with shared-context provenance disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen612e708e741ea91a2bdadbd6b6ecd1dd4bec3e60; multiscale density relation unproved.
+READ_NEXT: Posterior comparison, disjoint index gaps and killing interaction.
+
+FILE: robust_kinetic_center_20261025.md
+SOURCE_HASH: 00aa8b54047201991686bd9f90183448a17de3cd
+SUMMARY: CHECKED RKC: all-dimensional compact-score center uses the full jump equation without velocity moments; persistent cores prevent rapid tracking.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate audit; coherent kinetic-scale cores are a premise, not supplied by small receiving volume.
+READ_NEXT: Bounded score, implicit equation and common-time path evaluation.
+
+FILE: robust_kinetic_center_audit_20261025.md
+SOURCE_HASH: e33e4d60efc73065a9c75f969d7437940d13a49c
+SUMMARY: Whole separate NO_GAP_FOUND for RKC1–5 at the concentrated-core and nondegenerate-root scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen00aa8b54047201991686bd9f90183448a17de3cd; no core availability or OSL theorem.
+READ_NEXT: Full operator bound and actual chain rule.
+
+FILE: kinetic_core_mass_damping_20261025.md
+SOURCE_HASH: 229a68176fc838d571f38f267014a5e4cc9a6e47
+SUMMARY: CHECKED KCD: full ellipticity forces exponential compact-core mass decay on actual paths while a narrow posterior core persists.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root whole review; no velocity moments, but root/core exit and later re-entry remain unpaid.
+READ_NEXT: Score stationarity cancels center derivatives; fixed annular loss.
+
+FILE: kinetic_core_mass_damping_audit_20261025.md
+SOURCE_HASH: 71b96469ab40a047f6e81f8f7a80e4177ee06f7b
+SUMMARY: Root whole NO_GAP_FOUND for KCD1–3 in exact d1 local-root scope, with overlapping derivation provenance disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen229a68176fc838d571f38f267014a5e4cc9a6e47; no multiscale theorem.
+READ_NEXT: Collision sign, killing comparison and actual path damping.
+
+FILE: conservative_core_entry_flux_20261025.md
+SOURCE_HASH: 566b2c58decb6ed11a54b7565b21ce2545917aaa
+SUMMARY: CHECKED CEF: compression is absorbed inside a canonical high-core branch; a signed incoming core-entry flux remains exact.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; sharpened flux estimates still have an unpaid density/scale cost.
+READ_NEXT: Canonical global maximizer and negative q eta-double-prime J q_x term.
+
+FILE: conservative_core_entry_audit_20261025.md
+SOURCE_HASH: 8172808f90d8f373604827c0d6bd85365f5dc7a1
+SUMMARY: Whole separate NO_GAP_FOUND for CEF1–5, including canonical branch, renormalized entry flux and deficit powers.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen566b2c58decb6ed11a54b7565b21ce2545917aaa; no absolute or signed entry bound.
+READ_NEXT: All flux signs and sharpenings.
+
+FILE: odd_score_tracking_gain_20261025.md
+SOURCE_HASH: 7fbc2211c8c8adee613d2ee085c446d4bcf50593
+SUMMARY: Author-checked OST: exact odd-score collision cancellation makes every center drift small while core-mass damping remains fixed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inward tracking on a persistent core gives an arbitrarily strong conditional density-loss exponent; actual anchor-chain recursion is unproved.
+READ_NEXT: No base-coefficient comparison, elapsed-time argument and density comparability.
+
+FILE: odd_power_interaction_20261025.md
+SOURCE_HASH: 97f4aa8f35cfdefe05679692ab2ec09e51225576
+SUMMARY: Author-checked OPI: odd concave velocity powers have an increment-by-increment collision sign, giving a stronger signed two-copy interaction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separating-pair inverse-power charge remains uncontrolled; no unsigned dispersion bound claimed.
+READ_NEXT: Cross-zero sign and actual pair identity.
+
+FILE: finite_variation_annular_obstruction_20261025.md
+SOURCE_HASH: 54dfcd09a6d820d3cea76063709fff7f24517c79
+SUMMARY: CHECKED FVA below sigma1: one persistent annular lower channel plus even upper-stable martingale noise and vanishing micro variation does not prevent projected concentration.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; full all-scale lower ellipticity is omitted, so this is not a target counterexample.
+READ_NEXT: Actual continuous-density quantization and shrinking lattice fans.
+
+FILE: finite_variation_annular_audit_20261025.md
+SOURCE_HASH: d86072747bb3efe17ab85fb09091e8c6ed5ff53a
+SUMMARY: Whole separate NO_GAP_FOUND for FVA actual finite-proposal quantization and concentration example.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen54dfcd09a6d820d3cea76063709fff7f24517c79; only weaker lower-channel class.
+READ_NEXT: Martingale, BV, clock and tube-count checks.
+
+FILE: periodic_velocity_fan_budget_20261025.md
+SOURCE_HASH: 7f5d1e6fe1dd7764428e656f680ba3cb0093de96
+SUMMARY: CHECKED PVB: full-class periodic velocity-band occupation has no lattice-count loss and excludes the FVA shrinking projected fans.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; arbitrary spacetime receiving-set covering remains open.
+READ_NEXT: Periodized barrier and exact periodic spatial primitive.
+
+FILE: periodic_velocity_fan_audit_20261025.md
+SOURCE_HASH: 12f29e4b9d4a1ae66af59470e8ead092dba5e0a4
+SUMMARY: Whole separate NO_GAP_FOUND for PVB1–4 including the positive full-class exclusion of FVA fans.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen7f5d1e6fe1dd7764428e656f680ba3cb0093de96; no arbitrary-set occupation theorem.
+READ_NEXT: Periodic averaging and all scaling powers.
+
+FILE: full_baseline_feedback_20261025.md
+SOURCE_HASH: 701929d98f9a3147b6aee9bd5d01e47d3f129d3a
+SUMMARY: Executed full-baseline coupling diagnostics with correct fixed residual-cutoff then feedback-cap refinement; code and all raw results preserved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Finite-sample evidence only: pure baseline captures, unmatched residual and position entrance still block a full cycle.
+READ_NEXT: Exact model and repaired cap-boundary behavior.
