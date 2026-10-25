@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: b7c14a76817e6e154b57dbff87781732ca8e5993
-SUMMARY: Exact target unresolved; checked full-jump core damping and whole-path gap mechanisms; multiscale core-entry and spreading still open.
+SOURCE_HASH: 992cac2d787d3019992811f1b5e73878e8051792
+SUMMARY: Exact target unresolved; checked full-class core escape and pair-energy theorems; scale-independent projected/label estimate remains missing.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live deadline2026-10-25T13:12:16Z; no full-target audit packet.
-READ_NEXT: Current progress and actual anchor-chain obligation.
+READ_NEXT: Current mathematical bottleneck and precise source/stopping scope.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -1545,7 +1545,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen35cd212ea8d260aaaf67d6c6394fd0309fbb83a
 READ_NEXT: Finite actual construction, mu independent of stack length and limit-before-covering.
 
 FILE: execution_window_20261025_6h.md
-SOURCE_HASH: 99349dfed90fa9f339b4de2a4220abb5768b4977
+SOURCE_HASH: e7b651b24247c98cd8adc3cd5bc5816d7025f0fd
 SUMMARY: Observed timing and actual milestones of the active six-hour continuation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live work only; active compute is not separately measured.
 READ_NEXT: Latest milestone and unchanged deadline.
@@ -2122,15 +2122,15 @@ READ_NEXT: All flux signs and sharpenings.
 
 FILE: odd_score_tracking_gain_20261025.md
 SOURCE_HASH: 7fbc2211c8c8adee613d2ee085c446d4bcf50593
-SUMMARY: Author-checked OST: exact odd-score collision cancellation makes every center drift small while core-mass damping remains fixed.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inward tracking on a persistent core gives an arbitrarily strong conditional density-loss exponent; actual anchor-chain recursion is unproved.
-READ_NEXT: No base-coefficient comparison, elapsed-time argument and density comparability.
+SUMMARY: CHECKED OST: same-base odd-score cancellation makes center drift small while core damping stays fixed; inward tracking gives a strong conditional density drop.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole combined OST/OED review; OST1–3 all-d, physical-scale chain OST4 explicitly d1 and conditional.
+READ_NEXT: Normalized root matrix and exact core-comparability factor.
 
 FILE: odd_power_interaction_20261025.md
 SOURCE_HASH: 97f4aa8f35cfdefe05679692ab2ec09e51225576
-SUMMARY: Author-checked OPI: odd concave velocity powers have an increment-by-increment collision sign, giving a stronger signed two-copy interaction.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separating-pair inverse-power charge remains uncontrolled; no unsigned dispersion bound claimed.
-READ_NEXT: Cross-zero sign and actual pair identity.
+SUMMARY: CHECKED OPI: odd concave velocity powers have an exact cross-zero collision sign and a signed pair interaction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole OPI/FDC audit; FDC/SVB now bound its signed charge in the admissible exponent range.
+READ_NEXT: Inverse-power generator and actual stopped pair identity.
 
 FILE: finite_variation_annular_obstruction_20261025.md
 SOURCE_HASH: 54dfcd09a6d820d3cea76063709fff7f24517c79
@@ -2161,3 +2161,183 @@ SOURCE_HASH: 701929d98f9a3147b6aee9bd5d01e47d3f129d3a
 SUMMARY: Executed full-baseline coupling diagnostics with correct fixed residual-cutoff then feedback-cap refinement; code and all raw results preserved.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Finite-sample evidence only: pure baseline captures, unmatched residual and position entrance still block a full cycle.
 READ_NEXT: Exact model and repaired cap-boundary behavior.
+
+FILE: ordered_emission_density_transfer_20261025.md
+SOURCE_HASH: 83195ec5671bd95133cde6d0acb934d9c9e16e29
+SUMMARY: CHECKED OED: coexisting anchors are temporally ordered and force inward tracking; child-scale persistence gives a strict time-weighted density gain.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole combined review; ordinary AEB persistence does not supply the stronger child-scale noise/coherence hypotheses.
+READ_NEXT: Pre-child-jump stopping and exact critical scaling cancellation.
+
+FILE: ordered_tracking_gain_audit_20261025.md
+SOURCE_HASH: 0a878e6c5767f6ba431b9543702ae74727b4826e
+SUMMARY: Whole separate NO_GAP_FOUND for corrected OST and OED, including all-dimensional score algebra and d1 chain scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen7fbc2211c8c8adee613d2ee085c446d4bcf50593 and83195ec5671bd95133cde6d0acb934d9c9e16e29; actual chain remains unconstructed.
+READ_NEXT: Dimension repair, density comparability and stopping hypotheses.
+
+FILE: joint_weight_core_persistence_20261025.md
+SOURCE_HASH: d86cd4a07d12ca1c0ccff61dee5d3648b0e4fadc
+SUMMARY: CHECKED JWP: positive joint polynomial weight has relative jump/transport bounds and a genuine kinetic-scale core-fraction clock without velocity moments.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole JWP/JOC/SCE review; global reference law with allowed killing, not arbitrary boundary-killed fields.
+READ_NEXT: Tail exponent range and relative denominator variation.
+
+FILE: joint_weighted_odd_center_20261025.md
+SOURCE_HASH: 7b25f6ba0fcc2b792e0ab3db79710a84a4f61558
+SUMMARY: CHECKED JOC: exact stationary product-bump score supplies local weighted roots, small odd drift and actual density damping.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole combined review; local branch label must be retained and not reselected from current velocity.
+READ_NEXT: Exact Z_b=0 and weighted root continuation.
+
+FILE: stopped_core_emission_20261025.md
+SOURCE_HASH: f6d4762c467ba7ad8d475da0f179fc1f2c70845e
+SUMMARY: CHECKED SCE: an anchor-only strong weighted core persists through a short actual good window, with no separate future-core-loss term.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review at repaired global-reference-law scope; receiving path alone may additionally be domain-stopped.
+READ_NEXT: First-exit argument, log denominator bound and compensation.
+
+FILE: joint_core_emission_audit_20261025.md
+SOURCE_HASH: 0a046eec64ffdd4734485c7946fba545640644bd
+SUMMARY: Whole separate NO_GAP_FOUND for JWP, JOC and repaired SCE, all d and all sigma in exact stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen d86cd4a07d12ca1c0ccff61dee5d3648b0e4fadc,7b25f6ba0fcc2b792e0ab3db79710a84a4f61558,f6d4762c467ba7ad8d475da0f179fc1f2c70845e; no multiscale conclusion.
+READ_NEXT: Global reference versus separately stopped receiving path.
+
+FILE: joint_core_escape_20261025.md
+SOURCE_HASH: e8b0270f64fe220d1430cb85b768aeab09a3fa47
+SUMMARY: CHECKED JCE: every joint-weight posterior has a velocity-core deficit bounded below by c min(1,t/r^sigma) at compatible kinetic smoothing scales.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate audit; moment-free all-d/all-sigma actual-law theorem, not projected uniform integrability.
+READ_NEXT: Positive complementary collision and backward center characteristic.
+
+FILE: joint_core_escape_audit_20261025.md
+SOURCE_HASH: 36a5207b94ed4314d36d03f3d00d00459009a972
+SUMMARY: Whole separate NO_GAP_FOUND for JCE, including arbitrary centers and backward whole-space continuation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen e8b0270f64fe220d1430cb85b768aeab09a3fa47; open-threshold buffer repaired.
+READ_NEXT: Complementary annulus sign, O(deficit) errors and exact scope.
+
+FILE: spatial_core_deficit_transfer_20261025.md
+SOURCE_HASH: f51b5a2ec66caebaf03cd42daad4e7e21a378779
+SUMMARY: CHECKED SCD: joint-core deficit has a multiplicative spatial gradient bound; all separated local roots together give an actual outlier-mass bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate audit; threshold and persistence-window constants cancel in the attempted one-scale absorption.
+READ_NEXT: Compact-bump root summation, not noncompact denominator summation.
+
+FILE: spatial_core_deficit_transfer_audit_20261025.md
+SOURCE_HASH: 7d9743bc80f34505c8790051542e466fe63e519e
+SUMMARY: Whole separate NO_GAP_FOUND for SCD, including both square-root factors and actual-law Fubini transfer.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen f51b5a2ec66caebaf03cd42daad4e7e21a378779; no cross-scale overlap bound.
+READ_NEXT: Branch collars, separation and precise threshold limitation.
+
+FILE: fractional_dispersion_core_transfer_20261025.md
+SOURCE_HASH: 4935fbb17dbd82daf7f7bf61d6c0ac31c3d2d4de
+SUMMARY: CHECKED FDC: velocity inverse moments close fractional pair dispersion and transfer high spatial density to actual weighted velocity cores.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole OPI/FDC review; source covers sigma<=1 directly, and checked SVB supplies the missing exponent for every sigma<2 in d1.
+READ_NEXT: p<min(2,1+sigma), weighted core bound and scale-divergent threshold.
+
+FILE: fractional_dispersion_core_audit_20261025.md
+SOURCE_HASH: 765dd22211f9372b5f67e0e0dc3bd420a5d3249f
+SUMMARY: Whole separate NO_GAP_FOUND for OPI and FDC, including overshoots and actual weighted-core transfer.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen97f4aa8f35cfdefe05679692ab2ec09e51225576 and4935fbb17dbd82daf7f7bf61d6c0ac31c3d2d4de; SVB authorship provenance disclosed.
+READ_NEXT: Absolute signed-charge closure and exact range.
+
+FILE: sublinear_velocity_barrier_20261025.md
+SOURCE_HASH: 151c350cd656a8dbadee88bc50f1bc9d625b7c50
+SUMMARY: CHECKED SVB: above order1 a power just below1 has uniformly positive full-class generator, giving inverse occupation exponent greater than sigma-1.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; makes FDC unconditional for every sigma<2 in d1, without adding coefficient regularity.
+READ_NEXT: Uniform O(1-p) negative part and retained positive annulus.
+
+FILE: sublinear_velocity_barrier_audit_20261025.md
+SOURCE_HASH: 3392c4ce522740eaa608776785a2f754b7700bdd
+SUMMARY: Whole separate NO_GAP_FOUND for SVB and its all-sigma FDC consequence.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen151c350cd656a8dbadee88bc50f1bc9d625b7c50; no projected UI implication.
+READ_NEXT: Scaled ranges, inverse endpoint and exponent choice.
+
+FILE: weighted_emission_spatial_energy_20261025.md
+SOURCE_HASH: da320c6b8e3e939335793bc03fbe0229f00dc22a
+SUMMARY: CHECKED WES: density-weighted actual emissions charge a projected spatial pair-energy bound at compatible kinetic scales.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review at repaired global-reference-law scope; improves available fractional exponent, still permits singular continuous projection.
+READ_NEXT: Weighted Palm count, receiver dispersion and final-time collar.
+
+FILE: weighted_emission_spatial_energy_audit_20261025.md
+SOURCE_HASH: bc28bf27df4431c5b2560689b2f4d16378623d4d
+SUMMARY: Whole separate NO_GAP_FOUND for WES1–4, with earlier MB1 nonatomicity provenance distinguished.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen da320c6b8e3e939335793bc03fbe0229f00dc22a; no arbitrary-set occupation or Holder conclusion.
+READ_NEXT: Source-scope repair and actual weighted coercivity.
+
+FILE: full_law_quadratic_dispersion_20261025.md
+SOURCE_HASH: a4dfb1236e3784b4e6f1b57e54dead2ae9d3c750
+SUMMARY: CHECKED FQD: for sigma>1 the quadratic spatial pair budget holds for the full law using only first endpoint moments.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; linear-velocity test needs no second moment or large-jump killing.
+READ_NEXT: Stopped localization and overshoot uniform integrability.
+
+FILE: full_law_quadratic_dispersion_audit_20261025.md
+SOURCE_HASH: e55007acc5d08b19737848bced1ea6707bad1686
+SUMMARY: Whole separate NO_GAP_FOUND for the full-law quadratic dispersion input.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen a4dfb1236e3784b4e6f1b57e54dead2ae9d3c750; not a full projected density bound.
+READ_NEXT: Exact zero collision and first-moment endpoint argument.
+
+FILE: superquadratic_pair_dispersion_20261025.md
+SOURCE_HASH: 666ea96f3fb19da777c96b303329f48712413fdc
+SUMMARY: CHECKED SPD: above sigma1, full-law pair dispersion controls every velocity power 2<P<1+sigma, without that endpoint moment.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; spatial density weight remains essential.
+READ_NEXT: Convex odd-power sign, inverse moment and Fatou passage.
+
+FILE: superquadratic_pair_dispersion_audit_20261025.md
+SOURCE_HASH: 77b6434a46a89d5a65229bd32eef4c231f782c8b
+SUMMARY: Whole separate NO_GAP_FOUND for SPD and its exact Gaussian output transfer.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen666ea96f3fb19da777c96b303329f48712413fdc; no unweighted high-moment substitution.
+READ_NEXT: Reversed regularization monotonicity and actual scope.
+
+FILE: gaussian_core_entropy_20261025.md
+SOURCE_HASH: 26c53c81431ba9b09a13c18b4e917b8da093953d
+SUMMARY: CHECKED GCE: canonical core entropy has an exact bounded Gaussian heat/Fisher budget and a positive radius derivative.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; physical covariance flux and the zero-smoothing trace remain unresolved.
+READ_NEXT: Root heat defect, full physical flux and radius drift.
+
+FILE: gaussian_core_entropy_audit_20261025.md
+SOURCE_HASH: 64ad14e093429f5d4e624ade690bb93a3138feeb
+SUMMARY: Whole separate NO_GAP_FOUND for GCE heat, physical, radius and Young identities.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen26c53c81431ba9b09a13c18b4e917b8da093953d; no trace estimate.
+READ_NEXT: Gaussian log-gradient caveat and all signs.
+
+FILE: cutoff_core_deficit_entropy_20261025.md
+SOURCE_HASH: 8f3bad2bbed49fe68ed4bad5b4ed115dac23068b
+SUMMARY: CHECKED CDE: bounded singular canonical-core entropy yields a regularization-uniform fixed-radius inverse-deficit inequality with genuine high moments.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root whole review; increasing-variance characteristics do not control the zero-smoothing trace.
+READ_NEXT: Canonical cutoff, tail interpolation and distinct killing formulas.
+
+FILE: cutoff_core_deficit_entropy_audit_20261025.md
+SOURCE_HASH: 7c32954940e4950ed6780edc32a91e9cb8e087b2
+SUMMARY: Root whole NO_GAP_FOUND for CDE1–5, with overlapping derivation provenance disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen8f3bad2bbed49fe68ed4bad5b4ed115dac23068b; scalar trace diagnostic is not a kinetic counterexample.
+READ_NEXT: Moment powers, covariance source and auxiliary-flow direction.
+
+FILE: gaussian_pair_core_moments_20261025.md
+SOURCE_HASH: 1fc760b423099b4f21ad941f33473aca996fb6ce
+SUMMARY: Author-checked GPM: exact Gaussian-output pair moments give a full-law density-weighted core tail/Young charge.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Density cutoff flux and auxiliary zero-smoothing trace remain unpaid.
+READ_NEXT: Robust recentering and high-density Gaussian charge.
+
+FILE: triple_area_interaction_20261025.md
+SOURCE_HASH: 3faab69cdac6de7cf23106f8363ed19eff9d1e11
+SUMMARY: Author-checked TAI: three-particle oriented phase area cancels free transport and has positive full-jump potential production.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Normalized projective equations retain expansion; known consequences are fractional energy, not density UI.
+READ_NEXT: Exact area martingale and theta/curvature equations.
+
+FILE: ordered_convex_rank_probe_20261025.md
+SOURCE_HASH: e045ef14b68e00f2a1fe9f203caec919d0f28660
+SUMMARY: Author-checked ordered three-copy convex rank cost has favorable jump and crossing signs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Lipschitz rank costs retain quadratic velocity-gap loss and add no new density coercivity.
+READ_NEXT: Exact adjacent-swap change and scope of the obstruction.
+
+FILE: posterior_discarded_mass_20261025.md
+SOURCE_HASH: 66daa1e05653c83092511bc29b2dc76877a1c872
+SUMMARY: Author-checked PDM: arbitrary-measure maximal covering controls actual contamination by a discarded-history sublaw under fixed joint smoothing.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed anisotropy and nearby-center comparison only; no uniform supremum over all scales.
+READ_NEXT: Layer cake, Besicovitch weak bound and recorded primary sources.
+
+FILE: separated_resonance_budget_20261025.md
+SOURCE_HASH: 811a1c366f4f17b9d3ee56dfa171a8b103bc83a3
+SUMMARY: Author-checked SRB: separated velocity resonances have a cardinality-free occupation bound; affine receiving strips are controlled by total width.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Total strip width is not the area of their union; no arbitrary-set covering theorem.
+READ_NEXT: Single power-well barrier and primitive summation.
+
+FILE: inverse_packet_probe_20261025.md
+SOURCE_HASH: 14050d2301c1dc8b153e912aa532446a977b66fe
+SUMMARY: Author-checked IP: near-lossless continuous reset survival implies finitely many coarse packets or expansion of the thickened receiving set.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual flight error, packet separation and time-dependent centers prevent an arbitrary-area conclusion.
+READ_NEXT: Finite-scale inverse packet lemma and two-horizon resonance set.
