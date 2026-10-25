@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: d1ac4541dbabd8e974abf9c9c0e49502e8f6fd1e
-SUMMARY: Exact target unresolved at the actual six-hour boundary; checked many-copy barriers and conditional AT_theta route identify the next work.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No complete proof/counterexample or background continuation; every unrestricted dimension remains open.
-READ_NEXT: Final current-progress section and next obligation.
+SOURCE_HASH: 667003ce191606c70e0864fa7512528d094a9dd0
+SUMMARY: Current four-hour continuation, exact target preserved; FRS/NCO reviewed and BCS completed with separate audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed deadline 2026-10-25T22:35:03Z; full target unresolved.
+READ_NEXT: Current progress and next action.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -393,10 +393,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: e7704b401af68d2ab29c4068e895a74f064dec0d
-SUMMARY: Repository landing page links the exact target, resumable state, reviewed partial Holder theorems and intermediate calculations, with full-target unresolved status prominent.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Latest additions are position-independent arbitrary-contrast Holder in all d and stationary arbitrary-kernel Holder in d=1. No unrestricted conclusion.
-READ_NEXT: Partial-results table and active continuation notes.
+SOURCE_HASH: cbf09d91b2ef852ade74552e1ded672d405c714d
+SUMMARY: Current concise overview of the exact unresolved target, supported subclass results, new FRS/BCS mechanisms and the signed transport bottleneck.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No full-target theorem; reviewed auxiliary results retain all conditions.
+READ_NEXT: BCS signed transport and FRS spatial selection.
 
 FILE: refreshment_probe.md
 SOURCE_HASH: 283f37324fe8ff153fc76205b10e3a82882d86cb
@@ -2803,3 +2803,75 @@ SOURCE_HASH: 7cce2f6cf15b505fe93112625f24bb1906d8cff4
 SUMMARY: Concise outcome and restart map: exact target unresolved, strongest many-copy mechanism and signed-transport gap explained.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary checks are not a full-target audit.
 READ_NEXT: Many-copy sources and APC4.
+
+FILE: execution_window_20261025_4h.md
+SOURCE_HASH: 7c2ad15f46d5bfaac3847709daad81592d14865c
+SUMMARY: Observed new research window and actual milestones, beginning 18:35:03Z on 25 October 2026.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Window remains active; no background continuation promised.
+READ_NEXT: Latest actual milestone.
+
+FILE: fractional_rank_supermartingale_20261025b.md
+SOURCE_HASH: 4ea84e2b4571091243a96f57be09ade400ccac24
+SUMMARY: CHECKED FRS: moment-free positive-age fractional crossing bound for a fixed population with arbitrary predictably coupled even stable kernels.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate audit; spatial group changes are not covered.
+READ_NEXT: FRS3 nonnegative storage and FRS5 localization gap.
+
+FILE: fractional_rank_supermartingale_audit_20261025b.md
+SOURCE_HASH: 2360aeebddc443cf768f694c32cf03b5c9589610
+SUMMARY: Separate whole NO_GAP_FOUND for FRS, including MFS reconstruction and stopped Dynkin without velocity moments.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Scope is fixed populations, not projected density.
+READ_NEXT: Frozen candidate and limitations.
+
+FILE: bounded_convex_spread_entropy_20261025b.md
+SOURCE_HASH: 5f09b5cf6176ac5491d5d2d3049eeb64496c3c48
+SUMMARY: CHECKED BCS: positive scale mixture yields bounded convex entropy and singular collision source; pressure gives conditional density exponent 1+(sigma-kappa)/(sigma-kappa+2).
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate audit; signed transport or physical-time weighted Fisher remains unproved.
+READ_NEXT: BCS4 coercivity and BCS5 exact remaining Fisher term.
+
+FILE: bounded_convex_spread_entropy_audit_20261025b.md
+SOURCE_HASH: a29a6f219428489c4d0aa936f54e2d4c002ddfca
+SUMMARY: Separate whole NO_GAP_FOUND for BCS bounded mixture, collision/killing, density exponent and dual transport estimate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No bound for physical-time Fisher or target is asserted.
+READ_NEXT: Frozen scope and most fragile estimates.
+
+FILE: nonlinear_smoothing_commutator_obstruction_20261025b.md
+SOURCE_HASH: fbf0b8e993bb90a21b902e758ca5714f9fb5965a
+SUMMARY: CHECKED NCO: exact nonlinear mass-smoothing commutator has smooth examples with cubic-frequency positive entropy production but only quadratic Fisher and bounded pressure.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate review and exact rational Fourier check; only instantaneous absorption is refuted.
+READ_NEXT: NCO2 exact formulas, NCO3 smooth velocity realization.
+
+FILE: nonlinear_smoothing_commutator_audit_20261025b.md
+SOURCE_HASH: e5bf1de7d4f8276d7e7d4fda635e2abdca4625ce
+SUMMARY: Separate whole NO_GAP_FOUND for NCO, with rational script rerun and full smooth realization reconstructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not a target counterexample or signed-time no-go.
+READ_NEXT: Candidate hash and full reconstruction.
+
+FILE: local_source_radial_interface_20261025b.md
+SOURCE_HASH: 32cdfab88286058df9a6f1b221514d7424b1789c
+SUMMARY: Source-checked local Brownian entropy interface and self-checked moving radial-label derivative; normalized labels still incur a material scale reselection charge.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No transfer to arbitrary radial nonlocal kernels; frozen-prior obstruction alone is not an actual-law result.
+READ_NEXT: LSI2 derivative and LSI3 shell countercheck.
+
+FILE: local_entropy_transport_classification_20261025b.md
+SOURCE_HASH: 28c6c7b5124d5ef1bbaf53d2de61bde8a4cd4b12
+SUMMARY: CHECKED LTC: local universally one-sided free-transport entropies are separable; homogeneous ones are linear. Every nonlinear scalar velocity-density entropy has admissible stable coefficients giving either collision-production sign.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate whole audit; instantaneous classification only, not temporal cancellation or target.
+READ_NEXT: LTC1 classification and LTC4 full-stable construction.
+
+FILE: future_free_flight_entropy_20261025b.md
+SOURCE_HASH: 689c4ce2c5d1002fc5fbf1e6200224bcb1081745
+SUMMARY: CHECKED FFE: exact free-flight potential and oblique collision derivative; narrow actual spatial strips make future coherence maximal but its actual collision source zero.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate audit; fixed-radius and stated adaptive-radius scope; early layer initially left open.
+READ_NEXT: FFE2 first variation and FFE3 tube example.
+
+FILE: entropy_algebra_audit_20261025b.md
+SOURCE_HASH: 951f73f23496c7b3a5d5695c026aba2aae4b4c3d
+SUMMARY: Separate whole review of LTC and FFE: no gap in their stated instantaneous transport/collision obstructions.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No AT_theta or full-target verdict.
+READ_NEXT: Frozen files and scope.
+
+FILE: deterministic_mesh_rank_groups_20261025b.md
+SOURCE_HASH: a860f6725c7c596d604f1bb986fb0c3cd0f18f0e
+SUMMARY: Author-checked conditional MFS/FRS after deterministic-time adapted group selection, delayed-reset identity and old-packet occupation bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: At natural kinetic scale only an O(T) bound; new nearest neighbors can differ completely before smoothing age.
+READ_NEXT: Exact 1/M normalization and old/new-group obstruction.

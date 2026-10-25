@@ -1,0 +1,133 @@
+{
+  "arithmetic": "exact rational Fourier coefficients",
+  "cases": [
+    {
+      "a": "-1/4",
+      "epsilon": "1/8",
+      "mean_derivative_square": "5/8",
+      "mean_derivative_cube": "-3/8",
+      "rows": [
+        {
+          "k": 1,
+          "fisher_mean": "5/256",
+          "commutator_mean": "3/2048",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "3/40"
+        },
+        {
+          "k": 2,
+          "fisher_mean": "5/64",
+          "commutator_mean": "3/256",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "3/20"
+        },
+        {
+          "k": 4,
+          "fisher_mean": "5/16",
+          "commutator_mean": "3/32",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "3/10"
+        },
+        {
+          "k": 8,
+          "fisher_mean": "5/4",
+          "commutator_mean": "3/4",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "3/5"
+        },
+        {
+          "k": 16,
+          "fisher_mean": "5",
+          "commutator_mean": "6",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "6/5"
+        },
+        {
+          "k": 32,
+          "fisher_mean": "20",
+          "commutator_mean": "48",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "12/5"
+        },
+        {
+          "k": 64,
+          "fisher_mean": "80",
+          "commutator_mean": "384",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "24/5"
+        },
+        {
+          "k": 128,
+          "fisher_mean": "320",
+          "commutator_mean": "3072",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "48/5"
+        }
+      ]
+    },
+    {
+      "a": "1/4",
+      "epsilon": "1/8",
+      "mean_derivative_square": "5/8",
+      "mean_derivative_cube": "3/8",
+      "rows": [
+        {
+          "k": 1,
+          "fisher_mean": "5/256",
+          "commutator_mean": "-3/2048",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "-3/40"
+        },
+        {
+          "k": 2,
+          "fisher_mean": "5/64",
+          "commutator_mean": "-3/256",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "-3/20"
+        },
+        {
+          "k": 4,
+          "fisher_mean": "5/16",
+          "commutator_mean": "-3/32",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "-3/10"
+        },
+        {
+          "k": 8,
+          "fisher_mean": "5/4",
+          "commutator_mean": "-3/4",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "-3/5"
+        },
+        {
+          "k": 16,
+          "fisher_mean": "5",
+          "commutator_mean": "-6",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "-6/5"
+        },
+        {
+          "k": 32,
+          "fisher_mean": "20",
+          "commutator_mean": "-48",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "-12/5"
+        },
+        {
+          "k": 64,
+          "fisher_mean": "80",
+          "commutator_mean": "-384",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "-24/5"
+        },
+        {
+          "k": 128,
+          "fisher_mean": "320",
+          "commutator_mean": "-3072",
+          "pressure_mean": "495/2048",
+          "commutator_over_fisher": "-48/5"
+        }
+      ]
+    }
+  ]
+}

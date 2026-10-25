@@ -2,7 +2,7 @@
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. No complete full-target proof or counterexample and no full-target audit packet exist. This compact checkpoint supersedes older active-state prose; dated milestones remain in execution_window_20261024_6h.md and Git history.
 
-REPOSITORY: /workspace/scratch/b282e7b5b8aa; lukasniebel/nonlocal_kinetic_KrylovSafonov; main; GIT_SYNC COMMIT_AND_PUSH. The configured repository is synchronized through GitHub tree/commit/ref APIs with an expected-head lease; the local .git placeholder is not usable. Current independently verified parent: d8e5606b45af3e94af7b916d1535514b06586194 verified2026-10-25T12:40:04Z.
+REPOSITORY: /workspace/scratch/01f1227828e0/nonlocal_kinetic_KrylovSafonov; lukasniebel/nonlocal_kinetic_KrylovSafonov; main; GIT_SYNC COMMIT_AND_PUSH. No pre-existing local checkout or user changes were present in this workspace. Selected files are materialized from GitHub at verified main d33743eef74f2ffda7ab806aaa6ed1ff969b3e39. Preserve unmaterialized repository files with base-tree GitHub API commits and an expected-head lease. Canonical upstream: https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov.git. Exact authoritative target source: launch_message.txt between the literal markers; the checkpoint copy was byte-compared at recovery.
 
 ## EXACT_TARGET
 
@@ -67,7 +67,7 @@ The reviewed partial PDE theorems explicitly use local C1(t,x)/C2(v) classical t
 
 ## EXECUTION
 
-New authorized six-hour window: observed recovery start 2026-10-25T07:12:16Z; hard deadline 2026-10-25T13:12:16Z. User: “Continue for 6 hours. Find a proof of the estimate. This requires a novel idea”. Actual live execution; no scheduled/background continuation is asserted. Active compute is not separately measured. Prior window ended and was fully pushed at 41441e2dd8912fb6eb2e7f934c7800ab228108af. The unrestricted target remains unresolved. New timing record: execution_window_20261025_6h.md.
+NEW four-hour window explicitly authorized by the 25 October continuation launch. Observed beginning 2026-10-25T18:35:03Z; fixed deadline 2026-10-25T22:35:03Z (19:35:03–23:35:03 Europe/Zurich). Includes orientation. This deadline must not be reset on resumption. AUTO: live research using available tools and actual parallel workers; no background continuation is asserted. Active compute time is not separately measured. Prior six-hour window is closed and its report remains continuation_report_20261025_6h.md. Current record: execution_window_20261025_4h.md.
 
 ## CHECKED_RESULTS
 
@@ -83,6 +83,12 @@ All claims below are supported by complete written sources and separate LLM revi
 - **Reviewed obstructions and profile exclusions:** variable_reference_stability.md refutes a uniform DIFFERENT-kernel perturbation modulus, not same-kernel Holder. small_transport_tracking_obstruction.md refutes absorption of arbitrary small spatial drift, which changes transport. convex_osl_geometry_obstruction.md refutes a convex-moment-only graph decomposition, using zero diffusion. Finite harmonic, convex-cover and variation-controlled profile mechanisms are excluded in their indexed scopes; no full-target counterexample family exists.
 
 ## CURRENT_WINDOW_PROGRESS
+
+At the current live milestone the exact target remains unresolved. New fixed-population FRS crossing storage has a complete separate audit, giving a moment-free weighted crossing estimate under predictably coupled full-class kernels; spatial reselection remains open. BCS supplies a new bounded convex entropy with singular collision dissipation and conditional density-power coercivity; independent review is in progress. Its dual transport remainder is paid by APC pressure except for the explicit physical-time Fisher term integral F_e/(1+m). NCO rigorously refutes instantaneous absorption of the nonlinear smoothing commutator by Fisher plus pressure, with smooth velocity realization and exact rational Fourier checks; a separate audit found no gap. LSI isolates the moving radial-label charge when attempting to transfer recent local second-order entropy proofs. These are auxiliary results, not a complete target proof.
+
+Root and live workers continue on signed physical-time cancellation, local population selection, backward methods, and genuinely time-dependent approximate-profile tests. New files carry suffix _20261025b. The new window remains active; this is a milestone, not the end of execution.
+
+## PREVIOUS_WINDOW_PROGRESS
 
 The authorized six-hour window ran from observed recovery2026-10-25T07:12:16Z to2026-10-25T13:12:16Z. Final persistence is recorded in execution_window_20261025_6h.md. The unrestricted target remains UNRESOLVED in every dimension, including d1,d2,d3. No complete proof, counterexample or full-target audit packet exists. Work is checkpointed; no background continuation is claimed.
 
@@ -120,12 +126,12 @@ Do not restart full joint forward UI, general terminal spatial UI, generic spati
 
 ## ARTIFACTS_AND_ACTUAL_WORKER_STATE
 
-Exact target and launch_message.txt remain byte-matched. mathematical_research_goal.md is unchanged at Git blob64805277286a091ae28f0cbea6b485e5fb8ce8d3 and has been read completely. SUMMARY.md indexes source hashes; README.md exposes the main results. All task-owned completed files are pushed at milestones. Root owns this checkpoint and index; prior-window workers completed. New live workers investigate uniform temporal switching, direct kinetic ABP, signed transport flux, and backward multistage coupling. Terminal-switching concentration is proved in terminal_switching_obstruction.md with its audit; it refutes only the stronger terminal estimate, not UTA or Holder. The unrestricted target has no complete candidate, so audit_packet.md is intentionally absent.
+The original target is preserved byte-for-byte from launch_message.txt. Procedure mathematical_research_goal.md (blob 64805277286a091ae28f0cbea6b485e5fb8ce8d3) was read completely. SUMMARY.md and README.md are the existing index and overview; root owns their updates. All previous workers are historical. Current live workers: rank_spread (local group/reselection), signed_transport (AT_theta and bounded convex entropy), direct_regularization (direct backward mechanism and audits), extremal_profiles (time-dependent extremal residual probes), and their actual review workers. No full-target candidate or audit_packet.md exists.
 
 ## NEXT_ACTION
 
-Read TFR4's exact UTA quantifiers and the reviewed APP occupation formula. Establish a spacetime occupation bound for an arbitrary finite sequence of autonomous operators whose constant does NOT grow with the sequence length or its packing quotient. A successful estimate closes the d1 target through the already checked reduction. Keep terminal-time concentration separate; it is not the relevant premise. A useful failure test is a repeated focusing/relay construction with a receiving spacetime set whose volume tends to zero while occupation stays bounded below for a fixed ellipticity tuple; isolated terminal concentration does not pass this test.
+Starting from MLS/MFS and APC4, derive an actual collision/transport estimate for spatially selected populations. Root investigates conditioning at a randomly chosen occupation time and the entropy cost of selection; rank_spread examines exact rank face terms; signed_transport works on time-integrated cancellation; direct_regularization seeks a direct oscillation route. Every claim must retain full measurable increment-even coefficients and structural constants. Do not replace AT_theta by the refuted instantaneous bound.
 
 ## ALTERNATIVE_ACTION
 
-Attack the exact signed Bessel mixed entropy inequality for actual killed cutoff laws in d1, sigma>1, or construct the approximate profiles required by approximate_profile_bridge.md. Preserve all finite signed sources and full-class kernel admissibility. A failed sufficient occupation/entropy estimate is not a disproof of Holder.
+Test a concrete many-copy spatial concentration functional under full kinetic transport and jumps. A failure must identify the exact flux or endpoint term and be scoped to that functional, not claimed as a target counterexample.
