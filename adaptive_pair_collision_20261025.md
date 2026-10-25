@@ -152,10 +152,19 @@ The following is an explicitly unproved additional premise:
     delta>0, int_0^T T_delta(t)dt<=C,
 
 with C depending only on the structural parameters and the fixed initial
-velocity bound. Call this premise AT. It is a bound for the signed time
+velocity bound. For the chosen theta call this premise AT_theta (or AT
+when theta is fixed). It is a bound for the signed time
 integral, not its absolute value or its value at each time.
 
-Take theta=1/(sigma+2). APC2 and AT imply, uniformly in delta,
+It suffices that AT_theta hold for **any one** structural
+theta in (0,1/(sigma+2)], allowed to depend on lambda and Lambda. APC2 then
+gives a uniform L^q bound with q=1+theta sigma>1, and the resulting
+occupation exponent is theta sigma/(1+theta sigma). Thus the maximum
+admissible theta, or an ellipticity-independent fixed q>1, is not required
+for the target route. A small-exponent perturbative proof remains possible.
+
+For the illustrative choice theta=1/(sigma+2), APC2 and AT_theta imply,
+uniformly in delta,
 
     int_0^T int m_delta^(q_*) dxdt<=C,
     q_*=1+sigma/(sigma+2)>1.                          (APC4.1)

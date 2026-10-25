@@ -59,6 +59,8 @@ The latest [multiscale spatial energy theorem](multiscale_spatial_energy_2026102
 
 The [adaptive collision certificate](adaptive_pair_collision_20261025.md) now isolates one precise unproved signed transport bound that would complete the one-dimensional estimate. The [future-label entropy budget](partition_drift_entropy_20261025.md) and [secant-density interaction](secant_density_bony_20261025.md) are checked auxiliary tools for that remaining problem. The requested uniform estimate is still unresolved.
 
+The six-hour continuation is checkpointed. **The exact target remains unresolved.** Start with the [current report](continuation_report_20261025_6h.md), the [many-copy spread barrier](many_copy_log_spread_20261025.md), and the [precise conditional transport reduction](adaptive_pair_collision_20261025.md). No background continuation is claimed.
+
 ### Current continuation notes
 
 - [Refreshment comparison](refreshment_probe.md) and [actual/free-flight estimate](refreshment_audit_probe.md): quantitative results; modified-law overlap remains open.

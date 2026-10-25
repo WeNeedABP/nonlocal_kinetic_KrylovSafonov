@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 70f4f261bb273ed7d14632ad5c730c6d60ad46fd
-SUMMARY: Exact target unresolved; checked APC isolates signed time-integrated transport premise AT; label-entropy and secant tools saved.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live deadline2026-10-25T13:12:16Z; no unrestricted dimension is resolved.
-READ_NEXT: APC4 sole-premise bridge and current signed-flux obligations.
+SOURCE_HASH: d1ac4541dbabd8e974abf9c9c0e49502e8f6fd1e
+SUMMARY: Exact target unresolved at the actual six-hour boundary; checked many-copy barriers and conditional AT_theta route identify the next work.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No complete proof/counterexample or background continuation; every unrestricted dimension remains open.
+READ_NEXT: Final current-progress section and next obligation.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -1545,10 +1545,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen35cd212ea8d260aaaf67d6c6394fd0309fbb83a
 READ_NEXT: Finite actual construction, mu independent of stack length and limit-before-covering.
 
 FILE: execution_window_20261025_6h.md
-SOURCE_HASH: b95c342644c70ce7e06f0bd3584e0c252add70ee
-SUMMARY: Observed timing and actual milestones of the active six-hour continuation.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No background continuation or separately measured active compute is claimed.
-READ_NEXT: Latest milestone and actual final boundary when recorded.
+SOURCE_HASH: 401c27a5b4ad9e1d49776f7316cadd5906ae21d1
+SUMMARY: Observed six-hour timing and intermediate persistence milestones, with actual final checkpoint time.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Active compute not separately measured; no unattended continuation.
+READ_NEXT: Final boundary record.
 
 FILE: continuation_launch_20261025_6h.txt
 SOURCE_HASH: f7ab5c63a3c59e26552ce097baeea9f87e23a82a
@@ -2440,9 +2440,9 @@ READ_NEXT: Martingale completion, finite-moment MI extension and bounded-score b
 
 FILE: adaptive_radius_entropy_20261025.md
 SOURCE_HASH: ff1cc34e380794283a78078e572388bae5c49ec0
-SUMMARY: Author-checked ARE: adaptive Gaussian chain rule, exact mass-ray concavity obstruction, and physical radius-gradient cancellation.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Shrinking density-dependent radius does not preserve fixed-radius Fisher sign; independent whole review underway.
-READ_NEXT: Quadratic-profile counterexample and added ARE4 transport identity.
+SUMMARY: CHECKED ARE: adaptive Gaussian chain rule, exact mass-ray convexity obstruction, and physical radius-gradient cancellation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; shrinking radius does not preserve the fixed-radius Fisher sign.
+READ_NEXT: Two-atom calculation and repaired first-moment/flux scope.
 
 FILE: completed_current_rigidity_audit_20261025.md
 SOURCE_HASH: d6db553201c3a44d4243d4f0e49c50cfff341f61
@@ -2451,16 +2451,16 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen4dbd7e759845b0249ad6e667d6fd61aacbfc537
 READ_NEXT: Exact omission of the killing jump and finite-moment extension.
 
 FILE: adaptive_pair_collision_20261025.md
-SOURCE_HASH: 0d5a7118bb3503df949ff6701e0022558b1fbf94
-SUMMARY: CHECKED APC1–4: bounded adaptive coherence pays a superlinear projected-density source; one explicit signed-transport premise would complete d1 PO and Holder.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: AT is UNPROVED; pointwise transport is not bounded and Gaussian convexity fails. All-order first-large-jump-killed reference law is explicit.
-READ_NEXT: Complete collision certificate, exact transport, and conditional restart bridge.
+SOURCE_HASH: 9472764abb5b3d429b72503a782d74683d20b777
+SUMMARY: CHECKED APC1–4: adaptive coherence pays a superlinear density source; AT_theta for any one structural positive theta would complete d1 PO and Holder.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: AT_theta is UNPROVED; theta may depend on ellipticity, and the maximal exponent is only illustrative.
+READ_NEXT: Exact signed transport premise and conditional segment-renewal bridge.
 
 FILE: adaptive_pair_collision_audit_20261025.md
-SOURCE_HASH: c83bbb87663dbcd5cea2cd0784f74ff006bd862c
-SUMMARY: Root whole NO_GAP_FOUND for APC1–3 and the enlarged conditional APC4, with overlapping derivation provenance disclosed.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen0d5a7118bb3503df949ff6701e0022558b1fbf94; AT remains unproved.
-READ_NEXT: Cemetery convention, pressure budget, signs, and conditional segment renewal.
+SOURCE_HASH: 2d08db8c74efaf457432595c0b4123cf4286a196
+SUMMARY: Root whole NO_GAP_FOUND for APC1–4, including the weaker contrast-dependent AT_theta formulation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen9472764abb5b3d429b72503a782d74683d20b777; shared derivation disclosed, full target unresolved.
+READ_NEXT: Cemetery convention, pressure budget, all transport signs and conditional exponents.
 
 FILE: completed_cubic_dispersion_20261025.md
 SOURCE_HASH: 5e30f3a131e1413eeda92c316a3123d5cbcaed55
@@ -2542,9 +2542,9 @@ READ_NEXT: Fixed-threshold transport and nonzero posterior circulation.
 
 FILE: normalized_transport_spike_20261025.md
 SOURCE_HASH: 2afdd57a9f41690558fd5aa6a0ac41bba9949a0e
-SUMMARY: Author-checked NTS: three velocity groups with bounded mass and pressure give arbitrarily large instantaneous adaptive transport of either sign.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only a pointwise-in-time obstruction; it does not refute the signed integrated AT premise.
-READ_NEXT: Constant admissible kernel and smoothing-preserved spike.
+SUMMARY: CHECKED NTS: smooth three-velocity laws have arbitrarily large instantaneous adaptive transport of either sign at bounded pressure.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; this does not refute the signed time-integrated AT_theta premise.
+READ_NEXT: Actual constant kernel, real-line realization and smoothing-preserved spike.
 
 FILE: localized_pair_potential_audit_20261025.md
 SOURCE_HASH: 3a9fd911af04ba9e8e0f2c61ad3a12d6c6ac7fd2
@@ -2554,15 +2554,15 @@ READ_NEXT: Off-diagonal jump estimate and distinction from law-normalized tests.
 
 FILE: spatial_legendre_receiver_gap_20261025.md
 SOURCE_HASH: 0bddb9445689d0e905ad653a3fd5798300a6ca6a
-SUMMARY: Author-checked SLR: spatial Legendre contact gives a nonnegative actual-kernel receiver gap, exact finite-jump Bregman decomposition and local Schur complement.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Coefficient-weighted Jacobian absorption and nonsmooth normal-image transfer remain open; whole audit underway.
-READ_NEXT: Retained radial dependence and failure of naive weighted integration.
+SUMMARY: CHECKED SLR: exact spatial Legendre receiver loss, finite-jump Bregman decomposition and Schur-complement energy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; coefficient-weighted cofactor absorption and nonsmooth transfer remain unproved.
+READ_NEXT: Given-kernel contact identity and explicit limitations.
 
 FILE: critical_rank_diffusion_probe_20261025.md
 SOURCE_HASH: 261545e62674ce8d77a688c9b4dd83490fad67da
-SUMMARY: Author-checked diffusion-limit probe: an explicit logarithmic angular barrier class loses its crossing sign at large contrast.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Outside target sigma<2; neither critical trace failure nor a target counterexample.
-READ_NEXT: One-switch ODE calculation and exact scope of the obstruction.
+SUMMARY: CHECKED CRD: an exact one-switch diffusion-limit calculation obstructs the specified homogeneous logarithmic crossing barrier at high contrast.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; sigma2 is outside the target, and neither critical trace nor Holder failure follows.
+READ_NEXT: Analytic jump-constant asymptotics; numerics are not the proof.
 
 FILE: singular_current_branch_probe_20261025.md
 SOURCE_HASH: bcf85f31430372b6532b7024f2d9e716460b7499
@@ -2572,6 +2572,234 @@ READ_NEXT: Exact source measures and monotone difference bound.
 
 FILE: singular_hessian_ma_obstruction_20261025.md
 SOURCE_HASH: e108ff7dd988525712194acd2aad19de056af350
-SUMMARY: Author-checked SHM: an entirely singular convex Hessian can overlap its Monge–Ampere measure, even after a bounded-velocity shear.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Geometric shortcut refuted; example has ridge atoms and is not an actual positive-noise law. Nonatomic/Cantor refinement remains open.
-READ_NEXT: Dyadic tangent-envelope construction and exact overlap.
+SUMMARY: CHECKED SHM: entirely singular convex Hessians may overlap their Monge–Ampere measure, with bounded local velocity after shear.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Two separately preserved reviews; ridge-atomic example, no actual-law counterexample. CHM/CHK supply stronger local geometric obstructions.
+READ_NEXT: Dyadic envelope and exact shared measure.
+
+FILE: adaptive_exponent_comparison_20261025.md
+SOURCE_HASH: ef0f30fca057a4a9a5537b1be5da9262b34065dc
+SUMMARY: Author-checked AEC: actual pressure bounds make coherence entropies Lipschitz in the adaptive exponent in integrated time.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Does not control the separate signed transport or collision derivatives; AT_theta remains open.
+READ_NEXT: Exponent derivative and exact non-implication.
+
+FILE: many_copy_log_spread_20261025.md
+SOURCE_HASH: d215f17d5a2ab14e4aa4fe0927ea0865eb0db749
+SUMMARY: CHECKED MLS: sufficiently many single-block velocity noises give a uniformly positive logarithmic spread generator in every dimension and stable order.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root whole review; local rank rearrangements, outlier removal and logarithmic endpoints remain unpaid.
+READ_NEXT: Finite bad-block count and integrable negative logarithmic increment.
+
+FILE: many_copy_fractional_spread_20261025.md
+SOURCE_HASH: 9fb26c31feb96c02725feda081ff5aae1e3e4da0
+SUMMARY: CHECKED MFS: any inverse power below1 has a positive negative-potential generator for many blocks, giving a moment-free terminal inverse-spread bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root whole review; full fixed-coordinate actual process only, not a rank-selected block without its face terms.
+READ_NEXT: Good-angle Taylor bound, integrable collapse singularity and terminal ODE.
+
+FILE: many_copy_kinetic_log_radius_20261025.md
+SOURCE_HASH: 71d35fb2d70e86a4dc66330d71214f1d84897824
+SUMMARY: CHECKED KLR: an implicit kinetic radius has positive full transport-plus-jump logarithmic generator for many copies, all d and all orders.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate whole review; pointwise barrier, not projected density regularity or a rank-selection theorem.
+READ_NEXT: Implicit derivatives, angular composition and bad-block integral.
+
+FILE: many_copy_kinetic_log_signed_20261025.md
+SOURCE_HASH: 65d95b4e07ab47168283d2e1c898eb79aba8719a
+SUMMARY: CHECKED MKL: an explicit kinetic radius gives the all-dimensional full-generator sign and positive-power actual-law consequences.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate whole review; fixed-block endpoint and moment scope retained, spatial grouping remains open.
+READ_NEXT: Three-range negative-jump bound, transport absorption and positive powers.
+
+FILE: multidimensional_projected_energy_20261025.md
+SOURCE_HASH: c8f1de5772f887b6c9055f3a6bb724a530874dc1
+SUMMARY: CHECKED MPE: the audited pair-energy mechanism extends to every direction and all d, yielding positive spatial and spacetime Riesz energies.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root whole review; energy permits singular continuous measures and does not prove d2/d3 or any target case.
+READ_NEXT: Projected kernel/compensation and inherited stopping.
+
+FILE: spacetime_energy_consequence_20261025.md
+SOURCE_HASH: 910cfde18b64633ee688fe8cd6962f9b09be7b7f
+SUMMARY: CHECKED SEC: spatial pair energy implies spacetime Riesz order1+alpha and averaged L2 densities of fixed-slope projections.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root whole review; no every-slope L2 bound or arbitrary-set projected occupation estimate.
+READ_NEXT: Fourier/Plancherel proof and exact slope averaging.
+
+FILE: logarithmic_conditional_coherence_20261025.md
+SOURCE_HASH: 4bb8be519bf349527f982b24207e02688b833159
+SUMMARY: Author-checked LCC: fixed-spatial-scale dyadic core tests yield logarithmic posterior-coherence coercivity with exact constant-core cancellation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The transport cost retains delta^-1 and smoothing cannot vary inside the unproved summation.
+READ_NEXT: Actual pair generator and critical dispersion remainder.
+
+FILE: free_transport_resolvent_tradeoff_20261025.md
+SOURCE_HASH: becd622de28f7403caa4d1942c2932259a1303d2
+SUMMARY: CHECKED FRT: bounded transport averaging loses the monokinetic density coercivity; singular averaging weights retain a weaker power but lose bounded transport variation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; exact corrector tradeoff, not an AT or target counterexample.
+READ_NEXT: Positive smoothing, receiver mass and distinct bounded large-jump contribution.
+
+FILE: gaussian_moment_entropy_signed_20261025.md
+SOURCE_HASH: 212afd9888c6dbc2e5a824e18e0809621522a75c
+SUMMARY: CHECKED GMS: convex moment entropy has exact Gaussian Fisher and physical compression cancellation; sixth moments close a signed inequality.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; genuinely non-killed bounded-jump reference, finite-entropy/boundary scope, and unresolved zero-smoothing trace.
+READ_NEXT: Third-moment flux and density3/2 interface.
+
+FILE: cantor_hessian_ma_obstruction_20261025.md
+SOURCE_HASH: 55183b3941d306038ce4206dc453baaab66f7215
+SUMMARY: CHECKED CHM: a C1 convex potential with entirely singular Hessian and atomless spatial slices can still share mass with its Monge–Ampere measure.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; generic geometry only, not an actual positive-kernel kinetic law.
+READ_NEXT: Singular convex extensions, distinct slopes, Cantor convolution and shared component.
+
+FILE: cantor_hessian_kinetic_cone_20261025.md
+SOURCE_HASH: c820e199b0ed2478648212cb974620bea086e6f8
+SUMMARY: CHECKED CHK: the Cantor Hessian/Monge–Ampere obstruction persists in a bounded local kinetic moment cone with fourth moments.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; local moment geometry does not satisfy or refute the full nonlinear score equations or target.
+READ_NEXT: Regular-value recursion, all ridge tangencies, shear and exact scope.
+
+FILE: adaptive_radius_entropy_audit_20261025.md
+SOURCE_HASH: fe365309563ce77cb4b3e5f4e2d29e55c4bffc0a
+SUMMARY: Whole separate NO_GAP_FOUND for ARE1–4, with mass-ray/ARE4 collaboration disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: cantor_hessian_kinetic_cone_audit_fresh_20261025.md
+SOURCE_HASH: 8e25e27f7df02b87b1578ad9ee1314da4bf3389d
+SUMMARY: Whole separate NO_GAP_FOUND for repaired CHK local bounded-cone extension.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: cantor_hessian_ma_audit_fresh_20261025.md
+SOURCE_HASH: 0e0488e7655bc2c84b70d2229be2b172d10ad53a
+SUMMARY: Whole separate NO_GAP_FOUND for CHM C1 Cantor-Hessian obstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: critical_rank_diffusion_audit_20261025.md
+SOURCE_HASH: b9a70da15c61fc4f0bcba1d2758b7d499df5a52c
+SUMMARY: Whole separate NO_GAP_FOUND for the exact outside-target diffusion barrier obstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: free_transport_resolvent_tradeoff_audit_20261025.md
+SOURCE_HASH: 0b2bb126dadb1aaed445f233893c0ad98c5fb517
+SUMMARY: Whole separate NO_GAP_FOUND for repaired FRT and its precise averaging tradeoff.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: gaussian_moment_entropy_signed_audit_20261025.md
+SOURCE_HASH: e2c1840aa88fa4b46dff39c68d1c4105bb0fb507
+SUMMARY: Whole separate NO_GAP_FOUND for GMS moment entropy and signed Fisher inequality.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: many_copy_fractional_spread_audit_20261025.md
+SOURCE_HASH: 2ec740ab85b03abac2f96259889dd59a9585f0da
+SUMMARY: Root whole NO_GAP_FOUND for MFS pointwise barrier and moment-free fixed-block terminal ODE.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: many_copy_log_spread_audit_20261025.md
+SOURCE_HASH: 8b93464efa4adb10cec34a37c26f6a8d3092f273
+SUMMARY: Root whole NO_GAP_FOUND for all-dimensional MLS positive log-spread generator.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: many_copy_kinetic_radius_audit_signed_20261025.md
+SOURCE_HASH: b688e13123d393c90398bc8f8f73cde5877d8ecb
+SUMMARY: Whole separate NO_GAP_FOUND for the implicit kinetic log-radius barrier.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: many_copy_kinetic_log_signed_audit_20261025.md
+SOURCE_HASH: f6c729ab0831303468913bd4c1d05e7266a2ea53
+SUMMARY: Whole separate NO_GAP_FOUND for the explicit kinetic log-radius barrier and scoped power consequences.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: normalized_transport_spike_audit_20261025.md
+SOURCE_HASH: b42e349947993249890a789a957f1d181f54da99
+SUMMARY: Whole separate NO_GAP_FOUND for the instantaneous transport-spike obstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: projected_energy_extensions_audit_20261025.md
+SOURCE_HASH: 75a94bd3f7ab69caa792508550c10f733079e143
+SUMMARY: Root whole NO_GAP_FOUND for SEC spacetime energy and MPE all-dimensional projection transfer.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: singular_hessian_ma_audit_20261025.md
+SOURCE_HASH: fd8279d4ab79b93a71e98e1379ae4791152d7941
+SUMMARY: Fresh-worker whole NO_GAP_FOUND for SHM, preserved separately with its derivation provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: singular_hessian_ma_audit_signed_20261025.md
+SOURCE_HASH: a4e4511c65290a1675b1ae6e20fda53164afffa3
+SUMMARY: Signed-flux whole NO_GAP_FOUND for SHM, preserved as a separate review with atomic-slice limitation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: spatial_legendre_receiver_gap_audit_20261025.md
+SOURCE_HASH: 8d585735b3928e8c38d066d5d43693c0df6965a8
+SUMMARY: Whole separate NO_GAP_FOUND for SLR receiver gap and Schur-complement identities.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the frozen auxiliary scope is checked; no complete target candidate is asserted.
+READ_NEXT: Candidate hash, provenance, corrections and limitations in the review.
+
+FILE: cold_rank_crossing_expansion_20261025.md
+SOURCE_HASH: e912ed246955f254af977ab36649a0494f7029a5
+SUMMARY: Author-checked rank crossing: a boundary swap expands group means and two cold post-crossing groups separate with quantitative probability.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: One-block drops, replacement particles and integrated rank flux remain unpaid.
+READ_NEXT: Complete frozen statement and exact remaining interface.
+
+FILE: conditional_inverse_spread_entropy_20261025.md
+SOURCE_HASH: 47dab0b88129ba018f7b23f598ac479987340062
+SUMMARY: CHECKED CIE: positive Gaussian mixture proves convex inverse-spread entropy, favorable heat/collision signs and conditional pressure coercivity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root whole review; physical transport, entropy endpoints and zero-smoothing trace remain open.
+READ_NEXT: Complete frozen statement and exact remaining interface.
+
+FILE: conditional_inverse_spread_entropy_audit_20261025.md
+SOURCE_HASH: a9cb3992369e00066f5d5b565370e6c64b44eb89
+SUMMARY: Root whole NO_GAP_FOUND for CIE1–3 at47dab0b88129ba018f7b23f598ac479987340062.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Shared density extension disclosed; finite-variance premise not assigned to full stable laws.
+READ_NEXT: Complete frozen statement and exact remaining interface.
+
+FILE: conditional_inverse_spread_next_interface_20261025.md
+SOURCE_HASH: d11a9f02c18fba685023b1ee9ef182f57272642c
+SUMMARY: Author-checked featurewise physical transport identity and convex Fisher/relative-flux split for CIE.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Integrated flux cost, admissible boundary removal and zero-smoothing trace are unproved.
+READ_NEXT: Complete frozen statement and exact remaining interface.
+
+FILE: controlled_log_spread_entropy_20261025.md
+SOURCE_HASH: 14c3fdace2de7e16432da94185ece80476acf020
+SUMMARY: CHECKED CLE: finite-entropy Doob tilts preserve a quantitative many-copy spread generator modulo the explicit entropy rate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; conditional stopped endpoints and rank reselection remain separate obligations.
+READ_NEXT: Complete frozen statement and exact remaining interface.
+
+FILE: controlled_log_spread_entropy_audit_20261025.md
+SOURCE_HASH: f0af59cc0231c7d60e64e6c76f62a551b573ff75
+SUMMARY: Whole NO_GAP_FOUND for CLE1–4 at14c3fdace2de7e16432da94185ece80476acf020.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Two-sided exponential remainder, tilted drift and conditional Dynkin scope reconstructed.
+READ_NEXT: Complete frozen statement and exact remaining interface.
+
+FILE: many_copy_inverse_spread_audit_20261025.md
+SOURCE_HASH: 7e27fdd92bc61be02bf2d075410dcc7afb23ddf5
+SUMMARY: Whole NO_GAP_FOUND for MIS1–3 at00e47c80172e9eecdcae32c0cd429446c9d24b56.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Overlapping derivation disclosed; positive log endpoints and rank rearrangements remain unpaid.
+READ_NEXT: Complete frozen statement and exact remaining interface.
+
+FILE: many_copy_inverse_spread_smoothing_20261025.md
+SOURCE_HASH: 00e47c80172e9eecdcae32c0cd429446c9d24b56
+SUMMARY: CHECKED MIS: short overlapping derivation of MFS terminal inverse moments, plus fixed future-label negative-log endpoint payment by entropy duality.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full stable fixed populations at positive age; no changing-rank or killed-law conclusion.
+READ_NEXT: Complete frozen statement and exact remaining interface.
+
+FILE: many_copy_kinetic_inverse_signed_20261025.md
+SOURCE_HASH: 3d75336bf365217b05042c0ec234aefd80aa97e4
+SUMMARY: Author-checked MKI: small inverse power of full kinetic radius has favorable full-generator sign; terminal estimate overlaps MFS.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate review status must be read from the frozen audit if present; no rank-selected consequence.
+READ_NEXT: Complete frozen statement and exact remaining interface.
+
+FILE: nonlinear_transport_envelope_probe_20261025.md
+SOURCE_HASH: ea1f008d6958bcbaf261a11f89b13e9d666e1b42
+SUMMARY: Author-checked NTE: nonlinear free-transport supremum has bounded upper transport derivative and monokinetic collision coercivity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: General active-shear collision control and localization are open; spectator issue is diagnostic only.
+READ_NEXT: Complete frozen statement and exact remaining interface.
+
+FILE: continuation_report_20261025_6h.md
+SOURCE_HASH: 7cce2f6cf15b505fe93112625f24bb1906d8cff4
+SUMMARY: Concise outcome and restart map: exact target unresolved, strongest many-copy mechanism and signed-transport gap explained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary checks are not a full-target audit.
+READ_NEXT: Many-copy sources and APC4.
