@@ -60,21 +60,30 @@ uses only two copies and gives projected L log L under its signed transport
 premise, which would already suffice. Both retain an unpaid physical-time
 weighted Fisher term; neither is a completed occupation theorem.
 
-The new [tail transport coupling](tail_transport_coupling_20261025b.md)
-gives arbitrary inverse powers for sufficiently many simultaneous copies.
-The reviewed [linear-baseline bridge](linear_tail_baseline_bridge_20261025b.md)
-constructs actual measurable-coefficient approximants with correct classical
-test limits. [Convex tangent transfer](convex_tail_transfer_20261025b.md),
-currently under whole review, transfers the stronger collision bound to the
-original law after iid posterior averaging. It is not the refuted pointwise
-independent-coordinate inequality.
+The reviewed [directional tail coupling](tail_transport_all_dimensions_20261025b.md)
+and convex tangent transfer now work in every dimension: sufficiently many
+copies give arbitrary inverse-spread powers after averaging the original
+posterior law. [Actual directional approximants](linear_tail_all_dimensions_20261025b.md)
+retain full stable bounds, essential-source admissibility, and classical-test
+consistency. The reviewed [global phase-area barrier](global_phase_area_barrier_20261025b.md)
+removes the earlier spatial-span stopping condition and gives terminal
+inverse-area bounds from arbitrary starts. These remain fixed-population
+estimates and do not imply density integrability.
 
-**Next concrete action:** control the signed transport integral using actual
-time evolution. A [critical quantile endpoint](quantile_secant_endpoint_20261025b.md)
-removes a previous endpoint divergence, while retaining signed secant and
-collision costs. A separate [solution-specific overlap reduction](extremal_solution_occupation_overlap_20261025b.md)
-uses near-extremal backward energy; its required overlap lower bound is open.
-Current review scopes are recorded in SUMMARY.md.
+**Next concrete action:** control signed physical transport. The reviewed
+[critical quantile endpoint](quantile_secant_endpoint_20261025b.md),
+[exponential row bound](secant_row_exponential_budget_20261025b.md), and
+[spread-gradient estimate](critical_spread_gradient_budget_20261025b.md)
+now pay specified mixed-population collision costs. A compensating spatial
+primitive with the correct transport is still missing. The new
+[compression-cancelled entropy](compression_cancelled_spread_entropy_20261025b.md)
+removes the mean compression term but retains centered-posterior circulation.
+
+The alternative [solution-specific overlap reduction](extremal_solution_occupation_overlap_20261025b.md)
+and [finite reset extension](finite_reset_extremal_control_20261025b.md)
+are reviewed. They retain near-extremal energy under legitimate added resets;
+a uniform positive projected overlap remains unproved. Review scope and
+frozen sources are recorded in SUMMARY.md.
 
 ## Parked approaches
 

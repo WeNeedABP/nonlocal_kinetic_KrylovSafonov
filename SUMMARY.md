@@ -9,7 +9,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 26b69e147c282b4b4f86b29d1e49bb57c21eacc4
+SOURCE_HASH: 1816767895b46689548ffc42d6e108d605a5a424
 SUMMARY: Current four-hour continuation, exact target preserved; FRS/NCO reviewed and BCS completed with separate audit.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed deadline 2026-10-25T22:35:03Z; full target unresolved.
 READ_NEXT: Current progress and next action.
@@ -393,7 +393,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: 4aceebf054ba1de5dfb4551eda3517909ade8f94
+SOURCE_HASH: 8625f0a188317419b148ac18a50c810535b74587
 SUMMARY: Current concise overview of the exact unresolved target, supported subclass results, new FRS/BCS mechanisms and the signed transport bottleneck.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: No full-target theorem; reviewed auxiliary results retain all conditions.
 READ_NEXT: BCS signed transport and FRS spatial selection.
@@ -2805,7 +2805,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary checks are not a full-target audit.
 READ_NEXT: Many-copy sources and APC4.
 
 FILE: execution_window_20261025_4h.md
-SOURCE_HASH: a11757cb7ed4ca2a6899979ebc7248f87c3a7745
+SOURCE_HASH: dd13838b1ef2ead5be28f195c4b3e425cdb037d0
 SUMMARY: Observed new research window and actual milestones, beginning 18:35:03Z on 25 October 2026.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Window remains active; no background continuation promised.
 READ_NEXT: Latest actual milestone.
@@ -3231,13 +3231,13 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the e
 READ_NEXT: Complete source and associated review/report before relying on the result.
 
 FILE: extremal_solution_occupation_overlap_20261025b.md
-SOURCE_HASH: c3d92dee15210f3f721dec7048e7e074bab3b765
+SOURCE_HASH: 703ee5648a5b10bf8878f76bc713ce770a99260a
 SUMMARY: CONDITIONAL ESO: near-extremal backward Dynkin energy bounds the common part of projected occupations. Synthesizes prior fiber/contact methods; positive overlap and stated actual-law interface remain premises.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
 READ_NEXT: Complete source and associated review/report before relying on the result.
 
 FILE: extremal_solution_occupation_overlap_audit_20261025b.md
-SOURCE_HASH: 856ed8e773fc844884655855968f841799f4d4c9
+SOURCE_HASH: 91a252a41eb66335bbe4a7f5d515b8118942fd14
 SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
 READ_NEXT: Complete source and associated review/report before relying on the result.
@@ -3249,7 +3249,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the e
 READ_NEXT: Complete source and associated review/report before relying on the result.
 
 FILE: fixed_initial_forward_concentration_audit_20261025b.md
-SOURCE_HASH: 8b7e7e6c1d81ac0fe0d285b6a1ac736db6229bf6
+SOURCE_HASH: 6f3ca9fb2e57304a8727089826278aefba567c02
 SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
 READ_NEXT: Complete source and associated review/report before relying on the result.
@@ -3367,3 +3367,129 @@ SOURCE_HASH: 2c6442470f557de148f167a9cbfbdabf93ec872c
 SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
 READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: check_phase_area_barrier_20261025b.py
+SOURCE_HASH: 6b4de014a92821a4edf582575eadb8db30cd758e
+SUMMARY: Reproducible exact algebra check or its material output; supplementary evidence, not a replacement for the written proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: compression_cancelled_spread_entropy_20261025b.md
+SOURCE_HASH: 27e85517ab3639f527aae58a78bfad4469d46634
+SUMMARY: CHECKED CSE: sublinear mass degree cancels mean compression, moment-paid endpoints and positive original collision yield conditional density power. Centered-posterior circulation and regularized transport passage remain open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: compression_cancelled_spread_entropy_audit_20261025b.md
+SOURCE_HASH: 0d4fe061667c6043a869b13b7072cb65c8ec2496
+SUMMARY: Separate whole auxiliary review with frozen source hashes and explicit limitations; not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: critical_pair_common_clock_audit_20261025b.md
+SOURCE_HASH: 30f729933ff5e195a45101918833b56b9069617a
+SUMMARY: Separate whole auxiliary review with frozen source hashes and explicit limitations; not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: critical_spread_gradient_budget_20261025b.md
+SOURCE_HASH: f76c2bd1fa4ae7db4f19f6b78f24730be109136c
+SUMMARY: CHECKED CSG: absolute critical N-copy gradient collision cost is bounded by C/R_N; exact grouped-product transport retains an internal circulation defect.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: critical_spread_gradient_budget_audit_20261025b.md
+SOURCE_HASH: cb262ad33750e22cfa8935c260ef27cc27612356
+SUMMARY: Separate whole auxiliary review with frozen source hashes and explicit limitations; not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: density_free_reset_observability_20261025b.md
+SOURCE_HASH: 7e1cfab1f78c4a24d03bd9df8197b2976a72d2ec
+SUMMARY: AUTHOR-CHECKED DFR: finite-Poisson covariance gives density-free reset label energy and an explicit conditional observability interface for actual infinite-baseline laws; structural observability remains unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: finite_reset_extremal_control_20261025b.md
+SOURCE_HASH: 5e7d758ef83ce3e1565f6b862e2028f02dd31c29
+SUMMARY: CHECKED FRE: finite added velocity resets preserve near-extremal gaps and small actual-law energy by likelihood plus a favorable reset sign; residual small jumps remain and positive projected overlap is unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: finite_reset_extremal_control_audit_20261025b.md
+SOURCE_HASH: 4cb14d8b649de5351bd12984ef593f27debd4fd2
+SUMMARY: Separate whole auxiliary review with frozen source hashes and explicit limitations; not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: global_phase_area_barrier_20261025b.md
+SOURCE_HASH: 1aaa2706ac10b9120878b42fcd16ebc6d07c99fb
+SUMMARY: CHECKED GPA: backward Gram regularizer yields arbitrary terminal inverse phase-area powers from arbitrary starts without a lower spatial-span stop; convex Gaussian perspective transfers to iid samples of actual marginal laws. No density integrability follows.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: global_phase_area_barrier_audit_20261025b.md
+SOURCE_HASH: 8a7cd8ec7c41b25984ab56ea30c668c27a41c14d
+SUMMARY: Separate whole auxiliary review with frozen source hashes and explicit limitations; not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: linear_tail_all_dimensions_20261025b.md
+SOURCE_HASH: cf326d07f7142ba1774f7650de70aa2f9098cf60
+SUMMARY: CHECKED LTA: actual all-dimensional linear small-clock approximants retain uniform stable bounds, compact classical-test consistency, source AC and the exterior null-receiver check. No projected UI.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: linear_tail_all_dimensions_audit_20261025b.md
+SOURCE_HASH: 4943fff89db286b0d8183e5e94c08ddc4d81f2ae
+SUMMARY: Separate whole auxiliary review with frozen source hashes and explicit limitations; not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: mass_hilbert_spread_primitive_20261025b.md
+SOURCE_HASH: 8ac3550ee19799310b5ffb92ccb63ef973ebe776
+SUMMARY: AUTHOR-CHECKED MHP: concrete mass-Hilbert primitive with bounded endpoints for1<sigma<2 and collision paid by whole-many-copy inverse spread. Full signed transport, killing and moving endpoints remain open; separate review active.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: phase_area_barrier_exact_output_20261025b.json
+SOURCE_HASH: 9fe485e41bc9103b307270c229af5d685d824f6a
+SUMMARY: Reproducible exact algebra check or its material output; supplementary evidence, not a replacement for the written proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: secant_row_exponential_budget_20261025b.md
+SOURCE_HASH: 2b9fb9bd69e49b34526f83cd1d95281696cc6c79
+SUMMARY: CHECKED SRE: exponential quantile-row bound and Gaussian mixed-posterior Young comparison yield h-small higher-spread collision budgets. No compensating transport primitive is constructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: secant_row_exponential_budget_audit_20261025b.md
+SOURCE_HASH: 377697dd17292987bd4f874e4ff637cf81b803c8
+SUMMARY: Separate whole auxiliary review with frozen source hashes and explicit limitations; not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: sublinear_mass_secant_bounds_20261025b.md
+SOURCE_HASH: 6f5aa7c1861bda4dab449cbb15fdc6551caec18e
+SUMMARY: CHECKED SMS: moment-paid secant endpoints and row Lp bounds at gamma=1+kappa, with explicit kappa p<2/3 threshold and intrinsic cell variation. Signed transport remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: sublinear_mass_secant_bounds_audit_20261025b.md
+SOURCE_HASH: 7520689b9e160c801d4641e287edf711283bd363
+SUMMARY: Separate whole auxiliary review with frozen source hashes and explicit limitations; not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: tail_transport_all_dimensions_20261025b.md
+SOURCE_HASH: 69f57b0ac0ef63265a2586f4d12610e953d899ff
+SUMMARY: CHECKED TAD: frozen-direction scalar tail maps extend arbitrary inverse-spread powers and original iid-averaged convex transfer to every dimension, without angular regularity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.
+
+FILE: tail_transport_all_dimensions_audit_20261025b.md
+SOURCE_HASH: e6cd2b51d3a641572f9ee5d61f1319c42ddb978e
+SUMMARY: Separate whole auxiliary review with frozen source hashes and explicit limitations; not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
+READ_NEXT: Complete source and associated frozen review.

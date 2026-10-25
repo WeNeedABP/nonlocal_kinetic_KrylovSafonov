@@ -114,3 +114,11 @@ Consequently a uniform positive lower overlap bound c_* for suitable backward co
 ## What this excludes as a shortcut
 
 Small martingale energy cannot by itself be fed into CR1. The available bound is integrated against the two specific projected occupations. It does not control a calibrated curve, a codimension-one meeting time, or a supremum over the receiving base. Also weak proximity of the two projected measures does not give their common mass: alternating disjoint fine grids give mutually singular probabilities with arbitrarily small weak distance. Thus neither path continuity nor weak convergence alone completes ESO4's missing lower-overlap step.
+
+## Existing-source provenance and interface qualifications
+
+This note is a solution-specific synthesis, not a claim that its component energy or fiber-Poincare mechanisms are new. The author read RV3 in `relative_variance.md` (frozen blob `854be8fe588980b148089e34f8250469fbaabb62`), which already proves source-measure velocity-fiber Poincare without a density bound; `causal_dynamic_gap_energy_20261025.md` (blob `25d80ad08c1ce3ecc6f274ff9daf0414e95f1933`), which proves actual-path maximal defect, square-jump energy and receiving-hazard estimates; and `fiber_contact_upgrade_20261025.md` (blob `4082553df2d24a8f364a9d041cf0308f36b2fc66`), whose audited contact-fiber estimate retains a bounded transport derivative and the additive velocity-penalty error. None supplies ESO4's projected overlap lower bound. ESO makes the near-extremal original-solution reduction and its singular-measure overlap algebra explicit.
+
+The Gamma integrability sentence in ESO1 uses the usual Levy second-moment and separated-tail integrability, supplied in particular by the target/LTB upper stable bound. A lower stable bound alone does not imply that analytic fact. Once the displayed Dynkin interface is available, the numerical energy-to-overlap estimate only uses that interface, the bounded drift and the lower bound.
+
+Also occupation absolute continuity is not by itself terminal absolute continuity at every stopping time. The bounded receiving representative and stopped Dynkin formulas are hypotheses of ESO1; in an actual comparison construction the exit-jump values require its usual Levy-system/null-receiver check. No arbitrary-stopping terminal absolute-continuity theorem is inferred here.

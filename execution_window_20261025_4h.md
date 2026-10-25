@@ -16,3 +16,7 @@ Further milestones below record actual observations, not estimated active-work t
 - 19:21 UTC: root completed whole auxiliary review of critical two-copy logarithmic entropy (CPL), no gap found in its conditional scope. Tail transport coupling and actual linear-baseline repair have separate whole reviews; random-clock covariance/Palm estimates also reviewed. The correlated projected entropy/transport step remains open.
 
 - 19:35 UTC: new collision-side convex tangent transfer and critical q=1 quantile endpoint written; whole reviews active. Completed clock, area, information and forward-obstruction reviews prepared for a second persistence milestone. Target remains unresolved and research continues.
+
+- 19:40:35Z: second milestone pushed and main independently verified at 764d645d7ff74f5f6c7431597f0598353097c4cc (tree 4484dc4e0a5d4274e77632b0334fd9305b26a8f5). Snapshot contains 79 text and 18 material binary research files, preserving the prior base tree. Later audit/provenance updates remain local for the next milestone.
+
+- 2026-10-25T20:00:01+00:00: all-dimensional TAD/LTA and global GPA whole reviews completed without a gap in their stated auxiliary scopes. CSE, SRE, CSG, ESO and FRE also reviewed; signed transport and positive projected overlap remain open. Third persistence milestone being prepared while research continues.

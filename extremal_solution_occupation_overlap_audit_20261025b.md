@@ -109,3 +109,11 @@ which has ESO4.2's claimed form. Neither density replacement nor coupling of the
 A lower bound (c_*>0\) would contradict this estimate when each of \(\epsilon\) and \(\eta T\) is smaller than \(c_*/[2C(1+T)]\). That is the correct conditional oscillation-reduction implication. The lower bound is not proved by this calculation. Small total stopping mass, singular supports or weakly close but disjoint measures remain possible unless separately excluded.
 
 ISSUES_AND_LIMITS: no material gap found. Preserve the Lévy-integrability qualification, the bounded receiving/stopped-Dynkin interface, the changed approximating ellipticity constants, and the distinction between all-dimensional conditional algebra and the available scalar actual-law construction. Weak convergence, path continuity and occupation-weighted flatness alone do not supply the missing positive common mass or the uniform-fiber hypothesis of the cited rigidity lemma.
+
+## Final-version freshness revalidation
+
+Final candidate: Git blob `703ee5648a5b10bf8878f76bc713ce770a99260a`, SHA-256 `3a6a7d81e65218d6cdbe0b2ddb8bdadd7d011490c0776232ab430cfe52b1c2ff`.
+
+The author appended one provenance/interface section. The reviewer read it completely and verified an exact append-only change: removing the appendix and restoring the original terminal newline recovers Git blob `c3d92dee15210f3f721dec7048e7e074bab3b765`. All ESO1–ESO4 statements and proof bytes are therefore unchanged.
+
+The appendix accurately distinguishes the prior energy/fiber mechanisms from ESO's synthesis, specifies the Lévy-integrability input to the square energy, and explicitly avoids inferring arbitrary-stopping terminal absolute continuity from occupation absolute continuity. These are the qualifications already retained in this audit. **NO_GAP_FOUND** covers the final candidate at the stated conditional scope; the positive projected-overlap premise remains unproved.

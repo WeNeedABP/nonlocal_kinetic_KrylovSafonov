@@ -1,0 +1,55 @@
+{
+  "scope": "Exact rational algebra checks; proof remains in GPA1-GPA3",
+  "all_checks": "PASS",
+  "records": [
+    {
+      "a0": "5/4",
+      "sigma": "8/5",
+      "det_C_at_h1": "256/5265",
+      "vertical_inverse": "9/2",
+      "lyapunov_and_backward_sign": "PASS"
+    },
+    {
+      "a0": "3/2",
+      "sigma": "4/3",
+      "det_C_at_h1": "16/525",
+      "vertical_inverse": "5",
+      "lyapunov_and_backward_sign": "PASS"
+    },
+    {
+      "a0": "2",
+      "sigma": "1",
+      "det_C_at_h1": "1/72",
+      "vertical_inverse": "6",
+      "lyapunov_and_backward_sign": "PASS"
+    },
+    {
+      "a0": "3",
+      "sigma": "2/3",
+      "det_C_at_h1": "1/240",
+      "vertical_inverse": "8",
+      "lyapunov_and_backward_sign": "PASS"
+    },
+    {
+      "a0": "4",
+      "sigma": "1/2",
+      "det_C_at_h1": "1/600",
+      "vertical_inverse": "10",
+      "lyapunov_and_backward_sign": "PASS"
+    },
+    {
+      "a0": "17/3",
+      "sigma": "6/17",
+      "det_C_at_h1": "81/156400",
+      "vertical_inverse": "40/3",
+      "lyapunov_and_backward_sign": "PASS"
+    },
+    {
+      "centered_configuration": "d=2,N=5",
+      "completed_square_Z": "13123/5",
+      "trace_QD": "155917/3600",
+      "lower_trace_bound": 3,
+      "completion_and_directional_trace": "PASS"
+    }
+  ]
+}

@@ -72,3 +72,11 @@ SCOPE_LIMITS: this is a receiving-law obstruction in velocity/full phase. It nei
 MOST_FRAGILE_STEP_RECONSTRUCTED: arbitrary-initial reset coupling plus fixed (M^\sigma\) acceleration, followed by a real-velocity tail estimate that remains independent of (M,N\). No circular use of initially concentrated data remains.
 
 ISSUES: no material gap or required repair found in the frozen candidate.
+
+## Freshness revalidation: provenance/scope-only revision
+
+Revalidated candidate: Git blob `250b9711a583fab99f4065d3afe7f30d28383f69`, SHA-256 `6ca120971e82299722b30eac131fb44cd57e1251dd4b656701c10134ad3cbcf8`.
+
+The author revised only the final scope section to acknowledge the earlier FT1–FT2 fixed-bounded-seed, time-averaged obstruction in `finite_time_nonconcentration.md`, and to identify the present distinctions: a smooth compact seed, concentration at every time in a window bounded away from zero, and explicit killing. The reviewer inspected the revised section and verified the edit exactly: replacing that section with its originally reviewed wording recovers candidate Git blob `911a7235853c9db0af76ad7f115d1c3bafa243b9`. Thus all theorem statements and proof bytes preceding the scope section are unchanged. The prior FT file itself was not independently reviewed here; this audit makes no novelty claim.
+
+The revised scope preserves all exclusions and quantifiers. **NO_GAP_FOUND** remains the verdict for the revalidated candidate.
