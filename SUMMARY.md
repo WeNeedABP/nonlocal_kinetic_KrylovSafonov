@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 992cac2d787d3019992811f1b5e73878e8051792
-SUMMARY: Exact target unresolved; checked full-class core escape and pair-energy theorems; scale-independent projected/label estimate remains missing.
+SOURCE_HASH: a5a6800041e2a767cdf57b197d99c80c43eba7d1
+SUMMARY: Exact target unresolved; latest checked multiscale energy and actual-time contact bounds saved; density-power signed flux remains open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live deadline2026-10-25T13:12:16Z; no full-target audit packet.
-READ_NEXT: Current mathematical bottleneck and precise source/stopping scope.
+READ_NEXT: Current mathematical bottleneck and next obligations.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -1545,9 +1545,9 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen35cd212ea8d260aaaf67d6c6394fd0309fbb83a
 READ_NEXT: Finite actual construction, mu independent of stack length and limit-before-covering.
 
 FILE: execution_window_20261025_6h.md
-SOURCE_HASH: e7b651b24247c98cd8adc3cd5bc5816d7025f0fd
+SOURCE_HASH: 44c5521fa98ea1d874f1bd881f062c02c86c8e6d
 SUMMARY: Observed timing and actual milestones of the active six-hour continuation.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live work only; active compute is not separately measured.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No background work or separately measured active-compute duration is claimed.
 READ_NEXT: Latest milestone and unchanged deadline.
 
 FILE: continuation_launch_20261025_6h.txt
@@ -2308,9 +2308,9 @@ READ_NEXT: Moment powers, covariance source and auxiliary-flow direction.
 
 FILE: gaussian_pair_core_moments_20261025.md
 SOURCE_HASH: 1fc760b423099b4f21ad941f33473aca996fb6ce
-SUMMARY: Author-checked GPM: exact Gaussian-output pair moments give a full-law density-weighted core tail/Young charge.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Density cutoff flux and auxiliary zero-smoothing trace remain unpaid.
-READ_NEXT: Robust recentering and high-density Gaussian charge.
+SUMMARY: CHECKED GPM: Gaussian output integration exactly transfers full-law density-weighted pair moments to canonical cores.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole SDE/GPM audit; source is bounded but the zero-smoothing trace is still unproved.
+READ_NEXT: Robust recentering without an added density-squared error.
 
 FILE: triple_area_interaction_20261025.md
 SOURCE_HASH: 3faab69cdac6de7cf23106f8363ed19eff9d1e11
@@ -2325,10 +2325,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Lipschitz rank costs retain quadratic velocit
 READ_NEXT: Exact adjacent-swap change and scope of the obstruction.
 
 FILE: posterior_discarded_mass_20261025.md
-SOURCE_HASH: 66daa1e05653c83092511bc29b2dc76877a1c872
-SUMMARY: Author-checked PDM: arbitrary-measure maximal covering controls actual contamination by a discarded-history sublaw under fixed joint smoothing.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed anisotropy and nearby-center comparison only; no uniform supremum over all scales.
-READ_NEXT: Layer cake, Besicovitch weak bound and recorded primary sources.
+SOURCE_HASH: bdd07ae7e6a9b70a0b6580f5449d9d7133cf67e1
+SUMMARY: CHECKED PDM: actual posterior contamination by a discarded sublaw has a weak maximal bound at fixed anisotropy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; retained-posterior statements require0<eta<1, and no supremum over all scales is controlled.
+READ_NEXT: Besicovitch layer cake and precise retained-mass quantifier.
 
 FILE: separated_resonance_budget_20261025.md
 SOURCE_HASH: 811a1c366f4f17b9d3ee56dfa171a8b103bc83a3
@@ -2341,3 +2341,111 @@ SOURCE_HASH: 14050d2301c1dc8b153e912aa532446a977b66fe
 SUMMARY: Author-checked IP: near-lossless continuous reset survival implies finitely many coarse packets or expansion of the thickened receiving set.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual flight error, packet separation and time-dependent centers prevent an arbitrary-area conclusion.
 READ_NEXT: Finite-scale inverse packet lemma and two-horizon resonance set.
+
+FILE: multiscale_spatial_energy_20261025.md
+SOURCE_HASH: 928b4617b9a1997b14ce6562fa6a8705e23d1843
+SUMMARY: CHECKED MSE: two actual-pair tests sum the critical spatial Riesz energy over every geometric scale, with arbitrary common stopping.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; all orders in d1. Positive Riesz energy still permits singular continuous projected measures.
+READ_NEXT: High-pass reciprocal test, compact core test, inverse velocity endpoint and fixed largest-scale normalization.
+
+FILE: multiscale_spatial_energy_audit_20261025.md
+SOURCE_HASH: b093ce0999ffdde23a751154ac0cb115f07619c0
+SUMMARY: Whole separate NO_GAP_FOUND for both MSE tests and the critical Riesz conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen928b4617b9a1997b14ce6562fa6a8705e23d1843; no uniform density estimate.
+READ_NEXT: Full-jump estimates, endpoint bounds and stopping.
+
+FILE: normalized_multicopy_rank_20261025.md
+SOURCE_HASH: c111b261cdae0ae4e7bd1db5bd734fb2db93b8d8
+SUMMARY: CHECKED NMR: independent high-copy inverse spread pays a normalized crossing budget without velocity moments.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root whole review; auxiliary copies are not localized to the crossing spatial fiber.
+READ_NEXT: Deterministic-time inverse moments and nonnegative localization passage.
+
+FILE: normalized_multicopy_rank_audit_20261025.md
+SOURCE_HASH: dc9a01894b486ad7cb0d0c0cd744863c13f233d7
+SUMMARY: Root whole NO_GAP_FOUND for repaired NMR1–4, with research-discussion provenance disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenc111b261cdae0ae4e7bd1db5bd734fb2db93b8d8; no projected-density conclusion.
+READ_NEXT: Arbitrary smooth mollifier correction and actual scope.
+
+FILE: nearest_neighbor_rank_flux_20261025.md
+SOURCE_HASH: df662540616b5f5cc9116dae564df04f44c30925
+SUMMARY: Author-checked adjacent-rank swap identities expose positive diversity production and signed block rearrangement costs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Nearest-neighbor selection does not inherit unconditional inverse-velocity moments; summable rank bookkeeping is open.
+READ_NEXT: Exact squared-gap and block-log formulas.
+
+FILE: posterior_discarded_mass_audit_20261025.md
+SOURCE_HASH: 90101cf34abd538bb338ed1762dfa7c4bd222132
+SUMMARY: Whole separate NO_GAP_FOUND for repaired posterior-contamination theorem and primary covering-source interface.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenbdd07ae7e6a9b70a0b6580f5449d9d7133cf67e1.
+READ_NEXT: Weak bound versus normalized retained posterior.
+
+FILE: rate_limited_tent_contacts_20261025.md
+SOURCE_HASH: 47bdcd7a2de7d608fcf5d8e9b4b50af1d1fa76e4
+SUMMARY: CHECKED RTC: actual-time controlled stopping restores incoming affine contacts for compact tents below order1.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; detects large projected contact source missed by instantaneous concavification, but no general ABP theorem.
+READ_NEXT: All-kernel supercaloric barrier and accessible boundary.
+
+FILE: rate_limited_tent_contacts_audit_20261025.md
+SOURCE_HASH: 0beed94d1a3191d7b19055964c32315cf53e1d40
+SUMMARY: Whole separate NO_GAP_FOUND for RTC actual-law barrier, contacts and projected source lower bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen47bdcd7a2de7d608fcf5d8e9b4b50af1d1fa76e4; d1 and sigma<1.
+READ_NEXT: Finite-variation chain rule and predictable exit.
+
+FILE: transport_record_contact_coverage_20261025.md
+SOURCE_HASH: e699c91406c82d2861eac1bdeca0e1c0ea5837e6
+SUMMARY: CHECKED TRC: free-characteristic records are genuine actual stopping contacts, giving finite-scale projected contact-source coverage.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; all d, sigma<1, with explicit velocity/spatial Lipschitz and horizon dependence.
+READ_NEXT: Record barrier, running maximum and volume-preserving integration.
+
+FILE: transport_record_contact_coverage_audit_20261025.md
+SOURCE_HASH: ef9d6a40755af640786eeab07895a3c70a35161f
+SUMMARY: Whole separate NO_GAP_FOUND for repaired TRC, including actual-path comparison and measurable projection.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozene699c91406c82d2861eac1bdeca0e1c0ea5837e6; no uniform ABP conclusion.
+READ_NEXT: Lipschitz-dependent GT loss and exact quantifiers.
+
+FILE: soft_density_core_entropy_20261025.md
+SOURCE_HASH: 8ea7c1fbffffbd9124b2f11770e41a55364d54f4
+SUMMARY: CHECKED SDE: a convex soft density cutoff closes all core-entry fluxes and gives a paid diagonal scale ODE.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; only scale-dependent density tails, weaker than MSE concentration, and zero-smoothing trace remains open.
+READ_NEXT: Near-threshold profile factors, root compression and paid radius/threshold drifts.
+
+FILE: soft_density_core_entropy_audit_20261025.md
+SOURCE_HASH: c9fd0a6798fd7845dc857496ac2fa9b16b0a3de3
+SUMMARY: Whole separate NO_GAP_FOUND for SDE and its exact Gaussian pair-moment dependency.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen8ea7c1fbffffbd9124b2f11770e41a55364d54f4 and1fc760b423099b4f21ad941f33473aca996fb6ce.
+READ_NEXT: All fluxes, profile factors and actual diagonal consequence.
+
+FILE: normalized_density_pair_probe_20261025.md
+SOURCE_HASH: 356625aaa41416d3491ef8848f78f7bf795e50c7
+SUMMARY: CHECKED NDP1–3: source-posterior smoothing preserves kernels; normalized pair coercivity has summable endpoints for density powers above1.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review; NDP4 signed complementary-pair transport closure is explicitly open.
+READ_NEXT: Exact3−q coefficient, q1 cancellation, killing and false crude-trace shortcut.
+
+FILE: normalized_density_pair_audit_20261025.md
+SOURCE_HASH: 9ba6977406542d651e199cbc00d1913d32439af2
+SUMMARY: Whole separate NO_GAP_FOUND for NDP identities and scoped bounds.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen356625aaa41416d3491ef8848f78f7bf795e50c7; no Lq result.
+READ_NEXT: Source-velocity Radon–Nikodym averaging and exact transport signs.
+
+FILE: localized_pair_potential_20261025.md
+SOURCE_HASH: 883021ce2518591c759ab96b9a166423594ffaed
+SUMMARY: Author-checked LPP localizes the pair collision error to kinetic angles; constant stable scaling excludes a bounded critical endpoint potential.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No positive global angular sign or projected UI; point-start obstruction does not rule out law-normalized tests.
+READ_NEXT: Transport collar, localized jump estimate and endpoint benchmark.
+
+FILE: completed_current_rigidity_interface_20261025.md
+SOURCE_HASH: 4dbd7e759845b0249ad6e667d6fd61aacbfc5373
+SUMMARY: CHECKED CCR: omit-killing-jump completion gives an exact convex spacetime potential and isolates the current product-rule defect.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; no singular-part renormalization, OSL cover or projected AC assertion.
+READ_NEXT: Martingale completion, finite-moment MI extension and bounded-score balance.
+
+FILE: adaptive_radius_entropy_20261025.md
+SOURCE_HASH: 8db6450001d3bd86e1679d87ba97b8f8ef97c20e
+SUMMARY: Author-checked ARE: exact adaptive-radius Gaussian chain rule and a narrow-posterior counterexample to convex heat dissipation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A shrinking density-dependent radius cannot inherit the fixed-radius Fisher sign; target remains open.
+READ_NEXT: Mass-ray concavity and mixed radius/center terms.
+
+FILE: completed_current_rigidity_audit_20261025.md
+SOURCE_HASH: d6db553201c3a44d4243d4f0e49c50cfff341f61
+SUMMARY: Whole separate NO_GAP_FOUND for CCR completion, convex potential, finite-moment interaction and scoped current identities.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen4dbd7e759845b0249ad6e667d6fd61aacbfc5373; current product rule remains unproved.
+READ_NEXT: Exact omission of the killing jump and finite-moment extension.

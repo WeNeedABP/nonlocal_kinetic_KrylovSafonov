@@ -2,7 +2,7 @@
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. No complete full-target proof or counterexample and no full-target audit packet exist. This compact checkpoint supersedes older active-state prose; dated milestones remain in execution_window_20261024_6h.md and Git history.
 
-REPOSITORY: /workspace/scratch/b282e7b5b8aa; lukasniebel/nonlocal_kinetic_KrylovSafonov; main; GIT_SYNC COMMIT_AND_PUSH. The configured repository is synchronized through GitHub tree/commit/ref APIs with an expected-head lease; the local .git placeholder is not usable. Current independently verified parent: c61fb0fa7893c50e320eca6109d39d863db7c86d at2026-10-25T10:56:25Z.
+REPOSITORY: /workspace/scratch/b282e7b5b8aa; lukasniebel/nonlocal_kinetic_KrylovSafonov; main; GIT_SYNC COMMIT_AND_PUSH. The configured repository is synchronized through GitHub tree/commit/ref APIs with an expected-head lease; the local .git placeholder is not usable. Current independently verified parent: 2f05afd1d7ac6274e53e6091060b4ce1aec80a93 verified during the current window.
 
 ## EXACT_TARGET
 
@@ -93,6 +93,10 @@ In d1, FDC plus the new SVB sublinear barrier gives actual pair dispersion with 
 The Gaussian core-entropy route now has checked heat/Fisher identities (GCE) and a regularization-uniform inverse-deficit inequality (CDE). Its auxiliary characteristics increase spatial variance, so the needed zero-variance trace is not supplied. Ongoing work tests signed scale flows, localized label/mixture accounting, and a rate-limited obstacle envelope. Rephrasing the common H r^p threshold as a new estimate is not a solution.
 
 The earlier causal contact-only ABP route is refuted in its proposed scope by checked CTB/CTC (full contact source below order1), without refuting the target. Checked CDG/DGE retain the original PDE along whole actual paths and control gap, maximal defect and jump energy; AEG presently supplies only a spatially thickened receiving cone. The fixed-annulus/BV shortcut is refuted by FVA, while checked PVB excludes that construction once full all-scale lower ellipticity is restored. Full-baseline coupling simulations, scripts and raw outputs are saved; they do not close a full coupling cycle.
+
+The latest checked advance is MSE: two bounded actual-pair tests sum the critical spatial Riesz energy over all geometric scales, without core fields or their boundary restrictions. NMR removes absolute velocity amplitude from a crossing budget using independent auxiliary copies, but those copies are not localized spatially. NDP supplies exact density-power collision coercivity and a q=1 transport cancellation; its signed complementary-pair flux remains open. These are distinct auxiliary improvements, not a Holder proof.
+
+The rate-limited actual-law obstacle envelope now passes the compact-tent test: checked RTC recovers incoming affine contacts and their large source. Checked TRC gives a general finite-scale contact coverage theorem for sigma<1, all d, with an explicit Lipschitz/horizon loss. SDE closes the soft density-cutoff entry flux but still lacks the zero-smoothing trace. A proposed shrinking density-dependent velocity radius fails a direct convexity check. Ongoing work targets the signed normalized interaction, genuine singular-current renormalization, and paid nonlocal receiver gaps.
 
 Next concrete obligation: produce a scale-independent projected/label estimate beyond fractional pair energy, or a direct original-solution oscillation improvement. Keep every core-entry, mixture, source representative, stopping and zero-smoothing trace cost. Continue live work to the unchanged deadline and checkpoint the actual boundary.
 

@@ -55,6 +55,8 @@ The latest checked full-jump mechanisms are [compact-score centers](robust_kinet
 
 Further checked results include [moment-free joint-core escape](joint_core_escape_20261025.md), [fractional pair dispersion](fractional_dispersion_core_transfer_20261025.md) with its [all-order barrier extension](sublinear_velocity_barrier_20261025.md), and [density-weighted emission coercivity](weighted_emission_spatial_energy_20261025.md). They improve spatial concentration bounds but still allow singular continuous projections. The [Gaussian core entropy](gaussian_core_entropy_20261025.md) and [inverse-deficit inequality](cutoff_core_deficit_entropy_20261025.md) retain an unproved zero-smoothing trace. None is a proof of the requested estimate.
 
+The latest [multiscale spatial energy theorem](multiscale_spatial_energy_20261025.md) has passed a whole audit. The [normalized density interaction](normalized_density_pair_probe_20261025.md) isolates a still-unpaid signed transport term. A new [actual-time contact construction](rate_limited_tent_contacts_20261025.md) and [general finite-scale contact bound](transport_record_contact_coverage_20261025.md) also passed audits; their constants do not yet give the requested estimate.
+
 ### Current continuation notes
 
 - [Refreshment comparison](refreshment_probe.md) and [actual/free-flight estimate](refreshment_audit_probe.md): quantitative results; modified-law overlap remains open.

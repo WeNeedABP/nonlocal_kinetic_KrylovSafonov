@@ -93,7 +93,7 @@ Then
  \tag{PDM2.1}
 \]
 
-On its complement, the retained mass `mu-good=mu-nu` satisfies
+For `0<eta<1`, on its complement the retained mass `mu-good=mu-nu` satisfies
 `P_(mu-good)>=(1-eta)P_mu`. Its normalized W-posterior differs from that of
 mu by at most eta in total variation, using the convention
 `TV(P,Q)=sup_B |P(B)-Q(B)|`. Indeed the full posterior is the convex mixture
@@ -140,7 +140,8 @@ rule or by a complete-history event. Suppose
  \int_0^T\nu_t(\mathbb R^{2d})dt\le\varepsilon T.
 \]
 
-Applying PDM2 or PDM3 at each time and integrating gives an actual receiving-
+Fix `0<eta<1` for the posterior-comparison assertions. Applying PDM2 or
+PDM3 at each time and integrating gives an actual receiving-
 path contamination time at most `C epsilon T/eta`. This remains valid if
 r,delta are deterministic functions of t, since the constant is independent
 of their values. It also holds for one chosen scale at a time in a
