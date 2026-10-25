@@ -1,0 +1,7 @@
+User continuation authorization:
+Continue for 6 hours. Find a proof of the estimate. This requires a novel idea
+
+Observed recovery start (UTC): 2026-10-25T07:12:16Z
+Hard deadline (UTC): 2026-10-25T13:12:16Z
+Timezone for user-facing times: Europe/Berlin.
+Exact target remains preserved in checkpoint.md and launch_message.txt. GIT_SYNC: COMMIT_AND_PUSH.

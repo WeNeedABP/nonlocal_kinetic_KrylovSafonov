@@ -2,7 +2,7 @@
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. No complete full-target proof or counterexample and no full-target audit packet exist. This compact checkpoint supersedes older active-state prose; dated milestones remain in execution_window_20261024_6h.md and Git history.
 
-REPOSITORY: /workspace/scratch/b282e7b5b8aa; lukasniebel/nonlocal_kinetic_KrylovSafonov; main; GIT_SYNC COMMIT_AND_PUSH. The configured repository is synchronized through GitHub tree/commit/ref APIs with an expected-head lease; the local .git placeholder is not usable. Last independently verified parent: 68af5b9311afd488d28dce88411c204f4dd4f587 at2026-10-24T22:30:01Z. The final persistence commit is identified in the handoff response.
+REPOSITORY: /workspace/scratch/b282e7b5b8aa; lukasniebel/nonlocal_kinetic_KrylovSafonov; main; GIT_SYNC COMMIT_AND_PUSH. The configured repository is synchronized through GitHub tree/commit/ref APIs with an expected-head lease; the local .git placeholder is not usable. Current independently verified parent: 41441e2dd8912fb6eb2e7f934c7800ab228108af at2026-10-25T07:12:16Z.
 
 ## EXACT_TARGET
 
@@ -67,7 +67,7 @@ The reviewed partial PDE theorems explicitly use local C1(t,x)/C2(v) classical t
 
 ## EXECUTION
 
-Authorized six-hour window: observed start2026-10-24T16:40:33Z; hard deadline2026-10-24T22:40:33Z. OUTCOME: RESEARCH CHECKPOINT. Closing preparation at 2026-10-24T22:36:44.017486+00:00: mathematical work and whole-candidate reviews are complete for this window; only final persistence verification remains. The unrestricted target is unresolved. This is actual execution, not a scheduled/background job; no background continuation is running or scheduled. Active-compute time was not separately measured. Earlier windows and current observed events are retained in execution_window_20261024_6h.md and Git history.
+New authorized six-hour window: observed recovery start 2026-10-25T07:12:16Z; hard deadline 2026-10-25T13:12:16Z. User: “Continue for 6 hours. Find a proof of the estimate. This requires a novel idea”. Actual live execution; no scheduled/background continuation is asserted. Active compute is not separately measured. Prior window ended and was fully pushed at 41441e2dd8912fb6eb2e7f934c7800ab228108af. The unrestricted target remains unresolved. New timing record: execution_window_20261025_6h.md.
 
 ## CHECKED_RESULTS
 
@@ -106,7 +106,7 @@ Do not restart full joint forward UI, general terminal spatial UI, generic spati
 
 ## ARTIFACTS_AND_ACTUAL_WORKER_STATE
 
-Exact target and launch_message.txt remain byte-matched. mathematical_research_goal.md is unchanged at Git blob64805277286a091ae28f0cbea6b485e5fb8ce8d3 and has been read completely. SUMMARY.md indexes source hashes; README.md exposes the main results. All task-owned completed files are pushed at milestones. Root owns this checkpoint and index; all research workers have completed, including the final finite-interface whole review. Terminal-switching concentration is proved in terminal_switching_obstruction.md with its audit; it refutes only the stronger terminal estimate, not UTA or Holder. The unrestricted target has no complete candidate, so audit_packet.md is intentionally absent.
+Exact target and launch_message.txt remain byte-matched. mathematical_research_goal.md is unchanged at Git blob64805277286a091ae28f0cbea6b485e5fb8ce8d3 and has been read completely. SUMMARY.md indexes source hashes; README.md exposes the main results. All task-owned completed files are pushed at milestones. Root owns this checkpoint and index; prior-window workers completed. New live workers investigate uniform temporal switching, direct kinetic ABP, signed transport flux, and backward multistage coupling. Terminal-switching concentration is proved in terminal_switching_obstruction.md with its audit; it refutes only the stronger terminal estimate, not UTA or Holder. The unrestricted target has no complete candidate, so audit_packet.md is intentionally absent.
 
 ## NEXT_ACTION
 

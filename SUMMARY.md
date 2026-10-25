@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 1899e49feeaac8e0abb6db771dd1fa33ed9130b4
-SUMMARY: Closing research checkpoint: exact target unresolved; reviewed all-d phase/interface theorems and exact unproved UTA premise.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Six-hour boundary22:40:33Z; no background continuation. Exact target retained.
-READ_NEXT: Current next action, precise UTA quantifiers and scope of partial results.
+SOURCE_HASH: d1f945179678e6b4cbf01b59ecb86d3253321a8d
+SUMMARY: Active second six-hour continuation; exact full target unresolved, prior reviewed subclasses retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current window07:12:16Z–13:12:16Z Oct25; four new mechanisms under investigation.
+READ_NEXT: UTA and direct backward alternatives.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -1543,3 +1543,15 @@ SOURCE_HASH: 7900de7aa669646eeee3d4af767c2969f193b311
 SUMMARY: Complete separate NO_GAP_FOUND for HPP1–6 and all load-bearing APOD/TAB/CB/NB interfaces.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen35cd212ea8d260aaaf67d6c6394fd0309fbb83ac; root mechanism and shared context disclosed.
 READ_NEXT: Finite actual construction, mu independent of stack length and limit-before-covering.
+
+FILE: execution_window_20261025_6h.md
+SOURCE_HASH: 19fd65857f7a6c9182a73238d09a97923dd55745
+SUMMARY: Actual observed timing and research milestones for the newly authorized six-hour continuation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live work, not an unattended job; no unmeasured active-time claim.
+READ_NEXT: Latest observed event and unchanged deadline.
+
+FILE: continuation_launch_20261025_6h.txt
+SOURCE_HASH: f7ab5c63a3c59e26552ce097baeea9f87e23a82a
+SUMMARY: Verbatim latest continuation request and exact observed window.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target and COMMIT_AND_PUSH authorization unchanged.
+READ_NEXT: User request and deadline.
