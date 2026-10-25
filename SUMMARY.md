@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 1816767895b46689548ffc42d6e108d605a5a424
-SUMMARY: Current four-hour continuation, exact target preserved; FRS/NCO reviewed and BCS completed with separate audit.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed deadline 2026-10-25T22:35:03Z; full target unresolved.
-READ_NEXT: Current progress and next action.
+SOURCE_HASH: 11b0190c87ba3ced396a9937e7a32b8618679576
+SUMMARY: Current exact target and fixed new window 2026-10-25T20:31:28Z to 2026-10-26T00:31:28Z; scoped results, active workers and unresolved signed transport/overlap obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live milestone; no completed four-hour or full-target claim.
+READ_NEXT: Complete statement, proof and next-obligation sections.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -393,10 +393,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: 8625f0a188317419b148ac18a50c810535b74587
-SUMMARY: Current concise overview of the exact unresolved target, supported subclass results, new FRS/BCS mechanisms and the signed transport bottleneck.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No full-target theorem; reviewed auxiliary results retain all conditions.
-READ_NEXT: BCS signed transport and FRS spatial selection.
+SOURCE_HASH: dd718e335f627c013f8253b4c985efde458f7c0f
+SUMMARY: Current concise overview, exact target source and strongest scoped results. Full target UNRESOLVED; latest signed-transport, actual-law radial and phase-area limits retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: See checkpoint for fixed deadline and exact next mathematical actions.
+READ_NEXT: Complete statement, proof and next-obligation sections.
 
 FILE: refreshment_probe.md
 SOURCE_HASH: 283f37324fe8ff153fc76205b10e3a82882d86cb
@@ -3493,3 +3493,153 @@ SOURCE_HASH: e6cd2b51d3a641572f9ee5d61f1319c42ddb978e
 SUMMARY: Separate whole auxiliary review with frozen source hashes and explicit limitations; not formal verification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source retains its additional hypotheses and unpaid steps.
 READ_NEXT: Complete source and associated frozen review.
+
+FILE: execution_window_20261025_4h_c.md
+SOURCE_HASH: 33376a258e5397d6a30050066fe3929aa7b3ce63
+SUMMARY: Observed start, fixed deadline and genuine live execution milestones for the newly authorized four-hour continuation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current checkpoint and Git history identify actual persistence; active compute duration not separately measured.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: spread_metric_negative_type_20261025c.md
+SOURCE_HASH: 4409e3f1cbdf763e417054921e8a4d7f516580b8
+SUMMARY: CHECKED SNT rational-power CND kernel and frozen-many-copy specialization; full-feature quadratic Hilbert transport sign at constant mass/mean; exact nonlinear remainder retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review hilbert_spread_transport_audit_20261025c.md. No nonlinear monotonicity or occupation result.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: hilbert_transport_sign_reversal_20261025c.md
+SOURCE_HASH: e5ad747e6f9b4d94465d7feba0e26931c0959633
+SUMMARY: CHECKED HSR exact two-copy finite-part formula: negative sign at constant mean, positive sign for spatially varying Gaussian means. Opposite frequency growth defeats a fixed scalar primitive-only instantaneous closure.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review hilbert_spread_transport_audit_20261025c.md; periodic smooth functional scope, not a target counterexample.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: hilbert_spread_transport_audit_20261025c.md
+SOURCE_HASH: c42499d72d9e1a8600333b81254c6a016ff439b1
+SUMMARY: Separate whole NO_GAP_FOUND for frozen SNT and HSR, reconstructing CND, feature integration, finite parts, strict signs, frequency scaling and scoped local-functional consequence.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM review, not formal verification. Nonlinear higher-copy and time-integrated corrections not concluded.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: mass_momentum_hilbert_correction_20261025c.md
+SOURCE_HASH: 8187c23ef4ac8172e937399d5db2554819ee80b0
+SUMMARY: CHECKED MMP bounded mass/momentum primitive with collision-free moment evolution and exact pressure/commutator derivative. Constant-density mean term is favorable.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review mass_momentum_hilbert_correction_audit_20261025c.md; low-spread/high-density uniformity and variable-density defect remain.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: mass_momentum_hilbert_correction_audit_20261025c.md
+SOURCE_HASH: 9c0ed68fc90c75655d2b36f5fa1e857e0f658c01
+SUMMARY: Separate NO_GAP_FOUND for repaired MMP source; checks forward-law scope, quadratic-variation assumption, moment equations, endpoint, commutator signs and Gaussian scaling.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No rough-law, killing or full occupation closure asserted.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: actual_law_radial_information_obstruction_20261025c.md
+SOURCE_HASH: 36be808ebe54277686fdd5204963438db64cc3bd
+SUMMARY: CHECKED ARI: one fixed smooth compact seed and actual kinetic laws with bounded densities have diagonal posterior radial-label energy >=cTN. Exact Lebesgue-preserving shell correction and L1-stable edge functional.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review and repair recheck actual_law_radial_information_audit_20261025c.md. Global auxiliary obstruction, not Holder failure.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: actual_law_radial_information_audit_20261025c.md
+SOURCE_HASH: 39f350f5c94430ce58de8a457c3af581573454c0
+SUMMARY: Separate whole NO_GAP_FOUND for repaired ARI, reconstructing actual process, invariant cancellation, posterior L1 stability, fixed-seed localization, shell energy and all quantifiers.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen hashes and narrow repairs retained. Global scope does not silently imply a unit-cylinder counterexample.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: phase_area_singular_law_obstruction_20261025c.md
+SOURCE_HASH: 00d8f4661742e5c27f02e355af19486ea23452dc
+SUMMARY: CHECKED PAS: exact inverse-phase-area thresholds; a null-supported spatial law with bounded velocities has the same entire finiteness table as smooth spatial data. Exact kinetic time scaling still allows singular projected spacetime marginals.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review phase_area_singular_law_audit_20261025c.md. Marginal families are not asserted to solve the kinetic equation.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: phase_area_singular_law_audit_20261025c.md
+SOURCE_HASH: e3561a85041795f37bd41d349f7d3a0509f00ee3
+SUMMARY: Separate whole NO_GAP_FOUND for PAS; includes a smooth mollification family with uniform fixed-exponent inverse-area moments but no projected UI.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual dynamics, conditional selection and quantitative endpoint data are outside the bare moment inference.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: phase_area_supermartingale_20261025c.md
+SOURCE_HASH: 742c106273284264135fc3968dbca38cf922b1a8
+SUMMARY: AUTHOR-CHECKED PSM dynamic actual tail-coupled phase-area supermartingale after positive age, future hitting bounds and conditional fixed-label selection. Whole review active.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No iid-path Doob transfer or spatial rank reselection for free; see exact coupling scope.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: phase_area_measure_state_20261025c.md
+SOURCE_HASH: e8ecbcfdcb18034d75b34c14b4aa81ea04b2a106
+SUMMARY: AUTHOR-CHECKED degree-one convex measure-state phase-area contraction and common-clock supermartingale; N-homogeneous energy contracts under killing/restriction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate review pending. Posterior normalization costs p^(1-N); no arbitrary-set occupation implication.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: capped_reset_linear_energy_20261025c.md
+SOURCE_HASH: 904587d099a0406943af82a1ac6e2aa88ba6ee34
+SUMMARY: CHECKED CLR actual predictable likelihood cap preserves original jumps, bounds RN, improves near-extremal energy transfer to linear loss, and quantifies overlap loss versus uncapped resets.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review capped_reset_linear_energy_audit_20261025c.md; a uniform positive projected overlap is still unproved.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: many_copy_hilbert_circulation_obstruction_20261025c.md
+SOURCE_HASH: 5c061e2b1d4f372eb1e96f39de70d4cf1f714e6f
+SUMMARY: CANDIDATE MCO: multiscale centered posterior loops claim either unbounded higher-copy MHP transport sign at constant mass/mean. Explicit loop coefficient and log-background/error separation written.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review requested; do not treat nonlinear obstruction as checked until all-k coefficient and asymptotics are audited.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: capped_reset_linear_energy_audit_20261025c.md
+SOURCE_HASH: b071819ea7c4b32fe0227748f756055ca2bf75de
+SUMMARY: Separate mathematical review; frozen source hashes, derivations, verdict and limitations are recorded in the complete audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review the exact verdict before relying on its candidate; no full-target resolution follows automatically.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: check_hilbert_circulation_coefficient_20261025c.py
+SOURCE_HASH: 947de52062ec99e9946c987efdd3fd8871ef60a0
+SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: hilbert_circulation_exact_output_20261025c.json
+SOURCE_HASH: 54fc263025416f0c1c64c9705b1c6f438062f765
+SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: mass_hilbert_extreme_output_20261025c.json
+SOURCE_HASH: a77e562b702466935706044759cb5b8a79d96b6a
+SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: mass_hilbert_nonlinear_probe_output_20261025c.json
+SOURCE_HASH: 1c9dca80c7ddb26874c6d079f574262f8bdadbf3
+SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: mass_hilbert_optimized_output_20261025c.json
+SOURCE_HASH: adcef1d16cec1855ffbf7bdf30315899f4bd2536
+SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: optimize_mass_hilbert_transport_20261025c.py
+SOURCE_HASH: d1d41863e5bd442c74a31b1f6fd4f7b42b659637
+SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: probe_mass_hilbert_extreme_20261025c.py
+SOURCE_HASH: a7a8ac4194e4bb4da3833103e7b69218d6286b7d
+SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: probe_mass_hilbert_nonlinear_20261025c.py
+SOURCE_HASH: aea3c69a8bd23b50b26c549f80eceb73b9b5fbb6
+SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: reset_clock_information_20261025c.md
+SOURCE_HASH: 02f30b4db2b4b4f474d2f3879361f8b8a182684c
+SUMMARY: Live auxiliary research artifact. Its complete source states the exact current scope and unresolved premises; no full-target conclusion is implied.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect source and any named audit before reuse.
+READ_NEXT: Complete statement, proof and next-obligation sections.
+
+FILE: capped_reset_linear_energy_audit_20261025c.md
+SOURCE_HASH: b071819ea7c4b32fe0227748f756055ca2bf75de
+SUMMARY: Separate whole NO_GAP_FOUND for CLR actual likelihood cap, predictable crossing inclusion, density bound, path agreement, linear near-extremal energy transfer and exact overlap loss.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual-law, stopped-Dynkin and receiver interface retained; positive projected overlap unproved.
+READ_NEXT: Complete frozen proof reconstruction and scope.

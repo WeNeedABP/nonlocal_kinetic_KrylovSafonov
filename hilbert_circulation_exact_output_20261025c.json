@@ -1,0 +1,27 @@
+{
+  "scope": "Exact rational finite verification for k=2,3; general proof is MCO2.",
+  "results": [
+    {
+      "k": 2,
+      "raw_coefficients": [
+        "0",
+        "0",
+        "0",
+        "549/8"
+      ],
+      "predicted_cubic_raw_coefficient": "549/8",
+      "group_multiplicity": 1
+    },
+    {
+      "k": 3,
+      "raw_coefficients": [
+        "0",
+        "0",
+        "0",
+        "69"
+      ],
+      "predicted_cubic_raw_coefficient": "69",
+      "group_multiplicity": 3
+    }
+  ]
+}
