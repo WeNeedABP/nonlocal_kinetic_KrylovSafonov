@@ -41,7 +41,9 @@ The [Kakeya interface](kakeya_occupation_interface.md) identifies the additional
 
 Intermediate calculations, failed approaches, and audits are preserved as repository files and indexed in SUMMARY.md. The 2026-10-24 continuation is checkpointed with its actual timing and all completed proof/audit files. The earlier three-hour window ended and was not silently renewed.
 
-The latest explicit six-hour continuation has start2026-10-24T16:40:33Z and boundary22:40:33Z. Its mathematical work and reviews are complete; the closing checkpoint and actual events are recorded in [execution_window_20261024_6h.md](execution_window_20261024_6h.md).
+The previous six-hour continuation is preserved in [execution_window_20261024_6h.md](execution_window_20261024_6h.md). A new authorized window is active on 25 October 2026,07:12:16Z–13:12:16Z; actual milestones are in [execution_window_20261025_6h.md](execution_window_20261025_6h.md).
+
+New intermediate proofs include [first affine-phase capture](backward_coupling_20261025.md), [one-dimensional fiber-flatness rigidity](compactness_rigidity_20261025.md), [velocity-modulus interpolation](velocity_modulus_interpolation_20261025.md), [Legendre contacts](kinetic_abp_20261025.md), and [projected entropy observation](broad_velocity_entropy_20261025.md). Their audits and exact remaining gaps are indexed in SUMMARY.md. None is claimed as a proof of the unrestricted estimate.
 
 ### Current continuation notes
 

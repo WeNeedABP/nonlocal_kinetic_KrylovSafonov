@@ -1,0 +1,347 @@
+{
+  "scope": "Finite-grid diagnostic for projected occupation, not a PDE certificate.\n\nThe Markov chain uses periodic x, killed velocity, symmetric velocity jumps,\nand positive interpolation for exact free transport.  A fixed nearest-neighbor\nchannel represents unresolved small jumps.  Radial channel rates are chosen\nin [lower, upper] by finite-horizon dynamic programming.  Alternating the\nreceiving set with the induced density is a local optimization, not exhaustive.\n",
+  "results": [
+    {
+      "nx": 128,
+      "nv": 65,
+      "nt": 91,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 32,
+      "fraction": 0.25,
+      "receiving_measure": 0.37362637362637363,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "central",
+      "seed": 20261025,
+      "values": [
+        0.5393007556308208,
+        0.5393050647846744,
+        0.5393059310655268,
+        0.539306309853157,
+        0.5393066519990286,
+        0.539306947855318
+      ],
+      "last_value": 0.539306947855318,
+      "checks": {
+        "min_mass": 0.7143271259529514,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 1.9305279349998727
+    },
+    {
+      "nx": 128,
+      "nv": 65,
+      "nt": 91,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 32,
+      "fraction": 0.25,
+      "receiving_measure": 0.37362637362637363,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "stripes",
+      "seed": 20261025,
+      "values": [
+        0.22063213967662193,
+        0.5361116011492199,
+        0.538859721815077,
+        0.5391786627287761,
+        0.5392506618683566,
+        0.539288074090651,
+        0.5392917099916981,
+        0.5392937565940596
+      ],
+      "last_value": 0.5392937565940596,
+      "checks": {
+        "min_mass": 0.7143256405694316,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 2.5143796039999415
+    },
+    {
+      "nx": 128,
+      "nv": 65,
+      "nt": 91,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 32,
+      "fraction": 0.25,
+      "receiving_measure": 0.37362637362637363,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "random",
+      "seed": 20261025,
+      "values": [
+        0.17971770550209856,
+        0.5200193294332011,
+        0.5324666940042376,
+        0.5348068819359043,
+        0.5361926040249675,
+        0.5370301938838665,
+        0.5378188423015189,
+        0.538379081038657
+      ],
+      "last_value": 0.538379081038657,
+      "checks": {
+        "min_mass": 0.7138319106546152,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 2.67097800800002
+    },
+    {
+      "nx": 128,
+      "nv": 65,
+      "nt": 91,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 16,
+      "fraction": 0.125,
+      "receiving_measure": 0.18681318681318682,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "central",
+      "seed": 20261025,
+      "values": [
+        0.4396650931943002,
+        0.4396667608596547,
+        0.4396674109372894,
+        0.4396679434385923
+      ],
+      "last_value": 0.4396679434385923,
+      "checks": {
+        "min_mass": 0.6844289215762891,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 1.3274368360000608
+    },
+    {
+      "nx": 128,
+      "nv": 65,
+      "nt": 91,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 16,
+      "fraction": 0.125,
+      "receiving_measure": 0.18681318681318682,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "stripes",
+      "seed": 20261025,
+      "values": [
+        0.1471098716120638,
+        0.4154739509222914,
+        0.43080315140046255,
+        0.434364643700131,
+        0.4358976895547605,
+        0.4368593325788503,
+        0.43742170061086094,
+        0.4378467653305015
+      ],
+      "last_value": 0.4378467653305015,
+      "checks": {
+        "min_mass": 0.6853338198186902,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 2.6415496170000097
+    },
+    {
+      "nx": 128,
+      "nv": 65,
+      "nt": 91,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 16,
+      "fraction": 0.125,
+      "receiving_measure": 0.18681318681318682,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "random",
+      "seed": 20261025,
+      "values": [
+        0.0898271947526217,
+        0.3639234245454553,
+        0.4011497328260038,
+        0.4196094185757375,
+        0.431194910184266,
+        0.43869968436537804,
+        0.43973857944343925,
+        0.4397717078029014
+      ],
+      "last_value": 0.4397717078029014,
+      "checks": {
+        "min_mass": 0.6844386845181649,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 2.7577206120001847
+    },
+    {
+      "nx": 128,
+      "nv": 65,
+      "nt": 91,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 8,
+      "fraction": 0.0625,
+      "receiving_measure": 0.09340659340659341,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "central",
+      "seed": 20261025,
+      "values": [
+        0.3316866990661896
+      ],
+      "last_value": 0.3316866990661896,
+      "checks": {
+        "min_mass": 0.6622493664652804,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 0.34885676699991564
+    },
+    {
+      "nx": 128,
+      "nv": 65,
+      "nt": 91,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 8,
+      "fraction": 0.0625,
+      "receiving_measure": 0.09340659340659341,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "stripes",
+      "seed": 20261025,
+      "values": [
+        0.11154290516388737,
+        0.3207187117077406,
+        0.33168669906618947
+      ],
+      "last_value": 0.33168669906618947,
+      "checks": {
+        "min_mass": 0.6622493598949593,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 1.0411046269998678
+    },
+    {
+      "nx": 128,
+      "nv": 65,
+      "nt": 91,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 8,
+      "fraction": 0.0625,
+      "receiving_measure": 0.09340659340659341,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "random",
+      "seed": 20261025,
+      "values": [
+        0.04661356937009706,
+        0.22389495920311847,
+        0.2827763315567724,
+        0.30085264642149956,
+        0.3095419297473981,
+        0.31304368349028994,
+        0.31554281124664635,
+        0.3195484990857182
+      ],
+      "last_value": 0.3195484990857182,
+      "checks": {
+        "min_mass": 0.6639375028727255,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 2.699618350000037
+    },
+    {
+      "nx": 128,
+      "nv": 65,
+      "nt": 91,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 4,
+      "fraction": 0.03125,
+      "receiving_measure": 0.046703296703296704,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "central",
+      "seed": 20261025,
+      "values": [
+        0.2303745423508843
+      ],
+      "last_value": 0.2303745423508843,
+      "checks": {
+        "min_mass": 0.6473592862105206,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 0.33103699100001904
+    },
+    {
+      "nx": 128,
+      "nv": 65,
+      "nt": 91,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 4,
+      "fraction": 0.03125,
+      "receiving_measure": 0.046703296703296704,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "stripes",
+      "seed": 20261025,
+      "values": [
+        0.09629501546011178,
+        0.2254110981654218,
+        0.2303745423508843
+      ],
+      "last_value": 0.2303745423508843,
+      "checks": {
+        "min_mass": 0.647359285157317,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 0.9961549390000073
+    },
+    {
+      "nx": 128,
+      "nv": 65,
+      "nt": 91,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 4,
+      "fraction": 0.03125,
+      "receiving_measure": 0.046703296703296704,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "random",
+      "seed": 20261025,
+      "values": [
+        0.02830105405428155,
+        0.14711774023539112,
+        0.1787170858798476,
+        0.19136070738217,
+        0.19884242818582767,
+        0.20373297479434327,
+        0.20735918806509268,
+        0.21023356962113995
+      ],
+      "last_value": 0.21023356962113995,
+      "checks": {
+        "min_mass": 0.647492062413022,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 2.930091489000006
+    }
+  ]
+}

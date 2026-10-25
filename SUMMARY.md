@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: d1f945179678e6b4cbf01b59ecb86d3253321a8d
-SUMMARY: Active second six-hour continuation; exact full target unresolved, prior reviewed subclasses retained.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current window07:12:16Z–13:12:16Z Oct25; four new mechanisms under investigation.
-READ_NEXT: UTA and direct backward alternatives.
+SOURCE_HASH: 045e1231feda527efae8bea195d1f9de181582a2
+SUMMARY: Active six-hour continuation; exact target unresolved, new reviewed auxiliary progress and live obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Deadline13:12:16Z Oct25; original hypotheses retained.
+READ_NEXT: Current-window progress and next actionable gap.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -1545,13 +1545,85 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen35cd212ea8d260aaaf67d6c6394fd0309fbb83a
 READ_NEXT: Finite actual construction, mu independent of stack length and limit-before-covering.
 
 FILE: execution_window_20261025_6h.md
-SOURCE_HASH: 19fd65857f7a6c9182a73238d09a97923dd55745
-SUMMARY: Actual observed timing and research milestones for the newly authorized six-hour continuation.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live work, not an unattended job; no unmeasured active-time claim.
-READ_NEXT: Latest observed event and unchanged deadline.
+SOURCE_HASH: b8ffc7a217183c6c1cfbad9b3fef946a083b84f7
+SUMMARY: Observed timing and actual mathematical/persistence milestones for current six-hour window.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live execution; no active-compute duration claimed.
+READ_NEXT: Latest event and fixed deadline.
 
 FILE: continuation_launch_20261025_6h.txt
 SOURCE_HASH: f7ab5c63a3c59e26552ce097baeea9f87e23a82a
 SUMMARY: Verbatim latest continuation request and exact observed window.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target and COMMIT_AND_PUSH authorization unchanged.
 READ_NEXT: User request and deadline.
+
+FILE: backward_coupling_20261025.md
+SOURCE_HASH: 840b572929c87ef555f8b95d9aaf27295b726206
+SUMMARY: CHECKED BC25: all-dimensional first affine-phase capture for actual fullclass cutoff laws, with uniform stopped moments and velocity flattening.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate phase_capture audit; spatial discrepancy is not contracted and postmeeting stickiness is unavailable.
+READ_NEXT: BC25.3 hiddenvelocity identity and BC25.5 exact renewal obligation.
+
+FILE: phase_capture_audit_20261025.md
+SOURCE_HASH: a55dc7c846b3f080fa7f2d472749100f3231116d
+SUMMARY: Separate whole NO_GAP_FOUND for BC25 construction and stopped estimates, with fractional-product-moment notation clarification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen840b572929c87ef555f8b95d9aaf27295b726206; not endpoint contraction or fulltarget.
+READ_NEXT: Nonexplosion, compensation, and fractional moment reconstruction.
+
+FILE: compactness_rigidity_20261025.md
+SOURCE_HASH: 628bba883f666f40e5646874a589cdd99139be3c
+SUMMARY: CHECKED CR1–6: in d1 uniform velocity-fiber flatness epsilon implies C epsilon plus Lipschitz spatial/time modulus.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole audit at628bba883f666f40e5646874a589cdd99139be3c; obtaining uniform fiberflatness is unproved.
+READ_NEXT: Calibrated every-prefix paths, crossing, and essentialnorms.
+
+FILE: compactness_rigidity_audit_20261025.md
+SOURCE_HASH: 42c3bacc65358997875fa3c1aff255859af66c22
+SUMMARY: Separate whole NO_GAP_FOUND for CR1–6, with enlarged-cone comparison and both crossing signs reconstructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen628bba883f666f40e5646874a589cdd99139be3c; no fulltarget conclusion.
+READ_NEXT: Whole proof and exact extra solution hypothesis.
+
+FILE: velocity_modulus_interpolation_20261025.md
+SOURCE_HASH: 5ac0e9e16884740a83678312b98953d597b4e08d
+SUMMARY: Author-checked VM25: any local uniform velocity Cbeta estimate implies full Euclidean Cbeta/(1+sigma), every dimension.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate review pending; velocity seminorm bound remains unproved.
+READ_NEXT: Actual cutoff comparison, transport rectangle and nested absorption.
+
+FILE: kinetic_abp_20261025.md
+SOURCE_HASH: 6d530444482eacf598b0fe22195f4840d23d2feb
+SUMMARY: CHECKED KABP1–6: projected-source Legendre contact inequality, inverse-curvature model, ordinary contact-only ABP obstruction, and dualslope spread.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate audit at6d530444482eacf598b0fe22195f4840d23d2feb; no measure estimate for nonlinear slope equation.
+READ_NEXT: Positive contactgap and exact sigma>=1 versus belowone scope.
+
+FILE: uniform_switching_20261025.md
+SOURCE_HASH: 2ad1855a4b4b86f7e9cdebb151658331f4459598
+SUMMARY: Author-checked US2 compression-cancelling moment entropy; US3 actual fullkernel instantaneous heatflux obstruction; finite-grid UTA diagnostic.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No integrated flux bound or uniform switching modulus; numerics not a PDE certificate.
+READ_NEXT: Signed heatflux and reproducible Bellman probe settings/results.
+
+FILE: signed_flux_20261025.md
+SOURCE_HASH: cb449fcb91c5702aae40ac5551e2e139dbd2ce82
+SUMMARY: Author-checked SF1–4: sharp broad/potential comparisons, primitive mixedflux, and exact mass gain with normalization warning.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No full entropy closure; unnormalized gain does not transfer to density approximation.
+READ_NEXT: SF4 normalized denominator and remaining critical loss.
+
+FILE: broad_velocity_entropy_20261025.md
+SOURCE_HASH: 52a8dacef07964e6cc3842f35a60d5e8481bf3bd
+SUMMARY: CHECKED BVE1–3: renormalized broad velocity Gaussian entropy uniformly recovers projected entropy; exact crossflux and shear cancellation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; finite velocity secondmoment scope and no compression estimate.
+READ_NEXT: BVE1 error M2/(2L), BVE2 flux, and BVE3 cancellation.
+
+FILE: broad_velocity_entropy_audit_20261025.md
+SOURCE_HASH: a0207f48dc0e5dc7e0bbe0a9b0e6bb76a4990bef
+SUMMARY: Separate whole NO_GAP_FOUND for BVE1–3 and all integrability/shear signs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen52a8dacef07964e6cc3842f35a60d5e8481bf3bd; observation identities only.
+READ_NEXT: Relativeentropy chainrule and exact hL Fisher cancellation.
+
+FILE: kinetic_abp_audit_20261025.md
+SOURCE_HASH: 875adda1f706dc66a668bff1cd5fc2451a0fc781
+SUMMARY: Separate whole NO_GAP_FOUND for KABP1–6, including all-contact ABP diagnostic and inverse-slope spread.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen6d530444482eacf598b0fe22195f4840d23d2feb; no fullprojected measure estimate.
+READ_NEXT: Fullsource reconstruction and exact sigma-dependent conclusions.
+
+FILE: feedback_excursion_20261025.md
+SOURCE_HASH: 6f3ae98d54ccb257ee4d9e84dcf21deb4d69fb20
+SUMMARY: Author-checked FE1–3: exact reset/doubling excursion costs and nonsticky entrance-law obstruction for feedback coupling.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No full-distance contraction; treating all residual launches independently diverges.
+READ_NEXT: Rare doubling costs and moving q near zero.

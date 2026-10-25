@@ -1,0 +1,169 @@
+{
+  "scope": "Finite-grid diagnostic for projected occupation, not a PDE certificate.\n\nThe Markov chain uses periodic x, killed velocity, symmetric velocity jumps,\nand positive interpolation for exact free transport.  A fixed nearest-neighbor\nchannel represents unresolved small jumps.  Radial channel rates are chosen\nin [lower, upper] by finite-horizon dynamic programming.  Alternating the\nreceiving set with the induced density is a local optimization, not exhaustive.\n",
+  "results": [
+    {
+      "nx": 256,
+      "nv": 129,
+      "nt": 182,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 16,
+      "fraction": 0.0625,
+      "receiving_measure": 0.09340659340659341,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "central",
+      "seed": 20261025,
+      "values": [
+        0.34245374106975246
+      ],
+      "last_value": 0.34245374106975246,
+      "checks": {
+        "min_mass": 0.6602140805103403,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 5.29366114100003
+    },
+    {
+      "nx": 256,
+      "nv": 129,
+      "nt": 182,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 16,
+      "fraction": 0.0625,
+      "receiving_measure": 0.09340659340659341,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "stripes",
+      "seed": 20261025,
+      "values": [
+        0.08730655869606385,
+        0.3071583585561201,
+        0.32544987134618525,
+        0.332392352781417,
+        0.33670533424161386,
+        0.33972919299277904,
+        0.3413127808664563,
+        0.342240542013001,
+        0.3422463333292424,
+        0.34225296183859255
+      ],
+      "last_value": 0.34225296183859255,
+      "checks": {
+        "min_mass": 0.6601715897906233,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 42.81919896699992
+    },
+    {
+      "nx": 256,
+      "nv": 129,
+      "nt": 182,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 8,
+      "fraction": 0.03125,
+      "receiving_measure": 0.046703296703296704,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "central",
+      "seed": 20261025,
+      "values": [
+        0.2434545797095754
+      ],
+      "last_value": 0.2434545797095754,
+      "checks": {
+        "min_mass": 0.6450512560589097,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 4.084543373000088
+    },
+    {
+      "nx": 256,
+      "nv": 129,
+      "nt": 182,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 8,
+      "fraction": 0.03125,
+      "receiving_measure": 0.046703296703296704,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "stripes",
+      "seed": 20261025,
+      "values": [
+        0.06784486618951162,
+        0.2386745777532639,
+        0.2434545797095754
+      ],
+      "last_value": 0.2434545797095754,
+      "checks": {
+        "min_mass": 0.6450512560589097,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 12.05681314100002
+    },
+    {
+      "nx": 256,
+      "nv": 129,
+      "nt": 182,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 4,
+      "fraction": 0.015625,
+      "receiving_measure": 0.023351648351648352,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "central",
+      "seed": 20261025,
+      "values": [
+        0.16005215513329044
+      ],
+      "last_value": 0.16005215513329044,
+      "checks": {
+        "min_mass": 0.6357216083481776,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 4.09829410999987
+    },
+    {
+      "nx": 256,
+      "nv": 129,
+      "nt": 182,
+      "sigma": 1.0,
+      "lower": 0.2,
+      "upper": 1.0,
+      "receiving_columns": 4,
+      "fraction": 0.015625,
+      "receiving_measure": 0.023351648351648352,
+      "active_duration": 0.7472527472527473,
+      "initial_mode": "stripes",
+      "seed": 20261025,
+      "values": [
+        0.059585151550995065,
+        0.15643372104201206,
+        0.15717122933424876,
+        0.15774377083319774,
+        0.15869510040697524,
+        0.15870158736606382,
+        0.158710120220128,
+        0.15873334471655978,
+        0.15878160990317813,
+        0.1589013549835277
+      ],
+      "last_value": 0.1589013549835277,
+      "checks": {
+        "min_mass": 0.6358096213499738,
+        "max_mass": 1.0,
+        "minimum_probability": 0.0
+      },
+      "elapsed_seconds": 41.44606908800006
+    }
+  ]
+}
