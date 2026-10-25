@@ -168,3 +168,12 @@ All mathematical inputs are elementary Taylor estimates, Markov's inequality,
 stable-kernel integration and continuity; no external source theorem is
 load-bearing. The uniform velocity/fiber estimate and the unrestricted
 kinetic Holder target remain unresolved.
+
+## Author scope confirmation
+
+After this audit was written, the author confirmed that FCU3 must retain the
+additive C a error exactly as FCU1.2 states and elected to keep the frozen
+source unchanged. The reviewed hash therefore remains
+4082553df2d24a8f364a9d041cf0308f36b2fc66. The application scope in this audit
+is the author's confirmed interpretation; no stronger vanishing-deficit
+claim is included.

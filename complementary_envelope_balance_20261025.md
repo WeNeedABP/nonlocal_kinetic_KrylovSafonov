@@ -1,0 +1,216 @@
+# Complementary velocity-envelope balances with all flux terms
+
+Version CEB1, 2026-10-25. Author: `/root/signed_flux`.
+**Exact auxiliary identities, author checked; no full-target conclusion.**
+This develops the signed coarea calculation and the cancellation of the
+original bulk collision term between upper and lower velocity envelopes.
+It gives a genuinely nonnegative nonlinear collision defect, and also
+identifies the terms which prevent treating that defect as a closed
+entropy estimate.
+
+## CEB1 — Fixed interval and explicit smooth-face scope
+
+Fix the velocity interval J=[A,B]. Let f be classical and satisfy
+
+    Tf=L_K f+h,       T=partial_t+v partial_x,
+
+for v in the interior of J. Let Gamma_+ be its upper concave envelope
+and Gamma_- its lower convex envelope in v on J. Assume, on the
+considered (t,x) rectangle, enough regularity to have finitely many
+smooth moving affine faces and to justify the differentiations below.
+In particular, face endpoints a(t,x)<b(t,x) and their affine coefficients
+p,q are C1, contacts are interior differentiable contacts except possibly
+fixed endpoints A,B, and each contact used in an endpoint equation lies
+where that equation holds. Alternatively one may explicitly assume its
+continuous extension to fixed endpoints. No endpoint PDE is inferred
+from an interior PDE without such an assumption.
+
+On an affine face define
+
+    theta_a=(b-v)/(b-a),  theta_b=(v-a)/(b-a),
+    V_face(v)=(v-a)(b-v),
+    C_+(v)=theta_a L_Kf(a)+theta_b L_Kf(b),
+    H_+(v)=theta_a h(a)+theta_b h(b),
+    R_+(v)=p_x V_face(v)
+
+for Gamma_+, and define C_-,H_-,R_- in the same way on Gamma_- faces.
+On the contact portions put C_+=C_-=L_Kf and H_+=H_-=h for the
+respective envelope, and put the corresponding R equal to zero.
+These definitions are made separately for the two envelopes.
+
+At a moving contact, differentiating f(a)=pa+q and f_v(a)=p cancels
+the endpoint motions in f_t(a)=a p_t+q_t and f_x(a)=a p_x+q_x.
+Therefore, separately for the two envelopes,
+
+    T Gamma_+ = C_+ + H_+ - R_+,
+    T Gamma_- = C_- + H_- - R_-.                 (CEB1.1)
+
+On open contact portions this is the original equation. Across smooth
+face boundaries the envelopes and f agree, so the gap itself vanishes.
+The formula below does not assert a general low-regularity envelope
+chain rule or a theorem through arbitrary creation/deletion of faces.
+Those extensions remain separate obligations.
+
+## CEB2 — Complementary gaps cancel the original bulk collision exactly
+
+Set
+
+    W_+=Gamma_+-f >=0,    W_-=f-Gamma_- >=0,
+    E=W_++W_-=Gamma_+-Gamma_- >=0.
+
+Then
+
+    T W_+=C_+-L_Kf+H_+-h-R_+,
+    T W_-=L_Kf-C_-+h-H_-+R_-,                  (CEB2.1)
+
+and hence
+
+    T E=C_+-C_-+H_+-H_- -R_+ +R_-.            (CEB2.2)
+
+The values of L_Kf at the original bulk velocity cancel pointwise.
+No integration by parts in velocity, no pair symmetry of K, and no
+invariant velocity measure is used. If h=g(t,x) is projected, then
+H_+=H_-=g, so the source cancels as well. For a source with the pointwise bound |h|<=H,
+|H_+-H_-|<=2H wherever the endpoint equations hold. An essential
+L-infinity bound cannot be evaluated on a chosen contact without a
+separate exceptional-set argument; none is supplied in this identity
+probe.
+
+For fixed A,B define
+
+    M(t,x)=integral_A^B E(t,x,v)dv,
+    P(t,x)=integral_A^B v E(t,x,v)dv.
+
+Then the exact balance is
+
+    M_t+P_x=integral_A^B [C_+-C_-+H_+-H_-
+                                      -R_++R_-]dv.       (CEB2.3)
+
+There are no moving-velocity endpoint terms in this fixed-interval
+formula. If it is instead derived face by face from the individual
+gaps, those terms vanish because W_+=0 at every upper-face endpoint
+and W_-=0 at every lower-face endpoint. For a rectangle
+[t0,t1] times [x0,x1], its full integrated form is
+
+    integral_x0^x1 [M(t1,x)-M(t0,x)]dx
+    + integral_t0^t1 [P(t,x1)-P(t,x0)]dt
+      = integral_t0^t1 integral_x0^x1 integral_A^B
+           [C_+-C_-+H_+-H_- -R_++R_-]dv dx dt.    (CEB2.4)
+
+Thus bounded gap storage alone does not control the signed spatial
+boundary flux or the positive part of either face defect. Moreover,
+for envelopes on a finite interval there is no automatic global sign
+C_+<=0<=C_-: exterior receiving velocities and the contact slope must
+be treated, as in the central-region or positive-height restrictions
+of the existing concave-fiber and Legendre-contact lemmas.
+
+## CEB3 — Smooth Moreau coarea identity and its center boundaries
+
+Independently of the face construction, suppose a Moreau envelope G
+has a unique smooth interior contact, and write
+
+    H=G+c^2/(2kappa),     V=kappa H_c=c+kappa G_c,
+    S=G_t+V G_x=H_t+V H_x.
+
+Then the exact pointwise identity is
+
+    S V_c
+      = partial_c[H_t V + (1/2)H_x V^2]
+        -(1/(2kappa)) partial_t(V^2)
+        -(1/(6kappa)) partial_x(V^3).             (CEB3.1)
+
+Indeed the two mixed derivative terms generated by differentiating
+the center flux are V H_tc and V^2 H_xc/2; these equal the displayed
+time and space derivatives. Integrating over a FIXED center interval
+[c0,c1] gives
+
+    integral_c0^c1 S V_c dc
+      = [H_t V+(1/2)H_x V^2]_(c0)^(c1)
+        -(1/(2kappa)) partial_t integral_c0^c1 V^2 dc
+        -(1/(6kappa)) partial_x integral_c0^c1 V^3 dc.
+                                                       (CEB3.2)
+
+Over a fixed spacetime rectangle, both last terms become their ordinary
+time and spatial boundary fluxes. The center boundary term remains
+and is not zero merely because V is bounded. It may be dropped only
+under an additional actual boundary condition making it zero.
+
+Since V_c>=0 and V_c dc=dv at smooth strictly increasing contacts,
+this weighting removes the Cantor concentration of uniform-center
+fans. In the no-face case where f-v^2/(2kappa) is strictly concave
+throughout the relevant velocity range, CEB3 is precisely the original
+velocity mass balance after a change of variables. Thus it is a useful
+correct normalization, but it does not by itself produce a sign for a
+nondivergence collision integral. At a jump of the contact map one
+cannot simply multiply an undefined S by the atomic part of dV.
+The missing face law and its boundary terms must then be supplied.
+
+## CEB4 — A nonlinear entropy has a positive collision defect
+
+Let Phi be convex C2 on a range containing all values below. To make
+full nonlocal expressions meaningful, fix bounded extensions of the
+two envelopes to all velocities, agreeing with the above envelopes
+on J and smooth near the particular interior base velocity. The
+identities depend on these extensions through their displayed L terms;
+no favorable exterior behavior is assumed. Set
+
+    Psi=Phi(W_+)+Phi(W_-),
+    D_Phi(W)(v)=integral_R [Phi(W(v'))-Phi(W(v))
+             -Phi'(W(v))(W(v')-W(v))]K(v,v')dv'.
+
+For each base (t,x,v), positivity of K and convexity give D_Phi(W)>=0.
+Whenever the displayed integrals converge, the exact chain rule is
+
+    L_K Phi(W)=Phi'(W)L_KW+D_Phi(W).              (CEB4.1)
+
+This is valid for the original kernel, without pair symmetry or any
+coefficient derivative. Combining CEB2.1 with CEB4.1 gives
+
+    (T-L_K)Psi + D_Phi(W_+)+D_Phi(W_-)
+      = Phi'(W_+)[C_+-L_KGamma_+ +H_+-h-R_+]
+        +Phi'(W_-)[L_KGamma_- -C_- +h-H_-+R_-].  (CEB4.2)
+
+Equivalently, before reorganizing the collision chain rule, the
+original bulk collision term is
+
+    [Phi'(W_-)-Phi'(W_+)]L_K f.                 (CEB4.3)
+
+It cancels identically only for an affine Phi (or at special equal-gap
+points). The nonlinear chain rule replaces it with a nonnegative
+Bregman defect, but also with the full operator L_KPsi and the two
+coefficient-dependent envelope remainders in CEB4.2. Neither the
+integral of L_KPsi nor those remainders has an automatic sign under
+the target assumptions.
+
+For Phi(z)=z^2/2, put Z=f-(Gamma_++Gamma_-)/2. Then
+
+    Psi=E^2/4+Z^2,
+    D_Phi(W_+)+D_Phi(W_-)
+      = integral_R [(E(v')-E(v))^2/4
+                    +(Z(v')-Z(v))^2]K(v,v')dv'. (CEB4.4)
+
+This gives genuine nonnegative collision control of both the envelope
+width and the displacement of f from the envelope midpoint. It is
+not a closed integrated estimate, because CEB4.2 still contains the
+operator, envelope, face, and boundary terms explicitly listed above.
+If Phi(0)=0, integration of T Psi face by face has no moving-face
+boundary term, for exactly the same vanishing-gap reason as CEB2.
+The fixed spatial/time fluxes are those of integral_J Psi and
+integral_J v Psi, with the signs in CEB2.4.
+
+## CEB5 — What is gained and what is not
+
+The linear complementary balance removes the original bulk L_Kf
+exactly, including for a velocity-dependent measurable kernel. The
+nonlinear balance supplies a positive full-kernel Bregman dissipation,
+and the quadratic choice separates envelope-width energy from interior
+oscillation energy. These are concrete signed identities, not a generic
+fan-density estimate.
+
+A proof still needs an estimate or cancellation for the original
+operator acting on the entropy and for C_+-L_KGamma_+,
+L_KGamma_--C_-, together with the face transport defects and true
+boundary terms. Small projected source eliminates the explicit source
+terms but does not algebraically eliminate any of these remaining
+terms. No uniform projected maximum estimate, quantitative oscillation
+lemma, or Holder estimate is established here.

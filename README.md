@@ -47,6 +47,8 @@ New intermediate proofs include [first affine-phase capture](backward_coupling_2
 
 Recent positive mechanisms: [logarithmic contact collision budget](moreau_contact_budget_20261025.md), [stopped near-high paths](stopped_envelope_budget_20261025.md), and [concave-fiber maximum estimate](concave_fiber_maximum_20261025.md). Each has a written whole review. [Moving-face identities](moving_face_budget_20261025.md) retain the signed term still blocking the envelope argument. [Feedback diagnostics](feedback_renewal_numerics_20261025.md) include scripts and raw results. These intermediate results do not resolve the full target.
 
+The current leading route uses a [causal velocity-concave envelope](causal_concave_envelope_20261025.md). A [checked smooth nonlocal contact interface](causal_nonlocal_contact_interface_20261025.md) bounds its velocity-integrated curvature product by the projected source. The geometric maximum estimate and nonsmooth passage are still missing; the unrestricted theorem remains unresolved. [Spacetime contact budgets](spacetime_moreau_budget_20261025.md) and [normalized lower envelopes](normalized_lower_envelope_20261025.md) are separate checked ingredients.
+
 ### Current continuation notes
 
 - [Refreshment comparison](refreshment_probe.md) and [actual/free-flight estimate](refreshment_audit_probe.md): quantitative results; modified-law overlap remains open.

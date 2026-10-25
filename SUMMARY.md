@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: b147af9c4f4b803be18ea557676268b31d5d9639
-SUMMARY: Exact target unresolved; active six-hour window and current checked lemmas, candidates and next transfer obligations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Deadline2026-10-25T13:12:16Z; original hypotheses and quantifiers retained.
-READ_NEXT: Current-window progress and next positive route.
+SOURCE_HASH: b7fdc1a53b1f2ac981f97b72a25c17a2c58308f8
+SUMMARY: Exact target unresolved; active window, causal-envelope/CNC route and precise remaining geometry/regularity obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Deadline2026-10-25T13:12:16Z; no full-target candidate or audit packet.
+READ_NEXT: Current leading route and checked auxiliary interfaces.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -1545,10 +1545,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen35cd212ea8d260aaaf67d6c6394fd0309fbb83a
 READ_NEXT: Finite actual construction, mu independent of stack length and limit-before-covering.
 
 FILE: execution_window_20261025_6h.md
-SOURCE_HASH: 57f244b22de739310915828905fb9fe0958f2482
-SUMMARY: Observed timing and actual research/persistence milestones in the active six-hour continuation.
+SOURCE_HASH: db8d38afbc8206f54d1451257c3d925deda65444
+SUMMARY: Observed timing and actual milestones of the active six-hour continuation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live execution only; no separately measured active-compute duration.
-READ_NEXT: Latest event and unchanged deadline.
+READ_NEXT: Latest milestone and unchanged deadline.
 
 FILE: continuation_launch_20261025_6h.txt
 SOURCE_HASH: f7ab5c63a3c59e26552ce097baeea9f87e23a82a
@@ -1677,10 +1677,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain additive Ca from quadratic contact pen
 READ_NEXT: Good-annulus negative collision and exact exponents.
 
 FILE: fiber_contact_upgrade_audit_20261025.md
-SOURCE_HASH: b6fa424808615bb291b7bb3f8bab9766d24f8f38
-SUMMARY: Separate review finds no gap in FCU1–2 and records the additive quadratic-penalty qualification in its application.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Source hash and exact application scope are in the audit; no crossing-time selection is supplied.
-READ_NEXT: Annulus argument and bounded-transport premise.
+SOURCE_HASH: 32b4e5cfff116e7f759d9e06ae22ea6cd8596aeb
+SUMMARY: Separate whole review checks FCU1–2 and retains additive Ca in the application; author confirmation appended.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen4082553df2d24a8f364a9d041cf0308f36b2fc66; no crossing-time selection.
+READ_NEXT: Precise quadratic-penalty qualification.
 
 FILE: flat_transport_holder_obstruction_20261025.md
 SOURCE_HASH: a882e619cf6f1e8f708f6abaf15b396fe9486b19
@@ -1726,15 +1726,15 @@ READ_NEXT: Fixed-cutoff terminal TV continuity and measurable lifting.
 
 FILE: moving_face_budget_20261025.md
 SOURCE_HASH: f53c5b4529ba08edbf929197199c7d53a012223f
-SUMMARY: Author-checked MFB: exact moving-face gap storage/flux identities and a local diagnostic retaining the signed bulk collision remainder.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No bound across face topology changes or on the collision remainder; endpoint-motion correction is explicit.
-READ_NEXT: MFB3 exact budget and MFB5 expansion-sign caveat.
+SUMMARY: CHECKED MFB: exact smooth moving-face gap storage/flux and local diagnostic retaining the signed bulk collision remainder.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; no global face topology or collision-remainder bound.
+READ_NEXT: MFB3 signed budget and MFB5 precise expansion sign.
 
 FILE: contact_fan_entropy_20261025.md
 SOURCE_HASH: 5e552aedd18d52465cb0d19f1b5f94a84f65d5f5
-SUMMARY: Author-checked CFE: stationary smooth bounded-source target solutions can have concentrating actual Moreau contact-fan measures.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: One-fan UI obstruction only; no opposite extrema and no target counterexample.
-READ_NEXT: Cantor quantiles, uniform collision bound and actual calibrated paths.
+SUMMARY: CHECKED CFE: stationary smooth bounded-source target solutions can have concentrating actual Moreau contact-fan measures.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; only refutes unweighted one-fan uniform integrability.
+READ_NEXT: Cantor quantiles and exact source/collision bounds.
 
 FILE: dual_cantor_fans_20261025.md
 SOURCE_HASH: 33307be28d1a1887a6671061ddcf40b3b8740a8e
@@ -1753,3 +1753,159 @@ SOURCE_HASH: 1e586aa1eaa4ebf9adcaf761f28ab873f872141a
 SUMMARY: Root whole NO_GAP_FOUND for MCB1–4 with shared-context provenance disclosed.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen4ce786bebe89eeb2e6cb79a6a9273a148d2ffe5c; later time-envelope extensions excluded.
 READ_NEXT: All matrix, layer-cake and equation-integration details.
+
+FILE: spacetime_moreau_budget_20261025.md
+SOURCE_HASH: 1b39ea26e5d1f304a44197615226eef2483f4b09
+SUMMARY: CHECKED SMB: full spacetime regularization gives logarithmic collision and transport budgets at every fixed center.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate audit covers small-scale numbered claims; arbitrary large-scale continuation wording is qualified. No oscillation transfer.
+READ_NEXT: Exact Galilean identities and transition-hiding limitation.
+
+FILE: spacetime_moreau_budget_audit_20261025.md
+SOURCE_HASH: 5c948bed379aa05349b22fca9355543fe79f240d
+SUMMARY: Whole separate NO_GAP_FOUND for numbered SMB budgets; records a harmless above-b continuation regularity qualification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen1b39ea26e5d1f304a44197615226eef2483f4b09; no target conclusion.
+READ_NEXT: Pointwise scale selection and essential-source repair.
+
+FILE: moreau_fiber_transfer_20261025.md
+SOURCE_HASH: 833af9c4019291a409edf89d863ac371e9d983e5
+SUMMARY: CHECKED MFT: a near-high physical contact gap gives uniform near-high velocity values of the envelope at the original spacetime center.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root whole review; controls the envelope, not original spatial transitions.
+READ_NEXT: Square-root deficit Lipschitz estimate and improved near-high tail.
+
+FILE: moreau_fiber_transfer_audit_20261025.md
+SOURCE_HASH: eaee43049b32ee78ce1b944748cf0193dc0c8527
+SUMMARY: Root whole NO_GAP_FOUND for MFT1–4 with shared derivation context disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen833af9c4019291a409edf89d863ac371e9d983e5; no original-function modulus.
+READ_NEXT: Exact shifted competitor and L1-to-sup exponent.
+
+FILE: normalized_lower_envelope_20261025.md
+SOURCE_HASH: d2aae9d0385d3de47c0d55fdeabe2cf20611ce43
+SUMMARY: CHECKED NLE: normalized positive lower envelope retains a physical receiver average and a multiplicative near-low reaction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root whole review; actual common contact relation must be retained, and epsilon losses remain.
+READ_NEXT: NLE1.5 nonlinear reaction and receiver-to-center switch.
+
+FILE: normalized_lower_envelope_audit_20261025.md
+SOURCE_HASH: 35a912e21ead5d5769257168fec60d67efca1b61
+SUMMARY: Root whole NO_GAP_FOUND for NLE inequalities, essential norms and finite symmetric receiver extraction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozend2aae9d0385d3de47c0d55fdeabe2cf20611ce43; no arbitrary-cone Harnack theorem.
+READ_NEXT: All source, tail and epsilon powers.
+
+FILE: normalized_log_contact_20261025.md
+SOURCE_HASH: 0b378c745cb4c1c5ba81e6a096b7b037f395093a
+SUMMARY: CHECKED NLC: actual normalized contact drift is a common logarithmic gradient; smooth coarea weighting cancels its mixed term.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole contact_cap audit; small Jacobian and internal contact faces remain obligations.
+READ_NEXT: Exact drift inversion and signed center-boundary flux.
+
+FILE: concave_velocity_cap_20261025.md
+SOURCE_HASH: afac3182fdc2eca30773f7b5f6d53a0b18511916
+SUMMARY: CHECKED CVC: a physical concave cap makes the normalized log envelope constant outside a bounded center region.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole contact_cap audit; source cost H+C Lambda L epsilon and physical receivers retained.
+READ_NEXT: Global extension and removal of center-boundary flux.
+
+FILE: contact_cap_audit_20261025.md
+SOURCE_HASH: 74a0a6d72399042295fbfbf2837793f6f474db37
+SUMMARY: Separate whole NO_GAP_FOUND for NLC and CVC, including all smooth coarea and cap-source signs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen0b378c745cb4c1c5ba81e6a096b7b037f395093a and afac3182fdc2eca30773f7b5f6d53a0b18511916; internal face/small-J gaps remain.
+READ_NEXT: Common-gradient structure and exact source normalization.
+
+FILE: contact_face_entropy_identity_20261025.md
+SOURCE_HASH: d07970a3b1cdb09464a3a5a7b3edba22f7c87846
+SUMMARY: Author-checked CFI: exact entropy atom at one smooth normalized contact switch; physical gap storage restores skipped velocities.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Smooth single-face scope; unweighted rough-kernel bulk collision has no favorable sign.
+READ_NEXT: Face atom, logarithmic gap and signed remainder diagnostic.
+
+FILE: contact_fan_entropy_audit_20261025.md
+SOURCE_HASH: b8e9ebe4b5a21ec68a17839ae6ef6351e01b0f3a
+SUMMARY: Whole separate NO_GAP_FOUND for CFE actual constant-kernel solution and concentrating Moreau fan construction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen5e552aedd18d52465cb0d19f1b5f94a84f65d5f5; not opposite extrema or target counterexample.
+READ_NEXT: Exact Cantor quantile law and collision regularity.
+
+FILE: tiled_contact_fan_20261025.md
+SOURCE_HASH: ab9bdbf46c29526cf8dc8786e18c0a70fd2da63e
+SUMMARY: Author-checked TCF: fixed-width center intervals retain concentrating contact fans even with arbitrarily small absolute height deficit and source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Source divided by actual oscillation grows like the inverse cell scale to sigma; no oscillation-normalized counterexample.
+READ_NEXT: Tiled Cantor construction and first-mode normalization bound.
+
+FILE: complementary_collision_fans_20261025.md
+SOURCE_HASH: 7fbae18dfa41336c97c17b42b774b13cc1a4c916
+SUMMARY: Author-checked CCF: opposite near-extrema at one base force a collision lower bound by inverse relative velocity to power sigma.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Coarea-weighted path identity still contains unpaid Jacobian growth; isolated crossings do not supply overlap.
+READ_NEXT: Common-base deficit and exact signed calibration.
+
+FILE: complementary_envelope_balance_20261025.md
+SOURCE_HASH: 6339e575d5943823e5b79247ecc5cf1e5691b5c3
+SUMMARY: Author-checked CEB: complementary envelope gaps cancel the original bulk collision linearly; nonlinear Bregman dissipation is explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Envelope collision remainders, face defects and boundary flux remain signed and uncontrolled.
+READ_NEXT: Full fixed-interval balance and coarea identity.
+
+FILE: moving_face_budget_audit_20261025.md
+SOURCE_HASH: 59a3c910fb45120849f1ea6b792d7fd31bf4e801
+SUMMARY: Whole separate NO_GAP_FOUND for MFB smooth moving-face identities and local diagnostic.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenf53c5b4529ba08edbf929197199c7d53a012223f; no topology-change passage or entropy closure.
+READ_NEXT: Endpoint cancellation and fan endpoint-motion caveat.
+
+FILE: randomized_area_cycle_20261025.md
+SOURCE_HASH: 8432b34cfa35d673fd4af5e20127168239548e27
+SUMMARY: CHECKED RA: bounded launch randomization gives an exact cotangent sign for the isolated inward reset/doubling area cycle.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate whole audit; contracts below sigma1 and expands above, excluding launch/residual/full-state costs.
+READ_NEXT: Full overshoot perpetuity and logarithmic asymptotic.
+
+FILE: randomized_area_cycle_audit_20261025.md
+SOURCE_HASH: 9892408f9a24044fc9340e4de61dac24cd0a8981
+SUMMARY: Separate whole NO_GAP_FOUND for RA1–4 with exact randomization and cotangent integral.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen8432b34cfa35d673fd4af5e20127168239548e27; isolated pure cycle only.
+READ_NEXT: Moment/log sign and limit domination.
+
+FILE: residual_return_tail_20261025.md
+SOURCE_HASH: f74c27fcc6a73ffa32a83ca6f063eb84e0e2f06a
+SUMMARY: Author-checked RT: any fixed unmatched stable residual gives a c/t lower tail and infinite mean velocity-return time in the actual scalar model.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Uniform cutoff scope is explicit; does not exclude finite-duration or noncoadapted endpoint methods.
+READ_NEXT: Single large residual excursion and stopping events.
+
+FILE: randomized_contact_renewal_20261025.md
+SOURCE_HASH: e0d51a107cfb1fac06235c5a955584e89c7bfe1f
+SUMMARY: Author-checked RCR: one independent random switch between separated stationary velocity blocks creates a bounded-density spatial component.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: State-dependent switch derivative contains the subsequent spatial-flow Jacobian; no target transfer.
+READ_NEXT: Exact conditional density and flow derivative.
+
+FILE: kinetic_joint_supconvolution_20261025.md
+SOURCE_HASH: c138d366c25797fb5c68015a3078ba1e7ede0c2b
+SUMMARY: CHECKED KJS in smooth-contact scope: sheared joint sup-convolution commutes with transport and preserves the upper kernel inequality.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root whole review; smooth contact Jacobian pushes projected source back to original L1, but nonsmooth extension and ABP estimate remain open.
+READ_NEXT: Injective contact map and weighted source area formula.
+
+FILE: kinetic_joint_supconvolution_audit_20261025.md
+SOURCE_HASH: ab141622365502db21d0258b04eda8ea60548a9e
+SUMMARY: Root whole NO_GAP_FOUND for the stated KJS attained interior classical contacts and C1 map pieces.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenc138d366c25797fb5c68015a3078ba1e7ede0c2b; nonsmooth/essential trace interfaces expressly excluded.
+READ_NEXT: Transport cancellation and exact Jacobian scope.
+
+FILE: causal_concave_envelope_20261025.md
+SOURCE_HASH: a8e05967a60e1445c4d611c3e30fcb98b4a2068f
+SUMMARY: CHECKED CCE: finite-tree least causal velocity-concave majorant, continuity and smooth product complementarity; subcritical geometric obstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root combined review; no nonsmooth product interpretation or geometric finite-exponent bound.
+READ_NEXT: Causal admissibility and q<d+1 obstruction.
+
+FILE: causal_nonlocal_contact_interface_20261025.md
+SOURCE_HASH: ced858db1684c7b93219abd050586c2ef9523382
+SUMMARY: CHECKED smooth conditional CNC: projected source bounds the full-fiber causal curvature product J by C R^{d(sigma-1)}g^{d+1}.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root combined review; small central obstacle support, geometric J estimate and nonsmooth passage are essential interfaces.
+READ_NEXT: One-contact nonlocal gap controls the entire central velocity gradient image.
+
+FILE: causal_contact_interface_audit_20261025.md
+SOURCE_HASH: 5ac6fd7a29e7c1a9fddb1738d90d2ee61fe0d257
+SUMMARY: Root whole NO_GAP_FOUND for CCE1–4 and CNC1–4 in their exact auxiliary and smooth conditional scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozena8e05967a60e1445c4d611c3e30fcb98b4a2068f and ced858db1684c7b93219abd050586c2ef9523382; shared-origin provenance disclosed.
+READ_NEXT: Tree continuity, complementarity and full-fiber nonlocal source bound.
+
+FILE: causal_envelope_bump_probe_20261025.md
+SOURCE_HASH: 65ca02c8e8bc0b5101c2a042df87221d6c9f2f73
+SUMMARY: Author-checked CEBP: causal concave admissibility forces large source on incoming sides of a slow spatial bump.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Positive route diagnostic separating this envelope from ordinary contact-only KABP5; not a maximum theorem.
+READ_NEXT: Explicit majorant and incoming contact band.
+
+FILE: causal_envelope_critical_test_20261025.md
+SOURCE_HASH: b70814e6d5a16f6b545042c35145d639adc9d90f
+SUMMARY: Author-checked CCT: logarithmic light-cone spikes refute the critical curvature-product exponent; a smooth product L-infinity maximum bound holds.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only sufficiently high finite exponents or stronger endpoint norms remain viable; no bounded-source target counterexample.
+READ_NEXT: Critical scaling, full-fiber J qualification and hemispherical barrier.

@@ -2,7 +2,7 @@
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. No complete full-target proof or counterexample and no full-target audit packet exist. This compact checkpoint supersedes older active-state prose; dated milestones remain in execution_window_20261024_6h.md and Git history.
 
-REPOSITORY: /workspace/scratch/b282e7b5b8aa; lukasniebel/nonlocal_kinetic_KrylovSafonov; main; GIT_SYNC COMMIT_AND_PUSH. The configured repository is synchronized through GitHub tree/commit/ref APIs with an expected-head lease; the local .git placeholder is not usable. Current independently verified parent: 3c746f2fe93e9f249f81dc953e0e49aaa8092249 at2026-10-25T08:34:08Z.
+REPOSITORY: /workspace/scratch/b282e7b5b8aa; lukasniebel/nonlocal_kinetic_KrylovSafonov; main; GIT_SYNC COMMIT_AND_PUSH. The configured repository is synchronized through GitHub tree/commit/ref APIs with an expected-head lease; the local .git placeholder is not usable. Current independently verified parent: 2b19de80a1b71f564a7910cc9d3ea931c0e9609d at2026-10-25T08:37:39Z.
 
 ## EXACT_TARGET
 
@@ -84,11 +84,13 @@ All claims below are supported by complete written sources and separate LLM revi
 
 ## CURRENT_WINDOW_PROGRESS
 
-The current window remains active until 2026-10-25T13:12:16Z. Checked new auxiliary results include BC25 first affine-phase capture, VM25 velocity-to-full-modulus interpolation, CR d1 fiber-flatness rigidity, SEB stopped near-high path budgets, CPO actual contact-path ordering, CFM concave-fiber projected maximum estimate, BVE projected entropy identities, KABP contacts/slope spread, and MCB logarithmic collision budgets at kinetic Moreau contacts. Exact scopes and frozen-source audits are indexed in SUMMARY.md. None proves the unrestricted estimate.
+The current window remains active until 2026-10-25T13:12:16Z. The unrestricted target is unresolved. Exact scopes, source hashes and written reviews are indexed in SUMMARY.md.
 
-The current positive analytic mechanism is MCB: both collision signs are controlled at nonlinear contacts after logarithmic scale averaging. Transfer from compressed contact centers to the original oscillation is unproved. A time-inclusive envelope strengthening is under development. CFM identifies the concave-envelope transport defect; MFB keeps its exact signed gap storage and bulk collision remainder. CPO/SEB retain actual PDE paths and their own value deficit. Generic one-fan UI and all-pairs-crossing overlap have explicit Cantor obstructions (CFE/DCF), so these cannot be assumed.
+The strongest new analytic route is the **causal velocity-concave envelope** (CCE): finite backward transport and martingale velocity splitting construct the least majorant, with smooth complementarity for Q=(T Gamma)det(-Gamma_vv). The checked smooth conditional **CNC interface** bounds its full-fiber product J(t,x)=integral Q dv by C R^{d(sigma-1)}g(t,x)^{d+1} for a projected-source obstacle supported in a small central velocity ball. This uses a nonlocal gap to bound an entire gradient image, not a pointwise Hessian. Still missing: a geometric maximum bound from a sufficiently strong finite norm of J, and a nonsmooth envelope passage. Subcritical and critical geometric exponents have explicit obstructions; sufficiently high exponents remain under investigation. No full-target candidate exists.
 
-Coupling work has a checked first-phase capture and exact excursion costs, plus a candidate inward-band stopped contraction and fixed-cutoff endpoint-transfer lemma. A whole full-state capture/renewal cycle is still missing. Saved numerical scripts and raw outputs are diagnostics, not certificates. The earlier UTA reduction remains available. No full-target candidate or audit_packet exists.
+Other checked new ingredients: BC25 first affine-phase capture; VM25 velocity-to-full-modulus interpolation; CR d1 fiber-flatness rigidity; SEB stopped near-high paths; CPO actual contact ordering; CFM concave-fiber maximum estimate; MCB/SMB logarithmic collision budgets at regularized contacts; MFT same-center velocity transfer for the envelope; and NLE/NLC with a physical concave cap. KJS provides an exact transport-compatible joint regularization and a smooth Jacobian-weighted source formula. These do not control original spatial transitions. Generic one-fan UI and crossing-only overlap are false in their explicitly recorded auxiliary senses.
+
+The original full-state coupling renewal is still open. Exact isolated area cycles and a residual return-tail obstruction have been saved, alongside all earlier scripts/raw outputs. A fresh branch investigates whether all jump shells force a projected concentration budget beyond finite moment identities. The earlier UTA reduction remains available. No audit_packet or full-target resolution is claimed.
 
 ## CONDITIONAL_RESULTS_AND_OPEN_OBLIGATIONS
 
