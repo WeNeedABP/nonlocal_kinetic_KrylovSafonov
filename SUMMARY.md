@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: b7fdc1a53b1f2ac981f97b72a25c17a2c58308f8
-SUMMARY: Exact target unresolved; active window, causal-envelope/CNC route and precise remaining geometry/regularity obligations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Deadline2026-10-25T13:12:16Z; no full-target candidate or audit packet.
-READ_NEXT: Current leading route and checked auxiliary interfaces.
+SOURCE_HASH: 4978d2271cb045e8644b55d3fcdacea8ca705bf4
+SUMMARY: Exact target unresolved; contact-only causal ABP refuted in its proposed scope; leading actual all-shell tracking/expansion route remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live deadline2026-10-25T13:12:16Z; no full-target audit packet.
+READ_NEXT: Current progress and exact multiscale obligation.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -1545,9 +1545,9 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen35cd212ea8d260aaaf67d6c6394fd0309fbb83a
 READ_NEXT: Finite actual construction, mu independent of stack length and limit-before-covering.
 
 FILE: execution_window_20261025_6h.md
-SOURCE_HASH: db8d38afbc8206f54d1451257c3d925deda65444
+SOURCE_HASH: 0e55fdda5a725654acb720994ffd48fffdfae7e8
 SUMMARY: Observed timing and actual milestones of the active six-hour continuation.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live execution only; no separately measured active-compute duration.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live work only; no separately measured active-compute duration.
 READ_NEXT: Latest milestone and unchanged deadline.
 
 FILE: continuation_launch_20261025_6h.txt
@@ -1906,6 +1906,138 @@ READ_NEXT: Explicit majorant and incoming contact band.
 
 FILE: causal_envelope_critical_test_20261025.md
 SOURCE_HASH: b70814e6d5a16f6b545042c35145d639adc9d90f
-SUMMARY: Author-checked CCT: logarithmic light-cone spikes refute the critical curvature-product exponent; a smooth product L-infinity maximum bound holds.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only sufficiently high finite exponents or stronger endpoint norms remain viable; no bounded-source target counterexample.
-READ_NEXT: Critical scaling, full-fiber J qualification and hemispherical barrier.
+SUMMARY: CHECKED CCT: logarithmic light-cone spikes refute critical product integrability; smooth product-Linfinity growth is bounded.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; CTB additionally refutes every finite projected-J norm without extra structure.
+READ_NEXT: Critical scaling and barrier.
+
+FILE: annular_emission_budget_20261025.md
+SOURCE_HASH: 94dc58c677f4bcdb9c5a8521723debe0fb82a8c2
+SUMMARY: CHECKED AEB1–4: actual jumps from every annular shell force occupation away from a Borel velocity center or an explicit tracking defect.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review covers actual counting and killed-domain collars; arbitrary-center tracking remains uncontrolled.
+READ_NEXT: AEB3 all-shell budget and AEB4 localization.
+
+FILE: annular_emission_budget_audit_20261025.md
+SOURCE_HASH: 6fdb02f2634d6f2cb49ada03c0e9c7d94c8d39e4
+SUMMARY: Whole separate NO_GAP_FOUND for AEB1–4, including post-jump conditioning, uniqueness and exit collars.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen94dc58c677f4bcdb9c5a8521723debe0fb82a8c2; AEB5 extra-regularity corollary and closure excluded.
+READ_NEXT: Exact reviewed scope.
+
+FILE: mollified_center_tracking_20261025.md
+SOURCE_HASH: 4c10b689f038f73288ea71503d1bb380ad4a712b
+SUMMARY: Author-checked MCT: exact posterior-variance control of smoothed-center tracking and a correct-sign local density expansion charge.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed spatial smoothing loses delta inverse; multiscale compression/expansion and raw-center passage remain open.
+READ_NEXT: MCT2 actual pretracking count and MCT4 density drop.
+
+FILE: annular_emission_killing_20261025.md
+SOURCE_HASH: 3e2254f152fd76fda190aa4555fab72b8859bea8
+SUMMARY: Author-checked AEK: killing at large jumps preserves finite moments and a covariance cancellation in center acceleration; conditional finite-rate renewal is exact.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Killing source costs Q sqrt variance; the killed-law projected occupation premise remains unproved.
+READ_NEXT: AEK2 cancellation and AEK4 uniform restart transfer.
+
+FILE: causal_legendre_measure_20261025.md
+SOURCE_HASH: 5b702ce666c262b0d5c1540ae499447bf34a2727
+SUMMARY: CHECKED CLM: the canonical Legendre density of the actual nonsmooth causal envelope is nonnegative and supported on genuine obstacle contacts.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; source bounds its velocity integral, but CTB refutes every finite-norm geometric height estimate from that integral.
+READ_NEXT: Alexandrov partial-Legendre test and minimality patch.
+
+FILE: causal_legendre_measure_audit_20261025.md
+SOURCE_HASH: fc88c80d3f0d5fab5f7028bc514cebc7cee370e6
+SUMMARY: Whole separate NO_GAP_FOUND for CLM, including global semiconvexity, local patching and essential-source scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen5b702ce666c262b0d5c1540ae499447bf34a2727; no geometric maximum estimate.
+READ_NEXT: Full audit and limitations.
+
+FILE: causal_tent_budget_obstruction_20261025.md
+SOURCE_HASH: 9cfefc25be91f20a54bccf1511f7ac46e81d2482
+SUMMARY: CHECKED CTB: rounded central velocity tents refute every finite-Lq projected-J height estimate for the actual causal envelope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Height stays one while J is bounded and supported in a shrinking spatial strip; not a target counterexample.
+READ_NEXT: Canonical contact support and n-squared tip rounding.
+
+FILE: causal_tent_budget_audit_20261025.md
+SOURCE_HASH: 58972a401d2f873b93dd2f6ac75a5de8d90d39ab
+SUMMARY: Whole separate NO_GAP_FOUND for CTB actual-envelope counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen9cfefc25be91f20a54bccf1511f7ac46e81d2482; original PDE source away from contacts is unbounded.
+READ_NEXT: Exact finite-q and bounded-J scope.
+
+FILE: central_tent_all_contact_obstruction_20261025.md
+SOURCE_HASH: 62f42b5848cd037816688f4dcb98bccb38d9c40b
+SUMMARY: CHECKED CTC: all positive causal contacts lie in the rounded tip; below sigma1 even the full original collision/source stays bounded on those contacts.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Refutes contact-only projected ABP including retained full contact gap for sigma<1; actual source on discarded affine branches diverges.
+READ_NEXT: Relative supporting-slope inequality and uniform Lipschitz collision estimate.
+
+FILE: central_tent_all_contact_audit_20261025.md
+SOURCE_HASH: 355b923c09004ccf78022e587ac154d1c48df7c8
+SUMMARY: Whole separate NO_GAP_FOUND for CTC, with shared derivation provenance disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen62f42b5848cd037816688f4dcb98bccb38d9c40b; no refutation of Holder.
+READ_NEXT: All-contact exclusion and original-cylinder source distinction.
+
+FILE: narrow_velocity_contact_obstruction_20261025.md
+SOURCE_HASH: 23373462e3eabd8f388840910144e26cb078e263
+SUMMARY: Author-checked NVC: narrowing velocity caps confine all contacts to a quadratic-width tip and refute transport-only mixed geometry.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original stable collision grows like n to sigma; CTC gives a stronger full-source obstruction below sigma1.
+READ_NEXT: Relative contact slope and explicit collision cost.
+
+FILE: kinetic_curvature_weak_limit_20261025.md
+SOURCE_HASH: 953b5390f9b0c42b04b6e26246f13f7622e81734
+SUMMARY: Author-checked counterexample: strong convergence of smooth causal concave envelopes and velocity slopes does not identify the kinetic curvature product.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Both signs of the weak defect occur; rules out a compactness shortcut only.
+READ_NEXT: Sheared velocity-cell oscillations and exact defect.
+
+FILE: causal_full_contact_gap_20261025.md
+SOURCE_HASH: 9a1bf2b9bb16ac31cf8d7998683bdceca0fb2c48
+SUMMARY: Author-checked CFG: every actual central causal contact retains a positive full Gamma-minus-u collision gap and a physical receiver mass estimate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The interface is valid but does not imply contact-only ABP, as CTC proves below sigma1.
+READ_NEXT: CFG1 full contact inequality and CFG2 receiver level set.
+
+FILE: causal_contact_frostman_20261025.md
+SOURCE_HASH: 5702d15d5ee51e4f5e75ba62cbaffcea1b4c6a7d
+SUMMARY: Author-checked active-contact velocity Frostman bound: exponent d(sigma-1) for sigma>1; d1 logarithmic refinement at sigma1.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Excludes atomic tip collapse under bounded source above order1; Cantor concentration and spatial transfer remain open.
+READ_NEXT: Gradient-image estimate at small radius and exact dimensional scope.
+
+FILE: causal_envelope_growth_20261025.md
+SOURCE_HASH: d87885df3f203881df70baaa90472b1ff974549b
+SUMMARY: Author-checked smooth product-Linfinity growth barrier and causal forward-cone propagation of a high point.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Does not lower-bound projected J mass; general finite-q J estimates are refuted by CTB.
+READ_NEXT: Hemispherical barrier and cone propagation.
+
+FILE: even_causal_envelope_geometry_20261025.md
+SOURCE_HASH: d0c399f79b6ee3d834d2f588b1346ad756023d3e
+SUMMARY: Author-checked d1 height inequality for an additionally velocity-even causal envelope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Velocity-even envelope is an extra hypothesis and does not follow from increment-even kernels.
+READ_NEXT: Exact energy identity and mixed J norm bound.
+
+FILE: separable_cone_budget_20261025.md
+SOURCE_HASH: 01cde15fc49f15a36ada2c4f3ab57f648c258af3
+SUMMARY: Author-checked high-exponent cone estimate for additionally separable quadratic velocity envelopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No general-envelope transfer; CTB refutes the unrestricted analogue.
+READ_NEXT: Affine backward-cone averaging and exponent.
+
+FILE: causal_envelope_critical_audit_20261025.md
+SOURCE_HASH: cdb944450cbafe09f656ae9bd4cd6ca1f58bf306
+SUMMARY: Whole separate NO_GAP_FOUND for the critical light-cone example and smooth growth barrier.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen version stated in audit; no high-exponent general-envelope theorem.
+READ_NEXT: Critical exponent and boundary checks.
+
+FILE: joint_phase_face_transport_20261025.md
+SOURCE_HASH: e4702895d9025952dde867f98f5cd5ec82574feb
+SUMMARY: Author-checked JPF: joint phase convexification removes the velocity-only affine-face transport commutator.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Barycentric projected sources occur at different spatial points; source L1 transfer and ABP remain open.
+READ_NEXT: Exact face transport and retained collision gaps.
+
+FILE: kinetic_monge_ampere_energy_20261025.md
+SOURCE_HASH: da13a5ee9f4bd7cc2cab16952c9ecfd2f5903129
+SUMMARY: CHECKED KME: sheared real Monge–Ampere energy has exact first/second variation, transport law and local boundary flux.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; weighted original collision has no favorable sign and singular normal-cone mass remains.
+READ_NEXT: Bounded energy and exact cofactor transport identity.
+
+FILE: kinetic_cofactor_source_20261025.md
+SOURCE_HASH: a08f5252686bfbaab58c3ea6a53fb3ca23aa8cf8
+SUMMARY: CHECKED KCS in d1: a positive cofactor direction controls projected source and a quadratic Jacobian moment.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review at bounded Borel output-set scope; collision and rotating-direction costs remain.
+READ_NEXT: Monotone line substitution and rotation coefficient.
+
+FILE: kinetic_contact_energy_audit_20261025.md
+SOURCE_HASH: 79432cd7ef4061d57014eb9ec3314714af8e5643
+SUMMARY: Whole separate NO_GAP_FOUND for KME1–6 and KCS1–4 at exact smooth scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen da13a5ee9f4bd7cc2cab16952c9ecfd2f5903129 and a08f5252686bfbaab58c3ea6a53fb3ca23aa8cf8; no target conclusion.
+READ_NEXT: All cofactor, shear, boundary and moment checks.
