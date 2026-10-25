@@ -1,0 +1,130 @@
+{
+  "parameters": {
+    "nq": 4,
+    "n": 13,
+    "extent": 3.0,
+    "period": 4.0,
+    "sigma": 1.0,
+    "lambda_": 1.0,
+    "Lambda": 10.0,
+    "iterations": 20,
+    "seed": 0
+  },
+  "unknowns": 484,
+  "anchors": {
+    "71": 1.0,
+    "49": -1.0
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "policy_lp_residual": 3.800620953023681,
+      "reselected_extremal_residual": 3.8006209530254953,
+      "temporal_range": 1.4748085388245498
+    },
+    {
+      "iteration": 1,
+      "policy_lp_residual": 3.2305237062858225,
+      "reselected_extremal_residual": 3.2305237062899375,
+      "temporal_range": 1.617969828416863
+    },
+    {
+      "iteration": 2,
+      "policy_lp_residual": 3.1735139034591855,
+      "reselected_extremal_residual": 3.1735139034599955,
+      "temporal_range": 1.8500686533647386
+    },
+    {
+      "iteration": 3,
+      "policy_lp_residual": 3.1701384239669643,
+      "reselected_extremal_residual": 3.170138424887833,
+      "temporal_range": 1.9404057806485668
+    },
+    {
+      "iteration": 4,
+      "policy_lp_residual": 3.1683549020043342,
+      "reselected_extremal_residual": 3.168354902012739,
+      "temporal_range": 1.9606710154509197
+    },
+    {
+      "iteration": 5,
+      "policy_lp_residual": 3.1677415928415056,
+      "reselected_extremal_residual": 3.1677415928430106,
+      "temporal_range": 1.964830209898308
+    },
+    {
+      "iteration": 6,
+      "policy_lp_residual": 3.1674377900876514,
+      "reselected_extremal_residual": 3.167437790153596,
+      "temporal_range": 1.9727891153456536
+    },
+    {
+      "iteration": 7,
+      "policy_lp_residual": 3.1665102023167826,
+      "reselected_extremal_residual": 3.166510202325714,
+      "temporal_range": 1.9528127196640928
+    },
+    {
+      "iteration": 8,
+      "policy_lp_residual": 3.166463851867275,
+      "reselected_extremal_residual": 3.1664638518739547,
+      "temporal_range": 1.9756406147493286
+    },
+    {
+      "iteration": 9,
+      "policy_lp_residual": 3.1664064310835625,
+      "reselected_extremal_residual": 3.16640643111088,
+      "temporal_range": 1.9815485854472294
+    },
+    {
+      "iteration": 10,
+      "policy_lp_residual": 3.1664039089847678,
+      "reselected_extremal_residual": 3.166403908987875,
+      "temporal_range": 1.9810521821023177
+    },
+    {
+      "iteration": 11,
+      "policy_lp_residual": 3.1664051394201684,
+      "reselected_extremal_residual": 3.1664051394230954,
+      "temporal_range": 1.9600833035888994
+    },
+    {
+      "iteration": 12,
+      "policy_lp_residual": 3.166404711697312,
+      "reselected_extremal_residual": 3.166404711697666,
+      "temporal_range": 1.9724910033782483
+    },
+    {
+      "iteration": 13,
+      "policy_lp_residual": 3.166404304461626,
+      "reselected_extremal_residual": 3.1664043044673362,
+      "temporal_range": 1.975828128490186
+    },
+    {
+      "iteration": 14,
+      "policy_lp_residual": 3.166404967785021,
+      "reselected_extremal_residual": 3.166404967787816,
+      "temporal_range": 1.957939116893804
+    },
+    {
+      "iteration": 15,
+      "policy_lp_residual": 3.166404726373322,
+      "reselected_extremal_residual": 3.1664047263744566,
+      "temporal_range": 1.9724813040311375
+    },
+    {
+      "iteration": 16,
+      "policy_lp_residual": 3.1664047863942564,
+      "reselected_extremal_residual": 3.1664047863987026,
+      "temporal_range": 1.979916252424756
+    },
+    {
+      "iteration": 17,
+      "policy_lp_residual": 3.1664047956514634,
+      "reselected_extremal_residual": 3.166404795659094,
+      "temporal_range": 1.9662240461048952
+    }
+  ],
+  "elapsed_seconds": 2.549739344001864,
+  "scope": "Floating point finite-state diagnostic. No continuum residual, fixed-kernel limiting profile, or counterexample is certified."
+}

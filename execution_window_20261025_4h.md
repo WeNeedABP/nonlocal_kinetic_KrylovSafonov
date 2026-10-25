@@ -11,3 +11,8 @@
 Further milestones below record actual observations, not estimated active-work time.
 
 - 18:49 UTC: remote source blob hashes checked. One extra newline introduced by local materialization was removed only where that exact removal matched the recorded remote blob; authored files were untouched. FRS whole audit completed. NCO exact rational Fourier check executed; separate audit completed. BCS bounded convex entropy candidate written and sent for review. Investigation continues.
+
+- 19:03:12Z: milestone committed and main ref independently verified at 1a9cacabd340050fa3dfc905ceffe272889e76de (tree 820f871e391009d35ac165455b6721084c185dbc). New representation and clock proofs remain under active development after this push.
+- 19:21 UTC: root completed whole auxiliary review of critical two-copy logarithmic entropy (CPL), no gap found in its conditional scope. Tail transport coupling and actual linear-baseline repair have separate whole reviews; random-clock covariance/Palm estimates also reviewed. The correlated projected entropy/transport step remains open.
+
+- 19:35 UTC: new collision-side convex tangent transfer and critical q=1 quantile endpoint written; whole reviews active. Completed clock, area, information and forward-obstruction reviews prepared for a second persistence milestone. Target remains unresolved and research continues.

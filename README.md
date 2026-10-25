@@ -53,27 +53,42 @@ stated classical domain. [APC](adaptive_pair_collision_20261025.md) reduces
 the one-dimensional occupation estimate to the exact signed time-integrated
 transport bound AT_theta. This premise is unproved.
 
-The new [bounded convex spread entropy](bounded_convex_spread_entropy_20261025b.md)
-integrates many-copy inverse powers over their regularization scale. It has
-bounded endpoints, retains singular collision dissipation, and yields a
-density-power estimate conditionally on its signed transport bound. Its
-dual transport estimate reduces the remainder to the already paid pressure
-and a weighted spatial Fisher term. Its current review status is recorded
-in the note/index; the Fisher/transport premise remains open.
+The reviewed [bounded convex spread entropy](bounded_convex_spread_entropy_20261025b.md)
+has bounded endpoints, singular collision dissipation, and conditional
+density-power coercivity. The simpler reviewed [critical pair entropy](critical_pair_log_entropy_20261025b.md)
+uses only two copies and gives projected L log L under its signed transport
+premise, which would already suffice. Both retain an unpaid physical-time
+weighted Fisher term; neither is a completed occupation theorem.
 
-**Next concrete action:** control that signed transport integral using actual
-time evolution, or pay the spatial group-selection flux in the many-copy
-method. A nonlinear mass-based smoothing has the desired Fisher weight but
-creates a cubic commutator; the [exact countercheck](nonlinear_smoothing_commutator_obstruction_20261025b.md)
-rules out instantaneous absorption by Fisher plus pressure.
+The new [tail transport coupling](tail_transport_coupling_20261025b.md)
+gives arbitrary inverse powers for sufficiently many simultaneous copies.
+The reviewed [linear-baseline bridge](linear_tail_baseline_bridge_20261025b.md)
+constructs actual measurable-coefficient approximants with correct classical
+test limits. [Convex tangent transfer](convex_tail_transfer_20261025b.md),
+currently under whole review, transfers the stronger collision bound to the
+original law after iid posterior averaging. It is not the refuted pointwise
+independent-coordinate inequality.
+
+**Next concrete action:** control the signed transport integral using actual
+time evolution. A [critical quantile endpoint](quantile_secant_endpoint_20261025b.md)
+removes a previous endpoint divergence, while retaining signed secant and
+collision costs. A separate [solution-specific overlap reduction](extremal_solution_occupation_overlap_20261025b.md)
+uses near-extremal backward energy; its required overlap lower bound is open.
+Current review scopes are recorded in SUMMARY.md.
 
 ## Parked approaches
 
-General terminal spatial integrability, generic spatial-drift absorption,
+General terminal spatial integrability, full joint forward integrability,
+generic spatial-drift absorption,
 instantaneous pressure control of transport, and contact-only causal envelope
 estimates have explicit scoped obstructions in SUMMARY.md. They do not
 refute the target. Positive Riesz energy permits singular continuous
 concentration. Existing local second-order results do not settle arbitrary
 radial nonlocal kernels; the [source/interface check](local_source_radial_interface_20261025b.md)
-retains the radial-label reselection charge. Reviews are additional LLM
+retains the radial-label reselection charge. [Random-clock Gaussian smoothing](two_clock_gaussian_smoothing_20261025b.md)
+still has a critical scale cost; covariance and covariance-derivative matrices
+must not be confused. The [nonlinear commutator](nonlinear_smoothing_commutator_obstruction_20261025b.md)
+cannot be absorbed instantaneously by Fisher plus pressure. Fixed-support
+[profile numerics](extremal_profile_numerics_20261025b.md) have a forced tail-killing
+gap and do not test a whole-space counterexample. Reviews are additional LLM
 mathematical scrutiny, not formal verification or external expert certification.

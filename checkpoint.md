@@ -84,9 +84,15 @@ All claims below are supported by complete written sources and separate LLM revi
 
 ## CURRENT_WINDOW_PROGRESS
 
-At the current live milestone the exact target remains unresolved. New fixed-population FRS crossing storage has a complete separate audit, giving a moment-free weighted crossing estimate under predictably coupled full-class kernels; spatial reselection remains open. BCS supplies a new bounded convex entropy with singular collision dissipation and conditional density-power coercivity; independent review is in progress. Its dual transport remainder is paid by APC pressure except for the explicit physical-time Fisher term integral F_e/(1+m). NCO rigorously refutes instantaneous absorption of the nonlinear smoothing commutator by Fisher plus pressure, with smooth velocity realization and exact rational Fourier checks; a separate audit found no gap. LSI isolates the moving radial-label charge when attempting to transfer recent local second-order entropy proofs. These are auxiliary results, not a complete target proof.
+At the 19:35 UTC live milestone the exact target remains unresolved. The first milestone was pushed and independently verified at main 1a9cacabd340050fa3dfc905ceffe272889e76de (tree 820f871e391009d35ac165455b6721084c185dbc). Later local files are being included in the next base-tree update; this checkpoint does not assert a future push has succeeded.
 
-Root and live workers continue on signed physical-time cancellation, local population selection, backward methods, and genuinely time-dependent approximate-profile tests. New files carry suffix _20261025b. The new window remains active; this is a milestone, not the end of execution.
+Checked auxiliary results now include FRS fixed-population crossing storage; BCS bounded convex spread entropy; CPL critical two-copy entropy and conditional projected L log L coercivity; TTC simultaneous tail-map coupling with arbitrary inverse powers for sufficiently many copies; LTB actual linear-baseline approximants with qualitative source AC; CCS conditional-clock entropy and BCK bounded clock killing. CTT's convex tangent argument transfers the TTC collision inequality to the ORIGINAL source-conditioned kernel after iid posterior averaging; whole review is active. It does not contradict the failed pointwise high-power coordinate-jump bound. No spatial transport payment follows automatically.
+
+QSE repairs the critical q=1 secant endpoint by the exact quantile bound integral_{a<c,0<Xc-Xa<h}(Xc-Xa)/(c-a)<=2hM log2. It leaves the signed secant term, critical collision sum and fine/coarse cancellation unpaid. ESO synthesizes near-extremal backward Dynkin energy into an upper bound for the common part of two projected occupation measures. A positive lower overlap remains unproved; ESO's actual-law interface is explicit and separate review is active.
+
+Checked limitations include NCO's cubic nonlinear-smoothing commutator; LTC/FFE/GFL instantaneous and future-flight entropy obstructions; LTL persistent log-periodic radial-label variation; FJE frozen-jump information and TCG covariance/Palm bounds, which still incur a critical 1/h scale cost. The new fixed-smooth-seed forward concentration note strengthens particular initial-data/time quantifiers of existing forward obstructions, not the target. Finite-grid profile probes have a forced fixed-support tail-killing gap and therefore cannot settle the desired whole-space approximate-profile test. Scripts and raw results are retained with that diagnosis.
+
+Root and actual live workers continue on signed physical-time cancellation, convex collision transfer, and solution-specific overlap. Files carry suffix _20261025b; exact hashes and review scope are in SUMMARY.md. The new window remains active, with fixed deadline 22:35:03Z. This is a milestone, not the end of execution.
 
 ## PREVIOUS_WINDOW_PROGRESS
 
@@ -130,7 +136,7 @@ The original target is preserved byte-for-byte from launch_message.txt. Procedur
 
 ## NEXT_ACTION
 
-Starting from MLS/MFS and APC4, derive an actual collision/transport estimate for spatially selected populations. Root investigates conditioning at a randomly chosen occupation time and the entropy cost of selection; rank_spread examines exact rank face terms; signed_transport works on time-integrated cancellation; direct_regularization seeks a direct oscillation route. Every claim must retain full measurable increment-even coefficients and structural constants. Do not replace AT_theta by the refuted instantaneous bound.
+Starting from CPL4.2 and QSE3, derive a signed multiscale combination paying the interior secant and collision terms without discarding the fine/coarse cancellation. Root reviews the new convex transfer and critical endpoint. rank_spread tests finite kinetic updates; signed_transport studies mass-window primitives; direct_regularization and extremal_profiles pursue solution-specific actual backward overlap, building on ESO, FCU and DGE. Every claim retains full measurable increment-even coefficients and structural constants. Do not replace signed transport by a refuted instantaneous or absolute bound.
 
 ## ALTERNATIVE_ACTION
 

@@ -9,7 +9,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 667003ce191606c70e0864fa7512528d094a9dd0
+SOURCE_HASH: 26b69e147c282b4b4f86b29d1e49bb57c21eacc4
 SUMMARY: Current four-hour continuation, exact target preserved; FRS/NCO reviewed and BCS completed with separate audit.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed deadline 2026-10-25T22:35:03Z; full target unresolved.
 READ_NEXT: Current progress and next action.
@@ -393,7 +393,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: cbf09d91b2ef852ade74552e1ded672d405c714d
+SOURCE_HASH: 4aceebf054ba1de5dfb4551eda3517909ade8f94
 SUMMARY: Current concise overview of the exact unresolved target, supported subclass results, new FRS/BCS mechanisms and the signed transport bottleneck.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: No full-target theorem; reviewed auxiliary results retain all conditions.
 READ_NEXT: BCS signed transport and FRS spatial selection.
@@ -2805,7 +2805,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary checks are not a full-target audit.
 READ_NEXT: Many-copy sources and APC4.
 
 FILE: execution_window_20261025_4h.md
-SOURCE_HASH: 7c2ad15f46d5bfaac3847709daad81592d14865c
+SOURCE_HASH: a11757cb7ed4ca2a6899979ebc7248f87c3a7745
 SUMMARY: Observed new research window and actual milestones, beginning 18:35:03Z on 25 October 2026.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Window remains active; no background continuation promised.
 READ_NEXT: Latest actual milestone.
@@ -2875,3 +2875,495 @@ SOURCE_HASH: a860f6725c7c596d604f1bb986fb0c3cd0f18f0e
 SUMMARY: Author-checked conditional MFS/FRS after deterministic-time adapted group selection, delayed-reset identity and old-packet occupation bound.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: At natural kinetic scale only an O(T) bound; new nearest neighbors can differ completely before smoothing age.
 READ_NEXT: Exact 1/M normalization and old/new-group obstruction.
+
+FILE: bounded_clock_killing_20261025b.md
+SOURCE_HASH: 8036772ec1bf841ae098536149058ddace8bae69
+SUMMARY: CHECKED BCK: clock-measurable large-mark death preserves conditional iid, bounded moments and finite renewal; no signed transport theorem.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: bounded_clock_killing_audit_20261025b.md
+SOURCE_HASH: 14d58dfd99904804f421c48da0c5a6ab44ae216f
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: check_cubic_commutator_20261025b.py
+SOURCE_HASH: 39cdfa51d8a81362231f0c065ce33904d42a3540
+SUMMARY: Reproducible computation or numerical verification script; mathematical scope and diagnosed limitations are in the associated report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: conditional_clock_spread_entropy_20261025b.md
+SOURCE_HASH: 490b50db8b957cee4918349b89425c83233226df
+SUMMARY: CHECKED CCS: conditional-clock bounded spread entropy, finite-event killing repair and pair pressure; signed transport remains an explicit premise.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: conditional_clock_spread_entropy_audit_20261025b.md
+SOURCE_HASH: 4af1ea5b5a2f4dc49fecc4eb27349673a9c2ffe0
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: convex_tail_transfer_20261025b.md
+SOURCE_HASH: b5fb3458775d94d1efb9260465f422541f965eb6
+SUMMARY: CHECKED CTT: convex tangent transfers TTC arbitrary-beta collision decay to the ORIGINAL iid posterior product average. Pointwise independent-generator inequality is not claimed; physical transport remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: convex_tail_transfer_audit_20261025b.md
+SOURCE_HASH: ffb678bc53fb0d9ab208a263083fe5f3757daa71
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: critical_pair_common_clock_20261025b.md
+SOURCE_HASH: 5d64ead10a7ca9b13128567e606938091516ed69
+SUMMARY: Research source with explicit auxiliary or conditional scope; inspect its complete statement and review status before use.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: critical_pair_log_entropy_20261025b.md
+SOURCE_HASH: 7a9fb30ddb37dbb6801a362aa4eb556e8505826f
+SUMMARY: CHECKED CPL: bounded convex two-copy critical cusp has negative logarithmic collision source; pressure yields projected L log L conditionally on its unproved signed transport bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: critical_pair_log_entropy_audit_20261025b.md
+SOURCE_HASH: b52d791f03f1f8dbe4975b2dbcd6ca1253f90294
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: cubic_commutator_exact_output_20261025b.json
+SOURCE_HASH: 782dacc79486319444ebd34ae684c740ff24b1c8
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_numerics_20261025b.md
+SOURCE_HASH: f50355181cfabfa045014394ec1bb0b88c446772
+SUMMARY: CHECKED numerical-scope report: finite-grid policy residuals and greedy flows are diagnosed by a forced fixed-support tail-killing gap. No whole-space profile conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_numerics_audit_20261025b.md
+SOURCE_HASH: 9d1c570d79676cb3de172ecefaf967ee13b05576
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_policy_probe_20261025b.py
+SOURCE_HASH: 86450ce90f8b2c1ab2ff717d5f321eee725fda0f
+SUMMARY: Reproducible computation or numerical verification script; mathematical scope and diagnosed limitations are in the associated report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q16_n13_c10_20261025b.json
+SOURCE_HASH: afca3a2c05dfd9d2852d9d27151deaf8acd35e4f
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q16_n13_c10_20261025b.npy
+SOURCE_HASH: 11324d0fcc4e42b743c07f778814759b8eb4d8a6
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q16_n13_c50_20261025b.json
+SOURCE_HASH: d57d6177c8c3ac97bae46a6443a7dd972254c2a5
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q16_n13_c50_20261025b.npy
+SOURCE_HASH: 7755c8db1650c54a4f07a572ea173ad0d4249998
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q16_n13_p16_c10_20261025b.json
+SOURCE_HASH: a6aed15ca176a14621ca1f3877f7953e3e949742
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q16_n13_p16_c10_20261025b.npy
+SOURCE_HASH: 730c0d9ee78e72cc31cfeb106a2334468e08906f
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q1_n13_c10_20261025b.json
+SOURCE_HASH: 370c591dd87b49a165d2231656cb388ce541b048
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q1_n13_c10_20261025b.npy
+SOURCE_HASH: 14fa6df0a3111cda25479e2366a2845e31c54481
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q1_n13_c50_20261025b.json
+SOURCE_HASH: 04c1799d141419aa2367b4c2c761d7d8faae5708
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q1_n13_c50_20261025b.npy
+SOURCE_HASH: c36ed6279d73d7b5af73f55b596bef4c35447410
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q1_n25_extent6_c10_20261025b.json
+SOURCE_HASH: 52489e17ae9d6f9199e71289f037a50551c6565f
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q1_n25_extent6_c10_20261025b.npy
+SOURCE_HASH: 1edac78814de3d1a7b2ee32352b0478fcd326f37
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q1_n25_p4_c10_20261025b.json
+SOURCE_HASH: d9397c7ecc72674a014d4ca7ba9e4d0362875b0e
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q1_n25_p4_c10_20261025b.npy
+SOURCE_HASH: d336cce97e5f4e127fab982fa4a2162322e949c8
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q1_n49_p4_c10_20261025b.json
+SOURCE_HASH: af665c331839dbb14a9a13b10163d7e5ca0a935c
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q1_n49_p4_c10_20261025b.npy
+SOURCE_HASH: 3755f2fda66afb96949f3107b63373e009f5f6a6
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q32_n13_p4_c10_20261025b.json
+SOURCE_HASH: 2c3e4c6473864e6b02744eab93f62ed461a8cb82
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q32_n13_p4_c10_20261025b.npy
+SOURCE_HASH: 965bc690377eee0ed3cc49fed26a3cdd45616fb0
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q4_n13_c10_20261025b.json
+SOURCE_HASH: 1f05a21dbb6ef72724521912ec4a75f09f639b2d
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q4_n13_c10_20261025b.npy
+SOURCE_HASH: 8a7c40f1af81faba7cac942f5f6298ded2044c26
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q4_n13_c50_20261025b.json
+SOURCE_HASH: 227403b3106edf0f1dc551b174d8e388d9ba2dc8
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q4_n13_c50_20261025b.npy
+SOURCE_HASH: 76da1393d975e00292b0433892052744436634e7
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q4_n25_p4_c10_20261025b.json
+SOURCE_HASH: 49a287cd61e2f8d1b214bb8a6a1fed9a865b2699
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q4_n25_p4_c10_20261025b.npy
+SOURCE_HASH: 431134dc6b839c612f4e93a1883bea80a5897126
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q4_n9_c10_20261025b.json
+SOURCE_HASH: 47ce873f55bd1e583225d67bd6647b0dd74d18b1
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_q4_n9_c10_20261025b.npy
+SOURCE_HASH: d83e96fdf2e918a57b0ca65aca5fffdd9f75806b
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_slow_flow_20261025b.py
+SOURCE_HASH: f220c610f6c0a81ae6f46106768e77a4cad3e9be
+SUMMARY: Reproducible computation or numerical verification script; mathematical scope and diagnosed limitations are in the associated report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_validate_20261025b.py
+SOURCE_HASH: 1f39b3325fd8e70784a800dbc8f8ad78378f981b
+SUMMARY: Reproducible computation or numerical verification script; mathematical scope and diagnosed limitations are in the associated report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_validation_20261025b.json
+SOURCE_HASH: ca30eb77352703ce2da910c314ec3c7b47bc8075
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_profile_validation_console_20261025b.txt
+SOURCE_HASH: 6635ccd420b15a1e89c4124b49141eed09ea18dc
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n25_R3_c1_T20_20261025b.json
+SOURCE_HASH: 6cc4542436ac75048e10e5c5043cda0360bf985f
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n25_R3_c1_T20_20261025b.npy
+SOURCE_HASH: 32420c54037f3fde0717737f710b14e3a40919ef
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n25_R3_c1_T20_20261025b_initial_reporting.json
+SOURCE_HASH: d360ead9df0a710024193576eda749fa51c7cde0
+SUMMARY: Preserved original numerical reporting output; later corrected same-run diagnostics are authoritative as explained in the numerical report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n25_R3_c50_T20_20261025b.json
+SOURCE_HASH: bba479cb7ce1eadd72bc6729985efd45416c2de8
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n25_R3_c50_T20_20261025b.npy
+SOURCE_HASH: a35848311667c9aae6d21df97b3319fad40929cf
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n25_R3_c50_T20_20261025b_initial_reporting.json
+SOURCE_HASH: b94bc246b50b907e7eafd67acb29134d692f88f4
+SUMMARY: Preserved original numerical reporting output; later corrected same-run diagnostics are authoritative as explained in the numerical report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n25_c10_T20_20261025b.json
+SOURCE_HASH: f79917d0d70087e6d03a77733d82aa3bebc9efed
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n25_c10_T20_20261025b.npy
+SOURCE_HASH: fa3fcebcf356edaaca79e30591c38b1e3eaa5045
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n25_c10_T20_20261025b_initial_reporting.json
+SOURCE_HASH: 08c74e718726c58ebab0c8fa8135089f2022125c
+SUMMARY: Preserved original numerical reporting output; later corrected same-run diagnostics are authoritative as explained in the numerical report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n49_R3_c10_T20_20261025b.json
+SOURCE_HASH: bb89b3f4aec2f34c21631b643d376079d1a8ecf6
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n49_R3_c10_T20_20261025b.npy
+SOURCE_HASH: ff4895822963ef1e67096dc74b5267bdca9805a6
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n49_R3_c10_T20_20261025b_initial_reporting.json
+SOURCE_HASH: 15bb2a7514bb082bfc47b261104dbbb20de5a202
+SUMMARY: Preserved original numerical reporting output; later corrected same-run diagnostics are authoritative as explained in the numerical report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n49_R6_c10_T20_20261025b.json
+SOURCE_HASH: c125c98c57a698e3614943a76245490c55172c3a
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n49_R6_c10_T20_20261025b.npy
+SOURCE_HASH: 537727feeffc28c0858a88906440ea297b9bfb90
+SUMMARY: Material raw numerical or exact-check output; not independent theorem evidence. Associated scripts and report retain parameters and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_slow_n49_R6_c10_T20_20261025b_initial_reporting.json
+SOURCE_HASH: 3b7ad1bfb17a9f5f626ba1dcf9fee068ca0da3e6
+SUMMARY: Preserved original numerical reporting output; later corrected same-run diagnostics are authoritative as explained in the numerical report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_solution_occupation_overlap_20261025b.md
+SOURCE_HASH: c3d92dee15210f3f721dec7048e7e074bab3b765
+SUMMARY: CONDITIONAL ESO: near-extremal backward Dynkin energy bounds the common part of projected occupations. Synthesizes prior fiber/contact methods; positive overlap and stated actual-law interface remain premises.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: extremal_solution_occupation_overlap_audit_20261025b.md
+SOURCE_HASH: 856ed8e773fc844884655855968f841799f4d4c9
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: fixed_initial_forward_concentration_20261025b.md
+SOURCE_HASH: 250b9711a583fab99f4065d3afe7f30d28383f69
+SUMMARY: CHECKED FIC: alternative reset proof of forward concentration from one fixed smooth seed at every time in [tau,T], tau>0, including fixed-box killing. Extends specific quantifiers of prior FT; no projected or backward target counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: fixed_initial_forward_concentration_audit_20261025b.md
+SOURCE_HASH: 8b7e7e6c1d81ac0fe0d285b6a1ac736db6229bf6
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: frozen_jump_source_entropy_20261025b.md
+SOURCE_HASH: 3d3c19fd30db2350e166962c7145f1cb0fd156a6
+SUMMARY: CHECKED FJE: frozen odd bi-Lipschitz jump relative information under Schur Gaussian smoothing is O(min(1,(q/A)^2)); stable integration still has a critical 1/h cost.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: frozen_jump_source_entropy_audit_20261025b.md
+SOURCE_HASH: 9598f27e1c32e9dd0ab142d61ac9f4c321c3d617
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: gaussian_free_flight_layer_20261025b.md
+SOURCE_HASH: 54d3b8426d4c6920ec2b296eecf1d0d17a490362
+SUMMARY: CHECKED GFL: explicit narrow Gaussian packets refute fixed integrable virtual-time-weight collision coercivity, including its early layer; not an actual-time target counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: gaussian_free_flight_layer_audit_20261025b.md
+SOURCE_HASH: 3617d00ed1bc22f344c870ee2b12bc82c0d2eaa9
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: linear_tail_baseline_bridge_20261025b.md
+SOURCE_HASH: 7aa3f460d998b45104addb522d2fe085391c19ee
+SUMMARY: CHECKED LTB: additive small-clock baseline plus finite nonlinear events constructs actual Borel-coefficient approximants, source AC and classical-test consistency; uniform projected UI remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: linear_tail_baseline_bridge_audit_20261025b.md
+SOURCE_HASH: 66e060bcc7ce2fd248467ffdccd018e5942647ba
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: logperiodic_tail_label_obstruction_20261025b.md
+SOURCE_HASH: b98ede9dad62f8f5456276d4a40c00363e44e007
+SUMMARY: CHECKED LTL: one admissible log-periodic tail derivative has nonvanishing label variance at every Gaussian scale; shared bounded labels alone do not imply log-scale summability.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: logperiodic_tail_label_obstruction_audit_20261025b.md
+SOURCE_HASH: d248f4d671d5b1d4015efc17e927196aeae90460
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: many_copy_phase_area_20261025b.md
+SOURCE_HASH: 120925b5945fd4d7ba7eba55b5fd5788d48d2e98
+SUMMARY: CHECKED MPA: transport-invariant phase area has favorable fixed-population coordinate-jump spread estimates, conditional on spatial-span localization; no spatial density gain.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: many_copy_phase_area_audit_20261025b.md
+SOURCE_HASH: 82ee9f2618468ea7bab6a965978b47c8b812d025
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: quantile_secant_endpoint_20261025b.md
+SOURCE_HASH: aa19a75029646be40116b89ea0546fcb8911b900
+SUMMARY: CHECKED QSE: exact quantile bound I_h<=2hM log2 repairs the q=1 secant endpoint; smooth identity retains signed secant, critical collision and fine/coarse costs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: quantile_secant_endpoint_audit_20261025b.md
+SOURCE_HASH: abf4abd48b420a6933639f4687a98a273883c0e5
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: stable_clock_gram_bounds_20261025b.md
+SOURCE_HASH: 3d577c544be5356438f241248dd504956c50561c
+SUMMARY: AUTHOR-CHECKED SCG: full and finite-cutoff stable-clock Gram negative moments with explicit cutoff regularizer; no correlated posterior entropy bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: tail_coupled_phase_area_20261025b.md
+SOURCE_HASH: 79e33f2476076df31f35b76bb1f1eb7fa9b539ae
+SUMMARY: AUTHOR-CHECKED TPA: simultaneous tail coupling extends phase-area inverse powers with explicit span/cutoff hypotheses; actual-baseline version retained, separate review pending.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: tail_transport_coupling_20261025b.md
+SOURCE_HASH: 3b6ece9789691c29829dfffcb14e6fb679b1f8b0
+SUMMARY: CHECKED TTC: scalar odd tail transport and Gaussian subordination give arbitrary inverse-spread powers for sufficiently many simultaneous copies; coordinate marginals are exact.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: tail_transport_coupling_audit_20261025b.md
+SOURCE_HASH: e771cc99a587661a58a302eee1c1335393f34a98
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: tail_transport_subordination_check_20261025b.md
+SOURCE_HASH: ea56b94fa344e4688c1fb3a08c8bfaac0879e117
+SUMMARY: Separate full derivation of TTC normalizations, tail derivative bounds and subordination; reinforces the coupling source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: two_clock_gaussian_smoothing_20261025b.md
+SOURCE_HASH: 861db9db54b33cb30c83610f8904eae8525c6709
+SUMMARY: CHECKED TCG: exact triangular smoothing matrices, covariance/derivative distinction and stable-clock Palm leverage; resulting critical 1/h cost does not telescope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
+
+FILE: two_clock_gaussian_smoothing_audit_20261025b.md
+SOURCE_HASH: 2c6442470f557de148f167a9cbfbdabf93ec872c
+SUMMARY: Separate whole auxiliary review; frozen source hashes, corrections and limitations are recorded in this file. Review is LLM scrutiny, not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; consult the exact source for its hypotheses and retained gaps.
+READ_NEXT: Complete source and associated review/report before relying on the result.
