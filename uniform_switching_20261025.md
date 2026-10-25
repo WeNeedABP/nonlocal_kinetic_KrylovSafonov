@@ -174,3 +174,69 @@ flux or bounding it by the instantaneous collision production fails by
 US3. The identity removes the switch count and the explicit compression
 term, but leaves a genuine transport-information problem. No full-class
 conclusion has been obtained from it.
+
+## US4 — Executed finite-grid Bellman probe
+
+The reproducible script `uniform_switching_bellman_probe.py` tests a
+finite-state analogue of the projected occupation problem. It is NOT a
+certification of the continuum operator. Its spatial variable is
+periodic on `[-1,1)`, velocity is killed outside `[-2,2]`, and retained
+velocity increments are integer multiples of the velocity mesh. A
+fixed nearest-neighbor channel represents the unresolved small jumps.
+Each retained pair of opposite jumps has one control coefficient in
+`[lambda,Lambda]`. A positive interpolation step implements free
+transport. These truncations and numerical transport diffusion are
+material limitations.
+
+For a prescribed receiving set the backward recursion exactly optimizes
+these finite jump controls: the coefficient is Lambda when the paired
+second difference of the continuation value is positive, and lambda
+otherwise. A forward recursion with that policy produces its actual
+finite-chain occupation density. The script checks the backward value
+against the forward source integral, positivity of all probabilities,
+and nonincrease of total surviving mass. It then replaces each active
+receiving slice by the specified number of spatial grid columns with
+largest occupation density. Alternating these steps is a local set
+optimization, not an exhaustive search over all receiving sets.
+
+Executed parameters: `sigma=1`, `lambda=.2`, `Lambda=1`, initial state
+`(0,0)`, physical horizon one, receiving times at grid points `t>=.25`.
+Three initial set patterns (central interval, equally spaced columns,
+and seeded random columns) were tested on the 64- and 128-point spatial
+grids, with respectively 33 and 65 velocity points. Central and striped
+patterns were also tested with 256 spatial and 129 velocity points.
+The iteration caps were 6, 8 and 10 respectively; exact fixed points of
+the discrete set update stopped earlier. All recorded probability and
+duality checks passed to the displayed script tolerances.
+
+The central-pattern final occupation values were:
+
+| Spatial receiving fraction | 64 x 33 | 128 x 65 | 256 x 129 |
+| --- | ---: | ---: | ---: |
+| 1/4 | 0.519707 | 0.539307 | not run |
+| 1/8 | 0.414709 | 0.439668 | not run |
+| 1/16 | 0.304719 | 0.331687 | 0.342454 |
+| 1/32 | 0.207582 | 0.230375 | 0.243455 |
+| 1/64 | not run | not run | 0.160052 |
+
+Complete settings, all tested initial patterns, objective sequences,
+checks and measured runtimes are in
+`uniform_switching_bellman_64.json`,
+`uniform_switching_bellman_128.json`, and
+`uniform_switching_bellman_256.json`. The source code is unchanged
+between the runs. Example reproduction commands are
+
+```bash
+python uniform_switching_bellman_probe.py --out uniform_switching_bellman_64.json --iterations 6
+python uniform_switching_bellman_probe.py --nx 128 --nv 65 --out uniform_switching_bellman_128.json --iterations 8
+python uniform_switching_bellman_probe.py --nx 256 --nv 129 --out uniform_switching_bellman_256.json --iterations 10 --fractions 0.0625 0.03125 0.015625 --modes central stripes
+```
+
+The tested striped/random patterns often moved toward contiguous
+intervals, and the objective decreased as the prescribed spatial
+fraction decreased. This gives no evidence for persistent repeated
+focusing in this coarse model. It neither proves a rearrangement
+principle nor rules out fine radial or spacetime microstructure. In
+particular these grids are not known to resolve the already established
+terminal focusing construction. No uniform-in-mesh bound, numerical
+error certificate, continuum limit or UTA estimate is inferred.

@@ -2,7 +2,7 @@
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. No complete full-target proof or counterexample and no full-target audit packet exist. This compact checkpoint supersedes older active-state prose; dated milestones remain in execution_window_20261024_6h.md and Git history.
 
-REPOSITORY: /workspace/scratch/b282e7b5b8aa; lukasniebel/nonlocal_kinetic_KrylovSafonov; main; GIT_SYNC COMMIT_AND_PUSH. The configured repository is synchronized through GitHub tree/commit/ref APIs with an expected-head lease; the local .git placeholder is not usable. Current independently verified parent: 41441e2dd8912fb6eb2e7f934c7800ab228108af at2026-10-25T07:12:16Z.
+REPOSITORY: /workspace/scratch/b282e7b5b8aa; lukasniebel/nonlocal_kinetic_KrylovSafonov; main; GIT_SYNC COMMIT_AND_PUSH. The configured repository is synchronized through GitHub tree/commit/ref APIs with an expected-head lease; the local .git placeholder is not usable. Current independently verified parent: 3c746f2fe93e9f249f81dc953e0e49aaa8092249 at2026-10-25T08:34:08Z.
 
 ## EXACT_TARGET
 
@@ -84,9 +84,11 @@ All claims below are supported by complete written sources and separate LLM revi
 
 ## CURRENT_WINDOW_PROGRESS
 
-The 2026-10-25 window remains active until13:12:16Z. New complete reviewed auxiliary results are BC25 first affine-phase capture (backward_coupling_20261025.md, phase_capture_audit_20261025.md), CR d1 uniform-fiber-flatness rigidity (compactness_rigidity_20261025.md and audit), and BVE broad-velocity observation identities (broad_velocity_entropy_20261025.md and audit). None removes its identified full-target gap. Legendre contact/slope-spread KABP1–6 now also has a complete separate review (kinetic_abp_audit_20261025.md). Velocity-modulus interpolation VM25 remains a written candidate. Feedback-excursion FE1–3 exposes a nonsticky entrance-law obligation; no contraction is asserted. US moment-entropy and SF signed-flux probes retain explicit signed terms and normalization losses. Finite-grid Bellman occupations are reproducible diagnostics only, not PDE certificates.
+The current window remains active until 2026-10-25T13:12:16Z. Checked new auxiliary results include BC25 first affine-phase capture, VM25 velocity-to-full-modulus interpolation, CR d1 fiber-flatness rigidity, SEB stopped near-high path budgets, CPO actual contact-path ordering, CFM concave-fiber projected maximum estimate, BVE projected entropy identities, KABP contacts/slope spread, and MCB logarithmic collision budgets at kinetic Moreau contacts. Exact scopes and frozen-source audits are indexed in SUMMARY.md. None proves the unrestricted estimate.
 
-Current new mechanisms: nonsticky feedback-manifold capture, stopped calibrated-path/velocity-contact dichotomy, and genuinely projected entropy. The earlier UTA reduction remains available. No full-target candidate or audit_packet exists.
+The current positive analytic mechanism is MCB: both collision signs are controlled at nonlinear contacts after logarithmic scale averaging. Transfer from compressed contact centers to the original oscillation is unproved. A time-inclusive envelope strengthening is under development. CFM identifies the concave-envelope transport defect; MFB keeps its exact signed gap storage and bulk collision remainder. CPO/SEB retain actual PDE paths and their own value deficit. Generic one-fan UI and all-pairs-crossing overlap have explicit Cantor obstructions (CFE/DCF), so these cannot be assumed.
+
+Coupling work has a checked first-phase capture and exact excursion costs, plus a candidate inward-band stopped contraction and fixed-cutoff endpoint-transfer lemma. A whole full-state capture/renewal cycle is still missing. Saved numerical scripts and raw outputs are diagnostics, not certificates. The earlier UTA reduction remains available. No full-target candidate or audit_packet exists.
 
 ## CONDITIONAL_RESULTS_AND_OPEN_OBLIGATIONS
 

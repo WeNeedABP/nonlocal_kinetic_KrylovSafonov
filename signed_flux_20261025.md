@@ -136,3 +136,71 @@ To verify the normalization, write the left integrand as
                   |partial_x g_delta| * g_delta/(delta+g_delta),
 
 and apply SF4.1 to nu/delta. Thus SF4.2 cannot be divided by delta while retaining the same small-mass factor: the entropy threshold changes. Under only m_delta<=A delta^alpha with alpha<1, SF4.3 gives no gain over C M/delta at small delta. In particular an integrability argument based on delta^(-1+alpha*kappa) for the normalized density would be invalid.
+
+## SF5 — A positive inverse-velocity energy with a projected L2 coercivity
+
+This is a smooth diagnostic identity, not a rough-law estimate. Let mu(t,x,v)>=0 be a smooth density, periodic in x, supported in |v|<=R with R>0, satisfying
+
+    T mu=(1/beta) partial_vv(a J_beta mu)+S,
+    l<=a<=L_a,
+
+on a time interval, with all displayed energies finite and integrations by parts justified. The signed source S is included explicitly; its energy pairing is not bounded here. Equivalently, the source-free identity is an instantaneous calculation at a time with a compact-velocity prior; compact velocity support is not asserted to persist for the source-free full jump evolution. Write rho=int mu dv, c_R=j_beta(2R)>0, and choose a fixed ell>0 with ell>=L_a/(l c_R). Put
+
+    R_ell=(1-ell^2 partial_vv)^(-1),
+    g=R_ell mu,
+    E=int mu g=int(g^2+ell^2 g_v^2),
+    D=int mu J_beta mu.
+
+Then
+
+    E'(t)+(l/(beta ell^2))D(t)
+       <=2 ell^2 integral g_x g_v+2 integral g S,          (SF5.1)
+    D(t)>=c_R integral rho(t,x)^2 dx.                     (SF5.2)
+
+For each fixed x, the resolvent kernel is exp(-|v|/ell)/(2ell), so g<=rho/(2ell). Since J_beta has mass one,
+
+    integral g J_beta mu dv <=rho^2/(2ell),
+    integral mu J_beta mu dv >=c_R rho^2.
+
+The second inequality uses |v-u|<=2R on the support of the two copies of mu and monotonicity of j_beta, which follows directly from BP1.1. Thus
+
+    integral a J_beta mu (g-mu)
+       <=[L_a/(2ell c_R)-l]D <=-(l/2)D.
+
+Differentiating E and using g_vv=(g-mu)/ell^2 gives the collision contribution at most -l D/(beta ell^2). The transport contribution is exactly
+
+    -2 integral g v mu_x
+       =2 integral v g_x(g-ell^2 g_vv)
+       =2 ell^2 integral g_x g_v.
+
+The remaining term containing v partial_x(g_v^2) integrates to zero by periodicity. The source contributes exactly2 integral g S. These calculations prove SF5.1–SF5.2 without differentiating a.
+
+The utility is the exact coercivity: a bound for the signed cross term would control the projected L2 density directly, rather than only a negative spatial Sobolev norm. The limitations are equally material. The cross term has not been controlled, and for a deterministic spatial starting point E(0) diverges under removal of a spatial mollifier. A bounded velocity cutoff law also carries stopping/tail sources whose energy pairing has not been paid. Consequently SF5 is not asserted as a cutoff-uniform estimate for actual laws, and does not close UTA.
+
+## SF6 — Exact auxiliary sign for broad Gaussian predictors
+
+This complements BVE3 in broad_velocity_entropy_20261025.md, frozen52a8dacef07964e6cc3842f35a60d5e8481bf3bd. Work on the spatial torus. Let a fixed probability prior (X,U) have |U|<=R. Fix L>0, a C1 positive function D(h), and epsilon in{-1,+1}. Let q_h be the independent product-Gaussian observation of
+
+    (X+epsilon h U,U),
+
+with spatial variance D(h) and velocity variance L. Put Ubar_h=E[U|observations] and H(q)=integral q log q. Then
+
+    partial_h H(q_h)
+       =epsilon integral Ubar_h (q_h)_x
+                    -(D'(h)/2) F_x(q_h).                 (SF6.1)
+
+Indeed differentiation of the latent predictor gives -epsilon partial_x(q_h Ubar_h); differentiation of the spatial Gaussian gives (D'/2)partial_xx q_h. Integration by parts proves SF6.1. The positive spatial Gaussian on the torus and bounded U justify all pairings and entropy differentiations.
+
+The correlated physical observation is
+
+    x=X-epsilon h eta+zeta,    v=U+eta,
+    eta~G_L, zeta~G_(D(h)) independent,
+
+so p_h(x,v)=q_h(x+epsilon h v,v). Its Gaussian transport commutator is epsilon h L partial_xx p_h-L partial_xv p_h. By the same exact shear computation as BVE3, its contribution to the ordinary entropy derivative is
+
+    Flux_h=L integral (q_h)_x (q_h)_v/q_h
+          =integral Ubar_h (q_h)_x
+          =epsilon partial_h H(q_h)
+                    +epsilon (D'(h)/2)F_x(q_h).          (SF6.2)
+
+Consequently the forward predictor epsilon=+1 produces the desired positive auxiliary entropy derivative but also a positive spatial Fisher term when D'>0. The backward predictor reverses both signs; it does not give the same h=0 entropy boundary with a free favorable Fisher term. This is an exact sign diagnostic for this particular predictor/Gaussian construction. It does not exclude a different physical-time compensator or a different auxiliary family.

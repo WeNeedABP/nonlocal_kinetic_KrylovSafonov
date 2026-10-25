@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 045e1231feda527efae8bea195d1f9de181582a2
-SUMMARY: Active six-hour continuation; exact target unresolved, new reviewed auxiliary progress and live obligations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Deadline13:12:16Z Oct25; original hypotheses retained.
-READ_NEXT: Current-window progress and next actionable gap.
+SOURCE_HASH: b147af9c4f4b803be18ea557676268b31d5d9639
+SUMMARY: Exact target unresolved; active six-hour window and current checked lemmas, candidates and next transfer obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Deadline2026-10-25T13:12:16Z; original hypotheses and quantifiers retained.
+READ_NEXT: Current-window progress and next positive route.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -1545,10 +1545,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen35cd212ea8d260aaaf67d6c6394fd0309fbb83a
 READ_NEXT: Finite actual construction, mu independent of stack length and limit-before-covering.
 
 FILE: execution_window_20261025_6h.md
-SOURCE_HASH: b8ffc7a217183c6c1cfbad9b3fef946a083b84f7
-SUMMARY: Observed timing and actual mathematical/persistence milestones for current six-hour window.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live execution; no active-compute duration claimed.
-READ_NEXT: Latest event and fixed deadline.
+SOURCE_HASH: 57f244b22de739310915828905fb9fe0958f2482
+SUMMARY: Observed timing and actual research/persistence milestones in the active six-hour continuation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live execution only; no separately measured active-compute duration.
+READ_NEXT: Latest event and unchanged deadline.
 
 FILE: continuation_launch_20261025_6h.txt
 SOURCE_HASH: f7ab5c63a3c59e26552ce097baeea9f87e23a82a
@@ -1582,9 +1582,9 @@ READ_NEXT: Whole proof and exact extra solution hypothesis.
 
 FILE: velocity_modulus_interpolation_20261025.md
 SOURCE_HASH: 5ac0e9e16884740a83678312b98953d597b4e08d
-SUMMARY: Author-checked VM25: any local uniform velocity Cbeta estimate implies full Euclidean Cbeta/(1+sigma), every dimension.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Separate review pending; velocity seminorm bound remains unproved.
-READ_NEXT: Actual cutoff comparison, transport rectangle and nested absorption.
+SUMMARY: CHECKED VM25: a uniform local velocity Cbeta estimate implies full Euclidean Cbeta/(1+sigma), in every dimension.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate velocity_modulus audit; the velocity estimate itself remains unproved.
+READ_NEXT: Transport rectangle and nested absorption.
 
 FILE: kinetic_abp_20261025.md
 SOURCE_HASH: 6d530444482eacf598b0fe22195f4840d23d2feb
@@ -1593,16 +1593,16 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate audit at6d530444482eacf598b0fe
 READ_NEXT: Positive contactgap and exact sigma>=1 versus belowone scope.
 
 FILE: uniform_switching_20261025.md
-SOURCE_HASH: 2ad1855a4b4b86f7e9cdebb151658331f4459598
-SUMMARY: Author-checked US2 compression-cancelling moment entropy; US3 actual fullkernel instantaneous heatflux obstruction; finite-grid UTA diagnostic.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No integrated flux bound or uniform switching modulus; numerics not a PDE certificate.
-READ_NEXT: Signed heatflux and reproducible Bellman probe settings/results.
+SOURCE_HASH: b1d59eb8277cc8278bc98f6d799eccb31d6ef50a
+SUMMARY: US2–3 checked: exact compression-cancelling moment entropy and actual full-stable instantaneous heat-flux obstruction; US4 finite-grid diagnostic.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No integrated flux bound or UTA modulus; numerical experiment is not a PDE certificate.
+READ_NEXT: Signed heat flux and reproducible Bellman settings.
 
 FILE: signed_flux_20261025.md
-SOURCE_HASH: cb449fcb91c5702aae40ac5551e2e139dbd2ce82
-SUMMARY: Author-checked SF1–4: sharp broad/potential comparisons, primitive mixedflux, and exact mass gain with normalization warning.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No full entropy closure; unnormalized gain does not transfer to density approximation.
-READ_NEXT: SF4 normalized denominator and remaining critical loss.
+SOURCE_HASH: be84f9f19acb7e40e767050c14dfd0cf8fbf8211
+SUMMARY: Author-checked SF1–6: broad-potential comparison, primitive flux, normalization losses, inverse-resolvent diagnostic and predictor sign.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No entropy closure or uniform switching bound.
+READ_NEXT: Signed mixed flux and exact remaining costs.
 
 FILE: broad_velocity_entropy_20261025.md
 SOURCE_HASH: 52a8dacef07964e6cc3842f35a60d5e8481bf3bd
@@ -1624,6 +1624,132 @@ READ_NEXT: Fullsource reconstruction and exact sigma-dependent conclusions.
 
 FILE: feedback_excursion_20261025.md
 SOURCE_HASH: 6f3ae98d54ccb257ee4d9e84dcf21deb4d69fb20
-SUMMARY: Author-checked FE1–3: exact reset/doubling excursion costs and nonsticky entrance-law obstruction for feedback coupling.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No full-distance contraction; treating all residual launches independently diverges.
-READ_NEXT: Rare doubling costs and moving q near zero.
+SUMMARY: CHECKED FE1–3: exact reset/doubling excursion costs and moving-target entrance-law obligation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root scoped whole review; no full-distance contraction or sticky continuation.
+READ_NEXT: Rare doubling area and nonintegrable entrance hazard.
+
+FILE: velocity_modulus_audit_20261025.md
+SOURCE_HASH: 3c91d45c66b758a345b634eb1fb5ce4bedc3ffab
+SUMMARY: Whole separate NO_GAP_FOUND for VM25, including stopped comparison, essential norms and interpolation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen5ac0e9e16884740a83678312b98953d597b4e08d; no full-target conclusion.
+READ_NEXT: Exact conditional premise and localization.
+
+FILE: stopped_envelope_budget_20261025.md
+SOURCE_HASH: df807fc3550f1fe471bfbae48bd6997704fdee10
+SUMMARY: CHECKED SEB: near-high velocity envelopes admit calibrated backward paths with a stopped integral deficit budget.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review; a path budget does not control an isolated crossing or a thin valley.
+READ_NEXT: SEB path construction, high-region exit and center switching.
+
+FILE: stopped_envelope_budget_audit_20261025.md
+SOURCE_HASH: f702bed729f68850df36d48f2dd4b7b1d97274bb
+SUMMARY: Whole separate NO_GAP_FOUND for SEB, with independent derivation before reading disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozendf807fc3550f1fe471bfbae48bd6997704fdee10; no fan-overlap conclusion.
+READ_NEXT: One-sided calibration and every-prefix stopping.
+
+FILE: contact_path_ordering_20261025.md
+SOURCE_HASH: d21e6ed1dc5d6e6d5963d19228c1ba56e8c2eec1
+SUMMARY: CHECKED CPO1–5: actual contact paths retain the deficit budget; scalar ordered centers yield ordered fans.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole audit after density-factor repair; quantitative separation depends on solution derivatives. Final informal paragraph excluded.
+READ_NEXT: Actual-contact Euler construction and solution-dependent separation.
+
+FILE: contact_path_ordering_audit_20261025.md
+SOURCE_HASH: dbc88ae528cb34adea6cccac16381b40a7a8b25b
+SUMMARY: Whole separate NO_GAP_FOUND for CPO1–5 after explicit positive center length and density normalization repair.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozend21e6ed1dc5d6e6d5963d19228c1ba56e8c2eec1; last informal paragraph excluded.
+READ_NEXT: Fan monotonicity and precise density factor.
+
+FILE: concave_fiber_maximum_20261025.md
+SOURCE_HASH: d3577e9a072ba01be78c0cc8e718465fb5827a9b
+SUMMARY: CHECKED CFM1–5: an all-dimensional projected-source maximum estimate for nonnegative concave velocity fibers with zero exterior/inflow data.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Concavity and boundary hypotheses are extra; the general envelope has an uncontrolled signed transport defect.
+READ_NEXT: Central negative collision and free-characteristic averaging.
+
+FILE: concave_fiber_maximum_audit_20261025.md
+SOURCE_HASH: 88cabe633368a7b9b3f644c6b41c88add79dc5c3
+SUMMARY: Whole separate NO_GAP_FOUND for CFM1–5, including essential-source repair at each endpoint.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozend3577e9a072ba01be78c0cc8e718465fb5827a9b; auxiliary concave scope only.
+READ_NEXT: Tail signs, central chunk and first-exit integration.
+
+FILE: fiber_contact_upgrade_20261025.md
+SOURCE_HASH: 4082553df2d24a8f364a9d041cf0308f36b2fc66
+SUMMARY: FCU1–2 checked in separate review: fiber L1 error controls a pointwise contact gap when the transport test is bounded.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain additive Ca from quadratic contact penalty; FCU3 application qualification recorded in audit.
+READ_NEXT: Good-annulus negative collision and exact exponents.
+
+FILE: fiber_contact_upgrade_audit_20261025.md
+SOURCE_HASH: b6fa424808615bb291b7bb3f8bab9766d24f8f38
+SUMMARY: Separate review finds no gap in FCU1–2 and records the additive quadratic-penalty qualification in its application.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Source hash and exact application scope are in the audit; no crossing-time selection is supplied.
+READ_NEXT: Annulus argument and bounded-transport premise.
+
+FILE: flat_transport_holder_obstruction_20261025.md
+SOURCE_HASH: a882e619cf6f1e8f708f6abaf15b396fe9486b19
+SUMMARY: CHECKED FTO: arbitrarily small smooth perturbations of exact kinetic transport can destroy every Holder estimate, with constant stable diffusion and zero source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The transport is modified; this is not a target counterexample.
+READ_NEXT: Flat velocity cell, additive-functional atom and Fourier nondecay.
+
+FILE: flat_transport_holder_obstruction_audit_20261025.md
+SOURCE_HASH: 44fc95b655b16094d6eb0f29be1e5d6d44c86fdb
+SUMMARY: Whole separate NO_GAP_FOUND for FTO after higher-exponent convention repair.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Final sourcea882e619cf6f1e8f708f6abaf15b396fe9486b19; only modified transport.
+READ_NEXT: Actual smooth Feynman–Kac family and all-exponent scope.
+
+FILE: uniform_switching_moment_audit_20261025.md
+SOURCE_HASH: 3b0c12504f8f5e80654f8a3f7ea77b7dae08ab9f
+SUMMARY: Separate scoped NO_GAP_FOUND for US2–US3 moment identity and realized initial-time heat flux.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozenb1d59eb8277cc8278bc98f6d799eccb31d6ef50a; numerical material excluded.
+READ_NEXT: Compression cancellation and compact moment tests.
+
+FILE: switching_excursion_audit_20261025.md
+SOURCE_HASH: 4cfe4f9040de5a5a1d5f23fe32a63a7f4d1d1b23
+SUMMARY: Root reconstruction finds NO_GAP_FOUND in US1–3 and complete FE1–3 auxiliary calculations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Shared context disclosed; excludes numerical probes and any completed feedback coupling.
+READ_NEXT: Rare doubling costs and singular entrance hazard.
+
+FILE: feedback_renewal_numerics_20261025.md
+SOURCE_HASH: 114052eceb8877e5458e117daf9e3ddd8ad0f9f6
+SUMMARY: Executed exact finite-proposal feedback diagnostics with two scripts and ten raw outputs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Finite cap and cutoff only; small inward-case gain and decreasing shrinking-ball capture are not PDE evidence.
+READ_NEXT: Model marginals, run settings, limitations and output filenames.
+
+FILE: inward_flight_contraction_20261025.md
+SOURCE_HASH: a5cb5357fb073a0c5698306bf3f33a0cc3aa69bf
+SUMMARY: Author-checked IFL: stopped small-power contraction in a sufficiently fast inward angular band.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full unmatched noise and overshoots retained; entry into the band and a whole cycle remain open.
+READ_NEXT: Exact angular hypothesis and stopped estimate.
+
+FILE: finite_cutoff_endpoint_transfer_20261025.md
+SOURCE_HASH: b8dd7c6aac297835d41f487ae80207181b5ffeff
+SUMMARY: Author-checked FCT: fixed-cutoff approximate full-state capture transfers to exact terminal overlap.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Uniform approximate full-state capture remains an unproved premise; limits must follow the stated order.
+READ_NEXT: Fixed-cutoff terminal TV continuity and measurable lifting.
+
+FILE: moving_face_budget_20261025.md
+SOURCE_HASH: f53c5b4529ba08edbf929197199c7d53a012223f
+SUMMARY: Author-checked MFB: exact moving-face gap storage/flux identities and a local diagnostic retaining the signed bulk collision remainder.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No bound across face topology changes or on the collision remainder; endpoint-motion correction is explicit.
+READ_NEXT: MFB3 exact budget and MFB5 expansion-sign caveat.
+
+FILE: contact_fan_entropy_20261025.md
+SOURCE_HASH: 5e552aedd18d52465cb0d19f1b5f94a84f65d5f5
+SUMMARY: Author-checked CFE: stationary smooth bounded-source target solutions can have concentrating actual Moreau contact-fan measures.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: One-fan UI obstruction only; no opposite extrema and no target counterexample.
+READ_NEXT: Cantor quantiles, uniform collision bound and actual calibrated paths.
+
+FILE: dual_cantor_fans_20261025.md
+SOURCE_HASH: 33307be28d1a1887a6671061ddcf40b3b8740a8e
+SUMMARY: Author-checked DCF: every pair of two transverse ordered Cantor fans crosses while their occupation measures are mutually singular.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Geometric construction only; not realized as opposite near-extrema of one small-source target solution.
+READ_NEXT: Crossing-time singular traces and exact missing same-solution condition.
+
+FILE: moreau_contact_budget_20261025.md
+SOURCE_HASH: 4ce786bebe89eeb2e6cb79a6a9273a148d2ffe5c
+SUMMARY: CHECKED MCB1–4: full-class positive and negative collision budgets at kinetic Moreau contacts, sublinear across logarithmic scales.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root whole review; center measure may compress at contacts, and oscillation transfer remains open.
+READ_NEXT: Matrix identity, layer cake and signed transport integration.
+
+FILE: moreau_contact_budget_audit_20261025.md
+SOURCE_HASH: 1e586aa1eaa4ebf9adcaf761f28ab873f872141a
+SUMMARY: Root whole NO_GAP_FOUND for MCB1–4 with shared-context provenance disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen4ce786bebe89eeb2e6cb79a6a9273a148d2ffe5c; later time-envelope extensions excluded.
+READ_NEXT: All matrix, layer-cake and equation-integration details.

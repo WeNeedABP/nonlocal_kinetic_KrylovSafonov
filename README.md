@@ -45,6 +45,8 @@ The previous six-hour continuation is preserved in [execution_window_20261024_6h
 
 New intermediate proofs include [first affine-phase capture](backward_coupling_20261025.md), [one-dimensional fiber-flatness rigidity](compactness_rigidity_20261025.md), [velocity-modulus interpolation](velocity_modulus_interpolation_20261025.md), [Legendre contacts](kinetic_abp_20261025.md), and [projected entropy observation](broad_velocity_entropy_20261025.md). Their audits and exact remaining gaps are indexed in SUMMARY.md. None is claimed as a proof of the unrestricted estimate.
 
+Recent positive mechanisms: [logarithmic contact collision budget](moreau_contact_budget_20261025.md), [stopped near-high paths](stopped_envelope_budget_20261025.md), and [concave-fiber maximum estimate](concave_fiber_maximum_20261025.md). Each has a written whole review. [Moving-face identities](moving_face_budget_20261025.md) retain the signed term still blocking the envelope argument. [Feedback diagnostics](feedback_renewal_numerics_20261025.md) include scripts and raw results. These intermediate results do not resolve the full target.
+
 ### Current continuation notes
 
 - [Refreshment comparison](refreshment_probe.md) and [actual/free-flight estimate](refreshment_audit_probe.md): quantitative results; modified-law overlap remains open.

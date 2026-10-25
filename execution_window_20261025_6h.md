@@ -14,3 +14,5 @@ Authorized continuation: `continuation_launch_20261025_6h.txt`.
 07:13Z: launched four concrete research branches: uniform switching, direct kinetic ABP, signed flux, and backward multistage coupling. Root investigates a new occupation mechanism and owns persistence.
 
 2026-10-25T07:43:56.030027+00:00: first mathematical milestone prepared. BC25 first phase capture, CR d1 flatness rigidity, and BVE projected entropy observation have separate whole written reviews. VM25 interpolation and KABP1–6 are written; KABP audit active. US/SF probes and finite-grid Bellman code/output saved. Fulltarget unresolved; live research continues to unchanged13:12:16Z deadline.
+
+2026-10-25T08:36:35.628588+00:00: second mathematical milestone prepared. Added complete SEB/VM25/CPO/CFM reviews, scoped US/FE checks, MCB contact budget and root whole review, moving-face identities, exact contact-fan obstructions, and all feedback code/raw output. Previous milestone main3c746f2fe93e9f249f81dc953e0e49aaa8092249 independently reverified08:34:08Z. Full target unresolved. Current window continues to13:12:16Z.

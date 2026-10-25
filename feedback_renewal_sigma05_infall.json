@@ -1,0 +1,278 @@
+{
+  "scope": "Exact finite-proposal feedback coupling diagnostic in d=1.\n\nThe difference has full common lambda-stable small noise below delta, which\ncancels identically and need not be sampled.  Above delta, coordinate one has\nlambda nu and coordinate two has Lambda nu.  A truncated-overlap baseline\ncoupling sends q=Vdiff+b sign(Xdiff)|Xdiff|^(1/(1+sigma)) to 0 or 2q.\nBaseline proposals synchronize when |q|<cap.  All marginal jump rates are\nexact; no Euler time step is used.  Different constant marginals are a toy\nfor pre-coalescence behavior, not a same-kernel Holder counterexample.\n",
+  "results": [
+    {
+      "n": 20000,
+      "sigma": 0.5,
+      "delta": 0.01,
+      "cap": 0.01,
+      "b": 0.25,
+      "initial_position_difference": 0.7155417527999328,
+      "initial_velocity_difference": -0.2,
+      "initial_kinetic_radius": 1.0,
+      "infall": true,
+      "horizon": 7.155417527999327,
+      "threshold": 0.1,
+      "exit_radius": 4,
+      "lower": 1,
+      "upper": 2,
+      "seed": 7121600,
+      "capture_before_exit": {
+        "mean": 0.0038,
+        "standard_error": 0.0004350717922058595
+      },
+      "exit_before_capture": {
+        "mean": 0.9962,
+        "standard_error": 0.0004350717922058595
+      },
+      "mean_capture_time_given_capture": 0.7522558132315657,
+      "costs": {
+        "0.05": {
+          "terminal_radius_power": {
+            "mean": 1.493075229289339,
+            "standard_error": 0.001515461775553801
+          },
+          "stopped_radius_power": {
+            "mean": 1.1632231503096397,
+            "standard_error": 0.0008834902240528964
+          },
+          "stopped_cost_with_ball_capture_set_to_zero": {
+            "mean": 1.1599337943158834,
+            "standard_error": 0.0010100241566260901
+          }
+        },
+        "0.1": {
+          "terminal_radius_power": {
+            "mean": 2.275203831556313,
+            "standard_error": 0.005165399724722487
+          },
+          "stopped_radius_power": {
+            "mean": 1.368698416381248,
+            "standard_error": 0.0024302893126195565
+          },
+          "stopped_cost_with_ball_capture_set_to_zero": {
+            "mean": 1.36584836298661,
+            "standard_error": 0.0024877158815811836
+          }
+        },
+        "0.25": {
+          "terminal_radius_power": {
+            "mean": 9.529099794339858,
+            "standard_error": 0.11577031881616676
+          },
+          "stopped_radius_power": {
+            "mean": 2.495713210430575,
+            "standard_error": 0.029311164304016847
+          },
+          "stopped_cost_with_ball_capture_set_to_zero": {
+            "mean": 2.4938494589582625,
+            "standard_error": 0.029318299974508813
+          }
+        }
+      },
+      "marginal_checks": {
+        "first": {
+          "mean": 0.006958927723510266,
+          "standard_error": 0.005001424742403682,
+          "expected_large_jump_characteristic": 2.649015242345835e-16,
+          "z_score": 1.391389070500248
+        },
+        "second": {
+          "mean": -0.005280408028251741,
+          "standard_error": 0.005029940096032283,
+          "expected_large_jump_characteristic": 7.017281754180562e-32,
+          "z_score": -1.0497954105690108
+        }
+      },
+      "events": 11443884,
+      "baseline_events": 5720027,
+      "reset_events": 120502,
+      "doubling_events": 121184,
+      "max_branch_probability_sum": 0.9999999999135688,
+      "iterations": 664,
+      "elapsed_seconds": 1.4308078680001017
+    },
+    {
+      "n": 20000,
+      "sigma": 0.5,
+      "delta": 0.01,
+      "cap": 0.01,
+      "b": 1,
+      "initial_position_difference": 0.3535533905932738,
+      "initial_velocity_difference": -0.5,
+      "initial_kinetic_radius": 1.0,
+      "infall": true,
+      "horizon": 1.4142135623730951,
+      "threshold": 0.1,
+      "exit_radius": 4,
+      "lower": 1,
+      "upper": 2,
+      "seed": 7121601,
+      "capture_before_exit": {
+        "mean": 0.01675,
+        "standard_error": 0.0009074761983944992
+      },
+      "exit_before_capture": {
+        "mean": 0.9715,
+        "standard_error": 0.0011766293906052751
+      },
+      "mean_capture_time_given_capture": 0.5950386725198602,
+      "costs": {
+        "0.05": {
+          "terminal_radius_power": {
+            "mean": 1.2751356295714191,
+            "standard_error": 0.0012972473952240244
+          },
+          "stopped_radius_power": {
+            "mean": 1.1573336338713496,
+            "standard_error": 0.0009276231297237703
+          },
+          "stopped_cost_with_ball_capture_set_to_zero": {
+            "mean": 1.1427585069760668,
+            "standard_error": 0.001379159763793324
+          }
+        },
+        "0.1": {
+          "terminal_radius_power": {
+            "mean": 1.6596262070400052,
+            "standard_error": 0.003826889918722761
+          },
+          "stopped_radius_power": {
+            "mean": 1.3566299730211628,
+            "standard_error": 0.002554616622878464
+          },
+          "stopped_cost_with_ball_capture_set_to_zero": {
+            "mean": 1.3439367362658443,
+            "standard_error": 0.002785249272557075
+          }
+        },
+        "0.25": {
+          "terminal_radius_power": {
+            "mean": 4.3759217170298434,
+            "standard_error": 0.07403783645058909
+          },
+          "stopped_radius_power": {
+            "mean": 2.4889046405066075,
+            "standard_error": 0.05209364785842299
+          },
+          "stopped_cost_with_ball_capture_set_to_zero": {
+            "mean": 2.480482702373423,
+            "standard_error": 0.05211166466474945
+          }
+        }
+      },
+      "marginal_checks": {
+        "first": {
+          "mean": 0.004874627358663995,
+          "standard_error": 0.005004837929738428,
+          "expected_large_jump_characteristic": 0.0008343374693449702,
+          "z_score": 0.8072768681103297
+        },
+        "second": {
+          "mean": -0.004711754911933323,
+          "standard_error": 0.005000259149412844,
+          "expected_large_jump_characteristic": 6.961190127529691e-07,
+          "z_score": -0.9424413595642211
+        }
+      },
+      "events": 2264252,
+      "baseline_events": 1130239,
+      "reset_events": 58182,
+      "doubling_events": 57821,
+      "max_branch_probability_sum": 0.9999999999963095,
+      "iterations": 162,
+      "elapsed_seconds": 0.32210520699982226
+    },
+    {
+      "n": 20000,
+      "sigma": 0.5,
+      "delta": 0.01,
+      "cap": 0.01,
+      "b": 4,
+      "initial_position_difference": 0.0894427190999916,
+      "initial_velocity_difference": -0.8,
+      "initial_kinetic_radius": 1.0,
+      "infall": true,
+      "horizon": 0.22360679774997896,
+      "threshold": 0.1,
+      "exit_radius": 4,
+      "lower": 1,
+      "upper": 2,
+      "seed": 7121602,
+      "capture_before_exit": {
+        "mean": 0.047,
+        "standard_error": 0.00149655002692832
+      },
+      "exit_before_capture": {
+        "mean": 0.42605,
+        "standard_error": 0.003496738656814618
+      },
+      "mean_capture_time_given_capture": 0.14715264817086018,
+      "costs": {
+        "0.05": {
+          "terminal_radius_power": {
+            "mean": 1.0810491498778543,
+            "standard_error": 0.0009469931343161152
+          },
+          "stopped_radius_power": {
+            "mean": 1.069611296197565,
+            "standard_error": 0.0008883319537830436
+          },
+          "stopped_cost_with_ball_capture_set_to_zero": {
+            "mean": 1.0286445996816684,
+            "standard_error": 0.0018167416632909714
+          }
+        },
+        "0.1": {
+          "terminal_radius_power": {
+            "mean": 1.1866022875844724,
+            "standard_error": 0.002389556283316807
+          },
+          "stopped_radius_power": {
+            "mean": 1.159850209022015,
+            "standard_error": 0.0021968304259578184
+          },
+          "stopped_cost_with_ball_capture_set_to_zero": {
+            "mean": 1.124117417326734,
+            "standard_error": 0.0027468051111496313
+          }
+        },
+        "0.25": {
+          "terminal_radius_power": {
+            "mean": 1.8085150951771725,
+            "standard_error": 0.02939647339082016
+          },
+          "stopped_radius_power": {
+            "mean": 1.677150719252878,
+            "standard_error": 0.026321592299731238
+          },
+          "stopped_cost_with_ball_capture_set_to_zero": {
+            "mean": 1.6533490929588246,
+            "standard_error": 0.026385203424686896
+          }
+        }
+      },
+      "marginal_checks": {
+        "first": {
+          "mean": 0.329724791955337,
+          "standard_error": 0.004960042440802585,
+          "expected_large_jump_characteristic": 0.32600284436304344,
+          "z_score": 0.7503862389716371
+        },
+        "second": {
+          "mean": 0.10622834379532532,
+          "standard_error": 0.005039769446790051,
+          "expected_large_jump_characteristic": 0.10627785453279474,
+          "z_score": -0.009824008417876347
+        }
+      },
+      "events": 357981,
+      "baseline_events": 179079,
+      "reset_events": 17388,
+      "doubling_events": 17655,
+      "max_branch_probability_sum": 0.9999999999059193,
+      "iterations": 38,
+      "elapsed_seconds": 0.05624704199999542
+    }
+  ]
+}
