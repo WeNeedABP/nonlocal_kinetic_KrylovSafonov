@@ -42,6 +42,9 @@ Revealing the initial branch leaves an order-T interaction defect.
 The audited [stopped posterior theorem](stopped_record_posterior_energy_20261026b.md)
 now gives full INTERIOR outgoing label energy <=delta, with **no exit-
 probability floor**. Its observer retains actual exit records; the
+[transport-sign correction](stopped_posterior_transport_sign_addendum_20261026b.md)
+explicitly reflects the spatial coordinate in its PDE application.
+The
 [positive-fiber lemma](killed_sci_positive_velocity_fibers_20261026b.md)
 justifies receiving versions. This closes the full-activity interface
 in the earlier [relative-variance argument](relative_variance.md).
@@ -57,6 +60,10 @@ allow growing numbers of renewals. The
 [stopped backward-predictor application](stopped_posterior_factorial_reset_budget_20261026b.md)
 pays each descendant's original energy from its birth error, with zero
 source. These have separate reviews; no overlap lower bound follows.
+The reviewed [energy-moment bound](posterior_energy_moments_and_control_rate_20261026b.md)
+pays actual predictable added-reset rates of order log(1/delta)/loglog(1/delta),
+including original interior energy. Endpoint focusing still prevents a
+generic total-variation fast-reset limit.
 
 For receivers, [autonomous kernels](autonomous_receiver_spatial_overlap_20261026b.md)
 admit actual spacetime overlap without an invariant-weight assumption.
@@ -91,6 +98,10 @@ The latter has an audit and adds negative curvature credit. Global angular
 contraction is open; finite diagnostics and a reproduced one-angle
 certificate are not global proofs. Extra-premise velocity-flatness results
 still retain their stated limitations.
+
+Actual-law tests now exclude persistent spatial majority codes and one
+[correlated two-phase family](correlated_joint_riesz_code_reset_obstruction_20261026b.md).
+They do not exclude general correlated phase memory or prove the target.
 
 Proper-subclass Holder theorems and all supporting proofs, failures,
 source checks and audits remain indexed in SUMMARY. Separate LLM reviews

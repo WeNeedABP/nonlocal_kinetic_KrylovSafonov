@@ -44,19 +44,35 @@ Let eta_r(W_r)=E[I|W_r] and R(r)=E eta_r(W_r)^2. On the live component
 write its subprobability densities p_r,q_r and eta_r(z)=q_r(z)/p_r(z).
 The entropy R includes both live and absorbed components.
 
-For the original normalized solution 0<=f<=1, suppose the stopped
+APPLICATION SIGN CORRECTION (26 October 2026): the probability proofs
+below use Y'=V. For the original PDE, let X be SCI's backward position,
+X'=-V, and set Y=-X. Use g(t,y,v)=f(t,-y,v). In increment notation,
+the original reflected kernel is Ktilde_0(t,y,v,w)=K(t,-y,v,w),
+and the process kernel is Ktilde_epsilon(r,y,v,w)=
+K_epsilon(t_*-r,-y,v,w). Then
+g_t-v.grad_y g=L_Ktilde_0 g+h(t,-y,v), so g(t_*-r,Y_r,V_r) has drift
+-h+(L_Ktilde_epsilon-L_Ktilde_0)g, with both collision operators
+evaluated at the same physical time. This is exactly the SCI consistency
+error. All norms, source margins and exit
+records are preserved by reflection. The earlier frozen source
+42e8cdb0b4034dbeb510aa53923073a3a79aae5b incorrectly wrote the
+unreflected f with Y'=V in its PDE-application sentence. Its conditional
+posterior proof is unchanged; the explicit reflected convention repairs
+that sentence. See the separate sign/application review.
+
+For the reflected normalized solution 0<=g<=1, suppose the stopped
 near-extremal budget is
 
-    E|I-f(t_*-(r wedge rho),Z_(r wedge rho))|<=delta,
+    E|I-g(t_*-(r wedge rho),Z_(r wedge rho))|<=delta,
                                                 0<=r<=T. (SPE1.1)
 
 The actual exit value, including a velocity overshoot, is retained.
 NCL's original Dynkin
 argument supplies this with delta equal to the initial deficit plus
 T times the SCI source/consistency error. Define a deterministic
-predictor from W_r by f(t_*-r,Z_r) when live and by f at the recorded
+predictor from W_r by g(t_*-r,Z_r) when live and by g at the recorded
 actual exit otherwise. It has precisely the error in (SPE1.1). Since I
-is binary and f is [0,1]-valued, conditional-mean optimality gives
+is binary and g is [0,1]-valued, conditional-mean optimality gives
 
     R(0)-R(r)=E Var(I|W_r)<=delta.                       (SPE1.2)
 

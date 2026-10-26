@@ -173,6 +173,21 @@ The discrepancy is arbitrarily large, while the velocity oscillation
 can be made O(delta^2). The example uses ordinary smooth velocity
 contacts, not an assumption that a soft maximum is a true maximum.
 
+The parent pointed out a further strengthening. Subtract the SAME
+velocity-independent quadratic
+
+    [beta A^2/(4kappa^2 delta^2)]x_2^2
+
+from both active upper branches (and from their smooth velocity
+extension). This does not change velocity oscillation or any contact
+gradient at x_2=0. It cancels the transverse quadratic in (FCM4.2)
+exactly, so the minimized outer value becomes affine. A test equal to
+that affine value plus a positive fourth-order localization has a
+strict upper contact and ZERO transverse Hessian there. The covariance
+(FCM4.3) is unchanged. Thus it cannot be controlled merely by the
+outer test's transverse Hessian in this local argument. The permitted
+spatial neighborhood may be decreased to keep all values bounded.
+
 ## FCM5. Exact scope of this negative diagnostic
 
 The model is LOCAL: its spatial/time neighborhoods may shrink as K
@@ -192,3 +207,32 @@ additional global compatibility across centers, time, or contacts,
 or estimate (FCM3.1) by information not present in this local argument.
 The existing logarithmic/double-logarithmic derivative losses are not
 removed by (FCM2.1) alone.
+
+## FCM6. A formal partial Legendre transform has the same kink issue
+
+Define
+
+    Psi=U+kappa|c|^2,   Chi=kappa|c|^2-L.
+
+Both are convex in c. At differentiability/contact points the two
+inequalities in (FCM1.1) become the same exact form
+
+    Psi_t+(D_c Psi dot D_x Psi)/(2kappa)<=C,
+    Chi_t+(D_c Chi dot D_x Chi)/(2kappa)<=C.           (FCM6.1)
+
+For a genuinely smooth strictly convex Psi, its partial Legendre
+transform Phi(t,x,p)=sup_c[p dot c-Psi(t,x,c)] satisfies
+D_t Phi=-D_t Psi and D_x Phi=-D_x Psi at the dual point, where
+p=D_c Psi. Formally (FCM6.1) then gives
+
+    Phi_t+[p/(2kappa)] dot Phi_x>=-C.                 (FCM6.2)
+
+There is no justification here for applying (FCM6.2) across a convex
+center kink. At such a kink, the upper viscosity inequality for Psi
+may have no smooth upper test. Its Legendre transform fills the whole
+subgradient interval by mixtures of contact velocities. The derivative
+in x of that mixture need not transport at the mean contact velocity;
+the exact missing term is again (FCM3.1). FCM4 gives a local instance
+with arbitrary adverse size. Thus the partial-Legendre calculation is
+an exact smooth identity, not a valid regularization or closure of the
+full envelope system without an additional argument at center kinks.

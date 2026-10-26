@@ -9,11 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 3ee620888d321348fe7ccec96604194f96d5e8ed
-SUMMARY: Current exact target and active fixed window, inherited supporting results and new independently checked auxiliary results.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Receiving collision flux, global coupling sign and unrestricted Holder estimate remain open.
-READ_NEXT: Complete statement, proof and cited audit.
-
+SOURCE_HASH: b82735f7998f560d34c6ccce9cd9a7d53067ec58
+SUMMARY: Current exact target, fixed eight-hour deadline, milestone-six state, preserved inherited results and precise open interfaces. Target unresolved; research active.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -394,11 +393,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: 3080ee1cf9a7a835a054993e42cbabeb70089da1
-SUMMARY: Established concise research overview with new-window WRC/FCR/FSH/UBA auxiliary progress and exact open target links.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read precise source proofs and scopes before reuse.
-READ_NEXT: Complete statement, proof and cited audit.
-
+SOURCE_HASH: ccc4dd670488da348e73daeedd8fd81f46655b8d
+SUMMARY: Established concise overview and navigation. Corrected stopped-posterior PDE application, reviewed growing controls and actual relay/coupling constraints; target unresolved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
 
 FILE: refreshment_probe.md
 SOURCE_HASH: 283f37324fe8ff153fc76205b10e3a82882d86cb
@@ -5674,10 +5672,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricte
 READ_NEXT: Complete statement, proof, audit and cited source versions.
 
 FILE: execution_window_20261026_8h_b.md
-SOURCE_HASH: f7b587351560beef454f757b0aab66f91bc36387
-SUMMARY: ACTIVE second authorized window; fixed start18:32:01Z26October2026 and deadline02:32:01Z27October2026.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
-READ_NEXT: Complete statement, proof, audit and cited source versions.
+SOURCE_HASH: ed613981d82fcca86205906071988b68839a86a3
+SUMMARY: Fixed window observed 2026-10-26T18:32:01Z to2026-10-27T02:32:01Z; genuine milestones through22:29:04Z and upstream status. Research active, not a boundary.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
 
 FILE: actual_source_boundary_exit_obstruction_20261026b.md
 SOURCE_HASH: f174f168ae52278ae1f48de5f60e3e823b0aa140
@@ -6578,10 +6576,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Insp
 READ_NEXT: Complete statement and proof, with cited original-law interfaces.
 
 FILE: fixed_center_minimax_covariance_diagnostic_20261026b.md
-SOURCE_HASH: f55920419208c839c5a85078b88a66bcb8fa69fa
-SUMMARY: Fixed-center envelopes: an exact matching identity and its covariance gap; inspect its exact hypotheses and current proof status.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
-READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+SOURCE_HASH: ef1b29386f79b88a6f0706e115952aa307e91550
+SUMMARY: CHECKED local minimax diagnostic retains arbitrarily adverse transport covariance even with affine outer value and zero-Hessian test. Not a global PDE or velocity-flatness counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
 
 FILE: killed_sci_positive_velocity_fibers_20261026b.md
 SOURCE_HASH: ac1276d10faea5a79182ebfb2f8aa728c9651f07
@@ -6734,10 +6732,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Insp
 READ_NEXT: Complete statement and proof, with cited original-law interfaces.
 
 FILE: stopped_record_posterior_energy_20261026b.md
-SOURCE_HASH: 42e8cdb0b4034dbeb510aa53923073a3a79aae5b
-SUMMARY: Audited actual absorbing-record posterior dissipation: full INTERIOR jump energy<=delta with no exit-probability floor, via direct one-event Pythagoras on one law.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
-READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+SOURCE_HASH: 03f50b45ce5de6a6be074350a89886d2a6ce2d36
+SUMMARY: CHECKED SPE conditional original interior posterior energy <=delta with retained exit records. CORRECTED PDE application now explicitly uses Y=-X and reflected g and original/approximating kernels; TSA records the earlier sign error and review. No overlap lower bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
 
 FILE: stopped_record_posterior_energy_parent_audit_20261026b.md
 SOURCE_HASH: ad500e24c45fadaf36b356c792bfdc2704ef057b
@@ -6756,3 +6754,189 @@ SOURCE_HASH: 9f97e472c4869fec93e0b15b55661c8358eb6007
 SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
 READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: all_dimension_velocity_code_residence_loss_20261026b.md
+SOURCE_HASH: 7baf22d7158df9da5c6045bce46e3b1a77d750a6
+SUMMARY: CHECKED actual full-kernel write/read residence loss in every dimension for deterministic disjoint moving velocity codes. One branch loses at least c t/(tau+t). Does not cover recovery or general correlated phase storage.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: all_dimension_velocity_code_residence_loss_audit_20261026b.md
+SOURCE_HASH: 62f2ab472162220779c5fee5054a7610449ea874
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: approximate_velocity_sufficiency_audit_20261026b.md
+SOURCE_HASH: 8a83041eb02bfbc2960c3bb3efe46017ac6d0a6a
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: approximate_velocity_sufficiency_obstruction_20261026b.md
+SOURCE_HASH: 28aa38952008451991f4c8b10de74d72dc83b406
+SUMMARY: CHECKED rapid spatially gated write/repair refutes the specified approximate conditional-information replacement of exact no-hidden-X sufficiency. Shrinking horizon and noninterior scaling prevent a target counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: ballistic_write_and_residence_budget_audit_20261026b.md
+SOURCE_HASH: d1cb269859603c72a8195c7ebf05c719584624db
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: ballistic_write_and_static_residence_budget_20261026b.md
+SOURCE_HASH: cafb1923c769746c791e34315e198a6769796024
+SUMMARY: CHECKED scalar full-kernel residence constraints and moving-code extension; coarse write-time sufficiency is not a necessary write clock. General correlated recovery remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: bounded_bracket_product_independent_audit_20261026b.md
+SOURCE_HASH: 993e95909d4b722ec0a0e55f308c021772c76b18
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: bounded_martingale_bracket_moment_audit_20261026b.md
+SOURCE_HASH: 34036d30da9e10def37b29c86fc9cbd1bc49844f
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: correlated_joint_riesz_code_reset_audit_20261026b.md
+SOURCE_HASH: db0ae12661ea447b5a4cba20982ae60ed8998261
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: correlated_joint_riesz_code_reset_obstruction_20261026b.md
+SOURCE_HASH: d857d21084d4e31646cac5f35e153e2a8e6352ae
+SUMMARY: CHECKED JRC: one original finite jump channel erases explicit correlated axial-digit two-phase Riesz priors. Last-reset contraction forbids persistence on intrinsic central windows, including finite same-torus refreshes. Global unstopped fixed-torus premise; no physical lift or target conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: correlated_joint_riesz_reset_parent_audit_20261026b.md
+SOURCE_HASH: 0037afe54ea1dca51dd1a3a3688832a60e8670a0
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: fixed_center_calibration_switching_budget_20261026b.md
+SOURCE_HASH: b1ab803d866dcf2cc2b0c1cb2bc28ee73406b814
+SUMMARY: CHECKED FCS: fixed-center calibration changes cost 2sqrt(kappa epsilon) times total center variation; radial pursuit recovers logarithmic turning loss. Bounded-turn same-time meetings would suffice but are unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: fixed_center_minimax_covariance_parent_audit_20261026b.md
+SOURCE_HASH: ce8d6b68b7053c5610f510afd383de31dff8e641
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: fixed_center_switching_independent_audit_20261026b.md
+SOURCE_HASH: 61a9bcddde180c51b15f79fbbe9b5450c5f73c98
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: high_rate_refresh_focus_independent_audit_20261026b.md
+SOURCE_HASH: 0f4f4df0d50ba3bc609a46beb626d95a2bcb0f9d
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: high_rate_refresh_terminal_focus_20261026b.md
+SOURCE_HASH: 0ed57b27403af63455be08a163328490898c2213
+SUMMARY: Actual all-velocity high-rate refresh still permits a short terminal focusing pulse and spatial concentration. Refutes a uniform UI/Gaussian endpoint TV approximation; does not refute same-kernel common mass or fixed-window occupation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: kinetic_arrival_clock_concentration_audit_20261026b.md
+SOURCE_HASH: f82323167056820e0423b7ca35d9eef336c3fb0d
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: moving_resonance_riesz_reset_budget_20261026b.md
+SOURCE_HASH: 1ce481fe745790989402bd066086f72cf08ea47b
+SUMMARY: Auxiliary investigation from the active window; inspect the exact hypotheses, proof, status and surviving obligation before reuse. No unrestricted target conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: no_hidden_spatial_information_velocity_latch_audit_20261026b.md
+SOURCE_HASH: ce0c1abe345b8f10c7fd12bf4eeeffe966073026
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: posterior_energy_moments_and_control_rate_20261026b.md
+SOURCE_HASH: 5e494cdde8a2e303602f995abfa8845ec2e9e9de
+SUMMARY: CHECKED PEM: factorial/exponential moments of original bounded-predictor energy; likelihood transfer pays growing actual predictable reset rates gamma T=a log(1/epsilon)/loglog(1/epsilon), a<1. Two reviews. No overlap lower bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: posterior_energy_moments_control_independent_audit_20261026b.md
+SOURCE_HASH: 485e421fb9af73b2b68e8a8183aa9257847e5593
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: quantile_rank_coherence_control_20261026b.md
+SOURCE_HASH: ca502d52e8f78e66ea35158137f41ce497b74961
+SUMMARY: Exact reciprocal-quantile ODE bprime=c-b retains cross-rank coherence and gives a controlled value interface. First sampled DP gains are small and rigorous stage enclosure is too loose; no certified global sign.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: renewal_product_source_compactness_test_20261026b.md
+SOURCE_HASH: 47abea8f02a188dbb8a99ff4a13d7c4e6218a51b
+SUMMARY: Exact velocity-tested product-birth and last-reset identities retain collision/transport fluxes. Single-law finite-reset Cantor diagnostic shows source variance is not current variance; it lacks full stable lower bound. Autonomous reproof withdrawn against stronger SHF/XH.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: sign_selective_scalar_envelope_audit_20261026b.md
+SOURCE_HASH: 18963f9d4c53f77ea6b2d633eabbe0380fe40bac
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: sign_selective_scalar_envelope_certificate_20261026b.md
+SOURCE_HASH: 0f2d7f5738b812911995a70ad3b9cee2838a8398
+SUMMARY: CHECKED SQC: QSR triangle maximization equals a one-dimensional running-envelope maximum, with full rank-grid and tiny-rank error bounds and spline derivative bounds. Certificate ingredients only; numerical global sign remains unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: spatial_majority_code_occupation_bound_20261026b.md
+SOURCE_HASH: b5a5796fbb593969bec8b6c846eb99c8d9e76035
+SUMMARY: CHECKED MCO: actual pure-spatial lacunary majority-code occupation is O(T/N) plus Fourier remainder; sustained occupation under deterministic refreshes requires exponentially many switches. No residence assumption; general joint codes remain outside scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: spatial_majority_code_occupation_bound_audit_20261026b.md
+SOURCE_HASH: 1422c429aa0f90db027b277e27867b4e17752583
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: stochastic_center_comparison_parent_audit_20261026b.md
+SOURCE_HASH: 7a5b905fb4e96c1e458c917f607d39a27bf835f7
+SUMMARY: Separate scoped review: frozen source hashes, reconstructed claims, verdict and limitations are recorded in the complete report. No full-target proof or counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: stochastic_center_quadratic_cost_and_terminal_gap_20261026b.md
+SOURCE_HASH: 21fec5e4fa03ce357903c781144639098c0a10b1
+SUMMARY: Finite mean-zero center increments cost kappa times quadratic variation by envelope semiconvexity. Relaxed small bounded spatial controls can nevertheless produce disjoint atomic terminal grids; no envelope-specific counterexample or global flatness proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: stopped_posterior_sign_independent_addendum_20261026b.md
+SOURCE_HASH: abf883acb4758ca1f7576eff1bef07b1a3c2c804
+SUMMARY: Auxiliary investigation from the active window; inspect the exact hypotheses, proof, status and surviving obligation before reuse. No unrestricted target conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: stopped_posterior_transport_sign_addendum_20261026b.md
+SOURCE_HASH: 8c221f34e9966de92996d75345ce2c49b79e15c5
+SUMMARY: CORRECTION TSA: old SPE used unreflected f with forward Y transport. Explicit spatial reflection repairs the PDE source identity; targeted review of current source03f50b45. Old probability proof unchanged; prior audits missed the seam.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
+READ_NEXT: Complete named source and its frozen-source reviews.
