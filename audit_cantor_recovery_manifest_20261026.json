@@ -1,0 +1,204 @@
+{
+  "scope": "Closeout artifact recovery only. No new mathematical review or substitute audit text. Missing final reports are not represented as recovered.",
+  "owner": "/root/phase_selection/audit_pas/audit_cantor",
+  "restored_sources": [
+    {
+      "path": "galilean_phase_sharp_weak_bounds_20261025c.md",
+      "expected_git_blob": "004632a6710cfa06371e750a05b1698ae645a621",
+      "actual_git_blob": "004632a6710cfa06371e750a05b1698ae645a621",
+      "sha256": "fe7c466d30787e6d5a8a944e68efbaa53c1b2bb70ba0d35119375705d6231a63",
+      "status": "RESTORED_EXACT"
+    },
+    {
+      "path": "inverse_cutoff_moment_tradeoff_20261025c.md",
+      "expected_git_blob": "704336deab455f6951d8a6fb4d1e1a70b29ff1aa",
+      "actual_git_blob": "704336deab455f6951d8a6fb4d1e1a70b29ff1aa",
+      "sha256": "cf59f02d3e7ce3ff2b1e99186bf2944315b93259993d330842a10dac23504ec1",
+      "status": "RESTORED_EXACT"
+    },
+    {
+      "path": "cutoff_table_singular_compatibility_20261025c.md",
+      "expected_git_blob": "afd4e2a5da0164f224a6da9fb05a2b90b1b5f108",
+      "actual_git_blob": "afd4e2a5da0164f224a6da9fb05a2b90b1b5f108",
+      "sha256": "c39628321a6b8b528b51a485efb88dff0aa6313e960a64bb991b15e331061384",
+      "status": "RESTORED_EXACT"
+    },
+    {
+      "path": "reset_record_translation_bridge_20261025c.md",
+      "expected_git_blob": "ab145b3bc17d5cecdd81b5636734ffdacaf443bc",
+      "actual_git_blob": "ab145b3bc17d5cecdd81b5636734ffdacaf443bc",
+      "sha256": "ef34bb43a2fb73024382f619d4e50b1248e8781496f85d80da936850cde43851",
+      "status": "RESTORED_EXACT"
+    }
+  ],
+  "audit_records": [
+    {
+      "path": "galilean_phase_sharp_weak_bounds_audit_20261025c.md",
+      "expected_git_blob": "9bdde92d2d299b099805ebd3fa5f66a89d3343de",
+      "expected_sha256": "82ab7653cd9c5efde89474f4d3480a1d2d2958a974bf715aadca72dd580f0b70",
+      "retained_verdict_record": "NO_GAP_FOUND",
+      "note": "Restored from exact visible creation call.",
+      "actual_git_blob": "9bdde92d2d299b099805ebd3fa5f66a89d3343de",
+      "actual_sha256": "82ab7653cd9c5efde89474f4d3480a1d2d2958a974bf715aadca72dd580f0b70",
+      "bytes": 9859,
+      "status": "EXACT_FINAL_BYTES_PRESENT"
+    },
+    {
+      "path": "curved_quadrant_global_budget_audit_20261025c.md",
+      "expected_git_blob": "7d0cc71f58f81d14cf373df2ece226c1b47e2a96",
+      "expected_sha256": "62dbc0251eea4eac1974b100ddfb171edcda24c533cdf7d2feb3a231d09668a6",
+      "retained_verdict_record": "NO_GAP_FOUND; instantaneous scope only",
+      "note": "Restored from exact visible creation call.",
+      "actual_git_blob": "7d0cc71f58f81d14cf373df2ece226c1b47e2a96",
+      "actual_sha256": "62dbc0251eea4eac1974b100ddfb171edcda24c533cdf7d2feb3a231d09668a6",
+      "bytes": 15163,
+      "status": "EXACT_FINAL_BYTES_PRESENT"
+    },
+    {
+      "path": "inverse_cutoff_moment_tradeoff_audit_20261025c.md",
+      "expected_git_blob": "fe705645ad984a93ca187e90037be1fd99fdf194",
+      "expected_sha256": "626f5ddf7af827d1a78245b64b038de0688fd33b272b0aa04b9e8dfd4bcc4cb4",
+      "retained_verdict_record": "NO_GAP_FOUND; conditional algebraic scope",
+      "note": "Restored from exact visible creation call.",
+      "actual_git_blob": "fe705645ad984a93ca187e90037be1fd99fdf194",
+      "actual_sha256": "626f5ddf7af827d1a78245b64b038de0688fd33b272b0aa04b9e8dfd4bcc4cb4",
+      "bytes": 7703,
+      "status": "EXACT_FINAL_BYTES_PRESENT"
+    },
+    {
+      "path": "cutoff_table_singular_compatibility_audit_20261025c.md",
+      "expected_git_blob": "12db0ed7ca277bbed2990c88d7be070cfc214bf4",
+      "expected_sha256": "c6c5d28a982012239251fe2a4a7064a3daca01c9d662912c7f0b80ccb5569a2e",
+      "retained_verdict_record": "NO_GAP_FOUND after explicit even exponential kernel specification",
+      "note": "Restored from exact visible creation call.",
+      "actual_git_blob": "12db0ed7ca277bbed2990c88d7be070cfc214bf4",
+      "actual_sha256": "c6c5d28a982012239251fe2a4a7064a3daca01c9d662912c7f0b80ccb5569a2e",
+      "bytes": 8947,
+      "status": "EXACT_FINAL_BYTES_PRESENT"
+    },
+    {
+      "path": "reset_record_translation_bridge_audit_20261025c.md",
+      "expected_git_blob": "c3e6b623daac0f1d377dd870fb6f647a20317d84",
+      "expected_sha256": "5b7fbfc94b8a7e3f0a817c7bfa8a2bf2132545645906f6e15a6489b530949a99",
+      "retained_verdict_record": "NO_GAP_FOUND; full-record translation premise remains unproved",
+      "note": "Restored from exact visible creation call and final exact provenance edit.",
+      "actual_git_blob": "c3e6b623daac0f1d377dd870fb6f647a20317d84",
+      "actual_sha256": "5b7fbfc94b8a7e3f0a817c7bfa8a2bf2132545645906f6e15a6489b530949a99",
+      "bytes": 6893,
+      "status": "EXACT_FINAL_BYTES_PRESENT"
+    },
+    {
+      "path": "aging_normalization_obstruction_audit_20261025c.md",
+      "expected_git_blob": "e2c77aeb1a0800aa822b5c7c7471a920a8f78844",
+      "expected_sha256": "ea7d0e28e8eee56be1f3c0854d49a94c609dd19795bbe5211ada4830bb88be74",
+      "retained_verdict_record": "NO_GAP_FOUND in scalar-normalization obstruction scope",
+      "note": "Surviving bytes; audit_pas confirmed expected final Git hash.",
+      "actual_git_blob": "e2c77aeb1a0800aa822b5c7c7471a920a8f78844",
+      "actual_sha256": "ea7d0e28e8eee56be1f3c0854d49a94c609dd19795bbe5211ada4830bb88be74",
+      "bytes": 9125,
+      "status": "EXACT_FINAL_BYTES_PRESENT"
+    },
+    {
+      "path": "galilean_pressure_reset_audit_20261025c.md",
+      "expected_git_blob": "4c608342682cf455f7fb5dbea479ebf44cf0a380",
+      "expected_sha256": "6401ca85d4ec9f7c1ff0a2ba048ead44c6c743c1c095b644881d92a3cf44ea03",
+      "retained_verdict_record": "NO_GAP_FOUND after absolute-clock orientation clarification",
+      "note": "Final recheck appendix unavailable; older report survives and must not be labeled final.",
+      "actual_git_blob": "d494a4e6a87aad97848379d7a5d44ffdfd4544e3",
+      "actual_sha256": "f4f7875fbf5c4070e1f99b260b640e5f9eef85b8f56ab9664ff6cb893bb11d18",
+      "bytes": 16003,
+      "status": "OLDER_OR_DIFFERENT_BYTES_PRESENT"
+    },
+    {
+      "path": "galilean_record_joint_bv_audit_20261025c.md",
+      "expected_git_blob": "7da3fe5a9fe4836e496c9fbbcec4cda1fcafbf12",
+      "expected_sha256": "ec23eaf31939162bbf0905df7ada1b8db322c92fcaaad1f1a9b18f3afbbe4554",
+      "retained_verdict_record": "NO_GAP_FOUND after graph clock-factor repair",
+      "note": "Exact creation call compacted out; GitHub blob fetch returned404.",
+      "status": "EXACT_REPORT_UNAVAILABLE"
+    },
+    {
+      "path": "geometric_shell_focus_integrability_audit_20261025c.md",
+      "expected_git_blob": "695f063d71c70f048be2e18d123e7a185ec0cd87",
+      "expected_sha256": "5b9e773533ce1926d079dd3f72d65e4e29185a48ed6869ef9ff13a434cc9a117",
+      "retained_verdict_record": "NO_GAP_FOUND; sufficiently large-q actual occupation blow-up, no UI/Holder counterclaim",
+      "note": "Exact creation call compacted out; GitHub blob fetch returned404.",
+      "status": "EXACT_REPORT_UNAVAILABLE"
+    },
+    {
+      "path": "geometric_shell_singular_stationary_limit_audit_20261025c.md",
+      "expected_git_blob": "eab47c62d5abc79909352c0546828f2aec76e9bc",
+      "expected_sha256": "f6a5f33ddd417bd27716da0017834c8dbb274811f138a48dbf1b1cdd7e7e251c",
+      "retained_verdict_record": "NO_GAP_FOUND; stationary circle martingale-solution existence only",
+      "note": "Exact creation call compacted out; GitHub blob fetch returned404.",
+      "status": "EXACT_REPORT_UNAVAILABLE"
+    },
+    {
+      "path": "time_weighted_spread_cutoff_audit_20261025c.md",
+      "expected_git_blob": "e6fc55f9c54716c559dc2366704f747b6d5b7a0b",
+      "expected_sha256": "0ffa95d952e5c7addccf23b6d364a2ef804ba1565a19333179bd91b023d7db0f",
+      "retained_verdict_record": "NO_GAP_FOUND for TWS/AFC/CFP same-law scope",
+      "note": "Exact creation call compacted out; GitHub blob fetch returned404.",
+      "status": "EXACT_REPORT_UNAVAILABLE"
+    },
+    {
+      "path": "direct_cutoff_concentration_audit_20261025c.md",
+      "expected_git_blob": "272c28a928189416aa1b61651359e24d20b940b3",
+      "expected_sha256": "2aea2389d26537fc2eb14153238e5f7aa4172868b2b1dadefe1f629395433f4b",
+      "retained_verdict_record": "NO_GAP_FOUND for revised DCR and unchanged RLC",
+      "note": "Exact creation call compacted out; GitHub blob fetch returned404.",
+      "status": "EXACT_REPORT_UNAVAILABLE"
+    },
+    {
+      "path": "hard_killed_spread_cutoff_audit_20261025c.md",
+      "expected_git_blob": "9723a040745d5d8bbd3420ab95500765e89770ae",
+      "expected_sha256": "597a8340b2181fe08198bd456ab4cc660428a55f0fca98ecc9c2ab206fbd9938",
+      "retained_verdict_record": "NO_GAP_FOUND for HKS and CPK full actual hard-stop scope",
+      "note": "Exact creation call compacted out; GitHub blob fetch returned404.",
+      "status": "EXACT_REPORT_UNAVAILABLE"
+    },
+    {
+      "path": "galilean_velocity_potential_geometry_audit_20261025c.md",
+      "expected_git_blob": "e97fe3458eded0575138c1c4902e3a3d73d23008",
+      "expected_sha256": "4a0a64681a3f8498e67dd62af3f74febd5f37f038044e4b17a05b0966c1da7a0",
+      "retained_verdict_record": "NO_GAP_FOUND",
+      "note": "Exact creation call compacted out; GitHub blob fetch returned404.",
+      "status": "EXACT_REPORT_UNAVAILABLE"
+    },
+    {
+      "path": "pressure_trace_martingale_values_audit_20261025c.md",
+      "expected_git_blob": "044e94f5f2a2004d71ec61dfed2af82c801b07f5",
+      "expected_sha256": "a7185326f8e3776e5c417046054820c71e0b5282267f813fd197d5081788a740",
+      "retained_verdict_record": "NO_GAP_FOUND after predictable-version and actual-generator residual clarifications",
+      "note": "Exact creation call compacted out; GitHub blob fetch returned404.",
+      "status": "EXACT_REPORT_UNAVAILABLE"
+    },
+    {
+      "path": "fractional_galilean_pressure_reset_audit_20261025c.md",
+      "expected_git_blob": "07dac255613d4667c580824040f793c2dfee7c53",
+      "expected_sha256": "668169db265c451934cf599b90b9a5479e98f0f5ee3c278b8e1220e5559517ea",
+      "retained_verdict_record": "NO_GAP_FOUND",
+      "note": "audit_pas found complete original read output and owns exact recovery; GitHub fetch was404.",
+      "actual_git_blob": "07dac255613d4667c580824040f793c2dfee7c53",
+      "actual_sha256": "668169db265c451934cf599b90b9a5479e98f0f5ee3c278b8e1220e5559517ea",
+      "bytes": 12380,
+      "status": "EXACT_FINAL_BYTES_PRESENT"
+    },
+    {
+      "path": "galilean_record_uniform_integrability_audit_20261025c.md",
+      "expected_git_blob": "2497aef31dd63b5cf1c9b12d431926b326ce9a68",
+      "expected_sha256": "42f8614d46bd8592b6e4af5b36013181661116771e600d9ea5416da4b0ffc7ad",
+      "retained_verdict_record": "NO_GAP_FOUND; weaker bounds than GSB, phase-only scope",
+      "note": "Exact creation call compacted out; GitHub blob fetch returned404.",
+      "status": "EXACT_REPORT_UNAVAILABLE"
+    },
+    {
+      "path": "fractional_potential_transport_commutator_audit_20261025c.md",
+      "expected_git_blob": "25a12b4719e0a39278dc18946b73dbef658f011c",
+      "expected_sha256": null,
+      "retained_verdict_record": null,
+      "note": "Exact report unavailable; retained summary records completion but not literal verdict. Asked phase_selection for independent verdict record. GitHub fetch404.",
+      "status": "EXACT_REPORT_UNAVAILABLE"
+    }
+  ]
+}

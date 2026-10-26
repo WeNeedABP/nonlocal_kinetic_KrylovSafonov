@@ -1,0 +1,413 @@
+{
+  "observed_utc": "2026-10-26T09:18:05.371952+00:00",
+  "entries": [
+    {
+      "path": "one_sided_defect_holder_20261025c.md",
+      "expected_frozen_git_blob": "54cf370b2fc16e22606dcc928a4dc638ecd07393",
+      "actual_git_blob": "54cf370b2fc16e22606dcc928a4dc638ecd07393",
+      "status": "exact"
+    },
+    {
+      "path": "one_sided_defect_holder_audit_20261025c.md",
+      "expected_frozen_git_blob": "0f3c3a8edac79911dcbfa809d059082066228b19",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "quadratic_form_holder_criterion_20261025c.md",
+      "expected_frozen_git_blob": "5f81d93bcf669c435736ee619ca6c2db1a27a629",
+      "actual_git_blob": "5f81d93bcf669c435736ee619ca6c2db1a27a629",
+      "status": "exact"
+    },
+    {
+      "path": "quadratic_form_holder_criterion_audit_20261025c.md",
+      "expected_frozen_git_blob": "1731b526eddb54ec406eb4263416b37fb8b9d88a",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "actual_law_spatial_label_charge_audit_20261025c.md",
+      "expected_frozen_git_blob": "d00fcbf60975a16e5dfe7658fee1544acc244d98",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "mass_only_envelope_obstruction_20261025c.md",
+      "expected_frozen_git_blob": "897ab22f18201c05ea8080d6974cf50b74f07250",
+      "actual_git_blob": "897ab22f18201c05ea8080d6974cf50b74f07250",
+      "status": "exact"
+    },
+    {
+      "path": "mass_only_envelope_obstruction_audit_20261025c.md",
+      "expected_frozen_git_blob": "e0f3a8f333c64ef548bd53ff736b7f1a7a9fd165",
+      "actual_git_blob": "e0f3a8f333c64ef548bd53ff736b7f1a7a9fd165",
+      "status": "exact"
+    },
+    {
+      "path": "geometric_shell_focus_integrability_20261025c.md",
+      "expected_frozen_git_blob": "1e212dc58dc9425eef19c04ab04c1bd068d9f6f1",
+      "actual_git_blob": "1e212dc58dc9425eef19c04ab04c1bd068d9f6f1",
+      "status": "exact"
+    },
+    {
+      "path": "geometric_shell_focus_integrability_audit_20261025c.md",
+      "expected_frozen_git_blob": "695f063d71c70f048be2e18d123e7a185ec0cd87",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "geometric_shell_singular_stationary_limit_20261025c.md",
+      "expected_frozen_git_blob": "80fb29fcfca86ca2ceba9cf56745ca29eee545c2",
+      "actual_git_blob": "80fb29fcfca86ca2ceba9cf56745ca29eee545c2",
+      "status": "exact"
+    },
+    {
+      "path": "geometric_shell_singular_stationary_limit_audit_20261025c.md",
+      "expected_frozen_git_blob": "eab47c62d5abc79909352c0546828f2aec76e9bc",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "kinetic_green_local_diagnostic_20261025c.py",
+      "expected_frozen_git_blob": "e7815a52c95885a324d83d92735be9df0884ea02",
+      "actual_git_blob": "e7815a52c95885a324d83d92735be9df0884ea02",
+      "status": "exact"
+    },
+    {
+      "path": "fractional_potential_transport_commutator_audit_20261025c.md",
+      "expected_frozen_git_blob": "25a12b4719e0a39278dc18946b73dbef658f011c",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "aging_normalization_obstruction_audit_20261025c.md",
+      "expected_frozen_git_blob": "e2c77aeb1a0800aa822b5c7c7471a920a8f78844",
+      "actual_git_blob": "e2c77aeb1a0800aa822b5c7c7471a920a8f78844",
+      "status": "exact"
+    },
+    {
+      "path": "single_reset_entropy_transfer_20261025c.md",
+      "expected_frozen_git_blob": "f2782d2082174433c74d4e4fdb1929b94e0d34d4",
+      "actual_git_blob": "f2782d2082174433c74d4e4fdb1929b94e0d34d4",
+      "status": "exact"
+    },
+    {
+      "path": "single_reset_entropy_transfer_audit_20261025c.md",
+      "expected_frozen_git_blob": "c0631ce4086d4b281b8c2faa909b068dc3464753",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "bounded_count_reset_entropy_20261025c.md",
+      "expected_frozen_git_blob": "00871b98ef8ed86fbf0901ec992a04019fa47051",
+      "actual_git_blob": "00871b98ef8ed86fbf0901ec992a04019fa47051",
+      "status": "exact"
+    },
+    {
+      "path": "bounded_count_uniform_current_20261025c.md",
+      "expected_frozen_git_blob": "d653167c8570f44795cc6bc1922bc3bd1dce383b",
+      "actual_git_blob": "d653167c8570f44795cc6bc1922bc3bd1dce383b",
+      "status": "exact"
+    },
+    {
+      "path": "bounded_reset_fractional_current_20261025c.md",
+      "expected_frozen_git_blob": "ac715f183ab39dc59cba200e18fdc80400570048",
+      "actual_git_blob": "ac715f183ab39dc59cba200e18fdc80400570048",
+      "status": "exact"
+    },
+    {
+      "path": "clock_observability_research_front_20261025c.md",
+      "expected_frozen_git_blob": "d61077da53f7ec2164dc759f042c2925bb2ffa3b",
+      "actual_git_blob": "d61077da53f7ec2164dc759f042c2925bb2ffa3b",
+      "status": "exact"
+    },
+    {
+      "path": "reset_record_translation_bridge_20261025c.md",
+      "expected_frozen_git_blob": "ab145b3bc17d5cecdd81b5636734ffdacaf443bc",
+      "actual_git_blob": "ab145b3bc17d5cecdd81b5636734ffdacaf443bc",
+      "status": "exact"
+    },
+    {
+      "path": "reset_record_translation_bridge_audit_20261025c.md",
+      "expected_frozen_git_blob": "c3e6b623daac0f1d377dd870fb6f647a20317d84",
+      "actual_git_blob": "c3e6b623daac0f1d377dd870fb6f647a20317d84",
+      "status": "exact"
+    },
+    {
+      "path": "convex_flux_reset_realization_20261025c.md",
+      "expected_frozen_git_blob": "89e1e90d709230eae737c13702308928f6a827f2",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "hard_killed_spread_cutoff_20261025c.md",
+      "expected_frozen_git_blob": "2c8b37bbf8bc401880ead2b226c98d7458fcf44d",
+      "actual_git_blob": "2c8b37bbf8bc401880ead2b226c98d7458fcf44d",
+      "status": "exact"
+    },
+    {
+      "path": "hard_killed_spread_cutoff_audit_20261025c.md",
+      "expected_frozen_git_blob": "9723a040745d5d8bbd3420ab95500765e89770ae",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "actual_fractional_cse_cutoff_20261025c.md",
+      "expected_frozen_git_blob": "8e90d5f0d928b18cafeb17f48d9256dabb3b4fd5",
+      "actual_git_blob": "8e90d5f0d928b18cafeb17f48d9256dabb3b4fd5",
+      "status": "exact"
+    },
+    {
+      "path": "cse_fractional_pressure_transport_20261025c.md",
+      "expected_frozen_git_blob": "a001312dcbf3918c4fdb8c662164700324e9e3be",
+      "actual_git_blob": "a001312dcbf3918c4fdb8c662164700324e9e3be",
+      "status": "exact"
+    },
+    {
+      "path": "time_weighted_spread_cutoff_20261025c.md",
+      "expected_frozen_git_blob": "b5e97d478923fbf4b42c854aaee74c0e3a6a1557",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "time_weighted_spread_cutoff_audit_20261025c.md",
+      "expected_frozen_git_blob": "e6fc55f9c54716c559dc2366704f747b6d5b7a0b",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "spread_cutoff_tube_capacity_20261025c.md",
+      "expected_frozen_git_blob": "UNKNOWN",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "convex_pair_killed_cutoff_20261025c.md",
+      "expected_frozen_git_blob": "3f4c631424a2628a26af9093506867cd33a12f5a",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "direct_cutoff_concentration_refinement_20261025c.md",
+      "expected_frozen_git_blob": "46df04e566ed6d3123a6fb68b26d12d855fe15c1",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "direct_cutoff_concentration_audit_20261025c.md",
+      "expected_frozen_git_blob": "272c28a928189416aa1b61651359e24d20b940b3",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "renewal_lorentz_concentration_20261025c.md",
+      "expected_frozen_git_blob": "ad17153e7fb01cc67a9360b4aace6ca905905260",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "pressure_trace_martingale_values_20261025c.md",
+      "expected_frozen_git_blob": "1925f3fd7de45697200dbabef927830e02c1bff8",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "pressure_trace_martingale_values_audit_20261025c.md",
+      "expected_frozen_git_blob": "044e94f5f2a2004d71ec61dfed2af82c801b07f5",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "galilean_velocity_potential_geometry_20261025c.md",
+      "expected_frozen_git_blob": "f5962b505c937e639335687f06918ad845c0a343",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "galilean_velocity_potential_geometry_audit_20261025c.md",
+      "expected_frozen_git_blob": "e97fe3458eded0575138c1c4902e3a3d73d23008",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "inverse_cutoff_moment_tradeoff_20261025c.md",
+      "expected_frozen_git_blob": "704336deab455f6951d8a6fb4d1e1a70b29ff1aa",
+      "actual_git_blob": "704336deab455f6951d8a6fb4d1e1a70b29ff1aa",
+      "status": "exact"
+    },
+    {
+      "path": "inverse_cutoff_moment_tradeoff_audit_20261025c.md",
+      "expected_frozen_git_blob": "fe705645ad984a93ca187e90037be1fd99fdf194",
+      "actual_git_blob": "fe705645ad984a93ca187e90037be1fd99fdf194",
+      "status": "exact"
+    },
+    {
+      "path": "cutoff_table_singular_compatibility_20261025c.md",
+      "expected_frozen_git_blob": "afd4e2a5da0164f224a6da9fb05a2b90b1b5f108",
+      "actual_git_blob": "afd4e2a5da0164f224a6da9fb05a2b90b1b5f108",
+      "status": "exact"
+    },
+    {
+      "path": "cutoff_table_singular_compatibility_audit_20261025c.md",
+      "expected_frozen_git_blob": "12db0ed7ca277bbed2990c88d7be070cfc214bf4",
+      "actual_git_blob": "12db0ed7ca277bbed2990c88d7be070cfc214bf4",
+      "status": "exact"
+    },
+    {
+      "path": "galilean_pressure_reset_20261025c.md",
+      "expected_frozen_git_blob": "ed41a1c8b265c86e03874266e47f0781dd485d62",
+      "actual_git_blob": "ed41a1c8b265c86e03874266e47f0781dd485d62",
+      "status": "exact"
+    },
+    {
+      "path": "galilean_pressure_reset_audit_20261025c.md",
+      "expected_frozen_git_blob": "4c608342682cf455f7fb5dbea479ebf44cf0a380",
+      "actual_git_blob": "d494a4e6a87aad97848379d7a5d44ffdfd4544e3",
+      "status": "earlier_or_different"
+    },
+    {
+      "path": "galilean_record_joint_bv_20261025c.md",
+      "expected_frozen_git_blob": "c3a18a06820a839d5be8eda531e5ba3be6fc829a",
+      "actual_git_blob": "c3a18a06820a839d5be8eda531e5ba3be6fc829a",
+      "status": "exact"
+    },
+    {
+      "path": "galilean_record_joint_bv_audit_20261025c.md",
+      "expected_frozen_git_blob": "7da3fe5a9fe4836e496c9fbbcec4cda1fcafbf12",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "fractional_galilean_pressure_reset_20261025c.md",
+      "expected_frozen_git_blob": "e2d6723dab11f87cf9b7fcc5e4bf9878e3ce2981",
+      "actual_git_blob": "e2d6723dab11f87cf9b7fcc5e4bf9878e3ce2981",
+      "status": "exact"
+    },
+    {
+      "path": "fractional_galilean_pressure_reset_audit_20261025c.md",
+      "expected_frozen_git_blob": "07dac255613d4667c580824040f793c2dfee7c53",
+      "actual_git_blob": "07dac255613d4667c580824040f793c2dfee7c53",
+      "status": "exact"
+    },
+    {
+      "path": "galilean_record_uniform_integrability_20261025c.md",
+      "expected_frozen_git_blob": "ecaf290eb1356434b5fbf78a4c3849cb2252f289",
+      "actual_git_blob": "ecaf290eb1356434b5fbf78a4c3849cb2252f289",
+      "status": "exact"
+    },
+    {
+      "path": "galilean_record_uniform_integrability_audit_20261025c.md",
+      "expected_frozen_git_blob": "2497aef31dd63b5cf1c9b12d431926b326ce9a68",
+      "actual_git_blob": null,
+      "status": "unavailable"
+    },
+    {
+      "path": "galilean_phase_sharp_weak_bounds_20261025c.md",
+      "expected_frozen_git_blob": "004632a6710cfa06371e750a05b1698ae645a621",
+      "actual_git_blob": "004632a6710cfa06371e750a05b1698ae645a621",
+      "status": "exact"
+    },
+    {
+      "path": "galilean_phase_sharp_weak_bounds_audit_20261025c.md",
+      "expected_frozen_git_blob": "9bdde92d2d299b099805ebd3fa5f66a89d3343de",
+      "actual_git_blob": "9bdde92d2d299b099805ebd3fa5f66a89d3343de",
+      "status": "exact"
+    },
+    {
+      "path": "signed_endpoint_galilean_current_20261025c.md",
+      "expected_frozen_git_blob": "7540ebce62b34e188d41aa0c0a4dadaff125c4c8",
+      "actual_git_blob": "7540ebce62b34e188d41aa0c0a4dadaff125c4c8",
+      "status": "exact"
+    },
+    {
+      "path": "signed_endpoint_galilean_current_audit_20261025c.md",
+      "expected_frozen_git_blob": "1cf49365e95c635535f607b7ccb82e4b78315a6e",
+      "actual_git_blob": "1cf49365e95c635535f607b7ccb82e4b78315a6e",
+      "status": "exact"
+    },
+    {
+      "path": "solution_weighted_galilean_current_20261025c.md",
+      "expected_frozen_git_blob": "1c02db07386fbc5d610fba530fecf2d691c95664",
+      "actual_git_blob": "1c02db07386fbc5d610fba530fecf2d691c95664",
+      "status": "exact"
+    },
+    {
+      "path": "solution_weighted_galilean_current_audit_20261025c.md",
+      "expected_frozen_git_blob": "5ef41758d473baf8fe8d4878408db40f0c9eb554",
+      "actual_git_blob": "5ef41758d473baf8fe8d4878408db40f0c9eb554",
+      "status": "exact"
+    },
+    {
+      "path": "finite_reset_galilean_current_extension_20261025c.md",
+      "expected_frozen_git_blob": "1a4be256c21936fec302662ee0e2a213d1962fe8",
+      "actual_git_blob": "1a4be256c21936fec302662ee0e2a213d1962fe8",
+      "status": "exact"
+    },
+    {
+      "path": "finite_reset_galilean_current_extension_audit_20261025c.md",
+      "expected_frozen_git_blob": "165dbeb8eb6d0e1ae35bb51605f5fe596f42f2fa",
+      "actual_git_blob": "165dbeb8eb6d0e1ae35bb51605f5fe596f42f2fa",
+      "status": "exact"
+    },
+    {
+      "path": "galilean_clock_variance_tensor_20261025c.md",
+      "expected_frozen_git_blob": "066ae2b68d2c8aed1006de64561860ecbcc066ad",
+      "actual_git_blob": "066ae2b68d2c8aed1006de64561860ecbcc066ad",
+      "status": "exact"
+    },
+    {
+      "path": "galilean_clock_variance_tensor_audit_20261025c.md",
+      "expected_frozen_git_blob": "5e79083d72be840252db310948ec9712b96bbd42",
+      "actual_git_blob": "5e79083d72be840252db310948ec9712b96bbd42",
+      "status": "exact"
+    },
+    {
+      "path": "additive_residual_clock_entropy_20261025c.md",
+      "expected_frozen_git_blob": "429b7d7387ed385d2256dea8f673ae7ed47ea438",
+      "actual_git_blob": "429b7d7387ed385d2256dea8f673ae7ed47ea438",
+      "status": "exact"
+    },
+    {
+      "path": "additive_residual_clock_entropy_audit_20261025c.md",
+      "expected_frozen_git_blob": "c51c4ecf808c2c3eca2758a721a7e85d6269cf62",
+      "actual_git_blob": "c51c4ecf808c2c3eca2758a721a7e85d6269cf62",
+      "status": "exact"
+    },
+    {
+      "path": "shared_position_two_velocity_identity_20261025c.md",
+      "expected_frozen_git_blob": "42ad70c40b3c3f6cc05ca1b92d3ac3ae698e43b0",
+      "actual_git_blob": "42ad70c40b3c3f6cc05ca1b92d3ac3ae698e43b0",
+      "status": "exact"
+    },
+    {
+      "path": "shared_position_two_velocity_identity_audit_20261025c.md",
+      "expected_frozen_git_blob": "d7e999864f49250f45275947cc61193be6eaf331",
+      "actual_git_blob": "d7e999864f49250f45275947cc61193be6eaf331",
+      "status": "exact"
+    },
+    {
+      "path": "curved_quadrant_global_budget_obstruction_20261025c.md",
+      "expected_frozen_git_blob": "5430d2ba123105140a02f9380505c41d1869fe72",
+      "actual_git_blob": "5430d2ba123105140a02f9380505c41d1869fe72",
+      "status": "exact"
+    },
+    {
+      "path": "curved_quadrant_global_budget_audit_20261025c.md",
+      "expected_frozen_git_blob": "7d0cc71f58f81d14cf373df2ece226c1b47e2a96",
+      "actual_git_blob": "7d0cc71f58f81d14cf373df2ece226c1b47e2a96",
+      "status": "exact"
+    },
+    {
+      "path": "curved_quadrant_inverse_moment_addendum_20261025c.md",
+      "expected_frozen_git_blob": "195da69bd35334867e299292860ce1661d948961",
+      "actual_git_blob": "195da69bd35334867e299292860ce1661d948961",
+      "status": "exact"
+    },
+    {
+      "path": "curved_quadrant_inverse_moment_addendum_audit_20261025c.md",
+      "expected_frozen_git_blob": "53b7d990daf1aefc0c609671f242a9363d85ed51",
+      "actual_git_blob": "53b7d990daf1aefc0c609671f242a9363d85ed51",
+      "status": "exact"
+    }
+  ]
+}

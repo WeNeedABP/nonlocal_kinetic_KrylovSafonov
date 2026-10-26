@@ -9,7 +9,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 92c504692ce520d6d5c6febf1221e585821cd228
+SOURCE_HASH: 9809976f95652d1607bea0d481f8f2a17dce3c9d
 SUMMARY: Current exact target and fixed new window 2026-10-25T20:31:28Z to 2026-10-26T00:31:28Z; scoped results, active workers and unresolved signed transport/overlap obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Live milestone; no completed four-hour or full-target claim.
 READ_NEXT: Complete statement, proof and next-obligation sections.
@@ -393,7 +393,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: 844cc5a43104766a76c08d6735feb78fc2a7225f
+SOURCE_HASH: 9c0a792352ca7956cf886f1913291c88f7f39a2e
 SUMMARY: Current concise overview, exact target source and strongest scoped results. Full target UNRESOLVED; latest signed-transport, actual-law radial and phase-area limits retained.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See checkpoint for fixed deadline and exact next mathematical actions.
 READ_NEXT: Complete statement, proof and next-obligation sections.
@@ -3495,7 +3495,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full target remains unresolved; exact source 
 READ_NEXT: Complete source and associated frozen review.
 
 FILE: execution_window_20261025_4h_c.md
-SOURCE_HASH: f3041f16c990d784b703afbff465e7133e224144
+SOURCE_HASH: 30a7fea7001f1720d3987423c7d706fa521707f2
 SUMMARY: Observed start, fixed deadline and genuine live execution milestones for the newly authorized four-hour continuation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current checkpoint and Git history identify actual persistence; active compute duration not separately measured.
 READ_NEXT: Complete statement, proof and next-obligation sections.
@@ -3503,294 +3503,900 @@ READ_NEXT: Complete statement, proof and next-obligation sections.
 FILE: spread_metric_negative_type_20261025c.md
 SOURCE_HASH: 4409e3f1cbdf763e417054921e8a4d7f516580b8
 SUMMARY: CHECKED SNT rational-power CND kernel and frozen-many-copy specialization; full-feature quadratic Hilbert transport sign at constant mass/mean; exact nonlinear remainder retained.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review hilbert_spread_transport_audit_20261025c.md. No nonlinear monotonicity or occupation result.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: hilbert_transport_sign_reversal_20261025c.md
 SOURCE_HASH: e5ad747e6f9b4d94465d7feba0e26931c0959633
 SUMMARY: CHECKED HSR exact two-copy finite-part formula: negative sign at constant mean, positive sign for spatially varying Gaussian means. Opposite frequency growth defeats a fixed scalar primitive-only instantaneous closure.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review hilbert_spread_transport_audit_20261025c.md; periodic smooth functional scope, not a target counterexample.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: hilbert_spread_transport_audit_20261025c.md
 SOURCE_HASH: c42499d72d9e1a8600333b81254c6a016ff439b1
-SUMMARY: Separate whole NO_GAP_FOUND for frozen SNT and HSR, reconstructing CND, feature integration, finite parts, strict signs, frequency scaling and scoped local-functional consequence.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM review, not formal verification. Nonlinear higher-copy and time-integrated corrections not concluded.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: mass_momentum_hilbert_correction_20261025c.md
 SOURCE_HASH: 8187c23ef4ac8172e937399d5db2554819ee80b0
 SUMMARY: CHECKED MMP bounded mass/momentum primitive with collision-free moment evolution and exact pressure/commutator derivative. Constant-density mean term is favorable.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review mass_momentum_hilbert_correction_audit_20261025c.md; low-spread/high-density uniformity and variable-density defect remain.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: mass_momentum_hilbert_correction_audit_20261025c.md
 SOURCE_HASH: 9c0ed68fc90c75655d2b36f5fa1e857e0f658c01
-SUMMARY: Separate NO_GAP_FOUND for repaired MMP source; checks forward-law scope, quadratic-variation assumption, moment equations, endpoint, commutator signs and Gaussian scaling.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No rough-law, killing or full occupation closure asserted.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: actual_law_radial_information_obstruction_20261025c.md
 SOURCE_HASH: 36be808ebe54277686fdd5204963438db64cc3bd
 SUMMARY: CHECKED ARI: one fixed smooth compact seed and actual kinetic laws with bounded densities have diagonal posterior radial-label energy >=cTN. Exact Lebesgue-preserving shell correction and L1-stable edge functional.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review and repair recheck actual_law_radial_information_audit_20261025c.md. Global auxiliary obstruction, not Holder failure.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: actual_law_radial_information_audit_20261025c.md
 SOURCE_HASH: 39f350f5c94430ce58de8a457c3af581573454c0
-SUMMARY: Separate whole NO_GAP_FOUND for repaired ARI, reconstructing actual process, invariant cancellation, posterior L1 stability, fixed-seed localization, shell energy and all quantifiers.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen hashes and narrow repairs retained. Global scope does not silently imply a unit-cylinder counterexample.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: phase_area_singular_law_obstruction_20261025c.md
 SOURCE_HASH: 00d8f4661742e5c27f02e355af19486ea23452dc
 SUMMARY: CHECKED PAS: exact inverse-phase-area thresholds; a null-supported spatial law with bounded velocities has the same entire finiteness table as smooth spatial data. Exact kinetic time scaling still allows singular projected spacetime marginals.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review phase_area_singular_law_audit_20261025c.md. Marginal families are not asserted to solve the kinetic equation.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: phase_area_singular_law_audit_20261025c.md
 SOURCE_HASH: e3561a85041795f37bd41d349f7d3a0509f00ee3
-SUMMARY: Separate whole NO_GAP_FOUND for PAS; includes a smooth mollification family with uniform fixed-exponent inverse-area moments but no projected UI.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual dynamics, conditional selection and quantitative endpoint data are outside the bare moment inference.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: phase_area_supermartingale_20261025c.md
 SOURCE_HASH: 1bf4b3e110c9c44a5d50c37ec4971c46b7db6634
 SUMMARY: CHECKED PSM actual simultaneous-tail population supermartingale, positive-age hitting bound and fixed-label conditional selection.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review phase_area_supermartingale_audit_20261025c.md. No iid-path Doob or spatial rank-reselection transfer.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: phase_area_measure_state_20261025c.md
 SOURCE_HASH: b69b152f75533bd63c6c1373a9ecca55f3329206
 SUMMARY: CHECKED PMS degree-one convex measure-state contraction and common-clock supermartingale; degree-N energy contracts under restriction and killing.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review phase_area_measure_state_audit_20261025c.md. Normalized posterior restriction costs p^(1-N).
-READ_NEXT: Complete statement, proof and next-obligation sections.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: capped_reset_linear_energy_20261025c.md
 SOURCE_HASH: 904587d099a0406943af82a1ac6e2aa88ba6ee34
 SUMMARY: CHECKED CLR actual predictable likelihood cap preserves original jumps, bounds RN, improves near-extremal energy transfer to linear loss, and quantifies overlap loss versus uncapped resets.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole separate review capped_reset_linear_energy_audit_20261025c.md; a uniform positive projected overlap is still unproved.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: many_copy_hilbert_circulation_obstruction_20261025c.md
 SOURCE_HASH: fefcced14b1f3dfcd4fbfb9c0f3c467f82859b0b
 SUMMARY: CHECKED MCO two-scale posterior loops produce either unbounded instantaneous higher-copy MHP transport sign at constant mass/mean, all k>=2,1<sigma<2.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review many_copy_hilbert_circulation_audit_20261025c.md and narrow contraction-word repair. No time-integrated or target counterexample.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: capped_reset_linear_energy_audit_20261025c.md
 SOURCE_HASH: b071819ea7c4b32fe0227748f756055ca2bf75de
-SUMMARY: Separate mathematical review; frozen source hashes, derivations, verdict and limitations are recorded in the complete audit.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review the exact verdict before relying on its candidate; no full-target resolution follows automatically.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: check_hilbert_circulation_coefficient_20261025c.py
 SOURCE_HASH: 947de52062ec99e9946c987efdd3fd8871ef60a0
-SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: hilbert_circulation_exact_output_20261025c.json
 SOURCE_HASH: 54fc263025416f0c1c64c9705b1c6f438062f765
-SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: mass_hilbert_extreme_output_20261025c.json
 SOURCE_HASH: a77e562b702466935706044759cb5b8a79d96b6a
-SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: mass_hilbert_nonlinear_probe_output_20261025c.json
 SOURCE_HASH: 1c9dca80c7ddb26874c6d079f574262f8bdadbf3
-SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: mass_hilbert_optimized_output_20261025c.json
 SOURCE_HASH: adcef1d16cec1855ffbf7bdf30315899f4bd2536
-SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: optimize_mass_hilbert_transport_20261025c.py
 SOURCE_HASH: d1d41863e5bd442c74a31b1f6fd4f7b42b659637
-SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: probe_mass_hilbert_extreme_20261025c.py
 SOURCE_HASH: a7a8ac4194e4bb4da3833103e7b69218d6286b7d
-SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: probe_mass_hilbert_nonlinear_20261025c.py
 SOURCE_HASH: aea3c69a8bd23b50b26c549f80eceb73b9b5fbb6
-SUMMARY: Reproducible diagnostic or exact algebra certificate supporting the named Hilbert-circulation/spread investigation. Actual output preserved; finite numerical probes do not establish a universal sign.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the corresponding mathematical source for scope, inputs and what is certified versus numerical evidence.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: reset_clock_information_20261025c.md
 SOURCE_HASH: 02f30b4db2b4b4f474d2f3879361f8b8a182684c
 SUMMARY: CHECKED RCIc state-only overlap and near-extremal error force an exact conditional temporal variance; clocks are not synchronized for free.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole root review reset_clock_information_audit_20261025c.md. No bound for that variance or uniform overlap conclusion.
-READ_NEXT: Complete statement, proof and next-obligation sections.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: balanced_all_order_holder_20261025c.md
 SOURCE_HASH: f52659d22d110db5703c3ca297da2c3fe99158f6
-SUMMARY: CANDIDATE BAH all-order Holder theorem with only a globally distributionally balanced extension; direct first De Giorgi plus repaired even-kernel barriers.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole dependency audit active. Primary first-moment hypothesis is not automatic; this is a proof substitution, not a direct theorem application.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: CHECKED BAH all-order Holder under a global distributionally balanced extension; direct first De Giorgi lemma and corrected even-kernel barrier replace the extra cancellation hypotheses.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: balanced_sector_and_cutoff_20261025c.md
 SOURCE_HASH: 368074aafba130290435b04216d8bf0380c440c8
 SUMMARY: BSC uniform all-order sector bound under exact distributional balance, direct outgoing cutoff energy and commutator estimates; separate whole review available.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional balance hypothesis absent from exact target. Read balanced_sector_and_cutoff_audit_20261025c.md for frozen scope and verdict.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: balanced_sector_and_cutoff_audit_20261025c.md
 SOURCE_HASH: d4730f140ac690593ea54636310b6802a96b41b4
-SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: balanced_subcritical_holder_20261025c.md
 SOURCE_HASH: 0a90a58b48a5a18552d5bd61d55cacc78e66f2a9
 SUMMARY: CHECKED BSH target-shaped Holder theorem for sigma<1 with globally balanced extension and pointwise transpose PV; arbitrary radial complexity and measurable(t,x).
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review balanced_subcritical_holder_audit_20261025c.md checks primary Theorem1.5 and fixed compact kinetic-cylinder localization. Proper subclass only.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: balanced_subcritical_holder_audit_20261025c.md
 SOURCE_HASH: cd3c1b72d9ec8063af526fc3e71e9031923ead13
-SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: barrier_parameter_repair_20261025c.md
 SOURCE_HASH: 8e1c2ab75ecadcaae56ef4d977433d38855a4c95
-SUMMARY: Direct corrected outgoing all-order kinetic barrier with A=(5+1/sigma)/t0; explicit support, later plateau and finite structural parameters.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root and separate reviewer independently identified the printed source time-factor error. Whole audit within repaired BAH pending; first De Giorgi for full class still absent.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: CHECKED explicit repair A=(5+1/sigma)/t0 of the primary source barrier, with support, later plateau, horizon and finite structural parameters.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: bounded_defect_holder_20261025c.md
 SOURCE_HASH: 4a243f47153a319f42a91043f5d0e45e13ca45e0
-SUMMARY: CANDIDATE BDH extends balanced analytic inputs to a bounded distributional transpose defect D; constants additionally depend on ||D||infinity.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Depends on repaired BAH proof chain and own review. D scales r^sigma under kinetic contraction; no unrestricted-kernel conclusion.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: CHECKED BDH all-order Holder with globally bounded transpose defect; constants additionally depend on its L-infinity norm.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: critical_odd_power_endpoint_20261025c.md
 SOURCE_HASH: f8acdb904bf6568a1262a37dd85d28362ea0f114
 SUMMARY: CHECKED COE direct upper-only bounded-generator estimate for critical odd power at sigma<1; fractional-pressure exponent bookkeeping.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review two_copy_critical_hilbert_audit_20261025c.md. Existing FDC+APC already imply the full-class endpoint; signed transport remains open.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: many_copy_hilbert_circulation_audit_20261025c.md
 SOURCE_HASH: 97fcb8ae5af2cf0d52d49443f2e06bd73cbea998
-SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: near_extremal_clock_encoding_20261025c.md
 SOURCE_HASH: f536061e8fea489b301908db4c9a60ead82e6a57
 SUMMARY: AUTHOR-CHECKED NCE exact Cauchy solution has opposite near-extrema at one phase and nearby initial-boundary times with small actual path energy.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Times approach initial boundary and reset success mass vanishes; not an interior target counterexample or structural renewal obstruction.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: optimize_quadrant_negative_part_20261025c.py
 SOURCE_HASH: 9c30eed1ff7ab032265956de5ed27ab779129a1f
-SUMMARY: Reproducible finite diagnostic or optimization artifact for the named quadrant/Hilbert investigation; numerical evidence only unless its source identifies exact algebra.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect corresponding proof note, grid/resolution and actual output. Finite computations do not establish a universal potential bound.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: phase_area_measure_state_audit_20261025c.md
 SOURCE_HASH: 2722d9703eb3d1a8ef8f0fa3dedab478629c69ff
-SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: phase_area_supermartingale_audit_20261025c.md
 SOURCE_HASH: 78f7b9fc695accebe5b39980b445c994fbe03635
-SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: posterior_balance_commutator_20261025c.md
 SOURCE_HASH: dc10405c78135ed773c848673473fb3ff434972f
 SUMMARY: CHECKED PBC exact posterior-ratio commutator and fixed-spatial-marginal Gaussian-smoother family with unsigned defect >=cN despite original balance.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole root review posterior_balance_commutator_audit_20261025c.md. Leading signed pairing cancels; not an actual physical-time or target obstruction.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: posterior_balance_commutator_audit_20261025c.md
 SOURCE_HASH: 2aaf95ab4f7a9501cfea6025f51580cf5fa4078f
-SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: probe_quadrant_collision_20261025c.py
 SOURCE_HASH: 1b42d2e9caf34dd8d672b2a900612f6ee088dd3d
-SUMMARY: Reproducible finite diagnostic or optimization artifact for the named quadrant/Hilbert investigation; numerical evidence only unless its source identifies exact algebra.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect corresponding proof note, grid/resolution and actual output. Finite computations do not establish a universal potential bound.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: quadrant_collision_probe_output_20261025c.json
 SOURCE_HASH: 002b3a167b6062ae467963c368451964c9349d74
-SUMMARY: Reproducible finite diagnostic or optimization artifact for the named quadrant/Hilbert investigation; numerical evidence only unless its source identifies exact algebra.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect corresponding proof note, grid/resolution and actual output. Finite computations do not establish a universal potential bound.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: quadrant_entropy_collision_reduction_20261025c.md
-SOURCE_HASH: 85508bd1f4accb1d3499baa8bea20b34f72d8d06
-SUMMARY: AUTHOR-CHECKED QEC exact nonnegative quadrant-frequency mixture and favorable constant-mass/mean transport; scalar-rate collision reduces to a weighted negative logarithmic/CDF potential.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Algebra review requested. Negative-potential bound is unproved; arbitrary radial symbols and all mass/mean/regularization interfaces remain.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SOURCE_HASH: faf807341c6013fa5dc2c38e04a616faedab27a6
+SUMMARY: CHECKED QEC exact normalized Fourier quadrant reduction and CDF sign; relative zero mode must be corrected. Subsequent full-potential estimates have scoped obstructions.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: quadrant_negative_optimization_output_20261025c.json
 SOURCE_HASH: 4dfbe3ff893273b0c2d2baae9794250ebf09b53b
-SUMMARY: Reproducible finite diagnostic or optimization artifact for the named quadrant/Hilbert investigation; numerical evidence only unless its source identifies exact algebra.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect corresponding proof note, grid/resolution and actual output. Finite computations do not establish a universal potential bound.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: quantile_log_phase_flux_20261025c.md
 SOURCE_HASH: 8e81a849ebfce4a6b5c1e96053e36b955b1e452c
 SUMMARY: CHECKED QLP exact quantile-face score covariance and smooth cK instantaneous flux with fixed O(1) global crossing/spread rates.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review quantile_log_phase_flux_audit_20261025c.md; whole-interval controls required for integrated statement. No time-integrated obstruction inferred.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: quantile_log_phase_flux_audit_20261025c.md
 SOURCE_HASH: 43e3792b37e4f466265de81581cc15c2976d5564
-SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: renewal_clock_entropy_20261025c.md
 SOURCE_HASH: 1319c5bd1ee465e2915e8779ee32d3fdd49ef451
 SUMMARY: CHECKED RCE conditional clock KL gives positive joint overlap, preserved by actual continuation; two restarted capped stages transfer energy linearly. Full-noise Cauchy test has finite KL despite unbounded clock ratios.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole root review renewal_clock_entropy_audit_20261025c.md. Full-class structural conditional clock entropy/affinity remains unproved.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: renewal_clock_entropy_audit_20261025c.md
 SOURCE_HASH: fa63d3f91681963cae1ff06a0edf08fc44fa1994
-SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: reset_clock_information_audit_20261025c.md
 SOURCE_HASH: af77c818196cc7e6e4ffb8bf0d623086c2485730
-SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: two_copy_critical_hilbert_audit_20261025c.md
 SOURCE_HASH: 814a0cf7ab7ac059d941707eb8b30e41bc76a802
-SUMMARY: Separate mathematical review with frozen source hashes, reconstructed derivations, explicit verdict and limitations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional LLM scrutiny, not formal verification. Read the complete verdict and source scope; no full-target conclusion follows automatically.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 FILE: two_copy_critical_hilbert_budget_20261025c.md
 SOURCE_HASH: a434b06d8196dda10bc35310ea32fae02ee434cd
 SUMMARY: CHECKED TCH two-copy critical Hilbert endpoint and logarithmic collision budget; favorable constant-mass/mean nonlinear shape sign matches CPL Fourier transport.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Whole review two_copy_critical_hilbert_audit_20261025c.md. Arbitrary contrast, variable mass/mean, regularization, killing and actual-law passage remain.
-READ_NEXT: Complete statement, proof and scope; named separate review.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: common_invariant_weight_holder_20261025c.md
+SOURCE_HASH: f959beb32d7a3d1829592ef7bb332c602b36dae5
+SUMMARY: CHECKED CIW all-order Holder with one common comparable invariant velocity weight; no Sobolev multiplier property is used.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: positive_envelope_kinetic_gain_20261025c.md
+SOURCE_HASH: 46b8be9ea1b25188a2e3fdca1a79bae410abfa72
+SUMMARY: CHECKED PEG: velocity energy for f, positive domination 0<=f<=g, L-infinity_t L2 bounds and Tg in L2 H^-s with traces give a quantitative Lp gain.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: quantile_regularization_budget_20261025c.md
+SOURCE_HASH: 1dbfe0c690c0d0c986fb46baa12fb41514dadc51
+SUMMARY: CHECKED QRB actual integrated signed quantile flux <=C[1+log(1/h)+M0+T/h], independent of cell count; explicit ellipticity/population range.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: aging_normalization_obstruction_20261025c.md
+SOURCE_HASH: ccd0e7685adfd452356aded6345d7c266001a358
+SUMMARY: CHECKED ANO determinant normalization creates a positive 1/h generator term; only this normalization repair is refuted.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: fractional_potential_transport_commutator_20261025c.md
+SOURCE_HASH: 06c02f6c45b7c0cd3fc7e674243c5ff4596d70cc
+SUMMARY: CHECKED FPT exact principal-order transport commutator has both signs; no general small velocity-energy absorption or target conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: nonlocal_power_perspective_20261025c.md
+SOURCE_HASH: cf9b9b40c55df102d808e6e47c62037dd4c5f926
+SUMMARY: CHECKED NPP sharp convex power-perspective pair inequalities retain gamma-1, with shifted-label comparison and kinetic stable convolution/Bregman identities.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: pressure_weighted_reset_clock_20261025c.md
+SOURCE_HASH: 0d9de783ffffba648f4c92959cb9e0d07f6fe9b5
+SUMMARY: CHECKED PWR actual V^2-weighted resets yield spatial BV for every BV clock test and common spatial mass in fixed bins, with explicit capped loss.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: coarse_cone_clock_routing_20261025c.md
+SOURCE_HASH: 3d9d43aebae0fff275c77ad4981e78c4691cb8cb
+SUMMARY: CHECKED CCR finite-switch label-dependent coarse cone flows route onto staggered moving lattices with O(epsilon) occupation overlap, despite BV clock tests and fixed-bin minorants.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: markov_krein_quadrant_negative_budget_20261025c.md
+SOURCE_HASH: b632d1d5609651c0a6edef6bc300daf59add6d26
+SUMMARY: CHECKED MK strip/Markov-Krein identity pays the transformed density; it does not permit replacing that density by the original posterior.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: quadrant_zero_mode_correction_20261025c.md
+SOURCE_HASH: 6eb6194d5a1511fedd3bc49cd8384f38b93a59ca
+SUMMARY: CHECKED QZM subtracting the spatial zero mode creates an artificial collision error; retain the global even pair energy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: full_quadrant_bounded_jump_identity_20261025c.md
+SOURCE_HASH: 9552b824b4a5c422805a48ca14a639daa302af6c
+SUMMARY: CHECKED FQB exact full-zero-mode scalar bounded-jump critical quadrant collision identity, including moment-paid remainder. Arbitrary radial and variable-mass interfaces remain.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: full_quadrant_modulation_obstruction_20261025c.md
+SOURCE_HASH: c06e123821e13fa1051da9ded0e75957f1f62033
+SUMMARY: CHECKED FQM centered modulations defeat an instantaneous full-quadrant potential estimate while shape transport tends to zero; fixed sufficiently large scalar contrast, no integrated or target failure.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: quadratic_mixture_cone_obstruction_20261025c.md
+SOURCE_HASH: c2e892192f2a854c8d08bf4e9470df8b5198d63e
+SUMMARY: CHECKED QMC same fixed contrast defeats every fixed nonzero transport-dissipative positive quadratic mixture in its stated instantaneous class.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: actual_law_spatial_label_charge_20261025c.md
+SOURCE_HASH: 58587d22cb9c91297c44ec3d9c8caf06df95d489
+SUMMARY: CHECKED SLC historical separate review: actual balanced laws have large unsigned spatial-label charge despite controlled marginals. Full late audit report unavailable.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: fixed_population_kinetic_green_20261025c.md
+SOURCE_HASH: 638789a49bc9d8d0431ebd8d33423ed245689302
+SUMMARY: CHECKED KGP actual occupation inverse-spread estimate; p2 needs no velocity moment, higher p uses alive starting velocities. Raw-state conditional iid transfer is explicit; exponent is subcritical.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: global_pair_log_time_budget_20261025c.md
+SOURCE_HASH: 56328226fa46f8b0c2745e118816623f22635575
+SUMMARY: CHECKED GPL actual global pair-log time budget with fixed-epsilon cutoff limit and pre-large-mark killing; its proposed GPL4 snapshot interpolation is refuted by TQG.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: transport_regular_weight_holder_20261025c.md
+SOURCE_HASH: eef89528ca675a7d2a7226c72537d9788b028de4
+SUMMARY: CHECKED TRW all-order Holder under a globally comparable fiber-invariant weight q(t,x,v) with Tq bounded; includes rough q0(x-tv,v).
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: balanced_all_order_holder_audit_20261025c.md
+SOURCE_HASH: 3f54a68ef2ef9ca33ff3400033bec95e7573acb3
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: bounded_defect_holder_audit_20261025c.md
+SOURCE_HASH: 50e67abc0bb9b6784b4d7e52e558b52b917ff06c
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: coarse_cone_clock_routing_audit_20261025c.md
+SOURCE_HASH: 0a61dd6cfe534ff6aa9850bbb8e7fc6726b97102
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: common_invariant_weight_holder_audit_20261025c.md
+SOURCE_HASH: c2978028050081cf390335657463986a5c88279e
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: full_quadrant_modulation_audit_20261025c.md
+SOURCE_HASH: 4315e0602a0a8c840edb567949bd952d2df9eb2a
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: full_quadrant_negative_optimization_output_20261025c.json
+SOURCE_HASH: ac99f3f097d03b675e008490b1c376e419237101
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: full_quadrant_negative_refinement_output_20261025c.json
+SOURCE_HASH: 02dba0ccfba81b7dd5505c8ef83b5c5ab5f0f23c
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: nonlocal_power_perspective_audit_20261025c.md
+SOURCE_HASH: 6f4ebc4c17a6256272ebb2ce417d7ad51a5d8d3a
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: optimize_full_quadrant_negative_part_20261025c.py
+SOURCE_HASH: 9b8ea66148b2b7de62cbe8cc28815ec08435f9f1
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: positive_envelope_kinetic_gain_audit_20261025c.md
+SOURCE_HASH: 78f5791a1276d591b52538ea5baacfeb360547db
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: pressure_weighted_reset_clock_audit_20261025c.md
+SOURCE_HASH: 9ecf454595cf85bc275f370d4453c30f3b7037a0
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: quantile_regularization_budget_audit_20261025c.md
+SOURCE_HASH: ad13ace414fe1529f9ccc4e9d2a97cbcd401164f
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: transport_regular_weight_holder_audit_20261025c.md
+SOURCE_HASH: 0885acda0622eefdd6ef4940487c7acbbdfb3a4a
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: actual_fractional_cse_cutoff_20261025c.md
+SOURCE_HASH: 8e90d5f0d928b18cafeb17f48d9256dabb3b4fd5
+SUMMARY: CHECKED AFC matched actual-law fractional pressure and density-cutoff estimate; smoothing-scale dependent Lq gain is not arbitrary-set UI. Historical review covered this with TWS.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: additive_residual_clock_entropy_20261025c.md
+SOURCE_HASH: 429b7d7387ed385d2256dea8f673ae7ed47ea438
+SUMMARY: CHECKED additive Cauchy subclass clock KL survives arbitrary independent additive residual noise by data processing; finite-rate state-dependent perturbation has an explicit sublaw loss.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: additive_residual_clock_entropy_audit_20261025c.md
+SOURCE_HASH: c51c4ecf808c2c3eca2758a721a7e85d6269cf62
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: aging_normalization_obstruction_audit_20261025c.md
+SOURCE_HASH: e2c77aeb1a0800aa822b5c7c7471a920a8f78844
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: bounded_count_reset_entropy_20261025c.md
+SOURCE_HASH: 00871b98ef8ed86fbf0901ec992a04019fa47051
+SUMMARY: CHECKED BCE bounded-count reset extension; sharper sum of entropy costs requires sequential nonoverlapping stages. Whole review historically reported; full audit recovery incomplete.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: bounded_count_uniform_current_20261025c.md
+SOURCE_HASH: d653167c8570f44795cc6bc1922bc3bd1dce383b
+SUMMARY: AUTHOR-CHECKED dependency chain; focused separate algebra review pays finite-reset source terms by expected count, not peak rate. Ordinary occupation bounds do not control the weighted reset-event trace.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: bounded_reset_fractional_current_20261025c.md
+SOURCE_HASH: ac715f183ab39dc59cba200e18fdc80400570048
+SUMMARY: AUTHOR-CHECKED bounded-mark finite-reset perturbation retains fractional Galilean record/current estimates on one actual law. No complete deadline audit was reported.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: clock_observability_research_front_20261025c.md
+SOURCE_HASH: d61077da53f7ec2164dc759f042c2925bb2ffa3b
+SUMMARY: CONDITIONAL navigation: exact COR2 conditional-clock solution-variance premise and SRE same-clock/same-U spatial-translation alternative; neither is proved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: common_cone_clock_synchronization_20261025c.md
+SOURCE_HASH: 7d744b4e2ed98777cff5bcd8f629b2f6194881b6
+SUMMARY: Auxiliary research note; inspect its exact statement, proof and limitations before use. It does not resolve the unrestricted target.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: common_cone_clock_synchronization_audit_20261025c.md
+SOURCE_HASH: 11c8a0290438a3835f15d8f5c436aa44c5d63367
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: critical_cluster_log_endpoint_20261025c.md
+SOURCE_HASH: faa4e829d2cedf8fc553911f0d5f3112a4fe160f
+SUMMARY: CHECKED CLE critical inverse-cluster energy divided by log(1/r) is exactly an L^N occupation criterion; fixed log-damped moments do not suffice.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: critical_cluster_log_endpoint_audit_20261025c.md
+SOURCE_HASH: 962b5eaf69be35131494cf8c090a63d36f817b7a
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: cse_fractional_pressure_transport_20261025c.md
+SOURCE_HASH: a001312dcbf3918c4fdb8c662164700324e9e3be
+SUMMARY: CHECKED CFP exact density-cutoff transport identities with log-Lipschitz smoothing and a matched same-law fractional-pressure premise; no full transport closure.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: curved_quadrant_global_budget_audit_20261025c.md
+SOURCE_HASH: 7d0cc71f58f81d14cf373df2ece226c1b47e2a96
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: curved_quadrant_global_budget_obstruction_20261025c.md
+SOURCE_HASH: 5430d2ba123105140a02f9380505c41d1869fe72
+SUMMARY: CHECKED CQG instantaneous selected negative potential diverges despite bounded shape/global concentration budgets; smooth Morse embedding, not actual temporal persistence.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: curved_quadrant_inverse_moment_addendum_20261025c.md
+SOURCE_HASH: 195da69bd35334867e299292860ce1661d948961
+SUMMARY: CHECKED CQA global marginal Lq for q<2 pays positive entropy and every inverse pair power p<1 for the curved family; critical p>=1 diverges even for smooth density.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: curved_quadrant_inverse_moment_addendum_audit_20261025c.md
+SOURCE_HASH: 53b7d990daf1aefc0c609671f242a9363d85ed51
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: cutoff_table_singular_compatibility_20261025c.md
+SOURCE_HASH: afd4e2a5da0164f224a6da9fb05a2b90b1b5f108
+SUMMARY: CHECKED CTS a zero-collision Cantor free law satisfies the entire extracted HKS cutoff table and pressure/moment/slab bounds while remaining singular. Outside the target; actual collision dynamics cannot be discarded.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: cutoff_table_singular_compatibility_audit_20261025c.md
+SOURCE_HASH: 12db0ed7ca277bbed2990c88d7be070cfc214bf4
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: dynamic_dual_reference_holder_20261025c.md
+SOURCE_HASH: 95d6f4aa7ebf31ce45ea90c4d1c8ad4ab82d9638
+SUMMARY: CHECKED conditional Holder from uniformly comparable backward dual references for finite cutoffs; signed energy/source cancellation. Full-class uniform references are not available.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: dynamic_dual_reference_holder_audit_20261025c.md
+SOURCE_HASH: 2b8f6d9b66d0d0b51ba185adee25f631d72bfa87
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: finite_reset_galilean_current_extension_20261025c.md
+SOURCE_HASH: 1a4be256c21936fec302662ee0e2a213d1962fe8
+SUMMARY: CHECKED FGC includes every finite added-generator term and pays cross terms by actual total energy. Original even K still defines the positive current.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: finite_variation_weight_holder_20261025c.md
+SOURCE_HASH: 6b35a6fe27717eab3b207ae26f526c7f721b1929
+SUMMARY: CHECKED finite switching of transported invariant weights, with constants depending on total variation and not switch count or spacing; finite-partition scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: finite_variation_weight_holder_audit_20261025c.md
+SOURCE_HASH: 77ff745b1c0b3acf41913163486c1c020ac7142b
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: fixed_population_kinetic_green_audit_20261025c.md
+SOURCE_HASH: 856d2dfdff6bf6b4f5282a74803e1b257f7395b5
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: fractional_galilean_pressure_reset_20261025c.md
+SOURCE_HASH: e2d6723dab11f87cf9b7fcc5e4bf9878e3ce2981
+SUMMARY: CHECKED FGR actual |V-u|^(1+beta) records have ray and joint phase BV with admissible beta>p0; zero endpoint and clock affinity are not proved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: galilean_clock_variance_tensor_20261025c.md
+SOURCE_HASH: 066ae2b68d2c8aed1006de64561860ecbcc066ad
+SUMMARY: CHECKED GCT fractional primitive flux produces a PSD clock-moment tensor with finite divergence and upper bound on integral Q^2 Var(S|phase). It is not an affinity bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: galilean_phase_sharp_weak_bounds_20261025c.md
+SOURCE_HASH: 004632a6710cfa06371e750a05b1698ae645a621
+SUMMARY: CHECKED GSB pressure phase density is L-infinity, giving sharper ordinary weak L^((p+1)/p), pressure-one and flux bounds. No joint-clock or product theorem.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: galilean_phase_sharp_weak_bounds_audit_20261025c.md
+SOURCE_HASH: 9bdde92d2d299b099805ebd3fa5f66a89d3343de
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: galilean_pressure_reset_20261025c.md
+SOURCE_HASH: ed41a1c8b265c86e03874266e47f0781dd485d62
+SUMMARY: CHECKED GPR actual pressure resets give common Galilean phase record and BV rays. Backward comparisons use absolute physical clocks. Later orientation recheck report is not fully recovered.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: galilean_pressure_reset_audit_20261025c.md
+SOURCE_HASH: d494a4e6a87aad97848379d7a5d44ffdfd4544e3
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: galilean_record_joint_bv_20261025c.md
+SOURCE_HASH: c3a18a06820a839d5be8eda531e5ba3be6fc829a
+SUMMARY: CHECKED GJB exact final reviewed source restored, including actual gate/survival in the straight-path example. Joint Galilean phase BV does not imply conditional clock affinity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: galilean_record_uniform_integrability_20261025c.md
+SOURCE_HASH: ecaf290eb1356434b5fbf78a4c3849cb2252f289
+SUMMARY: CHECKED GUI ordinary Galilean record phase weak-Lp from pressure BV and near-diagonal splitting; signed phase currents are UI. Does not retain the hidden physical clock.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: geometric_shell_focus_integrability_20261025c.md
+SOURCE_HASH: 1e212dc58dc9425eef19c04ab04c1bd068d9f6f1
+SUMMARY: CHECKED GSF fixed geometric shells and actual terminal focusing give projected occupation Lq blow-up for sufficiently large structural q at fixed positive age; does not refute small-q UI or Holder.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: geometric_shell_singular_stationary_limit_20261025c.md
+SOURCE_HASH: 80fb29fcfca86ca2ceba9cf56745ca29eee545c2
+SUMMARY: CHECKED GSL reported review: circle stationary limits have a quantitative fractal component, with actual martingale realization by generator convergence/tightness; no literal kinetic counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: global_pair_log_time_budget_audit_20261025c.md
+SOURCE_HASH: c93283cc53253cc10fefa00c9b71be66fe2ea761
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: hard_killed_spread_cutoff_20261025c.md
+SOURCE_HASH: 2c8b37bbf8bc401880ead2b226c98d7458fcf44d
+SUMMARY: CHECKED HKS direct original-copy positive-power spread source and hard-killed variation estimate yield actual smoothed high-density control. Final concentration exponent cites missing DCR supporting source; recovery gap explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: inverse_cutoff_moment_tradeoff_20261025c.md
+SOURCE_HASH: 704336deab455f6951d8a6fb4d1e1a70b29ff1aa
+SUMMARY: CHECKED conditional algebra ICT: unsigned inverse-power cutoff bootstrap would require pressure exponent p<sigma, opposite the available FDC range. Granted source/endpoints do not establish a theorem.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: inverse_cutoff_moment_tradeoff_audit_20261025c.md
+SOURCE_HASH: fe705645ad984a93ca187e90037be1fd99fdf194
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: kinetic_green_focusing_obstruction_20261025c.md
+SOURCE_HASH: b0fa79894c44806c0d04fe2082e8f4ece80971af
+SUMMARY: CHECKED KFO future-focus scaling invalidates the proposed integrated Green pointwise inequality near critical powers even for the constant baseline; method-only failure.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: kinetic_green_focusing_obstruction_audit_20261025c.md
+SOURCE_HASH: a3418e93e96d9ca53c259d3c7177c898a587be8a
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: kinetic_green_local_diagnostic_20261025c.py
+SOURCE_HASH: e7815a52c95885a324d83d92735be9df0884ea02
+SUMMARY: Reproducible diagnostic/code/material output for the named investigation. Numeric evidence and formal or exact certificates must be distinguished as in its source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: mass_only_envelope_obstruction_20261025c.md
+SOURCE_HASH: 897ab22f18201c05ea8080d6974cf50b74f07250
+SUMMARY: CHECKED smooth free-transport tube envelopes refute mass-only Lp gain in d>=2; the dominated function has uniform L2 and velocity energy. Not a kinetic target counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: mass_only_envelope_obstruction_audit_20261025c.md
+SOURCE_HASH: e0f3a8f333c64ef548bd53ff736b7f1a7a9fd165
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: measure_source_positive_gain_20261025c.md
+SOURCE_HASH: 7e5cd13368f1e5ef8a5d48fdc22084c57fe5305e
+SUMMARY: CHECKED positive-envelope kinetic gain with a finite L2-valued time-measure source; explicit resolvent and averaging estimates.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: measure_source_positive_gain_audit_20261025c.md
+SOURCE_HASH: d27e85277dbcdfd5f6ed10821939bd4730fd3801
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: one_sided_defect_holder_20261025c.md
+SOURCE_HASH: 54cf370b2fc16e22606dcc928a4dc638ecd07393
+SUMMARY: CHECKED proper-subclass all-order Holder from one-sided distributional L*1<=M, allowing singular negative defect; positive Kolmogorov envelope supplies local gain.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: quadrant_entropy_markov_krein_audit_20261025c.md
+SOURCE_HASH: 98f7fe22255c10d6cc25de9dda5e0af53b5caea0
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: quadratic_form_holder_criterion_20261025c.md
+SOURCE_HASH: 5f81d93bcf669c435736ee619ca6c2db1a27a629
+SUMMARY: CHECKED proper-subclass all-order Holder from uniform Garding coercivity; no Hs sector bound required. Extra hypothesis fails even for certain fixed small-contrast scalar kernels.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: quadratic_mixture_cone_audit_20261025c.md
+SOURCE_HASH: 1a542e95837748973ff4601fc84de398a022cb1c
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: recovery_sre_audit_fragments_20261025c.md
+SOURCE_HASH: 2eda42f96def05a1c48ca39103fae0acbc0c0f35
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: reset_record_translation_bridge_20261025c.md
+SOURCE_HASH: ab145b3bc17d5cecdd81b5636734ffdacaf443bc
+SUMMARY: CHECKED CONDITIONAL RTB: a uniform x-translation modulus for the actual joint (S,X,U) reset laws plus a close-position coupling yields TV<=2omega(epsilon)+Cl/epsilon. The modulus and positive success geometry remain unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: reset_record_translation_bridge_audit_20261025c.md
+SOURCE_HASH: c3e6b623daac0f1d377dd870fb6f647a20317d84
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: shared_position_two_velocity_identity_20261025c.md
+SOURCE_HASH: 42ad70c40b3c3f6cc05ca1b92d3ac3ae698e43b0
+SUMMARY: CHECKED exact shared-position two-velocity product identity; both lifted energies are needed and the auxiliary receiving velocity does not inherit the original path energy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: shared_position_two_velocity_identity_audit_20261025c.md
+SOURCE_HASH: d7e999864f49250f45275947cc61193be6eaf331
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: signed_endpoint_galilean_current_20261025c.md
+SOURCE_HASH: 7540ebce62b34e188d41aa0c0a4dadaff125c4c8
+SUMMARY: CHECKED SGC integrated sign observable yields a positive compensated Galilean current and finite divergence under the actual original generator; no inverse-velocity moment or clock affinity inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: signed_endpoint_galilean_current_audit_20261025c.md
+SOURCE_HASH: 1cf49365e95c635535f607b7ccb82e4b78315a6e
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: single_reset_entropy_transfer_20261025c.md
+SOURCE_HASH: f2782d2082174433c74d4e4fdb1929b94e0d34d4
+SUMMARY: CHECKED SRE1-6: one actual reset has logarithmic relative-entropy cost and paid actual solution energy; same clock and same receiving U at positions within l. Crossing success and spatial comparison remain explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: solution_weighted_galilean_current_20261025c.md
+SOURCE_HASH: 1c02db07386fbc5d610fba530fecf2d691c95664
+SUMMARY: CHECKED SWG actual solution product rule and outgoing-to-receiving current replacement paid by original energy. Exact scope is original K plus Cox/pre-reset record; active added generators require FGC.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: solution_weighted_galilean_current_audit_20261025c.md
+SOURCE_HASH: 5ef41758d473baf8fe8d4878408db40f0c9eb554
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: tiled_quadrant_global_log_audit_20261025c.md
+SOURCE_HASH: 18bc8a0eff5dcef7c86334553900232f1db2c78b
+SUMMARY: Available separate mathematical audit with frozen source hashes, reconstructed steps, exact scope and verdict. Inspect complete report and any dependency recovery gaps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: tiled_quadrant_global_log_obstruction_20261025c.md
+SOURCE_HASH: 4ab67c77834298acac4de80d275a09cf888de70d
+SUMMARY: CHECKED TQG multiblock modulations defeat the strengthened snapshot interpolation paid by global pair-log; no physical-time failure.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: window_recovery_manifest_20261025c.json
+SOURCE_HASH: 85cc682ac2b01421f7799f96b85106f6f0e11e2d
+SUMMARY: Targeted final late-file recovery inventory with frozen and actual Git blobs and exact/unavailable/earlier status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+FILE: audit_cantor_recovery_manifest_20261026.json
+SOURCE_HASH: 4ac7614e15c3058234cc32e8f1ed7e3fd93e49c2
+SUMMARY: Review-worker exact-byte recovery inventory and retained historical verdicts; global closeout register reconciles later restorations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+
+FILE: finite_reset_galilean_current_extension_audit_20261025c.md
+SOURCE_HASH: 165dbeb8eb6d0e1ae35bb51605f5fe596f42f2fa
+SUMMARY: Available separate mathematical review with frozen source hashes, reconstructed steps, exact scope and verdict. This is not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+
+FILE: fractional_galilean_pressure_reset_audit_20261025c.md
+SOURCE_HASH: 07dac255613d4667c580824040f793c2dfee7c53
+SUMMARY: Available separate mathematical review with frozen source hashes, reconstructed steps, exact scope and verdict. This is not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+
+FILE: galilean_clock_variance_tensor_audit_20261025c.md
+SOURCE_HASH: 5e79083d72be840252db310948ec9712b96bbd42
+SUMMARY: Available separate mathematical review with frozen source hashes, reconstructed steps, exact scope and verdict. This is not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+
+FILE: signed_transport_recovery_provenance_20261026.json
+SOURCE_HASH: ae5188829e521fbf897ec49644575e6212d6d1d2
+SUMMARY: Detailed signed-route recovery inventory with frozen hashes, surviving dependencies and historical review scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+
+FILE: signed_transport_recovery_provenance_20261026.md
+SOURCE_HASH: 77705e4eb4b71e1a24b18e5068d2bc82621bfebe
+SUMMARY: Signed-route post-window recovery provenance; historical verdicts are separated from missing complete source/report bytes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
+
+
+FILE: window_closeout_recovery_20261025c.md
+SOURCE_HASH: 1cb422e87ff78d44bae304592b7da1865d056d50
+SUMMARY: Post-window exact-byte recovery record: preserved proofs, unavailable full sources/reports and one earlier report version; no renewed research authorization.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the exact source and named review; window_closeout_recovery_20261025c.md distinguishes retained evidence from unavailable source/report bytes.
+READ_NEXT: Exact statement, proof, review scope and recovery status.
 

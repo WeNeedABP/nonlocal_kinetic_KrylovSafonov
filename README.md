@@ -1,81 +1,78 @@
 # nonlocal_kinetic_KrylovSafonov
 
-**The unrestricted target remains unresolved.** The problem is a uniform
-Euclidean interior Holder estimate for bounded classical solutions of kinetic
-nonlocal equations with arbitrary measurable increment-even stable-like kernels.
-Increment evenness is not pair symmetry. The complete authoritative statement
-is [launch_message.txt](launch_message.txt), copied verbatim in
-[checkpoint.md](checkpoint.md); no extra radial or geometric restriction is allowed.
+**The unrestricted target remains unresolved.** The exact problem asks for a uniform
+Euclidean interior Holder estimate for bounded classical kinetic solutions with
+arbitrary measurable increment-even stable-like kernels. Increment evenness is
+not pair symmetry. The authoritative complete statement is
+[launch_message.txt](launch_message.txt), copied verbatim in [checkpoint.md](checkpoint.md).
+No extra balance, radial regularity or geometric hypothesis belongs to that target.
+[Closeout recovery](window_closeout_recovery_20261025c.md) records missing late
+supporting files and distinguishes restored exact proofs from historical review reports.
 
-## Navigation
+## Navigation and current bottleneck
 
-- [checkpoint.md](checkpoint.md): exact target, current state and next obligations.
-- [SUMMARY.md](SUMMARY.md): scoped file index and source hashes; inspect proofs before reuse.
-- [mathematical_research_goal.md](mathematical_research_goal.md): research procedure.
-- [Current execution record](execution_window_20261025_4h_c.md): newly authorized window,
-  25 October 20:31:28 to 26 October 00:31:28 UTC; fixed across resumptions.
-- [Previous six-hour report](continuation_report_20261025_6h.md) and previous execution records:
-  historical work, not the current authorization.
+- [checkpoint.md](checkpoint.md): exact target, supported results and continuation obligations.
+- [SUMMARY.md](SUMMARY.md): scoped source index and frozen Git hashes; inspect proofs before reuse.
+- [Research procedure](mathematical_research_goal.md).
+- [Window record](execution_window_20261025_4h_c.md): fixed authorized window
+  25 October 20:31:28 to 26 October 00:31:28 UTC; no renewal on later resumption.
+- [Clock/observation research front](clock_observability_research_front_20261025c.md):
+  the latest precise route and its missing comparison.
+
+**Next concrete action:** establish uniform spatial translation control for the
+SAME actual joint-clock reset records in
+[RTB](reset_record_translation_bridge_20261025c.md), while proving the stated
+positive crossing probability by lawful steering. Audited
+[SRE](single_reset_entropy_transfer_20261025c.md) matches physical time and fresh
+velocity, retaining two positions at distance at most l. Its logarithmic entropy
+cost and actual solution energy vanish at suitable strip scales. The spatial
+comparison remains unproved. [Sequential bounded resets](bounded_count_reset_entropy_20261025c.md)
+permit finitely many steering stages, with explicit costs.
 
 ## Strongest established results
 
-Target-shaped estimates are proved and separately reviewed for proper subclasses:
-[small contrast](small_contrast_holder.md), [radius-independent angular coefficients](angular_holder.md),
+Existing target-shaped proper-subclass estimates cover
+[small contrast](small_contrast_holder.md),
+[radius-independent angular coefficients](angular_holder.md),
 [position-independent kernels](spatially_homogeneous_holder.md),
-[one affine spacetime phase in every dimension](affine_phase_holder_all_dimensions.md),
-and [finitely many affine interfaces](finite_hyperplane_phase_holder.md).
-The finite-interface constants depend on the interface count; countable switching
-requires [temporal packing](affine_phase_packed_switching.md). Their precise
-classical domains and essential-norm conventions are retained in the sources.
-The newly reviewed [subcritical balanced-kernel theorem](balanced_subcritical_holder_20261025c.md)
-allows arbitrary radial complexity, with an explicit global balance/PV extension
-hypothesis. Its [review](balanced_subcritical_holder_audit_20261025c.md) checks
-the primary theorem and the compact-cylinder weak-domain interface.
+[one affine phase](affine_phase_holder_all_dimensions.md), and
+[finitely many affine interfaces](finite_hyperplane_phase_holder.md).
+Countably many switches require [temporal packing](affine_phase_packed_switching.md).
 
-Full-class [many-copy spread](many_copy_fractional_spread_20261025.md),
-[convex tail transfer](tail_transport_all_dimensions_20261025b.md),
-[actual directional approximants](linear_tail_all_dimensions_20261025b.md), and
-[global phase-area barriers](global_phase_area_barrier_20261025b.md) are useful
-auxiliary results. Fixed populations must not be replaced by spatially changing
-groups without paying the selection charge.
+New all-order proper-subclass theorems cover
+[quadratic energy coercivity](quadratic_form_holder_criterion_20261025c.md),
+including [one-sided transpose defect L*1<=M](one_sided_defect_holder_20261025c.md),
+and separately [bounded dynamic dual references](dynamic_dual_reference_holder_20261025c.md).
+[Transport-regular invariant weights](transport_regular_weight_holder_20261025c.md)
+and [finite-variation switching](finite_variation_weight_holder_20261025c.md)
+are also treated. Independent reviews were reported; retained reports and missing-report limitations
+are listed in the recovery record. The global-extension
+and extra coercivity/weight bounds are explicit and are not automatic.
 
-Reviewed [dynamic phase-area](phase_area_supermartingale_20261025c.md) and
-[measure-state](phase_area_measure_state_20261025c.md) estimates retain the
-precise coupling and conditioning costs. Reviewed [capped resets](capped_reset_linear_energy_20261025c.md)
-give linear near-extremal error transfer. Reviewed [renewal clock entropy](renewal_clock_entropy_20261025c.md)
-turns a finite conditional clock-entropy bound into overlap at matched times;
-that entropy bound is not proved for the full kernel class.
+New audited full-class auxiliary results include
+[hard-killed spread cutoffs](hard_killed_spread_cutoff_20261025c.md), giving
+quantitative high-density smoothing and weak-time spatial concentration;
+[Galilean phase-record bounds](galilean_phase_sharp_weak_bounds_20261025c.md);
+[a positive clock-variance tensor](galilean_clock_variance_tensor_20261025c.md);
+[source-specific signed currents](solution_weighted_galilean_current_20261025c.md);
+and the late reset comparison in SRE. The reported pressure-trace note itself
+was not recovered.
+Their actual-law, stopping and approximation scopes are retained. They do not
+supply joint-clock affinity or the required reset-trace translation estimate.
 
-## Conditional routes and current bottleneck
+## Conditions and approaches that do not close the target
 
-[Projected occupation implies Holder](conditional_holder_bridge.md).
-The reviewed [critical pair entropy](critical_pair_log_entropy_20261025b.md)
-would give projected L log L if its exact signed physical transport were bounded.
-[Compression cancellation](compression_cancelled_spread_entropy_20261025b.md)
-removes mean compression but retains posterior-shape circulation.
+[Projected occupation control implies Holder](conditional_holder_bridge.md),
+but its full-class premise remains open. Phase-only BV/UI is not joint-clock
+translation control. The audited [fixed-population Green estimate](fixed_population_kinetic_green_20261025c.md)
+is subcritical; [large-q actual occupation blow-up](geometric_shell_focus_integrability_20261025c.md)
+rules out indiscriminately targeting arbitrarily high projected integrability.
+It does not refute small-exponent control or Holder regularity.
 
-**Next actions:** audit the [all-order balanced candidate](balanced_all_order_holder_20261025c.md),
-including the explicit [barrier parameter repair](barrier_parameter_repair_20261025c.md);
-derive a signed collision estimate for the [quadrant entropy](quadrant_entropy_collision_reduction_20261025c.md);
-and seek a structural conditional clock-affinity bound for actual reset laws.
-The reviewed [two-copy critical Hilbert budget](two_copy_critical_hilbert_budget_20261025c.md)
-matches shape transport at constant mass/mean but retains contrast, variable
-mass/mean, regularization and killing obligations. The
-[mass/momentum correction](mass_momentum_hilbert_correction_20261025c.md)
-retains its explicit pressure and commutator defects.
-
-## Important limitations
-
-A reviewed [actual-law radial-information obstruction](actual_law_radial_information_obstruction_20261025c.md)
-shows that physical evolution and bounded forward densities do not pay the
-unsigned radial-label error. A reviewed [singular-law phase-area test](phase_area_singular_law_obstruction_20261025c.md)
-shows that even the complete finite-moment table does not imply projected UI.
-These refute specific inferences, not the target. Full forward UI, generic drift
-absorption, contact-only envelopes and fixed-support profile searches have other
-scoped obstructions in SUMMARY.md. The reviewed
-[higher-copy circulation obstruction](many_copy_hilbert_circulation_obstruction_20261025c.md)
-rules out bare nonlinear MHP monotonicity, while preserving the valid
-[negative-type quadratic calculation](spread_metric_negative_type_20261025c.md).
-The [quantile-face flux candidate](quantile_log_phase_flux_20261025c.md) is under
-review; no instantaneous failure is a time-integrated failure. Independent LLM reviews are additional
-scrutiny, not formal verification or external expert certification.
+Unsigned radial-label charges, pure phase-area moment-to-UI inference, bare
+nonlinear MHP monotonicity, and fixed quadratic instantaneous entropy closures
+have scoped obstructions. The [curved quadrant example](curved_quadrant_global_budget_obstruction_20261025c.md)
+retains bounded global concentration budgets but still defeats its proposed
+instantaneous closure; no time-integrated or target failure follows.
+Supporting arguments and narrower valid results remain indexed in SUMMARY.
+Separate LLM reviews are additional scrutiny, not formal verification or expert certification.

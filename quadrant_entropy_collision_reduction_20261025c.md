@@ -9,6 +9,13 @@ stable-like kernels. The original target remains unresolved.
 
 ## QEC1. The threshold TCH mixture is a nonnegative quadrant energy
 
+Throughout this note the mass-label circle has length M=2pi, its Fourier
+indices n are integers, and spatial Fourier coefficients are normalized
+by (2pi)^(-1). Velocity Fourier transform is integral exp(-i xi v)f(v)dv.
+Thus the spatial Parseval factor cancels the velocity inverse-transform
+factor in the physical quadratic energy. A general circle length would
+require the corresponding physical wave number 2pi n/M in QEC2.
+
 Use spatial mass-label Fourier modes n and real velocity Fourier variable
 xi, with transform exp(-i xi v) in velocity. For a smooth compact-velocity
 posterior field pi_a, let Pi_n(xi) be its double Fourier transform. Its

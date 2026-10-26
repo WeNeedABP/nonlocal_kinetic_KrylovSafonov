@@ -1,0 +1,241 @@
+{
+  "record_type": "post_window_recovery_provenance_only",
+  "recorded_at_utc": "2026-10-26T09:07:52.901353+00:00",
+  "research_window_start_utc": "2026-10-25T20:31:28Z",
+  "research_window_deadline_utc": "2026-10-26T00:31:28Z",
+  "author": "/root/signed_transport",
+  "limitations": [
+    "No new mathematical derivation or fresh audit was performed during this closeout recovery.",
+    "Missing exact bytes are not replaced with newly composed proof text under original filenames.",
+    "Historical audit messages are not substitutes for the missing complete audit reports.",
+    "The unrestricted mathematical target remains unresolved."
+  ],
+  "files": [
+    {
+      "path": "actual_fractional_cse_cutoff_20261025c.md",
+      "expected_git_blob": "8e90d5f0d928b18cafeb17f48d9256dabb3b4fd5",
+      "expected_sha256": "1e4bab3c495db6a21347b706de580cf680bd9037ca76c474792e4357ca4abe73",
+      "recovery_note": "Exact final bytes already present.",
+      "historical_scope": "Actual fractional cutoff: source/transport interface; not the unrestricted target.",
+      "surviving_related_sources": [
+        "hard_killed_spread_cutoff_20261025c.md"
+      ],
+      "status": "exact_final_bytes_present",
+      "actual_git_blob": "8e90d5f0d928b18cafeb17f48d9256dabb3b4fd5",
+      "actual_sha256": "1e4bab3c495db6a21347b706de580cf680bd9037ca76c474792e4357ca4abe73",
+      "bytes": 9373
+    },
+    {
+      "path": "cse_fractional_pressure_transport_20261025c.md",
+      "expected_git_blob": "a001312dcbf3918c4fdb8c662164700324e9e3be",
+      "expected_sha256": "ef0fd8450b79bf0d4c327bf16d54b0f58014ca01a7584c2d11b281b7bec66d2e",
+      "recovery_note": "Exact final bytes already present.",
+      "historical_scope": "Fractional pressure transport and smoothing interface; not occupation uniform integrability.",
+      "surviving_related_sources": [
+        "actual_fractional_cse_cutoff_20261025c.md",
+        "hard_killed_spread_cutoff_20261025c.md"
+      ],
+      "status": "exact_final_bytes_present",
+      "actual_git_blob": "a001312dcbf3918c4fdb8c662164700324e9e3be",
+      "actual_sha256": "ef0fd8450b79bf0d4c327bf16d54b0f58014ca01a7584c2d11b281b7bec66d2e",
+      "bytes": 9280
+    },
+    {
+      "path": "hard_killed_spread_cutoff_20261025c.md",
+      "expected_git_blob": "2c8b37bbf8bc401880ead2b226c98d7458fcf44d",
+      "expected_sha256": "bff75555a767e6911d54aeb7414d3f69c671659a01a7c31cf06f631eeea3341a",
+      "recovery_note": "Exact final source recovered from retained tool text and independently hash-matched.",
+      "historical_scope": "Full hard-killed actual projected laws; original MLS power source, exit-moment-paid chain rule, high-density table and weak time concentration. No arbitrary-small-set/UI/Holder conclusion.",
+      "surviving_related_sources": [],
+      "status": "exact_final_bytes_present",
+      "actual_git_blob": "2c8b37bbf8bc401880ead2b226c98d7458fcf44d",
+      "actual_sha256": "bff75555a767e6911d54aeb7414d3f69c671659a01a7c31cf06f631eeea3341a",
+      "bytes": 9727,
+      "historical_audit": {
+        "path": "hard_killed_spread_cutoff_audit_20261025c.md",
+        "expected_git_blob": "9723a040745d5d8bbd3420ab95500765e89770ae",
+        "expected_sha256": "597a8340b2181fe08198bd456ab4cc660428a55f0fca98ecc9c2ab206fbd9938",
+        "reported_verdict": "NO_GAP_FOUND in the stated scope, as preserved in contemporaneous collaboration messages",
+        "full_report_present_at_inventory": false
+      }
+    },
+    {
+      "path": "time_weighted_spread_cutoff_20261025c.md",
+      "expected_git_blob": "b5e97d478923fbf4b42c854aaee74c0e3a6a1557",
+      "expected_sha256": "7b3fd6bafeb45220e548c8d387366cf6d253a9aaf527f044161cb2c3a113bdc6",
+      "recovery_note": "Exact full source unavailable after snapshot rollback and context compaction.",
+      "historical_scope": "Retained-law time-weighted cutoff, all-time pressure, optimized ball power and stopped-path renewal. No arbitrary-small-set/UI/true-Lq/Holder conclusion.",
+      "surviving_related_sources": [
+        "hard_killed_spread_cutoff_20261025c.md"
+      ],
+      "status": "missing_full_bytes",
+      "historical_audit": {
+        "path": "time_weighted_spread_cutoff_audit_20261025c.md",
+        "expected_git_blob": "e6fc55f9c54716c559dc2366704f747b6d5b7a0b",
+        "expected_sha256": "0ffa95d952e5c7addccf23b6d364a2ef804ba1565a19333179bd91b023d7db0f",
+        "reported_verdict": "NO_GAP_FOUND in the stated scope, as preserved in contemporaneous collaboration messages",
+        "full_report_present_at_inventory": false
+      }
+    },
+    {
+      "path": "spread_cutoff_tube_capacity_20261025c.md",
+      "expected_git_blob": null,
+      "expected_sha256": null,
+      "recovery_note": "Exact full source unavailable; no final hash survived in this agent context.",
+      "historical_scope": "Weak concentration/tube capacity corollary of the spread cutoff; no arbitrary-set occupation claim.",
+      "surviving_related_sources": [
+        "hard_killed_spread_cutoff_20261025c.md"
+      ],
+      "status": "missing_full_bytes"
+    },
+    {
+      "path": "convex_pair_killed_cutoff_20261025c.md",
+      "expected_git_blob": "3f4c631424a2628a26af9093506867cd33a12f5a",
+      "expected_sha256": "3bec305edeab9cb218cb26cbd0c0fe471ccb10586e1f3b13618ed6f9d99ca44c",
+      "recovery_note": "Exact full source unavailable after snapshot rollback and context compaction.",
+      "historical_scope": "Two-copy convex hard-killed cutoff in its sigma>1 scope, checked as the simpler counterpart of HKS.",
+      "surviving_related_sources": [
+        "hard_killed_spread_cutoff_20261025c.md"
+      ],
+      "status": "missing_full_bytes",
+      "historical_audit": {
+        "path": "hard_killed_spread_cutoff_audit_20261025c.md",
+        "expected_git_blob": "9723a040745d5d8bbd3420ab95500765e89770ae",
+        "expected_sha256": "597a8340b2181fe08198bd456ab4cc660428a55f0fca98ecc9c2ab206fbd9938",
+        "reported_verdict": "NO_GAP_FOUND in the stated scope, as preserved in contemporaneous collaboration messages",
+        "full_report_present_at_inventory": false
+      }
+    },
+    {
+      "path": "direct_cutoff_concentration_refinement_20261025c.md",
+      "expected_git_blob": "46df04e566ed6d3123a6fb68b26d12d855fe15c1",
+      "expected_sha256": "21caa4b8465f6592af47751e5cf7feee216e2ad907ad9e596b03b185ad71b90b",
+      "recovery_note": "Exact full source unavailable. Final version includes the Borel-set/measurable-thickening wording repair.",
+      "historical_scope": "Optimized direct concentration and weak-time norm, with spatial-thickening capacity for Borel spacetime sets (or measurable thickening).",
+      "surviving_related_sources": [
+        "hard_killed_spread_cutoff_20261025c.md"
+      ],
+      "status": "missing_full_bytes",
+      "historical_audit": {
+        "path": "direct_cutoff_concentration_audit_20261025c.md",
+        "expected_git_blob": "272c28a928189416aa1b61651359e24d20b940b3",
+        "expected_sha256": "2aea2389d26537fc2eb14153238e5f7aa4172868b2b1dadefe1f629395433f4b",
+        "reported_verdict": "NO_GAP_FOUND in the stated scope, as preserved in contemporaneous collaboration messages",
+        "full_report_present_at_inventory": false
+      }
+    },
+    {
+      "path": "renewal_lorentz_concentration_20261025c.md",
+      "expected_git_blob": "ad17153e7fb01cc67a9360b4aace6ca905905260",
+      "expected_sha256": "ac9865343b066de1bc4dc5b2477406e134c71248621b5540ced388e68c83f7c9",
+      "recovery_note": "Exact full source unavailable after snapshot rollback and context compaction.",
+      "historical_scope": "Stopped-path Lorentz entry-mixture extension; exact concentration exponent retained in HKS but full renewal proof lost.",
+      "surviving_related_sources": [],
+      "status": "missing_full_bytes",
+      "historical_audit": {
+        "path": "direct_cutoff_concentration_audit_20261025c.md",
+        "expected_git_blob": "272c28a928189416aa1b61651359e24d20b940b3",
+        "expected_sha256": "2aea2389d26537fc2eb14153238e5f7aa4172868b2b1dadefe1f629395433f4b",
+        "reported_verdict": "NO_GAP_FOUND in the stated scope, as preserved in contemporaneous collaboration messages",
+        "full_report_present_at_inventory": false
+      }
+    },
+    {
+      "path": "pressure_trace_martingale_values_20261025c.md",
+      "expected_git_blob": "1925f3fd7de45697200dbabef927830e02c1bff8",
+      "expected_sha256": "06b99d69fbab033fc7867fc9dd1148e236fe7fddcbcfe91854fa8987629eff33",
+      "recovery_note": "Exact full source unavailable. Final source had predictable-version and actual-generator-consistency clarifications.",
+      "historical_scope": "Conditional FDC pressure trace, continuous factorial moments, entropy tilt and outgoing near-extremal values. No incoming-value, Gamma trace, or clock-overlap conclusion.",
+      "surviving_related_sources": [
+        "single_reset_entropy_transfer_20261025c.md"
+      ],
+      "status": "missing_full_bytes",
+      "historical_audit": {
+        "path": "pressure_trace_martingale_values_audit_20261025c.md",
+        "expected_git_blob": "044e94f5f2a2004d71ec61dfed2af82c801b07f5",
+        "expected_sha256": "a7185326f8e3776e5c417046054820c71e0b5282267f813fd197d5081788a740",
+        "reported_verdict": "NO_GAP_FOUND in the stated scope, as preserved in contemporaneous collaboration messages",
+        "full_report_present_at_inventory": false
+      }
+    },
+    {
+      "path": "galilean_velocity_potential_geometry_20261025c.md",
+      "expected_git_blob": "f5962b505c937e639335687f06918ad845c0a343",
+      "expected_sha256": "858a8c77b7d1e4f6dc3da4b36b5b5cff05ca2f44e1537a6b38a4c1445abdc267",
+      "recovery_note": "Exact full source unavailable after snapshot rollback and context compaction.",
+      "historical_scope": "Receiving-velocity derivative signs, ordered determinant and integrated pressure identity, kernel-potential sandwich and divergence commutator. Fiber products and clock observability remain limitations.",
+      "surviving_related_sources": [],
+      "status": "missing_full_bytes",
+      "historical_audit": {
+        "path": "galilean_velocity_potential_geometry_audit_20261025c.md",
+        "expected_git_blob": "e97fe3458eded0575138c1c4902e3a3d73d23008",
+        "expected_sha256": "4a0a64681a3f8498e67dd62af3f74febd5f37f038044e4b17a05b0966c1da7a0",
+        "reported_verdict": "NO_GAP_FOUND in the stated scope, as preserved in contemporaneous collaboration messages",
+        "full_report_present_at_inventory": false
+      }
+    },
+    {
+      "path": "inverse_cutoff_moment_tradeoff_20261025c.md",
+      "expected_git_blob": "704336deab455f6951d8a6fb4d1e1a70b29ff1aa",
+      "expected_sha256": "cf59f02d3e7ce3ff2b1e99186bf2944315b93259993d330842a10dac23504ec1",
+      "recovery_note": "Exact recovery assigned to audit_cantor from its retained full source read.",
+      "historical_scope": "Conditional algebraic high-moment/inverse-cutoff tradeoff; inverse source and endpoints remain granted hypotheses.",
+      "surviving_related_sources": [],
+      "status": "missing_full_bytes",
+      "historical_audit": {
+        "path": "inverse_cutoff_moment_tradeoff_audit_20261025c.md",
+        "expected_git_blob": "fe705645ad984a93ca187e90037be1fd99fdf194",
+        "expected_sha256": "626f5ddf7af827d1a78245b64b038de0688fd33b272b0aa04b9e8dfd4bcc4cb4",
+        "reported_verdict": "NO_GAP_FOUND in the stated scope, as preserved in contemporaneous collaboration messages",
+        "full_report_present_at_inventory": false
+      }
+    },
+    {
+      "path": "cutoff_table_singular_compatibility_20261025c.md",
+      "expected_git_blob": "afd4e2a5da0164f224a6da9fb05a2b90b1b5f108",
+      "expected_sha256": "c39628321a6b8b528b51a485efb88dff0aa6313e960a64bb991b15e331061384",
+      "recovery_note": "Exact recovery assigned to audit_cantor, including final explicit even exponential-kernel paragraph.",
+      "historical_scope": "Singular free-transport compatibility with the extracted cutoff/pressure table; outside the stable elliptic target, so not a target counterexample.",
+      "surviving_related_sources": [],
+      "status": "missing_full_bytes",
+      "historical_audit": {
+        "path": "cutoff_table_singular_compatibility_audit_20261025c.md",
+        "expected_git_blob": "12db0ed7ca277bbed2990c88d7be070cfc214bf4",
+        "expected_sha256": "c6c5d28a982012239251fe2a4a7064a3daca01c9d662912c7f0b80ccb5569a2e",
+        "reported_verdict": "NO_GAP_FOUND in the stated scope, as preserved in contemporaneous collaboration messages",
+        "full_report_present_at_inventory": false
+      }
+    },
+    {
+      "path": "reset_record_translation_bridge_20261025c.md",
+      "expected_git_blob": "ab145b3bc17d5cecdd81b5636734ffdacaf443bc",
+      "expected_sha256": "ef34bb43a2fb73024382f619d4e50b1248e8781496f85d80da936850cde43851",
+      "recovery_note": "Exact recovery assigned to audit_cantor from its retained full source read.",
+      "historical_scope": "Conditional full-record spatial-translation bridge; required uniform spatial modulus is unproved. Phase-only estimates do not supply it.",
+      "surviving_related_sources": [
+        "single_reset_entropy_transfer_20261025c.md"
+      ],
+      "status": "missing_full_bytes",
+      "historical_audit": {
+        "path": "reset_record_translation_bridge_audit_20261025c.md",
+        "expected_git_blob": "c3e6b623daac0f1d377dd870fb6f647a20317d84",
+        "expected_sha256": "5b7fbfc94b8a7e3f0a817c7bfa8a2bf2132545645906f6e15a6489b530949a99",
+        "reported_verdict": "NO_GAP_FOUND in the stated scope, as preserved in contemporaneous collaboration messages",
+        "full_report_present_at_inventory": false
+      }
+    },
+    {
+      "path": "single_reset_entropy_transfer_audit_20261025c.md",
+      "expected_git_blob": "c0631ce4086d4b281b8c2faa909b068dc3464753",
+      "expected_sha256": "2c27cd7614e067e36b2fdc10234e1a8f64cdc31dace9fae2a8ec04dfb1036651",
+      "recovery_note": "Exact full audit unavailable. solution_overlap retains partial quoted fragments; requested explicit partial recovery artifact.",
+      "historical_scope": "Independent full SRE1--6 review; separate BCE sequential-stage review; focused BCU count algebra in section10. BCU dependencies were not fully reaudited by this reviewer. No spatial translation or geometric success inference.",
+      "surviving_related_sources": [
+        "single_reset_entropy_transfer_20261025c.md",
+        "bounded_count_reset_entropy_20261025c.md",
+        "bounded_count_uniform_current_20261025c.md"
+      ],
+      "status": "missing_full_bytes"
+    }
+  ]
+}
