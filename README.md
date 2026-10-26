@@ -61,9 +61,11 @@ have Gamma-paid errors, but retain a coefficient/color Hessian term and
 a q-dependent current prior. Their separate audit states these limits.
 The [actual clock lift](actual_graph_completed_clock_lift_20261026.md) and
 [global color](global_solution_color_clock_20261026.md) now account for the
-original law and its Gamma-paid seams. The next action is to control the
-future-clock entropy correction and remaining transport/covariance term,
-without replacing the actual law by a fixed prior. [Tube flux](fixed_window_tube_collision_flux_20261026.md)
+original law and its Gamma-paid seams. The [amplitude-averaged injection bound](amplitude_averaged_vertical_injection_20261026.md)
+pays a specified clock correction, and the [complete finite-clock balance](finite_clock_colored_entropy_balance_20261026.md)
+is separately audited. The next action is to control its surviving
+coefficient/color term over physical time, with actual exits and cutoff
+limits retained. [Tube flux](fixed_window_tube_collision_flux_20261026.md)
 and [weighted contacts](weighted_fiber_contact_transfer_20261026.md) give
 alternative exact formulations of the missing estimate.
 

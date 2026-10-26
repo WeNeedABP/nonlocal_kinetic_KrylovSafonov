@@ -92,3 +92,20 @@ This log will record verified commits and the actual final boundary.
   audits. SCB/SIC current-color errors have been independently reconstructed
   and reviewed. Full target remains unresolved; actual clock-lift and global
   seam accounting are active. The fixed deadline remains17:22:30Z.
+
+- 14:05:40Z through approximately14:06Z: milestone5 verified and pushed
+  to main `2100b938ff86e68e4c32ee218f45b4113a3cc862`, tree
+  `299973b955653b1dca84b077672775de93d27165`. Twenty-seven changed/new
+  files saved; all1094 untouched prior entries verified identical; complete
+  tree1121 entries. This includes LON/LCO/OCS, clock-color and actual graph
+  lift proofs and audits, and the signed tube-entropy freezing result.
+  The exact target was byte-compared against its original launch markers.
+  Research continues within the same fixed deadline.
+
+- 15:01:01Z: actual clock observation, elapsed5h38m31s. AVI and the complete
+  finite-clock colored balance FCE have separate whole-proof audits. The
+  exact surviving covariance-Hessian term remains. NIO/NGE establish the
+  noise-to-physical occupation interface and its equivalence limitation;
+  the generic deterministic-clock shortcut has a scoped countermodel.
+  An actual scalar-amplitude signed duration bound SCD is proved and checked.
+  The full target remains unresolved; execution continues, deadline unchanged.

@@ -9,7 +9,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: 17dafe15ecd59642a4972832fc7ec9b016dbc932
+SOURCE_HASH: b82e45771a1600570e4fd995a8ec1975cc3645a7
 SUMMARY: Exact target, fixed8h window, current audited results and remaining same-record spatial comparison. Numerical evidence is finite-stencil only; no complete candidate.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve the source hypotheses, conditional inputs and review scope. Full target remains unresolved.
 READ_NEXT: Complete statement/proof or numerical manifest, named audit, and current checkpoint obligation.
@@ -394,7 +394,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: e107aebc53aeecfbeb368ce87e356e166bcc5782
+SOURCE_HASH: 5e0c84dafbc8e0c13395133f0f316d80039ad154
 SUMMARY: Established overview: unrestricted target unresolved. Strongest finite controlled protocol is RCA+SOR; RCS gives a uniform clock and original-occupation domination. Microscopic tube flux and contact transport remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve the source hypotheses, conditional inputs and review scope. Full target remains unresolved.
 READ_NEXT: Complete statement/proof or numerical manifest, named audit, and current checkpoint obligation.
@@ -4404,7 +4404,7 @@ READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 
 FILE: execution_window_20261026_8h.md
-SOURCE_HASH: 8acae8079d172f34d6626acd029b3315b5fc5ca3
+SOURCE_HASH: 7cc2f25c1f9af3823b146b161aae2340cdc6cdfa
 SUMMARY: Observed start09:22:30Z and fixed deadline17:22:30Z; actual research and verified push milestones. Active run; no claim of full8h elapsed.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve the source hypotheses, conditional inputs and review scope. Full target remains unresolved.
 READ_NEXT: Complete statement/proof or numerical manifest, named audit, and current checkpoint obligation.
@@ -5053,4 +5053,124 @@ FILE: pair_entropy_crossing_audit_20261026.md
 SOURCE_HASH: 73795c9f48b81a4de27878d7f72f87d26fa6e7fd
 SUMMARY: Separate whole PET reconstruction, NO_GAP_FOUND; includes signed freezing, adaptive BV weights, smooth strips and exact no-cancellation scope.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: No estimate of the retained scalar collision flux.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: actual_graph_completed_clock_lift_audit_20261026.md
+SOURCE_HASH: 0e0e2df6b9e360485e51488d3112b95621d52698
+SUMMARY: Separate whole-source auxiliary reconstruction; inspect the frozen source hash, detailed checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the source and its explicit premises, not the full target.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: amplitude_averaged_vertical_injection_20261026.md
+SOURCE_HASH: 700c1ccc00840737c4e2656852ab6e8de2bd6772
+SUMMARY: AVI audited all-h/all-q fixed-prior covariance-injection estimate; log-amplitude average removes small-q divergence and pays the specified disclosure correction by original energy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Does not replace actual current priors or derive every global entropy term.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: amplitude_averaged_vertical_injection_audit_20261026.md
+SOURCE_HASH: 1eac55441ce397c57de4b02cb5dd5e4fd9dace0c
+SUMMARY: Separate whole-source auxiliary reconstruction; inspect the frozen source hash, detailed checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the source and its explicit premises, not the full target.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: amplitude_averaged_vertical_injection_parent_audit_20261026.md
+SOURCE_HASH: be67b8f788c78707b8863404d5487b9caf158ab8
+SUMMARY: Separate whole-source auxiliary reconstruction; inspect the frozen source hash, detailed checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the source and its explicit premises, not the full target.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: finite_clock_colored_entropy_balance_20261026.md
+SOURCE_HASH: 87305722832578d82b6424218b79195bf85bb924
+SUMMARY: FCE complete audited finite-clock whole-space balance; physical/copy drift, insertion and common disclosure cancellations exact; AVI/Gamma pay specified errors.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Coefficient/color Hessian term, copy-cutoff charge, local exits and spatial OCS link remain.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: finite_clock_colored_entropy_balance_fresh_audit_20261026.md
+SOURCE_HASH: 9cd43424eba5b16e0aecfdbc2ba05aa025e68722
+SUMMARY: Separate whole-source auxiliary reconstruction; inspect the frozen source hash, detailed checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the source and its explicit premises, not the full target.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: finite_clock_colored_entropy_parent_audit_20261026.md
+SOURCE_HASH: 809421e13dd1c5186abdf47e872ab48f868d0bf4
+SUMMARY: Separate whole-source auxiliary reconstruction; inspect the frozen source hash, detailed checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the source and its explicit premises, not the full target.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: noise_clock_krylov_obstruction_20261026.md
+SOURCE_HASH: a11e03aabbe8119973e7d500b12ec22d6553d79f
+SUMMARY: NKO checked deterministic disjoint-clock countermodel: bounded local coefficients concentrate velocity, transport records it, final noise preserves spatial concentration despite nondegenerate past Gram.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not a stable-clock/GCL or target counterexample; frozen-map and random-clock hypotheses are absent.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: noise_clock_krylov_obstruction_parent_review_20261026.md
+SOURCE_HASH: e6615b8cb944a3aaf6e250fc4208175252c7a902
+SUMMARY: Separate whole-source auxiliary reconstruction; inspect the frozen source hash, detailed checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the source and its explicit premises, not the full target.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: noise_interval_gaussian_equivalence_20261026.md
+SOURCE_HASH: d930cca9111275abd19c4a2246816a9e77b59b35
+SUMMARY: NGE audited two-sided comparison of middle-noise occupation with original projected occupation times dv; UI/Lp/LlogL equivalence.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Gaussian velocity regularization alone supplies no spatial estimate.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: noise_interval_gaussian_equivalence_audit_20261026.md
+SOURCE_HASH: 3c0793e49314c778a7db9fa6354b2f4a11ea80ba
+SUMMARY: Separate whole-source auxiliary reconstruction; inspect the frozen source hash, detailed checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the source and its explicit premises, not the full target.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: noise_interval_spatial_occupation_20261026.md
+SOURCE_HASH: 0463684605013f478169c7e77ce8ca2997d985d6
+SUMMARY: NIO audited exact Palm transfer from selected inserted-noise occupation to physical spatial occupation, including bounded velocity and triggering exits.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Uniform noise-occupation UI/Lp remains unproved; conditional physical-age measure is atomic.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: noise_interval_spatial_occupation_audit_20261026.md
+SOURCE_HASH: 53b2e3ded93747331225853b8a5f6a6d62e9c77b
+SUMMARY: Separate whole-source auxiliary reconstruction; inspect the frozen source hash, detailed checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the source and its explicit premises, not the full target.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: phase_renewal_marginal_audit_20261026.md
+SOURCE_HASH: ebc53d36d43615d311a027876a45fbd54bcf9513
+SUMMARY: Separate whole-source auxiliary reconstruction; inspect the frozen source hash, detailed checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the source and its explicit premises, not the full target.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: phase_renewal_marginal_obstruction_20261026.md
+SOURCE_HASH: a14a9c9e0c6562e95c3b427f6e7762bd974d7988
+SUMMARY: PRM checked unequal-constant-marginal diagnostics: all-couplings natural phase discrepancy and causal exponential narrow-tube survival bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not two starts of one constant kernel, not a target counterexample or a rejection of every varying-phase renewal.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: scalar_color_coding_duration_20261026.md
+SOURCE_HASH: 76ab3cacf693f5d23896b96f246996649762488e
+SUMMARY: SCD audited actual scalar-amplitude time-change/BV proof: signed semigroup gap on any physical interval is bounded by C spatialgap^(sigma/(1+sigma)).
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Requires stated common velocity and BV profiles; no pointwise TV, general Hbar or target conclusion.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: scalar_color_coding_duration_fresh_audit_20261026.md
+SOURCE_HASH: 528c694c4e3a58c3b05216ad900006a01826aad3
+SUMMARY: Separate whole-source auxiliary reconstruction; inspect the frozen source hash, detailed checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the source and its explicit premises, not the full target.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: scalar_color_coding_duration_parent_audit_20261026.md
+SOURCE_HASH: 838d12291a060accf81b674060daf7b3fa872058
+SUMMARY: Separate whole-source auxiliary reconstruction; inspect the frozen source hash, detailed checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the source and its explicit premises, not the full target.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: shell_response_independent_check_20261026.md
+SOURCE_HASH: 8f62fcae6392cad24653618dc7f990722169015a
+SUMMARY: New additive linear shell-response calculation, author checked; smooth-prior versus concentrated-prior comparison.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Parent source/audit still being completed; no actual full-class prior norm is assumed.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: source_refresh_20261026.md
+SOURCE_HASH: d90e09c4030b02148ebca7fe6037fe05742d2c19
+SUMMARY: Targeted primary-source refresh and exact access limitations; local HZ amplitude proof rechecked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No new verified full-class nonlocal theorem; inaccessible full text is not treated as evidence.
 READ_NEXT: Complete source and exact audit scope.
