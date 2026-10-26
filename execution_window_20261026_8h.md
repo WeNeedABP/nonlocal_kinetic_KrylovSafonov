@@ -1,0 +1,40 @@
+# Research window — 26 October 2026
+
+Observed start: **2026-10-26T09:22:30Z**. Fixed deadline:
+**2026-10-26T17:22:30Z**. Europe/Zurich: 10:22:30–18:22:30.
+The explicit new 8-hour PROJECT_WINDOW_BUDGET governs; four-hour wording
+later in the continuation request is treated as stale template wording.
+Orientation counts within this window. The deadline does not renew on resumption.
+
+Initial remote state: `lukasniebel/nonlocal_kinetic_KrylovSafonov`, branch
+`main`, commit `56df448010cced60419cdc561d4c9db223b499b5`, tree
+`48298c7d9c25ba4962002e77d52184b0db307c55`. The workspace had no usable
+checkout or pre-existing user work. Selected files are materialized at
+`/workspace/scratch/b4f8616e44ce/nonlocal_kinetic_KrylovSafonov`.
+GitHub base-tree commits and expected-head non-force updates preserve all
+796 initial tree entries, including files not materialized locally.
+No AGENTS.md appears in the complete initial tree. The complete research
+procedure was read. README.md remains the established concise overview.
+
+The exact marked target in checkpoint.md was byte-compared with
+launch_message.txt at 09:25:36Z and matches. All target hypotheses and
+the unrestricted unresolved status remain in force.
+
+## Active research and actual observations
+
+- 09:22:30Z: first observed clock; recovery began.
+- 09:25:36Z: exact target and remote tree established; four mathematical
+  workers active on record translations, crossing geometry, conditional
+  clocks, and an independent mechanism.
+- 09:30:49Z: first actual-law ungated-record obstruction and sharp
+  receiving-energy cutoff calculation saved; these are scoped auxiliary
+  results, not target counterexamples.
+- 09:36:33Z: complete scalar gated crossing proof inspected. It removes
+  the second-moment crossing premise for its stated three-stage protocol.
+- Separate reviewer subsequently found no gap in that frozen scalar proof;
+  the report includes actual provenance and scope. Higher-dimensional
+  successive steering is being developed; no completed theorem yet.
+
+Current execution is ACTIVE. Active-compute duration is not separately
+measured. No completed eight-hour or unattended-background claim is made.
+This log will record verified commits and the actual final boundary.

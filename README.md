@@ -14,20 +14,22 @@ supporting files and distinguishes restored exact proofs from historical review 
 - [checkpoint.md](checkpoint.md): exact target, supported results and continuation obligations.
 - [SUMMARY.md](SUMMARY.md): scoped source index and frozen Git hashes; inspect proofs before reuse.
 - [Research procedure](mathematical_research_goal.md).
-- [Window record](execution_window_20261025_4h_c.md): fixed authorized window
-  25 October 20:31:28 to 26 October 00:31:28 UTC; no renewal on later resumption.
+- [Current window](execution_window_20261026_8h.md): 26 October 09:22:30–17:22:30 UTC; fixed 8-hour authorization, currently active.
+- [Previous closeout](execution_window_20261025_4h_c.md): historical timing and recovery limitations.
 - [Clock/observation research front](clock_observability_research_front_20261025c.md):
   the latest precise route and its missing comparison.
 
-**Next concrete action:** establish uniform spatial translation control for the
-SAME actual joint-clock reset records in
-[RTB](reset_record_translation_bridge_20261025c.md), while proving the stated
-positive crossing probability by lawful steering. Audited
-[SRE](single_reset_entropy_transfer_20261025c.md) matches physical time and fresh
-velocity, retaining two positions at distance at most l. Its logarithmic entropy
-cost and actual solution energy vanish at suitable strip scales. The spatial
-comparison remains unproved. [Sequential bounded resets](bounded_count_reset_entropy_20261025c.md)
-permit finitely many steering stages, with explicit costs.
+**Current concrete action:** finish the all-dimensional successive steering proof,
+then prove overlap or a direct solution comparison for its SAME gated reset records.
+The newly reviewed [scalar crossing construction](crossing_geometry_20261026.md)
+retains all original noise and gives positive success after a fixed delay, without
+an occupation second-moment premise. [Growing reset counts](clock_variance_20261026.md)
+remain affordable under the near-extremal entropy and actual-energy budgets.
+The [ungated translation premise fails](reset_translation_20261026.md) for general
+starts, so it must not be asserted as an unconditional intermediate theorem.
+The [RTB convolution implication](reset_record_translation_bridge_20261025c.md)
+remains valid with its explicit unproved translation premise. The requested
+near-extremal, joint-clock spatial comparison is unresolved.
 
 ## Strongest established results
 
