@@ -109,3 +109,18 @@ This log will record verified commits and the actual final boundary.
   the generic deterministic-clock shortcut has a scoped countermodel.
   An actual scalar-amplitude signed duration bound SCD is proved and checked.
   The full target remains unresolved; execution continues, deadline unchanged.
+
+- 15:13:17Z: milestone6 push and ref readback verified main
+  `ff374f70ddd1a1a370d271913132900e567b9be5`, tree
+  `8de99a389a96d9a65f13d480689ba6a2750a98bf`. Twenty-six changed/new
+  files were saved; all1117 untouched prior entries verified identical;
+  complete tree1143 entries. The snapshot includes AVI/FCE, NIO/NGE/NKO,
+  SCD/PRM and their auxiliary audits. Later RTO/WOC/FKC, full-class SR,
+  and PDC are being saved in the next milestone.
+
+- 15:34:19Z: actual clock observation, elapsed6h11m49s. Full-class
+  all-dimensional SR Fourier decay has two complete reconstructions.
+  RTO/WOC occupation translation and the FKC actual scalar clock comparison
+  have separate audits. PDC has a checked sharper conditional curvature
+  threshold. These are auxiliary advances; same-time spatial comparison
+  and the full target remain unresolved. The deadline stays17:22:30Z.

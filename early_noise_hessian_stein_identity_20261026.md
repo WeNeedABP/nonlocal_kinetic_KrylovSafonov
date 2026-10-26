@@ -1,8 +1,8 @@
 # Early-current Hessian integration by parts and its unpaid prior color
 
 Date: 2026-10-26. Author: `/root/fresh_target_attack/parabolic_fiber`.
-Status: exact auxiliary identity and counterexample to a Gamma-only early
-payment; components separately reconstructed, whole-file review requested.
+Status: exact auxiliary identity and short-time initial-entropy obstruction
+to a Gamma/source-only early payment; fresh whole-file review found no gap.
 No full FCE closure or Holder conclusion is asserted.
 
 Complete inputs read: FCE
@@ -78,9 +78,10 @@ pre-prior
 
     P=(1-pi)delta_(z_0)+pi delta_(z_1),  0<pi<1/2.
 
-Choose a smooth bounded function `0<=g<=1` with g(y_0)=0 and g(y_1)=1,
-and set `F(r,y,v)=g(y)`. Choose smooth positive bounded c(y), with
-`c(y_0)=c_0<c_1=c(y_1)`, and use the linear frozen tail maps
+Choose a smooth function `0<=g<=1` with bounded first two derivatives,
+g(y_0)=0 and g(y_1)=1 (for example constant outside a compact interval),
+and set `F(r,y,v)=g(y)`. Choose `0<c_0<c_1` and
+`c(y)=c_0+(c_1-c_0)g(y)`, and use the linear frozen tail maps
 `T_(r,z,q)(b)=c(y)b`. They satisfy the FCE derivative bounds uniformly.
 
 Velocity jumps do not change F. Therefore, exactly,
@@ -203,6 +204,110 @@ EHS1.3 is positive. The conclusion is precisely that early-current Brownian
 integration by parts is an identity exposing the prior-color Stein term,
 not a new Gamma payment.
 
+## EHS5. Transported color: a globally bounded source and smaller energy
+
+Keep the SAME initial two-point prior P, kernel maps c(y)b, current clock
+annulus [epsilon,Q], copied-clock rectangle [h_0,H], amplitude interval,
+and sufficiently small early fraction theta from EHS3. All these choices
+are fixed independently of the short physical horizon T below. Replace
+the stationary color by
+
+    F(r,y,v)=g(y-rv).                              (EHS5.1)
+
+This is bounded between zero and one and is classical. Its physical
+transport derivative vanishes exactly:
+
+    partial_r F+v partial_y F=0.
+
+Write `J_A=integral_[epsilon,Q]q nu(dq)<infinity` and `c_* =sup_y c(y)`.
+For z=y-rv the current jump changes the argument of g from z to
+`z-r c(y)sqrt(q)G`. Centering of G removes the first-order Taylor term.
+Thus the actual FCE source `h=-L_A F` has the GLOBAL pointwise bound
+
+    |h(r,y,v)|<= (1/2)||g''||_infinity c_*^2 J_A r^2,
+
+and the actual outgoing energy has the GLOBAL pointwise bound
+
+    Gamma_(K_A)(F)(r,y,v)
+                   <=||g'||_infinity^2 c_*^2 J_A r^2.             (EHS5.2)
+
+In particular, along the actual finite-clock law,
+
+    E(T):=E integral_0^T Gamma_(K_A)(F)(r,Z_r)dr <=C T^3,
+    S(T):=E integral_0^T |h(r,Z_r)|dr <=C T^3,
+    ||h||_(L-infinity([0,T] x phase))<=C T^2.       (EHS5.3)
+
+The constants depend on the fixed kernel/clock choices and g, not on T.
+The finite clock range is substantive in the quadratic power r^2 above.
+
+Let Phi_r be the expected EARLY Hessian functional, including the fixed
+copy-h, logarithmic-amplitude, and current-q averages:
+
+    Phi_r=E_actual_clock E_copy integral_(h_0)^H dh
+       integral_(a_0)^(a_1) da/a integral_[epsilon,Q]nu(dq)
+                                 integral_0^(theta q) H_s(r)ds.  (EHS5.4)
+
+At r=0 this is the strictly positive quantity from EHS3. It remains
+continuous from the right at zero for the transported color, as follows.
+
+On the branch with no previous actual clock arrival, P_(r-)=P: both
+starting velocities are zero and both positions remain fixed. At a current
+event from z_i the terminal color is
+
+    g(y_i-r c_i sqrt(q)G),
+
+which converges boundedly to g(y_i)=i as r decreases to zero. Its conditional
+martingale color zeta_s converges accordingly. Current state locations,
+the frozen coefficient, and the external Gaussian covariance on this branch
+are independent of r. Gaussian convolution and its first two velocity
+derivatives therefore give pointwise convergence of the colored posterior
+and its derivatives. Bounded colors supply an integrable Gaussian-score
+envelope for the Hessian pairing, and EHS3.1 supplies a uniform bound after
+the current/copy/amplitude averages. Dominated convergence makes this
+branch's early functional converge to Phi_0>0.
+
+For precision, the needed fixed-observation envelope follows from
+`p m_vv=q_vv-m p_vv-2p_v m_v`: all colored Gaussian derivatives are bounded
+by the corresponding conditional absolute Gaussian scores when |color|<=1,
+and Gaussian score moments are integrable. The current state law p is fixed
+on the no-previous-event branch. Thus pointwise convergence is promoted to
+convergence of the integrated pairing, not only boundedness of that pairing.
+
+The probability of at least one previous actual arrival is
+`1-exp[-nu([epsilon,Q])r]=O(r)`. Its early functional is uniformly bounded
+by EHS3.1 for EVERY conditional pre-prior, so that branch contributes O(r)
+in absolute value. This proves
+
+    Phi_r -> Phi_0>0 as r decreases to zero.
+
+There consequently exist fixed T_0,c>0 such that for all 0<T<=T_0,
+
+    integral_0^T Phi_r dr >=c T.                  (EHS5.5)
+
+Combining EHS5.3--5 proves that no structural estimate of the form
+
+    positive early Hessian contribution
+       <=C [E(T)+S(T)+sqrt(T E(T))]               (EHS5.6)
+
+can hold for this class with C independent of T. Fixed factors depending
+on H or the amplitude width do not alter that conclusion: the right side
+is O(T^2), whereas the left side is bounded below by cT. In this variant
+the terminal-martingale color changes are small rather than identically
+zero. SCB4's Jensen argument on this current annulus pays its specified
+martingale-color replacement norm by the actual truncated Gamma; no
+SCB3 stable-lower-bound hypothesis or arbitrary Hessian replacement estimate
+is inferred. The direct proof above keeps the true martingale color and
+does not need that replacement. EHS2 remains the distinct exact-zero-
+color-change example.
+
+This is a SHORT-TIME INITIAL-ENTROPY obstruction. It uses the fixed
+nonconstant initial two-point color prior; it is not a construction from
+a single initially constant color. The retained initial and other entropy
+edges of FCE7 have not been paid or deleted. Their size may account for the
+order-T term. The example does not refute a bound containing those terms,
+the complete signed FCE balance, actual persistence estimates, or the
+unrestricted Holder target.
+
 ## Verification provenance
 
 The agent `/root/fresh_target_attack/parabolic_fiber/actual_time_variation`
@@ -210,4 +315,14 @@ separately reconstructed EHS1's signs and cancellation, EHS2's exact binary
 Gaussian sign, and EHS3's early Gaussian derivative domination. It found no
 gap in these component calculations and clarified the global-source scope.
 The author supplied the identity and counterexample; the separate review
-did not originate them. A complete frozen-file review remains requested.
+did not originate them. That agent subsequently reconstructed the whole
+earlier file: it requested the explicit bounded-g' hypothesis, then reported
+NO_GAP_FOUND at the repaired hash
+`87550d6afa39f19759cdf5b27c57b94b6d8bf35a`. The transported bounded-source
+variant EHS5 was added afterward. The fresh-context agent
+`/root/fresh_target_attack/parabolic_fiber/ehs_fresh_audit` then read the
+complete revised source at `17d44b3837bab6c7e1fdf54c8d66570a71cadd56`, FCE,
+and SCB, without the previous EHS reports. It reconstructed EHS1--5 and
+reported NO_GAP_FOUND in `early_noise_hessian_stein_identity_audit_20261026.md`.
+Its explicit positive choice of c and precision note about SCB's own
+replacement norm are incorporated above; neither changes the obstruction.

@@ -5174,3 +5174,111 @@ SOURCE_HASH: d90e09c4030b02148ebca7fe6037fe05742d2c19
 SUMMARY: Targeted primary-source refresh and exact access limitations; local HZ amplitude proof rechecked.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: No new verified full-class nonlocal theorem; inaccessible full text is not treated as evidence.
 READ_NEXT: Complete source and exact audit scope.
+
+FILE: shell_response_20261026.md
+SOURCE_HASH: 83949794a42407a05b5837b323d3658507410629
+SUMMARY: SR actual full-class all-dimensional stopped-law integrated spatial Fourier decay via velocity-pair inverse energy and exact retained-exit Duhamel.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No conditional velocity-L2 premise; no projected UI or OCS bound.
+READ_NEXT: Complete source and its exact audit scope.
+
+FILE: random_spatial_occupation_translation_20261026.md
+SOURCE_HASH: 443131e4a8be125956d5538e43d7340b05f17863
+SUMMARY: RTO expected maximal TV translation of random scalar spatial occupation, all sigma; strip-martingale proof, density and maximal-set consequences.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Time integrated spatial measure only; arbitrary moving time selectors excluded.
+READ_NEXT: Complete source and its exact audit scope.
+
+FILE: finite_variation_occupation_clock_comparison_20261026.md
+SOURCE_HASH: 66457ce963eabdf3dc7edf3a3b1ccd8a8001a0f7
+SUMMARY: WOC finite-variation additive occupation translation and measurable scalar-clock interval comparison for sigma<1.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No coefficient or observable BV norm; still not joint clock-space TV.
+READ_NEXT: Complete source and its exact audit scope.
+
+FILE: factorized_kernel_clock_comparison_20261026.md
+SOURCE_HASH: 768c061ff4ba79bef0c1d1d5e7eccad9b08e53f4
+SUMMARY: FKC random physical spatial occupation TV continuity for K=c(x)k(v,w), arbitrary measurable spatial factor and autonomous stable-like velocity reference.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Existing-law/common-initial-velocity premise; every finite INTERVAL, no joint-clock comparison.
+READ_NEXT: Complete source and its exact audit scope.
+
+FILE: probe_duration_curvature_cutoff_20261026.md
+SOURCE_HASH: 5fb0da146146f8237f6011ac133596e8b9f17e87
+SUMMARY: PDC probe-only deletion retains duration l: conditional curvature threshold q<2/sigma and actual-probe averaged-budget version.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A qualifying observable with upper drift, curvature and both receiving traces is not constructed.
+READ_NEXT: Complete source and its exact audit scope.
+
+FILE: early_noise_hessian_stein_identity_20261026.md
+SOURCE_HASH: d800e3110d585ae88b8b35e56026d51e38ba861a
+SUMMARY: EHS exact early Brownian Stein identity plus fixed-initial-prior short-time obstruction to Gamma/source-only early-Hessian payment.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Initial and other FCE entropy edges retained; not a target counterexample.
+READ_NEXT: Complete source and its exact audit scope.
+
+FILE: postreset_mixed_norm_obstruction_20261026.md
+SOURCE_HASH: 5cb5cda699b656ba911e8b82d77731e77df5a793
+SUMMARY: PMN smooth receiving velocity cannot propagate a generic later mixed velocity-Lp budget, by fixed-initial-law FT concentration.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Does not exclude a solution/opposite-color-specific estimate; old FT construction inherited rather than newly reaudited.
+READ_NEXT: Complete source and its exact audit scope.
+
+FILE: early_noise_hessian_stein_identity_audit_20261026.md
+SOURCE_HASH: 531f9aea2cea030891ca3aa289f5d90aadedb869
+SUMMARY: Separate complete auxiliary reconstruction; inspect precise source hash, checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict applies to the source scope, not the full target.
+READ_NEXT: Complete source and its exact audit scope.
+
+FILE: factorized_kernel_clock_comparison_independent_audit_20261026.md
+SOURCE_HASH: 1cbce1826ceebd6769edea6706966244c0077674
+SUMMARY: Separate complete auxiliary reconstruction; inspect precise source hash, checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict applies to the source scope, not the full target.
+READ_NEXT: Complete source and its exact audit scope.
+
+FILE: finite_variation_occupation_clock_comparison_fresh_audit_20261026.md
+SOURCE_HASH: ba5d3769d09766b2e04299da7a9a9c896a351ce8
+SUMMARY: Separate complete auxiliary reconstruction; inspect precise source hash, checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict applies to the source scope, not the full target.
+READ_NEXT: Complete source and its exact audit scope.
+
+FILE: probe_duration_curvature_cutoff_parent_audit_20261026.md
+SOURCE_HASH: eb5c5850ab56cf70f3decf056c67d46036278d7e
+SUMMARY: Separate complete auxiliary reconstruction; inspect precise source hash, checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict applies to the source scope, not the full target.
+READ_NEXT: Complete source and its exact audit scope.
+
+FILE: random_spatial_occupation_translation_parent_audit_20261026.md
+SOURCE_HASH: f98fe69cf56e4b5a2b71626d0222c3523b9eedf7
+SUMMARY: Separate complete auxiliary reconstruction; inspect precise source hash, checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict applies to the source scope, not the full target.
+READ_NEXT: Complete source and its exact audit scope.
+
+FILE: shell_response_fresh_audit_20261026.md
+SOURCE_HASH: 00b51597b7872dbbdb972db79e83223f63f031f7
+SUMMARY: Separate complete auxiliary reconstruction; inspect precise source hash, checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict applies to the source scope, not the full target.
+READ_NEXT: Complete source and its exact audit scope.
+
+FILE: shell_response_parent_audit_20261026.md
+SOURCE_HASH: 92382b58536c7d72d8cbcfd29402f72711325312
+SUMMARY: Separate complete auxiliary reconstruction; inspect precise source hash, checks and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict applies to the source scope, not the full target.
+READ_NEXT: Complete source and its exact audit scope.
+
+FILE: weighted_spatial_occupation_translation_20261026.md
+SOURCE_HASH: 0e57db429d73a893c02151adaee5501828eb7fd6
+SUMMARY: WRT weighted Lp strip-martingale proof removes spatial localization and improves full scalar actual-law translation exponents; finite-variation extension below order one.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No joint clock-space or same-clock solution comparison; parent-origin proposal with complete separate reconstruction.
+READ_NEXT: Complete source and exact review scope.
+
+FILE: weighted_spatial_occupation_translation_parent_review_20261026.md
+SOURCE_HASH: 18ca2aa227b987ff89e89e6bf6cd4aa4a764d0b8
+SUMMARY: Parent checks complete WRT proof with origin/provenance explicitly disclosed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary statement only; not a fresh-origin audit.
+READ_NEXT: Complete source and exact review scope.
+
+FILE: solution_weighted_random_occupation_20261026.md
+SOURCE_HASH: e0496cc2e8b98198803142abdeaab3224b635acc
+SUMMARY: SWO legitimate actual solution-color occupation weights; exact same-time receiving identity with full interior collision flux retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Refined receiving-average remainder is paid; the signed receiving flux remains unbounded.
+READ_NEXT: Complete source and exact review scope.
+
+FILE: solution_weighted_random_occupation_fresh_audit_20261026.md
+SOURCE_HASH: a33a1d1dde7072f95112e77290c0865ff6e5b9e3
+SUMMARY: Complete separate SWO reconstruction; inspect frozen version and any later section amendment.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No removal of the receiving tube collision term.
+READ_NEXT: Complete source and exact review scope.

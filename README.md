@@ -32,12 +32,21 @@ information loss. **A matching vanishing upper bound is unproved.**
 
 For additive kernels plus a finite residual of rate R, the same scalar
 near-meeting argument gives near-extremum exclusion delta>=c/(1+R).
-Unknown probe curvature prevents the infinite-residual limit. In all
+The [short-probe calculation](probe_duration_curvature_cutoff_20261026.md)
+would close with curvature O(l^-q), q<2/sigma; this premise remains unproved. In all
 dimensions, [fixed-window geometry](fixed_window_proximity_20261026.md),
 [bounded likelihood acceleration](reserved_channel_acceleration_20261026.md)
 and [full fiber observation](linear_fiber_deficit_observation_20261026.md)
 remain available. The [classical interface](steering_classical_interface_20261026.md)
 preserves exact ellipticity, essential norms and exterior exit values.
+
+The [all-dimensional Fourier estimate](shell_response_20261026.md) controls
+actual stopped spatial modes using velocity-pair energy, with no conditional
+velocity-density assumption. In d=1, [random occupation translation](random_spatial_occupation_translation_20261026.md)
+proves spatial-TV regularity after integrating time. Its
+[factorized-kernel clock extension](factorized_kernel_clock_comparison_20261026.md)
+compares different initial positions for K=c(x)k(v,w). These separately
+checked results do not give same-time spatial overlap or projected UI.
 
 Proper-subclass Holder results cover [small contrast](small_contrast_holder.md),
 [angular kernels](angular_holder.md), [position-independent kernels](spatially_homogeneous_holder.md),
