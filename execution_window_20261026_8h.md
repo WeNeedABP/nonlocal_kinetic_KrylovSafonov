@@ -51,3 +51,16 @@ This log will record verified commits and the actual final boundary.
   `591a159785098053ea935f2f3244cdfee7f9a03c`. Seventeen changed/new
   files were included. All793 untouched initial entries were checked
   unchanged; the complete tree has810 entries. Research continues.
+
+- 10:36:48Z: milestone2 pushed and verified at main
+  `d2c3fbdce07dc9d35a84ef22f3bf765f8d8325b1`, tree
+  `aef302f08c11314b54532131545bd018db28e886`. Twenty-nine changed/new
+  files included; all804 untouched prior entries verified identical; complete
+  tree833 entries. Research remains active.
+
+- 11:31:12Z: RCA/SOR and RCS have separate full auxiliary audits;
+  single-mode/annular actual-solution estimates and a filtering obstruction
+  are written and reviewed. Additive/finite-rate crossing comparison is
+  separately audited. A time-dependent finite-grid Pucci search has actual
+  scripts, arrays, independent residual checks and exploratory plots. No
+  continuum certificate or full-target resolution has been obtained.

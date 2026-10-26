@@ -1,0 +1,135 @@
+{
+  "configuration": {
+    "nx": 33,
+    "vm": 4,
+    "nt": 24,
+    "sigma": 1,
+    "lam": 0.25,
+    "upper": 1.0,
+    "horizon": 0.75,
+    "continue_to": 1.0,
+    "forcing": 0,
+    "exterior_mode": "smooth",
+    "initial_mode": "free",
+    "control_width": 0.25,
+    "time_limit": 60,
+    "gap": 0.02,
+    "lp_only": false,
+    "policy_only": true,
+    "policy_iterations": 40,
+    "policy_seed": 0,
+    "output": "kinetic_spacetime_sensitivity_smooth_20261026"
+  },
+  "scipy_version": "1.17.0",
+  "grid": {
+    "dx": 0.0625,
+    "dv": 0.25,
+    "dt": 0.03125,
+    "interior_pde_rows": 5208,
+    "base_variables": 14850,
+    "sign_binaries": 67704
+  },
+  "constant_lambda_lp": {
+    "success": true,
+    "status": 0,
+    "message": "Fixed-policy sparse adjoint optimum (floating point)",
+    "validation": {
+      "objective": 0.19946054020211085,
+      "max_pucci_violation": 6.149247777642586e-14,
+      "max_realization_error": 6.149247777642586e-14,
+      "max_abs_source_residual": 6.149247777642586e-14,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "max_late_interior_adjacent_jump": 0.19946054020211085,
+      "final_spatial_total_variation_v0": 1.998317307751725,
+      "max_kernel_interval_width": 8.065532634134037
+    }
+  },
+  "policy_iteration": {
+    "history": [
+      {
+        "iteration": 0,
+        "objective": 0.19946054020211085,
+        "step": 0.0,
+        "linear_residual": 6.439293542825908e-14
+      },
+      {
+        "iteration": 1,
+        "objective": 0.309358379353135,
+        "step": 1.0,
+        "linear_residual": 6.905587213168474e-14
+      },
+      {
+        "iteration": 2,
+        "objective": 0.3156246985515888,
+        "step": 1.0,
+        "linear_residual": 7.252531908363835e-14
+      },
+      {
+        "iteration": 3,
+        "objective": 0.3192716824113304,
+        "step": 1.0,
+        "linear_residual": 1.1371459329723166e-13
+      },
+      {
+        "iteration": 4,
+        "objective": 0.3193056628750176,
+        "step": 1.0,
+        "linear_residual": 8.346101587619614e-14
+      },
+      {
+        "iteration": 5,
+        "objective": 0.31931247567751814,
+        "step": 1.0,
+        "linear_residual": 6.761258219967203e-14
+      },
+      {
+        "iteration": 6,
+        "objective": 0.3193125021342898,
+        "step": 1.0,
+        "linear_residual": 6.902811655606911e-14
+      }
+    ],
+    "validation": {
+      "objective": 0.3193125021342898,
+      "max_pucci_violation": 6.127043317150083e-14,
+      "max_realization_error": 6.127043317150083e-14,
+      "max_abs_source_residual": 6.127043317150083e-14,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "max_late_interior_adjacent_jump": 0.3193125021342898,
+      "final_spatial_total_variation_v0": 1.9991026975434587,
+      "max_kernel_interval_width": 6.4903236988240405
+    },
+    "boundary_dual_value": -0.3193125021342898
+  },
+  "chosen_candidate": "policy_iteration",
+  "validation": {
+    "objective": 0.3193125021342898,
+    "max_pucci_violation": 6.127043317150083e-14,
+    "max_realization_error": 6.127043317150083e-14,
+    "max_abs_source_residual": 6.127043317150083e-14,
+    "value_min": 0.0,
+    "value_max": 1.0,
+    "max_late_interior_adjacent_jump": 0.3193125021342898,
+    "final_spatial_total_variation_v0": 1.9991026975434587,
+    "max_kernel_interval_width": 6.4903236988240405
+  },
+  "continuation": {
+    "end_time": 1.0,
+    "steps": 8,
+    "kernel_coefficient": 0.25,
+    "validation": {
+      "objective": 0.2132033872354523,
+      "max_pucci_violation": 4.125866315263238e-14,
+      "max_realization_error": 4.125866315263238e-14,
+      "max_abs_source_residual": 4.125866315263238e-14,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "max_late_interior_adjacent_jump": 0.2132033872354523,
+      "final_spatial_total_variation_v0": 1.9984543397161525,
+      "max_kernel_interval_width": 2.975104620587688
+    }
+  },
+  "elapsed_seconds": 6.695147509999515
+}

@@ -1,0 +1,130 @@
+{
+  "configuration": {
+    "nx": 33,
+    "vm": 4,
+    "nt": 24,
+    "sigma": 1,
+    "lam": 0.25,
+    "upper": 4.0,
+    "horizon": 0.75,
+    "continue_to": 1.0,
+    "forcing": 0,
+    "exterior_mode": "smooth",
+    "initial_mode": "smooth",
+    "spatial_mode": "smooth",
+    "control_width": 0.25,
+    "time_limit": 60,
+    "gap": 0.02,
+    "lp_only": false,
+    "policy_only": true,
+    "policy_iterations": 40,
+    "policy_seed": 0,
+    "output": "kinetic_spacetime_sensitivity_all_smooth_c16_20261026"
+  },
+  "scipy_version": "1.17.0",
+  "grid": {
+    "dx": 0.0625,
+    "dv": 0.25,
+    "dt": 0.03125,
+    "interior_pde_rows": 5208,
+    "base_variables": 14850,
+    "sign_binaries": 67704
+  },
+  "constant_lambda_lp": {
+    "success": true,
+    "status": 0,
+    "message": "Fixed-policy sparse adjoint optimum (floating point)",
+    "validation": {
+      "objective": 0.09732335143112503,
+      "max_pucci_violation": 1.0841327835464654e-13,
+      "max_realization_error": 1.0841327835464654e-13,
+      "max_abs_source_residual": 1.0841327835464654e-13,
+      "value_min": 0.00026119031909571655,
+      "value_max": 0.9995694429186754,
+      "max_late_interior_adjacent_jump": 0.09732335143112503,
+      "final_spatial_total_variation_v0": 0.9993082525995798,
+      "max_kernel_interval_width": 14.784006061923598
+    }
+  },
+  "policy_iteration": {
+    "history": [
+      {
+        "iteration": 0,
+        "objective": 0.09732335143112503,
+        "step": 0.0,
+        "linear_residual": 9.706124792785431e-14
+      },
+      {
+        "iteration": 1,
+        "objective": 0.1703208974033515,
+        "step": 1.0,
+        "linear_residual": 1.354472090042691e-13
+      },
+      {
+        "iteration": 2,
+        "objective": 0.31119319230664705,
+        "step": 1.0,
+        "linear_residual": 1.1590728377086634e-13
+      },
+      {
+        "iteration": 3,
+        "objective": 0.3396121514023132,
+        "step": 1.0,
+        "linear_residual": 1.0125233984581428e-13
+      },
+      {
+        "iteration": 4,
+        "objective": 0.34312120279804637,
+        "step": 1.0,
+        "linear_residual": 1.5187850976872141e-13
+      },
+      {
+        "iteration": 5,
+        "objective": 0.34319700621471694,
+        "step": 1.0,
+        "linear_residual": 1.1440848268762238e-13
+      }
+    ],
+    "validation": {
+      "objective": 0.34319700621471694,
+      "max_pucci_violation": 1.109667913112844e-13,
+      "max_realization_error": 1.109667913112844e-13,
+      "max_abs_source_residual": 1.109667913112844e-13,
+      "value_min": 0.00026119031909571655,
+      "value_max": 0.9995694429186754,
+      "max_late_interior_adjacent_jump": 0.34319700621471694,
+      "final_spatial_total_variation_v0": 0.9993082525995797,
+      "max_kernel_interval_width": 10.347615045503462
+    },
+    "boundary_dual_value": -0.34319700621471677
+  },
+  "chosen_candidate": "policy_iteration",
+  "validation": {
+    "objective": 0.34319700621471694,
+    "max_pucci_violation": 1.109667913112844e-13,
+    "max_realization_error": 1.109667913112844e-13,
+    "max_abs_source_residual": 1.109667913112844e-13,
+    "value_min": 0.00026119031909571655,
+    "value_max": 0.9995694429186754,
+    "max_late_interior_adjacent_jump": 0.34319700621471694,
+    "final_spatial_total_variation_v0": 0.9993082525995797,
+    "max_kernel_interval_width": 10.347615045503462
+  },
+  "continuation": {
+    "end_time": 1.0,
+    "steps": 8,
+    "kernel_coefficient": 0.25,
+    "validation": {
+      "objective": 0.24221489890518988,
+      "max_pucci_violation": 4.727468416731995e-14,
+      "max_realization_error": 4.727468416731995e-14,
+      "max_abs_source_residual": 4.727468416731995e-14,
+      "value_min": 0.00026119031909571655,
+      "value_max": 0.9995694429186754,
+      "max_late_interior_adjacent_jump": 0.24221489890518988,
+      "final_spatial_total_variation_v0": 0.9993082525995797,
+      "max_kernel_interval_width": 14.35819821106558
+    }
+  },
+  "elapsed_seconds": 3.7635184909995587
+}

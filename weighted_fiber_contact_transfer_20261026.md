@@ -213,6 +213,39 @@ whose accumulated transport can be paid by the actual martingale identity.
 This is a sharper interface than requiring uniform fiber flatness, but
 remains an unresolved premise for a full target argument.
 
+### WFC4 addendum: stronger input from physical first-crossing transfer
+
+The subsequently proved and separately audited
+`solution_crossing_tag_transfer_20261026.md`, frozen
+`dbcf1cf2d2c66c96b5ee5a4b9eb797e272f1f053`, improves the FWP inputs in
+the same actual-law setting to
+
+    A<=exp[-L+o(L)],       E<=exp[-L+o(L)],
+    Z<=exp[-L/2+o(L)].                                (WFC4.2)
+
+Its physical-gap hypothesis holds for both normalized solution gaps.
+The bounded occupation weight follows from its intermediate-time bound;
+the actual energy is estimated directly by its stopped square argument.
+The aggregate ratio and total-count hypotheses are exactly those already
+isolated in the FWP application. SCI's full-baseline implementation keeps
+the original lower bound, so Z in this implementation has no eta^d term.
+The older likelihood-based estimate above remains valid independently.
+
+Consequently, if a contact construction supplies
+
+    B_l<=exp[b L+o(L)] with 0<=b<sigma/(2d),           (WFC4.3)
+
+then the WFC2 nonlinear term decays at least at rate
+
+    exp[-{theta/2-(1-theta)b}L+o(L)] ->0.
+
+This follows since theta/(1-theta)=sigma/d. Thus a sufficiently small
+power of 1/delta in the contact budget would already suffice; a
+subexponential bound is a convenient stronger condition, not necessary.
+No bound of either kind is proved here. This addendum improves the
+quantitative permissible budget without supplying the missing transport
+estimate or changing the actual spatial observation record.
+
 ## Sources and scope
 
 Complete source inspected: `fiber_contact_upgrade_20261025.md`, Git blob

@@ -1,0 +1,85 @@
+{
+  "configuration": {
+    "nx": 17,
+    "vm": 2,
+    "nt": 12,
+    "sigma": 1,
+    "lam": 0.25,
+    "upper": 1.0,
+    "horizon": 0.75,
+    "forcing": 0,
+    "time_limit": 60,
+    "gap": 0.02,
+    "lp_only": false,
+    "policy_only": true,
+    "policy_iterations": 40,
+    "policy_seed": 0,
+    "output": "kinetic_spacetime_policy_n17_m2_t12_c4_20261026"
+  },
+  "scipy_version": "1.17.0",
+  "grid": {
+    "dx": 0.125,
+    "dv": 0.5,
+    "dt": 0.0625,
+    "interior_pde_rows": 540,
+    "base_variables": 2210,
+    "sign_binaries": 3780
+  },
+  "constant_lambda_lp": {
+    "success": true,
+    "status": 0,
+    "message": "Fixed-policy sparse adjoint optimum (floating point)",
+    "validation": {
+      "objective": 0.6554802866372045,
+      "max_pucci_violation": 1.1087485096705763e-14,
+      "max_realization_error": 1.1087485096705763e-14,
+      "max_abs_source_residual": 1.1087485096705763e-14,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "max_late_interior_adjacent_jump": 0.6554802866372045,
+      "final_spatial_total_variation_v0": 1.9975166591813376,
+      "max_kernel_interval_width": 4.0548390775468555
+    }
+  },
+  "policy_iteration": {
+    "history": [
+      {
+        "iteration": 0,
+        "objective": 0.6554802866372045,
+        "step": 0.0,
+        "linear_residual": 1.5237811012980274e-14
+      },
+      {
+        "iteration": 1,
+        "objective": 0.8845284629240896,
+        "step": 1.0,
+        "linear_residual": 1.7208456881689926e-14
+      }
+    ],
+    "validation": {
+      "objective": 0.8845284629240896,
+      "max_pucci_violation": 8.104628079763643e-15,
+      "max_realization_error": 8.104628079763643e-15,
+      "max_abs_source_residual": 8.104628079763643e-15,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "max_late_interior_adjacent_jump": 0.8845284629240896,
+      "final_spatial_total_variation_v0": 1.9999565171715528,
+      "max_kernel_interval_width": 2.0644244732474704
+    },
+    "boundary_dual_value": -0.8845284629240897
+  },
+  "chosen_candidate": "policy_iteration",
+  "validation": {
+    "objective": 0.8845284629240896,
+    "max_pucci_violation": 8.104628079763643e-15,
+    "max_realization_error": 8.104628079763643e-15,
+    "max_abs_source_residual": 8.104628079763643e-15,
+    "value_min": 0.0,
+    "value_max": 1.0,
+    "max_late_interior_adjacent_jump": 0.8845284629240896,
+    "final_spatial_total_variation_v0": 1.9999565171715528,
+    "max_kernel_interval_width": 2.0644244732474704
+  },
+  "elapsed_seconds": 0.17763901599937526
+}

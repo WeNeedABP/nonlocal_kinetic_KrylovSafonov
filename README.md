@@ -19,22 +19,25 @@ supporting files and distinguishes restored exact proofs from historical review 
 - [Clock/observation research front](clock_observability_research_front_20261025c.md):
   the latest precise route and its missing comparison.
 
-**Current concrete action:** control the signed solution difference across the
-narrow space-time connector of the [fixed-window protocol](fixed_window_proximity_20261026.md).
-Full-dimensional proximity and positive success are now proved, with all original
-noise retained and a bounded final observation rate. The second coordinate is
-unchanged. [Sharp tagged likelihood moments](sharp_single_reset_likelihood_20261026.md)
-and their [overlapping-stream extension](bounded_total_tag_likelihood_20261026.md)
-give [exponentially small actual gap/energy costs](steering_likelihood_rates_20261026.md)
-at inverse-logarithmic proximity scales. These positive inputs have separate audits.
-The SAME-record signed spatial upper comparison remains unproved. The
-[actual classical interface](steering_classical_interface_20261026.md) now has a
-separate audit: the full stable baseline preserves lambda and Lambda, source
-occupation ignores exceptional null sets, and the exact exit correction avoids
-a fixed tail error. In d=1 the [tube identity](fixed_window_tube_collision_flux_20261026.md)
-reduces comparison to microscopic collision flux at interior tube positions.
-The [weighted contact estimate](weighted_fiber_contact_transfer_20261026.md)
-removes an additive penalty loss but still needs a negative transport budget.
+**Current concrete action:** prove a vanishing upper bound for the SAME solution
+increment at two nearby positions, one physical clock and one receiving velocity.
+[Reserved original-channel acceleration](reserved_channel_acceleration_20261026.md)
+now gives a pointwise likelihood bound and linear actual gap/energy transfer.
+[Shared original observation](shared_original_reset_observation_20261026.md)
+pays both post-jump labels directly. Their fixed-window lower comparison stays
+positive; the spatial upper comparison is still missing. Both have separate audits.
+
+A complementary [preselected uniform clock](randomized_clock_steering_20261026.md)
+gives polynomial proximity scales and explicit domination by original occupation
+measures. The [classical interface](steering_classical_interface_20261026.md)
+preserves exact ellipticity, essential norms and exterior exit values.
+In d=1 the [tube identity](fixed_window_tube_collision_flux_20261026.md) leaves only
+microscopic collision flux at interior tube positions. The
+[weighted contact estimate](weighted_fiber_contact_transfer_20261026.md) instead
+needs a negative transport budget at selected velocities. Those inputs remain open.
+A [crossing sampler](fixed_window_additive_crossing_20261026.md) closes its comparison
+for additive kernels plus bounded-rate residuals, with a rate-dependent cost;
+it does not remove infinite-activity state dependence.
 
 The [ungated translation premise fails](reset_translation_20261026.md), and
 [shrinking-window positive-age variants also concentrate](reset_translation_positive_age_obstruction_20261026.md).
@@ -51,6 +54,12 @@ Existing target-shaped proper-subclass estimates cover
 [one affine phase](affine_phase_holder_all_dimensions.md), and
 [finitely many affine interfaces](finite_hyperplane_phase_holder.md).
 Countably many switches require [temporal packing](affine_phase_packed_switching.md).
+New [single-mode](fresh_target_attack_20261026.md) and
+[periodic annular-spectrum](annular_spatial_spectrum_20261026.md) estimates give the
+sharp spatial amplitude power sigma/(1+sigma), with arbitrary original kernels.
+The annular constant is independent of mode count. An
+[actual-solution commutator example](spatial_filter_commutator_20261026.md) prevents
+a direct pointwise bounded-source extension by spatial filtering.
 
 New all-order proper-subclass theorems cover
 [quadratic energy coercivity](quadratic_form_holder_criterion_20261025c.md),

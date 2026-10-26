@@ -1,0 +1,74 @@
+{
+  "configuration": {
+    "nx": 9,
+    "vm": 2,
+    "nt": 6,
+    "sigma": 1,
+    "lam": 0.25,
+    "upper": 1.0,
+    "horizon": 0.75,
+    "forcing": 0,
+    "time_limit": 45.0,
+    "gap": 0.02,
+    "lp_only": false,
+    "output": "kinetic_spacetime_n9_m2_t6_c4_20261026"
+  },
+  "scipy_version": "1.17.0",
+  "grid": {
+    "dx": 0.25,
+    "dv": 0.5,
+    "dt": 0.125,
+    "interior_pde_rows": 126,
+    "base_variables": 630,
+    "sign_binaries": 882
+  },
+  "constant_lambda_lp": {
+    "success": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "validation": {
+      "objective": 0.7743871277030207,
+      "max_pucci_violation": 2.329074346579807e-11,
+      "max_realization_error": 2.329074346579807e-11,
+      "max_abs_source_residual": 2.329074346579807e-11,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "max_late_interior_adjacent_jump": 0.7743871277030207,
+      "final_spatial_total_variation_v0": 1.9771074556217108,
+      "max_kernel_interval_width": 2.8423475955543314
+    }
+  },
+  "milp": {
+    "success": false,
+    "status": 1,
+    "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "fun": -0.6910195925119316,
+    "mip_gap": 0.3659751440129492,
+    "mip_node_count": 417,
+    "mip_dual_bound": -0.9439155873972552,
+    "validation": {
+      "objective": 0.6910195925119316,
+      "max_pucci_violation": 1.84297022087776e-14,
+      "max_realization_error": 1.84297022087776e-14,
+      "max_abs_source_residual": 1.84297022087776e-14,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "max_late_interior_adjacent_jump": 0.6910195925119316,
+      "final_spatial_total_variation_v0": 1.9904796119638357,
+      "max_kernel_interval_width": 1.7960265349616713
+    }
+  },
+  "chosen_candidate": "constant_lambda_lp",
+  "validation": {
+    "objective": 0.7743871277030207,
+    "max_pucci_violation": 2.329074346579807e-11,
+    "max_realization_error": 2.329074346579807e-11,
+    "max_abs_source_residual": 2.329074346579807e-11,
+    "value_min": 0.0,
+    "value_max": 1.0,
+    "max_late_interior_adjacent_jump": 0.7743871277030207,
+    "final_spatial_total_variation_v0": 1.9771074556217108,
+    "max_kernel_interval_width": 2.8423475955543314
+  },
+  "elapsed_seconds": 45.04420518900042
+}

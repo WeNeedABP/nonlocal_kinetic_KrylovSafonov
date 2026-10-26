@@ -1,0 +1,79 @@
+[
+  {
+    "stem": "kinetic_spacetime_sensitivity_free_c16_20261026",
+    "saved_array_fields": [
+      "f",
+      "far",
+      "kernel",
+      "selected_kernel",
+      "x",
+      "v",
+      "time",
+      "weights",
+      "pde_bases",
+      "f_continuation",
+      "far_continuation",
+      "time_continuation"
+    ],
+    "weight_error": 0.0,
+    "reconstructed_kernel_residual": 1.430539714464274e-13,
+    "pucci_violation": 1.4305917561685533e-13,
+    "f_and_far_min": 0.0,
+    "f_and_far_max": 1.0000000000000002,
+    "reconstructed_kernel_min": 0.25,
+    "reconstructed_kernel_max": 4.0,
+    "selected_kernel_residual": 1.430539714464274e-13,
+    "selected_kernel_min": 0.25,
+    "selected_kernel_max": 4.0,
+    "objective": 0.9484755779715277,
+    "objective_report_error": 0.0,
+    "continuation_residual": 5.1736392947532295e-14,
+    "continuation_initial_match": 0.0,
+    "continuation_end_time": 1.0,
+    "continuation_bounds": [
+      0.0,
+      1.0
+    ],
+    "continuation_spatial_boundary_freeze_error": 0.0,
+    "continuation_velocity_exterior_freeze_error": 0.0,
+    "continuation_far_freeze_error": 0.0
+  },
+  {
+    "stem": "kinetic_spacetime_sensitivity_both_smooth_c16_20261026",
+    "saved_array_fields": [
+      "f",
+      "far",
+      "kernel",
+      "x",
+      "v",
+      "time",
+      "weights",
+      "pde_bases",
+      "f_continuation",
+      "far_continuation",
+      "time_continuation"
+    ],
+    "weight_error": 0.0,
+    "reconstructed_kernel_residual": 1.0813572259849025e-13,
+    "pucci_violation": 1.078026556911027e-13,
+    "f_and_far_min": 0.0,
+    "f_and_far_max": 1.0,
+    "reconstructed_kernel_min": 0.25,
+    "reconstructed_kernel_max": 4.0,
+    "objective": 0.3431972967806762,
+    "objective_report_error": 0.0,
+    "initial_control_error": 0.0,
+    "velocity_exterior_control_error": 0.0,
+    "far_control_error": 0.0,
+    "continuation_residual": 5.4783434733085556e-14,
+    "continuation_initial_match": 0.0,
+    "continuation_end_time": 1.0,
+    "continuation_bounds": [
+      0.0,
+      1.0
+    ],
+    "continuation_spatial_boundary_freeze_error": 0.0,
+    "continuation_velocity_exterior_freeze_error": 0.0,
+    "continuation_far_freeze_error": 0.0
+  }
+]

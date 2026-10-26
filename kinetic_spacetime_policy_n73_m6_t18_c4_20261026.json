@@ -1,0 +1,133 @@
+{
+  "configuration": {
+    "nx": 73,
+    "vm": 6,
+    "nt": 18,
+    "sigma": 1,
+    "lam": 0.25,
+    "upper": 1,
+    "horizon": 0.75,
+    "forcing": 0,
+    "time_limit": 60,
+    "gap": 0.02,
+    "lp_only": false,
+    "policy_only": true,
+    "policy_iterations": 40,
+    "policy_seed": 0,
+    "output": "kinetic_spacetime_policy_n73_m6_t18_c4_20261026"
+  },
+  "scipy_version": "1.17.0",
+  "grid": {
+    "dx": 0.027777777777777776,
+    "dv": 0.16666666666666666,
+    "dt": 0.041666666666666664,
+    "interior_pde_rows": 14058,
+    "base_variables": 36062,
+    "sign_binaries": 267102
+  },
+  "constant_lambda_lp": {
+    "success": true,
+    "status": 0,
+    "message": "Fixed-policy sparse adjoint optimum (floating point)",
+    "validation": {
+      "objective": 0.22826522732171872,
+      "max_pucci_violation": 5.834221994405198e-14,
+      "max_realization_error": 5.834221994405198e-14,
+      "max_abs_source_residual": 5.834221994405198e-14,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "max_late_interior_adjacent_jump": 0.22826522732171872,
+      "final_spatial_total_variation_v0": 1.9999853158419478,
+      "max_kernel_interval_width": 12.787174388731852
+    }
+  },
+  "policy_iteration": {
+    "history": [
+      {
+        "iteration": 0,
+        "objective": 0.22826522732171872,
+        "step": 0.0,
+        "linear_residual": 1.0677569939332443e-13
+      },
+      {
+        "iteration": 1,
+        "objective": 0.5438045014024151,
+        "step": 1.0,
+        "linear_residual": 1.2678746941219288e-13
+      },
+      {
+        "iteration": 2,
+        "objective": 0.5464052468839863,
+        "step": 1.0,
+        "linear_residual": 1.3511414209688155e-13
+      },
+      {
+        "iteration": 3,
+        "objective": 0.546942567646222,
+        "step": 1.0,
+        "linear_residual": 1.3133938381315602e-13
+      },
+      {
+        "iteration": 4,
+        "objective": 0.546948854077253,
+        "step": 1.0,
+        "linear_residual": 1.716404796070492e-13
+      },
+      {
+        "iteration": 5,
+        "objective": 0.546950706581779,
+        "step": 1.0,
+        "linear_residual": 1.7774670624248756e-13
+      },
+      {
+        "iteration": 6,
+        "objective": 0.5469507839113181,
+        "step": 1.0,
+        "linear_residual": 1.5998313784848506e-13
+      },
+      {
+        "iteration": 7,
+        "objective": 0.5469508036169877,
+        "step": 1.0,
+        "linear_residual": 1.5998313784848506e-13
+      },
+      {
+        "iteration": 8,
+        "objective": 0.546950805145033,
+        "step": 1.0,
+        "linear_residual": 1.5998313784848506e-13
+      },
+      {
+        "iteration": 9,
+        "objective": 0.5469508105131426,
+        "step": 1.0,
+        "linear_residual": 1.5998313784848506e-13
+      }
+    ],
+    "validation": {
+      "objective": 0.5469508105131426,
+      "max_pucci_violation": 1.7583855716785257e-13,
+      "max_realization_error": 1.7583855716785257e-13,
+      "max_abs_source_residual": 1.7583855716785257e-13,
+      "value_min": 0.0,
+      "value_max": 1.0000000000000007,
+      "max_late_interior_adjacent_jump": 0.5469508105131426,
+      "final_spatial_total_variation_v0": 1.9999999871386556,
+      "max_kernel_interval_width": 9.807585716284224
+    },
+    "boundary_dual_value": -0.5469508105131428
+  },
+  "chosen_candidate": "policy_iteration",
+  "validation": {
+    "objective": 0.5469508105131426,
+    "max_pucci_violation": 1.7583855716785257e-13,
+    "max_realization_error": 1.7583855716785257e-13,
+    "max_abs_source_residual": 1.7583855716785257e-13,
+    "value_min": 0.0,
+    "value_max": 1.0000000000000007,
+    "max_late_interior_adjacent_jump": 0.5469508105131426,
+    "final_spatial_total_variation_v0": 1.9999999871386556,
+    "max_kernel_interval_width": 9.807585716284224
+  },
+  "elapsed_seconds": 18.11778790900098
+}

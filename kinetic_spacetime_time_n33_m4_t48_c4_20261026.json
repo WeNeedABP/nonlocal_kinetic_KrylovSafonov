@@ -1,0 +1,135 @@
+{
+  "configuration": {
+    "nx": 33,
+    "vm": 4,
+    "nt": 48,
+    "sigma": 1,
+    "lam": 0.25,
+    "upper": 1,
+    "horizon": 0.75,
+    "continue_to": 1.0,
+    "forcing": 0,
+    "exterior_mode": "free",
+    "initial_mode": "free",
+    "control_width": 0.25,
+    "time_limit": 60,
+    "gap": 0.02,
+    "lp_only": false,
+    "policy_only": true,
+    "policy_iterations": 40,
+    "policy_seed": 0,
+    "output": "kinetic_spacetime_time_n33_m4_t48_c4_20261026"
+  },
+  "scipy_version": "1.17.0",
+  "grid": {
+    "dx": 0.0625,
+    "dv": 0.25,
+    "dt": 0.015625,
+    "interior_pde_rows": 10416,
+    "base_variables": 29106,
+    "sign_binaries": 135408
+  },
+  "constant_lambda_lp": {
+    "success": true,
+    "status": 0,
+    "message": "Fixed-policy sparse adjoint optimum (floating point)",
+    "validation": {
+      "objective": 0.3758552863292012,
+      "max_pucci_violation": 1.6358615850808889e-13,
+      "max_realization_error": 1.6358615850808889e-13,
+      "max_abs_source_residual": 1.6358615850808889e-13,
+      "value_min": 0.0,
+      "value_max": 1.0000000000000002,
+      "max_late_interior_adjacent_jump": 0.3758552863292012,
+      "final_spatial_total_variation_v0": 1.9999027011717414,
+      "max_kernel_interval_width": 11.750874789942198
+    }
+  },
+  "policy_iteration": {
+    "history": [
+      {
+        "iteration": 0,
+        "objective": 0.3758552863292012,
+        "step": 0.0,
+        "linear_residual": 1.897926260596705e-13
+      },
+      {
+        "iteration": 1,
+        "objective": 0.7042215714343807,
+        "step": 1.0,
+        "linear_residual": 1.6719958750854857e-13
+      },
+      {
+        "iteration": 2,
+        "objective": 0.7061991863388428,
+        "step": 1.0,
+        "linear_residual": 1.503241975342462e-13
+      },
+      {
+        "iteration": 3,
+        "objective": 0.7069624567135028,
+        "step": 1.0,
+        "linear_residual": 1.5720758028692217e-13
+      },
+      {
+        "iteration": 4,
+        "objective": 0.707029042874761,
+        "step": 1.0,
+        "linear_residual": 1.5720758028692217e-13
+      },
+      {
+        "iteration": 5,
+        "objective": 0.7070556481723607,
+        "step": 1.0,
+        "linear_residual": 1.48991929904696e-13
+      },
+      {
+        "iteration": 6,
+        "objective": 0.7070559050393863,
+        "step": 1.0,
+        "linear_residual": 1.6842083283563625e-13
+      }
+    ],
+    "validation": {
+      "objective": 0.7070559050393863,
+      "max_pucci_violation": 1.6232501454105375e-13,
+      "max_realization_error": 1.6232501454105375e-13,
+      "max_abs_source_residual": 1.6232501454105375e-13,
+      "value_min": 0.0,
+      "value_max": 1.0000000000000004,
+      "max_late_interior_adjacent_jump": 0.7070559050393863,
+      "final_spatial_total_variation_v0": 1.9999987015767013,
+      "max_kernel_interval_width": 11.729715451502141
+    },
+    "boundary_dual_value": -0.7070559050393866
+  },
+  "chosen_candidate": "policy_iteration",
+  "validation": {
+    "objective": 0.7070559050393863,
+    "max_pucci_violation": 1.6232501454105375e-13,
+    "max_realization_error": 1.6232501454105375e-13,
+    "max_abs_source_residual": 1.6232501454105375e-13,
+    "value_min": 0.0,
+    "value_max": 1.0000000000000004,
+    "max_late_interior_adjacent_jump": 0.7070559050393863,
+    "final_spatial_total_variation_v0": 1.9999987015767013,
+    "max_kernel_interval_width": 11.729715451502141
+  },
+  "continuation": {
+    "end_time": 1.0,
+    "steps": 16,
+    "kernel_coefficient": 0.25,
+    "validation": {
+      "objective": 0.512652363927742,
+      "max_pucci_violation": 8.799211359544756e-14,
+      "max_realization_error": 8.799211359544756e-14,
+      "max_abs_source_residual": 8.799211359544756e-14,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "max_late_interior_adjacent_jump": 0.512652363927742,
+      "final_spatial_total_variation_v0": 1.9999833288419167,
+      "max_kernel_interval_width": 6.8654669669145285
+    }
+  },
+  "elapsed_seconds": 9.9877631319996
+}

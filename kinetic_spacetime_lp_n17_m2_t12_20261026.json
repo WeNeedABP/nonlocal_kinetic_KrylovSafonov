@@ -1,0 +1,54 @@
+{
+  "configuration": {
+    "nx": 17,
+    "vm": 2,
+    "nt": 12,
+    "sigma": 1,
+    "lam": 0.25,
+    "upper": 1.0,
+    "horizon": 0.75,
+    "forcing": 0,
+    "time_limit": 60,
+    "gap": 0.02,
+    "lp_only": true,
+    "output": "kinetic_spacetime_lp_n17_m2_t12_20261026"
+  },
+  "scipy_version": "1.17.0",
+  "grid": {
+    "dx": 0.125,
+    "dv": 0.5,
+    "dt": 0.0625,
+    "interior_pde_rows": 540,
+    "base_variables": 2210,
+    "sign_binaries": 3780
+  },
+  "constant_lambda_lp": {
+    "success": true,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "validation": {
+      "objective": 0.6554802860207462,
+      "max_pucci_violation": 8.550170786276713e-05,
+      "max_realization_error": 8.550170786276713e-05,
+      "max_abs_source_residual": 8.550170786276713e-05,
+      "value_min": 0.0,
+      "value_max": 1.0,
+      "max_late_interior_adjacent_jump": 0.6554802860207462,
+      "final_spatial_total_variation_v0": 1.9975166591827784,
+      "max_kernel_interval_width": 4.054839074484844
+    }
+  },
+  "chosen_candidate": "constant_lambda_lp",
+  "validation": {
+    "objective": 0.6554802860207462,
+    "max_pucci_violation": 8.550170786276713e-05,
+    "max_realization_error": 8.550170786276713e-05,
+    "max_abs_source_residual": 8.550170786276713e-05,
+    "value_min": 0.0,
+    "value_max": 1.0,
+    "max_late_interior_adjacent_jump": 0.6554802860207462,
+    "final_spatial_total_variation_v0": 1.9975166591827784,
+    "max_kernel_interval_width": 4.054839074484844
+  },
+  "elapsed_seconds": 0.07291686200005643
+}

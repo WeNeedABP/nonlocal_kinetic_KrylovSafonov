@@ -118,3 +118,31 @@ classical-test consistency requirement. No uniform derivative bound is
 asserted or required to make that individual choice. The negative
 contact transport budget remains the same explicit unproved condition.
 
+## Addendum: the audited solution-specific crossing transfer rate
+
+ADDITIONAL_CANDIDATE_VERSION: `weighted_fiber_contact_transfer_20261026.md`
+Git blob `08c87a9b9cd065082b7bc680fc37f88b471656be`, specifically the new
+WFC4.2--3 rate paragraph. The preceding frozen-version reviews remain
+unchanged. I authored SCT, whose final source has now received a separate
+complete audit; this application review is not another independent audit
+of SCT itself.
+
+ADDITIONAL_VERDICT: **NO_GAP_FOUND** in the quantitative inference.
+SCT's actual FWP gap and energy bounds A,E<=exp[-L+o(L)] imply
+Z=A+sqrt(E)<=exp[-L/2+o(L)]. With theta=sigma/(d+sigma), the nonlinear
+WFC2 factor for B<=exp[bL+o(L)] with 0<=b is at most
+
+    exp[(-theta/2+(1-theta)b)L+o(L)].
+
+Its exponent is negative precisely for b<theta/[2(1-theta)]=sigma/(2d).
+The constant 1+H+a in that factor is harmless. The prior intermediate
+source blob b3cc3db0f7460f515f008e3aff967c0e19c2931d omitted 0<=b;
+the author added it after review so that the stated decay rate also
+handles the constant term correctly. The vanishing conclusion itself
+would remain true for negative b, with b replaced by zero in that rate. The
+hard-cutoff variant still requires choosing its eta^d error after fixing
+l, or one may use the full stable baseline. The paragraph correctly
+states only a sufficient conditional contact budget; it does not prove
+that budget, identify the transport derivatives at two velocities, or
+alter the actual observation record.
+
