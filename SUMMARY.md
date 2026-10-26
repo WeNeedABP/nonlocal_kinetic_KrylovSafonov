@@ -9,7 +9,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: cbb2e09c3d33ea6e600c71c173ddca70def51cad
+SOURCE_HASH: 3ee620888d321348fe7ccec96604194f96d5e8ed
 SUMMARY: Current exact target and active fixed window, inherited supporting results and new independently checked auxiliary results.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Receiving collision flux, global coupling sign and unrestricted Holder estimate remain open.
 READ_NEXT: Complete statement, proof and cited audit.
@@ -394,7 +394,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: d13a6cb3f560595ce86fe2ddf3cbcad9682dee78
+SOURCE_HASH: 3080ee1cf9a7a835a054993e42cbabeb70089da1
 SUMMARY: Established concise research overview with new-window WRC/FCR/FSH/UBA auxiliary progress and exact open target links.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read precise source proofs and scopes before reuse.
 READ_NEXT: Complete statement, proof and cited audit.
@@ -5674,7 +5674,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricte
 READ_NEXT: Complete statement, proof, audit and cited source versions.
 
 FILE: execution_window_20261026_8h_b.md
-SOURCE_HASH: 217b856b4c46b5fecdc30427148ace0c6bd07692
+SOURCE_HASH: f7b587351560beef454f757b0aab66f91bc36387
 SUMMARY: ACTIVE second authorized window; fixed start18:32:01Z26October2026 and deadline02:32:01Z27October2026.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
 READ_NEXT: Complete statement, proof, audit and cited source versions.
@@ -5878,7 +5878,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricte
 READ_NEXT: Complete statement, proof, audit and cited source versions.
 
 FILE: passive_prior_reveal_and_rare_label_obstruction_20261026b.md
-SOURCE_HASH: 57cad926d0acf974afcc4c07507145009b4c018c
+SOURCE_HASH: 685c4d326f9653e11df9bfd1646c4dcc7c7331da
 SUMMARY: Revealing a mixture is not a passive-first-variation bound. Inspect precise hypotheses and current audit status.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
 READ_NEXT: Complete statement, proof, audit and cited source versions.
@@ -5933,7 +5933,7 @@ READ_NEXT: Complete statement, proof, audit and cited source versions.
 
 FILE: solution_colored_receiver_energy_overlap_20261026b.md
 SOURCE_HASH: 652ba9c5c4856747a6d84ae367a355a26d606b49
-SUMMARY: Paid receiver energy and a two-population overlap reduction. Inspect precise hypotheses and current audit status.
+SUMMARY: SRE: audited adapted boundary-injection receiver energy and essential-norm interface; projected-overlap algebra extends prior ESO.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
 READ_NEXT: Complete statement, proof, audit and cited source versions.
 
@@ -5962,7 +5962,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricte
 READ_NEXT: Complete statement, proof, audit and cited source versions.
 
 FILE: stationary_receiver_separator_source_cost_20261026b.md
-SOURCE_HASH: 6d5469ef8e6bafa18d6e51305128831bd38c18b1
+SOURCE_HASH: d9bd7b839ae2caf20185cc1148102b5dafc53ca7
 SUMMARY: Stationary colors separating the concentrated receiver pay a large source. Inspect precise hypotheses and current audit status.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
 READ_NEXT: Complete statement, proof, audit and cited source versions.
@@ -6104,3 +6104,273 @@ SOURCE_HASH: 551f09e65d83799d53999e87c875eea8d9da8eb5
 SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
 READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: actual_periodic_coding_cost_audit_20261026b.md
+SOURCE_HASH: b65c960690eaca7da4268f8f397c2988f507f60b
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: actual_time_cost_of_periodic_coding_20261026b.md
+SOURCE_HASH: cc0a1f3164caed02c63269cd11d33bc0167f63cc
+SUMMARY: ATC: the SAME smooth coding family under natural transported realization has unavoidable original energy/source cost; no general PDE counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: age_triangle_positive_current_bound_20261026b.md
+SOURCE_HASH: b8c974698eb627db873cf4af42a0b7aeff236e79
+SUMMARY: CIC triangular extension: h>=physical age can be paid without a lower copied cutoff; h<age remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: all_current_sizes_canonical_transfer_20261026b.md
+SOURCE_HASH: 96a09052429b31d7728bf2a2615fd8f106c8db1d
+SUMMARY: ACT: all-q first variation is representation invariant; periodic signed obstruction transfers to actual real priors and canonical q-independent maps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: arbitrary_prior_absolute_passive_audit_20261026b.md
+SOURCE_HASH: 6f8709175c0c8012854f7e9a38813074747fb66a
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: arbitrary_prior_absolute_passive_divergence_20261026b.md
+SOURCE_HASH: 3403c79f5fed7dbc3a8263963617fedb940908b1
+SUMMARY: APD: identical additive maps and fixed color probability have unbounded absolute frozen budget; every current is NONPOSITIVE.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: autonomous_receiver_spatial_overlap_20261026b.md
+SOURCE_HASH: d779f30c806369a4dd3a88847f95cc75cb0bfe32
+SUMMARY: ASO: audited autonomous original receiver occupations overlap at least cL², yielding near-extremum exclusion without a bounded invariant weight.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: autonomous_receiver_spatial_overlap_independent_audit_20261026b.md
+SOURCE_HASH: 8cb99bb62f1d9925f6f11732a5996641dd3fbfbb
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: binary_color_purification_passive_obstruction_20261026b.md
+SOURCE_HASH: ff1a9dbbec6ed669c13179b998a1d1d67f8c4dfd
+SUMMARY: Binary purification by separating weighted latent labels into nearby distinct positions; frozen obstruction survives pure0/1 labels.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: canonical_full_horizon_obstruction_audit_20261026b.md
+SOURCE_HASH: 8385b125ed6d28c1358726f2623b8af902fa5c21
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: canonical_tailmap_many_scale_obstruction_20261026b.md
+SOURCE_HASH: 60db8d55d1130f89e1b971bfd696d85e0158b2f1
+SUMMARY: CTM: canonical q-independent radial-annulus maps retain multiscale positive-part/absolute frozen-current obstruction at fixed ellipticity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: compact_prior_signed_current_rescaling_20261026b.md
+SOURCE_HASH: f023925119330d3ed7cc4da10b28edd29d13ab67
+SUMMARY: Compact spatial support does not remove the frozen signed-current obstruction. Inspect exact hypotheses and audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: constant_initial_color_positive_current_audit_20261026b.md
+SOURCE_HASH: 0ffffcfeb86cc91abbffc201096e2301c3c91335
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: constant_initial_color_positive_current_bound_20261026b.md
+SOURCE_HASH: 826878cff0d1f02d94e7feb541be68d03bc4fb18
+SUMMARY: CIC: actual small-variance passive positive-current bound on h>=h0 with log(H/h0), plus insertion control; microscopic gap remains.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: full_clock_rectangle_and_mild_transport_audit_20261026b.md
+SOURCE_HASH: f9e7f9bc3ca7e028363db478a551420d3c07858c
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: full_clock_unconditional_entropy_balance_20261026b.md
+SOURCE_HASH: ec4e71552e60f2255422a2a2f2ed9be295274029
+SUMMARY: UCF: audited all-dimensional direct full-clock unconditional entropy identity; complete mixture defect and diffusion retained, no current cutoff or phase moments.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: full_clock_unconditional_entropy_balance_independent_audit_20261026b.md
+SOURCE_HASH: 4ee45b027e5b3c5458cd331c70078551529a9c61
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: full_directional_clock_entropy_balance_20261026b.md
+SOURCE_HASH: 2b322450981966bcef11547fa3564c66ce74d763
+SUMMARY: A direct full-directional-clock entropy balance in mild transport coordinates. Inspect exact hypotheses and audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: full_directional_clock_entropy_balance_independent_audit_20261026b.md
+SOURCE_HASH: b22e40248f1b4c46e0e614ffb05c45eaeb09aa0d
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: gaussian_perspective_jump_remainder_20261026b.md
+SOURCE_HASH: 29c4f8bcee75a6edb4552111baf6a68a6b12b392
+SUMMARY: A full-clock Gaussian posterior jump remainder bound. Inspect exact hypotheses and audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: gaussian_perspective_jump_remainder_parent_audit_20261026b.md
+SOURCE_HASH: 16e6b13dcea0320a0d6c55c41279b9196d776963
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: hidden_color_lifetime_extensions_audit_20261026b.md
+SOURCE_HASH: 93d8f05dfa9cea44dc935c6d9b454430388b4cfb
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: kinetic_terminal_position_concentration_20261026b.md
+SOURCE_HASH: 90a2d075c42fe72debdf0b5be9a153866b6876d0
+SUMMARY: KTP: actual fixed-clock spatial concentration and two velocity-cone populations with vanishing terminal overlap; no integrated-overlap or solution-color claim.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: local_hidden_color_lifetime_20261026b.md
+SOURCE_HASH: 26dbe8010fa708e4696c742567755dbdf8661c14
+SUMMARY: The hidden-color lifetime estimate only needs local velocity closeness. Inspect exact hypotheses and audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: localized_full_clock_unconditional_entropy_20261026b.md
+SOURCE_HASH: e0123876ccc4c6439038930739f4d0b5b178e521
+SUMMARY: LUC: audited near-extremal local-exit integration, hidden alive/dead law, source cancellation and paid total C sqrt(H T delta)+C H delta.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: localized_full_clock_unconditional_entropy_independent_audit_20261026b.md
+SOURCE_HASH: 4248dbdf18ff0853f863593da8987e9b4c74c3b6
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: many_scale_full_horizon_passive_obstruction_20261026b.md
+SOURCE_HASH: 653720384456ed3692ba3bc63b8c25e5154eb595
+SUMMARY: FHP: centered translated-Gaussian bound and multiscale signed growth on selected q bands with ALL copied horizons.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: many_scale_passive_first_variation_obstruction_20261026b.md
+SOURCE_HASH: 4cab933eb68a21f0ceec1ff1ccd7b6b34a850c75
+SUMMARY: MPF: finite multiscale prior, stopped bounded color martingale and unresolved fine color yield positive-part/absolute divergence.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: many_scale_passive_obstruction_independent_audit_20261026b.md
+SOURCE_HASH: 57a28a00ef66ffdd2feb06191b109c792bd88a6e
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: near_extremal_entropy_boundary_gap_20261026b.md
+SOURCE_HASH: f6936c1532288f2f5ee5a8e4830979e04d048ea3
+SUMMARY: EBG candidate: initial Gaussian information O(r^sigma), short actual-time/coarse-copy separation and necessary combined passive production; audit pending at writing.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: near_extremal_entropy_boundary_gap_independent_audit_20261026b.md
+SOURCE_HASH: 56084fde06b4b470eb8384996f3ba6e2a1602f60
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: near_extremal_exit_color_localization_20261026b.md
+SOURCE_HASH: 7e42801245a34540bcb5cb80d109c6537602c90c
+SUMMARY: NCL: audited original deficit pays exit color reset, Gamma_b<=8delta and extension source; h=0 entropy loses only actual geometric exit probability.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: near_extremal_exit_color_localization_audit_20261026b.md
+SOURCE_HASH: f0cdbc8d655080389a42ff3cbcf186fb615d6f06
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: periodic_baseline_canonical_transfer_audit_20261026b.md
+SOURCE_HASH: 90a78aef0d6f1a6018ce73c83724e85cfe722419
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: periodic_multiscale_signed_passive_obstruction_20261026b.md
+SOURCE_HASH: 4d94a4a2f1ec40cecd62c046b9c170425386baba
+SUMMARY: PMS: bounded stopped multiscale periodic colors give arbitrarily large FULL signed passive q/h budget; frozen-prior auxiliary obstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: periodic_passive_baseline_and_real_prior_20261026b.md
+SOURCE_HASH: 9ec408e297be41a75769e77d522464d5cfe0f234
+SUMMARY: PBR: exact uniform-periodic additive baseline=-C Var, finite-band accounting and real probability-prior transfer; see provenance correction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: periodic_route_provenance_correction_20261026b.md
+SOURCE_HASH: 601101e30794310114814a63bc054e3958d08e61
+SUMMARY: Corrects independent-discovery wording in frozen periodic sources and states actual contributions; no mathematical change.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: periodic_signed_obstruction_independent_audit_20261026b.md
+SOURCE_HASH: a57f58fe60eaaed8d07f41d39689497e66ed8f4d
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: receiver_overlap_focusing_provenance_20261026b.md
+SOURCE_HASH: 9d24c99c08d6a71a5b214a7f3d641cb22acdcc69
+SUMMARY: Reconciles SRE with older ESO overlap algebra and KTP with prior PAT focusing; identifies exact new scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: recent_exact_target_source_check_20261026b.md
+SOURCE_HASH: 049949affd9afda4300429ae28e393c8e00db292
+SUMMARY: Primary2026 theorem assumption check: pair symmetry/extra antisymmetric-form hypotheses remain stronger than the exact target.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: robust_hidden_color_lifetime_20261026b.md
+SOURCE_HASH: df3b22b442f09195050dfe773ab04297d6542513
+SUMMARY: A robust kinetic lifetime bound for the hidden transported color. Inspect exact hypotheses and audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: solution_colored_receiver_energy_overlap_independent_audit_20261026b.md
+SOURCE_HASH: d7e0e1b0cc23ab3549583284de7c769f20c209c4
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: stationary_separator_normalized_ratio_20261026b.md
+SOURCE_HASH: 983b45731c8fb92321cd3d6eb25948e3d4b8d103
+SUMMARY: The separator microperiod may also make its normalized Holder ratio vanish. Inspect exact hypotheses and audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: stationary_separator_source_cost_reconstruction_20261026b.md
+SOURCE_HASH: b2472d689a25ff2e7a5b841a852b439c25bab06a
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+FILE: two_phase_atom_passive_rectangle_audit_20261026b.md
+SOURCE_HASH: a4353b673e7a672b3fa41e034fe28a60eb19e7db
+SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
+READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.

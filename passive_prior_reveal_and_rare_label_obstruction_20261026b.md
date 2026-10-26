@@ -177,3 +177,130 @@ A general-prior extension must therefore retain both the negative current
 and the reveal-defect derivative, or find a different domination that
 is not contradicted by these examples. No many-atom divergence of the
 unweighted, sign-preserving estimate has been established here.
+
+## PRO5. A count-free binary decomposition, with its exact remaining term
+
+There is nevertheless a useful exact reduction that avoids a naive sum over
+all unordered atom pairs. Let the original hidden state be H, physical state
+Z=Z(H), and attached color F(H) in [0,1]. Add an independent uniform U and
+set `L=1_{U<=F(H)}`. The endpoint channel must remain independent of U
+conditional on H. Then the pre and passive endpoint colored densities for
+L are EXACTLY those for F, since `E[L|H]=F(H)`. Hence R and T are unchanged.
+
+Put pi=E L. The cases pi=0 or 1 are trivial. Otherwise let H0 and H1 be
+independent samples from the conditional laws of H given L=0 and L=1.
+Independently select I~Bernoulli(pi), and use the selected hidden state H_I
+and label I. This reproduces the original joint law of (H,L), and also its
+passive endpoint law if the selected component uses its original map.
+
+Conditioning on the ordered pair A=(H0,H1) gives a TWO-ATOM phase prior
+with labels 0 and 1, with the SAME mixing probability pi for every A.
+The law of A has total mass one. Thus a two-phase-atom theorem with
+constant C(pi), uniform over the two states and maps, implies
+
+    integral_scales E_A |T_A| <= C(pi).                    (PRO5.1)
+
+There is no factor equal to the number of atoms, and no need to sum
+binary Shannon entropies to obtain this conditional estimate.
+
+However, the unconditional current still satisfies EXACTLY
+
+    T = E_A T_A - D'_A,                                  (PRO5.2)
+
+where D'_A is the derivative of the revealed-pair variance defect in
+(PRO1.1) under the infinitesimal mixture of the current endpoint channel.
+The nonnegativity or boundedness of the defect itself does not bound the
+negative part of this derivative after scale integration. PRO2 rules out
+simply deleting a reveal-defect derivative in general; it is not itself
+a counterexample specialized to this particular ordered-pair construction.
+PRO6 below supplies such a specialized counterexample.
+
+The derivative in (PRO5.2) is with respect to the current channel's mixture
+parameter. It is not automatically a derivative in the copied horizon h.
+For a changing physical prior, reconstructing a fresh ordered pair at every
+physical time also gives no physical-time telescope. Evolving one fixed
+pair of populations would require its own exact observation/revelation
+balance, and its conditional distributions cease to be two point atoms.
+Thus (PRO5.1--2) isolates a concrete remaining mixture obligation without
+assuming it away. It is a reduction, not a general-prior estimate.
+
+## PRO6. Three atoms defeat even the ordered-pair positive-part domination
+
+Take a fixed balanced binary label, `P(L=0)=P(L=1)=1/2`, with scalar
+spatial conditional laws
+
+    Y|L=0 = 0,
+    Y|L=1 = -d or d, each with probability 1/2.
+
+Use independent unit Gaussian observation noise. At label i add a centered
+Gaussian jump of variance b_i^2, choosing `b_0=1`, `b_1=2`. This is an
+ordinary three-atom pre-prior with deterministic labels at distinct states
+for every d>0.
+
+The two class-conditional observation densities have ratio
+
+    p_1(s)/p_0(s)=exp(-d^2/2) cosh(ds).
+
+Thus the GLOBAL pre-posterior satisfies
+
+    m_d(s)=1/2 +(d^2/8)(s^2-1)+O(d^4).
+
+The expansion holds in every pre/post Gaussian expectation used here,
+with an O(d^4) remainder: Taylor remainders are bounded by a polynomial
+in |s| times exp(C|s|) for |d|<=1, and all relevant Gaussian variances
+are bounded by 5 and means by 1. Put delta=m_d-1/2. Then
+
+    psi_i=2i m_d-m_d^2=i-1/4 +(2i-1)delta-delta^2.
+
+Centered jumps preserve the first moment and increase the second moment
+by b_i^2. Averaging the two classes gives the exact leading coefficient
+
+    T_global(d)=(b_1^2-b_0^2)d^2/16+O(d^4)
+               =3d^2/16+O(d^4)>0.                      (PRO6.1)
+
+Now apply PRO5's SPECIFIC ordered-pair decomposition. Its pair A is
+either (0,d) or (0,-d), with equal probabilities. Conditioned on either
+pair the label weights remain 1/2. After translation and, for the second
+pair, reflection, this is PRO2's binary model with half-separation d/2.
+Formula (PRO2.1) therefore gives
+
+    T_pair(d)=-(b_1^2+b_0^2)d^2/32+O(d^4)
+             =-5d^2/32+O(d^4)<0                         (PRO6.2)
+
+for BOTH pairs. Consequently, for small d>0,
+
+    (T_global)^+ > 0 = E_A (T_pair)^+,
+    D'_A=E_A T_pair-T_global=-11d^2/32+O(d^4)<0.          (PRO6.3)
+
+This rules out the special ordered-pair upper domination, not just an
+arbitrary revealing partition. The negative derivative is the load-bearing
+missing term; the equal probability pi=1/2 removes any rare-label issue.
+
+The example embeds in the actual copied-clock geometry. For a fixed
+phase covariance, let tau be its spatial Schur variance and mu its
+spatial-on-velocity regression coefficient. With equal initial velocities,
+the posterior depends only on `s=o_y+mu o_v`. Original linear velocity
+maps `T_0(b)=b`, `T_1(b)=2b` give effective jump variances
+`b_i^2=mu^2 q c_i^2`, where c_0=1,c_1=2. The preceding coefficients become
+
+    T_global/d^2 -> 3 mu^2 q/(16 tau^2),
+    E_A T_pair/d^2 -> -5 mu^2 q/(32 tau^2).               (PRO6.4)
+
+For any fixed positive compact h/q/amplitude rectangle, these limits may
+also be averaged over the full copied-clock law. To justify the limit,
+the softmax posterior of spatial atoms in [-d,d] has
+`|m_s'|<=C d/tau` and `|m_s''|<=C d^2/tau^2`.
+Hence `sup|psi_i''|<=C d^2/tau^2`, and centered Taylor gives the dominating
+bound `|T|/d^2<=C mu^2 q/tau^2` for global and pair priors alike.
+Its copied-clock expectation is finite by the negative spatial-Schur
+moments on positive h rectangles. The limiting coefficient is strictly
+positive because mu>0 almost surely. Thus both opposite signs persist
+after actual copied-clock averaging, not only for a synthetic fixed
+Gaussian covariance.
+
+For each d, the coefficient can be an ordinary smooth function c(y) in
+[1,2] with c(0)=1 and c(+-d)=2; the attached label can likewise be smooth
+and bounded with the stated three values. No multivalued kernel at one
+state or extra kernel regularity premise is needed. This remains a frozen
+prior/current diagnostic and proves no failure of the physical PDE estimate
+or of a general-prior scale bound that retains the reveal derivative.

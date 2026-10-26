@@ -93,8 +93,10 @@ or arbitrarily close to it. As a(v)>=1/8, SSC2.1 implies
 
 Meanwhile 0<=f_N<=1 and these colors have a fixed gap between the
 bounded initial receiver and its microscopic invariant phase law.
-They therefore do NOT yield the uniformly bounded-source family that
-would be needed for a target counterexample. This calculation concerns
+These unit-amplitude separators do not have the uniformly small source
+budget needed to supply opposite near-extremal colors in ASB. Source
+blow-up alone does not analyze their normalized Holder ratio; no such
+target-counterexample conclusion is claimed. This calculation concerns
 these stationary separators only. It does not claim that every possible
 nonstationary solution-specific color has this source cost, nor does it
 establish the unrestricted Holder estimate.

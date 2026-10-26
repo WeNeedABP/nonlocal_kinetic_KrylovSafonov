@@ -36,13 +36,22 @@ cost C*sqrt(H*T*E), using original energy E and retaining the full negative
 diffusion. Separate audits support these claims. The
 [unconditional entropy balance](unconditional_clock_entropy_balance_20261026b.md)
 retains a favorable mixture Bregman defect and freezes it with coefficient one.
-Its remaining term is an actual passive first variation plus fixed-prior
-Gaussian insertion. The [binary full-rectangle theorem](binary_passive_full_rectangle_bound_20261026b.md)
-bounds that signed residual for two spatial atoms at equal velocity, for
-arbitrary odd Lipschitz scalar jump maps. General priors and local exits remain open.
-[Directional clocks](directional_actual_clock_lift_20261026b.md) and
-[all-dimensional freezing](all_dimensional_hessian_color_freezing_20261026b.md)
-extend the auxiliary machinery; inspect their current audit status.
+The [direct full-clock version](full_clock_unconditional_entropy_balance_20261026b.md)
+and [localized exit-color balance](localized_full_clock_unconditional_entropy_20261026b.md)
+are now separately audited in every dimension: no current-clock cutoff charge
+remains, and actual local color/source errors cost C*sqrt(H*T*delta)+C*H*delta.
+The remaining term is the combined passive first variation and Gaussian insertion
+on the ACTUAL evolving prior. The [boundary-gap calculation](near_extremal_entropy_boundary_gap_20261026b.md)
+makes a necessary positive production estimate; its separate review is pending.
+
+The [two-phase-atom theorem](two_phase_atom_passive_rectangle_20261026b.md)
+has a uniform full-quadrant bound and separate audit. Its arbitrary-prior
+extension is FALSE: [periodic multiscale coding](periodic_multiscale_signed_passive_obstruction_20261026b.md)
+and [canonical transfer](all_current_sizes_canonical_transfer_20261026b.md)
+give arbitrarily large full signed frozen rectangles at fixed ellipticity.
+These are not actual bounded-source PDE evolutions. The
+[same-family physical-time test](actual_time_cost_of_periodic_coding_20261026b.md)
+quantifies why the natural transported realization loses its small-energy budget.
 
 [Boundary injection](boundary_injected_receiver_comparison_20261026b.md) gives a
 valid scalar comparison under a bounded common reversible reference weight.
@@ -50,6 +59,9 @@ For unrestricted kernels, the [actual-source outflow construction](actual_source
 disproves generic uniform absolute continuity relative to the SAME original
 common-mark source record. Its separate parent audit checks the construction.
 This is an obstruction to a generic measure comparison, not to the target.
+The [autonomous receiver comparison](autonomous_receiver_spatial_overlap_20261026b.md)
+instead pays both receiving energies and proves projected occupation overlap,
+without a bounded invariant weight. Dependence on time and position remains open.
 
 [Whole-remainder quantile coupling](whole_remainder_quantile_coupling_20261026b.md)
 improves the mismatch-tail coefficient for sigma>1 while preserving exact
@@ -68,18 +80,19 @@ None covers the exact unrestricted target.
 
 ## Bottleneck and next action
 
-Estimate the unconditional passive first variation for GENERAL evolving
-priors, retaining the favorable mixture defect and the full diffusion.
-Then reconcile this estimate with the original spatial observation and
-actual exits. In parallel, use the two source PDE identities to seek a
-solution-specific signed receiver comparison; generic outflow domination
-is now ruled out even on the actual source record.
+Estimate the COMBINED passive current on actual near-extremal evolutions,
+using their PDE/energy constraints; general frozen-prior signed bounds are now
+ruled out. The local exit accounting is paid. In parallel, prove a structural
+lower overlap for the two original receiver occupations in spacetime, using
+more than fixed-clock focusing or slab nonconcentration. The older ESO overlap
+algebra and its new boundary-injection interface are distinguished in the
+[provenance note](receiver_overlap_focusing_provenance_20261026b.md).
 
 The [solution-weighted identity](solution_weighted_random_occupation_20261026.md)
 still controls J+F, with F the unpaid microscopic receiving collision flux.
-The [finite-clock balance](finite_clock_colored_entropy_balance_20261026.md)
-lists all seams and boundary terms. Uniform auxiliary error bounds alone
-do not justify a varying-prior cutoff limit.
+The newer direct full-clock balance supersedes the earlier current-cutoff
+obligation; the individual SCI consistency parameter retains its original
+solution-dependent order.
 
 ## Parked approaches and limits
 

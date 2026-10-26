@@ -20,3 +20,5 @@ No claim of active-compute duration or background continuation is made.
 - 2026-10-26T18:54:44Z: first substantive milestone prepared: independently reconstructed WRC, FCR, FSH and UBA, with exact full-target limitations. Four main workers plus delegated tasks active.
 
 - 2026-10-26T19:40:13Z: second milestone in preparation, 68m12s elapsed. Full-clock color/current payments, unconditional mixture defect and binary full-rectangle cancellation checked. Original source-record generic boundary UI obstruction checked. Research remains ACTIVE; no termination boundary. First milestone pushed as16b88082236b43a2a590d0d48b377422386ed369.
+
+- 2026-10-26T20:21:55Z: third active milestone, 109m54s elapsed. Direct full-clock and actual local-exit entropy identities audited; canonical full-signed frozen-prior bound refuted. Actual-evolution and receiver-overlap work continues. Second milestone fd75fe85fbf5c203129f60191dabef1c0dd238cf pushed and read back at19:50:36Z. Fixeddeadlineunchanged.
