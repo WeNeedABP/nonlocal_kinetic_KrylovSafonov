@@ -35,6 +35,19 @@ the unrestricted unresolved status remain in force.
   the report includes actual provenance and scope. Higher-dimensional
   successive steering is being developed; no completed theorem yet.
 
+- 10:33:24Z: audited full-dimensional fixed-window geometry, sharp tagged
+  likelihood moments and actual energy rates are written. The actual classical
+  interface has a separate audit. Tube and contact reductions isolate new
+  explicit unresolved analytic terms. The unrestricted target remains open.
+
 Current execution is ACTIVE. Active-compute duration is not separately
 measured. No completed eight-hour or unattended-background claim is made.
 This log will record verified commits and the actual final boundary.
+
+## Verified persistence milestones
+
+- 09:52:49Z: milestone1 pushed to main and ref re-read as
+  `73df99743fbd1ce4c9654d31ca103b4982047cb9`, tree
+  `591a159785098053ea935f2f3244cdfee7f9a03c`. Seventeen changed/new
+  files were included. All793 untouched initial entries were checked
+  unchanged; the complete tree has810 entries. Research continues.

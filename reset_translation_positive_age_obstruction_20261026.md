@@ -41,7 +41,7 @@ so this is sufficient to disprove such a uniform theorem.
 
 ## PAT2. One unchanged coordinate focuses at a fixed positive age
 
-Choose a small structural number `r_0>0`, put
+Choose a small structural number `0<r_0<=1/1024`, put
 
     G=64 r_0,   a=r_0/(8pi),
 
@@ -73,6 +73,13 @@ This identity remains true under every joint control below because only
 coordinate 0 is reset; coordinate 1's original generator and driving
 noises remain unchanged. Dependence of coordinate 0's control on
 coordinate 1 does not alter coordinate 1's marginal law.
+Evaluate PAT2.2 on the globally continued original coordinate 1, including
+after a common record stop. All added kernels are disabled at that stop,
+and failed records are discarded, but this auxiliary continuation is not
+frozen there. Thus no invariant-law assertion is made for a process
+stopped at coordinate 0's exit. On E_noise all paths stay within the
+specified boxes, so the continuation leaves every successful comparison
+unchanged; the proof subtracts its complement by the displayed union bound.
 
 For later use, fix `e=1/1024`. Split the original jumps of each coordinate
 at magnitude e/2, and let `M_i^small` denote its cumulative compensated

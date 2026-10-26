@@ -19,17 +19,28 @@ supporting files and distinguishes restored exact proofs from historical review 
 - [Clock/observation research front](clock_observability_research_front_20261025c.md):
   the latest precise route and its missing comparison.
 
-**Current concrete action:** finish the all-dimensional successive steering proof,
-then prove overlap or a direct solution comparison for its SAME gated reset records.
-The newly reviewed [scalar crossing construction](crossing_geometry_20261026.md)
-retains all original noise and gives positive success after a fixed delay, without
-an occupation second-moment premise. [Growing reset counts](clock_variance_20261026.md)
-remain affordable under the near-extremal entropy and actual-energy budgets.
-The [ungated translation premise fails](reset_translation_20261026.md) for general
-starts, so it must not be asserted as an unconditional intermediate theorem.
+**Current concrete action:** control the signed solution difference across the
+narrow space-time connector of the [fixed-window protocol](fixed_window_proximity_20261026.md).
+Full-dimensional proximity and positive success are now proved, with all original
+noise retained and a bounded final observation rate. The second coordinate is
+unchanged. [Sharp tagged likelihood moments](sharp_single_reset_likelihood_20261026.md)
+and their [overlapping-stream extension](bounded_total_tag_likelihood_20261026.md)
+give [exponentially small actual gap/energy costs](steering_likelihood_rates_20261026.md)
+at inverse-logarithmic proximity scales. These positive inputs have separate audits.
+The SAME-record signed spatial upper comparison remains unproved. The
+[actual classical interface](steering_classical_interface_20261026.md) now has a
+separate audit: the full stable baseline preserves lambda and Lambda, source
+occupation ignores exceptional null sets, and the exact exit correction avoids
+a fixed tail error. In d=1 the [tube identity](fixed_window_tube_collision_flux_20261026.md)
+reduces comparison to microscopic collision flux at interior tube positions.
+The [weighted contact estimate](weighted_fiber_contact_transfer_20261026.md)
+removes an additive penalty loss but still needs a negative transport budget.
+
+The [ungated translation premise fails](reset_translation_20261026.md), and
+[shrinking-window positive-age variants also concentrate](reset_translation_positive_age_obstruction_20261026.md).
+Those counterexamples do not refute the new fixed-window solution comparison.
 The [RTB convolution implication](reset_record_translation_bridge_20261025c.md)
-remains valid with its explicit unproved translation premise. The requested
-near-extremal, joint-clock spatial comparison is unresolved.
+remains conditional. No full-target resolution is claimed.
 
 ## Strongest established results
 

@@ -244,6 +244,34 @@ loss-free statement itself. The extra logarithmic-growth premise is
 not supplied by boundedness, classical regularity, or the target kernel
 hypotheses. No target Holder theorem follows from this auxiliary result.
 
+## ADF7. Two exact cases in which the logarithmic loss vanishes
+
+In d=1, the tangential component in ADF3.3 is identically zero. The
+whole proof ADF4 then works with A=0, without delta or D in its constants.
+Individual classical continuity is enough to exclude the diagonal and
+boundary when the excess exceeds 4epsilon. Thus the doubling argument
+also recovers the loss-free scalar estimate CR1 by a different proof.
+
+In any d, the same loss-free conclusion holds under the additional
+solution hypothesis
+
+    f(t,x,v)=F(t,x,|v|) for v in B_(3/4).                  (ADF7.1)
+
+Indeed, for a fixed radius |v|, maximizing
+f(t,x,v)-kappa|v-ae|^2 selects v parallel to +e; for a fixed radius |w|,
+minimizing f(t,y,w)+kappa|w+ae|^2 selects w parallel to -e. At a positive
+maximum of the doubled expression one may therefore choose such aligned
+velocity optimizers. The quadratic contacts still occur in the interior
+by ADF3.1, and the angular term is exactly zero. ADF4-5 with A=0 yield
+
+    |f(t,x,v)-f(t',x',v')| <= Cepsilon+CNr.                (ADF7.2)
+
+No radial assumption on the kernel is used in this corollary; the added
+hypothesis is radiality of the solution in the displayed velocity ball.
+It is not automatic under the target assumptions. ADF7 identifies the
+precise tangential contact mismatch responsible for the logarithmic loss
+in this proof, without claiming that the loss is intrinsic to the PDE.
+
 Dependencies inspected: complete `compactness_rigidity_20261025.md`
 (Git blob 628bba883f666f40e5646874a589cdd99139be3c), especially CR2-4.
 The new spatial proof ADF3-4 is self-contained apart from the elementary

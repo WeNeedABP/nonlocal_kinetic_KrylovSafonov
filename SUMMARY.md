@@ -9,10 +9,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: da5b06775840e157e4e84fb7fed40c0468e29523
-SUMMARY: Current exact target and fixed8h window26October09:22:30Z–17:22:30Z. Target unresolved; new scoped results and active routes.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; unrestricted target unresolved. Read exact source and named review, preserving unproved premises.
-READ_NEXT: Exact statements, complete arguments and current review.
+SOURCE_HASH: f73c91880db8ca68a9b11d99b03c6893c82f342f
+SUMMARY: Current exact target, fixed8h authorization, audited results, scoped obstructions, active spatial-comparison obligations and repository state. No full-target candidate exists.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -393,10 +394,11 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: 3ac9276fd5cdf72f3529d40a5dd85a582fc784f1
-SUMMARY: Established concise overview, updated for current window and gated-record geometry/translation bottleneck.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; unrestricted target unresolved. Read exact source and named review, preserving unproved premises.
-READ_NEXT: Exact statements, complete arguments and current review.
+SOURCE_HASH: 245ce13823ea744f19a6ecf774c4e4063ec665a4
+SUMMARY: Established overview: unrestricted target unresolved; audited fixed-window geometry, sharp likelihood rates and classical interface. Tube microscopic flux and selected-contact negative transport remain open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
 
 FILE: refreshment_probe.md
 SOURCE_HASH: 283f37324fe8ff153fc76205b10e3a82882d86cb
@@ -4402,10 +4404,11 @@ READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 
 FILE: execution_window_20261026_8h.md
-SOURCE_HASH: 3db59ec45f2c2d262d50ea94b9de10d9c8c44ce9
-SUMMARY: Observed timing and repository state of current8h authorization. Active compute not separately measured; window remains active.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; unrestricted target unresolved. Read exact source and named review, preserving unproved premises.
-READ_NEXT: Exact statements, complete arguments and current review.
+SOURCE_HASH: 8918e91f812cb790b9260bff19efdfbf277b5e45
+SUMMARY: Observed start09:22:30Z, fixed deadline17:22:30Z; actual milestone and persistence record. Execution active; active compute not separately measured.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
 
 FILE: crossing_geometry_20261026.md
 SOURCE_HASH: 2e834bee3e38b349695704c1b90e74898248dcb0
@@ -4415,9 +4418,10 @@ READ_NEXT: Exact statements, complete arguments and current review.
 
 FILE: crossing_geometry_audit_20261026.md
 SOURCE_HASH: 9edc39b95f874ac573f2256a724c5ec33457c3f8
-SUMMARY: Separate NO_GAP_FOUND for frozen scalar CG1–7 actual-law geometry, marking, entropy, energy and cutoffs. No full-target audit.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; unrestricted target unresolved. Read exact source and named review, preserving unproved premises.
-READ_NEXT: Exact statements, complete arguments and current review.
+SUMMARY: Review record for crossing_geometry_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
 
 FILE: reset_translation_20261026.md
 SOURCE_HASH: 17ec3726e5622bab2cfa71368a769a3017fda9ff
@@ -4427,9 +4431,10 @@ READ_NEXT: Exact statements, complete arguments and current review.
 
 FILE: reset_translation_audit_20261026.md
 SOURCE_HASH: 247196fcf8c689a73234e30c38631828c7574f11
-SUMMARY: Separate NO_GAP_FOUND for repaired RXT source and explicitly restricted benchmark scope.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; unrestricted target unresolved. Read exact source and named review, preserving unproved premises.
-READ_NEXT: Exact statements, complete arguments and current review.
+SUMMARY: Review record for reset_translation_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
 
 FILE: receiving_energy_transfer_diagnostic_20261026.md
 SOURCE_HASH: d4a3d8252e9a43fd6a3bfc6b9488fdb1c807534d
@@ -4451,15 +4456,17 @@ READ_NEXT: Exact statements, complete arguments and current review.
 
 FILE: adaptive_geometric_steering_audit_20261026.md
 SOURCE_HASH: fa9c6fa07c32288782886a45b1bc5a7fa1658e4c
-SUMMARY: Separate NO_GAP_FOUND for frozen AGS/GRC vector geometry, fixed age, entropy, energy and cutoff interfaces.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; unrestricted target unresolved. Read exact source and named review, preserving unproved premises.
-READ_NEXT: Exact statements, complete arguments and current review.
+SUMMARY: Review record for adaptive_geometric_steering_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
 
 FILE: one_coordinate_geometric_steering_20261026.md
 SOURCE_HASH: 0d7cdbfeb77664d6d9e3ed111b870007e93ef84b
-SUMMARY: OCG candidate: supergeometric steering only first coordinate, O(loglog1/l) resets and O(log1/l) entropy. Second coordinate retains Oδ energy. Audit pending.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; unrestricted target unresolved. Read exact source and named review, preserving unproved premises.
-READ_NEXT: Exact statements, complete arguments and current review.
+SUMMARY: CHECKED OCG: full-noise supergeometric first-coordinate steering, O(loglog1/l) resets and O(log1/l) total log-ratio; second coordinate unchanged. Separate audit; spatial comparison open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
 
 FILE: independent_route_20261026.md
 SOURCE_HASH: 7e86ae89faa0bc86bb93051e36399b90e8d00727
@@ -4469,18 +4476,159 @@ READ_NEXT: Exact statements, complete arguments and current review.
 
 FILE: receiving_current_gradient_loss_20261026.md
 SOURCE_HASH: 60261a2f337a1094c2bba3bb54a4750490f7fda1
-SUMMARY: RGL candidate: actual classical PDE laws with small source/energy but divergent receiving-current divergence TV. No high/low near-extremal pair.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; unrestricted target unresolved. Read exact source and named review, preserving unproved premises.
-READ_NEXT: Exact statements, complete arguments and current review.
+SUMMARY: CHECKED RGL: actual classical small-source, small-energy examples retain divergent receiving-current divergence variation. Weak gradient-test loss cannot be deleted; no opposite near-extremal pair.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
 
 FILE: reset_translation_positive_age_obstruction_20261026.md
-SOURCE_HASH: 7a9fbb42678af36ea624e37cff9afbe8e5a526ff
-SUMMARY: PAT candidate: focus plus growing-stage chase gives positive-age close records concentrated on small spatial sets. Shrinking final window; fixed-window route not refuted.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; unrestricted target unresolved. Read exact source and named review, preserving unproved premises.
-READ_NEXT: Exact statements, complete arguments and current review.
+SOURCE_HASH: c0fed2cf8e7cb3fc0297cc81962022a01eb04d4f
+SUMMARY: CHECKED PAT: original-noise focusing plus chase gives positive-age records concentrated spatially, with shrinking observation window. Refutes individual translation premise for those protocols, not fixed-window FWP.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
 
 FILE: all_dimension_flatness_20261026.md
-SOURCE_HASH: 32addbb17a53a34c8acd1911f7a6f88bc6aabc49
-SUMMARY: ADF candidate: all-dimensional near-flatness modulus retains logarithmic spatial derivative loss. Extra epsilon logD→0 yields compactness; unconditional premise unresolved.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; unrestricted target unresolved. Read exact source and named review, preserving unproved premises.
-READ_NEXT: Exact statements, complete arguments and current review.
+SOURCE_HASH: 3dc09002abf74b039b3e45dfc588bf160afd1d2b
+SUMMARY: CHECKED ADF conditional modulus: uniform velocity flatness epsilon gives full-dimensional spatial control with epsilon log(1+D_b r/epsilon) derivative loss. Extra epsilon logD_b->0 needed; d1/radial loss vanishes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+
+FILE: fixed_window_proximity_20261026.md
+SOURCE_HASH: 93b273ec4bf598c9ff8e1c2d9c026871eccfac9e
+SUMMARY: CHECKED FWP: full-dimensional proximity maintained during a fixed positive window with structural success probability; bounded final observation hazard and unchanged second coordinate. Separate audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: sharp_single_reset_likelihood_20261026.md
+SOURCE_HASH: b43f2fa25dced7ab73272ad5b1c5f6265a262265
+SUMMARY: CHECKED RLM: sharp E_P R^q<=(1+M)^(q-1) for1<q<=2; sequential products, actual gap and square-energy transfer, optional likelihood cap. Separate audit of corrected source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: reset_moment_threshold_20261026.md
+SOURCE_HASH: ad9320911f1dcae9f3462e5da2f03ed5e2992145
+SUMMARY: CHECKED RMP: exact higher-moment horizon-uniform criterion and constant-rate sharpness; threshold tends to2 for large ratio. Reviewed with RLM.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: bounded_total_tag_likelihood_20261026.md
+SOURCE_HASH: 27b90f3edf161462e8d37acca550a2c3ff334d16
+SUMMARY: CHECKED RTC: overlapping reset streams controlled by bounded total tag count using a remaining-count supermartingale. Fixed-window likelihood log-cost O(l^-1log1/l); separate audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: steering_likelihood_rates_20261026.md
+SOURCE_HASH: d263c16848ce7fe5350c42a29ea1678e6433c9bc
+SUMMARY: CHECKED conditional application: OCG permits small polynomial proximity scales in delta; FWP inverse-log scales give exp[-L/2+o(L)] actual first-coordinate gap/energy, L=log1/delta. Spatial upper bound still absent.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: reset_record_signed_separation_20261026.md
+SOURCE_HASH: 0cc4286e4b8afcc8012ba0ce7740005fea44bf5e
+SUMMARY: CHECKED RSS: offset-target focused records retain a nonzero oscillatory-test difference; zero-offset variant proves only individual translation obstruction. No near-extremal solution or target counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: convex_current_quantile_probe_20261026.md
+SOURCE_HASH: 84d05917f9fd33b807a277b78f29c194f964b7b2
+SUMMARY: Quantile interaction retains a pressure term even for singular monokinetic crossing curves. Gusev density theorem requires Lebesgue density and does not apply to the singular reference. No closure.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: fixed_window_tube_collision_flux_20261026.md
+SOURCE_HASH: 9056aa8ca1416010604e42584c3b1e363c6579f9
+SUMMARY: CHECKED conditional d1 TCF identity: same-clock receiving-label gap forces positive signed tube collision flux. Coarse increments cost C l epsilon^-sigma; microscopic interior-position flux remains uncontrolled. Parent audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: weighted_fiber_contact_transfer_20261026.md
+SOURCE_HASH: a48df62bf043579edfb8043de894567da2eec2a3
+SUMMARY: WFC checked core: double-good annulus removes standalone contact-penalty loss; actual source gap/energy controls selected contacts conditionally on integrated negative transport B. Approximation variants explicit; B remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: steering_classical_interface_20261026.md
+SOURCE_HASH: 764547c3adad09528467d3acd4cd30ac93844a29
+SUMMARY: CHECKED SCI: exact lambda/Lambda baseline approximation, last-proposal source absolute continuity, essential-norm repair, exact exterior exit correction, and l-before-cutoff order. Separate audit; spatial comparison remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: one_coordinate_geometric_steering_audit_20261026.md
+SOURCE_HASH: 2f66f3ea0169456c64a47dbd00616315e726f0dd
+SUMMARY: Review record for one_coordinate_geometric_steering_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: reset_translation_positive_age_obstruction_audit_20261026.md
+SOURCE_HASH: 9d2326526530d702cd655f04d9d7a21ec6bb04c7
+SUMMARY: Review record for reset_translation_positive_age_obstruction_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: bounded_total_tag_likelihood_audit_20261026.md
+SOURCE_HASH: bdc2bdeeafdb14fb68d0b400a808cbd43a5f3a3e
+SUMMARY: Review record for bounded_total_tag_likelihood_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: steering_likelihood_rates_audit_20261026.md
+SOURCE_HASH: 3a97ee2103d93024c042c9e954965e19516b3550
+SUMMARY: Review record for steering_likelihood_rates_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: steering_classical_interface_audit_20261026.md
+SOURCE_HASH: 803555ab7e3f3f4a976c62cf594f3e88bbe4306c
+SUMMARY: Review record for steering_classical_interface_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: fixed_window_proximity_audit_20261026.md
+SOURCE_HASH: e16254822f0217a0b75a79179c2f50c92bc3d003
+SUMMARY: Review record for fixed_window_proximity_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: weighted_fiber_contact_transfer_audit_20261026.md
+SOURCE_HASH: 2fa0e20acea782f506018533d481cf41875f0e2a
+SUMMARY: Review record for weighted_fiber_contact_transfer_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: receiving_current_gradient_loss_audit_20261026.md
+SOURCE_HASH: 3f4bc86879c58964caf2a0ec75da7821585a4438
+SUMMARY: Review record for receiving_current_gradient_loss_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: sharp_single_reset_likelihood_audit_20261026.md
+SOURCE_HASH: 0083507dca1efcaf1fe58c04f0f50d946acf555f
+SUMMARY: Review record for sharp_single_reset_likelihood_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: reset_record_signed_separation_audit_20261026.md
+SOURCE_HASH: ef26c9c22614775b20242d0301ed3ad5486fb506
+SUMMARY: Review record for reset_record_signed_separation_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: all_dimension_flatness_audit_20261026.md
+SOURCE_HASH: 4391cb8f4df130a69e289760392d240615026afa
+SUMMARY: Review record for all_dimension_flatness_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: fixed_window_tube_collision_flux_audit_20261026.md
+SOURCE_HASH: 2b933b6bb3f5aa9298aa677e96eb5400d2f88497
+SUMMARY: Review record for fixed_window_tube_collision_flux_20261026.md: exact frozen version, actual provenance, scope and fragile steps are stated. NO_GAP_FOUND applies only to the stated auxiliary/conditional result; no full-target certification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact stated hypotheses and review scope. Unrestricted target and same-record spatial comparison remain unresolved.
+READ_NEXT: Complete named proof and audit; current checkpoint identifies the next analytic obligation.
+
+FILE: fresh_target_attack_20261026.md
+SOURCE_HASH: 4e6955638dd2e0fd256192238c47c56892dcafe7
+SUMMARY: FTA candidate: single spatial Fourier mode admits an x-independent complex kernel realization and sharp local amplitude bound C(M+H)|k|^(-sigma/(1+sigma)). Author written; independent audit pending.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Uses existing XH1.2 Fourier block cancellation; does not cover arbitrary superpositions or the full target.
+READ_NEXT: FTA1--5, measurable selection and geometric-radius stopped recursion.
