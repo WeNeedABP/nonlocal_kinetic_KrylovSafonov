@@ -1,131 +1,93 @@
 # nonlocal_kinetic_KrylovSafonov
 
-**The unrestricted target remains unresolved.** Prove or refute a uniform
-Euclidean interior Holder estimate for bounded classical kinetic solutions
+**The unrestricted target remains unresolved.** Prove or refute uniform
+Euclidean interior Holder regularity for bounded classical kinetic solutions
 with arbitrary measurable increment-even stable-like kernels. Increment
 evenness is not pair symmetry. The complete authoritative statement is
 [launch_message.txt](launch_message.txt), retained verbatim in
-[checkpoint.md](checkpoint.md). No radial regularity or balance premise may
-be added.
+[checkpoint.md](checkpoint.md). No additional balance, radial regularity,
+small contrast, or invariant-weight premise may be added.
 
 ## Read next
 
-- [checkpoint.md](checkpoint.md): exact target, results, remaining obligations.
+- [checkpoint.md](checkpoint.md): exact target, precise results and obligations.
 - [SUMMARY.md](SUMMARY.md): source index and hashes; inspect proofs before reuse.
 - [Research procedure](mathematical_research_goal.md).
-- [Completed window](execution_window_20261026_8h.md): fixed 26 October
-  09:22:30–17:22:30 UTC; closed at the authorized deadline. [Historical recovery](window_closeout_recovery_20261025c.md)
-  distinguishes restored proofs from missing old review reports.
+- [Active window](execution_window_20261026_8h_b.md): fixed 26 October 18:32:01
+  to 27 October 02:32:01 UTC. The [earlier window](execution_window_20261026_8h.md)
+  is historical. This continuation is ACTIVE.
 
-## Active continuation: 26–27 October 2026
+## Strongest established inputs
 
-The new fixed window is 18:32:01–02:32:01 UTC, recorded in
-[the window log](execution_window_20261026_8h_b.md). The earlier eight-hour
-window remains historical. The unrestricted target remains open.
+In d=1, the [original common observation](linear_common_observation_20261026.md)
+has mass at least c*l and both complete receiving-fiber deficits at most delta.
+Its [spatial-color consequence](original_color_spatial_smoothing_20261026.md)
+is J_x(l)>=c*l-C*delta. In every dimension, new
+[original-law tube tracking](original_kinetic_tube_tracking_20261026b.md) gives
+a fixed-window common observation of mass at least
+exp[-C*l^(-sigma/(1+sigma))], with the same original O(delta) deficits.
+The [classical interface](steering_classical_interface_20261026.md) preserves
+exact ellipticity, essential norms, and exterior exit values.
+**The matching signed spatial upper comparison is missing.**
 
-New separately reviewed auxiliary results:
+New [all-clock Hessian color freezing](full_clock_hessian_color_freezing_20261026b.md)
+and [absolute martingale-current payment](square_root_leverage_current_20261026b.md)
+cost C*sqrt(H*T*E), using original energy E and retaining the full negative
+diffusion. Separate audits support these claims. The
+[unconditional entropy balance](unconditional_clock_entropy_balance_20261026b.md)
+retains a favorable mixture Bregman defect and freezes it with coefficient one.
+Its remaining term is an actual passive first variation plus fixed-prior
+Gaussian insertion. The [binary full-rectangle theorem](binary_passive_full_rectangle_bound_20261026b.md)
+bounds that signed residual for two spatial atoms at equal velocity, for
+arbitrary odd Lipschitz scalar jump maps. General priors and local exits remain open.
+[Directional clocks](directional_actual_clock_lift_20261026b.md) and
+[all-dimensional freezing](all_dimensional_hessian_color_freezing_20261026b.md)
+extend the auxiliary machinery; inspect their current audit status.
 
-- [Whole-remainder quantile coupling](whole_remainder_quantile_coupling_20261026b.md)
-  preserves the original kernels and improves the difference-tail coefficient
-  above order one. Its finite-proposal implementation is exact; a global
-  kinetic contraction is still missing.
-- [All-clock color replacement](full_clock_color_replacement_20261026b.md)
-  pays every current clock size by original energy times one logarithm.
-  The logarithm is necessary for the stated class. The remaining prior-color
-  Hessian covariance is not thereby paid.
-- [Full-stable early Hessian example](full_stable_early_hessian_obstruction_20261026b.md)
-  rules out an energy/source-only early-current bound with all jumps retained;
-  initial entropy and the full signed balance remain essential.
-- [Unequal-mass cell certificates](unequal_mass_barycentric_assignment_20261026b.md)
-  give exact marginal couplings and quadratic product-bin errors. Current
-  policy searches remain numerical diagnostics pending all error certificates.
+[Boundary injection](boundary_injected_receiver_comparison_20261026b.md) gives a
+valid scalar comparison under a bounded common reversible reference weight.
+For unrestricted kernels, the [actual-source outflow construction](actual_source_boundary_exit_obstruction_20261026b.md)
+disproves generic uniform absolute continuity relative to the SAME original
+common-mark source record. Its separate parent audit checks the construction.
+This is an obstruction to a generic measure comparison, not to the target.
 
-## Strongest current results
-
-In d=1, [linear original near-meetings](linear_original_nearmeeting_20261026.md)
-give original pair occupation at distance l of mass at least c l, with
-structural constants. The [full original common observation](linear_common_observation_20261026.md)
-then gives two complete receiving-fiber deficits at most delta, on that
-same mass, for the full kernel class. Thus polynomial widths l=delta^a,
-0<a<1, are available without likelihood amplification of either source.
-Separate audits support both auxiliary results. The
-[spatial-color reduction](original_color_spatial_smoothing_20261026.md)
-turns them into the lower bound J_x(l)>=c l-C delta for Gaussian spatial
-information loss. **A matching vanishing upper bound is unproved.**
-
-For additive kernels plus a finite residual of rate R, the same scalar
-near-meeting argument gives near-extremum exclusion delta>=c/(1+R).
-The [short-probe calculation](probe_duration_curvature_cutoff_20261026.md)
-would close with curvature O(l^-q), q<2/sigma; this premise remains unproved. In all
-dimensions, [fixed-window geometry](fixed_window_proximity_20261026.md),
-[bounded likelihood acceleration](reserved_channel_acceleration_20261026.md)
-and [full fiber observation](linear_fiber_deficit_observation_20261026.md)
-remain available. The [classical interface](steering_classical_interface_20261026.md)
-preserves exact ellipticity, essential norms and exterior exit values.
-
-The [all-dimensional Fourier estimate](shell_response_20261026.md) controls
-actual stopped spatial modes using velocity-pair energy, with no conditional
-velocity-density assumption. In d=1, [random occupation translation](random_spatial_occupation_translation_20261026.md)
-proves spatial-TV regularity after integrating time. Its
-[factorized-kernel clock extension](factorized_kernel_clock_comparison_20261026.md)
-compares different initial positions for K=c(x)k(v,w). These separately
-checked results do not give same-time spatial overlap or projected UI.
+[Whole-remainder quantile coupling](whole_remainder_quantile_coupling_20261026b.md)
+improves the mismatch-tail coefficient for sigma>1 while preserving exact
+marginals. [Product-cell certificates](unequal_mass_barycentric_assignment_20261026b.md)
+give rigorous finite-annulus costs. One fixed-angle negative sign is
+[independently reproduced](assignment_cell_certificate_audit_20261026b.md);
+global angular contraction and its PDE bridge remain unproved. Earlier
+representative-point numerical gains were reversed and withdrawn.
 
 Proper-subclass Holder results cover [small contrast](small_contrast_holder.md),
 [angular kernels](angular_holder.md), [position-independent kernels](spatially_homogeneous_holder.md),
-[affine phases](affine_phase_holder_all_dimensions.md),
-[finite interfaces](finite_hyperplane_phase_holder.md), and explicit
+[affine phases](affine_phase_holder_all_dimensions.md), and explicit
 [coercivity](quadratic_form_holder_criterion_20261025c.md) or
 [dual-reference](dynamic_dual_reference_holder_20261025c.md) premises.
-[Annular spatial spectra](annular_spatial_spectrum_20261026.md) have the sharp
-amplitude power sigma/(1+sigma). The [finite-grid certificate](kinetic_bellman_envelope_bound_20261026.md)
-rigorously brackets one specified coarse optimum between 0.49905276131305
-and 0.51035031609384; this is not a continuum conclusion.
+None covers the exact unrestricted target.
 
-The [transverse clock estimates](transverse_clock_color_sampling_20261026.md)
-and [gate cross-current bound](linear_logarithmic_gate_cross_current_20261026.md)
-now give source-color freezing error C delta log(e/delta), uniformly in
-normalized tube width. [Receiving averaging](receiving_cauchy_current_bound_20261026.md)
-sharpens the paid remainder but retains the receiving collision flux.
-The [velocity-dominated barrier](velocity_dominant_capture_barrier_20261026.md)
-gives strict scalar contraction inside its stated cone, with original
-marginals; the position-dominated extension is open.
+## Bottleneck and next action
 
-## Bottleneck and next executable action
+Estimate the unconditional passive first variation for GENERAL evolving
+priors, retaining the favorable mixture defect and the full diffusion.
+Then reconcile this estimate with the original spatial observation and
+actual exits. In parallel, use the two source PDE identities to seek a
+solution-specific signed receiver comparison; generic outflow domination
+is now ruled out even on the actual source record.
 
-Bound the signed spatial action of the SAME original observation measure.
 The [solution-weighted identity](solution_weighted_random_occupation_20261026.md)
-controls J+F, where F is the full interior receiving collision flux.
-Source-color freezing is now paid; F is not. The next analytic action is
-to pair that exact flux with the transverse entropy identity, retaining
-microscopic jumps and the interior source. The
-[complete finite-clock balance](finite_clock_colored_entropy_balance_20261026.md)
-alternatively retains a coefficient/color Hessian term, actual exits and
-cutoff obligations. [Noise entropy equivalence](noise_occupation_relative_entropy_bridge_20261026.md)
-and the [evenized color transform](evenized_solution_color_transform_20261026.md)
-are audited interfaces, not closures.
+still controls J+F, with F the unpaid microscopic receiving collision flux.
+The [finite-clock balance](finite_clock_colored_entropy_balance_20261026.md)
+lists all seams and boundary terms. Uniform auxiliary error bounds alone
+do not justify a varying-prior cutoff limit.
 
-A separate concrete coupling action is the
-[finite-annulus assignment formulation](finite_annulus_assignment_coupling_20261026.md),
-with exact marginals and explicit within-bin errors. The first fixed-profile
-probe remains uncertified; next use adaptive cell bounds and optimize the
-profile. A global angular
-sign and the PDE comparison remain open. Symmetric and arithmetic-cycle
-controls were already KP6/KP13; [reconciliation](refined_symmetric_floor_coupling_20261026.md)
-preserves that attribution and KP14's parked searches. The
-[actual contact analysis](actual_holder_contact_20261026.md) and
-[fast-flight constraint](fast_flight_homogeneous_cost_constraint_20261026.md)
-identify precise limits of two proposed global extensions.
+## Parked approaches and limits
 
-## Parked routes and limits
-
-Generic individual reset-record translation is false, including some
-positive-age shrinking-window variants; this does not refute the fixed-window
-solution comparison. Joint forward UI, arbitrary high projected integrability,
-unsigned radial-label absorption and instantaneous quadratic entropy closure
-have scoped obstructions. [Spatial filtering](spatial_filter_commutator_20261026.md)
-creates uncontrolled pointwise sources. The Legendre route retains dual-face
-flux and envelope-width defects. Supporting arguments remain in SUMMARY.
-[Projected occupation implies Holder](conditional_holder_bridge.md), but
-its full-class premise is still open. Separate LLM audits add scrutiny,
-not formal verification or expert certification.
+Generic individual reset-record translation, generic forward UI, spatial
+filtering with bounded pointwise source, and energy/source-only early
+Hessian payment have scoped counterexamples. Binary clock-conditioned
+coding also obstructed a fixed-prior telescope, but the new unconditional
+mixture defect cancels that example; it is not an obstruction to the new
+balance. Supergeometric flatness still needs a derivative premise.
+Supporting arguments, numerical inputs, and audits remain in SUMMARY.
+Separate LLM audits are scrutiny, not formal verification.

@@ -1,0 +1,7 @@
+{
+  "status": "implementation regression checks passed; not formal verification",
+  "exact_rational_random_cases": 2000,
+  "transcendental_high_precision_comparisons": 900,
+  "random_seed": 461021,
+  "elapsed_seconds": 0.1858034940014477
+}

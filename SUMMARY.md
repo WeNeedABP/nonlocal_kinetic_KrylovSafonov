@@ -5633,48 +5633,474 @@ READ_NEXT: Complete file and its precise frozen-source references.
 
 FILE: whole_remainder_quantile_coupling_20261026b.md
 SOURCE_HASH: 314b50371926fdf36ef9c6ed9b05b916c880581d
-SUMMARY: CHECKED WRC1–5: exact whole-remainder quantile coupling, sharp difference-tail coefficient, higher-order contrast gain, and actual finite-proposal implementation.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No global angular contraction or PDE bridge; tail envelope cannot be replaced by an unproved density bound.
-READ_NEXT: Complete statement, proof and cited audit.
+SUMMARY: Quantile coupling of the whole even remainder. Inspect precise hypotheses and current audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
 
 FILE: whole_remainder_quantile_coupling_audit_20261026b.md
 SOURCE_HASH: 8c366b41a817ded4e2cf6d62a70b17c1580e9d01
-SUMMARY: Separate entropy_flux reconstruction of frozen WRC; NO_GAP_FOUND in auxiliary scope.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No target or global cost audit.
-READ_NEXT: Complete statement, proof and cited audit.
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
 
 FILE: full_clock_color_replacement_20261026b.md
 SOURCE_HASH: ee5580d7671a020f3b6d2cdf5066f05970c1f1c1
-SUMMARY: CHECKED FCR: all-q current-color replacement costs original energy times one logarithm; actual smooth example proves logarithmic necessity.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Different current priors, Hessian covariance, exits and cutoff closure remain.
-READ_NEXT: Complete statement, proof and cited audit.
+SUMMARY: All current clock sizes: an energy times logarithm color-replacement bound. Inspect precise hypotheses and current audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
 
 FILE: full_stable_early_hessian_obstruction_20261026b.md
 SOURCE_HASH: b46c8173b6f232198efc3c81473b57b946ecec86
-SUMMARY: CHECKED FSH: full stable actual dynamics preserve positive early Hessian current with smaller energy/source budgets.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the specified energy/source-only payment is excluded; initial entropy and full signed balance remain.
-READ_NEXT: Complete statement, proof and cited audit.
+SUMMARY: Full stable dynamics retain the short-time prior-color Hessian obstruction. Inspect precise hypotheses and current audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
 
 FILE: clock_color_and_hessian_parent_audit_20261026b.md
 SOURCE_HASH: 0980234e87e132ef6fcf909c3a307f8a01635fb2
-SUMMARY: Independent parent reconstruction of complete FCR and FSH proofs and critical existing interfaces; NO_GAP_FOUND.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scalar scope; not full target verification.
-READ_NEXT: Complete statement, proof and cited audit.
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
 
 FILE: unequal_mass_barycentric_assignment_20261026b.md
 SOURCE_HASH: 5cf78543179e875065751530753838728ce0c49c
-SUMMARY: CHECKED UBA: unequal-mass exact product-bin controls, synchronous diagonal, signed curvature certificates and quadratic barycenter error.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Quadratic bound concerns this product class; all angular/tail/positive-exponent and PDE obligations remain.
-READ_NEXT: Complete statement, proof and cited audit.
+SUMMARY: Unequal-mass assignment with quadratic product-cell certificates. Inspect precise hypotheses and current audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
 
 FILE: unequal_mass_barycentric_assignment_parent_audit_20261026b.md
 SOURCE_HASH: 6d30607ed6231513867dafe59bbfd8ab96097220
-SUMMARY: Independent parent reconstruction of frozen UBA1–4; NO_GAP_FOUND.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No numerical or continuum sign certificate.
-READ_NEXT: Complete statement, proof and cited audit.
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
 
 FILE: execution_window_20261026_8h_b.md
-SOURCE_HASH: 30d91569fecdd510e2c2f30cd5a4e18e5f9fbcf8
-SUMMARY: New authorized eight-hour window, observed start18:32:01Z26October and fixed deadline02:32:01Z27October2026; active.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Do not renew deadline on resumption; report actual timing only.
-READ_NEXT: Complete statement, proof and cited audit.
+SOURCE_HASH: 217b856b4c46b5fecdc30427148ace0c6bd07692
+SUMMARY: ACTIVE second authorized window; fixed start18:32:01Z26October2026 and deadline02:32:01Z27October2026.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: actual_source_boundary_exit_obstruction_20261026b.md
+SOURCE_HASH: f174f168ae52278ae1f48de5f60e3e823b0aa140
+SUMMARY: ASB: bounded inflow has concentrated outflow even relative to the SAME original coupled source/common-mark record; no PDE color counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: actual_source_boundary_exit_parent_audit_20261026b.md
+SOURCE_HASH: 9aa16d245aa6ca253420f301b19e44b888137dcd
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: actual_source_boundary_exit_parent_reconstruction_20261026b.md
+SOURCE_HASH: 19262db99de86cebdcab3c3c45b3abe1792824ab
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: all_dimensional_clock_and_hessian_independent_audit_20261026b.md
+SOURCE_HASH: 90879d6c3716060d8732ba372b72d03599d300fb
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: all_dimensional_hessian_color_freezing_20261026b.md
+SOURCE_HASH: a4bfb89701af74c65e784b6d33e3ca46bcd5f801
+SUMMARY: DCF: joint direction/current-size all-clock C sqrt(H T E) color replacement in every dimension.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: assignment_cell_certificate_20261026b.py
+SOURCE_HASH: 8944a22fd0869dd4b47fa1d62fc19ce896d42775
+SUMMARY: Reproducible numerical diagnostic/certification program; read its actual scope and associated recorded outputs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: assignment_cell_certificate_audit_20261026b.md
+SOURCE_HASH: 85e0b7e3f2d7e9b69da4781f1c8b5c497aa5bf7d
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: assignment_cell_certificate_audit_reproduction_20261026b.json
+SOURCE_HASH: f1e79761788244bf3c1140bd3f03b4e548c518a5
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: assignment_interval_arithmetic_checks_20261026b.json
+SOURCE_HASH: cb84df5eaa66638e63cce72e110d0adb4d109a9f
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: assignment_interval_arithmetic_checks_20261026b.py
+SOURCE_HASH: 5d6d09d94cf5527a5e3c100a0cb52496b461a382
+SUMMARY: Reproducible numerical diagnostic/certification program; read its actual scope and associated recorded outputs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: assignment_product_recheck_20261026b.py
+SOURCE_HASH: 66651d33eca076dd086def2e9723581872112480
+SUMMARY: Reproducible numerical diagnostic/certification program; read its actual scope and associated recorded outputs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: assignment_residual_recheck_20261026b.py
+SOURCE_HASH: 5e6089d8ee09955c1eaa8bae3ff93fe3f4f9d472
+SUMMARY: Reproducible numerical diagnostic/certification program; read its actual scope and associated recorded outputs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: attached_color_scale_telescope_obstruction_20261026b.md
+SOURCE_HASH: 4e08705ddb80d22d20ae719afa62360cbb2a96c1
+SUMMARY: ACS: frozen clock-conditioned coding logarithm; subsequent unconditional mixture defect cancels this particular example.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: autonomous_receiver_boundary_domination_20261026b.md
+SOURCE_HASH: eba31f8bfd8729f29ad3a130cbad2ff8a916966a
+SUMMARY: Autonomous common-reference outflow domination, including explicit width dependence.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: binary_passive_first_variation_scale_bound_20261026b.md
+SOURCE_HASH: 8130b0639d7afc1a9838bac80698399ad571e8d9
+SUMMARY: BPF: diagonal-scale binary cancellation of the earlier clock-conditioned coding logarithm.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: binary_passive_full_rectangle_bound_20261026b.md
+SOURCE_HASH: 51b0539d739d9c618ee05f22a0b23b69b049e026
+SUMMARY: BFR: complete q,h-quadrant absolute first-variation bound for scalar binary equal-velocity spatial priors and odd Lipschitz maps.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: binary_passive_full_rectangle_parent_audit_20261026b.md
+SOURCE_HASH: 78346422db6e49112aec800947cea055cf8fc48d
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: block_reset_tube_tracking_20261026b_flatness.md
+SOURCE_HASH: fcf9bb63d7447a0684bff18d4b14bd22c100ce73
+SUMMARY: Original block-reset support event and quantitative finite temporal-harmonic exclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: block_reset_tube_tracking_parent_audit_20261026b.md
+SOURCE_HASH: 1c64eea7630c2a0a8961ff30968841207365d117
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: boundary_exit_uniform_integrability_audit_20261026b.md
+SOURCE_HASH: 5ac66c077168e3548801fdc9f1dc3d2ecd59ad92
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: boundary_exit_uniform_integrability_obstruction_20261026b.md
+SOURCE_HASH: 0fd0fd2514a5b94ac9bf6fca83529fe8536c0f0e
+SUMMARY: BEO: fixed smooth inflow becomes non-UI kinetic outflow under finite-shell original kernels via exact spatial time change.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: boundary_injected_receiver_comparison_20261026b.md
+SOURCE_HASH: c85df0642ed058a45906b2a71765e3a69a15123d
+SUMMARY: BIR: scalar near-extremum exclusion using original boundary injection under a common bounded reversible reference.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: boundary_injected_receiver_fresh_audit_20261026b.md
+SOURCE_HASH: 7a9209031fd6283d09ffdd5693579aaa121af2bf
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: common_reference_receiver_boundary_20261026b.md
+SOURCE_HASH: 482cf8a28e1b21b32db8350eedbc4e08a5d545f5
+SUMMARY: CRB: generic receiver outflow domination under a common bounded detailed-balance weight.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: common_reference_receiver_boundary_audit_20261026b.md
+SOURCE_HASH: 4986952f06eee655e5f8797b04cc03ac98caa93e
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: directional_actual_clock_lift_20261026b.md
+SOURCE_HASH: eff2877b0b1c1c73ee39f21ab05154cd90128273
+SUMMARY: DAC: exact directional clock retrofit of existing SCI original laws; each inserted diffusion has rank one.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: dynamic_receiving_adjoint_tube_20261026b.md
+SOURCE_HASH: 88296a5a7feb82b2d4088ddafba440b3f40e3957
+SUMMARY: Dynamic receiver adjoint identity with retained boundary outflow and failure of uniform short-time adjoint freezing.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: factorized_same_time_phase_comparison_20261026b.md
+SOURCE_HASH: 781805bedd117e81857393efba2bfd1c3d9665e7
+SUMMARY: Factorized-kernel same-physical-time bounded phase metric and Gaussian-smoothed comparison; extra factorization premise.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: full_clock_hessian_color_freezing_20261026b.md
+SOURCE_HASH: c46df761cc32250de463f1af658eb5b6fb5b251c
+SUMMARY: HCF: same-prior Hessian and full negative diffusion color replacement with C sqrt(H T E) original-energy cost.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: full_clock_hessian_color_freezing_audit_20261026b.md
+SOURCE_HASH: 655c79c64bbe74197b9dd23a3c45c5936bca2ecb
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: full_clock_rectangular_integrability_20261026b.md
+SOURCE_HASH: 3b9cdfb5cf04369e3b80fd7aeaffe8ab4d038c30
+SUMMARY: Uniform full-clock current integrability away from zero copied horizon. Inspect precise hypotheses and current audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: original_kinetic_tube_tracking_20261026b.md
+SOURCE_HASH: fc8cdb3b88e3de1a34f841b07911b495e26d59a6
+SUMMARY: KTT: original-law all-dimensional phase tube tracking, fixed-window mass exp[-C l^(-sigma/(1+sigma))] and O(delta) common receiving deficits.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: original_kinetic_tube_tracking_independent_audit_20261026b.md
+SOURCE_HASH: df3c369d41b1908ca5d5beaa7e101cef59c5b169
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: passive_prior_reveal_and_rare_label_obstruction_20261026b.md
+SOURCE_HASH: 57cad926d0acf974afcc4c07507145009b4c018c
+SUMMARY: Revealing a mixture is not a passive-first-variation bound. Inspect precise hypotheses and current audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: quantified_temporal_degree_gap_20261026b.md
+SOURCE_HASH: fa3aba1e79f42a17bce8397881e862af20f6e7fc
+SUMMARY: Finite temporal-degree diagnostic with corrected realized-skeleton jump-time treatment.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: quantified_temporal_degree_gap_independent_audit_20261026b.md
+SOURCE_HASH: f16f3d5c2af057886662abacc32b9e009c84765f
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: quantile_assignment_policy_20261026b.json
+SOURCE_HASH: fad224e849da34799b202c348a6b018581034efa
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: quantile_assignment_policy_20261026b.py
+SOURCE_HASH: a820642eabc495591c758ed3de1e232552ec10da
+SUMMARY: Reproducible numerical diagnostic/certification program; read its actual scope and associated recorded outputs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: quantile_capture_budget_comparison_20261026b.md
+SOURCE_HASH: 004495538d73af8a2d9c3c2fe6f4464d56b08c13
+SUMMARY: Exact algebraic criterion comparing WRC mismatch gain against surrendered common-capture budget.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: quantile_envelope_profile_comparison_20261026b.json
+SOURCE_HASH: c4b2264f56df0c046bc03687f3a6dabe091da0c2
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: quantile_envelope_profile_comparison_20261026b.py
+SOURCE_HASH: e7fcd5e768fb6deeda5d74ad5cfe54f1350aace7
+SUMMARY: Reproducible numerical diagnostic/certification program; read its actual scope and associated recorded outputs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: receiving_adjoint_boundary_audit_20261026b.md
+SOURCE_HASH: 289ee514c872ead4e2bee0d72f303fdd6e6b80ba
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: solution_colored_receiver_energy_overlap_20261026b.md
+SOURCE_HASH: 652ba9c5c4856747a6d84ae367a355a26d606b49
+SUMMARY: Paid receiver energy and a two-population overlap reduction. Inspect precise hypotheses and current audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: square_root_leverage_current_20261026b.md
+SOURCE_HASH: 5792e92d0f6dd3fe02f0cc4a0b5f87058ac9a990
+SUMMARY: SLC: absolute martingale-color current payment C sqrt(H T E), preserving the entire negative diffusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: square_root_leverage_current_audit_20261026b.md
+SOURCE_HASH: 300d701a4bd631144d3cd65708b23131dde45a6e
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: stable_kinetic_covariance_inverse_moments_20261026b.md
+SOURCE_HASH: 7f24f574abc657cc00cd179d038bf82a651df40f
+SUMMARY: SCM: finite-frame proof of all inverse moments and stretched-exponential lower-eigenvalue tail for copied directional covariance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: stable_kinetic_covariance_parent_audit_20261026b.md
+SOURCE_HASH: 004e82589a25503bef30a90f676ec9623f408559
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: stationary_receiver_separator_source_cost_20261026b.md
+SOURCE_HASH: 6d5469ef8e6bafa18d6e51305128831bd38c18b1
+SUMMARY: Stationary colors separating the concentrated receiver pay a large source. Inspect precise hypotheses and current audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: supergeometric_flatness_20261026b_flatness.md
+SOURCE_HASH: d7d4a839e2055e64108eedf160d16ddecf308887
+SUMMARY: Extra-premise velocity flatness gives epsilon loglog derivative loss; original-target compactness remains unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: supergeometric_flatness_parent_audit_20261026b.md
+SOURCE_HASH: 437d5588e0a259c158d175432f0d98da2a2cd43e
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: supergeometric_recursion_sharpness_20261026b_flatness.md
+SOURCE_HASH: 67bb7c398ebca6ca8c08173a4da4659de94f013b
+SUMMARY: Abstract recurrence sharpness only; not an actual PDE counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: transverse_boundary_exit_obstruction_20261026b.md
+SOURCE_HASH: 1043bc310dec00c45d6ecc27cb7b9cab72acbc10
+SUMMARY: TBO: prescribed transverse boundary version of the generic outflow obstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: transverse_boundary_exit_obstruction_audit_20261026b.md
+SOURCE_HASH: bc0db2fe6b27645f546f013d9ffff1b9b0881e93
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: two_phase_atom_passive_rectangle_20261026b.md
+SOURCE_HASH: f3a915c0ceb6a9ef3b01e841da7ea5dbfffa336f
+SUMMARY: TPA candidate: two general phase atoms, inverse-regression clock moment, and abstract tensor-covariance extension; inspect current audit status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unconditional_clock_entropy_balance_20261026b.md
+SOURCE_HASH: a356f8f9c32197264d407f4c106c30b1e9e71d20
+SUMMARY: UCE: exact finite-clock unconditional balance, coefficient-one mixture-defect freezing, and passive-first-variation residual.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unconditional_clock_entropy_focused_audit_20261026b.md
+SOURCE_HASH: 1323eb3f6adf255cfca9189f6cb687a7bfcb2408
+SUMMARY: Audit/reconstruction record; read the exact frozen candidate, provenance, verdict and scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_assignment_cycles_1p2_20261026b.json
+SOURCE_HASH: 3579f7915ad23564220a9a61cec79d3cda0287ec
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_assignment_cycles_20261026b.json
+SOURCE_HASH: dea6b671938fe062ff337b20b300023ba7435393
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_assignment_cycles_20261026b_product_q16.json
+SOURCE_HASH: 293b5da7fe92c716b5f3d0dfee98c9715c96cc3a
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_assignment_cycles_2_20261026b.json
+SOURCE_HASH: 92ae0dc6e8907a7cc7b905fb58096d08b8faa459
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_assignment_diagnostics_20261026b.md
+SOURCE_HASH: e216199f7f5fff76afd1d16b78b4db5393ce4574
+SUMMARY: Numerical policy ledger: representative gains withdrawn, product quadrature, single-angle certified sign, and WRC hybrid diagnostics.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_assignment_policy_20261026b.json
+SOURCE_HASH: 26caac744105aedc9ace9ff8c51ff75e83560bc5
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_assignment_policy_20261026b.py
+SOURCE_HASH: 2aa7fee476e6b462939ee4a344c94f43d088ffac
+SUMMARY: Reproducible numerical diagnostic/certification program; read its actual scope and associated recorded outputs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_product_policy_1p2_20261026b.json
+SOURCE_HASH: 682a07564307e4f4d372d10015f923fd922dbae9
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_product_policy_1p2_20261026b_product_q32.json
+SOURCE_HASH: b9c1a77c0279c70a8392e32426b712ef589d77cd
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_product_policy_1p2_20261026b_residual_adaptive.json
+SOURCE_HASH: 5dcb875af94e60060060755a2866896189ef1cb2
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_product_policy_20261026b.json
+SOURCE_HASH: 0184fe5ed1bd0e6632dfd7f0af8fd35185ba6a86
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_product_policy_20261026b_certificate_z5p75.json
+SOURCE_HASH: 57373ccd1861899668055ec7715e04864f267f00
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_product_policy_20261026b_product_q32.json
+SOURCE_HASH: 1707b45fae16730ee1a29095aa0e926c077cd899
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_product_policy_2_20261026b.json
+SOURCE_HASH: ef9296e6116fff1262e19c152e2236a71fbe59a2
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.
+
+FILE: unequal_mass_product_wide_2_20261026b.json
+SOURCE_HASH: 551f09e65d83799d53999e87c875eea8d9da8eb5
+SUMMARY: Material numerical input or recorded output from this window; classification and validation limits are in unequal_mass_assignment_diagnostics_20261026b.md.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only. No complete unrestricted Holder proof or target counterexample; exact surviving premises and obligations are in the file and checkpoint.
+READ_NEXT: Complete statement, proof, audit and cited source versions.

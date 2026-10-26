@@ -1,0 +1,43 @@
+{
+  "status": "Independent exact reproduction of the frozen one-point interval certificate",
+  "author": "/root/clock_hessian",
+  "command": "python assignment_cell_certificate_20261026b.py <unchanged temporary copy of unequal_mass_product_policy_20261026b.json> --z 5.75 --tolerance .01 --max-boxes 6000",
+  "reproduction_seconds": 53.7423671860015,
+  "every_nonmetadata_field_identical": true,
+  "field_equality": {
+    "status": true,
+    "z": true,
+    "precision_decimal_digits": true,
+    "exact_flow_constraints": true,
+    "initial_boxes": true,
+    "final_boxes": true,
+    "action_interval": true,
+    "transport_interval": true,
+    "generator_interval": true,
+    "strictly_negative": true,
+    "flow_denominator_floor": true,
+    "flows": true,
+    "limitations": true
+  },
+  "action_interval": [
+    "-1.86886442450981597721261704845311841373821993890",
+    "-1.81104056843509817787503305024747975119594308399"
+  ],
+  "transport_interval": [
+    "1.56666312601321995138046046607058300579260308807",
+    "1.56666312601321995138046046607058300579260331521"
+  ],
+  "generator_interval": [
+    "-0.302201298496596025832156582382535407945616850831",
+    "-0.244377442421878226494572584176896745403339768779"
+  ],
+  "coefficient_sum_exact_decimal": "1126.1947860354736154",
+  "total_mass_fraction": "1279/32",
+  "normalized_positive_exponent_remainder_bound": "0.0205027840",
+  "normalized_positive_exponent_upper_bound": "-0.223874658421878226494572584176896745403339768779",
+  "limitations": [
+    "Same arithmetic library and script, separately reviewed mathematical logic",
+    "One angular point, sigma=lambda=contrast=1",
+    "No global sign or PDE theorem"
+  ]
+}
