@@ -6374,3 +6374,143 @@ SOURCE_HASH: a4353b673e7a672b3fa41e034fe28a60eb19e7db
 SUMMARY: Audit/reconstruction record: exact frozen candidate, provenance, verdict and limitations are retained.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. Exact surviving premises are in the source and checkpoint.
 READ_NEXT: Complete statement, proof, frozen-source audit and cited dependencies.
+
+## 2026-10-26 second-window fourth milestone
+
+FILE: actual_branch_reveal_entropy_cancellation_20261026b.md
+SOURCE_HASH: ff2fead31637853bb4174fe3162352e4591fc8cf
+SUMMARY: Audited branchwise passive cancellation; the mixed reveal defect retains an order-T entropy boundary and remains unpaid.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: actual_branch_reveal_entropy_parent_audit_20261026b.md
+SOURCE_HASH: b58cb1fe628a880bbc044c63ff390604c3aa84eb
+SUMMARY: Separate audit/reconstruction: frozen source, provenance, verdict, and scope are recorded in the complete report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: actual_full_signed_passive_short_time_obstruction_20261026b.md
+SOURCE_HASH: 6fb2dcd7b4a8634f8bb3401a5e07a355ddc47cfb
+SUMMARY: Audited actual smooth short-time realization refutes energy/source-only full passive payment omitting initial information; family-dependent duration, not the near-extremal target.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: actual_full_signed_short_time_audit_20261026b.md
+SOURCE_HASH: 0b3c19dbd0ff1ff8bee3c74621aa519833e56d49
+SUMMARY: Separate audit/reconstruction: frozen source, provenance, verdict, and scope are recorded in the complete report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: all_mark_poisson_birth_color_audit_20261026b.md
+SOURCE_HASH: 87a713b1f0ba26589683e5863512b3b30b484933
+SUMMARY: Separate audit/reconstruction: frozen source, provenance, verdict, and scope are recorded in the complete report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: all_mark_poisson_birth_color_budget_20261026b.md
+SOURCE_HASH: 38a35ca10bfb3119edeacaa32f37ef83885c79f5
+SUMMARY: Audited exact stopped FN identity pays all original uniform marks by the sharp Poisson count envelope O(delta log(1/delta)/loglog(1/delta)); finite injection and receiver holes retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: all_mark_poisson_birth_color_budget_parent_audit_20261026b.md
+SOURCE_HASH: 72aa2a81adfcc2eb8f3a8bdb4ac77782888379cf
+SUMMARY: Separate audit/reconstruction: frozen source, provenance, verdict, and scope are recorded in the complete report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: all_mark_poisson_birth_count_audit_20261026b.md
+SOURCE_HASH: 05ec40f7829d692edebdc0ad0bc2e7d31b2502ef
+SUMMARY: Separate audit/reconstruction: frozen source, provenance, verdict, and scope are recorded in the complete report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: common_reset_projection_audit_20261026b.md
+SOURCE_HASH: 9160bc1634b56fb46264948131e7a985db81dfae
+SUMMARY: Separate audit/reconstruction: frozen source, provenance, verdict, and scope are recorded in the complete report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: common_reset_projection_information_20261026b.md
+SOURCE_HASH: cac50330aa0e5dde9b20661ea6492f761aabbe6f
+SUMMARY: A common uniform velocity reset projects branch information exactly to spacetime-position information; its mixing premise is the same projected overlap gap.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: concave_power_reset_energy_20261026b.md
+SOURCE_HASH: fab83c089f16c6950eca247eed7decfdac9ec80f
+SUMMARY: Analytic concave-power absorption rederives finite-control transfer, with explicit constants and actual controlled energy; not a new likelihood principle.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: factorial_genealogy_insertion_audit_20261026b.md
+SOURCE_HASH: 986cc2774e80d9d99b488c56e3bfcede52081415
+SUMMARY: Separate audit/reconstruction: frozen source, provenance, verdict, and scope are recorded in the complete report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: factorial_virtual_genealogy_color_budget_20261026b.md
+SOURCE_HASH: e7ac55a09674d58da7937fde3d382fe1270369c1
+SUMMARY: Candidate exact ordered-tag genealogy and factorial count budget permit growing generations subject to their survival/interface hypotheses; separate review underway, overlap absent.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: finite_graph_block_phase_observability_20261026b.md
+SOURCE_HASH: ded6329b35ed4e4ba3b86fa4ad1e9fe2c7b41497
+SUMMARY: Finite graph-block Gaussian comparison and two-block phase minorization, with exact color/transport/disclosure terms; no extension through all actual small intervals.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: finite_graph_block_phase_observability_audit_20261026b.md
+SOURCE_HASH: 79fe61d683bfd0ee6a164d2746eab1f725e16fd1
+SUMMARY: Separate audit/reconstruction: frozen source, provenance, verdict, and scope are recorded in the complete report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: full_activity_posterior_energy_independent_reconstruction_20261026b.md
+SOURCE_HASH: 88f1ce10ae342169d24c64d082cf6f80400c1de6
+SUMMARY: Separate audit/reconstruction: frozen source, provenance, verdict, and scope are recorded in the complete report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: immutable_initial_label_entropy_balance_20261026b.md
+SOURCE_HASH: 6f56dbe0f659a0255b67401345a3a03d3be2582a
+SUMMARY: Audited exact full-clock immutable-label entropy identity removes color/source/reset errors; a positive boundary production still needs an actual signed-current upper bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: immutable_initial_label_entropy_parent_audit_20261026b.md
+SOURCE_HASH: 434381808d06e46cf659ff8ccf71c5c4c9c4f17f
+SUMMARY: Separate audit/reconstruction: frozen source, provenance, verdict, and scope are recorded in the complete report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: operational_color_projection_audit_20261026b.md
+SOURCE_HASH: 68b1c379c24c5adc63ba267d42380dcf74fd3119
+SUMMARY: Separate audit/reconstruction: frozen source, provenance, verdict, and scope are recorded in the complete report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: operational_instantaneous_color_projection_20261026b.md
+SOURCE_HASH: 08a8c004c63292b294fd808adbe5d73bc279a10b
+SUMMARY: Audited weighted L2 prestate-memory defect and same-coefficient local weak equations; derivative errors/disjoint clocks do not meet a strong local Harnack theorem.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: original_markov_posterior_energy_20261026b.md
+SOURCE_HASH: 310aad6a29a8bbc1419fa1e9404291ff31287a80
+SUMMARY: Audited full outgoing posterior-energy inequality on one existing SCI Markov law, via finite undisclosed channels and same-law exhaustion; RV6 spatial overlap remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: original_markov_posterior_energy_parent_audit_20261026b.md
+SOURCE_HASH: 471e0b88cca053d9cde529d115f813817b73f661
+SUMMARY: Separate audit/reconstruction: frozen source, provenance, verdict, and scope are recorded in the complete report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+FILE: phase_markov_continuation_initial_information_20261026b.md
+SOURCE_HASH: fbc804e0e8d68145536c0f165b535daa0b0032b4
+SUMMARY: Actual phase-Markov SCI realization of existing RV1 information contraction, using one flag-independent global extension; no coarse-Gaussian monotonicity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
+READ_NEXT: Complete proof, cited inputs and frozen-source audit.

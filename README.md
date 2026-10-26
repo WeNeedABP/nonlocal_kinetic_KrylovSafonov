@@ -42,7 +42,17 @@ are now separately audited in every dimension: no current-clock cutoff charge
 remains, and actual local color/source errors cost C*sqrt(H*T*delta)+C*H*delta.
 The remaining term is the combined passive first variation and Gaussian insertion
 on the ACTUAL evolving prior. The [boundary-gap calculation](near_extremal_entropy_boundary_gap_20261026b.md)
-makes a necessary positive production estimate; its separate review is pending.
+makes an audited necessary positive production estimate. The
+[immutable initial-label balance](immutable_initial_label_entropy_balance_20261026b.md)
+removes every solution-color error from that identity. Revealing the initial
+branch leaves an order-T interaction defect; it does not pay the mixed current.
+
+The [original posterior-energy inequality](original_markov_posterior_energy_20261026b.md)
+now controls the full outgoing label energy on ONE existing SCI Markov law,
+including all small jumps. Its parent audit checks a finite-channel mixture
+argument and monotone exhaustion on unchanged posteriors. This resolves an
+earlier conditional interface in [relative variance](relative_variance.md),
+but still needs spatial overlap to force label mixing.
 
 The [two-phase-atom theorem](two_phase_atom_passive_rectangle_20261026b.md)
 has a uniform full-quadrant bound and separate audit. Its arbitrary-prior
@@ -62,6 +72,11 @@ This is an obstruction to a generic measure comparison, not to the target.
 The [autonomous receiver comparison](autonomous_receiver_spatial_overlap_20261026b.md)
 instead pays both receiving energies and proves projected occupation overlap,
 without a bounded invariant weight. Dependence on time and position remains open.
+The [all-mark Poisson budget](all_mark_poisson_birth_color_budget_20261026b.md),
+with two reviews, pays every virtual reset birth by
+O(delta log(1/delta)/loglog(1/delta)) as delta tends to zero.
+Repeated original-law launches therefore have stronger color budgets;
+their common spacetime occupation is still unproved.
 
 [Whole-remainder quantile coupling](whole_remainder_quantile_coupling_20261026b.md)
 improves the mismatch-tail coefficient for sigma>1 while preserving exact
@@ -93,6 +108,9 @@ still controls J+F, with F the unpaid microscopic receiving collision flux.
 The newer direct full-clock balance supersedes the earlier current-cutoff
 obligation; the individual SCI consistency parameter retains its original
 solution-dependent order.
+The [operational projection](operational_instantaneous_color_projection_20261026b.md)
+pays hidden-prestate memory errors in a weak local equation, but available
+local Harnack results do not cover its disjoint diffusion/transport clock.
 
 ## Parked approaches and limits
 

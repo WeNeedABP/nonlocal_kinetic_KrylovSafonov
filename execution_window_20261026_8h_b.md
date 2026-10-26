@@ -2,7 +2,7 @@
 
 Observed start: 2026-10-26T18:32:01Z.
 Fixed deadline: 2026-10-27T02:32:01Z.
-User timezone: Europe/Zurich; 19:32:01 to 03:32:01 next day.
+Runtime timezone: Etc/UTC. Optional Europe/Zurich conversion: 19:32:01 to 03:32:01 next day.
 Budget: 8 hours, including orientation. Explicit budget resolves stale four-hour wording.
 Mode: AUTO, active. Do not renew this deadline on resumption.
 Target: exact marked statement in launch_message.txt, retained in checkpoint.md.
@@ -22,3 +22,5 @@ No claim of active-compute duration or background continuation is made.
 - 2026-10-26T19:40:13Z: second milestone in preparation, 68m12s elapsed. Full-clock color/current payments, unconditional mixture defect and binary full-rectangle cancellation checked. Original source-record generic boundary UI obstruction checked. Research remains ACTIVE; no termination boundary. First milestone pushed as16b88082236b43a2a590d0d48b377422386ed369.
 
 - 2026-10-26T20:21:55Z: third active milestone, 109m54s elapsed. Direct full-clock and actual local-exit entropy identities audited; canonical full-signed frozen-prior bound refuted. Actual-evolution and receiver-overlap work continues. Second milestone fd75fe85fbf5c203129f60191dabef1c0dd238cf pushed and read back at19:50:36Z. Fixeddeadlineunchanged.
+
+- 2026-10-26T21:01:28Z: fourth active milestone in preparation, 149m27s elapsed. Original-law posterior full-jump dissipation and the sharper all-mark Poisson reset budget have written proofs and parent reviews. The target and spatial-observability gap remain open. Third milestone e7cb2e9ccca4afd72af835e40380bdc9407c4c4d was pushed and read back. A transient execution-environment failure around20:27 recovered immediately and did not end the window. Fixed deadline unchanged.
