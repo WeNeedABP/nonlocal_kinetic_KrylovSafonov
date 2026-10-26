@@ -29,3 +29,10 @@ results were not used as technical evidence.
 This refresh found no verified new input closing the unrestricted target.
 The research remains based on the exact in-repository auxiliary proofs
 and their explicitly unresolved premises.
+
+Later in this window, the primary HTML of 2610.13921v1, Sections1 and7,
+was opened in full. Its kinetic entropy argument uses continuous velocity
+diffusion and a chosen Gaussian covariance whose commutator yields a
+coercive matrix. This does not itself supply that coercivity for the
+stable graph's disjoint physical/noise clocks. The comparison was checked
+explicitly; no local theorem was imported into the nonlocal target.

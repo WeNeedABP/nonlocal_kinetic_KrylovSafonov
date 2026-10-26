@@ -5282,3 +5282,300 @@ SOURCE_HASH: a33a1d1dde7072f95112e77290c0865ff6e5b9e3
 SUMMARY: Complete separate SWO reconstruction; inspect frozen version and any later section amendment.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: No removal of the receiving tube collision term.
 READ_NEXT: Complete source and exact review scope.
+
+## Late 26 October 2026: audited interfaces and global obligations
+
+The unrestricted target remains OPEN. The exact late obligation map is
+late_research_obligation_map_20261026.md. These are auxiliary proofs,
+scoped obstructions, or finite diagnostics; none is a full-target audit.
+Source hashes below freeze the actual saved bytes. Separate audits remain
+LLM reconstructions, not formal or external expert verification.
+
+FILE: actual_holder_contact_20261026.md
+SOURCE_HASH: 8722b80e982a3512edae778e9dc0968d0c35c42e
+SUMMARY: Actual doubled spatial contact and the small exponent transport factor.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: actual_holder_contact_fresh_audit_20261026.md
+SOURCE_HASH: e88d8e7ca73ee45da4fab27895fb0e426bfea672
+SUMMARY: Fresh whole-file review of the actual doubled contact lemmas.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: cauchy_null_reset_transport_defect_20261026.md
+SOURCE_HASH: 73eadb520069248979c5b0efea6e7bcf2d981e66
+SUMMARY: The transport defect of an instantaneous Cauchy-null reset.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: cauchy_null_reset_transport_defect_independent_audit_20261026.md
+SOURCE_HASH: 9ca928482b030bb753f696e7fb37f4dfb33d61a4
+SUMMARY: Independent audit of the instantaneous Cauchy-null transport defect.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: colored_duhamel_quotient_obstruction_20261026.md
+SOURCE_HASH: f037d2a37d6ab4816468b5bd2e85b6681d9b9f09
+SUMMARY: Colored Duhamel identity and a uniform-Fourier posterior-loss obstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: evenized_solution_color_transform_20261026.md
+SOURCE_HASH: 5dc89bc0695f0fa4c17f3b6734b149e3acc873c1
+SUMMARY: An evenized solution-color transform with original-energy path-law cost.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: evenized_solution_color_transform_audit_20261026.md
+SOURCE_HASH: ec5b8f0b162643b7924f6a5dd2532e065c559558
+SUMMARY: Whole-file audit of the evenized solution-color transform.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: evenized_solution_color_transform_parent_review_20261026.md
+SOURCE_HASH: 56afd92d7c13c6c54d376ec47a8c571ae02c48ab
+SUMMARY: Complete parent review of the evenized solution-color transform.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: fast_flight_homogeneous_cost_constraint_20261026.md
+SOURCE_HASH: 61e8b44521c5aa54e25304dd850e405a3310dfbc
+SUMMARY: A fast-flight constraint on alpha-dependent projective wells.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: fast_flight_homogeneous_cost_constraint_independent_audit_20261026.md
+SOURCE_HASH: 704d511007874c90a63c5b4a2805e5b3fb1befd5
+SUMMARY: Independent audit of the fast-flight homogeneous-cost constraint.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: finite_annulus_assignment_coupling_20261026.md
+SOURCE_HASH: 76cf30db3215fea7745df9d76b7876bd8dc1a6c4
+SUMMARY: Exact finite-annulus assignment couplings.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: interior_entropy_receiving_flux_snapshot_20261026.md
+SOURCE_HASH: e1cbb1c4354de176c264a0a33d173031c0b7902b
+SUMMARY: Interior entropy dissipation does not by itself pay the receiving flux.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: interior_entropy_receiving_flux_snapshot_audit_20261026.md
+SOURCE_HASH: d9ba2b697170c5da25655b886a7ab61080531164
+SUMMARY: Independent audit of the interior entropy snapshot diagnostic.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: kolmogorov_coupling_primary_check_20261026.md
+SOURCE_HASH: b0b03b61af6d2b4a772a2ecea08668bb2de8f33d
+SUMMARY: Primary-source check: successful co-adapted coupling is not excluded.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: late_auxiliary_parent_reconstruction_20261026.md
+SOURCE_HASH: 55b29883d58266125bf8a78b9f2b8bd9db477816
+SUMMARY: Parent reconstruction of late auxiliary interfaces.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: late_research_obligation_map_20261026.md
+SOURCE_HASH: 7b2c3957ae72fa36a3ed9b8fc5fa985590c501a3
+SUMMARY: Late-window obligation map and the next executable step.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: linear_logarithmic_gate_cross_current_20261026.md
+SOURCE_HASH: 2fbeee367c9cc2e30d52fde5e7f9ac8118a832ac
+SUMMARY: A linear-logarithmic payment for the velocity-gate jump cross current.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: linear_logarithmic_gate_cross_current_coauthor_check_20261026.md
+SOURCE_HASH: dbd48b78f7de4c12c297f1251a3c8fe19f66892a
+SUMMARY: Coauthor verification of the linear-logarithmic jump-current bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: linear_logarithmic_gate_cross_current_fresh_audit_20261026.md
+SOURCE_HASH: 98c71d63af60ccfdf9de769117410bed7874a0dd
+SUMMARY: Fresh whole-file review of the linear-logarithmic gate cross current.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: noise_occupation_relative_entropy_bridge_20261026.md
+SOURCE_HASH: 782e51dba195d6c51f2967ebd54f087d2804187f
+SUMMARY: All small-clock noise occupation has the same spatial entropy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: noise_occupation_relative_entropy_bridge_audit_20261026.md
+SOURCE_HASH: 670a8fb7dbbf54246c9aab983e169fe037b53e83
+SUMMARY: Whole-file audit of the all-small-clock relative-entropy bridge.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: noise_occupation_relative_entropy_parent_review_20261026.md
+SOURCE_HASH: 0789abc0ec27d33d840cb1f1ad19ff4d56818e52
+SUMMARY: Complete parent review of the all-clock relative-entropy bridge.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: projective_capture_probe_results_20261026.md
+SOURCE_HASH: 6c67184487aef8e85a9b0ec140ce53a0b94a0336
+SUMMARY: Finite projective-profile search: no contracting candidate found.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: projective_capture_profile_probe_20261026.json
+SOURCE_HASH: d3059ddb6165716a22bef1b387f8eccbbf6b9452
+SUMMARY: Recorded finite floating-point projective-policy diagnostic.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No rigorous continuum sign, global optimum, or target counterexample follows.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: projective_capture_profile_probe_20261026.py
+SOURCE_HASH: 547976f1a7a14fa3ebf0ecae7b78d30d5781178d
+SUMMARY: Reproducible finite projective-profile diagnostic source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Finite basis, quadrature, grid and policy iteration; numerical results require separate continuum certification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: projective_cyclic_floor_probe_20261026.json
+SOURCE_HASH: bec20f310f8cbea3233e56e2d4f04a97ea22a273
+SUMMARY: Recorded finite floating-point projective-policy diagnostic.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No rigorous continuum sign, global optimum, or target counterexample follows.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: projective_cyclic_floor_probe_20261026.py
+SOURCE_HASH: e8af03eb161bb1900ff28bb53b63a27a303f945c
+SUMMARY: Reproducible finite projective-profile diagnostic source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Finite basis, quadrature, grid and policy iteration; numerical results require separate continuum certification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: projective_exact_overlap_corrected_probe_20261026.json
+SOURCE_HASH: b3e3c9bf56a1223ebdc3a8ff0bc1772bc478316a
+SUMMARY: Recorded finite floating-point projective-policy diagnostic.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No rigorous continuum sign, global optimum, or target counterexample follows.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: projective_exact_overlap_corrected_probe_20261026.md
+SOURCE_HASH: 2375f0f401d7f94b696ec189f367c9deab92360d
+SUMMARY: One strengthened finite KP6 profile diagnostic.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: projective_exact_overlap_corrected_probe_20261026.py
+SOURCE_HASH: 18c40b52e9e1c7fda7f1ec0e90c59af48608f4ec
+SUMMARY: Reproducible finite projective-profile diagnostic source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Finite basis, quadrature, grid and policy iteration; numerical results require separate continuum certification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: projective_refined_capture_probe_20261026.json
+SOURCE_HASH: 2510431f856d6942c8ea73926e95290eedbafe18
+SUMMARY: Recorded finite floating-point projective-policy diagnostic.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No rigorous continuum sign, global optimum, or target counterexample follows.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: projective_refined_capture_probe_20261026.py
+SOURCE_HASH: 9c62fb1b33b983de15a2d2f01cc0a8f92bf6898a
+SUMMARY: Reproducible finite projective-profile diagnostic source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Finite basis, quadrature, grid and policy iteration; numerical results require separate continuum certification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: projective_wide_profile_probe_20261026.json
+SOURCE_HASH: 3a024b42481409ac76498f4b348406595cd780ba
+SUMMARY: Recorded finite floating-point projective-policy diagnostic.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No rigorous continuum sign, global optimum, or target counterexample follows.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: projective_wide_profile_probe_20261026.py
+SOURCE_HASH: c74bef206ad9a602f33cd8b7d0b8412a4144cf8f
+SUMMARY: Reproducible finite projective-profile diagnostic source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Finite basis, quadrature, grid and policy iteration; numerical results require separate continuum certification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: receiving_cauchy_current_bound_20261026.md
+SOURCE_HASH: 495aca283630da8b5a669c26eb329614779c2e57
+SUMMARY: Integrating the receiving primitive before estimating its source current.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: receiving_cauchy_current_bound_audit_20261026.md
+SOURCE_HASH: e0f31710032c64126317f274ab53ca2d68b49086
+SUMMARY: Independent reconstruction of the receiving-integrated source-current bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: refined_symmetric_floor_coupling_20261026.md
+SOURCE_HASH: 24904d8a6770c9ced41b4425b36d7136c38d8844
+SUMMARY: A symmetric two-channel coupling of the common stable floor.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: refined_symmetric_floor_coupling_audit_20261026.md
+SOURCE_HASH: 04f5ae65069c7ade8b123a9ce45873e245db2171
+SUMMARY: Separate reconstruction of the reconciled common-floor algebra.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: source_refresh_20261026.md
+SOURCE_HASH: 82b2db0ce21c53a91507cec96b3ed3a66f04639f
+SUMMARY: Targeted primary-source refresh during the active window.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: transverse_clock_color_sampling_20261026.md
+SOURCE_HASH: db7ed3f1089b2f19737af468ee50e220288c6c6e
+SUMMARY: Uniform sampling of actual source colors by a transverse crossing clock.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: transverse_clock_color_sampling_independent_audit_20261026.md
+SOURCE_HASH: 973f61b9e16a1de441662b9b75739f8866062c2f
+SUMMARY: Independent audit of transverse-clock source-color sampling.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: transverse_pair_entropy_freezing_20261026.md
+SOURCE_HASH: bdefae8006082c64d0df2360a08298eb67d624e7
+SUMMARY: Width-uniform freezing of endpoint colors on a transverse original tube.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: transverse_pair_entropy_freezing_independent_audit_20261026.md
+SOURCE_HASH: 2bfed133ad981bb3832ea977cd2ed560e82633d2
+SUMMARY: Independent audit of width-uniform transverse entropy freezing.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: transverse_strip_occupation_upper_20261026.md
+SOURCE_HASH: 3a66307e5cc5bd112211ff340f588a51b1ae3d6c
+SUMMARY: A transverse original near-meeting record has mass comparable to its width.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: transverse_strip_occupation_upper_audit_20261026.md
+SOURCE_HASH: 04b96d5270260307c7adfdf82e52f19c1576e2da
+SUMMARY: Independent audit of the transverse original strip estimate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: velocity_dominant_capture_barrier_20261026.md
+SOURCE_HASH: 696f29855ce355822144db395fcabe466c2f6e41
+SUMMARY: A strictly decreasing original-coupling barrier in the velocity-dominant cone.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete statement, hypotheses, retained terms and separate audit before using this auxiliary claim.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: velocity_dominant_capture_barrier_audit_20261026.md
+SOURCE_HASH: a9fd9e6feb201c7aa8fb78c0b0cfda38cd6ec61e
+SUMMARY: Independent audit of the velocity-dominant original capture barrier.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+
+FILE: weighted_spatial_occupation_translation_audit_20261026.md
+SOURCE_HASH: 6a681c5ecabb8f435f7b543ce68208dcb155813b
+SUMMARY: Independent reconstruction of the weighted occupation estimate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
+READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
+

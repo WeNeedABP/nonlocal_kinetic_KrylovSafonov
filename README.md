@@ -59,24 +59,38 @@ amplitude power sigma/(1+sigma). The [finite-grid certificate](kinetic_bellman_e
 rigorously brackets one specified coarse optimum between 0.49905276131305
 and 0.51035031609384; this is not a continuum conclusion.
 
+The [transverse clock estimates](transverse_clock_color_sampling_20261026.md)
+and [gate cross-current bound](linear_logarithmic_gate_cross_current_20261026.md)
+now give source-color freezing error C delta log(e/delta), uniformly in
+normalized tube width. [Receiving averaging](receiving_cauchy_current_bound_20261026.md)
+sharpens the paid remainder but retains the receiving collision flux.
+The [velocity-dominated barrier](velocity_dominant_capture_barrier_20261026.md)
+gives strict scalar contraction inside its stated cone, with original
+marginals; the position-dominated extension is open.
+
 ## Bottleneck and next executable action
 
 Bound the signed spatial action of the SAME original observation measure.
-The [pure spatial current](spatial_color_continuity_current_20261026.md)
-pays its intrinsic label/velocity fluctuation; mean-velocity/color
-covariance remains. The [clock color replacement](solution_color_clock_bridge_20261026.md)
-and [interpolation current](solution_color_interpolation_current_20261026.md)
-have Gamma-paid errors, but retain a coefficient/color Hessian term and
-a q-dependent current prior. Their separate audit states these limits.
-The [actual clock lift](actual_graph_completed_clock_lift_20261026.md) and
-[global color](global_solution_color_clock_20261026.md) now account for the
-original law and its Gamma-paid seams. The [amplitude-averaged injection bound](amplitude_averaged_vertical_injection_20261026.md)
-pays a specified clock correction, and the [complete finite-clock balance](finite_clock_colored_entropy_balance_20261026.md)
-is separately audited. The next action is to control its surviving
-coefficient/color term over physical time, with actual exits and cutoff
-limits retained. [Tube flux](fixed_window_tube_collision_flux_20261026.md)
-and [weighted contacts](weighted_fiber_contact_transfer_20261026.md) give
-alternative exact formulations of the missing estimate.
+The [solution-weighted identity](solution_weighted_random_occupation_20261026.md)
+controls J+F, where F is the full interior receiving collision flux.
+Source-color freezing is now paid; F is not. The next analytic action is
+to pair that exact flux with the transverse entropy identity, retaining
+microscopic jumps and the interior source. The
+[complete finite-clock balance](finite_clock_colored_entropy_balance_20261026.md)
+alternatively retains a coefficient/color Hessian term, actual exits and
+cutoff obligations. [Noise entropy equivalence](noise_occupation_relative_entropy_bridge_20261026.md)
+and the [evenized color transform](evenized_solution_color_transform_20261026.md)
+are audited interfaces, not closures.
+
+A separate concrete coupling action is the
+[finite-annulus assignment formulation](finite_annulus_assignment_coupling_20261026.md),
+with exact marginals and explicit within-bin errors. A global angular
+sign and the PDE comparison remain open. Symmetric and arithmetic-cycle
+controls were already KP6/KP13; [reconciliation](refined_symmetric_floor_coupling_20261026.md)
+preserves that attribution and KP14's parked searches. The
+[actual contact analysis](actual_holder_contact_20261026.md) and
+[fast-flight constraint](fast_flight_homogeneous_cost_constraint_20261026.md)
+identify precise limits of two proposed global extensions.
 
 ## Parked routes and limits
 
