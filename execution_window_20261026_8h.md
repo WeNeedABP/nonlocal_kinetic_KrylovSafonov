@@ -78,3 +78,17 @@ This log will record verified commits and the actual final boundary.
   MILP was stopped after667.59seconds when that stronger result was obtained.
   Time-dependent source-driven refinement and analytic bridge work continue.
   No full-target resolution or execution boundary has occurred.
+
+- 13:16:45Z–about13:17Z: milestone4 tree, commit, non-force update and
+  readback completed. Main is `5b7c5aadbea26dee52dc7be37ce01a59765a4a51`,
+  tree `6709142a73af9aded6b8e6490ef71fcce63dddef`. There were191 changed/new
+  files; all908 untouched prior entries were checked identical; the complete
+  tree has1099 entries. This snapshot predates LON/LCO and later clock-color
+  and spatial-current notes, which are being preserved in the next milestone.
+
+- 13:49:49Z: actual clock observation, elapsed4h27m19s. Scalar LON/LCO now
+  have separate complete auxiliary audits and improve the original observation
+  mass to c*l without source likelihood loss. OCS and SCC have separate
+  audits. SCB/SIC current-color errors have been independently reconstructed
+  and reviewed. Full target remains unresolved; actual clock-lift and global
+  seam accounting are active. The fixed deadline remains17:22:30Z.

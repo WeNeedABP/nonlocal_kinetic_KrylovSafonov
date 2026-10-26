@@ -104,3 +104,33 @@ negative contact transport at the actual source position. Dividing a
 spatial primitive by its width or differentiating its expectation would
 require a further estimate. Both this trace step and the preceding
 dual-face extension remain genuine mathematical obligations.
+
+## A5. Separate backward-convention version review
+
+Additional frozen source reviewed: ASL blob
+`6573661bcf8d80b1d696c9c53fa9f27a97c617c2`. Verdict:
+**NO_GAP_FOUND for the added backward conditional estimate.** The
+earlier forward calculation and its scope above are preserved.
+
+The source now explicitly avoids importing the contact inequality by
+time reflection. For the original physical PDE, actual backward paths
+have generator L_K-T, and the test balance is
+
+    E integral T_V I=I_0-E I_tau+E integral L_K I.
+
+Thus convexity alone has the wrong sign for an upper bound. The added
+argument instead uses 0<=E_VV<=p_+-p_- and bounded E,E_V on a fixed
+velocity interval. Choosing E_ext=chi(V)E with a fixed nonnegative
+smooth cutoff gives bounded height and bounded second velocity
+derivatives, while preserving the admitted test near alive velocities.
+Centered second differences and the stable upper bound then imply
+
+    |L_K integral_a^X E_ext dy|<=C|X-a|.
+
+The extension remains nonnegative, including at an exit jump, so
+I_tau>=0 is available in this backward formula. This proves the stated
+structural upper bound and the separately charged finite-added-jump
+version. The repair is substantive bookkeeping: the backward statement
+uses an upper curvature bound, whereas the original abstract forward
+statement used a favorable collision sign. Neither version proves the
+missing genuine-contact inequality on dual atoms.

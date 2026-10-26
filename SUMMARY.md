@@ -9,7 +9,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: c4c4cc5bc67b0fd41805e9e75755cf6ad68a716b
+SOURCE_HASH: 17dafe15ecd59642a4972832fc7ec9b016dbc932
 SUMMARY: Exact target, fixed8h window, current audited results and remaining same-record spatial comparison. Numerical evidence is finite-stencil only; no complete candidate.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve the source hypotheses, conditional inputs and review scope. Full target remains unresolved.
 READ_NEXT: Complete statement/proof or numerical manifest, named audit, and current checkpoint obligation.
@@ -394,7 +394,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: 70788d97c1eda4526b137781df4c737c195a493f
+SOURCE_HASH: e107aebc53aeecfbeb368ce87e356e166bcc5782
 SUMMARY: Established overview: unrestricted target unresolved. Strongest finite controlled protocol is RCA+SOR; RCS gives a uniform clock and original-occupation domination. Microscopic tube flux and contact transport remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve the source hypotheses, conditional inputs and review scope. Full target remains unresolved.
 READ_NEXT: Complete statement/proof or numerical manifest, named audit, and current checkpoint obligation.
@@ -4404,7 +4404,7 @@ READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 
 FILE: execution_window_20261026_8h.md
-SOURCE_HASH: 5273933681d8c51b430f57c5ba8e4925b77b3776
+SOURCE_HASH: 8acae8079d172f34d6626acd029b3315b5fc5ca3
 SUMMARY: Observed start09:22:30Z and fixed deadline17:22:30Z; actual research and verified push milestones. Active run; no claim of full8h elapsed.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve the source hypotheses, conditional inputs and review scope. Full target remains unresolved.
 READ_NEXT: Complete statement/proof or numerical manifest, named audit, and current checkpoint obligation.
@@ -4792,7 +4792,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional in
 READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
 
 FILE: actual_source_legendre_entropy_audit_20261026.md
-SOURCE_HASH: dcc10e1431bb076ed234825d7ead67242d9ef0db
+SOURCE_HASH: c0fb291d0608a9909989e452c2f0915c7930c632
 SUMMARY: Scoped independent review with exact frozen source versions and explicit fragile-step reconstruction. Consult the report for its verdict and version limits; no full-target certification is implied.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
 READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
@@ -4922,3 +4922,135 @@ SOURCE_HASH: 407f2226585144df2cc79dca9a6e5f1877838073
 SUMMARY: Conditional moving-fiber extension of the stationary d1 crossing estimate. Required temporal variation of a spatial fiber primitive is isolated by an exact entropy identity; rough receiving collision current remains unpaid.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
 READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: complementary_actual_interval_probe_20261026.md
+SOURCE_HASH: cccaf3d012be155d59b32ced131b99a5415249a7
+SUMMARY: CAI exact conditional complementary-envelope interval calculation cancels original Lf and projected source terms.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Dual-face flux and unsigned envelope-width terms remain; not a general envelope impossibility theorem.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: current_jump_variance_scale_obstruction_20261026.md
+SOURCE_HASH: a426105d5c2071d284d06d7a4bd8ff769e96628a
+SUMMARY: CJV self-checked: one logperiodic odd tail map gives a fixed-start heat-interpolation variance loss at every geometric scale.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Blocks a fixed-start-prior shortcut; not an actual accumulated positive-time or target counterexample.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: global_solution_color_clock_20261026.md
+SOURCE_HASH: c899cd0764ae0305ac26064ef22319db8f578479
+SUMMARY: GSC audited exact global disclosure/interpolation Gamma decomposition; the nonanticipating seam compensator cancels physical PDE drift.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Future-clock-conditioned entropy still needs inserted-point correction.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: legendre_interval_flux_audit_20261026.md
+SOURCE_HASH: a0b87f8df9980935fb6ea3c916d093a42b3e289d
+SUMMARY: Separate complete auxiliary review of the correspondingly named source; inspect the frozen hash and detailed verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the reviewed source and its explicit premises, not the unrestricted target.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: linear_common_observation_20261026.md
+SOURCE_HASH: 8db3f925876f50a5b2fa577e886c017cff45bb2d
+SUMMARY: LCO: full-class original scalar common-jump record has mass at least c*l and both complete fiber deficits at most delta. Separate complete audit finds no gap.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This is a lower record; spatial upper comparison remains open.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: linear_common_observation_audit_20261026.md
+SOURCE_HASH: 1e740af349dfd6a7d932f0ab4e1b3c61a6cab34a
+SUMMARY: Separate complete auxiliary review of the correspondingly named source; inspect the frozen hash and detailed verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the reviewed source and its explicit premises, not the unrestricted target.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: linear_original_nearmeeting_20261026.md
+SOURCE_HASH: 389d23913cf2931e80ebce1fe79250ed45a313ee
+SUMMARY: LON: original scalar pair near-meeting occupation is at least c*l, at fixed preliminary likelihood cost. Finite residual exclusion improves to delta>=c/(1+R). Separate complete audit finds no gap.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full infinite-residual comparison still needs probe control.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: linear_original_nearmeeting_audit_20261026.md
+SOURCE_HASH: 49d48ccb2e14e63dcdcf1cd46eb7baefc37ed7a8
+SUMMARY: Separate complete auxiliary review of the correspondingly named source; inspect the frozen hash and detailed verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the reviewed source and its explicit premises, not the unrestricted target.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: original_color_spatial_smoothing_20261026.md
+SOURCE_HASH: ca2f405f463a79a1a3baffe4ecb7025e8e4f5184
+SUMMARY: OCS: same-clock original close coupling forces Gaussian spatial information loss J_x(l)>=c*l-C*delta. Audited own-exit continuation and cemetery conventions.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No upper bound for J_x(l) has been proved.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: original_color_spatial_smoothing_audit_20261026.md
+SOURCE_HASH: c0fb061441f0718e0058181524532246a2fc875e
+SUMMARY: Separate complete auxiliary review of the correspondingly named source; inspect the frozen hash and detailed verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the reviewed source and its explicit premises, not the unrestricted target.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: pair_entropy_crossing_probe_20261026.md
+SOURCE_HASH: 6319f99ce6dc295f32bbd574513d864d98516be5
+SUMMARY: Corrected self-checked endpoint-color-dependent tube entropy calculation; signed freezing has O(delta) error and reduces a local cycle class to scalar entropies.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent review pending; no claim that all crossing cycles fail.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: parabolic_fiber_independent_audit_20261026.md
+SOURCE_HASH: 411a7d380999446588d2c7b9b9105d91592b4761
+SUMMARY: Separate complete auxiliary review of the correspondingly named source; inspect the frozen hash and detailed verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the reviewed source and its explicit premises, not the unrestricted target.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: parabolic_fiber_independent_probe_20261026.md
+SOURCE_HASH: 0a81cf418337b0bc3bfbbef7b3e65759ae383f4e
+SUMMARY: PFI audited homogeneous scalar-factor diagnostic: symmetric fractional energy dissipates despite arbitrary time/velocity scalar coefficients; bounded receiving entropy has controlled integrated variation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Kinetic transport commutator and fully jump-dependent coefficients are outside the positive result.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: solution_color_clock_bridge_20261026.md
+SOURCE_HASH: f1644c66d1232169415e58be1322de02b0316580
+SUMMARY: SCB: full future-clock/Palm leverage times bounded-q solution-color replacement is paid by C*Q^alpha*Gamma. Parent audit finds no gap.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Same current prior required; q-dependent location and large-q entropy joining are not removed.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: solution_color_clock_bridge_audit_20261026.md
+SOURCE_HASH: 00ba548a6159cce8f9e38599e02af91ac39b317e
+SUMMARY: Separate full SCB/SIC audit, NO_GAP_FOUND in their auxiliary scope; checks density kernel, seminorm, weak equations, signs and all-q current cost.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Shared conceptual discussion disclosed. No overlap or target verdict.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: solution_color_interpolation_current_20261026.md
+SOURCE_HASH: 957a5aada3964f428f389fce9cee75af0ec5a645
+SUMMARY: SIC: exact projected current for the terminal heat-martingale color. Cross-variation current absorbs into Fisher energy with all-q original Gamma cost. Parent audit finds no gap.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Coefficient/color Hessian covariance remains; global seams need separate accounting.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: spatial_color_continuity_current_20261026.md
+SOURCE_HASH: 0d690f820e8066b6467035ce38207542d83a888a
+SUMMARY: SCC: exact pure-spatial colored continuity identity; intrinsic current paid by C*l^(-1)*sqrt(H*delta). Separate audit finds no gap.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Mean-velocity/color covariance and exit contributions remain unpaid.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: spatial_color_continuity_current_audit_20261026.md
+SOURCE_HASH: 021640289525f7ddf128daf9c2fcbe87911e9938
+SUMMARY: Separate complete auxiliary review of the correspondingly named source; inspect the frozen hash and detailed verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Verdict is scoped to the reviewed source and its explicit premises, not the unrestricted target.
+READ_NEXT: Complete source, named dependencies, and exact audit scope.
+
+FILE: actual_graph_completed_clock_audit_20261026.md
+SOURCE_HASH: d1ad01f48a90c879e1bd54b7f7723425e823e02b
+SUMMARY: Separate full GCL/GSC reconstruction, NO_GAP_FOUND in auxiliary scope; checks marking, withholding endpoints, fixed-prestate convergence and exact color energy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Shared proposal provenance disclosed; velocity and solution-color conditioning filtrations differ.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: actual_graph_completed_clock_lift_20261026.md
+SOURCE_HASH: 9e69ce2157cc3677fbb8d8bc6279f5c324a11623
+SUMMARY: GCL audited actual single-coordinate SCI clock lift: exact Poisson marking, causal Brownian interpolation, conditional L2 convergence and projected two-clock diffusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Does not create a shared-clock iid coupling or ordinary simultaneous physical ellipticity.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: crossing_cycle_independent_probe_20261026.md
+SOURCE_HASH: 342ad1c21bdcef1f0a6d983ee971972def41e525
+SUMMARY: Independent crossing-cycle reconstruction with corrected signed freezing and delta-dependent C2 cost.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read exact scoped source; no target closure or general impossibility claim.
+READ_NEXT: Complete source and exact audit scope.
+
+FILE: pair_entropy_crossing_audit_20261026.md
+SOURCE_HASH: 73795c9f48b81a4de27878d7f72f87d26fa6e7fd
+SUMMARY: Separate whole PET reconstruction, NO_GAP_FOUND; includes signed freezing, adaptive BV weights, smooth strips and exact no-cancellation scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No estimate of the retained scalar collision flux.
+READ_NEXT: Complete source and exact audit scope.
