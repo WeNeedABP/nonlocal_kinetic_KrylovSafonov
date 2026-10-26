@@ -1,0 +1,4 @@
+{"event": "saved_incumbent", "utc": "2026-10-26T11:58:15.275729+00:00", "wall_seconds": 0.029149663001589943}
+{"event": "solver_start", "utc": "2026-10-26T11:58:15.276045+00:00", "wall_seconds": 0.029465229001289117}
+{"event": "solver_progress", "utc": "2026-10-26T11:58:15.283546+00:00", "wall_seconds": 0.036969955001040944, "solver_seconds": 0.0070841312408447266, "nodes": 0, "primal_lower_bound": 0.49905276131308385, "dual_upper_bound": null, "relative_gap": null}
+{"event": "solver_finished", "utc": "2026-10-26T11:58:15.295531+00:00", "wall_seconds": 0.048948607000056654}

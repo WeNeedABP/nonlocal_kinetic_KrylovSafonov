@@ -1,0 +1,26 @@
+{
+  "stem": "kinetic_radial_fixed_m6_c16_20261026_dynamic",
+  "fixed_profile_max_error": 0.0,
+  "selected_kernel_residual": 2.882694083439219e-13,
+  "canonical_kernel_residual": 2.882694083439219e-13,
+  "pucci_violation": 2.8824165276830627e-13,
+  "kernel_bounds": [
+    0.25,
+    4.0
+  ],
+  "solution_bounds": [
+    0.000335350130466483,
+    0.9996646498695335
+  ],
+  "maximum_kernel_time_variation": 3.75,
+  "fraction_kernel_entries_time_varying": 0.024327784891165175,
+  "initial_objective": 0.055328055262368836,
+  "final_objective": 0.2250190129287845,
+  "amplification": 4.066996605279751,
+  "time_series_report_error": 0.0,
+  "continuation_residual": 5.206945985491984e-14,
+  "continuation_initial_match": 0.0,
+  "continuation_end_time": 1.0,
+  "continuation_boundary_profile_error": 0.0,
+  "radius_spread": 0.0
+}

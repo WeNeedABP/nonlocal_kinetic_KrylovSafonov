@@ -2,7 +2,7 @@
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. No complete full-target proof or admissible counterexample exists.
 
-REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov; remote main last verified at d2c3fbdce07dc9d35a84ef22f3bf765f8d8325b1; GIT_SYNC COMMIT_AND_PUSH. Selected snapshot at /workspace/scratch/b4f8616e44ce/nonlocal_kinetic_KrylovSafonov, not a complete local git checkout. Preserve all unmaterialized files through base-tree commits and expected-head non-force updates. No pre-existing user work found. README.md is the established overview; SUMMARY.md is the source index.
+REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov; remote main last verified at e9c4a42d75d4d1f06f54bba22598444bfebdb0e1; GIT_SYNC COMMIT_AND_PUSH. Selected snapshot at /workspace/scratch/b4f8616e44ce/nonlocal_kinetic_KrylovSafonov, not a complete local git checkout. Preserve all unmaterialized files through base-tree commits and expected-head non-force updates. No pre-existing user work found. README.md is the established overview; SUMMARY.md is the source index.
 
 ## EXACT_TARGET
 
@@ -103,9 +103,15 @@ SRE (single_reset_entropy_transfer_20261025c.md, frozen f2782d2082174433c74d4e4f
 
 12. fixed_window_additive_crossing_20261026.md (ACF, frozen353c00d074207104a0c98cd6889cec545b47fb1b; separate audit e089308fe6a38a1e0c2649a8ac0e238ea1c6cf2e) proves a same-state transverse crossing comparison for additive kernels and finite-total-rate residuals. One shared additive field gives a pathwise clock/velocity coarea estimate; optional stopping and actual source energies pay both labels. Infinite-activity residual insertion remains open. residual_probe_observable_obstruction_20261026.md is a fixed-terminal low-energy deletion obstruction; it expressly does not exclude fixed-window first-crossing averages with interior continuation.
 
+13. linear_fiber_deficit_observation_20261026.md (LFD, frozen46e75c748cd18c5b2c2212a035d919add418e4b9; audit a95d477cfa57fea66133670b2e7503eb61fcc4d1) reserves a full uniform original receiving channel. Its exact first-event compensator gives complete fiber deficits A_l delta and delta on the same actual pre-observation measure. WFC consequently needs only B_l<=exp[bL+o(L)] with b<sigma/d. This is stronger input, not a proof of B_l.
+
+14. short_probe_residual_cost_20261026.md (SPR, frozen13ee6e8aff0c8fe5ef695632228688666473af9d; audit371127a7263c5ac2c694e92e86e20f4ddad591f6) reduces finite residual suppression to exp(R*l/c). original_nearmeeting_crossing_20261026.md (ONC, frozen3bd74faf7845296b431922abec7af44edb8de224; audit95b67d5b909827f5ad659d980d495c2a347fc91b) makes the final sources wholly original, uses original near-meeting mass m_l>=c*l^p, and obtains errors sqrt(m_l*delta). exact_terminal_scale_likelihood_20261026.md (ETS, frozencbe2ab10e3ab1d79317179ec960f8fec27ad59aa; audit28f4cf35de9ccf1e6fd08663130e2401c334128c) permits every p>d+sigma. In d=1 these give delta>=c_p(1+R)^(-p) for every p>1+sigma in the stated additive-plus-finite-residual setting. Unknown one-sided probe curvature prevents a uniform infinite-residual cutoff limit.
+
+15. kinetic_bellman_envelope_bound_20261026.md and kinetic_bellman_certificate_20261026.py give an exact-rational bracket for the fully specified dyadic finite stencil with fixed smooth data: 0.49905276131305<=J_*<=0.51035031609384. The independent certificate audit e8119e96c908b6d5bdd75082c0e69bf33dbb6eb3 reproduces every fraction and proves comparison barriers and an exact feasible witness. The exploratory global MILP stopped after this stronger bound was obtained; its loose dual is not used. Refined smooth-data and zero-data/bounded-source policy probes remain finite-model evidence, not continuum conclusions.
+
 ## ACTIVE_ROUTES_AND_NEXT_ACTION
 
-PRIMARY: bound the signed spatial action of the SAME fixed-window RCA+SOR observation (or the separately specified RCS retained record):
+PRIMARY: bound the signed spatial action of the SAME fixed-window RCA+LFD observation (or the separately specified RCS retained record):
 
     E_Q[1_success (f(S,X1,U)-f(S,X0,U))].
 
@@ -113,7 +119,7 @@ RCA+SOR provide a fixed positive LOWER bound as delta->0, common actual post-jum
 
 The active current calculation expresses the signed gap via collision flux inside the narrow space-time connector. Coarse velocity increments can be paid; the microscopic collision flux at interior tube positions is not yet controlled by endpoint actual-law energy. Another worker is sharpening the integrated velocity-contact estimate without replacing law-weighted flatness by uniform flatness. These are substantive new fronts, not established closures.
 
-ALTERNATIVE: source-specific COR2 clock variance / singular-current collision injection, preserving common microscopic origin. General BV or quantile shortcuts do not remove the concentration/current defect. The fresh independent spectral route now has actual restricted theorems and a checked filtering obstruction. A finite-grid time-dependent Pucci search is actively testing interior steepening; computed candidates and solver bounds are only floating-point finite-stencil evidence. Initial runs chiefly produce a stationary exterior-driven front, which is not a new continuum counterexample; smooth-data refinement is the next numerical test.
+ALTERNATIVE: source-specific COR2 clock variance / singular-current collision injection, preserving common microscopic origin. General BV or quantile shortcuts do not remove the concentration/current defect. The fresh independent spectral route now has actual restricted theorems and a checked filtering obstruction. The exact finite-grid Bellman bracket is rigorous for its stated stencil; exploratory refinement still needs a continuum argument. Current numerical work uses zero initial/exterior/inflow data and bounded free sources to distinguish source-driven steepening from inherited boundary fronts. Current analytic probes are an actual-path Legendre entropy identity, a parabolic extension of the stationary d1 crossing mechanism, and the remaining infinite-residual probe comparison.
 
 The exact PDE instantiation is supplied by SCI in the stated classical domain. The spatial estimate and its oscillation-to-Euclidean-Holder application remain to be completed. No full-target candidate or audit packet exists.
 

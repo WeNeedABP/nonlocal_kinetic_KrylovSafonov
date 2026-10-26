@@ -1,0 +1,17 @@
+{
+  "stem": "kinetic_global_fixed_m2_c16_run2_20261026_incumbent_0001",
+  "control_error": 0.0,
+  "objective": 0.4990527613130838,
+  "selected_kernel_residual": 1.84297022087776e-14,
+  "raw_selected_residual": 1.84297022087776e-14,
+  "canonical_raw_reconstruction_difference": 1.3322676295501878e-15,
+  "maximum_solution_repair": 5.551115123125783e-16,
+  "kernel_bounds": [
+    0.25,
+    4.0
+  ],
+  "solution_bounds": [
+    0.000335350130466483,
+    0.9996646498695335
+  ]
+}

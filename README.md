@@ -24,8 +24,10 @@ increment at two nearby positions, one physical clock and one receiving velocity
 [Reserved original-channel acceleration](reserved_channel_acceleration_20261026.md)
 now gives a pointwise likelihood bound and linear actual gap/energy transfer.
 [Shared original observation](shared_original_reset_observation_20261026.md)
-pays both post-jump labels directly. Their fixed-window lower comparison stays
-positive; the spatial upper comparison is still missing. Both have separate audits.
+pays both post-jump labels directly. The [full observation channel](linear_fiber_deficit_observation_20261026.md)
+also gives linear weighted deficits of complete velocity fibers. The fixed-window
+lower comparison stays positive; the spatial upper comparison is still missing.
+These statements have separate audits.
 
 A complementary [preselected uniform clock](randomized_clock_steering_20261026.md)
 gives polynomial proximity scales and explicit domination by original occupation
@@ -35,9 +37,13 @@ In d=1 the [tube identity](fixed_window_tube_collision_flux_20261026.md) leaves 
 microscopic collision flux at interior tube positions. The
 [weighted contact estimate](weighted_fiber_contact_transfer_20261026.md) instead
 needs a negative transport budget at selected velocities. Those inputs remain open.
-A [crossing sampler](fixed_window_additive_crossing_20261026.md) closes its comparison
-for additive kernels plus bounded-rate residuals, with a rate-dependent cost;
-it does not remove infinite-activity state dependence.
+A [crossing sampler](fixed_window_additive_crossing_20261026.md),
+[short-probe suppression](short_probe_residual_cost_20261026.md), and
+[original near-meetings](original_nearmeeting_crossing_20261026.md) give a polynomial
+near-extremum exclusion for additive kernels plus a residual of total rate R.
+In d=1 the threshold is c_p(1+R)^(-p) for every chosen p>1+sigma, by
+[exact terminal scales](exact_terminal_scale_likelihood_20261026.md).
+Infinite-activity state dependence still prevents the full comparison.
 
 The [ungated translation premise fails](reset_translation_20261026.md), and
 [shrinking-window positive-age variants also concentrate](reset_translation_positive_age_obstruction_20261026.md).
@@ -60,6 +66,11 @@ sharp spatial amplitude power sigma/(1+sigma), with arbitrary original kernels.
 The annular constant is independent of mode count. An
 [actual-solution commutator example](spatial_filter_commutator_20261026.md) prevents
 a direct pointwise bounded-source extension by spatial filtering.
+
+The [finite-grid Bellman certificate](kinetic_bellman_envelope_bound_20261026.md)
+has an independent exact-rational audit: the specified smooth-data coarse model
+has optimal adjacent spatial increment between 0.49905276131305 and
+0.51035031609384. This is a finite-model result, not a continuum estimate.
 
 New all-order proper-subclass theorems cover
 [quadratic energy coercivity](quadratic_form_holder_criterion_20261025c.md),

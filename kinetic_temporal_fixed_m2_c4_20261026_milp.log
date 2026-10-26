@@ -1,0 +1,61 @@
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e-03, 2e+00]
+  Cost   [1e+00, 1e+00]
+  Bound  [3e-04, 2e+00]
+  RHS    [2e+00, 2e+00]
+Assessing feasibility of MIP using primal feasibility and integrality tolerance of       1e-06
+Solution has               num          max          sum
+Col     infeasibilities      0            0            0
+Integer infeasibilities      0            0            0
+Row     infeasibilities      0            0            0
+Row     residuals            0            0            0
+Presolving model
+2898 rows, 1890 cols, 9552 nonzeros  0s
+2898 rows, 1890 cols, 9552 nonzeros  0s
+
+MIP start solution is feasible, objective value is -0.424847815329
+
+Solving MIP model with:
+   2898 rows
+   1890 cols (882 binary, 0 integer, 0 implied int., 1008 continuous)
+   9552 nonzeros
+MIP-Timing:       0.014 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -1              -0.4248478153    135.38%        0      0      0         0     0.0s
+         0       0         0   0.00%   -1              -0.4248478153    135.38%        0      0      3      1081     0.1s
+         0       0         0   0.00%   -0.9224655814   -0.4248478153    117.13%    10222   2690     64     16943     5.1s
+         0       0         0   0.00%   -0.9179062674   -0.4248478153    116.06%     9870   2207     64     26543    10.2s
+         0       0         0   0.00%   -0.917883621    -0.4248478153    116.05%    11193   2280    405     52102    16.8s
+         2       2         1   0.00%   -0.917883621    -0.4248478153    116.05%     9998    977    405    127608    45.0s
+         2       2         1   0.00%   -0.917883621    -0.4248478153    116.05%     9998    977    405    127608    45.0s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      -0.424847815329
+  Dual bound        -0.917883620964
+  Gap               116.05% (tolerance: 1%)
+  P-D integral      52.6562839156
+  Solution status   feasible
+                    -0.424847815329 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            45.00 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 1
+  Nodes             2
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     127608 (total)
+                    75506 (strong br.)
+                    25866 (separation)
+                    25155 (heuristics)

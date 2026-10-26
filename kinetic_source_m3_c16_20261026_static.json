@@ -1,0 +1,87 @@
+{
+  "configuration": {
+    "nx": 19,
+    "vm": 3,
+    "nt": 9,
+    "lam": 0.25,
+    "upper": 4.0,
+    "sigma": 1.0,
+    "iterations": 40,
+    "seed": 0,
+    "output": "kinetic_source_m3_c16_20261026"
+  },
+  "candidate_kind": "time-independent kernel; optimized time-dependent source",
+  "scipy_version": "1.17.0",
+  "model_sha1": "6addbaaf5a844b4d2b5e635627fcdf59df250ecd",
+  "grid": {
+    "dx": 0.1111111111111111,
+    "dv": 0.3333333333333333,
+    "dt": 0.08333333333333333,
+    "interior_pde_rows": 765
+  },
+  "validation": {
+    "objective": 0.9270323225982839,
+    "selected_equation_residual": 9.325873406851315e-15,
+    "max_pucci_with_source_violation": 9.325873406851315e-15,
+    "source_max_abs": 1.0,
+    "zero_data_error": 0.0,
+    "time_barrier_violation": 0.0,
+    "value_min": -0.5460034603367081,
+    "value_max": 0.5427305871903135,
+    "max_abs_value": 0.5460034603367081,
+    "kernel_min": 0.25,
+    "kernel_max": 4.0,
+    "normalized_objective": 0.5996314667991643
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "objective": 0.8107441395699552,
+      "step": 0.0
+    },
+    {
+      "iteration": 1,
+      "objective": 0.9243449057668676,
+      "step": 1.0
+    },
+    {
+      "iteration": 2,
+      "objective": 0.9270323225982839,
+      "step": 1.0
+    }
+  ],
+  "time_series_adjacent_jump": [
+    0.0,
+    0.15205179770898097,
+    0.2889517493542471,
+    0.4118248377524434,
+    0.5220980919777579,
+    0.621130090083307,
+    0.7101339470404666,
+    0.7901775708005965,
+    0.8622005842839978,
+    0.9270323225982839
+  ],
+  "fraction_kernel_entries_varying_in_time": 0.0,
+  "elapsed_seconds": 0.23738910899919574,
+  "constant_lambda_objective": 0.8107441395699552,
+  "continuation": {
+    "end_time": 1.0,
+    "steps": 3,
+    "source": 0.0,
+    "coefficient": 0.25,
+    "validation": {
+      "objective": 0.6002617736037398,
+      "selected_equation_residual": 3.774758283725532e-15,
+      "max_pucci_with_source_violation": 0.0,
+      "source_max_abs": 0.0,
+      "value_min": -0.5460034603367081,
+      "value_max": 0.5427305871903135,
+      "max_abs_value": 0.5460034603367081,
+      "kernel_min": 0.25,
+      "kernel_max": 0.25,
+      "normalized_objective": 0.38826677236091517,
+      "maximum_principle_excess": 0.0
+    }
+  }
+}

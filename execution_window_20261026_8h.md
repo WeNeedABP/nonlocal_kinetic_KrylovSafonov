@@ -64,3 +64,17 @@ This log will record verified commits and the actual final boundary.
   separately audited. A time-dependent finite-grid Pucci search has actual
   scripts, arrays, independent residual checks and exploratory plots. No
   continuum certificate or full-target resolution has been obtained.
+
+- 12:03Z–12:05Z: milestone3 tree, commit, non-force ref update and ref
+  readback completed. Main is `e9c4a42d75d4d1f06f54bba22598444bfebdb0e1`, tree
+  `e504612b3e07fe266334806c4b1916c71df57b35`. Eighty-five changed/new files
+  (58 text and27 binary) were saved. All827 untouched prior entries were
+  checked identical; complete tree912 entries. This interval is a rounded
+  observation record, not a separately measured exact push timestamp.
+
+- 12:19:02Z: actual clock observation. LFD, SPR, ONC and ETS have complete
+  separate auxiliary audits. The coarse fixed-data finite model now has an
+  exact-rational Bellman bracket, independently reproduced; its long global
+  MILP was stopped after667.59seconds when that stronger result was obtained.
+  Time-dependent source-driven refinement and analytic bridge work continue.
+  No full-target resolution or execution boundary has occurred.

@@ -9,7 +9,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: d43df0603658b869c0d6dc5b19f18d75bc5a0ac2
+SOURCE_HASH: c4c4cc5bc67b0fd41805e9e75755cf6ad68a716b
 SUMMARY: Exact target, fixed8h window, current audited results and remaining same-record spatial comparison. Numerical evidence is finite-stencil only; no complete candidate.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve the source hypotheses, conditional inputs and review scope. Full target remains unresolved.
 READ_NEXT: Complete statement/proof or numerical manifest, named audit, and current checkpoint obligation.
@@ -394,7 +394,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: f4b739adb1bb91bc781e6e1bccee53379df41e43
+SOURCE_HASH: 70788d97c1eda4526b137781df4c737c195a493f
 SUMMARY: Established overview: unrestricted target unresolved. Strongest finite controlled protocol is RCA+SOR; RCS gives a uniform clock and original-occupation domination. Microscopic tube flux and contact transport remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve the source hypotheses, conditional inputs and review scope. Full target remains unresolved.
 READ_NEXT: Complete statement/proof or numerical manifest, named audit, and current checkpoint obligation.
@@ -4404,7 +4404,7 @@ READ_NEXT: Exact statement, proof, review scope and recovery status.
 
 
 FILE: execution_window_20261026_8h.md
-SOURCE_HASH: 6e74c7c22aa7bcaa11341a8b37aa3f4da77b7e39
+SOURCE_HASH: 5273933681d8c51b430f57c5ba8e4925b77b3776
 SUMMARY: Observed start09:22:30Z and fixed deadline17:22:30Z; actual research and verified push milestones. Active run; no claim of full8h elapsed.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve the source hypotheses, conditional inputs and review scope. Full target remains unresolved.
 READ_NEXT: Complete statement/proof or numerical manifest, named audit, and current checkpoint obligation.
@@ -4784,3 +4784,141 @@ SOURCE_HASH: 9bfe9469da87a59e45a4f32ca018eb3a54877c1f
 SUMMARY: Scoped review record with exact frozen versions, actual provenance and fragile-step reconstruction. Consult its stated verdict; NO_GAP_FOUND is limited to the named auxiliary theorem or finite computation, not the unrestricted target.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve the source hypotheses, conditional inputs and review scope. Full target remains unresolved.
 READ_NEXT: Complete statement/proof or numerical manifest, named audit, and current checkpoint obligation.
+
+FILE: actual_source_legendre_entropy_20261026.md
+SOURCE_HASH: 6573661bcf8d80b1d696c9c53fa9f27a97c617c2
+SUMMARY: ASL exact smooth actual-velocity centered dual entropy and conditional spatial-bulk estimate. Backward convention pays bounded collision curvature. Dual faces and actual-position contact trace remain unresolved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: actual_source_legendre_entropy_audit_20261026.md
+SOURCE_HASH: dcc10e1431bb076ed234825d7ead67242d9ef0db
+SUMMARY: Scoped independent review with exact frozen source versions and explicit fragile-step reconstruction. Consult the report for its verdict and version limits; no full-target certification is implied.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: exact_terminal_scale_likelihood_20261026.md
+SOURCE_HASH: cbe2ab10e3ab1d79317179ec960f8fec27ad59aa
+SUMMARY: CHECKED ETS: exact terminal geometric scale and a common padded gate give every likelihood exponent p>d+sigma. With ONC, d1 finite-residual threshold c_p(1+R)^(-p) for every p>1+sigma.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: exact_terminal_scale_likelihood_audit_20261026.md
+SOURCE_HASH: 28f4cf35de9ccf1e6fd08663130e2401c334128c
+SUMMARY: Scoped independent review with exact frozen source versions and explicit fragile-step reconstruction. Consult the report for its verdict and version limits; no full-target certification is implied.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: finite_residual_extremum_exclusion_20261026.md
+SOURCE_HASH: 52534c977dade0ada7a990f60b4ef051fbe4ee0c
+SUMMARY: Self-checked earlier finite-residual synthesis, superseded quantitatively by independently audited ONC/ETS. Preserve its explicit hypotheses; do not promote its review status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: kinetic_bellman_certificate_audit_20261026.md
+SOURCE_HASH: 11690c2bae8f5fe9e621ce2dbf82144b3d4d3042
+SUMMARY: Scoped independent review with exact frozen source versions and explicit fragile-step reconstruction. Consult the report for its verdict and version limits; no full-target certification is implied.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: kinetic_bellman_envelope_bound_20261026.md
+SOURCE_HASH: 4484cdcec0113d8f124f3a0c8db63ad5fcce49f3
+SUMMARY: CHECKED exact-rational finite-stencil Bellman bracket: 0.49905276131305<=J_*<=0.51035031609384 for the specified fixed dyadic model/data. Independent fraction reconstruction. No continuum estimate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: kinetic_global_milp_audit_20261026.md
+SOURCE_HASH: a581abeb91f322c96b4e4077b4a26183883888bf
+SUMMARY: Scoped independent review with exact frozen source versions and explicit fragile-step reconstruction. Consult the report for its verdict and version limits; no full-target certification is implied.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: kinetic_source_driven_audit_20261026.md
+SOURCE_HASH: 8c11dbd38c34ae60709e7485bab1e780772d692c
+SUMMARY: Scoped independent review with exact frozen source versions and explicit fragile-step reconstruction. Consult the report for its verdict and version limits; no full-target certification is implied.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: kinetic_source_driven_probe_20261026.md
+SOURCE_HASH: 3fe051431cd9fc754ede08eb7b3bc9e5769d7a66
+SUMMARY: Audited finite-grid zero-data bounded-source policy experiments: source is predominantly a stationary spatial step; refined objectives decline. Reproducible arrays, source normalization and residual checks; no continuum conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: kinetic_temporal_fixed_data_probe_20261026.md
+SOURCE_HASH: d43a3722a5728eca72b4c0f78ee63d3df49bf2c7
+SUMMARY: Audited fixed-all-smooth-data policy refinement comparing static and dynamic kernels. Preferred fixed family uses identical data across grids; older smooth family is separately qualified.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: kinetic_temporal_policy_audit_20261026.md
+SOURCE_HASH: 7eb6ce126d83b160b7ae70e97b9085db40a664bc
+SUMMARY: Scoped independent review with exact frozen source versions and explicit fragile-step reconstruction. Consult the report for its verdict and version limits; no full-target certification is implied.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: legendre_interval_flux_20261026.md
+SOURCE_HASH: 7aa7ad468b50e64ecf99d827156fd034a5369926
+SUMMARY: LIF two-actual-position entropy primitive: O(l) storage/tail costs and explicit relative-speed error. Conditional smooth/genuine-contact scope; flux detection, ordering and dual-face obligations remain.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: linear_fiber_deficit_observation_20261026.md
+SOURCE_HASH: 46e75c748cd18c5b2c2212a035d919add418e4b9
+SUMMARY: CHECKED LFD: a full original receiving channel gives exact linear weighted deficits of complete velocity fibers on the same actual occupation. WFC contact budget remains unproved; sufficient exponent b<sigma/d.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: linear_fiber_deficit_observation_audit_20261026.md
+SOURCE_HASH: a95d477cfa57fea66133670b2e7503eb61fcc4d1
+SUMMARY: Scoped independent review with exact frozen source versions and explicit fragile-step reconstruction. Consult the report for its verdict and version limits; no full-target certification is implied.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: original_nearmeeting_crossing_20261026.md
+SOURCE_HASH: 3bd74faf7845296b431922abec7af44edb8de224
+SUMMARY: CHECKED ONC: original near-meeting probability and mass-sensitive receiving errors give a polynomial finite-residual near-extremum exclusion in d1. Final source laws are wholly original.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: original_nearmeeting_crossing_audit_20261026.md
+SOURCE_HASH: 95b67d5b909827f5ad659d980d495c2a347fc91b
+SUMMARY: Scoped independent review with exact frozen source versions and explicit fragile-step reconstruction. Consult the report for its verdict and version limits; no full-target certification is implied.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: randomized_supconvolution_initial_gap_20261026.md
+SOURCE_HASH: cfb12a91501c5d59f4fb829db85651df94a35c53
+SUMMARY: RSG scoped diagnostic: randomized finite penalties can raise tiny fiber deficits to unit envelopes; kinetic sup-convolution has the wrong backward drift direction for the ONC low probe. Snapshot examples are not target solutions.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: randomized_supconvolution_initial_gap_audit_20261026.md
+SOURCE_HASH: 172867a29a6970ee78ba1fcf046115614123665b
+SUMMARY: Scoped independent review with exact frozen source versions and explicit fragile-step reconstruction. Consult the report for its verdict and version limits; no full-target certification is implied.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: short_probe_residual_cost_20261026.md
+SOURCE_HASH: 13ee6e8aff0c8fe5ef695632228688666473af9d
+SUMMARY: CHECKED SPR: finite residual suppression costs exp(R*l/c), using only the sampled short probe duration. Infinite-activity state-dependent residual is retained as an unresolved premise.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: short_probe_residual_cost_audit_20261026.md
+SOURCE_HASH: 371127a7263c5ac2c694e92e86e20f4ddad591f6
+SUMMARY: Scoped independent review with exact frozen source versions and explicit fragile-step reconstruction. Consult the report for its verdict and version limits; no full-target certification is implied.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: stable_clock_fixed_prior_variance_20261026.md
+SOURCE_HASH: 4b7e49783f393cd424866991dc65bc04b9e83907
+SUMMARY: Candidate correlation-retaining stable-clock variance telescope for a fixed prior and label, using covariance self-similarity and eigenvalue bracketing. Actual current q/rho-dependent prior extension remains unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.
+
+FILE: stationary_parabolic_fiber_probe_20261026.md
+SOURCE_HASH: 407f2226585144df2cc79dca9a6e5f1877838073
+SUMMARY: Conditional moving-fiber extension of the stationary d1 crossing estimate. Required temporal variation of a spatial fiber primitive is isolated by an exact entropy identity; rough receiving collision current remains unpaid.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact source scope, conditional inputs and review limitations; unrestricted target remains unresolved.
+READ_NEXT: Complete source, named audit and checkpoint continuation obligation.

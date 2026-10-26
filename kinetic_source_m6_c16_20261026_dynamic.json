@@ -1,0 +1,133 @@
+{
+  "configuration": {
+    "nx": 73,
+    "vm": 6,
+    "nt": 18,
+    "lam": 0.25,
+    "upper": 4.0,
+    "sigma": 1.0,
+    "iterations": 40,
+    "seed": 0,
+    "output": "kinetic_source_m6_c16_20261026"
+  },
+  "candidate_kind": "time-dependent kernel and source",
+  "scipy_version": "1.17.0",
+  "model_sha1": "6addbaaf5a844b4d2b5e635627fcdf59df250ecd",
+  "grid": {
+    "dx": 0.027777777777777776,
+    "dv": 0.16666666666666666,
+    "dt": 0.041666666666666664,
+    "interior_pde_rows": 14058
+  },
+  "validation": {
+    "objective": 0.782416683865769,
+    "selected_equation_residual": 5.284661597215745e-14,
+    "max_pucci_with_source_violation": 4.529709940470639e-14,
+    "source_max_abs": 1.0,
+    "zero_data_error": 0.0,
+    "time_barrier_violation": 0.0,
+    "value_min": -0.5747281089988912,
+    "value_max": 0.5744659438660148,
+    "max_abs_value": 0.5747281089988912,
+    "kernel_min": 0.25,
+    "kernel_max": 4.0,
+    "normalized_objective": 0.4968582699417096
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "objective": 0.7816229810847328,
+      "step": 0.0
+    },
+    {
+      "iteration": 1,
+      "objective": 0.7821084906867413,
+      "step": 1.0
+    },
+    {
+      "iteration": 2,
+      "objective": 0.7822494287293746,
+      "step": 1.0
+    },
+    {
+      "iteration": 3,
+      "objective": 0.7823177582089414,
+      "step": 1.0
+    },
+    {
+      "iteration": 4,
+      "objective": 0.7823708581776306,
+      "step": 1.0
+    },
+    {
+      "iteration": 5,
+      "objective": 0.7823865133329739,
+      "step": 1.0
+    },
+    {
+      "iteration": 6,
+      "objective": 0.7824083410384035,
+      "step": 1.0
+    },
+    {
+      "iteration": 7,
+      "objective": 0.7824155537756314,
+      "step": 1.0
+    },
+    {
+      "iteration": 8,
+      "objective": 0.7824166629291577,
+      "step": 1.0
+    },
+    {
+      "iteration": 9,
+      "objective": 0.782416683865769,
+      "step": 1.0
+    }
+  ],
+  "time_series_adjacent_jump": [
+    0.0,
+    0.07792057313705959,
+    0.14976347750385258,
+    0.2156107187476361,
+    0.27595423676077296,
+    0.33119268673378627,
+    0.38189387737247354,
+    0.4286031160850331,
+    0.47183765029293023,
+    0.512100066128916,
+    0.5497634095231341,
+    0.5851019201049021,
+    0.6183367971493972,
+    0.6496502865164476,
+    0.679197353801999,
+    0.7071129258605433,
+    0.7336339010212842,
+    0.7587049976621201,
+    0.782416683865769
+  ],
+  "fraction_kernel_entries_varying_in_time": 0.0431295909427859,
+  "elapsed_seconds": 24.855790982001054,
+  "constant_lambda_objective": 0.5324304553998692,
+  "static_objective": 0.7816229810847328,
+  "dynamic_improvement": 0.0007937027810361874,
+  "continuation": {
+    "end_time": 1.0,
+    "steps": 6,
+    "source": 0.0,
+    "coefficient": 0.25,
+    "validation": {
+      "objective": 0.3317525816170792,
+      "selected_equation_residual": 2.5757174171303632e-14,
+      "max_pucci_with_source_violation": 0.0,
+      "source_max_abs": 0.0,
+      "value_min": -0.5747281089988912,
+      "value_max": 0.5744659438660148,
+      "max_abs_value": 0.5747281089988912,
+      "kernel_min": 0.25,
+      "kernel_max": 0.25,
+      "normalized_objective": 0.21067292805739382,
+      "maximum_principle_excess": 0.0
+    }
+  }
+}

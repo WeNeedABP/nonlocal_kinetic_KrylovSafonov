@@ -1,0 +1,57 @@
+{
+  "status": "ALL_EXACT_RATIONAL_COMPARISONS_AGREE",
+  "results": {
+    "universal_objective_upper": {
+      "numerator": "20702268304736571088377539914337",
+      "denominator": "40564819207303340847894502572032",
+      "decimal": 0.5103503160938361
+    },
+    "existing_feasible_objective_lower": {
+      "numerator": "5060996259392407981335619499533",
+      "denominator": "10141204801825835211973625643008",
+      "decimal": 0.4990527613130562
+    },
+    "relative_bracket_width": {
+      "numerator": "458283267166939163035061916205",
+      "denominator": "20243985037569631925342477998132",
+      "decimal": 0.022637996734162665
+    },
+    "upper_barrier_slope": {
+      "numerator": "34389724226239939",
+      "denominator": "5070602400912917605986812821504",
+      "decimal": 6.78217724585315e-15
+    },
+    "lower_barrier_slope": {
+      "numerator": "153521063540129093",
+      "denominator": "10141204801825835211973625643008",
+      "decimal": 1.5138345644344838e-14
+    },
+    "witness_residual_barrier_slope": {
+      "numerator": "93260751592162129",
+      "denominator": "5070602400912917605986812821504",
+      "decimal": 1.8392440230646234e-14
+    },
+    "upper_residual_min": {
+      "numerator": "-34389724226239939",
+      "denominator": "5070602400912917605986812821504",
+      "decimal": -6.78217724585315e-15
+    },
+    "upper_residual_max": {
+      "numerator": "130270081680230281",
+      "denominator": "5070602400912917605986812821504",
+      "decimal": 2.5691243639370403e-14
+    },
+    "lower_residual_min": {
+      "numerator": "-687061732614802173",
+      "denominator": "162259276829213363391578010288128",
+      "decimal": -4.234344846353356e-15
+    },
+    "lower_residual_max": {
+      "numerator": "153521063540129093",
+      "denominator": "10141204801825835211973625643008",
+      "decimal": 1.5138345644344838e-14
+    }
+  },
+  "exact_fixed_boundary_count": 504,
+  "interior_row_count": 126
+}

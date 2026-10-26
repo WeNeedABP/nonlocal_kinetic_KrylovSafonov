@@ -1,0 +1,97 @@
+{
+  "configuration": {
+    "nx": 19,
+    "vm": 3,
+    "nt": 9,
+    "lam": 0.25,
+    "upper": 4.0,
+    "sigma": 1,
+    "width": 0.25,
+    "iterations": 40,
+    "seed": 0,
+    "output": "kinetic_temporal_smooth_m3_c16_20261026_static",
+    "exterior_mode": "smooth",
+    "initial_mode": "smooth",
+    "spatial_mode": "smooth",
+    "horizon": 0.75,
+    "forcing": 0,
+    "control_width": 0.25
+  },
+  "scipy_version": "1.17.0",
+  "model_sha1": "6addbaaf5a844b4d2b5e635627fcdf59df250ecd",
+  "grid": {
+    "dx": 0.1111111111111111,
+    "dv": 0.3333333333333333,
+    "dt": 0.08333333333333333,
+    "interior_pde_rows": 765
+  },
+  "candidate_kind": "time-independent kernel",
+  "policy_history": [
+    {
+      "iteration": 0,
+      "objective": 0.17516207858501942,
+      "step": 0.0
+    },
+    {
+      "iteration": 1,
+      "objective": 0.2527205900480704,
+      "step": 1.0,
+      "linear_residual": 4.085620730620576e-14
+    },
+    {
+      "iteration": 2,
+      "objective": 0.4060736523664059,
+      "step": 1.0,
+      "linear_residual": 4.3076653355456074e-14
+    },
+    {
+      "iteration": 3,
+      "objective": 0.4099511599941534,
+      "step": 1.0,
+      "linear_residual": 3.375077994860476e-14
+    }
+  ],
+  "validation": {
+    "objective": 0.4099511599941534,
+    "max_pucci_violation": 3.400058012914542e-14,
+    "max_realization_error": 3.400058012914542e-14,
+    "max_abs_source_residual": 3.400058012914542e-14,
+    "value_min": 0.00021504580341785706,
+    "value_max": 0.9994770781932366,
+    "max_late_interior_adjacent_jump": 0.4099511599941534,
+    "final_spatial_total_variation_v0": 0.9992620323898187,
+    "max_kernel_interval_width": 7.563731336533181
+  },
+  "initial_adjacent_jump": 0.21863508368712148,
+  "amplification": 1.8750474675913198,
+  "time_series_adjacent_jump": [
+    0.21863508368712148,
+    0.23837942304939336,
+    0.2686733829366233,
+    0.2999840393035166,
+    0.3281309042229326,
+    0.35194507795832947,
+    0.3715007338964697,
+    0.3872963647635595,
+    0.39992501607555847,
+    0.4099511599941534
+  ],
+  "fraction_coefficient_entries_changed_over_time": 0.0,
+  "elapsed_seconds": 0.2851040030000149,
+  "continuation": {
+    "end_time": 1.0,
+    "steps": 3,
+    "kernel_coefficient": 0.25,
+    "validation": {
+      "objective": 0.3335061198968908,
+      "max_pucci_violation": 7.355227538141662e-15,
+      "max_realization_error": 7.355227538141662e-15,
+      "max_abs_source_residual": 7.355227538141662e-15,
+      "value_min": 0.00021504580341785706,
+      "value_max": 0.9994770781932366,
+      "max_late_interior_adjacent_jump": 0.3335061198968908,
+      "final_spatial_total_variation_v0": 0.9992620323898187,
+      "max_kernel_interval_width": 10.702023745530218
+    }
+  }
+}

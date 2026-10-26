@@ -1,0 +1,49 @@
+{
+  "event": "initial_warm_start",
+  "utc": "2026-10-26T11:58:15.274379+00:00",
+  "wall_seconds": 0.02780663800149341,
+  "configuration": {
+    "nx": 9,
+    "vm": 2,
+    "nt": 6,
+    "lam": 0.25,
+    "upper": 4.0,
+    "sigma": 1,
+    "width": 0.25,
+    "iterations": 40,
+    "center": 0.0,
+    "seed": 0,
+    "output": "kinetic_temporal_fixed_m2_c16_20261026_dynamic",
+    "milp_seconds": 0.0,
+    "mip_gap": 0.01,
+    "exterior_mode": "smooth",
+    "initial_mode": "smooth",
+    "spatial_mode": "smooth",
+    "horizon": 0.75,
+    "forcing": 0,
+    "control_width": 0.25
+  },
+  "raw_validation": {
+    "objective": 0.49905276131308385,
+    "max_pucci_violation": 1.84297022087776e-14,
+    "max_realization_error": 1.84297022087776e-14,
+    "max_abs_source_residual": 1.84297022087776e-14,
+    "value_min": 0.000335350130466483,
+    "value_max": 0.9996646498695335,
+    "max_late_interior_adjacent_jump": 0.49905276131308385,
+    "final_spatial_total_variation_v0": 0.999329299739067,
+    "max_kernel_interval_width": 5.694130970293092
+  },
+  "validation": {
+    "objective": 0.4990527613130838,
+    "max_pucci_violation": 1.84297022087776e-14,
+    "max_realization_error": 1.84297022087776e-14,
+    "max_abs_source_residual": 1.84297022087776e-14,
+    "value_min": 0.000335350130466483,
+    "value_max": 0.9996646498695335,
+    "max_late_interior_adjacent_jump": 0.4990527613130838,
+    "final_spatial_total_variation_v0": 0.999329299739067,
+    "max_kernel_interval_width": 5.69413097029309
+  },
+  "objective_change_by_reconstruction": -5.551115123125783e-17
+}

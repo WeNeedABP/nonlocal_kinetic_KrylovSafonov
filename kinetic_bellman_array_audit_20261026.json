@@ -1,0 +1,29 @@
+{
+  "upper": {
+    "selected_residual": 2.5729418595688003e-14,
+    "bellman_residual": 2.5701663020072374e-14,
+    "sign_policy_error": 0.0,
+    "positive_wrong_sign_count": 0,
+    "control_error": 0.0,
+    "bounds": [
+      0.000335350130466483,
+      0.9996646498695335
+    ]
+  },
+  "lower": {
+    "selected_residual": 1.692396223162973e-14,
+    "bellman_residual": 1.6917023337725823e-14,
+    "sign_policy_error": 0.0,
+    "positive_wrong_sign_count": 0,
+    "control_error": 0.0,
+    "bounds": [
+      0.000335350130466483,
+      0.9996646498695335
+    ]
+  },
+  "objective_upper_bound": 0.5103503160938196,
+  "warm_objective": 0.4990527613130838,
+  "incumbent_above_upper": 0.0,
+  "incumbent_below_lower": 0.0,
+  "relative_gap_over_incumbent": 0.0226379967340733
+}

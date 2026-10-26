@@ -1,0 +1,106 @@
+{
+  "configuration": {
+    "nx": 73,
+    "vm": 6,
+    "nt": 18,
+    "lam": 0.25,
+    "upper": 4.0,
+    "sigma": 1.0,
+    "iterations": 40,
+    "seed": 0,
+    "output": "kinetic_source_m6_c16_20261026"
+  },
+  "candidate_kind": "time-independent kernel; optimized time-dependent source",
+  "scipy_version": "1.17.0",
+  "model_sha1": "6addbaaf5a844b4d2b5e635627fcdf59df250ecd",
+  "grid": {
+    "dx": 0.027777777777777776,
+    "dv": 0.16666666666666666,
+    "dt": 0.041666666666666664,
+    "interior_pde_rows": 14058
+  },
+  "validation": {
+    "objective": 0.7816229810847328,
+    "selected_equation_residual": 4.9404924595819466e-14,
+    "max_pucci_with_source_violation": 3.9745984281580604e-14,
+    "source_max_abs": 1.0,
+    "zero_data_error": 0.0,
+    "time_barrier_violation": 0.0,
+    "value_min": -0.5744759519181925,
+    "value_max": 0.5741617290674003,
+    "max_abs_value": 0.5744759519181925,
+    "kernel_min": 0.25,
+    "kernel_max": 4.0,
+    "normalized_objective": 0.49643373729047907
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "objective": 0.5324304553998692,
+      "step": 0.0
+    },
+    {
+      "iteration": 1,
+      "objective": 0.7779743082273405,
+      "step": 1.0
+    },
+    {
+      "iteration": 2,
+      "objective": 0.7815000073259191,
+      "step": 1.0
+    },
+    {
+      "iteration": 3,
+      "objective": 0.7816220284808365,
+      "step": 1.0
+    },
+    {
+      "iteration": 4,
+      "objective": 0.7816229810847328,
+      "step": 1.0
+    }
+  ],
+  "time_series_adjacent_jump": [
+    0.0,
+    0.07761181860148955,
+    0.14881478177592827,
+    0.21394070561127776,
+    0.27361084483359355,
+    0.32846779671779336,
+    0.37909144203535605,
+    0.4259815829254761,
+    0.4695624680673955,
+    0.5101931037584942,
+    0.5481779289012558,
+    0.5837762510334539,
+    0.6172101481354939,
+    0.6486709521700351,
+    0.6783245309544264,
+    0.7063155841406412,
+    0.7328333848437882,
+    0.7579033517612099,
+    0.7816229810847328
+  ],
+  "fraction_kernel_entries_varying_in_time": 0.0,
+  "elapsed_seconds": 11.320940970001175,
+  "constant_lambda_objective": 0.5324304553998692,
+  "continuation": {
+    "end_time": 1.0,
+    "steps": 6,
+    "source": 0.0,
+    "coefficient": 0.25,
+    "validation": {
+      "objective": 0.33123913784086323,
+      "selected_equation_residual": 2.9531932455029164e-14,
+      "max_pucci_with_source_violation": 0.0,
+      "source_max_abs": 0.0,
+      "value_min": -0.5744759519181925,
+      "value_max": 0.5741617290674003,
+      "max_abs_value": 0.5744759519181925,
+      "kernel_min": 0.25,
+      "kernel_max": 0.25,
+      "normalized_objective": 0.21038056341051944,
+      "maximum_principle_excess": 0.0
+    }
+  }
+}

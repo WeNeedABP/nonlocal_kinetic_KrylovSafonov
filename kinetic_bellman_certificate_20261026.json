@@ -1,0 +1,143 @@
+{
+  "scope": "Exact finite-stencil rational bracket; input floats are exact dyadic rationals. No continuum claim.",
+  "configuration": {
+    "nx": 9,
+    "vm": 2,
+    "nt": 6,
+    "lam": 0.25,
+    "upper": 4.0,
+    "sigma": 1.0,
+    "horizon": 0.75,
+    "fixed_profile": "g_i is the stored binary64 value of (1+tanh(4*x_i))/2"
+  },
+  "universal_objective_upper": {
+    "numerator": "20702268304736571088377539914337",
+    "denominator": "40564819207303340847894502572032",
+    "decimal": 0.5103503160938361
+  },
+  "existing_feasible_objective_lower": {
+    "numerator": "5060996259392407981335619499533",
+    "denominator": "10141204801825835211973625643008",
+    "decimal": 0.4990527613130562
+  },
+  "relative_bracket_width": {
+    "numerator": "458283267166939163035061916205",
+    "denominator": "20243985037569631925342477998132",
+    "decimal": 0.022637996734162665
+  },
+  "upper_barrier_slope": {
+    "numerator": "34389724226239939",
+    "denominator": "5070602400912917605986812821504",
+    "decimal": 6.78217724585315e-15
+  },
+  "lower_barrier_slope": {
+    "numerator": "153521063540129093",
+    "denominator": "10141204801825835211973625643008",
+    "decimal": 1.5138345644344838e-14
+  },
+  "witness_residual_barrier_slope": {
+    "numerator": "93260751592162129",
+    "denominator": "5070602400912917605986812821504",
+    "decimal": 1.8392440230646234e-14
+  },
+  "upper_residual_min": {
+    "numerator": "-34389724226239939",
+    "denominator": "5070602400912917605986812821504",
+    "decimal": -6.78217724585315e-15
+  },
+  "upper_residual_max": {
+    "numerator": "130270081680230281",
+    "denominator": "5070602400912917605986812821504",
+    "decimal": 2.5691243639370403e-14
+  },
+  "lower_residual_min": {
+    "numerator": "-687061732614802173",
+    "denominator": "162259276829213363391578010288128",
+    "decimal": -4.234344846353356e-15
+  },
+  "lower_residual_max": {
+    "numerator": "153521063540129093",
+    "denominator": "10141204801825835211973625643008",
+    "decimal": 1.5138345644344838e-14
+  },
+  "exact_boundary_equalities": true,
+  "policy_iterations": [
+    [
+      {
+        "iteration": 0,
+        "maximum_change": 0.21046164440777815
+      },
+      {
+        "iteration": 1,
+        "maximum_change": 0.06523216172355062
+      },
+      {
+        "iteration": 2,
+        "maximum_change": 0.00237672272376499
+      },
+      {
+        "iteration": 3,
+        "maximum_change": 0.0
+      }
+    ],
+    [
+      {
+        "iteration": 0,
+        "maximum_change": 0.21046164440777806
+      },
+      {
+        "iteration": 1,
+        "maximum_change": 0.0652321617235499
+      },
+      {
+        "iteration": 2,
+        "maximum_change": 0.0023767227237652677
+      },
+      {
+        "iteration": 3,
+        "maximum_change": 0.0
+      }
+    ]
+  ],
+  "weights_as_exact_rationals": [
+    {
+      "numerator": "4128299658422955",
+      "denominator": "1125899906842624",
+      "decimal": 3.666666666666667
+    },
+    {
+      "numerator": "300239975158033",
+      "denominator": "562949953421312",
+      "decimal": 0.5333333333333332
+    },
+    {
+      "numerator": "257348550135457",
+      "denominator": "1125899906842624",
+      "decimal": 0.22857142857142865
+    },
+    {
+      "numerator": "285942833483841",
+      "denominator": "2251799813685248",
+      "decimal": 0.12698412698412698
+    },
+    {
+      "numerator": "727854485231595",
+      "denominator": "9007199254740992",
+      "decimal": 0.08080808080808077
+    },
+    {
+      "numerator": "503899259006489",
+      "denominator": "9007199254740992",
+      "decimal": 0.05594405594405594
+    },
+    {
+      "numerator": "1385722962267845",
+      "denominator": "4503599627370496",
+      "decimal": 0.3076923076923077
+    }
+  ],
+  "envelope_npz_sha256": "35636e9679a78eaa24e6be3f5a1c13fde4bef793abcd27a6e01b6aa9cfdd7eeb",
+  "witness_npz_sha256": "a2fa8357e0d21e4118f14a890eb3d11b4bc25497da26fafd5475359f5b1a6785",
+  "source_sha256": "980efca3e87f29944966135098bbdee6c1c2c17f30df284512df9e3af3dd9484",
+  "model_sha256": "c25e17b269682ffc5f7b1a34cd66f155f8bf4e2be350f1d28fe152a747fd70e2"
+}
