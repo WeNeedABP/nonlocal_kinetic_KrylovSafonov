@@ -17,6 +17,7 @@ No pre-existing local repository work; no AGENTS.md in complete recursive tree.
 
 No claim of active-compute duration or background continuation is made.
 
+
 - 2026-10-26T18:54:44Z: first substantive milestone prepared: independently reconstructed WRC, FCR, FSH and UBA, with exact full-target limitations. Four main workers plus delegated tasks active.
 
 - 2026-10-26T19:40:13Z: second milestone in preparation, 68m12s elapsed. Full-clock color/current payments, unconditional mixture defect and binary full-rectangle cancellation checked. Original source-record generic boundary UI obstruction checked. Research remains ACTIVE; no termination boundary. First milestone pushed as16b88082236b43a2a590d0d48b377422386ed369.
@@ -24,3 +25,5 @@ No claim of active-compute duration or background continuation is made.
 - 2026-10-26T20:21:55Z: third active milestone, 109m54s elapsed. Direct full-clock and actual local-exit entropy identities audited; canonical full-signed frozen-prior bound refuted. Actual-evolution and receiver-overlap work continues. Second milestone fd75fe85fbf5c203129f60191dabef1c0dd238cf pushed and read back at19:50:36Z. Fixeddeadlineunchanged.
 
 - 2026-10-26T21:01:28Z: fourth active milestone in preparation, 149m27s elapsed. Original-law posterior full-jump dissipation and the sharper all-mark Poisson reset budget have written proofs and parent reviews. The target and spatial-observability gap remain open. Third milestone e7cb2e9ccca4afd72af835e40380bdc9407c4c4d was pushed and read back. A transient execution-environment failure around20:27 recovered immediately and did not end the window. Fixed deadline unchanged.
+
+- 2026-10-26T21:46:56Z: fifth active milestone, 194m55s elapsed. Audited stopped-record posterior energy removes the exit-probability floor; exact factorial reset budgets and time-erased receiver overlap sharpen the remaining same-time problem. New signed remainder coupling has an audit; its first changed finite diagnostic still has no positive margin. Fourth milestone ae6ca5493ee7f009405063edf4e6d75e0da4b098 was pushed and read back at21:07:30Z. Research continues, fixed deadline unchanged.

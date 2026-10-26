@@ -6514,3 +6514,245 @@ SOURCE_HASH: fbc804e0e8d68145536c0f165b535daa0b0032b4
 SUMMARY: Actual phase-Markov SCI realization of existing RV1 information contraction, using one flag-independent global extension; no coarse-Gaussian monotonicity.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; no complete unrestricted Holder proof or target counterexample. See exact surviving obligations in the source.
 READ_NEXT: Complete proof, cited inputs and frozen-source audit.
+
+## 2026-10-26 second-window fifth milestone
+
+FILE: absorbed_backward_predictor_reset_bridge_20261026b.md
+SOURCE_HASH: eddfbe7ca0f8e326766e7d9480ff61d1528cec17
+SUMMARY: Audited stopped backward-predictor energy and finite changed-law velocity-refresh bridge, starting from error<=2delta with no exit floor.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: absorbed_backward_predictor_reset_parent_audit_20261026b.md
+SOURCE_HASH: a3803f791970b40fe8f07c0ad9f30de7e2130d45
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: absorbed_posterior_energy_independent_reconstruction_20261026b.md
+SOURCE_HASH: cd0f6e51133b50f35a8645209b9e3aa0d35dafd1
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: backward_posterior_predictor_energy_20261026b.md
+SOURCE_HASH: 6a8d58bfad416bc2a2019ea48dbec2c0d1a0d3b1
+SUMMARY: Backward prediction of a fixed terminal posterior provides an actual bounded martingale and paid outgoing energy; inspect precise global-law hypotheses.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: backward_predictor_and_finite_reset_parent_audit_20261026b.md
+SOURCE_HASH: d2b88e9875788a73898f3ad1f01a2162812cd859
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: cantor_cone_measure_diagnostic_20261026b.md
+SOURCE_HASH: de4da7c89395d3340601cd66b2b9497954e6c373
+SUMMARY: Singular Cantor free-transport measure satisfies listed tube/Fourier/emission consequences, but its constructed child law is not its original dynamics; exact renewal compatibility is absent.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: curved_network_cone_emission_obstruction_20261026b.md
+SOURCE_HASH: 22b4ead5520eee7bd959dabd9544cbe93dfc92cb
+SUMMARY: Out-of-class curved null-network diagnostic for weaker geometric interfaces; existing TVB nonfocus already excludes its countable network for original laws.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: factorial_poisson_tail_envelope_20261026b.md
+SOURCE_HASH: 65bb52e0de57f17d8d8c08f57a08011934144ae1
+SUMMARY: Audited exact optimized factorial Poisson tail envelope sharpens the permitted growing generation count to j-k(delta), k tending to infinity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: factorial_poisson_tail_envelope_audit_20261026b.md
+SOURCE_HASH: 53c5df30894e6f5e9d9c4527ccd2b733d941a414
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: finite_velocity_reset_persistence_20261026b.md
+SOURCE_HASH: cff41b1d4ff96b4af85ce383d273042f194eccf1
+SUMMARY: Finite velocity interventions retain a nearly determined binary label; inspect its exact hypotheses and current proof status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: fixed_center_minimax_covariance_diagnostic_20261026b.md
+SOURCE_HASH: f55920419208c839c5a85078b88a66bcb8fa69fa
+SUMMARY: Fixed-center envelopes: an exact matching identity and its covariance gap; inspect its exact hypotheses and current proof status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: killed_sci_positive_velocity_fibers_20261026b.md
+SOURCE_HASH: ac1276d10faea5a79182ebfb2f8aa728c9651f07
+SUMMARY: Audited constructive killed-SCI positive velocity fibers, receiving absolute continuity and L1 right continuity; positivity constants may depend on the fixed cutoff.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: killed_spatial_overlap_no_exit_floor_20261026b.md
+SOURCE_HASH: c937a878cb7ceef143912ca2051fdbb31e0b7aef
+SUMMARY: Audited old RV3/RV6 algebra on new stopped interface gives integrated conditional-branch spatial overlap<=4(T+C_R)delta without exit or velocity-tail floors.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: killed_spatial_overlap_no_exit_floor_audit_20261026b.md
+SOURCE_HASH: 21b5b13017f63e05c060c449eaf04d2d9d5461ae
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: kinetic_arrival_clock_concentration_20261026b.md
+SOURCE_HASH: ac79d8e401adc29292e317b63693d21d5793398c
+SUMMARY: Actual arrival clocks can concentrate under bounded transverse inflow; inspect its exact hypotheses and current proof status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: no_hidden_spatial_information_velocity_latch_20261026b.md
+SOURCE_HASH: 19225caf6a6e55c483e69ec9c7370b9d3d3f9077
+SUMMARY: A velocity latch fails even with position-dependent coefficients when no label remains hidden in position; inspect its exact hypotheses and current proof status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: original_markov_posterior_energy_independent_audit_20261026b.md
+SOURCE_HASH: f4b459562cfbe8acf288e17b248af9204fd182b8
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: original_renewal_cone_emission_20261026b.md
+SOURCE_HASH: b1e1c4cd5325ec86abbfb53a0bdc2786cd674757
+SUMMARY: Exact original counted-renewal occupation domination and cone-persistence mass; does not yield multiple directional representations of the same projected measure.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: physical_annulus_posterior_proof_20261026b.md
+SOURCE_HASH: d2794eebbd3e98a274b3ae8e0a8e5c4141a41725
+SUMMARY: Physical increment proposals with rejected ghosts simplify OPE/SPE; the directional Gaussian clock is not essential to their posterior-energy proofs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: posterior_binary_information_constraints_20261026b.md
+SOURCE_HASH: f21cf62b620757bd745bd5d1616e5fc0342e4be0
+SUMMARY: Exact sampled reverse-information martingale, partition maximal bound and correctly oriented Bernoulli KL dissipation; no coarse-Gaussian monotonicity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: rankwise_sign_selective_remainder_20261026b.md
+SOURCE_HASH: da3e30ce0d9651f399a613fee00776cc97ee330e
+SUMMARY: Audited exact whole-remainder rankwise synchronous/opposite-sign coupling and signed triangle envelope, including negative reflection credit with no second floor spending.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: rankwise_sign_selective_remainder_audit_20261026b.md
+SOURCE_HASH: 1205ff8b62c5a4049b98c6d82de07b144efde427
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: recent_target_source_scope_addendum_20261026b.md
+SOURCE_HASH: 633028596906fcd8ab45a5724ed4aab462750fb5
+SUMMARY: Primary equations checked for three further papers: additive Levy noise, local Brownian Morrey drift, and jump-only heat kernels do not cover arbitrary target base dependence.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: scalar_flatness_doubled_maximum_audit_20261026b.md
+SOURCE_HASH: 9fffa37dc382bad45d1a9bf2d9f530b78eb39d71
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: scalar_flatness_doubled_maximum_proof_20261026b.md
+SOURCE_HASH: e3e5c849177c59fec7a4d9a92aea23062f129b68
+SUMMARY: Audited alternative proof of existing scalar flatness compactness; computes the unresolved higher-dimensional angular mismatch and claims no new scalar theorem.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: small_clock_remainder_two_population_audit_20261026b.md
+SOURCE_HASH: 678b8edef8bfd5840aa709e62f45109443f76025
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: small_clock_remainder_two_population_obstruction_20261026b.md
+SOURCE_HASH: 3afbef2aa833cadad2df1843696c75984ec7eb17
+SUMMARY: Audited two-population deterministic-clock obstruction to coarse two-large/small-total-remainder observability; fixed ellipticity, no target conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: spatial_classifier_source_cost_audit_20261026b.md
+SOURCE_HASH: 79fbe04a40b4acb69eaf2cf2ddef9b8f8b52a2c5
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: spatial_classifier_source_cost_under_small_clock_20261026b.md
+SOURCE_HASH: 2f5ba46a8caf607fbe5b4aeaee489f26ee3cf0f2
+SUMMARY: Audited diverging original source cost for static spatial classifiers separating the small-clock cascade; general time/velocity-dependent colors remain.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: spatial_to_velocity_full_kernel_write_20261026b.md
+SOURCE_HASH: 8ffe8ae0b42bb625c41d5dd6ddc4844e228ff194
+SUMMARY: A full-kernel spatial-to-velocity write and the residence cost of its readout; inspect its exact hypotheses and current proof status.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: spatial_to_velocity_full_kernel_write_audit_20261026b.md
+SOURCE_HASH: 0f4dbe891e6059a5d47ffdf5d79afb33ec62ff10
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: stable_clock_frozen_cascade_realization_20261026b.md
+SOURCE_HASH: 8bb0bc2462490b04f6210fe1101661fc19e170df
+SUMMARY: Audited realization of each finite frozen cascade in the actual stable clock with remaining small intervals retained; event probability depends on complexity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: stable_clock_frozen_cascade_realization_audit_20261026b.md
+SOURCE_HASH: 0a541110ce0c691ccb4e7ba72bcab5c466e9cba9
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: stopped_factorial_reset_independent_audit_20261026b.md
+SOURCE_HASH: 19d280bda8b0fa432fdd6a33e66f7822973c278d
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: stopped_posterior_and_positive_fibers_independent_audit_20261026b.md
+SOURCE_HASH: 9934746c09d53528a9082429420e62fb641dae86
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: stopped_posterior_factorial_reset_budget_20261026b.md
+SOURCE_HASH: 0df61deeeb472fd1733ff92ac9627c68037e24f7
+SUMMARY: Audited fixed stopped predictor pays factorial reset genealogies, zero source, and each child original interior energy by its first birth error; projected overlap upper only.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: stopped_record_posterior_energy_20261026b.md
+SOURCE_HASH: 42e8cdb0b4034dbeb510aa53923073a3a79aae5b
+SUMMARY: Audited actual absorbing-record posterior dissipation: full INTERIOR jump energy<=delta with no exit-probability floor, via direct one-event Pythagoras on one law.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: stopped_record_posterior_energy_parent_audit_20261026b.md
+SOURCE_HASH: ad500e24c45fadaf36b356c792bfdc2704ef057b
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: time_erased_receiver_overlap_20261026b.md
+SOURCE_HASH: e91b425bb6888dacfa0fdf22901543169ad655b8
+SUMMARY: Audited full t,x-dependent actual receivers have positive source-record/spatial overlap after erasing time, forcing a nonzero temporal reveal defect; same-time overlap remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
+
+FILE: time_erased_receiver_overlap_audit_20261026b.md
+SOURCE_HASH: 9f97e472c4869fec93e0b15b55661c8358eb6007
+SUMMARY: Separate audit/reconstruction: frozen sources, provenance, verdict and exact limitations are in the report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scope only; target unresolved. Inspect exact premises and supporting audits before reuse.
+READ_NEXT: Complete statement and proof, with cited original-law interfaces.
