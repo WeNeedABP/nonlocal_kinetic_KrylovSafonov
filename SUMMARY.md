@@ -5579,3 +5579,54 @@ SUMMARY: Independent reconstruction of the weighted occupation estimate.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review only of the exact frozen source and scope identified inside; no full-target verification.
 READ_NEXT: Complete source; late_research_obligation_map_20261026.md.
 
+
+## Final auxiliary audits and finite-annulus diagnostic
+
+FILE: finite_annulus_assignment_coupling_audit_20261026.md
+SOURCE_HASH: ce40a16a0a734b33c94a2dfacd6dd189cddf0fb4
+SUMMARY: Complete separate audit of finite-annulus assignment couplings.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact finite scope only; full receiving-flux/global-barrier/target obligations remain. Numerical margins are uncertified.
+READ_NEXT: Complete file and its precise frozen-source references.
+
+FILE: late_auxiliary_parent_reconstruction_20261026.md
+SOURCE_HASH: 1bee16b53c82ebef72a9aaa89f5fb75737bdcd04
+SUMMARY: Parent reconstruction of late auxiliary interfaces.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact finite scope only; full receiving-flux/global-barrier/target obligations remain. Numerical margins are uncertified.
+READ_NEXT: Complete file and its precise frozen-source references.
+
+FILE: late_research_obligation_map_20261026.md
+SOURCE_HASH: 144cb68d6d29d990794833c942a259e8c49ab14b
+SUMMARY: Late-window obligation map and the next executable step.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact finite scope only; full receiving-flux/global-barrier/target obligations remain. Numerical margins are uncertified.
+READ_NEXT: Complete file and its precise frozen-source references.
+
+FILE: projective_exact_overlap_corrected_probe_review_20261026.md
+SOURCE_HASH: 88b249b848794b31832f0d1f26345aba97970ae2
+SUMMARY: Separate formula and output reconciliation of the focused KP6 rerun.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact finite scope only; full receiving-flux/global-barrier/target obligations remain. Numerical margins are uncertified.
+READ_NEXT: Complete file and its precise frozen-source references.
+
+FILE: projective_fixed_assignment_probe_20261026.json
+SOURCE_HASH: f5f81387147a1359ca2d09dd9a1be058fbd809cb
+SUMMARY: Finite assignment diagnostic source or recorded output.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact finite scope only; full receiving-flux/global-barrier/target obligations remain. Numerical margins are uncertified.
+READ_NEXT: Complete file and its precise frozen-source references.
+
+FILE: projective_fixed_assignment_probe_20261026.md
+SOURCE_HASH: a03b1c555fcdb69f6e73f1ad10e20e31481f8434
+SUMMARY: A fixed-profile finite-annulus assignment diagnostic.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact finite scope only; full receiving-flux/global-barrier/target obligations remain. Numerical margins are uncertified.
+READ_NEXT: Complete file and its precise frozen-source references.
+
+FILE: projective_fixed_assignment_probe_20261026.py
+SOURCE_HASH: 8d43299adfe0032a56ceb046367cb6859299b7b0
+SUMMARY: Finite assignment diagnostic source or recorded output.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact finite scope only; full receiving-flux/global-barrier/target obligations remain. Numerical margins are uncertified.
+READ_NEXT: Complete file and its precise frozen-source references.
+
+FILE: projective_fixed_assignment_probe_review_20261026.md
+SOURCE_HASH: cbfe685e891071834ba73181f478d657393e8a1a
+SUMMARY: Separate review of the fixed-profile assignment diagnostic.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact finite scope only; full receiving-flux/global-barrier/target obligations remain. Numerical margins are uncertified.
+READ_NEXT: Complete file and its precise frozen-source references.
+

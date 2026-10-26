@@ -59,6 +59,30 @@ supermartingale property. The chosen epsilon gives the displayed
 beta^(sigma/(1+sigma))/C error. This rejects only the proposed deep
 inward well scaling, not all global profiles.
 
+## Final actual-contact and assignment checks
+
+AHC `actual_holder_contact_20261026.md`, final
+`8722b80e982a3512edae778e9dc0968d0c35c42e`: complete final read and
+reconstruction finds no gap in its stated local scope. The maximizing
+spatial pair supplies the two original kernels and the correct upper
+viscosity inequality. The rescaled transport factor is alpha because
+rho^(1+sigma)=r. The unrestricted spatial envelope equals the same-point
+velocity envelope when its penalty bounds the spatial seminorm; this
+identity is exact and blocks removal of the separated-pair boundary.
+The compact-alpha expansion does not imply matching logarithmic tails;
+the final cutoff/tanh counterfamily correctly repairs that prior claim.
+The weighted principal-value identity requires the explicitly additional
+tail hypothesis. No global velocity comparison follows.
+
+FAC `finite_annulus_assignment_coupling_20261026.md`, frozen
+`76cf30db3215fea7745df9d76b7876bd8dc1a6c4`, has a complete separate
+audit `ce40a16a0a734b33c94a2dfacd6dd189cddf0fb4`, read in full by the
+parent. Its exact product-bin marginal construction, assignment reduction
+and M omega(2h) cost bound agree with direct reconstruction. The parent
+authored FAC; this paragraph records review reconciliation, not a fresh
+independent audit. Its fixed-annulus approximation does not pay any
+global angular, tail, positive-exponent or PDE comparison obligation.
+
 ## Exact remaining boundary
 
 The new color, entropy and Fourier interfaces still do not bound the

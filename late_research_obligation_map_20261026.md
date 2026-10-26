@@ -91,6 +91,8 @@ results above have separate complete audits saved beside them.
 
 To reopen the parked global coupling search, test a finite-annulus,
 equal-mass-bin coupling rather than another list of reset/cycle sizes:
+FAC (`finite_annulus_assignment_coupling_20261026.md`, `76cf30db...`)
+now proves the exact finite construction and its within-bin error.
 
 1. Restrict the COMMON stable floor lambda |w|^(-1-sigma)dw to a fixed
    even annulus a<=|w|<=b. Partition it into N bins mu_j of exactly equal
@@ -109,8 +111,12 @@ equal-mass-bin coupling rather than another list of reset/cycle sizes:
    errors, the unmatched-kernel term, transport, and both angular tails.
 4. Only a strict continuum margin with all these errors paid would
    justify the next global stopped-barrier/localization step. A failed
-   finite matrix search remains a diagnostic. No such bin computation
-   or certificate has been executed in this window.
+   finite matrix search remains a diagnostic. The late
+   `projective_fixed_assignment_probe_20261026.md` evaluated 24-bin
+   representative assignments for three OLD fixed profiles. Its huge
+   explicit bin-error bounds prevent any certified control improvement.
+   Assignment-based profile policy iteration with paid errors and a
+   continuum certificate remains unexecuted.
 
 The alternative next action is analytic: prove an actual-time signed
 estimate for the remaining small receiving increments on the SAME LCO/
@@ -118,3 +124,8 @@ TSU tube law, retaining the full PDE and all original jumps. Snapshot
 Gamma absorption, time-integrated spatial TV, or deleting the residual
 generator does not establish that estimate. These are the exact two
 continuation interfaces; the unrestricted target is not resolved.
+
+Parent closeout update: the preceding computation-status sentence was
+updated after this map first froze, to reflect the completed FAC probe.
+The exact next step is adaptive bin/cell cost bounds and profile optimization,
+not repetition of the same coarse fixed-profile sample.

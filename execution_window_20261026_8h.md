@@ -138,3 +138,21 @@ This log will record verified commits and the actual final boundary.
   remain open. KP6/KP13 prior constructions were recovered and attribution
   corrected; negative finite LP probes are not impossibility certificates.
   The fixed deadline remains17:22:30Z.
+
+- 17:14:26Z: milestone8 push/readback verified main
+  `850f6706a87f9648fae6dcca457f79b1484a5500`, tree
+  `24719a0b16daa6b5316f538220ae9f0f57c66046`. Fifty-two changed/new
+  files saved, all1155 untouched prior entries identical; complete tree
+ 1207 entries. This includes the late source-color estimates, cone barrier,
+  exact obstructions, audits, corrected probes, and FAC construction.
+  FAC's separate audit and final closeout are saved in the next commit.
+
+- 2026-10-26T17:23:08Z: fixed deadline has been reached. Observed elapsed wall
+  time since09:22:30Z is 8h0m38s. Research is CLOSED because
+  the authorized eight-hour window expired. The target remains unresolved;
+  no platform-limit or completed-solution boundary is substituted.
+  All workers and known numerical sessions have completed. The attempted
+  OS process inventory was unavailable (/proc not mounted). Final source
+  hashes and the exact authoritative target were checked. Final commit/push
+  verification is closeout work after the research deadline, not a renewed
+  research window. This entry is included in that closeout commit.

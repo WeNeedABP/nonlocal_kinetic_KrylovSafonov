@@ -13,8 +13,8 @@ be added.
 - [checkpoint.md](checkpoint.md): exact target, results, remaining obligations.
 - [SUMMARY.md](SUMMARY.md): source index and hashes; inspect proofs before reuse.
 - [Research procedure](mathematical_research_goal.md).
-- [Active window](execution_window_20261026_8h.md): fixed 26 October
-  09:22:30–17:22:30 UTC. [Historical recovery](window_closeout_recovery_20261025c.md)
+- [Completed window](execution_window_20261026_8h.md): fixed 26 October
+  09:22:30–17:22:30 UTC; closed at the authorized deadline. [Historical recovery](window_closeout_recovery_20261025c.md)
   distinguishes restored proofs from missing old review reports.
 
 ## Strongest current results
@@ -84,7 +84,9 @@ are audited interfaces, not closures.
 
 A separate concrete coupling action is the
 [finite-annulus assignment formulation](finite_annulus_assignment_coupling_20261026.md),
-with exact marginals and explicit within-bin errors. A global angular
+with exact marginals and explicit within-bin errors. The first fixed-profile
+probe remains uncertified; next use adaptive cell bounds and optimize the
+profile. A global angular
 sign and the PDE comparison remain open. Symmetric and arithmetic-cycle
 controls were already KP6/KP13; [reconciliation](refined_symmetric_floor_coupling_20261026.md)
 preserves that attribution and KP14's parked searches. The
