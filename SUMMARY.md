@@ -9,10 +9,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
 
 FILE: checkpoint.md
-SOURCE_HASH: b82e45771a1600570e4fd995a8ec1975cc3645a7
-SUMMARY: Exact target, fixed8h window, current audited results and remaining same-record spatial comparison. Numerical evidence is finite-stencil only; no complete candidate.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve the source hypotheses, conditional inputs and review scope. Full target remains unresolved.
-READ_NEXT: Complete statement/proof or numerical manifest, named audit, and current checkpoint obligation.
+SOURCE_HASH: cbb2e09c3d33ea6e600c71c173ddca70def51cad
+SUMMARY: Current exact target and active fixed window, inherited supporting results and new independently checked auxiliary results.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Receiving collision flux, global coupling sign and unrestricted Holder estimate remain open.
+READ_NEXT: Complete statement, proof and cited audit.
 
 
 FILE: angular_audit.md
@@ -394,10 +394,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or 
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
 
 FILE: README.md
-SOURCE_HASH: 5e0c84dafbc8e0c13395133f0f316d80039ad154
-SUMMARY: Established overview: unrestricted target unresolved. Strongest finite controlled protocol is RCA+SOR; RCS gives a uniform clock and original-occupation domination. Microscopic tube flux and contact transport remain open.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve the source hypotheses, conditional inputs and review scope. Full target remains unresolved.
-READ_NEXT: Complete statement/proof or numerical manifest, named audit, and current checkpoint obligation.
+SOURCE_HASH: d13a6cb3f560595ce86fe2ddf3cbcad9682dee78
+SUMMARY: Established concise research overview with new-window WRC/FCR/FSH/UBA auxiliary progress and exact open target links.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read precise source proofs and scopes before reuse.
+READ_NEXT: Complete statement, proof and cited audit.
 
 
 FILE: refreshment_probe.md
@@ -5630,3 +5630,51 @@ SUMMARY: Separate review of the fixed-profile assignment diagnostic.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact finite scope only; full receiving-flux/global-barrier/target obligations remain. Numerical margins are uncertified.
 READ_NEXT: Complete file and its precise frozen-source references.
 
+
+FILE: whole_remainder_quantile_coupling_20261026b.md
+SOURCE_HASH: 314b50371926fdf36ef9c6ed9b05b916c880581d
+SUMMARY: CHECKED WRC1–5: exact whole-remainder quantile coupling, sharp difference-tail coefficient, higher-order contrast gain, and actual finite-proposal implementation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No global angular contraction or PDE bridge; tail envelope cannot be replaced by an unproved density bound.
+READ_NEXT: Complete statement, proof and cited audit.
+
+FILE: whole_remainder_quantile_coupling_audit_20261026b.md
+SOURCE_HASH: 8c366b41a817ded4e2cf6d62a70b17c1580e9d01
+SUMMARY: Separate entropy_flux reconstruction of frozen WRC; NO_GAP_FOUND in auxiliary scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No target or global cost audit.
+READ_NEXT: Complete statement, proof and cited audit.
+
+FILE: full_clock_color_replacement_20261026b.md
+SOURCE_HASH: ee5580d7671a020f3b6d2cdf5066f05970c1f1c1
+SUMMARY: CHECKED FCR: all-q current-color replacement costs original energy times one logarithm; actual smooth example proves logarithmic necessity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Different current priors, Hessian covariance, exits and cutoff closure remain.
+READ_NEXT: Complete statement, proof and cited audit.
+
+FILE: full_stable_early_hessian_obstruction_20261026b.md
+SOURCE_HASH: b46c8173b6f232198efc3c81473b57b946ecec86
+SUMMARY: CHECKED FSH: full stable actual dynamics preserve positive early Hessian current with smaller energy/source budgets.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the specified energy/source-only payment is excluded; initial entropy and full signed balance remain.
+READ_NEXT: Complete statement, proof and cited audit.
+
+FILE: clock_color_and_hessian_parent_audit_20261026b.md
+SOURCE_HASH: 0980234e87e132ef6fcf909c3a307f8a01635fb2
+SUMMARY: Independent parent reconstruction of complete FCR and FSH proofs and critical existing interfaces; NO_GAP_FOUND.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Auxiliary scalar scope; not full target verification.
+READ_NEXT: Complete statement, proof and cited audit.
+
+FILE: unequal_mass_barycentric_assignment_20261026b.md
+SOURCE_HASH: 5cf78543179e875065751530753838728ce0c49c
+SUMMARY: CHECKED UBA: unequal-mass exact product-bin controls, synchronous diagonal, signed curvature certificates and quadratic barycenter error.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Quadratic bound concerns this product class; all angular/tail/positive-exponent and PDE obligations remain.
+READ_NEXT: Complete statement, proof and cited audit.
+
+FILE: unequal_mass_barycentric_assignment_parent_audit_20261026b.md
+SOURCE_HASH: 6d30607ed6231513867dafe59bbfd8ab96097220
+SUMMARY: Independent parent reconstruction of frozen UBA1–4; NO_GAP_FOUND.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No numerical or continuum sign certificate.
+READ_NEXT: Complete statement, proof and cited audit.
+
+FILE: execution_window_20261026_8h_b.md
+SOURCE_HASH: 30d91569fecdd510e2c2f30cd5a4e18e5f9fbcf8
+SUMMARY: New authorized eight-hour window, observed start18:32:01Z26October and fixed deadline02:32:01Z27October2026; active.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Do not renew deadline on resumption; report actual timing only.
+READ_NEXT: Complete statement, proof and cited audit.

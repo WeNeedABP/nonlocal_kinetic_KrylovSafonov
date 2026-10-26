@@ -17,6 +17,29 @@ be added.
   09:22:30–17:22:30 UTC; closed at the authorized deadline. [Historical recovery](window_closeout_recovery_20261025c.md)
   distinguishes restored proofs from missing old review reports.
 
+## Active continuation: 26–27 October 2026
+
+The new fixed window is 18:32:01–02:32:01 UTC, recorded in
+[the window log](execution_window_20261026_8h_b.md). The earlier eight-hour
+window remains historical. The unrestricted target remains open.
+
+New separately reviewed auxiliary results:
+
+- [Whole-remainder quantile coupling](whole_remainder_quantile_coupling_20261026b.md)
+  preserves the original kernels and improves the difference-tail coefficient
+  above order one. Its finite-proposal implementation is exact; a global
+  kinetic contraction is still missing.
+- [All-clock color replacement](full_clock_color_replacement_20261026b.md)
+  pays every current clock size by original energy times one logarithm.
+  The logarithm is necessary for the stated class. The remaining prior-color
+  Hessian covariance is not thereby paid.
+- [Full-stable early Hessian example](full_stable_early_hessian_obstruction_20261026b.md)
+  rules out an energy/source-only early-current bound with all jumps retained;
+  initial entropy and the full signed balance remain essential.
+- [Unequal-mass cell certificates](unequal_mass_barycentric_assignment_20261026b.md)
+  give exact marginal couplings and quadratic product-bin errors. Current
+  policy searches remain numerical diagnostics pending all error certificates.
+
 ## Strongest current results
 
 In d=1, [linear original near-meetings](linear_original_nearmeeting_20261026.md)

@@ -2,7 +2,7 @@
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. No complete full-target proof or admissible counterexample exists.
 
-REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov; remote main last verified at 850f6706a87f9648fae6dcca457f79b1484a5500; GIT_SYNC COMMIT_AND_PUSH. Selected snapshot at /workspace/scratch/b4f8616e44ce/nonlocal_kinetic_KrylovSafonov, not a complete local git checkout. Preserve all unmaterialized files through base-tree commits and expected-head non-force updates. No pre-existing user work found. README.md is the established overview; SUMMARY.md is the source index.
+REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov; remote main recovered at 3a9b4691e644cfb672d2360b942d25cef48a2f06; GIT_SYNC COMMIT_AND_PUSH. Selected files materialized at /workspace/scratch/195ad8775567/nonlocal_kinetic_KrylovSafonov; no local git checkout or pre-existing work. Preserve unmaterialized files through base-tree commits and expected-head non-force updates. README.md is the established overview; SUMMARY.md is the source index. No AGENTS.md exists in the recursive base tree.
 
 ## EXACT_TARGET
 
@@ -67,7 +67,21 @@ Establish a uniform Euclidean interior Holder estimate for every stated kernel a
 
 ## EXECUTION
 
-NEW authorized 8-hour window: observed start2026-10-26T09:22:30Z; FIXED DEADLINE2026-10-26T17:22:30Z. Europe/Zurich10:22:30–18:22:30 on26October2026. Explicit8h budget supersedes stale four-hour template wording. Includes orientation; do not renew on resumption. AUTO research execution is CLOSED at the fixed deadline. Final closeout observation 2026-10-26T17:23:08Z; measured wall time since launch 8h0m38s. The boundary reason is expiry of the newly authorized eight-hour window; no solution or platform failure is claimed. Final synchronization continues only to preserve this completed window. Active-compute duration is not separately measured. Current record: execution_window_20261026_8h.md. Earlier windows and their recovery limitations remain historical in execution_window_20261025_4h_c.md and window_closeout_recovery_20261025c.md.
+NEW authorized 8-hour window: observed start 2026-10-26T18:32:01Z; FIXED DEADLINE 2026-10-27T02:32:01Z. Europe/Zurich 26 October 19:32:01 to 27 October 03:32:01. Explicit 8h budget supersedes the four-hour template wording. Orientation is included. This deadline must remain fixed across resumptions. AUTO research is ACTIVE. Active-compute duration is not separately measured. Record: execution_window_20261026_8h_b.md. Earlier window 09:22:30–17:22:30 UTC is CLOSED and retained in execution_window_20261026_8h.md; inherited results below come from that window.
+
+## CURRENT_WINDOW_PROGRESS
+
+The exact original marked target was recovered and compared byte-for-byte with launch_message.txt. Main was recovered at 3a9b469. README remains the established overview. No AGENTS.md exists in the complete 1213-entry base tree. Imported source bytes were checked against remote Git blob hashes and materialization-only trailing newlines were removed.
+
+CHECKED WRC1–5: whole_remainder_quantile_coupling_20261026b.md (314b50371926fdf36ef9c6ed9b05b916c880581d) constructs exact whole-remainder rank couplings, sharp difference-tail coefficient D^sigma, profile-envelope bounds, and finite-proposal cutoff implementation preserving lambda,Lambda. For sigma>1 this coefficient is smaller than independent mismatch, but tail control is not pointwise density control. Separate entropy_flux audit found no gap. Global angular sign and PDE bridge remain open.
+
+CHECKED FCR1–8: full_clock_color_replacement_20261026b.md (ee5580d7671a020f3b6d2cdf5066f05970c1f1c1) pays both legitimate current-color replacements over ALL current clock sizes at cost C H E[1+log(1+CT/(HE))]. A stationary smooth actual example proves the logarithmic order necessary. Parent separately reconstructed the complete proof and source interfaces. It does not compare different priors or pay the surviving covariance/Hessian current.
+
+CHECKED FSH1–4: full_stable_early_hessian_obstruction_20261026b.md (b46c8173b6f232198efc3c81473b57b946ecec86) retains every actual stable jump, source/energy O(T^(1+sigma)), and positive fixed-annulus early Hessian current >=cT. This excludes the stated energy/source-only early payment, not an initial-entropy/full-signed-balance estimate or the target. The independent parent reconstruction is in clock_color_and_hessian_parent_audit_20261026b.md.
+
+CHECKED UBA1–4: unequal_mass_barycentric_assignment_20261026b.md (5cf78543179e875065751530753838728ce0c49c) allows arbitrary bin masses, exact synchronous diagonals, and signed curvature/barycenter certificates with quadratic product-cell errors. It is not an O(h^2) approximation of all possible within-cell couplings. Parent reconstruction found no gap. Representative numerical improvement was reversed by full product-bin integration; revised searches use product costs and remain uncertified.
+
+ACTIVE: receiving dynamic-adjoint/boundary law derivation; full-q Hessian color replacement using the new FCR payment; exact product-bin policy certification; quantitative flatness and finite temporal-degree diagnostics. The source-side receiving-flux bottleneck is unchanged. Parent owns shared summaries and GitHub synchronization; no complete target candidate is present.
 
 ## STRONGEST_ESTABLISHED_BASELINE
 
@@ -77,7 +91,7 @@ Full-class auxiliary phase/spread/current results and subcritical kinetic Green 
 
 SRE (single_reset_entropy_transfer_20261025c.md, frozen f2782d2082174433c74d4e4fdb1929b94e0d34d4) pays logarithmic reset entropy, actual near-extremal gaps and actual solution energy; it matches physical clock and receiving U at two nearby positions. BCE extends to sequential resets. The prior full SRE review text was not recovered; surviving review attestations and fragments are explicitly distinguished in the recovery register. RTB is only the conditional spatial-translation-to-TV convolution lemma.
 
-## NEW_RESULTS_THIS_WINDOW
+## INHERITED_RESULTS_20261026_FIRST_WINDOW
 
 1. Full-dimensional actual geometry is now proved and separately reviewed. crossing_geometry_20261026.md gives a scalar fixed-age crossing without second moments; adaptive_geometric_steering_20261026.md gives vector proximity; the stronger one_coordinate_geometric_steering_20261026.md (OCG, frozen0d7cdbfeb77664d6d9e3ed111b870007e93ef84b) uses supergeometric steering only of coordinate0, at a fixed positive age, with O(loglog1/l) resets, total log-ratio O(log1/l), and unchanged coordinate1 energy O(delta). fixed_window_proximity_20261026.md (FWP, frozen93b273ec4bf598c9ff8e1c2d9c026871eccfac9e) maintains |X0-X1|<l throughout a fixed positive-length window on an event of structural positive probability. Its final observation rate is bounded independently of l; common-U squared error is C delta. Each source has a complete separate *_audit_20261026.md report finding NO_GAP_FOUND in its stated actual-law scope. The actual PDE/essential-norm interface is now separately reviewed in SCI below; no arbitrary rough martingale uniqueness is assumed.
 
@@ -175,10 +189,17 @@ The exact PDE instantiation is supplied by SCI in the stated classical domain. T
 
 Do not restart unchanged: full joint forward UI, generic terminal spatial UI, unsigned radial-label absorption, pure phase-area moments implying UI, bare nonlinear MHP monotonicity, instantaneous quadratic entropy closure paid only by global concentration, arbitrary large-population critical occupation, mass-only positive envelopes in d>=2, free-flight replacement of actual residual noise, label-dependent coarse-cone routing, or conditional-clock removal without proof. The newly refuted ungated record premise and small-total-variation terminal repair are method obstructions, not target counterexamples.
 
-## ARTIFACTS_AND_WORKERS
+## INHERITED_FIRST_WINDOW_CLOSEOUT
 
 All research workers are stopped, and all known computation sessions completed. The final process inventory command was unavailable because /proc is not mounted; no independent OS-wide process inventory is claimed. The parent maintains this checkpoint/README/SUMMARY and final synchronization. All supporting arguments, audits and finite diagnostics are preserved. Milestone8 was pushed and read back at 850f6706a87f9648fae6dcca457f79b1484a5500; the commit containing this closeout adds the final audits, FAC probe and updated navigation. Its final SHA and push verification are reported separately, avoiding a self-referential commit hash.
 
-FINAL_OUTCOME: Target v1 remains UNRESOLVED. No full-target proof or admissible counterexample. Strongest new auxiliary results include all-dimensional actual spatial Fourier decay; scalar random spatial occupation translation and factorized-clock comparison; original common-observation mass comparable to width; normalized O(delta log(e/delta)) source-color freezing; and the strict velocity-dominant capture barrier. Exact receiving collision flux, global angular contraction, and the all-dimensional target bridge remain open.
+INHERITED_FIRST_WINDOW_OUTCOME: Target v1 remains UNRESOLVED. No full-target proof or admissible counterexample. Strongest new auxiliary results include all-dimensional actual spatial Fourier decay; scalar random spatial occupation translation and factorized-clock comparison; original common-observation mass comparable to width; normalized O(delta log(e/delta)) source-color freezing; and the strict velocity-dominant capture barrier. Exact receiving collision flux, global angular contraction, and the all-dimensional target bridge remain open.
 
-NEXT_EXECUTABLE_ACTION: On the analytic route, estimate the small receiving jumps in the SAME original transverse tube flux, using the full actual PDE and retaining its interior source. On the coupling route, replace the coarse FAC representatives by adaptive certified cell costs, optimize the profile, and pay all angular, tail and positive-exponent errors before claiming a global stopped comparison. Repeating the unchanged KP13/KP14 or coarse fixed-profile searches is not the next step.
+INHERITED_NEXT_ACTION: On the analytic route, estimate the small receiving jumps in the SAME original transverse tube flux, using the full actual PDE and retaining its interior source. On the coupling route, replace the coarse FAC representatives by adaptive certified cell costs, optimize the profile, and pay all angular, tail and positive-exponent errors before claiming a global stopped comparison. Repeating the unchanged KP13/KP14 or coarse fixed-profile searches is not the next step.
+
+
+## CURRENT_ARTIFACTS_AND_WORKERS
+
+Active independent agents: assignment_coupling, entropy_flux, alternative_analysis, clock_hessian, and their delegated workers where live. The parent has separately audited FCR/FSH and UBA; entropy_flux separately audited WRC. No complete candidate exists. GitHub writes are serialized by the parent and preserve all unmaterialized files using the base tree.
+
+CURRENT_NEXT_ACTION: Use all-q color payment in an actual Hessian replacement, and quantify the receiver boundary law while retaining the unresolved initial-gap and original-observation identities. In parallel certify product-bin policy costs and test global angular contraction. The fixed eight-hour deadline remains 2026-10-27T02:32:01Z; no early termination boundary has occurred.
