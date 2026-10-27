@@ -12,8 +12,9 @@ retained verbatim in [checkpoint.md](checkpoint.md).
 - [Checkpoint](checkpoint.md): exact target, latest state and obligations.
 - [Source/hash index](SUMMARY.md): locate proofs and scoped reviews.
 - [Research procedure](mathematical_research_goal.md).
-- [Fixed research window](execution_window_20261026_8h_b.md):
-  26 October18:32:01 to27 October02:32:01 UTC; now closed. Tool stalls and preservation overruns are recorded.
+- [Current research window](execution_window_20261027_8h_a.md):
+  27 October12:12:52 to20:12:52 UTC; active. The previous window is closed
+  and its full checkpoint is retained in [the prior checkpoint](checkpoint_before_20261027a.md).
 
 ## Strongest current results
 

@@ -1,3 +1,29 @@
+# Current window navigation — 2026-10-27a
+
+FILE: README.md
+SOURCE_HASH: 268a9a60aefbf8b0f1ba3c437dc1be25dc6d828d
+SUMMARY: Established overview updated for the new eight-hour research window. Full exact target remains unresolved; inherited near-local theorem and principal bottlenecks retain their precise scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source scopes; unrestricted target remains unresolved.
+READ_NEXT: Current checkpoint and named proof files.
+
+FILE: checkpoint.md
+SOURCE_HASH: a82ff9789ed714d0405ebb0be1a610837c81554c
+SUMMARY: Active20261027a checkpoint: exact target retained verbatim, fixed new window12:12:52–20:12:52UTC, current proof/approximation/hitting obligations and actual worker state.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source scopes; unrestricted target remains unresolved.
+READ_NEXT: Current checkpoint and named proof files.
+
+FILE: checkpoint_before_20261027a.md
+SOURCE_HASH: 3315024ca2932f29119faf0dd621a3255b9e2365
+SUMMARY: Complete inherited checkpoint from remote main6612122, preserved byte-for-byte. Historical results, exact target and prior closeout record; earlier window remains closed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source scopes; unrestricted target remains unresolved.
+READ_NEXT: Current checkpoint and named proof files.
+
+FILE: execution_window_20261027_8h_a.md
+SOURCE_HASH: 4ed6868fb094d29e999996e42a3c0f7df3f56237
+SUMMARY: Observed start and fixed eight-hour deadline for this newly authorized run; actual timing, milestones and final boundary. No active-time claim.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source scopes; unrestricted target remains unresolved.
+READ_NEXT: Current checkpoint and named proof files.
+
 # Research summary index
 
 Read this index first on resumption; verify source hashes before relying on entries. The exact target remains unresolved. Status labels concern only the named auxiliary claims.
@@ -7,12 +33,6 @@ SOURCE_HASH: 64805277286a091ae28f0cbea6b485e5fb8ce8d3
 SUMMARY: Authoritative research procedure v2.1, read completely; exact target, substantive probes, audit, persistence and summary-first retrieval required.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Procedure, not mathematical evidence.
 READ_NEXT: Sections 9–11; reread completely if changed.
-
-FILE: checkpoint.md
-SOURCE_HASH: b82735f7998f560d34c6ccce9cd9a7d53067ec58
-SUMMARY: Current exact target, fixed eight-hour deadline, milestone-six state, preserved inherited results and precise open interfaces. Target unresolved; research active.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
-READ_NEXT: Complete named source and its frozen-source reviews.
 
 FILE: angular_audit.md
 SOURCE_HASH: c4560d6a4d86244798ea656d32cccffdffa9fd01
@@ -391,12 +411,6 @@ SOURCE_HASH: 36943ede2a2cef66b9ad404189a70021ae4c1cd2
 SUMMARY: Root independent NO_GAP_FOUND for frozen 76ef72edc6fa19f839079f929ca190676548701c, including the infimum over all representations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strict contrast; no target counterexample or Holder verdict.
 READ_NEXT: Fubini reduction and Hadamard norm reconstruction.
-
-FILE: README.md
-SOURCE_HASH: ccc4dd670488da348e73daeedd8fd81f46655b8d
-SUMMARY: Established concise overview and navigation. Corrected stopped-posterior PDE application, reviewed growing controls and actual relay/coupling constraints; target unresolved.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source premises and stated review scope; complete target remains unresolved.
-READ_NEXT: Complete named source and its frozen-source reviews.
 
 FILE: refreshment_probe.md
 SOURCE_HASH: 283f37324fe8ff153fc76205b10e3a82882d86cb

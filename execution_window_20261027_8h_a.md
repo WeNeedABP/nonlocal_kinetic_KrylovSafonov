@@ -1,0 +1,12 @@
+# New authorized research window — 27 October 2026
+
+- Observed beginning, including orientation: 2026-10-27T12:12:52Z.
+- Authorized wall-clock budget: 8 hours.
+- Fixed deadline: 2026-10-27T20:12:52Z.
+- User-facing timezone Europe/Zurich: 13:12:52–21:12:52 on27 October2026.
+- The explicit PROJECT_WINDOW_BUDGET supersedes the carried-over four-hour wording. Earlier expired windows remain closed.
+- Execution mode AUTO; research ACTIVE. Active-compute duration is not separately measured.
+- Repository main began at6612122f04d0fb6c9613e2093ce3c4e904ce10ac. GitHub connector is usable; direct clone lacked credentials. Preserve the complete remote tree in ordinary expected-head fast-forward commits.
+- Observed clock at12:16:20Z: target recovered, exact marker bytes matched, primary files materialized and Git blob hashes verified, three substantive workers running. No research outcome claimed from orientation.
+
+Append genuine material milestones and final boundary here. The deadline must remain unchanged across resumptions.
