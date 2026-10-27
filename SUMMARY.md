@@ -7594,3 +7594,21 @@ SOURCE_HASH: f34420ddc60d1cc5f45b1f0152078efbf5a59341
 SUMMARY: Auxiliary investigation from the active window. Inspect the full hypotheses, status and remaining obligation before reuse; no unrestricted target conclusion.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact premises and review scope; complete original target remains unresolved.
 READ_NEXT: Complete named source and its frozen-source reviews.
+
+FILE: fixed_order_viscosity_liouville_openness_20261027.md
+SOURCE_HASH: 3d79af22f49d055ee66e6a83bee95404edfe07cb
+SUMMARY: CHECKED FVO conditional order-openness: ancient continuous-viscosity nonlocal Pucci Liouville at fixed sigma0 implies nearby classical Holder estimates. Intermediate tails retained; classical Holder supplies only classical Liouville. Two-sided approximation and endpoint control remain open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve precise hypotheses and scope. Exact all-order target remains unresolved.
+READ_NEXT: Complete source and scoped reviews.
+
+FILE: near_local_recovery_primary_geometry_audit_20261027.md
+SOURCE_HASH: 12796d7b40f9db64ad3e6b4d16e36940de12963d
+SUMMARY: Fresh independent recovery audit of the near-local exact-target chain and primary Hao--Zhang source-time geometry. No gap found in the proper near-local band; no all-order conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve precise hypotheses and scope. Exact all-order target remains unresolved.
+READ_NEXT: Complete source and scoped reviews.
+
+FILE: fixed_order_viscosity_openness_independent_audit_20261027.md
+SOURCE_HASH: 389c641dd833be8ebdde5c6d62611a1b02c08356
+SUMMARY: Independent reconstruction of FVO, including below-one seminorm finiteness, retained nonlocal tails and a bounded-cusp diagnostic showing one-sided residual does not bound the opposite source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve precise hypotheses and scope. Exact all-order target remains unresolved.
+READ_NEXT: Complete source and scoped reviews.

@@ -13,7 +13,7 @@ retained verbatim in [checkpoint.md](checkpoint.md).
 - [Source/hash index](SUMMARY.md): locate proofs and scoped reviews.
 - [Research procedure](mathematical_research_goal.md).
 - [Fixed research window](execution_window_20261026_8h_b.md):
-  26 October18:32:01 to27 October02:32:01 UTC; do not reset on resumption.
+  26 October18:32:01 to27 October02:32:01 UTC; now closed. Tool stalls and preservation overruns are recorded.
 
 ## Strongest current results
 
@@ -72,8 +72,9 @@ analytic step is a uniform original-process critical-density hitting
 estimate for nonlocal Pucci supersolutions. The
 [one-sided Jensen residual lemma](nonlocal_jensen_uniform_residual_20261026b.md)
 removes a smoothing-error obstacle but supplies neither that hitting bound
-nor a two-sided viscosity approximation. Order-continuation must not assume
-either missing implication. The alternative probability route still needs
+nor a two-sided viscosity approximation. The [fixed-order continuation reduction](fixed_order_viscosity_liouville_openness_20261027.md)
+identifies continuous-viscosity nonlocal Liouville and lower-endpoint
+control as the precise extra obligations. The alternative probability route still needs
 same-time spatial overlap or payment of the full solution-dependent passive
 current. Generic endpoint concentration and several frozen-prior shortcuts
 are refuted; scoped code-family tests do not settle general hidden memory.

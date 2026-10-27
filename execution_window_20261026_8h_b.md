@@ -4,7 +4,7 @@ Observed start: 2026-10-26T18:32:01Z.
 Fixed deadline: 2026-10-27T02:32:01Z.
 Runtime timezone: Etc/UTC. Optional Europe/Zurich conversion: 19:32:01 to 03:32:01 next day.
 Budget: 8 hours, including orientation. Explicit budget resolves stale four-hour wording.
-Mode: AUTO, active. Do not renew this deadline on resumption.
+Mode: AUTO, CLOSED; preservation-only closeout. Do not renew this deadline on resumption.
 Target: exact marked statement in launch_message.txt, retained in checkpoint.md.
 Base: main at 3a9b4691e644cfb672d2360b942d25cef48a2f06.
 Persistence: selected local snapshot, GitHub tree commits with expected-head updates.
@@ -33,3 +33,6 @@ No claim of active-compute duration or background continuation is made.
 - 2026-10-26T23:26:31Z: seventh active milestone, 294m30s elapsed. Direct harmonic replacement includes exiting jumps in the energy budget. Exact signed whole-remainder controls and two conditional global-cost-to-Holder bridges have written proofs and scoped reviews. The global cost sign and exact target remain open. A near-local viscosity bridge is under investigation. Sixth milestone3ad81fd9281997178bd61df4244de57c7a262283 was pushed and read back at22:37:51Z. No execution boundary; fixed deadline unchanged.
 
 - 2026-10-27T01:28:14Z: recovery after the root blob-upload call was interrupted following a tool-reported7088.2s stall. Remote main remains3ad81fd; M7 was not pushed. Other workers saved the near-local exact-target band and fixed-order high-contrast global-cost obstruction. Old agents were no longer live; scoped recovery reviewers started. Elapsed416m13s is wall time, not active-compute duration. Fixed deadline02:32:01Z unchanged; research continues.
+
+- 2026-10-27T06:13:23Z: first recovered clock after further upload stalls; fixed deadline had passed. Elapsed11h41m22s is wall time, not active-compute duration. New research stopped; only preservation and synchronization followed. No new budget was inferred.
+- 2026-10-27T06:15:35Z: root clock confirms overdue boundary. M8 retained contents subsequently pushed and read back at84ef70fc9f791c227df88e31d86db2f7c8e4ca29. Final closeout adds the last recovery/continuation notes and navigation. Local snapshot rollback was repaired from retained exact content/hash records; no mathematical result was invented during recovery.
