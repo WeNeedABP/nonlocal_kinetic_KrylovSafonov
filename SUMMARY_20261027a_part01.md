@@ -40,6 +40,11 @@ SOURCE_HASH: 9f8269bb9f801e224ab46ae74609f3d8e4dced10
 SUMMARY: Positive velocity diffusion at every fixed nonlocal order. Exact hypotheses, status, limitations and scoped reviews are in the named source.
 READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
 
+FILE: almost_every_time_spatial_frostman_20261027a.md
+SOURCE_HASH: 83261773228dd5619a720576bc5ec6c7261f8c29
+SUMMARY: Almost-every-time spatial Frostman bounds from the moving-tube estimate. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
 FILE: amplified_pair_envelope_phase_separation_20261027a.md
 SOURCE_HASH: 452b82e9021395bfeeff80761c65760df12dea41
 SUMMARY: Amplified near-extremal pair envelopes and automatic phase separation. Exact hypotheses, status, limitations and scoped reviews are in the named source.
@@ -160,11 +165,6 @@ SOURCE_HASH: 6eee4ef43af945bcb2d837de3631bca049ad7094
 SUMMARY: Independent reconstruction of the causal one-jump overlap lemma. Exact hypotheses, status, limitations and scoped reviews are in the named source.
 READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
 
-FILE: checkpoint_before_20261027a.md
-SOURCE_HASH: 3315024ca2932f29119faf0dd621a3255b9e2365
-SUMMARY: Research checkpoint. Exact hypotheses, status, limitations and scoped reviews are in the named source.
-READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
-
 FILE: comparable_density_logarithmic_passive_budget_20261027a.md
 SOURCE_HASH: 9b5fc3d3dc738b07d2bb2d4dedd14813823c841c
 SUMMARY: The logarithmic passive budget survives a bounded measurable spatial weight. Exact hypotheses, status, limitations and scoped reviews are in the named source.
@@ -220,6 +220,21 @@ SOURCE_HASH: 0b8c02f52761beda34dc9db5a27d067f406d87bb
 SUMMARY: Small contact energy and source do not control an increase of order. Exact hypotheses, status, limitations and scoped reviews are in the named source.
 READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
 
+FILE: critical_modulus_conditional_hyperplane_exclusion_20261027a.md
+SOURCE_HASH: c2b937db0c4377900be9f8954382ca8ccc81aa7e
+SUMMARY: Conditional hyperplanes with a little-critical spatial modulus. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: critical_prefactor_overlap_independent_audit_20261027a.md
+SOURCE_HASH: 9a51ac6f3b53f398a75ac3727d6006a8c341a48d
+SUMMARY: Independent audit of the critical-prefactor overlap corollary. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: critical_prefactor_reset_overlap_20261027a.md
+SOURCE_HASH: b10bc6127c14283656aefe6832aa1d5be36124a1
+SUMMARY: Actual overlap at the critical flight scale with a fixed large prefactor. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
 FILE: diffusion_bridge_no_exponent_gain_20261027a.md
 SOURCE_HASH: a40772a72cebffa1756205c8961a3b5d11a0d747
 SUMMARY: Why generic Holder smoothing plus the diffusion bridge loses exponent. Exact hypotheses, status, limitations and scoped reviews are in the named source.
@@ -233,6 +248,16 @@ READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolve
 FILE: direct_same_time_contact_overlap_reduction_20261027a.md
 SOURCE_HASH: 05030514477db8193b9b0181d14d1831ad114ec6
 SUMMARY: A direct same-time contact route to the canonical overlap obstruction. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: dynamic_fixed_partition_frostman_obstruction_20261027a.md
+SOURCE_HASH: d80d8589cf972a0a1740b5754a637ef4c8701287
+SUMMARY: Dynamic fixed-partition obstruction to a trace from path coupling. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: dynamic_partition_frostman_independent_audit_20261027a.md
+SOURCE_HASH: 3b0397c8570b150efd5de5846aef52aede014926
+SUMMARY: Independent audit: dynamic fixed partition with strong path approximation. Exact hypotheses, status, limitations and scoped reviews are in the named source.
 READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
 
 FILE: dynamic_phase_majority_independent_audit_20261027a.md
@@ -255,58 +280,48 @@ SOURCE_HASH: fc7234900f31de501377a86a3c72becba857a8ec
 SUMMARY: Independent reconstruction of the factorized actual-law entropy estimates. Exact hypotheses, status, limitations and scoped reviews are in the named source.
 READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
 
+FILE: fast_reset_actual_random_flight_coupling_20261027a.md
+SOURCE_HASH: be63cb4b8a286e970baca549ede5a65fe063c7d6
+SUMMARY: Fast genuine Gaussian resets: actual random-flight comparison at shrinking observation scales. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: fast_reset_cancellation_independent_audit_20261027a.md
+SOURCE_HASH: d33457c43105791aa9cc24b5d25fc487b8b67f9b
+SUMMARY: Independent audit of the fast-reset martingale cancellation. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: fast_reset_duhamel_parent_audit_20261027a.md
+SOURCE_HASH: 22c77059da7351f714c01c634340440cb3724fa0
+SUMMARY: Parent reconstruction of the actual free-reset Duhamel estimate. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: fast_reset_free_semigroup_duhamel_20261027a.md
+SOURCE_HASH: f707303a6a8f89f3b3022b80274f23391c1a3e6b
+SUMMARY: Free-reset Duhamel comparison reaches the microscopic flight scale. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: fast_reset_martingale_cancellation_20261027a.md
+SOURCE_HASH: 71f57304c2bd5378126456a6d89845b277d12535
+SUMMARY: Martingale cancellation improves the fast-reset observation scale. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: fast_reset_random_flight_independent_audit_20261027a.md
+SOURCE_HASH: df785ffb8dd21d4732d6e4def01cc1078e00d87c
+SUMMARY: Independent reconstruction of fast-reset actual/free coupling and smoothed overlap. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: fast_reset_trace_criterion_independent_audit_20261027a.md
+SOURCE_HASH: adac9da7c1beffadd473908aaa7d18c4fadc2758
+SUMMARY: Independent audit of the qualitative fast-reset trace resolution criterion. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: fast_reset_trace_resolution_criterion_20261027a.md
+SOURCE_HASH: 6fa58fc0b599721af70d623cb091d6d065976a6b
+SUMMARY: A precise qualitative fast-reset trace criterion for the unrestricted target. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
 FILE: fibre_occupation_bellman_diagnostic_20261027a.md
 SOURCE_HASH: 31d5b1531ef13fa4e29193461bc5075b308a76d2
 SUMMARY: Finite-chain diagnostic for time-integrated occupation from a full velocity fibre. Exact hypotheses, status, limitations and scoped reviews are in the named source.
-READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
-
-FILE: fibre_occupation_bellman_probe_20261027a.py
-SOURCE_HASH: 41cbd2db554b109bf15d49262ca371fd8c250297
-SUMMARY: fibre_occupation_bellman_probe_20261027a. Exact hypotheses, status, limitations and scoped reviews are in the named source.
-READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
-
-FILE: fibre_occupation_probe_plot_20261027a.py
-SOURCE_HASH: bae3ed2c4d00140f0a9e601cc1d38cbebf47f8b1
-SUMMARY: fibre_occupation_probe_plot_20261027a. Exact hypotheses, status, limitations and scoped reviews are in the named source.
-READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
-
-FILE: fibre_occupation_probe_s05_dv025_baseline_20261027a.json
-SOURCE_HASH: e7798e7483406fd5dc23b382c663da471605456c
-SUMMARY: fibre_occupation_probe_s05_dv025_baseline_20261027a. Exact hypotheses, status, limitations and scoped reviews are in the named source.
-READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
-
-FILE: fibre_occupation_probe_s15_dv025_baseline_20261027a.json
-SOURCE_HASH: a3770c99a4f373b04e4307e7b59a89586398185d
-SUMMARY: fibre_occupation_probe_s15_dv025_baseline_20261027a. Exact hypotheses, status, limitations and scoped reviews are in the named source.
-READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
-
-FILE: fibre_occupation_probe_s1_dv0125_baseline_20261027a.json
-SOURCE_HASH: c35ffc9d8b14544fc39bb6e80fc9071c5f6561bb
-SUMMARY: fibre_occupation_probe_s1_dv0125_baseline_20261027a. Exact hypotheses, status, limitations and scoped reviews are in the named source.
-READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
-
-FILE: fibre_occupation_probe_s1_dv0125_moment_20261027a.json
-SOURCE_HASH: 68d33d83ff5550c31d3ddc8e95bd72138a867ea5
-SUMMARY: fibre_occupation_probe_s1_dv0125_moment_20261027a. Exact hypotheses, status, limitations and scoped reviews are in the named source.
-READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
-
-FILE: fibre_occupation_probe_s1_dv0125_vol0002_20261027a.json
-SOURCE_HASH: 2268cec84ccc6abe5ce0752486ae0044c0f6ab5d
-SUMMARY: fibre_occupation_probe_s1_dv0125_vol0002_20261027a. Exact hypotheses, status, limitations and scoped reviews are in the named source.
-READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
-
-FILE: fibre_occupation_probe_s1_dv0125_vol001_20261027a.json
-SOURCE_HASH: 9fba9abfcdc4e2679e3726a1017d223ab5dce286
-SUMMARY: fibre_occupation_probe_s1_dv0125_vol001_20261027a. Exact hypotheses, status, limitations and scoped reviews are in the named source.
-READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
-
-FILE: fibre_occupation_probe_s1_dv025_baseline_20261027a.json
-SOURCE_HASH: fa0d371d8837f0b205dc7ebc243b19984a9521ae
-SUMMARY: fibre_occupation_probe_s1_dv025_baseline_20261027a. Exact hypotheses, status, limitations and scoped reviews are in the named source.
-READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
-
-FILE: fibre_occupation_probe_s1_dv025_cfl05_20261027a.json
-SOURCE_HASH: 0b2bc6e92c28d18dc9b404e7ab84c72d8a46a77d
-SUMMARY: fibre_occupation_probe_s1_dv025_cfl05_20261027a. Exact hypotheses, status, limitations and scoped reviews are in the named source.
 READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
 

@@ -69,3 +69,41 @@ obstructions, direct same-time contact reduction, sharp temporal modulus,
 integrated physical-winner purity, and twelve shared-kernel numeric runs
 have been preserved locally and are being synchronized. The exact target
 remains unresolved, research ACTIVE, deadline unchanged20:12:52Z.
+
+## Fifth substantive and preservation milestone
+
+Observed2026-10-27T19:52:09Z; elapsed7h39m17s. The exact all-order target
+remains unresolved. HHC/THF closes the all-order Holder estimate for the
+additional bounded Hilbert-factor class, and LSP strengthens the actual
+failure reduction to a fixed Borel spatial label. Actual high-rate Gaussian
+resets now have positive smoothed overlap at every scale q^(-kappa),kappa<1,
+by FRF plus FMCa. The remaining FRTC trace needs only one law-dependent
+kappa and one diverging subsequence; its quantifiers and initial-data
+interface have been separately checked. Little-critical hyperplane and
+almost-every-time Frostman deductions are also complete with explicit
+added hypotheses. Static/dynamic trace-transfer obstructions delimit the
+last uniformity step but are not target counterexamples.
+
+Main169fe39e8e4c549446d5010c072123c30b248407 was pushed and read back,
+following48431b6d910cd5ff07026933777eb308dcbd8618 and
+4ee0ef3fa850f31f035cc9dcf9f94c08d7abfbd3. All complete mathematical text,
+code and JSON records through those checkpoints are preserved. The
+numerical binary manifest and37accepted parts are also committed with
+explicit partial status. Automatic approval review rejected part0037 and
+one evidence-based same-payload retry;130parts remain blocked. Original
+artifacts and complete checked archive remain local. Research continues
+until the unchanged deadline; this upload block does not stop unaffected
+mathematics or final text preservation.
+
+## Sixth analytic milestone
+
+Observed2026-10-27T20:01:05Z; elapsed7h48m13s. FSD's actual/free semigroup
+Duhamel comparison now improves the shrinking-noise L1 bound to
+C_T[q^(-sigma)+q^(-1-sigma)r^(-sigma)]. Independent and parent complete
+reconstructions checked the actual generator, finite moment issue at
+sigma<=1, free-clock covariance, all branches and bounded-payoff duality.
+Positive observed overlap follows whenever r q^(1+1/sigma)->infinity,
+and CPO gives it even at a sufficiently large fixed multiple of the
+critical flight scale. FRTC was updated and reaudited accordingly. Its
+label-recovery trace is still unproved; the exact target remains OPEN.
+Research and final preservation continue to the unchanged deadline.

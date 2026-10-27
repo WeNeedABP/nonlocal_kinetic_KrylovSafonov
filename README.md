@@ -1,102 +1,100 @@
 # nonlocal_kinetic_KrylovSafonov
 
-**The exact all-order target remains unresolved. A near-local order band is proved.**
-The problem is uniform Euclidean interior Holder regularity for bounded
-classical kinetic solutions with arbitrary measurable increment-even
-stable-like kernels. Increment evenness is not source--receiver symmetry.
-The complete authoritative target is [launch_message.txt](launch_message.txt),
-retained verbatim in [checkpoint.md](checkpoint.md).
+**The exact unrestricted all-order problem remains unresolved.** A near-local
+order band and additional all-order kernel classes are proved. The target
+is structural **Euclidean** interior Holder regularity for bounded classical
+kinetic solutions with arbitrary measurable, increment-even, stable-like
+kernels. Increment evenness is not source--receiver symmetry. The complete
+authoritative statement is [launch_message.txt](launch_message.txt), copied
+verbatim in [checkpoint.md](checkpoint.md).
 
-## Navigation
+## Read first
 
-- [Checkpoint](checkpoint.md): exact target, supported results and open obligations.
-- [Source/hash index](SUMMARY.md): complete proof locations and scoped audits.
+- [Checkpoint](checkpoint.md): exact target, precise progress and open obligations.
+- [Source/hash index](SUMMARY.md): supporting proofs and scoped reconstructions.
 - [Research procedure](mathematical_research_goal.md).
-- [Active window](execution_window_20261027_8h_a.md): fixed 27 October 2026,
-  12:12:52 to 20:12:52 UTC, including orientation.
-- [Inherited checkpoint](checkpoint_before_20261027a.md): preserved earlier state.
+- [Execution record](execution_window_20261027_8h_a.md): fixed window,
+  27 October 2026, 12:12:52--20:12:52 UTC; orientation included.
+- [Inherited checkpoint](checkpoint_before_20261027a.md): earlier evidence preserved.
 
-## Established regularity and exact reductions
+## Strongest established results
 
 The [near-local theorem](near_local_exact_target_corollary_20261026b.md)
-proves the exact target for each fixed d,lambda,Lambda and every s sufficiently
-close to one. The [fresh chain audit](near_local_chain_fresh_audit_20261027a.md)
-checks its weighted blowup, local viscosity bridge and primary source.
+proves the exact target for each fixed d,lambda,Lambda and all s sufficiently
+close to one. Its [fresh chain audit](near_local_chain_fresh_audit_20261027a.md)
+checks the weighted blowup, local viscosity bridge and primary source.
 The threshold is existential and contrast dependent.
 
-[Two-sided approximation](two_sided_classical_viscosity_approximation_20261027a.md)
-with exact ellipticity, full receiving tails and exact source control
-closes the former classical/viscosity gap. Thus [classical Holder regularity
-is equivalent to a positive-growth viscosity Liouville theorem, and good
-parameters form an open set](good_parameter_openness_liouville_equivalence_20261027a.md).
-[Quantified continuation](quantitative_order_continuation_radius_20261027a.md)
-does not prevent degeneration at a positive lower endpoint.
-
-[Sharp same-time failure profiles](same_time_sharp_failure_profiles_20261027a.md),
-[their temporal extension](sharp_temporal_extension_of_same_time_profiles_20261027a.md),
-and [physical-winner purity integrated in time](time_integrated_physical_winner_purity_20261027a.md)
-give compact almost-extremal fibres and O(alpha) stable-energy budgets.
-The [canonical same-clock reduction](canonical_same_clock_overlap_reduction_20261027a.md)
-and [direct contact version](direct_same_time_contact_overlap_reduction_20261027a.md)
-turn target failure into two projected occupations under ONE actual residual
-kernel, one common velocity law and a fixed viable domain. Their individual
-masses stay positive while their common mass is O(alpha).
-
-## Current analytic advance and bottleneck
-
-The [Hilbert-factor theorem](hilbert_factorization_holder_corollary_20261027a.md)
-now proves the exact all-order estimate for kernels admitting
-k(t,x,v,w)=<b(t,x,v),c(t,w)> with bounded Hilbert norm product R_H.
-The constants also depend on R_H. Its [full closure audit](hilbert_factor_holder_closure_independent_audit_20261027a.md)
+The new [Hilbert-factor theorem](hilbert_factorization_holder_corollary_20261027a.md)
+proves the all-order estimate when the normalized multiplier additionally
+has a representation k(t,x,v,w)=<b(t,x,v),c(t,w)> in a real separable Hilbert
+space, with c even and bounded norm product R_H. Arbitrary time dependence
+is allowed; constants also depend on R_H. Its [full closure audit](hilbert_factor_holder_closure_independent_audit_20261027a.md)
 checks actual occupation entropy, original-coefficient approximation,
-null sets, covering and velocity tails. A Walsh family shows that the
-original hypotheses do not provide a structural bound on R_H.
+null sets, covering and receiving tails. The original hypotheses do not
+provide a structural bound on R_H; the fixed-ellipticity Walsh family proves
+that limitation. Scalar and summably separated subclasses were already known.
 
-The [standard unrevealed future copy](standard_unrevealed_future_copy_balance_20261027a.md)
-fixes the earlier reference-energy sign issue. Its actual live-color
-balance retains every source, energy and boundary term.
-[Near-binary microscopic estimates](near_binary_uniform_microscopic_copy_budget_20261027a.md)
-pay all sufficiently small copied horizons. The remaining
-[macroscopic mixed reveal current](finite_scale_mixed_current_reduction_20261027a.md)
-is evaluated on the ORIGINAL actual law; replacing it by a finite-bin
-or fresh Gaussian receiving law is not justified.
+[Two-sided classical approximation](two_sided_classical_viscosity_approximation_20261027a.md)
+retains exact ellipticity, full velocity tails and exact source control.
+It proves the [classical Holder/positive-growth viscosity Liouville equivalence
+and openness of good parameters](good_parameter_openness_liouville_equivalence_20261027a.md).
+[Quantified continuation](quantitative_order_continuation_radius_20261027a.md)
+still allows degeneration at a positive lower endpoint.
 
-A stronger [limiting spatial-label reduction](limiting_spatial_label_partition_20261027a.md)
-now shows that target failure produces an actual residual stable kinetic
-law carrying a nontrivial immutable binary label I=chi(t,X_t) at almost
-every physical time. Both tagged marginals obey one common forward
-coefficient and their projected occupations are mutually singular.
-The [limit audit](limiting_spatial_label_independent_audit_20261027a.md)
-checks its quantitative noisy-classification trace and actual-law limit.
-**Excluding this arbitrary measurable moving partition remains open.**
-Known crossing arguments cover specified Lipschitz scalar observables,
-not every Borel partition.
+## Current bottleneck and next concrete action
 
-[Projected compensated integrability](projected_weighted_compensated_integrability_20261027a.md)
-gives an unconditional L^(1+1/d) occupation estimate weighted by the
-conditional velocity covariance determinant. A structural tail bound
-for that determinant's degeneration would give the missing projected
-uniform integrability; that premise is not proved. This and the actual
-reset/renewal mixed-current estimate are the next concrete actions.
+The [limiting spatial-label reduction](limiting_spatial_label_partition_20261027a.md)
+shows that target failure produces an ACTUAL conservative stable-comparable
+kinetic law carrying a nontrivial immutable binary tag I=chi(t,X_t), for
+one Borel chi at almost every physical time. The two tagged projected
+occupations are mutually singular and satisfy one common forward coefficient.
+No common Markov semigroup or uniqueness is inferred. Its [independent
+reconstruction](limiting_spatial_label_independent_audit_20261027a.md) and
+[parent reconstruction](late_reduction_parent_reconstruction_20261027a.md)
+check the information-preserving limit.
 
-## Constraints and parked approaches
+[Finite Gaussian resets](finite_gaussian_reset_equivalence_20261027a.md)
+can be added by an equivalent change of law, preserving that SAME exact tag.
+The [actual/free random-flight coupling](fast_reset_actual_random_flight_coupling_20261027a.md)
+and the stronger [free-reset Duhamel estimate](fast_reset_free_semigroup_duhamel_20261027a.md)
+now give tagged Gaussian-observed L1 error at most
+C_T[q^(-sigma)+q^(-1-sigma)r^(-sigma)], sigma=2s. Hence positive actual
+observed overlap holds at every q^(-kappa), kappa<1+1/sigma, and even
+[at r=Lq^(-1-1/sigma) for a sufficiently large fixed L](critical_prefactor_reset_overlap_20261027a.md).
+**Unsmoothed overlap is not proved.** The [precise resolution criterion](fast_reset_trace_resolution_criterion_20261027a.md)
+needs a zero-error label trace along one law-dependent sequence of these
+reset laws at such a scale. That premise is OPEN. The next action is to
+construct small-error predictors using the actual stable/reset dynamics.
+[Static](frostman_equivalent_law_trace_obstruction_20261027a.md) and
+[dynamic](dynamic_fixed_partition_frostman_obstruction_20261027a.md) examples
+rule out closing this step from equivalence, strong path coupling and
+Frostman bounds alone; they are not admissible kinetic counterexamples.
 
-The [full signed canonical passive obstruction](canonical_full_signed_passive_obstruction_20261027a.md)
-pays every omitted negative scale and still gives unbounded frozen-prior
-current for the earlier revealed Gaussian-clock observation. Its
-[independent audit](canonical_full_signed_passive_independent_audit_20261027a.md)
-and later binary/rare-color extensions retain their specified observation
-model. They do not contradict the new unrevealed stable copy.
-[Actual coarsening](actual_coarsening_budget_obstruction_20261027a.md),
-[order-changing occupation](projected_occupation_order_discontinuity_20261027a.md)
-and [conditioning all common noise](conditional_clock_overlap_compression_obstruction_20261027a.md)
-have explicit scoped obstructions. Global contractive coupling costs,
-generic forward non-concentration and unsigned diffusion-error payment
-also remain parked. None is an irregular solution of the target PDE.
+Two other precise routes remain. The [directed future-copy balance](standard_unrevealed_future_copy_balance_20261027a.md)
+has paid its reference sign, source, energy and [microscopic mixed-current](near_binary_uniform_microscopic_copy_budget_20261027a.md)
+terms; its [macroscopic mixed reveal current](finite_scale_mixed_current_reduction_20261027a.md)
+on the ORIGINAL evolved law is unpaid. [Projected compensated integrability](projected_weighted_compensated_integrability_20261027a.md)
+gives a covariance-determinant weighted occupation estimate; a structural
+small-determinant tail would yield projected uniform integrability.
+[Regular](regular_conditional_hyperplane_exclusion_20261027a.md) and
+[little-critical-modulus](critical_modulus_conditional_hyperplane_exclusion_20261027a.md)
+hyperplanes are excluded, but arbitrary Borel hyperplanes remain uncontrolled.
+
+## Constraints and preserved diagnostics
+
+Global contractive coupling costs, generic forward non-concentration,
+unsigned diffusion-error payment and several frozen-prior shortcuts have
+scoped obstructions; see the checkpoint before revisiting them. In
+particular [full signed passive obstructions](canonical_full_signed_passive_obstruction_20261027a.md)
+concern a different revealed observation and do not refute the new
+unrevealed future copy. Exponent ceilings at increasing contrast do not
+refute every positive exponent at one fixed parameter tuple.
 
 [Shared-kernel computations](shared_kernel_overlap_diagnostic_20261027a.md)
-retain twelve runs, source, dense-matrix audit, arrays and a plot. Atomic
-grids do not certify a continuum conclusion. [Exponent ceilings](stationary_subcritical_growth_profile_20261027a.md)
-at increasing contrast do not refute every positive exponent at one fixed
-parameter tuple. Supporting proofs remain intact; separate LLM reviews
-are scrutiny, not formal verification.
+are finite-chain diagnostics with twelve runs and a separate matrix audit,
+not continuum certificates. Their code and numerical summaries are pushed;
+[the binary archive is explicitly partial because automatic approval
+review blocked its remaining upload](numeric_archive_upload_status_20261027a.md).
+Supporting proofs remain intact. Separate LLM reviews provide scrutiny,
+not formal verification.

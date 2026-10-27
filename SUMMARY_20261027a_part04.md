@@ -1,5 +1,95 @@
 # Current-window source/hash index, part 4
 
+FILE: shared_overlap_sigma1_dv025_v4_survival_20261027a.json
+SOURCE_HASH: c10cd9f107d0b9cfda0a4d7926bd861e9c987273
+SUMMARY: Exact numerical configuration, result or verification record. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: shared_overlap_sigma1_dv05_check_20261027a.json
+SOURCE_HASH: c84ce83a9918097d6ba5351a46161f3930b6e04f
+SUMMARY: Exact numerical configuration, result or verification record. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: shared_overlap_sigma1_dv05_survival_20261027a.json
+SOURCE_HASH: c874b82f39bd36e9f8874f5ac2ade3bae3d14a45
+SUMMARY: Exact numerical configuration, result or verification record. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: shared_overlap_sigma1_gamma32_dv05_20261027a.json
+SOURCE_HASH: 9df4e01af29e2a4093dfc9d7d557ec5a192db3fe
+SUMMARY: Exact numerical configuration, result or verification record. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: sharp_anchor_clipping_first_jump_overlap_20261027a.md
+SOURCE_HASH: 06e93a032756658298c0e8f779edc670be95fe0f
+SUMMARY: Sharp-anchor clipping and a first-jump occupation comparison. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: sharp_anchor_first_jump_independent_audit_20261027a.md
+SOURCE_HASH: c666658f288c444da7ee37063e07ac31d79ab86f
+SUMMARY: Independent reconstruction of sharp-anchor clipping and the first-jump comparison. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: sharp_fibre_purity_projected_separation_20261027a.md
+SOURCE_HASH: 84c2ecde368904eda6d8ab47eba2b82f66f441cd
+SUMMARY: Quantitative projected separation from sharp small-exponent fibre purity. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: sharp_profile_martingale_realization_independent_audit_20261027a.md
+SOURCE_HASH: 15450747f135539d2ae4b766654532b2c57a0183
+SUMMARY: Reconstruction of the sharp-profile whole-space martingale realization. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: sharp_profile_relaxed_martingale_realization_20261027a.md
+SOURCE_HASH: 24bf43568433987c8b6f000bae1ca60d227d8b25
+SUMMARY: A sharp ancient profile has a whole-space martingale realization. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: sharp_profile_testing_channel_removal_20261027a.md
+SOURCE_HASH: ccecb74f87b8266b7c765b329549250ba84bb4ab
+SUMMARY: Removing a finite testing channel while preserving the sharp live color. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: sharp_temporal_extension_direct_audit_20261027a.md
+SOURCE_HASH: 7076955408faf1a59d95f86772bee6f2cbd0d5cf
+SUMMARY: Independent reconstruction of the sharp temporal extension. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: sharp_temporal_extension_of_same_time_profiles_20261027a.md
+SOURCE_HASH: a1de247bcedcfc1a67087f94cacc7252ab3a76b2
+SUMMARY: Sharp temporal extension of the same-time failure profiles. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: sharp_testing_channel_independent_audit_20261027a.md
+SOURCE_HASH: 128ec15c4a529409506cf0d3c10a4d3a9ae6d0e3
+SUMMARY: Reconstruction of finite testing-channel removal for the sharp live color. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: short_ballistic_reset_independent_audit_20261027a.md
+SOURCE_HASH: e4d861dfc3e8bb78c6b18ebd28502f6b4a4a73db
+SUMMARY: Independent review of the short two-reset coupling. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: short_ballistic_two_reset_polynomial_overlap_20261027a.md
+SOURCE_HASH: 5672a80f4172d8033d11d72914e686061793a2bf
+SUMMARY: Two short ballistic resets give polynomial finite-rate overlap. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: source_weighted_velocity_coarsening_20261027a.md
+SOURCE_HASH: b858adeb7ca2e7648fe5603cf2c2d8d77bb21967
+SUMMARY: Source-weighted velocity coarsening at near-extremal contacts. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: spatial_frostman_independent_audit_20261027a.md
+SOURCE_HASH: 44c38e51b98fec0cd39f48a5bdab3a47db40326c
+SUMMARY: Independent check of the almost-every-time spatial Frostman deduction. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: spatial_periodic_modulation_independent_audit_20261027a.md
+SOURCE_HASH: 5d85fbbb4506856dacb787538fdf4019b7ffeb9d
+SUMMARY: Independent review of spatially modulated periodic receiving codes. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
 FILE: spatially_modulated_periodic_receiver_bound_20261027a.md
 SOURCE_HASH: 03aef625bb8828ccaa25ea8970eb18efb772264f
 SUMMARY: Slowly modulated spatial codes retain the original receiving obstruction. Exact hypotheses, status, limitations and scoped reviews are in the named source.

@@ -1,7 +1,7 @@
 # A precise qualitative fast-reset trace criterion for the unrestricted target
 
 Date: 2026-10-27. Author: `/root`.
-Status: complete conditional assembly of the audited LSP, FGR, FRF and FMCa
+Status: complete conditional assembly of the audited LSP, FGR, FRF, FMCa and FSD
 results. The trace premise below is OPEN. No unrestricted Holder theorem
 or admissible counterexample is asserted.
 
@@ -9,7 +9,8 @@ Sources read in full for this assembly:
 `limiting_spatial_label_partition_20261027a.md`,
 `finite_gaussian_reset_equivalence_20261027a.md`,
 `fast_reset_actual_random_flight_coupling_20261027a.md`, and
-`fast_reset_martingale_cancellation_20261027a.md`.
+`fast_reset_martingale_cancellation_20261027a.md`, and
+`fast_reset_free_semigroup_duhamel_20261027a.md`.
 Their separate reconstruction files are retained. The exact target is
 `launch_message.txt`, with its unchanged marker copy in `checkpoint.md`.
 
@@ -54,56 +55,95 @@ position has a density. Physical time U is observed exactly.
 The following qualitative statement for the particular LSP law would be
 sufficient to exclude it:
 
-    There exist kappa in (0,1) and q_n increasing to infinity such that
-                   R_(q_n)(q_n^(-kappa)) ->0.            (TRACE)
+    There exist q_n->infinity and r_n->0 such that
+          q_n^(1+1/sigma) r_n ->infinity,
+                         R_(q_n)(r_n) ->0.              (TRACE)
 
-Both kappa and the sequence may depend on this one law P and its chi.
-No convergence rate is required. There is NO need here for a bound
-uniform over every admissible process, every Borel partition, or every
-fixed parameter tuple. Proving (TRACE) for every possible LSP failure law
-would nevertheless prove the structural target estimate, by contradiction.
+The sequences may depend on this one law P and its chi. No convergence
+rate is required. A special sufficient case is r_n=q_n^(-kappa), with
+ONE law-dependent kappa in (0,1+1/sigma). This expands the earlier
+kappa<1 criterion by using FSD's actual-law Duhamel comparison. The earlier
+version is preserved in commit169fe39e8e4c549446d5010c072123c30b248407.
+
+There is NO need here for a bound uniform over every admissible process,
+every Borel partition, or every fixed parameter tuple. Proving (TRACE)
+for every possible LSP failure law would nevertheless prove the structural
+target estimate, by contradiction.
 
 Equivalently, it suffices to produce Borel predictors g_n(t,y) with values
 in [0,1] and
 
-    E_(Q_qn)|I-g_n(U,X_U+q_n^(-kappa)G)|^2 ->0.          (PRED)
+    E_(Q_qn)|I-g_n(U,X_U+r_n G)|^2 ->0,                  (PRED)
 
-The implication (PRED)->(TRACE) is the defining minimizing property of
-conditional expectation. Conversely, the conditional mean of I given the
-observation is such a predictor on the standard Borel observation space,
-and its squared error is exactly R_q. The predictors may depend on n and
-the law; they need not be chi evaluated at a noisy point.
+with the same sequence conditions. The implication (PRED)->(TRACE) is the
+defining minimizing property of conditional expectation. Conversely, the
+conditional mean of I given the observation is such a predictor on the
+standard Borel observation space, with squared error exactly R_q. The
+predictors may depend on n and the law; they need not be chi evaluated
+at a noisy point.
 
 ## FRTC3. Proof that (TRACE) resolves the fixed-tuple failure
 
-The original even stable UPPER bound, the deterministic marked reset
-compensator, compact initial positions and the nontrivial fixed tag law
-are exactly the inputs of FRF. Its free reference random flight has, at
-positive physical times, tagged position laws converging in total variation
-to the two initial position laws convolved with N(0,2t Id). Their common
-mass on a fixed ball has a strictly positive lower bound c_*>0. The
-no-reset atom and the initial velocity flight are paid explicitly in FRF5.
+FRF's free random flight has, at positive physical times, tagged position
+laws converging in total variation to the two initial position laws
+convolved with N(0,2t Id). Their common mass on a fixed ball has a strictly
+positive lower bound c_*>0. The no-reset atom and the initial velocity
+flight are paid explicitly in FRF5. This reference lower bound remains
+uniform after any further Gaussian observation with variance at most one.
 
-FMCa strengthens the actual/free coupling so that for EVERY fixed
-0<kappa<1 the Gaussian-observed risk difference tends to zero at
-r=q^(-kappa). For sigma<=1, use FRF's beta<sigma and let beta approach
-sigma. For sigma>1, use the compensated reset-martingale identity and
-choose 1<p<sigma with 1+1/sigma-1/p>kappa. The first-moment Gaussian
-translation bound, rather than an invalid p-power translation bound,
-then gives the required vanishing error. In both cases the constants
-may depend on kappa and the initial law, which are fixed in this step.
+FSD retains the actual original predictable component and uses the free
+reset semigroup only as a backward test. It proves, uniformly in physical
+time t<=T, the tagged Gaussian-observed L1 comparison bound
 
-Consequently, for each such kappa,
+    C_T[q^(-sigma)+q^(-1-sigma)r^(-sigma)].
 
-    liminf_(q->infinity) R_q(q^(-kappa)) >=c_*>0.        (MIX)
+Every free-clock branch is included. In particular the final no-future-
+reset edge is the second displayed term; it is not discarded. The original
+kernel may read the entire history and tag. Only its even stable upper
+bound and the genuine deterministic reset compensator enter this estimate.
+The proof does not assume an actual position density or an unconditioned
+future coefficient independent of the reset clock.
 
-The same conclusion holds on every sequence q_n increasing to infinity.
-Thus (TRACE) contradicts (MIX). LSP had followed from failure at one fixed
+Writing r_n=q_n^(-1-1/sigma)L_n with L_n->infinity, the comparison error
+is at most C_T(q_n^(-sigma)+L_n^(-sigma)), which tends to zero. The binary
+risk integrand ab/(a+b) is Lipschitz in the sum norm. Therefore
+
+    liminf_(n->infinity) R_(q_n)(r_n) >=c_*>0.           (MIX)
+
+This contradicts (TRACE). LSP had followed from failure at one fixed
 parameter tuple, so exclusion of all its possible failure laws proves the
 existence of the structural alpha and C requested at that tuple. Applying
 the criterion for every tuple proves the full exact target. This is a
-sufficient criterion, not an equivalence asserted for arbitrary predictable
-kinetic laws or arbitrary Borel partitions.
+sufficient criterion, not an equivalence for arbitrary predictable kinetic
+laws or arbitrary Borel partitions.
+
+## FRTC3a. A sufficiently large fixed prefactor at the critical flight scale
+
+There is a useful further weakening when only contradiction, rather than
+vanishing total-variation error, is required. Let C be the FSD comparison
+constant including the binary-risk Lipschitz constant, and c_*>0 the free
+risk floor just used. Choose a finite L_*>=1 such that
+
+    C L_*^(-sigma) <=c_*/4.
+
+For any noise sequence with r_n->0 and r_n>=L_*q_n^(-1-1/sigma), FSD gives
+limsup risk-comparison error at most c_*/4. The free-reference convergence
+error tends to zero. Hence the ACTUAL observed risk has liminf at least
+c_*/2. It is therefore already sufficient to prove a zero-risk trace at
+
+    r_n=L q_n^(-1-1/sigma)
+
+for ONE fixed L>=L_* and one diverging subsequence. Both L and the
+subsequence may depend on the particular failure law. A quantitative
+choice is L_*=max(1,(4C/c_*)^(1/sigma)). Any predictor MSE tending to zero
+at those scales gives the same contradiction.
+
+This statement does NOT assert vanishing total-variation error at the
+critical scale. The allowed nonzero comparison error is made smaller than
+the positive reference risk by choosing one sufficiently large prefactor.
+The above supercritical TRACE criterion remains a convenient sufficient
+version that needs no explicit risk floor; this critical-prefactor variant
+identifies the weakest presently paid observation scale for contradiction.
 
 ## FRTC4. Why currently established facts do not prove (TRACE)
 
