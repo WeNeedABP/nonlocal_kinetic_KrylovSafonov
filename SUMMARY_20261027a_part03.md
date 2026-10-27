@@ -190,6 +190,16 @@ SOURCE_HASH: 30e254819ea97df36bc50f3ab27a01ce6e23c41d
 SUMMARY: An exact full-clock identity for a rare Gaussian posterior. Exact hypotheses, status, limitations and scoped reviews are in the named source.
 READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
 
+FILE: recent_reset_information_criterion_20261027a.md
+SOURCE_HASH: 54a08af7c79daa0a9ccea61936072350b0934bb3
+SUMMARY: The recent-reset entropy premise is a conditional information-rate estimate. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: recent_reset_information_independent_audit_20261027a.md
+SOURCE_HASH: 7c35216db598bb50eb1b831c3197f2f36dfda095
+SUMMARY: Independent audit of the recent-reset information criterion. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
 FILE: recent_reset_projected_trace_criterion_20261027a.md
 SOURCE_HASH: 38ae4a4f8b96326663c822f1762f76c40f240730
 SUMMARY: A precise projected trace obligation for recent actual resets. Exact hypotheses, status, limitations and scoped reviews are in the named source.
@@ -317,16 +327,6 @@ READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolve
 
 FILE: shared_overlap_sigma1_dv025_random_20261027a.json
 SOURCE_HASH: 3f0ec5c60f9cca17490a126822e2e4465b0bc540
-SUMMARY: Exact numerical configuration, result or verification record. Exact hypotheses, status, limitations and scoped reviews are in the named source.
-READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
-
-FILE: shared_overlap_sigma1_dv025_survival_20261027a.json
-SOURCE_HASH: 0e54f21e151dfa015edf66d5339c40b233c0e0d4
-SUMMARY: Exact numerical configuration, result or verification record. Exact hypotheses, status, limitations and scoped reviews are in the named source.
-READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
-
-FILE: shared_overlap_sigma1_dv025_v4_cfl05_20261027a.json
-SOURCE_HASH: e12627c1af702643b68e3628aa185bacf2e10af4
 SUMMARY: Exact numerical configuration, result or verification record. Exact hypotheses, status, limitations and scoped reviews are in the named source.
 READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
 

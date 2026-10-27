@@ -1,5 +1,15 @@
 # Current-window source/hash index, part 4
 
+FILE: shared_overlap_sigma1_dv025_survival_20261027a.json
+SOURCE_HASH: 0e54f21e151dfa015edf66d5339c40b233c0e0d4
+SUMMARY: Exact numerical configuration, result or verification record. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
+FILE: shared_overlap_sigma1_dv025_v4_cfl05_20261027a.json
+SOURCE_HASH: e12627c1af702643b68e3628aa185bacf2e10af4
+SUMMARY: Exact numerical configuration, result or verification record. Exact hypotheses, status, limitations and scoped reviews are in the named source.
+READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
+
 FILE: shared_overlap_sigma1_dv025_v4_survival_20261027a.json
 SOURCE_HASH: c10cd9f107d0b9cfda0a4d7926bd861e9c987273
 SUMMARY: Exact numerical configuration, result or verification record. Exact hypotheses, status, limitations and scoped reviews are in the named source.
