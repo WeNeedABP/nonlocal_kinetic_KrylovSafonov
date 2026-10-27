@@ -1,0 +1,481 @@
+{
+  "config": {
+    "sigma": 1.0,
+    "lower": 0.25,
+    "upper": 2.0,
+    "dv": 0.25,
+    "vmax": 4.0,
+    "horizon": 1.0,
+    "tmin": 0.5,
+    "separation": 0.5,
+    "initial_inner": 1.0,
+    "initial_outer": 2.0,
+    "iterations": 15,
+    "initial_policy": "lower",
+    "seed": 271027,
+    "cfl": 0.5,
+    "small_jumps": "omit",
+    "survival_bonus": 2.0,
+    "save_policy": false
+  },
+  "grid": {
+    "nt": 64,
+    "nx": 2183,
+    "nv": 33,
+    "nm": 32,
+    "dt": 0.015625,
+    "dx": 0.00390625,
+    "actual_initial_separation": 0.5,
+    "observed_time": 0.5,
+    "max_cfl_loss": 0.5
+  },
+  "baseline": {
+    "physical_occupation_mass": [
+      0.44435877397099743,
+      0.44435877397099743
+    ],
+    "physical_common_mass": 0.23809111019059137,
+    "physical_overlap_fraction": 0.5358082795640515,
+    "cemetery_common_mass": 0.05564122602900259,
+    "total_common_mass": 0.29373233621959394,
+    "total_tv_fraction": 0.41253532756081207,
+    "signed_l1_objective": 0.41253532756081207,
+    "full_objective": 2.1899704234448016,
+    "common_mass_identity_error": 0.0,
+    "minimum_state_mass": 0.0,
+    "maximum_mass_gain": 0.0,
+    "final_survival": [
+      0.8487768296123032,
+      0.848776829612303
+    ]
+  },
+  "final": {
+    "physical_occupation_mass": [
+      0.43507207394283187,
+      0.44112741499938807
+    ],
+    "physical_common_mass": 0.13048546715919118,
+    "physical_overlap_fraction": 0.29784419828118824,
+    "cemetery_common_mass": 0.05887258500061192,
+    "total_common_mass": 0.18935805215980311,
+    "total_tv_fraction": 0.6212838956803939,
+    "signed_l1_objective": 0.6212838956803939,
+    "full_objective": 2.373682873564834,
+    "common_mass_identity_error": 5.551115123125783e-17,
+    "minimum_state_mass": 0.0,
+    "maximum_mass_gain": 0.0,
+    "final_survival": [
+      0.8258803703455215,
+      0.8391289669086315
+    ]
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "backward_value": 2.362842870209297,
+      "fixed_decoder_forward_value": 2.3628428702092967,
+      "forward_backward_error": 4.440892098500626e-16,
+      "policy_gain_with_fixed_decoder": 0.1728724467644951,
+      "decoder_gain": 0.0025692462703554853,
+      "changed_policy_bits": 5129671,
+      "physical_occupation_mass": [
+        0.4377180689304203,
+        0.4393165173134476
+      ],
+      "physical_common_mass": 0.1336450453174895,
+      "physical_overlap_fraction": 0.30476573538532764,
+      "cemetery_common_mass": 0.06068348268655244,
+      "total_common_mass": 0.19432852800404193,
+      "total_tv_fraction": 0.6113429439919161,
+      "signed_l1_objective": 0.6113429439919161,
+      "full_objective": 2.365412116479652,
+      "common_mass_identity_error": 0.0,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8313418022779349,
+        0.8348991577609977
+      ]
+    },
+    {
+      "iteration": 1,
+      "backward_value": 2.3720756947302153,
+      "fixed_decoder_forward_value": 2.3720756947302144,
+      "forward_backward_error": 8.881784197001252e-16,
+      "policy_gain_with_fixed_decoder": 0.0066635782505621854,
+      "decoder_gain": 0.00011376449872280148,
+      "changed_policy_bits": 2513361,
+      "physical_occupation_mass": [
+        0.4352683532264888,
+        0.44108066731596784
+      ],
+      "physical_common_mass": 0.13133495824395602,
+      "physical_overlap_fraction": 0.2997320820023515,
+      "cemetery_common_mass": 0.05891933268403215,
+      "total_common_mass": 0.19025429092798818,
+      "total_tv_fraction": 0.6194914181440236,
+      "signed_l1_objective": 0.6194914181440236,
+      "full_objective": 2.372189459228937,
+      "common_mass_identity_error": 0.0,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8265708480448901,
+        0.8391103294523015
+      ]
+    },
+    {
+      "iteration": 2,
+      "backward_value": 2.372743498397101,
+      "fixed_decoder_forward_value": 2.372743498397101,
+      "forward_backward_error": 0.0,
+      "policy_gain_with_fixed_decoder": 0.0005540391681639889,
+      "decoder_gain": 4.178397457366145e-05,
+      "changed_policy_bits": 291522,
+      "physical_occupation_mass": [
+        0.43513774359419766,
+        0.4411103672856606
+      ],
+      "physical_common_mass": 0.13096583697968148,
+      "physical_overlap_fraction": 0.2989240954783367,
+      "cemetery_common_mass": 0.05888963271433931,
+      "total_common_mass": 0.18985546969402078,
+      "total_tv_fraction": 0.6202890606119584,
+      "signed_l1_objective": 0.6202890606119584,
+      "full_objective": 2.372785282371675,
+      "common_mass_identity_error": 0.0,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8261026710128353,
+        0.8391119149870987
+      ]
+    },
+    {
+      "iteration": 3,
+      "backward_value": 2.373033366175993,
+      "fixed_decoder_forward_value": 2.3730333661759944,
+      "forward_backward_error": 1.3322676295501878e-15,
+      "policy_gain_with_fixed_decoder": 0.00024808380431950994,
+      "decoder_gain": 1.8567949565895248e-05,
+      "changed_policy_bits": 94569,
+      "physical_occupation_mass": [
+        0.4351170390318182,
+        0.441115641626206
+      ],
+      "physical_common_mass": 0.13082235522145008,
+      "physical_overlap_fraction": 0.2986018625171717,
+      "cemetery_common_mass": 0.058884358373793994,
+      "total_common_mass": 0.18970671359524408,
+      "total_tv_fraction": 0.6205865728095119,
+      "signed_l1_objective": 0.6205865728095119,
+      "full_objective": 2.3730519341255603,
+      "common_mass_identity_error": 2.7755575615628914e-17,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8260429960705269,
+        0.8391155676855793
+      ]
+    },
+    {
+      "iteration": 4,
+      "backward_value": 2.373189919470118,
+      "fixed_decoder_forward_value": 2.3731899194701183,
+      "forward_backward_error": 4.440892098500626e-16,
+      "policy_gain_with_fixed_decoder": 0.00013798534455800038,
+      "decoder_gain": 1.3698075882029315e-05,
+      "changed_policy_bits": 52601,
+      "physical_occupation_mass": [
+        0.4350995199546443,
+        0.4411198755588324
+      ],
+      "physical_common_mass": 0.13073746229930905,
+      "physical_overlap_fraction": 0.29841261895987836,
+      "cemetery_common_mass": 0.05888012444116769,
+      "total_common_mass": 0.18961758674047674,
+      "total_tv_fraction": 0.6207648265190466,
+      "signed_l1_objective": 0.6207648265190466,
+      "full_objective": 2.3732036175460003,
+      "common_mass_identity_error": 5.551115123125783e-17,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8259857628917822,
+        0.839118994991098
+      ]
+    },
+    {
+      "iteration": 5,
+      "backward_value": 2.3733107698613503,
+      "fixed_decoder_forward_value": 2.3733107698613503,
+      "forward_backward_error": 0.0,
+      "policy_gain_with_fixed_decoder": 0.00010715231534996761,
+      "decoder_gain": 1.2738296319536602e-05,
+      "changed_policy_bits": 39026,
+      "physical_occupation_mass": [
+        0.4351029576597153,
+        0.4411202510912389
+      ],
+      "physical_common_mass": 0.1306817057633583,
+      "physical_overlap_fraction": 0.29828405469798847,
+      "cemetery_common_mass": 0.05887974890876116,
+      "total_common_mass": 0.18956145467211946,
+      "total_tv_fraction": 0.6208770906557611,
+      "signed_l1_objective": 0.6208770906557611,
+      "full_objective": 2.37332350815767,
+      "common_mass_identity_error": 2.7755575615628914e-17,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8259839009024572,
+        0.8391148916465163
+      ]
+    },
+    {
+      "iteration": 6,
+      "backward_value": 2.3734036140844705,
+      "fixed_decoder_forward_value": 2.37340361408447,
+      "forward_backward_error": 4.440892098500626e-16,
+      "policy_gain_with_fixed_decoder": 8.010592680030015e-05,
+      "decoder_gain": 5.601396274812487e-06,
+      "changed_policy_bits": 31720,
+      "physical_occupation_mass": [
+        0.43510460260388434,
+        0.44111951205428124
+      ],
+      "physical_common_mass": 0.13063901897207425,
+      "physical_overlap_fraction": 0.2981863128088855,
+      "cemetery_common_mass": 0.058880487945718804,
+      "total_common_mass": 0.18951950691779307,
+      "total_tv_fraction": 0.6209609861644139,
+      "signed_l1_objective": 0.6209609861644139,
+      "full_objective": 2.373409215480745,
+      "common_mass_identity_error": 0.0,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8259743898730212,
+        0.8391104119452348
+      ]
+    },
+    {
+      "iteration": 7,
+      "backward_value": 2.3734581363834932,
+      "fixed_decoder_forward_value": 2.3734581363834937,
+      "forward_backward_error": 4.440892098500626e-16,
+      "policy_gain_with_fixed_decoder": 4.892090274877248e-05,
+      "decoder_gain": 6.8525383674078455e-06,
+      "changed_policy_bits": 22146,
+      "physical_occupation_mass": [
+        0.4350981278609326,
+        0.4411212475456548
+      ],
+      "physical_common_mass": 0.13060812849131154,
+      "physical_overlap_fraction": 0.29811741706968337,
+      "cemetery_common_mass": 0.05887875245434539,
+      "total_common_mass": 0.1894868809456569,
+      "total_tv_fraction": 0.6210262381086861,
+      "signed_l1_objective": 0.6210262381086861,
+      "full_objective": 2.373464988921861,
+      "common_mass_identity_error": 5.551115123125783e-17,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8259498441384716,
+        0.8391130265639027
+      ]
+    },
+    {
+      "iteration": 8,
+      "backward_value": 2.3735026360698566,
+      "fixed_decoder_forward_value": 2.373502636069857,
+      "forward_backward_error": 4.440892098500626e-16,
+      "policy_gain_with_fixed_decoder": 3.7647147995922836e-05,
+      "decoder_gain": 2.5556167710938382e-06,
+      "changed_policy_bits": 17280,
+      "physical_occupation_mass": [
+        0.4350944576382779,
+        0.44112163600009074
+      ],
+      "physical_common_mass": 0.1305851337951455,
+      "physical_overlap_fraction": 0.29806604727586866,
+      "cemetery_common_mass": 0.05887836399990917,
+      "total_common_mass": 0.18946349779505467,
+      "total_tv_fraction": 0.6210730044098908,
+      "signed_l1_objective": 0.6210730044098908,
+      "full_objective": 2.373505191686628,
+      "common_mass_identity_error": 5.551115123125783e-17,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8259392704156618,
+        0.839112929494565
+      ]
+    },
+    {
+      "iteration": 9,
+      "backward_value": 2.3735543439343694,
+      "fixed_decoder_forward_value": 2.3735543439343707,
+      "forward_backward_error": 1.3322676295501878e-15,
+      "policy_gain_with_fixed_decoder": 4.915224774260096e-05,
+      "decoder_gain": 5.20207826593122e-06,
+      "changed_policy_bits": 17690,
+      "physical_occupation_mass": [
+        0.4350829160147912,
+        0.44112495394645346
+      ],
+      "physical_common_mass": 0.13055305090137986,
+      "physical_overlap_fraction": 0.29799561354580006,
+      "cemetery_common_mass": 0.0588750460535465,
+      "total_common_mass": 0.18942809695492635,
+      "total_tv_fraction": 0.6211438060901472,
+      "signed_l1_objective": 0.6211438060901472,
+      "full_objective": 2.3735595460126366,
+      "common_mass_identity_error": 5.551115123125783e-17,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8259089066522505,
+        0.8391209706675737
+      ]
+    },
+    {
+      "iteration": 10,
+      "backward_value": 2.3735984397027523,
+      "fixed_decoder_forward_value": 2.3735984397027523,
+      "forward_backward_error": 0.0,
+      "policy_gain_with_fixed_decoder": 3.889369011567112e-05,
+      "decoder_gain": 1.6345282087826263e-06,
+      "changed_policy_bits": 15879,
+      "physical_occupation_mass": [
+        0.43507920399551064,
+        0.44112733587625214
+      ],
+      "physical_common_mass": 0.13053383863253423,
+      "physical_overlap_fraction": 0.2979522126179029,
+      "cemetery_common_mass": 0.05887266412374791,
+      "total_common_mass": 0.18940650275628215,
+      "total_tv_fraction": 0.6211869944874356,
+      "signed_l1_objective": 0.6211869944874356,
+      "full_objective": 2.373600074230961,
+      "common_mass_identity_error": 2.7755575615628914e-17,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8258989890379771,
+        0.8391258488957305
+      ]
+    },
+    {
+      "iteration": 11,
+      "backward_value": 2.3736118113202713,
+      "fixed_decoder_forward_value": 2.373611811320271,
+      "forward_backward_error": 4.440892098500626e-16,
+      "policy_gain_with_fixed_decoder": 1.1737089309793447e-05,
+      "decoder_gain": 9.345646518887918e-07,
+      "changed_policy_bits": 8295,
+      "physical_occupation_mass": [
+        0.4350771875397117,
+        0.44112788931699765
+      ],
+      "physical_common_mass": 0.1305265932312457,
+      "physical_overlap_fraction": 0.29793617197356514,
+      "cemetery_common_mass": 0.058872110683002285,
+      "total_common_mass": 0.189398703914248,
+      "total_tv_fraction": 0.6212025921715041,
+      "signed_l1_objective": 0.6212025921715041,
+      "full_objective": 2.3736127458849228,
+      "common_mass_identity_error": 5.551115123125783e-17,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8258941441438237,
+        0.8391261042035536
+      ]
+    },
+    {
+      "iteration": 12,
+      "backward_value": 2.373631585305872,
+      "fixed_decoder_forward_value": 2.3736315853058723,
+      "forward_backward_error": 4.440892098500626e-16,
+      "policy_gain_with_fixed_decoder": 1.8839420949490204e-05,
+      "decoder_gain": 1.4962746242019875e-07,
+      "changed_policy_bits": 8180,
+      "physical_occupation_mass": [
+        0.43507599547462816,
+        0.44112735906123873
+      ],
+      "physical_common_mass": 0.13051484613043843,
+      "physical_overlap_fraction": 0.29790994397544474,
+      "cemetery_common_mass": 0.05887264093876114,
+      "total_common_mass": 0.18938748706919956,
+      "total_tv_fraction": 0.6212250258616008,
+      "signed_l1_objective": 0.6212250258616008,
+      "full_objective": 2.3736317349333347,
+      "common_mass_identity_error": 5.551115123125783e-17,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8258907781770805,
+        0.8391255024415681
+      ]
+    },
+    {
+      "iteration": 13,
+      "backward_value": 2.3736522960636215,
+      "fixed_decoder_forward_value": 2.3736522960636206,
+      "forward_backward_error": 8.881784197001252e-16,
+      "policy_gain_with_fixed_decoder": 2.0561130285923213e-05,
+      "decoder_gain": 2.3773231339063727e-06,
+      "changed_policy_bits": 7683,
+      "physical_occupation_mass": [
+        0.4350726712216415,
+        0.44112779564244703
+      ],
+      "physical_common_mass": 0.13050092581315836,
+      "physical_overlap_fraction": 0.2978791515147662,
+      "cemetery_common_mass": 0.05887220435755288,
+      "total_common_mass": 0.18937313017071125,
+      "total_tv_fraction": 0.6212537396585776,
+      "signed_l1_objective": 0.6212537396585776,
+      "full_objective": 2.3736546733867545,
+      "common_mass_identity_error": 2.7755575615628914e-17,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8258818313851901,
+        0.8391271283544867
+      ]
+    },
+    {
+      "iteration": 14,
+      "backward_value": 2.3736821408790196,
+      "fixed_decoder_forward_value": 2.3736821408790196,
+      "forward_backward_error": 0.0,
+      "policy_gain_with_fixed_decoder": 2.7467492265120796e-05,
+      "decoder_gain": 7.326858142420178e-07,
+      "changed_policy_bits": 6455,
+      "physical_occupation_mass": [
+        0.43507207394283187,
+        0.44112741499938807
+      ],
+      "physical_common_mass": 0.13048546715919118,
+      "physical_overlap_fraction": 0.29784419828118824,
+      "cemetery_common_mass": 0.05887258500061192,
+      "total_common_mass": 0.18935805215980311,
+      "total_tv_fraction": 0.6212838956803939,
+      "signed_l1_objective": 0.6212838956803939,
+      "full_objective": 2.373682873564834,
+      "common_mass_identity_error": 5.551115123125783e-17,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.8258803703455215,
+        0.8391289669086315
+      ]
+    }
+  ],
+  "wall_seconds": 101.19149238200043,
+  "scope": "Finite chain with atomic velocity states, exact lattice transport, common state-dependent even controls, killed velocity and shared cemetery. No continuum lower bound, counterexample, or global optimization certificate."
+}

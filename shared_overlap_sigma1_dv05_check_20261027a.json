@@ -1,0 +1,127 @@
+{
+  "config": {
+    "sigma": 1.0,
+    "lower": 0.25,
+    "upper": 2.0,
+    "dv": 0.5,
+    "vmax": 4.0,
+    "horizon": 1.0,
+    "tmin": 0.5,
+    "separation": 0.5,
+    "initial_inner": 1.0,
+    "initial_outer": 2.0,
+    "iterations": 2,
+    "initial_policy": "lower",
+    "seed": 271027,
+    "cfl": 0.95,
+    "small_jumps": "omit",
+    "save_policy": true,
+    "survival_bonus": 0.0
+  },
+  "grid": {
+    "nt": 17,
+    "nx": 295,
+    "nv": 17,
+    "nm": 16,
+    "dt": 0.058823529411764705,
+    "dx": 0.029411764705882353,
+    "actual_initial_separation": 0.47058823529411764,
+    "observed_time": 0.47058823529411764,
+    "max_cfl_loss": 0.9411764705882353
+  },
+  "baseline": {
+    "physical_occupation_mass": [
+      0.42116575906863885,
+      0.42116575906863885
+    ],
+    "physical_common_mass": 0.22608380691929048,
+    "physical_overlap_fraction": 0.5368048139033184,
+    "cemetery_common_mass": 0.049422476225478774,
+    "total_common_mass": 0.27550628314476927,
+    "total_tv_fraction": 0.41454914831736533,
+    "signed_l1_objective": 0.3901639042986968,
+    "common_mass_identity_error": 5.551115123125783e-17,
+    "minimum_state_mass": 0.0,
+    "maximum_mass_gain": 0.0,
+    "final_survival": [
+      0.8559455254427694,
+      0.8559455254427695
+    ]
+  },
+  "final": {
+    "physical_occupation_mass": [
+      0.24258067460381588,
+      0.3960498880007194
+    ],
+    "physical_common_mass": 0.08250528953333523,
+    "physical_overlap_fraction": 0.25838190141371514,
+    "cemetery_common_mass": 0.07453834729339823,
+    "total_common_mass": 0.15704363682673345,
+    "total_tv_fraction": 0.6662822717431913,
+    "signed_l1_objective": 0.6270891969347683,
+    "common_mass_identity_error": 5.551115123125783e-17,
+    "minimum_state_mass": 0.0,
+    "maximum_mass_gain": 0.0,
+    "final_survival": [
+      0.44964998934036504,
+      0.7895967443712917
+    ]
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "backward_value": 0.5845330932381316,
+      "fixed_decoder_forward_value": 0.5845330932381314,
+      "forward_backward_error": 2.220446049250313e-16,
+      "policy_gain_with_fixed_decoder": 0.1943691889394346,
+      "decoder_gain": 0.005395629823355397,
+      "changed_policy_bits": 170054,
+      "physical_occupation_mass": [
+        0.377119818379656,
+        0.38451579175131345
+      ],
+      "physical_common_mass": 0.08955143022057015,
+      "physical_overlap_fraction": 0.23515557578819363,
+      "cemetery_common_mass": 0.08607244354280412,
+      "total_common_mass": 0.17562387376337427,
+      "total_tv_fraction": 0.6267992682528297,
+      "signed_l1_objective": 0.5899287230614868,
+      "common_mass_identity_error": 2.7755575615628914e-17,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.7342867593993632,
+        0.7562614938725425
+      ]
+    },
+    {
+      "iteration": 1,
+      "backward_value": 0.6250214094774129,
+      "fixed_decoder_forward_value": 0.6250214094774132,
+      "forward_backward_error": 3.3306690738754696e-16,
+      "policy_gain_with_fixed_decoder": 0.035092686415926444,
+      "decoder_gain": 0.0020677874573550303,
+      "changed_policy_bits": 102292,
+      "physical_occupation_mass": [
+        0.24258067460381588,
+        0.3960498880007194
+      ],
+      "physical_common_mass": 0.08250528953333523,
+      "physical_overlap_fraction": 0.25838190141371514,
+      "cemetery_common_mass": 0.07453834729339823,
+      "total_common_mass": 0.15704363682673345,
+      "total_tv_fraction": 0.6662822717431913,
+      "signed_l1_objective": 0.6270891969347683,
+      "common_mass_identity_error": 5.551115123125783e-17,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "final_survival": [
+        0.44964998934036504,
+        0.7895967443712917
+      ]
+    }
+  ],
+  "wall_seconds": 0.1241109080001479,
+  "scope": "Finite chain with atomic velocity states, exact lattice transport, common state-dependent even controls, killed velocity and shared cemetery. No continuum lower bound, counterexample, or global optimization certificate.",
+  "provenance_note": "Initial two-iteration smoke run used survival bonus zero, before the survival-bonus option was added; reproduce with --survival-bonus 0."
+}

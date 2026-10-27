@@ -1,0 +1,939 @@
+{
+  "scope": "Finite atomic Markov-chain diagnostic; no continuum certificate.",
+  "runs": [
+    {
+      "file": "shared_overlap_identical_start_check_20261027a.json",
+      "config": {
+        "sigma": 1.0,
+        "lower": 0.25,
+        "upper": 2.0,
+        "dv": 0.5,
+        "vmax": 4.0,
+        "horizon": 1.0,
+        "tmin": 0.5,
+        "separation": 0.0,
+        "initial_inner": 1.0,
+        "initial_outer": 2.0,
+        "iterations": 3,
+        "initial_policy": "lower",
+        "seed": 271027,
+        "cfl": 0.95,
+        "small_jumps": "omit",
+        "survival_bonus": 2.0,
+        "save_policy": true
+      },
+      "grid": {
+        "nt": 17,
+        "nx": 279,
+        "nv": 17,
+        "nm": 16,
+        "dt": 0.058823529411764705,
+        "dx": 0.029411764705882353,
+        "actual_initial_separation": 0.0,
+        "observed_time": 0.47058823529411764,
+        "max_cfl_loss": 0.9411764705882353
+      },
+      "baseline": {
+        "physical_occupation_mass": [
+          0.42116575906863885,
+          0.42116575906863885
+        ],
+        "physical_common_mass": 0.42116575906863885,
+        "physical_overlap_fraction": 1.0,
+        "cemetery_common_mass": 0.049422476225478795,
+        "total_common_mass": 0.47058823529411764,
+        "total_tv_fraction": 0.0,
+        "signed_l1_objective": 0.0,
+        "full_objective": 1.6846630362745554,
+        "common_mass_identity_error": 0.0,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.8559455254427695,
+          0.8559455254427695
+        ]
+      },
+      "final": {
+        "physical_occupation_mass": [
+          0.42116575906863885,
+          0.42116575906863885
+        ],
+        "physical_common_mass": 0.42116575906863885,
+        "physical_overlap_fraction": 1.0,
+        "cemetery_common_mass": 0.049422476225478795,
+        "total_common_mass": 0.47058823529411764,
+        "total_tv_fraction": 0.0,
+        "signed_l1_objective": 0.0,
+        "full_objective": 1.6846630362745554,
+        "common_mass_identity_error": 0.0,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.8559455254427695,
+          0.8559455254427695
+        ]
+      },
+      "wall_seconds": 1.5685439379994932,
+      "iterations_completed": 1,
+      "maximum_forward_backward_error": 6.661338147750939e-16,
+      "minimum_fixed_decoder_policy_gain": 0.0,
+      "minimum_decoder_gain": 0.0
+    },
+    {
+      "file": "shared_overlap_sigma05_dv025_survival_20261027a.json",
+      "config": {
+        "sigma": 0.5,
+        "lower": 0.25,
+        "upper": 2.0,
+        "dv": 0.25,
+        "vmax": 6.0,
+        "horizon": 1.0,
+        "tmin": 0.5,
+        "separation": 0.5,
+        "initial_inner": 1.0,
+        "initial_outer": 2.0,
+        "iterations": 20,
+        "initial_policy": "lower",
+        "seed": 271027,
+        "cfl": 0.95,
+        "small_jumps": "omit",
+        "survival_bonus": 2.0,
+        "save_policy": true
+      },
+      "grid": {
+        "nt": 24,
+        "nx": 1207,
+        "nv": 49,
+        "nm": 48,
+        "dt": 0.041666666666666664,
+        "dx": 0.010416666666666666,
+        "actual_initial_separation": 0.5,
+        "observed_time": 0.5,
+        "max_cfl_loss": 0.9428090415820634
+      },
+      "baseline": {
+        "physical_occupation_mass": [
+          0.3657366079725011,
+          0.3657366079725011
+        ],
+        "physical_common_mass": 0.19920050304772136,
+        "physical_overlap_fraction": 0.544655631143981,
+        "cemetery_common_mass": 0.13426339202749887,
+        "total_common_mass": 0.33346389507522023,
+        "total_tv_fraction": 0.3330722098495595,
+        "signed_l1_objective": 0.3330722098495595,
+        "full_objective": 1.796018641739564,
+        "common_mass_identity_error": 0.0,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.6468855491797105,
+          0.6468855491797105
+        ]
+      },
+      "final": {
+        "physical_occupation_mass": [
+          0.3641458431745572,
+          0.36049228536359795
+        ],
+        "physical_common_mass": 0.1237037534269041,
+        "physical_overlap_fraction": 0.341422148670143,
+        "cemetery_common_mass": 0.13585415682544277,
+        "total_common_mass": 0.25955791025234687,
+        "total_tv_fraction": 0.48088417949530626,
+        "signed_l1_objective": 0.48088417949530626,
+        "full_objective": 1.9301604365716165,
+        "common_mass_identity_error": 0.0,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.6419083738104652,
+          0.6337969275256614
+        ]
+      },
+      "wall_seconds": 68.152353554,
+      "iterations_completed": 20,
+      "maximum_forward_backward_error": 1.9984014443252818e-15,
+      "minimum_fixed_decoder_policy_gain": 1.100520186092524e-07,
+      "minimum_decoder_gain": -4.440892098500626e-16
+    },
+    {
+      "file": "shared_overlap_sigma15_dv025_survival_20261027a.json",
+      "config": {
+        "sigma": 1.5,
+        "lower": 0.25,
+        "upper": 2.0,
+        "dv": 0.25,
+        "vmax": 6.0,
+        "horizon": 1.0,
+        "tmin": 0.5,
+        "separation": 0.5,
+        "initial_inner": 1.0,
+        "initial_outer": 2.0,
+        "iterations": 20,
+        "initial_policy": "lower",
+        "seed": 271027,
+        "cfl": 0.95,
+        "small_jumps": "omit",
+        "survival_bonus": 2.0,
+        "save_policy": false
+      },
+      "grid": {
+        "nt": 64,
+        "nx": 3207,
+        "nv": 49,
+        "nm": 48,
+        "dt": 0.015625,
+        "dx": 0.00390625,
+        "actual_initial_separation": 0.5,
+        "observed_time": 0.5,
+        "max_cfl_loss": 0.9428090415820635
+      },
+      "baseline": {
+        "physical_occupation_mass": [
+          0.4891693600371398,
+          0.4891693600371398
+        ],
+        "physical_common_mass": 0.2921319956933648,
+        "physical_overlap_fraction": 0.5972001101442349,
+        "cemetery_common_mass": 0.010830639962860227,
+        "total_common_mass": 0.302962635656225,
+        "total_tv_fraction": 0.39407472868754995,
+        "signed_l1_objective": 0.39407472868754995,
+        "full_objective": 2.350752168836109,
+        "common_mass_identity_error": 5.551115123125783e-17,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.9695834606621194,
+          0.9695834606621194
+        ]
+      },
+      "final": {
+        "physical_occupation_mass": [
+          0.4877888173503768,
+          0.48683744127698253
+        ],
+        "physical_common_mass": 0.14730465886779714,
+        "physical_overlap_fraction": 0.3022792738526408,
+        "cemetery_common_mass": 0.012211182649623158,
+        "total_common_mass": 0.1595158415174203,
+        "total_tv_fraction": 0.6809683169651595,
+        "signed_l1_objective": 0.6809683169651595,
+        "full_objective": 2.630220834219878,
+        "common_mass_identity_error": 2.7755575615628914e-17,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.9645098461289922,
+          0.9618683448808357
+        ]
+      },
+      "wall_seconds": 755.2133891669982,
+      "iterations_completed": 20,
+      "maximum_forward_backward_error": 6.217248937900877e-15,
+      "minimum_fixed_decoder_policy_gain": 6.64112750348167e-06,
+      "minimum_decoder_gain": 4.464856750985291e-08
+    },
+    {
+      "file": "shared_overlap_sigma1_dv0125_v4_survival_20261027a.json",
+      "config": {
+        "sigma": 1.0,
+        "lower": 0.25,
+        "upper": 2.0,
+        "dv": 0.125,
+        "vmax": 4.0,
+        "horizon": 1.0,
+        "tmin": 0.5,
+        "separation": 0.5,
+        "initial_inner": 1.0,
+        "initial_outer": 2.0,
+        "iterations": 15,
+        "initial_policy": "lower",
+        "seed": 271027,
+        "cfl": 0.95,
+        "small_jumps": "omit",
+        "survival_bonus": 2.0,
+        "save_policy": false
+      },
+      "grid": {
+        "nt": 68,
+        "nx": 4631,
+        "nv": 65,
+        "nm": 64,
+        "dt": 0.014705882352941176,
+        "dx": 0.001838235294117647,
+        "actual_initial_separation": 0.5,
+        "observed_time": 0.5,
+        "max_cfl_loss": 0.9411764705882353
+      },
+      "baseline": {
+        "physical_occupation_mass": [
+          0.44278049871355574,
+          0.44278049871355574
+        ],
+        "physical_common_mass": 0.239405332407743,
+        "physical_overlap_fraction": 0.5406862612588083,
+        "cemetery_common_mass": 0.05721950128644424,
+        "total_common_mass": 0.29662483369418724,
+        "total_tv_fraction": 0.4067503326116254,
+        "signed_l1_objective": 0.4067503326116254,
+        "full_objective": 2.1778723274658485,
+        "common_mass_identity_error": 5.551115123125783e-17,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.8445238861397789,
+          0.8445238861397789
+        ]
+      },
+      "final": {
+        "physical_occupation_mass": [
+          0.4395080722241211,
+          0.43322505035680353
+        ],
+        "physical_common_mass": 0.12839866492042418,
+        "physical_overlap_fraction": 0.29424496813117884,
+        "cemetery_common_mass": 0.060491927775878834,
+        "total_common_mass": 0.188890592696303,
+        "total_tv_fraction": 0.622218814607394,
+        "signed_l1_objective": 0.622218814607394,
+        "full_objective": 2.367685059769243,
+        "common_mass_identity_error": 2.7755575615628914e-17,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.8349102612812442,
+          0.8213988824948031
+        ]
+      },
+      "wall_seconds": 1241.528104811001,
+      "iterations_completed": 15,
+      "maximum_forward_backward_error": 5.329070518200751e-15,
+      "minimum_fixed_decoder_policy_gain": 1.03095385961538e-06,
+      "minimum_decoder_gain": 0.0
+    },
+    {
+      "file": "shared_overlap_sigma1_dv025_moment_20261027a.json",
+      "config": {
+        "sigma": 1.0,
+        "lower": 0.25,
+        "upper": 2.0,
+        "dv": 0.25,
+        "vmax": 6.0,
+        "horizon": 1.0,
+        "tmin": 0.5,
+        "separation": 0.5,
+        "initial_inner": 1.0,
+        "initial_outer": 2.0,
+        "iterations": 15,
+        "initial_policy": "lower",
+        "seed": 271027,
+        "cfl": 0.95,
+        "small_jumps": "second_moment",
+        "survival_bonus": 2.0,
+        "save_policy": false
+      },
+      "grid": {
+        "nt": 43,
+        "nx": 2157,
+        "nv": 49,
+        "nm": 48,
+        "dt": 0.023255813953488372,
+        "dx": 0.005813953488372093,
+        "actual_initial_separation": 0.5,
+        "observed_time": 0.4883720930232558,
+        "max_cfl_loss": 0.9302325581395349
+      },
+      "baseline": {
+        "physical_occupation_mass": [
+          0.4549971033593629,
+          0.4549971033593629
+        ],
+        "physical_common_mass": 0.2644969189090655,
+        "physical_overlap_fraction": 0.581315610486782,
+        "cemetery_common_mass": 0.03337498966389288,
+        "total_common_mass": 0.2978719085729584,
+        "total_tv_fraction": 0.3900718062553709,
+        "signed_l1_objective": 0.38100036890059485,
+        "full_objective": 2.2009887823380465,
+        "common_mass_identity_error": 5.551115123125783e-17,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.9071763064508702,
+          0.9071763064508703
+        ]
+      },
+      "final": {
+        "physical_occupation_mass": [
+          0.45103456794383706,
+          0.4536497950051834
+        ],
+        "physical_common_mass": 0.1473385145213134,
+        "physical_overlap_fraction": 0.3257235795278492,
+        "cemetery_common_mass": 0.034722298018072584,
+        "total_common_mass": 0.182060812539386,
+        "total_tv_fraction": 0.6272088124193524,
+        "signed_l1_objective": 0.6126225609677396,
+        "full_objective": 2.4219912868657802,
+        "common_mass_identity_error": 0.0,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.8960758673614464,
+          0.9026033031572505
+        ]
+      },
+      "wall_seconds": 206.95635342699825,
+      "iterations_completed": 15,
+      "maximum_forward_backward_error": 3.1086244689504383e-15,
+      "minimum_fixed_decoder_policy_gain": 2.2207952810049392e-08,
+      "minimum_decoder_gain": -4.440892098500626e-16
+    },
+    {
+      "file": "shared_overlap_sigma1_dv025_random_20261027a.json",
+      "config": {
+        "sigma": 1.0,
+        "lower": 0.25,
+        "upper": 2.0,
+        "dv": 0.25,
+        "vmax": 6.0,
+        "horizon": 1.0,
+        "tmin": 0.5,
+        "separation": 0.5,
+        "initial_inner": 1.0,
+        "initial_outer": 2.0,
+        "iterations": 20,
+        "initial_policy": "random",
+        "seed": 271027,
+        "cfl": 0.95,
+        "small_jumps": "omit",
+        "survival_bonus": 2.0,
+        "save_policy": false
+      },
+      "grid": {
+        "nt": 34,
+        "nx": 1707,
+        "nv": 49,
+        "nm": 48,
+        "dt": 0.029411764705882353,
+        "dx": 0.007352941176470588,
+        "actual_initial_separation": 0.5,
+        "observed_time": 0.5,
+        "max_cfl_loss": 0.9411764705882353
+      },
+      "baseline": {
+        "physical_occupation_mass": [
+          0.34542002906984226,
+          0.3436564729345257
+        ],
+        "physical_common_mass": 0.2918882172932581,
+        "physical_overlap_fraction": 0.8471866808524776,
+        "cemetery_common_mass": 0.1545799709301578,
+        "total_common_mass": 0.4464681882234159,
+        "total_tv_fraction": 0.10706362355316823,
+        "signed_l1_objective": 0.10706362355316823,
+        "full_objective": 1.485216627561904,
+        "common_mass_identity_error": 0.0,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.5866567322276856,
+          0.5837557777052724
+        ]
+      },
+      "final": {
+        "physical_occupation_mass": [
+          0.46494401370833527,
+          0.463516915651377
+        ],
+        "physical_common_mass": 0.14799767947533127,
+        "physical_overlap_fraction": 0.3188021699036788,
+        "cemetery_common_mass": 0.03505598629166477,
+        "total_common_mass": 0.18305366576699605,
+        "total_tv_fraction": 0.6338926684660079,
+        "signed_l1_objective": 0.6338926684660079,
+        "full_objective": 2.4908145271854325,
+        "common_mass_identity_error": 0.0,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.8912504654958053,
+          0.8874448744205174
+        ]
+      },
+      "wall_seconds": 225.8016376680025,
+      "iterations_completed": 20,
+      "maximum_forward_backward_error": 2.220446049250313e-15,
+      "minimum_fixed_decoder_policy_gain": 1.925216800113816e-05,
+      "minimum_decoder_gain": 1.0497626883321232e-06
+    },
+    {
+      "file": "shared_overlap_sigma1_dv025_survival_20261027a.json",
+      "config": {
+        "sigma": 1.0,
+        "lower": 0.25,
+        "upper": 2.0,
+        "dv": 0.25,
+        "vmax": 6.0,
+        "horizon": 1.0,
+        "tmin": 0.5,
+        "separation": 0.5,
+        "initial_inner": 1.0,
+        "initial_outer": 2.0,
+        "iterations": 20,
+        "initial_policy": "lower",
+        "seed": 271027,
+        "cfl": 0.95,
+        "small_jumps": "omit",
+        "survival_bonus": 2.0,
+        "save_policy": true
+      },
+      "grid": {
+        "nt": 34,
+        "nx": 1707,
+        "nv": 49,
+        "nm": 48,
+        "dt": 0.029411764705882353,
+        "dx": 0.007352941176470588,
+        "actual_initial_separation": 0.5,
+        "observed_time": 0.5,
+        "max_cfl_loss": 0.9411764705882353
+      },
+      "baseline": {
+        "physical_occupation_mass": [
+          0.46644480609103456,
+          0.46644480609103456
+        ],
+        "physical_common_mass": 0.2605197728974145,
+        "physical_overlap_fraction": 0.5585221863239478,
+        "cemetery_common_mass": 0.03355519390896536,
+        "total_common_mass": 0.2940749668063799,
+        "total_tv_fraction": 0.4118500663872402,
+        "signed_l1_objective": 0.4118500663872402,
+        "full_objective": 2.2776292907513787,
+        "common_mass_identity_error": 0.0,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.9078007437352127,
+          0.9078007437352127
+        ]
+      },
+      "final": {
+        "physical_occupation_mass": [
+          0.4625609002949361,
+          0.46515842255989975
+        ],
+        "physical_common_mass": 0.14785115007097074,
+        "physical_overlap_fraction": 0.31874112445129194,
+        "cemetery_common_mass": 0.034841577440100205,
+        "total_common_mass": 0.18269272751107096,
+        "total_tv_fraction": 0.6346145449778581,
+        "signed_l1_objective": 0.6346145449778581,
+        "full_objective": 2.49005319068753,
+        "common_mass_identity_error": 0.0,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.8970338404609322,
+          0.9034242849729437
+        ]
+      },
+      "wall_seconds": 140.31668948800143,
+      "iterations_completed": 20,
+      "maximum_forward_backward_error": 1.3322676295501878e-15,
+      "minimum_fixed_decoder_policy_gain": 4.668500697135869e-09,
+      "minimum_decoder_gain": -4.440892098500626e-16
+    },
+    {
+      "file": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.json",
+      "config": {
+        "sigma": 1.0,
+        "lower": 0.25,
+        "upper": 2.0,
+        "dv": 0.25,
+        "vmax": 4.0,
+        "horizon": 1.0,
+        "tmin": 0.5,
+        "separation": 0.5,
+        "initial_inner": 1.0,
+        "initial_outer": 2.0,
+        "iterations": 15,
+        "initial_policy": "lower",
+        "seed": 271027,
+        "cfl": 0.5,
+        "small_jumps": "omit",
+        "survival_bonus": 2.0,
+        "save_policy": false
+      },
+      "grid": {
+        "nt": 64,
+        "nx": 2183,
+        "nv": 33,
+        "nm": 32,
+        "dt": 0.015625,
+        "dx": 0.00390625,
+        "actual_initial_separation": 0.5,
+        "observed_time": 0.5,
+        "max_cfl_loss": 0.5
+      },
+      "baseline": {
+        "physical_occupation_mass": [
+          0.44435877397099743,
+          0.44435877397099743
+        ],
+        "physical_common_mass": 0.23809111019059137,
+        "physical_overlap_fraction": 0.5358082795640515,
+        "cemetery_common_mass": 0.05564122602900259,
+        "total_common_mass": 0.29373233621959394,
+        "total_tv_fraction": 0.41253532756081207,
+        "signed_l1_objective": 0.41253532756081207,
+        "full_objective": 2.1899704234448016,
+        "common_mass_identity_error": 0.0,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.8487768296123032,
+          0.848776829612303
+        ]
+      },
+      "final": {
+        "physical_occupation_mass": [
+          0.43507207394283187,
+          0.44112741499938807
+        ],
+        "physical_common_mass": 0.13048546715919118,
+        "physical_overlap_fraction": 0.29784419828118824,
+        "cemetery_common_mass": 0.05887258500061192,
+        "total_common_mass": 0.18935805215980311,
+        "total_tv_fraction": 0.6212838956803939,
+        "signed_l1_objective": 0.6212838956803939,
+        "full_objective": 2.373682873564834,
+        "common_mass_identity_error": 5.551115123125783e-17,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.8258803703455215,
+          0.8391289669086315
+        ]
+      },
+      "wall_seconds": 101.19149238200043,
+      "iterations_completed": 15,
+      "maximum_forward_backward_error": 1.3322676295501878e-15,
+      "minimum_fixed_decoder_policy_gain": 1.1737089309793447e-05,
+      "minimum_decoder_gain": 1.4962746242019875e-07
+    },
+    {
+      "file": "shared_overlap_sigma1_dv025_v4_survival_20261027a.json",
+      "config": {
+        "sigma": 1.0,
+        "lower": 0.25,
+        "upper": 2.0,
+        "dv": 0.25,
+        "vmax": 4.0,
+        "horizon": 1.0,
+        "tmin": 0.5,
+        "separation": 0.5,
+        "initial_inner": 1.0,
+        "initial_outer": 2.0,
+        "iterations": 20,
+        "initial_policy": "lower",
+        "seed": 271027,
+        "cfl": 0.95,
+        "small_jumps": "omit",
+        "survival_bonus": 2.0,
+        "save_policy": false
+      },
+      "grid": {
+        "nt": 34,
+        "nx": 1163,
+        "nv": 33,
+        "nm": 32,
+        "dt": 0.029411764705882353,
+        "dx": 0.007352941176470588,
+        "actual_initial_separation": 0.5,
+        "observed_time": 0.5,
+        "max_cfl_loss": 0.9411764705882353
+      },
+      "baseline": {
+        "physical_occupation_mass": [
+          0.44490225801595323,
+          0.44490225801595323
+        ],
+        "physical_common_mass": 0.2401257885040314,
+        "physical_overlap_fraction": 0.539727061793022,
+        "cemetery_common_mass": 0.05509774198404669,
+        "total_common_mass": 0.2952235304880781,
+        "total_tv_fraction": 0.4095529390238438,
+        "signed_l1_objective": 0.4095529390238438,
+        "full_objective": 2.189161971087657,
+        "common_mass_identity_error": 0.0,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.8487569430637245,
+          0.8487569430637245
+        ]
+      },
+      "final": {
+        "physical_occupation_mass": [
+          0.4356825127298747,
+          0.4417305457198568
+        ],
+        "physical_common_mass": 0.12948545781653917,
+        "physical_overlap_fraction": 0.2951527939311097,
+        "cemetery_common_mass": 0.058269454280143206,
+        "total_common_mass": 0.18775491209668238,
+        "total_tv_fraction": 0.6244901758066352,
+        "signed_l1_objective": 0.6244901758066352,
+        "full_objective": 2.3793162927060982,
+        "common_mass_identity_error": 0.0,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.8257546906129245,
+          0.8390300808716553
+        ]
+      },
+      "wall_seconds": 83.06440356800158,
+      "iterations_completed": 15,
+      "maximum_forward_backward_error": 8.881784197001252e-16,
+      "minimum_fixed_decoder_policy_gain": 3.4066083287598303e-12,
+      "minimum_decoder_gain": -4.440892098500626e-16
+    },
+    {
+      "file": "shared_overlap_sigma1_dv05_check_20261027a.json",
+      "config": {
+        "sigma": 1.0,
+        "lower": 0.25,
+        "upper": 2.0,
+        "dv": 0.5,
+        "vmax": 4.0,
+        "horizon": 1.0,
+        "tmin": 0.5,
+        "separation": 0.5,
+        "initial_inner": 1.0,
+        "initial_outer": 2.0,
+        "iterations": 2,
+        "initial_policy": "lower",
+        "seed": 271027,
+        "cfl": 0.95,
+        "small_jumps": "omit",
+        "save_policy": true,
+        "survival_bonus": 0.0
+      },
+      "grid": {
+        "nt": 17,
+        "nx": 295,
+        "nv": 17,
+        "nm": 16,
+        "dt": 0.058823529411764705,
+        "dx": 0.029411764705882353,
+        "actual_initial_separation": 0.47058823529411764,
+        "observed_time": 0.47058823529411764,
+        "max_cfl_loss": 0.9411764705882353
+      },
+      "baseline": {
+        "physical_occupation_mass": [
+          0.42116575906863885,
+          0.42116575906863885
+        ],
+        "physical_common_mass": 0.22608380691929048,
+        "physical_overlap_fraction": 0.5368048139033184,
+        "cemetery_common_mass": 0.049422476225478774,
+        "total_common_mass": 0.27550628314476927,
+        "total_tv_fraction": 0.41454914831736533,
+        "signed_l1_objective": 0.3901639042986968,
+        "common_mass_identity_error": 5.551115123125783e-17,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.8559455254427694,
+          0.8559455254427695
+        ]
+      },
+      "final": {
+        "physical_occupation_mass": [
+          0.24258067460381588,
+          0.3960498880007194
+        ],
+        "physical_common_mass": 0.08250528953333523,
+        "physical_overlap_fraction": 0.25838190141371514,
+        "cemetery_common_mass": 0.07453834729339823,
+        "total_common_mass": 0.15704363682673345,
+        "total_tv_fraction": 0.6662822717431913,
+        "signed_l1_objective": 0.6270891969347683,
+        "common_mass_identity_error": 5.551115123125783e-17,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.44964998934036504,
+          0.7895967443712917
+        ]
+      },
+      "wall_seconds": 0.1241109080001479,
+      "iterations_completed": 2,
+      "maximum_forward_backward_error": 3.3306690738754696e-16,
+      "minimum_fixed_decoder_policy_gain": 0.035092686415926444,
+      "minimum_decoder_gain": 0.0020677874573550303
+    },
+    {
+      "file": "shared_overlap_sigma1_dv05_survival_20261027a.json",
+      "config": {
+        "sigma": 1.0,
+        "lower": 0.25,
+        "upper": 2.0,
+        "dv": 0.5,
+        "vmax": 6.0,
+        "horizon": 1.0,
+        "tmin": 0.5,
+        "separation": 0.5,
+        "initial_inner": 1.0,
+        "initial_outer": 2.0,
+        "iterations": 20,
+        "initial_policy": "lower",
+        "seed": 271027,
+        "cfl": 0.95,
+        "small_jumps": "omit",
+        "survival_bonus": 2.0,
+        "save_policy": true
+      },
+      "grid": {
+        "nt": 17,
+        "nx": 431,
+        "nv": 25,
+        "nm": 24,
+        "dt": 0.058823529411764705,
+        "dx": 0.029411764705882353,
+        "actual_initial_separation": 0.47058823529411764,
+        "observed_time": 0.47058823529411764,
+        "max_cfl_loss": 0.9411764705882353
+      },
+      "baseline": {
+        "physical_occupation_mass": [
+          0.4399224402739018,
+          0.4399224402739018
+        ],
+        "physical_common_mass": 0.24406630448762404,
+        "physical_overlap_fraction": 0.5547939412585204,
+        "cemetery_common_mass": 0.03066579502021578,
+        "total_common_mass": 0.27473209950783983,
+        "total_tv_fraction": 0.4161942885458403,
+        "signed_l1_objective": 0.39171227157255556,
+        "full_objective": 2.151402032668163,
+        "common_mass_identity_error": 0.0,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.910520766130986,
+          0.910520766130986
+        ]
+      },
+      "final": {
+        "physical_occupation_mass": [
+          0.4386568582156721,
+          0.43718024128641503
+        ],
+        "physical_common_mass": 0.14180846665275834,
+        "physical_overlap_fraction": 0.32382384060546504,
+        "cemetery_common_mass": 0.03193137707844557,
+        "total_common_mass": 0.1737398437312039,
+        "total_tv_fraction": 0.6308028320711919,
+        "signed_l1_objective": 0.5936967831258276,
+        "full_objective": 2.3453709821300017,
+        "common_mass_identity_error": 8.326672684688674e-17,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.9054474616538843,
+          0.9009612601052741
+        ]
+      },
+      "wall_seconds": 5.479769074001524,
+      "iterations_completed": 18,
+      "maximum_forward_backward_error": 3.1086244689504383e-15,
+      "minimum_fixed_decoder_policy_gain": 1.7257750783983283e-11,
+      "minimum_decoder_gain": 0.0
+    },
+    {
+      "file": "shared_overlap_sigma1_gamma32_dv05_20261027a.json",
+      "config": {
+        "sigma": 1.0,
+        "lower": 0.25,
+        "upper": 8.0,
+        "dv": 0.5,
+        "vmax": 6.0,
+        "horizon": 1.0,
+        "tmin": 0.5,
+        "separation": 0.5,
+        "initial_inner": 1.0,
+        "initial_outer": 2.0,
+        "iterations": 20,
+        "initial_policy": "lower",
+        "seed": 271027,
+        "cfl": 0.95,
+        "small_jumps": "omit",
+        "survival_bonus": 2.0,
+        "save_policy": false
+      },
+      "grid": {
+        "nt": 68,
+        "nx": 1707,
+        "nv": 25,
+        "nm": 24,
+        "dt": 0.014705882352941176,
+        "dx": 0.007352941176470588,
+        "actual_initial_separation": 0.5,
+        "observed_time": 0.5,
+        "max_cfl_loss": 0.9411764705882353
+      },
+      "baseline": {
+        "physical_occupation_mass": [
+          0.46703392382396236,
+          0.46703392382396236
+        ],
+        "physical_common_mass": 0.23863509700927293,
+        "physical_overlap_fraction": 0.5109588079927593,
+        "cemetery_common_mass": 0.03296607617603744,
+        "total_common_mass": 0.27160117318531035,
+        "total_tv_fraction": 0.4567976536293793,
+        "signed_l1_objective": 0.4567976536293793,
+        "full_objective": 2.324933348925229,
+        "common_mass_identity_error": 0.0,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.9104382785028093,
+          0.9104382785028093
+        ]
+      },
+      "final": {
+        "physical_occupation_mass": [
+          0.46239904998137793,
+          0.4643621508187969
+        ],
+        "physical_common_mass": 0.06978371685658392,
+        "physical_overlap_fraction": 0.1505969753510008,
+        "cemetery_common_mass": 0.03563784918120307,
+        "total_common_mass": 0.10542156603778699,
+        "total_tv_fraction": 0.789156867924426,
+        "signed_l1_objective": 0.789156867924426,
+        "full_objective": 2.6426792695247756,
+        "common_mass_identity_error": 2.7755575615628914e-17,
+        "minimum_state_mass": 0.0,
+        "maximum_mass_gain": 0.0,
+        "final_survival": [
+          0.8969119576785702,
+          0.9021531477200546
+        ]
+      },
+      "wall_seconds": 68.2128975730011,
+      "iterations_completed": 20,
+      "maximum_forward_backward_error": 4.884981308350689e-15,
+      "minimum_fixed_decoder_policy_gain": 7.869662385173726e-05,
+      "minimum_decoder_gain": 1.4302534051768845e-05
+    }
+  ]
+}

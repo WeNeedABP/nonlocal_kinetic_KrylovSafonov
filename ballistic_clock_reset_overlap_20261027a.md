@@ -18,10 +18,13 @@ Use backward elapsed time, so `dX=-V dt`. The same kernel acts on both
 populations, is even in its increment, and has stable bounds
 `lambda_0 |h|^{-d-sigma} <= K <= Lambda_0 |h|^{-d-sigma}`.
 Assume that for one `0<epsilon<=1` it is exactly
-`lambda_0 |h|^{-d-sigma}` whenever `|h|<epsilon`, as for the particular
+`a_0 |h|^{-d-sigma}` whenever `|h|<epsilon`, for a constant
+`a_0 in [lambda_0,Lambda_0]`, as for the particular
 classical TVA realizing kernels after a finite channel is split off.
 An independent annular channel removed for SAC does not change this
-property at sufficiently small increments.
+property at sufficiently small increments. In CSO, `a_0` is the original
+lambda whereas `lambda_0=lambda/2` is a convenient residual lower bound;
+the reset domination below uses the latter.
 
 Start at deterministic spatial points `x_0,x_1`, with the same initial
 velocity probability density rho, compactly supported in `B_A`. Fix
@@ -45,7 +48,7 @@ Choose `R>A+1` large enough that the common additive small-jump process
 
 \[
  L^\epsilon:\quad
- \lambda_0\mathbf1_{|h|<\epsilon}|h|^{-d-\sigma}\,dh
+ a_0\mathbf1_{|h|<\epsilon}|h|^{-d-\sigma}\,dh
 \]
 
 obeys
@@ -55,7 +58,7 @@ obeys
 \]
 
 This choice is uniform for `epsilon<=1`: its second-moment maximal
-bound is `C lambda_0 s_1 epsilon^{2-sigma}`. Let H be uniform on one
+bound is `C a_0 s_1 epsilon^{2-sigma}`. Let H be uniform on one
 fixed destination ball lying outside `B_{2R}` and inside `B_{4R}`.
 At every state `|v|<=R`, the original jump measure dominates the
 finite destination reset channel

@@ -1,0 +1,30 @@
+{
+  "scope": "Independent explicit finite transition-matrix and hybrid-policy audit only",
+  "grid": {
+    "nt": 4,
+    "nx": 37,
+    "nv": 5,
+    "nm": 4
+  },
+  "row_sum_error": 2.220446049250313e-16,
+  "minimum_transition_probability": 0.0,
+  "production_vs_dense_forward_error": 1.6653345369377348e-16,
+  "centered_backward_vs_uncentered_dense_error": 2.220446049250313e-16,
+  "reverse_slice_gains": [
+    0.0,
+    0.02929652215512424,
+    0.07098816339158737,
+    0.0767800809446802
+  ],
+  "whole_policy_gain": 0.1770647664913918,
+  "decoder_gain_from_bounded_test": 0.25472621402830997,
+  "changed_policy_bits": 170,
+  "production_forward_checks": {
+    "minimum_state_mass": 0.0,
+    "maximum_mass_gain": 0.0,
+    "final_survival": [
+      0.49855829039265037,
+      0.49257187853212603
+    ]
+  }
+}
