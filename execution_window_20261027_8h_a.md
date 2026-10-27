@@ -3,7 +3,7 @@
 - Observed beginning, including orientation: 2026-10-27T12:12:52Z.
 - Authorized wall-clock budget: 8 hours.
 - Fixed deadline: 2026-10-27T20:12:52Z.
-- User-facing timezone Europe/Zurich: 13:12:52–21:12:52 on27 October2026.
+- All recorded and reported times use UTC, matching the launch environment.
 - The explicit PROJECT_WINDOW_BUDGET supersedes the carried-over four-hour wording. Earlier expired windows remain closed.
 - Execution mode AUTO; research ACTIVE. Active-compute duration is not separately measured.
 - Repository main began at6612122f04d0fb6c9613e2093ce3c4e904ce10ac. GitHub connector is usable; direct clone lacked credentials. Preserve the complete remote tree in ordinary expected-head fast-forward commits.
@@ -22,3 +22,15 @@ source audit found no material gap. The original all-order target remains
 open. Research continues toward endpoint control and actual contact
 comparison. Initial orientation commit433ec0b23e0a38760bbd57f5706912891cf84a43
 was advanced to main and read back successfully.
+
+## Second substantive milestone
+
+Observed 2026-10-27T13:16:28Z; elapsed 1h03m36s. First substantive
+commit 1d3f13562119bc09b4182e9ad736b05b8218ef6a is pushed and read back.
+Quantitative continuation, exact endpoint criterion, sharp fibre purity
+and projected separation, full-dimensional exact coupling, viscosity
+pair envelopes and transported buffers, all-dimensional exponent ceilings,
+and averaged-velocity focusing/overlap interfaces now have written scoped
+proofs and separate reviews. The all-order target is still unresolved.
+Current work focuses on physical-winner control and time-integrated
+actual-law overlap. The fixed deadline remains 20:12:52Z.

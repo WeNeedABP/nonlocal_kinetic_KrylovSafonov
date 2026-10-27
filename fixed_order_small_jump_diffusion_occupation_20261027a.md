@@ -25,10 +25,10 @@ where k is predictable, even in w, and lambda <= k <= Lambda. No Markov,
 coefficient-continuity, or state-dependence assumption is imposed.
 Let X^epsilon_t = integral_0^t V^epsilon_s ds.
 
-The family of joint laws of (X^epsilon,V^epsilon) is relatively compact as
-epsilon tends to zero, in the topology of uniform convergence on [0,T]
-(after viewing the cadlag paths in the Skorokhod space). Every subsequential
-limit is a kinetic continuous-martingale process
+The family of joint laws of (X^epsilon,V^epsilon) is C-tight as epsilon tends
+to zero in D([0,T]) with its J1 topology. Every convergent subsequence has a
+continuous limit, and a Skorokhod representation of that subsequence converges
+uniformly on [0,T]. Every subsequential limit is a kinetic continuous-martingale process
 
     X_t = integral_0^t V_s ds,
     dV_t = sqrt(2 A_t) dW_t,
@@ -211,4 +211,12 @@ No such premise is proved here. This note is not an alternative wording of
 the near-local sigma->2 theorem: sigma is fixed throughout SD1, and the
 diffusion limit comes from a truncated, accelerated kernel and is paid for
 separately in SD3.
+
+## Review provenance
+
+The separate worker `/root/near_local_audit` inspected SD1--SD3 and the
+measure-level non-UI diagnostic. It reported no material gap, while identifying
+the unsafe original wording about the uniform topology on cadlag path laws.
+The statement above incorporates its precise C-tight/J1 correction. This was
+a short focused written review, not formal verification or a whole-target audit.
 

@@ -1,5 +1,169 @@
 # Substantive milestone — 2026-10-27a
 
+FILE: actual_power_contact_velocity_flattening_20261027a.md
+SOURCE_HASH: 6adfc7f2fdb9e022da2f407c8cd2bb134b4101be
+SUMMARY: VFC: actual finite-radius full-phase contacts give O(beta) averaged fibre variation with explicit source/tail terms; narrow smooth holes obstruct an automatic sup bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The narrow-hole diagnostic is not a PDE counterexample.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: adc_parent_reconstruction_20261027a.md
+SOURCE_HASH: c46c67cfaba645f81d3c1eb262be5b80f5d6e466
+SUMMARY: Root independent reconstruction of ADC full tails, crossover geometry and conditional rate interpolation. NO_GAP_FOUND within named local Pucci Liouville input; no necessity of displayed loss.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+FILE: all_order_positive_diffusion_crossover_20261027a.md
+SOURCE_HASH: 9f8269bb9f801e224ab46ae74609f3d8e4dced10
+SUMMARY: CHECKED ADC: added positive velocity diffusion gives all-fixed-order Holder with explicit epsilon^(-beta/(2-sigma)) loss; full tails handled even beta>=sigma. Uniform zero-diffusion limit unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+FILE: averaged_velocity_focus_independent_audit_20261027a.md
+SOURCE_HASH: 4fe69dbb7596311455b0c846e47e621c8ce54eb3
+SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: averaged_velocity_terminal_focus_interface_20261027a.md
+SOURCE_HASH: 74bea8456d1e2343756c5be4676415a7528a8630
+SUMMARY: AVF: actual finite-shell focusing survives deterministic X0 and fixed full-dimensional initial velocity averaging; single-focus laws nevertheless have mutual spatial overlap by Markov contraction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: General kernels retain hidden velocity state; time-integrated overlap remains open. FT1 is a quoted checked input.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: buffered_pair_envelope_parabolic_20261027a.md
+SOURCE_HASH: 48b7bb1090ac068801d65b11144560f5bb9f058e
+SUMMARY: BPE: bounded floored classical pair envelope obeys an ordinary nonlocal upper parabolic inequality and a primary-source weak-Harnack point estimate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Spatial winners vary; no original-fibre comparison.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: endpoint_parameter_and_fibre_independent_audit_20261027a.md
+SOURCE_HASH: 4989b5af892b9314505774e27590b622d734bc4f
+SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: fixed_order_small_jump_diffusion_occupation_20261027a.md
+SOURCE_HASH: 594586eb126f0f7e219687fdefefd6939fffda12
+SUMMARY: SD: accelerated truncated jumps converge C-tightly to elliptic diffusion laws and give coarse enlarged-set occupation bounds.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original-law suppression pays exp(-C epsilon^-2); arbitrary microscopic sets not controlled.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: full_dimensional_elliptic_levy_coupling_20261027a.md
+SOURCE_HASH: efb3bcc3ccd027cc3435752734bf356d21c99bbb
+SUMMARY: ELC: exact even stable marginals admit a full-dimensional uniformly stable joint Levy density, using a baseline and matched tail-rank bins.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full centered generator identity only; not a contracting kinetic cost.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: good_parameter_openness_liouville_equivalence_20261027a.md
+SOURCE_HASH: 71809348f85f612e0ac976abf217aff3200f60c5
+SUMMARY: CHECKED GPO consequence: existence of a classical Holder exponent iff some positive-growth continuous-viscosity Liouville theorem; good triples(sigma,lambda,Lambda) form an open set. Endpoint control remains unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+# Current window navigation — 2026-10-27a
+
+FILE: near_local_chain_fresh_audit_20261027a.md
+SOURCE_HASH: cbe11c4e743ce0feb0936271858df6a4984d5fdd
+SUMMARY: Independent reconstruction of NLB/VP/NTC and Hao--Zhang primary-source starting-time geometry. NO_GAP_FOUND in near-local proper theorem; no lower-order conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+FILE: pair_envelope_and_receiving_compacts_parent_audit_20261027a.md
+SOURCE_HASH: 149f61f5f33e272ecfc6bca034df9a850acdc122
+SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: pair_envelope_viscosity_buffer_audit_20261027a.md
+SOURCE_HASH: 89e743a885ec57fd68f31a4c6b5045ca4ef4ed35
+SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: pair_envelope_viscosity_characteristic_buffer_20261027a.md
+SOURCE_HASH: 3c8a492517eef127b7e3f14539b0da44920cbb48
+SUMMARY: VCB: TVA/TRC passes BPE to viscosity growth profiles; correct fixed-lag cost and transported buffer yield an O(alpha B T^(1+sigma) r_x^(-sigma)) accumulated error.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Rare far-velocity connection leaves r_x^(-2d-sigma); no closure.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: parameter_continuity_and_endpoint_criterion_20261027a.md
+SOURCE_HASH: 4a110e4987b2cb06126ca388e58fdf9e2811343f
+SUMMARY: PEC: explicit smooth-jet parameter continuity, parameter-varying TVA, and closure when exponent/constants stay uniform.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The needed uniform endpoint data are an unresolved premise.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: quantitative_continuation_parent_audit_20261027a.md
+SOURCE_HASH: 953802ee66daf10137976b835ad673b41f59cf62
+SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: quantitative_continuation_tva_audit_20261027a.md
+SOURCE_HASH: c03de72498d78119c6d9cc90ddb03e5ac36ea13f
+SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: quantitative_order_continuation_radius_20261027a.md
+SOURCE_HASH: a16a82478a9de4c5cff30a9a867580817b200959
+SUMMARY: QOC: explicit structural continuation radius and constant from a known Holder estimate, with chosen exponent loss; literal iteration and abstract degeneration do not force global continuation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Uniform lower-endpoint exponent/constants remain unproved.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: radial_log_plateau_profile_independent_audit_20261027a.md
+SOURCE_HASH: 01421368ca1d6201fa72b3dfcfd2cf642c94a66b
+SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: sharp_fibre_purity_projected_separation_20261027a.md
+SOURCE_HASH: 84c2ecde368904eda6d8ab47eba2b82f66f441cd
+SUMMARY: QPS: sharp seminorm 1 and common receiving velocities force structural projected time/space separation of the two contact fibres.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Sharp constant is essential; no physical-fibre comparison.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: stationary_plateau_and_joint_coupling_audit_20261027a.md
+SOURCE_HASH: b8d09336adca0d80406b965160f00c79f9424826
+SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: stationary_subcritical_growth_profile_20261027a.md
+SOURCE_HASH: 422f31fa0df72017524b771b3fd8ead71fa72006
+SUMMARY: SGP7: every dimension has radial log-periodic stationary profiles; exact TVA transfer forces an inverse-contrast upper ceiling on admissible Holder exponents.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Does not exclude smaller positive exponents at any fixed contrast.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: two_sided_approximation_independent_audit_20261027a.md
+SOURCE_HASH: 182c9f731f555a8050a96313b41c9017a60e2c0c
+SUMMARY: Separate whole-proof and delta audit of TVA at substantive blob b142d2a4. NO_GAP_FOUND after explicit BUC tail-continuity and larger-time-slab repairs; checks exact-source strengthening.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+FILE: two_sided_approximation_parent_reconstruction_20261027a.md
+SOURCE_HASH: 4ee65bef08239ace3925c2d9be67fbc5234a0808
+SUMMARY: Parent separately reconstructs TVA signs, exact realizing kernel, semilinear comparison/regularity, exact-source shifts and growth-tail Liouville transfer. NO_GAP_FOUND in named scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+FILE: two_sided_approximation_receiving_compacts_20261027a.md
+SOURCE_HASH: 2d24c74775559c122ae5a6a56065a4d7b00a1d0d
+SUMMARY: TRC: TVA may approximate on compacts independent of the equation region; diagonal convergence plus whole-space bounds gives receiving-tail convergence.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed bounded input first; later unbounded clipping limits need separate tail control.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
+FILE: two_sided_classical_viscosity_approximation_20261027a.md
+SOURCE_HASH: 4ea38731d3b7478b40173aba2bde5e2674200c79
+SUMMARY: CHECKED TVA: continuous fixed-order Pucci sandwiches admit common classical approximants with exact lambda/Lambda, increment evenness and |h_n|<=H, including zero source. Stable-baseline semilinear construction; whole-velocity and time interfaces explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+FILE: zero_exponent_contact_fibre_purity_20261027a.md
+SOURCE_HASH: 2253ab1fcc668366f0c5c24deebc9e8139f17655
+SUMMARY: ZEP: sharply normalized ancient contacts have O(alpha) absolute weighted velocity-fibre deviations at both endpoints, with terminal-cap justification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No neighborhood thickness or transfer between the two fibres.
+READ_NEXT: Complete source and its explicitly named scoped reviews.
+
 FILE: README.md
 SOURCE_HASH: 211bcaab82744882c2052a86e88d0005a7c85e6b
 SUMMARY: Established concise overview updated with TVA exact-source approximation, GPO openness and the lower-endpoint bottleneck; exact all-order target remains open.
@@ -17,50 +181,6 @@ SOURCE_HASH: a9c235b2646c7e42288cd625865427a472251366
 SUMMARY: Fixed12:12:52–20:12:52UTC window and observed16m37s substantive milestone; genuine execution remains active.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
 READ_NEXT: Named claims and current checkpoint next action.
-
-FILE: near_local_chain_fresh_audit_20261027a.md
-SOURCE_HASH: cbe11c4e743ce0feb0936271858df6a4984d5fdd
-SUMMARY: Independent reconstruction of NLB/VP/NTC and Hao--Zhang primary-source starting-time geometry. NO_GAP_FOUND in near-local proper theorem; no lower-order conclusion.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
-
-FILE: all_order_positive_diffusion_crossover_20261027a.md
-SOURCE_HASH: 9f8269bb9f801e224ab46ae74609f3d8e4dced10
-SUMMARY: CHECKED ADC: added positive velocity diffusion gives all-fixed-order Holder with explicit epsilon^(-beta/(2-sigma)) loss; full tails handled even beta>=sigma. Uniform zero-diffusion limit unproved.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
-
-FILE: adc_parent_reconstruction_20261027a.md
-SOURCE_HASH: c46c67cfaba645f81d3c1eb262be5b80f5d6e466
-SUMMARY: Root independent reconstruction of ADC full tails, crossover geometry and conditional rate interpolation. NO_GAP_FOUND within named local Pucci Liouville input; no necessity of displayed loss.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
-
-FILE: two_sided_classical_viscosity_approximation_20261027a.md
-SOURCE_HASH: 4ea38731d3b7478b40173aba2bde5e2674200c79
-SUMMARY: CHECKED TVA: continuous fixed-order Pucci sandwiches admit common classical approximants with exact lambda/Lambda, increment evenness and |h_n|<=H, including zero source. Stable-baseline semilinear construction; whole-velocity and time interfaces explicit.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
-
-FILE: two_sided_approximation_independent_audit_20261027a.md
-SOURCE_HASH: 182c9f731f555a8050a96313b41c9017a60e2c0c
-SUMMARY: Separate whole-proof and delta audit of TVA at substantive blob b142d2a4. NO_GAP_FOUND after explicit BUC tail-continuity and larger-time-slab repairs; checks exact-source strengthening.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
-
-FILE: two_sided_approximation_parent_reconstruction_20261027a.md
-SOURCE_HASH: 4ee65bef08239ace3925c2d9be67fbc5234a0808
-SUMMARY: Parent separately reconstructs TVA signs, exact realizing kernel, semilinear comparison/regularity, exact-source shifts and growth-tail Liouville transfer. NO_GAP_FOUND in named scope.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
-
-FILE: good_parameter_openness_liouville_equivalence_20261027a.md
-SOURCE_HASH: 71809348f85f612e0ac976abf217aff3200f60c5
-SUMMARY: CHECKED GPO consequence: existence of a classical Holder exponent iff some positive-growth continuous-viscosity Liouville theorem; good triples(sigma,lambda,Lambda) form an open set. Endpoint control remains unproved.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
-
-# Current window navigation — 2026-10-27a
 
 FILE: checkpoint_before_20261027a.md
 SOURCE_HASH: 3315024ca2932f29119faf0dd621a3255b9e2365
