@@ -48,3 +48,24 @@ code/material outputs are retained as diagnostics; no continuum conclusion
 is drawn. The exact target remains open. Positive mutual projected
 occupation overlap is the principal current obligation. Research is ACTIVE,
 and the fixed deadline remains 20:12:52Z.
+
+## Fourth substantive recovery and preservation milestone
+
+Observed2026-10-27T17:44:25Z; elapsed5h31m33s. Third substantive commit
+055480d0f65a62d408e1dc4648bffb9277e7092a was pushed and read back.
+An upload wait unexpectedly returned after8174.6s with an abort message;
+no visible user cancellation accompanied it. Other mathematical workers
+continued and saved proofs during that interval. Root checked the clock
+and remote head at17:40:40Z and resumed the work. No active-compute time
+or background continuation after a final response is claimed.
+
+The new compatible unrevealed stable copy gives a sublinear inverse-
+exponent full passive-current budget and exact conserved-label physical
+identity. Separate reconstruction is saved. The live-solution energy,
+source and endpoint-reference terms are now the focus. Actual occupation
+entropy is also proved for bounded separated/Hilbert-factor classes;
+that added condition is not automatic. Full signed frozen canonical
+obstructions, direct same-time contact reduction, sharp temporal modulus,
+integrated physical-winner purity, and twelve shared-kernel numeric runs
+have been preserved locally and are being synchronized. The exact target
+remains unresolved, research ACTIVE, deadline unchanged20:12:52Z.
