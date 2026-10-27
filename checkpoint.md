@@ -1,6 +1,6 @@
 # Research checkpoint
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. New research window ACTIVE. No complete all-order proof or admissible counterexample.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. New research window CLOSED. No complete all-order proof or admissible counterexample.
 
 REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov; remote branch main recovered at 6612122f04d0fb6c9613e2093ce3c4e904ce10ac. GIT_SYNC COMMIT_AND_PUSH. Selected files materialized at /workspace/scratch/a307264020d4/nonlocal_kinetic_KrylovSafonov. No pre-existing local working tree. Direct git cloning lacked credentials; the authorized GitHub connector is available. Preserve all unmaterialized files with base-tree commits and expected-head non-force ref updates. No AGENTS.md occurs in the complete 1629-entry base tree. README.md is the established overview; SUMMARY.md the source index.
 
@@ -67,7 +67,7 @@ Prove the displayed Euclidean interior Holder estimate for every d>=1, s in(0,1)
 
 ## EXECUTION
 
-NEW authorized PROJECT_WINDOW_BUDGET: 8 hours. Observed start 2026-10-27T12:12:52Z; FIXED DEADLINE 2026-10-27T20:12:52Z (all recorded times UTC). Orientation included. Explicit eight-hour field controls over the later four-hour template references. This deadline remains fixed across resumptions. AUTO research ACTIVE. Prior windows remain closed. See execution_window_20261027_8h_a.md.
+NEW authorized PROJECT_WINDOW_BUDGET: 8 hours. Observed start 2026-10-27T12:12:52Z; FIXED DEADLINE 2026-10-27T20:12:52Z (all recorded times UTC). Orientation included. Explicit eight-hour field controls over the later four-hour template references. This deadline remains fixed across resumptions. AUTO research CLOSED at the fixed deadline. Prior windows remain closed. See execution_window_20261027_8h_a.md.
 
 ## CHECKED_RESULTS_AND_EVIDENCE
 
@@ -185,3 +185,17 @@ The complete inherited checkpoint is checkpoint_before_20261027a.md; supporting 
 All mathematical text through4ee0ef3fa850f31f035cc9dcf9f94c08d7abfbd3 and the nine late proof/audit files in169fe39e8e4c549446d5010c072123c30b248407 are pushed. Original large SUMMARY was preserved byte-for-byte as SUMMARY_archive_at_055480d.md using its existing blob b79b285396a2880ffb0740d37e712b90fd7bade5; the live source index is split into small parts to avoid observed large-write stalls. No original remote tree entries were intentionally deleted.
 
 The full14,975,064-byte numerical tar.xz and all13original NPZ/PNG outputs remain local. The archive manifest and37of167parts are committed;130parts0037--0166 are pending. Automatic approval review rejected part0037 as an insufficiently verified opaque base64 payload, and rejected a same-payload retry after exact member, dtype, byte-interval and hash checks. Binary uploads STOPPED; no alternate route/encoding is being used. See numeric_archive_upload_status_20261027a.md and numeric_archive_upload_review_20261027a.md. Explicit user approval is required to resume that specific blocked upload. Partial archive alone is not restorable. Mathematical proofs, code and JSON summaries are unaffected.
+
+## FINAL_FIXED_WINDOW_BOUNDARY
+
+Observed closing clock: 2026-10-27T20:12:59Z; elapsed 8h00m07s from the fixed start12:12:52Z. Fixed research deadline20:12:52Z was reached and was never extended. Window CLOSED. Outcome: exact unrestricted all-order target UNRESOLVED; no complete proof or admissible counterexample. The boundary is expiration of the newly authorized eight-hour window, not a request for a new proof method or an assertion that the mathematics is finished. Active-compute duration was not separately measured. Two tool stalls consumed wall time; mathematical workers continued and saved research during them. Final checkpoint/ref preservation follows this clock observation; no background continuation is claimed.
+
+All substantive mathematical work, scoped audits, code, JSON records and refreshed source indexes were pushed to main at f877db2942e39c5700b55401e1e7945641255aeb before closure. The final navigation/closing record is an ordinary expected-head successor. Complete-tree checks retain all1629 original paths, with only README.md, SUMMARY.md and checkpoint.md modified among them. The authoritative marked target remains byte-identical to launch_message.txt.
+
+Strongest completed new regularity theorem: HHC/THF for the ADDITIONAL bounded Hilbert-factor norm R_H. Strongest actual-law result: FSD tagged Gaussian-observed L1 error C_T[q^(-sigma)+q^(-1-sigma)r^(-sigma)], and CPO positive risk at r=Lq^(-1-1/sigma) for fixed sufficiently large L. LSP/FGR preserve one exact Borel label; its zero-error changing-law trace at that scale is still unpaid. FRTC states the exact sufficient predictor criterion. The inherited near-local exact-target band remains established; arbitrary intermediate orders remain unresolved.
+
+Final RIC probe: recent_reset_information_criterion_20261027a.md and its matching independent audit show that a fixed-q bound on projected young-age entropy is equivalent to I(B_h;X_U|U)=O_q(h). Elementary binary entropy gives only O_q(h log(1/h)). The sharper rate is UNPROVED. It would pay RPT's fixed-law UI premise and projected absolute continuity, but would not by itself prove uniform changing-law trace or tag overlap. This is an additional concrete estimate to attempt, with its exact limitation retained.
+
+Next executable action: build the FRTC/CPO predictors at r=Lq^(-1-1/sigma), or prove the stated changing-law trace using the ORIGINAL stable dynamics. Alternative structural obligations are the macroscopic mixed copy current and conditional-covariance determinant tail. The fixed-q information-rate estimate above is a precisely formulated partial route, not a replacement target.
+
+Binary preservation remains PARTIAL:37of167archive parts plus manifest are committed;130parts0037--0166 remain pending. Automatic approval review rejected part0037 and its evidence-based identical-payload retry as an insufficiently verified opaque payload. No binary route was bypassed. The exact complete14,975,064-byte archive and all13original artifacts remain local, with SHA-256 be15cbf0fc116cefcf40839127623e8840e8024d188246f52c58383dacdd57a2. Explicit user approval is needed only to resume this blocked upload. See numeric_archive_upload_status_20261027a.md.
