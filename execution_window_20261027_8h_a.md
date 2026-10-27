@@ -10,3 +10,15 @@
 - Observed clock at12:16:20Z: target recovered, exact marker bytes matched, primary files materialized and Git blob hashes verified, three substantive workers running. No research outcome claimed from orientation.
 
 Append genuine material milestones and final boundary here. The deadline must remain unchanged across resumptions.
+
+## First substantive milestone
+
+Observed2026-10-27T12:29:29Z; elapsed16m37s from start. TVA two-sided
+classical approximation now has exact source control and completed
+independent and parent interface reviews. GPO closes the saved viscosity
+bridge and gives genuine parameter openness. ADC and its parent review
+quantify positive local diffusion at all fixed orders. A fresh near-local
+source audit found no material gap. The original all-order target remains
+open. Research continues toward endpoint control and actual contact
+comparison. Initial orientation commit433ec0b23e0a38760bbd57f5706912891cf84a43
+was advanced to main and read back successfully.

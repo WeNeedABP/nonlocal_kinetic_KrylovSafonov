@@ -1,32 +1,72 @@
-# Current window navigation — 2026-10-27a
+# Substantive milestone — 2026-10-27a
 
 FILE: README.md
-SOURCE_HASH: 268a9a60aefbf8b0f1ba3c437dc1be25dc6d828d
-SUMMARY: Established overview updated for the new eight-hour research window. Full exact target remains unresolved; inherited near-local theorem and principal bottlenecks retain their precise scopes.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source scopes; unrestricted target remains unresolved.
-READ_NEXT: Current checkpoint and named proof files.
+SOURCE_HASH: 211bcaab82744882c2052a86e88d0005a7c85e6b
+SUMMARY: Established concise overview updated with TVA exact-source approximation, GPO openness and the lower-endpoint bottleneck; exact all-order target remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
 
 FILE: checkpoint.md
-SOURCE_HASH: a82ff9789ed714d0405ebb0be1a610837c81554c
-SUMMARY: Active20261027a checkpoint: exact target retained verbatim, fixed new window12:12:52–20:12:52UTC, current proof/approximation/hitting obligations and actual worker state.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source scopes; unrestricted target remains unresolved.
-READ_NEXT: Current checkpoint and named proof files.
+SOURCE_HASH: f36bd58a60fe5bffa3f5c9fef4e08a1023f0bf33
+SUMMARY: Current20261027a state and exact target. TVA closes classical-to-viscosity gap; parameter endpoint remains open. Fixed8h window unchanged; records actual workers, reviews and persistence.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+FILE: execution_window_20261027_8h_a.md
+SOURCE_HASH: a9c235b2646c7e42288cd625865427a472251366
+SUMMARY: Fixed12:12:52–20:12:52UTC window and observed16m37s substantive milestone; genuine execution remains active.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+FILE: near_local_chain_fresh_audit_20261027a.md
+SOURCE_HASH: cbe11c4e743ce0feb0936271858df6a4984d5fdd
+SUMMARY: Independent reconstruction of NLB/VP/NTC and Hao--Zhang primary-source starting-time geometry. NO_GAP_FOUND in near-local proper theorem; no lower-order conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+FILE: all_order_positive_diffusion_crossover_20261027a.md
+SOURCE_HASH: 9f8269bb9f801e224ab46ae74609f3d8e4dced10
+SUMMARY: CHECKED ADC: added positive velocity diffusion gives all-fixed-order Holder with explicit epsilon^(-beta/(2-sigma)) loss; full tails handled even beta>=sigma. Uniform zero-diffusion limit unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+FILE: adc_parent_reconstruction_20261027a.md
+SOURCE_HASH: c46c67cfaba645f81d3c1eb262be5b80f5d6e466
+SUMMARY: Root independent reconstruction of ADC full tails, crossover geometry and conditional rate interpolation. NO_GAP_FOUND within named local Pucci Liouville input; no necessity of displayed loss.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+FILE: two_sided_classical_viscosity_approximation_20261027a.md
+SOURCE_HASH: 4ea38731d3b7478b40173aba2bde5e2674200c79
+SUMMARY: CHECKED TVA: continuous fixed-order Pucci sandwiches admit common classical approximants with exact lambda/Lambda, increment evenness and |h_n|<=H, including zero source. Stable-baseline semilinear construction; whole-velocity and time interfaces explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+FILE: two_sided_approximation_independent_audit_20261027a.md
+SOURCE_HASH: 182c9f731f555a8050a96313b41c9017a60e2c0c
+SUMMARY: Separate whole-proof and delta audit of TVA at substantive blob b142d2a4. NO_GAP_FOUND after explicit BUC tail-continuity and larger-time-slab repairs; checks exact-source strengthening.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+FILE: two_sided_approximation_parent_reconstruction_20261027a.md
+SOURCE_HASH: 4ee65bef08239ace3925c2d9be67fbc5234a0808
+SUMMARY: Parent separately reconstructs TVA signs, exact realizing kernel, semilinear comparison/regularity, exact-source shifts and growth-tail Liouville transfer. NO_GAP_FOUND in named scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+FILE: good_parameter_openness_liouville_equivalence_20261027a.md
+SOURCE_HASH: 71809348f85f612e0ac976abf217aff3200f60c5
+SUMMARY: CHECKED GPO consequence: existence of a classical Holder exponent iff some positive-growth continuous-viscosity Liouville theorem; good triples(sigma,lambda,Lambda) form an open set. Endpoint control remains unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
+READ_NEXT: Named claims and current checkpoint next action.
+
+# Current window navigation — 2026-10-27a
 
 FILE: checkpoint_before_20261027a.md
 SOURCE_HASH: 3315024ca2932f29119faf0dd621a3255b9e2365
 SUMMARY: Complete inherited checkpoint from remote main6612122, preserved byte-for-byte. Historical results, exact target and prior closeout record; earlier window remains closed.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source scopes; unrestricted target remains unresolved.
 READ_NEXT: Current checkpoint and named proof files.
-
-FILE: execution_window_20261027_8h_a.md
-SOURCE_HASH: 4ed6868fb094d29e999996e42a3c0f7df3f56237
-SUMMARY: Observed start and fixed eight-hour deadline for this newly authorized run; actual timing, milestones and final boundary. No active-time claim.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve exact source scopes; unrestricted target remains unresolved.
-READ_NEXT: Current checkpoint and named proof files.
-
-# Research summary index
-
-Read this index first on resumption; verify source hashes before relying on entries. The exact target remains unresolved. Status labels concern only the named auxiliary claims.
 
 FILE: mathematical_research_goal.md
 SOURCE_HASH: 64805277286a091ae28f0cbea6b485e5fb8ce8d3

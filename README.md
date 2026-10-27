@@ -18,6 +18,16 @@ retained verbatim in [checkpoint.md](checkpoint.md).
 
 ## Strongest current results
 
+The new [two-sided approximation theorem](two_sided_classical_viscosity_approximation_20261027a.md)
+closes the saved classical-to-viscosity gap. It constructs classical
+approximants with exact ellipticity, increment evenness and source bound
+(including exact zero source), using one stable equation trapped between
+smooth barriers. Its [independent audit](two_sided_approximation_independent_audit_20261027a.md)
+checks existence, comparison, tails and the time-domain interface.
+Consequently [classical regularity is equivalent to a positive-growth
+viscosity Liouville theorem, and good parameters form an open set](good_parameter_openness_liouville_equivalence_20261027a.md).
+This does not control a lower endpoint of that set.
+
 The [near-local exact-target corollary](near_local_exact_target_corollary_20261026b.md)
 proves that for every d,lambda,Lambda there is s_bar<1 such that the
 requested estimate holds for s_bar<s<1, with exactly the allowed
@@ -72,10 +82,13 @@ Prove the estimate at fixed orders outside the near-local band. A concrete
 analytic step is a uniform original-process critical-density hitting
 estimate for nonlocal Pucci supersolutions. The
 [one-sided Jensen residual lemma](nonlocal_jensen_uniform_residual_20261026b.md)
-removes a smoothing-error obstacle but supplies neither that hitting bound
-nor a two-sided viscosity approximation. The [fixed-order continuation reduction](fixed_order_viscosity_liouville_openness_20261027.md)
-identifies continuous-viscosity nonlocal Liouville and lower-endpoint
-control as the precise extra obligations. The alternative probability route still needs
+and the new two-sided construction supply the approximation interface.
+The [fixed-order continuation reduction](fixed_order_viscosity_liouville_openness_20261027.md)
+now gives genuine openness; lower-endpoint control of exponents/constants
+or an endpoint viscosity Liouville theorem remains unproved. The
+[positive-diffusion crossover estimate](all_order_positive_diffusion_crossover_20261027a.md)
+quantifies a nonuniform regularization by epsilon A:D_v^2 and does not
+remove that obligation. The alternative probability route still needs
 same-time spatial overlap or payment of the full solution-dependent passive
 current. Generic endpoint concentration and several frozen-prior shortcuts
 are refuted; scoped code-family tests do not settle general hidden memory.
