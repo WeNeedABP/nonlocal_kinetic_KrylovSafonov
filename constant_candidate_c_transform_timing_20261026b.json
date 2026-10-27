@@ -1,0 +1,43 @@
+{
+  "status": "floating finite-MILP timing and consistency check, not a generator certificate",
+  "source": "signed_constant_pair_40bin_policy_20261026b.json",
+  "coefficient_sha256": "d8ec4bcc18c6a38bc566219f64a136884c45a3c9c009398297ec5b93b4ceb78f",
+  "angle": -2.0,
+  "positive_bins": 40,
+  "results": [
+    {
+      "mode": null,
+      "elapsed_seconds": 60.04526472999714,
+      "value": 3.5063098880539116,
+      "solver_upper": 5.644406500853736,
+      "nodes": 3586,
+      "status": 1,
+      "success": false,
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "difference_constraint_count": 0
+    },
+    {
+      "mode": "adjacent",
+      "elapsed_seconds": 60.05567496500589,
+      "value": 3.5063098880539183,
+      "solver_upper": 5.86544024356554,
+      "nodes": 3326,
+      "status": 1,
+      "success": false,
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "difference_constraint_count": 316
+    },
+    {
+      "mode": "all",
+      "elapsed_seconds": 60.163873589001014,
+      "value": 3.5063098880539125,
+      "solver_upper": 6.042737149398583,
+      "nodes": 906,
+      "status": 1,
+      "success": false,
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "difference_constraint_count": 12640
+    }
+  ],
+  "elapsed_seconds": 60.18972244899487
+}

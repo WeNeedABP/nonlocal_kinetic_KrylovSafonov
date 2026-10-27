@@ -1,108 +1,82 @@
 # nonlocal_kinetic_KrylovSafonov
 
-**The exact target remains unresolved.** Prove or refute uniform Euclidean
-interior Holder regularity for bounded classical kinetic solutions with
-arbitrary measurable increment-even stable-like kernels. Increment evenness
-is not pair symmetry. The complete authoritative statement is
-[launch_message.txt](launch_message.txt), retained verbatim in
-[checkpoint.md](checkpoint.md). No balance, radial regularity, small contrast,
-or invariant-weight assumption may be added.
+**The exact all-order target remains open. A near-local order band is proved.**
+The problem asks for uniform Euclidean interior Holder regularity of bounded
+classical kinetic solutions with arbitrary measurable increment-even
+stable-like kernels. Increment evenness is not source--receiver symmetry.
+The complete authoritative statement is [launch_message.txt](launch_message.txt),
+retained verbatim in [checkpoint.md](checkpoint.md).
 
 ## Read next
 
-- [checkpoint.md](checkpoint.md): exact target, latest results and obligations.
-- [SUMMARY.md](SUMMARY.md): file/hash index; inspect proofs before reuse.
+- [Checkpoint](checkpoint.md): exact target, latest state and obligations.
+- [Source/hash index](SUMMARY.md): locate proofs and scoped reviews.
 - [Research procedure](mathematical_research_goal.md).
-- [Active window](execution_window_20261026_8h_b.md): 26 October 18:32:01
-  through 27 October 02:32:01 UTC, fixed across resumptions.
+- [Fixed research window](execution_window_20261026_8h_b.md):
+  26 October18:32:01 to27 October02:32:01 UTC; do not reset on resumption.
 
-## Strongest current inputs
+## Strongest current results
 
-The [classical interface](steering_classical_interface_20261026.md) constructs
-original full-baseline approximations with exact ellipticity, essential
-source norms and retained exit values. In d=1 the
-[common observation](linear_common_observation_20261026.md) has mass >=c*l
-and both complete receiving deficits <=delta. Its
-[spatial information lower bound](original_color_spatial_smoothing_20261026.md)
-is J_x(l)>=c*l-Cdelta. In all dimensions,
-[original tube tracking](original_kinetic_tube_tracking_20261026b.md) gives
-fixed-window mass >=exp[-C*l^(-sigma/(1+sigma))] with original O(delta)
-deficits. A matching signed spatial upper comparison is missing.
+The [near-local exact-target corollary](near_local_exact_target_corollary_20261026b.md)
+proves that for every d,lambda,Lambda there is s_bar<1 such that the
+requested estimate holds for s_bar<s<1, with exactly the allowed
+hypotheses and dependencies. The threshold is existential and contrast
+dependent. The chain consists of a
+[local viscosity Pucci bridge](local_kinetic_viscosity_pucci_bridge_20261026b.md),
+using the cited primary diffusion hitting estimates, and a
+[weighted nonlocal blowup](near_local_weighted_holder_blowup_20261026b.md).
+The [full-chain review](near_local_chain_independent_audit_20261026b.md)
+checks one-sided time geometry, essential representatives, far tails and
+the original-domain normalization. This does not cover every s in(0,1).
 
-The audited [full-clock balance](full_clock_unconditional_entropy_balance_20261026b.md)
-and [local exit balance](localized_full_clock_unconditional_entropy_20261026b.md)
-retain all diffusion and the mixture defect. Color/source errors cost
-C sqrt(H T delta)+CHdelta, with no current-clock cutoff charge.
-The [boundary gap](near_extremal_entropy_boundary_gap_20261026b.md) forces
-positive actual passive production. The
-[immutable-label identity](immutable_initial_label_entropy_balance_20261026b.md)
-eliminates color/source/reset errors, but the mixed passive current remains.
-Revealing the initial branch leaves an order-T interaction defect.
+The [original classical interface](steering_classical_interface_20261026.md)
+retains exact ellipticity, essential source bounds and actual exit values.
+[Stopped harmonic replacement](stopped_solution_harmonic_replacement_20261026b.md)
+uses actual terminal/exit values to give a source-free predictor.
+Its [full-exit energy](harmonic_replacement_full_exit_energy_20261026b.md)
+includes every outgoing jump. The [moment bound](posterior_energy_moments_and_control_rate_20261026b.md)
+pays growing original-dominated reset rates. Actual same-time killed
+spatial overlap still lacks a lower bound; its
+[upper bound](killed_spatial_overlap_no_exit_floor_20261026b.md) is paid by
+the near-extremal deficit. The earlier posterior formulation requires the
+[transport-sign correction](stopped_posterior_transport_sign_addendum_20261026b.md).
 
-The audited [stopped posterior theorem](stopped_record_posterior_energy_20261026b.md)
-now gives full INTERIOR outgoing label energy <=delta, with **no exit-
-probability floor**. Its observer retains actual exit records; the
-[transport-sign correction](stopped_posterior_transport_sign_addendum_20261026b.md)
-explicitly reflects the spatial coordinate in its PDE application.
-The
-[positive-fiber lemma](killed_sci_positive_velocity_fibers_20261026b.md)
-justifies receiving versions. This closes the full-activity interface
-in the earlier [relative-variance argument](relative_variance.md).
-The [resulting reduction](killed_spatial_overlap_no_exit_floor_20261026b.md)
-bounds actual killed spatial overlap by 4(T+C_R)delta; its LOWER bound
-is still unproved.
+## A major strategy obstruction
 
-The [Poisson reset budget](all_mark_poisson_birth_color_budget_20261026b.md)
-pays all original reset births by O(delta log(1/delta)/loglog(1/delta)).
-[Factorial genealogy](factorial_virtual_genealogy_color_budget_20261026b.md)
-and its [exact tail refinement](factorial_poisson_tail_envelope_20261026b.md)
-allow growing numbers of renewals. The
-[stopped backward-predictor application](stopped_posterior_factorial_reset_budget_20261026b.md)
-pays each descendant's original energy from its birth error, with zero
-source. These have separate reviews; no overlap lower bound follows.
-The reviewed [energy-moment bound](posterior_energy_moments_and_control_rate_20261026b.md)
-pays actual predictable added-reset rates of order log(1/delta)/loglog(1/delta),
-including original interior energy. Endpoint focusing still prevents a
-generic total-variation fast-reset limit.
+For every fixed sigma=2s, sufficiently unequal scalar constant stable
+marginals admit no globally proper nonnegative sub-sigma-growth cost with
+nonpositive optimized coupling generator. The
+[proper-cost proof](qualitative_signed_truncation_proper_cost_20261026b.md)
+allows every joint Levy coupling, including noncentral plans, and uses a
+[corrected singular barrier](all_joint_high_contrast_axis_perturbation_20261026b.md)
+with its [finite-cutoff interface](stable_corrected_barrier_finite_cutoff_interface_20261026b.md).
+The [bounded-separation extension](bounded_separation_cost_obstruction_20261027.md)
+also excludes costs comparable to min(rho^beta,1).
+These are method obstructions; they construct no irregular PDE solution.
+They rule out the proposed universal global coupling-cost route at high
+contrast. Local, time-dependent or augmented-state constructions remain distinct.
 
-For receivers, [autonomous kernels](autonomous_receiver_spatial_overlap_20261026b.md)
-admit actual spacetime overlap without an invariant-weight assumption.
-For arbitrary t,x dependence,
-[time-erased overlap](time_erased_receiver_overlap_20261026b.md) is positive,
-but retaining physical time leaves a quantitative temporal reveal defect.
-Generic domination by the same source record is
-[false](actual_source_boundary_exit_obstruction_20261026b.md).
+The [signed transport controls](signed_whole_remainder_transport_20261026b.md),
+[conditional-bin quantiles](conditional_bin_quantile_transport_20261026b.md),
+and [direct conditional Holder bridge](doubled_contact_global_cost_holder_bridge_20261026b.md)
+remain valid auxiliary results. The
+[computational ledger](rank_coupling_computational_ledger_20261026b.md)
+records rejected candidates and numerical limitations. Positive
+constant-pair diagnostics fail expanded-adversary checks; no global
+finite or continuum certificate is present.
 
-## Failed shortcuts and active next actions
+## Current bottleneck and next action
 
-General frozen-prior signed passive bounds are
-[refuted](all_current_sizes_canonical_transfer_20261026b.md), even for one
-canonical map at fixed ellipticity. Actual-time tests charge the natural
-transported realization. These are method obstructions, not target
-counterexamples. The [operational weak projection](operational_instantaneous_color_projection_20261026b.md)
-pays memory defects, but local Harnack hypotheses do not cover its disjoint
-clocks. Two large graph blocks mix; arbitrarily small total remainder
-alone does not preserve that mixing.
+Prove the estimate at fixed orders outside the near-local band. A concrete
+analytic step is a uniform original-process critical-density hitting
+estimate for nonlocal Pucci supersolutions. The
+[one-sided Jensen residual lemma](nonlocal_jensen_uniform_residual_20261026b.md)
+removes a smoothing-error obstacle but supplies neither that hitting bound
+nor a two-sided viscosity approximation. Order-continuation must not assume
+either missing implication. The alternative probability route still needs
+same-time spatial overlap or payment of the full solution-dependent passive
+current. Generic endpoint concentration and several frozen-prior shortcuts
+are refuted; scoped code-family tests do not settle general hidden memory.
 
-The main action is now a same-time spatial-overlap lower bound for the
-actual killed laws or a specific original-kernel-dominated intervention
-design. Equivalently, control the actual combined passive current or the
-temporal reveal defect while retaining the full PDE constraints.
-The older [solution-weighted identity](solution_weighted_random_occupation_20261026.md)
-still controls J+F, with microscopic receiving flux F unpaid.
-
-A separate scalar coupling route combines
-[whole-remainder quantiles](whole_remainder_quantile_coupling_20261026b.md)
-with [rankwise sign selection](rankwise_sign_selective_remainder_20261026b.md).
-The latter has an audit and adds negative curvature credit. Global angular
-contraction is open; finite diagnostics and a reproduced one-angle
-certificate are not global proofs. Extra-premise velocity-flatness results
-still retain their stated limitations.
-
-Actual-law tests now exclude persistent spatial majority codes and one
-[correlated two-phase family](correlated_joint_riesz_code_reset_obstruction_20261026b.md).
-They do not exclude general correlated phase memory or prove the target.
-
-Proper-subclass Holder theorems and all supporting proofs, failures,
-source checks and audits remain indexed in SUMMARY. Separate LLM reviews
-provide scrutiny, not formal verification.
+Supporting proofs, computational results and reviews are retained.
+Separate LLM reviews are scrutiny, not formal verification.

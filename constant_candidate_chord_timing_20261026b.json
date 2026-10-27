@@ -1,0 +1,46 @@
+{
+  "status": "floating finite-MILP timing and consistency check, not a generator certificate",
+  "source": "signed_constant_pair_40bin_policy_20261026b.json",
+  "coefficient_sha256": "d8ec4bcc18c6a38bc566219f64a136884c45a3c9c009398297ec5b93b4ceb78f",
+  "angle": -2.0,
+  "positive_bins": 40,
+  "results": [
+    {
+      "mode": null,
+      "elapsed_seconds": 60.04753864500526,
+      "value": 3.5063098880539116,
+      "solver_upper": 5.5380098379405505,
+      "nodes": 3977,
+      "status": 1,
+      "success": false,
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "difference_constraint_count": 0,
+      "chord_count": 0
+    },
+    {
+      "mode": "adjacent",
+      "elapsed_seconds": 60.07963572099834,
+      "value": 2.8490167901925165,
+      "solver_upper": 6.070489139558421,
+      "nodes": 2222,
+      "status": 1,
+      "success": false,
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "difference_constraint_count": 0,
+      "chord_count": 158
+    },
+    {
+      "mode": "multiscale",
+      "elapsed_seconds": 60.061399603997415,
+      "value": 3.5063098880541634,
+      "solver_upper": 5.710100537483283,
+      "nodes": 2227,
+      "status": 1,
+      "success": false,
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "difference_constraint_count": 0,
+      "chord_count": 720
+    }
+  ],
+  "elapsed_seconds": 60.09794387799775
+}

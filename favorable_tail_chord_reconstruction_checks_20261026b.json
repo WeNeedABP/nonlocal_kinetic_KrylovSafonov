@@ -1,0 +1,16 @@
+{
+  "status": "floating diagnostic only; exact proof is FTC3",
+  "seed": 992877,
+  "random_c_transform_cases": 200,
+  "all_triples_each_case": 35,
+  "null_included": true,
+  "max_feasibility_error": 2.220446049250313e-16,
+  "max_mutual_saturation_error": 8.881784197001252e-16,
+  "max_chord_error": 8.881784197001252e-16,
+  "random_milp_cases": 10,
+  "modes": [
+    "adjacent",
+    "multiscale"
+  ],
+  "max_milp_value_difference": 1.687538997430238e-14
+}

@@ -1,0 +1,227 @@
+{
+  "status": "floating finite-matrix optimum preservation check; no physical certificate",
+  "results": [
+    {
+      "angle": -4.0,
+      "cost_kind": "point",
+      "mode": "adjacent",
+      "value": -0.3859663891962914,
+      "exhaustive_value": -0.38596638919629134,
+      "absolute_difference": 5.551115123125783e-17,
+      "nodes": 11,
+      "constraints_added": 20,
+      "elapsed_seconds": 0.012159494996012654
+    },
+    {
+      "angle": -4.0,
+      "cost_kind": "point",
+      "mode": "all",
+      "value": -0.38596638919629106,
+      "exhaustive_value": -0.38596638919629134,
+      "absolute_difference": 2.7755575615628914e-16,
+      "nodes": 9,
+      "constraints_added": 60,
+      "elapsed_seconds": 0.057293965997814666
+    },
+    {
+      "angle": -4.0,
+      "cost_kind": "analytic_interval_float",
+      "mode": "adjacent",
+      "value": 0.7176551813208194,
+      "exhaustive_value": 0.7176551813208194,
+      "absolute_difference": 0.0,
+      "nodes": 5,
+      "constraints_added": 20,
+      "elapsed_seconds": 0.008876931002305355
+    },
+    {
+      "angle": -4.0,
+      "cost_kind": "analytic_interval_float",
+      "mode": "all",
+      "value": 0.7176551813208203,
+      "exhaustive_value": 0.7176551813208194,
+      "absolute_difference": 8.881784197001252e-16,
+      "nodes": 1,
+      "constraints_added": 60,
+      "elapsed_seconds": 0.012724585001706146
+    },
+    {
+      "angle": -3.0,
+      "cost_kind": "point",
+      "mode": "adjacent",
+      "value": 1.9389751723792341,
+      "exhaustive_value": 1.9389751723792272,
+      "absolute_difference": 6.8833827526759706e-15,
+      "nodes": 1,
+      "constraints_added": 20,
+      "elapsed_seconds": 0.011485288996482268
+    },
+    {
+      "angle": -3.0,
+      "cost_kind": "point",
+      "mode": "all",
+      "value": 1.938975172379228,
+      "exhaustive_value": 1.9389751723792272,
+      "absolute_difference": 6.661338147750939e-16,
+      "nodes": 1,
+      "constraints_added": 60,
+      "elapsed_seconds": 0.01222482300363481
+    },
+    {
+      "angle": -3.0,
+      "cost_kind": "analytic_interval_float",
+      "mode": "adjacent",
+      "value": 4.557898646151098,
+      "exhaustive_value": 4.557898646151093,
+      "absolute_difference": 4.440892098500626e-15,
+      "nodes": 1,
+      "constraints_added": 20,
+      "elapsed_seconds": 0.008883891001460142
+    },
+    {
+      "angle": -3.0,
+      "cost_kind": "analytic_interval_float",
+      "mode": "all",
+      "value": 4.557898646151095,
+      "exhaustive_value": 4.557898646151093,
+      "absolute_difference": 1.7763568394002505e-15,
+      "nodes": 1,
+      "constraints_added": 60,
+      "elapsed_seconds": 0.010918746003881097
+    },
+    {
+      "angle": -2.0,
+      "cost_kind": "point",
+      "mode": "adjacent",
+      "value": -0.3859663891962924,
+      "exhaustive_value": -0.3859663891962924,
+      "absolute_difference": 0.0,
+      "nodes": 11,
+      "constraints_added": 20,
+      "elapsed_seconds": 0.011996027998975478
+    },
+    {
+      "angle": -2.0,
+      "cost_kind": "point",
+      "mode": "all",
+      "value": -0.385966389196292,
+      "exhaustive_value": -0.3859663891962924,
+      "absolute_difference": 3.885780586188048e-16,
+      "nodes": 3,
+      "constraints_added": 60,
+      "elapsed_seconds": 0.012595000000146683
+    },
+    {
+      "angle": -2.0,
+      "cost_kind": "analytic_interval_float",
+      "mode": "adjacent",
+      "value": 0.7176551813208195,
+      "exhaustive_value": 0.7176551813208194,
+      "absolute_difference": 1.1102230246251565e-16,
+      "nodes": 5,
+      "constraints_added": 20,
+      "elapsed_seconds": 0.013999991002492607
+    },
+    {
+      "angle": -2.0,
+      "cost_kind": "analytic_interval_float",
+      "mode": "all",
+      "value": 0.7176551813208194,
+      "exhaustive_value": 0.7176551813208194,
+      "absolute_difference": 0.0,
+      "nodes": 1,
+      "constraints_added": 60,
+      "elapsed_seconds": 0.01120840300427517
+    },
+    {
+      "angle": 0.0,
+      "cost_kind": "point",
+      "mode": "adjacent",
+      "value": -1.179898826652086,
+      "exhaustive_value": -1.179898826652086,
+      "absolute_difference": 0.0,
+      "nodes": 1,
+      "constraints_added": 20,
+      "elapsed_seconds": 0.001561731995025184
+    },
+    {
+      "angle": 0.0,
+      "cost_kind": "point",
+      "mode": "all",
+      "value": -1.179898826652086,
+      "exhaustive_value": -1.179898826652086,
+      "absolute_difference": 0.0,
+      "nodes": 1,
+      "constraints_added": 60,
+      "elapsed_seconds": 0.0015417019967571832
+    },
+    {
+      "angle": 0.0,
+      "cost_kind": "analytic_interval_float",
+      "mode": "adjacent",
+      "value": -0.5948359643033239,
+      "exhaustive_value": -0.594835964303324,
+      "absolute_difference": 1.1102230246251565e-16,
+      "nodes": 1,
+      "constraints_added": 20,
+      "elapsed_seconds": 0.001448481998522766
+    },
+    {
+      "angle": 0.0,
+      "cost_kind": "analytic_interval_float",
+      "mode": "all",
+      "value": -0.5948359643033239,
+      "exhaustive_value": -0.594835964303324,
+      "absolute_difference": 1.1102230246251565e-16,
+      "nodes": 1,
+      "constraints_added": 60,
+      "elapsed_seconds": 0.0016717190010240301
+    },
+    {
+      "angle": 2.0,
+      "cost_kind": "point",
+      "mode": "adjacent",
+      "value": -0.5779922601708353,
+      "exhaustive_value": -0.5779922601708353,
+      "absolute_difference": 0.0,
+      "nodes": 1,
+      "constraints_added": 20,
+      "elapsed_seconds": 0.0013291119976202026
+    },
+    {
+      "angle": 2.0,
+      "cost_kind": "point",
+      "mode": "all",
+      "value": -0.5779922601708353,
+      "exhaustive_value": -0.5779922601708353,
+      "absolute_difference": 0.0,
+      "nodes": 1,
+      "constraints_added": 60,
+      "elapsed_seconds": 0.0016238960015471093
+    },
+    {
+      "angle": 2.0,
+      "cost_kind": "analytic_interval_float",
+      "mode": "adjacent",
+      "value": -0.2792395161334843,
+      "exhaustive_value": -0.27923951613348436,
+      "absolute_difference": 5.551115123125783e-17,
+      "nodes": 1,
+      "constraints_added": 20,
+      "elapsed_seconds": 0.0012999380051041953
+    },
+    {
+      "angle": 2.0,
+      "cost_kind": "analytic_interval_float",
+      "mode": "all",
+      "value": -0.2792395161334843,
+      "exhaustive_value": -0.27923951613348436,
+      "absolute_difference": 5.551115123125783e-17,
+      "nodes": 1,
+      "constraints_added": 60,
+      "elapsed_seconds": 0.0014875310007482767
+    }
+  ],
+  "maximum_absolute_difference": 6.8833827526759706e-15,
+  "elapsed_seconds": 0.1979269840012421
+}

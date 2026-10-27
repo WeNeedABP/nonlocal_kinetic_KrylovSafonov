@@ -1,0 +1,101 @@
+{
+  "status": "CONDITIONAL_QUANTILE_ORBIT_MATRIX_GEOMETRY_ENCLOSED_FLOAT_ARITHMETIC_NOT_CERTIFICATE",
+  "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+  "settings": {
+    "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+    "bins": 12,
+    "angles": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "epsilon": 0.025,
+    "radius": 250.0,
+    "u_cells": 128,
+    "cost_step": 0.002,
+    "fixed_floor": 0.0,
+    "sync_fraction": 0.0,
+    "skip_rectangle": true,
+    "output": "conditional_quantile_orbit_current_20261026b.json"
+  },
+  "lower": 0.999,
+  "upper": 1.999,
+  "records": [
+    {
+      "z": -1.0,
+      "scale": 1.0,
+      "H2": 14.0,
+      "grid_spacing": 0.002,
+      "range_query_check_max_error": 0.0,
+      "largest_orbit_entry_gain": 0.32457316642166134,
+      "smallest_entry_improvement": 0.0,
+      "largest_entry_improvement": 47.94673916188128,
+      "outcomes": {
+        "conditional_quantile_global_modes": {
+          "value": 2.4411950689026947,
+          "solver_upper": 2.4411950689026947,
+          "nodes": 351,
+          "scaled_annulus_upper": 2.4411950689026947
+        },
+        "conditional_quantile_orbit": {
+          "value": 2.438346655647889,
+          "solver_upper": 2.438346655647889,
+          "nodes": 1024,
+          "scaled_annulus_upper": 2.438346655647889
+        }
+      },
+      "elapsed_seconds": 2.090196537996235
+    },
+    {
+      "z": 0.0,
+      "scale": 1.0,
+      "H2": 14.0,
+      "grid_spacing": 0.002,
+      "range_query_check_max_error": 0.0,
+      "largest_orbit_entry_gain": 0.3395551447489744,
+      "smallest_entry_improvement": 0.0,
+      "largest_entry_improvement": 98.59081696979155,
+      "outcomes": {
+        "conditional_quantile_global_modes": {
+          "value": 0.8504453866144936,
+          "solver_upper": 0.8504453866144936,
+          "nodes": 268,
+          "scaled_annulus_upper": 0.8504453866144936
+        },
+        "conditional_quantile_orbit": {
+          "value": 0.8465397750581428,
+          "solver_upper": 0.8465397750581428,
+          "nodes": 470,
+          "scaled_annulus_upper": 0.8465397750581428
+        }
+      },
+      "elapsed_seconds": 3.0258546089971787
+    },
+    {
+      "z": 1.0,
+      "scale": 1.0,
+      "H2": 14.0,
+      "grid_spacing": 0.002,
+      "range_query_check_max_error": 0.0,
+      "largest_orbit_entry_gain": 0.3309772440686096,
+      "smallest_entry_improvement": 0.0,
+      "largest_entry_improvement": 94.91571922508103,
+      "outcomes": {
+        "conditional_quantile_global_modes": {
+          "value": -0.053467732868034565,
+          "solver_upper": -0.05346773286803455,
+          "nodes": 21,
+          "scaled_annulus_upper": -0.05346773286803455
+        },
+        "conditional_quantile_orbit": {
+          "value": -0.05710237543600659,
+          "solver_upper": -0.05710237543600659,
+          "nodes": 25,
+          "scaled_annulus_upper": -0.05710237543600659
+        }
+      },
+      "elapsed_seconds": 3.3716790859980392
+    }
+  ],
+  "elapsed_seconds": 3.3716807189994142
+}

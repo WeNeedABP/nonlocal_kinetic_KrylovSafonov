@@ -1,0 +1,53 @@
+{
+  "status": "SEMICONCAVE_CONTINUOUS_DUAL_OUTER_FLOAT_MODEL_NOT_CERTIFICATE",
+  "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+  "settings": {
+    "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+    "bins": 12,
+    "angles": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "epsilon": 0.025,
+    "radius": 250.0,
+    "time_limit": 60.0,
+    "output": "semiconcave_continuous_dual_probe_20261026b.json"
+  },
+  "records": [
+    {
+      "angle": -1.0,
+      "L": 5.324635259820388,
+      "H2": 14.0,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "outer_incumbent": 20.723437477223023,
+      "outer_solver_upper": 20.723437477223023,
+      "nodes": 1,
+      "elapsed_seconds": 0.06947851800214266
+    },
+    {
+      "angle": 0.0,
+      "L": 5.674167543066279,
+      "H2": 14.0,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "outer_incumbent": 8.044574780170283,
+      "outer_solver_upper": 8.044574780170283,
+      "nodes": 1,
+      "elapsed_seconds": 0.15946275000169408
+    },
+    {
+      "angle": 1.0,
+      "L": 5.648785286997855,
+      "H2": 14.0,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "outer_incumbent": 3.6523743530167287,
+      "outer_solver_upper": 3.6523743530167305,
+      "nodes": 1,
+      "elapsed_seconds": 0.22639146899746265
+    }
+  ],
+  "elapsed_seconds": 0.2263946839957498
+}

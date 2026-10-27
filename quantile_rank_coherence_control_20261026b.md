@@ -63,8 +63,9 @@ remainder kernels with these bounds is exactly
 
 This is a deterministic two-state optimal-control problem in the rank
 parameter, not a new physical process. The equality follows in both
-directions from QRC1. For bounded C2 tests, or smooth off-origin kinetic
-costs of growth exponent beta<sigma, the integrals converge uniformly:
+directions from QRC1. For bounded C2 tests, or costs of growth exponent beta<sigma that are
+C2 on a neighborhood of the fixed receiving point W, the integrals
+converge uniformly with uniform local derivative and growth bounds:
 the small-mark end uses a quadratic bound and sigma<2; the large-mark
 end uses beta<sigma. Logarithmic spline costs likewise qualify.
 

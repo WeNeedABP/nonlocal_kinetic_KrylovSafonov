@@ -1,0 +1,54 @@
+{
+  "status": "SEMICONCAVE_PAIRED_DIAGONAL_DUAL_OUTER_FLOAT_MODEL_NOT_CERTIFICATE",
+  "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+  "settings": {
+    "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+    "bins": 12,
+    "angles": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "epsilon": 0.025,
+    "radius": 250.0,
+    "time_limit": 60.0,
+    "refined_derivatives": true,
+    "output": "semiconcave_paired_dual_refined_20261026b.json"
+  },
+  "records": [
+    {
+      "angle": -1.0,
+      "L": 1.1820670309596033,
+      "H2": 0.9393871512071584,
+      "status": 1,
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "outer_incumbent": 2.7845450385596977,
+      "outer_solver_upper": 3.070315502311313,
+      "nodes": 32376,
+      "elapsed_seconds": 60.254680729995016
+    },
+    {
+      "angle": 0.0,
+      "L": 1.5315993142054936,
+      "H2": 0.9393871512071584,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "outer_incumbent": 1.9380941611973894,
+      "outer_solver_upper": 1.9380941611973894,
+      "nodes": 1163,
+      "elapsed_seconds": 62.53205576799519
+    },
+    {
+      "angle": 1.0,
+      "L": 1.5062170581370697,
+      "H2": 0.9393871512071584,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "outer_incumbent": 0.8529614262487211,
+      "outer_solver_upper": 0.852961426248721,
+      "nodes": 1,
+      "elapsed_seconds": 62.63506797399896
+    }
+  ],
+  "elapsed_seconds": 62.63507005699648
+}

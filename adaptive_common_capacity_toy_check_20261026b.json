@@ -1,0 +1,82 @@
+{
+  "status": "finite abstract matrix strictness check; no physical cost certificate",
+  "cost": [
+    [
+      0.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      10.0,
+      10.0
+    ],
+    [
+      1.0,
+      10.0,
+      10.0
+    ]
+  ],
+  "vertices": [
+    {
+      "masses": [
+        1.0,
+        1.0
+      ],
+      "fixed_value": 0.0,
+      "adaptive_value": 0.0
+    },
+    {
+      "masses": [
+        1.0,
+        2.0
+      ],
+      "fixed_value": 2.0,
+      "adaptive_value": 2.0
+    },
+    {
+      "masses": [
+        2.0,
+        1.0
+      ],
+      "fixed_value": 2.0,
+      "adaptive_value": 2.0
+    },
+    {
+      "masses": [
+        2.0,
+        2.0
+      ],
+      "fixed_value": 4.0,
+      "adaptive_value": 0.0
+    }
+  ],
+  "fixed_dual": {
+    "value": 4.0,
+    "solver_upper": 4.0,
+    "nodes": 0,
+    "group_potentials": [
+      2.0,
+      2.0
+    ]
+  },
+  "adaptive_dual": {
+    "value": 2.0,
+    "solver_upper": 2.0,
+    "nodes": 0,
+    "group_potentials": [
+      2.0,
+      2.0
+    ],
+    "selected_mass_coefficients": [
+      [
+        2.0,
+        1.0
+      ]
+    ]
+  },
+  "exact_expected_worst_values": {
+    "fixed": 4,
+    "adaptive": 2
+  }
+}

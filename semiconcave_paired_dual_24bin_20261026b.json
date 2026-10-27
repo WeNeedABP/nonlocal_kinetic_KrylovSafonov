@@ -1,0 +1,30 @@
+{
+  "status": "SEMICONCAVE_PAIRED_DIAGONAL_DUAL_OUTER_FLOAT_MODEL_NOT_CERTIFICATE",
+  "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+  "settings": {
+    "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+    "bins": 24,
+    "angles": [
+      0.0
+    ],
+    "epsilon": 0.025,
+    "radius": 250.0,
+    "time_limit": 60.0,
+    "refined_derivatives": true,
+    "output": "semiconcave_paired_dual_24bin_20261026b.json"
+  },
+  "records": [
+    {
+      "angle": 0.0,
+      "L": 1.5315993142054936,
+      "H2": 0.9393871512071584,
+      "status": 1,
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "outer_incumbent": 0.7801908509006346,
+      "outer_solver_upper": 1.198955624473945,
+      "nodes": 6059,
+      "elapsed_seconds": 60.239635682999506
+    }
+  ],
+  "elapsed_seconds": 60.23963919800008
+}

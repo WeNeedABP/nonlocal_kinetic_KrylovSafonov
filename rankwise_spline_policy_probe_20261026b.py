@@ -13,6 +13,8 @@ parser=argparse.ArgumentParser()
 parser.add_argument('--contrast',type=float,default=2.)
 parser.add_argument('--iterations',type=int,default=14)
 parser.add_argument('--initial',choices=['old','tilt'],default='old')
+parser.add_argument('--initial-shift',type=float,default=3.)
+parser.add_argument('--spline-step',type=float,default=.25)
 parser.add_argument('--warm-start')
 parser.add_argument('--add-grid')
 parser.add_argument('--spline-extent',type=float,default=5.)
@@ -28,7 +30,7 @@ if args.add_grid:
     grid_source=json.loads(Path(args.add_grid).read_text())
     extra=[r['z'] for r in grid_source['samples'] if r['generator_approx']>=0]
     z=np.unique(np.r_[z,extra]); n=len(z)
-step=.25; centers=np.arange(-args.spline_extent,args.spline_extent+.001,step); nb=len(centers)
+step=args.spline_step; centers=np.arange(-args.spline_extent,args.spline_extent+.001,step); nb=len(centers)
 edges=np.array(seed['edges'])
 def base(x):
     x=np.asarray(x); u=np.maximum(1-x*x/9,0); chi=u**4
@@ -121,7 +123,7 @@ elif args.initial=='old':
     oldcent=np.array(seed['centers']); oldwidth=np.array(seed['widths'])
     target=(m/2)*np.log1p(fitz*fitz)+np.exp(-.5*((fitz[:,None]-oldcent)/oldwidth)**2)@oldc
 else:
-    target=(m/2)*np.log1p((fitz+3)**2)
+    target=(m/2)*np.log1p((fitz+args.initial_shift)**2)
 cp=np.linalg.lstsq(values(fitz)[:,1:],target-base(fitz),rcond=None)[0]
 history=[]
 for iteration in range(args.iterations):
@@ -175,7 +177,7 @@ for iteration in range(args.iterations):
     rec={'iteration':iteration,'status':int(rs.status),'lp_eta':float(rs.x[nb]),'bundle_iterations':bundle_iterations,'bundle_violation_before_margin_adjustment':bundle_violation,'scheme_counts':np.bincount(schemes,minlength=len(reserves)).tolist(),'coefficients':cp.tolist(),'elapsed_seconds':time.monotonic()-started}
     history.append(rec)
     print(json.dumps({k:v for k,v in rec.items() if k!='coefficients'}),flush=True)
-    out={'status':'finite cubic-spline QSR policy diagnostic; unverified angular/rank/radial/tail/exponent errors','sigma':sigma,'contrast':contrast,'baseline':baseline,'reserves':reserves.tolist(),'rank_levels':levels.tolist(),'centers':centers.tolist(),'spline_step':step,'exact_base_tail_start':3.,'spline_tail_start':float(np.sinh(max(abs(centers))+2*step)),'initial':args.initial,'warm_start':args.warm_start,'additional_grid':args.add_grid,'exact_only':args.exact_only,'bundle':args.bundle,'solver':args.solver,'edges':edges.tolist(),'collocation':z.tolist(),'jump_log_edges':tedges.tolist(),'exact_controls':labels,'history':history,'preceding_schemes':schemes.tolist(),'preceding_plans':plans}
+    out={'status':'finite cubic-spline QSR policy diagnostic; unverified angular/rank/radial/tail/exponent errors','sigma':sigma,'contrast':contrast,'baseline':baseline,'reserves':reserves.tolist(),'rank_levels':levels.tolist(),'centers':centers.tolist(),'spline_step':step,'exact_base_tail_start':3.,'spline_tail_start':float(np.sinh(max(abs(centers))+2*step)),'initial':args.initial,'initial_shift':args.initial_shift,'warm_start':args.warm_start,'additional_grid':args.add_grid,'exact_only':args.exact_only,'bundle':args.bundle,'solver':args.solver,'edges':edges.tolist(),'collocation':z.tolist(),'jump_log_edges':tedges.tolist(),'exact_controls':labels,'history':history,'preceding_schemes':schemes.tolist(),'preceding_plans':plans}
     Path(args.output).write_text(json.dumps(out,indent=2))
 control,plans,schemes,signs,options=policy(np.r_[1.,cp])
 gen=transport@np.r_[1.,cp]+options[np.arange(n),schemes]

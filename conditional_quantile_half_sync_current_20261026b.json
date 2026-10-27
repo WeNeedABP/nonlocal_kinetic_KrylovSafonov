@@ -1,0 +1,80 @@
+{
+  "status": "CONDITIONAL_QUANTILE_MATRIX_GEOMETRY_ENCLOSED_FLOAT_ARITHMETIC_NOT_CERTIFICATE",
+  "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+  "settings": {
+    "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+    "bins": 12,
+    "angles": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "epsilon": 0.025,
+    "radius": 250.0,
+    "u_cells": 128,
+    "cost_step": 0.002,
+    "fixed_floor": 0.0,
+    "sync_fraction": 0.5,
+    "skip_rectangle": true,
+    "output": "conditional_quantile_half_sync_current_20261026b.json"
+  },
+  "lower": 0.999,
+  "upper": 1.999,
+  "records": [
+    {
+      "z": -1.0,
+      "scale": 1.0,
+      "H2": 14.0,
+      "grid_spacing": 0.002,
+      "range_query_check_max_error": 0.0,
+      "smallest_entry_improvement": 0.0,
+      "largest_entry_improvement": 41.985831198513324,
+      "outcomes": {
+        "conditional_quantile": {
+          "value": 2.725573931223451,
+          "solver_upper": 2.725573931223451,
+          "nodes": 305,
+          "scaled_annulus_upper": 2.725573931223451
+        }
+      },
+      "elapsed_seconds": 0.5949956129989005
+    },
+    {
+      "z": 0.0,
+      "scale": 1.0,
+      "H2": 14.0,
+      "grid_spacing": 0.002,
+      "range_query_check_max_error": 0.0,
+      "smallest_entry_improvement": 0.0,
+      "largest_entry_improvement": 86.34766529676921,
+      "outcomes": {
+        "conditional_quantile": {
+          "value": 1.0434788295459867,
+          "solver_upper": 1.0434788295459867,
+          "nodes": 763,
+          "scaled_annulus_upper": 1.0434788295459867
+        }
+      },
+      "elapsed_seconds": 1.461690340001951
+    },
+    {
+      "z": 1.0,
+      "scale": 1.0,
+      "H2": 14.0,
+      "grid_spacing": 0.002,
+      "range_query_check_max_error": 0.0,
+      "smallest_entry_improvement": 0.0,
+      "largest_entry_improvement": 83.12837360676428,
+      "outcomes": {
+        "conditional_quantile": {
+          "value": 0.1270371052254333,
+          "solver_upper": 0.1270371052254333,
+          "nodes": 13,
+          "scaled_annulus_upper": 0.1270371052254333
+        }
+      },
+      "elapsed_seconds": 1.682004517999303
+    }
+  ],
+  "elapsed_seconds": 1.6820059599995147
+}

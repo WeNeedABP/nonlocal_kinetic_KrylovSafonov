@@ -1,0 +1,96 @@
+{
+  "status": "CONDITIONAL_QUANTILE_MATRIX_GEOMETRY_ENCLOSED_FLOAT_ARITHMETIC_NOT_CERTIFICATE",
+  "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+  "settings": {
+    "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+    "bins": 12,
+    "angles": [
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "epsilon": 0.025,
+    "radius": 250.0,
+    "u_cells": 64,
+    "cost_step": 0.002,
+    "fixed_floor": 0.0,
+    "output": "conditional_quantile_current_spline_20261026b.json"
+  },
+  "lower": 0.999,
+  "upper": 1.999,
+  "records": [
+    {
+      "z": -1.0,
+      "scale": 1.0,
+      "H2": 14.0,
+      "grid_spacing": 0.002,
+      "range_query_check_max_error": 0.0,
+      "smallest_entry_improvement": 0.0,
+      "largest_entry_improvement": 47.598752044363096,
+      "outcomes": {
+        "rectangle_no_sync": {
+          "value": 7.128941187770263,
+          "solver_upper": 7.128941187770263,
+          "nodes": 129,
+          "scaled_annulus_upper": 7.128941187770263
+        },
+        "conditional_quantile_no_sync": {
+          "value": 2.4770816243975364,
+          "solver_upper": 2.4770816243975364,
+          "nodes": 463,
+          "scaled_annulus_upper": 2.4770816243975364
+        }
+      },
+      "elapsed_seconds": 1.272108744000434
+    },
+    {
+      "z": 0.0,
+      "scale": 1.0,
+      "H2": 14.0,
+      "grid_spacing": 0.002,
+      "range_query_check_max_error": 0.0,
+      "smallest_entry_improvement": 0.0,
+      "largest_entry_improvement": 97.87616995671618,
+      "outcomes": {
+        "rectangle_no_sync": {
+          "value": 3.95956763847986,
+          "solver_upper": 3.95956763847986,
+          "nodes": 250,
+          "scaled_annulus_upper": 3.95956763847986
+        },
+        "conditional_quantile_no_sync": {
+          "value": 0.8744029913158222,
+          "solver_upper": 0.8744029913158222,
+          "nodes": 179,
+          "scaled_annulus_upper": 0.8744029913158222
+        }
+      },
+      "elapsed_seconds": 2.0163864249989274
+    },
+    {
+      "z": 1.0,
+      "scale": 1.0,
+      "H2": 14.0,
+      "grid_spacing": 0.002,
+      "range_query_check_max_error": 0.0,
+      "smallest_entry_improvement": 0.0,
+      "largest_entry_improvement": 94.22767409490933,
+      "outcomes": {
+        "rectangle_no_sync": {
+          "value": 2.2043695819525273,
+          "solver_upper": 2.2043695819525273,
+          "nodes": 5,
+          "scaled_annulus_upper": 2.2043695819525273
+        },
+        "conditional_quantile_no_sync": {
+          "value": -0.033444905404128665,
+          "solver_upper": -0.033444905404128665,
+          "nodes": 25,
+          "scaled_annulus_upper": -0.033444905404128665
+        }
+      },
+      "elapsed_seconds": 2.279473202994268
+    }
+  ],
+  "elapsed_seconds": 2.2794748849992175
+}

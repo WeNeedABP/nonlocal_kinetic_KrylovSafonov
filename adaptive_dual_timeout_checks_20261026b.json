@@ -1,0 +1,204 @@
+{
+  "status": "floating solver-interface checks only; no certificate",
+  "random_seed": 20261026,
+  "positive_bin_count": 25,
+  "bound_direction": "solver_upper = - minimization mip_dual_bound; value = - incumbent fun",
+  "results": {
+    "exact_toy": {
+      "value": 2.0,
+      "solver_upper": 2.0,
+      "nodes": 0,
+      "group_potentials": [
+        2.0,
+        2.0
+      ],
+      "selected_mass_coefficients": [
+        [
+          2.0,
+          1.0
+        ]
+      ],
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "has_incumbent": true,
+      "has_finite_upper": true
+    },
+    "empty_incumbent_timeout": {
+      "value": null,
+      "solver_upper": null,
+      "nodes": null,
+      "group_potentials": null,
+      "selected_mass_coefficients": null,
+      "status": 1,
+      "success": false,
+      "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "has_incumbent": false,
+      "has_finite_upper": false
+    },
+    "bounded_timeout": {
+      "value": -64.8079696527475,
+      "solver_upper": -56.43808269747499,
+      "nodes": 0,
+      "group_potentials": [
+        1.6464815259106955,
+        1.6477424221914534,
+        1.2781229748961833,
+        1.7212603025348736,
+        1.380006039014161,
+        1.0716997521362543,
+        1.6592558050587205,
+        0.9769202897877278,
+        1.0226216304868352,
+        1.4191134136491204,
+        1.2131636091373792,
+        1.5976288060139479,
+        1.2792795093311462,
+        1.5808758561610534,
+        1.866954700498502,
+        1.4291544193101657,
+        1.3106525755107858,
+        1.145099751556549,
+        1.0153745022550462,
+        1.1107521371803522,
+        2.104988313013255,
+        1.5701218135784993,
+        1.8138490945314154,
+        1.664157509399574,
+        1.2822232662396673,
+        -5.749001189553966,
+        -5.377789281405757,
+        -5.486527225974929,
+        -5.031145158229941,
+        -5.7011522517524895,
+        -5.516015536008222,
+        -5.49936843074122,
+        -5.416270116369163,
+        -5.616167988741764,
+        -5.428467377355576,
+        -5.718088014298121,
+        -5.405342354555737,
+        -5.694356636725817,
+        -5.130486064642586,
+        -5.42748212616849,
+        -5.535586539132568,
+        -5.693097417681372,
+        -5.623903484976121,
+        -5.358394231303116,
+        -5.109816453273635,
+        -5.554678546128024,
+        -5.008676416482525,
+        -5.366407411943933,
+        -5.4587332193265095,
+        -5.516016218742655
+      ],
+      "selected_mass_coefficients": [
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ]
+      ],
+      "status": 1,
+      "success": false,
+      "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "has_incumbent": true,
+      "has_finite_upper": true
+    }
+  }
+}

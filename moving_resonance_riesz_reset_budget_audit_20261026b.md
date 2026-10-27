@@ -1,0 +1,15 @@
+# Independent audit of the moving-resonance Riesz reset budget
+
+Date: 2026-10-26. Reviewer: `/root/clock_hessian/general_prior_passive`.
+Reviewed whole file: `moving_resonance_riesz_reset_budget_20261026b.md`, frozen Git blob `1ce481fe745790989402bd066086f72cf08ea47b`.
+Verdict: **NO_GAP_FOUND** in MRR1–5. Shared provenance: before the writeup, the reviewer independently reconstructed the author's integrated TV ledger, time-averaged multiplier calculation, and vector-Riesz summation.
+
+The universal ledger follows directly from the exact common-rate last-reset identity. On each short interval, replacing D at its left endpoint by its smaller current value is legitimate because the full common Markov family contracts TV; subtracting the reset distance leaves a nonnegative quantity. Its exponential weight is bounded below by the interval's minimum weight. Summing over a partition telescopes exactly and sending the mesh to zero proves the integral inequality. No differentiability, absolute continuity, or generator-domain assertion for a TV norm is needed.
+
+For the sinc-square average, when `|k+l|` is comparable to the mode norm, the scalar change of variables covers an interval of the real line and bounds the integral by `C/|k+l|`. When that sum is small, k and l nearly cancel; the displayed lower bound on `|k-(1-theta)(k+l)|` is uniform throughout the central third. This gives the stronger inverse-square bound there. Both cases yield `C/|(k,l)|` and allow an exact interior resonance crossing.
+
+Strong norm lacunarity gives unique signed-digit Fourier representations, nonzero total modes of norm at least three quarters of their largest digit norm, and exact largest-index squared coefficient mass `(eta^2/2)(1+eta^2/2)^(j-1)`. Arbitrarily changing phases do not change those magnitudes. Since the support vectors stay fixed on each segment, the time average applies mode by mode. The sum converges geometrically because the digit norms grow by at least four while the squared coefficient mass grows by less than two. This validates the uniform `C eta^2/n_*` estimate. Applying the full central-interval estimate separately to J segments gives the stated `C J eta^2/n_*` bound; no optimality in J is claimed.
+
+L2-to-L1 and time Cauchy--Schwarz give reset-pair distance at most `2delta+C eta sqrt(J/n_*)`. The paired product's first and second cosine moments give the quoted endpoint classification error, so actual terminal phase-TV is at least `1-4/(eta^2N_*)-2delta`. Combining that lower bound with the integrated TV ledger and the average reset bound proves the physical-scale inequality under the explicit condition `e+q<=1/2`.
+
+All original kernels, periods and physical reset scales are kept common during the argument. The conclusion is for the global unstopped fixed-torus phase process, not for unwrapped lift cells or a killed process with a nonclosed record. Arbitrarily many phase shifts are allowed, while changing orientations is charged by J. Neither a minimum refresh duration nor control of an unrestricted moving-resonance decoder is inferred. The target and the general correlated relay remain open.

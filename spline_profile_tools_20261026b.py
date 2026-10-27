@@ -7,10 +7,13 @@ from numpy.polynomial.legendre import leggauss
 class Profile:
     def __init__(self,path,product_order=24):
         self.data=json.loads(Path(path).read_text());d=self.data
-        self.sigma=d['sigma'];self.m=1+self.sigma;self.centers=np.array(d['centers']);self.step=d['spline_step'];self.coeff=np.array(d['history'][-1]['coefficients']);self.n=len(self.coeff)
+        self.sigma=d['sigma'];self.m=1+self.sigma;self.centers=np.array(d['centers']);self.step=d['spline_step'];allcoeff=np.array(d['history'][-1]['coefficients']);self.tail_radius=d.get('tail_radius');self.tail_coefficient=float(allcoeff[-1]) if self.tail_radius is not None else 0.;self.coeff=allcoeff[:len(self.centers)];self.n=len(self.coeff)
         self.angles=np.array(d['collocation'])
         pad=np.pad(self.coeff,(4,4));ds=[float(np.abs(np.diff(pad,n=k)).max()) for k in [1,2,3]];h=self.step
         self.H1=math.ceil(self.m+ds[0]/h);self.H2=math.ceil(3*self.m+ds[1]/h**2+ds[0]/h);self.H3=math.ceil(40*self.m+ds[2]/h**3+3*ds[1]/h**2+ds[0]/h)
+        if self.tail_radius is not None:
+            R=self.tail_radius;M=self.m;aa=abs(self.tail_coefficient)
+            self.H1+=aa*(M+1)*R**(-M-1);self.H2+=aa*(M+1)*(M+3)*R**(-M-2);self.H3+=aa*(M+1)*(M+3)*(M+5)*R**(-M-3)
         edges=np.array(d['edges']);nodes,qw=leggauss(product_order);u=(nodes+1)/2;self.qw=qw/2
         pos=(edges[:-1,None]**(-self.sigma)*(1-u)+edges[1:,None]**(-self.sigma)*u)**(-1/self.sigma);self.samples=np.r_[-pos[::-1,::-1],pos]
     def g(self,x,order=0):
@@ -27,11 +30,19 @@ class Profile:
             else:
                 Bpp=np.where(v<1,-2+3*v,np.where(v<2,2-v,0))/self.step**2
                 out=out+c*(Bpp/(1+x*x)-Bp*x/(1+x*x)**1.5)
+        if self.tail_radius is not None:
+            R=self.tail_radius;Q=R*R+x*x;M=self.m
+            tail=-x*Q**(-(M+1)/2) if order==0 else ((M*x*x-R*R)*Q**(-(M+3)/2) if order==1 else (M+1)*x*(3*R*R-M*x*x)*Q**(-(M+5)/2))
+            out=out+self.tail_coefficient*tail
         return out
     def capture(self,z):
-        d=self.data;i=int(np.abs(self.angles-z).argmin());plan=d['final_plans'][i];g=float(self.g(z));s=self.sigma
+        d=self.data;i=int(np.abs(self.angles-z).argmin());plan=d['final_plans'][i];labels=d.get('exact_controls');
+        if 'floor' in plan:plan=plan['floor']
+        if 'source_floor_plan' in plan:
+            original=json.loads(Path(d['source']).read_text());plan=original['final_plans'][plan['source_floor_plan']];labels=original['exact_controls']
+        g=float(self.g(z));s=self.sigma
         if 'exact_index' in plan:
-            label=d['exact_controls'][plan['exact_index']]
+            label=labels[plan['exact_index']]
             if label[0]=='sync':return 0.
             if label[0]=='kp6':
                 a=z-label[1]

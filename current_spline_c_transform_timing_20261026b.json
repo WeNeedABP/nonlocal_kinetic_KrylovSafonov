@@ -1,0 +1,43 @@
+{
+  "status": "floating finite-MILP timing and consistency check, not a generator certificate",
+  "source": "signed_physical_scenario_wideband_20261026b.json",
+  "coefficient_sha256": "acea566968e71398a3d6d8cee3badc4bdd04d6d217588327e4db1ae6a173c91d",
+  "angle": 0.0,
+  "positive_bins": 20,
+  "results": [
+    {
+      "mode": null,
+      "elapsed_seconds": 4.539701801004412,
+      "value": 0.17445747159387845,
+      "solver_upper": 0.17445747159387845,
+      "nodes": 2494,
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "difference_constraint_count": 0
+    },
+    {
+      "mode": "adjacent",
+      "elapsed_seconds": 8.459768223001447,
+      "value": 0.17445747159387978,
+      "solver_upper": 0.17445747159387978,
+      "nodes": 3715,
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "difference_constraint_count": 156
+    },
+    {
+      "mode": "all",
+      "elapsed_seconds": 10.482492039001954,
+      "value": 0.17445747159387864,
+      "solver_upper": 0.17445747159387864,
+      "nodes": 2676,
+      "status": 0,
+      "success": true,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "difference_constraint_count": 3120
+    }
+  ],
+  "elapsed_seconds": 10.496686869999394
+}

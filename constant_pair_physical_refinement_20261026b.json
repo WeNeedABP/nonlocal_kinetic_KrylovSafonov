@@ -1,0 +1,124 @@
+{
+  "status": "FIXED_CONSTANT_PAIR_FLOAT_DIAGNOSTIC_NOT_CERTIFICATE",
+  "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+  "profile_sha256": "1d448d921521a0e7d3625d59fae7e5d34eef45d512c7d47a37dee8cb2b77de58",
+  "settings": {
+    "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+    "bins": [
+      20,
+      40,
+      80,
+      160
+    ],
+    "angles": [
+      0.0
+    ],
+    "epsilon": 0.025,
+    "radius": 250.0,
+    "orders": [
+      0,
+      4,
+      8
+    ],
+    "output": "constant_pair_physical_refinement_20261026b.json"
+  },
+  "records": [
+    {
+      "bins": 20,
+      "z": 0.0,
+      "quadrature_order": 0,
+      "annulus_cost": 0.15655844681140454,
+      "elapsed_seconds": 0.033667828000034206,
+      "sync_mass": 0.0
+    },
+    {
+      "bins": 20,
+      "z": 0.0,
+      "quadrature_order": 4,
+      "annulus_cost": 0.21725188612774196,
+      "elapsed_seconds": 0.04808706100448035,
+      "sync_mass": 16.60339490979972
+    },
+    {
+      "bins": 20,
+      "z": 0.0,
+      "quadrature_order": 8,
+      "annulus_cost": 0.2172483827668018,
+      "elapsed_seconds": 0.08169622700370383,
+      "sync_mass": 16.60339490979972
+    },
+    {
+      "bins": 40,
+      "z": 0.0,
+      "quadrature_order": 0,
+      "annulus_cost": 0.09096428812245444,
+      "elapsed_seconds": 0.17094303000340005,
+      "sync_mass": 0.0
+    },
+    {
+      "bins": 40,
+      "z": 0.0,
+      "quadrature_order": 4,
+      "annulus_cost": 0.11810867999128492,
+      "elapsed_seconds": 0.242973439002526,
+      "sync_mass": 2.3763750437748326
+    },
+    {
+      "bins": 40,
+      "z": 0.0,
+      "quadrature_order": 8,
+      "annulus_cost": 0.11810853256736946,
+      "elapsed_seconds": 0.34004376200027764,
+      "sync_mass": 2.3763750437748326
+    },
+    {
+      "bins": 80,
+      "z": 0.0,
+      "quadrature_order": 0,
+      "annulus_cost": 0.06430065004224604,
+      "elapsed_seconds": 1.3104811150042224,
+      "sync_mass": 0.0
+    },
+    {
+      "bins": 80,
+      "z": 0.0,
+      "quadrature_order": 4,
+      "annulus_cost": 0.07582155454642814,
+      "elapsed_seconds": 1.5743955560028553,
+      "sync_mass": 1.0671966408618236
+    },
+    {
+      "bins": 80,
+      "z": 0.0,
+      "quadrature_order": 8,
+      "annulus_cost": 0.07582149276802977,
+      "elapsed_seconds": 2.065049757999077,
+      "sync_mass": 1.0671966408618236
+    },
+    {
+      "bins": 160,
+      "z": 0.0,
+      "quadrature_order": 0,
+      "annulus_cost": 0.05389658616845708,
+      "elapsed_seconds": 11.852704406999692,
+      "sync_mass": 0.0
+    },
+    {
+      "bins": 160,
+      "z": 0.0,
+      "quadrature_order": 4,
+      "annulus_cost": 0.05845670393494963,
+      "elapsed_seconds": 14.62166586999956,
+      "sync_mass": 0.5313401623662994
+    },
+    {
+      "bins": 160,
+      "z": 0.0,
+      "quadrature_order": 8,
+      "annulus_cost": 0.058456703702442804,
+      "elapsed_seconds": 18.25089814200328,
+      "sync_mass": 0.5313401623662994
+    }
+  ],
+  "elapsed_seconds": 18.251475921999372
+}

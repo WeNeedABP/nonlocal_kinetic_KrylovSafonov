@@ -1,0 +1,49 @@
+{
+  "status": "CONDITIONAL_QUANTILE_ORBIT_MATRIX_GEOMETRY_ENCLOSED_FLOAT_ARITHMETIC_NOT_CERTIFICATE",
+  "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+  "settings": {
+    "profile": "signed_physical_scenario_favorable_tail_20261026b.json",
+    "bins": 24,
+    "angles": [
+      0.0
+    ],
+    "epsilon": 0.025,
+    "radius": 250.0,
+    "u_cells": 128,
+    "cost_step": 0.002,
+    "fixed_floor": 0.0,
+    "sync_fraction": 0.0,
+    "skip_rectangle": true,
+    "output": "conditional_quantile_orbit_refined_current_20261026b.json"
+  },
+  "lower": 0.999,
+  "upper": 1.999,
+  "records": [
+    {
+      "z": 0.0,
+      "scale": 1.0,
+      "H2": 14.0,
+      "grid_spacing": 0.002,
+      "range_query_check_max_error": 0.0,
+      "largest_orbit_entry_gain": 0.32334225074867007,
+      "smallest_entry_improvement": 0.0,
+      "largest_entry_improvement": 49.89840798433221,
+      "outcomes": {
+        "conditional_quantile_global_modes": {
+          "value": 0.412062552794805,
+          "solver_upper": 0.412062552794805,
+          "nodes": 7359,
+          "scaled_annulus_upper": 0.412062552794805
+        },
+        "conditional_quantile_orbit": {
+          "value": 0.41067966002338063,
+          "solver_upper": 0.41067966002338063,
+          "nodes": 5640,
+          "scaled_annulus_upper": 0.41067966002338063
+        }
+      },
+      "elapsed_seconds": 59.9448740700027
+    }
+  ],
+  "elapsed_seconds": 59.944876684006886
+}
