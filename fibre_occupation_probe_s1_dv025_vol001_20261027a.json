@@ -1,0 +1,427 @@
+{
+  "scope": "Floating-point finite-chain coordinate-ascent diagnostic; no continuum or global-set certificate.",
+  "config": {
+    "sigma": 1.0,
+    "lower": 0.25,
+    "upper": 2.0,
+    "dv": 0.25,
+    "vmax": 3.0,
+    "horizon": 1.0,
+    "tmin": 0.25,
+    "reward_xmax": 2.0,
+    "reward_volume": 0.01,
+    "iterations": 8,
+    "initial_mode": "baseline",
+    "seed": 2731,
+    "cfl": 0.95,
+    "small_jumps": "omit"
+  },
+  "grid": {
+    "nt": 34,
+    "nx": 819,
+    "nv": 25,
+    "dt": 0.029411764705882353,
+    "dx": 0.007352941176470588,
+    "small_jump_cutoff": 0.125,
+    "small_jump_nearest_neighbor_rate": 0.0,
+    "actual_reward_volume": 0.009948096885813149,
+    "max_total_jump_probability": 0.9411764705882353,
+    "policy_bytes": 2088960
+  },
+  "baseline_lower_best_set": 0.04833114920621038,
+  "baseline_upper_best_set": 0.008548996408574898,
+  "baseline_lower_stats": {
+    "final_survival": 0.8218709900472361,
+    "minimum_state_mass": 0.0,
+    "maximum_mass_gain": 0.0,
+    "integrated_survival": 0.9149195094718463
+  },
+  "baseline_upper_stats": {
+    "final_survival": 0.11287734547534595,
+    "minimum_state_mass": 0.0,
+    "maximum_mass_gain": 0.0,
+    "integrated_survival": 0.44914869080382175
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "bellman_value": 0.07379944310642553,
+      "forward_value": 0.07379944310642554,
+      "forward_backward_error": 1.3877787807814457e-17,
+      "optimized_set_value": 0.0753371060390578,
+      "changed_reward_cells": 12,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.7736105423915977,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8814437629959903
+    },
+    {
+      "iteration": 1,
+      "bellman_value": 0.07820758969213831,
+      "forward_value": 0.07820758969213824,
+      "forward_backward_error": 6.938893903907228e-17,
+      "optimized_set_value": 0.07942816551826912,
+      "changed_reward_cells": 12,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.7643843536794444,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8761246951298263
+    },
+    {
+      "iteration": 2,
+      "bellman_value": 0.08376334179825934,
+      "forward_value": 0.08376334179825938,
+      "forward_backward_error": 4.163336342344337e-17,
+      "optimized_set_value": 0.08508396699303669,
+      "changed_reward_cells": 4,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.753728159059755,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8703413633573158
+    },
+    {
+      "iteration": 3,
+      "bellman_value": 0.08608181646262686,
+      "forward_value": 0.0860818164626268,
+      "forward_backward_error": 5.551115123125783e-17,
+      "optimized_set_value": 0.08608423674069425,
+      "changed_reward_cells": 2,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.7496011117275867,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8684393945957051
+    },
+    {
+      "iteration": 4,
+      "bellman_value": 0.08668146921267002,
+      "forward_value": 0.08668146921267006,
+      "forward_backward_error": 4.163336342344337e-17,
+      "optimized_set_value": 0.08676627313839728,
+      "changed_reward_cells": 2,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.7470144601274566,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8675974449112941
+    },
+    {
+      "iteration": 5,
+      "bellman_value": 0.08730471738428172,
+      "forward_value": 0.0873047173842817,
+      "forward_backward_error": 2.7755575615628914e-17,
+      "optimized_set_value": 0.08737180682885282,
+      "changed_reward_cells": 4,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.7442866262109537,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8664125423580005
+    },
+    {
+      "iteration": 6,
+      "bellman_value": 0.08865902607742476,
+      "forward_value": 0.08865902607742471,
+      "forward_backward_error": 5.551115123125783e-17,
+      "optimized_set_value": 0.08971132210521868,
+      "changed_reward_cells": 4,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.7460681649185992,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8674730943894516
+    },
+    {
+      "iteration": 7,
+      "bellman_value": 0.09075652451984942,
+      "forward_value": 0.09075652451984938,
+      "forward_backward_error": 4.163336342344337e-17,
+      "optimized_set_value": 0.09075652451984938,
+      "changed_reward_cells": 0,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.7409313839726779,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8654342843584824
+    }
+  ],
+  "final_value": 0.09075652451984938,
+  "final_forward_backward_error": 4.163336342344337e-17,
+  "final_stats": {
+    "final_survival": 0.7409313839726779,
+    "minimum_state_mass": 0.0,
+    "maximum_mass_gain": 0.0,
+    "integrated_survival": 0.8654342843584824
+  },
+  "final_policy_concentration_curve": [
+    {
+      "volume": 0.0019463667820069203,
+      "occupation": 0.023918819583612274
+    },
+    {
+      "volume": 0.004974048442906574,
+      "occupation": 0.05369238840688376
+    },
+    {
+      "volume": 0.009948096885813149,
+      "occupation": 0.09075652451984935
+    },
+    {
+      "volume": 0.019896193771626297,
+      "occupation": 0.11799014678475739
+    },
+    {
+      "volume": 0.049956747404844286,
+      "occupation": 0.1586101074069327
+    },
+    {
+      "volume": 0.09991349480968857,
+      "occupation": 0.20573628459401916
+    },
+    {
+      "volume": 0.2000432525951557,
+      "occupation": 0.26948321793976804
+    },
+    {
+      "volume": 0.5,
+      "occupation": 0.3986815091759776
+    }
+  ],
+  "reward_index_intervals_by_time": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        382,
+        383
+      ],
+      [
+        400,
+        401
+      ],
+      [
+        418,
+        419
+      ],
+      [
+        436,
+        437
+      ]
+    ],
+    [
+      [
+        379,
+        380
+      ],
+      [
+        399,
+        400
+      ],
+      [
+        419,
+        420
+      ],
+      [
+        439,
+        440
+      ]
+    ],
+    [
+      [
+        376,
+        377
+      ],
+      [
+        398,
+        399
+      ],
+      [
+        420,
+        421
+      ],
+      [
+        442,
+        443
+      ]
+    ],
+    [
+      [
+        373,
+        374
+      ],
+      [
+        397,
+        398
+      ],
+      [
+        421,
+        422
+      ],
+      [
+        445,
+        446
+      ]
+    ],
+    [
+      [
+        370,
+        371
+      ],
+      [
+        396,
+        397
+      ],
+      [
+        422,
+        423
+      ],
+      [
+        448,
+        449
+      ]
+    ],
+    [
+      [
+        367,
+        368
+      ],
+      [
+        395,
+        396
+      ],
+      [
+        423,
+        424
+      ],
+      [
+        451,
+        452
+      ]
+    ],
+    [
+      [
+        364,
+        365
+      ],
+      [
+        394,
+        395
+      ],
+      [
+        424,
+        425
+      ],
+      [
+        454,
+        455
+      ]
+    ],
+    [
+      [
+        361,
+        362
+      ],
+      [
+        393,
+        394
+      ],
+      [
+        425,
+        426
+      ],
+      [
+        457,
+        458
+      ]
+    ],
+    [
+      [
+        358,
+        359
+      ],
+      [
+        392,
+        393
+      ],
+      [
+        426,
+        427
+      ],
+      [
+        460,
+        461
+      ]
+    ],
+    [
+      [
+        355,
+        356
+      ],
+      [
+        391,
+        392
+      ],
+      [
+        427,
+        428
+      ],
+      [
+        463,
+        464
+      ]
+    ],
+    [
+      [
+        390,
+        391
+      ],
+      [
+        428,
+        429
+      ]
+    ],
+    [
+      [
+        389,
+        390
+      ],
+      [
+        429,
+        430
+      ]
+    ],
+    [
+      [
+        388,
+        389
+      ],
+      [
+        430,
+        431
+      ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "elapsed_seconds": 2.649888388998079
+}

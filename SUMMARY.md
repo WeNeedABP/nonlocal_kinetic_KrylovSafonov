@@ -1,186 +1,514 @@
+FILE: amplified_pair_envelope_phase_separation_20261027a.md
+SOURCE_HASH: 452b82e9021395bfeeff80761c65760df12dea41
+SUMMARY: AMP: amplified envelope retains quantitative phase separation for active winners; exterior deficit and fixed physical-domain requirements explicit. WCE is now the cleaner untruncated instrument.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: ballistic_clock_reset_overlap_20261027a.md
+SOURCE_HASH: 413a043424bfcbb4d2649c56400b43dcd437375f
+SUMMARY: BCR auxiliary written construction: conditional initial-velocity coupling at a future reset clock yields exact full-phase coalescence after suppressing finite residual proposals, with cutoff-dependent probability. Audit pending at this milestone.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: canonical_same_clock_overlap_reduction_20261027a.md
+SOURCE_HASH: 04968ccba7b34aa3f147df2648ad9d970a3085e4
+SUMMARY: CSO: target failure yields same-clock occupations for one actual residual kernel, common fixed initial velocity density and fixed domain/horizon, positive individual mass and common mass O(alpha).
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: diffusion_bridge_no_exponent_gain_20261027a.md
+SOURCE_HASH: a40772a72cebffa1756205c8961a3b5d11a0d747
+SUMMARY: DBG: a cusp gives the generic smoothing Hessian cost; unsigned error payment combined with ADC strictly loses the input exponent.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_bellman_diagnostic_20261027a.md
+SOURCE_HASH: 31d5b1531ef13fa4e29193461bc5075b308a76d2
+SUMMARY: Finite-chain occupation diagnostic with fourteen runs, mesh/CFL/closure/seed checks and complete source/output provenance; no continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_bellman_probe_20261027a.py
+SOURCE_HASH: 41cbd2db554b109bf15d49262ca371fd8c250297
+SUMMARY: Reproducible killed finite-chain Bellman/outer reward-set coordinate ascent with even increment-bin controls, duality/mass checks and explicit missing small-jump continuum scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_initial_diagnostic_20261027a.png
+SOURCE_HASH: 756268192dd01452f1f8630dbf107e1c2a7f82fd
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_plot_20261027a.py
+SOURCE_HASH: bae3ed2c4d00140f0a9e601cc1d38cbebf47f8b1
+SUMMARY: Plotting code for the saved finite-chain occupation diagnostic and mesh comparison.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s05_dv025_baseline_20261027a.json
+SOURCE_HASH: e7798e7483406fd5dc23b382c663da471605456c
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s05_dv025_baseline_20261027a.npz
+SOURCE_HASH: b6636afb929e4fe2e3ac80cfd4a78cabfd191ead
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s15_dv025_baseline_20261027a.json
+SOURCE_HASH: a3770c99a4f373b04e4307e7b59a89586398185d
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s15_dv025_baseline_20261027a.npz
+SOURCE_HASH: 8d3eda51cf02e2468f0c7902bfa8a295da1cec7a
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv0125_baseline_20261027a.json
+SOURCE_HASH: c35ffc9d8b14544fc39bb6e80fc9071c5f6561bb
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv0125_baseline_20261027a.npz
+SOURCE_HASH: 6bbf837fd19dea703120e3d4912f56ef299a0d31
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv0125_moment_20261027a.json
+SOURCE_HASH: 68d33d83ff5550c31d3ddc8e95bd72138a867ea5
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv0125_moment_20261027a.npz
+SOURCE_HASH: 6a65cf9dd157cba363cd63bc58c153dbca3a8d2d
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv0125_vol0002_20261027a.json
+SOURCE_HASH: 2268cec84ccc6abe5ce0752486ae0044c0f6ab5d
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv0125_vol0002_20261027a.npz
+SOURCE_HASH: 1e3ab5662edb98889247e37ee2f3e6bf8daac5fc
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv0125_vol001_20261027a.json
+SOURCE_HASH: 9fba9abfcdc4e2679e3726a1017d223ab5dce286
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv0125_vol001_20261027a.npz
+SOURCE_HASH: 1084ea59554c5aa774b049ce7b811c72e8aa11bb
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv025_baseline_20261027a.json
+SOURCE_HASH: fa0d371d8837f0b205dc7ebc243b19984a9521ae
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv025_baseline_20261027a.npz
+SOURCE_HASH: 6548421fc4249636f2c363a9e3413e07e61ce609
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv025_cfl05_20261027a.json
+SOURCE_HASH: 0b2bc6e92c28d18dc9b404e7ab84c72d8a46a77d
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv025_cfl05_20261027a.npz
+SOURCE_HASH: 0ff46ebccde21c4d829d1c1993c4437d0267935f
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv025_lines_20261027a.json
+SOURCE_HASH: 2433f356f536560f92f780251784f432ec748e8f
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv025_lines_20261027a.npz
+SOURCE_HASH: e6abb8c88da0f6912fa02fd1eda4dc8d52f92e6c
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv025_moment_20261027a.json
+SOURCE_HASH: 5f427569db4b867dca9c81a197f8cf498126fdc6
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv025_moment_20261027a.npz
+SOURCE_HASH: e6ac248b5459ae783b4010f6104571913beccbe6
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv025_random_20261027a.json
+SOURCE_HASH: efbacf42cb34600a8f0f487ee3127a84bc89dae2
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv025_random_20261027a.npz
+SOURCE_HASH: d0dcc9e6064e8c6faf4f519073856b77b4c2ead8
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv025_vol001_20261027a.json
+SOURCE_HASH: f917d1604681a585f35a1a528caed413a1e65727
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv025_vol001_20261027a.npz
+SOURCE_HASH: cba68809c0ad2d44b35ff04e922c8ea05824a13b
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv05_moment_20261027a.json
+SOURCE_HASH: 66ac60a86478c7a128752e33f582e4d9e4683749
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_s1_dv05_moment_20261027a.npz
+SOURCE_HASH: 1c0bd5719af8562ef6560485b64580db6309c865
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_sigma1_dv05_20261027a.json
+SOURCE_HASH: b1609e7afb4646bf2aad263869a9457e55809738
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_sigma1_dv05_20261027a.npz
+SOURCE_HASH: ad6940331485bde39e1124060475300aefe4466d
+SUMMARY: Material output of the finite-chain occupation diagnostic; exact parameters and interpretation in fibre_occupation_bellman_diagnostic_20261027a.md. Not a continuum certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: fibre_occupation_probe_summary_20261027a.json
+SOURCE_HASH: 34a7975278d2c6febb4a46ac62a7fed1d9ac8d4d
+SUMMARY: Compact numerical ledger for fourteen finite-chain runs; exact configuration, survival, objective and duality diagnostics are in the per-run files.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: instantaneous_pair_deficit_independent_audit_20261027a.md
+SOURCE_HASH: 7d85a1a386ff853bf50c1908b857d708764c5301
+SUMMARY: Independent IWD reconstruction, including terminal-cap sign, monotone patch radius and Tonelli projection; no fixed-physical-fibre conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: instantaneous_weighted_pair_deficit_20261027a.md
+SOURCE_HASH: 7247ec858cf38f38733920644b1111344222e18d
+SUMMARY: IWD: at the global zero, a constant lower test gives stable-weighted L1 deficit O(alpha), and separability gives two velocity-envelope deficits.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: logarithmic_near_meeting_budget_20261027a.md
+SOURCE_HASH: 984b9a4fe173fcb33546a62e9c9fc709963c1ac1
+SUMMARY: LNM: every same-clock subcoupling has bounded truncated inverse-distance log moment and positive bounded transport cost at fixed mass; one-record Dini criterion explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: near_extremal_parabolic_contact_projected_separation_20261027a.md
+SOURCE_HASH: de5434dcea9a21f5884e8b07aa4c7bdfd4507dc3
+SUMMARY: NPC: actual near-extremal contacts with fixed-radius O(alpha) jets have O(alpha) compensated fibre purity and structural projected separation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: parabolic_near_contact_extraction_20261027a.md
+SOURCE_HASH: 1aebea257c4246dbaec5809252c49f06a339e807
+SUMMARY: PNE: an O(alpha) quadratic minimization turns a near-value of the deficit into an actual fixed-radius parabolic contact; physical winner still varies.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: projected_coefficient_discontinuity_parent_audit_20261027a.md
+SOURCE_HASH: 322454f707c290ffca93a18aeba6b348a21ecb63
+SUMMARY: Scoped parent VPO audit: characteristic two-scale passage, mild uniqueness, cosine detection, exact cutoff and killed localization; not a same-kernel obstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: projected_occupation_coefficient_discontinuity_20261027a.md
+SOURCE_HASH: 9d38b368a022afdbb60f60ebd46220b0a90b94b2
+SUMMARY: VPO: arbitrarily small multiplier perturbations can change one fixed smooth projected occupation source by a positive amount, for unique actual finite-shell kernels and common initial velocity law.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: same_clock_overlap_and_log_budget_parent_audit_20261027a.md
+SOURCE_HASH: a45cf340d107e2f587180318d3b11ed9147ae113
+SUMMARY: Parent reconstruction of CSO, LNM and WCR, with frozen hashes and shared-derivation provenance; NO_GAP_FOUND in the conditional auxiliary reductions.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: same_time_sharp_failure_profiles_20261027a.md
+SOURCE_HASH: 13af34dfef791bb2d2ff03f3a6b14ffc1cb20e43
+SUMMARY: STF: same-time sharp modulus yields time compactness via scalar envelopes; target failure supplies sharp same-time ancient contacts, without asserting sharp unequal-time modulus.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: same_time_sharp_profiles_independent_audit_20261027a.md
+SOURCE_HASH: 4f17dfd9fd3990dbb49ffebbda012b2dfc997f05
+SUMMARY: Separate STF audit of phase-envelope ODE, weighted blowup tails, additive time levels and same-time normalization.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: sharp_anchor_clipping_first_jump_overlap_20261027a.md
+SOURCE_HASH: 06e93a032756658298c0e8f779edc670be95fe0f
+SUMMARY: SAC: sharp-anchor tail clipping gains a factor alpha; first independent annular jump yields an actual residual-law linear deficit and O(alpha) projected common-part upper bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: sharp_anchor_first_jump_independent_audit_20261027a.md
+SOURCE_HASH: c666658f288c444da7ee37063e07ac31d79ab86f
+SUMMARY: Independent SAC audit of logarithmic tail, exact range normalization, first-event Dynkin formula, overshoots, residual baseline and common-part inequality.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: subcritical_large_velocity_confinement_test_20261027a.md
+SOURCE_HASH: cf3d23c4166894599134352e24407b1d034c87f8
+SUMMARY: Scoped sigma<1 large-velocity probe: physical localization/inflow or generator costs cancel the proposed transport advantage; no target counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: weak_confinement_escape_scaling_20261027a.md
+SOURCE_HASH: 709d0c0392027a7dddaed50bf5976d1ded229b47
+SUMMARY: Weak confinement gives a genuine smaller unscaled source but contacts may escape; kinetic rescaling multiplies source by the unpaid separation^sigma.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: weighted_backward_range_independent_audit_20261027a.md
+SOURCE_HASH: 2920a0bdab69448afdd4bcd283e64bfab8b663e9
+SUMMARY: Independent WCR review, including favorable later neighborhood and the opposing radius effects on source and range debit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: weighted_characteristic_pair_envelope_20261027a.md
+SOURCE_HASH: c0c859ddf264be2b9fe48f83773e48a128f152c9
+SUMMARY: WCE: globally nonnegative untruncated pair deficit with ordinary parabolic source O(alpha), uniform in spatial winners; full-tail TVA passage and weak-Harnack near-values.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: weighted_characteristic_pair_envelope_direct_audit_20261027a.md
+SOURCE_HASH: ea0910968b3fcc37e309b2a522561a4dd2fdfc91
+SUMMARY: Independent full WCE reconstruction: weighted coercivity, uniform generator, viscosity receiving/exhaustion interface and exact weak-Harnack scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
+FILE: weighted_extrema_backward_range_20261027a.md
+SOURCE_HASH: 4cb0c136e52155c7e7df5b4b543be49716fe7781
+SUMMARY: WCR: separated scalar phase extrema remain within O(alpha) of fixed levels on a backward strip; fixed-radius clipping and TVA supply bounded near-extremal classical functions.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
+
 # Substantive milestone — 2026-10-27a
 
 FILE: actual_power_contact_velocity_flattening_20261027a.md
 SOURCE_HASH: 6adfc7f2fdb9e022da2f407c8cd2bb134b4101be
 SUMMARY: VFC: actual finite-radius full-phase contacts give O(beta) averaged fibre variation with explicit source/tail terms; narrow smooth holes obstruct an automatic sup bound.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The narrow-hole diagnostic is not a PDE counterexample.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: adc_parent_reconstruction_20261027a.md
 SOURCE_HASH: c46c67cfaba645f81d3c1eb262be5b80f5d6e466
 SUMMARY: Root independent reconstruction of ADC full tails, crossover geometry and conditional rate interpolation. NO_GAP_FOUND within named local Pucci Liouville input; no necessity of displayed loss.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: all_order_positive_diffusion_crossover_20261027a.md
 SOURCE_HASH: 9f8269bb9f801e224ab46ae74609f3d8e4dced10
 SUMMARY: CHECKED ADC: added positive velocity diffusion gives all-fixed-order Holder with explicit epsilon^(-beta/(2-sigma)) loss; full tails handled even beta>=sigma. Uniform zero-diffusion limit unproved.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: averaged_velocity_focus_independent_audit_20261027a.md
 SOURCE_HASH: 4fe69dbb7596311455b0c846e47e621c8ce54eb3
 SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: averaged_velocity_terminal_focus_interface_20261027a.md
 SOURCE_HASH: 74bea8456d1e2343756c5be4676415a7528a8630
 SUMMARY: AVF: actual finite-shell focusing survives deterministic X0 and fixed full-dimensional initial velocity averaging; single-focus laws nevertheless have mutual spatial overlap by Markov contraction.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: General kernels retain hidden velocity state; time-integrated overlap remains open. FT1 is a quoted checked input.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: buffered_pair_envelope_parabolic_20261027a.md
 SOURCE_HASH: 48b7bb1090ac068801d65b11144560f5bb9f058e
 SUMMARY: BPE: bounded floored classical pair envelope obeys an ordinary nonlocal upper parabolic inequality and a primary-source weak-Harnack point estimate.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Spatial winners vary; no original-fibre comparison.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: endpoint_parameter_and_fibre_independent_audit_20261027a.md
 SOURCE_HASH: 4989b5af892b9314505774e27590b622d734bc4f
 SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: fixed_order_small_jump_diffusion_occupation_20261027a.md
 SOURCE_HASH: 594586eb126f0f7e219687fdefefd6939fffda12
 SUMMARY: SD: accelerated truncated jumps converge C-tightly to elliptic diffusion laws and give coarse enlarged-set occupation bounds.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original-law suppression pays exp(-C epsilon^-2); arbitrary microscopic sets not controlled.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: full_dimensional_elliptic_levy_coupling_20261027a.md
 SOURCE_HASH: efb3bcc3ccd027cc3435752734bf356d21c99bbb
 SUMMARY: ELC: exact even stable marginals admit a full-dimensional uniformly stable joint Levy density, using a baseline and matched tail-rank bins.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full centered generator identity only; not a contracting kinetic cost.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: good_parameter_openness_liouville_equivalence_20261027a.md
 SOURCE_HASH: 71809348f85f612e0ac976abf217aff3200f60c5
 SUMMARY: CHECKED GPO consequence: existence of a classical Holder exponent iff some positive-growth continuous-viscosity Liouville theorem; good triples(sigma,lambda,Lambda) form an open set. Endpoint control remains unproved.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
-
-# Current window navigation — 2026-10-27a
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: near_local_chain_fresh_audit_20261027a.md
 SOURCE_HASH: cbe11c4e743ce0feb0936271858df6a4984d5fdd
 SUMMARY: Independent reconstruction of NLB/VP/NTC and Hao--Zhang primary-source starting-time geometry. NO_GAP_FOUND in near-local proper theorem; no lower-order conclusion.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: pair_envelope_and_receiving_compacts_parent_audit_20261027a.md
 SOURCE_HASH: 149f61f5f33e272ecfc6bca034df9a850acdc122
 SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: pair_envelope_viscosity_buffer_audit_20261027a.md
 SOURCE_HASH: 89e743a885ec57fd68f31a4c6b5045ca4ef4ed35
 SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: pair_envelope_viscosity_characteristic_buffer_20261027a.md
 SOURCE_HASH: 3c8a492517eef127b7e3f14539b0da44920cbb48
 SUMMARY: VCB: TVA/TRC passes BPE to viscosity growth profiles; correct fixed-lag cost and transported buffer yield an O(alpha B T^(1+sigma) r_x^(-sigma)) accumulated error.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Rare far-velocity connection leaves r_x^(-2d-sigma); no closure.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: parameter_continuity_and_endpoint_criterion_20261027a.md
 SOURCE_HASH: 4a110e4987b2cb06126ca388e58fdf9e2811343f
 SUMMARY: PEC: explicit smooth-jet parameter continuity, parameter-varying TVA, and closure when exponent/constants stay uniform.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The needed uniform endpoint data are an unresolved premise.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: quantitative_continuation_parent_audit_20261027a.md
 SOURCE_HASH: 953802ee66daf10137976b835ad673b41f59cf62
 SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: quantitative_continuation_tva_audit_20261027a.md
 SOURCE_HASH: c03de72498d78119c6d9cc90ddb03e5ac36ea13f
 SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: quantitative_order_continuation_radius_20261027a.md
 SOURCE_HASH: a16a82478a9de4c5cff30a9a867580817b200959
 SUMMARY: QOC: explicit structural continuation radius and constant from a known Holder estimate, with chosen exponent loss; literal iteration and abstract degeneration do not force global continuation.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Uniform lower-endpoint exponent/constants remain unproved.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: radial_log_plateau_profile_independent_audit_20261027a.md
 SOURCE_HASH: 01421368ca1d6201fa72b3dfcfd2cf642c94a66b
 SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: sharp_fibre_purity_projected_separation_20261027a.md
 SOURCE_HASH: 84c2ecde368904eda6d8ab47eba2b82f66f441cd
 SUMMARY: QPS: sharp seminorm 1 and common receiving velocities force structural projected time/space separation of the two contact fibres.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Sharp constant is essential; no physical-fibre comparison.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: stationary_plateau_and_joint_coupling_audit_20261027a.md
 SOURCE_HASH: b8d09336adca0d80406b965160f00c79f9424826
 SUMMARY: Separate scoped written reconstruction: frozen sources, assumptions, mathematical interfaces and exact verdict are recorded in the full report.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review applies only to the frozen auxiliary claims; not a full-target proof or formal verification.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: stationary_subcritical_growth_profile_20261027a.md
 SOURCE_HASH: 422f31fa0df72017524b771b3fd8ead71fa72006
 SUMMARY: SGP7: every dimension has radial log-periodic stationary profiles; exact TVA transfer forces an inverse-contrast upper ceiling on admissible Holder exponents.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Does not exclude smaller positive exponents at any fixed contrast.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: two_sided_approximation_independent_audit_20261027a.md
 SOURCE_HASH: 182c9f731f555a8050a96313b41c9017a60e2c0c
 SUMMARY: Separate whole-proof and delta audit of TVA at substantive blob b142d2a4. NO_GAP_FOUND after explicit BUC tail-continuity and larger-time-slab repairs; checks exact-source strengthening.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: two_sided_approximation_parent_reconstruction_20261027a.md
 SOURCE_HASH: 4ee65bef08239ace3925c2d9be67fbc5234a0808
 SUMMARY: Parent separately reconstructs TVA signs, exact realizing kernel, semilinear comparison/regularity, exact-source shifts and growth-tail Liouville transfer. NO_GAP_FOUND in named scope.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: two_sided_approximation_receiving_compacts_20261027a.md
 SOURCE_HASH: 2d24c74775559c122ae5a6a56065a4d7b00a1d0d
 SUMMARY: TRC: TVA may approximate on compacts independent of the equation region; diagonal convergence plus whole-space bounds gives receiving-tail convergence.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed bounded input first; later unbounded clipping limits need separate tail control.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: two_sided_classical_viscosity_approximation_20261027a.md
 SOURCE_HASH: 4ea38731d3b7478b40173aba2bde5e2674200c79
 SUMMARY: CHECKED TVA: continuous fixed-order Pucci sandwiches admit common classical approximants with exact lambda/Lambda, increment evenness and |h_n|<=H, including zero source. Stable-baseline semilinear construction; whole-velocity and time interfaces explicit.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: zero_exponent_contact_fibre_purity_20261027a.md
 SOURCE_HASH: 2253ab1fcc668366f0c5c24deebc9e8139f17655
 SUMMARY: ZEP: sharply normalized ancient contacts have O(alpha) absolute weighted velocity-fibre deviations at both endpoints, with terminal-cap justification.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No neighborhood thickness or transfer between the two fibres.
-READ_NEXT: Complete source and its explicitly named scoped reviews.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: README.md
-SOURCE_HASH: 211bcaab82744882c2052a86e88d0005a7c85e6b
-SUMMARY: Established concise overview updated with TVA exact-source approximation, GPO openness and the lower-endpoint bottleneck; exact all-order target remains open.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
+SOURCE_HASH: 8686be45ce304733a3b5ef790f1bcef57790142d
+SUMMARY: Established concise overview: exact target and near-local band; same-time weighted-contact/actual-occupation reduction and remaining positive-overlap obligation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: checkpoint.md
-SOURCE_HASH: f36bd58a60fe5bffa3f5c9fef4e08a1023f0bf33
-SUMMARY: Current20261027a state and exact target. TVA closes classical-to-viscosity gap; parameter endpoint remains open. Fixed8h window unchanged; records actual workers, reviews and persistence.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
+SOURCE_HASH: 789dfb7fe98b5a1e34aa02f093969fd95e9ea440
+SUMMARY: Current fixed-window research state and verbatim exact target, including audited TVA, same-clock overlap reduction, logarithmic separation, scoped obstructions and next actions. Full target unresolved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: execution_window_20261027_8h_a.md
-SOURCE_HASH: a9c235b2646c7e42288cd625865427a472251366
-SUMMARY: Fixed12:12:52–20:12:52UTC window and observed16m37s substantive milestone; genuine execution remains active.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect exact proof and review scope. All-order target unresolved; no endpoint control is inferred from openness.
-READ_NEXT: Named claims and current checkpoint next action.
+SOURCE_HASH: 5d56d31cd7a00ec627398e405d401740ee31d2ed
+SUMMARY: Fixed 12:12:52–20:12:52 UTC authorized window, observed milestones and genuine active status; deadline unchanged.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inspect the exact source and review scope; unrestricted all-order target remains unresolved.
+READ_NEXT: Complete named file and current checkpoint.
 
 FILE: checkpoint_before_20261027a.md
 SOURCE_HASH: 3315024ca2932f29119faf0dd621a3255b9e2365

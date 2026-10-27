@@ -1,0 +1,287 @@
+{
+  "scope": "Floating-point finite-chain coordinate-ascent diagnostic; no continuum or global-set certificate.",
+  "config": {
+    "sigma": 1.0,
+    "lower": 0.25,
+    "upper": 2.0,
+    "dv": 0.5,
+    "vmax": 3.0,
+    "horizon": 1.0,
+    "tmin": 0.25,
+    "reward_xmax": 2.0,
+    "reward_volume": 0.05,
+    "iterations": 5,
+    "initial_mode": "baseline",
+    "seed": 2731,
+    "cfl": 0.95
+  },
+  "grid": {
+    "nt": 17,
+    "nx": 207,
+    "nv": 13,
+    "dt": 0.058823529411764705,
+    "dx": 0.029411764705882353,
+    "small_jump_cutoff": 0.25,
+    "actual_reward_volume": 0.050173010380622836,
+    "max_total_jump_probability": 0.9411764705882353,
+    "policy_bytes": 548964
+  },
+  "baseline_lower_best_set": 0.16499563795590824,
+  "baseline_upper_best_set": 0.02999576886289151,
+  "baseline_lower_stats": {
+    "final_survival": 0.8308023943463729,
+    "minimum_state_mass": 0.0,
+    "maximum_mass_gain": 0.0,
+    "integrated_survival": 0.921550765895569
+  },
+  "baseline_upper_stats": {
+    "final_survival": 0.12028062457094699,
+    "minimum_state_mass": 0.0,
+    "maximum_mass_gain": 0.0,
+    "integrated_survival": 0.47247663741901486
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "bellman_value": 0.20593350143834901,
+      "forward_value": 0.20593350143834907,
+      "forward_backward_error": 5.551115123125783e-17,
+      "optimized_set_value": 0.21784232647580606,
+      "changed_reward_cells": 10,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.7461587718001258,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8721387790782306
+    },
+    {
+      "iteration": 1,
+      "bellman_value": 0.2276609313375178,
+      "forward_value": 0.22766093133751786,
+      "forward_backward_error": 5.551115123125783e-17,
+      "optimized_set_value": 0.22951561984968544,
+      "changed_reward_cells": 6,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.7200491158379363,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8601275914299531
+    },
+    {
+      "iteration": 2,
+      "bellman_value": 0.23441363992935438,
+      "forward_value": 0.23441363992935418,
+      "forward_backward_error": 1.942890293094024e-16,
+      "optimized_set_value": 0.23478592169511847,
+      "changed_reward_cells": 2,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.70368988690275,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8577924046759067
+    },
+    {
+      "iteration": 3,
+      "bellman_value": 0.23640766862273313,
+      "forward_value": 0.2364076686227331,
+      "forward_backward_error": 2.7755575615628914e-17,
+      "optimized_set_value": 0.2364076686227331,
+      "changed_reward_cells": 0,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.6984539249953988,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8570406055897721
+    }
+  ],
+  "final_value": 0.2364076686227331,
+  "final_forward_backward_error": 2.7755575615628914e-17,
+  "final_stats": {
+    "final_survival": 0.6984539249953988,
+    "minimum_state_mass": 0.0,
+    "maximum_mass_gain": 0.0,
+    "integrated_survival": 0.8570406055897721
+  },
+  "final_policy_concentration_curve": [
+    {
+      "volume": 0.0017301038062283738,
+      "occupation": 0.013432263716803351
+    },
+    {
+      "volume": 0.005190311418685121,
+      "occupation": 0.03912765066691516
+    },
+    {
+      "volume": 0.010380622837370242,
+      "occupation": 0.07351087682882822
+    },
+    {
+      "volume": 0.020761245674740483,
+      "occupation": 0.12954517292180404
+    },
+    {
+      "volume": 0.050173010380622836,
+      "occupation": 0.2364076686227331
+    },
+    {
+      "volume": 0.10034602076124567,
+      "occupation": 0.2707220219945244
+    },
+    {
+      "volume": 0.20069204152249134,
+      "occupation": 0.3238230669388812
+    },
+    {
+      "volume": 0.5,
+      "occupation": 0.43418261794886565
+    }
+  ],
+  "reward_index_intervals_by_time": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        98,
+        99
+      ],
+      [
+        103,
+        104
+      ],
+      [
+        108,
+        109
+      ]
+    ],
+    [
+      [
+        97,
+        98
+      ],
+      [
+        103,
+        104
+      ],
+      [
+        109,
+        110
+      ]
+    ],
+    [
+      [
+        96,
+        97
+      ],
+      [
+        103,
+        104
+      ],
+      [
+        110,
+        111
+      ]
+    ],
+    [
+      [
+        95,
+        96
+      ],
+      [
+        103,
+        104
+      ],
+      [
+        111,
+        112
+      ]
+    ],
+    [
+      [
+        94,
+        95
+      ],
+      [
+        103,
+        104
+      ],
+      [
+        112,
+        113
+      ]
+    ],
+    [
+      [
+        93,
+        94
+      ],
+      [
+        113,
+        114
+      ]
+    ],
+    [
+      [
+        92,
+        93
+      ],
+      [
+        114,
+        115
+      ]
+    ],
+    [
+      [
+        91,
+        92
+      ],
+      [
+        115,
+        116
+      ]
+    ],
+    [
+      [
+        90,
+        91
+      ],
+      [
+        116,
+        117
+      ]
+    ],
+    [
+      [
+        89,
+        90
+      ],
+      [
+        117,
+        118
+      ]
+    ],
+    [
+      [
+        88,
+        89
+      ],
+      [
+        118,
+        119
+      ]
+    ],
+    [
+      [
+        87,
+        88
+      ],
+      [
+        119,
+        120
+      ]
+    ]
+  ],
+  "elapsed_seconds": 0.091897918999166
+}

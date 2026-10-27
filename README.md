@@ -44,26 +44,35 @@ prove that uniformity. [Positive local diffusion](all_order_positive_diffusion_c
 gives an auxiliary all-order estimate with a quantified, nonuniform loss
 as the added diffusion vanishes.
 
-## Contact comparison and current bottleneck
+## Same-time contact and occupation reduction
 
-At sharply normalized contacts with small exponent,
-[velocity-fibre purity](zero_exponent_contact_fibre_purity_20261027a.md)
-and [projected separation](sharp_fibre_purity_projected_separation_20261027a.md)
-show two almost constant velocity fibres separated by a structural amount
-in time or space. The [finite-radius version](actual_power_contact_velocity_flattening_20261027a.md)
-retains actual source and tail errors; a narrow-hole example prevents
-upgrading its averaged conclusion to a pointwise bound without more input.
+Failure can now be reduced to [ancient profiles with sharp same-time
+contacts](same_time_sharp_failure_profiles_20261027a.md).
+The [weighted characteristic pair envelope](weighted_characteristic_pair_envelope_20261027a.md)
+is globally nonnegative after taking the deficit and satisfies an ordinary
+nonlocal parabolic supersolution inequality with source O(alpha).
+Its [independent review](weighted_characteristic_pair_envelope_direct_audit_20261027a.md)
+checks the full-tail and viscosity interface. An
+[instantaneous estimate](instantaneous_weighted_pair_deficit_20261027a.md)
+also bounds its stable-weighted deficit by O(alpha).
 
 An [exact full-dimensional Levy coupling](full_dimensional_elliptic_levy_coupling_20261027a.md)
-gives the required joint elliptic velocity operator. The
-[floored envelope](buffered_pair_envelope_parabolic_20261027a.md) and its
-[viscosity/characteristic-buffer extension](pair_envelope_viscosity_characteristic_buffer_20261027a.md)
-then satisfy an ordinary nonlocal parabolic inequality. Their
-[separate review](pair_envelope_viscosity_buffer_audit_20261027a.md) checks
-the interface. Spatial winners can move, and the probability of the large
-velocity change needed to align small spatial windows cancels the crude
-short-time buffer gain. Controlling that loss, or proving a direct
-original-process critical-density estimate, is the next concrete task.
+supplies the joint elliptic velocity operator. [Local contact extraction](parabolic_near_contact_extraction_20261027a.md)
+and [near-extremal fibre purity](near_extremal_parabolic_contact_projected_separation_20261027a.md)
+give genuine contacts, but their spatial winners can differ.
+The [backward-range lemma](weighted_extrema_backward_range_20261027a.md)
+supplies a fixed almost-[0,1] range on a backward strip. With TVA, the
+[first independent jump formula](sharp_anchor_clipping_first_jump_overlap_20261027a.md)
+then gives an O(alpha) upper bound for the common part of actual projected
+occupation measures under one residual kernel retaining a full stable lower bound.
+The [canonical same-clock reduction](canonical_same_clock_overlap_reduction_20261027a.md)
+fixes both initial velocity laws, one kernel, the domain and horizon.
+A [logarithmic separation budget](logarithmic_near_meeting_budget_20261027a.md)
+also yields a weaker transport-cost criterion. The required **uniform
+positive lower overlap bound remains open**.
+The next action is to test this same-clock actual-law criterion, including
+common full-dimensional initial velocity averaging, and alternative control
+of the physical spatial winners.
 
 ## Constraints and parked routes
 
@@ -73,6 +82,11 @@ every dimension. They do not refute existence of a smaller exponent at
 any fixed contrast. [Initial-velocity averaging](averaged_velocity_terminal_focus_interface_20261027a.md)
 still allows fixed-terminal spatial concentration; time-integrated
 occupation and mutual overlap are different questions.
+The [finite-chain occupation diagnostic](fibre_occupation_bellman_diagnostic_20261027a.md)
+records code, fourteen runs and mesh/CFL checks; its atomic grids do not
+certify a continuum assertion. A [diffusion comparison obstruction](diffusion_bridge_no_exponent_gain_20261027a.md)
+shows that generic unsigned jet-error payment with the present added-diffusion
+estimate loses, rather than improves, the available exponent.
 
 The [all-joint proper-cost obstruction](qualitative_signed_truncation_proper_cost_20261026b.md)
 and [bounded-separation extension](bounded_separation_cost_obstruction_20261027.md)

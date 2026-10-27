@@ -1,0 +1,360 @@
+{
+  "scope": "Floating-point finite-chain coordinate-ascent diagnostic; no continuum or global-set certificate.",
+  "config": {
+    "sigma": 1.0,
+    "lower": 0.25,
+    "upper": 2.0,
+    "dv": 0.5,
+    "vmax": 3.0,
+    "horizon": 1.0,
+    "tmin": 0.25,
+    "reward_xmax": 2.0,
+    "reward_volume": 0.05,
+    "iterations": 12,
+    "initial_mode": "baseline",
+    "seed": 2731,
+    "cfl": 0.95,
+    "small_jumps": "second_moment"
+  },
+  "grid": {
+    "nt": 22,
+    "nx": 267,
+    "nv": 13,
+    "dt": 0.045454545454545456,
+    "dx": 0.022727272727272728,
+    "small_jump_cutoff": 0.25,
+    "small_jump_nearest_neighbor_rate": 1.0,
+    "actual_reward_volume": 0.04958677685950413,
+    "max_total_jump_probability": 0.9090909090909092,
+    "policy_bytes": 916344
+  },
+  "baseline_lower_best_set": 0.15785778705331968,
+  "baseline_upper_best_set": 0.03165916634490817,
+  "baseline_lower_stats": {
+    "final_survival": 0.8268888759939665,
+    "minimum_state_mass": 0.0,
+    "maximum_mass_gain": 0.0,
+    "integrated_survival": 0.9191126501822043
+  },
+  "baseline_upper_stats": {
+    "final_survival": 0.11095540686273461,
+    "minimum_state_mass": 0.0,
+    "maximum_mass_gain": 0.0,
+    "integrated_survival": 0.4563978551056976
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "bellman_value": 0.20927440128969088,
+      "forward_value": 0.20927440128969088,
+      "forward_backward_error": 0.0,
+      "optimized_set_value": 0.20930245915764842,
+      "changed_reward_cells": 2,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.7306487354466809,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8718861408160671
+    },
+    {
+      "iteration": 1,
+      "bellman_value": 0.21057249160378097,
+      "forward_value": 0.21057249160378097,
+      "forward_backward_error": 0.0,
+      "optimized_set_value": 0.21380267763796007,
+      "changed_reward_cells": 10,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.7238665160389046,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8670323907439444
+    },
+    {
+      "iteration": 2,
+      "bellman_value": 0.22128596789667002,
+      "forward_value": 0.22128596789667007,
+      "forward_backward_error": 5.551115123125783e-17,
+      "optimized_set_value": 0.22128596789667007,
+      "changed_reward_cells": 0,
+      "minimum_bellman_value": 0.0,
+      "final_survival": 0.7045657393901972,
+      "minimum_state_mass": 0.0,
+      "maximum_mass_gain": 0.0,
+      "integrated_survival": 0.8588610332636765
+    }
+  ],
+  "final_value": 0.22128596789667007,
+  "final_forward_backward_error": 5.551115123125783e-17,
+  "final_stats": {
+    "final_survival": 0.7045657393901972,
+    "minimum_state_mass": 0.0,
+    "maximum_mass_gain": 0.0,
+    "integrated_survival": 0.8588610332636765
+  },
+  "final_policy_concentration_curve": [
+    {
+      "volume": 0.002066115702479339,
+      "occupation": 0.01527203188658303
+    },
+    {
+      "volume": 0.005165289256198348,
+      "occupation": 0.03620930134984152
+    },
+    {
+      "volume": 0.010330578512396696,
+      "occupation": 0.06745087356641831
+    },
+    {
+      "volume": 0.01962809917355372,
+      "occupation": 0.1148152948529459
+    },
+    {
+      "volume": 0.04958677685950413,
+      "occupation": 0.22128596789667015
+    },
+    {
+      "volume": 0.10020661157024793,
+      "occupation": 0.26660472265317703
+    },
+    {
+      "volume": 0.20041322314049587,
+      "occupation": 0.3221412918510342
+    },
+    {
+      "volume": 0.5,
+      "occupation": 0.4369278117403057
+    }
+  ],
+  "reward_index_intervals_by_time": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      [
+        127,
+        128
+      ],
+      [
+        133,
+        134
+      ],
+      [
+        139,
+        140
+      ],
+      [
+        145,
+        146
+      ]
+    ],
+    [
+      [
+        126,
+        127
+      ],
+      [
+        133,
+        134
+      ],
+      [
+        140,
+        141
+      ],
+      [
+        147,
+        148
+      ]
+    ],
+    [
+      [
+        125,
+        126
+      ],
+      [
+        133,
+        134
+      ],
+      [
+        141,
+        142
+      ],
+      [
+        149,
+        150
+      ]
+    ],
+    [
+      [
+        124,
+        125
+      ],
+      [
+        133,
+        134
+      ],
+      [
+        142,
+        143
+      ],
+      [
+        151,
+        152
+      ]
+    ],
+    [
+      [
+        123,
+        124
+      ],
+      [
+        133,
+        134
+      ],
+      [
+        143,
+        144
+      ],
+      [
+        153,
+        154
+      ]
+    ],
+    [
+      [
+        122,
+        123
+      ],
+      [
+        133,
+        134
+      ],
+      [
+        144,
+        145
+      ],
+      [
+        155,
+        156
+      ]
+    ],
+    [
+      [
+        121,
+        122
+      ],
+      [
+        133,
+        134
+      ],
+      [
+        145,
+        146
+      ]
+    ],
+    [
+      [
+        120,
+        121
+      ],
+      [
+        133,
+        134
+      ],
+      [
+        146,
+        147
+      ]
+    ],
+    [
+      [
+        119,
+        120
+      ],
+      [
+        133,
+        134
+      ],
+      [
+        147,
+        148
+      ]
+    ],
+    [
+      [
+        118,
+        119
+      ],
+      [
+        133,
+        134
+      ],
+      [
+        148,
+        149
+      ]
+    ],
+    [
+      [
+        117,
+        118
+      ],
+      [
+        133,
+        134
+      ],
+      [
+        149,
+        150
+      ]
+    ],
+    [
+      [
+        116,
+        117
+      ],
+      [
+        133,
+        134
+      ],
+      [
+        150,
+        151
+      ]
+    ],
+    [
+      [
+        115,
+        116
+      ],
+      [
+        133,
+        134
+      ],
+      [
+        151,
+        152
+      ]
+    ],
+    [
+      [
+        114,
+        115
+      ],
+      [
+        133,
+        134
+      ]
+    ],
+    [
+      [
+        133,
+        134
+      ]
+    ],
+    []
+  ],
+  "elapsed_seconds": 0.23273634699944523
+}

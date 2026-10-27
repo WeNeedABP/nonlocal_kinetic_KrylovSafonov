@@ -34,3 +34,17 @@ and averaged-velocity focusing/overlap interfaces now have written scoped
 proofs and separate reviews. The all-order target is still unresolved.
 Current work focuses on physical-winner control and time-integrated
 actual-law overlap. The fixed deadline remains 20:12:52Z.
+
+## Third substantive milestone
+
+Observed 2026-10-27T14:08:43Z; elapsed 1h55m51s. Second substantive
+commit 7cd74da36fe321e7f4a7e74a38eaea4fa5c7f8a5 is pushed and read back.
+The same-time sharp failure reduction, untruncated weighted pair envelope,
+instantaneous stable deficit, true near-contact extraction, fixed backward
+range and first-independent-jump occupation comparison now have written
+proofs with scoped independent checks. A canonical same-clock reduction
+is being consolidated. Fourteen finite-chain occupation runs and their
+code/material outputs are retained as diagnostics; no continuum conclusion
+is drawn. The exact target remains open. Positive mutual projected
+occupation overlap is the principal current obligation. Research is ACTIVE,
+and the fixed deadline remains 20:12:52Z.
