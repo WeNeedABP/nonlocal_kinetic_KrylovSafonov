@@ -1,0 +1,115 @@
+{
+  "window_start": "2026-10-28T09:07:34Z",
+  "fixed_deadline": "2026-10-28T17:07:34Z",
+  "target_status": "UNRESOLVED",
+  "sources": [
+    {
+      "path": "research/2026-10-28-window/README.md",
+      "git_blob_sha": "61840abefb663097ac87891a52a33812e9ca1f3a",
+      "bytes": 3160,
+      "summary": "Current result map and exact limitations; unrestricted target unresolved."
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_monotone_kinetic_front.md",
+      "git_blob_sha": "5672dc9dd35e4157176fe2bd64721e256993af6f",
+      "bytes": 10970,
+      "summary": "CHECKED degree-zero kinetic-front no-go, extended through a monotone envelope to bounded profiles with finite end limits; not a general target proof."
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_slow_plateaux.md",
+      "git_blob_sha": "7a7b9426ddd936d611ab3561fc684d213c17eb7d",
+      "bytes": 10190,
+      "summary": "CHECKED fixed-contrast obstruction to slowly vanishing stationary log plateaux and sharp c/beta necessary contrast in the power family."
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_fixed_prior_obstruction.md",
+      "git_blob_sha": "aa55a7459f3161cd6230aaaa4715a997ac9aaad7",
+      "bytes": 5101,
+      "summary": "CHECKED fixed-prior Rademacher-shell construction: finite-weight approximation is exponentially accurate but every bounded Hilbert factor leaves infinite critical log-square error; not an actual-law counterexample."
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_fixed_prior_obstruction_audit.md",
+      "git_blob_sha": "64d2fd95096fcba599d149f107942380fe217cef",
+      "bytes": 2476,
+      "summary": "Separate reconstruction of finite-weight approximation and vector-Bessel obstruction."
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_square_dini.md",
+      "git_blob_sha": "c768eb6483a15983af4500de266b21f73296f129",
+      "bytes": 10693,
+      "summary": "CHECKED auxiliary actual-law LlogL entropy extension for a bounded Hilbert factor plus a finite occupation log-radial square remainder; original generator retained."
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_square_dini_audit.md",
+      "git_blob_sha": "98eacc08d2872bed4f008be97ed77cd23c348f98",
+      "bytes": 7390,
+      "summary": "Separate reconstruction of EAD posterior derivative, log-radial integration and entropy interfaces; no gap found in stated scope."
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_square_dini_holder.md",
+      "git_blob_sha": "33be1fbd4882c82c9ad125709b199092016940f8",
+      "bytes": 10789,
+      "summary": "CHECKED proper-class all-order Holder corollary with additional bounded factor norm and uniform square-Dini remainder norm; strict coefficient-class enlargement example."
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_square_dini_holder_audit.md",
+      "git_blob_sha": "39b7866e652343bc1d27840535a18167bd8e59c7",
+      "bytes": 7175,
+      "summary": "Separate audit of EAD-to-Holder class preservation and inherited HHC closure interfaces; does not re-audit every older geometric lemma."
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_critical_hyperplane.md",
+      "git_blob_sha": "bb58c0655d632c0699c0adfedfcb3b70d8d68abc",
+      "bytes": 16387,
+      "summary": "CHECKED rare-jump exclusion of finite critical-Holder conditional velocity hyperplanes; liminf-scale extension; compactness tube and covariance-tail proper classes have separate audit."
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_critical_hyperplane_compactness_audit.md",
+      "git_blob_sha": "af8b606ace9badd701a6603fabda7b283b7fbf85",
+      "bytes": 7292,
+      "summary": "Written research note; inspect exact status, hypotheses and review scope in the source before use."
+    },
+    {
+      "path": "research/2026-10-28-window/mixed_current_covariance_audit.md",
+      "git_blob_sha": "0b62fa8934d5297c48127ce00b86b2a735299973",
+      "bytes": 4368,
+      "summary": "Separate reconstruction and primary additive stable-copy source check for the short-time mixed-current obstruction."
+    },
+    {
+      "path": "research/2026-10-28-window/mixed_current_covariance_obstruction.md",
+      "git_blob_sha": "60e2101cf768cba55aeea9f6ce9b2b5ce5020006",
+      "bytes": 11632,
+      "summary": "CHECKED covariance identity and actual short-time counterexample to pure square-root source/energy payment; fixed-positive-time current objective remains open."
+    },
+    {
+      "path": "research/2026-10-28-window/mixed_current_finite_band_homogenization.md",
+      "git_blob_sha": "f48b4cb2ea5c06df08950484e8383c8cf4fb1ca3",
+      "bytes": 7558,
+      "summary": "Author-checked actual downward-annulus likelihood transformation and incompatible available current/likelihood parameter certificate; not an impossibility theorem."
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_path_entropy.md",
+      "git_blob_sha": "7afa85b361c9c2758a9e533e3df66b01736ec6cd",
+      "bytes": 9263,
+      "summary": "CHECKED actual Gaussian-reset path entropy (1+sigma/2)qT log q+O(qT), likelihood escape and neighboring-rate KL bound; spatial trace not settled."
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_projected_entropy_criterion.md",
+      "git_blob_sha": "478c79273dc7200c41523f783f15d2b6b7d828c1",
+      "bytes": 7495,
+      "summary": "CHECKED necessary projected likelihood entropy and mass concentration; CONDITIONAL target closure from subloglog entropy, suitable Lp control or relative UI along one sequence."
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_projected_score.md",
+      "git_blob_sha": "73edf795c4758590bad49ca2f09e601acb013f49",
+      "bytes": 5965,
+      "summary": "Candidate projected likelihood score/Fisher identity and conditional finite-Hellinger-length closure; actual projected cancellation remains open."
+    },
+    {
+      "path": "research/2026-10-28-window/root_first_results_audit.md",
+      "git_blob_sha": "37746dec6d454dd008c613ae57859aa5bd75f3fc",
+      "bytes": 10115,
+      "summary": "Independent parent reconstruction of reset entropy, projected-likelihood criterion, critical hyperplanes, stationary no-go families and actual mixed-current obstruction; exact review scopes retained."
+    }
+  ]
+}

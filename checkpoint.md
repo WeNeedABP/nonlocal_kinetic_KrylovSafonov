@@ -80,6 +80,16 @@ These are navigation claims; inspect the linked statements and proofs before a l
 - FGR/FSD/CPO: equivalent finite Gaussian resets retain that same label; tagged Gaussian-observed actual/free error is C_T[q^(-sigma)+q^(-1-sigma)r^(-sigma)], sigma=2s. Positive observed risk persists even at r=L q^(-1-1/sigma), fixed sufficiently large L. Unsmoothed overlap remains unproved. Sources: finite_gaussian_reset_equivalence_20261027a.md, fast_reset_free_semigroup_duhamel_20261027a.md, critical_prefactor_reset_overlap_20261027a.md.
 - Original full jump energy and original-jump renewal bounds are preserved in research/2026-10-28/manuscripts/all_order_kinetic_compactness.tex and its AUDIT.md/FRONTIER.md. They do not by themselves supply young-age or changing-law traces.
 
+## New-window mathematical progress (first substantive milestone)
+
+See research/2026-10-28-window/README.md and its indexed proof/audit files.
+
+- EAD/EDH extend all-order Hölder regularity to k=<b,c>+r with bounded Hilbert factor norm R_H and uniform square-Dini remainder norm integral_(|w|<1)|r|²|w|^(-d)dw<=D². Constants additionally depend on R_H,D. A sparse-annulus example proves strict enlargement of the previous coefficient class. Separate entropy and closure-interface audits found no new gap; inherited HHC geometry is explicit.
+- CHX strengthens little-critical hyperplane exclusion to every finite critical spatial C^(1/(1+sigma)) norm, even a finite liminf modulus along one scale sequence. Root reconstructed the rare-jump conditional escape and upward-martingale step. The compact-family tube/determinant extension is undergoing a separate reconstruction. No Borel-field regularity is inferred.
+- PRE proves exact leading actual reset path entropy (1+sigma/2)qT log q+O(qT) and loss of uniform likelihood integrability. PET localizes a necessary concentration to the actual time/position occupation: its relative entropy must grow at least c log log q. A subsequential o(log log q) projected upper bound, suitable relative Lp bound, or relative UI would close the trace; these remain unproved.
+- MC gives an actual short-time obstruction to pure square-root source payment of the mixed current; it does not refute fixed-time closure. Finite-band homogenization is legal but its available scale/likelihood certificate is incompatible.
+- EAO disproves the proposed blanket finite-weight-approximation inference for one fixed prior/kernel. SLP and MKF rule out concrete slowly vanishing stationary and finite-end-state kinetic front counterexample architectures; neither is a target counterexample.
+
 ## Active mathematical obligations and workers
 
 1. Reset trace: for the ONE LSP failure law, find q_n→infinity and observation predictors whose squared label error tends to zero at a permitted FRTC/CPO scale. Root worker reset_trace studies actual finite-intensity perturbations and retained prelimit information.

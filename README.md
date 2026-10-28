@@ -18,6 +18,16 @@ verbatim in [checkpoint.md](checkpoint.md).
   The [previous window](execution_window_20261027_8h_a.md) remains closed.
 - [Inherited checkpoint](checkpoint_before_20261027a.md): earlier evidence preserved.
 
+## New continuation results — active window
+
+The [new result map](research/2026-10-28-window/README.md) records a strict
+extension of the all-order Hilbert-factor theorem by square-Dini increment
+remainders, critical-Hölder hyperplane exclusion, and an exact projected
+likelihood concentration criterion for the reset trace. Each added
+hypothesis and audit scope is explicit. The unrestricted target remains
+unresolved; the next task is controlling the actual projected likelihood
+or the fixed-time mixed current.
+
 ## Conversation synthesis incorporated on 28 October
 
 The [proof synthesis](research/2026-10-28/README.md) preserves five complete

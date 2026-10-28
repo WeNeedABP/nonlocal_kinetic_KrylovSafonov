@@ -67,14 +67,21 @@ READ_NEXT: recovery_audit_20261028.md; numeric_archive_upload_status_20261027a.m
 
 ## New research window — 28 October 2026
 
+- [Result map](research/2026-10-28-window/README.md).
+- [Exact source/hash index](research/2026-10-28-window/SOURCE_INDEX.md) and [manifest](research/2026-10-28-window/manifest.json).
+- [Root reconstruction](research/2026-10-28-window/root_first_results_audit.md), with separate scoped audits listed in the source index.
+
+The exact target remains unresolved. EAD/EDH's all-order theorem adds square-Dini/Hilbert hypotheses; CHX adds critical spatial field regularity. PRE/PET refine the actual reset trace and expose its unproved projected-likelihood estimate. Existing proof sources and the complete inherited index above remain preserved.
+
 FILE: checkpoint.md
-SOURCE_HASH: 686a72377d58748d01d993820e7cf7682e6dab91
-SUMMARY: ACTIVE continuation record with byte-exact target, fixed eight-hour window, inherited frontier and precise unpaid obligations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact unrestricted target unresolved; current work is not a complete proof.
-READ_NEXT: checkpoint.md, Active mathematical obligations and workers.
+SOURCE_HASH: ebe0e2a6349f45d4ffa7ff3963c4b18bdd00a4f1
+SUMMARY: Active exact-target continuation and fixed execution window; research not yet complete.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete target and current obligations in checkpoint.md.
+READ_NEXT: checkpoint.md.
 
 FILE: execution_window_20261028_8h_a.md
 SOURCE_HASH: b4096e3b7d7d5e44e79850afd2c0468ba66a2026
-SUMMARY: Observed start 09:07:34Z and fixed deadline 17:07:34Z on 28 October 2026; honest execution capabilities and preservation record.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact unrestricted target unresolved; current work is not a complete proof.
-READ_NEXT: checkpoint.md, Active mathematical obligations and workers.
+SUMMARY: Active exact-target continuation and fixed execution window; research not yet complete.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete target and current obligations in checkpoint.md.
+READ_NEXT: checkpoint.md.
+
