@@ -106,3 +106,7 @@ READ_NEXT: checkpoint.md.
 
 The isolated branch `research/continuation-2026-10-28b` preserves concurrent main at `334618b`. See [continuation result map](research/2026-10-28-continuation/README.md) and [exact source index](research/2026-10-28-continuation/SOURCE_INDEX.md). The exact target remains unresolved. This continuation adds mass-only full-jump CDF criteria, focal-reset drift/noise obstructions and velocity-resolved source anomalies; row-window proofs overlapping main are retained as independent reconstructions. Active Gram and dense-focus candidates retain their stated status.
 
+
+## Continuation b — second active milestone
+
+See the [current result map](research/2026-10-28-continuation/README.md) and [exact hash index](research/2026-10-28-continuation/SOURCE_INDEX.md). New audited interfaces include combined angular/Hilbert window regularity, deterministic Gram compactness, and the one-open-patch density exclusion. Coefficient and actual-law complexity obstructions delimit those hypotheses; they are not target counterexamples. All inherited indexes above remain intact.

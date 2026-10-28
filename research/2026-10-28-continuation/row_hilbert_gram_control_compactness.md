@@ -13,8 +13,11 @@ Use the stable finite reference measure
     m(dw)=(1 wedge |w|^2)|w|^(-d-sigma)dw,
     H0=L2(m), M=m(R^d\{0})<infinity.
 
-For each n let k_n(t,omega,w) be the actual predictable even stable
-multiplier, and suppose a retained baseline has a representation
+For each n consider a conservative kinetic law with X'=V (or the common
+reflected convention X'=-V), no continuous velocity martingale, zero
+symmetric-truncation velocity drift, and actual predictable even stable
+multiplier k_n(t,omega,w) between the fixed lambda and Lambda. Suppose
+a retained baseline has a representation
 
     h_n(t,omega,w)=<b_n(t,omega),c_n(t,w)>_(H_n),
     ||b_n||<=sqrt(R), ||c_n||<=sqrt(R),                 (HGC1.1)

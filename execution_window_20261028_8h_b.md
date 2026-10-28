@@ -16,3 +16,9 @@ Active initial work: actual stable CDF rank trace; row-wise logarithmic kernel b
 ## Active milestone at 2026-10-28T16:15:40.962755+00:00
 
 Main advanced from f0facf8 to 334618b during execution. Its new work is preserved; a task branch research/continuation-2026-10-28b was created at 334618b. Row-window reconstructions overlap that newer work; new density criteria and focal/source results retain their separate scopes. This snapshot is being prepared for an expected-head non-force commit. The fixed deadline remains 23:32:15Z. Research continues.
+
+Confirmed milestone push:64e148355540082a9a59cdc8975a87869bdc29a4, tree4dc42cf08f51c1224d9e0b048d5528f47076662e, branch research/continuation-2026-10-28b. Non-force expected-head update succeeded at 2026-10-28T16:16:50.573842+00:00. This line is saved locally for the next commit; work continues.
+
+## Second active milestone prepared at 2026-10-28T16:52:33.730839+00:00
+
+Audited combined angular-plus-Hilbert window theorem, Gram closure, small-increment selection, local density-patch exclusion, finite-crossing consequence and fixed-sparse focal limit. Balanced-matrix coefficient and actual-law scope obstructions are preserved with their current audit status. Exact target rechecked unchanged. Branch head checked as 64e148355540082a9a59cdc8975a87869bdc29a4; next update will preserve its complete base tree. Research continues; deadline unchanged.
