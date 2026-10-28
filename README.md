@@ -13,8 +13,9 @@ verbatim in [checkpoint.md](checkpoint.md).
 - [Checkpoint](checkpoint.md): exact target, precise progress and open obligations.
 - [Source/hash index](SUMMARY.md): supporting proofs and scoped reconstructions.
 - [Research procedure](mathematical_research_goal.md).
-- [Execution record](execution_window_20261027_8h_a.md): fixed window,
-  27 October 2026, 12:12:52--20:12:52 UTC; orientation included.
+- [Active execution record](execution_window_20261028_8h_a.md): new fixed window,
+  28 October 2026, 09:07:34–17:07:34 UTC; orientation included.
+  The [previous window](execution_window_20261027_8h_a.md) remains closed.
 - [Inherited checkpoint](checkpoint_before_20261027a.md): earlier evidence preserved.
 
 ## Conversation synthesis incorporated on 28 October
@@ -121,3 +122,4 @@ decision. The exact missing parts and parked status are recorded in the archive
 status.
 Supporting proofs remain intact. Separate LLM reviews provide scrutiny,
 not formal verification.
+

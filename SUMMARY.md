@@ -63,3 +63,18 @@ SOURCE_HASH: babe77a9ad3b16159c8185a26e25708ba7537578
 SUMMARY: Preservation audit of conversation files, transfer packets, logs and numerical artifacts. No mathematical content was missing. This commit incorporates 106 omitted numerical pieces, bringing the archive to 143/167 parts; all 13 original outputs restore exactly from the complete local archive. Newer merged work and the exact target are preserved.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The user declined further binary archive uploads on 28 October. Leave the remaining 24 pieces (0115–0123 and 0152–0166) unuploaded; this transfer is parked with no automatic retry or renewed approval request. Per-file and provenance evidence is preserved in recovery_20261028. The mathematical target remains unresolved.
 READ_NEXT: recovery_audit_20261028.md; numeric_archive_upload_status_20261027a.md.
+
+
+## New research window — 28 October 2026
+
+FILE: checkpoint.md
+SOURCE_HASH: 686a72377d58748d01d993820e7cf7682e6dab91
+SUMMARY: ACTIVE continuation record with byte-exact target, fixed eight-hour window, inherited frontier and precise unpaid obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact unrestricted target unresolved; current work is not a complete proof.
+READ_NEXT: checkpoint.md, Active mathematical obligations and workers.
+
+FILE: execution_window_20261028_8h_a.md
+SOURCE_HASH: b4096e3b7d7d5e44e79850afd2c0468ba66a2026
+SUMMARY: Observed start 09:07:34Z and fixed deadline 17:07:34Z on 28 October 2026; honest execution capabilities and preservation record.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact unrestricted target unresolved; current work is not a complete proof.
+READ_NEXT: checkpoint.md, Active mathematical obligations and workers.
