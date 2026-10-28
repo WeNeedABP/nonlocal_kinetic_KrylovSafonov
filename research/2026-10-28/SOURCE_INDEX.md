@@ -22,7 +22,7 @@ The final integration review corrected an audit-summary sentence: fixed-carrier 
 
 The [manifest](manifest.json) contains file sizes, Git blob SHA-1 values, SHA-256 values, categories, and original-conversation hashes. It excludes itself and this index from its file list to avoid self-reference.
 
-Manifest Git blob: `a112eb2385f272dc710664131ee7d6d49011ea1e`; SHA-256: `9f540ad684c23076eb93a01c2279c4c9267bb694a56321f90c541f20930e9e90`.
+Manifest Git blob: `34107431f30b6854bcb3205e69b1bdf15cd0fc51`; SHA-256: `6320fedaef482dcde0a0eb47923b71271e836073ecf190cb4edf73b14dc50bf3`.
 
 ## Exact file versions
 
@@ -59,8 +59,8 @@ Manifest Git blob: `a112eb2385f272dc710664131ee7d6d49011ea1e`; SHA-256: `9f540ad
 | [research/2026-10-28/manuscripts/all_order_kinetic_compactness.tex](manuscripts/all_order_kinetic_compactness.tex) | 113753 | `de4537743958d9bcd5c4b2971a7469c1bfc03243` |
 | [research/2026-10-28/manuscripts/beyond_near_local_kinetic_regularity.pdf](manuscripts/beyond_near_local_kinetic_regularity.pdf) | 537008 | `c7e21b1852401c4e87d16fc4916d7e09c1d58d1d` |
 | [research/2026-10-28/manuscripts/beyond_near_local_kinetic_regularity.tex](manuscripts/beyond_near_local_kinetic_regularity.tex) | 113665 | `54ffad8c9ccda1dc2a578d6cd6700fd2942367fe` |
-| [research/2026-10-28/manuscripts/infinite_radial_fields_kinetic_regularity.pdf](manuscripts/infinite_radial_fields_kinetic_regularity.pdf) | 369625 | `adf64c35492af3d273cc17b8002424428ab59f50` |
-| [research/2026-10-28/manuscripts/infinite_radial_fields_kinetic_regularity.tex](manuscripts/infinite_radial_fields_kinetic_regularity.tex) | 43324 | `6e7b3f4d3a4fdefaa56700030e6474c7bbcdfc49` |
+| [research/2026-10-28/manuscripts/infinite_radial_fields_kinetic_regularity.pdf](manuscripts/infinite_radial_fields_kinetic_regularity.pdf) | 369648 | `85953e382ed8ee7c0a48434117a92f24952f1b16` |
+| [research/2026-10-28/manuscripts/infinite_radial_fields_kinetic_regularity.tex](manuscripts/infinite_radial_fields_kinetic_regularity.tex) | 43360 | `edf17f30cc57aa7104a65f9e30bb0e3fe19c5dc0` |
 | [research/2026-10-28/manuscripts/near_local_kinetic_regularity.pdf](manuscripts/near_local_kinetic_regularity.pdf) | 483003 | `27f8338e95f407d94dedcd912dc55479b2053af5` |
 | [research/2026-10-28/manuscripts/near_local_kinetic_regularity.tex](manuscripts/near_local_kinetic_regularity.tex) | 76901 | `621639d6efa003c342f5ef6207654057561c1ab9` |
 | [research/2026-10-28/manuscripts/nonperturbative_all_order_kinetic_regularity.pdf](manuscripts/nonperturbative_all_order_kinetic_regularity.pdf) | 416886 | `3ae80c942ebf4ca1d9a7b950aa6678133dc5300c` |

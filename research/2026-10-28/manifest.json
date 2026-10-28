@@ -2,7 +2,8 @@
   "schema_version": 1,
   "integration_date": "2026-10-28",
   "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
-  "branch": "main",
+  "target_branch": "main",
+  "publication_branch": "research/conversation-synthesis-2026-10-28",
   "base_commit": "8a13ae54de19358f105aa1e4070f6c9af8f3ab6e",
   "base_tree": "819ff2a2ffd836533d9201cf93e0a59fe1c648ce",
   "latest_manuscript_source_commit": "055480d0f65a62d408e1dc4648bffb9277e7092a",
@@ -426,9 +427,9 @@
     },
     {
       "path": "research/2026-10-28/manuscripts/infinite_radial_fields_kinetic_regularity.pdf",
-      "bytes": 369625,
-      "git_blob_sha1": "adf64c35492af3d273cc17b8002424428ab59f50",
-      "sha256": "55a3b9c9ed4771a543daa4c56e99f81e716c46af6e9de2e627f3b10ae8211c7f",
+      "bytes": 369648,
+      "git_blob_sha1": "85953e382ed8ee7c0a48434117a92f24952f1b16",
+      "sha256": "1f6846905473692cb04dd478a7a5ecead5cc962cd7bf45da0d191279726d025e",
       "operation": "add",
       "category": "manuscript",
       "conversation_source": {
@@ -442,9 +443,9 @@
     },
     {
       "path": "research/2026-10-28/manuscripts/infinite_radial_fields_kinetic_regularity.tex",
-      "bytes": 43324,
-      "git_blob_sha1": "6e7b3f4d3a4fdefaa56700030e6474c7bbcdfc49",
-      "sha256": "3f071fb4286e2f2dbafd052aafafb7ae742cceb9884832a3ca73a8bd1d867280",
+      "bytes": 43360,
+      "git_blob_sha1": "edf17f30cc57aa7104a65f9e30bb0e3fe19c5dc0",
+      "sha256": "42ebb4b6a224bc314def7cfdf33933a8a93d603bfe4af1686a01cf1c546a7966",
       "operation": "add",
       "category": "manuscript",
       "conversation_source": {
