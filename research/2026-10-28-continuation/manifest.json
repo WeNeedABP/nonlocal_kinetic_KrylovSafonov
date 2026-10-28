@@ -1,0 +1,218 @@
+{
+  "snapshot_utc": "2026-10-28T16:15:40.962436+00:00",
+  "branch": "research/continuation-2026-10-28b",
+  "base_commit": "334618b78943dc99502a3a640645c4ce9b95ac32",
+  "target": "UNRESOLVED",
+  "files": [
+    {
+      "path": "research/2026-10-28-continuation/README.md",
+      "git_blob": "cc7cc5a8650d972aaf92496ec56c0a6547b51545",
+      "bytes": 2963,
+      "title": "Continuation b \u2014 28 October 2026",
+      "status": "Status and exact review scope are stated in this source and its referenced audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/counter_approximate_focus_debt.md",
+      "git_blob": "b0981e20c00842fd1f3b58c7cf67a2cce09d4426",
+      "bytes": 10021,
+      "title": "Dense approximate focal resets must pay a nonvanishing actual drift or noise budget",
+      "status": "Status: auxiliary theorem; independent reconstruction requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/counter_approximate_focus_debt_root_audit.md",
+      "git_blob": "176aace523b7d9cdacd8bae2efb2d7a89a2fbda8",
+      "bytes": 3730,
+      "title": "Root reconstruction of the approximate focal-reset obstruction",
+      "status": "VERDICT: NO_GAP_FOUND in the stated auxiliary theorem."
+    },
+    {
+      "path": "research/2026-10-28-continuation/counter_bv_focal_rigidity.md",
+      "git_blob": "775a04e4550b65c10e010bb23cd901c08bf592b7",
+      "bytes": 10576,
+      "title": "Bounded-variation focal clocks cannot create an all-time spatial carrier",
+      "status": "Status: auxiliary proof; separate reconstruction requested. This rules out a"
+    },
+    {
+      "path": "research/2026-10-28-continuation/counter_bv_focal_rigidity_audit.md",
+      "git_blob": "d915932c4a6981316047efd3995bd7b31cbae3f6",
+      "bytes": 13254,
+      "title": "Independent audit: BV focal rigidity",
+      "status": "Status and exact review scope are stated in this source and its referenced audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/counter_sparse_focal_refinement_limit.md",
+      "git_blob": "553e52cf552fd509c455ee812d2e5f63303f319e",
+      "bytes": 10702,
+      "title": "Dense focal refinement of a fixed asymptotically sparse kernel loses spatial segregation",
+      "status": "Status: auxiliary theorem; separate reconstruction requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/counter_sparse_focal_refinement_limit_audit.md",
+      "git_blob": "78b8f1502a9c86cc7d76fcf58c6655e42696a5db",
+      "bytes": 8040,
+      "title": "Independent audit of the sparse focal refinement limit",
+      "status": "VERDICT: NO_GAP_FOUND within the stated fixed-mask and actual-law hypotheses."
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_cross_tag_density_criterion.md",
+      "git_blob": "90033a4b303c54c1bbe57402d87ad03a014d4812",
+      "bytes": 8419,
+      "title": "A cross-tag CDF criterion using mass densities alone",
+      "status": "Status: complete auxiliary candidate, awaiting a separate audit. The unrestricted"
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_cross_tag_density_criterion_audit.md",
+      "git_blob": "0a5bd12faf3cf5d9fcf5e5845586f26de68267f6",
+      "bytes": 5707,
+      "title": "Scoped reconstruction of the cross-tag CDF criterion",
+      "status": "VERDICT: NO_GAP_FOUND within the candidate's explicit hypotheses."
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_full_jump_density_criterion.md",
+      "git_blob": "833ca80b1acf4c14853f2a458fd5cce83cdc6aab",
+      "bytes": 4974,
+      "title": "The mass-density criterion applies directly to full jump laws",
+      "status": "Status: auxiliary candidate; separate audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_full_jump_density_criterion_audit.md",
+      "git_blob": "9eb8b5fa6b5b53990cdb4470e127fd9721ca0371",
+      "bytes": 4000,
+      "title": "Scoped audit of the no-moment full-jump density criterion",
+      "status": "VERDICT: NO_GAP_FOUND within the stated abstract hypotheses."
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_sharp_pair_finite_crossings.md",
+      "git_blob": "139bace0481dccc02c119bf866fb999184969295",
+      "bytes": 6401,
+      "title": "Sharp limiting labels have finite transverse pair crossings",
+      "status": "Status: auxiliary candidate; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_global_budget_label_rigidity.md",
+      "git_blob": "f18492da89be9258408d089995d243a0f6e579d7",
+      "bytes": 8481,
+      "title": "Global row square budgets exclude an immutable spatial label",
+      "status": "Status: written auxiliary candidate; separate reconstruction requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_global_budget_label_rigidity_audit.md",
+      "git_blob": "84049fabd2ba9bed1ede8d5019134cbb1b4e1c53",
+      "bytes": 13247,
+      "title": "Independent scoped audit of global-row label rigidity",
+      "status": "Status and exact review scope are stated in this source and its referenced audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_hilbert_gram_control_compactness.md",
+      "git_blob": "cbcdf033115b2586ff5dcbc538f6e91dce345e4e",
+      "bytes": 10059,
+      "title": "Compactness of Hilbert increment factors through deterministic Gram controls",
+      "status": "Status: complete auxiliary candidate; separate reconstruction requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_hilbert_sliding_window_holder.md",
+      "git_blob": "7f8df955679eb86e06161880e0e2be58d8e72ea1",
+      "bytes": 11350,
+      "title": "Holder regularity from window-local Hilbert approximation and a row square budget",
+      "status": "Status: complete proper-class theorem candidate; full interface audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_original_classical_martingale_realization.md",
+      "git_blob": "e1d7c45d9de47a7899638bd64c6e40d005e209c3",
+      "bytes": 13073,
+      "title": "Realizing a sharp limit through its original classical coefficients",
+      "status": "Status: written auxiliary candidate; separate reconstruction requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_original_classical_martingale_realization_audit.md",
+      "git_blob": "f7ad1f8e86a88a030fe341b11f0ef1820de9faac",
+      "bytes": 12344,
+      "title": "Independent audit of original-classical row-preserving realization",
+      "status": "Status and exact review scope are stated in this source and its referenced audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_sliding_window_holder_theorem.md",
+      "git_blob": "9b9bbf3c8db64aa5099f63b8de36b37dce48b4f7",
+      "bytes": 9774,
+      "title": "Holder regularity under a sliding logarithmic square budget in each coefficient row",
+      "status": "Status: complete proper-class theorem candidate; whole-chain audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_sliding_window_holder_theorem_audit.md",
+      "git_blob": "db524d3e1b333f7cc5657d7725692e3b8560366a",
+      "bytes": 7831,
+      "title": "Independent dependency and quantifier audit of the row-window theorem",
+      "status": "Status and exact review scope are stated in this source and its referenced audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_time_dependent_baseline_extension.md",
+      "git_blob": "d7087281645b86ebc513c4982eef328046d62063",
+      "bytes": 8111,
+      "title": "The row-window theorem permits an arbitrary deterministic time-dependent baseline",
+      "status": "Status: complete extension candidate; separate audit requested. This note"
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_time_dependent_baseline_extension_audit.md",
+      "git_blob": "01eb56fb4acfb6c69e9f6373ce55e34975cceeba",
+      "bytes": 11047,
+      "title": "Independent reconstruction of the time-dependent row-baseline extension",
+      "status": "VERDICT: NO_GAP_FOUND in the time-dependent-baseline extension, conditional"
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_window_relaxed_control_compactness.md",
+      "git_blob": "0dfee25cd2776db1ec0aafe0ca448dabf98a2b7b",
+      "bytes": 7430,
+      "title": "Increasing row windows retain a global square budget in actual-law limits",
+      "status": "Status: written auxiliary candidate; separate reconstruction requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_window_relaxed_control_compactness_audit.md",
+      "git_blob": "d9eea434e6ef5cf948a0023168076c657370bcc9",
+      "bytes": 9189,
+      "title": "Independent audit of row-window relaxed-control compactness",
+      "status": "Status and exact review scope are stated in this source and its referenced audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_branching_entropy_layer.md",
+      "git_blob": "839288c098831b3cf7188fa8859eedc91abe36f8",
+      "bytes": 6373,
+      "title": "Exact concentration layer in the finite-jump graph diagnostic",
+      "status": "Status: elementary analytic diagnostic, independently reproducible from the"
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_branching_entropy_layer_audit.md",
+      "git_blob": "c6aa1db39887f9c734c36bc3b24b5e26a06b0984",
+      "bytes": 9232,
+      "title": "Independent audit of the finite-jump entropy layer",
+      "status": "Status and exact review scope are stated in this source and its referenced audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_velocity_resolved_anomaly.md",
+      "git_blob": "1c1074ccb05c9b24736a8fd283602551414c3578",
+      "bytes": 10234,
+      "title": "Velocity-resolved entropy anomalies of a whole Borel kinetic graph",
+      "status": "Status: written auxiliary theorem, awaiting independent reconstruction."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_velocity_resolved_anomaly_audit.md",
+      "git_blob": "4aa86274df26d6b6eb5e0ce5f0933d6a70143d10",
+      "bytes": 11460,
+      "title": "Independent audit of the velocity-resolved source anomaly",
+      "status": "Status and exact review scope are stated in this source and its referenced audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/truncated_baseline_interlacing_density.md",
+      "git_blob": "289c16f3fa2521eea1e591e26979c92315bf116f",
+      "bytes": 5610,
+      "title": "Finite interlacing preserves phase densities for a truncated stable baseline",
+      "status": "Status and exact review scope are stated in this source and its referenced audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/truncated_baseline_interlacing_density_audit.md",
+      "git_blob": "4bd0f4b31b8dbcae0b0f85e07a2ce5e163105d2a",
+      "bytes": 6754,
+      "title": "Independent audit of truncated-baseline interlacing",
+      "status": "Status and exact review scope are stated in this source and its referenced audits."
+    }
+  ]
+}

@@ -101,3 +101,8 @@ READ_NEXT: checkpoint.md.
 ## Active fifth milestone — 28 October, 15:21 UTC
 
 [Fifth root reconstruction](research/2026-10-28-window/root_fifth_results_audit.md) records the [optimized radial-window variance Holder theorem](research/2026-10-28-window/entropy_approximation_radial_window_variance_holder.md), [actual angular control realization](research/2026-10-28-window/original_classical_angular_row_budget_realization.md), and [angular/remainder entropy communication](research/2026-10-28-window/entropy_approximation_angular_remainder_entropy.md), plus separately audited scalar PDE and time-dependent endpoint routes. Arbitrary angular/base dependence is allowed in RWV, but its radial budget is additional. The original unrestricted target, actual crossing-time trace and fixed-horizon current remain open. All source versions and reviews are preserved in the refreshed current-window index.
+
+## Continuation b — new eight-hour window
+
+The isolated branch `research/continuation-2026-10-28b` preserves concurrent main at `334618b`. See [continuation result map](research/2026-10-28-continuation/README.md) and [exact source index](research/2026-10-28-continuation/SOURCE_INDEX.md). The exact target remains unresolved. This continuation adds mass-only full-jump CDF criteria, focal-reset drift/noise obstructions and velocity-resolved source anomalies; row-window proofs overlapping main are retained as independent reconstructions. Active Gram and dense-focus candidates retain their stated status.
+

@@ -1,91 +1,32 @@
 # nonlocal_kinetic_KrylovSafonov
 
-**The exact unrestricted all-order problem remains unresolved.** The target is
-structural Euclidean interior Holder regularity for bounded classical kinetic
-solutions with arbitrary measurable, increment-even, stable-like kernels.
-Increment evenness is not source–receiver symmetry. The complete authoritative
-statement is [launch_message.txt](launch_message.txt), copied verbatim in
-[checkpoint.md](checkpoint.md).
+**The exact unrestricted all-order problem remains unresolved.** The target is structural Euclidean interior Holder regularity for bounded classical kinetic solutions with arbitrary measurable, increment-even stable-like kernels. Increment evenness is not source-receiver symmetry. The complete authoritative statement is [launch_message.txt](launch_message.txt), retained verbatim in [checkpoint.md](checkpoint.md).
 
 ## Read first
 
-- [Checkpoint](checkpoint.md): exact target, established frontier, open obligations.
-- [Source index](SUMMARY.md), [current result map](research/2026-10-28-window/README.md),
-  and [exact current-window hashes](research/2026-10-28-window/SOURCE_INDEX.md).
+- [Checkpoint](checkpoint.md), [source index](SUMMARY.md), and [continuation result map](research/2026-10-28-continuation/README.md).
 - [Research procedure](mathematical_research_goal.md).
-- [Active execution record](execution_window_20261028_8h_a.md): fixed window
-  **28 October 2026, 09:07:34–17:07:34 UTC**, including orientation.
-- [Preserved manuscript collection](research/2026-10-28/README.md) and
-  [frontier reconciliation](research/2026-10-28/FRONTIER.md).
+- [Current execution record](execution_window_20261028_8h_b.md): new fixed window **28 October 2026, 15:32:15–23:32:15 UTC**, orientation included.
+- [Concurrent main milestone](research/2026-10-28-window/root_fifth_results_audit.md) and its [source map](research/2026-10-28-window/README.md).
+
+This continuation uses branch `research/continuation-2026-10-28b`, based on main at `334618b`. Main advanced during the run; all its additions are preserved. Overlapping proofs are identified as independent reconstructions.
 
 ## Strongest established results
 
-The [near-local theorem](near_local_exact_target_corollary_20261026b.md) proves
-the exact target for s sufficiently close to one at fixed d,lambda,Lambda.
-The inherited [small-contrast theorem](small_contrast_holder.md) proves it at
-every order when the contrast is sufficiently small. Their thresholds are
-structural and existential; neither covers arbitrary contrast at every order.
+The [near-local theorem](near_local_exact_target_corollary_20261026b.md) proves the exact target for s sufficiently close to one at fixed structural data. The [small-contrast theorem](small_contrast_holder.md) applies at every order with sufficiently small contrast. The [stationary d=1](stationary_holder.md) and [affine-phase](research/2026-10-28-window/label_rigidity_affine_phase_holder.md) results cover their stated solution subclasses.
 
-The inherited [angular theorem](angular_holder.md) also covers arbitrary
-base and angular dependence when the multiplier is independent of jump radius.
-The [finite-radial and direction-indexed results](research/2026-10-28/RESULTS.md)
-retain their separate coefficient hypotheses and complexity bounds; their
-angular labels are not automatically one bounded global Hilbert label.
+The [optimized radial-window theorem](research/2026-10-28-window/entropy_approximation_radial_window_variance_holder.md) adds a fixed per-row radial-variance budget on every sufficiently long logarithmic window; angular roughness is unrestricted. The [Hilbert-factor](hilbert_factorization_holder_corollary_20261027a.md) and [square-Dini](research/2026-10-28-window/entropy_approximation_square_dini_holder.md) theorems add their respective norms. None of these extra bounds follows from general ellipticity.
 
-The [Hilbert-factor theorem](hilbert_factorization_holder_corollary_20261027a.md)
-and [square-Dini extension](research/2026-10-28-window/entropy_approximation_square_dini_holder.md)
-prove all-order estimates with additional factor/remainder norms. The strongest new
-[audited radial-variance theorem](research/2026-10-28-window/entropy_approximation_radial_window_variance_holder.md)
-requires a bounded total radial variance on every sufficiently long logarithmic
-window, after subtracting that window's direction-wise mean. Base and angular
-dependence remain arbitrary; the mean may vary with base, direction and window,
-and total variance over all scales may be infinite. It includes sparse infinite
-rough bands. The [original-classical realization](research/2026-10-28-window/original_classical_angular_row_budget_realization.md)
-and [angular-plus-remainder entropy](research/2026-10-28-window/entropy_approximation_angular_remainder_entropy.md)
-retain the actual controls and law. Independent fixed-exponent PDE routes also
-cover scalar row classes and [time-dependent envelopes](research/2026-10-28-window/reset_trace_time_dependent_sliding_log_square_holder.md).
-None supplies the missing radial-variance bound for unrestricted kernels.
+This continuation independently reconstructs [row-window regularity](research/2026-10-28-continuation/row_sliding_window_holder_theorem.md), including an [arbitrary deterministic-time baseline](research/2026-10-28-continuation/row_time_dependent_baseline_extension.md). Its [original-classical realization](research/2026-10-28-continuation/row_original_classical_martingale_realization.md) preserves the control class without constrained viscosity smoothing. Exact review scopes are in the accompanying audits.
 
-The inherited [stationary d=1 theorem](stationary_holder.md) and the new
-[affine-phase theorem](research/2026-10-28-window/label_rigidity_affine_phase_holder.md)
-cover all orders and arbitrary contrast for their stated solution subclasses.
-The latter treats f=F(a t+b.x,v) in every velocity dimension, uniformly in a,b.
+## Current bottleneck and new progress
 
-[Two-sided classical approximation](two_sided_classical_viscosity_approximation_20261027a.md)
-gives the viscosity/Liouville interface and openness of good parameters.
-No closedness or nondegeneration at a lower-order endpoint is proved.
-The [fifth root reconstruction](research/2026-10-28-window/root_fifth_results_audit.md)
-records exact review scope; separate audit files accompany the main results.
+[LSP](limiting_spatial_label_partition_20261027a.md) turns target failure into one actual stable kinetic law with a nontrivial immutable binary tag readable from position at almost every physical time. Excluding an arbitrary Borel tag remains open.
 
-## Bottleneck and next concrete action
+The new [cross-tag CDF criterion](research/2026-10-28-continuation/rank_full_jump_density_criterion.md) excludes it in d=1 under dual tagged MASS-density bounds; whole spatial rho in L2_loc suffices. It needs no current-density bound or velocity moments. The required mass integrability is unproved. The new [focal-reset obstruction](research/2026-10-28-continuation/counter_approximate_focus_debt.md) shows that small focal noise activity cannot coexist with vanishing actual drift/reset variation. The [velocity-resolved anomaly](research/2026-10-28-continuation/source_velocity_resolved_anomaly.md) isolates an unpaid source concentration under a hypothetical whole velocity graph.
 
-The [all-time label reduction](limiting_spatial_label_partition_20261027a.md)
-turns target failure into one actual stable kinetic law carrying an immutable
-nontrivial tag I=chi(t,X_t) for almost every physical time, with the same
-coefficient for both tags. Excluding this arbitrary Borel label remains open.
-The new [CDF-rank theorem](research/2026-10-28-window/label_rigidity_cdf_binary_label_exclusion.md)
-excludes it in d=1 if the WHOLE mass and momentum densities are locally L2.
-That integrability is not established. The next action is to obtain a rank
-trace or conditional crossing-time bound from actual stable production,
-retaining the physical-time label and evolved coefficients.
+Next: audit the active Hilbert/Gram extension, then test actual stable production against the mass-density and conditional crossing-time obligations. Retain [SCL's special sharp-profile structure](research/2026-10-28-window/sharp_profile_conditional_logarithmic_separation.md). Fixed-time smoothing, averaged covariance, Fourier decay and finite crossing counts do not supply the missing trace.
 
-The row-wise compactness argument is now proved in its stated class. In parallel,
-test whether the full-class semiconcave cutoff can retain structural hitting
-constants as its envelope is removed; the present certificate degenerates. The general [reset trace criterion](fast_reset_trace_resolution_criterion_20261027a.md)
-and [fixed-horizon mixed current](finite_scale_mixed_current_reduction_20261027a.md)
-remain precise alternative obligations. The improved posterior entropy budget
-still has a power-scale transport loss; it does not close either route.
+## Preservation
 
-## Failed shortcuts and preservation
-
-[Endpoint segregation](research/2026-10-28-window/entropy_approximation_kinetic_endpoint_segregation.md)
-refutes generic fixed-time spatial smoothing; its constructed laws have
-[positive preterminal densities](research/2026-10-28-window/label_rigidity_kes_preterminal_density.md)
-and do not give an all-time classifier. The [free-law obstruction](research/2026-10-28-window/sublinear_observed_coercivity_free_law_obstruction.md)
-refutes closure from averaged covariance alone. Actual shell-response estimates
-exclude sufficiently adaptively separated constructions, but changing old
-coefficient heads and arbitrary Borel velocity identification remain material.
-
-Supporting proofs and historical indexes are preserved. The user-declined
-24 binary archive pieces remain [parked](numeric_archive_upload_status_20261027a.md),
-with no retry. Reviews are written mathematical scrutiny, not formal verification.
+Supporting proofs and historical indexes remain intact. The user-declined 24 binary archive pieces remain [parked](numeric_archive_upload_status_20261027a.md), with no retry. Written audits are mathematical scrutiny, not formal verification.
