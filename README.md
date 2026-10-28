@@ -17,6 +17,24 @@ verbatim in [checkpoint.md](checkpoint.md).
   27 October 2026, 12:12:52--20:12:52 UTC; orientation included.
 - [Inherited checkpoint](checkpoint_before_20261027a.md): earlier evidence preserved.
 
+## Conversation synthesis incorporated on 28 October
+
+The [proof synthesis](research/2026-10-28/README.md) preserves five complete
+manuscripts (123 pages), their standalone TeX sources, seventeen scoped internal
+reviews, and supplementary derivations. The [result map](research/2026-10-28/RESULTS.md)
+records near-local extensions and the finite-radial and direction-indexed
+Hilbert subclasses without silently identifying their hypotheses.
+
+The [compactness manuscript](research/2026-10-28/manuscripts/all_order_kinetic_compactness.pdf)
+adds full stopped jump-energy identities, sharp localized original-jump renewal
+bounds, convergence against fixed Borel carriers, and a separate nonkinetic
+common-generator segregation example. The [audit](research/2026-10-28/AUDIT.md)
+records exact constants, exit/source conventions, and review scope. The
+[frontier reconciliation](research/2026-10-28/FRONTIER.md) preserves the newer
+TVA/Hilbert closures and critical Gaussian-observed overlap below. Fixed-law
+young-age trace, changing-reset-law prediction, the macroscopic mixed current,
+and the unrestricted all-order target remain unresolved.
+
 ## Strongest established results
 
 The [near-local theorem](near_local_exact_target_corollary_20261026b.md)

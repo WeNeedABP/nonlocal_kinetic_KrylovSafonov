@@ -1,0 +1,1042 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=25mm,headheight=14pt]{geometry}
+\usepackage{microtype,booktabs,array,enumitem,xcolor}
+\usepackage{hyperref,fancyhdr}
+\pdfmapfile{=lm.map}
+\pdfmapfile{+symbols.map}
+\pdfmapfile{+euler.map}
+\definecolor{ink}{HTML}{172D43}
+\definecolor{linkblue}{HTML}{214F76}
+\hypersetup{colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue,
+pdftitle={Nonperturbative kinetic regularity with infinitely many radial fields},
+pdfsubject={A shared quadratic coefficient budget, all-order Holder estimates, and the remaining projected occupation problem}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textsc{Nonperturbative kinetic regularity}}
+\fancyhead[R]{\small Infinitely many radial fields}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{2em}
+\setlist{itemsep=3pt,topsep=5pt}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\mathscr}[1]{\mathcal{#1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\T}{\mathcal T}
+\newcommand{\PV}{\operatorname{P.V.}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\TV}{\operatorname{TV}}
+\newcommand{\repo}[2]{\href{https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/blob/6612122f04d0fb6c9613e2093ce3c4e904ce10ac/#1}{#2}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\color{ink}\LARGE\bfseries Nonperturbative kinetic regularity\\[4pt]
+with infinitely many radial fields\par}
+\vspace{10pt}
+{\large A shared quadratic coefficient budget\\[3pt]
+and the remaining projected occupation problem\par}
+\vspace{9pt}
+{\small Research continuation\\27 October 2026\par}
+\end{center}
+\begin{abstract}
+We continue the all-order regularity program for kinetic equations with
+merely measurable, increment-even, stable-comparable jump kernels.
+The original unrestricted problem remains open in this proof chain.
+The new result removes the finite-number-of-radial-fields restriction
+from the preceding nonperturbative theorem, replacing it by a bounded
+quadratic coefficient budget.
+
+The kernel may have an arbitrary measurable time-dependent radial
+background.  Its dependence on position and velocity is represented
+through a bounded label in a separable Hilbert space and a uniformly
+bounded family of radial profiles.  There may be infinitely many
+independent coordinates.  The proof extends the integrated posterior
+variance estimate to Hilbert-valued labels and controls the entire
+physical coefficient error with one variance bound.  Explicit cutoff
+processes then yield the original classical interior H\"older estimate
+for every fixed fractional order, with arbitrary ellipticity contrast.
+
+A particularly concrete consequence permits countably many possible
+radial bands, with at most a fixed number of full-amplitude defects
+active at each base point.  The active bands may change arbitrarily
+with time, position, velocity, and jump direction.  The constants do
+not depend on how many different bands occur globally.  A shared-profile
+Bellman--Isaacs consequence follows by measurable finite selection.
+
+We also prove that independent full-amplitude radial fields force the
+quadratic budget to diverge.  Thus this argument cannot silently supply
+the unrestricted theorem.  The remaining promising target is uniform
+occupation after projection onto time and position, with no coefficient
+budget.  We state precisely what that target requires and distinguish
+it from stronger forward estimates that already have counterexamples.
+\end{abstract}
+\paragraph{Status and use of earlier work.}
+The new Hilbert-valued calculation, entropy application, classical
+closure, examples, and coefficient lower bound are proved below.
+The constant-reference heat-kernel gradient estimate and the project's
+growth, covering, and tail iteration are explicit inputs.
+Two separate workers reconstructed the new mathematical candidate and
+found no substantive gap in its stated classical scope.  These are
+internal mathematical reviews, not external peer review or formal
+verification.  No claim of literature priority or a solution of the
+unrestricted conjecture is made.
+\clearpage
+\begingroup\small\setcounter{tocdepth}{1}\setlength{\parskip}{0pt}
+\tableofcontents\endgroup
+\vspace{14pt}
+\noindent\textbf{How to read the continuation.}
+Section~\ref{cont:hilbert-class} states the new theorem.
+Sections~\ref{cont:posterior}--\ref{cont:closure} give its proof.
+Section~\ref{cont:examples} gives useful coefficient classes, including
+the moving-band example.  Section~\ref{cont:budget-limit} proves the
+limit of the new coefficient bound.  The last two sections explain
+exactly how this advances the all-order program and what remains open.
+\clearpage
+
+\section{A shared quadratic budget for infinitely many jump radii}
+\label{cont:hilbert-class}
+
+Put $\sigma=2s\in(0,2)$ and
+$\T=\partial_t+v\cdot\nabla_x$.  The new hypothesis measures how the
+dependence on jump radius varies with the base point.  It does not limit
+the number of radii, require small ellipticity contrast, or impose
+continuity on the coefficient.
+
+Let $H$ be a separable real Hilbert space and write $z=(t,x,v)$.  Assume
+\begin{equation}
+ k(z,r\theta)=\kappa(t,r,\theta)
+       +\langle A(z,\theta),B(t,r,\theta)\rangle_H,
+ \qquad r>0,\quad\theta\in\mathbb S^{d-1},
+ \label{cont:factorization}
+\end{equation}
+where the scalar fields are measurable and the Hilbert-valued fields
+are strongly measurable.  Require
+\begin{equation}
+ \lambda\le\kappa\le\Lambda,\qquad
+ \|A(z,\theta)\|_H\le M,\qquad \|B(t,r,\theta)\|_H\le1,
+ \qquad \lambda\le k\le\Lambda,
+ \label{cont:factor-bounds}
+\end{equation}
+and require $k(z,w)=k(z,-w)$.  The baseline $\kappa$ and radial
+profiles $B$ are independent of $x,v$ but may be arbitrary measurable
+functions of physical time.  No physical-time derivative of either
+field is taken below.
+
+Only the resulting coefficient needs to be even.  If an even-factor
+convention is preferred, choose a measurable representative of each
+antipodal pair on the sphere and evaluate all factors at that
+representative.  Evenness of $k$ preserves the represented kernel and
+all bounds.  The normalization $\|B\|\le1$ merely chooses units; before
+normalization the relevant bound is
+$\sup\|A\|\,\sup\|B\|$.
+
+\begin{theorem}[All orders with a bounded Hilbert coefficient budget]
+\label{thm:cont-hilbert}
+Fix $d\ge1$, $s\in(0,1)$, $0<\lambda\le\Lambda$, and $M<\infty$.
+Set
+\[
+ D=[0,1]\times B_1\times\R^d,
+ \qquad Q=(0,1]\times B_1\times B_1.
+\]
+Suppose
+\[
+ K(t,x,v,v+w)=k(t,x,v,w)|w|^{-d-2s}
+\]
+satisfies \eqref{cont:factorization}--\eqref{cont:factor-bounds} in $Q$.
+Let $f$ be bounded on $D$, locally $C^1$ in $(t,x)$ and $C^2$ in $v$
+in the equation region, with these derivatives continuous on compact
+interior sets.  Suppose $h\in L^\infty(Q)$ and, almost everywhere in $Q$,
+\[
+ \T f=\frac12\int_{\R^d}
+ [f(t,x,v+w)+f(t,x,v-w)-2f(t,x,v)]
+ k(t,x,v,w)|w|^{-d-2s}\,dw+h,
+\]
+then there are $\alpha\in(0,1)$ and $C<\infty$, depending only on
+$d,s,\lambda,\Lambda,M$, such that
+\begin{equation}
+ \|f\|_{C^\alpha((1/2,1)\times B_{1/2}\times B_{1/2})}
+ \le C\bigl(\|f\|_{L^\infty(D)}+\|h\|_{L^\infty(Q)}\bigr).
+ \label{cont:exact-holder}
+\end{equation}
+The norm on the left is Euclidean.  The constants are independent of
+the Hilbert dimension, which may be infinite, and of all oscillation
+scales of the factors.
+\end{theorem}
+
+The proof has two parts.  A vector-valued posterior identity gives
+uniform entropy for actual forward laws.  The explicit cutoff processes
+then turn this into the projected occupation estimate needed by the
+inherited growth and oscillation argument.  That second step uses the
+actual coefficient and does not require an extremal selector to
+preserve \eqref{cont:factorization}.
+
+\section{The dimension-free posterior estimate}
+\label{cont:posterior}
+
+We reconstruct the scalar mechanism in \cite[AE4]{AE} in a form that
+keeps track of its vector-valued scope.  Let
+$\nu(dw)=|w|^{-d-\sigma}dw$, let $L_rw=(-rw,w)$, and let $A_r$ be the
+symmetric generator with increments $L_rw$ and intensity $\nu$.
+Its symbol is $-\psi_r(\xi,\eta)=-c_{d,\sigma}|\eta-r\xi|^\sigma$.
+Put $c=\lambda/2$ and, for $h>0$, define
+\begin{equation}
+ \widehat S_h=e^{-\Phi_h},\qquad
+ \Phi_h=c\int_0^h(1-r/h)\psi_r\,dr,
+ \qquad
+ M_h=\frac ch\int_0^h A_r\,dr,
+ \qquad
+ B_h=\frac c{h^2}\int_0^h rA_r\,dr.
+ \label{cont:smoother}
+\end{equation}
+Here $B_h$ is a jump generator, distinct from the radial vector $B$ in
+\eqref{cont:factorization}.  Then
+$\partial_hS_h=B_hS_h$, and the positive L\'evy measures satisfy
+$\nu_{B_h}\le\nu_{M_h}$.
+
+The density $g_h$ of $S_h$ is smooth, strictly positive, and has
+integrable derivatives.  Fourier inversion and kinetic scaling give
+\begin{equation}
+ \|g_h\|_\infty\le C h^{-d(1+2/\sigma)}.
+ \label{cont:smoother-size}
+\end{equation}
+Indeed its exponent dominates a positive constant times
+$h(|\eta|^\sigma+h^\sigma|\xi|^\sigma)$.
+Splitting the L\'evy measure into bounded and large jumps proves the
+derivative $L^1$ bounds: the bounded-jump component has a Schwartz
+density, and the remaining component is a probability convolution.
+
+We also need the global vertical ratio bound
+\begin{equation}
+ g_h(y+(0,u))\le e^{C|u|h^{-1/\sigma}}g_h(y).
+ \label{cont:ratio}
+\end{equation}
+The exponent $\Phi_h$ contains
+$(c/2)\int_0^{h/2}\psi_rdr$, with a nonnegative remaining L\'evy
+exponent.  This extracted law is a reflected constant kinetic stable
+law.  The logarithmic velocity-gradient estimate in
+\cite[Theorem~1.1 and Remark~1.3]{HZ} gives
+$|\nabla_vk_h|\le Ch^{-1/\sigma}k_h$ for its density.
+Convolution with the remaining probability preserves this inequality.
+Integrating it along a vertical segment proves \eqref{cont:ratio}.
+The same bound holds for $p_h=S_h\mu$, for every probability prior
+$\mu$.  Only the constant isotropic reference law is used from
+\cite{HZ}.
+
+For a nonnegative density $p$ and an $H$-valued function $b$ define
+\[
+ F_J(p,b)=\iint p(y)\|b(y+\ell)-b(y)\|_H^2\nu_J(d\ell)\,dy
+\]
+and
+\[
+ N_\theta(p,b)=\int_0^\infty\int
+ \min\{p(y),p(y+(0,r\theta))\}
+ \|b(y+(0,r\theta))-b(y)\|_H^2
+ \,dy\,\frac{dr}{r^{1+\sigma}}.
+\]
+
+\begin{lemma}[A bounded label pays for all auxiliary scales]
+\label{lem:cont-vector}
+Let $\mu$ be a probability measure on $\R^{2d}$ and let $a$ be a
+strongly measurable $H$-valued label with $\|a\|_H\le M$.  Set
+\[
+ p_h=S_h\mu,\qquad q_h=S_h(a\mu),\qquad
+ b_h=q_h/p_h,
+ \qquad R_h=\int p_h\|b_h\|_H^2.
+\]
+Then, uniformly in $\theta$,
+\begin{equation}
+ \int_0^1N_\theta(p_h,b_h)\,dh
+ \le C(d,\sigma,\lambda)M^2.
+ \label{cont:vector-energy}
+\end{equation}
+The label and prior remain fixed throughout the auxiliary evolution.
+\end{lemma}
+
+\begin{proof}
+First let $H=\R^n$.  The posterior variance identity is
+\begin{equation}
+ -\partial_hR_h=F_{B_h}(p_h,b_h),
+ \qquad 0\le R_h\le M^2.
+ \label{cont:vector-variance}
+\end{equation}
+For its integrated version, replace $R_h$ by
+$\int\|q_h\|^2/(p_h+\delta)$, differentiate, and let
+$\delta\downarrow0$.  The regularized dissipation has weight
+$p_h+\delta$ and label $q_h/(p_h+\delta)$.  Endpoint dominated
+convergence and Fatou's lemma give the required inequality.  The
+quadratic identity uses no sign restriction on the coordinates of $a$.
+Crucially, the bound $M^2$ controls the sum of the coordinate variances;
+it is not applied separately to every coordinate.
+
+For short increments $0<r\le h^{1/\sigma}$, average the two-edge
+vertical path
+$r\theta=q+(r\theta-q)$ over $q\in B(r\theta/2,r/8)$.
+The weighted squared triangle inequality gives
+\[
+ \min(p_0,p_2)\|b_2-b_0\|^2
+ \le 2p_0\|b_1-b_0\|^2+2p_2\|b_2-b_1\|^2.
+\]
+After integration in the initial point and reversal of the second
+edge, both increments have lengths between $3r/8$ and $5r/8$.
+Their integrated radial density is bounded by
+\[
+ C\int_{8|q|/5}^{8|q|/3}r^{-d-1-\sigma}dr
+ \le C|q|^{-d-\sigma}.
+\]
+Thus the short directional energy is bounded by an ordinary isotropic
+vertical energy restricted to $|q|\le h^{1/\sigma}$.
+On precisely these increments, \eqref{cont:ratio} converts the
+ordinary endpoint weight to a constant times the endpoint minimum.
+Call the resulting unrestricted isotropic minimum-weight energy $N_0$.
+The two-shear identity
+\[
+ L_0w=L_r(2w)+L_{2r}(-w),\qquad h/4\le r\le h/2,
+\]
+and the same weighted path inequality yield
+$N_0\le2^{\sigma+1}F_{A_r}+2F_{A_{2r}}$.
+Averaging in $r$ gives $N_0\le Cc^{-1}F_{B_h}$.
+The integrated short-jump contribution is therefore at most $CM^2$
+by \eqref{cont:vector-variance}.
+
+Long increments use information loss rather than a density ratio.
+For an independent noise density $q$ let
+$\widetilde p=q*p$ and
+$\widetilde b=q*(pb)/\widetilde p$.  Expansion of the squared Hilbert
+norm gives the exact identity
+\begin{equation}
+ \int p\|b\|^2-\int\widetilde p\|\widetilde b\|^2
+ =\iint p(y)q(w)\|b(y)-\widetilde b(y+w)\|^2\,dy\,dw.
+ \label{cont:vector-observation-id}
+\end{equation}
+Insert the common value $\widetilde b(y+w)$ between $b(y)$ and
+$b(y+u)$, multiply the squared triangle inequality by
+$\min(p(y),p(y+u))\min(q(w),q(w-u))$, and integrate.  In the
+second term change variables to $y'=y+u,w'=w-u$.  The result is
+\begin{equation}
+ \alpha_q(u)D_u(p,b)
+ \le4\left(\int p\|b\|^2-\int\widetilde p\|\widetilde b\|^2\right),
+ \label{cont:vector-observation}
+\end{equation}
+where
+\[
+ \alpha_q(u)=\int\min(q(w),q(w-u))dw,
+ \qquad
+ D_u(p,b)=\int\min(p(y),p(y+u))\|b(y+u)-b(y)\|^2dy.
+\]
+
+If $\ell>h$, the exponent $\Phi_\ell-\Phi_h$ has nonnegative
+shear weights $cr(1/h-1/\ell)$ on $(0,h)$ and
+$c(1-r/\ell)$ on $(h,\ell)$.  Hence
+$S_\ell=S_h*Q_{h,\ell}$.  For $\ell\ge4h$ its exponent contains
+$(c/2)\int_{\ell/4}^{\ell/2}\psi_rdr$.
+After kinetic scaling, the extracted density is a fixed strictly
+positive continuous density.  A compact-ball lower bound implies
+\[
+ \inf_{|u|\le D\ell^{1/\sigma}}
+ \alpha_{Q_{h,\ell}}((0,u))\ge c_D>0.
+\]
+Convolution with the remaining probability cannot decrease overlap,
+by concavity of the minimum under common averaging.
+
+On $2^jh^{1/\sigma}\le r<2^{j+1}h^{1/\sigma}$ choose
+$\ell_j=4\,2^{j\sigma}h$.
+Using \eqref{cont:vector-observation} and integrating the radial
+weight gives
+\[
+ N_\theta^{\rm long}(p_h,b_h)
+ \le\frac Ch\sum_{j\ge0}2^{-j\sigma}
+       (R_h-R_{4\,2^{j\sigma}h}).
+\]
+For every $a\ge1$, the exact change of variables
+\[
+ \int_\epsilon^1(R_h-R_{ah})\frac{dh}{h}
+ =\int_\epsilon^{a\epsilon}R_h\frac{dh}{h}
+  -\int_1^aR_h\frac{dh}{h}
+ \le M^2\log a
+\]
+and the convergent sum
+$\sum_{j\ge0}2^{-j\sigma}(\log4+j\sigma\log2)$
+bound the long-jump contribution by $CM^2$.
+Nonnegativity permits Tonelli and monotone convergence as
+$\epsilon\downarrow0$.  Auxiliary scales above one are defined in
+\eqref{cont:smoother}; no limiting value of $R_h$ is required.
+
+For a general separable $H$, project the label onto its first $n$
+coordinates in an orthonormal basis.  Its posterior is exactly the
+corresponding projection of $b_h$.  The squared difference norms
+increase to the full squared norm, while the preceding bound is
+independent of $n$.  Monotone convergence proves
+\eqref{cont:vector-energy}.
+\end{proof}
+
+\section{Entropy for the actual coefficient field}
+\label{cont:entropy}
+
+\begin{proposition}[Forward entropy with one shared coefficient budget]
+\label{prop:cont-entropy}
+Every existing narrowly continuous global weak probability law for
+$v\cdot\nabla_x+L_k$, with
+\eqref{cont:factorization}--\eqref{cont:factor-bounds} and arbitrary
+initial probability, has a spacetime density $\rho$ satisfying
+\begin{equation}
+ \int_0^T\int_{\R^{2d}}(1+\rho)\log(1+\rho)\,dx\,dv\,dt
+ \le C(d,\sigma,\lambda,\Lambda)(1+T+TM^2).
+ \label{cont:entropy-bound}
+\end{equation}
+This is an estimate for existing laws, with no existence claim for
+the untruncated measurable kernel.
+\end{proposition}
+
+\begin{proof}
+For a fixed physical time $t$ and angle $\theta$ set
+\[
+ p_h=S_h\mu_t,
+ \qquad b^A_{\theta,h}
+ =\frac{S_h(A(t,\cdot,\theta)\mu_t)}{p_h}.
+\]
+The scalar posterior coefficient at radius $r$, after reserving
+the constant stable floor $c=\lambda/2$, is exactly
+\begin{align}
+ b_{r,\theta,h}
+ &=\frac{S_h((k(t,\cdot,r\theta)-c)\mu_t)}{p_h}\notag\\
+ &=\kappa(t,r,\theta)-c
+       +\langle b^A_{\theta,h},B(t,r,\theta)\rangle_H.
+ \label{cont:coefficient-posterior}
+\end{align}
+It belongs to $[m,\Lambda-c]$, where $m=\lambda/2$.  At any two
+receiving points $y,y'$,
+\begin{equation}
+ |b_{r,\theta,h}(y')-b_{r,\theta,h}(y)|^2
+ \le\|b^A_{\theta,h}(y')-b^A_{\theta,h}(y)\|_H^2.
+ \label{cont:one-budget}
+\end{equation}
+The arbitrary time-radial baseline disappears from the difference.
+This is where the infinitely many radii share one variance budget.
+
+The Fourier commutator
+$\xi\cdot\partial_\eta\Phi_h
+=c\psi_0-(c/h)\int_0^h\psi_rdr$
+gives the exact flowed equation
+\begin{equation}
+ \T p_h=\frac12\int_{\mathbb S^{d-1}}\int_0^\infty
+       \delta^2_{(0,r\theta)}(p_hb_{r,\theta,h})
+       \frac{dr}{r^{1+\sigma}}\,d\theta+M_hp_h.
+ \label{cont:flowed-equation}
+\end{equation}
+Here $p_hb_{r,\theta,h}=S_h((k(t,\cdot,r\theta)-c)\mu_t)$
+is a scalar expression.  At fixed $h>0$, its velocity derivatives of
+orders $0,1,2$ have $L^1$ norms bounded uniformly in $r,\theta$ by
+a structural constant times $\|D_v^jg_h\|_1$.
+Consequently the second differences are $O(r^2)$ in $L^1$ near
+zero, and are bounded in $L^1$ for large $r$.  These are integrable
+against $r^{-1-\sigma}dr$.  Fubini and the generator integral are
+therefore justified without summing generator norms over Hilbert
+coordinates.
+
+Let $\Psi(p)=(1+p)\log(1+p)$,
+$\mathscr H(p)=\int\Psi(p)$, and
+\[
+ E_J(p)=\frac12\iint[p(y+\ell)-p(y)]
+  [\log(1+p(y+\ell))-\log(1+p(y))]\nu_J(d\ell)dy.
+\]
+For scalar $b,b'\ge m$ the pair inequality is
+\begin{equation}
+ (b'p'-bp)\log\frac{1+p'}{1+p}
+ \ge\frac m2(p'-p)\log\frac{1+p'}{1+p}
+       -\frac{\min(p,p')}{2m}|b'-b|^2.
+ \label{cont:scalar-pair}
+\end{equation}
+For example, if $p'\ge p$, expand
+$b'p'-bp=b'(p'-p)+(b'-b)p$ and apply Young's inequality with
+$p^2\log((1+p')/(1+p))/(p'-p)\le p$.
+
+Pair \eqref{cont:flowed-equation} with $\Psi'(p_h)$ and apply
+\eqref{cont:scalar-pair} at each radius.  In view of
+\eqref{cont:one-budget}, the result is
+\begin{equation}
+ \partial_t\mathscr H(p_h)+\frac m2E_{A_0}(p_h)+E_{M_h}(p_h)
+ \le\frac1{4m}\int_{\mathbb S^{d-1}}
+                  N_\theta(p_h,b^A_{\theta,h})\,d\theta.
+ \label{cont:physical-entropy}
+\end{equation}
+The entropy pairing is absolutely integrable at fixed $h$: near zero
+one uses a first difference in $L^1$ and a bounded first difference
+of $\log(1+p_h)$, yielding $O(r^2)$; at large radii one uses mass
+and boundedness of the logarithm.  The characteristic $L^1$ chain
+rule and compact kinetic cutoffs used in \cite{SE,AE} justify the
+weak commutator and the physical-time entropy derivative without an
+initial velocity moment.  They apply to the scalar integral just
+controlled.  No derivative of $A$, $B$, or $\kappa$ is used.
+
+At each fixed physical time and angle, Lemma~\ref{lem:cont-vector}
+applies to the single label $A(t,\cdot,\theta)$.
+The right side of \eqref{cont:physical-entropy}, integrated over
+$0<h<1$ and the sphere, is at most $CM^2$.
+Moreover
+$-\partial_h\mathscr H(p_h)=E_{B_h}(p_h)\le E_{M_h}(p_h)$.
+Integrating on $(t,h)\in(0,T)\times(\epsilon,1)$ and discarding
+the nonnegative terminal entropy gives
+\[
+ \int_0^T\mathscr H(p_\epsilon(t))dt
+ \le\int_\epsilon^1\mathscr H(p_h(0))dh
+      +\int_0^T\mathscr H(p_1(t))dt+CTM^2.
+\]
+For a probability density bounded by $D$,
+$\mathscr H(p)\le1+\log(1+D)$.
+Equation~\eqref{cont:smoother-size} makes the first term an
+integrable multiple of $1+\log(1/h)$ and bounds the second by $CT$.
+Finally, $g_\epsilon$ is an approximate identity.  Convex lower
+semicontinuity of the superlinear entropy proves absolute continuity
+of $dt\,\mu_t$ and \eqref{cont:entropy-bound}.
+\end{proof}
+
+\section{Closing the classical regularity argument}
+\label{cont:closure}
+
+The full occupation density in Proposition~\ref{prop:cont-entropy}
+does more than control small projected sets: it makes the original
+almost-everywhere differential inequality legitimate along the
+approximating processes.  This replaces the extremal-selection
+argument used for a fixed finite radial partition.
+
+\begin{proof}[Proof of Theorem~\ref{thm:cont-hilbert}]
+Extend the factors outside the equation region by setting $A=0$;
+the extended kernel is then the admissible baseline $\kappa$.
+For $\epsilon>0$ put
+\begin{equation}
+ k_\epsilon(z,r\theta)=
+ \begin{cases}
+ \lambda,&r<\epsilon,\\
+ k(z,r\theta),&r\ge\epsilon.
+ \end{cases}
+ \label{cont:cutoff-kernel}
+\end{equation}
+The factorization persists with
+\[
+ \kappa_\epsilon
+ =\lambda\one_{r<\epsilon}+\kappa\one_{r\ge\epsilon},
+ \qquad B_\epsilon=B\one_{r\ge\epsilon}.
+\]
+Its Hilbert budget is still $M$.
+
+The process with kernel \eqref{cont:cutoff-kernel} has an explicit
+construction.  Use additive symmetric velocity noise with L\'evy
+measure $\lambda\one_{|w|<\epsilon}|w|^{-d-\sigma}dw$.
+Independently propose marks $|w|\ge\epsilon$ with intensity
+$\Lambda|w|^{-d-\sigma}dw$, accepting a proposal at the current
+state with probability $k_\epsilon/\Lambda$.  There are finitely
+many such proposals on bounded time intervals.  Between proposals
+set $dX=Vdt$, or $dX=-Vdt$ for backward characteristics.
+This recursive construction works for Borel coefficient fields,
+has the stated compensator, and admits the conditional restart
+required by the growth argument.  Symmetry gives zero compensation
+drift on each finite annulus.  The stable upper bound gives
+nonexplosion; all actual exit jumps are retained.
+
+Proposition~\ref{prop:cont-entropy} applies to these actual laws,
+uniformly in $\epsilon$ and from every deterministic start.
+In particular the process spends zero expected time in every fixed
+Lebesgue-null subset of time and phase space.  Thus an
+almost-everywhere classical supersolution inequality may be
+integrated in its stopped Dynkin formula.  The deterministic initial
+time contributes zero to the time integral.
+
+For clarity, the projected consequence is immediate.  Let $\tau$
+be exit from the normalized position and velocity balls, and let
+$E$ be a measurable subset of the normalized time-position box.
+For $\vartheta\le1$ and any $a>0$,
+\begin{align}
+ \E\int_0^{\vartheta\wedge\tau}\one_E(t,X_t)dt
+ &\le\int_{(t,x)\in E,\,v\in B_1}\rho(t,x,v)\,dt\,dx\,dv\notag\\
+ &\le a|B_1||E|+
+       \frac{C(1+M^2)}{\log(1+a)}.
+ \label{cont:projected-modulus}
+\end{align}
+Taking the infimum over $a$ gives a structural modulus tending
+to zero with $|E|$, independent of $\epsilon$.
+Time-reflected factors and reflection in $x$ give the same estimate
+for the backward process.
+
+We now check the classical comparison interface.  Clip exterior
+receiving values of the solution to its essential bound.  Interior
+continuity leaves its classical values unchanged; Fubini preserves
+the collision equation at almost every base point.  Normalize and
+consider either nonnegative function
+\[
+ g=1\pm u+H(t+1),\qquad H=\|h_u\|_\infty,
+\]
+on a normalized time interval $[-1,0]$.  Then
+$\T g-L_kg\ge0$ almost everywhere.
+Choose $0\le\chi(v)\le1$ smooth, equal to one on every fixed
+compact comparison region, and supported inside the original
+classical velocity ball.  Set $G=\chi g$.  At comparison centers,
+\[
+ \T G=\T g,\qquad L_kG\le L_kg,
+ \qquad \T G-L_kG\ge0\quad\hbox{almost everywhere}.
+\]
+The collision inequality follows from nonnegativity at every
+receiving velocity.  The cutoff makes $G$ classical at all
+receivers.  On a fixed compact comparison region,
+\begin{equation}
+ |(L_{k_\epsilon}-L_k)G|
+ \le C(d,\sigma)(\Lambda-\lambda)
+       \|D_v^2G\|_{L^\infty(K')}
+       \epsilon^{2-\sigma}
+ =:e_\epsilon\longrightarrow0,
+ \label{cont:generator-error}
+\end{equation}
+where $K'$ contains the small-increment receivers.
+Hence $G+e_\epsilon(t+1)$ is a nonnegative supersolution in the
+stopped Dynkin sense for the explicit cutoff process.  Precisely,
+apply the classical jump It\^o formula and integrate the
+almost-everywhere inequality against its actual occupation density.
+Localize inside the comparison region; boundedness and the local
+second-derivative estimate justify the compensated small jumps,
+while large jumps have finite rate.  Nonnegative receiving values
+are retained on velocity exits.
+
+The established projected-hitting, accessibility, and covering
+argument \cite[PH1--PH2]{PH}, \cite[CB2--CB6]{CB} now applies.
+Its inputs are the projected modulus, conditional restart,
+open-box accessibility, and stopped supersolution comparison.
+Accessibility follows from the original lower and upper kernel
+bounds, as proved in CB2, and does not use regularity of the
+factorization.  It gives a half-measure growth estimate for
+$G+e_\epsilon(t+1)$ with constants independent of $\epsilon$.
+Since $\chi=1$ on the early and late comparison cylinders, passing
+to the limit $\epsilon\downarrow0$ yields that estimate for $g$.
+Applying it to both signs gives a fixed oscillation decrement for
+the normalized solution.  The derivative norm in
+\eqref{cont:generator-error} is used only in this limit and does
+not enter the resulting constants.
+
+The kinetic tail iteration of \cite[NB2]{NB} then gives the interior
+kinetic H\"older estimate.  The class is preserved at every
+iteration: compose $A$ with the kinetic change of base coordinates
+and replace $\kappa(t,r,\theta),B(t,r,\theta)$ by their time and
+radius dilates.  All Hilbert and ellipticity bounds are unchanged.
+The usual interior conversion to Euclidean distance proves
+\eqref{cont:exact-holder}.
+\end{proof}
+
+\section{What the new class contains}
+\label{cont:examples}
+
+\subsection{Arbitrary radial mixtures of finitely many rough fields}
+
+Let $q_j(t,r,\theta)\ge0$, $\sum_{j=1}^Nq_j=1$, and
+$\lambda\le a_j(z,\theta)\le\Lambda$.  For
+\[
+ k(z,r\theta)=\sum_{j=1}^Nq_j(t,r,\theta)a_j(z,\theta)
+\]
+take $\kappa=(\lambda+\Lambda)/2$,
+$A=(a_j-\kappa)_{j=1}^N$, and $B=(q_j)_{j=1}^N$.
+Then $\|B\|_2\le1$ and
+$M\le\sqrt N(\Lambda-\lambda)/2$.
+The weights need not be indicators.  They may vary measurably with
+time, radius, and direction, so this already extends a fixed finite
+radial partition.
+
+\subsection{Infinitely many fields with a pointwise square budget}
+
+Let $I_j$, $j\ge1$, be any countable measurable partition of
+$(0,\infty)$ and suppose
+\[
+ k(z,r\theta)=a_j(z,\theta)\quad(r\in I_j),\qquad
+ \sup_{z,\theta}\sum_{j\ge1}
+ |a_j(z,\theta)-\kappa_j(t,\theta)|^2\le M^2,
+\]
+where $\lambda\le a_j,\kappa_j\le\Lambda$.
+Take $H=\ell^2$, $A=(a_j-\kappa_j)_j$, $B=e_j$ on $I_j$, and
+the corresponding piecewise baseline $\kappa$.
+Theorem~\ref{thm:cont-hilbert} gives an estimate independent of
+the number of radial pieces and their geometry.
+
+One special case is
+$a_j=\kappa_j+\delta_jb_j$, with $|b_j|\le1$ and
+$\sum_j\delta_j^2<\infty$; then
+$M^2\le\sum_j\delta_j^2$.
+The amplitudes need not have a small total square sum.  The fixed
+baseline may remain arbitrarily rough at every radius.
+
+\subsection{Moving sparse defects with full ellipticity contrast}
+
+A stronger example allows full-amplitude defects with no decay.
+At each base point and direction, suppose at most $m$ of the
+coefficients $a_j$ differ from their baselines $\kappa_j$.
+The active indices may vary arbitrarily and measurably with
+$t,x,v,\theta$.  Then
+\[
+ \sum_j|a_j(z,\theta)-\kappa_j(t,\theta)|^2
+ \le m(\Lambda-\lambda)^2.
+\]
+Thus all-order H\"older constants depend on $m$, not on the total
+number of possible radial pieces.  Infinitely many different pieces
+may be active somewhere.  There is no global finite list of active
+fields, no amplitude-decay assumption, and no perturbative smallness.
+Jointly measurable time-dependent partitions $I_j(t)$ are also
+permitted by taking $B(t,r,\theta)=e_j$ on $I_j(t)$.
+
+\subsection{General infinite mixtures}
+
+More generally, a representation
+\[
+ k=\kappa+\sum_{j\ge1}A_j(z,\theta)B_j(t,r,\theta)
+\]
+is admissible whenever
+\[
+ \sup_{z,\theta}\sum_j|A_j(z,\theta)|^2\le M^2,
+ \qquad
+ \sup_{t,r,\theta}\sum_j|B_j(t,r,\theta)|^2\le1,
+\]
+and the resulting coefficient stays within the original ellipticity
+bounds.  Cauchy--Schwarz gives convergence of the series.  Neither
+finite rank nor disjoint radial supports are required.
+
+\subsection{Finite Bellman and Isaacs equations with a shared radial family}
+
+There is also a nonlinear consequence.  Suppose a finite family of
+operators $L_{ij}$ has coefficients
+\[
+ k_{ij}(z,r\theta)=\kappa(t,r,\theta)
+      +\langle A_{ij}(z,\theta),B(t,r,\theta)\rangle_H,
+ \qquad \|A_{ij}\|_H\le M,
+\]
+with the same Hilbert space, baseline, and radial vectors, and with
+the same ellipticity bounds.  Then the conclusion of
+Theorem~\ref{thm:cont-hilbert} holds for bounded classical solutions of
+\[
+ \T f=\max_i\min_j\{L_{ij}f+h_{ij}\},
+\]
+with $\|h\|_\infty$ in \eqref{cont:exact-holder} replaced by
+$\max_{i,j}\|h_{ij}\|_\infty$.  Its constants are independent of
+the number of controls.  Bellman equations are the special cases
+with only a maximum or only a minimum.
+
+Indeed, at each base point choose the first maximizing index and
+then the first minimizing index.  The operator values are
+measurable, so these finite selectors are measurable.
+The selected coefficient has label
+$A(z,\theta)=A_{i(z)j(z)}(z,\theta)$ with $\|A\|\le M$,
+and retains exactly the same $\kappa$ and $B$.
+The equation is therefore an actual linear equation of the class
+already proved, with bounded selected source.
+The shared radial representation is essential: this argument does
+not claim a control-independent bound for unrelated radial
+backgrounds or an unrestricted nonlinear kernel class.
+
+\section{The precise limit of this entropy extension}
+\label{cont:budget-limit}
+
+The Hilbert budget cannot be bounded by $\lambda,\Lambda$ alone.
+The following elementary lower bound makes the obstruction explicit;
+it is independent of the chosen representation.
+
+\begin{proposition}[Independent full-amplitude fields have an unavoidable cost]
+\label{prop:cont-budget-lower}
+Let $N$ radial pieces carry coefficients
+\[
+ k(\varepsilon,j)=c+\delta\varepsilon_j,
+ \qquad \varepsilon\in\{-1,1\}^N,
+ \qquad c=\frac{\lambda+\Lambda}{2},\quad
+ \delta=\frac{\Lambda-\lambda}{2}.
+\]
+Suppose, in any Hilbert space,
+$k(\varepsilon,j)=\kappa_j+\langle A_\varepsilon,B_j\rangle$,
+with $\|A_\varepsilon\|\le M$ and $\|B_j\|\le1$.
+Then $M\ge\delta\sqrt N$.
+\end{proposition}
+
+\begin{proof}
+Average over independent uniform signs $\varepsilon_j$.
+The baseline vanishes after multiplication by the signs, so
+\begin{align*}
+ \delta N
+ &=\E\left\langle A_\varepsilon,
+                       \sum_{j=1}^N\varepsilon_jB_j\right\rangle\\
+ &\le M\left(\E\left\|\sum_{j=1}^N\varepsilon_jB_j\right\|^2\right)^{1/2}
+ =M\left(\sum_{j=1}^N\|B_j\|^2\right)^{1/2}
+ \le M\sqrt N.
+\end{align*}
+\end{proof}
+
+A measurable base variable can realize all these finitely many sign
+patterns on disjoint Borel sets.  The estimate therefore applies to
+admissible kernel fields, not merely abstract coefficient arrays.
+It allows arbitrary Hilbert dimension and an arbitrary baseline.
+Consequently the improvement from a fixed number of radial fields
+to a shared square budget is substantial, but does not conceal a
+uniform estimate for all measurable kernels.
+
+This limitation is consistent with the existing finite-time
+concentration construction \cite{FT}, which rules out a universal
+full-phase-space entropy estimate for the unrestricted class.
+The new theorem pays for correlated or sparse radial variation.
+To reach the full original conclusion one must still use a mechanism
+that can control projected occupation or backward contraction when
+this full-law coefficient budget diverges.
+
+\section{The unrestricted problem still calls for projected occupation}
+\label{cont:projected-frontier}
+
+The preceding theorem gives a stronger all-order subclass than the
+finite-radial-field theorem in the preceding manuscript \cite{Previous}.
+It does not replace the original target by a small-contrast problem.
+Its additional parameter $M$ measures radial coefficient structure,
+and it may be arbitrarily large but fixed.  Nevertheless, retaining
+$M$ is a genuine restriction.  The unrestricted goal asks for
+constants depending only on $d,s,\lambda,\Lambda$.
+
+\subsection{The exact estimate that would close the original theorem}
+
+For every $\epsilon>0$, consider the explicitly constructed process
+with $dX_t=V_tdt$ and even jump coefficient
+\[
+ k_\epsilon(t,x,v,w)=\lambda\quad (|w|<\epsilon),
+ \qquad \lambda\le k_\epsilon\le\Lambda\quad (|w|\ge\epsilon),
+\]
+with otherwise unrestricted Borel dependence on all variables.
+Let $\tau$ be the first exit from a fixed normalized position-velocity
+box.  The required estimate is
+\begin{equation}
+ \E_{z_0}\int_0^{\vartheta\wedge\tau}
+       \one_E(t,X_t)\,dt\le\Omega(|E|),
+ \qquad\Omega(q)\longrightarrow0\quad(q\downarrow0),
+ \label{cont:full-PO}
+\end{equation}
+uniformly in $\epsilon$, the coefficient, allowed deterministic
+starting points, and $\vartheta\le1$.  The set $E$ is an arbitrary
+Borel subset of the normalized time-position box.  The same estimate
+is required for backward characteristics, obtained by time reflection
+and spatial reflection.  No power-law modulus is necessary.
+
+Under a kinetic dilation of velocity by $r$, the physical estimate is
+\[
+ r^\sigma\Omega\!\left(
+    \frac{|E|}{r^{\sigma+d(1+\sigma)}}\right).
+\]
+There is no velocity-volume exponent inside this argument of
+$\Omega$: the receiving set lives in time and position.
+
+For the new class, \eqref{cont:projected-modulus} proves
+\eqref{cont:full-PO} with a modulus $\Omega_M$ depending on $M$.
+For example, choosing $a=q^{-1/2}$ gives, for small $q>0$,
+\begin{equation}
+ \Omega_M(q)\le
+ \min\left\{1,\ C q^{1/2}
+       +\frac{C(1+M^2)}{\log(1+q^{-1/2})}\right\}.
+ \label{cont:explicit-omega}
+\end{equation}
+This is sufficient for a fixed $M$.  It is not uniform as
+$M\to\infty$, and no choice of the splitting level removes that
+dependence.
+
+\subsection{Why this particular projection suffices}
+
+We recall the exact hitting calculation \cite[PH1]{PH} because it
+shows what a successful next estimate must deliver.  Put
+$U=B_R$ and $W=B_L$, and let $G\subset[0,T]\times W\times U$
+occupy nearly all this cylinder.  Define
+\[
+ A=\{(t,x):|G_{t,x}|\ge |U|/2\},\qquad
+ |A^c|\le\frac{2|([0,T]\times W\times U)\setminus G|}{|U|}.
+\]
+At a pre-hit, pre-exit state with $(t,X_t)\in A$, the intensity
+of jumps landing in the good velocity fiber is at least
+\[
+ q=\lambda(2R)^{-d-\sigma}|U|/2
+   =\lambda 2^{-d-\sigma-1}|B_1|R^{-\sigma}.
+\]
+Let $p_G$ be the probability of hitting $G$ strictly before the
+horizon and exit, and suppose the exit probability by $T$ is at
+most $\varepsilon_D$.  Compensating the landing count stopped at
+its first hit gives
+\begin{equation}
+ p_G\ge\frac{qT}{1+qT}
+  \left[1-\varepsilon_D-
+       \frac{\Omega(|A^c|)}{T}\right].
+ \label{cont:hitting}
+\end{equation}
+Indeed the compensated count is at most $p_G$, while the
+pre-hit, pre-exit expected time in $A$ is at least
+$T(1-\varepsilon_D-p_G)-\Omega(|A^c|)$.
+Truncating the counted increments away from zero and passing
+monotonically justifies the calculation even for infinite activity.
+
+The stable upper bound supplies short-time confinement:
+\[
+ \Prob\left(\sup_{t\le T}|V_t-V_0|\ge R/2\right)
+ \le C_{d,\sigma}\Lambda T R^{-\sigma}.
+\]
+Split at $R/4$; use the large-jump count and the small-jump
+martingale's second moment.  On the remaining event, literal
+transport controls position.  Choosing an intrinsic short time
+makes $\varepsilon_D\le1/4$, while a sufficiently small missing
+volume makes $\Omega(|A^c|)\le T/4$.  Equation~\eqref{cont:hitting}
+then gives a structural positive hitting probability.  Open-box
+accessibility and the kinetic covering argument in \cite{CB},
+followed by \cite[NB2]{NB}, yield the exact original classical
+H\"older estimate.  The unrestricted version of this implication
+uses the extremal-selection and essential-norm interface of CB7;
+it does not infer full occupation density from projected density.
+
+\subsection{Why endpoint smoothing and full forward entropy cannot be substituted}
+
+There are two separate cautions, both established in the project.
+First, the actual forward laws for the unrestricted radial class can
+concentrate on phase-space sets of vanishing Lebesgue measure over
+a fixed positive time interval \cite{FT}.  Consequently no uniform
+full-phase-space $L\log L$ estimate can hold in that class.  This
+does not contradict backward H\"older regularity or
+\eqref{cont:full-PO}, because projection discards velocity.
+
+Second, even the spatial marginal at one fixed terminal time can
+concentrate \cite{FVT}.  The relevant coordinate is
+\[
+ Y_t=X_t+(T-t)V_t.
+\]
+Its transport part cancels.  Choosing a coefficient of the form
+\[
+ k(t,x,v,w)=b_J\!\left(
+       \frac{x+(T-t)v}{a},\frac{(T-t)w}{a}\right)
+\]
+makes $Y_t/a$ follow a concentrating stable-like circle law under
+a deterministic clock.  At $t=T$, $Y_T=X_T$.
+The construction retains the actual jumps and can even keep a
+surviving sublaw with very small total velocity variation when
+$0<\sigma<1$.  It refutes a uniform terminal-density shortcut.
+It does not supply concentration on a positive-measure set of
+physical times and therefore does not refute
+\eqref{cont:full-PO}.
+
+These examples explain the needed distinction: the next estimate
+must integrate physical time and project away velocity, or directly
+control common mass between two actual backward laws.  A fresh
+random jump followed by an approximately straight path does not by
+itself provide an arbitrary-set density estimate, because future
+acceptance decisions depend on that jump through the state.
+
+\section{What has advanced and what the next proof must do}
+\label{cont:research-status}
+
+The new result replaces a count of radial fields by one shared
+quadratic bound.  It admits infinitely many fields and survives
+measurable finite control selection.  Proposition~\ref{prop:cont-budget-lower}
+shows why independent full-amplitude radial fields still escape a
+uniform budget.  The forward-concentration construction prevents
+replacing that budget by a universal bound for the same full-law entropy.
+
+The next proof should therefore estimate \emph{projected}
+occupation, or a suitable actual-law overlap, without first
+estimating full receiving entropy.  A useful precise intermediate
+test is to prove \eqref{cont:full-PO} for finite radial partitions
+with a modulus independent of the number of pieces.  The partition
+locations and coefficient oscillations must also be unrestricted.
+At the backward level, the preceding manuscript's extremal
+approximation shows that one H\"older exponent and constant uniform
+in the number of pieces imply the original unrestricted classical
+target \cite[Proposition~6.1]{Previous}.  There is no valid passage
+from estimates whose exponent vanishes or whose constant diverges
+with the number of pieces.
+
+The investigation undertaken for this continuation did not close
+that uniform projected estimate.  The source record already has
+occupation estimates for moving slabs, a fixed finite number of
+convex spatial pieces, values of smooth scalar phases, and several
+special coefficient geometries \cite{CSO,NPO,APO}.  Those results
+cannot be summed over arbitrary fragmented sets with a controlled
+constant.  Nor does a generic distributional velocity-averaging
+statement repair the gap without retaining the positive jump
+coupling.  The new theorem is a rigorously checked enlargement of
+the all-order class, with this remaining obligation left explicit.
+
+\paragraph{Review provenance.}
+The vector-valued candidate was developed by one worker and
+reconstructed separately by two others against the scalar and
+angular entropy arguments and the projected-to-H\"older bridge.
+Their complete-candidate reviews found no material gap in the stated
+classical scope.  The main author also checked the displayed
+identities and integration interfaces.  The finite-control corollary
+is the stated elementary measurable-selection deduction.
+These reviews do not certify the full conjecture, optimality of
+the exponent, endpoint-order uniformity, weak-solution extensions,
+or uniqueness for the fully rough untruncated martingale problem.
+
+\begingroup\small\raggedright
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}
+\bibitem{Previous}
+\emph{A nonperturbative route to all fractional orders: Regularity for
+finitely many radial coefficient fields and the exact remaining
+problem}.  Preceding manuscript in this collaboration, 27 October
+2026.  Theorem~5.1 and Proposition~6.1.
+\href{https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/blob/main/research/2026-10-28/manuscripts/nonperturbative_all_order_kinetic_regularity.pdf}{Companion manuscript in this repository}.
+
+\bibitem{HZ}
+H. Hou and X. Zhang, \emph{Heat kernel estimates for nonlocal kinetic
+operators}, arXiv:2410.18614v2, 2024.  Theorem~1.1 and Remark~1.3.
+\url{https://arxiv.org/html/2410.18614v2}.
+
+\bibitem{SE}
+Project source, \repo{scalar_entropy.md}{Scalar entropy argument},
+SE1 and the triangular smoothing construction.  Repository snapshot
+\texttt{6612122f04d0fb6c9613e2093ce3c4e904ce10ac}.
+
+\bibitem{AE}
+Project source, \repo{angular_entropy.md}{Angularly homogeneous kernels:
+entropy through cross-scale posterior variance}, AE4--AE5, with
+\repo{angular_audit.md}{the corresponding scoped audit}.  Same snapshot.
+
+\bibitem{PH}
+Project source, \repo{projected_hitting.md}{Projected occupation, jump
+hitting, and a slab bound}, PH1--PH2.  Same snapshot.
+
+\bibitem{CB}
+Project source, \repo{conditional_holder_bridge.md}{Conditional
+completion from projected occupation to H\"older continuity},
+CB2--CB7, with \repo{conditional_bridge_audit.md}{the scoped audit}.
+Same snapshot.
+
+\bibitem{NB}
+Project source, \repo{nonlocal_bridge.md}{Nonlocal oscillation-to-H\"older
+bridge}, NB2.  Same snapshot.
+
+\bibitem{FT}
+Project source, \repo{finite_time_nonconcentration.md}{Finite-time
+forward concentration}, FT1--FT2, with
+\repo{finite_time_audit.md}{the scoped audit}.  Same snapshot.
+
+\bibitem{FVT}
+Project source, \href{https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/blob/433ec0b23e0a38760bbd57f5706912891cf84a43/independent_route_20261026.md}{Fresh-reset terminal concentration despite small jump variation},
+FVT1--FVT5.  Source blob
+\texttt{7e86ae89faa0bc86bb93051e36399b90e8d00727}; read at snapshot
+\texttt{433ec0b23e0a38760bbd57f5706912891cf84a43}.
+
+\bibitem{CSO}
+Project source, \repo{convex_slice_occupation.md}{Full-kernel projected
+occupation for convex spatial slices}, CSO1--CSO3.
+
+\bibitem{NPO}
+Project source, \repo{nonlinear_phase_occupation.md}{Nonlinear scalar
+phase occupation for the full kinetic kernel class}, NPO1--NPO4.
+
+\bibitem{APO}
+Project source, \repo{affine_phase_occupation.md}{Occupation for one
+affine spacetime phase in spatial dimension one}, APO1--APO6.
+\end{thebibliography}
+\endgroup
+\end{document}

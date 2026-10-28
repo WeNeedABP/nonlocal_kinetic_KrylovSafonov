@@ -3,6 +3,15 @@
 The exact unrestricted all-order target is unresolved. Start with [README.md](README.md)
 and the complete exact-target record in [checkpoint.md](checkpoint.md).
 
+## Conversation manuscripts and reviewed additions — 28 October 2026
+
+- [Collection overview](research/2026-10-28/README.md): five standalone PDF/TeX manuscripts, spanning the near-local proof through the latest all-order compactness route.
+- [Result and hypothesis map](research/2026-10-28/RESULTS.md), [current-frontier reconciliation](research/2026-10-28/FRONTIER.md), and [method lessons](research/2026-10-28/LESSONS.md).
+- [Consolidated energy/renewal/nonkinetic audit](research/2026-10-28/AUDIT.md), [seventeen historical scoped reviews](research/2026-10-28/audits/README.md), and [supplementary derivations](research/2026-10-28/notes/README.md).
+- [Exact source/hash index](research/2026-10-28/SOURCE_INDEX.md) and [machine-readable manifest](research/2026-10-28/manifest.json).
+
+These additions preserve the current results indexed below. Historical missing-interface descriptions are explicitly reconciled; the unrestricted target is not claimed solved.
+
 ## Complete inherited index
 
 [SUMMARY_archive_at_055480d.md](SUMMARY_archive_at_055480d.md) preserves the

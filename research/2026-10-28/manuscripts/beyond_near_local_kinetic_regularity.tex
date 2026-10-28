@@ -1,0 +1,2710 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=25mm,headheight=14pt]{geometry}
+\usepackage{microtype,booktabs,longtable,array,enumitem,xcolor}
+\usepackage{hyperref,fancyhdr}
+\pdfmapfile{=lm.map}
+\pdfmapfile{+symbols.map}
+\pdfmapfile{+euler.map}
+\definecolor{ink}{HTML}{172D43}
+\definecolor{linkblue}{HTML}{214F76}
+\hypersetup{colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue,
+ pdftitle={Beyond near-local kinetic regularity: extensions and exact limits},
+ pdfauthor={},pdfsubject={New deductions, sharp counterexamples, and the remaining fixed-order problem}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textsc{Beyond near-local kinetic regularity}}
+\fancyhead[R]{\small Extensions and limits}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{2em}
+\setlist{itemsep=3pt,topsep=5pt}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\mathscr}[1]{\mathcal{#1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\PV}{\operatorname{P.V.}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\Lip}{\operatorname{Lip}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\repo}[2]{\href{https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/blob/6612122f04d0fb6c9613e2093ce3c4e904ce10ac/#1}{#2}}
+
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\color{ink}\LARGE\bfseries Beyond near-local\\[4pt]
+kinetic regularity\par}
+\vspace{10pt}
+{\large Extensions, sharp counterexamples,\\[3pt]
+and the limits of the compactness method\par}
+\vspace{8pt}
+{\small Research companion to the near-local proof manuscript\\
+27 October 2026\par}
+\end{center}
+\vspace{5pt}
+\begin{abstract}
+The near-local kinetic H\"older argument has a wider range than the
+increment-even, stable-density equation for which it was first organized.
+We extract its structural requirements and prove estimates for arbitrary
+positive L\'evy measures with an annular upper bound and a nondegenerate
+second moment in every sufficiently small ball. The measures may be
+singular, non-even, and measurably dependent on the base point. Explicit
+gradient compensation, bounded velocity drift, nonlinear extremal
+inequalities, and several lower-order perturbations are allowed.
+
+At every positive order, a second argument treats sufficiently small
+variation about a frozen stable reference. Its angular measure may be
+singular, and its directions may vary weakly with the base point and
+jump radius. An affine-velocity version of the selection method also
+yields higher kinetic regularity in the even perturbative class.
+
+We also sharpen the estimate under the original hypotheses. Its
+Euclidean constant can be taken of order $(2-2s)^{-\beta}$, with the
+corresponding source weight, and a smooth example proves that this
+power is unavoidable. A uniformly positive local velocity diffusion
+extends the method to every nonlocal order; suitable control of large
+jumps makes that hybrid estimate uniform down to order zero.
+
+Three counterexamples identify essential boundaries: non-even
+uncompensated principal values can carry an uncontrolled hidden drift;
+smooth-test convergence to a Laplacian does not control oscillations
+below a smallest jump length; and even a small bounded position drift
+can destroy the kinetic coupling. The pure-jump problem at fixed lower
+orders and arbitrary ellipticity contrast remains unresolved by this
+argument. We state the precise additional Liouville and approximation
+results that would advance it.
+\end{abstract}
+
+\paragraph{Status of the assertions.}
+The results labeled theorem or proposition below are proved here.
+The near-local and hybrid extensions use the established local
+continuous-viscosity Liouville theorem, stated explicitly in
+Theorem~\ref{thm:local-input}. The frozen-operator part proves its own
+Liouville theorems. This is a continuation of the project, not a claim
+of literature priority or formal verification. The main extensions and counterexamples
+were separately reconstructed during preparation; the precise scope of
+those checks is recorded at the end. Conditional research steps are
+labeled as such.
+
+\clearpage
+\begingroup
+\small
+\setcounter{tocdepth}{1}
+\setlength{\parskip}{0pt}
+\tableofcontents
+\endgroup
+\clearpage
+
+\section{The starting point and the enlarged picture}
+Write
+\[
+ T=\partial_t+v\cdot\nabla_x,\qquad
+ \sigma=2s\in(0,2),\qquad \delta=2-\sigma.
+\]
+The original equation is
+\begin{equation}\label{eq:original}
+ Tf(z)=\PV\int_{\R^d}[f(t,x,v+w)-f(z)]
+              \frac{k(z,w)}{|w|^{d+\sigma}}\,dw+h(z),
+ \qquad z=(t,x,v),
+\end{equation}
+where $k$ is measurable, $k(z,w)=k(z,-w)$, and
+$0<\lambda\le k\le\Lambda$. No symmetry exchanging the source and
+receiving velocities is assumed. Set
+\[
+ D=[0,1]\times B_1\times\R^d,\quad
+ Q=(0,1]\times B_1\times B_1,\quad
+ Q_{\mathrm{int}}=(1/2,1)\times B_{1/2}\times B_{1/2}.
+\]
+The proved near-local result gives, for each fixed $d,\lambda,\Lambda$,
+a threshold $\bar\sigma<2$ and an exponent $\beta>0$ such that bounded
+classical solutions satisfy
+\begin{equation}\label{eq:old-conclusion}
+ \|f\|_{C^\beta(Q_{\mathrm{int}})}
+ \le C(d,\sigma,\lambda,\Lambda)
+       \bigl(\|f\|_{L^\infty(D)}+\|h\|_{L^\infty(Q)}\bigr)
+ \quad(\bar\sigma<\sigma<2).
+\end{equation}
+The H\"older norm here is Euclidean. The source of this result is the
+chain \cite{VP,NLB,NTC}; its full-chain and recovery reviews are
+\cite{ChainAudit,RecoveryAudit}.
+
+Two distinct properties drive the proof. First, a weighted pair selected
+from a large H\"older seminorm supplies compactness, without a uniform
+bound on derivatives. Second, at that selected scale, the small jumps
+produce a uniformly elliptic local matrix and the remaining jumps have
+vanishing effect on a smooth contact test. The second requirement must
+hold at scales depending on the solution. Convergence of the original
+operators on fixed smooth test functions is weaker, as a counterexample
+below shows.
+
+\begin{center}
+\small
+\begin{tabular}{p{.27\textwidth}p{.63\textwidth}}
+\toprule
+Setting & Conclusion developed here \\
+\midrule
+Original near-local equation & A uniform intrinsic modulus and the sharp
+Euclidean power $(2-\sigma)^{-\beta}$. \\[3pt]
+Pure jumps near order two & Singular and non-even measures, averaged
+covariance ellipticity, nonlinear inequalities, and controlled velocity
+drifts. \\[3pt]
+Positive local diffusion plus jumps & Every fixed nonlocal order, and
+uniform estimates on order intervals; full-order uniformity after
+controlling the large-jump endpoint. \\[3pt]
+Pure jumps at fixed lower order & Small variation about singular,
+anisotropic frozen stable laws, including higher kinetic exponents.
+Arbitrary contrast retains a nonlocal Liouville obligation. \\[3pt]
+Weakening key assumptions & Exact failures for uncontrolled
+principal-value drift, a smallest jump scale, and rough position drift. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Solution conventions}
+For the new pointwise statements, a classical function is bounded on the
+specified receiving strip, is locally $C^1$ in $(t,x)$ and $C^2$ in $v$
+in the equation region, and has the required derivatives continuous on
+compact interior sets. Smoothness may be imposed if desired. No
+structural derivative bound is used. Intermediate closed boxes are
+strictly inside the original lower-time, position, and velocity
+boundaries. Their top time is handled from the past.
+
+For kernels with a Lebesgue density, the essential-norm convention of the
+original theorem remains valid. Exterior values can be clipped to an
+essential bound, the equation is preserved almost everywhere by Fubini,
+and the uniform tail estimate is used before extending the small-ball
+extremal inequality to a prescribed contact point \cite{NLB,ChainAudit}.
+For arbitrary singular receiving measures we explicitly use pointwise
+bounds and a specified pointwise representative. A receiving measure
+may charge a set which is Lebesgue-null, so the same clipping argument
+cannot be silently reused.
+
+The arguments also apply to viscosity functions with an individually
+finite weighted H\"older seminorm of the exponent being estimated. This
+is an a priori statement: that individual seminorm may be arbitrarily
+large, but must be finite. It does not assert the estimate for every
+merely continuous viscosity solution. The distinction matters and is
+examined in Section~\ref{sec:frontier}.
+
+\section{The local input and the reusable selection argument}
+\label{sec:selection}
+For $0<a\le A$, let
+\[
+ \mathcal P^-_{a,A}(H)=\inf_{aI\le M\le AI}M:H,\qquad
+ \mathcal P^+_{a,A}(H)=\sup_{aI\le M\le AI}M:H.
+\]
+Here $M:H=\tr(MH)$ for symmetric matrices.
+
+\begin{theorem}[Established local input]\label{thm:local-input}
+For every $d,a,A$, there is $\alpha_0(d,a,A)>0$ with the following
+property. A continuous function $u$ on
+$(-\infty,0]\times\R^{2d}$, with a continuous trace at time zero,
+which satisfies
+\[
+ \mathcal P^-_{a,A}(D_v^2u)\le Tu\le
+ \mathcal P^+_{a,A}(D_v^2u)
+\]
+in the viscosity sense on $t<0$, is constant if, for some
+$0<\alpha<\alpha_0$,
+\begin{equation}\label{eq:local-growth}
+ \sup_{[-R^2,0]\times B_{R^3}\times B_R}|u|
+ \le C_u(1+R)^\alpha\qquad(R\ge1).
+\end{equation}
+\end{theorem}
+
+The input includes arbitrary ellipticity contrast and uses backward
+cylinders with a fixed top time. It follows from the local viscosity
+bridge \cite{VP}, which transfers the coefficient-uniform diffusion
+occupation and hitting estimates of Hao--Zhang \cite{HZ} through
+semiconcavity and a one-sided residual estimate. Its anchored weak
+Harnack iteration yields the needed oscillation decay. A local theorem
+requiring a fixed proportion of extra future time would not supply this
+ancient statement. The present manuscript uses this established theorem;
+it does not repeat the companion manuscript's probabilistic proof.
+
+\subsection{Geometry and a finite weighted seminorm}
+For $q>0$, put
+\begin{equation}\label{eq:metric}
+ d_q(z,z')=\max\left\{
+ |t-t'|^{1/q},\ |v-v'|,
+ \left|x-x'-\frac{t-t'}2(v+v')\right|^{1/(1+q)}
+ \right\}.
+\end{equation}
+On a compact interval of $q>0$, this is a symmetric quasi-distance with
+a uniform quasi-triangle constant. It is invariant under left
+translations for the kinetic group
+\[
+ (t_0,x_0,v_0)\circ(t,x,v)
+  =(t_0+t,x_0+x+t v_0,v_0+v),
+\]
+and homogeneous under
+$\delta_r^q(t,x,v)=(r^q t,r^{1+q}x,rv)$.
+The quasi-triangle estimate follows by expanding the central position
+increment: the extra terms are products of a time increment and a
+velocity increment, of total degree $1+q$.
+
+Use the boxes
+\[
+ \mathcal D_*=(-3,0]\times B_3\times B_3,\qquad
+ \mathcal D=(-2,0]\times B_2\times B_2,\qquad
+ \mathcal K=(-1,0]\times B_1\times B_1,
+\]
+and the receiving strip
+$\mathcal S_*=(-3,0]\times B_3\times\R^d$.
+Changing these fixed margins only changes structural constants. Define
+\[
+ E=(-2,\infty)\times B_2\times B_2,\qquad
+ b_q(z)=\min\{1,\inf_{y\notin E}d_q(z,y)\}.
+\]
+There is deliberately no upper-time boundary in this weight. It has a
+uniform positive lower bound on $\mathcal K$. If $d_q(z,z')$ is a
+sufficiently small multiple of $b_q(z)$, the two weights are comparable.
+For $0<\alpha<\min\{1,q\}$, set
+\begin{equation}\label{eq:weighted}
+ M_q(f)=\sup_{z\ne z'\in\mathcal D}
+ \min\{b_q(z),b_q(z')\}^{\alpha}
+       \frac{|f(z)-f(z')|}{d_q(z,z')^{\alpha}}.
+\end{equation}
+For a set $G$, write
+$[f]_{C^\alpha(d_q;G)}=\sup_{z\ne z'\in G}|f(z)-f(z')|/d_q(z,z')^\alpha$;
+$C^\alpha_{\ell,q}$ denotes the same seminorm.
+Every individual classical function has finite $M_q(f)$. On the compact
+intermediate box its individual Euclidean first derivatives bound its
+increments by $C_f d_q(z,z')^{\min\{1,q\}}$ when $d_q\le1$; boundedness handles larger
+distances. This observation gives finiteness, not a uniform estimate.
+
+\begin{lemma}[Selection supplies compactness]\label{lem:selection}
+Suppose $q_n\to2$, $\sup_{\mathcal S_*}|f_n|\le1$, and the finite
+quantities $M_n=M_{q_n}(f_n)$ tend to infinity. Then one can choose a
+later point $p_n=(t_n,x_n,v_n)$, a pair distance $r_n\to0$, an
+oscillation amplitude $A_n>0$, and a boundary weight $b_n\le1$, such
+that
+\begin{equation}\label{eq:pair}
+ A_n\ge\frac{M_n}{2}(r_n/b_n)^\alpha,\qquad
+ r_n/b_n\longrightarrow0.
+\end{equation}
+The normalized functions
+\begin{equation}\label{eq:blowup}
+ u_n(z)=\frac{f_n(p_n\circ\delta_{r_n}^{q_n}z)-f_n(p_n)}{A_n}
+\end{equation}
+are uniformly $C^\alpha(d_{q_n})$ on backward quasi-balls of radius
+$R_n=c b_n/r_n\to\infty$. They converge along a subsequence, locally
+uniformly through the top time, to a nonconstant continuous ancient
+function $u$ satisfying \eqref{eq:local-growth}.
+\end{lemma}
+
+\begin{proof}
+Choose a pair attaining at least half the supremum in
+\eqref{eq:weighted}, and take its later point as $p_n$. Let $r_n$ be
+its distance, $b_n$ the smaller weight, and $A_n$ the absolute difference
+of the values. Since $A_n\le2$, \eqref{eq:pair} gives
+$r_n/b_n\le(4/M_n)^{1/\alpha}$.
+
+Choose $c>0$ using the uniform quasi-triangle constant. The image of
+$\{t\le0:d_{q_n}(0,z)\le R_n\}$ under the map in
+\eqref{eq:blowup} lies in $\mathcal D$, and all its weights are at least
+a fixed multiple of $b_n$. Consequently,
+\begin{equation}\label{eq:selection-modulus}
+ |u_n(z)-u_n(z')|\le C d_{q_n}(z,z')^\alpha,
+ \qquad |u_n(z)|\le C d_{q_n}(0,z)^\alpha
+\end{equation}
+there. The factor $M_n r_n^\alpha/(A_n b_n^\alpha)$ is bounded by
+\eqref{eq:pair}; no derivative bound enters.
+
+The distances converge locally to $d_2$ and give a common Euclidean
+modulus on compact sets. Arzel\`a--Ascoli and a diagonal choice yield
+the stated local uniform convergence. The second point of the selected
+pair becomes a point $z_n'$ in a fixed compact backward set, with
+$d_{q_n}(0,z_n')=1$ and $|u_n(z_n')|=1$, whereas $u_n(0)=0$.
+After a subsequence, $z_n'\to z'$ and $|u(z')|=1$. Thus $u$ is
+nonconstant. Finally, \eqref{eq:selection-modulus} implies the growth
+bound on each fixed backward parabolic box, hence on all such boxes.
+\end{proof}
+
+Two estimates accompany the lemma. A bounded source rescales to
+\begin{equation}\label{eq:source-small}
+ \frac{r_n^{q_n}}{A_n}\|h_n\|_\infty
+ \le\frac{2}{M_n}b_n^\alpha r_n^{q_n-\alpha}
+ \longrightarrow0.
+\end{equation}
+At a fixed compact set of centers, the actual receiving values satisfy
+\begin{equation}\label{eq:two-regions}
+ |u_n(t,x,v+w)|\le
+ \begin{cases}
+ C(1+|w|^\alpha),& |w|\le c_1R_n,\\
+ C/A_n,& |w|>c_1R_n.
+ \end{cases}
+\end{equation}
+The second line is usually unbounded in $n$. Any proof which replaces it
+by a uniform global bound loses a necessary part of the argument.
+
+\subsection{A general principle, with a concrete obligation}
+The same selection works with $q_n\equiv2$, or with $q_n$ tending to a
+fixed nonlocal order when the appropriate geometry is used. It proves
+regularity whenever every resulting nonconstant limit is ruled out by
+an ancient Liouville theorem. To use the principle, one must verify the
+limit equation on smooth contacts and control both regions of
+\eqref{eq:two-regions}. The next sections carry out those checks for
+substantially larger operator classes.
+
+
+\section{Nondegenerate covariance at every small scale}
+\label{ker:section}
+
+The local limit does not need a pointwise lower bound for a kernel density.
+It needs a uniformly positive quadratic covariance at every scale that the
+oscillation argument might select.  This observation permits both singular
+receiving measures and nonsymmetric jumps.
+
+Fix constants $0<a\le4J$, $J<\infty$, and $0<r_0\le1$,
+with the measure class below understood to be nonempty.  For
+$\sigma\in[3/2,2)$, write $\delta=2-\sigma$.  Let
+$\mathfrak N_\sigma=\mathfrak N_\sigma(a,J,r_0)$ be the class of nonnegative
+Radon measures $\nu$ on $\R^d\setminus\{0\}$ satisfying
+\begin{equation}
+ \nu\{r<|w|\le2r\}\le J r^{-\sigma}
+ \qquad\text{for every }r>0,
+ \label{ker:annular}
+\end{equation}
+and
+\begin{equation}
+ \mathsf C_{\sigma,\nu}(r)
+ :=\frac{\delta}{2}\int_{|w|<r}w\otimes w\,\nu(dw)
+ \ge a r^{2-\sigma}I
+ \qquad(0<r\le r_0).
+ \label{ker:covariance}
+\end{equation}
+The second inequality is an inequality of quadratic forms.  Neither
+absolute continuity nor symmetry is part of the definition.
+
+For a bounded function that is twice differentiable near the base velocity,
+define the fully compensated operator
+\begin{equation}
+ \mathscr L_{\sigma,\nu}f(t,x,v)
+ =\delta\int_{\R^d}
+ \bigl(f(t,x,v+w)-f(t,x,v)-D_vf(t,x,v)\cdot w\bigr)\,\nu(dw).
+ \label{ker:operator}
+\end{equation}
+The small-increment integrand is quadratic; the large-increment integrand
+is bounded by a constant times $1+|w|$.  Consequently the integral is
+absolutely convergent, by \eqref{ker:annular} and $1<\sigma<2$.
+For an even measure it equals the principal-value operator.  For a general
+measure, compensation specifies the equation and cannot simply be omitted.
+
+Set
+\begin{equation}
+ \mathfrak M^+_\sigma f=\sup_{\nu\in\mathfrak N_\sigma}
+       \mathscr L_{\sigma,\nu}f,
+ \qquad
+ \mathfrak M^-_\sigma f=\inf_{\nu\in\mathfrak N_\sigma}
+       \mathscr L_{\sigma,\nu}f.
+ \label{ker:extremals}
+\end{equation}
+All these quantities are evaluated at the displayed base point; the measure
+selected there may depend measurably on $(t,x,v)$ without any continuity
+assumption.
+
+\begin{theorem}[Near-local regularity from annular mass and covariance]
+\label{ker:theorem}
+Fix $d,a,J,r_0$ and a velocity-drift bound $B_0<\infty$.
+Let $\alpha_0$ be the local Liouville exponent in
+Theorem~\ref{thm:local-input} for ellipticity constants $a$ and $4J$, and
+fix $0<\alpha<\min\{1,\alpha_0\}$.  There are
+$\bar\sigma<2$ and $C<\infty$, depending only on these data and the fixed
+domain margins, with the following property.
+
+Suppose $\bar\sigma<\sigma<2$ and $f$ is classical on a neighborhood of
+the intermediate box, bounded on the whole-velocity strip, and satisfies
+pointwise
+\begin{equation}
+ \mathfrak M^-_\sigma f-B_0|D_vf|-H
+ \le Tf\le
+ \mathfrak M^+_\sigma f+B_0|D_vf|+H
+ \label{ker:sandwich}
+\end{equation}
+in the equation region, where $H\ge0$.  Then
+\begin{equation}
+ [f]_{C^\alpha_{\ell,\sigma}(\mathcal K)}
+ \le C\left(\sup_{\mathcal S_*}|f|+H\right).
+ \label{ker:estimate}
+\end{equation}
+In particular, this applies to linear equations with a measure
+$\nu_{\sigma,z}\in\mathfrak N_\sigma$ at each base point, and to their
+Bellman and Isaacs extremal inequalities.  No convexity or concavity is
+required.
+\end{theorem}
+
+Here ``classical'' has the same local meaning as in the basic theorem:
+the derivatives needed for the equation are continuous on compact interior
+sets, and the finite weighted seminorm used in Section~\ref{sec:selection}
+exists for each individual function.  Its value is not part of the constant.
+The proof also applies to continuous viscosity functions for which that
+individual weighted seminorm is finite; this qualification does not assert
+an estimate for every continuous viscosity function.
+
+The pointwise supremum in \eqref{ker:estimate} is intentional.
+A singular receiving measure may charge a Lebesgue-null set of exterior
+velocities from many base points.  Changing the exterior representative on
+that null set can then change the equation.  A pointwise bounded
+representative, or continuity on the whole strip, resolves this issue.
+When all receiving measures have densities, the original clipping and
+Fubini argument restores the essential-norm formulation.
+
+\subsection{The moment and tail bounds}
+
+\begin{lemma}
+\label{ker:moments}
+For every measure satisfying \eqref{ker:annular} and every
+$\sigma\in[3/2,2)$,
+\begin{equation}
+ \mathsf C_{\sigma,\nu}(r)\le4Jr^{2-\sigma}I
+ \qquad(r>0).
+ \label{ker:moment-upper}
+\end{equation}
+For $0\le\beta<\sigma$,
+\begin{equation}
+ \int_{|w|\ge\eta}|w|^\beta\,\nu(dw)
+ \le \frac{4J}{1-2^{\beta-\sigma}}\eta^{\beta-\sigma}
+ \qquad(\eta>0).
+ \label{ker:tail-moment}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Decomposition into inward dyadic annuli gives
+\[
+ \int_{|w|<r}|w|^2\,\nu(dw)
+ \le 2^\sigma J r^{2-\sigma}
+          \sum_{j=0}^\infty2^{-j(2-\sigma)}
+ =\frac{2^\sigma J}{1-2^{-\delta}}r^\delta.
+\]
+Since $2^{\sigma-1}\le2$ and
+$\delta/(1-2^{-\delta})\le2$ for $0<\delta\le1/2$,
+multiplication by $\delta/2$ proves \eqref{ker:moment-upper}.
+Outward annuli first give
+\[
+ \int_{|w|>\eta}|w|^\beta\,\nu(dw)
+ \le\frac{2^\beta J}{1-2^{\beta-\sigma}}\eta^{\beta-\sigma}.
+\]
+Apply this at $\eta/2$ and use $2^\sigma\le4$ to include any mass on
+$|w|=\eta$, proving \eqref{ker:tail-moment}.
+\end{proof}
+
+For the proof below, use \eqref{ker:tail-moment} with
+$\beta=0,\alpha,1$.  Its constants are uniform once
+$\sigma\ge\sigma_*>1$ and $\alpha<1$ are fixed.  The last choice controls
+the additional linear compensation outside the test ball.
+
+\subsection{Proof of Theorem~\ref{ker:theorem}}
+
+Assume that the estimate fails arbitrarily close to order two.  Normalize
+the whole-velocity supremum and $H$ to have sum at most one, and apply the
+weighted pair selection of Section~\ref{sec:selection}.  It supplies
+$\sigma_n\to2$, scales $r_n\to0$, boundary weights $b_n\le1$, amplitudes
+$A_n>0$, and weighted seminorms $M_n\to\infty$, with
+\begin{equation}
+ A_n\ge\frac12M_n(r_n/b_n)^\alpha,
+ \qquad R_n=c b_n/r_n\longrightarrow\infty.
+ \label{ker:selection}
+\end{equation}
+The rescaled functions $u_n$ have a common local kinetic $C^\alpha$ modulus
+on expanding backward regions, growth bounded by $C(1+R^\alpha)$ there,
+and a normalized pair of distinct values.  A subsequence converges locally
+uniformly to a continuous, nonconstant ancient function $u$ with that
+growth.  These facts are consequences of pair selection, independent of
+the particular jump measure.  We verify the new operator steps.
+
+\paragraph{The receiving measure under dilation.}
+Let $Z_n(z)$ denote the original point corresponding to a rescaled base
+$z$.  A measure $\nu$ selected at $Z_n(z)$ transforms to
+\begin{equation}
+ \nu'_{n,z}(E)=r_n^{\sigma_n}\nu(r_nE).
+ \label{ker:scaled-measure}
+\end{equation}
+It satisfies the same annular estimate, and its covariance obeys
+\begin{align}
+ \frac{2-\sigma_n}{2}
+       \int_{|w|<\eta}w\otimes w\,\nu'_{n,z}(dw)
+ &=r_n^{\sigma_n-2}\mathsf C_{\sigma_n,\nu}(r_n\eta)
+ \notag\\
+ &\ge a\eta^{2-\sigma_n}I
+ \qquad(r_n\eta\le r_0).
+ \label{ker:scaled-covariance}
+\end{align}
+Every fixed test radius is therefore admissible eventually.
+The full compensation in \eqref{ker:operator} transforms exactly with the
+kinetic dilation.  The drift bound becomes
+$B_0r_n^{\sigma_n-1}$, which tends to zero.  The normalized source bound is
+at most $r_n^{\sigma_n}/A_n\le2/M_n$, and also tends to zero.
+
+\paragraph{Three contributions outside a test ball.}
+Fix a compact set of contact points with negative time, and patch a smooth
+test function $\phi$ into $|w|<\eta$, retaining $u_n$ outside.  Write
+$p_n=D_v\phi(z_n)$ for the contact gradient; this sequence is bounded.
+For $|w|<c_1R_n$, selection gives a bound
+$C(1+|w|^\alpha)$ for the absolute function increment at these bases.
+Outside that region, whole-velocity boundedness gives $C/A_n$.
+The absolute tail contribution is consequently bounded by the sum
+\begin{align}
+ &C(2-\sigma_n)
+    \int_{\eta\le|w|<c_1R_n}(1+|w|^\alpha)\,\nu'_{n,z}(dw),
+ \label{ker:tail-one}\\
+ &C(2-\sigma_n)A_n^{-1}
+                     \nu'_{n,z}\{|w|\ge c_1R_n\},
+ \label{ker:tail-two}\\
+ &(2-\sigma_n)|p_n|
+                      \int_{|w|\ge\eta}|w|\,\nu'_{n,z}(dw).
+ \label{ker:tail-three}
+\end{align}
+The first and third terms tend to zero, for fixed $\eta$, by
+Lemma~\ref{ker:moments}.  The second is at most
+\begin{equation}
+ \frac{C(2-\sigma_n)}{M_n}R_n^{\alpha-\sigma_n}
+ \longrightarrow0,
+ \label{ker:outer-tail}
+\end{equation}
+by \eqref{ker:selection}.  This is the part that controls the potentially
+large factor $A_n^{-1}$.  The third term is the entire additional cost of
+nonsymmetry; no smallness of an odd part has been assumed.  The cutting
+sphere belongs to the tail throughout, so atoms at $|w|=\eta$ are included.
+
+\paragraph{The covariance at a smooth contact.}
+For $|w|<\eta$,
+\[
+ \phi(v+w)-\phi(v)-D_v\phi(v)\cdot w
+ =\frac12w^TD_v^2\phi(v)w+\mathcal R_\phi(v,w),
+ \qquad
+ |\mathcal R_\phi(v,w)|\le\omega_\phi(\eta)|w|^2,
+\]
+where $\omega_\phi(\eta)\to0$ as $\eta\downarrow0$.
+Put
+\[
+ A_{n,z,\eta}
+ =\frac{2-\sigma_n}{2}
+          \int_{|w|<\eta}w\otimes w\,\nu'_{n,z}(dw).
+\]
+Equations \eqref{ker:moment-upper} and \eqref{ker:scaled-covariance} imply
+\begin{equation}
+ a\eta^{2-\sigma_n}I\le A_{n,z,\eta}
+                  \le4J\eta^{2-\sigma_n}I.
+ \label{ker:contact-matrix}
+\end{equation}
+At an upper contact, positivity of each measure permits replacement of the
+function by the patched upper test.  Its inner integral is bounded above
+by
+\[
+ A_{n,z,\eta}:D_v^2\phi(z_n)
+       +CJ\omega_\phi(\eta)\eta^{2-\sigma_n}.
+\]
+This bound is uniform over all measures in the extremal supremum.
+The source, drift, and three tails vanish.  Fixing $\eta$ and sending
+$n\to\infty$ therefore gives
+\[
+ T\phi(z)\le\mathcal P^+_{a,4J}(D_v^2\phi(z))
+                         +CJ\omega_\phi(\eta).
+\]
+Now let $\eta\downarrow0$.  Lower contacts give the opposite inequality
+with $\mathcal P^-_{a,4J}$.  Thus
+\begin{equation}
+ \mathcal P^-_{a,4J}(D_v^2u)
+       \le Tu\le\mathcal P^+_{a,4J}(D_v^2u)
+ \label{ker:limit-pucci}
+\end{equation}
+in the continuous viscosity sense.
+Theorem~\ref{thm:local-input} makes $u$ constant, contrary to the normalized
+pair.  This proves Theorem~\ref{ker:theorem}.
+
+The proof has required neither convergence of the measures nor an energy
+coercivity inequality.  The decisive lower bound was the covariance bound
+after the scales $r_n$ had been selected.
+
+It suffices to verify the lower covariance bound on dyadic radii.
+Indeed, if $\rho\le r<2\rho$, positivity gives
+$\mathsf C_{\sigma,\nu}(r)\ge\mathsf C_{\sigma,\nu}(\rho)$, and
+$\rho^{2-\sigma}\ge2^{-(2-\sigma)}r^{2-\sigma}$.
+Thus a bound on every dyadic radius implies \eqref{ker:covariance} with
+only a fixed change in $a$.
+
+\subsection{Singular and nonsymmetric examples}
+
+\paragraph{Noise supported on finitely many directions.}
+Let $m_z$ be a finite nonnegative measure on $S^{d-1}$ with
+\[
+ m_z(S^{d-1})\le M,
+ \qquad\int_{S^{d-1}}\theta\otimes\theta\,m_z(d\theta)\ge2aI.
+\]
+Define
+\begin{equation}
+ \int F(w)\,\nu_{\sigma,z}(dw)
+ =\int_{S^{d-1}}\int_0^\infty
+                  F(r\theta)r^{-1-\sigma}\,dr\,m_z(d\theta).
+ \label{ker:spectral}
+\end{equation}
+Direct integration gives
+\[
+ \nu_{\sigma,z}\{r<|w|\le2r\}
+ =\frac{1-2^{-\sigma}}{\sigma}m_z(S^{d-1})r^{-\sigma},
+ \qquad
+ \mathsf C_{\sigma,\nu}(r)
+ =\frac{r^{2-\sigma}}2\int\theta\otimes\theta\,m_z(d\theta).
+\]
+Theorem~\ref{ker:theorem} applies uniformly.  For instance, one may take
+only the positive coordinate directions,
+$m_z=\sum_{i=1}^da_i(z)\delta_{e_i}$ with $2a\le a_i(z)\le A$.
+These jumps have no negative counterparts and no density.  Measurably
+rotating frames are also allowed, provided their weighted covariance
+remains uniformly positive.
+
+\paragraph{Nonsymmetric principal values with cancellation.}
+Suppose, in addition, that
+\begin{equation}
+ \int_{r<|w|<R}w\,\nu_{\sigma,z}(dw)=0
+ \qquad(0<r<R<\infty).
+ \label{ker:first-cancellation}
+\end{equation}
+Then the compensated operator equals its uncompensated principal value.
+This condition is weaker than evenness.  In two dimensions, equal angular
+masses on three directions separated by $120$ degrees have zero first
+moment and positive definite second moment, without antipodal symmetry.
+Thus increment evenness can be replaced by a suitable first-moment
+cancellation in the principal-value formulation itself.
+
+\paragraph{Discrete radii with no smallest jump.}
+For $\sigma\in[3/2,2)$, consider
+\begin{equation}
+ \nu_\sigma
+ =\sum_{i=1}^d\sum_{j\in\mathbb Z}
+       2^{j\sigma}\bigl(\delta_{2^{-j}e_i}+\delta_{-2^{-j}e_i}\bigr).
+ \label{ker:infinite-dyadic}
+\end{equation}
+An annulus of ratio two contains at most one jump radius, so
+\eqref{ker:annular} holds with $J=2d$.  If
+$2^{-N}<r\le2^{-N+1}$, its small-ball covariance is
+\[
+ \delta\sum_{j=N}^\infty2^{-j\delta}I
+ =\frac{\delta\,2^{-N\delta}}{1-2^{-\delta}}I
+ \asymp r^\delta I,
+\]
+uniformly in $\sigma$.  The theorem therefore permits measures discrete in
+both radius and direction.  The absence of a smallest jump length matters,
+as the next section shows.
+
+\subsection{Compensation conventions and remote jumps}
+
+Using compensation only on $|w|<1$ changes
+\eqref{ker:operator} by the velocity drift
+\begin{equation}
+ b_\sigma^{\rm tail}(z)
+ =\delta\int_{|w|\ge1}w\,\nu_{\sigma,z}(dw),
+ \qquad
+ |b_\sigma^{\rm tail}|\le\frac{CJ\delta}{\sigma-1}.
+ \label{ker:cutoff-drift}
+\end{equation}
+It is uniformly bounded in the near-local band and is covered by
+\eqref{ker:sandwich}.  Direct rescaling of that convention instead produces
+the cutoff correction
+\[
+ -\delta r^{\sigma-1}\int_{r\le|w|<1}w\,\nu(dw),
+\]
+whose magnitude is at most $CJ\delta/(\sigma-1)$ and vanishes as
+$\sigma\to2$, uniformly over $0<r<1$.
+
+Only small jumps need the structural lower covariance.  One may truncate
+the measure outside a fixed radius and add an arbitrary positive
+finite-rate operator
+\[
+ \mathcal J_zf=\int[f(t,x,v+w)-f(t,x,v)]\,\mu_z(dw),
+ \qquad\sup_z\mu_z(\R^d)\le J_{\rm far}.
+\]
+Its magnitude is at most $2J_{\rm far}\sup|f|$, so it is absorbed into the
+bounded source.  No first moment of these remote jumps is needed; they
+are deliberately written without gradient compensation.
+
+\section{Local convergence does not control every oscillation scale}
+\label{ker:lattice-section}
+
+The all-scale qualification in \eqref{ker:covariance} cannot be replaced
+by covariance at one macroscopic radius.  Nor is convergence of the
+operators on fixed smooth tests sufficient.  The following family
+satisfies both of those weaker properties and has exact smooth solutions
+with arbitrarily fine oscillations.
+
+\begin{proposition}[A finite dyadic lattice obstruction]
+\label{ker:lattice}
+There is a family of even nonnegative measures satisfying a uniform
+annular upper bound such that their normalized operators converge on
+smooth tests to a positive multiple of $\Delta_v$, but no uniform interior
+velocity H\"older estimate of any positive order holds for their bounded
+classical kinetic solutions.
+\end{proposition}
+
+\begin{proof}
+Let $\delta=2-\sigma\downarrow0$, and put
+\[
+ N=N(\sigma)=\lceil\delta^{-2}\rceil,
+ \qquad\varepsilon_\sigma=2^{-N},
+ \qquad
+ \nu_\sigma=\sum_{i=1}^d\sum_{j=1}^{N}
+       2^{j\sigma}\bigl(\delta_{2^{-j}e_i}+\delta_{-2^{-j}e_i}\bigr).
+\]
+Define
+\[
+ \mathcal L_\sigma f
+ =\delta\int[f(v+w)-f(v)]\,\nu_\sigma(dw).
+\]
+The measure has finite mass for every fixed $\sigma$.  It is even, so
+compensated and uncompensated expressions agree.
+
+As in \eqref{ker:infinite-dyadic}, an annulus of ratio two contains at most
+one radius.  Hence
+\begin{equation}
+ \nu_\sigma\{r<|w|\le2r\}\le2d r^{-\sigma}.
+ \label{ker:lattice-upper}
+\end{equation}
+Its full covariance is
+\begin{equation}
+ \frac\delta2\int w\otimes w\,\nu_\sigma(dw)
+ =\delta\sum_{j=1}^{N}2^{-j\delta}I
+ =\frac{\delta(1-2^{-N\delta})}{2^\delta-1}I
+ \longrightarrow\frac1{\log2}I.
+ \label{ker:lattice-covariance}
+\end{equation}
+Here $N\delta\to\infty$.  For every fixed smooth bounded test $\phi$,
+\begin{equation}
+ \mathcal L_\sigma\phi
+ \longrightarrow\frac1{\log2}\Delta_v\phi
+ \quad\text{locally uniformly}.
+ \label{ker:lattice-limit}
+\end{equation}
+Indeed, split the integral at a fixed $\eta>0$.  By
+\eqref{ker:lattice-upper}, the part with $|w|\ge\eta$ has magnitude at
+most $C\delta\eta^{-\sigma}\|\phi\|_\infty$ and vanishes.  The quadratic
+Taylor term on $|w|<\eta$ converges by
+\eqref{ker:lattice-covariance}; removing the fixed-radius outer covariance
+changes it by a quantity tending to zero.  The Taylor remainder is bounded
+by $C\omega_\phi(\eta)$ using the uniform second-moment estimate.
+First send $\sigma\to2$, then $\eta\downarrow0$.
+
+Nevertheless the function
+\begin{equation}
+ f_\sigma(t,x,v)
+ =\sin\left(\frac{2\pi v_1}{\varepsilon_\sigma}\right)
+ \label{ker:lattice-solution}
+\end{equation}
+satisfies
+\[
+ Tf_\sigma=\mathcal L_\sigma f_\sigma=0,
+ \qquad\sup|f_\sigma|=1.
+\]
+Every jump $2^{-j}e_1$ is an integer multiple
+$2^{N-j}\varepsilon_\sigma$ of its period, while jumps in the other
+coordinates do not affect it.  These are exact bounded smooth solutions.
+At $v=0$ and $v=(\varepsilon_\sigma/4)e_1$, their values differ by one.
+Consequently, for every $0<\beta<1$,
+\[
+ [f_\sigma]_{C_v^\beta(B_1)}
+ \ge(4/\varepsilon_\sigma)^\beta\longrightarrow\infty.
+\]
+This proves the proposition.
+\end{proof}
+
+The small-ball covariance of this finite lattice is zero below its
+smallest jump length $\varepsilon_\sigma$.  Thus it violates precisely
+\eqref{ker:covariance} at the scales where the solutions oscillate.
+Smooth-test convergence examines fixed scales; the weighted argument
+selects scales that may shrink with the operator.  Uniform nondegeneracy
+must survive those selected scales.  This example explains why the
+compactness method requires more than a formal diffusion limit.
+
+
+\section{Nonlinear equations and lower-order terms}\label{nlin:section}
+
+The moment theorem is an estimate for two inequalities.  This has a useful
+consequence: its diffusion need not be represented by a single linear
+operator.  We first record that consequence, then examine precisely which
+changes in the equation preserve the argument.
+
+\subsection{Isaacs operators and bounded velocity drift}
+
+Let $\mathcal L_{\sigma,\nu}$ denote the fully compensated operator of
+Theorem~\ref{ker:theorem}.  Suppose each member of a family
+$\nu_{ab,z}$ satisfies the same annular upper bound and the same
+small-ball covariance lower bound.  The indices $a,b$ may range over
+arbitrary sets.  Consider
+\begin{equation}\label{nlin:isaacs}
+ Tf=\inf_a\sup_b\left\{
+ \mathcal L_{\sigma,\nu_{ab,z}}f
+ +b_{ab}(z)\cdot D_vf+c_{ab}(z)f+\ell_{ab}(z)\right\}+h,
+\end{equation}
+where the operator is well defined and
+\[
+ |b_{ab}|\le B_v,\qquad |c_{ab}|\le C_0,
+ \qquad |\ell_{ab}|\le H_0.
+\]
+All these coefficients may be merely measurable in the base variables.
+Let $\mathcal M^\pm_\sigma$ be the extremals over the underlying measure
+class.  Equation~\eqref{nlin:isaacs} gives
+\begin{equation}\label{nlin:sandwich}
+ \mathcal M^-_\sigma f-B_v|D_vf|-H
+ \le Tf\le
+ \mathcal M^+_\sigma f+B_v|D_vf|+H,
+ \qquad H=\|h\|_\infty+H_0+C_0\|f\|_\infty.
+\end{equation}
+Thus Theorem~\ref{ker:theorem} applies.  In particular, neither convexity nor
+concavity of the nonlinear operator is required.  The statement also
+applies directly to functions satisfying~\eqref{nlin:sandwich}, whether
+or not one chooses an Isaacs representation.
+
+The reason a bounded velocity drift is harmless is visible in the
+normalization.  At the selected velocity scale $r_n$, its coefficient is
+$r_n^{\sigma_n-1}b_{ab}$.  Since $r_n\to0$ and the orders stay above a
+fixed number greater than one, it vanishes at every smooth limiting
+contact.  A bounded zeroth-order term is included in $H$.  No derivative
+bound for the original solution enters either observation.
+
+\subsection{The choice of compensation}
+
+For $1<\sigma<2$, full compensation has the advantage of exact
+homogeneity.  The more usual unit-ball convention is equivalent to it
+up to a controlled velocity drift.  For a receiving measure $\nu$ write
+\[
+ \mathcal L^{\mathrm{cut}}_{\sigma,\nu}f
+ =(2-\sigma)\int
+ \bigl[f(v+w)-f(v)-\mathbf1_{|w|<1}D_vf(v)\cdot w\bigr]\,\nu(dw).
+\]
+Then
+\begin{equation}\label{nlin:cutoff}
+ \mathcal L^{\mathrm{cut}}_{\sigma,\nu}f
+ =\mathcal L_{\sigma,\nu}f+d^{\mathrm{tail}}_\sigma\cdot D_vf,
+ \qquad
+ d^{\mathrm{tail}}_\sigma=(2-\sigma)\int_{|w|\ge1}w\,\nu(dw).
+\end{equation}
+The annular upper mass bound gives
+\[
+ |d^{\mathrm{tail}}_\sigma|
+ \le C B_\nu\frac{2-\sigma}{\sigma-1}.
+\]
+Here $B_\nu$ is the annular constant, and the convention assigns atoms
+on $|w|=1$ to the displayed tail.  Consequently the theorem applies to
+the standard cutoff formulation as well.  For density kernels, direct
+rescaling of that formulation gives the correction
+\[
+ -(2-\sigma)\int_{1<|\zeta|<1/r}
+ \zeta\,k(z,r\zeta)|\zeta|^{-d-\sigma}\,d\zeta,
+\]
+whose magnitude is at most
+$C\Lambda(2-\sigma)(1-r^{\sigma-1})/(\sigma-1)$ for $0<r<1$.
+It tends to zero as $\sigma\uparrow2$, uniformly in the selected scale.
+
+This equivalence does not remove the need for compensation itself.
+An uncompensated principal value may contain a much larger first
+moment.  Section~\ref{nlin:pv-counterexample} gives an exact example.
+
+\subsection{Additional jumps of lower order}\label{nlin:lower}
+
+One may also add a positive jump operator of any fixed order
+$0<\tau<2$:
+\begin{equation}\label{nlin:lower-jumps}
+ J_zf=\int\bigl[f(v+w)-f(v)
+       -\mathbf1_{|w|<1}D_vf\cdot w\bigr]j(z,w)\,dw,
+ \qquad 0\le j(z,w)\le B_\tau|w|^{-d-\tau}.
+\end{equation}
+Such terms can be included in each member of the nonlinear family.
+The near-local threshold and constant may now depend on $\tau,B_\tau$;
+choose the band above $\max\{1,\tau,\alpha\}$.
+
+Here are the estimates that justify this claim.  In the weighted
+normalization let $r_n,b_n,A_n,M_n$ be the selected scale, boundary
+weight, amplitude, and weighted seminorm, and let
+$R_n=c b_n/r_n$.  The rescaled lower-order kernel has the prefactor
+$r_n^{\sigma_n-\tau}$.  The contribution of a patched smooth test on
+$|w|<\eta$ is at most
+$C r_n^{\sigma_n-\tau}\eta^{2-\tau}$.  The intermediate tail is at most
+\[
+ C r_n^{\sigma_n-\tau}
+ \int_\eta^{C R_n}(1+q^\alpha)q^{-1-\tau}\,dq.
+\]
+This tends to zero.  Indeed, the growth integral is bounded when
+$\tau>\alpha$, grows logarithmically when $\tau=\alpha$, and is
+$O(R_n^{\alpha-\tau})$ when $\tau<\alpha$; use $R_n\le C/r_n$ in the
+last two cases.  The uncontrolled exterior contributes at most
+\begin{equation}\label{nlin:lower-outer}
+ C r_n^{\sigma_n-\tau}A_n^{-1}R_n^{-\tau}
+ \le\frac{C}{M_n}b_n^{\sigma_n-\tau}
+          (r_n/b_n)^{\sigma_n-\alpha}\longrightarrow0.
+\end{equation}
+Finally, the cutoff drift is respectively
+$O(r_n^{\sigma_n-\tau})$,
+$O(r_n^{\sigma_n-1}|\log r_n|)$, or
+$O(r_n^{\sigma_n-1})$ as $\tau>1$, $\tau=1$, or $\tau<1$.
+Every contribution therefore disappears in the local limit.
+
+Positivity in~\eqref{nlin:lower-jumps} is used when replacing the
+solution by a test function near a contact.  An arbitrary signed
+singular perturbation is not covered by this argument.  A signed
+finite-mass perturbation, in uncompensated form, is bounded on
+$L^\infty$ and can instead be included in the source bound.
+
+\section{Why an uncompensated skew kernel can destroy regularity}
+\label{nlin:pv-counterexample}
+
+The next construction separates a genuine extension of the theorem
+from an invalid weakening of its hypotheses.  It also shows that a
+small pointwise odd part is insufficient.
+
+\begin{proposition}\label{nlin:pv-failure}
+Fix $d\ge1$, $1\le\sigma<2$, and $0<\lambda<\Lambda$.  There are
+measurable kernels $k_N(v,w)\in[\lambda,\Lambda]$ and globally bounded
+smooth stationary functions $f_N$ such that the uncompensated
+principal-value equation
+\[
+ Tf_N=\PV\int[f_N(v+w)-f_N(v)]
+                k_N(v,w)|w|^{-d-\sigma}\,dw=0
+\]
+holds throughout the equation region, whereas every positive interior
+velocity H\"older seminorm of $f_N$ is unbounded as $N\to\infty$.
+Each kernel is exactly even in a neighborhood of zero, so all these
+principal values exist.  Moreover, the amplitude of its odd part can
+be made smaller than any prescribed positive number.
+\end{proposition}
+
+\begin{proof}
+Set
+\[
+ c=\frac{\lambda+\Lambda}{2},\qquad
+ f_N(t,x,v)=\tanh(Nv_1),
+\]
+and, for $v\in B_3$, define
+\begin{align*}
+ E_N(v)&=c\,\PV\int[f_N(v+w)-f_N(v)]|w|^{-d-\sigma}\,dw,\\
+ O_{\varepsilon,N}(v)&=
+ \int_{\varepsilon<|w|<1}[f_N(v+w)-f_N(v)]
+              \operatorname{sgn}(w_1)|w|^{-d-\sigma}\,dw.
+\end{align*}
+The even-kernel expression $E_N$ is smooth and bounded on the base
+ball for each fixed $N$.  For $|v|\le3$ and $|w|\le1$, the mean value
+theorem gives
+\[
+ [f_N(v+w)-f_N(v)]\operatorname{sgn}(w_1)
+ \ge m_N|w_1|,
+ \qquad m_N=N\operatorname{sech}^2(4N)>0.
+\]
+Consequently, with $c_d'=\int_{S^{d-1}}|\theta_1|\,d\theta$,
+\begin{equation}\label{nlin:odd-divergence}
+ O_{\varepsilon,N}(v)
+ \ge m_N c_d'\int_\varepsilon^1r^{-\sigma}\,dr
+ \longrightarrow\infty
+\end{equation}
+uniformly on the base ball.  The divergence is logarithmic at
+$\sigma=1$ and a power for $\sigma>1$.
+
+Fix any $0<\eta_0\le(\Lambda-\lambda)/2$.  Choose $\varepsilon_N$
+small enough that
+$\sup_{B_3}|E_N|\le\eta_0\inf_{B_3}O_{\varepsilon_N,N}$, and set
+\[
+ a_N(v)=-\frac{E_N(v)}{O_{\varepsilon_N,N}(v)},\qquad
+ k_N(v,w)=c+a_N(v)\operatorname{sgn}(w_1)
+                         \mathbf1_{\varepsilon_N<|w|<1}.
+\]
+Extend the coefficient measurably outside the base region if needed.
+Then $|a_N|\le\eta_0$, so $\lambda\le k_N\le\Lambda$.
+Below the radius $\varepsilon_N$ the kernel is the constant even
+kernel $c$.  Its principal value is therefore well defined, and
+\[
+ \PV\int[f_N(v+w)-f_N(v)]k_N(v,w)|w|^{-d-\sigma}\,dw
+       =E_N(v)+a_N(v)O_{\varepsilon_N,N}(v)=0.
+\]
+Since $f_N$ is independent of $t,x$, its transport derivative is
+also zero.  On the other hand,
+\[
+ \|f_N\|_\infty\le1,\qquad
+ |f_N(N^{-1}e_1)-f_N(0)|=\tanh(1).
+\]
+Thus $[f_N]_{C^\beta(B_1)}\ge\tanh(1)N^\beta$ for every $\beta>0$.
+The same construction works for any prescribed $\eta_0>0$ by taking
+$\varepsilon_N$ smaller.  Multiplication of the equation by
+$2-\sigma$ does not change the conclusion.
+\end{proof}
+
+The mechanism is an uncontrolled first moment on a tiny annulus.
+For an unnormalized kernel $K$, if
+\[
+ m(z)=\lim_{\varepsilon\downarrow0}
+             \int_{\varepsilon<|w|<1}wK(z,w)\,dw
+\]
+exists, the uncompensated principal value equals the cutoff-compensated
+operator plus $m(z)\cdot D_vf$.  In the normalized equation the drift
+coefficient is $(2-\sigma)m(z)$.  A uniform bound on that coefficient
+returns us to Theorem~\ref{ker:theorem}; mere existence of the principal
+value does not provide such a bound.  Proposition~\ref{nlin:pv-failure}
+therefore does not contradict the compensated nonsymmetric theorem.
+
+\section{Nonlinear transport and the role of its velocity derivative}
+\label{nlin:transport}
+
+The transport $v\cdot\nabla_x$ can itself be generalized, provided its
+dependence on velocity remains nondegenerate.
+
+\begin{corollary}\label{nlin:transport-cor}
+Suppose $b:\R^d\to\R^d$ is a global $C^2$ biLipschitz
+diffeomorphism with bounded first and second derivatives and bounded
+inverse derivative.  Replace $T$ by
+$T_b=\partial_t+b(v)\cdot\nabla_x$ in the normalized equation with
+the original increment-even stable density bounds.  Bounded classical
+solutions satisfy a near-local interior H\"older estimate.  Its
+structural data include the biLipschitz constants, $\|D^2b\|_\infty$,
+and the transport speed on the base velocity region.
+\end{corollary}
+
+\begin{proof}
+Put $\xi=b(v)$ and $g(t,x,\xi)=f(t,x,b^{-1}(\xi))$.  Then
+$T_bf=\partial_tg+\xi\cdot\nabla_xg$.  In the collision operator
+make the change
+\[
+ \eta=b(v+w)-b(v).
+\]
+The new receiving density is the old one times
+$|\det Db^{-1}(\xi+\eta)|$.  If both Lipschitz constants are bounded
+by $L\ge1$, then $L^{-1}|\eta|\le|w|\le L|\eta|$.  Uniform stable
+density bounds therefore survive, for example with constants
+$\lambda L^{-(2d+2)}$ and $\Lambda L^{2d+2}$ throughout the
+near-local band.  The new kernel is positive and generally non-even.
+
+In the fully compensated convention the exact additional drift is
+\begin{equation}\label{nlin:transport-drift}
+ d_\sigma(v)=(2-\sigma)\int
+ [b(v+w)-b(v)-Db(v)w]K(v,v+w)\,dw.
+\end{equation}
+Here the original increment evenness cancels the linear term in the
+symmetric principal value.  The remainder is at most
+$\tfrac12\|D^2b\|_\infty|w|^2$ near zero and
+$2\|Db\|_\infty|w|$ outside the unit ball.  Hence
+\begin{equation}\label{nlin:transport-drift-bound}
+ |d_\sigma(v)|\le C\Lambda\left(
+ \|D^2b\|_\infty+
+ \frac{2-\sigma}{\sigma-1}\|Db\|_\infty\right).
+\end{equation}
+The compensated moment theorem with bounded velocity drift now applies
+after localization in the transformed velocity domain.  The map is
+global, so all receiving velocities are legitimate and the whole-strip
+bound is preserved.
+
+The inner transformed velocity region has a positive margin controlled
+by the biLipschitz constants.  Localization in the fixed time and
+space boxes also uses a bound on $|b(v)|$ on the base velocity region,
+for example $|b(0)|+L$.  Derivative bounds alone do not control a large
+constant transport.  Finally, the biLipschitz coordinate map transfers
+the resulting Euclidean H\"older estimate back to $f$.
+\end{proof}
+
+For instance, $b(v)=v+q(v)$ is a global biLipschitz diffeomorphism when
+$\|Dq\|_\infty<1$ and $q$ is globally $C^2$: injectivity follows from
+the Lipschitz bound, and surjectivity follows by solving
+$v=\xi-q(v)$ by contraction.  A bound on $D^2q$ gives the preceding
+corollary.  If unit-ball compensation is used after changing variables,
+the drift in~\eqref{nlin:transport-drift} must have the transformed
+large-jump first moment subtracted, as in~\eqref{nlin:cutoff}.
+
+\subsection{Small bounded spatial drift is insufficient}
+
+An arbitrary additional term $b_x\cdot\nabla_xf$ has a different
+effect.  Its rescaled coefficient is $r^{-1}b_x$, rather than
+$r^{\sigma-1}b_v$.  More decisively, a small amplitude bound alone
+allows it to cancel the transport on a velocity neighborhood.
+
+Fix $0<\varepsilon<1/8$.  Choose smooth cutoffs $\chi,\eta$ with
+$\chi=1$ near zero, $\operatorname{supp}\chi\subset B_\varepsilon$,
+$\eta=1$ on $\operatorname{supp}\chi$, and
+$\operatorname{supp}\eta\subset B_{2\varepsilon}$.  Set
+\[
+ b_x(v)=\eta(v)v_1e_1,\qquad
+ f_N(t,x,v)=\chi(v)\sin(Nx_1).
+\]
+Then $\|b_x\|_\infty\le2\varepsilon$ and
+$Tf_N=b_x\cdot\nabla_xf_N$ exactly.  For any fixed constant even
+stable velocity operator $\mathcal L_v$, define
+\[
+ h_N(t,x,v)=-(\mathcal L_v\chi)(v)\sin(Nx_1).
+\]
+The equation
+\[
+ Tf_N=\mathcal L_vf_N+b_x\cdot\nabla_xf_N+h_N
+\]
+has $\|f_N\|_\infty$ and $\|h_N\|_\infty$ bounded independently of
+$N$, whereas every positive interior spatial H\"older seminorm grows
+like a positive power of $N$.  The same example works with
+$\mathcal L_v=\Delta_v$.  Thus even arbitrarily small bounded spatial
+drift cannot be added without further structure.  The preceding
+diffeomorphism hypothesis controls the velocity derivative of the
+transport and excludes precisely this cancellation.
+
+\section{How far source integrability can be weakened}
+\label{nlin:source}
+
+The scaling identifies a sharp necessary range for an $L^p$ source
+extension.  It also exposes an additional proof obligation which the
+bounded-source argument does not settle.
+
+The kinetic spacetime dimension is
+\[
+ Q_\sigma=\sigma+(1+\sigma)d+d=\sigma+(\sigma+2)d.
+\]
+Under the weighted normalization, an $L^p$ source transforms with
+the factor
+\begin{equation}\label{nlin:source-scaling}
+ r_n^{\sigma_n-Q_{\sigma_n}/p}A_n^{-1}.
+\end{equation}
+Thus the natural subcritical requirement for a kinetic exponent
+$\alpha$ is
+\begin{equation}\label{nlin:source-range}
+ \alpha<\sigma-Q_\sigma/p.
+\end{equation}
+Near order two, positive regularity requires at least $p>2d+1$.
+
+These restrictions are genuine PDE obstructions.  Fix an order
+$0<\sigma<2$, take a nonconstant smooth compactly supported kinetic
+bump $\phi$, and place its center $p$ strictly inside the desired
+interior cylinder.  For small $\varepsilon$, let
+\[
+ f_\varepsilon(z)=a_\varepsilon
+       \phi\bigl(\delta_{\varepsilon^{-1}}^\sigma(p^{-1}\circ z)\bigr),
+ \qquad
+ h_\varepsilon=Tf_\varepsilon-\mathcal L_{\sigma,c}f_\varepsilon,
+\]
+where $\mathcal L_{\sigma,c}$ has a constant positive even kernel.
+For $1\le p<\infty$, homogeneity and the integrable velocity tail of
+the smooth bump give
+\begin{align}
+ \|f_\varepsilon\|_\infty&\le C a_\varepsilon,\nonumber\\
+ \|h_\varepsilon\|_{L^p}&\le C a_\varepsilon
+                   \varepsilon^{Q_\sigma/p-\sigma},\label{nlin:source-bump}\\
+ [f_\varepsilon]_{C^\alpha_{\ell,\sigma}}
+       &\ge c a_\varepsilon\varepsilon^{-\alpha}.
+       \nonumber
+\end{align}
+The source norm may be taken on the original equation region, since
+restriction only decreases it.  If $p\le Q_\sigma/\sigma$, take
+$a_\varepsilon=1$.  The data remain bounded but every positive
+H\"older seminorm diverges.  If $p>Q_\sigma/\sigma$, take
+$a_\varepsilon=\varepsilon^{\sigma-Q_\sigma/p}$; this rules out every
+kinetic exponent larger than $\sigma-Q_\sigma/p$.  Choosing a bump
+that varies in $x$ also forces a Euclidean exponent to satisfy
+\[
+ \beta\le\frac{\sigma-Q_\sigma/p}{1+\sigma}.
+\]
+
+For exponents strictly inside~\eqref{nlin:source-range}, the scaling
+in~\eqref{nlin:source-scaling} is favorable, but a proof still needs
+an additional stability principle.  A small $L^p$ norm does not bound
+the value of the source at a test contact.  One would need a suitable
+$L^p$ viscosity stability theorem or a uniform occupation estimate
+for the approximating nonlocal kinetic operators.  The existing
+bounded-source proof supplies neither automatically.  This is a
+concrete next extension to investigate, rather than a consequence
+already obtained by changing a norm in the theorem.
+
+
+\section{Sharp dependence on the original order}
+\label{quant:sharp-section}
+
+The original equation has no factor $2-\sigma$ in front of its
+collision operator. Its diffusion therefore becomes faster as
+$\sigma\uparrow2$. The exact rescaling in the original proof gives
+more information than an unspecified order-dependent constant.
+
+Write $\delta=2-\sigma$, and let $\alpha\in(0,1)$ be an exponent
+in the uniform normalized near-local estimate. On the original
+phase space define
+\begin{equation}\label{quant:fast-metric}
+ \mathfrak d_{\sigma,\delta}(z,z')=
+ \max\left\{
+ \left(\frac{|t-t'|}{\delta}\right)^{1/\sigma},\ |v-v'|,
+ \left(\frac{|x-x'-\tfrac12(t-t')(v+v')|}{\delta}
+                                      \right)^{1/(1+\sigma)}
+ \right\}.
+\end{equation}
+This quasi-distance records the actual time and space scales of the
+unnormalized equation.
+
+\begin{proposition}[Uniform intrinsic estimate and explicit Euclidean cost]
+\label{quant:sharp-estimate}
+Under the exact original hypotheses, for all orders in the
+established near-local band,
+\begin{equation}\label{quant:intrinsic}
+ [f]_{C^\alpha(\mathfrak d_{\sigma,\delta};Q_{\rm int})}
+ \le C\bigl(\|f\|_{L^\infty(D)}
+                  +\delta\|h\|_{L^\infty(Q)}\bigr).
+\end{equation}
+Consequently, for every fixed $0<\beta\le\alpha/3$,
+\begin{equation}\label{quant:euclidean}
+ \|f\|_{C^\beta(Q_{\rm int})}
+ \le C\delta^{-\beta}
+       \bigl(\|f\|_{L^\infty(D)}
+                  +\delta\|h\|_{L^\infty(Q)}\bigr).
+\end{equation}
+Here $C$ is independent of $\sigma$ throughout that band.
+\end{proposition}
+
+\begin{proof}
+Set $\rho=1/16$, $a=\delta\rho^\sigma$, and use the later point
+$z_0=(t_0,x_0,v_0)$ of a pair as center. The exact normalization is
+\[
+ g(t,y,w)=f(t_0+at,x_0+atv_0+a\rho y,v_0+\rho w).
+\]
+The fixed normalized outer box fits inside the original equation
+region. Its equation has the normalized collision coefficient
+$2-\sigma$ and source bounded by $a\|h\|_\infty$.
+For the inverse image $z'_1$ of the second point, direct substitution
+in the central spatial increment gives
+\[
+ d_\sigma(0,z'_1)=\rho^{-1}
+                          \mathfrak d_{\sigma,\delta}(z_0,z_1).
+\]
+If the distance on the right before division by $\rho$ is at most
+$\rho/4$, then $z'_1$ lies in the normalized core. Its time and
+velocity moduli are at most $4^{-\sigma}$ and $1/4$, and its
+uncentered spatial coordinate is at most
+$3/(2\,4^{1+\sigma})$. The normalized estimate therefore proves
+\eqref{quant:intrinsic} for these pairs. All other pairs are
+controlled by $2\|f\|_\infty$ and the fixed lower bound
+$\rho/4$ for their intrinsic separation.
+
+For the Euclidean conclusion, put $r=|z-z'|$. The bounded velocities
+in the target set imply, when $r\le c\delta$,
+\[
+ \mathfrak d_{\sigma,\delta}(z,z')^\alpha
+ \le C(r/\delta)^{\alpha/(1+\sigma)}
+ \le C(r/\delta)^\beta.
+\]
+For $r>c\delta$, use boundedness again. Adding the supremum norm
+proves \eqref{quant:euclidean}. All domain margins are fixed, and
+$a\le C\delta$, so the source factor $\delta$ is retained.
+\end{proof}
+
+One consequence is a velocity estimate with no loss at all as the
+order tends to two:
+\[
+ [f]_{C_v^\alpha(Q_{\rm int})}
+       \le C(\|f\|_\infty+\delta\|h\|_\infty).
+\]
+For pairs on a characteristic, the modulus in
+\eqref{quant:intrinsic} is $(|\Delta t|/\delta)^{\alpha/\sigma}$;
+for a pure spatial increment it is
+$(|\Delta x|/\delta)^{\alpha/(1+\sigma)}$. These are different
+consequences of the same intrinsic estimate.
+
+\begin{proposition}[Sharpness of the Euclidean loss]
+\label{quant:sharpness}
+For every fixed $\beta\in(0,1)$, the power $\delta^{-\beta}$ in
+\eqref{quant:euclidean} cannot be improved uniformly over the
+original class. This already holds for a constant isotropic kernel
+and smooth solutions with uniformly bounded source and amplitude.
+\end{proposition}
+
+\begin{proof}
+Let $L_\sigma$ denote the unnormalized isotropic operator with
+kernel $|w|^{-d-\sigma}$, and put $c_d=|S^{d-1}|/(2d)$.
+Choose a smooth bounded complex function $g$, with bounded
+derivatives through order four, which equals
+$\exp(a v_1)$ on $B_2$, where $a^2=i/c_d$.
+A smooth cutoff outside $B_3$ gives such a function. In particular,
+$g(0)=1$ and $c_d\Delta g=ig$ on $B_2$.
+
+Symmetrize the collision integral and Taylor expand on $|w|<1$.
+The quadratic term integrates exactly, and the fourth-order
+remainder and outer tail give, uniformly on $B_1$,
+\begin{equation}\label{quant:consistency}
+ \delta L_\sigma g=c_d\Delta g+O(\delta)
+                         =ig+O(\delta).
+\end{equation}
+Indeed the error bounds are $C\delta/(4-\sigma)$ and
+$C\delta/\sigma$ respectively.
+Define
+\[
+ f_\delta(t,x,v)=\operatorname{Re}(e^{it/\delta}g(v)),\qquad
+ h_\delta=T f_\delta-L_\sigma f_\delta.
+\]
+The amplitude is uniformly bounded on the entire original strip.
+Equation \eqref{quant:consistency} gives a uniform source bound in
+the original equation region. At $v=0$,
+$f_\delta(t,x,0)=\cos(t/\delta)$. For sufficiently small $\delta$,
+two times in $(1/2,1)$ have phases zero and $\pi$ and separation
+$\pi\delta$. Hence
+\[
+ [f_\delta]_{C^\beta(Q_{\rm int})}
+                     \ge2(\pi\delta)^{-\beta}.
+\]
+For a prescribed ellipticity pair, use the constant coefficient
+$k=\lambda$ and choose $a^2=i/(c_d\lambda)$ instead.
+The permitted exterior data oscillate in time together with the
+solution; the original hypotheses place no temporal restriction
+on those data.
+\end{proof}
+
+\section{All orders when a positive local diffusion is present}
+\label{quant:hybrid-section}
+
+There is a decisive extension with a different hypothesis:
+uniformly positive local velocity diffusion. It permits the same
+method to treat every order bounded away from zero, even when
+the jump kernel has no lower ellipticity bound.
+
+Use positive raw measures $\nu_{\sigma,z}$ satisfying the annular
+upper bound \eqref{ker:annular}, with constant $J$. No symmetry or
+lower covariance bound is assumed in this section. The operator is
+the explicitly compensated generator
+\begin{equation}\label{quant:cutoff-operator}
+ \mathcal I_{\sigma,\nu}f(z)
+  =(2-\sigma)\int_{\R^d}
+   \bigl[f(t,x,v+w)-f(z)
+       -\one_{\{|w|<1\}}D_vf(z)\cdot w\bigr]\,
+                                      \nu_{\sigma,z}(dw).
+\end{equation}
+The standard cutoff makes this definition meaningful at every
+$\sigma\in(0,2)$ for bounded classical functions. For an even
+measure it agrees with its principal-value form. For singular
+measures the receiving values and their bound are pointwise;
+Lebesgue essential norms alone do not determine the integral.
+In the theorem below and its all-order corollary, the displayed
+norms therefore mean pointwise bounds on the prescribed
+representatives of both $f$ and $h$.
+
+Dyadic summation of the annular bound gives
+\begin{equation}\label{quant:annular-consequences}
+ \begin{split}
+ \nu_{\sigma,z}(|w|>R)&\le\frac{CJ}{\sigma}R^{-\sigma},\\
+ \frac{2-\sigma}{2}\int_{|w|<R}ww^\top\nu_{\sigma,z}(dw)
+                  &\le4J R^{2-\sigma}I .
+ \end{split}
+\end{equation}
+The second bound is uniform over all positive orders. For example,
+the dyadic coefficient is at most
+$2(2-\sigma)/(2^{2-\sigma}-1)<3$, so the displayed constant four
+is sufficient.
+
+\begin{theorem}[Uniform local regularity for a hybrid equation]
+\label{quant:hybrid}
+Fix $0<\ell\le L$, $J<\infty$, $B<\infty$, and
+$\sigma_{\min}>0$. Let $f$ be bounded and classical on the
+normalized outer region and whole-velocity strip, and suppose
+pointwise that
+\begin{equation}\label{quant:hybrid-equation}
+ Tf=A(z):D_v^2f+b(z)\cdot D_vf
+                         +\mathcal I_{\sigma,\nu}f+h,
+\end{equation}
+where
+\[
+ \ell I\le A(z)\le LI,\qquad |b(z)|\le B,\qquad
+                  \sigma\in[\sigma_{\min},2).
+\]
+All base-variable dependence may be measurable. If
+\[
+ 0<\alpha<\min\{1,\alpha_0(d,\ell,L+4J)\},
+\]
+then
+\begin{equation}\label{quant:hybrid-estimate}
+ [f]_{C^\alpha(d_2;\mathcal K)}
+ \le C\bigl(\|f\|_{L^\infty(\mathcal S_*)}
+                    +\|h\|_{L^\infty(\mathcal D_*)}\bigr).
+\end{equation}
+The constant depends on $d,\ell,L,J,B,\sigma_{\min},\alpha$.
+The exponent can be chosen independently of $\sigma_{\min}$.
+The same conclusion holds for the corresponding two-sided local
+and nonlocal extremal inequalities.
+\end{theorem}
+
+\begin{proof}
+We give the tail details because they explain both the extension
+and its limits. Use the weighted selection of
+Section~\ref{sec:selection} with the fixed local distance $d_2$.
+If the estimate fails, normalize the amplitude and source norms
+to at most one and select a half-maximizing pair. Denote its
+distance by $r_n$, its minimum boundary weight by $b_n$, its
+value difference by $a_n$, and its weighted seminorm by $M_n$.
+Then
+\[
+ a_n\ge\tfrac12M_n(r_n/b_n)^\alpha,\qquad
+ r_n/b_n\longrightarrow0,\qquad
+ R_n=cb_n/r_n\longrightarrow\infty.
+\]
+In particular $r_n\to0$. The parabolic kinetic rescaling,
+with time scale $r_n^2$ and space scale $r_n^3$, produces $u_n$
+with a common local $d_2$ H\"older modulus and growth
+$C(1+R^\alpha)$ for $R\le R_n$. A normalized pair has value
+difference one. Passing to a subsequence gives a nonconstant
+continuous ancient limit with this growth.
+
+Let $\sigma_n\to\sigma_0\in[\sigma_{\min},2]$ and put
+$q_n=r_n^{2-\sigma_n}\le1$. The rescaled raw measures
+\[
+ \nu_{n,z}^{\rm sc}(E)=r_n^{\sigma_n}
+                         \nu_{\sigma_n,\Phi_n(z)}(r_nE)
+\]
+obey the same annular bound. In the rescaled equation the jump
+factor is $q_n(2-\sigma_n)$ and its compensation cutoff is
+$|w|<1/r_n$. The local matrix remains between $\ell I$ and
+$LI$, the drift has size at most $Br_n$, and the source is
+bounded by $r_n^2/a_n\le C/M_n$.
+
+\paragraph{The outer receiving values.}
+Outside $|w|<cR_n$, the original bound gives $|u_n|\le C/a_n$.
+Their contribution is therefore at most
+\begin{equation}\label{quant:hybrid-outer}
+ \frac{C(2-\sigma_n)q_n}{\sigma_n a_n}R_n^{-\sigma_n}
+ \le\frac{C}{\sigma_{\min}M_n}
+                             q_nR_n^{\alpha-\sigma_n}.
+\end{equation}
+If $\alpha<\sigma_n$, the last factor is at most one for large
+$n$. If $\alpha\ge\sigma_n$, it is bounded by
+\[
+ C r_n^{2-\alpha}b_n^{\alpha-\sigma_n}\le C r_n^{2-\alpha}.
+\]
+Thus the outer contribution vanishes. This calculation is why
+one need not impose $\alpha<\sigma_{\min}$ in the hybrid theorem.
+
+\paragraph{Intermediate values when $\sigma_0<2$.}
+Fix a small test radius $\eta>0$. Growth and dyadic summation
+bound the contribution from $\eta<|w|<cR_n$ by
+\begin{equation}\label{quant:hybrid-middle}
+ Cq_n(2-\sigma_n)
+     \int_{\eta/2}^{2cR_n}(1+r^\alpha)r^{-1-\sigma_n}\,dr.
+\end{equation}
+On a fixed bounded interval this tends to zero because
+$q_n\to0$. For the remaining growth term use
+\[
+ \int_1^{2cR_n}r^{\alpha-1-\sigma_n}\,dr
+ \le C(1+\log R_n)\max\{1,R_n^{\alpha-\sigma_n}\}.
+\]
+If $\alpha\ge\sigma_n$, multiplication by $q_n$ gives at most
+$C r_n^{2-\alpha}(1+|\log r_n|)$; otherwise it gives at most
+$C r_n^{2-\sigma_n}(1+|\log r_n|)$. Both tend to zero because
+$\sigma_n$ stays strictly below two and $\alpha<1$.
+The smooth inside contribution is bounded by
+$Cq_n\eta^{2-\sigma_n}$, hence also vanishes.
+
+\paragraph{Intermediate values when $\sigma_0=2$.}
+Eventually $\sigma_n>\alpha$. The integral in
+\eqref{quant:hybrid-middle}, extended to infinity, is bounded
+for each fixed $\eta$, while $2-\sigma_n\to0$ and $q_n\le1$.
+It therefore tends to zero. At a smooth contact the inner
+operator has a quadratic covariance between zero and
+$4Jq_n\eta^{2-\sigma_n}I$, by
+\eqref{quant:annular-consequences}. Its Taylor error is bounded
+by $CJ\omega_{D_v^2\phi}(\eta)\eta^{2-\sigma_n}$.
+First let $n\to\infty$, then $\eta\downarrow0$.
+
+\paragraph{Compensation and drift.}
+No evenness was used above. The additional gradient term between
+the test radius and the rescaled compensation cutoff is bounded,
+at the contact, by a fixed multiple of
+\begin{equation}\label{quant:hybrid-gradient}
+ (2-\sigma_n)r_n^{2-\sigma_n}
+                 \int_{\eta/2}^{2/r_n}\rho^{-\sigma_n}\,d\rho.
+\end{equation}
+If $\sigma_n\to2$, this is at most
+$C_\eta(2-\sigma_n)$. If $\sigma_n\to\sigma_0<2$, use
+\[
+ \int_{\eta/2}^{2/r_n}\rho^{-\sigma_n}\,d\rho
+ \le C_\eta(1+|\log r_n|)
+                    \max\{1,r_n^{\sigma_n-1}\}.
+\]
+For $\sigma_n\ge1$ the resulting bound tends to zero as
+$r_n^{2-\sigma_n}(1+|\log r_n|)$; for $\sigma_n\le1$ it tends
+to zero as $r_n(1+|\log r_n|)$. The rescaled bounded drift also
+vanishes at the contact.
+
+\paragraph{The limiting equation.}
+When $\sigma_0<2$, all jumps disappear and the limit belongs to
+the local matrix Pucci class with ellipticity $[\ell,L]$.
+When $\sigma_0=2$, the possible positive semidefinite jump
+covariance adds at most $4JI$. Bounding each smooth contact by
+the matrix extremals therefore places the limit in the class
+with ellipticity $[\ell,L+4J]$. This requires no convergence of
+the rough coefficient fields or measures. The ancient growth
+bound and Theorem~\ref{thm:local-input} force the limit to be
+constant, contradicting the selected pair.
+\end{proof}
+
+The positive number $\ell$ is essential to this argument. The
+constants and the local Liouville exponent may deteriorate as
+$\ell\downarrow0$. Thus this theorem supplies an all-order
+hybrid result without continuing the original pure-jump theorem
+to lower orders.
+
+\section{The lower-order endpoint and the role of far jumps}
+\label{quant:zero-endpoint}
+
+The restriction $\sigma\ge\sigma_{\min}>0$ in
+Theorem~\ref{quant:hybrid} cannot be deleted for the full stable
+tail with normalization $2-\sigma$. There is a simple smooth
+example, even in the presence of the local Laplacian.
+
+Let $\psi$ be smooth, zero on $B_4$, and one outside $B_5$.
+For the isotropic unnormalized operator and $v\in B_3$,
+\begin{equation}\label{quant:small-order-tail}
+ L_\sigma\psi(v)=\frac{|S^{d-1}|}{\sigma}+O(1),
+                         \qquad 0<\sigma\le1.
+\end{equation}
+The error is uniform: increments of modulus at most one give
+zero, those of modulus at least eight give one, and the
+intermediate annulus has bounded mass. Also
+$(8^{-\sigma}-1)/\sigma$ is bounded. Define
+\[
+ g_\sigma(v)=1+\frac{i\psi(v)}{(2-\sigma)|S^{d-1}|},\qquad
+ f_\sigma(t,x,v)=\operatorname{Re}(e^{it/\sigma}g_\sigma(v)).
+\]
+Both amplitudes are uniformly bounded. Inside $B_3$,
+$g_\sigma=1$, so the local Laplacian vanishes. Equation
+\eqref{quant:small-order-tail} gives
+\[
+ \bigl\|Tf_\sigma-\Delta_vf_\sigma
+                     -(2-\sigma)L_\sigma f_\sigma\bigr\|_\infty
+                                                        \le C.
+\]
+Nevertheless $f_\sigma(t,x,0)=\cos(t/\sigma)$, and on any fixed
+interior time interval its Euclidean $C^\beta$ norm is at least
+$c_\beta\sigma^{-\beta}$. Uncontrolled far-jump mass is enough
+to transmit fast oscillations of the permitted exterior data.
+
+The same proof identifies two precise repairs.
+
+\begin{corollary}[Uniform hybrid estimates down to order zero]
+\label{quant:all-positive-orders}
+The conclusion of Theorem~\ref{quant:hybrid} holds uniformly for
+every $\sigma\in(0,2)$, with no $\sigma_{\min}$ in the constant,
+under either of the following modifications:
+\begin{enumerate}
+ \item Multiply \eqref{quant:cutoff-operator} by a number
+ $\gamma_\sigma$ satisfying
+ $0\le\gamma_\sigma\le\min\{1,\sigma\}$.
+ \item Keep the factor $2-\sigma$ on the jumps of size less
+ than one, impose the annular upper bound only on those jumps,
+ and replace the larger jumps by an arbitrary positive jump
+ measure of total rate at most a fixed $J_\infty$.
+\end{enumerate}
+In the second case the constant may also depend on
+$J_\infty$. Neither modification requires symmetry or a lower
+bound on the jump measure.
+\end{corollary}
+
+\begin{proof}
+Only sequences $\sigma_n\to0$ need a new argument.
+In the first case, the factor $\gamma_{\sigma_n}\le\sigma_n$
+cancels the $1/\sigma_n$ in
+\eqref{quant:hybrid-outer}. The constant part of the
+intermediate integral is bounded by
+$Cq_n\gamma_{\sigma_n}\eta^{-\sigma_n}/\sigma_n\to0$.
+Its growth part is controlled by
+$Cr_n^{2-\alpha}(1+|\log r_n|)$. The smooth inner term and
+the compensated gradient term vanish as before. The limiting
+equation is therefore locally elliptic with the same fixed bounds.
+
+In the second case, the large-jump operator is bounded pointwise
+by $2J_\infty\|f\|_\infty$ and can be included in the source.
+For the truncated small-jump part the outer receiving region
+extends only to $|w|<1/r_n$ after rescaling. Its contribution
+is at most
+\begin{equation}\label{quant:truncated-outer}
+ \frac{C(2-\sigma_n)r_n^{2-\alpha}}{M_n}
+        b_n^\alpha\int_{cb_n}^{1}
+                                \rho^{-1-\sigma_n}\,d\rho .
+\end{equation}
+When $\sigma_n\le\alpha/2$,
+\[
+ b_n^\alpha\int_{cb_n}^{1}\rho^{-1-\sigma_n}\,d\rho
+ \le Cb_n^{\alpha-\sigma_n}(1+|\log b_n|)
+ \le C_\alpha.
+\]
+Thus \eqref{quant:truncated-outer} vanishes uniformly. The
+constant part of the intermediate integral is now bounded by
+$C_\eta(1+\log R_n)$, without an infinite-tail factor
+$1/\sigma_n$; multiplication by $q_n$ makes it vanish.
+The growth, inside-test, and compensation estimates are
+unchanged. Orders $\sigma_n\ge\alpha/2$ are already covered
+uniformly by Theorem~\ref{quant:hybrid}. The same Liouville
+contradiction proves both assertions.
+\end{proof}
+
+These repairs isolate a real distinction. With positive local
+ellipticity, small jumps of every order in $(0,2)$ fit the
+parabolic blowup argument. Uniform control of the very largest
+jumps is what permits constants independent of a lower order
+cutoff. In the pure-jump problem, the separate missing ingredient
+at a fixed order remains a nonlocal viscosity Liouville theorem.
+
+
+
+\section{A frozen stable limit at every positive order}
+\label{fro:section}
+
+There is another way to obtain a useful limit: make the variation of the
+kernel small while keeping its order fixed.  The limiting operator is then
+nonlocal, but independent of the base point.  Its ancient Liouville theorem
+can be proved directly, including for singular angular measures and for
+continuous viscosity solutions with polynomial growth.  This gives an
+all-order perturbative extension of the same weighted method.
+
+Let $m$ be a finite even measure on $S^{d-1}$ such that
+\begin{equation}
+ aI\le S_m:=\int_{S^{d-1}}\theta\otimes\theta\,m(d\theta)\le AI,
+ \qquad 0<a\le A<\infty.
+ \label{fro:spectral-bounds}
+\end{equation}
+Define the homogeneous measure
+\begin{equation}
+ \int F(w)\,\nu_{\sigma,m}(dw)
+ =\int_{S^{d-1}}\int_0^\infty
+        F(r\theta)r^{-1-\sigma}\,dr\,m(d\theta),
+ \qquad 0<\sigma<2,
+ \label{fro:measure}
+\end{equation}
+and the normalized even operator
+\begin{equation}
+ L_{\sigma,m}f
+ =\frac{2-\sigma}{2}\int
+       \bigl(f(v+w)+f(v-w)-2f(v)\bigr)\,\nu_{\sigma,m}(dw).
+ \label{fro:operator}
+\end{equation}
+At $\sigma=2$, set $L_{2,m}f=(S_m/2):D_v^2f$.
+
+\begin{theorem}[Frozen ancient Liouville theorem]
+\label{fro:liouville}
+Fix $0<\sigma\le2$ and $0<\alpha<\min\{1,\sigma\}$.
+Let $u$ be a continuous ancient viscosity solution of
+$Tu=L_{\sigma,m}u$, with a continuous trace at time zero.  If
+\begin{equation}
+ \sup_{[-R^\sigma,0]\times B_{R^{1+\sigma}}\times B_R}|u|
+ \le C(1+R)^\alpha\qquad(R\ge1),
+ \label{fro:growth}
+\end{equation}
+then $u$ is constant.  No a priori H\"older seminorm is assumed.
+\end{theorem}
+
+\subsection{Smoothing of the frozen kinetic law}
+
+Here are the kernel facts needed in the proof, with their justification.
+Let $L_t$ be the symmetric stable velocity process generated by
+$L_{\sigma,m}$, and consider its unit-time kinetic endpoint
+$Z=(\int_0^1L_s\,ds,L_1)$.  Its characteristic exponent is
+\[
+ \Phi(\xi,\eta)
+ =(2-\sigma)c_\sigma\int_0^1\int_{S^{d-1}}
+       |\theta\cdot(\eta+s\xi)|^\sigma\,m(d\theta)\,ds,
+ \qquad
+ c_\sigma=\int_0^\infty(1-\cos r)r^{-1-\sigma}\,dr>0.
+\]
+For a unit vector $e$, $|e\cdot\theta|^\sigma\ge|e\cdot\theta|^2$.
+Together with \eqref{fro:spectral-bounds} and compactness of the unit
+sphere in $\R^{2d}$, this gives
+\begin{equation}
+ \Phi(\xi,\eta)\ge c|(\xi,\eta)|^\sigma.
+ \label{fro:symbol}
+\end{equation}
+The second compactness assertion uses
+$\int_0^1|\eta+s\xi|^\sigma ds>0$ for $(\xi,\eta)\ne0$.
+
+Split the driving jumps into $|w|\le1$ and $|w|>1$.
+Let $\Phi_0$ denote the endpoint exponent of the small-jump part.
+The removed exponent is bounded, since the large-jump measure has finite
+mass, so $\Phi_0\ge c|(\xi,\eta)|^\sigma-C$.
+Every derivative of $\Phi_0$ of order at least two is bounded: its radial
+integral is bounded by a constant times
+$\int_0^1r^{k-1-\sigma}dr$ for $k\ge2$.
+The first derivative grows at most linearly, using
+$|\sin(rq)|\le r|q|$.  Differentiating $e^{-\Phi_0}$ therefore gives a
+polynomially bounded factor times a rapidly decreasing exponential.
+Thus $e^{-\Phi_0}$ and its inverse Fourier transform $q$ are Schwartz
+functions.  In particular, the small-jump endpoint law has a smooth
+density; this conclusion does not require a density for $m$.
+
+The large-jump endpoint is compound Poisson.  Each of its marks has the
+form $(s w,w)$ with $0\le s\le1$, and has finite $p$-moment for every
+$0<p<\sigma$.  Its law $\mu$ has the same moment property.
+The full endpoint density is $p_1=q*\mu$, whence, for every derivative
+order $k$ and every $0<p<\sigma$,
+\begin{equation}
+ \int_{\R^{2d}}(1+|z|^p)|D^kp_1(z)|\,dz<\infty.
+ \label{fro:weighted-kernel}
+\end{equation}
+This follows by convolution and
+$1+|z+y|^p\le C_p(1+|z|^p)(1+|y|^p)$.
+The same statements hold on every positive finite time interval, and for
+the sign reversal of the spatial endpoint.  At order two they follow
+directly from the nondegenerate kinetic Gaussian, whose exponent is
+$\tfrac12\int_0^1(\eta+s\xi)^TS_m(\eta+s\xi)ds$.
+
+\subsection{Viscosity solutions have the semigroup representation}
+
+We establish the representation rather than assuming a viscosity-to-weak
+solution equivalence.  On any finite time slab put
+\begin{equation}
+ w(t,y,v)=u(t,y+t v,v).
+ \label{fro:moving}
+\end{equation}
+Then the transport disappears, and a velocity jump $h$ becomes the phase
+jump $C_th=(-t h,h)$.  Thus $w_t=\mathcal A_tw$, where
+\[
+ \mathcal A_tg(z)
+ =\frac{2-\sigma}{2}\int
+       \bigl(g(z+C_th)+g(z-C_th)-2g(z)\bigr)
+                                         \nu_{\sigma,m}(dh).
+\]
+For $s<t$, let $Y_{s,t}=\int_s^t C_\tau\,dL_\tau$ and define
+$P_{s,t}g(z)=\mathbb E[g(z+Y_{s,t})]$.
+This fixes the sign convention also for the skew extension below.  Its characteristic exponent is obtained
+by integrating $\psi(\eta-\tau\xi)$ over $[s,t]$.
+The preceding small-jump argument applies on this interval as well:
+$\int_s^t|\eta-\tau\xi|^\sigma d\tau$ is positive on the unit sphere.
+
+Fix an initial time $s$, and define
+$W(t,\cdot)=P_{s,t}w(s,\cdot)$.
+The growth condition makes $w(s,z)=O(1+|z|^\alpha)$.
+Equation \eqref{fro:weighted-kernel} shows that $W$ is smooth in phase
+variables for $t>s$, with derivatives of at most the same growth.
+It converges locally uniformly to $w(s,\cdot)$ as $t\downarrow s$.
+For the last assertion, combine continuity on compact sets with
+small-time increment convergence in probability and uniform integrability
+from a moment $p$ chosen so that
+\begin{equation}
+ \alpha<p<\min\{1,\sigma\}.
+ \label{fro:moment-choice}
+\end{equation}
+
+The equation $W_t=\mathcal A_tW$ holds classically for $t>s$.
+One way to justify time differentiation without imposing a stronger moment
+is to first smooth for a positive intermediate time.
+The resulting function and all its phase derivatives have growth
+$O(1+|z|^\alpha)$.  Apply the jump formula to this smooth function along
+the additive process, stopped on large balls, and then remove the stop
+using a $p$-moment as in \eqref{fro:moment-choice}.
+The bounded-jump martingale and finite-rate large-jump part have finite
+$p$-moments of their path suprema on a finite slab.
+Translation invariance makes each $\mathcal A_t$ commute with convolution.
+The resulting integral identity is
+$W(t)-W(t_1)=\int_{t_1}^t\mathcal A_\tau W(\tau)\,d\tau$ for $t_1>s$,
+and its integrand is continuous by the same local second-difference and
+tail bounds.  This proves the asserted classical equation.
+
+To compare $w$ and $W$, set $\Psi(z)=(1+|z|^2)^{p/2}$.
+On a fixed finite slab, the symmetric second-difference formula gives
+\[
+ |\mathcal A_t\Psi(z)|\le C\Psi(z).
+\]
+Indeed, small jumps use the Hessian of $\Psi$, and large jumps use their
+finite $p$-moment.  Choose $K\ge C+1$ and write
+$\Phi(t,z)=e^{K(t-s)}\Psi(z)$, so that
+$(\partial_t-\mathcal A_t)\Phi\ge\Phi$.
+
+If comparison failed before a time $T'<0$, consider a positive maximum of
+\[
+ w(t,z)-W(t,z)-\varepsilon\Phi(t,z)-\frac{\eta}{T'-t},
+ \qquad s\le t<T',
+\]
+with sufficiently small $\varepsilon,\eta>0$.
+The maximum cannot occur initially, where $w=W$; it cannot escape to
+spatial infinity, since $p>\alpha$; and the time pole keeps it away from
+$T'$.  At this interior maximum, the smooth upper test is
+$W+\varepsilon\Phi+\eta/(T'-t)$ plus a constant.
+Its patched nonlocal integral is bounded above by the integral of the
+full test, because the maximum is global in phase space and the measure
+is positive.  The viscosity inequality contradicts
+\[
+ (\partial_t-\mathcal A_t)
+       \left(W+\varepsilon\Phi+\frac{\eta}{T'-t}\right)
+ \ge\varepsilon\Phi+\frac{\eta}{(T'-t)^2}>0.
+\]
+Letting the penalties tend to zero gives $w\le W$.
+The same argument for $-w$ gives equality.
+Continuity transmits the representation to the time cap if needed.
+The local Gaussian case uses the identical barrier argument with its
+second-order generator.
+
+\subsection{Proof of the Liouville theorem}
+
+Define
+\[
+ u_R(t,x,v)=R^{-\alpha}u(R^\sigma t,R^{1+\sigma}x,Rv),
+ \qquad R\ge1.
+\]
+The frozen homogeneous equation is invariant under this scaling.
+On the slab $[-1,0]$, the growth of the initial function in moving
+coordinates is bounded uniformly in $R$ by $C(1+|(y,v)|^\alpha)$.
+Apply the representation at time lag one and
+\eqref{fro:weighted-kernel}.  It gives
+\[
+ |D_xu_R(0,0,0)|+|D_vu_R(0,0,0)|\le C,
+\]
+with $C$ independent of $R$.  The representation also establishes the
+existence of these derivatives, including at the continuous time cap.
+Undoing the scaling gives
+\[
+ |D_vu(0)|\le CR^{\alpha-1},
+ \qquad |D_xu(0)|\le CR^{\alpha-1-\sigma}.
+\]
+Both vanish as $R\to\infty$.
+The same argument after any fixed Galilean translation applies at every
+base point; such a translation preserves the equation and the growth
+order in \eqref{fro:growth}.  Hence $u$ is independent of $x,v$.
+The representation between any two times then makes it independent of
+time.  This proves Theorem~\ref{fro:liouville}.
+
+\subsection{Uniform perturbations of a frozen spectral measure}
+
+\begin{theorem}[Small relative variation, uniformly over an order interval]
+\label{fro:perturbative}
+Fix $d$, $0<\sigma_*<2$, the bounds $a,A$ in
+\eqref{fro:spectral-bounds}, and
+$0<\alpha<\min\{1,\sigma_*\}$.
+There are $\varepsilon_0>0$ and $C<\infty$, depending only on these data
+and the fixed domain margins, such that the following holds.
+
+Let $\sigma\in[\sigma_*,2)$, and let $m$ satisfy
+\eqref{fro:spectral-bounds}.  At every base point let $\nu_z$ be an even
+measure with
+\begin{equation}
+ (1-\varepsilon_0)\nu_{\sigma,m}
+       \le\nu_z\le(1+\varepsilon_0)\nu_{\sigma,m}.
+ \label{fro:relative}
+\end{equation}
+The reference $m$ is fixed in the base variables; the measures $\nu_z$
+may otherwise depend measurably on all those variables and on radius.
+Every bounded classical solution of
+\[
+ Tf=\frac{2-\sigma}{2}\int
+       \bigl(f(v+w)+f(v-w)-2f(v)\bigr)\,\nu_z(dw)+h
+\]
+satisfies
+\begin{equation}
+ [f]_{C^\alpha_{\ell,\sigma}(\mathcal K)}
+ \le C\left(\sup_{\mathcal S_*}|f|+\sup_{\mathcal D_*}|h|\right).
+ \label{fro:estimate}
+\end{equation}
+For singular receiving measures the suprema are pointwise.
+The same conclusion holds for the two-sided extremal inequalities over
+the relative interval \eqref{fro:relative}.
+\end{theorem}
+
+\begin{proof}
+If the assertion failed, choose $\varepsilon_n\downarrow0$ and normalized
+solutions with diverging weighted seminorms.  The selection argument of
+Section~\ref{sec:selection} works on the whole compact order interval
+$[\sigma_*,2]$: its quasi-distance constants may depend on $\sigma_*$,
+and individual classical derivatives give finiteness because
+$\alpha<\min(1,\sigma_*)$.  It supplies a nonconstant ancient limit with
+growth exponent $\alpha$ and a vanishing rescaled source.
+In this application the orders converge to $\sigma_0$ rather than
+necessarily to two; the same selection proof gives the limiting distance
+$d_{\sigma_0}$ and growth on the corresponding backward cylinders.
+Homogeneity preserves the frozen reference under every selected dilation.
+
+Pass to $\sigma_n\to\sigma_0\in[\sigma_*,2]$ and to a weakly convergent
+subsequence of angular measures $m_n\to m_0$.
+This compactness follows from
+$m_n(S^{d-1})=\operatorname{tr}S_{m_n}\le dA$;
+the evenness and both covariance inequalities pass to the limit.
+
+Suppose first that $\sigma_0<2$.
+At a patched smooth contact the difference between an admissible operator
+and its frozen reference is bounded by $\varepsilon_n$ times the absolute
+second-difference integral of the patched function.
+For a fixed inner radius this integral is uniformly bounded: use smooth
+quadratic differences inside, the selected $\alpha$-growth outside, and
+the weighted exterior-tail estimate beyond the expanding region.
+Thus that difference vanishes.
+Inside the patched ball, dominated convergence uses the quadratic test
+increment and an order bound strictly below two.
+The frozen integrals converge on each fixed annulus by weak convergence
+of $m_n$, local uniform convergence of the functions, and convergence of
+the orders.  Their tails beyond a radius $R$ are bounded uniformly by
+$CR^{\alpha-\sigma_n}$, apart from the amplified exterior remainder
+$CM_n^{-1}R_n^{\alpha-\sigma_n}\to0$.
+Since $\alpha<\sigma_*$, one may let $R\to\infty$.
+The limit consequently solves the single frozen equation
+$Tu=L_{\sigma_0,m_0}u$ in the viscosity sense.
+
+If $\sigma_0=2$, the fixed-radius tails vanish as in the near-local proof.
+The reference covariance inside radius $\eta$ is exactly
+\[
+ \frac{\eta^{2-\sigma_n}}2 S_{m_n}.
+\]
+The relative error in \eqref{fro:relative} tends to zero, so every smooth
+contact has the same limiting matrix $S_{m_0}/2$, independent of the base.
+Thus the limit solves $Tu=(S_{m_0}/2):D_v^2u$.
+In both cases Theorem~\ref{fro:liouville} contradicts its nonconstant
+normalized pair.
+\end{proof}
+
+The exponent in Theorem~\ref{fro:perturbative} may be any
+$\alpha<\min(1,\sigma_*)$; its admissible relative variation may decrease
+as that endpoint is approached.  There is no restriction by the rough
+local Pucci exponent because the limiting operator here is frozen.
+This extends the isotropic small-contrast regime to singular and
+anisotropic stable reference measures and provides another proof mechanism.
+It includes no added velocity drift at orders at or below one: such a
+term does not vanish under the scaling used in this theorem.
+
+\begin{corollary}[Compensated skew measures above order one]
+\label{fro:skew}
+If $\sigma_*>1$, Theorem~\ref{fro:perturbative} remains valid without
+evenness of either $m$ or $\nu_z$, provided the equation uses the fully
+compensated operator
+\[
+ (2-\sigma)\int
+   [f(v+w)-f(v)-D_vf(v)\cdot w]\,\nu_z(dw).
+\]
+One may also add a velocity drift $b(z)\cdot D_vf$ with
+$|b|\le B_0$; the constants may then depend on $B_0$.
+Any $0<\alpha<1$ is admissible, with a correspondingly chosen
+$\varepsilon_0$.
+\end{corollary}
+
+\begin{proof}
+Full compensation preserves exact homogeneity at every order greater than
+one.  For a skew frozen measure, the real part of its characteristic
+exponent has the same cosine integral and the same lower bound
+\eqref{fro:symbol}.  The compensated small-jump exponent is complex,
+but its first derivative still grows at most linearly, since its integrand
+contains $w(1-e^{i\zeta\cdot w})$; all derivatives of order at least two
+remain bounded.  Its exponential is therefore Schwartz.
+The large-jump component is compound Poisson plus the finite deterministic
+centering $-(2-\sigma)\int_{|w|>1}w\,\nu_{\sigma,m}(dw)$.
+It has every moment below $\sigma$, so the weighted kernel argument and
+viscosity representation apply unchanged.  The Lyapunov calculation uses
+the integrable large-jump first moment to handle compensation.
+
+In the perturbative contact limit the extra gradient tail beyond $R$ is
+bounded by $C R^{1-\sigma}/(\sigma-1)$, uniformly for
+$\sigma\ge\sigma_*>1$.  It is thus tight below order two and vanishes,
+with the normalization $2-\sigma$, in the local limit.
+The lower-order drift becomes $r_n^{\sigma_n-1}b_n$ in the selected
+blowup and tends to zero.  Consequently the limits are again the frozen
+operators just considered, and the same Liouville contradiction proves
+the assertion.
+\end{proof}
+
+\begin{corollary}[Small weak variation of the angular measure]
+\label{fro:weak-angular}
+Keep the data of Theorem~\ref{fro:perturbative}.  For finite angular
+measures define
+\[
+ d_{\rm BL}(m_1,m_2)
+ =\sup_{\|\psi\|_\infty+\operatorname{Lip}(\psi)\le1}
+       \left|\int_{S^{d-1}}\psi\,d(m_1-m_2)\right|.
+\]
+There are $\varepsilon_0>0$ and $C<\infty$ with the same permitted
+dependence such that \eqref{fro:estimate} also holds for receiving measures
+of the form
+\[
+ \int F(w)\,\nu_z(dw)
+ =\int_0^\infty\int_{S^{d-1}}
+       F(r\theta)\,m_{z,r}(d\theta)\,r^{-1-\sigma}\,dr,
+\]
+whenever each $m_{z,r}$ is nonnegative and even and
+\begin{equation}
+ \sup_{z,r} d_{\rm BL}(m_{z,r},m)\le\varepsilon_0
+ \label{fro:weak-closeness}
+\end{equation}
+for one frozen measure $m$ satisfying \eqref{fro:spectral-bounds}.
+The angular dependence on the base $z$ and radius $r$ may be merely
+measurable.
+\end{corollary}
+
+\begin{proof}
+The constant angular test bounds all masses by $dA+\varepsilon_0$;
+the quadratic angular tests bound
+$\|S_{m_{z,r}}-S_m\|\le C_d\varepsilon_0$.
+A selected dilation replaces $m_{z,r}$ by $m_{Z_n(z),r_n r}$, so it
+preserves the uniform bound \eqref{fro:weak-closeness}.
+Repeat the contradiction proof with
+$\varepsilon_n\to0$.
+Inside a fixed patched ball, the angular Lipschitz norm of the smooth
+second difference is $O(|w|^2)$, so the operator error there is bounded
+by $C_\phi\varepsilon_n\eta^{2-\sigma_n}$.
+On a fixed radial annulus $\eta\le|w|\le R$, the selected
+$C^\alpha$ modulus makes the angular integrands a uniformly bounded,
+equicontinuous family.  Uniform approximation of this family by
+Lipschitz functions, followed by the bounded-Lipschitz estimate, makes
+their integral errors tend to zero uniformly at each radius; integration
+over the fixed radial annulus preserves this convergence.
+The large-radius tails are controlled by the mass bound and
+$\alpha<\sigma_*$, exactly as before.
+Below order two the limit is therefore the frozen stable equation;
+at order two the covariance bound gives the same constant matrix
+$S_{m_0}/2$.  The frozen Liouville theorem supplies the contradiction.
+\end{proof}
+
+This version allows small rotations of atomic frames.  If
+$m_{z,r}=(R_{z,r})_\#m$ for orthogonal matrices with
+$\sup_{z,r}\|R_{z,r}-I\|\le\varepsilon$, then
+$d_{\rm BL}(m_{z,r},m)\le m(S^{d-1})\varepsilon$.
+Relative measure domination would generally exclude such a rotation,
+because its atoms move to different directions.
+The weak comparison is required at every radius; comparison at only one
+radius would not supply the estimates used here.
+
+
+\section{Beyond a sublinear H\"older exponent: approximation by velocity-affine functions}
+\label{hig:section}
+
+For kernels close to an even frozen stable measure, the same method can
+prove more than an exponent below one.  The appropriate normalization
+now subtracts an affine function of velocity.  This change retains
+compactness, and evenness cancels the subtracted polynomial in every
+velocity second difference, including the uncontrolled exterior tail.
+
+\subsection{The frozen polynomial Liouville theorem}
+
+\begin{lemma}\label{hig:liouville}
+Let $1\le\gamma<\sigma\le2$, and let $m$ satisfy the evenness and
+covariance assumptions of Theorem~\ref{fro:liouville}.  Every continuous
+ancient viscosity solution of $Tu=L_{\sigma,m}u$, continuous at the cap,
+with
+\[
+ \sup_{[-R^\sigma,0]\times B_{R^{1+\sigma}}\times B_R}|u|
+ \le C(1+R)^\gamma\qquad(R\ge1)
+\]
+is of the form $u(t,x,v)=a+b\cdot v$, with constant $a,b$.
+\end{lemma}
+
+\begin{proof}
+The representation proof in Section~\ref{fro:section} remains valid
+with growth exponent $\gamma$.  Choose a moment exponent
+$\gamma<p<\sigma$; it is allowed to exceed one.  The compound-Poisson
+part has this moment, and the bounded-jump martingale has a finite
+$p$-moment of its path supremum because $p<2$.  The same polynomial
+barrier, weighted density bounds, and stopped jump formula therefore
+give the semigroup representation.  At $\sigma=2$ use the Gaussian
+kernel and any $\gamma<p<2$.
+
+For $u_R=R^{-\gamma}u\circ\delta_R^\sigma$, the unit-lag
+representation bounds $D_v^2u_R$ and $D_xu_R$ on a fixed interior set
+independently of $R$.  Undoing the scaling gives, at each fixed point,
+\[
+ |D_v^2u|\le CR^{\gamma-2},\qquad
+ |D_xu|\le CR^{\gamma-1-\sigma}.
+\]
+Both vanish as $R\to\infty$.  Thus $u$ is independent of $x$ and
+affine in $v$ at each time.  The representation between two times
+preserves affine velocity functions: the symmetric process has finite
+first moment and mean zero since $\sigma>1$.  The coefficients are
+therefore independent of time as well.
+\end{proof}
+
+\subsection{The stronger perturbative estimate}
+
+Write
+\[
+ \mathcal B^-_{r,\sigma}(z)
+ =\{z':t'\le t,\ d_\sigma(z,z')\le r\},
+ \qquad
+ \mathcal P_v^1=\{a+b\cdot v:a\in\R, b\in\R^d\}.
+\]
+For a continuous function define its error of affine approximation by
+\begin{equation}\label{hig:error}
+ E_\sigma(f;z,r)=\inf_{P\in\mathcal P_v^1}
+          \|f-P\|_{L^\infty(\mathcal B^-_{r,\sigma}(z))}.
+\end{equation}
+Fix the small structural $\kappa>0$ used in the weighted selection
+below, and choose
+$0<r_*\le\kappa\inf_{\sigma\in[\sigma_*,2],\,z\in\mathcal K}b_\sigma(z)$.
+This infimum is positive.  All backward balls with
+$z\in\mathcal K$, $r\le r_*$ then lie in $\mathcal D$, uniformly over
+the order interval.  The interior kinetic Campanato
+seminorm is
+\[
+ \mathfrak C_{\sigma,\gamma}(f;\mathcal K)
+ =\sup_{z\in\mathcal K, 0<r\le r_*}
+       r^{-\gamma}E_\sigma(f;z,r).
+\]
+It measures the error after the first velocity Taylor polynomial has
+been removed.
+
+\begin{theorem}\label{hig:main}
+Fix $d$, $1<\sigma_*<2$, the spectral bounds $a,A$ of
+\eqref{fro:spectral-bounds}, and $1<\gamma<\sigma_*$.
+There are $\varepsilon_0>0$ and $C<\infty$, depending only on these
+data and the fixed margins, such that the even small-relative-variation
+class of Theorem~\ref{fro:perturbative}, at any
+$\sigma\in[\sigma_*,2)$, satisfies
+\begin{equation}\label{hig:estimate}
+ \mathfrak C_{\sigma,\gamma}(f;\mathcal K)
+ \le C\left(\sup_{\mathcal S_*}|f|+
+                         \sup_{\mathcal D_*}|h|\right).
+\end{equation}
+Here the solution is classical, with local $C^1$ regularity in $(t,x)$
+and local $C^2$ regularity in $v$, and no bounds on these derivatives
+are assumed.  The same conclusion holds for the corresponding
+two-sided extremal inequalities.  No additional drift is included in
+this statement.
+\end{theorem}
+
+The estimate has the following concrete consequences on the interior:
+\begin{align}
+ \|D_vf\|_\infty+
+ [D_vf]_{C^{\gamma-1}_{\ell,\sigma}(\mathcal K)}
+ &\le C\left(\sup_{\mathcal S_*}|f|+
+                         \sup_{\mathcal D_*}|h|\right),
+                         \label{hig:gradient}\\
+ |f(z')-f(z)-D_vf(z)\cdot(v'-v)|
+ &\le C\left(\sup_{\mathcal S_*}|f|+
+                         \sup_{\mathcal D_*}|h|\right)
+                         d_\sigma(z,z')^\gamma.
+                         \label{hig:taylor}
+\end{align}
+The second estimate is for arbitrary pairs in $\mathcal K$.
+In particular, velocity derivatives are H\"older continuous, and
+increments along a transport characteristic have exponent
+$\gamma/\sigma$, while pure spatial increments have exponent
+$\gamma/(1+\sigma)$.
+
+\subsection{Affine comparison and the Campanato embedding}
+
+We give the elementary estimates that will supply both compactness and
+\eqref{hig:gradient}--\eqref{hig:taylor}.  For
+$P(v)=a+b\cdot(v-v_z)$,
+\begin{equation}\label{hig:coefficients}
+ |a|+r|b|\le C\|P\|_{L^\infty(\mathcal B^-_{r,\sigma}(z))}.
+\end{equation}
+Indeed the ball contains the whole velocity ball $v_z+B_r$ at its
+upper time and spatial center.  An affine function attains its maximum
+absolute value there at least as large as each of $|a|$ and $r|b|$.
+This also proves existence of a best affine approximant in
+\eqref{hig:error}, by compactness of bounded coefficient sets.
+
+Suppose $E_\sigma(g;z,r)\le H r^\gamma$ on the balls in a fixed
+neighborhood, with $\gamma>1$.  Compare best approximants at radii
+$r$ and $r/2$.  Their difference is at most $C H r^\gamma$ on the
+smaller ball; hence their slope difference is at most
+$C H r^{\gamma-1}$ by~\eqref{hig:coefficients}.  The dyadic series is
+summable.  Its limit is a vector $b(z)$, and the slope at scale $r$
+differs from $b(z)$ by at most $C H r^{\gamma-1}$.  The constant terms
+converge to $g(z)$ by continuity.  It follows that, for an earlier
+point $z'$ with $d_\sigma(z,z')\le r$,
+\begin{equation}\label{hig:local-taylor}
+ |g(z')-g(z)-b(z)\cdot(v'-v)|\le C H r^\gamma.
+\end{equation}
+Taking increments at fixed $t,x$ proves $b(z)=D_vg(z)$.
+An initial fixed-radius approximant bounds this derivative by the local
+supremum of $g$ plus $H$.
+
+For two centers at distance $r$, order the later one first.  A backward
+ball of radius $Lr$ at that center contains radius-$r$ balls at both
+centers, where $L$ is a uniform quasi-triangle constant.  Compare the
+two small-ball approximants with one approximant on the larger ball.
+Equation~\eqref{hig:coefficients} gives slope differences
+$O(Hr^{\gamma-1})$.  Passing down the dyadic scales yields
+$|D_vg(z)-D_vg(z')|\le C H r^{\gamma-1}$.
+This also changes the derivative in~\eqref{hig:local-taylor} from
+the later to the earlier endpoint when necessary.  Fixed larger
+separations are controlled by the supremum and the derivative bound.
+These observations prove the announced embedding and, in particular,
+a local uniform modulus from a uniform Campanato bound and a local
+supremum bound.
+
+\subsection{Weighted selection and growth after subtraction}
+
+We prove Theorem~\ref{hig:main} by contradiction.  Use the boundary
+weight $b_\sigma$ from the selection argument and the same small
+structural $\kappa>0$.  Define
+\begin{equation}\label{hig:weighted}
+ M_\sigma(f)=
+ \sup_{z\in\mathcal D, 0<r\le\kappa b_\sigma(z)}
+ b_\sigma(z)^\gamma r^{-\gamma}E_\sigma(f;z,r).
+\end{equation}
+Each individual classical function has finite $M_\sigma$.
+Its first velocity Taylor polynomial has error bounded by
+$C_f(r^2+r^\sigma)$ on a backward ball.  This follows from the
+individual velocity Hessian and $(t,x)$ derivative bounds on the
+larger compact region; the base velocities are bounded.  Since
+$\gamma<\sigma_*$, this proves finiteness without a structural
+derivative estimate.
+
+If the asserted theorem failed, choose relative variations
+$\varepsilon_n\downarrow0$, normalized data
+$\sup|f_n|+\sup|h_n|\le1$, and weighted seminorms $M_n\to\infty$.
+Choose a center $z_n$, radius $r_n$, and a best affine approximant
+$P_n$ with
+\[
+ A_n:=E_{\sigma_n}(f_n;z_n,r_n)
+ \ge\tfrac12 M_n(r_n/b_n)^\gamma,
+ \qquad b_n=b_{\sigma_n}(z_n).
+\]
+The choice $P=0$ gives $A_n\le1$, so
+$r_n/b_n\le(2/M_n)^{1/\gamma}\to0$.  Define
+\begin{equation}\label{hig:blowup}
+ u_n(z)=\frac{f_n(z_n\circ\delta_{r_n}^{\sigma_n}z)
+                       -P_n(v_n+r_n v)}{A_n}.
+\end{equation}
+Then
+\begin{equation}\label{hig:nonaffine}
+ \|u_n\|_{L^\infty(\mathcal B^-_{1,\sigma_n})}=1,
+ \qquad
+ \inf_{P\in\mathcal P_v^1}
+       \|u_n-P\|_{L^\infty(\mathcal B^-_{1,\sigma_n})}=1.
+\end{equation}
+
+As before, let $R_n=c b_n/r_n\to\infty$, with $c$ sufficiently
+small.  Boundary weights are comparable to $b_n$ throughout this
+expanding region.  Equation~\eqref{hig:weighted} and affine
+invariance give
+\begin{equation}\label{hig:local-errors}
+ E_{\sigma_n}(u_n;z,\rho)\le C\rho^\gamma
+\end{equation}
+for the contained balls under consideration.  In particular this
+holds at the origin for $1\le\rho\le R_n$, and for all sufficiently
+small balls about every point in any fixed compact subset of the
+ancient halfspace, once $n$ is large.
+
+To control the function itself on large balls, compare best affine
+approximants $Q_j$ to $u_n$ on balls of radii $2^j$, starting with
+$Q_0=0$.  By~\eqref{hig:coefficients} and
+\eqref{hig:local-errors}, the constant and slope differences between
+$Q_j$ and $Q_{j-1}$ are bounded respectively by
+$C2^{j\gamma}$ and $C2^{j(\gamma-1)}$.  Both geometric sums are
+bounded by their final term, since $\gamma>1$.  Combining this with
+the approximation error yields
+\begin{equation}\label{hig:growth}
+ \sup_{\mathcal B^-_{R,\sigma_n}}|u_n|\le C R^\gamma,
+ \qquad 1\le R\le R_n/2.
+\end{equation}
+The small-scale comparison established above, together with this
+local supremum bound, supplies a uniform local modulus.  For example,
+on fixed compact sets it bounds increments by $C d_{\sigma_n}$,
+and hence by a fixed Euclidean modulus.  Thus a subsequence converges
+locally uniformly, including the cap, to an ancient continuous
+function $u$.  The limit has growth exponent $\gamma$.
+It cannot be velocity-affine: uniform convergence on a fixed compact
+set containing all the unit balls would otherwise contradict
+\eqref{hig:nonaffine}.
+
+\subsection{The tail calculation and the limiting equation}
+
+Both the transport derivative and every even collision operator
+annihilate an affine function of velocity.  Thus the rescaled equation
+has exactly the previous diffusion class, with source bounded by
+\[
+ r_n^{\sigma_n}/A_n
+ \le\frac{2}{M_n}b_n^\gamma r_n^{\sigma_n-\gamma}
+ \le\frac2{M_n}\longrightarrow0.
+\]
+For a center in a fixed compact set, the controlled part of its
+velocity tail is bounded using~\eqref{hig:growth} by
+$C(1+|w|^\gamma)$.  This is integrable against every reference tail
+because $\gamma<\sigma_*$.  Outside the expanding region, the
+subtracted affine function cancels exactly:
+\[
+ \delta_w^2u_n
+   =A_n^{-1}\delta_{r_nw}^2f_n
+       \quad\hbox{at the corresponding original base point}.
+\]
+Consequently the normalized outer contribution is at most
+\begin{equation}\label{hig:outer-tail}
+ C(2-\sigma_n)A_n^{-1}R_n^{-\sigma_n}
+ \le\frac{C(2-\sigma_n)}{M_n}
+                         R_n^{\gamma-\sigma_n}\longrightarrow0.
+\end{equation}
+This cancellation is the reason for retaining evenness in the present
+higher-order statement.
+
+Pass to a convergent order and angular reference measure as in
+Theorem~\ref{fro:perturbative}.  At a limit order below two the
+relative perturbation disappears on each patched test ball and fixed
+annulus, while the tails are tight by $\gamma<\sigma_*$.  The limit
+solves the frozen stable equation.  At order two the tails vanish and
+the limiting equation has the single constant matrix $S_{m_0}/2$.
+In both cases Lemma~\ref{hig:liouville} makes $u$ velocity-affine,
+contradicting~\eqref{hig:nonaffine}.  This proves
+\eqref{hig:estimate}; the Campanato embedding above proves
+\eqref{hig:gradient}--\eqref{hig:taylor}.
+
+\begin{corollary}\label{hig:weak-angular}
+The same higher-order conclusions hold for the even weak-angular
+class of Corollary~\ref{fro:weak-angular}, including its measurable
+radial dependence, with the closeness threshold chosen for $\gamma$.
+\end{corollary}
+
+\begin{proof}
+The selected Campanato bound supplies locally bounded velocity
+gradients.  On each fixed radial annulus the angular second differences
+are therefore a uniformly bounded Lipschitz family.  Their integral
+errors tend to zero under the bounded-Lipschitz closeness assumption.
+Inside the patched test ball the angular Lipschitz norm remains
+$O(r^2)$, so its normalized radial integral costs
+$O(\varepsilon_n\eta^{2-\sigma_n})$.
+Uniform angular mass bounds control the tails with growth exponent
+$\gamma<\sigma_*$; evenness gives exactly the cancellation
+\eqref{hig:outer-tail}.  The weak comparison is assumed at every
+radius and is preserved by dilation, including when the angular
+measure depends on that radius.  Thus the limit is again the same
+frozen operator, and the preceding proof applies.
+\end{proof}
+
+The improvement concerns kernels sufficiently close to a frozen
+reference, with the allowed variation depending on $\gamma$.
+It does not provide this differentiability for the arbitrary-contrast
+near-local class.  Nor does the proof assert the corresponding
+higher-order estimate for general compensated skew kernels: their
+exterior first-difference tails require additional control after an
+affine function has been subtracted.
+
+
+\section{Replacing the global velocity bound by a tail bound}
+\label{sec:tail-data}
+The global receiving-velocity bound is convenient, but can also be
+weakened without changing the compactness argument. We state a simple
+density-kernel version, where the tail norm has an explicit form.
+
+\begin{proposition}[Local amplitude and an integrable exterior tail]
+\label{prop:tail-data}
+Consider the normalized increment-even density equation
+$Tf=(2-\sigma)L_{\sigma,k}f+h$ in the near-local band, with
+$\lambda\le k\le\Lambda$. Suppose $f$ is classical in the equation
+region, and set
+\[
+ M=\sup_{(-3,0]\times B_3\times B_3}|f|,\qquad
+ \mathcal T_\sigma(f)=
+ \sup_{(t,x)\in(-3,0]\times B_3}
+ \int_{|v'|>3}|f(t,x,v')|\,|v'|^{-d-\sigma}\,dv'.
+\]
+If both quantities are finite, then
+\begin{equation}\label{eq:tail-data}
+ [f]_{C^\alpha(d_\sigma;\mathcal K)}
+ \le C\bigl(M+\|h\|_\infty+(2-\sigma)\mathcal T_\sigma(f)\bigr),
+\end{equation}
+with the same type of uniform structural constant as before. Pointwise
+bounds are displayed; the density-kernel essential representative
+convention gives the corresponding essential version.
+\end{proposition}
+
+\begin{proof}
+Set $f^\sharp=f$ for $|v|<3$ and $f^\sharp=0$ outside that ball. On
+$|v|<5/2$, its equation differs from the original one only by the source
+\[
+ (2-\sigma)\int_{|v'|>3}
+        f(t,x,v')\frac{k(z,v'-v)}{|v'-v|^{d+\sigma}}\,dv'.
+\]
+Since $|v'-v|\ge |v'|/6$ on this region, its absolute value is at most
+$C(2-\sigma)\mathcal T_\sigma(f)$, uniformly in the near-local band.
+The truncated function is bounded by $M$ on the whole receiving strip
+and is unchanged on a neighborhood of the intermediate box. Apply the
+bounded theorem with the fixed outer velocity radius $5/2$ and the
+original intermediate and core radii $2$ and $1$. No regularity across
+the truncation sphere is needed because that sphere lies outside the
+equation region used by the estimate.
+\end{proof}
+
+In particular, suitable polynomial growth in the exterior velocities is
+allowed when its exponent is below $\sigma$. For singular receiving
+measures one uses the corresponding actual-measure exterior integral,
+uniformly over the measures in the operator class. A Lebesgue-weighted
+tail alone cannot control a measure supported on a null set.
+
+\section{What remains outside the argument}
+\label{sec:frontier}
+The preceding extensions enlarge both the operator class and, when a
+positive local diffusion is present, the order range. They also identify
+requirements that are genuinely structural. Several further claims
+would still need a new theorem.
+
+\subsection{The arbitrary continuous-viscosity interface}
+The near-local contradiction starts from a \emph{finite} weighted
+H\"older seminorm. Classical regularity supplies finiteness for each
+function. The same proof therefore applies to a viscosity function
+which is already locally $C^\gamma$ for a sufficiently large exponent,
+or otherwise has finite \eqref{eq:weighted}. It yields a structural
+bound independent of that initial seminorm.
+
+Merely replacing the seminorm by one truncated below a small distance
+does not remove this hypothesis. For an elementary diagnostic, let
+\[
+ w(0)=0,\qquad w(r)=\frac1{\log(1/r)}\quad(0<r<e^{-2}).
+\]
+The function is continuous but has no positive H\"older modulus at
+zero. If it is normalized at the truncated scale $\varepsilon$,
+\[
+ \frac{w(\varepsilon r)}{w(\varepsilon)}\longrightarrow1
+ \quad\text{for every fixed }r>0,
+ \qquad \frac{w(0)}{w(\varepsilon)}=0.
+\]
+The normalized functions are not equicontinuous at the origin. This is
+a counterexample to that compactness inference, not a solution of the
+kinetic equation. The PDE would have to supply the missing small-scale
+control by a separate argument.
+
+There is a useful closed extension which requires no such inference.
+If a function is a locally uniform limit of admissible classical
+functions with uniformly bounded amplitudes and sources, every estimate
+proved above passes to the limit. The same is true for a limit in local
+measure after selecting the continuous representative supplied by the
+uniform H\"older estimate. This covers any solution class for which
+such an approximation theorem has independently been established. It
+does not construct the approximation.
+
+The one-sided nonlocal Jensen residual result in the repository
+\cite{Jensen} is valuable but insufficient for this purpose. An
+inf-convolution preserves the appropriate lower inequality; a
+sup-convolution preserves the upper one. They do not automatically
+produce one common smooth sequence satisfying both inequalities with
+uniformly bounded two-sided errors. Applying the bounded-source
+classical estimate to only one of these approximations would be
+circular.
+
+\subsection{The fixed-order obligation for arbitrary contrast}
+The exact remaining obstacle can be expressed as an ancient theorem.
+Fix $\sigma_0\in(0,2)$ and
+$0<\alpha<\min\{1,\sigma_0\}$. Let
+$\mathcal M^\pm_{\sigma_0}$ be the normalized extremals for the original
+even density class with constants $\lambda,\Lambda$.
+
+\begin{proposition}[Conditional fixed-order transfer]
+\label{prop:fixed-transfer}
+Assume every continuous ancient viscosity function satisfying
+\[
+ \mathcal M^-_{\sigma_0}u\le Tu\le
+ \mathcal M^+_{\sigma_0}u
+\]
+on $t<0$, with a continuous trace at zero and growth
+\[
+ \sup_{[-R^{\sigma_0},0]\times B_{R^{1+\sigma_0}}\times B_R}|u|
+ \le C_u(1+R)^\alpha\qquad(R\ge1),
+\]
+is constant. Then the normalized classical $C^\alpha(d_\sigma)$
+estimate holds for all orders in a neighborhood of $\sigma_0$.
+\end{proposition}
+
+\begin{proof}
+This is the fixed-order continuation statement of \cite{FVO}; its
+mechanism is short enough to recall. If the conclusion fails, weighted
+selection at orders $\sigma_n\to\sigma_0$ gives a nonconstant ancient
+limit with the stated growth. Restrict the orders to
+$[\sigma_-,\sigma_+]\Subset(0,2)$ with $\alpha<\sigma_-$. For every
+large fixed $R$, its unpatched exterior contribution is bounded by
+\[
+ C R^{\alpha-\sigma_-}
+ +\frac{C}{M_n}R_n^{\alpha-\sigma_n}.
+\]
+The second term vanishes with $n$, and the first vanishes as
+$R\to\infty$. On a fixed annulus $\eta<|w|<R$, retain the actual
+solution and pass to the limit using local uniform convergence. In the
+small ball use the smooth touching test and the integrable bound
+$|w|^{2-d-\sigma_+}$. Sending $n\to\infty$, then $R\to\infty$, gives
+the full \emph{nonlocal} viscosity inequalities at $\sigma_0$.
+The assumed ancient theorem contradicts the selected pair.
+\end{proof}
+
+At order two, the local theorem supplies the missing input. For a
+perturbation of a frozen stable operator, the constant-coefficient
+ancient theorem in Section~\ref{fro:section} supplies it. For the
+full arbitrary-contrast, base-dependent nonlocal extremal class at a
+fixed lower order, it has not been proved here.
+
+The intermediate tails do not vanish at such an order. They must be
+retained, so the local matrix Pucci theorem cannot replace the missing
+nonlocal theorem. Nor does the known classical estimate at an order
+automatically settle its continuous-viscosity ancient class: a blowup
+limit need not be classical. Finally, openness of a good-order set is
+not by itself continuation to every positive order. Exponents may
+approach zero or constants may diverge at a lower endpoint. A complete
+continuation proof must rule out that degeneration.
+
+\subsection{How much quantitative information is currently available?}
+The exponent in the original normalized theorem can be chosen uniformly
+in a sufficiently small near-local band. The intrinsic normalization
+gives the sharp explicit order dependence proved above. Some local
+probabilistic constants can also be chosen effectively. For example,
+for local ellipticity $aI\le A\le AI$, the occupation argument in the
+companion manuscript permits
+\[
+ \varepsilon=
+ \min\left\{\frac1{4d},
+ \frac{a^2}{36d^2A^2 2^{3d/2}\log 8}\right\},\qquad
+ q=1+\varepsilon,\qquad p=\frac q{q-1}.
+\]
+Indeed $2d(q-1)\le1/2$, and its absorption coefficient
+\[
+ \kappa(q)=
+ \frac{4d^2A^2q^2(q-1)2^{dq}\log8}{(2-q)a^2}
+\]
+is at most $1/2$. This supplies one explicit, nonoptimized occupation
+exponent.
+
+It does not supply a numerical value of $\bar\sigma$ or of the
+small-perturbation tolerance. Those proofs use compactness and
+qualitative contact stability. A numerical threshold would require a
+quantitative finite-scale comparison with the limiting equation, for
+the modulus generated by the selection argument, as well as effective
+constants in the anchored local oscillation estimate. Neither the
+formal smooth-test expansion nor a guessed ellipticity-ratio formula
+provides that comparison.
+
+\subsection{Further regularity and Harnack estimates}
+The even perturbative class has the higher kinetic regularity proved
+above, including velocity-gradient regularity when the kinetic exponent
+exceeds one. For the full arbitrary-contrast moment class, the result
+remains a positive H\"older exponent. No Schauder estimate or Harnack
+inequality for that entire class is established here. Increment
+quotients of a solution need not remain in the same class when the
+coefficients are merely measurable in the base point. The affine
+normalization works in the perturbative regime because its limiting
+equation is frozen and admits a stronger polynomial Liouville theorem.
+
+Similarly, boundedness and an oscillation estimate do not by themselves
+give a nonlocal weak Harnack theorem. The fixed-order probability route
+would need a uniform physical spacetime growth or hitting estimate,
+with the actual jump exits and receiving values included. The
+disappearance of tails near order two avoids that obligation; it does
+not prove it at lower orders.
+
+\subsection{Concrete next mathematical targets}
+The broad arbitrary-contrast pure-jump problem is now separated from
+several tractable extensions. Three next results would make distinct
+progress:
+\begin{enumerate}
+\item A critical-density or weak Harnack estimate for one-sided
+nonlocal kinetic viscosity supersolutions at a fixed order. Together
+with the existing smoothing residual estimate, this could address the
+unrestricted continuous-viscosity and fixed-order interfaces directly.
+\item A quantitative comparison with the frozen or local limiting
+equation at one scale, with constants explicit in the coefficient
+contrast and tail bounds. This would turn the existential order band
+or perturbation tolerance into an effective one.
+\item An $L^p$ source stability or occupation theorem above the scaling
+threshold in Section~\ref{nlin:source}. The bump counterexample fixes
+the necessary integrability; the missing step is controlling source
+contributions at viscosity contacts, not merely computing the scaling.
+\end{enumerate}
+None of these tasks is discharged by the positive local-diffusion
+hybrid theorem: its local lower ellipticity is precisely the extra
+mechanism that the pure-jump problem lacks.
+
+\section{Provenance and scope of the checks}
+\label{sec:provenance}
+The base repository is \texttt{lukasniebel/nonlocal\_kinetic\_KrylovSafonov}.
+All repository references below are pinned to commit
+\begin{center}\small\texttt{6612122f04d0fb6c9613e2093ce3c4e904ce10ac}.\end{center}
+The near-local chain and its earlier scoped reviews are distinguished
+from the deductions made for this companion manuscript. In particular,
+the isotropic small-contrast theorem at every fixed order was already
+present in the repository \cite{SmallContrast,SmallAudit}; it is not
+claimed as a new parameter regime of the original target here.
+
+Three parallel mathematical reconstructions checked complementary
+parts of the new work. The generalized measure theorem and the
+dyadic-lattice counterexample were reconstructed by a second worker.
+The nonlinear extensions, the exact principal-value counterexample,
+and the source-scaling obstruction were checked independently of their
+initial derivation. The explicit original-order estimate and its
+sharpness example were reconstructed separately; the hybrid argument
+and its endpoint repairs received a separate check. The frozen stable
+Liouville proof and perturbation argument were also reconstructed,
+including the polynomial-growth comparison step. The higher-order
+Campanato argument was independently checked through its affine
+normalization, growth estimates, embedding, and exterior cancellation.
+A final integration
+check addressed conventions at atomic jump radii, the meaning of the
+solution norms, and the scaling below order one.
+
+These are separate written model-worker checks within one
+collaboration. They are mathematical scrutiny, not external peer
+review or formal verification. The novel assertions have their proofs
+included above so that the assumptions, tail estimates, and uses of
+compactness can be examined directly.
+
+\begin{thebibliography}{20}
+\bibitem{HZ}
+Z.~Hao and X.~Zhang,
+\emph{Harnack estimates for nondivergence kinetic equations},
+arXiv:2609.15534v1, 14 September 2026.
+\url{https://arxiv.org/html/2609.15534v1}.
+The primary probabilistic occupation and hitting input for the
+established local bridge.
+
+\bibitem{VP}
+Project proof note,
+\repo{local_kinetic_viscosity_pucci_bridge_20261026b.md}
+{Local kinetic viscosity Pucci bridge}, 26 October 2026.
+
+\bibitem{NLB}
+Project proof note,
+\repo{near_local_weighted_holder_blowup_20261026b.md}
+{Normalized near-local weighted H\"older blowup}, 26 October 2026.
+Current representative-clarified version at the pinned snapshot.
+
+\bibitem{NTC}
+Project proof note,
+\repo{near_local_exact_target_corollary_20261026b.md}
+{Near-local exact-target corollary}, 26 October 2026.
+
+\bibitem{ChainAudit}
+Project review,
+\repo{near_local_chain_independent_audit_20261026b.md}
+{Near-local full-chain scoped audit}, 26 October 2026.
+
+\bibitem{RecoveryAudit}
+Project review,
+\repo{near_local_recovery_primary_geometry_audit_20261027.md}
+{Primary-source and one-sided geometry recovery audit}, 27 October 2026.
+
+\bibitem{Mixed}
+Project proof note,
+\repo{near_local_mixed_diffusion_blowup_20261026b.md}
+{Near-local mixed local and nonlocal diffusion blowup}, 26 October 2026.
+The earlier near-local constant-local-diffusion result.
+
+\bibitem{FVO}
+Project proof note,
+\repo{fixed_order_viscosity_liouville_openness_20261027.md}
+{Fixed-order continuation: the exact viscosity Liouville obligation},
+27 October 2026; with the
+\repo{fixed_order_viscosity_openness_independent_audit_20261027.md}
+{associated scoped review}.
+
+\bibitem{Jensen}
+Project proof note,
+\repo{nonlocal_jensen_uniform_residual_20261026b.md}
+{One-sided nonlocal Jensen uniform residual lemma}, 26 October 2026;
+with the
+\repo{nonlocal_jensen_uniform_residual_independent_audit_20261026b.md}
+{associated scoped review}.
+
+\bibitem{Global}
+Project proof note,
+\repo{global_holder_viscosity_liouville_near_two_20261026b.md}
+{Global finite-H\"older viscosity Liouville near order two},
+26 October 2026. Its solution-class qualification is retained here.
+
+\bibitem{SmallContrast}
+Project proof note,
+\repo{small_contrast_holder.md}
+{Small-contrast H\"older theorem}, frozen at the pinned source snapshot.
+
+\bibitem{SmallAudit}
+Project reviews,
+\repo{small_contrast_holder_audit.md}{Small-contrast proof audit} and
+\repo{small_contrast_independent_audit.md}
+{Independent small-contrast reconstruction}.
+
+\bibitem{CLD}
+H.~Chang-Lara and G.~D\'avila,
+\emph{H\"older estimates for non-local parabolic equations with critical
+drift}, arXiv:1408.0676, 2014.
+\url{https://arxiv.org/abs/1408.0676}.
+A contextual nondegenerate parabolic reference for nonsymmetry and
+compensation, not an input asserting the kinetic results proved here.
+\end{thebibliography}
+\end{document}

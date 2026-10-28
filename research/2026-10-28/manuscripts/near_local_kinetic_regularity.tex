@@ -1,0 +1,2044 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=25mm,headheight=14pt]{geometry}
+\usepackage{microtype,booktabs,longtable,array,enumitem,xcolor}
+\usepackage{hyperref,fancyhdr}
+\pdfmapfile{=lm.map}
+\pdfmapfile{+symbols.map}
+\definecolor{ink}{HTML}{172D43}
+\definecolor{linkblue}{HTML}{214F76}
+\hypersetup{colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue,
+ pdftitle={Near-local Holder regularity for kinetic equations with measurable increment-even kernels},
+ pdfauthor={},pdfsubject={A complete exposition of the near-local proof chain}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textsc{Near-local kinetic regularity}}
+\fancyhead[R]{\small Proof manuscript}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{2em}
+\setlist{itemsep=3pt,topsep=5pt}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\fint}{\mathop{\mathchoice{\textstyle\int\mkern-14mu-}{\int\mkern-11mu-}{\int\mkern-9mu-}{\int\mkern-9mu-}}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\PV}{\operatorname{P.V.}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\Lip}{\operatorname{Lip}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\repo}[2]{\href{https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/blob/6612122f04d0fb6c9613e2093ce3c4e904ce10ac/#1}{#2}}
+\newcommand{\blob}[1]{{\footnotesize\texttt{#1}}}
+
+\begin{document}
+\begin{center}
+{\color{ink}\LARGE\bfseries Near-local H\"older regularity\\[4pt]
+for kinetic equations with\\[4pt]
+measurable increment-even kernels\par}
+\vspace{10pt}
+{\large The exact interior estimate for orders sufficiently close to one\par}
+\vspace{7pt}
+{\small An exposition of the audited proof chain\\
+Source snapshot: 27 October 2026\par}
+\end{center}
+\vspace{8pt}
+\begin{abstract}
+We prove the original Euclidean interior H\"older estimate for bounded
+classical solutions of a kinetic equation whose velocity kernel is
+measurable, elliptic, and even in its increment. For each dimension and
+each fixed ellipticity pair, the estimate holds whenever the fractional
+order is sufficiently close to one. The threshold is existential, and
+no continuity of the kernel in the base variables or symmetry between
+source and receiving velocities is required.
+
+The proof combines a local viscosity Liouville theorem with a weighted
+blowup argument. The local theorem is obtained by transferring
+coefficient-uniform diffusion hitting estimates to continuous viscosity
+Pucci supersolutions, then proving weak Harnack and oscillation decay
+with the correct one-sided time geometry. A half-maximizing weighted
+H\"older pair supplies compactness for the nonlocal blowup. Its two
+velocity-tail regions vanish separately, and its limit satisfies a
+local matrix Pucci sandwich. The resulting Liouville contradiction
+gives a normalized estimate; an exact time--space--velocity rescaling
+returns the requested estimate on the original domain.
+\end{abstract}
+
+\paragraph{How to read this manuscript.}
+The theorem and all hypotheses are stated below. Every interface in
+the near-local argument is proved here, including the geometric
+level-set recurrence and the treatment of essential representatives.
+The local probabilistic occupation theorem, a martingale tube estimate,
+and the kinetic covering theorem are identified precisely when used.
+Appendices~\ref{app:occupation} and \ref{app:tube} derive the
+drift-free occupation estimate and the tube bound. The kinetic
+covering statement is the specialized quoted preliminary result.
+The manuscript does not substitute a
+strong-solution regularity theorem for a viscosity theorem.
+Appendix~\ref{app:provenance} records the exact repository sources and
+the scope of their audits.
+
+\setcounter{tocdepth}{1}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{0em}{1.8em}}
+\makeatother
+\begingroup
+\small
+\setlength{\parskip}{0pt}
+\tableofcontents
+\endgroup
+\newpage
+
+\section{The theorem under the original hypotheses}
+\label{sec:theorem}
+
+Write $B_r=\{y\in\R^d:|y|<r\}$, and set
+\[
+ D=[0,1]\times B_1\times\R^d,\qquad
+ Q=(0,1]\times B_1\times B_1,\qquad
+ Q_{\rm int}=(1/2,1)\times B_{1/2}\times B_{1/2}.
+\]
+Throughout, $T=\partial_t+v\cdot\nabla_x$. The H\"older norm in the
+conclusion is the ordinary Euclidean norm:
+\[
+ \|f\|_{C^\beta(U)}
+ =\sup_U|f|+
+   \sup_{\substack{z,z'\in U\\z\ne z'}}
+       \frac{|f(z)-f(z')|}{|z-z'|^\beta}.
+\]
+The $L^\infty$ norms are essential norms. Continuity in the classical
+equation region will connect them with the pointwise values used in
+the proof.
+
+\begin{theorem}[Near-local regularity]\label{thm:main}
+For every $d\ge1$ and every $0<\lambda\le\Lambda<\infty$, there exist
+\[
+ \bar s=\bar s(d,\lambda,\Lambda)<1
+ \quad\hbox{and}\quad
+ \beta=\beta(d,\lambda,\Lambda)\in(0,1)
+\]
+such that the following holds for each $s\in(\bar s,1)$.
+Let $K\ge0$ be measurable and satisfy, for every $(t,x,v)\in Q$
+and every $w\ne0$,
+\begin{align}
+ K(t,x,v,v+w)&=K(t,x,v,v-w),                    \label{eq:original-even}\\
+ \lambda|w|^{-d-2s}
+ &\le K(t,x,v,v+w)\le\Lambda|w|^{-d-2s}.        \label{eq:original-elliptic}
+\end{align}
+Let $f:D\to\R$ be bounded and a classical solution of
+\begin{equation}\label{eq:original-pde}
+ Tf(t,x,v)
+ =\PV\int_{\R^d}\bigl(f(t,x,v')-f(t,x,v)\bigr)
+             K(t,x,v,v')\,dv'+h(t,x,v)
+ \quad\hbox{in }Q,
+\end{equation}
+where $h\in L^\infty(Q)$. Then
+\begin{equation}\label{eq:main-estimate}
+ \|f\|_{C^\beta(Q_{\rm int})}
+ \le C(d,s,\lambda,\Lambda)
+       \bigl(\|f\|_{L^\infty(D)}+\|h\|_{L^\infty(Q)}\bigr).
+\end{equation}
+The estimate is uniform over all kernels and solutions with the
+stated properties.
+\end{theorem}
+
+This is precisely the requested estimate on the requested interior
+set, for an interval of orders adjacent to one. In particular,
+increment evenness in \eqref{eq:original-even} is used only at a fixed
+source velocity. The proof does not require the different condition
+$K(t,x,v,v')=K(t,x,v',v)$. It also imposes no continuity, oscillation
+bound, or differentiability on $K$ as a function of $(t,x,v)$.
+
+We use the usual local differentiability convention for a
+\emph{classical} solution: the derivatives used below exist
+continuously on compact interior subsets, and the truncated
+collision integrals vary continuously in their center. Local
+$C^1$ regularity in $(t,x)$ and $C^2$ regularity in $v$ are a
+sufficient standard realization. These local properties make
+each individual selection seminorm finite and justify the
+classical contact argument. No bound on any such derivative
+is allowed in the final constants.
+All compact differentiability arguments are made below a cap strictly
+less than $t=1$, so no derivative bound at the final time is assumed.
+
+\paragraph{What the quantifiers say.}
+The ellipticity pair is fixed before the order threshold is chosen.
+There is no small-contrast assumption. Both the threshold and the
+exponent may depend on that pair. The proof does not compute
+$\bar s$, and it does not establish the estimate for every
+$s\in(0,1)$. The constant in \eqref{eq:main-estimate} may depend
+on $s$, exactly as the original problem permits.
+
+\section{Why the proof has this form}
+\label{sec:strategy}
+
+Put $\sigma=2s$. For an even coefficient
+$\lambda\le k(z,w)=k(z,-w)\le\Lambda$, define
+\begin{equation}\label{eq:L-def}
+ L_{\sigma,k}f(z)
+  =\PV\int_{\R^d}
+       \bigl(f(t,x,v+w)-f(t,x,v)\bigr)
+                  \frac{k(z,w)}{|w|^{d+\sigma}}\,dw .
+\end{equation}
+Near $\sigma=2$, the useful family is
+\begin{equation}\label{eq:normalized-pde}
+ Tf=(2-\sigma)L_{\sigma,k}f+h.
+\end{equation}
+The factor $2-\sigma$ compensates for the growing mass of the
+quadratic part of a small jump. Indeed,
+\[
+ (2-\sigma)\int_0^\eta r^{1-\sigma}\,dr=\eta^{2-\sigma}.
+\]
+Thus small jumps have a finite second-order limit, while fixed
+nonzero jumps carry vanishing normalized mass.
+
+That observation alone does not prove regularity. A failing H\"older
+estimate may occur at smaller and smaller scales, and the functions
+must be divided by a possibly small oscillation to see a nontrivial
+limit. The normalized far tails can then be large unless they are
+estimated using the same pair selection that creates the blowup.
+Nor can one expect the rough kernels to converge to a coefficient
+field. We instead place every equation between two translation
+invariant extremal operators and pass these inequalities to the
+limit through smooth test functions.
+
+\subsection{Kinetic geometry}
+
+The transport field dictates the Galilean group law
+\begin{equation}\label{eq:group}
+ z_0\circ z=(t_0+t,\ x_0+x+tv_0,\ v_0+v)
+\end{equation}
+and the order-dependent dilations
+\begin{equation}\label{eq:dilations}
+ \delta_r^\sigma(t,x,v)
+     =(r^\sigma t,r^{1+\sigma}x,rv).
+\end{equation}
+A velocity scale $r$ corresponds to a time scale $r^\sigma$ and a
+spatial transport scale $r^{1+\sigma}$. We use the symmetric
+quasi-distance
+\begin{equation}\label{eq:dsigma}
+ d_\sigma(z,z')
+ =\max\left\{
+ |t-t'|^{1/\sigma},\ |v-v'|,\
+ \left|x-x'-\frac{t-t'}2(v+v')\right|^{1/(1+\sigma)}
+ \right\}.
+\end{equation}
+It is invariant under common left translations and homogeneous under
+\eqref{eq:dilations}. Define
+\[
+ [f]_{\alpha,\sigma;U}
+  =\sup_{\substack{z,z'\in U\\z\ne z'}}
+        \frac{|f(z)-f(z')|}{d_\sigma(z,z')^\alpha}.
+\]
+On bounded velocity sets, kinetic H\"older control implies Euclidean
+H\"older control, with exponent $\alpha/(1+\sigma)$.
+The final section will apply this observation after the exact
+normalization of the original equation.
+
+\subsection{The four logical steps}
+
+The proof is organized around four statements.
+
+\begin{enumerate}
+\item \textbf{Local viscosity Liouville.}
+A continuous ancient function in a local matrix Pucci class is
+constant if its kinetic growth is slower than a structural power.
+To prove this for the correct solution class, diffusion estimates
+are transferred by a left-invariant inf-convolution and a
+one-sided approximation error.
+
+\item \textbf{Weighted compactness.}
+If the normalized estimate fails for $\sigma_n\to2$, select a pair
+where a boundary-weighted H\"older quotient is nearly largest.
+Its rescaling has a common local modulus on expanding backward
+domains, yet retains an oscillation of one.
+
+\item \textbf{Local limit.}
+Split the velocity tail at the radius of that expanding domain.
+The inner tail is controlled by the selected growth bound; the
+outer tail is controlled by the original whole-velocity bound and
+the amplitude lower bound. Both vanish. The remaining angular
+second-order operators lie inside a full matrix Pucci class.
+
+\item \textbf{Exact return to the original variables.}
+A deterministic rescaling with time factor
+$(2-\sigma)\rho^\sigma$ produces \eqref{eq:normalized-pde}
+without changing $\lambda,\Lambda$. Its image fits inside the
+original domain. Pairwise control then proves
+\eqref{eq:main-estimate}.
+\end{enumerate}
+
+The local Liouville statement requires special care in time.
+The blowup limit exists on an ancient halfspace with a finite
+upper cap. A local estimate that requires a fixed fraction of
+additional future time would not suffice. The next section proves
+oscillation decay on boxes anchored at their earliest time, and
+then reverses time and space.
+
+
+\section{The local viscosity Liouville theorem}
+\label{sec:local-liouville}
+
+Fix $0<\underline a\le\overline a<\infty$. Constants in this section
+ depend only on $d,\underline a,\overline a$.
+Set $T=\partial_t+v\cdot\nabla_x$ and
+\[
+ \mathcal P^-(H)=\inf_{\underline a I\le A\le\overline a I}A:H,
+ \qquad
+ \mathcal P^+(H)=\sup_{\underline a I\le A\le\overline a I}A:H.
+\]
+We first work in the backward-parabolic convention. A nonnegative
+continuous function $w$ is a lower supersolution if
+\begin{equation}\label{eq:lower-pucci}
+ T\phi(z)+\mathcal P^-(D_v^2\phi(z))\le0
+\end{equation}
+whenever a smooth $\phi$ touches $w$ from below at $z$.
+A continuous function belongs to the two-sided class if it also satisfies
+$T\phi+\mathcal P^+(D_v^2\phi)\ge0$ at upper contacts.
+For a member of this class, both $u-m$ and $M-u$ are lower
+supersolutions whenever they are nonnegative.
+
+The local theorem we need is a Liouville theorem on a time halfspace,
+not merely an interior estimate on cylinders with a fixed margin on
+both sides of time. We shall obtain an oscillation estimate on boxes
+sharing their earliest time. That geometry is what makes the theorem
+applicable to an ancient blowup limit with a finite time cap.
+
+\subsection{Geometric and probabilistic preliminaries}
+
+Use the kinetic group operation and dilation
+\[
+ (a,b,c)\circ(t,x,v)=(a+t,b+x+tc,c+v),\qquad
+ \delta_r(t,x,v)=(r^2t,r^3x,rv),
+\]
+and write $G_{z,r}\zeta=z\circ\delta_r\zeta$. For the local
+geometric arguments use the symmetric group distance
+\[
+ d_K(z,z')=\max\{\|z^{-1}\circ z'\|_K,
+                         \|(z')^{-1}\circ z\|_K\},\qquad
+ \|(t,x,v)\|_K=\max\{|t|^{1/2},|x|^{1/3},|v|\}.
+\]
+It is a metric and is homogeneous under $G_{z,r}$; the elementary
+triangle inequality follows by bounding the group cross term of
+homogeneous degree three. It is equivalent, with dimensional
+constants, to the central-coordinate distance used in the blowup.
+
+We use the following three preliminary results. The occupation
+estimate and the tube bound are proved in Appendices~\ref{app:occupation}
+and \ref{app:tube}; the kinetic covering theorem is quoted in its precise
+geometric form. Their roles are stated separately so that no
+strong-solution regularity theorem is applied to a viscosity limit.
+
+\paragraph{Uniform occupation.}
+For every progressively measurable matrix $A_r$ with
+$\underline a I\le A_r\le\overline a I$, consider
+\[
+ dV_r=\sqrt{2A_r}\,dW_r,\qquad dX_r=V_r\,dr,
+ \qquad Z_r=(t_0+r,X_r,V_r).
+\]
+There exists a finite $p=p(d,\underline a,\overline a)>1+2d$ such
+that, for every fixed time horizon $H$ and nonnegative measurable $F$,
+\begin{equation}\label{eq:occupation-input}
+ \mathbb E\int_0^H F(Z_r)\,dr
+ \le C(d,\underline a,\overline a,H)
+        \|F\|_{L^p(\mathbb R^{1+2d})}.
+\end{equation}
+Here $F$ is understood to vanish outside the relevant time interval.
+The estimate is uniform in the starting point and in the progressive
+coefficient. In particular, stopping in a bounded open set $O$ and
+rescaling by $G_{z,r}$ gives
+\begin{equation}\label{eq:scaled-occupation}
+ \sup_{z_0\in G_{z,r}K}
+ \mathbb E_{z_0}\int_0^{\tau_{G_{z,r}O}}\mathbf1_E(Z_u)\,du
+ \le C r^2
+   \left(\frac{|E\cap G_{z,r}O|}{r^{4d+2}}\right)^{1/p}.
+\end{equation}
+The constant depends on the fixed reference time span. These are
+Theorems 2.8 and 2.10 of \cite{HaoZhang} in the zero-drift case.
+
+\paragraph{Uniform martingale tubes.}
+If $\phi(0)=0$ is absolutely continuous on $[0,H]$ and
+$\int_0^H|\dot\phi|^2\le E$, then for every $\varepsilon>0$
+\begin{equation}\label{eq:tube-input}
+ \mathbb P\left(
+   \sup_{0\le r\le H}
+   \left|\int_0^r\sqrt{2A_u}\,dW_u-\phi(r)\right|
+           <\varepsilon\right)
+ \ge q(d,\underline a,\overline a,H,E,\varepsilon)>0.
+\end{equation}
+This is the zero-drift case of \cite[Lemma A.2]{HaoZhang};
+Appendix~\ref{app:tube} gives an elementary proof and an explicit bound.
+Its uniformity for progressive coefficients is essential.
+
+\paragraph{Kinetic ink-spots.}
+Fix $\mu\in(0,1)$ and an integer $m\ge1$. Let $Q_+=[-1,0]\times\overline B_1\times\overline B_1$ and
+$Q_{z,r}=G_{z,r}Q_+$. Define its predecessor stack by
+\[
+ \overline Q_{z,r}^{\,m}
+ =\left\{\begin{array}{l}
+  -(m+1)r^2\le t-t_z<-r^2,\\
+  |x-x_z-(t-t_z)v_z|\le(m+2)r^3,\\
+  |v-v_z|\le r
+ \end{array}\right\}.
+\]
+There are $c_0\in(0,1)$ and $C_0<\infty$, depending only on $d$,
+with the following property. Suppose $E,F$ are measurable,
+$E\subset F\cap Q_+$, and that
+every $Q_{z,r}\subset Q_+$ with $0<r<1$ and
+$|Q_{z,r}\setminus E|\le\mu|Q_{z,r}|$ satisfies
+$r<r_0<1$ and $\overline Q_{z,r}^{\,m}\subset F$. Then
+\begin{equation}\label{eq:inkspots-input}
+ |E|\le\frac{m+1}{m}(1-c_0\mu)
+             \bigl(|F\cap Q_+|+C_0 m r_0^2\bigr).
+\end{equation}
+This purely geometric result is \cite[Theorem A.3]{HaoZhang}.
+
+\subsection{Controlled paths and hitting a nearly full set}
+
+For a starting point $z=(t_z,x_z,v_z)$ and a velocity control $\phi$,
+the corresponding deterministic kinetic path is
+\[
+ \gamma^{z,\phi}_r
+ =\left(t_z+r,x_z+rv_z+\int_0^r\phi(u)\,du,v_z+\phi(r)\right).
+\]
+Let $K$ be compact and let a compact target $B$ contain an interior
+point $z^\dagger=(t^\dagger,x^\dagger,v^\dagger)$ with
+$t^\dagger-\sup_Kt>0$. Such a target can be reached from every point
+of $K$ by controls with uniformly bounded energy. Indeed, set
+\[
+ h=t^\dagger-t_z,\quad
+ y=x^\dagger-x_z-hv_z,\quad
+ \omega=v^\dagger-v_z
+\]
+and choose
+\begin{equation}\label{eq:quadratic-control}
+ \phi(r)=\left(\frac{6y}{h^2}-\frac{2\omega}{h}\right)r
+       +\left(\frac{3\omega}{h^2}-\frac{6y}{h^3}\right)r^2,
+ \qquad 0\le r\le h.
+\end{equation}
+Then $\phi(0)=0$, $\phi(h)=\omega$, and
+$\int_0^h\phi=y$, so $\gamma_h^{z,\phi}=z^\dagger$.
+Moreover,
+\[
+ \int_0^h|\dot\phi|^2\,dr
+ \le16\left(\frac{|y|^2}{h^3}+\frac{|\omega|^2}{h}\right).
+\]
+The positive lower bound on $h$ and bounded geometry make this
+uniform. Extending $\phi$ constantly for a sufficiently short
+structural time $\kappa>0$ makes the path follow
+$(t^\dagger+r,x^\dagger+rv^\dagger,v^\dagger)$ inside $B$.
+An open bounded neighborhood $O$ of all these paths can be chosen
+with a fixed positive distance from its boundary. The same construction
+works uniformly for a bounded family of targets with a fixed interior
+radius and a fixed positive time gap.
+
+The tube input now yields a uniform probability $\ell>0$ of following
+one of these paths closely enough to stay in $O$ and spend at least
+$\kappa$ units of time in $B$. To see the positional control, a
+velocity error bounded by $\varepsilon$ on $[0,H]$ produces a position
+error at most $H\varepsilon$. Choosing $\varepsilon$ sufficiently
+small controls both coordinates in $d_K$. Under dilation, the
+control becomes $\phi_r(u)=r\phi(u/r^2)$; its energy is unchanged,
+and the residence time is $\kappa r^2$. Consequently
+\begin{equation}\label{eq:link-hit}
+ \inf_{z_0\in G_{z,r}K}
+ \mathbb P_{z_0}(T_{G_{z,r}B}<\tau_{G_{z,r}O})\ge\ell,
+ \qquad
+ \inf_{z_0\in G_{z,r}K}
+ \mathbb P_{z_0}\left(
+  \int_0^{\tau_{G_{z,r}O}}\mathbf1_{G_{z,r}B}(Z_u)\,du
+                  \ge\kappa r^2\right)\ge\ell.
+\end{equation}
+Here and below $T_E$ denotes first hitting of $E$, and $\tau_O$
+first exit from $O$.
+
+If $E\subset G_{z,r}B$ occupies all but a fraction $\mu$ of that
+target, failure to hit $E$ on the residence event forces at least
+$\kappa r^2$ occupation of $G_{z,r}B\setminus E$. The stopped
+occupation estimate therefore gives
+\[
+ \mathbb P_{z_0}(T_E<\tau_{G_{z,r}O})
+ \ge\ell-\frac{C}{\kappa}(\mu|B|)^{1/p}.
+\]
+Choose $\mu>0$ so that $C(\mu|B|)^{1/p}\le\kappa\ell/2$.
+Then
+\begin{equation}\label{eq:nearfull-hit}
+ \inf_{z_0\in G_{z,r}K}
+ \mathbb P_{z_0}(T_E<\tau_{G_{z,r}O})\ge\ell/2.
+\end{equation}
+All constants are independent of the coefficient and of the scale.
+
+\subsection{Passing these estimates to continuous viscosity supersolutions}
+
+The preceding probabilities are available for smooth coefficients.
+We next explain why they imply estimates for a merely continuous
+viscosity supersolution. The construction requires no limiting
+feedback process.
+
+Fix a compact working region, with an open relatively compact
+neighborhood $\Omega_0$ on which $w$ is continuous and nonnegative.
+For small $\varepsilon>0$ set
+\begin{equation}\label{eq:group-infconv}
+ w_\varepsilon(z)
+ =\min_{y\in\overline{\Omega_0}}
+       \left\{w(y)+\frac{|y\circ z^{-1}|^2}{2\varepsilon}\right\},
+ \qquad
+ y\circ z^{-1}=(y_t-t,y_x-x-t(y_v-v),y_v-v).
+\end{equation}
+The zero-shift competitor gives $0\le w_\varepsilon\le w$.
+Every minimizing shift is $O(\sqrt\varepsilon)$ on the smaller
+working region. On compact sets such group shifts also have small
+Euclidean displacement, so their endpoints lie inside $\Omega_0$ and
+$w_\varepsilon\to w$ uniformly there.
+
+Both $T$ and $D_v$ commute with pullback by a fixed left translation.
+At a lower contact $z_0$ choose a minimizing shift
+$\zeta_0=y_0\circ z_0^{-1}$. The touching function is also a lower
+test for
+$w(\zeta_0\circ z)+|\zeta_0|^2/(2\varepsilon)$ near $z_0$.
+It follows that $w_\varepsilon$ satisfies
+\eqref{eq:lower-pucci}. For fixed $y$, the penalty in
+\eqref{eq:group-infconv} has a uniformly bounded upper Euclidean
+Hessian on compact sets. Thus $w_\varepsilon$ is locally semiconcave
+in all variables, not just in velocity.
+
+At an Alexandrov differentiability point, its quadratic expansion
+minus $\eta|z-z_0|^2$ gives a lower test on a sufficiently small
+neighborhood. Letting $\eta\downarrow0$ gives
+\[
+ Tw_\varepsilon+\mathcal P^-(D_v^2w_\varepsilon)\le0
+ \quad\hbox{almost everywhere}.
+\]
+Fix $\varepsilon$ and mollify in the Euclidean variables, writing
+$u_\delta=w_\varepsilon*\rho_\delta$ on a smaller region. Then
+$u_\delta\ge0$, $u_\delta\to w_\varepsilon$ uniformly, and
+$D_v^2u_\delta\le C_\varepsilon I$.
+Differentiation of the distributional Hessian measure shows that
+$D_v^2u_\delta$ converges almost everywhere to the Alexandrov
+Hessian. The first derivatives converge almost everywhere as well.
+Hence
+\begin{equation}\label{eq:positive-residual}
+ r_\delta:=
+ [Tu_\delta+\mathcal P^-(D_v^2u_\delta)]_+
+ \longrightarrow0\quad\hbox{in every finite local }L^p.
+\end{equation}
+Indeed the convergence is pointwise almost everywhere, and the
+positive part is bounded uniformly in $\delta$: first derivatives
+are bounded by local Lipschitz continuity, positive Hessian
+eigenvalues are bounded by semiconcavity, and negative eigenvalues
+can only decrease $\mathcal P^-$. This argument does not assert
+$L^p$ convergence of the full Hessian.
+
+To choose coefficients smoothly, define
+\[
+ A_\tau(H)=\underline a I+
+ \frac{\overline a-\underline a}{2}
+ \left[I-H(H^2+\tau^2I)^{-1/2}\right].
+\]
+For every symmetric $H$,
+\[
+ \underline a I\le A_\tau(H)\le\overline a I,
+ \qquad
+ 0\le A_\tau(H):H-\mathcal P^-(H)
+ \le\frac d2(\overline a-\underline a)\tau.
+\]
+The last estimate is scalar on each eigenvector and follows from
+$0\le|h|-h^2/\sqrt{h^2+\tau^2}\le\tau$.
+Use $A(z)=A_\tau(D_v^2u_\delta(z))$ and extend it smoothly outside
+the working region by convex interpolation with $\underline a I$.
+Its diffusion exists globally and has generator $T+A:D_v^2$.
+
+For a compact $E\Subset O$, stopped It\^o's formula gives
+\begin{equation}\label{eq:stopped-approx}
+ u_\delta(z_0)
+ \ge\mathbb P_A(T_E<\tau_O)\inf_Eu_\delta
+   -\mathbb E_A\int_0^{T_E\wedge\tau_O}
+           (r_\delta+C\tau)(Z_u)\,du.
+\end{equation}
+Nonnegativity discards the other stopped endpoints.
+By \eqref{eq:occupation-input} the error is bounded by
+$C_O(\|r_\delta\|_{L^p}+\tau)$, uniformly in the selected smooth
+coefficient. First let $\delta\downarrow0$, then $\tau\downarrow0$,
+and finally $\varepsilon\downarrow0$.
+The uniform probability bounds \eqref{eq:link-hit} and
+\eqref{eq:nearfull-hit} survive this passage.
+Measurable sets are handled by compact approximation, after reducing
+the density threshold by a fixed factor if necessary.
+
+Consequently every nonnegative continuous viscosity lower
+supersolution satisfies the following two inequalities for each
+fixed admissible linked geometry, at all its kinetic translates
+and scales:
+\begin{align}
+ \inf_{G_{z,r}K}w&\ge\ell\inf_{G_{z,r}B}w,
+                                                    \label{eq:doubleball}\\
+ |G_{z,r}B\setminus\{w\ge L\}|\le\mu|G_{z,r}B|
+ &\quad\Longrightarrow\quad
+ \inf_{G_{z,r}K}w\ge\ell_1L.               \label{eq:criticaldensity}
+\end{align}
+The argument transfers uniform estimates; it does not claim a
+stochastic representation of $w$ for a limiting coefficient.
+
+\subsection{The complete level-set recurrence}
+
+Let
+\[
+ K_0=[-1,-1/2]\times\overline B_1\times\overline B_1.
+\]
+There is linked geometry from $K_0$ to $Q_+$ with a positive
+residence time. Denote its density and value constants by
+$\mu\in(0,1/2)$ and $\ell_{\mathrm{cd}}>0$.
+Choose an integer $m$ so large that
+\[
+ \vartheta:=\frac{m+1}{m}(1-c_0\mu)<1.
+\]
+Next fix $S\ge m+10$ and let
+\[
+ Q_-^S=[-S-1,-S]\times\overline B_1\times\overline B_1.
+\]
+Assume for now that $w$ is nonnegative on a sufficiently large
+bounded region containing all the linked domains below and that
+$\inf_{Q_-^S}w<1$.
+
+Take a cylinder $Q_{z,r}\subset Q_+$ on which the fraction of
+$\{w>M^k\}$ is at least $1-\mu$. Critical density implies
+\begin{equation}\label{eq:dense-cylinder-value}
+ \inf_{G_{z,r}K_0}w\ge\ell_{\mathrm{cd}}M^k.
+\end{equation}
+The reference stack
+\[
+ \overline Q^{\,m}=[-(m+1),-1]\times
+                      \overline B_{m+2}\times\overline B_1
+\]
+can be linked to $K_0$. If $\ell_m>0$ is its double-ball constant,
+\eqref{eq:dense-cylinder-value} yields
+\[
+ \inf_{\overline Q_{z,r}^{\,m}}w
+     \ge\ell_m\ell_{\mathrm{cd}}M^k.
+\]
+Thus $M>(\ell_m\ell_{\mathrm{cd}})^{-1}$ implies
+\begin{equation}\label{eq:stack-level}
+ \overline Q_{z,r}^{\,m}\subset\{w>M^{k-1}\}.
+\end{equation}
+
+We next show that cylinders of density $1-\mu$ at level $M^k$
+must have a quantitatively small radius. Set
+\[
+ z_j=(1-4^j,0,0),\qquad K_j=G_{z_j,2^j}K_0,
+ \qquad j_r=\lceil\log_2(1/r)\rceil.
+\]
+The reference sets $K_1$ and $K_0$ are linked. Write
+$\ell_*\in(0,1)$ for their double-ball constant. Since
+$G_{z_j,2^j}z_\ell=z_{j+\ell}$, for $0\le j<j_r$
+the pair $(G_{z,r}K_{j+1},G_{z,r}K_j)$ is a translate and dilation
+of $(K_1,K_0)$ at scale $r2^j<1$. Iterating gives
+\begin{equation}\label{eq:dyadic-propagation}
+ \inf_{G_{z,r}K_{j_r}}w
+       \ge\ell_*^{j_r}\ell_{\mathrm{cd}}M^k.
+\end{equation}
+The final scale $r2^{j_r}$ lies in $[1,2)$.
+The point obtained from $(-2/3,0,0)\in K_0$ under this last
+transformation has a fixed positive interior radius in
+$G_{z,r}K_{j_r}$ and has time coordinate
+\[
+ t_z+r^2-\frac53(r2^{j_r})^2>-8.
+\]
+All final target sets have bounded diameter. The positive gap from
+$Q_-^S$ therefore supplies one uniform final link. If $\ell_H>0$
+is its double-ball constant, then
+\[
+ 1>\inf_{Q_-^S}w
+ \ge\ell_H\ell_*^{j_r}\ell_{\mathrm{cd}}M^k
+ \ge c_*r^\gamma M^k,
+\]
+where
+\[
+ \gamma=\log_2(1/\ell_*),\qquad
+ c_* =\ell_H\ell_*\ell_{\mathrm{cd}}.
+\]
+Hence every such cylinder has
+\begin{equation}\label{eq:density-radius}
+ r<r_k:=(c_*M^k)^{-1/\gamma}.
+\end{equation}
+All the outer linked domains used here fit in one structural bounded
+region: the centers $z$ lie in $Q_+$, the intermediate scales are
+less than one, and the last target scales are less than two.
+
+Write $a_k=|\{w>M^k\}\cap Q_+|$. Choose $M$ large enough that,
+in addition to the stack condition,
+\[
+ M>c_*^{-1},\qquad q:=M^{-2/\gamma}\le\vartheta/2.
+\]
+For $k\ge1$, apply \eqref{eq:inkspots-input} with
+\[
+ E=\{w>M^k\}\cap Q_+,\qquad
+ F=\{w>M^{k-1}\},\qquad r_0=r_k.
+\]
+Equations \eqref{eq:stack-level} and \eqref{eq:density-radius}
+verify its hypotheses. Therefore
+\[
+ a_k\le\vartheta a_{k-1}
+       +C_0m\vartheta c_*^{-2/\gamma}q^k.
+\]
+Set $D=C_0m\vartheta c_*^{-2/\gamma}$. Since
+$a_0\le|Q_+|$ and $q\le\vartheta/2$,
+\begin{equation}\label{eq:levelset-decay}
+ a_k\le\vartheta^k|Q_+|
+       +D\sum_{j=1}^k\vartheta^{k-j}q^j
+ \le (|Q_+|+D)\vartheta^k.
+\end{equation}
+
+Choose
+\[
+ p_0=\frac{\log(1/\vartheta)}{2\log M}>0.
+\]
+Then $M^{p_0}\vartheta=\sqrt\vartheta<1$, so summing the
+distribution function by the levels $M^k$ gives
+$\int_{Q_+}w^{p_0}\le C$ under the normalization
+$\inf_{Q_-^S}w<1$. Apply this to
+$w/(\inf_{Q_-^S}w+\eta)$ and let $\eta\downarrow0$ to obtain
+\begin{equation}\label{eq:viscosity-wharnack}
+ \left(\fint_{Q_+}w^{p_0}\right)^{1/p_0}
+       \le C_H\inf_{Q_-^S}w.
+\end{equation}
+This proves weak Harnack for the continuous viscosity class using
+only the transferred growth inequalities and a geometric covering
+argument.
+
+\subsection{Anchoring the earliest time}
+
+It remains to check that the preceding argument can be carried out
+using values only after the earliest time of $Q_-^S$.
+The complete list of starting sets has the following lower time bounds:
+\[
+ \begin{array}{c|c}
+  \text{starting set}&\text{earliest possible time}\\ \hline
+  G_{z,r}K_0&-2\\
+  \overline Q_{z,r}^{\,m}&-(m+2)\\
+  G_{z,r}K_j\ (j\le j_r)&t_z+r^2-2(r2^j)^2>-9\\
+  Q_-^S&-S-1.
+ \end{array}
+\]
+Because $S\ge m+10$, none starts before $-S-1$.
+Every associated diffusion has increasing deterministic physical
+time. Intersecting its outer domain with
+$\{t>-S-1-\eta\}$ therefore changes none of the relevant hitting
+or exit events, for any $\eta>0$. The original probability lower
+bounds remain valid. This observation does not assert a uniform
+distance from the newly introduced lower boundary.
+For each fixed $\eta$, perform the smooth approximation with a
+smaller margin and remove its parameters first. The resulting
+Harnack constants are independent of $\eta$.
+
+Let $u$ be in the two-sided class. On a structural outer region
+including the small earlier margin, let $m_0=\inf u$,
+$M_0=\sup u$, and $D_0=M_0-m_0$. At least one of $u-m_0$ and
+$M_0-u$ is at least $D_0/2$ on a subset of $Q_+$ of relative
+measure at least $1/2$. Apply \eqref{eq:viscosity-wharnack} to that
+nonnegative lower supersolution. It is at least $cD_0$ throughout
+$Q_-^S$, where
+\[
+ c=C_H^{-1}2^{-1-1/p_0}>0.
+\]
+Thus its oscillation there is at most $(1-c)D_0$.
+
+After translating time by $S+1$, $Q_-^S$ becomes
+$E_1=[0,1]\times\overline B_1\times\overline B_1$.
+All required future domains fit inside $E_A$ for a structural
+$A>1$, where
+\[
+ E_R=[0,R^2]\times\overline B_{R^3}\times\overline B_R.
+\]
+Normalize first by extrema on $E_A$ with the small earlier-time
+strip adjoined; then remove that strip by compact continuity.
+We obtain
+\begin{equation}\label{eq:anchored-contraction}
+ \operatorname{osc}_{E_1}u\le(1-c)
+                           \operatorname{osc}_{E_A}u.
+\end{equation}
+Left translation and kinetic dilation preserve the class, and the
+small earlier margin is not part of the structural radius $A$.
+In particular that margin may shrink after a large dilation, since the
+probability constants do not depend on it.
+Iteration at the same earliest time yields
+\begin{equation}\label{eq:anchored-holder}
+ \operatorname{osc}_{E_r}u
+   \le C(r/R)^{\alpha_0}\operatorname{osc}_{E_R}u,
+ \qquad 0<r\le R,
+ \qquad \alpha_0=-\frac{\log(1-c)}{\log A}>0.
+\end{equation}
+We may reduce $\alpha_0$ below one.
+
+\begin{lemma}[Ancient local Liouville theorem]\label{lem:local-liouville}
+Let $U$ be continuous on $\{t\le0\}$ and satisfy, in the
+continuous-viscosity sense on $\{t<0\}$,
+\[
+ \mathcal P^-(D_v^2U)\le TU\le\mathcal P^+(D_v^2U).
+\]
+Suppose, for every $R\ge1$,
+\[
+ \sup_{[-R^2,0]\times B_{R^3}\times B_R}|U|
+       \le C(1+R)^\alpha,
+ \qquad 0<\alpha<\alpha_0.
+\]
+Then $U$ is constant.
+\end{lemma}
+
+\begin{proof}
+The change $u(t,x,v)=U(-t,-x,v)$ puts the inequalities in the
+backward-parabolic convention on $t>0$. Fix an earliest time
+strictly greater than zero and a fixed forward box starting there.
+The transformed growth condition bounds the oscillation on its
+radius-$R$ enlargement by $C'(1+R)^\alpha$. A fixed Galilean
+translation changes the spatial radius by only $O(R^2)$, which is
+absorbed by the $O(R^3)$ spatial size. Letting $R\to\infty$ in
+\eqref{eq:anchored-holder} makes the oscillation on the fixed box
+zero, because $\alpha<\alpha_0$. Enlarging the fixed box and then
+lowering its earliest time proves constancy on $t>0$.
+Continuity gives the value on the finite cap, and reversing the
+change of variables proves the claim.
+\end{proof}
+
+\section{The normalized near-local estimate}
+\label{sec:normalized}
+
+We now return to the nonlocal equation. The local result from
+Section~\ref{sec:local-liouville} will be applied with
+\begin{equation}\label{eq:local-ellipticity}
+ c_d=\frac{|S^{d-1}|}{2d},\qquad
+ \underline a=c_d\lambda,\qquad \overline a=c_d\Lambda .
+\end{equation}
+Let $\alpha_0>0$ be its Liouville exponent for this ellipticity pair,
+and fix once and for all
+\begin{equation}\label{eq:alpha-choice}
+ 0<\alpha<\min\{1,\alpha_0\}.
+\end{equation}
+For instance, one may choose half the minimum on the right. All
+constants below are structural once this choice is made.
+
+Set
+\[
+ \begin{aligned}
+ \mathcal S_*&=(-3,0]\times B_3\times\R^d,&
+ \mathcal D_*&=(-3,0]\times B_3\times B_3,\\
+ \mathcal D&=(-2,0]\times B_2\times B_2,&
+ \mathcal K&=(-1,0]\times B_1\times B_1.
+ \end{aligned}
+\]
+The equation is assumed on $\mathcal D_*$, with the usual local
+classical regularity on the closure of $\mathcal D$. Its values
+on the entire receiving-velocity strip $\mathcal S_*$ are bounded.
+
+\begin{theorem}[Uniform normalized estimate]\label{thm:normalized}
+There exist $\bar\sigma\in(1,2)$ and $C<\infty$, depending only on
+$d,\lambda,\Lambda$ and the fixed choice \eqref{eq:alpha-choice},
+such that every classical solution of
+\[
+ Tf=(2-\sigma)L_{\sigma,k}f+h,\qquad
+ \lambda\le k(z,w)=k(z,-w)\le\Lambda,
+\]
+with $\bar\sigma<\sigma<2$, satisfies
+\begin{equation}\label{eq:normalized-estimate}
+ [f]_{\alpha,\sigma;\mathcal K}
+ \le C\bigl(\|f\|_{L^\infty(\mathcal S_*)}
+                 +\|h\|_{L^\infty(\mathcal D_*)}\bigr).
+\end{equation}
+The constants are independent of $\sigma$ within this normalized
+family, of $k$, and of the individual classical derivative bounds.
+\end{theorem}
+
+We prove the theorem by contradiction through
+Sections~\ref{sec:selection}--\ref{sec:limit}. We may restrict
+throughout to $\sigma\in[3/2,2)$, increasing $\bar\sigma$ at the end.
+This choice is convenient because $\alpha<1<3/2$.
+
+\subsection{Essential norms and receiving-velocity representatives}
+\label{sec:representatives}
+
+Let $M=\|f\|_{L^\infty(\mathcal S_*)}$ and replace $f$ by its
+clipping to $[-M,M]$ wherever necessary. On the classical region
+this changes no value: a continuous value outside this interval
+would give a set of positive measure contradicting the essential
+bound. Therefore it changes no interior derivative either.
+
+The altered exterior set has zero joint Lebesgue measure. By
+Fubini, for almost every fixed $(t,x)$ the old and new functions
+of the receiving velocity $v'$ agree almost everywhere. For such
+$(t,x)$, they give the same collision integral at every admitted
+classical source velocity $v$. Thus the same equation with the
+same source remains true almost everywhere in the equation region.
+The representatives now have the exact pointwise whole-velocity
+bound needed for the tails.
+
+We will use the equation only through continuous truncated
+extremal inequalities extended from almost every center. In
+particular, no value of an $L^\infty$ representative of $h$ is
+evaluated at a prescribed viscosity contact. This explains why
+the proof uses the original essential norms rather than a
+stronger pointwise assumption.
+
+\section{A weighted selection that produces compactness}
+\label{sec:selection}
+
+\subsection{Geometry and a boundary weight}
+
+The quasi-triangle inequality for $d_\sigma$ has a constant
+$C_q$ independent of $\sigma\in[3/2,2]$. To verify this, write
+\[
+ q_{ij}=x_i-x_j-\tfrac12(t_i-t_j)(v_i+v_j).
+\]
+An exact identity is
+\[
+ q_{13}=q_{12}+q_{23}
+ +\tfrac12\bigl((t_1-t_2)(v_2-v_3)
+                    -(t_2-t_3)(v_1-v_2)\bigr).
+\]
+If $d_\sigma(z_1,z_2)=r_1$ and $d_\sigma(z_2,z_3)=r_2$, the
+new products have size at most
+$r_1^\sigma r_2+r_2^\sigma r_1$. These have the same degree
+$1+\sigma$ as the spatial coordinate, and are bounded by a
+structural multiple of $(r_1+r_2)^{1+\sigma}$. Time and velocity
+obey their elementary triangle bounds. Consequently
+\begin{equation}\label{eq:quasitriangle}
+ d_\sigma(z_1,z_3)
+ \le C_q\bigl(d_\sigma(z_1,z_2)+d_\sigma(z_2,z_3)\bigr).
+\end{equation}
+
+Introduce
+\begin{equation}\label{eq:boundary-weight}
+ E=(-2,\infty)\times B_2\times B_2,\qquad
+ b_\sigma(z)=\min\{1,\dist_{d_\sigma}(z,E^c)\}.
+\end{equation}
+There is no upper-time boundary in $E$. This deliberate choice
+allows the later point of the selected pair to approach the cap
+without destroying the usable backward radius.
+The weight is bounded below by a structural positive constant
+on $\mathcal K$. Moreover,
+\begin{equation}\label{eq:weight-comparison}
+ d_\sigma(z,z')\le\frac{b_\sigma(z)}{2C_q}
+ \quad\Longrightarrow\quad
+ b_\sigma(z')\ge\frac{b_\sigma(z)}{2C_q}.
+\end{equation}
+Indeed, apply \eqref{eq:quasitriangle} to $z,z',y$ for
+$y\in E^c$, take an infimum in $y$, and then cap the distances
+at one.
+
+Define the weighted quantity
+\begin{equation}\label{eq:weighted-seminorm}
+ M_\sigma(f)=
+ \sup_{\substack{z,z'\in\mathcal D\\z\ne z'}}
+ \min\{b_\sigma(z),b_\sigma(z')\}^{\alpha}
+       \frac{|f(z)-f(z')|}{d_\sigma(z,z')^\alpha}.
+\end{equation}
+For each individual classical solution this is finite. In fact,
+if $r=d_\sigma(z,z')\le1$ and $z,z'\in\mathcal D$, then
+\[
+ |\Delta t|\le r^\sigma\le r,\qquad
+ |\Delta v|\le r,\qquad
+ |\Delta x|\le r^{1+\sigma}+2r^\sigma\le3r.
+\]
+The individual compact first-derivative bounds therefore give
+$|f(z)-f(z')|\le C_f r$. Since $\alpha<1$, this gives finiteness
+at small distance; boundedness gives finiteness at larger distance.
+The number $C_f$ will never appear in the estimates that follow.
+Its only role is to make the supremum in
+\eqref{eq:weighted-seminorm} a finite number from which a pair
+can be selected.
+
+\subsection{The half-maximizing pair}
+
+If Theorem~\ref{thm:normalized} is false, there are
+$\sigma_n\to2$ and normalized solutions with
+\[
+ \|f_n\|_{L^\infty(\mathcal S_*)}
+       +\|h_n\|_{L^\infty(\mathcal D_*)}\le1,\qquad
+ [f_n]_{\alpha,\sigma_n;\mathcal K}\longrightarrow\infty.
+\]
+Because the weight stays positive on $\mathcal K$,
+$M_n:=M_{\sigma_n}(f_n)\to\infty$.
+Choose $p_n,p'_n\in\mathcal D$ whose quotient in
+\eqref{eq:weighted-seminorm} is at least $M_n/2$, and order
+them so that $p_n$ is the later point. Write
+\[
+ r_n=d_{\sigma_n}(p_n,p'_n),\quad
+ b_n=\min\{b_{\sigma_n}(p_n),b_{\sigma_n}(p'_n)\},\quad
+ A_n=|f_n(p_n)-f_n(p'_n)|.
+\]
+The selection and $A_n\le2$ imply
+\begin{equation}\label{eq:selection}
+ A_n\ge\frac{M_n}{2}\left(\frac{r_n}{b_n}\right)^\alpha,
+ \qquad
+ \frac{r_n}{b_n}\le(4/M_n)^{1/\alpha}\longrightarrow0.
+\end{equation}
+In particular $r_n\to0$, since $b_n\le1$.
+The pair becomes much closer than its distance to every relevant
+boundary.
+
+For $p_n=(t_n,x_n,v_n)$ define
+\begin{equation}\label{eq:blowup}
+ u_n(t,x,v)=
+ \frac{f_n(t_n+r_n^{\sigma_n}t,\
+           x_n+r_n^{1+\sigma_n}x+r_n^{\sigma_n}tv_n,\
+           v_n+r_nv)-f_n(p_n)}{A_n}.
+\end{equation}
+Let $c>0$ be a sufficiently small structural constant and put
+\[
+ R_n=c\,b_n/r_n\longrightarrow\infty,\qquad
+ \mathcal B_n=\{t\le0:\ d_{\sigma_n}(0,z)\le R_n\}.
+\]
+Each point of $\mathcal B_n$ maps into $\mathcal D$. Its original
+distance from $p_n$ is at most $cb_n$, so
+\eqref{eq:weight-comparison} keeps it inside $E$ with weight at
+least $b_n/(2C_q)$. Its time is at most $t_n\le0$ because the
+rescaled time is nonpositive. Thus it belongs to $\mathcal D$.
+
+For $z,z'\in\mathcal B_n$, use \eqref{eq:weighted-seminorm}
+at their original points and divide by the lower bound for
+$A_n$ in \eqref{eq:selection}. Homogeneity yields
+\begin{equation}\label{eq:blowup-modulus}
+ |u_n(z)-u_n(z')|\le C\,d_{\sigma_n}(z,z')^\alpha,\qquad
+ |u_n(z)|\le C\,d_{\sigma_n}(0,z)^\alpha.
+\end{equation}
+Here the second inequality uses $u_n(0)=0$.
+The constants are independent of $n$, of $A_n$, and of all
+individual derivatives.
+
+\paragraph{Why this is not circular.}
+The modulus in \eqref{eq:blowup-modulus} is a consequence of the
+nearly largest quotient in a \emph{finite weighted supremum}.
+It is not an application of the H\"older estimate being proved.
+The same selection simultaneously supplies the expanding domain
+and the amplitude lower bound that will pay for the outer tail.
+
+\subsection{The equation and the compact limit}
+
+The exact Galilean chain rule and the velocity substitution in
+the integral give
+\[
+ Tu_n=(2-\sigma_n)L_{\sigma_n,k_n}u_n+g_n,
+ \qquad \lambda\le k_n(z,w)=k_n(z,-w)\le\Lambda,
+\]
+where
+\begin{equation}\label{eq:source-small}
+ \|g_n\|_\infty
+ \le\frac{r_n^{\sigma_n}}{A_n}
+ \le\frac{2b_n^\alpha r_n^{\sigma_n-\alpha}}{M_n}
+ \le\frac2{M_n}\longrightarrow0 .
+\end{equation}
+We used $b_n,r_n\le1$ eventually and $\sigma_n>\alpha$.
+There is no change in the ellipticity interval.
+
+On bounded sets, $d_{\sigma_n}\to d_2$ uniformly, and, for
+Euclidean distances at most one,
+\[
+ d_{\sigma_n}(z,z')^\alpha\le C|z-z'|^{\alpha/3}.
+\]
+The spatial central increment is bounded by a constant times
+the Euclidean distance when the velocities are bounded, and
+$1/(1+\sigma_n)\ge1/3$; the other two coordinates give stronger
+powers. Therefore \eqref{eq:blowup-modulus} and
+Arzel\`a--Ascoli give a subsequence with
+\begin{equation}\label{eq:compactness}
+ u_n\longrightarrow u
+ \quad\hbox{locally uniformly on }
+       (-\infty,0]\times\R^{2d}.
+\end{equation}
+In particular the convergence includes the time cap.
+
+Let $q_n$ be the rescaled image of $p'_n$. It satisfies
+\[
+ -1\le t(q_n)\le0,\quad |v(q_n)|\le1,\quad
+ |x(q_n)|\le3/2,\quad d_{\sigma_n}(0,q_n)=1,\quad
+ |u_n(q_n)|=1.
+\]
+After another subsequence $q_n\to q$, and
+\begin{equation}\label{eq:nonconstant}
+ u(0)=0,\qquad |u(q)|=1,\qquad d_2(0,q)=1.
+\end{equation}
+The limit is nonconstant. Passing the growth part of
+\eqref{eq:blowup-modulus} to the limit gives
+\begin{equation}\label{eq:limit-growth}
+ |u(z)|\le C d_2(0,z)^\alpha,\qquad
+ \sup_{[-R^2,0]\times B_{R^3}\times B_R}|u|\le C R^\alpha
+ \quad(R\ge1).
+\end{equation}
+The last implication uses
+$|x-tv/2|\le(3/2)R^3$ on this box.
+
+\section{The tails and the local viscosity limit}
+\label{sec:limit}
+
+\subsection{Two different tail estimates}
+
+Fix a compact set of rescaled centers in $t<0$, and write
+$z_w=(t,x,v+w)$. For a structural $c_1>0$, the points
+$z_{\pm w}$ belong to $\mathcal B_n$ whenever
+$|w|\le c_1R_n$ and $n$ is sufficiently large. This follows from
+\[
+ d_{\sigma_n}(0,z_w)
+       \le C_q\bigl(d_{\sigma_n}(0,z)+|w|\bigr).
+\]
+Consequently the selected growth bound gives
+\begin{equation}\label{eq:inner-tail-growth}
+ |u_n(z_w)|+|u_n(z_{-w})|+2|u_n(z)|
+       \le C(1+|w|^\alpha)
+ \quad (|w|\le c_1R_n).
+\end{equation}
+Outside that radius, the entire left side is at most $C/A_n$,
+by the original whole-velocity bound. The receiving points have
+the same original $(t,x)$ as their center, so their values exist
+in $\mathcal S_*$ even when their velocities are arbitrarily large.
+
+For every fixed $\eta>0$, the absolute contribution of
+$|w|>\eta$ to any normalized collision operator is therefore
+at most
+\begin{equation}\label{eq:two-tails}
+ \begin{split}
+ \tau_{n,\eta}
+ &\le C(2-\sigma_n)
+       \int_\eta^{c_1R_n}(1+r^\alpha)r^{-1-\sigma_n}\,dr\\
+ &\quad+C(2-\sigma_n)A_n^{-1}R_n^{-\sigma_n}.
+ \end{split}
+\end{equation}
+The first term tends to zero, since $\sigma_n\ge3/2>\alpha$.
+For the second term, \eqref{eq:selection} and
+$R_n=cb_n/r_n$ give
+\begin{equation}\label{eq:outer-tail}
+ (2-\sigma_n)A_n^{-1}R_n^{-\sigma_n}
+ \le \frac{C(2-\sigma_n)}{M_n}
+                 R_n^{\alpha-\sigma_n}
+ \longrightarrow0 .
+\end{equation}
+Thus $\tau_{n,\eta}\to0$ uniformly for centers in each fixed
+compact set.
+
+This is the point at which boundedness on \emph{all} receiving
+velocities is used. A bound on the growing classical region
+alone would not control the last term. Equally, the mere global
+bound $C/A_n$ would not prove that this term vanishes; the
+selected pair is needed to relate $A_n$ to $R_n$.
+
+\subsection{Extremal inequalities at almost every and every center}
+
+For a function $g$ write
+$\delta_w^2g(z)=g(z_w)+g(z_{-w})-2g(z)$. Increment evenness
+gives the exact identity
+\[
+ (2-\sigma)L_{\sigma,k}g
+  =\frac{2-\sigma}{2}\int_{\R^d}
+                  \delta_w^2g(z)\frac{k(z,w)}{|w|^{d+\sigma}}\,dw .
+\]
+Define the normalized extremals
+\begin{align}
+ \mathcal M_\sigma^+g(z)
+ &=\frac{2-\sigma}{2}\int_{\R^d}
+   \frac{\Lambda(\delta_w^2g)^+
+                   -\lambda(\delta_w^2g)^-}{|w|^{d+\sigma}}\,dw,
+                                                        \label{eq:Mplus}\\
+ \mathcal M_\sigma^-g(z)
+ &=\frac{2-\sigma}{2}\int_{\R^d}
+   \frac{\lambda(\delta_w^2g)^+
+                   -\Lambda(\delta_w^2g)^-}{|w|^{d+\sigma}}\,dw .
+                                                        \label{eq:Mminus}
+\end{align}
+They bound every allowed even-kernel operator from above and
+below. Let $\mathcal M^\pm_{\sigma,<\eta}$ denote the same
+integrals restricted to $|w|<\eta$.
+
+After the representative choice in
+Section~\ref{sec:representatives}, the equation and source bound
+are valid almost everywhere. Removing the outer part with
+\eqref{eq:two-tails} gives, on a smaller compact set,
+\begin{equation}\label{eq:truncated-ae}
+ \mathcal M^-_{\sigma_n,<\eta}u_n-\varepsilon_{n,\eta}
+ \le Tu_n\le
+ \mathcal M^+_{\sigma_n,<\eta}u_n+\varepsilon_{n,\eta},
+ \qquad \varepsilon_{n,\eta}\longrightarrow0
+\end{equation}
+for fixed $\eta$, where
+$\varepsilon_{n,\eta}=\tau_{n,\eta}+\|g_n\|_\infty$.
+All receiving points of the truncated integral lie in the
+classical region for large $n$. That integral and the classical
+transport derivative are continuous in the center, by local
+classical regularity and an integrable small-increment bound.
+Hence \eqref{eq:truncated-ae} holds at every center in that
+smaller compact set. This extension takes place \emph{before}
+we choose a test contact.
+
+\subsection{Passing smooth contacts to the limit}
+
+Let a smooth $\phi$ touch $u$ strictly from above at $z_0$
+with $t_0<0$. Uniform convergence supplies nearby local maxima
+of $u_n-\phi$, at points $z_n\to z_0$. Adding constants to
+$\phi$ makes the values agree there. For a sufficiently small
+fixed velocity radius $\eta$, the contact neighborhood gives
+\[
+ \delta_w^2u_n(z_n)\le\delta_w^2\phi(z_n)
+ \quad(|w|<\eta),\qquad Tu_n(z_n)=T\phi(z_n).
+\]
+The integrand in \eqref{eq:Mplus} is increasing in its
+second-difference argument. Therefore
+\begin{equation}\label{eq:upper-contact}
+ T\phi(z_n)\le
+ \mathcal M^+_{\sigma_n,<\eta}\phi(z_n)
+                       +\varepsilon_{n,\eta}.
+\end{equation}
+At a lower contact the reversed inequality holds with
+$\mathcal M^-$. We never require convergence of the kernels.
+
+Put $H=D_v^2\phi(z_0)$. The small-increment expansion is
+\[
+ \delta_w^2\phi(z_n)=w^\top D_v^2\phi(z_n)w
+                       +|w|^2o_\eta(1),
+\]
+uniformly for large $n$, with $o_\eta(1)\to0$ as
+$\eta\downarrow0$. In polar coordinates the radial integral is
+\[
+ (2-\sigma_n)\int_0^\eta r^{1-\sigma_n}\,dr
+                      =\eta^{2-\sigma_n}\longrightarrow1.
+\]
+First let $n\to\infty$ in \eqref{eq:upper-contact}, then let
+$\eta\downarrow0$. The limiting upper operator is
+\begin{equation}\label{eq:angular-extremal}
+ \mathcal A^+(H)
+ =\frac12\int_{S^{d-1}}
+   \left[\Lambda(\theta^\top H\theta)^+
+                 -\lambda(\theta^\top H\theta)^-\right]d\theta ,
+\end{equation}
+and the lower operator $\mathcal A^-$ exchanges
+$\lambda,\Lambda$. Thus $Tu\le\mathcal A^+(D_v^2u)$ at upper
+contacts and $Tu\ge\mathcal A^-(D_v^2u)$ at lower contacts.
+
+\subsection{From angular operators to the matrix Pucci class}
+
+Each angular operator is an extremum of $A:H$ over matrices
+of the form
+\begin{equation}\label{eq:angular-matrix}
+ A=\frac12\int_{S^{d-1}}a(\theta)\theta\theta^\top\,d\theta,
+ \qquad \lambda\le a(\theta)\le\Lambda .
+\end{equation}
+The maximizing and minimizing choices can be taken even,
+because $\theta^\top H\theta$ is even. For any $\xi\in\R^d$,
+\[
+ \frac{\lambda}{2}\int_{S^{d-1}}(\xi\cdot\theta)^2\,d\theta
+ \le \xi^\top A\xi
+ \le\frac{\Lambda}{2}\int_{S^{d-1}}(\xi\cdot\theta)^2\,d\theta.
+\]
+Rotational invariance gives
+$\int_{S^{d-1}}(\xi\cdot\theta)^2\,d\theta
+  =|S^{d-1}||\xi|^2/d$. With
+\eqref{eq:local-ellipticity}, this says
+$\underline a I\le A\le\overline a I$.
+Consequently
+\begin{equation}\label{eq:angular-inclusion}
+ \mathcal P^-(H)\le\mathcal A^-(H)
+          \le\mathcal A^+(H)\le\mathcal P^+(H).
+\end{equation}
+Only this inclusion is needed. The angular matrix family need
+not equal the full matrix ellipticity interval.
+
+The limit $u$ is therefore a continuous viscosity solution of
+\[
+ \mathcal P^-(D_v^2u)\le Tu\le\mathcal P^+(D_v^2u)
+ \quad\hbox{on }(-\infty,0)\times\R^{2d}.
+\]
+It is continuous through $t=0$ and has growth
+\eqref{eq:limit-growth}, with $\alpha<\alpha_0$.
+Lemma~\ref{lem:local-liouville} makes it constant, contradicting
+\eqref{eq:nonconstant}. This proves
+Theorem~\ref{thm:normalized}.
+
+\paragraph{Where the near-local restriction enters.}
+The normalized mass outside every fixed \emph{small} test radius
+vanishes only because $\sigma_n\to2$. At a fixed order below two,
+the intermediate nonlocal tail survives, and the limiting equation
+is still nonlocal. The local Liouville theorem would then be the
+wrong input. This identifies exactly why the argument produces
+an interval adjacent to $s=1$ rather than the entire order range.
+
+\section{Returning to the exact original estimate}
+\label{sec:original-return}
+
+Choose the threshold from Theorem~\ref{thm:normalized}, enlarge
+it if necessary so that $\bar\sigma>1$, and set
+$\bar s=\bar\sigma/2<1$. Fix
+$s\in(\bar s,1)$ and write $\sigma=2s$.
+
+\subsection{An exact normalization with room inside the domain}
+
+Take $z_0=(t_0,x_0,v_0)\in Q_{\rm int}$ and set
+\begin{equation}\label{eq:normalization-scales}
+ \rho=\frac1{16},\qquad a=(2-\sigma)\rho^\sigma .
+\end{equation}
+Define
+\begin{equation}\label{eq:original-rescale}
+ g(t,y,w)=
+ f(t_0+at,\ x_0+atv_0+a\rho y,\ v_0+\rho w).
+\end{equation}
+For $\sigma>1$, $a\le\rho=1/16$.
+The image of $(-3,0]\times B_3\times B_3$ lies strictly inside
+the original equation region because
+\begin{align*}
+ t_0-3a&>1/2-3/16>0,\\
+ |x_0+atv_0+a\rho y|
+   &<1/2+3a/2+3a\rho<1,\\
+ |v_0+\rho w|&<1/2+3\rho<1 .
+\end{align*}
+For all $w\in\R^d$, the image still lies in the original
+whole-velocity strip $D$. These lower and lateral margins
+are uniform in the center $z_0$.
+
+If $(T,X,V)$ denotes the original point in
+\eqref{eq:original-rescale}, the chain rule gives
+\[
+ (\partial_t+w\cdot\nabla_y)g=a\,Tf(T,X,V).
+\]
+Changing the original velocity increment to $\rho\zeta$ gives
+the dimensionless coefficient
+\[
+ \widetilde k(t,y,w,\zeta)
+   =\rho^{d+\sigma}|\zeta|^{d+\sigma}
+             K(T,X,V,V+\rho\zeta).
+\]
+It is even in $\zeta$ and remains between $\lambda$ and
+$\Lambda$. Since $a\rho^{-\sigma}=2-\sigma$, the equation is
+exactly
+\begin{equation}\label{eq:rescaled-original-pde}
+ (\partial_t+w\cdot\nabla_y)g
+       =(2-\sigma)L_{\sigma,\widetilde k}g+\widetilde h,
+ \qquad
+ \|\widetilde h\|_\infty\le a\|h\|_{L^\infty(Q)}.
+\end{equation}
+Thus the normalized theorem applies with the original
+ellipticity pair and the bound
+\[
+ [g]_{\alpha,\sigma;\mathcal K}
+ \le C\bigl(\|f\|_{L^\infty(D)}
+                         +a\|h\|_{L^\infty(Q)}\bigr).
+\]
+
+\subsection{Control of every pair in the target set}
+
+Let $z_0,z_1\in Q_{\rm int}$, ordering them so that $z_0$ is
+the later point, and write
+$\Delta t=t_1-t_0$, $\Delta x=x_1-x_0$,
+$\Delta v=v_1-v_0$. A convenient explicit close-pair cutoff is
+\begin{equation}\label{eq:pair-cutoff}
+ \delta_0(s)=a\rho/4.
+\end{equation}
+If $|z_1-z_0|<\delta_0(s)$, then the inverse image of $z_1$
+under \eqref{eq:original-rescale},
+\[
+ z'_1=\left(\frac{\Delta t}{a},\
+       \frac{\Delta x-\Delta t\,v_0}{a\rho},\
+       \frac{\Delta v}{\rho}\right),
+\]
+belongs to $\mathcal K$. Indeed its time lies in $(-1,0]$,
+its velocity has norm less than $a/4$, and its position has
+norm at most $3/8$. The center maps to zero.
+
+Its central spatial increment is exactly
+\[
+ \frac{\Delta x-\tfrac12\Delta t(v_0+v_1)}{a\rho}.
+\]
+Consequently
+\begin{equation}\label{eq:pair-metric}
+ d_\sigma(0,z'_1)=
+ \max\left\{
+ (|\Delta t|/a)^{1/\sigma},\
+ |\Delta v|/\rho,\
+ \left(\frac{|\Delta x-\frac12\Delta t(v_0+v_1)|}
+                  {a\rho}\right)^{1/(1+\sigma)}
+ \right\}.
+\end{equation}
+Because $|v_0|,|v_1|<1/2$, for Euclidean distances at most one
+this is bounded by $C_s|z_1-z_0|^{1/(1+\sigma)}$.
+The normalized estimate therefore gives
+\[
+ |f(z_1)-f(z_0)|
+ \le C_{d,s,\lambda,\Lambda}
+     \bigl(\|f\|_{L^\infty(D)}+\|h\|_{L^\infty(Q)}\bigr)
+                 |z_1-z_0|^{\alpha/(1+\sigma)}.
+\]
+At distances at least $\delta_0(s)$, the same estimate follows
+from $|f(z_1)-f(z_0)|\le2\|f\|_{L^\infty(D)}$, increasing
+the constant by the permitted $s$-dependent factor.
+
+Since $1+\sigma<3$, we may use the single smaller exponent
+\[
+ \beta=\alpha/3
+\]
+throughout the near-local band. Larger distances in the
+bounded target cause only another structural factor. Adding
+the supremum norm proves \eqref{eq:main-estimate}.
+
+All calculations may first be made with $t_0$ below a fixed
+cap strictly less than one. Their constants involve the
+displayed lower and lateral margins, not any future margin.
+Taking the supremum over such caps proves the estimate on
+the exact open time interval $(1/2,1)$.
+\hfill$\square$
+
+\section{Dependencies, conclusions, and the limit of the argument}
+\label{sec:conclusions}
+
+The order of choices is useful for interpreting the conclusion.
+First fix $d,\lambda,\Lambda$ and the associated matrix
+ellipticity constants \eqref{eq:local-ellipticity}. The local
+theorem supplies $\alpha_0$. Choose $\alpha$ by
+\eqref{eq:alpha-choice}. The compactness contradiction then
+supplies $\bar\sigma<2$ and a uniform normalized constant.
+Finally set $\bar s=\bar\sigma/2$ and $\beta=\alpha/3$.
+The return to the original variables adds dependence on
+the fixed $s$ through $a=(2-2s)\rho^{2s}$ and the close-pair
+cutoff.
+
+\begin{center}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.61\linewidth}}
+\toprule
+Quantity or assumption & Role in the proof\\
+\midrule
+Arbitrary fixed $\lambda,\Lambda$
+ & All local probabilistic, Harnack, and Liouville constants may
+ depend on this pair; no contrast restriction is used.\\[4pt]
+Increment evenness
+ & Gives the centered second-difference identity and eliminates
+ any need to track a first-order jump contribution.\\[4pt]
+Whole-velocity bound
+ & Controls receiving values outside the expanding classical
+ blowup region.\\[4pt]
+Classical local regularity
+ & Makes each weighted selection quantity finite and each
+ truncated inequality continuous; it supplies no uniform modulus.\\[4pt]
+Continuous viscosity local theorem
+ & Applies to the compact limit, which need not be a classical
+ solution of any local equation.\\[4pt]
+One-sided time geometry
+ & Allows Liouville iteration at a fixed ancient cap.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+There are two separate forms of nonquantitativeness. The exponent
+and local constants depend on structural occupation and covering
+estimates, and the final order threshold is obtained by a
+contradiction argument. No numerical value of $\bar s$ is
+extracted. In particular the proof does not establish a uniform
+constant for the original, unnormalized equation as $s\uparrow1$.
+Such a uniformity statement is unnecessary for
+Theorem~\ref{thm:main}.
+
+The lower-order problem remains outside this proof. If an
+analogous blowup is taken at a fixed $\sigma_0<2$, fixed
+nonzero velocity increments retain their mass. A nonlocal
+continuous-viscosity Liouville theorem, with its own tail
+control, would be needed in place of
+Lemma~\ref{lem:local-liouville}. The local theorem proved here
+does not provide that input.
+
+
+\appendix
+
+\section{A derivation of the uniform occupation estimate}
+\label{app:occupation}
+
+This appendix reconstructs the drift-free argument of
+Hao--Zhang \cite[Section 2.1]{HaoZhang}, in the form needed by
+the viscosity bridge. The coefficient may depend on the entire
+past. No Markov property or conditional Gaussian law is assumed.
+The proof begins with a measure-valued equation and obtains a
+space--time density by Gaussian regularization and absorption.
+
+Fix $0<\ell\le L$ and let $A_t$ be progressively measurable with
+$\ell I\le A_t\le LI$. Consider
+\[
+ V_t=v_0+\int_0^t\sqrt{2A_r}\,dW_r,\qquad
+ X_t=x_0+\int_0^t V_r\,dr .
+\]
+We shall prove that some finite $p=p(d,\ell,L)>2d+1$ satisfies
+\begin{equation}\label{eq:appendix-occupation}
+ \E\int_0^H |F(t,X_t,V_t)|\,dt
+ \le C H^{1-(2d+1)/p}
+       \|F\|_{L^p((0,H)\times\R^{2d})}
+\end{equation}
+for every $H>0$. The constant depends only on $d,\ell,L$.
+The same result after time translation gives
+\eqref{eq:occupation-input}.
+
+\subsection{The equation for the law in transport coordinates}
+
+First take $x_0=v_0=0$. Define
+\[
+ Y_t=X_t-tV_t,\qquad Z_t=(Y_t,V_t),\qquad
+ L_t=\begin{pmatrix}-tI\\ I\end{pmatrix},\qquad
+ \mathcal D_t=L_t^\top\nabla_{y,v}.
+\]
+Then $dZ_t=L_t\sqrt{2A_t}\,dW_t$.
+Let $\mu_t$ be the law of $Z_t$ and let the matrix measure
+$\mathsf Q_t$ be defined by
+\[
+ \mathsf Q_t(B)=\E[A_t\one_{\{Z_t\in B\}}].
+\]
+In matrix measure order,
+$\ell\mu_t I\le\mathsf Q_t\le L\mu_t I$.
+It\^o's formula gives the distributional identity
+\begin{equation}\label{eq:law-fp}
+ \partial_t\mu_t=\mathcal D_t^2:\mathsf Q_t .
+\end{equation}
+This statement requires no density of $\mu_t$.
+
+For $s<t$ introduce the controllability Gramian
+\begin{equation}\label{eq:gramian}
+ G_{s,t}=\int_s^t L_rL_r^\top\,dr
+ =\begin{pmatrix}
+  (t^3-s^3)I/3&-(t^2-s^2)I/2\\
+  -(t^2-s^2)I/2&(t-s)I
+ \end{pmatrix}.
+\end{equation}
+If
+$S_s=\left(\begin{smallmatrix}I&-sI\\0&I\end{smallmatrix}\right)$,
+then $G_{s,s+r}=S_sG_{0,r}S_s^\top$ and
+\[
+ G_{0,r}^{-1}
+ =\begin{pmatrix}12r^{-3}I&6r^{-2}I\\
+                         6r^{-2}I&4r^{-1}I\end{pmatrix}.
+\]
+It follows that
+\begin{equation}\label{eq:gramian-bounds}
+ L_s^\top G_{s,t}^{-1}L_s=\frac4{t-s}I,\qquad
+ L_sL_s^\top\le\frac4{t-s}G_{s,t},\qquad
+ \det G_{s,s+r}=(r^4/12)^d .
+\end{equation}
+We will also use the elementary comparison
+\begin{equation}\label{eq:gramian-eight}
+ 2G_{s,s+r}\le G_{s,s+8r}.
+\end{equation}
+After removing the shear, its difference has scalar blocks
+$170r^3$, $-31r^2$, and $6r$; the determinant of the resulting
+two-by-two matrix is $59r^4>0$.
+
+\subsection{A regularization compatible with the evolution}
+
+For a positive definite matrix $C$, let $g_C$ be the density
+of the Gaussian $N(0,2C)$. Fix $t$ and a parameter
+$0<\theta<\ell$. For $s<t$ put
+\[
+ P_{s,t}^{\theta}=\mu_s*g_{\theta G_{s,t}},\qquad
+ U_{s,t}^{\theta}=\mathsf Q_s*g_{\theta G_{s,t}},\qquad
+ B_{s,t}^{\theta}=\frac{U_{s,t}^{\theta}}{P_{s,t}^{\theta}} .
+\]
+The denominator is positive, and $\ell I\le B\le LI$.
+Since $\partial_sG_{s,t}=-L_sL_s^\top$, differentiating the
+Gaussian and using \eqref{eq:law-fp} gives
+\begin{equation}\label{eq:smoothed-fp}
+ \partial_sP_{s,t}^{\theta}
+  =\mathcal D_s^2:\bigl[(B_{s,t}^{\theta}-\theta I)
+                                      P_{s,t}^{\theta}\bigr].
+\end{equation}
+This choice of covariance keeps the smoothed equation in a
+form where the ellipticity gap $\ell-\theta$ remains visible.
+
+Choose $1<q<2$ for now and write
+$H_{s,t}^{\theta}=\int_{\R^{2d}}(P_{s,t}^{\theta})^q$.
+Temporarily suppress the indices and set
+$w=\mathcal D_s\log P$,
+$b_i=\sum_j\mathcal D_{s,j}B_{ij}$.
+Integration by parts in \eqref{eq:smoothed-fp} gives
+\[
+ \partial_sH_{s,t}^{\theta}
+ =-q(q-1)\int P^q
+             \bigl[w^\top(B-\theta I)w+b\cdot w\bigr].
+\]
+Complete the square and use
+$|\sum_j c_j|^2\le d\sum_j|c_j|^2$ to obtain
+\begin{equation}\label{eq:H-derivative}
+ \partial_sH_{s,t}^{\theta}
+ \le\frac{dq(q-1)}{4(\ell-\theta)}
+       \sum_{i,j}\int P^q|\mathcal D_{s,j}B_{ij}|^2.
+\end{equation}
+
+\paragraph{Justification of these identities.}
+All calculations can first be made with spatial cutoffs and
+with $t-s$ bounded below. Gaussian convolution makes $P$
+positive, smooth, and bounded. If $G$ is an independent
+$N(0,2C)$ variable, its score is
+$S(G)=-\tfrac12C^{-1}G$, and differentiation of the
+convolution gives
+\[
+ \nabla\log P(z)=\E[S(G)\mid Z_s+G=z],\qquad
+ \nabla B(z)=
+ \E[(A_s-B(z))\otimes S(G)\mid Z_s+G=z].
+\]
+Jensen and boundedness of $A_s,B$ give finite squared integrals
+of these scores against $P$. Since $P^{q-1}$ is bounded for
+fixed positive covariance, the weighted integrals above are
+finite. This removes the spatial cutoffs. Gaussian derivative
+$L^1$ bounds and \eqref{eq:law-fp} give absolute continuity
+in $s$ away from $s=t$; parameter differentiation in
+$\theta$ is justified in the same way. Thus no unproved
+regularity of a density or of the coefficient is used.
+
+\subsection{A decreasing coefficient-energy functional}
+
+For $C>0$ define
+\[
+ \mathcal F_s(C)=
+ \sum_{i,j}\int_{\R^{2d}}
+    \frac{|\mathsf Q_s^{ij}*g_C|^2}
+         {(\mu_s*g_C)^{2-q}} .
+\]
+There are two immediate bounds:
+\begin{equation}\label{eq:F-properties}
+ C_1\le C_2\Longrightarrow
+       \mathcal F_s(C_2)\le\mathcal F_s(C_1),\qquad
+ 0\le\mathcal F_s(C)\le dL^2\int(\mu_s*g_C)^q .
+\end{equation}
+For the first, convolve once more with the Gaussian of covariance
+$C_2-C_1$ and use convexity of
+$(u,p)\mapsto u^2/p^{2-q}$ for $p>0$. A singular covariance
+difference follows by approximation. The second follows from
+$|B|_{\rm F}^2\le dL^2$.
+
+We need a quantitative version of the first statement. At fixed
+$s<t$, parameter differentiation obeys
+$\partial_\theta P=G_{s,t}:D^2P$ and
+$\partial_\theta U=G_{s,t}:D^2U$. For one entry
+$b=B_{ij}$, integration by parts gives
+\begin{align*}
+ -\partial_\theta\int P^qb^2
+ =\int P^q\bigl[
+  2|\nabla b|_G^2
+  +4(q-1)b\langle\nabla b,\nabla\log P\rangle_G
+  +q(q-1)b^2|\nabla\log P|_G^2\bigr],
+\end{align*}
+where $G=G_{s,t}$ and $|\xi|_G^2=\xi^\top G\xi$.
+The expression in brackets is exactly
+\[
+ \frac{2(2-q)}q|\nabla b|_G^2+
+ q(q-1)\left|b\nabla\log P+\frac2q\nabla b\right|_G^2.
+\]
+Hence
+\begin{equation}\label{eq:debruijn}
+ -\partial_\theta\mathcal F_s(\theta G_{s,t})
+ \ge\frac{2(2-q)}q
+        \sum_{i,j}\int P^q|\nabla B_{ij}|_{G_{s,t}}^2.
+\end{equation}
+Combining \eqref{eq:gramian-bounds},
+\eqref{eq:H-derivative}, and \eqref{eq:debruijn} yields
+\begin{equation}\label{eq:key-density}
+ \partial_sH_{s,t}^{\theta}
+ \le
+ -\frac{dq^2(q-1)}
+        {2(2-q)(\ell-\theta)(t-s)}
+             \partial_\theta\mathcal F_s(\theta G_{s,t}).
+\end{equation}
+The right side is nonnegative. We have not assumed any
+favorable sign for $\partial_sH$ itself.
+
+\subsection{Telescoping the singular time factor}
+
+Let $\theta_0=\ell/4$, $\theta_1=\ell/2$ and
+$\Delta\theta=\ell/4$. Integrating
+\eqref{eq:key-density} in $\theta$ gives
+\begin{equation}\label{eq:parameter-integral}
+ \partial_s\int_{\theta_0}^{\theta_1}H_{s,t}^{\theta}\,d\theta
+ \le c_q
+  \frac{\mathcal F_s(\theta_0G_{s,t})
+                    -\mathcal F_s(\theta_1G_{s,t})}{t-s},
+ \qquad
+ c_q=\frac{dq^2(q-1)}{(2-q)\ell}.
+\end{equation}
+Integrate first over $0<s<t-\varepsilon$ and then over
+$\varepsilon<t<H$. Define
+\[
+ I_\varepsilon(H)=
+ \int_0^{H-\varepsilon}\int_{\theta_0}^{\theta_1}
+                         H_{s,s+\varepsilon}^{\theta}
+                                      \,d\theta\,ds .
+\]
+Changing order in the nonnegative right side gives
+\begin{equation}\label{eq:before-absorb}
+ \begin{split}
+ I_\varepsilon(H)
+ &\le J(H)+c_q\int_0^{H-\varepsilon}\int_\varepsilon^{H-s}
+   \frac{\mathcal F_s(\theta_0G_{s,s+r})
+             -\mathcal F_s(\theta_1G_{s,s+r})}{r}\,dr\,ds,\\
+ J(H)&=\int_0^H\int_{\theta_0}^{\theta_1}
+                              H_{0,t}^{\theta}\,d\theta\,dt .
+ \end{split}
+\end{equation}
+The initial law is a point mass. By the determinant in
+\eqref{eq:gramian-bounds},
+\[
+ H_{0,t}^{\theta}\le C_{d,\ell,q}t^{-2d(q-1)},\qquad
+ J(H)\le C_{d,\ell,q}H^{1-2d(q-1)}
+\]
+provided $2d(q-1)<1$.
+
+For fixed $s$, put
+$F_s(r)=\mathcal F_s(\theta_0G_{s,s+r})$. It is decreasing.
+Since $\theta_1=2\theta_0$, the covariance comparison
+\eqref{eq:gramian-eight} and \eqref{eq:F-properties} imply
+\[
+ 0\le
+ \mathcal F_s(\theta_0G_{s,s+r})
+        -\mathcal F_s(\theta_1G_{s,s+r})
+ \le F_s(r)-F_s(8r).
+\]
+The apparent $r^{-1}$ divergence is removed by the identity
+\begin{align}
+ \int_\varepsilon^R\frac{F_s(r)-F_s(8r)}r\,dr
+ &=\int_\varepsilon^{8\varepsilon}\frac{F_s(r)}r\,dr
+               -\int_R^{8R}\frac{F_s(r)}r\,dr \notag\\
+ &\le F_s(\varepsilon)\log8.                  \label{eq:telescoping}
+\end{align}
+For $\theta\in[\theta_0,\theta_1]$, comparison of the Gaussian
+densities in dimension $2d$ gives
+$g_{\theta_0G}\le2^d g_{\theta G}$. Thus
+\[
+ F_s(\varepsilon)
+ \le dL^2\,2^{dq}H_{s,s+\varepsilon}^{\theta}.
+\]
+Average this inequality in $\theta$, insert it in
+\eqref{eq:before-absorb}, and use \eqref{eq:telescoping}.
+The result is
+\begin{equation}\label{eq:absorption}
+ I_\varepsilon(H)\le J(H)+\kappa(q)I_\varepsilon(H),\qquad
+ \kappa(q)=
+ \frac{4d^2L^2q^2(q-1)2^{dq}\log8}
+                    {(2-q)\ell^2}.
+\end{equation}
+For fixed $\varepsilon>0$ this is an inequality of finite
+numbers: the Gaussian determinant gives
+$\sup P_{s,s+\varepsilon}^{\theta}\le C\varepsilon^{-2d}$,
+and every such $P$ has integral one.
+
+Choose $q>1$ sufficiently close to one that
+\[
+ 2d(q-1)<1,\qquad \kappa(q)\le\tfrac12 .
+\]
+This is possible for every fixed finite ellipticity contrast.
+Absorption now proves
+\begin{equation}\label{eq:uniform-density-energy}
+ I_\varepsilon(H)\le C_{d,\ell,L}
+                               H^{1-2d(q-1)}
+ \quad(0<\varepsilon<H).
+\end{equation}
+The small factor $q-1$ is what pays for arbitrary contrast.
+
+\subsection{Removing the regularization and stopping}
+
+Define an averaged density on $(0,H)\times\R^{2d}$ by
+\[
+ \rho_\varepsilon(s,z)=
+ \frac{\one_{\{0<s<H-\varepsilon\}}}{\Delta\theta}
+       \int_{\theta_0}^{\theta_1}
+                  P_{s,s+\varepsilon}^{\theta}(z)\,d\theta .
+\]
+Jensen and \eqref{eq:uniform-density-energy} bound it in
+$L^q$, uniformly in $\varepsilon$. The covariance
+$G_{s,s+\varepsilon}$ tends to zero uniformly on bounded
+time intervals, so
+$\rho_\varepsilon(s,z)\,ds\,dz$ converges weakly as measures
+to $ds\,\mu_s(dz)$. This follows by testing continuous
+compactly supported functions and applying dominated
+convergence. Weak compactness in $L^q$ identifies the limit
+as a density $\rho$ satisfying
+\[
+ \int_0^H\int_{\R^{2d}}\rho(s,z)^q\,dz\,ds
+                      \le C H^{1-2d(q-1)}.
+\]
+In particular, $\mu_s$ has this density for almost every $s$.
+
+Returning to physical coordinates, and allowing arbitrary
+$x_0,v_0$, uses an affine map of determinant one on each
+time slice. H\"older with $p=q/(q-1)>2d+1$ therefore yields
+\[
+ \E\int_0^H |F(t,X_t,V_t)|\,dt
+ \le C H^{[1-2d(q-1)]/q}\|F\|_{L^p}
+ = C H^{1-(2d+1)/p}\|F\|_{L^p}.
+\]
+This proves \eqref{eq:appendix-occupation}.
+
+Finally, define the augmented physical process
+$\mathsf Z_u=(t_0+u,X_u,V_u)$. If it starts in a bounded set
+$K$ and is stopped on exiting a bounded open set $O$, its
+exit time is at most
+$H_0=\max\{1,\sup_Ot-\inf_Kt\}$. Apply
+\eqref{eq:appendix-occupation} to $F\one_O$ over this time
+horizon. Under the kinetic map $G_{z,r}$, elapsed time
+scales by $r^2$ and space--time volume by $r^{4d+2}$.
+Brownian scaling retains the same matrix bounds. Thus, in
+the drift-free case, for every $r>0$ and $z_0\in G_{z,r}K$,
+\[
+ \E_{z_0}\int_0^{\tau_{G_{z,r}O}}\one_E(\mathsf Z_u)\,du
+ \le C r^2
+       \left(\frac{|E\cap G_{z,r}O|}{r^{4d+2}}\right)^{1/p}.
+\]
+This is precisely the stopped occupation estimate used to
+turn residence in a target into hitting of a nearly full
+subset.
+
+\section{An elementary uniform martingale tube bound}
+\label{app:tube}
+
+Here we give a short proof of the tube input. Let
+$M_t=\int_0^t\sqrt{2A_s}\,dW_s$ with
+$\ell I\le A_s\le LI$, and fix a time horizon $H$.
+For $|y|\le1$, use the polynomial
+$\psi(y)=(1-|y|^2)^2$. Put $\delta=1-|y|^2$.
+Its Hessian is
+\[
+ D^2\psi=-4\delta I+8yy^\top.
+\]
+For $|y|<1$,
+\[
+ \frac{A:D^2\psi}{\psi}
+ \ge \frac{8\ell}{\delta^2}
+                         -\frac{8\ell+4dL}{\delta}
+ \ge -c_*,\qquad
+ c_*=\frac{(2\ell+dL)^2}{2\ell},
+\]
+by completing the square in $\delta^{-1}$.
+Let $\tau$ be the first exit of $M$ from $B_\varepsilon$.
+Stopped It\^o applied to
+$e^{c_*(t\wedge\tau)/\varepsilon^2}
+       \psi(M_{t\wedge\tau}/\varepsilon)$ gives
+\[
+ \E\!\left[
+ e^{c_*(t\wedge\tau)/\varepsilon^2}
+       \psi(M_{t\wedge\tau}/\varepsilon)\right]\ge1.
+\]
+The polynomial is smooth globally, and its value and
+derivatives are bounded on the stopped ball, so this use
+of It\^o requires no boundary extension argument.
+On exit its value is zero; on the ball it is at most one.
+Consequently
+\begin{equation}\label{eq:survival}
+ \Prob\!\left(\sup_{0\le t\le H}|M_t|<\varepsilon\right)
+   =\Prob(\tau>H)\ge e^{-c_*H/\varepsilon^2}.
+\end{equation}
+The stopping is essential: paths that exit and later return
+must not be counted as surviving paths.
+
+Now let $\phi(0)=0$ be a deterministic absolutely continuous
+control with $\int_0^H|\dot\phi|^2\le E$.
+Set
+$\xi_t=(\sqrt{2A_t})^{-1}\dot\phi(t)$; then
+$\int_0^H|\xi_t|^2\,dt\le B:=E/(2\ell)$ pathwise.
+Define
+\[
+ Z_H=\exp\left(\int_0^H\xi_t\cdot dW_t
+                         -\frac12\int_0^H|\xi_t|^2\,dt\right),
+ \qquad d\Prob^{\,\phi}=Z_H\,d\Prob.
+\]
+The deterministic energy bound verifies Novikov's condition.
+Under $\Prob^{\,\phi}$, the process
+$W_t^\phi=W_t-\int_0^t\xi_s\,ds$ is Brownian and
+$M_t-\phi(t)=\int_0^t\sqrt{2A_s}\,dW_s^\phi$.
+The matrix remains progressive and has the same bounds.
+For the tube event
+$F=\{\sup_{t\le H}|M_t-\phi(t)|<\varepsilon\}$,
+\eqref{eq:survival} gives
+$\Prob^\phi(F)\ge e^{-c_*H/\varepsilon^2}$.
+
+Moreover, $Z_H^2$ is the stochastic exponential with integrand
+$2\xi$ multiplied by $\exp(\int_0^H|\xi|^2)$, so
+$\E Z_H^2\le e^B$. Cauchy--Schwarz yields
+\begin{equation}\label{eq:explicit-tube}
+ \Prob(F)
+ \ge\exp\left(-\frac{2c_*H}{\varepsilon^2}
+                         -\frac{E}{2\ell}\right)>0.
+\end{equation}
+This proves \eqref{eq:tube-input} without any continuity or
+Markov assumption on the coefficient.
+For the associated kinetic path, a velocity error below
+$\varepsilon$ produces a position error at most
+$H\varepsilon$, which is exactly the tube control used in
+the linked geometry.
+
+\section{Source extraction and the scope of the audits}
+\label{app:provenance}
+
+The argument was extracted from
+\href{https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov}
+{\texttt{lukasniebel/nonlocal\_kinetic\_KrylovSafonov}}
+at commit
+\begin{center}
+\blob{6612122f04d0fb6c9613e2093ce3c4e904ce10ac}.
+\end{center}
+The exact original problem is preserved in
+\repo{launch_message.txt}{\texttt{launch\_message.txt}}.
+Its active theorem chain consists of the following three sources.
+The labels below are also used in the references.
+
+\begin{description}[style=nextline,leftmargin=1.2em]
+\item[VP: local continuous-viscosity bridge.]
+\repo{local_kinetic_viscosity_pucci_bridge_20261026b.md}
+{Local kinetic viscosity Pucci regularity from uniform diffusion hitting bounds}.
+Its Git blob is
+\par\noindent\blob{04ffb067a9eeee263f6c70ec7e6af0c090d9b868}.\par
+It proves the viscosity approximation, transferred growth inequalities,
+Pucci oscillation decay, and one-sided Liouville statement.
+
+\item[NLB: weighted nonlocal blowup.]
+\repo{near_local_weighted_holder_blowup_20261026b.md}
+{Normalized near-local H\"older blowup}.
+Its current Git blob is
+\par\noindent\blob{2ff92ef6aa9d1194fdce93e7cd52a9d6e6b63879}.\par
+It proves the normalized estimate from the local Liouville input,
+including selection, compactness, both tails, and viscosity stability.
+
+\item[NTC: exact target corollary.]
+\repo{near_local_exact_target_corollary_20261026b.md}
+{The saved estimate for an all-dimensional near-local order band}.
+Its Git blob is
+\par\noindent\blob{bb2b49a6f8421da2b1f8f40affb84e95fa748009}.\par
+It restores the original equation, domain, and Euclidean norm.
+\end{description}
+
+The corollary's input list still names the earlier NLB blob
+\par\noindent\blob{641f2d21c126dde9c3f0aaaec72cc231fbc869b4}.\par
+The full-chain audit explicitly explains the subsequent update:
+the current blob incorporates the essential-norm representative
+clarification. This manuscript uses the clarified version.
+The conditional language in the individual NLB note describes
+its dependence on the local Liouville theorem; VP supplies that
+input in the assembled chain.
+
+\subsection{The scoped review record}
+
+The following are written mathematical reviews of named sources.
+Their scope should be distinguished from a proof-assistant
+verification or an independent verification of every argument
+in the external paper.
+
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.26\linewidth}>{\raggedright\arraybackslash}p{0.64\linewidth}}
+\toprule
+Review & Scope and reported result\\
+\midrule
+\endfirsthead
+\toprule
+Review & Scope and reported result\\
+\midrule
+\endhead
+\repo{local_viscosity_pucci_bridge_independent_audit_20261026b.md}
+{Local viscosity bridge}
+ & Checks the left-group quotient, semiconcavity, positive residual,
+ smooth spectral minimizer, weak Harnack, and one-sided time
+ geometry. Reports no gap after the stated clarifications.
+ The reviewer supplied the selector and authored the companion
+ blowup; this was a separate review with disclosed contribution
+ overlap.\\[5pt]
+\repo{near_local_weighted_blowup_parent_audit_20261026b.md}
+{Weighted blowup}
+ & Reviews the earlier NLB version identified above. Checks
+ the weighted pair selection, expanding domains,
+ retained normalized oscillation, source size, separate far tail,
+ and angular-to-matrix inclusion. The local Liouville theorem
+ is an explicit input.\\[5pt]
+\repo{mixed_near_local_and_exact_corollary_independent_audit_20261026b.md}
+{Exact-corollary review}
+ & Reviews the exact normalization and Euclidean conclusion,
+ alongside a mixed-diffusion extension not needed here.
+ The reviewer also authored the weighted blowup.\\[5pt]
+\repo{near_local_chain_independent_audit_20261026b.md}
+{Full-chain review}
+ & Reconstructs VP, the clarified NLB, and NTC. Reports
+ \texttt{NO\_GAP\_FOUND}; the essential-representative correction
+ is included in the frozen source. The reviewer states that
+ they did not author the three arguments.\\[5pt]
+\repo{near_local_recovery_primary_geometry_audit_20261027.md}
+{Recovery and primary-geometry review}
+ & Reopens the primary paper and checks all relevant
+ process starting times, the lower-time truncation, viscosity
+ transfer, tails, and exact rescaling. Reports no gap in the
+ precise near-local theorem. The reviewer states that they
+ did not author the frozen chain.\\
+\bottomrule
+\end{longtable}
+
+For version identification, the corresponding review blobs,
+in the order displayed, are:
+\begin{center}
+\begin{tabular}{l}
+\blob{b5b2c693f0253a75cc2defeb93b073b84b429ae0}\\
+\blob{02b1b8056375f31d5b519925c317995e7b3e40d6}\\
+\blob{829d3add67f4c362441b3a91f2641e158790d933}\\
+\blob{513f18232b0e67e2e131d1d7666d28a6e4cff5c3}\\
+\blob{12796d7b40f9db64ad3e6b4d16e36940de12963d}
+\end{tabular}
+\end{center}
+
+\paragraph{Editorial expansion in this manuscript.}
+The main proof retains the chain's hypotheses and scope.
+The level-set recurrence is written out, the close-pair cutoff
+is made explicit, and the drift-free occupation estimate and
+martingale tube bound are derived in
+Appendices~\ref{app:occupation} and \ref{app:tube}.
+The occupation derivation follows the named primary source;
+the elementary stopped-polynomial proof supplies the tube bound.
+These expansions should not be confused with the historical
+scope of the repository audits. The remaining specialized
+quoted input is the kinetic ink-spots covering theorem,
+stated in \eqref{eq:inkspots-input}. Standard facts from
+It\^o calculus, semiconcavity, measure differentiation, and
+compactness are used in their usual forms.
+
+\begin{thebibliography}{9}
+\addcontentsline{toc}{section}{References}
+
+\bibitem{HaoZhang}
+Z.~Hao and X.~Zhang,
+\emph{Harnack estimates for nondivergence kinetic equations},
+arXiv:2609.15534v1, 14 September 2026.
+\href{https://arxiv.org/html/2609.15534v1}{Versioned full text}.
+The relevant parts are Section~2.1, Theorems~2.8 and 2.10,
+Lemmas~2.12--2.14, Lemma~4.4, Theorem~4.5, and
+Appendix Theorem~A.3.
+
+\bibitem{VP}
+\emph{Local kinetic viscosity Pucci regularity from uniform
+diffusion hitting bounds}, research note VP, 26 October 2026.
+\repo{local_kinetic_viscosity_pucci_bridge_20261026b.md}
+{Versioned repository source}.
+
+\bibitem{NLB}
+\emph{Normalized near-local H\"older blowup},
+research note NLB, 26 October 2026, clarified version.
+\repo{near_local_weighted_holder_blowup_20261026b.md}
+{Versioned repository source}.
+
+\bibitem{NTC}
+\emph{The saved estimate for an all-dimensional near-local order band},
+research note NTC, 26 October 2026.
+\repo{near_local_exact_target_corollary_20261026b.md}
+{Versioned repository source}.
+
+\bibitem{ChainAudit}
+\emph{Independent audit of the near-local exact-target chain},
+26 October 2026.
+\repo{near_local_chain_independent_audit_20261026b.md}
+{Versioned review}.
+
+\bibitem{RecoveryAudit}
+\emph{Recovery audit of the near-local theorem and its
+primary-source geometry}, 27 October 2026.
+\repo{near_local_recovery_primary_geometry_audit_20261027.md}
+{Versioned review}.
+
+\end{thebibliography}
+\end{document}

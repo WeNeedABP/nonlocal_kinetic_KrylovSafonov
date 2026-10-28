@@ -4,6 +4,14 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. New research window CLOS
 
 REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov; remote branch main recovered at 6612122f04d0fb6c9613e2093ce3c4e904ce10ac. GIT_SYNC COMMIT_AND_PUSH. Selected files materialized at /workspace/scratch/a307264020d4/nonlocal_kinetic_KrylovSafonov. No pre-existing local working tree. Direct git cloning lacked credentials; the authorized GitHub connector is available. Preserve all unmaterialized files with base-tree commits and expected-head non-force ref updates. No AGENTS.md occurs in the complete 1629-entry base tree. README.md is the established overview; SUMMARY.md the source index.
 
+## CONVERSATION_INTEGRATION_20261028
+
+The user requested incorporation of the research conversation into this repository. The [28 October collection](research/2026-10-28/README.md) adds five complete manuscript pairs, a result/hypothesis map, seventeen scoped internal reviews, additional diagnostics, and exact source hashes. Integration is based on main `8a13ae54de19358f105aa1e4070f6c9af8f3ab6e`; the existing research-window record below is preserved as history. This publication does not reopen or extend that fixed research window.
+
+The new full classical stopped energy is bounded by delta + epsilon T_*, including the full original kernel under discounted residual occupation. Original-jump children have relative second moment at most (1 + 1/(q ell)) mu(B), fixed-parent Borel convergence, and strong relative convergence when q ell tends to infinity. The separate circle construction refutes generic nonkinetic common-generator martingale mixing; it is not a kinetic classical counterexample. [AUDIT.md](research/2026-10-28/AUDIT.md) gives the exact statements and review scope.
+
+The newer TVA/Hilbert closures and FSD/CPO observed-overlap scale remain established. The renewal theorem does not supply RPT/RIC's fixed-q young-age trace or FRTC's changing-q predictor: the available young-age second-moment count diverges like q/h. Full source reconciliation is in [FRONTIER.md](research/2026-10-28/FRONTIER.md). The exact unrestricted target remains UNRESOLVED. The authoritative target block below is unchanged.
+
 ## EXACT_TARGET
 
 <TARGET_PROBLEM_BEGIN>

@@ -1,0 +1,2631 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=25mm,headheight=14pt]{geometry}
+\usepackage{microtype,booktabs,array,enumitem,xcolor}
+\usepackage{hyperref,fancyhdr}
+\pdfmapfile{=lm.map}
+\pdfmapfile{+symbols.map}
+\pdfmapfile{+euler.map}
+\definecolor{ink}{HTML}{172D43}
+\definecolor{linkblue}{HTML}{214F76}
+\hypersetup{colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue,
+pdftitle={A compactness route to all-order kinetic regularity},
+pdfsubject={Exact segregation, stopped laws, original-jump renewals, and classical energy; unrestricted all-order regularity remains unresolved}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textsc{All-order kinetic regularity}}
+\fancyhead[R]{\small Actual paths and the remaining rigidity}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{2em}
+\setlist{itemsep=3pt,topsep=5pt}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\diam}{\operatorname{diam}}
+\newcommand{\repo}[2]{\href{https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/blob/055480d0f65a62d408e1dc4648bffb9277e7092a/#1}{#2}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\color{ink}\LARGE\bfseries A compactness route to\\[4pt]all-order kinetic regularity\par}
+\vspace{10pt}
+{\large Exact segregation, actual jumps, and the remaining rigidity\par}
+\vspace{9pt}
+{\small Research continuation --- 27 October 2026\par}
+\end{center}
+\begin{abstract}
+We investigate the original interior H\"older estimate for kinetic
+equations with measurable, increment-even, stable-comparable kernels,
+at every fixed fractional order.  The unrestricted theorem is not
+proved here.  Starting from the project's canonical failure sequence,
+we develop several nonperturbative consequences that any remaining
+obstruction must satisfy.
+
+Bounded live velocity gives compactness in time-integrated Wasserstein
+distance.  The sharp separating modulus passes to a universal
+logarithmic budget for every limiting same-time subcoupling.  The
+limiting spatial occupations are therefore exactly segregated, and
+their coarse overlaps are summable across scales.  We retain their
+common full forward kernel and exit measures, and reconstruct actual
+stopped martingale laws through a stationary reset equation,
+superposition, a typical cycle, and a physical time change.  The same
+logarithmic budget gives Dini control of binary spatial uncertainty.
+
+We then retain the classical sequence's full stopped jump-energy
+budget and its velocity-tested commutators.  A sharp localized moment
+estimate for genuine jump renewals yields convergence against every
+fixed measurable observation.  Many short-age tags even give strong
+relative $L^p$ convergence.  At the natural kinetic age, directional
+children retain positive mass on a fixed measurable carrier.  Their
+full-age persistence, however, vanishes in the strong-averaging regime.
+
+Finally, a separate nonkinetic construction produces two martingale
+laws for one uniformly stable-comparable Borel generator, from the
+same absolutely continuous initial law, with disjoint velocity-time
+occupations.  This does not refute kinetic spatial regularity.  It
+identifies a generic mixing claim that cannot replace the missing
+kinetic argument.  The precise remaining task is to exclude the
+solution-selected spatial segregation established by the reduction.
+\end{abstract}
+\paragraph{Scope.}
+The canonical failure sequence is a stated, version-pinned input
+from the project.  The stopped realization additionally uses the
+published superposition theorem identified in
+Section~\ref{sec:superposition}.  The new compactness, transport,
+cycle, time-change, and information arguments are proved below.
+All apply at every fixed $0<s<1$ without a small-contrast or
+finite-radial-field assumption.  A claim is labeled as proved only
+within its stated scope; the nonkinetic obstruction is not a
+counterexample to the requested kinetic estimate.
+\clearpage
+\begingroup\small\setcounter{tocdepth}{1}\setlength{\parskip}{0pt}
+\tableofcontents\endgroup
+\vspace{15pt}
+\noindent\textbf{Guide.}
+Section~\ref{sec:target} states the original question and canonical
+input.  Sections~\ref{sec:abstract}--\ref{sec:hierarchy} prove exact
+segregation and the multiscale transport bounds.
+Section~\ref{sec:dynamics} retains the common forward generator.
+Section~\ref{sec:superposition} reconstructs actual stopped laws.
+Sections~\ref{sec:dini}--\ref{sec:binary} develop the binary-label
+information and classification estimates and explain their limitation.
+Section~\ref{sec:domination} gives a sufficient criterion using uniformly
+dominated modifications.  Sections~\ref{sec:classical-energy} and
+\ref{sec:renewal} prove the additional stopped energy and original-jump
+renewal estimates.  Section~\ref{sec:nonkinetic-warning} gives a
+nonkinetic obstruction to a broader martingale claim.
+Section~\ref{sec:status} states the remaining task.
+\clearpage
+
+\section{The original question and the canonical failure sequence}
+\label{sec:target}
+
+Write $\sigma=2s\in(0,2)$ and $T=\partial_t+v\cdot\nabla_x$.
+The kernel is
+\[
+ K(z,v+w)=k(z,w)|w|^{-d-\sigma},\qquad
+ k(z,w)=k(z,-w),\qquad \lambda\le k\le\Lambda.
+\]
+The multiplier is merely measurable in every variable.  In particular,
+there is no restriction on the number of independent radial fields and
+no continuity assumption in $(t,x,v)$.  The operator on classical
+functions is
+\[
+ L_k f(z)=\frac12\int_{\R^d}
+  \bigl(f(t,x,v+w)+f(t,x,v-w)-2f(z)\bigr)
+       k(z,w)|w|^{-d-\sigma}\,dw.
+\]
+The desired result is the original interior H\"older estimate, for some
+positive exponent depending only on $d,\sigma,\lambda,\Lambda$:
+\begin{equation}\label{eq:target}
+ \|f\|_{C^\beta((1/2,1)\times B_{1/2}\times B_{1/2})}
+ \le C\bigl(\|f\|_{L^\infty([0,1]\times B_1\times\R^d)}
+                   +\|h\|_{L^\infty((0,1]\times B_1\times B_1)}\bigr),
+ \qquad Tf=L_kf+h.
+\end{equation}
+The classical scope and the treatment of essential norms are those of
+the existing proof chain.  No conclusion about additional weak solution
+classes is implicit here.
+
+\subsection{The prior reduction used in this note}
+
+The repository's canonical same-clock reduction, abbreviated CSO,
+states that failure of \eqref{eq:target} at one fixed parameter tuple
+produces a sequence $\alpha_n\downarrow0$ and two populations with the
+following features \cite{CSO}.  Both populations start at physical
+time zero.  Their initial positions stay in a compact set and a fixed
+positive distance apart.  They have the same fixed, full-dimensional
+initial velocity density.  For each $n$ they evolve under one common
+residual kernel, obtained by removing one finite testing channel from
+one actual admissible kernel.  The residual retains
+\[
+ (\lambda/2)|w|^{-d-\sigma}
+       \le K_n^{\mathrm{res}}(z,w)
+       \le\Lambda|w|^{-d-\sigma}.
+\]
+The two laws are killed in the same fixed kinetic domain and discounted
+at the same fixed rate.  Their live velocities are bounded by $V_*$.
+
+Hereafter $t\in[0,T_*]$ denotes \emph{elapsed} time; it is the negative
+of the equation's backward physical time.  Thus the live spatial motion
+satisfies $\dot X_t=-V_t$.  The sign is irrelevant to the compactness
+argument.  Write
+\begin{equation}\label{eq:occupations}
+ p^i_{n,t}(B)=\E_{n,i}\!
+ \left[e^{-qt}\one_{\{t<\tau_{n,i}\}}\one_B(X^i_{n,t})\right],
+ \qquad \nu^i_n(dt,dx)=dt\,p^i_{n,t}(dx),\quad i=0,1.
+\end{equation}
+In CSO, $T_*=1$.  There are fixed $m_*>0$ and a compact spatial box
+$K$ such that the two occupations have mass at least $m_*$ and are
+supported on $(0,T_*)\times K$.
+
+The reduction also provides a receiving-velocity average
+$F_n(t,x)\in[0,1]$.  For fixed constants $A,B,C$ and
+$p=1+\sigma$, it has the two decisive properties
+\begin{align}
+ \int F_n\,d\nu^0_n+\int(1-F_n)\,d\nu^1_n
+       &\le A\alpha_n,\label{eq:deficit}\\
+ |F_n(t,x)-F_n(t,y)|
+       &\le (1+B\alpha_n)|x-y|^{\alpha_n/p}
+                      +C\alpha_n.\label{eq:modulus}
+\end{align}
+The same-clock construction matters.  Two separate approximations
+with different kernels, or two receiving laws observed at different
+times, do not supply these inputs.  The repository proves
+\eqref{eq:deficit} by the first-jump identity for the reserved finite
+channel, keeping the actual residual continuation.  The sharp spatial
+modulus underlying \eqref{eq:modulus} is the input used in its
+logarithmic near-meeting estimate \cite{LNM}.
+
+We do not reproduce the long ancient-profile, approximation, and
+first-jump construction of CSO here.  It is a named prior theorem, not a
+new assertion silently incorporated into the proof below.  From
+\eqref{eq:occupations}--\eqref{eq:modulus}, all subsequent compactness and
+transportation statements are established directly.
+
+\section{An abstract compactness theorem}
+\label{sec:abstract}
+
+Let $K\subset\R^d$ be compact.  Set
+$d_K(x,y)=\min\{1,|x-y|\}$ and add an isolated cemetery point
+$\partial$ at distance one from every point of $K$.  The resulting
+compact metric space is denoted by $E$.  Extend each live
+subprobability to a probability by
+\[
+ \bar p^i_{n,t}=p^i_{n,t}
+            +\bigl(1-p^i_{n,t}(K)\bigr)\delta_\partial.
+\]
+All Wasserstein distances below use the bounded metric of $E$.
+
+\begin{definition}[A same-time subcoupling]
+If $\nu^i(dt,dx)=dt\,p^i_t(dx)$, a same-time subcoupling is a finite
+positive measure $\gamma(dt,dx,dy)$ whose $(t,x)$ and $(t,y)$
+marginals are dominated by $\nu^0$ and $\nu^1$, respectively.
+It need not couple entire trajectories.  Both positions in each record
+nevertheless have exactly the same physical time.
+\end{definition}
+
+Define
+\begin{equation}\label{eq:D}
+ D=A+(B+C)T_*.
+\end{equation}
+For a positive measure $\gamma$, put
+$\ell(x,y)=\log_+(1/|x-y|)$, with $\ell(x,x)=+\infty$.
+
+\begin{theorem}[Exact segregation in every compact limit]
+\label{thm:main}
+Assume that the live spatial paths are absolutely continuous with
+$|\dot X|\le V_*$ before killing, that \eqref{eq:occupations} holds,
+and that \eqref{eq:deficit}--\eqref{eq:modulus} hold with fixed
+$A,B,C,p>0$ and $\alpha_n\downarrow0$.
+After a subsequence, there are Borel curves
+$\bar p^i_t\in\mathcal P(E)$ such that
+\begin{equation}\label{eq:L1W}
+ \int_0^{T_*}W_1(\bar p^i_{n,t},\bar p^i_t)\,dt\longrightarrow0,
+ \qquad i=0,1.
+\end{equation}
+Let $p^i_t=\bar p^i_t|_K$ and $\nu^i=dt\,p^i_t$.  Every same-time
+subcoupling $\gamma$ of these limiting occupations satisfies
+\begin{equation}\label{eq:limitlog}
+             \int\ell(x,y)\,d\gamma\le pD.
+\end{equation}
+Consequently,
+\begin{equation}\label{eq:singularity}
+                         \nu^0\perp\nu^1.
+\end{equation}
+If the approximating occupation masses are at least $m_*$, the two
+limiting masses are also at least $m_*$.
+\end{theorem}
+
+The conclusion is stronger than saying that the approximating measures
+have small common mass.  Two families supported on interlaced fine sets
+can have vanishing common mass while converging weakly to the same
+measure.  The theorem excludes that possibility for this particular
+failure sequence.  It does not assert that compactness creates overlap;
+it shows that any hypothetical failure must remain exactly separated
+in the limit.
+
+\section{The finite-sequence transportation estimates}
+\label{sec:budget}
+
+\begin{lemma}[Power deficit]
+\label{lem:power}
+For every same-time subcoupling $\gamma_n$ of $\nu^0_n,\nu^1_n$,
+\begin{equation}\label{eq:power}
+ \int\bigl(1-|x-y|^{\alpha_n/p}\bigr)_+\,d\gamma_n
+                           \le D\alpha_n.
+\end{equation}
+The constant is independent of the subcoupling.
+\end{lemma}
+\begin{proof}
+For $|x-y|\le1$, the modulus gives
+\[
+ 1-|x-y|^{\alpha_n/p}
+  \le F_n(t,x)+1-F_n(t,y)+(B+C)\alpha_n.
+\]
+Indeed, $F_n(t,y)-F_n(t,x)$ is at most the right side of
+\eqref{eq:modulus}, and $|x-y|^{\alpha_n/p}\le1$.
+For $|x-y|>1$, the positive part on the left is zero, while the
+two deficits on the right are nonnegative.  Integrate.  Marginal
+domination bounds the two deficit integrals by $A\alpha_n$.
+The subcoupling has mass at most $T_*$.  This proves the claim.
+\end{proof}
+
+\begin{corollary}[A logarithmic budget before taking limits]
+\label{cor:finite-log}
+Every such subcoupling satisfies
+\begin{equation}\label{eq:finite-log}
+ \int\min\{\ell(x,y),p/\alpha_n\}\,d\gamma_n
+             \le\frac{pD}{1-e^{-1}}.
+\end{equation}
+If its mass is $m>0$, then for all sufficiently large $n$ with
+$D\alpha_n/m\le1/2$,
+\begin{equation}\label{eq:finite-cost}
+ \int d_K(x,y)\,d\gamma_n
+       \ge m\exp(-2pD/m).
+\end{equation}
+\end{corollary}
+\begin{proof}
+For $u\ge0$, $1-e^{-u}\ge(1-e^{-1})\min\{u,1\}$.
+Use $u=(\alpha_n/p)\ell(x,y)$ in \eqref{eq:power}.
+For the second assertion, assume also $\alpha_n/p<1$, as is
+automatic eventually.  Equation~\eqref{eq:power} says
+\[
+ m^{-1}\int d_K(x,y)^{\alpha_n/p}\,d\gamma_n
+                            \ge1-D\alpha_n/m.
+\]
+Jensen's inequality for the concave power function gives a lower
+bound $m(1-D\alpha_n/m)^{p/\alpha_n}$ for the desired cost.
+Finally, $\log(1-z)\ge-2z$ for $0\le z\le1/2$.
+\end{proof}
+
+\paragraph{Why arbitrary subcouplings are allowed.}
+The proof uses only nonnegativity of the two deficits and domination
+of their marginals.  It does not use a joint stochastic dynamics for
+the coupled pair.  This is precisely what will allow a coupling
+constructed after taking a weak spatial limit to be transferred back
+to the actual laws.
+
+\section{Compactness without any density bound}
+\label{sec:compact}
+
+\begin{lemma}[Bounded variation of the spatial marginal curves]
+\label{lem:BV}
+For each population and each $n$,
+\[
+ \Var_{W_1}(\bar p^i_n;[0,T_*])\le V_*T_*+1.
+\]
+\end{lemma}
+\begin{proof}
+Realize $e^{-qt}$ by an independent exponential killing clock.
+The resulting spatial path follows $X_t$ until the first of that
+clock and the original killing time, and then remains at $\partial$.
+Its metric variation is at most $V_*T_*+1$: the live path contributes
+at most $V_*T_*$, and there is at most one cemetery jump, of cost one.
+
+For any partition of time, couple the laws at consecutive times using
+this same path.  Each Wasserstein distance is at most the expected
+path distance.  Summing and taking the supremum proves the result.
+No bound on the exit rate is used.  An atom in the distribution of
+the killing time is harmless.
+\end{proof}
+
+\begin{lemma}[Integrated Wasserstein compactness]
+\label{lem:timecompact}
+The two families have a common subsequence satisfying \eqref{eq:L1W}.
+The associated live occupation measures converge weakly and their
+total masses converge.
+\end{lemma}
+\begin{proof}
+The metric space $\mathcal P(E)$ is compact for bounded Wasserstein
+distance.  Partition $[0,T_*]$ into finitely many intervals of length
+at most $h$.  On an interval $I$, replace $\bar p_{n,t}$ by its
+measure-valued average $\bar p_{n,I}$.  By convexity of transport costs,
+\begin{align*}
+ \int_I W_1(\bar p_{n,t},\bar p_{n,I})\,dt
+ &\le |I|^{-1}\int_I\int_I
+             W_1(\bar p_{n,t},\bar p_{n,s})\,ds\,dt\\
+ &\le |I|\Var_{W_1}(\bar p_n;I).
+\end{align*}
+The total approximation error is therefore at most
+$h(V_*T_*+1)$.  For each fixed partition, the finitely many averages
+belong to a compact product of copies of $\mathcal P(E)$.  Extract
+subsequences for a sequence $h\downarrow0$, for both populations
+simultaneously.  The preceding error estimate makes the resulting
+subsequence Cauchy in integrated Wasserstein distance, and proves
+\eqref{eq:L1W}.
+
+The subset $K$ is both open and closed in $E$, since the cemetery
+point is isolated.  Restriction to $K$ therefore preserves weak
+convergence.  The function $\one_K$ is continuous on $E$, so the
+integrated live masses converge as well.  Weak convergence of the
+spacetime occupation measures follows by testing against continuous
+functions and using the compactness of their spatial domain.
+\end{proof}
+
+This proof uses bounded physical speed and one-way killing.  It makes
+no assumption that any of the measures has a spatial or phase-space
+Lebesgue density.
+
+\section{Lifting couplings at the exact clock}
+\label{sec:limit}
+
+\begin{lemma}[Transfer of a limiting subcoupling]
+\label{lem:lift}
+Assume \eqref{eq:L1W}, and let $\gamma$ be any same-time subcoupling
+of $\nu^0,\nu^1$.  There are same-time subcouplings $\gamma_n$ of
+the actual occupations such that their masses converge to the mass
+of $\gamma$ and, for every bounded Lipschitz function $G$ on $K^2$
+with product metric $d_K(x,x')+d_K(y,y')$,
+\begin{equation}\label{eq:cost-conv}
+                         \int G\,d\gamma_n\longrightarrow\int G\,d\gamma.
+\end{equation}
+More precisely, the spatial pairs can be coupled with expected
+$d_K$ displacement tending to zero, apart from a discarded mass
+tending to zero.
+\end{lemma}
+\begin{proof}
+Disintegrate $\gamma=dt\,\gamma_t(dx,dy)$.  Its timewise marginals
+are dominated by $p^0_t,p^1_t$ for almost every $t$.
+Choose Borel families of approximate optimal transport plans
+from $\bar p^i_t$ to $\bar p^i_{n,t}$, and disintegrate them as
+\[
+ \pi^i_{n,t}(dz,dz')=\bar p^i_t(dz)Q^i_n(t,z,dz').
+\]
+Their total integrated cost can be chosen to satisfy
+\[
+ e_n=\sum_{i=0}^1\int_0^{T_*}\int d_E(z,z')\,d\pi^i_{n,t}\,dt
+                                                \longrightarrow0.
+\]
+Such Borel approximate plans can be obtained by finite partitions of
+$E$ with vanishing diameter, measurable finite transportation
+problems, and normalized products inside the cells.  Regular
+conditional probabilities are available because the spaces are
+standard Borel.
+
+On the common clock, form
+\[
+ \widetilde\gamma_n(dt,dx,dy,dx',dy')
+   =\gamma(dt,dx,dy)Q^0_n(t,x,dx')Q^1_n(t,y,dy').
+\]
+Its $(t,x',y')$ marginals are dominated by the extended actual
+occupations.  By the two marginal dominations of $\gamma$,
+\[
+ \int\bigl(d_E(x,x')+d_E(y,y')\bigr)\,d\widetilde\gamma_n\le e_n.
+\]
+Since $x,y\in K$, any record with $x'=\partial$ or $y'=\partial$
+has cost at least one.  Its total mass is consequently at most $e_n$.
+Discard these records and project onto $(t,x',y')$ to obtain
+$\gamma_n$.  The surviving marginals are dominated by the actual
+live occupations, and the clock has not changed.
+
+If $G$ is bounded and Lipschitz, its integral changes by at most
+$\operatorname{Lip}(G)e_n+\|G\|_\infty e_n$.
+This proves \eqref{eq:cost-conv}, as well as convergence of masses.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Compactness and mass preservation follow from Lemma~\ref{lem:timecompact}.
+Fix an arbitrary limiting same-time subcoupling $\gamma$ and lift it
+using Lemma~\ref{lem:lift}.  For $L>0$, set
+$\ell_L=\min\{\ell,L\}$.  This is a bounded Lipschitz function of the
+spatial pair, including on the diagonal.
+
+For $a>0$ and $u\in[0,\infty]$, concavity and monotonicity give
+\[
+ 1-e^{-au}\ge\frac{1-e^{-aL}}{L}\min\{u,L\}.
+\]
+Apply this with $a=\alpha_n/p$ to the power-deficit estimate for
+the lifted $\gamma_n$.  We obtain
+\[
+ \int\ell_L\,d\gamma_n
+           \le\frac{D\alpha_nL}{1-e^{-\alpha_nL/p}}.
+\]
+For this fixed $L$, let $n\to\infty$.  The left side converges
+by the lifting lemma and the right side tends to $pD$.
+Then let $L\uparrow\infty$ and use monotone convergence.  This
+proves \eqref{eq:limitlog}.  Taking the limit at a fixed truncation
+before removing that truncation also explains the improved constant
+compared with \eqref{eq:finite-log}.
+
+If $\zeta=\nu^0\wedge\nu^1$ had positive mass, place that common
+measure on the spatial diagonal:
+\[
+ \gamma(dt,dx,dy)=\zeta(dt,dx)\delta_x(dy).
+\]
+This is an admissible same-time subcoupling, but its logarithmic
+cost is infinite.  That contradicts \eqref{eq:limitlog}.  Hence
+$\zeta=0$, which is exactly mutual singularity.
+\end{proof}
+
+\begin{corollary}[A quantitative separation of every limiting subcoupling]
+If a limiting same-time subcoupling has mass $m>0$, then
+\[
+ \int d_K(x,y)\,d\gamma\ge m\exp(-pD/m).
+\]
+\end{corollary}
+\begin{proof}
+For the probability $\gamma/m$, use $d_K=e^{-\ell}$ and Jensen's
+inequality for the convex exponential.  The mean of $\ell$ is at
+most $pD/m$.
+\end{proof}
+
+\paragraph{A useful interpretation.}
+A positive common component in a limit would suffice, even if its
+mass were extremely small and depended on that limiting pair.
+The lifting lemma would return a fixed positive amount of actual
+mass at arbitrarily small mean separation, contradicting
+\eqref{eq:finite-cost}.  A uniform lower bound on the limiting
+overlap is therefore unnecessary for this contradiction strategy.
+
+\section{One coupling controls all spatial scales}
+\label{sec:hierarchy}
+
+Fix finite Borel partitions $\mathcal P_k$ of $K$, with
+$\mathcal P_{k+1}$ refining $\mathcal P_k$, and with every cell of
+$\mathcal P_k$ of diameter at most $2^{-k}$.
+For subprobabilities $a,b$ on $K$, define their coarse agreement by
+\[
+ M_k(a,b)=\sum_{C\in\mathcal P_k}\min\{a(C),b(C)\}.
+\]
+This can be positive even when $a\perp b$.
+
+\begin{lemma}[Simultaneous hierarchical agreement]
+\label{lem:tree}
+For every finite $N$, there is a subcoupling $\Gamma^{(N)}$ of
+$a,b$, of mass $\min\{a(K),b(K)\}$, such that
+\[
+ \Gamma^{(N)}\{x,y\text{ are in the same cell of }\mathcal P_k\}
+                                      =M_k(a,b),\qquad 0\le k\le N.
+\]
+The construction can be chosen Borel measurably when $a,b$ depend
+Borel measurably on time.
+\end{lemma}
+\begin{proof}
+Match mass within each finest cell, to the minimum of the two
+available masses.  Thereafter each such cell has unmatched mass
+from at most one marginal.  At the next level match the remaining
+masses inside each parent.  These new matches join distinct children,
+so they do not alter agreements already achieved at finer levels.
+The amount matched inside a parent becomes the minimum of its two
+original masses.  Continue to the root $K$.
+
+To make the rule measurable, fix an ordering of the finitely many
+children and match residual components in that order, using their
+normalized product measures.  Every coefficient is obtained by
+addition, subtraction, minimum, or division by a positive mass.
+Assign zero to a zero-mass term.  This is a finite measurable
+construction.
+\end{proof}
+
+\begin{theorem}[Summable overlap at every nested scale]
+\label{thm:multi}
+For the limiting occupations in Theorem~\ref{thm:main}, put
+\[
+ \mathcal M_k=\int_0^{T_*}M_k(p^0_t,p^1_t)\,dt.
+\]
+Then
+\begin{equation}\label{eq:multiscale}
+                  \sum_{k=0}^\infty\mathcal M_k
+                          \le T_*+\frac{pD}{\log2}.
+\end{equation}
+No assumption that partition boundaries have zero measure is needed.
+\end{theorem}
+\begin{proof}
+At each time build the single coupling of
+Lemma~\ref{lem:tree} through depth $N$, and integrate it in time.
+This is one same-time subcoupling of mass at most $T_*$.
+If a pair agrees through level $j$, then $|x-y|\le2^{-j}$.
+Consequently
+\[
+ \sum_{k=0}^N\one_{\{x,y\text{ in the same level-}k\text{ cell}\}}
+       \le1+\frac{\ell(x,y)}{\log2}.
+\]
+Integrate against that coupling.  The simultaneous agreement property
+and \eqref{eq:limitlog} bound the resulting finite sum by the
+right side of \eqref{eq:multiscale}.  Now let $N\to\infty$.
+The argument constructs couplings directly from the limiting measures,
+so there is no passage of cell masses across possibly charged boundaries.
+\end{proof}
+
+For the approximating sequence, the same argument and
+\eqref{eq:finite-log} give
+\[
+ \sum_{k=0}^N\int_0^{T_*}M_k(p^0_{n,t},p^1_{n,t})\,dt
+ \le T_*+\frac{pD}{(1-e^{-1})\log2},
+ \qquad N\log2\le p/\alpha_n.
+\]
+The use of one hierarchical coupling is indispensable.  A coupling
+optimized independently at each scale cannot simply be inserted into
+a single logarithmic integral.
+
+\paragraph{What lower bound would now suffice.}
+Any dynamical argument forcing a nonsummable coarse-overlap profile
+for these limiting populations would give a contradiction.  For
+example, $\mathcal M_k\ge c/k$ at all sufficiently large levels would
+suffice.  A lower bound only on a sparse set of levels suffices
+only if its sum over those levels diverges.  Bounds decaying like
+$2^{-ak}$ are compatible with the theorem and cannot finish the proof.
+
+\section{What remains to be proved about the dynamics}
+\label{sec:dynamics}
+
+Mutual singularity supplies a Borel set
+$A\subset(0,T_*)\times K$ such that
+\begin{equation}\label{eq:exactlabel}
+                   \nu^0(A^c)=0,\qquad \nu^1(A)=0.
+\end{equation}
+Thus the population label is exactly recoverable from physical time
+and position on the two limiting occupation measures.  The stopped realization in Section~\ref{sec:superposition}
+represents these occupations by actual laws.  Fubini then gives
+\[
+ \one_A(t,X_t^0)=1\text{ for almost every live time},\qquad
+ \one_A(t,X_t^1)=0\text{ for almost every live time},
+\]
+almost surely under the respective laws.  This is an occupation
+statement; it says nothing about exceptional times or every initial
+point in the carrier.
+
+The following would finish the contradiction argument:
+
+\begin{quote}
+\textbf{Missing rigidity assertion.}
+Every limiting pair arising from the canonical same-clock failure
+construction has a nonzero common component in its projected
+spacetime occupation measures.
+\end{quote}
+
+The assertion is qualitative.  Its overlap constant may depend on
+the particular limit.  Nevertheless it is a substantial dynamical
+theorem, and it has not been proved here.  Replacing it by the claim
+that both laws charge every open set is invalid: mutually singular
+measures can both have full support.
+
+\subsection{Why a fresh velocity mark does not yet prove rigidity}
+
+The stable lower bound permits a finite original channel that sends
+velocity into a full-dimensional receiving region.  At the jump
+instant its birth law has a fresh velocity density.  Its subsequent
+law is governed by the same residual kinetic dynamics, whose
+coefficients may depend measurably on the new state and on arbitrarily
+many radial scales.
+
+Replacing that continuation by free transport would give a spatial
+density by an elementary change of variables.  It would also replace
+the law being estimated.  The exact renewal identity does not permit
+this replacement.  A time-visible common component has to be proved
+for the actual continuation.  The repository's original-renewal and
+product-source notes isolate this same issue \cite{RCO,RPC}.
+
+Similarly, forcing trajectories into a small neighborhood can give a
+positive probability depending on the neighborhood's size.  That alone
+need not contradict a logarithmic budget.  If the available mass
+decreases polynomially with spatial precision, its logarithmic gain
+can remain bounded.  The new theorem needs a positive limiting common
+component, or another mechanism strong enough to violate
+\eqref{eq:limitlog} or \eqref{eq:multiscale}.
+
+\subsection{A common full forward equation survives}
+
+The generator itself can be retained in a concrete weak forward
+formulation.  In the next proposition, $\mathcal D$ is the fixed
+bounded open phase domain of the canonical construction, and all live
+prestates belong to $\mathcal D$.  The kernels are extended globally
+as in that construction.
+
+\begin{proposition}[Common forward kernel and retained exits]
+\label{prop:forward}
+Assume the canonical processes have even multipliers
+$k_n\in[\lambda_0,\Lambda]$, where $\lambda_0=\lambda/2$.
+Let $\mu_n^i$ be their discounted live phase occupations.
+After a subsequence there are finite measures $\mu^i$, terminal
+measures $\eta^i$, exit measures $\xi^i$, and one Borel even
+multiplier $\bar k\in[\lambda_0,\Lambda]$ such that
+\begin{align}
+ &\int\bigl(\partial_t\phi-v\cdot\nabla_x\phi-q\phi\bigr)\,d\mu^i
+       +\frac12\int d\mu^i(t,x,v)
+          \int\delta_w^2\phi(t,x,v)\bar k(t,x,v,w)
+                         |w|^{-d-\sigma}\,dw\notag\\
+ &\qquad=\int\phi(T_*,z)\,d\eta^i(z)
+          +\int\phi(t,z)\,d\xi^i(t,z)
+          -\int\phi(0,z)\,d\zeta^i(z).
+ \label{eq:forwardlimit}
+\end{align}
+This holds for every smooth test compactly supported in phase space
+and smooth up to the time endpoints.  The initial law is
+$\zeta^i=\delta_{x^i}\otimes\varrho(v)\,dv$, the limit of the
+canonical initial laws.  The projection of $\mu^i$ onto $(t,x)$ is
+$\nu^i$, and $\xi^i$ is supported on
+$[0,T_*]\times\mathcal D^c$.
+\end{proposition}
+\begin{proof}
+The occupations have uniformly bounded mass and compact prestate
+support, hence admit weakly convergent subsequences.  Their spatial
+projections coincide with the limits already identified above.
+The canonical initial positions have convergent subsequences, and
+their common velocity density is fixed.
+
+Use the endpoint convention that an exit with $\tau\le T_*$
+contributes to the exit measure, while $T_*<\tau$ contributes to
+the live terminal measure.  This counts an atom at $\tau=T_*$
+exactly once.  Both discounted endpoint measures have mass at most
+one.  Live terminal states are bounded.  Exit position stays bounded,
+because $X$ is continuous and the phase domain is bounded in position.
+For $R>2V_*$, an exit with $|V_\tau|>R$ requires a jump of size
+at least $R-V_*$.  The expected number of such jumps before $T_*$
+is bounded by
+\[
+                     C\Lambda T_*(R-V_*)^{-\sigma}.
+\]
+The exit measures are thus tight.  Their weak limits remain supported
+on the closed complement of $\mathcal D$.
+
+On a compact symmetric jump annulus, retain the positive fluxes
+\[
+ d\Pi_n^i(t,x,v,w)=k_n(t,x,v,w)\,d\mu_n^i(t,x,v)
+                                      |w|^{-d-\sigma}\,dw.
+\]
+A diagonal subsequence yields consistent locally finite limits away
+from $w=0$.  The reference product measures converge on each annulus.
+The bounds between positive measures pass to the limit and give
+\[
+ \lambda_0\,\mu^i\otimes|w|^{-d-\sigma}dw
+      \le\Pi^i\le
+ \Lambda\,\mu^i\otimes|w|^{-d-\sigma}dw.
+\]
+In particular every spherical annular boundary is null for these
+limits, which justifies consistency of annular restrictions.
+Radon--Nikodym disintegration gives Borel densities
+$\bar k_i\in[\lambda_0,\Lambda]$.
+Reflection in $w$ preserves every approximating flux and therefore
+its limit.  Symmetrizing the densities gives even versions, extended
+arbitrarily and evenly off their reference-measure supports.
+
+The stopped discounted Dynkin identity is
+\eqref{eq:forwardlimit} at each $n$, with its corresponding measures
+and kernel.  On a fixed annulus the collision integral passes to the
+limit by weak convergence.  The omitted small-jump integral is bounded
+uniformly by
+\[
+ C\|D_v^2\phi\|_\infty T_*r^{2-\sigma},
+\]
+and the omitted large-jump integral by
+$C\|\phi\|_\infty T_*R^{-\sigma}$.
+These follow from the absolute second-difference bound and vanish as
+$r\downarrow0$, $R\uparrow\infty$.  The transport and discount
+terms have compact prestate support; the endpoint terms converge by
+the tightness just proved.  Thus the identity holds separately with
+$\bar k_i$.
+
+Finally choose the carrier $A$ in \eqref{eq:exactlabel}.  The phase
+measure $\mu^0$ is concentrated on its inverse image under projection
+to $(t,x)$, while $\mu^1$ is concentrated on the complementary inverse
+image.  Define
+\[
+ \bar k(t,x,v,w)=\one_A(t,x)\bar k_0(t,x,v,w)
+                      +\one_{A^c}(t,x)\bar k_1(t,x,v,w).
+\]
+This is one Borel even multiplier in the same ellipticity interval.
+It agrees with the appropriate coefficient almost everywhere for
+each occupation, and therefore gives both identities
+\eqref{eq:forwardlimit}.
+\end{proof}
+
+For tests supported strictly inside $\mathcal D$, the exit term
+vanishes.  For general tests it is retained; it is not replaced by a
+small error.  Thus a successful rigidity argument may be formulated
+directly for this pair of weak forward equations with the canonical
+initial and boundary data.
+
+\paragraph{Why a separate representation argument is needed.}
+A one-time disintegration does not show that a limiting path law
+solves the Markov martingale problem for $\bar k$.  Martingale
+identities must hold after multiplication by arbitrary past events.
+A compact path/control limit may retain hidden predictable information
+even though the approximations were Markov.  Proposition~\ref{prop:forward}
+asserts the common weak forward equation, including its endpoints and
+exits; it asserts neither uniqueness nor a Markovian projection theorem.
+The next section supplies a separate martingale realization while
+preserving the occupations; it does not identify a direct weak limit
+as a Markov process.
+
+\section{Recovering actual stopped kinetic laws}
+\label{sec:superposition}
+
+The forward identity in Proposition~\ref{prop:forward} contains enough
+information to construct new stopped martingale laws with the prescribed
+occupations.  This is stronger than merely disintegrating a weak limit
+at one time.  The construction uses a stationary reset process, extracts
+one typical reset cycle, and then restores physical time.
+
+\subsection{Statement and the external superposition input}
+
+Write $y=(t,x,v)$, put $T=T_*$ in this section, and set
+\[
+ H\phi=\partial_t\phi-v\cdot\nabla_x\phi+
+       \frac12\int\delta_w^2\phi\,\bar k(y,w)|w|^{-d-\sigma}\,dw.
+\]
+Consider one of the two identities
+\begin{equation}\label{eq:stopped-input}
+       \int(H-q)\phi\,d\mu=\eta(\phi)+\xi(\phi)-\zeta(\phi).
+\end{equation}
+Here $\zeta$ is a probability supported at $t=0$ and in a compact
+subset of the bounded open phase domain $\mathcal D$; $\mu$ is
+supported in $[0,T]\times\overline{\mathcal D}$, with time projection
+bounded by $dt$; $\eta$ is supported at $t=T$; and $\xi$ is supported
+in $[0,T]\times\mathcal D^c$.  Spatial endpoint support is bounded,
+and the exit velocity tail is $O(R^{-\sigma})$.  All these properties
+were established in Proposition~\ref{prop:forward}.
+
+\begin{theorem}[Exact stopped realization]\label{thm:stopped}
+There is a c\`adl\`ag kinetic martingale law with generator $H$,
+initial distribution $\zeta$, and a possibly randomized stopping time
+$\tau\le T$, such that, for every nonnegative Borel $f$,
+\begin{equation}\label{eq:exact-realization}
+ \E\int_0^\tau f(t,Z_t)\,dt=\mu(f),
+ \qquad
+ \mathcal L(\tau,Z_\tau)=\eta+\xi+q\mu.
+\end{equation}
+For every bounded open $\mathcal D_0\Subset\mathcal D$ containing
+the compact initial support, there is also a law $Q^0$ with the
+same generator and initial distribution, stopped at its genuine
+first exit $\tau_0$ from $\mathcal D_0$, for which
+\begin{equation}\label{eq:interior-realization}
+ E_{Q^0}\int_0^{T\wedge\tau_0}e^{-qt}f(t,Z_t)\,dt\le\mu(f).
+\end{equation}
+The latter occupation has strictly positive mass.  No uniqueness
+or common Markov selection is asserted.
+\end{theorem}
+
+We use the nonlocal superposition theorem of R\"ockner, Xie, and
+Zhang \cite[Theorem 1.5]{RXZ}: a weakly continuous probability-valued
+solution of the forward equation for a Borel L\'evy-type generator
+has a c\`adl\`ag martingale realization with those marginals when
+their growth condition (1.18) holds.  The condition controls the
+small-jump second moment and drift by quadratic and linear growth,
+respectively, and a logarithmic large-jump moment.  It permits
+degenerate jump directions.  The theorem supplies neither uniqueness
+nor a Markov property.  We verify its hypotheses below; the
+stationary averaging, cycle argument, and stopping construction
+are proved here.
+
+\subsection{From an occupation identity to a stationary equation}
+
+Define
+\[
+ \beta=\eta+\xi+q\mu,\qquad m=\mu+\beta,\qquad M=m(1).
+\]
+Testing \eqref{eq:stopped-input} with cutoffs tending to one gives
+\begin{equation}\label{eq:beta}
+ \beta(1)=1,\qquad
+ \int H\phi\,d\mu=\beta(\phi)-\zeta(\phi),\qquad
+ 1\le M\le1+T.
+\end{equation}
+Indeed the cutoff is constant on the bounded prestates, its collision
+error is $O(R^{-\sigma})$, and the finite endpoint measures are tight.
+Choose Borel versions
+\[
+ a=\frac{d\mu}{dm},\qquad b=\frac{d\beta}{dm},\qquad
+ 0\le a,b\le1,\quad a+b=1.
+\]
+We may take $a=0,b=1$ off the support of $m$, and take $a=0$
+outside the bounded prestate support.
+
+Add a flag $\theta\in\{-1,1\}$, and use a new operational time $u$.
+Define
+\begin{equation}\label{eq:reset-generator}
+ Gf(y,\theta)
+ =a(y)H[f(\,\cdot\,,\theta)](y)
+  +b(y)\left[\int f(y',-\theta)\,\zeta(dy')-f(y,\theta)\right].
+\end{equation}
+Thus all original dynamics, including the physical clock, run at
+speed $a$.  At rate $b$ the process resets to $\zeta$ and flips the
+flag.  The flag distinguishes a reset from every original jump.
+
+The probability
+\[
+          \pi=\frac mM\otimes\frac12(\delta_{-1}+\delta_1)
+\]
+annihilates $G$.  To check this, average $f$ over the two flag values.
+The ordinary contribution is
+$M^{-1}[\beta(\bar f)-\zeta(\bar f)]$, by \eqref{eq:beta};
+the reset contribution is its negative.
+
+View the flag as one additional Euclidean coordinate, with a
+measurable extension of the generator off its two allowed values.
+The stable channel has small-jump second moment bounded by
+$C\Lambda$ and a uniformly finite logarithmic large-jump moment.
+The drift $a(1,-v,0)$ is bounded on its active support.  Resets have
+rate at most one and compactly supported destinations, so a reset
+displacement $h$ obeys $|h|\le C(1+|y|)$ and
+\[
+       \log\left(1+\frac{|h|}{1+|y|}\right)\le C.
+\]
+Any drift correction caused by writing this finite channel with
+the superposition theorem's truncation convention is bounded.
+Consequently its growth condition holds.  The constant forward
+curve $\pi$ therefore has a c\`adl\`ag martingale realization $P$.
+
+\subsection{Stationarity of the path law despite Borel coefficients}
+
+Constant marginals alone do not make $P$ stationary.  Average its
+deterministic time shifts:
+\[
+       P_N=\frac1N\int_0^N P\circ\vartheta_u^{-1}\,du.
+\]
+Every shifted law solves the same autonomous martingale problem,
+and all its one-time marginals are exactly $\pi$.
+
+These laws are tight on every bounded operational interval.
+Resets have rate at most one.  Ordinary jumps larger than
+$\varepsilon$ have rate at most $C\Lambda\varepsilon^{-\sigma}$,
+while compensated smaller jumps have second-moment rate at most
+$C\Lambda\varepsilon^{2-\sigma}$.  Together with bounded active
+drift these give the stopping-time increment estimates for
+c\`adl\`ag tightness.  Compact containment follows from the tight
+initial marginal, bounded reset destinations and spatial support,
+and the fact that an ordinary jump reaching velocity larger than
+$R$ starts at a bounded active prestate and has probability
+$O(LR^{-\sigma})$ over an operational interval of length $L$.
+The same estimates exclude fixed-time jumps in a limiting law.
+
+The passage of the martingale problem to this limit requires care.
+For a smooth compactly supported $f$, the function $Gf$ is bounded
+Borel.  Approximate it by bounded continuous $g$ in $L^1(\pi)$.
+For every approximating law, the expected integrated error on an
+interval of length $L$ is exactly
+\[
+                       L\|Gf-g\|_{L^1(\pi)}.
+\]
+The limiting marginals are also $\pi$, so the same bound holds
+there.  Continuous approximants pass through path-space weak
+convergence; then their $L^1(\pi)$ errors tend to zero.
+Multiplication by any bounded past cylinder factor only multiplies
+the error bound by its supremum norm.  This proves the martingale
+identities for the limit, not just its forward equation.
+
+Finally,
+\[
+ \left|P_N(F\circ\vartheta_h)-P_N(F)\right|
+                         \le\frac{2h}{N}\|F\|_\infty .
+\]
+First pass this for continuous cylinder functions and then use a
+monotone class.  The limiting path law is stationary.  A two-sided
+stationary extension can therefore be used below.  The common fixed
+marginal is essential to this argument; mere weak convergence of
+varying marginals would not justify the Borel-generator passage.
+
+\subsection{A typical reset cycle has the prescribed occupation}
+
+Let $N$ count flag flips under the stationary law.  Its marked
+compensator is the reset channel of \eqref{eq:reset-generator}, and
+its intensity is
+\[
+                         \ell=\pi(b)=M^{-1}.
+\]
+On a reset-free operational interval of length $L$, physical time
+increases by $\int a\,du$ and remains in $[0,T]$.  Since $a+b=1$,
+$\int b\,du\ge L-T$ on that event.  The stopped survival
+exponential for the bounded counting intensity gives
+\[
+             P(\hbox{no reset over length }L)
+                         \le\min(1,e^{T-L}).
+\]
+This uses the counting-process martingale, not a conditional
+Poisson assertion.  Thus resets occur in both directions and all
+cycles are finite.
+
+Define the probability of a typical post-reset path by
+\[
+ \E^\circ F
+   =\ell^{-1}\E_\pi\sum_{r\in N\cap(0,1]}F(\vartheta_rY),
+\]
+and let $S$ be the next reset after zero under this law.  In the
+following formulas $Y$ denotes the $(t,x,v)$ projection; the flag
+is suppressed.  The
+destination kernel immediately gives $\mathcal L^\circ(Y_0)=\zeta$.
+The stationary cycle formula gives
+\begin{equation}\label{eq:cycle-formula}
+       \pi(g)=\ell\,\E^\circ\int_0^Sg(Y_u)\,du,
+       \qquad
+       \E^\circ\int_0^Sg(Y_u)\,du=m(g).
+\end{equation}
+Here is a direct justification.  Assign each operational time to
+its preceding reset.  The cycles partition the real line.
+Write $\int_0^1g(Y_u)\,du$ as the sum, over all resets $r$, of
+the integral over its cycle with the additional indicator
+$\one_{\{r+u\in(0,1)\}}$.  Stationarity, followed by Tonelli,
+turns this sum into $\ell$ times the typical cycle integral.
+No independence of cycles or renewal property is required.
+
+Martingale identities remain true after a typical reset.  Enumerate
+resets in $(0,1]$, apply optional sampling after each reset stopping
+time, multiply by the event that this reset is at most one, and
+sum.  The expected number of terms is finite.  Thus the next-reset
+compensator under this law yields
+\begin{equation}\label{eq:cycle-end}
+ \E^\circ f(Y_{S-})
+       =\E^\circ\int_0^S b(Y_u)f(Y_u)\,du
+       =m(bf)=\beta(f).
+\end{equation}
+This establishes both the normalization and the exact endpoint
+law without a strong Markov assumption.
+
+\subsection{Restore physical time and remove interior discount killing}
+
+Before $S$ the physical-time coordinate is
+\[
+                  C_u=\int_0^u a(Y_r)\,dr,\qquad
+                  \tau=C_{S-}\le T.
+\]
+Time-change the phase coordinates by the right inverse of $C$,
+and assign the pre-reset endpoint at $\tau$.  On every flat clock
+interval the ordinary drift and jump compensator vanish, so the
+phase coordinates are constant there.  Collapsing these intervals
+is legitimate.
+
+Subtract the compensated martingale of the reset jumps from
+the $G$-martingale, stopped at $S$.  At $S$ this cancels the
+terminal artificial reset jump.  The resulting identity is the
+ordinary $aH$-martingale up to the pre-reset endpoint.
+The time change converts $a\,du$ to $dt$ and gives an
+$H$-martingale.  An original exit jump is retained; the artificial
+reset is excluded.  Equations \eqref{eq:cycle-formula} and
+\eqref{eq:cycle-end} now give
+\[
+ \E^\circ\int_0^\tau f(t,Z_t)\,dt
+      =\E^\circ\int_0^S a(Y_u)f(Y_u)\,du
+      =m(af)=\mu(f),
+ \qquad \mathcal L^\circ(\tau,Z_\tau)=\beta.
+\]
+This proves \eqref{eq:exact-realization}.  The stopping need not
+be first exit from the original outer domain, since limiting live
+mass can reach its boundary.
+
+For $\mathcal D_0\Subset\mathcal D$, the terminal and outer-exit
+measures vanish on $(0,T)\times\mathcal D_0$.  There
+\[
+        \beta=q\mu,\qquad a=(1+q)^{-1},\qquad b=q(1+q)^{-1}
+\]
+almost everywhere for operational occupation.  Hence the
+interior artificial killing has rate exactly $q$ per unit
+physical time.  With $\kappa$ denoting that killing and $\tau_0$
+the first interior exit, its survival likelihood is
+\[
+ M_t=e^{q(t\wedge\tau_0)}
+       \one_{\{\kappa>t\wedge\tau_0\}},\qquad 0\le t\le T.
+\]
+At a terminal event at time $T$, this notation excludes the
+terminal reset from $\kappa$.  The process $M_t$ is a bounded
+martingale.  Change measure by $M_T$.  This removes interior
+killing and preserves the initial distribution.  It also preserves
+the original kinetic martingales: after the reset jump has been
+removed, they have no jump at the discount-killing event, so their
+covariation with its compensated count is zero.  At an ordinary
+exit jump the likelihood is continuous.
+
+Conditional expectation of $M_T$ at time $t$ gives
+\[
+ E_{Q^0}\int_0^{T\wedge\tau_0}e^{-qt}f(t,Z_t)\,dt
+  =\E^\circ\int_0^{T\wedge\tau_0\wedge\kappa}f(t,Z_t)\,dt
+  \le\mu(f),
+\]
+which is \eqref{eq:interior-realization}.
+Finally, the stable upper bound and evenness give
+\[
+ Q^0\!\left(\sup_{u\le h}|V_u-V_0|\ge r\right)
+                              \le C\Lambda h r^{-\sigma}.
+\]
+Split at a fixed fraction of $r$, count the larger jumps, and use
+the second-moment estimate for compensated smaller jumps to obtain
+this bound.  Choose $h$ so its right side is at most $1/4$ and
+$h(\sup|V_0|+r)$ is smaller than the initial spatial margin.
+The discounted live occupation is then at least
+$(3/4)\int_0^h e^{-qt}\,dt>0$.
+This completes the proof of Theorem~\ref{thm:stopped}.
+
+\begin{corollary}[The exact label survives on actual laws]
+Apply Theorem~\ref{thm:stopped} to the two identities in
+Proposition~\ref{prop:forward}, using their common $\bar k$.
+The resulting interior laws have the canonical initial data,
+the same Borel state-only kernel, and positive discounted
+occupations.  Their spatial occupations are still mutually
+singular and satisfy the universal logarithmic budget.
+\end{corollary}
+\begin{proof}
+Both conclusions pass to submeasures by
+\eqref{eq:interior-realization}.  In particular, each law stays
+on its own spatial carrier for almost every live physical time,
+almost surely.
+\end{proof}
+
+An arbitrarily small interior box and short horizon can prevent
+mixing for geometric reasons.  A rigidity application must retain
+the viable canonical domain and time geometry.  The corollary
+does not assert that every positive short-time pair overlaps.
+
+\section{A Dini bound for the uncertainty of one binary label}
+\label{sec:dini}
+
+The universal logarithmic budget also controls how quickly the
+exact population label can become uncertain under auxiliary
+smoothing.  This statement concerns one binary label, regardless
+of the number of radial fields in the coefficient.
+
+Let $\mu=\mu^0+\mu^1$ be the phase occupation and write
+$\mu^1=\chi\mu$, with $\chi(t,x)\in\{0,1\}$, using exact spatial
+segregation.  Put
+\[
+ U=pD,\qquad B=T_*+\frac{U}{\log2}.
+\]
+Thus every same-time spatial subcoupling has logarithmic cost
+at most $U$, and every nested partition has the bound $B$ from
+Theorem~\ref{thm:multi}.
+
+\subsection{Posterior uncertainty is itself a subcoupling}
+
+At a fixed physical time, observe a noisy phase state.  Formally
+let $M^i(dt,dz,dy)$ be a jointly measurable source/observation
+measure on standard Borel spaces, with source marginal $\mu^i$.
+The time coordinate is unchanged.  Let $\eta$ be the sum of
+the two observation marginals, and put
+$b_i=dM^{i,y}/d\eta$.  Conditional on the observation, let
+$\Pi_i(t,y,dz)$ be the source distribution of color $i$.
+Then
+\begin{equation}\label{eq:posterior-coupling}
+ d\Gamma=b_0b_1\,\Pi_0(t,y,dz_0)\Pi_1(t,y,dz_1)\,d\eta(t,y)
+\end{equation}
+has mass
+\[
+                       J=\int b_0b_1\,d\eta.
+\]
+Its source marginals are dominated by $\mu^0,\mu^1$, since each
+factor $b_i$ lies in $[0,1]$.  Its two source/observation marginals
+are also dominated by the corresponding $M^i$.
+Projecting $z_0,z_1$ to position therefore gives an admissible
+same-time subcoupling.  This requires no density for the source.
+
+For a convolution observation of age $h$, use
+\[
+ p_h=S_h\mu_t,\qquad b_h=\frac{S_h\mu_t^1}{p_h},\qquad
+ V_h=b_h(1-b_h).
+\]
+At zero denominators set $b_h=0$.  Its time-integrated uncertainty is
+\begin{equation}\label{eq:Jh}
+ J_h=\int_0^{T_*}\int p_hV_h\,dz\,dt
+     =\int_0^{T_*}\bigl[\mathcal R(t)-\mathcal R_h(t)\bigr]\,dt,
+ \quad
+ \mathcal R=\mu_t^1(1),\quad
+ \mathcal R_h=\int p_hb_h^2.
+\end{equation}
+The identity uses $\chi^2=\chi$.
+
+\begin{lemma}[Short-displacement subcouplings]\label{lem:short-dini}
+Let $\gamma_r$ be any jointly measurable family of same-time
+subcouplings of $\nu^0,\nu^1$, supported on $|x-y|\le2r$.
+If $r_0\le(4d^{3/2})^{-1}$, then
+\begin{equation}\label{eq:short-dini}
+              \int_0^{r_0}\gamma_r(1)\,\frac{dr}{r}
+                                      \le2B\log2.
+\end{equation}
+Different scales need not use consistent couplings.
+\end{lemma}
+\begin{proof}
+First take $r_k=r_*2^{-k}$, $r_*\le r_0$, and a nested grid of
+side lengths $\ell_k=4dr_k$, all with one random translation
+uniform modulo $\ell_0$.  It is uniform modulo every $\ell_k$.
+For a pair of distance at most $2r_k$, the probability of lying
+in the same grid cell is
+\[
+ \prod_{j=1}^d\left(1-\frac{|x_j-y_j|}{\ell_k}\right)_+
+ \ge1-\frac{\sum_j|x_j-y_j|}{\ell_k}\ge\frac12.
+\]
+At each translation the same-cell mass of $\gamma_{r_k}$ is at
+most the corresponding sum of marginal minima.  Cells intersected
+with the compact spatial support form finite nested Borel
+partitions with diameter at most $2^{-k}$.  Thus
+Theorem~\ref{thm:multi}, averaged over the translation, yields
+$\sum_{k\ge0}\gamma_{r_k}(1)\le2B$.
+Set $r_*=r_0\theta$ and integrate over $1/2<\theta<1$ against
+$d\theta/\theta$.  The dyadic intervals partition $(0,r_0)$;
+Tonelli gives \eqref{eq:short-dini}.
+\end{proof}
+
+\begin{theorem}[Dini uncertainty under spatial observation noise]
+\label{thm:dini}
+Suppose the observation of age $h$ satisfies, uniformly in the
+source state,
+\[
+ \E\bigl(|Y_x-X|^\beta\mid t,z\bigr)\le M_0h^{a\beta},
+                   \qquad a>0,\quad\beta>0.
+\]
+Additional velocity observations are arbitrary.  If
+$h_0^{a/2}\le(4d^{3/2})^{-1}$, then
+\begin{equation}\label{eq:dini}
+ \boxed{\displaystyle
+ \int_0^{h_0}J_h\,\frac{dh}{h}
+ \le\frac{4B\log2}{a}
+       +\frac{4T_*M_0}{a\beta}h_0^{a\beta/2}.}
+\end{equation}
+\end{theorem}
+\begin{proof}
+In \eqref{eq:posterior-coupling}, discard pairs for which either
+source differs from its observed position by more than
+$r=h^{a/2}$.  Source/observation domination and Markov's inequality
+bound the discarded mass by $2T_*M_0h^{a\beta/2}$.
+The retained sources have mutual distance at most $2r$.
+Apply Lemma~\ref{lem:short-dini}, with $h=r^{2/a}$ and
+$dh/h=(2/a)\,dr/r$, and integrate the discarded bound explicitly.
+\end{proof}
+
+Reflect $x$ to $-x$ when using the forward transport convention
+$\partial_t+v\cdot\nabla_x$ of this analytic calculation.  Spatial
+distances, labels, and all information bounds are unchanged.
+For the triangular kinetic stable smoother used in the proof chain,
+the spatial noise has scale $h^{1+1/\sigma}$ and finite
+$\beta$-moment for every $0<\beta<\sigma$.
+One can see this directly from its Fourier multiplier:
+\[
+ \widehat g_h(\xi,\eta)=
+ \exp\left[-c_*\,c_{d,\sigma}
+     \int_0^h(1-r/h)|\eta-r\xi|^\sigma\,dr\right].
+\]
+At $\eta=0$, its exponent is a positive constant times
+$h^{\sigma+1}|\xi|^\sigma$.  Therefore
+Theorem~\ref{thm:dini} applies with $a=1+1/\sigma$.
+Here $c_*=\lambda_0/2$.  There is no hidden free-transport
+displacement $hv$ in this convolution observation.
+
+The theorem bounds the double integral in physical time and
+auxiliary scale.  Its tail over $0<h<\varepsilon$ tends to zero
+for the fixed limiting pair.  It gives no bound on a particular
+diagonal trace $h=H-t$.
+
+\subsection{Quantitative approximation of the measurable separator}
+\label{sec:classifier}
+
+The logarithmic budget also gives a quantitative form of measurable
+separation.  Let $\mathcal F_L$ be the compact set of functions
+$f:K\to[0,1]$ with Lipschitz constant at most $L$.  Define the
+best integrated classification error by
+\[
+ D_L=\int_0^{T_*}\inf_{f\in\mathcal F_L}
+       \left[\int f\,dp_t^0+\int(1-f)\,dp_t^1\right]dt.
+\]
+The two measures need not have equal mass.
+
+\begin{proposition}[Transport duality for classification]
+\label{prop:classifier}
+The infimum has Borel-in-time approximate minimizers, and
+\begin{equation}\label{eq:classifier-dual}
+ D_L=\sup_{\gamma}\int(1-L|x-y|)_+\,d\gamma(t,x,y),
+\end{equation}
+where $\gamma$ ranges over same-time subcouplings.  Consequently
+\begin{equation}\label{eq:classifier-bounds}
+ D_L\le\frac{U}{\log L}\quad(L>1),\qquad
+ \int_0^{r_0}D_{1/r}\,\frac{dr}{r}\le2B\log2
+ \quad\left(r_0\le\frac1{4d^{3/2}}\right).
+\end{equation}
+\end{proposition}
+\begin{proof}
+A feasible $f$ satisfies
+$f(x)+1-f(y)\ge(1-L|x-y|)_+$, giving one inequality.
+For the converse, first use a finite metric space.
+Linear-programming duality for a subcoupling gives nonnegative
+$u,v$ constrained by
+$u(x)+v(y)\ge(1-L|x-y|)_+$.
+Set
+\[
+       f(x)=\max\{0,\sup_y[1-v(y)-L|x-y|]\}.
+\]
+Then $0\le f\le1$, $\operatorname{Lip}(f)\le L$,
+$f\le u$, and $1-f\le v$.  Its classification cost is no larger
+than the transport dual cost, proving equality.
+
+For compact $K$, project both measures to a finite $\delta$-net.
+The reward changes by at most $2L\delta$ per unit coupled mass.
+Lift a discrete subcoupling by the conditional measures in its
+cells, and extend its classifier by the displayed supremum formula.
+Let $\delta\downarrow0$.  A countable dense subset of
+$\mathcal F_L$ gives Borel approximate minimizing classifiers
+by choosing the first index within a prescribed error.
+Finite-net transport programs have Borel choices by a fixed
+ordering of their finitely many feasible vertex formulas.
+Lifting these choices and taking finer nets proves the
+same-time integrated duality, jointly measurably in the scale.
+
+Only pairs with $|x-y|<1/L$ earn positive reward in
+\eqref{eq:classifier-dual}.  On these pairs the logarithmic cost
+is at least $\log L$, while the reward is at most one.
+The universal budget gives the first bound in
+\eqref{eq:classifier-bounds}.
+For the second, choose near-maximizing subcouplings at each
+scale $r$, discard the zero-reward pairs, and apply
+Lemma~\ref{lem:short-dini}.  Choose the optimization errors
+integrable against $dr/r$ and let their total tend to zero.
+\end{proof}
+
+\begin{corollary}[Separated compact sections]\label{cor:cores}
+For every $\varepsilon>0$ there are Borel sets
+$C^0,C^1\subset(0,T_*)\times K$ with compact spatial sections,
+discarding total color mass at most $\varepsilon$, and satisfying
+\[
+       \operatorname{dist}(C_t^0,C_t^1)
+          \ge\frac1{3e}\exp(-6U/\varepsilon)
+          \quad\hbox{at every time }t.
+\]
+\end{corollary}
+\begin{proof}
+Take $L=\exp(1+6U/\varepsilon)$ and an approximate classifier
+with integrated cost at most $D_L+\varepsilon/6\le\varepsilon/3$.
+Use its closed level sets $f_t\le1/3$ and $f_t\ge2/3$.
+Their discarded mass is at most three times the error,
+and their separation is at least $1/(3L)$.
+\end{proof}
+
+Time regularity can also be recovered when needed.  Let $V$ be
+the sum of the two bounded-Wasserstein variations, including the
+cemetery extension.  Averaging a measurable classifier over
+$[t-\eta,t+\eta]$, after zero extension, gives $g(t,x)$ with
+$\operatorname{Lip}_x g\le L$ and
+$\operatorname{Lip}_t g\le1/\eta$.  Its integrated error is at most
+\[
+                  \frac U{\log L}+L\eta V+4\eta+\delta,
+                  \qquad 0<\eta<T_*/2,
+\]
+with arbitrary optimization error $\delta>0$.
+Indeed the time-translation bound
+$\int W_1(\bar p_{t+h},\bar p_t)\,dt\le|h|\Var_{W_1}(\bar p)$
+follows by integrating the variation measure of $[t,t+h]$.
+It controls the averaged test errors by $L\eta V$; the endpoint
+strips cost at most $4\eta$.
+Taking $\eta=L^{-2}$ with $L>1$ sufficiently large gives
+compact spacetime level sets separated by $1/(6L^2)$.
+
+These bounds resolve a qualitative approximation issue, but
+their exponential scale is weak for steering.
+Discarding mass $\varepsilon$ only guarantees spatial resolution
+of order $\exp(-C/\varepsilon)$.  Even a polynomial lower bound
+on steering probability at that resolution need not exceed
+the discarded mass.  The approximation theorem therefore
+cannot by itself finish the dynamical contradiction.
+
+\section{Binary purity improves the coefficient error}
+\label{sec:binary}
+
+The same label yields a stronger coefficient covariance estimate.
+This section states its precise analytic scope.  The posterior
+identities below are unconditional.  The evolution inequality is
+asserted for a conservative weak forward pair with the smoothed
+chain rule justified, as in RV7 of \cite{RV}; an application to
+the killed pair must retain its source and boundary terms.
+
+Fix a positive auxiliary scale.  For each jump increment $w$,
+let $a^i_{h,w}$ be the posterior mean of the coefficient given
+color $i$ and the observation.  Both lie in
+$[\lambda_0,\Lambda]$, with $\lambda_0=\lambda/2$.
+The coefficient-label covariance is exactly
+\begin{equation}\label{eq:binary-covariance}
+ c_{h,w}
+  =\operatorname{Cov}(\chi,\bar k(\cdot,w)\mid\hbox{observation})
+  =V_h(a^1_{h,w}-a^0_{h,w}),
+ \qquad |c_{h,w}|\le(\Lambda-\lambda_0)V_h.
+\end{equation}
+Indeed, conditioning first on the binary label gives
+$\E(\chi\bar k)=b_ha^1_{h,w}$ and
+$\E\bar k=(1-b_h)a^0_{h,w}+b_ha^1_{h,w}$.
+
+Suppose the smoothing density has the relative derivative bounds
+used in RV7:
+\[
+ |\nabla_vg_h|\le Ch^{-1/\sigma}g_h,\qquad
+ |D_v^2g_h|\le Ch^{-2/\sigma}g_h.
+\]
+For a Bernoulli posterior,
+$\E(|\chi-b_h|\mid\hbox{observation})=2V_h$.
+Differentiate the quotient defining $b_h$, subtract the posterior
+mean, and use this identity to obtain
+\begin{equation}\label{eq:binary-derivatives}
+ |\nabla_v b_h|\le Ch^{-1/\sigma}V_h,\qquad
+ |D_v^2b_h|\le Ch^{-2/\sigma}V_h.
+\end{equation}
+For the Hessian, the centered-label expectation of
+$D_v^2g_h/g_h$ is supplemented by two products of the marginal
+score and a first derivative of $b_h$, each with the same bound.
+The relative score bound also gives bounded likelihood ratios
+under $|u|\le h^{1/\sigma}$, and hence
+$V_h(z+(0,u))\le CV_h(z)$.
+
+Put $a_{h,w}=(1-b_h)a^0_{h,w}+b_ha^1_{h,w}$.  Define the
+translation-invariant generator
+\[
+ A_r\phi(z)=\frac12\int\delta_{(-rw,w)}^2\phi(z)\,\nu(dw),
+ \quad M_h=\frac{c_*}{h}\int_0^h A_r\,dr,
+ \quad B_h=\frac{c_*}{h^2}\int_0^h r A_r\,dr.
+\]
+For completeness, the relevant smoothed energy calculation has
+the form
+\begin{align}
+ \partial_t\mathcal R_h
+ ={}&-\int p_h\int(a_{h,w}-c_*)|\delta_wb_h|^2\,\nu(dw)\,dz
+       -\mathcal F_{M_h}(p_h,b_h)\notag\\
+    &+2\int p_h\int c_{h,w}\delta_wb_h\,\nu(dw)\,dz,
+ \label{eq:binary-energy}\\
+ -\partial_h\mathcal R_h
+ ={}&\mathcal F_{B_h}(p_h,b_h),\qquad
+       \nu_{B_h}\le\nu_{M_h},\qquad c_*=\lambda_0/2.
+ \notag
+\end{align}
+Here $\nu(dw)=|w|^{-d-\sigma}dw$,
+$\delta_w b(z)=b(z+(0,w))-b(z)$, and
+$\mathcal F_J(p,b)=\int p(z)\int|b(z+\ell)-b(z)|^2\nu_J(d\ell)\,dz$.
+The triangular smoother absorbs its transport commutator in the
+nonnegative reference operators $M_h,B_h$.  Formula
+\eqref{eq:binary-energy} follows by applying the chain rule to
+$q_h^2/p_h$, using the two smoothed forward equations and the
+adjoint jump identity.  At fixed positive $h$, second derivatives
+of the convolution kernel are integrable, and the perspective
+has bounded first derivatives on $0\le q_h\le p_h$; symmetric
+cutoffs therefore justify the formula in that conservative domain.
+
+Let $\Delta=\Lambda-\lambda_0$.
+Evenness in $w$ changes the small-jump covariance term into
+\[
+ \int p_hc_{h,w}\delta_w^2b_h\,\nu(dw)\,dz.
+\]
+For $|w|\le h^{1/\sigma}$, \eqref{eq:binary-derivatives} gives
+\[
+ |\delta_w^2b_h|\le C|w|^2h^{-2/\sigma}V_h,
+\]
+so its contribution is at most
+$C\Delta h^{-1}\int p_hV_h^2$.
+For the larger jumps use
+\[
+ 2|c_{h,w}\delta_wb_h|
+ \le\frac{\lambda_0}{4}|\delta_wb_h|^2
+        +\frac4{\lambda_0}|c_{h,w}|^2.
+\]
+The first term is absorbed by the baseline dissipation, since
+$a_{h,w}-c_*\ge\lambda_0/2$; the second costs at most
+$C\Delta^2(\lambda_0h)^{-1}\int p_hV_h^2$.
+Subtract the auxiliary derivative in
+\eqref{eq:binary-energy}.  We obtain
+\begin{equation}\label{eq:binary-charge}
+ \boxed{\displaystyle
+ \partial_t\mathcal R_h-\partial_h\mathcal R_h
+           \le\frac{C}{h}\int p_h V_h^2.}
+\end{equation}
+The constant depends on the fixed ellipticity parameters, not
+on radial coefficient complexity.  Since $V_h^2\le V_h/4$,
+Theorem~\ref{thm:dini} makes its nonnegative right side integrable
+over physical time and small auxiliary scales.
+
+\subsection{Why this estimate still does not imply rigidity}
+
+Even in the conservative case, finite integrated error is not
+enough to close the singular terminal characteristic.
+Writing $j(t,h)=\mathcal R(t)-\mathcal R_h(t)$ and assuming a
+constant pure-label mass gives only an inequality of the form
+\[
+                 \partial_tj-\partial_hj\ge-\frac Chj.
+\]
+The positive scalar function $j(t,h)=c_0h^\gamma$, with
+$0<\gamma\le C$, satisfies this inequality, vanishes at $h=0$,
+and has a finite Dini integral.  Thus those facts alone cannot
+give a contradiction.
+
+Nor does binary purity force $\int p_hV_h^2=o(\int p_hV_h)$.
+For an explicit diagnostic take spatial measures
+$\one_{[-1,0]}dx$ and $\one_{[0,1]}dx$, and observe them with
+uniform noise on $[-r,r]$, where $0<r<1/2$.
+On the mixing interval $(-r,r)$,
+$p_r=1$ and $b_r=(x+r)/(2r)$; elsewhere $V_r=0$.
+Direct integration gives
+\begin{equation}\label{eq:interval-diagnostic}
+             \int p_rV_r=\frac r3,\qquad
+             \int p_rV_r^2=\frac r{15}.
+\end{equation}
+Their ratio is $1/5$ at every such scale.
+Moreover any subcoupling of these two source measures has
+mass at most $\delta$ on $|x-y|<\delta$, for $0<\delta<1$.
+The layer-cake formula consequently bounds its logarithmic
+cost by $\int_0^1\delta\,d\delta/\delta=1$.
+This example has exact separation, a universal logarithmic
+budget, and Dini uncertainty.  It is an algebraic test of the
+proposed absorption, not a kinetic counterexample.
+
+In particular, a vanishing unnormalized Dini tail cannot be
+divided by its scale width, evaluated on a physical-time
+characteristic, or compared with $j(t,h_0)$ without a further
+estimate.  The new bound isolates the remaining error accurately;
+it does not remove it.
+
+
+\subsection{Testing a change of entropy}
+
+Reweighting the two populations gives a precise test of another
+possible repair.  At one positive smoothing scale write the two
+densities as $a,b>0$.  Reweight the second by $\varepsilon>0$.
+The uncertainty and quadratic charge then have pointwise values
+\[
+ J_\varepsilon=\frac{\varepsilon ab}{a+\varepsilon b},
+ \qquad
+ Q_\varepsilon=\frac{\varepsilon^2a^2b^2}
+                         {(a+\varepsilon b)^3}.
+\]
+For $0<\vartheta<1$, the substitution $u=\varepsilon b/a$ gives
+\begin{align*}
+ \int_0^\infty J_\varepsilon
+                       \varepsilon^{-\vartheta-1}\,d\varepsilon
+     &=\mathrm B(1-\vartheta,\vartheta)a^{1-\vartheta}b^\vartheta,\\
+ \int_0^\infty Q_\varepsilon
+                       \varepsilon^{-\vartheta-1}\,d\varepsilon
+     &=\frac{\vartheta(1-\vartheta)}2\mathrm B(1-\vartheta,\vartheta)a^{1-\vartheta}b^\vartheta.
+\end{align*}
+These follow by integrating $u^{-\vartheta}/(1+u)$ and
+$u^{1-\vartheta}/(1+u)^3$, respectively.
+Thus the conservative inequality, when integrated with this
+weight, has a coefficient proportional to $\vartheta(1-\vartheta)$ for the
+affinity $A_\vartheta(h)=\int(p_h^0)^{1-\vartheta}(p_h^1)^\vartheta$.
+It can be made small by taking $\vartheta$ close to zero.
+
+The conversion back to binary uncertainty loses the same power.
+For $0<\vartheta\le1/2$, total mass at most two, and
+$j_h=\int p_hV_h$, H\"older's inequality gives
+\[
+                         A_\vartheta(h)\le2j_h^\vartheta.
+\]
+Indeed, pointwise
+$b_h^\vartheta(1-b_h)^{1-\vartheta}\le(2V_h)^\vartheta$.
+A power lower bound on $A_\vartheta$ with exponent proportional to
+$\vartheta$ therefore gives a lower bound on $j_h$ whose exponent no
+longer improves as $\vartheta\downarrow0$.  Nor does a Dini bound for
+$j_h$ imply one for $j_h^\vartheta$.
+
+A related obstruction is purely one-variable calculus.
+Suppose $F\in C^2(0,1)$ is positive and
+$F(b)=O(b(1-b))$ at both endpoints.  Then
+\begin{equation}\label{eq:curvature-barrier}
+       \sup_{0<b<1}
+        \frac{-[b(1-b)]^2F''(b)}{F(b)}\ge\frac14.
+\end{equation}
+To prove it, put $V=b(1-b)$, $x=\log(b/(1-b))$, and
+$F(b)=\sqrt V\,G(x)$.  Since $db/dx=V$, direct differentiation
+gives
+\[
+       F''(b)=V^{-3/2}(G''(x)-G(x)/4),
+       \qquad
+       -\frac{V^2F''}{F}=\frac14-\frac{G''}{G}.
+\]
+The endpoint assumption makes $G(x)\to0$ at both infinities.
+It has a positive interior maximum, where $G''\le0$.
+This proves \eqref{eq:curvature-barrier}.
+
+The lemma prevents this curvature ratio from being uniformly
+arbitrarily small among uncertainties dominated by $V$ near
+pure labels.  It does not exclude other entropies, improved
+control of the retained dissipation, or a different dynamical
+rigidity argument.
+
+\subsection{Full support and spatial nonconcentration are insufficient}
+
+There is a stronger geometric diagnostic than the adjacent intervals.
+For every $0<\theta<1$, one can construct mutually singular nonatomic
+probabilities $\rho_0,\rho_1$ on $[0,1]$, both with full support,
+satisfying $\rho_i(B_r(x))\le C_i r^\theta$, such that every
+subcoupling has a uniformly bounded logarithmic cost.
+
+To prove this, enumerate rational open subintervals as $I_n$.
+Recursively choose disjoint compact null Cantor sets $C_n,D_n$
+inside $I_n$, all pairwise disjoint, each carrying a probability
+$\tau_n,\sigma_n$ with finite Frostman constants $F_n,G_n$ at
+exponent $\theta$.  At each finite stage a smaller interval
+avoiding the previous nowhere-dense sets is available.
+All cross-distances are positive.  Set
+\[
+ c_{nm}=\log_+\frac1{\operatorname{dist}(C_n,D_m)},\quad
+ A_n=\max_{m\le n}c_{nm},\quad B_m=\max_{n<m}c_{nm},
+\]
+with an empty maximum zero.  Then $c_{nm}\le A_n+B_m$.
+Choose normalized positive weights proportional to
+\[
+       a_n\ \propto\ \frac{2^{-n}}{(1+A_n)(1+F_n)},
+       \qquad
+       b_m\ \propto\ \frac{2^{-m}}{(1+B_m)(1+G_m)},
+\]
+and put $\rho_0=\sum_n a_n\tau_n$,
+$\rho_1=\sum_m b_m\sigma_m$.
+The disjoint carriers give singularity, while the rational-interval
+construction gives full support.  The Frostman estimates follow
+by summing $a_nF_n$ and $b_mG_m$.  Finally every subcoupling
+$\gamma$ obeys
+\[
+ \int\log_+\frac1{|x-y|}\,d\gamma
+       \le\sum_n a_nA_n+\sum_m b_mB_m<\infty,
+\]
+by marginal domination.
+
+The constant curves $p_t^i=\rho_i$ have zero Wasserstein variation
+and satisfy uniform moving-ball occupation bounds as well.
+They have not been given an admissible kinetic generator.
+The example proves only that these geometric estimates, even
+together, cannot replace the missing dynamical input.
+
+\section{A sufficient route through uniformly dominated modifications}
+\label{sec:domination}
+
+The reconstructed laws allow a useful refinement of the remaining
+target.  One need not obtain overlap directly if actual-law
+modifications can be made to converge to a common measure while
+retaining a fixed relative integrability bound.
+
+\begin{lemma}[Relative domination survives weak convergence]
+\label{lem:relative-lp}
+Let $S$ be compact metric, $r>1$, and suppose
+$\nu_n\rightharpoonup\nu$, $\eta_n\rightharpoonup\eta$ are finite
+positive measures, with
+\[
+          \eta_n=f_n\nu_n,\qquad
+          \int f_n^r\,d\nu_n\le C.
+\]
+Then $\eta=f\nu$ for some $f\in L^r(\nu)$ and
+$\int f^r\,d\nu\le C$.
+\end{lemma}
+\begin{proof}
+For every continuous $g$, H\"older's inequality gives
+\[
+ \left|\int g\,d\eta_n\right|
+ \le C^{1/r}
+      \left(\int|g|^{r/(r-1)}\,d\nu_n\right)^{(r-1)/r}.
+\]
+Pass to the weak limits.  Density of continuous functions in
+$L^{r/(r-1)}(\nu)$ and its duality with $L^r(\nu)$ identify
+the asserted density and norm.
+\end{proof}
+
+For example, suppose an original finite-channel emission has
+the pathwise occupation representation
+\[
+ \eta(B)=\E\int_0^{T\wedge\tau}e^{-qt}W_t
+                    \one_B(t,X_t)\,dt,\qquad 0\le W_t\le N_T,
+\]
+where $N_T$ counts proposals in one channel of rate at most $Q$.
+Relative to the parent occupation $\nu$, the density of $\eta$
+is the conditional expectation of $W_t$ given $(t,X_t)$.
+Conditional Jensen therefore gives
+\[
+ \int\left(\frac{d\eta}{d\nu}\right)^r d\nu
+       \le T\E N_T^r
+       \le T\E[\operatorname{Poisson}(QT)^r].
+\]
+The same argument applies to occupations reweighted by
+likelihoods having a uniform $L^r$ bound.
+
+\begin{corollary}[A common weak limit would be enough]
+If two segregated parent occupations $\nu^0,\nu^1$ admit
+modified occupations $\eta_n^i\ll\nu^i$, with uniform
+$L^r(\nu^i)$ bounds for some $r>1$, and
+$\eta_n^0\rightharpoonup\eta$,
+$\eta_n^1\rightharpoonup\eta$ for one nonzero measure $\eta$,
+then a contradiction follows.
+\end{corollary}
+\begin{proof}
+Lemma~\ref{lem:relative-lp} gives $\eta\ll\nu^0$ and
+$\eta\ll\nu^1$.  Mutual singularity forces $\eta=0$.
+\end{proof}
+
+This is a sufficient criterion, not a constructed control.
+Changing a fixed finite annular channel by bounded positive
+intensity factors preserves each exact color by equivalence
+of path laws.  However, its likelihood-moment constants depend
+on that channel's total rate.  If the annulus reaches down to
+radius $\varepsilon$, this rate is of order
+$\varepsilon^{-\sigma}$ and the available moment bounds
+can grow exponentially in it.  Conditioning on increasingly
+rare steering events has the same problem.  Absolute
+continuity for every fixed modification cannot replace
+the uniform relative bound in the corollary.
+
+A productive continuation would therefore construct a common
+positive weak limit using one fixed original channel, or a
+family with a verified uniform integrability budget, while
+retaining the actual rough continuation after each jump.
+
+\section{The classical sequence retains stopping and jump-energy control}
+\label{sec:classical-energy}
+
+The canonical reduction begins with one bounded classical profile
+$U_n$ for both populations.  Before passing to two segregated measures,
+one can retain quantitative identities for this same function along
+the actual processes.  We prove them here.  They give additional
+interfaces for a dynamical argument, but do not supply spatial mixing.
+
+\subsection{Pointwise equation and actual exit values}
+
+Fix one input and suppress its index.  Let
+\[
+ TU=L_kU+H,\qquad |H|\le\varepsilon,\qquad 0\le U\le1,
+ \qquad \lambda\le k(z,w)=k(z,-w)\le\Lambda.
+\]
+The equation and source bound hold \emph{pointwise} on a neighborhood
+of a bounded stopped phase cylinder.  The range bound holds on its
+entire receiving strip, including every velocity overshoot.  This is
+the exact classical realizing-kernel input; an almost-everywhere
+equation cannot replace it without an additional occupation-null-set
+theorem.  Individual compact classical derivative bounds suffice.
+
+Use the actual backward process
+$Z_s=(t_0-s,X_s,V_s)$, with $dX_s=-V_s\,ds$, and let
+$\tau=T_*\wedge\eta$, where $\eta$ is its first exit from the phase
+domain.  At $\tau$ evaluate $U$ at the actual exit state, including
+a velocity jump overshoot.  No artificial cemetery value is inserted.
+For the low population put $G=U$, and for the high population put
+$G=1-U$.  Then $G=|U-c|$ for $c\in\{0,1\}$ and
+$TG=L_kG+\widetilde H$, where $|\widetilde H|\le\varepsilon$.
+Write $\delta=\E G(Z_0)$ and define
+\begin{equation}\label{eq:classical-gamma}
+ \Gamma_kU(z)=\int_{\R^d}|\Delta_wU(z)|^2
+                    k(z,w)|w|^{-d-\sigma}\,dw,
+ \qquad \Delta_wU=U(t,x,v+w)-U(t,x,v).
+\end{equation}
+The normalization is $L_k(U^2)-2UL_kU=\Gamma_kU$; in particular
+there is no factor $1/2$ in \eqref{eq:classical-gamma}.
+Localized It\^o formula and boundedness give a square-integrable
+martingale $M$ such that
+\begin{equation}\label{eq:classical-martingale}
+ G(Z_{s\wedge\tau})=G(Z_0)+M_s
+        -\int_0^{s\wedge\tau}\widetilde H(Z_r)\,dr,
+ \qquad
+ \langle M\rangle_s=\int_0^{s\wedge\tau}\Gamma_kU(Z_r)\,dr.
+\end{equation}
+Small jumps are integrable in the square by the individual velocity
+gradient bound; the large-jump contribution is integrable by the
+global range bound.  Also $M$ is bounded by $1+\varepsilon T_*$,
+which justifies removal of the localization.
+
+\begin{samepage}
+\begin{proposition}[Stopping and full jump dissipation]
+\label{prop:classical-energy}
+For every stopping time $\theta\le\tau$ of the original filtration,
+\begin{align}
+ \E G(Z_\theta)&\le\delta+\varepsilon T_* ,
+       \label{eq:classical-optional}\\
+ \mathbb P\left(\sup_{s\le\tau}G(Z_s)>a\right)
+       &\le\min\left(1,\frac{\delta+\varepsilon T_*}{a}\right)
+       \quad(a>0),\label{eq:classical-maximal}\\
+ \E\int_0^\tau\Gamma_kU(Z_s)\,ds
+       &\le\E[G(Z_0)(1-G(Z_0))]+\varepsilon T_*
+        \le\delta+\varepsilon T_* .
+       \label{eq:classical-energy}
+\end{align}
+All three statements retain the actual exit value.
+\end{proposition}
+\end{samepage}
+\begin{proof}
+Taking expectation in \eqref{eq:classical-martingale} proves
+\eqref{eq:classical-optional}.  Stop at the first crossing of $a$
+to obtain \eqref{eq:classical-maximal}, using nonnegativity on
+the remaining paths.  For the energy, It\^o's formula gives
+\[
+ \E\int_0^\theta\Gamma_kU(Z_s)\,ds
+ =\E G(Z_\theta)^2-\E G(Z_0)^2
+       +2\E\int_0^\theta G(Z_s)\widetilde H(Z_s)\,ds.
+\]
+Use $G^2\le G$ and the exact identity
+$\E G(Z_\theta)=\delta-\E\int_0^\theta\widetilde H$.
+The source terms combine into $\E\int_0^\theta(2G-1)\widetilde H$,
+whose absolute value is at most $\varepsilon T_*$.
+The lower kernel bound also shows that the complete stable integral
+$\lambda\E\int_0^\tau\int|\Delta_wU|^2|w|^{-d-\sigma}\,dw\,ds$
+is bounded by the right side of \eqref{eq:classical-energy}.
+\end{proof}
+
+For $d_0:=\delta+\varepsilon T_*\in(0,1]$, integration of the
+maximal tail gives
+\begin{equation}\label{eq:classical-sup-expectation}
+          \E\sup_{s\le\tau}G(Z_s)
+                   \le d_0\bigl(1+\log(1/d_0)\bigr).
+\end{equation}
+This is distinct from the $O(d_0)$ expectation at an original
+stopping time.  Every coupling of the two complete path laws
+preserves their marginal maximal bounds.  However, a stopping time
+defined from both paths has the stronger optional-stopping bound
+only if the coupling preserves the two marginal martingale
+properties in the joint filtration.  For an arbitrary coupling,
+\eqref{eq:classical-sup-expectation} is the available bound.
+
+\subsection{The residual process retains the full original energy}
+
+Reserve an independent finite even channel $J(w)\,dw$, where
+$0\le J(w)\le(\lambda/2)|w|^{-d-\sigma}$, and put
+$q=\int J$.  The residual density is
+$k(z,w)|w|^{-d-\sigma}-J(w)$.  Let $\tau^{\rm res}$ be its own
+actual exit, capped at $T_*$.  In this subsection $Z$ denotes the
+residual process.  For every residual stopping time
+$\theta\le\tau^{\rm res}$, discounted It\^o formula gives
+\begin{equation}\label{eq:classical-resolvent}
+ \begin{split}
+ &\E_{\rm res}[e^{-q\theta}G(Z_\theta)]
+ +\E_{\rm res}\int_0^\theta e^{-qs}
+       \int J(w)G(Z_s+(0,0,w))\,dw\,ds\\
+ &\hspace{18mm}=\delta-
+       \E_{\rm res}\int_0^\theta e^{-qs}\widetilde H(Z_s)\,ds.
+ \end{split}
+\end{equation}
+Both terms on the left are nonnegative.  Hence the residual
+optional-stopping and maximal bounds are those above multiplied
+by $e^{qT_*}$.
+
+\begin{samepage}
+\begin{proposition}[Discounted full-generator energy]
+\label{prop:classical-residual-energy}
+The residual occupation satisfies
+\begin{equation}\label{eq:classical-residual-energy}
+ \E_{\rm res}\int_0^{\tau^{\rm res}}e^{-qs}
+                 \Gamma_kU(Z_s)\,ds
+ \le\E[G(Z_0)(1-G(Z_0))]+\varepsilon T_*
+ \le\delta+\varepsilon T_*.
+\end{equation}
+Here $\Gamma_k$ is the energy of the \emph{full original kernel},
+including $J$.
+\end{proposition}
+\end{samepage}
+\begin{proof}
+The backward discounted residual generator applied to $G^2$ is
+\[
+ -2G\widetilde H+\Gamma_kU
+               -\int J(w)G(z+(0,0,w))^2\,dw.
+\]
+Consequently the energy integral equals
+\begin{align*}
+ &\E_{\rm res}[e^{-q\theta}G(Z_\theta)^2]-\E G(Z_0)^2\\
+ &\quad+\E_{\rm res}\int_0^\theta e^{-qs}
+       \int J(w)G(Z_s+(0,0,w))^2\,dw\,ds
+ +2\E_{\rm res}\int_0^\theta e^{-qs}G\widetilde H(Z_s)\,ds.
+\end{align*}
+Combine this identity with \eqref{eq:classical-resolvent}.
+Writing $V(r)=r(1-r)$, the result is the initial variance
+$\E V(G(Z_0))$, minus the nonnegative discounted terminal
+and $J$-receiver variances, plus
+$\E_{\rm res}\int_0^\theta e^{-qs}(2G-1)\widetilde H(Z_s)\,ds$.
+The last term is bounded by $\varepsilon T_*$.
+Take $\theta=\tau^{\rm res}$.
+\end{proof}
+
+Suppose $J(a-v)=j_0>0$ for pre-exit velocities $v$ and a fixed
+absolute receiving annulus $A$.  For the discounted projected
+occupation $\nu$, formula \eqref{eq:classical-resolvent} gives
+\begin{equation}\label{eq:classical-product-source}
+          j_0\int\!\int_A G(t_0-t,x,a)\,da\,\nu(dt,dx)
+                           \le\delta+\varepsilon T_*.
+\end{equation}
+Here $t$ is the occupation's elapsed time, so the equation-time
+profile is evaluated at $t_0-t$.
+Thus the full product source $\nu(dt,dx)\one_A(a)\,da$ retains
+near-purity.  To restart an actual branch from this source and
+apply the equation afterward, one must first enlarge the
+\emph{equation} cylinder to contain its starting velocities and
+stopped paths.  The canonical receiving annulus lies outside the
+first killed velocity ball; control of receiving values alone
+does not supply an equation there.  Any fixed enlargement can
+be made before the common classical approximation.
+
+\subsection{A tested commutator and its precise limit}
+
+Let $\psi\in C_b^2(\R^d)$ have bounded derivatives.  Define
+\[
+ \mathcal B_k(U,\psi)=\int\Delta_wU\,\Delta_w\psi\,
+                                      k(z,w)|w|^{-d-\sigma}\,dw.
+\]
+The classical product rule and jump-measure Cauchy--Schwarz give
+\begin{align}
+ (T-L_k)(\psi U)&=\psi H-UL_k\psi-\mathcal B_k(U,\psi),
+       \label{eq:classical-product}\\
+ \E\int_0^\tau|\mathcal B_k(U,\psi)(Z_s)|\,ds
+       &\le\sqrt{T_*C_\psi(\delta+\varepsilon T_*)},
+       \label{eq:classical-product-bound}
+\end{align}
+where one explicit constant is
+\[
+ C_\psi=\Lambda|\mathbb S^{d-1}|
+ \left(\frac{\|\nabla\psi\|_\infty^2}{2-\sigma}
+                    +\frac{4\|\psi\|_\infty^2}{\sigma}\right).
+\]
+Indeed $\Gamma_k\psi\le C_\psi$.  The same bound holds under
+discounted residual occupation by
+Proposition~\ref{prop:classical-residual-energy}; its unweighted
+version has the additional factor $e^{qT_*/2}$.
+Bounded tests equal to velocity polynomials on the live ball are
+allowed, with their actual bounded values retained at overshoots.
+For the canonical sequence these commutators are $O(\sqrt{\alpha_n})$.
+
+More generally, let $\widetilde k=(1+b)k$, with $b$ even,
+$1+b\ge0$, and
+\[
+ \mathcal A_b=\E\int_0^\tau\!\int b(Z_s,w)^2
+                             k(Z_s,w)|w|^{-d-\sigma}\,dw\,ds<\infty.
+\]
+Evenness cancels the integrable compensation term, and the same
+argument gives, under the \emph{original} law,
+\begin{equation}\label{eq:classical-perturbation}
+ \E\int_0^\tau|(L_{\widetilde k}-L_k)U(Z_s)|\,ds
+                      \le\sqrt{\mathcal A_b(\delta+\varepsilon T_*)}.
+\end{equation}
+Transferring this estimate to a changed process requires a separate
+change-of-occupation argument.  Replacing an arbitrary kernel by
+its constant stable baseline need not have finite $\mathcal A_b$.
+For a cutoff realization whose coefficient is constant below $r_n$,
+the available bound is only $C\sqrt{\alpha_n r_n^{-\sigma}}$;
+the approximation supplies no structural relation making it vanish.
+
+Finally, \eqref{eq:classical-product} concerns multiplication by
+a smooth velocity test.  The transport bracket requires velocity
+differentiation or translation.  Translating $U$ by $a$ in velocity
+introduces both $-a\cdot\nabla_xU(t,x,v+a)$ and the shifted coefficient
+$k(t,x,v+a,w)$.  Neither a shifted source law nor an infinite-rate
+coefficient difference is controlled by
+\eqref{eq:classical-product-bound}.  This is the remaining obstruction
+to converting the retained classical energy into a spatial
+renormalization or mixing theorem.
+
+
+\section{Original renewals with a uniform relative integrability budget}
+\label{sec:renewal}
+
+The stopped realization permits a further operation on the actual paths:
+mark a finite channel of their original jumps and retain the following
+pieces of the same paths.  A localized moment estimate controls the
+resulting occupation relative to its parent.  At sufficiently high rates
+this control survives a vanishing observation age, so measurable carriers,
+including a singular component, can be retained in the limit.
+
+\subsection{Real tags and the localized moment estimate}
+
+Let a kinetic martingale law satisfy $dX_t=-V_t\,dt$, with predictable
+increment density
+\[
+ K_t(w)=k_t(w)|w|^{-d-\sigma},\qquad
+ \lambda_0\le k_t(w)\le\Lambda,\qquad k_t(w)=k_t(-w).
+\]
+The coefficient may depend on the past.  Stop at the genuine first exit
+from a bounded phase domain $D$, or at $T$, and call the resulting time
+$\tau$.  For a fixed observation discount $q_0\ge0$, set
+\[
+ \mu(f)=\E\int_0^\tau e^{-q_0t}f(t,X_t,V_t)\,dt.
+\]
+The discount is retained in all child occupations; no new killing or
+change of future generator is introduced.
+
+Choose an integrable density $J(w)\le K_t(w)$, and write
+$q=\int J>0$.  Independent thinning marks a real original jump of size
+$w$ with probability $J(w)/K_t(w)$.  Its marked count $N$ has compensator
+$q\one_{t\le\tau}\,dt$ and mark law $J/q$.  The original jump causing
+exit is included; if marked, it has a zero-length child.  The predictable
+indicator $\one_{t\le\tau}$ equals $\one_{t<\tau}$ under $dt$.
+The selected channel itself need not be even, since it is only labeled,
+not subtracted from the dynamics.
+
+Let $B$ be a Borel subset of a compact set strictly inside $(0,T)\times D$.
+A tag at $s$ is a birth in $B$ when $(s,X_s,V_{s-})\in B$.  For an age
+$\ell>0$, define
+\begin{align}
+ \eta_{q,\ell,B}(f)
+ &=\frac1{q\ell}\E\sum_{s\in N}\one_B(s,X_s,V_{s-})
+      \int_s^{(s+\ell)\wedge\tau}
+          e^{-q_0t}f(t,X_t,V_t)\,dt \label{eq:renewal-child}\\
+ &=\frac1{q\ell}\E\int_0^\tau e^{-q_0t}
+          W_{\ell,B}(t)f(t,X_t,V_t)\,dt,\nonumber
+\end{align}
+where $W_{\ell,B}(t)$ counts births in $(t-\ell,t]$.  This is a pathwise
+Fubini identity.  Thus $\eta_{q,\ell,B}\ll\mu$; denote its density by
+$w_{q,\ell,B}$.  Compensation also gives
+$\eta_{q,\ell,B}(1)\le\mu(B)$.  The observation time in
+\eqref{eq:renewal-child} is always the actual physical time $t$.
+
+\begin{samepage}
+\begin{theorem}[Localized relative moments]\label{thm:renewal-moments}
+For every positive integer $p$,
+\begin{equation}\label{eq:renewal-touchard}
+ \int w_{q,\ell,B}^{\,p}\,d\mu
+ \le C_p(q\ell)\mu(B),\qquad
+ C_p(z)=\sum_{j=1}^p S(p,j)z^{j-p},
+\end{equation}
+where $S(p,j)$ denotes a Stirling number of the second kind.  In particular,
+\begin{equation}\label{eq:renewal-square}
+ \int w_{q,\ell,B}^{\,2}\,d\mu
+       \le\left(1+\frac1{q\ell}\right)\mu(B).
+\end{equation}
+The same bounds hold after spatial projection.  No Markov property is
+required.
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+Under the finite measure
+$P(d\omega)e^{-q_0t}\one_{t<\tau(\omega)}dt$, the density $w$ is the
+conditional expectation of $W_{\ell,B}/(q\ell)$ given $(t,X_t,V_t)$.
+Conditional Jensen gives
+\[
+ \int w^p\,d\mu\le(q\ell)^{-p}
+   \E\int_0^\tau e^{-q_0t}W_{\ell,B}(t)^p\,dt.
+\]
+Expand $n^p=\sum_{j=1}^pS(p,j)(n)_j$.  Anchor an increasing tuple of
+$j$ birth tags at its first tag $s$.  At receiving age $a\le\ell$, the
+remaining tags must occur in $(s,s+a]$.  Conditional on $\mathcal F_s$,
+the expected number of increasing $(j-1)$-tuples of future tags is at
+most $(qa)^{j-1}/(j-1)!$.  This follows by iterated compensation from
+the predictable intensity bound $q$; it is not a conditional Poisson
+claim.  Dropping their birth restrictions only increases this count.
+Since the receiving discount is at most $e^{-q_0s}$,
+\begin{align*}
+ \E\int_0^\tau e^{-q_0t}(W_{\ell,B}(t))_j\,dt
+ &\le j!\int_0^\ell\frac{(qa)^{j-1}}{(j-1)!}\,da\,
+       \E\sum_{s\in N}e^{-q_0s}\one_B(s,X_s,V_{s-})\\
+ &=(q\ell)^j\mu(B).
+\end{align*}
+This proves \eqref{eq:renewal-touchard}.  The exact integration over the
+receiving age removes an otherwise unnecessary factor $j$.
+Conditioning on $(t,X_t)$ instead proves the projected bound.
+\end{proof}
+
+The factor $\mu(B)$ allows localization before normalization.  If both
+the emitted and parent measures are divided by $\mu(B)>0$, their
+relative density is still $w$, and its $p$th moment is at most
+$C_p(q\ell)$.  The estimate therefore remains useful for small birth
+sets, subject to tightness of the normalized parent measures.
+
+Randomizing the observation age does not remove the short-window cost
+in this estimate.  Indeed, replace the window indicator by a
+nonnegative age weight $h\in L^1\cap L^2(\R_+)$, put $H=\int h>0$,
+and normalize by $qH$.  The same argument, separating diagonal and
+cross terms, gives
+\begin{equation}\label{eq:renewal-age-weight}
+ \int w_{q,h,B}^2\,d\mu
+ \le\left(1+\frac{\int h^2}{qH^2}\right)\mu(B).
+\end{equation}
+For the cross term the exact age integral is
+$2\int_0^\infty h(a)\int_0^a h(a-r)\,dr\,da=H^2$.
+If $h$ is supported in $[0,\ell]$, Cauchy--Schwarz gives
+$\int h^2/H^2\ge1/\ell$; the flat age weight attains this minimum.
+This concerns the established bound, not a lower bound for every
+conditional occupation density.
+
+\subsection{High rates preserve fixed measurable carriers}
+
+Fix a positive-measure sector $C\subset\{1<|z|<2\}$ and reserve
+\begin{equation}\label{eq:renewal-small-channel}
+ J_\varepsilon(w)=\frac{\lambda_0}{2}|w|^{-d-\sigma}
+          \one_{w/\varepsilon\in C},\qquad
+ q_\varepsilon=c_C\varepsilon^{-\sigma},\qquad
+ c_C=\frac{\lambda_0}{2}\int_C|z|^{-d-\sigma}\,dz>0.
+\end{equation}
+Every tag changes velocity by at most $2\varepsilon$.  Let
+$\ell_\varepsilon\to0$, and write
+$\eta_\varepsilon=\eta_{q_\varepsilon,\ell_\varepsilon,B}$ and
+$w_\varepsilon=d\eta_\varepsilon/d\mu$.
+
+\begin{samepage}
+\begin{theorem}[Measurable-carrier preservation]\label{thm:renewal-carrier}
+Fix an interior birth set $B$ and suppose
+\[
+       \liminf_{\varepsilon\downarrow0}
+                      q_\varepsilon\ell_\varepsilon>0.
+\]
+Then
+\begin{equation}\label{eq:renewal-weak-lp}
+ w_\varepsilon\rightharpoonup\one_B
+      \quad\hbox{weakly in }L^p(\mu),\qquad 1<p<\infty.
+\end{equation}
+In particular, for every fixed Borel set $E$,
+\begin{equation}\label{eq:renewal-setwise}
+       \eta_\varepsilon(E)\longrightarrow\mu(B\cap E).
+\end{equation}
+If $q_\varepsilon\ell_\varepsilon\to\infty$, the convergence is strong
+in every such $L^p$, in particular in $L^2(\mu)$.
+\end{theorem}
+\end{samepage}
+
+\begin{proof}
+For sufficiently small $\varepsilon$, a birth in $B$ lands strictly
+inside $D$, with a fixed positive margin.  The even-kernel maximal
+estimate holds conditionally after the tag stopping time $s$:
+\begin{equation}\label{eq:renewal-conditional-maximal}
+ P\left(\sup_{a\le\ell_\varepsilon}
+     |V_{(s+a)\wedge\tau}-V_s|>r\,\middle|\,\mathcal F_s\right)
+       \le C\Lambda\ell_\varepsilon r^{-\sigma}.
+\end{equation}
+To verify it, count jumps larger than a fixed fraction of $r$ and use
+the second-moment maximal bound for the compensated smaller jumps.
+Only the conditional jump characteristics enter.  Taking a fixed $r$
+below the velocity margin, and then using the spatial and terminal
+margins, also bounds the probability of an early child exit by
+$C\ell_\varepsilon$.
+
+For a bounded continuous test $f$, source and receiver differ by at
+most $2\varepsilon+r$ in velocity, $\ell_\varepsilon$ in time, and
+$C\ell_\varepsilon$ in position outside an event controlled by
+\eqref{eq:renewal-conditional-maximal}.  Uniform continuity and
+compensation therefore give
+\[
+       \eta_\varepsilon(f)\longrightarrow\mu(\one_Bf):
+\]
+first send $\varepsilon$ to zero with $r$ fixed, then send $r$ to zero.
+The discount change over one child interval tends uniformly to one.
+The bounds in Theorem~\ref{thm:renewal-moments} give weak $L^p$
+compactness.  Continuous tests identify every subsequential limit as
+$\one_B$, because they are dense in $L^{p'}(\mu)$.  This proves
+\eqref{eq:renewal-weak-lp}; indicators give \eqref{eq:renewal-setwise}.
+
+If $q_\varepsilon\ell_\varepsilon\to\infty$, the constant $C_p$ tends
+to one for each integer $p>1$.  Weak convergence and the upper norm
+bound give convergence of norms to $\|\one_B\|_p$.  Uniform convexity
+gives strong convergence; interpolation supplies all finite $p>1$.
+\end{proof}
+
+For example, $\ell_\varepsilon=\theta\varepsilon^\sigma$, with fixed
+$\theta>0$, gives a uniform relative budget.  Taking instead
+$\varepsilon^\sigma\ll\ell_\varepsilon\to0$ yields strong convergence.
+Different mark sectors then produce child occupations with almost all
+their parent mass in common.  This is a statement about one parent law;
+it does not compare the two original spatial colors.
+
+\subsection{Directional children and the remaining scale conflict}
+
+Fix $0<\delta<1/4$ and set
+$\ell_\varepsilon=\theta\varepsilon^\sigma$.  At a tagged birth $s$
+with increment $\varepsilon z$, $z\in C$, retain only the event
+\[
+ G_s^\varepsilon=
+ \left\{\sup_{0\le r\le\ell_\varepsilon}|V_{s+r}-V_s|
+                    \le\delta\varepsilon,\quad
+               s+\ell_\varepsilon<\tau\right\}.
+\]
+For the interior births under consideration the velocity condition
+guarantees survival for sufficiently small $\varepsilon$.
+Equation~\eqref{eq:renewal-conditional-maximal} gives
+\[
+ P(G_s^\varepsilon\mid\mathcal F_s)
+          \ge1-C\Lambda\theta\delta^{-\sigma}.
+\]
+Choose $\theta$ so that this is at least $\kappa=3/4$.  Let
+$\eta_\varepsilon^g$ count only these good segments and only ages
+$a\in[\ell_\varepsilon/2,\ell_\varepsilon]$, with the same normalization
+$1/(q_\varepsilon\ell_\varepsilon)$.
+
+\begin{samepage}
+\begin{proposition}[Nondegenerate increments on the retained carrier]
+\label{prop:renewal-cones}
+The good-child densities have the relative moment bounds of
+Theorem~\ref{thm:renewal-moments}.  Every weak $L^p(\mu)$ subsequential
+limit is $h\mu$, where
+\begin{equation}\label{eq:renewal-good-limit}
+        \frac\kappa2\one_B\le h\le\frac12\one_B.
+\end{equation}
+Hence $\eta_\varepsilon^g(E^c)\to0$ for every fixed Borel carrier
+$E$ of $\mu|_B$.  On each retained birth/receiver pair, with $v=V_{s-}$,
+\begin{equation}\label{eq:renewal-cone-increments}
+ \left|\frac{V_{s+a}-v}{\varepsilon}-z\right|\le\delta,
+ \qquad
+ \left|\frac{X_{s+a}-X_s+av}{a\varepsilon}+z\right|\le\delta.
+\end{equation}
+\end{proposition}
+\end{samepage}
+
+\begin{proof}
+The good-child count is bounded by the full count.  For a continuous
+test, its value at a good receiver differs uniformly by $o(1)$ from
+its birth value.  The allowed age interval has length
+$\ell_\varepsilon/2$.  Conditional expectation of the good event and
+compensation bound the limit between the measures in
+\eqref{eq:renewal-good-limit}.  Relative $L^p$ compactness transfers
+this conclusion to fixed Borel carriers.  The first inequality in
+\eqref{eq:renewal-cone-increments} is the tagged jump plus the good-event
+bound; integration of $dX=-Vdt$ gives the second.
+\end{proof}
+
+Suppose a fixed projected component $S$ is monokinetic:
+\[
+ \mu|_{(t,x)\in S}=\nu|_S(dt,dx)\,\delta_{u(t,x)}(dv).
+\]
+For a fixed positive-mass interior birth set carried by $S$, compensation
+transfers $V_{s-}=u(s,X_s)$ to almost every birth.  The proposition makes
+the good-child mass outside $S$ tend to zero.  On the remaining receivers,
+\eqref{eq:renewal-cone-increments} therefore also holds with
+$V_{s+a}=u(s+a,X_{s+a})$.  Every chosen positive-measure mark sector
+retains a nonzero fraction of the birth mass.  This rules out an
+order-one loss of all such children into the complementary component.
+
+There are three precise limits to this conclusion.  First, its paired
+description uses birth time $s$ and receiver time $s+a$.  It is not a
+same-time coupling for the logarithmic budget; only the receiver
+occupation uses the original physical observation clock.  Second,
+relative integrability and Lusin approximation give an unscaled
+$o(1)$ change of the Borel field $u$, not an $o(\varepsilon)$ change.
+Third, a Borel graph need not remain monokinetic under kinetic blowup:
+no compactness for $(u-u_0)/\varepsilon$ has been established.
+
+The two useful age regimes also differ.  Keeping the tagged increment
+visible through the full-age persistence event above requires
+$\ell_\varepsilon\lesssim\varepsilon^\sigma$ for a fixed retained
+fraction.  Indeed, on $G_s^\varepsilon$ there is no subsequent jump
+larger than $2\delta\varepsilon$.  Its live intensity is at least
+$c\lambda_0(\delta\varepsilon)^{-\sigma}$; the bounded survival
+exponential for this stopped counting process gives
+\[
+ P(G_s^\varepsilon\mid\mathcal F_s)
+       \le\exp[-c\lambda_0\ell_\varepsilon
+                            (\delta\varepsilon)^{-\sigma}].
+\]
+Consequently the good-child mass is at most one half of this exponential
+times $\mu(B)$, and tends to zero in the strong-averaging regime
+$q_\varepsilon\ell_\varepsilon\to\infty$.  This is a statement about
+full-age persistence, not an endpoint mixing theorem.
+The quadratic moment defect
+in the established bound is
+\[
+       (q_\varepsilon\ell_\varepsilon)^{-1}
+                  \asymp\varepsilon^\sigma/\ell_\varepsilon.
+\]
+For $\sigma<2$ and $\ell_\varepsilon\to0$, this displayed term cannot
+be made $o(\varepsilon^2)$.  Thus the estimate alone does not control
+a transverse difference divided by $\varepsilon$, even before the
+unquantified carrier-convergence error is addressed.  This is a limit
+of the bound, not a lower bound on the actual conditional variance.
+
+The construction now provides actual occupations with a uniform relative
+integrability budget and nondegenerate normalized increments.  Applied
+separately to the two colors, however, their limits are their respective
+birth occupations.  A new dynamical step must turn these into one common
+positive occupation, or rule out the rough monokinetic carrier directly;
+the renewal estimate by itself does neither.
+
+
+\section{A nonkinetic warning about arbitrary martingale laws}
+\label{sec:nonkinetic-warning}
+
+Uniform ellipticity and a common Borel generator do not, by themselves,
+force arbitrary martingale solutions to share an occupation component.
+We give an exact counterexample on a velocity circle.  Its construction
+starts from the finite-shell invariant-measure calculation in
+\cite{IMP}; we include the argument needed here and its infinite-scale
+and probabilistic extensions.  This is a warning about a possible proof
+step, not a counterexample to kinetic spatial regularity.
+
+\begin{samepage}
+\begin{theorem}[Same-source nonkinetic segregation]
+\label{thm:nonkinetic-segregation}
+Fix $0<\sigma<2$ and $0<\lambda<\Lambda$, and let
+$\mathbb T=\R/(2\pi\mathbb Z)$ with Haar probability $H$.
+There is one Borel coefficient $\widehat k(v,w)$, periodic in $v$,
+such that
+\[
+ \widehat k(v,w)=\widehat k(v,-w),\qquad
+ \lambda\le\widehat k(v,w)\le\Lambda,
+\]
+and two actual c\`adl\`ag martingale solutions $Q_0,Q_1$ of its
+circle generator, both with initial law $H$, with the following
+property.  There are disjoint Borel sets $A_0,A_1\subset\mathbb T$
+with $H(A_i)=0$ and, for every $T<\infty$,
+\begin{equation}\label{eq:nonkinetic-purity}
+ \E_{Q_i}\int_0^T\one_{A_i^c}(V_t)\,dt=0.
+\end{equation}
+Real increments $w\in\R$ are used in the generator; periodic tests
+are evaluated modulo $2\pi$.  Thus the two velocity-time occupations
+are mutually singular despite the common full-dimensional initial law.
+\end{theorem}
+\end{samepage}
+
+\subsection{Finite shells and the two-scale invariant law}
+
+Put $P=2\pi$, $a_*=(\lambda+\Lambda)/2$, and
+$e_*=(\Lambda-\lambda)/2$.  For integers $n_{j+1}>2n_j$, define
+\begin{equation}\label{eq:nonkinetic-finite-kernel}
+ k_N(v,w)=a_*+e_*\sum_{j=1}^N
+       \one_{\{1/n_j\le |w|<2/n_j\}}\cos(n_jv).
+\end{equation}
+The shells are disjoint, so the required bounds and increment evenness
+hold.  Write
+\[
+ L_0\phi=\frac12\int\delta_w^2\phi\,|w|^{-1-\sigma}dw,
+ \qquad
+ L_n\phi=\int_{1/n\le |w|<2/n}
+                   [\phi(v+w)-\phi(v)]|w|^{-1-\sigma}dw.
+\]
+The generator is
+$\mathcal L_N=a_*L_0+e_*\sum_{j\le N}\cos(n_jv)L_{n_j}$.
+Its small jumps below $1/n_N$ have constant coefficient.  Interlacing
+that additive L\'evy process with finitely many larger-jump proposals
+constructs a Feller process on the compact circle, hence an invariant
+probability $\mu_N$.  There is a fixed positive finite channel whose
+periodized destination is Haar, explicitly specified below.  Coupling
+at its first reset proves uniqueness of $\mu_N$.
+
+Here are the Fourier details also needed for the limiting argument.
+Define
+\[
+ c_\sigma=\int(1-\cos w)|w|^{-1-\sigma}dw,
+ \qquad
+ Q(\xi)=\int_{1\le |w|<2}(1-\cos(\xi w))|w|^{-1-\sigma}dw.
+\]
+The shell multiplier is $Q_n(k)=n^\sigma Q(k/n)$, bounded in $k$
+for fixed $n$, whereas $Q_n(k)\le Ck^2n^{\sigma-2}\to0$ for
+fixed $k$.  Stationarity, with $m_N(k)=\mu_N(e^{ikv})$, reads
+\begin{equation}\label{eq:nonkinetic-fourier}
+ a_*c_\sigma |k|^\sigma m_N(k)
+ +\frac{e_*}{2}\sum_{j\le N}Q_{n_j}(k)
+                  [m_N(k+n_j)+m_N(k-n_j)]=0.
+\end{equation}
+Repeatedly using this identity gives arbitrarily fast polynomial
+Fourier decay, since the finitely many shifts are comparable with $k$
+at large $|k|$.  Therefore $\mu_N$ has a smooth density.
+Annihilating trigonometric tests also characterizes its invariant law:
+Fej\'er convolution makes trigonometric polynomials a core for the
+constant small-jump generator, and the remaining operator is a bounded
+perturbation on continuous functions.  Annihilation extends to the
+generator domain and hence to invariance.
+
+Let $\pi$ be the invariant probability for the microscopic generator
+$\mathcal M=a_*L_0+e_*\cos(v)L_1$.  For $\psi=-\cos$,
+\begin{equation}\label{eq:nonkinetic-bias}
+ m:=\pi(\psi)=\frac{e_*Q(1)}{2a_*c_\sigma}
+                    [1+\pi(\cos 2v)]>0.
+\end{equation}
+Indeed, equality would force the smooth probability $\pi$ onto the
+finite zero set of $1+\cos2v$.
+
+\begin{samepage}
+\begin{lemma}[One new microscopic scale]
+\label{lem:nonkinetic-two-scale}
+Fix an old finite list and its invariant probability $\mu_{\rm old}$.
+Add one frequency $n\to\infty$, and denote the new invariant law by
+$\mu_{{\rm new},n}$.  Then
+\begin{equation}\label{eq:nonkinetic-two-scale}
+ (v\mapsto(v,nv))_\#\mu_{{\rm new},n}
+       \rightharpoonup\mu_{\rm old}\otimes\pi
+       \quad\hbox{on }\mathbb T^2.
+\end{equation}
+\end{lemma}
+\end{samepage}
+\begin{proof}
+Take any weak limit of the lifted probabilities.  Fixed Fourier tests,
+using $Q_n(k)\to0$, show that its first marginal annihilates the old
+generator and hence equals $\mu_{\rm old}$.  Next test stationarity at
+frequency $k+\ell n$ and divide by $n^\sigma$.  Old-shell multipliers
+are bounded, so their contributions vanish.  The other multipliers
+converge to $c_\sigma|\ell|^\sigma$ and $Q(\ell)$.  Thus, writing the
+limit as $\mu_{\rm old}(dv)\pi_v(dy)$, varying the fixed integer $k$
+shows that $\pi_v$ annihilates $\mathcal M$ on all trigonometric tests
+for almost every $v$.  There are only countably many such equations.
+The core characterization and uniqueness give $\pi_v=\pi$.  Every
+subsequential limit is therefore the displayed product.
+\end{proof}
+
+\subsection{A fixed kernel with a wholly singular invariant law}
+
+Choose positive errors $\epsilon_j$ with
+$\delta_j:=\sum_{\ell\ge j}\epsilon_\ell$ and
+$\sum_j j\delta_j<\infty$.  Choose $n_j$ inductively using
+Lemma~\ref{lem:nonkinetic-two-scale}.  With
+$\psi_i(v)=\psi(n_iv)$, require the new first moment to be within
+$\epsilon_j$ of $m$, and each new mixed moment
+$\mu_j(\psi_i\psi_j)$, $i<j$, to be within $\epsilon_j$ of
+$m\mu_{j-1}(\psi_i)$.  Preserve every old first and off-diagonal
+second moment within $\epsilon_j$, and preserve the Fourier moments
+of frequencies $|\ell|\le j$ within the same error.  This is a finite
+list at each stage, so the two-scale limit permits every requirement,
+together with $n_j>2n_{j-1}$.
+
+The low Fourier moments are Cauchy; hence $\mu_N\rightharpoonup\mu$
+for one probability.  Telescoping gives, for $a_i=\mu(\psi_i)$,
+\[
+ |a_i-m|\le\delta_i,
+ \qquad
+ |\mu(\psi_i\psi_j)-a_i a_j|\le3\delta_j\quad(i<j).
+\]
+Consequently, for $S_N=N^{-1}\sum_{i\le N}\psi_i$,
+\begin{equation}\label{eq:nonkinetic-second-moments}
+ \mu((S_N-m)^2)\le C/N,
+ \qquad H(S_N^2)=1/(2N).
+\end{equation}
+The second identity is orthogonality of distinct cosine frequencies.
+Chebyshev and Borel--Cantelli along $N=2^k$ imply that
+\begin{equation}\label{eq:nonkinetic-carrier}
+ A:=\{v:\lim_k S_{2^k}(v)=m\}
+ \quad\hbox{satisfies}\quad \mu(A)=1,\qquad H(A)=0.
+\end{equation}
+In particular the entire limiting probability is singular.
+
+Let $k_\infty$ be the infinite version of
+\eqref{eq:nonkinetic-finite-kernel}.  There is still at most one shell
+term at each increment.  For every smooth periodic test,
+\begin{equation}\label{eq:nonkinetic-generator-limit}
+ \| (\mathcal L_\infty-\mathcal L_N)\phi\|_\infty
+ \le C\|\phi''\|_\infty\sum_{j>N}n_j^{\sigma-2}\longrightarrow0.
+\end{equation}
+The geometric frequency separation makes this tail summable.
+Thus $\mathcal L_\infty\phi$ is continuous, and weak convergence
+gives $\mu(\mathcal L_\infty\phi)=0$.  This is a stationary weak
+equation for one fixed coefficient, not a family of unrelated kernels.
+
+Choose a translate $\mu_\theta$ such that $\mu_\theta(A)=0$; it exists
+because $\int\mu_\theta(A)H(d\theta)=H(A)=0$.  Put
+\[
+ k_\theta(v,w)=k_\infty(v-\theta,w),\qquad
+ \widehat k=\one_A k_\infty+\one_{A^c}k_\theta,
+ \qquad A_0=A,\qquad A_1=(A+\theta)\setminus A.
+\]
+Then $\mu_0:=\mu$ and $\mu_1:=\mu_\theta$ both annihilate the
+same Borel generator $\widehat L$, have disjoint Haar-null carriers
+$A_i$, and preserve the original ellipticity bounds.  The use of the
+coefficient's values on singular carrier sets is deliberate.
+
+\subsection{Actual laws and the common initial source}
+
+We now establish the actual-law assertion directly from the finite
+processes.  No superposition or Markov-selection theorem is needed.
+Reserve the even real-increment channel
+\begin{equation}\label{eq:nonkinetic-reset}
+ J(w)=j_0\one_{\{P<|w|<2P\}},\qquad
+ 0<j_0\le\frac{\lambda}{2(2P)^{1+\sigma}},\qquad q=2Pj_0.
+\end{equation}
+Its operator on the circle is exactly $q(H-I)$: the two increment
+intervals each cover one period.  Subtracting it leaves a nonnegative
+even density at least $(\lambda/2)|w|^{-1-\sigma}$.
+Add a flag $\vartheta\in\{-1,1\}$, flipped at these resets.  For a
+coefficient $k$, define
+\begin{equation}\label{eq:nonkinetic-tagged-generator}
+ \mathcal G_k f(v,\vartheta)
+ =L_{k-J}f_\vartheta(v)
+   +q\left[\int f(v',-\vartheta)H(dv')-f(v,\vartheta)\right],
+\end{equation}
+where $L_{k-J}$ denotes subtraction of the density $J$ from the
+physical jump kernel.  For flag-independent tests,
+$\mathcal G_k\phi=L_k\phi$.  If $\rho L_k=0$, then
+$\rho\otimes\tfrac12(\delta_{-1}+\delta_1)$ annihilates
+$\mathcal G_k$.
+
+For $k_N$, the finite-shell construction gives the tagged process
+with constant marginals $\mu_N\otimes\text{fair flag}$.  These path
+laws are tight.  To check this concretely, embed the state as
+$(\cos v,\sin v,\vartheta)\in\R^3$.  Ordinary jumps have chord
+size at most $\min(|w|,2)$; resets have bounded size and fixed rate.
+The coordinate drift and total jump second-moment rate are uniformly
+bounded.  The semimartingale decomposition therefore gives, for
+bounded stopping times $\tau$ and $0<h\le1$,
+\[
+ \E|Y_{\tau+h}-Y_\tau|^2\le C(h+h^2).
+\]
+Compact containment is automatic.  These estimates give c\`adl\`ag
+tightness and exclude fixed-time jumps in a limit.
+By \eqref{eq:nonkinetic-generator-limit}, smooth test generators
+converge uniformly to the continuous $\mathcal G_{k_\infty}f$.
+The martingale identities pass to a weak path limit: fixed-time
+evaluations are continuous almost surely, time integrals of bounded
+continuous generators pass, and martingale variables are uniformly
+bounded on each finite horizon.  The limit has constant marginals
+$\mu\otimes\text{fair flag}$.
+
+Translate this law by $\theta$ to obtain one with constant marginals
+$\mu_\theta\otimes\text{fair flag}$ and generator
+$\mathcal G_{k_\theta}$.  Fubini shows that each law spends almost
+every time in its respective carrier $A_i$.  Its generator integral
+is therefore unchanged upon replacing its coefficient by
+$\widehat k$.  We have obtained two actual tagged laws $P_i$ for
+the same $\mathcal G_{\widehat k}$, with constant marginals
+$\mu_i\otimes\text{fair flag}$.  The discontinuous gluing is done
+\emph{after} the continuous-generator limit, on exact occupation
+carriers; no unjustified passage through a Borel coefficient occurs.
+
+Under $P_i$, let $S$ be the first flag flip.  The marked compensator
+of flips is $q\,dt\,H(dv')$, so
+\begin{equation}\label{eq:nonkinetic-first-reset}
+ P_i(S>t)=e^{-qt},\qquad \E_iS=1/q,
+ \qquad \mathcal L_{P_i}(V_S)=H.
+\end{equation}
+For example, the last assertion follows by compensating the first
+reset: $\E f(V_S)=\E\int_0^S qH(f)dt=H(f)$.
+Define $Q_i$ as the law of $(V_{S+t})_{t\ge0}$ and forget the flag.
+Optional sampling at $S+s$ and $S+t$ gives the martingale problem
+for $\widehat L$ under this shifted law.  Smooth circle tests and
+their generators are bounded and $\E S<\infty$, so the stopping
+argument is integrable.  It uses no Markov property.
+
+Finally, constant marginals imply
+$\int_0^n\one_{A_i^c}(V_t)dt=0$ almost surely for every integer
+$n$.  Each such sample path has zero bad-time occupation on every
+subinterval, including intervals starting at the random $S$.
+Thus $Q_i$ satisfies \eqref{eq:nonkinetic-purity}, completing the
+proof of Theorem~\ref{thm:nonkinetic-segregation}.
+
+\paragraph{The precise limitation.}
+The noisy variable here is the entire observed state.  There is no
+literal spatial transport and no assertion about a $(t,x)$ projection.
+The laws are not asserted to belong to one common Markov selection or
+to arise from the same prescribed approximation of the glued kernel.
+No canonical logarithmic coupling budget is asserted for this example.
+It therefore refutes a generic common-generator martingale mixing
+principle, while leaving the kinetic spatial segregation problem and
+the classical all-order H\"older estimate unresolved.
+
+
+\section{What has been established and what remains}
+\label{sec:status}
+
+The all-order program now retains both the compact limiting geometry and
+substantial information from the original classical sequence.  The
+compactness theorem gives exact spatial segregation and a universal
+logarithmic budget.  The stopped realization theorem represents the
+limiting common forward equation by actual laws, retaining the full
+kernel, exit sources, and physical clock.  The Dini and classifier
+estimates quantify the separation of the two spatial labels.
+
+The additional results address two specific weaknesses of a purely
+measure-level reduction.  First, the classical profiles have a vanishing
+\emph{full} jump-energy budget, including all small scales.  The actual
+residual law retains this budget and the exact product receiving source.
+Second, original small-jump renewals have a localized relative moment
+bound.  At their natural kinetic age, good directional children retain a
+positive fraction of any fixed measurable birth carrier.  At longer
+vanishing ages, the full child occupation approaches that birth
+restriction strongly in relative $L^p$.
+
+These are distinct conclusions.  The strong-averaging limit concerns
+children of one parent.  The directional estimate concerns jumps of
+size $\varepsilon$ and spatial changes of size
+$\varepsilon^{1+\sigma}$.  A rough conditional velocity field may vary
+by order $\varepsilon$ across those changes.  No estimate obtained here
+excludes that behavior.  Moreover, the specified full-age directional
+children have vanishing mass in the regime that gives strong relative
+convergence.  Neither argument supplies a common occupation for the
+two original colors.
+
+\paragraph{The precise remaining target.}
+In the viable domain and time geometry of the canonical construction,
+prove that its two solution-selected limiting populations have a
+nonzero common component in their projected spacetime occupations, or
+force a nonsummable lower bound for their coarse overlap.  Either
+conclusion contradicts Theorem~\ref{thm:main} or
+Theorem~\ref{thm:multi}.  Another sufficient route, described in
+Section~\ref{sec:domination}, is to produce one
+nonzero common weak limit of two actual occupations with uniformly
+bounded relative $L^p$ densities.  The amount of common mass may depend
+on the particular limit; a quantitative uniform density bound is not
+required for this contradiction.
+
+A successful proof may use more than the two limiting measures.  The
+full original sequence, its classical functions, its original Markov
+realizations, the stopped energy identities, and its common receiving
+source remain available.  Passing to an arbitrary common-generator
+martingale formulation can discard selection information.  The circle
+construction in Section~\ref{sec:nonkinetic-warning} shows why generic
+martingale irreducibility cannot be supplied merely by citing a positive
+stable lower kernel.  It does not settle the kinetic spatial question.
+
+The canonical geometry must also remain explicit.  Arbitrary
+bounded-speed laws killed in tiny separated domains can have disjoint
+spatial occupations for elementary reasons.  A useful rigidity theorem
+must retain the initial velocity distribution, domain margins, time
+horizon, and full jump continuation.  A receiving value outside the
+first killed velocity ball is not, without a prior enlargement, a
+starting point at which the equation is known.
+
+\paragraph{The unpaid analytic operation.}
+Multiplication of the original profile by a fixed bounded smooth
+velocity test has an $O(\sqrt{\alpha_n})$ commutator in actual
+occupation.  Velocity translation or differentiation, needed to extract
+a spatial transport bracket, introduces a shifted coefficient or a
+shifted occupation law.  The present energy estimate does not control
+that change.  Likewise, no valid renormalization equation for the Borel
+separator $\chi(t,x)$ has been established.  Writing $L\chi=0$
+formally and then deriving transport invariance for every velocity would
+assume the missing result.
+
+Thus the unrestricted interior estimate \eqref{eq:target} is still
+unproved in this manuscript.  The exact new conclusions are the
+stopped energy bounds, the localized renewal moment and convergence
+theorems, the directional carrier statement, and the separate nonkinetic
+obstruction, together with the earlier compactness and information
+results.  They make the remaining problem more constrained; they do
+not constitute its final dynamical step.
+
+\paragraph{Review scope.}
+Separate internal reviews reconstructed the compactness, lifting,
+logarithmic budget, and hierarchical coupling arguments.  The stopped
+realization was checked at the Borel-generator limit, reset
+compensators, cycle normalization, time change, and removal of discount
+killing.  The information review checked the grids, posterior
+subcoupling, noise scale, binary bounds, classification duality,
+measurable choices, entropy calculations, and endpoint diagnostics.
+
+The new reviews reconstructed the stopped Bernoulli-variance balance,
+the original and residual generators, the actual overshoot terms, and
+the velocity-product commutator.  The renewal review checked the
+localized factorial count, exact age integration, exit-tag convention,
+fixed-parent Borel convergence, strong $L^p$ passage, and the persistence
+hazard.  The nonkinetic construction was independently checked through
+the conditional two-scale limit, diagonal singular measure,
+continuous-test-generator path limit, gluing, and first-reset shift.
+No substantive gap was found in these auxiliary results under their
+stated inputs.  These are scoped internal reviews, not formal
+verification or external peer review.
+
+\clearpage
+\begin{thebibliography}{9}
+\small\raggedright
+\bibitem{CSO}
+Project research notes.
+\repo{canonical_same_clock_overlap_reduction_20261027a.md}
+{Canonical same-clock overlap reduction}, 27 October 2026.
+Content blob \texttt{04968ccba7b34aa3f147df2648ad9d970a3085e4}.
+\bibitem{LNM}
+Project research notes.
+\repo{logarithmic_near_meeting_budget_20261027a.md}
+{Logarithmic near-meeting budget}, 27 October 2026.
+Content blob \texttt{984b9a4fe173fcb33546a62e9c9fc709963c1ac1}.
+\bibitem{RCO}
+Project research notes.
+\repo{original_renewal_cone_emission_20261026b.md}
+{Original renewals emit cone curves supported by the same occupation measure},
+26 October 2026.
+Content blob \texttt{b1e1c4cd5325ec86abbfb53a0bdc2786cd674757}.
+\bibitem{RPC}
+Project research notes.
+\repo{renewal_product_source_compactness_test_20261026b.md}
+{What the exact product birth source does and does not force},
+26 October 2026.
+Content blob \texttt{47abea8f02a188dbb8a99ff4a13d7c4e6218a51b}.
+\bibitem{RV}
+Project research notes.
+\repo{relative_variance.md}
+{Relative posterior variance for the full kernel class}, Sections RV7--RV8.
+Content blob \texttt{854be8fe588980b148089e34f8250469fbaabb62}.
+\bibitem{IMP}
+Project research notes.
+\repo{invariant_measure_probe.md}
+{Invariant densities with arbitrarily large entropy}, finite-shell
+construction and two-scale limit, Sections IM1--IM2.
+Content blob \texttt{f22ffbe3a23fadbd6957aa7de4a4d280f2e1c676}.
+\bibitem{RXZ}
+M. R\"ockner, L. Xie, and X. Zhang.
+\emph{Superposition principle for non-local
+Fokker--Planck--Kolmogorov operators}.
+Probability Theory and Related Fields \textbf{178} (2020), 699--733.
+\href{https://doi.org/10.1007/s00440-020-00985-8}
+{doi:10.1007/s00440-020-00985-8}.
+Theorem 1.5 and condition (1.18) in the
+\href{https://bibos.math.uni-bielefeld.de/preprints/19-10-562.pdf}
+{authors' full text}.
+\end{thebibliography}
+\end{document}
