@@ -119,3 +119,8 @@ The active [continuation map](research/2026-10-28-continuation/README.md) now in
 ## Continuation b crossing/information milestone
 
 The [continuation map](research/2026-10-28-continuation/README.md) adds actual transverse-overlap and separation-tail theorems, an exact same-posterior no-power-interpolation diagnostic, audited stopping-time Dini budgets, Borel-kernel/high-Lp endpoint strengthenings, and nonlinear/moving-carrier exclusions. Two-L1 crossing geometry and source-sensitive communication remain open. The exact target is unchanged; research remains active until the fixed 23:32:15 UTC deadline or an actual execution boundary.
+
+
+## Continuation b actual-source boundary milestone
+
+The [result map](research/2026-10-28-continuation/README.md) now distinguishes three audited facts: compact-prior information budgets do not interpolate to a power gain; two segregated subcritical-Lp populations can cross even with full spatial support and BV/cadlag velocities; and actual smooth-started stable kinetic laws can have purely singular FULL PHASE occupation while retaining spatial densities. None is a counterexample to the exact Holder target. New positive results exclude Lipschitz scalar and BV affine label geometries. The unresolved step must retain the actual martingale and persistent stable source.

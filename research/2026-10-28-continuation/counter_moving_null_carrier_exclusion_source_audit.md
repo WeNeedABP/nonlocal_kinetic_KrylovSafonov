@@ -2,9 +2,14 @@
 
 Date: 2026-10-28. Reviewer: `/root/source_geometry`.
 Reviewed source: counter_moving_null_carrier_exclusion.md, frozen blob
-b30bb6015d5bfaac75aa959a2fda7406e81b0f04.
+4348b98981da84ba8fead34ca6c05ce0305da1d0.
 Verdict: **NO_GAP_FOUND in the stated actual-law conclusions**, with the
-usual joint measurability convention for a random past-known frame.
+now explicit joint measurability premise for a random past-known frame.
+
+The initial reconstruction reviewed b30bb6015d5bfaac75aa959a2fda7406e81b0f04.
+The only later source change explicitly states the measurable-frame
+convention checked in MNA4 below; this clarification was inspected and
+does not change the argument or verdict.
 
 The full MNC1--5 source and FCR1--2 were read. The reviewer independently
 authored the preceding MFC AC-frame result; MNC's a.e.-differentiable

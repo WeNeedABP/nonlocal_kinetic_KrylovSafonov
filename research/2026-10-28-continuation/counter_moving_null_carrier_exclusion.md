@@ -152,9 +152,12 @@ measurable finite value almost everywhere, Fubini gives V_t!=c'(t)
 for almost every physical time, almost surely. The function X-c is
 differentiable almost everywhere with derivative V-c'. Apply MNC1.
 
-The proof extends to a frame whose entire future function is known at
-one deterministic starting time s, on the interval (s,T), provided it
-is almost surely differentiable almost everywhere with finite derivative.
+The proof extends to a jointly measurable frame c(t,omega), each of
+whose evaluations is F_s-measurable at one deterministic starting time s,
+on the interval (s,T), provided it is almost surely differentiable
+almost everywhere with finite derivative. Difference quotients, with a
+finite default where their limit fails, give the needed jointly measurable
+F_s-measurable derivative version.
 Use the same conditional one-jump escape proof for each F_s-measurable
 target c'(t), with t>s, before applying Fubini. This is an extension of
 MFC's past-known absolutely continuous frame, not conditioning on future
