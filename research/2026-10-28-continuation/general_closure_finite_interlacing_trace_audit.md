@@ -2,7 +2,7 @@
 
 Date: 2026-10-28. Auditor: /root/general_closure.
 Reviewed: conditional_rank_finite_interlacing_crossing_trace.md,
-FIC1--4, as present at 21:28 UTC.
+FIC1--4, before the subsequent author's minor wording corrections.
 Verdict: no mathematical gap found in the stated construction-dependent
 AC theorem and its localized bound. It does not pass AC to the limit.
 

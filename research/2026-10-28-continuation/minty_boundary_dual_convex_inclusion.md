@@ -80,7 +80,14 @@ At ordinary physical points with A=D2U and A11>0,
 
     u=-A12/A11,       r=(1+A22)/A11,
 
-because det(A+diag(0,1))=A11 when rank A<=1.
+because det(A+diag(0,1))=A11 when rank A<=1. In particular the
+ordinary pressure is STRICTLY positive on R':
+
+    r-u^2=1/A11>0.
+
+The weaker inequality in (MDI2.2) is therefore only a necessary
+condition; models with zero ordinary pressure on a positive-area
+R' portion are not obtained from finite ordinary Airy Hessians.
 All exceptional-area assertions here concern Lebesgue densities;
 they do not silently assign values to singular boundary measures.
 
