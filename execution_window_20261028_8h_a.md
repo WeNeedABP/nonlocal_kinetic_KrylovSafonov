@@ -3,9 +3,9 @@
 Status: ACTIVE. AUTO execution; mathematical target unresolved.
 
 - Authorized budget: 8 hours, including orientation.
-- First observed clock: 2026-10-28T09:07:34Z (10:07:34 CET).
-- Fixed deadline: 2026-10-28T17:07:34Z (18:07:34 CET).
-- User timezone: Europe/Zurich.
+- First observed clock: 2026-10-28T09:07:34Z.
+- Fixed deadline: 2026-10-28T17:07:34Z.
+- Current execution timezone: Etc/UTC.
 - Explicit budget takes precedence over the launch template's four-hour phrases.
 - Root alone maintains checkpoint and remote refs. Independent mathematical workers have separate files.
 - Available: shell/Python computation, GitHub connector, primary-source web retrieval, actual parallel workers. No formal verifier is asserted available. Active computation duration is not separately measured.
@@ -25,3 +25,7 @@ An execution boundary must be recorded when actually observed; neither elapsed h
 - 11:23 UTC: second milestone pushed and remote main read back at 70e872abf9cba03d6dbf5f3697be4359661f3e8c (tree c680e381e5befd004ce982727357ff6253cab568). Forty-seven changed UTF-8 files were saved by a non-force expected-head update. Newer active notes and this status line remain local until the next milestone.
 
 - 12:28:00 UTC: third mathematical snapshot preparation; 3:20:26 wall-clock elapsed. New conditional-noise lemmas, endpoint segregation/positive preterminal density, affine-phase Holder theorem, and corrected averaged-covariance obstruction preserved. Work remains ACTIVE.
+
+- 12:54:14 UTC: third milestone pushed at 4cc06c464ce86ca20b9f21237f31478907f358bc, tree 43ccf1cf1291eb5e8ce94b770b54b6712767d8aa; remote main read back. Sixty-one changed UTF-8 files saved, preserving the base tree. A transient unavailable-execution-environment error occurred immediately before this push; the environment returned and file/clock access succeeded, so research continues under the SAME deadline. Newer notes after the frozen 12:34:53 snapshot remain local for the next commit.
+
+- 14:12:27 UTC: fourth snapshot preparation; 5:04:53 measured elapsed. Audited SLW/FMA and SAH/SBA proper-class Holder theorems, actual shell-response limits, and conditional CDF-rank exclusion saved. Work remains ACTIVE under the original fixed deadline.

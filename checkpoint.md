@@ -6,7 +6,7 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new 28 October research 
 
 REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov; remote branch main recovered at c9bd7fc1d7afb73c2c043b6b29c30d2e0bdc5360, base tree 2f261604209e6c67201995592942fd778e2c6174. Local selected-source workspace: /workspace/scratch/5d216bf2744e/nonlocal_kinetic_KrylovSafonov. There was no pre-existing local checkout or working change. GitHub connector supplies reads and ordinary base-tree commits with expected-head non-force ref updates; unmaterialized files must be retained. GIT_SYNC: COMMIT_AND_PUSH. No AGENTS.md in the complete 2161-entry recovered tree. README.md remains the established overview, SUMMARY.md the source index.
 
-EXECUTION: AUTO; NEW authorized budget 8 hours, orientation included. First observed clock 2026-10-28T09:07:34Z; FIXED DEADLINE 2026-10-28T17:07:34Z (10:07:34–18:07:34 CET, Europe/Zurich). The explicit eight-hour budget controls over the four-hour template wording. Do not extend this deadline across resumptions. Earlier windows stay closed. See execution_window_20261028_8h_a.md.
+EXECUTION: AUTO; NEW authorized budget 8 hours, orientation included. First observed clock 2026-10-28T09:07:34Z; FIXED DEADLINE 2026-10-28T17:07:34Z. The explicit eight-hour budget controls over the four-hour template wording. Do not extend this deadline across resumptions. Earlier windows stay closed. See execution_window_20261028_8h_a.md.
 
 ## Exact authoritative target
 
@@ -74,6 +74,7 @@ Prove the displayed Euclidean interior Hölder estimate for every fixed d>=1, s 
 These are navigation claims; inspect the linked statements and proofs before a load-bearing use.
 
 - Near-local exact-target band: near_local_exact_target_corollary_20261026b.md and near_local_chain_fresh_audit_20261027a.md. For fixed d,lambda,Lambda, the estimate holds for s sufficiently near 1; threshold existential and contrast dependent.
+- Small-contrast exact-target regime: small_contrast_holder.md (7aef75dccbcd68275be69ba320bcf6bf25f04c4b), with full audits small_contrast_holder_audit.md (140846a8facdb28d190459830405740007db4e03) and small_contrast_independent_audit.md (4176efe66d8c2d2ed047a287c9c049930e76fc2f). At every order/dimension, sufficiently small (Lambda-lambda)/(Lambda+lambda) gives the target estimate for unrestricted measurable radial/base dependence. The full proof and independent audit were recovered during this window; this is an inherited result, not a new discovery.
 - All-order proper Hilbert-factor class: hilbert_factorization_holder_corollary_20261027a.md and hilbert_factor_holder_closure_independent_audit_20261027a.md. Constants additionally depend on the bounded factor norm R_H; original ellipticity does not bound it.
 - Exact two-sided viscosity/classical approximation and open good-parameter set: two_sided_classical_viscosity_approximation_20261027a.md; good_parameter_openness_liouville_equivalence_20261027a.md. Quantitative continuation can degenerate; no closedness result.
 - LSP: limiting_spatial_label_partition_20261027a.md. Sharp target failure yields one actual conservative stable-comparable kinetic law, a nontrivial immutable binary I, and one Borel chi with I=chi(t,X_t) for dt x Q-a.e. Both tagged occupations share one forward coefficient. No Markov uniqueness is inferred.
@@ -116,13 +117,23 @@ All new filenames in this list are within research/2026-10-28-window unless an o
 
 See root_third_results_audit.md in the current-window directory for the root's exact reconstruction scope and remaining interfaces. File hashes and all individual audits are in its SOURCE_INDEX.md and manifest.json. No claim here silently upgrades a proper-class theorem to the unrestricted target.
 
+## Fourth milestone: scale-window Holder theorem and rank trace
+
+- SLW now proves the exact estimate under one deterministic even increment baseline a(w) and common envelope e(w), with a fixed square budget B on EVERY logarithmic radial window of a sufficiently large structural length L_*. Total square budget may be infinite. SAH is its infinitely-many separated rough-band corollary. FMA/SBA provide exact-source classical approximation inside the fixed increment interval, followed by EDH and same-time Liouville. Two independent SLW audits and three narrower SAH/SBA audits found no new gap. These are proper coefficient classes, not the unrestricted target.
+- TSR gives a full time-frequency causal actual-shell response; LAR recursively chooses new scales after each old Borel head to make actual spatial occupations L1 Cauchy. Old source changes are retained. FCO shows why uniformity over changing old heads is false. FTO sums tails for one fixed LlogL source; uniform entropy-density integrability is still needed for families. SVI identifies the limiting coefficient for Borel time/space and continuous-velocity blocks, not arbitrary Borel velocity dependence.
+- FPS/FPL give a centered actual full-posterior Shannon budget with logarithmic defect refinement. Optimized transport loss still scales like r^(-sigma/(1+sigma)); the available logarithmic spatial label trace does not pay it. LVE and the initial-time sharpness probes retain their exact diagnostic scopes.
+- CBL excludes a general all-time Borel spatial tag in dimension one under WHOLE mass/current rho,j in L2_loc. CDF rank is locally AC; the immutable full-support binary rank partition forces constant rank, then constant velocity, contradicting stable production. The density premise is unproved generally. A dual-Lp extension is saved separately. Finite pair crossing count alone is insufficient: singular BV rank paths occur in free examples.
+- PSM excludes position itself being strong Markov in the stated filtration for a kinetic law with genuine jumps. Phase Markov or a dt-a.e. graph does not imply that premise. Reverse dissipative representation adds no missing sticky/OSL selection.
+
+See research/2026-10-28-window/root_fourth_results_audit.md for exact root reconstruction scope, proof hashes and completed separate reviews. All candidate and diagnostic hypotheses remain in their original sources.
+
 ## Active mathematical obligations and workers
 
-1. Combine the all-time exact label I=chi(t,X_t) with NVC/BQP's conditional parent retention and fresh stable variance. A spatial-only recurrence is not justified: the parent center is X_s+delta V_s. Workers entropy_approximation and label_rigidity investigate temporal use.
-2. Improve TBR's actual temporal regression estimate or an inverse-variance entropy so its transport flux can be paid on the available label-risk budget. Workers mixed_current and reset_trace retain the original evolved coefficients and every remainder.
-3. Independently preserve the earlier precise routes: a changing-reset-law zero-error predictor at the FRTC/CPO scale, or payment of the fixed-positive-horizon original mixed reveal current. Neither follows from fixed-q equivalence, generic fixed-endpoint smoothing, or averaged covariance.
-4. Counterexample probe: test whether nonlinear accumulated kinetic shell responses can overcome the proved first-response suppression. No admissible all-time counterexample or classical target counterexample is available.
-5. Root: reconstruct load-bearing interfaces, test fresh temporal mechanisms, keep the exact target and fixed deadline, and save ordinary task-owned commits without disturbing unmaterialized remote files.
+1. Root and entropy_approximation: extend SLW's global-envelope compactness to per-base row budgets while preserving the original coefficient controls. A restart-uniform actual entropy/occupation argument is being tested; no result is claimed before the full law/class passage and communication lemma are checked.
+2. label_rigidity and mixed_current: derive CDF-rank Lusin-N or conditional crossing-time absolute continuity from the actual stable source without assuming rho,j in L2. Finite crossing counts or negative Sobolev bounds do not by themselves suffice.
+3. reset_trace: test time-dependent deterministic restricted endpoints. The phase-only envelope route must still pay the temporal derivative and nonlocal integrability steps; arbitrary measurable-time viscosity stability is not assumed.
+4. counterexample_probe: test dense moving focus-time constructions, retaining actual restart/conditional phase laws and one common coefficient. One-time endpoint singularity is insufficient.
+5. Preserve the earlier exact alternatives: a changing-reset-law predictor at the FRTC/CPO scale or payment of the original fixed-positive-horizon mixed reveal current. None follows from endpoint smoothing, averaged covariance or a frozen prior.
 
 ## Preservation and constraints
 
@@ -130,8 +141,8 @@ The full previous checkpoint is checkpoint_before_20261028a.md; no supporting ma
 
 ## Next action
 
-Use the retained CONDITIONAL incoming quadratic form and new variance together with exact all-time spatial visibility. Test a temporal entropy/cancellation that distinguishes the stable law from SOC, while retaining the ballistic parent shift and the cubic or regression transport flux. Continue the nonlinear shell-response feasibility check in parallel. Do not reopen the disproved generic endpoint smoothing, averaged-covariance-only, or pointwise-regression shortcuts without new information.
+Continue the row-wise long-window compactness/actual restart-entropy argument in parallel with stable CDF rank traces and dense-focus counterprobes. The new SLW theorem is complete in its stated proper class. The unrestricted all-time label, critical changing-law trace and original mixed current remain open. Do not reintroduce global-envelope, whole-density, position-Markov or conditional-independence assumptions silently.
 
 ## Latest remote and timing record
 
-Last verified pushed main before this snapshot: 70e872abf9cba03d6dbf5f3697be4359661f3e8c, tree c680e381e5befd004ce982727357ff6253cab568. This third snapshot is being prepared with an expected-head non-force update and preserves every other remote file. At 12:28:00 UTC, measured wall-clock elapsed since launch was 3:20:26. Work is ACTIVE; there is no execution boundary and the fixed deadline remains 17:07:34 UTC.
+Last verified pushed main before this fourth snapshot: 4cc06c464ce86ca20b9f21237f31478907f358bc, tree 43ccf1cf1291eb5e8ce94b770b54b6712767d8aa. This snapshot is being prepared by a non-force expected-head update, preserving unmaterialized remote files. At 14:12:27 UTC, measured elapsed time was 5:04:53. Work remains ACTIVE; no execution boundary has occurred. The fixed deadline is still 17:07:34 UTC.

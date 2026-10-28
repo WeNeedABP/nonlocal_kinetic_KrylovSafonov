@@ -32,3 +32,17 @@ Separate audits accompany the main new proofs. [First](root_first_results_audit.
 The inherited arbitrary-contrast stationary d=1 theorem is already proved in ../../stationary_holder.md and independently reviewed in its matching audit. The new moving-frame profile exclusion does not claim to rediscover that theorem.
 
 Next action: combine the exact all-time label with CONDITIONAL fresh variance and retained parent information. Test a temporal entropy estimate that pays its actual transport flux. Keep the changing-reset-law trace and original macroscopic mixed current open. Nonlinear accumulated shell responses are the active counterexample probe. Averaged covariance alone and generic endpoint smoothing have now been explicitly ruled out.
+
+## Fourth milestone additions
+
+| Result | Strongest supported conclusion | Exact limitation |
+|---|---|---|
+| [SLW](entropy_approximation_sliding_log_square_holder.md), [FMA](fixed_mask_restricted_tva.md) | Audited all-order Holder estimate from a common deterministic increment envelope with bounded square mass on every sufficiently long logarithmic window; exact restricted approximation. | No unrestricted full-amplitude all-scale conclusion; deterministic envelope is essential. |
+| [SAH](entropy_approximation_sparse_annulus_holder.md), [SBA](sparse_annulus_restricted_tva.md) | Infinitely many arbitrary rough bands are allowed if their fixed log widths have sufficiently large uniform gaps. | Global band set is shared across base points; strict extension beyond finite Hilbert/square-Dini classes. |
+| [TSR/LAR](counterexample_probe_lacunary_actual_response_recursion.md) | Actual nonlinear shell response and adaptive old-head-dependent scale choices give spatial L1 Cauchy occupations. | Changed old sources cannot be discarded; arbitrary Borel velocity identification is unpaid. |
+| [FTO](entropy_approximation_full_tail_orlicz_response.md), [FCO](entropy_approximation_fast_cell_old_head_obstruction.md) | Fixed LlogL sources have summable response tails; fast velocity cells show old-head dependence is necessary. | Total entropy bounds alone do not give uniform entropy-density tails. |
+| [FPS/FPL](full_posterior_shannon_logarithmic_sharpening.md) | Centered actual Shannon production and sharper logarithmic defect loss. | Power-scale transport loss still defeats the available logarithmic trace. |
+| [CBL](label_rigidity_cdf_binary_label_exclusion.md) | General all-time spatial labels are impossible in d=1 when whole mass/current are locally L2. | This integrability is not supplied by the unrestricted hypotheses. |
+| [PSM](label_rigidity_position_strong_markov.md) | Position strong Markov would rule out genuine kinetic jumps. | Phase Markov and a.e. velocity graphs do not give position strong Markov. |
+
+The [fourth root reconstruction](root_fourth_results_audit.md) records exact scope. Current next actions are the per-base row-budget compactness/restart argument, stable CDF rank traces, and dense moving-focus counterprobes. The exact unrestricted all-time label remains open.

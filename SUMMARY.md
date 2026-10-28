@@ -93,3 +93,7 @@ READ_NEXT: checkpoint.md.
 ## Active third milestone — 28 October, 12:28 UTC
 
 [Third root reconstruction](research/2026-10-28-window/root_third_results_audit.md) records precise review scope. [Current result map](research/2026-10-28-window/README.md) and [source index](research/2026-10-28-window/SOURCE_INDEX.md) include all-dimensional affine-phase Holder regularity, actual single-endpoint kinetic segregation with positive preterminal densities, monotone relation exclusion, conditional fresh-variance retention, the averaged-covariance free-law obstruction, and exact unclosed temporal regression production. The unrestricted target remains unresolved.
+
+## Active fourth milestone — 28 October, 14:12 UTC
+
+[Fourth root reconstruction](research/2026-10-28-window/root_fourth_results_audit.md) records the new audited [sliding logarithmic square-budget Holder theorem](research/2026-10-28-window/entropy_approximation_sliding_log_square_holder.md), its [class-preserving approximation](research/2026-10-28-window/fixed_mask_restricted_tva.md), actual nonlinear shell-response/identification results, full-posterior entropy losses, and [conditional CDF-rank exclusion](research/2026-10-28-window/label_rigidity_cdf_binary_label_exclusion.md). The source index and manifest preserve exact frozen versions and review scopes. The unrestricted target remains unresolved; the window remains active until its fixed 17:07:34 UTC deadline or an actual execution boundary.
