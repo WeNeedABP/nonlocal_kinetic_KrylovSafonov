@@ -1,13 +1,19 @@
 {
-  "snapshot_utc": "2026-10-28T23:03:36.047671+00:00",
+  "snapshot_utc": "2026-10-28T23:16:35.122392+00:00",
   "target_status": "UNRESOLVED",
   "fixed_deadline_utc": "2026-10-28T23:32:15Z",
   "files": [
     {
       "path": "research/2026-10-28-continuation/README.md",
-      "git_blob_sha": "6f3f2a4a353383060cfe9bef88c8e2c93c84f5e1",
+      "git_blob_sha": "3cde2741ff3c9fca349800aaae352b96d412a795",
       "title": "Continuation b \u2014 28 October 2026",
       "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/affine_hyperplane_pasting_independent_audit.md",
+      "git_blob_sha": "a949df5352bb26d23e0fee467f0595c726353758",
+      "title": "Independent audit of finite affine spacetime pasting",
+      "status": "Verdict: the finite-hyperplane proper-class theorem passes, relative to"
     },
     {
       "path": "research/2026-10-28-continuation/affine_scalar_exact_holder.md",
@@ -26,6 +32,18 @@
       "git_blob_sha": "4fe2eb69c0ffdd31cb6cc0cf1ddb4e93de687c7c",
       "title": "Independent geometric and clock-interface audit of affine-scalar Holder rigidity",
       "status": "Verdict: **NO_GAP_FOUND** in the interfaces and exact proper class"
+    },
+    {
+      "path": "research/2026-10-28-continuation/algebraic_phase_pasting_independent_audit.md",
+      "git_blob_sha": "37ebeb462d95b776460b4458a8b25518229932bd",
+      "title": "Independent audit of bounded-degree algebraic phase pasting",
+      "status": "Verdict: the proper-class theorem passes, with the raw/limiting clock"
+    },
+    {
+      "path": "research/2026-10-28-continuation/algebraic_phase_pasting_root_audit.md",
+      "git_blob_sha": "6996f06fd2907ec0f5b9f91f81f440e8eaa5aa5c",
+      "title": "Root reconstruction of the algebraic-interface pasting theorem",
+      "status": "Verdict: NO_GAP_FOUND in the stated fixed-degree proper class, relying"
     },
     {
       "path": "research/2026-10-28-continuation/autonomous_one_dimensional_exact_holder.md",
@@ -268,6 +286,12 @@
       "status": "Scope and review status are in the source and its separate audits."
     },
     {
+      "path": "research/2026-10-28-continuation/coupling_pair_final_numerical_audit.md",
+      "git_blob_sha": "e34cd4acd5cff423de18f811cfbff93884ac52ba",
+      "title": "Final audit of the pair-shift numerical probes",
+      "status": "Status: source/output audit, not a continuous barrier certificate."
+    },
+    {
       "path": "research/2026-10-28-continuation/coupling_pair_fourier_lp_probe.py",
       "git_blob_sha": "bbb1d8201562a189cc4e898106b7c449b7090d9a",
       "title": "coupling_pair_fourier_lp_probe.py",
@@ -299,7 +323,7 @@
     },
     {
       "path": "research/2026-10-28-continuation/coupling_pair_lp_observed_results.json",
-      "git_blob_sha": "482f2d357f46b5c1880e24d4db0d52d15a4b1c9c",
+      "git_blob_sha": "e6ecb54dd83058ca8a9fedff6d241c52a842b221",
       "title": "coupling_pair_lp_observed_results.json",
       "status": "Exploratory numerical source or output; not a proof certificate."
     },
@@ -350,6 +374,18 @@
       "git_blob_sha": "e11e2f23c4a7406bc63c5767573781c1b118f447",
       "title": "Exact pair shift coupling with only the unmatched residual",
       "status": "Status: exact frozen-row/predictable-generator construction in d=1."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_strict_log_power_equivalence.md",
+      "git_blob_sha": "c90a4e628e453fbfe728aac2cb78397a47fe6cf8",
+      "title": "Strict projective log-radius and small-power barriers",
+      "status": "Status: proved conditional equivalence for smooth angular generator"
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_strict_log_power_independent_audit.md",
+      "git_blob_sha": "466bf3b9a0e84c9e834763c0fd08143ef99d8ef9",
+      "title": "Independent audit: strict log-radius versus power barriers",
+      "status": "Status: accepted as a conditional generator-level equivalence in the"
     },
     {
       "path": "research/2026-10-28-continuation/coupling_pair_unattributed_kinetic_pair_barrier_lp_last.json",
@@ -568,6 +604,24 @@
       "status": "Verdict: **NO GAP FOUND** in the new graph-shear argument and its interfaces"
     },
     {
+      "path": "research/2026-10-28-continuation/entropy_uniform_threshold_independent_audit.md",
+      "git_blob_sha": "a6c9550bfcd0cfbde143610a4b2342a5f049a737",
+      "title": "Independent audit of the uniform-threshold full-Airy countertest",
+      "status": "Verdict: **NO GAP FOUND** in the geometric statement EUT1 and its new"
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_uniform_threshold_quarter_exponent.md",
+      "git_blob_sha": "3877a6defe146621cc9f8cb480a2f80f0ac61ea4",
+      "title": "Uniform-threshold full-Airy countertests for every exponent below one quarter",
+      "status": "Status: quantitative strengthening of the audited EUT geometric construction;"
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_uniform_threshold_quarter_exponent_root_audit.md",
+      "git_blob_sha": "86e32b4566ef053e0cd37b177b4b316cc66cec10",
+      "title": "Root audit of the optimized Airy inverse-gap exponent",
+      "status": "Verdict: NO_GAP_FOUND in the geometric corollary, conditional only on the"
+    },
+    {
       "path": "research/2026-10-28-continuation/entropy_uniform_threshold_root_audit.md",
       "git_blob_sha": "e1358dfa6e65d8bd573bdf1165a858f192209ae0",
       "title": "Root reconstruction of the uniform-threshold Airy countertest",
@@ -718,6 +772,18 @@
       "status": "Status: complete proper-class candidate; independent audit requested."
     },
     {
+      "path": "research/2026-10-28-continuation/late_affine_hyperplane_pasting_exact_holder.md",
+      "git_blob_sha": "ed699cd002afa459610824a4c8c40212426efc8b",
+      "title": "Exact Holder regularity under finitely many affine spacetime cuts",
+      "status": "Status: complete proper-class candidate, independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/late_algebraic_phase_pasting_exact_holder.md",
+      "git_blob_sha": "9f8ee8dcc13471a0ad6e57c24ab3079f3e71e0b1",
+      "title": "Exact Holder regularity with bounded-degree algebraic phase interfaces",
+      "status": "Status: complete extension candidate, independent audit requested."
+    },
+    {
       "path": "research/2026-10-28-continuation/late_finite_temporal_pasting_exact_holder.md",
       "git_blob_sha": "c5f63f15aefd9790a7f9fdc9da4e25feda9a0360",
       "title": "Exact Holder regularity under a fixed finite number of temporal pastings",
@@ -791,7 +857,7 @@
     },
     {
       "path": "research/2026-10-28-continuation/minty_boundary_nonbinary_tangential_lift.md",
-      "git_blob_sha": "7efcdd48f14c21f54796d12016feb3d8676c86ba",
+      "git_blob_sha": "3387f1a9a961dd7a7c760ee45ebc1677348a8b9c",
       "title": "A finite tangential lift needs binary multiplicity only on ordinary points",
       "status": "Status: conditional strengthening of MBF; existence of the lift remains"
     },
@@ -824,6 +890,12 @@
       "git_blob_sha": "caa5f189576b905af2a77e13a8e6618ef0261024",
       "title": "Finite perimeter of the exceptional Minty set in the actual C1 class",
       "status": "Status: conditional geometric reduction. The finite-perimeter premise"
+    },
+    {
+      "path": "research/2026-10-28-continuation/minty_nonbinary_tangential_lift_independent_audit.md",
+      "git_blob_sha": "91e8054d20aff982757f20f4aeac82201cbd7242",
+      "title": "Independent audit of the nonbinary tangential Minty lift",
+      "status": "Verdict: the conditional theorem and the conditional path criterion pass,"
     },
     {
       "path": "research/2026-10-28-continuation/nonlinear_scalar_phase_clock_obstruction.md",

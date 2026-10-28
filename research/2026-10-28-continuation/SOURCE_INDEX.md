@@ -1,12 +1,18 @@
 # Continuation b exact source index
 
-Snapshot: 2026-10-28T23:03:36.047671+00:00. Target unresolved; research active. Complete hypotheses and separately reviewed scope control. Hashes identify content, not proof certification. Numerical files are exploratory only.
+Snapshot: 2026-10-28T23:16:35.122392+00:00. Target unresolved; research active. Complete hypotheses and separately reviewed scope control. Hashes identify content, not proof certification. Numerical files are exploratory only.
 
 FILE: research/2026-10-28-continuation/README.md
-SOURCE_HASH: 6f3f2a4a353383060cfe9bef88c8e2c93c84f5e1
+SOURCE_HASH: 3cde2741ff3c9fca349800aaae352b96d412a795
 SUMMARY: Continuation b — 28 October 2026. Scope and review status are in the source and its separate audits.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/README.md
+
+FILE: research/2026-10-28-continuation/affine_hyperplane_pasting_independent_audit.md
+SOURCE_HASH: a949df5352bb26d23e0fee467f0595c726353758
+SUMMARY: Independent audit of finite affine spacetime pasting. Verdict: the finite-hyperplane proper-class theorem passes, relative to
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/affine_hyperplane_pasting_independent_audit.md
 
 FILE: research/2026-10-28-continuation/affine_scalar_exact_holder.md
 SOURCE_HASH: 057585e7da4b220762ed0883627d86c75bc4adcd
@@ -25,6 +31,18 @@ SOURCE_HASH: 4fe2eb69c0ffdd31cb6cc0cf1ddb4e93de687c7c
 SUMMARY: Independent geometric and clock-interface audit of affine-scalar Holder rigidity. Verdict: **NO_GAP_FOUND** in the interfaces and exact proper class
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/affine_scalar_holder_countertest_audit.md
+
+FILE: research/2026-10-28-continuation/algebraic_phase_pasting_independent_audit.md
+SOURCE_HASH: 37ebeb462d95b776460b4458a8b25518229932bd
+SUMMARY: Independent audit of bounded-degree algebraic phase pasting. Verdict: the proper-class theorem passes, with the raw/limiting clock
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/algebraic_phase_pasting_independent_audit.md
+
+FILE: research/2026-10-28-continuation/algebraic_phase_pasting_root_audit.md
+SOURCE_HASH: 6996f06fd2907ec0f5b9f91f81f440e8eaa5aa5c
+SUMMARY: Root reconstruction of the algebraic-interface pasting theorem. Verdict: NO_GAP_FOUND in the stated fixed-degree proper class, relying
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/algebraic_phase_pasting_root_audit.md
 
 FILE: research/2026-10-28-continuation/autonomous_one_dimensional_exact_holder.md
 SOURCE_HASH: 64810fd2d8fae518d08c57393d4465ff69583ccd
@@ -266,6 +284,12 @@ SUMMARY: Root reconstruction of nonlocal Fourier contraction. Scope and review s
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/coupling_nonlocal_doblin_fourier_root_audit.md
 
+FILE: research/2026-10-28-continuation/coupling_pair_final_numerical_audit.md
+SOURCE_HASH: e34cd4acd5cff423de18f811cfbff93884ac52ba
+SUMMARY: Final audit of the pair-shift numerical probes. Status: source/output audit, not a continuous barrier certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_pair_final_numerical_audit.md
+
 FILE: research/2026-10-28-continuation/coupling_pair_fourier_lp_probe.py
 SOURCE_HASH: bbb1d8201562a189cc4e898106b7c449b7090d9a
 SUMMARY: coupling_pair_fourier_lp_probe.py. Exploratory numerical source or output; not a proof certificate.
@@ -297,7 +321,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes c
 READ_NEXT: research/2026-10-28-continuation/coupling_pair_fourier_s1_c2_a0.001_N321_M24_J91_t-0.5_True.last.json
 
 FILE: research/2026-10-28-continuation/coupling_pair_lp_observed_results.json
-SOURCE_HASH: 482f2d357f46b5c1880e24d4db0d52d15a4b1c9c
+SOURCE_HASH: e6ecb54dd83058ca8a9fedff6d241c52a842b221
 SUMMARY: coupling_pair_lp_observed_results.json. Exploratory numerical source or output; not a proof certificate.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/coupling_pair_lp_observed_results.json
@@ -349,6 +373,18 @@ SOURCE_HASH: e11e2f23c4a7406bc63c5767573781c1b118f447
 SUMMARY: Exact pair shift coupling with only the unmatched residual. Status: exact frozen-row/predictable-generator construction in d=1.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/coupling_pair_shift_synchronous_residual.md
+
+FILE: research/2026-10-28-continuation/coupling_pair_strict_log_power_equivalence.md
+SOURCE_HASH: c90a4e628e453fbfe728aac2cb78397a47fe6cf8
+SUMMARY: Strict projective log-radius and small-power barriers. Status: proved conditional equivalence for smooth angular generator
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_pair_strict_log_power_equivalence.md
+
+FILE: research/2026-10-28-continuation/coupling_pair_strict_log_power_independent_audit.md
+SOURCE_HASH: 466bf3b9a0e84c9e834763c0fd08143ef99d8ef9
+SUMMARY: Independent audit: strict log-radius versus power barriers. Status: accepted as a conditional generator-level equivalence in the
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_pair_strict_log_power_independent_audit.md
 
 FILE: research/2026-10-28-continuation/coupling_pair_unattributed_kinetic_pair_barrier_lp_last.json
 SOURCE_HASH: 6e127ee4287949c62cca7ab530e5ae8063b34f71
@@ -566,6 +602,24 @@ SUMMARY: Independent audit of graph-shear simultaneous nonresidence. Verdict: **
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/entropy_graph_shear_nonresidence_independent_audit.md
 
+FILE: research/2026-10-28-continuation/entropy_uniform_threshold_independent_audit.md
+SOURCE_HASH: a6c9550bfcd0cfbde143610a4b2342a5f049a737
+SUMMARY: Independent audit of the uniform-threshold full-Airy countertest. Verdict: **NO GAP FOUND** in the geometric statement EUT1 and its new
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/entropy_uniform_threshold_independent_audit.md
+
+FILE: research/2026-10-28-continuation/entropy_uniform_threshold_quarter_exponent.md
+SOURCE_HASH: 3877a6defe146621cc9f8cb480a2f80f0ac61ea4
+SUMMARY: Uniform-threshold full-Airy countertests for every exponent below one quarter. Status: quantitative strengthening of the audited EUT geometric construction;
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/entropy_uniform_threshold_quarter_exponent.md
+
+FILE: research/2026-10-28-continuation/entropy_uniform_threshold_quarter_exponent_root_audit.md
+SOURCE_HASH: 86e32b4566ef053e0cd37b177b4b316cc66cec10
+SUMMARY: Root audit of the optimized Airy inverse-gap exponent. Verdict: NO_GAP_FOUND in the geometric corollary, conditional only on the
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/entropy_uniform_threshold_quarter_exponent_root_audit.md
+
 FILE: research/2026-10-28-continuation/entropy_uniform_threshold_root_audit.md
 SOURCE_HASH: e1358dfa6e65d8bd573bdf1165a858f192209ae0
 SUMMARY: Root reconstruction of the uniform-threshold Airy countertest. Verdict: NO_GAP_FOUND in its geometric scope. No actual stable law or
@@ -716,6 +770,18 @@ SUMMARY: Exact Holder estimate for Lagrangian free-phase projections. Status: co
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/lagrangian_phase_kernel_exact_holder.md
 
+FILE: research/2026-10-28-continuation/late_affine_hyperplane_pasting_exact_holder.md
+SOURCE_HASH: ed699cd002afa459610824a4c8c40212426efc8b
+SUMMARY: Exact Holder regularity under finitely many affine spacetime cuts. Status: complete proper-class candidate, independent audit requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/late_affine_hyperplane_pasting_exact_holder.md
+
+FILE: research/2026-10-28-continuation/late_algebraic_phase_pasting_exact_holder.md
+SOURCE_HASH: 9f8ee8dcc13471a0ad6e57c24ab3079f3e71e0b1
+SUMMARY: Exact Holder regularity with bounded-degree algebraic phase interfaces. Status: complete extension candidate, independent audit requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/late_algebraic_phase_pasting_exact_holder.md
+
 FILE: research/2026-10-28-continuation/late_finite_temporal_pasting_exact_holder.md
 SOURCE_HASH: c5f63f15aefd9790a7f9fdc9da4e25feda9a0360
 SUMMARY: Exact Holder regularity under a fixed finite number of temporal pastings. Status: complete proper-class candidate; independent interface audit requested.
@@ -789,7 +855,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes c
 READ_NEXT: research/2026-10-28-continuation/minty_boundary_finite_measure_reduction.md
 
 FILE: research/2026-10-28-continuation/minty_boundary_nonbinary_tangential_lift.md
-SOURCE_HASH: 7efcdd48f14c21f54796d12016feb3d8676c86ba
+SOURCE_HASH: 3387f1a9a961dd7a7c760ee45ebc1677348a8b9c
 SUMMARY: A finite tangential lift needs binary multiplicity only on ordinary points. Status: conditional strengthening of MBF; existence of the lift remains
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/minty_boundary_nonbinary_tangential_lift.md
@@ -823,6 +889,12 @@ SOURCE_HASH: caa5f189576b905af2a77e13a8e6618ef0261024
 SUMMARY: Finite perimeter of the exceptional Minty set in the actual C1 class. Status: conditional geometric reduction. The finite-perimeter premise
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/minty_injective_finite_perimeter_reduction.md
+
+FILE: research/2026-10-28-continuation/minty_nonbinary_tangential_lift_independent_audit.md
+SOURCE_HASH: 91e8054d20aff982757f20f4aeac82201cbd7242
+SUMMARY: Independent audit of the nonbinary tangential Minty lift. Verdict: the conditional theorem and the conditional path criterion pass,
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/minty_nonbinary_tangential_lift_independent_audit.md
 
 FILE: research/2026-10-28-continuation/nonlinear_scalar_phase_clock_obstruction.md
 SOURCE_HASH: 21ea5782cdf66e8d6079ef8ddcdfea4b709226f5

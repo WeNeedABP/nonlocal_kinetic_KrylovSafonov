@@ -126,7 +126,10 @@ coarea give
        = integral_{H in N} chi |C| dz = 0.
 
 Every retained curve has positive length, so its level marginal
-itself gives N zero mass. Disintegrate the finite curve measure in h.
+itself gives N zero mass. Write this marginal as ell(h) dh and
+disintegrate the finite curve measure in h. Absorb the marginal density
+ell(h) into every level multiplicity below; probability-normalized
+conditional curve measures alone would omit this factor.
 For almost every h, IHL applied to the Lipschitz Htilde gives its
 active inverse level as an AC graph over the second parameter
 coordinate eta. The lifted curves lie on this graph, with decreasing
