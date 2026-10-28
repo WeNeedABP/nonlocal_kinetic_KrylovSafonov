@@ -60,3 +60,17 @@ The [fourth root reconstruction](root_fourth_results_audit.md) records exact sco
 | [FRC](counterexample_probe_focal_restart_obstruction.md), [DFL](counterexample_probe_dense_focal_limit_obligations.md) | Repeated chronological singular foci are possible; vanishing total pulse time converges to free dynamics. | Non-focus spatial laws are equivalent to Lebesgue; dense refinement and classical counterexample interfaces remain open. |
 
 [Fifth root reconstruction](root_fifth_results_audit.md) records fresh proof and primary-source checks. The unrestricted continuation now tests full-class cutoff constants and the conditional trace retained by sharp profiles. No global radial budget or density assumption is silently added.
+
+## Sixth milestone additions
+
+| Result | Strongest supported conclusion | Exact limitation |
+|---|---|---|
+| [CWH](entropy_approximation_channel_window_holder.md) | Audited exact Holder estimate from bounded radial-channel complexity and square approximation on sufficiently long logarithmic windows. | Shared deterministic channel geometry per window and bounded complexity are extra hypotheses. |
+| [UCE](uniform_conditional_entropy_closure.md) | Uniform conditional occupation entropy survives both actual-law limits and finite-channel removal, without reference-geometry closure. | Prelimit fixed-smoothing bounds must still be proved; conditional event rarity is not charged. |
+| [LPE/LPW](entropy_approximation_log_periodic_window_holder.md) | Arbitrary measurable log-periodic radial fields, uniformly for one global period at most P0; optimized-window extension. | Global recurrence is additional; short-window periodization is vacuous. |
+| [RCH](radial_channel_entropy_extension.md) | Actual entropy for deterministic channels, including aperiodic bounded-length tilings; quantitative complexity lower bound. | N independent radial labels force cost growing with N. |
+| [WSB](reset_trace_weighted_selector_budget_bridge.md) | Exact fixed-budget selector and a sufficient same-law residual estimate for comparison. | The required residual estimate for unrestricted two-anchor failures is unproved. |
+| [CPT/RDM](label_rigidity_conditional_pair_trace_obstruction.md) | Conditional rank-derivative UI would close the trace; exact actual stable source and nonlinear transport debt identified. | Bounded averaged Rice densities alone are insufficient. |
+| [LRO](label_rigidity_actual_l1_replacement_obstruction.md) | Actual one-color source/energy budgets do not control scalar-kernel replacement, even with smooth fields. | No two-tag anchors or bounded pointwise source; not a target counterexample. |
+
+[Sixth root reconstruction](root_sixth_results_audit.md) records complete reads and independent derivations. The active next step uses the SPECIAL sharp-profile anchors and PDE slack in WSB, or the exact conditional rank current in RDM. The unrestricted target remains unresolved.

@@ -33,3 +33,7 @@ An execution boundary must be recorded when actually observed; neither elapsed h
 - 2026-10-28T14:40:16.297836+00:00: fourth milestone pushed at f0facf83758920f6cf2fb3cba366c25200ba59b2, tree 7c52b063c303d075dc54941c90dddf6b99708b4e; main read back. Sixty-three changed UTF-8 files saved from the frozen 14:19:25 snapshot, preserving the previous base tree. New row-wise and time-dependent extensions remain active local work for the next milestone.
 
 - 15:21:19 UTC: fifth snapshot preparation; 6:13:45 measured elapsed. Audited optimized radial-variance theorem, original-classical angular control realization, angular/remainder communication, and independent PDE/time-dependent routes recorded. Work continues toward the exact unrestricted target under the same deadline.
+
+- 15:47:25 UTC: fifth milestone pushed and read back at 334618b78943dc99502a3a640645c4ce9b95ac32, tree 63d6ea7a12c6d577953ce5d74221b0a2af7cd5ba. Forty-nine changed UTF-8 files saved from the 15:26:29 frozen snapshot, preserving the entire upstream base tree.
+
+- 2026-10-28T16:11:15.878536+00:00: sixth milestone preparation. General channel-window Holder theorem and conditional entropy closure passed full independent audits; log-periodic and aperiodic recurrence classes, quantitative complexity lower bound and actual-law obstructions preserved. Research remains ACTIVE under the same 17:07:34 UTC deadline.
