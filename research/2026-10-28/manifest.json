@@ -1,0 +1,624 @@
+{
+  "schema_version": 1,
+  "integration_date": "2026-10-28",
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "target_branch": "main",
+  "publication_branch": "research/conversation-synthesis-2026-10-28",
+  "base_commit": "8a13ae54de19358f105aa1e4070f6c9af8f3ab6e",
+  "base_tree": "819ff2a2ffd836533d9201cf93e0a59fe1c648ce",
+  "latest_manuscript_source_commit": "055480d0f65a62d408e1dc4648bffb9277e7092a",
+  "exact_target_block_sha256": "14b0aa763689e825d65d8e13a4f9d1505d1c83681b717a7fdcd3b7e6cbe019a1",
+  "target_status": "Unrestricted all-order estimate unresolved; no admissible kinetic counterexample claimed.",
+  "coverage": "Five complete PDF/TeX manuscripts, seventeen scoped review records, six supplementary notes, result/frontier/method synthesis, and additive root navigation.",
+  "preservation": "All other existing repository paths and blobs are retained by construction from the complete base tree. The exact target block is unchanged.",
+  "manifest_scope": "Hashes cover every integration file except this manifest and SOURCE_INDEX.md, avoiding self-reference. The index separately records the manifest hash; Git records both.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7600,
+      "git_blob_sha1": "c9738472ba2b5c707cbd92e24e48cd1347110b5a",
+      "sha256": "93fd8ddc44cf62e6978a6d4988d5ead762732b1c924e54e535513508f85f7ea4",
+      "operation": "update",
+      "base_git_blob_sha1": "349af6fee113325c048dc223ab5dd15b701a82a1",
+      "category": "navigation_and_synthesis"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 3932,
+      "git_blob_sha1": "19ab3ae440e4f7382ca28d968f2586a3cddebdc7",
+      "sha256": "0932ffdb9fa90b34bcb17ce6e3b0783a51dde41413aa37a78abf774c952b9ba9",
+      "operation": "update",
+      "base_git_blob_sha1": "af7fca6f8b054cce418fb95df6c225a7e4407c7b",
+      "category": "navigation_and_synthesis"
+    },
+    {
+      "path": "checkpoint.md",
+      "bytes": 46165,
+      "git_blob_sha1": "cdcb6845b7dd542dfd4694885f916b039be3b81b",
+      "sha256": "2f32a5b8a609bec634a0eb249e2af29d86277bf349b0f7703f58363eec65167b",
+      "operation": "update",
+      "base_git_blob_sha1": "fca8f4db2b465a16634159ffaeee73c96a403a6d",
+      "category": "navigation_and_synthesis"
+    },
+    {
+      "path": "research/2026-10-28/AUDIT.md",
+      "bytes": 27391,
+      "git_blob_sha1": "f86094a120c644f80c6bcbe84bd4f91f9aacf408",
+      "sha256": "5fe4b5e171c061c527e79a0c99cf6beb63158916ac21cea16a4c059d42b2a3cf",
+      "operation": "add",
+      "category": "navigation_and_synthesis"
+    },
+    {
+      "path": "research/2026-10-28/FRONTIER.md",
+      "bytes": 17745,
+      "git_blob_sha1": "d81da7cfc0dd80a2203814ecba754ba69b68b756",
+      "sha256": "f82ceb3c4cef614c24b40bafdaf08d0b75711306b477f334d371faecaee13027",
+      "operation": "add",
+      "category": "navigation_and_synthesis"
+    },
+    {
+      "path": "research/2026-10-28/LESSONS.md",
+      "bytes": 10899,
+      "git_blob_sha1": "1634c111a993e93c43bbbd3fa0ac39a849827575",
+      "sha256": "bf4ee0483c813f8f5c11dd64a6bdadbc7e385474b481271f9ddc79d7e79f9627",
+      "operation": "add",
+      "category": "navigation_and_synthesis"
+    },
+    {
+      "path": "research/2026-10-28/README.md",
+      "bytes": 6050,
+      "git_blob_sha1": "499a42375223ee251b23767ca02fef9ef93e0110",
+      "sha256": "20fc0adf85dbfecea8b715e1b38d6cd5f2a1ae2f33bbd908f73e34047b766654",
+      "operation": "add",
+      "category": "navigation_and_synthesis"
+    },
+    {
+      "path": "research/2026-10-28/RESULTS.md",
+      "bytes": 22674,
+      "git_blob_sha1": "20c9d613d090eddfabb617f3ca3e0dcc10ff9e74",
+      "sha256": "81e1707c351c7f779e2098aaf82a0388a62903c90e2a2449b8dc8f7a7f81ccd4",
+      "operation": "add",
+      "category": "navigation_and_synthesis"
+    },
+    {
+      "path": "research/2026-10-28/audits/README.md",
+      "bytes": 4485,
+      "git_blob_sha1": "6fd8bc77b186f1db5c0792a2c6a77b66d8c416d6",
+      "sha256": "413bb19af60e09138792c8ca720c8edd8f3ce69a865b24fd6ed0c4d4abd82c9a",
+      "operation": "add",
+      "category": "navigation_and_synthesis"
+    },
+    {
+      "path": "research/2026-10-28/audits/angular_entropy_current_audit.md",
+      "bytes": 7898,
+      "git_blob_sha1": "da2b82e4993e9715772d8c2d0c1eebf86f2c17d8",
+      "sha256": "44a6adec02df5da6194c6e789123f2147d02f0e628d6d0e8ef0eab6b4c57edbc",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "angular_entropy_current_audit.md",
+        "bytes": 7955,
+        "git_blob_sha1": "71af2905de6322cdeefe51a43ec7eb4cb82e0045",
+        "sha256": "67cdc4454254c72a869b48ce4b70a1c720253baa5c03d91ec289b5fb7e51055e"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/audits/breakthrough_mixing_independent_audit.md",
+      "bytes": 14556,
+      "git_blob_sha1": "910302da00f009e0972230b0e5f2d6b80c3545d3",
+      "sha256": "76e72ebf235661f2986cab55a45ffbc6b9a79590fa4738c0575757725fb570b2",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "breakthrough_mixing_independent_audit.md",
+        "bytes": 14577,
+        "git_blob_sha1": "494e0201bd674e9e42776495a43ea6db96d0dad7",
+        "sha256": "c9bd9396dc09b7672e640c63aa761ccb460ef2d39dff938fa0f85e6ca1c0dbc3"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/audits/breakthrough_mixing_projection_audit.md",
+      "bytes": 6940,
+      "git_blob_sha1": "0e7072ed3f4296b661763cc3dabebcedb7aa88f7",
+      "sha256": "61fee9e6097554d8287efc479dc3d34fd30bb0aa6d0abfeaea1b348cdf2f9540",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "breakthrough_mixing_projection_audit.md",
+        "bytes": 7029,
+        "git_blob_sha1": "01f0934f1b3a3ba4ae14b32f28fcb63d3f777133",
+        "sha256": "fa5a214cd8ee20d23e3b48487bd8fd336102246b8ec58a3dcfa7b3f9bc0815a5"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/audits/continuation_audit.md",
+      "bytes": 5617,
+      "git_blob_sha1": "ea91015df7a702536d8cdf2926fb665754a4c067",
+      "sha256": "20d3033e0a36332e088d77e108aaa78d0978deaa572623df4d076234319bc5b6",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "continuation_audit.md",
+        "bytes": 5665,
+        "git_blob_sha1": "4cf4099f58bc12a2d194dec556d2e877d6f12954",
+        "sha256": "2de33cb603c6678b4c7d463b278615e9c940e998529f96bfb194154a51d341f4"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/audits/continuation_radial_audit1.md",
+      "bytes": 10598,
+      "git_blob_sha1": "83d10084ff1f8d5c213b0f493632905332ef2022",
+      "sha256": "3fd58224a70fafb3538e0495da464bf678996ccc67dbc63033737648494f0345",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "continuation_radial_audit1.md",
+        "bytes": 10631,
+        "git_blob_sha1": "4091586a9883e0219eb7a0747737b3004c31cd18",
+        "sha256": "aca3bde6f6ce29dafddcb000efd66d3d3b6d52e716b27ff0f2551465fc4a0ded"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/audits/continuation_radial_audit2.md",
+      "bytes": 9638,
+      "git_blob_sha1": "ca4b9ee663243bda7418a5f174c0dac7e9819d0a",
+      "sha256": "0fe2a90633a866a396b8c65553aec76b1c7771e2e6b53501c5190b240f9ad5dd",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "continuation_radial_audit2.md",
+        "bytes": 9675,
+        "git_blob_sha1": "20c7583d50593db22e9acd118d9a69afda4cf44e",
+        "sha256": "2a3d9c4daa1c3c8381ee1bf9e5c9e0b59022f365ed1acd43a3ddcfd0c2668c51"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/audits/ext_cross_audit_kernel.md",
+      "bytes": 8902,
+      "git_blob_sha1": "f287ae2a7151babce51ddc58490a2f4098852047",
+      "sha256": "aed1065ea23544d5d3a72b377043e64e69382f19dd67de575b6dd330572b424b",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "ext_cross_audit_kernel.md",
+        "bytes": 8902,
+        "git_blob_sha1": "f287ae2a7151babce51ddc58490a2f4098852047",
+        "sha256": "aed1065ea23544d5d3a72b377043e64e69382f19dd67de575b6dd330572b424b"
+      },
+      "source_bytes_retained": true
+    },
+    {
+      "path": "research/2026-10-28/audits/full_actual_law_independent_audit.md",
+      "bytes": 9105,
+      "git_blob_sha1": "bfa92e1cf3dac740704ed39192e6b4a95535bf0c",
+      "sha256": "4ab013db55143d4c1e1d301d911002bcc309c69a1b47f9a5d7a4827a87ad6519",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "full_actual_law_independent_audit.md",
+        "bytes": 9235,
+        "git_blob_sha1": "0d83aead8261b51284efec079b45d6d8600bf7b0",
+        "sha256": "2479e7a819203eb18f26397af7fa3e241c7983f7d9136377ecabd9d8a898e48c"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/audits/full_analytic_independent_audit.md",
+      "bytes": 5706,
+      "git_blob_sha1": "7501a6f6f1e7a77de361a12f95febb3102a9ade3",
+      "sha256": "5fe64a97e239e79fd0c6f3c1eedf403091d4ec81243715fdf7bda9677278b3df",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "full_analytic_independent_audit.md",
+        "bytes": 5792,
+        "git_blob_sha1": "2df7328db6edf34012dfcb2ceee7f5a55894793a",
+        "sha256": "a15edb25dcd0aad53f598abde2df615646b07a8275ffd8a89dfda51f3000f5d9"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/audits/np_closure_scoped_review.md",
+      "bytes": 6030,
+      "git_blob_sha1": "629c69615ee70e7ee0cb6df382374c318d23ebeb",
+      "sha256": "01bd44ad602a3a6db62610e6267350c2f6541fd6844e761635b4ffc62a718ac5",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "np_closure_scoped_review.md",
+        "bytes": 6070,
+        "git_blob_sha1": "2c920e8ee9c883301517b5af73a038949af29a8b",
+        "sha256": "627dfc3159fed2b4dbb5f3fe0106132d7deaa104d368059260af9208cbd981e8"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/audits/occupation_appendix_independent_audit.md",
+      "bytes": 12641,
+      "git_blob_sha1": "ed9204744a67f9c721108467a8b844a8b7ebf7fe",
+      "sha256": "f9796668b7434f51570be46b33359ce99854b90193daedd63d6fe5f398534404",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "occupation_appendix_independent_audit.md",
+        "bytes": 12621,
+        "git_blob_sha1": "2324bfbb687846bce361ebd8f507a6540ed58340",
+        "sha256": "05e8b3665735110c324a7994df8a27fd70b0790fbe2e69816447a2ead095c0f0"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/audits/quantitative_integration_audit.md",
+      "bytes": 6085,
+      "git_blob_sha1": "e9dc4f1b1705199e38e0bd557c1ef17f72551104",
+      "sha256": "6e9029c900390f7155e2a6d25dd2d18f958bff75e84040645c5b18bdab629929",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "quantitative_integration_audit.md",
+        "bytes": 6085,
+        "git_blob_sha1": "e9dc4f1b1705199e38e0bd557c1ef17f72551104",
+        "sha256": "6e9029c900390f7155e2a6d25dd2d18f958bff75e84040645c5b18bdab629929"
+      },
+      "source_bytes_retained": true
+    },
+    {
+      "path": "research/2026-10-28/audits/scope_audit_notes.md",
+      "bytes": 12270,
+      "git_blob_sha1": "cf0a0304e67d15a5cee277f6bf2e961ebe5ae7c9",
+      "sha256": "90bc54138869f07eb4a382921f149f1ffe508fe18ff44bb75dccd435c58c5f0a",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "scope_audit_notes.md",
+        "bytes": 12270,
+        "git_blob_sha1": "cf0a0304e67d15a5cee277f6bf2e961ebe5ae7c9",
+        "sha256": "90bc54138869f07eb4a382921f149f1ffe508fe18ff44bb75dccd435c58c5f0a"
+      },
+      "source_bytes_retained": true
+    },
+    {
+      "path": "research/2026-10-28/audits/segregation_analytic_independent_audit.md",
+      "bytes": 13910,
+      "git_blob_sha1": "32b0e4c3ceaa756a205420312a1999c530cfe4bd",
+      "sha256": "3fdba8f331ff3c0a8466d63ea2b19f2c1c0d415b9761612c429eb9f976580678",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "segregation_analytic_independent_audit.md",
+        "bytes": 14077,
+        "git_blob_sha1": "807edc7b1b996c292a494ed77f13da41a43abed1",
+        "sha256": "63288f67bde3abb90c7751bcee80fe09f8f53e22315b2ef929c208853f1af198"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/audits/segregation_lipschitz_independent_audit.md",
+      "bytes": 9127,
+      "git_blob_sha1": "125dc96755df1d65316be3ac3c116ca57f556bbf",
+      "sha256": "14328aa5211b76f466fe7110cd92f5eec3bdc36927fb612dca2de33c1a04fb63",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "segregation_lipschitz_independent_audit.md",
+        "bytes": 9275,
+        "git_blob_sha1": "6bf225cddae2c7f519290f934f045c2462ab49bf",
+        "sha256": "9fb0de1888ea40f622c5298ed00405434bd15e836101a1fa7e995257d8f3ca97"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/audits/segregation_superposition_independent_audit.md",
+      "bytes": 14196,
+      "git_blob_sha1": "0ec7a39d6a9de6f75d9b82eb016386ddb37fe167",
+      "sha256": "a70745d2085f224d5e29407b425deefc3b0a6ed0ff12d148a9526c32b451d979",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "segregation_superposition_independent_audit.md",
+        "bytes": 14220,
+        "git_blob_sha1": "be7a3e7f6ecd40f2e1ba826effb6fc56991fd099",
+        "sha256": "764353ed2c5f8fc1f398cbb33b9e32e13f430a3a95e3751bd1c44c69428f151d"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/audits/segregation_superposition_projection_audit.md",
+      "bytes": 6896,
+      "git_blob_sha1": "550e07ffcf0af5ca1d960b2d42e8bc218447e9eb",
+      "sha256": "049ff4b688d7979b759b3c9054fbbe7983d1c0002172dc72b1677597e325f1fb",
+      "operation": "add",
+      "category": "scoped_review",
+      "conversation_source": {
+        "name": "segregation_superposition_projection_audit.md",
+        "bytes": 6989,
+        "git_blob_sha1": "0a85e211f65ace065d895dd2300c3cea78aba0b8",
+        "sha256": "7692e9a644750bd61143a4062fa890239fc8e9cd4e5c197a7fd4d658e94392dd"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/manuscripts/README.md",
+      "bytes": 2036,
+      "git_blob_sha1": "f2b4cd7681cc5bb311ba3bf477f04fa1fd426a0b",
+      "sha256": "63b7af045e0a641f5166f0071d306bcc2c33908768bd94dea888f88cf1d13289",
+      "operation": "add",
+      "category": "navigation_and_synthesis"
+    },
+    {
+      "path": "research/2026-10-28/manuscripts/all_order_kinetic_compactness.pdf",
+      "bytes": 512236,
+      "git_blob_sha1": "00d08d478a38e320ff7c9edc9bb81bb2868075af",
+      "sha256": "dd9e1edce4195334ab6b58db5a7d8466f798afcc0d90d0191edc73679341e39e",
+      "operation": "add",
+      "category": "manuscript",
+      "conversation_source": {
+        "name": "all_order_kinetic_compactness.pdf",
+        "bytes": 512236,
+        "git_blob_sha1": "00d08d478a38e320ff7c9edc9bb81bb2868075af",
+        "sha256": "dd9e1edce4195334ab6b58db5a7d8466f798afcc0d90d0191edc73679341e39e"
+      },
+      "source_bytes_retained": true
+    },
+    {
+      "path": "research/2026-10-28/manuscripts/all_order_kinetic_compactness.tex",
+      "bytes": 113753,
+      "git_blob_sha1": "de4537743958d9bcd5c4b2971a7469c1bfc03243",
+      "sha256": "9cf342445e78be32e4aec4492b680b3160a8d8d8fb0f14588230be13e5ced566",
+      "operation": "add",
+      "category": "manuscript",
+      "conversation_source": {
+        "name": "all_order_kinetic_compactness.tex",
+        "bytes": 113753,
+        "git_blob_sha1": "de4537743958d9bcd5c4b2971a7469c1bfc03243",
+        "sha256": "9cf342445e78be32e4aec4492b680b3160a8d8d8fb0f14588230be13e5ced566"
+      },
+      "source_bytes_retained": true
+    },
+    {
+      "path": "research/2026-10-28/manuscripts/beyond_near_local_kinetic_regularity.pdf",
+      "bytes": 537008,
+      "git_blob_sha1": "c7e21b1852401c4e87d16fc4916d7e09c1d58d1d",
+      "sha256": "44da0eff588e4acc94dfbfeef032f69942f6d17bc28a14326331bebd0cb0b0f5",
+      "operation": "add",
+      "category": "manuscript",
+      "conversation_source": {
+        "name": "beyond_near_local_kinetic_regularity.pdf",
+        "bytes": 537008,
+        "git_blob_sha1": "c7e21b1852401c4e87d16fc4916d7e09c1d58d1d",
+        "sha256": "44da0eff588e4acc94dfbfeef032f69942f6d17bc28a14326331bebd0cb0b0f5"
+      },
+      "source_bytes_retained": true
+    },
+    {
+      "path": "research/2026-10-28/manuscripts/beyond_near_local_kinetic_regularity.tex",
+      "bytes": 113665,
+      "git_blob_sha1": "54ffad8c9ccda1dc2a578d6cd6700fd2942367fe",
+      "sha256": "98f14a2be175bf737005f3c6f74ec703aa00269610702d4616ee727b4d54c2f6",
+      "operation": "add",
+      "category": "manuscript",
+      "conversation_source": {
+        "name": "beyond_near_local_kinetic_regularity.tex",
+        "bytes": 113665,
+        "git_blob_sha1": "54ffad8c9ccda1dc2a578d6cd6700fd2942367fe",
+        "sha256": "98f14a2be175bf737005f3c6f74ec703aa00269610702d4616ee727b4d54c2f6"
+      },
+      "source_bytes_retained": true
+    },
+    {
+      "path": "research/2026-10-28/manuscripts/infinite_radial_fields_kinetic_regularity.pdf",
+      "bytes": 369648,
+      "git_blob_sha1": "85953e382ed8ee7c0a48434117a92f24952f1b16",
+      "sha256": "1f6846905473692cb04dd478a7a5ecead5cc962cd7bf45da0d191279726d025e",
+      "operation": "add",
+      "category": "manuscript",
+      "conversation_source": {
+        "name": "infinite_radial_fields_kinetic_regularity.pdf",
+        "bytes": 369614,
+        "git_blob_sha1": "4dd885c61c2bc45287857cff79c3a1ad23688071",
+        "sha256": "571acf5821809616a2634091964830f817a0a2dda636b6868fb1ecb68492ccfd"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Companion citation changed to repository URL; PDF rebuilt when applicable. Mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/manuscripts/infinite_radial_fields_kinetic_regularity.tex",
+      "bytes": 43360,
+      "git_blob_sha1": "edf17f30cc57aa7104a65f9e30bb0e3fe19c5dc0",
+      "sha256": "42ebb4b6a224bc314def7cfdf33933a8a93d603bfe4af1686a01cf1c546a7966",
+      "operation": "add",
+      "category": "manuscript",
+      "conversation_source": {
+        "name": "infinite_radial_fields_kinetic_regularity.tex",
+        "bytes": 43246,
+        "git_blob_sha1": "aa4de2ab1d7742d393615ce0f5bc51f6076f5345",
+        "sha256": "8f5f902c927ff9759ab460fa151e993d7c356e47f5e8617c0799ec340efd73a6"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Companion citation changed to repository URL; PDF rebuilt when applicable. Mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/manuscripts/near_local_kinetic_regularity.pdf",
+      "bytes": 483003,
+      "git_blob_sha1": "27f8338e95f407d94dedcd912dc55479b2053af5",
+      "sha256": "d7e97d32cca91f410a197484cd3be89e8e734ac6185b1d0dd2e0d69127fa5d7f",
+      "operation": "add",
+      "category": "manuscript",
+      "conversation_source": {
+        "name": "near_local_kinetic_regularity.pdf",
+        "bytes": 483003,
+        "git_blob_sha1": "27f8338e95f407d94dedcd912dc55479b2053af5",
+        "sha256": "d7e97d32cca91f410a197484cd3be89e8e734ac6185b1d0dd2e0d69127fa5d7f"
+      },
+      "source_bytes_retained": true
+    },
+    {
+      "path": "research/2026-10-28/manuscripts/near_local_kinetic_regularity.tex",
+      "bytes": 76901,
+      "git_blob_sha1": "621639d6efa003c342f5ef6207654057561c1ab9",
+      "sha256": "2b302dd41daf74f6e024b6ea1a763e465e1ddb287f22231a4de70846d5f2572f",
+      "operation": "add",
+      "category": "manuscript",
+      "conversation_source": {
+        "name": "near_local_kinetic_regularity.tex",
+        "bytes": 76901,
+        "git_blob_sha1": "621639d6efa003c342f5ef6207654057561c1ab9",
+        "sha256": "2b302dd41daf74f6e024b6ea1a763e465e1ddb287f22231a4de70846d5f2572f"
+      },
+      "source_bytes_retained": true
+    },
+    {
+      "path": "research/2026-10-28/manuscripts/nonperturbative_all_order_kinetic_regularity.pdf",
+      "bytes": 416886,
+      "git_blob_sha1": "3ae80c942ebf4ca1d9a7b950aa6678133dc5300c",
+      "sha256": "5e582561cf6e0e1a8b9441365d7ed2cd25da541b496041b2b47b2daa7eeb620a",
+      "operation": "add",
+      "category": "manuscript",
+      "conversation_source": {
+        "name": "nonperturbative_all_order_kinetic_regularity.pdf",
+        "bytes": 416886,
+        "git_blob_sha1": "3ae80c942ebf4ca1d9a7b950aa6678133dc5300c",
+        "sha256": "5e582561cf6e0e1a8b9441365d7ed2cd25da541b496041b2b47b2daa7eeb620a"
+      },
+      "source_bytes_retained": true
+    },
+    {
+      "path": "research/2026-10-28/manuscripts/nonperturbative_all_order_kinetic_regularity.tex",
+      "bytes": 62257,
+      "git_blob_sha1": "c3f96336adad2e6c61c9d5ba7b6b364833d7a8ff",
+      "sha256": "293da617fc011ff1fa2054aa8bfd3be85b1b49b62f9d3397dae2bb7c3fbcec23",
+      "operation": "add",
+      "category": "manuscript",
+      "conversation_source": {
+        "name": "nonperturbative_all_order_kinetic_regularity.tex",
+        "bytes": 62257,
+        "git_blob_sha1": "c3f96336adad2e6c61c9d5ba7b6b364833d7a8ff",
+        "sha256": "293da617fc011ff1fa2054aa8bfd3be85b1b49b62f9d3397dae2bb7c3fbcec23"
+      },
+      "source_bytes_retained": true
+    },
+    {
+      "path": "research/2026-10-28/notes/README.md",
+      "bytes": 2361,
+      "git_blob_sha1": "0ce3b8e7e6a9e8691b87ac329295b65aa8203771",
+      "sha256": "a73659dbd76c653a61b76ebffe392c7008b6a9a703980b8fa5c1097aa023a838",
+      "operation": "add",
+      "category": "navigation_and_synthesis"
+    },
+    {
+      "path": "research/2026-10-28/notes/breakthrough_obstruction.md",
+      "bytes": 18570,
+      "git_blob_sha1": "ed5577fdbeb1947a3ce622cad8a86e9a5351ccb3",
+      "sha256": "5bb1f89fc8eba8946f99915492dcc5b5ff9ef291c4c4b5ec3748b66177e3fb75",
+      "operation": "add",
+      "category": "supplementary_note",
+      "conversation_source": {
+        "name": "breakthrough_obstruction.md",
+        "bytes": 18570,
+        "git_blob_sha1": "a1c32d19ac6275f863f8566402546d593d55c8e4",
+        "sha256": "93ffc1f0c0bb85c065777e4f8e8e286a41bff21b849c7254c061af97e6183d4f"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/notes/breakthrough_projection.md",
+      "bytes": 12520,
+      "git_blob_sha1": "c228c6ce054e90e7174202afb4c032f375eb0b6a",
+      "sha256": "6269ddc8e22767616abdb651154b4f0628fad646557257784a5c12a77d0feec4",
+      "operation": "add",
+      "category": "supplementary_note",
+      "conversation_source": {
+        "name": "breakthrough_projection.md",
+        "bytes": 12622,
+        "git_blob_sha1": "475e555e8ed92c263fe7aa6d35e01a63bd97354d",
+        "sha256": "7ddf193ac444e0ec7a6ac4f8b9c5ee29e4fc8a89ad9a7333f79af93084223ddb"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/notes/extension_fixed_order_notes.md",
+      "bytes": 11600,
+      "git_blob_sha1": "5c7cd12549af32cdb05e024ea3e4271490d349f3",
+      "sha256": "b9a366a86bc25f3040d49b5e793440f415bdfbf7a9043d2ff2c236369fedc1cd",
+      "operation": "add",
+      "category": "supplementary_note",
+      "conversation_source": {
+        "name": "extension_fixed_order_notes.md",
+        "bytes": 11600,
+        "git_blob_sha1": "5c7cd12549af32cdb05e024ea3e4271490d349f3",
+        "sha256": "b9a366a86bc25f3040d49b5e793440f415bdfbf7a9043d2ff2c236369fedc1cd"
+      },
+      "source_bytes_retained": true
+    },
+    {
+      "path": "research/2026-10-28/notes/segregation_obstruction.md",
+      "bytes": 14821,
+      "git_blob_sha1": "6dd0a450957eb87522bdaf7c80db510a6e7b8c35",
+      "sha256": "042bea39711226cb3ac6dbd7d920f46cf5af4ef86d7061af98e87a4450c70435",
+      "operation": "add",
+      "category": "supplementary_note",
+      "conversation_source": {
+        "name": "segregation_obstruction.md",
+        "bytes": 14823,
+        "git_blob_sha1": "37cdcdf887514223530af9ae559c4cc7b05a847e",
+        "sha256": "dd08fa42808487ca0fbc10282d745e7bb581a4ae37fcca674f29a76dba36cdab"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/notes/segregation_renyi.md",
+      "bytes": 11022,
+      "git_blob_sha1": "ec14da2c9e56a65bb1b414f9e49f6c949e7f7aa4",
+      "sha256": "8fb220323933e62c17f96f8cd6974cfb3e37cb79c981dae2f3e801a3e44b60ce",
+      "operation": "add",
+      "category": "supplementary_note",
+      "conversation_source": {
+        "name": "segregation_renyi.md",
+        "bytes": 11124,
+        "git_blob_sha1": "2213b39ce2482d2dba55b6b7475b7b40e89ccf7c",
+        "sha256": "46248aea05e0e8e875bcc73d116731fea62b61df255101d9545b6565825450a2"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    },
+    {
+      "path": "research/2026-10-28/notes/segregation_renyi_optional.md",
+      "bytes": 4891,
+      "git_blob_sha1": "f41947e2cd693eb653e6ebeb25cab10c6218b98d",
+      "sha256": "d79578308a3ae74143484520b4b0d5af310227939cc9c876b9707a476b8387da",
+      "operation": "add",
+      "category": "supplementary_note",
+      "conversation_source": {
+        "name": "segregation_renyi_optional.md",
+        "bytes": 4985,
+        "git_blob_sha1": "fb898ff957be0d06191a85eb9592fc7f52720ea6",
+        "sha256": "bd0e576ed9e643f8ee96984c7cfad7456ef3c06321b4626ed3803fb679ca11c6"
+      },
+      "source_bytes_retained": false,
+      "publication_change": "Internal worker identifiers removed and mathematical display delimiters normalized; mathematical content retained."
+    }
+  ]
+}

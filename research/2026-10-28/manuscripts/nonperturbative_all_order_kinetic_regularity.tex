@@ -1,0 +1,1432 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=25mm,headheight=14pt]{geometry}
+\usepackage{microtype,booktabs,longtable,array,enumitem,xcolor}
+\usepackage{hyperref,fancyhdr}
+\pdfmapfile{=lm.map}
+\pdfmapfile{+symbols.map}
+\pdfmapfile{+euler.map}
+\definecolor{ink}{HTML}{172D43}
+\definecolor{linkblue}{HTML}{214F76}
+\hypersetup{colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue,
+pdftitle={A nonperturbative route to all fractional orders},
+pdfsubject={All-order kinetic regularity for finite radial coefficient families and the remaining full-class problem}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textsc{Nonperturbative kinetic regularity}}
+\fancyhead[R]{\small All fractional orders}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{2em}
+\setlist{itemsep=3pt,topsep=5pt}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\mathscr}[1]{\mathcal{#1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\T}{\mathcal T}
+\newcommand{\PV}{\operatorname{P.V.}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\TV}{\operatorname{TV}}
+\newcommand{\repo}[2]{\href{https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/blob/6612122f04d0fb6c9613e2093ce3c4e904ce10ac/#1}{#2}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\color{ink}\LARGE\bfseries A nonperturbative route\\[4pt]
+to all fractional orders\par}
+\vspace{10pt}
+{\large Regularity for finitely many radial coefficient fields\\[3pt]
+and the exact remaining problem\par}
+\vspace{9pt}
+{\small Research continuation\\27 October 2026\par}
+\end{center}
+\begin{abstract}
+The unrestricted goal is an interior H\"older estimate for kinetic
+integro-differential equations with merely measurable, increment-even,
+stable-comparable kernels, at every fixed fractional order.
+The previously established near-local theorem already allows arbitrary
+ellipticity contrast; what remains is to remove its restriction on the
+order without adding local diffusion or a smallness assumption.
+
+We obtain a concrete nonperturbative all-order theorem by combining the
+project's angular entropy argument with its growth and oscillation
+bridge. The kernel may depend arbitrarily and measurably on time,
+position, velocity, and jump direction. As jump length varies, it is
+allowed to choose among finitely many such coefficient fields. The
+H\"older exponent and constant depend on the number of fields, but not
+on their radial locations or any modulus of continuity. In particular,
+the full theorem holds for every jump-homogeneous kernel with arbitrary
+measurable angular and base dependence.
+
+The proof constructs only explicit constant-small-jump processes.
+Restricted extremal selection and a vanishing small-jump error connect
+their uniform entropy bound to the original classical solution.
+No existence theorem for the fully rough process, and no two-sided
+regularization theorem for viscosity solutions, is assumed.
+We also prove that an estimate uniform in the number of radial fields
+would imply the unrestricted target.
+
+The full-class forward occupation measures can concentrate, so a
+universal entropy estimate in all phase variables is not a viable
+remaining premise. The surviving probabilistic target is occupation
+control after projection onto time and position, or a suitable
+same-time overlap estimate between two actual projected laws.
+These obligations are stated precisely and remain unproved here.
+\end{abstract}
+\paragraph{Status.}
+This note proves the new deductions from explicitly stated project
+inputs and reconstructs the entropy mechanism. The growth/covering
+bridge is used as an inherited theorem, with its scope stated below.
+The finite-field theorem and its approximation steps were separately
+reconstructed during preparation. These checks are mathematical review
+within this collaboration, not external peer review or formal verification.
+No claim of literature priority is made. The original theorem for
+arbitrary radial dependence remains open in this proof chain.
+
+\clearpage
+\begingroup\small\setcounter{tocdepth}{1}\setlength{\parskip}{0pt}
+\tableofcontents\endgroup
+\clearpage
+
+\section{The precise goal and the change in method}
+Write
+\[
+\sigma=2s\in(0,2),\qquad
+\T=\partial_t+v\cdot\nabla_x,\qquad
+L_kf(z)=\frac12\int_{\R^d}\delta_w^2 f(z)
+          \frac{k(z,w)}{|w|^{d+\sigma}}\,dw,
+\]
+where $z=(t,x,v)$ and
+$\delta_w^2f(z)=f(t,x,v+w)+f(t,x,v-w)-2f(z)$.
+The assumptions are
+\[
+k(z,w)=k(z,-w),\qquad 0<\lambda\leq k(z,w)\leq\Lambda,
+\]
+with arbitrary measurable dependence on all variables. For classical
+functions, this second-difference expression equals the original
+principal-value integral. Put
+\[
+D=[0,1]\times B_1\times\R^d,\quad
+Q=(0,1]\times B_1\times B_1,\quad
+Q_{\rm int}=(1/2,1)\times B_{1/2}\times B_{1/2}.
+\]
+The goal is
+\begin{equation}\label{np:target}
+\|f\|_{C^\beta(Q_{\rm int})}
+\leq C(d,s,\lambda,\Lambda)
+       \bigl(\|f\|_{L^\infty(D)}+\|h\|_{L^\infty(Q)}\bigr),
+\qquad \T f=L_kf+h.
+\end{equation}
+Here $\beta>0$ may also depend on $d,s,\lambda,\Lambda$.
+The desired quantifier is \emph{every fixed} $s\in(0,1)$.
+Neither a common positive exponent as $s\downarrow0$ nor a common
+Euclidean constant as $s\uparrow1$ is required.
+
+The target is the nonlocal kinetic Krylov--Safonov conjecture stated
+in Silvestre's survey \cite[Conjecture~8.2]{Silvestre}.
+Our conclusion here concerns the standard a priori classical class:
+locally continuous first derivatives in $(t,x)$ and second derivatives
+in $v$, or the corresponding continuity and uniform absolute
+second-difference integrability needed in the proof. Bounded source
+and solution norms are essential norms. Exterior receiving values
+are handled by clipping and velocity cutoffs as in the original chain.
+
+\paragraph{What the near-local proof already supplies.}
+For each $d,\lambda,\Lambda$ the original estimate holds above some
+$\bar s<1$, with no smallness assumption on $\Lambda/\lambda$
+\cite{NLB,NTC}. Its compactness argument selects a normalized H\"older
+pair and passes to an ancient limit. As $\sigma\uparrow2$, the limiting
+equation is local and a local Pucci Liouville theorem applies.
+At a fixed $\sigma<2$, the intermediate jump tails survive.
+The limiting equation remains nonlocal. Increasing the number of
+perturbative extensions does not supply its missing rigidity theorem.
+
+\paragraph{A nonperturbative class at every order.}
+Fix a measurable partition $I_1,\ldots,I_N$ of $(0,\infty)$ and allow
+\begin{equation}\label{np:radial-template}
+ k(t,x,v,r\theta)=a_j(t,x,v,\theta)\quad(r\in I_j),\qquad
+ \lambda\leq a_j\leq\Lambda,\qquad a_j(z,\theta)=a_j(z,-\theta).
+\end{equation}
+No regularity or small oscillation is assumed in the base variables
+or direction. The sets $I_j$ need not be intervals.
+For $N=1$, the coefficient is independent of jump radius and otherwise
+arbitrary. The theorem below proves \eqref{np:target} for this class at
+every fixed order, with the additional dependence on $N$.
+The number of radial fields is a structural restriction, not a
+perturbation size.
+
+\begin{center}\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{.37\textwidth}>{\raggedright\arraybackslash}p{.53\textwidth}}
+\toprule
+Kernel regime & Status in the present chain\\
+\midrule
+Arbitrary original kernel, $s$ close to one
+& Established near-local estimate, arbitrary contrast.\\[3pt]
+Arbitrary base and angular dependence, no radial dependence
+& All fixed $s\in(0,1)$; deduction proved below.\\[3pt]
+At most $N$ radial coefficient fields
+& All fixed $s\in(0,1)$; constants may depend on $N$.\\[3pt]
+Arbitrary measurable radial dependence at a lower order
+& Unresolved; projected occupation or suitable relative mixing would suffice.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Why the available all-order literature does not settle the target}
+The distinction between two symmetries is essential:
+\[
+K(v,v+w)=K(v,v-w)
+\quad\hbox{and}\quad
+K(v,v')=K(v',v)
+\]
+are different conditions. The first is the original increment symmetry.
+The second is exchange symmetry and supplies a variational structure.
+Imbert--Silvestre's H\"older theorem \cite[Theorem~1.5]{IS} assumes,
+in addition to ellipticity/coercivity, a bounded transpose cancellation,
+and a further first-moment cancellation when $s\geq1/2$.
+Those assumptions need not follow from increment symmetry.
+
+For a direct diagnostic, let $\lambda<\Lambda$, choose
+$c\in(\lambda,\Lambda)$ and a fixed small $\varepsilon>0$, and set
+\[
+a_n(v)=c+\varepsilon\cos(nv_1),\qquad
+K_n(v,v+w)=a_n(v)|w|^{-d-\sigma}.
+\]
+These are smooth kernels with fixed ellipticity and the required
+increment symmetry. At $v=0$, however,
+\[
+\begin{split}
+\int_{|w|<R}[K_n(0,w)-K_n(w,0)]\,dw
+&=\varepsilon n^\sigma
+ \int_{|y|<nR}(1-\cos y_1)|y|^{-d-\sigma}\,dy\\
+&\asymp \varepsilon n^\sigma.
+\end{split}
+\]
+The last integral tends to a finite strictly positive constant.
+Thus no structural transpose-cancellation bound follows. This is
+not a counterexample to H\"older continuity. It explains why the
+existing variational theorem cannot be cited as a proof of the
+full target. It also shows that even the scalar $N=1$ subclass
+treated below reaches beyond that immediate citation.
+
+There is an available nonperturbative benchmark: if
+$k=k(t,x,w)$ is independent of the base velocity and even in $w$,
+then exchange symmetry holds. The theorem in \cite{IS} applies for
+every fixed $s$, with arbitrary measurable dependence on $(t,x)$.
+The new deduction below instead permits arbitrary base-velocity
+dependence and imposes a condition on radial variation.
+
+Finally, an unqualified strong Harnack inequality is not an appropriate
+intermediate goal. Kassmann--Weidner \cite[Theorem~1.1]{KW} construct
+bounded stationary solutions of the constant isotropic fractional
+kinetic equation whose ratios at two interior points diverge.
+That result does not contradict the desired H\"older estimate.
+We use critical-density growth, weak Harnack, and oscillation
+reduction, retaining the nonlocal receiving values and tails.
+
+
+\section{Entropy for finitely many radial coefficient fields}
+\label{np:entropy-section}
+
+The entropy mechanism in the repository's scalar and angular notes
+\cite{SE,AE} gives a useful nonperturbative subclass.  Its constant counts
+independent coefficient fields in the radial variable; it does not measure
+how close those fields are to a fixed kernel.  We record the argument,
+including the posterior estimate that permits arbitrary angular dependence.
+
+\begin{proposition}[Uniform entropy for a finite radial partition]
+\label{prop:np-entropy}
+Fix $0<\sigma<2$, $0<\lambda\leq\Lambda$, and a measurable partition
+$I_1,\ldots,I_N$ of $(0,\infty)$, modulo sets of radial measure zero.
+Let $z=(x,v)\in\R^{2d}$ and suppose
+\[
+ K(t,z,w)=|w|^{-d-\sigma}
+ \sum_{j=1}^N\one_{I_j}(|w|)a_j(t,z,w/|w|),
+ \qquad \lambda\leq a_j\leq\Lambda,
+ \qquad a_j(t,z,\theta)=a_j(t,z,-\theta).
+\]
+The coefficient fields are merely measurable.  Every existing narrowly
+continuous weak probability solution of the forward equation associated
+with $v\cdot\nabla_x+L_K$, on all of phase space and with arbitrary initial
+probability, has a spacetime density $\rho$ satisfying
+\begin{equation}
+ \int_0^T\int_{\R^{2d}}(1+\rho)\log(1+\rho)\,dz\,dt
+ \leq C(d,\sigma,\lambda,\Lambda)(1+NT).
+ \label{np:entropy-bound}
+\end{equation}
+The constant is independent of the partition, its radii, the regularity
+of the coefficients, and the initial probability.  This proposition is
+an estimate for existing laws; it contains no existence assertion.
+\end{proposition}
+
+The case $N=1$ is the angular entropy statement AE5 in \cite{AE}.
+The finite-partition conclusion below uses the same proof with positive
+radial restrictions; no smallness assumption is introduced.
+
+\paragraph{The auxiliary smoothing.}
+Write $\nu(dw)=|w|^{-d-\sigma}\,dw$ and
+$L_rw=(-rw,w)$.  Let $A_r$ be the symmetric translation-invariant generator
+with increments $L_rw$ and intensity $\nu$; its symbol is
+$-\psi_r(\xi,\eta)=-c_{d,\sigma}|\eta-r\xi|^\sigma$.
+Put $c=\lambda/2$ and, for every $h>0$, define the convolution operator
+$S_h$ by
+\begin{equation}
+ \widehat S_h=e^{-\Phi_h},\qquad
+ \Phi_h=c\int_0^h(1-r/h)\psi_r\,dr,
+ \qquad
+ M_h=\frac ch\int_0^h A_r\,dr,
+ \qquad B_h=\frac c{h^2}\int_0^h rA_r\,dr.
+ \label{np:smoothing}
+\end{equation}
+These are positive mixtures of symmetric L\'evy generators, and
+$\partial_hS_h=B_hS_h$.  Their L\'evy measures satisfy
+$\nu_{B_h}\leq\nu_{M_h}$.  The density $g_h$ of $S_h$ is smooth and
+strictly positive, with integrable derivatives and
+\begin{equation}
+ \|g_h\|_\infty\leq C h^{-\kappa},
+ \qquad \kappa=d(1+2/\sigma).
+ \label{np:smoothing-size}
+\end{equation}
+For completeness, the exponent dominates
+$ch(|\eta|^\sigma+h^\sigma|\xi|^\sigma)$ up to structural constants,
+which gives smoothness and the supremum bound by Fourier inversion and
+kinetic scaling.  Splitting into bounded and large jumps gives a Schwartz
+density convolved with a probability law, proving the derivative $L^1$
+bounds.  Strict positivity also follows by extracting a constant kinetic
+stable law, as in the next paragraph.
+
+An additional property of this particular smoother is
+\begin{equation}
+ \frac{g_h(z+(0,u))}{g_h(z)}
+ \leq \exp(C|u|h^{-1/\sigma}).
+ \label{np:density-ratio}
+\end{equation}
+Indeed, $\Phi_h$ contains the exponent
+$(c/2)\int_0^{h/2}\psi_r\,dr$, with a nonnegative remaining L\'evy
+exponent.  The extracted law is a reflected constant kinetic stable law.
+The logarithmic gradient bound in \cite[Theorem~1.1 and Remark~1.3]{HZ}
+gives $|\nabla_v k_h|\leq Ch^{-1/\sigma}k_h$ for its density.
+Convolution with the remaining probability preserves this inequality;
+integration along a vertical segment proves \eqref{np:density-ratio}.
+The same bound holds for $p_h=S_h\mu$ for every probability prior $\mu$.
+Only the constant reference law is used from \cite{HZ}.
+
+\paragraph{A posterior energy estimate.}
+For a symmetric jump generator $J$, define
+\[
+ F_J(p,b)=\iint p(z)|b(z+\ell)-b(z)|^2\,\nu_J(d\ell)\,dz,
+\]
+and define the directional minimum-weight energy
+\[
+ N_\theta(p,b)=\int_0^\infty\int
+ \min\{p(z),p(z+(0,r\theta))\}
+ |b(z+(0,r\theta))-b(z)|^2\,dz\,\frac{dr}{r^{1+\sigma}}.
+\]
+Let $m\leq a\leq M$, where $0\leq m\leq M$, and set
+\[
+ p_h=S_h\mu,\qquad Q_h=S_h(a\mu),\qquad
+ b_h=Q_h/p_h,\qquad R_h=\int p_hb_h^2.
+\]
+Then
+\begin{equation}
+ \int_0^1 N_\theta(p_h,b_h)\,dh
+ \leq C(d,\sigma,c)(M^2-m^2),
+ \quad\hbox{uniformly in }\theta.
+ \label{np:posterior-bound}
+\end{equation}
+Here and below the label $a$ is fixed while the auxiliary scale changes.
+We give the proof because this is the step that replaces a finite angular
+partition.
+
+Both $p_h$ and $Q_h$ evolve by $B_h$.  The variance identity is
+\begin{equation}
+ -\partial_h R_h=F_{B_h}(p_h,b_h),\qquad
+ m^2\leq R_h\leq M^2.
+ \label{np:variance}
+\end{equation}
+For the inequality integrated over $h$, it suffices to replace $R_h$ by
+$\int Q_h^2/(p_h+\delta)$, differentiate, and let $\delta\downarrow0$.
+The differentiated dissipation has weight $p_h+\delta$ and label
+$Q_h/(p_h+\delta)$.  Endpoint dominated convergence and Fatou's lemma
+justify the limit without a positive lower bound for $p_h$.
+
+First consider $r\leq h^{1/\sigma}$.  Average the two-edge path
+$r\theta=q+(r\theta-q)$ over $q\in B(r\theta/2,r/8)$, using
+\[
+ \min(p_0,p_2)|b_2-b_0|^2
+ \leq 2p_0|b_1-b_0|^2+2p_2|b_2-b_1|^2.
+\]
+After integrating the initial point and reversing the second edge, both
+increments have length between $3r/8$ and $5r/8$.
+Their integrated densities are bounded by
+$C\int_{8|q|/5}^{8|q|/3}r^{-d-1-\sigma}dr
+\leq C|q|^{-d-\sigma}$.
+Thus the short directional energy is bounded by an ordinary isotropic
+vertical energy restricted to $|q|\leq h^{1/\sigma}$.
+On these increments, \eqref{np:density-ratio} bounds $p_h(z)$ by a constant
+times the endpoint minimum.  Denote the resulting unrestricted isotropic
+minimum-weight energy by $N_0(p_h,b_h)$.  The identity
+\[
+ L_0w=L_r(2w)+L_{2r}(-w),\qquad h/4\leq r\leq h/2,
+\]
+and the same two-edge inequality give
+$N_0\leq2^{\sigma+1}F_{A_r}+2F_{A_{2r}}$.
+Averaging in $r$ yields $N_0\leq Cc^{-1}F_{B_h}$.
+Consequently the short-jump contribution to
+\eqref{np:posterior-bound} is bounded by \eqref{np:variance}.
+
+For long jumps we use a different comparison.  If $q$ is an independent
+noise density and $\widetilde p=q*p$,
+$\widetilde b=q*(pb)/\widetilde p$, then
+\begin{equation}
+ \alpha_q(u)D_u(p,b)
+ \leq4\left(\int pb^2-\int\widetilde p\widetilde b^2\right),
+ \label{np:common-observation}
+\end{equation}
+where
+\[
+ \alpha_q(u)=\int\min\{q(w),q(w-u)\}\,dw,
+ \quad
+ D_u(p,b)=\int\min\{p(z),p(z+u)\}|b(z+u)-b(z)|^2\,dz.
+\]
+To prove it, insert the common observation value
+$\widetilde b(z+w)$ between $b(z)$ and $b(z+u)$ and multiply the squared
+triangle inequality by
+$\min(p(z),p(z+u))\min(q(w),q(w-u))$.
+The first term integrates to at most twice the variance loss; the change
+$z'=z+u$, $w'=w-u$ gives the same bound for the second.  This uses the
+identity
+$\iint p(z)q(w)|b(z)-\widetilde b(z+w)|^2
+=\int pb^2-\int\widetilde p\widetilde b^2$.
+
+For $\ell>h$, the difference $\Phi_\ell-\Phi_h$ has nonnegative shear
+weights $cr(1/h-1/\ell)$ on $(0,h)$ and $c(1-r/\ell)$ on $(h,\ell)$.
+Hence $S_\ell=S_h*Q_{h,\ell}$.  If $\ell\geq4h$, the transition exponent
+contains $(c/2)\int_{\ell/4}^{\ell/2}\psi_r\,dr$.
+After kinetic scaling, the extracted density is one fixed strictly
+positive continuous density.  Positivity on a compact ball therefore gives
+\begin{equation}
+ \inf_{|u|\leq D\ell^{1/\sigma}}
+ \alpha_{Q_{h,\ell}}((0,u))\geq c_D>0.
+ \label{np:transition-overlap}
+\end{equation}
+Convolving with the remaining noise cannot decrease overlap, since
+$\min(\int f\,d\pi,\int g\,d\pi)\geq\int\min(f,g)\,d\pi$.
+
+On $2^kh^{1/\sigma}\leq r<2^{k+1}h^{1/\sigma}$ choose
+$\ell_k=4\,2^{k\sigma}h$.  Equations
+\eqref{np:common-observation}--\eqref{np:transition-overlap} and radial
+integration yield
+\[
+ N_\theta^{\rm long}(p_h,b_h)
+ \leq\frac Ch\sum_{k\geq0}2^{-k\sigma}
+       (R_h-R_{4\,2^{k\sigma}h}).
+\]
+For any $A\geq1$, changing variables gives the exact telescoping identity
+\[
+ \int_\varepsilon^1(R_h-R_{Ah})\frac{dh}{h}
+ =\int_\varepsilon^{A\varepsilon}R_h\frac{dh}{h}
+  -\int_1^A R_h\frac{dh}{h}
+ \leq(M^2-m^2)\log A.
+\]
+The differences are nonnegative.  Monotone convergence and Tonelli,
+followed by
+$\sum_{k\geq0}2^{-k\sigma}(\log4+k\sigma\log2)<\infty$,
+prove the long-jump bound and hence \eqref{np:posterior-bound}.
+Auxiliary scales greater than one are permitted in
+\eqref{np:smoothing}; no limiting value of $R_h$ is needed.
+
+\paragraph{The physical entropy estimate.}
+Let $A_{j,\theta}$ be the symmetric vertical generator
+\[
+ A_{j,\theta}\varphi(z)=\frac12\int_{I_j}
+ [\varphi(z+(0,r\theta))+\varphi(z-(0,r\theta))-2\varphi(z)]
+ \frac{dr}{r^{1+\sigma}}.
+\]
+Then $\sum_j\int_{\mathbb S^{d-1}}A_{j,\theta}\,d\theta=A_0$.
+For the law $\mu_t$ in the proposition, set
+\[
+ p_h=S_h\mu_t,\qquad Q_{j,\theta,h}=S_h[(a_j-c)\mu_t],
+ \qquad b_{j,\theta,h}=Q_{j,\theta,h}/p_h\in[m,M],
+\]
+with $m=\lambda/2$, $M=\Lambda-\lambda/2$.
+The Fourier identity
+$\xi\cdot\partial_\eta\Phi_h=c\psi_0-(c/h)\int_0^h\psi_r\,dr$
+gives the exact positive commutator
+\begin{equation}
+ \T p_h=\sum_j\int_{\mathbb S^{d-1}}
+        A_{j,\theta}Q_{j,\theta,h}\,d\theta+M_hp_h.
+ \label{np:flowed-equation}
+\end{equation}
+
+Write $\Psi(p)=(1+p)\log(1+p)$, $\mathscr H(p)=\int\Psi(p)$, and
+\[
+ E_J(p)=\frac12\iint[p(z+\ell)-p(z)]
+ [\log(1+p(z+\ell))-\log(1+p(z))]\,\nu_J(d\ell)\,dz.
+\]
+For $b,b'\geq m$ the elementary pair inequality is
+\[
+ (b'p'-bp)\log\frac{1+p'}{1+p}
+ \geq\frac m2(p'-p)\log\frac{1+p'}{1+p}
+       -\frac{\min(p,p')}{2m}|b'-b|^2.
+\]
+For example, when $p'\geq p$, expand
+$b'p'-bp=b'(p'-p)+(b'-b)p$ and use Young's inequality together with
+$p^2\log((1+p')/(1+p))/(p'-p)\leq p$.
+Pairing \eqref{np:flowed-equation} with $\Psi'(p_h)$ therefore gives
+\begin{equation}
+ \partial_t\mathscr H(p_h)+\frac m2E_{A_0}(p_h)+E_{M_h}(p_h)
+ \leq\frac1{4m}\sum_j\int_{\mathbb S^{d-1}}
+       N_{j,\theta}(p_h,b_{j,\theta,h})\,d\theta,
+ \label{np:physical-entropy}
+\end{equation}
+where $N_{j,\theta}$ is $N_\theta$ with $r$ restricted to $I_j$.
+Positivity gives $N_{j,\theta}\leq N_\theta$.
+For each fixed $t,j,\theta$, \eqref{np:posterior-bound} applies to the
+single label $a_j(t,\cdot,\theta)-c$.  Thus the right side integrated over
+$0<h<1$ and the sphere is at most $CN$, uniformly in $t$.
+
+All pairings are justified at fixed positive $h$ without angular
+regularity: $\|D_v^kQ_{j,\theta,h}\|_1\leq M\|D_v^kg_h\|_1$ for
+$k=0,1,2$, uniformly in $j,\theta$.  Small radial jumps use the second
+$L^1$ derivative; large ones use mass.  Entropy pairings use the first
+$L^1$ derivative and the bounded derivative of $\log(1+p_h)$.
+These give an integrable $O(r^2)$ bound near zero and an integrable radial
+tail, so Fubini over the finite sphere is legitimate.  The weak commutator
+is obtained using compact kinetic cutoffs as in \cite{SE}.
+Its right side is $L^1$; following the measure-preserving transport
+characteristics supplies the entropy chain rule without assuming a first
+velocity moment.
+
+Finally $-\partial_h\mathscr H(p_h)=E_{B_h}(p_h)\leq E_{M_h}(p_h)$.
+Integrating \eqref{np:physical-entropy} over
+$(t,h)\in(0,T)\times(\varepsilon,1)$, and dropping the nonnegative
+terminal entropy, gives
+\[
+ \int_0^T\mathscr H(p_\varepsilon(t))\,dt
+ \leq\int_\varepsilon^1\mathscr H(p_h(0))\,dh
+      +\int_0^T\mathscr H(p_1(t))\,dt+CNT.
+\]
+For a probability density bounded by $B$,
+$\mathscr H(p)\leq1+\log(1+B)$.
+Equation \eqref{np:smoothing-size} bounds the initial term by an integrable
+multiple of $1+\log(1/h)$ and bounds the scale-one term by $CT$.
+The kernels $g_\varepsilon$ form an approximate identity.
+Convex lower semicontinuity of the superlinear entropy under weak
+convergence now proves absolute continuity of $dt\,\mu_t$ and
+\eqref{np:entropy-bound}.
+
+The restriction to finitely many radial fields enters exactly in the
+sum of their bounded variance costs.  Arbitrarily many independently
+varying radial fields cannot be covered with a uniform constant by this
+argument.
+
+\section{The exact route from projected occupation to the original estimate}
+\label{np:projected}
+
+The original problem does not require a bound for the density of the
+entire phase-space process. A weaker estimate, involving only physical
+time and position, already suffices. This distinction is essential:
+the stronger estimate is false for the full kernel class, as discussed
+below.
+
+In this section we use the unnormalized jump measure
+$k(z,w)|w|^{-d-\sigma}\,dw$, where $\sigma=2s$.
+Inserting the factor $2-\sigma$ simply replaces the two ellipticity
+constants by $(2-\sigma)\lambda$ and $(2-\sigma)\Lambda$ in the
+probabilistic formulas at the fixed order under consideration.
+For each $\varepsilon>0$, consider the class
+\begin{equation}\label{np:finite-perturbation}
+ k_\varepsilon(z,w)=\lambda\quad (|w|<\varepsilon),\qquad
+ \lambda\le k_\varepsilon(z,w)\le\Lambda\quad(|w|\ge\varepsilon),
+ \qquad k_\varepsilon(z,w)=k_\varepsilon(z,-w).
+\end{equation}
+The coefficient above $\varepsilon$ may be merely measurable in every
+variable.
+
+These processes have an explicit construction. Between the finitely
+many proposals with $|w|\ge\varepsilon$, run the additive symmetric
+small-jump L\'evy process with intensity
+$\lambda\one_{\{|w|<\varepsilon\}}|w|^{-d-\sigma}\,dw$.
+At a proposal from the dominating intensity
+$\Lambda\one_{\{|w|\ge\varepsilon\}}|w|^{-d-\sigma}\,dw$, accept the jump
+with probability $k_\varepsilon/\Lambda$. Set
+$X_t=X_0+\int_0^tV_r\,dr$. Independent increments and restart of the
+proposal procedure give a time-inhomogeneous strong Markov evolution,
+even for a measurable acceptance function. Centered evenness removes
+the finite-annulus compensation drift. The same construction works
+for backward characteristics, with decreasing physical time and
+spatial drift $-V$.
+
+\begin{proposition}[The projected occupation criterion]\label{prop:np-growth}
+Fix $d,\sigma,\lambda,\Lambda$. Suppose there is a nondecreasing function
+$\Omega(q)\to0$ as $q\downarrow0$ with the following property.
+For every process in \eqref{np:finite-perturbation}, every allowed
+central deterministic starting point, and every Borel set $B$ in a
+normalized time-position box,
+\begin{equation}\label{np:po}
+ \E\int_0^{\vartheta\wedge\tau}
+       \one_B(t,X_t)\,dt\le\Omega(|B|),
+ \qquad 0<\vartheta\le1.
+\end{equation}
+Here $\tau$ is the exit time from the associated position-velocity
+box. The same bound is required in the backward-characteristic
+convention. The modulus is independent of $\varepsilon$ and of all
+measurable coefficients.
+
+Then the original classical interior H\"older estimate holds at this
+order, with constants depending only on the displayed structural
+parameters and the modulus $\Omega$.
+
+More generally, the same growth, weak Harnack, and oscillation argument
+applies to a structured kernel family whenever its required minimizing
+selectors and small-jump approximations admit the same uniform
+projected occupation bound. No power-law modulus is required.
+\end{proposition}
+
+This is the conditional completion proved in the repository
+\cite[CB7]{CB}, together with the nonlocal oscillation iteration
+\cite[NB2]{NB}. We recall the decisive implication, because it identifies
+a substantially smaller analytic problem than a full heat-kernel
+theorem.
+
+\subsection{Landing in a large velocity fiber}
+
+Let $U=B_R$ and $W=B_L$, stop at exit $\tau_D$ from $W\times U$, and
+let $G\subset[0,T]\times W\times U$ be a Borel target. Define its good
+projection by
+\[
+ A=\{(t,x):|G_{t,x}|\ge |U|/2\},
+ \qquad G_{t,x}=\{v:(t,x,v)\in G\}.
+\]
+Fubini gives
+\begin{equation}\label{np:bad-projection}
+ |([0,T]\times W)\setminus A|
+ \le \frac{2}{|U|}
+       |([0,T]\times W\times U)\setminus G|.
+\end{equation}
+Before exit and the first hit of $G$, a point with $(t,X_t)\in A$ has
+a jump rate into the good fiber of at least
+\begin{equation}\label{np:landing-rate}
+ q=\lambda 2^{-d-\sigma-1}|B_1|R^{-\sigma}.
+\end{equation}
+Indeed, the current and target velocities lie in $B_R$, their separation
+is at most $2R$, and the target fiber has volume at least $|B_R|/2$.
+
+Let $p_G=\Prob(T_G<T\wedge\tau_D)$, and suppose
+$\Prob(\tau_D\le T)\le\epsilon_D$. Compensate the count of jumps landing
+in $G$, stopped at the first hit. At most one such landing is counted,
+whereas the expected time in $A$ before the stop is at least
+\[
+ T(1-\epsilon_D-p_G)
+ -\E\int_0^{T\wedge\tau_D}\one_{A^c}(t,X_t)\,dt.
+\]
+Consequently,
+\begin{equation}\label{np:projected-hitting}
+ p_G\ge
+ \frac{qT}{1+qT}
+ \left(1-\epsilon_D-\frac{\Omega(|A^c|)}{T}\right).
+\end{equation}
+One first compensates jump counts with increments bounded away from
+zero, then passes by monotone convergence. Thus no upper bound on the
+landing intensity near the current velocity is required. A jump landing
+inside $G$ is not a velocity-exit jump. This is the precise implication
+established in \cite[PH1]{PH}.
+
+Short-time confinement uses only the stable upper bound:
+\[
+ \Prob\left(\sup_{t\le T}|V_t-V_0|\ge R/2\right)
+ \le C(d,\sigma)\Lambda T R^{-\sigma}.
+\]
+Split jumps at $R/4$, bound the large-jump count, and use the
+$L^2$ maximal inequality for the smaller compensated jumps.
+With $L=R^{1+\sigma}$ and $T=\theta R^\sigma$, a sufficiently small
+structural $\theta$ makes $\epsilon_D\le1/4$ and prevents spatial exit
+on the velocity-confinement event. If $G$ is sufficiently full,
+\eqref{np:bad-projection} and \eqref{np:po} then make
+$\Omega(|A^c|)\le T/4$. Formula \eqref{np:projected-hitting} gives a
+strictly positive structural hitting probability.
+
+The scaling of the projected estimate is
+\begin{equation}\label{np:projected-scaling}
+ \E\int\one_B(t,X_t)\,dt
+ \le r^\sigma\,
+ \Omega\left(\frac{|B|}{r^{\,\sigma+d(1+\sigma)}}\right).
+\end{equation}
+There is no factor $r^d$ from velocity volume in the denominator.
+The source is measured in $(t,x)$.
+
+\subsection{What is already available after the hitting step}
+
+Open-box accessibility is also available for the entire centered-even
+class. The construction in \cite[CB2]{CB} prescribes finitely many
+large-jump time and mark windows along a controlled kinetic path.
+A change of measure acts only on this finite-rate part. Under the
+changed measure, the desired jump pattern has a fixed positive
+probability; the smaller compensated jumps have quadratic maximal
+bound $C\Lambda T a^{2-\sigma}$ when their cutoff is $a$.
+Choose $a$ sufficiently small, then transfer the event back using the
+finite-activity likelihood. No regularity of the coefficient is used.
+
+This open-set statement does not hit arbitrary nearly full measurable
+sets by itself. Equation \eqref{np:projected-hitting} supplies that
+missing step. The geometric stack and level-set argument then gives
+half-measure growth and weak Harnack for nonnegative classical
+supersolutions; applying it to the two signs gives one-scale
+oscillation reduction. The nonlocal iteration keeps the receiving
+tails explicitly and converts this contraction into a positive
+H\"older exponent \cite{CB,NB}.
+
+There is a useful economy in the classical interface. One first clips
+the exterior values to the essential global bound and uses
+$g=1\pm u+H(t+1)\ge0$ on the whole receiving strip. A smooth velocity
+cutoff, equal to one on every comparison region, puts all nonconstant
+receiving data inside the classical region. The extremal inequality
+then extends from almost every base point to every required point by
+continuity. Replacing a minimizing kernel by $\lambda$ below
+$\varepsilon$ changes the operator by at most
+\[
+ C(d,\sigma)(\Lambda-\lambda)
+ \|D_v^2g\|_{\infty}\varepsilon^{2-\sigma}
+\]
+on a slightly smaller compact region; the appropriate cutoff function
+is understood in this display. This error tends to zero for the
+individual classical function before a uniform estimate is asserted.
+All velocity exits retain their actual nonnegative receiving payoff.
+Neither a general measurable-kernel existence theorem nor a common
+two-sided smooth approximation of an arbitrary viscosity solution is
+needed for this route to the original classical target.
+
+
+\section{A nonperturbative theorem at every order}
+\label{np:closure-section}
+
+The entropy estimate has a consequence for the original backward
+regularity problem.  The useful intermediate class permits arbitrary
+measurable dependence on every base variable and every jump direction.
+Its restriction concerns how many coefficient fields are needed to
+describe the jump radii.
+
+\begin{theorem}[All orders with finitely many radial coefficient fields]
+\label{np:finite-radial}
+Fix $d\geq1$, $\sigma=2s\in(0,2)$, $0<\lambda\leq\Lambda$, and
+$N\in\mathbb N$.  Let $I_1,\ldots,I_N$ be a measurable partition of
+$(0,\infty)$.  Suppose
+\begin{equation}\label{np:radial-class}
+ K(t,x,v,v+r\theta)
+ =a_j(t,x,v,\theta)r^{-d-\sigma}
+ \quad\text{if }r\in I_j,
+ \qquad
+ \lambda\leq a_j\leq\Lambda,
+ \quad a_j(z,\theta)=a_j(z,-\theta).
+\end{equation}
+The coefficients are otherwise arbitrary measurable functions.  In
+particular, their dependence on the base velocity need not have any
+continuity or small oscillation.
+
+Set
+\[
+ D=[0,1]\times B_1\times\R^d,
+ \qquad Q=(0,1]\times B_1\times B_1.
+\]
+Let $f$ be bounded on $D$, locally $C^1$ in $(t,x)$ and $C^2$ in $v$
+in the equation region, with the corresponding derivatives continuous
+on compact interior sets.  If
+\[
+ \T f=\PV\int_{\R^d}[f(t,x,v+w)-f(t,x,v)]
+          K(t,x,v,v+w)\,dw+h
+ \quad\text{in }Q,
+\]
+then some $\alpha\in(0,1)$ and $C<\infty$, depending only on
+$d,s,\lambda,\Lambda,N$, satisfy
+\begin{equation}\label{np:exact-estimate}
+ \|f\|_{C^\alpha((1/2,1)\times B_{1/2}\times B_{1/2})}
+ \leq C\bigl(\|f\|_{L^\infty(D)}+\|h\|_{L^\infty(Q)}\bigr).
+\end{equation}
+The norm on the left is the ordinary Euclidean H\"older norm.  The
+constants are independent of the partition, the locations of its radial
+sets, and the coefficient oscillation.  The sets $I_j$ need not be
+intervals or finite unions of intervals.
+\end{theorem}
+
+The case $N=1$ allows the complete angular class
+$a(t,x,v,\theta)|w|^{-d-\sigma}$, with no restriction on the ellipticity
+ratio.  In dimension one, evenness reduces this case to a scalar
+coefficient multiplying the symmetric stable velocity generator.  The
+theorem makes no claim that its constants remain bounded as
+$N\to\infty$ or $s\downarrow0$.
+
+\subsection{Extremal selection within a radial partition}
+
+For a fixed partition $\Pi=\{I_j\}_{j=1}^N$, write
+\[
+ \delta_w^2G(z)=G(t,x,v+w)+G(t,x,v-w)-2G(t,x,v),
+ \qquad
+ J_{j,\theta}G(z)=\frac12\int_{I_j}
+          \delta_{r\theta}^2G(z)\,\frac{dr}{r^{1+\sigma}}.
+\]
+Define the partition extremals by
+\begin{align}
+ \mathcal M^-_\Pi G
+ &=\int_{\mathbb S^{d-1}}\sum_{j=1}^N
+       \bigl[\lambda(J_{j,\theta}G)^+
+                    -\Lambda(J_{j,\theta}G)^-\bigr]\,d\theta,
+       \label{np:partition-min}\\
+ \mathcal M^+_\Pi G
+ &=\int_{\mathbb S^{d-1}}\sum_{j=1}^N
+       \bigl[\Lambda(J_{j,\theta}G)^+
+                    -\lambda(J_{j,\theta}G)^-\bigr]\,d\theta.
+       \label{np:partition-max}
+\end{align}
+These are exactly the infimum and supremum of the operators in
+\eqref{np:radial-class}, at the specified base point and function.  The
+minimizer is the measurable even coefficient
+\begin{equation}\label{np:partition-selector}
+ a_j^-(z,\theta)=
+ \begin{cases}
+ \lambda,&J_{j,\theta}G(z)\geq0,\\
+ \Lambda,&J_{j,\theta}G(z)<0.
+ \end{cases}
+\end{equation}
+The maximum is obtained by reversing $\lambda$ and $\Lambda$.
+
+If $G$ has compact receiving-velocity support and is classical on a
+neighborhood of that support, then $\mathcal M^\pm_\Pi G$ are continuous
+on compact base regions.  Indeed their integrands are dominated by
+$C\min(|w|^2,1)|w|^{-d-\sigma}$, and the positive and negative part
+maps are Lipschitz.  Dominated convergence applies without any
+regularity of the original coefficient.
+
+\subsection{Proof of Theorem~\ref{np:finite-radial}}
+
+We establish the one-scale growth estimate required by
+Proposition~\ref{prop:np-growth}, including its approximation interface.
+The subsequent covering and tail iteration are the ones in
+\cite{CB,NB}.
+
+First clip the receiving values of $f$ to its essential bound.  Interior
+continuity leaves the solution and its derivatives unchanged in the
+equation region.  Fubini's theorem shows that the collision equation
+continues to hold at almost every base point, with the same essential
+source bound.  Normalize the amplitude, and consider either of the
+nonnegative functions
+\[
+ g=1\pm u+H(t+1),\qquad H=\|h_u\|_\infty,
+\]
+on a normalized time interval $[-1,0]$.  Then
+$\T g-L_ag\geq0$ almost everywhere.  All velocity, position, and time
+comparison regions are fixed compact subsets of the equation region.
+Choose a smooth velocity cutoff $0\leq\chi\leq1$, equal to one on a
+neighborhood of these regions and supported strictly inside the original
+velocity equation ball.  Set $G=\chi g$.  At comparison base points,
+\[
+ \T G=\T g,
+ \qquad L_aG\leq L_ag,
+ \qquad \T G\geq\mathcal M^-_\Pi G
+       \quad\text{almost everywhere}.
+\]
+The collision inequality follows from the nonnegativity of $g$ at every
+receiving velocity.  The continuity just proved, together with that of
+$\T G$, upgrades the last inequality to every comparison base point.
+
+Select $a_j^-$ by \eqref{np:partition-selector}.  For $\varepsilon>0$
+replace its kernel below the radius $\varepsilon$ by the constant
+coefficient $\lambda$:
+\begin{equation}\label{np:finite-proposal}
+ k_\varepsilon(z,w)=
+ \begin{cases}
+ \lambda,&|w|<\varepsilon,\\
+ a_j^-(z,w/|w|),&|w|\in I_j\cap[\varepsilon,\infty).
+ \end{cases}
+\end{equation}
+On a fixed compact comparison region and for sufficiently small
+$\varepsilon$,
+\begin{equation}\label{np:small-jump-error}
+ \bigl|L_{k_\varepsilon}G-\mathcal M^-_\Pi G\bigr|
+ \leq C(d,\sigma)(\Lambda-\lambda)
+       \|D_v^2G\|_{L^\infty(K')}
+       \varepsilon^{2-\sigma}
+ =:e_\varepsilon\longrightarrow0.
+\end{equation}
+Only an absolute error is asserted here.  The sign of a radial aggregate
+$J_{j,\theta}G$ need not be the sign of every individual second
+difference inside $I_j$.  The enlarged compact set $K'$ contains the
+small-increment receivers.  Its derivative bound belongs to the
+individual solution and is used only to send $\varepsilon$ to zero.
+
+The kernel \eqref{np:finite-proposal} has an explicit strong Markov
+construction.  Use additive symmetric velocity noise with L\'evy measure
+$\lambda\one_{|w|<\varepsilon}|w|^{-d-\sigma}dw$.  Independently propose
+marks $|w|\geq\varepsilon$ at rate
+$\Lambda|w|^{-d-\sigma}dw$, accepting a proposed mark with probability
+$k_\varepsilon(z,w)/\Lambda$.  There are finitely many proposals on
+each bounded time interval.  Between proposals set $dX=\pm V\,dt$.
+This recursive construction works for measurable selectors, has the
+required compensator and conditional restart, and has no added velocity
+drift because the kernel is even.  Stable upper bounds give nonexplosion.
+It also supplies the stopped classical Dynkin comparison used in the
+growth estimate; see the construction in \cite{CB}.
+
+Importantly, \eqref{np:finite-proposal} still has finite radial
+complexity: its partition is
+\[
+ (0,\varepsilon),\quad I_1\cap[\varepsilon,\infty),\ldots,
+ I_N\cap[\varepsilon,\infty).
+\]
+Proposition~\ref{prop:np-entropy} therefore applies to its actual forward
+laws, with a bound independent of $\varepsilon$.  One may simply count
+$N+1$ pieces.  More precisely, the additional small-radius coefficient
+is constant, so its posterior coefficient energy is zero; the number
+of variable coefficient labels remains $N$.
+
+For clarity, the conversion to projected occupation is elementary.  Let
+$\tau$ be exit from the normalized position and velocity balls, and let
+$B$ be a measurable set in the normalized time-position box.  If $\rho$
+is the full forward occupation density, then for $\vartheta\leq1$,
+\[
+ \E\int_0^{\vartheta\wedge\tau}\one_B(r,X_r)\,dr
+ \leq\int_{(r,x)\in B,\,v\in B_1}\rho(r,x,v)\,dr\,dx\,dv
+ \leq A|B_1||B|+\frac{C_N}{\log(1+A)}
+ \quad(A>0).
+\]
+Taking the infimum over $A$ gives a structural modulus tending to zero
+with $|B|$, uniformly in $\varepsilon$.  The statement applies from
+arbitrary deterministic starts.  Backward-characteristic processes use
+time-reflected coefficients and the drift $-v$; changing $x$ to $-x$
+places their forward equation in the same entropy framework.
+
+Finally,
+\[
+ G_\varepsilon=G+e_\varepsilon(t+1)
+\]
+is nonnegative at all receiving velocities and is a classical
+supersolution for $k_\varepsilon$ on the comparison region.
+Proposition~\ref{prop:np-growth} gives its half-measure-to-point
+estimate with constants depending only on $d,\sigma,\lambda,\Lambda,N$.
+On the early and late cylinders $\chi=1$.  Letting
+$\varepsilon\downarrow0$ therefore yields the same estimate for $g$.
+Choosing the normalized source small enough gives a fixed oscillation
+decrement for $u$.
+
+The kinetic covering and tail iteration in \cite{CB,NB} now yield an
+interior kinetic H\"older estimate, and hence
+\eqref{np:exact-estimate}.  The class remains unchanged by this
+iteration: a velocity dilation by $r$ replaces the sets $I_j$ by
+$r^{-1}I_j$, preserving the number of pieces and the ellipticity bounds.
+All stopping regions stay strictly inside the spatial equation region.
+Velocity exits retain nonnegative receiving values in the supersolution
+comparison.  Thus neither spatial boundary data nor a zero velocity tail
+has been added to the original problem.
+\hfill$\square$
+
+\section{Removing the complexity bound is exactly the remaining target}
+\label{np:density-section}
+
+The preceding theorem gives a sequence of larger nonperturbative classes.
+The following reduction identifies precisely what would be needed to pass
+from them to the original kernel class.
+
+\begin{proposition}[Finite radial classes are sufficient if their estimates are uniform]
+\label{prop:np-dense}
+Fix $d,\sigma,\lambda,\Lambda$.  Suppose the estimates in
+Theorem~\ref{np:finite-radial} can be taken with one exponent
+$\alpha>0$ and one constant $C$ independent of $N$.  Then the original
+interior H\"older estimate holds for every measurable increment-even
+kernel between $\lambda|w|^{-d-\sigma}$ and
+$\Lambda|w|^{-d-\sigma}$, in the same classical solution class.
+Conversely, the full original estimate plainly implies this uniform
+statement for all finite radial classes.
+\end{proposition}
+
+\begin{proof}
+The argument approximates the extremal operators on one fixed classical
+function.  It requires no smooth approximation of a viscosity solution.
+Write the unrestricted extremals as
+\[
+ \mathcal M^-G=\frac12\int_{\R^d}
+    [\lambda(\delta_w^2G)^+-\Lambda(\delta_w^2G)^-]
+       |w|^{-d-\sigma}dw,
+\]
+with the reversed coefficients for $\mathcal M^+$.  For a function $G$
+with compact receiving-velocity support, classical near that support,
+and a fixed compact base region $K$, we first claim that finite interval
+partitions can make
+\begin{equation}\label{np:uniform-extremal-approximation}
+ \mathcal M^-G\leq\mathcal M^-_\Pi G\leq\mathcal M^-G+\eta,
+ \qquad
+ \mathcal M^+G-\eta\leq\mathcal M^+_\Pi G\leq\mathcal M^+G
+ \quad\text{on }K
+\end{equation}
+for any $\eta>0$.
+
+The two outer inequalities follow from inclusion of operator classes.
+To prove the approximations, first choose a small radius $a$ and a large
+radius $b$.  On $|w|<a$ the entire discrepancy is bounded by
+$C\|D_v^2G\|_{L^\infty(K')}a^{2-\sigma}$; on $|w|>b$ it is bounded by
+$C\|G\|_\infty b^{-\sigma}$.  These can be made smaller than
+$\eta/2$.  On the remaining annulus, the function
+\[
+ (z,r,\theta)\longmapsto\delta_{r\theta}^2G(z)
+\]
+is uniformly continuous on the compact set
+$K\times[a,b]\times\mathbb S^{d-1}$.  Partition $[a,b]$ into intervals
+with sufficiently small mesh.  Within each interval, freezing the sign
+selector at one representative radius changes its integral by at most
+the radial modulus of continuity times a constant times
+$\int_a^b r^{-1-\sigma}dr$.  The same estimate applies to the maximum.
+The partition extrema are at least as accurate as these frozen selectors.
+Adding $(0,a)$ and $(b,\infty)$ as two further pieces proves
+\eqref{np:uniform-extremal-approximation}.
+
+Now start from an original bounded classical solution $f$.  Apply the
+essential-bound clipping described above and choose a smooth velocity
+cutoff $\chi$, equal to one on a slightly enlarged target velocity region,
+with support strictly inside the original equation ball.  Put $G=\chi f$.
+On a smaller fixed equation region, the changed receiving values are
+separated from the base velocity by a positive structural distance.
+Consequently
+\[
+ \mathcal M^-G-H_0\leq\T G\leq\mathcal M^+G+H_0,
+ \qquad H_0\leq\|h\|_\infty+C_0\|f\|_\infty.
+\]
+This first holds almost everywhere and then everywhere by continuity of
+$\T G$ and $\mathcal M^\pm G$.  The constant $C_0$ depends only on the
+fixed interior margins and the ellipticity and order data.
+
+Choose a partition satisfying
+\eqref{np:uniform-extremal-approximation}.  Let $p(z)$ be the projection
+of $\T G(z)$ onto the closed interval
+$[\mathcal M^-_\Pi G(z),\mathcal M^+_\Pi G(z)]$.  Then
+\[
+ |\T G-p|\leq H_0+\eta.
+\]
+Both interval endpoints are realized by measurable even coefficient
+fields in the partition class.  Interpolating these two fields by the
+scalar factor
+\[
+ \vartheta(z)=
+ \frac{p(z)-\mathcal M^-_\Pi G(z)}
+      {\mathcal M^+_\Pi G(z)-\mathcal M^-_\Pi G(z)}
+\]
+when the denominator is positive, and taking $\vartheta=0$ otherwise,
+produces an admissible partition kernel $k_\Pi$ with
+$L_{k_\Pi}G=p$.  Thus the \emph{same} classical function satisfies an
+actual finite-class equation
+\[
+ \T G=L_{k_\Pi}G+h_\Pi,
+ \qquad \|h_\Pi\|_\infty\leq H_0+\eta.
+\]
+Apply the assumed estimate whose constants are independent of the number
+of partition pieces.  Interior scaling and a fixed covering give the
+desired estimate for $G=f$ on the original target region.  The derivative
+bounds of the individual function determine only how fine the partition
+must be; they never enter the asserted H\"older constant.  Letting
+$\eta\downarrow0$ completes the proof.
+\end{proof}
+
+This reduction does not make the entropy bound uniform in $N$.  The
+known forward concentration construction is precisely a warning against
+attempting to do that for full phase-space occupation.  A successful
+uniform argument may instead control projected occupation or the relative
+overlap of two laws, quantities that do not require a uniform density
+bound relative to phase-space Lebesgue measure.
+
+
+\section{Why full phase-space occupation is the wrong next theorem}
+\label{np:full-occupation-obstruction}
+
+The distinction between projected and full occupation is enforced by
+an auxiliary counterexample already present in the repository.
+For every fixed $0<\sigma<2$ and $0<\lambda<\Lambda$, the construction
+in \cite[FT1--FT2]{FT} gives a sequence of centered-even finite-shell
+kernels in dimension one, independent of $t,x$, all satisfying the
+same ellipticity bounds. Every process starts from the same bounded
+compactly supported probability density. There are measurable sets
+$E_N$ in one fixed bounded receiving phase-space box such that
+\begin{equation}\label{np:forward-concentration}
+ |E_N|\longrightarrow0,\qquad
+ \frac1{T-\tau}\int_\tau^T
+       \Prob((X_t,V_t)\in E_N)\,dt\ge\frac12
+\end{equation}
+for all sufficiently large $N$, on a fixed interval
+$0\le\tau<T<\infty$.
+
+The construction first creates many separated microscopic velocity
+biases on a circle. A finite-test two-scale limit transfers their
+moment estimates to time-averaged laws from the fixed initial
+distribution. A stable upper-bound maximal estimate then confines
+the real-velocity lift and its integrated position to a fixed box with
+high probability. These are receiving-variable concentration
+statements, with the exact original transport coefficient $v$.
+
+Consequently, there can be no full-class bound
+\[
+ \E\int_\tau^T\one_F(t,X_t,V_t)\,dt
+ \le\omega(|F|),\qquad \omega(q)\longrightarrow0,
+\]
+uniform in these kernels and receiving sets. In particular, uniform
+$L^q$ bounds with $q>1$, and uniform superlinear Orlicz bounds such as
+an $L\log L$ bound, cannot hold for the full phase-space densities.
+A bound uniform in deterministic starts would also contradict
+\eqref{np:forward-concentration}, after integration against the fixed
+initial density.
+
+This does not refute the target backward H\"older estimate. The small
+sets in this example are thin in velocity; their projections onto
+time and position are not small. It therefore does not contradict
+\eqref{np:po}. Nor does concentration exclude mixing of two initial
+laws towards the same concentrated receiving distribution.
+
+The source result has a stated dependency chain and a separate
+written scoped audit; it is not an externally verified theorem.
+Its relevant quantifier is time-averaged mass on a fixed interval.
+It does not assert concentration at every individual time, and we use
+no such stronger assertion.
+
+\section{Two precise research targets for unrestricted radial dependence}
+\label{np:research-targets}
+
+\subsection{Projected occupation for the explicit approximation class}
+
+The shortest remaining route to the original problem is to prove
+\eqref{np:po} for \eqref{np:finite-perturbation}, with a modulus independent
+of the cutoff. The spatial dependence of the finite-rate remainder must
+remain arbitrary and measurable. A proof for every fixed cutoff, whose
+constant grows as $\varepsilon\downarrow0$, would not suffice.
+
+A superlinear entropy bound for the \emph{projected} stopped measure
+\[
+ \eta(dt,dx)
+ =\E\bigl[\one_{\{t<\tau\}}\,dt\,\delta_{X_t}(dx)\bigr]
+\]
+would be enough, but the conditional bridge requires only a modulus of
+uniform absolute continuity. Any entropy approach must exploit the
+exact transport before demanding a bound relative to Lebesgue
+measure; a full phase-space entropy estimate is ruled out by
+Section~\ref{np:full-occupation-obstruction}.
+
+A useful first test is the one-dimensional problem at one fixed
+$\sigma$, retaining arbitrary contrast and arbitrary radial
+dependence. The angular and finite-complexity theorems provide
+calibration cases. A proof independent of the number of radial pieces
+must use information that their summed full-density entropy budgets
+do not capture.
+
+\subsection{Overlap of two actual spatial laws}
+
+A second route avoids a reference to Lebesgue density altogether.
+Let $\mu_t^0,\mu_t^1$ be the laws from two starts under the
+\emph{same} coefficient field and actual Markov evolution. Define
+\[
+ P_t=\frac{\mu_t^0+\mu_t^1}{2},\qquad Q_t=\frac{\mu_t^1}{2},
+ \qquad b_t=\frac{dQ_t}{dP_t},\qquad
+ \mathscr R_t=\int b_t^2\,dP_t .
+\]
+The finite-step identity
+\[
+ \mathscr R_s-\mathscr R_t
+ =\E\left|b_s(Z_s)-\E[b_s(Z_s)\mid Z_t]\right|^2\ge0
+\]
+is valid even for singular laws. With total variation normalized to
+lie in $[0,1]$,
+\[
+ \|\mu_t^1-\mu_t^0\|_{\mathrm{TV}}
+ \le\sqrt{4\mathscr R_t-1}.
+\]
+For distinct point starts, $\mathscr R_0=1/2$, so a fixed variance
+drop gives a fixed overlap \cite[RV1]{RV}.
+
+When the infinitesimal dissipation identity is justified, the
+stable lower bound controls the label's velocity-fiber variance
+without any bound on the receiving density. Write
+\[
+ D_t=\tfrac12-\mathscr R_t,\quad
+ O_t=1-\|\mu_t^{1,x}-\mu_t^{0,x}\|_{\mathrm{TV}},\quad
+ e_t=P_t(|v|\ge R),\quad
+ C_R=\frac{2^{d+\sigma}}{\lambda|B_1|}R^\sigma .
+\]
+The precise reduction in \cite[RV6]{RV} is
+\begin{equation}\label{np:relative-overlap}
+ (|I|+C_R)D_T
+ \ge \frac14\int_I O_t\,dt-2\int_I e_t\,dt,
+ \qquad I\subset[0,T].
+\end{equation}
+Thus a positive time-integrated overlap of the spatial projections,
+larger than the velocity-tail error, forces mixing in full phase
+space. The overlap is compared at the same physical times. An
+overlap produced by averaging two laws over unrelated times is not
+the hypothesis in \eqref{np:relative-overlap}.
+
+This target is compatible with the forward concentration example.
+Its main missing assertion is quantitative spatial overlap, together
+with the needed dissipation and local-exit interfaces. One can also
+seek a finite-step posterior-variance contraction directly, avoiding
+an unjustified passage of the generator-level identity through
+singular forward limits. Coefficients depending on a hidden initial
+label would change the evolution and do not establish this premise.
+
+Both targets are nonperturbative. They permit a poor exponent and a
+large constant at large contrast or small $\sigma$; the original
+problem asks only for some positive exponent and finite structural
+constant at each fixed parameter tuple.
+
+
+\section{How the compactness method still fits}
+\label{np:compactness}
+The near-local selection method remains useful as a transfer mechanism.
+It is not a replacement for the fixed-order nonlocal input.
+Here is a smaller rigidity target that is sufficient for its use.
+
+For fixed $\sigma$, define the central kinetic quasi-distance by
+\[
+d_\sigma(z,z')=\max\left\{
+|t-t'|^{1/\sigma},\ |v-v'|,\
+\left|x-x'-\tfrac12(t-t')(v+v')\right|^{1/(1+\sigma)}
+\right\}.
+\]
+Choose $0<\gamma<\min\{1,\sigma\}$.
+Weighted selection from a hypothetical failure of a classical
+$C^\gamma(d_\sigma)$ estimate produces an ancient continuous
+viscosity function $u$ with
+\[
+\mathcal M^-_\sigma u\leq \T u\leq\mathcal M^+_\sigma u,
+\qquad [u]_{C^\gamma(d_\sigma)}\leq C,
+\qquad u(0)=0,
+\]
+and a pair of points at unit kinetic distance whose values differ by
+one. Its trace at the top time is continuous. In particular,
+$|u|\leq C(1+R^\gamma)$ on a kinetic cylinder of radius $R$.
+The seminorm bound is global in the ancient domain: every fixed pair
+eventually lies in the expanding selected region.
+
+It would therefore suffice to prove that every such globally
+H\"older ancient viscosity function is constant. The stronger
+growth-only Liouville statement in \cite{FVO} is one sufficient
+version, but the selected global seminorm can be retained as an
+additional hypothesis when attempting the missing proof.
+This is a quantitative rigidity question for the unrestricted
+nonlocal extremals at the fixed order.
+
+The tail estimate in this passage has the form
+\[
+C R^{\gamma-\sigma_-}
++\frac{C}{M_n}R_n^{\gamma-\sigma_n},
+\]
+where $\sigma_n\to\sigma$, $\gamma<\sigma_-<\sigma$, $M_n\to\infty$,
+and $R_n\to\infty$. First let $n\to\infty$, then $R\to\infty$.
+This makes the large tails tight. It does not remove the actual
+solution from intermediate jumps outside a small contact ball.
+Consequently the limiting inequalities remain nonlocal.
+
+One cannot infer the needed viscosity Liouville theorem from a
+classical estimate by simply inf-convolving and sup-convolving the
+limit separately. Those operations provide different one-sided
+approximations; they do not supply one classical sequence with
+uniformly bounded two-sided source. This is why the finite-radial
+theorem above works directly with the given classical supersolution
+and an explicit finite-proposal process.
+
+\paragraph{Why order continuation is insufficient by itself.}
+A fixed-order Liouville input gives an open interval of good orders.
+An open interval containing orders close to two need not reach zero.
+At a lower endpoint its H\"older exponent could tend to zero, or its
+constant could diverge. A homotopy in the ellipticity contrast has the
+same issue. To turn openness into a complete proof, one must supply
+a uniform positive exponent and finite constants on each required
+compact parameter interval. Neither freezing a measurable
+coefficient nor taking a local limit establishes that control.
+
+\section{A focused next research program}
+The immediate deliverable is Theorem~\ref{np:finite-radial}. It already
+moves the order through the entire interval $(0,1)$ with arbitrary
+contrast and fully measurable base dependence. The remaining
+restriction is visible in the proof: it spends one bounded posterior
+variance for each independently varying radial field.
+
+The next work should retain that theorem as a calibration case while
+seeking a quantity whose cost does not count radial fields.
+The following order of attack keeps the original objective intact.
+\begin{enumerate}
+\item \textbf{Fix one order and retain unrestricted radial dependence.}
+Start, for example, in $d=1$ at a chosen $\sigma\in(0,2)$, with a fixed
+arbitrary contrast. The original lower and upper bounds remain in
+force. There is no need first to obtain uniformity at either endpoint
+of the order interval.
+\item \textbf{Work with the explicit class
+\eqref{np:finite-perturbation}.}
+Every process and stopped comparison needed for the classical
+problem is then constructible. The decisive requirement is uniformity
+as its small-jump cutoff tends to zero, with no bound on the
+measurable dependence of the finite-rate remainder on position.
+\item \textbf{Seek projected nonconcentration, not full-density control.}
+Any modulus in \eqref{np:po} suffices. A logarithmic or slower
+modulus is useful; a sharp power or an optimal source exponent is
+not required. The spatial transport must be used before an entropy
+bound is demanded. Velocity-only entropy and a sum of radial
+posterior costs cannot solve the unrestricted problem.
+\item \textbf{Keep a relative-measure alternative.}
+If projected absolute continuity proves too strong, seek the
+same-time spatial overlap in \eqref{np:relative-overlap}, or a direct
+finite-step drop of posterior variance. Such estimates can survive
+concentration of the common receiving law. They must concern the
+same actual coefficient field, preserve all jump exits, and keep
+source-state and receiving-state terms distinct.
+\item \textbf{Use the existing bridge immediately once the new estimate closes.}
+A new occupation or overlap lemma should be stated with precisely
+the scaling, restart, tail, and localization needed for oscillation
+reduction. Then the H\"older conclusion follows through the
+already organized growth and tail argument. A separate all-order
+Schauder theory, sharp heat-kernel formula, or strong Harnack
+inequality is unnecessary.
+\end{enumerate}
+
+The recent local Aleksandrov exposition \cite{ABP} explains why a
+superlinear entropy can replace a sharp $L^q$ estimate in the local
+Krylov--Safonov route. Its two-solution ratio method is useful
+motivation. In the present unrestricted nonlocal class, however,
+\eqref{np:forward-concentration} rules out its full-density conclusion.
+The adaptation must change the object being controlled to a projection
+or relative label; replacing the local operator by a fractional one
+inside the same desired bound would pursue a false statement.
+
+There is also an analytic alternative to stochastic occupation:
+a nonlocal kinetic critical-density theorem directly for the Pucci
+supersolution inequality. Such a result could be tailored to the
+growth of level sets of the solution and need not imply
+nonconcentration for arbitrary receiving sets. It would address
+the same underlying obstacle without requiring the stronger
+projected occupation premise. The fixed-order Liouville formulation
+above gives a second way to package its eventual consequence.
+
+\section{Provenance and the scope of this continuation}
+All repository references are pinned to
+\[
+\texttt{6612122f04d0fb6c9613e2093ce3c4e904ce10ac}.
+\]
+The original near-local chain and its scoped reviews predate this note.
+The scalar entropy theorem SE1 and angular entropy theorem AE5 also
+already appear in the repository. The new deductions organized here
+are: the uniform entropy bound for a fixed finite radial family;
+its passage to the original classical H\"older estimate through
+restricted extremal selection and an explicit small-jump cutoff;
+and the equivalence between the full target and estimates independent
+of the number of radial fields.
+
+The entropy proof was reconstructed separately, including the primary
+constant-law logarithmic gradient input, the short-jump density-ratio
+step, the long-jump variance telescoping, and the angular integration.
+A separate reconstruction checked the finite-radial H\"older closure,
+the sign-free small-jump error, the essential-source convention, the
+class's scaling invariance, and the uniform-on-one-function extremal
+approximation. The full-density obstruction and conditional growth
+criterion are cited in their recorded, scoped forms.
+
+These checks do not prove projected occupation, a full-class nonlocal
+viscosity Liouville theorem, or a uniform estimate as $N\to\infty$.
+They do establish a concrete all-order nonperturbative class and a
+precise mathematical interface for the unrestricted goal.
+
+\begin{thebibliography}{99}
+\small
+\bibitem{Silvestre}
+L. Silvestre,
+\emph{Regularity estimates and open problems in kinetic equations},
+2022. \href{https://arxiv.org/abs/2204.06401}{arXiv:2204.06401},
+Section~8.2, Conjecture~8.2.
+
+\bibitem{IS}
+C. Imbert and L. Silvestre,
+\emph{The weak Harnack inequality for the Boltzmann equation without cut-off}.
+\href{https://arxiv.org/abs/1608.07571}{arXiv:1608.07571},
+version 3, Theorems~1.5--1.6 and assumptions (1.3)--(1.7).
+
+\bibitem{KW}
+M. Kassmann and M. Weidner,
+\emph{The Harnack inequality fails for nonlocal kinetic equations}.
+\href{https://arxiv.org/abs/2405.05223}{arXiv:2405.05223},
+version 2, Theorem~1.1.
+
+\bibitem{HZ}
+H. Hou and X. Zhang,
+\emph{Heat kernel estimates for nonlocal kinetic operators}.
+\href{https://arxiv.org/abs/2410.18614}{arXiv:2410.18614},
+version 2, Theorem~1.1 and Remark~1.3.
+Used only for the constant isotropic auxiliary law.
+
+\bibitem{ABP}
+A. Loher, C. Mooney, C. Mouhot, L. Niebel, L. Silvestre, and Y. Zhu,
+\emph{An Aleksandrov estimate for kinetic equations with rough coefficients}.
+\href{https://arxiv.org/abs/2610.13921}{arXiv:2610.13921},
+version 1, 9 October 2026.
+
+\bibitem{SE}
+Project source:
+\repo{scalar_entropy.md}{A spacetime $L\log L$ estimate for scalar kinetic stable generators},
+SE1; scoped reconstruction in
+\repo{scalar_audit.md}{the scalar audit}, Audit C.
+
+\bibitem{AE}
+Project source:
+\repo{angular_entropy.md}{Angularly homogeneous kernels: entropy through cross-scale posterior variance},
+AE1--AE5; scoped reconstruction in
+\repo{angular_audit.md}{the angular audit}.
+
+\bibitem{PH}
+Project source:
+\repo{projected_hitting.md}{Projected occupation, jump hitting, and a slab bound},
+PH1--PH2; review in
+\repo{hitting_audit.md}{the hitting audit}.
+
+\bibitem{CB}
+Project source:
+\repo{conditional_holder_bridge.md}{Conditional completion from projected occupation to H\"older continuity},
+CB1--CB7, with CB7 superseding the earlier process premise;
+\repo{conditional_bridge_audit.md}{conditional bridge audit}.
+
+\bibitem{NB}
+Project source:
+\repo{nonlocal_bridge.md}{Nonlocal bridge},
+NB2, the oscillation and tail iteration;
+\repo{partial_audit.md}{the partial audit}.
+
+\bibitem{FT}
+Project source:
+\repo{finite_time_nonconcentration.md}{Finite-time forward concentration from one fixed bounded initial density},
+FT1--FT2; scoped review in
+\repo{finite_time_audit.md}{the finite-time audit}.
+Its two-scale and invariant-measure dependencies are recorded in that source.
+
+\bibitem{RV}
+Project source:
+\repo{relative_variance.md}{Relative posterior variance for the full kernel class},
+RV1--RV6; review in
+\repo{relative_variance_audit.md}{the relative-variance audit},
+with the additional RV6 scope recorded in the source.
+
+\bibitem{NLB}
+Project source:
+\repo{near_local_weighted_holder_blowup_20261026b.md}{Near-local weighted H\"older blowup}.
+
+\bibitem{NTC}
+Project source:
+\repo{near_local_exact_target_corollary_20261026b.md}{Near-local exact-target corollary}.
+
+\bibitem{FVO}
+Project source:
+\repo{fixed_order_viscosity_liouville_openness_20261027.md}{Fixed-order continuation: the exact viscosity Liouville obligation};
+\repo{fixed_order_viscosity_openness_independent_audit_20261027.md}{independent fixed-order audit}.
+\end{thebibliography}
+\end{document}
+
