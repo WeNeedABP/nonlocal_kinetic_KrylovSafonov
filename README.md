@@ -116,8 +116,8 @@ not continuum certificates. Their code, numerical summaries and
 are preserved. The [28 October recovery audit](recovery_audit_20261028.md)
 found no missing nonbinary research material and verified all thirteen original
 shared-kernel outputs locally. The repository now contains 143 of 167 archive
-parts; 24 remain blocked by automatic approval review pending explicit upload
-authorization. The exact missing parts and continuation step are recorded in
-the archive status.
+parts; the remaining 24 are deliberately left unuploaded following the user's
+decision. The exact missing parts and parked status are recorded in the archive
+status.
 Supporting proofs remain intact. Separate LLM reviews provide scrutiny,
 not formal verification.

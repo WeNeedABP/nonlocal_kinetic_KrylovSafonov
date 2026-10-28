@@ -31,8 +31,8 @@ SUMMARY: Numeric archive upload review and resolution. Exact hypotheses, status,
 READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
 
 FILE: numeric_archive_upload_status_20261027a.md
-SOURCE_HASH: 7476e33e6f3e2b4ca3e1a79d213ea9acdb5479ef
-SUMMARY: Partial 28 October recovery of the exact numerical archive: 143/167 pieces are preserved, with 24 remaining under an automatic approval block. Complete local restoration and targeted synthetic provenance were verified. Exact pending hashes and the required authorization are recorded in the source.
+SOURCE_HASH: d7084b53572888b735655ade9a2c427214400190
+SUMMARY: Partial 28 October recovery of the exact numerical archive: 143/167 pieces are preserved. The user declined further binary uploads; the other 24 pieces are deliberately left unuploaded and the transfer is parked. Complete local restoration and targeted synthetic provenance were verified. Exact missing hashes and the user decision are recorded in the source.
 READ_NEXT: Complete source and checkpoint; unrestricted target remains unresolved.
 
 FILE: one_sided_copy_variance_positive_budget_20261027a.md

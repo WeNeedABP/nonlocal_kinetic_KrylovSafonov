@@ -153,7 +153,10 @@
   "pending_bytes": 2105064,
   "archive_bytes": 14975064,
   "archive_sha256": "be15cbf0fc116cefcf40839127623e8840e8024d188246f52c58383dacdd57a2",
-  "reason": "Automatic approval review rejected part0152 and its one evidence-based identical-payload retry. The second review acknowledged synthetic reproducibility but required explicit payload/destination authorization. No further binary upload or alternative route was attempted.",
-  "next_action": "Obtain explicit approval for the remaining exact parts0115\u20130123 and0152\u20130166 in this repository, then upload through the same interface, verify hashes, commit and update status.",
-  "restorable_from_repository_alone": false
+  "reason": "Automatic approval review rejected part0152 and its one evidence-based identical-payload retry. The second review acknowledged synthetic reproducibility but required explicit payload/destination authorization. No further binary upload or alternative route was attempted. The user subsequently declined further archive uploads; the remaining parts are deliberately parked.",
+  "next_action": "Leave the remaining 24 archive parts unuploaded. Do not automatically retry or request approval again. Reconsider only if the user explicitly requests these transfers later.",
+  "restorable_from_repository_alone": false,
+  "upload_disposition": "PARKED_BY_USER",
+  "user_decision_date": "2026-10-28",
+  "user_instruction": "Ok dont upload weird stuff ..."
 }

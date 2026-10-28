@@ -1,5 +1,13 @@
 # Conversation recovery and repository preservation audit — 28 October 2026
 
+## Subsequent user decision
+
+The user declined the proposed further binary archive upload on 28 October.
+Leave the remaining 24 pieces unuploaded. The transfer is parked, with no
+automatic retry or renewed approval request. The recovery findings and the
+143 parts already preserved remain unchanged. The review chronology below
+is retained as history.
+
 ## Outcome
 
 The recoverable work from this conversation has been reconciled against
@@ -20,8 +28,8 @@ was used. The archive is not yet restorable from the repository alone.
 The exact pending filenames, sizes, Git hashes, and SHA-256 hashes are in
 [pending_archive_parts.json](recovery_20261028/pending_archive_parts.json).
 The complete original archive and original outputs remain available in the
-active workspace. The user needs to approve the remaining specific upload
-before binary preservation can be completed.
+active workspace. The user has since declined the remaining upload, so binary preservation
+will remain partial unless the user explicitly requests those transfers later.
 
 This is a preservation task, not a new research window. The previous fixed
 eight-hour window remains closed and the unrestricted mathematical target
@@ -126,8 +134,8 @@ explains why it is included among the 143 preserved parts.
 
 ## Restoration and continuation
 
-Once the 24 pending parts are authorized, uploaded and hash-verified, run
-from a complete checkout:
+The existing restoration program requires a complete local archive. Its
+command, retained for reference, is:
 
 ```sh
 python restore_shared_kernel_artifacts_20261027a.py
@@ -141,11 +149,10 @@ using the complete local parts in a separate directory, and all thirteen
 files matched their originals. It currently fails on a repository-only
 checkout because the 24 listed parts are absent.
 
-The next preservation action is to obtain explicit approval for uploading
-the exact remaining parts 0115–0123 and 0152–0166 to
-`lukasniebel/nonlocal_kinetic_KrylovSafonov`, then complete the same upload,
-verify every part against the unchanged manifest, commit, and update this
-status. The earlier partial-upload record remains historical evidence.
+The current disposition is to leave parts 0115–0123 and 0152–0166 unuploaded
+per the user's decision. No further transfer or approval request is scheduled.
+Reconsider only if the user explicitly requests these transfers later.
+The earlier partial-upload record remains historical evidence.
 
 No missing nonbinary research material remains identified by this audit.
 Tool payloads, bytecode caches and logs that merely duplicate prior results

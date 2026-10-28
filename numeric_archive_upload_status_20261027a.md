@@ -1,4 +1,8 @@
-# Numerical archive preservation status — partial on 28 October 2026
+# Numerical archive preservation status — partial; further upload declined
+
+**User decision, 28 October 2026: leave the remaining archive pieces unuploaded.**
+The user declined the proposed further binary transfer. This upload task is
+parked; no automatic retry or renewed approval request is scheduled.
 
 **PARTIAL: 143 of 167 archive parts are preserved.** This recovery adds
 106 original pieces to the 37 already committed. The remaining **24 parts**
@@ -23,8 +27,9 @@ lists every missing filename, size, Git hash and SHA-256 hash. The
 [Creation metadata](numeric_archive_20261027a/creation_metadata.json)
 records the exact original tar/PAX and XZ settings.
 
-The repository-only archive is **not yet restorable**. Once the remaining
-parts are explicitly authorized, uploaded and verified, run:
+The repository-only archive is **not restorable** in its deliberately partial
+state. The existing restoration program can be used with a complete local
+archive; its command is:
 
 ```sh
 python restore_shared_kernel_artifacts_20261027a.py
@@ -44,8 +49,8 @@ preserved newer merge. The exact
 [second rejection](recovery_20261028/part_0152_evidence_based_retry_rejection.json)
 is also retained.
 
-Next action: obtain explicit approval for the exact remaining 24 pieces to
-`lukasniebel/nonlocal_kinetic_KrylovSafonov`, then resume through the same
-GitHub blob interface, verify hashes, commit, and update this status.
+Disposition: retain the existing 143 parts and leave the other 24 unuploaded
+per the user's decision. Reconsider this transfer only if the user explicitly
+requests it later.
 The [numerical diagnostic](shared_kernel_overlap_diagnostic_20261027a.md)
 retains its finite-chain scope and mathematical limitations.
