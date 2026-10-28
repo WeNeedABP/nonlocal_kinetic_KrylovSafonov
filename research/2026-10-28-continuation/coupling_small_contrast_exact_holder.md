@@ -1,9 +1,30 @@
-# Exact Holder regularity for sufficiently small stable contrast
+# An alternative compactness proof of the inherited small-contrast regime
 
 Date: 2026-10-28. Author: /root/ihl_audit.
-Status: complete proper-class candidate using the repository's audited
-sharp-failure and actual spatial-label reduction; independent audit
-requested. No numerical contrast threshold or exponent is produced.
+Status: alternative proof of an ALREADY ESTABLISHED repository regime,
+using the audited sharp-failure and actual spatial-label reduction.
+Independent audit: `entropy_compatibility_small_contrast_audit.md`.
+No numerical contrast threshold or exponent is produced.
+
+## Reconciliation with the inherited theorem
+
+The inherited `../../small_contrast_holder.md`, SH1--SH6, already proves
+the complete target for sufficiently small contrast, in every dimension
+and order, with arbitrary Borel base, angular, and radial dependence.
+Its current source blob is 7aef75dccbcd68275be69ba320bcf6bf25f04c4b;
+the audited frozen proof blob is 4962c5331f142199a498714e2e0ec9a2bd78e2bb.
+See also `../../small_contrast_holder_audit.md` and
+`../../small_contrast_independent_audit.md`.
+
+That proof uses actual finite-cutoff block couplings, a fractional-metric
+contraction, and each marginal's own-stop comparison. It gives a contrast
+threshold depending only on (d,sigma), independent of baseline amplitude,
+and an explicit positive exponent, for example gamma/(1+sigma) with
+gamma=min(1,sigma)/2. The argument below neither enlarges that coefficient
+class nor improves those quantitative statements. Its contribution is a
+different, shorter compactness mechanism: narrow amplitude intervals
+survive the actual-law reduction and force a constant limiting generator.
+It also independently checks that specific reduction interface.
 
 ## SCH1. Statement
 
@@ -118,9 +139,14 @@ For fixed t>0 and xi in R^d, the backward function
                   exp(-integral_r^t Psi((t-a)xi) da)
 
 solves (partial_r+A_0)F_r=0 and has modulus at most one.
-Cutoff localization of this bounded smooth test, followed by the
-uniform stable moment/tail bounds already available in LSP, makes
-F_r(X_r,V_r) a true martingale. Equivalently this is the elementary
+Stop first at the phase exit time tau_R. Cutoff localization gives the
+martingale identity for F stopped at tau_R; the cutoff can be removed
+on that stopped interval because the Levy tail is integrable and the
+small-jump Taylor remainder is integrable. Then tau_R tends to infinity
+almost surely on every fixed finite time interval by the compact
+containment already available in LSP. Since |F|<=1, bounded convergence
+gives the unstopped identity, without any first-moment assumption when
+sigma<=1. Equivalently this is the elementary
 constant-characteristics exponential martingale identity. It yields
 
     E_Q[1_{I=i} exp(i xi.X_t)]

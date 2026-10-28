@@ -1,11 +1,11 @@
 {
-  "snapshot_utc": "2026-10-28T22:24:39.223721+00:00",
+  "snapshot_utc": "2026-10-28T23:03:36.047671+00:00",
   "target_status": "UNRESOLVED",
   "fixed_deadline_utc": "2026-10-28T23:32:15Z",
   "files": [
     {
       "path": "research/2026-10-28-continuation/README.md",
-      "git_blob_sha": "a833f5e2faf9b792de1c90ad15b37e4230e0dc4f",
+      "git_blob_sha": "6f3f2a4a353383060cfe9bef88c8e2c93c84f5e1",
       "title": "Continuation b \u2014 28 October 2026",
       "status": "Scope and review status are in the source and its separate audits."
     },
@@ -67,7 +67,7 @@
       "path": "research/2026-10-28-continuation/counter_ac_moving_label_rigidity.md",
       "git_blob_sha": "363d01128a03d183d9a48e0c1bc6c0f41b3305c1",
       "title": "No local immutable Borel label can factor through a smooth scalar phase",
-      "status": "discussed with /root. Status: complete auxiliary theorem; audit requested."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/counter_ac_moving_label_rigidity_source_audit.md",
@@ -85,7 +85,7 @@
       "path": "research/2026-10-28-continuation/counter_approximate_focus_debt_root_audit.md",
       "git_blob_sha": "176aace523b7d9cdacd8bae2efb2d7a89a2fbda8",
       "title": "Root reconstruction of the approximate focal-reset obstruction",
-      "status": "VERDICT: NO_GAP_FOUND in the stated auxiliary theorem."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/counter_bv_affine_label_rigidity.md",
@@ -127,7 +127,7 @@
       "path": "research/2026-10-28-continuation/counter_high_lp_threshold_endpoint_root_audit.md",
       "git_blob_sha": "3580cb6f7e696a11fe4b9bae9f1b17bb75c8135a",
       "title": "Root audit of the high-Lp threshold endpoint",
-      "status": "VERDICT: NO_GAP_FOUND, importing the separately audited HLP/HLS construction."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/counter_minty_airy_reparametrization.md",
@@ -139,7 +139,7 @@
       "path": "research/2026-10-28-continuation/counter_minty_airy_reparametrization_source_audit.md",
       "git_blob_sha": "a6af61bcae06a9cd736d0f912eb21778d7af6d58",
       "title": "Independent audit of the Minty Airy current representation",
-      "status": "Outcome: NO_GAP_FOUND in MAR1--3 and the stated nonapplication in MAR4."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/counter_moving_null_carrier_exclusion.md",
@@ -169,13 +169,13 @@
       "path": "research/2026-10-28-continuation/counter_no_high_lp_patch_borel_kernel_root_audit.md",
       "git_blob_sha": "08f434d5f01b8895427b33164f434972ac7342e2",
       "title": "Root audit of the deterministic Borel-kernel strengthening",
-      "status": "VERDICT: NO_GAP_FOUND, conditional only on the cited superposition theorem."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/counter_no_high_lp_patch_root_audit.md",
       "git_blob_sha": "4767ea2f8bf8758cce17ad56cef3463ee3eb6e70",
       "title": "Root audit of the high-Lp patch obstruction and its smooth start",
-      "status": "VERDICT: NO_GAP_FOUND in the stated auxiliary actual-law conclusions."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/counter_no_high_lp_patch_smooth_start.md",
@@ -193,7 +193,7 @@
       "path": "research/2026-10-28-continuation/counter_nonlinear_focal_geometry_root_audit.md",
       "git_blob_sha": "1d432fcebbd8c3195ab41f3a75ecd2b173700917",
       "title": "Root audit of nonlinear focal geometry",
-      "status": "VERDICT: NO_GAP_FOUND in the stated one-dimensional scopes."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/counter_sparse_focal_refinement_limit.md",
@@ -217,7 +217,7 @@
       "path": "research/2026-10-28-continuation/counter_uniform_bv_time_nonlinear_label_rigidity_source_audit.md",
       "git_blob_sha": "d8fae2770ada153d8f379cec4de6cdf469824abe",
       "title": "Independent audit of the uniformly BV nonlinear scalar-frame exclusion",
-      "status": "Outcome: NO_GAP_FOUND in the stated auxiliary theorem. The unrestricted"
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/coupling_autonomous_positive_velocity_clock.md",
@@ -236,6 +236,12 @@
       "git_blob_sha": "77708beae43ce36bbc45ac86d9856d8d7c3c3d86",
       "title": "Independent audit of bounded drift in the Fourier clock contraction",
       "status": "Verdict: **NO_GAP_FOUND** in the stated range 1<=sigma<2."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_critical_drift_tilt_cost.md",
+      "git_blob_sha": "7f6d64b5ede5fae2a8b01712e192cfad4ce30852",
+      "title": "Critical and subcritical costs for bounded relative jump tilts",
+      "status": "Status: complete auxiliary estimate; independent audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/coupling_nondegenerate_vector_clock_fourier.md",
@@ -259,13 +265,127 @@
       "path": "research/2026-10-28-continuation/coupling_nonlocal_doblin_fourier_root_audit.md",
       "git_blob_sha": "ef27d915b8f85a4ab7ed970af3ace66ca7beb472",
       "title": "Root reconstruction of nonlocal Fourier contraction",
-      "status": "VERDICT: NO_GAP_FOUND for the stated consistent Markov velocity family"
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_fourier_lp_probe.py",
+      "git_blob_sha": "bbb1d8201562a189cc4e898106b7c449b7090d9a",
+      "title": "coupling_pair_fourier_lp_probe.py",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_fourier_reflection_lp_probe.py",
+      "git_blob_sha": "449435742f9312332c4034eed264a4c403bd638f",
+      "title": "coupling_pair_fourier_reflection_lp_probe.py",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_fourier_s1_c1.01_a0.01_N161_M12_J71_t-2_True.last.json",
+      "git_blob_sha": "de71d5b3c6ef7b002df6b549106bcb16d626daf0",
+      "title": "coupling_pair_fourier_s1_c1.01_a0.01_N161_M12_J71_t-2_True.last.json",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_fourier_s1_c1.1_a0.01_N161_M12_J71_t-2_True.last.json",
+      "git_blob_sha": "a3d6be0b2a6fc3ccb9fcf41f414594148d2cfbf4",
+      "title": "coupling_pair_fourier_s1_c1.1_a0.01_N161_M12_J71_t-2_True.last.json",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_fourier_s1_c2_a0.001_N321_M24_J91_t-0.5_True.last.json",
+      "git_blob_sha": "9b4fbc7f068767bdf5d28afd6b7c7b3841c3093f",
+      "title": "coupling_pair_fourier_s1_c2_a0.001_N321_M24_J91_t-0.5_True.last.json",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_lp_observed_results.json",
+      "git_blob_sha": "482f2d357f46b5c1880e24d4db0d52d15a4b1c9c",
+      "title": "coupling_pair_lp_observed_results.json",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_probe_ref_s1_c1p01_a01_N161.jsonl",
+      "git_blob_sha": "e4b7c09e898bb113a284fca9b35cc291c6eb7bff",
+      "title": "coupling_pair_probe_ref_s1_c1p01_a01_N161.jsonl",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_probe_ref_s1_c1p1_a01_N161.jsonl",
+      "git_blob_sha": "f97b33c3b2666c85f4794120425c7d2f5ff23afb",
+      "title": "coupling_pair_probe_ref_s1_c1p1_a01_N161.jsonl",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_probe_ref_s1_c2_a001_N321.jsonl",
+      "git_blob_sha": "81f71ede425f0709d02e86b6a36d2287e9b059af",
+      "title": "coupling_pair_probe_ref_s1_c2_a001_N321.jsonl",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_projective_boundary.md",
+      "git_blob_sha": "e44129e25eb5090f01357bd26a98f51eb68977d6",
+      "title": "Projective boundary matching for the pair-shift Lyapunov problem",
+      "status": "Status: exact algebraic reduction and tail test; no global barrier or"
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_projective_endpoint_lp_probe.py",
+      "git_blob_sha": "b1991e61be8b799a560d7fda54655d857b5ce33c",
+      "title": "coupling_pair_projective_endpoint_lp_probe.py",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_projective_midpoint_lp_probe.py",
+      "git_blob_sha": "99a08551527c0c130f471d904edb77957e48cc51",
+      "title": "coupling_pair_projective_midpoint_lp_probe.py",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_shift_reflection_remainder.md",
+      "git_blob_sha": "1d5c6ea32ad41d0d5173dcdcee4ff2e4eb6ff13a",
+      "title": "Reflecting the favorable part of the unused common jump channel",
+      "status": "Status: exact additional generator control for PCS; no Lyapunov profile"
     },
     {
       "path": "research/2026-10-28-continuation/coupling_pair_shift_synchronous_residual.md",
       "git_blob_sha": "e11e2f23c4a7406bc63c5767573781c1b118f447",
       "title": "Exact pair shift coupling with only the unmatched residual",
       "status": "Status: exact frozen-row/predictable-generator construction in d=1."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_unattributed_kinetic_pair_barrier_lp_last.json",
+      "git_blob_sha": "6e127ee4287949c62cca7ab530e5ae8063b34f71",
+      "title": "coupling_pair_unattributed_kinetic_pair_barrier_lp_last.json",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_unattributed_kinetic_pair_fourier_last.json",
+      "git_blob_sha": "270f257a5f2b3f101eae6d0e44e9fdf930f9e5f3",
+      "title": "coupling_pair_unattributed_kinetic_pair_fourier_last.json",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_unattributed_kinetic_pair_projective_last.json",
+      "git_blob_sha": "8727a8adf95ade5e8ee9f1a6c180093e2589f1cb",
+      "title": "coupling_pair_unattributed_kinetic_pair_projective_last.json",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_pair_uniform_ratio_lp_probe.py",
+      "git_blob_sha": "efdd80271a61045ac98a275ba7cffc0c87018d8e",
+      "title": "coupling_pair_uniform_ratio_lp_probe.py",
+      "status": "Exploratory numerical source or output; not a proof certificate."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_predictable_drift_tilt_cost.md",
+      "git_blob_sha": "60b965cc4fa62348f4778f5dc182101fb2b7a194",
+      "title": "Cost of creating a predictable drift by a stable jump tilt",
+      "status": "Status: complete auxiliary estimate; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_predictable_drift_tilt_independent_audit.md",
+      "git_blob_sha": "5530b3722b25ff8f30101100b28692665e9e7b71",
+      "title": "Independent audit of predictable stable drift-tilt cost",
+      "status": "Verdict: **NO GAP FOUND**. The conclusion is confined to the displayed"
     },
     {
       "path": "research/2026-10-28-continuation/coupling_scalar_clock_counter_audit.md",
@@ -275,9 +395,9 @@
     },
     {
       "path": "research/2026-10-28-continuation/coupling_small_contrast_exact_holder.md",
-      "git_blob_sha": "23fa14cca65b210e6085e57aaa91fc6928ee8888",
-      "title": "Exact Holder regularity for sufficiently small stable contrast",
-      "status": "Status: complete proper-class candidate using the repository's audited"
+      "git_blob_sha": "0f53e5ae1f3c7eb9cde60b778873d485fc5065d1",
+      "title": "An alternative compactness proof of the inherited small-contrast regime",
+      "status": "Status: alternative proof of an ALREADY ESTABLISHED repository regime,"
     },
     {
       "path": "research/2026-10-28-continuation/coupling_smooth_velocity_coordinate_independent_audit.md",
@@ -313,7 +433,7 @@
       "path": "research/2026-10-28-continuation/coupling_transverse_multistep_root_audit.md",
       "git_blob_sha": "6ffcc08c3d106ee0446cfcacbd61b73663f6027d",
       "title": "Root audit of the full transverse-alignment bound",
-      "status": "VERDICT: NO_GAP_FOUND in the stated common-filtration scope."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/coupling_uniform_monotone_clock_fourier.md",
@@ -346,10 +466,28 @@
       "status": "Status: exact geometric countertest, independent audit requested."
     },
     {
+      "path": "research/2026-10-28-continuation/entropy_compatibility_finite_perimeter_audit.md",
+      "git_blob_sha": "a860dd4dc67d4119995d5e7aaa5d2f70a14c1974",
+      "title": "Independent audit: injective Minty maps and finite exceptional perimeter",
+      "status": "Verdict: **NO GAP in the conditional implication**, including localization."
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_compatibility_fixed_minty_threshold_correction.md",
+      "git_blob_sha": "e73bb16e796c8d1dce9e49610c067f267a8c7433",
+      "title": "Fixed-Minty threshold corrections expose the hidden perimeter distribution",
+      "status": "Status: exact algebraic/distributional reduction. No source-sensitive"
+    },
+    {
       "path": "research/2026-10-28-continuation/entropy_compatibility_full_source_audit.md",
       "git_blob_sha": "f8f13e96fa7114bbd8f1bdcc1a8964e0ab6b99b1",
       "title": "Independent audit of full inverse hinge-source integrability",
       "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_compatibility_graph_shear_nonresidence.md",
+      "git_blob_sha": "fd1bff77b6e4d69a60039a585f734402ff8c0990",
+      "title": "A graph shear removes every velocity atom from a strictly convex Airy countertest",
+      "status": "Status: exact geometric strengthening of EWS; independent audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/entropy_compatibility_lipschitz_inverse_boundary_failure.md",
@@ -376,6 +514,18 @@
       "status": "Verdict: **NO GAP in the frozen/predictable generator construction and its stated scope.**"
     },
     {
+      "path": "research/2026-10-28-continuation/entropy_compatibility_projective_boundary_audit.md",
+      "git_blob_sha": "cf1ce98535a67f9885b56c4ce976c9d1c9007a45",
+      "title": "Independent audit of the projective pair-coupling boundary",
+      "status": "Verdict: **NO GAP in the exact algebraic reduction and its stated scope.**"
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_compatibility_reflection_remainder_audit.md",
+      "git_blob_sha": "7800e35815dccd0b152415ab4b9467a1a0c55f21",
+      "title": "Independent audit of favorable reflection in the unused common channel",
+      "status": "Verdict: **NO GAP in the additional generator control.**"
+    },
+    {
       "path": "research/2026-10-28-continuation/entropy_compatibility_regularized_inverse_coordinate.md",
       "git_blob_sha": "ba99d0ae2adf01d3f76ab8095764cf469e4ed74b",
       "title": "Adding epsilon t gives a full superquadratic inverse coordinate",
@@ -386,6 +536,42 @@
       "git_blob_sha": "07542addc431f348e311d27f4d88a00627463b9b",
       "title": "Saddle convexity does not freeze a moving singular carrier",
       "status": "Status: exact deterministic countertest. Independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_compatibility_small_contrast_audit.md",
+      "git_blob_sha": "76ceeabcab6ce0bde6143b90d221f1d30d30273e",
+      "title": "Independent audit: vanishing contrast and the actual spatial-label limit",
+      "status": "Verdict: **NO NEW GAP in this alternative proof of the proper small-contrast"
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_compatibility_uniform_threshold_countertest.md",
+      "git_blob_sha": "7967b159a7a0dfcbeb434e958dce2c5bd96ed23f",
+      "title": "Full Airy weak-Sard failure with a uniform inverse-gap bound at every threshold",
+      "status": "Status: complete geometric candidate; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_dual_weak_sard_root_source_check.md",
+      "git_blob_sha": "df22ba14f54b290de0da35e79b3b8d6537a7a617",
+      "title": "Root primary-source check for EWS",
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_fixed_minty_threshold_independent_audit.md",
+      "git_blob_sha": "10a99c59d584df50b1d5232466e726f45a48aa73",
+      "title": "Independent audit of the fixed-Minty threshold correction",
+      "status": "Verdict: **NO GAP FOUND**, under the explicitly imported MAR decomposition."
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_graph_shear_nonresidence_independent_audit.md",
+      "git_blob_sha": "1961f13c46fa3336e5f2af043a0c974394e23427",
+      "title": "Independent audit of graph-shear simultaneous nonresidence",
+      "status": "Verdict: **NO GAP FOUND** in the new graph-shear argument and its interfaces"
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_uniform_threshold_root_audit.md",
+      "git_blob_sha": "e1358dfa6e65d8bd573bdf1165a858f192209ae0",
+      "title": "Root reconstruction of the uniform-threshold Airy countertest",
+      "status": "Verdict: NO_GAP_FOUND in its geometric scope. No actual stable law or"
     },
     {
       "path": "research/2026-10-28-continuation/focal_kernel_exact_holder.md",
@@ -404,6 +590,12 @@
       "git_blob_sha": "e5f498a58e521ce0d3968a9074d09d825e52dac2",
       "title": "Independent audit of the free-focal coefficient Holder theorem",
       "status": "Verdict: **NO_GAP_FOUND** for the stated proper-class theorem, with its"
+    },
+    {
+      "path": "research/2026-10-28-continuation/general_closure_critical_tilt_audit.md",
+      "git_blob_sha": "10355ca4b03f3bb7192eb08096af708abf6f5f8f",
+      "title": "Independent audit of critical and subcritical jump-tilt costs",
+      "status": "Verdict: NO GAP FOUND in the stated bounded-relative-tilt class."
     },
     {
       "path": "research/2026-10-28-continuation/general_closure_finite_interlacing_trace_audit.md",
@@ -434,6 +626,18 @@
       "git_blob_sha": "e1996f92e33bf56b90e292cac1422d1800ed48c6",
       "title": "Independent audit: subcritical velocity-flow Fourier smoothing",
       "status": "Verdict: NO_GAP_FOUND in the stated auxiliary theorem. Its bounded"
+    },
+    {
+      "path": "research/2026-10-28-continuation/general_closure_temporal_pasting_audit.md",
+      "git_blob_sha": "cb321f2994c02680b3c790e1149466b005c816ec",
+      "title": "Independent audit of finite and porous temporal pasting",
+      "status": "Verdict: NO GAP FOUND in the revised sources, with exactly their stated"
+    },
+    {
+      "path": "research/2026-10-28-continuation/general_closure_vector_noncharacteristic_audit.md",
+      "git_blob_sha": "d18fa5b8d63b23858c8ee8266b0c5cd8f96eceeb",
+      "title": "Independent audit of the all-order vector acceleration corollary",
+      "status": "Verdict: NO GAP FOUND, conditional only on the explicitly imported and"
     },
     {
       "path": "research/2026-10-28-continuation/ihl_full_source_integrability.md",
@@ -472,6 +676,12 @@
       "status": "Verdict: NO GAP FOUND in MFR and MBL under their explicit finite-Radon"
     },
     {
+      "path": "research/2026-10-28-continuation/ihl_perpendicular_acceleration_reduction_audit.md",
+      "git_blob_sha": "2d330fd4aa088b7f841afb6387e6deab649b7074",
+      "title": "Independent audit of the perpendicular-acceleration reduction",
+      "status": "Verdict: NO GAP FOUND in the stated conditional implication."
+    },
+    {
       "path": "research/2026-10-28-continuation/ihl_phase_reduction_independent_audit.md",
       "git_blob_sha": "4d254dd91c8d9fb9caab77174bc2d4e20eeec707",
       "title": "Independent audit of the exact and nilpotent phase reductions",
@@ -508,10 +718,40 @@
       "status": "Status: complete proper-class candidate; independent audit requested."
     },
     {
+      "path": "research/2026-10-28-continuation/late_finite_temporal_pasting_exact_holder.md",
+      "git_blob_sha": "c5f63f15aefd9790a7f9fdc9da4e25feda9a0360",
+      "title": "Exact Holder regularity under a fixed finite number of temporal pastings",
+      "status": "Status: complete proper-class candidate; independent interface audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/late_porous_temporal_pasting_exact_holder.md",
+      "git_blob_sha": "8e4d6ecf30163009b4f83f1cdfed0a4eda38cac9",
+      "title": "Uniformly porous temporal switching permits infinitely many affine-clock pieces",
+      "status": "Status: complete proper-class candidate; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/late_singular_receiver_trace_reduction.md",
+      "git_blob_sha": "7a2072d98f00d9a13206d21e67c206a26dfc1d2b",
+      "title": "Singular occupation, fresh receivers, and the exact right-trace obligation",
+      "status": "Status: checked elementary reduction and failed direct-decay probe;"
+    },
+    {
+      "path": "research/2026-10-28-continuation/minty_actual_call_c1_root_audit.md",
+      "git_blob_sha": "de320c833e07250afc2fda153e8207ffdfc895fa",
+      "title": "Root audit of actual call-potential differentiability",
+      "status": "Verdict: NO_GAP_FOUND in the stated finite-second-moment scope."
+    },
+    {
       "path": "research/2026-10-28-continuation/minty_boundary_accelerated_autonomous_holder_audit.md",
       "git_blob_sha": "846c4faeadabcb663f131409b73b08ef392cccb7",
       "title": "Independent audit of the full accelerated-autonomous Holder theorem",
       "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/minty_boundary_actual_call_potential_c1.md",
+      "git_blob_sha": "7fb0ecb690295d33dc6e251f247c7dbdd6b9030a",
+      "title": "The actual finite-moment Airy potential is continuously differentiable",
+      "status": "Status: auxiliary actual-source regularity lemma; no finite-boundary"
     },
     {
       "path": "research/2026-10-28-continuation/minty_boundary_binary_filling_reduction.md",
@@ -550,6 +790,12 @@
       "status": "Status: conditional measure-theoretic reduction; independent audit requested."
     },
     {
+      "path": "research/2026-10-28-continuation/minty_boundary_nonbinary_tangential_lift.md",
+      "git_blob_sha": "7efcdd48f14c21f54796d12016feb3d8676c86ba",
+      "title": "A finite tangential lift needs binary multiplicity only on ordinary points",
+      "status": "Status: conditional strengthening of MBF; existence of the lift remains"
+    },
+    {
       "path": "research/2026-10-28-continuation/minty_boundary_open_vacuum_audit.md",
       "git_blob_sha": "6f0dce8ede263b1ba245e3e50918cef3a623582e",
       "title": "Independent audit of open dual-vacuum rigidity",
@@ -572,6 +818,12 @@
       "git_blob_sha": "41f43ea9aa96cf87dc46bc8f151c45705b89ec2c",
       "title": "Independent audit of the smooth-coordinate maximal lemma",
       "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/minty_injective_finite_perimeter_reduction.md",
+      "git_blob_sha": "caa5f189576b905af2a77e13a8e6618ef0261024",
+      "title": "Finite perimeter of the exceptional Minty set in the actual C1 class",
+      "status": "Status: conditional geometric reduction. The finite-perimeter premise"
     },
     {
       "path": "research/2026-10-28-continuation/nonlinear_scalar_phase_clock_obstruction.md",
@@ -646,6 +898,18 @@
       "status": "Status: complete conditional reduction; independent audit requested."
     },
     {
+      "path": "research/2026-10-28-continuation/phase_perpendicular_shifted_profile_independent_audit.md",
+      "git_blob_sha": "cc272ff38eb0dc5499cf9f6b3c23546875ddcfe6",
+      "title": "Independent audit of exact time encoding in a shifted profile",
+      "status": "Verdict: **NO GAP FOUND**, importing the separately audited LAR localization"
+    },
+    {
+      "path": "research/2026-10-28-continuation/phase_perpendicular_shifted_profile_reduction.md",
+      "git_blob_sha": "2997d1dd7eea022ff799a5341ca981d87b27c625",
+      "title": "Exact time encoding by a shifted profile",
+      "status": "Status: complete alternative proof candidate for the PAF implication."
+    },
+    {
       "path": "research/2026-10-28-continuation/position_independent_exact_holder.md",
       "git_blob_sha": "94d5aba1342b871016686e06c4137afea11b685e",
       "title": "Exact Holder estimate for position-independent increment-even kernels",
@@ -715,7 +979,7 @@
       "path": "research/2026-10-28-continuation/rank_dependent_displacement_dini_root_audit.md",
       "git_blob_sha": "fe1b7efbd9b5aec74444de1c5d3db76ffac630ef",
       "title": "Root reconstruction of dependent-displacement Dini recovery",
-      "status": "VERDICT: NO_GAP_FOUND in DDD1--3's fixed-prior conclusions."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/rank_dini_log_budget_singular_trace_diagnostic.md",
@@ -727,7 +991,7 @@
       "path": "research/2026-10-28-continuation/rank_dlc_independent_audit.md",
       "git_blob_sha": "33b150786c67dd0f5a44789b3ec5d5436af88eab",
       "title": "Independent audit of the Dini logarithmic-annulus covariance estimate",
-      "status": "Result: **NO_GAP_FOUND within the stated scope.**"
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/rank_free_curve_mixture_criterion.md",
@@ -781,13 +1045,13 @@
       "path": "research/2026-10-28-continuation/rank_hencl_bv_packing_countertest_audit.md",
       "git_blob_sha": "50c29b00617444316ab052515cbf90d9dc664a88",
       "title": "Construction-author audit of the rank-weighted BV upgrade",
-      "status": "VERDICT: NO_GAP_FOUND in the deterministic BV/cadlag strengthening."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/rank_hencl_bv_packing_independent_audit.md",
       "git_blob_sha": "6d6e02111e9c12a8be9b83bde8e8fa191f199cf8",
       "title": "Independent audit of the rank-weighted BV packing upgrade",
-      "status": "VERDICT: NO_GAP_FOUND in the stated deterministic BV/cadlag upgrade."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/rank_hencl_bv_packing_upgrade.md",
@@ -823,7 +1087,7 @@
       "path": "research/2026-10-28-continuation/rank_log_transport_dini_label_blur.md",
       "git_blob_sha": "77bbb229a15e1a8fba87e97ccff2d449c7209c28",
       "title": "Logarithmic transport controls Dini label uncertainty after spatial noise",
-      "status": "matching proposal of `/root`. Status: proved auxiliary implication;"
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/rank_log_transport_dini_label_blur_independent_audit.md",
@@ -871,7 +1135,7 @@
       "path": "research/2026-10-28-continuation/rank_moving_singular_quantile_carriers_audit.md",
       "git_blob_sha": "05213ec8e60ff9e9ad37414f0b89edd1483fab5d",
       "title": "Independent audit of moving singular quantile carriers",
-      "status": "VERDICT: NO_GAP_FOUND."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/rank_periodic_integrated_martingale_rigidity.md",
@@ -907,7 +1171,7 @@
       "path": "research/2026-10-28-continuation/rank_quantile_cantor_envelope_root_audit.md",
       "git_blob_sha": "56c3513bb1ab4df2c1d0847d44dba00658907f43",
       "title": "Root audit of the Cantor quantile envelope",
-      "status": "VERDICT: NO_GAP_FOUND in QCE's exact single-observed-path scope."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/rank_sharp_pair_finite_crossings.md",
@@ -931,7 +1195,7 @@
       "path": "research/2026-10-28-continuation/rank_stopped_discounted_dini_root_audit.md",
       "git_blob_sha": "725440e365ae50c8b1b23e039e870ce4da936988",
       "title": "Root audit of conditional stopped Dini budgets",
-      "status": "VERDICT: NO_GAP_FOUND under the stated common-filtration hypotheses."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/rank_translating_periodic_martingale_obstruction.md",
@@ -943,7 +1207,7 @@
       "path": "research/2026-10-28-continuation/rank_translating_periodic_martingale_root_audit.md",
       "git_blob_sha": "b708a1b34f0ad57fdd6dc7aa3d9d23f218549765",
       "title": "Root audit of the translating-periodic martingale obstruction",
-      "status": "VERDICT: NO_GAP_FOUND in TPM1--TPM5 with the stated true-martingale,"
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_actual_law_hadamard_obstruction.md",
@@ -985,7 +1249,7 @@
       "path": "research/2026-10-28-continuation/row_autonomous_phase_singularity_root_audit.md",
       "git_blob_sha": "7accef03725849c9c91f068a64f6c149249432ec",
       "title": "Root audit of autonomous phase-singularity extensions",
-      "status": "VERDICT: NO_GAP_FOUND, conditional only on the already separately audited"
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_autonomous_velocity_singularity_smooth_space.md",
@@ -1015,7 +1279,7 @@
       "path": "research/2026-10-28-continuation/row_binary_dini_commutator.md",
       "git_blob_sha": "194f213fa829d6d1ce9edbb10fbb0aae07b642ec",
       "title": "A binary-label commutator paid by actual Dini uncertainty",
-      "status": "binary covariance mechanism. Status: complete auxiliary candidate;"
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_binary_dini_commutator_independent_audit.md",
@@ -1033,19 +1297,19 @@
       "path": "research/2026-10-28-continuation/row_binary_relative_entropy_comparison_audit.md",
       "git_blob_sha": "579903161b8d2b84dd858a394180228c388ee47a",
       "title": "Independent audit of the bounded-tilt posterior KL comparison",
-      "status": "VERDICT: NO_GAP_FOUND in BRC1--3's stated auxiliary scope."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_binary_shannon_dini_interface.md",
       "git_blob_sha": "ca96985393c1a2d8a17ab3f3d6b46e28175bf24c",
       "title": "Binary Shannon entropy: actual radial errors and stopping information",
-      "status": "label proposal. Status: complete auxiliary candidate; audit requested."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_binary_shannon_dini_interface_audit.md",
       "git_blob_sha": "4c5e58f791573ef9269cb23f49c4ae0901cbfac0",
       "title": "Independent audit of the binary Shannon Dini interface",
-      "status": "VERDICT: NO_GAP_FOUND within BSD1--6's stated auxiliary scope."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_compact_velocity_no_power_interpolation.md",
@@ -1057,7 +1321,7 @@
       "path": "research/2026-10-28-continuation/row_compact_velocity_no_power_interpolation_root_audit.md",
       "git_blob_sha": "439bd87da3d1922e1769cf58755abf279812992a",
       "title": "Root audit of compact-prior information non-interpolation",
-      "status": "VERDICT: NO_GAP_FOUND in the stated static-prior scope."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_dini_information_no_power_interpolation.md",
@@ -1147,7 +1411,7 @@
       "path": "research/2026-10-28-continuation/row_microscopic_complexity_implantation_root_audit.md",
       "git_blob_sha": "b7e546791695807cf87735648ac6a93471590ab7",
       "title": "Root reconstruction of microscopic coefficient implantation",
-      "status": "VERDICT: NO_GAP_FOUND in MCI1--4's stated conditional, prelimit scope."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_microscopic_complexity_implantation_vector_check_audit.md",
@@ -1171,13 +1435,13 @@
       "path": "research/2026-10-28-continuation/row_shear_smoother_design_probe.md",
       "git_blob_sha": "eea7618e121d8115251d4c22efc9f1f97d2ece6d",
       "title": "What changing the shear smoother can and cannot make positive",
-      "status": "request to test stronger auxiliary coercivity. Status: exact auxiliary"
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_shear_smoother_design_root_audit.md",
       "git_blob_sha": "3ad1d1936b4d21560fb8b55ef3bc3f6da6e10dd3",
       "title": "Root audit of the shear-smoother design identities",
-      "status": "VERDICT: NO_GAP_FOUND within the specified shear-mixture class."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_shell_resonance_pure_phase_singularity.md",
@@ -1333,7 +1597,7 @@
       "path": "research/2026-10-28-continuation/source_hencl_full_spatial_support_audit.md",
       "git_blob_sha": "f0b6d46a137cdc3b94a40dbc81e9409d6be3c8b5",
       "title": "Independent audit of full spatial support in the Hencl diagnostic",
-      "status": "Result: NO_GAP_FOUND."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/source_hencl_gaussian_rank_profile.md",
@@ -1363,7 +1627,7 @@
       "path": "research/2026-10-28-continuation/source_hencl_two_density_crossing_audit.md",
       "git_blob_sha": "24ade26935b801d2ae8f5880216e80a7918c826f",
       "title": "Independent audit of the two-density crossing countertest",
-      "status": "VERDICT: NO_GAP_FOUND in HTC1--7's stated deterministic scope."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/source_hencl_two_density_crossing_obstruction.md",
@@ -1375,7 +1639,7 @@
       "path": "research/2026-10-28-continuation/source_hencl_two_density_quantile_audit.md",
       "git_blob_sha": "52aeabf7472da10b27350bfada38ad78a088fdbf",
       "title": "Independent audit of the two-density Hencl construction",
-      "status": "Result: NO_GAP_FOUND in HTC's stated Lipschitz-path theorem and scope."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/source_hinge_hamiltonian_entropy_gap.md",
@@ -1537,7 +1801,7 @@
       "path": "research/2026-10-28-continuation/source_spacetime_and_crossing_capacity_audit.md",
       "git_blob_sha": "d61e6f0f2bad32ba435792fcfcf42d65bfd3e7c7",
       "title": "Independent audit of spacetime and crossing-time capacity",
-      "status": "Outcome: NO_GAP_FOUND in the stated corollaries of PTC."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/source_subcritical_curve_mixture.md",
@@ -1579,7 +1843,7 @@
       "path": "research/2026-10-28-continuation/source_subcritical_universal_radial_audit.md",
       "git_blob_sha": "a9abc50ffdb91b590837243a50b624cd7f9a8b94",
       "title": "Independent audit of the strengthened universal radial-projection argument",
-      "status": "/root/l1_countertest. Verdict: NO_GAP_FOUND in that addition."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/source_supercritical_phase_energy.md",
@@ -1597,7 +1861,7 @@
       "path": "research/2026-10-28-continuation/source_transverse_cantor_time_audit.md",
       "git_blob_sha": "868b643f0a0cd32cd4e20fad76770cd00ea65096",
       "title": "Independent audit of the transverse Cantor-time countertest",
-      "status": "Result: NO_GAP_FOUND."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/source_transverse_cantor_time_countertest.md",
@@ -1609,7 +1873,7 @@
       "path": "research/2026-10-28-continuation/source_transverse_cantor_time_root_audit.md",
       "git_blob_sha": "8e50a0569ee0cd8f1313c84449bf241b131682bb",
       "title": "Root audit of the transverse Cantor-time countertest",
-      "status": "VERDICT: NO_GAP_FOUND in the stated one-reference and finite-jump scopes."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/source_transverse_cross_overlap.md",
@@ -1621,7 +1885,7 @@
       "path": "research/2026-10-28-continuation/source_transverse_crossing_root_audit.md",
       "git_blob_sha": "fcbe844b66a5330b99cd24ab684197bd1f70621f",
       "title": "Root audit of transverse overlap and separation-potential tails",
-      "status": "VERDICT: NO_GAP_FOUND in their stated d=1 actual-law scopes."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/source_velocity_resolved_anomaly.md",
@@ -1657,13 +1921,49 @@
       "path": "research/2026-10-28-continuation/truncated_baseline_interlacing_density.md",
       "git_blob_sha": "289c16f3fa2521eea1e591e26979c92315bf116f",
       "title": "Finite interlacing preserves phase densities for a truncated stable baseline",
-      "status": "Date: 2026-10-28. Author: /root. Status: written auxiliary proof; independent audit pending."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/truncated_baseline_interlacing_density_audit.md",
       "git_blob_sha": "4bd0f4b31b8dbcae0b0f85e07a2ce5e163105d2a",
       "title": "Independent audit of truncated-baseline interlacing",
       "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/vector_acceleration_bounded_ratio_holder.md",
+      "git_blob_sha": "2caa6d3d930cd1a78c512a713cae54be1ff64745",
+      "title": "Vector acceleration with controlled transverse size",
+      "status": "Status: complete proper-class candidate; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/vector_acceleration_bounded_ratio_independent_audit.md",
+      "git_blob_sha": "1f30adb15ae326abfa216171eca76f1f5ab8c6bc",
+      "title": "Independent reconstruction of the controlled vector-acceleration theorem",
+      "status": "Verdict: **NO GAP FOUND**, relative to the separately audited original-classical"
+    },
+    {
+      "path": "research/2026-10-28-continuation/vector_acceleration_noncharacteristic_all_order_corollary.md",
+      "git_blob_sha": "11f95108d1e9aaa5396536ff77484de8f9d6244f",
+      "title": "All-order vector acceleration away from phase-characteristic velocities",
+      "status": "Status: complete proper-class corollary; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/vector_acceleration_root_audit.md",
+      "git_blob_sha": "d7979ec2669b0f0f43ae0b22e9fbb3483f9e177a",
+      "title": "Root reconstruction of the controlled transverse-acceleration theorem",
+      "status": "Verdict: NO_GAP_FOUND, importing the explicitly audited QPU/QLP/DMT"
+    },
+    {
+      "path": "research/2026-10-28-continuation/vector_acceleration_scale_envelope_holder.md",
+      "git_blob_sha": "8605945fb6580e33d0adf6ab6ff32605d488bbdf",
+      "title": "The exact scale envelope for vector acceleration",
+      "status": "Status: complete proper-class corollary candidate; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/vector_acceleration_scale_envelope_independent_audit.md",
+      "git_blob_sha": "49c166532cfe294e8fe61fd16888006a6da919a0",
+      "title": "Independent audit of the vector-acceleration scale envelope",
+      "status": "Verdict: **NO GAP FOUND**, importing the separately audited VAP3--5,"
     }
   ]
 }

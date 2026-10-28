@@ -141,3 +141,6 @@ The [result map](research/2026-10-28-continuation/README.md) adds the audited La
 
 
 Continuation b ninth milestone: [all-order uniform accelerated-autonomous theorem](research/2026-10-28-continuation/quadratic_phase_uniform_exact_holder.md), [root reconstruction](research/2026-10-28-continuation/quadratic_uniform_root_audit.md), [transverse-acceleration boundary](research/2026-10-28-continuation/phase_perpendicular_acceleration_full_target_reduction.md), and [full Airy weak-Sard countertest](research/2026-10-28-continuation/entropy_compatibility_dual_weak_sard_countertest.md). The unrestricted target remains unresolved; source and separate audits retain exact hypotheses.
+
+
+Continuation b tenth milestone: [all-order transverse scale envelope](research/2026-10-28-continuation/vector_acceleration_scale_envelope_holder.md), [porous temporal pasting](research/2026-10-28-continuation/late_porous_temporal_pasting_exact_holder.md), and [uniform all-threshold Airy countertest](research/2026-10-28-continuation/entropy_compatibility_uniform_threshold_countertest.md). The countertest still lacks actual finite positive source production. See the continuation result map for exact audits, restrictions, and preserved numerical noncertificates.
