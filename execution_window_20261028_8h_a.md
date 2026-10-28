@@ -14,3 +14,10 @@ Status: ACTIVE. AUTO execution; mathematical target unresolved.
 - Original target matches launch_message.txt and inherited checkpoint exactly.
 
 An execution boundary must be recorded when actually observed; neither elapsed hours nor background continuation will be invented.
+
+## Observed milestones
+
+- 09:07:34 UTC: initial clock and window start.
+- Remote reopening commit e5583edb0ed2c0abdfa768d2ba380ead019d74ce recorded the exact target and fixed deadline.
+- First substantive milestone was pushed and read back at 2fb39fd63cbbafc34299ab6d2aa6e65b99a80ed5. It preserves all initial tree entries and the new proof/audit notes.
+- 10:54:13 UTC: second mathematical snapshot being prepared; 1 hour 46 minutes 39 seconds of wall-clock time since launch. Work remains ACTIVE, with the same 17:07:34 deadline. This is not an end-of-execution checkpoint.

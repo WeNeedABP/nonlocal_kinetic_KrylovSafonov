@@ -80,15 +80,28 @@ These are navigation claims; inspect the linked statements and proofs before a l
 - FGR/FSD/CPO: equivalent finite Gaussian resets retain that same label; tagged Gaussian-observed actual/free error is C_T[q^(-sigma)+q^(-1-sigma)r^(-sigma)], sigma=2s. Positive observed risk persists even at r=L q^(-1-1/sigma), fixed sufficiently large L. Unsmoothed overlap remains unproved. Sources: finite_gaussian_reset_equivalence_20261027a.md, fast_reset_free_semigroup_duhamel_20261027a.md, critical_prefactor_reset_overlap_20261027a.md.
 - Original full jump energy and original-jump renewal bounds are preserved in research/2026-10-28/manuscripts/all_order_kinetic_compactness.tex and its AUDIT.md/FRONTIER.md. They do not by themselves supply young-age or changing-law traces.
 
-## New-window mathematical progress (first substantive milestone)
+## New-window mathematical progress (active second milestone)
 
 See research/2026-10-28-window/README.md and its indexed proof/audit files.
 
 - EAD/EDH extend all-order Hölder regularity to k=<b,c>+r with bounded Hilbert factor norm R_H and uniform square-Dini remainder norm integral_(|w|<1)|r|²|w|^(-d)dw<=D². Constants additionally depend on R_H,D. A sparse-annulus example proves strict enlargement of the previous coefficient class. Separate entropy and closure-interface audits found no new gap; inherited HHC geometry is explicit.
-- CHX strengthens little-critical hyperplane exclusion to every finite critical spatial C^(1/(1+sigma)) norm, even a finite liminf modulus along one scale sequence. Root reconstructed the rare-jump conditional escape and upward-martingale step. The compact-family tube/determinant extension is undergoing a separate reconstruction. No Borel-field regularity is inferred.
+- CHX strengthens little-critical hyperplane exclusion to every finite critical spatial C^(1/(1+sigma)) norm, even a finite liminf modulus along one scale sequence. Root reconstructed the rare-jump conditional escape and upward-martingale step. The compact-family tube/determinant extension has passed a separate scoped reconstruction. No Borel-field regularity is inferred.
 - PRE proves exact leading actual reset path entropy (1+sigma/2)qT log q+O(qT) and loss of uniform likelihood integrability. PET localizes a necessary concentration to the actual time/position occupation: its relative entropy must grow at least c log log q. A subsequential o(log log q) projected upper bound, suitable relative Lp bound, or relative UI would close the trace; these remain unproved.
 - MC gives an actual short-time obstruction to pure square-root source payment of the mixed current; it does not refute fixed-time closure. Finite-band homogenization is legal but its available scale/likelihood certificate is incompatible.
 - EAO disproves the proposed blanket finite-weight-approximation inference for one fixed prior/kernel. SLP and MKF rule out concrete slowly vanishing stationary and finite-end-state kinetic front counterexample architectures; neither is a target counterexample.
+
+Additional results after the first pushed milestone:
+
+- SMT preserves the exact MRP clipped near-binary source and full energy budgets under arbitrarily fast finite sign thinnings, with constants independent of removal rate. The proof first uses the UNCLIPPED martingale and pointwise overshoot envelope under the new law, then Tanaka clipping. It removes the earlier old-law source-transfer premise, but does not pay the retained inward current. Separate audit: entropy_approximation_sharp_martingale_thinning_audit.md.
+- OJS conditions on a deterministic-intensity selected ORIGINAL jump skeleton and retains residual compensated martingales by orthogonality. Its ballistic barycenter and covariance formulas do not imply endpoint density; causal time-integrated use remains open.
+- WGC/CDG exclude whole-occupation velocity graphs with spatially continuous (or in d=1 cadlag) sections and Borel time. ICG/ACT extend critical graph exclusion to transverse regularity under an affine spacetime clock; transformed kernels lose evenness but have cutoff drift O(h^(2-sigma)). None applies to an arbitrary Borel singular carrier without its required trace or regularity.
+- WVP proves an unconditional weighted conditional-variance balance and cubic commutator budget, with quantitative approximate-graph consequences. VSF exhibits exact singular-source/ac-flux compensation for that nonlinear functional in a finite-reset model; that model has no stable lower bound and is not a target counterexample.
+- PFS/SDL give actual projected reset score/Fisher identities and a defect-localized risk derivative; the available critical-scale derivative bound is nonintegrable. AEC proves the required projected entropy bound only for deterministic additive kernels and bounded initial states.
+- RRM supplies a single global operational-law realization for bounded C2 Riccati Pucci profiles. REX/ROS give uniform explosion and actual overshoot estimates. MFO's moving backward center cancels the large drift, permitting an ordinary nonlocal PARABOLIC estimate and excluding all such profiles for every 0<sigma<2, without tail traces. Root reconstructed MFO and independently opened its exact primary corollary; fresh separate audit is tracked in the source index.
+- OSD direct time-erased spatial domination and its pointwise temporal-label-trace extension, and CAO conditional open-region elliptic overlap, are new candidates being independently checked. Their extra hypotheses must not be discarded.
+- The older stationary_holder.md already proves the full stationary d=1 restricted theorem at all orders and arbitrary contrast. Its complete inherited audit was recovered; no new stationary target theorem is claimed from rediscovering its crossing mechanism.
+
+All new filenames in this list are within research/2026-10-28-window unless an older root-level filename is specified. The source/hash index and corresponding audits identify exact reviewed versions. Active candidates may change after this snapshot.
 
 ## Active mathematical obligations and workers
 
@@ -105,4 +118,8 @@ The full previous checkpoint is checkpoint_before_20261028a.md; no supporting ma
 
 ## Next action
 
-Derive a quantitative finite-intensity likelihood/label-trace transfer using the actual stable component, and compare its constants with the critical Gaussian-overlap scale. Independently test spatial-label rigidity and the macroscopic mixed current. Save each proved implication, failed estimate and exact remaining obligation; do not call a conditional reduction a solution.
+Use the strengthened actual sign-thinned family and selected-jump conditional martingale identities to test a time-integrated label-overlap estimate. Audit temporal-trace exclusion and conditional elliptic overlap, keeping their extra premises visible. Continue the exact projected-likelihood/young-age trace and fixed-time mixed-current obligations. The next counterexample probe is the vector planar profile and its two-halfspace gluing interface, not another one-dimensional Riccati variant.
+
+## Latest remote and timing record
+
+Last verified pushed main before this snapshot: 2fb39fd63cbbafc34299ab6d2aa6e65b99a80ed5, tree d5a67d89c8de80a465634a8d12e4d5b94883bcdc. This second snapshot is being prepared with an expected-head non-force update and will preserve every other remote file. At 10:54:13 UTC, measured wall-clock elapsed since launch was 1:46:39. Work is ACTIVE; there is no execution boundary and the fixed deadline remains 17:07:34 UTC.

@@ -85,3 +85,7 @@ SUMMARY: Active exact-target continuation and fixed execution window; research n
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete target and current obligations in checkpoint.md.
 READ_NEXT: checkpoint.md.
 
+
+## Active second milestone — 28 October, 10:54 UTC
+
+[Updated result map](research/2026-10-28-window/README.md), [source/hash index](research/2026-10-28-window/SOURCE_INDEX.md), and [manifest](research/2026-10-28-window/manifest.json) preserve new exact proofs and scoped audits. Actual sharp-martingale sign thinning now has rate-independent source/energy bounds; selected-jump skeleton conditioning preserves residual martingales; affine-clock and whole-graph exclusions retain explicit extra hypotheses; and moving-frame parabolic regularity closes the one-dimensional Riccati family at the critical order. The original all-order time-dependent target remains unresolved. The older complete stationary d=1 theorem and its full audit have been restored to the overview.

@@ -20,13 +20,15 @@ verbatim in [checkpoint.md](checkpoint.md).
 
 ## New continuation results — active window
 
-The [new result map](research/2026-10-28-window/README.md) records a strict
-extension of the all-order Hilbert-factor theorem by square-Dini increment
-remainders, critical-Hölder hyperplane exclusion, and an exact projected
-likelihood concentration criterion for the reset trace. Each added
-hypothesis and audit scope is explicit. The unrestricted target remains
-unresolved; the next task is controlling the actual projected likelihood
-or the fixed-time mixed current.
+The [new result map](research/2026-10-28-window/README.md) records the all-order
+square-Dini extension, critical hyperplane and affine-clock exclusions,
+actual sharp-martingale sign thinning with rate-independent source and
+energy budgets, and projected reset likelihood/score criteria. The
+[moving-frame Riccati theorem](research/2026-10-28-window/counterexample_probe_moving_frame_outflow.md)
+excludes the bounded one-dimensional degree-zero profile family at every
+order, including the critical order. All added hypotheses and review scopes
+remain explicit. The main unresolved step is actual projected-label overlap
+or cancellation of the fixed-time mixed current.
 
 ## Conversation synthesis incorporated on 28 October
 
@@ -47,6 +49,13 @@ young-age trace, changing-reset-law prediction, the macroscopic mixed current,
 and the unrestricted all-order target remain unresolved.
 
 ## Strongest established results
+
+The inherited [stationary d=1 theorem](stationary_holder.md), with its
+[complete scoped audit](stationary_holder_audit.md), proves the requested
+type of Hölder bound at every order and arbitrary contrast for solutions
+independent of physical time. Its fixed-set crossing argument does not
+apply to general moving spacetime sets. This established restricted result
+was missing from the shorter overview and is restored here.
 
 The [near-local theorem](near_local_exact_target_corollary_20261026b.md)
 proves the exact target for each fixed d,lambda,Lambda and all s sufficiently
