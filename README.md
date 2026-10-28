@@ -30,6 +30,15 @@ order, including the critical order. All added hypotheses and review scopes
 remain explicit. The main unresolved step is actual projected-label overlap
 or cancellation of the fixed-time mixed current.
 
+The [affine-phase theorem](research/2026-10-28-window/label_rigidity_affine_phase_holder.md)
+now proves the requested all-order estimate for every solution
+f=F(a t+b.x,v), in every velocity dimension, uniformly in a and b.
+The [endpoint segregation construction](research/2026-10-28-window/entropy_approximation_kinetic_endpoint_segregation.md)
+shows that general fixed-time spatial smoothing is false even for actual
+stable kinetic laws with the same smooth initial density. For those laws,
+[all preterminal marginals have positive densities](research/2026-10-28-window/label_rigidity_kes_preterminal_density.md);
+this is not a counterexample to the target or the all-time label reduction.
+
 ## Conversation synthesis incorporated on 28 October
 
 The [proof synthesis](research/2026-10-28/README.md) preserves five complete
@@ -81,6 +90,17 @@ and openness of good parameters](good_parameter_openness_liouville_equivalence_2
 still allows degeneration at a positive lower endpoint.
 
 ## Current bottleneck and next concrete action
+
+The newest active estimate is [conditional quadratic retention and production](research/2026-10-28-window/reset_trace_ballistic_weight_quadratic_production.md):
+the actual stable evolution retains a quantified incoming quadratic form
+and creates fresh velocity variance, in every dimension and order.
+[A free-law obstruction](research/2026-10-28-window/sublinear_observed_coercivity_free_law_obstruction.md)
+proves that even stronger AVERAGED covariance bounds alone cannot force
+overlap. The next action is to use the conditional estimate together with
+the label's persistence in physical time. The exact
+[temporal regression identity](research/2026-10-28-window/temporal_binary_regression_system.md)
+has positive collision production, but its spatial transport remainder is
+still unpaid. See the [third scoped root reconstruction](research/2026-10-28-window/root_third_results_audit.md).
 
 The [limiting spatial-label reduction](limiting_spatial_label_partition_20261027a.md)
 shows that target failure produces an ACTUAL conservative stable-comparable

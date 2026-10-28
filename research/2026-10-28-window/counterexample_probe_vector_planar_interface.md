@@ -102,13 +102,21 @@ more than enough. The value at the single point (0,0) need not be
 specified for the nonlocal integral and is not used.
 
 A uniformly bounded source gives the same needed zero-source
-inequality at the maximum below: apply its inequality at
+inequality at the maximum below, provided the bounded-source
+viscosity/Pucci inequality holds ON the punctured interface too:
+apply its inequality at
 (0,epsilon theta_*), with the test patch scaled by epsilon.
 The degree-zero trace and order-sigma velocity scaling multiply
 the extremal by epsilon^(-sigma), while the source remains
 bounded. Multiply by epsilon^sigma and send epsilon to zero.
 Thus this statement also applies to the original bounded-source
 architecture in a neighborhood of the singular origin.
+An a.e. equation only off q=0 does not supply this premise by itself.
+For a classical architecture across q=0, a compact receiving-velocity
+cutoff first makes the extremal continuous; the a.e. bound then
+passes to the interface, with its bounded-tail error. The global
+maximum test and scaling let that error be included in the bounded
+source before epsilon tends to zero.
 
 Choose theta_* on the sphere with g(theta_*)=S. By (VPI3.1),
 f(0,theta_*) is a global maximum of f on its defined punctured

@@ -103,14 +103,26 @@ Additional results after the first pushed milestone:
 
 All new filenames in this list are within research/2026-10-28-window unless an older root-level filename is specified. The source/hash index and corresponding audits identify exact reviewed versions. Active candidates may change after this snapshot.
 
+## Third milestone: actual conditional noise and exact obstructions
+
+- APH/PSH prove the exact all-order Holder bound for f=F(a t+b.x,v), uniformly in the affine phase, in every velocity dimension. General t,x dependence remains open. Independent audits accompany both proofs.
+- KES constructs, at one prescribed final time, two actual stable kinetic laws for the SAME even coefficient and SAME smooth compact product initial density, with singular spatial marginals, at every order and every strict contrast. Its nonkinetic antecedent was freshly reconstructed. KPD proves strictly positive smooth spatial densities at every preterminal time for these particular constructed laws. KFE therefore refutes a generic fixed-endpoint projected reset entropy/UI assertion, not the time-averaged PET criterion or the LSP all-time label reduction.
+- CAO conditional covariance overlap on an open uniformly elliptic spacetime region and OSD original-law time-erased spatial domination have now passed separate audits. TFS gives actual tagged full phase support, forcing essential covariance degeneracy in EVERY open spacetime ball if LSP fails. TEO excludes pointwise temporal traces; TCK isolates an unpaid conditional crossing-time UI premise.
+- MGE/MEX/MRE exclude monotone and one-sided-Lipschitz velocity relations at each positive deterministic time, including partial Borel carriers and multivalued relations. The extension and relation steps have separate audits. Arbitrary Borel graphs do not have the required geometric decomposition; inherited COG remains an obstruction.
+- NVC gives an actual natural-scale CONDITIONAL incoming-square plus fresh-variance lower bound in dimension one, sigma>1. BQP gives an independent generator proof, near-identity retention on short windows, and all-dimensional/all-order conditional matrix production with heavier observation tails. These estimates retain the ACTUAL predictable coefficients, do not freeze future laws, and explicitly use bounded jumps after the legitimate suppression reduction.
+- SOC gives an actual FREE-law all-time separated-label example with full support, exponential moments, zero moment-current divergence, and an averaged covariance lower bound c r^a for arbitrarily small a>0. Thus averaged covariance, even stronger than NVC's consequence, cannot alone close the problem. SOC lacks stable lower noise and does not satisfy NVC/BQP's positive conditional source. NVC's earlier proposed averaged route was corrected.
+- TBR proves an exact temporal affine-regression entropy identity with positive collision production and no kernel covariance term. Its transport error is currently bounded by C log(1/r) F_r/r. The complete scoped audit found no gap, but that error is NOT paid by the available logarithmic label-risk estimate. Higher fixed polynomial degrees have a paid collision inequality, with unclosed transport/degree passage.
+- POF sharpens the inherited full-kernel, all-order occupation Fourier estimate using a free Poisson corrector and a uniform-center velocity slab estimate. It has a complete independent audit. Fourier decay is not absolute continuity. Paired and multifrequency OU calculations are restricted model probes, not target constructions.
+
+See root_third_results_audit.md in the current-window directory for the root's exact reconstruction scope and remaining interfaces. File hashes and all individual audits are in its SOURCE_INDEX.md and manifest.json. No claim here silently upgrades a proper-class theorem to the unrestricted target.
+
 ## Active mathematical obligations and workers
 
-1. Reset trace: for the ONE LSP failure law, find q_n→infinity and observation predictors whose squared label error tends to zero at a permitted FRTC/CPO scale. Root worker reset_trace studies actual finite-intensity perturbations and retained prelimit information.
-2. Spatial rigidity: exclude arbitrary Borel conserved spatial labels using actual stable dynamics, without assuming conditional hyperplane regularity. Worker label_rigidity studies occupation currents and equivalent controls.
-3. Mixed current: pay the fixed-positive-horizon mixed label-reveal current in standard_unrevealed_future_copy_balance_20261027a.md and finite_scale_mixed_current_reduction_20261027a.md. Worker mixed_current studies this on the original evolved law; microscopic terms are already paid.
-4. Root: audit interfaces, investigate fixed-law young-reset information and changing-law trace rates, maintain exact target and preservation.
-
-Fixed-q recent-reset UI/entropy would imply projected absolute continuity in the recorded class, but alone would not prove overlap or the changing-q predictor. Fixed-law equivalence, strong path approximation and Frostman control alone have scoped counterexamples. Generic nonkinetic common-generator mixing fails; that example is not a kinetic counterexample. Do not repeat these failed implications without new actual-generator information.
+1. Combine the all-time exact label I=chi(t,X_t) with NVC/BQP's conditional parent retention and fresh stable variance. A spatial-only recurrence is not justified: the parent center is X_s+delta V_s. Workers entropy_approximation and label_rigidity investigate temporal use.
+2. Improve TBR's actual temporal regression estimate or an inverse-variance entropy so its transport flux can be paid on the available label-risk budget. Workers mixed_current and reset_trace retain the original evolved coefficients and every remainder.
+3. Independently preserve the earlier precise routes: a changing-reset-law zero-error predictor at the FRTC/CPO scale, or payment of the fixed-positive-horizon original mixed reveal current. Neither follows from fixed-q equivalence, generic fixed-endpoint smoothing, or averaged covariance.
+4. Counterexample probe: test whether nonlinear accumulated kinetic shell responses can overcome the proved first-response suppression. No admissible all-time counterexample or classical target counterexample is available.
+5. Root: reconstruct load-bearing interfaces, test fresh temporal mechanisms, keep the exact target and fixed deadline, and save ordinary task-owned commits without disturbing unmaterialized remote files.
 
 ## Preservation and constraints
 
@@ -118,8 +130,8 @@ The full previous checkpoint is checkpoint_before_20261028a.md; no supporting ma
 
 ## Next action
 
-Use the strengthened actual sign-thinned family and selected-jump conditional martingale identities to test a time-integrated label-overlap estimate. Audit temporal-trace exclusion and conditional elliptic overlap, keeping their extra premises visible. Continue the exact projected-likelihood/young-age trace and fixed-time mixed-current obligations. The next counterexample probe is the vector planar profile and its two-halfspace gluing interface, not another one-dimensional Riccati variant.
+Use the retained CONDITIONAL incoming quadratic form and new variance together with exact all-time spatial visibility. Test a temporal entropy/cancellation that distinguishes the stable law from SOC, while retaining the ballistic parent shift and the cubic or regression transport flux. Continue the nonlinear shell-response feasibility check in parallel. Do not reopen the disproved generic endpoint smoothing, averaged-covariance-only, or pointwise-regression shortcuts without new information.
 
 ## Latest remote and timing record
 
-Last verified pushed main before this snapshot: 2fb39fd63cbbafc34299ab6d2aa6e65b99a80ed5, tree d5a67d89c8de80a465634a8d12e4d5b94883bcdc. This second snapshot is being prepared with an expected-head non-force update and will preserve every other remote file. At 10:54:13 UTC, measured wall-clock elapsed since launch was 1:46:39. Work is ACTIVE; there is no execution boundary and the fixed deadline remains 17:07:34 UTC.
+Last verified pushed main before this snapshot: 70e872abf9cba03d6dbf5f3697be4359661f3e8c, tree c680e381e5befd004ce982727357ff6253cab568. This third snapshot is being prepared with an expected-head non-force update and preserves every other remote file. At 12:28:00 UTC, measured wall-clock elapsed since launch was 3:20:26. Work is ACTIVE; there is no execution boundary and the fixed deadline remains 17:07:34 UTC.

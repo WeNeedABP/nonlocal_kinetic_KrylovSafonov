@@ -1,0 +1,13 @@
+{
+  "status": "exploratory_noncertified_quadrature",
+  "observed_date_utc": "2026-10-28",
+  "parameters": {"sigma": 1.5, "a": 1.0, "gamma": 1.0, "n": 1.0},
+  "C_n": 0.12247093898708115,
+  "rows": [
+    {"m": 20, "r2_hat_0": 0.02757942695601925, "r2_hat_0_div_m_sigma_minus_2": 0.1233389469082983, "m_times_remainder": 0.0038818494336996523},
+    {"m": 40, "r2_hat_0": 0.019514518748617482, "r2_hat_0_div_m_sigma_minus_2": 0.12342065337538012, "m_times_remainder": 0.006006521187316566},
+    {"m": 80, "r2_hat_0": 0.01376536137635352, "r2_hat_0_div_m_sigma_minus_2": 0.12312113508950615, "m_times_remainder": 0.005815530734910868},
+    {"m": 160, "r2_hat_0": 0.009712443713770745, "r2_hat_0_div_m_sigma_minus_2": 0.12285377512680014, "m_times_remainder": 0.004842536688553778}
+  ],
+  "interpretation": "Positive second response and convergence of its scaled value toward C_n support PM5 numerically; finite cutoffs and ordinary quadrature are not rigorous error certificates."
+}

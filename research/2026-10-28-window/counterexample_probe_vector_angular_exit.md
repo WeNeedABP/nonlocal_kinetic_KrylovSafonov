@@ -113,7 +113,7 @@ epsilon R/10. The stable-upper stopped-noise estimate makes the
 bounded-residual event have conditional probability at least 3/4
 after reducing delta if necessary.
 
-As in REX3, remove the ENTIRE even selected channel when calculating
+As in REX4, remove the ENTIRE even selected channel when calculating
 the pre-mark event. The no-mark likelihood and first-positive-mark
 compensation formula give a strictly positive lower bound for:
 a positive selected mark occurs before delta while the residual

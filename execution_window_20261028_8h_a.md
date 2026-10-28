@@ -21,3 +21,7 @@ An execution boundary must be recorded when actually observed; neither elapsed h
 - Remote reopening commit e5583edb0ed2c0abdfa768d2ba380ead019d74ce recorded the exact target and fixed deadline.
 - First substantive milestone was pushed and read back at 2fb39fd63cbbafc34299ab6d2aa6e65b99a80ed5. It preserves all initial tree entries and the new proof/audit notes.
 - 10:54:13 UTC: second mathematical snapshot being prepared; 1 hour 46 minutes 39 seconds of wall-clock time since launch. Work remains ACTIVE, with the same 17:07:34 deadline. This is not an end-of-execution checkpoint.
+
+- 11:23 UTC: second milestone pushed and remote main read back at 70e872abf9cba03d6dbf5f3697be4359661f3e8c (tree c680e381e5befd004ce982727357ff6253cab568). Forty-seven changed UTF-8 files were saved by a non-force expected-head update. Newer active notes and this status line remain local until the next milestone.
+
+- 12:28:00 UTC: third mathematical snapshot preparation; 3:20:26 wall-clock elapsed. New conditional-noise lemmas, endpoint segregation/positive preterminal density, affine-phase Holder theorem, and corrected averaged-covariance obstruction preserved. Work remains ACTIVE.

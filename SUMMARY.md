@@ -89,3 +89,7 @@ READ_NEXT: checkpoint.md.
 ## Active second milestone — 28 October, 10:54 UTC
 
 [Updated result map](research/2026-10-28-window/README.md), [source/hash index](research/2026-10-28-window/SOURCE_INDEX.md), and [manifest](research/2026-10-28-window/manifest.json) preserve new exact proofs and scoped audits. Actual sharp-martingale sign thinning now has rate-independent source/energy bounds; selected-jump skeleton conditioning preserves residual martingales; affine-clock and whole-graph exclusions retain explicit extra hypotheses; and moving-frame parabolic regularity closes the one-dimensional Riccati family at the critical order. The original all-order time-dependent target remains unresolved. The older complete stationary d=1 theorem and its full audit have been restored to the overview.
+
+## Active third milestone — 28 October, 12:28 UTC
+
+[Third root reconstruction](research/2026-10-28-window/root_third_results_audit.md) records precise review scope. [Current result map](research/2026-10-28-window/README.md) and [source index](research/2026-10-28-window/SOURCE_INDEX.md) include all-dimensional affine-phase Holder regularity, actual single-endpoint kinetic segregation with positive preterminal densities, monotone relation exclusion, conditional fresh-variance retention, the averaged-covariance free-law obstruction, and exact unclosed temporal regression production. The unrestricted target remains unresolved.
