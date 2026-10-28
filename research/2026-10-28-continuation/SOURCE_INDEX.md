@@ -1,9 +1,9 @@
 # Continuation b exact source index
 
-Snapshot: 2026-10-28T17:52:14.907228+00:00. Target unresolved; research active. Read complete hypotheses before reuse. These exact Git blob hashes are not proof certification. Separate audits identify the version and scope actually reviewed.
+Snapshot: 2026-10-28T18:30:44.978400+00:00. Target unresolved; research active. Read complete hypotheses before reuse. These exact Git blob hashes are not proof certification. Separate audits identify the version and scope actually reviewed.
 
 FILE: research/2026-10-28-continuation/README.md
-SOURCE_HASH: 47d4308aaabcba9082ac234589a27aa7b090259b
+SOURCE_HASH: 0487f8676e54629d95dd8dbda849d39fa490150c
 SUMMARY: Continuation b — 28 October 2026. Scope and review status are in the source and its separate audits.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/README.md
@@ -38,6 +38,30 @@ SUMMARY: Dini label blur pays a growing logarithmic annulus of bounded covarianc
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/counter_dini_log_annulus_covariance.md
 
+FILE: research/2026-10-28-continuation/counter_high_lp_threshold_endpoint.md
+SOURCE_HASH: 6e11556a15429d10fbc16c0df08b74d8d0c510b7
+SUMMARY: A direct Haar-start argument reaches the explicit high-Lp threshold. Status: short strengthening/simplification; independent audit requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/counter_high_lp_threshold_endpoint.md
+
+FILE: research/2026-10-28-continuation/counter_high_lp_threshold_endpoint_root_audit.md
+SOURCE_HASH: 3580cb6f7e696a11fe4b9bae9f1b17bb75c8135a
+SUMMARY: Root audit of the high-Lp threshold endpoint. VERDICT: NO_GAP_FOUND, importing the separately audited HLP/HLS construction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/counter_high_lp_threshold_endpoint_root_audit.md
+
+FILE: research/2026-10-28-continuation/counter_moving_null_carrier_exclusion.md
+SOURCE_HASH: b30bb6015d5bfaac75aa959a2fda7406e81b0f04
+SUMMARY: Rough moving frames and smooth moving null carriers are avoided. Status: complete auxiliary derivation; independent audit requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/counter_moving_null_carrier_exclusion.md
+
+FILE: research/2026-10-28-continuation/counter_moving_null_carrier_exclusion_source_audit.md
+SOURCE_HASH: ed7212f05aa8010f8af53360f465bd095d0ca592
+SUMMARY: Independent source-geometry audit of moving null-carrier exclusion. Scope and review status are in the source and its separate audits.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/counter_moving_null_carrier_exclusion_source_audit.md
+
 FILE: research/2026-10-28-continuation/counter_no_high_lp_patch.md
 SOURCE_HASH: 448a25a6f758a90e2b65e20e5d66d95ed338e542
 SUMMARY: Actual kinetic laws with no high-Lp spatial density patch. Status: new quantitative auxiliary theorem; independent audit requested.
@@ -49,6 +73,12 @@ SOURCE_HASH: 299300cd5355bd481a825f74122a6fdc0f840fe1
 SUMMARY: The high-Lp patch obstruction can use one deterministic Borel kernel. Status: source-checked auxiliary strengthening; independent audit requested.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/counter_no_high_lp_patch_borel_kernel.md
+
+FILE: research/2026-10-28-continuation/counter_no_high_lp_patch_borel_kernel_root_audit.md
+SOURCE_HASH: 08f434d5f01b8895427b33164f434972ac7342e2
+SUMMARY: Root audit of the deterministic Borel-kernel strengthening. VERDICT: NO_GAP_FOUND, conditional only on the cited superposition theorem.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/counter_no_high_lp_patch_borel_kernel_root_audit.md
 
 FILE: research/2026-10-28-continuation/counter_no_high_lp_patch_root_audit.md
 SOURCE_HASH: 4767ea2f8bf8758cce17ad56cef3463ee3eb6e70
@@ -62,6 +92,18 @@ SUMMARY: The high-Lp patch obstruction survives a smooth compact initial density
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/counter_no_high_lp_patch_smooth_start.md
 
+FILE: research/2026-10-28-continuation/counter_nonlinear_focal_geometry.md
+SOURCE_HASH: b4ab23a6aa08ded5f4a084b6e9e8d3825de3c646
+SUMMARY: Nonlinear kinetic focusing: a positive-time model and an order obstruction. Status: new concrete probe and two auxiliary rigidity statements;
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/counter_nonlinear_focal_geometry.md
+
+FILE: research/2026-10-28-continuation/counter_nonlinear_focal_geometry_root_audit.md
+SOURCE_HASH: 1d432fcebbd8c3195ab41f3a75ecd2b173700917
+SUMMARY: Root audit of nonlinear focal geometry. VERDICT: NO_GAP_FOUND in the stated one-dimensional scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/counter_nonlinear_focal_geometry_root_audit.md
+
 FILE: research/2026-10-28-continuation/counter_sparse_focal_refinement_limit.md
 SOURCE_HASH: 553e52cf552fd509c455ee812d2e5f63303f319e
 SUMMARY: Dense focal refinement of a fixed asymptotically sparse kernel loses spatial segregation. Status: auxiliary theorem; separate reconstruction requested.
@@ -73,6 +115,12 @@ SOURCE_HASH: 78b8f1502a9c86cc7d76fcf58c6655e42696a5db
 SUMMARY: Independent audit of the sparse focal refinement limit. VERDICT: NO_GAP_FOUND within the stated fixed-mask and actual-law hypotheses.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/counter_sparse_focal_refinement_limit_audit.md
+
+FILE: research/2026-10-28-continuation/rank_core_receiver_closure_probe.md
+SOURCE_HASH: 05d801d3a53470870b19eda96082bee9d95b2707
+SUMMARY: Probe: stopped live budgets do not yet pay a selected spatial encounter. Status: exact receiver-count estimates and scope of one attempted
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/rank_core_receiver_closure_probe.md
 
 FILE: research/2026-10-28-continuation/rank_cross_tag_density_criterion.md
 SOURCE_HASH: 90033a4b303c54c1bbe57402d87ad03a014d4812
@@ -170,6 +218,12 @@ SUMMARY: Independent audit of logarithmic separation potentials. Scope and revie
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/rank_logarithmic_separation_potentials_vector_check_audit.md
 
+FILE: research/2026-10-28-continuation/rank_quantile_cantor_envelope.md
+SOURCE_HASH: 7dea2b33eeafde8a940551bebf9db90346f0777a
+SUMMARY: A regular quantile family can have a singular rank along a smooth path. Status: exact deterministic countertest, not a two-density counterexample
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/rank_quantile_cantor_envelope.md
+
 FILE: research/2026-10-28-continuation/rank_sharp_pair_finite_crossings.md
 SOURCE_HASH: 139bace0481dccc02c119bf866fb999184969295
 SUMMARY: Sharp limiting labels have finite transverse pair crossings. Status: auxiliary candidate; independent audit requested.
@@ -187,6 +241,12 @@ SOURCE_HASH: 1381d3fc0baa1001b32f8330f0b0a036f5938409
 SUMMARY: Conditional Dini budgets at stopping times before the sharp-profile limit. Status: proved finite-alpha refinement of SCL3; audit requested.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/rank_stopped_discounted_dini_budget.md
+
+FILE: research/2026-10-28-continuation/rank_stopped_discounted_dini_root_audit.md
+SOURCE_HASH: 725440e365ae50c8b1b23e039e870ce4da936988
+SUMMARY: Root audit of conditional stopped Dini budgets. VERDICT: NO_GAP_FOUND under the stated common-filtration hypotheses.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/rank_stopped_discounted_dini_root_audit.md
 
 FILE: research/2026-10-28-continuation/row_actual_law_hadamard_obstruction.md
 SOURCE_HASH: 6feda55220e1e56fe0c65e2bfe8a53c0cb861296
@@ -272,6 +332,18 @@ SUMMARY: Independent audit of the binary Shannon Dini interface. VERDICT: NO_GAP
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/row_binary_shannon_dini_interface_audit.md
 
+FILE: research/2026-10-28-continuation/row_dini_information_no_power_interpolation.md
+SOURCE_HASH: 5d2f61d110af19ac0d70ed3ea3d647782816418a
+SUMMARY: Dini uncertainty and full posterior information do not gain a power of scale. Status: complete analytic countertest; independent audit requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/row_dini_information_no_power_interpolation.md
+
+FILE: research/2026-10-28-continuation/row_dini_information_no_power_interpolation_audit.md
+SOURCE_HASH: b3ae27bfea120ee9b4b4e1dac90fe45bb206b56e
+SUMMARY: Independent audit of the exact-posterior no-power interpolation example. Scope and review status are in the source and its separate audits.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/row_dini_information_no_power_interpolation_audit.md
+
 FILE: research/2026-10-28-continuation/row_global_budget_label_rigidity.md
 SOURCE_HASH: f18492da89be9258408d089995d243a0f6e579d7
 SUMMARY: Global row square budgets exclude an immutable spatial label. Status: written auxiliary candidate; separate reconstruction requested.
@@ -349,6 +421,12 @@ SOURCE_HASH: b7e546791695807cf87735648ac6a93471590ab7
 SUMMARY: Root reconstruction of microscopic coefficient implantation. VERDICT: NO_GAP_FOUND in MCI1--4's stated conditional, prelimit scope.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/row_microscopic_complexity_implantation_root_audit.md
+
+FILE: research/2026-10-28-continuation/row_microscopic_complexity_implantation_vector_check_audit.md
+SOURCE_HASH: 74ce24881facf34bf16a2496520e9b0f25af6495
+SUMMARY: Independent audit of microscopic complexity implantation. Scope and review status are in the source and its separate audits.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/row_microscopic_complexity_implantation_vector_check_audit.md
 
 FILE: research/2026-10-28-continuation/row_original_classical_martingale_realization.md
 SOURCE_HASH: e1d7c45d9de47a7899638bd64c6e40d005e209c3
@@ -445,6 +523,30 @@ SOURCE_HASH: 6498d1647d4f1c3705f6d2e66872f15bfb97bd05
 SUMMARY: Independent audit of the L1 ordered-marginal criterion. Scope and review status are in the source and its separate audits.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/source_l1_ordered_flow_criterion_audit.md
+
+FILE: research/2026-10-28-continuation/source_moving_frame_coarea.md
+SOURCE_HASH: 676e0d3f6f971f02a76327051459da65298e5784
+SUMMARY: Actual-source coarea in moving frames and the missing line-time trace. Status: auxiliary positive projection theorem plus an exact non-implication.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_moving_frame_coarea.md
+
+FILE: research/2026-10-28-continuation/source_separation_potential_tail.md
+SOURCE_HASH: 12b8408b7278616834285197f4a0d2b7eb8e7f5d
+SUMMARY: Persistent stable dynamics force a critical exponential tail in separation potentials. Status: new auxiliary necessary condition; independent audit requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_separation_potential_tail.md
+
+FILE: research/2026-10-28-continuation/source_transverse_cross_overlap.md
+SOURCE_HASH: 75f1b7f8a5fa76cd1c89c905269b296e979f22c6
+SUMMARY: Transverse actual crossings force nonvanishing local smoothed overlap. Status: auxiliary positive source estimate and a direct reconstruction of
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_transverse_cross_overlap.md
+
+FILE: research/2026-10-28-continuation/source_transverse_crossing_root_audit.md
+SOURCE_HASH: fcbe844b66a5330b99cd24ab684197bd1f70621f
+SUMMARY: Root audit of transverse overlap and separation-potential tails. VERDICT: NO_GAP_FOUND in their stated d=1 actual-law scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_transverse_crossing_root_audit.md
 
 FILE: research/2026-10-28-continuation/source_velocity_resolved_anomaly.md
 SOURCE_HASH: 1c1074ccb05c9b24736a8fd283602551414c3578

@@ -114,3 +114,8 @@ See the [current result map](research/2026-10-28-continuation/README.md) and [ex
 ## Continuation b all-scale label-information milestone
 
 The active [continuation map](research/2026-10-28-continuation/README.md) now includes audited Dini label recovery (LDB/LDN/DDD), separating potentials, binary commutator and full KL energy (BDC/BSD/BRC), conditional L1 ordered-flow exclusion, and smooth-start high-Lp patch obstructions. Raw microscopic coefficient implantation is explicitly a prelimit obstruction. Exact sources and audit hashes are in the [current index](research/2026-10-28-continuation/SOURCE_INDEX.md). The unrestricted target is unchanged and unresolved.
+
+
+## Continuation b crossing/information milestone
+
+The [continuation map](research/2026-10-28-continuation/README.md) adds actual transverse-overlap and separation-tail theorems, an exact same-posterior no-power-interpolation diagnostic, audited stopping-time Dini budgets, Borel-kernel/high-Lp endpoint strengthenings, and nonlinear/moving-carrier exclusions. Two-L1 crossing geometry and source-sensitive communication remain open. The exact target is unchanged; research remains active until the fixed 23:32:15 UTC deadline or an actual execution boundary.
