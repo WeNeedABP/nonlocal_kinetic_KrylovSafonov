@@ -3,7 +3,7 @@
 NEW PROJECT_WINDOW_BUDGET: 8 hours; EXECUTION_MODE: AUTO.
 Observed start: 2026-10-28T15:32:15Z.
 Fixed deadline: 2026-10-28T23:32:15Z.
-Client timezone: Europe/Zurich; 16:32:15 October 28 to 00:32:15 October 29.
+Window timestamps are recorded in UTC.
 The explicit eight-hour authorization controls over the four-hour template wording. Orientation is included. Keep this deadline fixed across resumptions. Do not infer eight hours of work or background execution from authorization.
 
 Recovered main: f0facf83758920f6cf2fb3cba366c25200ba59b2.
@@ -22,3 +22,9 @@ Confirmed milestone push:64e148355540082a9a59cdc8975a87869bdc29a4, tree4dc42cf08
 ## Second active milestone prepared at 2026-10-28T16:52:33.730839+00:00
 
 Audited combined angular-plus-Hilbert window theorem, Gram closure, small-increment selection, local density-patch exclusion, finite-crossing consequence and fixed-sparse focal limit. Balanced-matrix coefficient and actual-law scope obstructions are preserved with their current audit status. Exact target rechecked unchanged. Branch head checked as 64e148355540082a9a59cdc8975a87869bdc29a4; next update will preserve its complete base tree. Research continues; deadline unchanged.
+
+Confirmed second milestone push: c65e20e550bc30682e6964636bade46f7d947e80, tree fe5adcf1525658457451bc575da343496f05873a. Non-force expected-head update succeeded at 2026-10-28T16:56:02.315052+00:00. This confirmation will enter the next commit; research remains active.
+
+## Third active milestone prepared at 2026-10-28T17:51:48.003126+00:00
+
+Audited Dini label-recovery, stable/dependent noise, explicit separation potentials, binary commutator/Shannon/full vertical KL interfaces, conditional L1 ordered-flow exclusion, and smooth-start high-Lp obstruction. Microscopic implantation now explicitly requires strict contrast for complexity divergence. New conditional-source/coarea probes continue. Exact target unchanged; fixed deadline remains 23:32:15Z. Remote task head checked as c65e20e550bc30682e6964636bade46f7d947e80 before preparation.

@@ -110,3 +110,7 @@ The isolated branch `research/continuation-2026-10-28b` preserves concurrent mai
 ## Continuation b — second active milestone
 
 See the [current result map](research/2026-10-28-continuation/README.md) and [exact hash index](research/2026-10-28-continuation/SOURCE_INDEX.md). New audited interfaces include combined angular/Hilbert window regularity, deterministic Gram compactness, and the one-open-patch density exclusion. Coefficient and actual-law complexity obstructions delimit those hypotheses; they are not target counterexamples. All inherited indexes above remain intact.
+
+## Continuation b all-scale label-information milestone
+
+The active [continuation map](research/2026-10-28-continuation/README.md) now includes audited Dini label recovery (LDB/LDN/DDD), separating potentials, binary commutator and full KL energy (BDC/BSD/BRC), conditional L1 ordered-flow exclusion, and smooth-start high-Lp patch obstructions. Raw microscopic coefficient implantation is explicitly a prelimit obstruction. Exact sources and audit hashes are in the [current index](research/2026-10-28-continuation/SOURCE_INDEX.md). The unrestricted target is unchanged and unresolved.

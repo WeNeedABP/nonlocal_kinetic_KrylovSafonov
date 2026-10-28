@@ -1,290 +1,475 @@
 {
-  "snapshot_utc": "2026-10-28T16:55:25.034056+00:00",
+  "snapshot_utc": "2026-10-28T17:52:14.907228+00:00",
   "target_status": "UNRESOLVED",
-  "execution": "ACTIVE",
   "fixed_deadline_utc": "2026-10-28T23:32:15Z",
-  "entries": [
+  "files": [
     {
       "path": "research/2026-10-28-continuation/README.md",
-      "git_blob_sha": "aafbbbaea24d0f5d9fc8ebd4f7eb5eeb5b02b2b1",
+      "git_blob_sha": "47d4308aaabcba9082ac234589a27aa7b090259b",
       "title": "Continuation b \u2014 28 October 2026",
-      "status_line": "Scope and review status are in the source and its separate audits."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/counter_approximate_focus_debt.md",
       "git_blob_sha": "b0981e20c00842fd1f3b58c7cf67a2cce09d4426",
       "title": "Dense approximate focal resets must pay a nonvanishing actual drift or noise budget",
-      "status_line": "Status: auxiliary theorem; independent reconstruction requested."
+      "status": "Status: auxiliary theorem; independent reconstruction requested."
     },
     {
       "path": "research/2026-10-28-continuation/counter_approximate_focus_debt_root_audit.md",
       "git_blob_sha": "176aace523b7d9cdacd8bae2efb2d7a89a2fbda8",
       "title": "Root reconstruction of the approximate focal-reset obstruction",
-      "status_line": "VERDICT: NO_GAP_FOUND in the stated auxiliary theorem."
+      "status": "VERDICT: NO_GAP_FOUND in the stated auxiliary theorem."
     },
     {
       "path": "research/2026-10-28-continuation/counter_bv_focal_rigidity.md",
       "git_blob_sha": "775a04e4550b65c10e010bb23cd901c08bf592b7",
       "title": "Bounded-variation focal clocks cannot create an all-time spatial carrier",
-      "status_line": "Status: auxiliary proof; separate reconstruction requested. This rules out a"
+      "status": "Status: auxiliary proof; separate reconstruction requested. This rules out a"
     },
     {
       "path": "research/2026-10-28-continuation/counter_bv_focal_rigidity_audit.md",
       "git_blob_sha": "d915932c4a6981316047efd3995bd7b31cbae3f6",
       "title": "Independent audit: BV focal rigidity",
-      "status_line": "Scope and review status are in the source and its separate audits."
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/counter_dini_log_annulus_covariance.md",
+      "git_blob_sha": "5ab1c5d53b92da243bc7cddf32470378bba2d22b",
+      "title": "Dini label blur pays a growing logarithmic annulus of bounded covariances",
+      "status": "Status: elementary consequence of LDB and LDN; independent check requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/counter_no_high_lp_patch.md",
+      "git_blob_sha": "448a25a6f758a90e2b65e20e5d66d95ed338e542",
+      "title": "Actual kinetic laws with no high-Lp spatial density patch",
+      "status": "Status: new quantitative auxiliary theorem; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/counter_no_high_lp_patch_borel_kernel.md",
+      "git_blob_sha": "299300cd5355bd481a825f74122a6fdc0f840fe1",
+      "title": "The high-Lp patch obstruction can use one deterministic Borel kernel",
+      "status": "Status: source-checked auxiliary strengthening; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/counter_no_high_lp_patch_root_audit.md",
+      "git_blob_sha": "4767ea2f8bf8758cce17ad56cef3463ee3eb6e70",
+      "title": "Root audit of the high-Lp patch obstruction and its smooth start",
+      "status": "VERDICT: NO_GAP_FOUND in the stated auxiliary actual-law conclusions."
+    },
+    {
+      "path": "research/2026-10-28-continuation/counter_no_high_lp_patch_smooth_start.md",
+      "git_blob_sha": "ef6e812718d24144ccf55dd2c7dd389838b408bc",
+      "title": "The high-Lp patch obstruction survives a smooth compact initial density",
+      "status": "Status: strengthening of HLP; independent audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/counter_sparse_focal_refinement_limit.md",
       "git_blob_sha": "553e52cf552fd509c455ee812d2e5f63303f319e",
       "title": "Dense focal refinement of a fixed asymptotically sparse kernel loses spatial segregation",
-      "status_line": "Status: auxiliary theorem; separate reconstruction requested."
+      "status": "Status: auxiliary theorem; separate reconstruction requested."
     },
     {
       "path": "research/2026-10-28-continuation/counter_sparse_focal_refinement_limit_audit.md",
       "git_blob_sha": "78b8f1502a9c86cc7d76fcf58c6655e42696a5db",
       "title": "Independent audit of the sparse focal refinement limit",
-      "status_line": "VERDICT: NO_GAP_FOUND within the stated fixed-mask and actual-law hypotheses."
+      "status": "VERDICT: NO_GAP_FOUND within the stated fixed-mask and actual-law hypotheses."
     },
     {
       "path": "research/2026-10-28-continuation/rank_cross_tag_density_criterion.md",
       "git_blob_sha": "90033a4b303c54c1bbe57402d87ad03a014d4812",
       "title": "A cross-tag CDF criterion using mass densities alone",
-      "status_line": "Status: complete auxiliary candidate, awaiting a separate audit. The unrestricted"
+      "status": "Status: complete auxiliary candidate, awaiting a separate audit. The unrestricted"
     },
     {
       "path": "research/2026-10-28-continuation/rank_cross_tag_density_criterion_audit.md",
       "git_blob_sha": "0a5bd12faf3cf5d9fcf5e5845586f26de68267f6",
       "title": "Scoped reconstruction of the cross-tag CDF criterion",
-      "status_line": "VERDICT: NO_GAP_FOUND within the candidate's explicit hypotheses."
+      "status": "VERDICT: NO_GAP_FOUND within the candidate's explicit hypotheses."
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_dependent_displacement_dini.md",
+      "git_blob_sha": "89a78dfaebef3e4da8ddb3e3275de4407e14c2f6",
+      "title": "Dini label recovery under dependent and ballistic displacements",
+      "status": "Status: proved extension of LDB; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_dependent_displacement_dini_root_audit.md",
+      "git_blob_sha": "fe1b7efbd9b5aec74444de1c5d3db76ffac630ef",
+      "title": "Root reconstruction of dependent-displacement Dini recovery",
+      "status": "VERDICT: NO_GAP_FOUND in DDD1--3's fixed-prior conclusions."
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_dini_log_budget_singular_trace_diagnostic.md",
+      "git_blob_sha": "5ac3ad4295e222fad5b528375bece34a25ad7199",
+      "title": "Even the full logarithmic coupling budget does not itself give a rank trace",
+      "status": "Status: exact free-transport diagnostic; NOT an admissible stable-kernel"
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_dlc_independent_audit.md",
+      "git_blob_sha": "33b150786c67dd0f5a44789b3ec5d5436af88eab",
+      "title": "Independent audit of the Dini logarithmic-annulus covariance estimate",
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/rank_full_jump_density_criterion.md",
       "git_blob_sha": "833ca80b1acf4c14853f2a458fd5cce83cdc6aab",
       "title": "The mass-density criterion applies directly to full jump laws",
-      "status_line": "Status: auxiliary candidate; separate audit requested."
+      "status": "Status: auxiliary candidate; separate audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/rank_full_jump_density_criterion_audit.md",
       "git_blob_sha": "9eb8b5fa6b5b53990cdb4470e127fd9721ca0371",
       "title": "Scoped audit of the no-moment full-jump density criterion",
-      "status_line": "VERDICT: NO_GAP_FOUND within the stated abstract hypotheses."
+      "status": "VERDICT: NO_GAP_FOUND within the stated abstract hypotheses."
     },
     {
       "path": "research/2026-10-28-continuation/rank_local_density_exclusion.md",
       "git_blob_sha": "b73a9df44e28a7ab6fe24439c0e070482d0aeb7b",
       "title": "A sharp failure law cannot have a dual-density patch anywhere",
-      "status_line": "Status: auxiliary candidate; independent audit requested."
+      "status": "Status: auxiliary candidate; independent audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/rank_local_density_exclusion_audit.md",
       "git_blob_sha": "745b26de72b4e1533a77e466a7362f0e115ae9e7",
       "title": "Independent audit of local dual-density patch exclusion",
-      "status_line": "VERDICT: NO_GAP_FOUND within the stated actual-compensator, label,"
+      "status": "VERDICT: NO_GAP_FOUND within the stated actual-compensator, label,"
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_log_transport_dini_label_blur.md",
+      "git_blob_sha": "77bbb229a15e1a8fba87e97ccff2d449c7209c28",
+      "title": "Logarithmic transport controls Dini label uncertainty after spatial noise",
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_log_transport_dini_label_blur_independent_audit.md",
+      "git_blob_sha": "53ea081a66754accc3cdd45ee0c7d2df100920b6",
+      "title": "Independent audit of logarithmic transport and Dini label blur",
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_log_transport_dini_noise_extension.md",
+      "git_blob_sha": "4edb8c5cea96a4e51bebc82d3a9669dc273392f8",
+      "title": "The Dini label-blur estimate needs only a logarithmic noise moment",
+      "status": "Status: extension of LDB3, proved directly; audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_log_transport_dini_noise_extension_independent_audit.md",
+      "git_blob_sha": "5955bfaeade43a1ca839857aa7f19d225aade9ae",
+      "title": "Independent audit of the logarithmic-noise-moment extension",
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_logarithmic_separation_potentials.md",
+      "git_blob_sha": "8e50f3037d8afcd68737b0bb04f99053b77c6b7a",
+      "title": "Explicit integrable potentials for logarithmic label separation",
+      "status": "Status: proved auxiliary consequence of LDB; audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_logarithmic_separation_potentials_vector_check_audit.md",
+      "git_blob_sha": "a391d10dc0c6382853bfd744716b04c7b1f7985e",
+      "title": "Independent audit of logarithmic separation potentials",
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/rank_sharp_pair_finite_crossings.md",
       "git_blob_sha": "139bace0481dccc02c119bf866fb999184969295",
       "title": "Sharp limiting labels have finite transverse pair crossings",
-      "status_line": "Status: auxiliary candidate; independent audit requested."
+      "status": "Status: auxiliary candidate; independent audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/rank_sharp_pair_finite_crossings_audit.md",
       "git_blob_sha": "ecfdffd20f8dd73b1f3a3d5804e55355ecde8669",
       "title": "Independent audit of finite sharp-pair crossings",
-      "status_line": "VERDICT: NO_GAP_FOUND under the stated LSP/SCL inputs and actual stable"
+      "status": "VERDICT: NO_GAP_FOUND under the stated LSP/SCL inputs and actual stable"
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_stopped_discounted_dini_budget.md",
+      "git_blob_sha": "1381d3fc0baa1001b32f8330f0b0a036f5938409",
+      "title": "Conditional Dini budgets at stopping times before the sharp-profile limit",
+      "status": "Status: proved finite-alpha refinement of SCL3; audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/row_actual_law_hadamard_obstruction.md",
       "git_blob_sha": "6feda55220e1e56fe0c65e2bfe8a53c0cb861296",
       "title": "Actual stable evolution can retain arbitrarily large radial factor complexity",
-      "status_line": "Status: complete dynamic obstruction candidate; separate audit requested."
+      "status": "Status: complete dynamic obstruction candidate; separate audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_actual_law_hadamard_obstruction_independent_audit.md",
+      "git_blob_sha": "14ba31c4277ca64b65471e1e1c3c0eb381ac57db",
+      "title": "Independent audit of the actual-law Hadamard obstruction",
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_angular_hilbert_remainder_entropy.md",
       "git_blob_sha": "bb5dd8a68045c68edd1230d1c2add19aca887eea",
       "title": "One triangular smoother pays angular and Hilbert coefficient structure together",
-      "status_line": "Status: complete auxiliary candidate; separate reconstruction requested."
+      "status": "Status: complete auxiliary candidate; separate reconstruction requested."
     },
     {
       "path": "research/2026-10-28-continuation/row_angular_hilbert_remainder_entropy_independent_audit.md",
       "git_blob_sha": "3cb462fbc1216085e84b1124bf59507840214851",
       "title": "Independent audit of the combined angular/Hilbert/remainder entropy theorem",
-      "status_line": "**VERDICT: NO_GAP_FOUND** in this scope."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_angular_hilbert_window_holder.md",
       "git_blob_sha": "0b64fc679584db026487d014aca8e9a77b1a8181",
       "title": "Holder regularity from angular-plus-Hilbert approximation on small logarithmic windows",
-      "status_line": "Status: complete proper-class theorem candidate; separate whole-chain"
+      "status": "Status: complete proper-class theorem candidate; separate whole-chain"
     },
     {
       "path": "research/2026-10-28-continuation/row_angular_hilbert_window_holder_audit.md",
       "git_blob_sha": "594d54a21e0ccaf56b9eae7f1e95897979a083b9",
       "title": "Independent interface audit of the angular-plus-Hilbert window theorem",
-      "status_line": "VERDICT: NO_GAP_FOUND in the AWH interface/closure proof, retaining AHE"
+      "status": "VERDICT: NO_GAP_FOUND in the AWH interface/closure proof, retaining AHE"
     },
     {
       "path": "research/2026-10-28-continuation/row_balanced_hadamard_complexity_obstruction.md",
       "git_blob_sha": "78ad0825dc8fa7073de79c2deb43c4d2aee95dba",
       "title": "Ellipticity does not bound angular-plus-Hilbert window complexity",
-      "status_line": "Status: exact coefficient construction and algebraic proof; independent audit requested."
+      "status": "Status: exact coefficient construction and algebraic proof; independent audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/row_balanced_hadamard_complexity_obstruction_vector_check_audit.md",
       "git_blob_sha": "662af934840232c27f76161f106092f222d9ea2a",
       "title": "Independent matrix and fixed-kernel audit of the balanced Hadamard obstruction",
-      "status_line": "**VERDICT: NO_GAP_FOUND** in this stated scope."
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_binary_dini_commutator.md",
+      "git_blob_sha": "194f213fa829d6d1ce9edbb10fbb0aae07b642ec",
+      "title": "A binary-label commutator paid by actual Dini uncertainty",
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_binary_dini_commutator_independent_audit.md",
+      "git_blob_sha": "49be3bc69cecaecb1c9f34b3f4bfb94f5ae98d94",
+      "title": "Independent audit of the binary Dini commutator",
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_binary_relative_entropy_comparison.md",
+      "git_blob_sha": "d81d66e5fba09a724b9f4c8ea0474f774643ae01",
+      "title": "Removing the tilted-posterior loss from binary entropy dissipation",
+      "status": "Status: complete short auxiliary candidate; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_binary_relative_entropy_comparison_audit.md",
+      "git_blob_sha": "579903161b8d2b84dd858a394180228c388ee47a",
+      "title": "Independent audit of the bounded-tilt posterior KL comparison",
+      "status": "VERDICT: NO_GAP_FOUND in BRC1--3's stated auxiliary scope."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_binary_shannon_dini_interface.md",
+      "git_blob_sha": "ca96985393c1a2d8a17ab3f3d6b46e28175bf24c",
+      "title": "Binary Shannon entropy: actual radial errors and stopping information",
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_binary_shannon_dini_interface_audit.md",
+      "git_blob_sha": "4c5e58f791573ef9269cb23f49c4ae0901cbfac0",
+      "title": "Independent audit of the binary Shannon Dini interface",
+      "status": "VERDICT: NO_GAP_FOUND within BSD1--6's stated auxiliary scope."
     },
     {
       "path": "research/2026-10-28-continuation/row_global_budget_label_rigidity.md",
       "git_blob_sha": "f18492da89be9258408d089995d243a0f6e579d7",
       "title": "Global row square budgets exclude an immutable spatial label",
-      "status_line": "Status: written auxiliary candidate; separate reconstruction requested."
+      "status": "Status: written auxiliary candidate; separate reconstruction requested."
     },
     {
       "path": "research/2026-10-28-continuation/row_global_budget_label_rigidity_audit.md",
       "git_blob_sha": "84049fabd2ba9bed1ede8d5019134cbb1b4e1c53",
       "title": "Independent scoped audit of global-row label rigidity",
-      "status_line": "**VERDICT: NO_GAP_FOUND**, in this stated scope, conditional on EAD."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_hilbert_gram_control_compactness.md",
       "git_blob_sha": "c72f893075097809571c97a369a79bb7adf02c12",
       "title": "Compactness of Hilbert increment factors through deterministic Gram controls",
-      "status_line": "Status: complete auxiliary candidate; separate reconstruction requested."
+      "status": "Status: complete auxiliary candidate; separate reconstruction requested."
     },
     {
       "path": "research/2026-10-28-continuation/row_hilbert_gram_control_compactness_audit.md",
       "git_blob_sha": "f4dd9628e09d38cf6f72d29bc7435c0e5b5f14dd",
       "title": "Independent audit of Hilbert Gram-control compactness",
-      "status_line": "**VERDICT: NO_GAP_FOUND** for the final version in this scope."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_hilbert_infinite_band_example.md",
       "git_blob_sha": "24b8e26bcf13161d92a04be93a8bc119872fe8d7",
       "title": "A Hilbert-window example with persistent radial oscillation and infinitely many rough bands",
-      "status_line": "Status: exact coefficient-class example; written check, separate audit requested."
+      "status": "Status: exact coefficient-class example; written check, separate audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/row_hilbert_infinite_band_example_audit.md",
       "git_blob_sha": "029a3f144ad739c5a9753747cc581a9f77748751",
       "title": "Independent audit of the infinite-band coefficient example",
-      "status_line": "**VERDICT: NO_GAP_FOUND** in this scope."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_hilbert_sliding_window_holder.md",
       "git_blob_sha": "7f8df955679eb86e06161880e0e2be58d8e72ea1",
       "title": "Holder regularity from window-local Hilbert approximation and a row square budget",
-      "status_line": "Status: complete proper-class theorem candidate; full interface audit requested."
+      "status": "Status: complete proper-class theorem candidate; full interface audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/row_hilbert_sliding_window_holder_audit.md",
       "git_blob_sha": "3dcb32efcde6194eeb54b6e8c698ce833f802888",
       "title": "Independent audit of the Hilbert sliding-window H\u00f6lder theorem",
-      "status_line": "VERDICT: NO_GAP_FOUND in HSH's new theorem/interface chain, with the"
+      "status": "VERDICT: NO_GAP_FOUND in HSH's new theorem/interface chain, with the"
     },
     {
       "path": "research/2026-10-28-continuation/row_hilbert_small_increment_window_delta.md",
       "git_blob_sha": "21619e33406c5801c6a25e3ae020f9a68f6243cd",
       "title": "Only small-increment windows are needed in the Hilbert approximation theorem",
-      "status_line": "Status: complete strengthening candidate; separate audit requested."
+      "status": "Status: complete strengthening candidate; separate audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/row_hilbert_small_increment_window_delta_audit.md",
       "git_blob_sha": "a86b776a582456e34d4aefb3fd0a5b8d810462b3",
       "title": "Independent audit of the small-increment-only Hilbert window extension",
-      "status_line": "VERDICT: NO_GAP_FOUND. Conditional on the audited HSH chain and its"
+      "status": "VERDICT: NO_GAP_FOUND. Conditional on the audited HSH chain and its"
     },
     {
       "path": "research/2026-10-28-continuation/row_hilbert_small_increment_window_delta_scope_audit.md",
       "git_blob_sha": "fc464756a34220abb0656e309ce9befdb94d3817",
       "title": "Independent audit of the small-increment-only Hilbert-window extension",
-      "status_line": "**VERDICT: NO_GAP_FOUND** for the proposed proof extension within this scope."
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_microscopic_complexity_implantation.md",
+      "git_blob_sha": "c574a5832b4e02b3e6f9dd3d25353de359333894",
+      "title": "Microscopic radial complexity is invisible to classical generators",
+      "status": "Status: complete auxiliary candidate; separate audit requested. This is"
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_microscopic_complexity_implantation_root_audit.md",
+      "git_blob_sha": "b7e546791695807cf87735648ac6a93471590ab7",
+      "title": "Root reconstruction of microscopic coefficient implantation",
+      "status": "VERDICT: NO_GAP_FOUND in MCI1--4's stated conditional, prelimit scope."
     },
     {
       "path": "research/2026-10-28-continuation/row_original_classical_martingale_realization.md",
       "git_blob_sha": "e1d7c45d9de47a7899638bd64c6e40d005e209c3",
       "title": "Realizing a sharp limit through its original classical coefficients",
-      "status_line": "Status: written auxiliary candidate; separate reconstruction requested."
+      "status": "Status: written auxiliary candidate; separate reconstruction requested."
     },
     {
       "path": "research/2026-10-28-continuation/row_original_classical_martingale_realization_audit.md",
       "git_blob_sha": "f7ad1f8e86a88a030fe341b11f0ef1820de9faac",
       "title": "Independent audit of original-classical row-preserving realization",
-      "status_line": "**VERDICT: NO_GAP_FOUND**, in this scope."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_sliding_window_holder_theorem.md",
       "git_blob_sha": "9b9bbf3c8db64aa5099f63b8de36b37dce48b4f7",
       "title": "Holder regularity under a sliding logarithmic square budget in each coefficient row",
-      "status_line": "Status: complete proper-class theorem candidate; whole-chain audit requested."
+      "status": "Status: complete proper-class theorem candidate; whole-chain audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/row_sliding_window_holder_theorem_audit.md",
       "git_blob_sha": "db524d3e1b333f7cc5657d7725692e3b8560366a",
       "title": "Independent dependency and quantifier audit of the row-window theorem",
-      "status_line": "**VERDICT: NO_GAP_FOUND**, for the assembled implication from the stated"
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/row_time_dependent_baseline_extension.md",
       "git_blob_sha": "d7087281645b86ebc513c4982eef328046d62063",
       "title": "The row-window theorem permits an arbitrary deterministic time-dependent baseline",
-      "status_line": "Status: complete extension candidate; separate audit requested. This note"
+      "status": "Status: complete extension candidate; separate audit requested. This note"
     },
     {
       "path": "research/2026-10-28-continuation/row_time_dependent_baseline_extension_audit.md",
       "git_blob_sha": "01eb56fb4acfb6c69e9f6373ce55e34975cceeba",
       "title": "Independent reconstruction of the time-dependent row-baseline extension",
-      "status_line": "VERDICT: NO_GAP_FOUND in the time-dependent-baseline extension, conditional"
+      "status": "VERDICT: NO_GAP_FOUND in the time-dependent-baseline extension, conditional"
     },
     {
       "path": "research/2026-10-28-continuation/row_window_relaxed_control_compactness.md",
       "git_blob_sha": "0dfee25cd2776db1ec0aafe0ca448dabf98a2b7b",
       "title": "Increasing row windows retain a global square budget in actual-law limits",
-      "status_line": "Status: written auxiliary candidate; separate reconstruction requested."
+      "status": "Status: written auxiliary candidate; separate reconstruction requested."
     },
     {
       "path": "research/2026-10-28-continuation/row_window_relaxed_control_compactness_audit.md",
       "git_blob_sha": "d9eea434e6ef5cf948a0023168076c657370bcc9",
       "title": "Independent audit of row-window relaxed-control compactness",
-      "status_line": "**VERDICT: NO_GAP_FOUND**, in this scope."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/source_branching_entropy_layer.md",
       "git_blob_sha": "839288c098831b3cf7188fa8859eedc91abe36f8",
       "title": "Exact concentration layer in the finite-jump graph diagnostic",
-      "status_line": "Status: elementary analytic diagnostic, independently reproducible from the"
+      "status": "Status: elementary analytic diagnostic, independently reproducible from the"
     },
     {
       "path": "research/2026-10-28-continuation/source_branching_entropy_layer_audit.md",
       "git_blob_sha": "c6aa1db39887f9c734c36bc3b24b5e26a06b0984",
       "title": "Independent audit of the finite-jump entropy layer",
-      "status_line": "Scope and review status are in the source and its separate audits."
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_dini_product_overlap_obstruction.md",
+      "git_blob_sha": "d055ef1b83802dcd8a00f1223886f12fcf00266c",
+      "title": "Dini label uncertainty does not pay the cross-CDF product trace",
+      "status": "Status: elementary analytic obstruction; no assertion of an admissible kinetic"
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_dini_product_overlap_obstruction_audit.md",
+      "git_blob_sha": "7b9a95952a87a397895dd6e3167c18fa55052285",
+      "title": "Independent audit of the Dini/product-trace obstruction",
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_l1_flow_stable_exclusion.md",
+      "git_blob_sha": "8aecec6a2640b3d47143107aab33ee3b41030c6e",
+      "title": "A local L1 marginal-flow patch already excludes the stable label",
+      "status": "Status: auxiliary positive criterion, conditional on an explicit geometric"
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_l1_flow_stable_exclusion_audit.md",
+      "git_blob_sha": "7f9aaca436c959f54059dfb6cea6f0304de055c2",
+      "title": "Independent audit of the local L1 marginal-flow exclusion",
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_l1_ordered_flow_criterion.md",
+      "git_blob_sha": "4dd8583d6b18e719702aaf0ba8de8ea893569570",
+      "title": "An L1-only rank criterion for ordered reference marginals",
+      "status": "Status: scoped positive theorem with a direct geometric proof; awaiting"
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_l1_ordered_flow_criterion_audit.md",
+      "git_blob_sha": "6498d1647d4f1c3705f6d2e66872f15bfb97bd05",
+      "title": "Independent audit of the L1 ordered-marginal criterion",
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/source_velocity_resolved_anomaly.md",
       "git_blob_sha": "1c1074ccb05c9b24736a8fd283602551414c3578",
       "title": "Velocity-resolved entropy anomalies of a whole Borel kinetic graph",
-      "status_line": "Status: written auxiliary theorem, awaiting independent reconstruction."
+      "status": "Status: written auxiliary theorem, awaiting independent reconstruction."
     },
     {
       "path": "research/2026-10-28-continuation/source_velocity_resolved_anomaly_audit.md",
       "git_blob_sha": "4aa86274df26d6b6eb5e0ce5f0933d6a70143d10",
       "title": "Independent audit of the velocity-resolved source anomaly",
-      "status_line": "Scope and review status are in the source and its separate audits."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/truncated_baseline_interlacing_density.md",
       "git_blob_sha": "289c16f3fa2521eea1e591e26979c92315bf116f",
       "title": "Finite interlacing preserves phase densities for a truncated stable baseline",
-      "status_line": "Scope and review status are in the source and its separate audits."
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/truncated_baseline_interlacing_density_audit.md",
       "git_blob_sha": "4bd0f4b31b8dbcae0b0f85e07a2ce5e163105d2a",
       "title": "Independent audit of truncated-baseline interlacing",
-      "status_line": "**VERDICT: NO_GAP_FOUND.**"
+      "status": "Scope and review status are in the source and its separate audits."
     }
   ]
 }
