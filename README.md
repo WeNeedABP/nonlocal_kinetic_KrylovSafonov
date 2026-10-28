@@ -13,8 +13,8 @@ statement is [launch_message.txt](launch_message.txt), copied verbatim in
 - [Source index](SUMMARY.md), [current result map](research/2026-10-28-window/README.md),
   and [exact current-window hashes](research/2026-10-28-window/SOURCE_INDEX.md).
 - [Research procedure](mathematical_research_goal.md).
-- [Active execution record](execution_window_20261028_8h_a.md): fixed window
-  **28 October 2026, 09:07:34–17:07:34 UTC**, including orientation.
+- [Execution record](execution_window_20261028_8h_a.md): fixed window
+  **28 October 2026, 09:07:34–17:07:34 UTC**, now closed at its fixed deadline.
 - [Preserved manuscript collection](research/2026-10-28/README.md) and
   [frontier reconciliation](research/2026-10-28/FRONTIER.md).
 

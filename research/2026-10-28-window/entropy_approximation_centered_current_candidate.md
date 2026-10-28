@@ -90,3 +90,48 @@ sufficiently small, the leading square-root growth would survive.
 Next executable action: prove the periodic observation identity and the
 nonlinear energy estimate exactly before attempting the Euclidean lift.
 The remaining global two-anchor/actual-time equation is a separate issue.
+
+## Final-window scope clarification (16:57 UTC; still UNVERIFIED)
+
+A possible refinement uses an actual compact Euclidean initial law with
+V uniform on [0,2 pi), X=delta B, and observes only the velocity coordinate
+modulo 2 pi after adding the triangular noise. Thus the periodic algebra
+need not posit circle-valued physical dynamics. This is a COARSENED
+observation of the Euclidean law, however. It does not identify its current
+with the unwrapped triangular observation current used elsewhere. No such
+identification or comparison has been proved.
+
+The proposed sharpened calculation is as follows, retained only as a
+continuation sketch pending a complete fresh audit. Take n_j=10^j. Pairing
+resonances in the fourth moment of S_N should give L4(S_N)^4<=C N^2;
+interpolation with L2(S_N)^2=N/2 then gives the stated L1 lower bound.
+At delta=0 and with wrapped observations, the marginal observed velocity
+is exactly Haar-uniform, so the displayed Fourier current calculation
+has no nonconstant velocity-density integration-by-parts error. The
+conditional noise characteristic satisfies
+
+    int g_h(x)|Phi_(h,n)(x)|^2 dx
+      >= |E exp(-i n noiseV_h)|^2 = exp(-c h |n|^sigma).
+
+Consequently each band |w| in [1/n_j,2/n_j] has a proposed positive
+leading payment bounded below uniformly in j. If AE4 transfers to the
+wrapped observation with the same constants, its payment for b is
+C epsilon_0^2, while its summed payment for the N labels b cos(n_j v)
+is at most C N epsilon_0^2. The displayed integration by parts and
+Cauchy would then bound the nonlinear term by
+C epsilon epsilon_0^3(1+sqrt(N)). This is the specific estimate to audit.
+
+For each fixed N, one could first discard h below a positive epsilon_N,
+then send delta to zero on [epsilon_N,1]. A complete argument would need
+posterior continuity, integrable mark domination for the full negative
+energy, and the exact quotient version of AE4. The common state kernel
+would use sign(X) in place of B on the finite union of bands; ordinary
+finite-band proposal construction realizes an actual law. None of this
+pays the UNWRAPPED observation comparison, the physical transport
+current, or the global sharp two-anchor PDE equation.
+
+Final status: the candidate remains UNVERIFIED and is not an established
+obstruction. The next action is a complete audit of the scoped wrapped
+observation calculation, followed by a separate proof or disproof of the
+unwrapped comparison. No completed theorem in this research window
+depends on this sketch.

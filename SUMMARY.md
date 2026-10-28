@@ -115,3 +115,12 @@ IPB constructs intrinsic nested posterior bands under ANY actual tagged prior. T
 In dimension one, IPR identifies a sufficient inverse-pressure initial/flux budget giving conditional rank-derivative L^(8/7), hence the rank trace. Its initial inverse pressure, third-moment flux and boundary passage are open. IPH's checked blur identity leaves a weighted fourth-moment debt and does not close these estimates. TAC refutes static conditional-Bessel shortcuts; a later wrapped finite-band current candidate remains UNVERIFIED.
 
 Root read/reconstructed these claims and their precise limitations in research/2026-10-28-window/root_final_frontier_reconstruction.md. The immediate executable action is to use FMC's fixed positive horizon and finite annulus under the ORIGINAL law, retaining the exact unclipped profile martingale and both anchors, and bound its signed coefficient-reveal response by IPB plus a separately paid between-tag commutator. The WSB positive debit after PDE slack is the equivalent concrete selector route.
+
+## Final audited interface
+
+BCI, finite_annulus_binary_current_interface.md (285ea5ffaa043239b39d03eff8d15cad518e093a), has independent audit07e391b3fe4460c686c031d6f164b2b61351c105. Its exact original-law current is integral p[2 Cov(F,k|O) delta m-a(delta m)^2]. Bounded near-binary fields reduce to the binary current at FIXED positive smoothing and a FIXED finite annulus, by actual-prior tightness. The surviving coefficient covariance is BETWEEN tags and is absent from within-tag IPB bands. Root FFR9 additionally proves fixed-prior/fixed-annulus positive-current vanishing as smoothing tends to zero, with an explicit Bayes-variance bound; neither a uniform rate nor the infinite-activity cutoff passage is paid.
+
+PBS (f27a707eba087559b69cc05cc57cd6f65b8201c5), audited98d89d90a8f51792da59ab0ee6717e6b26407196, saturates only the older L2 Besov certificate. Actual additive response still vanishes. IPB and IPH now have fresh audits cbcc579230b38df6bd9724bcd4929c83628a6093 and92ea38ccb07b9ef74ad80d23866d9e80fa57c0a6. The spatial kinetic additive extension remains conditional; the wrapped centered-current candidate remains UNVERIFIED.
+
+
+The 28 October eight-hour research window is now CLOSED at its fixed deadline; see checkpoint.md for the exact unresolved obligations and final preservation record.

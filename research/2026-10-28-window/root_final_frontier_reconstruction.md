@@ -182,3 +182,36 @@ I checked IPH's Gaussian identities algebraically. For H=p^3/theta, l=partial_x 
        = -2H[(a-l)^2+2l^2+(partial_x u)^2/theta].
 
 The third-moment flux can be split against this heat dissipation, but leaves the weighted fourth-moment term integral p^3 mu4/theta^2. Unconditional moments do not bound that term. Moreover a naive rectangle integration in physical time and blur time has the wrong boundary direction to control the fine-blur inverse pressure. Thus this is a checked identity and a diagnostic, not a completed trace proof.
+
+## FFR8. Final finite-cutoff current identity and certificate audit
+
+I read and reconstructed BCI in full at source 285ea5ffaa043239b39d03eff8d15cad518e093a. For bounded F, original latent k, posterior m=E[F|O], a=E[k|O] and c=Cov(F,k|O), its specified finite-annulus current is EXACTLY
+
+    integral p [2c delta m - a (delta m)^2] do nu(dw).
+
+All conditioning is at the unshifted observation. There is no shifted density or altered actual coefficient. For F=I+e with uniformly bounded F and integrated E|e| tending to zero, the difference from the binary current tends to zero at each fixed positive smoothing horizon and finite annulus. Root proposed the compact lower-density/tail argument; the proof correctly uses integrated tightness and discards the small set of physical times with insufficient compact latent mass. No global kernel translation ratio is assumed. Uniform boundedness of F is essential for the quadratic term and was explicitly checked by the independent reader.
+
+For exact I, the within-tag IPB bands vanish identically, while the remaining covariance c_I=Cov(I,k|O) is a BETWEEN-TAG quantity. BCI therefore sharpens the continuation obligation: estimate the signed binary term using the original profile dynamics, rather than assume that small within-tag observation bands alone control it. BCI supplies neither uniformity at h=0 nor a sign/vanishing theorem for that term.
+
+I read PBS and its independent audit in full. The disjoint dyadic-parent construction gives smooth nonnegative terminal functions with mass a alpha, bounded C^alpha seminorm and a positive order-one B^0_(2,1) norm. Mean-zero localized tests detect fixed energy across 1/alpha levels; elementary low/high frequency estimates pay their comparison to smooth Fourier blocks. The construction is valid and proves saturation only of the older L2 certificate. AMV/AAP still make the actual additive response vanish. The fresh audit is 98d89d90a8f51792da59ab0ee6717e6b26407196 against source f27a707eba087559b69cc05cc57cd6f65b8201c5.
+
+IPH also received the full independent algebraic audit 92ea38ccb07b9ef74ad80d23866d9e80fa57c0a6. IPB's independent audit cbcc579230b38df6bd9724bcd4929c83628a6093 checks final source ea74a6fdda1e8be4db164333141906714b66caa8. None of these audits establishes the still missing unrestricted actual-current or inverse-pressure bounds. The kinetic-spatial additive extension and the wrapped centered-current construction remain explicitly conditional/unverified, respectively.
+
+## FFR9. A checked fixed-prior, fixed-annulus corollary
+
+For the exact binary BCI current set v=pi(1-pi) and a_i=E[k|O,I=i], defining a_i arbitrarily where its tag has zero conditional mass. Then c_I=v(a_1-a_0), a>=lambda and v<=1/4. Pointwise square completion proves
+
+    [2c_I delta pi-a(delta pi)^2]_+
+       <= c_I^2/a
+       <= (Lambda-lambda)^2 v/(4lambda).
+
+Consequently the positive current is bounded by
+
+    (T_A(I))_+ <= (Lambda-lambda)^2 nu(A)
+                       E[pi(1-pi)]/(4lambda).
+
+For ONE FIXED prior with I measurable in exactly observed time U and latent phase Z, the posterior variance tends to zero as the independent observation noise N_h tends to zero in probability. To prove this without density assumptions, approximate I in L2 of the Radon prior by a bounded continuous phi(U,Z). The observable phi(U,Z+N_h) converges in L2 to phi(U,Z), by boundedness and continuity. The conditional mean minimizes squared error; first let h tend to zero, then make the approximation error arbitrarily small. Thus the positive binary current tends to zero for each FIXED finite annulus. The independent label-rigidity reader checked the algebra, constant and approximation argument at the end of the window.
+
+This corollary gives NO rate uniform over varying sharp-profile priors, and nu(A) diverges when the inner receiving cutoff tends to zero. Removing that cutoff requires a quantitative coupling or a different signed cancellation. It therefore does not close FMC or the unrestricted target. In particular, a fixed-annulus limit must not be silently exchanged with the infinite-activity limit.
+
+The lack of a uniform Bayes-variance rate over all priors is concrete. At each h, put equal tags on two distinct spatial atoms separated by delta_h=o(h^(1+1/sigma)), with common velocity zero. The tag is a Borel function of position. Exact kinetic scaling and L1 continuity of translations of the auxiliary density make the two observation laws approach one another in total variation. Hence E|pi_h-1/2| tends to zero and E[pi_h(1-pi_h)] tends to 1/4. These varying atomic priors have no unit-separated sharp anchors or positive-time solution package, so this is only a nonuniformity diagnostic. It confirms that the missing rate must come from extra actual dynamics, not from the Borel classifier alone.

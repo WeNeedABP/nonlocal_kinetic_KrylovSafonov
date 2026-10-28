@@ -237,7 +237,7 @@ Additional scoped audit: `entropy_approximation_quasiperiodic_scope_audit.md`,
 fields on one fixed irrational two-frequency torus orbit encode every
 radial kernel and cannot be paid by torus-Haar norms. A separate candidate,
 `entropy_approximation_centered_current_candidate.md`,
-`e84c268b94f59befae68ce9ecb60f2a6574797df`, is explicitly UNVERIFIED:
+`5d8d1ca4b87819be1af74c9aa24f3d3d7bdbd2cb`, is explicitly UNVERIFIED:
 its periodic-observation/current calculations and Euclidean interfaces
 must be checked before it can be used for any claim.
 
@@ -251,3 +251,19 @@ signed label-current cancellation, or an independently proved conditional
 rank/occupation trace. The strongest concrete next obligations are TAC5's
 fixed-time signed-current test and IPR4's inverse-pressure/cubic-flux
 budget, with all stated actual-law hypotheses retained.
+
+
+Final auxiliary identity (freeze at 16:58 UTC):
+`entropy_approximation_inverse_pressure_heat_identity.md`,
+`3e14dd9b913f47b41692483bf389f43f45d32104`, derives the Gaussian-scale
+dissipation of H=p^3/theta and bounds the cubic physical flux by that
+dissipation plus the inverse-pressure-weighted conditional fourth moment
+int p^3 mu4/theta^2. The fourth-moment payment and the small-smoothing
+physical-time boundary remain unpaid. Independent audit is pending;
+no pressure closure or unrestricted regularity result is claimed.
+
+The centered-current candidate's final appendix records only a possible
+wrapped-observation refinement with compact Euclidean initial data. It
+remains UNVERIFIED; wrapping the observation does not establish an
+unwrapped-current comparison. All complete results above are independent
+of this candidate.

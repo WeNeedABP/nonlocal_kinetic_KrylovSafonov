@@ -1,6 +1,6 @@
 # Research checkpoint
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new 28 October research window ACTIVE. No complete unrestricted proof or admissible counterexample.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; 28 October research window CLOSED at its fixed deadline. No complete unrestricted proof or admissible counterexample.
 
 ## Repository and execution
 
@@ -162,7 +162,13 @@ In dimension one, IPR identifies a sufficient inverse-pressure initial/flux budg
 
 Root read/reconstructed these claims and their precise limitations in research/2026-10-28-window/root_final_frontier_reconstruction.md. The immediate executable action is to use FMC's fixed positive horizon and finite annulus under the ORIGINAL law, retaining the exact unclipped profile martingale and both anchors, and bound its signed coefficient-reveal response by IPB plus a separately paid between-tag commutator. The WSB positive debit after PDE slack is the equivalent concrete selector route.
 
-## Active mathematical obligations and workers
+## Final audited interface
+
+BCI, finite_annulus_binary_current_interface.md (285ea5ffaa043239b39d03eff8d15cad518e093a), has independent audit 07e391b3fe4460c686c031d6f164b2b61351c105. Its exact original-law current is integral p[2 Cov(F,k|O) delta m-a(delta m)^2]. Bounded near-binary fields reduce to the binary current at FIXED positive smoothing and a FIXED finite annulus, by actual-prior tightness. The surviving coefficient covariance is BETWEEN tags and is absent from within-tag IPB bands. Root FFR9 additionally proves fixed-prior/fixed-annulus positive-current vanishing as smoothing tends to zero, with an explicit Bayes-variance bound; neither a uniform rate nor the infinite-activity cutoff passage is paid.
+
+PBS (f27a707eba087559b69cc05cc57cd6f65b8201c5), audited 98d89d90a8f51792da59ab0ee6717e6b26407196, saturates only the older L2 Besov certificate. Actual additive response still vanishes. IPB and IPH now have fresh audits cbcc579230b38df6bd9724bcd4929c83628a6093 and 92ea38ccb07b9ef74ad80d23866d9e80fa57c0a6. The spatial kinetic additive extension remains conditional; the wrapped centered-current candidate remains UNVERIFIED.
+
+## Unresolved mathematical obligations for the next authorized continuation
 
 1. Root/reset_trace: test WSB's fixed-budget weighted residual against the SPECIAL sharp failure family, retaining both anchors and actual PDE slack. Smooth selectors need not belong to angular or bounded-period classes; simple moving-cutoff certificates degenerate.
 2. mixed_current/label_rigidity: investigate the exact nonlinear transport term in the actual rank-derivative identity. Product-space conditional UI, not averaged crossing density, would close the trace. Retain actual stable production and the physical-time initial tag.
@@ -178,6 +184,10 @@ The full previous checkpoint is checkpoint_before_20261028a.md; no supporting ma
 
 Apply WSB's explicit optimized selector to the normalized TWO-ANCHOR sharp failure family and estimate the positive debit after subtracting its PDE slack, with a fixed structural budget. Alternatively close CPT's conditional/product-space rank trace using RDM's actual stable source and its nonlinear transport cancellation. The new CWH/UCE theorem and its actual entropy interfaces are established in their stated proper class. No uniform radial complexity, required conditional trace, or fixed-horizon current payment follows yet from the original hypotheses.
 
-## Latest remote and timing record
+## Actual execution boundary and preservation
 
-Last verified pushed main before the seventh snapshot: 6dc70e3f114879bff6f235adf383c74caecaf559, tree 5e85f319a6057b6864ac179c37f3316ddd1b2299, read back at 16:27:19 UTC. That sixth snapshot saved 43 changed UTF-8 files. At 16:50:56 UTC, measured elapsed time was 7:43:22. Research remains ACTIVE under the fixed 17:07:34 UTC deadline; final research notes and audits are being preserved by a non-force expected-head update.
+The fixed eight-hour research deadline was 2026-10-28T17:07:34Z. Boundary observed at 2026-10-28T17:07:37.131287+00:00, measured wall-clock elapsed 8:00:03.131287 from 09:07:34Z. New mathematical investigation stopped at this boundary; subsequent operations only preserve the completed work. No complete unrestricted proof or admissible counterexample was obtained. No background continuation is claimed.
+
+Last previously verified pushed main was 9d7415af98048238dc3baca60245e17e4738aa60, tree 4cab3dc0873f180c6f27d1dd9eaeb1ac3d718a4e, read back 16:59:04Z. It saved the 33-file seventh snapshot. This final closure snapshot preserves all later source/audit notes and indexes as an ordinary child commit with an expected-head nonforce update. The final commit identifier and remote verification are reported in the user-facing completion message; a commit cannot contain its own identifier. Unmaterialized repository files are retained through the full base tree.
+
+NEXT EXECUTABLE ACTION: start with FFR8--9 and BCI, fix the positive observation horizon and finite receiving annulus under the ORIGINAL sharp-profile law, and estimate the binary between-tag coefficient covariance using the exact unclipped profile martingale and both anchors. Supply a quantitative bound that survives the coupled smoothing/infinite-activity limit. Alternatively prove WSB's positive selector debit after PDE slack, or in d=1 the explicit IPR initial inverse-pressure and cubic-flux bounds. None follows from the presently established proper-class theorem or static information estimates.
