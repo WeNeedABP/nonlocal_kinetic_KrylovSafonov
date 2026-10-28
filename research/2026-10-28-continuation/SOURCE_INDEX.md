@@ -1,9 +1,15 @@
 # Continuation b exact source index
 
-Snapshot: 2026-10-28T23:16:35.122392+00:00. Target unresolved; research active. Complete hypotheses and separately reviewed scope control. Hashes identify content, not proof certification. Numerical files are exploratory only.
+Snapshot: 2026-10-28T23:32:17.657457+00:00. Target unresolved; fixed research window complete. Complete hypotheses and separately reviewed scope control. Hashes identify content, not proof certification. Numerical files are exploratory only.
+
+FILE: research/2026-10-28-continuation/FINAL_HANDOFF.md
+SOURCE_HASH: 521d0ba43c6159260822e33f0855572f11446839
+SUMMARY: Eight-hour continuation handoff. Scope and review status are in the source and its separate audits.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/FINAL_HANDOFF.md
 
 FILE: research/2026-10-28-continuation/README.md
-SOURCE_HASH: 3cde2741ff3c9fca349800aaae352b96d412a795
+SOURCE_HASH: 9d815c9143ec87f2ec385929f8c4b5fa1bcfbb3c
 SUMMARY: Continuation b — 28 October 2026. Scope and review status are in the source and its separate audits.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/README.md
@@ -284,11 +290,35 @@ SUMMARY: Root reconstruction of nonlocal Fourier contraction. Scope and review s
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/coupling_nonlocal_doblin_fourier_root_audit.md
 
+FILE: research/2026-10-28-continuation/coupling_pair_even_depression_independent_audit.md
+SOURCE_HASH: 33ebd0c54fdd649dda8c24a01a5d6f643ce36221
+SUMMARY: Independent audit: even depression and contrast budget. Status: accepted as a necessary condition for the PCS/PSR safe
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_pair_even_depression_independent_audit.md
+
+FILE: research/2026-10-28-continuation/coupling_pair_even_depression_obstruction.md
+SOURCE_HASH: 349fef280559855b7332ce49de41c61ed1248f52
+SUMMARY: Zero-velocity obstruction and a contrast budget for smooth log profiles. Status: exact necessary conditions for the PCS/PSR safe controlled
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_pair_even_depression_obstruction.md
+
 FILE: research/2026-10-28-continuation/coupling_pair_final_numerical_audit.md
 SOURCE_HASH: e34cd4acd5cff423de18f811cfbff93884ac52ba
 SUMMARY: Final audit of the pair-shift numerical probes. Status: source/output audit, not a continuous barrier certificate.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/coupling_pair_final_numerical_audit.md
+
+FILE: research/2026-10-28-continuation/coupling_pair_fixed_shape_amplitude_obstruction.md
+SOURCE_HASH: 7feabb9a3010c773eb6b0f202823f8879c23b78d
+SUMMARY: Amplitude-only scaling of an interior-minimum angular shape. Status: proved necessary obstruction for a specified smooth profile
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_pair_fixed_shape_amplitude_obstruction.md
+
+FILE: research/2026-10-28-continuation/coupling_pair_fixed_shape_independent_audit.md
+SOURCE_HASH: 782a635ce4069fa6c9be0f92c5ee30b6081ca78e
+SUMMARY: Independent audit: fixed angular shape with variable amplitude. Status: accepted for the stated family A psi_0 with A>=0 and
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_pair_fixed_shape_independent_audit.md
 
 FILE: research/2026-10-28-continuation/coupling_pair_fourier_lp_probe.py
 SOURCE_HASH: bbb1d8201562a189cc4e898106b7c449b7090d9a
@@ -319,6 +349,18 @@ SOURCE_HASH: 9b4fbc7f068767bdf5d28afd6b7c7b3841c3093f
 SUMMARY: coupling_pair_fourier_s1_c2_a0.001_N321_M24_J91_t-0.5_True.last.json. Exploratory numerical source or output; not a proof certificate.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/coupling_pair_fourier_s1_c2_a0.001_N321_M24_J91_t-0.5_True.last.json
+
+FILE: research/2026-10-28-continuation/coupling_pair_global_minimum_contrast_obstruction.md
+SOURCE_HASH: 90009fc5dc6958352bc0a49d1a4ba6fd6babecf8
+SUMMARY: A curvature-independent angular oscillation requirement. Status: exact necessary condition for the PCS/PSR safe smooth log
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_pair_global_minimum_contrast_obstruction.md
+
+FILE: research/2026-10-28-continuation/coupling_pair_global_minimum_independent_audit.md
+SOURCE_HASH: 9e527011f18e93d9852bcdaff909579f1750fe70
+SUMMARY: Independent audit: angular oscillation at a global minimum. Status: accepted as a necessary condition for the specified safe
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_pair_global_minimum_independent_audit.md
 
 FILE: research/2026-10-28-continuation/coupling_pair_lp_observed_results.json
 SOURCE_HASH: e6ecb54dd83058ca8a9fedff6d241c52a842b221
@@ -806,6 +848,12 @@ SUMMARY: Root audit of actual call-potential differentiability. Verdict: NO_GAP_
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/minty_actual_call_c1_root_audit.md
 
+FILE: research/2026-10-28-continuation/minty_all_order_directional_semimartingale.md
+SOURCE_HASH: 7b5d1cdd99d7b06af79f1b7cb3ee35c0ca76d17a
+SUMMARY: All-order convex directional semimartingale decomposition. Status: exact auxiliary lemma; independent root reconstruction requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/minty_all_order_directional_semimartingale.md
+
 FILE: research/2026-10-28-continuation/minty_boundary_accelerated_autonomous_holder_audit.md
 SOURCE_HASH: 846c4faeadabcb663f131409b73b08ef392cccb7
 SUMMARY: Independent audit of the full accelerated-autonomous Holder theorem. Scope and review status are in the source and its separate audits.
@@ -884,6 +932,36 @@ SUMMARY: Independent audit of the smooth-coordinate maximal lemma. Scope and rev
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/minty_boundary_smooth_coordinate_maximal_audit.md
 
+FILE: research/2026-10-28-continuation/minty_bounded_slope_defect_monge_ampere.md
+SOURCE_HASH: 2d259e04d1359d31632e7192bb20f8367f1967a0
+SUMMARY: Conditional bounded-slope domination of the Hamiltonian defect. Status: auxiliary candidate with an explicit extra bounded-slope premise;
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/minty_bounded_slope_defect_monge_ampere.md
+
+FILE: research/2026-10-28-continuation/minty_bv_path_directional_defect.md
+SOURCE_HASH: c96f2328365673bf20842d3ea6651725a48780e0
+SUMMARY: Convex directional variation along actual finite-variation velocity paths. Status: exact scalar path lemma and martingale identity. It does not
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/minty_bv_path_directional_defect.md
+
+FILE: research/2026-10-28-continuation/minty_conserved_moment_independent_audit.md
+SOURCE_HASH: f09572b688a45cf24108f8a0aee80bd781e98b5e
+SUMMARY: Independent audit of the conserved-moment Monge--Ampere identities. Verdict: the four identities below and their linear combination are
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/minty_conserved_moment_independent_audit.md
+
+FILE: research/2026-10-28-continuation/minty_conserved_moment_monge_ampere_identities.md
+SOURCE_HASH: 432b709b1b6d2bf8be8e636477a03c5b90dd89c6
+SUMMARY: Conserved-moment products retain the singular Monge--Ampere measure. Status: exact planar convex identities; no new source closure.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/minty_conserved_moment_monge_ampere_identities.md
+
+FILE: research/2026-10-28-continuation/minty_final_directional_and_domination_root_audit.md
+SOURCE_HASH: 105eeedfac0bd7af29d5acb5f330931766a70745
+SUMMARY: Root reconstruction of the last directional and domination lemmas. Verdict: NO_GAP_FOUND in their explicitly scoped auxiliary statements.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/minty_final_directional_and_domination_root_audit.md
+
 FILE: research/2026-10-28-continuation/minty_injective_finite_perimeter_reduction.md
 SOURCE_HASH: caa5f189576b905af2a77e13a8e6618ef0261024
 SUMMARY: Finite perimeter of the exceptional Minty set in the actual C1 class. Status: conditional geometric reduction. The finite-perimeter premise
@@ -895,6 +973,18 @@ SOURCE_HASH: 91e8054d20aff982757f20f4aeac82201cbd7242
 SUMMARY: Independent audit of the nonbinary tangential Minty lift. Verdict: the conditional theorem and the conditional path criterion pass,
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/minty_nonbinary_tangential_lift_independent_audit.md
+
+FILE: research/2026-10-28-continuation/minty_positive_chain_defect_independent_audit.md
+SOURCE_HASH: 553afd3ed8bba1bd7361749e1fb0b13f221a674c
+SUMMARY: Independent audit of the positive Hamiltonian chain defect. Verdict: **NO GAP FOUND** in the claimed nonnegative finite-measure defect.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/minty_positive_chain_defect_independent_audit.md
+
+FILE: research/2026-10-28-continuation/minty_positive_hamiltonian_chain_defect.md
+SOURCE_HASH: aa75674ec39200d6aad1a30bc97b5492fe11e11b
+SUMMARY: A positive Hamiltonian chain defect for the finite actual hinge source. Status: exact source-sensitive auxiliary lemma; independent audit requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/minty_positive_hamiltonian_chain_defect.md
 
 FILE: research/2026-10-28-continuation/nonlinear_scalar_phase_clock_obstruction.md
 SOURCE_HASH: 21ea5782cdf66e8d6079ef8ddcdfea4b709226f5
