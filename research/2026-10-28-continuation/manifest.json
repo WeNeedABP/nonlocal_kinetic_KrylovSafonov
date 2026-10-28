@@ -1,11 +1,11 @@
 {
-  "snapshot_utc": "2026-10-28T20:59:44.099820+00:00",
+  "snapshot_utc": "2026-10-28T21:43:04.568491+00:00",
   "target_status": "UNRESOLVED",
   "fixed_deadline_utc": "2026-10-28T23:32:15Z",
   "files": [
     {
       "path": "research/2026-10-28-continuation/README.md",
-      "git_blob_sha": "30de2efec0f10c6482d871da34ba8fb863dffc1c",
+      "git_blob_sha": "1aedeadfef3fec80f77e5579d03bdb98aa34c582",
       "title": "Continuation b \u2014 28 October 2026",
       "status": "Scope and review status are in the source and its separate audits."
     },
@@ -38,6 +38,12 @@
       "git_blob_sha": "90429042bbfb4510d6fe35cec1718f99220b1179",
       "title": "Independent audit of the autonomous one-dimensional Holder interface",
       "status": "Verdict: **NO_GAP_FOUND** in the stated proper-class theorem, with the"
+    },
+    {
+      "path": "research/2026-10-28-continuation/conditional_rank_finite_interlacing_crossing_trace.md",
+      "git_blob_sha": "b83eb3d596e6830cf365c5ca46a731d84d3709e0",
+      "title": "Finite interlacing pays the crossing trace; the infinite-activity limit needs uniform integrability",
+      "status": "Status: new auxiliary theorem and precise limiting obligation; independent audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/counter_ac_moving_label_rigidity.md",
@@ -181,7 +187,7 @@
       "path": "research/2026-10-28-continuation/counter_sparse_focal_refinement_limit_audit.md",
       "git_blob_sha": "78b8f1502a9c86cc7d76fcf58c6655e42696a5db",
       "title": "Independent audit of the sparse focal refinement limit",
-      "status": "Scope and review status are in the source and its separate audits."
+      "status": "VERDICT: NO_GAP_FOUND within the stated fixed-mask and actual-law hypotheses."
     },
     {
       "path": "research/2026-10-28-continuation/counter_uniform_bv_time_nonlinear_label_rigidity.md",
@@ -286,6 +292,36 @@
       "status": "Verdict: **NO_GAP_FOUND** for the stated auxiliary theorem. This audit"
     },
     {
+      "path": "research/2026-10-28-continuation/entropy_compatibility_full_source_audit.md",
+      "git_blob_sha": "f8f13e96fa7114bbd8f1bdcc1a8964e0ab6b99b1",
+      "title": "Independent audit of full inverse hinge-source integrability",
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_compatibility_lipschitz_inverse_boundary_failure.md",
+      "git_blob_sha": "9235f49f20c0f41a7ff236c653c19bc168c60b89",
+      "title": "A Lipschitz inverse does not lift the canonical sign-current boundary",
+      "status": "Status: exact deterministic obstruction using the audited HLG construction."
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_compatibility_minty_finite_boundary_audit.md",
+      "git_blob_sha": "bbdd46a867b38d4794002d512228d0a7e6e50c29",
+      "title": "Independent audit of the finite Minty-boundary reduction",
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_compatibility_regularized_inverse_coordinate.md",
+      "git_blob_sha": "ba99d0ae2adf01d3f76ab8095764cf469e4ed74b",
+      "title": "Adding epsilon t gives a full superquadratic inverse coordinate",
+      "status": "Status: exact auxiliary coordinate theorem; boundary lifting remains open."
+    },
+    {
+      "path": "research/2026-10-28-continuation/entropy_compatibility_saddle_carrier_countertest.md",
+      "git_blob_sha": "07542addc431f348e311d27f4d88a00627463b9b",
+      "title": "Saddle convexity does not freeze a moving singular carrier",
+      "status": "Status: exact deterministic countertest. Independent audit requested."
+    },
+    {
       "path": "research/2026-10-28-continuation/focal_kernel_exact_holder.md",
       "git_blob_sha": "b76783d4bd6fa256cbd3e6757b4735d948f180ff",
       "title": "Exact Holder estimate for kernels depending on a free focal coordinate",
@@ -302,6 +338,120 @@
       "git_blob_sha": "e5f498a58e521ce0d3968a9074d09d825e52dac2",
       "title": "Independent audit of the free-focal coefficient Holder theorem",
       "status": "Verdict: **NO_GAP_FOUND** for the stated proper-class theorem, with its"
+    },
+    {
+      "path": "research/2026-10-28-continuation/general_closure_finite_interlacing_trace_audit.md",
+      "git_blob_sha": "2712601567b5935bea2fb966ef0473c48844811b",
+      "title": "Independent audit of the finite-interlacing crossing trace",
+      "status": "Verdict: no mathematical gap found in the stated construction-dependent"
+    },
+    {
+      "path": "research/2026-10-28-continuation/general_closure_fourier_root_audit.md",
+      "git_blob_sha": "ac97d0779adee555f2afe2419a65bb3fb1783290",
+      "title": "Root reconstruction of the directional Fourier estimate",
+      "status": "Verdict: NO_GAP_FOUND in GFD1--6. Core proof reviewed before the"
+    },
+    {
+      "path": "research/2026-10-28-continuation/general_closure_spacetime_fourier_decay.md",
+      "git_blob_sha": "efcc403996c11ec64ed7254e4ba93ea088fe686f",
+      "title": "Arbitrary actual coefficients: directional spacetime Fourier decay",
+      "status": "Status: proved auxiliary estimate; independent audit requested. It is"
+    },
+    {
+      "path": "research/2026-10-28-continuation/ihl_full_source_integrability.md",
+      "git_blob_sha": "14ea4b2d88d885e915ec82e6d31729ec9973d379",
+      "title": "Integrability of the full inverse hinge source",
+      "status": "Status: quantitative corollary of IHL for a whole bounded-jump law;"
+    },
+    {
+      "path": "research/2026-10-28-continuation/ihl_independent_audit.md",
+      "git_blob_sha": "544b2613ebeba713307d9466f91e0ce644e10367",
+      "title": "Independent audit of inverse hinge coordinates",
+      "status": "Verdict: NO GAP FOUND in the stated auxiliary coordinate and integrability"
+    },
+    {
+      "path": "research/2026-10-28-continuation/ihl_lipschitz_inverse_failure_independent_audit.md",
+      "git_blob_sha": "e57aab9145e9565375bc85d12b1a53b2c8a955b2",
+      "title": "Independent audit of failure of reverse normality",
+      "status": "Verdict: NO GAP FOUND in ELB's deterministic countertest, conditional"
+    },
+    {
+      "path": "research/2026-10-28-continuation/ihl_lipschitz_reduction_independent_audit.md",
+      "git_blob_sha": "f4df83742cc069ab63d842b924148174d5152a08",
+      "title": "Independent audit of the base-Lipschitz amplitude reduction",
+      "status": "Verdict: NO GAP FOUND in LAR's uniform-problem reduction."
+    },
+    {
+      "path": "research/2026-10-28-continuation/ihl_minty_cone_independent_audit.md",
+      "git_blob_sha": "ac0f0e80f455a44b357bc9976c3681a3bbb1f3d0",
+      "title": "Independent audit of the Minty cone cancellation example",
+      "status": "Verdict: NO GAP FOUND in MCB's scoped positivity countertest."
+    },
+    {
+      "path": "research/2026-10-28-continuation/ihl_minty_finite_boundary_independent_audit.md",
+      "git_blob_sha": "86972cc6ba9be6fca4e1e351157de5398f40b252",
+      "title": "Independent audit of the finite-boundary reductions",
+      "status": "Verdict: NO GAP FOUND in MFR and MBL under their explicit finite-Radon"
+    },
+    {
+      "path": "research/2026-10-28-continuation/ihl_phase_reduction_independent_audit.md",
+      "git_blob_sha": "4d254dd91c8d9fb9caab77174bc2d4e20eeec707",
+      "title": "Independent audit of the exact and nilpotent phase reductions",
+      "status": "Verdict: NO GAP FOUND in the scoped PLE and NFR implications."
+    },
+    {
+      "path": "research/2026-10-28-continuation/ihl_regularized_inverse_independent_audit.md",
+      "git_blob_sha": "52bfc74d197b4443311433032994b8a6e0fb61d1",
+      "title": "Independent audit of the epsilon-regularized inverse coordinate",
+      "status": "Verdict: NO GAP FOUND in the auxiliary ERI coordinate theorem as read"
+    },
+    {
+      "path": "research/2026-10-28-continuation/ihl_saddle_carrier_independent_audit.md",
+      "git_blob_sha": "af8181e7e6d35ef8187bb4f7f46c9f2bb3cc9ec8",
+      "title": "Independent audit of the saddle carrier construction",
+      "status": "Verdict: NO GAP FOUND in ESC's deterministic construction. The strictly"
+    },
+    {
+      "path": "research/2026-10-28-continuation/lagrangian_phase_holder_independent_audit.md",
+      "git_blob_sha": "7680d9b50571c484010525f446327ff43c6fc4ee",
+      "title": "Independent audit of the Lagrangian free-phase Holder theorem",
+      "status": "Verdict: **NO_GAP_FOUND**, relative to the explicitly cited, separately"
+    },
+    {
+      "path": "research/2026-10-28-continuation/lagrangian_phase_kernel_exact_holder.md",
+      "git_blob_sha": "ad4d4fe21876c13a7cee6fb7d2435bcfb098491b",
+      "title": "Exact Holder estimate for Lagrangian free-phase projections",
+      "status": "Status: complete proper-class candidate; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/minty_boundary_binary_level_reduction.md",
+      "git_blob_sha": "2d5fbca44b6b2e5fa8473c6357f63e5323da030a",
+      "title": "A finite monotone Hamiltonian boundary has no noncritical density",
+      "status": "Status: conditional boundary theorem; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/minty_boundary_cone_cancellation.md",
+      "git_blob_sha": "44c6fe4230faea8fbfa29a2620c3ca7176ee152e",
+      "title": "A signed Minty boundary hidden by a convex focal collapse",
+      "status": "Status: explicit countertest of positivity lifting; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/minty_boundary_dual_convex_inclusion.md",
+      "git_blob_sha": "3733e2d5b36c06b1dad2fbf1b197741ab0c90c6e",
+      "title": "A dual convex coordinate with a binary spatial second derivative",
+      "status": "Status: exact auxiliary inclusion; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/minty_boundary_finite_measure_reduction.md",
+      "git_blob_sha": "5d82b54b068f6f40c4c2f6caa3d58fbbc2e48dc9",
+      "title": "A finite Minty boundary automatically identifies its ordinary lift",
+      "status": "Status: conditional measure-theoretic reduction; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/minty_boundary_regularized_fiber_audit.md",
+      "git_blob_sha": "6d302b4a9df1a5f409a8371b5a8e8ff5f692e01c",
+      "title": "Independent audit of the regularized Minty fiber-flow countertest",
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/nonlinear_scalar_phase_clock_obstruction.md",
@@ -332,6 +482,42 @@
       "git_blob_sha": "9e7210dadbf55a100d7afb4a9daf27231bc290d5",
       "title": "Exact Holder estimate for normal matrix focal coordinates",
       "status": "Status: complete proper-class candidate; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/phase_minty_regularized_inverse_fiber_flow.md",
+      "git_blob_sha": "e0a931e7af02134e6eca44b109727b3f15042b1f",
+      "title": "Bi-Lipschitz inverse regularization retains a noncanonical fiber flow",
+      "status": "Status: explicit countertest; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/phase_pencil_exact_lower_dimension_embedding.md",
+      "git_blob_sha": "6f6532aac7e0831b461f9fd278ebe258e3974547",
+      "title": "Singular phase pencils contain an exact lower-dimensional kinetic problem",
+      "status": "Status: complete algebraic/classical reduction; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/phase_pencil_lipschitz_amplitude_reduction.md",
+      "git_blob_sha": "3eff0f0e04d5e4cc4e589cece157b439af17d12e",
+      "title": "Reduction of the exact target to base-Lipschitz amplitudes",
+      "status": "Status: complete auxiliary candidate; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/phase_pencil_nonnormal_full_target_reduction.md",
+      "git_blob_sha": "0f79c8fd927179a1d4277fb0b3ddb882931d04f7",
+      "title": "Uniform nilpotent focal estimates imply the full lower-dimensional target",
+      "status": "Status: complete conditional implication; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/phase_pencil_passive_gaussian_root_audit.md",
+      "git_blob_sha": "bf787c77084b1d4ad1860827b146c60807f57ab2",
+      "title": "Root audit of passive Gaussian tag projection",
+      "status": "Verdict: NO_GAP_FOUND in PGT1--6, source"
+    },
+    {
+      "path": "research/2026-10-28-continuation/phase_pencil_passive_gaussian_tag_reduction.md",
+      "git_blob_sha": "84238009d7622200bb6cfaddcd993fb265b81968",
+      "title": "Passive Gaussian channels reduce an exact spatial tag to active position",
+      "status": "Status: complete auxiliary candidate; independent audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/position_independent_exact_holder.md",
@@ -562,6 +748,12 @@
       "status": "Status: complete measure-theoretic countertest, not an actual kinetic law."
     },
     {
+      "path": "research/2026-10-28-continuation/rank_projection_power_no_phase_energy_audit.md",
+      "git_blob_sha": "f2cede280ca4ebdd8fce7eb6cd535c9c60557901",
+      "title": "Independent audit of the projection-power phase-energy countertest",
+      "status": "Verdict: **NO_GAP_FOUND**."
+    },
+    {
       "path": "research/2026-10-28-continuation/rank_quantile_cantor_envelope.md",
       "git_blob_sha": "7dea2b33eeafde8a940551bebf9db90346f0777a",
       "title": "A regular quantile family can have a singular rank along a smooth path",
@@ -583,7 +775,7 @@
       "path": "research/2026-10-28-continuation/rank_sharp_pair_finite_crossings_audit.md",
       "git_blob_sha": "ecfdffd20f8dd73b1f3a3d5804e55355ecde8669",
       "title": "Independent audit of finite sharp-pair crossings",
-      "status": "Scope and review status are in the source and its separate audits."
+      "status": "VERDICT: NO_GAP_FOUND under the stated LSP/SCL inputs and actual stable"
     },
     {
       "path": "research/2026-10-28-continuation/rank_stopped_discounted_dini_budget.md",
@@ -643,7 +835,7 @@
       "path": "research/2026-10-28-continuation/row_angular_hilbert_window_holder_audit.md",
       "git_blob_sha": "594d54a21e0ccaf56b9eae7f1e95897979a083b9",
       "title": "Independent interface audit of the angular-plus-Hilbert window theorem",
-      "status": "Scope and review status are in the source and its separate audits."
+      "status": "VERDICT: NO_GAP_FOUND in the AWH interface/closure proof, retaining AHE"
     },
     {
       "path": "research/2026-10-28-continuation/row_autonomous_phase_singularity_root_audit.md",
@@ -1055,7 +1247,7 @@
     },
     {
       "path": "research/2026-10-28-continuation/source_inverse_hinge_level_regularities.md",
-      "git_blob_sha": "db51ad8712b7a2cb15f21a4043ba85b422ded8fd",
+      "git_blob_sha": "c57c81e01e7b7d97ff61f9e2ca138944b0cdb23c",
       "title": "An inverse hinge coordinate with superquadratic tangential derivative",
       "status": "Status: auxiliary coordinate and integrability calculation; boundary"
     },

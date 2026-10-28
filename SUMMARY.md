@@ -134,3 +134,7 @@ The [result map](research/2026-10-28-continuation/README.md) now includes an ind
 ## Continuation b affine/focal and capacity milestone
 
 The [result map](research/2026-10-28-continuation/README.md) now records independently audited exact Holder estimates for one affine spacetime argument and normal matrix focal coordinates, uniformly over their geometric parameters, plus the bounded-curvature quadratic class at sigma>=1. Quantitative terminal projection concentration and actual crossing/spacetime capacity are also audited. The original unrestricted kernel problem is unchanged and unresolved; Minty/hinge boundary lifting and quantile contact/acceleration retain explicit unproved premises.
+
+## Continuation b phase-pair and source-boundary milestone
+
+The [result map](research/2026-10-28-continuation/README.md) adds the audited Lagrangian phase-pair Holder theorem, exact dimension embeddings, passive Gaussian tag projection, and a complete uniform-estimate reduction from Borel to individually base-Lipschitz amplitudes. Nonnormal focal extension now contains the full lower-dimensional target. New actual spacetime Fourier decay and raw crossing-trace absolute continuity do not settle their infinite-activity overlap limit. Inverse hinge regularity, finite-boundary source lifting, and explicit cone/saddle countertests sharpen the remaining entropy obligation. The unrestricted target remains open; execution continues within the fixed window.

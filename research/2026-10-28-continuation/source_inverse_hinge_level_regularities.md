@@ -61,15 +61,37 @@ in the moving coordinate y=x-ct,
     r=H_t=rho(b-c)^2,             p=H_y=rho(c-b).
 
 The HHE hypotheses make these locally integrable and satisfy IHL1.
-MFC excludes b=c in occupation measure. The audited PTC estimate
-gives, for every 0<q<beta and every compact positive-time strip,
+The terminal estimate below excludes b=c in occupation measure. For a full stable law use the
+audited PTC estimate directly. For a bounded-jump law retaining the
+stable lower bound on 0<|w|<R, the following local-clock extension
+pays the same input rather than applying full-stable PTC outside its
+scope. Set delta_*=(R/4)^sigma. In PTC's ratio-band induction restricted
+to terminal elapsed times at most delta_*, every selected escape
+interval has length delta<=t/2<=delta_*/2. Its selected mark scale
+A=delta^(1/sigma) is below R/4, and the small mark balls of FCR2 lie
+strictly inside the retained radius. Thus that exact escape probability
+is unchanged. The original maximal upper tail estimate is unchanged
+at every radius because the bounded-jump upper kernel is still bounded
+by the full stable upper kernel. All parts of the same ratio induction
+therefore apply for elapsed times at most delta_*. For an arbitrary
+terminal time t, condition at t-L with L=min(t,delta_*) and apply this
+local result on the final interval. It gives
+
+    sup_c P(|V_t-c|<=z)<=min(1,C(z/L^(1/sigma))^beta),
+    L=min(t,delta_*).                                    (IHL2.0)
+
+The constants depend on the stable bounds, sigma, and the retained
+radius through this clock; no lower bound outside R is invoked.
+Either version gives, for every0<q<beta and every compact positive-time strip,
 
     integral rho(t,x)|b(t,x)-c|^(-q)dt dx < infinity.       (IHL2.1)
 
-Indeed this is E integral|V_t-c|^(-q)dt. Layer cake applied to PTC's
-terminal velocity small-ball estimate bounds the expectation by
-C t^(-q/sigma); it is integrable on the stipulated strip. The same
-calculation works with a past-known target and positive elapsed time.
+Indeed this is E integral|V_t-c|^(-q)dt. Layer cake applied to the
+appropriate terminal velocity small-ball estimate bounds the expectation
+by C t^(-q/sigma) in the full case and C min(t,delta_*)^(-q/sigma) in
+the retained-radius case. Both are integrable on the stipulated strip.
+The same calculation works with a past-known target and positive
+elapsed time.
 
 Combining the inverse formula and the exact Jacobian gives
 

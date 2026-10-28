@@ -56,3 +56,10 @@ Confirmed sixth milestone push: fc728b95bd184e465b6e45fd3ad406ff8352daa5, tree b
 ## Seventh active milestone prepared at 2026-10-28T20:59:08.646253+00:00
 
 Audited exact affine-spacetime, scalar/symmetric/normal-focal and quadratic-phase proper classes; deterministic linear-transport Fourier smoothing; actual terminal power concentration and crossing/spacetime capacity; subcritical timed-tangent geometry; conditional Legendre/quantile/Minty reductions. The full target remains unresolved, unchanged byte-for-byte. Expected remote task head fc728b95bd184e465b6e45fd3ad406ff8352daa5. Research continues; fixed deadline23:32:15Z.
+
+Confirmed seventh milestone push: d2247b942687486d8c41a603680e2fc0ecf19546, tree8257a1b37e83bbc1cbea04e89c5da9bf0efe4dcc. Non-force expected-head update succeeded at 2026-10-28T21:00:23.576641+00:00. Exact target unresolved; research continues until fixed23:32:15Z deadline. This confirmation enters the next commit.
+
+
+## Eighth active milestone prepared at 2026-10-28T21:43:04.568491+00:00
+
+Audited Lagrangian phase-pair exact regularity, passive Gaussian tag projection, exact dimensional embeddings, the Borel-to-base-Lipschitz uniform reduction, and the full nilpotent focal implication. Actual spacetime Fourier decay and fixed-cutoff crossing traces remain below the required infinite-activity overlap. Inverse-coordinate, saddle, cone and finite-boundary results retain explicit Airy/source obligations. Expected task head d2247b942687486d8c41a603680e2fc0ecf19546. Exact target remains unresolved and unchanged; research continues to fixed23:32:15Z.
