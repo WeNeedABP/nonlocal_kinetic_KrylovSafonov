@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "This action was rejected due to unacceptable risk.\nReason: This transmits a 90 KB opaque binary archive part to GitHub, an external destination not established as trusted; although the provenance checks show it is reproducible synthetic research output, the user’s general recovery request does not explicitly authorize disclosure of this exact binary payload to that destination, so the sensitive-egress rule requires denial.\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval."
+    }
+  ],
+  "isError": true
+}

@@ -111,8 +111,13 @@ refute every positive exponent at one fixed parameter tuple.
 
 [Shared-kernel computations](shared_kernel_overlap_diagnostic_20261027a.md)
 are finite-chain diagnostics with twelve runs and a separate matrix audit,
-not continuum certificates. Their code and numerical summaries are pushed;
-[the binary archive is explicitly partial because automatic approval
-review blocked its remaining upload](numeric_archive_upload_status_20261027a.md).
+not continuum certificates. Their code, numerical summaries and
+[partial lossless numerical archive](numeric_archive_upload_status_20261027a.md)
+are preserved. The [28 October recovery audit](recovery_audit_20261028.md)
+found no missing nonbinary research material and verified all thirteen original
+shared-kernel outputs locally. The repository now contains 143 of 167 archive
+parts; 24 remain blocked by automatic approval review pending explicit upload
+authorization. The exact missing parts and continuation step are recorded in
+the archive status.
 Supporting proofs remain intact. Separate LLM reviews provide scrutiny,
 not formal verification.

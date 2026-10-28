@@ -1,0 +1,23 @@
+{
+  "part": {
+    "path": "numeric_archive_20261027a/part_0152.bin",
+    "bytes": 90000,
+    "sha256": "0538c317db375d6cc7345adb9a01c260541eb2002d5330e4650e0a7c4651fd47",
+    "git_blob_sha": "2671bc73a306e3094e2b3ed38b4be89e0037f492"
+  },
+  "new_decoded_tar_interval": [
+    13936739,
+    14029462
+  ],
+  "covered_members": [
+    {
+      "name": "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+      "offset": 13041152,
+      "bytes": 1434156
+    }
+  ],
+  "synthetic_regeneration_exact_whole_file_match": true,
+  "reproduced_npz_sha256": "dcab6b4954fee8af38dd91119a18bca89d43130421cf5703e388809a2f38f9ae",
+  "source_and_commands": "reproduced_tail/source_manifest.json; reproduced_tail/commands.json; reproduced_tail/cases.json",
+  "no_original_npz_reads": "reproduced_tail/gamma32_npz_access_audit.json"
+}

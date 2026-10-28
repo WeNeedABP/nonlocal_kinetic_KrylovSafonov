@@ -1,0 +1,846 @@
+{
+  "base_commit": "24072af2a0fd30728527dac39cf47932db2ba2c5",
+  "scope": "Pre-recovery local materialized files, excluding Python bytecode caches",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6329,
+      "git_blob_sha": "8686be45ce304733a3b5ef790f1bcef57790142d",
+      "remote_sha": "c9738472ba2b5c707cbd92e24e48cd1347110b5a",
+      "status": "different"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 632267,
+      "git_blob_sha": "b79b285396a2880ffb0740d37e712b90fd7bade5",
+      "remote_sha": "19ab3ae440e4f7382ca28d968f2586a3cddebdc7",
+      "status": "different"
+    },
+    {
+      "path": "actual_coarsening_budget_independent_audit_20261027a.md",
+      "bytes": 5239,
+      "git_blob_sha": "e228ba1ad77d59eefc4a4d913c4bb68ae25c0f6d",
+      "remote_sha": "e228ba1ad77d59eefc4a4d913c4bb68ae25c0f6d",
+      "status": "same"
+    },
+    {
+      "path": "actual_coarsening_budget_obstruction_20261027a.md",
+      "bytes": 9345,
+      "git_blob_sha": "7e06af6778e5dd120d7e52abc45358c17900224f",
+      "remote_sha": "7e06af6778e5dd120d7e52abc45358c17900224f",
+      "status": "same"
+    },
+    {
+      "path": "actual_holder_contact_20261026.md",
+      "bytes": 10330,
+      "git_blob_sha": "75c0ac5b49d9a85fbd1448f8a05522e3765cc22a",
+      "remote_sha": "8722b80e982a3512edae778e9dc0968d0c35c42e",
+      "status": "different"
+    },
+    {
+      "path": "actual_power_contact_velocity_flattening_20261027a.md",
+      "bytes": 11032,
+      "git_blob_sha": "6adfc7f2fdb9e022da2f407c8cd2bb134b4101be",
+      "remote_sha": "6adfc7f2fdb9e022da2f407c8cd2bb134b4101be",
+      "status": "same"
+    },
+    {
+      "path": "adc_parent_reconstruction_20261027a.md",
+      "bytes": 3103,
+      "git_blob_sha": "c46c67cfaba645f81d3c1eb262be5b80f5d6e466",
+      "remote_sha": "c46c67cfaba645f81d3c1eb262be5b80f5d6e466",
+      "status": "same"
+    },
+    {
+      "path": "all_order_positive_diffusion_crossover_20261027a.md",
+      "bytes": 8365,
+      "git_blob_sha": "9f8269bb9f801e224ab46ae74609f3d8e4dced10",
+      "remote_sha": "9f8269bb9f801e224ab46ae74609f3d8e4dced10",
+      "status": "same"
+    },
+    {
+      "path": "amplified_pair_envelope_phase_separation_20261027a.md",
+      "bytes": 10102,
+      "git_blob_sha": "452b82e9021395bfeeff80761c65760df12dea41",
+      "remote_sha": "452b82e9021395bfeeff80761c65760df12dea41",
+      "status": "same"
+    },
+    {
+      "path": "amplitude_averaged_vertical_injection_20261026.md",
+      "bytes": 7455,
+      "git_blob_sha": "4fb59a4834b1d0e4a06f969d254c26d5564d8885",
+      "remote_sha": "700c1ccc00840737c4e2656852ab6e8de2bd6772",
+      "status": "different"
+    },
+    {
+      "path": "annular_emission_gap_interface_20261025.md",
+      "bytes": 8420,
+      "git_blob_sha": "45ce9a7d972b59d7cb0d3c1889553a52cb1b935c",
+      "remote_sha": "45ce9a7d972b59d7cb0d3c1889553a52cb1b935c",
+      "status": "same"
+    },
+    {
+      "path": "arbitrary_phase_binary_clock_bound_20261027a.md",
+      "bytes": 10669,
+      "git_blob_sha": "95b50583ea127d988977468f96264ce5605df4ee",
+      "remote_sha": "95b50583ea127d988977468f96264ce5605df4ee",
+      "status": "same"
+    },
+    {
+      "path": "arbitrary_phase_binary_clock_independent_audit_20261027a.md",
+      "bytes": 2228,
+      "git_blob_sha": "5eb95369012085f489ffa65ac48f5f6a561e7767",
+      "remote_sha": "5eb95369012085f489ffa65ac48f5f6a561e7767",
+      "status": "same"
+    },
+    {
+      "path": "averaged_velocity_focus_independent_audit_20261027a.md",
+      "bytes": 5086,
+      "git_blob_sha": "4fe69dbb7596311455b0c846e47e621c8ce54eb3",
+      "remote_sha": "4fe69dbb7596311455b0c846e47e621c8ce54eb3",
+      "status": "same"
+    },
+    {
+      "path": "averaged_velocity_terminal_focus_interface_20261027a.md",
+      "bytes": 9437,
+      "git_blob_sha": "74bea8456d1e2343756c5be4676415a7528a8630",
+      "remote_sha": "74bea8456d1e2343756c5be4676415a7528a8630",
+      "status": "same"
+    },
+    {
+      "path": "averaging_audit.md",
+      "bytes": 16662,
+      "git_blob_sha": "41e26d4cef34e208ef78dd59a3b752fa39a4fc2a",
+      "remote_sha": "a93054dfb2b44875bfcc1655ba8ae8941c053837",
+      "status": "different"
+    },
+    {
+      "path": "averaging_probe.md",
+      "bytes": 11647,
+      "git_blob_sha": "b434f38034cbb91a755ea3103fe45a7b18862308",
+      "remote_sha": "4f11e8a0970433da58810c17ad0a5ed2713cc84f",
+      "status": "different"
+    },
+    {
+      "path": "backward_purity_and_finite_rate_parent_audit_20261027a.md",
+      "bytes": 7436,
+      "git_blob_sha": "20618899228cfb739c04451efe59838fb7f3537f",
+      "remote_sha": "20618899228cfb739c04451efe59838fb7f3537f",
+      "status": "same"
+    },
+    {
+      "path": "backward_sharp_anchor_logarithmic_range_20261027a.md",
+      "bytes": 7522,
+      "git_blob_sha": "3f1f2428f5e709f745e7996ace347a9cb6aa76b2",
+      "remote_sha": "3f1f2428f5e709f745e7996ace347a9cb6aa76b2",
+      "status": "same"
+    },
+    {
+      "path": "ballistic_clock_reset_overlap_20261027a.md",
+      "bytes": 7766,
+      "git_blob_sha": "58b81b51391337b127ff98431cd152e40c6b69bc",
+      "remote_sha": "58b81b51391337b127ff98431cd152e40c6b69bc",
+      "status": "same"
+    },
+    {
+      "path": "ballistic_reset_overlap_independent_audit_20261027a.md",
+      "bytes": 4147,
+      "git_blob_sha": "3a1c1e71da7fabe4bf5c8341f365041bfbb5a1b0",
+      "remote_sha": "3a1c1e71da7fabe4bf5c8341f365041bfbb5a1b0",
+      "status": "same"
+    },
+    {
+      "path": "binary_full_signed_passive_obstruction_20261027a.md",
+      "bytes": 7551,
+      "git_blob_sha": "843e27d07f9eb010b8ef47adcd67286f12c2b276",
+      "remote_sha": "843e27d07f9eb010b8ef47adcd67286f12c2b276",
+      "status": "same"
+    },
+    {
+      "path": "binary_passive_full_rectangle_bound_20261026b.md",
+      "bytes": 9474,
+      "git_blob_sha": "117c3b3b2e73a8d0985102d88c3d18cae526f85f",
+      "remote_sha": "51b0539d739d9c618ee05f22a0b23b69b049e026",
+      "status": "different"
+    },
+    {
+      "path": "binary_purification_and_insertion_independent_audit_20261027a.md",
+      "bytes": 5462,
+      "git_blob_sha": "e7d615db27e864f5b523536e020dd177992ca863",
+      "remote_sha": "e7d615db27e864f5b523536e020dd177992ca863",
+      "status": "same"
+    },
+    {
+      "path": "binary_relative_entropy_power_independent_audit_20261027a.md",
+      "bytes": 2884,
+      "git_blob_sha": "7ee660f1309849722845550eae311f24aa48e1a9",
+      "remote_sha": "7ee660f1309849722845550eae311f24aa48e1a9",
+      "status": "same"
+    },
+    {
+      "path": "binary_relative_entropy_power_probe_20261027a.md",
+      "bytes": 8745,
+      "git_blob_sha": "098a23785ddeead9acd97cc3840f346f53a105fc",
+      "remote_sha": "098a23785ddeead9acd97cc3840f346f53a105fc",
+      "status": "same"
+    },
+    {
+      "path": "binary_shannon_divergence_independent_audit_20261027a.md",
+      "bytes": 3313,
+      "git_blob_sha": "b276fb21e7a7189da076ff9257fccfdb553a5949",
+      "remote_sha": "b276fb21e7a7189da076ff9257fccfdb553a5949",
+      "status": "same"
+    },
+    {
+      "path": "binary_shannon_full_clock_divergence_20261027a.md",
+      "bytes": 6805,
+      "git_blob_sha": "fca40420347bc4b47dd94764d3f75f8975cc4017",
+      "remote_sha": "fca40420347bc4b47dd94764d3f75f8975cc4017",
+      "status": "same"
+    },
+    {
+      "path": "buffered_pair_envelope_parabolic_20261027a.md",
+      "bytes": 12039,
+      "git_blob_sha": "48b7bb1090ac068801d65b11144560f5bb9f058e",
+      "remote_sha": "48b7bb1090ac068801d65b11144560f5bb9f058e",
+      "status": "same"
+    },
+    {
+      "path": "canonical_full_signed_passive_independent_audit_20261027a.md",
+      "bytes": 5021,
+      "git_blob_sha": "6a693c0bf57ea77dac3c85cca1d4beb2285e9caf",
+      "remote_sha": "6a693c0bf57ea77dac3c85cca1d4beb2285e9caf",
+      "status": "same"
+    },
+    {
+      "path": "canonical_full_signed_passive_obstruction_20261027a.md",
+      "bytes": 12007,
+      "git_blob_sha": "884d05f88d803e0b1f4aa11fcafd56e32dd4bf01",
+      "remote_sha": "884d05f88d803e0b1f4aa11fcafd56e32dd4bf01",
+      "status": "same"
+    },
+    {
+      "path": "canonical_same_clock_overlap_direct_audit_20261027a.md",
+      "bytes": 3688,
+      "git_blob_sha": "4f4e2cfdb316141b6ce49a65a9e04baf3b240852",
+      "remote_sha": "4f4e2cfdb316141b6ce49a65a9e04baf3b240852",
+      "status": "same"
+    },
+    {
+      "path": "canonical_same_clock_overlap_reduction_20261027a.md",
+      "bytes": 18990,
+      "git_blob_sha": "04968ccba7b34aa3f147df2648ad9d970a3085e4",
+      "remote_sha": "04968ccba7b34aa3f147df2648ad9d970a3085e4",
+      "status": "same"
+    },
+    {
+      "path": "causal_clock_one_jump_overlap_20261027a.md",
+      "bytes": 7527,
+      "git_blob_sha": "a814b5760e8f238884ed2adca0b676dfc19fa492",
+      "remote_sha": "a814b5760e8f238884ed2adca0b676dfc19fa492",
+      "status": "same"
+    },
+    {
+      "path": "causal_clock_overlap_independent_audit_20261027a.md",
+      "bytes": 2517,
+      "git_blob_sha": "6eee4ef43af945bcb2d837de3631bca049ad7094",
+      "remote_sha": "6eee4ef43af945bcb2d837de3631bca049ad7094",
+      "status": "same"
+    },
+    {
+      "path": "checkpoint.md",
+      "bytes": 19703,
+      "git_blob_sha": "789dfb7fe98b5a1e34aa02f093969fd95e9ea440",
+      "remote_sha": "cdcb6845b7dd542dfd4694885f916b039be3b81b",
+      "status": "different"
+    },
+    {
+      "path": "checkpoint_before_20261027a.md",
+      "bytes": 80402,
+      "git_blob_sha": "3315024ca2932f29119faf0dd621a3255b9e2365",
+      "remote_sha": "3315024ca2932f29119faf0dd621a3255b9e2365",
+      "status": "same"
+    },
+    {
+      "path": "common_reset_projection_information_20261026b.md",
+      "bytes": 5763,
+      "git_blob_sha": "cac50330aa0e5dde9b20661ea6492f761aabbe6f",
+      "remote_sha": "cac50330aa0e5dde9b20661ea6492f761aabbe6f",
+      "status": "same"
+    },
+    {
+      "path": "comparable_density_logarithmic_passive_budget_20261027a.md",
+      "bytes": 13299,
+      "git_blob_sha": "9b5fc3d3dc738b07d2bb2d4dedd14813823c841c",
+      "remote_sha": "9b5fc3d3dc738b07d2bb2d4dedd14813823c841c",
+      "status": "same"
+    },
+    {
+      "path": "comparable_density_passive_budget_reconstruction_20261027a.md",
+      "bytes": 5513,
+      "git_blob_sha": "05237952d66ff8d41acb8bd5be1f0a494b2521b4",
+      "remote_sha": "05237952d66ff8d41acb8bd5be1f0a494b2521b4",
+      "status": "same"
+    },
+    {
+      "path": "conditional_clock_compression_direct_audit_20261027a.md",
+      "bytes": 7132,
+      "git_blob_sha": "e41d94539c535718250bf16dd56252b749946978",
+      "remote_sha": "e41d94539c535718250bf16dd56252b749946978",
+      "status": "same"
+    },
+    {
+      "path": "conditional_clock_overlap_compression_obstruction_20261027a.md",
+      "bytes": 19499,
+      "git_blob_sha": "7df432fee84c5ee7717e317d4a834e7066a5ae35",
+      "remote_sha": "7df432fee84c5ee7717e317d4a834e7066a5ae35",
+      "status": "same"
+    },
+    {
+      "path": "conditional_holder_bridge.md",
+      "bytes": 28188,
+      "git_blob_sha": "b6383aaee682dd19606001fc270842e183153203",
+      "remote_sha": "2cd23572809bca17986841017590f6810fba2d10",
+      "status": "different"
+    },
+    {
+      "path": "contact_order_logarithmic_independent_audit_20261027a.md",
+      "bytes": 1842,
+      "git_blob_sha": "dbfbc23a0463d7833ff2762d38733b3b473a9dd6",
+      "remote_sha": "dbfbc23a0463d7833ff2762d38733b3b473a9dd6",
+      "status": "same"
+    },
+    {
+      "path": "contact_order_logarithmic_obstruction_20261027a.md",
+      "bytes": 4710,
+      "git_blob_sha": "0b8c02f52761beda34dc9db5a27d067f406d87bb",
+      "remote_sha": "0b8c02f52761beda34dc9db5a27d067f406d87bb",
+      "status": "same"
+    },
+    {
+      "path": "diffusion_bridge_no_exponent_gain_20261027a.md",
+      "bytes": 4942,
+      "git_blob_sha": "a40772a72cebffa1756205c8961a3b5d11a0d747",
+      "remote_sha": "a40772a72cebffa1756205c8961a3b5d11a0d747",
+      "status": "same"
+    },
+    {
+      "path": "direct_same_time_contact_independent_audit_20261027a.md",
+      "bytes": 7528,
+      "git_blob_sha": "ddce945e9ee4cac99a85924c2ed9889a7798453a",
+      "remote_sha": "ddce945e9ee4cac99a85924c2ed9889a7798453a",
+      "status": "same"
+    },
+    {
+      "path": "direct_same_time_contact_overlap_reduction_20261027a.md",
+      "bytes": 9542,
+      "git_blob_sha": "05030514477db8193b9b0181d14d1831ad114ec6",
+      "remote_sha": "05030514477db8193b9b0181d14d1831ad114ec6",
+      "status": "same"
+    },
+    {
+      "path": "doubled_contact_global_cost_holder_bridge_20261026b.md",
+      "bytes": 14643,
+      "git_blob_sha": "ffa7da13222693974a513d6b0aa6ac982ce6ba72",
+      "remote_sha": "45774409971e991c66729ac64f786010fd032b95",
+      "status": "different"
+    },
+    {
+      "path": "dynamic_phase_majority_independent_audit_20261027a.md",
+      "bytes": 3470,
+      "git_blob_sha": "bb427828fa2cd466ca506d0d54b8c779360f2e40",
+      "remote_sha": "bb427828fa2cd466ca506d0d54b8c779360f2e40",
+      "status": "same"
+    },
+    {
+      "path": "dynamic_phase_majority_receiving_bound_20261027a.md",
+      "bytes": 9801,
+      "git_blob_sha": "a4c3b5112251db5d3d15429057f1d3276bdb392a",
+      "remote_sha": "a4c3b5112251db5d3d15429057f1d3276bdb392a",
+      "status": "same"
+    },
+    {
+      "path": "endpoint_parameter_and_fibre_independent_audit_20261027a.md",
+      "bytes": 7091,
+      "git_blob_sha": "4989b5af892b9314505774e27590b622d734bc4f",
+      "remote_sha": "4989b5af892b9314505774e27590b622d734bc4f",
+      "status": "same"
+    },
+    {
+      "path": "evenized_solution_color_transform_20261026.md",
+      "bytes": 11768,
+      "git_blob_sha": "39a450796c7a66090f8b5b3d4b72c740148bacbe",
+      "remote_sha": "5dc89bc0695f0fa4c17f3b6734b149e3acc873c1",
+      "status": "different"
+    },
+    {
+      "path": "execution_window_20261027_8h_a.md",
+      "bytes": 3152,
+      "git_blob_sha": "5d56d31cd7a00ec627398e405d401740ee31d2ed",
+      "remote_sha": "2dc10d9763714d10f0581cba4aca660eb7c1bd7c",
+      "status": "different"
+    },
+    {
+      "path": "fiber_contact_upgrade_20261025.md",
+      "bytes": 6022,
+      "git_blob_sha": "8604cf9c92f25bfdd763217d74e911992ad008e8",
+      "remote_sha": "4082553df2d24a8f364a9d041cf0308f36b2fc66",
+      "status": "different"
+    },
+    {
+      "path": "fibre_occupation_bellman_diagnostic_20261027a.md",
+      "bytes": 6741,
+      "git_blob_sha": "31d5b1531ef13fa4e29193461bc5075b308a76d2",
+      "remote_sha": "31d5b1531ef13fa4e29193461bc5075b308a76d2",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_bellman_probe_20261027a.py",
+      "bytes": 13804,
+      "git_blob_sha": "41cbd2db554b109bf15d49262ca371fd8c250297",
+      "remote_sha": "41cbd2db554b109bf15d49262ca371fd8c250297",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_initial_diagnostic_20261027a.png",
+      "bytes": 161781,
+      "git_blob_sha": "756268192dd01452f1f8630dbf107e1c2a7f82fd",
+      "remote_sha": "756268192dd01452f1f8630dbf107e1c2a7f82fd",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_plot_20261027a.py",
+      "bytes": 1997,
+      "git_blob_sha": "bae3ed2c4d00140f0a9e601cc1d38cbebf47f8b1",
+      "remote_sha": "bae3ed2c4d00140f0a9e601cc1d38cbebf47f8b1",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s05_dv025_baseline_20261027a.json",
+      "bytes": 7807,
+      "git_blob_sha": "e7798e7483406fd5dc23b382c663da471605456c",
+      "remote_sha": "e7798e7483406fd5dc23b382c663da471605456c",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s05_dv025_baseline_20261027a.npz",
+      "bytes": 87986,
+      "git_blob_sha": "b6636afb929e4fe2e3ac80cfd4a78cabfd191ead",
+      "remote_sha": "b6636afb929e4fe2e3ac80cfd4a78cabfd191ead",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s15_dv025_baseline_20261027a.json",
+      "bytes": 22541,
+      "git_blob_sha": "a3770c99a4f373b04e4307e7b59a89586398185d",
+      "remote_sha": "a3770c99a4f373b04e4307e7b59a89586398185d",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s15_dv025_baseline_20261027a.npz",
+      "bytes": 627473,
+      "git_blob_sha": "8d3eda51cf02e2468f0c7902bfa8a295da1cec7a",
+      "remote_sha": "8d3eda51cf02e2468f0c7902bfa8a295da1cec7a",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv0125_baseline_20261027a.json",
+      "bytes": 46629,
+      "git_blob_sha": "c35ffc9d8b14544fc39bb6e80fc9071c5f6561bb",
+      "remote_sha": "c35ffc9d8b14544fc39bb6e80fc9071c5f6561bb",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv0125_baseline_20261027a.npz",
+      "bytes": 1442594,
+      "git_blob_sha": "6bbf837fd19dea703120e3d4912f56ef299a0d31",
+      "remote_sha": "6bbf837fd19dea703120e3d4912f56ef299a0d31",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv0125_moment_20261027a.json",
+      "bytes": 62175,
+      "git_blob_sha": "68d33d83ff5550c31d3ddc8e95bd72138a867ea5",
+      "remote_sha": "68d33d83ff5550c31d3ddc8e95bd72138a867ea5",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv0125_moment_20261027a.npz",
+      "bytes": 2259423,
+      "git_blob_sha": "6a65cf9dd157cba363cd63bc58c153dbca3a8d2d",
+      "remote_sha": "6a65cf9dd157cba363cd63bc58c153dbca3a8d2d",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv0125_vol0002_20261027a.json",
+      "bytes": 6631,
+      "git_blob_sha": "2268cec84ccc6abe5ce0752486ae0044c0f6ab5d",
+      "remote_sha": "2268cec84ccc6abe5ce0752486ae0044c0f6ab5d",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv0125_vol0002_20261027a.npz",
+      "bytes": 1190467,
+      "git_blob_sha": "1e3ab5662edb98889247e37ee2f3e6bf8daac5fc",
+      "remote_sha": "1e3ab5662edb98889247e37ee2f3e6bf8daac5fc",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv0125_vol001_20261027a.json",
+      "bytes": 21243,
+      "git_blob_sha": "9fba9abfcdc4e2679e3726a1017d223ab5dce286",
+      "remote_sha": "9fba9abfcdc4e2679e3726a1017d223ab5dce286",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv0125_vol001_20261027a.npz",
+      "bytes": 1440821,
+      "git_blob_sha": "1084ea59554c5aa774b049ce7b811c72e8aa11bb",
+      "remote_sha": "1084ea59554c5aa774b049ce7b811c72e8aa11bb",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_baseline_20261027a.json",
+      "bytes": 14086,
+      "git_blob_sha": "fa0d371d8837f0b205dc7ebc243b19984a9521ae",
+      "remote_sha": "fa0d371d8837f0b205dc7ebc243b19984a9521ae",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_baseline_20261027a.npz",
+      "bytes": 146156,
+      "git_blob_sha": "6548421fc4249636f2c363a9e3413e07e61ce609",
+      "remote_sha": "6548421fc4249636f2c363a9e3413e07e61ce609",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_cfl05_20261027a.json",
+      "bytes": 39353,
+      "git_blob_sha": "0b2bc6e92c28d18dc9b404e7ab84c72d8a46a77d",
+      "remote_sha": "0b2bc6e92c28d18dc9b404e7ab84c72d8a46a77d",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_cfl05_20261027a.npz",
+      "bytes": 635122,
+      "git_blob_sha": "0ff46ebccde21c4d829d1c1993c4437d0267935f",
+      "remote_sha": "0ff46ebccde21c4d829d1c1993c4437d0267935f",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_lines_20261027a.json",
+      "bytes": 12930,
+      "git_blob_sha": "2433f356f536560f92f780251784f432ec748e8f",
+      "remote_sha": "2433f356f536560f92f780251784f432ec748e8f",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_lines_20261027a.npz",
+      "bytes": 177925,
+      "git_blob_sha": "e6abb8c88da0f6912fa02fd1eda4dc8d52f92e6c",
+      "remote_sha": "e6abb8c88da0f6912fa02fd1eda4dc8d52f92e6c",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_moment_20261027a.json",
+      "bytes": 18933,
+      "git_blob_sha": "5f427569db4b867dca9c81a197f8cf498126fdc6",
+      "remote_sha": "5f427569db4b867dca9c81a197f8cf498126fdc6",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_moment_20261027a.npz",
+      "bytes": 285538,
+      "git_blob_sha": "e6ac248b5459ae783b4010f6104571913beccbe6",
+      "remote_sha": "e6ac248b5459ae783b4010f6104571913beccbe6",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_random_20261027a.json",
+      "bytes": 15639,
+      "git_blob_sha": "efbacf42cb34600a8f0f487ee3127a84bc89dae2",
+      "remote_sha": "efbacf42cb34600a8f0f487ee3127a84bc89dae2",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_random_20261027a.npz",
+      "bytes": 178143,
+      "git_blob_sha": "d0dcc9e6064e8c6faf4f519073856b77b4c2ead8",
+      "remote_sha": "d0dcc9e6064e8c6faf4f519073856b77b4c2ead8",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_vol001_20261027a.json",
+      "bytes": 8234,
+      "git_blob_sha": "f917d1604681a585f35a1a528caed413a1e65727",
+      "remote_sha": "f917d1604681a585f35a1a528caed413a1e65727",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_vol001_20261027a.npz",
+      "bytes": 145815,
+      "git_blob_sha": "cba68809c0ad2d44b35ff04e922c8ea05824a13b",
+      "remote_sha": "cba68809c0ad2d44b35ff04e922c8ea05824a13b",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv05_moment_20261027a.json",
+      "bytes": 5927,
+      "git_blob_sha": "66ac60a86478c7a128752e33f582e4d9e4683749",
+      "remote_sha": "66ac60a86478c7a128752e33f582e4d9e4683749",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv05_moment_20261027a.npz",
+      "bytes": 37901,
+      "git_blob_sha": "1c0bd5719af8562ef6560485b64580db6309c865",
+      "remote_sha": "1c0bd5719af8562ef6560485b64580db6309c865",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_sigma1_dv05_20261027a.json",
+      "bytes": 5460,
+      "git_blob_sha": "b1609e7afb4646bf2aad263869a9457e55809738",
+      "remote_sha": "b1609e7afb4646bf2aad263869a9457e55809738",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_sigma1_dv05_20261027a.npz",
+      "bytes": 18984,
+      "git_blob_sha": "ad6940331485bde39e1124060475300aefe4466d",
+      "remote_sha": "ad6940331485bde39e1124060475300aefe4466d",
+      "status": "same"
+    },
+    {
+      "path": "fibre_occupation_probe_summary_20261027a.json",
+      "bytes": 7321,
+      "git_blob_sha": "34a7975278d2c6febb4a46ac62a7fed1d9ac8d4d",
+      "remote_sha": "34a7975278d2c6febb4a46ac62a7fed1d9ac8d4d",
+      "status": "same"
+    },
+    {
+      "path": "finite_clock_colored_entropy_balance_20261026.md",
+      "bytes": 11682,
+      "git_blob_sha": "6324804107741b20ad211f395837513d2dfe55ba",
+      "remote_sha": "87305722832578d82b6424218b79195bf85bb924",
+      "status": "different"
+    },
+    {
+      "path": "finite_prior_clock_profile_independent_audit_20261027a.md",
+      "bytes": 2839,
+      "git_blob_sha": "36526f1871092db4f0dbdceda812a0d51adc8fdc",
+      "remote_sha": "36526f1871092db4f0dbdceda812a0d51adc8fdc",
+      "status": "same"
+    },
+    {
+      "path": "finite_prior_nonadditive_clock_profile_20261027a.md",
+      "bytes": 9632,
+      "git_blob_sha": "f73a9b9b7b5b3b6ed8beb73e7816122260453f3e",
+      "remote_sha": "f73a9b9b7b5b3b6ed8beb73e7816122260453f3e",
+      "status": "same"
+    },
+    {
+      "path": "finite_rate_kinetic_duhamel_modulus_20261027a.md",
+      "bytes": 8260,
+      "git_blob_sha": "b06744e5986987ff357ace4336dd3eba2ce296b6",
+      "remote_sha": "b06744e5986987ff357ace4336dd3eba2ce296b6",
+      "status": "same"
+    },
+    {
+      "path": "finite_time_nonconcentration.md",
+      "bytes": 6836,
+      "git_blob_sha": "da36d68e0ac271a506d577b036725e582fefc806",
+      "remote_sha": "1adc77b7c3f27f9bce7f4ffe81a709b7b60e4b2d",
+      "status": "different"
+    },
+    {
+      "path": "finite_variation_annular_obstruction_20261025.md",
+      "bytes": 13069,
+      "git_blob_sha": "d900d1aa23888d3c74ef487a29beb73525447b82",
+      "remote_sha": "54dfcd09a6d820d3cea76063709fff7f24517c79",
+      "status": "different"
+    },
+    {
+      "path": "finite_variation_occupation_clock_comparison_20261026.md",
+      "bytes": 7984,
+      "git_blob_sha": "a89400ca7ccbd9bf630204335c52192d3bae40cf",
+      "remote_sha": "66457ce963eabdf3dc7edf3a3b1ccd8a8001a0f7",
+      "status": "different"
+    },
+    {
+      "path": "fixed_initial_forward_concentration_20261025b.md",
+      "bytes": 10572,
+      "git_blob_sha": "250b9711a583fab99f4065d3afe7f30d28383f69",
+      "remote_sha": "250b9711a583fab99f4065d3afe7f30d28383f69",
+      "status": "same"
+    },
+    {
+      "path": "fixed_order_small_jump_diffusion_occupation_20261027a.md",
+      "bytes": 10605,
+      "git_blob_sha": "594586eb126f0f7e219687fdefefd6939fffda12",
+      "remote_sha": "594586eb126f0f7e219687fdefefd6939fffda12",
+      "status": "same"
+    },
+    {
+      "path": "fixed_order_viscosity_liouville_openness_20261027.md",
+      "bytes": 9562,
+      "git_blob_sha": "3d79af22f49d055ee66e6a83bee95404edfe07cb",
+      "remote_sha": "3d79af22f49d055ee66e6a83bee95404edfe07cb",
+      "status": "same"
+    },
+    {
+      "path": "fixed_order_viscosity_openness_independent_audit_20261027.md",
+      "bytes": 6941,
+      "git_blob_sha": "389c641dd833be8ebdde5c6d62611a1b02c08356",
+      "remote_sha": "389c641dd833be8ebdde5c6d62611a1b02c08356",
+      "status": "same"
+    },
+    {
+      "path": "full_clock_hessian_color_freezing_20261026b.md",
+      "bytes": 10845,
+      "git_blob_sha": "e266076173db747b6e50fd5c08da3890139c48f4",
+      "remote_sha": "c46df761cc32250de463f1af658eb5b6fb5b251c",
+      "status": "different"
+    },
+    {
+      "path": "full_dimensional_elliptic_levy_coupling_20261027a.md",
+      "bytes": 8956,
+      "git_blob_sha": "efb3bcc3ccd027cc3435752734bf356d21c99bbb",
+      "remote_sha": "efb3bcc3ccd027cc3435752734bf356d21c99bbb",
+      "status": "same"
+    },
+    {
+      "path": "full_phase_comparable_density_passive_budget_20261027a.md",
+      "bytes": 13342,
+      "git_blob_sha": "3ae08deb69254d862a0f7c3bc6887ec38d7f8bb9",
+      "remote_sha": "3ae08deb69254d862a0f7c3bc6887ec38d7f8bb9",
+      "status": "same"
+    },
+    {
+      "path": "full_phase_comparable_passive_budget_independent_audit_20261027a.md",
+      "bytes": 5337,
+      "git_blob_sha": "342ec6eeef0cd534e05d66867f8d0689f4b05b1c",
+      "remote_sha": "342ec6eeef0cd534e05d66867f8d0689f4b05b1c",
+      "status": "same"
+    },
+    {
+      "path": "full_phase_haar_logarithmic_passive_budget_20261027a.md",
+      "bytes": 10258,
+      "git_blob_sha": "2d46237821aad28cc5a993d0ef5ed2d9b35f8bcb",
+      "remote_sha": "2d46237821aad28cc5a993d0ef5ed2d9b35f8bcb",
+      "status": "same"
+    },
+    {
+      "path": "full_signed_hierarchical_passive_obstruction_20261027a.md",
+      "bytes": 12266,
+      "git_blob_sha": "6c42c4cf3b67eec25bb20a486af03052bc43fa5e",
+      "remote_sha": "6c42c4cf3b67eec25bb20a486af03052bc43fa5e",
+      "status": "same"
+    },
+    {
+      "path": "full_signed_hierarchical_passive_reconstruction_20261027a.md",
+      "bytes": 5815,
+      "git_blob_sha": "7d006d998d6a1ea9f82875a7626550b74311206d",
+      "remote_sha": "7d006d998d6a1ea9f82875a7626550b74311206d",
+      "status": "same"
+    },
+    {
+      "path": "gaussian_velocity_fibre_shannon_budget_20261027a.md",
+      "bytes": 11085,
+      "git_blob_sha": "adc9aa6e42de48eff6a63cef9d885d074b34a745",
+      "remote_sha": "adc9aa6e42de48eff6a63cef9d885d074b34a745",
+      "status": "same"
+    },
+    {
+      "path": "gaussian_velocity_fibre_shannon_independent_audit_20261027a.md",
+      "bytes": 6398,
+      "git_blob_sha": "512f58b74131d48fd49464f8a9f007fbaa76dfc5",
+      "remote_sha": "512f58b74131d48fd49464f8a9f007fbaa76dfc5",
+      "status": "same"
+    },
+    {
+      "path": "geometric_shell_focus_integrability_20261025c.md",
+      "bytes": 12140,
+      "git_blob_sha": "c63c6b973a659c4e33b3fab5cb8d18577e7d9290",
+      "remote_sha": "1e212dc58dc9425eef19c04ab04c1bd068d9f6f1",
+      "status": "different"
+    },
+    {
+      "path": "global_holder_viscosity_liouville_near_two_20261026b.md",
+      "bytes": 8361,
+      "git_blob_sha": "ce3a344f592fae438212fe597e9f35f261acc8c9",
+      "remote_sha": "ca7835d60e0cd05002a15c3d3d10de8bf4a5c1e0",
+      "status": "different"
+    },
+    {
+      "path": "good_parameter_openness_liouville_equivalence_20261027a.md",
+      "bytes": 7611,
+      "git_blob_sha": "71809348f85f612e0ac976abf217aff3200f60c5",
+      "remote_sha": "71809348f85f612e0ac976abf217aff3200f60c5",
+      "status": "same"
+    },
+    {
+      "path": "hitting_audit.md",
+      "bytes": 14499,
+      "git_blob_sha": "f22ae3ec42b904291847e676248a43a1257beccc",
+      "remote_sha": "d84039e408a9d8d402c973e378b162ea3ff4d2b6",
+      "status": "different"
+    },
+    {
+      "path": "holder_colored_full_passive_budget_20261027a.md",
+      "bytes": 13048,
+      "git_blob_sha": "bc174b5a3033ba93eb9518e4b328b75780dd1621",
+      "remote_sha": "bc174b5a3033ba93eb9518e4b328b75780dd1621",
+      "status": "same"
+    },
+    {
+      "path": "holder_colored_passive_independent_audit_20261027a.md",
+      "bytes": 5150,
+      "git_blob_sha": "aba75f5685b53bec5d9d8b020f333bf33160ba42",
+      "remote_sha": "aba75f5685b53bec5d9d8b020f333bf33160ba42",
+      "status": "same"
+    },
+    {
+      "path": "holder_occupation_overlap_parent_audit_20261027a.md",
+      "bytes": 4679,
+      "git_blob_sha": "c07ade67acacc18148c0a330810580e951374e11",
+      "remote_sha": "c07ade67acacc18148c0a330810580e951374e11",
+      "status": "same"
+    },
+    {
+      "path": "holder_to_projected_occupation_overlap_20261027a.md",
+      "bytes": 16244,
+      "git_blob_sha": "6d595bd3f1fd7b190febf7a6878f4777b345a122",
+      "remote_sha": "6d595bd3f1fd7b190febf7a6878f4777b345a122",
+      "status": "same"
+    },
+    {
+      "path": "instantaneous_pair_deficit_independent_audit_20261027a.md",
+      "bytes": 2339,
+      "git_blob_sha": "7d85a1a386ff853bf50c1908b857d708764c5301",
+      "remote_sha": "7d85a1a386ff853bf50c1908b857d708764c5301",
+      "status": "same"
+    },
+    {
+      "path": "instantaneous_weighted_pair_deficit_20261027a.md",
+      "bytes": 3687,
+      "git_blob_sha": "7247ec858cf38f38733920644b1111344222e18d",
+      "remote_sha": "7247ec858cf38f38733920644b1111344222e18d",
+      "status": "same"
+    },
+    {
+      "path": "invariant_measure_probe.md",
+      "bytes": 21601,
+      "git_blob_sha": "f22ffbe3a23fadbd6957aa7de4a4d280f2e1c676",
+      "remote_sha": "f22ffbe3a23fadbd6957aa7de4a4d280f2e1c676",
+      "status": "same"
+    },
+    {
+      "path": "kinetic_terminal_position_concentration_20261026b.md",
+      "bytes": 7097,
+      "git_blob_sha": "90a2d075c42fe72debdf0b5be9a153866b6876d0",
+      "remote_sha": "90a2d075c42fe72debdf0b5be9a153866b6876d0",
+      "status": "same"
+    }
+  ]
+}

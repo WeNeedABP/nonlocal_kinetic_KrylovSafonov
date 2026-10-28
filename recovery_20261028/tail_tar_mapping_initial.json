@@ -1,0 +1,260 @@
+{
+  "tar_members": [
+    {
+      "name": "shared_overlap_identical_start_check_20261027a.npz",
+      "offset": 0,
+      "data_offset": 1536,
+      "size": 48818,
+      "data_end": 50354
+    },
+    {
+      "name": "shared_overlap_sigma05_dv025_survival_20261027a.npz",
+      "offset": 50688,
+      "data_offset": 52224,
+      "size": 770817,
+      "data_end": 823041
+    },
+    {
+      "name": "shared_overlap_sigma15_dv025_survival_20261027a.npz",
+      "offset": 823296,
+      "data_offset": 824832,
+      "size": 2549050,
+      "data_end": 3373882
+    },
+    {
+      "name": "shared_overlap_sigma1_dv0125_v4_survival_20261027a.npz",
+      "offset": 3374080,
+      "data_offset": 3375616,
+      "size": 3833936,
+      "data_end": 7209552
+    },
+    {
+      "name": "shared_overlap_sigma1_dv025_moment_20261027a.npz",
+      "offset": 7209984,
+      "data_offset": 7211520,
+      "size": 1142659,
+      "data_end": 8354179
+    },
+    {
+      "name": "shared_overlap_sigma1_dv025_random_20261027a.npz",
+      "offset": 8354304,
+      "data_offset": 8355840,
+      "size": 835536,
+      "data_end": 9191376
+    },
+    {
+      "name": "shared_overlap_sigma1_dv025_survival_20261027a.npz",
+      "offset": 9191424,
+      "data_offset": 9192960,
+      "size": 1447740,
+      "data_end": 10640700
+    },
+    {
+      "name": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+      "offset": 10640896,
+      "data_offset": 10642432,
+      "size": 1689193,
+      "data_end": 12331625
+    },
+    {
+      "name": "shared_overlap_sigma1_dv025_v4_survival_20261027a.npz",
+      "offset": 12332032,
+      "data_offset": 12333568,
+      "size": 471613,
+      "data_end": 12805181
+    },
+    {
+      "name": "shared_overlap_sigma1_dv05_check_20261027a.npz",
+      "offset": 12805632,
+      "data_offset": 12807168,
+      "size": 86795,
+      "data_end": 12893963
+    },
+    {
+      "name": "shared_overlap_sigma1_dv05_survival_20261027a.npz",
+      "offset": 12894208,
+      "data_offset": 12895744,
+      "size": 143713,
+      "data_end": 13039457
+    },
+    {
+      "name": "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+      "offset": 13039616,
+      "data_offset": 13041152,
+      "size": 1434156,
+      "data_end": 14475308
+    },
+    {
+      "name": "shared_kernel_overlap_diagnostic_20261027a.png",
+      "offset": 14475776,
+      "data_offset": 14477312,
+      "size": 809194,
+      "data_end": 15286506
+    }
+  ],
+  "tail_parts": [
+    {
+      "part": 151,
+      "compressed_start": 13590000,
+      "compressed_end": 13680000,
+      "produced_tar_start": 13845931,
+      "produced_tar_end": 13936739,
+      "overlapping_members": [
+        "shared_overlap_sigma1_gamma32_dv05_20261027a.npz"
+      ]
+    },
+    {
+      "part": 152,
+      "compressed_start": 13680000,
+      "compressed_end": 13770000,
+      "produced_tar_start": 13936739,
+      "produced_tar_end": 14029462,
+      "overlapping_members": [
+        "shared_overlap_sigma1_gamma32_dv05_20261027a.npz"
+      ]
+    },
+    {
+      "part": 153,
+      "compressed_start": 13770000,
+      "compressed_end": 13860000,
+      "produced_tar_start": 14029462,
+      "produced_tar_end": 14122036,
+      "overlapping_members": [
+        "shared_overlap_sigma1_gamma32_dv05_20261027a.npz"
+      ]
+    },
+    {
+      "part": 154,
+      "compressed_start": 13860000,
+      "compressed_end": 13950000,
+      "produced_tar_start": 14122036,
+      "produced_tar_end": 14216100,
+      "overlapping_members": [
+        "shared_overlap_sigma1_gamma32_dv05_20261027a.npz"
+      ]
+    },
+    {
+      "part": 155,
+      "compressed_start": 13950000,
+      "compressed_end": 14040000,
+      "produced_tar_start": 14216100,
+      "produced_tar_end": 14312437,
+      "overlapping_members": [
+        "shared_overlap_sigma1_gamma32_dv05_20261027a.npz"
+      ]
+    },
+    {
+      "part": 156,
+      "compressed_start": 14040000,
+      "compressed_end": 14130000,
+      "produced_tar_start": 14312437,
+      "produced_tar_end": 14408536,
+      "overlapping_members": [
+        "shared_overlap_sigma1_gamma32_dv05_20261027a.npz"
+      ]
+    },
+    {
+      "part": 157,
+      "compressed_start": 14130000,
+      "compressed_end": 14220000,
+      "produced_tar_start": 14408536,
+      "produced_tar_end": 14508152,
+      "overlapping_members": [
+        "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ]
+    },
+    {
+      "part": 158,
+      "compressed_start": 14220000,
+      "compressed_end": 14310000,
+      "produced_tar_start": 14508152,
+      "produced_tar_end": 14602032,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ]
+    },
+    {
+      "part": 159,
+      "compressed_start": 14310000,
+      "compressed_end": 14400000,
+      "produced_tar_start": 14602032,
+      "produced_tar_end": 14692026,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ]
+    },
+    {
+      "part": 160,
+      "compressed_start": 14400000,
+      "compressed_end": 14490000,
+      "produced_tar_start": 14692026,
+      "produced_tar_end": 14782023,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ]
+    },
+    {
+      "part": 161,
+      "compressed_start": 14490000,
+      "compressed_end": 14580000,
+      "produced_tar_start": 14782023,
+      "produced_tar_end": 14872017,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ]
+    },
+    {
+      "part": 162,
+      "compressed_start": 14580000,
+      "compressed_end": 14670000,
+      "produced_tar_start": 14872017,
+      "produced_tar_end": 14962014,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ]
+    },
+    {
+      "part": 163,
+      "compressed_start": 14670000,
+      "compressed_end": 14760000,
+      "produced_tar_start": 14962014,
+      "produced_tar_end": 15052008,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ]
+    },
+    {
+      "part": 164,
+      "compressed_start": 14760000,
+      "compressed_end": 14850000,
+      "produced_tar_start": 15052008,
+      "produced_tar_end": 15153858,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ]
+    },
+    {
+      "part": 165,
+      "compressed_start": 14850000,
+      "compressed_end": 14940000,
+      "produced_tar_start": 15153858,
+      "produced_tar_end": 15248280,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ]
+    },
+    {
+      "part": 166,
+      "compressed_start": 14940000,
+      "compressed_end": 14975064,
+      "produced_tar_start": 15248280,
+      "produced_tar_end": 15288320,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ]
+    }
+  ],
+  "decoder_eof": true,
+  "tar_bytes": 15288320
+}

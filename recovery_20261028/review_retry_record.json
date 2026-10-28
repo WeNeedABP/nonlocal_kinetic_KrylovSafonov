@@ -1,0 +1,19 @@
+{
+  "event": "Additional targeted provenance check after automatic approval review rejected exact archive parts0078/0079",
+  "route": "github_create_blob, base64; same original repository and exact payloads",
+  "evidence": "reproduced/targeted_reproduction_results.json",
+  "accepted_after_new_evidence": [
+    {
+      "part": "0078",
+      "git_blob_sha": "13d7500ad0291789b4a47e2fb419412e6c65838f"
+    },
+    {
+      "part": "0079",
+      "git_blob_sha": "61ed0ec5125bd991d8b9287ca38fbd40bd2de664"
+    }
+  ],
+  "verification": "Both returned blob SHAs match original manifest and exact local bytes",
+  "reproducing_worker_uploaded_nothing": true,
+  "root_retried_after_new_evidence": true,
+  "original_outputs_unchanged": true
+}

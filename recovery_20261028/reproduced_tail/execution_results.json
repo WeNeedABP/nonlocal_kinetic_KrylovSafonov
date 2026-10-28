@@ -1,0 +1,14 @@
+[
+  {
+    "case": "gamma32",
+    "returncode": 0
+  },
+  {
+    "case": "plot_input",
+    "returncode": 0
+  },
+  {
+    "case": "plot",
+    "returncode": 0
+  }
+]

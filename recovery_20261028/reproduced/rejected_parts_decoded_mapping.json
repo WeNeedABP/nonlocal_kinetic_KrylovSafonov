@@ -1,0 +1,146 @@
+{
+  "compressed_parts": [
+    78,
+    79
+  ],
+  "compressed_interval": [
+    7020000,
+    7200000
+  ],
+  "decompressed_prefix_boundaries": {
+    "78": 7139520,
+    "79": 7236759,
+    "80": 7326756
+  },
+  "decoded_interval": [
+    7139520,
+    7326756
+  ],
+  "members": [
+    {
+      "tar_member": "shared_overlap_sigma1_dv0125_v4_survival_20261027a.npz",
+      "tar_data_interval": [
+        3375616,
+        7209552
+      ],
+      "decoded_payload_intersection": [
+        7139520,
+        7209552
+      ],
+      "npz_members": [
+        {
+          "name": "initial_projected.npy",
+          "local_header_interval": [
+            5622183,
+            5622254
+          ],
+          "compressed_data_interval": [
+            5622254,
+            7208237
+          ],
+          "uncompressed_bytes": 5038656,
+          "crc32": 1493469765
+        },
+        {
+          "name": "initial_cemetery.npy",
+          "local_header_interval": [
+            7208237,
+            7208307
+          ],
+          "compressed_data_interval": [
+            7208307,
+            7209032
+          ],
+          "uncompressed_bytes": 1216,
+          "crc32": 1652226510
+        }
+      ],
+      "zip_directory_interval": [
+        7209032,
+        7209552
+      ]
+    },
+    {
+      "tar_member": "shared_overlap_sigma1_dv025_moment_20261027a.npz",
+      "tar_data_interval": [
+        7211520,
+        8354179
+      ],
+      "decoded_payload_intersection": [
+        7211520,
+        7326756
+      ],
+      "npz_members": [
+        {
+          "name": "times.npy",
+          "local_header_interval": [
+            7211520,
+            7211579
+          ],
+          "compressed_data_interval": [
+            7211579,
+            7211858
+          ],
+          "uncompressed_bytes": 472,
+          "crc32": 957759679
+        },
+        {
+          "name": "positions.npy",
+          "local_header_interval": [
+            7211858,
+            7211921
+          ],
+          "compressed_data_interval": [
+            7211921,
+            7216875
+          ],
+          "uncompressed_bytes": 17384,
+          "crc32": 2701559130
+        },
+        {
+          "name": "velocities.npy",
+          "local_header_interval": [
+            7216875,
+            7216939
+          ],
+          "compressed_data_interval": [
+            7216939,
+            7217124
+          ],
+          "uncompressed_bytes": 520,
+          "crc32": 266284687
+        },
+        {
+          "name": "initial_velocity_weights.npy",
+          "local_header_interval": [
+            7217124,
+            7217202
+          ],
+          "compressed_data_interval": [
+            7217202,
+            7217288
+          ],
+          "uncompressed_bytes": 520,
+          "crc32": 3731198859
+        },
+        {
+          "name": "projected.npy",
+          "local_header_interval": [
+            7217288,
+            7217351
+          ],
+          "compressed_data_interval": [
+            7217351,
+            7885128
+          ],
+          "uncompressed_bytes": 1484144,
+          "crc32": 2799243037
+        }
+      ],
+      "zip_directory_interval": [
+        8353659,
+        8354179
+      ]
+    }
+  ]
+}

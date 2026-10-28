@@ -1,0 +1,913 @@
+{
+  "mapping_definition": "Exact decompressed output emitted by an incremental XZ decoder when each original compressed part is fed after all preceding parts; parts are not independently decompressible. Byte spans are half-open.",
+  "gamma32_zip_members": [
+    {
+      "name": "times.npy",
+      "header_start": 0,
+      "compressed_start": 59,
+      "compressed_end": 363,
+      "compressed_bytes": 304,
+      "uncompressed_bytes": 672,
+      "crc32": "b9697ae2",
+      "compression": 8
+    },
+    {
+      "name": "positions.npy",
+      "header_start": 363,
+      "compressed_start": 426,
+      "compressed_end": 4216,
+      "compressed_bytes": 3790,
+      "uncompressed_bytes": 13784,
+      "crc32": "edf3555f",
+      "compression": 8
+    },
+    {
+      "name": "velocities.npy",
+      "header_start": 4216,
+      "compressed_start": 4280,
+      "compressed_end": 4419,
+      "compressed_bytes": 139,
+      "uncompressed_bytes": 328,
+      "crc32": "43b2d414",
+      "compression": 8
+    },
+    {
+      "name": "initial_velocity_weights.npy",
+      "header_start": 4419,
+      "compressed_start": 4497,
+      "compressed_end": 4581,
+      "compressed_bytes": 84,
+      "uncompressed_bytes": 328,
+      "crc32": "95b3f6ce",
+      "compression": 8
+    },
+    {
+      "name": "projected.npy",
+      "header_start": 4581,
+      "compressed_start": 4644,
+      "compressed_end": 845527,
+      "compressed_bytes": 840883,
+      "uncompressed_bytes": 1857344,
+      "crc32": "704a3c3d",
+      "compression": 8
+    },
+    {
+      "name": "cemetery.npy",
+      "header_start": 845527,
+      "compressed_start": 845589,
+      "compressed_end": 846721,
+      "compressed_bytes": 1132,
+      "uncompressed_bytes": 1216,
+      "crc32": "bce80a41",
+      "compression": 8
+    },
+    {
+      "name": "initial_projected.npy",
+      "header_start": 846721,
+      "compressed_start": 846792,
+      "compressed_end": 1432813,
+      "compressed_bytes": 586021,
+      "uncompressed_bytes": 1857344,
+      "crc32": "890d63ba",
+      "compression": 8
+    },
+    {
+      "name": "initial_cemetery.npy",
+      "header_start": 1432813,
+      "compressed_start": 1432883,
+      "compressed_end": 1433636,
+      "compressed_bytes": 753,
+      "uncompressed_bytes": 1216,
+      "crc32": "98d491df",
+      "compression": 8
+    }
+  ],
+  "plot_png_chunks": [
+    {
+      "kind": "IHDR",
+      "chunk_start": 8,
+      "data_start": 16,
+      "data_end": 29,
+      "chunk_end": 33,
+      "data_bytes": 13
+    },
+    {
+      "kind": "tEXt",
+      "chunk_start": 33,
+      "data_start": 41,
+      "data_end": 99,
+      "chunk_end": 103,
+      "data_bytes": 58
+    },
+    {
+      "kind": "pHYs",
+      "chunk_start": 103,
+      "data_start": 111,
+      "data_end": 120,
+      "chunk_end": 124,
+      "data_bytes": 9
+    },
+    {
+      "kind": "IDAT",
+      "chunk_start": 124,
+      "data_start": 132,
+      "data_end": 65668,
+      "chunk_end": 65672,
+      "data_bytes": 65536
+    },
+    {
+      "kind": "IDAT",
+      "chunk_start": 65672,
+      "data_start": 65680,
+      "data_end": 131216,
+      "chunk_end": 131220,
+      "data_bytes": 65536
+    },
+    {
+      "kind": "IDAT",
+      "chunk_start": 131220,
+      "data_start": 131228,
+      "data_end": 196764,
+      "chunk_end": 196768,
+      "data_bytes": 65536
+    },
+    {
+      "kind": "IDAT",
+      "chunk_start": 196768,
+      "data_start": 196776,
+      "data_end": 262312,
+      "chunk_end": 262316,
+      "data_bytes": 65536
+    },
+    {
+      "kind": "IDAT",
+      "chunk_start": 262316,
+      "data_start": 262324,
+      "data_end": 327860,
+      "chunk_end": 327864,
+      "data_bytes": 65536
+    },
+    {
+      "kind": "IDAT",
+      "chunk_start": 327864,
+      "data_start": 327872,
+      "data_end": 393408,
+      "chunk_end": 393412,
+      "data_bytes": 65536
+    },
+    {
+      "kind": "IDAT",
+      "chunk_start": 393412,
+      "data_start": 393420,
+      "data_end": 458956,
+      "chunk_end": 458960,
+      "data_bytes": 65536
+    },
+    {
+      "kind": "IDAT",
+      "chunk_start": 458960,
+      "data_start": 458968,
+      "data_end": 524504,
+      "chunk_end": 524508,
+      "data_bytes": 65536
+    },
+    {
+      "kind": "IDAT",
+      "chunk_start": 524508,
+      "data_start": 524516,
+      "data_end": 590052,
+      "chunk_end": 590056,
+      "data_bytes": 65536
+    },
+    {
+      "kind": "IDAT",
+      "chunk_start": 590056,
+      "data_start": 590064,
+      "data_end": 655600,
+      "chunk_end": 655604,
+      "data_bytes": 65536
+    },
+    {
+      "kind": "IDAT",
+      "chunk_start": 655604,
+      "data_start": 655612,
+      "data_end": 721148,
+      "chunk_end": 721152,
+      "data_bytes": 65536
+    },
+    {
+      "kind": "IDAT",
+      "chunk_start": 721152,
+      "data_start": 721160,
+      "data_end": 786696,
+      "chunk_end": 786700,
+      "data_bytes": 65536
+    },
+    {
+      "kind": "IDAT",
+      "chunk_start": 786700,
+      "data_start": 786708,
+      "data_end": 809178,
+      "chunk_end": 809182,
+      "data_bytes": 22470
+    },
+    {
+      "kind": "IEND",
+      "chunk_start": 809182,
+      "data_start": 809190,
+      "data_end": 809190,
+      "chunk_end": 809194,
+      "data_bytes": 0
+    }
+  ],
+  "tail_parts": [
+    {
+      "part": 152,
+      "compressed_start": 13680000,
+      "compressed_end": 13770000,
+      "produced_tar_start": 13936739,
+      "produced_tar_end": 14029462,
+      "overlapping_members": [
+        "shared_overlap_sigma1_gamma32_dv05_20261027a.npz"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+          "file_relative_output_interval": [
+            895587,
+            988310
+          ],
+          "inner_spans": [
+            {
+              "array_member": "initial_projected.npy",
+              "compressed_member_interval": [
+                846792,
+                1432813
+              ],
+              "intersection": [
+                895587,
+                988310
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 153,
+      "compressed_start": 13770000,
+      "compressed_end": 13860000,
+      "produced_tar_start": 14029462,
+      "produced_tar_end": 14122036,
+      "overlapping_members": [
+        "shared_overlap_sigma1_gamma32_dv05_20261027a.npz"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+          "file_relative_output_interval": [
+            988310,
+            1080884
+          ],
+          "inner_spans": [
+            {
+              "array_member": "initial_projected.npy",
+              "compressed_member_interval": [
+                846792,
+                1432813
+              ],
+              "intersection": [
+                988310,
+                1080884
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 154,
+      "compressed_start": 13860000,
+      "compressed_end": 13950000,
+      "produced_tar_start": 14122036,
+      "produced_tar_end": 14216100,
+      "overlapping_members": [
+        "shared_overlap_sigma1_gamma32_dv05_20261027a.npz"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+          "file_relative_output_interval": [
+            1080884,
+            1174948
+          ],
+          "inner_spans": [
+            {
+              "array_member": "initial_projected.npy",
+              "compressed_member_interval": [
+                846792,
+                1432813
+              ],
+              "intersection": [
+                1080884,
+                1174948
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 155,
+      "compressed_start": 13950000,
+      "compressed_end": 14040000,
+      "produced_tar_start": 14216100,
+      "produced_tar_end": 14312437,
+      "overlapping_members": [
+        "shared_overlap_sigma1_gamma32_dv05_20261027a.npz"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+          "file_relative_output_interval": [
+            1174948,
+            1271285
+          ],
+          "inner_spans": [
+            {
+              "array_member": "initial_projected.npy",
+              "compressed_member_interval": [
+                846792,
+                1432813
+              ],
+              "intersection": [
+                1174948,
+                1271285
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 156,
+      "compressed_start": 14040000,
+      "compressed_end": 14130000,
+      "produced_tar_start": 14312437,
+      "produced_tar_end": 14408536,
+      "overlapping_members": [
+        "shared_overlap_sigma1_gamma32_dv05_20261027a.npz"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+          "file_relative_output_interval": [
+            1271285,
+            1367384
+          ],
+          "inner_spans": [
+            {
+              "array_member": "initial_projected.npy",
+              "compressed_member_interval": [
+                846792,
+                1432813
+              ],
+              "intersection": [
+                1271285,
+                1367384
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 157,
+      "compressed_start": 14130000,
+      "compressed_end": 14220000,
+      "produced_tar_start": 14408536,
+      "produced_tar_end": 14508152,
+      "overlapping_members": [
+        "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+          "file_relative_output_interval": [
+            1367384,
+            1434156
+          ],
+          "inner_spans": [
+            {
+              "array_member": "initial_projected.npy",
+              "compressed_member_interval": [
+                846792,
+                1432813
+              ],
+              "intersection": [
+                1367384,
+                1432813
+              ]
+            },
+            {
+              "array_member": "initial_cemetery.npy",
+              "compressed_member_interval": [
+                1432883,
+                1433636
+              ],
+              "intersection": [
+                1432883,
+                1433636
+              ]
+            }
+          ]
+        },
+        {
+          "archive_member": "shared_kernel_overlap_diagnostic_20261027a.png",
+          "file_relative_output_interval": [
+            0,
+            30840
+          ],
+          "inner_spans": [
+            {
+              "png_chunk": "IHDR",
+              "chunk_interval": [
+                8,
+                33
+              ],
+              "intersection": [
+                8,
+                33
+              ]
+            },
+            {
+              "png_chunk": "tEXt",
+              "chunk_interval": [
+                33,
+                103
+              ],
+              "intersection": [
+                33,
+                103
+              ]
+            },
+            {
+              "png_chunk": "pHYs",
+              "chunk_interval": [
+                103,
+                124
+              ],
+              "intersection": [
+                103,
+                124
+              ]
+            },
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                124,
+                65672
+              ],
+              "intersection": [
+                124,
+                30840
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 158,
+      "compressed_start": 14220000,
+      "compressed_end": 14310000,
+      "produced_tar_start": 14508152,
+      "produced_tar_end": 14602032,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_kernel_overlap_diagnostic_20261027a.png",
+          "file_relative_output_interval": [
+            30840,
+            124720
+          ],
+          "inner_spans": [
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                124,
+                65672
+              ],
+              "intersection": [
+                30840,
+                65672
+              ]
+            },
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                65672,
+                131220
+              ],
+              "intersection": [
+                65672,
+                124720
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 159,
+      "compressed_start": 14310000,
+      "compressed_end": 14400000,
+      "produced_tar_start": 14602032,
+      "produced_tar_end": 14692026,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_kernel_overlap_diagnostic_20261027a.png",
+          "file_relative_output_interval": [
+            124720,
+            214714
+          ],
+          "inner_spans": [
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                65672,
+                131220
+              ],
+              "intersection": [
+                124720,
+                131220
+              ]
+            },
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                131220,
+                196768
+              ],
+              "intersection": [
+                131220,
+                196768
+              ]
+            },
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                196768,
+                262316
+              ],
+              "intersection": [
+                196768,
+                214714
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 160,
+      "compressed_start": 14400000,
+      "compressed_end": 14490000,
+      "produced_tar_start": 14692026,
+      "produced_tar_end": 14782023,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_kernel_overlap_diagnostic_20261027a.png",
+          "file_relative_output_interval": [
+            214714,
+            304711
+          ],
+          "inner_spans": [
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                196768,
+                262316
+              ],
+              "intersection": [
+                214714,
+                262316
+              ]
+            },
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                262316,
+                327864
+              ],
+              "intersection": [
+                262316,
+                304711
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 161,
+      "compressed_start": 14490000,
+      "compressed_end": 14580000,
+      "produced_tar_start": 14782023,
+      "produced_tar_end": 14872017,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_kernel_overlap_diagnostic_20261027a.png",
+          "file_relative_output_interval": [
+            304711,
+            394705
+          ],
+          "inner_spans": [
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                262316,
+                327864
+              ],
+              "intersection": [
+                304711,
+                327864
+              ]
+            },
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                327864,
+                393412
+              ],
+              "intersection": [
+                327864,
+                393412
+              ]
+            },
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                393412,
+                458960
+              ],
+              "intersection": [
+                393412,
+                394705
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 162,
+      "compressed_start": 14580000,
+      "compressed_end": 14670000,
+      "produced_tar_start": 14872017,
+      "produced_tar_end": 14962014,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_kernel_overlap_diagnostic_20261027a.png",
+          "file_relative_output_interval": [
+            394705,
+            484702
+          ],
+          "inner_spans": [
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                393412,
+                458960
+              ],
+              "intersection": [
+                394705,
+                458960
+              ]
+            },
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                458960,
+                524508
+              ],
+              "intersection": [
+                458960,
+                484702
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 163,
+      "compressed_start": 14670000,
+      "compressed_end": 14760000,
+      "produced_tar_start": 14962014,
+      "produced_tar_end": 15052008,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_kernel_overlap_diagnostic_20261027a.png",
+          "file_relative_output_interval": [
+            484702,
+            574696
+          ],
+          "inner_spans": [
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                458960,
+                524508
+              ],
+              "intersection": [
+                484702,
+                524508
+              ]
+            },
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                524508,
+                590056
+              ],
+              "intersection": [
+                524508,
+                574696
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 164,
+      "compressed_start": 14760000,
+      "compressed_end": 14850000,
+      "produced_tar_start": 15052008,
+      "produced_tar_end": 15153858,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_kernel_overlap_diagnostic_20261027a.png",
+          "file_relative_output_interval": [
+            574696,
+            676546
+          ],
+          "inner_spans": [
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                524508,
+                590056
+              ],
+              "intersection": [
+                574696,
+                590056
+              ]
+            },
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                590056,
+                655604
+              ],
+              "intersection": [
+                590056,
+                655604
+              ]
+            },
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                655604,
+                721152
+              ],
+              "intersection": [
+                655604,
+                676546
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 165,
+      "compressed_start": 14850000,
+      "compressed_end": 14940000,
+      "produced_tar_start": 15153858,
+      "produced_tar_end": 15248280,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_kernel_overlap_diagnostic_20261027a.png",
+          "file_relative_output_interval": [
+            676546,
+            770968
+          ],
+          "inner_spans": [
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                655604,
+                721152
+              ],
+              "intersection": [
+                676546,
+                721152
+              ]
+            },
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                721152,
+                786700
+              ],
+              "intersection": [
+                721152,
+                770968
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 166,
+      "compressed_start": 14940000,
+      "compressed_end": 14975064,
+      "produced_tar_start": 15248280,
+      "produced_tar_end": 15288320,
+      "overlapping_members": [
+        "shared_kernel_overlap_diagnostic_20261027a.png"
+      ],
+      "decoded_member_intersections": [
+        {
+          "archive_member": "shared_kernel_overlap_diagnostic_20261027a.png",
+          "file_relative_output_interval": [
+            770968,
+            809194
+          ],
+          "inner_spans": [
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                721152,
+                786700
+              ],
+              "intersection": [
+                770968,
+                786700
+              ]
+            },
+            {
+              "png_chunk": "IDAT",
+              "chunk_interval": [
+                786700,
+                809182
+              ],
+              "intersection": [
+                786700,
+                809182
+              ]
+            },
+            {
+              "png_chunk": "IEND",
+              "chunk_interval": [
+                809182,
+                809194
+              ],
+              "intersection": [
+                809182,
+                809194
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

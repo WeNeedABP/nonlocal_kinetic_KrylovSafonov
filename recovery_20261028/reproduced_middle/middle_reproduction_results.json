@@ -1,0 +1,693 @@
+{
+  "observed_utc": "2026-10-28T07:52:16.184910+00:00",
+  "scope": "Numerical provenance only; no new mathematical conclusion and no upload retry.",
+  "mapping_caveat": "Decoded intervals are the exact incremental LZMA prefix outputs; decoding uses the preceding archive history. They are not independent decompression units.",
+  "archive": {
+    "bytes": 14975064,
+    "sha256": "be15cbf0fc116cefcf40839127623e8840e8024d188246f52c58383dacdd57a2",
+    "git_blob_sha": "69be4c8b787b73fcc975943fa423394b5b63f2dd"
+  },
+  "compressed_interval": [
+    10260000,
+    11160000
+  ],
+  "decoded_interval": [
+    10463398,
+    11378766
+  ],
+  "full_npz_comparisons": [
+    {
+      "name": "shared_overlap_sigma1_dv025_survival_20261027a.npz",
+      "original_path": "/workspace/scratch/a307264020d4/nonlocal_kinetic_KrylovSafonov/shared_overlap_sigma1_dv025_survival_20261027a.npz",
+      "regenerated_path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_tail/shared_overlap_sigma1_dv025_survival_20261027a.npz",
+      "original": {
+        "bytes": 1447740,
+        "sha256": "7d76aa196e70bc077d1c9201b7eb223ccf2446d39af2691fbc2cb5c7c6b710cb",
+        "git_blob_sha": "97c15a6e4257c2c11b7ce5db1d3063454bff348e"
+      },
+      "regenerated": {
+        "bytes": 1447740,
+        "sha256": "7d76aa196e70bc077d1c9201b7eb223ccf2446d39af2691fbc2cb5c7c6b710cb",
+        "git_blob_sha": "97c15a6e4257c2c11b7ce5db1d3063454bff348e"
+      },
+      "full_npz_bytes_equal": true,
+      "json_equal_except_wall_seconds": true,
+      "arrays": [
+        {
+          "name": "times",
+          "shape": [
+            34
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "8ce17fec15cca78f56d3bb71851e44abe95753fc356071b9b4d05fac1869528b",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 208,
+          "compressed_zip_payload_sha256": "c26cf1a87002e2a1ff79b474554d86d56f0629147780e39530da96ea99427ed7",
+          "local_header_equal": true,
+          "crc32": 1012100370
+        },
+        {
+          "name": "positions",
+          "shape": [
+            1707
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "3a74be40984ba2a681a017375f003faee2818aa0e4d6af59316d0f737e0fd319",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 3790,
+          "compressed_zip_payload_sha256": "b453fbc7cdf40add039acad1c2a4aa03d9a296aa0a6bde6588befcdc660f6aa4",
+          "local_header_equal": true,
+          "crc32": 3992147295
+        },
+        {
+          "name": "velocities",
+          "shape": [
+            49
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "0807342c90e8281c93f2fa120963a2a1144067f2e418140e4b083f7e538ed485",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 185,
+          "compressed_zip_payload_sha256": "75abe4a7c3c6fe65f93963d9ce7cf0556db9b4e9efe78106a4983a5f422ff588",
+          "local_header_equal": true,
+          "crc32": 266284687
+        },
+        {
+          "name": "initial_velocity_weights",
+          "shape": [
+            49
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "56e8d813d4c4a7c9557be56fcafaf7a6acc637898c9efe893eeddb55df9430db",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 86,
+          "compressed_zip_payload_sha256": "8fc38689a16283dfc3fdb47eb5aa18f16f1d4ec84cabb53202a8bf44037a7164",
+          "local_header_equal": true,
+          "crc32": 3731198859
+        },
+        {
+          "name": "projected",
+          "shape": [
+            2,
+            34,
+            1707
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "5e729052b016a51ad77e91abeec0e1b868b689456479baf7abdbe3b6fe117d98",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 414711,
+          "compressed_zip_payload_sha256": "d118c16a566a646df3c1f225669482ec7b04e841a962c4bd40bfb74a0b92fec7",
+          "local_header_equal": true,
+          "crc32": 422878958
+        },
+        {
+          "name": "cemetery",
+          "shape": [
+            2,
+            34
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "d637b2784d3da5d6d08ba54a40405254b7365d2dcdf469a9e6791554e3ae6d86",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 624,
+          "compressed_zip_payload_sha256": "14829d1e54f4e8db72fd6113326f07769eeafa349ca32c8e81dff18da7ac26a1",
+          "local_header_equal": true,
+          "crc32": 958071131
+        },
+        {
+          "name": "initial_projected",
+          "shape": [
+            2,
+            34,
+            1707
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "ecc2eba91d0a1500631caac722e97e3fad1b6f169009087d10f0fe6029487069",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 289063,
+          "compressed_zip_payload_sha256": "a8a6fe29038d1ae481d9518005a963b4473b79c90a5aa1f2af3cfa04c8fb73f4",
+          "local_header_equal": true,
+          "crc32": 1416314903
+        },
+        {
+          "name": "initial_cemetery",
+          "shape": [
+            2,
+            34
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "f59e227ddcdfb76f0baf97c9863c4c637466692a845dd1262bbc536bfeabd509",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 412,
+          "compressed_zip_payload_sha256": "171007de4b774d89aad866a553889c96cfc5107e6eb94016b01a69c206d3ba94",
+          "local_header_equal": true,
+          "crc32": 2377350107
+        },
+        {
+          "name": "common_policy_packed",
+          "shape": [
+            34,
+            49,
+            10456
+          ],
+          "dtype": "uint8",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "d158e2791aaafb3557e8b37d06d32519bd6acac369f4c4e63e2b30fe2af476d8",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 737467,
+          "compressed_zip_payload_sha256": "d39f1aa7856636b829d66eb94173e3df543a5aed548e2931893d2020550bd736",
+          "local_header_equal": true,
+          "crc32": 740586987
+        }
+      ],
+      "zip_directory_equal": true,
+      "zip_archive_comment": "b''"
+    },
+    {
+      "name": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+      "original_path": "/workspace/scratch/a307264020d4/nonlocal_kinetic_KrylovSafonov/shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+      "regenerated_path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+      "original": {
+        "bytes": 1689193,
+        "sha256": "845887dfed5bc3f4263e6d8123e81a52efbeb977b0d5913ea3b7409bfada71dd",
+        "git_blob_sha": "8262839c567e516db41e959b30982eb021619109"
+      },
+      "regenerated": {
+        "bytes": 1689193,
+        "sha256": "845887dfed5bc3f4263e6d8123e81a52efbeb977b0d5913ea3b7409bfada71dd",
+        "git_blob_sha": "8262839c567e516db41e959b30982eb021619109"
+      },
+      "full_npz_bytes_equal": true,
+      "json_equal_except_wall_seconds": true,
+      "arrays": [
+        {
+          "name": "times",
+          "shape": [
+            64
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "05eceb4fe9031e25c7a1d16bd8a2fb1a935368857776fc06537ee2123ecb756f",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 216,
+          "compressed_zip_payload_sha256": "3a99f7b44277d26c92c794385ec1c9eb6e8931b840291439d9077b31747ae0c9",
+          "local_header_equal": true,
+          "crc32": 2051498543
+        },
+        {
+          "name": "positions",
+          "shape": [
+            2183
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "129eb9451645dc846d7d3639b454fc3c09283eb23504589d340e17b6064e1388",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 2980,
+          "compressed_zip_payload_sha256": "9f123c66ed46091a5dbf16a7f887920f3a5971d52cd17bfc0ea25d86030e7019",
+          "local_header_equal": true,
+          "crc32": 3906298096
+        },
+        {
+          "name": "velocities",
+          "shape": [
+            33
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "d4db3c4582dd646907234bbc4a9ec0a8189e77f6f64f0f13dc6591ac6df732e1",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 160,
+          "compressed_zip_payload_sha256": "30c994bf19c939e6b259700b14844563bd9b07e7b7f3b8f0ece410e7e94660d3",
+          "local_header_equal": true,
+          "crc32": 1233784174
+        },
+        {
+          "name": "initial_velocity_weights",
+          "shape": [
+            33
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "aa799219727675d11809e134726c26a815fae052af0ab9fdfc8fa29e5a46466b",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 86,
+          "compressed_zip_payload_sha256": "6dcb66e5d3e91202d8097b3d10d2d098aaabe56a96757818eb6c2f00f6911e58",
+          "local_header_equal": true,
+          "crc32": 3785048367
+        },
+        {
+          "name": "projected",
+          "shape": [
+            2,
+            64,
+            2183
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "8dffe8e2c01ffc54f611aabe09e5595d67e48d45ebf52a4cc8421c733769023b",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 989552,
+          "compressed_zip_payload_sha256": "cc58e60635f8f668b6e985b1461f56a3b85e535ee3835951c25582095ef983e2",
+          "local_header_equal": true,
+          "crc32": 2968878701
+        },
+        {
+          "name": "cemetery",
+          "shape": [
+            2,
+            64
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "bcb4d714e50c383b244bd16a91f9716165a57a06c423cd93013b1a314eb63783",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 1077,
+          "compressed_zip_payload_sha256": "0c6fdcae4b8d0c1e5df87b7a60808317f3af7f3f868f0e446df6c8917baa7ca0",
+          "local_header_equal": true,
+          "crc32": 3357327897
+        },
+        {
+          "name": "initial_projected",
+          "shape": [
+            2,
+            64,
+            2183
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "161478b03417c422ddfe9766daca16199c702fcda58b3874ed9291e5f365e05a",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 693379,
+          "compressed_zip_payload_sha256": "5f95506339d991c02ade1bdfd683d339af0477e6ed10bd53d12eddf1dad8a1c7",
+          "local_header_equal": true,
+          "crc32": 3022200333
+        },
+        {
+          "name": "initial_cemetery",
+          "shape": [
+            2,
+            64
+          ],
+          "dtype": "float64",
+          "same_shape_dtype": true,
+          "array_equal": true,
+          "array_bytes_equal": true,
+          "npy_bytes_equal": true,
+          "npy_sha256": "43478d8123520f8fbf153cde0a21c24732fad318daeec9d500cf584bce54e2bb",
+          "compressed_zip_payload_equal": true,
+          "compressed_zip_payload_bytes": 693,
+          "compressed_zip_payload_sha256": "b08e7109bdbab4a737dc26f357f4d42cd3dc6fcd013b0d73d5ef95b7ed3355c1",
+          "local_header_equal": true,
+          "crc32": 1567182178
+        }
+      ],
+      "zip_directory_equal": true,
+      "zip_archive_comment": "b''"
+    }
+  ],
+  "parts": [
+    {
+      "part": 114,
+      "compressed_interval": [
+        10260000,
+        10350000
+      ],
+      "decoded_interval": [
+        10463398,
+        10558488
+      ],
+      "exact_part_hashes": {
+        "bytes": 90000,
+        "sha256": "0e861d7f0f740d17ad3ee6a4b3c5b11e94591646c06fae4c6c69129f60426d81",
+        "git_blob_sha": "3b420cf53950dc3a408e948d7c3af0b3a7f63542"
+      },
+      "all_decoded_bytes_covered": true,
+      "coverage": [
+        {
+          "interval": [
+            10463398,
+            10558488
+          ],
+          "kind": "independently_reproduced_npz",
+          "member": "shared_overlap_sigma1_dv025_survival_20261027a.npz"
+        }
+      ]
+    },
+    {
+      "part": 115,
+      "compressed_interval": [
+        10350000,
+        10440000
+      ],
+      "decoded_interval": [
+        10558488,
+        10658828
+      ],
+      "exact_part_hashes": {
+        "bytes": 90000,
+        "sha256": "147e1c3fe0a0ed277af9dbc04a9ec6325839e9f9ca56e0f3fed2a6ecbcb1a632",
+        "git_blob_sha": "ba105f0c70d1bd46036790ec9719ada4af094fd5"
+      },
+      "all_decoded_bytes_covered": true,
+      "coverage": [
+        {
+          "interval": [
+            10558488,
+            10640700
+          ],
+          "kind": "independently_reproduced_npz",
+          "member": "shared_overlap_sigma1_dv025_survival_20261027a.npz"
+        },
+        {
+          "interval": [
+            10640700,
+            10640896
+          ],
+          "kind": "zero_tar_padding",
+          "member": "shared_overlap_sigma1_dv025_survival_20261027a.npz"
+        },
+        {
+          "interval": [
+            10640896,
+            10642432
+          ],
+          "kind": "canonical_tar_pax_metadata",
+          "member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz"
+        },
+        {
+          "interval": [
+            10642432,
+            10658828
+          ],
+          "kind": "independently_reproduced_npz",
+          "member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz"
+        }
+      ]
+    },
+    {
+      "part": 116,
+      "compressed_interval": [
+        10440000,
+        10530000
+      ],
+      "decoded_interval": [
+        10658828,
+        10748796
+      ],
+      "exact_part_hashes": {
+        "bytes": 90000,
+        "sha256": "fba77c21eefe0b83f1a00a5fb4d917c1d7c4ecd32aa07191676807da3e556555",
+        "git_blob_sha": "3f5c0e25e03de13199793677cfbda5f3d3658265"
+      },
+      "all_decoded_bytes_covered": true,
+      "coverage": [
+        {
+          "interval": [
+            10658828,
+            10748796
+          ],
+          "kind": "independently_reproduced_npz",
+          "member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz"
+        }
+      ]
+    },
+    {
+      "part": 117,
+      "compressed_interval": [
+        10530000,
+        10620000
+      ],
+      "decoded_interval": [
+        10748796,
+        10838793
+      ],
+      "exact_part_hashes": {
+        "bytes": 90000,
+        "sha256": "d81f6d1df4226383a51c8a16cfde647d6d312da21cd61913c4227f265fbe797b",
+        "git_blob_sha": "42ade884532d941697e95c979d9bcfe1dd73c0ab"
+      },
+      "all_decoded_bytes_covered": true,
+      "coverage": [
+        {
+          "interval": [
+            10748796,
+            10838793
+          ],
+          "kind": "independently_reproduced_npz",
+          "member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz"
+        }
+      ]
+    },
+    {
+      "part": 118,
+      "compressed_interval": [
+        10620000,
+        10710000
+      ],
+      "decoded_interval": [
+        10838793,
+        10928787
+      ],
+      "exact_part_hashes": {
+        "bytes": 90000,
+        "sha256": "32803aa62bc6ada5a1501eb801b21f51aee63d008726efc6de062b2a723d8cb8",
+        "git_blob_sha": "00f66c71319072e041ca0744edc9b868b8861d22"
+      },
+      "all_decoded_bytes_covered": true,
+      "coverage": [
+        {
+          "interval": [
+            10838793,
+            10928787
+          ],
+          "kind": "independently_reproduced_npz",
+          "member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz"
+        }
+      ]
+    },
+    {
+      "part": 119,
+      "compressed_interval": [
+        10710000,
+        10800000
+      ],
+      "decoded_interval": [
+        10928787,
+        11018784
+      ],
+      "exact_part_hashes": {
+        "bytes": 90000,
+        "sha256": "51c35eff678de4287c024364d0e4f1f5e92dbe0deb6ef31101a606c00afdb0aa",
+        "git_blob_sha": "29074c46f0766e39e920bbacf90d47268e4ba4ca"
+      },
+      "all_decoded_bytes_covered": true,
+      "coverage": [
+        {
+          "interval": [
+            10928787,
+            11018784
+          ],
+          "kind": "independently_reproduced_npz",
+          "member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz"
+        }
+      ]
+    },
+    {
+      "part": 120,
+      "compressed_interval": [
+        10800000,
+        10890000
+      ],
+      "decoded_interval": [
+        11018784,
+        11108778
+      ],
+      "exact_part_hashes": {
+        "bytes": 90000,
+        "sha256": "5aef9b00905fb9505f906a84440797003a7c5aa1397a8b10f0fd9306b45ace60",
+        "git_blob_sha": "e3b998c6e01f5b899981f2ce1d39cc0f3a1037d2"
+      },
+      "all_decoded_bytes_covered": true,
+      "coverage": [
+        {
+          "interval": [
+            11018784,
+            11108778
+          ],
+          "kind": "independently_reproduced_npz",
+          "member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz"
+        }
+      ]
+    },
+    {
+      "part": 121,
+      "compressed_interval": [
+        10890000,
+        10980000
+      ],
+      "decoded_interval": [
+        11108778,
+        11198775
+      ],
+      "exact_part_hashes": {
+        "bytes": 90000,
+        "sha256": "7e831aff489fbdd7806167e44cf89d4108cca9685fac0ea4951f228142fbe58b",
+        "git_blob_sha": "6f078f017d66239163957b932d1bf12f06851414"
+      },
+      "all_decoded_bytes_covered": true,
+      "coverage": [
+        {
+          "interval": [
+            11108778,
+            11198775
+          ],
+          "kind": "independently_reproduced_npz",
+          "member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz"
+        }
+      ]
+    },
+    {
+      "part": 122,
+      "compressed_interval": [
+        10980000,
+        11070000
+      ],
+      "decoded_interval": [
+        11198775,
+        11288772
+      ],
+      "exact_part_hashes": {
+        "bytes": 90000,
+        "sha256": "bee766827559f2d3327e4b64cd1fba8512517d1d4ba26b19eb60be1a917252f2",
+        "git_blob_sha": "acea2f3304271ace242eabc228183bb7643cbb3f"
+      },
+      "all_decoded_bytes_covered": true,
+      "coverage": [
+        {
+          "interval": [
+            11198775,
+            11288772
+          ],
+          "kind": "independently_reproduced_npz",
+          "member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz"
+        }
+      ]
+    },
+    {
+      "part": 123,
+      "compressed_interval": [
+        11070000,
+        11160000
+      ],
+      "decoded_interval": [
+        11288772,
+        11378766
+      ],
+      "exact_part_hashes": {
+        "bytes": 90000,
+        "sha256": "95dfda1c750f658a3b7452358a2ee32ee8954de0e4264abed58b72dc1556618a",
+        "git_blob_sha": "6659bed4bcbc8fee5ed38fec6064b27e042c44f2"
+      },
+      "all_decoded_bytes_covered": true,
+      "coverage": [
+        {
+          "interval": [
+            11288772,
+            11378766
+          ],
+          "kind": "independently_reproduced_npz",
+          "member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz"
+        }
+      ]
+    }
+  ],
+  "all_middle_parts_numerical_bytes_independently_reproduced": true,
+  "all_middle_parts_decoded_bytes_covered_including_container_metadata": true,
+  "original_v4_npz_unmodified": true,
+  "survival_reproduction_audit": {
+    "started_utc": "2026-10-28T07:49:32.086088+00:00",
+    "ended_utc": "2026-10-28T07:50:13.051813+00:00",
+    "case": "plot_input",
+    "npz_opens": [
+      {
+        "path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_tail/shared_overlap_sigma1_dv025_survival_20261027a.npz",
+        "mode": "w+",
+        "flags": 524866
+      }
+    ]
+  },
+  "v4_reproduction_audit": {
+    "started_utc": "2026-10-28T07:51:14.206557+00:00",
+    "ended_utc": "2026-10-28T07:51:49.255898+00:00",
+    "elapsed_seconds": 35.04934328500076,
+    "success": true,
+    "npz_opens": [
+      {
+        "path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+        "mode": "w+",
+        "flags": 524866,
+        "writing": true
+      }
+    ],
+    "config_path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/shared_overlap_sigma1_dv025_v4_cfl05_20261027a_config.json",
+    "output_path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/shared_overlap_sigma1_dv025_v4_cfl05_20261027a.json"
+  },
+  "previous_moment_and_fine_baseline_reproductions_cover_this_range": false
+}

@@ -1,0 +1,2183 @@
+{
+  "files": [
+    {
+      "path": "fibre_occupation_initial_diagnostic_20261027a.png",
+      "bytes": 161781,
+      "git_blob_sha": "756268192dd01452f1f8630dbf107e1c2a7f82fd",
+      "sha256": "19a64f0c30608ce6ccd25ff71c9584e96e9c8fea3a58fa7782d4edda3d24ed5a",
+      "format": "png",
+      "image": {
+        "format": "PNG",
+        "size": [
+          1920,
+          1120
+        ],
+        "mode": "RGBA",
+        "metadata": {
+          "Software": "Matplotlib version3.10.8, https://matplotlib.org/",
+          "dpi": [
+            159.9946,
+            159.9946
+          ]
+        }
+      }
+    },
+    {
+      "path": "fibre_occupation_probe_s05_dv025_baseline_20261027a.npz",
+      "bytes": 87986,
+      "git_blob_sha": "b6636afb929e4fe2e3ac80cfd4a78cabfd191ead",
+      "sha256": "feb4e15c481ebdfa478c0b2b498df44a76c202a59042fced646462fa0c31a0b6",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "reward",
+          "dtype": "bool",
+          "shape": [
+            24,
+            579
+          ],
+          "bytes_uncompressed": 13896,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            24,
+            579
+          ],
+          "bytes_uncompressed": 111168,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            24
+          ],
+          "bytes_uncompressed": 192,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "x",
+          "dtype": "float64",
+          "shape": [
+            579
+          ],
+          "bytes_uncompressed": 4632,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "lower_projected",
+          "dtype": "float64",
+          "shape": [
+            24,
+            579
+          ],
+          "bytes_uncompressed": 111168,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "fibre_occupation_probe_s15_dv025_baseline_20261027a.npz",
+      "bytes": 627473,
+      "git_blob_sha": "8d3eda51cf02e2468f0c7902bfa8a295da1cec7a",
+      "sha256": "d1d62d54a0f71c8c9e62660aeae9ba1c3015879d109b59b66cea691906a482c3",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "reward",
+          "dtype": "bool",
+          "shape": [
+            64,
+            1539
+          ],
+          "bytes_uncompressed": 98496,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            64,
+            1539
+          ],
+          "bytes_uncompressed": 787968,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            64
+          ],
+          "bytes_uncompressed": 512,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "x",
+          "dtype": "float64",
+          "shape": [
+            1539
+          ],
+          "bytes_uncompressed": 12312,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "lower_projected",
+          "dtype": "float64",
+          "shape": [
+            64,
+            1539
+          ],
+          "bytes_uncompressed": 787968,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv0125_baseline_20261027a.npz",
+      "bytes": 1442594,
+      "git_blob_sha": "6bbf837fd19dea703120e3d4912f56ef299a0d31",
+      "sha256": "235f80cfb066158d56dd8e6046c1541630984939d9ff7e4967aa89d4c258a421",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "reward",
+          "dtype": "bool",
+          "shape": [
+            68,
+            3267
+          ],
+          "bytes_uncompressed": 222156,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            68,
+            3267
+          ],
+          "bytes_uncompressed": 1777248,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            68
+          ],
+          "bytes_uncompressed": 544,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "x",
+          "dtype": "float64",
+          "shape": [
+            3267
+          ],
+          "bytes_uncompressed": 26136,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "lower_projected",
+          "dtype": "float64",
+          "shape": [
+            68,
+            3267
+          ],
+          "bytes_uncompressed": 1777248,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv0125_moment_20261027a.npz",
+      "bytes": 2259423,
+      "git_blob_sha": "6a65cf9dd157cba363cd63bc58c153dbca3a8d2d",
+      "sha256": "74f09dae1fb9cae494c4abf0de7486eaa2e3055e4db9bcc0bd7dfc126aa50ba8",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "reward",
+          "dtype": "bool",
+          "shape": [
+            85,
+            4083
+          ],
+          "bytes_uncompressed": 347055,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            85,
+            4083
+          ],
+          "bytes_uncompressed": 2776440,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            85
+          ],
+          "bytes_uncompressed": 680,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "x",
+          "dtype": "float64",
+          "shape": [
+            4083
+          ],
+          "bytes_uncompressed": 32664,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "lower_projected",
+          "dtype": "float64",
+          "shape": [
+            85,
+            4083
+          ],
+          "bytes_uncompressed": 2776440,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv0125_vol0002_20261027a.npz",
+      "bytes": 1190467,
+      "git_blob_sha": "1e3ab5662edb98889247e37ee2f3e6bf8daac5fc",
+      "sha256": "204f3b6a8f851890f062738deaf561a36a1fbe137a80bb4cf04e0fbc251de26d",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "reward",
+          "dtype": "bool",
+          "shape": [
+            68,
+            3267
+          ],
+          "bytes_uncompressed": 222156,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            68,
+            3267
+          ],
+          "bytes_uncompressed": 1777248,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            68
+          ],
+          "bytes_uncompressed": 544,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "x",
+          "dtype": "float64",
+          "shape": [
+            3267
+          ],
+          "bytes_uncompressed": 26136,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "lower_projected",
+          "dtype": "float64",
+          "shape": [
+            68,
+            3267
+          ],
+          "bytes_uncompressed": 1777248,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv0125_vol001_20261027a.npz",
+      "bytes": 1440821,
+      "git_blob_sha": "1084ea59554c5aa774b049ce7b811c72e8aa11bb",
+      "sha256": "6d48444315155a1866262406dca4f789a996015d92d92e3f9bc694dff934089e",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "reward",
+          "dtype": "bool",
+          "shape": [
+            68,
+            3267
+          ],
+          "bytes_uncompressed": 222156,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            68,
+            3267
+          ],
+          "bytes_uncompressed": 1777248,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            68
+          ],
+          "bytes_uncompressed": 544,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "x",
+          "dtype": "float64",
+          "shape": [
+            3267
+          ],
+          "bytes_uncompressed": 26136,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "lower_projected",
+          "dtype": "float64",
+          "shape": [
+            68,
+            3267
+          ],
+          "bytes_uncompressed": 1777248,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_baseline_20261027a.npz",
+      "bytes": 146156,
+      "git_blob_sha": "6548421fc4249636f2c363a9e3413e07e61ce609",
+      "sha256": "0aaff2858a73d95a963676f161ec2c48045308410b9af965b527f721f87e0bfe",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "reward",
+          "dtype": "bool",
+          "shape": [
+            34,
+            819
+          ],
+          "bytes_uncompressed": 27846,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            34,
+            819
+          ],
+          "bytes_uncompressed": 222768,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            34
+          ],
+          "bytes_uncompressed": 272,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "x",
+          "dtype": "float64",
+          "shape": [
+            819
+          ],
+          "bytes_uncompressed": 6552,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "lower_projected",
+          "dtype": "float64",
+          "shape": [
+            34,
+            819
+          ],
+          "bytes_uncompressed": 222768,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_cfl05_20261027a.npz",
+      "bytes": 635122,
+      "git_blob_sha": "0ff46ebccde21c4d829d1c1993c4437d0267935f",
+      "sha256": "4d227e9107e03a365ebb55272bb32972694cda5986ab84d5cf3f4035f57331dd",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "reward",
+          "dtype": "bool",
+          "shape": [
+            64,
+            1539
+          ],
+          "bytes_uncompressed": 98496,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            64,
+            1539
+          ],
+          "bytes_uncompressed": 787968,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            64
+          ],
+          "bytes_uncompressed": 512,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "x",
+          "dtype": "float64",
+          "shape": [
+            1539
+          ],
+          "bytes_uncompressed": 12312,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "lower_projected",
+          "dtype": "float64",
+          "shape": [
+            64,
+            1539
+          ],
+          "bytes_uncompressed": 787968,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_lines_20261027a.npz",
+      "bytes": 177925,
+      "git_blob_sha": "e6abb8c88da0f6912fa02fd1eda4dc8d52f92e6c",
+      "sha256": "40f2aa2fbd75070fa2d3f3ca89f8c283bc17bf5ca6ab8be1bcd3e6e6e3a9ab81",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "reward",
+          "dtype": "bool",
+          "shape": [
+            34,
+            819
+          ],
+          "bytes_uncompressed": 27846,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            34,
+            819
+          ],
+          "bytes_uncompressed": 222768,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            34
+          ],
+          "bytes_uncompressed": 272,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "x",
+          "dtype": "float64",
+          "shape": [
+            819
+          ],
+          "bytes_uncompressed": 6552,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "lower_projected",
+          "dtype": "float64",
+          "shape": [
+            34,
+            819
+          ],
+          "bytes_uncompressed": 222768,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_moment_20261027a.npz",
+      "bytes": 285538,
+      "git_blob_sha": "e6ac248b5459ae783b4010f6104571913beccbe6",
+      "sha256": "359f1f2371747deafa8ea70d26ee55abbeb05febb71251cbde9ccd985ecc7c27",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "reward",
+          "dtype": "bool",
+          "shape": [
+            43,
+            1035
+          ],
+          "bytes_uncompressed": 44505,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            43,
+            1035
+          ],
+          "bytes_uncompressed": 356040,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            43
+          ],
+          "bytes_uncompressed": 344,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "x",
+          "dtype": "float64",
+          "shape": [
+            1035
+          ],
+          "bytes_uncompressed": 8280,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "lower_projected",
+          "dtype": "float64",
+          "shape": [
+            43,
+            1035
+          ],
+          "bytes_uncompressed": 356040,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_random_20261027a.npz",
+      "bytes": 178143,
+      "git_blob_sha": "d0dcc9e6064e8c6faf4f519073856b77b4c2ead8",
+      "sha256": "6eea5f656a72e37d64c28800408b810d80afade92b2d37371a69dcece34449a4",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "reward",
+          "dtype": "bool",
+          "shape": [
+            34,
+            819
+          ],
+          "bytes_uncompressed": 27846,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            34,
+            819
+          ],
+          "bytes_uncompressed": 222768,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            34
+          ],
+          "bytes_uncompressed": 272,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "x",
+          "dtype": "float64",
+          "shape": [
+            819
+          ],
+          "bytes_uncompressed": 6552,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "lower_projected",
+          "dtype": "float64",
+          "shape": [
+            34,
+            819
+          ],
+          "bytes_uncompressed": 222768,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv025_vol001_20261027a.npz",
+      "bytes": 145815,
+      "git_blob_sha": "cba68809c0ad2d44b35ff04e922c8ea05824a13b",
+      "sha256": "3113cd177343f6adbdeabf1c17a5c600665cd37da620989b6d8aa111b8acc369",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "reward",
+          "dtype": "bool",
+          "shape": [
+            34,
+            819
+          ],
+          "bytes_uncompressed": 27846,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            34,
+            819
+          ],
+          "bytes_uncompressed": 222768,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            34
+          ],
+          "bytes_uncompressed": 272,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "x",
+          "dtype": "float64",
+          "shape": [
+            819
+          ],
+          "bytes_uncompressed": 6552,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "lower_projected",
+          "dtype": "float64",
+          "shape": [
+            34,
+            819
+          ],
+          "bytes_uncompressed": 222768,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "fibre_occupation_probe_s1_dv05_moment_20261027a.npz",
+      "bytes": 37901,
+      "git_blob_sha": "1c0bd5719af8562ef6560485b64580db6309c865",
+      "sha256": "7b4b87b9ee2908724ce807a7f047132734b0917528216f29c413171819205137",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "reward",
+          "dtype": "bool",
+          "shape": [
+            22,
+            267
+          ],
+          "bytes_uncompressed": 5874,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            22,
+            267
+          ],
+          "bytes_uncompressed": 46992,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            22
+          ],
+          "bytes_uncompressed": 176,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "x",
+          "dtype": "float64",
+          "shape": [
+            267
+          ],
+          "bytes_uncompressed": 2136,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "lower_projected",
+          "dtype": "float64",
+          "shape": [
+            22,
+            267
+          ],
+          "bytes_uncompressed": 46992,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "fibre_occupation_probe_sigma1_dv05_20261027a.npz",
+      "bytes": 18984,
+      "git_blob_sha": "ad6940331485bde39e1124060475300aefe4466d",
+      "sha256": "c2c483fd54b551923e65c3a35dcacd7363fe42eb15a14fa8763e6b61f3916acf",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "reward",
+          "dtype": "bool",
+          "shape": [
+            17,
+            207
+          ],
+          "bytes_uncompressed": 3519,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            17,
+            207
+          ],
+          "bytes_uncompressed": 28152,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            17
+          ],
+          "bytes_uncompressed": 136,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "x",
+          "dtype": "float64",
+          "shape": [
+            207
+          ],
+          "bytes_uncompressed": 1656,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "lower_projected",
+          "dtype": "float64",
+          "shape": [
+            17,
+            207
+          ],
+          "bytes_uncompressed": 28152,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "shared_kernel_overlap_diagnostic_20261027a.png",
+      "bytes": 809194,
+      "git_blob_sha": "c12f8cffb01aabe7a90b923d6ebf88c303c71d8c",
+      "sha256": "2bb0aa4ac1d35281d8397346cde32adcdd3b92e611a9067a1c701e9d55384f7b",
+      "format": "png",
+      "image": {
+        "format": "PNG",
+        "size": [
+          2125,
+          1360
+        ],
+        "mode": "RGBA",
+        "metadata": {
+          "Software": "Matplotlib version3.10.8, https://matplotlib.org/",
+          "dpi": [
+            170.0022,
+            170.0022
+          ]
+        }
+      }
+    },
+    {
+      "path": "shared_overlap_identical_start_check_20261027a.npz",
+      "bytes": 48818,
+      "git_blob_sha": "c852207d5c8dcdd4fadd922ea945fb7b639c7750",
+      "sha256": "cc7e57432eb1c6d7300cc83ff7b0f319f1d22728e79ee4d2e348305e3ed52ba4",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            17
+          ],
+          "bytes_uncompressed": 136,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "positions",
+          "dtype": "float64",
+          "shape": [
+            279
+          ],
+          "bytes_uncompressed": 2232,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "velocities",
+          "dtype": "float64",
+          "shape": [
+            17
+          ],
+          "bytes_uncompressed": 136,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_velocity_weights",
+          "dtype": "float64",
+          "shape": [
+            17
+          ],
+          "bytes_uncompressed": 136,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            17,
+            279
+          ],
+          "bytes_uncompressed": 75888,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            17
+          ],
+          "bytes_uncompressed": 272,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            17,
+            279
+          ],
+          "bytes_uncompressed": 75888,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            17
+          ],
+          "bytes_uncompressed": 272,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "common_policy_packed",
+          "dtype": "uint8",
+          "shape": [
+            17,
+            17,
+            593
+          ],
+          "bytes_uncompressed": 171377,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "shared_overlap_sigma05_dv025_survival_20261027a.npz",
+      "bytes": 770817,
+      "git_blob_sha": "53c0f2791682f2d316a0f5bb39210d28774ed192",
+      "sha256": "fc17a55809ba0b6c8505f59a137419d70e15f25b881deca24efe9d24a56185b7",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            24
+          ],
+          "bytes_uncompressed": 192,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "positions",
+          "dtype": "float64",
+          "shape": [
+            1207
+          ],
+          "bytes_uncompressed": 9656,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "velocities",
+          "dtype": "float64",
+          "shape": [
+            49
+          ],
+          "bytes_uncompressed": 392,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_velocity_weights",
+          "dtype": "float64",
+          "shape": [
+            49
+          ],
+          "bytes_uncompressed": 392,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            24,
+            1207
+          ],
+          "bytes_uncompressed": 463488,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            24
+          ],
+          "bytes_uncompressed": 384,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            24,
+            1207
+          ],
+          "bytes_uncompressed": 463488,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            24
+          ],
+          "bytes_uncompressed": 384,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "common_policy_packed",
+          "dtype": "uint8",
+          "shape": [
+            24,
+            49,
+            7393
+          ],
+          "bytes_uncompressed": 8694168,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "shared_overlap_sigma15_dv025_survival_20261027a.npz",
+      "bytes": 2549050,
+      "git_blob_sha": "cf410a72ded5ede4f7160b20bdcf7be9b6703bd8",
+      "sha256": "3bd2af4d9f7f54741946eb8fb402f794464642c1d3e252cdf5ba4400a7a3da7f",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            64
+          ],
+          "bytes_uncompressed": 512,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "positions",
+          "dtype": "float64",
+          "shape": [
+            3207
+          ],
+          "bytes_uncompressed": 25656,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "velocities",
+          "dtype": "float64",
+          "shape": [
+            49
+          ],
+          "bytes_uncompressed": 392,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_velocity_weights",
+          "dtype": "float64",
+          "shape": [
+            49
+          ],
+          "bytes_uncompressed": 392,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            64,
+            3207
+          ],
+          "bytes_uncompressed": 3283968,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            64
+          ],
+          "bytes_uncompressed": 1024,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            64,
+            3207
+          ],
+          "bytes_uncompressed": 3283968,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            64
+          ],
+          "bytes_uncompressed": 1024,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "shared_overlap_sigma1_dv0125_v4_survival_20261027a.npz",
+      "bytes": 3833936,
+      "git_blob_sha": "718a0875b332f981086571a53afa7caf09d70b76",
+      "sha256": "955fdaa15ebef39f9827941e7e984a6485aedec58c3b0db6693edb3ea4d16ea0",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            68
+          ],
+          "bytes_uncompressed": 544,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "positions",
+          "dtype": "float64",
+          "shape": [
+            4631
+          ],
+          "bytes_uncompressed": 37048,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "velocities",
+          "dtype": "float64",
+          "shape": [
+            65
+          ],
+          "bytes_uncompressed": 520,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_velocity_weights",
+          "dtype": "float64",
+          "shape": [
+            65
+          ],
+          "bytes_uncompressed": 520,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            68,
+            4631
+          ],
+          "bytes_uncompressed": 5038528,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            68
+          ],
+          "bytes_uncompressed": 1088,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            68,
+            4631
+          ],
+          "bytes_uncompressed": 5038528,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            68
+          ],
+          "bytes_uncompressed": 1088,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "shared_overlap_sigma1_dv025_moment_20261027a.npz",
+      "bytes": 1142659,
+      "git_blob_sha": "8289fd4bf838a2a1de1c176f561fc729acc46d95",
+      "sha256": "73e30cde0c8e5923cab2a6eb2d512e406f6c16605e7d74ed77233e44fbf7f120",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            43
+          ],
+          "bytes_uncompressed": 344,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "positions",
+          "dtype": "float64",
+          "shape": [
+            2157
+          ],
+          "bytes_uncompressed": 17256,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "velocities",
+          "dtype": "float64",
+          "shape": [
+            49
+          ],
+          "bytes_uncompressed": 392,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_velocity_weights",
+          "dtype": "float64",
+          "shape": [
+            49
+          ],
+          "bytes_uncompressed": 392,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            43,
+            2157
+          ],
+          "bytes_uncompressed": 1484016,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            43
+          ],
+          "bytes_uncompressed": 688,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            43,
+            2157
+          ],
+          "bytes_uncompressed": 1484016,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            43
+          ],
+          "bytes_uncompressed": 688,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "shared_overlap_sigma1_dv025_random_20261027a.npz",
+      "bytes": 835536,
+      "git_blob_sha": "ba64935b506ea0097953278afd7f56ca57da805d",
+      "sha256": "4b903be4fdc3078a04ec02d0d82622e7cda7a6ff560db49a782d0e0232a58650",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            34
+          ],
+          "bytes_uncompressed": 272,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "positions",
+          "dtype": "float64",
+          "shape": [
+            1707
+          ],
+          "bytes_uncompressed": 13656,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "velocities",
+          "dtype": "float64",
+          "shape": [
+            49
+          ],
+          "bytes_uncompressed": 392,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_velocity_weights",
+          "dtype": "float64",
+          "shape": [
+            49
+          ],
+          "bytes_uncompressed": 392,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34,
+            1707
+          ],
+          "bytes_uncompressed": 928608,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34
+          ],
+          "bytes_uncompressed": 544,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34,
+            1707
+          ],
+          "bytes_uncompressed": 928608,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34
+          ],
+          "bytes_uncompressed": 544,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "shared_overlap_sigma1_dv025_survival_20261027a.npz",
+      "bytes": 1447740,
+      "git_blob_sha": "97c15a6e4257c2c11b7ce5db1d3063454bff348e",
+      "sha256": "7d76aa196e70bc077d1c9201b7eb223ccf2446d39af2691fbc2cb5c7c6b710cb",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            34
+          ],
+          "bytes_uncompressed": 272,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "positions",
+          "dtype": "float64",
+          "shape": [
+            1707
+          ],
+          "bytes_uncompressed": 13656,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "velocities",
+          "dtype": "float64",
+          "shape": [
+            49
+          ],
+          "bytes_uncompressed": 392,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_velocity_weights",
+          "dtype": "float64",
+          "shape": [
+            49
+          ],
+          "bytes_uncompressed": 392,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34,
+            1707
+          ],
+          "bytes_uncompressed": 928608,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34
+          ],
+          "bytes_uncompressed": 544,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34,
+            1707
+          ],
+          "bytes_uncompressed": 928608,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34
+          ],
+          "bytes_uncompressed": 544,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "common_policy_packed",
+          "dtype": "uint8",
+          "shape": [
+            34,
+            49,
+            10456
+          ],
+          "bytes_uncompressed": 17419696,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+      "bytes": 1689193,
+      "git_blob_sha": "8262839c567e516db41e959b30982eb021619109",
+      "sha256": "845887dfed5bc3f4263e6d8123e81a52efbeb977b0d5913ea3b7409bfada71dd",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            64
+          ],
+          "bytes_uncompressed": 512,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "positions",
+          "dtype": "float64",
+          "shape": [
+            2183
+          ],
+          "bytes_uncompressed": 17464,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "velocities",
+          "dtype": "float64",
+          "shape": [
+            33
+          ],
+          "bytes_uncompressed": 264,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_velocity_weights",
+          "dtype": "float64",
+          "shape": [
+            33
+          ],
+          "bytes_uncompressed": 264,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            64,
+            2183
+          ],
+          "bytes_uncompressed": 2235392,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            64
+          ],
+          "bytes_uncompressed": 1024,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            64,
+            2183
+          ],
+          "bytes_uncompressed": 2235392,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            64
+          ],
+          "bytes_uncompressed": 1024,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "shared_overlap_sigma1_dv025_v4_survival_20261027a.npz",
+      "bytes": 471613,
+      "git_blob_sha": "7eae99d50b7ea00e1efa3df33a8635a507cdbb06",
+      "sha256": "dbedeab70d4836faccd8dc98baff032093fd77f67ada7c1998136f07c9ad38b0",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            34
+          ],
+          "bytes_uncompressed": 272,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "positions",
+          "dtype": "float64",
+          "shape": [
+            1163
+          ],
+          "bytes_uncompressed": 9304,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "velocities",
+          "dtype": "float64",
+          "shape": [
+            33
+          ],
+          "bytes_uncompressed": 264,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_velocity_weights",
+          "dtype": "float64",
+          "shape": [
+            33
+          ],
+          "bytes_uncompressed": 264,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34,
+            1163
+          ],
+          "bytes_uncompressed": 632672,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34
+          ],
+          "bytes_uncompressed": 544,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34,
+            1163
+          ],
+          "bytes_uncompressed": 632672,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34
+          ],
+          "bytes_uncompressed": 544,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "shared_overlap_sigma1_dv05_check_20261027a.npz",
+      "bytes": 86795,
+      "git_blob_sha": "7de6c83d34c38155f350f013b61c755632446b3c",
+      "sha256": "b6c099c779714b106ace566a65ea34d37a7c10894d80c6bb4a8d07d7c0dfe81d",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            17
+          ],
+          "bytes_uncompressed": 136,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "positions",
+          "dtype": "float64",
+          "shape": [
+            295
+          ],
+          "bytes_uncompressed": 2360,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "velocities",
+          "dtype": "float64",
+          "shape": [
+            17
+          ],
+          "bytes_uncompressed": 136,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_velocity_weights",
+          "dtype": "float64",
+          "shape": [
+            17
+          ],
+          "bytes_uncompressed": 136,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            17,
+            295
+          ],
+          "bytes_uncompressed": 80240,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            17
+          ],
+          "bytes_uncompressed": 272,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            17,
+            295
+          ],
+          "bytes_uncompressed": 80240,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            17
+          ],
+          "bytes_uncompressed": 272,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "common_policy_packed",
+          "dtype": "uint8",
+          "shape": [
+            17,
+            17,
+            627
+          ],
+          "bytes_uncompressed": 181203,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "shared_overlap_sigma1_dv05_survival_20261027a.npz",
+      "bytes": 143713,
+      "git_blob_sha": "5baacc0d11ffa39c61acae3ba5ac157e25592eb7",
+      "sha256": "e83b687eb8bd6d13fbdd4b881cef39b38dda318a99d0bbebd30f53bad6d59eda",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            17
+          ],
+          "bytes_uncompressed": 136,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "positions",
+          "dtype": "float64",
+          "shape": [
+            431
+          ],
+          "bytes_uncompressed": 3448,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "velocities",
+          "dtype": "float64",
+          "shape": [
+            25
+          ],
+          "bytes_uncompressed": 200,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_velocity_weights",
+          "dtype": "float64",
+          "shape": [
+            25
+          ],
+          "bytes_uncompressed": 200,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            17,
+            431
+          ],
+          "bytes_uncompressed": 117232,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            17
+          ],
+          "bytes_uncompressed": 272,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            17,
+            431
+          ],
+          "bytes_uncompressed": 117232,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            17
+          ],
+          "bytes_uncompressed": 272,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "common_policy_packed",
+          "dtype": "uint8",
+          "shape": [
+            17,
+            25,
+            1347
+          ],
+          "bytes_uncompressed": 572475,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    },
+    {
+      "path": "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+      "bytes": 1434156,
+      "git_blob_sha": "9dc92c30dbdb2e79dd9eb3211ad0aab866138e5f",
+      "sha256": "dcab6b4954fee8af38dd91119a18bca89d43130421cf5703e388809a2f38f9ae",
+      "format": "npz",
+      "allow_pickle": false,
+      "numeric_only": true,
+      "arrays": [
+        {
+          "key": "times",
+          "dtype": "float64",
+          "shape": [
+            68
+          ],
+          "bytes_uncompressed": 544,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "positions",
+          "dtype": "float64",
+          "shape": [
+            1707
+          ],
+          "bytes_uncompressed": 13656,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "velocities",
+          "dtype": "float64",
+          "shape": [
+            25
+          ],
+          "bytes_uncompressed": 200,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_velocity_weights",
+          "dtype": "float64",
+          "shape": [
+            25
+          ],
+          "bytes_uncompressed": 200,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            68,
+            1707
+          ],
+          "bytes_uncompressed": 1857216,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            68
+          ],
+          "bytes_uncompressed": 1088,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            68,
+            1707
+          ],
+          "bytes_uncompressed": 1857216,
+          "has_object": false,
+          "numeric_kind": true
+        },
+        {
+          "key": "initial_cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            68
+          ],
+          "bytes_uncompressed": 1088,
+          "has_object": false,
+          "numeric_kind": true
+        }
+      ]
+    }
+  ],
+  "source_summary": {
+    "files": 28,
+    "npz": 26,
+    "png": 2,
+    "bytes": 24099349,
+    "all_npz_numeric": true,
+    "dtype_set": [
+      "bool",
+      "float64",
+      "uint8"
+    ]
+  },
+  "all_originals": 28,
+  "directly_present_before_recovery": 15,
+  "shared_archive_members_recovered": 13
+}

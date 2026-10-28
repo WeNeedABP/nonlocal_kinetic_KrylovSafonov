@@ -1,0 +1,18 @@
+{
+  "failures": [
+    {
+      "ok": false,
+      "path": "numeric_archive_20261027a/part_0152.bin",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "This action was rejected due to unacceptable risk.\nReason: This action would transmit a large opaque base64 binary payload to an external GitHub destination; the user's general request to incorporate missing work does not explicitly authorize disclosure of this exact potentially sensitive payload, and prior automatic review rejections do not establish its safety or authorization.\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval."
+          }
+        ],
+        "isError": true
+      }
+    }
+  ],
+  "confirmed_parts": 1
+}

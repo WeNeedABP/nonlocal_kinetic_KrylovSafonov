@@ -1,0 +1,9 @@
+{
+  "path": "numeric_archive_20261027a/part_0114.bin",
+  "git_blob_sha": "3b420cf53950dc3a408e948d7c3af0b3a7f63542",
+  "bytes": 90000,
+  "verification_tree": "8cebf287a38c312cc9289e643367f135e793e03e",
+  "never_rejected": true,
+  "verification": "GitHub accepted a SHA-only reference and returned the exact blob metadata on recursive tree readback; original binary upload had completed before its response was interrupted. No binary data retransmitted.",
+  "new_binary_upload": false
+}

@@ -1,0 +1,153 @@
+{
+  "scope": "Targeted independent regeneration of synthetic numerical data decoded from rejected archive parts0078 and0079; no upload retry",
+  "code": [
+    {
+      "path": "shared_kernel_overlap_probe_20261027a.py",
+      "bytes": 14017,
+      "git_blob_sha": "60e6da317443973bf696cca6749ca4bfb6faec09",
+      "sha256": "bac3aa1b163dbda1ed1bf8d662258c292bea8977622b0a9c96c126a3ecac196a"
+    },
+    {
+      "path": "fibre_occupation_bellman_probe_20261027a.py",
+      "bytes": 13804,
+      "git_blob_sha": "41cbd2db554b109bf15d49262ca371fd8c250297",
+      "sha256": "f6e0425d69f240325d6507861b20610a7d46a7a3095b91c2d8d9f85fb7cabfbc"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "shared_overlap_sigma1_dv0125_v4_survival_20261027a.json",
+      "git_blob_sha": "7ed54c0c5f65d2122450612a7dd9a8e4f5877ef9",
+      "sha256": "093fe038ce0fd814f0e920c02ee5c5be5b4ad7f831809ea2e682564381515d3a",
+      "config": {
+        "sigma": 1.0,
+        "lower": 0.25,
+        "upper": 2.0,
+        "dv": 0.125,
+        "vmax": 4.0,
+        "horizon": 1.0,
+        "tmin": 0.5,
+        "separation": 0.5,
+        "initial_inner": 1.0,
+        "initial_outer": 2.0,
+        "iterations": 15,
+        "initial_policy": "lower",
+        "seed": 271027,
+        "cfl": 0.95,
+        "small_jumps": "omit",
+        "survival_bonus": 2.0,
+        "save_policy": false
+      },
+      "original_wall_seconds": 1241.528104811001
+    },
+    {
+      "path": "shared_overlap_sigma1_dv025_moment_20261027a.json",
+      "git_blob_sha": "936d24040491adf2db03c06adeb382168e950fcc",
+      "sha256": "fcd68bf2781de5be2c087739cd9636089712ea116830793202da06a03c410977",
+      "config": {
+        "sigma": 1.0,
+        "lower": 0.25,
+        "upper": 2.0,
+        "dv": 0.25,
+        "vmax": 6.0,
+        "horizon": 1.0,
+        "tmin": 0.5,
+        "separation": 0.5,
+        "initial_inner": 1.0,
+        "initial_outer": 2.0,
+        "iterations": 15,
+        "initial_policy": "lower",
+        "seed": 271027,
+        "cfl": 0.95,
+        "small_jumps": "second_moment",
+        "survival_bonus": 2.0,
+        "save_policy": false
+      },
+      "original_wall_seconds": 206.95635342699825
+    }
+  ],
+  "runtime": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "numpy": "2.3.5",
+    "zlib_runtime": "1.3.2",
+    "platform": "Linux-6.18.55-x86_64-with-glibc2.39"
+  },
+  "commands": {
+    "moment": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/workspace/scratch/a307264020d4/recovery_20261028/reproduced/source/shared_kernel_overlap_probe_20261027a.py",
+      "--output",
+      "/workspace/scratch/a307264020d4/recovery_20261028/reproduced/shared_overlap_sigma1_dv025_moment_20261027a.json",
+      "--sigma",
+      "1.0",
+      "--lower",
+      "0.25",
+      "--upper",
+      "2.0",
+      "--dv",
+      "0.25",
+      "--vmax",
+      "6.0",
+      "--horizon",
+      "1.0",
+      "--tmin",
+      "0.5",
+      "--separation",
+      "0.5",
+      "--initial-inner",
+      "1.0",
+      "--initial-outer",
+      "2.0",
+      "--iterations",
+      "15",
+      "--initial-policy",
+      "lower",
+      "--seed",
+      "271027",
+      "--cfl",
+      "0.95",
+      "--small-jumps",
+      "second_moment",
+      "--survival-bonus",
+      "2.0",
+      "--no-save-policy"
+    ],
+    "fine_baseline": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/workspace/scratch/a307264020d4/recovery_20261028/reproduced/reproduce_fine_baseline.py",
+      "/workspace/scratch/a307264020d4/recovery_20261028/reproduced/shared_overlap_sigma1_dv0125_v4_survival_20261027a_config.json",
+      "/workspace/scratch/a307264020d4/recovery_20261028/reproduced/fine_baseline_reproduced.npz"
+    ]
+  },
+  "shell_commands": {
+    "moment": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python /workspace/scratch/a307264020d4/recovery_20261028/reproduced/source/shared_kernel_overlap_probe_20261027a.py --output /workspace/scratch/a307264020d4/recovery_20261028/reproduced/shared_overlap_sigma1_dv025_moment_20261027a.json --sigma 1.0 --lower 0.25 --upper 2.0 --dv 0.25 --vmax 6.0 --horizon 1.0 --tmin 0.5 --separation 0.5 --initial-inner 1.0 --initial-outer 2.0 --iterations 15 --initial-policy lower --seed 271027 --cfl 0.95 --small-jumps second_moment --survival-bonus 2.0 --no-save-policy",
+    "fine_baseline": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python /workspace/scratch/a307264020d4/recovery_20261028/reproduced/reproduce_fine_baseline.py /workspace/scratch/a307264020d4/recovery_20261028/reproduced/shared_overlap_sigma1_dv0125_v4_survival_20261027a_config.json /workspace/scratch/a307264020d4/recovery_20261028/reproduced/fine_baseline_reproduced.npz"
+  },
+  "wrapper_sha256": "b2aaf2b12785da859344acbbd4ec635bdf91219db92d3ed81cc22a36b4fd3b8a",
+  "actual_config_files": [
+    {
+      "path": "shared_overlap_sigma1_dv0125_v4_survival_20261027a_config.json",
+      "bytes": 340,
+      "sha256": "906514812e761d37ca5730ed85c1b7c01505c9d45830e91d394a92db6e69ecf6",
+      "git_blob_sha": "3f8a9f26766221de4b0f72baae3733ac54d5abed"
+    },
+    {
+      "path": "shared_overlap_sigma1_dv025_moment_20261027a_config.json",
+      "bytes": 348,
+      "sha256": "a4a976e54b78edfc776ab078453cd4108b4e5aefb864784c315b8f45c6e91b75",
+      "git_blob_sha": "24ff0850be19570fe0148227419dd4c3e63a4dfa"
+    }
+  ],
+  "static_source_review": {
+    "complete_modules_read": [
+      "shared_kernel_overlap_probe_20261027a.py",
+      "fibre_occupation_bellman_probe_20261027a.py"
+    ],
+    "external_dataset_inputs": [],
+    "numerical_inputs": "Only the explicitly recorded scalar run parameters; grids and initial masses are constructed with NumPy ranges and formulas. Both initial policies are lower, so their random-policy branch is unused.",
+    "original_npz_read_by_simulation": false,
+    "output_paths": "Separate recovery_20261028/reproduced directory only",
+    "time_dependence": "time.monotonic changes only the JSON wall_seconds field; it does not enter any numerical array",
+    "network_calls_in_modules": false
+  }
+}

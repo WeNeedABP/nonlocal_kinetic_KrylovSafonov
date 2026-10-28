@@ -1,0 +1,12 @@
+{
+  "started_utc": "2026-10-28T07:50:13.087433+00:00",
+  "ended_utc": "2026-10-28T07:50:15.762464+00:00",
+  "case": "plot",
+  "npz_opens": [
+    {
+      "path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_tail/shared_overlap_sigma1_dv025_survival_20261027a.npz",
+      "mode": "r",
+      "flags": 524288
+    }
+  ]
+}

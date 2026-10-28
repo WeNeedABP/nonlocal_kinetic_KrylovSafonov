@@ -1,0 +1,208 @@
+{
+  "tar_format": "PAX_FORMAT",
+  "tar_recordsize": 10240,
+  "compression": {
+    "format": "FORMAT_XZ",
+    "check": "CHECK_CRC64",
+    "preset": 6
+  },
+  "archive_bytes": 14975064,
+  "archive_sha256": "be15cbf0fc116cefcf40839127623e8840e8024d188246f52c58383dacdd57a2",
+  "members": [
+    {
+      "name": "shared_overlap_identical_start_check_20261027a.npz",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "size": 48818,
+      "mtime": 1793111016.0706484,
+      "uname": "root",
+      "gname": "root",
+      "devmajor": 0,
+      "devminor": 0,
+      "pax_headers": {
+        "mtime": "1793111016.0706484"
+      }
+    },
+    {
+      "name": "shared_overlap_sigma05_dv025_survival_20261027a.npz",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "size": 770817,
+      "mtime": 1793111106.7225373,
+      "uname": "root",
+      "gname": "root",
+      "devmajor": 0,
+      "devminor": 0,
+      "pax_headers": {
+        "mtime": "1793111106.7225373"
+      }
+    },
+    {
+      "name": "shared_overlap_sigma15_dv025_survival_20261027a.npz",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "size": 2549050,
+      "mtime": 1793111916.469593,
+      "uname": "root",
+      "gname": "root",
+      "devmajor": 0,
+      "devminor": 0,
+      "pax_headers": {
+        "mtime": "1793111916.469593"
+      }
+    },
+    {
+      "name": "shared_overlap_sigma1_dv0125_v4_survival_20261027a.npz",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "size": 3833936,
+      "mtime": 1793112736.1923044,
+      "uname": "root",
+      "gname": "root",
+      "devmajor": 0,
+      "devminor": 0,
+      "pax_headers": {
+        "mtime": "1793112736.1923044"
+      }
+    },
+    {
+      "name": "shared_overlap_sigma1_dv025_moment_20261027a.npz",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "size": 1142659,
+      "mtime": 1793111701.5873625,
+      "uname": "root",
+      "gname": "root",
+      "devmajor": 0,
+      "devminor": 0,
+      "pax_headers": {
+        "mtime": "1793111701.5873625"
+      }
+    },
+    {
+      "name": "shared_overlap_sigma1_dv025_random_20261027a.npz",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "size": 835536,
+      "mtime": 1793111386.6058817,
+      "uname": "root",
+      "gname": "root",
+      "devmajor": 0,
+      "devminor": 0,
+      "pax_headers": {
+        "mtime": "1793111386.6058817"
+      }
+    },
+    {
+      "name": "shared_overlap_sigma1_dv025_survival_20261027a.npz",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "size": 1447740,
+      "mtime": 1793111179.1632526,
+      "uname": "root",
+      "gname": "root",
+      "devmajor": 0,
+      "devminor": 0,
+      "pax_headers": {
+        "mtime": "1793111179.1632526"
+      }
+    },
+    {
+      "name": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "size": 1689193,
+      "mtime": 1793113103.8316443,
+      "uname": "root",
+      "gname": "root",
+      "devmajor": 0,
+      "devminor": 0,
+      "pax_headers": {
+        "mtime": "1793113103.8316443"
+      }
+    },
+    {
+      "name": "shared_overlap_sigma1_dv025_v4_survival_20261027a.npz",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "size": 471613,
+      "mtime": 1793111577.5372014,
+      "uname": "root",
+      "gname": "root",
+      "devmajor": 0,
+      "devminor": 0,
+      "pax_headers": {
+        "mtime": "1793111577.5372014"
+      }
+    },
+    {
+      "name": "shared_overlap_sigma1_dv05_check_20261027a.npz",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "size": 86795,
+      "mtime": 1793110969.916738,
+      "uname": "root",
+      "gname": "root",
+      "devmajor": 0,
+      "devminor": 0,
+      "pax_headers": {
+        "mtime": "1793110969.916738"
+      }
+    },
+    {
+      "name": "shared_overlap_sigma1_dv05_survival_20261027a.npz",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "size": 143713,
+      "mtime": 1793111020.3704531,
+      "uname": "root",
+      "gname": "root",
+      "devmajor": 0,
+      "devminor": 0,
+      "pax_headers": {
+        "mtime": "1793111020.3704531"
+      }
+    },
+    {
+      "name": "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "size": 1434156,
+      "mtime": 1793113070.8851323,
+      "uname": "root",
+      "gname": "root",
+      "devmajor": 0,
+      "devminor": 0,
+      "pax_headers": {
+        "mtime": "1793113070.8851323"
+      }
+    },
+    {
+      "name": "shared_kernel_overlap_diagnostic_20261027a.png",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "size": 809194,
+      "mtime": 1793114055.2402952,
+      "uname": "root",
+      "gname": "root",
+      "devmajor": 0,
+      "devminor": 0,
+      "pax_headers": {
+        "mtime": "1793114055.2402952"
+      }
+    }
+  ]
+}

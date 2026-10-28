@@ -1,0 +1,90 @@
+{
+  "scope": "Full deterministic reproduction of sigma1_dv025_v4_cfl05; validates middle parts0115\u20130123. Middle0114\u20130115 survival data are covered separately by reproduced_tail/plot_input. No uploads or retries.",
+  "commands": {
+    "v4_cfl05": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/reproduce_case.py",
+      "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/shared_overlap_sigma1_dv025_v4_cfl05_20261027a_config.json",
+      "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/shared_overlap_sigma1_dv025_v4_cfl05_20261027a.json"
+    ],
+    "verify": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/verify_middle.py"
+    ]
+  },
+  "shell_commands": {
+    "v4_cfl05": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python /workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/reproduce_case.py /workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/shared_overlap_sigma1_dv025_v4_cfl05_20261027a_config.json /workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/shared_overlap_sigma1_dv025_v4_cfl05_20261027a.json",
+    "verify": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python /workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/verify_middle.py"
+  },
+  "code": [
+    {
+      "path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/source/shared_kernel_overlap_probe_20261027a.py",
+      "bytes": 14017,
+      "sha256": "bac3aa1b163dbda1ed1bf8d662258c292bea8977622b0a9c96c126a3ecac196a",
+      "git_blob_sha": "60e6da317443973bf696cca6749ca4bfb6faec09"
+    },
+    {
+      "path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/source/fibre_occupation_bellman_probe_20261027a.py",
+      "bytes": 13804,
+      "sha256": "f6e0425d69f240325d6507861b20610a7d46a7a3095b91c2d8d9f85fb7cabfbc",
+      "git_blob_sha": "41cbd2db554b109bf15d49262ca371fd8c250297"
+    }
+  ],
+  "wrapper": {
+    "path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/reproduce_case.py",
+    "bytes": 2014,
+    "sha256": "230ef2ccd5c409dcae60b4a722a9992bbfbc1d2f3510282152a110be0c9bc7a2",
+    "git_blob_sha": "0a135af4f2c36cf0d44a1f35ea231b45257a4335"
+  },
+  "original_configuration_record": {
+    "path": "/workspace/scratch/a307264020d4/nonlocal_kinetic_KrylovSafonov/shared_overlap_sigma1_dv025_v4_cfl05_20261027a.json",
+    "bytes": 16927,
+    "sha256": "f1b2e0ac0c3087fe809b7f859ff37c3b926168e5566719d5c5562c4f1c6dba9f",
+    "git_blob_sha": "e12627c1af702643b68e3628aa185bacf2e10af4"
+  },
+  "original_npz_before": {
+    "path": "/workspace/scratch/a307264020d4/nonlocal_kinetic_KrylovSafonov/shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+    "bytes": 1689193,
+    "sha256": "845887dfed5bc3f4263e6d8123e81a52efbeb977b0d5913ea3b7409bfada71dd",
+    "git_blob_sha": "8262839c567e516db41e959b30982eb021619109"
+  },
+  "actual_config_file": {
+    "path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/shared_overlap_sigma1_dv025_v4_cfl05_20261027a_config.json",
+    "bytes": 338,
+    "sha256": "bac857f580827251235c19a2319015e51bb58a21002b44737a293d2af5fa2113",
+    "git_blob_sha": "38d6ae199e46be5188e83c397ed5fa2322cba2e6"
+  },
+  "config": {
+    "sigma": 1.0,
+    "lower": 0.25,
+    "upper": 2.0,
+    "dv": 0.25,
+    "vmax": 4.0,
+    "horizon": 1.0,
+    "tmin": 0.5,
+    "separation": 0.5,
+    "initial_inner": 1.0,
+    "initial_outer": 2.0,
+    "iterations": 15,
+    "initial_policy": "lower",
+    "seed": 271027,
+    "cfl": 0.5,
+    "small_jumps": "omit",
+    "survival_bonus": 2.0,
+    "save_policy": false
+  },
+  "original_wall_seconds": 101.19149238200043,
+  "runtime": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "numpy": "2.3.5",
+    "zlib": "1.3.2",
+    "platform": "Linux-6.18.55-x86_64-with-glibc2.39"
+  },
+  "inputs": "Only the recorded scalar configuration; source code constructs all grids and initial masses. Lower policy uses no random branch. Guard rejects all NPZ reads. Source files were previously fully reviewed; exact copies preserved here.",
+  "verification_source": {
+    "path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/verify_middle.py",
+    "bytes": 8206,
+    "sha256": "e879931cd7a754dfc71f29bb97996649b85736948daf2ae6dc4dc135bedcc034",
+    "git_blob_sha": "43b8d4401c5dedff32417d49110b72b3460f85f7"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "started_utc": "2026-10-28T07:51:14.206557+00:00",
+  "ended_utc": "2026-10-28T07:51:49.255898+00:00",
+  "elapsed_seconds": 35.04934328500076,
+  "success": true,
+  "npz_opens": [
+    {
+      "path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+      "mode": "w+",
+      "flags": 524866,
+      "writing": true
+    }
+  ],
+  "config_path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/shared_overlap_sigma1_dv025_v4_cfl05_20261027a_config.json",
+  "output_path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_middle/shared_overlap_sigma1_dv025_v4_cfl05_20261027a.json"
+}

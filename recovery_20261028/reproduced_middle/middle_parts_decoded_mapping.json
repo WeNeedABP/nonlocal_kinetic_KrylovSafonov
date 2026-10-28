@@ -1,0 +1,600 @@
+{
+  "method": "Incremental LZMA prefix-output attribution: output produced while feeding each exact compressed part; compression history spans earlier parts. All intervals are half-open.",
+  "compressed_interval": [
+    10260000,
+    11160000
+  ],
+  "decoded_interval": [
+    10463398,
+    11378766
+  ],
+  "parts": [
+    {
+      "part": 114,
+      "compressed_interval": [
+        10260000,
+        10350000
+      ],
+      "decoded_interval": [
+        10463398,
+        10558488
+      ],
+      "members": [
+        {
+          "tar_member": "shared_overlap_sigma1_dv025_survival_20261027a.npz",
+          "tar_data_interval": [
+            9192960,
+            10640700
+          ],
+          "decoded_payload_intersection": [
+            10463398,
+            10558488
+          ],
+          "npz_members": [
+            {
+              "name": "common_policy_packed.npy",
+              "local_header_interval": [
+                9902569,
+                9902643
+              ],
+              "compressed_data_interval": [
+                9902643,
+                10640110
+              ],
+              "data_intersection": [
+                10463398,
+                10558488
+              ],
+              "crc32": 740586987,
+              "compressed_bytes": 737467,
+              "uncompressed_bytes": 17419824
+            }
+          ],
+          "zip_directory_interval": [
+            10640110,
+            10640700
+          ]
+        }
+      ]
+    },
+    {
+      "part": 115,
+      "compressed_interval": [
+        10350000,
+        10440000
+      ],
+      "decoded_interval": [
+        10558488,
+        10658828
+      ],
+      "members": [
+        {
+          "tar_member": "shared_overlap_sigma1_dv025_survival_20261027a.npz",
+          "tar_data_interval": [
+            9192960,
+            10640700
+          ],
+          "decoded_payload_intersection": [
+            10558488,
+            10640700
+          ],
+          "npz_members": [
+            {
+              "name": "common_policy_packed.npy",
+              "local_header_interval": [
+                9902569,
+                9902643
+              ],
+              "compressed_data_interval": [
+                9902643,
+                10640110
+              ],
+              "data_intersection": [
+                10558488,
+                10640110
+              ],
+              "crc32": 740586987,
+              "compressed_bytes": 737467,
+              "uncompressed_bytes": 17419824
+            }
+          ],
+          "zip_directory_interval": [
+            10640110,
+            10640700
+          ]
+        },
+        {
+          "tar_member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+          "tar_data_interval": [
+            10642432,
+            12331625
+          ],
+          "decoded_payload_intersection": [
+            10642432,
+            10658828
+          ],
+          "npz_members": [
+            {
+              "name": "times.npy",
+              "local_header_interval": [
+                10642432,
+                10642491
+              ],
+              "compressed_data_interval": [
+                10642491,
+                10642707
+              ],
+              "data_intersection": [
+                10642491,
+                10642707
+              ],
+              "crc32": 2051498543,
+              "compressed_bytes": 216,
+              "uncompressed_bytes": 640
+            },
+            {
+              "name": "positions.npy",
+              "local_header_interval": [
+                10642707,
+                10642770
+              ],
+              "compressed_data_interval": [
+                10642770,
+                10645750
+              ],
+              "data_intersection": [
+                10642770,
+                10645750
+              ],
+              "crc32": 3906298096,
+              "compressed_bytes": 2980,
+              "uncompressed_bytes": 17592
+            },
+            {
+              "name": "velocities.npy",
+              "local_header_interval": [
+                10645750,
+                10645814
+              ],
+              "compressed_data_interval": [
+                10645814,
+                10645974
+              ],
+              "data_intersection": [
+                10645814,
+                10645974
+              ],
+              "crc32": 1233784174,
+              "compressed_bytes": 160,
+              "uncompressed_bytes": 392
+            },
+            {
+              "name": "initial_velocity_weights.npy",
+              "local_header_interval": [
+                10645974,
+                10646052
+              ],
+              "compressed_data_interval": [
+                10646052,
+                10646138
+              ],
+              "data_intersection": [
+                10646052,
+                10646138
+              ],
+              "crc32": 3785048367,
+              "compressed_bytes": 86,
+              "uncompressed_bytes": 392
+            },
+            {
+              "name": "projected.npy",
+              "local_header_interval": [
+                10646138,
+                10646201
+              ],
+              "compressed_data_interval": [
+                10646201,
+                11635753
+              ],
+              "data_intersection": [
+                10646201,
+                10658828
+              ],
+              "crc32": 2968878701,
+              "compressed_bytes": 989552,
+              "uncompressed_bytes": 2235520
+            }
+          ],
+          "zip_directory_interval": [
+            12331105,
+            12331625
+          ]
+        }
+      ]
+    },
+    {
+      "part": 116,
+      "compressed_interval": [
+        10440000,
+        10530000
+      ],
+      "decoded_interval": [
+        10658828,
+        10748796
+      ],
+      "members": [
+        {
+          "tar_member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+          "tar_data_interval": [
+            10642432,
+            12331625
+          ],
+          "decoded_payload_intersection": [
+            10658828,
+            10748796
+          ],
+          "npz_members": [
+            {
+              "name": "projected.npy",
+              "local_header_interval": [
+                10646138,
+                10646201
+              ],
+              "compressed_data_interval": [
+                10646201,
+                11635753
+              ],
+              "data_intersection": [
+                10658828,
+                10748796
+              ],
+              "crc32": 2968878701,
+              "compressed_bytes": 989552,
+              "uncompressed_bytes": 2235520
+            }
+          ],
+          "zip_directory_interval": [
+            12331105,
+            12331625
+          ]
+        }
+      ]
+    },
+    {
+      "part": 117,
+      "compressed_interval": [
+        10530000,
+        10620000
+      ],
+      "decoded_interval": [
+        10748796,
+        10838793
+      ],
+      "members": [
+        {
+          "tar_member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+          "tar_data_interval": [
+            10642432,
+            12331625
+          ],
+          "decoded_payload_intersection": [
+            10748796,
+            10838793
+          ],
+          "npz_members": [
+            {
+              "name": "projected.npy",
+              "local_header_interval": [
+                10646138,
+                10646201
+              ],
+              "compressed_data_interval": [
+                10646201,
+                11635753
+              ],
+              "data_intersection": [
+                10748796,
+                10838793
+              ],
+              "crc32": 2968878701,
+              "compressed_bytes": 989552,
+              "uncompressed_bytes": 2235520
+            }
+          ],
+          "zip_directory_interval": [
+            12331105,
+            12331625
+          ]
+        }
+      ]
+    },
+    {
+      "part": 118,
+      "compressed_interval": [
+        10620000,
+        10710000
+      ],
+      "decoded_interval": [
+        10838793,
+        10928787
+      ],
+      "members": [
+        {
+          "tar_member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+          "tar_data_interval": [
+            10642432,
+            12331625
+          ],
+          "decoded_payload_intersection": [
+            10838793,
+            10928787
+          ],
+          "npz_members": [
+            {
+              "name": "projected.npy",
+              "local_header_interval": [
+                10646138,
+                10646201
+              ],
+              "compressed_data_interval": [
+                10646201,
+                11635753
+              ],
+              "data_intersection": [
+                10838793,
+                10928787
+              ],
+              "crc32": 2968878701,
+              "compressed_bytes": 989552,
+              "uncompressed_bytes": 2235520
+            }
+          ],
+          "zip_directory_interval": [
+            12331105,
+            12331625
+          ]
+        }
+      ]
+    },
+    {
+      "part": 119,
+      "compressed_interval": [
+        10710000,
+        10800000
+      ],
+      "decoded_interval": [
+        10928787,
+        11018784
+      ],
+      "members": [
+        {
+          "tar_member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+          "tar_data_interval": [
+            10642432,
+            12331625
+          ],
+          "decoded_payload_intersection": [
+            10928787,
+            11018784
+          ],
+          "npz_members": [
+            {
+              "name": "projected.npy",
+              "local_header_interval": [
+                10646138,
+                10646201
+              ],
+              "compressed_data_interval": [
+                10646201,
+                11635753
+              ],
+              "data_intersection": [
+                10928787,
+                11018784
+              ],
+              "crc32": 2968878701,
+              "compressed_bytes": 989552,
+              "uncompressed_bytes": 2235520
+            }
+          ],
+          "zip_directory_interval": [
+            12331105,
+            12331625
+          ]
+        }
+      ]
+    },
+    {
+      "part": 120,
+      "compressed_interval": [
+        10800000,
+        10890000
+      ],
+      "decoded_interval": [
+        11018784,
+        11108778
+      ],
+      "members": [
+        {
+          "tar_member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+          "tar_data_interval": [
+            10642432,
+            12331625
+          ],
+          "decoded_payload_intersection": [
+            11018784,
+            11108778
+          ],
+          "npz_members": [
+            {
+              "name": "projected.npy",
+              "local_header_interval": [
+                10646138,
+                10646201
+              ],
+              "compressed_data_interval": [
+                10646201,
+                11635753
+              ],
+              "data_intersection": [
+                11018784,
+                11108778
+              ],
+              "crc32": 2968878701,
+              "compressed_bytes": 989552,
+              "uncompressed_bytes": 2235520
+            }
+          ],
+          "zip_directory_interval": [
+            12331105,
+            12331625
+          ]
+        }
+      ]
+    },
+    {
+      "part": 121,
+      "compressed_interval": [
+        10890000,
+        10980000
+      ],
+      "decoded_interval": [
+        11108778,
+        11198775
+      ],
+      "members": [
+        {
+          "tar_member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+          "tar_data_interval": [
+            10642432,
+            12331625
+          ],
+          "decoded_payload_intersection": [
+            11108778,
+            11198775
+          ],
+          "npz_members": [
+            {
+              "name": "projected.npy",
+              "local_header_interval": [
+                10646138,
+                10646201
+              ],
+              "compressed_data_interval": [
+                10646201,
+                11635753
+              ],
+              "data_intersection": [
+                11108778,
+                11198775
+              ],
+              "crc32": 2968878701,
+              "compressed_bytes": 989552,
+              "uncompressed_bytes": 2235520
+            }
+          ],
+          "zip_directory_interval": [
+            12331105,
+            12331625
+          ]
+        }
+      ]
+    },
+    {
+      "part": 122,
+      "compressed_interval": [
+        10980000,
+        11070000
+      ],
+      "decoded_interval": [
+        11198775,
+        11288772
+      ],
+      "members": [
+        {
+          "tar_member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+          "tar_data_interval": [
+            10642432,
+            12331625
+          ],
+          "decoded_payload_intersection": [
+            11198775,
+            11288772
+          ],
+          "npz_members": [
+            {
+              "name": "projected.npy",
+              "local_header_interval": [
+                10646138,
+                10646201
+              ],
+              "compressed_data_interval": [
+                10646201,
+                11635753
+              ],
+              "data_intersection": [
+                11198775,
+                11288772
+              ],
+              "crc32": 2968878701,
+              "compressed_bytes": 989552,
+              "uncompressed_bytes": 2235520
+            }
+          ],
+          "zip_directory_interval": [
+            12331105,
+            12331625
+          ]
+        }
+      ]
+    },
+    {
+      "part": 123,
+      "compressed_interval": [
+        11070000,
+        11160000
+      ],
+      "decoded_interval": [
+        11288772,
+        11378766
+      ],
+      "members": [
+        {
+          "tar_member": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+          "tar_data_interval": [
+            10642432,
+            12331625
+          ],
+          "decoded_payload_intersection": [
+            11288772,
+            11378766
+          ],
+          "npz_members": [
+            {
+              "name": "projected.npy",
+              "local_header_interval": [
+                10646138,
+                10646201
+              ],
+              "compressed_data_interval": [
+                10646201,
+                11635753
+              ],
+              "data_intersection": [
+                11288772,
+                11378766
+              ],
+              "crc32": 2968878701,
+              "compressed_bytes": 989552,
+              "uncompressed_bytes": 2235520
+            }
+          ],
+          "zip_directory_interval": [
+            12331105,
+            12331625
+          ]
+        }
+      ]
+    }
+  ]
+}

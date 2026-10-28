@@ -1,0 +1,507 @@
+{
+  "scope": "Materially new targeted synthetic regeneration for rejected archive parts0078/0079. Full moment simulation; fine baseline forward sweep only. Fine optimized final projected/cemetery arrays were not rerun and are outside the rejected decoded payload interval.",
+  "moment": {
+    "all_arrays_compared": 8,
+    "arrays": [
+      {
+        "key": "times",
+        "original_shape": [
+          43
+        ],
+        "reproduced_shape": [
+          43
+        ],
+        "original_dtype": "float64",
+        "reproduced_dtype": "float64",
+        "array_values_equal": true,
+        "array_bytes_equal": true,
+        "original_array_sha256": "934ce718bc86daa088494c1474612f535ae6522267740a3d63747d34e9d9dacc",
+        "reproduced_array_sha256": "934ce718bc86daa088494c1474612f535ae6522267740a3d63747d34e9d9dacc",
+        "maximum_absolute_difference": 0.0,
+        "npy_member_bytes_equal": true,
+        "npy_member_sha256": "7d66739aea96733f5f714a7a5f829e5c653e0297188604dcc2e28ede10b8e436",
+        "zip_compressed_payload_bytes_equal": true,
+        "zip_compressed_payload_sha256": "e3a831eebc86ccfc2a1c479fd6b6bf9b87a6b8e196814c9a07bc1fc0a042c154",
+        "zip_compressed_payload_bytes": 279
+      },
+      {
+        "key": "positions",
+        "original_shape": [
+          2157
+        ],
+        "reproduced_shape": [
+          2157
+        ],
+        "original_dtype": "float64",
+        "reproduced_dtype": "float64",
+        "array_values_equal": true,
+        "array_bytes_equal": true,
+        "original_array_sha256": "fa98b9a370bee362d81d9b63513473eea0f833b0b4fbf0eb719d4b564930a9b7",
+        "reproduced_array_sha256": "fa98b9a370bee362d81d9b63513473eea0f833b0b4fbf0eb719d4b564930a9b7",
+        "maximum_absolute_difference": 0.0,
+        "npy_member_bytes_equal": true,
+        "npy_member_sha256": "566502d2da6584fea3cf984410cf9cb0b21fc44b1f1e339de05553130a593819",
+        "zip_compressed_payload_bytes_equal": true,
+        "zip_compressed_payload_sha256": "5b9015b8ac324140d66e821ded4d142a4b293cf4a91455d9d531b27009df6d29",
+        "zip_compressed_payload_bytes": 4954
+      },
+      {
+        "key": "velocities",
+        "original_shape": [
+          49
+        ],
+        "reproduced_shape": [
+          49
+        ],
+        "original_dtype": "float64",
+        "reproduced_dtype": "float64",
+        "array_values_equal": true,
+        "array_bytes_equal": true,
+        "original_array_sha256": "61ea854779d5700c36d3fb064f0cfa8f202452af52548a12a8d3867d5b4391c8",
+        "reproduced_array_sha256": "61ea854779d5700c36d3fb064f0cfa8f202452af52548a12a8d3867d5b4391c8",
+        "maximum_absolute_difference": 0.0,
+        "npy_member_bytes_equal": true,
+        "npy_member_sha256": "0807342c90e8281c93f2fa120963a2a1144067f2e418140e4b083f7e538ed485",
+        "zip_compressed_payload_bytes_equal": true,
+        "zip_compressed_payload_sha256": "75abe4a7c3c6fe65f93963d9ce7cf0556db9b4e9efe78106a4983a5f422ff588",
+        "zip_compressed_payload_bytes": 185
+      },
+      {
+        "key": "initial_velocity_weights",
+        "original_shape": [
+          49
+        ],
+        "reproduced_shape": [
+          49
+        ],
+        "original_dtype": "float64",
+        "reproduced_dtype": "float64",
+        "array_values_equal": true,
+        "array_bytes_equal": true,
+        "original_array_sha256": "71dd75590c432e1e72fc15af0f9b2c61b9fd769fb20ed01979351ecc3f700fec",
+        "reproduced_array_sha256": "71dd75590c432e1e72fc15af0f9b2c61b9fd769fb20ed01979351ecc3f700fec",
+        "maximum_absolute_difference": 0.0,
+        "npy_member_bytes_equal": true,
+        "npy_member_sha256": "56e8d813d4c4a7c9557be56fcafaf7a6acc637898c9efe893eeddb55df9430db",
+        "zip_compressed_payload_bytes_equal": true,
+        "zip_compressed_payload_sha256": "8fc38689a16283dfc3fdb47eb5aa18f16f1d4ec84cabb53202a8bf44037a7164",
+        "zip_compressed_payload_bytes": 86
+      },
+      {
+        "key": "projected",
+        "original_shape": [
+          2,
+          43,
+          2157
+        ],
+        "reproduced_shape": [
+          2,
+          43,
+          2157
+        ],
+        "original_dtype": "float64",
+        "reproduced_dtype": "float64",
+        "array_values_equal": true,
+        "array_bytes_equal": true,
+        "original_array_sha256": "58df7c1f42893169e9ad9e0f23c5d057ea1f037fbc02d36ea77cf8acb1ae04ca",
+        "reproduced_array_sha256": "58df7c1f42893169e9ad9e0f23c5d057ea1f037fbc02d36ea77cf8acb1ae04ca",
+        "maximum_absolute_difference": 0.0,
+        "npy_member_bytes_equal": true,
+        "npy_member_sha256": "408f009a3a0504e004276bfb5ff189fc952c9803f642aa7e14bcf6f0634945b2",
+        "zip_compressed_payload_bytes_equal": true,
+        "zip_compressed_payload_sha256": "2db1a3f5cb23dbf8b1af6664658eafac401ce7c90014d12ee8438458390e67de",
+        "zip_compressed_payload_bytes": 667777
+      },
+      {
+        "key": "cemetery",
+        "original_shape": [
+          2,
+          43
+        ],
+        "reproduced_shape": [
+          2,
+          43
+        ],
+        "original_dtype": "float64",
+        "reproduced_dtype": "float64",
+        "array_values_equal": true,
+        "array_bytes_equal": true,
+        "original_array_sha256": "ea10ffb364248dc65cbaf980e3a7a96e7101586134b18902350c3b265a4a590b",
+        "reproduced_array_sha256": "ea10ffb364248dc65cbaf980e3a7a96e7101586134b18902350c3b265a4a590b",
+        "maximum_absolute_difference": 0.0,
+        "npy_member_bytes_equal": true,
+        "npy_member_sha256": "56aab6063f485fa47104f09126e155cdfb65f1c75f0ad5dc03c452f172953890",
+        "zip_compressed_payload_bytes_equal": true,
+        "zip_compressed_payload_sha256": "917331ad9cdd3f6251cd578257bac4ca024590ec4ba239f7ca9ffb66ae8a8538",
+        "zip_compressed_payload_bytes": 751
+      },
+      {
+        "key": "initial_projected",
+        "original_shape": [
+          2,
+          43,
+          2157
+        ],
+        "reproduced_shape": [
+          2,
+          43,
+          2157
+        ],
+        "original_dtype": "float64",
+        "reproduced_dtype": "float64",
+        "array_values_equal": true,
+        "array_bytes_equal": true,
+        "original_array_sha256": "1480cae48d09242d6f582853f592ff7a874425e810c14c204e659140f90b5e4f",
+        "reproduced_array_sha256": "1480cae48d09242d6f582853f592ff7a874425e810c14c204e659140f90b5e4f",
+        "maximum_absolute_difference": 0.0,
+        "npy_member_bytes_equal": true,
+        "npy_member_sha256": "0042be6bea9f42fab00e810e6623d8a7850ac6771734cf43bdd9f5bde58b14e7",
+        "zip_compressed_payload_bytes_equal": true,
+        "zip_compressed_payload_sha256": "ce7bdee1e08ba8a99284b42cbb036de1ba407120b5e0b5b6182860e9b525d034",
+        "zip_compressed_payload_bytes": 467076
+      },
+      {
+        "key": "initial_cemetery",
+        "original_shape": [
+          2,
+          43
+        ],
+        "reproduced_shape": [
+          2,
+          43
+        ],
+        "original_dtype": "float64",
+        "reproduced_dtype": "float64",
+        "array_values_equal": true,
+        "array_bytes_equal": true,
+        "original_array_sha256": "9ae98c30de45e0fb3a4d3afaefae56594581b3424d4e1aa8bb350e19c571aa1e",
+        "reproduced_array_sha256": "9ae98c30de45e0fb3a4d3afaefae56594581b3424d4e1aa8bb350e19c571aa1e",
+        "maximum_absolute_difference": 0.0,
+        "npy_member_bytes_equal": true,
+        "npy_member_sha256": "ce511d68338de2aa05a97465cf88d41b408be33aad63dfa3350c32fa6e24fa48",
+        "zip_compressed_payload_bytes_equal": true,
+        "zip_compressed_payload_sha256": "44ffb6fa85f45468c9cfaa44eaedf772e25a979c11b07cf7e7187423a7f1a126",
+        "zip_compressed_payload_bytes": 501
+      }
+    ],
+    "full_npz_bytes_equal": true,
+    "npz_bytes": 1142659,
+    "original_npz_sha256": "73e30cde0c8e5923cab2a6eb2d512e406f6c16605e7d74ed77233e44fbf7f120",
+    "reproduced_npz_sha256": "73e30cde0c8e5923cab2a6eb2d512e406f6c16605e7d74ed77233e44fbf7f120",
+    "original_git_blob_sha": "8289fd4bf838a2a1de1c176f561fc729acc46d95",
+    "reproduced_git_blob_sha": "8289fd4bf838a2a1de1c176f561fc729acc46d95",
+    "json_equal_except_wall_seconds": true,
+    "original_wall_seconds": 206.95635342699825,
+    "reproduced_wall_seconds": 55.96985825899992
+  },
+  "fine_baseline": {
+    "arrays_compared": 6,
+    "arrays": [
+      {
+        "key": "times",
+        "original_shape": [
+          68
+        ],
+        "reproduced_shape": [
+          68
+        ],
+        "original_dtype": "float64",
+        "reproduced_dtype": "float64",
+        "array_values_equal": true,
+        "array_bytes_equal": true,
+        "original_array_sha256": "44562d1a80b5654a22aeb01ae089fcc58a9548a4e42ab68a1dc1f7d64dd16d58",
+        "reproduced_array_sha256": "44562d1a80b5654a22aeb01ae089fcc58a9548a4e42ab68a1dc1f7d64dd16d58",
+        "maximum_absolute_difference": 0.0,
+        "npy_member_bytes_equal": true,
+        "npy_member_sha256": "ef698a3678ce67577a2a0f49f6aa0e799a993db948490a247bab0d4e71ac0483",
+        "zip_compressed_payload_bytes_equal": true,
+        "zip_compressed_payload_sha256": "c2d7517dce27c67f4730bc03cf4d22a00eadca2212a7270110aac4c720321f6b",
+        "zip_compressed_payload_bytes": 304
+      },
+      {
+        "key": "positions",
+        "original_shape": [
+          4631
+        ],
+        "reproduced_shape": [
+          4631
+        ],
+        "original_dtype": "float64",
+        "reproduced_dtype": "float64",
+        "array_values_equal": true,
+        "array_bytes_equal": true,
+        "original_array_sha256": "e8524fc8437078fc42d673742fdd70b755ceac34dffeb7d41568ab457b2e004e",
+        "reproduced_array_sha256": "e8524fc8437078fc42d673742fdd70b755ceac34dffeb7d41568ab457b2e004e",
+        "maximum_absolute_difference": 0.0,
+        "npy_member_bytes_equal": true,
+        "npy_member_sha256": "1d89d1f897a092ee7d15707b4a65ce2bb3b741f031870f206075bf77851c7a97",
+        "zip_compressed_payload_bytes_equal": true,
+        "zip_compressed_payload_sha256": "68adce4cd4c3fa2b019fc033465a69a4ae8ccca7f8d52502018795e85f0d7b98",
+        "zip_compressed_payload_bytes": 10260
+      },
+      {
+        "key": "velocities",
+        "original_shape": [
+          65
+        ],
+        "reproduced_shape": [
+          65
+        ],
+        "original_dtype": "float64",
+        "reproduced_dtype": "float64",
+        "array_values_equal": true,
+        "array_bytes_equal": true,
+        "original_array_sha256": "97bf0e6b0ae418f88c5cecd2aeb91197e7792208d1cf097de8848b4c0a85e104",
+        "reproduced_array_sha256": "97bf0e6b0ae418f88c5cecd2aeb91197e7792208d1cf097de8848b4c0a85e104",
+        "maximum_absolute_difference": 0.0,
+        "npy_member_bytes_equal": true,
+        "npy_member_sha256": "277f618843fcdb77a569cdbcc769344189a993b1f126c9b4fa0f0b0d5ef8ccd5",
+        "zip_compressed_payload_bytes_equal": true,
+        "zip_compressed_payload_sha256": "6c0718ab628c6a8526398335080a951e6d4679e89fe57e587f91afd6da316b51",
+        "zip_compressed_payload_bytes": 206
+      },
+      {
+        "key": "initial_velocity_weights",
+        "original_shape": [
+          65
+        ],
+        "reproduced_shape": [
+          65
+        ],
+        "original_dtype": "float64",
+        "reproduced_dtype": "float64",
+        "array_values_equal": true,
+        "array_bytes_equal": true,
+        "original_array_sha256": "46c9993afbc7c7497e676727700dadbfcdbfc7c8ae418f9e346b1938a037d055",
+        "reproduced_array_sha256": "46c9993afbc7c7497e676727700dadbfcdbfc7c8ae418f9e346b1938a037d055",
+        "maximum_absolute_difference": 0.0,
+        "npy_member_bytes_equal": true,
+        "npy_member_sha256": "fc26327cd70e1536e6bc729c2a756da898dd5338575ee18a9275ffbfcf1f50b6",
+        "zip_compressed_payload_bytes_equal": true,
+        "zip_compressed_payload_sha256": "49ca4024bee48f37c1df353a33e3c3ae35043e9f79ad0812f7dfb812c54b6ab7",
+        "zip_compressed_payload_bytes": 88
+      },
+      {
+        "key": "initial_projected",
+        "original_shape": [
+          2,
+          68,
+          4631
+        ],
+        "reproduced_shape": [
+          2,
+          68,
+          4631
+        ],
+        "original_dtype": "float64",
+        "reproduced_dtype": "float64",
+        "array_values_equal": true,
+        "array_bytes_equal": true,
+        "original_array_sha256": "62797112ef759941b445d99a1d4b446d9e855c155bb951d03d524ab9ef1ea7a9",
+        "reproduced_array_sha256": "62797112ef759941b445d99a1d4b446d9e855c155bb951d03d524ab9ef1ea7a9",
+        "maximum_absolute_difference": 0.0,
+        "npy_member_bytes_equal": true,
+        "npy_member_sha256": "e35670f4e651b6faa8b051b6e6b835c2071bdf6119fee25609115e01de444b14",
+        "zip_compressed_payload_bytes_equal": true,
+        "zip_compressed_payload_sha256": "19fc7723c37351d4779be7c12b10f7b6e76524265785e1f4ce2777444d931860",
+        "zip_compressed_payload_bytes": 1585983
+      },
+      {
+        "key": "initial_cemetery",
+        "original_shape": [
+          2,
+          68
+        ],
+        "reproduced_shape": [
+          2,
+          68
+        ],
+        "original_dtype": "float64",
+        "reproduced_dtype": "float64",
+        "array_values_equal": true,
+        "array_bytes_equal": true,
+        "original_array_sha256": "14a2cf1b4e4eb314797b3afd59b8d245cd4d79ac07fa3d3e391e6ce55d867552",
+        "reproduced_array_sha256": "14a2cf1b4e4eb314797b3afd59b8d245cd4d79ac07fa3d3e391e6ce55d867552",
+        "maximum_absolute_difference": 0.0,
+        "npy_member_bytes_equal": true,
+        "npy_member_sha256": "02ce0bd935b7c1238c2c1dba85d27149910ba7e10c72f3cea1b99927b8ecb19a",
+        "zip_compressed_payload_bytes_equal": true,
+        "zip_compressed_payload_sha256": "3ee6790349cea0c3f54a5633827ec2d03f187113eb0e5102eaf2d76ff1a93dde",
+        "zip_compressed_payload_bytes": 725
+      }
+    ],
+    "entire_original_fine_npz_reproduced": false,
+    "zip_directory_metadata": [
+      {
+        "filename": "times.npy",
+        "compression": 8,
+        "date_time": [
+          1980,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "crc32": 3110697698,
+        "compressed_size": 304,
+        "uncompressed_size": 672,
+        "local_header_offset": 0,
+        "extra_bytes": 0,
+        "comment_bytes": 0,
+        "flag_bits": 0,
+        "external_attributes": 25165824
+      },
+      {
+        "filename": "positions.npy",
+        "compression": 8,
+        "date_time": [
+          1980,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "crc32": 2725311047,
+        "compressed_size": 10260,
+        "uncompressed_size": 37176,
+        "local_header_offset": 363,
+        "extra_bytes": 0,
+        "comment_bytes": 0,
+        "flag_bits": 0,
+        "external_attributes": 25165824
+      },
+      {
+        "filename": "velocities.npy",
+        "compression": 8,
+        "date_time": [
+          1980,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "crc32": 1807158314,
+        "compressed_size": 206,
+        "uncompressed_size": 648,
+        "local_header_offset": 10686,
+        "extra_bytes": 0,
+        "comment_bytes": 0,
+        "flag_bits": 0,
+        "external_attributes": 25165824
+      },
+      {
+        "filename": "initial_velocity_weights.npy",
+        "compression": 8,
+        "date_time": [
+          1980,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "crc32": 3295594071,
+        "compressed_size": 88,
+        "uncompressed_size": 648,
+        "local_header_offset": 10956,
+        "extra_bytes": 0,
+        "comment_bytes": 0,
+        "flag_bits": 0,
+        "external_attributes": 25165824
+      },
+      {
+        "filename": "projected.npy",
+        "compression": 8,
+        "date_time": [
+          1980,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "crc32": 3824626553,
+        "compressed_size": 2234182,
+        "uncompressed_size": 5038656,
+        "local_header_offset": 11122,
+        "extra_bytes": 0,
+        "comment_bytes": 0,
+        "flag_bits": 0,
+        "external_attributes": 25165824
+      },
+      {
+        "filename": "cemetery.npy",
+        "compression": 8,
+        "date_time": [
+          1980,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "crc32": 1089247978,
+        "compressed_size": 1138,
+        "uncompressed_size": 1216,
+        "local_header_offset": 2245367,
+        "extra_bytes": 0,
+        "comment_bytes": 0,
+        "flag_bits": 0,
+        "external_attributes": 25165824
+      },
+      {
+        "filename": "initial_projected.npy",
+        "compression": 8,
+        "date_time": [
+          1980,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "crc32": 1493469765,
+        "compressed_size": 1585983,
+        "uncompressed_size": 5038656,
+        "local_header_offset": 2246567,
+        "extra_bytes": 0,
+        "comment_bytes": 0,
+        "flag_bits": 0,
+        "external_attributes": 25165824
+      },
+      {
+        "filename": "initial_cemetery.npy",
+        "compression": 8,
+        "date_time": [
+          1980,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "crc32": 1652226510,
+        "compressed_size": 725,
+        "uncompressed_size": 1216,
+        "local_header_offset": 3832621,
+        "extra_bytes": 0,
+        "comment_bytes": 0,
+        "flag_bits": 0,
+        "external_attributes": 25165824
+      }
+    ],
+    "archive_comment_bytes": 0
+  },
+  "metadata": "reproduction_inputs_and_commands.json",
+  "mapping": "rejected_parts_decoded_mapping.json",
+  "execution_logs": [
+    "moment_execution.json",
+    "fine_baseline_execution.json",
+    "moment_reproduction.log",
+    "fine_baseline_reproduction.log"
+  ],
+  "no_upload_retry": true
+}

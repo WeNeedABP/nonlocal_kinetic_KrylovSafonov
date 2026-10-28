@@ -1,0 +1,17 @@
+{
+  "gamma32": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_tail/isolated_run.py",
+    "gamma32"
+  ],
+  "plot_input": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_tail/isolated_run.py",
+    "plot_input"
+  ],
+  "plot": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_tail/isolated_run.py",
+    "plot"
+  ]
+}

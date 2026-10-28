@@ -1,0 +1,19 @@
+{
+  "sigma": 1.0,
+  "lower": 0.25,
+  "upper": 2.0,
+  "dv": 0.25,
+  "vmax": 4.0,
+  "horizon": 1.0,
+  "tmin": 0.5,
+  "separation": 0.5,
+  "initial_inner": 1.0,
+  "initial_outer": 2.0,
+  "iterations": 15,
+  "initial_policy": "lower",
+  "seed": 271027,
+  "cfl": 0.5,
+  "small_jumps": "omit",
+  "survival_bonus": 2.0,
+  "save_policy": false
+}

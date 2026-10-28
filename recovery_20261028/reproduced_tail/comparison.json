@@ -1,0 +1,416 @@
+{
+  "scope": "Fresh synthetic simulations from exact copied source and JSON configurations, then unchanged plot script using freshly generated arrays. Original NPZ/PNG files read only after execution for comparison. No upload or retry.",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "platform": "Linux-6.18.55-x86_64-with-glibc2.39"
+  },
+  "simulations": [
+    {
+      "path": "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+      "bytes": 1434156,
+      "whole_file_bytes_equal": true,
+      "original_sha256": "dcab6b4954fee8af38dd91119a18bca89d43130421cf5703e388809a2f38f9ae",
+      "reproduced_sha256": "dcab6b4954fee8af38dd91119a18bca89d43130421cf5703e388809a2f38f9ae",
+      "original_git_blob_sha": "9dc92c30dbdb2e79dd9eb3211ad0aab866138e5f",
+      "reproduced_git_blob_sha": "9dc92c30dbdb2e79dd9eb3211ad0aab866138e5f",
+      "arrays": [
+        {
+          "name": "times",
+          "dtype": "float64",
+          "shape": [
+            68
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "44562d1a80b5654a22aeb01ae089fcc58a9548a4e42ab68a1dc1f7d64dd16d58"
+        },
+        {
+          "name": "positions",
+          "dtype": "float64",
+          "shape": [
+            1707
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "ec920e67778c35daef8c50b543a2fa641511c12728fd0302abd6b10fb48bdf79"
+        },
+        {
+          "name": "velocities",
+          "dtype": "float64",
+          "shape": [
+            25
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "a33d871423f58f84e613b12bcc43e93f88c4fd5da42da114710df46a2f519d81"
+        },
+        {
+          "name": "initial_velocity_weights",
+          "dtype": "float64",
+          "shape": [
+            25
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "ea613973781905bb132f98511c0128682bf0ba847e4480027133b1167e35ab95"
+        },
+        {
+          "name": "projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            68,
+            1707
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "b778989ec2e16b2cf3783bb6a0a43b5d8c466d0dcefb65d87ef19e983d7fd355"
+        },
+        {
+          "name": "cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            68
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "d2ad169272d77cf30d6ffac914cd432e3336c3b0a5c79f5998c757f8b46538a4"
+        },
+        {
+          "name": "initial_projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            68,
+            1707
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "feab16729a72a98f5abc565b46f54a3e81e9fed30bbcebe42c809ff021891c92"
+        },
+        {
+          "name": "initial_cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            68
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "938c39d5ca62563f9b7bb734b42b8df69b9a4271ea3c7d24361ba86e0cc4ae48"
+        }
+      ],
+      "zip_members": [
+        {
+          "member": "times.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "b9697ae2",
+          "reproduced_crc32": "b9697ae2"
+        },
+        {
+          "member": "positions.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "edf3555f",
+          "reproduced_crc32": "edf3555f"
+        },
+        {
+          "member": "velocities.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "43b2d414",
+          "reproduced_crc32": "43b2d414"
+        },
+        {
+          "member": "initial_velocity_weights.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "95b3f6ce",
+          "reproduced_crc32": "95b3f6ce"
+        },
+        {
+          "member": "projected.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "704a3c3d",
+          "reproduced_crc32": "704a3c3d"
+        },
+        {
+          "member": "cemetery.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "bce80a41",
+          "reproduced_crc32": "bce80a41"
+        },
+        {
+          "member": "initial_projected.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "890d63ba",
+          "reproduced_crc32": "890d63ba"
+        },
+        {
+          "member": "initial_cemetery.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "98d491df",
+          "reproduced_crc32": "98d491df"
+        }
+      ],
+      "all_json_except_wall_seconds_equal": true,
+      "original_wall_seconds": 68.2128975730011,
+      "reproduced_wall_seconds": 25.497572498999943
+    },
+    {
+      "path": "shared_overlap_sigma1_dv025_survival_20261027a.npz",
+      "bytes": 1447740,
+      "whole_file_bytes_equal": true,
+      "original_sha256": "7d76aa196e70bc077d1c9201b7eb223ccf2446d39af2691fbc2cb5c7c6b710cb",
+      "reproduced_sha256": "7d76aa196e70bc077d1c9201b7eb223ccf2446d39af2691fbc2cb5c7c6b710cb",
+      "original_git_blob_sha": "97c15a6e4257c2c11b7ce5db1d3063454bff348e",
+      "reproduced_git_blob_sha": "97c15a6e4257c2c11b7ce5db1d3063454bff348e",
+      "arrays": [
+        {
+          "name": "times",
+          "dtype": "float64",
+          "shape": [
+            34
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "25304ea3f59c1b885debae6699f7e441981e95b275458ba87e3ef3bed3b6fdfb"
+        },
+        {
+          "name": "positions",
+          "dtype": "float64",
+          "shape": [
+            1707
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "ec920e67778c35daef8c50b543a2fa641511c12728fd0302abd6b10fb48bdf79"
+        },
+        {
+          "name": "velocities",
+          "dtype": "float64",
+          "shape": [
+            49
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "61ea854779d5700c36d3fb064f0cfa8f202452af52548a12a8d3867d5b4391c8"
+        },
+        {
+          "name": "initial_velocity_weights",
+          "dtype": "float64",
+          "shape": [
+            49
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "71dd75590c432e1e72fc15af0f9b2c61b9fd769fb20ed01979351ecc3f700fec"
+        },
+        {
+          "name": "projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34,
+            1707
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "7ae830e9c18ec997cd3824b14dfd7f631eb1c17b03a9b5eee90424072b03c956"
+        },
+        {
+          "name": "cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "dfaf327f9870cfcbaf5f04fd1652196cf20860c9ba95127a5210dc044792de3b"
+        },
+        {
+          "name": "initial_projected",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34,
+            1707
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "63ae0f88d6382b0e847de21f604bcfe5ffa4c09f78076692f933432dc939f73f"
+        },
+        {
+          "name": "initial_cemetery",
+          "dtype": "float64",
+          "shape": [
+            2,
+            34
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "0061cfdf153f0f64453f869dcd114f39f66af8625ff40c9799b0ce5910747584"
+        },
+        {
+          "name": "common_policy_packed",
+          "dtype": "uint8",
+          "shape": [
+            34,
+            49,
+            10456
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "raw_sha256": "dc6e3de4806d24f4e9f8f0da8f2299340ab165cda954013f8f5648a4323fb77c"
+        }
+      ],
+      "zip_members": [
+        {
+          "member": "times.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "3c536d12",
+          "reproduced_crc32": "3c536d12"
+        },
+        {
+          "member": "positions.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "edf3555f",
+          "reproduced_crc32": "edf3555f"
+        },
+        {
+          "member": "velocities.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "0fdf2e8f",
+          "reproduced_crc32": "0fdf2e8f"
+        },
+        {
+          "member": "initial_velocity_weights.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "de65938b",
+          "reproduced_crc32": "de65938b"
+        },
+        {
+          "member": "projected.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "19349eee",
+          "reproduced_crc32": "19349eee"
+        },
+        {
+          "member": "cemetery.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "391b015b",
+          "reproduced_crc32": "391b015b"
+        },
+        {
+          "member": "initial_projected.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "546b4017",
+          "reproduced_crc32": "546b4017"
+        },
+        {
+          "member": "initial_cemetery.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "8db37bdb",
+          "reproduced_crc32": "8db37bdb"
+        },
+        {
+          "member": "common_policy_packed.npy",
+          "uncompressed_npy_bytes_equal": true,
+          "compressed_zip_bytes_equal": true,
+          "original_crc32": "2c2475eb",
+          "reproduced_crc32": "2c2475eb"
+        }
+      ],
+      "all_json_except_wall_seconds_equal": true,
+      "original_wall_seconds": 140.31668948800143,
+      "reproduced_wall_seconds": 40.671930522000366
+    }
+  ],
+  "plot": {
+    "path": "shared_kernel_overlap_diagnostic_20261027a.png",
+    "original_bytes": 809194,
+    "reproduced_bytes": 809194,
+    "whole_file_bytes_equal": true,
+    "original_sha256": "2bb0aa4ac1d35281d8397346cde32adcdd3b92e611a9067a1c701e9d55384f7b",
+    "reproduced_sha256": "2bb0aa4ac1d35281d8397346cde32adcdd3b92e611a9067a1c701e9d55384f7b",
+    "pixels_equal": true,
+    "original_size": [
+      2125,
+      1360
+    ],
+    "reproduced_size": [
+      2125,
+      1360
+    ],
+    "original_metadata": {
+      "Software": "Matplotlib version3.10.8, https://matplotlib.org/",
+      "dpi": [
+        170.0022,
+        170.0022
+      ]
+    },
+    "reproduced_metadata": {
+      "Software": "Matplotlib version3.10.8, https://matplotlib.org/",
+      "dpi": [
+        170.0022,
+        170.0022
+      ]
+    },
+    "plot_input": "newly regenerated sigma1_dv025_survival dataset, not original NPZ"
+  },
+  "npz_access_audits": {
+    "gamma32": {
+      "started_utc": "2026-10-28T07:49:32.087237+00:00",
+      "ended_utc": "2026-10-28T07:49:57.756857+00:00",
+      "case": "gamma32",
+      "npz_opens": [
+        {
+          "path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_tail/shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+          "mode": "w+",
+          "flags": 524866
+        }
+      ]
+    },
+    "plot_input": {
+      "started_utc": "2026-10-28T07:49:32.086088+00:00",
+      "ended_utc": "2026-10-28T07:50:13.051813+00:00",
+      "case": "plot_input",
+      "npz_opens": [
+        {
+          "path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_tail/shared_overlap_sigma1_dv025_survival_20261027a.npz",
+          "mode": "w+",
+          "flags": 524866
+        }
+      ]
+    },
+    "plot": {
+      "started_utc": "2026-10-28T07:50:13.087433+00:00",
+      "ended_utc": "2026-10-28T07:50:15.762464+00:00",
+      "case": "plot",
+      "npz_opens": [
+        {
+          "path": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced_tail/shared_overlap_sigma1_dv025_survival_20261027a.npz",
+          "mode": "r",
+          "flags": 524288
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,127 @@
+[
+  {
+    "path": "tail_reproduction_provenance.md",
+    "bytes": 8102,
+    "sha256": "b84dd9ad15e8f02d0761db445a22b6a60f6a34c33f8c1ef350b238cc42ca239a"
+  },
+  {
+    "path": "tail_tar_mapping_initial.json",
+    "bytes": 6910,
+    "sha256": "f66bff6d416d611f614ed4d67ce74318a6f729e45652e18cf558264a03967112"
+  },
+  {
+    "path": "tail_detailed_provenance_mapping.json",
+    "bytes": 22485,
+    "sha256": "5ccdcae07dff003a69c5da7d148e922fcc09f66177e7ff8974a9fb70fc529d2c"
+  },
+  {
+    "path": "uploads_final_tail_failure.json",
+    "bytes": 1065,
+    "sha256": "241941d7f46a213c9ba762f19ea952c51517196be06b8e30c2a85d93d008e6a5"
+  },
+  {
+    "path": "reproduced_tail/cases.json",
+    "bytes": 1129,
+    "sha256": "63408e8d70a4714793ef294b7c2c631edac220ffba201bc0f56b1bcde4ea0390"
+  },
+  {
+    "path": "reproduced_tail/commands.json",
+    "bytes": 611,
+    "sha256": "4d935c075eba7eb9bbeb6cb9c5a05b625666d37555c0d496130346d08f773cdd"
+  },
+  {
+    "path": "reproduced_tail/comparison.json",
+    "bytes": 13251,
+    "sha256": "5dc29bc927d8365e6611a82226e338a038b25305d0d8b61cd110d306345b6815"
+  },
+  {
+    "path": "reproduced_tail/comparison_recheck.json",
+    "bytes": 12633,
+    "sha256": "03703b5e230bafe27ffcba8f6ddab968a337960f8242949cd477c7e23f10979e"
+  },
+  {
+    "path": "reproduced_tail/execution_results.json",
+    "bytes": 158,
+    "sha256": "fa83f604c764a0263a0def58a81de2f68e8fa6a4a3de622ed8c487c932bf8977"
+  },
+  {
+    "path": "reproduced_tail/fibre_occupation_bellman_probe_20261027a.py",
+    "bytes": 13804,
+    "sha256": "f6e0425d69f240325d6507861b20610a7d46a7a3095b91c2d8d9f85fb7cabfbc"
+  },
+  {
+    "path": "reproduced_tail/gamma32.log",
+    "bytes": 17042,
+    "sha256": "24c5a0bb62818da272f725faa759d5246ff0ae20db3d145719406eaaaea01346"
+  },
+  {
+    "path": "reproduced_tail/gamma32_npz_access_audit.json",
+    "bytes": 335,
+    "sha256": "ff19104e1491f6120e9d22a9966f44ddc189b5abf5a5bfdcb64bb066bedb4281"
+  },
+  {
+    "path": "reproduced_tail/isolated_run.py",
+    "bytes": 1526,
+    "sha256": "b0923700b1dde3cbaac12e6f1da00219773d5c4f664969fcd584ef914b2deed2"
+  },
+  {
+    "path": "reproduced_tail/plot.log",
+    "bytes": 120,
+    "sha256": "b78a2ebd4f0d411b9fc72b23a908b11036f908a09f52d55aa7ffab9b9d15c481"
+  },
+  {
+    "path": "reproduced_tail/plot_input.log",
+    "bytes": 16623,
+    "sha256": "5b5af6b318282f6d845bd1457c5e392940889345b4b69bef0f28619ba7b3f794"
+  },
+  {
+    "path": "reproduced_tail/plot_input_npz_access_audit.json",
+    "bytes": 340,
+    "sha256": "2e2ca11256d0fb1038274fd75b467c1b4db3d39efa17a3286b61f3c02677e202"
+  },
+  {
+    "path": "reproduced_tail/plot_npz_access_audit.json",
+    "bytes": 333,
+    "sha256": "ecd830993e065ac5a45e6999e6b37d5504487f73266c6ee20eae7cbac56fb1eb"
+  },
+  {
+    "path": "reproduced_tail/run_all.py",
+    "bytes": 1021,
+    "sha256": "11bfa74e13cd030252bf3f9e7268d247634a2267089b0d582db9da275cab7e7b"
+  },
+  {
+    "path": "reproduced_tail/shared_kernel_overlap_plot_20261027a.py",
+    "bytes": 4259,
+    "sha256": "20d1094205c4e67462ca60d010b43d76cb58cdee3565ae4d8600154e1b4dc7ec"
+  },
+  {
+    "path": "reproduced_tail/shared_kernel_overlap_probe_20261027a.py",
+    "bytes": 14017,
+    "sha256": "bac3aa1b163dbda1ed1bf8d662258c292bea8977622b0a9c96c126a3ecac196a"
+  },
+  {
+    "path": "reproduced_tail/shared_kernel_overlap_summary_20261027a.json",
+    "bytes": 5109,
+    "sha256": "0d22a548e746f0e98c3654cec1a92f9c8cde7d92ac1f084684874ed5e8b21f58"
+  },
+  {
+    "path": "reproduced_tail/shared_overlap_sigma1_dv025_survival_20261027a.json",
+    "bytes": 21554,
+    "sha256": "d4ab4163755241c89d95520f47f4cfc835ee5113e0971bc3943f32496c360be3"
+  },
+  {
+    "path": "reproduced_tail/shared_overlap_sigma1_gamma32_dv05_20261027a.json",
+    "bytes": 21976,
+    "sha256": "a6db1c3cd1fe9097fba46a1fcf986c852005ac85e9265f846cb4d1568ad680d4"
+  },
+  {
+    "path": "reproduced_tail/source_manifest.json",
+    "bytes": 693,
+    "sha256": "74ad0f6143cf0830a0d829e2f6b9150ca71ea7fd662d11f7465f8c79cd9854e6"
+  },
+  {
+    "path": "reproduced_tail/verify_reproduction.py",
+    "bytes": 4161,
+    "sha256": "2da417a1ace3c7d1178772d4a2c8026595215339e12fa4099a61bef3a51773a8"
+  }
+]

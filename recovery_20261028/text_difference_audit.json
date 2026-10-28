@@ -1,0 +1,242 @@
+{
+  "base_commit": "24072af2a0fd30728527dac39cf47932db2ba2c5",
+  "mathematical_files_checked": 35,
+  "all_math_differences_only_one_extra_local_terminal_lf": true,
+  "unique_missing_mathematical_content": [],
+  "records": [
+    {
+      "path": "README.md",
+      "git_blob_sha": "8686be45ce304733a3b5ef790f1bcef57790142d",
+      "remote_sha": "c9738472ba2b5c707cbd92e24e48cd1347110b5a",
+      "classification": "historical_navigation_snapshot"
+    },
+    {
+      "path": "SUMMARY.md",
+      "git_blob_sha": "b79b285396a2880ffb0740d37e712b90fd7bade5",
+      "remote_sha": "19ab3ae440e4f7382ca28d968f2586a3cddebdc7",
+      "classification": "exact_remote_archive_alias"
+    },
+    {
+      "path": "actual_holder_contact_20261026.md",
+      "git_blob_sha": "75c0ac5b49d9a85fbd1448f8a05522e3765cc22a",
+      "remote_sha": "8722b80e982a3512edae778e9dc0968d0c35c42e",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "amplitude_averaged_vertical_injection_20261026.md",
+      "git_blob_sha": "4fb59a4834b1d0e4a06f969d254c26d5564d8885",
+      "remote_sha": "700c1ccc00840737c4e2656852ab6e8de2bd6772",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "averaging_audit.md",
+      "git_blob_sha": "41e26d4cef34e208ef78dd59a3b752fa39a4fc2a",
+      "remote_sha": "a93054dfb2b44875bfcc1655ba8ae8941c053837",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "averaging_probe.md",
+      "git_blob_sha": "b434f38034cbb91a755ea3103fe45a7b18862308",
+      "remote_sha": "4f11e8a0970433da58810c17ad0a5ed2713cc84f",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "binary_passive_full_rectangle_bound_20261026b.md",
+      "git_blob_sha": "117c3b3b2e73a8d0985102d88c3d18cae526f85f",
+      "remote_sha": "51b0539d739d9c618ee05f22a0b23b69b049e026",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "checkpoint.md",
+      "git_blob_sha": "789dfb7fe98b5a1e34aa02f093969fd95e9ea440",
+      "remote_sha": "cdcb6845b7dd542dfd4694885f916b039be3b81b",
+      "classification": "historical_navigation_snapshot"
+    },
+    {
+      "path": "conditional_holder_bridge.md",
+      "git_blob_sha": "b6383aaee682dd19606001fc270842e183153203",
+      "remote_sha": "2cd23572809bca17986841017590f6810fba2d10",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "doubled_contact_global_cost_holder_bridge_20261026b.md",
+      "git_blob_sha": "ffa7da13222693974a513d6b0aa6ac982ce6ba72",
+      "remote_sha": "45774409971e991c66729ac64f786010fd032b95",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "evenized_solution_color_transform_20261026.md",
+      "git_blob_sha": "39a450796c7a66090f8b5b3d4b72c740148bacbe",
+      "remote_sha": "5dc89bc0695f0fa4c17f3b6734b149e3acc873c1",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "execution_window_20261027_8h_a.md",
+      "git_blob_sha": "5d56d31cd7a00ec627398e405d401740ee31d2ed",
+      "remote_sha": "2dc10d9763714d10f0581cba4aca660eb7c1bd7c",
+      "classification": "historical_navigation_snapshot"
+    },
+    {
+      "path": "fiber_contact_upgrade_20261025.md",
+      "git_blob_sha": "8604cf9c92f25bfdd763217d74e911992ad008e8",
+      "remote_sha": "4082553df2d24a8f364a9d041cf0308f36b2fc66",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "finite_clock_colored_entropy_balance_20261026.md",
+      "git_blob_sha": "6324804107741b20ad211f395837513d2dfe55ba",
+      "remote_sha": "87305722832578d82b6424218b79195bf85bb924",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "finite_time_nonconcentration.md",
+      "git_blob_sha": "da36d68e0ac271a506d577b036725e582fefc806",
+      "remote_sha": "1adc77b7c3f27f9bce7f4ffe81a709b7b60e4b2d",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "finite_variation_annular_obstruction_20261025.md",
+      "git_blob_sha": "d900d1aa23888d3c74ef487a29beb73525447b82",
+      "remote_sha": "54dfcd09a6d820d3cea76063709fff7f24517c79",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "finite_variation_occupation_clock_comparison_20261026.md",
+      "git_blob_sha": "a89400ca7ccbd9bf630204335c52192d3bae40cf",
+      "remote_sha": "66457ce963eabdf3dc7edf3a3b1ccd8a8001a0f7",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "full_clock_hessian_color_freezing_20261026b.md",
+      "git_blob_sha": "e266076173db747b6e50fd5c08da3890139c48f4",
+      "remote_sha": "c46df761cc32250de463f1af658eb5b6fb5b251c",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "geometric_shell_focus_integrability_20261025c.md",
+      "git_blob_sha": "c63c6b973a659c4e33b3fab5cb8d18577e7d9290",
+      "remote_sha": "1e212dc58dc9425eef19c04ab04c1bd068d9f6f1",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "global_holder_viscosity_liouville_near_two_20261026b.md",
+      "git_blob_sha": "ce3a344f592fae438212fe597e9f35f261acc8c9",
+      "remote_sha": "ca7835d60e0cd05002a15c3d3d10de8bf4a5c1e0",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "hitting_audit.md",
+      "git_blob_sha": "f22ae3ec42b904291847e676248a43a1257beccc",
+      "remote_sha": "d84039e408a9d8d402c973e378b162ea3ff4d2b6",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "linear_common_observation_20261026.md",
+      "git_blob_sha": "375e6979aaa8b9be9fed0a9b7248417015094317",
+      "remote_sha": "8db3f925876f50a5b2fa577e886c017cff45bb2d",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "local_nonlocal_barrier.md",
+      "git_blob_sha": "570c82c5f058635de25f41dd8b4df550367b721f",
+      "remote_sha": "147b3a3abb6adcc35a00bcea26993dec2df55638",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "local_source_radial_interface_20261025b.md",
+      "git_blob_sha": "19d6e10644157b79d93d3fa5d0f03dca1224e7a0",
+      "remote_sha": "32cdfab88286058df9a6f1b221514d7424b1789c",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "many_scale_full_horizon_passive_obstruction_20261026b.md",
+      "git_blob_sha": "1aeab1e982e56deeabb5362fc1b95e9d5b6dd0b4",
+      "remote_sha": "653720384456ed3692ba3bc63b8c25e5154eb595",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "many_scale_passive_first_variation_obstruction_20261026b.md",
+      "git_blob_sha": "2e561d21235e4ac9c8180ce31c8356d692628b39",
+      "remote_sha": "4cab933eb68a21f0ceec1ff1ccd7b6b34a850c75",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "near_local_mixed_diffusion_blowup_20261026b.md",
+      "git_blob_sha": "c18b7f7c89dfd6c888d477ff1c4c5ce81af0829c",
+      "remote_sha": "fc2e2908f2def039375033fadfd061475670adbb",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "posterior_balance_commutator_20261025c.md",
+      "git_blob_sha": "ee844b229b00ab64665e49a2c6092b6bee5b06e7",
+      "remote_sha": "dc10405c78135ed773c848673473fb3ff434972f",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "projected_hitting.md",
+      "git_blob_sha": "74bbd6e5e574efb8d9d02bb7e3a162794fdc9d8d",
+      "remote_sha": "74d190becf40462d9a469b9a74a21972569cb871",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "relative_variance.md",
+      "git_blob_sha": "aef85ca0a5a0e1198420e3e0424600902d99b70e",
+      "remote_sha": "854be8fe588980b148089e34f8250469fbaabb62",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "scalar_flatness_doubled_maximum_proof_20261026b.md",
+      "git_blob_sha": "f91bda6247da35d0e2bb088e51410f03596e8099",
+      "remote_sha": "e3e5c849177c59fec7a4d9a92aea23062f129b68",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "semiconcave_nonlocal_positive_residual_20261026b.md",
+      "git_blob_sha": "bf8a0f1d217e1ff02f66ef5145f28ef13e9ee51f",
+      "remote_sha": "594a4db14327feba93ed9ff74de82388c22f8c84",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "shell_response_20261026.md",
+      "git_blob_sha": "6312677de9d96d1f91f8cbef2285dbbbdbec6aac",
+      "remote_sha": "83949794a42407a05b5837b323d3658507410629",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "source_checks.md",
+      "git_blob_sha": "933c819d128261bf8d1b3cd0eb77451a06b1a764",
+      "remote_sha": "0431ed1fe2049231618fa32c3eb9c891c7ec61e6",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "stationary_profile_extension.md",
+      "git_blob_sha": "88991035427209bacac1d7c29e61a5acdc59124d",
+      "remote_sha": "9d28016b82da95f1b612aa1fa9eeccbca9e6bdc5",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "steering_classical_interface_20261026.md",
+      "git_blob_sha": "d94d5d2b8ae148e5dfd896fbcd02535f25fce202",
+      "remote_sha": "764547c3adad09528467d3acd4cd30ac93844a29",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "variable_reference_stability.md",
+      "git_blob_sha": "34d2c46ec409c3a6c62d56ef197f4571165b485e",
+      "remote_sha": "88f7f8ba2e73634805bc5db12243e4e862e49b84",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "velocity_slab.md",
+      "git_blob_sha": "59ae9843af5ab056e8dc9808e5e761868002d73b",
+      "remote_sha": "3f65b913c359299715b94c7002dc9d2f8d9a5619",
+      "classification": "one_extra_local_terminal_lf_only"
+    },
+    {
+      "path": "weighted_fiber_contact_transfer_20261026.md",
+      "git_blob_sha": "b2bc1ebc26c32ee2c9c9b5e906f0a950485f3560",
+      "remote_sha": "08c87a9b9cd065082b7bc680fc37f88b471656be",
+      "classification": "one_extra_local_terminal_lf_only"
+    }
+  ]
+}

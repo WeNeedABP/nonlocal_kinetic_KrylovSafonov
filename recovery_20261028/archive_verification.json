@@ -1,0 +1,117 @@
+{
+  "reconstruction": {
+    "bytes": 14975064,
+    "sha256": "be15cbf0fc116cefcf40839127623e8840e8024d188246f52c58383dacdd57a2",
+    "expected_bytes": 14975064,
+    "expected_sha256": "be15cbf0fc116cefcf40839127623e8840e8024d188246f52c58383dacdd57a2",
+    "committed_prefix_identical": true,
+    "archive_exact": true
+  },
+  "restoration": {
+    "restorer_source_sha": "59752de824d4dab3761d4f314c176df47ee52d55",
+    "restored_files": [
+      "shared_kernel_overlap_diagnostic_20261027a.png",
+      "shared_overlap_identical_start_check_20261027a.npz",
+      "shared_overlap_sigma05_dv025_survival_20261027a.npz",
+      "shared_overlap_sigma15_dv025_survival_20261027a.npz",
+      "shared_overlap_sigma1_dv0125_v4_survival_20261027a.npz",
+      "shared_overlap_sigma1_dv025_moment_20261027a.npz",
+      "shared_overlap_sigma1_dv025_random_20261027a.npz",
+      "shared_overlap_sigma1_dv025_survival_20261027a.npz",
+      "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+      "shared_overlap_sigma1_dv025_v4_survival_20261027a.npz",
+      "shared_overlap_sigma1_dv05_check_20261027a.npz",
+      "shared_overlap_sigma1_dv05_survival_20261027a.npz",
+      "shared_overlap_sigma1_gamma32_dv05_20261027a.npz"
+    ],
+    "all_restored_bytes_identical_to_originals": true,
+    "archive_exact": true,
+    "all167_part_hashes_exact": true
+  },
+  "source_verification": {
+    "archive_sha256": "be15cbf0fc116cefcf40839127623e8840e8024d188246f52c58383dacdd57a2",
+    "archive_bytes": 14975064,
+    "member_count": 13,
+    "all_exact_source_bytes_match": true,
+    "checks": [
+      {
+        "path": "shared_overlap_identical_start_check_20261027a.npz",
+        "bytes_match": true,
+        "git_sha_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "shared_overlap_sigma05_dv025_survival_20261027a.npz",
+        "bytes_match": true,
+        "git_sha_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "shared_overlap_sigma15_dv025_survival_20261027a.npz",
+        "bytes_match": true,
+        "git_sha_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "shared_overlap_sigma1_dv0125_v4_survival_20261027a.npz",
+        "bytes_match": true,
+        "git_sha_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "shared_overlap_sigma1_dv025_moment_20261027a.npz",
+        "bytes_match": true,
+        "git_sha_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "shared_overlap_sigma1_dv025_random_20261027a.npz",
+        "bytes_match": true,
+        "git_sha_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "shared_overlap_sigma1_dv025_survival_20261027a.npz",
+        "bytes_match": true,
+        "git_sha_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "shared_overlap_sigma1_dv025_v4_cfl05_20261027a.npz",
+        "bytes_match": true,
+        "git_sha_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "shared_overlap_sigma1_dv025_v4_survival_20261027a.npz",
+        "bytes_match": true,
+        "git_sha_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "shared_overlap_sigma1_dv05_check_20261027a.npz",
+        "bytes_match": true,
+        "git_sha_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "shared_overlap_sigma1_dv05_survival_20261027a.npz",
+        "bytes_match": true,
+        "git_sha_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+        "bytes_match": true,
+        "git_sha_match": true,
+        "sha256_match": true
+      },
+      {
+        "path": "shared_kernel_overlap_diagnostic_20261027a.png",
+        "bytes_match": true,
+        "git_sha_match": true,
+        "sha256_match": true
+      }
+    ]
+  }
+}

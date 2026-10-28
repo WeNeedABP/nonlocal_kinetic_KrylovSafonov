@@ -1,0 +1,13 @@
+{
+  "kind": "fine_baseline",
+  "started_utc": "2026-10-28T07:40:35.842930+00:00",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/a307264020d4/recovery_20261028/reproduced/reproduce_fine_baseline.py",
+    "/workspace/scratch/a307264020d4/recovery_20261028/reproduced/shared_overlap_sigma1_dv0125_v4_survival_20261027a_config.json",
+    "/workspace/scratch/a307264020d4/recovery_20261028/reproduced/fine_baseline_reproduced.npz"
+  ],
+  "ended_utc": "2026-10-28T07:40:50.351194+00:00",
+  "wall_seconds": 14.50810731599995,
+  "exit_code": 0
+}

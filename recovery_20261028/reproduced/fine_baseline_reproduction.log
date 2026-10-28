@@ -1,0 +1,1 @@
+{"scope": "Fine-run baseline forward sweep only; no optimization and no reading of original NPZ data", "checks": {"minimum_state_mass": 0.0, "maximum_mass_gain": 0.0, "final_survival": [0.8445238861397789, 0.8445238861397789]}, "wall_seconds": 14.330688339000517, "output": "/workspace/scratch/a307264020d4/recovery_20261028/reproduced/fine_baseline_reproduced.npz"}

@@ -49,9 +49,17 @@ using a summary; an audit does not remove its source hypotheses.
 - [Shared-kernel numerical diagnostic](shared_kernel_overlap_diagnostic_20261027a.md),
   exact records, [archive manifest](numeric_archive_20261027a/manifest.json), and
   [lossless artifact restoration](restore_shared_kernel_artifacts_20261027a.py).
-  The [binary upload status](numeric_archive_upload_status_20261027a.md) is explicitly PARTIAL.
+  The [binary upload status](numeric_archive_upload_status_20261027a.md) is PARTIAL: 143 of 167 parts are preserved; 24 await explicit upload authorization.
 
 The large index is divided only to keep remote write payloads small after
 observed tool stalls. This changes navigation, not the mathematical target
 or the supporting evidence. Newer files created during the remaining active
 window are recorded in the final checkpoint and refreshed index parts.
+
+## Conversation recovery audit — 28 October 2026
+
+FILE: recovery_audit_20261028.md
+SOURCE_HASH: c658fd7cca9312111fa4c793c8af31a2d04adce1
+SUMMARY: Preservation audit of conversation files, transfer packets, logs and numerical artifacts. No mathematical content was missing. This commit incorporates 106 omitted numerical pieces, bringing the archive to 143/167 parts; all 13 original outputs restore exactly from the complete local archive. Newer merged work and the exact target are preserved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Explicit upload authorization is required for the remaining 24 pieces (0115–0123 and 0152–0166). The second part0152 rejection acknowledged synthetic reproducibility but required authorization for the exact external upload. Per-file and provenance evidence is preserved in recovery_20261028.
+READ_NEXT: recovery_audit_20261028.md; numeric_archive_upload_status_20261027a.md.

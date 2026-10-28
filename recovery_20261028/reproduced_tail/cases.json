@@ -1,0 +1,48 @@
+{
+  "gamma32": {
+    "stem": "shared_overlap_sigma1_gamma32_dv05_20261027a",
+    "config": {
+      "sigma": 1.0,
+      "lower": 0.25,
+      "upper": 8.0,
+      "dv": 0.5,
+      "vmax": 6.0,
+      "horizon": 1.0,
+      "tmin": 0.5,
+      "separation": 0.5,
+      "initial_inner": 1.0,
+      "initial_outer": 2.0,
+      "iterations": 20,
+      "initial_policy": "lower",
+      "seed": 271027,
+      "cfl": 0.95,
+      "small_jumps": "omit",
+      "survival_bonus": 2.0,
+      "save_policy": false
+    },
+    "original_recorded_wall_seconds": 68.2128975730011
+  },
+  "plot_input": {
+    "stem": "shared_overlap_sigma1_dv025_survival_20261027a",
+    "config": {
+      "sigma": 1.0,
+      "lower": 0.25,
+      "upper": 2.0,
+      "dv": 0.25,
+      "vmax": 6.0,
+      "horizon": 1.0,
+      "tmin": 0.5,
+      "separation": 0.5,
+      "initial_inner": 1.0,
+      "initial_outer": 2.0,
+      "iterations": 20,
+      "initial_policy": "lower",
+      "seed": 271027,
+      "cfl": 0.95,
+      "small_jumps": "omit",
+      "survival_bonus": 2.0,
+      "save_policy": true
+    },
+    "original_recorded_wall_seconds": 140.31668948800143
+  }
+}

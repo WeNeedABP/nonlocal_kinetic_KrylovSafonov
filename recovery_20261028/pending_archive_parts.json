@@ -1,0 +1,159 @@
+{
+  "status": "PARTIAL",
+  "previously_committed_parts": 37,
+  "new_parts_in_this_preservation_commit": 106,
+  "total_parts_present": 143,
+  "total_parts_expected": 167,
+  "pending_parts": [
+    {
+      "path": "numeric_archive_20261027a/part_0115.bin",
+      "bytes": 90000,
+      "sha256": "147e1c3fe0a0ed277af9dbc04a9ec6325839e9f9ca56e0f3fed2a6ecbcb1a632",
+      "git_blob_sha": "ba105f0c70d1bd46036790ec9719ada4af094fd5"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0116.bin",
+      "bytes": 90000,
+      "sha256": "fba77c21eefe0b83f1a00a5fb4d917c1d7c4ecd32aa07191676807da3e556555",
+      "git_blob_sha": "3f5c0e25e03de13199793677cfbda5f3d3658265"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0117.bin",
+      "bytes": 90000,
+      "sha256": "d81f6d1df4226383a51c8a16cfde647d6d312da21cd61913c4227f265fbe797b",
+      "git_blob_sha": "42ade884532d941697e95c979d9bcfe1dd73c0ab"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0118.bin",
+      "bytes": 90000,
+      "sha256": "32803aa62bc6ada5a1501eb801b21f51aee63d008726efc6de062b2a723d8cb8",
+      "git_blob_sha": "00f66c71319072e041ca0744edc9b868b8861d22"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0119.bin",
+      "bytes": 90000,
+      "sha256": "51c35eff678de4287c024364d0e4f1f5e92dbe0deb6ef31101a606c00afdb0aa",
+      "git_blob_sha": "29074c46f0766e39e920bbacf90d47268e4ba4ca"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0120.bin",
+      "bytes": 90000,
+      "sha256": "5aef9b00905fb9505f906a84440797003a7c5aa1397a8b10f0fd9306b45ace60",
+      "git_blob_sha": "e3b998c6e01f5b899981f2ce1d39cc0f3a1037d2"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0121.bin",
+      "bytes": 90000,
+      "sha256": "7e831aff489fbdd7806167e44cf89d4108cca9685fac0ea4951f228142fbe58b",
+      "git_blob_sha": "6f078f017d66239163957b932d1bf12f06851414"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0122.bin",
+      "bytes": 90000,
+      "sha256": "bee766827559f2d3327e4b64cd1fba8512517d1d4ba26b19eb60be1a917252f2",
+      "git_blob_sha": "acea2f3304271ace242eabc228183bb7643cbb3f"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0123.bin",
+      "bytes": 90000,
+      "sha256": "95dfda1c750f658a3b7452358a2ee32ee8954de0e4264abed58b72dc1556618a",
+      "git_blob_sha": "6659bed4bcbc8fee5ed38fec6064b27e042c44f2"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0152.bin",
+      "bytes": 90000,
+      "sha256": "0538c317db375d6cc7345adb9a01c260541eb2002d5330e4650e0a7c4651fd47",
+      "git_blob_sha": "2671bc73a306e3094e2b3ed38b4be89e0037f492"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0153.bin",
+      "bytes": 90000,
+      "sha256": "59cd2947da5982c5dd3137aea3f70a16e6f0e6dbdeacde7d64a1aa5d11c27333",
+      "git_blob_sha": "1666e284ef589bf9f1afebdc0d32930f2b466830"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0154.bin",
+      "bytes": 90000,
+      "sha256": "abf5404c32d46c94b39d5df1606a85a08f38726e77b6ac7051305d3ae2371eef",
+      "git_blob_sha": "5f191a4b6b092c3dd9b15cc88d5bba296318b5b4"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0155.bin",
+      "bytes": 90000,
+      "sha256": "15a648462a804396b7b847b2594df1664f11fc82a56f34e66816475b83938ab2",
+      "git_blob_sha": "c355401da07efaa31ac67dbab5c6d71ed57023f8"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0156.bin",
+      "bytes": 90000,
+      "sha256": "e08ebe612814a06e8e152fbd37a5bd1ffc742c5177fa1fa0356b6e160fb093f6",
+      "git_blob_sha": "54b95c79d7e5ed8f1cb0a07b7b2c39658dbdb0f2"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0157.bin",
+      "bytes": 90000,
+      "sha256": "2219a2a8b7400973acb2f3883e4f99171bfce90d4d8d5d29badcacd4ab365354",
+      "git_blob_sha": "24232b2fb61a6f8f7b4e9e4d2b6eafc3dd1f9462"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0158.bin",
+      "bytes": 90000,
+      "sha256": "e628306090b67a294f8a372437fb31c2d73e03c41ff41b972a87a8a85527eaba",
+      "git_blob_sha": "ef4c82458b36db5b9493927f8683b045e54a2704"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0159.bin",
+      "bytes": 90000,
+      "sha256": "eaebbfd6d0323549919d08e75bd8f4cd0d4269888836afbd0a302238d069d3d7",
+      "git_blob_sha": "9c3d1d89a30385fff8c75a431f309cec43c226c7"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0160.bin",
+      "bytes": 90000,
+      "sha256": "bf642c38e3b93d3c0b0dd0c782366cec488b0ca773ebe811b6e504c99428b29c",
+      "git_blob_sha": "896bdb3c812907a547bae3f4fa3584dd1ed6fd0f"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0161.bin",
+      "bytes": 90000,
+      "sha256": "199775156ef9aebd2f68e71cb0200b14597512253a939a1925d1f1e7308041ad",
+      "git_blob_sha": "8dee398fdc1b6c10eecd1707c85a1abe3cdae0fa"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0162.bin",
+      "bytes": 90000,
+      "sha256": "d78bdff39dbf3486a047755aad795fdd3409fa0ea870c325a6520777844e9672",
+      "git_blob_sha": "14681a46eddd6f5d1967123246c0bdb6eeebb9ac"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0163.bin",
+      "bytes": 90000,
+      "sha256": "0ce853e51778f41eeb74910dfb16d1e6084a01c7d6c2b8b4d35910f07f748b38",
+      "git_blob_sha": "68bc278369ef65b1fa5dce01d0cc0a0e4025161d"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0164.bin",
+      "bytes": 90000,
+      "sha256": "c9e0796f7620101dc30742bc36782b5717bef7fef718aedbcc9d88fe4339cdc5",
+      "git_blob_sha": "01551f92c9d3964233f66eb0fce8cc8b6d01dffe"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0165.bin",
+      "bytes": 90000,
+      "sha256": "b9275600ed604d2d4e61ff1553b89196943518fbd9004d464beeb355d863835b",
+      "git_blob_sha": "42d9918818ef195051420bfe35e83566b0e67e4d"
+    },
+    {
+      "path": "numeric_archive_20261027a/part_0166.bin",
+      "bytes": 35064,
+      "sha256": "a3789efc2795e01758fa57a7878c679084ea94766fb9e0ee67b7bc0802ec1d76",
+      "git_blob_sha": "3502f823ef3d1b621c76a1413d7474cff5e53644"
+    }
+  ],
+  "pending_bytes": 2105064,
+  "archive_bytes": 14975064,
+  "archive_sha256": "be15cbf0fc116cefcf40839127623e8840e8024d188246f52c58383dacdd57a2",
+  "reason": "Automatic approval review rejected part0152 and its one evidence-based identical-payload retry. The second review acknowledged synthetic reproducibility but required explicit payload/destination authorization. No further binary upload or alternative route was attempted.",
+  "next_action": "Obtain explicit approval for the remaining exact parts0115\u20130123 and0152\u20130166 in this repository, then upload through the same interface, verify hashes, commit and update status.",
+  "restorable_from_repository_alone": false
+}

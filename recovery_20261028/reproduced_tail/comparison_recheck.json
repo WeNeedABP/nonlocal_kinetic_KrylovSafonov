@@ -1,0 +1,379 @@
+{
+  "simulations": [
+    {
+      "path": "shared_overlap_sigma1_gamma32_dv05_20261027a.npz",
+      "bytes": 1434156,
+      "whole_file_bytes_equal": true,
+      "original_sha256": "dcab6b4954fee8af38dd91119a18bca89d43130421cf5703e388809a2f38f9ae",
+      "regenerated_sha256": "dcab6b4954fee8af38dd91119a18bca89d43130421cf5703e388809a2f38f9ae",
+      "arrays": [
+        {
+          "name": "times",
+          "shape": [
+            68
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "44562d1a80b5654a22aeb01ae089fcc58a9548a4e42ab68a1dc1f7d64dd16d58",
+          "regenerated_array_sha256": "44562d1a80b5654a22aeb01ae089fcc58a9548a4e42ab68a1dc1f7d64dd16d58"
+        },
+        {
+          "name": "positions",
+          "shape": [
+            1707
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "ec920e67778c35daef8c50b543a2fa641511c12728fd0302abd6b10fb48bdf79",
+          "regenerated_array_sha256": "ec920e67778c35daef8c50b543a2fa641511c12728fd0302abd6b10fb48bdf79"
+        },
+        {
+          "name": "velocities",
+          "shape": [
+            25
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "a33d871423f58f84e613b12bcc43e93f88c4fd5da42da114710df46a2f519d81",
+          "regenerated_array_sha256": "a33d871423f58f84e613b12bcc43e93f88c4fd5da42da114710df46a2f519d81"
+        },
+        {
+          "name": "initial_velocity_weights",
+          "shape": [
+            25
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "ea613973781905bb132f98511c0128682bf0ba847e4480027133b1167e35ab95",
+          "regenerated_array_sha256": "ea613973781905bb132f98511c0128682bf0ba847e4480027133b1167e35ab95"
+        },
+        {
+          "name": "projected",
+          "shape": [
+            2,
+            68,
+            1707
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "b778989ec2e16b2cf3783bb6a0a43b5d8c466d0dcefb65d87ef19e983d7fd355",
+          "regenerated_array_sha256": "b778989ec2e16b2cf3783bb6a0a43b5d8c466d0dcefb65d87ef19e983d7fd355"
+        },
+        {
+          "name": "cemetery",
+          "shape": [
+            2,
+            68
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "d2ad169272d77cf30d6ffac914cd432e3336c3b0a5c79f5998c757f8b46538a4",
+          "regenerated_array_sha256": "d2ad169272d77cf30d6ffac914cd432e3336c3b0a5c79f5998c757f8b46538a4"
+        },
+        {
+          "name": "initial_projected",
+          "shape": [
+            2,
+            68,
+            1707
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "feab16729a72a98f5abc565b46f54a3e81e9fed30bbcebe42c809ff021891c92",
+          "regenerated_array_sha256": "feab16729a72a98f5abc565b46f54a3e81e9fed30bbcebe42c809ff021891c92"
+        },
+        {
+          "name": "initial_cemetery",
+          "shape": [
+            2,
+            68
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "938c39d5ca62563f9b7bb734b42b8df69b9a4271ea3c7d24361ba86e0cc4ae48",
+          "regenerated_array_sha256": "938c39d5ca62563f9b7bb734b42b8df69b9a4271ea3c7d24361ba86e0cc4ae48"
+        }
+      ],
+      "zip_members": [
+        {
+          "name": "times.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "positions.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "velocities.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "initial_velocity_weights.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "projected.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "cemetery.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "initial_projected.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "initial_cemetery.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        }
+      ],
+      "array_names_equal": true,
+      "zip_member_names_equal": true,
+      "json_except_wall_seconds_equal": true
+    },
+    {
+      "path": "shared_overlap_sigma1_dv025_survival_20261027a.npz",
+      "bytes": 1447740,
+      "whole_file_bytes_equal": true,
+      "original_sha256": "7d76aa196e70bc077d1c9201b7eb223ccf2446d39af2691fbc2cb5c7c6b710cb",
+      "regenerated_sha256": "7d76aa196e70bc077d1c9201b7eb223ccf2446d39af2691fbc2cb5c7c6b710cb",
+      "arrays": [
+        {
+          "name": "times",
+          "shape": [
+            34
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "25304ea3f59c1b885debae6699f7e441981e95b275458ba87e3ef3bed3b6fdfb",
+          "regenerated_array_sha256": "25304ea3f59c1b885debae6699f7e441981e95b275458ba87e3ef3bed3b6fdfb"
+        },
+        {
+          "name": "positions",
+          "shape": [
+            1707
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "ec920e67778c35daef8c50b543a2fa641511c12728fd0302abd6b10fb48bdf79",
+          "regenerated_array_sha256": "ec920e67778c35daef8c50b543a2fa641511c12728fd0302abd6b10fb48bdf79"
+        },
+        {
+          "name": "velocities",
+          "shape": [
+            49
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "61ea854779d5700c36d3fb064f0cfa8f202452af52548a12a8d3867d5b4391c8",
+          "regenerated_array_sha256": "61ea854779d5700c36d3fb064f0cfa8f202452af52548a12a8d3867d5b4391c8"
+        },
+        {
+          "name": "initial_velocity_weights",
+          "shape": [
+            49
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "71dd75590c432e1e72fc15af0f9b2c61b9fd769fb20ed01979351ecc3f700fec",
+          "regenerated_array_sha256": "71dd75590c432e1e72fc15af0f9b2c61b9fd769fb20ed01979351ecc3f700fec"
+        },
+        {
+          "name": "projected",
+          "shape": [
+            2,
+            34,
+            1707
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "7ae830e9c18ec997cd3824b14dfd7f631eb1c17b03a9b5eee90424072b03c956",
+          "regenerated_array_sha256": "7ae830e9c18ec997cd3824b14dfd7f631eb1c17b03a9b5eee90424072b03c956"
+        },
+        {
+          "name": "cemetery",
+          "shape": [
+            2,
+            34
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "dfaf327f9870cfcbaf5f04fd1652196cf20860c9ba95127a5210dc044792de3b",
+          "regenerated_array_sha256": "dfaf327f9870cfcbaf5f04fd1652196cf20860c9ba95127a5210dc044792de3b"
+        },
+        {
+          "name": "initial_projected",
+          "shape": [
+            2,
+            34,
+            1707
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "63ae0f88d6382b0e847de21f604bcfe5ffa4c09f78076692f933432dc939f73f",
+          "regenerated_array_sha256": "63ae0f88d6382b0e847de21f604bcfe5ffa4c09f78076692f933432dc939f73f"
+        },
+        {
+          "name": "initial_cemetery",
+          "shape": [
+            2,
+            34
+          ],
+          "dtype": "float64",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "0061cfdf153f0f64453f869dcd114f39f66af8625ff40c9799b0ce5910747584",
+          "regenerated_array_sha256": "0061cfdf153f0f64453f869dcd114f39f66af8625ff40c9799b0ce5910747584"
+        },
+        {
+          "name": "common_policy_packed",
+          "shape": [
+            34,
+            49,
+            10456
+          ],
+          "dtype": "uint8",
+          "shape_equal": true,
+          "dtype_equal": true,
+          "array_bytes_equal": true,
+          "original_array_sha256": "dc6e3de4806d24f4e9f8f0da8f2299340ab165cda954013f8f5648a4323fb77c",
+          "regenerated_array_sha256": "dc6e3de4806d24f4e9f8f0da8f2299340ab165cda954013f8f5648a4323fb77c"
+        }
+      ],
+      "zip_members": [
+        {
+          "name": "times.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "positions.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "velocities.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "initial_velocity_weights.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "projected.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "cemetery.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "initial_projected.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "initial_cemetery.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        },
+        {
+          "name": "common_policy_packed.npy",
+          "npy_bytes_equal": true,
+          "compressed_bytes_equal": true,
+          "crc32_equal": true,
+          "compression_equal": true
+        }
+      ],
+      "array_names_equal": true,
+      "zip_member_names_equal": true,
+      "json_except_wall_seconds_equal": true
+    }
+  ],
+  "plot": {
+    "path": "shared_kernel_overlap_diagnostic_20261027a.png",
+    "bytes": 809194,
+    "whole_file_bytes_equal": true,
+    "original_sha256": "2bb0aa4ac1d35281d8397346cde32adcdd3b92e611a9067a1c701e9d55384f7b",
+    "regenerated_sha256": "2bb0aa4ac1d35281d8397346cde32adcdd3b92e611a9067a1c701e9d55384f7b",
+    "pixels_equal": true,
+    "size_equal": true,
+    "metadata_equal": true
+  }
+}
