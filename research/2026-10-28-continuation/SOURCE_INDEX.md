@@ -1,9 +1,9 @@
 # Continuation b exact source index
 
-Snapshot: 2026-10-28T19:19:51.527102+00:00. Target unresolved; research active. Read complete hypotheses before reuse. These exact Git blob hashes are not proof certification. Separate audits identify the version and scope actually reviewed.
+Snapshot: 2026-10-28T20:17:01.009830+00:00. Target unresolved; research active. Read complete hypotheses before reuse. These exact Git blob hashes are not proof certification. Separate audits identify the version and scope actually reviewed.
 
 FILE: research/2026-10-28-continuation/README.md
-SOURCE_HASH: edcaefb49019dca3529bfd534cdf256f8795f8fc
+SOURCE_HASH: d6ae80f664bd7182846f8f5d43caa0a4002ca8a2
 SUMMARY: Continuation b — 28 October 2026. Scope and review status are in the source and its separate audits.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/README.md
@@ -16,7 +16,7 @@ READ_NEXT: research/2026-10-28-continuation/counter_ac_moving_label_rigidity.md
 
 FILE: research/2026-10-28-continuation/counter_ac_moving_label_rigidity_source_audit.md
 SOURCE_HASH: 79997ffda59c8f5f3d23f1f2f4a6141b17485b67
-SUMMARY: Independent audit of local scalar-phase label exclusion. Scope and review status are in the source and its separate audits.
+SUMMARY: Independent audit of local scalar-phase label exclusion. Verdict: **NO_GAP_FOUND** in the stated qualitative actual-law theorem.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/counter_ac_moving_label_rigidity_source_audit.md
 
@@ -40,7 +40,7 @@ READ_NEXT: research/2026-10-28-continuation/counter_bv_affine_label_rigidity.md
 
 FILE: research/2026-10-28-continuation/counter_bv_affine_label_rigidity_source_audit.md
 SOURCE_HASH: c915376b25e4841986eefe82de4e46126d9a2ec1
-SUMMARY: Independent audit of BV affine phase rigidity. Scope and review status are in the source and its separate audits.
+SUMMARY: Independent audit of BV affine phase rigidity. Verdict: **NO_GAP_FOUND** in MBC1--5.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/counter_bv_affine_label_rigidity_source_audit.md
 
@@ -82,7 +82,7 @@ READ_NEXT: research/2026-10-28-continuation/counter_moving_null_carrier_exclusio
 
 FILE: research/2026-10-28-continuation/counter_moving_null_carrier_exclusion_source_audit.md
 SOURCE_HASH: beb089256085b81f3505cf275b6cdc9b247845cd
-SUMMARY: Independent source-geometry audit of moving null-carrier exclusion. Scope and review status are in the source and its separate audits.
+SUMMARY: Independent source-geometry audit of moving null-carrier exclusion. Verdict: **NO_GAP_FOUND in the stated actual-law conclusions**, with the
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/counter_moving_null_carrier_exclusion_source_audit.md
 
@@ -136,9 +136,45 @@ READ_NEXT: research/2026-10-28-continuation/counter_sparse_focal_refinement_limi
 
 FILE: research/2026-10-28-continuation/counter_sparse_focal_refinement_limit_audit.md
 SOURCE_HASH: 78b8f1502a9c86cc7d76fcf58c6655e42696a5db
-SUMMARY: Independent audit of the sparse focal refinement limit. VERDICT: NO_GAP_FOUND within the stated fixed-mask and actual-law hypotheses.
+SUMMARY: Independent audit of the sparse focal refinement limit. Scope and review status are in the source and its separate audits.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/counter_sparse_focal_refinement_limit_audit.md
+
+FILE: research/2026-10-28-continuation/coupling_autonomous_positive_velocity_clock.md
+SOURCE_HASH: dc9eb88acb4c9dba1cd16ea43dfc93d147018c20
+SUMMARY: Fourier smoothing of a physical clock on a positive velocity slab. Status: auxiliary killed-law theorem, audit requested. This is not a
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_autonomous_positive_velocity_clock.md
+
+FILE: research/2026-10-28-continuation/coupling_nondegenerate_vector_clock_fourier.md
+SOURCE_HASH: e4dc994a18a98c4db37116d5db18882132f04d07
+SUMMARY: Nondegenerate vector clocks: actual killed Fourier contraction. Status: auxiliary extension of NDF/NMC, independent audit requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_nondegenerate_vector_clock_fourier.md
+
+FILE: research/2026-10-28-continuation/coupling_nonlocal_doblin_fourier.md
+SOURCE_HASH: 0f184cb691962419934f90accfa723bed27e1a36
+SUMMARY: Nonlocal Doblin--Fourier contraction from actual finite reset channels. Status: complete auxiliary theorem for consistent Markov velocity laws
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_nonlocal_doblin_fourier.md
+
+FILE: research/2026-10-28-continuation/coupling_nonlocal_doblin_fourier_counter_audit.md
+SOURCE_HASH: 6c5efb72f3213cace9b093f862d74cadf1b161c6
+SUMMARY: Independent actual-channel audit of nonlocal Doblin--Fourier contraction. Verdict: NO_GAP_FOUND in NDF's stated position-independent Markov class.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_nonlocal_doblin_fourier_counter_audit.md
+
+FILE: research/2026-10-28-continuation/coupling_nonlocal_doblin_fourier_root_audit.md
+SOURCE_HASH: ef27d915b8f85a4ab7ed970af3ace66ca7beb472
+SUMMARY: Root reconstruction of nonlocal Fourier contraction. VERDICT: NO_GAP_FOUND for the stated consistent Markov velocity family
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_nonlocal_doblin_fourier_root_audit.md
+
+FILE: research/2026-10-28-continuation/coupling_scalar_clock_counter_audit.md
+SOURCE_HASH: e074a2d7ebdd97c83791a45bc76847123d7e7747
+SUMMARY: Independent audit of the positive and uniform scalar clock estimates. Verdict: **NO_GAP_FOUND** for their precise auxiliary statements.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_scalar_clock_counter_audit.md
 
 FILE: research/2026-10-28-continuation/coupling_transverse_multistep_bound.md
 SOURCE_HASH: a487a001bc6eaa4c40346d20afa2657060fdc189
@@ -151,6 +187,24 @@ SOURCE_HASH: 6ffcc08c3d106ee0446cfcacbd61b73663f6027d
 SUMMARY: Root audit of the full transverse-alignment bound. VERDICT: NO_GAP_FOUND in the stated common-filtration scope.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/coupling_transverse_multistep_root_audit.md
+
+FILE: research/2026-10-28-continuation/coupling_uniform_monotone_clock_fourier.md
+SOURCE_HASH: db9175d0ba259229fdaa425545e58a6cedceeec8
+SUMMARY: Uniform Fourier smoothing for monotone scalar clocks. Status: auxiliary theorem and deterministic large-drift comparison;
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/coupling_uniform_monotone_clock_fourier.md
+
+FILE: research/2026-10-28-continuation/position_independent_exact_holder.md
+SOURCE_HASH: 94d5aba1342b871016686e06c4137afea11b685e
+SUMMARY: Exact Holder estimate for position-independent increment-even kernels. Status: complete proper-class candidate, conditional on the separately
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/position_independent_exact_holder.md
+
+FILE: research/2026-10-28-continuation/position_independent_exact_holder_counter_audit.md
+SOURCE_HASH: c7f67091f5850bac927673bf26b7548d2c4cdea8
+SUMMARY: Independent audit of the position-independent exact Holder closure. Verdict: **NO_GAP_FOUND**, conditional on the explicitly cited and
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/position_independent_exact_holder_counter_audit.md
 
 FILE: research/2026-10-28-continuation/rank_core_receiver_closure_probe.md
 SOURCE_HASH: 05d801d3a53470870b19eda96082bee9d95b2707
@@ -194,6 +248,18 @@ SUMMARY: Independent audit of the Dini logarithmic-annulus covariance estimate. 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/rank_dlc_independent_audit.md
 
+FILE: research/2026-10-28-continuation/rank_free_curve_mixture_criterion.md
+SOURCE_HASH: afa155288e06fd1dd37138fabd611519d2d97644
+SUMMARY: Free-law rank rigidity for measurable mixtures of curve densities. Status: complete conditional positive criterion; independent audit requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/rank_free_curve_mixture_criterion.md
+
+FILE: research/2026-10-28-continuation/rank_free_curve_mixture_criterion_audit.md
+SOURCE_HASH: e89f69d5c3f4f3f87b20b2baa0d2603c06d342f9
+SUMMARY: Independent audit of the free curve-mixture criterion. Verdict: NO_GAP_FOUND in FCM1--5.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/rank_free_curve_mixture_criterion_audit.md
+
 FILE: research/2026-10-28-continuation/rank_free_radial_energy_criterion.md
 SOURCE_HASH: 08dedab62894e5bf1adfb0058876275cce60de47
 SUMMARY: Radial projection regularity pays the rank trace for free kinetic laws. Status: new conditional positive criterion; independent audit requested.
@@ -202,7 +268,7 @@ READ_NEXT: research/2026-10-28-continuation/rank_free_radial_energy_criterion.md
 
 FILE: research/2026-10-28-continuation/rank_free_radial_energy_criterion_audit.md
 SOURCE_HASH: 5a53bf2e9b6231673da746496b6b207d9ffbca43
-SUMMARY: Independent audit of the free-law radial-energy criterion. Scope and review status are in the source and its separate audits.
+SUMMARY: Independent audit of the free-law radial-energy criterion. Verdict: **NO_GAP_FOUND**, conditional on the cited published radial
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/rank_free_radial_energy_criterion_audit.md
 
@@ -214,7 +280,7 @@ READ_NEXT: research/2026-10-28-continuation/rank_free_rectifiable_phase_criterio
 
 FILE: research/2026-10-28-continuation/rank_free_rectifiable_phase_criterion_audit.md
 SOURCE_HASH: b54dee8ee5224c4a83db2f3e415f6b2623918aa1
-SUMMARY: Independent audit of the finite-length free-phase criterion. Scope and review status are in the source and its separate audits.
+SUMMARY: Independent audit of the finite-length free-phase criterion. Verdict: **NO_GAP_FOUND**, conditional on the cited Besicovitch
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/rank_free_rectifiable_phase_criterion_audit.md
 
@@ -298,7 +364,7 @@ READ_NEXT: research/2026-10-28-continuation/rank_logarithmic_separation_potentia
 
 FILE: research/2026-10-28-continuation/rank_moving_singular_carrier_audit.md
 SOURCE_HASH: 9cb37046b87cef6599a0b607fee3c7c9f5c00cc4
-SUMMARY: Independent audit of moving singular quantile carriers. Scope and review status are in the source and its separate audits.
+SUMMARY: Independent audit of moving singular quantile carriers. Verdict: **NO_GAP_FOUND** for MSC's explicit deterministic construction
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/rank_moving_singular_carrier_audit.md
 
@@ -313,6 +379,18 @@ SOURCE_HASH: 05213ec8e60ff9e9ad37414f0b89edd1483fab5d
 SUMMARY: Independent audit of moving singular quantile carriers. VERDICT: NO_GAP_FOUND.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/rank_moving_singular_quantile_carriers_audit.md
+
+FILE: research/2026-10-28-continuation/rank_periodic_integrated_martingale_rigidity.md
+SOURCE_HASH: fdf91338e4dd032f13377c325d2e2fa59e6e3009
+SUMMARY: Translating-periodic integrated martingales: no spatial moment is needed. Status: complete auxiliary strengthening; independent audit requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/rank_periodic_integrated_martingale_rigidity.md
+
+FILE: research/2026-10-28-continuation/rank_periodic_integrated_martingale_rigidity_audit.md
+SOURCE_HASH: 41290bf5483465102193ecf51004fc933bff7b64
+SUMMARY: Independent audit of moment-free periodic integrated-martingale rigidity. Verdict: **NO_GAP_FOUND** in PIM at Git blob
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/rank_periodic_integrated_martingale_rigidity_audit.md
 
 FILE: research/2026-10-28-continuation/rank_quantile_cantor_envelope.md
 SOURCE_HASH: 7dea2b33eeafde8a940551bebf9db90346f0777a
@@ -334,7 +412,7 @@ READ_NEXT: research/2026-10-28-continuation/rank_sharp_pair_finite_crossings.md
 
 FILE: research/2026-10-28-continuation/rank_sharp_pair_finite_crossings_audit.md
 SOURCE_HASH: ecfdffd20f8dd73b1f3a3d5804e55355ecde8669
-SUMMARY: Independent audit of finite sharp-pair crossings. VERDICT: NO_GAP_FOUND under the stated LSP/SCL inputs and actual stable
+SUMMARY: Independent audit of finite sharp-pair crossings. Scope and review status are in the source and its separate audits.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/rank_sharp_pair_finite_crossings_audit.md
 
@@ -394,7 +472,7 @@ READ_NEXT: research/2026-10-28-continuation/row_angular_hilbert_window_holder.md
 
 FILE: research/2026-10-28-continuation/row_angular_hilbert_window_holder_audit.md
 SOURCE_HASH: 594d54a21e0ccaf56b9eae7f1e95897979a083b9
-SUMMARY: Independent interface audit of the angular-plus-Hilbert window theorem. VERDICT: NO_GAP_FOUND in the AWH interface/closure proof, retaining AHE
+SUMMARY: Independent interface audit of the angular-plus-Hilbert window theorem. Scope and review status are in the source and its separate audits.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/row_angular_hilbert_window_holder_audit.md
 
@@ -412,7 +490,7 @@ READ_NEXT: research/2026-10-28-continuation/row_autonomous_velocity_singularity_
 
 FILE: research/2026-10-28-continuation/row_autonomous_velocity_singularity_source_audit.md
 SOURCE_HASH: b682bf0ec41d36c78bf123051373e579bd7dbec2
-SUMMARY: Independent audit of autonomous velocity singularity with smooth space. Scope and review status are in the source and its separate audits.
+SUMMARY: Independent audit of autonomous velocity singularity with smooth space. Verdict: **NO_GAP_FOUND** in AVS1--4.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/row_autonomous_velocity_singularity_source_audit.md
 
@@ -484,7 +562,7 @@ READ_NEXT: research/2026-10-28-continuation/row_dini_information_no_power_interp
 
 FILE: research/2026-10-28-continuation/row_dini_information_no_power_interpolation_audit.md
 SOURCE_HASH: b3ae27bfea120ee9b4b4e1dac90fe45bb206b56e
-SUMMARY: Independent audit of the exact-posterior no-power interpolation example. Scope and review status are in the source and its separate audits.
+SUMMARY: Independent audit of the exact-posterior no-power interpolation example. Verdict: **NO_GAP_FOUND**, for the explicitly analytic statement and scope.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/row_dini_information_no_power_interpolation_audit.md
 
@@ -604,13 +682,13 @@ READ_NEXT: research/2026-10-28-continuation/row_shell_resonance_pure_phase_singu
 
 FILE: research/2026-10-28-continuation/row_shell_resonance_pure_phase_singularity_counter_audit.md
 SOURCE_HASH: e46d8b275a618e469bc8e4825b1a031e2ffdcf5f
-SUMMARY: Independent audit of the shell-resonance singularity theorem. Scope and review status are in the source and its separate audits.
+SUMMARY: Independent audit of the shell-resonance singularity theorem. Verdict: NO_GAP_FOUND in the stated theorem and actual focal corollary.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/row_shell_resonance_pure_phase_singularity_counter_audit.md
 
 FILE: research/2026-10-28-continuation/row_shell_resonance_pure_phase_singularity_source_audit.md
 SOURCE_HASH: 1fc903ca6bb5f8b6101983b27b4e517ccd49129c
-SUMMARY: Independent audit of the shell-resonance singularity theorem. Scope and review status are in the source and its separate audits.
+SUMMARY: Independent audit of the shell-resonance singularity theorem. Verdict: **NO_GAP_FOUND** in HPS1--6, within the stated actual-law inputs
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/row_shell_resonance_pure_phase_singularity_source_audit.md
 
@@ -634,7 +712,7 @@ READ_NEXT: research/2026-10-28-continuation/row_smooth_shell_pure_phase_extensio
 
 FILE: research/2026-10-28-continuation/row_smooth_shell_pure_phase_extension_counter_audit.md
 SOURCE_HASH: d742102f55ffcb86cd8552c7cf91e7b717647706
-SUMMARY: Independent audit of smooth-shell pure phase singularity. Scope and review status are in the source and its separate audits.
+SUMMARY: Independent audit of smooth-shell pure phase singularity. Verdict: NO_GAP_FOUND.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/row_smooth_shell_pure_phase_extension_counter_audit.md
 
@@ -694,9 +772,15 @@ READ_NEXT: research/2026-10-28-continuation/source_curve_diffuse_occupation_entr
 
 FILE: research/2026-10-28-continuation/source_curve_diffuse_occupation_entropy_audit.md
 SOURCE_HASH: 8e7381429185de141bb8d438d755703f96808e94
-SUMMARY: Independent audit of curve-diffuse actual occupation and source. Scope and review status are in the source and its separate audits.
+SUMMARY: Independent audit of curve-diffuse actual occupation and source. Verdict: **NO_GAP_FOUND** for the occupation/source theorem and the
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/source_curve_diffuse_occupation_entropy_audit.md
+
+FILE: research/2026-10-28-continuation/source_curve_diffuse_occupation_entropy_second_audit.md
+SOURCE_HASH: 86886a74512ed51be2f522644df38698c544f238
+SUMMARY: Second audit of curve-diffuse occupation and entropy source. Verdict: **NO_GAP_FOUND** in CDO's stated auxiliary theorem and conditional
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_curve_diffuse_occupation_entropy_second_audit.md
 
 FILE: research/2026-10-28-continuation/source_dini_product_overlap_obstruction.md
 SOURCE_HASH: d055ef1b83802dcd8a00f1223886f12fcf00266c
@@ -727,6 +811,18 @@ SOURCE_HASH: cc5345b40e9ad2024ef9c2aa438ee3f5a02d53ab
 SUMMARY: Gaussian ranks give all spatial moments in the two-density diagnostic. Status: direct HFS corollary; independent check requested.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/source_hencl_gaussian_rank_profile.md
+
+FILE: research/2026-10-28-continuation/source_hencl_logarithmic_bv_construction.md
+SOURCE_HASH: 6b68770293120371608fd2a75f6ead2ab6d948e6
+SUMMARY: A Hencl diagnostic with logarithmic separation, Dini blur, and BV velocities. Status: complete strengthened construction; independent audit requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_hencl_logarithmic_bv_construction.md
+
+FILE: research/2026-10-28-continuation/source_hencl_logarithmic_bv_counter_audit.md
+SOURCE_HASH: 3d22c3823a8f645a49cf7c2c63f7bc832da5945b
+SUMMARY: Independent audit of logarithmic Hencl packing with BV velocities. Verdict: NO_GAP_FOUND in the strengthened deterministic construction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_hencl_logarithmic_bv_counter_audit.md
 
 FILE: research/2026-10-28-continuation/source_hencl_logarithmic_freezing_criterion.md
 SOURCE_HASH: a7279e50690546d2dc91a9633b3c008c1fb4c49e
@@ -772,7 +868,7 @@ READ_NEXT: research/2026-10-28-continuation/source_l1_ordered_flow_criterion.md
 
 FILE: research/2026-10-28-continuation/source_l1_ordered_flow_criterion_audit.md
 SOURCE_HASH: 6498d1647d4f1c3705f6d2e66872f15bfb97bd05
-SUMMARY: Independent audit of the L1 ordered-marginal criterion. Scope and review status are in the source and its separate audits.
+SUMMARY: Independent audit of the L1 ordered-marginal criterion. Verdict: **NO_GAP_FOUND in the stated scoped theorem.**
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/source_l1_ordered_flow_criterion_audit.md
 
@@ -784,7 +880,7 @@ READ_NEXT: research/2026-10-28-continuation/source_lipschitz_scalar_label_rigidi
 
 FILE: research/2026-10-28-continuation/source_lipschitz_scalar_label_rigidity_counter_audit.md
 SOURCE_HASH: 6d62f78bd84d77732d13c890cebae4a251c08027
-SUMMARY: Independent reconstruction of Lipschitz scalar-phase label rigidity. Scope and review status are in the source and its separate audits.
+SUMMARY: Independent reconstruction of Lipschitz scalar-phase label rigidity. Verdict: NO_GAP_FOUND in the stated auxiliary theorem.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/source_lipschitz_scalar_label_rigidity_counter_audit.md
 
@@ -794,11 +890,65 @@ SUMMARY: Actual-source coarea in moving frames and the missing line-time trace. 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/source_moving_frame_coarea.md
 
+FILE: research/2026-10-28-continuation/source_pathwise_phase_energy.md
+SOURCE_HASH: 248a3fc24e4a16f9a8409bb05019a94e3b0f12ec
+SUMMARY: The supercritical phase-energy estimate also holds along almost every path. Status: complete strengthening of SPE; independent audit requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_pathwise_phase_energy.md
+
+FILE: research/2026-10-28-continuation/source_pathwise_phase_energy_audit.md
+SOURCE_HASH: 459404ca987123c4dc7816448136292e033421c7
+SUMMARY: Independent audit of pathwise supercritical phase energy. Verdict: **NO_GAP_FOUND**.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_pathwise_phase_energy_audit.md
+
+FILE: research/2026-10-28-continuation/source_recent_jump_graph_concentration.md
+SOURCE_HASH: 73ebc23681a134788070df13b4397cba9743214f
+SUMMARY: A whole monokinetic law would concentrate every recent-jump posterior. Status: complete necessary-condition theorem; independent audit requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_recent_jump_graph_concentration.md
+
+FILE: research/2026-10-28-continuation/source_recent_jump_graph_concentration_quantile_audit.md
+SOURCE_HASH: ab94bb93e74880ac51e89bc9429a3c4dec95cbdc
+SUMMARY: Independent audit of recent-jump graph concentration. Verdict: NO_GAP_FOUND in RJG1--5, including its stated limitations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_recent_jump_graph_concentration_quantile_audit.md
+
 FILE: research/2026-10-28-continuation/source_separation_potential_tail.md
 SOURCE_HASH: 12b8408b7278616834285197f4a0d2b7eb8e7f5d
 SUMMARY: Persistent stable dynamics force a critical exponential tail in separation potentials. Status: new auxiliary necessary condition; independent audit requested.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/source_separation_potential_tail.md
+
+FILE: research/2026-10-28-continuation/source_subcritical_curve_mixture.md
+SOURCE_HASH: f3669f69649ab5993562b847539a4fc815f539d0
+SUMMARY: Subcritical actual phase occupation is a measurable mixture of curve densities. Status: complete auxiliary representation candidate; independent audit
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_subcritical_curve_mixture.md
+
+FILE: research/2026-10-28-continuation/source_subcritical_phase_length_diffuseness.md
+SOURCE_HASH: f157ce11569001a447f7e5e9c424b201f3cdbd78
+SUMMARY: Subcritical actual phase occupation is diffuse with respect to curve length. Status: complete auxiliary argument; independent audit requested.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_subcritical_phase_length_diffuseness.md
+
+FILE: research/2026-10-28-continuation/source_subcritical_phase_length_diffuseness_audit.md
+SOURCE_HASH: 6124843dd91ce7de1c1e4c4ea3e5a2092936b88b
+SUMMARY: Independent audit of subcritical phase-length diffuseness. Verdict: **NO_GAP_FOUND** in PCD at Git blob
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_subcritical_phase_length_diffuseness_audit.md
+
+FILE: research/2026-10-28-continuation/source_supercritical_phase_energy.md
+SOURCE_HASH: 949229a264af502508ae6230ff7a87a02d079adf
+SUMMARY: Actual phase occupation has energy above dimension one when sigma>1. Status: complete auxiliary actual-source theorem; independent audit
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_supercritical_phase_energy.md
+
+FILE: research/2026-10-28-continuation/source_supercritical_phase_energy_audit.md
+SOURCE_HASH: 1dc4102ef6e257901be4670d6d95be8c4f7f2d74
+SUMMARY: Independent audit of supercritical actual phase energy. Verdict: **NO_GAP_FOUND** in SPE1--SPE6 and their stated one-dimensional,
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_supercritical_phase_energy_audit.md
 
 FILE: research/2026-10-28-continuation/source_transverse_cantor_time_audit.md
 SOURCE_HASH: 868b643f0a0cd32cd4e20fad76770cd00ea65096
@@ -842,6 +992,12 @@ SUMMARY: Independent audit of the velocity-resolved source anomaly. Scope and re
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/source_velocity_resolved_anomaly_audit.md
 
+FILE: research/2026-10-28-continuation/source_weighted_entropy_bridge_check.md
+SOURCE_HASH: e5966b73c7c36bf1d4963d2525724699a0d7a510
+SUMMARY: Weighted pressureless entropy: checked scope and a mass-coordinate obstruction. Status: source check and conditional structural observation. The required
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
+READ_NEXT: research/2026-10-28-continuation/source_weighted_entropy_bridge_check.md
+
 FILE: research/2026-10-28-continuation/truncated_baseline_interlacing_density.md
 SOURCE_HASH: 289c16f3fa2521eea1e591e26979c92315bf116f
 SUMMARY: Finite interlacing preserves phase densities for a truncated stable baseline. Scope and review status are in the source and its separate audits.
@@ -853,3 +1009,4 @@ SOURCE_HASH: 4bd0f4b31b8dbcae0b0f85e07a2ce5e163105d2a
 SUMMARY: Independent audit of truncated-baseline interlacing. Scope and review status are in the source and its separate audits.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete source hypotheses and audit scopes control; the unrestricted target remains open.
 READ_NEXT: research/2026-10-28-continuation/truncated_baseline_interlacing_density_audit.md
+

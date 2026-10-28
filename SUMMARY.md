@@ -124,3 +124,8 @@ The [continuation map](research/2026-10-28-continuation/README.md) adds actual t
 ## Continuation b actual-source boundary milestone
 
 The [result map](research/2026-10-28-continuation/README.md) now distinguishes three audited facts: compact-prior information budgets do not interpolate to a power gain; two segregated subcritical-Lp populations can cross even with full spatial support and BV/cadlag velocities; and actual smooth-started stable kinetic laws can have purely singular FULL PHASE occupation while retaining spatial densities. None is a counterexample to the exact Holder target. New positive results exclude Lipschitz scalar and BV affine label geometries. The unresolved step must retain the actual martingale and persistent stable source.
+
+
+## Continuation b spatial Fourier milestone
+
+The [result map](research/2026-10-28-continuation/README.md) now includes an independently audited exact Holder theorem for kernels independent of position, for all dimensions, orders and contrasts. Its finite-jump Fourier proof preserves the marked-channel removal and both actual-law limits. New actual phase/path energy estimates, the combined logarithmic Hencl diagnostic and moment-free periodic martingale rigidity have separate scoped audits. Autonomous/affine-coordinate extensions and the unrestricted spatial-label problem remain active.
