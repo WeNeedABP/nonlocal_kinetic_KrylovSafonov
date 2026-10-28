@@ -79,7 +79,7 @@ Their phase errors are at most D1 eta L0. NDF3's common receiver and
 killed continuation in B_(3rho r)(v), of duration kappa(rho r)^sigma,
 adds error at most 3D1 kappa rho^(1+sigma).
 
-Choose rho and eta so the sum of these two errors is below 1/8;
+Choose rho and then eta<rho so the sum of these two errors is below 1/8;
 choose A>1/d0+eta+3rho+1; then choose r0 so small that r0<R/(2A)
 and (VCF2.1) is below 1/8. All retained paths are in D for initial
 distance greater than Ar. NDF's trimming to a common terminal-velocity

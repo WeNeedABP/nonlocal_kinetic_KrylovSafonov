@@ -62,6 +62,12 @@ Only the occupation consequence is used below. Every cadlag path on
 canonical law of (X,V) on C([0,T]) times D([0,T]); this is a standard
 Borel space. The preceding properties define a measurable set of
 full canonical-law measure. Use arbitrary fixed defaults outside it.
+If a proposed weight W also uses randomness beyond this canonical
+path, first replace it by its conditional expectation under dt times
+the original probability given (t,whole canonical path). The measurable
+Radon--Nikodym version of this projection preserves the weighted
+occupation and its finite total mass. Thus the weighted construction
+below may always use a jointly measurable canonical path functional.
 
 ## SCM3. A measurable Lipschitz completion of each BV phase path
 

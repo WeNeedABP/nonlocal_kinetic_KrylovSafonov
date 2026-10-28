@@ -129,3 +129,8 @@ The [result map](research/2026-10-28-continuation/README.md) now distinguishes t
 ## Continuation b spatial Fourier milestone
 
 The [result map](research/2026-10-28-continuation/README.md) now includes an independently audited exact Holder theorem for kernels independent of position, for all dimensions, orders and contrasts. Its finite-jump Fourier proof preserves the marked-channel removal and both actual-law limits. New actual phase/path energy estimates, the combined logarithmic Hencl diagnostic and moment-free periodic martingale rigidity have separate scoped audits. Autonomous/affine-coordinate extensions and the unrestricted spatial-label problem remain active.
+
+
+## Continuation b affine/focal and capacity milestone
+
+The [result map](research/2026-10-28-continuation/README.md) now records independently audited exact Holder estimates for one affine spacetime argument and normal matrix focal coordinates, uniformly over their geometric parameters, plus the bounded-curvature quadratic class at sigma>=1. Quantitative terminal projection concentration and actual crossing/spacetime capacity are also audited. The original unrestricted kernel problem is unchanged and unresolved; Minty/hinge boundary lifting and quantile contact/acceleration retain explicit unproved premises.

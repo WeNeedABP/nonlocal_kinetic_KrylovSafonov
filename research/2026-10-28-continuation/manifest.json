@@ -1,13 +1,43 @@
 {
-  "snapshot_utc": "2026-10-28T20:17:01.009830+00:00",
+  "snapshot_utc": "2026-10-28T20:59:44.099820+00:00",
   "target_status": "UNRESOLVED",
   "fixed_deadline_utc": "2026-10-28T23:32:15Z",
   "files": [
     {
       "path": "research/2026-10-28-continuation/README.md",
-      "git_blob_sha": "d6ae80f664bd7182846f8f5d43caa0a4002ca8a2",
+      "git_blob_sha": "30de2efec0f10c6482d871da34ba8fb863dffc1c",
       "title": "Continuation b \u2014 28 October 2026",
       "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/affine_scalar_exact_holder.md",
+      "git_blob_sha": "057585e7da4b220762ed0883627d86c75bc4adcd",
+      "title": "Exact Holder estimate when the coefficient has one affine spacetime argument",
+      "status": "Status: complete proper-class candidate, independent interface audit"
+    },
+    {
+      "path": "research/2026-10-28-continuation/affine_scalar_exact_holder_root_audit.md",
+      "git_blob_sha": "0e5f3491822014eea5c13cd4b2a7b51ecf195e9c",
+      "title": "Root reconstruction of the one-affine-argument Holder theorem",
+      "status": "Verdict: **NO_GAP_FOUND** in the new interface, conditional on the"
+    },
+    {
+      "path": "research/2026-10-28-continuation/affine_scalar_holder_countertest_audit.md",
+      "git_blob_sha": "4fe2eb69c0ffdd31cb6cc0cf1ddb4e93de687c7c",
+      "title": "Independent geometric and clock-interface audit of affine-scalar Holder rigidity",
+      "status": "Verdict: **NO_GAP_FOUND** in the interfaces and exact proper class"
+    },
+    {
+      "path": "research/2026-10-28-continuation/autonomous_one_dimensional_exact_holder.md",
+      "git_blob_sha": "64810fd2d8fae518d08c57393d4465ff69583ccd",
+      "title": "Exact Holder estimate for autonomous coefficients in one spatial dimension",
+      "status": "Status: complete proper-class candidate; independent review requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/autonomous_one_dimensional_exact_holder_coupling_audit.md",
+      "git_blob_sha": "90429042bbfb4510d6fe35cec1718f99220b1179",
+      "title": "Independent audit of the autonomous one-dimensional Holder interface",
+      "status": "Verdict: **NO_GAP_FOUND** in the stated proper-class theorem, with the"
     },
     {
       "path": "research/2026-10-28-continuation/counter_ac_moving_label_rigidity.md",
@@ -76,6 +106,18 @@
       "status": "VERDICT: NO_GAP_FOUND, importing the separately audited HLP/HLS construction."
     },
     {
+      "path": "research/2026-10-28-continuation/counter_minty_airy_reparametrization.md",
+      "git_blob_sha": "cff6855a772b8308ee44f92c6c9774b08426398a",
+      "title": "A bounded Hamiltonian representation of the Airy hinge current",
+      "status": "Status: exact local geometric reduction; independent review requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/counter_minty_airy_reparametrization_source_audit.md",
+      "git_blob_sha": "a6af61bcae06a9cd736d0f912eb21778d7af6d58",
+      "title": "Independent audit of the Minty Airy current representation",
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
       "path": "research/2026-10-28-continuation/counter_moving_null_carrier_exclusion.md",
       "git_blob_sha": "4348b98981da84ba8fead34ca6c05ce0305da1d0",
       "title": "Rough moving frames and smooth moving null carriers are avoided",
@@ -142,14 +184,38 @@
       "status": "Scope and review status are in the source and its separate audits."
     },
     {
+      "path": "research/2026-10-28-continuation/counter_uniform_bv_time_nonlinear_label_rigidity.md",
+      "git_blob_sha": "61754b77f772ba319180722bacb733b94956dc9c",
+      "title": "Nonlinear spatial labels cannot use a uniformly BV moving scalar frame",
+      "status": "Status: auxiliary rigidity candidate; independent review requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/counter_uniform_bv_time_nonlinear_label_rigidity_source_audit.md",
+      "git_blob_sha": "d8fae2770ada153d8f379cec4de6cdf469824abe",
+      "title": "Independent audit of the uniformly BV nonlinear scalar-frame exclusion",
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
       "path": "research/2026-10-28-continuation/coupling_autonomous_positive_velocity_clock.md",
       "git_blob_sha": "dc9eb88acb4c9dba1cd16ea43dfc93d147018c20",
       "title": "Fourier smoothing of a physical clock on a positive velocity slab",
       "status": "Status: auxiliary killed-law theorem, audit requested. This is not a"
     },
     {
+      "path": "research/2026-10-28-continuation/coupling_bounded_drift_clock_fourier.md",
+      "git_blob_sha": "8402a0b116db73246ab251ccabfdb4570b319e7b",
+      "title": "Bounded velocity drift in the killed Fourier clock estimates",
+      "status": "Status: auxiliary extension, independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_bounded_drift_countertest_audit.md",
+      "git_blob_sha": "77708beae43ce36bbc45ac86d9856d8d7c3c3d86",
+      "title": "Independent audit of bounded drift in the Fourier clock contraction",
+      "status": "Verdict: **NO_GAP_FOUND** in the stated range 1<=sigma<2."
+    },
+    {
       "path": "research/2026-10-28-continuation/coupling_nondegenerate_vector_clock_fourier.md",
-      "git_blob_sha": "e4dc994a18a98c4db37116d5db18882132f04d07",
+      "git_blob_sha": "d2c2767aaffa207150a5a540854c49a80cc118ef",
       "title": "Nondegenerate vector clocks: actual killed Fourier contraction",
       "status": "Status: auxiliary extension of NDF/NMC, independent audit requested."
     },
@@ -178,6 +244,18 @@
       "status": "Verdict: **NO_GAP_FOUND** for their precise auxiliary statements."
     },
     {
+      "path": "research/2026-10-28-continuation/coupling_time_dependent_linear_transport_coupling_audit.md",
+      "git_blob_sha": "f1370f1ec3659db817b98c12ecdbbd9431db16eb",
+      "title": "Independent audit of deterministic linear-transport Fourier smoothing",
+      "status": "Verdict: **NO_GAP_FOUND**."
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_time_dependent_linear_transport_fourier.md",
+      "git_blob_sha": "967f32cd70df5c97f3097277d9c38ce60f505ead",
+      "title": "Fourier smoothing with deterministic time-dependent linear transport",
+      "status": "Status: complete auxiliary candidate; independent audit requested."
+    },
+    {
       "path": "research/2026-10-28-continuation/coupling_transverse_multistep_bound.md",
       "git_blob_sha": "a487a001bc6eaa4c40346d20afa2657060fdc189",
       "title": "Every coadapted alignment during a transverse passage pays the kinetic scale",
@@ -196,6 +274,66 @@
       "status": "Status: auxiliary theorem and deterministic large-drift comparison;"
     },
     {
+      "path": "research/2026-10-28-continuation/coupling_vector_clock_counter_audit.md",
+      "git_blob_sha": "4c028665f2ff6d9ad10678dc59e074c9d4220b38",
+      "title": "Independent audit of nondegenerate vector-clock Fourier smoothing",
+      "status": "Verdict: **NO_GAP_FOUND**. The updated source explicitly includes the"
+    },
+    {
+      "path": "research/2026-10-28-continuation/coupling_vector_clock_second_audit.md",
+      "git_blob_sha": "07be3938704a0bcbb8d6c87f5b7882f46d601e47",
+      "title": "Independent audit of nondegenerate vector clocks",
+      "status": "Verdict: **NO_GAP_FOUND** for the stated auxiliary theorem. This audit"
+    },
+    {
+      "path": "research/2026-10-28-continuation/focal_kernel_exact_holder.md",
+      "git_blob_sha": "b76783d4bd6fa256cbd3e6757b4735d948f180ff",
+      "title": "Exact Holder estimate for kernels depending on a free focal coordinate",
+      "status": "Status: complete proper-class candidate; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/focal_kernel_holder_countertest_audit.md",
+      "git_blob_sha": "c60f8090c7f857ce6c72da5cb8ef3a836d1a7c2f",
+      "title": "Independent raw-law and label-interface audit of focal kernels",
+      "status": "Verdict: **NO_GAP_FOUND** in the stated proper class, conditional on"
+    },
+    {
+      "path": "research/2026-10-28-continuation/focal_kernel_holder_coupling_audit.md",
+      "git_blob_sha": "e5f498a58e521ce0d3968a9074d09d825e52dac2",
+      "title": "Independent audit of the free-focal coefficient Holder theorem",
+      "status": "Verdict: **NO_GAP_FOUND** for the stated proper-class theorem, with its"
+    },
+    {
+      "path": "research/2026-10-28-continuation/nonlinear_scalar_phase_clock_obstruction.md",
+      "git_blob_sha": "21ea5782cdf66e8d6079ef8ddcdfea4b709226f5",
+      "title": "Which nonlinear scalar phases preserve a velocity-only clock?",
+      "status": "Status: elementary local rigidity statement and exact obstruction to"
+    },
+    {
+      "path": "research/2026-10-28-continuation/nonnormal_focal_encoding_counter_audit.md",
+      "git_blob_sha": "5d5d9663504cd2f82f2be770b7be8fc3a5826cab",
+      "title": "Independent audit of the nilpotent focal encoding",
+      "status": "Verdict: **NO_GAP_FOUND** in the stated exact algebra and conditional"
+    },
+    {
+      "path": "research/2026-10-28-continuation/nonnormal_focal_nilpotent_encoding.md",
+      "git_blob_sha": "deafb636cca9f0364ae44874246b813cfcda5e7c",
+      "title": "A nonnormal focal matrix can encode general lower-dimensional coefficients",
+      "status": "Status: exact algebraic warning and a conditional smooth-coefficient"
+    },
+    {
+      "path": "research/2026-10-28-continuation/normal_focal_holder_coupling_audit.md",
+      "git_blob_sha": "b158ddb7da749edd66f2c6afebbb530456cafe5b",
+      "title": "Independent audit of normal and controlled-similarity focal matrices",
+      "status": "Verdict: **NO_GAP_FOUND** for NFH1 and the precisely quantified NFH5"
+    },
+    {
+      "path": "research/2026-10-28-continuation/normal_focal_kernel_exact_holder.md",
+      "git_blob_sha": "9e7210dadbf55a100d7afb4a9daf27231bc290d5",
+      "title": "Exact Holder estimate for normal matrix focal coordinates",
+      "status": "Status: complete proper-class candidate; independent audit requested."
+    },
+    {
       "path": "research/2026-10-28-continuation/position_independent_exact_holder.md",
       "git_blob_sha": "94d5aba1342b871016686e06c4137afea11b685e",
       "title": "Exact Holder estimate for position-independent increment-even kernels",
@@ -206,6 +344,18 @@
       "git_blob_sha": "c7f67091f5850bac927673bf26b7548d2c4cdea8",
       "title": "Independent audit of the position-independent exact Holder closure",
       "status": "Verdict: **NO_GAP_FOUND**, conditional on the explicitly cited and"
+    },
+    {
+      "path": "research/2026-10-28-continuation/quadratic_scalar_holder_countertest_audit.md",
+      "git_blob_sha": "0aeef54228f680f9ce95e9ad7a16c0600c7b8b35",
+      "title": "Independent audit of the quadratic-phase proper class",
+      "status": "Verdict: **NO_GAP_FOUND** in the stated proper class, conditional on"
+    },
+    {
+      "path": "research/2026-10-28-continuation/quadratic_scalar_phase_exact_holder.md",
+      "git_blob_sha": "8b9c91ae6086a0f18fdff10823b3a7892eb0ae67",
+      "title": "Exact Holder estimate for a quadratic moving phase, sigma at least one",
+      "status": "Status: proper-class candidate, independent audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/rank_core_receiver_closure_probe.md",
@@ -316,6 +466,18 @@
       "status": "Status: proposed strengthening of HTC; independent audit requested."
     },
     {
+      "path": "research/2026-10-28-continuation/rank_hencl_pure_jump_compensator_obstruction.md",
+      "git_blob_sha": "5afab05744409a23efa0cef7856e86becb06a5e9",
+      "title": "The Hencl BV velocities are pure jump, with predictable atomic compensators",
+      "status": "Status: complete consequence of the audited HBP construction;"
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_hencl_pure_jump_countertest_audit.md",
+      "git_blob_sha": "1383dc629877d2367f30e765e499fc97b3697d43",
+      "title": "Independent audit of the pure-jump Hencl compensator diagnostic",
+      "status": "Verdict: **NO_GAP_FOUND** in HPJ1--HPJ4."
+    },
+    {
       "path": "research/2026-10-28-continuation/rank_local_density_exclusion.md",
       "git_blob_sha": "b73a9df44e28a7ab6fe24439c0e070482d0aeb7b",
       "title": "A sharp failure law cannot have a dual-density patch anywhere",
@@ -392,6 +554,12 @@
       "git_blob_sha": "41290bf5483465102193ecf51004fc933bff7b64",
       "title": "Independent audit of moment-free periodic integrated-martingale rigidity",
       "status": "Verdict: **NO_GAP_FOUND** in PIM at Git blob"
+    },
+    {
+      "path": "research/2026-10-28-continuation/rank_projection_power_no_phase_energy.md",
+      "git_blob_sha": "4ea29088f9feddfda09d4fb43bcf78e3f8cacb08",
+      "title": "Uniform power bounds for every projection do not force phase energy above one",
+      "status": "Status: complete measure-theoretic countertest, not an actual kinetic law."
     },
     {
       "path": "research/2026-10-28-continuation/rank_quantile_cantor_envelope.md",
@@ -754,6 +922,18 @@
       "status": "Status: precise reduction and primary-source countertest of one proposed"
     },
     {
+      "path": "research/2026-10-28-continuation/source_ballistic_proxy_dini_transfer.md",
+      "git_blob_sha": "f50bcf58781924746cad4e53b6a7928fc091abd6",
+      "title": "Time-retaining ballistic proxies inherit a Dini overlap budget",
+      "status": "Status: complete quantitative transfer lemma; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_ballistic_proxy_dini_transfer_audit.md",
+      "git_blob_sha": "6f0d2846b96f51890cdfe994bc441a074ea1a97e",
+      "title": "Independent audit of the ballistic-proxy Dini transfer",
+      "status": "Verdict: **NO_GAP_FOUND** in BPD at Git blob"
+    },
+    {
       "path": "research/2026-10-28-continuation/source_branching_entropy_layer.md",
       "git_blob_sha": "839288c098831b3cf7188fa8859eedc91abe36f8",
       "title": "Exact concentration layer in the finite-jump graph diagnostic",
@@ -794,6 +974,18 @@
       "git_blob_sha": "7b9a95952a87a397895dd6e3167c18fa55052285",
       "title": "Independent audit of the Dini/product-trace obstruction",
       "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_full_stable_legendre_extension.md",
+      "git_blob_sha": "fe7f2b2a60cf33e7f9cd182f0bf86a427b7c5af7",
+      "title": "Full-stable mass-coordinate defects when sigma exceeds one",
+      "status": "Status: auxiliary extension candidate; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_full_stable_legendre_extension_audit.md",
+      "git_blob_sha": "62ae432bb9dd9194ce6718ed8721298b16f8dcee",
+      "title": "Independent audit of the full-stable Legendre extension",
+      "status": "Verdict: **NO_GAP_FOUND** under the stated hypotheses and inherited TFS/MRE."
     },
     {
       "path": "research/2026-10-28-continuation/source_hencl_full_spatial_support.md",
@@ -850,6 +1042,24 @@
       "status": "Scope and review status are in the source and its separate audits."
     },
     {
+      "path": "research/2026-10-28-continuation/source_hinge_hamiltonian_entropy_gap.md",
+      "git_blob_sha": "1de4c8f8647a7b8537e221f062b397c4116d004d",
+      "title": "Hinge entropy as an oriented Hamiltonian current",
+      "status": "Status: exact scalar reduction; level-source disintegration remains unproved."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_inverse_gap_moments.md",
+      "git_blob_sha": "c4f5847857679ad5cee93c495f144f5ac590925b",
+      "title": "Small inverse moments of actual velocity and spatial gaps",
+      "status": "Status: direct quantitative corollary of the twice-audited PTC theorem."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_inverse_hinge_level_regularities.md",
+      "git_blob_sha": "db51ad8712b7a2cb15f21a4043ba85b422ded8fd",
+      "title": "An inverse hinge coordinate with superquadratic tangential derivative",
+      "status": "Status: auxiliary coordinate and integrability calculation; boundary"
+    },
+    {
       "path": "research/2026-10-28-continuation/source_l1_flow_stable_exclusion.md",
       "git_blob_sha": "8aecec6a2640b3d47143107aab33ee3b41030c6e",
       "title": "A local L1 marginal-flow patch already excludes the stable label",
@@ -892,6 +1102,18 @@
       "status": "Status: auxiliary positive projection theorem plus an exact non-implication."
     },
     {
+      "path": "research/2026-10-28-continuation/source_partial_legendre_pressure_defect.md",
+      "git_blob_sha": "4117388d323db5f3274ecb4916f9ffb25daebeec",
+      "title": "Partial Legendre pressure defect for an actual kinetic martingale",
+      "status": "Status: auxiliary structural theorem; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_partial_legendre_pressure_defect_audit.md",
+      "git_blob_sha": "2d7f43a3e4eb57de6e4df27d89b6b498bea619df",
+      "title": "Independent audit of the partial-Legendre pressure defect",
+      "status": "Verdict: **NO_GAP_FOUND** in PLD at Git blob"
+    },
+    {
       "path": "research/2026-10-28-continuation/source_pathwise_phase_energy.md",
       "git_blob_sha": "248a3fc24e4a16f9a8409bb05019a94e3b0f12ec",
       "title": "The supercritical phase-energy estimate also holds along almost every path",
@@ -902,6 +1124,48 @@
       "git_blob_sha": "459404ca987123c4dc7816448136292e033421c7",
       "title": "Independent audit of pathwise supercritical phase energy",
       "status": "Verdict: **NO_GAP_FOUND**."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_power_terminal_projection_concentration.md",
+      "git_blob_sha": "b2e48bd3e2adf15c23fc469d1f9b6860b004ccca",
+      "title": "Actual terminal linear projections satisfy a power small-ball estimate",
+      "status": "Status: complete auxiliary quantitative theorem; independent audit"
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_power_terminal_projection_concentration_audit.md",
+      "git_blob_sha": "e186a2682c2534d91c2c9efce5d7206a1a6d5408",
+      "title": "Independent audit of terminal projection power concentration",
+      "status": "Verdict: **NO_GAP_FOUND** in the stated auxiliary theorem."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_power_terminal_projection_concentration_coupling_audit.md",
+      "git_blob_sha": "42a7a25cae5f99aa48b277d21672b37f973daebf",
+      "title": "Independent audit of power concentration for terminal projections",
+      "status": "Verdict: **NO_GAP_FOUND** for the stated auxiliary theorem."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_quantile_acceleration_exclusion.md",
+      "git_blob_sha": "7556d9a14261b2ecc3f8af1914345d7280c7b22e",
+      "title": "Finite total quantile acceleration excludes an AC whole velocity graph",
+      "status": "Status: conditional actual-source exclusion; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_quantile_acceleration_exclusion_audit.md",
+      "git_blob_sha": "c12cbe9cc51c5f3b083a6b669ebeb27bf0d2ec0c",
+      "title": "Independent audit of finite-quantile-acceleration exclusion",
+      "status": "Verdict: **NO_GAP_FOUND** in QAE at Git blob"
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_quantile_defect_contact_budget.md",
+      "git_blob_sha": "525170e4197cef48f2aa7ad67e98b76c0bb266c9",
+      "title": "A positive contact budget for the partial Legendre defect",
+      "status": "Status: auxiliary necessary-condition theorem; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_quantile_defect_contact_budget_audit.md",
+      "git_blob_sha": "a4bd8c201a0b0743c96aeb6a0b867ddd576bb964",
+      "title": "Independent audit of the positive quantile contact budget",
+      "status": "Verdict: **NO_GAP_FOUND** in the stated conditional theorem."
     },
     {
       "path": "research/2026-10-28-continuation/source_recent_jump_graph_concentration.md",
@@ -922,10 +1186,28 @@
       "status": "Status: new auxiliary necessary condition; independent audit requested."
     },
     {
+      "path": "research/2026-10-28-continuation/source_spacetime_and_crossing_capacity.md",
+      "git_blob_sha": "1cff9d0396746aaf247d60ac28aa324ca99ccecb",
+      "title": "Power capacity bounds for actual spacetime occupation and crossing times",
+      "status": "Status: complete corollaries of audited PTC; independent audit requested."
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_spacetime_and_crossing_capacity_audit.md",
+      "git_blob_sha": "d61e6f0f2bad32ba435792fcfcf42d65bfd3e7c7",
+      "title": "Independent audit of spacetime and crossing-time capacity",
+      "status": "Scope and review status are in the source and its separate audits."
+    },
+    {
       "path": "research/2026-10-28-continuation/source_subcritical_curve_mixture.md",
-      "git_blob_sha": "f3669f69649ab5993562b847539a4fc815f539d0",
+      "git_blob_sha": "91f20428325187d7bf5bfed3c7abdda23ea95033",
       "title": "Subcritical actual phase occupation is a measurable mixture of curve densities",
       "status": "Status: complete auxiliary representation candidate; independent audit"
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_subcritical_curve_mixture_audit.md",
+      "git_blob_sha": "f579bf5e93f8b2b1fdc927683fe91f550d2d61f7",
+      "title": "Independent audit of the subcritical curve-mixture representation",
+      "status": "Verdict: NO_GAP_FOUND in SCM1--5."
     },
     {
       "path": "research/2026-10-28-continuation/source_subcritical_phase_length_diffuseness.md",
@@ -938,6 +1220,24 @@
       "git_blob_sha": "6124843dd91ce7de1c1e4c4ea3e5a2092936b88b",
       "title": "Independent audit of subcritical phase-length diffuseness",
       "status": "Verdict: **NO_GAP_FOUND** in PCD at Git blob"
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_subcritical_tangent_gap_countertest_audit.md",
+      "git_blob_sha": "78e6480c07bb318ad7890e678caa0f967d213eb8",
+      "title": "Complementary audit of the physical tangent-parameter obstruction",
+      "status": "Verdict: **NO_GAP_FOUND** in STP1 and STP3--STP4, and in the original"
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_subcritical_tangent_parameter_gap.md",
+      "git_blob_sha": "6337e147ce7628e8d09a32a884bb4efd3402bcf6",
+      "title": "Subcritical phase curves and physical tangent-line parameters have different geometry",
+      "status": "Status: complete auxiliary refinement and transfer obstruction;"
+    },
+    {
+      "path": "research/2026-10-28-continuation/source_subcritical_universal_radial_audit.md",
+      "git_blob_sha": "a9abc50ffdb91b590837243a50b624cd7f9a8b94",
+      "title": "Independent audit of the strengthened universal radial-projection argument",
+      "status": "Scope and review status are in the source and its separate audits."
     },
     {
       "path": "research/2026-10-28-continuation/source_supercritical_phase_energy.md",
@@ -998,6 +1298,18 @@
       "git_blob_sha": "e5966b73c7c36bf1d4963d2525724699a0d7a510",
       "title": "Weighted pressureless entropy: checked scope and a mass-coordinate obstruction",
       "status": "Status: source check and conditional structural observation. The required"
+    },
+    {
+      "path": "research/2026-10-28-continuation/symmetric_focal_holder_coupling_audit.md",
+      "git_blob_sha": "4dcc171ce2c7c035a41d2abfa711c9f6f59d8b42",
+      "title": "Independent audit of the symmetric-matrix focal Holder theorem",
+      "status": "Verdict: **NO_GAP_FOUND** with the stated original-classical reduction"
+    },
+    {
+      "path": "research/2026-10-28-continuation/symmetric_focal_kernel_exact_holder.md",
+      "git_blob_sha": "dd1475c8dab5d9d17c311369ce1ed1a7b92b405b",
+      "title": "Exact Holder estimate for symmetric matrix focal coordinates",
+      "status": "Status: complete proper-class candidate; independent audit requested."
     },
     {
       "path": "research/2026-10-28-continuation/truncated_baseline_interlacing_density.md",
