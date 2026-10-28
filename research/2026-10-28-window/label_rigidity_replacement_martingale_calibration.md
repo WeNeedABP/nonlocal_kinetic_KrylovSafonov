@@ -3,7 +3,8 @@
 Date: 2026-10-28. Author: `/root/label_rigidity`.
 Status: explicit calibration delimiting the LRO obstruction.
 
-Use LRO's ONE deterministic log-periodic kernel, symbols psi(n), smooth
+Work in dimension one with 1<sigma<2, exactly as in LRO. Use LRO's ONE
+deterministic log-periodic kernel, symbols psi(n), smooth
 g_N, and actual additive kinetic law. Its stationary field
 alpha(C+g_N(V_t)) has small actual source variation but is not itself a
 martingale. The source maintains every high-frequency mode for the whole

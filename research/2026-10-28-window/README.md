@@ -74,3 +74,13 @@ The [fourth root reconstruction](root_fourth_results_audit.md) records exact sco
 | [LRO](label_rigidity_actual_l1_replacement_obstruction.md) | Actual one-color source/energy budgets do not control scalar-kernel replacement, even with smooth fields. | No two-tag anchors or bounded pointwise source; not a target counterexample. |
 
 [Sixth root reconstruction](root_sixth_results_audit.md) records complete reads and independent derivations. The active next step uses the SPECIAL sharp-profile anchors and PDE slack in WSB, or the exact conditional rank current in RDM. The unrestricted target remains unresolved.
+
+## Final research probes before the fixed boundary
+
+The unrestricted target is still UNRESOLVED. AMV proves a vanishing actual replacement response for additive Haar dynamics using 1<p<2; AAP extends this to arbitrary initial velocity laws, deterministic time-dependent additive actual kernels and predictable bounded increment-even comparison rows at a fixed positive horizon. These are velocity-only, additive-law calibrations, not the full variable-coefficient theorem.
+
+IPB constructs intrinsic nested posterior bands under ANY actual tagged prior. Their L^(4/3) norms sum to O(alpha^(1/6)) at the sharp color/modulus scale. The physical compensator and BETWEEN-TAG coefficient-reveal commutator remain unproved; within-tag observation BDG does not pay either. ARO's all-order actual one-color replacement obstruction lacks the exact unclipped profile martingale and two-anchor package, so those extra structures are the next necessary inputs.
+
+In dimension one, IPR identifies a sufficient inverse-pressure initial/flux budget giving conditional rank-derivative L^(8/7), hence the rank trace. Its initial inverse pressure, third-moment flux and boundary passage are open. IPH's checked blur identity leaves a weighted fourth-moment debt and does not close these estimates. TAC refutes static conditional-Bessel shortcuts; a later wrapped finite-band current candidate remains UNVERIFIED.
+
+Root read/reconstructed these claims and their precise limitations in research/2026-10-28-window/root_final_frontier_reconstruction.md. The immediate executable action is to use FMC's fixed positive horizon and finite annulus under the ORIGINAL law, retaining the exact unclipped profile martingale and both anchors, and bound its signed coefficient-reveal response by IPB plus a separately paid between-tag commutator. The WSB positive debit after PDE slack is the equivalent concrete selector route.

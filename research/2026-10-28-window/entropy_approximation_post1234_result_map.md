@@ -140,10 +140,114 @@ source scopes and exact hashes are in their respective audit files.
   `entropy_approximation_focal_restart_audit.md`,
   `0f4eedfb082970d213fc6cc52415f21b443d29f3`, NO_GAP_FOUND.
 
-The current original-target frontier is persistent radial variance on
-arbitrarily long logarithmic windows. The new theorems impose a fixed
-budget that ellipticity alone does not supply. Their entropy conclusions
-apply to the specially constructed failure limits with a GLOBAL square
-budget; they do not assert phase-density estimates for every actual law
-of every finite-window coefficient. No general all-time spatial-label
-rigidity or complete unrestricted Holder resolution is claimed.
+The later results below go beyond radius-independent references and
+persistent periodic radial variance. Their entropy conclusions still
+apply to specified reference classes or specially constructed failure
+limits, not to every actual law of every finite-window coefficient.
+No general all-time spatial-label rigidity or complete unrestricted
+Holder resolution is claimed.
+
+## Audited reference and closure advances after 15:15 UTC
+
+- **LPE and LPW, arbitrary measurable log-periodic radial references.**
+  `entropy_approximation_log_periodic_entropy.md`,
+  `7889a684e44c9703589e8abe30d22333e194ab45`, proves actual entropy with
+  cost C(1+P0), even for a continuum of arbitrary phase-indexed coefficient
+  labels and periods approaching zero. The geometric atomic-channel
+  posterior estimate is proved directly. Audit:
+  `entropy_approximation_log_periodic_entropy_audit.md`,
+  `f327f73d1e2c74b7f65b5fab31f3426e1fa28e9d`, NO_GAP_FOUND.
+  `entropy_approximation_log_periodic_window_holder.md`,
+  `8ecc7a9b5c5b801665c3be53f6bf22c60a6c44e4`, supplies the exact classical
+  Holder theorem under long-window approximation by such references.
+  Its explicit control proof uses
+  `original_classical_log_periodic_realization.md`,
+  `7c4c13f36ccfd97fc72d37da0fc283f02020e3ac`, including the zero-period
+  angular limit. Full theorem audit:
+  `counterexample_probe_log_periodic_holder_audit.md`,
+  `417731a429dd6870c16a4549cec04567ce322936`, NO_GAP_FOUND.
+  The short-window condition is vacuous when L<=P0; the theorem supplies
+  a sufficiently longer window and does not authorize circular
+  periodization of an arbitrary coefficient.
+
+- **RCH, general deterministic radial-channel entropy and its cost floor.**
+  `radial_channel_entropy_extension.md`,
+  `2a76edc3f9e01af8677fdbdc7f11df06e2387a6f`, proves entropy and actual
+  communication from a radial disintegration with finite total stable
+  shell cost. It includes bounded-length aperiodic log-radius tilings.
+  Its independent-label lower bound is
+  `(epsilon sqrt(N)-sqrt(E_tot))_+^2<=C M^2 C_tot`.
+  Thus uniform channel complexity cannot approximate arbitrary independent
+  full-amplitude radial blocks. Audit:
+  `radial_channel_entropy_extension_audit.md`,
+  `58c9fa169ca3842e5411bbe12e82153be666093c`, NO_GAP_FOUND.
+
+- **UCE, closure of actual conditional entropy without reference geometry.**
+  `uniform_conditional_entropy_closure.md`,
+  `c62c68e07c0ff1aea103ba2bf5902daa6be474ae`, passes fixed-smoothing
+  limsup bounds first through the actual-law limit, then removes smoothing,
+  then extends continuous past weights to arbitrary deterministic past
+  events. Independent marking and the exact finite-channel no-jump
+  likelihood preserve the conditional bound without a rare-event divisor.
+  The argument applies again in the outer LSP limit. Audit:
+  `reset_trace_uniform_conditional_entropy_audit.md`,
+  `7f99515e1f980d1b89c043e311ae26df8fe96a0f`, NO_GAP_FOUND.
+
+- **CWH, strongest new classical Holder theorem from this branch.**
+  `entropy_approximation_channel_window_holder.md`,
+  `18fe82f66df4f23ec3d89ec16fe0f724f7fa3a04`, allows the deterministic
+  radial-channel geometry to vary with the coefficient and window, shared
+  across base rows within each chosen window. Joint measurable reference
+  fields and uniform amplitude/channel/square-error budgets are explicit
+  data. At fixed auxiliary smoothing, errors outside the growing log
+  window and below the microscopic cutoff vanish independently of their
+  relative scales. Original-classical realization, then UCE, preserves
+  actual entropy even when no limiting reference geometry is identified.
+  This gives the exact target conclusion for the stated proper class.
+  Full independent audits:
+  `entropy_approximation_channel_window_holder_audit.md`,
+  `c2b38e559a6f92ea1d15acb3a7e87bd4244e8bdb`; and
+  `counterexample_probe_channel_window_holder_audit.md`,
+  `3edb78f227e6a16ac8936c67af373c9198366cc4`. Both NO_GAP_FOUND.
+
+- **TAC, the two-anchor and posterior-complexity boundary.**
+  `entropy_approximation_two_anchor_channel_diagnostic.md`,
+  `80d0ea9e222235d395f5caab4497db09d6f0ab8d`, gives the exact
+  occupation-projection necessary test, an initial sharp two-anchor
+  geometry with zero color energy but arbitrarily large full coefficient
+  complexity, and the conditional-Bessel counterexample proposed by root.
+  The latter is realized by both Gaussian and triangular posteriors.
+  It does not refute the full signed centered current or construct an
+  actual fixed-positive-time sharp PDE failure. Audit:
+  `reset_trace_two_anchor_channel_diagnostic_audit.md`,
+  `1f15684b966a6484c2e9cdbe54c074284dc5bae5`, NO_GAP_FOUND.
+
+- **IPR, a fresh audit of the source-sensitive rank-trace criterion.**
+  `entropy_approximation_inverse_pressure_audit.md`,
+  `4f02666494c2441329b9c5e0d61f50c7091797ba`, checks source
+  `inverse_pressure_rank_trace_criterion.md`,
+  `1bef2bc4c52807268a3714e3459bfad669186ad8`. An initial inverse-pressure
+  bound plus the positive cubic-flux budget would give actual rank
+  derivatives in L^(8/7), hence the existing conditional rank trace.
+  Verdict NO_GAP_FOUND at this CONDITIONAL scope; the pressure and flux
+  bounds are not established for the unrestricted stable law.
+
+Additional scoped audit: `entropy_approximation_quasiperiodic_scope_audit.md`,
+`7f875bb6079ce0fb7926f597926223040775dfe8`, checks why arbitrary Borel
+fields on one fixed irrational two-frequency torus orbit encode every
+radial kernel and cannot be paid by torus-Haar norms. A separate candidate,
+`entropy_approximation_centered_current_candidate.md`,
+`e84c268b94f59befae68ce9ecb60f2a6574797df`, is explicitly UNVERIFIED:
+its periodic-observation/current calculations and Euclidean interfaces
+must be checked before it can be used for any claim.
+
+The remaining original-target frontier is unbounded independent radial
+coefficient-label complexity under actual sharp failure occupation.
+CWH removes reference-geometry closure, but ellipticity alone does not
+supply its finite complexity/approximation budget. Exact two-anchor
+geometry and energy do not algebraically supply it either. A successful
+unrestricted proof must exploit the global actual profile equation,
+signed label-current cancellation, or an independently proved conditional
+rank/occupation trace. The strongest concrete next obligations are TAC5's
+fixed-time signed-current test and IPR4's inverse-pressure/cubic-flux
+budget, with all stated actual-law hypotheses retained.

@@ -78,8 +78,7 @@ prove a fixed-budget actual-law error bound using the sharp profile's PDE slack
 and both anchors. Small source and energy alone do not suffice. The general
 [reset trace criterion](fast_reset_trace_resolution_criterion_20261027a.md)
 and [fixed-horizon mixed current](finite_scale_mixed_current_reduction_20261027a.md)
-remain precise alternative obligations. The improved posterior entropy budget
-still has a power-scale transport loss; it does not close either route.
+remain precise alternative obligations. The new [intrinsic posterior-band estimate](research/2026-10-28-window/intrinsic_posterior_band_budget.md) gives an O(alpha^(1/6)) information budget under arbitrary actual tagged priors. Its physical response and between-tag coefficient commutator remain unpaid. [Actual additive dynamics](research/2026-10-28-window/reset_trace_additive_actual_prior_replacement.md) provide a vanishing-response calibration, with an explicitly additive actual-law restriction. The [final frontier reconstruction](research/2026-10-28-window/root_final_frontier_reconstruction.md) records the exact next fixed-annulus, positive-horizon current test and conditional inverse-pressure alternative.
 
 ## Failed shortcuts and preservation
 

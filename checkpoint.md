@@ -151,6 +151,17 @@ Root fully reconstructed the OCM/AOC, RCE/ARE, RWV, and TPC/TET interfaces; exac
 
 Root's full reconstruction scope and the exact remaining obligations are in `research/2026-10-28-window/root_sixth_results_audit.md`. Complete proofs, audits, diagnostics and provenance are preserved. No proper-class result is silently promoted to the unrestricted theorem.
 
+
+## Final research probes before the fixed boundary
+
+The unrestricted target is still UNRESOLVED. AMV proves a vanishing actual replacement response for additive Haar dynamics using 1<p<2; AAP extends this to arbitrary initial velocity laws, deterministic time-dependent additive actual kernels and predictable bounded increment-even comparison rows at a fixed positive horizon. These are velocity-only, additive-law calibrations, not the full variable-coefficient theorem.
+
+IPB constructs intrinsic nested posterior bands under ANY actual tagged prior. Their L^(4/3) norms sum to O(alpha^(1/6)) at the sharp color/modulus scale. The physical compensator and BETWEEN-TAG coefficient-reveal commutator remain unproved; within-tag observation BDG does not pay either. ARO's all-order actual one-color replacement obstruction lacks the exact unclipped profile martingale and two-anchor package, so those extra structures are the next necessary inputs.
+
+In dimension one, IPR identifies a sufficient inverse-pressure initial/flux budget giving conditional rank-derivative L^(8/7), hence the rank trace. Its initial inverse pressure, third-moment flux and boundary passage are open. IPH's checked blur identity leaves a weighted fourth-moment debt and does not close these estimates. TAC refutes static conditional-Bessel shortcuts; a later wrapped finite-band current candidate remains UNVERIFIED.
+
+Root read/reconstructed these claims and their precise limitations in research/2026-10-28-window/root_final_frontier_reconstruction.md. The immediate executable action is to use FMC's fixed positive horizon and finite annulus under the ORIGINAL law, retaining the exact unclipped profile martingale and both anchors, and bound its signed coefficient-reveal response by IPB plus a separately paid between-tag commutator. The WSB positive debit after PDE slack is the equivalent concrete selector route.
+
 ## Active mathematical obligations and workers
 
 1. Root/reset_trace: test WSB's fixed-budget weighted residual against the SPECIAL sharp failure family, retaining both anchors and actual PDE slack. Smooth selectors need not belong to angular or bounded-period classes; simple moving-cutoff certificates degenerate.
@@ -169,4 +180,4 @@ Apply WSB's explicit optimized selector to the normalized TWO-ANCHOR sharp failu
 
 ## Latest remote and timing record
 
-Last verified pushed main before this sixth snapshot: 334618b78943dc99502a3a640645c4ce9b95ac32, tree 63d6ea7a12c6d577953ce5d74221b0a2af7cd5ba, read back at 15:47:25 UTC. That fifth snapshot saved 49 changed files. The sixth snapshot is being prepared by an expected-head non-force update, preserving every unmaterialized remote file. At 16:07:59 UTC, measured elapsed time was 7:00:25. Work remains ACTIVE; no execution boundary has occurred. The fixed deadline remains 17:07:34 UTC.
+Last verified pushed main before the seventh snapshot: 6dc70e3f114879bff6f235adf383c74caecaf559, tree 5e85f319a6057b6864ac179c37f3316ddd1b2299, read back at 16:27:19 UTC. That sixth snapshot saved 43 changed UTF-8 files. At 16:50:56 UTC, measured elapsed time was 7:43:22. Research remains ACTIVE under the fixed 17:07:34 UTC deadline; final research notes and audits are being preserved by a non-force expected-head update.
