@@ -46,3 +46,17 @@ Next action: combine the exact all-time label with CONDITIONAL fresh variance an
 | [PSM](label_rigidity_position_strong_markov.md) | Position strong Markov would rule out genuine kinetic jumps. | Phase Markov and a.e. velocity graphs do not give position strong Markov. |
 
 The [fourth root reconstruction](root_fourth_results_audit.md) records exact scope. Current next actions are the per-base row-budget compactness/restart argument, stable CDF rank traces, and dense moving-focus counterprobes. The exact unrestricted all-time label remains open.
+
+## Fifth milestone additions
+
+| Result | Strongest supported conclusion | Exact limitation |
+|---|---|---|
+| [RWV](entropy_approximation_radial_window_variance_holder.md) | Audited exact Holder estimate under bounded optimized radial variance on every sufficiently long logarithmic window; base/angular/window-dependent means. | Persistent unrestricted radial variance is not controlled by ellipticity. |
+| [OCM/AOC](original_classical_angular_row_budget_realization.md) | Original classical failures produce exact sharp-profile martingale laws retaining paired angular/kernel global budgets. | Fixed alpha inner construction precedes the outer LSP limit; only eventual compact-annulus budgets are assumed prelimit. |
+| [ARE/RCE](entropy_approximation_angular_remainder_entropy.md) | Actual angular-reference plus remainder entropy and deterministic-restart exclusion of an immutable spatial tag. | Global pathwise row budget, or the separately stated deterministic time envelope, is additional. |
+| [RWL/OWV](entropy_approximation_optimized_window_holder.md), [ASV](reset_trace_augmented_scalar_viscosity_holder.md) | Scalar optimized-window theorem with two independently audited proof routes. | No full-class uniformity as the radial variance budget increases. |
+| [TPC/TET/TSL](reset_trace_time_dependent_sliding_log_square_holder.md) | Common increment envelopes can move arbitrarily measurably in physical time. | Endpoints are shared across phase; weak-time passage is distributional, not pointwise viscosity stability. |
+| [PFA](pair_crossing_all_order_fractional_extension.md) | Actual pair concentration and fractional rank regularity at every order. | Fractional or singular-BV ranks need not have the Lusin-N trace. |
+| [FRC](counterexample_probe_focal_restart_obstruction.md), [DFL](counterexample_probe_dense_focal_limit_obligations.md) | Repeated chronological singular foci are possible; vanishing total pulse time converges to free dynamics. | Non-focus spatial laws are equivalent to Lebesgue; dense refinement and classical counterexample interfaces remain open. |
+
+[Fifth root reconstruction](root_fifth_results_audit.md) records fresh proof and primary-source checks. The unrestricted continuation now tests full-class cutoff constants and the conditional trace retained by sharp profiles. No global radial budget or density assumption is silently added.

@@ -1,9 +1,9 @@
 # Source index for the 28 October continuation
 
-Snapshot 2026-10-28T14:19:25.255889+00:00. Unrestricted target unresolved. Hashes record exact frozen bytes; separate audits identify reviewed source versions. Later edits are not silently covered.
+Snapshot 2026-10-28T15:26:29.097511+00:00. Unrestricted target unresolved. Hashes record exact frozen bytes; separate audits identify reviewed versions. Later edits are not silently covered.
 
 FILE: research/2026-10-28-window/README.md
-GIT_BLOB_SHA: 37359ab7aaa365b0838351f5796bf89bfca96c24
+GIT_BLOB_SHA: d4f701e55e9fd521d7d7d7064a1bbf594a0dad26
 SUMMARY: Research continuation — 28 October 2026
 STATUS_AND_SCOPE: The exact unrestricted problem remains **unresolved**. This active window started at 09:07:34 UTC and has the fixed 17:07:34 UTC deadline. The complete authoritative target remains in ../../checkpoint.md, sourced from ../../launch_message.txt. | Result | Strongest supported conclusion | Exact limitation | |---|---|---| | [EAD/EDH](entropy_approximation_square_dini_holder.md) | All-order Hölder theorem for a bounded Hilbert factor plus uniformly square-Dini increment remainder; strict enlargement of the previous class. | Constants also depend on factor and remainder norms. | | [SMT](entropy_approximation_sharp_martingale_thinning.md) | Actual sharp MRP source and full energy remain O(alpha) under arbitrary finite sign thinnings, independently of rate. | The retained inward macroscopic current is unpaid. | | [OJS](entropy_approximation_original_jump_skeleton.md) | Full selected-original-ju
 
@@ -11,6 +11,11 @@ FILE: research/2026-10-28-window/binary_tensor_current_relative_budget.md
 GIT_BLOB_SHA: 1a80ca2094faf6c610b5abd11520643e816afd78
 SUMMARY: A relative matrix budget for the exact color covariance current
 STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/mixed_current`. Status: exact algebraic auxiliary estimate and a closing-attempt identity. It improves the metric in which the current is paid, but does not close the remaining Hessian term or the target. Input: TFS6 in `tagged_full_support_dense_covariance_degeneracy.md`, source `4485189182ba4780faeb435e6d169f94bf32ab90`, and the bounded weighted kinetic moment currents from PSH/CAO. This note tests the actual positive-tensor structure of that current, rather than replacing it by an arbitrary forcing. ## BTC1. Posterior matrix notation Let p be the density of an observation, I in {0,1} the exact initial color, and h=P(I=1|observation). The observation can be a positive spatial convolution with physical time retained, or a smooth spacetime convolution in an interior patch. Put
+
+FILE: research/2026-10-28-window/cdf_quantile_uniqueness_source_probe.md
+GIT_BLOB_SHA: f52dd3670de2dbfbcfb4ff83c1c99aa83f5d1a69
+SUMMARY: Quantile-flow uniqueness does not yet pay the actual rank trace
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/mixed_current`. Status: precise auxiliary reformulation and primary-source scope check; no new density-free renormalization theorem is asserted. ## CQU1. The canonical quantile curve has finite transport energy For the square-integrable kinetic law, the actual coupling of X_s and X_t gives W_2(mu_s,mu_t)<=int_s^t (E|V_u|^2)^(1/2)du. In one dimension the increasing quantile coupling is optimal for squared distance, so the quantile map t->Q_t belongs to AC2 with values in L2((0,1)). Its energy is controlled by the actual velocity energy. When the spatial laws are nonatomic, its velocity is the conditional mean u(t,x)=E[V_t|X_t=x], evaluated at Q_t(m), for almost every (t,m).
 
 FILE: research/2026-10-28-window/conditional_covariance_adjoint_overlap.md
 GIT_BLOB_SHA: 8239f5ca07a37993f6f6de34bf1954e6c64848a8
@@ -32,15 +37,35 @@ GIT_BLOB_SHA: 066c7901744b7f1accfe6b65f0a36b3583236266
 SUMMARY: Scoped reconstruction of the uniform affine-phase Holder theorem
 STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/counterexample_probe`. Frozen candidate: `label_rigidity_affine_phase_holder.md`, blob `f742c497161cc621635c0ddb6ffbe7a2e159e534`. Verdict: **NO_GAP_FOUND in APH1--4 within the stated one-phase subclass.** Provenance: the auditor authored the PSH input and independently derived the phase split before the APH author wrote this candidate. The phase geometry was communicated between these two agents. This is a complete reconstruction of a separate agent's frozen write-up, not a blinded or independent-origin review. The PSH proof itself received the separate audit `label_rigidity_planar_stationary_audit.md`. The ordinary parabolic primary source, arXiv:1109.3247v2, Section 2.3 and Theorem 5.1, was opened and inspected directly during this work. No formal verification is claimed. ## APA1. Recovering the reduced classical problem and its norms
 
+FILE: research/2026-10-28-window/counterexample_probe_angular_control_compactness_audit.md
+GIT_BLOB_SHA: 8a0bd5a8db7ac122ade20ffafe747bbe3f736789
+SUMMARY: Adversarial audit of angular control retention and radial-window closure
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/counterexample_probe`. Verdict: **NO_GAP_FOUND** in the changed angular-control interfaces and their RWV composition, with the exact proper-class scope below. Frozen sources read: - `original_classical_angular_row_budget_realization.md` (AOC), `a3f4a9886ab4fb8fa37928281a8c32f70c542f99`. - `entropy_approximation_radial_window_variance_holder.md` (RWV), `dcb5eaffe46c3680088b57c524be6320218c0a7b`. - `entropy_approximation_angular_remainder_entropy.md` (ARE), `80f27c89b8ba4381093aac254b18ec0273b12e6d`. - Scalar OCM's fixed-lambda actual-law/null-set construction and paired-control passage were reopened in `original_classical_row_budget_martingale_realization.md`.
+
+FILE: research/2026-10-28-window/counterexample_probe_augmented_scalar_viscosity_audit.md
+GIT_BLOB_SHA: 61312b2eace5ad4288e2c4062190976318fa5d8a
+SUMMARY: Independent audit of augmented scalar viscosity controls
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/counterexample_probe`. Verdict: **NO_GAP_FOUND** in ASV1--ASV5. Frozen source: `reset_trace_augmented_scalar_viscosity_holder.md`, `cbef58ecc2b2f208b3ba33bf1322417d9d2b2a63`. This is a fresh delta reconstruction beyond the separately audited UAT (`counterexample_probe_nonproduct_ui_transfer_audit.md`, 638cc6f94492a1e939b97010f50cd9747c92d207). The theorem is an independent fixed-exponent PDE proof of the existing proper-class row-window result, not a resolution of the unrestricted target. ## 1. Augmented compact class Retain the scalar reference A as a coordinate, together with the bounded even multiplier k. On every finite increment annulus, joint convergence of A and weak-star convergence of k give weak L2 convergence of k-A.
+
 FILE: research/2026-10-28-window/counterexample_probe_ballistic_quadratic_audit.md
 GIT_BLOB_SHA: a84b5adced43735723a8ece0c4d1bf863b756716
 SUMMARY: Independent audit of ballistic conditional quadratic retention
 STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: /root/counterexample_probe. Disposition: **NO_GAP_FOUND** in the bounded-jump actual-law statement. ## BQA1. Frozen source and exact scope Audited all of `reset_trace_ballistic_weight_quadratic_production.md`, BQP1--6, frozen blob `b2d447a5288200e28828e7810183b273434e0d3b`. Also read `natural_scale_weighted_covariance_coercivity.md`, NVC1--7, blob `b64896b6faf6a2e5044ddf9d4c87f6c232829aae`, to check the actual-law interface and comparison with its natural-scale conditional estimate. The BQP proof itself was reconstructed from its generator identities, without importing a comparison theorem for the convolved current. The law is existing and conservative, with X'=V, zero symmetric-truncation drift, no continuous velocity martingale, and even predictable density between the stable bounds ON |w|<=R and zero outside that fixed ball.
 
+FILE: research/2026-10-28-window/counterexample_probe_dense_focal_limit_obligations.md
+GIT_BLOB_SHA: 64cc8875a2b0994a28e01074a135ac6f76abf731
+SUMMARY: Exact limit obligations for densely refined focal constructions
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/counterexample_probe`. Status: diagnostic of a remaining actual-law construction, not a theorem of nonexistence. The finite and chronologically countable buffered construction is `counterexample_probe_focal_restart_obstruction.md`, frozen `504442f6b83ac9594dddb5b5fa74ddca3934197a`. ## DFL1. What the finite construction already permits For every prescribed FINITE increasing focus list, one common Borel stable-class kinetic coefficient admits two actual laws from the same initial probability, whose spatial endpoint laws lie in the SAME pair of disjoint periodic null carriers at all listed times. Positive free buffers restore the full-phase density required to restart each focal entrance. A countable increasing list with one final accumulation can also be concatenated conservatively.
+
 FILE: research/2026-10-28-window/counterexample_probe_escaping_extrema.md
 GIT_BLOB_SHA: a34f25fed3fc6224507d4e9f10602e9c3f27b63c
 SUMMARY: Escaping extrema close the superunit Riccati profile problem
 STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/counterexample_probe`. Status: written auxiliary theorem, author checked; fresh reconstruction requested. The external Hölder interface was inspected in its primary source, with exact parameter conversion below. Dependencies: RRM actual profile realization; REX finite explosion; ROS all-order overshoot estimate. These are auxiliary one-dimensional profile results. No assertion of the unrestricted kinetic target follows. ## EEX1. Statement Let 1<sigma<2, a>0 and 0<lambda<=Lambda. If bounded F in C2(R) satisfies M^-F(z)<=-a z^2 F'(z)<=M^+F(z)       for every z,       (EEX1.1)
+
+FILE: research/2026-10-28-window/counterexample_probe_focal_restart_obstruction.md
+GIT_BLOB_SHA: 504442f6b83ac9594dddb5b5fa74ddca3934197a
+SUMMARY: Multiple singular focal times and the unpaid all-time construction
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/counterexample_probe`. Status: new auxiliary two-focus construction, buffered arbitrary chronological focus construction, and exact all-time obstruction; independent audit requested. No counterexample to the classical Holder target or to spacetime occupation overlap is claimed. Inputs read in full: `entropy_approximation_kinetic_endpoint_segregation.md` (KES), including its actual real-increment lift and common-Haar entrance laws; the antecedent was independently reconstructed in `counterexample_probe_nonkinetic_segregation_input_audit.md`. `label_rigidity_kes_preterminal_density.md` (KPD), frozen `bac3f28fb2bf60e03106447e04b040a702f38573`, already proves and separately audits smooth strictly positive spatial densities before one focus. The preterminal density proof is NOT duplicated here.
 
 FILE: research/2026-10-28-window/counterexample_probe_lacunary_actual_response_recursion.md
 GIT_BLOB_SHA: 99ad31d83f15277288aac5291f0271171cd9bf5d
@@ -92,6 +117,11 @@ GIT_BLOB_SHA: 5d6c4e72c7cc39b886cdf0430f6423f6fd67cb30
 SUMMARY: Fresh input audit: the nonkinetic same-Haar segregation theorem
 STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/counterexample_probe`. Verdict: **NO_GAP_FOUND in the inherited nonkinetic theorem used by KES.** ## NIA1. Frozen inputs, prior audit, and present scope The complete section *A nonkinetic warning about arbitrary martingale laws* was read and reconstructed in `research/2026-10-28/manuscripts/all_order_kinetic_compactness.tex`: whole-file blob `de4537743958d9bcd5c4b2971a7469c1bfc03243`; section bytes, from its section command through immediately before the next section command, have blob `20f6085dad90bb66538e325307c27225128027ef` (12,210 bytes). The finite-shell input was checked directly in `invariant_measure_probe.md`, blob `f22ffbe3a23fadbd6957aa7de4a4d280f2e1c676`: the operator formulas,
 
+FILE: research/2026-10-28-window/counterexample_probe_nonproduct_ui_transfer_audit.md
+GIT_BLOB_SHA: 638cc6f94492a1e939b97010f50cd9747c92d207
+SUMMARY: Independent audit of coupled-class residual absorption
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/counterexample_probe`. Verdict: **NO_GAP_FOUND** in the scoped UAT argument. Frozen source: `reset_trace_nonproduct_ui_residual_transfer.md`, `9ea06b7ab3d690239d19ac7988881fb02d09a5ce`. I reconstructed the new selector, reverse-Fatou residual, actual-law entropy and stopping-sign interfaces. The final frozen version also contains the exterior-payoff scope correction identified in this audit. The inherited HHC growth mechanism is used with precisely its compact interior high sets and nonnegative receiving values; this note does not re-prove that previously audited deterministic recurrence. ## 1. Compact class and exact admissible selector The class consists of all even k in [lambda,Lambda] satisfying the GLOBAL logarithmic L2 budget relative to one deterministic even a(w).
+
 FILE: research/2026-10-28-window/counterexample_probe_outflow_overshoot.md
 GIT_BLOB_SHA: de4473f4fa59b8787ce73d94a535ccdab21c74bf
 SUMMARY: All-order overshoot scales for the Riccati outflow
@@ -142,6 +172,21 @@ GIT_BLOB_SHA: 7474c427eb5af0eded2d520c8f9b8debbc14f561
 SUMMARY: Independent analytic audit of the temporal shell response
 STATUS_AND_SCOPE: Date: 2026-10-28. Reviewer: `/root/entropy_approximation`. Candidate read in full: `counterexample_probe_temporal_shell_entropy_response.md`, blob `e97df36ad70c8243db8c132d1a28d837871bcfcd`. This audit reconstructs TSR1--TSR4. The actual-law entropy and Duhamel interfaces in TSR5 are assigned to a separate reviewer. Verdict: **NO_GAP_FOUND** for the two response-operator bounds and their actual-source entropy interpolation. The reviewer independently derived the free-characteristic scaling before reading the candidate, and the candidate explicitly credits that input; this is a separate reconstruction of the complete resulting analytic proof, not a claim of independent discovery. ## 1. Causal kernel and the uniform L1 endpoint A velocity shift w at the forcing time shifts the future projected free position by s w. Applying the centered difference to the source therefore
 
+FILE: research/2026-10-28-window/counterexample_probe_time_endpoint_phase_closure.md
+GIT_BLOB_SHA: 370cfc709fa12e2b428d088f91da293e5870ca27
+SUMMARY: Phase-envelope closure for weakly converging time-dependent intervals
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/counterexample_probe`. Status: complete auxiliary lemma; independent audit requested. The lemma is a classical-sequence closure statement. It does not define a pointwise viscosity operator for an arbitrary measurable time representative. The separate temporal smoothing and two-sided approximation are owned by `/root/reset_trace`. ## TPC1. Setup and precise output Write T=partial_t+v.dot.grad_x and nu(dw)=|w|^(-d-sigma)dw, 0<sigma<2. Let l_n(t,w),b_n(t,w) be deterministic in phase, even in w, and lambda<=l_n<=b_n<=Lambda. Suppose the endpoints converge weak-star to l,b on compact subsets of time times compact increment annuli. Let u_n be uniformly bounded by M on a time/spatial strip with all velocities, locally classical on increasingly large phase regions,
+
+FILE: research/2026-10-28-window/counterexample_probe_time_regularization_audit.md
+GIT_BLOB_SHA: 666772d814ae96c7f07cbf17b435d0fe660ee095
+SUMMARY: Independent audit of measurable-time endpoint regularization
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/counterexample_probe`. Verdict: **NO_GAP_FOUND** in TET2--TET5, with the exact classical-sequence scope of TET1 and TPC. This does not assert pointwise viscosity stability under weak-star convergence of measurable time coefficients. Frozen candidate: `reset_trace_time_endpoint_temporal_regularization.md`, `0b71b3f2134add1cac7d8e35c89989ad786207f9`. The auditor authored TPC, frozen `370cfc709fa12e2b428d088f91da293e5870ca27`; its separate independent audit is assigned to `/root/reset_trace`. Thus this note independently audits the NEW temporal regularization and constrained construction, not the auditor's own phase-envelope proof. FMA/SBA were reconstructed separately in `counterexample_probe_sliding_log_square_audit.md` and `counterexample_probe_sparse_annulus_adversarial_audit.md`. ## 1. Finite-measure coefficient commutator
+
+FILE: research/2026-10-28-window/counterexample_probe_time_sliding_holder_audit.md
+GIT_BLOB_SHA: a7fd2512585f51afa9418e95477bf4808ff94aed
+SUMMARY: Independent audit of time-dependent sliding-envelope Holder regularity
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/counterexample_probe`. Verdict: **NO_GAP_FOUND** in the exact proper-class theorem TSL1--6. Frozen source: `reset_trace_time_dependent_sliding_log_square_holder.md`, `08893540acd999cd5ccdedbb43f4210944d19fcf`. This audit freshly reconstructs the theorem's new compactness and reference-estimate interfaces. The phase-closure input TPC was authored by this auditor and independently audited by `/root/reset_trace` in `reset_trace_time_endpoint_phase_closure_audit.md` (40b007b508e3d97d98106d13478959309f9ebb9d). The temporal realization TET was authored by that agent and independently audited here in `counterexample_probe_time_regularization_audit.md` (666772d814ae96c7f07cbf17b435d0fe660ee095). The division of checks matters: this is not presented as an independent audit of the auditor's own TPC. ## 1. Exact class and normalization
+
 FILE: research/2026-10-28-window/counterexample_probe_vector_angular_exit.md
 GIT_BLOB_SHA: 900ab1c261fa5ba705d68ab5ed6bb358256dacca
 SUMMARY: Actual vector Riccati angular exit and its limits
@@ -156,6 +201,16 @@ FILE: research/2026-10-28-window/deterministic_cantor_split_source_obstruction.m
 GIT_BLOB_SHA: 58758a14aaffaf68fa5fd6ec50333529620a234e
 SUMMARY: A deterministic Cantor split separates entropy source from Monge--Ampere mass
 STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/mixed_current`. Status: auxiliary exact obstruction. It has a deterministic-time jump and therefore does not satisfy the target's dt-absolutely-continuous stable characteristics. It tests an unqualified source-to-determinant inference. ## DCS1. A whole monokinetic martingale occupation with a positive source Let mu be a nonatomic probability supported on a compact Lebesgue-null Cantor set A in R. Let X_0 have law mu, and independently let S take the values -1 and 1 with equal probabilities. On -1<t<1 set V_t=0, X_t=X_0,                  t<0, V_t=S, X_t=X_0+tS,               t>=0. Reveal S at time zero. This is a bounded velocity martingale with a single mean-zero deterministic-time jump, and dX=V dt. Its full dt occupation is
+
+FILE: research/2026-10-28-window/entropy_approximation_angular_remainder_entropy.md
+GIT_BLOB_SHA: 80f27c89b8ba4381093aac254b18ec0273b12e6d
+SUMMARY: Angular reference plus a square-Dini remainder on the actual law
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/entropy_approximation`; the posterior splitting was independently reconstructed by `/root`. Status: complete auxiliary candidate; fresh independent audit requested. This combines the inherited radius-independent angular entropy theorem with the audited actual square-Dini remainder estimate. Inputs read in full: `angular_entropy.md` (AE), current source `afbb41377b07fb255b50a9f6ea2f25b41e82cfcc`, including the audited AE4--AE5 argument; and `entropy_approximation_square_dini.md` (EAD), with its independent audit. The older angular audit is `angular_audit.md`, source `c4560d6a4d86244798ea656d32cccffdffa9fd01`, as recorded in AE. The new proof below checks that BOTH payments use one common smoother and the SAME actual prior; no generator or law is replaced. ## ARE1. Entropy statement
+
+FILE: research/2026-10-28-window/entropy_approximation_angular_remainder_entropy_audit.md
+GIT_BLOB_SHA: 019062950067555a00ae8b3946d7a0da48677c97
+SUMMARY: Independent audit of angular-reference remainder entropy and communication
+STATUS_AND_SCOPE: Date: 2026-10-28. Reviewer: `/root/mixed_current`, a separate worker from the author. This is mathematical reconstruction, not formal verification. CANDIDATE_VERSION: `entropy_approximation_angular_remainder_entropy.md`, Git blob `80f27c89b8ba4381093aac254b18ec0273b12e6d`. DEPENDENCIES_READ: the complete candidate; `angular_entropy.md`, blob `afbb41377b07fb255b50a9f6ea2f25b41e82cfcc`, in particular AE4--AE5; `entropy_approximation_square_dini.md`, blob `c768eb6483a15983af4500de266b21f73296f129`, and its independent audit; the complete `scalar_entropy.md`, fetched from the repository, blob `b38f928464bd6784d3904bd2f47507a0cd29cb7c`; and RCE, including the previously independently reconstructed conditional-restart argument. The external score source was reopened independently below. SCOPE: ARE1--ARE6, including predictable angular references, an arbitrary
 
 FILE: research/2026-10-28-window/entropy_approximation_ballistic_iteration_boundary.md
 GIT_BLOB_SHA: 39b306f964c3d33dcac886a9043ad163bbf9247d
@@ -192,6 +247,11 @@ GIT_BLOB_SHA: 64d2fd95096fcba599d149f107942380fe217cef
 SUMMARY: Independent check of the fixed-prior approximation obstruction
 STATUS_AND_SCOPE: Date: 28 October 2026. Reviewer: `/root/entropy_approximation/square_dini_audit` (an actual separate worker). CANDIDATE_VERSION: `entropy_approximation_fixed_prior_obstruction.md`, Git blob `aa55a7459f3161cd6230aaaa4715a997ac9aaad7`; the complete EAO1--EAO4 text inspected in this review. REVIEW_MODE_AND_ACTUAL_PROVENANCE: direct reconstruction of the elementary integrals and Hilbert-space argument; no computation or external theorem beyond elementary Bessel/Cauchy--Schwarz is needed. SCOPE_CHECKED_AND_NOT_CHECKED: the single fixed-prior kernel construction, finite-weight L2 approximation, and universal bounded-Hilbert residual obstruction. No actual kinetic occupation realization is claimed or checked. VERDICT: NO_GAP_FOUND.
 
+FILE: research/2026-10-28-window/entropy_approximation_focal_restart_audit.md
+GIT_BLOB_SHA: 0f4eedfb082970d213fc6cc52415f21b443d29f3
+SUMMARY: Independent audit of buffered focal restart construction
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/entropy_approximation`. Source frozen: `counterexample_probe_focal_restart_obstruction.md`, Git blob `504442f6b83ac9594dddb5b5fa74ddca3934197a`. Verdict: **NO_GAP_FOUND** in FRC1--9 at the stated scope. This audit read the complete source and reconstructed its new interfaces. KES was authored by this auditor and independently audited separately; KPD's exact preterminal density proof was read and independently audited in `label_rigidity_kes_preterminal_density_audit.md`. The inherited nonkinetic entrance construction is used at the scope recorded in KES and its separate source audit; this is not a new audit of every inherited Riesz-product shell lemma. ## 1. Conditional densities at the first focus The identity in FRC2.1 is an actual joint-law integral. Conditional on
+
 FILE: research/2026-10-28-window/entropy_approximation_full_tail_orlicz_response.md
 GIT_BLOB_SHA: 3d98541278b276190fc55d4ae384735f7666bd37
 SUMMARY: Full small-jump spatial response from one finite-entropy source
@@ -226,6 +286,11 @@ FILE: research/2026-10-28-window/entropy_approximation_nonlinear_defect_control.
 GIT_BLOB_SHA: 9f1dcc3b1c74b4b9b0cad2338a05e88953d97ce9
 SUMMARY: A nonlinear defect bound for the tolerant actual law
 STATUS_AND_SCOPE: Date: 28 October 2026. Author: `/root/entropy_approximation`. Status: auxiliary derivation, author checked; separate review requested. This sharpens TCC's linear forcing debit. TCC's certificate obstruction remains restricted to that displayed linear-forcing/Markov upper bound; it is not asserted for the sharper calculation below or every possible first-moment argument. ## NDC1. Use the nonnegative receiving defects before taking expectations Use CDT4/TCC's original full multiplier A+k, residual contrast Delta=Lambda_*-lambda_*, source |g|<=H_0 alpha, initial defect at most D alpha, and actual finite tolerant channel with a=L alpha and tolerance omega(w). Write U=|F_alpha-I| and y(t)=E_Q U_t/alpha. Only removed inward paired increments can increase the defect. On that part of the removed channel,
+
+FILE: research/2026-10-28-window/entropy_approximation_optimized_window_holder.md
+GIT_BLOB_SHA: 95b925df9a7bcb04bb132047321fb1b349c5aa6b
+SUMMARY: Holder regularity from optimized logarithmic window variance
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/entropy_approximation`. Status: strengthening of the RWL candidate; fresh delta audit requested. It uses the already written OCM actual-law realization and RCE communication. No new constrained viscosity approximation is assumed. ## OWV1. The stronger hypothesis and conclusion Fix d>=1, 0<sigma<2, 0<lambda<=Lambda, and B>0. There are finite L_*>0, gamma_*>0, and C_* depending only on these parameters such that the exact classical target estimate holds under the additional condition sup_(rho>0) inf_(a in [lambda,Lambda]) int_(rho<|w|<exp(L_*)rho) |k(z,w)-a|^2 |w|^(-d)dw <=B            (OWV1.1) at every admissible base z=(t,x,v). The original stable bounds, increment
 
 FILE: research/2026-10-28-window/entropy_approximation_original_jump_skeleton.md
 GIT_BLOB_SHA: 35fb61390dc56057e8aaf2f48556d44e4186c103
@@ -273,9 +338,34 @@ SUMMARY: Sharpening the saved slab-to-Fourier estimate by an exact Poisson corre
 STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/entropy_approximation`; the full absolute second-difference route was proposed by `/root` after the paired-shell probe. Status: new auxiliary sharpening; independent reconstruction requested. It does not prove projected absolute continuity, Borel label mixing, or the saved Holder target. IMPORTANT PRIOR RESULT: `velocity_slab.md`, Git blob `3f65b913c359299715b94c7002dc9d2f8d9a5619`, VS1--VS5, was read in full. It already proves all-order positive-power velocity barriers and a slab-to-oscillatory-source estimate, with exponent `epsilon/(1+sigma+epsilon)`, and explicitly warns that weak Fourier decay alone does not give absolute continuity. The present note reuses its exact barrier and improves the Fourier transfer to `epsilon/(1+sigma)` for the actual unweighted projected occupation. It also removes bounded slab-center and initial-velocity assumptions in t
 
 FILE: research/2026-10-28-window/entropy_approximation_post1234_result_map.md
-GIT_BLOB_SHA: 72f078d8428539107abc6693ee276130661c91de
+GIT_BLOB_SHA: 49d34cc7e702c34eadc12a514a0df5c49f8b9530
 SUMMARY: Entropy-approximation branch: additions after 12:34 UTC
 STATUS_AND_SCOPE: Date: 2026-10-28. This short map supplements the root-owned index; it does not replace the exact target, checkpoint, or main overview. The original unrestricted Holder target remains unresolved. - **FTO, one-source full-tail convergence.** `entropy_approximation_full_tail_orlicz_response.md`, `3d98541278b276190fc55d4ae384735f7666bd37`. The common-source L log L structure makes ALL dyadic small-jump projected responses absolutely summable in L1. Uniform tails require uniform integrability of the entropy densities; no general-law entropy premise is supplied. Audit: `entropy_approximation_full_tail_orlicz_response_audit.md`, `a21e14f60b366ceef34f71de485d35235174ec9d`, NO_GAP_FOUND. - **FCO, actual nonlinear old/fine-shell correlation.** `entropy_approximation_fast_cell_old_head_obstruction.md`, `69fb052177b809c2359cb107c1f992072b49595c`. A fast periodic velocity
+
+FILE: research/2026-10-28-window/entropy_approximation_radial_window_variance_holder.md
+GIT_BLOB_SHA: dcb5eaffe46c3680088b57c524be6320218c0a7b
+SUMMARY: Holder regularity under bounded radial variance on long logarithmic windows
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/entropy_approximation`; angular control realization developed with `/root/entropy_approximation/square_dini_audit`. Status: new theorem candidate; independent full audit requested. The reference may depend arbitrarily on base point, direction and window. Only radial oscillation is restricted. The unrestricted target remains open. ## RWV1. Exact statement Fix d>=1, 0<sigma<2, 0<lambda<=Lambda, and B>0. Write a velocity increment as w=exp(q)theta, theta in S^(d-1), and let dtheta denote surface measure. For a measurable increment-even stable multiplier k(z,w), define the radial mean on a logarithmic window by A_(z,a,L)(theta)=(1/L)int_a^(a+L) k(z,exp(q)theta)dq. (RWV1.1) This is an even angular function between lambda and Lambda. Its values
+
+FILE: research/2026-10-28-window/entropy_approximation_restart_entropy_communication.md
+GIT_BLOB_SHA: 192cc2f995bf99323b666e823bfb47d3a65cb758
+SUMMARY: Conditional-restart entropy excludes an immutable spatial label
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/entropy_approximation`. Status: new actual-law communication lemma candidate; independent audit requested. It will be used only under the explicit uniform logarithmic square budget below. It is not asserted for the unrestricted kernel class. Inputs: the actual-source entropy theorem EAD and its audit; the tagged phase full-support theorem TFS and its independent audit. The proof uses ONLY deterministic restart times, so no unproved stopping-time entropy principle is needed. ## RCE1. Law, budget, and conclusion Let an existing conservative kinetic semimartingale on [0,T] have X'=V, zero symmetric-truncation velocity drift, no continuous velocity martingale, and predictable even multiplier k_t(omega,w) between lambda and Lambda. Let a(w) be ONE deterministic Borel even function, independent of all
+
+FILE: research/2026-10-28-window/entropy_approximation_restart_entropy_communication_audit.md
+GIT_BLOB_SHA: f79a56751bc8ff8b5d8f1dfe0c3ac1280aa25dbd
+SUMMARY: Fresh audit of deterministic-restart entropy communication
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/mixed_current`. Frozen source: `entropy_approximation_restart_entropy_communication.md`, blob `3170b21cc17648fe923c99c76902f60cddc9b1e1`. Verdict: **NO_GAP_FOUND under the stated uniform global row budget.** Dependencies read in full for this audit: EAD `entropy_approximation_square_dini.md`, its independent audit, and the actual tagged-support proof TFS1--4. The audited EAD theorem is an input; this audit reconstructs the additional predictable-history extension, conditional restart, scaling, density-cylinder contradiction, and removed channel interface. It does not assert the budget for unrestricted kernels. ## RCEA1. Conditioning and state averaging preserve the needed actual input For E in the original F_s, conditioning on E preserves every future martingale increment identity with its ORIGINAL predictable coefficient.
+
+FILE: research/2026-10-28-window/entropy_approximation_rowwise_log_square_holder.md
+GIT_BLOB_SHA: 7bfd34ba31e13efc4b9c5a5ec459140b8fbc0095
+SUMMARY: Holder regularity from row-wise logarithmic square control
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/entropy_approximation`, with direct classical-law realization by `/root/entropy_approximation/square_dini_audit`. Status: complete candidate; fresh full composition audit underway. This is a further proper-class theorem, beyond a single common increment envelope. The unrestricted stable-kernel target remains unresolved. ## RWL1. Exact additional hypothesis and conclusion Fix d>=1, 0<sigma<2, 0<lambda<=Lambda, and B>0. There exist a finite logarithmic window length L_*>0, gamma_*>0, and C_*<infinity, depending only on d,sigma,lambda,Lambda,B, with the following property. Let f be a bounded classical solution in the exact original target domain and conventions, for the original measurable increment-even kernel K(z,v+w)=k(z,w)|w|^(-d-sigma), lambda<=k<=Lambda. Suppose there is a measurable SCALAR a(z) in [lambda,Lambda], allowed to depend arbitrarily
+
+FILE: research/2026-10-28-window/entropy_approximation_rowwise_log_square_holder_audit.md
+GIT_BLOB_SHA: f29536f38dcf310fe6522f2754f36c083eb640af
+SUMMARY: Fresh full-composition audit of the row-wise logarithmic-square Holder theorem
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/mixed_current`. Frozen source: `entropy_approximation_rowwise_log_square_holder.md`, blob `7bfd34ba31e13efc4b9c5a5ec459140b8fbc0095`. Verdict: **NO_GAP_FOUND in the stated proper coefficient class.** The complete RWL source and OCM source were read. STF1--3, DSC1--3 and LSP1--2 were reread at their precise interfaces; the saved STE/MRP inputs and their audits were checked through their stated OCM hypotheses. The new OCM dependency is frozen at `068d2fd8522ac6671baa878b2fabea2983697aa6` and has its separate fresh audit by `/root/label_rigidity`; this audit independently reconstructs RWL's quantifiers, class constraints, two distinct limits, LSP augmentation, and the composition with RCE6. RCE1--6 were independently audited by this worker in the separate restart-communication audit. ## RWLA1. The negation and the fixed-alpha inner sequences
 
 FILE: research/2026-10-28-window/entropy_approximation_sharp_martingale_thinning.md
 GIT_BLOB_SHA: cbf650921983414ad3e42c9a703d458b339f5169
@@ -326,6 +416,11 @@ FILE: research/2026-10-28-window/entropy_approximation_stationary_shell_spatial_
 GIT_BLOB_SHA: 77d60ba6b36d762f8d05d6f22da714e7a55621d2
 SUMMARY: Reconstruction audit of the nonperturbative stationary-shell Fourier bound
 STATUS_AND_SCOPE: Date: 28 October 2026. Reviewer: `/root/entropy_approximation/square_dini_audit`, an actual separate worker. CANDIDATE_VERSION: `entropy_approximation_stationary_shell_spatial_bias.md` (SSB1--SSB6), source blob `b151c68e8e1aaf0a2dbcb1852a820458c1cbf5cd`. This incorporates the final C_b^2 wording clarification, inspected by the reviewer; no mathematical argument changed. REVIEW_MODE_AND_ACTUAL_PROVENANCE: direct reconstruction of the invariant-law moment and small-ball bounds, bounded backward Poisson test, shell transform, endpoint/variation estimates, infinite-shell interchange and conclusion. The reviewer independently supplied the monotone-g proof now credited in SSB4. That portion is therefore author-assisted construction followed by rechecking, not a fresh independent verification of a wholly unseen argument. The other portions were checked separately from the author's derivation. N
+
+FILE: research/2026-10-28-window/entropy_approximation_time_envelope_audit.md
+GIT_BLOB_SHA: dfb54bb170e459792af3d12b17cf3b2cc102a7a0
+SUMMARY: Independent audit: locally integrable deterministic time budget
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/entropy_approximation`. Source: `label_rigidity_time_integrable_row_budget.md`, frozen Git blob `9cebf8197fc83966993828eaef66c716821f5cbe`. Verdict: **NO_GAP_FOUND** in TBE1--5. The complete source was read. This audit reconstructs the changed conditional-budget and density-point interfaces against the author's previously audited RCE/ARE argument; it does not promote an unconditional expected budget into a uniform conditional one. First restrict the conservative tagged law at one deterministic interior time to a positive-probability event with compact phase support. The deterministic envelope B(t) survives conditioning literally. Its local integral pays the actual square-Dini remainder cost, because the latter increment weight is bounded by the logarithmic critical weight. EAD/ARE therefore supplies phase occupation absolute continuity on a smaller
 
 FILE: research/2026-10-28-window/entropy_approximation_tolerant_current_certificate.md
 GIT_BLOB_SHA: 3461dc092a43c18a82e0950b93064ca05f48ee93
@@ -392,6 +487,16 @@ GIT_BLOB_SHA: f742c497161cc621635c0ddb6ffbe7a2e159e534
 SUMMARY: Uniform Holder estimate for every rigid affine spacetime phase
 STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/label_rigidity`; phase geometry independently derived with `/root/counterexample_probe`. Status: complete restricted theorem; fresh audit requested. Input: `planar_stationary_holder_all_velocity_dimensions.md` (PSH1--7), blob `ca515cb48068f2035f7e33d02cae35c98bcd2384`, independently audited in `label_rigidity_planar_stationary_audit.md`. ## APH1. Statement and exact scope Fix d>=1, sigma in (0,2), and 0<lambda<=Lambda. Suppose f satisfies the exact target hypotheses and, in addition, for one fixed (a,b) in R x R^d it has the form f(t,x,v)=F(a t+b.dot.x,v) on the whole domain [0,1] x B_1 x R^d. This restriction is on f alone:
 
+FILE: research/2026-10-28-window/label_rigidity_all_order_pair_rank_audit.md
+GIT_BLOB_SHA: 2d47cac84d00f5790df5f8de25b3cb105d37345d
+SUMMARY: Independent audit of the all-order pair and rank estimates
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/label_rigidity`. Result: **NO_GAP_FOUND** within the stated bounded-jump actual-law scope. Frozen source: `pair_crossing_all_order_fractional_extension.md`, blob `53828494c10f47072d2a4bb05b78db0cabd27353`. This is an addendum to `label_rigidity_pair_rank_estimates_audit.md`. The auditor read VS1--3 of `velocity_slab.md` and POF2--3 of `entropy_approximation_poisson_occupation_fourier_sharpening.md` in full where used. The auditor suggested the two clarifying sentences about terminal increments and projected outer marks, so this is independent reconstruction with that disclosed editorial contribution. ## A1. Genuine truncation and the power test For sigma<=1, VS1 supplies p in [sigma/2,sigma), p<=1, with a positive full-kernel lower bound for F_a(y)=(a^2+y^2)^(p/2). For sigma>1 the
+
+FILE: research/2026-10-28-window/label_rigidity_angular_classical_realization_audit.md
+GIT_BLOB_SHA: 3723228d085f4aafd5d2d8789e20a7491fcbcc59
+SUMMARY: Independent audit of angular original-classical realization
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/label_rigidity`. Result: **NO_GAP_FOUND** in the stated angular-control extension. Frozen source: `original_classical_angular_row_budget_realization.md`, blob `a3f4a9886ab4fb8fa37928281a8c32f70c542f99` (AOC). The auditor read the complete frozen source and had already independently audited its frozen scalar dependency OCM `068d2fd8522ac6671baa878b2fabea2983697aa6`. This note supplements, rather than changes, that earlier OCM audit. The same angular compactness algebra was independently reconstructed from RWV3 before AOC was frozen; that provenance is disclosed here. ## ACA1. One measurable reference on the original normalized window The radial mean is jointly measurable by Fubini, bounded by the original ellipticity interval, and even in theta. Expanding the square gives the exact orthogonal variance identity AOC2.1, so it is the minimizing angular
+
 FILE: research/2026-10-28-window/label_rigidity_borel_graph_diagnostics.md
 GIT_BLOB_SHA: 8db2d3927287d4923128e38012b1938e72ea8aeb
 SUMMARY: Exact diagnostics for an arbitrary Borel velocity graph
@@ -426,6 +531,11 @@ FILE: research/2026-10-28-window/label_rigidity_cdf_dual_integrability.md
 GIT_BLOB_SHA: 1edbd417abeac611eade66e6152be06ff901b579
 SUMMARY: Dual-integrability and density-only versions of the CDF label criterion
 STATUS_AND_SCOPE: Date: 2026-10-28. Author: /root/label_rigidity. Status: corollaries of the independently audited CBL proof. The frozen CBL source `44a364c240f9dde9970d5954ee3ab927af48729e` is unchanged. ## CDI1. Dual exponents In CBL1 replace rho,j in L2_loc by rho in L^p_loc, j in L^q_loc, 2<=p<=infinity, 1/p+1/q=1.                         (CDI1.1) All its other hypotheses and conclusions remain the same. Indeed its tagged commutator is bounded by integral [rho |j-j_epsilon|+|j| |rho-rho_epsilon|],
+
+FILE: research/2026-10-28-window/label_rigidity_cdf_dual_integrability_audit.md
+GIT_BLOB_SHA: d60efa74363f02de252ec45ef705ef6431d82391
+SUMMARY: Independent audit of the dual-integrability CDF corollary
+STATUS_AND_SCOPE: Date: 2026-10-28. Reviewer: `/root/mixed_current`. CANDIDATE_VERSION: `label_rigidity_cdf_dual_integrability.md`, frozen blob `1edbd417abeac611eade66e6152be06ff901b579`. The reviewer independently reconstructed the complete frozen CBL proof in `label_rigidity_cdf_binary_label_exclusion_audit.md`. This follow-up reads the complete CDI candidate and checks each changed integrability payment, rather than inferring the extension from its title. VERDICT: **NO_GAP_FOUND** for CDI1--CDI2. This is a sufficient-condition corollary, not an actual-law density theorem or unrestricted resolution. For finite dual exponents p,q, the tagged CDF commutator is bounded on each compact buffer by ||rho||_p ||j-j_epsilon||_q
 
 FILE: research/2026-10-28-window/label_rigidity_cdf_rank_renormalization.md
 GIT_BLOB_SHA: e5fc3d8b8a7f75638787403d236aca8df2ea9782
@@ -502,6 +612,21 @@ GIT_BLOB_SHA: c0b0fcb8c184427439da7cb430605b51d68bd324
 SUMMARY: Audit of arbitrary-carrier monotone phase relations
 STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/label_rigidity`. Frozen source: `counterexample_probe_monotone_relations.md`, blob `a1bfbda233c048c15e137918726e92a04200d9c9`. Conclusion: **NO_GAP_FOUND in MRE1--4.** The bounded-data extension construction in MEX1 before its last overwrite uses only monotonicity and boundedness of a relation. The outer identity cross estimate, maximal extension, finite Farkas feasibility, compact guards, closed convex fibers, and minimum-norm selector therefore remain valid for multivalued data. The single-valued overwrite is correctly omitted. The auditor independently reconstructed those steps in `label_rigidity_monotone_extension_audit.md`. For the lower sign, the map (x,v) to (x,v+Lx) converts the given bounded one-sided relation into monotone data. Its closed full-domain extension pulls back to a closed containing relation H with the same one-sided
 
+FILE: research/2026-10-28-window/label_rigidity_nonkinetic_krylov_source_scope.md
+GIT_BLOB_SHA: fbbedb74e0146fdeebee7b23a32ac3fbe49c9b0f
+SUMMARY: Source check: nonkinetic Krylov estimates do not supply the missing trace here
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/label_rigidity`. Status: parked source probe; no new estimate claimed. Motivation: the actual all-order velocity-slab bound gives only a positive power, not a velocity density. A stronger general velocity occupation estimate might help the pair-crossing/rank route. Two plausible primary sources were checked to prevent importing a theorem with a narrower coefficient class. * V. P. Kurenok, *On solutions of equations with measurable coefficients driven by alpha-stable processes*, DOI 10.1080/17442508.2019.1687704, [author-hosted full paper](https://bpb-us-w2.wpmucdn.com/sites.wustl.edu/dist/a/1576/files/2019/12/KurenokStochastics.pdf), equations (1), (5), (7), and (9), printed pp. 1--3. The one-dimensional equation uses a scalar multiplier of one symmetric stable driving process, with order 1<alpha<2. Its generator is a scalar state/time coefficient times t
+
+FILE: research/2026-10-28-window/label_rigidity_optimized_window_holder_audit.md
+GIT_BLOB_SHA: c6fd869f732175a5f5edcf50da2f787e22fd4861
+SUMMARY: Independent delta audit of optimized-window Holder regularity
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/label_rigidity`. Result: **NO_GAP_FOUND** in the optimized-window weakening and its composition with the stated existing OCM/RWL/RCE inputs. Frozen source: `entropy_approximation_optimized_window_holder.md`, blob `95b925df9a7bcb04bb132047321fb1b349c5aa6b` (OWV). The auditor previously reconstructed OCM `068d2fd8522ac6671baa878b2fabea2983697aa6` in `label_rigidity_original_classical_row_budget_audit.md`, then reread OWV, RWL, and RCE in full for this delta audit. This note does not replace the separate detailed audits of EAD, LSP, DSC, or RCE. ## OWA1. The optimized scalar and nested classes For each finite logarithmic annulus E, the scalar minimizing int_E |k-a|^2 dmu_c is its mean. Since k lies in [lambda,Lambda], the mean lies there as well; strict positivity of mu_c(E) gives uniqueness. Its
+
+FILE: research/2026-10-28-window/label_rigidity_original_classical_row_budget_audit.md
+GIT_BLOB_SHA: f6619fd7aa30924ed52757b8749f159e0b62cfff
+SUMMARY: Independent audit: original-classical realization with row budgets
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/label_rigidity`. Result: **NO_GAP_FOUND** in the stated fixed-alpha realization theorem. Frozen source: `original_classical_row_budget_martingale_realization.md`, blob `068d2fd8522ac6671baa878b2fabea2983697aa6` (OCM). This audit independently reconstructs the proof after it was frozen. The auditor did not supply the construction. Root's paired-control idea was communicated before the audit; that provenance is not a blinded test. The following inherited inputs were reread in full where used: STF `13af34dfef791bb2d2ff03f3a6b14ffc1cb20e43`, STE `a1de247bcedcfc1a67087f94cacc7252ab3a76b2`, MRP `24bf43568433987c8b6f000bae1ca60d227d8b25`, and NLB `2ff92ef6aa9d1194fdce93e7cd52a9d6e6b63879`. Only the direct original classical equations, STF compactness/tails, STE range estimate, and MRP's explicitly reconstructed compact-control passage
+
 FILE: research/2026-10-28-window/label_rigidity_original_law_spatial_domination.md
 GIT_BLOB_SHA: 40a62e217e9118f54d889d1f7dd9528051782d2c
 SUMMARY: Direct original-law domination of time-erased one-dimensional occupation
@@ -511,6 +636,11 @@ FILE: research/2026-10-28-window/label_rigidity_original_law_spatial_domination_
 GIT_BLOB_SHA: 1e6a1da875430c8a5da6736d87e2fc3269a75348
 SUMMARY: Independent audit of original-law spatial domination and temporal right traces
 STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/reset_trace`. Source: `label_rigidity_original_law_spatial_domination.md`, Git blob `40a62e217e9118f54d889d1f7dd9528051782d2c`. Conclusion: **NO_GAP_FOUND** for OSD1--OSD7, with their stated scope. This is a one-dimensional original-law time-erased occupation result and a proper temporal-trace exclusion. It does not establish time-retaining overlap. ## A. Actual-law probability and geometry I reconstructed the two finite selected channels directly from the predictable jump characteristics. Their supports are disjoint from the small-jump region when epsilon<1/4. Their selected intensities are deterministic, while the total large-jump intensity is bounded by Q. Before and after a selected stopping time, the bounded-intensity survival inequality gives exp(-Q times remaining time). Compensation on the designated first-quarter interval therefore gives q_pm(T/
+
+FILE: research/2026-10-28-window/label_rigidity_pair_rank_estimates_audit.md
+GIT_BLOB_SHA: 60cdf1d92ba561b67ec7357a10196c4acbfb30d1
+SUMMARY: Independent reconstruction of pair crossing and fractional rank estimates
+STATUS_AND_SCOPE: Date: 2026-10-28. Reviewer: /root/label_rigidity. Frozen sources: * PCT `pair_crossing_rank_trace_budget.md`, `4496347fca0cc83cc55134fe1ed5e38ebd7a7ae0`; * PFR `pair_crossing_fractional_position_rank_regularity.md`, `6c6efaf9a8b7022cec2d03bcff9355f9c39283e7`. Conclusion: NO_GAP_FOUND in their stated actual-law estimates and auxiliary free-law limitation. ## Reconstruction Independence and the absence of deterministic-time jumps exclude simultaneous jumps of the copies. Their relative velocity therefore has precisely the sum of the two predictable reflected jump kernels, with the same increment evenness and doubled bounds. This remains true for independently sampled initial-tag conditional laws.
 
 FILE: research/2026-10-28-window/label_rigidity_planar_stationary_audit.md
 GIT_BLOB_SHA: 1d95f524b204ffd8f0df0ad9ea10e59989e52dc0
@@ -536,6 +666,21 @@ FILE: research/2026-10-28-window/label_rigidity_quadratic_source_anomaly_audit.m
 GIT_BLOB_SHA: c45ed371585007b9b4b3d569c649db0f00d75f00
 SUMMARY: Independent reconstruction of the whole-occupation quadratic anomaly
 STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/mixed_current`. Source: `label_rigidity_quadratic_source_anomaly.md`, blob `0457857c602737b0d97683748c45b621afe84807`. Verdict: **NO_GAP_FOUND within the stated whole-monokinetic scope.** The auditor had previously checked the conservative factor 2 with the author; the full approximation and potential arguments were reconstructed from the frozen text for this audit. 1. **Conservative centered identity.** Write P=p u^2+pi and Q=p u^3+3u pi+J_3. The first two moment equations give p D_t u=-pi_x and D_t p=-p u_x. Subtracting the equation for p u^2 from the P equation gives D_t pi+3pi u_x+(J_3)_x=a. Since D_t pi=partial_t pi+partial_x(u pi)-u_x pi, the coefficient in the conservative identity is exactly 2. 2. **No unproved regularity of the Borel graph.** At a good time approximate
+
+FILE: research/2026-10-28-window/label_rigidity_radial_window_variance_audit.md
+GIT_BLOB_SHA: 92fde052755f7e116b27ec7a6f78882385765f22
+SUMMARY: Independent composition audit: radial-window variance Holder theorem
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/label_rigidity`. Result: **NO_GAP_FOUND** in the frozen RWV proof, with the explicitly identified inherited sharp-profile and communication inputs. Frozen source: `entropy_approximation_radial_window_variance_holder.md`, blob `dcb5eaffe46c3680088b57c524be6320218c0a7b`. The auditor read RWV in full, reconstructed its angular-control delta directly from RWV3, and reread ARE, AE4--AE5, RWL, and the frozen OCM proof. OCM `068d2fd8522ac6671baa878b2fabea2983697aa6` was independently audited earlier in `label_rigidity_original_classical_row_budget_audit.md`. The separate angular realization note is not needed as an unaudited black box here: every changed control step is explicitly proved in RWV3 and checked below. This does not replace the separate detailed DSC/LSP audits. ## RWA1. The precise restriction and its normalization
+
+FILE: research/2026-10-28-window/label_rigidity_rank_trace_bridge.md
+GIT_BLOB_SHA: fe7c3353ff0e29d41a612aa72d75c77709972f00
+SUMMARY: One actual CDF-rank trace condition would exclude the Borel label
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: /root/label_rigidity. Status: exact conditional bridge. The rank trace premise below is unpaid. No ordinary-coordinate density of the spatial law is assumed. ## RTB1. The precise missing premise Consider a one-dimensional square-integrable kinetic martingale X'=V on an open time interval I, with cadlag V and continuous X. Suppose every deterministic-time spatial law on I is nonatomic and has full support. Let an initial nontrivial binary tag satisfy I_tag=chi(t,X_t), dt times P almost everywhere, and suppose each tagged spatial law has full support at one good deterministic time. The actual bounded-jump stable class has the stated support and atomlessness properties by TFS and MRE. Put F(t,x)=P(X_t<=x) and define the ACTUAL rank path
+
+FILE: research/2026-10-28-window/label_rigidity_rank_trace_bridge_audit.md
+GIT_BLOB_SHA: af8e3e279af2b7165ea9ed45c59b805d6c266cbe
+SUMMARY: Independent audit of the intrinsic CDF-rank trace bridge
+STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/mixed_current`. Source: `label_rigidity_rank_trace_bridge.md`, blob `fe7c3353ff0e29d41a612aa72d75c77709972f00`. Verdict: **NO_GAP_FOUND under the explicit trace premise RTB1.1.** The source was read in full after the CBL audit. The following steps were reconstructed independently. 1. Weak continuity of the spatial laws follows from continuous X paths. Absence of atoms at the limiting deterministic time lets moving CDF thresholds pass by dominated convergence, so F(t,x) is jointly continuous. Full support makes each spatial CDF strictly increasing. Thus the actual rank is a continuous path and has uniform marginal distribution at every deterministic time. 2. The local expected-variation premise makes
 
 FILE: research/2026-10-28-window/label_rigidity_regression_loss_sharpness.md
 GIT_BLOB_SHA: 65576c6d632e795bd40b735efece0bb6161e6e4d
@@ -567,6 +712,11 @@ GIT_BLOB_SHA: fc696fa74b89879372fbf2a8fafb7b12f697b1ec
 SUMMARY: Independent audit of everywhere temporal oscillation
 STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/reset_trace`. Source: `label_rigidity_temporal_everywhere_oscillation.md`, TEO1--3, Git blob `fa83c024b7e26805514716814da3db61c556df75`. Conclusion: **NO_GAP_FOUND**. This is an actual-representative restriction, not a replacement of the missing temporal approximate-trace theorem. For each tag, rational time interval compactly inside the physical domain, and interval in a countable spatial exhaustion, OSD gives a positive-probability bounded-speed monotone crossing. Its event intersects the full-probability set of paths with exact tag visibility at almost every time. One selected path therefore supplies a time of that tag at almost every spatial point of the chosen interval: the bad-time image is null because the path is Lipschitz. Taking the countable union of all exceptional spatial sets proves simultaneous density of both colors in every time interval
 
+FILE: research/2026-10-28-window/label_rigidity_time_integrable_row_budget.md
+GIT_BLOB_SHA: 9cebf8197fc83966993828eaef66c716821f5cbe
+SUMMARY: Communication with a deterministic locally integrable time envelope
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/label_rigidity`. Status: new actual-law extension of RCE/ARE; independent audit requested. It weakens the uniform-in-time remainder budget, not the arbitrary-radial kernel obstruction. No new classical Holder theorem is claimed here. ## TBE1. Statement Let the existing conservative kinetic law have the conventions of RCE: X'=V, zero symmetric-truncation velocity drift, no continuous velocity martingale, and an increment-even predictable multiplier between positive fixed stable bounds. Suppose it has either of the following audited reference decompositions: * RCE6's bounded predictable Hilbert factor with a deterministic bounded increment factor, plus remainder r_t(w); or * ARE's bounded predictable radius-independent angular reference plus a
+
 FILE: research/2026-10-28-window/mixed_current_covariance_audit.md
 GIT_BLOB_SHA: 0b62fa8934d5297c48127ce00b86b2a735299973
 SUMMARY: Reconstruction of the mixed-current covariance obstruction
@@ -592,6 +742,26 @@ GIT_BLOB_SHA: cf62733957ca355b4cc06bb1c82f79008fd33729
 SUMMARY: Independent audit of natural-scale observed covariance coercivity
 STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/reset_trace`. Source: `natural_scale_weighted_covariance_coercivity.md`, NVC1--7, Git blob `b64896b6faf6a2e5044ddf9d4c87f6c232829aae`. Conclusion: **NO_GAP_FOUND** for the stated actual-law lower covariance and weighted-current bounds. The averaged-coercivity communication implication is refuted by SOC, as now explicitly recorded in NVC7; conditional stable production remains separate. ## 1. Exact scale and moment payment The assumptions are one spatial dimension, 1<sigma<2, a fixed upper jump cutoff R, and 1<p<sigma. The physical window is delta=epsilon^sigma and spatial observation scale r=delta epsilon. At its left endpoint s, the velocity increment martingale starts at zero even when V_s has no moment. Stable truncation and conditional Doob give P(Z>a|F_s)<=min(1,Cdelta a^(-sigma)); integrating the tail gives E Z^p<=Cepsilon^p. For each q>=2 the boun
 
+FILE: research/2026-10-28-window/original_classical_angular_row_budget_realization.md
+GIT_BLOB_SHA: a3f4a9886ab4fb8fa37928281a8c32f70c542f99
+SUMMARY: Angular-reference delta to original-classical martingale realization
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/entropy_approximation/square_dini_audit`. Status: complete proof-interface candidate; independent audit requested. This is a separate extension of the frozen scalar OCM proof, not a change to that proof and not an application of an unrestricted TVA selector. Frozen dependency: `original_classical_row_budget_martingale_realization.md` (OCM), blob `068d2fd8522ac6671baa878b2fabea2983697aa6`. Its independent audit is `label_rigidity_original_classical_row_budget_audit.md`, blob `f6619fd7aa30924ed52757b8749f159e0b62cfff`. We use OCM2--OCM6 and OCM8--OCM9 exactly, and prove the angular replacement for its paired-control step OCM7 below. The analytic communication input, used only at the end, is `entropy_approximation_angular_remainder_entropy.md` (ARE), blob `80f27c89b8ba4381093aac254b18ec0273b12e6d`. ## AOC1. Exact input and conclusion
+
+FILE: research/2026-10-28-window/original_classical_row_budget_martingale_realization.md
+GIT_BLOB_SHA: 068d2fd8522ac6671baa878b2fabea2983697aa6
+SUMMARY: Original classical failure sequences preserve convex row budgets in martingale realization
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/entropy_approximation/square_dini_audit`. Status: new proof-interface candidate; fresh independent audit requested. This avoids any new Bellman/Jensen or unrestricted TVA realization. It constructs the actual law from the ORIGINAL normalized classical failure sequence, and only then passes to its sharp continuous limit. ## OCM1. Precise input and conclusion Fix d>=1, 0<sigma<2, 0<lambda<=Lambda, T>0 and B<infinity. Let nu(dw)=|w|^(-d-sigma)dw, dm(w)=(1 wedge |w|^2)nu(dw), dmu_c(w)=|w|^(-d)dw. Choose `0<4alpha<beta<min(1,sigma)`. Fix this alpha throughout the entire sequence construction below. Let u_j be the ORIGINAL normalized
+
+FILE: research/2026-10-28-window/pair_crossing_all_order_fractional_extension.md
+GIT_BLOB_SHA: 53828494c10f47072d2a4bb05b78db0cabd27353
+SUMMARY: All-order extension of the actual pair and rank fractional estimates
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/mixed_current`. The all-order slab input was pointed out by `/root`. Status: auxiliary actual-law extension; independent audit requested. Inputs read in full where used: `velocity_slab.md`, blob `3f65b913c359299715b94c7002dc9d2f8d9a5619`, VS1--3, and POF2--3 in `entropy_approximation_poisson_occupation_fourier_sharpening.md`, blob `9e53d259ef31e2cb7fb4a6857662e22623f8458a`. The present note extends PCT/PFR to every sigma in (0,2), while retaining bounded jumps in the actual law so that the pair moment identities apply. ## PFA1. Recover the positive-power slab bound after genuine truncation Use the one-dimensional bounded-jump actual law of PCT, with jump support |w|<=R_0 and the stable lower and upper bounds there. Its independent-pair
+
+FILE: research/2026-10-28-window/pair_crossing_fractional_position_rank_regularity.md
+GIT_BLOB_SHA: 6c6efaf9a8b7022cec2d03bcff9355f9c39283e7
+SUMMARY: Actual fractional position and rank regularity from pair collision budgets
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/mixed_current`. Status: new auxiliary consequences of the actual pair estimates PCT; independent audit requested. These estimates do not give a density or the rank Lusin-N property needed by CBL. ## PFR1. Quantitative pair-position concentration Use exactly PCT's one-dimensional bounded-jump kinetic martingale with compact initial phase support, and assume 1<sigma<2. Let J be any compact time interval inside its horizon; constants below may depend on the horizon and uniform velocity moments. For independent copies write Y=X-X', W=V-V'. PCT2 and a compact mollifier positive on [-1,1] give int_J E[1_(|Y_t|<=r) W_t^2]dt <=C_J r.          (PFR1.1) The actual stable lower bound, through the convex relative-velocity test
+
 FILE: research/2026-10-28-window/pair_crossing_rank_trace_budget.md
 GIT_BLOB_SHA: 4496347fca0cc83cc55134fe1ed5e38ebd7a7ae0
 SUMMARY: Actual pair-crossing budgets and the missing conditional time trace
@@ -611,6 +781,11 @@ FILE: research/2026-10-28-window/reset_trace_additive_calibration.md
 GIT_BLOB_SHA: d872431435b2956c355a3a549f0186ce9b43a048
 SUMMARY: Additive-kernel calibration of the projected entropy criterion
 STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/reset_trace`. Status: auxiliary proper-class proof, awaiting independent reconstruction. This is a calibration of the new projected-entropy mechanism, not a new unrestricted Hölder theorem. Time-dependent additive kernels are already within established proper classes in the repository. ## AEC1. The additional hypothesis and conclusion Assume the original jump compensator is a **deterministic** measurable $K_t(w)$, even in $w$, with the fixed stable bounds $\lambda|w|^{-d-\sigma}\le K_t(w)\le\Lambda|w|^{-d-\sigma}$. Assume $|X_0|+|V_0|\le R_0$ almost surely. Use the actual FGR receiving resets of rate $q$ and density $N(0,qI_d)$, for every $q\ge1$. Fix $0<t_0<T$. For $U$ uniform on $[t_0,T]$, set $\mu=\mathcal L_P(U,X_U)$ and $\mu_q=\mathcal L_{Q_q}(U,X_U)$.
+
+FILE: research/2026-10-28-window/reset_trace_augmented_scalar_viscosity_holder.md
+GIT_BLOB_SHA: cbef58ecc2b2f208b3ba33bf1322417d9d2b2a63
+SUMMARY: Augmented scalar controls: viscosity growth and a fixed-exponent row theorem
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/reset_trace`. Status: complete auxiliary variant and alternative proper-class proof; fresh delta audit requested. This is independent of the OCM/LSP actual-law composition proving RWL. It does not resolve the unrestricted target. The one-sided residual route is UAT, `reset_trace_nonproduct_ui_residual_transfer.md`, frozen `9ea06b7ab3d690239d19ac7988881fb02d09a5ce`, with independent audit `counterexample_probe_nonproduct_ui_transfer_audit.md`, frozen `638cc6f94492a1e939b97010f50cd9747c92d207`. The only change needed for its entropy payment is the explicit rank-two cutoff representation below. Its nonnegative exterior-payoff scope is retained exactly. ## ASV1. A fixed compact convex class of scalar-reference rows
 
 FILE: research/2026-10-28-window/reset_trace_ballistic_weight_quadratic_production.md
 GIT_BLOB_SHA: b2d447a5288200e28828e7810183b273434e0d3b
@@ -656,6 +831,11 @@ FILE: research/2026-10-28-window/reset_trace_log_variance_flux_independent_audit
 GIT_BLOB_SHA: 5320fea7ac0a605f0411a9117d73d0bfdc936bb5
 SUMMARY: Independent audit of logarithmic variance production and singular cubic flux
 STATUS_AND_SCOPE: Date: 2026-10-28. Auditor: `/root/entropy_approximation/square_dini_audit`. Candidate: `reset_trace_log_variance_flux_diagnostic.md`, LVE1--5, frozen final source blob `0ff0640d776680184be97ccd41c46cc2a6fb9034`. Verdict: **NO_GAP_FOUND** in the local positive-variance identity and the actual finite-activity diagnostic. As always for a logarithmic variance, the identity is understood on the region where theta is positive. The candidate's stable-law application and compound-Poisson example satisfy this condition at positive times. The original source blob `3b734cf3e97af1af859f8122ffbef02ced1ac26b` was audited first. Its generic opening phrase also allowed a deterministic free velocity, for which the expression is undefined; the author added the explicit positive-variance domain after this audit clarification. The final source includes that harmless repair. This is a fresh reconstruction, n
+
+FILE: research/2026-10-28-window/reset_trace_nonproduct_ui_residual_transfer.md
+GIT_BLOB_SHA: 9ea06b7ab3d690239d19ac7988881fb02d09a5ce
+SUMMARY: Same-law entropy absorbs one-sided residuals for a coupled kernel class
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/reset_trace`. Status: complete auxiliary candidate; fresh independent audit requested. This gives an alternative reference viscosity-growth interface for a non-product global L2 control class. It does not duplicate the original-classical actual-law realization route and does not resolve the unrestricted target. ## UAT1. The fixed coupled class and the one-sided assertion Fix 0<sigma<2, stable bounds lambda,Lambda, and a deterministic measurable even a(w) in [lambda,Lambda], independent of time and phase. Let C_B(a) be the set of even kernels k(w) satisfying lambda<=k<=Lambda, int |k(w)-a(w)|^2 |w|^(-d)dw<=B.                   (UAT1.1) Use physical half-centered operators L_k and extremals
 
 FILE: research/2026-10-28-window/reset_trace_path_entropy.md
 GIT_BLOB_SHA: 7afa85b361c9c2758a9e533e3df66b01736ec6cd
@@ -722,6 +902,21 @@ GIT_BLOB_SHA: c3862d490e0894d77f3fb6459e6fffa4ac2b8fbe
 SUMMARY: Independent audit of temporal shell response and the actual lacunary recursion
 STATUS_AND_SCOPE: Date: 2026-10-28. Reviewer: `/root/reset_trace`, a separate worker from the author `/root/counterexample_probe`. Verdict: **NO_GAP_FOUND within the stated auxiliary scope**. This is not a resolution of the unrestricted kinetic Holder target. Frozen sources: - `counterexample_probe_temporal_shell_entropy_response.md` (TSR), blob `8a3b85abace47cb09e57420bfe4725c7c62e374e`. - `counterexample_probe_lacunary_actual_response_recursion.md` (LAR), blob `99ad31d83f15277288aac5291f0271171cd9bf5d`. I reconstructed both arguments, including all entropy and actual-law interfaces. The Euclidean-to-torus entropy passage in TSR5 and the distinction between finite-head Borel passage and infinite Borel identification were supplied in discussion by this reviewer; those
 
+FILE: research/2026-10-28-window/reset_trace_time_dependent_sliding_log_square_holder.md
+GIT_BLOB_SHA: 08893540acd999cd5ccdedbb43f4210944d19fcf
+SUMMARY: Holder regularity with time-dependent sliding logarithmic envelopes
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/reset_trace`. Status: new proper-class theorem candidate; fresh independent audit requested. The argument uses the original classical sequence throughout its time-measurable closure. It does not assert pointwise viscosity stability at arbitrary measurable time sections, and does not resolve the unrestricted target. ## TSL1. Exact additional hypothesis and conclusion Fix d>=1, 0<sigma<2, 0<lambda<=Lambda and B>0. Set dmu_log(w)=|w|^(-d)dw,       w!=0. There exist L_*>0, gamma_*>0 and C_*<infinity, depending only on d,sigma,lambda,Lambda,B, with the following property. Keep every domain, source, receiving-velocity and classical convention of the exact saved target, with sigma=2s and multiplier
+
+FILE: research/2026-10-28-window/reset_trace_time_endpoint_phase_closure_audit.md
+GIT_BLOB_SHA: 40b007b508e3d97d98106d13478959309f9ebb9d
+SUMMARY: Independent audit of phase-envelope closure with time-dependent endpoints
+STATUS_AND_SCOPE: Date: 2026-10-28. Reviewer: `/root/reset_trace`. Frozen source: `counterexample_probe_time_endpoint_phase_closure.md` (TPC), blob `370cfc709fa12e2b428d088f91da293e5870ca27`. Verdict: **NO_GAP_FOUND in TPC1--TPC6 as a classical-sequence closure lemma**. This reviewer and the author independently derived the active- shift derivative mechanism in discussion. The source includes the receiving-radius precision and optional BV observation identified during that discussion. The separate temporal regularization theorem TET was written by this reviewer and is not certified by this audit of TPC. ## 1. Good time sections and active shifts Fubini gives the original inequality at almost every time and almost every phase point. At such a time, the truncated restricted extremal is continuous in phase because its endpoint functions depend only on time
+
+FILE: research/2026-10-28-window/reset_trace_time_endpoint_temporal_regularization.md
+GIT_BLOB_SHA: 0b71b3f2134add1cac7d8e35c89989ad786207f9
+SUMMARY: Temporal regularization of phase-smooth endpoint sandwiches
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/reset_trace`. Status: complete auxiliary candidate; fresh independent audit requested. This is a sequence-closure and approximation result. It does NOT assert pointwise viscosity stability under weak-star convergence of arbitrary measurable time coefficients. The phase-envelope input is TPC in `counterexample_probe_time_endpoint_phase_closure.md`, frozen blob `370cfc709fa12e2b428d088f91da293e5870ca27`. The fixed-endpoint construction is FMA, frozen `0555f5f3aedb0e39aa44a9bc5773610c102ce375`. Both sources are retained with their exact scopes. ## TET1. Input and conclusion Use physical half-centered generators, T=partial_t+v.grad_x, and nu(dw)=|w|^(-d-sigma)dw, 0<sigma<2. Let l(t,w),b(t,w) be deterministic measurable functions of time and increment, even in w, with
+
 FILE: research/2026-10-28-window/riccati_escaping_extrema_independent_audit.md
 GIT_BLOB_SHA: de33689a024125c1a9984914793c662da20e7da5
 SUMMARY: Independent source and proof audit of escaping Riccati extrema
@@ -742,6 +937,11 @@ GIT_BLOB_SHA: 414a8034c202e7552de8a567617fdc1a4f750bab
 SUMMARY: Independent audit of the all-order Riccati overshoot bound
 STATUS_AND_SCOPE: CANDIDATE_VERSION: `counterexample_probe_outflow_overshoot.md` (ROS), Git blob `de4473f4fa59b8787ce73d94a535ccdab21c74bf`, with REX1--5/REX8.2 as separately audited in `riccati_explosion_realization_independent_audit.md`. REVIEW_MODE_AND_ACTUAL_PROVENANCE: `/root/reset_trace`, a separately running agent, read the complete ROS manuscript and reconstructed all three order ranges, the stopped occupation inequality, and its harmonic-profile use. This is written mathematical scrutiny, not formal verification. SCOPE_CHECKED_AND_NOT_CHECKED: ROS1--4 and the exact scale-dependent overshoot/modulus conclusions. No modulus for an arbitrary bounded profile at or above order one is supplied by this audit; no general kinetic target closure is inferred. VERDICT: NO_GAP_FOUND within this scope.
 
+FILE: research/2026-10-28-window/root_fifth_results_audit.md
+GIT_BLOB_SHA: 747687c3e3fbc904dba45042cd22a3f1bf661fc5
+SUMMARY: Fifth root reconstruction: radial-variance regularity and the exact unrestricted boundary
+STATUS_AND_SCOPE: Date: 2026-10-28. Reviewer/author: `/root`. Status: active-window mathematical milestone. The exact target remains unresolved. All positive results below retain their additional hypotheses. ## R5A1. Strongest new coefficient theorem Read and reconstructed in full RWV, `entropy_approximation_radial_window_variance_holder.md`, frozen dcb5eaffe46c3680088b57c524be6320218c0a7b. For a row k(z,w), write w=exp(q)theta and let A_(z,a,L)(theta) be its mean in q over [a,a+L]. The theorem proves existence of L_*,gamma_*,C_*, depending only on d,sigma,lambda,Lambda and a prescribed finite B, such that sup_z sup_a int_S int_a^(a+L_*) |k(z,exp(q)theta)-A_(z,a,L_*)(theta)|^2 dq dtheta<=B
+
 FILE: research/2026-10-28-window/root_first_results_audit.md
 GIT_BLOB_SHA: 37746dec6d454dd008c613ae57859aa5bd75f3fc
 SUMMARY: Root reconstruction of the first new mathematical results
@@ -761,6 +961,11 @@ FILE: research/2026-10-28-window/root_third_results_audit.md
 GIT_BLOB_SHA: d0c41b247daa10a025dc03deca1e54e96b0b6318
 SUMMARY: Root reconstruction and frontier correction at the third milestone
 STATUS_AND_SCOPE: Date: 28 October 2026. Reviewer: `/root`. The unrestricted target remains unresolved. These are actual written reconstructions, not formal verification. The root proposed several mechanisms below, so its review of those is self-review; separate-agent audits remain essential and are indexed alongside each proof. No review is claimed for unread portions of a dependency. ## Read and reconstructed in this part of the window The complete CAO, NVC, BQP, SOC, APH and MGE arguments were read and their following load-bearing steps reconstructed. NO_GAP_FOUND within their stated scopes. Frozen source hashes are in the accompanying manifest. TBR1--4 have also been read and algebraically checked; a separate full TBR audit is in progress, so this paragraph does not certify its later polynomial extension. CAO preserves the current by convolving A mu and mu together, rather than convolving the coeffici
+
+FILE: research/2026-10-28-window/sharp_profile_conditional_logarithmic_separation.md
+GIT_BLOB_SHA: 766c76142ace8a00585203303dc942847864ab49
+SUMMARY: Conditional logarithmic separation retained by a sharp failure family
+STATUS_AND_SCOPE: Date: 2026-10-28. Author: `/root/mixed_current`. Status: auxiliary extension and conditional-budget derivation; independent reconstruction requested. This retains information from the finite-alpha profile that is stronger than merely recording the limiting Borel spatial label. It does not close the crossing-time trace or the unrestricted Holder target. Inputs read in full: LSP, `limiting_spatial_label_partition_20261027a.md`, PCR, `label_rigidity_conditional_parent_renewal.md`, STE, `sharp_temporal_extension_of_same_time_profiles_20261027a.md`, and LNM, `logarithmic_near_meeting_budget_20261027a.md`, frozen `984b9a4fe173fcb33546a62e9c9fc709963c1ac1` (fetched from the repository). LNM already proves the finite-alpha logarithmic budget for EVERY same-time subcoupling and its fixed-mass transport consequence. SCL1 below is an application of that inherited argument, not a new logarithmic mec
 
 FILE: research/2026-10-28-window/sparse_annulus_holder_independent_audit.md
 GIT_BLOB_SHA: e778b0e564820bcc32060b5f6d93a634f4d6acc9

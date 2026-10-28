@@ -29,3 +29,7 @@ An execution boundary must be recorded when actually observed; neither elapsed h
 - 12:54:14 UTC: third milestone pushed at 4cc06c464ce86ca20b9f21237f31478907f358bc, tree 43ccf1cf1291eb5e8ce94b770b54b6712767d8aa; remote main read back. Sixty-one changed UTF-8 files saved, preserving the base tree. A transient unavailable-execution-environment error occurred immediately before this push; the environment returned and file/clock access succeeded, so research continues under the SAME deadline. Newer notes after the frozen 12:34:53 snapshot remain local for the next commit.
 
 - 14:12:27 UTC: fourth snapshot preparation; 5:04:53 measured elapsed. Audited SLW/FMA and SAH/SBA proper-class Holder theorems, actual shell-response limits, and conditional CDF-rank exclusion saved. Work remains ACTIVE under the original fixed deadline.
+
+- 2026-10-28T14:40:16.297836+00:00: fourth milestone pushed at f0facf83758920f6cf2fb3cba366c25200ba59b2, tree 7c52b063c303d075dc54941c90dddf6b99708b4e; main read back. Sixty-three changed UTF-8 files saved from the frozen 14:19:25 snapshot, preserving the previous base tree. New row-wise and time-dependent extensions remain active local work for the next milestone.
+
+- 15:21:19 UTC: fifth snapshot preparation; 6:13:45 measured elapsed. Audited optimized radial-variance theorem, original-classical angular control realization, angular/remainder communication, and independent PDE/time-dependent routes recorded. Work continues toward the exact unrestricted target under the same deadline.

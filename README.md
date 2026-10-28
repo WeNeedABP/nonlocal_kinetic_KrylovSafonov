@@ -26,16 +26,25 @@ The inherited [small-contrast theorem](small_contrast_holder.md) proves it at
 every order when the contrast is sufficiently small. Their thresholds are
 structural and existential; neither covers arbitrary contrast at every order.
 
+The inherited [angular theorem](angular_holder.md) also covers arbitrary
+base and angular dependence when the multiplier is independent of jump radius.
+The [finite-radial and direction-indexed results](research/2026-10-28/RESULTS.md)
+retain their separate coefficient hypotheses and complexity bounds; their
+angular labels are not automatically one bounded global Hilbert label.
+
 The [Hilbert-factor theorem](hilbert_factorization_holder_corollary_20261027a.md)
 and [square-Dini extension](research/2026-10-28-window/entropy_approximation_square_dini_holder.md)
-prove all-order estimates with additional factor/remainder norms. The new
-[audited sliding-log-square theorem](research/2026-10-28-window/entropy_approximation_sliding_log_square_holder.md)
-requires one deterministic increment baseline and a common envelope with a
-fixed square budget on every sufficiently long logarithmic radial window.
-Its total budget may be infinite. It includes infinitely many arbitrary rough
-bands separated by a sufficiently large fixed logarithmic gap, strictly beyond
-the earlier Hilbert/square-Dini class. The [restricted approximation proof](research/2026-10-28-window/fixed_mask_restricted_tva.md)
-preserves the exact coefficient interval; a general Pucci selector would not.
+prove all-order estimates with additional factor/remainder norms. The strongest new
+[audited radial-variance theorem](research/2026-10-28-window/entropy_approximation_radial_window_variance_holder.md)
+requires a bounded total radial variance on every sufficiently long logarithmic
+window, after subtracting that window's direction-wise mean. Base and angular
+dependence remain arbitrary; the mean may vary with base, direction and window,
+and total variance over all scales may be infinite. It includes sparse infinite
+rough bands. The [original-classical realization](research/2026-10-28-window/original_classical_angular_row_budget_realization.md)
+and [angular-plus-remainder entropy](research/2026-10-28-window/entropy_approximation_angular_remainder_entropy.md)
+retain the actual controls and law. Independent fixed-exponent PDE routes also
+cover scalar row classes and [time-dependent envelopes](research/2026-10-28-window/reset_trace_time_dependent_sliding_log_square_holder.md).
+None supplies the missing radial-variance bound for unrestricted kernels.
 
 The inherited [stationary d=1 theorem](stationary_holder.md) and the new
 [affine-phase theorem](research/2026-10-28-window/label_rigidity_affine_phase_holder.md)
@@ -45,7 +54,7 @@ The latter treats f=F(a t+b.x,v) in every velocity dimension, uniformly in a,b.
 [Two-sided classical approximation](two_sided_classical_viscosity_approximation_20261027a.md)
 gives the viscosity/Liouville interface and openness of good parameters.
 No closedness or nondegeneration at a lower-order endpoint is proved.
-The [fourth root reconstruction](research/2026-10-28-window/root_fourth_results_audit.md)
+The [fifth root reconstruction](research/2026-10-28-window/root_fifth_results_audit.md)
 records exact review scope; separate audit files accompany the main results.
 
 ## Bottleneck and next concrete action
@@ -60,8 +69,9 @@ That integrability is not established. The next action is to obtain a rank
 trace or conditional crossing-time bound from actual stable production,
 retaining the physical-time label and evolved coefficients.
 
-In parallel, extend the scale-window compactness argument to row-wise budgets
-through actual original-coefficient laws. The general [reset trace criterion](fast_reset_trace_resolution_criterion_20261027a.md)
+The row-wise compactness argument is now proved in its stated class. In parallel,
+test whether the full-class semiconcave cutoff can retain structural hitting
+constants as its envelope is removed; the present certificate degenerates. The general [reset trace criterion](fast_reset_trace_resolution_criterion_20261027a.md)
 and [fixed-horizon mixed current](finite_scale_mixed_current_reduction_20261027a.md)
 remain precise alternative obligations. The improved posterior entropy budget
 still has a power-scale transport loss; it does not close either route.
