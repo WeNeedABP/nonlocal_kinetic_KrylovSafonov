@@ -1,23 +1,23 @@
 # Current continuation index
 
-## 29 October 2026 active window — tenth milestone
+## 29 October 2026 active window — eleventh milestone
 
-Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use the [current result map](research/2026-10-29-window/README.md) and [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). SHT constructs one actual Borel full-stable Cauchy kernel with a singular nonatomic transverse hitting-time component from a smooth independent product start; SEC/RCG/HME and three composition audits pay every interface. SCT places it inside arbitrarily small contrast, including an already proved classical Holder regime. This refutes a generic single-curve trace requirement, not the target. CDR pays the complete original fresh-cohort live diagonal cross, isolating the remaining order-one coefficient current. MWP supplies every-future-L2-weight Fourier decay, ASW pays a bounded source band, and BRS forces logarithmic positive source cost for bounded-moment mixing resets. All conclusions keep their exact scopes. Separate stopping-time and all-order refinements are under review. Earlier indexes below are preserved.
+Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use the [current result map](research/2026-10-29-window/README.md) and [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). ASH/AHL now prove the actual fixed-hyperplane singular hitting-time obstruction in every dimension, every order and every strict prescribed contrast, including any actual restart and literal original first receiver. IDC supplies a distinct independent endpoint-difference carrier. CSM pays original clipping variation in L2 and all uncapped finite-rate Campbell response. TSC strengthens controlled scalar action to the full absolute velocity-curvature clock, with its own decreasing source and corrected-martingale cross paid. The exact classical target and the remaining coefficient-current/scalar comparison stay unresolved. Earlier indexes below are preserved.
 
 FILE: README.md
-SOURCE_HASH: ad9f4d6226255f80a32845ea1e2fe457d9845ea6
+SOURCE_HASH: 7eafb4feb2b701b42be06a297cbc7388da8e80be
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: checkpoint.md
-SOURCE_HASH: dafc7d73a7ef6eca52e46794d7298edeacaf9e36
+SOURCE_HASH: e2d00ab8b381569f11dc30bac227fdbf97d59af9
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: execution_window_20261029_8h.md
-SOURCE_HASH: 0e3cac3c372af54b393f14780eabd8c9048191e8
+SOURCE_HASH: ae873623ab38be2195179a116be824b1bccaf8b1
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.

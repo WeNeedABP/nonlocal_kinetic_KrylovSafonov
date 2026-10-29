@@ -3,7 +3,7 @@
 User authorization: NEW PROJECT_WINDOW_BUDGET of 8 hours, AUTO mode, orientation included.
 Observed clock start: 2026-10-29T16:16:04Z.
 Fixed deadline: 2026-10-30T00:16:04Z.
-User-facing timezone: Europe/Zurich; 17:16:04 on 29 October to 01:16:04 on 30 October.
+All window times are recorded in UTC, matching the environment timezone Etc/UTC.
 The explicit eight-hour budget controls over four-hour legacy text. Do not renew or extend this deadline on resumption.
 
 Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov, main.

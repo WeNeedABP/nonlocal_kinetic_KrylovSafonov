@@ -1,10 +1,10 @@
 # Current-window source index
 
-Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Tenth milestone. Hashes identify Git blobs, not proof certificates.
+Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Eleventh milestone. Hashes identify Git blobs, not proof certificates.
 
 FILE: research/2026-10-29-window/README.md
-SOURCE_HASH: 8627be72810dfef05abffc32e9606ec1872c9509
-SUMMARY: CURRENT navigation. Tenth milestone: actual singular stable transverse trace, its sharp small-contrast scope, full original Campbell live response and remaining coefficient current.
+SOURCE_HASH: 5461c7d4fa3b5e89367108284c88658e214038aa
+SUMMARY: CURRENT navigation. Eleventh milestone: all-dimensional/all-order actual hyperplane trace obstruction, original uncapped Campbell source, and strengthened controlled scalar-action premise.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -23,6 +23,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/binary_actual_source_last_write_audit.md
 SOURCE_HASH: 6f23418cccf6229090b4e0f1105ba4085c7936b6
 SUMMARY: CHECKED independent audit. ASW fixed packet weight, variable direction, target-time Jacobian, critical no-log mark exponent and K^d volume checked; no signed-iterate premise.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_all_order_hit_nonatom_audit.md
+SOURCE_HASH: 0163bd103fc50ee5957eded5cc96ac8c52a85c4f
+SUMMARY: CHECKED scoped independent audit. ASH7 conditional original-law PTC interval Frostman and predictable-hit nonatom/transversality check; not an audit of ASH2–6.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -53,6 +59,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/binary_campbell_full_diagonal_response.md
 SOURCE_HASH: 94b0d36f480c71506206e5d534f35a74001ec35c
 SUMMARY: CHECKED original fresh-cohort response and current identity. CDR: complete Campbell live diagonal cross O_n(sqrt(alpha)log), exact birth disintegration and all original future jumps; fresh product source leaves order-one coefficient current.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_clipping_source_moments.md
+SOURCE_HASH: e314a17161e9ddb1faf4e8918ceae4bacaebfef7
+SUMMARY: CHECKED original source moments and uncapped response. CSM: original clipping-source TV L2 O(alpha); all fixed-rate Campbell births have paid source and vanishing full diagonal response with count-entropy logarithms.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -194,9 +206,21 @@ SUMMARY: CHECKED research-state correction. NBM already paid full-phase trace an
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/binary_two_sided_sign_curvature_reduction.md
+SOURCE_HASH: 1e1aabb824239c92006303a1ae982093520012d7
+SUMMARY: CHECKED controlled-law curvature reduction. TSC: fixed widened stable bounds; full absolute curvature clock dominated by a paid continuous decreasing source; corrected martingale and full live cross; scalar forward comparison unpaid.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/coupling_all_profile_cauchy_obstruction.md
 SOURCE_HASH: 34e0af28bd36562ed5fc662799e431d71dc8cc28
 SUMMARY: CHECKED all-profile method obstruction. ACO explicit Cauchy potential rules out entire smooth PCS/PSR safe class at sufficiently high contrast, with no numerical premise. Root audit; not target failure.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_audit_all_orders_singular_line_hitting.md
+SOURCE_HASH: b73ca06882edd2d8d7b2f0d39db9636fb2599394
+SUMMARY: CHECKED independent full audit. ASH full global row/existence, reciprocal exit/tail and moments, conditional focal bias before survival selection, common carrier, original PTC and first receiver reconstructed.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -296,6 +320,18 @@ SUMMARY: CHECKED independent reconstruction of NTP all-region commutator, finite
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/coupling_audit_two_sided_sign_curvature.md
+SOURCE_HASH: 622666d763282c2a0ae34e09a65b200db2a9bc56
+SUMMARY: CHECKED independent full audit. TSC finite-annulus likelihood/sign, fixed-alpha compensated limit, pathwise curvature domination, corrected martingale and source entropy fully reconstructed; no scalar forward transfer.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_audit_universal_line_receiver.md
+SOURCE_HASH: 2ca393111c3efaa1d4748bba8aab4325a272be61
+SUMMARY: CHECKED independent audit. ULC complete stopping-time law, reverse PV drift, conditional nonatoms, first-count receiver product and positive birth mass reconstructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/coupling_boundary_bump_transport_obstruction.md
 SOURCE_HASH: ce35c49adfb9790688ae2d93159d724682f2f07c
 SUMMARY: IDEA; written candidate pending review. Quantitative obstruction to a specific narrowing angular bump near the glued endpoint. Does not exclude all profiles.
@@ -359,6 +395,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/coupling_harmonic_sign_and_strict_concave_profile.md
 SOURCE_HASH: a339148d39f3ab6fa692fca6f2f86d726425fbe6
 SUMMARY: CHECKED auxiliary input. HSP exact signs, unique critical point, compact strict concave-power perturbation and negative K'' at zero; reconstructed in NSH.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_independent_focal_difference_carrier.md
+SOURCE_HASH: 9537a91f6c15ecbd1ba555b9fb70d34ce317f98e
+SUMMARY: CHECKED independent terminal-difference theorem. IDC: full complex focal tolerance gives a common singular nonatomic difference carrier for independent endpoints and a positive difference-of-hit-times component; not a spatial crossing time.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -626,6 +668,12 @@ SUMMARY: CHECKED independent full ACO/URO reconstruction of potential, cusp, exa
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/root_clipping_moment_campbell_audit.md
+SOURCE_HASH: 83dcf72e0400108d0a39805f1b90b1b971724213
+SUMMARY: CHECKED independent audit. CSM compensator localization, original p=4 envelope, uncapped source, observed-birth aggregate posterior and finite-measure entropy reconstructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/root_common_carrier_phase_gluing_audit.md
 SOURCE_HASH: d21013bd6602fd1fc6a9529f0a91820d221e9bf2
 SUMMARY: CHECKED independent audit. FGC/PTD: full-shell bounded-test comparison, common endpoint carriers, three-word phase bias, actual common-coefficient gluing and exact endpoint/occupation distinction.
@@ -719,6 +767,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/root_geometric_source_scope_reconciliation.md
 SOURCE_HASH: d75a86405d462fb121953469aaf43a8cb31c1937
 SUMMARY: CHECKED source-scope reconciliation. Existing PSH hyperplane theorem and RCO/PC gaps reread; new Carnot A-free source is local finite-vector theory and does not automatically close the nonlocal target.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_hyperplane_lift_audit.md
+SOURCE_HASH: c347186605c1591c5d744763e11dd27b759d928a
+SUMMARY: CHECKED independent full lift audit. AHL exact projection/drift, tangential tail retention, fixed-kernel limit, all-dimensional product start and actual receiver checked.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -884,6 +938,18 @@ SUMMARY: CHECKED actual-source Fourier interaction theorem. ASW: arbitrary actua
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/trace_all_dimensional_singular_hyperplane_hitting.md
+SOURCE_HASH: 462215cf9493b50ea99ff87d953ef629bea06abb
+SUMMARY: CHECKED all-dimensional lift. AHL: exact projected stable normalization and all-dimensional global actual row with prescribed bounds; weighted slab tails, universal full-filtration carrier and full fresh receiver.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_all_orders_singular_line_hitting.md
+SOURCE_HASH: 4c695d135f9940f65d825d140fac0874a66daa90
+SUMMARY: CHECKED all-order actual trace theorem. ASH: every nonlocal order and prescribed strict contrast, direct original state kernel, appended-target lower-order error, universal carrier and literal original first receiver; no target or pair-crossing claim.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/trace_anchor_gliding_hump_density_countertest.md
 SOURCE_HASH: 5403dc81f2b143a88c47fa1137055f08958449ea
 SUMMARY: CHECKED actual-law method countertest. AGH one spatial anchor, fixed receiving law, and one law with no L2 occupation patch; Gaussian all spacetime, compact law only its open cone. All moments for bounded jumps; no readable spatial tag. Root audit.
@@ -899,6 +965,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/trace_audit_frequency_lyapunov_smoothing.md
 SOURCE_HASH: 64a16bc7a2e09a18954eadbf448a6c66a5bd5379
 SUMMARY: CHECKED independent audit. FWL phase correction, true total-event subtraction, Dynkin/Jensen, monotone omitted-shift killing and Fourier norm scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_audit_independent_focal_difference.md
+SOURCE_HASH: 3ff1db89f7ce4f80fc305e03dbb34e83c7712c5e
+SUMMARY: CHECKED independent audit. IDC complex sine/cosine comparison, conditional product, common full-sequence carrier, separate likelihood equivalence and independent restricted nonatoms checked.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -1109,6 +1181,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/trace_sparse_spectrum_holder_class.md
 SOURCE_HASH: 58f34d7791c9500987326f5bbebd7ad78efa8765
 SUMMARY: CHECKED complete proper-class Holder theorem. SCH: exact d=1 classical Holder estimate under a supplied global bounded-copy Fourier extension; original mark-only cutoff, conditional spatial L2 weak closure and buffered communication. Binary/root split audit; full target open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_universal_line_carrier_first_receiver.md
+SOURCE_HASH: 1e92a2bd06736e9372568a34d84a586541d98747
+SUMMARY: CHECKED universal Cauchy restart/source theorem. ULC: same absolute-time null carrier for any actual stopped original solution and literal first fresh receiver; exact reverse likelihood/drift and conditional ages retained.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
