@@ -1,16 +1,22 @@
 # Current-window source index
 
-Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Fourth milestone. Hashes identify actual Git blobs, not proof certificates.
+Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Fifth milestone. Hashes identify actual Git blobs, not proof certificates.
 
 FILE: research/2026-10-29-window/README.md
-SOURCE_HASH: f34bdcee70a478a78c5a9a370396d2fb9c48ba40
-SUMMARY: CURRENT navigation. Fourth milestone result map; original-law spatial-tag upgrade, first-receiver source and NBM priority reconciliation, plus prior checked results.
+SOURCE_HASH: 439b3215e57d1abfcbe59345bca7206d3f685581
+SUMMARY: CURRENT navigation. Fifth milestone: original first source, pathwise clock rank criterion, pressure/tail correction, ballistic risk floor, scoped Riesz/reset diagnostics and prior checked results.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/binary_actual_diagonal_ambiguity_divergence.md
 SOURCE_HASH: c7c5f2c1dcb6b3c06000d23d3b17043c039e50ac
 SUMMARY: CHECKED actual-law auxiliary. NAD: immutable readable tag forces normalized ambiguity divergence along physical-age diagonals; quantitative averaged log-log lower bound. Root audit retains conservative-law and same-reference hypotheses. No contradiction yet.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_ballistic_receiver_risk_lower_bound.md
+SOURCE_HASH: b5f2b40f84b05b23586e6f49a4a33140ed94116d
+SUMMARY: CHECKED original-law positive-age estimate. BRP: ballistic spatial-risk comparison on the full original law; wide first-receiver persistence gives integrated Gaussian risk >=c epsilon^sigma. Both rare-source rate and short age width retained. Compatible with OLU logarithmic trace.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -35,6 +41,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/binary_local_occupation_audit.md
 SOURCE_HASH: a4cb6124a056c8558ee3d8d3ec965c8462ee5b9e
 SUMMARY: CHECKED full independent reconstruction of LOP beta-integral solutions, normalization, low-diffusion matching, positivity, ground-state comparison and hyperplane source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_mixed_spatial_pressure_identity.md
+SOURCE_HASH: 4cbf781c918734d92326e94259ab2e355b5f98ab
+SUMMARY: CHECKED exact identity and scope correction. MSP: full d-dimensional binary pressure identity on a paid bounded-jump auxiliary law, uncancelled variance-contrast Hessian flux, scalar entropy noncancellation, and additive full-stable birth correction of order age^(1+sigma).
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -89,6 +101,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/coupling_audit_binary_contrast_clock.md
 SOURCE_HASH: 0b932278b476d0b2a986c1459f6ea9fd6bba73e7
 SUMMARY: CHECKED independent scoped review. OCC2–4 reconstructed; complete inherited MRP realization remains an explicit input.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_audit_nonkinetic_slow_tag_resolution.md
+SOURCE_HASH: 9345441d98c79338daf3d0687ed794f9e659a8c6
+SUMMARY: CHECKED independent NQR reconstruction. Reconstructs finite-shell Haar minorization, fixed-noise risk continuity, odd-frequency diagonal constraints and the same post-reset actual laws; preserves the nonkinetic scope.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -155,6 +173,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/coupling_occupation_logarithmic_tail_matching.md
 SOURCE_HASH: 2e384cbd38b3b6081bb0e02bef3332874cb07918
 SUMMARY: IDEA; written asymptotic diagnostic pending full audit. Nonlocal degree-minus-one occupation profiles require logarithmic tail corrections; inspect exact premises.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_pathwise_collision_clock_rank_criterion.md
+SOURCE_HASH: 4af8c18e370aa9efa79149d34116546cb4009f0b
+SUMMARY: CHECKED conditional d=1 rank criterion. PCC: almost-sure finite self-density clock, or uniform pathwise Gaussian collision clocks, supplies a fixed positive-weight L2 occupation. Original-law jump noncoincidence excludes the spatial tag. First-product-source clock premise remains open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -266,6 +290,12 @@ SUMMARY: CHECKED independent scoped review. Root reconstructs NAD directed measu
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/root_asynchronous_focal_reset_audit.md
+SOURCE_HASH: a926788549e01139addf2c378d674db2102bdcae
+SUMMARY: CHECKED independent AFR reconstruction. Checks real-frequency dissociation, moments, all reset counts, Plancherel, L2-to-TV conversion and the original finite-channel energy lower bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/root_binary_and_log_trace_audit.md
 SOURCE_HASH: 87d46247ea4c5ae7d218d219623547eebeb13b53
 SUMMARY: CHECKED scoped review. Root reconstructs SAC and TLP new analytic lemmas. Inherited current/score/pair-curvature and final trace interfaces remain explicit input scopes.
@@ -320,6 +350,12 @@ SUMMARY: CHECKED auxiliary identities / CONDITIONAL density. All-dimensional com
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/root_nonkinetic_slow_tag_resolution.md
+SOURCE_HASH: 4539208fe60384a7483358e367861722c9667547
+SUMMARY: CHECKED nonkinetic quantitative diagnostic. NQR: finite positive-blur path-law constraints give actual common-generator H-start segregation with arbitrarily slow Gaussian label resolution, even slower than every negative logarithmic power. Independent coupling audit. No kinetic spatial tag or classical field.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/root_nonlocal_subsolution_realization.md
 SOURCE_HASH: e0d60aaaa37b3b0b3fa403748f12b392847bdce1
 SUMMARY: CHECKED actual-law bridge. NSR2 bounded killing preserves exact Borel scalar coefficient and two-sided marginal comparability. NSR3 finite positive source permits relaxed scalar-class realization with lower domination. Independent binary audit and exact RXZ source check.
@@ -329,6 +365,24 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/root_original_tag_and_first_source_audit.md
 SOURCE_HASH: 0cd3015dd5d722ef678782951e6be0758ffca49e
 SUMMARY: CHECKED independent OLU/FSR reconstruction and explicit correction of earlier ORT novelty interpretation; complete NBM source reread. Original-law information limit and source scope retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_pathwise_clock_rank_audit.md
+SOURCE_HASH: 25bc63c4e0918c3f66ba8cfaf546e46ddf53e0ae
+SUMMARY: CHECKED independent PCC reconstruction. Full RCD/RLD/PCC read and reconstruction of future fixed weights, original-law jump contradiction, self-density survival identity and exact Gaussian clock energy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_pressure_and_ballistic_risk_audit.md
+SOURCE_HASH: bacabb7110c1c5253c19c5929b8e5912c5dc235e
+SUMMARY: CHECKED independent MSP/BRP reconstruction. Reconstructs moment tilt, binary/general perspective derivatives, stable-tail birth term, original stable maximal estimate, Bayes-risk continuity and rare-source normalization.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_single_focus_integrable_clock.md
+SOURCE_HASH: 292d4759884dc2b8dfab00f51784d76e177d6ae7
+SUMMARY: AUTHOR CHECKED; independent review requested. KPC: exact KPD single-focus formula plus PTC gives density <=C(T-t)^(beta-1), Lq spacetime for a range beyond two, and bounded pathwise clocks through the singular endpoint. Literal independent-velocity factorization is essential.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -347,6 +401,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/trace_anchor_gliding_hump_density_countertest.md
 SOURCE_HASH: 5403dc81f2b143a88c47fa1137055f08958449ea
 SUMMARY: CHECKED actual-law method countertest. AGH one spatial anchor, fixed receiving law, and one law with no L2 occupation patch; Gaussian all spacetime, compact law only its open cone. All moments for bounded jumps; no readable spatial tag. Root audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_asynchronous_focal_riesz_reset.md
+SOURCE_HASH: 2136d1e3f6be762e386b13ac6f3694229e5b332b
+SUMMARY: CHECKED scoped cascade obstruction. AFR: one original finite velocity channel erases a regular-envelope real-phase Riesz code for asynchronous intrinsic focal clocks, uniformly in digit/reset counts; original O(alpha) energy excludes this model, not correlated cascades.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 

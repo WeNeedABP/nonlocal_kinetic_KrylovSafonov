@@ -1,17 +1,17 @@
 # Current continuation index
 
-## 29 October 2026 active window — fourth milestone
+## 29 October 2026 active window — fifth milestone
 
-Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use [current result map](research/2026-10-29-window/README.md) and [exact source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). OLU now recovers the spatial tag on the original laws and original ellipticity interval; FSR keeps an O(alpha) first-receiver source. NBM's earlier full-phase trace priority is explicitly reconciled. The original positive-age mixed upper estimate remains missing. Earlier root hashes and execution statements below are historical; supporting sources remain preserved.
+Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use [current result map](research/2026-10-29-window/README.md) and [exact source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). OLU/FSR preserve the original law, spatial tag and O(alpha) first source. PCC weakens the d=1 density premise to a pathwise collision clock, still unproved for the general cohort. MSP retains binary pressure flux and corrects the full-stable birth expansion; BRP gives a compatible epsilon^sigma risk floor. NQR and AFR are scoped method diagnostics. KPC tests the single-focus clock. Earlier hashes and execution statements below are historical; supporting sources remain preserved.
 
 FILE: README.md
-SOURCE_HASH: fa585fdb5380dc4e8a30647a51deef1270cff2e3
+SOURCE_HASH: d74152ad9e6c41295f5580ee5987473d79770724
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: checkpoint.md
-SOURCE_HASH: 65c4c54d315cff54aa13405814b671f4a9b9c8cb
+SOURCE_HASH: d07073f30704459b752ebe04b099427f086ebacc
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.

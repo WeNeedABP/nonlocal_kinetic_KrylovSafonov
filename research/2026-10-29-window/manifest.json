@@ -1,6 +1,6 @@
 {
   "initial_head": "abfed665e14f030cd60416619a33b5310ee7d4aa",
-  "last_verified_head_before_snapshot": "cb7c9a6a65d2fc19dfa73a51e3f397b13732c54f",
+  "last_verified_head_before_snapshot": "d2100a7c0208aeb7dfd9bc3ca29c744a00813496",
   "start_utc": "2026-10-29T16:16:04Z",
   "fixed_deadline_utc": "2026-10-30T00:16:04Z",
   "status": "active",
@@ -8,15 +8,21 @@
   "files": [
     {
       "path": "research/2026-10-29-window/README.md",
-      "sha": "f34bdcee70a478a78c5a9a370396d2fb9c48ba40",
+      "sha": "439b3215e57d1abfcbe59345bca7206d3f685581",
       "status": "CURRENT navigation",
-      "summary": "CURRENT navigation. Fourth milestone result map; original-law spatial-tag upgrade, first-receiver source and NBM priority reconciliation, plus prior checked results."
+      "summary": "CURRENT navigation. Fifth milestone: original first source, pathwise clock rank criterion, pressure/tail correction, ballistic risk floor, scoped Riesz/reset diagnostics and prior checked results."
     },
     {
       "path": "research/2026-10-29-window/binary_actual_diagonal_ambiguity_divergence.md",
       "sha": "c7c5f2c1dcb6b3c06000d23d3b17043c039e50ac",
       "status": "CHECKED actual-law auxiliary",
       "summary": "CHECKED actual-law auxiliary. NAD: immutable readable tag forces normalized ambiguity divergence along physical-age diagonals; quantitative averaged log-log lower bound. Root audit retains conservative-law and same-reference hypotheses. No contradiction yet."
+    },
+    {
+      "path": "research/2026-10-29-window/binary_ballistic_receiver_risk_lower_bound.md",
+      "sha": "b5f2b40f84b05b23586e6f49a4a33140ed94116d",
+      "status": "CHECKED original-law positive-age estimate",
+      "summary": "CHECKED original-law positive-age estimate. BRP: ballistic spatial-risk comparison on the full original law; wide first-receiver persistence gives integrated Gaussian risk >=c epsilon^sigma. Both rare-source rate and short age width retained. Compatible with OLU logarithmic trace."
     },
     {
       "path": "research/2026-10-29-window/binary_campbell_age_rectangle.md",
@@ -41,6 +47,12 @@
       "sha": "a4cb6124a056c8558ee3d8d3ec965c8462ee5b9e",
       "status": "CHECKED full independent reconstruction of LOP beta-integral solutions, normalization, low-diffusion matching, positivity, ground-state comparison and hyperplane source.",
       "summary": "CHECKED full independent reconstruction of LOP beta-integral solutions, normalization, low-diffusion matching, positivity, ground-state comparison and hyperplane source."
+    },
+    {
+      "path": "research/2026-10-29-window/binary_mixed_spatial_pressure_identity.md",
+      "sha": "4cbf781c918734d92326e94259ab2e355b5f98ab",
+      "status": "CHECKED exact identity and scope correction",
+      "summary": "CHECKED exact identity and scope correction. MSP: full d-dimensional binary pressure identity on a paid bounded-jump auxiliary law, uncancelled variance-contrast Hessian flux, scalar entropy noncancellation, and additive full-stable birth correction of order age^(1+sigma)."
     },
     {
       "path": "research/2026-10-29-window/binary_nonlocal_subsolution_realization_audit.md",
@@ -95,6 +107,12 @@
       "sha": "0b932278b476d0b2a986c1459f6ea9fd6bba73e7",
       "status": "CHECKED independent scoped review",
       "summary": "CHECKED independent scoped review. OCC2\u20134 reconstructed; complete inherited MRP realization remains an explicit input."
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_audit_nonkinetic_slow_tag_resolution.md",
+      "sha": "9345441d98c79338daf3d0687ed794f9e659a8c6",
+      "status": "CHECKED independent NQR reconstruction",
+      "summary": "CHECKED independent NQR reconstruction. Reconstructs finite-shell Haar minorization, fixed-noise risk continuity, odd-frequency diagonal constraints and the same post-reset actual laws; preserves the nonkinetic scope."
     },
     {
       "path": "research/2026-10-29-window/coupling_audit_trace_local_ground_state.md",
@@ -161,6 +179,12 @@
       "sha": "2e384cbd38b3b6081bb0e02bef3332874cb07918",
       "status": "IDEA; written asymptotic diagnostic pending full audit",
       "summary": "IDEA; written asymptotic diagnostic pending full audit. Nonlocal degree-minus-one occupation profiles require logarithmic tail corrections; inspect exact premises."
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_pathwise_collision_clock_rank_criterion.md",
+      "sha": "4af8c18e370aa9efa79149d34116546cb4009f0b",
+      "status": "CHECKED conditional d=1 rank criterion",
+      "summary": "CHECKED conditional d=1 rank criterion. PCC: almost-sure finite self-density clock, or uniform pathwise Gaussian collision clocks, supplies a fixed positive-weight L2 occupation. Original-law jump noncoincidence excludes the spatial tag. First-product-source clock premise remains open."
     },
     {
       "path": "research/2026-10-29-window/coupling_strict_log_direct_contact_bridge.md",
@@ -271,6 +295,12 @@
       "summary": "CHECKED independent scoped review. Root reconstructs NAD directed measure identity, moving trace, noise comparison and logarithmic integration against SFC/SAC."
     },
     {
+      "path": "research/2026-10-29-window/root_asynchronous_focal_reset_audit.md",
+      "sha": "a926788549e01139addf2c378d674db2102bdcae",
+      "status": "CHECKED independent AFR reconstruction",
+      "summary": "CHECKED independent AFR reconstruction. Checks real-frequency dissociation, moments, all reset counts, Plancherel, L2-to-TV conversion and the original finite-channel energy lower bound."
+    },
+    {
       "path": "research/2026-10-29-window/root_binary_and_log_trace_audit.md",
       "sha": "87d46247ea4c5ae7d218d219623547eebeb13b53",
       "status": "CHECKED scoped review",
@@ -325,6 +355,12 @@
       "summary": "CHECKED auxiliary identities / CONDITIONAL density. All-dimensional compression-free determinant entropy, exact Gaussian dissipation, and critical determinant interpolation. Separate audit checks algebra; negative determinant budget and boundaries remain open."
     },
     {
+      "path": "research/2026-10-29-window/root_nonkinetic_slow_tag_resolution.md",
+      "sha": "4539208fe60384a7483358e367861722c9667547",
+      "status": "CHECKED nonkinetic quantitative diagnostic",
+      "summary": "CHECKED nonkinetic quantitative diagnostic. NQR: finite positive-blur path-law constraints give actual common-generator H-start segregation with arbitrarily slow Gaussian label resolution, even slower than every negative logarithmic power. Independent coupling audit. No kinetic spatial tag or classical field."
+    },
+    {
       "path": "research/2026-10-29-window/root_nonlocal_subsolution_realization.md",
       "sha": "e0d60aaaa37b3b0b3fa403748f12b392847bdce1",
       "status": "CHECKED actual-law bridge",
@@ -335,6 +371,24 @@
       "sha": "0cd3015dd5d722ef678782951e6be0758ffca49e",
       "status": "CHECKED independent OLU/FSR reconstruction and explicit correction of earlier ORT novelty interpretation; complete NBM source reread",
       "summary": "CHECKED independent OLU/FSR reconstruction and explicit correction of earlier ORT novelty interpretation; complete NBM source reread. Original-law information limit and source scope retained."
+    },
+    {
+      "path": "research/2026-10-29-window/root_pathwise_clock_rank_audit.md",
+      "sha": "25bc63c4e0918c3f66ba8cfaf546e46ddf53e0ae",
+      "status": "CHECKED independent PCC reconstruction",
+      "summary": "CHECKED independent PCC reconstruction. Full RCD/RLD/PCC read and reconstruction of future fixed weights, original-law jump contradiction, self-density survival identity and exact Gaussian clock energy."
+    },
+    {
+      "path": "research/2026-10-29-window/root_pressure_and_ballistic_risk_audit.md",
+      "sha": "bacabb7110c1c5253c19c5929b8e5912c5dc235e",
+      "status": "CHECKED independent MSP/BRP reconstruction",
+      "summary": "CHECKED independent MSP/BRP reconstruction. Reconstructs moment tilt, binary/general perspective derivatives, stable-tail birth term, original stable maximal estimate, Bayes-risk continuity and rare-source normalization."
+    },
+    {
+      "path": "research/2026-10-29-window/root_single_focus_integrable_clock.md",
+      "sha": "292d4759884dc2b8dfab00f51784d76e177d6ae7",
+      "status": "AUTHOR CHECKED; independent review requested",
+      "summary": "AUTHOR CHECKED; independent review requested. KPC: exact KPD single-focus formula plus PTC gives density <=C(T-t)^(beta-1), Lq spacetime for a range beyond two, and bounded pathwise clocks through the singular endpoint. Literal independent-velocity factorization is essential."
     },
     {
       "path": "research/2026-10-29-window/root_truncated_realization_and_bcv_audit.md",
@@ -353,6 +407,12 @@
       "sha": "5403dc81f2b143a88c47fa1137055f08958449ea",
       "status": "CHECKED actual-law method countertest",
       "summary": "CHECKED actual-law method countertest. AGH one spatial anchor, fixed receiving law, and one law with no L2 occupation patch; Gaussian all spacetime, compact law only its open cone. All moments for bounded jumps; no readable spatial tag. Root audit."
+    },
+    {
+      "path": "research/2026-10-29-window/trace_asynchronous_focal_riesz_reset.md",
+      "sha": "2136d1e3f6be762e386b13ac6f3694229e5b332b",
+      "status": "CHECKED scoped cascade obstruction",
+      "summary": "CHECKED scoped cascade obstruction. AFR: one original finite velocity channel erases a regular-envelope real-phase Riesz code for asynchronous intrinsic focal clocks, uniformly in digit/reset counts; original O(alpha) energy excludes this model, not correlated cascades."
     },
     {
       "path": "research/2026-10-29-window/trace_audit_local_adjoint_density.md",
@@ -445,6 +505,6 @@
       "summary": "CHECKED actual-law diagnostic. Smooth compact initial densities for an additive bounded-jump stable law have either flux sign and arbitrarily large positive instantaneous cubic pressure flux with bounded entropy/source/moments. No time-integrated obstruction."
     }
   ],
-  "last_observed_utc": "2026-10-29T18:11:13Z",
-  "milestone": 4
+  "last_observed_utc": "2026-10-29T18:57:35Z",
+  "milestone": 5
 }
