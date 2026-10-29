@@ -1,17 +1,17 @@
 # Current continuation index
 
-## 29 October 2026 active window — ninth milestone
+## 29 October 2026 active window — tenth milestone
 
-Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use the [current result map](research/2026-10-29-window/README.md) and [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). SAP/DJC/EBD pay the full original live-posterior diagonal cross by C sqrt(alpha) log(e/alpha), isolating the still order-one coefficient-revelation current. SDH extends sparse-Fourier classical Holder to all dimensions; FSD gives positive-time bounded spatial densities and classical closure for fixed finite spatial generators. ODP pays only the first dense interaction. PGB/CPG give original-row focal-packet and time-averaged Fourier decay without a kernel Fourier hypothesis; CPG needs no initial density or moment. PCS pays positive full-support cone sources, while audited nonstable CSC excludes inferring reverse occupation domination from that alone. All conclusions retain their exact extra hypotheses and independent audits. Future-martingale packet weighting remains work in progress. Earlier indexes below are preserved.
+Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use the [current result map](research/2026-10-29-window/README.md) and [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). SHT constructs one actual Borel full-stable Cauchy kernel with a singular nonatomic transverse hitting-time component from a smooth independent product start; SEC/RCG/HME and three composition audits pay every interface. SCT places it inside arbitrarily small contrast, including an already proved classical Holder regime. This refutes a generic single-curve trace requirement, not the target. CDR pays the complete original fresh-cohort live diagonal cross, isolating the remaining order-one coefficient current. MWP supplies every-future-L2-weight Fourier decay, ASW pays a bounded source band, and BRS forces logarithmic positive source cost for bounded-moment mixing resets. All conclusions keep their exact scopes. Separate stopping-time and all-order refinements are under review. Earlier indexes below are preserved.
 
 FILE: README.md
-SOURCE_HASH: 68e7865c22f97e0a946d5edaa28f79f1901263e6
+SOURCE_HASH: ad9f4d6226255f80a32845ea1e2fe457d9845ea6
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: checkpoint.md
-SOURCE_HASH: 4315e9e4b179a118fd80983c10d27f73dadb48d0
+SOURCE_HASH: dafc7d73a7ef6eca52e46794d7298edeacaf9e36
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.

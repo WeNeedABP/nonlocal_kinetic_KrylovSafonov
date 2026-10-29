@@ -1,6 +1,6 @@
 {
   "initial_head": "abfed665e14f030cd60416619a33b5310ee7d4aa",
-  "last_verified_head_before_snapshot": "35e72c03c982d19f4c835148e661c50fefc8bfa1",
+  "last_verified_head_before_snapshot": "a086ddb24624b52a9553ec76052ba97cf05fcee1",
   "start_utc": "2026-10-29T16:16:04Z",
   "fixed_deadline_utc": "2026-10-30T00:16:04Z",
   "status": "active",
@@ -9,8 +9,8 @@
     {
       "path": "research/2026-10-29-window/README.md",
       "status": "CURRENT navigation",
-      "summary": "CURRENT navigation. Ninth milestone: full-diagonal sharp response, all-dimensional sparse/finitely generated Holder classes, unrestricted actual Fourier packets, and exact remaining coefficient current.",
-      "sha": "8cef69b5c8e2a13e84b4c604ecb565ac798e828a"
+      "summary": "CURRENT navigation. Tenth milestone: actual singular stable transverse trace, its sharp small-contrast scope, full original Campbell live response and remaining coefficient current.",
+      "sha": "8627be72810dfef05abffc32e9606ec1872c9509"
     },
     {
       "path": "research/2026-10-29-window/binary_actual_diagonal_ambiguity_divergence.md",
@@ -25,6 +25,12 @@
       "sha": "a7e776d3f959bd00f45d96ad593bf98dad0ca6cd"
     },
     {
+      "path": "research/2026-10-29-window/binary_actual_source_last_write_audit.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. ASW fixed packet weight, variable direction, target-time Jacobian, critical no-log mark exponent and K^d volume checked; no signed-iterate premise.",
+      "sha": "6f23418cccf6229090b4e0f1105ba4085c7936b6"
+    },
+    {
       "path": "research/2026-10-29-window/binary_audit_cosine_shell_uniqueness.md",
       "status": "CHECKED independent audit",
       "summary": "CHECKED independent audit. CFU all-real-frequency contraction, path uniqueness, weak Feller and ODF sign scope.",
@@ -37,10 +43,22 @@
       "summary": "CHECKED original-law positive-age estimate. BRP: ballistic spatial-risk comparison on the full original law; wide first-receiver persistence gives integrated Gaussian risk >=c epsilon^sigma. Both rare-source rate and short age width retained. Compatible with OLU logarithmic trace."
     },
     {
+      "path": "research/2026-10-29-window/binary_bounded_reservoir_reset_source_cost.md",
+      "status": "CHECKED conditional controlled-law obstruction",
+      "summary": "CHECKED conditional controlled-law obstruction. BRS: inward-addition sign lemma requires new-law moments; bounded latent-velocity resets give noisy overlap but force net positive sharp drift >=c alpha log q-C alpha.",
+      "sha": "3bf49b58db0d67a6d328049a7b42aff5c2bcff5f"
+    },
+    {
       "path": "research/2026-10-29-window/binary_campbell_age_rectangle.md",
       "sha": "9da361ce0edc205eed5a4e49bb0c1246426fb187",
       "status": "CHECKED original-law interface",
       "summary": "CHECKED original-law interface. CAR conservative Campbell cohorts retain full original future; exact triangle/log-strip boundaries and divergent positive-age mixed-current budget. Root audit; interior upper bound missing."
+    },
+    {
+      "path": "research/2026-10-29-window/binary_campbell_full_diagonal_response.md",
+      "status": "CHECKED original fresh-cohort response and current identity",
+      "summary": "CHECKED original fresh-cohort response and current identity. CDR: complete Campbell live diagonal cross O_n(sqrt(alpha)log), exact birth disintegration and all original future jumps; fresh product source leaves order-one coefficient current.",
+      "sha": "94b0d36f480c71506206e5d534f35a74001ec35c"
     },
     {
       "path": "research/2026-10-29-window/binary_curvature_budget_and_fresh_receiver.md",
@@ -133,6 +151,18 @@
       "sha": "cf9cc2863eadc05919a00c5d3bc6c1eb14897f81"
     },
     {
+      "path": "research/2026-10-29-window/binary_singular_hitting_composition_audit.md",
+      "status": "CHECKED independent full composition audit",
+      "summary": "CHECKED independent full composition audit. SHT product start, common carrier/nonatoms, full exit/PV, fixed Borel continuation, carried prefix, predictable no-jump hit and all-horizon diagonal reconstructed.",
+      "sha": "177faa1f35b1f370906d89cee536399eb4ecc651"
+    },
+    {
+      "path": "research/2026-10-29-window/binary_small_contrast_hitting_audit.md",
+      "status": "CHECKED independent parameter/scope audit",
+      "summary": "CHECKED independent parameter/scope audit. SCT narrow-cone extension, exact contrast interval, compatible fixed parameter order and complete inherited classical theorem scope checked; zero contrast excluded.",
+      "sha": "f0ffc8c95d3be783c6ff8a4b1f870f746f0eabdc"
+    },
+    {
       "path": "research/2026-10-29-window/binary_sparse_holder_realization_audit.md",
       "status": "CHECKED independent classical-interface audit",
       "summary": "CHECKED independent classical-interface audit. Original SCH coefficients, full receiving tails, mark-only cutoff, phase-density null-set payment, actual overshoots/UI, fixed-alpha then outer OLU limits; no gap with BCS/communication inputs.",
@@ -187,6 +217,24 @@
       "sha": "4008fd383d09be5fe7eb1c1e0b1fe9f29bb7a79f"
     },
     {
+      "path": "research/2026-10-29-window/coupling_audit_future_weight_crossing_scope.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. FWC conditional Plancherel and relative-process normalization audited; no original stable counterexample claimed there.",
+      "sha": "7933e8e36c08ced1a08e76a9ee940e0ee0077fb5"
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_audit_martingale_weighted_packets.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. MWP physical-jump Hilbert projection, free-characteristic triangle, full marks, finite energy and terminal-weight duality reconstructed; no density/trace closure.",
+      "sha": "0608abd68e6a58f92b5fbfed507a1e4060394552"
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_audit_mobius_shell_equivalence.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. HME shell geometry, stochastic exponential strict equivalence, predictable retained exit jump, conditional initial preservation and PV compensation independently reconstructed.",
+      "sha": "5db9b548acc6de5655a73bd2cde68848bec4abff"
+    },
+    {
       "path": "research/2026-10-29-window/coupling_audit_near_two_superharmonic_hitting.md",
       "status": "CHECKED independent audit",
       "summary": "CHECKED independent audit. NSH coefficient convergence, full tails, angular zero layer, phase axis, overshoot and actual origin hit.",
@@ -223,10 +271,22 @@
       "sha": "bf7e81bf96e6ff136efec66519540f02315dbe78"
     },
     {
+      "path": "research/2026-10-29-window/coupling_audit_smooth_shell_endpoint_carrier.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. SEC smooth symbol positivity, odd Dyson sign, torus Doeblin, C2 backward tests, full-shell comparison, common carrier and cone survival reconstructed.",
+      "sha": "f7112a112e5ebadda75593744510d6aec81b0f14"
+    },
+    {
       "path": "research/2026-10-29-window/coupling_audit_stable_clock_countertest.md",
       "status": "CHECKED independent audit",
       "summary": "CHECKED independent audit. SCC exact NSR2 coefficient, two-sided densities, finite-horizon hit and clock transfer; later scope-only correction retained.",
       "sha": "f2f2b61e9eeb6f97e2fd6ec0edd23ab9c5a4d311"
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_audit_stable_singular_hitting_time.md",
+      "status": "CHECKED independent full composition audit",
+      "summary": "CHECKED independent full composition audit. SHT exact source/law composition, natural-filtration continuation, PTC-null clock planes and singular component transfer reconstructed; single-line scope retained.",
+      "sha": "177b8675a1c72af3e7300b21dd027a4a5ddca093"
     },
     {
       "path": "research/2026-10-29-window/coupling_audit_trace_local_ground_state.md",
@@ -245,6 +305,12 @@
       "sha": "ce35c49adfb9790688ae2d93159d724682f2f07c",
       "status": "IDEA; written candidate pending review",
       "summary": "IDEA; written candidate pending review. Quantitative obstruction to a specific narrowing angular bump near the glued endpoint. Does not exclude all profiles."
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_cantor_future_weight_projection_scope.md",
+      "status": "CHECKED finite-activity single-curve diagnostic",
+      "summary": "CHECKED finite-activity single-curve diagnostic. CFP: inherited TCT also has all-future-weight power one and normalized deterministic phase-projection powers, with all deterministic spatial marginals AC and a singular Cantor crossing component.",
+      "sha": "27ef8177ef9ef0cacc2360df7eb336173fc7ef8b"
     },
     {
       "path": "research/2026-10-29-window/coupling_cauchy_occupation_calibration.md",
@@ -377,6 +443,12 @@
       "status": "CHECKED projected-energy criterion",
       "summary": "CHECKED projected-energy criterion. PER: full jump energy plus positive projected lower envelopes, spatial uniform integrability and two paid transpose tests force a classical family to a constant. Conditional velocity may be singular; root audit.",
       "sha": "ac35e14f3ae4d9e43c8f68e9fc5bde2601fea36c"
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_reciprocal_clock_generator.md",
+      "status": "CHECKED exact generator and lower-order interfaces",
+      "summary": "CHECKED exact generator and lower-order interfaces. RCG: exact reciprocal/time-clock Jacobian and PV cutoffs; Cauchy Mobius balance/inverse row and required drift; general-order sigma/2 test remainder.",
+      "sha": "eb05e2790378d92ae58269a5194d84d2825a52e3"
     },
     {
       "path": "research/2026-10-29-window/coupling_recurrent_clock_energy_rigidity.md",
@@ -529,10 +601,28 @@
       "sha": "ccc89d14cc8716f0b19aa7a1868821e4ca79b5ec"
     },
     {
+      "path": "research/2026-10-29-window/root_bounded_reservoir_reset_audit.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. BRS true new-law semimartingale, optional receiver bound, common latent reset overlap and net-source lower cost checked; no original-law transfer.",
+      "sha": "21964f9e9f39104df0c0a6335f6c1b0b71272492"
+    },
+    {
       "path": "research/2026-10-29-window/root_campbell_age_balance_audit.md",
       "sha": "dde3b3d768deea24911408a0e85430c89e5b313e",
       "status": "CHECKED independent reconstruction of CAR same-law cohorts, tag/energy inheritance, all two-age boundaries, and finite-alpha classifier transfer",
       "summary": "CHECKED independent reconstruction of CAR same-law cohorts, tag/energy inheritance, all two-age boundaries, and finite-alpha classifier transfer. No propagation upper bound."
+    },
+    {
+      "path": "research/2026-10-29-window/root_campbell_diagonal_response_audit.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. CDR prior-free brackets, finite cohort entropy, receiving endpoints, multiplicity-paid BV source and uniform fresh-birth ambiguity lower bound reconstructed.",
+      "sha": "7c2de98fa825bf4d3a0d42fb72b79a7a9f9a8709"
+    },
+    {
+      "path": "research/2026-10-29-window/root_cantor_packet_scope_audit.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. CFP full finite-jump law, arbitrary future weights, Frostman annuli and exact missing stable/product/second-population premises reconstructed.",
+      "sha": "1c2408b84acbacded32acd2d86537919dbc35b46"
     },
     {
       "path": "research/2026-10-29-window/root_cauchy_all_profile_obstruction_audit.md",
@@ -625,6 +715,12 @@
       "sha": "79319114003d3f09a26744179fc19324324907f2"
     },
     {
+      "path": "research/2026-10-29-window/root_future_weight_crossing_scope_test.md",
+      "status": "CHECKED nonstable Fourier-to-trace diagnostic",
+      "summary": "CHECKED nonstable Fourier-to-trace diagnostic. FWC: old CCD focus has the stronger future-L2 exponent one, even for independent relative paths, while the singular crossing defect survives; stable/PTC limitations explicit.",
+      "sha": "f91d14881ea4e918c3bf4a1d3b7093fd1cbb5c39"
+    },
+    {
       "path": "research/2026-10-29-window/root_geometric_source_scope_reconciliation.md",
       "status": "CHECKED source-scope reconciliation",
       "summary": "CHECKED source-scope reconciliation. Existing PSH hyperplane theorem and RCO/PC gaps reread; new Carnot A-free source is local finite-vector theory and does not automatically close the nonlocal target.",
@@ -635,6 +731,12 @@
       "sha": "2cfd792ddee298a6fb368978e95f2f5f427ad6a4",
       "status": "CHECKED auxiliary identities / CONDITIONAL density",
       "summary": "CHECKED auxiliary identities / CONDITIONAL density. All-dimensional compression-free determinant entropy, exact Gaussian dissipation, and critical determinant interpolation. Separate audit checks algebra; negative determinant budget and boundaries remain open."
+    },
+    {
+      "path": "research/2026-10-29-window/root_mobius_shell_equivalence.md",
+      "status": "CHECKED actual path-law equivalence theorem",
+      "summary": "CHECKED actual path-law equivalence theorem. HME: smooth Mobius shell errors have summable quadratic likelihood and first-moment costs; true positive L2 stochastic exponential retains the initial law and exact PV drift, including exit jump.",
+      "sha": "ac020a10563ad91c381e9dd4d28de9ecc72fdbb2"
     },
     {
       "path": "research/2026-10-29-window/root_near_two_stable_superharmonic_hitting.md",
@@ -721,6 +823,12 @@
       "summary": "CHECKED single-focus theorem. KPC integrable single-focus density and bounded clocks; independent coupling audit complete."
     },
     {
+      "path": "research/2026-10-29-window/root_singular_hitting_arbitrarily_small_contrast.md",
+      "status": "CHECKED parameter refinement and classical coexistence",
+      "summary": "CHECKED parameter refinement and classical coexistence. SCT: SHT fits every strict lambda<Lambda by narrow cone and small smooth perturbation; hence singular single-line trace can coexist with inherited classical small-contrast Holder.",
+      "sha": "3741bf4042f605e74995e5ef2ea85bf9ac47bbff"
+    },
+    {
       "path": "research/2026-10-29-window/root_sparse_holder_communication_audit.md",
       "status": "CHECKED independent closure audit",
       "summary": "CHECKED independent closure audit. SHC proves uniform conditional spatial L2 closure and buffered spatial density-cylinder contradiction, then composes the independently audited original-classical interface.",
@@ -737,6 +845,12 @@
       "status": "CHECKED original-law obstruction",
       "summary": "CHECKED original-law obstruction. SCC exact stable law with two-sided ordinary densities and divergent clocks after origin hitting; original coefficient retained.",
       "sha": "723aae583bf43261d87ae67aad14032ccf389fea"
+    },
+    {
+      "path": "research/2026-10-29-window/root_stable_singular_hitting_time.md",
+      "status": "CHECKED actual stable single-line trace counterexample",
+      "summary": "CHECKED actual stable single-line trace counterexample. SHT: one global Borel even Cauchy kernel and conservative law from smooth independent product start have positive singular nonatomic transverse first-hit component; exact prefix and fixed-kernel continuation paid; no target/pair claim.",
+      "sha": "02030a9e2c5e1eeaa7c97be22e67663623513bd3"
     },
     {
       "path": "research/2026-10-29-window/root_stopped_colour_source_audit.md",
@@ -767,6 +881,12 @@
       "status": "CHECKED actual-law all-decoder obstruction",
       "summary": "CHECKED actual-law all-decoder obstruction. ACE: two anchors, phase-tag gluing and dense opposite focal carriers coexist with real spatial overlap under paid ELR gaps; one original annulus forces positive energy for every decoder. Corrected initial-law wording; root audit.",
       "sha": "884f2dc41b136f3baef6179e12e8d6b933d66782"
+    },
+    {
+      "path": "research/2026-10-29-window/trace_actual_source_last_spatial_write.md",
+      "status": "CHECKED actual-source Fourier interaction theorem",
+      "summary": "CHECKED actual-source Fourier interaction theorem. ASW: arbitrary actual history and fixed L2 source weight pay final Duhamel writing into spatial band K at cost C A K^d; full mark gain min(sigma+beta,2)>sigma; unbounded band unpaid.",
+      "sha": "97ef0950569af22273819e9d0ca35f8d6824be0e"
     },
     {
       "path": "research/2026-10-29-window/trace_anchor_gliding_hump_density_countertest.md",
@@ -803,6 +923,18 @@
       "sha": "50f9df55421dd4937b3281e43ba6f1c12ffe999f",
       "status": "CHECKED independent reconstruction of NSA exact stable perturbation, positivity, weighted tails and distributional interfaces.",
       "summary": "CHECKED independent reconstruction of NSA exact stable perturbation, positivity, weighted tails and distributional interfaces."
+    },
+    {
+      "path": "research/2026-10-29-window/trace_audit_reciprocal_clock_generator.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. RCG full mark Jacobian, symmetric cutoff, Mobius involution, exact drift and lower-order test bound verified, with stopped test/tail domain explicit.",
+      "sha": "e8948da6ba2fcab9999a90da7067d5244d3cf29e"
+    },
+    {
+      "path": "research/2026-10-29-window/trace_audit_stable_hitting_continuation.md",
+      "status": "CHECKED independent global/source audit",
+      "summary": "CHECKED independent global/source audit. SHT random-clock product mixture, smooth global row, finite-proposal continuation, generator discontinuity payment, carried hit flag and predictable crossing checked.",
+      "sha": "09a67a5d495b6b1cad9e5eeba6759f529e203490"
     },
     {
       "path": "research/2026-10-29-window/trace_audit_truncated_realization.md",
@@ -907,6 +1039,12 @@
       "summary": "EXPLORATORY computation/source artifact. Retained exact output; numerical values are not all-ratio certificates or proofs."
     },
     {
+      "path": "research/2026-10-29-window/trace_martingale_weighted_packet_energy.md",
+      "status": "CHECKED unrestricted future-weight Fourier theorem",
+      "summary": "CHECKED unrestricted future-weight Fourier theorem. MWP: every live L2 martingale and terminal L2 path weight inherits original Fourier decay; exact jump projection pays the new cross by original energy; deterministic-time-weight path duality.",
+      "sha": "243e24d2ecc429604d9060bf42de09c87aa242f2"
+    },
+    {
       "path": "research/2026-10-29-window/trace_matrix_pressure_independent_audit.md",
       "sha": "f8a08cda6e0d4250699a7278e04f2355d44beaef",
       "status": "CHECKED separate review",
@@ -955,6 +1093,12 @@
       "sha": "3dd65e9694757302373501fa3db49c0e64a420ad"
     },
     {
+      "path": "research/2026-10-29-window/trace_smooth_shell_endpoint_cone_carrier.md",
+      "status": "CHECKED actual smooth-shell endpoint theorem",
+      "summary": "CHECKED actual smooth-shell endpoint theorem. SEC: smooth even mark profiles preserve the actual common pure focal null carrier from every earlier start, with positive compact positive-velocity survival; arbitrary fine initial shell scale.",
+      "sha": "368f441dc47a034c7d94047e6997b9e4fa907087"
+    },
+    {
       "path": "research/2026-10-29-window/trace_sparse_fourier_holder_all_dimensions.md",
       "status": "CHECKED all-dimensional proper-class Holder theorem",
       "summary": "CHECKED all-dimensional proper-class Holder theorem. SDH: vector balanced digits and projection flight bounds extend BCS/SCH to all dimensions under a supplied global Fourier extension and dimension-dependent lacunarity.",
@@ -973,7 +1117,7 @@
       "sha": "58f34d7791c9500987326f5bbebd7ad78efa8765"
     }
   ],
-  "last_observed_utc": "2026-10-29T22:11:08Z",
-  "milestone": 9,
-  "snapshot_clock_utc": "2026-10-29T22:11:08Z"
+  "last_observed_utc": "2026-10-29T23:03:33Z",
+  "milestone": 10,
+  "snapshot_clock_utc": "2026-10-29T23:03:33Z"
 }
