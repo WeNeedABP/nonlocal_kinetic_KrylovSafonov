@@ -124,3 +124,58 @@ PBS (f27a707eba087559b69cc05cc57cd6f65b8201c5), audited98d89d90a8f51792da59ab0ee
 
 
 The 28 October eight-hour research window is now CLOSED at its fixed deadline; see checkpoint.md for the exact unresolved obligations and final preservation record.
+
+## Continuation b — new eight-hour window
+
+The isolated branch `research/continuation-2026-10-28b` preserves concurrent main at `334618b`. See [continuation result map](research/2026-10-28-continuation/README.md) and [exact source index](research/2026-10-28-continuation/SOURCE_INDEX.md). The exact target remains unresolved. This continuation adds mass-only full-jump CDF criteria, focal-reset drift/noise obstructions and velocity-resolved source anomalies; row-window proofs overlapping main are retained as independent reconstructions. Active Gram and dense-focus candidates retain their stated status.
+
+
+## Continuation b — second active milestone
+
+See the [current result map](research/2026-10-28-continuation/README.md) and [exact hash index](research/2026-10-28-continuation/SOURCE_INDEX.md). New audited interfaces include combined angular/Hilbert window regularity, deterministic Gram compactness, and the one-open-patch density exclusion. Coefficient and actual-law complexity obstructions delimit those hypotheses; they are not target counterexamples. All inherited indexes above remain intact.
+
+## Continuation b all-scale label-information milestone
+
+The active [continuation map](research/2026-10-28-continuation/README.md) now includes audited Dini label recovery (LDB/LDN/DDD), separating potentials, binary commutator and full KL energy (BDC/BSD/BRC), conditional L1 ordered-flow exclusion, and smooth-start high-Lp patch obstructions. Raw microscopic coefficient implantation is explicitly a prelimit obstruction. Exact sources and audit hashes are in the [current index](research/2026-10-28-continuation/SOURCE_INDEX.md). The unrestricted target is unchanged and unresolved.
+
+
+## Continuation b crossing/information milestone
+
+The [continuation map](research/2026-10-28-continuation/README.md) adds actual transverse-overlap and separation-tail theorems, an exact same-posterior no-power-interpolation diagnostic, audited stopping-time Dini budgets, Borel-kernel/high-Lp endpoint strengthenings, and nonlinear/moving-carrier exclusions. Two-L1 crossing geometry and source-sensitive communication remain open. The exact target is unchanged; research remains active until the fixed 23:32:15 UTC deadline or an actual execution boundary.
+
+
+## Continuation b actual-source boundary milestone
+
+The [result map](research/2026-10-28-continuation/README.md) now distinguishes three audited facts: compact-prior information budgets do not interpolate to a power gain; two segregated subcritical-Lp populations can cross even with full spatial support and BV/cadlag velocities; and actual smooth-started stable kinetic laws can have purely singular FULL PHASE occupation while retaining spatial densities. None is a counterexample to the exact Holder target. New positive results exclude Lipschitz scalar and BV affine label geometries. The unresolved step must retain the actual martingale and persistent stable source.
+
+
+## Continuation b spatial Fourier milestone
+
+The [result map](research/2026-10-28-continuation/README.md) now includes an independently audited exact Holder theorem for kernels independent of position, for all dimensions, orders and contrasts. Its finite-jump Fourier proof preserves the marked-channel removal and both actual-law limits. New actual phase/path energy estimates, the combined logarithmic Hencl diagnostic and moment-free periodic martingale rigidity have separate scoped audits. Autonomous/affine-coordinate extensions and the unrestricted spatial-label problem remain active.
+
+
+## Continuation b affine/focal and capacity milestone
+
+The [result map](research/2026-10-28-continuation/README.md) now records independently audited exact Holder estimates for one affine spacetime argument and normal matrix focal coordinates, uniformly over their geometric parameters, plus the bounded-curvature quadratic class at sigma>=1. Quantitative terminal projection concentration and actual crossing/spacetime capacity are also audited. The original unrestricted kernel problem is unchanged and unresolved; Minty/hinge boundary lifting and quantile contact/acceleration retain explicit unproved premises.
+
+## Continuation b phase-pair and source-boundary milestone
+
+The [result map](research/2026-10-28-continuation/README.md) adds the audited Lagrangian phase-pair Holder theorem, exact dimension embeddings, passive Gaussian tag projection, and a complete uniform-estimate reduction from Borel to individually base-Lipschitz amplitudes. Nonnormal focal extension now contains the full lower-dimensional target. New actual spacetime Fourier decay and raw crossing-trace absolute continuity do not settle their infinite-activity overlap limit. Inverse hinge regularity, finite-boundary source lifting, and explicit cone/saddle countertests sharpen the remaining entropy obligation. The unrestricted target remains open; execution continues within the fixed window.
+
+
+Continuation b ninth milestone: [all-order uniform accelerated-autonomous theorem](research/2026-10-28-continuation/quadratic_phase_uniform_exact_holder.md), [root reconstruction](research/2026-10-28-continuation/quadratic_uniform_root_audit.md), [transverse-acceleration boundary](research/2026-10-28-continuation/phase_perpendicular_acceleration_full_target_reduction.md), and [full Airy weak-Sard countertest](research/2026-10-28-continuation/entropy_compatibility_dual_weak_sard_countertest.md). The unrestricted target remains unresolved; source and separate audits retain exact hypotheses.
+
+
+Continuation b tenth milestone: [all-order transverse scale envelope](research/2026-10-28-continuation/vector_acceleration_scale_envelope_holder.md), [porous temporal pasting](research/2026-10-28-continuation/late_porous_temporal_pasting_exact_holder.md), and [uniform all-threshold Airy countertest](research/2026-10-28-continuation/entropy_compatibility_uniform_threshold_countertest.md). The countertest still lacks actual finite positive source production. See the continuation result map for exact audits, restrictions, and preserved numerical noncertificates.
+
+
+Eleventh continuation milestone: [bounded-degree algebraic phase interfaces](research/2026-10-28-continuation/late_algebraic_phase_pasting_exact_holder.md), [independent audit](research/2026-10-28-continuation/algebraic_phase_pasting_independent_audit.md), [finite real tangential lift](research/2026-10-28-continuation/minty_boundary_nonbinary_tangential_lift.md), [all-threshold exponents below one quarter](research/2026-10-28-continuation/entropy_uniform_threshold_quarter_exponent.md), and [strict log/power barrier equivalence](research/2026-10-28-continuation/coupling_pair_strict_log_power_equivalence.md). Full target unresolved; exact scopes in source notes.
+
+
+[Final eight-hour handoff](research/2026-10-28-continuation/FINAL_HANDOFF.md): exact target unresolved; all proper-class proofs, conditional reductions, rejected shortcuts, numerical material and audits preserved.
+
+
+
+## Branch consolidation — 29 October 2026
+
+Both research streams are now read together on `main`. See the [consolidation record](research/2026-10-29-branch-consolidation/README.md), [window-a result map](research/2026-10-28-window/README.md), and [window-b result map](research/2026-10-28-continuation/README.md). Original conflicting root documents are preserved byte-for-byte under `research/2026-10-29-branch-consolidation/originals/`. Historical branch and active-window statements below their dated headings describe earlier snapshots; both research windows are closed. The exact target is unchanged and unresolved.

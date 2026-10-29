@@ -1,0 +1,152 @@
+# Research source index
+
+The exact unrestricted all-order target is unresolved. Start with [README.md](README.md)
+and the complete exact-target record in [checkpoint.md](checkpoint.md).
+
+## Conversation manuscripts and reviewed additions — 28 October 2026
+
+- [Collection overview](research/2026-10-28/README.md): five standalone PDF/TeX manuscripts, spanning the near-local proof through the latest all-order compactness route.
+- [Result and hypothesis map](research/2026-10-28/RESULTS.md), [current-frontier reconciliation](research/2026-10-28/FRONTIER.md), and [method lessons](research/2026-10-28/LESSONS.md).
+- [Consolidated energy/renewal/nonkinetic audit](research/2026-10-28/AUDIT.md), [seventeen historical scoped reviews](research/2026-10-28/audits/README.md), and [supplementary derivations](research/2026-10-28/notes/README.md).
+- [Exact source/hash index](research/2026-10-28/SOURCE_INDEX.md) and [machine-readable manifest](research/2026-10-28/manifest.json).
+
+These additions preserve the current results indexed below. Historical missing-interface descriptions are explicitly reconciled; the unrestricted target is not claimed solved.
+
+## Complete inherited index
+
+[SUMMARY_archive_at_055480d.md](SUMMARY_archive_at_055480d.md) preserves the
+ENTIRE previously pushed index byte-for-byte, using its existing Git blob.
+Its original entries and source hashes have not been discarded. That index
+is historical: later result descriptions and source versions are superseded
+where the current-window files below say so.
+
+## Current-window source versions
+
+These parts index every currently materialized task-owned proof, scoped
+review, code and JSON record from this research window. A source hash is a
+Git blob hash of the exact local bytes. Read the complete statement before
+using a summary; an audit does not remove its source hypotheses.
+
+- [SUMMARY_20261027a_part01.md](SUMMARY_20261027a_part01.md)
+- [SUMMARY_20261027a_part02.md](SUMMARY_20261027a_part02.md)
+- [SUMMARY_20261027a_part03.md](SUMMARY_20261027a_part03.md)
+- [SUMMARY_20261027a_part04.md](SUMMARY_20261027a_part04.md)
+
+## Main result and continuation locations
+
+- [HHC proper-class all-order theorem](hilbert_factorization_holder_corollary_20261027a.md)
+  and its [new full closure audit](hilbert_factor_holder_closure_independent_audit_20261027a.md).
+- [Exact limiting spatial-label reduction](limiting_spatial_label_partition_20261027a.md)
+  and its [independent reconstruction](limiting_spatial_label_independent_audit_20261027a.md).
+- [Directed actual future-copy balance](standard_unrevealed_future_copy_balance_20261027a.md),
+  [microscopic mixed-current payment](near_binary_uniform_microscopic_copy_budget_20261027a.md),
+  and [remaining finite-scale current](finite_scale_mixed_current_reduction_20261027a.md).
+- [Actual free-reset Duhamel comparison](fast_reset_free_semigroup_duhamel_20261027a.md),
+  [critical fixed-prefactor overlap](critical_prefactor_reset_overlap_20261027a.md), and
+  [exact remaining trace criterion](fast_reset_trace_resolution_criterion_20261027a.md).
+- [Conditional-covariance weighted projected integrability](projected_weighted_compensated_integrability_20261027a.md)
+  and its [source-checked audit](projected_compensated_integrability_independent_audit_20261027a.md).
+- [Shared-kernel numerical diagnostic](shared_kernel_overlap_diagnostic_20261027a.md),
+  exact records, [archive manifest](numeric_archive_20261027a/manifest.json), and
+  [lossless artifact restoration](restore_shared_kernel_artifacts_20261027a.py).
+  The [binary upload status](numeric_archive_upload_status_20261027a.md) is PARTIAL: 143 of 167 parts are preserved; 24 are deliberately left unuploaded per the user's decision.
+
+The large index is divided only to keep remote write payloads small after
+observed tool stalls. This changes navigation, not the mathematical target
+or the supporting evidence. Newer files created during the remaining active
+window are recorded in the final checkpoint and refreshed index parts.
+
+## Conversation recovery audit — 28 October 2026
+
+FILE: recovery_audit_20261028.md
+SOURCE_HASH: babe77a9ad3b16159c8185a26e25708ba7537578
+SUMMARY: Preservation audit of conversation files, transfer packets, logs and numerical artifacts. No mathematical content was missing. This commit incorporates 106 omitted numerical pieces, bringing the archive to 143/167 parts; all 13 original outputs restore exactly from the complete local archive. Newer merged work and the exact target are preserved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The user declined further binary archive uploads on 28 October. Leave the remaining 24 pieces (0115–0123 and 0152–0166) unuploaded; this transfer is parked with no automatic retry or renewed approval request. Per-file and provenance evidence is preserved in recovery_20261028. The mathematical target remains unresolved.
+READ_NEXT: recovery_audit_20261028.md; numeric_archive_upload_status_20261027a.md.
+
+
+## New research window — 28 October 2026
+
+- [Result map](research/2026-10-28-window/README.md).
+- [Exact source/hash index](research/2026-10-28-window/SOURCE_INDEX.md) and [manifest](research/2026-10-28-window/manifest.json).
+- [Root reconstruction](research/2026-10-28-window/root_first_results_audit.md), with separate scoped audits listed in the source index.
+
+The exact target remains unresolved. EAD/EDH's all-order theorem adds square-Dini/Hilbert hypotheses; CHX adds critical spatial field regularity. PRE/PET refine the actual reset trace and expose its unproved projected-likelihood estimate. Existing proof sources and the complete inherited index above remain preserved.
+
+FILE: checkpoint.md
+SOURCE_HASH: ebe0e2a6349f45d4ffa7ff3963c4b18bdd00a4f1
+SUMMARY: Active exact-target continuation and fixed execution window; research not yet complete.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete target and current obligations in checkpoint.md.
+READ_NEXT: checkpoint.md.
+
+FILE: execution_window_20261028_8h_a.md
+SOURCE_HASH: b4096e3b7d7d5e44e79850afd2c0468ba66a2026
+SUMMARY: Active exact-target continuation and fixed execution window; research not yet complete.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete target and current obligations in checkpoint.md.
+READ_NEXT: checkpoint.md.
+
+
+## Active second milestone — 28 October, 10:54 UTC
+
+[Updated result map](research/2026-10-28-window/README.md), [source/hash index](research/2026-10-28-window/SOURCE_INDEX.md), and [manifest](research/2026-10-28-window/manifest.json) preserve new exact proofs and scoped audits. Actual sharp-martingale sign thinning now has rate-independent source/energy bounds; selected-jump skeleton conditioning preserves residual martingales; affine-clock and whole-graph exclusions retain explicit extra hypotheses; and moving-frame parabolic regularity closes the one-dimensional Riccati family at the critical order. The original all-order time-dependent target remains unresolved. The older complete stationary d=1 theorem and its full audit have been restored to the overview.
+
+## Active third milestone — 28 October, 12:28 UTC
+
+[Third root reconstruction](research/2026-10-28-window/root_third_results_audit.md) records precise review scope. [Current result map](research/2026-10-28-window/README.md) and [source index](research/2026-10-28-window/SOURCE_INDEX.md) include all-dimensional affine-phase Holder regularity, actual single-endpoint kinetic segregation with positive preterminal densities, monotone relation exclusion, conditional fresh-variance retention, the averaged-covariance free-law obstruction, and exact unclosed temporal regression production. The unrestricted target remains unresolved.
+
+## Active fourth milestone — 28 October, 14:12 UTC
+
+[Fourth root reconstruction](research/2026-10-28-window/root_fourth_results_audit.md) records the new audited [sliding logarithmic square-budget Holder theorem](research/2026-10-28-window/entropy_approximation_sliding_log_square_holder.md), its [class-preserving approximation](research/2026-10-28-window/fixed_mask_restricted_tva.md), actual nonlinear shell-response/identification results, full-posterior entropy losses, and [conditional CDF-rank exclusion](research/2026-10-28-window/label_rigidity_cdf_binary_label_exclusion.md). The source index and manifest preserve exact frozen versions and review scopes. The unrestricted target remains unresolved; the window remains active until its fixed 17:07:34 UTC deadline or an actual execution boundary.
+
+## Active fifth milestone — 28 October, 15:21 UTC
+
+[Fifth root reconstruction](research/2026-10-28-window/root_fifth_results_audit.md) records the [optimized radial-window variance Holder theorem](research/2026-10-28-window/entropy_approximation_radial_window_variance_holder.md), [actual angular control realization](research/2026-10-28-window/original_classical_angular_row_budget_realization.md), and [angular/remainder entropy communication](research/2026-10-28-window/entropy_approximation_angular_remainder_entropy.md), plus separately audited scalar PDE and time-dependent endpoint routes. Arbitrary angular/base dependence is allowed in RWV, but its radial budget is additional. The original unrestricted target, actual crossing-time trace and fixed-horizon current remain open. All source versions and reviews are preserved in the refreshed current-window index.
+
+## Continuation b — new eight-hour window
+
+The isolated branch `research/continuation-2026-10-28b` preserves concurrent main at `334618b`. See [continuation result map](research/2026-10-28-continuation/README.md) and [exact source index](research/2026-10-28-continuation/SOURCE_INDEX.md). The exact target remains unresolved. This continuation adds mass-only full-jump CDF criteria, focal-reset drift/noise obstructions and velocity-resolved source anomalies; row-window proofs overlapping main are retained as independent reconstructions. Active Gram and dense-focus candidates retain their stated status.
+
+
+## Continuation b — second active milestone
+
+See the [current result map](research/2026-10-28-continuation/README.md) and [exact hash index](research/2026-10-28-continuation/SOURCE_INDEX.md). New audited interfaces include combined angular/Hilbert window regularity, deterministic Gram compactness, and the one-open-patch density exclusion. Coefficient and actual-law complexity obstructions delimit those hypotheses; they are not target counterexamples. All inherited indexes above remain intact.
+
+## Continuation b all-scale label-information milestone
+
+The active [continuation map](research/2026-10-28-continuation/README.md) now includes audited Dini label recovery (LDB/LDN/DDD), separating potentials, binary commutator and full KL energy (BDC/BSD/BRC), conditional L1 ordered-flow exclusion, and smooth-start high-Lp patch obstructions. Raw microscopic coefficient implantation is explicitly a prelimit obstruction. Exact sources and audit hashes are in the [current index](research/2026-10-28-continuation/SOURCE_INDEX.md). The unrestricted target is unchanged and unresolved.
+
+
+## Continuation b crossing/information milestone
+
+The [continuation map](research/2026-10-28-continuation/README.md) adds actual transverse-overlap and separation-tail theorems, an exact same-posterior no-power-interpolation diagnostic, audited stopping-time Dini budgets, Borel-kernel/high-Lp endpoint strengthenings, and nonlinear/moving-carrier exclusions. Two-L1 crossing geometry and source-sensitive communication remain open. The exact target is unchanged; research remains active until the fixed 23:32:15 UTC deadline or an actual execution boundary.
+
+
+## Continuation b actual-source boundary milestone
+
+The [result map](research/2026-10-28-continuation/README.md) now distinguishes three audited facts: compact-prior information budgets do not interpolate to a power gain; two segregated subcritical-Lp populations can cross even with full spatial support and BV/cadlag velocities; and actual smooth-started stable kinetic laws can have purely singular FULL PHASE occupation while retaining spatial densities. None is a counterexample to the exact Holder target. New positive results exclude Lipschitz scalar and BV affine label geometries. The unresolved step must retain the actual martingale and persistent stable source.
+
+
+## Continuation b spatial Fourier milestone
+
+The [result map](research/2026-10-28-continuation/README.md) now includes an independently audited exact Holder theorem for kernels independent of position, for all dimensions, orders and contrasts. Its finite-jump Fourier proof preserves the marked-channel removal and both actual-law limits. New actual phase/path energy estimates, the combined logarithmic Hencl diagnostic and moment-free periodic martingale rigidity have separate scoped audits. Autonomous/affine-coordinate extensions and the unrestricted spatial-label problem remain active.
+
+
+## Continuation b affine/focal and capacity milestone
+
+The [result map](research/2026-10-28-continuation/README.md) now records independently audited exact Holder estimates for one affine spacetime argument and normal matrix focal coordinates, uniformly over their geometric parameters, plus the bounded-curvature quadratic class at sigma>=1. Quantitative terminal projection concentration and actual crossing/spacetime capacity are also audited. The original unrestricted kernel problem is unchanged and unresolved; Minty/hinge boundary lifting and quantile contact/acceleration retain explicit unproved premises.
+
+## Continuation b phase-pair and source-boundary milestone
+
+The [result map](research/2026-10-28-continuation/README.md) adds the audited Lagrangian phase-pair Holder theorem, exact dimension embeddings, passive Gaussian tag projection, and a complete uniform-estimate reduction from Borel to individually base-Lipschitz amplitudes. Nonnormal focal extension now contains the full lower-dimensional target. New actual spacetime Fourier decay and raw crossing-trace absolute continuity do not settle their infinite-activity overlap limit. Inverse hinge regularity, finite-boundary source lifting, and explicit cone/saddle countertests sharpen the remaining entropy obligation. The unrestricted target remains open; execution continues within the fixed window.
+
+
+Continuation b ninth milestone: [all-order uniform accelerated-autonomous theorem](research/2026-10-28-continuation/quadratic_phase_uniform_exact_holder.md), [root reconstruction](research/2026-10-28-continuation/quadratic_uniform_root_audit.md), [transverse-acceleration boundary](research/2026-10-28-continuation/phase_perpendicular_acceleration_full_target_reduction.md), and [full Airy weak-Sard countertest](research/2026-10-28-continuation/entropy_compatibility_dual_weak_sard_countertest.md). The unrestricted target remains unresolved; source and separate audits retain exact hypotheses.
+
+
+Continuation b tenth milestone: [all-order transverse scale envelope](research/2026-10-28-continuation/vector_acceleration_scale_envelope_holder.md), [porous temporal pasting](research/2026-10-28-continuation/late_porous_temporal_pasting_exact_holder.md), and [uniform all-threshold Airy countertest](research/2026-10-28-continuation/entropy_compatibility_uniform_threshold_countertest.md). The countertest still lacks actual finite positive source production. See the continuation result map for exact audits, restrictions, and preserved numerical noncertificates.
+
+
+Eleventh continuation milestone: [bounded-degree algebraic phase interfaces](research/2026-10-28-continuation/late_algebraic_phase_pasting_exact_holder.md), [independent audit](research/2026-10-28-continuation/algebraic_phase_pasting_independent_audit.md), [finite real tangential lift](research/2026-10-28-continuation/minty_boundary_nonbinary_tangential_lift.md), [all-threshold exponents below one quarter](research/2026-10-28-continuation/entropy_uniform_threshold_quarter_exponent.md), and [strict log/power barrier equivalence](research/2026-10-28-continuation/coupling_pair_strict_log_power_equivalence.md). Full target unresolved; exact scopes in source notes.
+
+
+[Final eight-hour handoff](research/2026-10-28-continuation/FINAL_HANDOFF.md): exact target unresolved; all proper-class proofs, conditional reductions, rejected shortcuts, numerical material and audits preserved.

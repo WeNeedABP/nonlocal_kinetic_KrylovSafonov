@@ -1,95 +1,47 @@
 # nonlocal_kinetic_KrylovSafonov
 
-**The exact unrestricted all-order problem remains unresolved.** The target is
-structural Euclidean interior Holder regularity for bounded classical kinetic
-solutions with arbitrary measurable, increment-even, stable-like kernels.
-Increment evenness is not source–receiver symmetry. The complete authoritative
-statement is [launch_message.txt](launch_message.txt), copied verbatim in
-[checkpoint.md](checkpoint.md).
+**The unrestricted exact problem remains unresolved.** It asks for structural Euclidean interior Holder regularity for bounded classical kinetic solutions with arbitrary measurable, increment-even stable kernels. Increment evenness is not source-receiver symmetry. The complete authoritative target is [launch_message.txt](launch_message.txt), retained exactly in [checkpoint.md](checkpoint.md).
 
 ## Read first
 
-- [Checkpoint](checkpoint.md): exact target, established frontier, open obligations.
-- [Source index](SUMMARY.md), [current result map](research/2026-10-28-window/README.md),
-  and [exact current-window hashes](research/2026-10-28-window/SOURCE_INDEX.md).
-- [Research procedure](mathematical_research_goal.md).
-- [Execution record](execution_window_20261028_8h_a.md): fixed window
-  **28 October 2026, 09:07:34–17:07:34 UTC**, now closed at its fixed deadline.
-- [Preserved manuscript collection](research/2026-10-28/README.md) and
-  [frontier reconciliation](research/2026-10-28/FRONTIER.md).
+Use the [checkpoint](checkpoint.md), [historical index](SUMMARY.md), [continuation result map](research/2026-10-28-continuation/README.md), and [exact source/audit index](research/2026-10-28-continuation/SOURCE_INDEX.md). The procedure is [mathematical_research_goal.md](mathematical_research_goal.md). The two completed windows are recorded in [window a](execution_window_20261028_8h_a.md) and [window b](execution_window_20261028_8h_b.md). The research is consolidated on **`main`**. Both research histories and their exact original root documents are preserved in the [consolidation record](research/2026-10-29-branch-consolidation/README.md). Both earlier eight-hour windows are closed; this consolidation starts no new research window.
 
-## Strongest established results
+## Strongest supported results
 
-The [near-local theorem](near_local_exact_target_corollary_20261026b.md) proves
-the exact target for s sufficiently close to one at fixed d,lambda,Lambda.
-The inherited [small-contrast theorem](small_contrast_holder.md) proves it at
-every order when the contrast is sufficiently small. Their thresholds are
-structural and existential; neither covers arbitrary contrast at every order.
+The inherited exact-target regimes are [near-local](near_local_exact_target_corollary_20261026b.md), [small contrast](small_contrast_holder.md), [stationary d=1](stationary_holder.md), and [affine-phase solutions](research/2026-10-28-window/label_rigidity_affine_phase_holder.md). Their extra hypotheses remain essential.
 
-The inherited [angular theorem](angular_holder.md) also covers arbitrary
-base and angular dependence when the multiplier is independent of jump radius.
-The [finite-radial and direction-indexed results](research/2026-10-28/RESULTS.md)
-retain their separate coefficient hypotheses and complexity bounds; their
-angular labels are not automatically one bounded global Hilbert label.
+The latest work formerly on `main` is retained in its [window-a result map](research/2026-10-28-window/README.md) and [final frontier audit](research/2026-10-28-window/root_final_frontier_reconstruction.md). Its [channel-window theorem](research/2026-10-28-window/entropy_approximation_channel_window_holder.md) allows square approximation budgets relative to shared deterministic radial channels with bounded complexity. It includes [log-periodic kernels](research/2026-10-28-window/entropy_approximation_log_periodic_window_holder.md). [Conditional entropy closure](research/2026-10-28-window/uniform_conditional_entropy_closure.md) passes supplied entropy bounds through the actual-law limits; the required initial entropy input is not obtained for unrestricted kernels.
 
-The [Hilbert-factor theorem](hilbert_factorization_holder_corollary_20261027a.md)
-and [square-Dini extension](research/2026-10-28-window/entropy_approximation_square_dini_holder.md)
-prove all-order estimates with additional factor/remainder norms. The strongest new
-[audited channel-window theorem](research/2026-10-28-window/entropy_approximation_channel_window_holder.md)
-allows a bounded square approximation error on every sufficiently long
-logarithmic window relative to radial channels of bounded total complexity.
-Their geometry is shared across base rows; the coefficient labels may vary
-arbitrarily with base and direction. This includes
-[log-periodic fields](research/2026-10-28-window/entropy_approximation_log_periodic_window_holder.md),
-some aperiodic radial tilings, and the earlier
-[optimized radial-variance class](research/2026-10-28-window/entropy_approximation_radial_window_variance_holder.md).
-[Conditional entropy closure](research/2026-10-28-window/uniform_conditional_entropy_closure.md)
-passes the actual laws through both limits without preserving reference geometry.
-Independent PDE routes cover scalar row classes and
-[time-dependent envelopes](research/2026-10-28-window/reset_trace_time_dependent_sliding_log_square_holder.md).
-Unrestricted independent radial activity has unbounded complexity in this method.
+New independently audited coefficient classes give the exact estimate:
 
-The inherited [stationary d=1 theorem](stationary_holder.md) and the new
-[affine-phase theorem](research/2026-10-28-window/label_rigidity_affine_phase_holder.md)
-cover all orders and arbitrary contrast for their stated solution subclasses.
-The latter treats f=F(a t+b.x,v) in every velocity dimension, uniformly in a,b.
+- [Position-independent kernels](research/2026-10-28-continuation/position_independent_exact_holder.md), all dimensions, orders and contrasts, using [finite-jump Fourier smoothing](research/2026-10-28-continuation/coupling_nonlocal_doblin_fourier.md).
+- [One affine spacetime argument](research/2026-10-28-continuation/affine_scalar_exact_holder.md), `kappa(a t+b.x,v,w)`, uniformly in a,b. This includes every autonomous d=1 kernel with a time-dependent solution.
+- [Normal matrix focal coordinates](research/2026-10-28-continuation/normal_focal_kernel_exact_holder.md), `kappa(t,x+(S-tI)v,w)`, uniformly in real normal S, all dimensions/orders. There is no separate velocity argument. A fixed similarity-condition bound is also allowed with corresponding constant dependence.
+- [Lagrangian linear phase coordinates](research/2026-10-28-continuation/lagrangian_phase_kernel_exact_holder.md), `kappa(t,C(x-tv)+Dv,w)`, uniformly over full-row-rank pairs satisfying `CD^T=DC^T`.
+- [Accelerated autonomous kernels](research/2026-10-28-continuation/quadratic_phase_uniform_exact_holder.md), `kappa(x1+a t+q t^2/2,v+q t e1,w)`, all dimensions/orders and uniformly over all a,q. The full accelerated velocity is allowed. [Root reconstruction](research/2026-10-28-continuation/quadratic_uniform_root_audit.md) and separate audits pay transformed drift and large-parameter confinement.
+- [Controlled transverse acceleration](research/2026-10-28-continuation/vector_acceleration_scale_envelope_holder.md), with an exact all-order parameter envelope and constants depending on its bound. [Porous temporal pasting](research/2026-10-28-continuation/late_porous_temporal_pasting_exact_holder.md) also permits infinitely many affine-phase pieces with a fixed porosity bound.
+- [Bounded-degree algebraic interfaces](research/2026-10-28-continuation/late_algebraic_phase_pasting_exact_holder.md): arbitrary affine-phase kernels on components separated by a polynomial in (t,x,v), with constants depending on its fixed total degree. [Independent audit](research/2026-10-28-continuation/algebraic_phase_pasting_independent_audit.md) and [root reconstruction](research/2026-10-28-continuation/algebraic_phase_pasting_root_audit.md) retain the exact raw killed law.
+- [Angular/Hilbert logarithmic windows](research/2026-10-28-continuation/row_angular_hilbert_window_holder.md), with constants additionally depending on the fixed approximation budgets.
 
-[Two-sided classical approximation](two_sided_classical_viscosity_approximation_20261027a.md)
-gives the viscosity/Liouville interface and openness of good parameters.
-No closedness or nondegeneration at a lower-order endpoint is proved.
-The [sixth root reconstruction](research/2026-10-28-window/root_sixth_results_audit.md)
-records exact review scope; separate audit files accompany the main results.
+The additional [source-receiver symmetric regime](research/2026-10-28-continuation/source_receiver_symmetric_known_regime.md) is already covered by the cited Imbert–Silvestre theorem; in particular this includes kernels independent of velocity. It is not a new result of this investigation.
 
-## Bottleneck and next concrete action
+These are qualitative estimates. Their written audits check class-preserving original classical realizations, marked-channel removal and limiting-law interfaces; they are not formal verification. The Fourier arguments use Markov structure before the limit and retain smooth spatial marginals afterward without assuming a Markov limit or phase density.
 
-The [all-time label reduction](limiting_spatial_label_partition_20261027a.md)
-turns target failure into one actual stable kinetic law carrying an immutable
-nontrivial tag I=chi(t,X_t) for almost every physical time, with the same
-coefficient for both tags. Excluding this arbitrary Borel label remains open.
-The new [CDF-rank theorem](research/2026-10-28-window/label_rigidity_cdf_binary_label_exclusion.md)
-excludes it in d=1 if the WHOLE mass and momentum densities are locally L2.
-That integrability is not established. The next action is to obtain a rank
-trace or conditional crossing-time bound from actual stable production,
-retaining the physical-time label and evolved coefficients.
+For unrestricted actual laws, [terminal projection concentration](research/2026-10-28-continuation/source_power_terminal_projection_concentration.md), [spacetime/crossing capacity](research/2026-10-28-continuation/source_spacetime_and_crossing_capacity.md), and [spacetime Fourier decay](research/2026-10-28-continuation/general_closure_spacetime_fourier_decay.md) are proved with scoped audits. None supplies the missing density or crossing-trace estimate.
 
-The concrete alternative is the
-[weighted-selector residual](research/2026-10-28-window/reset_trace_weighted_selector_budget_bridge.md):
-prove a fixed-budget actual-law error bound using the sharp profile's PDE slack
-and both anchors. Small source and energy alone do not suffice. The general
-[reset trace criterion](fast_reset_trace_resolution_criterion_20261027a.md)
-and [fixed-horizon mixed current](finite_scale_mixed_current_reduction_20261027a.md)
-remain precise alternative obligations. The new [intrinsic posterior-band estimate](research/2026-10-28-window/intrinsic_posterior_band_budget.md) gives an O(alpha^(1/6)) information budget under arbitrary actual tagged priors. Its physical response and between-tag coefficient commutator remain unpaid. [Actual additive dynamics](research/2026-10-28-window/reset_trace_additive_actual_prior_replacement.md) provide a vanishing-response calibration, with an explicitly additive actual-law restriction. The [final frontier reconstruction](research/2026-10-28-window/root_final_frontier_reconstruction.md) records the exact next fixed-annulus, positive-horizon current test and conditional inverse-pressure alternative.
+## Bottleneck and failed shortcuts
 
-## Failed shortcuts and preservation
+[LSP](limiting_spatial_label_partition_20261027a.md) reduces failure to a nontrivial initial tag readable from position almost everywhere along an actual stable kinetic law. **Excluding that arbitrary Borel tag remains the central obligation.**
 
-[Endpoint segregation](research/2026-10-28-window/entropy_approximation_kinetic_endpoint_segregation.md)
-refutes generic fixed-time spatial smoothing; its constructed laws have
-[positive preterminal densities](research/2026-10-28-window/label_rigidity_kes_preterminal_density.md)
-and do not give an all-time classifier. The [free-law obstruction](research/2026-10-28-window/sublinear_observed_coercivity_free_law_obstruction.md)
-refutes closure from averaged covariance alone. Actual shell-response estimates
-exclude sufficiently adaptively separated constructions, but changing old
-coefficient heads and arbitrary Borel velocity identification remain material.
+The [combined Hencl diagnostic](research/2026-10-28-continuation/source_hencl_logarithmic_bv_construction.md) has segregated subcritical-Lp occupations, full spatial support, BV crossing paths and the all-subcouplings logarithmic budget. Even [pure jumps and diffuse mean jump times](research/2026-10-28-continuation/rank_hencl_pure_jump_compensator_obstruction.md) can be retained. Its predictable compensator is atomic; it is not an actual stable law. [Periodic martingale rigidity](research/2026-10-28-continuation/rank_periodic_integrated_martingale_rigidity.md) excludes martingale repairs of those particular marginals.
 
-Supporting proofs and historical indexes are preserved. The user-declined
-24 binary archive pieces remain [parked](numeric_archive_upload_status_20261027a.md),
-with no retry. Reviews are written mathematical scrutiny, not formal verification.
+Actual stable laws can have [purely singular phase occupation with smooth spatial marginals](research/2026-10-28-continuation/row_autonomous_velocity_singularity_smooth_space.md). [Compact-prior information budgets](research/2026-10-28-continuation/row_compact_velocity_no_power_interpolation.md) give no automatic power gain. Raw coefficient complexity, direct transverse alignment and generic density/rank shortcuts have explicit obstructions in the result map.
+
+[Singular phase pencils](research/2026-10-28-continuation/phase_pencil_exact_lower_dimension_embedding.md) contain the unrestricted lower-dimensional problem exactly. The [nonnormal focal reduction](research/2026-10-28-continuation/phase_pencil_nonnormal_full_target_reduction.md) pays the original Borel-kernel interface through a uniform-estimate reduction to individually Lipschitz amplitudes. Extending the focal theorem to these matrices is therefore a substantive open problem. Unrestricted [transverse acceleration](research/2026-10-28-continuation/phase_perpendicular_acceleration_full_target_reduction.md) likewise contains the complete lower-dimensional target.
+
+Next: pay a selected-crossing trace or positive-horizon communication estimate; for the conditional hinge route, prove a [finite real tangential lift](research/2026-10-28-continuation/minty_boundary_nonbinary_tangential_lift.md). A separate [controlled log-radius criterion](research/2026-10-28-continuation/coupling_pair_strict_log_power_equivalence.md) is now equivalent to a smooth power generator barrier, but no arbitrary-contrast profile or singular-rate coupling construction is supplied. [Full Airy geometry with uniform all-threshold inverse gaps still fails weak Sard](research/2026-10-28-continuation/entropy_uniform_threshold_quarter_exponent.md) for each prescribed exponent below1/4, so actual source production must enter. These last routes assume a whole velocity graph and additional occupation premises, which LSP alone does not supply. The earlier 24 declined binary archive pieces remain [parked](numeric_archive_upload_status_20261027a.md).
+
+The eight-hour window ended at23:32:15UTC. The [final handoff](research/2026-10-28-continuation/FINAL_HANDOFF.md) records the strongest results, remaining obligations and next executable action. Final source calculations identify positive finite or continuous defects; they do not prove those defects vanish.
+
+
+Window a also supplies a [fixed-annulus binary-current interface](research/2026-10-28-window/finite_annulus_binary_current_interface.md) and [intrinsic posterior-band budget](research/2026-10-28-window/intrinsic_posterior_band_budget.md). Fixed-prior current vanishing has no uniform rate or paid infinite-activity passage; the between-tag coefficient commutator remains open. The [inverse-pressure rank criterion](research/2026-10-28-window/inverse_pressure_rank_trace_criterion.md) retains its additional initial, flux and boundary obligations. These are compatible continuation routes, not a resolution of the unrestricted target.

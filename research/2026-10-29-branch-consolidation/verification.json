@@ -1,0 +1,73 @@
+{
+  "date": "2026-10-29",
+  "canonical_branch": "main",
+  "input_tips": {
+    "main": "f62fa76e18f1267d1e91537ea6df645377f91140",
+    "continuation": "247f0f270712f281955e2aae3af8bb18bd715df2",
+    "synthesis": "4bbe38c2bbda7deee471ab9a54a3104078af6fd1"
+  },
+  "merge_base": "334618b78943dc99502a3a640645c4ce9b95ac32",
+  "preservation_method": "complete three-way tree union; two merge parents; exact archives of conflicting roots; no file deletions",
+  "input_file_counts": {
+    "main": 2425,
+    "continuation": 2718,
+    "base": 2359
+  },
+  "main_changes": {
+    "added": 66,
+    "modified": 8,
+    "deleted": 0
+  },
+  "continuation_changes": {
+    "added": 359,
+    "modified": 3,
+    "deleted": 0
+  },
+  "conflicts": [
+    "README.md",
+    "SUMMARY.md",
+    "checkpoint.md"
+  ],
+  "archived_originals": [
+    {
+      "branch": "main",
+      "original_path": "README.md",
+      "archive_path": "research/2026-10-29-branch-consolidation/originals/main/README.md",
+      "git_blob_sha": "7b67a9093ab9308ef3f1387cd449dd6115088372"
+    },
+    {
+      "branch": "main",
+      "original_path": "SUMMARY.md",
+      "archive_path": "research/2026-10-29-branch-consolidation/originals/main/SUMMARY.md",
+      "git_blob_sha": "5a14abd165fec2d2669e94a7f8f6da3cd2f614e5"
+    },
+    {
+      "branch": "main",
+      "original_path": "checkpoint.md",
+      "archive_path": "research/2026-10-29-branch-consolidation/originals/main/checkpoint.md",
+      "git_blob_sha": "ca3654c159d6ed21dc5e3f66bbe67fb0bd06b15d"
+    },
+    {
+      "branch": "continuation",
+      "original_path": "README.md",
+      "archive_path": "research/2026-10-29-branch-consolidation/originals/continuation/README.md",
+      "git_blob_sha": "728998c0a13f0564f31373942ee3979ed238b0ff"
+    },
+    {
+      "branch": "continuation",
+      "original_path": "SUMMARY.md",
+      "archive_path": "research/2026-10-29-branch-consolidation/originals/continuation/SUMMARY.md",
+      "git_blob_sha": "e8ae6a251a01a1b26f10b64972948cfdbefa09ea"
+    },
+    {
+      "branch": "continuation",
+      "original_path": "checkpoint.md",
+      "archive_path": "research/2026-10-29-branch-consolidation/originals/continuation/checkpoint.md",
+      "git_blob_sha": "cb27e8d6c2a8cd190f4dc8f5ab0e8d96cd8d76f8"
+    }
+  ],
+  "exact_target_sha256": "14b0aa763689e825d65d8e13a4f9d1505d1c83681b717a7fdcd3b7e6cbe019a1",
+  "research_status": "UNRESOLVED",
+  "earlier_windows": "closed",
+  "expected_final_file_count": 2793
+}
