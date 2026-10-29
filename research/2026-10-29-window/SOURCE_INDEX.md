@@ -1,16 +1,28 @@
 # Current-window source index
 
-Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Second milestone. Hashes identify actual Git blobs, not proof certificates.
+Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Third milestone. Hashes identify actual Git blobs, not proof certificates.
 
 FILE: research/2026-10-29-window/README.md
-SOURCE_HASH: 17eeadd01cd0b747f0bcf490c871dd49232aa530
-SUMMARY: CURRENT navigation. Second milestone result map; distinguishes exact target, conditional positive routes, and actual-law density countertests.
+SOURCE_HASH: fe80e30f571be3a47414382d5b27e2c12c440870
+SUMMARY: CURRENT navigation. Third milestone result map; exact original-law trace/source-age progress, bounded-jump/anchor density diagnostics, and all-profile Cauchy obstructions.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/binary_actual_diagonal_ambiguity_divergence.md
 SOURCE_HASH: c7c5f2c1dcb6b3c06000d23d3b17043c039e50ac
 SUMMARY: CHECKED actual-law auxiliary. NAD: immutable readable tag forces normalized ambiguity divergence along physical-age diagonals; quantitative averaged log-log lower bound. Root audit retains conservative-law and same-reference hypotheses. No contradiction yet.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_campbell_age_rectangle.md
+SOURCE_HASH: 9da361ce0edc205eed5a4e49bb0c1246426fb187
+SUMMARY: CHECKED original-law interface. CAR conservative Campbell cohorts retain full original future; exact triangle/log-strip boundaries and divergent positive-age mixed-current budget. Root audit; interior upper bound missing.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_curvature_budget_and_fresh_receiver.md
+SOURCE_HASH: 5dd3b3572b229db29b7b87e036d95964a0d24507
+SUMMARY: CHECKED auxiliary. CBR retains curvature and odd-difference dissipation; finite normalized current on the literal fresh-velocity source edge. Positive-age propagation missing. Root audit.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -32,6 +44,12 @@ SUMMARY: CHECKED original-law necessary condition. OCC: mark-resolved uncertaint
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/binary_original_receiver_count_trace.md
+SOURCE_HASH: 6f4bb53e0c99b94fac3487e471218befbbbdd5ee
+SUMMARY: CHECKED original-law progress. ORT optional sampling of the unclipped martingale plus count entropy gives O(alpha L_alpha) receiver L1 error and affordable vanishing trace. Root audit; mixed reveal boundary remains.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/binary_squared_ambiguity_current.md
 SOURCE_HASH: ec8c7d7969fa34837f96dcd64cad3fe875173d6e
 SUMMARY: CHECKED auxiliary. Full positive infinite-activity binary current <= C/h times squared posterior ambiguity, under stated same-reference score hypotheses. Root audit checks new analytic steps. No uniform macroscopic communication.
@@ -41,6 +59,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/binary_sticky_source_interface_check.md
 SOURCE_HASH: 9364a7b5e11f41b95d1bc30a64473877790d5c96
 SUMMARY: IDEA; pending review. New research note; inspect its exact statement and review status before reuse.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_all_profile_cauchy_obstruction.md
+SOURCE_HASH: 34e0af28bd36562ed5fc662799e431d71dc8cc28
+SUMMARY: CHECKED all-profile method obstruction. ACO explicit Cauchy potential rules out entire smooth PCS/PSR safe class at sufficiently high contrast, with no numerical premise. Root audit; not target failure.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -119,6 +143,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/coupling_strict_log_direct_contact_bridge.md
 SOURCE_HASH: 49b7303f79564984f8c4d074bf2cfcc0ab49f9a8
 SUMMARY: CHECKED CONDITIONAL. Strict smooth safe log profile implies exact d=1 classical Holder by global power cost and instantaneous doubled contact. No singular-rate paired process is required; profile existence remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_universal_row_cauchy_obstruction.md
+SOURCE_HASH: c383fc3e4cc808379198b3e4709172b8da8f2571
+SUMMARY: CHECKED stronger method obstruction. URO handles any joint Levy coupling of two fixed unequal Cauchy rows; no universal smooth homogeneous difference-only log/power cost at high contrast. Root audit; common-operator methods remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -218,6 +248,24 @@ SUMMARY: CHECKED scoped review. Root reconstructs SAC and TLP new analytic lemma
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/root_campbell_age_balance_audit.md
+SOURCE_HASH: dde3b3d768deea24911408a0e85430c89e5b313e
+SUMMARY: CHECKED independent reconstruction of CAR same-law cohorts, tag/energy inheritance, all two-age boundaries, and finite-alpha classifier transfer. No propagation upper bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_cauchy_all_profile_obstruction_audit.md
+SOURCE_HASH: 31d3324a34c4349255fc2c11b0326e62d6ed3f02
+SUMMARY: CHECKED independent full ACO/URO reconstruction of potential, cusp, exact generator, all-joint marginal perturbation and projective max comparison. Scope retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_compact_anchor_density_audit.md
+SOURCE_HASH: 5dfc6e0d67d4bc79224181a0ab344fb3ae28cf23
+SUMMARY: CHECKED independent CPS/AGH reconstruction: outgoing layer, distributional source, initial product domination, conditional law, gliding-hump quantifiers, total-vs-tagged state averaging.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/root_coupling_first_audit.md
 SOURCE_HASH: 428ef104ffb7850c00c7a9eedf3cf91afb2ce03f
 SUMMARY: CHECKED scoped review. Root reconstructs FSO/NCO and SDC against full SLP/PCS/PPB/GMO and DCB1–6. Does not verify a new profile or the inherited SCI construction afresh.
@@ -227,6 +275,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/root_critical_density_and_flux_audit.md
 SOURCE_HASH: edb34ffe5d169390c33527dd0db0896ff4f29f48
 SUMMARY: CHECKED scoped review. Root reconstructs TCL interpolation and local density passage, reads RLD, checks bounded-jump use, and verifies TFS actual flux example.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_curvature_and_receiver_count_audit.md
+SOURCE_HASH: dfe0000fe98885c0797abdfbc2c80e3301c647e2
+SUMMARY: CHECKED independent scoped audit of complete CBR and ORT sources, including original-law optional sampling, count entropy, scale choice, and exact remaining ARE mixed boundary.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -248,6 +302,18 @@ SUMMARY: CHECKED actual-law bridge. NSR2 bounded killing preserves exact Borel s
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/root_truncated_realization_and_bcv_audit.md
+SOURCE_HASH: ce5448b519cc9b17cc6aa64e745ee5e0c72a84e7
+SUMMARY: CHECKED new TNR bridge, independently audited: operational time retains exact fixed jump cutoff, source realization, moments and dense mixture. Contains root independent BCV/FST algebra audits.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_anchor_gliding_hump_density_countertest.md
+SOURCE_HASH: 5403dc81f2b143a88c47fa1137055f08958449ea
+SUMMARY: CHECKED actual-law method countertest. AGH one spatial anchor, fixed receiving law, and one law with no L2 occupation patch; Gaussian all spacetime, compact law only its open cone. All moments for bounded jumps; no readable spatial tag. Root audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/trace_audit_local_adjoint_density.md
 SOURCE_HASH: ce0b7881ec9e82a895fc10fd78bd38db58f94e26
 SUMMARY: CHECKED independent reconstruction of ASN explicit local profile, positivity, matching, degree and distributional defects.
@@ -260,9 +326,21 @@ SUMMARY: CHECKED independent reconstruction of NSA exact stable perturbation, po
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/trace_audit_truncated_realization.md
+SOURCE_HASH: 1c12c8d597ffb9c01a434bc243e038fbcabd98d4
+SUMMARY: CHECKED independent audit of TNR1--3,6 operational time and exact cutoff, source/compactness interfaces and moments. Explicitly excludes author-owned BCV/FST algebra.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/trace_bounded_jump_compact_velocity_subsolution.md
 SOURCE_HASH: 158b90a4783de17b9d10f801ac1dba5c5b9060b7
-SUMMARY: IDEA; written candidate pending independent review and fixed-truncation NSR extension. Compact-velocity finite-source subsolution for jumps truncated at four; no actual bounded-jump conclusion indexed yet.
+SUMMARY: CHECKED bounded-jump subsolution. BCV compact initial velocity, all initial moments, L1 source and lower spatial singularity; root audit in TNR, actual-law bridge separately audited.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_compact_phase_outgoing_subsolution.md
+SOURCE_HASH: 0409e1d33cb95f1b79f3bdeaf92e8a1bda2508cf
+SUMMARY: CHECKED compact-phase subsolution. CPS outgoing velocity layer pays incoming transport at flat spatial cutoff; L1 finite positive source and initial product domination. Root audit.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -310,7 +388,7 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/trace_nonlocal_finite_source_tempering.md
 SOURCE_HASH: 5467103a2bc346823b2f575a3c63c6cad3cccdfe
-SUMMARY: IDEA; written candidate pending independent review. Fast polynomial tempering with any prescribed finite initial moment list; proposed finite positive adjoint source for NSR3.
+SUMMARY: CHECKED finite-source subsolution. FST polynomial tempering allows every prescribed finite initial moment with L1 positive source; root reconstruction in TNR. Positive-time full-stable moments remain sub-sigma.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 

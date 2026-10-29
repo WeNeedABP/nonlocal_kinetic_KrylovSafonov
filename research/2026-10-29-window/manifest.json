@@ -1,6 +1,6 @@
 {
   "initial_head": "abfed665e14f030cd60416619a33b5310ee7d4aa",
-  "last_verified_head_before_snapshot": "6f1f7941def8734be2fd391420538f0f186d1aae",
+  "last_verified_head_before_snapshot": "c4a00fd8eba48b43a779cf577dc6cb0a3c97b357",
   "start_utc": "2026-10-29T16:16:04Z",
   "fixed_deadline_utc": "2026-10-30T00:16:04Z",
   "status": "active",
@@ -8,15 +8,27 @@
   "files": [
     {
       "path": "research/2026-10-29-window/README.md",
-      "sha": "17eeadd01cd0b747f0bcf490c871dd49232aa530",
+      "sha": "fe80e30f571be3a47414382d5b27e2c12c440870",
       "status": "CURRENT navigation",
-      "summary": "CURRENT navigation. Second milestone result map; distinguishes exact target, conditional positive routes, and actual-law density countertests."
+      "summary": "CURRENT navigation. Third milestone result map; exact original-law trace/source-age progress, bounded-jump/anchor density diagnostics, and all-profile Cauchy obstructions."
     },
     {
       "path": "research/2026-10-29-window/binary_actual_diagonal_ambiguity_divergence.md",
       "sha": "c7c5f2c1dcb6b3c06000d23d3b17043c039e50ac",
       "status": "CHECKED actual-law auxiliary",
       "summary": "CHECKED actual-law auxiliary. NAD: immutable readable tag forces normalized ambiguity divergence along physical-age diagonals; quantitative averaged log-log lower bound. Root audit retains conservative-law and same-reference hypotheses. No contradiction yet."
+    },
+    {
+      "path": "research/2026-10-29-window/binary_campbell_age_rectangle.md",
+      "sha": "9da361ce0edc205eed5a4e49bb0c1246426fb187",
+      "status": "CHECKED original-law interface",
+      "summary": "CHECKED original-law interface. CAR conservative Campbell cohorts retain full original future; exact triangle/log-strip boundaries and divergent positive-age mixed-current budget. Root audit; interior upper bound missing."
+    },
+    {
+      "path": "research/2026-10-29-window/binary_curvature_budget_and_fresh_receiver.md",
+      "sha": "5dd3b3572b229db29b7b87e036d95964a0d24507",
+      "status": "CHECKED auxiliary",
+      "summary": "CHECKED auxiliary. CBR retains curvature and odd-difference dissipation; finite normalized current on the literal fresh-velocity source edge. Positive-age propagation missing. Root audit."
     },
     {
       "path": "research/2026-10-29-window/binary_local_occupation_audit.md",
@@ -37,6 +49,12 @@
       "summary": "CHECKED original-law necessary condition. OCC: mark-resolved uncertainty-normalized coefficient contrast must pay log(1/alpha) down to explicit h_alpha=exp(-L/alpha), on the original finite-alpha MRP law. Independent audit checks new calculations; upper budget unproved."
     },
     {
+      "path": "research/2026-10-29-window/binary_original_receiver_count_trace.md",
+      "sha": "6f4bb53e0c99b94fac3487e471218befbbbdd5ee",
+      "status": "CHECKED original-law progress",
+      "summary": "CHECKED original-law progress. ORT optional sampling of the unclipped martingale plus count entropy gives O(alpha L_alpha) receiver L1 error and affordable vanishing trace. Root audit; mixed reveal boundary remains."
+    },
+    {
       "path": "research/2026-10-29-window/binary_squared_ambiguity_current.md",
       "sha": "ec8c7d7969fa34837f96dcd64cad3fe875173d6e",
       "status": "CHECKED auxiliary",
@@ -47,6 +65,12 @@
       "sha": "9364a7b5e11f41b95d1bc30a64473877790d5c96",
       "status": "IDEA; pending review",
       "summary": "IDEA; pending review. New research note; inspect its exact statement and review status before reuse."
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_all_profile_cauchy_obstruction.md",
+      "sha": "34e0af28bd36562ed5fc662799e431d71dc8cc28",
+      "status": "CHECKED all-profile method obstruction",
+      "summary": "CHECKED all-profile method obstruction. ACO explicit Cauchy potential rules out entire smooth PCS/PSR safe class at sufficiently high contrast, with no numerical premise. Root audit; not target failure."
     },
     {
       "path": "research/2026-10-29-window/coupling_audit_binary_contrast_clock.md",
@@ -125,6 +149,12 @@
       "sha": "49b7303f79564984f8c4d074bf2cfcc0ab49f9a8",
       "status": "CHECKED CONDITIONAL",
       "summary": "CHECKED CONDITIONAL. Strict smooth safe log profile implies exact d=1 classical Holder by global power cost and instantaneous doubled contact. No singular-rate paired process is required; profile existence remains open."
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_universal_row_cauchy_obstruction.md",
+      "sha": "c383fc3e4cc808379198b3e4709172b8da8f2571",
+      "status": "CHECKED stronger method obstruction",
+      "summary": "CHECKED stronger method obstruction. URO handles any joint Levy coupling of two fixed unequal Cauchy rows; no universal smooth homogeneous difference-only log/power cost at high contrast. Root audit; common-operator methods remain open."
     },
     {
       "path": "research/2026-10-29-window/coupling_warped_log_probe.py",
@@ -223,6 +253,24 @@
       "summary": "CHECKED scoped review. Root reconstructs SAC and TLP new analytic lemmas. Inherited current/score/pair-curvature and final trace interfaces remain explicit input scopes."
     },
     {
+      "path": "research/2026-10-29-window/root_campbell_age_balance_audit.md",
+      "sha": "dde3b3d768deea24911408a0e85430c89e5b313e",
+      "status": "CHECKED independent reconstruction of CAR same-law cohorts, tag/energy inheritance, all two-age boundaries, and finite-alpha classifier transfer",
+      "summary": "CHECKED independent reconstruction of CAR same-law cohorts, tag/energy inheritance, all two-age boundaries, and finite-alpha classifier transfer. No propagation upper bound."
+    },
+    {
+      "path": "research/2026-10-29-window/root_cauchy_all_profile_obstruction_audit.md",
+      "sha": "31d3324a34c4349255fc2c11b0326e62d6ed3f02",
+      "status": "CHECKED independent full ACO/URO reconstruction of potential, cusp, exact generator, all-joint marginal perturbation and projective max comparison",
+      "summary": "CHECKED independent full ACO/URO reconstruction of potential, cusp, exact generator, all-joint marginal perturbation and projective max comparison. Scope retained."
+    },
+    {
+      "path": "research/2026-10-29-window/root_compact_anchor_density_audit.md",
+      "sha": "5dfc6e0d67d4bc79224181a0ab344fb3ae28cf23",
+      "status": "CHECKED independent CPS/AGH reconstruction: outgoing layer, distributional source, initial product domination, conditional law, gliding-hump quantifiers, total-vs-tagged state averaging.",
+      "summary": "CHECKED independent CPS/AGH reconstruction: outgoing layer, distributional source, initial product domination, conditional law, gliding-hump quantifiers, total-vs-tagged state averaging."
+    },
+    {
       "path": "research/2026-10-29-window/root_coupling_first_audit.md",
       "sha": "428ef104ffb7850c00c7a9eedf3cf91afb2ce03f",
       "status": "CHECKED scoped review",
@@ -233,6 +281,12 @@
       "sha": "edb34ffe5d169390c33527dd0db0896ff4f29f48",
       "status": "CHECKED scoped review",
       "summary": "CHECKED scoped review. Root reconstructs TCL interpolation and local density passage, reads RLD, checks bounded-jump use, and verifies TFS actual flux example."
+    },
+    {
+      "path": "research/2026-10-29-window/root_curvature_and_receiver_count_audit.md",
+      "sha": "dfe0000fe98885c0797abdfbc2c80e3301c647e2",
+      "status": "CHECKED independent scoped audit of complete CBR and ORT sources, including original-law optional sampling, count entropy, scale choice, and exact remaining ARE mixed boundary.",
+      "summary": "CHECKED independent scoped audit of complete CBR and ORT sources, including original-law optional sampling, count entropy, scale choice, and exact remaining ARE mixed boundary."
     },
     {
       "path": "research/2026-10-29-window/root_density_countertest_integration_audit.md",
@@ -253,6 +307,18 @@
       "summary": "CHECKED actual-law bridge. NSR2 bounded killing preserves exact Borel scalar coefficient and two-sided marginal comparability. NSR3 finite positive source permits relaxed scalar-class realization with lower domination. Independent binary audit and exact RXZ source check."
     },
     {
+      "path": "research/2026-10-29-window/root_truncated_realization_and_bcv_audit.md",
+      "sha": "ce5448b519cc9b17cc6aa64e745ee5e0c72a84e7",
+      "status": "CHECKED new TNR bridge, independently audited: operational time retains exact fixed jump cutoff, source realization, moments and dense mixture",
+      "summary": "CHECKED new TNR bridge, independently audited: operational time retains exact fixed jump cutoff, source realization, moments and dense mixture. Contains root independent BCV/FST algebra audits."
+    },
+    {
+      "path": "research/2026-10-29-window/trace_anchor_gliding_hump_density_countertest.md",
+      "sha": "5403dc81f2b143a88c47fa1137055f08958449ea",
+      "status": "CHECKED actual-law method countertest",
+      "summary": "CHECKED actual-law method countertest. AGH one spatial anchor, fixed receiving law, and one law with no L2 occupation patch; Gaussian all spacetime, compact law only its open cone. All moments for bounded jumps; no readable spatial tag. Root audit."
+    },
+    {
       "path": "research/2026-10-29-window/trace_audit_local_adjoint_density.md",
       "sha": "ce0b7881ec9e82a895fc10fd78bd38db58f94e26",
       "status": "CHECKED independent reconstruction of ASN explicit local profile, positivity, matching, degree and distributional defects.",
@@ -265,10 +331,22 @@
       "summary": "CHECKED independent reconstruction of NSA exact stable perturbation, positivity, weighted tails and distributional interfaces."
     },
     {
+      "path": "research/2026-10-29-window/trace_audit_truncated_realization.md",
+      "sha": "1c12c8d597ffb9c01a434bc243e038fbcabd98d4",
+      "status": "CHECKED independent audit of TNR1--3,6 operational time and exact cutoff, source/compactness interfaces and moments",
+      "summary": "CHECKED independent audit of TNR1--3,6 operational time and exact cutoff, source/compactness interfaces and moments. Explicitly excludes author-owned BCV/FST algebra."
+    },
+    {
       "path": "research/2026-10-29-window/trace_bounded_jump_compact_velocity_subsolution.md",
       "sha": "158b90a4783de17b9d10f801ac1dba5c5b9060b7",
-      "status": "IDEA; written candidate pending independent review and fixed-truncation NSR extension",
-      "summary": "IDEA; written candidate pending independent review and fixed-truncation NSR extension. Compact-velocity finite-source subsolution for jumps truncated at four; no actual bounded-jump conclusion indexed yet."
+      "status": "CHECKED bounded-jump subsolution",
+      "summary": "CHECKED bounded-jump subsolution. BCV compact initial velocity, all initial moments, L1 source and lower spatial singularity; root audit in TNR, actual-law bridge separately audited."
+    },
+    {
+      "path": "research/2026-10-29-window/trace_compact_phase_outgoing_subsolution.md",
+      "sha": "0409e1d33cb95f1b79f3bdeaf92e8a1bda2508cf",
+      "status": "CHECKED compact-phase subsolution",
+      "summary": "CHECKED compact-phase subsolution. CPS outgoing velocity layer pays incoming transport at flat spatial cutoff; L1 finite positive source and initial product domination. Root audit."
     },
     {
       "path": "research/2026-10-29-window/trace_critical_log_pressure_criterion.md",
@@ -315,8 +393,8 @@
     {
       "path": "research/2026-10-29-window/trace_nonlocal_finite_source_tempering.md",
       "sha": "5467103a2bc346823b2f575a3c63c6cad3cccdfe",
-      "status": "IDEA; written candidate pending independent review",
-      "summary": "IDEA; written candidate pending independent review. Fast polynomial tempering with any prescribed finite initial moment list; proposed finite positive adjoint source for NSR3."
+      "status": "CHECKED finite-source subsolution",
+      "summary": "CHECKED finite-source subsolution. FST polynomial tempering allows every prescribed finite initial moment with L1 positive source; root reconstruction in TNR. Positive-time full-stable moments remain sub-sigma."
     },
     {
       "path": "research/2026-10-29-window/trace_nonlocal_tempering_bounded_potential.md",
@@ -330,5 +408,7 @@
       "status": "CHECKED actual-law diagnostic",
       "summary": "CHECKED actual-law diagnostic. Smooth compact initial densities for an additive bounded-jump stable law have either flux sign and arbitrarily large positive instantaneous cubic pressure flux with bounded entropy/source/moments. No time-integrated obstruction."
     }
-  ]
+  ],
+  "last_observed_utc": "2026-10-29T17:41:38Z",
+  "milestone": 3
 }

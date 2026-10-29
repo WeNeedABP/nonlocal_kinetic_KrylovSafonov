@@ -1,17 +1,17 @@
 # Current continuation index
 
-## 29 October 2026 active window — second milestone
+## 29 October 2026 active window — third milestone
 
-Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Unrestricted exact target unresolved. Use [current result map](research/2026-10-29-window/README.md) and [exact source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). The original-law contrast clock and actual scalar stable density countertest are now independently checked. Earlier root hashes and execution statements below are historical; their supporting sources remain preserved.
+Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Unrestricted exact target unresolved. Use [current result map](research/2026-10-29-window/README.md) and [exact source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). The original-law receiver-count trace, conservative source-age identities, one-anchor bounded-jump density diagnostics, and all-profile Cauchy coupling obstructions are independently checked within their stated scopes. Earlier root hashes and execution statements below are historical; supporting sources remain preserved.
 
 FILE: README.md
-SOURCE_HASH: f2eb56ec8ae493618eeadd3b4ec9798ced64b2d8
+SOURCE_HASH: 52419f708ffb10c71fe43693a89bb53ec2b491fe
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: checkpoint.md
-SOURCE_HASH: b98229cb5d9061021900295e2aa5b04187492380
+SOURCE_HASH: e404361cbd924e317406c0f2cd9221f2cead8b88
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
