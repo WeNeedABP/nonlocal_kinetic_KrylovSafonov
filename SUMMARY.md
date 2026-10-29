@@ -1,17 +1,17 @@
 # Current continuation index
 
-## 29 October 2026 active window — third milestone
+## 29 October 2026 active window — fourth milestone
 
-Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Unrestricted exact target unresolved. Use [current result map](research/2026-10-29-window/README.md) and [exact source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). The original-law receiver-count trace, conservative source-age identities, one-anchor bounded-jump density diagnostics, and all-profile Cauchy coupling obstructions are independently checked within their stated scopes. Earlier root hashes and execution statements below are historical; supporting sources remain preserved.
+Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use [current result map](research/2026-10-29-window/README.md) and [exact source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). OLU now recovers the spatial tag on the original laws and original ellipticity interval; FSR keeps an O(alpha) first-receiver source. NBM's earlier full-phase trace priority is explicitly reconciled. The original positive-age mixed upper estimate remains missing. Earlier root hashes and execution statements below are historical; supporting sources remain preserved.
 
 FILE: README.md
-SOURCE_HASH: 52419f708ffb10c71fe43693a89bb53ec2b491fe
+SOURCE_HASH: fa585fdb5380dc4e8a30647a51deef1270cff2e3
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: checkpoint.md
-SOURCE_HASH: e404361cbd924e317406c0f2cd9221f2cead8b88
+SOURCE_HASH: 65c4c54d315cff54aa13405814b671f4a9b9c8cb
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.

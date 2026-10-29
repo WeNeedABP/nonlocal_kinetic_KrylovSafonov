@@ -1,6 +1,6 @@
 {
   "initial_head": "abfed665e14f030cd60416619a33b5310ee7d4aa",
-  "last_verified_head_before_snapshot": "c4a00fd8eba48b43a779cf577dc6cb0a3c97b357",
+  "last_verified_head_before_snapshot": "cb7c9a6a65d2fc19dfa73a51e3f397b13732c54f",
   "start_utc": "2026-10-29T16:16:04Z",
   "fixed_deadline_utc": "2026-10-30T00:16:04Z",
   "status": "active",
@@ -8,9 +8,9 @@
   "files": [
     {
       "path": "research/2026-10-29-window/README.md",
-      "sha": "fe80e30f571be3a47414382d5b27e2c12c440870",
+      "sha": "f34bdcee70a478a78c5a9a370396d2fb9c48ba40",
       "status": "CURRENT navigation",
-      "summary": "CURRENT navigation. Third milestone result map; exact original-law trace/source-age progress, bounded-jump/anchor density diagnostics, and all-profile Cauchy obstructions."
+      "summary": "CURRENT navigation. Fourth milestone result map; original-law spatial-tag upgrade, first-receiver source and NBM priority reconciliation, plus prior checked results."
     },
     {
       "path": "research/2026-10-29-window/binary_actual_diagonal_ambiguity_divergence.md",
@@ -31,6 +31,12 @@
       "summary": "CHECKED auxiliary. CBR retains curvature and odd-difference dissipation; finite normalized current on the literal fresh-velocity source edge. Positive-age propagation missing. Root audit."
     },
     {
+      "path": "research/2026-10-29-window/binary_first_source_sharp_age_rate.md",
+      "sha": "6fb7eaad472123708ea8e09d8c73de2dd1147381",
+      "status": "CHECKED new FSR source interface",
+      "summary": "CHECKED new FSR source interface. Thin only marker, retain first receiver with positive tag masses, O(alpha) source energy and multiplicity one. NBM C/s trace gives log s interior current lower debt; upper estimate missing. Root audit."
+    },
+    {
       "path": "research/2026-10-29-window/binary_local_occupation_audit.md",
       "sha": "a4cb6124a056c8558ee3d8d3ec965c8462ee5b9e",
       "status": "CHECKED full independent reconstruction of LOP beta-integral solutions, normalization, low-diffusion matching, positivity, ground-state comparison and hyperplane source.",
@@ -49,10 +55,16 @@
       "summary": "CHECKED original-law necessary condition. OCC: mark-resolved uncertainty-normalized coefficient contrast must pay log(1/alpha) down to explicit h_alpha=exp(-L/alpha), on the original finite-alpha MRP law. Independent audit checks new calculations; upper budget unproved."
     },
     {
+      "path": "research/2026-10-29-window/binary_original_law_spatial_tag_upgrade.md",
+      "sha": "dff516979027fa63cb85d0d789f7e5fd17514f06",
+      "status": "CHECKED new OLU original-law reduction",
+      "summary": "CHECKED new OLU original-law reduction. Capped-count linear receiver estimate gives position-only fixed-s risk, original path/control spatial-tag limit, and common tagged forward coefficient with original lambda,Lambda. Root audit."
+    },
+    {
       "path": "research/2026-10-29-window/binary_original_receiver_count_trace.md",
       "sha": "6f4bb53e0c99b94fac3487e471218befbbbdd5ee",
-      "status": "CHECKED original-law progress",
-      "summary": "CHECKED original-law progress. ORT optional sampling of the unclipped martingale plus count entropy gives O(alpha L_alpha) receiver L1 error and affordable vanishing trace. Root audit; mixed reveal boundary remains."
+      "status": "CHECKED original receiver estimate",
+      "summary": "CHECKED original receiver estimate. ORT gives O(alpha L_alpha) receiver L1 error and position-only classification without channel removal. Its full-phase trace is weaker than older NBM; see scope reconciliation and stronger OLU."
     },
     {
       "path": "research/2026-10-29-window/binary_squared_ambiguity_current.md",
@@ -65,6 +77,12 @@
       "sha": "9364a7b5e11f41b95d1bc30a64473877790d5c96",
       "status": "IDEA; pending review",
       "summary": "IDEA; pending review. New research note; inspect its exact statement and review status before reuse."
+    },
+    {
+      "path": "research/2026-10-29-window/binary_trace_scope_reconciliation.md",
+      "sha": "72f8604f0bff25588f29049db7b597616e5021cd",
+      "status": "CHECKED research-state correction",
+      "summary": "CHECKED research-state correction. NBM already paid full-phase trace and microscopic current; ORT novelty is receiver/position-only work. OLU and FSR strengthen original-law interfaces. Frozen proof statements retained."
     },
     {
       "path": "research/2026-10-29-window/coupling_all_profile_cauchy_obstruction.md",
@@ -155,6 +173,12 @@
       "sha": "c383fc3e4cc808379198b3e4709172b8da8f2571",
       "status": "CHECKED stronger method obstruction",
       "summary": "CHECKED stronger method obstruction. URO handles any joint Levy coupling of two fixed unequal Cauchy rows; no universal smooth homogeneous difference-only log/power cost at high contrast. Root audit; common-operator methods remain open."
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_velocity_contact_abp_obstruction.md",
+      "sha": "851f90dde9e46e2445e625e5118e1fe98ebcd57b",
+      "status": "CHECKED method obstruction",
+      "summary": "CHECKED method obstruction. VCA smooth tent concentration pays full KABP velocity-contact gap yet projected Lp source vanishes for sigma<=1; threshold p<1/(sigma-1) above one. Full PDE fails away from contacts. Root audit."
     },
     {
       "path": "research/2026-10-29-window/coupling_warped_log_probe.py",
@@ -285,8 +309,8 @@
     {
       "path": "research/2026-10-29-window/root_curvature_and_receiver_count_audit.md",
       "sha": "dfe0000fe98885c0797abdfbc2c80e3301c647e2",
-      "status": "CHECKED independent scoped audit of complete CBR and ORT sources, including original-law optional sampling, count entropy, scale choice, and exact remaining ARE mixed boundary.",
-      "summary": "CHECKED independent scoped audit of complete CBR and ORT sources, including original-law optional sampling, count entropy, scale choice, and exact remaining ARE mixed boundary."
+      "status": "CHECKED independent CBR/ORT calculations",
+      "summary": "CHECKED independent CBR/ORT calculations. Its earlier novelty interpretation of full-phase trace is superseded by root_original_tag_and_first_source_audit; NBM already paid that trace. Frozen mathematical statements remain valid."
     },
     {
       "path": "research/2026-10-29-window/root_density_countertest_integration_audit.md",
@@ -307,10 +331,22 @@
       "summary": "CHECKED actual-law bridge. NSR2 bounded killing preserves exact Borel scalar coefficient and two-sided marginal comparability. NSR3 finite positive source permits relaxed scalar-class realization with lower domination. Independent binary audit and exact RXZ source check."
     },
     {
+      "path": "research/2026-10-29-window/root_original_tag_and_first_source_audit.md",
+      "sha": "0cd3015dd5d722ef678782951e6be0758ffca49e",
+      "status": "CHECKED independent OLU/FSR reconstruction and explicit correction of earlier ORT novelty interpretation; complete NBM source reread",
+      "summary": "CHECKED independent OLU/FSR reconstruction and explicit correction of earlier ORT novelty interpretation; complete NBM source reread. Original-law information limit and source scope retained."
+    },
+    {
       "path": "research/2026-10-29-window/root_truncated_realization_and_bcv_audit.md",
       "sha": "ce5448b519cc9b17cc6aa64e745ee5e0c72a84e7",
       "status": "CHECKED new TNR bridge, independently audited: operational time retains exact fixed jump cutoff, source realization, moments and dense mixture",
       "summary": "CHECKED new TNR bridge, independently audited: operational time retains exact fixed jump cutoff, source realization, moments and dense mixture. Contains root independent BCV/FST algebra audits."
+    },
+    {
+      "path": "research/2026-10-29-window/root_velocity_contact_abp_audit.md",
+      "sha": "c64482ea54ab0588d49d5449b4ee4df4dd6b4476",
+      "status": "CHECKED independent VCA reconstruction including every relevant upper contact, full nonlocal gap, norm scaling and noncontact PDE failure.",
+      "summary": "CHECKED independent VCA reconstruction including every relevant upper contact, full nonlocal gap, norm scaling and noncontact PDE failure."
     },
     {
       "path": "research/2026-10-29-window/trace_anchor_gliding_hump_density_countertest.md",
@@ -409,6 +445,6 @@
       "summary": "CHECKED actual-law diagnostic. Smooth compact initial densities for an additive bounded-jump stable law have either flux sign and arbitrarily large positive instantaneous cubic pressure flux with bounded entropy/source/moments. No time-integrated obstruction."
     }
   ],
-  "last_observed_utc": "2026-10-29T17:41:38Z",
-  "milestone": 3
+  "last_observed_utc": "2026-10-29T18:11:13Z",
+  "milestone": 4
 }

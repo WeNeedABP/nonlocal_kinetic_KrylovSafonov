@@ -1,10 +1,10 @@
 # Current-window source index
 
-Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Third milestone. Hashes identify actual Git blobs, not proof certificates.
+Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Fourth milestone. Hashes identify actual Git blobs, not proof certificates.
 
 FILE: research/2026-10-29-window/README.md
-SOURCE_HASH: fe80e30f571be3a47414382d5b27e2c12c440870
-SUMMARY: CURRENT navigation. Third milestone result map; exact original-law trace/source-age progress, bounded-jump/anchor density diagnostics, and all-profile Cauchy obstructions.
+SOURCE_HASH: f34bdcee70a478a78c5a9a370396d2fb9c48ba40
+SUMMARY: CURRENT navigation. Fourth milestone result map; original-law spatial-tag upgrade, first-receiver source and NBM priority reconciliation, plus prior checked results.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -26,6 +26,12 @@ SUMMARY: CHECKED auxiliary. CBR retains curvature and odd-difference dissipation
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/binary_first_source_sharp_age_rate.md
+SOURCE_HASH: 6fb7eaad472123708ea8e09d8c73de2dd1147381
+SUMMARY: CHECKED new FSR source interface. Thin only marker, retain first receiver with positive tag masses, O(alpha) source energy and multiplicity one. NBM C/s trace gives log s interior current lower debt; upper estimate missing. Root audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/binary_local_occupation_audit.md
 SOURCE_HASH: a4cb6124a056c8558ee3d8d3ec965c8462ee5b9e
 SUMMARY: CHECKED full independent reconstruction of LOP beta-integral solutions, normalization, low-diffusion matching, positivity, ground-state comparison and hyperplane source.
@@ -44,9 +50,15 @@ SUMMARY: CHECKED original-law necessary condition. OCC: mark-resolved uncertaint
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/binary_original_law_spatial_tag_upgrade.md
+SOURCE_HASH: dff516979027fa63cb85d0d789f7e5fd17514f06
+SUMMARY: CHECKED new OLU original-law reduction. Capped-count linear receiver estimate gives position-only fixed-s risk, original path/control spatial-tag limit, and common tagged forward coefficient with original lambda,Lambda. Root audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/binary_original_receiver_count_trace.md
 SOURCE_HASH: 6f4bb53e0c99b94fac3487e471218befbbbdd5ee
-SUMMARY: CHECKED original-law progress. ORT optional sampling of the unclipped martingale plus count entropy gives O(alpha L_alpha) receiver L1 error and affordable vanishing trace. Root audit; mixed reveal boundary remains.
+SUMMARY: CHECKED original receiver estimate. ORT gives O(alpha L_alpha) receiver L1 error and position-only classification without channel removal. Its full-phase trace is weaker than older NBM; see scope reconciliation and stronger OLU.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -59,6 +71,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/binary_sticky_source_interface_check.md
 SOURCE_HASH: 9364a7b5e11f41b95d1bc30a64473877790d5c96
 SUMMARY: IDEA; pending review. New research note; inspect its exact statement and review status before reuse.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_trace_scope_reconciliation.md
+SOURCE_HASH: 72f8604f0bff25588f29049db7b597616e5021cd
+SUMMARY: CHECKED research-state correction. NBM already paid full-phase trace and microscopic current; ORT novelty is receiver/position-only work. OLU and FSR strengthen original-law interfaces. Frozen proof statements retained.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -149,6 +167,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/coupling_universal_row_cauchy_obstruction.md
 SOURCE_HASH: c383fc3e4cc808379198b3e4709172b8da8f2571
 SUMMARY: CHECKED stronger method obstruction. URO handles any joint Levy coupling of two fixed unequal Cauchy rows; no universal smooth homogeneous difference-only log/power cost at high contrast. Root audit; common-operator methods remain open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_velocity_contact_abp_obstruction.md
+SOURCE_HASH: 851f90dde9e46e2445e625e5118e1fe98ebcd57b
+SUMMARY: CHECKED method obstruction. VCA smooth tent concentration pays full KABP velocity-contact gap yet projected Lp source vanishes for sigma<=1; threshold p<1/(sigma-1) above one. Full PDE fails away from contacts. Root audit.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -280,7 +304,7 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/root_curvature_and_receiver_count_audit.md
 SOURCE_HASH: dfe0000fe98885c0797abdfbc2c80e3301c647e2
-SUMMARY: CHECKED independent scoped audit of complete CBR and ORT sources, including original-law optional sampling, count entropy, scale choice, and exact remaining ARE mixed boundary.
+SUMMARY: CHECKED independent CBR/ORT calculations. Its earlier novelty interpretation of full-phase trace is superseded by root_original_tag_and_first_source_audit; NBM already paid that trace. Frozen mathematical statements remain valid.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -302,9 +326,21 @@ SUMMARY: CHECKED actual-law bridge. NSR2 bounded killing preserves exact Borel s
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/root_original_tag_and_first_source_audit.md
+SOURCE_HASH: 0cd3015dd5d722ef678782951e6be0758ffca49e
+SUMMARY: CHECKED independent OLU/FSR reconstruction and explicit correction of earlier ORT novelty interpretation; complete NBM source reread. Original-law information limit and source scope retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/root_truncated_realization_and_bcv_audit.md
 SOURCE_HASH: ce5448b519cc9b17cc6aa64e745ee5e0c72a84e7
 SUMMARY: CHECKED new TNR bridge, independently audited: operational time retains exact fixed jump cutoff, source realization, moments and dense mixture. Contains root independent BCV/FST algebra audits.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_velocity_contact_abp_audit.md
+SOURCE_HASH: c64482ea54ab0588d49d5449b4ee4df4dd6b4476
+SUMMARY: CHECKED independent VCA reconstruction including every relevant upper contact, full nonlocal gap, norm scaling and noncontact PDE failure.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
