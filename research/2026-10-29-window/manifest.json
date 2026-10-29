@@ -1,6 +1,6 @@
 {
   "initial_head": "abfed665e14f030cd60416619a33b5310ee7d4aa",
-  "last_verified_head_before_snapshot": "52946bbc1bb64031a30ebc61e48a2897176acaf3",
+  "last_verified_head_before_snapshot": "9fcf9d763d7992ddd5863033f02b775cd71ba454",
   "start_utc": "2026-10-29T16:16:04Z",
   "fixed_deadline_utc": "2026-10-30T00:16:04Z",
   "status": "active",
@@ -8,9 +8,9 @@
   "files": [
     {
       "path": "research/2026-10-29-window/README.md",
-      "sha": "9165d079fdaa463d9fdfe061daafd19301ca4878",
+      "sha": "9a2157b308f2b0b2727db8890c3cf829ef623c14",
       "status": "CURRENT navigation",
-      "summary": "CURRENT navigation. Sixth milestone: original first source, audited product clock obstruction, exact stable hitting, unique pure endpoint laws and scoped Fourier smoothing."
+      "summary": "CURRENT navigation. Seventh milestone: positive-weight obstruction, projected energy rigidity, all-decoder sparse-spectrum energy floor and pending factorized power occupation."
     },
     {
       "path": "research/2026-10-29-window/binary_actual_diagonal_ambiguity_divergence.md",
@@ -53,6 +53,12 @@
       "sha": "6fb7eaad472123708ea8e09d8c73de2dd1147381",
       "status": "CHECKED new FSR source interface",
       "summary": "CHECKED new FSR source interface. Thin only marker, retain first receiver with positive tag masses, O(alpha) source energy and multiplicity one. NBM C/s trace gives log s interior current lower debt; upper estimate missing. Root audit."
+    },
+    {
+      "path": "research/2026-10-29-window/binary_flat_colour_action_reduction.md",
+      "status": "CHECKED original-law reduction",
+      "summary": "CHECKED original-law reduction. FCR: fixed clipping pays every scalar action replacement on flat colours by O(alpha); exact convex level budgets retained. Transition-band linear action and any new-law source transfer remain unpaid; root audit.",
+      "sha": "3b373c391ae9df04b915687de6cb85dfba05c268"
     },
     {
       "path": "research/2026-10-29-window/binary_frequency_lyapunov_wiener_smoothing.md",
@@ -101,6 +107,12 @@
       "sha": "6f4bb53e0c99b94fac3487e471218befbbbdd5ee",
       "status": "CHECKED original receiver estimate",
       "summary": "CHECKED original receiver estimate. ORT gives O(alpha L_alpha) receiver L1 error and position-only classification without channel removal. Its full-phase trace is weaker than older NBM; see scope reconciliation and stronger OLU."
+    },
+    {
+      "path": "research/2026-10-29-window/binary_sparse_spectrum_occupation_audit.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. SSL: full reduced-hazard word estimate, balanced carries, arbitrary-anchor real Fourier envelope, GFD power bound and strong spatial L2/L1 passage.",
+      "sha": "bd0b9d5a24a25acfbef5687da80498fedf39fb6c"
     },
     {
       "path": "research/2026-10-29-window/binary_squared_ambiguity_current.md",
@@ -235,6 +247,12 @@
       "sha": "1e0d0db26b0437c11159aacac7f4cd3e9d769258"
     },
     {
+      "path": "research/2026-10-29-window/coupling_no_positive_weight_l2_origin_countertest.md",
+      "status": "CHECKED all-positive-weight obstruction",
+      "summary": "CHECKED all-positive-weight obstruction. NPW: enlarged NSH degree 2/3 and an L2 test with infinite post-hit path integral exclude EVERY positive terminal L2 weight. PCK covers every interior patch; smooth product start gives one patch. Root audit; no sharp tag.",
+      "sha": "059d21f924eb6f69f33bb2f227b85ab58be1cc36"
+    },
+    {
       "path": "research/2026-10-29-window/coupling_nonlocal_adjoint_non_l2_stationary_density.md",
       "sha": "292227a25792001eea041490b653049cc5182ca5",
       "status": "CHECKED nonlocal diagnostic",
@@ -263,6 +281,30 @@
       "sha": "4af8c18e370aa9efa79149d34116546cb4009f0b",
       "status": "CHECKED conditional d=1 rank criterion",
       "summary": "CHECKED conditional d=1 rank criterion. PCC: almost-sure finite self-density clock, or uniform pathwise Gaussian collision clocks, supplies a fixed positive-weight L2 occupation. Original-law jump noncoincidence excludes the spatial tag. First-product-source clock premise remains open."
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_positive_weight_lp_threshold.md",
+      "status": "CHECKED exponent corollary",
+      "summary": "CHECKED exponent corollary. LPT: no positive terminal Lr reweighting for r>(1+sigma)/(1+eta); fixed eta=2/3 gives threshold 3(1+sigma)/5. Endpoint and theta-uniform sigma not asserted; root audit.",
+      "sha": "5f9bb4e4d8facb3da687e9936daf8bea8a947452"
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_projected_density_energy_rigidity.md",
+      "status": "CHECKED projected-energy criterion",
+      "summary": "CHECKED projected-energy criterion. PER: full jump energy plus positive projected lower envelopes, spatial uniform integrability and two paid transpose tests force a classical family to a constant. Conditional velocity may be singular; root audit.",
+      "sha": "ac35e14f3ae4d9e43c8f68e9fc5bde2601fea36c"
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_recurrent_clock_energy_rigidity.md",
+      "status": "CHECKED energy criterion and application",
+      "summary": "CHECKED energy criterion and application. ECR: two transpose tests and an occupation lower bound force vanishing-energy classical fields to a constant. Exact NSA tests and recurrent-law application paid; root audit.",
+      "sha": "96209ddf247914ec5a1e87c4bf8e4f3d44154d0a"
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_small_energy_adjoint_anomaly.md",
+      "status": "CHECKED exact diagnostic",
+      "summary": "CHECKED exact diagnostic. SEA: scalar oscillations have vanishing full energy and fixed tested sources but a nonzero weak generator defect. Full source norm remains nonzero; adaptive v-only tests and spacetime cost explicit; root audit.",
+      "sha": "c25d677f7c590faa12a5b9ecc414ffd1de3b6a3d"
     },
     {
       "path": "research/2026-10-29-window/coupling_stationary_solution_scope_erratum.md",
@@ -403,6 +445,12 @@
       "summary": "CHECKED independent full ACO/URO reconstruction of potential, cusp, exact generator, all-joint marginal perturbation and projective max comparison. Scope retained."
     },
     {
+      "path": "research/2026-10-29-window/root_common_carrier_phase_gluing_audit.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. FGC/PTD: full-shell bounded-test comparison, common endpoint carriers, three-word phase bias, actual common-coefficient gluing and exact endpoint/occupation distinction.",
+      "sha": "d21013bd6602fd1fc6a9529f0a91820d221e9bf2"
+    },
+    {
       "path": "research/2026-10-29-window/root_compact_anchor_density_audit.md",
       "sha": "5dfc6e0d67d4bc79224181a0ab344fb3ae28cf23",
       "status": "CHECKED independent CPS/AGH reconstruction: outgoing layer, distributional source, initial product domination, conditional law, gliding-hump quantifiers, total-vs-tagged state averaging.",
@@ -431,6 +479,24 @@
       "sha": "ce5609c2ac39be94abb2a096d8d390242b02e9f9",
       "status": "CHECKED root integration review",
       "summary": "CHECKED root integration review. Reconstructs local finite-law bridge, nonlocal tempering and dense actual-law mixture; tracks separate NSA and NSR audits and excludes an unwarranted target-counterexample claim."
+    },
+    {
+      "path": "research/2026-10-29-window/root_euclidean_response_reset_energy_audit.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. ELR/ACE: real low-frequency response, entropy truncation, complete old-source recursion, actual spatial tails and independent receiver Bayes-energy floor; imported EAD chain retained.",
+      "sha": "9a3308a275ecf4130413d4f422f5965c3a249f8b"
+    },
+    {
+      "path": "research/2026-10-29-window/root_factorized_power_occupation.md",
+      "status": "AUTHOR CHECKED; independent audit pending",
+      "summary": "AUTHOR CHECKED; independent audit pending. PEA candidate: bounded Hilbert factorization yields actual phase L^(1+delta) without an initial moment; moments yield full spatial Lq. Min-weight power potential/rectangle absorption; unrestricted factor bound absent.",
+      "sha": "6b070a27abe74cc07f319026ce1036ddfd7f0b54"
+    },
+    {
+      "path": "research/2026-10-29-window/root_flat_colour_and_adjoint_anomaly_audit.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. FCR original martingale clipping, flat action and convex level budgets; SEA exact nondivergence defect and full-source distinction.",
+      "sha": "cf88833e85e6e48e5ed106a74594f4abe7da9ec5"
     },
     {
       "path": "research/2026-10-29-window/root_floquet_endpoint_and_row_class_audit.md",
@@ -481,6 +547,12 @@
       "summary": "CHECKED independent PCC reconstruction. Full RCD/RLD/PCC read and reconstruction of future fixed weights, original-law jump contradiction, self-density survival identity and exact Gaussian clock energy."
     },
     {
+      "path": "research/2026-10-29-window/root_positive_weight_obstruction_audit.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. NPW/LPT: general concave-power range, exact dual L2/Lr test, positive terminal weight contradiction and distinct smooth-start/every-patch quantifiers.",
+      "sha": "a042e326ad5baa2fdc385defe657be0cb11e1e04"
+    },
+    {
       "path": "research/2026-10-29-window/root_pressure_and_ballistic_risk_audit.md",
       "sha": "bacabb7110c1c5253c19c5929b8e5912c5dc235e",
       "status": "CHECKED independent MSP/BRP reconstruction",
@@ -493,10 +565,22 @@
       "sha": "d46f609cccc8f5a9d765dbf68a9d2db7ea0aa23b"
     },
     {
+      "path": "research/2026-10-29-window/root_projected_energy_rigidity_audit.md",
+      "status": "CHECKED independent audit",
+      "summary": "CHECKED independent audit. ECR/PER: full receiving energy, projected lower-envelope exhaustion, two-test H^-1 compactness, actual occupation transfer and exact NSA transpose tail.",
+      "sha": "1206105b69596ad4209c15d191be5af9bc61faf2"
+    },
+    {
       "path": "research/2026-10-29-window/root_single_focus_integrable_clock.md",
       "sha": "292d4759884dc2b8dfab00f51784d76e177d6ae7",
       "status": "CHECKED single-focus theorem",
       "summary": "CHECKED single-focus theorem. KPC integrable single-focus density and bounded clocks; independent coupling audit complete."
+    },
+    {
+      "path": "research/2026-10-29-window/root_sparse_spectrum_energy_integration_audit.md",
+      "status": "CHECKED independent integration audit",
+      "summary": "CHECKED independent integration audit. SSL/GCE: real sparse Fourier norm, imported GFD/PTC, actual full support/rank exclusion, positive spatial overlap and uniform finite-head original-energy floor.",
+      "sha": "7706aae5f8e6e4002c25c8a32bf2b9b96108a069"
     },
     {
       "path": "research/2026-10-29-window/root_stable_concentration_clock_countertest.md",
@@ -515,6 +599,12 @@
       "sha": "c64482ea54ab0588d49d5449b4ee4df4dd6b4476",
       "status": "CHECKED independent VCA reconstruction including every relevant upper contact, full nonlocal gap, norm scaling and noncontact PDE failure.",
       "summary": "CHECKED independent VCA reconstruction including every relevant upper contact, full nonlocal gap, norm scaling and noncontact PDE failure."
+    },
+    {
+      "path": "research/2026-10-29-window/trace_actual_phase_copy_energy_obstruction.md",
+      "status": "CHECKED actual-law all-decoder obstruction",
+      "summary": "CHECKED actual-law all-decoder obstruction. ACE: two anchors, phase-tag gluing and dense opposite focal carriers coexist with real spatial overlap under paid ELR gaps; one original annulus forces positive energy for every decoder. Corrected initial-law wording; root audit.",
+      "sha": "884f2dc41b136f3baef6179e12e8d6b933d66782"
     },
     {
       "path": "research/2026-10-29-window/trace_anchor_gliding_hump_density_countertest.md",
@@ -589,9 +679,15 @@
       "summary": "CHECKED CONDITIONAL. Critical high-r pressure plus actual pair curvature yields one local L2 spatial-density patch and RLD label exclusion in d=1. No logarithmic gain is needed via this bridge. Critical budget is unproved."
     },
     {
+      "path": "research/2026-10-29-window/trace_euclidean_lacunary_actual_response.md",
+      "status": "CHECKED Euclidean actual-law recursion",
+      "summary": "CHECKED Euclidean actual-law recursion. ELR extends TSR/LAR to real space and arbitrary positive-moment initial laws, paying low Fourier frequencies and actual probability tails. Adaptive old-head and source thresholds remain; root audit.",
+      "sha": "c7cb2d56595cebb6512c6ebaa792b043c3a2597b"
+    },
+    {
       "path": "research/2026-10-29-window/trace_fixed_gap_common_endpoint_carriers.md",
-      "status": "AUTHOR CHECKED actual-law extension",
-      "summary": "AUTHOR CHECKED actual-law extension. FGC fixed large scale ratio gives common endpoint null carrier from every earlier start by full-kernel Floquet comparison and martingale digits; independent review pending.",
+      "status": "CHECKED actual-law common-carrier theorem",
+      "summary": "CHECKED actual-law common-carrier theorem. FGC: one fixed sufficiently large geometric ratio and full-shell C2 test give common pure spatial null carriers at assigned times for every earlier start. Root audit; common carriers alone do not encode opposite tags.",
       "sha": "7b035ac8d2e782fd063bed02d6cd797f69751171"
     },
     {
@@ -599,6 +695,12 @@
       "status": "CHECKED endpoint construction",
       "summary": "CHECKED endpoint construction. FPD unique common-kernel product-start law has pure real spatial singularity at prescribed dense times and a residual set; no time-measure or occupation-tag claim.",
       "sha": "8350879cc0c1e6c8a60f0c1bdb0469baff87df56"
+    },
+    {
+      "path": "research/2026-10-29-window/trace_geometric_phase_copy_energy_obstruction.md",
+      "status": "CHECKED fixed-gap all-decoder obstruction",
+      "summary": "CHECKED fixed-gap all-decoder obstruction. GCE: SSL L2 occupation plus TFS/RLD forces real spatial overlap for fixed sufficiently large B; original annulus energy floor holds for every decoder and uniformly through large finite heads. Root integration audit.",
+      "sha": "1cbada6b7e7958b73e7112cc46fb11e2c9274d77"
     },
     {
       "path": "research/2026-10-29-window/trace_local_finite_law_non_l2.md",
@@ -649,6 +751,12 @@
       "sha": "26f0baa47e3f371b0808a1996816069b6e59013d"
     },
     {
+      "path": "research/2026-10-29-window/trace_phase_tag_dense_spatial_foci.md",
+      "status": "CHECKED actual-law phase construction",
+      "summary": "CHECKED actual-law phase construction. PTD: three-word bias gives opposite all-time phase carriers; one common Borel kernel carries both raw laws, even from one point, and opposite spatial carriers at prescribed dense foci. No occupation spatial tag; root audit.",
+      "sha": "704b0db4d7aa88587ca787530eeca2bac9567e0b"
+    },
+    {
       "path": "research/2026-10-29-window/trace_pressure_flux_sign_obstruction.md",
       "sha": "bd0902711a535feb4479ee14309272f6be00712c",
       "status": "CHECKED actual-law diagnostic",
@@ -659,8 +767,15 @@
       "status": "CHECKED conditional proper-class corollary",
       "summary": "CHECKED conditional proper-class corollary. ERH fixes square budget before the RSH gap length; pure endpoint singularity coexists with inherited classical Holder estimate; analytic dependencies retained.",
       "sha": "3dd65e9694757302373501fa3db49c0e64a420ad"
+    },
+    {
+      "path": "research/2026-10-29-window/trace_sparse_spatial_spectrum_l2_occupation.md",
+      "status": "CHECKED proper-class occupation theorem",
+      "summary": "CHECKED proper-class occupation theorem. SSL: all shifted frequency words and balanced carries give real spatial L2 occupation for sufficiently large fixed odd B, uniformly from any initial probability, plus strong finite-head convergence. Binary and root audits; PTC/GFD imported.",
+      "sha": "2ce2af72ccc25d52b785d25f0bb48de3905348af"
     }
   ],
   "last_observed_utc": "2026-10-29T19:54:19Z",
-  "milestone": 6
+  "milestone": 6,
+  "snapshot_clock_utc": "2026-10-29T20:43:03Z"
 }

@@ -1,10 +1,10 @@
 # Current-window source index
 
-Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Sixth milestone. Hashes identify actual Git blobs, not proof certificates.
+Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Seventh milestone. Hashes identify actual Git blobs, not proof certificates.
 
 FILE: research/2026-10-29-window/README.md
-SOURCE_HASH: 9165d079fdaa463d9fdfe061daafd19301ca4878
-SUMMARY: CURRENT navigation. Sixth milestone: original first source, audited product clock obstruction, exact stable hitting, unique pure endpoint laws and scoped Fourier smoothing.
+SOURCE_HASH: 9a2157b308f2b0b2727db8890c3cf829ef623c14
+SUMMARY: CURRENT navigation. Seventh milestone: positive-weight obstruction, projected energy rigidity, all-decoder sparse-spectrum energy floor and pending factorized power occupation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -47,6 +47,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/binary_first_source_sharp_age_rate.md
 SOURCE_HASH: 6fb7eaad472123708ea8e09d8c73de2dd1147381
 SUMMARY: CHECKED new FSR source interface. Thin only marker, retain first receiver with positive tag masses, O(alpha) source energy and multiplicity one. NBM C/s trace gives log s interior current lower debt; upper estimate missing. Root audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_flat_colour_action_reduction.md
+SOURCE_HASH: 3b373c391ae9df04b915687de6cb85dfba05c268
+SUMMARY: CHECKED original-law reduction. FCR: fixed clipping pays every scalar action replacement on flat colours by O(alpha); exact convex level budgets retained. Transition-band linear action and any new-law source transfer remain unpaid; root audit.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -95,6 +101,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/binary_original_receiver_count_trace.md
 SOURCE_HASH: 6f4bb53e0c99b94fac3487e471218befbbbdd5ee
 SUMMARY: CHECKED original receiver estimate. ORT gives O(alpha L_alpha) receiver L1 error and position-only classification without channel removal. Its full-phase trace is weaker than older NBM; see scope reconciliation and stronger OLU.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_sparse_spectrum_occupation_audit.md
+SOURCE_HASH: bd0b9d5a24a25acfbef5687da80498fedf39fb6c
+SUMMARY: CHECKED independent audit. SSL: full reduced-hazard word estimate, balanced carries, arbitrary-anchor real Fourier envelope, GFD power bound and strong spatial L2/L1 passage.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -230,6 +242,12 @@ SUMMARY: AUTHOR CHECKED local auxiliary. Local product-source clock construction
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/coupling_no_positive_weight_l2_origin_countertest.md
+SOURCE_HASH: 059d21f924eb6f69f33bb2f227b85ab58be1cc36
+SUMMARY: CHECKED all-positive-weight obstruction. NPW: enlarged NSH degree 2/3 and an L2 test with infinite post-hit path integral exclude EVERY positive terminal L2 weight. PCK covers every interior patch; smooth product start gives one patch. Root audit; no sharp tag.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/coupling_nonlocal_adjoint_non_l2_stationary_density.md
 SOURCE_HASH: 292227a25792001eea041490b653049cc5182ca5
 SUMMARY: CHECKED nonlocal diagnostic. Exact near-two stable stationary adjoint profile with matched tails and fixed scalar ellipticity; sigma-finite. Independent audit checks construction and origin/axis interfaces.
@@ -257,6 +275,30 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/coupling_pathwise_collision_clock_rank_criterion.md
 SOURCE_HASH: 4af8c18e370aa9efa79149d34116546cb4009f0b
 SUMMARY: CHECKED conditional d=1 rank criterion. PCC: almost-sure finite self-density clock, or uniform pathwise Gaussian collision clocks, supplies a fixed positive-weight L2 occupation. Original-law jump noncoincidence excludes the spatial tag. First-product-source clock premise remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_positive_weight_lp_threshold.md
+SOURCE_HASH: 5f9bb4e4d8facb3da687e9936daf8bea8a947452
+SUMMARY: CHECKED exponent corollary. LPT: no positive terminal Lr reweighting for r>(1+sigma)/(1+eta); fixed eta=2/3 gives threshold 3(1+sigma)/5. Endpoint and theta-uniform sigma not asserted; root audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_projected_density_energy_rigidity.md
+SOURCE_HASH: ac35e14f3ae4d9e43c8f68e9fc5bde2601fea36c
+SUMMARY: CHECKED projected-energy criterion. PER: full jump energy plus positive projected lower envelopes, spatial uniform integrability and two paid transpose tests force a classical family to a constant. Conditional velocity may be singular; root audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_recurrent_clock_energy_rigidity.md
+SOURCE_HASH: 96209ddf247914ec5a1e87c4bf8e4f3d44154d0a
+SUMMARY: CHECKED energy criterion and application. ECR: two transpose tests and an occupation lower bound force vanishing-energy classical fields to a constant. Exact NSA tests and recurrent-law application paid; root audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_small_energy_adjoint_anomaly.md
+SOURCE_HASH: c25d677f7c590faa12a5b9ecc414ffd1de3b6a3d
+SUMMARY: CHECKED exact diagnostic. SEA: scalar oscillations have vanishing full energy and fixed tested sources but a nonzero weak generator defect. Full source norm remains nonzero; adaptive v-only tests and spacetime cost explicit; root audit.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -398,6 +440,12 @@ SUMMARY: CHECKED independent full ACO/URO reconstruction of potential, cusp, exa
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/root_common_carrier_phase_gluing_audit.md
+SOURCE_HASH: d21013bd6602fd1fc6a9529f0a91820d221e9bf2
+SUMMARY: CHECKED independent audit. FGC/PTD: full-shell bounded-test comparison, common endpoint carriers, three-word phase bias, actual common-coefficient gluing and exact endpoint/occupation distinction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/root_compact_anchor_density_audit.md
 SOURCE_HASH: 5dfc6e0d67d4bc79224181a0ab344fb3ae28cf23
 SUMMARY: CHECKED independent CPS/AGH reconstruction: outgoing layer, distributional source, initial product domination, conditional law, gliding-hump quantifiers, total-vs-tagged state averaging.
@@ -425,6 +473,24 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/root_density_countertest_integration_audit.md
 SOURCE_HASH: ce5609c2ac39be94abb2a096d8d390242b02e9f9
 SUMMARY: CHECKED root integration review. Reconstructs local finite-law bridge, nonlocal tempering and dense actual-law mixture; tracks separate NSA and NSR audits and excludes an unwarranted target-counterexample claim.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_euclidean_response_reset_energy_audit.md
+SOURCE_HASH: 9a3308a275ecf4130413d4f422f5965c3a249f8b
+SUMMARY: CHECKED independent audit. ELR/ACE: real low-frequency response, entropy truncation, complete old-source recursion, actual spatial tails and independent receiver Bayes-energy floor; imported EAD chain retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_factorized_power_occupation.md
+SOURCE_HASH: 6b070a27abe74cc07f319026ce1036ddfd7f0b54
+SUMMARY: AUTHOR CHECKED; independent audit pending. PEA candidate: bounded Hilbert factorization yields actual phase L^(1+delta) without an initial moment; moments yield full spatial Lq. Min-weight power potential/rectangle absorption; unrestricted factor bound absent.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_flat_colour_and_adjoint_anomaly_audit.md
+SOURCE_HASH: cf88833e85e6e48e5ed106a74594f4abe7da9ec5
+SUMMARY: CHECKED independent audit. FCR original martingale clipping, flat action and convex level budgets; SEA exact nondivergence defect and full-source distinction.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -476,6 +542,12 @@ SUMMARY: CHECKED independent PCC reconstruction. Full RCD/RLD/PCC read and recon
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/root_positive_weight_obstruction_audit.md
+SOURCE_HASH: a042e326ad5baa2fdc385defe657be0cb11e1e04
+SUMMARY: CHECKED independent audit. NPW/LPT: general concave-power range, exact dual L2/Lr test, positive terminal weight contradiction and distinct smooth-start/every-patch quantifiers.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/root_pressure_and_ballistic_risk_audit.md
 SOURCE_HASH: bacabb7110c1c5253c19c5929b8e5912c5dc235e
 SUMMARY: CHECKED independent MSP/BRP reconstruction. Reconstructs moment tilt, binary/general perspective derivatives, stable-tail birth term, original stable maximal estimate, Bayes-risk continuity and rare-source normalization.
@@ -488,9 +560,21 @@ SUMMARY: CHECKED product-law obstruction. PCK fixed scalar stable kernel/product
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/root_projected_energy_rigidity_audit.md
+SOURCE_HASH: 1206105b69596ad4209c15d191be5af9bc61faf2
+SUMMARY: CHECKED independent audit. ECR/PER: full receiving energy, projected lower-envelope exhaustion, two-test H^-1 compactness, actual occupation transfer and exact NSA transpose tail.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/root_single_focus_integrable_clock.md
 SOURCE_HASH: 292d4759884dc2b8dfab00f51784d76e177d6ae7
 SUMMARY: CHECKED single-focus theorem. KPC integrable single-focus density and bounded clocks; independent coupling audit complete.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_sparse_spectrum_energy_integration_audit.md
+SOURCE_HASH: 7706aae5f8e6e4002c25c8a32bf2b9b96108a069
+SUMMARY: CHECKED independent integration audit. SSL/GCE: real sparse Fourier norm, imported GFD/PTC, actual full support/rank exclusion, positive spatial overlap and uniform finite-head original-energy floor.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -509,6 +593,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/root_velocity_contact_abp_audit.md
 SOURCE_HASH: c64482ea54ab0588d49d5449b4ee4df4dd6b4476
 SUMMARY: CHECKED independent VCA reconstruction including every relevant upper contact, full nonlocal gap, norm scaling and noncontact PDE failure.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_actual_phase_copy_energy_obstruction.md
+SOURCE_HASH: 884f2dc41b136f3baef6179e12e8d6b933d66782
+SUMMARY: CHECKED actual-law all-decoder obstruction. ACE: two anchors, phase-tag gluing and dense opposite focal carriers coexist with real spatial overlap under paid ELR gaps; one original annulus forces positive energy for every decoder. Corrected initial-law wording; root audit.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -584,15 +674,27 @@ SUMMARY: CHECKED CONDITIONAL. Critical high-r pressure plus actual pair curvatur
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/trace_euclidean_lacunary_actual_response.md
+SOURCE_HASH: c7cb2d56595cebb6512c6ebaa792b043c3a2597b
+SUMMARY: CHECKED Euclidean actual-law recursion. ELR extends TSR/LAR to real space and arbitrary positive-moment initial laws, paying low Fourier frequencies and actual probability tails. Adaptive old-head and source thresholds remain; root audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/trace_fixed_gap_common_endpoint_carriers.md
 SOURCE_HASH: 7b035ac8d2e782fd063bed02d6cd797f69751171
-SUMMARY: AUTHOR CHECKED actual-law extension. FGC fixed large scale ratio gives common endpoint null carrier from every earlier start by full-kernel Floquet comparison and martingale digits; independent review pending.
+SUMMARY: CHECKED actual-law common-carrier theorem. FGC: one fixed sufficiently large geometric ratio and full-shell C2 test give common pure spatial null carriers at assigned times for every earlier start. Root audit; common carriers alone do not encode opposite tags.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/trace_floquet_digits_pure_dense_endpoints.md
 SOURCE_HASH: 8350879cc0c1e6c8a60f0c1bdb0469baff87df56
 SUMMARY: CHECKED endpoint construction. FPD unique common-kernel product-start law has pure real spatial singularity at prescribed dense times and a residual set; no time-measure or occupation-tag claim.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_geometric_phase_copy_energy_obstruction.md
+SOURCE_HASH: 1cbada6b7e7958b73e7112cc46fb11e2c9274d77
+SUMMARY: CHECKED fixed-gap all-decoder obstruction. GCE: SSL L2 occupation plus TFS/RLD forces real spatial overlap for fixed sufficiently large B; original annulus energy floor holds for every decoder and uniformly through large finite heads. Root integration audit.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -644,6 +746,12 @@ SUMMARY: CHECKED endpoint construction. ODF all-order odd-frequency sign yields 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/trace_phase_tag_dense_spatial_foci.md
+SOURCE_HASH: 704b0db4d7aa88587ca787530eeca2bac9567e0b
+SUMMARY: CHECKED actual-law phase construction. PTD: three-word bias gives opposite all-time phase carriers; one common Borel kernel carries both raw laws, even from one point, and opposite spatial carriers at prescribed dense foci. No occupation spatial tag; root audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/trace_pressure_flux_sign_obstruction.md
 SOURCE_HASH: bd0902711a535feb4479ee14309272f6be00712c
 SUMMARY: CHECKED actual-law diagnostic. Smooth compact initial densities for an additive bounded-jump stable law have either flux sign and arbitrarily large positive instantaneous cubic pressure flux with bounded entropy/source/moments. No time-integrated obstruction.
@@ -653,6 +761,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/trace_pure_endpoints_inside_row_holder_class.md
 SOURCE_HASH: 3dd65e9694757302373501fa3db49c0e64a420ad
 SUMMARY: CHECKED conditional proper-class corollary. ERH fixes square budget before the RSH gap length; pure endpoint singularity coexists with inherited classical Holder estimate; analytic dependencies retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_sparse_spatial_spectrum_l2_occupation.md
+SOURCE_HASH: 2ce2af72ccc25d52b785d25f0bb48de3905348af
+SUMMARY: CHECKED proper-class occupation theorem. SSL: all shifted frequency words and balanced carries give real spatial L2 occupation for sufficiently large fixed odd B, uniformly from any initial probability, plus strong finite-head convergence. Binary and root audits; PTC/GFD imported.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 

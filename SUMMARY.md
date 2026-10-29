@@ -1,17 +1,17 @@
 # Current continuation index
 
-## 29 October 2026 active window — sixth milestone
+## 29 October 2026 active window — seventh milestone
 
-Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use [current result map](research/2026-10-29-window/README.md) and [exact source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). OLU/FSR retain the original spatial tag and O(alpha) first-source budgets. Audited NSH/OCE/EAR/PCK refute generic finite clocks even for an exact stable scalar law from a legitimate independent product receiver with AC occupation. FPD/CFU yield unique laws with purely singular dense endpoints; ERH places examples inside the saved row-window Holder class with its stated premises. MWP/FWL give reviewed Fourier-data regularity only. The remaining step must use the sharp field, source history and vanishing energy, or preserve opposite tags under one genuine kinetic construction. Earlier indexes below are historical and preserved.
+Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use the [current result map](research/2026-10-29-window/README.md) and [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). OLU/FSR retain the original sharp law and source budgets. FCR pays flat-colour action but leaves transition action. NPW rules out every positive terminal L2 reweighting even from a smooth product start; ECR/PER instead give a scoped energy-rigidity criterion. FGC/PTD give actual phase memory and dense spatial endpoint tags, while SSL/GCE prove real spatial L2 occupation and an all-decoder original-energy floor for sufficiently wide fixed geometric spectra. PEA is an author-checked factorized power-occupation candidate under independent audit. The full target remains open. Earlier indexes below are preserved.
 
 FILE: README.md
-SOURCE_HASH: 8b6db8c6f5d69df913fa472500a62cbee47e42a5
+SOURCE_HASH: 25d03af164202e47c3b28c278466d34020fecd2d
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: checkpoint.md
-SOURCE_HASH: a1e6338b552bd0a8bc47972c412ed22d8c25d436
+SOURCE_HASH: bd3626bbf4bada3b53f34561d181b9f157327e07
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
