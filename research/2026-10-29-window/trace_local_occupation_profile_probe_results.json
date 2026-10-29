@@ -1,0 +1,337 @@
+{
+  "scope": "exploratory local sigma=2 Bellman profile only",
+  "rows": [
+    {
+      "contrast": 1,
+      "L": 30.0,
+      "rtol": 1e-10,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": 2.0000000000109837,
+      "jump_difference": 1.0000000000109837,
+      "minimum_phi_sampled": 0.033330865111483685,
+      "switch_locations_sampled": [
+        -2.414999999999999,
+        -0.004999999999999005
+      ],
+      "steps": 1994,
+      "nfev": 16002,
+      "wall_seconds": 0.3563111919975199
+    },
+    {
+      "contrast": 1.2,
+      "L": 30.0,
+      "rtol": 1e-10,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": 1.771237564509274,
+      "jump_difference": 0.7712375645092739,
+      "minimum_phi_sampled": 0.033330865111483685,
+      "switch_locations_sampled": [
+        -2.259999999999998,
+        -0.004999999999999005
+      ],
+      "steps": 2034,
+      "nfev": 16385,
+      "wall_seconds": 0.343758256000001
+    },
+    {
+      "contrast": 1.5,
+      "L": 30.0,
+      "rtol": 1e-10,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": 1.5112305472359118,
+      "jump_difference": 0.5112305472359118,
+      "minimum_phi_sampled": 0.033330865111483685,
+      "switch_locations_sampled": [
+        -2.0799999999999983,
+        -0.004999999999999005
+      ],
+      "steps": 2061,
+      "nfev": 16550,
+      "wall_seconds": 0.4246085060003679
+    },
+    {
+      "contrast": 2,
+      "L": 30.0,
+      "rtol": 1e-10,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": 1.2025022235657334,
+      "jump_difference": 0.20250222356573344,
+      "minimum_phi_sampled": 0.033330865111483685,
+      "switch_locations_sampled": [
+        -1.875,
+        -0.004999999999999005
+      ],
+      "steps": 2098,
+      "nfev": 16842,
+      "wall_seconds": 0.3842084280004201
+    },
+    {
+      "contrast": 3,
+      "L": 30.0,
+      "rtol": 1e-10,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": 0.8048004088585069,
+      "jump_difference": -0.1951995911414931,
+      "minimum_phi_sampled": 0.026828668193208796,
+      "switch_locations_sampled": [
+        -1.620000000000001,
+        -0.004999999999999005
+      ],
+      "steps": 2151,
+      "nfev": 17226,
+      "wall_seconds": 0.41046110399838653
+    },
+    {
+      "contrast": 4,
+      "L": 30.0,
+      "rtol": 1e-10,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": 0.54043292591138,
+      "jump_difference": -0.45956707408861996,
+      "minimum_phi_sampled": 0.01801576576051481,
+      "switch_locations_sampled": [
+        -1.4600000000000009,
+        -0.004999999999999005
+      ],
+      "steps": 2201,
+      "nfev": 17565,
+      "wall_seconds": 0.40395476699995925
+    },
+    {
+      "contrast": 6,
+      "L": 30.0,
+      "rtol": 1e-10,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": 0.1809815612713066,
+      "jump_difference": -0.8190184387286934,
+      "minimum_phi_sampled": 0.006033165742700839,
+      "switch_locations_sampled": [
+        -1.259999999999998,
+        -0.004999999999999005
+      ],
+      "steps": 2272,
+      "nfev": 18013,
+      "wall_seconds": 0.4302769790010643
+    },
+    {
+      "contrast": 8,
+      "L": 30.0,
+      "rtol": 1e-10,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": -0.07301345968418133,
+      "jump_difference": -1.0730134596841814,
+      "minimum_phi_sampled": -0.018793889529328364,
+      "switch_locations_sampled": [
+        -4.25,
+        -1.134999999999998,
+        -0.004999999999999005
+      ],
+      "steps": 2381,
+      "nfev": 19236,
+      "wall_seconds": 0.48614194999754545
+    },
+    {
+      "contrast": 12,
+      "L": 30.0,
+      "rtol": 1e-10,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": -0.44801386218430717,
+      "jump_difference": -1.448013862184307,
+      "minimum_phi_sampled": -0.1340079737460175,
+      "switch_locations_sampled": [
+        -3.75,
+        -0.9800000000000004,
+        -0.004999999999999005
+      ],
+      "steps": 2307,
+      "nfev": 18976,
+      "wall_seconds": 0.4500756810011808
+    },
+    {
+      "contrast": 16,
+      "L": 30.0,
+      "rtol": 1e-10,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": -0.727513730037929,
+      "jump_difference": -1.7275137300379289,
+      "minimum_phi_sampled": -0.22970682445511698,
+      "switch_locations_sampled": [
+        -3.585000000000001,
+        -0.884999999999998,
+        -0.004999999999999005
+      ],
+      "steps": 2315,
+      "nfev": 19145,
+      "wall_seconds": 0.4203472799999872
+    },
+    {
+      "contrast": 32,
+      "L": 30.0,
+      "rtol": 1e-10,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": -1.470153736555435,
+      "jump_difference": -2.470153736555435,
+      "minimum_phi_sampled": -0.5060491818654032,
+      "switch_locations_sampled": [
+        -3.344999999999999,
+        -0.6899999999999977,
+        -0.004999999999999005
+      ],
+      "steps": 2292,
+      "nfev": 19060,
+      "wall_seconds": 0.4572121029996197
+    },
+    {
+      "contrast": 64,
+      "L": 30.0,
+      "rtol": 1e-10,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": -2.3519947302554747,
+      "jump_difference": -3.3519947302554747,
+      "minimum_phi_sampled": -0.8565944878354292,
+      "switch_locations_sampled": [
+        -3.1999999999999993,
+        -0.5399999999999991,
+        -0.004999999999999005
+      ],
+      "steps": 2267,
+      "nfev": 19068,
+      "wall_seconds": 0.48753085900170845
+    },
+    {
+      "contrast": 128,
+      "L": 30.0,
+      "rtol": 1e-10,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": -3.427876605883744,
+      "jump_difference": -4.427876605883744,
+      "minimum_phi_sampled": -1.2993016710298924,
+      "switch_locations_sampled": [
+        -3.1050000000000004,
+        -0.4250000000000007,
+        -0.004999999999999005
+      ],
+      "steps": 2265,
+      "nfev": 18931,
+      "wall_seconds": 0.42508642399843666
+    },
+    {
+      "contrast": 256,
+      "L": 30.0,
+      "rtol": 1e-10,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": -4.760311995322881,
+      "jump_difference": -5.760311995322881,
+      "minimum_phi_sampled": -1.8578708077714137,
+      "switch_locations_sampled": [
+        -3.035,
+        -0.33500000000000085,
+        -0.004999999999999005
+      ],
+      "steps": 2276,
+      "nfev": 19025,
+      "wall_seconds": 0.4782701399999496
+    },
+    {
+      "contrast": 1,
+      "L": 50,
+      "rtol": 2e-11,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": 2.0000000000001332,
+      "jump_difference": 1.0000000000001332,
+      "minimum_phi_sampled": 0.019999680025596725,
+      "switch_locations_sampled": [
+        -2.4166666666666643,
+        -0.00833333333333286
+      ],
+      "steps": 3290,
+      "nfev": 25839,
+      "wall_seconds": 0.6163130639979499
+    },
+    {
+      "contrast": 2,
+      "L": 50,
+      "rtol": 2e-11,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": 1.2025022235556124,
+      "jump_difference": 0.20250222355561243,
+      "minimum_phi_sampled": 0.019999680025596725,
+      "switch_locations_sampled": [
+        -1.875,
+        -0.00833333333333286
+      ],
+      "steps": 3448,
+      "nfev": 27028,
+      "wall_seconds": 0.6810907569997653
+    },
+    {
+      "contrast": 4,
+      "L": 50,
+      "rtol": 2e-11,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": 0.5404329259084847,
+      "jump_difference": -0.4595670740915153,
+      "minimum_phi_sampled": 0.010808831470542839,
+      "switch_locations_sampled": [
+        -1.4583333333333357,
+        -0.00833333333333286
+      ],
+      "steps": 3580,
+      "nfev": 27965,
+      "wall_seconds": 0.707173230999615
+    },
+    {
+      "contrast": 16,
+      "L": 50,
+      "rtol": 2e-11,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": -0.7275533571789499,
+      "jump_difference": -1.7275533571789499,
+      "minimum_phi_sampled": -0.2297057526970176,
+      "switch_locations_sampled": [
+        -3.5916666666666686,
+        -0.8833333333333329,
+        -0.00833333333333286
+      ],
+      "steps": 3771,
+      "nfev": 30413,
+      "wall_seconds": 0.8212302449974231
+    },
+    {
+      "contrast": 64,
+      "L": 50,
+      "rtol": 2e-11,
+      "success": true,
+      "message": "The solver successfully reached the end of the integration interval.",
+      "incoming": -2.352129245140457,
+      "jump_difference": -3.352129245140457,
+      "minimum_phi_sampled": -0.8565894434473303,
+      "switch_locations_sampled": [
+        -3.200000000000003,
+        -0.5416666666666643,
+        -0.00833333333333286
+      ],
+      "steps": 3684,
+      "nfev": 30313,
+      "wall_seconds": 0.7954185290000169
+    }
+  ]
+}

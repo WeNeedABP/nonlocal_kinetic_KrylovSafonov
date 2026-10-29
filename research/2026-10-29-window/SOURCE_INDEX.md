@@ -1,117 +1,327 @@
 # Current-window source index
 
-Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. The exact unrestricted target remains unresolved. Hashes are Git blob hashes of actual bytes, not proof certificates.
+Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Second milestone. Hashes identify actual Git blobs, not proof certificates.
 
 FILE: research/2026-10-29-window/README.md
-SOURCE_HASH: 40adc2dc741e0ef1faaaf3801784ec774585299f
-SUMMARY: CURRENT navigation. Concise current-window result map; proof scopes and remaining obligations. Use source notes and audits before relying on a claim.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+SOURCE_HASH: 17eeadd01cd0b747f0bcf490c871dd49232aa530
+SUMMARY: CURRENT navigation. Second milestone result map; distinguishes exact target, conditional positive routes, and actual-law density countertests.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/binary_actual_diagonal_ambiguity_divergence.md
 SOURCE_HASH: c7c5f2c1dcb6b3c06000d23d3b17043c039e50ac
-SUMMARY: IDEA; written candidate pending root review. Actual-law normalized ambiguity along the backward observation diagonal; proposed necessary divergence and quantitative logarithmic lower bound. Read complete source before reuse.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+SUMMARY: CHECKED actual-law auxiliary. NAD: immutable readable tag forces normalized ambiguity divergence along physical-age diagonals; quantitative averaged log-log lower bound. Root audit retains conservative-law and same-reference hypotheses. No contradiction yet.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_local_occupation_audit.md
+SOURCE_HASH: a4cb6124a056c8558ee3d8d3ec965c8462ee5b9e
+SUMMARY: CHECKED full independent reconstruction of LOP beta-integral solutions, normalization, low-diffusion matching, positivity, ground-state comparison and hyperplane source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_nonlocal_subsolution_realization_audit.md
+SOURCE_HASH: bdb10d869d380c1dd01df7823a84e4e4bb6e6570
+SUMMARY: CHECKED independent reconstruction of both NSR bridges, RXZ hypotheses, compensation, inverse survival, sheared mollifier, immigration and actual-law compactness.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_original_law_contrast_clock.md
+SOURCE_HASH: fb2e20dbd91e1c47bc583e757cc92b622ba3a33c
+SUMMARY: CHECKED original-law necessary condition. OCC: mark-resolved uncertainty-normalized coefficient contrast must pay log(1/alpha) down to explicit h_alpha=exp(-L/alpha), on the original finite-alpha MRP law. Independent audit checks new calculations; upper budget unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/binary_squared_ambiguity_current.md
 SOURCE_HASH: ec8c7d7969fa34837f96dcd64cad3fe875173d6e
 SUMMARY: CHECKED auxiliary. Full positive infinite-activity binary current <= C/h times squared posterior ambiguity, under stated same-reference score hypotheses. Root audit checks new analytic steps. No uniform macroscopic communication.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/binary_sticky_source_interface_check.md
 SOURCE_HASH: 9364a7b5e11f41b95d1bc30a64473877790d5c96
 SUMMARY: IDEA; pending review. New research note; inspect its exact statement and review status before reuse.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_audit_binary_contrast_clock.md
+SOURCE_HASH: 0b932278b476d0b2a986c1459f6ea9fd6bba73e7
+SUMMARY: CHECKED independent scoped review. OCC2–4 reconstructed; complete inherited MRP realization remains an explicit input.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_audit_trace_local_ground_state.md
+SOURCE_HASH: e4c3b3082a93056c82548104f75487ee1fc458a3
+SUMMARY: CHECKED scoped independent LOP review of ground-state comparison and interfaces; complete special-function matching is covered by separate binary audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_audit_trace_nonlocal_tempering.md
+SOURCE_HASH: dc9c5f6a7109bdecea3ec528bd24119934fe70f5
+SUMMARY: CHECKED independent reconstruction of NTP all-region commutator, finite mass, distributional passage and zero potential integral.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/coupling_boundary_bump_transport_obstruction.md
 SOURCE_HASH: ce35c49adfb9790688ae2d93159d724682f2f07c
 SUMMARY: IDEA; written candidate pending review. Quantitative obstruction to a specific narrowing angular bump near the glued endpoint. Does not exclude all profiles.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_cauchy_occupation_calibration.md
+SOURCE_HASH: 4f90e7a7df6c0e5748964a3059b2b2c14abc67af
+SUMMARY: IDEA; written diagnostic pending full independent audit. Exact free Cauchy occupation profile and nonzero-contrast extremal defect; does not rule out altered profiles.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/coupling_common_floor_shape_obstruction.md
 SOURCE_HASH: 7b4c6276766f779863c83dd7c58f631207d0cea1
 SUMMARY: IDEA; written candidate pending review. Extension of shape obstructions to arbitrary common-floor pairings while retaining the safe unmatched residual.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_dense_mixture_actual_law_integration.md
+SOURCE_HASH: d347f6551581988b49c34fd1df49052d7886c251
+SUMMARY: CHECKED actual full-stable density countertest. NSA+NTP+NSR2 plus forward-flux mixture gives one autonomous scalar actual law, finite small beta moment, and no spatial L2 patch on any nonempty open interval. Root integration audit. No tag, sharp field, bounded-jump or smooth/compact-start conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/coupling_fixed_shape_full_obstruction.md
 SOURCE_HASH: 9223a58ee2472fcbed2762dc04d492b334932300
 SUMMARY: CHECKED method obstruction. All fixed periodic C2 angular shapes have a finite safe-contrast ceiling even if their minimum is at the glued boundary. Not a PDE counterexample.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_local_adjoint_non_l2_stationary_density.md
+SOURCE_HASH: e0634a8be2224f59bc04179863bde509efe1697f
+SUMMARY: CHECKED local diagnostic. Explicit positive sigma-finite stationary adjoint density at sigma=2, degree gamma in (2,3); spatial non-L2 for gamma>=5/2. Separate profile audit; not a target counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_nonlocal_adjoint_non_l2_stationary_density.md
+SOURCE_HASH: 292227a25792001eea041490b653049cc5182ca5
+SUMMARY: CHECKED nonlocal diagnostic. Exact near-two stable stationary adjoint profile with matched tails and fixed scalar ellipticity; sigma-finite. Independent audit checks construction and origin/axis interfaces.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/coupling_normalized_shape_compactness_obstruction.md
 SOURCE_HASH: 14782ba1b105e72c61d614ca985b0be505bbbab6
 SUMMARY: CHECKED method obstruction. Successful high-safe-contrast profiles must have diverging oscillation and diverging second-derivative norm relative to oscillation. No rate or nonexistence for changing shapes is asserted.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_occupation_logarithmic_tail_matching.md
+SOURCE_HASH: 2e384cbd38b3b6081bb0e02bef3332874cb07918
+SUMMARY: IDEA; written asymptotic diagnostic pending full audit. Nonlocal degree-minus-one occupation profiles require logarithmic tail corrections; inspect exact premises.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/coupling_strict_log_direct_contact_bridge.md
 SOURCE_HASH: 49b7303f79564984f8c4d074bf2cfcc0ab49f9a8
 SUMMARY: CHECKED CONDITIONAL. Strict smooth safe log profile implies exact d=1 classical Holder by global power cost and instantaneous doubled contact. No singular-rate paired process is required; profile existence remains open.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_warped_log_probe.py
+SOURCE_HASH: fe180a9f2fe716a26d82d744230de2163c9f290f
+SUMMARY: EXPLORATORY computation/source artifact. Retained exact output; numerical values are not all-ratio certificates or proofs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/coupling_warped_log_probe_report.md
 SOURCE_HASH: fd97706cf96863561851adf1c6d1cb0debeacb31
 SUMMARY: IDEA; pending review. New research note; inspect its exact statement and review status before reuse.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_warped_log_s1_c101_w1.jsonl
+SOURCE_HASH: 090e4158a4f626761331012ab1df8b581dfd9865
+SUMMARY: EXPLORATORY computation/source artifact. Retained exact output; numerical values are not all-ratio certificates or proofs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_warped_log_s1_c101_w1.last.json
+SOURCE_HASH: e8f1ffe682579162a69f545af8bc038af6a41375
+SUMMARY: EXPLORATORY computation/source artifact. Retained exact output; numerical values are not all-ratio certificates or proofs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_warped_log_s1_c2_w01.jsonl
+SOURCE_HASH: 52a795cd5262247cf26b8e9f5e3bb06a54b32384
+SUMMARY: EXPLORATORY computation/source artifact. Retained exact output; numerical values are not all-ratio certificates or proofs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_warped_log_s1_c2_w01.last.json
+SOURCE_HASH: c0a3240c078578aa5517b3f42ae2239615bb5ec5
+SUMMARY: EXPLORATORY computation/source artifact. Retained exact output; numerical values are not all-ratio certificates or proofs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_warped_log_s1_c2_w1.jsonl
+SOURCE_HASH: 0e4d146eec1e7d059ef8ffc282b6c4c701fc3dc8
+SUMMARY: EXPLORATORY computation/source artifact. Retained exact output; numerical values are not all-ratio certificates or proofs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_warped_log_s1_c2_w1.last.json
+SOURCE_HASH: 499f56ce6f17a45ca52fb0aa06d1afd7ec58c176
+SUMMARY: EXPLORATORY computation/source artifact. Retained exact output; numerical values are not all-ratio certificates or proofs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_warped_log_s1_c2_w10.jsonl
+SOURCE_HASH: 172d308baa205847b09fd9090288b524c2054f6f
+SUMMARY: EXPLORATORY computation/source artifact. Retained exact output; numerical values are not all-ratio certificates or proofs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_warped_log_s1_c2_w10.last.json
+SOURCE_HASH: 5d728afc25f8f6fd378006b2b5e7d091ace307d7
+SUMMARY: EXPLORATORY computation/source artifact. Retained exact output; numerical values are not all-ratio certificates or proofs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_warped_log_s1_c2_w1_homotopy.jsonl
+SOURCE_HASH: fb480205633e05c987a18cc9b45186de522a617e
+SUMMARY: EXPLORATORY computation/source artifact. Retained exact output; numerical values are not all-ratio certificates or proofs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_warped_log_s1_c2_w1_homotopy.last.json
+SOURCE_HASH: 3e8d746c65ef494f98affd106b9b52b771a47045
+SUMMARY: EXPLORATORY computation/source artifact. Retained exact output; numerical values are not all-ratio certificates or proofs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/initial_README.md
+SOURCE_HASH: b97151e3f1a95592cfb1fe8b219a5f4ed81e2395
+SUMMARY: HISTORICAL exact archive. Original overview at initial main; preserved by its exact existing blob.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/initial_checkpoint.md
 SOURCE_HASH: 4ca99ceb7ce32bc9121a97d4190853e6f38f5677
 SUMMARY: HISTORICAL exact archive. Byte-identical consolidated checkpoint at initial main abfed665e14f030cd60416619a33b5310ee7d4aa; older active/deadline statements are historical.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_actual_diagonal_ambiguity_audit.md
+SOURCE_HASH: 166a92ad2c59b06820d80675e62483753925d60f
+SUMMARY: CHECKED independent scoped review. Root reconstructs NAD directed measure identity, moving trace, noise comparison and logarithmic integration against SFC/SAC.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/root_binary_and_log_trace_audit.md
 SOURCE_HASH: 87d46247ea4c5ae7d218d219623547eebeb13b53
 SUMMARY: CHECKED scoped review. Root reconstructs SAC and TLP new analytic lemmas. Inherited current/score/pair-curvature and final trace interfaces remain explicit input scopes.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/root_coupling_first_audit.md
 SOURCE_HASH: 428ef104ffb7850c00c7a9eedf3cf91afb2ce03f
 SUMMARY: CHECKED scoped review. Root reconstructs FSO/NCO and SDC against full SLP/PCS/PPB/GMO and DCB1–6. Does not verify a new profile or the inherited SCI construction afresh.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/root_critical_density_and_flux_audit.md
 SOURCE_HASH: edb34ffe5d169390c33527dd0db0896ff4f29f48
 SUMMARY: CHECKED scoped review. Root reconstructs TCL interpolation and local density passage, reads RLD, checks bounded-jump use, and verifies TFS actual flux example.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_density_countertest_integration_audit.md
+SOURCE_HASH: ce5609c2ac39be94abb2a096d8d390242b02e9f9
+SUMMARY: CHECKED root integration review. Reconstructs local finite-law bridge, nonlocal tempering and dense actual-law mixture; tracks separate NSA and NSR audits and excludes an unwarranted target-counterexample claim.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/root_matrix_pressure_entropy.md
 SOURCE_HASH: 2cfd792ddee298a6fb368978e95f2f5f427ad6a4
 SUMMARY: CHECKED auxiliary identities / CONDITIONAL density. All-dimensional compression-free determinant entropy, exact Gaussian dissipation, and critical determinant interpolation. Separate audit checks algebra; negative determinant budget and boundaries remain open.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_nonlocal_subsolution_realization.md
+SOURCE_HASH: e0d60aaaa37b3b0b3fa403748f12b392847bdce1
+SUMMARY: CHECKED actual-law bridge. NSR2 bounded killing preserves exact Borel scalar coefficient and two-sided marginal comparability. NSR3 finite positive source permits relaxed scalar-class realization with lower domination. Independent binary audit and exact RXZ source check.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_audit_local_adjoint_density.md
+SOURCE_HASH: ce0b7881ec9e82a895fc10fd78bd38db58f94e26
+SUMMARY: CHECKED independent reconstruction of ASN explicit local profile, positivity, matching, degree and distributional defects.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_audit_nonlocal_adjoint_density.md
+SOURCE_HASH: 50f9df55421dd4937b3281e43ba6f1c12ffe999f
+SUMMARY: CHECKED independent reconstruction of NSA exact stable perturbation, positivity, weighted tails and distributional interfaces.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_bounded_jump_compact_velocity_subsolution.md
+SOURCE_HASH: 158b90a4783de17b9d10f801ac1dba5c5b9060b7
+SUMMARY: IDEA; written candidate pending independent review and fixed-truncation NSR extension. Compact-velocity finite-source subsolution for jumps truncated at four; no actual bounded-jump conclusion indexed yet.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/trace_critical_log_pressure_criterion.md
 SOURCE_HASH: 524864f1ebccfc697a628920a798ce8568c46ca6
 SUMMARY: CHECKED CONDITIONAL. Critical high-r logarithmic pressure dissipation gives actual-product-space L log^(1/5)L rank-derivative UI. The initial entropy/cubic-flux source budget is unproved.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/trace_critical_pressure_l2_label_exclusion.md
 SOURCE_HASH: a4c810e084121bc9677b2090b217d15a1cdb2232
 SUMMARY: CHECKED CONDITIONAL. Critical high-r pressure plus actual pair curvature yields one local L2 spatial-density patch and RLD label exclusion in d=1. No logarithmic gain is needed via this bridge. Critical budget is unproved.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_local_finite_law_non_l2.md
+SOURCE_HASH: 9bdcd7d0cc39f3bafc6eaaee75bfe98dd960aa84
+SUMMARY: CHECKED local actual-law diagnostic. Polynomial tempering plus exact primary bounded-potential superposition gives a driftless finite law with any prescribed finite moment list and no spatial L2 patch after dense mixing. Root integration audit; sigma=2 only.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_local_occupation_potential_obstruction.md
+SOURCE_HASH: cea8adbf9181af8bf62ef55ab8eefe55a5bf572e
+SUMMARY: CHECKED local method obstruction. At some finite sigma=2 contrast no nonnegative stationary degree-minus-one potential in the stated finite-tail class can dominate spatial delta occupation. Independent full binary audit. No sigma<2 or actual-law conclusion from this note alone.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_local_occupation_profile_probe.py
+SOURCE_HASH: ca7bfbbc739dfa92c3bca849251db91d1b1cad11
+SUMMARY: EXPLORATORY computation/source artifact. Retained exact output; numerical values are not all-ratio certificates or proofs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_local_occupation_profile_probe_results.json
+SOURCE_HASH: 0d9b428b5e2254abba80b91907d339dd4c53df5d
+SUMMARY: EXPLORATORY computation/source artifact. Retained exact output; numerical values are not all-ratio certificates or proofs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/trace_matrix_pressure_independent_audit.md
 SOURCE_HASH: f8a08cda6e0d4250699a7278e04f2355d44beaef
 SUMMARY: CHECKED separate review. receiver_trace reconstructs MPE moment equations, noncommuting heat traces, source AGM and interpolation. Serre source theorem and negative budget remain scoped inputs.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_nonlocal_finite_source_tempering.md
+SOURCE_HASH: 5467103a2bc346823b2f575a3c63c6cad3cccdfe
+SUMMARY: IDEA; written candidate pending independent review. Fast polynomial tempering with any prescribed finite initial moment list; proposed finite positive adjoint source for NSR3.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_nonlocal_tempering_bounded_potential.md
+SOURCE_HASH: d1211bfccf13ce382aa6177521c0f0328aa5de91
+SUMMARY: CHECKED auxiliary. NTP nonradial finite weight preserves singularity with a bounded two-sided potential and exact mass balance; sigma>1 and 2<gamma<1+sigma. Independent coupling and root audits.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/trace_pressure_flux_sign_obstruction.md
 SOURCE_HASH: bd0902711a535feb4479ee14309272f6be00712c
 SUMMARY: CHECKED actual-law diagnostic. Smooth compact initial densities for an additive bounded-jump stable law have either flux sign and arbitrarily large positive instantaneous cubic pressure flux with bounded entropy/source/moments. No time-integrated obstruction.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and dependencies in source; no unrestricted target closure.
-READ_NEXT: Complete source statement and proof, followed by its scoped audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.

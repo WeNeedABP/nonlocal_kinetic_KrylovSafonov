@@ -1,31 +1,31 @@
 # Current continuation index
 
-## 29 October 2026 active window
+## 29 October 2026 active window — second milestone
 
-New fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Main is active; unrestricted exact target unresolved. Use [current result map](research/2026-10-29-window/README.md) and [exact current source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). Prior execution/status statements and old root-document hashes below are historical; their supporting sources remain preserved.
+Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Unrestricted exact target unresolved. Use [current result map](research/2026-10-29-window/README.md) and [exact source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). The original-law contrast clock and actual scalar stable density countertest are now independently checked. Earlier root hashes and execution statements below are historical; their supporting sources remain preserved.
 
 FILE: README.md
-SOURCE_HASH: 021532de34b6e0f82cb6b51acbe272bdcd239b05
-SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; read exact scopes before relying on summaries.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; current-window index records new proofs, conditions, candidates and audits.
+SOURCE_HASH: f2eb56ec8ae493618eeadd3b4ec9798ced64b2d8
+SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: checkpoint.md
-SOURCE_HASH: f258bbbbd0d663af92f6bb11870233e17a0ef9af
-SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; read exact scopes before relying on summaries.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; current-window index records new proofs, conditions, candidates and audits.
+SOURCE_HASH: b98229cb5d9061021900295e2aa5b04187492380
+SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: execution_window_20261029_8h.md
 SOURCE_HASH: 0e3cac3c372af54b393f14780eabd8c9048191e8
-SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; read exact scopes before relying on summaries.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; current-window index records new proofs, conditions, candidates and audits.
+SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: mathematical_research_goal.md
 SOURCE_HASH: 64805277286a091ae28f0cbea6b485e5fb8ce8d3
-SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; read exact scopes before relying on summaries.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; current-window index records new proofs, conditions, candidates and audits.
+SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 ---
