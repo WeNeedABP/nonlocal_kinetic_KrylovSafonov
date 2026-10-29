@@ -1,17 +1,17 @@
 # Current continuation index
 
-## 29 October 2026 active window — seventh milestone
+## 29 October 2026 active window — eighth milestone
 
-Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use the [current result map](research/2026-10-29-window/README.md) and [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). OLU/FSR retain the original sharp law and source budgets. FCR pays flat-colour action but leaves transition action. NPW rules out every positive terminal L2 reweighting even from a smooth product start; ECR/PER instead give a scoped energy-rigidity criterion. FGC/PTD give actual phase memory and dense spatial endpoint tags, while SSL/GCE prove real spatial L2 occupation and an all-decoder original-energy floor for sufficiently wide fixed geometric spectra. PEA is an author-checked factorized power-occupation candidate under independent audit. The full target remains open. Earlier indexes below are preserved.
+Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use the [current result map](research/2026-10-29-window/README.md) and [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). New BCS/SCH prove a scaling-closed d=1 classical Holder proper class with arbitrary radial activity but a supplied bounded-copy global Fourier extension; analytic, original-classical and conditional-communication audits are complete. PEA's bounded-factor power-occupation theorem has passed full independent review. SCE preserves the original full generator and exact first product birth with a positive receiving sink of mass O(alpha). CCD shows low powers and controlled current sources alone do not remove a singular focusing defect; its diagnostic is not stable. OLU/FSR, NPW, ECR/PER and the actual phase/endpoint construction retain their earlier scopes. The full target remains open. Earlier indexes below are preserved.
 
 FILE: README.md
-SOURCE_HASH: 25d03af164202e47c3b28c278466d34020fecd2d
+SOURCE_HASH: a0675ed46451fee07afdabf04ed5c33348d22175
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: checkpoint.md
-SOURCE_HASH: bd3626bbf4bada3b53f34561d181b9f157327e07
+SOURCE_HASH: 52e6096bcb9c7fc77ce17cbe08bb92de4b788d6c
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.

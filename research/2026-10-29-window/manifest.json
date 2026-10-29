@@ -1,6 +1,6 @@
 {
   "initial_head": "abfed665e14f030cd60416619a33b5310ee7d4aa",
-  "last_verified_head_before_snapshot": "9fcf9d763d7992ddd5863033f02b775cd71ba454",
+  "last_verified_head_before_snapshot": "d82eafa65ce8b55a4e078790994b53e20345f336",
   "start_utc": "2026-10-29T16:16:04Z",
   "fixed_deadline_utc": "2026-10-30T00:16:04Z",
   "status": "active",
@@ -8,9 +8,9 @@
   "files": [
     {
       "path": "research/2026-10-29-window/README.md",
-      "sha": "9a2157b308f2b0b2727db8890c3cf829ef623c14",
       "status": "CURRENT navigation",
-      "summary": "CURRENT navigation. Seventh milestone: positive-weight obstruction, projected energy rigidity, all-decoder sparse-spectrum energy floor and pending factorized power occupation."
+      "summary": "CURRENT navigation. Eighth milestone: new scaling-closed sparse-spectrum Holder theorem, independently audited power occupation, exact stopped product source, and singular cross-current defect obligation.",
+      "sha": "31f5028b8f99efa30b3aff7b332d4c7e5f393a60"
     },
     {
       "path": "research/2026-10-29-window/binary_actual_diagonal_ambiguity_divergence.md",
@@ -109,6 +109,12 @@
       "summary": "CHECKED original receiver estimate. ORT gives O(alpha L_alpha) receiver L1 error and position-only classification without channel removal. Its full-phase trace is weaker than older NBM; see scope reconciliation and stronger OLU."
     },
     {
+      "path": "research/2026-10-29-window/binary_sparse_holder_realization_audit.md",
+      "status": "CHECKED independent classical-interface audit",
+      "summary": "CHECKED independent classical-interface audit. Original SCH coefficients, full receiving tails, mark-only cutoff, phase-density null-set payment, actual overshoots/UI, fixed-alpha then outer OLU limits; no gap with BCS/communication inputs.",
+      "sha": "d9125a09b74b8338531952ed0978aafaba0ffe2d"
+    },
+    {
       "path": "research/2026-10-29-window/binary_sparse_spectrum_occupation_audit.md",
       "status": "CHECKED independent audit",
       "summary": "CHECKED independent audit. SSL: full reduced-hazard word estimate, balanced carries, arbitrary-anchor real Fourier envelope, GFD power bound and strong spatial L2/L1 passage.",
@@ -127,6 +133,12 @@
       "summary": "IDEA; pending review. New research note; inspect its exact statement and review status before reuse."
     },
     {
+      "path": "research/2026-10-29-window/binary_stopped_colour_exit_source.md",
+      "status": "CHECKED original-law stopped-source reduction",
+      "summary": "CHECKED original-law stopped-source reduction. SCE: Doob whole-path colour rarity; full even generator plus nonnegative receiving exit sink O(alpha); exact first product birth preserved by immediate bad-history killing. Scalar forward transfer remains unpaid.",
+      "sha": "e9b923aa19168b9b90de3d737e653581903b7848"
+    },
+    {
       "path": "research/2026-10-29-window/binary_trace_scope_reconciliation.md",
       "sha": "72f8604f0bff25588f29049db7b597616e5021cd",
       "status": "CHECKED research-state correction",
@@ -143,6 +155,12 @@
       "sha": "0b932278b476d0b2a986c1459f6ea9fd6bba73e7",
       "status": "CHECKED independent scoped review",
       "summary": "CHECKED independent scoped review. OCC2\u20134 reconstructed; complete inherited MRP realization remains an explicit input."
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_audit_factorized_power_occupation.md",
+      "status": "CHECKED independent full audit",
+      "summary": "CHECKED independent full audit. PAP reconstructs PEA Hessian, min-weight small leg, delta absorption, Bochner kernel bound, no-moment weak chain rules, traces and Hilbert passage; no gap in stated scope.",
+      "sha": "4008fd383d09be5fe7eb1c1e0b1fe9f29bb7a79f"
     },
     {
       "path": "research/2026-10-29-window/coupling_audit_near_two_superharmonic_hitting.md",
@@ -203,6 +221,12 @@
       "sha": "7b4c6276766f779863c83dd7c58f631207d0cea1",
       "status": "IDEA; written candidate pending review",
       "summary": "IDEA; written candidate pending review. Extension of shape obstructions to arbitrary common-floor pairings while retaining the safe unmatched residual."
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_cross_current_integrability_and_defect.md",
+      "status": "CHECKED current bound and nonstable diagnostic",
+      "summary": "CHECKED current bound and nonstable diagnostic. CCD: full-stable compact-weight MI gives separated-strip crossproduct bound; explicit bounded-acceleration phase-power focus retains a singular cross-CDF defect. Not an actual stable/source counterexample; root audit.",
+      "sha": "42f17fa58d28f910787dd53f6095a645b3133dbe"
     },
     {
       "path": "research/2026-10-29-window/coupling_dense_mixture_actual_law_integration.md",
@@ -433,6 +457,12 @@
       "summary": "CHECKED scoped review. Root reconstructs SAC and TLP new analytic lemmas. Inherited current/score/pair-curvature and final trace interfaces remain explicit input scopes."
     },
     {
+      "path": "research/2026-10-29-window/root_bounded_copy_spectrum_audit.md",
+      "status": "CHECKED independent analytic audit",
+      "summary": "CHECKED independent analytic audit. BCA reconstructs corrected BCS actual realization, full complex Fourier words, dilation normalization, digit counting and uniform real tails. No unrestricted conclusion.",
+      "sha": "ccc89d14cc8716f0b19aa7a1868821e4ca79b5ec"
+    },
+    {
       "path": "research/2026-10-29-window/root_campbell_age_balance_audit.md",
       "sha": "dde3b3d768deea24911408a0e85430c89e5b313e",
       "status": "CHECKED independent reconstruction of CAR same-law cohorts, tag/energy inheritance, all two-age boundaries, and finite-alpha classifier transfer",
@@ -469,6 +499,12 @@
       "summary": "CHECKED scoped review. Root reconstructs TCL interpolation and local density passage, reads RLD, checks bounded-jump use, and verifies TFS actual flux example."
     },
     {
+      "path": "research/2026-10-29-window/root_cross_current_defect_audit.md",
+      "status": "CHECKED independent diagnostic audit",
+      "summary": "CHECKED independent diagnostic audit. Reconstructs MI compact-weight extension, exact focusing Jacobian, phase/spatial exponents and nonzero mollified cross-current defect; all missing stable/PTC/source premises retained.",
+      "sha": "8a5f026100c5ad3645eab13be0f74c1d4e9f93e6"
+    },
+    {
       "path": "research/2026-10-29-window/root_curvature_and_receiver_count_audit.md",
       "sha": "dfe0000fe98885c0797abdfbc2c80e3301c647e2",
       "status": "CHECKED independent CBR/ORT calculations",
@@ -488,8 +524,8 @@
     },
     {
       "path": "research/2026-10-29-window/root_factorized_power_occupation.md",
-      "status": "AUTHOR CHECKED; independent audit pending",
-      "summary": "AUTHOR CHECKED; independent audit pending. PEA candidate: bounded Hilbert factorization yields actual phase L^(1+delta) without an initial moment; moments yield full spatial Lq. Min-weight power potential/rectangle absorption; unrestricted factor bound absent.",
+      "status": "CHECKED proper-class power occupation theorem",
+      "summary": "CHECKED proper-class power occupation theorem. PEA: phase L^(1+delta) for actual bounded Hilbert factorization, with no initial moment/density; explicit spatial Lq with a beta moment. Full independent PAP audit; no arbitrary-kernel factor bound.",
       "sha": "6b070a27abe74cc07f319026ce1036ddfd7f0b54"
     },
     {
@@ -503,6 +539,12 @@
       "status": "CHECKED independent audit",
       "summary": "CHECKED independent audit. FPD torus/Doeblin, actual conditional digits, null carriers and residual times; ERH quantifiers checked conditional on saved RSH analytic premises.",
       "sha": "79319114003d3f09a26744179fc19324324907f2"
+    },
+    {
+      "path": "research/2026-10-29-window/root_geometric_source_scope_reconciliation.md",
+      "status": "CHECKED source-scope reconciliation",
+      "summary": "CHECKED source-scope reconciliation. Existing PSH hyperplane theorem and RCO/PC gaps reread; new Carnot A-free source is local finite-vector theory and does not automatically close the nonlocal target.",
+      "sha": "d75a86405d462fb121953469aaf43a8cb31c1937"
     },
     {
       "path": "research/2026-10-29-window/root_matrix_pressure_entropy.md",
@@ -577,6 +619,12 @@
       "summary": "CHECKED single-focus theorem. KPC integrable single-focus density and bounded clocks; independent coupling audit complete."
     },
     {
+      "path": "research/2026-10-29-window/root_sparse_holder_communication_audit.md",
+      "status": "CHECKED independent closure audit",
+      "summary": "CHECKED independent closure audit. SHC proves uniform conditional spatial L2 closure and buffered spatial density-cylinder contradiction, then composes the independently audited original-classical interface.",
+      "sha": "23c51bcc4a64854e03b41204d5d251620e8c8e66"
+    },
+    {
       "path": "research/2026-10-29-window/root_sparse_spectrum_energy_integration_audit.md",
       "status": "CHECKED independent integration audit",
       "summary": "CHECKED independent integration audit. SSL/GCE: real sparse Fourier norm, imported GFD/PTC, actual full support/rank exclusion, positive spatial overlap and uniform finite-head original-energy floor.",
@@ -587,6 +635,12 @@
       "status": "CHECKED original-law obstruction",
       "summary": "CHECKED original-law obstruction. SCC exact stable law with two-sided ordinary densities and divergent clocks after origin hitting; original coefficient retained.",
       "sha": "723aae583bf43261d87ae67aad14032ccf389fea"
+    },
+    {
+      "path": "research/2026-10-29-window/root_stopped_colour_source_audit.md",
+      "status": "CHECKED independent source audit",
+      "summary": "CHECKED independent source audit. SCE original compensator, receiving exit state, bounded uncertainty loss and unchanged product birth independently reconstructed; no new-law transfer inferred.",
+      "sha": "0e5bee88ec541ece040f02b2aa52a41cf390b80a"
     },
     {
       "path": "research/2026-10-29-window/root_truncated_realization_and_bcv_audit.md",
@@ -647,6 +701,12 @@
       "sha": "1c12c8d597ffb9c01a434bc243e038fbcabd98d4",
       "status": "CHECKED independent audit of TNR1--3,6 operational time and exact cutoff, source/compactness interfaces and moments",
       "summary": "CHECKED independent audit of TNR1--3,6 operational time and exact cutoff, source/compactness interfaces and moments. Explicitly excludes author-owned BCV/FST algebra."
+    },
+    {
+      "path": "research/2026-10-29-window/trace_bounded_copy_spectrum_uniform_occupation.md",
+      "status": "CHECKED proper-class actual-law theorem",
+      "summary": "CHECKED proper-class actual-law theorem. BCS: per-mark bounded Fourier variation and bounded spatial digit cost, arbitrary radial activity and kappa; actual existence/uniqueness, dilation-uniform real spatial L2 occupation and Fourier tails. Corrected complex shift; root audit.",
+      "sha": "9787c61555d466c8384379df896b0bb8ee569412"
     },
     {
       "path": "research/2026-10-29-window/trace_bounded_jump_compact_velocity_subsolution.md",
@@ -773,9 +833,15 @@
       "status": "CHECKED proper-class occupation theorem",
       "summary": "CHECKED proper-class occupation theorem. SSL: all shifted frequency words and balanced carries give real spatial L2 occupation for sufficiently large fixed odd B, uniformly from any initial probability, plus strong finite-head convergence. Binary and root audits; PTC/GFD imported.",
       "sha": "2ce2af72ccc25d52b785d25f0bb48de3905348af"
+    },
+    {
+      "path": "research/2026-10-29-window/trace_sparse_spectrum_holder_class.md",
+      "status": "CHECKED complete proper-class Holder theorem",
+      "summary": "CHECKED complete proper-class Holder theorem. SCH: exact d=1 classical Holder estimate under a supplied global bounded-copy Fourier extension; original mark-only cutoff, conditional spatial L2 weak closure and buffered communication. Binary/root split audit; full target open.",
+      "sha": "58f34d7791c9500987326f5bbebd7ad78efa8765"
     }
   ],
-  "last_observed_utc": "2026-10-29T19:54:19Z",
-  "milestone": 6,
-  "snapshot_clock_utc": "2026-10-29T20:43:03Z"
+  "last_observed_utc": "2026-10-29T21:20:34Z",
+  "milestone": 8,
+  "snapshot_clock_utc": "2026-10-29T21:20:34Z"
 }

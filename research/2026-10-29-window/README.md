@@ -2,6 +2,20 @@
 
 Exact target: [../../launch_message.txt](../../launch_message.txt), unchanged. Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Branch main. Complete-base-tree commits preserve every unmaterialized file. The unrestricted target remains UNRESOLVED.
 
+## Eighth milestone: a new classical Holder class and audited power occupation
+
+[BCS](trace_bounded_copy_spectrum_uniform_occupation.md) extends SSL to arbitrary kappa, arbitrary time/velocity frequencies, and a per-mark Fourier measure of bounded total variation whose spatial frequencies have bounded balanced-digit cost. ALL radial scales may be active. It supplies an actual unique law, dilation-uniform spatial L2 occupation, and uniform real Fourier tails from every initial probability. [Independent root audit](root_bounded_copy_spectrum_audit.md) includes the corrected complex Fourier shift sign.
+
+[SCH](trace_sparse_spectrum_holder_class.md) proves the exact classical d=1 Holder conclusion for this scaling-closed PROPER class, requiring a supplied GLOBAL Fourier extension. It retains the original coefficient, cuts only microscopic marks, pays exceptional PDE bases by finite-proposal phase density, and passes conditional spatial L2 through both law limits. A buffered spatial density-cylinder argument contradicts OLU's immutable tag. [Original-realization audit](binary_sparse_holder_realization_audit.md) and [conditional-communication audit](root_sparse_holder_communication_audit.md) find no gap in their exact scopes. No relaxed limiting Fourier representation is asserted.
+
+[PEA](root_factorized_power_occupation.md) has now passed its [full independent audit](coupling_audit_factorized_power_occupation.md): phase L^(1+delta) for actual bounded-Hilbert-factor laws needs no initial density or moment; a beta moment yields spatial exponent 1+delta beta/(beta+d delta). The factor bound remains additional.
+
+[SCE](binary_stopped_colour_exit_source.md) uses the original martingale's Doob bound to stop every whole colour excursion at total mass O(alpha). Stopped Dynkin retains the FULL original generator and a positive RECEIVING sink. The first-source refinement preserves the entire original product birth source by immediate killing of already bad histories. Its sink has a favourable bounded uncertainty contribution. [Root audit](root_stopped_colour_source_audit.md). A scalar forward/source transfer is still not paid by one-function action matching.
+
+[CCD](coupling_cross_current_integrability_and_defect.md) applies the inherited moment interaction identity to original full-stable compact velocity tests, paying the mollified cross product for separated strips. Its explicit bounded-acceleration focus has phase L^(1+delta), low spatial Lq and zero strip-current sources but a nonzero singular cross-CDF defect. [Root audit](root_cross_current_defect_audit.md). The diagnostic violates stable/PTC/source hypotheses; it isolates the additional actual-law obligation.
+
+[Geometric source reconciliation](root_geometric_source_scope_reconciliation.md) confirms that the projected singular-velocity hyperplane conclusion was already proved. Neither one-way reset-child domination nor the new local Carnot A-free preprint supplies the missing nonlocal/current premise.
+
 ## Seventh milestone: original energy and stronger method countertests
 
 [FCR](binary_flat_colour_action_reduction.md) uses the exact original martingale and a fixed smooth colour clip. Every scalar replacement is O(alpha) on flat colours, and an exact scalar quotient preserves that one action there. Every intermediate convex level has O(alpha) crossing budget. The remaining unbounded linear action on intermediate colours is still unpaid. [Root audit](root_flat_colour_and_adjoint_anomaly_audit.md).
@@ -16,7 +30,7 @@ Exact target: [../../launch_message.txt](../../launch_message.txt), unchanged. F
 
 [SSL](trace_sparse_spatial_spectrum_l2_occupation.md) removes the adaptive-gap requirement for a sufficiently large FIXED geometric base: reserved damping, all frequency words and balanced carries combine with GFD to give real spatial L2 occupation uniformly from arbitrary initial probabilities. [Independent binary audit](binary_sparse_spectrum_occupation_audit.md). Strong finite-head convergence is also paid. [GCE](trace_geometric_phase_copy_energy_obstruction.md) uses TFS/RLD to force spatial overlap, then charges every decoder original jump energy, uniformly through large finite heads. [Root integration audit](root_sparse_spectrum_energy_integration_audit.md). Dense singular endpoints coexist with this time-integrated L2 result; they cannot supply a small-energy counterexample.
 
-[PEA](root_factorized_power_occupation.md) is a new AUTHOR-CHECKED candidate upgrading bounded-Hilbert-factor occupation entropy to L^(1+delta), with no initial moment for phase occupation and an explicit spatial Lq consequence when a moment is given. Its independent audit is pending. The uniform factor bound remains an additional assumption.
+[PEA](root_factorized_power_occupation.md) upgrades bounded-Hilbert-factor occupation entropy to L^(1+delta), with no initial moment for phase occupation and an explicit spatial Lq consequence when a moment is given. Its [full independent audit](coupling_audit_factorized_power_occupation.md) is now complete. The uniform factor bound remains an additional assumption.
 
 ## Original-law communication: current positive frontier
 
@@ -84,6 +98,6 @@ These are method countertests, not Holder counterexamples. The scalar-class posi
 
 ## Next exact obligation
 
-Pay FCR's intermediate-colour action or FSR's positive-age mixed current from the exact unclipped martingale, two anchors and source history. NPW now rejects every generic positive L2 reweighting, even from a smooth product start. SSL/GCE exclude the sufficiently wide fixed geometric phase-copy cascade for every decoder. Investigate a scaling-closed sparse-frequency extension and a full sharp-family transition-action estimate; raw Dini bounds and the fresh edge alone still do not settle the target.
+Use SCE's exact unscreened first product birth and small positive receiving sink to control the original positive-age mixed current or a paid action/source comparison. Exclude CCD's singular interaction defect using actual stable/PTC/source structure. Test dense spatial frequency packets beyond BCS's Fourier variation/digit-cost class. The new sparse-class Holder conclusion is complete at its stated extra hypotheses; the full target still requires an unrestricted argument.
 
-Root develops the power-occupation argument and integrates/audits; binary_current studies exact transition action; receiver_trace develops sparse-spectrum communication and tests coarse copying; coupling independently audits the power theorem and investigates the sharp-field current interface. The fixed window remains active. [Exact source/hash index](SOURCE_INDEX.md); [initial checkpoint](initial_checkpoint.md).
+Root integrates and audits sharp-source/communication interfaces; binary_current studies exact transition/action; receiver_trace tests response mechanisms beyond bounded Fourier complexity; coupling tests actual exclusion of the singular interaction defect. The fixed window remains active. [Exact source/hash index](SOURCE_INDEX.md); [initial checkpoint](initial_checkpoint.md).
