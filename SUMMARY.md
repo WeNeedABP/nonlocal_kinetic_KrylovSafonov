@@ -1,17 +1,17 @@
 # Current continuation index
 
-## 29 October 2026 active window — fifth milestone
+## 29 October 2026 active window — sixth milestone
 
-Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use [current result map](research/2026-10-29-window/README.md) and [exact source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). OLU/FSR preserve the original law, spatial tag and O(alpha) first source. PCC weakens the d=1 density premise to a pathwise collision clock, still unproved for the general cohort. MSP retains binary pressure flux and corrects the full-stable birth expansion; BRP gives a compatible epsilon^sigma risk floor. NQR and AFR are scoped method diagnostics. KPC tests the single-focus clock. Earlier hashes and execution statements below are historical; supporting sources remain preserved.
+Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use [current result map](research/2026-10-29-window/README.md) and [exact source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). OLU/FSR retain the original spatial tag and O(alpha) first-source budgets. Audited NSH/OCE/EAR/PCK refute generic finite clocks even for an exact stable scalar law from a legitimate independent product receiver with AC occupation. FPD/CFU yield unique laws with purely singular dense endpoints; ERH places examples inside the saved row-window Holder class with its stated premises. MWP/FWL give reviewed Fourier-data regularity only. The remaining step must use the sharp field, source history and vanishing energy, or preserve opposite tags under one genuine kinetic construction. Earlier indexes below are historical and preserved.
 
 FILE: README.md
-SOURCE_HASH: d74152ad9e6c41295f5580ee5987473d79770724
+SOURCE_HASH: 8b6db8c6f5d69df913fa472500a62cbee47e42a5
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: checkpoint.md
-SOURCE_HASH: d07073f30704459b752ebe04b099427f086ebacc
+SOURCE_HASH: a1e6338b552bd0a8bc47972c412ed22d8c25d436
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
