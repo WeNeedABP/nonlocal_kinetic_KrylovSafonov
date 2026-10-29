@@ -1,17 +1,17 @@
 # Current continuation index
 
-## 29 October 2026 active window — eighth milestone
+## 29 October 2026 active window — ninth milestone
 
-Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use the [current result map](research/2026-10-29-window/README.md) and [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). New BCS/SCH prove a scaling-closed d=1 classical Holder proper class with arbitrary radial activity but a supplied bounded-copy global Fourier extension; analytic, original-classical and conditional-communication audits are complete. PEA's bounded-factor power-occupation theorem has passed full independent review. SCE preserves the original full generator and exact first product birth with a positive receiving sink of mass O(alpha). CCD shows low powers and controlled current sources alone do not remove a singular focusing defect; its diagnostic is not stable. OLU/FSR, NPW, ECR/PER and the actual phase/endpoint construction retain their earlier scopes. The full target remains open. Earlier indexes below are preserved.
+Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use the [current result map](research/2026-10-29-window/README.md) and [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). SAP/DJC/EBD pay the full original live-posterior diagonal cross by C sqrt(alpha) log(e/alpha), isolating the still order-one coefficient-revelation current. SDH extends sparse-Fourier classical Holder to all dimensions; FSD gives positive-time bounded spatial densities and classical closure for fixed finite spatial generators. ODP pays only the first dense interaction. PGB/CPG give original-row focal-packet and time-averaged Fourier decay without a kernel Fourier hypothesis; CPG needs no initial density or moment. PCS pays positive full-support cone sources, while audited nonstable CSC excludes inferring reverse occupation domination from that alone. All conclusions retain their exact extra hypotheses and independent audits. Future-martingale packet weighting remains work in progress. Earlier indexes below are preserved.
 
 FILE: README.md
-SOURCE_HASH: a0675ed46451fee07afdabf04ed5c33348d22175
+SOURCE_HASH: 68e7865c22f97e0a946d5edaa28f79f1901263e6
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: checkpoint.md
-SOURCE_HASH: 52e6096bcb9c7fc77ce17cbe08bb92de4b788d6c
+SOURCE_HASH: 4315e9e4b179a118fd80983c10d27f73dadb48d0
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
