@@ -6,6 +6,8 @@
 
 Use the [checkpoint](checkpoint.md), [historical index](SUMMARY.md), [continuation result map](research/2026-10-28-continuation/README.md), and [exact source/audit index](research/2026-10-28-continuation/SOURCE_INDEX.md). The procedure is [mathematical_research_goal.md](mathematical_research_goal.md). The two completed windows are recorded in [window a](execution_window_20261028_8h_a.md) and [window b](execution_window_20261028_8h_b.md). The research is consolidated on **`main`**. Both research histories and their exact original root documents are preserved in the [consolidation record](research/2026-10-29-branch-consolidation/README.md). Both earlier eight-hour windows are closed; this consolidation starts no new research window.
 
+The [final preservation audit](research/2026-10-29-wrapup/README.md) accounts for all remaining local work and points to both final handoffs. No new research window is active.
+
 ## Strongest supported results
 
 The inherited exact-target regimes are [near-local](near_local_exact_target_corollary_20261026b.md), [small contrast](small_contrast_holder.md), [stationary d=1](stationary_holder.md), and [affine-phase solutions](research/2026-10-28-window/label_rigidity_affine_phase_holder.md). Their extra hypotheses remain essential.

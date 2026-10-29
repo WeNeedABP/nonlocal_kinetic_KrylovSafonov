@@ -1,0 +1,2242 @@
+{
+  "checked_at_utc": "2026-10-29T10:17:42.101673+00:00",
+  "scope": "Preservation audit of every non-hidden local repository file and remaining scratch artifacts; not a new mathematical audit.",
+  "base_commit": "37c5c6189a6fa81d7943ce133f87350534abd714",
+  "base_tree": "e08a4884be69798fc624e81ddc4520adb01453d7",
+  "remote_leaf_count": 2793,
+  "local_file_count": 316,
+  "classification_counts": {
+    "exact_archived_original": 3,
+    "one_extra_trailing_newline": 29,
+    "exact_remote_match": 284
+  },
+  "window_a_files": 274,
+  "unpreserved_research_files": [],
+  "method": [
+    "Compare git SHA-1 blob hashes against the complete untruncated recursive remote tree.",
+    "For 29 inherited read-cache files, remove exactly one final newline and compare again; no other byte differs.",
+    "Locate the three earlier root summaries as exact archived blobs in the branch-consolidation directory.",
+    "Verify every window-a source and both frozen indexes at its original path.",
+    "Inspect remaining scratch files: upload payload snapshots and a one-use closure script duplicate committed research; retain only the useful final push receipt."
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "local_sha": "7b67a9093ab9308ef3f1387cd449dd6115088372",
+      "remote_sha": "b9dc13c4303624e0a21c3f0dd13c40c1347ec732",
+      "status": "exact_archived_original",
+      "archived_paths": [
+        "research/2026-10-29-branch-consolidation/originals/main/README.md"
+      ]
+    },
+    {
+      "path": "SUMMARY.md",
+      "local_sha": "5a14abd165fec2d2669e94a7f8f6da3cd2f614e5",
+      "remote_sha": "171b0003dd6ff115f87ba17fb11565e7fd7155e6",
+      "status": "exact_archived_original",
+      "archived_paths": [
+        "research/2026-10-29-branch-consolidation/originals/main/SUMMARY.md"
+      ]
+    },
+    {
+      "path": "actual_periodic_coding_cost_audit_20261026b.md",
+      "local_sha": "37b823a385010880b7c19180f58fef1c819fe3cf",
+      "remote_sha": "b65c960690eaca7da4268f8f397c2988f507f60b",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "angular_entropy.md",
+      "local_sha": "afbb41377b07fb255b50a9f6ea2f25b41e82cfcc",
+      "remote_sha": "afbb41377b07fb255b50a9f6ea2f25b41e82cfcc",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "angular_holder.md",
+      "local_sha": "62e895a2a7d0db0982908ac9bca8ee460b641e0c",
+      "remote_sha": "62e895a2a7d0db0982908ac9bca8ee460b641e0c",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "checkpoint.md",
+      "local_sha": "ca3654c159d6ed21dc5e3f66bbe67fb0bd06b15d",
+      "remote_sha": "878caf5a58e35e1e6c5692b1832bcaa861cc1b72",
+      "status": "exact_archived_original",
+      "archived_paths": [
+        "research/2026-10-29-branch-consolidation/originals/main/checkpoint.md"
+      ]
+    },
+    {
+      "path": "checkpoint_before_20261028a.md",
+      "local_sha": "a9e6b5fa480ae7d53c7c5a2525825b5356fb4b58",
+      "remote_sha": "e6b03f2b38ad654a933a6cef72545bdcdd224873",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "critical_prefactor_reset_overlap_20261027a.md",
+      "local_sha": "76a3520f1a19e6b4339b32054dc9834dbb8d956a",
+      "remote_sha": "b10bc6127c14283656aefe6832aa1d5be36124a1",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "direct_same_time_contact_overlap_reduction_20261027a.md",
+      "local_sha": "05030514477db8193b9b0181d14d1831ad114ec6",
+      "remote_sha": "05030514477db8193b9b0181d14d1831ad114ec6",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "dynamic_phase_majority_receiving_bound_20261027a.md",
+      "local_sha": "dcb3f710fbd61cabb621cd473c8a72691c6646e0",
+      "remote_sha": "a4c3b5112251db5d3d15429057f1d3276bdb392a",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "execution_window_20261028_8h_a.md",
+      "local_sha": "4610a4b6a020258185b42653a17dd501cf109e6b",
+      "remote_sha": "4610a4b6a020258185b42653a17dd501cf109e6b",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "fast_reset_free_semigroup_duhamel_20261027a.md",
+      "local_sha": "28e9f308c2c8aa2bc00ce200d0c809902707d606",
+      "remote_sha": "f707303a6a8f89f3b3022b80274f23391c1a3e6b",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "fast_reset_trace_resolution_criterion_20261027a.md",
+      "local_sha": "4592809c05f3aad7442a48a05597ed2f176a5ba9",
+      "remote_sha": "6fa58fc0b599721af70d623cb091d6d065976a6b",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "finite_gaussian_reset_equivalence_20261027a.md",
+      "local_sha": "5c7feb2f624cbfa1ef458cc726c0a94bb9bf3a66",
+      "remote_sha": "a06c35eb2fc4d22e87eb10c4b2af38bfc30a3733",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "finite_rank_nonlocal_adjoint_entropy_20261027a.md",
+      "local_sha": "fa2346577cf87f7105fc2b322a130c9acaff0a38",
+      "remote_sha": "2f510031b18ab0f23d485fe1b806a6c45185c454",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "finite_scale_mixed_current_reduction_20261027a.md",
+      "local_sha": "598d89c75a819a7b9bdc362b236cd9b2f3bfce59",
+      "remote_sha": "4ac0802eb21c33818c6fdd9ceff8503a959f1e82",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "fixed_order_small_jump_diffusion_occupation_20261027a.md",
+      "local_sha": "38351b134a84b91dff15160b206802aace2ac279",
+      "remote_sha": "594586eb126f0f7e219687fdefefd6939fffda12",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "hilbert_factor_holder_closure_independent_audit_20261027a.md",
+      "local_sha": "e97ca2e43d675da231dfaad2814830f331dafe2b",
+      "remote_sha": "d90945d607b1d944bc9883cee3c8f211d4e1cc13",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "hilbert_factorization_adjoint_entropy_20261027a.md",
+      "local_sha": "de154204251c79d9d97e3271eda4b51012f81e0c",
+      "remote_sha": "c925537ab77f4b2a0c4c42ca44f89dcf37324e93",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "hilbert_factorization_holder_corollary_20261027a.md",
+      "local_sha": "899ee6fc6c6a94d23be9ef86472b9ff36c7b4985",
+      "remote_sha": "91d0e17d7e2a61655f7f81243d59059d028f830a",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "launch_message.txt",
+      "local_sha": "371f92ece7f4dcfe24fe9f985cd34ff983cdd097",
+      "remote_sha": "524f80602f92cc3a7529e4dff5a6d3a849de0c50",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "limiting_spatial_label_partition_20261027a.md",
+      "local_sha": "53b1d4f0834eea384c37f89073fa6bfefc0299f6",
+      "remote_sha": "fc5d60fc9df3e06617f88ccbd0804a31ef7549d0",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "mathematical_research_goal.md",
+      "local_sha": "efd08f706ab1fa8cf101f750c0ad82da0fcaaaad",
+      "remote_sha": "64805277286a091ae28f0cbea6b485e5fb8ce8d3",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "near_binary_uniform_microscopic_copy_budget_20261027a.md",
+      "local_sha": "ba6418433bdd5e3013e57b1bd1a0adafa2b6bec5",
+      "remote_sha": "fb6d9edbeccc4dc30efbe578a274903e74ef5add",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "nonlocal_jensen_uniform_residual_20261026b.md",
+      "local_sha": "b853c902f8dc0f8a432090f541405f070f5f92dc",
+      "remote_sha": "9c63ba6f8b53bc2c04584a7c1f2e65d29cfbdc38",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "recent_reset_information_criterion_20261027a.md",
+      "local_sha": "4d352d3eb9151fec5c64fc5f1c659e55e3453743",
+      "remote_sha": "54a08af7c79daa0a9ccea61936072350b0934bb3",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "recent_reset_projected_trace_criterion_20261027a.md",
+      "local_sha": "cbb319964433d0133ec528ec0d973ba5a12addc1",
+      "remote_sha": "38ae4a4f8b96326663c822f1762f76c40f240730",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28/FRONTIER.md",
+      "local_sha": "06ed6138bc22320aab30beffaa4ac250848cf645",
+      "remote_sha": "d81da7cfc0dd80a2203814ecba754ba69b68b756",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28/manuscripts/all_order_kinetic_compactness.tex",
+      "local_sha": "de4537743958d9bcd5c4b2971a7469c1bfc03243",
+      "remote_sha": "de4537743958d9bcd5c4b2971a7469c1bfc03243",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/README.md",
+      "local_sha": "ae6a7aa46e76393e41bd2c70afcb10e04e134891",
+      "remote_sha": "ae6a7aa46e76393e41bd2c70afcb10e04e134891",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/SOURCE_INDEX.md",
+      "local_sha": "6dc2cd3d26b6f03021a4d17cc18ca344634cdd88",
+      "remote_sha": "6dc2cd3d26b6f03021a4d17cc18ca344634cdd88",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/binary_tensor_current_relative_budget.md",
+      "local_sha": "1a80ca2094faf6c610b5abd11520643e816afd78",
+      "remote_sha": "1a80ca2094faf6c610b5abd11520643e816afd78",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/borel_quasiperiodic_reference_scope_obstruction.md",
+      "local_sha": "46b1e136aa583a3c7962315e965bbdd7a0fbfa31",
+      "remote_sha": "46b1e136aa583a3c7962315e965bbdd7a0fbfa31",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/cdf_quantile_uniqueness_source_probe.md",
+      "local_sha": "f52dd3670de2dbfbcfb4ff83c1c99aa83f5d1a69",
+      "remote_sha": "f52dd3670de2dbfbcfb4ff83c1c99aa83f5d1a69",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/conditional_covariance_adjoint_overlap.md",
+      "local_sha": "8239f5ca07a37993f6f6de34bf1954e6c64848a8",
+      "remote_sha": "8239f5ca07a37993f6f6de34bf1954e6c64848a8",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/conditional_covariance_adjoint_overlap_audit.md",
+      "local_sha": "495398ac3da46fd60e8386845cc7f0a296e8f7a8",
+      "remote_sha": "495398ac3da46fd60e8386845cc7f0a296e8f7a8",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/conditional_moment_continuity_exclusion.md",
+      "local_sha": "7419e3262c72e7e0e2c06511bed65bb75acb0daf",
+      "remote_sha": "7419e3262c72e7e0e2c06511bed65bb75acb0daf",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/conditional_pair_trace_obstruction_audit.md",
+      "local_sha": "44c270fe97a2cd61e8c9e5bfa92c7b69ae32a9eb",
+      "remote_sha": "44c270fe97a2cd61e8c9e5bfa92c7b69ae32a9eb",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/conditional_radial_budget_restart_criterion.md",
+      "local_sha": "634c46aedc97f8b85822ded30d800d8c3c903d68",
+      "remote_sha": "634c46aedc97f8b85822ded30d800d8c3c903d68",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_actual_replacement_audit.md",
+      "local_sha": "fae798f8057b31d4be06c6bdc90b3676c394815a",
+      "remote_sha": "fae798f8057b31d4be06c6bdc90b3676c394815a",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_additive_actual_prior_audit.md",
+      "local_sha": "37fe3ac9275c8909ca34495ce872e9a0b5990fdc",
+      "remote_sha": "37fe3ac9275c8909ca34495ce872e9a0b5990fdc",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_additive_besov_audit.md",
+      "local_sha": "a71c0c14ffbc71b5d662e9b8d9cffd4ba95fd346",
+      "remote_sha": "a71c0c14ffbc71b5d662e9b8d9cffd4ba95fd346",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_additive_martingale_vanishing.md",
+      "local_sha": "cacb2ac317b1981e7b9dbd3e80bd7b3be3ea2dd4",
+      "remote_sha": "cacb2ac317b1981e7b9dbd3e80bd7b3be3ea2dd4",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_affine_phase_holder_audit.md",
+      "local_sha": "066c7901744b7f1accfe6b65f0a36b3583236266",
+      "remote_sha": "066c7901744b7f1accfe6b65f0a36b3583236266",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_all_order_replacement_audit.md",
+      "local_sha": "d680d67bba1ef9133ad2d0c4decc8b09226c0255",
+      "remote_sha": "d680d67bba1ef9133ad2d0c4decc8b09226c0255",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_angular_control_compactness_audit.md",
+      "local_sha": "8a0bd5a8db7ac122ade20ffafe747bbe3f736789",
+      "remote_sha": "8a0bd5a8db7ac122ade20ffafe747bbe3f736789",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_augmented_scalar_viscosity_audit.md",
+      "local_sha": "61312b2eace5ad4288e2c4062190976318fa5d8a",
+      "remote_sha": "61312b2eace5ad4288e2c4062190976318fa5d8a",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_ballistic_quadratic_audit.md",
+      "local_sha": "a84b5adced43735723a8ece0c4d1bf863b756716",
+      "remote_sha": "a84b5adced43735723a8ece0c4d1bf863b756716",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_channel_window_holder_audit.md",
+      "local_sha": "3edb78f227e6a16ac8936c67af373c9198366cc4",
+      "remote_sha": "3edb78f227e6a16ac8936c67af373c9198366cc4",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_conditional_logarithmic_audit.md",
+      "local_sha": "7788ec458d22e258182f8ec7c9fb3b0ccc6c52c4",
+      "remote_sha": "7788ec458d22e258182f8ec7c9fb3b0ccc6c52c4",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_dense_focal_limit_obligations.md",
+      "local_sha": "64cc8875a2b0994a28e01074a135ac6f76abf731",
+      "remote_sha": "64cc8875a2b0994a28e01074a135ac6f76abf731",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_escaping_extrema.md",
+      "local_sha": "a34f25fed3fc6224507d4e9f10602e9c3f27b63c",
+      "remote_sha": "a34f25fed3fc6224507d4e9f10602e9c3f27b63c",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_focal_restart_obstruction.md",
+      "local_sha": "504442f6b83ac9594dddb5b5fa74ddca3934197a",
+      "remote_sha": "504442f6b83ac9594dddb5b5fa74ddca3934197a",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_full_cutoff_diagnostic_audit.md",
+      "local_sha": "f57d65f5f5b42908d3419808deb9c538630e4d5b",
+      "remote_sha": "f57d65f5f5b42908d3419808deb9c538630e4d5b",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_kinetic_spatial_replacement_continuation.md",
+      "local_sha": "74ab3e83fc743a8965af44e01cea08f0f521f8b2",
+      "remote_sha": "74ab3e83fc743a8965af44e01cea08f0f521f8b2",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_lacunary_actual_response_recursion.md",
+      "local_sha": "99ad31d83f15277288aac5291f0271171cd9bf5d",
+      "remote_sha": "99ad31d83f15277288aac5291f0271171cd9bf5d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_log_periodic_holder_audit.md",
+      "local_sha": "417731a429dd6870c16a4549cec04567ce322936",
+      "remote_sha": "417731a429dd6870c16a4549cec04567ce322936",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_monotone_extension.md",
+      "local_sha": "0d2f854e744e43189b65de0c450f30972e6515b7",
+      "remote_sha": "0d2f854e744e43189b65de0c450f30972e6515b7",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_monotone_graph_audit.md",
+      "local_sha": "438823fde744f9fcfe2babca8b74066806e61e72",
+      "remote_sha": "438823fde744f9fcfe2babca8b74066806e61e72",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_monotone_kinetic_front.md",
+      "local_sha": "5672dc9dd35e4157176fe2bd64721e256993af6f",
+      "remote_sha": "5672dc9dd35e4157176fe2bd64721e256993af6f",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_monotone_relations.md",
+      "local_sha": "a1bfbda233c048c15e137918726e92a04200d9c9",
+      "remote_sha": "a1bfbda233c048c15e137918726e92a04200d9c9",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_moving_frame_outflow.md",
+      "local_sha": "71514f68ad3fd6000b85dcba9dc3983168c2663c",
+      "remote_sha": "71514f68ad3fd6000b85dcba9dc3983168c2663c",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_multifrequency_dimension_extension.md",
+      "local_sha": "bec9a461dfbdbb29d8dec397199cc522ace7be6b",
+      "remote_sha": "bec9a461dfbdbb29d8dec397199cc522ace7be6b",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_multifrequency_response_audit.md",
+      "local_sha": "2b2c631fe2cdaf304265a1ccd9a93206a8d89daa",
+      "remote_sha": "2b2c631fe2cdaf304265a1ccd9a93206a8d89daa",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_multifrequency_shell_response.md",
+      "local_sha": "ee1cb24a5cbd4df993f16b96a77ae64e1b2b029a",
+      "remote_sha": "ee1cb24a5cbd4df993f16b96a77ae64e1b2b029a",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_nonkinetic_segregation_input_audit.md",
+      "local_sha": "5d6c4e72c7cc39b886cdf0430f6423f6fd67cb30",
+      "remote_sha": "5d6c4e72c7cc39b886cdf0430f6423f6fd67cb30",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_nonperiodic_selector_audit.md",
+      "local_sha": "6ff068ad0d4b0be1e2d22faa3ba39b711278417c",
+      "remote_sha": "6ff068ad0d4b0be1e2d22faa3ba39b711278417c",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_nonproduct_ui_transfer_audit.md",
+      "local_sha": "638cc6f94492a1e939b97010f50cd9747c92d207",
+      "remote_sha": "638cc6f94492a1e939b97010f50cd9747c92d207",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_outflow_overshoot.md",
+      "local_sha": "de4473f4fa59b8787ce73d94a535ccdab21c74bf",
+      "remote_sha": "de4473f4fa59b8787ce73d94a535ccdab21c74bf",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_projected_monotone_relations.md",
+      "local_sha": "189649e5d419b793a30a98add1d66ffbc4474d21",
+      "remote_sha": "189649e5d419b793a30a98add1d66ffbc4474d21",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_riccati_explosion.md",
+      "local_sha": "7ef2776cd4e2437d52560c06c643f52a8a181a76",
+      "remote_sha": "7ef2776cd4e2437d52560c06c643f52a8a181a76",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_riccati_realization.md",
+      "local_sha": "2b872c634c275f4dcac7fed354e5b74b925911ab",
+      "remote_sha": "2b872c634c275f4dcac7fed354e5b74b925911ab",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_singular_velocity_product_response.md",
+      "local_sha": "974affb81d0c0193b63a2ccf0ba760b80d53f37b",
+      "remote_sha": "974affb81d0c0193b63a2ccf0ba760b80d53f37b",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_sliding_log_square_audit.md",
+      "local_sha": "b153acb3cee749679fde23cc9f271a730dc13939",
+      "remote_sha": "b153acb3cee749679fde23cc9f271a730dc13939",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_slow_plateaux.md",
+      "local_sha": "7a7b9426ddd936d611ab3561fc684d213c17eb7d",
+      "remote_sha": "7a7b9426ddd936d611ab3561fc684d213c17eb7d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_smooth_selector_audit.md",
+      "local_sha": "a15725bd79c99f7ffac84421465abfecfe0fe505",
+      "remote_sha": "a15725bd79c99f7ffac84421465abfecfe0fe505",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_sparse_annulus_adversarial_audit.md",
+      "local_sha": "18c37c0187c29947ad5f867fa178a13527e34589",
+      "remote_sha": "18c37c0187c29947ad5f867fa178a13527e34589",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_temporal_shell_entropy_response.md",
+      "local_sha": "8a3b85abace47cb09e57420bfe4725c7c62e374e",
+      "remote_sha": "8a3b85abace47cb09e57420bfe4725c7c62e374e",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_temporal_shell_response_analytic_audit.md",
+      "local_sha": "7474c427eb5af0eded2d520c8f9b8debbc14f561",
+      "remote_sha": "7474c427eb5af0eded2d520c8f9b8debbc14f561",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_time_endpoint_phase_closure.md",
+      "local_sha": "370cfc709fa12e2b428d088f91da293e5870ca27",
+      "remote_sha": "370cfc709fa12e2b428d088f91da293e5870ca27",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_time_regularization_audit.md",
+      "local_sha": "666772d814ae96c7f07cbf17b435d0fe660ee095",
+      "remote_sha": "666772d814ae96c7f07cbf17b435d0fe660ee095",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_time_sliding_holder_audit.md",
+      "local_sha": "a7fd2512585f51afa9418e95477bf4808ff94aed",
+      "remote_sha": "a7fd2512585f51afa9418e95477bf4808ff94aed",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_vector_angular_exit.md",
+      "local_sha": "900ab1c261fa5ba705d68ab5ed6bb358256dacca",
+      "remote_sha": "900ab1c261fa5ba705d68ab5ed6bb358256dacca",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_vector_planar_interface.md",
+      "local_sha": "d7a24c6748673a877fd56f1d5444736e5f0cd3f7",
+      "remote_sha": "d7a24c6748673a877fd56f1d5444736e5f0cd3f7",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/counterexample_probe_weighted_selector_bridge_audit.md",
+      "local_sha": "e33e3996ca4dc5b7cd8f715a6ece98b47aad47ad",
+      "remote_sha": "e33e3996ca4dc5b7cd8f715a6ece98b47aad47ad",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/deterministic_cantor_split_source_obstruction.md",
+      "local_sha": "58758a14aaffaf68fa5fd6ec50333529620a234e",
+      "remote_sha": "58758a14aaffaf68fa5fd6ec50333529620a234e",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_angular_remainder_entropy.md",
+      "local_sha": "80f27c89b8ba4381093aac254b18ec0273b12e6d",
+      "remote_sha": "80f27c89b8ba4381093aac254b18ec0273b12e6d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_angular_remainder_entropy_audit.md",
+      "local_sha": "019062950067555a00ae8b3946d7a0da48677c97",
+      "remote_sha": "019062950067555a00ae8b3946d7a0da48677c97",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_ballistic_iteration_boundary.md",
+      "local_sha": "39b306f964c3d33dcac886a9043ad163bbf9247d",
+      "remote_sha": "39b306f964c3d33dcac886a9043ad163bbf9247d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_ballistic_iteration_boundary_audit.md",
+      "local_sha": "18a22fd8d341d2d9051b3cbaec43157194fdf96a",
+      "remote_sha": "18a22fd8d341d2d9051b3cbaec43157194fdf96a",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_centered_current_candidate.md",
+      "local_sha": "5d8d1ca4b87819be1af74c9aa24f3d3d7bdbd2cb",
+      "remote_sha": "5d8d1ca4b87819be1af74c9aa24f3d3d7bdbd2cb",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_channel_window_holder.md",
+      "local_sha": "18fe82f66df4f23ec3d89ec16fe0f724f7fa3a04",
+      "remote_sha": "18fe82f66df4f23ec3d89ec16fe0f724f7fa3a04",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_channel_window_holder_audit.md",
+      "local_sha": "c2b38e559a6f92ea1d15acb3a7e87bd4244e8bdb",
+      "remote_sha": "c2b38e559a6f92ea1d15acb3a7e87bd4244e8bdb",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_color_directed_thinning.md",
+      "local_sha": "f6827e3e7a5f898b436d9e010af65258d643cccd",
+      "remote_sha": "f6827e3e7a5f898b436d9e010af65258d643cccd",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_color_directed_thinning_audit.md",
+      "local_sha": "60c6f99083e7329814a892819025909132545a8d",
+      "remote_sha": "60c6f99083e7329814a892819025909132545a8d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_fast_cell_old_head_obstruction.md",
+      "local_sha": "69fb052177b809c2359cb107c1f992072b49595c",
+      "remote_sha": "69fb052177b809c2359cb107c1f992072b49595c",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_fixed_prior_obstruction.md",
+      "local_sha": "aa55a7459f3161cd6230aaaa4715a997ac9aaad7",
+      "remote_sha": "aa55a7459f3161cd6230aaaa4715a997ac9aaad7",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_fixed_prior_obstruction_audit.md",
+      "local_sha": "64d2fd95096fcba599d149f107942380fe217cef",
+      "remote_sha": "64d2fd95096fcba599d149f107942380fe217cef",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_focal_restart_audit.md",
+      "local_sha": "0f4eedfb082970d213fc6cc52415f21b443d29f3",
+      "remote_sha": "0f4eedfb082970d213fc6cc52415f21b443d29f3",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_full_tail_orlicz_response.md",
+      "local_sha": "3d98541278b276190fc55d4ae384735f7666bd37",
+      "remote_sha": "3d98541278b276190fc55d4ae384735f7666bd37",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_full_tail_orlicz_response_audit.md",
+      "local_sha": "a21e14f60b366ceef34f71de485d35235174ec9d",
+      "remote_sha": "a21e14f60b366ceef34f71de485d35235174ec9d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_inverse_pressure_audit.md",
+      "local_sha": "4f02666494c2441329b9c5e0d61f50c7091797ba",
+      "remote_sha": "4f02666494c2441329b9c5e0d61f50c7091797ba",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_inverse_pressure_heat_identity.md",
+      "local_sha": "3e14dd9b913f47b41692483bf389f43f45d32104",
+      "remote_sha": "3e14dd9b913f47b41692483bf389f43f45d32104",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_inward_current_probe.md",
+      "local_sha": "ceddc9b5cf491160f0e0f3d761b326fb84418e37",
+      "remote_sha": "ceddc9b5cf491160f0e0f3d761b326fb84418e37",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_inward_current_probe_audit.md",
+      "local_sha": "485f2f141f49712f88173ea5fb33cd937447ef10",
+      "remote_sha": "485f2f141f49712f88173ea5fb33cd937447ef10",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_kinetic_endpoint_segregation.md",
+      "local_sha": "e614956199e10b0b369a82ebf634dc58bb693217",
+      "remote_sha": "e614956199e10b0b369a82ebf634dc58bb693217",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_kinetic_endpoint_segregation_audit.md",
+      "local_sha": "0c2bcbc58afb19a528c4c97fdf7e69e1e882e558",
+      "remote_sha": "0c2bcbc58afb19a528c4c97fdf7e69e1e882e558",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_log_periodic_entropy.md",
+      "local_sha": "7889a684e44c9703589e8abe30d22333e194ab45",
+      "remote_sha": "7889a684e44c9703589e8abe30d22333e194ab45",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_log_periodic_entropy_audit.md",
+      "local_sha": "f327f73d1e2c74b7f65b5fab31f3426e1fa28e9d",
+      "remote_sha": "f327f73d1e2c74b7f65b5fab31f3426e1fa28e9d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_log_periodic_window_holder.md",
+      "local_sha": "8ecc7a9b5c5b801665c3be53f6bf22c60a6c44e4",
+      "remote_sha": "8ecc7a9b5c5b801665c3be53f6bf22c60a6c44e4",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_nonlinear_defect_control.md",
+      "local_sha": "9f1dcc3b1c74b4b9b0cad2338a05e88953d97ce9",
+      "remote_sha": "9f1dcc3b1c74b4b9b0cad2338a05e88953d97ce9",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_optimized_window_holder.md",
+      "local_sha": "95b925df9a7bcb04bb132047321fb1b349c5aa6b",
+      "remote_sha": "95b925df9a7bcb04bb132047321fb1b349c5aa6b",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_original_jump_skeleton.md",
+      "local_sha": "35fb61390dc56057e8aaf2f48556d44e4186c103",
+      "remote_sha": "35fb61390dc56057e8aaf2f48556d44e4186c103",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_original_jump_skeleton_audit.md",
+      "local_sha": "62fce942d7384e8d103a8a706d51a5ff6f4d96dd",
+      "remote_sha": "62fce942d7384e8d103a8a706d51a5ff6f4d96dd",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_paired_kinetic_modes.md",
+      "local_sha": "0528215e31c2d423123d5ddd6b8541235d2ef6bf",
+      "remote_sha": "0528215e31c2d423123d5ddd6b8541235d2ef6bf",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_paired_mode_independent_probe.md",
+      "local_sha": "d40f8eca00eee8ae4042ab209bb847e262949e4d",
+      "remote_sha": "d40f8eca00eee8ae4042ab209bb847e262949e4d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_paired_mode_independent_probe_audit.md",
+      "local_sha": "4db589f1e7d71dff2eb87fc41498d164571772ff",
+      "remote_sha": "4db589f1e7d71dff2eb87fc41498d164571772ff",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_paired_mode_quadrature.py",
+      "local_sha": "0e18c561e65197cfaa02d732588ff68fe71fb5f1",
+      "remote_sha": "0e18c561e65197cfaa02d732588ff68fe71fb5f1",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_paired_mode_quadrature_output.json",
+      "local_sha": "d489cbcf7b51a0dc097ae91ba61c5fc2dec3a818",
+      "remote_sha": "d489cbcf7b51a0dc097ae91ba61c5fc2dec3a818",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_poisson_occupation_fourier_audit.md",
+      "local_sha": "efdaab4fe02656290e5ffed3ef5bd67b3bd2320c",
+      "remote_sha": "efdaab4fe02656290e5ffed3ef5bd67b3bd2320c",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_poisson_occupation_fourier_sharpening.md",
+      "local_sha": "9e53d259ef31e2cb7fb4a6857662e22623f8458a",
+      "remote_sha": "9e53d259ef31e2cb7fb4a6857662e22623f8458a",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_positive_besov_saturation_audit.md",
+      "local_sha": "98d89d90a8f51792da59ab0ee6717e6b26407196",
+      "remote_sha": "98d89d90a8f51792da59ab0ee6717e6b26407196",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_post1234_result_map.md",
+      "local_sha": "f9f4af9d1240b24657838356ca200ddc2b7b945f",
+      "remote_sha": "f9f4af9d1240b24657838356ca200ddc2b7b945f",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_quasiperiodic_scope_audit.md",
+      "local_sha": "7f875bb6079ce0fb7926f597926223040775dfe8",
+      "remote_sha": "7f875bb6079ce0fb7926f597926223040775dfe8",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_radial_window_variance_holder.md",
+      "local_sha": "dcb5eaffe46c3680088b57c524be6320218c0a7b",
+      "remote_sha": "dcb5eaffe46c3680088b57c524be6320218c0a7b",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_restart_entropy_communication.md",
+      "local_sha": "192cc2f995bf99323b666e823bfb47d3a65cb758",
+      "remote_sha": "192cc2f995bf99323b666e823bfb47d3a65cb758",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_restart_entropy_communication_audit.md",
+      "local_sha": "f79a56751bc8ff8b5d8f1dfe0c3ac1280aa25dbd",
+      "remote_sha": "f79a56751bc8ff8b5d8f1dfe0c3ac1280aa25dbd",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_rowwise_log_square_holder.md",
+      "local_sha": "7bfd34ba31e13efc4b9c5a5ec459140b8fbc0095",
+      "remote_sha": "7bfd34ba31e13efc4b9c5a5ec459140b8fbc0095",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_rowwise_log_square_holder_audit.md",
+      "local_sha": "f29536f38dcf310fe6522f2754f36c083eb640af",
+      "remote_sha": "f29536f38dcf310fe6522f2754f36c083eb640af",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_sharp_martingale_thinning.md",
+      "local_sha": "cbf650921983414ad3e42c9a703d458b339f5169",
+      "remote_sha": "cbf650921983414ad3e42c9a703d458b339f5169",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_sharp_martingale_thinning_audit.md",
+      "local_sha": "d34392c2b67b69a85c2902b7bbbef5e820950821",
+      "remote_sha": "d34392c2b67b69a85c2902b7bbbef5e820950821",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_sliding_log_square_holder.md",
+      "local_sha": "cc3920fb418f52ba20d2aa992ec825100624fc97",
+      "remote_sha": "cc3920fb418f52ba20d2aa992ec825100624fc97",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_sparse_annulus_holder.md",
+      "local_sha": "ffc05970d289e5b31921cdf3bcaadf612a8c3885",
+      "remote_sha": "ffc05970d289e5b31921cdf3bcaadf612a8c3885",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_square_dini.md",
+      "local_sha": "c768eb6483a15983af4500de266b21f73296f129",
+      "remote_sha": "c768eb6483a15983af4500de266b21f73296f129",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_square_dini_audit.md",
+      "local_sha": "98eacc08d2872bed4f008be97ed77cd23c348f98",
+      "remote_sha": "98eacc08d2872bed4f008be97ed77cd23c348f98",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_square_dini_holder.md",
+      "local_sha": "33be1fbd4882c82c9ad125709b199092016940f8",
+      "remote_sha": "33be1fbd4882c82c9ad125709b199092016940f8",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_square_dini_holder_audit.md",
+      "local_sha": "39b7866e652343bc1d27840535a18167bd8e59c7",
+      "remote_sha": "39b7866e652343bc1d27840535a18167bd8e59c7",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_stationary_shell_spatial_bias.md",
+      "local_sha": "b151c68e8e1aaf0a2dbcb1852a820458c1cbf5cd",
+      "remote_sha": "b151c68e8e1aaf0a2dbcb1852a820458c1cbf5cd",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_stationary_shell_spatial_bias_audit.md",
+      "local_sha": "77d60ba6b36d762f8d05d6f22da714e7a55621d2",
+      "remote_sha": "77d60ba6b36d762f8d05d6f22da714e7a55621d2",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_time_envelope_audit.md",
+      "local_sha": "dfb54bb170e459792af3d12b17cf3b2cc102a7a0",
+      "remote_sha": "dfb54bb170e459792af3d12b17cf3b2cc102a7a0",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_tolerant_current_certificate.md",
+      "local_sha": "3461dc092a43c18a82e0950b93064ca05f48ee93",
+      "remote_sha": "3461dc092a43c18a82e0950b93064ca05f48ee93",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_tolerant_current_certificate_audit.md",
+      "local_sha": "a3f903b2187efc39cbf995a252068c92a0bc7929",
+      "remote_sha": "a3f903b2187efc39cbf995a252068c92a0bc7929",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/entropy_approximation_two_anchor_channel_diagnostic.md",
+      "local_sha": "80d0ea9e222235d395f5caab4497db09d6f0ab8d",
+      "remote_sha": "80d0ea9e222235d395f5caab4497db09d6f0ab8d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/execution_log.md",
+      "local_sha": "928503b2ae5a3b56a2fe154074fb299da37bc45d",
+      "remote_sha": "928503b2ae5a3b56a2fe154074fb299da37bc45d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/finite_annulus_binary_current_interface.md",
+      "local_sha": "285ea5ffaa043239b39d03eff8d15cad518e093a",
+      "remote_sha": "285ea5ffaa043239b39d03eff8d15cad518e093a",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/finite_degree_polynomial_transport_budget.md",
+      "local_sha": "d24b0638e16e91739b274fafc75d14c8d0dcfd07",
+      "remote_sha": "d24b0638e16e91739b274fafc75d14c8d0dcfd07",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/finite_degree_polynomial_transport_budget_audit.md",
+      "local_sha": "c72738c829a7eccf5d7dcb9a81e599f3bf9490c7",
+      "remote_sha": "c72738c829a7eccf5d7dcb9a81e599f3bf9490c7",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/finite_degree_polynomial_transport_budget_fresh_audit.md",
+      "local_sha": "b94974b0a145f340280cddf7d81404c94bdd35ee",
+      "remote_sha": "b94974b0a145f340280cddf7d81404c94bdd35ee",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/fixed_mask_restricted_tva.md",
+      "local_sha": "0555f5f3aedb0e39aa44a9bc5773610c102ce375",
+      "remote_sha": "0555f5f3aedb0e39aa44a9bc5773610c102ce375",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/full_posterior_shannon_centered_budget.md",
+      "local_sha": "0d3611159d2e899b79b06a85e68f78fb5e891aec",
+      "remote_sha": "0d3611159d2e899b79b06a85e68f78fb5e891aec",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/full_posterior_shannon_centered_budget_independent_audit.md",
+      "local_sha": "cfd0341feae3f4aa1d434383f30e5d5fc76c1b3c",
+      "remote_sha": "cfd0341feae3f4aa1d434383f30e5d5fc76c1b3c",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/full_posterior_shannon_kinetic_loss_sharpness.md",
+      "local_sha": "1c6b017a42cf0ff7188dbc7fb302f175985846c5",
+      "remote_sha": "1c6b017a42cf0ff7188dbc7fb302f175985846c5",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/full_posterior_shannon_logarithmic_sharpening.md",
+      "local_sha": "4ae5439b1002d838a3bdda3de6b1d0026a988dc0",
+      "remote_sha": "4ae5439b1002d838a3bdda3de6b1d0026a988dc0",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/intrinsic_posterior_band_budget.md",
+      "local_sha": "ea74a6fdda1e8be4db164333141906714b66caa8",
+      "remote_sha": "ea74a6fdda1e8be4db164333141906714b66caa8",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/inverse_pressure_heat_identity_audit.md",
+      "local_sha": "92ea38ccb07b9ef74ad80d23866d9e80fa57c0a6",
+      "remote_sha": "92ea38ccb07b9ef74ad80d23866d9e80fa57c0a6",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/inverse_pressure_rank_trace_criterion.md",
+      "local_sha": "1bef2bc4c52807268a3714e3459bfad669186ad8",
+      "remote_sha": "1bef2bc4c52807268a3714e3459bfad669186ad8",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_actual_l1_replacement_obstruction.md",
+      "local_sha": "7ff2d4eb1b2a0905716bd54c8a040c8f9ecd7deb",
+      "remote_sha": "7ff2d4eb1b2a0905716bd54c8a040c8f9ecd7deb",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_adaptive_scalar_replacement_corollary.md",
+      "local_sha": "7acf167d4b4805f75b11c70024e1a8562b281450",
+      "remote_sha": "7acf167d4b4805f75b11c70024e1a8562b281450",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_additive_actual_prior_audit.md",
+      "local_sha": "c508abd85ebe12bfb198ddb8758dcd631ce5860e",
+      "remote_sha": "c508abd85ebe12bfb198ddb8758dcd631ce5860e",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_affine_clock_extension.md",
+      "local_sha": "a5b5a55a23991473f90a15d2e6e25f5ea0fef032",
+      "remote_sha": "a5b5a55a23991473f90a15d2e6e25f5ea0fef032",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_affine_clock_independent_audit.md",
+      "local_sha": "80f85659a5a62cdf3ef1bece61ca9660b85ee324",
+      "remote_sha": "80f85659a5a62cdf3ef1bece61ca9660b85ee324",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_affine_phase_holder.md",
+      "local_sha": "f742c497161cc621635c0ddb6ffbe7a2e159e534",
+      "remote_sha": "f742c497161cc621635c0ddb6ffbe7a2e159e534",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_all_order_pair_rank_audit.md",
+      "local_sha": "2d47cac84d00f5790df5f8de25b3cb105d37345d",
+      "remote_sha": "2d47cac84d00f5790df5f8de25b3cb105d37345d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_all_order_replacement_obstruction.md",
+      "local_sha": "e64f66c8ba86dc2d9ed2bb1798ed6630f41fe3d7",
+      "remote_sha": "e64f66c8ba86dc2d9ed2bb1798ed6630f41fe3d7",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_angular_classical_realization_audit.md",
+      "local_sha": "3723228d085f4aafd5d2d8789e20a7491fcbcc59",
+      "remote_sha": "3723228d085f4aafd5d2d8789e20a7491fcbcc59",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_borel_graph_diagnostics.md",
+      "local_sha": "8db2d3927287d4923128e38012b1938e72ea8aeb",
+      "remote_sha": "8db2d3927287d4923128e38012b1938e72ea8aeb",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_bounded_jump_replacement_corollary.md",
+      "local_sha": "9ffeb23fb5fb2a147850e4bd492eb84ddf061128",
+      "remote_sha": "9ffeb23fb5fb2a147850e4bd492eb84ddf061128",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_cadlag_whole_graph.md",
+      "local_sha": "882d7e54a4294b05511a7ea41ef65c7fe7fbf393",
+      "remote_sha": "882d7e54a4294b05511a7ea41ef65c7fe7fbf393",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_cadlag_whole_graph_audit.md",
+      "local_sha": "be27759b8b04f39ebb8c6aaba0ebd8e8ac2a913d",
+      "remote_sha": "be27759b8b04f39ebb8c6aaba0ebd8e8ac2a913d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_cantor_split_audit.md",
+      "local_sha": "5de43df67f3160be26730f3d112567b0cb4fba92",
+      "remote_sha": "5de43df67f3160be26730f3d112567b0cb4fba92",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_cdf_binary_label_exclusion.md",
+      "local_sha": "44a364c240f9dde9970d5954ee3ab927af48729e",
+      "remote_sha": "44a364c240f9dde9970d5954ee3ab927af48729e",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_cdf_binary_label_exclusion_audit.md",
+      "local_sha": "7ef8ad39edfa4a916430af1fc87459b64ccee22e",
+      "remote_sha": "7ef8ad39edfa4a916430af1fc87459b64ccee22e",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_cdf_dual_integrability.md",
+      "local_sha": "1edbd417abeac611eade66e6152be06ff901b579",
+      "remote_sha": "1edbd417abeac611eade66e6152be06ff901b579",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_cdf_dual_integrability_audit.md",
+      "local_sha": "d60efa74363f02de252ec45ef705ef6431d82391",
+      "remote_sha": "d60efa74363f02de252ec45ef705ef6431d82391",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_cdf_rank_renormalization.md",
+      "local_sha": "e5fc3d8b8a7f75638787403d236aca8df2ea9782",
+      "remote_sha": "e5fc3d8b8a7f75638787403d236aca8df2ea9782",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_cdf_subcritical_focus_obstruction.md",
+      "local_sha": "6b4b4646b6af8b1a066eefde63267803edf7ba1a",
+      "remote_sha": "6b4b4646b6af8b1a066eefde63267803edf7ba1a",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_conditional_pair_trace_obstruction.md",
+      "local_sha": "984b43bfb17bd8acf98fb6fbd81defc50a7ffecc",
+      "remote_sha": "984b43bfb17bd8acf98fb6fbd81defc50a7ffecc",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_conditional_parent_renewal.md",
+      "local_sha": "b43f1972ec930a6068895cff77d6e17ad90df42f",
+      "remote_sha": "b43f1972ec930a6068895cff77d6e17ad90df42f",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_conditional_parent_renewal_audit.md",
+      "local_sha": "2be1bcc4712d3f548bbfa4d9c251a8173a339e70",
+      "remote_sha": "2be1bcc4712d3f548bbfa4d9c251a8173a339e70",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_conditional_restart_budget_audit.md",
+      "local_sha": "7cffbf21fcb0510c81d663a106e3ec945c4df61a",
+      "remote_sha": "7cffbf21fcb0510c81d663a106e3ec945c4df61a",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_continuous_whole_graph.md",
+      "local_sha": "febaa3d04bdb66e18db9b0155a6547ee25c28868",
+      "remote_sha": "febaa3d04bdb66e18db9b0155a6547ee25c28868",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_convex_entropy_source_gap.md",
+      "local_sha": "47465888954bb7709901e27d1f7c0962021f54cd",
+      "remote_sha": "47465888954bb7709901e27d1f7c0962021f54cd",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_critical_hyperplane.md",
+      "local_sha": "bb58c0655d632c0699c0adfedfcb3b70d8d68abc",
+      "remote_sha": "bb58c0655d632c0699c0adfedfcb3b70d8d68abc",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_critical_hyperplane_compactness_audit.md",
+      "local_sha": "af8b606ace9badd701a6603fabda7b283b7fbf85",
+      "remote_sha": "af8b606ace9badd701a6603fabda7b283b7fbf85",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_dense_focal_limit_audit.md",
+      "local_sha": "bc80a488f5e1091b03e87c5ab813d72c61f6c98c",
+      "remote_sha": "bc80a488f5e1091b03e87c5ab813d72c61f6c98c",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_finite_annulus_current_audit.md",
+      "local_sha": "07e391b3fe4460c686c031d6f164b2b61351c105",
+      "remote_sha": "07e391b3fe4460c686c031d6f164b2b61351c105",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_intrinsic_posterior_band_audit.md",
+      "local_sha": "cbcc579230b38df6bd9724bcd4929c83628a6093",
+      "remote_sha": "cbcc579230b38df6bd9724bcd4929c83628a6093",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_inverse_clock_graph.md",
+      "local_sha": "e9e7fd65d0bb522df7d6fc00ca3fd20c3872ddc0",
+      "remote_sha": "e9e7fd65d0bb522df7d6fc00ca3fd20c3872ddc0",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_inverse_pressure_audit.md",
+      "local_sha": "050ceda00d31d836cb46a5f1ca042330ce4021ba",
+      "remote_sha": "050ceda00d31d836cb46a5f1ca042330ce4021ba",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_kes_preterminal_density.md",
+      "local_sha": "bac3f28fb2bf60e03106447e04b040a702f38573",
+      "remote_sha": "bac3f28fb2bf60e03106447e04b040a702f38573",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_kes_preterminal_density_audit.md",
+      "local_sha": "47c16b316faea86e37b900f1d857c0a0ca6f7559",
+      "remote_sha": "47c16b316faea86e37b900f1d857c0a0ca6f7559",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_log_periodic_realization_audit.md",
+      "local_sha": "7cff083883d7fdd284d27de45bd3c8fa05eb4045",
+      "remote_sha": "7cff083883d7fdd284d27de45bd3c8fa05eb4045",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_markovization_scope.md",
+      "local_sha": "0d5d6695046b5ad6b75a84a87fe645e7817ebd05",
+      "remote_sha": "0d5d6695046b5ad6b75a84a87fe645e7817ebd05",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_monotone_extension_audit.md",
+      "local_sha": "f0d9f60d747c3e76925e8df4b40c2482e03b050b",
+      "remote_sha": "f0d9f60d747c3e76925e8df4b40c2482e03b050b",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_monotone_graph_exclusion.md",
+      "local_sha": "b8b87770c5d1ccde1ad1ff92bb16cfe136e196d6",
+      "remote_sha": "b8b87770c5d1ccde1ad1ff92bb16cfe136e196d6",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_monotone_relations_audit.md",
+      "local_sha": "c0b0fcb8c184427439da7cb430605b51d68bd324",
+      "remote_sha": "c0b0fcb8c184427439da7cb430605b51d68bd324",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_nonkinetic_krylov_source_scope.md",
+      "local_sha": "fbbedb74e0146fdeebee7b23a32ac3fbe49c9b0f",
+      "remote_sha": "fbbedb74e0146fdeebee7b23a32ac3fbe49c9b0f",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_optimized_window_holder_audit.md",
+      "local_sha": "c6fd869f732175a5f5edcf50da2f787e22fd4861",
+      "remote_sha": "c6fd869f732175a5f5edcf50da2f787e22fd4861",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_original_classical_row_budget_audit.md",
+      "local_sha": "f6619fd7aa30924ed52757b8749f159e0b62cfff",
+      "remote_sha": "f6619fd7aa30924ed52757b8749f159e0b62cfff",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_original_law_spatial_domination.md",
+      "local_sha": "40a62e217e9118f54d889d1f7dd9528051782d2c",
+      "remote_sha": "40a62e217e9118f54d889d1f7dd9528051782d2c",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_original_law_spatial_domination_audit.md",
+      "local_sha": "1e6a1da875430c8a5da6736d87e2fc3269a75348",
+      "remote_sha": "1e6a1da875430c8a5da6736d87e2fc3269a75348",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_pair_rank_estimates_audit.md",
+      "local_sha": "60cdf1d92ba561b67ec7357a10196c4acbfb30d1",
+      "remote_sha": "60cdf1d92ba561b67ec7357a10196c4acbfb30d1",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_planar_stationary_audit.md",
+      "local_sha": "1d95f524b204ffd8f0df0ad9ea10e59989e52dc0",
+      "remote_sha": "1d95f524b204ffd8f0df0ad9ea10e59989e52dc0",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_position_strong_markov.md",
+      "local_sha": "69e2e49837465a2469a5ad628948c07c44959cc3",
+      "remote_sha": "69e2e49837465a2469a5ad628948c07c44959cc3",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_pressure_compression_audit.md",
+      "local_sha": "ba8a1b3ac2bc7254bb630b7d4fdf88c1eeed63ef",
+      "remote_sha": "ba8a1b3ac2bc7254bb630b7d4fdf88c1eeed63ef",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_projected_monotone_graph.md",
+      "local_sha": "c93ed9d28b0f9352463c259b6beec75f9df763fd",
+      "remote_sha": "c93ed9d28b0f9352463c259b6beec75f9df763fd",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_quadratic_source_anomaly.md",
+      "local_sha": "0457857c602737b0d97683748c45b621afe84807",
+      "remote_sha": "0457857c602737b0d97683748c45b621afe84807",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_quadratic_source_anomaly_audit.md",
+      "local_sha": "c45ed371585007b9b4b3d569c649db0f00d75f00",
+      "remote_sha": "c45ed371585007b9b4b3d569c649db0f00d75f00",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_radial_window_variance_audit.md",
+      "local_sha": "92fde052755f7e116b27ec7a6f78882385765f22",
+      "remote_sha": "92fde052755f7e116b27ec7a6f78882385765f22",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_rank_derivative_martingale_identity.md",
+      "local_sha": "44de08565167a9b9ad3ebf804bc8cf0089fb15b7",
+      "remote_sha": "44de08565167a9b9ad3ebf804bc8cf0089fb15b7",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_rank_trace_bridge.md",
+      "local_sha": "fe7c3353ff0e29d41a612aa72d75c77709972f00",
+      "remote_sha": "fe7c3353ff0e29d41a612aa72d75c77709972f00",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_rank_trace_bridge_audit.md",
+      "local_sha": "af8e3e279af2b7165ea9ed45c59b805d6c266cbe",
+      "remote_sha": "af8e3e279af2b7165ea9ed45c59b805d6c266cbe",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_regression_loss_sharpness.md",
+      "local_sha": "65576c6d632e795bd40b735efece0bb6161e6e4d",
+      "remote_sha": "65576c6d632e795bd40b735efece0bb6161e6e4d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_replacement_martingale_calibration.md",
+      "local_sha": "a45e539f56117edc42c917e37126d0601de3cbdc",
+      "remote_sha": "a45e539f56117edc42c917e37126d0601de3cbdc",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_reverse_dissipative_scope.md",
+      "local_sha": "7728640b4524b5870d907d4851cd77e91d2cc356",
+      "remote_sha": "7728640b4524b5870d907d4851cd77e91d2cc356",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_spatial_ui_identification_audit.md",
+      "local_sha": "30ef16e9e3a7ef7e0e5aa041b33ad140e9b41e3a",
+      "remote_sha": "30ef16e9e3a7ef7e0e5aa041b33ad140e9b41e3a",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_temporal_crossing_audit.md",
+      "local_sha": "94cea0db3ef033a75c8e9bad057249db812c12f1",
+      "remote_sha": "94cea0db3ef033a75c8e9bad057249db812c12f1",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_temporal_everywhere_oscillation.md",
+      "local_sha": "fa83c024b7e26805514716814da3db61c556df75",
+      "remote_sha": "fa83c024b7e26805514716814da3db61c556df75",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_temporal_everywhere_oscillation_audit.md",
+      "local_sha": "fc696fa74b89879372fbf2a8fafb7b12f697b1ec",
+      "remote_sha": "fc696fa74b89879372fbf2a8fafb7b12f697b1ec",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/label_rigidity_time_integrable_row_budget.md",
+      "local_sha": "9cebf8197fc83966993828eaef66c716821f5cbe",
+      "remote_sha": "9cebf8197fc83966993828eaef66c716821f5cbe",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/manifest.json",
+      "local_sha": "2297a3f2770cf7307f02d0e608db8715c8c57d31",
+      "remote_sha": "2297a3f2770cf7307f02d0e608db8715c8c57d31",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/mixed_current_covariance_audit.md",
+      "local_sha": "0b62fa8934d5297c48127ce00b86b2a735299973",
+      "remote_sha": "0b62fa8934d5297c48127ce00b86b2a735299973",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/mixed_current_covariance_obstruction.md",
+      "local_sha": "60e2101cf768cba55aeea9f6ce9b2b5ce5020006",
+      "remote_sha": "60e2101cf768cba55aeea9f6ce9b2b5ce5020006",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/mixed_current_finite_band_homogenization.md",
+      "local_sha": "f48b4cb2ea5c06df08950484e8383c8cf4fb1ca3",
+      "remote_sha": "f48b4cb2ea5c06df08950484e8383c8cf4fb1ca3",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/natural_scale_weighted_covariance_coercivity.md",
+      "local_sha": "b64896b6faf6a2e5044ddf9d4c87f6c232829aae",
+      "remote_sha": "b64896b6faf6a2e5044ddf9d4c87f6c232829aae",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/natural_scale_weighted_covariance_coercivity_audit.md",
+      "local_sha": "cf62733957ca355b4cc06bb1c82f79008fd33729",
+      "remote_sha": "cf62733957ca355b4cc06bb1c82f79008fd33729",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/original_classical_angular_row_budget_realization.md",
+      "local_sha": "a3f4a9886ab4fb8fa37928281a8c32f70c542f99",
+      "remote_sha": "a3f4a9886ab4fb8fa37928281a8c32f70c542f99",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/original_classical_log_periodic_realization.md",
+      "local_sha": "7c4c13f36ccfd97fc72d37da0fc283f02020e3ac",
+      "remote_sha": "7c4c13f36ccfd97fc72d37da0fc283f02020e3ac",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/original_classical_row_budget_martingale_realization.md",
+      "local_sha": "068d2fd8522ac6671baa878b2fabea2983697aa6",
+      "remote_sha": "068d2fd8522ac6671baa878b2fabea2983697aa6",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/pair_crossing_all_order_fractional_extension.md",
+      "local_sha": "53828494c10f47072d2a4bb05b78db0cabd27353",
+      "remote_sha": "53828494c10f47072d2a4bb05b78db0cabd27353",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/pair_crossing_fractional_position_rank_regularity.md",
+      "local_sha": "6c6efaf9a8b7022cec2d03bcff9355f9c39283e7",
+      "remote_sha": "6c6efaf9a8b7022cec2d03bcff9355f9c39283e7",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/pair_crossing_rank_trace_budget.md",
+      "local_sha": "4496347fca0cc83cc55134fe1ed5e38ebd7a7ae0",
+      "remote_sha": "4496347fca0cc83cc55134fe1ed5e38ebd7a7ae0",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/planar_stationary_holder_all_velocity_dimensions.md",
+      "local_sha": "ca515cb48068f2035f7e33d02cae35c98bcd2384",
+      "remote_sha": "ca515cb48068f2035f7e33d02cae35c98bcd2384",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/polynomial_degree_observation_floor.md",
+      "local_sha": "a3e5259be7278ba7b97db6908e51f6bcaab92885",
+      "remote_sha": "a3e5259be7278ba7b97db6908e51f6bcaab92885",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/radial_channel_entropy_extension.md",
+      "local_sha": "2a76edc3f9e01af8677fdbdc7f11df06e2387a6f",
+      "remote_sha": "2a76edc3f9e01af8677fdbdc7f11df06e2387a6f",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/radial_channel_entropy_extension_audit.md",
+      "local_sha": "58c9fa169ca3842e5411bbe12e82153be666093c",
+      "remote_sha": "58c9fa169ca3842e5411bbe12e82153be666093c",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/rank_derivative_pressure_compression_probe.md",
+      "local_sha": "6d48ad15f2256321d113b11809d76e6f1729c8f2",
+      "remote_sha": "6d48ad15f2256321d113b11809d76e6f1729c8f2",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_additive_actual_prior_replacement.md",
+      "local_sha": "99b471bb42079e2237f1b8135d831d669ea693b6",
+      "remote_sha": "99b471bb42079e2237f1b8135d831d669ea693b6",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_additive_calibration.md",
+      "local_sha": "d872431435b2956c355a3a549f0186ce9b43a048",
+      "remote_sha": "d872431435b2956c355a3a549f0186ce9b43a048",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_additive_martingale_besov_calibration.md",
+      "local_sha": "b2ee2dde19f230e2615a138089fdd22f4a7f3005",
+      "remote_sha": "b2ee2dde19f230e2615a138089fdd22f4a7f3005",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_additive_vanishing_audit.md",
+      "local_sha": "11607b507c5d8a62fb9982f5a08e1980d07a85ec",
+      "remote_sha": "11607b507c5d8a62fb9982f5a08e1980d07a85ec",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_augmented_scalar_viscosity_holder.md",
+      "local_sha": "cbef58ecc2b2f208b3ba33bf1322417d9d2b2a63",
+      "remote_sha": "cbef58ecc2b2f208b3ba33bf1322417d9d2b2a63",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_ballistic_weight_quadratic_production.md",
+      "local_sha": "b2d447a5288200e28828e7810183b273434e0d3b",
+      "remote_sha": "b2d447a5288200e28828e7810183b273434e0d3b",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_fast_cell_old_head_audit.md",
+      "local_sha": "52457287b4689c93c83f8a42311da625fd004a8f",
+      "remote_sha": "52457287b4689c93c83f8a42311da625fd004a8f",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_finite_difference_girsanov_overlap.md",
+      "local_sha": "58483b2c8a38aed7e6c931d1e51c304f8ab0a0f3",
+      "remote_sha": "58483b2c8a38aed7e6c931d1e51c304f8ab0a0f3",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_finite_difference_girsanov_overlap_audit.md",
+      "local_sha": "5492b5920106d481dec05c47895b687f5e0cb1a1",
+      "remote_sha": "5492b5920106d481dec05c47895b687f5e0cb1a1",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_fixed_endpoint_entropy_failure.md",
+      "local_sha": "bd72224d554aa58b38e6c0dd31671ebf53d2cc89",
+      "remote_sha": "bd72224d554aa58b38e6c0dd31671ebf53d2cc89",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_fixed_endpoint_entropy_failure_audit.md",
+      "local_sha": "35990a0a96f543b443cf9ffede56f5eb7824e568",
+      "remote_sha": "35990a0a96f543b443cf9ffede56f5eb7824e568",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_fixed_mask_restricted_tva_audit.md",
+      "local_sha": "139a3d9145b67c91823f2ddc3c2083b5e3c2f967",
+      "remote_sha": "139a3d9145b67c91823f2ddc3c2083b5e3c2f967",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_full_class_envelope_cutoff_diagnostic.md",
+      "local_sha": "6fac4ef5a9bf5f7a6c23a9ad64a9170fc5d39138",
+      "remote_sha": "6fac4ef5a9bf5f7a6c23a9ad64a9170fc5d39138",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_log_variance_flux_diagnostic.md",
+      "local_sha": "0ff0640d776680184be97ccd41c46cc2a6fb9034",
+      "remote_sha": "0ff0640d776680184be97ccd41c46cc2a6fb9034",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_log_variance_flux_independent_audit.md",
+      "local_sha": "5320fea7ac0a605f0411a9117d73d0bfdc936bb5",
+      "remote_sha": "5320fea7ac0a605f0411a9117d73d0bfdc936bb5",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_nonperiodic_selector_obstruction.md",
+      "local_sha": "335e95aff72b01207c6b91e9dc5b0d4520d09d76",
+      "remote_sha": "335e95aff72b01207c6b91e9dc5b0d4520d09d76",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_nonproduct_ui_residual_transfer.md",
+      "local_sha": "9ea06b7ab3d690239d19ac7988881fb02d09a5ce",
+      "remote_sha": "9ea06b7ab3d690239d19ac7988881fb02d09a5ce",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_path_entropy.md",
+      "local_sha": "7afa85b361c9c2758a9e533e3df66b01736ec6cd",
+      "remote_sha": "7afa85b361c9c2758a9e533e3df66b01736ec6cd",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_position_strong_markov_audit.md",
+      "local_sha": "7388c7cdafd68d353472a918c7962e2c071a7332",
+      "remote_sha": "7388c7cdafd68d353472a918c7962e2c071a7332",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_positive_besov_saturation.md",
+      "local_sha": "f27a707eba087559b69cc05cc57cd6f65b8201c5",
+      "remote_sha": "f27a707eba087559b69cc05cc57cd6f65b8201c5",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_projected_entropy_criterion.md",
+      "local_sha": "478c79273dc7200c41523f783f15d2b6b7d828c1",
+      "remote_sha": "478c79273dc7200c41523f783f15d2b6b7d828c1",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_projected_score.md",
+      "local_sha": "9a86e98169e64019d939ea18a103b7a9f8c3dcee",
+      "remote_sha": "9a86e98169e64019d939ea18a103b7a9f8c3dcee",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_replacement_martingale_calibration_audit.md",
+      "local_sha": "2ff239d311db1caa39b9a8e52d8bb1bee4cb706a",
+      "remote_sha": "2ff239d311db1caa39b9a8e52d8bb1bee4cb706a",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_reverse_dissipative_audit.md",
+      "local_sha": "5439648f9683c6ae1a2c02a8038282ad7576d166",
+      "remote_sha": "5439648f9683c6ae1a2c02a8038282ad7576d166",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_score_defect_localization.md",
+      "local_sha": "d1fd24297a867b840ab74dbb649fa7334a9855dc",
+      "remote_sha": "d1fd24297a867b840ab74dbb649fa7334a9855dc",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_score_independent_audit.md",
+      "local_sha": "fbe083d49ea7779f7b17d082b045735d33c8c0fb",
+      "remote_sha": "fbe083d49ea7779f7b17d082b045735d33c8c0fb",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_singular_velocity_product_audit.md",
+      "local_sha": "8ae1ddefdc1b78f48babf5f8ba1459159c32891a",
+      "remote_sha": "8ae1ddefdc1b78f48babf5f8ba1459159c32891a",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_sliding_log_square_holder_audit.md",
+      "local_sha": "4b82a245415b0cf83b51fa29d803e0283b3aca65",
+      "remote_sha": "4b82a245415b0cf83b51fa29d803e0283b3aca65",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_smooth_selector_radial_obstruction.md",
+      "local_sha": "f534a6c1666bfb74f1ea4de05dcf6e4ccfd57b05",
+      "remote_sha": "f534a6c1666bfb74f1ea4de05dcf6e4ccfd57b05",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_sparse_annulus_restricted_tva_audit.md",
+      "local_sha": "b3269ba2f5a9615a77a5c5c4defd8ae87327a46a",
+      "remote_sha": "b3269ba2f5a9615a77a5c5c4defd8ae87327a46a",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_spatial_ui_velocity_continuity_identification.md",
+      "local_sha": "de5de1b0c03213aa2b37ec99aae6631e6a9a03d5",
+      "remote_sha": "de5de1b0c03213aa2b37ec99aae6631e6a9a03d5",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_temporal_crossing_criterion.md",
+      "local_sha": "2002e9321a16ce454131f5f5a59ba5c51b6f541d",
+      "remote_sha": "2002e9321a16ce454131f5f5a59ba5c51b6f541d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_temporal_shell_recursion_audit.md",
+      "local_sha": "c3862d490e0894d77f3fb6459e6fffa4ac2b8fbe",
+      "remote_sha": "c3862d490e0894d77f3fb6459e6fffa4ac2b8fbe",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_time_dependent_sliding_log_square_holder.md",
+      "local_sha": "08893540acd999cd5ccdedbb43f4210944d19fcf",
+      "remote_sha": "08893540acd999cd5ccdedbb43f4210944d19fcf",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_time_endpoint_phase_closure_audit.md",
+      "local_sha": "40b007b508e3d97d98106d13478959309f9ebb9d",
+      "remote_sha": "40b007b508e3d97d98106d13478959309f9ebb9d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_time_endpoint_temporal_regularization.md",
+      "local_sha": "0b71b3f2134add1cac7d8e35c89989ad786207f9",
+      "remote_sha": "0b71b3f2134add1cac7d8e35c89989ad786207f9",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_two_anchor_channel_diagnostic_audit.md",
+      "local_sha": "1f15684b966a6484c2e9cdbe54c074284dc5bae5",
+      "remote_sha": "1f15684b966a6484c2e9cdbe54c074284dc5bae5",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_uniform_conditional_entropy_audit.md",
+      "local_sha": "7f99515e1f980d1b89c043e311ae26df8fe96a0f",
+      "remote_sha": "7f99515e1f980d1b89c043e311ae26df8fe96a0f",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/reset_trace_weighted_selector_budget_bridge.md",
+      "local_sha": "f03f7b1e1fa7f4f51ff9a5cc0ae5673f5dd2db76",
+      "remote_sha": "f03f7b1e1fa7f4f51ff9a5cc0ae5673f5dd2db76",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/riccati_escaping_extrema_independent_audit.md",
+      "local_sha": "de33689a024125c1a9984914793c662da20e7da5",
+      "remote_sha": "de33689a024125c1a9984914793c662da20e7da5",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/riccati_explosion_realization_independent_audit.md",
+      "local_sha": "c2eeb2f8e535896df8363a12b5d69e8de2c16a17",
+      "remote_sha": "c2eeb2f8e535896df8363a12b5d69e8de2c16a17",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/riccati_moving_frame_independent_audit.md",
+      "local_sha": "e0bbc03b28ecf363da904ced9fcdc4e243d0bb7d",
+      "remote_sha": "e0bbc03b28ecf363da904ced9fcdc4e243d0bb7d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/riccati_outflow_overshoot_independent_audit.md",
+      "local_sha": "414a8034c202e7552de8a567617fdc1a4f750bab",
+      "remote_sha": "414a8034c202e7552de8a567617fdc1a4f750bab",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/root_fifth_results_audit.md",
+      "local_sha": "747687c3e3fbc904dba45042cd22a3f1bf661fc5",
+      "remote_sha": "747687c3e3fbc904dba45042cd22a3f1bf661fc5",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/root_final_frontier_reconstruction.md",
+      "local_sha": "e3cc9a687ee4e84e91eb84321e2d316b4a9d96fb",
+      "remote_sha": "e3cc9a687ee4e84e91eb84321e2d316b4a9d96fb",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/root_first_results_audit.md",
+      "local_sha": "37746dec6d454dd008c613ae57859aa5bd75f3fc",
+      "remote_sha": "37746dec6d454dd008c613ae57859aa5bd75f3fc",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/root_fourth_results_audit.md",
+      "local_sha": "5e3d2281da79fd1dd48c9e0cc312befa94b6e877",
+      "remote_sha": "5e3d2281da79fd1dd48c9e0cc312befa94b6e877",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/root_second_results_audit.md",
+      "local_sha": "6bb2727436a28525caa5a68ba0ad675ac7b9f45d",
+      "remote_sha": "6bb2727436a28525caa5a68ba0ad675ac7b9f45d",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/root_sixth_results_audit.md",
+      "local_sha": "01fb26fb2148f9052ed782d97c79216fde4ca73f",
+      "remote_sha": "01fb26fb2148f9052ed782d97c79216fde4ca73f",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/root_third_results_audit.md",
+      "local_sha": "d0c41b247daa10a025dc03deca1e54e96b0b6318",
+      "remote_sha": "d0c41b247daa10a025dc03deca1e54e96b0b6318",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/sharp_profile_conditional_logarithmic_separation.md",
+      "local_sha": "766c76142ace8a00585203303dc942847864ab49",
+      "remote_sha": "766c76142ace8a00585203303dc942847864ab49",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/small_solution_increment_linear_replacement_obstruction.md",
+      "local_sha": "43add3410485bcfefaa6169f6ac33e087d80f3f0",
+      "remote_sha": "43add3410485bcfefaa6169f6ac33e087d80f3f0",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/sparse_annulus_holder_independent_audit.md",
+      "local_sha": "e778b0e564820bcc32060b5f6d93a634f4d6acc9",
+      "remote_sha": "e778b0e564820bcc32060b5f6d93a634f4d6acc9",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/sparse_annulus_restricted_tva.md",
+      "local_sha": "22b7bc61cd4a731a5086e0ad3d592c95e65228fe",
+      "remote_sha": "22b7bc61cd4a731a5086e0ad3d592c95e65228fe",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/sublinear_observed_coercivity_free_law_obstruction.md",
+      "local_sha": "765f0b13ebfb46cf04fefff97ab0bd4f795ab44b",
+      "remote_sha": "765f0b13ebfb46cf04fefff97ab0bd4f795ab44b",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/sublinear_observed_coercivity_free_law_obstruction_audit.md",
+      "local_sha": "ad523364d8cba88c26810af3e8b2da1fe3dbfe86",
+      "remote_sha": "ad523364d8cba88c26810af3e8b2da1fe3dbfe86",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/tagged_full_support_dense_covariance_audit.md",
+      "local_sha": "30964be0acf3d3b561719f5dee26f914026763da",
+      "remote_sha": "30964be0acf3d3b561719f5dee26f914026763da",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/tagged_full_support_dense_covariance_degeneracy.md",
+      "local_sha": "4485189182ba4780faeb435e6d169f94bf32ab90",
+      "remote_sha": "4485189182ba4780faeb435e6d169f94bf32ab90",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/temporal_binary_regression_system.md",
+      "local_sha": "5cdf2d3b0e4ad31c7eae853d0fffbc2763effcdb",
+      "remote_sha": "5cdf2d3b0e4ad31c7eae853d0fffbc2763effcdb",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/temporal_binary_regression_system_audit.md",
+      "local_sha": "f74608a52a0591259a0772cdda7a815bb64ec0cd",
+      "remote_sha": "f74608a52a0591259a0772cdda7a815bb64ec0cd",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/uniform_conditional_entropy_closure.md",
+      "local_sha": "c62c68e07c0ff1aea103ba2bf5902daa6be474ae",
+      "remote_sha": "c62c68e07c0ff1aea103ba2bf5902daa6be474ae",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/vector_planar_angular_independent_audit.md",
+      "local_sha": "9588816d8d226b7d8a7f17aa67b0ab7cdf5f50bc",
+      "remote_sha": "9588816d8d226b7d8a7f17aa67b0ab7cdf5f50bc",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/weighted_variance_singular_flux_audit.md",
+      "local_sha": "ce42ca3d8c6dfb0b9cb27f6ec9038ff9f24ef537",
+      "remote_sha": "ce42ca3d8c6dfb0b9cb27f6ec9038ff9f24ef537",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/weighted_variance_singular_flux_probe.md",
+      "local_sha": "bff03d0a61fee5a60651651dcf960dbbc6482cf9",
+      "remote_sha": "bff03d0a61fee5a60651651dcf960dbbc6482cf9",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/weighted_velocity_variance_production.md",
+      "local_sha": "27e52adeddb792386f171ec2e2f4fda440e605af",
+      "remote_sha": "27e52adeddb792386f171ec2e2f4fda440e605af",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "research/2026-10-28-window/weighted_velocity_variance_production_audit.md",
+      "local_sha": "e83e2abda517b020ad856dc2cfc1fbada7c8132e",
+      "remote_sha": "e83e2abda517b020ad856dc2cfc1fbada7c8132e",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "reset_source_singular_flux_obstruction_20261027a.md",
+      "local_sha": "62e701983a58718ca3a50f68ba0b96979c54b995",
+      "remote_sha": "62e701983a58718ca3a50f68ba0b96979c54b995",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "same_time_sharp_failure_profiles_20261027a.md",
+      "local_sha": "13af34dfef791bb2d2ff03f3a6b14ffc1cb20e43",
+      "remote_sha": "13af34dfef791bb2d2ff03f3a6b14ffc1cb20e43",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "sharp_profile_relaxed_martingale_realization_20261027a.md",
+      "local_sha": "74b07ee9ef94a56ec8cd337d53bcc21f7a6770ff",
+      "remote_sha": "24bf43568433987c8b6f000bae1ca60d227d8b25",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "sharp_temporal_extension_of_same_time_profiles_20261027a.md",
+      "local_sha": "a1de247bcedcfc1a67087f94cacc7252ab3a76b2",
+      "remote_sha": "a1de247bcedcfc1a67087f94cacc7252ab3a76b2",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "smooth_velocity_entropy.md",
+      "local_sha": "7e7e9937ec11e026566d13302aeb4b567eaac1d2",
+      "remote_sha": "3253de03ad11673a6fbecbe7ab49e7a863259454",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "stable_copy_interval_score_source_check_20261027a.md",
+      "local_sha": "4fd0d51accbfde66f5f49406cf8440dc7daf6f2e",
+      "remote_sha": "b9622a2d549f9a27696336b54724d206522d3da1",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "standard_unrevealed_future_copy_balance_20261027a.md",
+      "local_sha": "a0dce54f8eacae17ec9d1695d0471684c04f55b7",
+      "remote_sha": "e408d5a447d86aa2e26fb8b807dcd2c12fbe1967",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "stationary_holder.md",
+      "local_sha": "6284deb73f74ef832b40ac7e9d3773ce692776c7",
+      "remote_sha": "6284deb73f74ef832b40ac7e9d3773ce692776c7",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    },
+    {
+      "path": "stationary_subcritical_growth_profile_20261027a.md",
+      "local_sha": "88cb070b3db5cfbcd94442ae5f7d2ddba87cafb5",
+      "remote_sha": "422f31fa0df72017524b771b3fd8ead71fa72006",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "time_dependent_hilbert_factor_entropy_20261027a.md",
+      "local_sha": "67cf96023a95ffaf04c4b414c19d1398596f8192",
+      "remote_sha": "eff91afb0c68f258a3da65c19a9ef658eb9bef95",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "two_sided_classical_viscosity_approximation_20261027a.md",
+      "local_sha": "2456b79d020ba11cfe5a1ac7704febdd56787a35",
+      "remote_sha": "4ea38731d3b7478b40173aba2bde5e2674200c79",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "vector_focus_bank_receiver_calibration_20261026b.md",
+      "local_sha": "d20fb8052a33a0d0f4f30f9985111752f1dcd8b2",
+      "remote_sha": "3af90659bfd6e7d40ade327b0ffca417f5c1363a",
+      "status": "one_extra_trailing_newline",
+      "archived_paths": null
+    },
+    {
+      "path": "velocity_slab.md",
+      "local_sha": "3f65b913c359299715b94c7002dc9d2f8d9a5619",
+      "remote_sha": "3f65b913c359299715b94c7002dc9d2f8d9a5619",
+      "status": "exact_remote_match",
+      "archived_paths": null
+    }
+  ]
+}

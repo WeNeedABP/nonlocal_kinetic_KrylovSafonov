@@ -1,0 +1,10 @@
+{
+  "commit": "f62fa76e18f1267d1e91537ea6df645377f91140",
+  "tree": "1e26c9b5e4622e1583019e63c78f92e16c4b5c53",
+  "remote_readback_utc": "2026-10-28T17:09:38Z",
+  "local_final_verification_utc": "2026-10-28T17:09:50.598667+00:00",
+  "pending_research_files": [],
+  "verified_local_paths": 278,
+  "boundary_utc": "2026-10-28T17:07:37.131287+00:00",
+  "target_status": "UNRESOLVED"
+}

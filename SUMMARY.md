@@ -179,3 +179,29 @@ Eleventh continuation milestone: [bounded-degree algebraic phase interfaces](res
 ## Branch consolidation — 29 October 2026
 
 Both research streams are now read together on `main`. See the [consolidation record](research/2026-10-29-branch-consolidation/README.md), [window-a result map](research/2026-10-28-window/README.md), and [window-b result map](research/2026-10-28-continuation/README.md). Original conflicting root documents are preserved byte-for-byte under `research/2026-10-29-branch-consolidation/originals/`. Historical branch and active-window statements below their dated headings describe earlier snapshots; both research windows are closed. The exact target is unchanged and unresolved.
+
+
+## Final preservation wrap-up — 29 October 2026
+
+All local research artifacts are accounted for on consolidated `main`. Historical active-window and pending-audit descriptions above retain their snapshot meaning; both windows are closed. The unrestricted target remains unresolved.
+
+FILE: research/2026-10-29-wrapup/README.md
+SOURCE_HASH: 648a62f99a19f2f5e029c7bf232de3c0a55348c8
+SUMMARY: Final wrap-up and navigation. Preservation-only review; both histories retained and no new mathematical claim.
+READ_NEXT: research/2026-10-29-wrapup/README.md; checkpoint.md.
+
+FILE: research/2026-10-29-wrapup/verification.json
+SOURCE_HASH: 1b518bab12e155a8d54040e8c87b104986ad5218
+SUMMARY: Exact per-file preservation evidence. 316 local files classified against complete merged tree; no missing substantive artifact.
+READ_NEXT: research/2026-10-29-wrapup/README.md; checkpoint.md.
+
+FILE: research/2026-10-29-wrapup/window_a_push_receipt.json
+SOURCE_HASH: cf2a376302e61af17d009613c11503aaa818ac7f
+SUMMARY: Historical final push and boundary receipt. Observed timing and successful window-a synchronization; not a new execution window.
+READ_NEXT: research/2026-10-29-wrapup/README.md; checkpoint.md.
+
+FILE: checkpoint.md
+SOURCE_HASH: 4ca99ceb7ce32bc9121a97d4190853e6f38f5677
+SUMMARY: Consolidated final checkpoint. Exact target unchanged; unrestricted communication/current and inverse-pressure obligations remain open.
+READ_NEXT: research/2026-10-29-wrapup/README.md; checkpoint.md.
+

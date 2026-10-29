@@ -1,5 +1,8 @@
 # Consolidated research state — 29 October 2026
 
+**Final wrap-up, 29 October:** all 316 local research files were accounted for against consolidated `main`; no unique research artifact remains only in scratch. See the [preservation audit](research/2026-10-29-wrapup/README.md) and its exact per-file verification. Both windows remain closed. The historical active-worker assignments below are not running tasks.
+
+
 **Current branch: `main`. Exact unrestricted target: UNRESOLVED.** This consolidation preserves both research histories; it does not start another research window or change any mathematical proof. The complete target below is byte-identical on both input branches and in `launch_message.txt`.
 
 Read both the [window-a result map](research/2026-10-28-window/README.md) and the [continuation result map](research/2026-10-28-continuation/README.md). Their source indexes and manifests are retained unchanged. The [consolidation record](research/2026-10-29-branch-consolidation/README.md) identifies both merge parents and exact archived versions of all three conflicting root documents. All earlier branch names and execution states inside the historical milestone records below are historical; both eight-hour windows are closed.
@@ -325,7 +328,7 @@ PBS (f27a707eba087559b69cc05cc57cd6f65b8201c5), audited 98d89d90a8f51792da59ab0e
 
 1. Root/reset_trace: test WSB's fixed-budget weighted residual against the SPECIAL sharp failure family, retaining both anchors and actual PDE slack. Smooth selectors need not belong to angular or bounded-period classes; simple moving-cutoff certificates degenerate.
 2. mixed_current/label_rigidity: investigate the exact nonlinear transport term in the actual rank-derivative identity. Product-space conditional UI, not averaged crossing density, would close the trace. Retain actual stable production and the physical-time initial tag.
-3. entropy_approximation and child: audit and finish the general channel-window entropy route, then test whether the two-anchor failure structure controls ACTUAL posterior radial complexity beyond the coefficient-only RCH lower bound. Small one-color source/energy budgets alone do not pay scalar replacement.
+3. Future continuation: use the completed, audited CWH/UCE channel-window route to test whether the two-anchor failure structure controls ACTUAL posterior radial complexity beyond the coefficient-only RCH lower bound. Small one-color source/energy budgets alone do not pay scalar replacement.
 4. counterexample_probe: independently audit the newest composition and actual-law obstructions. Dense focal refinements still require quantitative carrier tightness and a common identified limiting generator; vanishing activity converges to the free law.
 5. Preserve the earlier alternatives: a changing-reset-law predictor at the FRTC/CPO scale or payment of the original fixed-positive-horizon mixed reveal current. None follows from the new proper-class theorems, endpoint smoothing, fractional rank regularity or a frozen prior.
 
