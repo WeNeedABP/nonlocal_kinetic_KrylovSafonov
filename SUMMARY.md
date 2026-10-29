@@ -1,3 +1,35 @@
+# Current continuation index
+
+## 29 October 2026 active window
+
+New fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Main is active; unrestricted exact target unresolved. Use [current result map](research/2026-10-29-window/README.md) and [exact current source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). Prior execution/status statements and old root-document hashes below are historical; their supporting sources remain preserved.
+
+FILE: README.md
+SOURCE_HASH: 021532de34b6e0f82cb6b51acbe272bdcd239b05
+SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; read exact scopes before relying on summaries.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; current-window index records new proofs, conditions, candidates and audits.
+READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
+
+FILE: checkpoint.md
+SOURCE_HASH: f258bbbbd0d663af92f6bb11870233e17a0ef9af
+SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; read exact scopes before relying on summaries.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; current-window index records new proofs, conditions, candidates and audits.
+READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
+
+FILE: execution_window_20261029_8h.md
+SOURCE_HASH: 0e3cac3c372af54b393f14780eabd8c9048191e8
+SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; read exact scopes before relying on summaries.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; current-window index records new proofs, conditions, candidates and audits.
+READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
+
+FILE: mathematical_research_goal.md
+SOURCE_HASH: 64805277286a091ae28f0cbea6b485e5fb8ce8d3
+SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; read exact scopes before relying on summaries.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; current-window index records new proofs, conditions, candidates and audits.
+READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
+
+---
+
 # Research source index
 
 The exact unrestricted all-order target is unresolved. Start with [README.md](README.md)

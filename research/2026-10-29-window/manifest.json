@@ -1,0 +1,104 @@
+{
+  "initial_head": "abfed665e14f030cd60416619a33b5310ee7d4aa",
+  "start_utc": "2026-10-29T16:16:04Z",
+  "fixed_deadline_utc": "2026-10-30T00:16:04Z",
+  "status": "active",
+  "mathematical_target": "unresolved",
+  "files": [
+    {
+      "path": "research/2026-10-29-window/README.md",
+      "sha": "40adc2dc741e0ef1faaaf3801784ec774585299f",
+      "status": "CURRENT navigation"
+    },
+    {
+      "path": "research/2026-10-29-window/binary_actual_diagonal_ambiguity_divergence.md",
+      "sha": "c7c5f2c1dcb6b3c06000d23d3b17043c039e50ac",
+      "status": "IDEA; written candidate pending root review"
+    },
+    {
+      "path": "research/2026-10-29-window/binary_squared_ambiguity_current.md",
+      "sha": "ec8c7d7969fa34837f96dcd64cad3fe875173d6e",
+      "status": "CHECKED auxiliary"
+    },
+    {
+      "path": "research/2026-10-29-window/binary_sticky_source_interface_check.md",
+      "sha": "9364a7b5e11f41b95d1bc30a64473877790d5c96",
+      "status": "IDEA; pending review"
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_boundary_bump_transport_obstruction.md",
+      "sha": "ce35c49adfb9790688ae2d93159d724682f2f07c",
+      "status": "IDEA; written candidate pending review"
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_common_floor_shape_obstruction.md",
+      "sha": "7b4c6276766f779863c83dd7c58f631207d0cea1",
+      "status": "IDEA; written candidate pending review"
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_fixed_shape_full_obstruction.md",
+      "sha": "9223a58ee2472fcbed2762dc04d492b334932300",
+      "status": "CHECKED method obstruction"
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_normalized_shape_compactness_obstruction.md",
+      "sha": "14782ba1b105e72c61d614ca985b0be505bbbab6",
+      "status": "CHECKED method obstruction"
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_strict_log_direct_contact_bridge.md",
+      "sha": "49b7303f79564984f8c4d074bf2cfcc0ab49f9a8",
+      "status": "CHECKED CONDITIONAL"
+    },
+    {
+      "path": "research/2026-10-29-window/coupling_warped_log_probe_report.md",
+      "sha": "fd97706cf96863561851adf1c6d1cb0debeacb31",
+      "status": "IDEA; pending review"
+    },
+    {
+      "path": "research/2026-10-29-window/initial_checkpoint.md",
+      "sha": "4ca99ceb7ce32bc9121a97d4190853e6f38f5677",
+      "status": "HISTORICAL exact archive"
+    },
+    {
+      "path": "research/2026-10-29-window/root_binary_and_log_trace_audit.md",
+      "sha": "87d46247ea4c5ae7d218d219623547eebeb13b53",
+      "status": "CHECKED scoped review"
+    },
+    {
+      "path": "research/2026-10-29-window/root_coupling_first_audit.md",
+      "sha": "428ef104ffb7850c00c7a9eedf3cf91afb2ce03f",
+      "status": "CHECKED scoped review"
+    },
+    {
+      "path": "research/2026-10-29-window/root_critical_density_and_flux_audit.md",
+      "sha": "edb34ffe5d169390c33527dd0db0896ff4f29f48",
+      "status": "CHECKED scoped review"
+    },
+    {
+      "path": "research/2026-10-29-window/root_matrix_pressure_entropy.md",
+      "sha": "2cfd792ddee298a6fb368978e95f2f5f427ad6a4",
+      "status": "CHECKED auxiliary identities / CONDITIONAL density"
+    },
+    {
+      "path": "research/2026-10-29-window/trace_critical_log_pressure_criterion.md",
+      "sha": "524864f1ebccfc697a628920a798ce8568c46ca6",
+      "status": "CHECKED CONDITIONAL"
+    },
+    {
+      "path": "research/2026-10-29-window/trace_critical_pressure_l2_label_exclusion.md",
+      "sha": "a4c810e084121bc9677b2090b217d15a1cdb2232",
+      "status": "CHECKED CONDITIONAL"
+    },
+    {
+      "path": "research/2026-10-29-window/trace_matrix_pressure_independent_audit.md",
+      "sha": "f8a08cda6e0d4250699a7278e04f2355d44beaef",
+      "status": "CHECKED separate review"
+    },
+    {
+      "path": "research/2026-10-29-window/trace_pressure_flux_sign_obstruction.md",
+      "sha": "bd0902711a535feb4479ee14309272f6be00712c",
+      "status": "CHECKED actual-law diagnostic"
+    }
+  ]
+}
