@@ -1,10 +1,10 @@
 # Current-window source index
 
-Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Eleventh milestone. Hashes identify Git blobs, not proof certificates.
+Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Twelfth milestone. Hashes identify Git blobs, not proof certificates.
 
 FILE: research/2026-10-29-window/README.md
-SOURCE_HASH: 5461c7d4fa3b5e89367108284c88658e214038aa
-SUMMARY: CURRENT navigation. Eleventh milestone: all-dimensional/all-order actual hyperplane trace obstruction, original uncapped Campbell source, and strengthened controlled scalar-action premise.
+SOURCE_HASH: 695fd8e5b0f0e0edd3278330e3e51eebb02f6c24
+SUMMARY: CURRENT navigation. Twelfth milestone: new local reciprocal sparse-class classical Holder theorem and exact all-order occupation scope of singular fixed-level traces.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -152,6 +152,12 @@ SUMMARY: CHECKED original-law response theorem. PJV: rare-terminal-error marting
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/binary_reciprocal_holder_realization_audit.md
+SOURCE_HASH: a84e2393629045014dbf1e64fcf8b4af32edd9e2
+SUMMARY: CHECKED independent full realization/closure audit. RSH ambient generator continuity, exact original laws and a.e. PDE source, compact-test/tail/overshoot realization, normalized entropy and both conditional limits audited.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/binary_signed_transform_response.md
 SOURCE_HASH: cf9cc2863eadc05919a00c5d3bc6c1eb14897f81
 SUMMARY: CHECKED original-law signed-transform theorem. SAP: arbitrary predictable weight with bounded jumps and deterministic squared compensator; terminal rare-error entropy yields C alpha [sqrt(L log)+A log], with Bennett refinement.
@@ -275,6 +281,18 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/coupling_audit_product_stable_clock_countertest.md
 SOURCE_HASH: e18609e67772136d9051177a26eba9332d5ad76d
 SUMMARY: CHECKED independent audit. PCK final finite-horizon quantifiers, exact product law, receiver, FRA occupation and actual clock composition.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_audit_reciprocal_equivalence_occupation.md
+SOURCE_HASH: afe5f0c865eb6f02ff1dcd79b90b027929ca9b87
+SUMMARY: CHECKED independent full audit. REO all-order near-zero/pole/tail costs, entropy-clamped true likelihood, PV drift, BCS transfer, coordinate swap and strict-crossing coarea audited.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_audit_reciprocal_sparse_holder.md
+SOURCE_HASH: 872ed1d05fc93e5d88b5dc8fbf9305c1c641085c
+SUMMARY: CHECKED independent comparison/closure audit. RSH exact reciprocal normalization, buffered random-clock BCS, small-clock entropy/Pinsker and inner/outer local conditional L2 communication audited.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -491,6 +509,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/coupling_recurrent_clock_energy_rigidity.md
 SOURCE_HASH: 96209ddf247914ec5a1e87c4bf8e4f3d44154d0a
 SUMMARY: CHECKED energy criterion and application. ECR: two transpose tests and an occupation lower bound force vanishing-energy classical fields to a constant. Exact NSA tests and recurrent-law application paid; root audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_relative_clock_separability_obstruction.md
+SOURCE_HASH: 7db7d33f4ad9f860cf9528b02bb66c88964d13fd
+SUMMARY: CHECKED scoped independent-row obstruction. RSL: exact own-state relative closure forces affine difference row; focal oscillations force order-one uniform normalized annular error via four velocity corners; nonclosed/conditional mechanisms not excluded.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -776,6 +800,12 @@ SUMMARY: CHECKED independent full lift audit. AHL exact projection/drift, tangen
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/root_low_order_raw_holder_audit.md
+SOURCE_HASH: d8e84e15b229260c5fa697c7871883c7e70fa4a4
+SUMMARY: CHECKED independent corollary audit. RRH uniform-in-dilation entropy, raw finite-head continuity, actual classical source payment and inner/outer limit order checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/root_matrix_pressure_entropy.md
 SOURCE_HASH: 2cfd792ddee298a6fb368978e95f2f5f427ad6a4
 SUMMARY: CHECKED auxiliary identities / CONDITIONAL density. All-dimensional compression-free determinant entropy, exact Gaussian dissipation, and critical determinant interpolation. Separate audit checks algebra; negative determinant budget and boundaries remain open.
@@ -863,6 +893,24 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/root_projected_energy_rigidity_audit.md
 SOURCE_HASH: 1206105b69596ad4209c15d191be5af9bc61faf2
 SUMMARY: CHECKED independent audit. ECR/PER: full receiving energy, projected lower-envelope exhaustion, two-test H^-1 compactness, actual occupation transfer and exact NSA transpose tail.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_raw_mark_entropy_audit.md
+SOURCE_HASH: 4dfda36ab6a2e9c55067e1aec1a89150d8425533
+SUMMARY: CHECKED independent full threshold audit. RMT four moving edges, disjoint exact square-cost series, bounded Jacobian remainder, statewise-vs-law scope, subcritical likelihood and graded smoothing thresholds reconstructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_reciprocal_sparse_local_holder.md
+SOURCE_HASH: 0068a879fb27a210bcb8cea35635da2ae98b4b0f
+SUMMARY: CHECKED local classical proper-class theorem. RSH: d=1 local Holder on compact positive velocity cones for supplied smooth reciprocal sparse-shell rows; small-clock entropy gives conditional L2 in original inner blowup, exact PDE null bases paid, outer tag contradiction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_relative_clock_separability_audit.md
+SOURCE_HASH: 3ea263bb21144723c33bc10259eb65004196f434
+SUMMARY: CHECKED independent full algebraic audit. RSL principal scaling, distributional affine criterion, phase-flip rectangle, full annular mark mass and essential-state Fubini checked; no test-response lower bound.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -998,6 +1046,12 @@ SUMMARY: CHECKED independent audit. RCG full mark Jacobian, symmetric cutoff, Mo
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/trace_audit_relative_clock_separability.md
+SOURCE_HASH: e3ad49a4ae682deb6758bb9be4abd384eb2abe7a
+SUMMARY: CHECKED second independent audit. RSL own-state-product and absolute annular-error scopes independently reconstructed; no independent spatial-meeting or target promotion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/trace_audit_stable_hitting_continuation.md
 SOURCE_HASH: 09a67a5d495b6b1cad9e5eeba6759f529e203490
 SUMMARY: CHECKED independent global/source audit. SHT random-clock product mixture, smooth global row, finite-proposal continuation, generator discontinuity payment, carried hit flag and predictable crossing checked.
@@ -1106,6 +1160,12 @@ SUMMARY: EXPLORATORY computation/source artifact. Retained exact output; numeric
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/trace_low_order_raw_reciprocal_holder.md
+SOURCE_HASH: 2445ca4d82dd8978249bdfc8997ca1bffed4d51f
+SUMMARY: CHECKED low-order local classical proper-class theorem. RRH: RSH extends to raw indicator annuli for sigma<1; uniform lattice entropy, moving-endpoint generator continuity and exact two-limit classical chain paid.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/trace_martingale_weighted_packet_energy.md
 SOURCE_HASH: 243e24d2ecc429604d9060bf42de09c87aa242f2
 SUMMARY: CHECKED unrestricted future-weight Fourier theorem. MWP: every live L2 martingale and terminal L2 path weight inherits original Fourier decay; exact jump projection pays the new cross by original energy; deterministic-time-weight path duality.
@@ -1157,6 +1217,18 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/trace_pure_endpoints_inside_row_holder_class.md
 SOURCE_HASH: 3dd65e9694757302373501fa3db49c0e64a420ad
 SUMMARY: CHECKED conditional proper-class corollary. ERH fixes square budget before the RSH gap length; pure endpoint singularity coexists with inherited classical Holder estimate; analytic dependencies retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_raw_mark_reciprocal_entropy_threshold.md
+SOURCE_HASH: 1b87ba6ae74a1c561ddf2237eab22ac663c9e264
+SUMMARY: CHECKED exact coefficient criterion and subcritical equivalence. RMT: raw small-mark entropy iff sum theta_j² M_j^(sigma−1) finite; graded edge criterion and all-order first-moment budget; raw sigma<1 occupation equivalence; no inference from state-a.e. to actual occupation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_reciprocal_equivalence_occupation.md
+SOURCE_HASH: e14dfb936ab8fd0987671d4e1adad8a5cf880479
+SUMMARY: CHECKED all-order entropy equivalence and occupation theorem. REO: smooth reciprocal row has finite bidirectional entropy and exact drift correction; true positive path equivalence transfers sparse target occupation to original cone AC, yielding a.e.-level AC stopped hits.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 

@@ -1,17 +1,17 @@
 # Current continuation index
 
-## 29 October 2026 active window — eleventh milestone
+## 29 October 2026 active window — twelfth milestone
 
-Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use the [current result map](research/2026-10-29-window/README.md) and [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). ASH/AHL now prove the actual fixed-hyperplane singular hitting-time obstruction in every dimension, every order and every strict prescribed contrast, including any actual restart and literal original first receiver. IDC supplies a distinct independent endpoint-difference carrier. CSM pays original clipping variation in L2 and all uncapped finite-rate Campbell response. TSC strengthens controlled scalar action to the full absolute velocity-curvature clock, with its own decreasing source and corrected-martingale cross paid. The exact classical target and the remaining coefficient-current/scalar comparison stay unresolved. Earlier indexes below are preserved.
+Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use the [current result map](research/2026-10-29-window/README.md) and [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). REO proves all-order strict reciprocal path equivalence by entropy, exact PV drift cancellation, original cone occupation AC and almost-every-level AC stopped traces. New RSH proves a local d=1 classical Holder theorem for the smooth reciprocal sparse-shell class using vanishing small-clock entropy, exact original-classical source payment and two conditional occupation limits. The unrestricted target remains unresolved; TSC's strengthened full absolute-curvature scalar-comparison premise and the original coefficient covariance remain explicit. RMT gives the exact raw/graded mark entropy threshold; RRH extends the new local classical class to raw annuli below order one. RSL and two audits rule out a specific exact or uniformly small-annular-error independent-pair transplant. Earlier indexes below are preserved.
 
 FILE: README.md
-SOURCE_HASH: 7eafb4feb2b701b42be06a297cbc7388da8e80be
+SOURCE_HASH: ee557e000450a47dd18da956087a35c682cd4bd4
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: checkpoint.md
-SOURCE_HASH: e2d00ab8b381569f11dc30bac227fdbf97d59af9
+SOURCE_HASH: 7a96c400e0727d93c64526d552b8a10ce1620eef
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
