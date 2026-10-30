@@ -5,6 +5,82 @@ UNRESOLVED. Fixed active window: 2026-10-30T06:04:40Z to 14:04:40Z.
 This map is navigation; read exact statements and frozen audits before reuse.
 Source bytes and statuses are indexed in [SOURCE_INDEX.md](SOURCE_INDEX.md).
 
+## Sixth milestone: quantitative graph/noise interfaces
+
+**CHP / RFT / STB** now quantify the original-law hyperplane trial. The
+[critical power theorem](cutoff_critical_hyperplane_power_tubes.md) gives
+P(tube width epsilon)<=C epsilon^kappa at the exact spatial exponent
+1/(1+sigma), with kappa>=c(1+H)^(-(1+sigma)). The
+[recursive Osgood theorem](cutoff_recursive_osgood_hyperplane_tubes.md)
+gives C exp(-cJ_epsilon), where J is the available trial integral. The
+[sparse budget theorem](cutoff_sparse_trial_budget_tubes.md) gives
+C exp(-c sum q_j) over scales above the tube width, without interpolating
+a modulus between them. [SHP](cutoff_sparse_hyperplane_exclusion_all_dimensions.md)
+handles partial spatial carriers and varying normals in every dimension.
+The conditional future-block recurrence retains all past information and
+fixed finite reset channels. [Recursive audit](scalar_audit_recursive_hyperplane_tubes.md)
+and [sparse audit](scalar_audit_sparse_trial_budget_tubes.md) find no gap.
+QCG/QOG remain preserved intermediate bounds, improved by these results.
+Conditional covariance applications still require the stated uniform
+geometric selection premise. The recursive audit also improves the
+critical covariance-tail exponent to kappa/(2d) by a half-fiber argument.
+
+**NGB / NBD** use actual stable noise without any regularity of the normal.
+[NGB](scalar_noisy_position_arbitrary_hyperplane_bound.md) proves
+P(|n(X_t+epsilon G).V_t-c(X_t+epsilon G)|<=r)
+<=C min(1,(r/epsilon^(1/(1+sigma)))^zeta) for every Borel unit n and c.
+Its joint Gaussian translation comparison conditions only on genuine
+past data; finite resets are paid by their probability, not mark moments.
+The projected blurred occupation obeys integral f_epsilon^q
+<=C_q epsilon^(-2d(q-1)/(1+sigma)) for a structural interval q>1.
+The [independent audit](current_audit_noisy_position_hyperplane_bound.md)
+checks covariance, complete stopped-current divergence and PWI splitting.
+[NBD](scalar_blurred_occupation_dimension_floor.md), independently
+[audited](current_audit_blurred_occupation_dimension_floor.md), deduces
+almost-every-time spatial carrier dimension at least d(sigma-1)/(sigma+1)
+when sigma>1, and spacetime dimension at least one more. The time slice
+is chosen before the spatial null set. There is no endpoint dimension
+claim, density, overlap or removal of NGB's Gaussian scale loss.
+
+**CVR** [actual cohort Volterra/spine representation](cutoff_cohort_volterra_and_reset_germ.md)
+is exact for the disintegrated future kernel of OBS's own births. Factorial
+Volterra convergence is not uniqueness of a Borel forward PDE. A finite
+Gaussian-reset spine has equivalent weighted marginals, but its full
+right-continuous filtration knows the realized post-mark velocity;
+PSM's position-only strong Markov premise does not follow. The
+[scalar audit](scalar_audit_cohort_volterra_reset_germ.md) retains this gap.
+
+**CGS / CGB / SGS** delimit geometric shortcuts. [SGS](scalar_normal_current_sparse_good_scales.md)
+shows the earlier subcritical NHC construction actually has sparse good
+scales. The new [critical-grid free law](scalar_critical_grid_sparse_cover_obstruction.md)
+has singular monokinetic occupation, all bounded velocity-test normal
+currents and power marginal concentration, but every positive graph piece
+has oscillation/r^gamma tending to infinity for every gamma>0. Thus no
+normal-current-only sparse-critical or Osgood cover works at ANY order.
+Its [independent audit](current_audit_critical_grid_sparse_obstruction.md)
+checks the projection source, elementary grids and simultaneous quantifiers.
+It has zero stable lower noise and no positive receiving source. Moreover
+[CGB](root_critical_grid_fails_kinetic_blur_bound.md), independently
+[audited](current_audit_critical_grid_blur_failure.md), proves that this
+countermodel fails the exact NGB observation scaling. NGB is therefore
+an additional actual-law constraint, not ruled out by this countertest.
+
+**SAC** [single-active-shell cascade](current_single_active_shell_endpoint_cascade.md)
+produces a common Lebesgue-null terminal spatial carrier for actual stable
+laws while making the global row-square budget arbitrarily small. Only
+one perturbation shell is active at each time. All strict preterminal
+occupation remains phase absolutely continuous. The
+[independent audit](cutoff_audit_single_active_shell_endpoint_cascade.md)
+credits inherited endpoint-purity constructions and checks the new global
+budget. It cannot furnish the conserved physical-time label or a target
+counterexample.
+
+The [root reconstruction](root_graph_noise_interface_reconstruction.md)
+records source versions, primary projection-theorem verification, review
+scope and coauthorship disclosures. The next closing attempt must combine
+NGB's actual-law scaling with CVR/OBS source production and GJL's joint
+logarithmic budget; a generic Borel-cover assertion is not available.
+
 ## Checked new proper-class results
 
 Inherited [NDF](../2026-10-28-continuation/coupling_nonlocal_doblin_fourier.md)
@@ -270,8 +346,9 @@ jump events on disjoint late annuli. OGE pays adapted dependence with a
 terminal conditional-probability martingale and retains the boundary term
 in the concave change of scales. Its [independent audit](current_audit_osgood_velocity_graph.md)
 finds no gap. Arbitrary dimensions, actual predictable even rows and Borel
-time dependence are allowed. No arbitrary Borel graph or tube-rate theorem
-is asserted. [PBO](cutoff_polynomial_terminal_open_box_support.md) gives the
+time dependence are allowed. OGE itself asserts no arbitrary Borel graph theorem; the later
+CHP/RFT/STB results above supply quantitative tubes under their geometric
+premises. [PBO](cutoff_polynomial_terminal_open_box_support.md) gives the
 explicit terminal-box lower bound c*r^Q, Q=3[sigma(d+sigma+1)+d+1], with
 polynomial critical-modulus dependence. Its global high-velocity excursions
 are essential. [Scalar audit](scalar_audit_polynomial_terminal_support.md)
@@ -324,8 +401,8 @@ cross clocks do not themselves give crossing-time absolute continuity.
 duplicating a one-line singular hitting-time law does not produce an
 independent two-population meeting-time obstruction.
 
-The next actual-law action is a positive-source trace or Osgood-cover theorem
-that explicitly uses the stable production. The normalized scalar forward
+The next actual-law action is a positive-source trace or admissible-cover
+theorem that explicitly uses the NGB stable-noise scale. The normalized scalar forward
 identification remains an equivalent research route. All these results are
 partial; the unrestricted authoritative estimate remains unresolved.
 
@@ -337,8 +414,8 @@ the previous map ../2026-10-29-window/README.md. The user-declined old binary
 archive pieces remain parked. No research window has been extended.
 
 Root maintains shared summaries and ordinary expected-head complete-tree
-commits. The fourth milestone was verified on main at
-5c99fee6ec1f13324b720dc696c7408bd9f2dbd1 (10:01:28 UTC); the fifth is
-being prepared. Workers remain active on positive-source traces,
-independent collision currents and time-erased occupation regularity.
+commits. The fifth milestone was verified on main at
+207b5359649e565aece48a5c248fb7681f804e31 (11:24:45 UTC); the sixth is
+being prepared. Workers remain active on actual positive-source traces,
+Gaussian observation scale losses and coefficient-dependent communication.
 The deadline remains fixed at 14:04:40 UTC.

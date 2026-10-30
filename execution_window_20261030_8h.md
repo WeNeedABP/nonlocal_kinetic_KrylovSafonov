@@ -50,3 +50,13 @@ they do not assert continuous CPU execution.
   2 seconds. The Osgood graph theorem, exact positive-age source system,
   polynomial support, small-flux theorem and scoped countertests are being
   preserved in a fifth milestone. Research remains active; deadline fixed.
+
+- 2026-10-30T11:24:45Z: fifth milestone verified on main at
+  207b5359649e565aece48a5c248fb7681f804e31, tree
+  86c28d829046b4b3e1c1057e105b76082c481b00, 3186 entries. All 129 frozen
+  files matched; 37 changed files, no unrelated upstream blob change.
+- 2026-10-30T12:17:44Z: observed elapsed wall time 6 hours 13 minutes
+  4 seconds. Quantitative hyperplane tubes, arbitrary-normal Gaussian
+  observation bounds, dimension floors and exact source/geometry
+  countertests are being preserved in a sixth milestone. Research remains
+  active; fixed deadline unchanged at 14:04:40Z.

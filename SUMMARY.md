@@ -1,45 +1,43 @@
-# Active research window — 30 October 2026
+# Active continuation — 30 October 2026
 
 Fixed NEW eight-hour window: **2026-10-30T06:04:40Z to 2026-10-30T14:04:40Z**, including orientation. The exact unrestricted target remains UNRESOLVED. Read [checkpoint.md](checkpoint.md), the [current result map](research/2026-10-30-window/README.md), and [exact source/hash index](research/2026-10-30-window/SOURCE_INDEX.md). Earlier indices below are preserved as historical records.
 
-Current frontier: NCF/SSN retain one common sharp field and row; GRS/GJL give a positive source and joint logarithmic prior. OGE now excludes concave Osgood velocity graphs, but the PSH singular graph is only Borel. OBS gives bounded positive-age source coefficients with nonzero initial data. SFO quantifies a flux obstruction without yet producing small actual flux. Time-erased and stationary communication, exact proper classes and source refinements retain their additional premises. NDO prevents a normal-current-only Osgood-cover shortcut at orders below one. No unrestricted theorem or counterexample is claimed.
-
-## Active summary source versions
+Current frontier: NCF/SSN retain the common sharp field; GRS/GJL give positive source and joint log budget. CHP/RFT/STB quantify critical/Osgood/sparse hyperplane exclusion. NGB gives arbitrary-normal Gaussian observation estimates with an explicit scale loss; NBD gives a spatial dimension floor when sigma>1. OBS/CVR retain the exact bounded positive-age source and reset trace gap. CGS excludes normal-current-only covers at every order but fails NGB scaling. No unrestricted theorem or target counterexample is claimed.
 
 FILE: README.md
-SOURCE_HASH: 6d2945467e606e9e4d04648c6adf8bc20b56ae1d
+SHA: 4c52e22bde65078c3d9ead2fa574a5b8871e3fb6
 SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target unresolved, all conditional premises retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; preserve each stated extra premise.
 READ_NEXT: Current-window source index and cited exact proof.
 
 FILE: checkpoint.md
-SOURCE_HASH: 32c2a994a90402bd0e9c67a57b5a7101d39fb26e
+SHA: aa654277aea6fc3315f15f417ba5dc3ad9f8106b
 SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target unresolved, all conditional premises retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; preserve each stated extra premise.
 READ_NEXT: Current-window source index and cited exact proof.
 
 FILE: execution_window_20261030_8h.md
-SOURCE_HASH: fc50f8fd162d2174e584baf768e930c0a222bb8e
+SHA: a00ae41c0a5fdf0325657fa092a1e4c59f8ade19
 SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target unresolved, all conditional premises retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; preserve each stated extra premise.
 READ_NEXT: Current-window source index and cited exact proof.
 
 FILE: research/2026-10-30-window/README.md
-SOURCE_HASH: f00c3828cad6fc7bc10f382fbee9bee9852171bb
+SHA: 5b434ea5ede690ce83285e86b97ddfb39bb99f59
 SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target unresolved, all conditional premises retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; preserve each stated extra premise.
 READ_NEXT: Current-window source index and cited exact proof.
 
 FILE: research/2026-10-30-window/SOURCE_INDEX.md
-SOURCE_HASH: c42dd52ea742058056173230f983ba3b11bfd884
+SHA: e8ed44ae9cb501c3fbb5d178d89d22354bdcc3ae
 SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target unresolved, all conditional premises retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; preserve each stated extra premise.
 READ_NEXT: Current-window source index and cited exact proof.
 
 FILE: research/2026-10-30-window/manifest.json
-SOURCE_HASH: 0587d24e2d200da87a2c25946150c3ea336ba858
+SHA: 1abfe45ebb18de0abf165f275e610976c4157757
 SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target unresolved, all conditional premises retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; preserve each stated extra premise.
 READ_NEXT: Current-window source index and cited exact proof.
 
 # Current continuation index

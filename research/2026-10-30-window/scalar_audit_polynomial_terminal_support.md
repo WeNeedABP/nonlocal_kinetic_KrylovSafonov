@@ -85,3 +85,8 @@ The source explicitly retains the global actual-law hypothesis.
 The open-box lower bound also does not imply a minorization for
 arbitrary Borel terminal sets, phase density, or spatial-tag exclusion.
 
+Final source recheck: 5df855a7c457bcaa7dc56f69e56139f3951b4044.
+The appended SBR inheritance credit changes no mathematical statement
+or proof audited above. The arbitrary predictable-law terminal-box
+scope remains distinct from the cited scalar-baseline steering result.
+
