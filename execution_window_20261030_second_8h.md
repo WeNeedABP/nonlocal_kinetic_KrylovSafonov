@@ -14,6 +14,10 @@ The explicit eight-hour authorization governs over the inherited four-hour wordi
 - 14:52:49 UTC: root completed independent local-moment and observed-covariance reconstruction.
 - 14:57:20 UTC: root completed independent bounded-source and positive-potential reconstruction.
 - 15:04:44 UTC: local-moment extension and sharp threshold checked; coherent birth-path entropy independently audited; exact entropy-production criterion reconstructed. Preparing first ordinary upstream milestone; research continues.
+- 15:08:40 UTC: first milestone verified on upstream main at 0a2a01c2d7cb9fe614f22b09a4f7be3bfe9db387; full base-tree comparison preserved unrelated entries.
+- 15:36:51 UTC: resumed active context with the original deadline unchanged. All-order moment/source reduction and signed collision/birth entropy estimates under independent review; no target resolution.
+- 15:41:00 UTC: root reconstructed the frozen GMS/SCD/LTC/OCE/OBE/FOT/FVO candidates. One observation now supports finite variance, bounded log scores and increasing-scale entropy monotonicity simultaneously.
+- 15:53:47 UTC: second milestone being prepared after exact raw counting-cohort entropy, quantitative old-birth coverage, isotropic observation extension and critical logarithmic path comparison. Elapsed wall time 1:21:07; research remains active with the unchanged 22:32:40 deadline.
 
 ## Persistence rules
 

@@ -83,7 +83,7 @@ ALTERNATIVE_ACTION: exploit the exact positive fractional-potential mass equatio
 
 ## Work and persistence
 
-Root owns checkpoint, overview, summary and upstream publication. Independent workers receive precise mathematical obligations and write in research/2026-10-30-second-window/. Initial target and timing recorded before substantive route work. Research remains active; no new result is yet claimed.
+Root owns checkpoint, overview, summary and upstream publication. Independent workers receive precise mathematical obligations and write in research/2026-10-30-second-window/. Initial target and timing recorded before substantive route work. Research remains active; auxiliary results below do not resolve the unrestricted target.
 
 
 ## First mathematical milestone — active second window
@@ -98,3 +98,24 @@ Root owns checkpoint, overview, summary and upstream publication. Independent wo
 All new paths are under research/2026-10-30-second-window/. The current SOURCE_INDEX.md freezes exact source hashes and review scopes. No complete unrestricted proof or admissible counterexample has been obtained.
 
 UPDATED NEXT_ACTION: use the full actual jump/ancient-field source relation to bound EPD's signed production at most logarithmically, retaining the physical-time and spatial boundary terms. The globally bounded USP denominator removes the previous n-dependent population approximation. Separately test whether CBP's coherent observation has a trace event stable enough to exploit scalar communication. Neither raw density nor Borel-label stability may be assumed.
+
+## Upstream persistence receipt — first active milestone
+
+The first new-window milestone was committed and main was updated by an expected-head non-force operation: 0a2a01c2d7cb9fe614f22b09a4f7be3bfe9db387, tree 16000c64070746751b5b2665a8e52df6e436a15f. Complete-tree comparison verified 3290 entries, every one of 22 snapshot files, and no unrelated upstream blob changes. Research continues within the unchanged 22:32:40 UTC deadline.
+
+## Second mathematical milestone — active at 15:53:47 UTC
+
+Elapsed wall time at this observed clock: 1 hour 21 minutes 7 seconds. The fixed deadline remains 22:32:40 UTC. Research continues; this is a persistence milestone, not an execution boundary.
+
+- **GMS/QOC:** The exact spatial bit can be retained under fixed-horizon large-jump suppression and compact initial conditioning. The actual 2-W population then has global moments, bounded positive base source, a compact increment receiving matrix of full rank, and postbirth coverage at every stable order. GMS pays EPD's spatial infinity. QOC uses the actual lower jump intensity to prove stretched-exponential inverse old-cohort densities, allowing entropy transfer from the original prior to a fixed positive-age cohort with only an additive log of the prior entropy.
+- **SCD/LTC:** Above sigma=1, centered linear tests give a sharper local second moment for short Gaussian-born cohorts. On GMS at every sigma, exponential original velocity moments reduce the transport-covariance coefficient to O(log^2(1/h)), uniformly through arbitrary common observation. The spatial logarithmic gradient remains unpaid.
+- **OCE/OBE:** The signed observed collision remainder is at most C R^(-sigma) times recent mass even when conditional rows differ; its common-row entropy term is kept nonpositive. Fixed-scale receiving-source entropy is bounded using only the bounded BASE self-source and logarithmic moments. The exact Shannon subtraction H_phase-H_base is the conditional velocity entropy; its signed source term must be retained, without an infinity-minus-infinity operation.
+- **FVO/IMO:** One explicit isotropic finite-variance rational observation is ordered by convolution as its scale increases, has the bounded log scores needed by OCE, and is itself a stable-dominated actual finite jump channel on full-tail laws. Its compact matched alternative applies to GMS. At R(h)=h^(1/sigma), the simultaneous collision bound is C/h and the covariance coefficient is O(h^(2/sigma-1)); only the common OBSERVATION-scale derivative has favorable sign.
+- **ACS/ACE:** The averaged counting weight A_t=integral_0^t 2^{-(N_t-N_u)}du gives population 1+t-A_t, uniformly comparable to the original prior, and actual source qA_t/2 at the receiving state. Uniform exponential moments of qA pay matched observed phase-source entropy. The exact recent weight is 1+(A_(t-h)-A_t)/h, whose raw entropy is at most C+log(1+1/(qh)). At fixed q the path-space entropy can diverge logarithmically; at qh bounded below the changing-source family is uniformly integrable. Neither statement substitutes for fixed-source RSE.
+- **CLO:** The entire-path comparison extends to a critical logarithmic velocity-observation profile. Its first log-power threshold is sharp for that protocol: at and below it two distinct additive scalar laws have mutually singular observed continuous paths. Conditioning on no fixed large jumps preserves this negative result. This is not a counterexample to the Holder target.
+
+Independent frozen-scope audits are recorded in the current index, including root_audit_source_moments_and_observed_entropy.md, age_audit_critical_logarithmic_observation.md, flux_audit_finite_variance_scale.md, age_audit_isotropic_observation.md and age_audit_exact_counting_entropy.md. Exact source hashes, rather than these summaries, identify reviewed versions.
+
+CURRENT_NEXT_ACTION: On a FIXED full-rank source law, derive an actual signed phase-minus-conditional-velocity cancellation or another kinetic estimate for EPD's unblurred spatial production. Keep physical-time traces. Do not replace fixed-age smoothing removal by a radius/age diagonal, differentiate a changing source as if only its observation changed, infer density from phase potential coefficients, or assume global monokineticity from a singular-part normal. A generic phase-entropy closure is ruled out by inherited genuine phase-singular laws; spatial structure must enter any valid argument.
+
+SECOND_MILESTONE_PUBLICATION: prepared locally; append the verified upstream receipt after publication. Previous verified main remains 0a2a01c2d7cb9fe614f22b09a4f7be3bfe9db387 until that operation succeeds.

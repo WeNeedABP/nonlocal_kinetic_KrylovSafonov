@@ -1,15 +1,15 @@
 # Active second continuation — 30 October 2026
 
-NEW fixed eight-hour window: **2026-10-30T14:32:40Z to 22:32:40Z**. The unrestricted target remains **UNRESOLVED**. Read [checkpoint.md](checkpoint.md), [current source/result index](research/2026-10-30-second-window/SOURCE_INDEX.md), and the [execution record](execution_window_20261030_second_8h.md). The current results pay a fixed bounded self-source, sharp local velocity moments, coherent observed-path entropy, and exact source/production identities; no raw-label communication is asserted.
+NEW fixed eight-hour window: **2026-10-30T14:32:40Z to 22:32:40Z**. The unrestricted target remains **UNRESOLVED**. Read [checkpoint.md](checkpoint.md), [current source/result index](research/2026-10-30-second-window/SOURCE_INDEX.md), and the [execution record](execution_window_20261030_second_8h.md). The current results pay all-order actual source/moment interfaces, compatible observed collision/covariance, fixed-scale source entropy, quantitative old-prior transfer, and exact raw counting-cohort entropy. The fixed-source unblurred spatial production and raw-label communication remain open.
 
 FILE: README.md
-SOURCE_HASH: f8c7036ccb3ef958150f0c5776634a07eea5601e
+SOURCE_HASH: 04b4bbb7d8c5b57568c7157331ed9778fd63a170
 SUMMARY: Current authoritative procedure, target/checkpoint, execution record or source navigation; exact linked proofs retain their scopes.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actual spatial communication remain open.
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.
 
 FILE: checkpoint.md
-SOURCE_HASH: 27900b42cdfb454cb97e6dc5e09b9a7fe2a12434
+SOURCE_HASH: 23a1a142f1ae820b0ba3b19f6d36bbf9b22a9bdc
 SUMMARY: Current authoritative procedure, target/checkpoint, execution record or source navigation; exact linked proofs retain their scopes.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actual spatial communication remain open.
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.
@@ -21,13 +21,13 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actu
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.
 
 FILE: execution_window_20261030_second_8h.md
-SOURCE_HASH: 08df802e3ec78ee5efddeb464a2a87f40ed27145
+SOURCE_HASH: 2c34bcfec35211610ab720278fcbe78948cd425d
 SUMMARY: Current authoritative procedure, target/checkpoint, execution record or source navigation; exact linked proofs retain their scopes.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actual spatial communication remain open.
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.
 
 FILE: research/2026-10-30-second-window/SOURCE_INDEX.md
-SOURCE_HASH: 2e0162f6984191c1cdf100244f81ced2f6b265a7
+SOURCE_HASH: 7a39a05f181f23ecd04cee53407abddcebeab941
 SUMMARY: Current authoritative procedure, target/checkpoint, execution record or source navigation; exact linked proofs retain their scopes.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actual spatial communication remain open.
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.
