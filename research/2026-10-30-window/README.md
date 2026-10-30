@@ -7,6 +7,15 @@ Source bytes and statuses are indexed in [SOURCE_INDEX.md](SOURCE_INDEX.md).
 
 ## Checked new proper-class results
 
+**PGF** [all-dimensional projective Holder theorem](cutoff_projective_borel_fourier_holder.md)
+extends the reciprocal argument to every d and every stable order, with
+either SDH sparse-digit or FSD finite-generator spatial support. It pays
+the vector projective map, angular reference law, exact receiving tests,
+unit spacetime Jacobian and both original-classical limits. Arbitrary Borel
+mark/clock data are permitted; the supplied global class and fixed positive
+velocity cone remain essential. [Scalar audit](scalar_audit_projective_borel_fourier_holder.md)
+and [root audit](root_projective_holder_audit.md) find no gap in this scope.
+
 **RBF** [reciprocal full BCS pullback Holder theorem](root_reciprocal_borel_fourier_holder.md)
 proves the local d=1 classical estimate on a compact positive velocity cone,
 uniform through original final time. It allows arbitrary jointly Borel
@@ -61,24 +70,50 @@ converges to scalar dynamics in a natural path metric, but keeps an order-one
 terminal spatial Fourier bias. [Audit](current_audit_scalar_cutoff_endpoint_tv.md).
 It is a fixed-terminal-time result, not a spacetime-occupation obstruction.
 
+**CER** [continuous complementary rows](scalar_regularized_extremal_actual_rows.md)
+identifies explicit deterministic state rows on one actual sharp law, retaining
+the full O(alpha) source, curvature and classifier. **RSG**
+[multiscale source test](scalar_regularization_source_growth_countertest.md)
+and **LSG** [logarithmic source test](current_logarithmic_soft_source_countertest.md)
+exclude uniform and sublogarithmic total-source improvements from weaker
+finite-terminal martingale inputs. They lack the ancient two-anchor geometry.
+[CER/RSG audit](root_complementary_rows_and_source_growth_audit.md) and
+[LSG audit](scalar_audit_logarithmic_soft_source.md). **CPR**
+[capped signed-primitive identity](scalar_capped_receiver_primitive_source.md)
+shows that source total variation is not necessary for the classifier.
+
+**CGC / SGM** [path coupling](cutoff_scalar_gaussian_coupling_information_gate.md)
+and [natural-scale Gaussian comparison](cutoff_kinetic_scale_gaussian_comparison.md)
+compare existing scalar-above-delta laws to the additive law with the SAME
+initial tag. SGM gives error C(delta^(1+sigma)/h)^((2-sigma)/(1+sigma)),
+uniform in the horizon. A positive annular endpoint burst makes this
+observation scale sharp. [Coupling audit](scalar_audit_scalar_gaussian_coupling.md),
+[SGM audit](current_audit_kinetic_scale_gaussian_comparison.md).
+
+**CPS** [fixed-cutoff phase singularity](cutoff_phase_singularity_scalar_large_marks.md)
+uses inherited HPS and exact Girsanov to retain one null phase carrier for
+every cutoff, despite scalar large jumps and a phase-AC receiving source.
+It leaves spatial communication open. [Root CPS/CPR/SGM audit](root_cutoff_and_receiver_audit.md).
+
 ## Active exact-target obligations
 
 1. On TSC/CER's actual sharp family, pay a tagged scalar/additive smooth-test
-   forward defect while retaining the fixed-scale O(alpha) classifier.
+   forward defect while retaining the fixed-scale O(alpha) classifier. Test
+   signed source cancellation and the full ancient geometry explicitly.
 2. Alternatively prove communication for a fixed-cutoff scalar-large-mark
-   law, or a cutoff-uniform classifier bound. DLS alone does not supply it.
+   law, or tag robustness at noise h_delta much larger than delta^(1+sigma).
+   SGM pays the approximation side; DLS does not yet pay this information bound.
 3. Use the continuous sharp field in the fresh-cohort coefficient covariance;
    CCP prevents a claim based only on common coefficients and independence.
 
-The [continuous complementary extremal rows](scalar_regularized_extremal_actual_rows.md)
-are a new author-checked auxiliary candidate, independently audited only when
-an audit is added. Their exact state dependence may help the first obligation;
-they are not a scalar forward theorem. Regularizing at alpha times a diverging
-factor appears to trade small test defect for an unpaid classifier source rate.
-
-The higher-dimensional projective RBF extension is being derived separately.
-It remains a proper-class route; no Fourier representation of an arbitrary
-measurable coefficient is inferred.
+The [ancient all-horizon budget](current_ancient_horizon_curvature_budget.md)
+has a [scoped independent audit](scalar_audit_ancient_horizon_budget.md). It
+makes the horizon growth explicit, constructs one global law, and pays
+discounted infinite-horizon curvature, but not the soft-source primitive.
+The [Hao--Zhang primary-source bridge check](current_hao_zhang_source_bridge_audit.md)
+identifies why the local Gaussian matrix proof does not automatically cover
+an arbitrary nonlocal mark row. Root is testing a scale-selected mark-action
+estimate after smoothing; no such estimate is yet established.
 
 ## Preserved history and actual execution
 
@@ -88,5 +123,6 @@ the previous map ../2026-10-29-window/README.md. The user-declined old binary
 archive pieces remain parked. No research window has been extended.
 
 Root maintains shared summaries and ordinary expected-head complete-tree
-commits. Workers fixed_cutoff, scalar_defect and sharp_current are active
-on the projective, sharp-row, and expected-symbol/current tasks respectively.
+commits. First milestone verified on main at 5935cad86d224b88697a0549c91c2bcadf4cc2c1.
+Workers remain active on cutoff communication, ancient/signed source control,
+and lower-bound trace or current mechanisms. The deadline remains fixed.

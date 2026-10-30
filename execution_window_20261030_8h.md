@@ -17,6 +17,14 @@ Selected exact source blobs are materialized locally; the complete remote
 tree will be preserved by ordinary non-force expected-head Git data updates.
 No AGENTS.md occurs in the complete recovered tree.
 
-Current execution is active. No elapsed active-work duration is asserted.
-Observed clock and milestone records will be appended when material.
+Current execution is active. The following are observed wall-clock records;
+they do not assert continuous CPU execution.
+
+- 2026-10-30T06:44:41Z: first milestone verified on main at
+  5935cad86d224b88697a0549c91c2bcadf4cc2c1, tree
+  a4bfca02d4d9832f396057f00e2f7b814f0f1364, 3080 entries. No unrelated
+  upstream blob changed and every frozen uploaded byte matched.
+- 2026-10-30T07:25:58Z: observed elapsed wall time 1 hour 21 minutes
+  18 seconds. Mathematical work remains active; second checked milestone
+  is being preserved. Fixed deadline unchanged at 14:04:40Z.
 

@@ -2,7 +2,7 @@
 
 Fixed NEW eight-hour window: **2026-10-30T06:04:40Z to 2026-10-30T14:04:40Z**, including orientation. The exact unrestricted target remains UNRESOLVED. Read [checkpoint.md](checkpoint.md), the [current result map](research/2026-10-30-window/README.md), and [exact source/hash index](research/2026-10-30-window/SOURCE_INDEX.md). The previous indices below are preserved as historical records.
 
-First checked milestone: RBF/LFC remove mark-profile entropy restrictions for the supplied reciprocal BCS proper class at every order; OCA independently closes the local raw Cauchy final-time interface. MPR/DLS preserve sharp rates in their exact row-change scopes. CCP/ETV delimit common-source and terminal-TV shortcuts. None provides the arbitrary-kernel theorem. Continuous complementary extremal rows and the all-dimensional projective extension are being checked.
+Current checked milestones: PGF extends RBF/LFC to every dimension and both sparse-digit/finite-generator projective classes; OCA independently closes the local raw Cauchy final-time interface. MPR/DLS/CER preserve sharp rates in their exact row-change scopes. CGC/SGM pay scalar comparison down to the natural Gaussian observation scale, but not tag robustness. RSG/LSG exclude certain total-source improvements from weaker finite-terminal inputs, while CPR isolates signed primitive control. CCP/ETV/CPS delimit common-source, endpoint-TV and phase-density shortcuts. All retain their exact scoped audits; none provides the arbitrary-kernel theorem. Ancient-horizon and full sharp-family source/communication work continues.
 
 # Current continuation index
 

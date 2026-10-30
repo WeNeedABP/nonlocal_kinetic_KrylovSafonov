@@ -2,121 +2,217 @@
   "window_start": "2026-10-30T06:04:40Z",
   "fixed_deadline": "2026-10-30T14:04:40Z",
   "target_status": "UNRESOLVED",
+  "base_head": "5935cad86d224b88697a0549c91c2bcadf4cc2c1",
   "files": [
     {
       "path": "research/2026-10-30-window/README.md",
-      "sha": "5c22adcbf82501a269d9c18406f8238ce672699e",
-      "bytes": 5495
+      "sha": "b68489ea1dd96887c4dd7fe4e8f86d811ed523dd",
+      "summary": "Current result map, checked scopes, open target obligations and actual worker state.",
+      "dependencies_and_open_obligations": "Proof sources and audits govern mathematical claims."
+    },
+    {
+      "path": "research/2026-10-30-window/current_ancient_horizon_curvature_budget.md",
+      "sha": "1f03dfed40ed048469ae409ca9921d6bc36be82c",
+      "summary": "CHECKED full sharp-family refinement. Explicit alpha-logarithmic all-horizon budgets on one global MRP/TSC law and discounted infinite-horizon curvature.",
+      "dependencies_and_open_obligations": "Ancient two-anchor geometry; dilation normalization debit remains and no soft scalar transfer follows."
+    },
+    {
+      "path": "research/2026-10-30-window/current_audit_kinetic_scale_gaussian_comparison.md",
+      "sha": "5774f870df43ffdec8f8aa985b362e680390a9a2",
+      "summary": "Independent scoped mathematical audit; inspect frozen source, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Exact inherited hypotheses remain in force; not formal verification or unrestricted target resolution."
     },
     {
       "path": "research/2026-10-30-window/current_audit_scalar_cutoff_endpoint_tv.md",
       "sha": "855e8731b8b3f8e176e01c235a9f6aa678100f47",
-      "bytes": 5802
+      "summary": "Independent scoped mathematical audit; inspect its frozen candidate hash, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Inherited source assumptions remain explicit; no unrestricted target resolution."
     },
     {
       "path": "research/2026-10-30-window/current_common_coefficient_source_obstruction.md",
       "sha": "b45c255fbaedf80a82b1316029a68181beb149ab",
-      "bytes": 11377
+      "summary": "CHECKED scoped actual-law obstruction. One common kernel, product births and independent populations can have divergent normalized coefficient current.",
+      "dependencies_and_open_obligations": "PTD/CBR/CAR; lacks continuous sharp field and spatial classifier; no classical counterexample."
+    },
+    {
+      "path": "research/2026-10-30-window/current_hao_zhang_source_bridge_audit.md",
+      "sha": "ff4ce12e3738579019e6eea873a0255a521bd870",
+      "summary": "Primary-source and mechanism check of local Gaussian matrix-posterior proof in arXiv:2609.15534v1.",
+      "dependencies_and_open_obligations": "No direct arbitrary-mark nonlocal extension: order-two subtraction and diagonal mark control remain unpaid."
+    },
+    {
+      "path": "research/2026-10-30-window/current_logarithmic_soft_source_countertest.md",
+      "sha": "4f4b949630f9f5d0cbb5dd80f61f242306109d10",
+      "summary": "CHECKED actual-law countertest. A near-unit smooth bump gives soft-source TV at least c alpha log L for polynomial threshold L.",
+      "dependencies_and_open_obligations": "No ancient extension or second spatial anchor; does not exclude signed-source cancellation."
     },
     {
       "path": "research/2026-10-30-window/current_lower_order_fourier_comparison.md",
       "sha": "3636fc9cb6fa1fcdc1b0598c334e32c7531ee0f7",
-      "bytes": 12814
+      "summary": "CHECKED analytic lemma. Actual lower-order predictable symbol errors are small in characteristic sup norm under bounded Fourier-variation contraction; fixed-test inner limits inherit supplied Lq occupation.",
+      "dependencies_and_open_obligations": "Existing actual laws and reference representation are required; no fixed-error density or TV claim."
     },
     {
       "path": "research/2026-10-30-window/cutoff_audit_cauchy_outflow.md",
       "sha": "976f9a5b8fc594ab7d69c84d6085c5364dd6403e",
-      "bytes": 8890
+      "summary": "Independent scoped mathematical audit; inspect its frozen candidate hash, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Inherited source assumptions remain explicit; no unrestricted target resolution."
     },
     {
       "path": "research/2026-10-30-window/cutoff_audit_reciprocal_borel_fourier_holder.md",
       "sha": "0f9a13f1783293917a454db2a7d19bf75f619f20",
-      "bytes": 11298
+      "summary": "Independent scoped mathematical audit; inspect its frozen candidate hash, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Inherited source assumptions remain explicit; no unrestricted target resolution."
     },
     {
       "path": "research/2026-10-30-window/cutoff_downward_scalarization_linear_rate.md",
       "sha": "4720d89cb3be3ae937a8e9641c4c021af403046c",
-      "bytes": 10512
+      "summary": "CHECKED fixed-cutoff refinement. Downward bounded likelihood preserves O_delta(alpha) source/energy; independent discounted argument agrees.",
+      "dependencies_and_open_obligations": "TSC/FAS/OLU; no cutoff-uniform classifier bound."
+    },
+    {
+      "path": "research/2026-10-30-window/cutoff_kinetic_scale_gaussian_comparison.md",
+      "sha": "6980ce4e8cde88f6e69b307609f688544cbc0020",
+      "summary": "CHECKED actual-law theorem. Tagged Gaussian spatial TV bounded by C(delta^(1+sigma)/h)^((2-sigma)/(1+sigma)), with horizon-independent constant and sharp endpoint scale.",
+      "dependencies_and_open_obligations": "Existing scalar-large-mark law; no unblurred occupation TV or tag robustness theorem."
+    },
+    {
+      "path": "research/2026-10-30-window/cutoff_phase_singularity_scalar_large_marks.md",
+      "sha": "9ff47d879575aed340d2d5f99a3eac50adc1a100",
+      "summary": "CHECKED HPS corollary. Every fixed cutoff can retain the same null phase occupation carrier despite scalar large jumps and a phase-AC receiving channel.",
+      "dependencies_and_open_obligations": "Inherited actual HPS law plus finite Girsanov; spatial communication is not refuted."
+    },
+    {
+      "path": "research/2026-10-30-window/cutoff_projective_borel_fourier_holder.md",
+      "sha": "b42cc7aa112bac53e4c4a220dc4c9ce545d8522e",
+      "summary": "CHECKED proper-class theorem. All-dimensional projective pullbacks of SDH/FSD rows retain original local classical Holder regularity with arbitrary Borel mark data and final-time edge.",
+      "dependencies_and_open_obligations": "Supplied global Fourier class, compact positive velocity cone, LFC/PEA/SDH/FSD and original sharp interfaces; two independent audits."
+    },
+    {
+      "path": "research/2026-10-30-window/cutoff_scalar_gaussian_coupling_information_gate.md",
+      "sha": "fe3e82a7093c4f980454328660985c64c3699ccb",
+      "summary": "CHECKED actual-law theorem. Scalar large marks couple strongly to an additive law with the same initial bit; blurred-TV information gate is explicit.",
+      "dependencies_and_open_obligations": "CGC coarse blur threshold superseded by SGM for spatial tests; robust label bound remains open."
     },
     {
       "path": "research/2026-10-30-window/cutoff_scalar_weak_limit_endpoint_tv_obstruction.md",
       "sha": "d70df412a5bc5bc4e0d5bc7834fce32bae6dfc58",
-      "bytes": 9509
+      "summary": "CHECKED endpoint obstruction. One-shell focal kernels converge weakly to scalar dynamics while terminal spatial TV stays positive.",
+      "dependencies_and_open_obligations": "Actual coupling/Fourier proof; spacetime-occupation TV and tag exclusion are not refuted."
     },
     {
       "path": "research/2026-10-30-window/initial_checkpoint.md",
       "sha": "202d1de74f1f00654cec23cdb3f66369ee9a4915",
-      "bytes": 34462
+      "summary": "Exact recovered checkpoint at initial main; historical previous closed window.",
+      "dependencies_and_open_obligations": "Current checkpoint and current deadline supersede prior execution status."
     },
     {
       "path": "research/2026-10-30-window/initial_overview.md",
       "sha": "69718fd485b90047ac86f951d8fcf65d350e6262",
-      "bytes": 5256
+      "summary": "Exact recovered overview at initial main; historical status and result navigation.",
+      "dependencies_and_open_obligations": "Current README supersedes original closed-window/final-time limitations."
     },
     {
       "path": "research/2026-10-30-window/root_cauchy_outflow_classical_approximation.md",
       "sha": "95d54f033fbceaa008d595460561df2aaeca6969",
-      "bytes": 19356
+      "summary": "CHECKED proper-class extension after independent audit. Classical penalized finite heads, exact residual and both spatial boundaries remove CRH original upper-time margin.",
+      "dependencies_and_open_obligations": "SCH/BCS/CRH retained. The initial global BUC-time issue is repaired by pointwise Dyson integration."
+    },
+    {
+      "path": "research/2026-10-30-window/root_complementary_rows_and_source_growth_audit.md",
+      "sha": "4f3d98df402b7e57aad91984cef30eef46ac4108",
+      "summary": "Independent scoped mathematical audit; inspect frozen source, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Exact inherited hypotheses remain in force; not formal verification or unrestricted target resolution."
+    },
+    {
+      "path": "research/2026-10-30-window/root_cutoff_and_receiver_audit.md",
+      "sha": "0577ade7c28b9a916599ce09135df66cefdcd9a4",
+      "summary": "Independent scoped mathematical audit; inspect frozen source, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Exact inherited hypotheses remain in force; not formal verification or unrestricted target resolution."
+    },
+    {
+      "path": "research/2026-10-30-window/root_projective_holder_audit.md",
+      "sha": "9a99c2783bf479aa976bf8782217669fd171eccc",
+      "summary": "Independent scoped mathematical audit; inspect frozen source, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Exact inherited hypotheses remain in force; not formal verification or unrestricted target resolution."
     },
     {
       "path": "research/2026-10-30-window/root_reciprocal_borel_fourier_holder.md",
       "sha": "54ad394e5dbfd4546677819d713429c7a4749ebf",
-      "bytes": 18283
+      "summary": "CHECKED proper-class theorem after two independent audits. All-order local classical Holder for the supplied global reciprocal BCS pullback, arbitrary Borel marks and clocks; original final-time geometry retained.",
+      "dependencies_and_open_obligations": "LFC, RCG, BCR/PEA, BCS, RSH/SCH/OLU; unrestricted representation absent."
     },
     {
       "path": "research/2026-10-30-window/root_row_change_audit.md",
       "sha": "e7c1eed28bf620a2f145dd14f5d901546d435479",
-      "bytes": 4255
+      "summary": "Independent scoped mathematical audit; inspect its frozen candidate hash, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Inherited source assumptions remain explicit; no unrestricted target resolution."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_audit_ancient_horizon_budget.md",
+      "sha": "d5e87e80f1a2c0b74929e5175cf22cc0c9cd4bf4",
+      "summary": "Independent scoped mathematical audit; inspect frozen source, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Exact inherited hypotheses remain in force; not formal verification or unrestricted target resolution."
     },
     {
       "path": "research/2026-10-30-window/scalar_audit_common_source_obstruction.md",
       "sha": "327cd42d6f322ecb5cfe98421803c2ebd250214f",
-      "bytes": 9753
+      "summary": "Independent scoped mathematical audit; inspect its frozen candidate hash, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Inherited source assumptions remain explicit; no unrestricted target resolution."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_audit_logarithmic_soft_source.md",
+      "sha": "559b8afbf8e3009cc106ae3255e884d00a4cfde5",
+      "summary": "Independent scoped mathematical audit; inspect frozen source, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Exact inherited hypotheses remain in force; not formal verification or unrestricted target resolution."
     },
     {
       "path": "research/2026-10-30-window/scalar_audit_lower_order_fourier_comparison.md",
       "sha": "73414da6f30a7bc5c55afef474a3bf111debcde1",
-      "bytes": 8097
+      "summary": "Independent scoped mathematical audit; inspect its frozen candidate hash, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Inherited source assumptions remain explicit; no unrestricted target resolution."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_audit_projective_borel_fourier_holder.md",
+      "sha": "ac7667281fec53b2db04c3ab1fad4e6b157f7c88",
+      "summary": "Independent scoped mathematical audit; inspect frozen source, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Exact inherited hypotheses remain in force; not formal verification or unrestricted target resolution."
     },
     {
       "path": "research/2026-10-30-window/scalar_audit_reciprocal_borel_fourier_generator.md",
       "sha": "62fccadc5a786960a3a0cae75a55cad082ea6692",
-      "bytes": 6762
+      "summary": "Independent scoped mathematical audit; inspect its frozen candidate hash, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Inherited source assumptions remain explicit; no unrestricted target resolution."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_audit_scalar_gaussian_coupling.md",
+      "sha": "0f68b5437920014ab2c1b571a7f199b69de329ca",
+      "summary": "Independent scoped mathematical audit; inspect frozen source, reconstructed interfaces and verdict.",
+      "dependencies_and_open_obligations": "Exact inherited hypotheses remain in force; not formal verification or unrestricted target resolution."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_capped_receiver_primitive_source.md",
+      "sha": "5bb019cf614504c6ecfbdb63de269161c4d89593",
+      "summary": "CHECKED exact capped-receiver identity. Maximal signed source primitive can replace total source variation in the OLU receiver estimate.",
+      "dependencies_and_open_obligations": "Same-law terminal deficit and primitive O(alpha) still required for a soft sharp family."
     },
     {
       "path": "research/2026-10-30-window/scalar_margin_preserving_row_changes.md",
       "sha": "acdb76f3e77a92916ba011b54cd466ebc5c56ca6",
-      "bytes": 8036
+      "summary": "CHECKED auxiliary actual-law theorem. Curvature margin preserves linear sharp rate under bounded even row changes and affine full-mark limits.",
+      "dependencies_and_open_obligations": "TSC sharp envelope; interval-width-minus-margin invariant blocks free iteration."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_regularization_source_growth_countertest.md",
+      "sha": "4dfc09955a61637c5adbc544c73ec9dbacc07f91",
+      "summary": "CHECKED actual-law countertest. Bounded original martingale and tiny soft-law bracket coexist with unbounded source-TV/alpha ratio.",
+      "dependencies_and_open_obligations": "Finite terminal horizon, one anchor only; no exact-target counterexample."
     },
     {
       "path": "research/2026-10-30-window/scalar_regularized_extremal_actual_rows.md",
       "sha": "3497bb3ca7f7c3adcc7d184638f8b8622dd57f94",
-      "bytes": 7740
-    },
-    {
-      "path": "README.md",
-      "sha": "33eb295169dc89a5daed4c5615424be653c94bb1",
-      "bytes": 5030
-    },
-    {
-      "path": "checkpoint.md",
-      "sha": "b53e7df8ef06a71b477800f264a40646751735bf",
-      "bytes": 9505
-    },
-    {
-      "path": "execution_window_20261030_8h.md",
-      "sha": "a75e73d34780966ac5e8c5ca8f1ae649427fd6ee",
-      "bytes": 1146
-    },
-    {
-      "path": "mathematical_research_goal.md",
-      "sha": "64805277286a091ae28f0cbea6b485e5fb8ce8d3",
-      "bytes": 20700
-    },
-    {
-      "path": "launch_message.txt",
-      "sha": "524f80602f92cc3a7529e4dff5a6d3a849de0c50",
-      "bytes": 3430
+      "summary": "CHECKED auxiliary actual-law theorem. Explicit complementary continuous extremal rows survive the full-mark limit and retain the sharp O(alpha) package.",
+      "dependencies_and_open_obligations": "TSC/MRP/OLU; same-base complementarity does not identify a tagged scalar forward law."
     }
   ]
 }
