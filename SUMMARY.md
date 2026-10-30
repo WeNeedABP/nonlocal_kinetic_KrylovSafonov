@@ -1,17 +1,17 @@
 # Current continuation index
 
-## 29 October 2026 active window — twelfth milestone
+## 29 October 2026 active window — thirteenth milestone
 
-Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use the [current result map](research/2026-10-29-window/README.md) and [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). REO proves all-order strict reciprocal path equivalence by entropy, exact PV drift cancellation, original cone occupation AC and almost-every-level AC stopped traces. New RSH proves a local d=1 classical Holder theorem for the smooth reciprocal sparse-shell class using vanishing small-clock entropy, exact original-classical source payment and two conditional occupation limits. The unrestricted target remains unresolved; TSC's strengthened full absolute-curvature scalar-comparison premise and the original coefficient covariance remain explicit. RMT gives the exact raw/graded mark entropy threshold; RRH extends the new local classical class to raw annuli below order one. RSL and two audits rule out a specific exact or uniformly small-annular-error independent-pair transplant. Earlier indexes below are preserved.
+Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use the [current result map](research/2026-10-29-window/README.md) and [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). CMS and BCR strengthen the local reciprocal sparse classical theorem to one common annular H^(sigma/2) mark profile and arbitrary Borel clocks, with exact finite-head original-classical realization. RAD proves actual raw-shell reciprocal path singularity at sigma>=1. CRH nevertheless proves a compact-original-interior raw Cauchy classical estimate by logarithmic absorption; its final-time margin remains. SPO isolates the precise unpaid tagged scalar forward defect on TSC's law. The unrestricted target and every admissible classical counterexample obligation remain open. Earlier indexes below are preserved.
 
 FILE: README.md
-SOURCE_HASH: ee557e000450a47dd18da956087a35c682cd4bd4
+SOURCE_HASH: 9fdcb096721edaa218e08ecee4b3b176b06c5874
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
 
 FILE: checkpoint.md
-SOURCE_HASH: 7a96c400e0727d93c64526d552b8a10ce1620eef
+SOURCE_HASH: cff9db4e730abbaac32302bc5f0d67aa5f6c6c04
 SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.

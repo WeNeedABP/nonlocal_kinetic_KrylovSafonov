@@ -1,10 +1,10 @@
 # Current-window source index
 
-Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Twelfth milestone. Hashes identify Git blobs, not proof certificates.
+Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Thirteenth milestone. Hashes identify Git blobs, not proof certificates.
 
 FILE: research/2026-10-29-window/README.md
-SOURCE_HASH: 695fd8e5b0f0e0edd3278330e3e51eebb02f6c24
-SUMMARY: CURRENT navigation. Twelfth milestone: new local reciprocal sparse-class classical Holder theorem and exact all-order occupation scope of singular fixed-level traces.
+SOURCE_HASH: 8f63a67676839f6c3f3ee3e0bd0f48f63a0b57a3
+SUMMARY: CURRENT navigation. Thirteenth milestone: critical-profile and Borel-clock local Holder classes, actual raw path singularity, compact-interior Cauchy PDE estimate, and exact scalar forward obligation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -44,6 +44,12 @@ SUMMARY: CHECKED original-law positive-age estimate. BRP: ballistic spatial-risk
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/binary_borel_clock_realization_audit.md
+SOURCE_HASH: 05b5c2dc4774a0b48c127981fc463d301b981b74
+SUMMARY: CHECKED independent full realization interface audit. BCR baseline existence, null-set payment, strict finite-rate likelihood, per-index tail and uniform CMS/BCS limits checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/binary_bounded_reservoir_reset_source_cost.md
 SOURCE_HASH: 3bf49b58db0d67a6d328049a7b42aff5c2bcff5f
 SUMMARY: CHECKED conditional controlled-law obstruction. BRS: inward-addition sign lemma requires new-law moments; bounded latent-velocity resets give noisy overlap but force net positive sharp drift >=c alpha log q-C alpha.
@@ -59,6 +65,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/binary_campbell_full_diagonal_response.md
 SOURCE_HASH: 94b0d36f480c71506206e5d534f35a74001ec35c
 SUMMARY: CHECKED original fresh-cohort response and current identity. CDR: complete Campbell live diagonal cross O_n(sqrt(alpha)log), exact birth disintegration and all original future jumps; fresh product source leaves order-one coefficient current.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_cauchy_raw_interior_holder_audit.md
+SOURCE_HASH: 59001dc936c50a1bfd6199d79222bdb64703f09b
+SUMMARY: CHECKED independent full Cauchy interior interface audit. CRH exact PV equation, cutoff/source, local SCH cylinders and receiving strip, logarithmic bound and absorption checked.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -152,9 +164,27 @@ SUMMARY: CHECKED original-law response theorem. PJV: rare-terminal-error marting
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/binary_raw_focal_path_singularity_audit.md
+SOURCE_HASH: 2fb87ef8691e7e787fa210d3012c3b326dd6d1ee
+SUMMARY: CHECKED independent actual-path audit. RAD conditional one-band bound, reciprocal drift/increments, nested-time phase argument and finite-strip path separation reconstructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/binary_reciprocal_holder_realization_audit.md
 SOURCE_HASH: a84e2393629045014dbf1e64fcf8b4af32edd9e2
 SUMMARY: CHECKED independent full realization/closure audit. RSH ambient generator continuity, exact original laws and a.e. PDE source, compact-test/tail/overshoot realization, normalized entropy and both conditional limits audited.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_scalar_cutoff_limit_obstruction.md
+SOURCE_HASH: f8547cb5ce72a8c5c2420097b59774dceb765d32
+SUMMARY: CHECKED failed diagonal and rate diagnostic. SCO: slowly shrinking scalar cutoff yields an o(1) source and scalar weak limit but loses the alpha-scaled fixed-observation classifier bound; no impossibility claim.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/binary_scalar_product_obligation.md
+SOURCE_HASH: 83178559345e433260b136e78529a36685882a89
+SUMMARY: CHECKED exact conditional scalar-forward reduction. SPO: on TSC law product curvature/cross/source errors vanish; the tagged (L_k-L_c)phi expectation remains the explicit unproved sufficient condition.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -236,6 +266,12 @@ SUMMARY: CHECKED independent scoped review. OCC2–4 reconstructed; complete inh
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/coupling_audit_cauchy_raw_interior_iteration.md
+SOURCE_HASH: fbc9b920bd1e73627007b9427552eb7654f166c5
+SUMMARY: CHECKED second Cauchy logarithm and iteration audit. CRH3--5 uniform raw mismatch sum, polynomial margin loss and complete nested-box absorption reconstructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/coupling_audit_factorized_power_occupation.md
 SOURCE_HASH: 4008fd383d09be5fe7eb1c1e0b1fe9f29bb7a79f
 SUMMARY: CHECKED independent full audit. PAP reconstructs PEA Hessian, min-weight small leg, delta absorption, Bochner kernel bound, no-moment weak chain rules, traces and Hilbert passage; no gap in stated scope.
@@ -281,6 +317,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/coupling_audit_product_stable_clock_countertest.md
 SOURCE_HASH: e18609e67772136d9051177a26eba9332d5ad76d
 SUMMARY: CHECKED independent audit. PCK final finite-horizon quantifiers, exact product law, receiver, FRA occupation and actual clock composition.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_audit_raw_actual_phase_divergence.md
+SOURCE_HASH: b97d361391be59bc9406936d7c1ec3a801cb6974
+SUMMARY: CHECKED second actual-phase audit. RAD2--4 conditional excitation, both phase increments and Fubini passage to actual integrated divergence checked.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -350,6 +392,12 @@ SUMMARY: CHECKED independent audit. ULC complete stopping-time law, reverse PV d
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/coupling_borel_clock_reciprocal_holder_realization.md
+SOURCE_HASH: 410ff5f5412a4c820db4fed9a6b8d607264bded4
+SUMMARY: CHECKED arbitrary-Borel-clock local classical theorem. BCR: exact scalar baseline, PEA occupation AC, finite-head equivalent laws and individual classical tail debits remove countable-clock continuity for the supplied reciprocal sparse class.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/coupling_boundary_bump_transport_obstruction.md
 SOURCE_HASH: ce35c49adfb9790688ae2d93159d724682f2f07c
 SUMMARY: IDEA; written candidate pending review. Quantitative obstruction to a specific narrowing angular bump near the glued endpoint. Does not exclude all profiles.
@@ -374,6 +422,18 @@ SUMMARY: IDEA; written candidate pending review. Extension of shape obstructions
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/coupling_critical_mark_sobolev_entropy.md
+SOURCE_HASH: 6eb65bf51ef6c5830d713226ca219a5dbd142e3f
+SUMMARY: CHECKED critical common-profile entropy and local classical theorem. CMS: annular inversion and geometric Plancherel sum pay all reciprocal shell costs by one H^(sigma/2) profile norm, uniformly in dilation; RSH local theorem follows.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_critical_mark_sobolev_necessity.md
+SOURCE_HASH: 7d9f861a0d9031f89fabdc6720bf3e30b1786596
+SUMMARY: CHECKED frozen-coefficient critical-profile necessity. CMN: for all frozen shell amplitudes equal to one, full reciprocal entropy is finite iff the common annular profile is H^(sigma/2); no actual arbitrary-phase necessity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/coupling_cross_current_integrability_and_defect.md
 SOURCE_HASH: 42f17fa58d28f910787dd53f6095a645b3133dbe
 SUMMARY: CHECKED current bound and nonstable diagnostic. CCD: full-stable compact-weight MI gives separated-strip crossproduct bound; explicit bounded-acceleration phase-power focus retains a singular cross-CDF defect. Not an actual stable/source counterexample; root audit.
@@ -395,6 +455,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/coupling_exponential_bracket_diagonal_response.md
 SOURCE_HASH: de2d30dfb8d0cb24d6e3c2110d5c013fa37af877
 SUMMARY: CHECKED sharp response improvement. EBD: all predictable-bracket moments and exponential martingale pairing improve the full live diagonal cross to C sqrt(alpha) log(e/alpha); coefficient-revelation current remains.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/coupling_finite_annulus_scalarization_rate_gate.md
+SOURCE_HASH: 0235351bbb0dbf7114c29642635ade30c0b118bc
+SUMMARY: CHECKED fixed-cutoff reduction with explicit uniformity gap. FAS: scalarize large marks by true finite likelihood; field drift and scalar smooth-test limit paid; fixed-delta direct classifier transfer retains a spatial tag, but cutoff-uniformity is missing.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -728,6 +794,18 @@ SUMMARY: CHECKED scoped review. Root reconstructs TCL interpolation and local de
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/root_critical_mark_necessity_audit.md
+SOURCE_HASH: bbdf2dc0d7fadef41cf9d64928e1d1fa12513273
+SUMMARY: CHECKED independent necessity audit. CMN disjoint fine-shell squares, noncancelling Jacobian remainder, exact weighted translations and geometric Fourier lower bound checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_critical_mark_sobolev_audit.md
+SOURCE_HASH: f5f389c156243011f2dc3764c932ae50407b27f3
+SUMMARY: CHECKED independent critical-profile audit. CMS exact translation, geometric Fourier estimate, mark change of variables, likelihood and classical realization reconstructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/root_cross_current_defect_audit.md
 SOURCE_HASH: 8a5f026100c5ad3645eab13be0f74c1d4e9f93e6
 SUMMARY: CHECKED independent diagnostic audit. Reconstructs MI compact-weight extension, exact focusing Jacobian, phase/spatial exponents and nonzero mollified cross-current defect; all missing stable/PTC/source premises retained.
@@ -761,6 +839,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/root_factorized_power_occupation.md
 SOURCE_HASH: 6b070a27abe74cc07f319026ce1036ddfd7f0b54
 SUMMARY: CHECKED proper-class power occupation theorem. PEA: phase L^(1+delta) for actual bounded Hilbert factorization, with no initial moment/density; explicit spatial Lq with a beta moment. Full independent PAP audit; no arbitrary-kernel factor bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_finite_cutoff_scalarization_audit.md
+SOURCE_HASH: 11863a99c9447e1292549401755303c3543a3e65
+SUMMARY: CHECKED independent scalarization and fixed-cutoff tag audit. FAS/SCO exact likelihood/source calculation, sharp alpha-rate obstruction, valid fixed-delta classifier transfer and unproved cutoff limit checked.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -911,6 +995,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/root_relative_clock_separability_audit.md
 SOURCE_HASH: 3ea263bb21144723c33bc10259eb65004196f434
 SUMMARY: CHECKED independent full algebraic audit. RSL principal scaling, distributional affine criterion, phase-flip rectangle, full annular mark mass and essential-state Fubini checked; no test-response lower bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_scalar_product_obligation_audit.md
+SOURCE_HASH: 27b5a5b234483d9b6d071a0717a54865a558b728
+SUMMARY: CHECKED independent product audit. SPO product identity and source/energy bounds checked; no scalar forward generator identification inferred from one-field action.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -1076,6 +1166,18 @@ SUMMARY: CHECKED bounded-jump subsolution. BCV compact initial velocity, all ini
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/trace_cauchy_raw_outflow_extension_obligation.md
+SOURCE_HASH: 631a80812f4f0f5da586f434f0db6c456a262f91
+SUMMARY: OPEN classical approximation interface. CEO: backward positive-velocity monotonicity gives a bounded stopped expectation extension; convergence of bounded-data classical SCH approximants and uniform final-time estimate are not proved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_cauchy_raw_reciprocal_interior_holder.md
+SOURCE_HASH: 6625bcf793e63f5a8983f6f703e3dc962cf0ff08
+SUMMARY: CHECKED compact-original-interior classical theorem. CRH: exact raw sigma1 swap, separated receiving cutoff, logarithmic comparison and explicit nested-box absorption; original final-time margin retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/trace_compact_phase_outgoing_subsolution.md
 SOURCE_HASH: 0409e1d33cb95f1b79f3bdeaf92e8a1bda2508cf
 SUMMARY: CHECKED compact-phase subsolution. CPS outgoing velocity layer pays incoming transport at flat spatial cutoff; L1 finite positive source and initial product domination. Root audit.
@@ -1217,6 +1319,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/trace_pure_endpoints_inside_row_holder_class.md
 SOURCE_HASH: 3dd65e9694757302373501fa3db49c0e64a420ad
 SUMMARY: CHECKED conditional proper-class corollary. ERH fixes square budget before the RSH gap length; pure endpoint singularity coexists with inherited classical Holder estimate; analytic dependencies retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_raw_focal_actual_path_singularity.md
+SOURCE_HASH: 38e182709255bf91664b02ad65ee65b6b9835bba
+SUMMARY: CHECKED actual path-law singularity theorem. RAD: actual phase excitation and nested-time increments force infinite raw sigma>=1 reciprocal Hellinger/entropy cost; stopped finite-strip likelihoods separate actual paths, not spatial occupations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
