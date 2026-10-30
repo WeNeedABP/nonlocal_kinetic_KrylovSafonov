@@ -43,6 +43,26 @@ records and repairs the initial global-BUC-time-continuity gap.
 
 ## Checked sharp-family changes and method obstructions
 
+**CSO / NCF / SSN** are the strongest current exact-target reduction.
+[CSO](scalar_common_state_optional_deficit.md) gives a common continuous
+state row and optional deficits. [NCF](current_common_state_narrow_cap_field.md)
+moves both caps near one half: their sum pays both global compensators,
+and their normalized difference retains exact anchors, sharp modulus
+1+O(alpha), full absolute curvature, global BV source, energy and all
+stopping-time deficits. [SSN](current_saturated_selector_narrow_caps.md)
+uses a saturated branch selector and threshold alpha. The row is
+independent of the initial bit before any limit. [Scalar NCF audit](scalar_audit_common_state_narrow_cap.md),
+[SSN audit](scalar_audit_saturated_selector_narrow_caps.md), and
+[root reconstruction](root_common_field_and_bessel_flux_audit.md) retain
+the actual-law and all-horizon interfaces. Scalar forward closure is open.
+
+**CWR** [common well row](scalar_common_well_row_global_energy.md)
+separately pays the well's full curvature/source and the original field's
+jump energy. A center-hit/large-jump alternative gives optional bit
+control. The [root audit](root_common_field_and_bessel_flux_audit.md)
+checks the exact old-k energy identity under the new probability law.
+This construction does not claim the original field's full BV source.
+
 **MPR** [curvature-margin row changes](scalar_margin_preserving_row_changes.md)
 preserves O(alpha) field source and classifier independently of finite-annulus
 activity whenever the coefficient change stays within the paid negative
@@ -97,9 +117,10 @@ It leaves spatial communication open. [Root CPS/CPR/SGM audit](root_cutoff_and_r
 
 ## Active exact-target obligations
 
-1. On TSC/CER's actual sharp family, pay a tagged scalar/additive smooth-test
-   forward defect while retaining the fixed-scale O(alpha) classifier. Test
-   signed source cancellation and the full ancient geometry explicitly.
+1. On NCF/SSN's common-row actual sharp family, pay a tagged scalar/additive
+   smooth-test forward defect or the mixed coefficient current. Preserve
+   ancient dynamics and the integrated field budgets; contact geometry alone
+   does not improve the worst even-row game.
 2. Alternatively prove communication for a fixed-cutoff scalar-large-mark
    law, or tag robustness at noise h_delta much larger than delta^(1+sigma).
    SGM pays the approximation side; DLS does not yet pay this information bound.
@@ -112,8 +133,42 @@ makes the horizon growth explicit, constructs one global law, and pays
 discounted infinite-horizon curvature, but not the soft-source primitive.
 The [Hao--Zhang primary-source bridge check](current_hao_zhang_source_bridge_audit.md)
 identifies why the local Gaussian matrix proof does not automatically cover
-an arbitrary nonlocal mark row. Root is testing a scale-selected mark-action
-estimate after smoothing; no such estimate is yet established.
+an arbitrary nonlocal mark row. [SPA](current_scale_selected_passive_action.md),
+[independently audited](scalar_audit_scale_selected_passive_action.md), now
+pays finite-feature passive action at ONE selected smoothing scale, with
+a linear color-risk factor. Moving that selection still incurs a C/h
+boundary debt. [CKD](current_contact_selector_kantorovich_duality.md),
+[audited](scalar_audit_contact_selector_duality.md), identifies the exact
+finite contact/coupling duality and gives one globally sharp field extension;
+it has no ancient or PDE realization.
+
+## Positive-potential representation and spatial communication
+
+**PRF** [positive Riesz flux](root_positive_riesz_flux_representation.md)
+works for every measurable row in all dimensions when sigma>1. It yields
+one uniformly positive matrix acting on I_(2-sigma)mu. Its
+[independent audit](current_audit_positive_riesz_flux.md) also gives an
+exact angular-cone test: after conjugation, a generic positive matrix does
+not even give a positive angular kernel in dimensions at least two.
+
+**BPF** [finite Bessel flux](cutoff_bessel_positive_flux_all_orders_one_dimension.md)
+extends the representation to every order in d=1, with exact spacetime
+projection, a finite source of explicit norm and exact spatial-tag
+commutation. [Scalar](scalar_audit_bessel_positive_flux.md) and
+[root](root_common_field_and_bessel_flux_audit.md) reconstructions check it.
+The [transport-current calculation](cutoff_bessel_transport_current_cancellation.md)
+retains the missing critical term: a smoothed monokinetic fibre still has
+current b*rho, not v*rho. The conjugated diffusion has a fixed positive
+tempered-stable kernel, but its modified transport is not ordinary kinetic
+transport. A spatial estimate from this positive pair remains unproved.
+
+[DCO](cutoff_optimal_time_schedule_information_cost.md) optimizes the
+available deterministic cutoff-schedule error/information certificate;
+it does not prove an intrinsic information lower bound. The
+[Kim--Schleef--Schwab mechanism check](cutoff_kim_schleef_schwab_mechanism_check.md)
+extracts a restricted uniform-fibre lower bound, with a
+[scoped audit](scalar_audit_uniform_fibre_weak_harnack.md). Positive full
+phase volume alone does not imply that uniform-fibre premise.
 
 ## Preserved history and actual execution
 
@@ -123,6 +178,7 @@ the previous map ../2026-10-29-window/README.md. The user-declined old binary
 archive pieces remain parked. No research window has been extended.
 
 Root maintains shared summaries and ordinary expected-head complete-tree
-commits. First milestone verified on main at 5935cad86d224b88697a0549c91c2bcadf4cc2c1.
-Workers remain active on cutoff communication, ancient/signed source control,
-and lower-bound trace or current mechanisms. The deadline remains fixed.
+commits. The second milestone was verified on main at
+6e812bb2af35c3173b30f3c3119fbd6ae3713289 (07:32:35 UTC); newer work is
+being preserved. Workers remain active on exact fractional-mass transport,
+common-field currents and singular spatial leakage. The deadline is fixed.

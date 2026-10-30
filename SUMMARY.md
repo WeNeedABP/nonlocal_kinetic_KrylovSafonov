@@ -2,7 +2,45 @@
 
 Fixed NEW eight-hour window: **2026-10-30T06:04:40Z to 2026-10-30T14:04:40Z**, including orientation. The exact unrestricted target remains UNRESOLVED. Read [checkpoint.md](checkpoint.md), the [current result map](research/2026-10-30-window/README.md), and [exact source/hash index](research/2026-10-30-window/SOURCE_INDEX.md). The previous indices below are preserved as historical records.
 
-Current checked milestones: PGF extends RBF/LFC to every dimension and both sparse-digit/finite-generator projective classes; OCA independently closes the local raw Cauchy final-time interface. MPR/DLS/CER preserve sharp rates in their exact row-change scopes. CGC/SGM pay scalar comparison down to the natural Gaussian observation scale, but not tag robustness. RSG/LSG exclude certain total-source improvements from weaker finite-terminal inputs, while CPR isolates signed primitive control. CCP/ETV/CPS delimit common-source, endpoint-TV and phase-density shortcuts. All retain their exact scoped audits; none provides the arbitrary-kernel theorem. Ancient-horizon and full sharp-family source/communication work continues.
+Current strongest reduction: NCF/SSN retain the complete ancient two-anchor sharp family on ONE explicit continuous state row independent of the bit, with global source, absolute curvature, energy and optional deficits. Scalar smooth-test closure remains open. PGF/RBF/LFC and OCA are checked proper-class theorems. PRF/BPF supply positive finite fluxes on velocity potentials, with exact fractional-mass transport retained. SPA pays one fixed smoothing scale; CKD shows contact geometry alone retains the worst finite-row coupling game. CGC/SGM pay cutoff comparison but not robust label retention. Every scope and independent audit is indexed below; no unrestricted theorem or counterexample is claimed.
+
+## Active summary source versions
+
+FILE: README.md
+SOURCE_HASH: cdb52af3ae9ae7a6a6c59ff40fc1b0b166f8f2be
+SUMMARY: Current overview, exact-target checkpoint, governing procedure, or source index; exact source governs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Arbitrary-kernel target remains unresolved; all conditional premises retained.
+READ_NEXT: Current-window source index and the exact proof cited by the current bottleneck.
+
+FILE: checkpoint.md
+SOURCE_HASH: 8101d06c4b9a8a5eb52ca4f0509248c5f3ab3d0c
+SUMMARY: Current overview, exact-target checkpoint, governing procedure, or source index; exact source governs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Arbitrary-kernel target remains unresolved; all conditional premises retained.
+READ_NEXT: Current-window source index and the exact proof cited by the current bottleneck.
+
+FILE: execution_window_20261030_8h.md
+SOURCE_HASH: cc726e0325a3d5fc7fde807f0b679776c77a4704
+SUMMARY: Current overview, exact-target checkpoint, governing procedure, or source index; exact source governs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Arbitrary-kernel target remains unresolved; all conditional premises retained.
+READ_NEXT: Current-window source index and the exact proof cited by the current bottleneck.
+
+FILE: mathematical_research_goal.md
+SOURCE_HASH: 64805277286a091ae28f0cbea6b485e5fb8ce8d3
+SUMMARY: Current overview, exact-target checkpoint, governing procedure, or source index; exact source governs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Arbitrary-kernel target remains unresolved; all conditional premises retained.
+READ_NEXT: Current-window source index and the exact proof cited by the current bottleneck.
+
+FILE: research/2026-10-30-window/README.md
+SOURCE_HASH: 2740564bb121d1309431dec2816bea48b2d5f79b
+SUMMARY: Current overview, exact-target checkpoint, governing procedure, or source index; exact source governs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Arbitrary-kernel target remains unresolved; all conditional premises retained.
+READ_NEXT: Current-window source index and the exact proof cited by the current bottleneck.
+
+FILE: research/2026-10-30-window/SOURCE_INDEX.md
+SOURCE_HASH: 4e073dd5c5f0360ac657adc482a6cdacab77c854
+SUMMARY: Current overview, exact-target checkpoint, governing procedure, or source index; exact source governs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Arbitrary-kernel target remains unresolved; all conditional premises retained.
+READ_NEXT: Current-window source index and the exact proof cited by the current bottleneck.
 
 # Current continuation index
 

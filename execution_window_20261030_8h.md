@@ -27,4 +27,11 @@ they do not assert continuous CPU execution.
 - 2026-10-30T07:25:58Z: observed elapsed wall time 1 hour 21 minutes
   18 seconds. Mathematical work remains active; second checked milestone
   is being preserved. Fixed deadline unchanged at 14:04:40Z.
+- 2026-10-30T07:32:35Z: second milestone verified on main at
+  6e812bb2af35c3173b30f3c3119fbd6ae3713289, tree
+  59e5cd724705ed4673671212b2f2e46934fa0d7c, 3097 entries. No unrelated
+  upstream blob changed and all 41 frozen snapshot files matched.
+- 2026-10-30T08:28:13Z: observed elapsed wall time 2 hours 23 minutes
+  33 seconds. Common-field and positive-potential work is being
+  preserved in a third ordinary milestone. Research remains active.
 
