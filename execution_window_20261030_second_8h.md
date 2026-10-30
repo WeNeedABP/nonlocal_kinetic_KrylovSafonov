@@ -18,6 +18,11 @@ The explicit eight-hour authorization governs over the inherited four-hour wordi
 - 15:36:51 UTC: resumed active context with the original deadline unchanged. All-order moment/source reduction and signed collision/birth entropy estimates under independent review; no target resolution.
 - 15:41:00 UTC: root reconstructed the frozen GMS/SCD/LTC/OCE/OBE/FOT/FVO candidates. One observation now supports finite variance, bounded log scores and increasing-scale entropy monotonicity simultaneously.
 - 15:53:47 UTC: second milestone being prepared after exact raw counting-cohort entropy, quantitative old-birth coverage, isotropic observation extension and critical logarithmic path comparison. Elapsed wall time 1:21:07; research remains active with the unchanged 22:32:40 deadline.
+- 15:56:41 UTC: second milestone verified on main at 5b641c645ac782cbae6b9cf57043e87f16ee2932, complete tree 7bf5ed9025265bae9027e16f59a825ddeb4c88c2; 39 snapshot files and 3307 entries checked, no unrelated blob changes. This post-publication receipt is pending the next milestone.
+- 16:46:55 UTC: fixed transverse-source escape, small-power collision damping, finite small-mark matrices and coefficient heat potentials available; root reconstructed their exact scopes. No spatial-gradient closure.
+- 16:51:51 UTC: active context resumed with fixed deadline unchanged; singular-source/power audit file checked complete. Covariance-face and observation-kernel work continues.
+- 16:54:23 UTC: Gaussian-plus-small-heavy observation undergoing independent reconstruction; weighted power production criterion written. External web reads return empty errors; repository sources and GitHub access remain available.
+- 17:02:39 UTC: elapsed wall time 2:29:59. Third persistence milestone being assembled. A shifted Taylor factor was corrected in the Gaussian bridge; an actual finite-activity source diagnostic identifies the missing lower-noise input. Research remains active.
 
 ## Persistence rules
 

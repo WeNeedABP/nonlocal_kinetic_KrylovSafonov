@@ -7,6 +7,13 @@
   "target_status": "UNRESOLVED",
   "entries": [
     {
+      "path": "research/2026-10-30-second-window/age_audit_compact_source_entropy.md",
+      "sha": "edf0d5067c13494482922d244da4e14b9b30b3aa",
+      "bytes": 2667,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Reconstructs compact graph escape, small exponential moments, exact source entropy signs and fixed-parameter observation passage."
+    },
+    {
       "path": "research/2026-10-30-second-window/age_audit_critical_logarithmic_observation.md",
       "sha": "518cf6e38c0d3a638bbcd91702a12ece25717e28",
       "bytes": 9314,
@@ -28,11 +35,25 @@
       "summary": "Reconstructs radial constants, second moment, positive scale generator, stable channel domination and conditional common additive component."
     },
     {
+      "path": "research/2026-10-30-second-window/age_audit_recent_source_coverage.md",
+      "sha": "da2728540dd336a45241ebb36e73ec40d731f4f4",
+      "bytes": 4277,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Reconstructs the left-density, predictable count and fixed-cohort coverage argument with its spacetime scope."
+    },
+    {
       "path": "research/2026-10-30-second-window/age_averaged_count_source.md",
       "sha": "0b2e6af6bb6b48aff59eecd0c075a1d11099957c",
       "bytes": 13202,
       "status": "CHECKED",
       "summary": "Averaged actual counting source has uniformly comparable population, exponential qA moment, uniform matched-scale source entropy and exact raw recent-cohort entropy. Changing source scale remains explicit."
+    },
+    {
+      "path": "research/2026-10-30-second-window/age_conditional_entropy_positive_current.md",
+      "sha": "6260b0d4883601f40748f32ad2277bac1ed2f1e9",
+      "bytes": 8194,
+      "status": "CHECKED",
+      "summary": "Positive conditional-entropy kinetic current plus an integrably small observation error; Gaussian error cancels exactly, but no singular trace sign is inferred."
     },
     {
       "path": "research/2026-10-30-second-window/age_finite_variance_observation_scale.md",
@@ -63,6 +84,34 @@
       "summary": "GMS exponential original velocity moments give an O(log^2(1/h)) recent-cohort covariance debit through any common observation; no zero-blur gradient payment."
     },
     {
+      "path": "research/2026-10-30-second-window/age_negative_conditional_current_trace.md",
+      "sha": "26fc32a53c5dba3a955eb77befef04977cf0c04a",
+      "bytes": 5571,
+      "status": "CHECKED DIAGNOSTIC",
+      "summary": "Explicit finite free-flight entropy current has a negative singular trace despite agreeing old/recent conditional velocities on that carrier; no stable lower bound or target counterexample."
+    },
+    {
+      "path": "research/2026-10-30-second-window/age_old_coefficient_linear_heat_identity.md",
+      "sha": "8001060d2abef3b0f6d9862c37370e3d6d745613",
+      "bytes": 7977,
+      "status": "CHECKED AUXILIARY IDENTITY",
+      "summary": "Linear old-coefficient potential retains an O(p-1) endpoint and O((p-1)^2) Fisher term; signed finite directions and actual covariance faces retained, no corner bound."
+    },
+    {
+      "path": "research/2026-10-30-second-window/age_positive_matrix_covariance_flux.md",
+      "sha": "b3844a31ae324cc2fdeb10d83c509d8337681eea",
+      "bytes": 8628,
+      "status": "WRITTEN; STATUS IN SOURCE",
+      "summary": "New current-run artifact; inspect its exact statement, source dependencies and review status."
+    },
+    {
+      "path": "research/2026-10-30-second-window/age_power_coefficient_heat_potentials.md",
+      "sha": "6c2655ba1fcf8a13ef59bfcd09a990a66c2e76c0",
+      "bytes": 9280,
+      "status": "CHECKED",
+      "summary": "Recent and old relative-power coefficient heat potentials, their unequal small-power coercivities, and exact physical diffusion formula; spatial Fisher information remains unpaid."
+    },
+    {
       "path": "research/2026-10-30-second-window/age_short_cohort_transport_debit.md",
       "sha": "aa7f2d2a449d5bf9c298f4a1835442566b33e936",
       "bytes": 7729,
@@ -70,11 +119,39 @@
       "summary": "For sigma>1 centered linear tests pay short-cohort local second moments, improving the transport covariance coefficient. Spatial Fisher information remains unpaid."
     },
     {
+      "path": "research/2026-10-30-second-window/age_transverse_source_linear_escape.md",
+      "sha": "b91e31ae31e83f6eafd7db70bee6a8b3f3575cb4",
+      "bytes": 9061,
+      "status": "CHECKED",
+      "summary": "One fixed actual bounded transverse source has a uniform receiving matrix and recent carrier mass at most C h; logarithmic and small-power birth costs divided by age are integrable."
+    },
+    {
+      "path": "research/2026-10-30-second-window/flux_actual_finite_activity_joint_source_obstruction.md",
+      "sha": "9d82e6530dfd845314bcca137b92234dc6da56d1",
+      "bytes": 10751,
+      "status": "CHECKED DIAGNOSTIC",
+      "summary": "Actual even compound-Poisson source has zero raw carrier mass but divergent source entropy under product/GHO/KOU joint blur. Lacks stable lower bound; not a target counterexample."
+    },
+    {
+      "path": "research/2026-10-30-second-window/flux_audit_conditional_entropy_current.md",
+      "sha": "76163a675f755146497b0ceb78639d93057663a2",
+      "bytes": 3196,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Reconstructs the current algebra, cap/variance bound, exact Gaussian cancellation and IMO Stein correction."
+    },
+    {
       "path": "research/2026-10-30-second-window/flux_audit_finite_variance_scale.md",
       "sha": "020b1754dfed2fed2011e28ca1dd4e91c9cf6e7d",
       "bytes": 3674,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Reconstructs the rational observation's positive scale generator, variance, construction from zero scale and simultaneous covariance/collision scope."
+    },
+    {
+      "path": "research/2026-10-30-second-window/flux_audit_hyperplane_source_cancellation.md",
+      "sha": "86515918c8a6f3af6341b0dcd23e5826ad5c0239",
+      "bytes": 5104,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Reconstructs hyperplane tail cancellation, bounded normal-density log integral, whole-prior source bound and ordered observation limit."
     },
     {
       "path": "research/2026-10-30-second-window/flux_dominated_source_positive_potential.md",
@@ -91,11 +168,25 @@
       "summary": "Finite-variance receiver observation source domination and the exact source-cap/noise-variance tradeoff; not a general obstruction to signed source estimates."
     },
     {
+      "path": "research/2026-10-30-second-window/flux_gaussian_small_heavy_observation.md",
+      "sha": "7a6bd2f51cba276795072c1a020949ff80f05ae9",
+      "bytes": 13860,
+      "status": "CHECKED",
+      "summary": "Gaussian plus small infinitely divisible polynomial tail has proved global kernel/score bounds, absorbable collision and shifted Taylor costs, integrable fixed transverse source, and small heavy-current remainder."
+    },
+    {
       "path": "research/2026-10-30-second-window/flux_isotropic_observation_marked_channel.md",
       "sha": "7ac0ff6cfa571f81fa0e723fe23ad60d96b605de",
       "bytes": 8178,
       "status": "CHECKED",
       "summary": "All-dimensional isotropic rational observation with positive radial scale generator, exact stable-dominated finite jump channel and compact GMS matched alternative."
+    },
+    {
+      "path": "research/2026-10-30-second-window/flux_kinetic_ou_observation_exact_current.md",
+      "sha": "8ef57490f0e0b9359131734c724c56787332b265",
+      "bytes": 9818,
+      "status": "CHECKED",
+      "summary": "Positive finite-variance full-phase OU observation has global polynomial scores and an exact standard kinetic current; its unavoidable joint position blur has no proved source budget."
     },
     {
       "path": "research/2026-10-30-second-window/flux_observed_birth_entropy_bound.md",
@@ -119,6 +210,13 @@
       "summary": "For sigma<1 coefficient bounds and zero reaction mass admit a static singular auxiliary system. It is not an original stable law; exact source functional is required."
     },
     {
+      "path": "research/2026-10-30-second-window/flux_small_mark_matrix_entropy_reduction.md",
+      "sha": "7ff14ed2226a827b81cd874b761d5b66d2e3f97a",
+      "bytes": 8143,
+      "status": "CHECKED",
+      "summary": "Actual small marks reduce to elliptic finite posterior matrices with a centered fourth-order pointwise error; exact IMO current remains and no HZS rectangle follows automatically."
+    },
+    {
       "path": "research/2026-10-30-second-window/flux_velocity_observation_covariance.md",
       "sha": "503c222067bf015787f1c814423f5396eb0bec66",
       "bytes": 6426,
@@ -133,6 +231,27 @@
       "summary": "Independent reconstruction of the entire-path entropy theorem, cutoff and zero-age Brownian-shift conditions; no raw path or label conclusion."
     },
     {
+      "path": "research/2026-10-30-second-window/geometry_audit_kinetic_ou_observation.md",
+      "sha": "8ac1f2bd808a8487b5cee25f29a1f22a32e8de7f",
+      "bytes": 7276,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Reconstructs stationary OU kernel tails, Fourier regularity, positive lower core, dilation factors and exact current signs; joint source estimate remains open."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_audit_small_power_collision.md",
+      "sha": "682fad97daebf083eac92f6fab823fb7c744d333",
+      "bytes": 5703,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Reconstructs centered small-power estimates, common-row sign, damping and source passage; includes an integrated Holder tail refinement."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_audit_transverse_source_escape.md",
+      "sha": "dd75be02b7d30c3cebc55d1c7be16c87b739e90a",
+      "bytes": 5040,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Reconstructs actual transverse source, compact normal continuity, stable maximal estimate and occupancy rather than hitting-time argument."
+    },
+    {
       "path": "research/2026-10-30-second-window/geometry_bounded_source_uniform_prior.md",
       "sha": "743ccf23a4f1c9a795ce3af8c0b1424b9fe904d2",
       "bytes": 9929,
@@ -140,11 +259,18 @@
       "summary": "Exact 2-W population has globally bounded positive Gaussian self-source, total birth mass<=1, and fixed-factor equivalence to original prior. Nonzero initial data and recent-history row distinction retained."
     },
     {
+      "path": "research/2026-10-30-second-window/geometry_compact_source_entropy_vanishing.md",
+      "sha": "a7684e1b957404776ea43553c53cbfdb0067de74",
+      "bytes": 8514,
+      "status": "CHECKED",
+      "summary": "Compact Lusin hyperplane graph gives recent carrier mass tending to zero; a uniform small exponential envelope makes positive birth entropy vanish and the full source logarithm tend to minus infinity."
+    },
+    {
       "path": "research/2026-10-30-second-window/geometry_fixed_source_log_cancellation_obstruction.md",
       "sha": "f594efa373bed1d52b6efa244a166b6ae9cda196",
       "bytes": 10203,
-      "status": "WRITTEN; REVIEW PENDING",
-      "summary": "Actual phase-singular fixed-source diagnostic testing unconditional conditional-source cancellation. Full phase-minus-conditional-velocity identity is not ruled out."
+      "status": "CHECKED DIAGNOSTIC",
+      "summary": "Actual phase-singular fixed-source law forces divergent separate conditional-source production; the full conditional subtraction remains possible and the target is not refuted."
     },
     {
       "path": "research/2026-10-30-second-window/geometry_global_moment_source_reduction.md",
@@ -161,11 +287,25 @@
       "summary": "Actual lower jump intensity gives stretched-exponential inverse old-cohort densities; entropy changes to a fixed old prior cost only additive log(D+C). Fixed positive age is essential."
     },
     {
+      "path": "research/2026-10-30-second-window/geometry_recent_coverage_on_retained_source_set.md",
+      "sha": "13693866263f70adaa413cbc21f8f6d9e14ed5f1",
+      "bytes": 7162,
+      "status": "CHECKED",
+      "summary": "Actual lower annular jump activity gives positive recent coverage on a fixed retained all-mark source set, as spacetime measures; no quantitative lower bound or transverse-source extension."
+    },
+    {
       "path": "research/2026-10-30-second-window/geometry_recent_entropy_production_lower_bound.md",
       "sha": "a508b224ae7e1400a5723ac91abb8b46bbefe8b6",
       "bytes": 9425,
       "status": "CHECKED CONDITIONAL",
       "summary": "Singular source forces superlogarithmic signed age-integrated commutator plus spatial boundary flux. An at-most-logarithmic upper bound remains missing."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_weighted_power_production_requirement.md",
+      "sha": "ef23a53e0fd2edf01863248debf6b5ee0c6aca26",
+      "bytes": 6712,
+      "status": "CHECKED CONDITIONAL",
+      "summary": "Exact ordered production gate: I(b)/b^(p/2) tends to infinity for a singular transverse source; the sufficient bounded upper estimate remains open."
     },
     {
       "path": "research/2026-10-30-second-window/initial_checkpoint.md",
@@ -189,11 +329,25 @@
       "summary": "Reconstructs entropy convergence, order of limits and superlogarithmic production with retained boundary flux."
     },
     {
+      "path": "research/2026-10-30-second-window/root_audit_gaussian_bridge_and_power_requirement.md",
+      "sha": "bab599a5172dc269ac90530573997ce1c74a47b9",
+      "bytes": 9744,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Reconstructs Gaussian-heavy kernel/source/current and corrected shifted Taylor remainder, linear covariance potentials, exact weighted power gate and actual joint-source obstruction."
+    },
+    {
       "path": "research/2026-10-30-second-window/root_audit_local_moments_and_observed_covariance.md",
       "sha": "dc7171ca6034486252d3fb09d7d44d74c7c50a93",
       "bytes": 7583,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Reconstructs local moments including the extended range and sharp threshold, and retained-velocity covariance; exact frozen versions listed."
+    },
+    {
+      "path": "research/2026-10-30-second-window/root_audit_singular_source_and_power_interfaces.md",
+      "sha": "1cabe21aa3bda51859d0f40e77908ca3d6817372",
+      "bytes": 9799,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen independent reconstruction of phase diagnostic, recent coverage, compact and transverse source, entropy current/trace, power collision, small marks and heat potentials."
     },
     {
       "path": "research/2026-10-30-second-window/root_audit_source_moments_and_observed_entropy.md",
@@ -231,9 +385,23 @@
       "summary": "General coherent path comparison and sharp first logarithmic threshold for this observation protocol; additive laws have mutually singular observed paths at/below threshold, also after bounded-jump conditioning. Not a target disproof."
     },
     {
+      "path": "research/2026-10-30-second-window/root_hyperplane_source_entropy_cancellation.md",
+      "sha": "3896414784e8c34896280245eb0d92da136c408c",
+      "bytes": 11402,
+      "status": "CHECKED",
+      "summary": "Hyperplane source ratio cancels the velocity-scale logarithm; uniform full positive birth entropy and a fixed-age base-observation passage, without a joint-scale rate."
+    },
+    {
+      "path": "research/2026-10-30-second-window/root_small_power_collision_and_age_damping.md",
+      "sha": "9049a156642f66b28d3d985ee4168bdec4721153",
+      "bytes": 8075,
+      "status": "CHECKED",
+      "summary": "A fixed structural p>1 absorbs different-row observed collision into inverse-age damping; transverse source and weighted zero-age trace are paid, spatial transport remains."
+    },
+    {
       "path": "research/2026-10-30-second-window/update_index.py",
-      "sha": "f4188322e40cd1550b090934a581a7165ff14541",
-      "bytes": 11351,
+      "sha": "aa3709866d01ccdf8199d08bf31eaaa8241f4d95",
+      "bytes": 17098,
       "status": "EXECUTED UTILITY",
       "summary": "Generates exact Git-blob hashes for this run's research artifacts and refreshes current summary navigation."
     }

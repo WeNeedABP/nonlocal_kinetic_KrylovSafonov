@@ -41,7 +41,30 @@ summaries = {
     "root_averaged_source_exact_cohort_entropy.md": ("CHECKED", "Independent exact averaged-source/cohort reconstruction and raw entropy C+log(1+1/(qh)); path-space fixed-rate lower bound. A changing-source diagonal does not close fixed-source RSE."),
     "age_audit_exact_counting_entropy.md": ("SCOPED INDEPENDENT AUDIT", "Reconstructs exact recent weights, conditional expectation, raw upper entropy and fixed-rate path-space lower bound; no lower bound after arbitrary observation."),
     "root_audit_source_moments_and_observed_entropy.md": ("SCOPED INDEPENDENT AUDIT", "Complete reconstruction of GMS/SCD/LTC/OCE/OBE/FOT/FVO, with QOC/ACS/IMO extension; freezes exact sources and unblurred spatial obligations."),
-    "geometry_fixed_source_log_cancellation_obstruction.md": ("WRITTEN; REVIEW PENDING", "Actual phase-singular fixed-source diagnostic testing unconditional conditional-source cancellation. Full phase-minus-conditional-velocity identity is not ruled out."),
+    "geometry_fixed_source_log_cancellation_obstruction.md": ("CHECKED DIAGNOSTIC", "Actual phase-singular fixed-source law forces divergent separate conditional-source production; the full conditional subtraction remains possible and the target is not refuted."),
+    "root_hyperplane_source_entropy_cancellation.md": ("CHECKED", "Hyperplane source ratio cancels the velocity-scale logarithm; uniform full positive birth entropy and a fixed-age base-observation passage, without a joint-scale rate."),
+    "flux_audit_hyperplane_source_cancellation.md": ("SCOPED INDEPENDENT AUDIT", "Reconstructs hyperplane tail cancellation, bounded normal-density log integral, whole-prior source bound and ordered observation limit."),
+    "geometry_recent_coverage_on_retained_source_set.md": ("CHECKED", "Actual lower annular jump activity gives positive recent coverage on a fixed retained all-mark source set, as spacetime measures; no quantitative lower bound or transverse-source extension."),
+    "age_audit_recent_source_coverage.md": ("SCOPED INDEPENDENT AUDIT", "Reconstructs the left-density, predictable count and fixed-cohort coverage argument with its spacetime scope."),
+    "geometry_compact_source_entropy_vanishing.md": ("CHECKED", "Compact Lusin hyperplane graph gives recent carrier mass tending to zero; a uniform small exponential envelope makes positive birth entropy vanish and the full source logarithm tend to minus infinity."),
+    "age_audit_compact_source_entropy.md": ("SCOPED INDEPENDENT AUDIT", "Reconstructs compact graph escape, small exponential moments, exact source entropy signs and fixed-parameter observation passage."),
+    "age_transverse_source_linear_escape.md": ("CHECKED", "One fixed actual bounded transverse source has a uniform receiving matrix and recent carrier mass at most C h; logarithmic and small-power birth costs divided by age are integrable."),
+    "geometry_audit_transverse_source_escape.md": ("SCOPED INDEPENDENT AUDIT", "Reconstructs actual transverse source, compact normal continuity, stable maximal estimate and occupancy rather than hitting-time argument."),
+    "root_small_power_collision_and_age_damping.md": ("CHECKED", "A fixed structural p>1 absorbs different-row observed collision into inverse-age damping; transverse source and weighted zero-age trace are paid, spatial transport remains."),
+    "geometry_audit_small_power_collision.md": ("SCOPED INDEPENDENT AUDIT", "Reconstructs centered small-power estimates, common-row sign, damping and source passage; includes an integrated Holder tail refinement."),
+    "geometry_weighted_power_production_requirement.md": ("CHECKED CONDITIONAL", "Exact ordered production gate: I(b)/b^(p/2) tends to infinity for a singular transverse source; the sufficient bounded upper estimate remains open."),
+    "age_conditional_entropy_positive_current.md": ("CHECKED", "Positive conditional-entropy kinetic current plus an integrably small observation error; Gaussian error cancels exactly, but no singular trace sign is inferred."),
+    "flux_audit_conditional_entropy_current.md": ("SCOPED INDEPENDENT AUDIT", "Reconstructs the current algebra, cap/variance bound, exact Gaussian cancellation and IMO Stein correction."),
+    "age_negative_conditional_current_trace.md": ("CHECKED DIAGNOSTIC", "Explicit finite free-flight entropy current has a negative singular trace despite agreeing old/recent conditional velocities on that carrier; no stable lower bound or target counterexample."),
+    "flux_small_mark_matrix_entropy_reduction.md": ("CHECKED", "Actual small marks reduce to elliptic finite posterior matrices with a centered fourth-order pointwise error; exact IMO current remains and no HZS rectangle follows automatically."),
+    "age_power_coefficient_heat_potentials.md": ("CHECKED", "Recent and old relative-power coefficient heat potentials, their unequal small-power coercivities, and exact physical diffusion formula; spatial Fisher information remains unpaid."),
+    "age_old_coefficient_linear_heat_identity.md": ("CHECKED AUXILIARY IDENTITY", "Linear old-coefficient potential retains an O(p-1) endpoint and O((p-1)^2) Fisher term; signed finite directions and actual covariance faces retained, no corner bound."),
+    "flux_gaussian_small_heavy_observation.md": ("CHECKED", "Gaussian plus small infinitely divisible polynomial tail has proved global kernel/score bounds, absorbable collision and shifted Taylor costs, integrable fixed transverse source, and small heavy-current remainder."),
+    "flux_kinetic_ou_observation_exact_current.md": ("CHECKED", "Positive finite-variance full-phase OU observation has global polynomial scores and an exact standard kinetic current; its unavoidable joint position blur has no proved source budget."),
+    "geometry_audit_kinetic_ou_observation.md": ("SCOPED INDEPENDENT AUDIT", "Reconstructs stationary OU kernel tails, Fourier regularity, positive lower core, dilation factors and exact current signs; joint source estimate remains open."),
+    "flux_actual_finite_activity_joint_source_obstruction.md": ("CHECKED DIAGNOSTIC", "Actual even compound-Poisson source has zero raw carrier mass but divergent source entropy under product/GHO/KOU joint blur. Lacks stable lower bound; not a target counterexample."),
+    "root_audit_singular_source_and_power_interfaces.md": ("SCOPED INDEPENDENT AUDIT", "Frozen independent reconstruction of phase diagnostic, recent coverage, compact and transverse source, entropy current/trace, power collision, small marks and heat potentials."),
+    "root_audit_gaussian_bridge_and_power_requirement.md": ("SCOPED INDEPENDENT AUDIT", "Reconstructs Gaussian-heavy kernel/source/current and corrected shifted Taylor remainder, linear covariance potentials, exact weighted power gate and actual joint-source obstruction."),
     "update_index.py": ("EXECUTED UTILITY", "Generates exact Git-blob hashes for this run's research artifacts and refreshes current summary navigation."),
 }
 
@@ -85,9 +108,11 @@ header = [
     "The unrestricted target remains **UNRESOLVED**. Read [checkpoint.md](checkpoint.md), "
     "[current source/result index](research/2026-10-30-second-window/SOURCE_INDEX.md), and the "
     "[execution record](execution_window_20261030_second_8h.md). "
-    "The current results pay all-order actual source/moment interfaces, compatible observed collision/covariance, "
-    "fixed-scale source entropy, quantitative old-prior transfer, and exact raw counting-cohort entropy. "
-    "The fixed-source unblurred spatial production and raw-label communication remain open.\n",
+    "The current results pay a fixed transverse source with linear carrier escape, integrable birth entropy, "
+    "small-power collision/age damping, finite small-mark matrix and exact observation-current interfaces. "
+    "WPP states the precise unblurred transport upper bound still needed; an actual finite-activity diagnostic "
+    "shows why the joint-source limit requires substantive stable lower-noise input. "
+    "The unrestricted spatial production and raw-label communication remain open.\n",
 ]
 for rel in ["README.md", "checkpoint.md", "mathematical_research_goal.md", "execution_window_20261030_second_8h.md", "research/2026-10-30-second-window/SOURCE_INDEX.md"]:
     p = ROOT / rel

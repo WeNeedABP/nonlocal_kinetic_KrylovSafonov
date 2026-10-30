@@ -118,4 +118,86 @@ Independent frozen-scope audits are recorded in the current index, including roo
 
 CURRENT_NEXT_ACTION: On a FIXED full-rank source law, derive an actual signed phase-minus-conditional-velocity cancellation or another kinetic estimate for EPD's unblurred spatial production. Keep physical-time traces. Do not replace fixed-age smoothing removal by a radius/age diagonal, differentiate a changing source as if only its observation changed, infer density from phase potential coefficients, or assume global monokineticity from a singular-part normal. A generic phase-entropy closure is ruled out by inherited genuine phase-singular laws; spatial structure must enter any valid argument.
 
-SECOND_MILESTONE_PUBLICATION: prepared locally; append the verified upstream receipt after publication. Previous verified main remains 0a2a01c2d7cb9fe614f22b09a4f7be3bfe9db387 until that operation succeeds.
+SECOND_MILESTONE_PUBLICATION: committed and verified on upstream main at 15:56:41 UTC as 5b641c645ac782cbae6b9cf57043e87f16ee2932, tree 7bf5ed9025265bae9027e16f59a825ddeb4c88c2. The expected-head non-force update advanced the first milestone. Complete-tree verification checked all 39 snapshot files, 3307 entries, and no unrelated blob changes. This receipt was appended locally after verification and enters the next ordinary milestone.
+
+## Third mathematical milestone — active after 17:02:39 UTC
+
+The observed clock at 17:02:39 UTC gives elapsed wall time 2:29:59.
+The fixed deadline remains 22:32:40 UTC. This is a persistence milestone;
+the research window continues, with the exact target unchanged.
+
+- **HSC/CSV:** On the old singular-base hyperplane, the common rational
+  velocity-observation factors cancel in the source log ratio. A bounded
+  receiving normal density pays the remaining logarithmic singularity.
+  The whole positive phase birth cost is uniform in velocity scale and
+  age, and on a compact Lusin source carrier it tends to zero. The full
+  source logarithm can tend to negative infinity; it is not split into
+  undefined infinite terms. Base smoothing is removed at fixed positive
+  age and velocity scale, including fixed-age-interval integration.
+- **RSC/TSE:** All retained births on a fixed source set give positive
+  recent coverage there as spacetime measures, without a quantitative
+  lower bound. A DIFFERENT fixed transverse subsource has bounded
+  incoming and receiving velocities, a fixed normal gap, and a uniformly
+  full-rank receiving matrix. Actual upper stable maximal bounds and
+  continuity of the Lusin hyperplane give recent carrier mass at most
+  C h. Its positive logarithmic and small-power birth terms divided by
+  age are integrable. Zero recent carrier mass is admitted; coverage
+  from the all-mark source is not transferred to the transverse one.
+- **PCE/WPP:** One fixed structural power p>1 makes the different-row
+  collision at R=h^(1/sigma) at most C p(p-1)H_p/h and absorbs it into
+  age damping. The inverse-age cap pays the weighted initial trace.
+  The remaining ordered production I(b) satisfies
+  I(b)>=b^(p/2)H_p(b)-C b^(p/2+p-1), with H_p(b) tending to infinity.
+  Therefore I(b)/b^(p/2) tends to positive infinity. An upper bound by a
+  constant would close this singular-source contradiction; it is open.
+- **CEP/NCT:** The conditional entropy has a positive kinetic current
+  plus an L1 observation error; Gaussian noise cancels that error exactly.
+  A finite free-flight example nevertheless has a negative singular
+  boundary trace, even where old and recent conditional velocities agree.
+  Positivity of the current or smallness of its error is not a trace theorem.
+- **SMR/PCH/OCL:** Small actual marks reduce to finite bounded posterior
+  diffusion matrices with a pointwise fourth-order error and an absorbable
+  entropy cost at the chosen age scale. Recent and old coefficient heat
+  potentials have different coercivities. The exact linear old potential
+  retains an O(p-1) endpoint and O((p-1)^2) Fisher debit. Finite covariance
+  faces and parameter derivatives remain part of its obligation. A new
+  full-matrix covariance formulation is under active derivation; it is
+  not included as an established rectangle result.
+- **GHO/KOU:** A Gaussian convolved with a small infinitely divisible
+  polynomial-tail noise has globally proved derivative and shift bounds,
+  favorable increasing-observation signs, integrable fixed transverse
+  birth costs, and an exact Gaussian current plus an arbitrarily small
+  heavy current. The shifted fourth-derivative remainder was corrected
+  during audit and is paid by the chosen positive age power. Separately,
+  a positive stationary-OU full-phase observation gives an EXACT standard
+  kinetic current at the natural age scale and pays collision entropy.
+  Its position blur is genuine; its source budget is still unproved.
+- **AJO/FLC:** Actual counterdiagnostics delimit these routes. FLC uses
+  an inherited genuinely phase-singular law to rule out unconditional
+  separate conditional-source cancellation. AJO uses an actual constant
+  compound-Poisson law and first transverse births: raw recent carrier
+  mass is zero, yet source entropy diverges under IMO/GHO/KOU joint blur.
+  AJO lacks the stable lower bound and is not an admissible target
+  counterexample. It proves that the remaining joint-source estimate
+  cannot follow just from HSC/TSE geometry and upper bounds.
+
+New independent reconstructions include
+root_audit_singular_source_and_power_interfaces.md,
+root_audit_gaussian_bridge_and_power_requirement.md,
+geometry_audit_kinetic_ou_observation.md, and the precise source/escape/
+power/current audits in the current index. The index freezes current
+Git blobs; audit files retain their explicitly reviewed versions.
+
+CURRENT_NEXT_ACTION: Use the STABLE LOWER BOUND to pay WPP's ordered
+transport production or to derive a valid covariance rectangle at a
+fixed coarse velocity observation. A fixed-velocity relative power
+bound would imply base uniform integrability by data processing, and
+RSE would contradict recent carrier escape despite the newborn source
+being base-dominated. Its proof must keep the physical-time edges,
+auxiliary covariance faces, small-mark error and source order of limits.
+Alternatively prove the genuinely new joint-source bound for KOU using
+additional lower-noise information. Neither the finite matrix nor the
+exact standard current alone supplies this bound.
+
+TARGET_STATUS: UNRESOLVED. No complete unrestricted proof or admissible
+counterexample. The new fixed eight-hour authorization remains active.
