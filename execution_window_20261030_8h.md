@@ -35,3 +35,10 @@ they do not assert continuous CPU execution.
   33 seconds. Common-field and positive-potential work is being
   preserved in a third ordinary milestone. Research remains active.
 
+- 2026-10-30T08:39:47Z: third milestone verified on main at
+  74ecbf46f245fd90eb21fb4aae42900c85cf80cb, tree
+  4dd868e408dc1414710a92373e8fb835f15c7fc6, 3119 entries. All 63 frozen
+  files matched; no unrelated upstream blob changed.
+- 2026-10-30T09:41:01Z: observed elapsed wall time 3 hours 36 minutes
+  21 seconds. Stationary communication and common-source refinements
+  are being preserved in the fourth milestone. Research remains active.

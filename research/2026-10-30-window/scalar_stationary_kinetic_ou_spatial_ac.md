@@ -1,20 +1,24 @@
-# Stationary one-dimensional kinetic OU laws have spatial densities
+# Stationary one-dimensional kinetic OU laws have spatial densities at every order
 
 Date: 2026-10-30. Author: `/root/scalar_defect`.
 Status: complete auxiliary theorem; author reconstructed, independent audit
-requested. This uses genuine stationarity. No stationarization of the
-ancient sharp tagged family is asserted.
+requested. The all-order local-flux and low-order BV extension was proposed
+by `/root/fixed_cutoff` and independently reconstructed here. This uses
+genuine stationarity. No stationarization of the ancient sharp tagged family
+is asserted.
 
 The new point is that the one-dimensional stationary spatial flux vanishes
 as a measure. Combined with PSH, this puts every proposed spatial singular
 component on a single zero set of a nondegenerate velocity semimartingale.
 A direct shrinking-bump argument excludes that zero occupation for jump
-orders at least one. In the theorem below sigma>1 also supplies the first
-moments needed for the finite spatial flux, automatically under stationarity.
+orders at least one. Below order one a BV level-set argument reduces it
+to the zero set of the velocity itself, which the same bump method excludes.
+A bounded phase test supplies local velocity flux at every order, and
+bounded spatial antiderivatives eliminate the need for global moments.
 
 ## SOA1. Actual-law theorem
 
-Fix d=1, 1<sigma<2, beta>0, kappa>0 and 0<lambda<=Lambda. Let an existing
+Fix d=1, 0<sigma<2, beta>0, kappa>0 and 0<lambda<=Lambda. Let an existing
 conservative cadlag kinetic semimartingale satisfy
 
     dX_t=(V_t-kappa X_t)dt,
@@ -34,9 +38,9 @@ is required.
 Then the spatial marginal mu=pi_X is absolutely continuous with respect
 to one-dimensional Lebesgue measure.
 
-More generally, the proof applies at 1<=sigma<2 whenever the displayed
-stationary process has finite first moments. The automatic moment argument
-below is claimed only for sigma>1. The result is qualitative: no density
+There is no initial or stationary moment premise. The automatic global
+moment argument in SOA3 is retained as an additional fact only when
+sigma>1; the all-order proof uses SOA3a instead. The result is qualitative: no density
 norm, uniform integrability modulus, positivity of the density, or overlap
 between two different stationary laws is asserted.
 
@@ -152,6 +156,47 @@ Dependency for the stable split only: `current_ancient_horizon_curvature_budget.
 (AHB), blob `1f03dfed40ed048469ae409ca9921d6bc36be82c`; the split is
 also given above to expose exactly what is used.
 
+## SOA3a. Bounded tests pay local spatial velocity flux at every order
+
+This section supplies the replacement for global first moments. Fix R>0.
+Choose a bounded smooth monotone function Phi_R whose derivative is
+nonnegative, compactly supported, and equal to one on [-R,R]. Choose a
+bounded smooth function psi, equal to sign(v) outside [-2,2], such that
+
+    v psi(v)>=|v|-C.
+
+All its first two derivatives are bounded, and its first derivative
+vanishes outside a compact interval. For the bounded phase test
+
+    f_R(x,v)=Phi_R(x)psi(v),
+
+the full actual generator is
+
+    A_t f_R=(v-kappa x)Phi_R'(x)psi(v)
+          -beta v Phi_R(x)psi'(v)+Phi_R(x)L_(k_t)psi(v).
+
+The first term is bounded below by
+`|v|Phi_R'(x)-C_R`; compact support of Phi_R' pays its x factor.
+The second term is bounded because v psi'(v) is bounded. The last
+term is bounded by the stable upper bound and the bounded smooth-test
+estimate. Hence, uniformly over actual predictable rows,
+
+    A_t f_R >= |v|1_(|x|<=R)-C_R.                    (SOA3a.1)
+
+Apply Ito after stopping on increasing compact phase sets. Boundedness
+of f_R gives
+
+    E integral_0^(T wedge tau_n) |V_t|1_(|X_t|<=R)dt
+                                      <=2||f_R||_infinity+C_R T.
+
+Conservativeness and Fatou remove the stopping. Under stationarity,
+
+    integral_(|x|<=R) |v| pi(dx,dv)<infinity.          (SOA3a.2)
+
+The constants are structural and depend on R, beta and kappa, but not
+on initial moments or coefficient regularity. This proof uses bounded
+tests only; large velocity jumps are paid by their finite stable rate.
+
 ## SOA4. PSH remains valid with the two linear drifts
 
 The geometric input is `projected_singular_velocity_hyperplane_20261027a.md`
@@ -189,19 +234,20 @@ conditional law is a point mass.
 
 ## SOA5. The stationary flux and exclusion of singular mass
 
-Define the finite signed spatial measure
+Define the locally finite signed spatial measure
 
     j(dx)=integral (v-kappa x)pi(dx,dv).               (SOA5.1)
 
-Stationarity and the ordinary chain rule for a smooth compactly supported
-function of X give
+For any smooth compactly supported test phi, choose the bounded smooth
+antiderivative Phi with Phi'=phi. The ordinary chain rule for X has
+integrable right side by SOA3a. Stationarity of the bounded observable
+Phi(X) gives directly
 
-    integral phi'(x)j(dx)=0.
+    integral phi(x)j(dx)=0.
 
-Hence the distributional derivative of j vanishes. On the whole real
-line a measure with zero derivative is a constant multiple of Lebesgue
-measure; finiteness of its total variation forces this constant to be
-zero. Disintegration therefore gives
+Thus j is zero, not merely a constant flux. The bounded antiderivative
+is essential: no global integrability of the velocity or spatial flux
+has been inserted. Local disintegration therefore gives
 
     E_pi[V|X=x]=kappa x,                         mu-a.e. x. (SOA5.2)
 
@@ -213,10 +259,36 @@ But Y=V-kappa X has exactly the same velocity jumps and the drift
 
     b_t=-(beta+kappa)V_t+kappa^2 X_t.
 
-This drift is integrable on bounded time intervals by SOA3, or can
-simply be localized. SOA2 applies and gives zero time occupation of
-{V=kappa X}. Since the law is stationary, this says
-`pi{V=kappa X}=0`. Equation SOA5.3 forces mu_s=0. This proves SOA1.
+For sigma>=1 this drift can be localized on compact phase sets. SOA2
+then gives zero time occupation of {V=kappa X}.
+
+For 0<sigma<1, the small jumps have summable absolute variation on
+every bounded time interval. Evenness makes their absolutely convergent
+compensating first moment zero. Large jumps are finite in number on
+such an interval. Thus V is pathwise BV and its almost-everywhere
+time derivative is exactly `-beta V`. X is absolutely continuous, so
+Y is BV and
+
+    Y'_t=-(beta+kappa)V_t+kappa^2 X_t       for a.e. t.
+
+At almost every point of the level set {Y=0}, a BV function's ordinary
+derivative is zero: use differentiability and Lebesgue density points
+of that level set. Therefore, on {Y=0} up to a dt-null set,
+
+    0=-beta kappa X_t,       V_t=kappa X_t.
+
+Since beta,kappa>0, this puts X=V=0 there. Finally apply the shrinking
+bump proof of SOA2 directly to V at zero. Its scaled drift is now
+
+    -beta delta^sigma (V_t/delta)g'(V_t/delta),
+
+which is uniformly O(delta^sigma) for EVERY sigma>0. All other
+generator and endpoint bounds are unchanged. Thus V has zero time
+occupation at zero at every order, and so does Y in the low-order case.
+
+We have proved zero time occupation of {V=kappa X} for all 0<sigma<2.
+Stationarity says `pi{V=kappa X}=0`. Equation SOA5.3 forces mu_s=0,
+proving SOA1 at every order.
 
 ## SOA6. Relation to the live research bottleneck
 

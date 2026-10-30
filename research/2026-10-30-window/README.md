@@ -170,6 +170,85 @@ extracts a restricted uniform-fibre lower bound, with a
 [scoped audit](scalar_audit_uniform_fibre_weak_harnack.md). Positive full
 phase volume alone does not imply that uniform-fibre premise.
 
+## Stationary spatial communication and the time-dependent gap
+
+**SOA** [stationary OU spatial absolute continuity](scalar_stationary_kinetic_ou_spatial_ac.md)
+now holds for EVERY 0<sigma<2 in d=1, under one-time stationarity of an
+existing actual kinetic OU law. No Markov property, path stationarity or
+moment premise is assumed. The [independent audit](cutoff_audit_stationary_ou_spatial_ac.md)
+records the all-order extension and its exact nonstick/local-flux proof.
+**QSP** [spatial Krylov estimate](cutoff_stationary_ou_spatial_krylov.md)
+gives a structural weak L^(1+theta/2) upper bound; **QST**
+[translation modulus](cutoff_stationary_ou_spatial_translation_modulus.md)
+gives local L1 compactness with exponent theta/(theta+max(2,1+sigma)).
+Both have separate scalar audits.
+
+**SAE / UTM** [equivalence](scalar_stationary_spatial_equivalence_and_tags.md)
+and [quantitative minorization](scalar_uniform_time_erased_minorization.md)
+use literal original receiving jumps, stable maximal bounds and a bounded
+speed crossing event. Every conservative actual one-dimensional kinetic
+law has position occupation equivalent to Lebesgue measure after erasing
+time; compact initial data give a structural lower density on each compact
+interval. Stationary OU tightness makes its lower density structural too.
+[SAE audit](current_audit_stationary_spatial_equivalence.md) and
+[UTM audit](current_audit_time_erased_minorization.md).
+
+**SST** [spatial-stationarity tag exclusion](scalar_spatial_stationarity_tag_exclusion.md)
+needs only that the UNTAGGED spatial law is constant in time. A local flux
+argument then makes each readable tagged spatial law stationary, and UTM
+contradicts their disjointness. [Independent audit](current_audit_spatial_stationarity_tags.md).
+This still does not make the original time-dependent law stationary.
+
+The [Lamperti scale check](cutoff_lamperti_classifier_scale_cancellation.md)
+retains its exact normalization loss. The [environment-hull check](cutoff_environment_hull_stationarity_debt.md)
+shows that conditioning on the retained environment leaves its derivative
+in the spatial continuity equation; forgetting it loses a quantified
+label variance. The [quantile criterion](current_quantile_material_stationarity_criterion.md),
+[audited independently](scalar_audit_quantile_material_stationarity.md),
+would suffice with actual rank-path absolute continuity and integrable
+local variation, which remain unpaid. Existing stationary PDE estimates
+are preserved at ../../stationary_holder.md and in the inherited planar
+extension; these are not newly claimed theorems.
+
+## Count-free positive source and joint logarithmic prior
+
+**GRS** [geometric receiving weights](scalar_geometric_receiver_positive_source.md)
+uses W=2^(-N), so birth weights sum pathwise to 1-W<=1. It gives an
+O(alpha) receiving deficit, positive spatial prior, and a zero-initial-data
+positive population beta<=rho with the SAME deterministic prelimit row.
+All future nonnegative budgets have no count-cap loss. Later exact
+source/age addenda retain their uncolored 1/age boundary debit.
+[Independent construction audit](cutoff_audit_geometric_receiver_positive_source.md).
+
+**GJL** [joint log budget](root_geometric_receiver_joint_log_budget.md)
+combines STE's exact spacetime gauge with GRS. Every partial coupling of
+the limiting weighted receiver priors has bounded logarithmic proximity
+cost. Its cemetery-point lifting argument explicitly pays narrow-limit
+couplings, without conditional-time compactness. [Independent audit](cutoff_audit_geometric_joint_log_budget.md).
+
+**LPD** [posterior-coupling Dini proof](cutoff_log_coupling_posterior_dini.md)
+is an alternate proof and joint-time observation interface. The inherited
+LDB/LDN already contain the finite nested matching and a stronger
+logarithmic-moment noise version. [Independent audit](current_audit_log_coupling_dini.md).
+The [microconcentration test](cutoff_log_risk_microconcentration_countertest.md)
+shows that a bounded family of log budgets has no automatic uniformly
+vanishing microscopic tail.
+
+**SPR** [signed current bound](current_signed_passive_risk_bound.md)
+gives T_k<=C R(h)/h for arbitrary bounded positive rows, with no feature
+complexity assumption. It is not an absolute-current estimate and division
+by R still gives C/h. **CMD** [classical material budget](current_classical_material_derivative_budget.md)
+pays both material and collision derivatives separately on a paid stopped
+classical approximation. Its product formula retains I L_q phi, so it
+supplies no free-flight trace. [Root reconstruction](root_material_and_binary_current_audit.md)
+checks both exact scopes and reconciles the inherited binary-current work.
+
+The [lacunary selector obstruction](current_lacunary_selector_feature_obstruction.md)
+and its [exact-gauge addendum](current_lacunary_exact_gauge_addendum.md)
+show large raw Hilbert feature cost in one sharp field with tiny curvature
+on complete branch planes. The [scalar audit](scalar_audit_lacunary_selector_features.md)
+checks the original construction. No ancient PDE or actual law is supplied.
+
 ## Preserved history and actual execution
 
 [Initial checkpoint](initial_checkpoint.md) and [initial overview](initial_overview.md)
@@ -178,7 +257,8 @@ the previous map ../2026-10-29-window/README.md. The user-declined old binary
 archive pieces remain parked. No research window has been extended.
 
 Root maintains shared summaries and ordinary expected-head complete-tree
-commits. The second milestone was verified on main at
-6e812bb2af35c3173b30f3c3119fbd6ae3713289 (07:32:35 UTC); newer work is
-being preserved. Workers remain active on exact fractional-mass transport,
-common-field currents and singular spatial leakage. The deadline is fixed.
+commits. The third milestone was verified on main at
+74ecbf46f245fd90eb21fb4aae42900c85cf80cb (08:39:47 UTC); newer work is
+being preserved. Workers remain active on positive-source traces,
+independent collision currents and time-erased occupation regularity.
+The deadline remains fixed at 14:04:40 UTC.
