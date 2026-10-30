@@ -1,3 +1,88 @@
+## Closing handoff: exact source identity and remaining obligation
+
+The fixed research window ended at 14:04:40 UTC. The actual stop was
+observed at **2026-10-30T14:08:39Z**, elapsed **8 hours 3 minutes 59 seconds** from the recorded
+06:04:40 start. Research status is **UNRESOLVED**. No background
+continuation or complete proof/refutation is claimed. Final persistence
+is performed after this mathematical boundary.
+
+Read [root_final_continuation_obligations.md](root_final_continuation_obligations.md)
+first. It was independently checked for scope, including deterministic
+GQA action, SJO's scalar history/short horizon, PER's proved d=1 scope,
+and the distinction between source-carrier exclusion and full communication.
+
+**RTE** [recent-base entropy identity](scalar_recent_base_transport_entropy_identity.md)
+now gives the exact regularized perspective balance for the original
+base m and normalized cohort n, with r=n/m:
+
+    partial_t[n log r-n+m]+div[K log r+(1-r)J]
+      =(K-rJ).grad log r
+       +log r (lambda0_epsilon-lambda_delta_epsilon)/delta
+       +(1-r)lambda_epsilon.
+
+The independent [audit](cutoff_audit_recent_base_transport_entropy.md)
+checks every source sign, common smoothing/background, both time traces,
+spatial flux and the conditional positive LINEAR spatial evolution bridge.
+The global monokinetic subcase does not justify restricting PSH's current
+to its singular component or cancelling the smoothed commutator. Recent
+age/history weighting also need not preserve the original conditional
+kinetic row in a relaxed limit. No phase entropy contraction is silently
+used for those different cohort controls.
+
+**LFX / RCV.** The [local absolute-flux bound](cutoff_actual_local_spatial_flux_bound.md)
+pays RTE's flux prerequisite for the actual finite-source system at every
+stable order, with no initial/global velocity moment. It is the inherited
+SOA bounded test used in the nonstationary source setting. The separate
+[covariance identity](scalar_recent_transport_covariance_debit.md) writes
+the global-monokinetic smoothed commutator as m_obs Cov(b,r0), and bounds
+its square divided by n_obs by m_obs Var(b)(1/delta-r_obs). The same-heat
+relative-Fisher identity can absorb its gradient only with this remaining
+variance debit. Finite second moment or a fully paid subsystem is an
+explicit extra premise; the local-flux lemma does not supply it.
+
+**RAD / AID.** The [exact age-direction identity](current_recent_cohort_age_direction_identity.md)
+uses partial_delta(delta n_delta)=lambda_delta. A bounded self-source
+then converts the signed aged-source term to an age derivative and
+favorable truncated-entropy damping. The weighted age trace delta E_A
+vanishes by the cap and finite masses; the raw entropy trace need not.
+The transport commutator and physical boundaries remain. The separate
+[positive-age-integral diagnostic](scalar_age_integrated_entropy_blur_diagnostic.md)
+retains monotonicity of delta C_delta and still has divergent raw entropy
+with tiny blurred entropy. Both results retain their exact distinct scopes.
+
+**RAI / AWD** [age/noise criterion](scalar_recent_age_information_scale_criterion.md)
+and [arbitrary-age extension](scalar_arbitrary_age_weight_information_debit.md)
+prove that the current NPE-plus-domination certificate needs same-prior
+risk R(epsilon)=o(epsilon^(sigma/(1+sigma))). Its optimal size is
+(R^(1+sigma)/epsilon^sigma)^(1/(3+sigma)). Even arbitrary unbounded
+deterministic age densities cannot improve this worst-case certificate
+using only total classifier error and occupation domination. Both have
+separate audits. This is not a lower bound for the true actual risk.
+
+**BSR** [balanced radial remainder](current_balanced_selector_radial_remainder.md)
+preserves the correct reference scope: AHE already pays arbitrary bounded
+angular rows freely. Balanced scaled mark cells cancel that angular term
+and deterministic mark terms, leaving an exact Hilbert/global-log-square
+tradeoff for the canonical LSF selector. The matrix mechanism is inherited;
+its bad state patches are not proved occupied by the homogeneous ancient
+law. The [audit](scalar_audit_balanced_selector_radial_remainder.md) checks
+that this is a radial counterdiagnostic, not a target counterexample.
+
+The next concrete action is to estimate RAD's remaining weighted
+commutator and physical traces on the ACTUAL source system, retaining
+the newly paid age damping and weighted age trace. A common positive spatial
+evolution for the original population and its actual Gaussian-born cohorts
+would suffice for uniform recent-base density, but has not been proved.
+Alternatively pay SPO's tagged scalar forward identity or a uniform AHE
+radial remainder on the full homogeneous ancient sharp family. Preserve
+the original target without adding any of these missing premises.
+
+The eighth upstream snapshot was verified on main at ed624648da74865ff0df185f21a65c0d3a307d94,
+tree 003a53d64ac72b5af2e0dcaae986b0e352654ca4, 3254 entries,
+34 changed files and 197 matching frozen files. This final snapshot is
+prepared against that verified parent with expected-head, non-force
+publication and complete-tree preservation checks.
+
 # 30 October research window: current result map
 
 The authoritative unrestricted target in ../../launch_message.txt remains
@@ -606,8 +691,8 @@ the previous map ../2026-10-29-window/README.md. The user-declined old binary
 archive pieces remain parked. No research window has been extended.
 
 Root maintains shared summaries and ordinary expected-head complete-tree
-commits. The seventh milestone was verified on main at
-c582cbe3d78a9c152b717e13351a68c831b3d79c (12:56:00 UTC); the eighth is
-being prepared. Workers remain active on actual positive-source traces,
+commits. The eighth milestone was verified on main at
+ed624648da74865ff0df185f21a65c0d3a307d94 (13:44:43 UTC). The completed
+window and final handoff are recorded at the top of this result map. Workers remain active on actual positive-source traces,
 Gaussian observation scale losses and coefficient-dependent communication.
 The deadline remains fixed at 14:04:40 UTC.

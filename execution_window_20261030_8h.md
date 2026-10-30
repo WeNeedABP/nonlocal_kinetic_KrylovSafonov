@@ -78,3 +78,14 @@ they do not assert continuous CPU execution.
   15 seconds. The eighth milestone preserves action/Gram, joint occupation,
   recent-source entropy, noisy comparison and checked failure certificates.
   The mathematical investigation is still active; deadline unchanged.
+
+- 2026-10-30T13:44:43Z: eighth milestone verified on main at
+  ed624648da74865ff0df185f21a65c0d3a307d94, tree
+  003a53d64ac72b5af2e0dcaae986b0e352654ca4, 3254 entries. All 197 frozen
+  files matched; 34 changed files; no unrelated upstream blob change.
+- 2026-10-30T14:08:39Z: actual research boundary observed. Elapsed from the
+  authorized start: 8 hours 3 minutes 59 seconds. The fixed deadline was and remains
+  2026-10-30T14:04:40Z. Boundary reason: the eight-hour research budget
+  expired. The exact unrestricted target remains unresolved. Mathematical
+  investigation stops here; final checkpoint/index/commit verification
+  is preservation of the completed window, not a renewed research window.

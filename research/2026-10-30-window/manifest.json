@@ -2,11 +2,11 @@
   "window_start": "2026-10-30T06:04:40Z",
   "fixed_deadline": "2026-10-30T14:04:40Z",
   "target_status": "UNRESOLVED",
-  "base_head": "c582cbe3d78a9c152b717e13351a68c831b3d79c",
+  "base_head": "ed624648da74865ff0df185f21a65c0d3a307d94",
   "files": [
     {
       "path": "research/2026-10-30-window/README.md",
-      "sha": "9d2b0a3118ed05d4fb1685de7a703e462c212c0b",
+      "sha": "0a8c97798a4b904432068b5301c4eec100c4edfe",
       "summary": "Current result map, checked scopes, open target obligations and actual worker state.",
       "dependencies_and_open_obligations": "Proof sources and audits govern mathematical claims."
     },
@@ -27,6 +27,12 @@
       "sha": "6974155c7d65acc584e1fabd385af56939df5e29",
       "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
       "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
+    },
+    {
+      "path": "research/2026-10-30-window/current_audit_arbitrary_age_information_debit.md",
+      "sha": "faeb317e25d303e1ed9662cb129868b0c48dca12",
+      "summary": "Scoped mathematical audit or late continuation lemma; inspect exact frozen source, independence and verdict.",
+      "dependencies_and_open_obligations": "All stated source and moment premises remain; no formal verification or unrestricted closure."
     },
     {
       "path": "research/2026-10-30-window/current_audit_blurred_occupation_dimension_floor.md",
@@ -69,6 +75,12 @@
       "sha": "5774f870df43ffdec8f8aa985b362e680390a9a2",
       "summary": "Independent scoped mathematical audit; inspect frozen source, reconstructed interfaces and verdict.",
       "dependencies_and_open_obligations": "Exact inherited hypotheses remain in force; not formal verification or unrestricted target resolution."
+    },
+    {
+      "path": "research/2026-10-30-window/current_audit_local_absolute_spatial_flux.md",
+      "sha": "29e58febf4f0bfa8b27ce9c30d3f0d7f11a5d70d",
+      "summary": "Scoped mathematical audit or late continuation lemma; inspect exact frozen source, independence and verdict.",
+      "dependencies_and_open_obligations": "All stated source and moment premises remain; no formal verification or unrestricted closure."
     },
     {
       "path": "research/2026-10-30-window/current_audit_log_coupling_dini.md",
@@ -131,6 +143,12 @@
       "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
     },
     {
+      "path": "research/2026-10-30-window/current_audit_recent_transport_covariance.md",
+      "sha": "9d828b895180987812e2138a23f5a34d5d4839c4",
+      "summary": "Scoped mathematical audit or late continuation lemma; inspect exact frozen source, independence and verdict.",
+      "dependencies_and_open_obligations": "All stated source and moment premises remain; no formal verification or unrestricted closure."
+    },
+    {
       "path": "research/2026-10-30-window/current_audit_renormalized_angular_flux.md",
       "sha": "bdd659bc6a7b3ad941431c8d823dae4a52dbe956",
       "summary": "Scoped mathematical audit; inspect exact frozen source, reconstruction, independence and verdict.",
@@ -181,8 +199,8 @@
     {
       "path": "research/2026-10-30-window/current_balanced_selector_radial_remainder.md",
       "sha": "70a99481c1eaa9c1078292bde978737705a74529",
-      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
-      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
+      "summary": "CHECKED BSR. Balanced canonical radial features retain a Hilbert/global-log-square cost after free angular and deterministic references.",
+      "dependencies_and_open_obligations": "Balanced matrix argument inherited; no actual homogeneous ancient occupation of bad patches."
     },
     {
       "path": "research/2026-10-30-window/current_classical_material_derivative_budget.md",
@@ -275,6 +293,12 @@
       "dependencies_and_open_obligations": "Actual rank absolute continuity and expected local variation remain unproved; scalar independent audit."
     },
     {
+      "path": "research/2026-10-30-window/current_recent_cohort_age_direction_identity.md",
+      "sha": "7d018f79f6c96b63049d918abd5222621c6e5912",
+      "summary": "CHECKED RAD. Exact age equation converts bounded self-source into truncated-entropy damping; cap and finite masses pay weighted age trace.",
+      "dependencies_and_open_obligations": "Transport commutator, raw entropy and physical time/spatial boundary control remain; background correction is explicit."
+    },
+    {
       "path": "research/2026-10-30-window/current_saturated_selector_narrow_caps.md",
       "sha": "bf8d3eeedd4af68b9520c275a3cb1a452ccefc33",
       "summary": "CHECKED NCF refinement. Saturated branch selection permits threshold alpha and exactly agrees with complementary CER rows outside a paid rare-state event.",
@@ -317,10 +341,22 @@
       "dependencies_and_open_obligations": "SCL all-coupling tail, SFC oscillation partition, scalar independent audit including NCF/SSN extension. SELF-clock and time-AC remain open."
     },
     {
+      "path": "research/2026-10-30-window/cutoff_actual_local_spatial_flux_bound.md",
+      "sha": "c903f0006f1dd43f4d292337bedbbd2670054d9f",
+      "summary": "CHECKED LFX. Inherited bounded transport test pays local absolute velocity flux for actual finite-source kinetic populations at every stable order.",
+      "dependencies_and_open_obligations": "No initial/global velocity moment needed. This pays only RTE local flux, not second moments, entropy commutators or source traces."
+    },
+    {
       "path": "research/2026-10-30-window/cutoff_all_dimensional_homogeneous_adjoint_gap.md",
       "sha": "8457bfc28e351506ce26332735520b76936ec851",
       "summary": "CHECKED HDE. All-dimensional uniform strict density-degree bound beta<Q-sigma+a0 for stationary homogeneous controlled adjoint measures.",
       "dependencies_and_open_obligations": "Joint phase/mark homogeneity and absolute full generator pairing are explicit. No arbitrary target-failure tangent identification."
+    },
+    {
+      "path": "research/2026-10-30-window/cutoff_audit_age_integrated_blur_diagnostic.md",
+      "sha": "b1a410025c99bcd8ea86a0fcd027ca71b233a973",
+      "summary": "Scoped mathematical audit or late continuation lemma; inspect exact frozen source, independence and verdict.",
+      "dependencies_and_open_obligations": "All stated source and moment premises remain; no formal verification or unrestricted closure."
     },
     {
       "path": "research/2026-10-30-window/cutoff_audit_cauchy_outflow.md",
@@ -369,6 +405,24 @@
       "sha": "5fe002388a088dbe087e6d0c66fb97e31179dfe8",
       "summary": "Scoped mathematical audit; inspect frozen source, reconstruction, independence disclosures and verdict.",
       "dependencies_and_open_obligations": "Exact source hypotheses and remaining target interfaces persist; not formal verification."
+    },
+    {
+      "path": "research/2026-10-30-window/cutoff_audit_recent_age_information_scale.md",
+      "sha": "bba51cc08e0b040cddb71a239d04c295d54b1aed",
+      "summary": "Scoped mathematical audit or late continuation lemma; inspect exact frozen source, independence and verdict.",
+      "dependencies_and_open_obligations": "All stated source and moment premises remain; no formal verification or unrestricted closure."
+    },
+    {
+      "path": "research/2026-10-30-window/cutoff_audit_recent_base_transport_entropy.md",
+      "sha": "d2dfaf8fde22bcfb3dcef1e27a6cf82b06e9db1f",
+      "summary": "Scoped mathematical audit or late continuation lemma; inspect exact frozen source, independence and verdict.",
+      "dependencies_and_open_obligations": "All stated source and moment premises remain; no formal verification or unrestricted closure."
+    },
+    {
+      "path": "research/2026-10-30-window/cutoff_audit_recent_cohort_age_direction.md",
+      "sha": "91ac4ef640692e6dd3432d18337070367a816f5a",
+      "summary": "Scoped mathematical audit or late continuation lemma; inspect exact frozen source, independence and verdict.",
+      "dependencies_and_open_obligations": "All stated source and moment premises remain; no formal verification or unrestricted closure."
     },
     {
       "path": "research/2026-10-30-window/cutoff_audit_reciprocal_borel_fourier_holder.md",
@@ -486,9 +540,9 @@
     },
     {
       "path": "research/2026-10-30-window/cutoff_late_window_handoff.md",
-      "sha": "b2c4abdab38ccfe289b036fa2972b1a96b6495f2",
-      "summary": "HANDOFF. Frozen late occupation proofs/audits, inherited RWL/BCS priority correction and remaining gates.",
-      "dependencies_and_open_obligations": "Higher-dimensional restart sketch explicitly parked as unaudited; exact named sources govern."
+      "sha": "b2b8ab11f1c060728fa4006f3a1913607a946c16",
+      "summary": "CHECKED HANDOFF. Frozen occupation/action routes, RWL/BCS priority, and exact source/transport continuation.",
+      "dependencies_and_open_obligations": "Higher-dimensional PER sketch expressly unaudited/parked; no new Holder class."
     },
     {
       "path": "research/2026-10-30-window/cutoff_log_coupling_posterior_dini.md",
@@ -671,6 +725,12 @@
       "dependencies_and_open_obligations": "Exact inherited hypotheses remain in force; not formal verification or unrestricted target resolution."
     },
     {
+      "path": "research/2026-10-30-window/root_final_continuation_obligations.md",
+      "sha": "76bca595a77ad6a43807e066c307b826d83b0cd3",
+      "summary": "CHECKED CONSOLIDATION. Exact final target obligations, RTE next calculation, action scopes, inheritance corrections and parked routes.",
+      "dependencies_and_open_obligations": "No complete unrestricted proof or counterexample; source UI is intermediate, not alone full communication."
+    },
+    {
       "path": "research/2026-10-30-window/root_geometric_receiver_joint_log_budget.md",
       "sha": "6a6707730669b4225b9526c097bc0bf1215f659c",
       "summary": "CHECKED joint all-partial-couplings logarithmic budget for the actual weighted receiver prior, with explicit narrow coupling lifting.",
@@ -761,10 +821,22 @@
       "dependencies_and_open_obligations": "Not formal verification; all original hypotheses and unresolved target interfaces remain explicit."
     },
     {
+      "path": "research/2026-10-30-window/scalar_age_integrated_entropy_blur_diagnostic.md",
+      "sha": "dbbcffeb8970d270a5b89b1fad307523b8689a1c",
+      "summary": "CHECKED AID. Exact positive age integral and monotone accumulated cohorts retain raw entropy concentration despite tiny blurred KL.",
+      "dependencies_and_open_obligations": "Measure-only diagnostic; no actual kinetic law, Gaussian birth matrix or phase dynamics."
+    },
+    {
       "path": "research/2026-10-30-window/scalar_angular_finite_source_exclusion.md",
       "sha": "8863f13f566b963dbf39a60cec455b82fb06ffd8",
       "summary": "CHECKED AFS. Lower-order angular adjoint exclusion with finite signed source and explicit sigma-moment bound.",
       "dependencies_and_open_obligations": "Actual inhomogeneous kinetic/source reduction has not been proved."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_arbitrary_age_weight_information_debit.md",
+      "sha": "f7fc9e7500446c1ccf446d52b7e5ed6f6d27a1a5",
+      "summary": "CHECKED AWD. All deterministic normalized age densities retain the same worst-case domination/noise certificate rate.",
+      "dependencies_and_open_obligations": "Uses only total classifier-error mass; actual age correlations could provide additional information."
     },
     {
       "path": "research/2026-10-30-window/scalar_audit_ancient_horizon_budget.md",
@@ -777,6 +849,12 @@
       "sha": "fd28493bb614b2497dcb35890dcc0422fa8dc8db",
       "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
       "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_audit_balanced_selector_radial_remainder.md",
+      "sha": "12e17fc323c908185a80824c89d4592a25fc41c7",
+      "summary": "Scoped mathematical audit or late continuation lemma; inspect exact frozen source, independence and verdict.",
+      "dependencies_and_open_obligations": "All stated source and moment premises remain; no formal verification or unrestricted closure."
     },
     {
       "path": "research/2026-10-30-window/scalar_audit_bessel_positive_flux.md",
@@ -1019,6 +1097,12 @@
       "dependencies_and_open_obligations": "NCF/SSN; cutoff independent audits govern exact versions. Source phase/row conditioning in limits remains explicit."
     },
     {
+      "path": "research/2026-10-30-window/scalar_late_window_handoff.md",
+      "sha": "ff856564955ba1d57ad932f482240fb8f800b51e",
+      "summary": "CHECKED HANDOFF. Frozen source-entropy route, exact audits, retained reference/noise/age/transport obligations.",
+      "dependencies_and_open_obligations": "No new theorem beyond cited sources; complete target unresolved."
+    },
+    {
       "path": "research/2026-10-30-window/scalar_margin_preserving_row_changes.md",
       "sha": "acdb76f3e77a92916ba011b54cd466ebc5c56ca6",
       "summary": "CHECKED auxiliary actual-law theorem. Curvature margin preserves linear sharp rate under bounded even row changes and affine full-mark limits.",
@@ -1045,8 +1129,14 @@
     {
       "path": "research/2026-10-30-window/scalar_recent_age_information_scale_criterion.md",
       "sha": "ba014eaca171d25c7c966f021132501c2f0f05a8",
-      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
-      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
+      "summary": "CHECKED RAI. Exact age/noise risk certificate optimization and optimal bounded age density.",
+      "dependencies_and_open_obligations": "Same-prior power risk is needed by this certificate; no Dini-to-power inference or true-risk lower bound."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_recent_base_transport_entropy_identity.md",
+      "sha": "f7feeb2443fc758a98eab3fa57169c9739912b00",
+      "summary": "CHECKED RTE. Exact same-smoothed recent-base perspective entropy identity and conditional positive-linear spatial comparison bridge.",
+      "dependencies_and_open_obligations": "Transport commutator, signed age source and time/boundary traces remain unpaid; no restriction of singular normal currents."
     },
     {
       "path": "research/2026-10-30-window/scalar_recent_cohort_covariance_trace_budget.md",
@@ -1065,6 +1155,12 @@
       "sha": "27cfa85826d82e1dcf1447a959f7dddaac580156",
       "summary": "CHECKED RSE. Actual recent Gaussian source on a conditional hyperplane forces fixed-small-set base concentration and entropy divergence.",
       "dependencies_and_open_obligations": "No divergence rate; raw base UI relative to same original tau unproved. This is an intermediate trace condition."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_recent_transport_covariance_debit.md",
+      "sha": "83a68b57570be1a51812a4c9326978c6620226a7",
+      "summary": "CHECKED RCV. Exact common-Gaussian covariance and relative-Fisher identities expose the inverse-age conditional-variance debit.",
+      "dependencies_and_open_obligations": "Global monokinetic finite-second-moment subsystem required; local-flux control does not supply that moment or remove source/trace costs."
     },
     {
       "path": "research/2026-10-30-window/scalar_regularization_source_growth_countertest.md",
@@ -1114,5 +1210,8 @@
       "summary": "CHECKED structural lower density for time-erased one-dimensional actual occupations and stationary OU spatial density.",
       "dependencies_and_open_obligations": "Actual compact-start receiving event and bounded-speed primitive; independent current audit."
     }
-  ]
+  ],
+  "research_boundary": "2026-10-30T14:08:39Z",
+  "boundary_reason": "FIXED_EIGHT_HOUR_BUDGET_EXPIRED",
+  "measured_elapsed_seconds": 29039
 }

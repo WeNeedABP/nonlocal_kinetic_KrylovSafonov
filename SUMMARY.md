@@ -1,44 +1,50 @@
-# Active continuation — 30 October 2026
+# Completed continuation — 30 October 2026
 
-Fixed NEW eight-hour window: **2026-10-30T06:04:40Z to 2026-10-30T14:04:40Z**, including orientation. The exact unrestricted target remains UNRESOLVED. Read [checkpoint.md](checkpoint.md), the [current result map](research/2026-10-30-window/README.md), and [exact source/hash index](research/2026-10-30-window/SOURCE_INDEX.md). Historical indices below remain intact.
+Authorized fixed eight-hour window: **2026-10-30T06:04:40Z to 2026-10-30T14:04:40Z**. Actual research boundary: **2026-10-30T14:08:39Z**. The exact unrestricted target remains **UNRESOLVED**. Read [checkpoint.md](checkpoint.md), [final continuation obligations](research/2026-10-30-window/root_final_continuation_obligations.md), [result map](research/2026-10-30-window/README.md), and [source/hash index](research/2026-10-30-window/SOURCE_INDEX.md). Historical indices remain intact.
 
-Current frontier: the common sharp law and positive source are retained. Quantitative graph tubes and arbitrary-normal Gaussian estimates still carry their precise premises. Recent-base entropy now isolates an exact source-trace obstruction. Action/Gram and short-shell resolvent estimates quantify occupation response; weighted action and phase entropy repair specific history interfaces. The unrestricted small-mark radial structure and unblurred physical-time label remain unpaid.
+The next concrete calculation is RTE's actual recent-base transport/source entropy commutator with all age endpoints and time/spatial boundary terms. The window also proved quantitative graph/noise, action/occupation, source-entropy and homogeneous-adjoint results under their exact scopes. Neither marginal observation estimates nor finite-action proper classes resolve the unrestricted radial/time-position interaction.
 
 FILE: README.md
-SHA: 2c3c3cce9205ca9b5a7d76e146b0f4de3ec81235
-SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; preserve every stated extra premise.
-READ_NEXT: Current-window source index and cited exact proof.
+SHA: a67197690b1f1c58e34dc97a9d8ea8915c58b97b
+SUMMARY: Completed-window overview, exact target, execution boundary or frozen continuation source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; exact stated additional premises remain.
+READ_NEXT: Final continuation note and exact cited proof/audit.
 
 FILE: checkpoint.md
-SHA: 4e0086e09c7214fde82560c750e1b5899fb0d1a8
-SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; preserve every stated extra premise.
-READ_NEXT: Current-window source index and cited exact proof.
+SHA: 6790b37f157cd80d33a68c2f0f5d97f347b5000a
+SUMMARY: Completed-window overview, exact target, execution boundary or frozen continuation source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; exact stated additional premises remain.
+READ_NEXT: Final continuation note and exact cited proof/audit.
 
 FILE: execution_window_20261030_8h.md
-SHA: fb02e78cf42ca933f7bc7159a839982c08a1613f
-SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; preserve every stated extra premise.
-READ_NEXT: Current-window source index and cited exact proof.
+SHA: 5dc5b81a2cc2e8f46f13f44eee3211be49a36c2d
+SUMMARY: Completed-window overview, exact target, execution boundary or frozen continuation source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; exact stated additional premises remain.
+READ_NEXT: Final continuation note and exact cited proof/audit.
 
 FILE: research/2026-10-30-window/README.md
-SHA: 9d2b0a3118ed05d4fb1685de7a703e462c212c0b
-SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; preserve every stated extra premise.
-READ_NEXT: Current-window source index and cited exact proof.
+SHA: 0a8c97798a4b904432068b5301c4eec100c4edfe
+SUMMARY: Completed-window overview, exact target, execution boundary or frozen continuation source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; exact stated additional premises remain.
+READ_NEXT: Final continuation note and exact cited proof/audit.
+
+FILE: research/2026-10-30-window/root_final_continuation_obligations.md
+SHA: 76bca595a77ad6a43807e066c307b826d83b0cd3
+SUMMARY: Completed-window overview, exact target, execution boundary or frozen continuation source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; exact stated additional premises remain.
+READ_NEXT: Final continuation note and exact cited proof/audit.
 
 FILE: research/2026-10-30-window/SOURCE_INDEX.md
-SHA: 0ea6100367266874be0bb601181738fea90735d5
-SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; preserve every stated extra premise.
-READ_NEXT: Current-window source index and cited exact proof.
+SHA: 3e19d2c454a727401c382082461d767c2253ed75
+SUMMARY: Completed-window overview, exact target, execution boundary or frozen continuation source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; exact stated additional premises remain.
+READ_NEXT: Final continuation note and exact cited proof/audit.
 
 FILE: research/2026-10-30-window/manifest.json
-SHA: 1e00308edb9bf3a3a16ca23c487dbbcc9a6dfa94
-SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; preserve every stated extra premise.
-READ_NEXT: Current-window source index and cited exact proof.
+SHA: c754be32b50c730f99919009d5ee717246ab5291
+SUMMARY: Completed-window overview, exact target, execution boundary or frozen continuation source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target unresolved; exact stated additional premises remain.
+READ_NEXT: Final continuation note and exact cited proof/audit.
 
 # Current continuation index
 

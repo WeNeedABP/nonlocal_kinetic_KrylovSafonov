@@ -94,8 +94,44 @@ entropy tails. This is a checked derivation to formalize if useful,
 not an independently audited theorem. It does not pay the missing
 incoming phase entropy or future radial action.
 
-The current final audit task is to inspect the scalar worker's forthcoming
-NPE/Dini scale criterion. Full NPE and its RUD counterdiagnostic have been
-read. Any transfer must retain a single actual law/denominator and pay
-the relation between observation width and cohort age; separate blurred
-entropies cannot by themselves produce unblurred uniform integrability.
+The final NPE/Dini scale audit is complete: RAI
+`scalar_recent_age_information_scale_criterion.md`,
+`ba014eaca171d25c7c966f021132501c2f0f05a8`, passed independent reconstruction
+in `cutoff_audit_recent_age_information_scale.md`,
+`bba51cc08e0b040cddb71a239d04c295d54b1aed`. Full NPE, RSE and the RUD
+counterdiagnostic were read. The exact recent-cohort risk certificate
+requires R(epsilon)=o(epsilon^[sigma/(1+sigma)]); Dini finiteness does
+not supply that power. Bounded normalized age weighting cannot improve
+this certificate because its cap M forces a p-th age moment at least
+1/[(p+1)M^p]. A new same-population information rate or a source identity
+that pays unblurred recent-base uniform integrability is still required.
+
+RTE's exact source/transport entropy identity also passed at final source
+`scalar_recent_base_transport_entropy_identity.md`,
+`f7feeb2443fc758a98eab3fa57169c9739912b00`, in
+`cutoff_audit_recent_base_transport_entropy.md`,
+`d2dfaf8fde22bcfb3dcef1e27a6cf82b06e9db1f`. The audit repaired its sufficient
+spatial-evolution premise to state LINEARITY explicitly; order preservation
+alone did not justify the source domination calculation. The actual
+regularized commutator, source-log factors and boundary traces remain
+unpaid. A common kinetic row is not silently identified with the required
+common positive linear spatial evolution.
+
+The nonstationary SOA bounded-test argument now pays the concrete CVR
+population's local absolute spatial flux: LFX,
+`cutoff_actual_local_spatial_flux_bound.md`,
+`c903f0006f1dd43f4d292337bedbbd2670054d9f`, with independent audit
+`current_audit_local_absolute_spatial_flux.md`,
+`29e58febf4f0bfa8b27ce9c30d3f0d7f11a5d70d`. This is an all-order first-flux
+bound, including finite actual births and optional bounded-rate
+uncompensated resets; it does not supply RCV's second moment or its
+conditional-variance rate.
+
+AWD, `scalar_arbitrary_age_weight_information_debit.md`,
+`f7fc9e7500446c1ccf446d52b7e5ed6f6d27a1a5`, extends the RAI age-weight
+certificate obstruction to arbitrary normalized deterministic densities,
+including unbounded ones. Its layer-cake/rearrangement refinement was
+derived here and independently written/audited by the other workers;
+audit `current_audit_arbitrary_age_information_debit.md`,
+`faeb317e25d303e1ed9662cb129868b0c48dca12`. Only the numerical worst-case
+certificate is bounded below, not the risk of an actual law.

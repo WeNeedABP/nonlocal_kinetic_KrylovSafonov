@@ -6,7 +6,7 @@
 
 Use the [checkpoint](checkpoint.md), [current result map](research/2026-10-30-window/README.md), and [exact source/hash index](research/2026-10-30-window/SOURCE_INDEX.md). Follow [mathematical_research_goal.md](mathematical_research_goal.md). [SUMMARY.md](SUMMARY.md) preserves historical indexes. Exact hypotheses and frozen audits govern every claim.
 
-Branch **main**. The fixed current window is **2026-10-30 06:04:40 UTC to 14:04:40 UTC**, including orientation. The explicit eight-hour authorization governs over legacy four-hour wording. See the [execution record](execution_window_20261030_8h.md). Complete-tree expected-head updates preserve unmaterialized upstream work.
+Branch **main**. The completed fixed research window was **2026-10-30 06:04:40 UTC to 14:04:40 UTC**, including orientation. The explicit eight-hour authorization governs over legacy four-hour wording. See the [execution record](execution_window_20261030_8h.md). Complete-tree expected-head updates preserve unmaterialized upstream work.
 
 ## Strongest established results and their limits
 
@@ -19,8 +19,8 @@ Branch **main**. The fixed current window is **2026-10-30 06:04:40 UTC to 14:04:
 
 ## Bottleneck and next action
 
-Exclude a nontrivial conserved label readable from **physical time and position** on the exact common-field law, or prove SPO's same-law tagged scalar smooth-test forward identity. Next derive the recent-cohort relative-entropy/source identity with all transport commutators retained, and test whether the full ancient PDE controls its unblurred remainder. RSE's source-entropy condition is a precise intermediate obligation, not by itself a complete label-exclusion proof.
+Exclude a nontrivial conserved label readable from **physical time and position** on the exact common-field law, or prove SPO's same-law tagged scalar smooth-test forward identity. The exact [recent-cohort entropy identity](research/2026-10-30-window/scalar_recent_base_transport_entropy_identity.md) is now proved. The exact age-direction equation now turns the bounded self-source into favorable entropy damping and pays the weighted age trace. Next control the remaining transport commutator and physical traces using the full ancient PDE before removing smoothing. The [final continuation note](research/2026-10-30-window/root_final_continuation_obligations.md) states the executable calculation and alternative success criteria. RSE's source-entropy condition is a precise intermediate obligation, not by itself a complete label-exclusion proof.
 
 [ASD](research/2026-10-30-window/current_ancient_soft_selector_scaling_debit.md) rules out the proposed absolute large-horizon selector certificate: its threshold/source product has a scale-invariant floor, and dilation separately loses the fixed-scale classifier. [SRA](research/2026-10-30-window/current_selector_reference_action_obstructions.md) identifies the exact source/action tradeoff. CGS is a free-law geometric diagnostic; SAC is a terminal singularity construction with absolutely continuous preterminal occupation. Neither is a target counterexample.
 
-Latest verified upstream milestone: **c582cbe3d78a9c152b717e13351a68c831b3d79c** (12:56:00 UTC). An eighth milestone is being prepared; research remains active. Independent audits are mathematical reconstructions, not formal verification.
+Research stopped at **2026-10-30T14:08:39Z**, observed elapsed **8 hours 3 minutes 59 seconds**, because the fixed eight-hour window expired. The final handoff is contained in this closing snapshot. Its last prior verified upstream milestone was **ed624648da74865ff0df185f21a65c0d3a307d94** (13:44:43 UTC). Independent audits are mathematical reconstructions, not formal verification.
