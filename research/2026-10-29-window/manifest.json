@@ -1,16 +1,16 @@
 {
   "initial_head": "abfed665e14f030cd60416619a33b5310ee7d4aa",
-  "last_verified_head_before_snapshot": "da7d618fdc7816bda98c22ae69a83ab6eae61ff6",
+  "last_verified_head_before_snapshot": "6b650d0a21078aab77722d6b2b577a737dc58b12",
   "start_utc": "2026-10-29T16:16:04Z",
   "fixed_deadline_utc": "2026-10-30T00:16:04Z",
-  "status": "active",
+  "status": "closed_fixed_deadline",
   "mathematical_target": "unresolved",
   "files": [
     {
       "path": "research/2026-10-29-window/README.md",
       "status": "CURRENT navigation",
       "summary": "CURRENT navigation. Thirteenth milestone: critical-profile and Borel-clock local Holder classes, actual raw path singularity, compact-interior Cauchy PDE estimate, and exact scalar forward obligation.",
-      "sha": "8f63a67676839f6c3f3ee3e0bd0f48f63a0b57a3"
+      "sha": "f7e1e74c323f319a715ec8e057b57cd13ce1e6c1"
     },
     {
       "path": "research/2026-10-29-window/binary_actual_diagonal_ambiguity_divergence.md",
@@ -184,7 +184,7 @@
       "path": "research/2026-10-29-window/binary_scalar_cutoff_limit_obstruction.md",
       "status": "CHECKED failed diagonal and rate diagnostic",
       "summary": "CHECKED failed diagonal and rate diagnostic. SCO: slowly shrinking scalar cutoff yields an o(1) source and scalar weak limit but loses the alpha-scaled fixed-observation classifier bound; no impossibility claim.",
-      "sha": "f8547cb5ce72a8c5c2420097b59774dceb765d32"
+      "sha": "7c397ea627f217c2ec029bd5ea688e5c046deed6"
     },
     {
       "path": "research/2026-10-29-window/binary_scalar_product_obligation.md",
@@ -835,6 +835,12 @@
       "sha": "9a3308a275ecf4130413d4f422f5965c3a249f8b"
     },
     {
+      "path": "research/2026-10-29-window/root_exact_cauchy_raw_shell_calibration.md",
+      "status": "CHECKED exact frozen Cauchy shell constants",
+      "summary": "CHECKED exact frozen Cauchy shell constants. Four strips each have mass 1/r; exact square, Hellinger and both entropy identities. No new occupation claim.",
+      "sha": "404b238487439429cf019e2fb76578e86bf48e47"
+    },
+    {
       "path": "research/2026-10-29-window/root_exponential_diagonal_audit.md",
       "status": "CHECKED independent audit",
       "summary": "CHECKED independent audit. Uniform p-bracket constants, exponential localization without independence, rare clipped-error entropy and overshoot pairing; no unrestricted current closure.",
@@ -845,6 +851,12 @@
       "status": "CHECKED proper-class power occupation theorem",
       "summary": "CHECKED proper-class power occupation theorem. PEA: phase L^(1+delta) for actual bounded Hilbert factorization, with no initial moment/density; explicit spatial Lq with a beta moment. Full independent PAP audit; no arbitrary-kernel factor bound.",
       "sha": "6b070a27abe74cc07f319026ce1036ddfd7f0b54"
+    },
+    {
+      "path": "research/2026-10-29-window/root_final_continuation_obligations.md",
+      "status": "CURRENT exact continuation obligations",
+      "summary": "CURRENT exact continuation obligations. SPO scalar forward defect; fixed-cutoff tag versus nonuniform scalar limit; concrete OPEN outflow assembly with artificial b<1 and both spatial edges.",
+      "sha": "9759b6e6f13c7b2ee5dcb3f96c89fa6101c7f1e5"
     },
     {
       "path": "research/2026-10-29-window/root_finite_cutoff_scalarization_audit.md",
@@ -1309,6 +1321,12 @@
       "sha": "637fa8ff9f02ca6f852b2c0bf39610112dd2f008"
     },
     {
+      "path": "research/2026-10-29-window/trace_outflow_penalization_refinement_open.md",
+      "status": "OPEN penalized outflow approximation",
+      "summary": "OPEN penalized outflow approximation. OPR: logarithmic cutoff commutator, pathwise penalty suppression and Caratheodory residual route; full classical approximation and final-time bound unproved.",
+      "sha": "0a198d65fb1ab8d505f0e124b5fbb5e9d807cb0f"
+    },
+    {
       "path": "research/2026-10-29-window/trace_phase_tag_dense_spatial_foci.md",
       "status": "CHECKED actual-law phase construction",
       "summary": "CHECKED actual-law phase construction. PTD: three-word bias gives opposite all-time phase carriers; one common Borel kernel carries both raw laws, even from one point, and opposite spatial carriers at prescribed dense foci. No occupation spatial tag; root audit.",
@@ -1375,7 +1393,10 @@
       "sha": "1e92a2bd06736e9372568a34d84a586541d98747"
     }
   ],
-  "last_observed_utc": "2026-10-30T00:10:36Z",
-  "milestone": 13,
-  "snapshot_clock_utc": "2026-10-30T00:10:36Z"
+  "last_observed_utc": "2026-10-30T00:16:04Z",
+  "milestone": 14,
+  "snapshot_clock_utc": "2026-10-30T00:16:04Z",
+  "actual_boundary_utc": "2026-10-30T00:16:04Z",
+  "elapsed_seconds": 28800,
+  "boundary_reason": "fixed eight-hour research deadline reached"
 }

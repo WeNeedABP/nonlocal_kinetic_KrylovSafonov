@@ -2,6 +2,12 @@
 
 Exact target: [../../launch_message.txt](../../launch_message.txt), unchanged. Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Branch main. Complete-base-tree commits preserve every unmaterialized file. The unrestricted target remains UNRESOLVED.
 
+## Final execution boundary
+
+The fixed eight-hour window is CLOSED. Observed boundary 2026-10-30T00:16:04Z; elapsed 28800 seconds from the recorded start. The unrestricted target remains unresolved. Final saving and upstream verification follow the research boundary.
+
+[Exact next obligations](root_final_continuation_obligations.md) distinguish SPO/FAS full-target work from the OPEN [outflow penalization refinement](trace_outflow_penalization_refinement_open.md). The final SCO scope clarification preserves all earlier calculations and explicitly records the valid fixed-cutoff classifier transfer. No cutoff-uniform tag passage or final-time CRH extension is claimed.
+
 ## Thirteenth milestone: critical mark regularity, arbitrary clocks, and the exact scalar defect
 
 [CMS](coupling_critical_mark_sobolev_entropy.md), with [root audit](root_critical_mark_sobolev_audit.md), extends the all-order reciprocal entropy estimate to ONE common bounded annular profile rho in H^(sigma/2). Annular inversion converts each nonlinear shell discrepancy into a translation. A geometric Plancherel sum pays all scales by that one Sobolev norm, uniformly in the first scale. Uniform individual Sobolev norms for unrelated profiles are not substituted for this common-profile premise. The complete local RSH classical theorem follows.
@@ -174,4 +180,4 @@ These are method countertests, not Holder counterexamples. The scalar-class posi
 
 First inspect TSC and SPO at their exact hashes. Test the scalar tagged weak generator defect on smooth compact phase tests while retaining the sharp spatial modulus and O(alpha) classification rate. Do not replace it by small action on U alone or by o(1) terminal error. Fixed-cutoff scalarization may preserve a tag after one limit; a uniform cutoff-to-zero communication passage remains unpaid. For the narrower raw Cauchy class, a genuine outflow extension could remove CRH's upper time margin, but it requires its own bounded-data/classical-interface proof.
 
-The fixed window remains active. [Exact source/hash index](SOURCE_INDEX.md); [initial checkpoint](initial_checkpoint.md).
+The fixed window is closed; further research requires a newly authorized window. [Exact source/hash index](SOURCE_INDEX.md); [initial checkpoint](initial_checkpoint.md).

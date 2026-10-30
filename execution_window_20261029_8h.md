@@ -14,5 +14,9 @@ Local source workspace: /workspace/scratch/39c800e87b22/nonlocal_kinetic_KrylovS
 Direct clone failed at configured proxy; GitHub connector reads/writes are available.
 Every remote commit must be based on the COMPLETE current remote tree, with expected-head non-force main update. A partial local materialization is not a replacement tree.
 
-Status: ACTIVE. This file records a fixed authorization and observed start, not a claim that eight hours have elapsed. At the actual execution boundary record the observed clock, boundary reason and elapsed wall time. No background continuation after a final response is claimed.
-
+Status: CLOSED — fixed authorized research deadline reached.
+Observed boundary: 2026-10-30T00:16:04Z.
+Observed elapsed wall time: 28800 seconds; authorized window: 28800 seconds (8 hours).
+The exact unrestricted target remains unresolved. Research stopped at this boundary; final repository saving and verification may finish afterward.
+Last verified upstream before the boundary snapshot: main 6b650d0a21078aab77722d6b2b577a737dc58b12, verified 2026-10-30 00:11:17 UTC. The final commit containing this record is verified and reported in the execution response.
+No ongoing or background research is claimed after the response.

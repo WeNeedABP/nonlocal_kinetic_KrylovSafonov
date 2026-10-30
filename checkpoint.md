@@ -1,12 +1,14 @@
 # Research checkpoint — 29 October 2026 continuation
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. New research window ACTIVE; no complete unrestricted proof or admissible counterexample.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. Authorized research window CLOSED at its fixed deadline; no complete unrestricted proof or admissible counterexample.
 
 ## Repository and fixed execution window
 
 REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov; branch main; GIT_SYNC COMMIT_AND_PUSH. Recovered head abfed665e14f030cd60416619a33b5310ee7d4aa, complete base tree 90f48f71206fd96df2543eb715fd9a061d0648a0. Local selected sources: /workspace/scratch/39c800e87b22/nonlocal_kinetic_KrylovSafonov. Direct HTTPS clone fails at the configured proxy; authenticated GitHub connector reads and base-tree commits are available. Preserve the complete remote tree and use expected-head non-force updates. No pre-existing task workspace or AGENTS.md in the complete 2815-entry tree.
 
-EXECUTION: AUTO; NEW authorized 8-hour window, orientation included. Observed START 2026-10-29T16:16:04Z; FIXED DEADLINE 2026-10-30T00:16:04Z (Zurich 17:16:04 29 October to 01:16:04 30 October). The explicit PROJECT_WINDOW_BUDGET controls over legacy four-hour wording. Keep this deadline fixed across resumptions. Earlier windows are closed. Authorized time is not claimed elapsed work.
+EXECUTION: AUTO; NEW authorized 8-hour window, orientation included. Observed START 2026-10-29T16:16:04Z; FIXED DEADLINE 2026-10-30T00:16:04Z. The explicit PROJECT_WINDOW_BUDGET controls over legacy four-hour wording. Keep this deadline fixed across resumptions. Earlier windows are closed. Authorized time is not claimed elapsed work.
+
+ACTUAL_EXECUTION_BOUNDARY: 2026-10-30T00:16:04Z. Reason: fixed eight-hour research deadline reached; unrestricted target remains unresolved. Observed elapsed wall time 28800 seconds from 2026-10-29T16:16:04Z (authorized window 28800 seconds). Research stops here; final checkpoint/commit verification may finish after the deadline. No background continuation is claimed.
 
 ## Exact authoritative target
 
@@ -83,10 +85,10 @@ BCI/FFR8--9 identify the original-law finite-annulus between-tag current and pro
 
 ## Active routes and actual workers
 
-Root: audited the final proper-class interfaces and exact scalar product obligation; preserving the authoritative target, evidence and fixed-window continuation point.
-binary_current: completed independent BCR realization, RAD actual-path and CRH classical-interface audits; isolated the scalarization alpha-rate obstruction.
-receiver_trace: completed actual raw path singularity and compact-interior raw Cauchy PDE theorem; final-time outflow extension remains a separate open interface.
-coupling: completed critical common-profile entropy and arbitrary-Borel-clock realization; audited raw phase divergence and Cauchy logarithmic absorption; checking finite-annulus scalarization scope.
+Root: all proof/audit and preservation work completed for this fixed window; exact continuation obligations saved.
+binary_current: assigned proofs and scoped audits frozen; no ongoing work.
+receiver_trace: assigned proofs and open outflow refinement frozen; no ongoing work.
+coupling: assigned proofs, necessity criterion and scalarization audit frozen; no ongoing work.
 
 NEXT_ACTION: on the exact TSC actual sharp family, prove or refute SPO's tagged smooth-test scalar forward defect for ONE fixed c; retain intervalwise absolute curvature, both anchors, source moments and fixed-scale O(alpha) classification. A fixed finite-annulus law change can be checked before its small-cutoff limit, but the diverging likelihood constants do not provide a uniform tag passage. Alternatively bound the original fresh-cohort coefficient covariance using exact common-field/independent-population structure. CRH's final-time outflow extension is a separate, narrower open interface.
 ALTERNATIVE_ACTION: obtain a sharp-family pressure/transport or source-rigidity estimate, or a kinetic geometric argument using one common coefficient. ACO/URO rule out all universal smooth homogeneous difference-cost criteria at sufficiently high Cauchy contrast, even with arbitrary joint coupling of the two unequal rows. The conditional SDC bridge remains valid at parameters where a strict profile exists.
@@ -95,7 +97,7 @@ Parked failures retain their existing proofs: static Dini-to-power interpolation
 
 ## Persistence
 
-LAST_VERIFIED_UPSTREAM_BEFORE_THIS_SNAPSHOT: main commit da7d618fdc7816bda98c22ae69a83ab6eae61ff6, tree b6b2c212a159a30eebb7913108fd4ae0b6f97369, verified 2026-10-29 23:54:30 UTC. Thirteenth milestone prepared on that complete 3029-entry tree. Snapshot observed clock 2026-10-30T00:10:36Z. Execution continues; this is not an end boundary.
+LAST_VERIFIED_UPSTREAM_BEFORE_THIS_SNAPSHOT: main commit 6b650d0a21078aab77722d6b2b577a737dc58b12, tree 5147c828d53e5fa1a642948cd80e7184f7fa6392, verified 2026-10-30 00:11:17 UTC. This final boundary snapshot is based on that complete remote tree; its resulting commit is verified and reported separately.
 
 SECOND_MILESTONE: NAD's same-law diagonal divergence is independently checked, and OCC gives the original finite-alpha lower budget without changing the physical law. The exact near-two nonlocal stationary adjoint construction NSA, bounded tempering NTP, independently audited actual-law bridge NSR, and dense-mixture integration DMI produce an actual autonomous scalar stable law with no spatial L2 patch and a finite small initial moment. Root's integration audit retains all interfaces. This is an obstruction to a universal pressure/density shortcut, not a target counterexample: there is no sharp two-anchor field or immutable tag. The second milestone did not yet include bounded-jump or anchor extensions; those are now checked in the third milestone below.
 
@@ -171,4 +173,6 @@ THIRTEENTH_MILESTONE_FIXED_CUTOFF: FAS, SCO and the root audit establish a true 
 
 THIRTEENTH_MILESTONE_NECESSITY: CMN and the root audit give the exact frozen all-one-shell entropy criterion rho in H^(sigma/2), via disjoint squares and a matching geometric Fourier lower bound. This is not arbitrary actual-phase necessity. CEO's original final-time outflow extension has a separate unproved bounded-data classical approximation gate.
 
-New artifacts go under research/2026-10-29-window/. Root alone maintains this checkpoint, README.md and SUMMARY.md. At material milestones update evidence/status/indexes, create ordinary commits on the complete remote base tree, and verify main's non-force update. First checked milestone: SAC full-current squared ambiguity, TLP logarithmic actual rank trace, TCL critical-pressure-to-local-L2 label exclusion, TFS actual instantaneous flux obstruction, MPE matrix entropy identities, FSO/NCO coupling shape restrictions, and SDC strict-log direct-contact bridge. Exact scopes and audits for both milestones are in research/2026-10-29-window/README.md and SOURCE_INDEX.md. All target-closing production/profile/communication premises remain open. Work continues within the fixed window; no background continuation after the final response is claimed.
+New artifacts go under research/2026-10-29-window/. Root alone maintains this checkpoint, README.md and SUMMARY.md. At material milestones update evidence/status/indexes, create ordinary commits on the complete remote base tree, and verify main's non-force update. First checked milestone: SAC full-current squared ambiguity, TLP logarithmic actual rank trace, TCL critical-pressure-to-local-L2 label exclusion, TFS actual instantaneous flux obstruction, MPE matrix entropy identities, FSO/NCO coupling shape restrictions, and SDC strict-log direct-contact bridge. Exact scopes and audits for both milestones are in research/2026-10-29-window/README.md and SOURCE_INDEX.md. All target-closing production/profile/communication premises remain open. The fixed window is closed. The exact next mathematical actions are in research/2026-10-29-window/root_final_continuation_obligations.md. No background continuation is claimed.
+
+FINAL_CONTINUATION: Primary: SPO tagged scalar forward defect, or communication for FAS4 fixed-cutoff scalar-large-mark laws with the sharp classifier retained. Secondary: original fresh-cohort coefficient covariance. Narrower proper-class extension: CEO/OPR penalized outflow approximation, including both spatial edges and artificial b<1. See root_final_continuation_obligations.md. OPR remains OPEN. Final SCO7c397ea627f217c2ec029bd5ea688e5c046deed6 supersedes its earlier hash only by clarifying the valid fixed-cutoff transfer.

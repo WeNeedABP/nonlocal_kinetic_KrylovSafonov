@@ -1,32 +1,34 @@
 # Current continuation index
 
-## 29 October 2026 active window — thirteenth milestone
+## 29 October 2026 window — CLOSED at the fixed deadline
 
-Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact unrestricted target unresolved. Use the [current result map](research/2026-10-29-window/README.md) and [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md). CMS and BCR strengthen the local reciprocal sparse classical theorem to one common annular H^(sigma/2) mark profile and arbitrary Borel clocks, with exact finite-head original-classical realization. RAD proves actual raw-shell reciprocal path singularity at sigma>=1. CRH nevertheless proves a compact-original-interior raw Cauchy classical estimate by logarithmic absorption; its final-time margin remains. SPO isolates the precise unpaid tagged scalar forward defect on TSC's law. The unrestricted target and every admissible classical counterexample obligation remain open. Earlier indexes below are preserved.
+Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Observed boundary 2026-10-30T00:16:04Z; elapsed 28800 seconds. Exact unrestricted target unresolved. Use the [result map](research/2026-10-29-window/README.md), [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md), and [exact next obligations](research/2026-10-29-window/root_final_continuation_obligations.md). Earlier indexes below are preserved.
+
+CMS/BCR prove the critical-common-profile and arbitrary-Borel-clock local reciprocal proper class. RAD proves raw reciprocal path singularity; CRH proves compact-original-interior Cauchy regularity despite it. TSC/SPO/FAS isolate the full-target scalar-forward and cutoff-uniform information gaps. OPR is an OPEN final-time extension, not a new theorem.
 
 FILE: README.md
-SOURCE_HASH: 9fdcb096721edaa218e08ecee4b3b176b06c5874
-SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
+SOURCE_HASH: 69718fd485b90047ac86f951d8fcf65d350e6262
+SUMMARY: Current overview, exact target and closed-window checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
-READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
+READ_NEXT: research/2026-10-29-window/root_final_continuation_obligations.md.
 
 FILE: checkpoint.md
-SOURCE_HASH: cff9db4e730abbaac32302bc5f0d67aa5f6c6c04
-SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
+SOURCE_HASH: ab41bc3ef88717ca498bd2e171ecc348a76aeeb0
+SUMMARY: Current overview, exact target and closed-window checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
-READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
+READ_NEXT: research/2026-10-29-window/root_final_continuation_obligations.md.
 
 FILE: execution_window_20261029_8h.md
-SOURCE_HASH: ae873623ab38be2195179a116be824b1bccaf8b1
-SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
+SOURCE_HASH: edd0255d7a7e7dae058ac08cb7f49236a1b6b018
+SUMMARY: Current overview, exact target and closed-window checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
-READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
+READ_NEXT: research/2026-10-29-window/root_final_continuation_obligations.md.
 
 FILE: mathematical_research_goal.md
 SOURCE_HASH: 64805277286a091ae28f0cbea6b485e5fb8ce8d3
-SUMMARY: Current overview, exact target/window/checkpoint, or governing procedure; exact source governs.
+SUMMARY: Current overview, exact target and closed-window checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
-READ_NEXT: research/2026-10-29-window/README.md and SOURCE_INDEX.md.
+READ_NEXT: research/2026-10-29-window/root_final_continuation_obligations.md.
 
 ---
 

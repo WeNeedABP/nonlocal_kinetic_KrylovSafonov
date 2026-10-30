@@ -1,9 +1,9 @@
 # Current-window source index
 
-Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Exact target unresolved. Thirteenth milestone. Hashes identify Git blobs, not proof certificates.
+Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. CLOSED; exact target unresolved. Final boundary 2026-10-30T00:16:04Z. Hashes identify Git blobs, not proof certificates.
 
 FILE: research/2026-10-29-window/README.md
-SOURCE_HASH: 8f63a67676839f6c3f3ee3e0bd0f48f63a0b57a3
+SOURCE_HASH: f7e1e74c323f319a715ec8e057b57cd13ce1e6c1
 SUMMARY: CURRENT navigation. Thirteenth milestone: critical-profile and Borel-clock local Holder classes, actual raw path singularity, compact-interior Cauchy PDE estimate, and exact scalar forward obligation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
@@ -177,7 +177,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cit
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
 FILE: research/2026-10-29-window/binary_scalar_cutoff_limit_obstruction.md
-SOURCE_HASH: f8547cb5ce72a8c5c2420097b59774dceb765d32
+SOURCE_HASH: 7c397ea627f217c2ec029bd5ea688e5c046deed6
 SUMMARY: CHECKED failed diagonal and rate diagnostic. SCO: slowly shrinking scalar cutoff yields an o(1) source and scalar weak limit but loses the alpha-scaled fixed-observation classifier bound; no impossibility claim.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
@@ -830,6 +830,12 @@ SUMMARY: CHECKED independent audit. ELR/ACE: real low-frequency response, entrop
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
+FILE: research/2026-10-29-window/root_exact_cauchy_raw_shell_calibration.md
+SOURCE_HASH: 404b238487439429cf019e2fb76578e86bf48e47
+SUMMARY: CHECKED exact frozen Cauchy shell constants. Four strips each have mass 1/r; exact square, Hellinger and both entropy identities. No new occupation claim.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
 FILE: research/2026-10-29-window/root_exponential_diagonal_audit.md
 SOURCE_HASH: 0612899553060b7e301ce6f62623ad7576abcbd2
 SUMMARY: CHECKED independent audit. Uniform p-bracket constants, exponential localization without independence, rare clipped-error entropy and overshoot pairing; no unrestricted current closure.
@@ -839,6 +845,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/root_factorized_power_occupation.md
 SOURCE_HASH: 6b070a27abe74cc07f319026ce1036ddfd7f0b54
 SUMMARY: CHECKED proper-class power occupation theorem. PEA: phase L^(1+delta) for actual bounded Hilbert factorization, with no initial moment/density; explicit spatial Lq with a beta moment. Full independent PAP audit; no arbitrary-kernel factor bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/root_final_continuation_obligations.md
+SOURCE_HASH: 9759b6e6f13c7b2ee5dcb3f96c89fa6101c7f1e5
+SUMMARY: CURRENT exact continuation obligations. SPO scalar forward defect; fixed-cutoff tag versus nonuniform scalar limit; concrete OPEN outflow assembly with artificial b<1 and both spatial edges.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
@@ -1301,6 +1313,12 @@ READ_NEXT: Full source statement, proof and its precisely scoped audit.
 FILE: research/2026-10-29-window/trace_one_interaction_dense_packet_occupation.md
 SOURCE_HASH: 637fa8ff9f02ca6f852b2c0bf39610112dd2f008
 SUMMARY: CHECKED first-interaction actual Fourier estimate. ODP: free and first Duhamel terms have spatial L2 for arbitrary dense bounded-variation coefficient packets; full radial gain min(1+sigma,2)>sigma. Higher words unpaid.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
+READ_NEXT: Full source statement, proof and its precisely scoped audit.
+
+FILE: research/2026-10-29-window/trace_outflow_penalization_refinement_open.md
+SOURCE_HASH: 0a198d65fb1ab8d505f0e124b5fbb5e9d807cb0f
+SUMMARY: OPEN penalized outflow approximation. OPR: logarithmic cutoff commutator, pathwise penalty suppression and Caratheodory residual route; full classical approximation and final-time bound unproved.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and scopes in source and cited audit; unrestricted target unresolved.
 READ_NEXT: Full source statement, proof and its precisely scoped audit.
 
