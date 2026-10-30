@@ -8,7 +8,7 @@ REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov; remote branch main; GIT_
 
 EXECUTION: AUTO. New PROJECT_WINDOW_BUDGET 8 hours, including orientation. OBSERVED START 2026-10-30T14:32:40Z; FIXED DEADLINE 2026-10-30T22:32:40Z (Etc/UTC). Keep this deadline fixed across resumptions of this run. The explicit eight-hour authorization supersedes legacy four-hour wording and all earlier expired windows.
 
-CURRENT_RESUME_POINTER: The newest mathematical state is the final milestone section below, not the historical orientation actions. As of 21:11:10 UTC, exact finite smooth tagged scalar probes are feasible at family-dependent O(alpha) cost; no countable closure is proved. Terminal Doob entropy currents are paid globally, and the physical two-time source conversion is under audit. The ancient-profile classical-input correction is repaired and independently audited. The fixed deadline remains active.
+CURRENT_RESUME_POINTER: See the Eighth mathematical milestone below. RAC now proves an actual signed strip bound using a fixed current-velocity rational observation; RDG gives the matching physical gate with the non-A clock retained as a label. The exact remaining clock obligation is the uniform finite-strip-to-diagonal conversion. ULC/SMS sharpen the variational route but FPS still has family-dependent cost. The fixed 22:32:40 UTC deadline remains active.
 
 ## Exact authoritative target
 
@@ -620,3 +620,124 @@ the reduced-clock FEB transfer, with all finite A jumps retained. In
 parallel, test whether a uniform common-label class gives a legitimate
 finite-family separator beyond FPS. Preserve the exact original target
 and the fixed 22:32:40 UTC deadline.
+
+## Seventh publication receipt — 2026-10-30 21:15:50 UTC
+
+Verified upstream main: `b4ee57e89d03b8385ec2c477a8141b3fe2867f71`.
+Complete tree: `d81e1f3b8dec22c35436ba532201c9f627e8a551`.
+All 182 frozen snapshot files and all 3450 complete-tree entries were
+checked; 47 task-owned blobs changed and 3244 unrelated non-tree entries
+were preserved. Expected-head non-force update succeeded. Elapsed wall
+time 6:43:10; research continues to the unchanged deadline. This receipt
+and subsequent findings enter the next publication.
+
+## Eighth mathematical milestone — active at 2026-10-30 22:11:46 UTC
+
+The fixed 22:32:40 UTC deadline is unchanged. The target remains
+UNRESOLVED. This is an active persistence milestone, not the end of
+execution. All paths below are in research/2026-10-30-second-window/.
+
+### Actual clock route: a signed strip bound and a matching physical gate
+
+- NAC conditions only on the non-A clock, so the finite A compensator
+  remains unchanged. The future-birth remainder has deterministic cap
+  K=a_max(1-exp(-epsilon/h)). FEB pays its entropy bracket by K.
+  Independently audited FPB pays its power bracket by (p-1)K^p and
+  its actual mixed endpoint-posterior power energy by C K^p.
+- WIC is independently checked with the extra half terminal-Doob
+  current retained. BCI subtracts observed base information fiberwise.
+  CBT corrects the endpoint accounting: the age cap already bounds
+  FULL canonical phase entropy by N log(M/(hN)); subtracting base
+  entropy is optional and creates its own exact physical current.
+  NAC's upper A-production estimate never paid the opposite sign.
+- RAC changes to ONE fixed rational observation in CURRENT velocity.
+  Its bounded velocity log score survives every future Gaussian
+  convolution. This pays BOTH signs of full A entropy production by
+  C_R[epsilon+1-exp(-epsilon/h)], including the actual accepted birth.
+  The same score gives |div_v Q_f|<=C q L_R f, removing the Gaussian
+  incoming-history leverage loss for this observation. All non-A
+  bridge entropy variation is absolutely summable with averaged bound
+  C_R[epsilon+sqrt(epsilon K)]. The exact rational transport current
+  is retained; its Cauchy potential is not the same density as p_R.
+  RAC's core signed-strip proof has an independent audit.
+- RDG supplies the matching physical rational-current gate. In its
+  preferred extended version the non-A clock remains a visible static
+  label. Physical weights are unchanged at non-A jumps, whose exact
+  entropy changes cost C_R q N; their averaged total is finite.
+  A/source/death terms stay physical, source domination holds on the
+  labeled space, and the original averaged escape pays the positive
+  source logarithm. Convexity gives D_ext>=D_unconditional, so the
+  singular-source scenario forces h P_ext(h,*) to diverge. Thus a
+  C_R/h upper bound for this SAME labeled physical current suffices.
+  The nonlinear current of a clock mixture is NEVER identified with
+  the average current. Root has reconstructed RDG; independent audit
+  is pending at this milestone.
+- PWH pays terminal-weight conversion for relative powers uniformly
+  in spatial observation width: error O((t-s)h^(-p)). Integrating the
+  physical endpoint difference telescopes but leaves the NONNEGATIVE
+  future-Gram Gaussian heat-observation loss divided by strip width.
+  This exact auxiliary decomposition has an independent audit.
+
+The clock bottleneck has consequently narrowed. For RAC's modified
+observation, the finite A sign, incoming-history leverage, future
+Doob energy, and clock-mixture mismatch are paid or avoided with the
+same label. The missing estimate is RAC25's uniform finite-strip to
+physical-diagonal comparison (or an absorbing signed rectangle).
+Fixed-width weak diagonal convergence and an entropy cap do NOT pay
+the ordered zero-spatial-observation trace.
+
+### Variational route: uniform local stability, with exact limitations
+
+- ULC constructs ONE classifier before selecting laws and retains it
+  for the union of every fixed finite sharp-cost class. Its smooth
+  approximants are uniform within a fixed class, not a growing one.
+- BSP gives uniformly bounded scalar backward potentials and square
+  jump energy for bounded smooth sources. An explicit oscillatory
+  example has a nonvanishing absolute small-mark tail despite
+  vanishing square energy. Scalar Gram coercivity can also vanish.
+- FME constructs actual all-mark finite-energy changes with uniform
+  two-sided likelihood moments, weak-limit equivalence, scalar-target
+  uniqueness by inverse tilting, and uniform approximation of the
+  variation's OWN annular tail. Its general baseline response has
+  an extra law-response covariance.
+- SMS uses the stronger ACTUAL TRC signed-source inequality to retain
+  O(alpha) curvature/source budgets directly under small full-mark
+  changes, uniformly over bounded-source complexity. The critical
+  exhausted-margin endpoint retains source/receiver control only.
+  This is a special direct new-law estimate, not an invalid general
+  likelihood transfer.
+- SMH locates the affine guaranteed margin
+  (lambda-theta Lambda)/4. At theta=lambda/Lambda it reaches the
+  original ellipticity interval; beyond that threshold the drift
+  sign cannot be guaranteed. Composed equivalent changes telescope
+  their cumulative source debit. A uniform sign-preserving class has
+  a fixed compact smooth separating probe, so reoptimization inside
+  that class cannot supply all scalar identities.
+- ENS quantifies a single bounded smooth separator for each fixed
+  entropy budget. If a_j is its baseline mismatch and scalar overlap
+  is kappa, approximate scalarization requires entropy at least
+  ((kappa-epsilon)/L)log(L/a_j)-log 2 and likelihood barrier at least
+  (kappa-epsilon)/a_j. A transport-invariant compact phase cutoff
+  repairs its use of FPS; the repaired theorem is independently
+  checked. These are density/entropy bounds, not a false lower bound
+  on the actual enriched GCV cost.
+- ABV constructs the actual bounded Doob adjoint of a payoff without
+  a martingale representation theorem. Its even jump projection gives
+  a nonnegative genuine local response, absorbing the formal
+  law-response covariance. For ENS's label probes its innovation
+  energy tends to zero while the scalar residual stays separated
+  from zero. General GCV minimizers need not have SMS's signed margin,
+  and their transformed source-cost derivative cannot be omitted.
+
+FPS remains a theorem for every FIXED finite test family at
+family-dependent cost. No growing-family scalar closure or target
+counterexample has been obtained. Count-model and frozen-prior
+diagnostics retain their explicitly non-kinetic/non-evolving scopes.
+
+CURRENT_NEXT_ACTION: derive a spatially uniform signed terminal
+rectangle for RAC/RDG on the SAME labeled actual law, paying or
+absorbing the future Gaussian observation loss identified by PWH.
+The alternative is a broader sign-changing-source scalar-coercivity
+argument with one fixed readable cost class. Do not restart expired
+windows, differentiate the continuous ancient profile as if classical,
+or infer a complete result from these auxiliary lemmas.

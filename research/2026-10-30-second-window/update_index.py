@@ -117,6 +117,48 @@ for name in [
 ]:
     summaries[name] = ("SCOPED INDEPENDENT AUDIT", "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion.")
 
+summaries.update({
+    "clock_terminal_weighted_increment_current.md": ("CHECKED EXACT WEIGHTED CURRENT", "Actual terminal-weight centered increment estimate retains within-history entropy and the extra half Doob current; incoming-history leverage remains explicit."),
+    "clock_temperature_scaling_entropy_edge.md": ("CHECKED TEMPERATURE DIAGNOSTIC", "Exact temperature factors improve local errors but leave a Gaussian entropy-edge coefficient above one; no free absorption."),
+    "geometry_common_baseline_finite_probe_obstruction.md": ("CHECKED SCOPED DIAGNOSTIC", "One Borel occupation separator distinguishes the readable baseline from scalar identities; fixed finite continuous moment matching by bounded densities is compatible with a static singular full-support example."),
+    "geometry_bounded_compensator_likelihood_loss.md": ("CHECKED SCOPED DIAGNOSTIC", "A bounded-compensator count law loses sharp cost under an unbounded likelihood despite all fixed moments; the later SMS signed-margin exception uses a stronger actual source inequality."),
+    "geometry_universal_label_and_fixed_cost_approximation.md": ("CHECKED UNIVERSAL CLASSIFIER THEOREM", "One classifier is extracted before choosing laws and works for every fixed finite cost class; smooth approximants are uniform within each fixed class, with no growing-cost closure."),
+    "clock_reduced_nonbirth_clock_entropy.md": ("CHECKED REDUCED-CLOCK THEOREM", "Conditioning only on non-A clock retains A compensator and deterministic future-birth cap, pays all non-A posterior currents, and bounds A production from above; the opposite sign is not inferred."),
+    "root_base_conditional_increment_entropy.md": ("CHECKED CONDITIONAL HISTORY REFINEMENT", "Fiberwise increment estimate subtracts observed base information exactly; that base entropy is constant on current bridges but varies on the physical range."),
+    "geometry_bounded_source_scalar_potential_limits.md": ("CHECKED SCALAR POTENTIAL THEOREM", "Uniform bounded-source phase continuity and square jump energy coexist with a critical absolute small-mark tail and possibly vanishing scalar Gram."),
+    "geometry_full_mark_entropy_variations.md": ("CHECKED ACTUAL FULL-MARK VARIATIONS", "Uniform two-sided likelihood moments, equivalence of joint limits, scalar-target inverse-tilt uniqueness and own-annulus approximation; baseline first variation includes an uncontrolled covariance. SMS adds a special sharp-cost result."),
+    "geometry_entropy_budget_source_separator.md": ("CHECKED QUANTITATIVE SEPARATOR", "One smooth bounded source separates each fixed entropy budget; entropy, Lp and barrier lower bounds quantify scalarization costs. A transport-invariant phase cutoff repairs FPS applicability."),
+    "clock_conditional_entropy_terminal_and_range.md": ("CHECKED SIGNED CHRONOLOGY", "The age cap pays full and conditional terminal entropy; conditional subtraction introduces an exact physical base current, and the finite A production retains its correct sign."),
+    "clock_fixed_rational_velocity_fine_edge.md": ("CHECKED FINE-EDGE DIAGNOSTIC", "Fixed rational velocity noise pays predictable bridge tails; frozen-prior matched bands still retain inverse-q leverage and the heavy-tail direction changes with terminal time."),
+    "geometry_signed_margin_stable_variations.md": ("CHECKED SHARP SOURCE STABILITY", "Small full-mark changes preserve the actual tagged decreasing source and directly retain uniform sharp curvature/source budgets; the exhausted-margin endpoint retains only source/receiver control."),
+    "geometry_signed_margin_homotopy_barrier.md": ("AUTHOR DERIVATION; REVIEW PENDING", "Exact affine margin threshold and cumulative source debit; a uniform sign-preserving class has a compact smooth scalar separator. Count-model homotopy is only a diagnostic."),
+    "root_future_birth_power_bracket.md": ("AUTHOR DERIVATION; REVIEW PENDING", "For 1<p<=2 the localized convex power bracket is at most (p-1)K^p, yielding endpoint-posterior and mixed relative-power future-remainder energy O(K^p)."),
+    "root_primary_scope_recheck.md": ("CHECKED PRIMARY SOURCE SCOPE", "Official current local-Brownian papers checked against the unrestricted nonlocal target; no claim of an exhaustive literature search or a source closing the missing hypotheses."),
+})
+for name in [
+    "bridge_audit_base_conditional_increment.md", "bridge_audit_baseline_probe_obstructions.md",
+    "bridge_audit_bounded_scalar_source_potentials.md", "bridge_audit_conditional_terminal_range.md",
+    "bridge_audit_entropy_source_separator.md", "bridge_audit_full_mark_variations.md",
+    "bridge_audit_reduced_nonbirth_clock.md", "bridge_audit_signed_margin_variations.md",
+    "bridge_audit_temperature_entropy_edge.md", "bridge_audit_terminal_weighted_increment.md",
+    "bridge_audit_universal_label_approximation.md", "bridge_audit_rational_fine_edge.md",
+]:
+    summaries[name] = ("SCOPED INDEPENDENT AUDIT", "Exact source version, reconstructed argument, repairs and limits are stated in this audit; no unrestricted target conclusion is certified.")
+
+summaries.update({
+    "root_future_birth_power_bracket.md": ("CHECKED LOCAL POWER LEMMA", "Localized convex power bracket at most (p-1)K^p yields actual endpoint-posterior and mixed relative-power future-remainder energy O(K^p), for 1<p<=2."),
+    "geometry_signed_margin_homotopy_barrier.md": ("CHECKED HOMOTOPY LIMITATION", "Exact affine margin threshold and cumulative source debit; a uniform sign-preserving class has one compact smooth scalar separator. Count-model asymptotics are diagnostic only."),
+    "clock_rational_observation_signed_strip.md": ("CHECKED ACTUAL SIGNED STRIP", "Current-velocity rational score pays both A signs and all non-A bridge variation; history leverage disappears for this observation. Exact transport current and the remaining uniform physical-diagonal gate are explicit."),
+    "clock_rational_discounted_log_gate.md": ("ROOT RECONSTRUCTED; INDEPENDENT REVIEW PENDING", "Matching rational logarithmic gate, also on extended space with the non-A clock kept visible. Actual non-A physical entropy jumps are summable; singular source forces h times labeled physical current to diverge."),
+    "root_power_terminal_weight_and_heat_edge.md": ("CHECKED EXACT POWER ENDPOINT", "Uniform power terminal-weight conversion costs O(lag h^(-p)); terminal-time integration leaves the actual nonnegative future Gaussian observation loss divided by strip width."),
+    "geometry_actual_bounded_adjoint_and_value_gap.md": ("ROOT RECONSTRUCTED; INDEPENDENT REVIEW PENDING", "Actual bounded Doob jump adjoint gives a nonnegative local response without PRP, but its innovation energy vanishes on label probes; global transformed source-cost and dynamic-value obligations remain."),
+})
+for name in [
+    "bridge_audit_future_birth_power.md", "bridge_audit_signed_margin_homotopy.md",
+    "bridge_audit_rational_signed_strip.md", "geometry_audit_power_weight_heat_edge.md",
+]:
+    summaries[name] = ("SCOPED INDEPENDENT AUDIT", "Frozen-source reconstruction; exact reviewed hashes, corrections and remaining mathematical scope are stated in the audit.")
+
 entries = []
 for p in sorted(RUN.iterdir()):
     if not p.is_file() or p.name in {"SOURCE_INDEX.md", "manifest.json"}:
@@ -160,7 +202,7 @@ header = [
     "The current results include an exact same-law infinite-activity Gaussian-tilt clock, actual replica "
     "and operational-bridge nonconcentration estimates, fixed transverse-source entropy and power damping, "
     "and precisely audited covariance/relative-edge interfaces. WPP states the unblurred transport gate; "
-    "an all-parameter Markov zero-remainder Stein dilation bridge, endpoint information/weighted-flux bounds, full-power reference rectangles, positive matrix/Bessel potentials, and a logarithmic discounted-current criterion are now available. Actual terminal Doob currents share one entropy budget. Corrected continuous-profile variational classes support exact scalar residual zero for each fixed finite smooth tagged family at family-dependent sharp cost. Countable scalar closure, the signed incoming posterior and the ordered spatial trace remain under investigation. "
+    "an all-parameter Markov zero-remainder Stein dilation bridge, endpoint information/weighted-flux bounds, full-power reference rectangles, positive matrix/Bessel potentials, and a logarithmic discounted-current criterion are now available. Actual terminal Doob currents share one entropy budget. Corrected continuous-profile variational classes support exact scalar residual zero for each fixed finite smooth tagged family at family-dependent sharp cost. One universal classifier now covers every fixed cost class; signed source margins support uniform small full-mark variations. Reduced-clock future-birth brackets and a current-velocity rational observation pay an actual signed strip bound, with a matching labeled physical current gate. The uniform strip-to-diagonal conversion and countable scalar closure remain open. "
     "The unrestricted spatial production and raw-label communication remain open.\n",
 ]
 for rel in ["README.md", "checkpoint.md", "mathematical_research_goal.md", "execution_window_20261030_second_8h.md", "research/2026-10-30-second-window/SOURCE_INDEX.md"]:

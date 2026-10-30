@@ -156,10 +156,31 @@ SUMMARY: Smooth reversible OU approximation, one joint parameter limit and weigh
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/bridge_audit_base_conditional_increment.md
+SOURCE_HASH: 8d9f4b756f186b41c61b49e4d719ebf0ef519c3f
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Exact source version, reconstructed argument, repairs and limits are stated in this audit; no unrestricted target conclusion is certified.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/bridge_audit_baseline_probe_obstructions.md
+SOURCE_HASH: 2854f4c8abb9af1ae766c101d6459b2ea73b7048
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Exact source version, reconstructed argument, repairs and limits are stated in this audit; no unrestricted target conclusion is certified.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/bridge_audit_bounded_path_correctors.md
 SOURCE_HASH: 09d253459213a8d0b2227122a5c63e1adcfd4ac4
 STATUS: SCOPED INDEPENDENT AUDIT
 SUMMARY: Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/bridge_audit_bounded_scalar_source_potentials.md
+SOURCE_HASH: ff7e92f0a05ec174414ec7eee652b4ac3acca60f
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Exact source version, reconstructed argument, repairs and limits are stated in this audit; no unrestricted target conclusion is certified.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
@@ -181,6 +202,13 @@ FILE: research/2026-10-30-second-window/bridge_audit_classical_cylinder_repair.m
 SOURCE_HASH: 437045a308e025cd96f44a227cff04ac053aa0ee
 STATUS: SCOPED INDEPENDENT AUDIT
 SUMMARY: Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/bridge_audit_conditional_terminal_range.md
+SOURCE_HASH: 09cf2d8a4341b2d0587f3e39abb2f4c02748b37a
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Exact source version, reconstructed argument, repairs and limits are stated in this audit; no unrestricted target conclusion is certified.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
@@ -219,6 +247,13 @@ SUMMARY: Frozen-source mathematical reconstruction; exact source hashes, correct
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/bridge_audit_entropy_source_separator.md
+SOURCE_HASH: fd92973e5e3b93d3c7feeae8edeb7dd339d2e5a9
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Exact source version, reconstructed argument, repairs and limits are stated in this audit; no unrestricted target conclusion is certified.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/bridge_audit_equivalent_bessel_flux.md
 SOURCE_HASH: 4d9f86070c930db7247e02ca865bb48a9f3f0b0a
 STATUS: SCOPED INDEPENDENT AUDIT
@@ -240,10 +275,24 @@ SUMMARY: Frozen-source mathematical reconstruction; exact source hashes, correct
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/bridge_audit_full_mark_variations.md
+SOURCE_HASH: a89a4176a4945c20866cb087a291b7adceb9a291
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Exact source version, reconstructed argument, repairs and limits are stated in this audit; no unrestricted target conclusion is certified.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/bridge_audit_future_birth_entropy.md
 SOURCE_HASH: 29a6f1bc095dafee8cb0f4f99e0d8efafa8b0257
 STATUS: SCOPED INDEPENDENT AUDIT
 SUMMARY: Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/bridge_audit_future_birth_power.md
+SOURCE_HASH: d30dbc09a759af72565556d9df16761e42605883
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Frozen-source reconstruction; exact reviewed hashes, corrections and remaining mathematical scope are stated in the audit.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
@@ -275,6 +324,27 @@ SUMMARY: Frozen mathematical reconstruction; exact reviewed source hashes, verdi
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/bridge_audit_rational_fine_edge.md
+SOURCE_HASH: e61986caf43c58bc325d0ee2f60f26156ca9c132
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Exact source version, reconstructed argument, repairs and limits are stated in this audit; no unrestricted target conclusion is certified.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/bridge_audit_rational_signed_strip.md
+SOURCE_HASH: 4d9f2f46d5d353309b0933598983a7a8158a2344
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Frozen-source reconstruction; exact reviewed hashes, corrections and remaining mathematical scope are stated in the audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/bridge_audit_reduced_nonbirth_clock.md
+SOURCE_HASH: 6fc7edc8c7d6f96f13ebec81d93851d503fef94a
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Exact source version, reconstructed argument, repairs and limits are stated in this audit; no unrestricted target conclusion is certified.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/bridge_audit_reference_initial_mixtures.md
 SOURCE_HASH: a8648d32496e0169551be092093e073ed3ebc398
 STATUS: SCOPED INDEPENDENT AUDIT
@@ -296,6 +366,13 @@ SUMMARY: Frozen mathematical reconstruction; exact reviewed source hashes, verdi
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/bridge_audit_signed_margin_variations.md
+SOURCE_HASH: 6f0ae098e41eaf057e9631d437b7a3cecaec3b66
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Exact source version, reconstructed argument, repairs and limits are stated in this audit; no unrestricted target conclusion is certified.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/bridge_audit_smooth_corrector_family.md
 SOURCE_HASH: 9144ee2ed25fe8a3b73921fafd94c17d7e0bfe77
 STATUS: SCOPED INDEPENDENT AUDIT
@@ -307,6 +384,13 @@ FILE: research/2026-10-30-second-window/bridge_audit_tagged_raw_curvature.md
 SOURCE_HASH: a0d8d9c8d3bbdac689ded237aead3cc366d44e10
 STATUS: SCOPED INDEPENDENT AUDIT
 SUMMARY: Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/bridge_audit_temperature_entropy_edge.md
+SOURCE_HASH: 9b80923380399c0ae8a31e2658be4ae5ffa9092d
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Exact source version, reconstructed argument, repairs and limits are stated in this audit; no unrestricted target conclusion is certified.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
@@ -331,10 +415,24 @@ SUMMARY: Frozen-source mathematical reconstruction; exact source hashes, correct
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/bridge_audit_terminal_weighted_increment.md
+SOURCE_HASH: 308c14a3e8ea4667b118be8ba23ffc8310ccf345
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Exact source version, reconstructed argument, repairs and limits are stated in this audit; no unrestricted target conclusion is certified.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/bridge_audit_universal_flux_score.md
 SOURCE_HASH: 80224004fbbca921972f1957357d3744395f19b8
 STATUS: SCOPED INDEPENDENT AUDIT
 SUMMARY: Frozen mathematical reconstruction; exact reviewed source hashes, verdict and scope are in the file. No full-target conclusion inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/bridge_audit_universal_label_approximation.md
+SOURCE_HASH: baa5e9f7eee36794f584be82f0b785909090200f
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Exact source version, reconstructed argument, repairs and limits are stated in this audit; no unrestricted target conclusion is certified.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
@@ -408,6 +506,13 @@ SUMMARY: Actual posterior increment current costs q u min(1,q u leverage) times 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/clock_conditional_entropy_terminal_and_range.md
+SOURCE_HASH: 7c0a187b61e8bcd516dc41c06e1bcdc12a3c2460
+STATUS: CHECKED SIGNED CHRONOLOGY
+SUMMARY: The age cap pays full and conditional terminal entropy; conditional subtraction introduces an exact physical base current, and the finite A production retains its correct sign.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/clock_discounted_cohort_gaussian_current_gate.md
 SOURCE_HASH: 6c147008b0af2bd9b2c381b977298893cf4978bf
 STATUS: CHECKED CONDITIONAL GATE
@@ -443,6 +548,13 @@ SUMMARY: Stein dilation gives an exact positive matrix velocity potential, unifo
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/clock_fixed_rational_velocity_fine_edge.md
+SOURCE_HASH: 68053f7e51c2ddf12f3ea3b7725935711b2f5d1f
+STATUS: CHECKED FINE-EDGE DIAGNOSTIC
+SUMMARY: Fixed rational velocity noise pays predictable bridge tails; frozen-prior matched bands still retain inverse-q leverage and the heavy-tail direction changes with terminal time.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/clock_global_nonconcentration_insufficient.md
 SOURCE_HASH: c61be22b78e657f18d611417c3aa9db6bf6ccfd4
 STATUS: CHECKED FROZEN-PRIOR DIAGNOSTIC
@@ -471,6 +583,27 @@ SUMMARY: Exact Palm leverage and a genuine elliptic Gaussian-mixture row defeat 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/clock_rational_discounted_log_gate.md
+SOURCE_HASH: 6fefb9c7a7ffa56877e9e6583cae62a15ab2f27f
+STATUS: ROOT RECONSTRUCTED; INDEPENDENT REVIEW PENDING
+SUMMARY: Matching rational logarithmic gate, also on extended space with the non-A clock kept visible. Actual non-A physical entropy jumps are summable; singular source forces h times labeled physical current to diverge.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/clock_rational_observation_signed_strip.md
+SOURCE_HASH: d57ec2afb1565f9ee9d658dbe3d909a8e5cb3d5a
+STATUS: CHECKED ACTUAL SIGNED STRIP
+SUMMARY: Current-velocity rational score pays both A signs and all non-A bridge variation; history leverage disappears for this observation. Exact transport current and the remaining uniform physical-diagonal gate are explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/clock_reduced_nonbirth_clock_entropy.md
+SOURCE_HASH: a276284c7743b09a5f5513ab4143300db90e35be
+STATUS: CHECKED REDUCED-CLOCK THEOREM
+SUMMARY: Conditioning only on non-A clock retains A compensator and deterministic future-birth cap, pays all non-A posterior currents, and bounds A production from above; the opposite sign is not inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/clock_reference_arbitrary_initial_mixtures.md
 SOURCE_HASH: ffc9c85fb8f349bbb2c5833331bfa298471b60b8
 STATUS: CHECKED REFERENCE-LAW THEOREM
@@ -494,8 +627,8 @@ READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
 FILE: research/2026-10-30-second-window/clock_temperature_scaling_entropy_edge.md
 SOURCE_HASH: f396dd43585336b7c1e21cf8e1ce37ebb1e83ae5
-STATUS: AUTHOR DERIVATION; REVIEW PENDING
-SUMMARY: Exact temperature-dependent fraction integral improves the error constant, while a Gaussian calculation leaves terminal entropy coefficient above one; no free absorption.
+STATUS: CHECKED TEMPERATURE DIAGNOSTIC
+SUMMARY: Exact temperature factors improve local errors but leave a Gaussian entropy-edge coefficient above one; no free absorption.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
@@ -515,8 +648,8 @@ READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
 FILE: research/2026-10-30-second-window/clock_terminal_weighted_increment_current.md
 SOURCE_HASH: f42941a059ff41fe78c6843cff2ccc7011efd449
-STATUS: AUTHOR DERIVATION; REVIEW PENDING
-SUMMARY: Extends centered-increment estimates to varying terminal Doob weights using within-history entropy and EIC contraction; between-history leverage and terminal entropy edge remain explicit.
+STATUS: CHECKED EXACT WEIGHTED CURRENT
+SUMMARY: Actual terminal-weight centered increment estimate retains within-history entropy and the extra half Doob current; incoming-history leverage remains explicit.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
@@ -674,6 +807,13 @@ SUMMARY: Retained finite-variance velocity observation pays the transport covari
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/geometry_actual_bounded_adjoint_and_value_gap.md
+SOURCE_HASH: d29b75bfdbbdd936b9d1f8cea14b449a68d537b4
+STATUS: ROOT RECONSTRUCTED; INDEPENDENT REVIEW PENDING
+SUMMARY: Actual bounded Doob jump adjoint gives a nonnegative local response without PRP, but its innovation energy vanishes on label probes; global transformed source-cost and dynamic-value obligations remain.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/geometry_audit_coherent_birth_path_entropy.md
 SOURCE_HASH: f6774ec95845342e901698d460c3b588b3ae33c1
 STATUS: SCOPED INDEPENDENT AUDIT
@@ -723,6 +863,13 @@ SUMMARY: Reconstructs stationary OU kernel tails, Fourier regularity, positive l
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/geometry_audit_power_weight_heat_edge.md
+SOURCE_HASH: da1b8ba58e1e9740d8ff32d843cbfadd75e77ef7
+STATUS: SCOPED INDEPENDENT AUDIT
+SUMMARY: Frozen-source reconstruction; exact reviewed hashes, corrections and remaining mathematical scope are stated in the audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/geometry_audit_same_law_clock_lift.md
 SOURCE_HASH: 606591da9443ec949a2cda094f52bd0d89ce3a41
 STATUS: SCOPED INDEPENDENT AUDIT
@@ -746,8 +893,8 @@ READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
 FILE: research/2026-10-30-second-window/geometry_bounded_compensator_likelihood_loss.md
 SOURCE_HASH: f78e47437432aafdfca3751d6c19458ee6a2ee05
-STATUS: AUTHOR DIAGNOSTIC; REVIEW PENDING
-SUMMARY: A finite-rate count model with pathwise bounded compensator and sharp exponential moments still loses O(alpha) cost under a fixed unbounded likelihood; not a kinetic counterexample.
+STATUS: CHECKED SCOPED DIAGNOSTIC
+SUMMARY: A bounded-compensator count law loses sharp cost under an unbounded likelihood despite all fixed moments; the later SMS signed-margin exception uses a stronger actual source inequality.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
@@ -762,6 +909,13 @@ FILE: research/2026-10-30-second-window/geometry_bounded_pressure_flux_and_killi
 SOURCE_HASH: a11d73b2e1dd69e97ed5957f9727dbfa43687866
 STATUS: CHECKED DIAGNOSTIC
 SUMMARY: Bounded support pays third pressure flux, but actual hard killing produces unbounded positive determinant-entropy reaction; zero-heat trace remains unpaid.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/geometry_bounded_source_scalar_potential_limits.md
+SOURCE_HASH: 88ed8efe6fc0a9d35978265b42747d27fce3e93c
+STATUS: CHECKED SCALAR POTENTIAL THEOREM
+SUMMARY: Uniform bounded-source phase continuity and square jump energy coexist with a critical absolute small-mark tail and possibly vanishing scalar Gram.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
@@ -781,8 +935,8 @@ READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
 FILE: research/2026-10-30-second-window/geometry_common_baseline_finite_probe_obstruction.md
 SOURCE_HASH: c82d402552d64d6f30843571d0256bb28edae37f
-STATUS: AUTHOR DIAGNOSTIC; REVIEW PENDING
-SUMMARY: One Borel occupation payoff separates a readable baseline from the scalar law, while a static full-support construction admits bounded reweightings for every fixed finite continuous family; no kinetic counterexample.
+STATUS: CHECKED SCOPED DIAGNOSTIC
+SUMMARY: One Borel occupation separator distinguishes the readable baseline from scalar identities; fixed finite continuous moment matching by bounded densities is compatible with a static singular full-support example.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
@@ -821,6 +975,13 @@ SUMMARY: Summable fixed-corrector mixture yields one original-field classifier a
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/geometry_entropy_budget_source_separator.md
+SOURCE_HASH: d0575f35bc9fef3e9cda27090731bcdd3b743b9d
+STATUS: CHECKED QUANTITATIVE SEPARATOR
+SUMMARY: One smooth bounded source separates each fixed entropy budget; entropy, Lp and barrier lower bounds quantify scalarization costs. A transport-invariant phase cutoff repairs FPS applicability.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/geometry_exact_source_bregman_cancellation.md
 SOURCE_HASH: 22ea8d71e2322a52cef924bef8dbe573bc41dc8e
 STATUS: CHECKED EXACT SOURCE IDENTITY
@@ -846,6 +1007,13 @@ FILE: research/2026-10-30-second-window/geometry_fixed_source_log_cancellation_o
 SOURCE_HASH: f594efa373bed1d52b6efa244a166b6ae9cda196
 STATUS: CHECKED DIAGNOSTIC
 SUMMARY: Actual phase-singular fixed-source law forces divergent separate conditional-source production; the full conditional subtraction remains possible and the target is not refuted.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/geometry_full_mark_entropy_variations.md
+SOURCE_HASH: f5d966a39e2d809928ad79313ae4b131972dcac1
+STATUS: CHECKED ACTUAL FULL-MARK VARIATIONS
+SUMMARY: Uniform two-sided likelihood moments, equivalence of joint limits, scalar-target inverse-tilt uniqueness and own-annulus approximation; baseline first variation includes an uncontrolled covariance. SMS adds a special sharp-cost result.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
@@ -961,6 +1129,20 @@ SUMMARY: Free-flow Cantor law shows moving-feature rank entropy can miss raw bas
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/geometry_signed_margin_homotopy_barrier.md
+SOURCE_HASH: 81ddf06a497b916fb65ad1aba6d8682d4cc82a0c
+STATUS: CHECKED HOMOTOPY LIMITATION
+SUMMARY: Exact affine margin threshold and cumulative source debit; a uniform sign-preserving class has one compact smooth scalar separator. Count-model asymptotics are diagnostic only.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/geometry_signed_margin_stable_variations.md
+SOURCE_HASH: bc5713196e97145546f387f541887e7640dc1dc9
+STATUS: CHECKED SHARP SOURCE STABILITY
+SUMMARY: Small full-mark changes preserve the actual tagged decreasing source and directly retain uniform sharp curvature/source budgets; the exhausted-margin endpoint retains only source/receiver control.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/geometry_singular_crossing_and_kinetic_potential.md
 SOURCE_HASH: fb7b10b9ba034c68b0077a6f7dfb56fe4be86224
 STATUS: AUTHOR DERIVATION; AUDIT PENDING
@@ -986,6 +1168,13 @@ FILE: research/2026-10-30-second-window/geometry_terminal_kinetic_corrector_comp
 SOURCE_HASH: 07c3dd967f8644014e6fb3bf7ca3d0e2b3b07fc8
 STATUS: CHECKED REPAIRED AUXILIARY COMPARISON
 SUMMARY: Synchronized finite-annulus changes preserve a selected baseline past; transported terminal correctors have uniform integrated forcing and paid ballistic comparison at baseline-good times.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/geometry_universal_label_and_fixed_cost_approximation.md
+SOURCE_HASH: 3c7608d74fe4519acbce8d435d434019845a9ae0
+STATUS: CHECKED UNIVERSAL CLASSIFIER THEOREM
+SUMMARY: One classifier is extracted before choosing laws and works for every fixed finite cost class; smooth approximants are uniform within each fixed class, with no growing-cost closure.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
@@ -1136,6 +1325,13 @@ SUMMARY: Independent exact averaged-source/cohort reconstruction and raw entropy
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/root_base_conditional_increment_entropy.md
+SOURCE_HASH: f92d8b20a945a33c87ddd6bd81293af7c472a5c7
+STATUS: CHECKED CONDITIONAL HISTORY REFINEMENT
+SUMMARY: Fiberwise increment estimate subtracts observed base information exactly; that base entropy is constant on current bridges but varies on the physical range.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/root_classical_cylinder_corrector_repair.md
 SOURCE_HASH: 95bd907397a82270b93e66aa7fa0bdcbdca8e842
 STATUS: CHECKED INPUT REPAIR
@@ -1185,10 +1381,31 @@ SUMMARY: A positive supermartingale ending at zero with cap K has total jump/con
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
+FILE: research/2026-10-30-second-window/root_future_birth_power_bracket.md
+SOURCE_HASH: 06cfed72d3036acd393c32e8182fd39ae53b57c5
+STATUS: CHECKED LOCAL POWER LEMMA
+SUMMARY: Localized convex power bracket at most (p-1)K^p yields actual endpoint-posterior and mixed relative-power future-remainder energy O(K^p), for 1<p<=2.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
 FILE: research/2026-10-30-second-window/root_hyperplane_source_entropy_cancellation.md
 SOURCE_HASH: 3896414784e8c34896280245eb0d92da136c408c
 STATUS: CHECKED
 SUMMARY: Hyperplane source ratio cancels the velocity-scale logarithm; uniform full positive birth entropy and a fixed-age base-observation passage, without a joint-scale rate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/root_power_terminal_weight_and_heat_edge.md
+SOURCE_HASH: fbac7a6c27e3a478f68f6c9c919aef054df0da42
+STATUS: CHECKED EXACT POWER ENDPOINT
+SUMMARY: Uniform power terminal-weight conversion costs O(lag h^(-p)); terminal-time integration leaves the actual nonnegative future Gaussian observation loss divided by strip width.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
+READ_NEXT: Statement, proof, scope and final remaining-obligation section.
+
+FILE: research/2026-10-30-second-window/root_primary_scope_recheck.md
+SOURCE_HASH: 93436245f0ff89589eb25ec921c29760144b9649
+STATUS: CHECKED PRIMARY SOURCE SCOPE
+SUMMARY: Official current local-Brownian papers checked against the unrestricted nonlocal target; no claim of an exhaustive literature search or a source closing the missing hypotheses.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
@@ -1228,7 +1445,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted s
 READ_NEXT: Statement, proof, scope and final remaining-obligation section.
 
 FILE: research/2026-10-30-second-window/update_index.py
-SOURCE_HASH: de5865145a207bab4b21a852caef9533fb023ea8
+SOURCE_HASH: 62dbc4be99ea0fc38759b8b7cb6ce8eb91725c4b
 STATUS: EXECUTED UTILITY
 SUMMARY: Generates exact Git-blob hashes for this run's research artifacts and refreshes current summary navigation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and audit govern; unrestricted spatial communication and same-law scalar-forward closure remain open.

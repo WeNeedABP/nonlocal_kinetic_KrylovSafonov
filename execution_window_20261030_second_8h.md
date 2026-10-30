@@ -51,6 +51,12 @@ The explicit eight-hour authorization governs over the inherited four-hour wordi
 
 ## Persistence rules
 
+- 21:15:50 UTC: seventh milestone verified on main at
+  b4ee57e89d03b8385ec2c477a8141b3fe2867f71, complete tree
+  d81e1f3b8dec22c35436ba532201c9f627e8a551. All 182 frozen files and
+  3450 tree entries checked; 47 task-owned blobs changed and 3244
+  unrelated non-tree entries preserved. Elapsed 6:43:10; research active.
+
 Root owns shared checkpoint/README/SUMMARY and publication. New mathematical work is under research/2026-10-30-second-window/. Previous checkpoint and overview are preserved there. Complete-base-tree commits followed by expected-head non-force main updates preserve unmaterialized upstream entries. A publication receipt will distinguish prepared, committed and upstream-verified states.
 
 No active-work duration is inferred from wall-clock elapsed time. No background continuation is claimed after a response ends. This execution remains active.
