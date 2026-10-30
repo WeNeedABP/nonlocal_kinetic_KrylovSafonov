@@ -59,4 +59,39 @@ The explicit eight-hour authorization governs over the inherited four-hour wordi
 
 Root owns shared checkpoint/README/SUMMARY and publication. New mathematical work is under research/2026-10-30-second-window/. Previous checkpoint and overview are preserved there. Complete-base-tree commits followed by expected-head non-force main updates preserve unmaterialized upstream entries. A publication receipt will distinguish prepared, committed and upstream-verified states.
 
-No active-work duration is inferred from wall-clock elapsed time. No background continuation is claimed after a response ends. This execution remains active.
+No active-work duration is inferred from wall-clock elapsed time. No background continuation is claimed after a response ends. The mathematical execution is now closed at the recorded fixed-deadline boundary.
+
+## Eighth publication receipt — 2026-10-30 22:12:47 UTC
+
+Verified upstream main: `a1994e584d914cab44398a8e363c35d75416fedd`.
+Complete tree: `9ef374c68cb432da97e97ca9e2a162c73b096eb1`.
+All 213 frozen snapshot files and 3481 complete-tree entries
+were checked; 38 task-owned blobs changed and
+3244 unrelated non-tree entries were preserved.
+The exact target block was unchanged. Expected-head non-force update
+succeeded. Research continues to the fixed 22:32:40 UTC deadline.
+
+## Actual execution boundary — 2026-10-30 22:32:44 UTC
+
+WINDOW_STATUS: CLOSED. The fixed authorized deadline was
+2026-10-30 22:32:40 UTC, starting from the observed 14:32:40 UTC.
+The first final boundary observation is 2026-10-30 22:32:44 UTC; measured elapsed
+wall time is 28804 seconds (8:00:04).
+BOUNDARY_REASON: the newly authorized eight-hour research window
+reached its fixed deadline. No complete target solution was obtained.
+No further mathematical investigation is continuing after this boundary;
+only final file preservation and verified upstream publication follow.
+This is not an access block, a permission request, or a claim of
+background continuation.
+
+All final proof/audit versions and the exact next obligations are saved
+in research/2026-10-30-second-window/. The exact authoritative target
+is unchanged. README.md is the concise overview; SOURCE_INDEX.md and
+manifest.json record the final source versions.
+
+The most recent already verified upstream milestone before this final
+snapshot is a1994e584d914cab44398a8e363c35d75416fedd on main. The final
+snapshot includes this boundary record and is published immediately
+afterward by an expected-head non-force update; its verified commit
+and completion clock are reported in the final session response.
+No unrelated remote entries are authorized to change.

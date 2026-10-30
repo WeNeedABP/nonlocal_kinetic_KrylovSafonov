@@ -1,6 +1,6 @@
 # Research checkpoint — second 30 October 2026 window
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new authorized eight-hour research window ACTIVE. No complete unrestricted proof or admissible counterexample.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new authorized eight-hour research window CLOSED at its fixed deadline. No complete unrestricted proof or admissible counterexample.
 
 ## Repository and fixed execution window
 
@@ -8,7 +8,7 @@ REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov; remote branch main; GIT_
 
 EXECUTION: AUTO. New PROJECT_WINDOW_BUDGET 8 hours, including orientation. OBSERVED START 2026-10-30T14:32:40Z; FIXED DEADLINE 2026-10-30T22:32:40Z (Etc/UTC). Keep this deadline fixed across resumptions of this run. The explicit eight-hour authorization supersedes legacy four-hour wording and all earlier expired windows.
 
-CURRENT_RESUME_POINTER: See the Eighth mathematical milestone below. RAC now proves an actual signed strip bound using a fixed current-velocity rational observation; RDG gives the matching physical gate with the non-A clock retained as a label. The exact remaining clock obligation is the uniform finite-strip-to-diagonal conversion. ULC/SMS sharpen the variational route but FPS still has family-dependent cost. The fixed 22:32:40 UTC deadline remains active.
+CURRENT_RESUME_POINTER: Read the Final mathematical state below and research/2026-10-30-second-window/root_final_continuation_obligations.md. RAC/RDG now share one labeled actual-law current gate. ZTD proves zero-temperature diagonal conversion has critical coefficient one; FAD shows the missing strict gain must use lower small-jump activity. Corrected ABV requires inward row-box admissibility and still lacks scalar coercivity. Final execution timing is recorded at the boundary below.
 
 ## Exact authoritative target
 
@@ -741,3 +741,165 @@ The alternative is a broader sign-changing-source scalar-coercivity
 argument with one fixed readable cost class. Do not restart expired
 windows, differentiate the continuous ancient profile as if classical,
 or infer a complete result from these auxiliary lemmas.
+
+## Eighth publication receipt — 2026-10-30 22:12:47 UTC
+
+Verified upstream main: `a1994e584d914cab44398a8e363c35d75416fedd`.
+Complete tree: `9ef374c68cb432da97e97ca9e2a162c73b096eb1`.
+All 213 frozen snapshot files and 3481 complete-tree entries
+were checked; 38 task-owned blobs changed and
+3244 unrelated non-tree entries were preserved.
+The exact target block was unchanged. Expected-head non-force update
+succeeded. Research continues to the fixed 22:32:40 UTC deadline.
+
+## Final mathematical state — prepared at 2026-10-30 22:28:37 UTC
+
+This section supersedes the active mathematical next steps in earlier
+milestones. The exact target remains UNRESOLVED. There is no complete
+unrestricted proof and no counterexample satisfying the fixed structural
+hypotheses. The fixed window has not been reset. Final timing is recorded
+in the execution-boundary block below when the clock reaches the deadline.
+
+### The preferred actual-law gate is now exact
+
+RAC, `clock_rational_observation_signed_strip.md`, final source
+`af0e63b144fd3dbab6fdbc0ac947523c93015d51`, proves an actual signed
+strip bound using a FIXED rational observation in CURRENT velocity.
+Its bounded log score pays both signs of the finite A term and removes
+the incoming-history leverage loss. The strongest summed non-A bridge
+variation bound is C_R[epsilon+K sqrt(epsilon)],
+K=a_max(1-exp(-epsilon/h)). FPB at p=2 makes the additional future
+current divided by strip width O(sqrt(epsilon)/h), vanishing at fixed
+h uniformly in base blur. This improves the earlier valid logarithmic
+energy bound without changing a terminal entropy coefficient.
+
+RDG, `clock_rational_discounted_log_gate.md`, final source
+`6fefb9c7a7ffa56877e9e6583cae62a15ab2f27f`, is now independently
+audited, including its extended-space physical gate. Keep the complete
+non-A clock as a visible static label throughout. Physical old/recent
+weights are unchanged at each non-A jump, whose exact observed entropy
+change is bounded by C_R q N. Its total expected variation is finite.
+The actual A source/death equation and the source's base carrier are
+retained. The source domination and averaged escape give the ordered
+gate D_ext(h,0)<=h P_ext(h,*)+o(1), while convexity and the unconditioned
+singular-source argument give D_ext(h,0)->infinity. Thus
+h P_ext(h,*)->infinity. A C_R/h signed upper bound for the SAME labeled
+physical current would close this route. Nonlinear clock-mixture
+currents are never identified.
+
+ZTD, `clock_zero_temperature_diagonal_balance.md`, final source
+`394bc06400f4281238080fa26705c73e44069b5f`, calculates the tempting
+zero-temperature shortcut completely. With no future Gaussian noise,
+the observation stays fixed and no Gaussian heat loss occurs. However
+the terminal derivative contributes -p H_p/h; after converting the
+endpoint and canceling the exact incoming/receiving source pairs, the
+attempted upper current estimate contains +p H_p/h. Multiplication by
+h/p returns coefficient ONE on the discounted entropy. The logarithmic
+and general convex-perspective identities have the same structure.
+The quadratic FPB trace refinement justifies the extra-current passage;
+it does not turn that coefficient into a strict contraction.
+
+PWH's terminal-weight conversion is independently checked and remains
+useful: its error is O((t-s)h^(-p)) uniformly in base blur. At positive
+future temperature the extra actual Gaussian observation loss has the
+expensive positive sign. At zero temperature ZTD exposes the critical
+discounted coefficient instead. Neither setting closes the target.
+
+### The missing lower-activity input has an actual diagnostic
+
+FAD, `clock_finite_activity_contraction_diagnostic.md`, final source
+`fd2db7c3d348d532e9f8024ff275f9184d8312c1`, uses a Gaussian
+compound-Poisson kinetic process from (X,V)=(0,0). It has positive
+old/source mass on E={x=0}, but exactly zero recent spacetime occupation
+of E. On x in [h,4h], recent mass is bounded below while old mass is
+O(h log(T/h)); relative entropy is at least
+c log(1/[h(1+log(T/h))])-C.
+
+More strongly, at EVERY fixed h the source logarithm tends to minus
+infinity as spatial blur vanishes. Capped entropies and two-sided
+rational collision/source bounds keep every other exact physical
+balance term bounded, so the physical current tends to plus infinity.
+The fixed-terminal strip remains uniformly bounded. Thus RAC25 itself
+fails in this finite-activity class, despite all the listed
+upper-activity/score/finite-channel estimates. The example FAILS the
+target's stable small-jump LOWER bound and is not a target refutation.
+Its final strengthened scope has an independent audit.
+
+### Variational state and final admissibility repair
+
+The previously audited ULC/FPS/SMS/SMH/ENS/BSP/FME results remain.
+One classifier works across all fixed finite sharp-cost classes, each
+fixed finite scalar-probe family can be solved at family-dependent
+cost, and small signed-margin perturbations retain uniform sharp cost.
+No countable scalar closure follows.
+
+Corrected ABV, `geometry_actual_bounded_adjoint_and_value_gap.md`,
+final source `b352fa5b08e717b922fbfe46e956b9b40ce78150`, is now
+independently audited. Its actual bounded Doob jump adjoint does not
+require a martingale representation theorem. A full two-sided row
+variation at a fixed-box minimizer requires a proved INTERIOR margin.
+At row endpoints the admissible direction is an explicit inward
+one-sided projection; its response is the projected nonnegative energy,
+which may vanish. Enlarging the row interval after selecting a
+minimizer is not an admissibility or optimality argument.
+
+For label probes the actual innovation variance is at most L a_j,
+where a_j->0. The exact response bound
+|Gamma_j/2+E[B_j H_j]|<=sqrt(L a_j Gamma_j/l) shows that the
+law-response covariance can cancel the nominal scalar Gram. The
+transformed source-cost derivative at a general GCV minimizer remains
+unpaid. Restricting to one uniform sign-preserving class instead
+triggers SMH's fixed compact separating probe.
+
+### Exact remaining obligations and next action
+
+Primary: on the SAME labeled actual law, prove a strict signed
+contraction using an essential small-mark LOWER ellipticity gain,
+or prove RAC25's spatially uniform finite-strip-to-diagonal comparison
+strong enough for RDG's C_R/h physical-current bound. At power level
+a sufficient strict improvement has the form
+(h/p) P_R,p <= kappa H_p+C with kappa<1, with the matching actual
+sources, endpoint terms and limit order retained. ZTD proves that
+mere terminal differentiation yields kappa=1. FAD demonstrates why
+the newly paid upper-activity estimates alone cannot improve it.
+
+Alternative: construct scalar coercivity for growing probe families
+while keeping one fixed readable cost class, with a genuinely paid
+sign-changing actual source. Any dynamic-value route must prove
+measurable continuation/pasting, account for accumulated K and TV(S)
+and their square-cost cross terms, and control the normalized value
+or cost gradient. A bounded adjoint of the payoff alone is insufficient.
+
+Read `research/2026-10-30-second-window/root_final_continuation_obligations.md`
+first, then RDG6, RAC3--6, ZTD, and the precise audits in SOURCE_INDEX.
+For the alternative route read ULC, FPS, SMS, SMH, ENS and corrected ABV.
+
+The ancient sharp profile remains only continuous; its actual
+martingale can have a continuous part and its limiting source can
+have a singular continuous component. The earlier repaired PCR/TRC
+interfaces remain mandatory. The exact launch target is unchanged.
+
+## Actual execution boundary — 2026-10-30 22:32:44 UTC
+
+WINDOW_STATUS: CLOSED. The fixed authorized deadline was
+2026-10-30 22:32:40 UTC, starting from the observed 14:32:40 UTC.
+The first final boundary observation is 2026-10-30 22:32:44 UTC; measured elapsed
+wall time is 28804 seconds (8:00:04).
+BOUNDARY_REASON: the newly authorized eight-hour research window
+reached its fixed deadline. No complete target solution was obtained.
+No further mathematical investigation is continuing after this boundary;
+only final file preservation and verified upstream publication follow.
+This is not an access block, a permission request, or a claim of
+background continuation.
+
+All final proof/audit versions and the exact next obligations are saved
+in research/2026-10-30-second-window/. The exact authoritative target
+is unchanged. README.md is the concise overview; SOURCE_INDEX.md and
+manifest.json record the final source versions.
+
+The most recent already verified upstream milestone before this final
+snapshot is a1994e584d914cab44398a8e363c35d75416fedd on main. The final
+snapshot includes this boundary record and is published immediately
+afterward by an expected-head non-force update; its verified commit
+and completion clock are reported in the final session response.
+No unrelated remote entries are authorized to change.

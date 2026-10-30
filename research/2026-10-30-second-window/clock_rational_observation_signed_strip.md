@@ -234,6 +234,26 @@ for theta in a fixed bounded interval. This uses the upper q cutoff
 of DBP and leaves the original physical endpoint law unchanged under
 that already specified absolutely continuous reduction.
 
+There is a sharper small-strip version. FPB at exponent TWO uses the
+whole population as its reference and gives
+
+    sum_bridges integral |J|^2/(q m)<=C K^2.
+
+Since mass(m)=M<=2, Cauchy--Schwarz now yields total current at most
+`C K sqrt(M S_strip)`. Consequently the valid bound RAC19 can be
+supplemented by
+
+    E sum_bridges integral_0^1 |H'(u)|du
+       <=C_R[epsilon+K sqrt(epsilon)].                 (RAC19a)
+
+In particular the additional future-remainder logarithmic current,
+divided by the strip width, is at most C_R sqrt(epsilon)/h when
+epsilon<=h. It tends to zero at fixed h uniformly in the spatial
+observation width. The O(K) logarithmic energy alone would not give
+this vanishing. This refinement justifies the sharper diagonal passage
+used in ZTD; it does not improve the critical discounted-entropy
+coefficient in that identity.
+
 ## RAC5. The added physical transport current is exact and must remain
 
 Use CBT5's Gaussian covariance characteristic with terminal Gaussian

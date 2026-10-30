@@ -1,15 +1,15 @@
-# Active second continuation — 30 October 2026
+# Completed second continuation — 30 October 2026
 
-NEW fixed eight-hour window: **2026-10-30T14:32:40Z to 22:32:40Z**. The unrestricted target remains **UNRESOLVED**. Read [checkpoint.md](checkpoint.md), [current source/result index](research/2026-10-30-second-window/SOURCE_INDEX.md), and the [execution record](execution_window_20261030_second_8h.md). The current results include an exact same-law infinite-activity Gaussian-tilt clock, actual replica and operational-bridge nonconcentration estimates, fixed transverse-source entropy and power damping, and precisely audited covariance/relative-edge interfaces. WPP states the unblurred transport gate; an all-parameter Markov zero-remainder Stein dilation bridge, endpoint information/weighted-flux bounds, full-power reference rectangles, positive matrix/Bessel potentials, and a logarithmic discounted-current criterion are now available. Actual terminal Doob currents share one entropy budget. Corrected continuous-profile variational classes support exact scalar residual zero for each fixed finite smooth tagged family at family-dependent sharp cost. One universal classifier now covers every fixed cost class; signed source margins support uniform small full-mark variations. Reduced-clock future-birth brackets and a current-velocity rational observation pay an actual signed strip bound, with a matching labeled physical current gate. The uniform strip-to-diagonal conversion and countable scalar closure remain open. The unrestricted spatial production and raw-label communication remain open.
+Completed fixed eight-hour window: **2026-10-30T14:32:40Z to 22:32:40Z**. The unrestricted target remains **UNRESOLVED**. Read [checkpoint.md](checkpoint.md), [current source/result index](research/2026-10-30-second-window/SOURCE_INDEX.md), and the [execution record](execution_window_20261030_second_8h.md). The current results include an exact same-law infinite-activity Gaussian-tilt clock, actual replica and operational-bridge nonconcentration estimates, fixed transverse-source entropy and power damping, and precisely audited covariance/relative-edge interfaces. WPP states the unblurred transport gate; an all-parameter Markov zero-remainder Stein dilation bridge, endpoint information/weighted-flux bounds, full-power reference rectangles, positive matrix/Bessel potentials, and a logarithmic discounted-current criterion are now available. Actual terminal Doob currents share one entropy budget. Corrected continuous-profile variational classes support exact scalar residual zero for each fixed finite smooth tagged family at family-dependent sharp cost. One universal classifier now covers every fixed cost class; signed source margins support uniform small full-mark variations. Reduced-clock future-birth brackets and a current-velocity rational observation pay an actual signed strip bound, with a matching labeled physical current gate. The exact zero-temperature diagonal returns the discounted entropy with coefficient one. A strict contraction using lower small-jump ellipticity, the uniform strip-to-diagonal conversion, and countable scalar closure remain open. The unrestricted spatial production and raw-label communication remain open.
 
 FILE: README.md
-SOURCE_HASH: c252ddfa4baad8db607a5d402722f4608be7cd32
+SOURCE_HASH: 3b18d7233e0ed5c95bee20f1dcc49fcfbd82cd8c
 SUMMARY: Current authoritative procedure, target/checkpoint, execution record or source navigation; exact linked proofs retain their scopes.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actual spatial communication remain open.
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.
 
 FILE: checkpoint.md
-SOURCE_HASH: dee525f663662235f8cb78f52436b155afb2f79f
+SOURCE_HASH: 4be5b02ea658147dd4a18daca357413b9f7eeaee
 SUMMARY: Current authoritative procedure, target/checkpoint, execution record or source navigation; exact linked proofs retain their scopes.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actual spatial communication remain open.
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.
@@ -21,13 +21,13 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actu
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.
 
 FILE: execution_window_20261030_second_8h.md
-SOURCE_HASH: 2f1c19be800434edc0989145e4d0c6635e14e5ee
+SOURCE_HASH: 7b66aea0012dd46edccd5e51073ecca27ed6a613
 SUMMARY: Current authoritative procedure, target/checkpoint, execution record or source navigation; exact linked proofs retain their scopes.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actual spatial communication remain open.
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.
 
 FILE: research/2026-10-30-second-window/SOURCE_INDEX.md
-SOURCE_HASH: 2d53f5bf157eb4855433d8d0d5f801de957fe279
+SOURCE_HASH: 9753e831a18fd16127cba322c43530ad534830a7
 SUMMARY: Current authoritative procedure, target/checkpoint, execution record or source navigation; exact linked proofs retain their scopes.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actual spatial communication remain open.
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.

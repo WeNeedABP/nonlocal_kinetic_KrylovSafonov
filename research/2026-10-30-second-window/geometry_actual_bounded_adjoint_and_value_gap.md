@@ -84,18 +84,45 @@ amplitude allowance, these laws retain full sharp cost by SMS, uniformly
 in the payoff's complexity. If P is an arbitrary GCV approximate
 minimizer, this SMS conclusion is NOT available: low total source
 variation does not imply a decreasing tagged source or dA>=c dK.
+Moreover, the full two-sided variation ABV4 may leave that minimizer's
+FIXED row interval when q is on its boundary. The following section
+keeps that constraint explicitly.
 
 ## ABV3. Local adjoint variations within the general enriched class
 
+First preserve GCV's fixed row interval [l,L]. If the reference row has
+a verified uniform interior margin, the full f_R direction is admissible
+for both sufficiently small signs of epsilon. Without that extra premise,
+fix epsilon_0>0 and use the predictable even factor
+
+    a(t,w)=min(1,(L-q)/(epsilon_0 f_R)),       f_R>0,
+    a(t,w)=min(1,(q-l)/(epsilon_0 |f_R|)),     f_R<0,
+    a(t,w)=0,                               f_R=0,
+    h=a f_R.                                         (ABV5a)
+
+Then 0<=a<=1 and q+epsilon h remains in [l,L] for
+0<=epsilon<=epsilon_0. Its one-sided payoff derivative is
+
+    d/d epsilon E_(Q_epsilon)F |_(epsilon=0+)
+                         =E integral a f_R^2 nu dt>=0. (ABV5b)
+
+An outward direction is removed at a row boundary. Thus this projected
+energy can vanish even when the unprojected ABV5 energy is positive.
+Enlarging the row interval AFTER selecting a global minimizer would
+not preserve its minimizing property and is not used here. In what
+follows let h mean either the fully admissible interior direction or
+the inward direction ABV5a. Its score bracket is still at most R.
+
 For a general finite-cost GCV law, an unbounded likelihood can make the
 new expected cost infinite, even though its density has finite moments.
-There is nevertheless an explicit bounded-likelihood version of ABV4.
+There is nevertheless an explicit bounded-likelihood version of this
+admissible row change q+epsilon h.
 Stop its likelihood when it first exits [B_0^(-1),B_0], for one fixed
 B_0>1, reverting to q afterwards. Its density is bounded above and
 below by fixed multiples of B_0 because the one-jump ratio is bounded.
 The actual field source changes by
 
-    S_new=S+(epsilon/2)integral f_R
+    S_new=S+(epsilon/2)integral h
                        1_(before likelihood stop) D_w U_alpha nu dt.
 
 The raw K budget makes this full-mark covariation absolutely finite.
@@ -105,17 +132,19 @@ the reference O(alpha) cost; the source/range L2 argument promotes the
 new field martingale. This is the full-mark version of GCV's concrete
 bounded finite-annulus stability, justified by the same covariation.
 
-The derivative ABV5 survives this extra likelihood stopping. As
+The full interior derivative ABV5, or the one-sided projected derivative
+ABV5b, survives this extra likelihood stopping. As
 epsilon tends to zero, the likelihood converges to one in L2 and
 uniformly in probability by Doob's inequality. Its fixed-barrier exit
 probability therefore tends to zero. The difference between stopped
 and unstopped score martingales has squared expectation at most R
 times that exit probability, since their remaining bracket is at most
 R pathwise. The density expansion, or the stopped stochastic integral
-equation, then gives the same L2 score limit H_(tau_R).
+equation, then gives the same L2 score limit integral h/q (N-q nu dt).
 
 Thus these are actual admissible local competitors at a chosen global
-approximate minimizer. This by itself gives no stationarity of the
+approximate minimizer, with the stated interior or inward-direction
+restriction. This by itself gives no stationarity of the
 payoff alone: the objective also changes its curvature/source COST.
 That cost is a different path functional, including the transformed
 source S_new, and its derivative cannot simply be dropped.
@@ -161,6 +190,26 @@ finite-change obstruction: producing a scalar identity must increase
 the mismatch expectation from a_j to at least kappa, which requires
 diverging entropy or density bounds along this sequence.
 
+There is also a direct quantitative reading of FME13's covariance.
+Let phi_j^I be the scalar source potential, f_j^sc=D_w phi_j^I, and
+
+    Gamma_j=E_P integral |f_j^sc|^2 nu dt,
+    H_j^sc=integral (f_j^sc/q)(N-q nu dt),
+    B_j^sc=(1/2)integral(q-m)f_j^sc nu dt.
+
+FME12--13 and ABV6 give
+
+    |Gamma_j/2+E_P(B_j^sc H_j^sc)|
+       =|E_P[(F_j-E[F_j|F_0])H_j^sc]|
+       <=sqrt(L_eta a_j Gamma_j/l).                  (ABV9)
+
+BSP bounds Gamma_j uniformly. Hence the total scalar-potential
+response tends to zero, and its old-drift covariance equals
+-Gamma_j/2 plus an error tending to zero. If the baseline Gamma_j
+does not itself vanish, that covariance cancels the apparent positive
+Gram term asymptotically. This is actual cancellation under the
+readable law, not merely an uncontrolled sign in a formal derivative.
+
 When GCV bounded-payoff minimizers range over one fixed cost class,
 ULC supplies matching approximants with a_j tending to zero uniformly
 over their LIMIT laws. The same conclusion applies to every such
@@ -195,7 +244,9 @@ a process one must establish, on the enriched canonical family:
 4. An actual identity or coercivity argument converting the resulting
    optimality conditions into scalar residual zero. Local optimality
    of cost+alpha E F does not imply stationarity of E F, and even
-   ABV5's positive payoff direction can degenerate by ABV7.
+   ABV5's positive payoff direction can degenerate by ABV7. Fixed row
+   boundaries also restrict it to ABV5b unless an interior margin is
+   separately established.
 
 These are the precise missing interfaces; no dynamic programming or
 adjoint cancellation theorem is claimed. SMS cannot be invoked at a

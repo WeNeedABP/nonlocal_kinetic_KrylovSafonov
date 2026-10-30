@@ -5,6 +5,9 @@
   "observed_start": "2026-10-30T14:32:40Z",
   "fixed_deadline": "2026-10-30T22:32:40Z",
   "target_status": "UNRESOLVED",
+  "window_status": "CLOSED",
+  "observed_boundary": "2026-10-30 22:32:44 UTC",
+  "elapsed_wall_seconds_at_boundary": 28804,
   "entries": [
     {
       "path": "research/2026-10-30-second-window/age_audit_compact_source_entropy.md",
@@ -161,6 +164,13 @@
       "summary": "Smooth reversible OU approximation, one joint parameter limit and weighted actual endpoint disintegration realize the zero-remainder dilation bridge while preserving the complete existing physical law."
     },
     {
+      "path": "research/2026-10-30-second-window/bridge_audit_actual_bounded_adjoint.md",
+      "sha": "af0542b73179936bca3c1299dedad9615686243b",
+      "bytes": 7229,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Exact final source version, independent reconstruction, repairs and remaining scope are recorded in this audit."
+    },
+    {
       "path": "research/2026-10-30-second-window/bridge_audit_base_conditional_increment.md",
       "sha": "8d9f4b756f186b41c61b49e4d719ebf0ef519c3f",
       "bytes": 4404,
@@ -211,8 +221,8 @@
     },
     {
       "path": "research/2026-10-30-second-window/bridge_audit_conditional_terminal_range.md",
-      "sha": "09cf2d8a4341b2d0587f3e39abb2f4c02748b37a",
-      "bytes": 7782,
+      "sha": "5014b12b55a38e182cedf5da24d942e368279167",
+      "bytes": 8708,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Exact source version, reconstructed argument, repairs and limits are stated in this audit; no unrestricted target conclusion is certified."
     },
@@ -273,6 +283,13 @@
       "summary": "Frozen mathematical reconstruction; exact reviewed source hashes, verdict and scope are in the file. No full-target conclusion inferred."
     },
     {
+      "path": "research/2026-10-30-second-window/bridge_audit_finite_activity_diagnostic.md",
+      "sha": "dd09c61b3655410a0d6141e16c10ed1b9ba1d3ed",
+      "bytes": 6736,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Exact final source version, independent reconstruction, repairs and remaining scope are recorded in this audit."
+    },
+    {
       "path": "research/2026-10-30-second-window/bridge_audit_finite_probe_scalarization.md",
       "sha": "8046848cfbdd874d667379daddd27be14e77b62d",
       "bytes": 11155,
@@ -329,6 +346,20 @@
       "summary": "Frozen mathematical reconstruction; exact reviewed source hashes, verdict and scope are in the file. No full-target conclusion inferred."
     },
     {
+      "path": "research/2026-10-30-second-window/bridge_audit_power_weight_heat_edge.md",
+      "sha": "5909b21a7b9475fa06f5e3c52652d0e2a53541b8",
+      "bytes": 3374,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Exact reviewed source hashes, reconstructed proofs, corrected scope and target quantifiers are recorded in the audit."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_rational_discounted_gate.md",
+      "sha": "d696207262faa283ede9f9218c6eb3fbc0a9d23c",
+      "bytes": 8283,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Exact reviewed source hashes, reconstructed proofs, corrected scope and target quantifiers are recorded in the audit."
+    },
+    {
       "path": "research/2026-10-30-second-window/bridge_audit_rational_fine_edge.md",
       "sha": "e61986caf43c58bc325d0ee2f60f26156ca9c132",
       "bytes": 5301,
@@ -337,8 +368,8 @@
     },
     {
       "path": "research/2026-10-30-second-window/bridge_audit_rational_signed_strip.md",
-      "sha": "4d9f2f46d5d353309b0933598983a7a8158a2344",
-      "bytes": 6528,
+      "sha": "cb064ca0b2c3ac789f596f553d1bfbc20b3ebd3b",
+      "bytes": 8352,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Frozen-source reconstruction; exact reviewed hashes, corrections and remaining mathematical scope are stated in the audit."
     },
@@ -369,6 +400,13 @@
       "bytes": 2666,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Frozen mathematical reconstruction; exact reviewed source hashes, verdict and scope are in the file. No full-target conclusion inferred."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_signed_margin_homotopy.md",
+      "sha": "41d5bb58c49592af6f80d587b1c19cd24d6eddf7",
+      "bytes": 3197,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source reconstruction; exact reviewed hashes, corrections and remaining mathematical scope are stated in the audit."
     },
     {
       "path": "research/2026-10-30-second-window/bridge_audit_signed_margin_variations.md",
@@ -446,6 +484,13 @@
       "bytes": 6671,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_zero_temperature_balance.md",
+      "sha": "1caa1902164db3a1a0cdfc358f5c590beb7a82fc",
+      "bytes": 6510,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Exact final source version, independent reconstruction, repairs and remaining scope are recorded in this audit."
     },
     {
       "path": "research/2026-10-30-second-window/bridge_centered_error_gaussian_gain.md",
@@ -553,6 +598,13 @@
       "summary": "Stein dilation gives an exact positive matrix velocity potential, uniformly comparable finite-variance observation and retained finite-rate complement; full Riesz version only if d+sigma>2."
     },
     {
+      "path": "research/2026-10-30-second-window/clock_finite_activity_contraction_diagnostic.md",
+      "sha": "fd2db7c3d348d532e9f8024ff275f9184d8312c1",
+      "bytes": 9256,
+      "status": "CHECKED ACTUAL AUXILIARY DIAGNOSTIC",
+      "summary": "Actual compound-Poisson Gaussian kinetic law has positive singular birth source and zero recent carrier occupation while rational-score/finite-clock bounds hold. Its exact physical current diverges at every fixed age while strips stay bounded. It FAILS stable lower comparability and is not a target counterexample."
+    },
+    {
       "path": "research/2026-10-30-second-window/clock_fixed_rational_velocity_fine_edge.md",
       "sha": "68053f7e51c2ddf12f3ea3b7725935711b2f5d1f",
       "bytes": 9987,
@@ -591,13 +643,13 @@
       "path": "research/2026-10-30-second-window/clock_rational_discounted_log_gate.md",
       "sha": "6fefb9c7a7ffa56877e9e6583cae62a15ab2f27f",
       "bytes": 13418,
-      "status": "ROOT RECONSTRUCTED; INDEPENDENT REVIEW PENDING",
-      "summary": "Matching rational logarithmic gate, also on extended space with the non-A clock kept visible. Actual non-A physical entropy jumps are summable; singular source forces h times labeled physical current to diverge."
+      "status": "CHECKED LABELED PHYSICAL GATE",
+      "summary": "Matching physical rational logarithmic gate with non-A clock retained as a static label: summable actual physical jumps, source/death cancellation and entropy divergence force h times labeled current to diverge."
     },
     {
       "path": "research/2026-10-30-second-window/clock_rational_observation_signed_strip.md",
-      "sha": "d57ec2afb1565f9ee9d658dbe3d909a8e5cb3d5a",
-      "bytes": 14721,
+      "sha": "af0e63b144fd3dbab6fdbc0ac947523c93015d51",
+      "bytes": 15569,
       "status": "CHECKED ACTUAL SIGNED STRIP",
       "summary": "Current-velocity rational score pays both A signs and all non-A bridge variation; history leverage disappears for this observation. Exact transport current and the remaining uniform physical-diagonal gate are explicit."
     },
@@ -677,6 +729,13 @@
       "bytes": 9930,
       "status": "CHECKED FROZEN-PRIOR DIAGNOSTIC",
       "summary": "Full operational Gram and finite weighted fine edge still permit a divergent coefficient rectangle on frozen priors; terminal velocity noise cancels in the terminal position coordinate."
+    },
+    {
+      "path": "research/2026-10-30-second-window/clock_zero_temperature_diagonal_balance.md",
+      "sha": "394bc06400f4281238080fa26705c73e44069b5f",
+      "bytes": 9855,
+      "status": "CHECKED EXACT DIAGONAL BALANCE",
+      "summary": "Exact source-pair cancellation returns discounted entropy with coefficient one. The quadratic future-current energy makes the fixed-parameter bridge trace vanish but provides no strict contraction."
     },
     {
       "path": "research/2026-10-30-second-window/flux_actual_finite_activity_joint_source_obstruction.md",
@@ -813,10 +872,10 @@
     },
     {
       "path": "research/2026-10-30-second-window/geometry_actual_bounded_adjoint_and_value_gap.md",
-      "sha": "d29b75bfdbbdd936b9d1f8cea14b449a68d537b4",
-      "bytes": 10202,
-      "status": "ROOT RECONSTRUCTED; INDEPENDENT REVIEW PENDING",
-      "summary": "Actual bounded Doob jump adjoint gives a nonnegative local response without PRP, but its innovation energy vanishes on label probes; global transformed source-cost and dynamic-value obligations remain."
+      "sha": "b352fa5b08e717b922fbfe46e956b9b40ce78150",
+      "bytes": 12588,
+      "status": "CHECKED REPAIRED ACTUAL ADJOINT",
+      "summary": "Actual bounded Doob jump adjoint has an admissible inward response in a fixed row box; full two-sided changes require interior slack. Label-probe innovation vanishes and can cancel the nominal scalar Gram; transformed cost derivative remains."
     },
     {
       "path": "research/2026-10-30-second-window/geometry_audit_coherent_birth_path_entropy.md",
@@ -831,6 +890,20 @@
       "bytes": 7107,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Frozen independent reconstruction of coherent Gaussian source, normalization, scale and sign identities; raw trace not certified."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_audit_exact_target_preservation.md",
+      "sha": "4a35f5f0ff6732ea0d494af206c138252a70fbbd",
+      "bytes": 2097,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Exact reviewed source hashes, reconstructed proofs, corrected scope and target quantifiers are recorded in the audit."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_audit_finite_activity_contraction.md",
+      "sha": "3a1e51b8fc6e6b2beddc62be516f451fb1fc9867",
+      "bytes": 4868,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Exact final source version, independent reconstruction, repairs and remaining scope are recorded in this audit."
     },
     {
       "path": "research/2026-10-30-second-window/geometry_audit_full_covariance_matrix_current.md",
@@ -873,6 +946,13 @@
       "bytes": 6005,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Frozen-source reconstruction; exact reviewed hashes, corrections and remaining mathematical scope are stated in the audit."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_audit_rational_physical_clock_gate.md",
+      "sha": "35fa5440378e748b82826f5e7b8f4aef22998819",
+      "bytes": 7199,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Exact reviewed source hashes, reconstructed proofs, corrected scope and target quantifiers are recorded in the audit."
     },
     {
       "path": "research/2026-10-30-second-window/geometry_audit_same_law_clock_lift.md",
@@ -1372,6 +1452,13 @@
       "summary": "Nonnormalized endpoint-weighted bridge current has exact variance and entropy energy, with physical scaling and base-channel rate retained before acceptance."
     },
     {
+      "path": "research/2026-10-30-second-window/root_final_continuation_obligations.md",
+      "sha": "778ce41ecb52a2ca9988d36985ec20a7823e2840",
+      "bytes": 10669,
+      "status": "CURRENT SYNTHESIS AND EXACT NEXT GATES",
+      "summary": "Target status, strongest scoped gains, labeled rational strip/physical gate, critical diagonal coefficient, variational limitations and next lower-ellipticity contraction obligation."
+    },
+    {
       "path": "research/2026-10-30-second-window/root_full_covariance_matrix_current.md",
       "sha": "b528db68bfa9fc4b2d5c25252184e31d733259ee",
       "bytes": 11103,
@@ -1450,8 +1537,8 @@
     },
     {
       "path": "research/2026-10-30-second-window/update_index.py",
-      "sha": "62dbc4be99ea0fc38759b8b7cb6ce8eb91725c4b",
-      "bytes": 52368,
+      "sha": "7c4c54797687330514992e0b5a2306e18210b930",
+      "bytes": 55379,
       "status": "EXECUTED UTILITY",
       "summary": "Generates exact Git-blob hashes for this run's research artifacts and refreshes current summary navigation."
     }

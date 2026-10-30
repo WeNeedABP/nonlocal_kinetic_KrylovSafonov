@@ -2,7 +2,7 @@
 
 Date: 2026-10-30. Auditor: `/root/bridge_intrinsic_energy`.
 Source: `clock_conditional_entropy_terminal_and_range.md`, frozen Git
-blob `c8170eb1a6944a9760cba0f836fee7d00c9962a8`.
+blob `7c0a187b61e8bcd516dc41c06e1bcdc12a3c2460`.
 The original reconstruction below audited predecessor
 `aafccc1ef63cb9a9e13dc6b734dba05f619fa4e5`; CBTA6 verifies the stronger
 cap estimate added in the current version.
@@ -164,3 +164,22 @@ bound, but is not the strongest terminal statement here. The same
 cap already bounds the full canonical phase entropy, so this refinement
 does not itself resolve the physical-range current, entropy-edge
 coefficient, or A sign. NO GAP FOUND at the revised source hash.
+
+## CBTA7. Full phase chronology avoids the optional base debit
+
+The final source adds a conclusion-only clarification to the previously
+audited `c8170eb1a6944a9760cba0f836fee7d00c9962a8`. Its pointwise cap
+also bounds the full canonical phase entropy, so one may telescope
+the full entropy directly as
+
+    sum non-A entropy changes
+      =H_phase(t)-H_phase(a)-integral P_A.
+
+There is then no separately introduced position-marginal range term.
+The P_X debit in the conditional-velocity representation is the exact
+cost of OPTIONAL subtraction of the position entropy, not an intrinsic
+unpaid terminal edge of the full phase representation. This correction
+is valid and supersedes any reading of earlier audit wording that made
+P_X unavoidable. It does not by itself bound the desired spatial current
+or justify uniform terminal diagonal conversion. The full phase cap
+and the conditional-velocity cap remain O(1+log(1/h)).

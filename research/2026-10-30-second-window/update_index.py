@@ -159,6 +159,28 @@ for name in [
 ]:
     summaries[name] = ("SCOPED INDEPENDENT AUDIT", "Frozen-source reconstruction; exact reviewed hashes, corrections and remaining mathematical scope are stated in the audit.")
 
+summaries.update({
+    "clock_rational_discounted_log_gate.md": ("CHECKED LABELED PHYSICAL GATE", "Matching physical rational logarithmic gate with non-A clock retained as a static label: summable actual physical jumps, source/death cancellation and entropy divergence force h times labeled current to diverge."),
+    "clock_zero_temperature_diagonal_balance.md": ("ROOT AND INDEPENDENTLY RECONSTRUCTED IDENTITY", "Zero future temperature removes Gaussian heat loss but exact incoming/receiving cancellation returns the original discounted entropy with coefficient one, for powers, logarithms and general convex perspectives."),
+    "clock_finite_activity_contraction_diagnostic.md": ("CHECKED ACTUAL AUXILIARY DIAGNOSTIC", "Actual compound-Poisson Gaussian kinetic law has positive singular birth source and zero recent carrier occupation while rational-score/finite-clock bounds hold. Its exact physical current diverges at every fixed age while strips stay bounded. It FAILS stable lower comparability and is not a target counterexample."),
+    "root_final_continuation_obligations.md": ("CURRENT SYNTHESIS AND EXACT NEXT GATES", "Target status, strongest scoped gains, labeled rational strip/physical gate, critical diagonal coefficient, variational limitations and next lower-ellipticity contraction obligation."),
+})
+for name in [
+    "bridge_audit_rational_discounted_gate.md", "bridge_audit_power_weight_heat_edge.md",
+    "geometry_audit_rational_physical_clock_gate.md", "geometry_audit_exact_target_preservation.md",
+]:
+    summaries[name] = ("SCOPED INDEPENDENT AUDIT", "Exact reviewed source hashes, reconstructed proofs, corrected scope and target quantifiers are recorded in the audit.")
+
+summaries.update({
+    "geometry_actual_bounded_adjoint_and_value_gap.md": ("CHECKED REPAIRED ACTUAL ADJOINT", "Actual bounded Doob jump adjoint has an admissible inward response in a fixed row box; full two-sided changes require interior slack. Label-probe innovation vanishes and can cancel the nominal scalar Gram; transformed cost derivative remains."),
+    "clock_zero_temperature_diagonal_balance.md": ("CHECKED EXACT DIAGONAL BALANCE", "Exact source-pair cancellation returns discounted entropy with coefficient one. The quadratic future-current energy makes the fixed-parameter bridge trace vanish but provides no strict contraction."),
+})
+for name in [
+    "bridge_audit_actual_bounded_adjoint.md", "bridge_audit_zero_temperature_balance.md",
+    "bridge_audit_finite_activity_diagnostic.md", "geometry_audit_finite_activity_contraction.md",
+]:
+    summaries[name] = ("SCOPED INDEPENDENT AUDIT", "Exact final source version, independent reconstruction, repairs and remaining scope are recorded in this audit.")
+
 entries = []
 for p in sorted(RUN.iterdir()):
     if not p.is_file() or p.name in {"SOURCE_INDEX.md", "manifest.json"}:
@@ -184,6 +206,9 @@ manifest = {
     "observed_start": "2026-10-30T14:32:40Z",
     "fixed_deadline": "2026-10-30T22:32:40Z",
     "target_status": "UNRESOLVED",
+    "window_status": "CLOSED",
+    "observed_boundary": '2026-10-30 22:32:44 UTC',
+    "elapsed_wall_seconds_at_boundary": 28804,
     "entries": entries,
 }
 (RUN / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
@@ -194,15 +219,15 @@ marker = "# Completed continuation — 30 October 2026"
 if marker in old:
     old = old[old.index(marker):]
 header = [
-    "# Active second continuation — 30 October 2026\n",
-    "NEW fixed eight-hour window: **2026-10-30T14:32:40Z to 22:32:40Z**. "
+    "# Completed second continuation — 30 October 2026\n",
+    "Completed fixed eight-hour window: **2026-10-30T14:32:40Z to 22:32:40Z**. "
     "The unrestricted target remains **UNRESOLVED**. Read [checkpoint.md](checkpoint.md), "
     "[current source/result index](research/2026-10-30-second-window/SOURCE_INDEX.md), and the "
     "[execution record](execution_window_20261030_second_8h.md). "
     "The current results include an exact same-law infinite-activity Gaussian-tilt clock, actual replica "
     "and operational-bridge nonconcentration estimates, fixed transverse-source entropy and power damping, "
     "and precisely audited covariance/relative-edge interfaces. WPP states the unblurred transport gate; "
-    "an all-parameter Markov zero-remainder Stein dilation bridge, endpoint information/weighted-flux bounds, full-power reference rectangles, positive matrix/Bessel potentials, and a logarithmic discounted-current criterion are now available. Actual terminal Doob currents share one entropy budget. Corrected continuous-profile variational classes support exact scalar residual zero for each fixed finite smooth tagged family at family-dependent sharp cost. One universal classifier now covers every fixed cost class; signed source margins support uniform small full-mark variations. Reduced-clock future-birth brackets and a current-velocity rational observation pay an actual signed strip bound, with a matching labeled physical current gate. The uniform strip-to-diagonal conversion and countable scalar closure remain open. "
+    "an all-parameter Markov zero-remainder Stein dilation bridge, endpoint information/weighted-flux bounds, full-power reference rectangles, positive matrix/Bessel potentials, and a logarithmic discounted-current criterion are now available. Actual terminal Doob currents share one entropy budget. Corrected continuous-profile variational classes support exact scalar residual zero for each fixed finite smooth tagged family at family-dependent sharp cost. One universal classifier now covers every fixed cost class; signed source margins support uniform small full-mark variations. Reduced-clock future-birth brackets and a current-velocity rational observation pay an actual signed strip bound, with a matching labeled physical current gate. The exact zero-temperature diagonal returns the discounted entropy with coefficient one. A strict contraction using lower small-jump ellipticity, the uniform strip-to-diagonal conversion, and countable scalar closure remain open. "
     "The unrestricted spatial production and raw-label communication remain open.\n",
 ]
 for rel in ["README.md", "checkpoint.md", "mathematical_research_goal.md", "execution_window_20261030_second_8h.md", "research/2026-10-30-second-window/SOURCE_INDEX.md"]:

@@ -2,7 +2,11 @@
 
 Date: 2026-10-30. Auditor: `/root/bridge_intrinsic_energy`.
 Source: `clock_rational_observation_signed_strip.md`, corrected frozen
-Git blob `cfbbe4cef08b0236dff37c99cf3d53e2e18c8ca3`.
+Git blob `af0e63b144fd3dbab6fdbc0ac947523c93015d51`.
+The core calculation below audited predecessor
+`cfbbe4cef08b0236dff37c99cf3d53e2e18c8ca3`; RACA7 checks the current
+interface update after the extended physical RDG gate; RACA8 checks
+the final p=2 future-remainder improvement.
 Status: **NO GAP FOUND in RAC1--24.** The corrected RAC6 retains the
 conditional-clock versus unconditioned current distinction and leaves
 the uniform finite-strip/diagonal comparison unproved.
@@ -139,3 +143,36 @@ proof. In either formulation the entropy edge divided by strip width
 prevents a cost-free epsilon->0 passage, and uniform conversion from
 one fixed strip to the physical diagonal remains open. No original-
 target resolution is claimed.
+
+## RACA7. Matching the labeled physical gate
+
+The updated RAC25 now places the N_0-labeled physical current on its
+left side: form the nonlinear current conditionally, then average.
+RDG6 proves a physical discounted gate on precisely this product space,
+as independently audited in `bridge_audit_rational_discounted_gate.md`.
+Thus no equality with the current of unconditioned mixtures is required.
+This interface update is valid and leaves RAC1--24 unchanged. The
+uniform fixed-strip-to-diagonal comparison remains unproved.
+
+## RACA8. The FPB p=2 refinement RAC19a
+
+The final source adds one paragraph to predecessor
+`d57ec2afb1565f9ee9d658dbe3d909a8e5cb3d5a`. FPB with p=2 gives
+the actual future-remainder current energy with the whole old measure
+as denominator:
+
+    sum integral |J|^2/(q m)<=C K^2.
+
+Since the conditional whole mass is at most two, Cauchy--Schwarz bounds
+the total current magnitude by C K sqrt(S_strip). Averaging the non-A
+clock and using E S_strip<=C epsilon gives C K sqrt(epsilon). The
+predictable terms in RAC16 still cost C_R epsilon, proving RAC19a.
+The extra logarithmic current divided by epsilon is therefore bounded
+by C_R K/sqrt(epsilon)<=C_R sqrt(epsilon)/h for epsilon<=h. This
+vanishes at fixed h uniformly in the position observation width.
+
+The improvement agrees with the independently checked ZTD trace
+argument. It changes neither the rational spatial current nor the
+critical p/h terminal derivative, and does not furnish the unproved
+strict diagonal contraction. The conditional-clock convention remains
+the same as the extended RDG physical gate.
