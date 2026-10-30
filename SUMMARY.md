@@ -1,3 +1,9 @@
+# Active research window — 30 October 2026
+
+Fixed NEW eight-hour window: **2026-10-30T06:04:40Z to 2026-10-30T14:04:40Z**, including orientation. The exact unrestricted target remains UNRESOLVED. Read [checkpoint.md](checkpoint.md), the [current result map](research/2026-10-30-window/README.md), and [exact source/hash index](research/2026-10-30-window/SOURCE_INDEX.md). The previous indices below are preserved as historical records.
+
+First checked milestone: RBF/LFC remove mark-profile entropy restrictions for the supplied reciprocal BCS proper class at every order; OCA independently closes the local raw Cauchy final-time interface. MPR/DLS preserve sharp rates in their exact row-change scopes. CCP/ETV delimit common-source and terminal-TV shortcuts. None provides the arbitrary-kernel theorem. Continuous complementary extremal rows and the all-dimensional projective extension are being checked.
+
 # Current continuation index
 
 ## 29 October 2026 window — CLOSED; preservation checked; PAUSED BY USER
