@@ -29,6 +29,10 @@ The explicit eight-hour authorization governs over the inherited four-hour wordi
 - 17:55:42 UTC: same-law clock Palm/tensorization proof independently reconstructed; full replica spatial crossing and kinetic inverse energy checked. Bounded projective matrix reaction avoids hard killing, with its transport trace still open.
 - 18:06:44 UTC: elapsed wall time 3:34:04. Fourth milestone preparation begins, including actual infinite-clock/operational-bridge results, source/entropy interface audits and precise nonclosure statements. Research continues.
 
+- 18:09:44 UTC: fourth milestone verified on upstream main at 952bdb76cf7f44ba3d6aaf1e2b9a2f49c1be936a, tree e5698fb53922c2913f57c8fd2b3572a7c3eb7cfe. All 91 snapshot files and 3359 complete-tree entries verified; unrelated blobs unchanged. Elapsed 3:37:04, research active.
+
+- 19:07:19 UTC: fifth intermediate milestone prepared after actual-reference projected rectangles, coherent matrix/source and temperature audits, exact discounted-cohort current criterion, and new intrinsic bridge energies. Elapsed 4:34:39; exact target unresolved, original deadline unchanged. Research continues.
+
 ## Persistence rules
 
 Root owns shared checkpoint/README/SUMMARY and publication. New mathematical work is under research/2026-10-30-second-window/. Previous checkpoint and overview are preserved there. Complete-base-tree commits followed by expected-head non-force main updates preserve unmaterialized upstream entries. A publication receipt will distinguish prepared, committed and upstream-verified states.

@@ -286,3 +286,88 @@ critical Hardy term and changing projection must be retained.
 PUBLICATION_STATE_FOR_THIS_MILESTONE: local snapshot preparation after
 verified upstream main 94ce533855d00683fb3f81a63b712d89f5087cbc.
 A separate receipt will record the actual commit and verified update.
+
+
+FOURTH_MILESTONE_PUBLICATION: verified on upstream main at 18:09:44 UTC
+as 952bdb76cf7f44ba3d6aaf1e2b9a2f49c1be936a, tree
+e5698fb53922c2913f57c8fd2b3572a7c3eb7cfe. The expected-head non-force
+update preserved all unrelated upstream blobs. All 91 snapshot files
+and 3359 complete-tree entries were checked. This post-publication
+receipt enters the next milestone. Elapsed wall time at verification:
+3 hours 37 minutes 4 seconds. Research continues to the SAME fixed
+22:32:40 UTC deadline; no execution boundary is asserted here.
+
+
+## Fifth mathematical milestone — active at 19:07:19 UTC
+
+Observed elapsed wall time 4:34:39. The original 22:32:40 UTC deadline
+remains fixed. This is an intermediate preservation milestone; research
+continues and the complete target above is unchanged.
+
+- **ABR/GPR:** Actual constant-row stable reference laws satisfy the full
+  projected quadratic clock rectangle. GPR handles every deterministic
+  phase starting point and bounded history labels independent of the
+  terminal parameter. Conditional Gaussian regression, rotating Gaussian
+  observation subspaces and two separated past clock windows pay the
+  band sum. The theorem is not transferred to arbitrary evolving rows.
+- **PHR/GNI/WOR:** Genuine admissible rows with artificially frozen priors
+  defeat the geometry-only projected telescope; global slab/ellipsoid
+  concentration is insufficient. The full operational Gram matrix and
+  a finite weighted operational fine edge also do not repair that
+  frozen-prior defect. None is an actual-law target counterexample.
+- **CMR/CTR/RPA/RPE:** Compact positive matrix gain, a convex corrected
+  temperature defect and small rank-power entropy have exact source and
+  Hessian budgets. The naive temperature defect is nonconvex in dimension
+  at least three. The higher-power rectangle pays its physical and
+  temperature faces, leaving its raw spatial heat derivative.
+- **CGR/GHT/FCM:** One coherent actual full-stable Gaussian moment family
+  gives exact mass normalization, mixed current, source coercivity,
+  higher-power temperature payment and scale identities. Full covariance
+  transport retains the signed mixed derivative without an absolute
+  debit. Its Gaussian Schur variance R2, rather than retained velocity
+  variance v, controls the source. On the ordered face R2/v tends to zero.
+  A proposed scalar Young shortcut had the wrong heat sign and was
+  withdrawn immediately; only its valid kinetic-cone conclusion remains.
+  The full-stable family projects only x onto a torus, avoiding unassumed
+  velocity moments without suppressing large jumps.
+- **Scalar and feature diagnostics:** A coherent scalar boundary layer
+  satisfies the paid positive-heat inequalities but retains raw defect
+  one. A free-flow Cantor example shows that moving sheared-feature rank
+  entropy can tend to zero while raw base singularity remains. These
+  disprove those trace inferences, not the exact target.
+- **DGC:** Actual exponentially discounted transverse-source cohorts obey
+  h n_h<=mu, an exact damping equation, linear carrier escape and all
+  finite source-ratio moments at ONE fixed Gaussian velocity width.
+  The direct even-row Gaussian collision bound and ordered spatial
+  passage give H_h<=(2h/p)P_h^*+C[h^(p-1)+h^(2-p)], while H_h diverges.
+  Thus h P_h^* diverges. The sufficient signed upper bound P_h^*<=C/h
+  remains open. This route needs no derivative in the age parameter.
+- **BIE:** For every bounded positive endpoint tilt, the exact critical
+  energy is integral E|J-I|^2/(1-u)=2 Ent-|b_0|^2. The terminal Jacobian
+  tends to I in L2 for merely measurable tilts. Its intrinsic gradient
+  energy is at most 4(M/m)Ent. Scaling to actual bridge coordinates and
+  mixing arbitrary prehistories at fixed position yields integrated
+  velocity Fisher and projected covariance-gradient bounds. The latter
+  use the ACTUAL position marginal and do not supply a spatial density.
+  An unweighted infinite sum still diverges; the q-dependent baseline
+  and changing physical directions remain part of the obligation.
+
+Proofs and frozen independent audits are listed in the current source
+index, including root_audit_projected_clock_rectangles.md,
+root_audit_rank_entropy_matrices.md, and
+root_audit_temperature_cohort_bridge_operational.md. These audit exact
+auxiliary scopes, not a complete proof of the target.
+
+CURRENT_NEXT_ACTION: exploit actual evolving-prior structure in a signed
+coefficient-potential/current identity, or the exact matrix-source
+Bregman cancellation, to pay the ordered spatial face. A weighted
+operational bridge estimate must control its changing q-dependent
+baselines and retain the same physical source. The current three workers
+are operational_clock_rectangle, bridge_intrinsic_energy and
+matrix_source_trace; each has its precise unresolved interface.
+
+ALTERNATIVE_ACTION: combine the full-covariance source identity with
+posterior compatibility, keeping its exact 00-entry cancellation and
+conditional variance. Do not replace that variance by v, infer spatial
+uniform integrability from endpoint concentration, or interchange the
+fixed-observation and vanishing-age limits.

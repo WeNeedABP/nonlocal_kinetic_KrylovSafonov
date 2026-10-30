@@ -154,6 +154,34 @@
       "summary": "One fixed actual bounded transverse source has a uniform receiving matrix and recent carrier mass at most C h; logarithmic and small-power birth costs divided by age are integrable."
     },
     {
+      "path": "research/2026-10-30-second-window/bridge_intrinsic_coefficient_energy.md",
+      "sha": "cdf8977e749d6fc6e3d6098fb72d64650c9360f6",
+      "bytes": 10828,
+      "status": "CHECKED AUXILIARY THEOREM",
+      "summary": "Exact critical endpoint and intrinsic covariance-gradient bridge energies; conditional velocity Fisher and projected coefficient-gradient bounds survive arbitrary prehistory mixtures. Weighted summability and spatial trace remain explicit."
+    },
+    {
+      "path": "research/2026-10-30-second-window/clock_actual_baseline_projected_rectangle.md",
+      "sha": "169f41f65ca49f716217f53082e16bb48071d6ca",
+      "bytes": 14378,
+      "status": "CHECKED REFERENCE-LAW THEOREM",
+      "summary": "Full quadratic projected rectangle for actual constant stable law from Haar position and deterministic velocity; no nonlinear perturbation remainder claimed."
+    },
+    {
+      "path": "research/2026-10-30-second-window/clock_discounted_cohort_gaussian_current_gate.md",
+      "sha": "6c147008b0af2bd9b2c381b977298893cf4978bf",
+      "bytes": 10389,
+      "status": "CHECKED CONDITIONAL GATE",
+      "summary": "Actual discounted cohorts at fixed Gaussian velocity width force h times the ordered signed current to diverge under singular base; a C/h upper current estimate remains open."
+    },
+    {
+      "path": "research/2026-10-30-second-window/clock_global_nonconcentration_insufficient.md",
+      "sha": "c61be22b78e657f18d611417c3aa9db6bf6ccfd4",
+      "bytes": 10914,
+      "status": "CHECKED FROZEN-PRIOR DIAGNOSTIC",
+      "summary": "Smooth curve prior has marginal, slab and ellipse concentration bounds but retains divergent matched coefficient losses; concentration alone cannot replace actual evolution."
+    },
+    {
       "path": "research/2026-10-30-second-window/clock_operational_bridge_and_endpoint_bounds.md",
       "sha": "c8eef48671aee1e599c0e1840f5c5c3b80b1c0b4",
       "bytes": 14018,
@@ -161,11 +189,32 @@
       "summary": "Actual jumps filled by uniformly elliptic operational martingale bridges; determinant Gaussian barrier yields physical endpoint concentration and exact base Palm identity, without kinetic-time substitution."
     },
     {
+      "path": "research/2026-10-30-second-window/clock_point_started_gaussian_rotation_rectangle.md",
+      "sha": "53b8c608caf290997ef2c9a88bc6c4e887d87ae3",
+      "bytes": 11623,
+      "status": "CHECKED REFERENCE-LAW THEOREM",
+      "summary": "Actual constant-row reference from any deterministic phase point and all bounded history labels; Gaussian-subspace rotation and separated clock windows pay the full projected rectangle."
+    },
+    {
+      "path": "research/2026-10-30-second-window/clock_projected_hardy_and_telescope_obstruction.md",
+      "sha": "82d33dfdfc3066e424927c2e79c8fabc19fcc841",
+      "bytes": 9090,
+      "status": "CHECKED FROZEN-PRIOR DIAGNOSTIC",
+      "summary": "Exact Palm leverage and a genuine elliptic Gaussian-mixture row defeat the frozen-prior projected coefficient telescope; not an actual evolving law."
+    },
+    {
       "path": "research/2026-10-30-second-window/clock_same_law_infinite_activity_lift.md",
       "sha": "0ac7846692123919dd33a0fde7ac3a9e86608b18",
       "bytes": 15778,
       "status": "CHECKED ACTUAL-LAW THEOREM",
       "summary": "Progressive marking, causal conditional disintegration and exact Palm insertion give infinite-activity replicas preserving complete original canonical laws; no common-position smoothing."
+    },
+    {
+      "path": "research/2026-10-30-second-window/clock_weighted_operational_rectangle_obstruction.md",
+      "sha": "96c2cadc653ad08a5fb2c3233f7e3d7546fe6559",
+      "bytes": 9930,
+      "status": "CHECKED FROZEN-PRIOR DIAGNOSTIC",
+      "summary": "Full operational Gram and finite weighted fine edge still permit a divergent coefficient rectangle on frozen priors; terminal velocity noise cancels in the terminal position coordinate."
     },
     {
       "path": "research/2026-10-30-second-window/flux_actual_finite_activity_joint_source_obstruction.md",
@@ -308,11 +357,32 @@
       "summary": "Independent reconstruction of the entire-path entropy theorem, cutoff and zero-age Brownian-shift conditions; no raw path or label conclusion."
     },
     {
+      "path": "research/2026-10-30-second-window/geometry_audit_coherent_gaussian_rank_rectangle.md",
+      "sha": "b87b2d86925cf79e69f170a65b456ecc0d100f92",
+      "bytes": 7107,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen independent reconstruction of coherent Gaussian source, normalization, scale and sign identities; raw trace not certified."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_audit_full_covariance_matrix_current.md",
+      "sha": "32154703343ca84fc2639439a4c1049d0215d1a6",
+      "bytes": 6801,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen fullcovariance current and ordered Schur-degeneracy reconstruction, including fullstable torus-mixture scope."
+    },
+    {
       "path": "research/2026-10-30-second-window/geometry_audit_gaussian_tilt_clock.md",
       "sha": "ecf449b414fcaf5bea17c668aec064c9fd5119cb",
       "bytes": 6996,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Frozen-source independent mathematical reconstruction; the exact reviewed hashes, verdict and scope are listed in the file."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_audit_higher_power_temperature_rectangle.md",
+      "sha": "e96ae26ba76fe6f0b93ff391eda1b0bf47ee59ab",
+      "bytes": 5485,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen higher-power temperature rectangle reconstruction; exact scope and source hashes retained."
     },
     {
       "path": "research/2026-10-30-second-window/geometry_audit_joint_clock_kernel_and_spatial_crossing.md",
@@ -364,11 +434,39 @@
       "summary": "Exact 2-W population has globally bounded positive Gaussian self-source, total birth mass<=1, and fixed-factor equivalence to original prior. Nonzero initial data and recent-history row distinction retained."
     },
     {
+      "path": "research/2026-10-30-second-window/geometry_coherent_gaussian_rank_rectangle.md",
+      "sha": "fe9b0b6bc75a35c535ea154566c851c7e6064a41",
+      "bytes": 15464,
+      "status": "CHECKED AUXILIARY THEOREM",
+      "summary": "Actual fullstable Gaussian moment family, exact current and scale identities, positive gain and source payment give a valid kinetic cone; ordered spatial face remains open."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_compact_matrix_reaction_and_determinant_rectangle.md",
+      "sha": "98a37464a1c94c05ebc4c17f92fbea8885248533",
+      "bytes": 13219,
+      "status": "CHECKED AUXILIARY THEOREM",
+      "summary": "Compact moment tests give positive stable matrix reaction, bounded relative flux and determinant heat rectangle; fixed-r raw singular rank is detected but no trace bound follows."
+    },
+    {
       "path": "research/2026-10-30-second-window/geometry_compact_source_entropy_vanishing.md",
       "sha": "a7684e1b957404776ea43553c53cbfdb0067de74",
       "bytes": 8514,
       "status": "CHECKED",
       "summary": "Compact Lusin hyperplane graph gives recent carrier mass tending to zero; a uniform small exponential envelope makes positive birth entropy vanish and the full source logarithm tend to minus infinity."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_convex_temperature_rank_defect.md",
+      "sha": "4036cbd7ad5ed39b58832336c3274a9bea46acf1",
+      "bytes": 12188,
+      "status": "CHECKED AUXILIARY THEOREM",
+      "summary": "Rejects naive nonconvex temperature gap and proves a corrected convex elementary-symmetric rank defect with relative Hessian budget; raw spatial trace remains open."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_exact_source_bregman_cancellation.md",
+      "sha": "22ea8d71e2322a52cef924bef8dbe573bc41dc8e",
+      "bytes": 6994,
+      "status": "AUTHOR DERIVATION; AUDIT PENDING",
+      "summary": "Exact fullcovariance source Bregman cancellation and affine-invariant O(alpha) bounded-tilt cost on finite annuli; infiniteactivity signed difference remains unpaid."
     },
     {
       "path": "research/2026-10-30-second-window/geometry_fixed_source_log_cancellation_obstruction.md",
@@ -383,6 +481,20 @@
       "bytes": 7695,
       "status": "CHECKED",
       "summary": "Full-dimensional radial corrector pays all-position convex crossing integral and conditional spatial pair energy; exponent is insufficient for Lebesgue UI."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_gaussian_entropy_scalar_boundary_layer.md",
+      "sha": "b0e55587e52763fa065627885111f6947c62a597",
+      "bytes": 4930,
+      "status": "CHECKED SCALAR DIAGNOSTIC",
+      "summary": "A scalar family satisfies coherent positive-heat inequalities with zero forcing but has raw rank defect one; not asserted to be an actual Gaussian matrix law."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_gaussian_higher_power_temperature.md",
+      "sha": "52419f8b7bf014a301e5aeb17db57be99e623cb2",
+      "bytes": 9082,
+      "status": "CHECKED CONDITIONAL RECTANGLE",
+      "summary": "Fourth Gaussian moment pays the higher-power factor; velocity-only temperature preserves current and yields exact r/eta compatibility, without a raw spatial trace."
     },
     {
       "path": "research/2026-10-30-second-window/geometry_global_moment_source_reduction.md",
@@ -420,6 +532,20 @@
       "summary": "Actual lower jump intensity gives stretched-exponential inverse old-cohort densities; entropy changes to a fixed old prior cost only additive log(D+C). Fixed positive age is essential."
     },
     {
+      "path": "research/2026-10-30-second-window/geometry_rank_power_entropy_audit.md",
+      "sha": "d542d86d28d6061f7eb51ca12a6b70ff83a80f1a",
+      "bytes": 7427,
+      "status": "CHECKED AUXILIARY THEOREM",
+      "summary": "Small rank-power entropy has O(alpha) relative-current and source budgets, fixed-alpha raw trace and an exponential observation-layer diagnostic."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_rank_power_entropy_source_rectangle.md",
+      "sha": "17a829d0d06a366f5db5d76792e9bc5071619cb2",
+      "bytes": 12056,
+      "status": "CHECKED CONDITIONAL RECTANGLE",
+      "summary": "Higher-power comparison and isotropic temperature pay favorable temperature and physical faces; a bounded heat potential remains differentiated at the unpaid raw spatial face."
+    },
+    {
       "path": "research/2026-10-30-second-window/geometry_recent_coverage_on_retained_source_set.md",
       "sha": "13693866263f70adaa413cbc21f8f6d9e14ed5f1",
       "bytes": 7162,
@@ -439,6 +565,13 @@
       "bytes": 4478,
       "status": "CHECKED",
       "summary": "Higher observation moments improve the relative-power transport coefficient to R\u00b2 h^(-2p/q)H; retained spatial Fisher/source limit remains unpaid."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_sheared_feature_rank_trace_obstruction.md",
+      "sha": "452894056d55dd0c28513f9b748721f30c7692d3",
+      "bytes": 6125,
+      "status": "CHECKED SCOPED DIAGNOSTIC",
+      "summary": "Free-flow Cantor law shows moving-feature rank entropy can miss raw base singularity; no stable lower bound or target counterexample."
     },
     {
       "path": "research/2026-10-30-second-window/geometry_singular_crossing_and_kinetic_potential.md",
@@ -518,11 +651,25 @@
       "summary": "Reconstructs local moments including the extended range and sharp threshold, and retained-velocity covariance; exact frozen versions listed."
     },
     {
+      "path": "research/2026-10-30-second-window/root_audit_projected_clock_rectangles.md",
+      "sha": "bfabf01bcde0c6508d89c97aecf48d731bc96f53",
+      "bytes": 8128,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen ABR/PHR/GNI/GPR reconstruction; actual reference-law and frozen-prior diagnostic scopes kept distinct."
+    },
+    {
       "path": "research/2026-10-30-second-window/root_audit_projective_reaction_and_pressure_killing.md",
       "sha": "ed42254764c56908d5c37b7e959346a6394b3e01",
       "bytes": 4845,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Frozen-source independent mathematical reconstruction; the exact reviewed hashes, verdict and scope are listed in the file."
+    },
+    {
+      "path": "research/2026-10-30-second-window/root_audit_rank_entropy_matrices.md",
+      "sha": "6bb5127ba55d1df1f7f0e718a555e9ab3d9783bf",
+      "bytes": 7571,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen compact matrix, corrected temperature, rank-power and coherent Gaussian source/current audit; no ordered spatial trace."
     },
     {
       "path": "research/2026-10-30-second-window/root_audit_singular_source_and_power_interfaces.md",
@@ -537,6 +684,13 @@
       "bytes": 14365,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Complete reconstruction of GMS/SCD/LTC/OCE/OBE/FOT/FVO, with QOC/ACS/IMO extension; freezes exact sources and unblurred spatial obligations."
+    },
+    {
+      "path": "research/2026-10-30-second-window/root_audit_temperature_cohort_bridge_operational.md",
+      "sha": "5dd5d54903ac7cf8978d643e77e2395899837947",
+      "bytes": 8453,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Reconstructs GHT,DGC,BIE including conditional mixtures, and WOR with exact source hashes; target remains unresolved."
     },
     {
       "path": "research/2026-10-30-second-window/root_audit_uniform_source_and_positive_potential.md",
@@ -574,6 +728,13 @@
       "summary": "General coherent path comparison and sharp first logarithmic threshold for this observation protocol; additive laws have mutually singular observed paths at/below threshold, also after bounded-jump conditioning. Not a target disproof."
     },
     {
+      "path": "research/2026-10-30-second-window/root_full_covariance_matrix_current.md",
+      "sha": "b528db68bfa9fc4b2d5c25252184e31d733259ee",
+      "bytes": 11103,
+      "status": "CHECKED EXACT IDENTITIES",
+      "summary": "Full covariance removes the absolute mixed debit; fullstable source pays conditional Schur variance, which degenerates at ordered spatial face. Torus projection retains full jumps and avoids raw velocity moments."
+    },
+    {
       "path": "research/2026-10-30-second-window/root_hyperplane_source_entropy_cancellation.md",
       "sha": "3896414784e8c34896280245eb0d92da136c408c",
       "bytes": 11402,
@@ -596,8 +757,8 @@
     },
     {
       "path": "research/2026-10-30-second-window/update_index.py",
-      "sha": "48733c7221e39a29d243f2d30ddcd0f768d78b74",
-      "bytes": 23708,
+      "sha": "d6a9ceadcb57d0998c5a3acf35bdb5753557d170",
+      "bytes": 29511,
       "status": "EXECUTED UTILITY",
       "summary": "Generates exact Git-blob hashes for this run's research artifacts and refreshes current summary navigation."
     }
