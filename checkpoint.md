@@ -1,6 +1,6 @@
 # Research checkpoint — 29 October 2026 continuation
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. Authorized research window CLOSED at its fixed deadline; no complete unrestricted proof or admissible counterexample.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. PAUSED BY USER after the preservation-only check on 30 October 2026. Authorized research window CLOSED at its fixed deadline; no complete unrestricted proof or admissible counterexample.
 
 ## Repository and fixed execution window
 
@@ -176,3 +176,5 @@ THIRTEENTH_MILESTONE_NECESSITY: CMN and the root audit give the exact frozen all
 New artifacts go under research/2026-10-29-window/. Root alone maintains this checkpoint, README.md and SUMMARY.md. At material milestones update evidence/status/indexes, create ordinary commits on the complete remote base tree, and verify main's non-force update. First checked milestone: SAC full-current squared ambiguity, TLP logarithmic actual rank trace, TCL critical-pressure-to-local-L2 label exclusion, TFS actual instantaneous flux obstruction, MPE matrix entropy identities, FSO/NCO coupling shape restrictions, and SDC strict-log direct-contact bridge. Exact scopes and audits for both milestones are in research/2026-10-29-window/README.md and SOURCE_INDEX.md. All target-closing production/profile/communication premises remain open. The fixed window is closed. The exact next mathematical actions are in research/2026-10-29-window/root_final_continuation_obligations.md. No background continuation is claimed.
 
 FINAL_CONTINUATION: Primary: SPO tagged scalar forward defect, or communication for FAS4 fixed-cutoff scalar-large-mark laws with the sharp classifier retained. Secondary: original fresh-cohort coefficient covariance. Narrower proper-class extension: CEO/OPR penalized outflow approximation, including both spatial edges and artificial b<1. See root_final_continuation_obligations.md. OPR remains OPEN. Final SCO7c397ea627f217c2ec029bd5ea688e5c046deed6 supersedes its earlier hash only by clarifying the valid fixed-cutoff transfer.
+
+PRESERVATION_CHECK: 2026-10-30T06:01:37Z (2026-10-30 07:01:37 CET). User requested recovery, repository completeness verification, preservation of any missing work, then pause. All 231 final research-manifest blobs matched upstream f27205b57490488f60d89579e36ea579b7e9e4a3; no missing substantive mathematical work was found. Restored 44 stale/missing local files exactly and archived five historical snapshot tooling/input files. See research/2026-10-29-window/preservation/preservation_check_20261030.md. Mathematical status and original research deadline are unchanged. No research is running.

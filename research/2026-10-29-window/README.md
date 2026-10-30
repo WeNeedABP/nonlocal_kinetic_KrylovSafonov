@@ -2,6 +2,10 @@
 
 Exact target: [../../launch_message.txt](../../launch_message.txt), unchanged. Fixed window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Branch main. Complete-base-tree commits preserve every unmaterialized file. The unrestricted target remains UNRESOLVED.
 
+## Preservation check and user pause
+
+On 30 October 2026, all 231 final research-manifest blobs were verified against upstream. The older local materialization was recovered exactly, and five historical snapshot tooling/input files were archived. No missing mathematical draft or result was found. Research is paused at the user's request. [Preservation record](preservation/preservation_check_20261030.md).
+
 ## Final execution boundary
 
 The fixed eight-hour window is CLOSED. Observed boundary 2026-10-30T00:16:04Z; elapsed 28800 seconds from the recorded start. The unrestricted target remains unresolved. Final saving and upstream verification follow the research boundary.

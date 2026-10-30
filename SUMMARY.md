@@ -1,10 +1,12 @@
 # Current continuation index
 
-## 29 October 2026 window — CLOSED at the fixed deadline
+## 29 October 2026 window — CLOSED; preservation checked; PAUSED BY USER
 
 Fixed eight-hour window: 2026-10-29T16:16:04Z to 2026-10-30T00:16:04Z. Observed boundary 2026-10-30T00:16:04Z; elapsed 28800 seconds. Exact unrestricted target unresolved. Use the [result map](research/2026-10-29-window/README.md), [source/hash index](research/2026-10-29-window/SOURCE_INDEX.md), and [exact next obligations](research/2026-10-29-window/root_final_continuation_obligations.md). Earlier indexes below are preserved.
 
 CMS/BCR prove the critical-common-profile and arbitrary-Borel-clock local reciprocal proper class. RAD proves raw reciprocal path singularity; CRH proves compact-original-interior Cauchy regularity despite it. TSC/SPO/FAS isolate the full-target scalar-forward and cutoff-uniform information gaps. OPR is an OPEN final-time extension, not a new theorem.
+
+Preservation check on 30 October 2026: all final research blobs verified; older local files recovered; historical snapshot tooling archived. No mathematical work resumed. [Preservation record](research/2026-10-29-window/preservation/preservation_check_20261030.md).
 
 FILE: README.md
 SOURCE_HASH: 69718fd485b90047ac86f951d8fcf65d350e6262
@@ -13,7 +15,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestric
 READ_NEXT: research/2026-10-29-window/root_final_continuation_obligations.md.
 
 FILE: checkpoint.md
-SOURCE_HASH: ab41bc3ef88717ca498bd2e171ecc348a76aeeb0
+SOURCE_HASH: 202d1de74f1f00654cec23cdb3f66369ee9a4915
 SUMMARY: Current overview, exact target and closed-window checkpoint, or governing procedure; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See current-window source index; no unrestricted target closure.
 READ_NEXT: research/2026-10-29-window/root_final_continuation_obligations.md.

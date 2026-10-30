@@ -10,7 +10,7 @@
       "path": "research/2026-10-29-window/README.md",
       "status": "CURRENT navigation",
       "summary": "CURRENT navigation. Thirteenth milestone: critical-profile and Borel-clock local Holder classes, actual raw path singularity, compact-interior Cauchy PDE estimate, and exact scalar forward obligation.",
-      "sha": "f7e1e74c323f319a715ec8e057b57cd13ce1e6c1"
+      "sha": "0a4f05393b829ba2c1f4ae57567ea5bb5201aa10"
     },
     {
       "path": "research/2026-10-29-window/binary_actual_diagonal_ambiguity_divergence.md",
@@ -701,6 +701,48 @@
       "sha": "4ca99ceb7ce32bc9121a97d4190853e6f38f5677",
       "status": "HISTORICAL exact archive",
       "summary": "HISTORICAL exact archive. Byte-identical consolidated checkpoint at initial main abfed665e14f030cd60416619a33b5310ee7d4aa; older active/deadline statements are historical."
+    },
+    {
+      "path": "research/2026-10-29-window/preservation/README.md",
+      "status": "CHECKED preservation and user-pause record",
+      "summary": "CHECKED preservation and user-pause record. Exact archived snapshot tooling or completeness verification; no new mathematical claim.",
+      "sha": "3f19a2cc7987ee27e7339ad28f5c60c73f04cc2b"
+    },
+    {
+      "path": "research/2026-10-29-window/preservation/eleventh_cfg.json",
+      "status": "HISTORICAL operational archive",
+      "summary": "HISTORICAL operational archive. Exact archived snapshot tooling or completeness verification; no new mathematical claim.",
+      "sha": "708152742eb29bb7ed1bebc6d9b686cb9a563cf7"
+    },
+    {
+      "path": "research/2026-10-29-window/preservation/eleventh_remote_tree.json",
+      "status": "HISTORICAL operational archive",
+      "summary": "HISTORICAL operational archive. Exact archived snapshot tooling or completeness verification; no new mathematical claim.",
+      "sha": "7951b373ecdb17a3b040c5f0120875750d41fe6e"
+    },
+    {
+      "path": "research/2026-10-29-window/preservation/preservation_check_20261030.md",
+      "status": "CHECKED preservation and user-pause record",
+      "summary": "CHECKED preservation and user-pause record. Exact archived snapshot tooling or completeness verification; no new mathematical claim.",
+      "sha": "15240faeab1d4de4288d42bf69a9d290d08e9c58"
+    },
+    {
+      "path": "research/2026-10-29-window/preservation/snapshot_update.py",
+      "status": "HISTORICAL operational archive",
+      "summary": "HISTORICAL operational archive. Exact archived snapshot tooling or completeness verification; no new mathematical claim.",
+      "sha": "6a14737884b668ae052c158e6300868370373de5"
+    },
+    {
+      "path": "research/2026-10-29-window/preservation/tenth_cfg.json",
+      "status": "HISTORICAL operational archive",
+      "summary": "HISTORICAL operational archive. Exact archived snapshot tooling or completeness verification; no new mathematical claim.",
+      "sha": "d56cc4129d5d730b4ed54270719f9d1e39fccd82"
+    },
+    {
+      "path": "research/2026-10-29-window/preservation/tenth_remote_tree.json",
+      "status": "HISTORICAL operational archive",
+      "summary": "HISTORICAL operational archive. Exact archived snapshot tooling or completeness verification; no new mathematical claim.",
+      "sha": "52f8dd20854ee341a446f2ba7bd10d94a5359f2f"
     },
     {
       "path": "research/2026-10-29-window/root_actual_diagonal_ambiguity_audit.md",
@@ -1398,5 +1440,9 @@
   "snapshot_clock_utc": "2026-10-30T00:16:04Z",
   "actual_boundary_utc": "2026-10-30T00:16:04Z",
   "elapsed_seconds": 28800,
-  "boundary_reason": "fixed eight-hour research deadline reached"
+  "boundary_reason": "fixed eight-hour research deadline reached",
+  "activity_status": "paused_by_user",
+  "preservation_check_utc": "2026-10-30T06:01:37Z",
+  "preservation_checked_head": "f27205b57490488f60d89579e36ea579b7e9e4a3",
+  "preservation_checked_files": 231
 }
