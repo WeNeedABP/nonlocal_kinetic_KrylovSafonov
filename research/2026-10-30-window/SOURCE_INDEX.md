@@ -4,7 +4,7 @@ Fixed window: 2026-10-30T06:04:40Z to 14:04:40Z. Exact target UNRESOLVED.
 This index describes frozen bytes; inspect the named proof and its audit before relying on a claim.
 
 FILE: research/2026-10-30-window/README.md
-SHA: 5b434ea5ede690ce83285e86b97ddfb39bb99f59
+SHA: b810e886dbf1b288ee7761638c026ad664f4790f
 SUMMARY: Current result map, checked scopes, open target obligations and actual worker state.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Proof sources and audits govern mathematical claims.
 READ_NEXT: Exact source, its cited audit, and checkpoint.md.
@@ -39,6 +39,12 @@ SUMMARY: Scoped mathematical audit; inspect frozen source, reconstruction, indep
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and remaining target interfaces persist; not formal verification.
 READ_NEXT: Exact source, its cited audit, and checkpoint.md.
 
+FILE: research/2026-10-30-window/current_audit_direct_barrier_and_degree_gap.md
+SHA: 3e581445b73cc4b18a28778703eac4e6ef75277e
+SUMMARY: Scoped mathematical audit; inspect exact frozen source, reconstruction, independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source assumptions and remaining target interfaces persist; not formal verification.
+READ_NEXT: Exact source, its cited audit, and checkpoint.md.
+
 FILE: research/2026-10-30-window/current_audit_kinetic_scale_gaussian_comparison.md
 SHA: 5774f870df43ffdec8f8aa985b362e680390a9a2
 SUMMARY: Independent scoped mathematical audit; inspect frozen source, reconstructed interfaces and verdict.
@@ -57,6 +63,18 @@ SUMMARY: Scoped mathematical audit; inspect frozen source, reconstruction, indep
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and remaining target interfaces persist; not formal verification.
 READ_NEXT: Exact source, its cited audit, and checkpoint.md.
 
+FILE: research/2026-10-30-window/current_audit_nonlocal_angular_adjoint_exclusion.md
+SHA: 147443c166a884d6e429410c26e027d021f6215c
+SUMMARY: Scoped mathematical audit; inspect exact frozen source, reconstruction, independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source assumptions and remaining target interfaces persist; not formal verification.
+READ_NEXT: Exact source, its cited audit, and checkpoint.md.
+
+FILE: research/2026-10-30-window/current_audit_nonlocal_bellman_barrier.md
+SHA: 5b1a4ede8db47b5b8b4140afdaee90456d16e75a
+SUMMARY: Scoped mathematical audit; inspect exact frozen source, reconstruction, independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source assumptions and remaining target interfaces persist; not formal verification.
+READ_NEXT: Exact source, its cited audit, and checkpoint.md.
+
 FILE: research/2026-10-30-window/current_audit_osgood_velocity_graph.md
 SHA: 9418b1e6cfd55106b20b0cc8e5d2b7a7cb353981
 SUMMARY: Scoped mathematical reconstruction; inspect the exact frozen source, reviewer independence and verdict.
@@ -67,6 +85,12 @@ FILE: research/2026-10-30-window/current_audit_positive_riesz_flux.md
 SHA: 3a220acea82d3b14b46c6d6c6a08a360ad7c6057
 SUMMARY: Scoped mathematical audit; inspect the exact frozen source version, reconstruction and verdict.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited hypotheses and explicitly unresolved target interfaces remain; not formal verification.
+READ_NEXT: Exact source, its cited audit, and checkpoint.md.
+
+FILE: research/2026-10-30-window/current_audit_renormalized_angular_flux.md
+SHA: bdd659bc6a7b3ad941431c8d823dae4a52dbe956
+SUMMARY: Scoped mathematical audit; inspect exact frozen source, reconstruction, independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source assumptions and remaining target interfaces persist; not formal verification.
 READ_NEXT: Exact source, its cited audit, and checkpoint.md.
 
 FILE: research/2026-10-30-window/current_audit_scalar_cutoff_endpoint_tv.md
@@ -237,6 +261,12 @@ SUMMARY: CHECKED strictly positive separate future path weights pay opposite-pai
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: SCL all-coupling tail, SFC oscillation partition, scalar independent audit including NCF/SSN extension. SELF-clock and time-AC remain open.
 READ_NEXT: Exact source, its cited audit, and checkpoint.md.
 
+FILE: research/2026-10-30-window/cutoff_all_dimensional_homogeneous_adjoint_gap.md
+SHA: 8457bfc28e351506ce26332735520b76936ec851
+SUMMARY: CHECKED HDE. All-dimensional uniform strict density-degree bound beta<Q-sigma+a0 for stationary homogeneous controlled adjoint measures.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Joint phase/mark homogeneity and absolute full generator pairing are explicit. No arbitrary target-failure tangent identification.
+READ_NEXT: Exact source, its cited audit, and checkpoint.md.
+
 FILE: research/2026-10-30-window/cutoff_audit_cauchy_outflow.md
 SHA: 976f9a5b8fc594ab7d69c84d6085c5364dd6403e
 SUMMARY: Independent scoped mathematical audit; inspect its frozen candidate hash, reconstructed interfaces and verdict.
@@ -291,6 +321,12 @@ SUMMARY: Independent scoped mathematical audit; inspect its frozen candidate has
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited source assumptions remain explicit; no unrestricted target resolution.
 READ_NEXT: Exact source, its cited audit, and checkpoint.md.
 
+FILE: research/2026-10-30-window/cutoff_audit_renormalized_angular_flux.md
+SHA: 9cde09c338b37c05d2e95dd0bb63a6c32d3ddb8a
+SUMMARY: Scoped mathematical audit; inspect exact frozen source, reconstruction, independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source assumptions and remaining target interfaces persist; not formal verification.
+READ_NEXT: Exact source, its cited audit, and checkpoint.md.
+
 FILE: research/2026-10-30-window/cutoff_audit_single_active_shell_endpoint_cascade.md
 SHA: b65c20d720c6ad45d1d4cc05e273d4db03b9b498
 SUMMARY: Scoped mathematical audit; inspect frozen source, reconstruction, independence disclosures and verdict.
@@ -339,6 +375,12 @@ SUMMARY: CHECKED CHP. Positive-power actual-law tube bound at the exact critical
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional geometric normal/center premise; covariance application conditional. Independent recursive audit improves the covariance-tail exponent.
 READ_NEXT: Exact source, its cited audit, and checkpoint.md.
 
+FILE: research/2026-10-30-window/cutoff_direct_smooth_kinetic_barrier.md
+SHA: 8ebfb29d8ad5a8b1cdbb0e65760c3f3e45e223be
+SUMMARY: CHECKED DKB. Explicit globally C1x/C2v joint kinetic barrier for all dimensions/orders, with full-row positivity and position-uniform actual-law potential.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: VS/SVB already supply generic box-power occupation; no improved numerical exponent, density or arbitrary-set communication claimed.
+READ_NEXT: Exact source, its cited audit, and checkpoint.md.
+
 FILE: research/2026-10-30-window/cutoff_downward_scalarization_linear_rate.md
 SHA: 4720d89cb3be3ae937a8e9641c4c021af403046c
 SUMMARY: CHECKED fixed-cutoff refinement. Downward bounded likelihood preserves O_delta(alpha) source/energy; independent discounted argument agrees.
@@ -385,6 +427,18 @@ FILE: research/2026-10-30-window/cutoff_log_risk_microconcentration_countertest.
 SHA: 66e2b35b716f8d2bb5113d4cabcf3032d40bb2db
 SUMMARY: Author-reconstructed compact-prior countertest: uniform all-coupling logarithmic cost does not give uniformly vanishing microscopic Dini tails.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Abstract finite measures, not an actual-law or target counterexample.
+READ_NEXT: Exact source, its cited audit, and checkpoint.md.
+
+FILE: research/2026-10-30-window/cutoff_nonlocal_angular_adjoint_exclusion.md
+SHA: de94b4b5e03aa17171988dd6d7b3f8d36cb6eb44
+SUMMARY: CHECKED NAE. Measure-valued angular adjoint exclusion beta>=3 for sigma>1 via positive full-mark Riesz flux and vanishing dyadic means.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Weighted tail and exact angular equation required. Local companion credited for architecture; nonlocal steps proved separately.
+READ_NEXT: Exact source, its cited audit, and checkpoint.md.
+
+FILE: research/2026-10-30-window/cutoff_nonlocal_bellman_barrier_box_occupation.md
+SHA: ed9e174080de74c620edcde6bfefc5d36f348b72
+SUMMARY: CHECKED NBB. Controlled homogeneous compactness and weak-star row separation give a joint Bellman barrier for d1 and sigma>1.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Full nonlocal origin/tail passage paid. DKB is a shorter all-order existence route; generic box gain already inherited from SVB.
 READ_NEXT: Exact source, its cited audit, and checkpoint.md.
 
 FILE: research/2026-10-30-window/cutoff_old_birth_bounded_self_source.md
@@ -475,6 +529,12 @@ FILE: research/2026-10-30-window/cutoff_time_erased_bv_weight_translation.md
 SHA: da63e78f05fe42bc9ff150ccdb7eb21534c76419
 SUMMARY: CHECKED TV/Besov norm for scalar time-erased actual occupations with BV time weights, arbitrary bounded terminal future weights, and adapted FV weights.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: PTC/MWP/GFD exact provenance; independent current audit and root reconstruction. No joint spacetime density.
+READ_NEXT: Exact source, its cited audit, and checkpoint.md.
+
+FILE: research/2026-10-30-window/root_audit_recent_cohort_covariance_trace.md
+SHA: 8b9d46fb08ee6c7e6ba7f20baf7e4c5e5c25b361
+SUMMARY: Scoped mathematical audit; inspect exact frozen source, reconstruction, independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source assumptions and remaining target interfaces persist; not formal verification.
 READ_NEXT: Exact source, its cited audit, and checkpoint.md.
 
 FILE: research/2026-10-30-window/root_bv_occupation_translation_audit.md
@@ -837,6 +897,12 @@ SUMMARY: CHECKED SGS. The earlier subcritical NHC free construction has compact 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Explains why NHC/NDO did not refute the sparse gate; CGS is a distinct critical-grid refinement.
 READ_NEXT: Exact source, its cited audit, and checkpoint.md.
 
+FILE: research/2026-10-30-window/scalar_recent_cohort_covariance_trace_budget.md
+SHA: 883317ab28d93ef52cc9f03d30dc763028048fb6
+SUMMARY: CHECKED RCD. Actual Gaussian birth cohorts give an arbitrary-direction observed-moment trace with exact age and observation-scale losses; additive stable example rules out age-uniform covariance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inverse-age domination and age/epsilon comparison remain; no unsmoothed source trace or label contradiction.
+READ_NEXT: Exact source, its cited audit, and checkpoint.md.
+
 FILE: research/2026-10-30-window/scalar_regularization_source_growth_countertest.md
 SHA: 4dfc09955a61637c5adbc544c73ec9dbacc07f91
 SUMMARY: CHECKED actual-law countertest. Bounded original martingale and tiny soft-law bracket coexist with unbounded source-TV/alpha ratio.
@@ -847,6 +913,12 @@ FILE: research/2026-10-30-window/scalar_regularized_extremal_actual_rows.md
 SHA: 3497bb3ca7f7c3adcc7d184638f8b8622dd57f94
 SUMMARY: CHECKED auxiliary actual-law theorem. Explicit complementary continuous extremal rows survive the full-mark limit and retain the sharp O(alpha) package.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: TSC/MRP/OLU; same-base complementarity does not identify a tagged scalar forward law.
+READ_NEXT: Exact source, its cited audit, and checkpoint.md.
+
+FILE: research/2026-10-30-window/scalar_renormalized_angular_adjoint_all_orders.md
+SHA: 03a7b6bf2967a41c6b9ab457accb72270e640022
+SUMMARY: CHECKED RAE. Finite positive angular measures at sigma<=1 and beta>=3 excluded using a signed renormalized full-mark flux and negative dyadic means.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Standalone finite-measure angular theorem. Homogeneous kinetic beta>=Q exclusion already belongs to HDE; no unrestricted target closure.
 READ_NEXT: Exact source, its cited audit, and checkpoint.md.
 
 FILE: research/2026-10-30-window/scalar_spatial_stationarity_tag_exclusion.md

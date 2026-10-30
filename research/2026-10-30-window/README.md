@@ -5,6 +5,79 @@ UNRESOLVED. Fixed active window: 2026-10-30T06:04:40Z to 14:04:40Z.
 This map is navigation; read exact statements and frozen audits before reuse.
 Source bytes and statuses are indexed in [SOURCE_INDEX.md](SOURCE_INDEX.md).
 
+## Seventh milestone: source trace accounting and homogeneous adjoint structure
+
+**RCD** [recent Gaussian cohort trace](scalar_recent_cohort_covariance_trace_budget.md)
+compares the observed moment matrix to the newborn Gaussian matrix in
+total variation. Its exact bound retains delta^(-1) from cohort
+normalization and delta/epsilon from displacement before observation.
+It gives integrated least-eigenvalue lower bound c epsilon, while NGB
+gives c epsilon^(2/(1+sigma)) for a fixed positive-age population.
+Both vanish. An actual additive-stable Gaussian birth example has a
+recent-age conditional moment defect O(delta), ruling out an age-uniform
+newborn covariance. The [independent root audit](root_audit_recent_cohort_covariance_trace.md)
+checks all constants, source domination, full moment identity and the
+remaining unsmoothed trace. The root posed the question, not the proof.
+
+**DKB / HDE** [direct smooth kinetic barriers](cutoff_direct_smooth_kinetic_barrier.md)
+work in every dimension and at every order. For structural
+0<a<min(1,sigma), a fixed small M and every epsilon>0, the explicit
+profile (epsilon^(2p)+|v|^(2p)+M^2|x|^2)^(a/(2p)), p=1+sigma,
+has strictly positive transport-plus-collision generator for every
+admissible even row. Above order one, perturb the convex exponent one;
+at lower orders, a positive far-mark tail pays the uniformly bounded
+negative core. The exact increment bound pays actual-law Dynkin and
+the initial position uniformly. Inherited VS/SVB already own the
+generic power occupation estimate; no numerical improvement is claimed.
+
+The [homogeneous adjoint consequence](cutoff_all_dimensional_homogeneous_adjoint_gap.md)
+is a uniform strict degree bound beta<Q-sigma+a_0, Q=d(sigma+2),
+for positive stationary controlled adjoint measures with explicit JOINT
+phase/mark homogeneity and absolutely defined full generator pairing.
+The mass degree is Q-beta. Degrees beta>=Q violate nonlocal influx at
+the origin; the remaining high degrees contradict the direct barrier
+through an exact compact radial/Mellin test. The
+[independent audit](current_audit_direct_barrier_and_degree_gap.md)
+checks both all-order constructions. Arbitrary target-failure tangents
+have not been shown to satisfy those homogeneity premises.
+
+**NAE / NBB / RAE** preserve the separately proved angular route.
+[NAE](cutoff_nonlocal_angular_adjoint_exclusion.md) excludes angular
+adjoint degrees beta>=3 at sigma>1 using a positive full-mark Riesz flux
+and vanishing dyadic means. [NBB](cutoff_nonlocal_bellman_barrier_box_occupation.md)
+pays normalized controlled-measure compactness and separation into a
+joint barrier in d=1, sigma>1. [RAE](scalar_renormalized_angular_adjoint_all_orders.md)
+proves the finite-angular-measure analogue at sigma<=1 using a signed
+renormalized full-mark flux with negative divergent dyadic means. Its
+standalone angular theorem is distinct, but the kinetic beta>=Q
+consequence was already paid by HDE's influx argument. Separate audits
+are [NAE](current_audit_nonlocal_angular_adjoint_exclusion.md),
+[NBB](current_audit_nonlocal_bellman_barrier.md), and
+[RAE](current_audit_renormalized_angular_flux.md).
+
+The new primary source is Loher--Mooney--Mouhot,
+[From Doblin to Aleksandrov](https://hexagonmath.org/pdf/2610.00618v1),
+Appendix B. Root and reviewers opened its exact local degree-gap and
+separation argument. The nonlocal flux, tails and row-space arguments
+are proved in the new notes; the source's local theorem is not imported
+as a nonlocal result. Its title-page date is 2 October; the landing-page
+v1 record is 29 October 2026.
+
+**Inherited autonomous theorem recovered explicitly.**
+[ACH](../2026-10-28-continuation/autonomous_one_dimensional_exact_holder.md),
+64810fd2d8fae518d08c57393d4465ff69583ccd, with
+[audit](../2026-10-28-continuation/autonomous_one_dimensional_exact_holder_coupling_audit.md),
+90429042bbfb4510d6fe35cec1718f99220b1179, already proves the full original
+estimate for arbitrary d=1 autonomous k(x,v,w), all stable orders,
+including near zero velocity and time-dependent solutions. Root and
+current independently reread the whole proof. Its raw positive-position
+clock, bounded/divergent Galilean alternatives and exact limiting label
+transfer must not be presented as new work or as an unresolved gate.
+
+The unrestricted time-and-position-dependent problem remains open.
+Current closing probes concern a signed source trace and the actual
+time cost of maintaining terminal spatial Fourier concentration.
+
 ## Sixth milestone: quantitative graph/noise interfaces
 
 **CHP / RFT / STB** now quantify the original-law hyperplane trial. The
@@ -414,8 +487,8 @@ the previous map ../2026-10-29-window/README.md. The user-declined old binary
 archive pieces remain parked. No research window has been extended.
 
 Root maintains shared summaries and ordinary expected-head complete-tree
-commits. The fifth milestone was verified on main at
-207b5359649e565aece48a5c248fb7681f804e31 (11:24:45 UTC); the sixth is
+commits. The sixth milestone was verified on main at
+c6d63eb21b0d14274228dde48b8a8d416ea9b2a3 (12:27:46 UTC); the seventh is
 being prepared. Workers remain active on actual positive-source traces,
 Gaussian observation scale losses and coefficient-dependent communication.
 The deadline remains fixed at 14:04:40 UTC.

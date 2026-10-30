@@ -60,3 +60,12 @@ they do not assert continuous CPU execution.
   observation bounds, dimension floors and exact source/geometry
   countertests are being preserved in a sixth milestone. Research remains
   active; fixed deadline unchanged at 14:04:40Z.
+
+- 2026-10-30T12:27:46Z: sixth milestone verified on main at
+  c6d63eb21b0d14274228dde48b8a8d416ea9b2a3, tree
+  79d75386e869cc7a9031e6a254ec00caf0ec4adf, 3215 entries. All 158 frozen
+  files matched; 37 changed files, no unrelated upstream blob change.
+- 2026-10-30T12:48:31Z: observed elapsed wall time 6 hours 43 minutes
+  51 seconds. The exact cohort trace accounting, direct all-order joint
+  barrier and homogeneous adjoint degree gap are being preserved in a
+  seventh milestone. Research remains active; fixed deadline unchanged.
