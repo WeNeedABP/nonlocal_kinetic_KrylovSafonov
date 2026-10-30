@@ -3,7 +3,7 @@
 EXECUTION_MODE: AUTO. PROJECT_WINDOW_BUDGET: 8 hours.
 OBSERVED_START: 2026-10-30T14:32:40Z.
 FIXED_DEADLINE: 2026-10-30T22:32:40Z.
-USER_TIME: 15:32:40 to 23:32:40 Europe/Zurich.
+USER_TIME: 14:32:40 to 22:32:40 Etc/UTC (current user environment).
 The explicit eight-hour authorization governs over the inherited four-hour wording. This is a NEW run; the earlier expired deadline remains closed and is not reused.
 
 ## Observations
@@ -32,6 +32,10 @@ The explicit eight-hour authorization governs over the inherited four-hour wordi
 - 18:09:44 UTC: fourth milestone verified on upstream main at 952bdb76cf7f44ba3d6aaf1e2b9a2f49c1be936a, tree e5698fb53922c2913f57c8fd2b3572a7c3eb7cfe. All 91 snapshot files and 3359 complete-tree entries verified; unrelated blobs unchanged. Elapsed 3:37:04, research active.
 
 - 19:07:19 UTC: fifth intermediate milestone prepared after actual-reference projected rectangles, coherent matrix/source and temperature audits, exact discounted-cohort current criterion, and new intrinsic bridge energies. Elapsed 4:34:39; exact target unresolved, original deadline unchanged. Research continues.
+
+- 19:11:42 UTC: fifth milestone verified on upstream main at 7d6851ff8dc81915f6f078cb65b61700a12557de, tree 55b11588e29b4d789fbcc4d4962ef95be7b8316a. All 114 frozen snapshot files and 3382 tree entries verified, with unrelated blobs unchanged. Elapsed 4:39:02; active research continues.
+
+- 20:04:04 UTC: sixth preservation milestone prepared. Explicit all-dimensional bounded positive Stein kernel and measurable actual dilation bridge audited; its combined score has zero error. Full-power reference rectangle now allows every initial probability law. Exact positive matrix potential and countable corrector label refinements retained. Elapsed 5:31:24; target unresolved and research active.
 
 ## Persistence rules
 

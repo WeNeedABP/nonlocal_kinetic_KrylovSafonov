@@ -371,3 +371,95 @@ posterior compatibility, keeping its exact 00-entry cancellation and
 conditional variance. Do not replace that variance by v, infer spatial
 uniform integrability from endpoint concentration, or interchange the
 fixed-observation and vanishing-age limits.
+
+
+FIFTH_MILESTONE_PUBLICATION: verified on upstream main at 19:11:42 UTC
+as 7d6851ff8dc81915f6f078cb65b61700a12557de, tree
+55b11588e29b4d789fbcc4d4962ef95be7b8316a. Complete-tree comparison verified
+all 114 frozen snapshot files and 3382 tree entries, with no unrelated
+upstream blobs changed. The expected-head non-force update succeeded.
+Elapsed wall time 4:39:02; research continues within the fixed deadline.
+This receipt was appended after verification and enters the next ordinary
+milestone.
+
+
+## Sixth mathematical milestone — active at 20:04:04 UTC
+
+Observed elapsed wall time 5:31:24. The fixed deadline remains
+22:32:40 UTC. Research continues; the exact target remains UNRESOLVED.
+
+- **SDK/SDR (new actual representation):** Every normalized even bounded
+  Gaussian tilt p=f g has an explicit uniformly positive bounded Stein
+  kernel. Split off epsilon g; the remaining centered density has the
+  positive secant stress M_r, div M_r=-z r, and M_r<=C g I. Adding
+  epsilon g I gives ell I<=tau<=L I and div(tau p)=-z p. Smooth stationary
+  reversible OU laws, ONE joint parameter-law subsequence, exact stationary
+  occupation domination and endpoint disintegration realize the dilation
+  Y_u=sqrt(u)Z_logu as an actual continuous martingale with covariance
+  tau(Y_u/sqrt(u))du. Weighted actual-atom and endpoint Palm measures pay
+  both parameter and endpoint exceptional sets. Attaching these paths
+  preserves every original physical endpoint and the entire physical law.
+  The combined flux is EXACTLY -(v-v_pre)p/(q u), with ZERO remainder.
+  Root's frozen independent audit found no gap in this representation scope.
+- **RSB:** Reversibility gives E[Y_v|Y_u]=(v/u)Y_u for v<u. Conditional
+  on the actual endpoint w, the reverse process has drift -Ybar/(1-r)
+  and bounded covariance; Cov(Y_u|w) lies between ell u(1-u)I and
+  L u(1-u)I, with uniform conditional sub-Gaussian tails. Original-future
+  observables retain the linear interpolation identity. A Gaussian
+  observation depending on the auxiliary current coordinate is not such
+  an observable; its incoming posterior has not been eliminated.
+- **UFS/BIF/BPR/BCG/WCE:** For the original GTC bridge, the universal
+  combined score, its entropy-paid remainder and both fraction endpoints
+  are checked. Centering plus Poincare gives an actual Gaussian-observation
+  gain min(1,q leverage), leaving a critical matched-scale 1/h. An extra
+  small-q weight pays the full power remainder but creates a genuine
+  terminal-start spatial trace in chronological integration. SDK/SDR now
+  remove this particular error altogether, so that weight is not needed
+  merely for error payment. The earlier formulas and diagnostics remain
+  valid for their original bridge choice.
+- **FPR/FPM:** The actual constant-row reference rectangle now holds for
+  its FULL absolute-power coefficient potential, any initial phase
+  probability measure, and bounded current/history labels. The condition
+  is gamma=d(p-1)(1+1/sigma)<1 and the bound is C T^(1-gamma). A mixture
+  derivative calculation, rather than separate Jensen bounds on endpoint
+  potentials, pays arbitrary singular or heavy-tailed initial laws.
+  The required Gaussian prior after the restart is explicit; unrestricted
+  evolving rows are not included.
+- **SBC/PMP:** The matrix-source tangent deficit has an affine-invariant
+  O(alpha) bounded-tilt cost and exact finite-annulus translated cancellation.
+  Separately the Stein kernel yields an EXACT positive matrix potential
+  for the nonlocal generator, uniformly comparable with one finite-variance
+  velocity-observation kernel, plus its retained finite-rate complement.
+  No small-mark Taylor error is used. The full Riesz form requires
+  d+sigma>2. The actual equation still transports mu while its elliptic
+  flux acts on a velocity potential of mu; this is not a local Brownian
+  equation. A Gaussian moment deficit cannot be paid by true bounded-tilt
+  information alone, as the audited rare-satellite diagnostic shows.
+- **SCF/CCL/FCD/CSI:** Fixed smooth correctors preserve both anchors and
+  all sharp budgets with their stated constants. A summably weighted
+  countable mixture retains one ORIGINAL clipped-field classifier and
+  yields ONE label shared by every fixed component on one subsequence.
+  Raw-U BV/curvature is not asserted. Ordinary finite-probe duality still
+  has an O(1/alpha) multiplier bound and no global-minimizer identification.
+  Static Cantor diagnostics show that common labels, Frostman control and
+  logarithmic noisy readability alone do not guarantee approximation under
+  the matching corrected law. The actual terminal-transported corrector
+  comparison is newly written; its baseline-time trace and common-past
+  hypotheses are explicit.
+
+Key new audit files include root_audit_actual_stein_dilation.md,
+root_audit_universal_flux_and_weight_edges.md, bridge_audit_bounded_stein_kernel.md,
+bridge_audit_reverse_conditionals.md, bridge_audit_reference_power_rectangle.md,
+bridge_audit_reference_initial_mixtures.md, bridge_audit_positive_matrix_potential.md,
+and the exact source/corrector audits listed in SOURCE_INDEX.md.
+
+CURRENT_NEXT_ACTION: use the zero-error Stein dilation in the UNWEIGHTED
+chronological identity and pay the incoming-velocity posterior while
+retaining actual prestate evolution. In parallel, the exact positive
+matrix potential is being tested under a finite-activity equivalent
+variance-clock tilt that may yield a Bessel potential without a tail
+remainder; no such closure is yet claimed here. The corrector worker is
+checking bounded Doob path-martingale corrections at finite cutoff,
+where source cost may depend only on the bounded payoff and not its
+spatial derivatives. Each route still must preserve the original
+O(alpha) classification precision and the exact target's quantifiers.
