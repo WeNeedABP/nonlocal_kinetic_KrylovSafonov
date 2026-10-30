@@ -8,7 +8,12 @@ it does not solve the finite-probe dual feasibility problem in FCD.
 Frozen dependency: NCF,
 `../2026-10-30-window/current_common_state_narrow_cap_field.md`, Git blob
 `4590b4f1ea7698d90135d2d112aff62c77958577`. Its full actual-law construction,
-source/curvature passage and sharp-family hypotheses are retained.
+source/curvature passage and sharp-family hypotheses are retained. Also use
+MRP, `../../sharp_profile_relaxed_martingale_realization_20261027a.md`,
+Git blob `24bf43568433987c8b6f000bae1ca60d227d8b25`: U_alpha is a CONTINUOUS
+ancient viscosity profile, realized as a true martingale on one original
+actual law. No differentiability or pointwise original-row equation for
+U_alpha is assumed in this note.
 
 ## SCF1. Corrector hypotheses and exact anchors
 
@@ -49,12 +54,25 @@ For d_k<=1 use the theta-Holder bound and alpha<=theta; for d_k>=1 use
 boundedness of g. The affine normalization contributes another
 1+C_g alpha factor. Thus the precise sharp exponent is retained.
 
-The corrected original-row equation is exactly
+The exact ORIGINAL-LAW statement is a semimartingale identity. Let
+M^U_t=U_alpha(t,Z_t) be MRP's martingale, let k_t be its original
+predictable row, and apply the ordinary smooth-field Ito formula only
+to g:
 
-    A^k U_alpha^g=-(alpha/b_alpha)A^k g.                (SCF2)
+    d g(t,Z_t)=dM^g_t+A^(k_t)g(t,Z_t)dt.
 
-The generator in SCF2 is the ORIGINAL row, not a silently substituted
-row from the corrected construction.
+Then
+
+    d U_alpha^g(t,Z_t)
+       =b_alpha^(-1)dM^U_t-(alpha/b_alpha)dM^g_t
+                    -(alpha/b_alpha)A^(k_t)g(t,Z_t)dt.  (SCF2)
+
+Thus its original-law drift has absolute value at most
+`2 alpha a_g(t)`. This is not a pointwise equation obtained by applying
+a generator to the merely continuous U_alpha. The original M^U may have
+a continuous martingale part even though physical V has none. The
+smooth corrector's martingale part is purely discontinuous; the possible
+continuous part of M^U is retained throughout.
 
 ## SCF2. One common state row and two paid caps
 
@@ -76,7 +94,7 @@ increment even, and lies in the SAME fixed structural interval
 Define C_i^g=min(i+(1-2i)U_alpha^g,kappa) and form the repaired field
 G_alpha^g from their normalized difference as in NCF1.3. NCF3.2 applies
 without change to the row-change contribution involving D_w U_alpha^g.
-The additional original-row forcing in SCF2 has absolute value at most
+The additional original-law drift in SCF2 has absolute value at most
 2 alpha a_g(t). Therefore both cap decompositions can use the SAME
 increasing deterministic source
 
@@ -124,15 +142,27 @@ has its two exact anchors and a sharp modulus 1+C_g alpha.
 
 ## SCF4. Actual-law construction and scope
 
-Start from the same original actual law used by NCF. The corrected
-field has the exact semimartingale forcing SCF2 on that law. Change the
-row only on a finite even annulus; finite equivalence retains that
-identity and adds the ordinary finite-annulus row-change term. The
-preceding cap estimates hold on each such new actual law, paid by its
-own stable moment envelope and corrected deterministic range.
+Start from the same MRP actual law used by NCF. The corrected field has
+the exact semimartingale identity SCF2 on that law. Change the row only
+on a finite even annulus E_n by its finite positive likelihood. The
+likelihood is purely discontinuous, so it has zero covariation with
+M^U's possible continuous martingale part. The added predictable drift
+is exactly
 
-The generator of q_alpha^g on a compact smooth test is continuous in
-the state, by the same dominated convergence argument as NCF6. Exhaust
+    (1/2)integral_(E_n)(q_alpha^g-k_t)D_w U_alpha^g nu(dw)dt.
+
+This uses the actual jumps of the continuous field along the physical
+path, not an Ito formula differentiating U_alpha. The preceding cap
+estimates therefore hold on each changed actual law. Any continuous
+martingale concavity correction is retained with its favorable sign.
+All estimates are paid by that changed law's own stable moment envelope
+and corrected deterministic range.
+
+The generator of q_alpha^g on a compact SMOOTH TEST is continuous in
+the state, by the same dominated convergence argument as NCF6. Its
+omitted-annulus error is controlled by that test's centered second
+differences and the structural row bound; no derivative of U_alpha
+is used in this generator passage. Exhaust
 the annuli, retain the initial tagged law, and use that existing
 compactness/predictable-decomposition argument. It identifies the exact
 common row q_alpha^g and passes SCF3--4. No new uniqueness theorem or

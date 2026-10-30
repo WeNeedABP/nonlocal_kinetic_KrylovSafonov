@@ -2,11 +2,16 @@
 
 Date: 2026-10-30. Author: `/root/bridge_intrinsic_energy`.
 Audited source: [SCF](geometry_smooth_corrector_sharp_family.md), Git blob
-`72f13db5579718203715b49c4e43d7aaca2d88d1`.
+`4630a5cc0cf525c547d89fac8a332de65764769c`.
 Dependency reread completely: NCF,
 `../2026-10-30-window/current_common_state_narrow_cap_field.md`, blob
 `4590b4f1ea7698d90135d2d112aff62c77958577`.
-Result: **NO GAP FOUND in the fixed-corrector construction and stated scope.**
+MRP also read completely: `../../sharp_profile_relaxed_martingale_realization_20261027a.md`,
+blob `24bf43568433987c8b6f000bae1ca60d227d8b25`.
+Result: **NO GAP FOUND in the corrected fixed-corrector construction and
+stated scope.** The current source explicitly repairs the earlier
+pointwise-generator wording: the inherited ancient U is continuous,
+not a classical field. The original-law martingale realization suffices.
 
 ## ASC1. Normalization and the sharp exponent
 
@@ -26,9 +31,12 @@ near-bit estimates have exactly the required O_g(alpha) scale.
 
 ## ASC2. Forced cap inequalities
 
-Linearity under the ORIGINAL row gives
-`A^k U_alpha^g=-(alpha/b_alpha)A^k g`. Its absolute value is at most
-`2alpha a_g(t)`. On an active cap, NCF3.1--3.2 apply to the corrected
+On MRP's ORIGINAL actual law, U_alpha(t,Z_t) is a true martingale.
+Apply the smooth-field Ito formula only to g. Linearity of these two
+semimartingale identities then gives the corrected field drift
+`-(alpha/b_alpha)A^(k_t)g`, whose absolute value is at most
+`2alpha a_g(t)`. No derivative or pointwise generator equation for
+U_alpha is required. On an active cap, NCF3.1--3.2 apply to the corrected
 field with the unchanged soft-sign threshold and unchanged fixed row
 interval. The corrector does not enter those row bounds.
 
@@ -48,12 +56,18 @@ sampling, clipping and squared-deficit argument then proves SCF4.
 
 ## ASC3. Actual-law passage and limitation
 
-At finite annuli the actual row change is equivalent and preserves the
-original semimartingale equation with its displayed corrector forcing.
-All estimates are paid on the changed law by its own moment envelope.
+At finite annuli the actual row change is equivalent and its likelihood
+is purely discontinuous. Its predictable covariation with the corrected
+field is the paired finite-annulus jump term. A possible continuous
+martingale part of the original continuous U has zero covariation with
+that likelihood; its cap local-time contribution has the favorable
+concavity sign. Thus the exact original-law semimartingale identity and
+its displayed corrector forcing are sufficient. All estimates are paid
+on the changed law by its own moment envelope.
 The final common row is continuous in state at each nonzero increment;
 compact smooth tests have the uniform centered-difference domination
-needed in NCF6. The same annulus-exhaustion and fixed-horizon diagonal
+needed in NCF6. This domination concerns the smooth TEST, not U_alpha.
+The same annulus-exhaustion and fixed-horizon diagonal
 construction applies, retaining the initial tagged law.
 
 Thus a FIXED admissible g yields a valid corrected common sharp family.

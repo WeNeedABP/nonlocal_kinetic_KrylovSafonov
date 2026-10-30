@@ -2,7 +2,9 @@
 
 Date: 2026-10-30. Author: `/root/matrix_source_trace`.
 Status: proved fixed-window corrector and actual-law comparison lemmas,
-using SCF/NCF's established construction. These repair the self-indexed
+using SCF/NCF's established construction through the original MRP
+martingale realization. The ancient U_alpha is only continuous; no
+classical Ito formula for it is used. These repair the self-indexed
 approximation problem for this particular short terminal class. They do
 not impose a scalar forward equation over a nonvanishing time interval.
 
@@ -68,35 +70,54 @@ classifier argument.
 
 This conclusion also permits a sequence phi=phi_alpha,h=h_alpha,
 provided KTC1 and the sup norm remain uniformly bounded. At each fixed
-alpha the corrector is classical and the row construction is valid;
-the limiting law is identified through relaxed actual-row compactness,
+alpha only the corrector g is required to be classical; the continuous
+U_alpha is handled by SCF's original-law martingale and finite-annulus
+row changes. The limiting law is identified through actual-row compactness,
 not by claiming that the oscillating corrected row has a pointwise limit.
 
 ## KTC3. Keep the actual baseline past unchanged
 
-Let P_(0,alpha) be an existing NCF baseline law with its explicit state
-row q_alpha^0. The corrected selected row q_alpha^g equals q_alpha^0
-before T-h, because g is identically zero there and its anchor
-normalization is one.
+Choose P_(0,alpha) to be an NCF baseline law obtained from its
+finite-annulus changes of ONE fixed MRP original law, retaining a
+sequence of those approximants that converges to it. Its selected
+state row is q_alpha^0. This specifies the baseline realization; it
+does not assert that every possible solution of that row has the
+additional field semimartingale properties.
 
-One can construct the corrected actual law P_(phi,h,alpha) so that its
-complete tagged past through T-h has EXACTLY the baseline distribution.
-Start from P_(0,alpha), change q_alpha^0 to q_alpha^g only on a finite even
-mark annulus and only in the cutoff time window, using the finite positive
-likelihood. That likelihood is identically one up to T-h. Exhaust the
-annuli while retaining the old past as part of the joint path space.
-Uniform stable bounds give tightness, and continuity of each selected
-state generator identifies q_alpha^g as in NCF6. At each compact state
-localization the omitted-mark generator tends to zero uniformly; this
-is the ordinary C2 small-mark and alpha<sigma tail bound for the fixed
-classical field and corrector. On the limiting actual law, the local
-forced-cap identity and its own stable overshoot envelope give the global
-KTC2 budgets directly. A finite-annulus likelihood norm is not used.
+The corrected selected row q_alpha^g equals q_alpha^0 before T-h,
+because g is identically zero there and its anchor normalization is
+one. On the SAME MRP reference law and the SAME finite annulus E_n,
+form two positive likelihoods: one changes the original predictable
+row to q_alpha^0 on E_n, and the other changes it to q_alpha^g on E_n.
+Their likelihood processes agree identically through T-h. Conditional
+expectation of their terminal likelihoods therefore shows that their
+complete tagged physical past distributions through T-h are exactly
+the same.
 
-Equality of the past distributions passes to the limit; the structural
-jump bound excludes a jump at the deterministic joining time. This is a
-past-preserving actual-law construction, not a uniqueness assertion or
-an assumed common Markov transition semigroup.
+Take the annular sequence already converging to P_(0,alpha). The
+corrected laws are tight by the shared stable bounds; a further
+subsequence gives a corrected law P_(phi,h,alpha). On EACH corrected
+annular law, SCF's exact MRP-semimartingale plus smooth-g forcing
+identity supplies the two paid cap estimates. Their own range and
+moment bounds make those estimates uniform in the annulus. SCF/NCF's
+cap and actual-row passage therefore identifies q_alpha^g and the
+KTC2 budgets on the corrected limit simultaneously.
+
+The generator omitted-annulus error here is for compact SMOOTH TESTS,
+whose centered differences are bounded by C min(1,|w|²); it tends to
+zero uniformly in state by the structural row bounds. It is not an
+estimate of an unproved second derivative of U_alpha, and no raw
+full-generator equation for U_alpha under an arbitrary baseline law
+is invoked. Its possible continuous field-martingale part is handled
+by the original finite-annulus semimartingale construction.
+
+Equality of the complete past distributions passes to these limits;
+the structural jump estimate excludes a jump at the deterministic
+joining time. Countably many fixed correctors can be treated along a
+common further diagonal while keeping the selected baseline limit.
+This proves the required past-preserving actual-law construction with
+its cap budgets, without a uniqueness assertion or an assumed common
+Markov transition semigroup.
 
 ## KTC4. A row-independent ballistic comparison
 

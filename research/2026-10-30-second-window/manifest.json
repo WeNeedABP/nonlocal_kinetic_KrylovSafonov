@@ -161,6 +161,13 @@
       "summary": "Smooth reversible OU approximation, one joint parameter limit and weighted actual endpoint disintegration realize the zero-remainder dilation bridge while preserving the complete existing physical law."
     },
     {
+      "path": "research/2026-10-30-second-window/bridge_audit_bounded_path_correctors.md",
+      "sha": "09d253459213a8d0b2227122a5c63e1adcfd4ac4",
+      "bytes": 8824,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
+    },
+    {
       "path": "research/2026-10-30-second-window/bridge_audit_bounded_stein_kernel.md",
       "sha": "192eabd7d1e1e48e5b386a8c8e237c979fb6e82b",
       "bytes": 3733,
@@ -168,11 +175,53 @@
       "summary": "Frozen mathematical reconstruction; exact reviewed source hashes, verdict and scope are in the file. No full-target conclusion inferred."
     },
     {
+      "path": "research/2026-10-30-second-window/bridge_audit_centered_increment_entropy.md",
+      "sha": "78bda8a98d6fa3b5c0eb22bbdae217e65c51d084",
+      "bytes": 6004,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_classical_cylinder_repair.md",
+      "sha": "437045a308e025cd96f44a227cff04ac053aa0ee",
+      "bytes": 7184,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
+    },
+    {
       "path": "research/2026-10-30-second-window/bridge_audit_countable_corrector_label.md",
       "sha": "68b3cd292b2edcaeecbc6075b3e8c110dff7bc16",
       "bytes": 3093,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Frozen mathematical reconstruction; exact reviewed source hashes, verdict and scope are in the file. No full-target conclusion inferred."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_discounted_log_gate.md",
+      "sha": "3110276ec5dfbc485d566b1b18b6026af32c49c2",
+      "bytes": 6059,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_disjoint_clock_channels.md",
+      "sha": "7f6be5a3688103694cb01b7b5be0854163c282e2",
+      "bytes": 6802,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_endpoint_information.md",
+      "sha": "0a07c167260e3f9ffa15dca31e0b2d0f8912c218",
+      "bytes": 6050,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_endpoint_weighted_flux.md",
+      "sha": "b5cba4345ddd0aa65c07b4c3840cef76a523d74a",
+      "bytes": 5513,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
     },
     {
       "path": "research/2026-10-30-second-window/bridge_audit_equivalent_bessel_flux.md",
@@ -187,6 +236,34 @@
       "bytes": 5379,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Frozen mathematical reconstruction; exact reviewed source hashes, verdict and scope are in the file. No full-target conclusion inferred."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_finite_probe_scalarization.md",
+      "sha": "8046848cfbdd874d667379daddd27be14e77b62d",
+      "bytes": 11155,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_future_birth_entropy.md",
+      "sha": "29a6f1bc095dafee8cb0f4f99e0d8efafa8b0257",
+      "bytes": 5112,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_global_raw_curvature_value.md",
+      "sha": "b136f227e0a51d97bad4142b2c1d7f999962d012",
+      "bytes": 6185,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_global_receiver_duality.md",
+      "sha": "5d18ddd7b4ded7b3052039de766b4a9975a1384b",
+      "bytes": 7108,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
     },
     {
       "path": "research/2026-10-30-second-window/bridge_audit_matching_corrector_obstruction.md",
@@ -225,10 +302,38 @@
     },
     {
       "path": "research/2026-10-30-second-window/bridge_audit_smooth_corrector_family.md",
-      "sha": "05b4a1ea5b52dd39f104dcd85b1e8fea7eb94e2c",
-      "bytes": 3325,
+      "sha": "9144ee2ed25fe8a3b73921fafd94c17d7e0bfe77",
+      "bytes": 4273,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Frozen mathematical reconstruction; exact reviewed source hashes, verdict and scope are in the file. No full-target conclusion inferred."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_tagged_raw_curvature.md",
+      "sha": "a0d8d9c8d3bbdac689ded237aead3cc366d44e10",
+      "bytes": 7446,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_terminal_doob_telescope.md",
+      "sha": "034460d8b918ae250fb20517857930cadb975b16",
+      "bytes": 7746,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_terminal_kinetic_correctors.md",
+      "sha": "49198224c5f56ec6b84c974b249e64c7edc90bd3",
+      "bytes": 4523,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_terminal_source_conversion.md",
+      "sha": "b7526b46a7476c0f69d149be445fe6f7c12ef8bf",
+      "bytes": 7069,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
     },
     {
       "path": "research/2026-10-30-second-window/bridge_audit_universal_flux_score.md",
@@ -236,6 +341,13 @@
       "bytes": 4160,
       "status": "SCOPED INDEPENDENT AUDIT",
       "summary": "Frozen mathematical reconstruction; exact reviewed source hashes, verdict and scope are in the file. No full-target conclusion inferred."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_universal_markov_realization.md",
+      "sha": "ad452fbc42a39d79c3d62b8f8ba1083f8c3f5483",
+      "bytes": 6671,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
     },
     {
       "path": "research/2026-10-30-second-window/bridge_centered_error_gaussian_gain.md",
@@ -266,6 +378,13 @@
       "summary": "Rare symmetric posterior satellites defeat an estimate of rank-power matrix tilt deficit by bounded-tilt true information; no actual evolving-law counterexample asserted."
     },
     {
+      "path": "research/2026-10-30-second-window/bridge_spectral_kernel_information_capacity.md",
+      "sha": "e0d8e9a49dd7614e113bcbaab1b7f778b01b13bb",
+      "bytes": 9236,
+      "status": "CHECKED AUXILIARY THEOREM",
+      "summary": "Gaussian minmax eigenvalue comparison gives an actual Hilbert-Schmidt transition kernel and finite du/u integrated endpoint mutual information; arbitrary incoming history is not erased."
+    },
+    {
       "path": "research/2026-10-30-second-window/bridge_weighted_power_remainder.md",
       "sha": "0cca1c6efb84d707c3485c2c5349ed5f133bd127",
       "bytes": 6390,
@@ -287,11 +406,32 @@
       "summary": "Explicit bounded uniformly positive Stein kernel for every even bounded Gaussian tilt in all dimensions; exact dilation marginals and zero-remainder combined flux. Actual realization supplied by SDR."
     },
     {
+      "path": "research/2026-10-30-second-window/clock_centered_increment_entropy_current.md",
+      "sha": "8559feb0e9ae4eb2651b2b6d3c0988cb68d5887a",
+      "bytes": 10028,
+      "status": "CHECKED AUXILIARY ESTIMATE",
+      "summary": "Actual posterior increment current costs q u min(1,q u leverage) times relative entropy, with both fraction endpoints and the positive anti-heat Fisher expenditure retained."
+    },
+    {
       "path": "research/2026-10-30-second-window/clock_discounted_cohort_gaussian_current_gate.md",
       "sha": "6c147008b0af2bd9b2c381b977298893cf4978bf",
       "bytes": 10389,
       "status": "CHECKED CONDITIONAL GATE",
       "summary": "Actual discounted cohorts at fixed Gaussian velocity width force h times the ordered signed current to diverge under singular base; a C/h upper current estimate remains open."
+    },
+    {
+      "path": "research/2026-10-30-second-window/clock_discounted_logarithmic_current_gate.md",
+      "sha": "a90ce3d90940162518c9cd5096096f0b22d6f76b",
+      "bytes": 10688,
+      "status": "CHECKED CONDITIONAL GATE",
+      "summary": "Direct logarithmic collision/source bounds give h times signed current diverging under singular base at one fixed velocity width; a C/h upper bound remains open."
+    },
+    {
+      "path": "research/2026-10-30-second-window/clock_disjoint_birth_probe_channels.md",
+      "sha": "0232fe7c171b01ec675076e2812631088fec4909",
+      "bytes": 16019,
+      "status": "CHECKED ACTUAL CONSTRUCTION",
+      "summary": "Common-q truncation retains bridge tilts and the exact bit; independent birth/probe flags preserve predictable Palm identities, transverse sources and first-moment currents."
     },
     {
       "path": "research/2026-10-30-second-window/clock_equivalent_bessel_matrix_flux.md",
@@ -355,6 +495,34 @@
       "bytes": 15778,
       "status": "CHECKED ACTUAL-LAW THEOREM",
       "summary": "Progressive marking, causal conditional disintegration and exact Palm insertion give infinite-activity replicas preserving complete original canonical laws; no common-position smoothing."
+    },
+    {
+      "path": "research/2026-10-30-second-window/clock_temperature_scaling_entropy_edge.md",
+      "sha": "f396dd43585336b7c1e21cf8e1ce37ebb1e83ae5",
+      "bytes": 4455,
+      "status": "AUTHOR DERIVATION; REVIEW PENDING",
+      "summary": "Exact temperature-dependent fraction integral improves the error constant, while a Gaussian calculation leaves terminal entropy coefficient above one; no free absorption."
+    },
+    {
+      "path": "research/2026-10-30-second-window/clock_terminal_doob_entropy_telescope.md",
+      "sha": "964b6c819c192f297abdef3a1b6b4aca9429a656",
+      "bytes": 16647,
+      "status": "CHECKED AUXILIARY THEOREM",
+      "summary": "One terminal entropy budget pays all actual bridge Doob currents; independent flags cancel the old bridge drift and give O(log(1/h)) relative energy. Intermediate families are not physical cohorts."
+    },
+    {
+      "path": "research/2026-10-30-second-window/clock_terminal_rectangle_source_conversion.md",
+      "sha": "074736d894f99e5f89827fe86b9ce5c4ef1e84bd",
+      "bytes": 10866,
+      "status": "CHECKED EXACT SOURCE CONVERSION",
+      "summary": "Two-time ordinary-filtration family, future-birth remainder and small-strip martingale bound recover the receiving-minus-incoming source exactly at fixed smoothing; ordered spatial trace remains."
+    },
+    {
+      "path": "research/2026-10-30-second-window/clock_terminal_weighted_increment_current.md",
+      "sha": "f42941a059ff41fe78c6843cff2ccc7011efd449",
+      "bytes": 7594,
+      "status": "AUTHOR DERIVATION; REVIEW PENDING",
+      "summary": "Extends centered-increment estimates to varying terminal Doob weights using within-history entropy and EIC contraction; between-history leverage and terminal entropy edge remain explicit."
     },
     {
       "path": "research/2026-10-30-second-window/clock_universal_bridge_flux_score.md",
@@ -581,11 +749,18 @@
       "summary": "Reconstructs actual transverse source, compact normal continuity, stable maximal estimate and occupancy rather than hitting-time argument."
     },
     {
+      "path": "research/2026-10-30-second-window/geometry_bounded_compensator_likelihood_loss.md",
+      "sha": "f78e47437432aafdfca3751d6c19458ee6a2ee05",
+      "bytes": 3780,
+      "status": "AUTHOR DIAGNOSTIC; REVIEW PENDING",
+      "summary": "A finite-rate count model with pathwise bounded compensator and sharp exponential moments still loses O(alpha) cost under a fixed unbounded likelihood; not a kinetic counterexample."
+    },
+    {
       "path": "research/2026-10-30-second-window/geometry_bounded_path_martingale_correctors.md",
-      "sha": "955b9df05c75602e32b6a2920c61c376d24a8102",
-      "bytes": 12075,
-      "status": "AUTHOR DERIVATION; AUDIT PENDING",
-      "summary": "Finite-cutoff canonical Doob correctors give sharp original-field receiver budgets uniformly for arbitrary bounded alpha-dependent path payoffs; no scalar residual closure."
+      "sha": "78ccdd1bdbd98eb71c6d87ee75c8e00157dfb2b9",
+      "bytes": 12313,
+      "status": "CHECKED REPAIRED AUXILIARY FAMILY",
+      "summary": "PCR-repaired finite-cutoff Doob correctors preserve sharp receiver budgets uniformly for bounded alpha-dependent path payoffs; original continuous profile is never differentiated."
     },
     {
       "path": "research/2026-10-30-second-window/geometry_bounded_pressure_flux_and_killing_obstruction.md",
@@ -607,6 +782,13 @@
       "bytes": 15464,
       "status": "CHECKED AUXILIARY THEOREM",
       "summary": "Actual fullstable Gaussian moment family, exact current and scale identities, positive gain and source payment give a valid kinetic cone; ordered spatial face remains open."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_common_baseline_finite_probe_obstruction.md",
+      "sha": "c82d402552d64d6f30843571d0256bb28edae37f",
+      "bytes": 8892,
+      "status": "AUTHOR DIAGNOSTIC; REVIEW PENDING",
+      "summary": "One Borel occupation payoff separates a readable baseline from the scalar law, while a static full-support construction admits bounded reweightings for every fixed finite continuous family; no kinetic counterexample."
     },
     {
       "path": "research/2026-10-30-second-window/geometry_common_label_self_indexed_approximation_obstruction.md",
@@ -658,6 +840,13 @@
       "summary": "Exact selector algebra and relaxed finite-probe dual expose original contrast debt, missing global-minimizer identification and O(1/alpha) multiplier control; feasibility unproved."
     },
     {
+      "path": "research/2026-10-30-second-window/geometry_finite_probe_scalarization_from_annular_stability.md",
+      "sha": "babe5ce19f7d6d57fba5f5a0855d46aa5cdcaa43",
+      "bytes": 17319,
+      "status": "CHECKED FINITE-FAMILY THEOREM",
+      "summary": "For every fixed finite smooth tagged family, scalar perturbation Gram positivity plus stopped annular changes produce exact zero residual at C_family alpha cost and bounded dual maximizers. No countable closure."
+    },
+    {
       "path": "research/2026-10-30-second-window/geometry_fixed_source_log_cancellation_obstruction.md",
       "sha": "f594efa373bed1d52b6efa244a166b6ae9cda196",
       "bytes": 10203,
@@ -691,6 +880,20 @@
       "bytes": 11648,
       "status": "CHECKED",
       "summary": "Actual bounded-jump source reduction retains the spatial bit, global moments, bounded self-source, postbirth coverage and a variable full-rank receiving matrix; pays EPD spatial exhaustion at every order."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_global_raw_curvature_value.md",
+      "sha": "42e6198154c0ceaee97515b455f0f98026d9175e",
+      "bytes": 14280,
+      "status": "CHECKED ENRICHED VARIATIONAL CLASS",
+      "summary": "Pays raw curvature AND actual continuous BV source variation/square in an enriched class; bounded stopped annular changes preserve sharp cost, optional deficits and jump energy."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_global_receiver_value_and_scalar_duality.md",
+      "sha": "f004f50067ac58177ceb56e795317537fb9e7f98",
+      "bytes": 16261,
+      "status": "CHECKED GENUINE VARIATIONAL CLASS",
+      "summary": "Receiver cost on existing full actual laws gives bounded-payoff global optimizers and original-field readability; fixed finite-family coercivity is supplied separately by FPS."
     },
     {
       "path": "research/2026-10-30-second-window/geometry_kinetic_replica_inverse_energy.md",
@@ -771,17 +974,24 @@
     },
     {
       "path": "research/2026-10-30-second-window/geometry_smooth_corrector_sharp_family.md",
-      "sha": "72f13db5579718203715b49c4e43d7aaca2d88d1",
-      "bytes": 6525,
-      "status": "CHECKED AUXILIARY FAMILY",
-      "summary": "Any fixed smooth corrector retains both anchors, common state row and sharp O(alpha) budgets with explicit norm dependence; original-row forcing retained."
+      "sha": "4630a5cc0cf525c547d89fac8a332de65764769c",
+      "bytes": 7995,
+      "status": "CHECKED REPAIRED AUXILIARY FAMILY",
+      "summary": "Uses the actual original-profile martingale and Ito only for the added smooth corrector; finite-annulus Girsanov retains continuous field martingale components and sharp budgets."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_tagged_raw_curvature_and_scalar_corrector.md",
+      "sha": "afc999334f3c6f3c8ddb0922259e0e5ea9697632",
+      "bytes": 13715,
+      "status": "CHECKED ACTUAL-LAW CONSTRUCTION",
+      "summary": "Tagged annular changes from the continuous-profile martingale yield raw curvature and actual BV-source L1/L2 budgets; exact scalar corrector cancellation does not provide new-law stopping control."
     },
     {
       "path": "research/2026-10-30-second-window/geometry_terminal_kinetic_corrector_comparison.md",
-      "sha": "8f553749528e291c0cc49f9cbd29f5d6084141b5",
-      "bytes": 8407,
-      "status": "AUTHOR DERIVATION; AUDIT PENDING",
-      "summary": "Transported terminal correctors have uniform integrated source budget; exact common-past and ballistic comparison transfer a good baseline terminal approximation to its matching law, with time-trace caveats."
+      "sha": "07c3dd967f8644014e6fb3bf7ca3d0e2b3b07fc8",
+      "bytes": 9557,
+      "status": "CHECKED REPAIRED AUXILIARY COMPARISON",
+      "summary": "Synchronized finite-annulus changes preserve a selected baseline past; transported terminal correctors have uniform integrated forcing and paid ballistic comparison at baseline-good times."
     },
     {
       "path": "research/2026-10-30-second-window/geometry_weighted_power_production_requirement.md",
@@ -903,6 +1113,13 @@
       "summary": "Reconstructs GHT,DGC,BIE including conditional mixtures, and WOR with exact source hashes; target remains unresolved."
     },
     {
+      "path": "research/2026-10-30-second-window/root_audit_terminal_doob_telescope.md",
+      "sha": "a08067801da23f3044b6eff8936298b5e1fb33aa",
+      "bytes": 5691,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion."
+    },
+    {
       "path": "research/2026-10-30-second-window/root_audit_uniform_source_and_positive_potential.md",
       "sha": "d20676f52fec86b4d3c5b600ec29ef5942146e98",
       "bytes": 7559,
@@ -922,6 +1139,13 @@
       "bytes": 8796,
       "status": "CHECKED",
       "summary": "Independent exact averaged-source/cohort reconstruction and raw entropy C+log(1+1/(qh)); path-space fixed-rate lower bound. A changing-source diagonal does not close fixed-source RSE."
+    },
+    {
+      "path": "research/2026-10-30-second-window/root_classical_cylinder_corrector_repair.md",
+      "sha": "95bd907397a82270b93e66aa7fa0bdcbdca8e842",
+      "bytes": 9713,
+      "status": "CHECKED INPUT REPAIR",
+      "summary": "Replaces unsupported classical ancient-profile premise by separate bounded classical approximants, pointwise Pucci row selection, paid exits/cutoffs and the original continuous classifier."
     },
     {
       "path": "research/2026-10-30-second-window/root_coherent_birth_path_entropy.md",
@@ -945,11 +1169,25 @@
       "summary": "General coherent path comparison and sharp first logarithmic threshold for this observation protocol; additive laws have mutually singular observed paths at/below threshold, also after bounded-jump conditioning. Not a target disproof."
     },
     {
+      "path": "research/2026-10-30-second-window/root_endpoint_weighted_bridge_flux.md",
+      "sha": "816b4fbec12fe4f69799c8a035574a5f46948465",
+      "bytes": 9738,
+      "status": "CHECKED EXACT WEAK FLUX",
+      "summary": "Nonnormalized endpoint-weighted bridge current has exact variance and entropy energy, with physical scaling and base-channel rate retained before acceptance."
+    },
+    {
       "path": "research/2026-10-30-second-window/root_full_covariance_matrix_current.md",
       "sha": "b528db68bfa9fc4b2d5c25252184e31d733259ee",
       "bytes": 11103,
       "status": "CHECKED EXACT IDENTITIES",
       "summary": "Full covariance removes the absolute mixed debit; fullstable source pays conditional Schur variance, which degenerates at ordered spatial face. Torus projection retains full jumps and avoids raw velocity moments."
+    },
+    {
+      "path": "research/2026-10-30-second-window/root_future_birth_entropy_bracket.md",
+      "sha": "5f4c97e7bbf27c9abf7e7344d290810df59e35ac",
+      "bytes": 6670,
+      "status": "CHECKED LOCAL ENTROPY LEMMA",
+      "summary": "A positive supermartingale ending at zero with cap K has total jump/continuous entropy bracket at most K; actual endpoint-posterior bridge currents are paid, with clock-conditioning and left-edge caveats retained."
     },
     {
       "path": "research/2026-10-30-second-window/root_hyperplane_source_entropy_cancellation.md",
@@ -980,9 +1218,23 @@
       "summary": "A fixed structural p>1 absorbs different-row observed collision into inverse-age damping; transverse source and weighted zero-age trace are paid, spatial transport remains."
     },
     {
+      "path": "research/2026-10-30-second-window/root_stein_bridge_endpoint_information.md",
+      "sha": "f8afd8a14ecfd53f86260429ac199ab7586c5f84",
+      "bytes": 9963,
+      "status": "CHECKED AUXILIARY THEOREM",
+      "summary": "Endpoint L2 and entropy contraction pass to the actual dilation bridge; fixed incoming history is retained and no incoming-posterior bound is inferred."
+    },
+    {
+      "path": "research/2026-10-30-second-window/root_universal_markov_stein_realization.md",
+      "sha": "1f43e4e251e40b96d9b2bfac37e827fccf7dbe1f",
+      "bytes": 11347,
+      "status": "CHECKED ACTUAL-LAW THEOREM",
+      "summary": "Closed-form resolvent convergence and stationary path tightness give a Borel Markov Stein realization for EVERY bounded even Gaussian tilt, with exact original-future Doob projections."
+    },
+    {
       "path": "research/2026-10-30-second-window/update_index.py",
-      "sha": "a9ca9acdbf3d3cabe7aaa60de3ac5708198bba51",
-      "bytes": 37659,
+      "sha": "de5865145a207bab4b21a852caef9533fb023ea8",
+      "bytes": 44950,
       "status": "EXECUTED UTILITY",
       "summary": "Generates exact Git-blob hashes for this run's research artifacts and refreshes current summary navigation."
     }

@@ -1,15 +1,15 @@
 # Active second continuation — 30 October 2026
 
-NEW fixed eight-hour window: **2026-10-30T14:32:40Z to 22:32:40Z**. The unrestricted target remains **UNRESOLVED**. Read [checkpoint.md](checkpoint.md), [current source/result index](research/2026-10-30-second-window/SOURCE_INDEX.md), and the [execution record](execution_window_20261030_second_8h.md). The current results include an exact same-law infinite-activity Gaussian-tilt clock, actual replica and operational-bridge nonconcentration estimates, fixed transverse-source entropy and power damping, and precisely audited covariance/relative-edge interfaces. WPP states the unblurred transport gate; an actual zero-remainder all-dimensional Stein dilation bridge, full-power reference rectangles from arbitrary initial laws, exact positive matrix potentials, discounted fixed-observation current criteria and countable common-label corrector families are now available. The signed incoming posterior, ordered spatial trace and evolving-row telescope remain under investigation. The unrestricted spatial production and raw-label communication remain open.
+NEW fixed eight-hour window: **2026-10-30T14:32:40Z to 22:32:40Z**. The unrestricted target remains **UNRESOLVED**. Read [checkpoint.md](checkpoint.md), [current source/result index](research/2026-10-30-second-window/SOURCE_INDEX.md), and the [execution record](execution_window_20261030_second_8h.md). The current results include an exact same-law infinite-activity Gaussian-tilt clock, actual replica and operational-bridge nonconcentration estimates, fixed transverse-source entropy and power damping, and precisely audited covariance/relative-edge interfaces. WPP states the unblurred transport gate; an all-parameter Markov zero-remainder Stein dilation bridge, endpoint information/weighted-flux bounds, full-power reference rectangles, positive matrix/Bessel potentials, and a logarithmic discounted-current criterion are now available. Actual terminal Doob currents share one entropy budget. Corrected continuous-profile variational classes support exact scalar residual zero for each fixed finite smooth tagged family at family-dependent sharp cost. Countable scalar closure, the signed incoming posterior and the ordered spatial trace remain under investigation. The unrestricted spatial production and raw-label communication remain open.
 
 FILE: README.md
-SOURCE_HASH: 97818f7ea55c880f9a16e239e11860d0834792eb
+SOURCE_HASH: 5458ecd9850ed7c64e88f30f438205b863510d96
 SUMMARY: Current authoritative procedure, target/checkpoint, execution record or source navigation; exact linked proofs retain their scopes.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actual spatial communication remain open.
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.
 
 FILE: checkpoint.md
-SOURCE_HASH: 4427fd41c1eecef12b761820a587992af4ce3136
+SOURCE_HASH: ea40aaa5837a3a281363796d615a89e5bc0aab3a
 SUMMARY: Current authoritative procedure, target/checkpoint, execution record or source navigation; exact linked proofs retain their scopes.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actual spatial communication remain open.
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.
@@ -21,13 +21,13 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actu
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.
 
 FILE: execution_window_20261030_second_8h.md
-SOURCE_HASH: 8846f2e5f2c37e8df9f59a8efec0171a37c0ead1
+SOURCE_HASH: d8924a4dbddd5da11ea0036966ebf3cec0ed95c3
 SUMMARY: Current authoritative procedure, target/checkpoint, execution record or source navigation; exact linked proofs retain their scopes.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actual spatial communication remain open.
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.
 
 FILE: research/2026-10-30-second-window/SOURCE_INDEX.md
-SOURCE_HASH: d66d76d0f0cf460fa095bf089ebddd9a1e2abaf5
+SOURCE_HASH: 29ff7f08f87ae884e5b1367e836c9a8159bf694c
 SUMMARY: Current authoritative procedure, target/checkpoint, execution record or source navigation; exact linked proofs retain their scopes.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The same-law scalar forward identity and actual spatial communication remain open.
 READ_NEXT: Current index and the exact proof/remaining-obligation sections.

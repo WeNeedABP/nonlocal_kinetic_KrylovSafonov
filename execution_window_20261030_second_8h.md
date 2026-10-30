@@ -37,6 +37,18 @@ The explicit eight-hour authorization governs over the inherited four-hour wordi
 
 - 20:04:04 UTC: sixth preservation milestone prepared. Explicit all-dimensional bounded positive Stein kernel and measurable actual dilation bridge audited; its combined score has zero error. Full-power reference rectangle now allows every initial probability law. Exact positive matrix potential and countable corrector label refinements retained. Elapsed 5:31:24; target unresolved and research active.
 
+- 20:14:42 UTC: sixth milestone verified on upstream main at 7678a0c9a202fa38d13489b3e2dae47beeda76e5, tree 367e49bb94cdc3150260c5b50e2d5c6159f19f5a; all 146 frozen files and 3414 full-tree entries checked, unrelated blobs unchanged. Elapsed 5:42:02; active research continues.
+
+- 20:50:02 UTC: full MRP dependency audit found the ancient-profile classical-regularity gap. Concrete semimartingale, enriched-class and classical-cylinder repairs are being audited; no target conclusion was claimed. Fixed deadline unchanged.
+
+- 21:14:19 UTC: elapsed 6:41:39. Corrected continuous-profile constructions
+  and PCR/PMC repair independently audited. Exact finite-family tagged
+  scalarization FPS, terminal Doob entropy telescope DTE and two-time
+  physical source conversion TSC passed independent reconstruction.
+  The localized future-birth entropy bracket and varying-weight current
+  repair are being checked. Seventh preservation milestone preparation
+  begins; research remains active.
+
 ## Persistence rules
 
 Root owns shared checkpoint/README/SUMMARY and publication. New mathematical work is under research/2026-10-30-second-window/. Previous checkpoint and overview are preserved there. Complete-base-tree commits followed by expected-head non-force main updates preserve unmaterialized upstream entries. A publication receipt will distinguish prepared, committed and upstream-verified states.

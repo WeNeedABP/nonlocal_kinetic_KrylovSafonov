@@ -6,7 +6,9 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new authorized eight-hou
 
 REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov; remote branch main; GIT_SYNC COMMIT_AND_PUSH. Recovered head 6dfe5ae886692242db39612787ae69063262c6ec, complete 3270-entry remote tree; base tree 00665cc0bc24614000d6522439b82abd25d3aea5. Local selected-source workspace: /workspace/scratch/150e915656ec/nonlocal_kinetic_KrylovSafonov. No initial local checkout or unrelated work. Direct clone failed at configured proxy; authenticated GitHub connector reads and complete-base-tree commits are available. Preserve all unmaterialized entries and use expected-head non-force updates. No AGENTS.md exists in recovered tree.
 
-EXECUTION: AUTO. New PROJECT_WINDOW_BUDGET 8 hours, including orientation. OBSERVED START 2026-10-30T14:32:40Z; FIXED DEADLINE 2026-10-30T22:32:40Z (15:32:40 to 23:32:40 Europe/Zurich). Keep this deadline fixed across resumptions of this run. The explicit eight-hour authorization supersedes legacy four-hour wording and all earlier expired windows.
+EXECUTION: AUTO. New PROJECT_WINDOW_BUDGET 8 hours, including orientation. OBSERVED START 2026-10-30T14:32:40Z; FIXED DEADLINE 2026-10-30T22:32:40Z (Etc/UTC). Keep this deadline fixed across resumptions of this run. The explicit eight-hour authorization supersedes legacy four-hour wording and all earlier expired windows.
+
+CURRENT_RESUME_POINTER: The newest mathematical state is the final milestone section below, not the historical orientation actions. As of 21:11:10 UTC, exact finite smooth tagged scalar probes are feasible at family-dependent O(alpha) cost; no countable closure is proved. Terminal Doob entropy currents are paid globally, and the physical two-time source conversion is under audit. The ancient-profile classical-input correction is repaired and independently audited. The fixed deadline remains active.
 
 ## Exact authoritative target
 
@@ -463,3 +465,158 @@ checking bounded Doob path-martingale corrections at finite cutoff,
 where source cost may depend only on the bounded payoff and not its
 spatial derivatives. Each route still must preserve the original
 O(alpha) classification precision and the exact target's quantifiers.
+
+## Sixth publication receipt — 2026-10-30 20:14:42 UTC
+
+Verified upstream main: `7678a0c9a202fa38d13489b3e2dae47beeda76e5`. Complete tree: `367e49bb94cdc3150260c5b50e2d5c6159f19f5a`. All 146 frozen snapshot files and 3414 complete-tree entries were checked; 39 task-owned blobs changed and unrelated blobs were preserved. Non-force update used the exact expected fifth head. This receipt was written after the sixth publication and will enter the next milestone. Exact target remains unresolved; research continues to the fixed 22:32:40 UTC deadline.
+
+## Material dependency correction — ancient profile regularity
+
+At approximately 20:44--20:50 UTC the root and independent auditors read
+MRP in full and identified an unsupported premise in some newly written
+variational/corrector notes. The authoritative ancient U_alpha is
+CONTINUOUS, not known C1/C2. Its original-law martingale can have a
+continuous part even though physical velocity has none. Exact source:
+sharp_profile_relaxed_martingale_realization_20261027a.md, Git blob
+24bf43568433987c8b6f000bae1ca60d227d8b25, especially MRP1/MRP5.
+
+The correct repair is now explicit in the sources. SCF uses the actual
+MRP martingale plus Ito only for the smooth added corrector. KTC uses
+synchronized finite-annulus changes of one MRP reference, preserving the
+selected baseline past. TRC uses finite-annulus Girsanov and a full-law
+supermartingale limit, retaining any continuous field martingale and BV
+source defect. GVR is a value over full EXISTING actual laws with a
+bounded receiver cost and needs no derivative of U. GCV is restricted to
+ENRICHED actual laws carrying the field's martingale/BV decomposition,
+and its cost explicitly includes source variation and its square.
+Raw curvature alone is not claimed to manufacture that decomposition.
+
+PMC is repaired through root_classical_cylinder_corrector_repair.md:
+separate globally bounded classical W_alpha approximate U_alpha on large
+cylinders; forcing, finite-cutoff omission, exit overshoot and far receiver
+errors are paid before using the original U_alpha sharp classifier.
+Renewed independent audits of PCR and corrected PMC found no gap in
+their stated scope. Older audit verdicts on the
+unsupported classical input are superseded by the revised source/audit
+pairs. No target theorem was inferred from that gap, and the Stein kernel,
+Markov bridge, information, exact matrix-potential and actual source-clock
+identities are independent of the unsupported regularity premise.
+
+## Seventh mathematical milestone — active at 21:14:19 UTC
+
+Observed elapsed wall time: 6:41:39. The fixed deadline remains
+22:32:40 UTC. This is a persistence milestone; substantive execution
+continues. The exact authoritative target above remains UNRESOLVED.
+
+### Completed constructions and their audited scopes
+
+- **PCR/PMC correction:** The classical-cylinder repair and corrected
+  bounded path-corrector proof passed independent reconstruction. The
+  actual ancient U_alpha remains continuous. Separate bounded classical
+  W_j carry the finite-cutoff construction, pointwise Pucci row selection,
+  exit/range estimates and Hessian cutoff. The original U_alpha alone
+  supplies the sharp classifier. SCF/KTC, TRC, GVR and GCV have likewise
+  been repaired to use actual semimartingale identities and the stated
+  enriched class. The unsupported classical-U premise is not retained.
+- **TRC/GVR/GCV:** Tagged raw-curvature selection from the original MRP
+  martingale gives E(K+K^2+TV(S)+TV(S)^2)<=C alpha, allowing a continuous
+  field martingale part. The global receiver value is over existing full
+  actual laws. The stronger global value is over enriched laws which
+  explicitly carry and pay the original field's martingale/BV source.
+  Every bounded-payoff near-minimizer has sharp stopping deficits, jump
+  energy, maximal tag proximity and original-field spatial readability.
+  Bounded stopped finite-annulus likelihoods preserve this enriched cost.
+- **FPS, a new finite-family theorem:** For ANY FIXED finite family of
+  compact smooth tagged scalar-forward tests, there are actual enriched
+  laws with EXACT zero residual for every test and cost C_family alpha.
+  On the independent probe quotient, scalar kinetic occupation gives a
+  uniformly positive Gram matrix. Fixed small scalar row perturbations
+  have residual vertices surrounding a fixed ball. Large fixed-annulus
+  changes from the TRC baseline approximate these target laws uniformly
+  in alpha; stopped likelihoods retain that ball and bounded density.
+  Finite initial mixing gives exact zero. The finite-family dual maximum
+  therefore lies in a ball independent of alpha. Source babe5ce19 and
+  independent audit 8046848c retain all initial-law qualifications.
+  The constants can grow exponentially in a power of probe complexity
+  and the inverse Gram radius. No countable scalar-forward law follows.
+- **UMR/EIC/SKI:** Gaussian Sobolev compactness, closed-form resolvent
+  convergence and stationary path tightness provide a Borel Markov Stein
+  realization for EVERY bounded even Gaussian tilt, not only almost
+  every parameter of one selected mixture. Endpoint L2/entropy contraction
+  and exact original-future Doob projections hold. Spectral minmax gives
+  an actual Hilbert-Schmidt transition kernel and finite integrated
+  endpoint mutual information, bounded by d pi^2/(6c) in the stated
+  du/u integral. All such information statements keep incoming history.
+- **EWB/DBP:** Nonnormalized endpoint-weighted bridge flux has exact
+  variance and entropy energies. Its rate uses the BASE channel before
+  endpoint acceptance. Common-q truncation retains endpoint tilts and
+  exact spatial labels; independent birth/probe flags provide positive
+  transverse sources, required moments, and exact predictable Palm
+  mass and first-velocity-current identities without a fresh-birth term.
+- **DLG/ICE:** Direct logarithmic collision estimates pay the negative
+  logarithm without a lower ratio bound. At fixed velocity width and
+  then zero base smoothing, a singular base forces h P_h^log,* to
+  diverge. An upper bound C/h on P_h^log,* is still sufficient and
+  unproved. The actual centered increment current obeys
+  integral |K|^2/n <=C q u min(1,q u leverage)[H+N]. This replaces the
+  crude inverse-age cap by relative entropy and pays all fractions of
+  each bridge. Its physical-lag sum still has the critical 1/lag scale.
+  Removing future observation variance has POSITIVE Fisher sign.
+- **DTE:** Actual terminal Doob bridge currents telescope through the
+  whole chronology, including infinitely many bridges. Extra information
+  revelations consume nonnegative entropy and create no hidden state
+  drift on the clock range. For DBP's flag-only old terminal weight,
+  the old bridge drift and its mixture posterior term vanish exactly.
+  The recent relative additional drift costs O(1+log(1/h)) globally.
+  Independent bridge and root audits agree. Its intermediate populations
+  are terminal conditional expectations, not physical discounted cohorts.
+- **TSC:** The ordinary physical two-time family splits as
+  e^{-(t-s)/h}n_h(s) plus a dominated future-birth remainder. The
+  remainder's terminal-strip L2 martingale bracket is O(epsilon^2/h^2).
+  The diagonal cross current is exactly (S_tr-S_in)/h. The terminal
+  derivative supplies S_in/h-n_h/h, restoring the receiving source.
+  The whole denominator has the corresponding exact source conversion.
+  Both incoming and receiving positive physical source logarithms are
+  paid. Independent audit b7526b46 found no gap in this fixed-smoothing
+  diagonal scope. It does not pay the spatial trace or complete current.
+
+### New active probes and exact remaining obligations
+
+Root's FEB lemma (`root_future_birth_entropy_bracket.md`, source
+5f4c97e7bbf27c9abf7e7344d290810df59e35ac) passed independent audit
+29a6f1bc095dafee8cb0f4f99e0d8efafa8b0257 in its stated scope.
+For a nonnegative bounded R=M-D ending at zero, with continuous increasing
+D and cap K, its full jump/continuous entropy bracket has expectation
+at most m[1+log(K/m)]<=K. Actual endpoint-posterior bridge energy is paid
+by that jump Bregman bracket. The ordinary future-birth remainder thus
+costs O(epsilon/h) on a terminal strip, and its strip average costs C/h.
+The full-future-clock remainder has a different random cap. A concrete
+repair is being tested: condition only on the disjoint non-A clock,
+retain finite A events as physical jumps, and pay their exact weighted
+jump terms. No such transfer is assumed in FEB.
+
+The varying-terminal-weight ICE repair WIC is newly written. It pays
+the within-history endpoint-weight mean shift by the Doob entropy
+increase and EIC contraction, retaining ICE's between-history leverage
+term. Independent review is pending. The universal common-label class
+and exact finite-family/nonlinear approximation obstruction are also
+being written and checked; their source scopes govern.
+
+The variational route now needs a countable passage with controlled cost
+or density, or ONE finite dynamic test family which contradicts the common
+baseline label without an uncontrolled matching-law approximation. Fixed
+family laws are boundedly equivalent to one baseline limit, but the
+constants vary with the family. That property is not weakly closed.
+
+The clock route still needs the full signed physical logarithmic current
+bound, retaining the incoming-history posterior, anti-heat Fisher
+expenditure and actual terminal spatial entropy edge. The temperature
+calculation TEE shows that a large artificial covariance alone cannot
+absorb this edge: even a Gaussian test has coefficient theta/(theta-a)>1.
+None of the auxiliary estimates is a target solution.
+
+CURRENT_NEXT_ACTION: finish the varying-Doob-weight ICE reconstruction and
+the reduced-clock FEB transfer, with all finite A jumps retained. In
+parallel, test whether a uniform common-label class gives a legitimate
+finite-family separator beyond FPS. Preserve the exact original target
+and the fixed 22:32:40 UTC deadline.

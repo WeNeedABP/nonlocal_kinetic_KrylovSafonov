@@ -80,6 +80,43 @@ summaries.update({
     "geometry_bounded_path_martingale_correctors.md": ("AUTHOR DERIVATION; AUDIT PENDING", "Finite-cutoff canonical Doob correctors give sharp original-field receiver budgets uniformly for arbitrary bounded alpha-dependent path payoffs; no scalar residual closure.")
 })
 
+summaries.update({
+    "root_stein_bridge_endpoint_information.md": ("CHECKED AUXILIARY THEOREM", "Endpoint L2 and entropy contraction pass to the actual dilation bridge; fixed incoming history is retained and no incoming-posterior bound is inferred."),
+    "root_universal_markov_stein_realization.md": ("CHECKED ACTUAL-LAW THEOREM", "Closed-form resolvent convergence and stationary path tightness give a Borel Markov Stein realization for EVERY bounded even Gaussian tilt, with exact original-future Doob projections."),
+    "bridge_spectral_kernel_information_capacity.md": ("CHECKED AUXILIARY THEOREM", "Gaussian minmax eigenvalue comparison gives an actual Hilbert-Schmidt transition kernel and finite du/u integrated endpoint mutual information; arbitrary incoming history is not erased."),
+    "root_endpoint_weighted_bridge_flux.md": ("CHECKED EXACT WEAK FLUX", "Nonnormalized endpoint-weighted bridge current has exact variance and entropy energy, with physical scaling and base-channel rate retained before acceptance."),
+    "clock_disjoint_birth_probe_channels.md": ("CHECKED ACTUAL CONSTRUCTION", "Common-q truncation retains bridge tilts and the exact bit; independent birth/probe flags preserve predictable Palm identities, transverse sources and first-moment currents."),
+    "clock_discounted_logarithmic_current_gate.md": ("CHECKED CONDITIONAL GATE", "Direct logarithmic collision/source bounds give h times signed current diverging under singular base at one fixed velocity width; a C/h upper bound remains open."),
+    "clock_centered_increment_entropy_current.md": ("CHECKED AUXILIARY ESTIMATE", "Actual posterior increment current costs q u min(1,q u leverage) times relative entropy, with both fraction endpoints and the positive anti-heat Fisher expenditure retained."),
+    "clock_terminal_doob_entropy_telescope.md": ("CHECKED AUXILIARY THEOREM", "One terminal entropy budget pays all actual bridge Doob currents; independent flags cancel the old bridge drift and give O(log(1/h)) relative energy. Intermediate families are not physical cohorts."),
+    "clock_temperature_scaling_entropy_edge.md": ("AUTHOR DERIVATION; REVIEW PENDING", "Exact temperature-dependent fraction integral improves the error constant, while a Gaussian calculation leaves terminal entropy coefficient above one; no free absorption."),
+    "clock_terminal_rectangle_source_conversion.md": ("CHECKED EXACT SOURCE CONVERSION", "Two-time ordinary-filtration family, future-birth remainder and small-strip martingale bound recover the receiving-minus-incoming source exactly at fixed smoothing; ordered spatial trace remains."),
+    "root_future_birth_entropy_bracket.md": ("CHECKED LOCAL ENTROPY LEMMA", "A positive supermartingale ending at zero with cap K has total jump/continuous entropy bracket at most K; actual endpoint-posterior bridge currents are paid, with clock-conditioning and left-edge caveats retained."),
+    "clock_terminal_weighted_increment_current.md": ("AUTHOR DERIVATION; REVIEW PENDING", "Extends centered-increment estimates to varying terminal Doob weights using within-history entropy and EIC contraction; between-history leverage and terminal entropy edge remain explicit."),
+    "geometry_common_baseline_finite_probe_obstruction.md": ("AUTHOR DIAGNOSTIC; REVIEW PENDING", "One Borel occupation payoff separates a readable baseline from the scalar law, while a static full-support construction admits bounded reweightings for every fixed finite continuous family; no kinetic counterexample."),
+    "geometry_bounded_compensator_likelihood_loss.md": ("AUTHOR DIAGNOSTIC; REVIEW PENDING", "A finite-rate count model with pathwise bounded compensator and sharp exponential moments still loses O(alpha) cost under a fixed unbounded likelihood; not a kinetic counterexample."),
+    "root_classical_cylinder_corrector_repair.md": ("CHECKED INPUT REPAIR", "Replaces unsupported classical ancient-profile premise by separate bounded classical approximants, pointwise Pucci row selection, paid exits/cutoffs and the original continuous classifier."),
+    "geometry_bounded_path_martingale_correctors.md": ("CHECKED REPAIRED AUXILIARY FAMILY", "PCR-repaired finite-cutoff Doob correctors preserve sharp receiver budgets uniformly for bounded alpha-dependent path payoffs; original continuous profile is never differentiated."),
+    "geometry_smooth_corrector_sharp_family.md": ("CHECKED REPAIRED AUXILIARY FAMILY", "Uses the actual original-profile martingale and Ito only for the added smooth corrector; finite-annulus Girsanov retains continuous field martingale components and sharp budgets."),
+    "geometry_terminal_kinetic_corrector_comparison.md": ("CHECKED REPAIRED AUXILIARY COMPARISON", "Synchronized finite-annulus changes preserve a selected baseline past; transported terminal correctors have uniform integrated forcing and paid ballistic comparison at baseline-good times."),
+    "geometry_tagged_raw_curvature_and_scalar_corrector.md": ("CHECKED ACTUAL-LAW CONSTRUCTION", "Tagged annular changes from the continuous-profile martingale yield raw curvature and actual BV-source L1/L2 budgets; exact scalar corrector cancellation does not provide new-law stopping control."),
+    "geometry_global_receiver_value_and_scalar_duality.md": ("CHECKED GENUINE VARIATIONAL CLASS", "Receiver cost on existing full actual laws gives bounded-payoff global optimizers and original-field readability; fixed finite-family coercivity is supplied separately by FPS."),
+    "geometry_global_raw_curvature_value.md": ("CHECKED ENRICHED VARIATIONAL CLASS", "Pays raw curvature AND actual continuous BV source variation/square in an enriched class; bounded stopped annular changes preserve sharp cost, optional deficits and jump energy."),
+    "geometry_finite_probe_scalarization_from_annular_stability.md": ("CHECKED FINITE-FAMILY THEOREM", "For every fixed finite smooth tagged family, scalar perturbation Gram positivity plus stopped annular changes produce exact zero residual at C_family alpha cost and bounded dual maximizers. No countable closure."),
+})
+for name in [
+    "bridge_audit_endpoint_information.md", "bridge_audit_universal_markov_realization.md",
+    "bridge_audit_endpoint_weighted_flux.md", "bridge_audit_disjoint_clock_channels.md",
+    "bridge_audit_discounted_log_gate.md", "bridge_audit_centered_increment_entropy.md",
+    "bridge_audit_terminal_doob_telescope.md", "root_audit_terminal_doob_telescope.md",
+    "bridge_audit_classical_cylinder_repair.md", "bridge_audit_bounded_path_correctors.md",
+    "bridge_audit_terminal_kinetic_correctors.md", "bridge_audit_tagged_raw_curvature.md",
+    "bridge_audit_global_receiver_duality.md", "bridge_audit_global_raw_curvature_value.md",
+    "bridge_audit_finite_probe_scalarization.md",
+    "bridge_audit_terminal_source_conversion.md", "bridge_audit_future_birth_entropy.md",
+]:
+    summaries[name] = ("SCOPED INDEPENDENT AUDIT", "Frozen-source mathematical reconstruction; exact source hashes, corrected hypotheses, verdict and remaining obligations are recorded in the audit. No unrestricted target conclusion.")
+
 entries = []
 for p in sorted(RUN.iterdir()):
     if not p.is_file() or p.name in {"SOURCE_INDEX.md", "manifest.json"}:
@@ -123,7 +160,7 @@ header = [
     "The current results include an exact same-law infinite-activity Gaussian-tilt clock, actual replica "
     "and operational-bridge nonconcentration estimates, fixed transverse-source entropy and power damping, "
     "and precisely audited covariance/relative-edge interfaces. WPP states the unblurred transport gate; "
-    "an actual zero-remainder all-dimensional Stein dilation bridge, full-power reference rectangles from arbitrary initial laws, exact positive matrix potentials, discounted fixed-observation current criteria and countable common-label corrector families are now available. The signed incoming posterior, ordered spatial trace and evolving-row telescope remain under investigation. "
+    "an all-parameter Markov zero-remainder Stein dilation bridge, endpoint information/weighted-flux bounds, full-power reference rectangles, positive matrix/Bessel potentials, and a logarithmic discounted-current criterion are now available. Actual terminal Doob currents share one entropy budget. Corrected continuous-profile variational classes support exact scalar residual zero for each fixed finite smooth tagged family at family-dependent sharp cost. Countable scalar closure, the signed incoming posterior and the ordered spatial trace remain under investigation. "
     "The unrestricted spatial production and raw-label communication remain open.\n",
 ]
 for rel in ["README.md", "checkpoint.md", "mathematical_research_goal.md", "execution_window_20261030_second_8h.md", "research/2026-10-30-second-window/SOURCE_INDEX.md"]:
