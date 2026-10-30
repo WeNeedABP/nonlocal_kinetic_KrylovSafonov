@@ -69,3 +69,12 @@ they do not assert continuous CPU execution.
   51 seconds. The exact cohort trace accounting, direct all-order joint
   barrier and homogeneous adjoint degree gap are being preserved in a
   seventh milestone. Research remains active; fixed deadline unchanged.
+
+- 2026-10-30T12:56:00Z: seventh milestone verified on main at
+  c582cbe3d78a9c152b717e13351a68c831b3d79c, tree
+  902ab08cce0b30f92b098253d6a198d799123bd6, 3227 entries. All 170 frozen
+  files matched; 19 changed files, no unrelated upstream blob change.
+- 2026-10-30T13:35:55Z: observed elapsed wall time 7 hours 31 minutes
+  15 seconds. The eighth milestone preserves action/Gram, joint occupation,
+  recent-source entropy, noisy comparison and checked failure certificates.
+  The mathematical investigation is still active; deadline unchanged.

@@ -5,6 +5,125 @@ UNRESOLVED. Fixed active window: 2026-10-30T06:04:40Z to 14:04:40Z.
 This map is navigation; read exact statements and frozen audits before reuse.
 Source bytes and statuses are indexed in [SOURCE_INDEX.md](SOURCE_INDEX.md).
 
+## Eighth milestone: action, joint occupation, and the exact source-entropy gap
+
+**GQA / SQA.** For an actual predictable even stable law, let A be a
+deterministic bound on its full accumulated quadratic deviation from a
+constant scalar row. The [Gram/action theorem](cutoff_scalar_gram_quadratic_action.md)
+constructs the scalar reference from that GIVEN law and proves, for
+positive observation age tau and unit e,
+
+    integral_tau^T |E exp(in e.X_t)-E_0 exp(in e.X_t)|^2 dt
+                    <= C tau^(-1/sigma) |n|^(-1) [exp(A)-1].
+
+No actual initial scalar buffer is required in GQA. Its exact stochastic
+exponential square identity and the scalar temporal Gram kernel have a
+[separate audit](scalar_audit_scalar_gram_action.md). [SQA](cutoff_stopped_quadratic_action_fourier.md)
+stops the GIVEN action before scalar continuation; it yields logarithmic
+decay from a mean-action bound and a power from an exponential action
+tail. The full unweighted small-mark action is essential. [FAT](cutoff_focal_shell_temporal_action.md)
+retains a distinct exact all-Lp/fixed-focal Fourier envelope for its
+structured finite-band feedback, with its own audit.
+
+**SJO / CWA / PER.** [SJO](cutoff_small_shell_joint_occupation_response.md)
+upgrades one Fourier mode to joint (t,x) occupation. In d=1, after
+fixed scalar history, a perturbation supported at |w|<=delta over
+H=delta^sigma with bounded pathwise quadratic action A has density
+response of L2 norm at most C sqrt(exp(A)-1) delta^((1+sigma)/2).
+On any fixed finite-volume spatial set, normalized TV is therefore
+O(sqrt(exp(A)-1) sqrt(delta)). Arbitrary predictable feedback is allowed.
+A controlled velocity stop gives an all-dimensional rate with its
+compact-initial-velocity premise. The scalar short-horizon resolvent
+calculation is independently [audited](scalar_audit_small_shell_joint_occupation.md).
+
+[CWA](cutoff_cascade_weighted_occupation_action.md) gives joint PHASE
+occupation relative entropy at most W/(T-tau), where
+
+    W=E integral_0^T [T-max(tau,s)]
+                    integral |k_s(w)-a0|^2/a0 nu(dw)ds.
+
+The unweighted terminal action may diverge. This includes chronologically
+defined terminal bursts with sum A_j(T-a_j)<infinity. Its stronger d=1
+L2 prefix result retains an explicit exponential previous-action cost
+and summability hypothesis. The [audit](scalar_audit_weighted_cascade_action.md)
+checks actual stop/splice, fixed-reference lower semicontinuity, and
+the canonical-prefix interface. [PER](cutoff_phase_entropy_shell_restart.md)
+replaces scalar PAST history by incoming phase entropy or density UI;
+the future finite-action single-shell condition remains. Its
+[audit](current_audit_phase_entropy_restart.md) retains the whole past.
+
+**RSE / NPE / RUD.** [RSE](scalar_recent_source_entropy_concentration.md)
+uses the actual Gaussian-born recent cohort C_delta, with
+delta C_delta<=beta, on the SAME original base tau. A positive-source
+conditional hyperplane component forces a fixed positive amount of
+recent mass into arbitrarily tau-small FIXED sets. Consequently the
+normalized base relative entropy tends to infinity. Only the elementary
+upper bound log[M/(L delta)] is automatic; no rate of divergence is
+proved. The [audit](current_audit_recent_source_entropy.md) checks the
+continuous-test/null-direction step and the exact scope.
+
+[NPE](scalar_noisy_position_relative_entropy.md) proves, for EVERY
+actual predictable stable row and retained initial information,
+
+    KL(Law(J,X_h+epsilon G) || scalar comparison)
+                         <= C h^(1+sigma) epsilon^(-sigma).
+
+It scalarizes only finite-rate large marks and uses one augmented
+Gaussian likelihood to pay the correlated small-mark displacement.
+For recent ages and epsilon=delta the cost is O(delta); separate dyadic
+comparison entropies are summable. The Gaussian observation is essential,
+and the comparison reference is not the original tau. A separate
+[audit](current_audit_noisy_position_relative_entropy.md) checks the
+direction of the likelihood and all retained correlations.
+
+[RUD](scalar_recent_entropy_blur_counterdiagnostic.md) shows that even
+correcting the reference measure would not suffice: periodic-strip
+probabilities have the exact 1/delta cap, the same weak limit, fixed-small-
+set concentration, arbitrarily slowly divergent raw entropy, and blurred
+entropy at width delta at most delta^2. It is a measure diagnostic with
+no kinetic dynamics, independently [audited](current_audit_recent_entropy_blur_diagnostic.md).
+
+**ASD / SRA.** [ASD](current_ancient_soft_selector_scaling_debit.md) and
+its [audit](scalar_audit_ancient_selector_scaling.md) disprove the proposed
+absolute large-horizon forward certificate. For any deterministic
+time/mark softness, ratio times positive source is bounded below by the
+scale-invariant stable test energy. The lost eta(t)^(-1) factor cannot
+be combined with the hard selector's source-free estimate. Independently,
+the dilated classifier loses its uniform 1+O(alpha) normalization.
+
+[SRA](current_selector_reference_action_obstructions.md) proves the exact
+finite-source/finite-mean-action criterion: for f=|D_w U|/alpha in L1,
+some positive softness theta has both integral theta and
+integral min((f/theta)^2,1) finite if and only if
+integral_(f<=1) f^(2/3) is finite. At a classical nonzero Hessian this
+requires sigma<4/3. Even below that threshold, small high-frequency
+waves prevent a uniform action bound from curvature alone. Its
+[audit](scalar_audit_selector_reference_action.md) preserves the distinction
+between fixed scalar, Hilbert, and more general matched references.
+None of these diagnostics realizes a homogeneous ancient target failure.
+
+**Other preserved refinement.** [AFS](scalar_angular_finite_source_exclusion.md)
+extends the lower-order angular adjoint exclusion to a finite signed
+source with its explicit sigma-moment hypothesis. It does not identify
+that source for the original inhomogeneous kinetic problem.
+
+**Priority and source corrections.** RWL already proves the original
+Holder estimate for one-active-annulus rows, and BCS already gives L2
+occupation for its Fourier terminal cascades. AHE already pays arbitrary
+bounded angular principal rows without a Hilbert factor cost. The new
+results above concern quantitative norms or sharper interfaces, not
+rediscovered proper-class Holder conclusions. The [late source check](root_late_source_scope_check.md)
+found no verified external theorem covering the exact unrestricted class;
+it is explicitly a limited scope check, not an exhaustive survey.
+
+The unrestricted target remains unresolved. The next actual mathematical
+step is a same-source recent-cohort entropy identity that exposes and
+pays the transport/normal commutator before removing observation noise.
+Alternatively, prove the exact tagged scalar forward identification or
+a uniform angular-plus-Hilbert radial remainder budget on the FULL
+homogeneous ancient sharp family. None of those premises follows from
+the displayed marginal estimates alone.
+
 ## Seventh milestone: source trace accounting and homogeneous adjoint structure
 
 **RCD** [recent Gaussian cohort trace](scalar_recent_cohort_covariance_trace_budget.md)
@@ -487,8 +606,8 @@ the previous map ../2026-10-29-window/README.md. The user-declined old binary
 archive pieces remain parked. No research window has been extended.
 
 Root maintains shared summaries and ordinary expected-head complete-tree
-commits. The sixth milestone was verified on main at
-c6d63eb21b0d14274228dde48b8a8d416ea9b2a3 (12:27:46 UTC); the seventh is
+commits. The seventh milestone was verified on main at
+c582cbe3d78a9c152b717e13351a68c831b3d79c (12:56:00 UTC); the eighth is
 being prepared. Workers remain active on actual positive-source traces,
 Gaussian observation scale losses and coefficient-dependent communication.
 The deadline remains fixed at 14:04:40 UTC.

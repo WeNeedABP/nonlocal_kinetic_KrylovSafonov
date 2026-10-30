@@ -2,11 +2,11 @@
   "window_start": "2026-10-30T06:04:40Z",
   "fixed_deadline": "2026-10-30T14:04:40Z",
   "target_status": "UNRESOLVED",
-  "base_head": "c6d63eb21b0d14274228dde48b8a8d416ea9b2a3",
+  "base_head": "c582cbe3d78a9c152b717e13351a68c831b3d79c",
   "files": [
     {
       "path": "research/2026-10-30-window/README.md",
-      "sha": "b810e886dbf1b288ee7761638c026ad664f4790f",
+      "sha": "9d2b0a3118ed05d4fb1685de7a703e462c212c0b",
       "summary": "Current result map, checked scopes, open target obligations and actual worker state.",
       "dependencies_and_open_obligations": "Proof sources and audits govern mathematical claims."
     },
@@ -15,6 +15,18 @@
       "sha": "1f03dfed40ed048469ae409ca9921d6bc36be82c",
       "summary": "CHECKED full sharp-family refinement. Explicit alpha-logarithmic all-horizon budgets on one global MRP/TSC law and discounted infinite-horizon curvature.",
       "dependencies_and_open_obligations": "Ancient two-anchor geometry; dilation normalization debit remains and no soft scalar transfer follows."
+    },
+    {
+      "path": "research/2026-10-30-window/current_ancient_soft_selector_scaling_debit.md",
+      "sha": "6881ee35c6701dd6890d38b8fbf77bb7fad0da4b",
+      "summary": "CHECKED ASD. Large-time absolute forward certificate retains unavoidable softness/source product and classifier-normalization loss.",
+      "dependencies_and_open_obligations": "Does not lower-bound the true signed defect; no original-target counterexample."
+    },
+    {
+      "path": "research/2026-10-30-window/current_audit_angular_signed_source.md",
+      "sha": "6974155c7d65acc584e1fabd385af56939df5e29",
+      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
+      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
     },
     {
       "path": "research/2026-10-30-window/current_audit_blurred_occupation_dimension_floor.md",
@@ -47,6 +59,12 @@
       "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
     },
     {
+      "path": "research/2026-10-30-window/current_audit_focal_shell_temporal_action.md",
+      "sha": "fb47d2778751881ce5159bb3f1eb435bd75026ba",
+      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
+      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
+    },
+    {
       "path": "research/2026-10-30-window/current_audit_kinetic_scale_gaussian_comparison.md",
       "sha": "5774f870df43ffdec8f8aa985b362e680390a9a2",
       "summary": "Independent scoped mathematical audit; inspect frozen source, reconstructed interfaces and verdict.",
@@ -63,6 +81,12 @@
       "sha": "ad783134549d53c8547075a473b10928f28cbc21",
       "summary": "Scoped mathematical audit; inspect frozen source, reconstruction, independence disclosures and verdict.",
       "dependencies_and_open_obligations": "Exact source hypotheses and remaining target interfaces persist; not formal verification."
+    },
+    {
+      "path": "research/2026-10-30-window/current_audit_noisy_position_relative_entropy.md",
+      "sha": "6c68859141db5dd040625bab0bb7924296436d4e",
+      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
+      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
     },
     {
       "path": "research/2026-10-30-window/current_audit_nonlocal_angular_adjoint_exclusion.md",
@@ -83,10 +107,28 @@
       "dependencies_and_open_obligations": "Not formal verification; all original hypotheses and unresolved target interfaces remain explicit."
     },
     {
+      "path": "research/2026-10-30-window/current_audit_phase_entropy_restart.md",
+      "sha": "895940e3edf2b66d050799cc3ef083154ad82e6d",
+      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
+      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
+    },
+    {
       "path": "research/2026-10-30-window/current_audit_positive_riesz_flux.md",
       "sha": "3a220acea82d3b14b46c6d6c6a08a360ad7c6057",
       "summary": "Scoped mathematical audit; inspect the exact frozen source version, reconstruction and verdict.",
       "dependencies_and_open_obligations": "Inherited hypotheses and explicitly unresolved target interfaces remain; not formal verification."
+    },
+    {
+      "path": "research/2026-10-30-window/current_audit_recent_entropy_blur_diagnostic.md",
+      "sha": "b93de501ad935eebfb533ece5fdb9a15e3c0d0c2",
+      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
+      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
+    },
+    {
+      "path": "research/2026-10-30-window/current_audit_recent_source_entropy.md",
+      "sha": "2b24ed4be907c47d5d548f5c83f850b2096a9011",
+      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
+      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
     },
     {
       "path": "research/2026-10-30-window/current_audit_renormalized_angular_flux.md",
@@ -135,6 +177,12 @@
       "sha": "99265650a9d0d5ba9e858a35f45a88ef361d4ac0",
       "summary": "Scoped mathematical reconstruction; inspect the exact frozen source, reviewer independence and verdict.",
       "dependencies_and_open_obligations": "Not formal verification; all original hypotheses and unresolved target interfaces remain explicit."
+    },
+    {
+      "path": "research/2026-10-30-window/current_balanced_selector_radial_remainder.md",
+      "sha": "70a99481c1eaa9c1078292bde978737705a74529",
+      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
+      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
     },
     {
       "path": "research/2026-10-30-window/current_classical_material_derivative_budget.md",
@@ -237,6 +285,12 @@
       "sha": "6f3ddba66cad3ff8ad77808e56ee05545b4fd61f",
       "summary": "CHECKED fixed-scale finite-feature passive-action estimate, including a sharper linear color-risk factor.",
       "dependencies_and_open_obligations": "Independent scalar audit. Changing scale-selected labels retains an unpaid C/h boundary term."
+    },
+    {
+      "path": "research/2026-10-30-window/current_selector_reference_action_obstructions.md",
+      "sha": "b5f0088891fa8b50883ef43c80ef1433f67e5826",
+      "summary": "CHECKED SRA. Exact 2/3 softness/action criterion, classical sigma=4/3 threshold, and scoped reference/remainder lower bounds.",
+      "dependencies_and_open_obligations": "Fixed-mean versus matched angular/Hilbert references distinguished; no full homogeneous ancient PDE counterexample."
     },
     {
       "path": "research/2026-10-30-window/current_signed_passive_risk_bound.md",
@@ -365,6 +419,12 @@
       "dependencies_and_open_obligations": "BPF; critical modified transport remains. Algebraic fibre example is not an actual-law construction."
     },
     {
+      "path": "research/2026-10-30-window/cutoff_cascade_weighted_occupation_action.md",
+      "sha": "237f90b591a5aa5817e6c050d354eaf26233aa66",
+      "summary": "CHECKED CWA. Horizon-weighted action bounds phase occupation entropy; conditional prefix summability also gives d1 L2.",
+      "dependencies_and_open_obligations": "Unrestricted rows can have infinite action at every time; canonical-prefix and actual-existence premises retained."
+    },
+    {
       "path": "research/2026-10-30-window/cutoff_cohort_volterra_and_reset_germ.md",
       "sha": "1f97f4d468bbab5e517fc7915cbe6a75963b1b65",
       "summary": "CHECKED CVR. Actual-cohort Volterra expansion and equivalent finite-reset spine for the bounded positive-age source system.",
@@ -395,6 +455,12 @@
       "dependencies_and_open_obligations": "Environment-conditioned laws evolve by a cocycle; no conditional stationarity or retained erased decoder."
     },
     {
+      "path": "research/2026-10-30-window/cutoff_focal_shell_temporal_action.md",
+      "sha": "9195ef742c3f9b8f84f006cd079134bfb0c064b4",
+      "summary": "CHECKED FAT. Exact nonlinear finite-shell Fourier histories give all-Lp temporal and fixed-focus envelopes.",
+      "dependencies_and_open_obligations": "Structured feedback, initial scalar buffer and finite absolute action are explicit."
+    },
+    {
       "path": "research/2026-10-30-window/cutoff_gaussian_equivalent_born_source_system.md",
       "sha": "d48a276fb26ea453e4fd06cc84f6fb9f0cc9977e",
       "summary": "CHECKED equivalent Gaussian born-source population, common born-color conditional row, and exact 1/t entrance-rate obstruction.",
@@ -417,6 +483,12 @@
       "sha": "0a97e8900661f881e24f2357620bb4ec1bebaf52",
       "summary": "Author-reconstructed scale diagnostic: Lamperti normalization cancels the apparent improvement in the existing cutoff/classifier certificate.",
       "dependencies_and_open_obligations": "Exact existing certificate only, not an intrinsic impossibility or target counterexample."
+    },
+    {
+      "path": "research/2026-10-30-window/cutoff_late_window_handoff.md",
+      "sha": "b2c4abdab38ccfe289b036fa2972b1a96b6495f2",
+      "summary": "HANDOFF. Frozen late occupation proofs/audits, inherited RWL/BCS priority correction and remaining gates.",
+      "dependencies_and_open_obligations": "Higher-dimensional restart sketch explicitly parked as unaudited; exact named sources govern."
     },
     {
       "path": "research/2026-10-30-window/cutoff_log_coupling_posterior_dini.md",
@@ -455,6 +527,12 @@
       "dependencies_and_open_obligations": "SGM and finite-likelihood estimate; not an intrinsic information lower bound or a target counterexample."
     },
     {
+      "path": "research/2026-10-30-window/cutoff_phase_entropy_shell_restart.md",
+      "sha": "952aebfaeaccb95bb5fb5efd88642802fff93443",
+      "summary": "CHECKED PER. Incoming phase entropy/UI replaces scalar past for the finite-action future shell comparison.",
+      "dependencies_and_open_obligations": "Future scalar-outside-small-marks condition remains; no phase UI for unrestricted sharp family supplied."
+    },
+    {
       "path": "research/2026-10-30-window/cutoff_phase_singularity_scalar_large_marks.md",
       "sha": "9ff47d879575aed340d2d5f99a3eac50adc1a100",
       "summary": "CHECKED HPS corollary. Every fixed cutoff can retain the same null phase occupation carrier despite scalar large jumps and a phase-AC receiving channel.",
@@ -485,6 +563,12 @@
       "dependencies_and_open_obligations": "CGC coarse blur threshold superseded by SGM for spatial tests; robust label bound remains open."
     },
     {
+      "path": "research/2026-10-30-window/cutoff_scalar_gram_quadratic_action.md",
+      "sha": "ae9105d05414ada52e2324c29c989b9ae4b5a1a8",
+      "summary": "CHECKED GQA. Full actual-law quadratic likelihood and scalar temporal Gram give n^-1 time-L2 Fourier response without an actual scalar buffer.",
+      "dependencies_and_open_obligations": "Full unweighted deterministic action bound required; no generic small-mark action supplied."
+    },
+    {
       "path": "research/2026-10-30-window/cutoff_scalar_weak_limit_endpoint_tv_obstruction.md",
       "sha": "d70df412a5bc5bc4e0d5bc7834fce32bae6dfc58",
       "summary": "CHECKED endpoint obstruction. One-shell focal kernels converge weakly to scalar dynamics while terminal spatial TV stays positive.",
@@ -495,6 +579,12 @@
       "sha": "ed615881ae163dcf61f456ba95c06e783b65ddd9",
       "summary": "CHECKED exact birth truncation/conditional-row identities, entrance diagnostic and vanishing time-erased Besov error.",
       "dependencies_and_open_obligations": "Root reconstruction; external truncation alone does not bound the new self-source coefficient."
+    },
+    {
+      "path": "research/2026-10-30-window/cutoff_small_shell_joint_occupation_response.md",
+      "sha": "ca310024bb28c5d9029029d5f69f7c8c61813722",
+      "summary": "CHECKED SJO. Short scalar resolvent gives delta-small joint time-position L2/TV response for arbitrary predictable finite-action shell feedback.",
+      "dependencies_and_open_obligations": "Scalar history, short horizon and finite action required; all-d stop retains initial-velocity premise. No new Holder class claimed."
     },
     {
       "path": "research/2026-10-30-window/cutoff_source_equivalence_normal_current_countermodel.md",
@@ -525,6 +615,12 @@
       "sha": "7bf3a658c43d92d57c6df5932d852b9447a2ba9f",
       "summary": "CHECKED quantitative L1 translation modulus and compactness of stationary OU spatial densities.",
       "dependencies_and_open_obligations": "QSP/PTC and scalar independent audit; no stationarity of original target law inferred."
+    },
+    {
+      "path": "research/2026-10-30-window/cutoff_stopped_quadratic_action_fourier.md",
+      "sha": "481ebe89234bdfb67c9e93aa72566be3f8016fb6",
+      "summary": "CHECKED SQA corollary. Actual action stopping gives exact Fourier tail, mean-action and exponential-tail bounds.",
+      "dependencies_and_open_obligations": "Splice retains given law until stop; finite actual action/tail premise remains."
     },
     {
       "path": "research/2026-10-30-window/cutoff_time_erased_bv_weight_translation.md",
@@ -585,6 +681,12 @@
       "sha": "62be23ad38a36ebaaa2af61656a30e7bd9c57686",
       "summary": "Root reconstruction of CVR, SGS, CGS, NGB, SAC and recursive hyperplane interfaces, with exact source hashes and primary projection source check.",
       "dependencies_and_open_obligations": "Review/coauthorship scope explicit; not formal verification. Exact source trace and Gaussian-scale loss remain unclosed."
+    },
+    {
+      "path": "research/2026-10-30-window/root_late_source_scope_check.md",
+      "sha": "c6ca9df119e7ef2c245e81a5a8defb0b0fbe8b1a",
+      "summary": "VERIFIED SCOPE CHECK. Reopened local second-order and symmetric-pair kinetic primary sources; records failed access to another indexed preprint.",
+      "dependencies_and_open_obligations": "Limited literature check, not exhaustive; no external unrestricted theorem used."
     },
     {
       "path": "research/2026-10-30-window/root_logarithmic_critical_velocity_graph.md",
@@ -659,10 +761,22 @@
       "dependencies_and_open_obligations": "Not formal verification; all original hypotheses and unresolved target interfaces remain explicit."
     },
     {
+      "path": "research/2026-10-30-window/scalar_angular_finite_source_exclusion.md",
+      "sha": "8863f13f566b963dbf39a60cec455b82fb06ffd8",
+      "summary": "CHECKED AFS. Lower-order angular adjoint exclusion with finite signed source and explicit sigma-moment bound.",
+      "dependencies_and_open_obligations": "Actual inhomogeneous kinetic/source reduction has not been proved."
+    },
+    {
       "path": "research/2026-10-30-window/scalar_audit_ancient_horizon_budget.md",
       "sha": "d5e87e80f1a2c0b74929e5175cf22cc0c9cd4bf4",
       "summary": "Independent scoped mathematical audit; inspect frozen source, reconstructed interfaces and verdict.",
       "dependencies_and_open_obligations": "Exact inherited hypotheses remain in force; not formal verification or unrestricted target resolution."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_audit_ancient_selector_scaling.md",
+      "sha": "fd28493bb614b2497dcb35890dcc0422fa8dc8db",
+      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
+      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
     },
     {
       "path": "research/2026-10-30-window/scalar_audit_bessel_positive_flux.md",
@@ -779,10 +893,28 @@
       "dependencies_and_open_obligations": "Exact inherited hypotheses remain in force; not formal verification or unrestricted target resolution."
     },
     {
+      "path": "research/2026-10-30-window/scalar_audit_scalar_gram_action.md",
+      "sha": "423c82035d19a7f96f9c299de0a77b0507382bfd",
+      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
+      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
+    },
+    {
       "path": "research/2026-10-30-window/scalar_audit_scale_selected_passive_action.md",
       "sha": "3b8b15a9613a95344c0294bebf3ae13a53f293a5",
       "summary": "Scoped mathematical audit; inspect the exact frozen source version, reconstruction and verdict.",
       "dependencies_and_open_obligations": "Inherited hypotheses and explicitly unresolved target interfaces remain; not formal verification."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_audit_selector_reference_action.md",
+      "sha": "1ac4e8ec9d6d871e7472375aac42815cae13bf49",
+      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
+      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_audit_small_shell_joint_occupation.md",
+      "sha": "11376e508e3f2565d65ca4094c6ae21b1ffe6afe",
+      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
+      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
     },
     {
       "path": "research/2026-10-30-window/scalar_audit_sparse_moving_hyperplanes.md",
@@ -819,6 +951,12 @@
       "sha": "c7778d658760b06e1045fdaf5dfc30c9df9d0f19",
       "summary": "Scoped mathematical audit; inspect the exact frozen source version, reconstruction and verdict.",
       "dependencies_and_open_obligations": "Inherited hypotheses and explicitly unresolved target interfaces remain; not formal verification."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_audit_weighted_cascade_action.md",
+      "sha": "e40fe9889e00e2e97a66be5bb4d6f141f694921f",
+      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
+      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
     },
     {
       "path": "research/2026-10-30-window/scalar_audit_weighted_opposite_collision_clock.md",
@@ -893,16 +1031,40 @@
       "dependencies_and_open_obligations": "The explicit epsilon loss remains; complete stopped-current/PWI input and positive observation age are retained. No unsmoothed density or overlap."
     },
     {
+      "path": "research/2026-10-30-window/scalar_noisy_position_relative_entropy.md",
+      "sha": "0629e97dc8f3dc0944b6c9b93819b0eb84f92ed8",
+      "summary": "CHECKED NPE. Every actual even stable row has KL noisy-position comparison bounded by C h^(1+sigma) epsilon^-sigma.",
+      "dependencies_and_open_obligations": "Independent observation Gaussian essential; scalar-born reference is not original tau; separate age entropies are not joint entropy."
+    },
+    {
       "path": "research/2026-10-30-window/scalar_normal_current_sparse_good_scales.md",
       "sha": "85ff326c60e2cf278ab0d9bb72264982e4c979c4",
       "summary": "CHECKED SGS. The earlier subcritical NHC free construction has compact positive pieces with arbitrarily sparse very good oscillation scales.",
       "dependencies_and_open_obligations": "Explains why NHC/NDO did not refute the sparse gate; CGS is a distinct critical-grid refinement."
     },
     {
+      "path": "research/2026-10-30-window/scalar_recent_age_information_scale_criterion.md",
+      "sha": "ba014eaca171d25c7c966f021132501c2f0f05a8",
+      "summary": "Scoped mathematical audit or continuation note; inspect exact frozen sources, reconstruction and verdict.",
+      "dependencies_and_open_obligations": "Exact source assumptions and remaining target interfaces persist; not formal verification."
+    },
+    {
       "path": "research/2026-10-30-window/scalar_recent_cohort_covariance_trace_budget.md",
       "sha": "883317ab28d93ef52cc9f03d30dc763028048fb6",
       "summary": "CHECKED RCD. Actual Gaussian birth cohorts give an arbitrary-direction observed-moment trace with exact age and observation-scale losses; additive stable example rules out age-uniform covariance.",
       "dependencies_and_open_obligations": "Inverse-age domination and age/epsilon comparison remain; no unsmoothed source trace or label contradiction."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_recent_entropy_blur_counterdiagnostic.md",
+      "sha": "753940e593f56534bca55b411898567d1c499deb",
+      "summary": "CHECKED RUD. Correct-denominator blurred KL can be summably tiny while capped raw recent densities concentrate on fixed small sets and entropy diverges arbitrarily slowly.",
+      "dependencies_and_open_obligations": "Measure-only diagnostic; no actual kinetic/source/hyperplane dynamics."
+    },
+    {
+      "path": "research/2026-10-30-window/scalar_recent_source_entropy_concentration.md",
+      "sha": "27cfa85826d82e1dcf1447a959f7dddaac580156",
+      "summary": "CHECKED RSE. Actual recent Gaussian source on a conditional hyperplane forces fixed-small-set base concentration and entropy divergence.",
+      "dependencies_and_open_obligations": "No divergence rate; raw base UI relative to same original tau unproved. This is an intermediate trace condition."
     },
     {
       "path": "research/2026-10-30-window/scalar_regularization_source_growth_countertest.md",
