@@ -2,42 +2,42 @@
 
 Fixed NEW eight-hour window: **2026-10-30T06:04:40Z to 2026-10-30T14:04:40Z**, including orientation. The exact unrestricted target remains UNRESOLVED. Read [checkpoint.md](checkpoint.md), the [current result map](research/2026-10-30-window/README.md), and [exact source/hash index](research/2026-10-30-window/SOURCE_INDEX.md). Earlier indices below are preserved as historical records.
 
-Current frontier: NCF/SSN retain one common sharp field and state row; GRS supplies a count-free positive fresh source, and GJL pays its joint all-couplings log prior. SOA/QSP/QST/UTM establish strong one-dimensional stationary or time-erased spatial communication; SST still requires spatial stationarity. CMD and SPR pay separate material and signed unnormalized-current interfaces, leaving the normalized age/current trace unpaid. Proper-class PGF/RBF/OCA theorems and exact PRF/BPF/SGM comparisons retain their stated additional premises. No unrestricted theorem or counterexample is claimed.
+Current frontier: NCF/SSN retain one common sharp field and row; GRS/GJL give a positive source and joint logarithmic prior. OGE now excludes concave Osgood velocity graphs, but the PSH singular graph is only Borel. OBS gives bounded positive-age source coefficients with nonzero initial data. SFO quantifies a flux obstruction without yet producing small actual flux. Time-erased and stationary communication, exact proper classes and source refinements retain their additional premises. NDO prevents a normal-current-only Osgood-cover shortcut at orders below one. No unrestricted theorem or counterexample is claimed.
 
 ## Active summary source versions
 
 FILE: README.md
-SOURCE_HASH: 0f75d17f614d2812193b109c475068e330c624f4
+SOURCE_HASH: 6d2945467e606e9e4d04648c6adf8bc20b56ae1d
 SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target unresolved, all conditional premises retained.
 READ_NEXT: Current-window source index and cited exact proof.
 
 FILE: checkpoint.md
-SOURCE_HASH: 2e24ce520f7326436f2c45a400116f17c1db444b
+SOURCE_HASH: 32c2a994a90402bd0e9c67a57b5a7101d39fb26e
 SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target unresolved, all conditional premises retained.
 READ_NEXT: Current-window source index and cited exact proof.
 
 FILE: execution_window_20261030_8h.md
-SOURCE_HASH: 417e51a4940139da6bb09234fe29dc487c8b172d
+SOURCE_HASH: fc50f8fd162d2174e584baf768e930c0a222bb8e
 SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target unresolved, all conditional premises retained.
 READ_NEXT: Current-window source index and cited exact proof.
 
 FILE: research/2026-10-30-window/README.md
-SOURCE_HASH: 83e24c17e16b7a4e476e4fcb4a3b3dcf06cd0ce9
+SOURCE_HASH: f00c3828cad6fc7bc10f382fbee9bee9852171bb
 SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target unresolved, all conditional premises retained.
 READ_NEXT: Current-window source index and cited exact proof.
 
 FILE: research/2026-10-30-window/SOURCE_INDEX.md
-SOURCE_HASH: 40a796aa534d27862ffe31d811398fa03ba9ed8d
+SOURCE_HASH: c42dd52ea742058056173230f983ba3b11bfd884
 SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target unresolved, all conditional premises retained.
 READ_NEXT: Current-window source index and cited exact proof.
 
 FILE: research/2026-10-30-window/manifest.json
-SOURCE_HASH: f3ccc1b0f51a2659f1dcd2cf547713b85c377283
+SOURCE_HASH: 0587d24e2d200da87a2c25946150c3ea336ba858
 SUMMARY: Active overview, exact target/checkpoint, execution record or current source index; exact source governs.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target unresolved, all conditional premises retained.
 READ_NEXT: Current-window source index and cited exact proof.

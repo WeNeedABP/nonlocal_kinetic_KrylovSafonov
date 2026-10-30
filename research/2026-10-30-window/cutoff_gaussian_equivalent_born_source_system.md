@@ -191,6 +191,39 @@ compatible prelimit construction, as in GJL. Qualitative equivalence,
 the common born-color operator, and the finite positive-source equation
 do not require that extra quantitative assertion.
 
+## EBS6. The self-source coefficient is finite but has an initial singularity
+
+By (EBS2.3) one may define
+
+    a(t,x)=(q/2) dnu/dm(t,x),
+
+which is finite and strictly positive m-almost everywhere. The source
+in (EBS3.1) is exactly a(t,x)m(dt,dx)gamma(v)dv. There is no bounded
+coefficient or density premise hidden in this notation.
+
+The initial singularity is unavoidable even at the level of total
+mass. Put B(t)=beta(t)(all). Testing the source equation with one,
+or using the count directly, gives
+
+    B(t)=(q/2)int_0^t E[W_s h(V_s)]ds.
+
+Right continuity at zero and bounded continuity of h imply
+
+    B(t)/t -> (q/2)E h(V_0)>0.
+
+At Lebesgue times approaching zero, the numerator B'(t) has the
+same positive limit. Hence the mass-weighted average of a is
+
+    [int a(t,x)m_t(dx)]/B(t)=B'(t)/B(t) ~1/t.        (EBS6.1)
+
+The statement uses a disintegration of m=dt m_t and nu; null time
+sets are irrelevant. If a had an upper envelope A(t) integrable
+from zero, then B'<=A B and B(0)=0 would force B=0 by Gronwall,
+contrary to this computation. Thus zero born initial data is fully
+compatible with the positive self-source form: its effective rate
+has a nonintegrable initial singularity. Equivalence alone does not
+provide the envelope needed for a zero-data uniqueness shortcut.
+
 Sources: GRS, `scalar_geometric_receiver_positive_source.md`, frozen
 `9ee7b331758372578ba86a324288350bd8b23164`, especially GRS4,9,11;
 PSH, `../../projected_singular_velocity_hyperplane_20261027a.md`,

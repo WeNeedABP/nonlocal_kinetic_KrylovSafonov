@@ -1,13 +1,14 @@
-# Exact source index — 30 October 2026
+# Exact source index — 30 October 2026 active window
 
-Fixed active window: 06:04:40Z to 14:04:40Z. Target UNRESOLVED.
-
-Each SHA is the Git blob hash of the exact indexed bytes. Read the source and frozen audit before relying on a claim. Later revisions require a scope check.
+Git blob hashes identify exact bytes. The authoritative target remains UNRESOLVED.
+Audits are scoped mathematical reconstructions, not formal verification.
+Frozen prior versions are retained under frozen/ and in prior commits.
+Read full statements, hypotheses and cited audits before reusing a claim.
 
 ## README.md
 
 FILE: research/2026-10-30-window/README.md
-SOURCE_HASH: 83e24c17e16b7a4e476e4fcb4a3b3dcf06cd0ce9
+SOURCE_HASH: f00c3828cad6fc7bc10f382fbee9bee9852171bb
 SUMMARY: Current result map, checked scopes, open target obligations and actual worker state.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Proof sources and audits govern mathematical claims.
 
@@ -38,6 +39,13 @@ FILE: research/2026-10-30-window/current_audit_log_coupling_dini.md
 SOURCE_HASH: 7ead2ffd864cb9b8a40bb1c6a94f760d6d5bbfc5
 SUMMARY: Scoped mathematical audit; inspect its frozen source version, reconstruction and verdict.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and review scope govern; not formal verification or unrestricted target resolution.
+
+## current_audit_osgood_velocity_graph.md
+
+FILE: research/2026-10-30-window/current_audit_osgood_velocity_graph.md
+SOURCE_HASH: 9418b1e6cfd55106b20b0cc8e5d2b7a7cb353981
+SUMMARY: Scoped mathematical reconstruction; inspect the exact frozen source, reviewer independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not formal verification; all original hypotheses and unresolved target interfaces remain explicit.
 
 ## current_audit_positive_riesz_flux.md
 
@@ -81,6 +89,13 @@ SOURCE_HASH: ca1130167835e93caaa84567630c2e0ed3446d21
 SUMMARY: Scoped mathematical audit; inspect its frozen source version, reconstruction and verdict.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and review scope govern; not formal verification or unrestricted target resolution.
 
+## current_audit_tva_quantitative_jets.md
+
+FILE: research/2026-10-30-window/current_audit_tva_quantitative_jets.md
+SOURCE_HASH: 99265650a9d0d5ba9e858a35f45a88ef361d4ac0
+SUMMARY: Scoped mathematical reconstruction; inspect the exact frozen source, reviewer independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not formal verification; all original hypotheses and unresolved target interfaces remain explicit.
+
 ## current_classical_material_derivative_budget.md
 
 FILE: research/2026-10-30-window/current_classical_material_derivative_budget.md
@@ -108,6 +123,20 @@ FILE: research/2026-10-30-window/current_contact_selector_kantorovich_duality.md
 SOURCE_HASH: ad74fafb9ac634d99a2c3875c5c1e855a3220697
 SUMMARY: CHECKED finite contact duality. Complementary sign selectors reproduce the worst even-row optimal coupling value; finite sharp data extend to one continuous sharp field.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent scalar audit. No ancient, PDE or full stable realization is supplied.
+
+## current_doblin_fourier_receiving_channel.md
+
+FILE: research/2026-10-30-window/current_doblin_fourier_receiving_channel.md
+SOURCE_HASH: 0561d145c51b87cc3fd3b537e763e6b0541cf3e2
+SUMMARY: DUPLICATE independent reconstruction of inherited NDF/XIH, with explicit source-priority reconciliation; no new theorem.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited position-independent common continuation; no enlargement to arbitrary x-dependent kernels.
+
+## current_galilean_besov_crossing_counterdiagnostic.md
+
+FILE: research/2026-10-30-window/current_galilean_besov_crossing_counterdiagnostic.md
+SOURCE_HASH: 3635c87ad0b594585a959dcb2dd2dc1cfce34938
+SUMMARY: CHECKED free-law countertest separates all Galilean future-weight time-erased Besov bounds and finite cross clocks from crossing-time AC.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Cutoff audit; actual stable restart and full source hypotheses absent.
 
 ## current_hao_zhang_source_bridge_audit.md
 
@@ -144,6 +173,27 @@ SOURCE_HASH: 3636fc9cb6fa1fcdc1b0598c334e32c7531ee0f7
 SUMMARY: CHECKED analytic lemma. Actual lower-order predictable symbol errors are small in characteristic sup norm under bounded Fourier-variation contraction; fixed-test inner limits inherit supplied Lq occupation.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Existing actual laws and reference representation are required; no fixed-error density or TV claim.
 
+## current_normal_current_osgood_low_order_obstruction.md
+
+FILE: research/2026-10-30-window/current_normal_current_osgood_low_order_obstruction.md
+SOURCE_HASH: 912706c7072a3e5b24e4d39101c9392e8545f7dc
+SUMMARY: CHECKED concave-chord strengthening of NHC: no Osgood-admissible positive graph piece when sigma<1/2.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Scalar/root reconstruction; NDO extends the range to sigma<1, actual stable law absent.
+
+## current_normal_current_osgood_subunit_obstruction.md
+
+FILE: research/2026-10-30-window/current_normal_current_osgood_subunit_obstruction.md
+SOURCE_HASH: f790cc6cea8309f3a4dcb90f297b79513361982d
+SUMMARY: CHECKED elementary Diophantine refinement excludes Osgood graph pieces for every sigma<1 in the free normal-current countermodel.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent root reconstruction; no sigma>=1 assertion, no stable production/source or target counterexample.
+
+## current_normal_currents_no_lusin_holder_countermodel.md
+
+FILE: research/2026-10-30-window/current_normal_currents_no_lusin_holder_countermodel.md
+SOURCE_HASH: 7427327a8e386a33328ecb2d633ce537feba06f2
+SUMMARY: CHECKED free monokinetic Cantor law with all bounded velocity-test currents divergence-free and no positive Holder graph piece.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Cutoff/root audits; full stable production and receiving source absent.
+
 ## current_quantile_material_stationarity_criterion.md
 
 FILE: research/2026-10-30-window/current_quantile_material_stationarity_criterion.md
@@ -172,6 +222,13 @@ SOURCE_HASH: e8b356df1223f8cc81e552c91a9127d01160f255
 SUMMARY: CHECKED signed passive-current upper bound C R(h)/h for every bounded positive row.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: SPA and root reconstruction; not an absolute-current bound and normalized scale integral still diverges.
 
+## current_two_population_reciprocal_clock_probe.md
+
+FILE: research/2026-10-30-window/current_two_population_reciprocal_clock_probe.md
+SOURCE_HASH: dec34df3daf128fe83a1bf2ababe75b00b5f1f0c
+SUMMARY: Author-reconstructed independent-pair inverse-clock probe: duplicating singular one-line hitting times does not force singular pair meeting times.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No all-level singular construction or target resolution; preserves exact independence scope.
+
 ## current_weighted_opposite_pair_collision_clock.md
 
 FILE: research/2026-10-30-window/current_weighted_opposite_pair_collision_clock.md
@@ -185,6 +242,20 @@ FILE: research/2026-10-30-window/cutoff_audit_cauchy_outflow.md
 SOURCE_HASH: 976f9a5b8fc594ab7d69c84d6085c5364dd6403e
 SUMMARY: Independent scoped mathematical audit; inspect its frozen candidate hash, reconstructed interfaces and verdict.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited source assumptions remain explicit; no unrestricted target resolution.
+
+## cutoff_audit_critical_terminal_velocity_graph.md
+
+FILE: research/2026-10-30-window/cutoff_audit_critical_terminal_velocity_graph.md
+SOURCE_HASH: 533a34ce3114a16084a33a1e3040d0b18e8f98b4
+SUMMARY: Scoped mathematical reconstruction; inspect the exact frozen source, reviewer independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not formal verification; all original hypotheses and unresolved target interfaces remain explicit.
+
+## cutoff_audit_galilean_besov_crossing_diagnostic.md
+
+FILE: research/2026-10-30-window/cutoff_audit_galilean_besov_crossing_diagnostic.md
+SOURCE_HASH: e0c1589f0fa6e17f965fec26503478dd6109fad0
+SUMMARY: Scoped mathematical reconstruction; inspect the exact frozen source, reviewer independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not formal verification; all original hypotheses and unresolved target interfaces remain explicit.
 
 ## cutoff_audit_geometric_joint_log_budget.md
 
@@ -200,12 +271,26 @@ SOURCE_HASH: 9c63ae067344cceb222b4fec2104f7fb12e72cb0
 SUMMARY: Scoped mathematical audit; inspect its frozen source version, reconstruction and verdict.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and review scope govern; not formal verification or unrestricted target resolution.
 
+## cutoff_audit_normal_currents_no_holder_cover.md
+
+FILE: research/2026-10-30-window/cutoff_audit_normal_currents_no_holder_cover.md
+SOURCE_HASH: 7abc99f239baeb14b0328e74f3550a24d022b0f7
+SUMMARY: Scoped mathematical reconstruction; inspect the exact frozen source, reviewer independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not formal verification; all original hypotheses and unresolved target interfaces remain explicit.
+
 ## cutoff_audit_reciprocal_borel_fourier_holder.md
 
 FILE: research/2026-10-30-window/cutoff_audit_reciprocal_borel_fourier_holder.md
 SOURCE_HASH: 0f9a13f1783293917a454db2a7d19bf75f619f20
 SUMMARY: Independent scoped mathematical audit; inspect its frozen candidate hash, reconstructed interfaces and verdict.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited source assumptions remain explicit; no unrestricted target resolution.
+
+## cutoff_audit_small_flux_logarithmic_obstruction.md
+
+FILE: research/2026-10-30-window/cutoff_audit_small_flux_logarithmic_obstruction.md
+SOURCE_HASH: 40925dfeac85b7d546d8a8f87ec1983872e5603d
+SUMMARY: Scoped mathematical reconstruction; inspect the exact frozen source, reviewer independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not formal verification; all original hypotheses and unresolved target interfaces remain explicit.
 
 ## cutoff_audit_stationary_ou_spatial_ac.md
 
@@ -245,9 +330,9 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Environment-conditioned laws evolve by a cocy
 ## cutoff_gaussian_equivalent_born_source_system.md
 
 FILE: research/2026-10-30-window/cutoff_gaussian_equivalent_born_source_system.md
-SOURCE_HASH: ae8dfc6eb5289c05920b5aa760ac28f165ff44b4
-SUMMARY: CHECKED actual Gaussian marking gives born-population equivalence, equivalent spatial source base, and one common born-color stable row.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root independent reconstruction; no original-row identification, bounded density ratio or automatic new-weight Dini claim.
+SOURCE_HASH: d48a276fb26ea453e4fd06cc84f6fb9f0cc9977e
+SUMMARY: CHECKED equivalent Gaussian born-source population, common born-color conditional row, and exact 1/t entrance-rate obstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: EBS initial version frozen; PSG reconstructs revision; no bounded zero-time self-source or phase density.
 
 ## cutoff_kim_schleef_schwab_mechanism_check.md
 
@@ -284,6 +369,13 @@ SOURCE_HASH: 66e2b35b716f8d2bb5113d4cabcf3032d40bb2db
 SUMMARY: Author-reconstructed compact-prior countertest: uniform all-coupling logarithmic cost does not give uniformly vanishing microscopic Dini tails.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Abstract finite measures, not an actual-law or target counterexample.
 
+## cutoff_old_birth_bounded_self_source.md
+
+FILE: research/2026-10-30-window/cutoff_old_birth_bounded_self_source.md
+SOURCE_HASH: 614086de7f93d2a2f40e26cf58cf18394aa45214
+SUMMARY: CHECKED old-cohort construction gives equivalent retained populations with genuinely bounded positive-age self-source coefficient.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: EBS/STG and scalar/root audits; nonzero initial measure, possible different conditional rows, no Borel uniqueness.
+
 ## cutoff_optimal_time_schedule_information_cost.md
 
 FILE: research/2026-10-30-window/cutoff_optimal_time_schedule_information_cost.md
@@ -297,6 +389,13 @@ FILE: research/2026-10-30-window/cutoff_phase_singularity_scalar_large_marks.md
 SOURCE_HASH: 9ff47d879575aed340d2d5f99a3eac50adc1a100
 SUMMARY: CHECKED HPS corollary. Every fixed cutoff can retain the same null phase occupation carrier despite scalar large jumps and a phase-AC receiving channel.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited actual HPS law plus finite Girsanov; spatial communication is not refuted.
+
+## cutoff_polynomial_terminal_open_box_support.md
+
+FILE: research/2026-10-30-window/cutoff_polynomial_terminal_open_box_support.md
+SOURCE_HASH: 5df855a7c457bcaa7dc56f69e56139f3951b4044
+SUMMARY: CHECKED polynomial original-law full-phase terminal open-box probability with explicit three-impulse exponent.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Scalar and root audits; global high-velocity excursions, no arbitrary-set minorization or local-cylinder insertion.
 
 ## cutoff_projective_borel_fourier_holder.md
 
@@ -319,6 +418,20 @@ SOURCE_HASH: d70df412a5bc5bc4e0d5bc7834fce32bae6dfc58
 SUMMARY: CHECKED endpoint obstruction. One-shell focal kernels converge weakly to scalar dynamics while terminal spatial TV stays positive.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual coupling/Fourier proof; spacetime-occupation TV and tag exclusion are not refuted.
 
+## cutoff_self_source_truncation_and_future_gate.md
+
+FILE: research/2026-10-30-window/cutoff_self_source_truncation_and_future_gate.md
+SOURCE_HASH: ed615881ae163dcf61f456ba95c06e783b65ddd9
+SUMMARY: CHECKED exact birth truncation/conditional-row identities, entrance diagnostic and vanishing time-erased Besov error.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root reconstruction; external truncation alone does not bound the new self-source coefficient.
+
+## cutoff_source_equivalence_normal_current_countermodel.md
+
+FILE: research/2026-10-30-window/cutoff_source_equivalence_normal_current_countermodel.md
+SOURCE_HASH: 863d8fbc9ef67d17ea20fec401d84488979db066
+SUMMARY: CHECKED finite-reset velocity-drift countermodel to positive-source/equivalence/normal-current spatial-AC inference.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Root reconstruction; outside full stable, zero-drift target class.
+
 ## cutoff_stationary_ou_spatial_krylov.md
 
 FILE: research/2026-10-30-window/cutoff_stationary_ou_spatial_krylov.md
@@ -339,20 +452,6 @@ FILE: research/2026-10-30-window/cutoff_time_erased_bv_weight_translation.md
 SOURCE_HASH: da63e78f05fe42bc9ff150ccdb7eb21534c76419
 SUMMARY: CHECKED TV/Besov norm for scalar time-erased actual occupations with BV time weights, arbitrary bounded terminal future weights, and adapted FV weights.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: PTC/MWP/GFD exact provenance; independent current audit and root reconstruction. No joint spacetime density.
-
-## 49c336cbaa8a94e7f799d8b7d5598681c1e5fc6c.md
-
-FILE: research/2026-10-30-window/frozen/49c336cbaa8a94e7f799d8b7d5598681c1e5fc6c.md
-SOURCE_HASH: 49c336cbaa8a94e7f799d8b7d5598681c1e5fc6c
-SUMMARY: Exact previously audited source bytes preserved for hash-addressed reconstruction.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Historical frozen version; current source and revision audit govern later additions.
-
-## a875de766c2b54cf2ec9c53c52ba01395f8d87fc.md
-
-FILE: research/2026-10-30-window/frozen/a875de766c2b54cf2ec9c53c52ba01395f8d87fc.md
-SOURCE_HASH: a875de766c2b54cf2ec9c53c52ba01395f8d87fc
-SUMMARY: Exact previously audited source bytes preserved for hash-addressed reconstruction.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Historical frozen version; current source and revision audit govern later additions.
 
 ## root_bv_occupation_translation_audit.md
 
@@ -396,6 +495,13 @@ SOURCE_HASH: 6a6707730669b4225b9526c097bc0bf1215f659c
 SUMMARY: CHECKED joint all-partial-couplings logarithmic budget for the actual weighted receiver prior, with explicit narrow coupling lifting.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: GRS, STE, LPD and inherited LDB/LDN; independent cutoff audit; normalized current still unpaid.
 
+## root_logarithmic_critical_velocity_graph.md
+
+FILE: research/2026-10-30-window/root_logarithmic_critical_velocity_graph.md
+SOURCE_HASH: ef0ab7fe44e1480d99df5cca0a0c91fdf15813b6
+SUMMARY: CHECKED original-law rare-annulus graph exclusion with a logarithmic critical modulus.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent scalar audit; OGE later generalizes the modulus and future conditional step.
+
 ## root_material_and_binary_current_audit.md
 
 FILE: research/2026-10-30-window/root_material_and_binary_current_audit.md
@@ -409,6 +515,13 @@ FILE: research/2026-10-30-window/root_positive_riesz_flux_representation.md
 SOURCE_HASH: 25c02c2cf7231b903ba6a001ce7b90b949aace81
 SUMMARY: CHECKED all-dimensional positive matrix flux acting on I_(2-sigma)mu for sigma>1, with explicit ellipticity and exact fractional-mass transport.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent current audit; the critical transport commutator and recovery of mu remain, no regularity theorem.
+
+## root_positive_source_and_graph_interface_audit.md
+
+FILE: research/2026-10-30-window/root_positive_source_and_graph_interface_audit.md
+SOURCE_HASH: d119c867dbc4dfaaa827fbef2170b6acbbda99d9
+SUMMARY: Scoped mathematical reconstruction; inspect the exact frozen source, reviewer independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not formal verification; all original hypotheses and unresolved target interfaces remain explicit.
 
 ## root_projective_holder_audit.md
 
@@ -430,6 +543,20 @@ FILE: research/2026-10-30-window/root_row_change_audit.md
 SOURCE_HASH: e7c1eed28bf620a2f145dd14f5d901546d435479
 SUMMARY: Independent scoped mathematical audit; inspect its frozen candidate hash, reconstructed interfaces and verdict.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited source assumptions remain explicit; no unrestricted target resolution.
+
+## root_small_flux_logarithmic_obstruction.md
+
+FILE: research/2026-10-30-window/root_small_flux_logarithmic_obstruction.md
+SOURCE_HASH: ff06da7719c8210980c8f76bf262dae8c7f1e1bf
+SUMMARY: CHECKED quantitative spatial-flux lower bound from time-averaged opposite-label overlap and all-coupling logarithmic budget.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Cutoff audit; first moments or paid localization required; actual small-flux reduction unproved.
+
+## root_support_and_subunit_graph_audit.md
+
+FILE: research/2026-10-30-window/root_support_and_subunit_graph_audit.md
+SOURCE_HASH: 1de7cdf25f4c40b3f29ea79e37e9973f1601fc16
+SUMMARY: Scoped mathematical reconstruction; inspect the exact frozen source, reviewer independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not formal verification; all original hypotheses and unresolved target interfaces remain explicit.
 
 ## scalar_audit_ancient_horizon_budget.md
 
@@ -473,12 +600,26 @@ SOURCE_HASH: e3df172003f9c541252e74db179d17caec87ed18
 SUMMARY: Scoped mathematical audit; inspect its frozen source version, reconstruction and verdict.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and review scope govern; not formal verification or unrestricted target resolution.
 
+## scalar_audit_logarithmic_critical_graph.md
+
+FILE: research/2026-10-30-window/scalar_audit_logarithmic_critical_graph.md
+SOURCE_HASH: 859ec3323bc4c378221dd83a5aab8ca868651ed7
+SUMMARY: Scoped mathematical reconstruction; inspect the exact frozen source, reviewer independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not formal verification; all original hypotheses and unresolved target interfaces remain explicit.
+
 ## scalar_audit_logarithmic_soft_source.md
 
 FILE: research/2026-10-30-window/scalar_audit_logarithmic_soft_source.md
 SOURCE_HASH: 559b8afbf8e3009cc106ae3255e884d00a4cfde5
 SUMMARY: Independent scoped mathematical audit; inspect frozen source, reconstructed interfaces and verdict.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited hypotheses remain in force; not formal verification or unrestricted target resolution.
+
+## scalar_audit_low_order_osgood_cover_obstruction.md
+
+FILE: research/2026-10-30-window/scalar_audit_low_order_osgood_cover_obstruction.md
+SOURCE_HASH: dcd927b6216773d4af32a1487a23921bea256789
+SUMMARY: Scoped mathematical reconstruction; inspect the exact frozen source, reviewer independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not formal verification; all original hypotheses and unresolved target interfaces remain explicit.
 
 ## scalar_audit_lower_order_fourier_comparison.md
 
@@ -487,12 +628,26 @@ SOURCE_HASH: 73414da6f30a7bc5c55afef474a3bf111debcde1
 SUMMARY: Independent scoped mathematical audit; inspect its frozen candidate hash, reconstructed interfaces and verdict.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited source assumptions remain explicit; no unrestricted target resolution.
 
+## scalar_audit_old_cohort_self_source.md
+
+FILE: research/2026-10-30-window/scalar_audit_old_cohort_self_source.md
+SOURCE_HASH: 86df83374e181e240c16af869126aedabd42261d
+SUMMARY: Scoped mathematical reconstruction; inspect the exact frozen source, reviewer independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not formal verification; all original hypotheses and unresolved target interfaces remain explicit.
+
 ## scalar_audit_phase_singular_scalar_cutoff.md
 
 FILE: research/2026-10-30-window/scalar_audit_phase_singular_scalar_cutoff.md
 SOURCE_HASH: 4445957cac8ec207b6474da36f7d137700425106
 SUMMARY: Scoped mathematical audit; inspect the exact frozen source version, reconstruction and verdict.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited hypotheses and explicitly unresolved target interfaces remain; not formal verification.
+
+## scalar_audit_polynomial_terminal_support.md
+
+FILE: research/2026-10-30-window/scalar_audit_polynomial_terminal_support.md
+SOURCE_HASH: aab0d9852af7dd09ae70fcfdd3478b99fdebdc65
+SUMMARY: Scoped mathematical reconstruction; inspect the exact frozen source, reviewer independence and verdict.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Not formal verification; all original hypotheses and unresolved target interfaces remain explicit.
 
 ## scalar_audit_projective_borel_fourier_holder.md
 
@@ -592,6 +747,20 @@ SOURCE_HASH: 532ee74d4c92576eb4244809c849fc5642f7c823
 SUMMARY: CHECKED common well-generated row pays global well curvature/source and original-field jump energy; optional bit control follows by center-hit and large-jump alternatives.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact quadratic identity and root reconstruction. No full BV source for the original U is claimed.
 
+## scalar_critical_graph_osgood_extension.md
+
+FILE: research/2026-10-30-window/scalar_critical_graph_osgood_extension.md
+SOURCE_HASH: 6fa56e417fc3a90e7a047da6b17eb67fa15a3cd1
+SUMMARY: CHECKED actual-law velocity-graph exclusion under the divergent concave Osgood integral, including critical Holder and iterated logarithmic endpoints.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual predictable stable law, independent current audit; arbitrary PSH Borel graph cover remains unproved.
+
+## scalar_critical_terminal_velocity_graph.md
+
+FILE: research/2026-10-30-window/scalar_critical_terminal_velocity_graph.md
+SOURCE_HASH: ecf6e60e5fc904a227ada3495850d37162c718cf
+SUMMARY: CHECKED critical exponent 1/(1+sigma) terminal scalar-velocity graph exclusion with arbitrary finite Holder constant.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual-law finite-rate tilt and cutoff independent audit; no arbitrary Borel graph claim.
+
 ## scalar_geometric_receiver_positive_source.md
 
 FILE: research/2026-10-30-window/scalar_geometric_receiver_positive_source.md
@@ -641,9 +810,17 @@ SOURCE_HASH: 21b006a66e56446b271a1c868f7e213fa2f086e4
 SUMMARY: CHECKED actual open-interval reachability and Lebesgue equivalence of one-dimensional time-erased occupations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Same-law receiver steering; original full predictable row retained; no joint spacetime density.
 
+## scalar_tva_quantitative_jets_and_entropy_debit.md
+
+FILE: research/2026-10-30-window/scalar_tva_quantitative_jets_and_entropy_debit.md
+SOURCE_HASH: 67a37b5fdf8399ba111c63f7e0f2bd98a9cdce30
+SUMMARY: CHECKED polynomial smooth coefficient-to-C3 jet bounds and the remaining sharp-family logarithmic entropy debit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent current audit; no uniform jet/entropy closure of the unrestricted target.
+
 ## scalar_uniform_time_erased_minorization.md
 
 FILE: research/2026-10-30-window/scalar_uniform_time_erased_minorization.md
 SOURCE_HASH: 0e5f43bceb9c9a246216dde257a026596339b993
 SUMMARY: CHECKED structural lower density for time-erased one-dimensional actual occupations and stationary OU spatial density.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual compact-start receiving event and bounded-speed primitive; independent current audit.
+

@@ -7,6 +7,15 @@ Source bytes and statuses are indexed in [SOURCE_INDEX.md](SOURCE_INDEX.md).
 
 ## Checked new proper-class results
 
+Inherited [NDF](../2026-10-28-continuation/coupling_nonlocal_doblin_fourier.md)
+and [XIH](../2026-10-28-continuation/position_independent_exact_holder.md)
+already prove common-receiver Doblin--Fourier contraction and the exact
+classical Holder theorem for arbitrary position-independent k(t,v,w),
+in all dimensions and orders. Their full sources and independent audits
+were rechecked during this window; this is NOT a new theorem. Equal
+velocity receivers cease to have a common continuation for x-dependent
+rows, which remains the exact obstruction to this mechanism.
+
 **PGF** [all-dimensional projective Holder theorem](cutoff_projective_borel_fourier_holder.md)
 extends the reciprocal argument to every d and every stable order, with
 either SDH sparse-digit or FSD finite-generator spatial support. It pays
@@ -249,6 +258,77 @@ show large raw Hilbert feature cost in one sharp field with tiny curvature
 on complete branch planes. The [scalar audit](scalar_audit_lacunary_selector_features.md)
 checks the original construction. No ancient PDE or actual law is supplied.
 
+## Osgood graph exclusion and quantitative terminal support
+
+**CEG / LCG / OGE** successively close the critical velocity-graph endpoint,
+its single logarithmic loss, and the general increasing concave Osgood
+modulus condition integral dr/omega(r)^(1+sigma)=infinity.
+[CEG](scalar_critical_terminal_velocity_graph.md) uses uniform terminal-box
+escape and late conditional probabilities. [LCG](root_logarithmic_critical_velocity_graph.md)
+and [OGE](scalar_critical_graph_osgood_extension.md) use original-law rare
+jump events on disjoint late annuli. OGE pays adapted dependence with a
+terminal conditional-probability martingale and retains the boundary term
+in the concave change of scales. Its [independent audit](current_audit_osgood_velocity_graph.md)
+finds no gap. Arbitrary dimensions, actual predictable even rows and Borel
+time dependence are allowed. No arbitrary Borel graph or tube-rate theorem
+is asserted. [PBO](cutoff_polynomial_terminal_open_box_support.md) gives the
+explicit terminal-box lower bound c*r^Q, Q=3[sigma(d+sigma+1)+d+1], with
+polynomial critical-modulus dependence. Its global high-velocity excursions
+are essential. [Scalar audit](scalar_audit_polynomial_terminal_support.md)
+and [root audit](root_support_and_subunit_graph_audit.md) check its scope.
+
+## Positive-age source and small-flux interfaces
+
+[EBS](cutoff_gaussian_equivalent_born_source_system.md) proves equivalence
+of the Gaussian-marked born population and the original law, including
+future path functionals after any positive prefix. Its effective source
+rate has a genuine 1/t entrance singularity. [STG](cutoff_self_source_truncation_and_future_gate.md)
+records the exact discarded-birth identity, row error and small time-erased
+Besov norm; naive source truncation alone does not bound the new self-rate.
+[OBS](cutoff_old_birth_bounded_self_source.md) repairs this by retaining an
+old cohort. The retained population has 0<a_n<=n, a common row for both
+colors within that population, and nonzero initial data. No Borel uniqueness
+or common Markov continuation is inferred. [Scalar audit](scalar_audit_old_cohort_self_source.md)
+and [root reconstruction](root_positive_source_and_graph_interface_audit.md)
+check the interfaces. [SNC](cutoff_source_equivalence_normal_current_countermodel.md)
+is a finite-reset, velocity-drift diagnostic: positive product source,
+equivalence and finite normal currents alone can retain singular spatial
+mass. It is outside the target stable class.
+
+[SFO](root_small_flux_logarithmic_obstruction.md), [independently audited](cutoff_audit_small_flux_logarithmic_obstruction.md),
+proves A>=n*exp(-K/n) for a spatial continuity system with time-averaged
+opposite-color overlap m, discarded mass b<m, n=m-b, and all-partial-coupling
+log budget K. The actual small-flux reduction remains absent; the statement
+also retains its first-moment or paid-localization premise.
+[TVA quantitative jets](scalar_tva_quantitative_jets_and_entropy_debit.md)
+and [audit](current_audit_tva_quantitative_jets.md) give polynomial dependence
+of C3 jets on regularized coefficient norms, but the sharp-family choice
+still yields logarithmic jet cost O(alpha^(-1)*log(1/alpha)). The resulting
+angular-remainder entropy certificate does not close the target.
+
+## Precise geometric countertests
+
+[NHC](current_normal_currents_no_lusin_holder_countermodel.md) gives a free
+bounded-velocity law with singular monokinetic occupation and zero divergence
+of every bounded velocity-test current, but no positive Holder graph piece
+at any exponent. [NGO](current_normal_current_osgood_low_order_obstruction.md)
+and its [Diophantine refinement NDO](current_normal_current_osgood_subunit_obstruction.md)
+exclude every concave OGE-admissible piece for every sigma<1. The
+[root audit](root_support_and_subunit_graph_audit.md) reconstructs the full
+refinement. Positive stable production and full receiving source are absent;
+no counterexample to the target or to actual-law OGE is claimed.
+[GBC](current_galilean_besov_crossing_counterdiagnostic.md), [audited](cutoff_audit_galilean_besov_crossing_diagnostic.md),
+shows that even all Galilean time-erased Besov estimates and finite pair
+cross clocks do not themselves give crossing-time absolute continuity.
+[RPC](current_two_population_reciprocal_clock_probe.md) explains why merely
+duplicating a one-line singular hitting-time law does not produce an
+independent two-population meeting-time obstruction.
+
+The next actual-law action is a positive-source trace or Osgood-cover theorem
+that explicitly uses the stable production. The normalized scalar forward
+identification remains an equivalent research route. All these results are
+partial; the unrestricted authoritative estimate remains unresolved.
+
 ## Preserved history and actual execution
 
 [Initial checkpoint](initial_checkpoint.md) and [initial overview](initial_overview.md)
@@ -257,8 +337,8 @@ the previous map ../2026-10-29-window/README.md. The user-declined old binary
 archive pieces remain parked. No research window has been extended.
 
 Root maintains shared summaries and ordinary expected-head complete-tree
-commits. The third milestone was verified on main at
-74ecbf46f245fd90eb21fb4aae42900c85cf80cb (08:39:47 UTC); newer work is
-being preserved. Workers remain active on positive-source traces,
+commits. The fourth milestone was verified on main at
+5c99fee6ec1f13324b720dc696c7408bd9f2dbd1 (10:01:28 UTC); the fifth is
+being prepared. Workers remain active on positive-source traces,
 independent collision currents and time-erased occupation regularity.
 The deadline remains fixed at 14:04:40 UTC.

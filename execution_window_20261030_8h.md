@@ -42,3 +42,11 @@ they do not assert continuous CPU execution.
 - 2026-10-30T09:41:01Z: observed elapsed wall time 3 hours 36 minutes
   21 seconds. Stationary communication and common-source refinements
   are being preserved in the fourth milestone. Research remains active.
+- 2026-10-30T10:01:28Z: fourth milestone verified on main at
+  5c99fee6ec1f13324b720dc696c7408bd9f2dbd1, tree
+  90674a025dbc353bf3873b251e29f85ca1aa8d3e, 3157 entries. All 100 frozen
+  files matched; 45 changed files, no unrelated upstream blob change.
+- 2026-10-30T11:13:42Z: observed elapsed wall time 5 hours 9 minutes
+  2 seconds. The Osgood graph theorem, exact positive-age source system,
+  polynomial support, small-flux theorem and scoped countertests are being
+  preserved in a fifth milestone. Research remains active; deadline fixed.
