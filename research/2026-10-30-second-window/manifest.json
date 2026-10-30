@@ -1,0 +1,122 @@
+{
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "main",
+  "recovered_head": "6dfe5ae886692242db39612787ae69063262c6ec",
+  "observed_start": "2026-10-30T14:32:40Z",
+  "fixed_deadline": "2026-10-30T22:32:40Z",
+  "target_status": "UNRESOLVED",
+  "entries": [
+    {
+      "path": "research/2026-10-30-second-window/age_local_moment_threshold.md",
+      "sha": "98d16ae906f3c2f191ca58cf88a3eeabbd312277",
+      "bytes": 3965,
+      "status": "CHECKED",
+      "summary": "Additive stable isolated impulses show the local moment threshold p=1+sigma is sharp, including Gaussian initial velocity. Not a target counterexample."
+    },
+    {
+      "path": "research/2026-10-30-second-window/age_local_velocity_moments.md",
+      "sha": "185c4f649cd7dadaf589f3a22903e1079dc20a1c",
+      "bytes": 10371,
+      "status": "CHECKED",
+      "summary": "Actual upper-stable even laws have local spacetime |v|^p moments for p<1+sigma with the stated initial/source moments; exact local second moment for sigma>1. No zero-blur variance rate."
+    },
+    {
+      "path": "research/2026-10-30-second-window/flux_dominated_source_positive_potential.md",
+      "sha": "594ad66a7729640d88deed20985694df21d77d71",
+      "bytes": 10493,
+      "status": "CHECKED",
+      "summary": "In d=1 a Bessel-plus-stable-tail probability potential has scalar-positive collision and a signed source dominated by the same phase potential. Exact modified transport retained; observation variance is infinite."
+    },
+    {
+      "path": "research/2026-10-30-second-window/flux_fresh_source_observation_tradeoff.md",
+      "sha": "e1bb1823e81982f9862142bc4a035c2b41ee2dc1",
+      "bytes": 4902,
+      "status": "WRITTEN; REVIEW PENDING",
+      "summary": "Finite-variance receiver observation source domination and its source-cap/noise-variance tradeoff. Read exact scope before use."
+    },
+    {
+      "path": "research/2026-10-30-second-window/flux_potential_reaction_counterdiagnostic.md",
+      "sha": "1fb04fa1005c45f064cc7a6f3998dea8974dfe3c",
+      "bytes": 2884,
+      "status": "CHECKED",
+      "summary": "For sigma<1 coefficient bounds and zero reaction mass admit a static singular auxiliary system. It is not an original stable law; exact source functional is required."
+    },
+    {
+      "path": "research/2026-10-30-second-window/flux_velocity_observation_covariance.md",
+      "sha": "503c222067bf015787f1c814423f5396eb0bec66",
+      "bytes": 6426,
+      "status": "CHECKED",
+      "summary": "Retained finite-variance velocity observation pays the transport covariance without original velocity moments. Keeping the observed velocity is essential."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_audit_coherent_birth_path_entropy.md",
+      "sha": "f6774ec95845342e901698d460c3b588b3ae33c1",
+      "bytes": 7424,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Independent reconstruction of the entire-path entropy theorem, cutoff and zero-age Brownian-shift conditions; no raw path or label conclusion."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_bounded_source_uniform_prior.md",
+      "sha": "743ccf23a4f1c9a795ce3af8c0b1424b9fe904d2",
+      "bytes": 9929,
+      "status": "CHECKED",
+      "summary": "Exact 2-W population has globally bounded positive Gaussian self-source, total birth mass<=1, and fixed-factor equivalence to original prior. Nonzero initial data and recent-history row distinction retained."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_recent_entropy_production_lower_bound.md",
+      "sha": "a508b224ae7e1400a5723ac91abb8b46bbefe8b6",
+      "bytes": 9425,
+      "status": "CHECKED CONDITIONAL",
+      "summary": "Singular source forces superlogarithmic signed age-integrated commutator plus spatial boundary flux. An at-most-logarithmic upper bound remains missing."
+    },
+    {
+      "path": "research/2026-10-30-second-window/initial_checkpoint.md",
+      "sha": "4fae0c84f33ad717531e1f4cab1ab70a7d6af5d1",
+      "bytes": 33173,
+      "status": "HISTORICAL",
+      "summary": "Exact previous-window checkpoint preserved before this run; its expired timing is not the current authorization."
+    },
+    {
+      "path": "research/2026-10-30-second-window/initial_overview.md",
+      "sha": "a67197690b1f1c58e34dc97a9d8ea8915c58b97b",
+      "bytes": 6078,
+      "status": "HISTORICAL",
+      "summary": "Previous root overview preserved before updating the active window."
+    },
+    {
+      "path": "research/2026-10-30-second-window/root_audit_entropy_production.md",
+      "sha": "d1148920272799c87edbd35dc1a8a3c86c72c625",
+      "bytes": 3263,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Reconstructs entropy convergence, order of limits and superlogarithmic production with retained boundary flux."
+    },
+    {
+      "path": "research/2026-10-30-second-window/root_audit_local_moments_and_observed_covariance.md",
+      "sha": "dc7171ca6034486252d3fb09d7d44d74c7c50a93",
+      "bytes": 7583,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Reconstructs local moments including the extended range and sharp threshold, and retained-velocity covariance; exact frozen versions listed."
+    },
+    {
+      "path": "research/2026-10-30-second-window/root_audit_uniform_source_and_positive_potential.md",
+      "sha": "d20676f52fec86b4d3c5b600ec29ef5942146e98",
+      "bytes": 7559,
+      "status": "SCOPED INDEPENDENT AUDIT",
+      "summary": "Reconstructs 2-W source, common-color scope, stable-tail potential and static reaction diagnostic."
+    },
+    {
+      "path": "research/2026-10-30-second-window/root_coherent_birth_path_entropy.md",
+      "sha": "9cbdc20252c7be089166c798917e5d3c5f89b687",
+      "bytes": 10385,
+      "status": "CHECKED",
+      "summary": "One weighted Brownian path observation yields both relative-entropy comparisons to the scalar law for 1<H<1+1/sigma and preserves initial velocity. Positive-age smoothing remains."
+    },
+    {
+      "path": "research/2026-10-30-second-window/update_index.py",
+      "sha": "d651f56be100e184cdf638f34c89a08413fa7943",
+      "bytes": 7067,
+      "status": "EXECUTED UTILITY",
+      "summary": "Generates exact Git-blob hashes for this run's research artifacts and refreshes current summary navigation."
+    }
+  ]
+}
