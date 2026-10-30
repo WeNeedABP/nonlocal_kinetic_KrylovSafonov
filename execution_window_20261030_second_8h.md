@@ -23,6 +23,11 @@ The explicit eight-hour authorization governs over the inherited four-hour wordi
 - 16:51:51 UTC: active context resumed with fixed deadline unchanged; singular-source/power audit file checked complete. Covariance-face and observation-kernel work continues.
 - 16:54:23 UTC: Gaussian-plus-small-heavy observation undergoing independent reconstruction; weighted power production criterion written. External web reads return empty errors; repository sources and GitHub access remain available.
 - 17:02:39 UTC: elapsed wall time 2:29:59. Third persistence milestone being assembled. A shifted Taylor factor was corrected in the Gaussian bridge; an actual finite-activity source diagnostic identifies the missing lower-noise input. Research remains active.
+- 17:10:20 UTC: third milestone verified on main at 94ce533855d00683fb3f81a63b712d89f5087cbc, complete tree 641364e6242cff016a81ff464c1333ae3013d860. All 63 snapshot files and 3331 entries checked, no unrelated blob changes. Primary HZS HTML was recovered through a scoped public-source read and its exact amplitude rectangle is now under reconstruction. Elapsed wall time 2:37:40; fixed deadline unchanged.
+
+- 17:39:51 UTC: active context resumed with deadline unchanged. The all-dimensional Gaussian-tilt clock and primary rectangle were recovered; actual same-law infinite activity and projected regularization were pursued in parallel.
+- 17:55:42 UTC: same-law clock Palm/tensorization proof independently reconstructed; full replica spatial crossing and kinetic inverse energy checked. Bounded projective matrix reaction avoids hard killing, with its transport trace still open.
+- 18:06:44 UTC: elapsed wall time 3:34:04. Fourth milestone preparation begins, including actual infinite-clock/operational-bridge results, source/entropy interface audits and precise nonclosure statements. Research continues.
 
 ## Persistence rules
 

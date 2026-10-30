@@ -201,3 +201,88 @@ exact standard current alone supplies this bound.
 
 TARGET_STATUS: UNRESOLVED. No complete unrestricted proof or admissible
 counterexample. The new fixed eight-hour authorization remains active.
+
+THIRD_MILESTONE_PUBLICATION: main was advanced by expected-head non-force
+update and verified at 17:10:20 UTC as
+94ce533855d00683fb3f81a63b712d89f5087cbc, tree
+641364e6242cff016a81ff464c1333ae3013d860. All 63 snapshot files and
+3331 full-tree entries were checked; no unrelated blob changed.
+This post-publication receipt is local until the next milestone.
+
+
+## Fourth mathematical milestone — active at 18:06:44 UTC
+
+Observed elapsed wall time: 3 hours 34 minutes 4 seconds. The fixed
+22:32:40 UTC deadline remains unchanged. This is an intermediate
+persistence milestone; research continues and Target v1 is UNRESOLVED.
+
+- **HPR/MCF/SLR:** The primary local Hao-Zhang heat rectangle is now
+  reconstructed through its exact amplitude difference, logarithmic
+  telescope, physical traces and fine edge. Relative Gaussian
+  same-lag comparison fails even after amplitude averaging (GAE).
+  SLR repairs that particular step by a smaller-lag recursion terminated
+  by the actual fixed-age cap. Full covariance flux MCF has favorable
+  lower Loewner faces. None pays a complete nonlocal rectangle.
+- **SMT/FHD/SOL:** A genuine full elliptic row has normalized small-mark
+  matrices with bounded logarithmic derivative yet a divergent
+  amplitude-difference telescope under a static prior (SMT). This is
+  not an actual occupation counterexample. FHD separates the integrable
+  shrinking Taylor error from the remaining tail and label-derivative
+  Hardy costs. SOL shows that freely sheared coarse noise can reveal
+  hidden velocity at the fine edge; a fixed-background entropy limit
+  cannot be substituted. RPC improves the moment coefficient in the
+  spatial Fisher debit but does not pay its source trajectory.
+- **GTC/SLC:** Bounded Gaussian endpoint tilts have uniformly elliptic
+  continuous martingale bridges in every velocity dimension. A scalar
+  tail map turns their size mixture into ONE fixed stable Poisson clock.
+  SLC marks an EXISTING canonical actual law, proves Poisson future
+  independence, and disintegrates it causally given that clock. Its
+  Mecke/Palm insertion identity gives the exact product endpoint
+  compensator for conditional iid replicas. Thus this coupling now
+  retains the COMPLETE original law at infinite activity, without
+  uniqueness or a measurable-coefficient weak-limit passage. Independent
+  reconstruction found no gap. This does not identify a scalar forward
+  equation for the original tagged population.
+- **JKE/KRE/FSC/OBC:** The simultaneous replica kernel is stable-comparable
+  in the full joint dimension, with explicit constants. Actual inverse
+  velocity-spread moments exclude all clock-dependent affine hyperplanes;
+  conditional pair energies and all-order kinetic inverse energy follow.
+  A radial corrector pays a full-position convex crossing test, giving
+  spatial pair energy. OBC fills all actual jumps, proves a continuous
+  operational martingale with uniform ellipticity, and derives exact
+  physical endpoint Gaussian-barrier bounds and all required negative
+  clock moments. Its base Palm identity is exact. These are positive
+  concentration exponents, not spatial density/UI or common-position
+  conditional spread. Physical kinetic transport uses the singular
+  inverse-clock measure, while bridge covariance uses operational time.
+- **BPF/PMR:** Bounded conditional velocity support pays the determinant
+  pressure third flux without inverse-weighted fourth moments, but
+  hard velocity killing produces an uncontrolled positive reaction;
+  an actual killed constant-coefficient test proves this obstruction.
+  Bounded projective moment observables avoid killing, retain exact
+  affine-hyperplane kernel detection, and have a strictly positive
+  full-rank collision source with bounded loss. A scale-resolved and
+  compact-test determinant continuation is active. Its spatial flux and
+  zero-heat boundary are not declared paid.
+
+Frozen independent reconstructions are in
+root_audit_covariance_rectangle_and_relative_edges.md,
+root_audit_actual_clock_and_kinetic_energy.md,
+root_audit_projective_reaction_and_pressure_killing.md,
+geometry_audit_same_law_clock_lift.md, and
+geometry_audit_joint_clock_kernel_and_spatial_crossing.md, with the
+additional exact-source audits linked in SOURCE_INDEX.md.
+
+CURRENT_NEXT_ACTION: exploit the new SAME-LAW common clock or bounded
+positive moment-matrix reaction to obtain an actual spatial trace or
+relative uniform-integrability bound. The clock/endpoint estimates
+must not be conditioned on an exact common position without proof.
+The compact matrix route must use all stable scales, since a single
+fixed positive receiving source is compatible with finite-activity
+no-jump singular occupation. Independently, test a projected terminal-
+time amplitude rectangle with its exact clock/Palm weights; the
+critical Hardy term and changing projection must be retained.
+
+PUBLICATION_STATE_FOR_THIS_MILESTONE: local snapshot preparation after
+verified upstream main 94ce533855d00683fb3f81a63b712d89f5087cbc.
+A separate receipt will record the actual commit and verified update.
