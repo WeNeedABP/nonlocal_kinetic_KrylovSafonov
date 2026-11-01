@@ -1,0 +1,14 @@
+{
+  "observed_at": "2026-11-01T20:23:09.278164+00:00",
+  "commit": "1b6a7b6caa364d41f4b4b01c4e2ef01330aaf2f9",
+  "tree": "ed421f359693ec54bb470305cfbf3166322ba7a7",
+  "branch": "main",
+  "snapshot_entries": 39,
+  "recursive_tree_entries": 3556,
+  "truncated": false,
+  "changed_hash_mismatches": [],
+  "unrelated_blob_changes": [],
+  "status": "PUSHED_AND_VERIFIED",
+  "window_active": true,
+  "fixed_deadline": "2026-11-02T02:46:29Z"
+}
