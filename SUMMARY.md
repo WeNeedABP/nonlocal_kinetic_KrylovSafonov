@@ -1,3 +1,29 @@
+# Active continuation — 1 November 2026
+
+Fixed new window: **2026-11-01T18:46:29Z to 2026-11-02T02:46:29Z**. Target UNRESOLVED; research active. Read the current checkpoint and research/2026-11-01-window/SOURCE_INDEX.md. Lower-activity source gauges, actual Palm information, and compensated carrier packing are new partial results; the same-law strict entropy gain remains open.
+
+FILE: README.md
+SOURCE_HASH: 4a6d2ec7cce8d8e4ca6c2a452f03d2a9b3e63553
+SUMMARY: Current target, procedure, active mathematical state, or exact-source navigation. All conditions and open gates remain explicit.
+READ_NEXT: Current statements, supporting proofs and next-action sections.
+
+FILE: checkpoint.md
+SOURCE_HASH: 5f9cbd151e4df365feceea428bda28b804e13d60
+SUMMARY: Current target, procedure, active mathematical state, or exact-source navigation. All conditions and open gates remain explicit.
+READ_NEXT: Current statements, supporting proofs and next-action sections.
+
+FILE: mathematical_research_goal.md
+SOURCE_HASH: 64805277286a091ae28f0cbea6b485e5fb8ce8d3
+SUMMARY: Current target, procedure, active mathematical state, or exact-source navigation. All conditions and open gates remain explicit.
+READ_NEXT: Current statements, supporting proofs and next-action sections.
+
+FILE: research/2026-11-01-window/SOURCE_INDEX.md
+SOURCE_HASH: 374841f815808ad62ff3ef753c17931fdfa4f12e
+SUMMARY: Current target, procedure, active mathematical state, or exact-source navigation. All conditions and open gates remain explicit.
+READ_NEXT: Current statements, supporting proofs and next-action sections.
+
+---
+
 # Completed second continuation — 30 October 2026
 
 Completed fixed eight-hour window: **2026-10-30T14:32:40Z to 22:32:40Z**. The unrestricted target remains **UNRESOLVED**. Read [checkpoint.md](checkpoint.md), [current source/result index](research/2026-10-30-second-window/SOURCE_INDEX.md), and the [execution record](execution_window_20261030_second_8h.md). The current results include an exact same-law infinite-activity Gaussian-tilt clock, actual replica and operational-bridge nonconcentration estimates, fixed transverse-source entropy and power damping, and precisely audited covariance/relative-edge interfaces. WPP states the unblurred transport gate; an all-parameter Markov zero-remainder Stein dilation bridge, endpoint information/weighted-flux bounds, full-power reference rectangles, positive matrix/Bessel potentials, and a logarithmic discounted-current criterion are now available. Actual terminal Doob currents share one entropy budget. Corrected continuous-profile variational classes support exact scalar residual zero for each fixed finite smooth tagged family at family-dependent sharp cost. One universal classifier now covers every fixed cost class; signed source margins support uniform small full-mark variations. Reduced-clock future-birth brackets and a current-velocity rational observation pay an actual signed strip bound, with a matching labeled physical current gate. The exact zero-temperature diagonal returns the discounted entropy with coefficient one. A strict contraction using lower small-jump ellipticity, the uniform strip-to-diagonal conversion, and countable scalar closure remain open. The unrestricted spatial production and raw-label communication remain open.
