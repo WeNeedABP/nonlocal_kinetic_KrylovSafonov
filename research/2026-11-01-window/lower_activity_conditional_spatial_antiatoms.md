@@ -3,8 +3,11 @@
 Date: 2026-11-01. Author: `/root/lower_activity`.
 Status: proved actual-law auxiliary lemma; not a raw-information bound.
 The argument retains arbitrary predictable row response and applies
-inside TGI's complete selected-clock conditional law. It narrows UCD's
-upper-only coding diagnostic, but does not exclude singular continuous
+inside TGI's complete selected-clock conditional law. The stronger inherited PTC theorem was recovered after this proof;
+lower_activity_clock_conditional_power_concentration.md now extends
+its power bound to the same full-clock conditional law and small-mark
+cutoff. The present elementary argument remains a self-contained check.
+It narrows UCD's upper-only coding diagnostic, but does not exclude singular continuous
 conditional spatial laws or prove the target estimate.
 
 ## CSA1. A uniform natural-scale concentration bound

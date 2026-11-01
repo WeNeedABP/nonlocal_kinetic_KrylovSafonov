@@ -48,3 +48,32 @@ actual-law or target counterexample.
 The remaining near-diagonal lag singularity in EXF4 is real in the
 bound and remains nonintegrable. No strict physical entropy-current
 closure follows from these estimates alone.
+
+## Subsequent audit of EXF6--9 sharpness examples
+
+The two-atom exponential example has observed KL at most
+delta_L KL(k1||k0)-log(1-eta_L), hence bounded as stated. On a fixed
+noise-width neighborhood of the far atom, the old far posterior is
+o(1), the new far posterior is 1-o(1), and the new mass is at least
+c/L. The exact relative noise flux divided by n has magnitude
+R L times their posterior difference. This verifies the superlinear
+Orlicz divergence and the L^(p-1) lower moment bound. A convex
+superlinear function is increasing beyond some fixed threshold,
+which suffices for the displayed lower bound at large L.
+
+For the phase-space example, Gaussian translation contributes L/2
+to KL and exponential translation at most L. The local likelihood
+ratio is exp(3L/2+O(sqrt(L))), while the old far prior is exp(-3L)
+and the new far prior is 1/L. The posterior and r/(1+r) limits are
+therefore uniform on E_L. Direct differentiation gives
+partial_x log r=(a_L/epsilon)(pi_nu-pi_mu), and the noise flux is
+-b_L n(pi_nu-pi_mu). Their physical-current product is nonnegative
+everywhere, so the lower bound on E_L cannot be canceled outside it.
+Its size is (R/sqrt(epsilon))sqrt(L), exactly as claimed.
+
+The compact-position version with a=1, epsilon=1/L has the same
+likelihood ratio and gives current at least c R L. These are valid
+same-observed-pair examples with finite ratio cap. Their dependence
+on arbitrary latent priors, growing velocity separation, and either
+growing spatial support or shrinking blur is correctly disclosed.
+They do not constitute actual chronological source-law examples.

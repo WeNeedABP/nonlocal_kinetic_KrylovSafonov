@@ -141,3 +141,24 @@ premise unpaid.
 
 These are reconstruction sources, not a new external theorem application.
 The exact authoritative target remains unchanged and unresolved.
+
+## CPE5. Updated pressureless-entropy equivalence source check
+
+Checked 2026-11-01 in the primary published text: Jose Antonio Carrillo
+and Sondre Tesdal Galtung, *Equivalence of entropy solutions and gradient
+flows for pressureless 1D Euler systems*, Mathematische Annalen 395,
+article 93 (24 June 2026), DOI
+https://doi.org/10.1007/s00208-026-03522-5 .
+
+Definition 4.5 imposes Kruzhkov entropy inequalities for the cumulative
+mass M and its specified mass-coordinate flux. Section 4.1 relates that
+flux to initial velocity and forcing through the characteristic/rank
+description. These are not the same hypotheses as knowing all the
+rho-weighted convex velocity entropy currents in CPE1.
+
+Accordingly the equivalence theorem does not presently supply either
+the mass-coordinate chain rule for our unrestricted actual law or a
+regulated representative of its velocity graph. That conversion would
+need a separate proof. The paper therefore does not close the weighted
+pressureless entropy-rectifiability obligation in CDO5; no such closure
+is claimed from its title or from the word entropy.

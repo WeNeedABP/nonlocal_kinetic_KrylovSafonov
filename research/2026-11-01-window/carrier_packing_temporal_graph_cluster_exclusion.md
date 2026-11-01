@@ -253,7 +253,21 @@ One obtains, for occupation-almost every `(t,x,v)` with v!=0,
 
 This holds for EVERY actual one-dimensional law in TGC1's stochastic
 setting, independently of whether its occupation is monokinetic.
-If the lower bound holds at all mark sizes, the receiving fiber is R.
+In fact it bootstraps to a product-support statement even when the
+lower bound is assumed only for small marks. For nu-almost every x,
+the good points at which (TGC8) holds have full P_x measure and hence
+are dense in G_x. Approximate any finite-velocity point `(t,theta(v))`
+in G_x by such good points. Closedness then gives
+`(v-R_*,v+R_*) subset C_mu(t,x)` at EVERY finite-velocity support point.
+Every nonempty finite fiber is thus a closed subset of R stable under
+adding `(-R_*,R_*)`; it must equal R. Finite-velocity support points
+are dense in G_x because P_x gives zero mass to the compactification
+endpoints. Closing their full fibers also fills every limiting time.
+Consequently, with T_x the compact time projection of G_x,
+
+    G_x=T_x times [-1,1] for nu-almost every x.               (TGC10)
+
+This is a product of SUPPORTS, not a product decomposition of P_x.
 
 The result concerns support, and not lower bounds for P_x on short
 time-velocity rectangles. In a hypothetical monokinetic law P_x is

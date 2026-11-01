@@ -1,0 +1,13 @@
+{
+  "branch": "main",
+  "parent": "1b6a7b6caa364d41f4b4b01c4e2ef01330aaf2f9",
+  "commit": "74c446af1db4cf5ec27ce76a64a8612caccc7c02",
+  "tree": "ab3305b8a74b04a282845dec46bcccf5472686c7",
+  "changed_files": 53,
+  "recursive_tree_entries": 3605,
+  "changed_blob_hashes_verified": true,
+  "unrelated_prior_blobs_preserved": true,
+  "window_start_utc": "2026-11-01T18:46:29Z",
+  "window_deadline_utc": "2026-11-02T02:46:29Z",
+  "research_continues": true
+}
