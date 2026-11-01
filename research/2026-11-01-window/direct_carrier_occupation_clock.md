@@ -152,6 +152,17 @@ sharp-field/source structure. Such a bound would have to pay its physical
 time and Palm trace; ordinary predictable approximation or finite total
 velocity energy alone is not that estimate. No such bound is proved here.
 
+Subsequent result: `direct_palm_carrier_return.md` supplies a normalized
+mean return bound by a separate actual-law argument. Recent shell counts
+on their natural time scale yield uniform Lp domination of endpoint
+cohorts by the FIXED occupation measure, allowing fixed Borel tests to
+pass through the diagonal limit. The return fraction tends one, and
+the rough-clock fraction has liminf at least 1-C_0 a. Thus the amount
+of return is no longer an open obligation under those fixed-law,
+fixed-a hypotheses. The remaining gap is its changing plane at threshold
+r_j, for which that Borel continuity argument supplies no rate. The
+logical limitation of OCK7--OCK8 alone above remains valid.
+
 ## OCK6. Relation to the original problem
 
 The authoritative target is unchanged in `../../launch_message.txt`.

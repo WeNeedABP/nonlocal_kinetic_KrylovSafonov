@@ -3,7 +3,9 @@
 Date: 2026-11-01. Reviewer: `/root/stable_diagnostic/audit_entropy`.
 
 CANDIDATE_VERSION: `stable_diagnostic_history_covariance.md`, HCG1--10.
-Inspected Git blob hash: `9cca47b87761fc31fd112a31200af9d55346022d`.
+Final inspected Git blob hash: `6bddc1ec92efc82eb75ed7614a7cd65f95179786`.
+This revision explicitly states uniformity on every permitted original
+and Palm incoming history, resolving the interpretation qualification.
 
 REVIEW_MODE_AND_ACTUAL_PROVENANCE: Separate-agent reconstruction of
 conditional Gaussian realizations, actual Palm insertion, covariance
