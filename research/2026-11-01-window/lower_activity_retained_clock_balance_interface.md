@@ -216,3 +216,87 @@ strict diagonal gate is unchanged. The terminal-Doob alternative has
 the additional explicit RCI7 response obligation. A proof must either
 estimate this signed response from actual chronological dynamics, or
 stay with physical weights and pay their unblurred spatial current.
+
+## RCI5. RFS pays the observation response; the surviving Palm Bregman term
+
+Subsequent RFS (`lower_activity_bounded_remainder_fisher_stability.md`)
+strengthens the conclusions of RCI3--4. Its same-pair Fisher-mixture
+estimate and reverse Gaussian Fisher bound pay the full Mecke-integrated
+observation-only atom-time response by C K_l/l, without a modulus of
+continuity of the actual future-birth prior. For the scale-truncated
+clock qmax=Q0 l^(2/sigma), this is C/h; the fixed-cutoff version has
+that bound for sigma>1 and the recorded threshold losses otherwise.
+It also pays common-heat loss perturbations in both the current and
+terminal directions. Thus RFS16 gives the approximate terminal-Doob
+Gaussian cancellation
+
+    E(P_R^D-P_phys^D)=L_tilt^D-L_v^D+O(1/h).          (RCI9)
+
+The O(1/h) statement includes averaging the actual bounded old mass
+and normalized recent mass. It is uniform in the spatial base blur.
+A changing-lag cutoff is not differentiated silently: choose its value
+at the lag under consideration, or include its explicit boundary term.
+
+There is a precise algebraic reason why RCI9 still does not close the
+Doob balance. At a current atom put
+
+    M_q^- =G_q(M0+e_q),  Ubar_q=M0+e_q,
+
+where only the recent component changes, and e_q is the difference
+of two bounded positive future-birth remainders. The exact TTH response
+term simplifies to
+
+    E_resp(q)
+      =DH(M0)[e_q]-[H(G_q Ubar_q)-H(G_q M0)]
+      =-B_H(Ubar_q||M0)
+                       +L_q(Ubar_q)-L_q(M0).        (RCI10)
+
+Expanding the definition of B_H verifies both equalities, including
+the minus sign. This equality is valid at fixed finite clock and
+positive observation/entropy regularization; infinite sums require
+the stated integrability of the combined terms.
+
+The heat-loss perturbation in RCI10 is now paid (already by the
+current-v rational scores, or by RFS14). The surviving quantity is
+
+    B_Palm=E integral B_H(Ubar_q||M0) nu(dq)>=0.       (RCI11)
+
+For psi and a common old density, it is precisely
+
+    integral m0 D_psi(r0+e_q/m0,r0).
+
+Because psi''<=1, each individual term is at most
+(1/2) integral e_q^2/m0<=C K_l^2 mass(rho_s). But the retained clock
+has infinite small-q activity, so this bound alone does NOT prove
+integrability of RCI11. Unlike a common heat-loss difference, RCI11
+has no demonstrated small-q factor. It is an actual add-atom prior
+response, not an arbitrary frozen-prior Bregman term.
+
+Combining TTH's signed fixed-lag balance with RCI9--10 therefore leaves,
+up to the paid O(1/h) errors,
+
+    P_phys^D=d_s F_D-A_state-J_state-T_weight+B_Palm. (RCI12)
+
+The state and terminal source terms are exactly those in TTH; no
+incoming source has been changed into a receiving source away from
+the diagonal. In particular B_Palm has a PLUS sign when solving for
+an upper physical-current bound. It cannot be discarded as favorable
+in that use of the identity.
+
+The ordinary bounded-supermartingale energy of future births controls
+actual endpoint-posterior jumps with a fixed retained clock, as in FPB.
+It does not automatically control RCI11, which compares the incoming
+prior under two DIFFERENT future clock configurations (one extra atom
+versus no extra atom). Establishing that comparison requires an actual
+label-response estimate. No inverse Poisson Poincare inequality is
+available merely because the future-birth value is bounded.
+
+Finally ODG's strict common-heat Bregman gain at a CURRENT atom concerns
+the vertical direction aligned with p_R, whose total heat/current budget
+is already O(integral q nu). The expensive terminal direction is tilted,
+and its addition contributes a heat loss rather than a new deletion
+Bregman term. RCI9 repays the Gaussian rotation in the actual Doob
+family; it does not create a second negative entropy term. The remaining
+concrete obligations are RCI11 together with the actual state/current
+and off-diagonal source terms in RCI12, or a direct strict estimate for
+the physical-weight unblurred current in RCI4.

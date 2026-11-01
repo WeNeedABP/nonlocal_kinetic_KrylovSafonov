@@ -1,0 +1,14 @@
+{
+  "milestone": 5,
+  "branch": "main",
+  "parent": "ec52b3c5bcf4ca79033e5853f732555412fc1c80",
+  "commit": "aca7c59535ae51d1ede5d1bc3465fdcb2c399fac",
+  "tree": "4ebb97cb0c9798282f04de62e0f2db7355e27076",
+  "changed_files": 82,
+  "verified_snapshot_files": 219,
+  "recursive_entries": 3711,
+  "unrelated_blobs_preserved": true,
+  "fixed_start": "2026-11-01T18:46:29Z",
+  "fixed_deadline": "2026-11-02T02:46:29Z",
+  "status": "ACTIVE; not an execution boundary"
+}
