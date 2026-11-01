@@ -92,3 +92,53 @@ class now includes all the regulated temporal sections covered by
 TGC, whether or not a continuous separate evaluation factorization
 is available.
 
+## PTC4. An alternative carrier class with regulated spatial sections
+
+The carrier's continuous separate factorization can instead be replaced
+by the following independent set of hypotheses:
+
+- for Lebesgue-almost every t, the GIVEN indicator x->1_E(t,x) has
+  finite left and right limits everywhere locally;
+- Law(X_t) has no atoms for Lebesgue-almost every t in the strip.
+
+The second condition holds for the actual target stable class by the
+inherited terminal projection concentration theorem. Retain exactly
+the same temporal graph-cluster hypotheses on b as above; in particular
+b need not have regulated spatial sections. Then PTC1--2, and the full
+zero-occupation conclusion after DSE, remain valid.
+
+The required carrier-return input is RPC2--4 of
+`carrier_packing_regulated_spatial_partial_carrier.md`, frozen Git blob
+`f7387a79a9d067257542812a1a72a089f3fd444a`, independently audited in
+`direct_regulated_partial_carrier_audit.md`. Its argument is logically
+independent of RPC's separate spatial regularity hypothesis on b:
+only the compact spatial graph of 1_E is used in RPC2--4 before the
+paragraph introducing the graph B_t of b.
+
+Here is the exact interface. The spatial discontinuity set of the
+regulated indicator is countable at each retained t. Fixed-time
+position atomlessness makes its occupation zero, and annular
+compensation excludes source jumps there. The compact indicator-graph
+field is approximately Hausdorff continuous at almost every time;
+all jumps avoid the deterministic exceptional time set. At any
+remaining source jump in E, its indicator graph fiber is the singleton
+{1}. Compactness and continuity of X force actual future return to E
+on a set of right density one, as RPC4 proves.
+
+Independently, TGC's temporal graph field of b has one fixed spatial
+exceptional null set. Nonzero prevelocity source jumps avoid it by the
+area formula and compensation. At nonzero postvelocity, right local
+bi-Lipschitz behavior of X transfers its approximate Hausdorff
+continuity to a density-one set of future times. Intersect that set
+with the just-proved carrier-return set and the full-measure actual
+partial graph identity. This yields the same receiving trace
+`V_tau in C_b(tau,X_tau)` used in PTC2. The compensation and closed-
+fiber argument of PTC3 is unchanged.
+
+Thus spatially regulated carrier indicators can be paired with
+temporally regulated graph sections, without either kind of temporal
+regularity for E or spatial regularity for b. This is still a proper
+carrier class; an arbitrary spatial indicator can have both cluster
+labels at every source point, so its boundary cannot be removed by
+position atomlessness alone.
+

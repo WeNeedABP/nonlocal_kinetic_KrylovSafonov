@@ -77,3 +77,27 @@ that assertion at one fixed actual jump. Such a future-density event
 cannot be inserted as if it were the predictable carrier indicator.
 No extension from whole graph to a proper singular carrier has been
 licensed by this audit.
+
+## 5. Added actual-clock diagnostic SCG7
+
+The added SCG7 was independently checked at source blob
+`59ccf8a9d6ea57f176994f8a14c45304e714f1be`: **PASS**. For every
+annularly enumerated actual jump time tau, the positive delay
+ell(Delta V_tau) is F_tau measurable. Thus tau+ell is a stopping time.
+Both indicators 1_{t>tau} and 1_{t>tau+ell} are adapted and left
+continuous, so the indicator of (tau,tau+ell] is predictable. Countable
+annular enumeration and a countable union preserve predictability.
+
+Campbell's formula bounds the expected length of the union by the
+sum of interval lengths, at most T integral ell(w)nu(dw). Overlap only
+improves that upper bound. The integrability follows from the radial
+power r^(gamma-1) at zero and the finite large-mark activity. On the
+other hand, the current jump's own interval has positive length and
+forces the remaining clock A to vanish immediately to its right.
+The example therefore has positive predictable occupation and zero
+right upper A-density at every jump with A_tau=1.
+
+There is no lower-compensator inconsistency. Stable jump activity is
+unchanged; source compensation applies to A_tau, whereas the future
+density condition is not a predictable source property. SCG7 is an
+actual history-clock diagnostic, not a Borel (t,x) carrier construction.

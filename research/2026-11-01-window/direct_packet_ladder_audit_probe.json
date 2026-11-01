@@ -1,0 +1,70 @@
+{
+  "model": "sigma1 finite calibrated velocity ladder, eventual hit zero",
+  "elapsed_seconds": 0.009008407592773438,
+  "records": [
+    {
+      "levels": 2,
+      "q": 0.5,
+      "base": 4,
+      "band_upper": 4.0,
+      "observation": 16,
+      "extent": 64,
+      "row_contraction": 0.38834091847545865,
+      "iterations": 20,
+      "certified_iteration_error": 1.9252024386502387e-11,
+      "central_boundary_gap": 5.0564486625548355e-11,
+      "energy_lower": 1.0820997862256336,
+      "energy_upper": 1.0820997863284827,
+      "coefficient_one_lower": 0.14155095171710674,
+      "coefficient_one_upper": 0.1415509517644046
+    },
+    {
+      "levels": 3,
+      "q": 0.5,
+      "base": 4,
+      "band_upper": 4.0,
+      "observation": 64,
+      "extent": 256,
+      "row_contraction": 0.4450928920441587,
+      "iterations": 25,
+      "certified_iteration_error": 1.0101631104747869e-11,
+      "central_boundary_gap": 2.7127616125666165e-11,
+      "energy_lower": 1.128590995834793,
+      "energy_upper": 1.1285909959147666,
+      "coefficient_one_lower": 0.14231422611118066,
+      "coefficient_one_upper": 0.1423142261359771
+    },
+    {
+      "levels": 2,
+      "q": 0.99,
+      "base": 4,
+      "band_upper": 4.0,
+      "observation": 16,
+      "extent": 64,
+      "row_contraction": 0.7689150185814081,
+      "iterations": 44,
+      "certified_iteration_error": 1.3509763635740128e-11,
+      "central_boundary_gap": 3.260956782380475e-11,
+      "energy_lower": 1.469761508133639,
+      "energy_upper": 1.469761508291001,
+      "coefficient_one_lower": 0.3243987579777038,
+      "coefficient_one_upper": 0.3243987580087993
+    },
+    {
+      "levels": 3,
+      "q": 0.99,
+      "base": 4,
+      "band_upper": 4.0,
+      "observation": 64,
+      "extent": 256,
+      "row_contraction": 0.8812839262474341,
+      "iterations": 72,
+      "certified_iteration_error": 1.6076971985253594e-11,
+      "central_boundary_gap": 3.75344338943151e-11,
+      "energy_lower": 1.9615311867678389,
+      "energy_upper": 1.9615311871796655,
+      "coefficient_one_lower": 0.3430206124828779,
+      "coefficient_one_upper": 0.34302061251859856
+    }
+  ]
+}

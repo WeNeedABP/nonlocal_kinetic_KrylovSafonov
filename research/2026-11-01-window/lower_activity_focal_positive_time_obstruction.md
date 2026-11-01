@@ -98,8 +98,15 @@ For relatively compact normalized derivatives, every subsequence has
 an L1-convergent subsubsequence and the same proof applies. Thus the
 whole original sequence has the asserted weak-* limit. A positive
 occupation Riesz decoder with these affine spatial phases would have
-to lose that temporal compactness; bounded total variation of the
-normalized velocities, for example, cannot do so on a compact strip.
+to lose that temporal compactness; a uniformly bounded BV norm of the
+normalized velocities (both their L1 norms and total variations), for
+example, cannot do so on a compact strip.
+
+The same argument works in every dimension for phases
+exp(i[k_j xi_j.x+theta_j(t)]), with arbitrary unit vectors xi_j. Use
+the denominator xi_j.v+c_e(t), whose fixed-cutoff derivative bounds
+are uniform in xi_j, and the uniform scalar-projection version of PTC.
+No convergence of the directions xi_j is needed.
 
 This is much weaker than exclusion of an arbitrary measurable
 time-dependent carrier. It permits neither arbitrary normalized phase
