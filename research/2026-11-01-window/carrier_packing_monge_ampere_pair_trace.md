@@ -319,3 +319,66 @@ cannot push that convergence through the varying maps Q_e or F_e merely
 because the maps converge. MAP18 is an exact smooth identity and a useful
 signed reformulation of the remaining gate, not a proven limiting
 mass-coordinate entropy equation.
+
+## MAP8. The same full-tail law is admissible at sigma>1 without second moments
+
+There is a useful extension of the moment hypothesis in MAP1. Suppose
+V is a true H^p martingale on the finite horizon for some p>1, meaning
+E sup_t|V_t|^p<infinity, and E|X_0|<infinity. A global stable upper row
+with 1<sigma<2 and bounded initial phase has this property for every
+1<p<sigma. Indeed the smaller compensated marks have bounded L2 bracket,
+the larger marks have finite p moment, and the usual martingale maximal
+inequalities apply. Evenness and sigma>1 also make the integrable
+large-mark mean zero.
+
+The potential U in MAP2 is still finite. Moreover the LOCAL spacetime
+second moment P=dt E[V_t^2 delta_(X_t)] is finite on compact sets even
+though E V_t^2 is globally infinite. To verify this without guessing a
+tail density, let f be a smooth hinge approximation with bounded f',
+f''>=0 compactly supported. The actual product formula gives
+
+    V_T f'(x-X_T)-V_0 f'(x-X_0)
+       = integral_0^T f'(x-X_t)dV_t
+                           -integral_0^T V_t^2 f''(x-X_t)dt.
+
+The stochastic integral is an H^p martingale, since f' is bounded.
+The endpoint terms are integrable. The nonnegative final integral is
+therefore integrable and its expectation is bounded by
+||f'||_infinity(E|V_0|+E|V_T|). Choosing f'' positive on any desired
+compact spatial interval proves local finiteness of P.
+
+The identical formula for spatially smoothed hinges now proves
+U_tt=P in distributions, while U_tx=-J and U_xx=mu follow as before.
+Thus U is convex and MAP3--6 remain valid under this H^p hypothesis.
+There is one regularity adjustment to the earlier presentation of MAP2:
+spatial smoothing alone need not make U_e C2 in time in this weaker
+moment class. Smooth additionally in time inside the strip. For fixed e,
+mu_e and J_e are continuous and locally bounded, by continuity of X and
+L1 continuity of V, whereas P_e is locally L1 by the product argument.
+The temporally smoothed determinant therefore converges in L1_loc to
+mu_e P_e-J_e^2. Alexandrov continuity first in the time-smoothing scale
+and then in e proves exactly the same spatial pair formula MAP5 and
+limit MAP6. This pays that passage without asserting C2 time regularity.
+The gradient-image tail argument only needs E sup|X|+sup E|V|<infinity,
+which is available here. The analogous product for the independent
+pair gives MAP7 as well.
+
+Consequently, for 1<sigma<2 the GLOBAL-tail quantile Holder theorem QHG
+and the convex-potential identities can be used on the SAME original
+actual law, without first deleting large jumps. This avoids falsely
+transferring QHG through the GMS change of law.
+
+Convex velocity entropies with smooth compactly supported second
+derivative have at most linear growth, so their mass currents require
+only the first velocity moment and their spatial fluxes at most the
+local second moment just proved. Their nonnegative stable jump sources
+are bounded by a constant depending on the entropy and structural
+bounds. Hence the full hinge-source identities are meaningful in this
+same-law scope as well. No global third moment or quadratic entropy
+identity is asserted. For sigma<=1 this H^p argument is unavailable;
+the bounded-jump and global-tail conclusions must remain distinguished.
+
+This extension supplies compatible positive inputs, but does not prove
+the critical mass-coordinate chain rule or exclude an arbitrary graph
+carrier. In particular the time derivative of a Holder quantile is not
+made Holder by this calculation.

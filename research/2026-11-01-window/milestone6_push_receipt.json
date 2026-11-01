@@ -1,0 +1,12 @@
+{
+  "milestone": 6,
+  "commit": "d603dfd5c7cb84ee5663d2e79a6430b042de0182",
+  "parent": "aca7c59535ae51d1ede5d1bc3465fdcb2c399fac",
+  "tree": "1451fc9561547176c166e9798fbe1fccca73c972",
+  "changed": 60,
+  "frozen_files_verified": 274,
+  "all_unrelated_blobs_preserved": true,
+  "verified_at": "2026-11-01T23:18:36.500Z",
+  "window_status": "ACTIVE",
+  "fixed_deadline": "2026-11-02T02:46:29Z"
+}

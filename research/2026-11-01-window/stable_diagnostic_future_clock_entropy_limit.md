@@ -113,3 +113,49 @@ for PRV's Hilbert martingale energy, but its passage to the future-only
 entropy family must use actual coarsening or the direct coarse test,
 not this false tail argument. The same-old Palm Bregman is augmented
 numerator relative entropy and contracts under common label coarsening.
+
+## FCL5. Compatibility with the full-clock energy proof
+
+For clarity, retaining the full horizon clock in PRV/TSO is an
+INTERMEDIATE conditioning for a martingale estimate. The entropy here
+retains only its restriction to (s,s+ell]. Given the complete original
+physical/control history and A history through s, past fresh B labels
+contain no further information about the original future or later seeds:
+their probabilities were functions of that already supplied history
+and their seeds were attached after the original law. Future B increments
+after s+ell are independent of the complete original/A history through
+s+ell. Therefore the conditional future-birth value through s+ell is
+the SAME value under the full horizon clock and under this future
+restriction once that full incoming history is supplied.
+
+This identifies the martingale value needed in the intermediate
+full-history proof; it does not assert that phase alone is Markov.
+To recover the future-only phase pair, average the remaining past-label
+and history information. PRV's same-old Bregman is the relative entropy
+between augmented numerators, and joint convexity/data processing
+preserves its upper bound under this common coarsening. The incoming
+Palm law uses the same coarsening on both sides, by the fresh-category
+incoming-law identity.
+
+For TSO one can avoid a nonlinear-current coarsening claim entirely.
+Use the entropy tests formed from the FUTURE-ONLY pair already in
+the full-clock jump calculation. At a physical mark these tests are
+known once the full clock is fixed and have the same uniform rational
+velocity derivatives. Conditional averaging of the predictable terms
+returns precisely the coarse old/recent densities; the optional terms
+are still bounded by the same Hilbert martingale energy and second
+mark moment. At a scheduled B state term, first use TSO8's
+postweight reclassification and then this coarse test. RFS/GHC are
+applied to the future-only prior pair directly, for which the physical
+base pair is independent of the future configuration. Thus no equality
+between a nonlinear current of mixtures and a mixture of nonlinear
+currents is asserted.
+
+There are two legitimate successive entropy limits. At fixed positive
+base blur, ell->0 gives the physical entropy with that blur; then
+letting the blur vanish gives the physical rational entropy. Conversely,
+FCL1 is a finite-measure argument, so the base blur can first vanish
+at each ell and FCL2--3 then give the same final entropy. These are
+statements about the actual entropy values. They do not interchange
+the limits for a current, a source derivative, or a signed time
+identity without its separate convergence proof.

@@ -102,3 +102,26 @@ of F_D/h is exactly one. The result eliminates the displayed state,
 source and Palm debts on this convention, but it supplies no strict
 entropy contraction, zero-blur physical-current estimate, or resolution
 of the original Holder problem.
+
+## TSA4. Audit of the subsequent reclassification alternative
+
+TSO8 was independently reconstructed against the later source blob
+`3765c870c6acaa4584435c9c5e8edf8ec8776d45`: **NO_GAP_FOUND**.
+The state difference in TSO9 is an expected postweighted increment
+because the conditional expectation of the actual postweight equals
+the impending-clock preweight. Its purely incoming weight difference
+therefore vanishes when paired with the pre-event test. This justifies
+TSO17 before reclassification.
+
+PRV then transfers that postweighted increment to the deleted-clock
+REST posthistory. The predictable split is now the exact no-extra-atom
+pair, so compensation cancels the REST density and leaves the even
+selected density j; no signed e_q correction is needed. The remaining
+future-dependent covariance is not compensated. Its square estimate
+uses the bounded factor j/REST and the actual REST Hilbert jump energy.
+Only the predictable mark-square sum is compensated. Finite annuli
+and the resulting absolute bound justify the signed infinite sum.
+
+This provides a second proof of the scheduled-state payment on the
+same fresh-label assumptions. It does not identify that state term
+with the bare incoming Palm Bregman or with an observation heat term.

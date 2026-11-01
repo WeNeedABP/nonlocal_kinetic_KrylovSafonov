@@ -81,3 +81,36 @@ coarsening, as stated. That fact does not on its own establish a
 complete coarsened time derivative or a current limit; FCL does
 not claim either. An application must retain the actual coarse
 tests or the independently justified coarsening steps in RCI/PRV.
+
+## D. The subsequently appended full-clock/coarse-test interface
+
+FCL5's conditional-value identification uses more than a marginal
+Poisson tail law. Given the complete original physical/control and A
+history through s, the conditional probabilities of past fresh B
+labels are already functions of that history; their seeds are
+independent of the original future and of the later seeds. This
+conditional independence persists when the future B restriction is
+also specified. The B clock after terminal t is independent of the
+complete physical/A history through t. Thus neither omitted part
+changes the conditional future reward once the full incoming history
+and clock on (s,t] are supplied. This is the correct sufficient-
+information argument, without a phase-only Markov assertion.
+
+The same-old Palm Bregman equals relative entropy of the augmented
+numerators. Common coarsening of its two arguments preserves the
+upper bound by joint convexity. For state operators, forming the
+entropy test from the coarse pair before using the full-clock
+product formula is legitimate: its velocity derivative bounds remain
+uniform, and it is known before the current physical mark in the
+enlarged clock conditioning. Predictable compensation returns the
+coarse pair, while the optional covariance is bounded by the same
+full-clock energy. TSO8 reclassification keeps this statement exact
+at scheduled B marks. No nonlinear current-of-mixtures identity is
+needed or claimed.
+
+RFS/GHC may likewise be applied to the actual future-only pair;
+their bounded Doob response estimate is separate from the independent
+physical-base prior. The two asserted successive limits concern
+entropy values only. These additions are consistent with the audit
+above and introduce no gap. Extended source receipt: Git blob
+`6e5ce5f2aea6d625892d6f23511da79480359d9d`.

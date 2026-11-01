@@ -2,6 +2,10 @@
 
 Date: 2026-11-01. Author: `/root/direct_route`.
 Status: proved auxiliary upper bound; independent audit requested.
+For the packet conclusion, the stronger exponent beta/(1+sigma)
+is now proved and independently audited in
+`direct_packet_positive_occupation_averaging.md` and its audit.
+AFP1 remains a separate elementary actual-row constant-phase estimate.
 This closes a pointwise Fourier-decay question for the whole autonomous
 Fourier-TV class, but not its spatial L2 occupation question.
 

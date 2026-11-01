@@ -243,3 +243,75 @@ additive stable process and fresh categories. The event Y here is a
 path observable, not asserted to be a terminal phase coordinate. The
 example calibrates exactly the conditioning step that FCE6 leaves
 unpaid; it is not a counterexample to the original kinetic estimate.
+
+## FCE8. A terminal-velocity calibration in the bounded-jump stable class
+
+The full-mark conditioning obstruction already occurs after conditioning
+on a coarse TERMINAL VELOCITY event in an actual additive kinetic law.
+This paragraph concerns the full marked B clock, not an unmarked Gaussian
+variance clock whose labels omit the physical signs.
+
+Let V_0=X_0=0, X'=V, and take the constant truncated stable row
+
+    K(dw)=kappa |w|^(-1-sigma)1_(|w|<=1)dw,
+    0<sigma<2.
+
+Select B by fresh constant-fraction thinning theta in (0,1), and take
+A=0. Thus j=theta K, REST=(1-theta)K, exactly the bounded-jump auxiliary
+stable class. Fix N>=2 and 0<delta<1/4. For T decreasing to zero let
+
+    Y_T={ |V_T| belongs to [N-delta,N-delta/2] },
+    I_T=sign(V_T) on Y_T.
+
+Symmetry makes I_T a fair bit conditional on Y_T. Split V=S+J at a
+fixed tiny epsilon>0, where J contains the compound-Poisson marks
+|w|>epsilon and S contains the compensated smaller marks. They are
+independent in this additive constant-row example.
+
+For z>0, the small component has exponential moment bounded by
+
+    log E exp(z S_T)
+       =T integral_(|w|<=epsilon) (cosh(zw)-1)K(dw)
+       <=C T z^2 epsilon^(2-sigma) exp(z epsilon).
+
+With z=log(1/T)/(2epsilon), Chernoff gives, for fixed a>0,
+
+    P(|S_T|>a)<=C_a T^(a/(2epsilon))                 (FCE9)
+
+for all sufficiently small T. Choose epsilon so small that the exponent
+at a=1-delta exceeds N+1. If J has at most N-1 marks, or exactly N marks
+with mixed signs, its absolute terminal sum is at most N-1. Hence Y_T
+in either case requires |S_T|>=1-delta, and has probability O(T^(N+1)).
+The probability that J has more than N marks is also O(T^(N+1)), since
+its fixed epsilon-dependent rate is finite.
+
+On the other hand P(Y_T)>=c_N T^N. To see this, prescribe exactly N
+positive marks in a small neighborhood of 1-3delta/(4N), whose sum is
+strictly inside the positive target interval, and require S_T smaller
+than its fixed margin. The latter event has probability tending to one.
+The negative reflected event has the same positive asymptotic order.
+Consequently, conditional on Y_T, with probability tending to one there
+are exactly N macroscopic marks and all have sign I_T.
+
+Fresh constant-fraction thinning is independent of the original path.
+Therefore at least one of these N marks is retained with probability
+1-(1-theta)^N. Whenever a retained macro mark exists, its sign estimates
+I_T with conditional error tending to zero. Let E_T be the event that
+the retained clock contains such a macro mark. Binary conditional-entropy
+bounds then give
+
+    liminf_(T->0) I(I_T; C | Y_T)
+          >=[1-(1-theta)^N] log 2.                   (FCE10)
+
+Indeed P(E_T|Y_T) tends to that number, the sign error on E_T tends to
+zero, and H(I_T|C,Y_T) is at most
+P(E_T^c|Y_T)log2 plus the vanishing binary error entropy on E_T.
+For N>1 the right side of FCE10 is strictly greater than theta log2.
+Averaging the two indicator-payoff entropy inequalities would contradict
+this if FCE2 could be reconditioned on Y_T with its same coefficient.
+
+Thus a coarse terminal-velocity conditioning can destroy that coefficient
+even under a constant actual truncated stable row. The original global
+stable tails are not claimed here; this is the exact bounded-jump class
+already used in the retained-clock reduction. It does not produce a
+singular occupation or refute the original Holder estimate.
