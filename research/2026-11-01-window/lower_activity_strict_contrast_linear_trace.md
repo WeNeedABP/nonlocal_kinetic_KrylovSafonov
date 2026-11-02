@@ -307,3 +307,90 @@ The same fixed-projection and small-full-mark extensions hold by
 PLT. The equality case in SCL1 remains excluded. These are negative-
 meeting-speed and joint-energy estimates for the actual law, not a
 transfer of the ordinary Borel graph identity to meeting times.
+
+## SCL9. Scalar amplitudes admit every finite contrast when sigma<1
+
+There is a stronger proper-class conclusion when the mark dependence
+is exactly scalar stable. Let `0<sigma<1` and suppose the actual
+one-dimensional row is
+
+    K_t(w)=a_t j_sigma(w),  lambda<=a_t<=Lambda,     (SCL15)
+
+where j_sigma is normalized to Fourier symbol `-|xi|^sigma` and a_t
+may depend on the entire actual past. No restriction on the finite
+ratio Lambda/lambda is needed in this section. The same conclusions
+hold if SCL15 is required only for small full marks and the remaining
+row differs by a finite signed measure with the uniform bounds used
+in SCL11 and SCL8. In particular the original stable upper bound on
+the large marks supplies these bounds.
+
+Here is the exact negative-power sign. With Fourier convention
+`hat f(xi)=integral exp(-ix xi) f(x)dx`, set
+
+    c(q)=-2 Gamma(1+q) sin(pi q/2).
+
+For `sigma-1<q<0`, both q and q-sigma belong to (-1,0). Abel
+regularization of the cosine integral gives
+
+    Fourier(|x|^q)=c(q)|xi|^(-1-q),
+    L_sigma |x|^q=-c(q)/c(q-sigma) |x|^(q-sigma).
+
+Both c(q) and c(q-sigma) are positive. Consequently
+
+    L_sigma(|x|^q/q)=T_sigma(q)|x|^(q-sigma),
+    T_sigma(q)=-c(q)/(q c(q-sigma))>0,
+    lim_(q->0-) T_sigma(q)=pi/c(-sigma)>0.          (SCL16)
+
+The identity is distributional and pointwise away from zero; the
+pointwise integral is absolutely defined there, and q-sigma>-1
+also makes the right side locally integrable. Thus no singular
+delta term is hidden in the positive convolution below.
+
+Power-log domination of the second-difference quotient, using
+`|q|<min(sigma,1-sigma)`, makes its stable integral continuous
+through q=0. Therefore its positive-side value also has the same
+strict positive limit. This supplies a two-sided small-power
+interval with `T_sigma(q)>=c_sigma>0`.
+
+For every actual scalar row,
+
+    L_(K_t)(|x|^q/q)
+       =a_t T_sigma(q)|x|^(q-sigma)
+       >=lambda c_sigma |x|^(q-sigma).            (SCL17)
+
+This is a direct signed identity before taking a lower bound; it
+does not divide a Pucci lower bound by a negative number. The
+positive kappa-stable TEST convolution, kappa=1+sigma, holds a_t
+fixed and preserves SCL17 by absolute Fubini. No coefficients or
+actual law are convolved. The normalized even transport estimate
+and the odd absolute generator estimate in SCL8 are unchanged.
+Choose b sufficiently small depending on lambda,Lambda,sigma,
+then choose M_* sufficiently large. Both choices can be fixed as
+q approaches zero through the allowed interval.
+
+It follows that the positive small powers give the renormalized
+buffered linear trace and BV-rank conclusions SCL1--7, and a fixed
+negative power
+
+    -min(sigma,1-sigma)<q<0,
+    -q/(1+sigma)<beta
+
+gives SCL14. The local-floor error and the centered regularization
+are exactly those already paid in SCL8. The conditional negative
+potential in `lower_activity_conditional_inverse_speed_exponential_count.md`
+also applies: its additional time integral is finite because -q<sigma.
+A positive small-power barrier supplies its other input. Hence all
+speed crossing counts and actual rank total variations have the
+conditional/buffered exponential bounds, and the time moduli, proved
+there, for EVERY finite scalar amplitude contrast when sigma<1.
+
+For isotropic scalar stable rows in d dimensions, fixed orthogonal
+projection gives exactly the same normalized scalar stable row.
+PLT therefore gives the corresponding fixed-direction pair and
+rank conclusions. A small full-mark cutoff creates only the finite
+projected error already handled there. This does not enlarge the
+class to arbitrary mark-dependent rows at a fixed sigma: those
+still require SCL1 (or another proved hypothesis). It also does
+not extend this scalar argument to sigma>=1, where there is no
+negative interval `sigma-1<q<0`. The unrestricted Borel trace and
+Holder conclusions remain unproved in all of these proper classes.

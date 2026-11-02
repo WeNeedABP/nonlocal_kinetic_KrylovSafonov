@@ -74,6 +74,14 @@ high-contrast scalar class.
 
 ## Limits of the result
 
+HPH10 addendum also checked against 0b77ba65b4aeb390dd3250f7694f301e17d2cce9:
+the witness is globally anisotropic Holder. The profile is e-Holder,
+and eF-uF' is bounded since e<1. Its spatial derivative is therefore
+bounded by C|D|^(e/(1+sigma)-1), which integrates across the matched
+trace. The velocity trace |Y|^e fails classical C2 at the origin.
+This further confirms that the hitting witness is not a classical
+counterexample to the requested Holder estimate.
+
 The state row of this single controlled phase process need not be
 the difference row of two independent physical paths. Its phase
 hitting neither proves nor refutes the requested uniform Holder

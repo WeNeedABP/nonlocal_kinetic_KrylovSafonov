@@ -64,3 +64,21 @@ unpaid fine-resolution cost; the kinetic joint scale R=h^(1/sigma)
 leaves the logarithmic receiving-birth budget. Neither limiting
 operation gives the uniform unblurred entropy required by the source
 contradiction, as the source correctly states.
+# Additional audit: the pointwise-time resolution estimate
+
+Date: 2026-11-02. The unchanged ASR1--5 and appended ASR6 were checked
+against source blob `02cce641b0bcf7146b4ce523d19f6e7eb9063287`.
+No gap was found in ASR6. If L_t,N_t<=a_*, the source Jensen term
+L_t log(1+kappa_R N_t/L_t) is increasing in both positive arguments,
+and is at most a_* log(1+kappa_R). Solving the already established
+scalar differential inequality with zero initial recent entropy gives
+the stated pointwise bound, including the factor h on collision and
+current forcing. The absolute spatial covariance edge then pays the
+logarithmic fine-scale correction using N_t<=a_*.
+
+This is a bound for the fixed-positive-observation absolutely continuous
+entropy representative. It does not claim density at an unobserved
+fixed terminal time, nor remove the fine spatial logarithm. Under the
+full selected-clock extension, the preserved conditional A rate gives
+the same pointwise mass bounds, so that extension has the same scope.
+

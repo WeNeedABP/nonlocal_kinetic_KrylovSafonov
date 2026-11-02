@@ -11,11 +11,14 @@ time and position,
 
     g(t,x,c)=sup_v {F(t,x,v)-B|v-c|^2}.                         (QLE1)
 
-For bounded F the supremum is attained, and each maximizer satisfies
-|v-c|^2<=osc(F)/B. Taking c in a buffered velocity set and B sufficiently
-large relative to osc(F) therefore keeps the maximizer inside the
-original PDE source domain. This placement must be checked before
-using the equation at v.
+The trial v=c shows that every maximizing sequence eventually obeys
+|v-c|^2<=osc(F)/B+o(1). Take c in a buffered velocity set and B
+sufficiently large relative to osc(F), so this entire compact receiving
+ball lies inside the original classical source domain. Continuity of
+F there then proves attainment, and every maximizer satisfies
+|v-c|^2<=osc(F)/B. Bounded but merely measurable exterior data would
+not by itself prove attainment; this buffered placement is used before
+applying the PDE at v.
 
 The function g+B|c|^2 is convex in c, since it is a supremum of affine
 functions. At a differentiability point of g every maximizer has the
@@ -25,9 +28,10 @@ same value
 
 Thus the apparent transport error is a gradient of THIS SAME envelope.
 In one dimension the map c->v is nondecreasing; distributionally
-partial_c(v-c)>=-1. Flat pieces are permitted. This condition is
-stronger than a mere bound on |v-c|, but does not supply a strictly
-positive velocity slope.
+partial_c(v-c)>=-1. Semiconvexity ALONE permits flat pieces. Actual
+interior maximizers of classical F obey the additional first-order
+identity discussed in QLE4 below. The structural envelope bound does
+not by itself supply a uniformly positive velocity slope.
 
 ## QLE2. Exact upper-contact equation with its nonnegative residual
 
@@ -86,3 +90,36 @@ two mixed Hamiltonians. Doubling the physical positions restores
 separate test gradients but reintroduces the initial/meeting-face
 obligations isolated in LVR/CLO/SLM. No signed estimate for that
 mixed term or a complete oscillation reduction is established here.
+
+## QLE4. Classical envelopes have a solution-dependent lower slope
+
+At an interior classical maximizing velocity,
+
+    c=v-F_v(t,x,v)/(2B).                                      (QLE5)
+
+Thus the SAME v cannot maximize at two distinct centers. If in one
+dimension F_vv>=-M on a compact interval containing the two maximizing
+velocities, monotonicity and QLE5 give
+
+    v(c_2)-v(c_1)>=(c_2-c_1)/(1+M/(2B)),    c_2>c_1.          (QLE6)
+
+This is a true positive lower slope for each fixed classical solution,
+but M is not controlled by its bounded height. No uniform constant
+usable in the target estimate follows from QLE6 alone.
+
+The distinction is concrete. Locally take
+F(v)=L-M_0(v-v_*)^2. Its quadratic envelope has
+
+    v(c)=(B c+M_0 v_*)/(B+M_0),
+    g(c)=L-[B M_0/(B+M_0)]|c-v_*|^2.
+
+As M_0 grows, the actual classical map approaches a constant target
+while its slope B/(B+M_0) stays positive for every finite M_0. This
+local example can be smoothly capped below at a fixed negative level:
+on a fixed center band with B|c-v_*|^2<L/2, the maximizers stay in
+the uncapped quadratic core for sufficiently large M_0. Hence the
+example has bounded height and illustrates degeneration of the
+classical slope bound. It is NOT asserted to solve the original PDE.
+
+Retaining the actual PDE and receiving residual, rather than only
+semiconvexity or a solution-dependent inverse slope, remains necessary.

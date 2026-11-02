@@ -304,3 +304,33 @@ ellipticity contrasts. This blocks that proposed extension of the
 near-constant angular strategy. It does NOT show that every possible
 crossing estimate fails, does not produce an independent-pair
 counterexample, and does not refute the Holder target.
+
+## HPH10. The hitting witness itself has a positive Holder modulus
+
+The constructed U is not a discontinuous or non-Holder witness.
+In fact it obeys the global anisotropic estimate
+
+    |U(D,Y)-U(D',Y')|
+              <=C[|D-D'|^(e/(1+sigma))+|Y-Y'|^e]. (HPH13)
+
+To see this, the smooth profile F_e is globally e-Holder: its
+derivative is bounded on compact sets and is O(|u|^(e-1)) at
+infinity, while 0<e<1. Scaling its Y argument gives the second
+term uniformly in D, including the trace D=0. Also
+e F_e-u F_e' is bounded on the entire line, by HPH7 and e<1.
+Thus, away from D=0,
+
+    |partial_D U(D,Y)|<=C |D|^(e/(1+sigma)-1)
+
+uniformly in Y. Integrating on either side of zero, and using the
+matching continuous traces across it, gives the first term. On
+bounded sets HPH13 gives ordinary Euclidean Holder exponent
+e/(1+sigma)>0.
+
+Along Y=0 this spatial exponent is exact:
+U(D,0)=F_e(0)[(1+sigma)|D|]^(e/(1+sigma)). On the other hand
+U(0,Y)=exp(eC)|Y|^e is not C2 in velocity at the origin, and U is
+only a strict Lyapunov supersolution in the punctured domain. It
+therefore is not a bounded classical solution violating the launch
+problem. Positive-probability phase hitting and a positive Holder
+modulus are compatible in this construction.

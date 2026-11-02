@@ -129,3 +129,18 @@ near-constant pair estimates, and is not a counterexample to the
 requested Holder estimate. It does rule out an unrestricted
 single-process phase-polarity principle based on a legitimate
 diverging supermartingale of the stated type.
+
+## 4. HPH10 regularity addendum
+
+Independently checked HPH10 in source blob
+`0b77ba65b4aeb390dd3250f7694f301e17d2cce9`; the preceding core is
+unchanged. The profile F_e is globally e-Holder, and its scaling
+gives a Y-Holder constant independent of D. The expansion in HPH7
+gives `e F_e-u F_e'=O(|u|^(e-1))` in both tails, hence a global
+bound. Differentiating r then yields
+`|partial_D U|<=C |D|^(e/(1+sigma)-1)` uniformly in Y. Integrating
+on each side of zero and using the common trace proves HPH13,
+including points on opposite sides. At Y=0 the spatial power is
+exact. At D=0 the velocity trace is a nonzero multiple of `|Y|^e`,
+so it fails the classical velocity regularity at the origin.
+Thus HPH10's Holder and target-scope clarification also passes.

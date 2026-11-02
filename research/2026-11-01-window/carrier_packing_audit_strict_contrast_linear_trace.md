@@ -74,3 +74,25 @@ restriction. No sign reversal, unregularized Fubini defect, or
 unpaid terminal moment was found. The stronger strict-contrast
 statement remains a proper source/trace result.
 
+# Addendum: arbitrary scalar amplitude contrast below order one
+
+SCL9 in source blob `96fabb6e354d21de418eb3f8dc6688de0f1baf9b`
+passes independent reconstruction. The Abel-regularized Fourier
+constant c(q)=-2 Gamma(1+q)sin(pi q/2) is positive for -1<q<0.
+For sigma-1<q<0, multiplication by -|xi|^sigma gives exactly
+-c(q)/c(q-sigma), negative before division by q and positive
+afterward. Its normalized limit is pi/c(-sigma)>0. Both power
+exponents are locally integrable, and the pointwise generator is
+absolutely defined away from zero, so the stated positive stable
+test convolution is legitimate. Second-difference domination gives
+the same limiting margin from the positive side.
+
+Every actual scalar multiplier a_t>=lambda preserves this signed
+positive operator, irrespective of Lambda/lambda. The fixed small
+transport scale and even multiplier then pay the same two-sided
+small-power construction, conditional inverse potential, and
+exponential count inputs. The scalar premise, finite large-mark
+error payment, fixed isotropic projection, and exclusion of
+arbitrary mark dependence are all retained. This is a valid wider
+proper-class result for every 0<sigma<1.
+

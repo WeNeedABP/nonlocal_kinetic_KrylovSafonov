@@ -1,0 +1,9 @@
+{
+  "observed_start": "2026-11-01T18:46:29+00:00",
+  "fixed_deadline": "2026-11-02T02:46:29+00:00",
+  "observed_closing_clock": "2026-11-02T02:46:40Z",
+  "elapsed_seconds": 28811,
+  "boundary": "PROJECT_WINDOW_BUDGET exhausted",
+  "target": "UNRESOLVED",
+  "last_verified_commit": "9bb6f275fe9c90e2e45243bb5d2223aeba1b33dd"
+}

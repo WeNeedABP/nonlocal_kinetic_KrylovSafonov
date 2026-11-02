@@ -84,13 +84,22 @@ everywhere there. Thus PFO5 holds for every such off-diagonal
 quadruple. This argument does not assume either marginal has a
 density.
 
-## PFO3. The HPH angular row violates that necessary identity
+## PFO3. The identity forces constancy, and HPH violates it
 
 Fix distinct z_2,z_3,z_4 with all other differences in PFO5 nonzero,
 and let z_1 approach z_2 through arbitrary nonzero differences. The
 other three terms have ordinary limits. PFO5 therefore forces A(h)
 to have one finite limit as h approaches the origin, independent of
 the approach.
+
+In fact this proves a stronger general assertion. Extend A at zero
+by that limit. The four-point identity then holds everywhere by
+continuity. Substituting z_1=x+h, z_2=0, z_3=x, z_4=x gives
+A(x+h)-A(x)=A(h)-A(0). Thus A-A(0) is a continuous additive
+function, hence linear. Boundedness makes it zero. Every bounded
+relative-state amplitude continuous off the origin and admitting
+the exact independent factorization PFO3 must therefore be CONSTANT.
+This strengthening was observed independently by `/root/direct_route`.
 
 The HPH amplitude
 

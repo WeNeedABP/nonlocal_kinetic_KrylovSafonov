@@ -1,6 +1,6 @@
 # Research checkpoint — 1 November 2026 window
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new authorized eight-hour window ACTIVE.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; renewed eight-hour window COMPLETE at its fixed deadline.
 
 ## Repository and execution
 
@@ -69,7 +69,33 @@ the stated hypotheses.
 
 Prove the displayed Euclidean Holder estimate for each fixed d,s,lambda,Lambda, uniformly over every stated measurable increment-even stable-comparable kernel and bounded classical solution. Negation requires one fixed parameter tuple for which every alpha in (0,1) and finite C fails. Do not add coefficient continuity, factorization, source-receiver symmetry, contrast, density, moment or geometry premises. Preserve the inherited classical interface and distinguish it from the merely continuous ancient sharp profile. Critical interfaces: actual original law; uniform structural constants; exact sources and both anchors; cutoff/alpha order; physical time and position; no frozen-prior substitution.
 
-## Current supported state — eleventh active milestone
+## Final state and actual execution boundary
+
+OBSERVED CLOSING CLOCK: 2026-11-02T02:46:40Z. Elapsed wall time from the observed start: 8:00:11. The fixed authorized eight-hour deadline, 2026-11-02T02:46:29Z, has been reached. Boundary reason: PROJECT_WINDOW_BUDGET exhausted. This closes substantive research in this window; final preservation and publication follow. Active-work duration was not separately measured. No continuation after the final response is represented as running.
+
+OUTCOME: The exact unrestricted Holder estimate remains UNRESOLVED. No complete proof or admissible classical counterexample has been obtained. The complete authoritative target above is unchanged and was checked byte-for-byte as a block against launch_message.txt.
+
+LAST VERIFIED PUBLICATION: main at eleventh milestone 9bb6f275fe9c90e2e45243bb5d2223aeba1b33dd, complete tree d64f4be09040f8005b87fa0392928976b68bff42; 50 changed entries and all 461 frozen files verified, with all unrelated upstream blobs preserved. Receipt: research/2026-11-01-window/milestone11_push_receipt.json. This final snapshot is prepared for the next ordinary non-force, expected-head publication. Its containing commit and the closing response identify the final verified publication; a commit cannot include its own hash.
+
+STRONGEST SUPPORTED FINAL RESULTS:
+- Arbitrary even rows: audited actual entropy/Palm/source/state chronology, the Doob-to-physical signed current transfer, and structural subquadratic crossing exponent p_0<min(2,1+sigma). None is the target estimate.
+- Proper coefficient classes: buffered inverse-speed crossing potentials, exponential all-speed meeting counts and rank-TV moments, and quantitative time moduli. These cover near-constant rows, the explicit STRICT low-order mark-dependent contrast range, and arbitrary SCALAR amplitude contrast for sigma<1 plus a contrast-dependent open neighborhood of1. Scalar structure is essential in the last extension.
+- High contrast: an actual scalar kinetic process for orders strictly below and sufficiently close to2 can hit the phase origin. Its analytic construction, causal time-change law, nonlocal limit, singular Ito passage and optional stopping are independently audited. The witness itself has a positive Holder modulus and is not classical at the origin. Exact independent-pair factorization restrictions are separately proved. This is not a Holder counterexample.
+- Actual finite rank collision measures are identified exactly. Two separate audited calibrations show why strong geometric bounds alone or formal positive-flux equations alone do not transfer the ordinary graph to the rank-motion measure. The actual lower jump source and continuous-rank realization must be used together.
+- The logarithmic age mixture has a same-observation terminal entropy-value renormalization, inherited raw-position entropy escape, nonlinear entropy-death coercivity and an actual Hilbert-Palm payment. Its signed current and exact age-weighted source/death combination remain unpaid.
+- The direct route retains an exact common-envelope equation and actual nonnegative receiving residual. At sigma>=1 the residual prevents fixed-band velocity compression when the stated contact energy is paid. The global initial/meeting-face and mixed-transport payment remain open. Enlarged transport-control relaxations have explicit scoped obstructions.
+
+EXACT REMAINING OBLIGATIONS:
+1. Prove a signed C_R/h time-integrated fine physical Student covariance-shear bound in the SAME actual chronological law and paid good-lag family, or an actually paid strict entropy coefficient. All earlier Gaussian/Doob payments retain coefficient one.
+2. Alternatively, establish the actual ordinary-graph/rank-current trace or a sufficient entropy chain rule using lower jumps AND actual continuous-rank/quantile compatibility. BV, exponential moments, a time modulus and even a bounded rank-current base density are insufficient alone.
+3. Alternatively, close the original direct logarithmic contact's initial/meeting branches and mixed Hamiltonian while retaining the same solution and its receiving residual.
+4. Any counterexample must meet the original bounded CLASSICAL solution interface and fail every structural positive Holder exponent for one fixed parameter tuple. None saved here does so.
+
+NEXT EXECUTABLE RESEARCH ACTION: use DPT's paid Doob/physical transfer to work directly on the ordinary physical past-pair Student current in FSC7, keeping both entropy endpoints and observation/clock parameters fixed during each derivative. The final LAM source/death identity and the RNC residual estimate are separate concrete alternatives, with their exact unproved interfaces retained.
+
+READ NEXT: README.md; research/2026-11-01-window/root_final_continuation_obligations.md; the frozen SOURCE_INDEX.md; then the exact source sections named there. SUMMARY.md retains the inherited record. Resume from these obligations under a newly authorized window; do not silently reset this completed deadline.
+
+## Eleventh active milestone record
 
 Observed preparation clock: 2026-11-02T02:29:04Z. Elapsed wall time: 7 hours 42 minutes 35 seconds. Fixed deadline remains 2026-11-02T02:46:29Z; 17 minutes 25 seconds remained. This is a persistence milestone, NOT an execution boundary.
 

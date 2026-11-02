@@ -134,3 +134,178 @@ reach, but supplies no paid current face connecting F_[h] to it.
 The source/death coefficient LAM9 and the actual signed transport
 must still be handled together. Arbitrarily slow singular-source
 entropy divergence does not itself pay that face.
+
+## LAM5. The inherited transverse-source entropy escape is preserved
+
+Specialize to the SAME fixed transverse compact-base source in TSE/RSE,
+with base carrier E and positive source mass. Its exponential recent
+base populations satisfy, at small a,
+
+    N_a(E)<=C a+C exp(-h0/a),
+
+with h0 fixed independently of a. On larger a the total mass bound
+suffices. Therefore the logarithmic mixture obeys
+
+    N_[h](E)
+      <=(C/L) int_h^1 [a+exp(-h0/a)] da/a
+      <=C'/L ->0.                                  (LAM10)
+
+The constants can be enlarged to include the fixed larger-a interval.
+The mixture's approximate-identity age kernel and the original actual
+right-continuous postbirth paths imply that n_[h] converges narrowly
+to the SAME receiving source. Its base measure is supported on E
+and has positive mass. No source set, jump receiver or postbirth law
+has changed in this argument.
+
+Keep the rational velocity observation p_R fixed and the spatial
+position exact. If the corresponding psi entropies were uniformly
+bounded, their densities relative to the fixed observed whole measure
+would be uniformly integrable. A weak-L1 subsequence would then have
+zero mass on E by LAM10. Its narrow limit is the observed receiving
+source, which has the original positive base mass on E, a contradiction.
+Thus the actual fixed-R raw-position logarithmic-mixture entropy also
+diverges. This uses the inherited TSE/RSE carrier and source hypotheses;
+it is not a generic assertion for an arbitrary source. No rate of
+divergence is supplied, and no spatial blur depending on h is inserted.
+
+## LAM6. An exact nonlinear lower bound for the mixed death
+
+At any common observation, write r_a=n_a/m, r=n_[h]/m and
+d=D_[h]/m. The actual caps are 0<=a r_a<=1. With H=log(1/h),
+put u=1/a and b(u)=a r_a. Positive Fubini gives pointwise
+
+    H r=int_1^(1/h) b(u)du,
+    H d=int_1^(1/h) u b(u)du,    0<=b<=1.
+
+For a prescribed first mass z=Hr, the smallest first u moment is
+obtained by filling the interval [1,1+z] at density one. Explicitly,
+integrating (u-(1+z))[b(u)-1_[1,1+z](u)]>=0 and using equal
+masses proves the minimization, without any regularity of b. Hence
+
+    d>=r+(H/2)r^2.                                 (LAM11)
+
+It follows that the exact entropy death satisfies
+
+    int D_[h] log(1+r)
+      >=int m [r+(H/2)r^2]log(1+r).                 (LAM12)
+
+All Radon--Nikodym derivatives can be chosen jointly in age using
+the original measurable path weights; the inequalities then hold
+outside a common product-null set and pass through observation.
+No age entropy or state-Markov hypothesis is involved.
+
+The receiving source coefficient is nevertheless still
+(h^(-1)-1)/H. Balancing that diverging source scale with the new
+quadratic death would allow ratios of order 1/(H sqrt(h)); it does
+not itself imply a uniform entropy bound. The actual signed current
+and the upper same-observation recursion remain separate obligations.
+
+There is an equivalent nonlinear coercivity in terms of the entropy
+itself. Let F=H_psi(m,n_[h]) and N=mass(n_[h])>0. Under the probability
+n_[h]/N put z=log(1+r). Since psi(r)<=r log(1+r), E z>=F/N.
+The function g(z)=z(exp(z)-1) is increasing and convex on z>=0.
+Jensen therefore proves
+
+    int m r^2 log(1+r)
+       =N E[g(z)]>=F[exp(F/N)-1].
+
+Combined with LAM12 this gives the exact bound
+
+    int D_[h] log(1+r)
+       >=F+(H/2)F[exp(F/N)-1].                      (LAM13)
+
+For N=0, F=0 and the assertion is trivial. The same calculation can
+be made directly on a finite spacetime strip, with F and N the total
+entropy and recent mass on that strip and D_[h] its full death measure.
+No pointwise lower mass or age-entropy hypothesis is needed. This is
+a nonlinear death estimate only: it introduces no bound for the actual
+signed current or for the diverging receiving-source coefficient.
+
+## LAM7. Exact future mass and the kernel's Hilbert energy scale
+
+At ell=h^theta, the fraction of the mixed age kernel in [0,ell] is
+
+    integral_0^ell k_h(u)du
+      =(1/H) integral_h^1[1-exp(-ell/a)]da/a
+      =1-theta+O(1/H).                              (LAM14)
+
+The bounded error follows by replacing the bracket by 1_(a<ell):
+the resulting two errors are exactly the bounded integrals used for
+b_young and b_old in LAM6. This is a kernel-mass statement, not an
+entropy fraction.
+
+The squared time-kernel norm has the exact expression
+
+    integral_0^infinity k_h(u)^2 du
+      =(1/H^2) integral_h^1 integral_h^1 da db/[ab(a+b)]
+      =(1/(h H^2)) integral_1^(1/h) integral_1^(1/h)
+                                      dx dy/[xy(x+y)].
+
+The last integral increases to 2 log 2: integrate in y to obtain
+log(1+x)/x^2 and then integrate by parts in x. Consequently
+
+    ||k_h||_2^2 ~ (2 log 2)/(h H^2).                (LAM15)
+
+For ell=h^theta the same asymptotic holds with u restricted to [0,ell],
+because k_h(u)<=1/(H u) makes the omitted squared tail at most
+1/(H^2 ell)=o(1/(h H^2)).
+
+These are the precise deterministic inputs for a future application
+of PRV's Hilbert-source-rate argument to the age mixture. They suggest
+a Palm energy budget C/(h H^2), while a bounded future heat value costs
+C/ell through the independent full Gram. Such applications must still
+retain the actual running source and the exact terminal weighted death.
+No new current recursion is asserted by these kernel calculations.
+
+## LAM8. The actual moving-lag Palm remainder has the improved energy budget
+
+Use precisely PRV's original-history/A-source law, fresh B/REST
+reclassification, retained full-horizon B time/q clock as the
+intermediate conditioning, and final future-only coarsening. The
+source and physical control do not read the fresh B/REST tags.
+Let g_r be the bounded ACTUAL compensator rate of the accepted
+birth weight, 0<=g_r<=a_*. It is the same rate for every age in LAM1.
+Preservation of its compensator under the retained clock identifies
+the future Doob remainder with the conditional running reward
+
+    R_s^(s+ell)=E[int_s^(s+ell) k_h(s+ell-r)g_r dr
+                                      | current history, full clock].
+
+This is not a raw future birth-count payoff. Put
+M_s(r)=E[g_r|current history at s, full clock] in the ONE Hilbert
+space L2([0,T],dr). The bounded terminal source has squared norm
+at most a_*^2 T, so martingale energy gives
+
+    E sum_s int_0^T |Delta M_s(r)|^2dr<=a_*^2 T.
+
+At a current jump s, the boundary times have Lebesgue measure zero,
+and the moving-lag future-value jump satisfies
+
+ |Delta R_s^(s+ell)|^2
+   <=||k_h 1_[0,ell]||_2^2
+                         int_s^(s+ell)|Delta M_s(r)|^2dr.
+
+Summing the actual jumps and using that single Hilbert energy proves
+
+    E sum_s |Delta R_s^(s+ell)|^2
+       <=a_*^2 T ||k_h 1_[0,ell]||_2^2.            (LAM16)
+
+PRV's exact fresh-seed B-to-REST identity transfers the post-value
+to the same unmarked actual path with the current clock point deleted.
+Its preserved REST compensator and selected-row domination then pay
+the bare incoming Palm term by the right side of LAM16, up to the
+same fixed row constant as PRV. Indeed its same-old psi Bregman is
+at most one half the squared incoming ratio change, since
+psi''(r)<=1. Common observation and the common coarsening to the
+future-only clock preserve this positive Bregman upper bound.
+
+Therefore for ell=h^theta the actual age-mixture bare Palm budget is
+
+    C T ||k_h 1_[0,ell]||_2^2 <= C T/(h H^2).      (LAM17)
+
+This proof retains PRV's full-history Campbell/Palm versions and its
+finite-annulus exhaustion for infinite activity. It assumes no phase
+Markov selection and no equality of conditional physical continuations
+under different state fields. The paid term is exactly the bare Palm
+future-source response; the mixed weighted death, receiving coefficient
+and signed physical current remain the separate terms described above.

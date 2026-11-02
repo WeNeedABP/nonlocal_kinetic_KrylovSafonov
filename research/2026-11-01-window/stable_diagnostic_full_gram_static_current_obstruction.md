@@ -116,13 +116,14 @@ uniformly in S, ell and the auxiliary clock. The source cap and masses
 here are fixed, independent of ell. Any rank-one vertical ODG fraction
 compares terms inside this already bounded vertical budget.
 
-For any fixed h>0 and any fixed coefficients, GSC3--5 contradict a
+For any fixed 0<h<=1/2 and any fixed coefficients, GSC3--5 contradict a
 universal STATIC same-prior upper estimate
 
     E P_phys <= C_R/h + C_R E J_v
 
 as ell tends to zero along S=ell^(3/2). The same holds with P_St in
-place of P_phys. Thus merely revealing the full Gram, integrating by
+place of P_phys. The cap two is then compatible with the actual
+upper cap 1/h. Thus merely revealing the full Gram, integrating by
 parts in its Gaussian noise, and absorbing into vertical dissipation
 cannot close the current criterion for arbitrary priors.
 

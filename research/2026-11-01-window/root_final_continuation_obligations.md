@@ -39,6 +39,13 @@ bound, but the established finer bound retains log_+(hR/S).
 Static full-Gram calibrations obstruct universal pointwise absorption
 by vertical dissipation. They do not refute chronological cancellation.
 
+The final logarithmic age-mixture note also proves a same-observation
+terminal value renormalization and nonlinear entropy-death coercivity,
+with a paid squared compensator-kernel scale. Its receiving term and
+age-weighted death remain in their exact chronology; no upper current
+recursion has been proved. See stable_diagnostic_log_age_mixture_renormalization.md
+and its core, appendix and root audits.
+
 NEXT ACTION: derive a signed physical-time estimate for this ordinary
 past-pair current, using the lower jump source rather than a frozen
 prior. Any age-mixture proposal must retain its exact age-weighted
@@ -53,6 +60,10 @@ counts with exponential moments, actual rank BV with exponential
 moments, and a positive time modulus. CIE's all-speed refinement uses
 any fixed r<sigma and exponent beta r/(beta+r), with a logarithmic
 loss. This improves quantitative integrability, not source domination.
+The final SCL9/SCE extensions cover arbitrary SCALAR amplitude contrast
+for every sigma<1 and a contrast-dependent open neighborhood of1.
+They retain scalar mark structure; arbitrary mark-dependent rows
+are not included. See carrier_packing_scalar_cauchy_crossing_endpoint.md.
 
 PRC gives an exact actual meeting formula for Xi and its positive
 velocity-density primitive M, with
@@ -87,6 +98,10 @@ Thus an all-contrast SINGLE-PROCESS phase-polarity barrier is false.
 This does not imply that the HPH law is a difference of independent
 physical paths, that all pair crossing bounds fail, or that Holder
 regularity fails. Preserve these distinctions in any attempted use.
+The audited phase-density capacity note additionally rules out a
+buffered L1_t Lp_phase bound for this scalar hitting law when
+p>1+sigma/2 (or it has no a.e. phase density). This excludes a
+phase-L2 shortcut in the scalar class; it is not a Holder contradiction.
 
 ## 4. Direct classical contacts
 
@@ -96,6 +111,13 @@ constant-reference overlap cannot be moved through an initial supremum.
 The finite-family envelope's arbitrary bounded-transport relaxation
 admits controlled terminal and running-source separation, even with
 one complementary source and a full stable center.
+
+The final direct_log_envelope_residual_no_compression.md supplies a
+positive new input: at sigma>=1, a bounded PAID actual receiving
+residual prevents fixed-center-band collapse of maximizing velocities.
+Its logarithmic or power lower bound is quantitative and independently
+audited. Paying that residual at the correct global contact still
+requires the modified transport, source and boundary geometry.
 
 NEXT ACTION: retain the exact common envelope relation
 v-c=grad_c g/(2B), its PDE and receiving residual. Semiconvexity or a
