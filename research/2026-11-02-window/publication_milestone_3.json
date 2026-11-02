@@ -1,0 +1,14 @@
+{
+  "milestone": 3,
+  "branch": "main",
+  "commit": "ec4364ea5c90842f5cdba36709b58db10bf5ab68",
+  "parent": "7ac8f0d66165da2ebeb93cc456bb4d26a532756f",
+  "tree": "6e78b9801d798c0695a7757b8fcaed45990e9204",
+  "snapshot_prepared_at": "2026-11-02T11:26:49Z",
+  "verified_at": "2026-11-02 11:30:57 UTC",
+  "snapshot_files": 94,
+  "changed_files": 37,
+  "preserved_blobs": 4019,
+  "tree_entries": 4085,
+  "nonforce_expected_head_update": true
+}

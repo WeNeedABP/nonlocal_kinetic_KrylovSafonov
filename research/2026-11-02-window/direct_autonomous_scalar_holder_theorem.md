@@ -5,6 +5,15 @@ Status: complete PROPER-CLASS proof candidate, conditional only on the
 explicitly proved SAC stopped-component lemma; self-checked, independent
 audit requested. It does not resolve the arbitrary-row repository target.
 
+Historical scope: XIH in
+`research/2026-10-28-continuation/position_independent_exact_holder.md`
+already states a broader position-independent theorem, with an
+independent audit conditional on its separately audited reduction chain.
+The affine-scalar ASC theorem is broader in another direction. ASH is
+a direct constructive alternative through actual stopping and explicit
+nonlocal tail iteration; its proper-class theorem is not a new
+enlargement of those inherited scopes.
+
 ## ASH1. Exact proper-class statement
 
 Fix d>=1, 0<sigma<2, and 0<lambda<=Lambda. Let a:R^d->[lambda,Lambda]

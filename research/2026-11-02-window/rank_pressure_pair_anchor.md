@@ -538,3 +538,35 @@ the ordinary moments in PPA24 are finite. The moment order must be
 retained: the H^6 assumption in PPA1 alone pays the quadratic
 interpolant in L1, whereas the W1,2 quadratic assertion here explicitly
 uses H^10.
+
+## PPA14. Compact velocity entropies have a Lipschitz lift
+
+For eta in C_c^2(R), with support in [-B,B], there is a stronger
+estimate than PPA7:
+
+    |L_eta(v,v';0)|<=||eta||_infinity+B Lip(eta).     (PPA27)
+
+If both endpoint values vanish, the interpolant is zero. Otherwise
+choose an endpoint at which eta is nonzero, necessarily inside
+[-B,B], and use L_eta=eta(v)-v s_eta. The diagonal formula has the
+same bound. Thus the estimate is global, including arbitrarily
+large velocities and arbitrarily small gaps.
+
+Since lambda_e has base density at most one, PPA14 now bounds BOTH
+inverse-chart derivatives uniformly: b_eta,e is bounded, the source
+is bounded, |j_eta,e alpha_e|<=Lip(eta), and the affine-interpolant
+term is bounded by PPA27. Consequently
+
+    C_eta circ z belongs to W1,infinity_loc(Y)      (PPA28)
+
+for every compact smooth velocity entropy. No pressure-label moment
+above the finite CPP/WCP scope is needed for this estimate itself.
+In particular the continuous representative is Frechet differentiable
+at almost every chart point. Ordinary sources have chart density J,
+so they hit those good points after predictable compensation.
+
+This bound does not apply to an unbounded hinge or quadratic entropy;
+their separate moment payments remain necessary. Nor does it make
+an arbitrary bounded past tag Lipschitz in the chart: its two-copy
+secant need not cancel at a small velocity gap, which is why TSL
+uses the additional CIE inverse-speed estimate.

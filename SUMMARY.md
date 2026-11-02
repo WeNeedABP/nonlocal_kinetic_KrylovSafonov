@@ -1,3 +1,33 @@
+# Fourth active milestone — 2 November 2026
+
+The unrestricted authoritative target is still UNRESOLVED. The new eight-hour window remains ACTIVE, with fixed observed start 08:37:06 UTC and deadline 16:37:06 UTC. This is a progress snapshot, not an execution boundary.
+
+## Strongest new supported result: fixed reversible velocity weight
+
+The exact target estimate is proved for kernels admitting ONE positive Borel detailed-balance weight omega(v), independent of t,x: omega(v)K(t,x,v,v')=omega(v')K(t,x,v',v). Original ellipticity normalizes the weight ratio, so the Holder exponent and constant depend only on d,s,lambda,Lambda. This includes K=B(v)J0(t,x,w) with arbitrary measurable joint dependence of the even stable profile J0 on t,x,w. It is an additional hypothesis, not a consequence of increment evenness.
+
+The complete assembled theorem and frozen audits are in research/2026-11-02-window/root_fixed_weight_holder_audit.md. Its chain is RWS quantitative weighted velocity-averaging gain; RWE actual reversible evolution, weak-trace uniqueness, kernel bounds and local orbit extension; WRP two concave renormalizations, almost-everywhere positivity, compactness and uniform stopped overlap; and the previously audited ASH exterior-tail iteration. The actual initial laws are bounded densities, and classical continuity recovers point values. No killed-boundary uniqueness theorem is assumed.
+
+## Corrected inherited scope
+
+The repository already had XIH for all position-independent k(t,v,w), ASC for one affine spacetime argument kappa(a t+b dot x,v,w), and further focal-coordinate proper classes, conditional on their explicitly cited reduction chains. The source-receiver-symmetric regime omega=1 was already checked against Imbert--Silvestre. SAC/ASH/STV are constructive alternative proofs for subclasses of XIH, not enlargements of its coverage. Those older statements/interface audits have been inspected as recorded; their entire historical reduction chain has not been reaudited in this window.
+
+## Actual source and pressure advances
+
+SLA/SDE pay a fixed smooth leaking actual source and age-uniform moving-terminal Doob energy, including scheduled-clock atom cancellation. WSA proves that the whole actual source already retains qualitative carrier escape and has explicit future count rewards. MCG uses auxiliary G=2^N weights to make the observed Doob ratio a scalar affine function of the physical ratio. Its exact convex entropy remainder gives favorable terminal heat and O_R(l/h^2) small-lag signed physical transfer. The same attenuation still multiplies the leading entropy and current. MCL's later log-age improvement is saved as a candidate pending independent audit.
+
+PPA's compact entropy primitives are now Lipschitz. TSL pays bounded source-tag Sobolev lifts in the proper CIE classes. PSP gives a strong incoming partner-velocity trace at positive-q sources; CSP gives the critical-q counterpart for sigma<1 and sigma+a0<1, normalized by the actual rank displacement. Both are pre-source traces and do not identify the graph at later meetings. TNC constructs an actual threshold-integrated normal current for arbitrary rows in its scalar whole-graph/moment scope, with definite source/cone signs and no inverse-speed premise. Its below-graph Borel restriction is still unpaid.
+
+The detailed frozen versions and independent reviews are in research/2026-11-02-window/SOURCE_INDEX.md. The new variable-weight averaging note is a candidate; dynamic energy/renormalization is not inferred from it.
+
+## Exact next obligations
+
+Continue the unrestricted investigation: pay the individual signed fine Student transport current at EACH fixed exponential age before observation removal; or prove a legal source-sensitive below-graph restriction/receiving trace for the threshold current. The first Gamma-resolvent contact stage remains open. A dynamic or approximate weight must pay its actual transport and antisymmetric-energy defects. No admissible fixed-parameter classical counterexample has been found.
+
+The exact target is still retained verbatim in checkpoint.md from launch_message.txt. Publication metadata below the active checkpoint will identify the actual commit and verification time. Earlier supporting arguments and all prior summaries follow unchanged.
+
+---
+
 # 2026-11-02 third active-window milestone
 
 Snapshot: 2026-11-02 11:26:49 UTC. The newly authorized window remains ACTIVE until 16:37:06 UTC; the exact unrestricted target remains unresolved. This prefix records additions since commit 7ac8f0d66165da2ebeb93cc456bb4d26a532756f and preserves the entire earlier index below.

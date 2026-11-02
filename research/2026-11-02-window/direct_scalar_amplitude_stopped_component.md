@@ -17,6 +17,14 @@ The new step is to stop at an actual finite
 channel jump and keep PHYSICAL AGE as an output coordinate. No residual
 future is reused after changing a mark in the physical process.
 
+Historical scope: the repository already has the broader
+`research/2026-10-28-continuation/position_independent_exact_holder.md`
+(XIH), and the one-affine-coordinate ASC theorem. Their older closure
+uses the separately audited sharp-failure/martingale/label reduction
+and NDF/VCF inputs. SAC supplies a direct constructive stopped-law
+component within a smaller proper class. It is not an enlargement of
+the previously stated position-independent Holder scope.
+
 ## SAC1. Exact operational-time realization of the scalar row
 
 Let L_u be the isotropic stable Levy process with generator L_nu,
