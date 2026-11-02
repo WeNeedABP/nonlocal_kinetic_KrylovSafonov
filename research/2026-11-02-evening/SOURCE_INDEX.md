@@ -1,6 +1,6 @@
 # Evening source index — active window
 
-Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Snapshot prepared at 20:31 UTC. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
+Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Second milestone prepared after 21:14 UTC. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
 
 ## root_initial_results_audit.md
 
@@ -66,13 +66,13 @@ Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Snapshot prepa
 
 - File: [entropy_uniform_normalized_clocks_and_phase_split.md](entropy_uniform_normalized_clocks_and_phase_split.md)
 - Git blob: `7db234b38106f9b63e3518cd2e4763be7ec3e024`
-- CANDIDATE: Proposed uniform normalized clock/reverse-martingale bounds and full-phase leading entropy/dissipation split. Awaiting independent audit; no leading or subleading closure claimed.
+- CHECKED: Uniform normalized clock/reverse-martingale moments and the full-phase leading entropy/dissipation split, reconstructed by root and a separate worker. Neither leading nor additive-constant closure is proved.
 
 ## physical_exact_profile_extreme_selection.md
 
 - File: [physical_exact_profile_extreme_selection.md](physical_exact_profile_extreme_selection.md)
 - Git blob: `2fd20078ff6731c29ad0317dff66f41bcafe94cc`
-- CANDIDATE: Proposed extreme selection preserving the exact continuous profile martingale while giving untagged future independence and Borel feedback. Compactness, arbitrary-stop pasting and occupation-extremality interfaces await root audit.
+- CHECKED: Exact-profile extreme Markov selection; compactness, positive arbitrary-stop pasting, full-future independence and Borel feedback reconstructed by root and a separate worker. No positive communication theorem.
 
 ## initial_checkpoint.md
 
@@ -94,10 +94,68 @@ The prior exact source index remains [../2026-11-02-window/SOURCE_INDEX.md](../2
 
 - File: [covariance_spatial_predictor_current.md](covariance_spatial_predictor_current.md)
 - Git blob: `f9e84092138cfd6075a62fc90b8aabc78c9c1ea6`
-- CANDIDATE: Quantitative stable-floor velocity averaging and fixed positive moderated-observation current replacement by a spatial predictor. The spatial coefficient covariance and live transport remain unpaid; independent audit pending.
+- CHECKED: Quantitative stable-floor velocity averaging and fixed-scale current replacement by a spatial predictor; root and independent physical audit. The spatial covariance and live transport remain unpaid.
 
 ## entropy_audit_full_row_observation_risk.md
 
 - File: [entropy_audit_full_row_observation_risk.md](entropy_audit_full_row_observation_risk.md)
 - Git blob: `385b97cd7f8d36fde93f288857ffb1b4c9adba64`
 - CHECKED: Independent reconstruction of the full-row noisy-risk bound and exact one-proposal contrast coefficient, with initial-label and critical-scale qualifications.
+
+## Second milestone: exact source and information interfaces
+
+- [physical_binary_entropy_defect_measure.md](physical_binary_entropy_defect_measure.md), blob `7b933e227ccab023df16d8301cfc352ebfca9349`. CHECKED: unique positive original-row full-phase binary defect D, total L, exact actual endpoint faces; root and covariance audits.
+
+- [covariance_binary_defect_clock_representation.md](covariance_binary_defect_clock_representation.md), blob `524284a912dfcebb358b3c0db9a0af5ae3272e8f`. CHECKED: actual forward-adapted optional defect clock, postphase trace, terminal atom, risk identity and legal source-born continuation; root and physical audits.
+
+- [covariance_shannon_defect_clock.md](covariance_shannon_defect_clock.md), blob `953efcd947d914079f3c6a2d50c69839c128d0c3`. CHECKED: monotone convex approximants give a genuine Shannon source clock, true jump KL and rare-error mass; root and physical audits.
+
+- [physical_observation_variance_source_response.md](physical_observation_variance_source_response.md), blob `159a21989afd5bfb10c89d7ff5b854475d0e77bb`. CHECKED: exact observed-risk split/time faces, common-row color equality, harmonic replacement and genuine source-paid response; root and covariance audits.
+
+- [root_full_row_colored_source_compensator.md](root_full_row_colored_source_compensator.md), blob `7df7ac4fa129f15304f942725d401f7f0c3dc31b`. CHECKED: canonical full-row source clock, exponential moment including predictable atoms, and source-color total variation; independently audited by physical worker.
+
+- [root_source_color_relative_entropy.md](root_source_color_relative_entropy.md), blob `45df5aa45263d6f6c63e2f74227f57743686f59c`. CHECKED: canonical source-color quadratic/KL budgets sum over disjoint finite categories without radial-count loss; independent physical audit. Actual mark conditioning needs MSC's extension.
+
+- [covariance_full_floor_short_time_calibration.md](covariance_full_floor_short_time_calibration.md), blob `031aa3c6852da8bcf87ebdf32628998edf10ae25`. CHECKED: genuine full stable row has frozen current of order T^2 while actual loss is O(T^(1+sigma)), 1<sigma<2. Refutes uniform short-time source-only payment, not fixed-geometry target. Root and physical audits.
+
+- [entropy_canonical_reverse_source_compensator.md](entropy_canonical_reverse_source_compensator.md), blob `5161053d37eb2bb9dba8def98b154da97496bd6f`. CHECKED: older whole-graph projected clock is the canonical reverse predictable compensator; every clock jump and continuous sector classified. Root and physical audits; no entropy closure.
+
+- [entropy_compensator_atom_remainder_scale.md](entropy_compensator_atom_remainder_scale.md), blob `a1e7e492200ca95798af4aa6cf9e01772e0c74b7`. CHECKED by separate physical reconstruction: fixed positive-size compensator opportunities pay only O(1/h), including continuous-phase jumps. The small-atom limit is not interchanged with h.
+
+- [entropy_continuous_source_clock_reset_calibration.md](entropy_continuous_source_clock_reset_calibration.md), blob `600fa819f4c54cce8825b56c1d4bda6e5d2df69a`. CHECKED by separate physical reconstruction: an actual Brownian-reset source has continuous canonical clock but nonzero leading entropy concentration. Explicitly outside kinetic/stable target.
+
+- [entropy_original_current_minty_mass_gate.md](entropy_original_current_minty_mass_gate.md), blob `09f8b7971e4b8f220395d020217fd1d86e37bda0`. CHECKED by separate covariance reconstruction: bounded scalar weighting would transfer a DIRECT original-current mass bound, but that stronger gate entails actual-rank BV. Convex whole-graph calibration violating it is outside diffuse even stable scope.
+
+- [physical_stopping_clock_profile_trace.md](physical_stopping_clock_profile_trace.md), blob `e4b2ff76a8dc5ec5d4924ea71c3d232b20310503`. CHECKED by root reconstruction: optional-clock original-martingale identity, postphase source trace and canonical exponential-clock rare-error payment. Further worker audit requested.
+
+- [covariance_marked_source_current_bridge.md](covariance_marked_source_current_bridge.md), blob `5e68823e63cdee49a64cba532cc6e4f088ea1341`. CHECKED by root reconstruction and independent physical audit: exact marked source colors, full-row BCI decomposition, weighted-compensator exponential lemma and rare-error reverse trace score, including predictable atoms and free-coordinate calibration. Source-observation refitting remains unpaid.
+
+- [root_selection_defect_and_clock_audit.md](root_selection_defect_and_clock_audit.md), blob `92acb0820a37461b65a6c56674a44ed3b3a08468`. CHECKED receipt: root reconstructs EPM/BEM/SPR/UNC and then BQC/SHC/OVR/FFC/CRC with precise scopes and endpoint/filtration checks.
+
+- [covariance_audit_exact_profile_selection.md](covariance_audit_exact_profile_selection.md), blob `0c5c0c7b2d8c92fd588eb731aa930b5ddebcec27`. CHECKED independent EPM receipt.
+
+- [covariance_audit_binary_defect_and_response.md](covariance_audit_binary_defect_and_response.md), blob `d7f790ddbd7ebc5fbfb59742dbe2bb8ba059d203`. CHECKED independent BEM/OVR receipt.
+
+- [physical_audit_binary_defect_clock.md](physical_audit_binary_defect_clock.md), blob `511a5424619fdbcabe3ad6dd04d6a1411288269c`. CHECKED independent BQC receipt.
+
+- [physical_audit_shannon_and_source_color_budget.md](physical_audit_shannon_and_source_color_budget.md), blob `97724c5664b7afe0af452268e2ccef8b3f5b2f75`. CHECKED independent SHC/SCB receipt.
+
+- [physical_audit_full_row_colored_source_compensator.md](physical_audit_full_row_colored_source_compensator.md), blob `a21d0deb733b97711bec479f6801b47cfdc75ab7`. CHECKED independent FSC receipt, including exponential atoms and common-rule future kernels.
+
+- [physical_audit_full_floor_short_time_calibration.md](physical_audit_full_floor_short_time_calibration.md), blob `8539da91a5d22230114e982fa3b831cbc30a1ac6`. CHECKED independent FFC receipt.
+
+- [physical_audit_spatial_predictor_and_risk.md](physical_audit_spatial_predictor_and_risk.md), blob `ce212ea70ec27d7d90a1682d47b396c60e41fa9e`. CHECKED independent SPR/ORB receipt.
+
+- [covariance_audit_uniform_clocks_and_lift.md](covariance_audit_uniform_clocks_and_lift.md), blob `3ae5b5323dcbf46295e45b36dbc7d38116465491`. CHECKED independent UNC/NSL receipt.
+
+- [physical_audit_canonical_reverse_source_compensator.md](physical_audit_canonical_reverse_source_compensator.md), blob `ab04cbf70b8011042a45026ddcf4ad833fbde472`. CHECKED independent CRC receipt.
+
+- [physical_audit_compensator_atom_remainder.md](physical_audit_compensator_atom_remainder.md), blob `bfd95ba7ed3378f8a265503344aeedc116e8ed2b`. CHECKED independent CAR receipt.
+
+- [covariance_audit_original_current_minty_gate.md](covariance_audit_original_current_minty_gate.md), blob `d3f743325ad572590ff38795e24448b0e725f686`. CHECKED independent OMG receipt, including its Lipschitz-map regularity correction.
+
+Publication receipt: [publication_milestone_1.json](publication_milestone_1.json) verifies main at `5e07826fce095f8ad37879f304126aa59b37960a`; the next receipt is written only after remote verification. New notes arriving after this snapshot retain their own candidate/audit status until indexed.
+
+- [physical_audit_marked_source_current_bridge.md](physical_audit_marked_source_current_bridge.md), blob `dbf88d1793c46ba28aab93e56765cd5d34f0ec74`. CHECKED independent reconstruction of final MSC, all marked compensator and exponential-score interfaces, and free-coordinate full-floor calibration.
+
+- [physical_audit_continuous_source_reset_calibration.md](physical_audit_continuous_source_reset_calibration.md), blob `11d8cc526a9899673077bcba815899e41674b098`. CHECKED independent Brownian-reset calibration receipt; explicitly outside the kinetic/stable target.

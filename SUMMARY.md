@@ -1,3 +1,19 @@
+# 2026-11-02 evening continuation — second research milestone
+
+**Target v1 remains unresolved. This is an ACTIVE checkpoint, not the end of the newly authorized eight-hour window.** Fixed observed start: 2026-11-02 20:09:12 UTC; fixed deadline: 2026-11-03 04:09:12 UTC. Complete authoritative problem: [launch_message.txt](launch_message.txt), retained verbatim in [checkpoint.md](checkpoint.md). [README.md](README.md) is the concise overview; [current source index](research/2026-11-02-evening/SOURCE_INDEX.md) records exact versions and audits.
+
+The checked exact-profile selection EPM supplies one actual untagged full-row Markov law preserving the original continuous profile martingale. BEM/BQC/SHC supply its quadratic and Shannon information defect measures, actual forward-adapted source clocks, correct endpoint conventions and legal same-law source continuations. OVR isolates the observation variance and true time faces. None proves positive communication.
+
+The new root FSC/SCB arguments identify exponentially integrable canonical reverse source compensators and sum quadratic/KL source-color error without a radial-count loss. The independently audited [marked source-current bridge](research/2026-11-02-evening/covariance_marked_source_current_bridge.md) retains the actual mark in one reverse filtration and writes the complete frozen current as an unpaid canonical-source refitting term plus a paid trace error. For observation norm B its error is at most 2 sqrt(L B), or C L[sqrt(B log(e/L))+log(e/L)] for pure initial labels. Predictable marked opportunities and all small jumps are included. The refitting term is only a symmetric improper difference. It still has no favorable structural transport/face estimate.
+
+[SCT](research/2026-11-02-evening/physical_stopping_clock_profile_trace.md) pairs the original continuous martingale with actual optional source clocks. Candidate extensions toward compatible-copy horizon integration and weighted infinite-activity source traces are being independently audited. The genuine full stable floor calibration FFC has frozen current of order T^2 and information loss O(T^(1+sigma)), so uniform short-time source-only payment is false; its changing normalized geometry prevents using it as a target counterexample.
+
+In the older scalar bounded-jump whole-graph programme, CRC identifies all canonical-clock sectors, UNC gives the leading-log positive split, and CAR proves fixed compensator atoms pay only O(1/h). EDR and the outside-scope Brownian-reset calibration expose why clock moments or continuity alone do not finish the entropy gate. OMG isolates the additional actual-rank variation required by a direct original-current Minty lift. No auxiliary graph, density, weighting or continuity premise has been inserted into the target.
+
+**Next action:** use the checked marked decomposition, original sharp profile and fixed two-anchor geometry to control the remaining source-observation refitting current with its actual transport and time/exit faces. The alternate route still needs its full additive-constant same-source entropy estimate or a legal payment of inverse-Minty tag asymmetry. All inherited results and history below are preserved.
+
+---
+
 # Active evening continuation — first checked milestone
 
 Target v1 UNRESOLVED. Fixed authorized window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Milestone prepared at 20:31 UTC; execution remains ACTIVE. Exact response, scoped calibrations, full-row noisy risk and source-age leading bills are checked. Exact-profile Markov replacement and uniform normalized entropy measures remain candidates pending audit.
