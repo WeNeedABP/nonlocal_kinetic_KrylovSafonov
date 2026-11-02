@@ -1,3 +1,19 @@
+# 2026-11-02 evening continuation — third research milestone
+
+**Target v1 remains unresolved; the fixed eight-hour window is ACTIVE until 2026-11-03 04:09:12 UTC.** Observed start: 2026-11-02 20:09:12 UTC. The exact problem remains [launch_message.txt](launch_message.txt), preserved verbatim in [checkpoint.md](checkpoint.md). [README.md](README.md) is the concise current overview; [SOURCE_INDEX](research/2026-11-02-evening/SOURCE_INDEX.md) records versions and audits.
+
+The new checked [CRP receiving trace](research/2026-11-02-evening/physical_common_receiving_posterior_trace.md) uses one all-time strict-future functional and one mixed actual stopping rule to identify a single ordinary/receiving posterior. Physical-jump Dirichlet and KL costs become exact, without ordinary phase density. [FWT](research/2026-11-02-evening/physical_full_row_weighted_source_clock.md) supplies the finite weighted full-row clocks. [OPH](research/2026-11-02-evening/covariance_original_profile_copy_horizon_bridge.md) pairs the marked trace error with the ORIGINAL terminal profile, treats FMC testing rows on the unchanged law, and integrates its error to zero copied horizon.
+
+[EBR](research/2026-11-02-evening/trace_spatial_information_expanding_receiver_ball.md) improves the spatial-information exponent by expanding the receiving ball. With the actual weak critical stable tail and bounded initial velocities, integrated spatial risk is at most C sqrt(L). [PST](research/2026-11-02-evening/copy_original_profile_spatial_trace_poisson.md) caps one row-canceling actual receiving clock at threshold one; its pathwise mass is at most two, and both discarded flags cost CR^(-sigma). The ORIGINAL sharp profile then gives spatial copied risk at most C[(log(1/h))^(-1/2)+sqrt(alpha)]. This improves the inherited OLU/LSP method and pays SFT's lower copied-horizon J face. The qualitative spatial-tag compactness was already known.
+
+[SFT](research/2026-11-02-evening/copy_spatial_flux_refitting_and_true_faces.md) pays the original conditional color/velocity covariance with genuine velocity exits and complete atomic perspective faces, even for sigma<=1. Its remaining exact expression is coarse spatial covariance + positive spatial-copy debit + THREE other J faces. No favorable net sign or structural communication estimate is proved. A stable-copy conditional-velocity identity is being investigated next; its all-sigma integrability must be checked.
+
+The older entropy route is further narrowed: the injective convex-Minty two-stream countertest blocks positive dominated lifting even in that geometry, at zero-row scope. Scalar annular sources have bounded FREE-extrapolation density and an auxiliary common minorant; their capped free potentials do not remove the old mass debt. Actual-birth characteristic modulus is paid, but the free-minorant/logarithmic-fidelity constant inequality remains. The new spatial exponent one half does not by itself cross the old OVP summability threshold.
+
+[Root reconstruction](research/2026-11-02-evening/root_receiving_and_spatial_trace_audit.md) and separate worker receipts retain the detailed checks. All earlier proofs, failed approaches, extra hypotheses and historical entries below remain intact.
+
+---
+
 # 2026-11-02 evening continuation — second research milestone
 
 **Target v1 remains unresolved. This is an ACTIVE checkpoint, not the end of the newly authorized eight-hour window.** Fixed observed start: 2026-11-02 20:09:12 UTC; fixed deadline: 2026-11-03 04:09:12 UTC. Complete authoritative problem: [launch_message.txt](launch_message.txt), retained verbatim in [checkpoint.md](checkpoint.md). [README.md](README.md) is the concise overview; [current source index](research/2026-11-02-evening/SOURCE_INDEX.md) records exact versions and audits.

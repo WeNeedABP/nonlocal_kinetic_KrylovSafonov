@@ -159,3 +159,59 @@ Publication receipt: [publication_milestone_1.json](publication_milestone_1.json
 - [physical_audit_marked_source_current_bridge.md](physical_audit_marked_source_current_bridge.md), blob `dbf88d1793c46ba28aab93e56765cd5d34f0ec74`. CHECKED independent reconstruction of final MSC, all marked compensator and exponential-score interfaces, and free-coordinate full-floor calibration.
 
 - [physical_audit_continuous_source_reset_calibration.md](physical_audit_continuous_source_reset_calibration.md), blob `11d8cc526a9899673077bcba815899e41674b098`. CHECKED independent Brownian-reset calibration receipt; explicitly outside the kinetic/stable target.
+
+## Third milestone: receiving traces and the spatial copied boundary
+
+- [physical_full_row_weighted_source_clock.md](physical_full_row_weighted_source_clock.md), blob `222529982efb7fa8a078b84495e20910e331bf1f`. CHECKED by root and independent covariance audit: actual finite weighted infinite-activity source, adapted reflected clock, exponential compensator bound, exact postphase and original-U trace; no full marked forward-kernel perfection.
+
+- [physical_common_receiving_posterior_trace.md](physical_common_receiving_posterior_trace.md), blob `cbd4848fdb39c43531bd92e4050d6742d4954710`. CHECKED by root and independent covariance audit: one all-time strict future functional and one mixed stopping rule give a common ordinary/receiving posterior gamma; exact physical-jump Dirichlet/KL formulas and receiving velocity equivalence, without ordinary phase density.
+
+- [covariance_original_profile_copy_horizon_bridge.md](covariance_original_profile_copy_horizon_bridge.md), blob `2a73152fa7d1b53d4d2d223ab60c6dea054f5cd7`. CHECKED by root and independent physical audit: exact original terminal-U pairing, dominated testing rows, and integrable h^(-1/2) trace error down to zero horizon. Additive copy score checked in the primary source; remaining R untouched.
+
+- [covariance_source_paid_spatial_information.md](covariance_source_paid_spatial_information.md), blob `672669c451e79d66766b349ce2bbd14f119d4da1`. CHECKED by root and independent physical audit: intrinsic L-based spatial quadratic/entropy comparison, fixed original-readout reduction and weighted U receiving trace. Its fixed-ball exponent is improved by EBR.
+
+- [entropy_full_row_age_trace_and_coin_assembly.md](entropy_full_row_age_trace_and_coin_assembly.md), blob `e1c476a9eeac57fc19e5a1d3fb5bf6602db074e2`. CHECKED by independent physical audit: full-row ordinary-age postphase trace and legal mixed stopping-rule assembly, with precise clock and receiver conventions; no entropy closure.
+
+- [entropy_injective_minty_subflow_countertest.md](entropy_injective_minty_subflow_countertest.md), blob `a492e69f14e846af1092173063007066ddfe871d`. CHECKED by independent covariance audit: genuine injective convex-Minty two-stream geometry still forbids a positive lift dominated by the old acyclic lift; a different lift may use invisible pressure. Zero jump floor, outside target.
+
+- [entropy_diffuse_even_mixing_graph_obstruction.md](entropy_diffuse_even_mixing_graph_obstruction.md), blob `9ed46e9d554154cae874a92316c6fd6427609867`. AUXILIARY DERIVATION: diffuse even mixing destroys the simple free two-stream whole graph; inspect its exact scope before use. It does not extend the zero-row countertest to the target.
+
+- [trace_spatial_information_expanding_receiver_ball.md](trace_spatial_information_expanding_receiver_ball.md), blob `58cccc89ca4faf951889cf176e478cef7756d6d1`. CHECKED by root and independent copy audit: expanding receiving balls give R^(-sigma), actual weak-critical stable tails give C sqrt(L) spatial risk for bounded initial velocities, and a legal shrinking-horizon original-readout reduction. Static exponent sharpness is not a dynamic counterexample.
+
+- [copy_spatial_flux_refitting_and_true_faces.md](copy_spatial_flux_refitting_and_true_faces.md), blob `7d7a4973148fe61a89157ea6101c4cb293aac211`. CHECKED by root and independent trace audit: genuine velocity-exit spatial equations, paid original color/velocity covariance, exact perspective exit atoms, coarse spatial commutator and all four J faces. Explicit radius diagonal pays original-flux/exit error.
+
+- [copy_original_profile_spatial_trace_poisson.md](copy_original_profile_spatial_trace_poisson.md), blob `3bbea01809952f61915f6758eaa86d7ff5164f93`. CHECKED by root reconstruction and independent trace audit: capped row-canceling actual source gives uniform spatial risk C[(log(1/h))^(-1/2)+sqrt(alpha)] and pays SFT lower J face. OLU/LSP qualitative method is inherited. Other three faces/transport combination remain.
+
+- [entropy_annular_free_source_density.md](entropy_annular_free_source_density.md), blob `02cca360630b927dc3ed3720af679735c5c81f6c`. CHECKED by root and independent trace audit: scalar complete FREE extrapolation of an actual annular source has bounded phase density; weighted Lp and capped convex-potential consequences. Not actual continuation; bounded-Hessian corrections do not remove EMD debt.
+
+- [entropy_free_source_common_minorant.md](entropy_free_source_common_minorant.md), blob `ee66a906a68eb65d12fa3de8e548b38e25aa2fb1`. CHECKED FCM1--6 by independent trace audit: actual annular sources have an auxiliary FREE common minorant with precise birth-time-gap cost. FCM7 first-source cap is a new addendum pending supplemental receipt in this snapshot. Explicit logarithmic constant comparison remains.
+
+- [trace_sharp_characteristic_birth_modulus.md](trace_sharp_characteristic_birth_modulus.md), blob `414c169a79d0e7d09cf4d7ed644e73a99ee2d142`. CHECKED by independent entropy audit: original-U characteristic modulus at actual births, with simultaneous all-h validity before random coupled gaps. Pays FCM modulus premise, not its strict constant inequality.
+
+- [entropy_spatial_trace_summability_threshold.md](entropy_spatial_trace_summability_threshold.md), blob `08a8ca8aa386945bc303d75a086698e88a96d24b`. CHECKED algebraic scope analysis: OVP-type summability requires beta+gamma>1; beta=1/2 remains below the saved gamma and is critical even for hypothetical gamma=1/2. One-copy risk does not pay pressure-weighted age-tag mass.
+
+- [root_receiving_and_spatial_trace_audit.md](root_receiving_and_spatial_trace_audit.md), blob `2e2ddd75bc2faf28d531cde85c2c594a6fecb36d`. ROOT RECONSTRUCTION of FWT/CRP/OPH/SPI/EBR/SFT/PST/AFD, with exact versions, primary additive-copy check, all endpoint/clock/cap conventions and precise remaining combined current.
+
+- [copy_audit_expanding_receiver_information.md](copy_audit_expanding_receiver_information.md), blob `39012a720611d55af174d5fe74b2b2d1ad79b59d`. Independent audit receipt; its exact reviewed source version and scope are recorded inside.
+
+- [covariance_audit_common_receiving_trace.md](covariance_audit_common_receiving_trace.md), blob `bb6735d06a234280ad411a5fce09256f17e420a3`. Independent audit receipt; its exact reviewed source version and scope are recorded inside.
+
+- [covariance_audit_injective_minty_subflow.md](covariance_audit_injective_minty_subflow.md), blob `c0795c16db37d65e9a1f19af96f799067854887c`. Independent audit receipt; its exact reviewed source version and scope are recorded inside.
+
+- [covariance_audit_weighted_source_clock.md](covariance_audit_weighted_source_clock.md), blob `9c283a0cafce452ed97522a523b2f96c07d53560`. Independent audit receipt; its exact reviewed source version and scope are recorded inside.
+
+- [entropy_audit_sharp_characteristic_birth_modulus.md](entropy_audit_sharp_characteristic_birth_modulus.md), blob `bcb9490298bc9d7cdebb9e1417ca855d7fe80766`. Independent audit receipt; its exact reviewed source version and scope are recorded inside.
+
+- [physical_audit_full_row_age_trace.md](physical_audit_full_row_age_trace.md), blob `9f9aff092e10d0d6132a9d8fcebcb6b5dae0d024`. Independent audit receipt; its exact reviewed source version and scope are recorded inside.
+
+- [physical_audit_original_profile_copy_horizon.md](physical_audit_original_profile_copy_horizon.md), blob `e6b0e01663577686c697f6ded57a6aae1ff68f33`. Independent audit receipt; its exact reviewed source version and scope are recorded inside.
+
+- [physical_audit_source_paid_spatial_information.md](physical_audit_source_paid_spatial_information.md), blob `2014eb026a927d0ac0b15762076cb98c8957cf7e`. Independent audit receipt; its exact reviewed source version and scope are recorded inside.
+
+- [trace_audit_annular_free_source_density.md](trace_audit_annular_free_source_density.md), blob `e04242f12c9334e1bfd36663f0ca13390675a3f5`. Independent audit receipt; its exact reviewed source version and scope are recorded inside.
+
+- [trace_audit_free_source_common_minorant.md](trace_audit_free_source_common_minorant.md), blob `eb52bc776c682911cfe580f8b646da327b6ef934`. Independent audit receipt; its exact reviewed source version and scope are recorded inside.
+
+- [trace_audit_spatial_flux_and_poisson_trace.md](trace_audit_spatial_flux_and_poisson_trace.md), blob `815b62516a3082a75eea2fd8444795c26dc5308f`. Independent audit receipt; its exact reviewed source version and scope are recorded inside.
+
+Publication receipt: [publication_milestone_2.json](publication_milestone_2.json) verifies main at `b47418a3e76c94cd9bf29f53a919e954b5f2c848`; third-milestone publication is recorded only after remote verification.
