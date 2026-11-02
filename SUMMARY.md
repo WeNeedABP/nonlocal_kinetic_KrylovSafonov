@@ -1,3 +1,37 @@
+# Sixth active milestone — 2 November 2026
+
+The unrestricted target remains UNRESOLVED. The new eight-hour window is ACTIVE with fixed start 08:37:06 UTC and deadline 16:37:06 UTC. This snapshot preserves new mathematical work and scope corrections; it is not an execution boundary.
+
+## Universal actual source trace
+
+AES now identifies compact-entropy weighted partner clocks by an exact all-time stochastic identity. Partner-only position smoothing, the actual velocity martingale, uniform nonatomicity and WCP identify the limit without any BV assertion for rank paths. HLS extends this construction to actual history labels with their aligned label and momentum decompositions. Two independent audits of AES and a separate audit of HLS are saved.
+
+USP uses this identity, the interval incoming trace and a source maximum-excursion argument to remove the earlier CIE restriction from the WEIGHTED incoming partner trace, for all stable orders in the explicitly stated scalar bounded-jump whole-graph H6 setting. On positive inverse-slope cohorts, the age-normalized trace converges in every finite source-Palm Lr after the stated localization. On critical sources, the displacement-normalized trace converges in probability. The latter assertion does not include uniform integrability. The stronger full UNWEIGHTED positive-slope trace, UPT, still uses proper CIE and an inverse-clock interpolation estimate. None of these statements identifies the ordinary receiving velocity at the later endpoint.
+
+## Genuine separated source currents
+
+SEB gives a continuous BV coordinate when the first velocity stays separated from a compact partner velocity band. Its Stieltjes derivative is the unweighted crossing measure, so the corresponding source trace is almost sure through all ages away from the post-jump velocity. SSC constructs a genuine finite normal current from these actual cohort paths, including its birth and exit boundary, and identifies the critical crossing-coordinate occupation with the traversed interval up to a vanishing error.
+
+PSC makes this coordinate injective by using x+U_eta(t,x). Its inverse is jointly Lipschitz and satisfies exact pushforward and time-derivative identities. The source density is bounded by the complementary inverse-slope density. For the AC portions, occupation lies where q=1 and count flux where q=0. The proof explicitly removes the singular current and nondifferentiability carrier before using the chain rule; it does not erase those components. OWC demonstrates why a one-way normal current with AC births and singular receiving occupation does not alone contradict the geometry. Its process fails the even martingale/stable-floor dynamics and is only a calibration.
+
+## Tagged-current payments and the remaining debts
+
+ASP supplies an uncapped additive Poisson source with exact affine reaction, carrier escape and an aligned momentum equation. CTI bounds and compactifies the centered affine tag interpolant, retaining the observation center as an additional mark. SCP pays this centered component by positive actual tagged pressure and obtains an o(1/h) age bound after the stated source localization and moment argument. TTC retains the posterior derivative commutators and the difference between averaged and anchored tag pressure. MDF constructs bounded actual mark-independent Doob tilts, preserving evenness and structural bounds independently of the age, and derives exact mixed Monge-Ampere coefficients. These statements do not yet bound the full signed base current.
+
+CPC derives the full collapsed entropy commutation relation and its four-block Plucker identity. A checked positive family satisfies this relation without rank-one posterior factorization, so a purely algebraic closure is insufficient. LCS, TCW and SKL pay the signed stable state term for a broad entropy class and the actual transported source observation. They preserve the unresolved logarithm of spatial resolution and explicitly credit the inherited ASR estimates.
+
+## A precise conditional Markov improvement
+
+MAC uses the intrinsic actual partner clock and the excessive space-time occupation measure. Under an EXTRA Borel-right phase-Markov realization, the primary Revuz uniqueness theorem identifies the regular anchored clock with its dt density. This yields the full conditional history-tag distribution at that ordinary-velocity pressure endpoint, with the ordered-pair factor checked. Independent rank and root audits are saved.
+
+The current compactness limit is only adapted. Canonical finite-interlacing Markov approximations do not prove the needed graph-preserving Markov realization. MAC also leaves singular pressure and the remaining nonlinear signed-current terms. These are explicit obligations, not implicit assumptions.
+
+## Continuation and preserved results
+
+Proceed with the paired symmetric up/down source currents, the remaining signed base-current terms and the possible zero-occupation-cost Markov selection. The completed fixed-reversible, finite-square-sector and common bounded-adjoint-weight theorems remain unchanged in their additional-hypothesis scopes. No admissible fixed-parameter classical counterexample has been produced. The exact target remains verbatim in checkpoint.md from launch_message.txt. All previous summaries and arguments follow unchanged.
+
+---
+
 # Fifth active milestone — 2 November 2026
 
 The unrestricted authoritative target remains UNRESOLVED. The newly authorized eight-hour window is ACTIVE, with fixed observed start 08:37:06 UTC and deadline 16:37:06 UTC. This is a progress snapshot, not an execution boundary.

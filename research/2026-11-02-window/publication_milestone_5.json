@@ -1,0 +1,15 @@
+{
+  "milestone": 5,
+  "branch": "main",
+  "commit": "815a6062f6da3cbb67b7827eb47e1ecbc7504628",
+  "parent": "e11b83dbd7018c3c018b8794c1dca55890d30ce3",
+  "tree": "6b26722c5e8803f79412016b4fd2345d605fa6df",
+  "entries": 4122,
+  "snapshotFiles": 131,
+  "changed": 17,
+  "preserved": 4076,
+  "verified_at": "2026-11-02 12:50:14 UTC",
+  "expected_head_update": true,
+  "window_state": "ACTIVE",
+  "fixed_deadline": "2026-11-02T16:37:06Z"
+}
