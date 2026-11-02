@@ -73,31 +73,34 @@ Prove the displayed Euclidean Holder estimate for each fixed d,s,lambda,Lambda, 
 
 ## Current mathematical state
 
-The unrestricted target remains unresolved. The inherited near_local_exact_target_corollary_20261026b.md establishes the exact target for s sufficiently close to one, for each fixed d,lambda,Lambda; this window inspected its precise statement but did not repeat the entire previously audited dependency chain. The earlier overview had omitted this partial theorem; README now records it.
+The unrestricted target remains unresolved. The inherited near_local_exact_target_corollary_20261026b.md proves the exact target for s sufficiently close to one for each fixed d,lambda,Lambda; the precise statement was inspected, not the entire inherited chain reaudited.
 
-New-window results and audit locations are indexed in research/2026-11-02-window/SOURCE_INDEX.md:
-- MSM1--6: a checked all-dimensional positive density component for deterministic additive even rows and Borel velocity-only altered transport, proved with 3d selected jump times. Independent audit: direct_audit_multidimensional_switching_minorization.md. State-dependent residuals, spatial feedback and local stopping are excluded from this auxiliary theorem.
-- SMH1--8: checked small-mass Gaussian Fisher/heat comparisons; exact shifted-age prior order; a signed removal cost O(log H/(H ell)); a static example proving the general small-mass logarithm sharp. Root audits retain all cap, independence and sign qualifications.
-- LSC1--7: independently checked fixed-terminal lag-strip comparison of the actual terminal fine-age and physical coarse-age Student currents, with all source/death and boundary costs. It is a current DIFFERENCE, not the missing fine physical current bound.
-- PAC1--7: exact shift-closed Pareto kernel identities and a written chronology comparison. Its elementary weighted age telescope has fine entropy coefficient ONE. The full application remains separately auditable and is not a target proof.
-- RSP1--12: checked proper-class source-Palm crossing estimates, short-age rank variation and a quantitative receiving weak trace; ordinary graph substitution at post-source singular ranks remains unjustified.
-- QSR: actual finite-moment quantile/source initial-response identities and a graph-sensitive variance formula; an order-one graph increment must occur over vanishing rank motion under whole monokineticity. This is a compatibility constraint, not a contradiction.
-- SRS1--6: checked actual classical residual compression for sigma<1 and the sharp divergence threshold at sigma=1. The solutions are uniformly Lipschitz, so this only refutes an overextended auxiliary no-compression claim.
-- LTC/STC: checked scalar two-mark and three-mark density components, subsumed in part by MSM, with their proper coefficient and transport scopes retained.
+The current source index gives frozen versions and explicit audits. Since the first published milestone:
+- WCP: arbitrary-row scalar actual weighted crossings identify canonical physical Monge--Ampere curvature and quantile pressure, using universal BPT subquadratic gain and H^p martingale uniform integrability. Under a whole graph the pressure is carried by precise q=0. This does not give an unrestricted unweighted crossing count or BV rank variation.
+- BHS: the full pressure and quantile Stieltjes measure are mutually singular under a whole graph. The proof checks Alberti's primary-source rank-one theorem and gives direct harmonic-overlap/Minty estimates. Bare measure singularity is not normal-cone complementarity.
+- CPP: in finite global second-moment scalar scope, Det D2 H=-e, the conditional velocity second moment. For direct nonnegative H mollification, pi_delta q_delta tends as a positive measure to e-u^2. Its mass vanishes under a whole graph. This stronger compatibility still does not control pi_delta partial_t q_delta in the energy law.
+- FDC/QSL/SCL/FRC: actual finite-density crossing support, source quantile-slope response, and full source crossing clocks on the weighted ordinary AC part. Proper CIE/moment assumptions and good-age distinctions remain explicit; no receiving Borel trace follows automatically.
+- DEG/IMC: a positive double-envelope residual telescope pays intermediate fractional gradient energy without original-potential curvature; the intermediate pushforward has bounded density and a positive common part with its complement's law. Same physical base and true source row are retained. Common physical winner/position remains unproved.
+- RMM/SMC/DMC/BMC: residual-implied maximizer power/logarithmic modulus and sharp smooth calibrations. For every fixed sigma<2, bounded classical source and full residual can coexist with a singular limiting physical-maximizer receiver law. The original solutions are uniformly Lipschitz, so these do not refute the target.
+- QFD/QVC/QDC/LJB/CDC: checked common-potential quadratic spatial distortion, scalar density coordinates, exact Legendre jump/Jacobian identities and complementary Doob algebra. Their curvature, independence, same-state and tail premises remain explicit; no uncontrolled row derivative or spatial feedback is discarded.
+- NPC: checked nonlocal power/coefficient-mismatch coercivity and convex perspective potential. Separate mark-band potentials do not telescope.
+The first milestone's MSM, SMH, LSC, PAC, RSP and QSR results and all supporting audits remain preserved and indexed. In particular, the actual fine physical current is still unbounded by the required independent estimate and the exact entropy coefficient remains ONE.
 
 ## Exact open obligations
 
-1. Actual entropy route: the exact balance retains F/h with coefficient ONE. A signed integrated full-phase Student covariance-shear upper bound C_R/h at vanishing spatial blur remains unproved. Doob/physical differences, coarse bounds, Pareto translation and age integration do not independently provide it.
-2. Rank route: transfer an ordinary-time Borel graph identity to the actual receiving rank-motion measure, or supply a sufficient renormalization/entropy chain rule. Source-Palm endpoint displacement and quantile response do not themselves bound receiving concentration.
-3. Direct classical route: close the shared-solution initial/meeting-face geometry with the actual receiving residual. New independent-channel components do not permit arbitrary spatial/history feedback.
-4. A negative resolution still needs an admissible classical sequence for ONE fixed structural tuple defeating every Holder exponent. The high-contrast hitting law and static/auxiliary countercalibrations do not meet that contract.
+1. Rank route: derive a legal source-sensitive energy/renormalization or receiving-rank trace from the actual source identities and canonical product limit. The remaining direct-mollification term is pi_delta partial_t q_delta; zero product without a rate does not control it. Finite second moments and scalar scope are not silently removed.
+2. Actual entropy route: prove the signed integrated full-phase Student covariance-shear upper bound C_R/h at vanishing spatial blur, with actual chronological source, both boundaries and coefficient ONE retained. General small-mass logarithm sharpness is not yet an actual-source obstruction or closure.
+3. Direct classical route: use the paid intermediate-center fractional energy and common receiving-law component at a common original physical position. Different winner velocities and center-dependent Galilean bases remain material.
+4. A negative resolution requires an admissible classical sequence for ONE fixed (d,s,lambda,Lambda) defeating every Holder exponent. All present hitting laws and auxiliary singular calibrations fall short of that contract.
 
 ## Active execution and continuation
 
-LAST_MILESTONE_CLOCK: 2026-11-02T09:09:56Z, 32 minutes 50 seconds after observed start. The fixed deadline remains 2026-11-02T16:37:06Z. This is an ACTIVE checkpoint, not an execution boundary. Continue substantive research; do not reset or extend the clock.
+LAST_MILESTONE_CLOCK: 2026-11-02T10:13:53Z; 1 hours 36 minutes 47 seconds after observed start. Fixed deadline remains 2026-11-02T16:37:06Z. This is an ACTIVE checkpoint, not an execution boundary. Continue substantive research across resumptions.
 
-Root coordinates exact target fidelity, audits and publication. Workers signed_current, rank_source and direct_contact continue the corresponding mathematical obligations. Root alone edits README and checkpoint. New research is under research/2026-11-02-window/.
+Root alone edits this checkpoint, README and publication metadata. The three research workers continue current closure, rank/source energy, and common-contact geometry. All new mathematical notes are in research/2026-11-02-window/.
 
-NEXT_ACTION: test whether actual source structure improves the sharp general entropy-removal cost; independently reconstruct the quantile/source receiving interface and seek a paid receiving-rank distortion or chain rule; test the common-contact geometry against spatial feedback.
+NEXT_ACTION: test a source-sensitive temporal difference/energy argument using the canonical vanishing pressure product; investigate an actual-source improvement of the general heat-loss comparison; carry intermediate contact energy/overlap through the common physical-location interface.
 
-PUBLICATION_STATUS: the first material milestone is prepared from task-owned files. Publish using the current complete remote base tree and a non-force expected-head update; preserve all unmaterialized entries. The resulting commit and verified branch head will be recorded in the next checkpoint update. Initial remote head was e3d2e7ceba76a8ce17dcc7085ccbfe18f2f09332; no unrelated edits were found in the initially empty local workspace.
+PUBLICATION_STATUS: first milestone committed and pushed to main as cb9d07982c2fa16005bc735ba970c6e1e46a75b9 at observed verification time 09:13:26 UTC. Parent e3d2e7ceba76a8ce17dcc7085ccbfe18f2f09332; tree e9dad9a9cc21dabe2664ff925121268c3b996049. All 22 snapshot blobs and 3962 unrelated file blobs were verified. Non-force expected-head update succeeded. Subsequent local changes await the next milestone. Detailed receipt: research/2026-11-02-window/publication_milestone_1.json. The window remains ACTIVE.
+
+SECOND_MILESTONE: mathematical snapshot prepared for a complete-base-tree commit. Update the receipt and this status after the non-force expected-head publication succeeds. The fixed window remains ACTIVE.

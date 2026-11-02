@@ -1,3 +1,15 @@
+## 2026-11-02 active window — second material milestone
+
+The exact unrestricted target remains unresolved. Fixed newly authorized window: 08:37:06–16:37:06 UTC; do not reset it. First milestone is on main at cb9d07982c2fa16005bc735ba970c6e1e46a75b9.
+
+New checked scalar results: universal weighted-crossing pressure representation (WCP), full pressure–Stieltjes separation (BHS), and the stronger canonical pressure product identity (CPP). CPP identifies the direct-mollification product with conditional velocity variance in the finite-second-moment scope, so the full positive product vanishes under a whole graph. The source-sensitive energy derivative/receiving trace is still unpaid.
+
+Source clock and quantile slope results now treat the ordinary AC part with full bounded-jump crossing clocks. Direct contacts gain a double-envelope fractional gradient payment and an intermediate-law overlap, while smooth all-order calibrations prove the physical-maximizer laws themselves need not have a uniform absolute-continuity modulus. The exact common physical location and actual source chronology remain open. Quadratic common-potential geometry and nonlocal power/coefficient-mismatch calculations have their own audited proper scopes.
+
+See [current source index](research/2026-11-02-window/SOURCE_INDEX.md), [README](README.md), and [checkpoint](checkpoint.md). Historical material below is preserved verbatim.
+
+---
+
 # Current research index — 2 November 2026, new eight-hour window
 
 The exact unrestricted target remains unresolved. Active deadline: **2026-11-02 16:37:06 UTC**, fixed from the observed 08:37:06 UTC start. Read [README.md](README.md), [checkpoint.md](checkpoint.md), and the [new source index with frozen hashes](research/2026-11-02-window/SOURCE_INDEX.md) first.

@@ -1,0 +1,13 @@
+{
+  "window_start_utc": "2026-11-02T08:37:06Z",
+  "deadline_utc": "2026-11-02T16:37:06Z",
+  "verified_at_utc": "2026-11-02T09:13:26Z",
+  "parent": "e3d2e7ceba76a8ce17dcc7085ccbfe18f2f09332",
+  "commit": "cb9d07982c2fa16005bc735ba970c6e1e46a75b9",
+  "tree": "e9dad9a9cc21dabe2664ff925121268c3b996049",
+  "branch": "main",
+  "update": "non-force with expected parent",
+  "snapshot_files": 22,
+  "unchanged_unrelated_files_verified": 3962,
+  "exact_target_preserved": true
+}
