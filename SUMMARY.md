@@ -1,3 +1,27 @@
+# Research continuation strategy — 2 November 2026
+
+**Status: IDEA — recommended conjectural route; the unrestricted theorem remains unresolved.** This strategy update records the direction selected in the research discussion. It does not claim a new proof, a new audit verdict, or a new timed research window.
+
+## Recommended direction
+
+Develop a physical martingale comparison for kinetic mixing on the actual solution-selected two-anchor family. Seek a predictable representation of the signed coefficient-colour current, with a kinetic transport correction, explicit time faces and genuine exit terms. Use one permanent mixed binary label and the exact original profile martingale.
+
+**Next executable action:** derive the finite-proposal chronological response identity for the FMC/BCI current at a fixed positive observation horizon and a fixed receiving annulus. Retain the true future continuation after each proposal, then test the proposed compensation against BRE3's positive covariance and BCI3's exactly binary mixed prior. Require bounds independent of unresolved radial complexity; a nested observation square-function budget alone is insufficient.
+
+**Closing criterion:** a structural information loss or positive surviving time-position overlap for the actual failure family, followed by the existing oscillation and tail steps. Predictability, transport compensation, cutoff passage and endpoint/exit payments remain open obligations.
+
+## Strategy note
+
+FILE: research/2026-11-02-strategy/physical_martingale_mixing_strategy.md
+SOURCE_HASH: ba4842aea00cb222ed7b4b74a46170a82018209b
+SUMMARY: IDEA. Proposed physical martingale representation of the compensated coefficient-colour current for the sharp two-anchor family. Records the exact binary-current obstruction, conjectural decomposition, mixed observation tower, kinetic shear, finite-scale limit order and three failure tests. No theorem or audit status is upgraded.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: DSC/MRP; FMC/BCI; SAP/IPB; BRE3 and dyadic obstructions. Predictable representation, transport correction, actual-family applicability, uniform passage and boundary payments remain unproved.
+READ_NEXT: [Strategy note](research/2026-11-02-strategy/physical_martingale_mixing_strategy.md), sections 4, 7 and 8.
+
+---
+
+The dated records below are preserved research history. Their execution statuses and earlier NEXT_EXECUTABLE_ACTION entries describe their respective snapshots; the recommendation above records the present strategy discussion.
+
 # Completed eight-hour research window — exact target unresolved
 
 ## Completed research window — actual boundary
