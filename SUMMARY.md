@@ -1,3 +1,29 @@
+# Fifth active milestone — 2 November 2026
+
+The unrestricted authoritative target remains UNRESOLVED. The newly authorized eight-hour window is ACTIVE, with fixed observed start 08:37:06 UTC and deadline 16:37:06 UTC. This is a progress snapshot, not an execution boundary.
+
+## Complete checked extension: a common bounded adjoint weight
+
+IWS and BAW prove the Holder estimate under one additional fixed bounded positive velocity weight omega(v), independent of t,x, whose distributional adjoint defect L*omega is a bounded function with |L*omega|<=M omega. These hypotheses and the stable bounds are imposed on all velocity space. The constants may additionally depend on the weight bounds and M. Invariance is the case M=0. The full independent assembly is research/2026-11-02-window/root_bounded_adjoint_weight_audit.md.
+
+The proof pays the fractional form by two dyadic frequency orientations, constructs actual finite-rate approximants with a genuinely bounded defect by simultaneous endpoint convolution and a diagonal cutoff, identifies the original measurable-row martingale laws through occupation domination, and proves local adjoint energy, positivity, compactness and stopped overlap. It does not assume that ordinary jump cutoffs preserve a distributional invariant weight. The complete oscillation and exterior-tail iteration then apply.
+
+IWE gives an explicit d>=2 invariant family with arbitrary Borel spacetime amplitude for which EVERY bounded positive fixed or dynamic weight has infinite square-sector defect. Its dual first moment is essentially unbounded for sigma>=1. Thus the new theorem goes beyond the separately completed SWA square-sector class, rather than merely restating detailed balance. Root audits both chains; independent worker audits of IWS and IWE are also saved. None of these additional weight premises is inferred for arbitrary target kernels.
+
+## A simpler exact current criterion and a stronger actual source trace
+
+BCR's whole multiplicative source projects exactly to lambda times the old BASE law. Normalized old/recent populations obey an affine reaction; their common spatially observed entropy has one transport commutator and no velocity-observation or future-source error. Carrier escape forces h times that signed current to diverge after fixed-h observation removal. A uniform C/h upper bound would close the contradiction. The actual label has an additional momentum equation, but PHS shows that proportional Hessians and convex splitting alone do not imply uniqueness; the actual continuous-rate diffuse reset must still be used.
+
+SIE proves an incoming velocity trace averaged over the full mass interval traversed after a jump, for all rows and all orders in the explicit scalar bounded-jump whole-graph H6 scope. Subtracting a legitimate fixed-mass BV slice derivative removes the CIE and finite-variation assumptions from this interval conclusion. No endpoint receiving trace, compression bound, or quantitative rate follows. TNC's below-graph restriction and BCR's tagged-pressure/nonlinear-gradient pairing remain open.
+
+VWG's fully variable bounded-weight linear integrability gain and MCL's improved multiplicative log-age Doob/coarse comparison are now independently checked. Their dynamic-energy and fine-physical-young/observation-change obligations remain. Root_interval_base_and_sector_audit.md records the frozen versions and reconstructed arguments for SIE/BCR/SWA/NSW/VWG/MCL/PHS.
+
+## Continuation
+
+Continue the unrestricted investigation through the exact base-current criterion and source-sensitive threshold/entropy traces, or the first Gamma-contact stage. No admissible fixed-parameter classical counterexample has been found. The earlier fixed-reversible theorem, inherited proper-class statements and their scope corrections remain as recorded below. The exact target remains verbatim in checkpoint.md from launch_message.txt. All earlier summaries and supporting arguments follow unchanged.
+
+---
+
 # Fourth active milestone — 2 November 2026
 
 The unrestricted authoritative target is still UNRESOLVED. The new eight-hour window remains ACTIVE, with fixed observed start 08:37:06 UTC and deadline 16:37:06 UTC. This is a progress snapshot, not an execution boundary.

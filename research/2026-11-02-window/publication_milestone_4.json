@@ -1,0 +1,16 @@
+{
+  "milestone": 4,
+  "commit": "e11b83dbd7018c3c018b8794c1dca55890d30ce3",
+  "tree": "d1b587ceaf291fca3bc010dc44ae6ede81ebd4bc",
+  "parent": "ec4364ea5c90842f5cdba36709b58db10bf5ab68",
+  "verified_at": "2026-11-02 12:18:36 UTC",
+  "entries": 4109,
+  "changed": 31,
+  "snapshot": 118,
+  "preserved": 4049,
+  "expected_head_update": true,
+  "force": false,
+  "window_start": "2026-11-02T08:37:06Z",
+  "window_deadline": "2026-11-02T16:37:06Z",
+  "execution_state": "ACTIVE"
+}

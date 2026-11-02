@@ -1,6 +1,6 @@
 # Source index — new window of 2 November 2026
 
-Window: 08:37:06–16:37:06 UTC. Fourth material snapshot prepared at 2026-11-02T12:16:54Z; execution remains ACTIVE. Status labels mean written mathematical review, not formal verification. All paths are relative to this folder. Exact target: ../../launch_message.txt and ../../checkpoint.md. Earlier frozen versions remain in Git history and individual audit records. Newer live edits, if any, are not silently substituted for the hashes below.
+Window: 08:37:06–16:37:06 UTC. Fifth material snapshot prepared at 2026-11-02T12:48:04Z; execution remains ACTIVE. Status labels mean written mathematical review, not formal verification. All paths are relative to this folder. Exact target: ../../launch_message.txt and ../../checkpoint.md. Earlier frozen versions remain in Git history and individual audit records. Newer live edits, if any, are not silently substituted for the hashes below.
 
 ## current_actual_age_source_interaction.md
 
@@ -68,6 +68,12 @@ Window: 08:37:06–16:37:06 UTC. Fourth material snapshot prepared at 2026-11-02
 - Git blob: `b8f78a0b19f55d55110fb6ee862765dcaff023f7`
 - Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
 
+## current_base_source_renormalization_criterion.md
+
+- File: [current_base_source_renormalization_criterion.md](current_base_source_renormalization_criterion.md)
+- Git blob: `9adf2e6c7203309204d76607863798231a1ff216`
+- CHECKED actual multiplicative source projects to lambda times old base law. Exact centered spatial entropy balance reduces closure to a fixed-age signed base-current C/h upper bound. Actual tilted-law label, pressure covariance/inverse-gap interface, entropy faces and limit order are explicit. Upper bound remains open; root IBA audit.
+
 ## current_complementary_doob_center_identity.md
 
 - File: [current_complementary_doob_center_identity.md](current_complementary_doob_center_identity.md)
@@ -92,6 +98,18 @@ Window: 08:37:06–16:37:06 UTC. Fourth material snapshot prepared at 2026-11-02
 - Git blob: `ff1c6f1c0b2183a4f37258ae77214510db2e70c7`
 - CHECKED actual source-Palm concentration in x+a v, the invariant coordinate of tilted heat; exact correction has a Pareto-type age profile. Upper concentration is not conditional fiber interaction control.
 
+## current_invariant_infinite_sector_example.md
+
+- File: [current_invariant_infinite_sector_example.md](current_invariant_infinite_sector_example.md)
+- Git blob: `f45bd91101f826f2b5f1c43dab8a1ee10c118616`
+- CHECKED d>=2 invariant row with arbitrary Borel spacetime amplitude, exact cancellation at every radial cutoff, and infinite square-sector defect for EVERY bounded positive fixed/dynamic weight. Dual first moment essentially unbounded for sigma>=1. Covered by BAW, not a target counterexample; direct and root BAA audits.
+
+## current_invariant_weight_dyadic_form.md
+
+- File: [current_invariant_weight_dyadic_form.md](current_invariant_weight_dyadic_form.md)
+- Git blob: `a0d9b9fb6d8b16c3e723e1af2b45b839e0a61666`
+- CHECKED full Hs-to-Hminus-s form and exact energy from original row evenness plus one bounded distributional adjoint weight defect. Two dyadic orientations use a product of first differences; no truncated adjoint cancellation or receiver first-moment premise. Independent direct and root BAA audits.
+
 ## current_legendre_jacobian_balance.md
 
 - File: [current_legendre_jacobian_balance.md](current_legendre_jacobian_balance.md)
@@ -114,7 +132,7 @@ Window: 08:37:06–16:37:06 UTC. Fourth material snapshot prepared at 2026-11-02
 
 - File: [current_multiplicative_log_age_current.md](current_multiplicative_log_age_current.md)
 - Git blob: `618f7851edfb393d21af7fee77f0a1573d11531a`
-- NEW CANDIDATE multiplicative-flag log-age reduction: scalar mass addition pays the future-current correction by C[1+1/(H ell)], then TLH gives a Doob/coarse recursion. Fine physical young and observation-change debts remain. Independent audit pending.
+- CHECKED multiplicative-flag log-age reduction: exact scalar mass-addition identity pays the future-current correction by C[1+1/(H ell)], then TLH gives a signed Doob/coarse recursion. Fine physical young and observation-change debts remain. Root IBA audit.
 
 ## current_nonlocal_power_coercivity_probe.md
 
@@ -200,6 +218,18 @@ Window: 08:37:06–16:37:06 UTC. Fourth material snapshot prepared at 2026-11-02
 - Git blob: `fa990fa02088e0d88da3cf178061158fe941b851`
 - Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
 
+## direct_audit_invariant_infinite_sector_example.md
+
+- File: [direct_audit_invariant_infinite_sector_example.md](direct_audit_invariant_infinite_sector_example.md)
+- Git blob: `7694017cd1afba4bec29138e1c3ecac4cd60471e`
+- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+
+## direct_audit_invariant_weight_dyadic_form.md
+
+- File: [direct_audit_invariant_weight_dyadic_form.md](direct_audit_invariant_weight_dyadic_form.md)
+- Git blob: `b0117366ccf338c7b5d2b2bec7af85e78cbde42c`
+- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+
 ## direct_audit_legendre_jacobian_balance.md
 
 - File: [direct_audit_legendre_jacobian_balance.md](direct_audit_legendre_jacobian_balance.md)
@@ -248,6 +278,12 @@ Window: 08:37:06–16:37:06 UTC. Fourth material snapshot prepared at 2026-11-02
 - Git blob: `5a48bc764bb295ccd7d142b1dc37be22b57af444`
 - CHECKED complete constructive Holder proof for a(v)j(w), with actual exterior-tail compensation and nested intervals. Independent route within inherited XIH scope, not an enlargement of that scope.
 
+## direct_bounded_adjoint_weight_holder.md
+
+- File: [direct_bounded_adjoint_weight_holder.md](direct_bounded_adjoint_weight_holder.md)
+- Git blob: `3d65a69c0e60e64f82a202d337b833109f00f00a`
+- COMPLETE CHECKED proper-class Holder theorem for ONE fixed bounded positive omega(v) with bounded distributional L*omega, globally in velocity. Endpoint convolution plus a paid diagonal cutoff constructs actual original-row laws; IWS/RWS, adjoint commutator, two renormalizations and overlap close the theorem. Constants additionally depend on weight/defect bounds; root BAA audit.
+
 ## direct_critical_dini_maximizer_calibration.md
 
 - File: [direct_critical_dini_maximizer_calibration.md](direct_critical_dini_maximizer_calibration.md)
@@ -295,6 +331,12 @@ Window: 08:37:06–16:37:06 UTC. Fourth material snapshot prepared at 2026-11-02
 - File: [direct_negative_time_center_completion.md](direct_negative_time_center_completion.md)
 - Git blob: `5b8be13b716f2a5ef373f7ed3da3c5e0320ca0e2`
 - Self-checked direct center-completion identities: negative-time common-gradient coercivity and a precise uncancelled relative-gradient term for two complementary potentials. No individual viscosity contact is inferred from the joint supremum.
+
+## direct_no_bounded_sector_weight_calibration.md
+
+- File: [direct_no_bounded_sector_weight_calibration.md](direct_no_bounded_sector_weight_calibration.md)
+- Git blob: `6ceac0ea70a39cc7e29c201c2ac587d241d78b3d`
+- CHECKED near-constant increment-even row sin(v1/|w|) for which every bounded positive fixed/dynamic weight has infinite square-sector defect. Annular radial phase mean plus Lebesgue differentiation gives the proof. Method obstruction only; row is within inherited position-independent coverage. Root IBA audit.
 
 ## direct_paid_residual_singular_maximizer_calibration.md
 
@@ -350,6 +392,12 @@ Window: 08:37:06–16:37:06 UTC. Fourth material snapshot prepared at 2026-11-02
 - Git blob: `68fd77387ed29307006e02f992d927e3ed590d3e`
 - CHECKED constructive exact Holder estimate for A(t)B(v)j(w). Bounded predictable switch derivatives give joint Sobolev control, coverage gives a quadratic hitting lower bound, and common overlap pays ASH. Proper subclass of inherited XIH.
 
+## direct_square_sector_approximate_weight.md
+
+- File: [direct_square_sector_approximate_weight.md](direct_square_sector_approximate_weight.md)
+- Git blob: `4d7baa3dbd85f9a739723abbed9054d5f4502e1a`
+- COMPLETE CHECKED proper-class Holder theorem with a fixed bounded positive weight and finite quantitative square-sector defect. Edge logarithm pays adjoint distributional potential; original 2-to-infinity and adjoint 1-to-2 bounds suffice. Local velocity extension paid. Original general target lacks the sector bound; root IBA audit.
+
 ## direct_subcritical_residual_compression_sharpness.md
 
 - File: [direct_subcritical_residual_compression_sharpness.md](direct_subcritical_residual_compression_sharpness.md)
@@ -372,19 +420,7 @@ Window: 08:37:06–16:37:06 UTC. Fourth material snapshot prepared at 2026-11-02
 
 - File: [direct_variable_weight_averaging_gain.md](direct_variable_weight_averaging_gain.md)
 - Git blob: `4e7d581f6c81906dddca32342cf3fbfde8e8575f`
-- NEW CANDIDATE linear averaging gain for arbitrary bounded positive omega(t,x,v), using distribution interpolation rather than differentiating its denominator. Dynamic energy/renormalization remains conditional; independent audit pending.
-
-## initial_checkpoint.md
-
-- File: [initial_checkpoint.md](initial_checkpoint.md)
-- Git blob: `8b9e1b7419d2553b47b8dea7450916ea60e96dd7`
-- Exact archive of the checkpoint at initial main e3d2e7ceba76a8ce17dcc7085ccbfe18f2f09332. It belongs to an expired previous window and does not reset this window's deadline.
-
-## initial_readme.md
-
-- File: [initial_readme.md](initial_readme.md)
-- Git blob: `5a00215e3b83e93099a13dad56a4787f7bd27065`
-- Exact archive of the established overview at initial main. New overview corrects its omission of the inherited near-local exact-target corollary.
+- CHECKED linear Lp>2 gain for completely variable bounded positive weights, using numerator Sobolev gain, bounded denominator and approximation. Compactness additionally requires a transport derivative bound on the weights. Dynamic evolution/energy is not supplied; root IBA audit.
 
 ## publication_milestone_1.json
 
@@ -403,6 +439,12 @@ Window: 08:37:06–16:37:06 UTC. Fourth material snapshot prepared at 2026-11-02
 - File: [publication_milestone_3.json](publication_milestone_3.json)
 - Git blob: `f72950195449f36b84a47bca665cb3962114dceb`
 - Verified third publication receipt: ec4364ea5c90842f5cdba36709b58db10bf5ab68, all 37 changed and 4019 preserved blobs checked, 94 snapshot files. Receipt itself enters the subsequent publication.
+
+## publication_milestone_4.json
+
+- File: [publication_milestone_4.json](publication_milestone_4.json)
+- Git blob: `4301b2676042593508baa87735acb0a71df38263`
+- Verified fourth publication receipt: e11b83dbd7018c3c018b8794c1dca55890d30ce3, complete-base-tree preservation, expected-head update and remote recheck. Ongoing active-window work continues.
 
 ## rank_audit_log_age_lag_strip.md
 
@@ -482,11 +524,23 @@ Window: 08:37:06–16:37:06 UTC. Fourth material snapshot prepared at 2026-11-02
 - Git blob: `edf5e14170a5fa5d78ca7ba857409183757c7848`
 - CHECKED one actual endpoint equals ordinary graph velocity on absolutely continuous pressure. New compact C2 entropy tests have Lipschitz Minty lifts by globally bounded affine interpolants. Quadratic lift retains its H10 moment scope; singular pressure/other endpoint remain open.
 
+## rank_proportional_hessian_source_criterion.md
+
+- File: [rank_proportional_hessian_source_criterion.md](rank_proportional_hessian_source_criterion.md)
+- Git blob: `2a8d541bbedbaf3a7ddcefcc3519be47a3614ec8`
+- CHECKED actual BCR label has aligned momentum and proportional physical Hessian. A precise three-state deterministic Cantor split refutes uniqueness/sign propagation from common Hessian direction and convex splitting alone. Its atomic-time source is not admissible; actual diffuse-source distinction remains. Root IBA audit.
+
 ## rank_source_full_clock_on_ac_sources.md
 
 - File: [rank_source_full_clock_on_ac_sources.md](rank_source_full_clock_on_ac_sources.md)
 - Git blob: `9102eb5f335fec3902bff4c1e7aeabb2573d9b79`
 - CHECKED full source crossing-clock Lp bounds after a weighted spatial-density localization and actual bounded-jump tail removal. Exhausts the ordinary AC source part; strengthens quantile response to Lr there without paying a Borel receiving trace.
+
+## rank_source_interval_entropy_trace.md
+
+- File: [rank_source_interval_entropy_trace.md](rank_source_interval_entropy_trace.md)
+- Git blob: `62bed3f9016c99bb7e6039e192c28b6a04026380`
+- CHECKED all-row/all-order incoming compact-entropy trace over the actual traversed rank interval, in the scalar bounded-jump whole-graph H6 scope. Fixed-mass BV derivative subtraction removes any CIE or finite-variation premise. All-age conditional kernels, not an all-age receiving graph or endpoint compression; root IBA audit.
 
 ## rank_source_local_crossing_clock.md
 
@@ -548,6 +602,12 @@ Window: 08:37:06–16:37:06 UTC. Fourth material snapshot prepared at 2026-11-02
 - Git blob: `a243d5ddddb28f4e5e2bc91b3c3670e67ffbc331`
 - CHECKED independent root reconstruction of SAC/ASH at frozen blobs, including true stopping time, Borel duration map, same absolute receiving time, exterior tail, all scaling and original-ellipticity normalization.
 
+## root_bounded_adjoint_weight_audit.md
+
+- File: [root_bounded_adjoint_weight_audit.md](root_bounded_adjoint_weight_audit.md)
+- Git blob: `88b7ab710e5b1dface76768e4a096f1547700e3c`
+- COMPLETE root assembly and independent audit of IWS/BAW/IWE: fractional form, paid actual approximants, original-row identification, local adjoint energy, positivity, compactness, overlap and Holder iteration. Global velocity and bounded common weight premises retained; unrestricted target unresolved.
+
 ## root_canonical_product_and_receiver_audit.md
 
 - File: [root_canonical_product_and_receiver_audit.md](root_canonical_product_and_receiver_audit.md)
@@ -577,6 +637,12 @@ Window: 08:37:06–16:37:06 UTC. Fourth material snapshot prepared at 2026-11-02
 - File: [root_fixed_weight_reversible_evolution.md](root_fixed_weight_reversible_evolution.md)
 - Git blob: `b53c796078ddda14d06cb702739a65e017425308`
 - CHECKED actual fixed-weight reversible evolution: finite-jump weighted contractions, full-energy passage, tx-mollification and weak-trace duality uniqueness, original measurable-row law, kernel smoothing, stopped-law interface and periodic-orbit local extension.
+
+## root_interval_base_and_sector_audit.md
+
+- File: [root_interval_base_and_sector_audit.md](root_interval_base_and_sector_audit.md)
+- Git blob: `cc523edd1565180dc22bda75656070ec86485e35`
+- CHECKED independent root reconstruction of SIE/BCR/SWA/NSW/VWG/MCL/PHS at frozen versions, preserving trace, moment, weight and observation scopes and the exact unproved current.
 
 ## root_multidimensional_switching_minorization.md
 
