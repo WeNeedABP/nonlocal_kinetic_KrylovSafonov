@@ -1,0 +1,12 @@
+{
+  "provenance": "Recovered from the prior final verification tool result in this conversation; commit and tree independently checked again during this recovery.",
+  "verified_at": "2026-11-02T02:47:49.860Z",
+  "commit": "83d314a129743970505c21e1cce96b93c5e002a5",
+  "tree": "dbdd9be5bd6d5addd714f1955a25d300916b93c5",
+  "changed": 40,
+  "frozen_files": 485,
+  "tree_entries": 3977,
+  "unrelated_blobs_preserved": 3912,
+  "changed_after_freeze": [],
+  "new_after_freeze": []
+}

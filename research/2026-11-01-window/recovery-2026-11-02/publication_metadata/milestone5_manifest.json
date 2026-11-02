@@ -1,0 +1,1097 @@
+[
+  {
+    "path": "README.md",
+    "sha": "53a5a76415ca9fee82ded3b03b72cc274a3152c6",
+    "bytes": 7817
+  },
+  {
+    "path": "checkpoint.md",
+    "sha": "592c23c8833b7d9ac6cffc8e6bd7247f87735c39",
+    "bytes": 16771
+  },
+  {
+    "path": "SUMMARY.md",
+    "sha": "55f68748eccbda2cdd3bdc2b39988043c8ad4ccc",
+    "bytes": 277156
+  },
+  {
+    "path": "research/2026-11-01-window/SOURCE_INDEX.md",
+    "sha": "4cac137ee12c0280625eff24f71c034870ea3592",
+    "bytes": 243615
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_actual_pair_crossing_trace.md",
+    "sha": "7dcc486c1e70c58f82f36a3bdf2daae3c52e6c39",
+    "bytes": 8210
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_audit_fourier_information_calibration.md",
+    "sha": "28cf3bb0efb31412a9931802a75590d12ff91514",
+    "bytes": 3859
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_audit_joint_focal_terminal_graph.md",
+    "sha": "c64ec91f73ad9998954daaf1db85251d09a5ef83",
+    "bytes": 7051
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_audit_pair_time_frostman.md",
+    "sha": "7840ae97c1001d8c35a7747c19f2989d892a99d3",
+    "bytes": 2823
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_audit_pointwise_information_separation.md",
+    "sha": "268bf8acf95a10fd306e7be13bc3c8b08f33fedc",
+    "bytes": 5197
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_audit_static_whole_graph.md",
+    "sha": "380a94590f6539af5bd68ef32b8c7d3c6c9036a4",
+    "bytes": 7251
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_audit_thin_boundary_criterion.md",
+    "sha": "8cb807bf3ff30a26cc9664deb98bb91bdd424783",
+    "bytes": 3528
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_common_graph_static_gate_test.md",
+    "sha": "2cac9b10822cb82061b00c9676932f82df8de00e",
+    "bytes": 11264
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_crossing_receiver_domination.md",
+    "sha": "348aae6fe7a4a1aa9540e4e8bdacdd89c4e88ed2",
+    "bytes": 5517
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_dynamic_roughness.md",
+    "sha": "a65d3428db8f15d79d22bf1f7a71acc778d20b2e",
+    "bytes": 10828
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_entropy_bridge_probe.md",
+    "sha": "499be8596e5269b74fd401fff1491c6bfb058f11",
+    "bytes": 8032
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_focal_schedule_obstruction.md",
+    "sha": "7055a7e41b379c36969ee5e704b8aace54ca36fa",
+    "bytes": 3673
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_free_crossing_source_singularity.md",
+    "sha": "338b3a8185c85e12d87bade876a0c2b6e8f22cb9",
+    "bytes": 5238
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_opposite_palm_secants.md",
+    "sha": "690275c9c386caf9c37e0658edb5bec6483d9307",
+    "bytes": 10830
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_pair_trace_critical_power.md",
+    "sha": "cdbcd4881298f109696a9eb5c22033c47f103713",
+    "bytes": 6886
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_pair_trace_entropy_gate.md",
+    "sha": "bdde885f74388a0b007a8d53b347908e62bcebd9",
+    "bytes": 6700
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_regulated_spatial_partial_carrier.md",
+    "sha": "f7387a79a9d067257542812a1a72a089f3fd444a",
+    "bytes": 6819
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_separate_factor_graph_exclusion.md",
+    "sha": "e256cebd8735fc8ccd747c313560ab8e5ce80c09",
+    "bytes": 9834
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_spatial_cluster_graph_exclusion.md",
+    "sha": "59ccf8a9d6ea57f176994f8a14c45304e714f1be",
+    "bytes": 10042
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_temporal_graph_cluster_exclusion.md",
+    "sha": "6f9278dea57cbd3b064eac8e4dcd23f7f7c25d33",
+    "bytes": 15415
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_terminal_graph_full_dimension.md",
+    "sha": "4cb15b42015fe3d044a8f8912c74373122ad27d4",
+    "bytes": 4483
+  },
+  {
+    "path": "research/2026-11-01-window/carrier_packing_two_gaussian_hidden_innovation.md",
+    "sha": "3cdccb87071b0249e698fd0e8bfe9e56ac13dc46",
+    "bytes": 18328
+  },
+  {
+    "path": "research/2026-11-01-window/direct_actual_pair_crossing_audit.md",
+    "sha": "2161646c0ef2bad297763d2a42f350ed2aaae68e",
+    "bytes": 2604
+  },
+  {
+    "path": "research/2026-11-01-window/direct_carrier_occupation_clock.md",
+    "sha": "2c715b668e0abf08ef4c7c0d30a0ceaf0dd04465",
+    "bytes": 9940
+  },
+  {
+    "path": "research/2026-11-01-window/direct_carrier_occupation_clock_audit.md",
+    "sha": "c3f437a2ba16c1d482a8bf49b6fb1cc914ab1c3d",
+    "bytes": 12016
+  },
+  {
+    "path": "research/2026-11-01-window/direct_carrier_packing_audit.md",
+    "sha": "afff4e88aac9210563df35342f3c441f3ccb118c",
+    "bytes": 4563
+  },
+  {
+    "path": "research/2026-11-01-window/direct_common_gaussian_branch.md",
+    "sha": "80fab081b5b381c45b4f965b603d7c10566df99d",
+    "bytes": 3778
+  },
+  {
+    "path": "research/2026-11-01-window/direct_common_graph_static_gate_audit.md",
+    "sha": "8b80486ea1ac42b6002a884ae2e640401b4e176d",
+    "bytes": 3261
+  },
+  {
+    "path": "research/2026-11-01-window/direct_critical_pair_trace_audit.md",
+    "sha": "fbc79e01a27c9c20637eea1399f659c99a6af082",
+    "bytes": 3051
+  },
+  {
+    "path": "research/2026-11-01-window/direct_directional_gaussian_clock_audit.md",
+    "sha": "321197c4dc39e4eb71d45f9979b4ce7cfeda4795",
+    "bytes": 4288
+  },
+  {
+    "path": "research/2026-11-01-window/direct_directional_loss_countertest_audit.md",
+    "sha": "5bdaa0135f1699eceb8cc2156848430d1bb6a287",
+    "bytes": 1748
+  },
+  {
+    "path": "research/2026-11-01-window/direct_fixed_order_packet_audit.md",
+    "sha": "19b3104f275b3871ad68ea8d64af4577756c7294",
+    "bytes": 3630
+  },
+  {
+    "path": "research/2026-11-01-window/direct_free_crossing_source_audit.md",
+    "sha": "916dc37976a5155c7d803c6c3f4d7380d1ac4c35",
+    "bytes": 2301
+  },
+  {
+    "path": "research/2026-11-01-window/direct_future_gram_directional_sharpness.md",
+    "sha": "9aa82225a99f33bb9f6cbbabb77337f95b85a08f",
+    "bytes": 8191
+  },
+  {
+    "path": "research/2026-11-01-window/direct_future_gram_entropy_bound.md",
+    "sha": "d0a79fe8ef2701c00ab61f0ae31f7761266d2e03",
+    "bytes": 17777
+  },
+  {
+    "path": "research/2026-11-01-window/direct_hsr_cluster_limits.md",
+    "sha": "e18881c1ce30a6be61ba00cb3f184883e4ab32e0",
+    "bytes": 6633
+  },
+  {
+    "path": "research/2026-11-01-window/direct_hsr_continuum_probe.json",
+    "sha": "86bc8fcc1b7f43b57c34bda885b92b87fd394caa",
+    "bytes": 38205
+  },
+  {
+    "path": "research/2026-11-01-window/direct_hsr_continuum_probe.py",
+    "sha": "1b4d9c6f763c838ca0f02ef1a5b6517dcc35879d",
+    "bytes": 3848
+  },
+  {
+    "path": "research/2026-11-01-window/direct_hsr_continuum_probe_48_360.json",
+    "sha": "2125cb3e3775be4696ff2b7ef366b75eda5f192d",
+    "bytes": 38209
+  },
+  {
+    "path": "research/2026-11-01-window/direct_hsr_twoatom_asymptotics.md",
+    "sha": "b391a6b94b8716b323a4167d94f9531c2f39b330",
+    "bytes": 10948
+  },
+  {
+    "path": "research/2026-11-01-window/direct_one_dimensional_heat_gain_audit.md",
+    "sha": "60b3f7b49b1004305018f2bb8f4e20f8f0242208",
+    "bytes": 6344
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_analytic_counterexample.md",
+    "sha": "22903f52d29f88055d2de98609ef12ec993e4d99",
+    "bytes": 9335
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_analytic_counterexample_audit.md",
+    "sha": "b6f326b52014e9b86f98055768196323cf719a3c",
+    "bytes": 2095
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_frequency_tube_exit_audit.md",
+    "sha": "6c9331ef2f7d1baaa309b450ff71e718bf5f9350",
+    "bytes": 3487
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_frequency_tube_exit_test.md",
+    "sha": "4e383115f2f41c35b29b944b84c4128899db10a9",
+    "bytes": 4108
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_full_series_sobolev_loss.md",
+    "sha": "639c8f29d864ff83249e933ca01d156bc011929e",
+    "bytes": 7016
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_full_series_sobolev_loss_audit.md",
+    "sha": "083dc75e8807e09eb8a32ee951f2bd53ddf3d72b",
+    "bytes": 5941
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_ladder_audit_probe.json",
+    "sha": "5e06dfa4e6071ead00e13bf7575bd2512c9d67cb",
+    "bytes": 2149
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_ladder_chronology.md",
+    "sha": "a69675633d5c05830f9ef088f58835096a6ed77f",
+    "bytes": 9989
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_ladder_resolvent_audit.md",
+    "sha": "3294fc128880f25aab58c73ac6afd2da0b339d13",
+    "bytes": 8477
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_ladder_resolvent_calibration.md",
+    "sha": "ec181d177c74c59c4662ad6477baa0d4242b3389",
+    "bytes": 6128
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_ladder_resolvent_fullbands.json",
+    "sha": "287ea2468f142f9f52787f3c2b9202e2407aa75b",
+    "bytes": 12251
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_ladder_resolvent_nearcritical.json",
+    "sha": "6eaf5f4d4a2c6a6adf3a3ff80bbf2ff0810cb966",
+    "bytes": 2177
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_ladder_resolvent_probe.json",
+    "sha": "b1aa7f86e35423f0814cfb421837c6082e0551e3",
+    "bytes": 12265
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_ladder_resolvent_probe.py",
+    "sha": "674f87542f2416859d433140939abb2f343c38eb",
+    "bytes": 4615
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_loop_resolvent.md",
+    "sha": "d9cedd3be5f20daa7f1dcda3c82ea3b9b53fa755",
+    "bytes": 14739
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_loop_resolvent_audit.md",
+    "sha": "34b8dab80a12c43273691d4c2c0685a3f059d3f7",
+    "bytes": 2981
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_order_growth.md",
+    "sha": "fd4c0115f7f4095a8166e1e815ed2c2f9274f5f2",
+    "bytes": 3441
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_positive_majorant.md",
+    "sha": "c53b420e302280bdd6d4cf2cfdd70d0e8da5deda",
+    "bytes": 7807
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_row_continuity.md",
+    "sha": "c2f8cc941960b3d0c9846c2f1ea90c489419c3e4",
+    "bytes": 11770
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_row_continuity_audit.md",
+    "sha": "1bef0b7a5c8a60e26ae808cfecfe5da4a3ebdff1",
+    "bytes": 2415
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_single_focal_occupation.md",
+    "sha": "6705132e55f1e68d9babb958f7ca9c92d31987f6",
+    "bytes": 9276
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_single_focal_occupation_audit.md",
+    "sha": "72f8b3a9363d4058f39ce02d9b435792ed6b06c5",
+    "bytes": 10634
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_spatial_reset_audit.md",
+    "sha": "c18e378046ace398ccb794a96e59f7892f32ef1c",
+    "bytes": 3434
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_spatial_reset_gain.md",
+    "sha": "ef4b3c0ca75a82d7b9e6fe7db56caae5865b1853",
+    "bytes": 14427
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_two_focal_compiler.md",
+    "sha": "5d551fd5d638db09a8ce5379c3e6b9a495229cf4",
+    "bytes": 11839
+  },
+  {
+    "path": "research/2026-11-01-window/direct_packet_two_focal_compiler_audit.md",
+    "sha": "5f227d540d43b857bfdb76dd2716eedb7e55ed2f",
+    "bytes": 3175
+  },
+  {
+    "path": "research/2026-11-01-window/direct_pair_crossing_conditional_moments.md",
+    "sha": "2e1efe1673ba70987717e10ee58fbc6ff34148eb",
+    "bytes": 7993
+  },
+  {
+    "path": "research/2026-11-01-window/direct_pair_crossing_conditional_restart.md",
+    "sha": "843f01617cecc86f7a7db7779ae74fbf066dde32",
+    "bytes": 8655
+  },
+  {
+    "path": "research/2026-11-01-window/direct_pair_crossing_source_domination.md",
+    "sha": "c0e80ff6308f422c25c74796dd8b78a1ee8c8253",
+    "bytes": 8356
+  },
+  {
+    "path": "research/2026-11-01-window/direct_pair_crossing_time_frostman.md",
+    "sha": "1e3b5282850cf65851d96ae2fa94847ead2c6984",
+    "bytes": 6942
+  },
+  {
+    "path": "research/2026-11-01-window/direct_pair_crossing_time_frostman_audit.md",
+    "sha": "424154e08788bce5b00ce6f7f24fe10fbe06452a",
+    "bytes": 10497
+  },
+  {
+    "path": "research/2026-11-01-window/direct_palm_carrier_return.md",
+    "sha": "da1e9915be666aedbea3053933f3f0b5339200d4",
+    "bytes": 9579
+  },
+  {
+    "path": "research/2026-11-01-window/direct_palm_carrier_return_audit.md",
+    "sha": "d40d2e23615bfdede8a3a26e8c2af5cf7ea941d1",
+    "bytes": 14514
+  },
+  {
+    "path": "research/2026-11-01-window/direct_physical_cohort_heat_primitive.md",
+    "sha": "aac5773054540c07f5f0fb1a5c5861a3bf157cbf",
+    "bytes": 7081
+  },
+  {
+    "path": "research/2026-11-01-window/direct_regulated_partial_carrier_audit.md",
+    "sha": "d98ae24671715126d43188dc055fd586be2a4b5d",
+    "bytes": 3478
+  },
+  {
+    "path": "research/2026-11-01-window/direct_second_packet_fixed_order_extension.md",
+    "sha": "91896be0c749036ad8beee2702b76b15dd448970",
+    "bytes": 10216
+  },
+  {
+    "path": "research/2026-11-01-window/direct_second_packet_geometric_kernel.md",
+    "sha": "309c46384fafc92b311f667b8387c79782d27009",
+    "bytes": 10417
+  },
+  {
+    "path": "research/2026-11-01-window/direct_second_packet_occupation.md",
+    "sha": "a8f7f0db28dbc23c224318b1baef013b0fd93f3d",
+    "bytes": 9135
+  },
+  {
+    "path": "research/2026-11-01-window/direct_second_packet_sharpness_audit.md",
+    "sha": "470c974e8d9714ed357fa8e3f9b0135bfd43a4f7",
+    "bytes": 8846
+  },
+  {
+    "path": "research/2026-11-01-window/direct_spatial_cluster_graph_audit.md",
+    "sha": "65fe35f8e75a110298022c2f4e420898814578a3",
+    "bytes": 5660
+  },
+  {
+    "path": "research/2026-11-01-window/direct_thin_boundary_carrier_exclusion.md",
+    "sha": "e15f51100dde1bf77ac0009ab49bb3c2080d498b",
+    "bytes": 8064
+  },
+  {
+    "path": "research/2026-11-01-window/direct_thin_boundary_carrier_exclusion_audit.md",
+    "sha": "31b41c1f8837555d77e8b9dfb00a359bf1bcddc9",
+    "bytes": 7627
+  },
+  {
+    "path": "research/2026-11-01-window/execution_window.md",
+    "sha": "2d457e47f18e1257aee7495b28662f7ca9ea8d8b",
+    "bytes": 254
+  },
+  {
+    "path": "research/2026-11-01-window/heat_bregman_probe.json",
+    "sha": "66393de4769da08f43d9e15adf3fe271ad82ac6f",
+    "bytes": 3535
+  },
+  {
+    "path": "research/2026-11-01-window/heat_bregman_probe.py",
+    "sha": "34a3c038a6eee7b5ae0b2750cfa2101c9f7ee7f3",
+    "bytes": 2243
+  },
+  {
+    "path": "research/2026-11-01-window/initial_checkpoint.md",
+    "sha": "4be5b02ea658147dd4a18daca357413b9f7eeaee",
+    "bytes": 60887
+  },
+  {
+    "path": "research/2026-11-01-window/initial_readme.md",
+    "sha": "3b18d7233e0ed5c95bee20f1dcc49fcfbd82cd8c",
+    "bytes": 7044
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_clock_conditional_power_concentration.md",
+    "sha": "02a568f49db741bb2f562391accbba6432551f05",
+    "bytes": 8846
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_common_field_pointwise_information_separation.md",
+    "sha": "0c78d71ddbe659a3816aba7415184088446fd7b1",
+    "bytes": 7607
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_conditional_spatial_antiatoms.md",
+    "sha": "019c6298a965d9007f428fdf7fa71c07c0f22834",
+    "bytes": 6960
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_coverage_audit.md",
+    "sha": "e8ca4984e21685b1e43f64f50cfa142acdcfeb2d",
+    "bytes": 10470
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_critical_velocity_entropy_trace.md",
+    "sha": "13bc706e827e7d8beb5b1145b012e5d3974fbb93",
+    "bytes": 4367
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_directional_clock_audit.md",
+    "sha": "ec623f6560244389ac0eac5ddbc5966513c70a55",
+    "bytes": 2963
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_finite_cohort_observation_commutator.md",
+    "sha": "d00d708f71f0132ecc554d8b4467cb135ac97f53",
+    "bytes": 7784
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_finite_width_labeled_fourier.md",
+    "sha": "495a6db0d695e8a96f2166f021e460da33f70b0b",
+    "bytes": 5645
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_focal_positive_time_obstruction.md",
+    "sha": "1e9e22b99f127a91d0db32593aec809dde428b6f",
+    "bytes": 6080
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_frostman_resolvent_trace.md",
+    "sha": "1ca52bf90aff1d1009b39d9b2c7cfd4bdabb570a",
+    "bytes": 5782
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_full_clock_fourier_averaging.md",
+    "sha": "7f83ef4b72921b77fed8494aedf8e79341a6345b",
+    "bytes": 6100
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_future_gram_remainder_heat.md",
+    "sha": "a3660f52049d2e950caf051a2d15591ac9a24b80",
+    "bytes": 9618
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_future_label_remainder_gap.md",
+    "sha": "7b021a5c3d7a124b5656f04b5bb4896d1dc61d99",
+    "bytes": 4936
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_gaussian_fisher_audit.md",
+    "sha": "1726b0a10638520b734d1dfca56bb7cbc732a738",
+    "bytes": 2458
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_moving_clock_heat_interface.md",
+    "sha": "1749150bc544fc45ffa9095da8935932799af226",
+    "bytes": 11860
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_moving_source_fourier_cohorts.md",
+    "sha": "8e394eb7fe0bf3e0c766ba466f5e2471cfaf3719",
+    "bytes": 8709
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_quantitative_retained_coverage.md",
+    "sha": "ebb0f4a1d432669b1c32392c88f3b3b99c493b3d",
+    "bytes": 11412
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_retained_clock_balance_interface.md",
+    "sha": "fe8e0d6ebacc01a71aa92f1e725e90dfdbb5deda",
+    "bytes": 10414
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_retained_subclock_source_gauge.md",
+    "sha": "b57aec92015ff39c5b32c16dfc770c3d9e766d0d",
+    "bytes": 13589
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_singular_receiver_gauges.md",
+    "sha": "b935b8334962facaac641b0f920ace1e253bc777",
+    "bytes": 12379
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_stable_singular_terminal_construction.md",
+    "sha": "2f8cbf2760559d6748103b552b29e356fe60413d",
+    "bytes": 13957
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_temporal_resolvent_audit.md",
+    "sha": "bcccd4800430455174f82045c1670d46cabd4fa7",
+    "bytes": 4503
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_terminal_full_dimension_audit.md",
+    "sha": "4faf30c64bd6c40ce90261c472fbcba6c1fcfd1f",
+    "bytes": 2667
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_tgi_upper_only_coding_diagnostic.md",
+    "sha": "629066e69c23d5efa3df3794980781c0a2b59434",
+    "bytes": 7103
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_two_channel_entropy_preservation.md",
+    "sha": "e70293c8435b99066e589b02b8da2db31d49e673",
+    "bytes": 8918
+  },
+  {
+    "path": "research/2026-11-01-window/lower_activity_two_time_heat_balance.md",
+    "sha": "2f73bbdf5a58470e8cc710232b88971c95a6bd2d",
+    "bytes": 10298
+  },
+  {
+    "path": "research/2026-11-01-window/milestone2_push_receipt.json",
+    "sha": "27546ba41cf223fa8e935d0e23e18f50a9ebba44",
+    "bytes": 437
+  },
+  {
+    "path": "research/2026-11-01-window/milestone3_push_receipt.json",
+    "sha": "56bd6d36b6f1a08a0ce3bb9e92b0a38b872de81e",
+    "bytes": 454
+  },
+  {
+    "path": "research/2026-11-01-window/milestone4_push_receipt.json",
+    "sha": "1ab217c0992fd83cf2e32a82ff3282e962fed2b6",
+    "bytes": 454
+  },
+  {
+    "path": "research/2026-11-01-window/root_autonomous_borel_whole_graph.md",
+    "sha": "b1ec2858cbc4cad3eaeb2569c03f29070c96e58e",
+    "bytes": 7732
+  },
+  {
+    "path": "research/2026-11-01-window/root_clock_conditional_power_audit.md",
+    "sha": "c2b6d269c59b82c04fc1dbbd9ec6c50c82a68652",
+    "bytes": 3830
+  },
+  {
+    "path": "research/2026-11-01-window/root_common_field_terminal_velocity_graph.md",
+    "sha": "6c8bbaf18a621a38187ca2b426df55a379f8bd91",
+    "bytes": 15203
+  },
+  {
+    "path": "research/2026-11-01-window/root_conditional_spatial_antiatoms_audit.md",
+    "sha": "c321e76643309de6805166adf6cd517d34bb737d",
+    "bytes": 3400
+  },
+  {
+    "path": "research/2026-11-01-window/root_directional_gaussian_clock.md",
+    "sha": "cea4259591a9bd749e1465d7bcd0d142b16dc053",
+    "bytes": 5567
+  },
+  {
+    "path": "research/2026-11-01-window/root_directional_loss_countertest.md",
+    "sha": "bef0667990406453aa8d8425a6030de6109b3140",
+    "bytes": 4860
+  },
+  {
+    "path": "research/2026-11-01-window/root_gaussian_relative_fisher.md",
+    "sha": "6d6c95090cd7f337b8019e4211a3d5590203975f",
+    "bytes": 4630
+  },
+  {
+    "path": "research/2026-11-01-window/root_log_receiver_sharpness.md",
+    "sha": "2207ba54a41ea9a9221cdc957d4f6da186b13566",
+    "bytes": 8946
+  },
+  {
+    "path": "research/2026-11-01-window/root_pathwise_resolvent_oscillation.md",
+    "sha": "06907a8bb2fccada9904e61ffdec97636470e67a",
+    "bytes": 6620
+  },
+  {
+    "path": "research/2026-11-01-window/root_retained_subclock_source_audit.md",
+    "sha": "4ae6305cce6119b0afd5218caad587b121807c88",
+    "bytes": 5236
+  },
+  {
+    "path": "research/2026-11-01-window/root_second_packet_audit.md",
+    "sha": "b0dc078f5da3e0c35ca42cc7083aa3af490cc772",
+    "bytes": 3164
+  },
+  {
+    "path": "research/2026-11-01-window/root_shot_noise_sharpness.md",
+    "sha": "8e4df00dfa5ba425262c28a491b1a8a52b7d4122",
+    "bytes": 7063
+  },
+  {
+    "path": "research/2026-11-01-window/root_shot_noise_sharpness_audit.md",
+    "sha": "7229c7fc323d1cab6a2a3559db5ba6a9324b80ef",
+    "bytes": 7002
+  },
+  {
+    "path": "research/2026-11-01-window/root_singular_receiver_audit.md",
+    "sha": "dfee362053ad68fb17d9003db4af144118217985",
+    "bytes": 4642
+  },
+  {
+    "path": "research/2026-11-01-window/root_temporal_resolvent_fourier_averaging.md",
+    "sha": "f8ff3ef9ad218c8ff2d7fa97e1bc8eaef03d4bf8",
+    "bytes": 10577
+  },
+  {
+    "path": "research/2026-11-01-window/root_two_channel_audit.md",
+    "sha": "8f7f29c89f69c56dc2a6f7d7c133b8487ed060f3",
+    "bytes": 2903
+  },
+  {
+    "path": "research/2026-11-01-window/root_two_gaussian_innovation_audit.md",
+    "sha": "e79ad89b28a7f6da4c42a4bd04e321dcbf2d3dde",
+    "bytes": 4179
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_actual_offdiagonal_entropy.md",
+    "sha": "544a827c5d549a88845c06e8415c058d9a826fd4",
+    "bytes": 8270
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_actual_offdiagonal_entropy_audit.md",
+    "sha": "c4090ba5e0fefbb1e70e0ee58841bc5e69dade03",
+    "bytes": 6905
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_actual_palm_gate.md",
+    "sha": "0e8ec7da652f85a20263b92bde52a9eb795c7d5a",
+    "bytes": 5953
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_actual_palm_gate_audit.md",
+    "sha": "109fab0fc01cfc1b0fc019ae056700fc323c925b",
+    "bytes": 5356
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_common_singular_terminal_kernel.md",
+    "sha": "c728c80f9703dc81d8cc67c0ff11a2c7fb067103",
+    "bytes": 4755
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_common_singular_terminal_kernel_audit.md",
+    "sha": "fe4b7d0f1ebadeb29d6e616aea4a371fda3aa97d",
+    "bytes": 3370
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_common_terminal_graph_kernel.md",
+    "sha": "0e3c2ea75ec1add5de60f6571ff13f542a50264f",
+    "bytes": 6242
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_common_terminal_graph_kernel_audit.md",
+    "sha": "1e1bf7f04cde5c4ae3f2dfbc367d400d7581bb8d",
+    "bytes": 3628
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_directional_inverse_gram.md",
+    "sha": "9e9921acd7c79a8a26398ac00acfabdee5810aae",
+    "bytes": 5678
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_directional_inverse_gram_audit.md",
+    "sha": "b2a89fc1e6e237f94476b6c28bfb69e6504c70d9",
+    "bytes": 2112
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_disjoint_velocity_excursions.md",
+    "sha": "4b5fc46f7423c922adbadfe35f052b69cc9f6129",
+    "bytes": 7233
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_disjoint_velocity_excursions_audit.md",
+    "sha": "e1140d1b9785ed18ddda30f2ed8d32c287890dc4",
+    "bytes": 3352
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_exponential_observation_flux.md",
+    "sha": "7cf1438d6da2fe6659a879af4bfc4f0c66ff0c49",
+    "bytes": 10895
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_exponential_observation_flux_audit.md",
+    "sha": "58b84069a7a6e06155282bee6a7ea9ada85c7da4",
+    "bytes": 4316
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_flat_prior_bregman_ratio.md",
+    "sha": "fbea4c0b47b72de150a9edadb52b9df0ee491c86",
+    "bytes": 7639
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_flat_prior_bregman_ratio_audit.md",
+    "sha": "254fd168931aeb145ab4e7224777e84f3d29a1af",
+    "bytes": 4204
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_focal_positive_time_audit.md",
+    "sha": "5035b610ab2dc477cbdf3a7aaec08fbfce7d533b",
+    "bytes": 3953
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_fourier_information_countercalibration.md",
+    "sha": "267b6d913fe3fbc2b4139e928e01396557db5146",
+    "bytes": 14562
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_fractional_hypersurface_excursions.md",
+    "sha": "0fe43ea2d105002f41de317e55b7891e3e018b81",
+    "bytes": 6753
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_fractional_hypersurface_excursions_audit.md",
+    "sha": "a56c261efafe6fcf4a02042c82bfa65131e72208",
+    "bytes": 2214
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_full_clock_moving_cohort_audit.md",
+    "sha": "2bc794d83b177c2af9251665d799359544c53bb2",
+    "bytes": 6832
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_future_source_heat_perturbation.md",
+    "sha": "2ac045472cd5b18058792bf094cd02535abf3ec5",
+    "bytes": 6646
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_future_source_heat_perturbation_audit.md",
+    "sha": "4d33353fe3c35810453edcfc77f29850f03562b6",
+    "bytes": 2380
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_gaussian_heat_cancellation.md",
+    "sha": "b17e9b30cd627b1114dcd0794d80488636431143",
+    "bytes": 6447
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_gaussian_heat_cancellation_audit.md",
+    "sha": "3dd9e6f476521983eedc3a11e02f8659f009b9e9",
+    "bytes": 4703
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_heat_scale_reduction.md",
+    "sha": "11cb7a656dc920710ae3e019ba42676cf440bff8",
+    "bytes": 7885
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_history_covariance.md",
+    "sha": "6bddc1ec92efc82eb75ed7614a7cd65f95179786",
+    "bytes": 7344
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_history_covariance_audit.md",
+    "sha": "3eeb25844220b86de2e78d4aafee0f0efb632a2a",
+    "bytes": 6270
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_information_source_persistence.md",
+    "sha": "d90b2ea5126b32079500b3a6aa5401e73f023336",
+    "bytes": 7458
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_information_source_persistence_audit.md",
+    "sha": "4abc15847724a830ee205785811556f9a3adc47f",
+    "bytes": 3036
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_initial_time_entropy.md",
+    "sha": "ee212da0c4fd41aa4604545999ffec2e56de8f4b",
+    "bytes": 6290
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_initial_time_entropy_audit.md",
+    "sha": "5a0aca580aae62680b2a45de050388d85e19f485",
+    "bytes": 6553
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_integrated_bregman_probe.json",
+    "sha": "6e4e2aa1114a3af8914e0d6cd8f33f0d09a460bc",
+    "bytes": 199667
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_integrated_bregman_probe.py",
+    "sha": "4e3e9dc12c100024dcbd451122b35917b1cde892",
+    "bytes": 2150
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_joint_terminal_stage_audit.md",
+    "sha": "72686567d435d38fc1814b08d37df52df0f391ef",
+    "bytes": 7322
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_labeled_entropy.md",
+    "sha": "72d796eb28411fe9ac2ba9445d9db3f5bfae020c",
+    "bytes": 12387
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_labeled_entropy_audit.md",
+    "sha": "fcf8bf30471745e27ed13640144c80856a218834",
+    "bytes": 5368
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_labeled_velocity_moment_covariance.md",
+    "sha": "e03e05cff77fe0718f9cffada9398c462cb78057",
+    "bytes": 6162
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_mixed_partial_carrier_audit.md",
+    "sha": "e2ff010b28c43f1bd55f48e408eccbd2cf02a5d1",
+    "bytes": 3556
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_moving_future_clock.md",
+    "sha": "a9cfe9ae3aaf487ea462300e0c070b500ef91d03",
+    "bytes": 6869
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_moving_future_clock_audit.md",
+    "sha": "7f4bb67a8d63eab3fff6a7d97f0e79ee5ead0e1f",
+    "bytes": 4772
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_nonlinear_phase_decoder.md",
+    "sha": "ffd290f35e1d89d82286b87c411ff35c13aa9224",
+    "bytes": 5730
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_nonlinear_phase_decoder_audit.md",
+    "sha": "eecd00764c2aad483bd88d6039e5aa9bb758d993",
+    "bytes": 3804
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_observation_finite_energy.md",
+    "sha": "8430aedd00d1d01912c7a7c6170d6d468aa79eda",
+    "bytes": 6524
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_observation_finite_energy_audit.md",
+    "sha": "310519c3f46fb6c4a83e7f5dd3a11ec9781400ca",
+    "bytes": 2421
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_offdiagonal_scale_lower_bound.md",
+    "sha": "b167baf89a70b5f2668d75ec8ed8296327b8ebc5",
+    "bytes": 6444
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_offdiagonal_scale_lower_bound_audit.md",
+    "sha": "01d4788df6f52cb8dc529f2a4d9a56e4208900f7",
+    "bytes": 2507
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_old_flag_heat_perturbation.md",
+    "sha": "9555ddc9b89c52d52f2bacce1dce2a460aeb34bd",
+    "bytes": 5258
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_old_flag_heat_perturbation_audit.md",
+    "sha": "1afb56706849c46f8d253a6e5c46d1cb20d61f07",
+    "bytes": 1801
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_one_dimensional_heat_gain.md",
+    "sha": "49469018f184a147fbb85798ef24ab32e4470cb9",
+    "bytes": 12601
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_one_dimensional_heat_gain_audit.md",
+    "sha": "ec89858952f634ccba6077712a4b5c4df3431e22",
+    "bytes": 9809
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_pathwise_resolvent_audit.md",
+    "sha": "319300d11b46b0dcab6c6fdead24ad8c6aa8f10a",
+    "bytes": 2511
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_physical_weight_two_time.md",
+    "sha": "2c447ad654cbd73d72a4276df51047925e5804de",
+    "bytes": 9197
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_physical_weight_two_time_audit.md",
+    "sha": "1577614536bb1d44d8e95f392bcf27a70cf757dd",
+    "bytes": 6295
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_rank_one_smooth_duality.md",
+    "sha": "614a46fd17b2d6fb9e72f603b5f9e0f145b9dd5a",
+    "bytes": 6378
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_rational_conditional_trace.md",
+    "sha": "f0ceaf0740af87018074c36f143480667c143ec3",
+    "bytes": 5724
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_rational_current_commutator.md",
+    "sha": "67efd566b1a453c91cc3c1a9658ff7516c66fc96",
+    "bytes": 4299
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_rational_current_commutator_audit.md",
+    "sha": "e8784f0a4f92a656e913245c9264b6aa8be246e6",
+    "bytes": 3771
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_rational_flux_entropy_bound.md",
+    "sha": "b398641709a68d134c809395361ffdca0c0aadc4",
+    "bytes": 7161
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_rational_flux_entropy_bound_audit.md",
+    "sha": "160a9c2c5545dd2ace60085ca1923e0386575a98",
+    "bytes": 2487
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_regularized_entropy_gate.md",
+    "sha": "ca4d073b2cac0e4ecf062356c7d95aa736f9506a",
+    "bytes": 7465
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_regularized_entropy_gate_audit.md",
+    "sha": "ae6052f4ad7413d02b5c74a6a394d80d355ca198",
+    "bytes": 5743
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_retained_clock_balance_audit.md",
+    "sha": "9de33aac0a1f9db6cf5b07527c084a3cf1cff50c",
+    "bytes": 3167
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_separate_factor_graph_audit.md",
+    "sha": "1fb4be64542206335c98b1b9eae3b32040c32a32",
+    "bytes": 4714
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_separate_factor_partial_carrier.md",
+    "sha": "48bd33a1d3272967e22ec36c319a1dc2c9df9935",
+    "bytes": 6690
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_separate_factor_partial_carrier_audit.md",
+    "sha": "4ab0d2f0a4e308360db7498e243965a6f0543684",
+    "bytes": 3627
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_singular_terminal_construction_audit.md",
+    "sha": "2edfca7271e595effa83e92a5318af2358c2bb09",
+    "bytes": 9985
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_smooth_hypersurface_excursions.md",
+    "sha": "70f7bacd343f8aa95f601bbecb052d052338c00d",
+    "bytes": 9481
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_smooth_hypersurface_excursions_audit.md",
+    "sha": "8c86805a1ee96da8479af0b52aa2e5bc7977f7a0",
+    "bytes": 5754
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_source_moment_current_bound.md",
+    "sha": "92db798a9be1c6d6759841f3b41a9b361c512a62",
+    "bytes": 7398
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_source_moment_current_bound_audit.md",
+    "sha": "348097ee52460fd00a2086e6e6a08c675f5fbd25",
+    "bytes": 4497
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_sparse_heat_probe.json",
+    "sha": "b9e5db5ac6f2b963c17b622d9a21105fa3697455",
+    "bytes": 13162
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_sparse_heat_probe.py",
+    "sha": "6327e2fc3656bf5be0b0395b66b59aa6dc55f789",
+    "bytes": 3084
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_temporal_cluster_partial_carrier.md",
+    "sha": "8904d0d39b239175fc15e05e6afa170c7aa724e3",
+    "bytes": 6900
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_temporal_cluster_partial_carrier_audit.md",
+    "sha": "029e96179a873ad3d03e89289659983bf7cd865d",
+    "bytes": 2067
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_temporal_resolvent_audit.md",
+    "sha": "a568fb64c3c658bdcadb8cb5a78fac6706b0dc5c",
+    "bytes": 4031
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_terminal_graph_occupation_entropy.md",
+    "sha": "0be2355132715dcb72079b72cdc8d555160feb37",
+    "bytes": 4963
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_terminal_graph_occupation_entropy_audit.md",
+    "sha": "a9db5c402fd79078d77020de3fe8aab6cc7995a1",
+    "bytes": 2935
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_terminal_tgi_instability.md",
+    "sha": "da052e749fb9e87a801db4e1e0fc7eb6de25e368",
+    "bytes": 7411
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_weighted_decoder_budget.md",
+    "sha": "c713eb05a1ddca8ffb825774b0d4fdac3ebac40f",
+    "bytes": 5853
+  },
+  {
+    "path": "research/2026-11-01-window/stable_diagnostic_weighted_decoder_budget_audit.md",
+    "sha": "084f6d8fdf2770c40a513f674aae3793e840ff3a",
+    "bytes": 2240
+  }
+]

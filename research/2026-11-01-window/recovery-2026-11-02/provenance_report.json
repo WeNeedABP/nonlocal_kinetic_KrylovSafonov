@@ -1,0 +1,398 @@
+{
+  "scope": "Read-only provenance inventory of surviving workspace and milestone snapshot source variants; report writing separately authorized by parent.",
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "canonical_commit": "83d314a129743970505c21e1cce96b93c5e002a5",
+  "methodology": "Git blob SHA-1 over exact bytes; compare each (repository-relative path, blob SHA) with initial/final and published milestone trees. Snapshot publication metadata excluded from source-variant counts. No mathematical validity inferred from provenance.",
+  "checked_initial_reference": {
+    "commit": "1fdcb0814fed5887c27e7a7e84e37d566928c9f9",
+    "tree": "79f05d5a2cb0a71de8f432731026c5d47a6aa2ab",
+    "evidence": "Local saved initial_remote_tree.json from original repository recovery."
+  },
+  "checked_final_tree": "dbdd9be5bd6d5addd714f1955a25d300916b93c5",
+  "checked_milestone_trees": [
+    {
+      "milestone": 1,
+      "tree": "310d65169dd303259b76e82bde2fa2605027664d"
+    },
+    {
+      "milestone": 2,
+      "tree": "ed421f359693ec54bb470305cfbf3166322ba7a7"
+    },
+    {
+      "milestone": 3,
+      "tree": "ab3305b8a74b04a282845dec46bcccf5472686c7"
+    },
+    {
+      "milestone": 4,
+      "tree": "bb036a5a93fdf5eb0691d8db2f95367492618a81"
+    },
+    {
+      "milestone": 5,
+      "tree": "4ebb97cb0c9798282f04de62e0f2db7355e27076"
+    },
+    {
+      "milestone": 6,
+      "tree": "1451fc9561547176c166e9798fbe1fccca73c972"
+    },
+    {
+      "milestone": 7,
+      "tree": "fb2e9f14fb42e0381471f10117f3905171deb665"
+    },
+    {
+      "milestone": 8,
+      "tree": "7db0d6b2e6cecbb22158dc919f8f13b2860f4b84"
+    },
+    {
+      "milestone": 9,
+      "tree": "9f664a4a6c01b4ec9444d670e8c316a85cc990a8"
+    },
+    {
+      "milestone": 10,
+      "tree": "35948d6017172078a9de44f95681714c4a1e0c37"
+    },
+    {
+      "milestone": 11,
+      "tree": "d64f4be09040f8005b87fa0392928976b68bff42"
+    },
+    {
+      "milestone": 12,
+      "tree": "dbdd9be5bd6d5addd714f1955a25d300916b93c5"
+    }
+  ],
+  "accounting": {
+    "distinct_source_variants": 351,
+    "matched_initial_or_final": 315,
+    "matched_milestones_2_to_5": 25,
+    "matched_milestone_6": 1,
+    "one_trailing_newline_only": 6,
+    "unmatched_intermediate_drafts": 4,
+    "total_exactly_matched_published_history": 341
+  },
+  "initial_final_matches_detail": "315 variants were eliminated by exact path/hash match against the locally saved initial and final remote-tree maps before outputting the 36 candidates; no per-variant matching tree was retained for this eliminated group.",
+  "retained_historical_matches": [
+    {
+      "path": "README.md",
+      "sha": "53a5a76415ca9fee82ded3b03b72cc274a3152c6",
+      "copies": [
+        "nonlocal_kinetic_KrylovSafonov/README.md",
+        "milestone5_snapshot/README.md",
+        "recovery_originals/README.md"
+      ],
+      "tree": "4ebb97cb0c9798282f04de62e0f2db7355e27076"
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "592c23c8833b7d9ac6cffc8e6bd7247f87735c39",
+      "copies": [
+        "nonlocal_kinetic_KrylovSafonov/checkpoint.md",
+        "milestone5_snapshot/checkpoint.md",
+        "recovery_originals/checkpoint.md"
+      ],
+      "tree": "4ebb97cb0c9798282f04de62e0f2db7355e27076"
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "55f68748eccbda2cdd3bdc2b39988043c8ad4ccc",
+      "copies": [
+        "nonlocal_kinetic_KrylovSafonov/SUMMARY.md",
+        "milestone5_snapshot/SUMMARY.md",
+        "recovery_originals/SUMMARY.md"
+      ],
+      "tree": "4ebb97cb0c9798282f04de62e0f2db7355e27076"
+    },
+    {
+      "path": "research/2026-11-01-window/execution_window.md",
+      "sha": "2d457e47f18e1257aee7495b28662f7ca9ea8d8b",
+      "copies": [
+        "nonlocal_kinetic_KrylovSafonov/research/2026-11-01-window/execution_window.md",
+        "milestone2_snapshot/research/2026-11-01-window/execution_window.md",
+        "milestone3_snapshot/research/2026-11-01-window/execution_window.md",
+        "milestone4_snapshot/research/2026-11-01-window/execution_window.md",
+        "milestone5_snapshot/research/2026-11-01-window/execution_window.md",
+        "recovery_originals/research/2026-11-01-window/execution_window.md"
+      ],
+      "tree": "4ebb97cb0c9798282f04de62e0f2db7355e27076"
+    },
+    {
+      "path": "research/2026-11-01-window/SOURCE_INDEX.md",
+      "sha": "4cac137ee12c0280625eff24f71c034870ea3592",
+      "copies": [
+        "nonlocal_kinetic_KrylovSafonov/research/2026-11-01-window/SOURCE_INDEX.md",
+        "milestone5_snapshot/research/2026-11-01-window/SOURCE_INDEX.md",
+        "recovery_originals/research/2026-11-01-window/SOURCE_INDEX.md"
+      ],
+      "tree": "4ebb97cb0c9798282f04de62e0f2db7355e27076"
+    },
+    {
+      "path": "README.md",
+      "sha": "1169c32f6bcdd96f539aee41e854cf8aae799150",
+      "copies": [
+        "milestone2_snapshot/README.md"
+      ],
+      "tree": "ed421f359693ec54bb470305cfbf3166322ba7a7"
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "0b9d34cf674dfcb82818ff8d564bd3202ca8a8f0",
+      "copies": [
+        "milestone2_snapshot/checkpoint.md"
+      ],
+      "tree": "ed421f359693ec54bb470305cfbf3166322ba7a7"
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "147bca05de71e92c44fc3d9623ce470e0627ab71",
+      "copies": [
+        "milestone2_snapshot/SUMMARY.md"
+      ],
+      "tree": "ed421f359693ec54bb470305cfbf3166322ba7a7"
+    },
+    {
+      "path": "research/2026-11-01-window/SOURCE_INDEX.md",
+      "sha": "de7e03268d7cd68bc766eaa6478444a528506758",
+      "copies": [
+        "milestone2_snapshot/research/2026-11-01-window/SOURCE_INDEX.md"
+      ],
+      "tree": "ed421f359693ec54bb470305cfbf3166322ba7a7"
+    },
+    {
+      "path": "research/2026-11-01-window/carrier_packing_entropy_bridge_probe.md",
+      "sha": "4f5478773468e2a20fc63d4bef1554a6cf4948bf",
+      "copies": [
+        "milestone2_snapshot/research/2026-11-01-window/carrier_packing_entropy_bridge_probe.md",
+        "milestone3_snapshot/research/2026-11-01-window/carrier_packing_entropy_bridge_probe.md"
+      ],
+      "tree": "ab3305b8a74b04a282845dec46bcccf5472686c7"
+    },
+    {
+      "path": "README.md",
+      "sha": "d0ecb09b453e38e12b08ab09591f2fe2f9c9a8c2",
+      "copies": [
+        "milestone3_snapshot/README.md"
+      ],
+      "tree": "ab3305b8a74b04a282845dec46bcccf5472686c7"
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "bdb4d55b5764eb81e994c8f8e77fb206079dbe67",
+      "copies": [
+        "milestone3_snapshot/checkpoint.md"
+      ],
+      "tree": "ab3305b8a74b04a282845dec46bcccf5472686c7"
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "00d88b103f10ee66801c203b545c8db4b0336284",
+      "copies": [
+        "milestone3_snapshot/SUMMARY.md"
+      ],
+      "tree": "ab3305b8a74b04a282845dec46bcccf5472686c7"
+    },
+    {
+      "path": "research/2026-11-01-window/SOURCE_INDEX.md",
+      "sha": "27cdfe19abcff75be61e439b7078c74adc5d40c3",
+      "copies": [
+        "milestone3_snapshot/research/2026-11-01-window/SOURCE_INDEX.md"
+      ],
+      "tree": "ab3305b8a74b04a282845dec46bcccf5472686c7"
+    },
+    {
+      "path": "research/2026-11-01-window/stable_diagnostic_exponential_observation_flux_audit.md",
+      "sha": "7a0d3b45550d4bbd0d9f0e42c87cc5ec71d44987",
+      "copies": [
+        "milestone3_snapshot/research/2026-11-01-window/stable_diagnostic_exponential_observation_flux_audit.md"
+      ],
+      "tree": "ab3305b8a74b04a282845dec46bcccf5472686c7"
+    },
+    {
+      "path": "research/2026-11-01-window/carrier_packing_temporal_graph_cluster_exclusion.md",
+      "sha": "e672a1e50028762ff1754377b1ea545208b1e173",
+      "copies": [
+        "milestone3_snapshot/research/2026-11-01-window/carrier_packing_temporal_graph_cluster_exclusion.md"
+      ],
+      "tree": "ab3305b8a74b04a282845dec46bcccf5472686c7"
+    },
+    {
+      "path": "research/2026-11-01-window/lower_activity_conditional_spatial_antiatoms.md",
+      "sha": "651a7a0708a520aeefbeb38fff4f9ad654cffa61",
+      "copies": [
+        "milestone3_snapshot/research/2026-11-01-window/lower_activity_conditional_spatial_antiatoms.md"
+      ],
+      "tree": "ab3305b8a74b04a282845dec46bcccf5472686c7"
+    },
+    {
+      "path": "README.md",
+      "sha": "3bbe9d0e2365bd55e9fc7482dd084c6f756a1f14",
+      "copies": [
+        "milestone4_snapshot/README.md"
+      ],
+      "tree": "bb036a5a93fdf5eb0691d8db2f95367492618a81"
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "d09e7304e52e0eb07ae53a5f9056bbcc2bec2f2f",
+      "copies": [
+        "milestone4_snapshot/checkpoint.md"
+      ],
+      "tree": "bb036a5a93fdf5eb0691d8db2f95367492618a81"
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "e8b22a2ca5a9f6e2e80100af1a2601e2ae14707a",
+      "copies": [
+        "milestone4_snapshot/SUMMARY.md"
+      ],
+      "tree": "bb036a5a93fdf5eb0691d8db2f95367492618a81"
+    },
+    {
+      "path": "research/2026-11-01-window/lower_activity_focal_positive_time_obstruction.md",
+      "sha": "528204116f941479c8c88abb716bf0b5e8b807ad",
+      "copies": [
+        "milestone4_snapshot/research/2026-11-01-window/lower_activity_focal_positive_time_obstruction.md"
+      ],
+      "tree": "bb036a5a93fdf5eb0691d8db2f95367492618a81"
+    },
+    {
+      "path": "research/2026-11-01-window/SOURCE_INDEX.md",
+      "sha": "7d5d7d7a7c369b6abba617297c104ce38621cbf8",
+      "copies": [
+        "milestone4_snapshot/research/2026-11-01-window/SOURCE_INDEX.md"
+      ],
+      "tree": "bb036a5a93fdf5eb0691d8db2f95367492618a81"
+    },
+    {
+      "path": "research/2026-11-01-window/stable_diagnostic_temporal_cluster_partial_carrier.md",
+      "sha": "81bc70e51e4625dbcbe63b720dcd9db7cd29de1e",
+      "copies": [
+        "milestone4_snapshot/research/2026-11-01-window/stable_diagnostic_temporal_cluster_partial_carrier.md"
+      ],
+      "tree": "bb036a5a93fdf5eb0691d8db2f95367492618a81"
+    },
+    {
+      "path": "research/2026-11-01-window/direct_spatial_cluster_graph_audit.md",
+      "sha": "2a030df56e673cde2e818396a130387afae0bdc6",
+      "copies": [
+        "milestone4_snapshot/research/2026-11-01-window/direct_spatial_cluster_graph_audit.md"
+      ],
+      "tree": "bb036a5a93fdf5eb0691d8db2f95367492618a81"
+    },
+    {
+      "path": "research/2026-11-01-window/lower_activity_retained_clock_balance_interface.md",
+      "sha": "fe8e0d6ebacc01a71aa92f1e725e90dfdbb5deda",
+      "copies": [
+        "milestone5_snapshot/research/2026-11-01-window/lower_activity_retained_clock_balance_interface.md"
+      ],
+      "tree": "4ebb97cb0c9798282f04de62e0f2db7355e27076"
+    },
+    {
+      "path": "research/2026-11-01-window/carrier_packing_monge_ampere_pair_trace.md",
+      "sha": "d8542281d52635f79258be1cb2a5a3bf22eaea4a",
+      "copies": [
+        "nonlocal_kinetic_KrylovSafonov/research/2026-11-01-window/carrier_packing_monge_ampere_pair_trace.md",
+        "recovery_originals/research/2026-11-01-window/carrier_packing_monge_ampere_pair_trace.md"
+      ],
+      "tree": "1451fc9561547176c166e9798fbe1fccca73c972"
+    }
+  ],
+  "unmatched_drafts": [
+    {
+      "path": "research/2026-11-01-window/lower_activity_global_receiver_future_values.md",
+      "sha": "ebd34edac0c72fc15e2305bbb83d0f2acb189549",
+      "recovery_copy": "recovery_originals/research/2026-11-01-window/lower_activity_global_receiver_future_values.md",
+      "handling": "Archive exact bytes as a superseded intermediate draft; retain current canonical main at original path. Unmatched means not found in any of the checked published trees, not a claim about every possible unreachable Git object."
+    },
+    {
+      "path": "research/2026-11-01-window/direct_hps_allorders_spatial_gain.md",
+      "sha": "be4ab67aaea8b947b2dfd754303a806cea83ad02",
+      "recovery_copy": "recovery_originals/research/2026-11-01-window/direct_hps_allorders_spatial_gain.md",
+      "handling": "Archive exact bytes as a superseded intermediate draft; retain current canonical main at original path. Unmatched means not found in any of the checked published trees, not a claim about every possible unreachable Git object."
+    },
+    {
+      "path": "research/2026-11-01-window/stable_diagnostic_conditional_palm_energy.md",
+      "sha": "51e40daf7a6e8fc19dae7ac57dca9cae701d332b",
+      "recovery_copy": "recovery_originals/research/2026-11-01-window/stable_diagnostic_conditional_palm_energy.md",
+      "handling": "Archive exact bytes as a superseded intermediate draft; retain current canonical main at original path. Unmatched means not found in any of the checked published trees, not a claim about every possible unreachable Git object."
+    },
+    {
+      "path": "research/2026-11-01-window/carrier_packing_moving_terminal_palm_energy.md",
+      "sha": "fb7b0ed608c35cf8e098c3194f4fedf99f2ef70a",
+      "recovery_copy": "recovery_originals/research/2026-11-01-window/carrier_packing_moving_terminal_palm_energy.md",
+      "handling": "Archive exact bytes as a superseded intermediate draft; retain current canonical main at original path. Unmatched means not found in any of the checked published trees, not a claim about every possible unreachable Git object."
+    }
+  ],
+  "newline_only_variants": [
+    {
+      "path": "sharp_profile_relaxed_martingale_realization_20261027a.md",
+      "local_sha": "74b07ee9ef94a56ec8cd337d53bcc21f7a6770ff",
+      "remove_one_trailing_newline_sha": "24bf43568433987c8b6f000bae1ca60d227d8b25",
+      "tree": "1fdcb0814fed5887c27e7a7e84e37d566928c9f9",
+      "matched_initial_commit": "1fdcb0814fed5887c27e7a7e84e37d566928c9f9",
+      "matched_initial_tree": "79f05d5a2cb0a71de8f432731026c5d47a6aa2ab",
+      "note": "The saved initial-tree JSON labels its sha field with the recovered commit ID; the canonical initial tree SHA is recorded separately. Removing exactly one trailing newline produces the stored published blob SHA."
+    },
+    {
+      "path": "research/2026-10-30-second-window/geometry_global_moment_source_reduction.md",
+      "local_sha": "bde33ce1c3f14588207b1c27dd4997a70341b8ca",
+      "remove_one_trailing_newline_sha": "d41265505a0bcdec5206aea5f387c41e621434f6",
+      "tree": "1fdcb0814fed5887c27e7a7e84e37d566928c9f9",
+      "matched_initial_commit": "1fdcb0814fed5887c27e7a7e84e37d566928c9f9",
+      "matched_initial_tree": "79f05d5a2cb0a71de8f432731026c5d47a6aa2ab",
+      "note": "The saved initial-tree JSON labels its sha field with the recovered commit ID; the canonical initial tree SHA is recorded separately. Removing exactly one trailing newline produces the stored published blob SHA."
+    },
+    {
+      "path": "research/2026-10-30-second-window/age_logarithmic_transport_covariance.md",
+      "local_sha": "a6189302055d8641dbcc8dde2019ef2bc00f208e",
+      "remove_one_trailing_newline_sha": "a26f66ec6201ce493183f98a141e3d2cbd0ffc4a",
+      "tree": "1fdcb0814fed5887c27e7a7e84e37d566928c9f9",
+      "matched_initial_commit": "1fdcb0814fed5887c27e7a7e84e37d566928c9f9",
+      "matched_initial_tree": "79f05d5a2cb0a71de8f432731026c5d47a6aa2ab",
+      "note": "The saved initial-tree JSON labels its sha field with the recovered commit ID; the canonical initial tree SHA is recorded separately. Removing exactly one trailing newline produces the stored published blob SHA."
+    },
+    {
+      "path": "research/2026-10-30-second-window/root_classical_cylinder_corrector_repair.md",
+      "local_sha": "08e35097400c16b0fa974afce18c5178eed40efa",
+      "remove_one_trailing_newline_sha": "95bd907397a82270b93e66aa7fa0bdcbdca8e842",
+      "tree": "1fdcb0814fed5887c27e7a7e84e37d566928c9f9",
+      "matched_initial_commit": "1fdcb0814fed5887c27e7a7e84e37d566928c9f9",
+      "matched_initial_tree": "79f05d5a2cb0a71de8f432731026c5d47a6aa2ab",
+      "note": "The saved initial-tree JSON labels its sha field with the recovered commit ID; the canonical initial tree SHA is recorded separately. Removing exactly one trailing newline produces the stored published blob SHA."
+    },
+    {
+      "path": "research/2026-10-30-second-window/bridge_audit_classical_cylinder_repair.md",
+      "local_sha": "3286147257731d196d46b05f9c5614226d61ef6e",
+      "remove_one_trailing_newline_sha": "437045a308e025cd96f44a227cff04ac053aa0ee",
+      "tree": "1fdcb0814fed5887c27e7a7e84e37d566928c9f9",
+      "matched_initial_commit": "1fdcb0814fed5887c27e7a7e84e37d566928c9f9",
+      "matched_initial_tree": "79f05d5a2cb0a71de8f432731026c5d47a6aa2ab",
+      "note": "The saved initial-tree JSON labels its sha field with the recovered commit ID; the canonical initial tree SHA is recorded separately. Removing exactly one trailing newline produces the stored published blob SHA."
+    },
+    {
+      "path": "research/2026-10-28-continuation/row_original_classical_martingale_realization.md",
+      "local_sha": "65e3649a284288736b55a7e7a05234e066613a57",
+      "remove_one_trailing_newline_sha": "e1d7c45d9de47a7899638bd64c6e40d005e209c3",
+      "tree": "1fdcb0814fed5887c27e7a7e84e37d566928c9f9",
+      "matched_initial_commit": "1fdcb0814fed5887c27e7a7e84e37d566928c9f9",
+      "matched_initial_tree": "79f05d5a2cb0a71de8f432731026c5d47a6aa2ab",
+      "note": "The saved initial-tree JSON labels its sha field with the recovered commit ID; the canonical initial tree SHA is recorded separately. Removing exactly one trailing newline produces the stored published blob SHA."
+    }
+  ],
+  "surviving_snapshots": {
+    "milestone2_files": 65,
+    "milestone3_files": 114,
+    "milestone4_files": 145,
+    "milestone5_files": 221,
+    "total_files": 545,
+    "source_files_identical_to_workspace_at_initial_inventory": 519,
+    "source_files_different_from_workspace_at_initial_inventory": 21,
+    "snapshot_source_paths_absent_from_workspace": 0,
+    "publication_metadata_files": 5
+  },
+  "external_publication_metadata": [
+    "milestone2_snapshot/manifest.json",
+    "milestone3_snapshot/manifest.json",
+    "milestone4_snapshot/manifest.json",
+    "milestone5_snapshot/manifest.json",
+    "milestone5_snapshot/changed_elements.json"
+  ],
+  "exclusions": "Publication metadata is distinguished from mathematical source files. No mathematical research was resumed, and no repository or remote changes were made by the inventory agent."
+}

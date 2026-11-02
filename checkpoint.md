@@ -2,6 +2,14 @@
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; renewed eight-hour window COMPLETE at its fixed deadline.
 
+## Recovery verification — 2 November 2026
+
+The final research publication `83d314a129743970505c21e1cce96b93c5e002a5` (tree `dbdd9be5bd6d5addd714f1955a25d300916b93c5`) was independently recovered and verified intact on main. The available workspace was an older partial copy: 241 missing files and 16 older or newline-different copies were restored from exact Git blobs. All 573 materialized canonical files matched the published tree before this recovery archive was added.
+
+Four distinct intermediate mathematical drafts were not present in the checked initial/twelve milestone history. They are preserved verbatim as SUPERSEDED archival versions in [the recovery archive](research/2026-11-01-window/recovery-2026-11-02/README.md), alongside all surviving external publication manifests/payloads and verification/provenance records. The later audited versions at their original paths remain canonical. Duplicate snapshot content is already preserved in Git history. The exact target block was checked unchanged against launch_message.txt.
+
+This is a recovery/preservation operation authorized by the follow-up request. It does not renew the completed research window, reopen mathematical claims, or assert a solution. The containing commit records the recovery; the final response reports its verified publication.
+
 ## Repository and execution
 
 REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov; remote branch main; recovered head 1fdcb0814fed5887c27e7a7e84e37d566928c9f9; complete base tree 79f05d5a2cb0a71de8f432731026c5d47a6aa2ab (3493 recursive entries, not truncated). No local checkout or pre-existing files were present. Selected-source workspace: /workspace/scratch/9c1c5a2cc881/nonlocal_kinetic_KrylovSafonov. GitHub connector reads and complete-base-tree commits preserve every unmaterialized entry. Use expected-head non-force updates. No AGENTS.md occurs in the complete tree. GIT_SYNC: COMMIT_AND_PUSH.
