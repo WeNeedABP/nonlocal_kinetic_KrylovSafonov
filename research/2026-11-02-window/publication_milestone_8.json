@@ -1,0 +1,16 @@
+{
+  "milestone": 8,
+  "parent": "9f05e0c0a865aab9286d62272e60d08ff1435743",
+  "commit": "57eafd82af76993405ae68c64bfe841686075caf",
+  "tree": "519b37f585813e9672afd82b5703c57d0b9b383f",
+  "branch": "main",
+  "observed_verified_utc": "2026-11-02 15:39:00 UTC",
+  "errors": [],
+  "preserved": 4149,
+  "snapshot": 224,
+  "changed": 37,
+  "entries": 4215,
+  "mode": "non-force expected-head update",
+  "window_state": "ACTIVE",
+  "fixed_deadline_utc": "2026-11-02 16:37:06 UTC"
+}
