@@ -64,7 +64,8 @@ The injection ell cancels because its first velocity source is ell u.
 For a bounded count-only Doob martingale label, ell=kappa=0 gives the
 same homogeneous covariance equation. For ASP use ell=lambda/h and
 kappa=1/h. For the normalized BCR label under its actual tilted law,
-use ell=lambda and kappa=1/h+lambda.
+use ell=lambda/h and kappa=1/h+lambda. The factor 1/h follows
+from its rate 2lambda and jump (1/h-T_pre)/2.
 
 ## ATC3. Positive tagged pressure pays a weighted square of the flux
 
@@ -107,3 +108,20 @@ exact interface for a future compensated estimate, not that estimate.
 Supporting versions: HLS root_history_label_weighted_stochastic_identity.md;
 ASP/BCR for the actual drift constants; CTI and SCP for the positive
 centered-tag pressure payment; PPA for the observed rank coordinates.
+
+## ATC5. Normalization correction receipt
+
+On 2026-11-02, the BCR application line in ATC2 was corrected from
+ell=lambda to ell=lambda/h. For its stated label B_h=Z_h/G and reset
+(B_pre+1/h)/2 at Q rate 2lambda, the exact drift is
+
+       -B_h/h+2lambda(1/h-B_h)/2
+                  =lambda/h-(1/h+lambda)B_h.
+
+The original BCR formula a_h(kappa_h-B_h) is consistent, since
+a_h kappa_h=lambda/h. The general ATC1--7 identities and the stress
+cancellation are unchanged: the injection ell cancels exactly in
+ATC5. The earlier frozen blob 8dcd2ae831b128470e1f46d800e37e4482601e64
+contained this application typo; its algebraic audit does not certify
+that old numerical specialization. HLS's corresponding explicit
+drift display and audit are being corrected by their owners.

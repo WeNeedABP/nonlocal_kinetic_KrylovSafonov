@@ -1,6 +1,6 @@
 # Source index — new window of 2 November 2026
 
-Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-02T14:49:56Z; execution remains ACTIVE. Status labels mean written mathematical review, not formal verification. All paths are relative to this folder. Exact target: ../../launch_message.txt and ../../checkpoint.md. Earlier frozen versions remain in Git history and individual audit records. Newer live edits, if any, are not silently substituted for the hashes below.
+Window: 08:37:06–16:37:06 UTC. Eighth material snapshot prepared at 2026-11-02T15:33:39Z; execution remains ACTIVE. The HLS audit normalization correction observed at 15:34:24 UTC is included before publication. Status labels mean written mathematical review, not formal verification. All paths are relative to this folder. Exact target: ../../launch_message.txt and ../../checkpoint.md. Earlier frozen versions remain in Git history and audit records. Newer live edits are not silently substituted for these hashes.
 
 ## current_actual_age_source_interaction.md
 
@@ -20,77 +20,101 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 - Git blob: `6f025da1e7d5bfcc529965bae51f471fc5e10d4e`
 - CHECKED ASP exact uncapped additive Poisson source, affine base reaction, carrier escape and score/moment identities. Entropy closure still requires the signed base-current bound.
 
+## current_age_rank_interval_distribution.md
+
+- File: [current_age_rank_interval_distribution.md](current_age_rank_interval_distribution.md)
+- Git blob: `5a5b1552a550c781e3724bd8132adc4262c9bd80`
+- CHECKED RID canonical all-gap observed-current distribution from actual FV source tags and oriented rank intervals. Small interval primitive and all-gap even-source cancellation against fixed smooth tests; no nonlinear receiving-gradient pairing.
+
+## current_anchored_gaussian_density_trace.md
+
+- File: [current_anchored_gaussian_density_trace.md](current_anchored_gaussian_density_trace.md)
+- Git blob: `8b6c55d7a2fd5ed2096308d709fbd0d1ab5f6cd1`
+- CHECKED AGT true-root Gaussian L1 density convergence on the regular anchored component. Full posterior tag mean and velocity center trace to ordinary values; both regular CTI defects vanish. Three independent audits plus root. No singular or inverse-gap estimate.
+
 ## current_audit_actual_entropy_stochastic_chain.md
 
 - File: [current_audit_actual_entropy_stochastic_chain.md](current_audit_actual_entropy_stochastic_chain.md)
 - Git blob: `a80dcd845e370bbdd570d6caed11bf72413c75b1`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## current_audit_borel_feedback_realization.md
 
 - File: [current_audit_borel_feedback_realization.md](current_audit_borel_feedback_realization.md)
 - Git blob: `23bc7fa3821a33e095ec65203454d6654e6f3daf`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## current_audit_canonical_pressure_product.md
 
 - File: [current_audit_canonical_pressure_product.md](current_audit_canonical_pressure_product.md)
 - Git blob: `cdb55fb6c23fa2e5ff55ea600080d3e8c3e3ca07`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## current_audit_double_envelope_gradient_energy.md
 
 - File: [current_audit_double_envelope_gradient_energy.md](current_audit_double_envelope_gradient_energy.md)
 - Git blob: `0b50b536ddc90b9776285fb97097c1e175dabc3b`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## current_audit_extreme_occupation_selection.md
 
 - File: [current_audit_extreme_occupation_selection.md](current_audit_extreme_occupation_selection.md)
 - Git blob: `c193f0c479cb4c65f6c21579280da3b656053b45`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## current_audit_gamma_power_contact_gain.md
 
 - File: [current_audit_gamma_power_contact_gain.md](current_audit_gamma_power_contact_gain.md)
 - Git blob: `95055ab55d109d40a3f3d57d88c96a41a28fb552`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
+
+## current_audit_general_clock_factorization.md
+
+- File: [current_audit_general_clock_factorization.md](current_audit_general_clock_factorization.md)
+- Git blob: `01faf50a6c8365fb58f8b0cc4237a552daa55ae9`
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## current_audit_history_label_partner_identity.md
 
 - File: [current_audit_history_label_partner_identity.md](current_audit_history_label_partner_identity.md)
-- Git blob: `ee63d891ba5fde9879d28c5ef7e00488fbec3944`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Git blob: `002c4ec358e0d5a6348429dfe98c0a7184e6c9cb`
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## current_audit_past_resolvent_contact_gates.md
 
 - File: [current_audit_past_resolvent_contact_gates.md](current_audit_past_resolvent_contact_gates.md)
 - Git blob: `a6c10330b97c23eb4ff71f29648eb5d18f612881`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## current_audit_pressure_pair_anchor_algebra.md
 
 - File: [current_audit_pressure_pair_anchor_algebra.md](current_audit_pressure_pair_anchor_algebra.md)
 - Git blob: `9c2d19a1b376a02c1a7a355dfbc4fdbe807d6b14`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## current_audit_quadratic_density_coordinate.md
 
 - File: [current_audit_quadratic_density_coordinate.md](current_audit_quadratic_density_coordinate.md)
 - Git blob: `e1eb69a3d841d77bad3e270bd01eda042fe25e03`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
+
+## current_audit_regular_flux_energy.md
+
+- File: [current_audit_regular_flux_energy.md](current_audit_regular_flux_energy.md)
+- Git blob: `c7f087a5356ece8a3ecee4b3901429231d02693d`
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## current_audit_residual_maximizer_modulus.md
 
 - File: [current_audit_residual_maximizer_modulus.md](current_audit_residual_maximizer_modulus.md)
 - Git blob: `255d75079dc59114601c28ff55f47982d8633750`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## current_audit_terminal_commuting_window.md
 
 - File: [current_audit_terminal_commuting_window.md](current_audit_terminal_commuting_window.md)
 - Git blob: `e3a9c535f9fc76d3f981ed4a0f1ae4093d28174b`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## current_audit_three_mark_component.md
 
@@ -102,7 +126,7 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 
 - File: [current_audit_universal_weighted_crossings.md](current_audit_universal_weighted_crossings.md)
 - Git blob: `b8f78a0b19f55d55110fb6ee862765dcaff023f7`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## current_base_source_renormalization_criterion.md
 
@@ -132,7 +156,7 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 
 - File: [current_even_source_signed_gap_cancellation.md](current_even_source_signed_gap_cancellation.md)
 - Git blob: `8582008c0631f91c9e40d94820d967a832307b56`
-- Research note preserved at this frozen version. Read its exact hypotheses, status and remaining obligations before using it; no unrestricted target claim.
+- Written research note or supporting material; inspect its internal status, exact hypotheses and audits before relying on a claim.
 
 ## current_extreme_anchored_factorization_corollary.md
 
@@ -144,7 +168,7 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 
 - File: [current_extreme_flow_clock_energy_audit.md](current_extreme_flow_clock_energy_audit.md)
 - Git blob: `89fa3ac44621e091e18ae8d89df5f4e06dbb9cbe`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## current_fine_physical_recursion_with_young_debt.md
 
@@ -242,6 +266,18 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 - Git blob: `965e17dd4f7aa4083b239ace4dfb443c74f8568d`
 - CHECKED sharp negative Fisher increment and common-channel heat-loss bound by recent-versus-added-cohort binary mixing. Fixed rational/Student velocity scores directly pay vertical heat. Does not contract heat losses under another observation.
 
+## current_regular_tag_stress_identification.md
+
+- File: [current_regular_tag_stress_identification.md](current_regular_tag_stress_identification.md)
+- Git blob: `504374b10e898d9c09f672803530fa7db929093d`
+- CHECKED RTS regular off-endpoint stress p_T/D=b sigma and signed stress (b-a)sigma, plus finite relative vector. Its divergence retains the rough receiving derivative.
+
+## current_reverse_projection_clock_trace.md
+
+- File: [current_reverse_projection_clock_trace.md](current_reverse_projection_clock_trace.md)
+- Git blob: `84762be07f8bfcf9c8ad2f42f0c3289ca86415af`
+- CHECKED RCT temporal trace of the reverse source-tag projection on EVERY intrinsic continuous L2 clock, including singular pressure. Past/future trace variance identifies the clock bridge mean. This is not an ordinary offgraph point value.
+
 ## current_small_mark_completion_concentration.md
 
 - File: [current_small_mark_completion_concentration.md](current_small_mark_completion_concentration.md)
@@ -282,7 +318,7 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 
 - File: [current_verification_intermediate_center_overlap.md](current_verification_intermediate_center_overlap.md)
 - Git blob: `08bd8ece51bc7a458f55b502bb49882e01025ee9`
-- Research note preserved at this frozen version. Read its exact hypotheses, status and remaining obligations before using it; no unrestricted target claim.
+- Written research note or supporting material; inspect its internal status, exact hypotheses and audits before relying on a claim.
 
 ## current_whole_flag_source_exact_future.md
 
@@ -299,74 +335,86 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 ## direct_affine_tag_covariance_balance.md
 
 - File: [direct_affine_tag_covariance_balance.md](direct_affine_tag_covariance_balance.md)
-- Git blob: `8dcd2ae831b128470e1f46d800e37e4482601e64`
-- CHECKED ATC exact observed affine-label covariance equation with factor two and retained stress. Positive tagged pressure pays q j^2/(aD), which degenerates at q=0. Does not replace pi a_m by entropy flux j a_m.
+- Git blob: `37bb0dc399c61475e7bab29791f9d46d49a8476d`
+- CHECKED ATC aligned affine covariance/stress equation. Both ASP and BCR injections are lambda/h; BCR death is 1/h+lambda. Explicit missing-1/h application correction retained; general cancellation equation unchanged.
 
 ## direct_audit_actual_lag_tilted_heat_payment.md
 
 - File: [direct_audit_actual_lag_tilted_heat_payment.md](direct_audit_actual_lag_tilted_heat_payment.md)
 - Git blob: `63e766a37d9194c72a9057ef42e8769e8083f146`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
+
+## direct_audit_anchored_gaussian_density_trace.md
+
+- File: [direct_audit_anchored_gaussian_density_trace.md](direct_audit_anchored_gaussian_density_trace.md)
+- Git blob: `bcd2ae5cb8caeb1195fabe41018056b0f73f32db`
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_centered_tag_interpolant.md
 
 - File: [direct_audit_centered_tag_interpolant.md](direct_audit_centered_tag_interpolant.md)
 - Git blob: `f8bdfac61bd9fa075095e40e39808915db1ecd05`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_critical_martingale_freezing.md
 
 - File: [direct_audit_critical_martingale_freezing.md](direct_audit_critical_martingale_freezing.md)
 - Git blob: `91988d41b6e03287249603c5d819b1e7319b1020`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_doob_and_descent_identities.md
 
 - File: [direct_audit_doob_and_descent_identities.md](direct_audit_doob_and_descent_identities.md)
 - Git blob: `b289985bb1855567534731e696183d19f5a79bc7`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_extremal_clock_identification.md
 
 - File: [direct_audit_extremal_clock_identification.md](direct_audit_extremal_clock_identification.md)
 - Git blob: `370ed1ea453e85f7c9b8e776280d80504a1946fd`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_extreme_occupation_selection.md
 
 - File: [direct_audit_extreme_occupation_selection.md](direct_audit_extreme_occupation_selection.md)
 - Git blob: `6abb87982a8afdb48be06329a8fbf285a2c98308`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_fixed_weight_reversible_evolution.md
 
 - File: [direct_audit_fixed_weight_reversible_evolution.md](direct_audit_fixed_weight_reversible_evolution.md)
 - Git blob: `fa990fa02088e0d88da3cf178061158fe941b851`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
+
+## direct_audit_general_clock_factorization.md
+
+- File: [direct_audit_general_clock_factorization.md](direct_audit_general_clock_factorization.md)
+- Git blob: `1e0d9b4bf077ec30c140f50b5ce726d3c0166cd0`
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_invariant_infinite_sector_example.md
 
 - File: [direct_audit_invariant_infinite_sector_example.md](direct_audit_invariant_infinite_sector_example.md)
 - Git blob: `7694017cd1afba4bec29138e1c3ecac4cd60471e`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_invariant_weight_dyadic_form.md
 
 - File: [direct_audit_invariant_weight_dyadic_form.md](direct_audit_invariant_weight_dyadic_form.md)
 - Git blob: `b0117366ccf338c7b5d2b2bec7af85e78cbde42c`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_legendre_jacobian_balance.md
 
 - File: [direct_audit_legendre_jacobian_balance.md](direct_audit_legendre_jacobian_balance.md)
 - Git blob: `0b5415d7afeb1b42870227db1de8225b18116d48`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_log_curvature_state_bound.md
 
 - File: [direct_audit_log_curvature_state_bound.md](direct_audit_log_curvature_state_bound.md)
 - Git blob: `ed8775b10ffef0f7e01bc7a1c42ad12eecfedea8`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_multidimensional_switching_minorization.md
 
@@ -378,55 +426,67 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 
 - File: [direct_audit_quadratic_volume_distortion.md](direct_audit_quadratic_volume_distortion.md)
 - Git blob: `0602ee7530ee00be1fa932353d6b0d85f7c28ff0`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
+
+## direct_audit_regular_tag_stress.md
+
+- File: [direct_audit_regular_tag_stress.md](direct_audit_regular_tag_stress.md)
+- Git blob: `922e1d2a0c597ab99712c2dd89ad38da24f5e229`
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_rough_velocity_weight_smoothing.md
 
 - File: [direct_audit_rough_velocity_weight_smoothing.md](direct_audit_rough_velocity_weight_smoothing.md)
 - Git blob: `b02d6cc590b06b6475fb38dfbd0300e7c405764d`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_smooth_leaky_actual_source.md
 
 - File: [direct_audit_smooth_leaky_actual_source.md](direct_audit_smooth_leaky_actual_source.md)
 - Git blob: `6ae06c9e55b1e9d3c050d45c772a8c055af18467`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_source_centered_interpolant.md
 
 - File: [direct_audit_source_centered_interpolant.md](direct_audit_source_centered_interpolant.md)
 - Git blob: `ab2b6045d995083ee95c9099e946f015e58c3fac`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
+
+## direct_audit_source_clock_future_factorization.md
+
+- File: [direct_audit_source_clock_future_factorization.md](direct_audit_source_clock_future_factorization.md)
+- Git blob: `b9f7447982f6675b504089d46817fb74d0be4548`
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_threshold_entropy_curves.md
 
 - File: [direct_audit_threshold_entropy_curves.md](direct_audit_threshold_entropy_curves.md)
 - Git blob: `be2f5afd1c5b13c4c1cb46904def24f1028ebb98`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_threshold_integrated_current.md
 
 - File: [direct_audit_threshold_integrated_current.md](direct_audit_threshold_integrated_current.md)
 - Git blob: `ad77db38b948fca005999c9be9df06a97e1ddbe7`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_transported_source_entropy.md
 
 - File: [direct_audit_transported_source_entropy.md](direct_audit_transported_source_entropy.md)
 - Git blob: `412541da483cd7272f06ce1bcd568c8b265d0c08`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_universal_source_partner_trace.md
 
 - File: [direct_audit_universal_source_partner_trace.md](direct_audit_universal_source_partner_trace.md)
 - Git blob: `98b5185e3d35ada574811fff9258ee53b8952f63`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_audit_whole_flag_tag_heat.md
 
 - File: [direct_audit_whole_flag_tag_heat.md](direct_audit_whole_flag_tag_heat.md)
 - Git blob: `4f3451b259cd8554c181bb200819ee918e25369f`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## direct_autonomous_scalar_holder_theorem.md
 
@@ -462,13 +522,19 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 
 - File: [direct_focal_clock_state_closure.md](direct_focal_clock_state_closure.md)
 - Git blob: `9dc315e88a3cfe07050297bd4f02e9b47810d531`
-- Research note preserved at this frozen version. Read its exact hypotheses, status and remaining obligations before using it; no unrestricted target claim.
+- Written research note or supporting material; inspect its internal status, exact hypotheses and audits before relying on a claim.
 
 ## direct_focal_source_clock_interface.md
 
 - File: [direct_focal_source_clock_interface.md](direct_focal_source_clock_interface.md)
 - Git blob: `ccad54eb529e6ea33e84f3f44f9fce2c343b0871`
 - CHECKED FSI bi-Lipschitz focal change yields bounded full-phase actual birth density. The actual y inverse clock gives dz=W a dy and even jump row aK. Ambient q formula only at paid differentiability points; graph constrains a-weighted occupation. Degenerate-clock propagation remains.
+
+## direct_focal_spatial_clock_equation.md
+
+- File: [direct_focal_spatial_clock_equation.md](direct_focal_spatial_clock_equation.md)
+- Git blob: `2acc9d5adcf7e923eb6a5da433f0e0027e2dc920`
+- CHECKED FSC actual positive-W spatial clock makes velocity noise uniformly comparable and all ordinary occupation graph-supported. Keeps positive singular spatial current, common Lipschitz time identity, true source and exits.
 
 ## direct_gamma_power_contact_gain.md
 
@@ -546,7 +612,7 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 
 - File: [direct_primary_scope_update.md](direct_primary_scope_update.md)
 - Git blob: `05cdbf18bdcc9198f05ac0c4e0d11de3ba146078`
-- Research note preserved at this frozen version. Read its exact hypotheses, status and remaining obligations before using it; no unrestricted target claim.
+- Written research note or supporting material; inspect its internal status, exact hypotheses and audits before relying on a claim.
 
 ## direct_quadratic_common_potential_flow_distortion.md
 
@@ -559,6 +625,12 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 - File: [direct_quadratic_density_coordinate.md](direct_quadratic_density_coordinate.md)
 - Git blob: `45842a7f037c8b7756fa6b5d5f93bf071bce5f4f`
 - CHECKED scalar density-coordinate transform with paid transport Lipschitz bound and positive center derivative; yields conditional two-mark endpoint comparison on buffered paths. Coverage and residual independence remain separate.
+
+## direct_regular_tag_flux_energy_vanishing.md
+
+- File: [direct_regular_tag_flux_energy_vanishing.md](direct_regular_tag_flux_energy_vanishing.md)
+- Git blob: `90baf18298a19d5c3dbbc59df5c0571e03172dc4`
+- CHECKED QEV full posterior variance tends to zero under regular selected pressure; pair splitting gives vanishing regular q-weighted quadratic tag flux, uniformly over bounded tags. Fixed-age unbounded source labels retain 1+a denominator and pressure-tail payment. Singular energy remains.
 
 ## direct_residual_maximizer_modulus.md
 
@@ -626,6 +698,12 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 - Git blob: `4e7d581f6c81906dddca32342cf3fbfde8e8575f`
 - CHECKED linear Lp>2 gain for completely variable bounded positive weights, using numerator Sobolev gain, bounded denominator and approximation. Compactness additionally requires a transport derivative bound on the weights. Dynamic evolution/energy is not supplied; root IBA audit.
 
+## direct_zero_speed_focal_entrance_gate.md
+
+- File: [direct_zero_speed_focal_entrance_gate.md](direct_zero_speed_focal_entrance_gate.md)
+- Git blob: `29f0363a6d75e3fe8ef1213920c5498fcdc889fb`
+- CHECKED ZFE vertical zero-speed path solves only bare focal generator and generally violates actual common time coordinate. Full-phase birth pays actual clock germ q/(Vpost-Q_t), including zero germ at critical births. Not a target counterexample.
+
 ## initial_checkpoint.md
 
 - File: [initial_checkpoint.md](initial_checkpoint.md)
@@ -642,13 +720,13 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 
 - File: [publication_milestone_1.json](publication_milestone_1.json)
 - Git blob: `86e31e49ea801b2cb16a0e5dff14c6965e157922`
-- Verified publication receipt; see its exact commit, tree, timing and preserved-file counts.
+- Verified publication receipt; records expected-head non-force update and preserved-tree checks.
 
 ## publication_milestone_2.json
 
 - File: [publication_milestone_2.json](publication_milestone_2.json)
 - Git blob: `7add4b4fa00b96e3a7143ade271faea4432c0920`
-- Verified publication receipt; see its exact commit, tree, timing and preserved-file counts.
+- Verified publication receipt; records expected-head non-force update and preserved-tree checks.
 
 ## publication_milestone_3.json
 
@@ -674,23 +752,53 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 - Git blob: `6a6b49904a1c885fe250c1fadd1d05f45ab20c40`
 - Verified sixth publication receipt; main a6a1c1072426a9ce342804223bc13333d3bb7184 at 14:17:40 UTC.
 
+## publication_milestone_7.json
+
+- File: [publication_milestone_7.json](publication_milestone_7.json)
+- Git blob: `057ff4fbbd71aca58254a6ea7c4f45a0ed33c093`
+- Verified publication receipt; records expected-head non-force update and preserved-tree checks.
+
 ## rank_audit_actual_entropy_stochastic_chain.md
 
 - File: [rank_audit_actual_entropy_stochastic_chain.md](rank_audit_actual_entropy_stochastic_chain.md)
 - Git blob: `8cafa429195da1ead7991db7e6992d5c3e9c35a4`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
+
+## rank_audit_age_rank_interval_distribution.md
+
+- File: [rank_audit_age_rank_interval_distribution.md](rank_audit_age_rank_interval_distribution.md)
+- Git blob: `fd45fe9c911f4a68e7353bc195164869ac0acefc`
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
+
+## rank_audit_anchored_gaussian_density_trace.md
+
+- File: [rank_audit_anchored_gaussian_density_trace.md](rank_audit_anchored_gaussian_density_trace.md)
+- Git blob: `213deb251b776b0c0d0056b1845210293febaf8c`
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
+
+## rank_audit_even_source_signed_gap_cancellation.md
+
+- File: [rank_audit_even_source_signed_gap_cancellation.md](rank_audit_even_source_signed_gap_cancellation.md)
+- Git blob: `36631fd5ad2136f38e0d2dfc205208887c87599b`
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## rank_audit_extremal_clock_identification.md
 
 - File: [rank_audit_extremal_clock_identification.md](rank_audit_extremal_clock_identification.md)
 - Git blob: `083d3435ba11bb32438e2ddc63ef4ae80aff2d98`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
+
+## rank_audit_focal_clock_state_closure.md
+
+- File: [rank_audit_focal_clock_state_closure.md](rank_audit_focal_clock_state_closure.md)
+- Git blob: `fe32fdb96a5f9f02857e67fb36ffc48969bcfbc3`
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## rank_audit_focal_source_clock_interface.md
 
 - File: [rank_audit_focal_source_clock_interface.md](rank_audit_focal_source_clock_interface.md)
 - Git blob: `4b9b80c06b39bddd97546603a9c1eee983257bd7`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## rank_audit_log_age_lag_strip.md
 
@@ -702,55 +810,61 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 
 - File: [rank_audit_mark_independent_doob_family.md](rank_audit_mark_independent_doob_family.md)
 - Git blob: `073b7ff22242298050daf699c70c176f61d03c13`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## rank_audit_marked_anchor_factorization.md
 
 - File: [rank_audit_marked_anchor_factorization.md](rank_audit_marked_anchor_factorization.md)
 - Git blob: `98de46b6a3311640f82ab860fd9e30e19ea5c7b5`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## rank_audit_markov_anchored_clock.md
 
 - File: [rank_audit_markov_anchored_clock.md](rank_audit_markov_anchored_clock.md)
 - Git blob: `ef5a2a308e7f76aa27eb3fb45c8d532946017099`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## rank_audit_nonlocal_power_coercivity.md
 
 - File: [rank_audit_nonlocal_power_coercivity.md](rank_audit_nonlocal_power_coercivity.md)
 - Git blob: `586582e3183cb1eef3f4dd3a781a3265dea354fd`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## rank_audit_polynomial_weighted_crossings.md
 
 - File: [rank_audit_polynomial_weighted_crossings.md](rank_audit_polynomial_weighted_crossings.md)
 - Git blob: `45365b032885ea61e1dc03d1749df5fc58a6f2ae`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
+
+## rank_audit_reverse_tag_projection_time_regularity.md
+
+- File: [rank_audit_reverse_tag_projection_time_regularity.md](rank_audit_reverse_tag_projection_time_regularity.md)
+- Git blob: `65e7f626ec6ad1ed282017b7b94d3bcf5dbb77ea`
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## rank_audit_separated_cohort_current.md
 
 - File: [rank_audit_separated_cohort_current.md](rank_audit_separated_cohort_current.md)
 - Git blob: `ff8139b3e5edf7e7a96c227b698a4a19ad04ddfc`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## rank_audit_separated_entropy_bv.md
 
 - File: [rank_audit_separated_entropy_bv.md](rank_audit_separated_entropy_bv.md)
 - Git blob: `3ef7c2b58cf9927b7ae2b4099b6585d26acfda2f`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## rank_audit_tagged_threshold_algebra.md
 
 - File: [rank_audit_tagged_threshold_algebra.md](rank_audit_tagged_threshold_algebra.md)
 - Git blob: `87b25a12970a856b362a12a428543a484f5daac9`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## rank_audit_weighted_source_clock.md
 
 - File: [rank_audit_weighted_source_clock.md](rank_audit_weighted_source_clock.md)
 - Git blob: `6c24440de2b9e82dfdda83ba9e0121c4e7bc3339`
-- Written independent audit of the candidates and frozen versions named inside; its verdict and exact scope govern. No unrestricted target claim.
+- Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
 ## rank_averaged_borel_feedback_realization.md
 
@@ -782,6 +896,12 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 - Git blob: `182a4ae362b36c0fe74b7b837acc25ab3f7430a4`
 - CHECKED CMS two Cantor streams: proportional comparable Hessians do not give a scalar or uniformly Lipschitz common Minty entropy map. An auxiliary geometric test, not an admissible kinetic target counterexample.
 
+## rank_conditional_pressure_clock_power.md
+
+- File: [rank_conditional_pressure_clock_power.md](rank_conditional_pressure_clock_power.md)
+- Git blob: `696ff621b8c548e45dabe3e0ce880140ca53251b`
+- CHECKED CCP extends actual WSC moments to arbitrary FIRST-path stopping times. Local weighted-clock Holder exponents below eta and all-pressure two-time/sliding energy, with no source-overlap or Markov premise. No unweighted or receiving derivative bound.
+
 ## rank_cone_current_vacuum_countertest.md
 
 - File: [rank_cone_current_vacuum_countertest.md](rank_cone_current_vacuum_countertest.md)
@@ -811,6 +931,12 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 - File: [rank_extreme_occupation_sourced_uniqueness.md](rank_extreme_occupation_sourced_uniqueness.md)
 - Git blob: `3f0538e8451315384d70d951d44146c414594a29`
 - CHECKED EOS global compact controlled-FP class and Choquet decomposition preserve BOTH Borel graph and feedback supports. An extreme replacement has dominated homogeneous/sourced flow and full born-path uniqueness, including mixed randomized stopping comparisons. No universal right family asserted.
+
+## rank_general_clock_densities_and_source_age.md
+
+- File: [rank_general_clock_densities_and_source_age.md](rank_general_clock_densities_and_source_age.md)
+- Git blob: `386d9853815bc88bb15283f6f843648ec6643a34`
+- CHECKED GCD continuous intrinsic clock RN theorem and full pressure entire marked-path bridge product, including singular pressure. Exact source-age transfer needs explicit source-phase overlap; offgraph bridge means remain distinct.
 
 ## rank_hinge_entropy_bv_chart.md
 
@@ -853,6 +979,12 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 - File: [rank_proportional_hessian_source_criterion.md](rank_proportional_hessian_source_criterion.md)
 - Git blob: `2a8d541bbedbaf3a7ddcefcc3519be47a3614ec8`
 - CHECKED actual BCR label has aligned momentum and proportional physical Hessian. A precise three-state deterministic Cantor split refutes uniqueness/sign propagation from common Hessian direction and convex splitting alone. Its atomic-time source is not admissible; actual diffuse-source distinction remains. Root IBA audit.
+
+## rank_source_clock_future_factorization.md
+
+- File: [rank_source_clock_future_factorization.md](rank_source_clock_future_factorization.md)
+- Git blob: `00307c95ab64e61b39b086b073024c24a77422eb`
+- CHECKED SCF actual future kernels at all weighted pressure and true annular sources agree on their PHASE overlap. Continuous clock/source-jump comparison is a reverse compensator with nonzero jump-square term.
 
 ## rank_source_full_clock_on_ac_sources.md
 
@@ -908,6 +1040,12 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 - Git blob: `b40786885d808701d06e2343a180cf8740c30e59`
 - CHECKED proper-CIE W1p lifts for bounded actual past/source tags. Inverse-speed/count moments pay tag secants; the regular-pressure anchored endpoint has the ordinary conditional tag distribution. No singular-pressure restriction.
 
+## rank_temporal_sobolev_pressure_pairing.md
+
+- File: [rank_temporal_sobolev_pressure_pairing.md](rank_temporal_sobolev_pressure_pairing.md)
+- Git blob: `ec9bddb033f06dea4dfbcf8f1b9ec6e8f39b214d`
+- Written research note or supporting material; inspect its internal status, exact hypotheses and audits before relying on a claim.
+
 ## rank_threshold_entropy_curve_identity.md
 
 - File: [rank_threshold_entropy_curve_identity.md](rank_threshold_entropy_curve_identity.md)
@@ -944,6 +1082,12 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 - Git blob: `8fcfe164639061609d024421e6f734541b6fc00c`
 - CHECKED independent root reconstruction of FTC/FAC/OBL/TLH/FPR, including all chronology signs, future-source rate limit, crude young-debt payment and its two exact nonclosing distinctions.
 
+## root_anchored_gaussian_trace_audit.md
+
+- File: [root_anchored_gaussian_trace_audit.md](root_anchored_gaussian_trace_audit.md)
+- Git blob: `2c0351bde3c4855409ea91df2fd7d85a4fb5fcfc`
+- Root complete independent AGT reconstruction, including root-dependent latent selection, Gaussian likelihood ratio, variable-slope L1 kernels, Borel carrier assembly and exact regular CTI consequence.
+
 ## root_autonomous_factorized_holder_audit.md
 
 - File: [root_autonomous_factorized_holder_audit.md](root_autonomous_factorized_holder_audit.md)
@@ -961,6 +1105,12 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 - File: [root_canonical_product_and_receiver_audit.md](root_canonical_product_and_receiver_audit.md)
 - Git blob: `e49608c2645421eaba11d09b71103864bb888c2b`
 - CHECKED independent root reconstruction of CPP and BMC at frozen candidate blobs: strong coupled-rank conditional operators and determinant passage; singular receiver pushforward and actual uniform source/residual bounds.
+
+## root_clock_bridge_and_regular_stress_audit.md
+
+- File: [root_clock_bridge_and_regular_stress_audit.md](root_clock_bridge_and_regular_stress_audit.md)
+- Git blob: `76f0580cef701600bb4e708e2c2933419af44ef8`
+- Root full reconstruction of SCF/GCD/FSC/QEV/RTS, retaining phase overlap, source jump-square, actual time coordinate, source faces, fixed-h tails and receiving derivative debt.
 
 ## root_direct_and_rank_first_audit.md
 
@@ -998,17 +1148,29 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 - Git blob: `b53c796078ddda14d06cb702739a65e017425308`
 - CHECKED actual fixed-weight reversible evolution: finite-jump weighted contractions, full-energy passage, tx-mollification and weak-trace duality uniqueness, original measurable-row law, kernel smoothing, stopped-law interface and periodic-orbit local extension.
 
+## root_focal_state_and_signed_gap_audit.md
+
+- File: [root_focal_state_and_signed_gap_audit.md](root_focal_state_and_signed_gap_audit.md)
+- Git blob: `3edbda6c4b4c33fb94c119764033175796ba96d5`
+- Root independent FCS state-speed and ESG fixed-gap even-source cancellation audit; positive-q, nonzero-gap and fixed receiving-test scopes retained.
+
 ## root_history_label_weighted_stochastic_identity.md
 
 - File: [root_history_label_weighted_stochastic_identity.md](root_history_label_weighted_stochastic_identity.md)
-- Git blob: `80427cca7c72992bf9a4c53b0cf7472b46b5ef75`
-- CHECKED HLS weighted partner identity for actual history labels with aligned label/momentum decompositions and stated moments. Covers BCR and uncapped ASP labels at fixed age. Does not pay the signed inverse-gap tag difference.
+- Git blob: `617c97535cd05ddb45f79587aea8d39d56a47740`
+- CHECKED HLS actual history-tag partner identity and fixed-age BCR/ASP applications. BCR injection CORRECTED to lambda/h at 15:29; general drift-based theorem unchanged. Explicit correction receipt retained.
 
 ## root_interval_base_and_sector_audit.md
 
 - File: [root_interval_base_and_sector_audit.md](root_interval_base_and_sector_audit.md)
 - Git blob: `cc523edd1565180dc22bda75656070ec86485e35`
 - CHECKED independent root reconstruction of SIE/BCR/SWA/NSW/VWG/MCL/PHS at frozen versions, preserving trace, moment, weight and observation scopes and the exact unproved current.
+
+## root_interval_current_and_clock_power_audit.md
+
+- File: [root_interval_current_and_clock_power_audit.md](root_interval_current_and_clock_power_audit.md)
+- Git blob: `22c426307454ed04288520dee7f32c26f200b985`
+- Root independent RID/CCP audit: actual endpoint cones, all-gap distribution, signed source cancellation, arbitrary first-path stopping clock estimates and full-pressure energy.
 
 ## root_markov_anchored_clock_audit.md
 
@@ -1031,8 +1193,8 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 ## root_paired_focal_source_audit.md
 
 - File: [root_paired_focal_source_audit.md](root_paired_focal_source_audit.md)
-- Git blob: `5879995fb114b28669402eadafe2f1c12d6980b4`
-- Root independent audit of PEC/FSI/ATC: even birth cancellation, actual two-arm futures and exits, fan estimate limits, full phase source transformation, stopping-time clock and qualified ambient formula, exact covariance stress.
+- Git blob: `d72531aeaa1203f45a17b89d1ce50039074fb549`
+- Root PEC/FSI/ATC audit, with explicit later correction of BCR injection to lambda/h. Pairing, focal source/clock, factor-two and q-degeneration scopes retained.
 
 ## root_partial_current_and_tag_payment_audit.md
 
@@ -1075,6 +1237,12 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 - File: [root_quantile_source_response_audit.md](root_quantile_source_response_audit.md)
 - Git blob: `50715c97a7c837bb0221fa47300003f8c37693af`
 - CHECKED root reconstruction of QSR1–8 against QHI/RLV and RSP, emphasizing pre-source compensation, good-age qualifiers, exact variance, every-age endpoint bound and remaining receiver concentration.
+
+## root_reverse_tag_projection_time_regularity.md
+
+- File: [root_reverse_tag_projection_time_regularity.md](root_reverse_tag_projection_time_regularity.md)
+- Git blob: `eacae5558c9439cc69b388ce28d617a61194bec3`
+- CHECKED RTP reverse conditional-martingale representation of ordinary additive-source mean. Local L2 time increments O(delta(lambda/h+lambda^2)), global 1+T/h factor, and capped regular linearized-root O(epsilon) freeze. No spatial derivative bound.
 
 ## root_rough_velocity_weight_smoothing.md
 
@@ -1123,6 +1291,12 @@ Window: 08:37:06–16:37:06 UTC. Seventh material snapshot prepared at 2026-11-0
 - File: [root_source_traces_and_affine_flag_audit.md](root_source_traces_and_affine_flag_audit.md)
 - Git blob: `18bc7ec6cc14876dee7c94512c19b6ba4052828c`
 - CHECKED reconstruction of TSL, PSP, CSP, TNC, whole-source escape and multiplicative affine entropy identities. Keeps proper-CIE and finite-variation restrictions and separates pre-source from receiving traces.
+
+## root_temporal_trace_and_focal_entrance_audit.md
+
+- File: [root_temporal_trace_and_focal_entrance_audit.md](root_temporal_trace_and_focal_entrance_audit.md)
+- Git blob: `ee284582474592eba51f232c3cbf13400c2bec7e`
+- Root complete RCT/ZFE reconstruction, distinguishing canonical temporal clock traces from offgraph ordinary values, and bare zero-speed focal solutions from actual common-coordinate dynamics.
 
 ## root_universal_source_and_current_audit.md
 

@@ -46,9 +46,9 @@ bound for every p<6 and a vanishing label tail. The same estimate
 controls the limiting meeting sum. The dense-time identification is
 then indistinguishable before any genuine source interval is selected.
 
-The two applications have the correct drifts. Under BCR's Q law the
+The two applications use the following drifts. Under BCR's Q law the
 A rate is 2lambda and its reset has jump (1/h-T_pre)/2, giving
-b_T=lambda-(1/h+lambda)T. For ASP the jump is 1/h at rate lambda,
+b_T=lambda/h-(1/h+lambda)T. For ASP the jump is 1/h at rate lambda,
 giving b_T=(lambda-T)/h. In both cases the same jump's velocity mark
 is even and the label increment is mark-independent, so its predictable
 covariance with V is zero. Therefore b_VT=Vb_T as stated. Other
@@ -68,3 +68,15 @@ The author subsequently corrected only the supporting AES hash in
 HLS. The revised HLS blob is
 `80427cca7c72992bf9a4c53b0cf7472b46b5ef75`; its proof is unchanged,
 so the same audit verdict applies.
+
+Correction recorded at 2026-11-02 15:34 UTC: the first version of this
+audit repeated HLS9's missing factor 1/h in the constant part of the
+BCR drift. Direct independently detected it. Multiplying the rate
+2lambda by the reset increment (1/h-T_pre)/2 and adding -T/h gives
+lambda/h-(1/h+lambda)T, as displayed above. BCR's original formula
+a_h*kappa_h already has the correct value lambda/h. The abstract
+HLS1--6 identities, the aligned relation b_VT=V*b_T, and the fixed-h
+moment verification are unchanged. The application line in the frozen
+HLS source and the earlier version of this audit must be read with
+this correction; the original assertion that both explicit application
+drifts were correct was an audit error.

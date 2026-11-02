@@ -107,10 +107,14 @@ tagged first-moment equation, using q_t=u_m and u_t=-pi_m, gives
 One u_m j comes from differentiating qj and the other from the flux;
 the injection ell cancels exactly. Weighted Cauchy--Schwarz in T dnu
 gives q j^2/a<=p_T, hence q j^2/(aD)<=2 sigma_T. The affine source
-constants for ASP and BCR match their actual labels.
+injection is ell=lambda/h for BOTH ASP and BCR. Their deaths are kappa=1/h and kappa=1/h+lambda respectively. The earlier ATC BCR application had omitted 1/h in ell; that display and the earlier blanket match assertion are corrected here. The displayed covariance equation is unchanged because ell cancels exactly.
 
 This control degenerates at q=0. The equation contains pi a_m, not
 the entropy current j a_m, and the stress derivative cannot be discarded
 from an L1 bound on the stress. The remaining nonlinear chain rule is
 still a distinct obligation. These exact paired/focal/covariance objects
 are useful inputs for that next calculation, not a completed argument.
+
+## Application-normalization correction
+
+The original audited ATC blob 8dcd2ae831b128470e1f46d800e37e4482601e64 had an incorrect explicit BCR injection ell=lambda. The corrected ATC blob is 37bb0dc399c61475e7bab29791f9d46d49a8476d, with ell=lambda/h. The general aligned affine equations and the factor-two calculation above are unchanged. This correction was identified by the direct worker at 15:29 UTC and independently recomputed by root from the true reset.

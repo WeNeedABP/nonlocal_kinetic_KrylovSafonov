@@ -145,8 +145,8 @@ Use BCR's Q law and label T=B_h, with 0<=B_h<=1/h. Its selected
 A rate is 2 lambda; its reset is (B_pre+1/h)/2 and its between-event
 drift is -B/h. Hence
 
-  b_T=lambda-(1/h+lambda)T,
-  b_VT=V[lambda-(1/h+lambda)T].                    (HLS9)
+  b_T=lambda/h-(1/h+lambda)T,
+  b_VT=V[lambda/h-(1/h+lambda)T].                    (HLS9)
 
 The equality for b_VT uses the zero mean of the even A mark: the
 predictable jump covariance of T and V is exactly zero. The reset
@@ -199,3 +199,7 @@ Supporting versions: AES bd8d836d137b6a4711e26ef4ac6fa45b6b5ee3b8;
 ASP 6f025da1e7d5bfcc529965bae51f471fc5e10d4e;
 BCR 9adf2e6c7203309204d76607863798231a1ff216;
 WCP 5bcb52cbbf46275b1e57798ebeffcb5b6f1038ca.
+
+## Normalization correction recorded during the same window
+
+At 15:29 UTC the direct worker detected that the explicit BCR application in HLS9 had omitted the factor 1/h in its injection. The correct drift is lambda/h-(1/h+lambda)T, since the reset jump is (1/h-T_pre)/2 at rate 2lambda, in addition to decay -T/h. The product drift has the same correction. The original BCR formula a_h kappa_h equals lambda/h and was already correct. HLS1--8 are stated for the full actual drifts and are unchanged; the fixed-h integrability application remains valid. The earlier application display and the audit that repeated it must not be used without this correction.

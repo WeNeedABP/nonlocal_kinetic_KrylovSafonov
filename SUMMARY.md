@@ -1,3 +1,39 @@
+# Eighth milestone — regular observation traces and full clock bridges
+
+Snapshot: 2026-11-02 15:33:39 UTC. The fixed 08:37:06–16:37:06 UTC research window remains ACTIVE. The unrestricted target remains unresolved.
+
+EIGHTH MILESTONE — REGULAR OBSERVATION DEBTS REMOVED; FULL CLOCK BRIDGES AND TEMPORAL TAG TRACES PAID: AGT proves strong L1 convergence of actual ROOT-selected regular anchored Gaussian tube densities, using fixed-gap root linearization, WCP uniform integrability and ECI's AC clock. The exact shared-noise likelihood ratio transfers FULL posterior recovery to the roots. Both regular CTI defects therefore vanish separately: observation center c=u and posterior tag mean a equals its ordinary mean. QEV gives zero regular limit of the q-weighted quadratic tag flux; RTS identifies the remaining off-endpoint stress, while its rough derivative remains.
+
+SCF compares actual pressure/source future kernels on their phase overlap and retains the jump-square term in the reverse source compensator. GCD extends ECI to ANY intrinsic continuous L2 reference clock. The full weighted pressure, including singular pressure, factors into two ENTIRE marked-path clock bridges conditional on its phase pair. Offgraph bridges are not ordinary bridges. Exact source-age transfer to a continuous clock additionally requires explicit phase-source domination.
+
+RTP represents the ordinary additive-source conditional mean as a reverse conditional martingale plus the actual future count. On 2h windows its squared time increments are O(delta(lambda/h+lambda^2)); a finite cover avoids exp(T/h). RCT proves that the regulated version has a canonical TEMPORAL trace on every intrinsic continuous clock, equal to its actual clock-bridge tag mean by past/future conditional variance. This includes singular pressure but does not identify an arbitrary ordinary value at an offgraph state. Its spatial/rank derivative is still unpaid.
+
+RID gives the canonical ALL-GAP observed signed current as a time derivative of a small oriented-rank-interval measure plus a finite age term, with all faces. On fixed finite-density positive-q source cohorts, genuine even marks cancel this distribution against fixed smooth tests. This does not define an absolutely summable pair secant or admit the changing entropy-gradient test. CCP strengthens WSC to arbitrary first-path stops, giving weighted-clock Holder regularity and full-pressure time energy without source-phase domination.
+
+FCS makes the focal inverse speed a state coefficient. FSC changes to an available positive spatial clock, restoring uniformly comparable velocity noise while keeping the positive singular spatial current and exact common time coordinate. ZFE identifies the actual birth clock germ, including zero speed at critical q=0 births; its vertical zero-activity calibration solves only the bare generator and is not a physical competitor.
+
+CORRECTION: the explicit BCR injection in HLS9, its current audit, and the ATC application had omitted 1/h. The correct injection is lambda/h (reset (B+1/h)/2 at rate 2lambda). BCR's original a_h kappa_h was correct. HLS's full-drift theorem and ATC's aligned stress equation are unchanged; corrected displays and explicit audit receipts are retained. The unrestricted Holder target is still unresolved.
+
+## Evidence and exact continuation
+
+- [Root Gaussian trace audit](research/2026-11-02-window/root_anchored_gaussian_trace_audit.md): three independent checks of the new regular trace, with actual-root selection and full posterior.
+- [Clock/stress assembly audit](research/2026-11-02-window/root_clock_bridge_and_regular_stress_audit.md): SCF/GCD, source-age transfer, spatial focal clock, QEV and RTS.
+- [Interval/clock-power audit](research/2026-11-02-window/root_interval_current_and_clock_power_audit.md): all-gap distribution and conditional full weighted-clock energy.
+- [Reverse tag time regularity](research/2026-11-02-window/root_reverse_tag_projection_time_regularity.md) and [temporal/focal audit](research/2026-11-02-window/root_temporal_trace_and_focal_entrance_audit.md): actual reverse projection, all-clock temporal trace and exact focal birth germ.
+- [Source index](research/2026-11-02-window/SOURCE_INDEX.md) records frozen versions, correction receipts, hypotheses and audit status.
+
+1. Actual base entropy: prove a uniform signed C/h upper bound for ASP/BCR's individual base transport current after observation removal at EACH fixed age h. AGT removes the regular center/posterior defects, QEV pays the regular weighted square, and RID defines the all-gap current distribution. None yet legitimizes its pairing with the changing rough rank derivative of log(1+a_h).
+2. Singular/current closure: full singular-pressure path bridges and temporal tag traces are now identified relative to THEIR OWN clocks. Obtain the required nonlinear receiving chain rule, inverse-gap cancellation or equivalent signed entropy estimate there. A clock bridge is not an ordinary offgraph conditional mean, and a source jump is not a continuous clock.
+3. Focal alternative: use bounded full-phase birth together with the ACTUAL common time coordinate, strict inverse clock and true exits to rule out graph-supported active occupation. The state speed may vanish; the spatial-clock equivalent retains a positive singular transport current. The bare vertical competitor violates the actual time coordinate and proves no physical nonuniqueness.
+4. Replacement/source conventions: use one EOS-selected actual law and rebuild every partner, rank and source. Source-age clock transfer needs its explicit postjump phase-overlap premise. True source tag jumps and reverse jump-square terms remain. No old base-source substitution is allowed.
+5. Direct/negative alternatives: the common-weight/sector/reversible theorems retain their proved extra premises. A negative resolution still requires one fixed structural tuple and an admissible bounded classical sequence defeating EVERY Holder exponent. The static/Cantor/focal/Markov calibrations are not such a sequence.
+
+Next executable action: Use RTP/RCT reverse projection to derive an exact convex entropy balance with the ACTUAL post-source temporal trace and its martingale/jump remainder; compare it to ASP's base-current identity. Test whether CCP/RTP time regularity gives a legitimate compensated pairing for RID. Preserve source-phase overlap, offgraph traces, singular pressure and true time faces.
+
+The preceding summary history follows unchanged.
+
+---
+
 # Seventh active milestone — 2 November 2026
 
 The exact unrestricted Holder target remains UNRESOLVED. The fixed research window is still ACTIVE: 08:37:06–16:37:06 UTC. This milestone records a checked auxiliary advance that removes the former right-process realization premise from one important trace calculation.
