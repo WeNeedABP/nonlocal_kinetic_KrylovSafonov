@@ -25,8 +25,9 @@ If
 
 then all BPT conditional crossing and buffered time-tube conclusions
 hold with trace exponent p_0=1+q. This is an explicit sufficient
-criterion, not a claim that the set of admissible q has a single
-unproved threshold or that this barrier is optimal.
+criterion. The later note `lower_activity_pucci_power_threshold.md`
+proves that this scalar test has a unique threshold by strict
+monotonicity of A_q/q; no optimality among kinetic barriers is claimed.
 
 The admissible set is nonempty. For sigma>1, at q=1 the increment is
 2(w-1)_+, so its integral is 2lambda/[sigma(sigma-1)]>0; continuity

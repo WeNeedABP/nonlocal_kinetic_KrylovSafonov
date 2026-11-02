@@ -200,3 +200,30 @@ This is a SIGNED upper-bound reduction, not the assertion P_phys=P_A
 or an absolute estimate of Q_G. It uses SGC's spanning angular lower
 activity and natural cutoff, in contrast to FSC1--5's fixed-cutoff
 version. The actual Student shear estimate FSC7 remains unresolved.
+
+## FSC7. The fixed master clock also permits a Student-only upper criterion
+
+At the O(1/h) precision needed in FSC5, the fixed master clock can
+already use FSC3. Its L_v^Doob is the ordinary nonnegative COMMON
+heat loss of the actual terminal-Doob pair with its physical prior
+held fixed during the extra vertical Gaussian addition, exactly as
+defined in RFS6. It is not a bare Palm-prior Bregman. Bounded velocity
+scores give
+
+    0<=L_q^vertical(U_D)<=C_d tau q N_D/R^2.
+
+The conditional recent mass N_D is bounded uniformly by N_*. Since
+the other common heat loss L_tilt^Doob is nonnegative, FSC3 implies
+
+    int_0^T0 E P_G ds
+       <=int_0^T0 L_v^Doob ds+int_0^T0 |e_j| ds
+       <=C_(R,T0) c1 N_*+C_T/h.                     (FSC8)
+
+Thus a signed upper bound of the form FSC7 for P_A ALONE also suffices
+in the fixed-cutoff family, after this explicit additional O(1/h)
+payment. No lower bound on P_G, no absolute bound for it and no
+uniform inverse moment over finite bands is used. The actual incoming
+Palm-prior cost remains the separate PRV term already included in
+FSC1. The natural-cutoff SGC version is stronger, paying a quantity
+that tends to zero; it is not necessary for this conditional closing
+criterion. Both versions leave the same Student shear premise open.

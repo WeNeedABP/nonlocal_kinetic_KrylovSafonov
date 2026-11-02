@@ -84,7 +84,10 @@ a^(alpha-1)exp(-a-c/a) gives
     E[1/a|u]<=1/(alpha-1),
     c E[1/a^2|u]<=1.                               (GGS7)
 
-The formulas hold at c=0 by direct Gamma integration. The Gaussian
+At c=0 the expression c E[1/a^2] means the integral of c/a^2,
+which is zero; it is not a product of zero with a possibly infinite
+unweighted inverse second moment. The remaining formulas follow there
+by direct Gamma integration. The Gaussian
 score and Hessian formulas consequently yield
 
     |grad p_(k,R)|<=R^(-1) p_(k,R),
@@ -116,7 +119,7 @@ For every 0<sigma<2,
     J_R(w)<=C_(d,sigma) R^sigma |w|^(-d-sigma).     (GGS10)
 
 One proof compares the mixture weights: exp(-a)<=C_sigma a^(-1-sigma/2).
-The resulting Gaussian mixture is the exact stable density up to its
+The resulting Gaussian mixture is the exact stable Levy density up to its
 constant and the scaling R^sigma. Thus a GLOBAL stable lower row
 contains a fixed positive multiple of the constant jump law
 2k J_R(w)dw, at rate of order lambda R^(-sigma). This channel can be

@@ -1,0 +1,30 @@
+{
+  "scope": "sigma=2 logarithmic limit; finite grid only",
+  "grid": [
+    -100,
+    100,
+    200001
+  ],
+  "rows": [
+    {
+      "shift": 0.5,
+      "sampled_b_lower": 10775.744503953181,
+      "sampled_b_upper": -111263.15423947675
+    },
+    {
+      "shift": 0.75,
+      "sampled_b_lower": 3.8470861512514984,
+      "sampled_b_upper": 3.727651173348372
+    },
+    {
+      "shift": 1.0,
+      "sampled_b_lower": 2.3741092156076498,
+      "sampled_b_upper": 3.0
+    },
+    {
+      "shift": 1.2,
+      "sampled_b_lower": 2.159439839968593,
+      "sampled_b_upper": 2.4048249956942347
+    }
+  ]
+}

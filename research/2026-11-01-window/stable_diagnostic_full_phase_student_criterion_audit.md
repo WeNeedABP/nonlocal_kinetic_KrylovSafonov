@@ -81,3 +81,23 @@ a bound. In particular the exact shear endpoint cost still scales
 as inverse shear-interval length, and a macroscopic interval with
 comparable covariance requires a genuine spatial observation scale.
 The fixed-h fine criterion is not obtained from that coarse scale.
+
+## E. The fixed-master-clock Student-only criterion
+
+Extended receipt: FSC `e2f1b6e1ec7e9d3aa903be0b375acf6f4faf0323`.
+Its new FSC7 is correct. The L_v in the approximate GHC identity is
+exactly RFS6's ordinary common vertical heat loss with the actual
+Doob prior held fixed. It is nonnegative and bounded by C_R q N
+through the uniform velocity Fisher bound. The other common loss
+L_tilt is nonnegative. Therefore
+
+    integral E P_G <= integral L_v+integral |e|
+                         <=C_R,T c1 N_*+C_T/h.
+
+This uses only the finite first-q moment of the fixed master clock
+and the already proved PSR response estimate. Thus at the O(1/h)
+precision of the criterion, an upper bound for the signed Student
+shear current alone suffices even without the natural cutoff. The
+natural-cutoff SGC estimate is a stronger vanishing payment, not a
+necessary hypothesis for this reduction. Neither version establishes
+the remaining Student current upper bound.
