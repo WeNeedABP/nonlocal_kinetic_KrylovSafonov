@@ -1,3 +1,39 @@
+# Seventh active milestone — 2 November 2026
+
+The exact unrestricted Holder target remains UNRESOLVED. The fixed research window is still ACTIVE: 08:37:06–16:37:06 UTC. This milestone records a checked auxiliary advance that removes the former right-process realization premise from one important trace calculation.
+
+## Extreme occupation selection preserves the graph
+
+ABR realizes the averaged deterministic Borel phase row with the original marginals and attaches a genuine even annular source. Its primary superposition theorem supplies a martingale law, not a Markov state process. MSO records why fixed-marginal weak compactness and finite-grid Markovization alone cannot repair that distinction, including an explicit bounded-rate strong-Markov approximation whose limit is not Markov.
+
+EOS takes a different route. Its GLOBAL controlled-forward-equation class is compact and convex, with moments supplied by the dynamics rather than an artificial saturated budget. Apply the compact metrizable Choquet theorem to the original full action occupation dt mu delta_k. Barycentric equality is equality of finite measures, so two nonnegative Borel zero costs pass to almost every extreme component: the ordinary velocity graph and the fixed feedback-row graph. No weak closure of the graph-constrained subclass is needed.
+
+The selected component retains the same graph, feedback row and initial distribution, although later marginals may differ. Positive and negative dominated perturbations prove uniqueness of homogeneous and common-source forward flows. A separate cylinder induction proves equality of entire born-path laws, including source atoms and random birth times. This yields conditional future independence at actual and independently randomized stopping times on their actual phase birth measures.
+
+## Direct identification of the regular clock
+
+Root ECI avoids a global right-process theorem. Let an intrinsic continuous L2 clock have mean phase measure a(t,z)dt mu_t(dz). Restrict to states with a<=n. Compare a finite uniform inverse-clock-level sample with an independent uniform ordinary-time sample, using a coin revealed in the initial filtration. The sourced-path uniqueness just proved identifies their conditional future laws on the common state support. Apply that equality to the UNTRUNCATED future tail of the difference between the clock and its state-density time integral. The continuous finite-variation square identity gives zero second moment. Increasing clock-level and state cutoffs, then using rational terminal times and continuity, proves pathwise clock equality.
+
+All three workers independently audited the frozen clock proof. EOS has two worker audits and the root assembly audit. Root and workers checked the exact primary superposition and Choquet statements. Buffered spatial nonatomicity is reproved for the selected law by FTC/PTC; a nonatomic barycenter is not assumed to have nonatomic components.
+
+## What is now available for the signed-current investigation
+
+EAF applies the result to PPA's regular anchored partner clock and to bounded marks of the entire independent partner path. It obtains the full anchored ordinary path bridge times off-pressure-path conditional product, without MAC's additional right-process premise. MAF's mixed Monge-Ampere polynomial factors and regular tag-geometry bounds therefore hold on this replacement law. Positive actual source pressure pays the centered component and the regular geometry mismatch at o(1/h).
+
+This is a replacement-law theorem. All marginals, partners, ranks, pressures and source labels are rebuilt from that one actual law. Source-Palm conditional futures start at the POSTJUMP phase. Their base projection being proportional to old occupation does not turn that phase into an ordinary graph state. Off-anchor phase clocks and singular pressure are still outside the AC mean-clock criterion. The remaining signed inverse-gap secant and receiving entropy derivative have not been bounded.
+
+## Paired and focal source objects
+
+PEC constructs genuine up/down source cohorts with identical birth measures. Their current difference cancels the birth boundary exactly and has a positive spatial component; both exit laws remain. A two-arm representation preserves each actual continuation without common-noise or backward-martingale assumptions. Short-time bracket estimates give interval fan concentration with an additive error, not total-variation overlap.
+
+FSI uses a quantitatively bi-Lipschitz focal chart to turn the retained source and mark into a bounded full-phase birth density. The genuine inverse y clock gives dz=W a dy and jump row aK. The scalar clock may vanish, and only its a-weighted occupation is constrained by the whole graph. Its ambient derivative formula is used only at paid differentiability points. ATC supplies the exact affine-tag covariance equation and a weighted square estimate paid by tagged pressure; the estimate degenerates at q=0 and does not by itself control the entropy current.
+
+## Continue
+
+The next actions are the actual signed source secant and nonlinear receiving test, the singular-pressure component, and a paired-source/active-clock argument using the now paid postjump source kernels. The common bounded-adjoint-weight, finite-square-sector and fixed-reversible Holder theorems remain unchanged in their additional-hypothesis scopes. No admissible fixed-tuple classical counterexample has been produced. The exact target is unchanged in checkpoint.md. All previous summaries follow intact.
+
+---
+
 # Sixth active milestone — 2 November 2026
 
 The unrestricted target remains UNRESOLVED. The new eight-hour window is ACTIVE with fixed start 08:37:06 UTC and deadline 16:37:06 UTC. This snapshot preserves new mathematical work and scope corrections; it is not an execution boundary.
