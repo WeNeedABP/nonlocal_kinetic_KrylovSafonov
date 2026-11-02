@@ -1,3 +1,21 @@
+# 2026-11-02 evening continuation — fourth research milestone
+
+**Target v1 remains unresolved; the fixed eight-hour window is ACTIVE until 2026-11-03 04:09:12 UTC.** Start: 2026-11-02 20:09:12 UTC. The exact target is unchanged in [launch_message.txt](launch_message.txt) and [checkpoint.md](checkpoint.md). [README.md](README.md) is the current overview; [SOURCE_INDEX](research/2026-11-02-evening/SOURCE_INDEX.md) identifies frozen versions and audit scopes.
+
+[RFX](research/2026-11-02-evening/copy_stable_regression_combined_transport.md) proves the all-order conditional stable-copy regression and combines coarse spatial transport with the positive copy debit in one covariance current. [LVM](research/2026-11-02-evening/trace_actual_local_velocity_moments.md) derives actual time-collapsed local q-th velocity moments for 1<q<1+sigma, paying the full spatial flux and removing velocity exits. For sigma>1 it also pays the original momentum/convex-potential interface. None of these statements asserts a joint phase or spacetime density.
+
+[EWR](research/2026-11-02-evening/root_exponential_rectangle_current_reduction.md) uses exp[-a(t+h)] and a positive initial copied-risk block. All four J faces are paid or favorable, apart from an arbitrarily small explicit final edge. Any sharp failure family must therefore sustain a strictly positive FULL-law weighted observed-velocity covariance current. A favorable upper estimate remains missing.
+
+[HCT](research/2026-11-02-evening/root_local_spatial_trace_higher_clock_cap.md) improves the spatial observation logarithmic rate on bounded windows to beta=q/(sigma+q)>1/2. A higher actual source cap has polynomially improved saturation tail, and LVM pays high velocities locally. The same rate holds for the outgoing observation X+hV plus independent stable spatial noise over 0<a<=C h^sigma, with all classifier flags retained. [JCB](research/2026-11-02-evening/copy_joint_dyadic_receiver_cap_budget.md) additionally pays the entire dyadic receiving-clock family through one sub-Gaussian actual-clock budget.
+
+[OCP](research/2026-11-02-evening/copy_outgoing_projection_and_amplitude_debit.md) cancels outgoing transport exactly. [ISR](research/2026-11-02-evening/entropy_isotropic_response_score_and_square_root_debit.md) proves a whole-row bounded isotropic response score and the stronger absolute current bound C h^(-1)sqrt(R e). Its local version retains the cutoff response and gives a true FIXED-hidden-prior amplitude telescope. The improved exponent is one half; changing h still changes the hidden shear X+hV. The genuine amplitude/shear balance and its characteristic boundary are the active next calculation, not a solved telescope.
+
+[CPT](research/2026-11-02-evening/trace_copy_fractional_pressure_identity.md) identifies the sigma>1 positive conditional copy pressure, together with its exact signed Hessian-refitting remainder. [FLG](research/2026-11-02-evening/entropy_first_source_logarithmic_geometry.md) pays the stopped-source geometry and asymptotically matches all high-annular first births, but its no-source terminal logarithmic transport cost remains unpaid. The old Minty tag-asymmetry gate, proper-class hypotheses and all failed/countertest scopes remain intact.
+
+[Root reconstruction](research/2026-11-02-evening/root_local_moment_and_current_audit.md) and independent worker receipts record the checks and disclose shared derivations. All prior historical summaries and supporting files are preserved below.
+
+---
+
 # 2026-11-02 evening continuation — third research milestone
 
 **Target v1 remains unresolved; the fixed eight-hour window is ACTIVE until 2026-11-03 04:09:12 UTC.** Observed start: 2026-11-02 20:09:12 UTC. The exact problem remains [launch_message.txt](launch_message.txt), preserved verbatim in [checkpoint.md](checkpoint.md). [README.md](README.md) is the concise current overview; [SOURCE_INDEX](research/2026-11-02-evening/SOURCE_INDEX.md) records versions and audits.

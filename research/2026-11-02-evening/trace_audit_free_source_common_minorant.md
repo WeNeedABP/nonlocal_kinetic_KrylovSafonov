@@ -2,8 +2,9 @@
 
 Date: 2 November 2026. Auditor: `/root/trace_geometry`.
 Source: `entropy_free_source_common_minorant.md`, final frozen blob
-`9159df613c7240d9859af02c64aac94d795b8240`.
-Verdict: **NO_GAP_FOUND in FCM1--6.**
+`ee66a906a68eb65d12fa3de8e548b38e25aa2fb1`.
+Verdict: **NO_GAP_FOUND in FCM1--7.** FCM1--6 were first audited
+at `9159df613c7240d9859af02c64aac94d795b8240` and are unchanged.
 
 The actual even annular channel is obtained by legitimate thinning under
 the full stable lower row. Ordinary compensation is first applied with
@@ -50,3 +51,27 @@ has guaranteed coefficient of order v_*^-sigma log v_*. Both vanish in
 their respective limits. No contradiction with an arbitrary O(alpha)
 source error follows without an additional quantitative balance. The note
 does not substitute free overlap for actual future communication.
+
+## Supplemental audit of the first-source cap, FCM7
+
+The strict condition v_*>3R gives a=v_*-R>2R. A path whose entire velocity
+range stays in [-R,R] cannot have a physical jump of size at least a;
+its marked source count is therefore zero throughout. The predictable
+first-source flag consequently equals one on every retained good path.
+Compensating with that flag FIRST and only then restricting the resulting
+nonnegative measure preserves the previously proved minorant exactly.
+There is no new cap-probability loss and no future indicator inside the
+actual compensation identity.
+
+The first-event actual clock has total mass at most one. The optional
+postvalue identity, or optional sampling of M_T against the retained-past
+signed indicator 1_(tau<=T)sgn(M_tau-I), pays its entire absolute source
+fidelity by E|M_T-I|. This includes the actual postjump phase and original
+unclipped martingale; its clipped deficit and overshoot supply O(alpha).
+The same joint birth-submeasure disintegration remains legal.
+
+Together with BCM this yields FCM14 with a genuine O(alpha) upper bound
+for this particular first-source fidelity. Its final quantitative warning
+is still necessary: the guaranteed minorant-times-logarithmic-gain
+coefficient tends to zero as v_* increases and has not been shown to exceed
+the terminal-error constant. The cap pays an interface, not that inequality.

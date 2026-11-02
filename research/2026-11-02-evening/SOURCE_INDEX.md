@@ -1,6 +1,6 @@
 # Evening source index — active window
 
-Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Second milestone prepared after 21:14 UTC. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
+Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Fourth milestone prepared after 23:10 UTC; historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
 
 ## root_initial_results_audit.md
 
@@ -215,3 +215,59 @@ Publication receipt: [publication_milestone_1.json](publication_milestone_1.json
 - [trace_audit_spatial_flux_and_poisson_trace.md](trace_audit_spatial_flux_and_poisson_trace.md), blob `815b62516a3082a75eea2fd8444795c26dc5308f`. Independent audit receipt; its exact reviewed source version and scope are recorded inside.
 
 Publication receipt: [publication_milestone_2.json](publication_milestone_2.json) verifies main at `b47418a3e76c94cd9bf29f53a919e954b5f2c848`; third-milestone publication is recorded only after remote verification.
+
+
+## Fourth milestone: local moments, one weighted current, and stronger outgoing response
+
+Prepared during the still-active window after 23:10 UTC. Exact candidate versions below are frozen by their git blob hashes; a later extension is not automatically covered by an earlier audit. The unrestricted target remains unresolved.
+
+- [copy_stable_regression_combined_transport.md](copy_stable_regression_combined_transport.md), blob `cd664878fda2f2c87b4d00c6335671ec2b8bf451`. CHECKED (RFX1–7): all-order conditional regression, exact combined spatial flux, true faces, and bounded hidden-feature interface; no covariance sign.
+
+- [copy_audit_conditional_copy_moments.md](copy_audit_conditional_copy_moments.md), blob `c6ed57fa4bf52de1a27c43872cbe4827a2f63fcc`. CHECKED: independent CVM conditional-moment and regression audit at its stated frozen version.
+
+- [trace_additive_copy_conditional_velocity_moments.md](trace_additive_copy_conditional_velocity_moments.md), blob `de3bb457be277d25b7fa623c27209ab1cc588249`. CHECKED (CVM): conditional copy velocity moment exists exactly for q<1+sigma; no global moment claim.
+
+- [trace_audit_stable_regression_combined_transport.md](trace_audit_stable_regression_combined_transport.md), blob `fa752b2494775cd7f9731155eb771f15ce76f181`. CHECKED: independent RFX1–6 and supplemental RFX7 audit; exact versions retained inside.
+
+- [trace_actual_local_velocity_moments.md](trace_actual_local_velocity_moments.md), blob `392218b671a000b76293d4c4ff4bb8128d121443`. CHECKED (LVM1–6): derived actual time-collapsed local q moments, observation-local bounds, full signed un-killed balance, and sigma>1 momentum/convex potential.
+
+- [copy_audit_actual_local_velocity_moments.md](copy_audit_actual_local_velocity_moments.md), blob `58d6a78ae97aaff56a90163060108b1d7c9883ff`. CHECKED: independent reconstruction of LVM1–6, including the full q range and the capped information exponent.
+
+- [root_exponential_rectangle_current_reduction.md](root_exponential_rectangle_current_reduction.md), blob `eef042befe06f2fde5a5e206bba7b154bb39a08b`. CHECKED (EWR1–6): D-invariant exponential weights and positive initial copied risk isolate one necessary positive full-law signed covariance current. Its upper bound is unproved.
+
+- [copy_audit_exponential_rectangle_reduction.md](copy_audit_exponential_rectangle_reduction.md), blob `84f52238354e666d0c457e47618c71e985352958`. CHECKED: independent EWR audit, including all faces, order of choices and exact un-killed extension.
+
+- [root_local_spatial_trace_higher_clock_cap.md](root_local_spatial_trace_higher_clock_cap.md), blob `3ef54b65fbe7918bba6f1510718d269112249297`. CHECKED (HCT1–5): higher actual clock cap and derived local moments give beta>1/2 spatial and outgoing risk on bounded windows; wide amplitude wedge and corrected classifier constants retained.
+
+- [trace_audit_local_trace_higher_clock_cap.md](trace_audit_local_trace_higher_clock_cap.md), blob `abd040736c87b04c26327fdc764c2840dddccd26`. CHECKED: independent HCT1–4 audit at its frozen pre-extension version.
+
+- [entropy_audit_outgoing_local_trace_wedge.md](entropy_audit_outgoing_local_trace_wedge.md), blob `d7e0ab8830fa69a114ad8bd769f27aa314fa8b1d`. CHECKED: independent HCT5 audit after the one-eighth classifier correction; no shear monotonicity.
+
+- [copy_outgoing_projection_and_amplitude_debit.md](copy_outgoing_projection_and_amplitude_debit.md), blob `09b16b9a781399b531063b2a94ce28d4ff30ed41`. CHECKED (OCP): exact outgoing transport cancellation, lower trace, fixed-shear amplitude debit; changing hidden shear still prevents a horizon telescope.
+
+- [entropy_audit_outgoing_projection_and_debit.md](entropy_audit_outgoing_projection_and_debit.md), blob `4d4e71344727652602814ae81fad34d25d946ac6`. CHECKED: independent OCP audit with corrected uncentered-information wording and old PHR/ABR limitations.
+
+- [entropy_isotropic_response_score_and_square_root_debit.md](entropy_isotropic_response_score_and_square_root_debit.md), blob `3657e4cd5157a508cff5c0d28e8197c9131e856d`. CHECKED (ISR1–7): bounded whole-row isotropic score, absolute square-root response, correct localized cutoff/telescope and same-band response difference; root reconstruction covers addenda, copy receipt covers ISR1–5.
+
+- [copy_audit_isotropic_square_root_debit.md](copy_audit_isotropic_square_root_debit.md), blob `53c2dbcff35bf01c14be7dc69ebac07ccf1b4f55`. CHECKED: independent ISR1–5 bounded-score and exact fine-readout subtraction audit.
+
+- [copy_joint_dyadic_receiver_cap_budget.md](copy_joint_dyadic_receiver_cap_budget.md), blob `20edd42b05fdf450db012649c5052512c371fbff`. CHECKED (JCB): all dyadic receiver caps have a joint sub-Gaussian actual-clock tail and one original-profile source payment; no refitting closure.
+
+- [trace_audit_joint_dyadic_receiver_cap_budget.md](trace_audit_joint_dyadic_receiver_cap_budget.md), blob `6869b913cf82554155684336c5019f44d3307598`. CHECKED: independent JCB event-weight, tail and original-profile trace audit.
+
+- [entropy_first_source_logarithmic_geometry.md](entropy_first_source_logarithmic_geometry.md), blob `0a6b96b211176729a8d9f5191f19022ae392ebef`. CHECKED (FLG): signed stopped faces, strict log criterion and asymptotically complete high-annular first-birth matching; no-source terminal log cost remains unpaid.
+
+- [trace_audit_first_source_logarithmic_geometry.md](trace_audit_first_source_logarithmic_geometry.md), blob `694d096d93a9917ff748113ae185880d212ef1ad`. CHECKED: independent FLG and original STE convention audit.
+
+- [trace_audit_free_source_common_minorant.md](trace_audit_free_source_common_minorant.md), blob `c3cc8425764f42d8774a07806ef532bcdc50e173`. CHECKED: supplemental FCM7 first-source cap and fidelity audit added to prior free-minorant review.
+
+- [copy_audit_spatial_trace_threshold.md](copy_audit_spatial_trace_threshold.md), blob `bd880a3c1aacccdd2670b897951af6222f99be1f`. CHECKED: independent audit of the exact old logarithmic summability threshold; beta=1/2 alone is insufficient there.
+
+- [trace_copy_fractional_pressure_identity.md](trace_copy_fractional_pressure_identity.md), blob `ca8ec059a1316d00ab10d35ac17c4620c7772ced`. CHECKED by root reconstruction with shared coefficient derivation explicitly disclosed (CPT): exact positive conditional pressure and signed Hessian-refitting remainder for sigma>1. Separate worker audit pending.
+
+- [trace_actual_weighted_pair_pressure.md](trace_actual_weighted_pair_pressure.md), blob `6c2993c8802ef34ec5c5603629425a41d04f6215`. CANDIDATE (AWP): actual full-row scalar weighted two-path pressure for 0<r<sigma-1; independent review pending at snapshot preparation.
+
+- [root_local_moment_and_current_audit.md](root_local_moment_and_current_audit.md), blob `565d6e6c309a1a5c51d132947069d3a052246a4b`. RECONSTRUCTION: root checks LVM, EWR/HCT audit routing, ISR1–7 and CPT; shared authorship and remaining gates are explicit.
+
+- [publication_milestone_3.json](publication_milestone_3.json), blob `cb2238abbcf9edd67cdb5737f889aab701f68cb9`. PUBLICATION RECEIPT: verified third commit, full snapshot hashes and preserved preceding blobs.
+
