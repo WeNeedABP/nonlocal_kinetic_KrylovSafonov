@@ -26,3 +26,14 @@ The outgoing-meeting and conditional rank-BV passages retain the
 same fixed-level and buffered-strip scope. This is a stronger time
 modulus, not absolute continuity in time and not velocity-fiber
 source domination.
+# Addendum: strict low-order contrast
+
+LTG4 in source blob `c831b01fa604bc99bdb8933c9c0d6fb3beabd0a4`
+also passes. SCL8 supplies the required fixed negative power. The
+pre-renormalized positive SCL/GPC profile has growth C/q times its
+small positive power, and the local-floor error is paid by its
+uniform q-Holder modulus with the same C/q cost. Thus its conditional
+source estimate at D=0 is precisely the one used in LTG4; no buffered
+logarithmic estimate is being incorrectly applied at a random source.
+The remaining interpolation and tail arguments are unchanged.
+

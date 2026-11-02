@@ -198,3 +198,44 @@ The fixed-direction rank conclusions in PLT hold with the same
 argument. These estimates control variation under rare path events;
 they still do not make rank variation absolutely continuous in
 ordinary time or identify its velocity representative.
+
+## CIE8. An improved all-speed time modulus
+
+Fix any moment exponent 0<r<sigma. The actual upper-row maximal
+estimate and bounded initial phase give a uniform buffered bound
+E|Y_t|^r<=C_r. For I=[t_0,t_0+h], let A_I be the event of ANY
+meeting with a fixed spatial level in I. For B>=1, if
+|Y_(t_0)|<=B and the relative velocity increment stays at most B,
+then all intervening speeds are at most 2B. A meeting requires
+|D_(t_0)|<=2Bh. Therefore
+
+    P(A_I)<=C[(Bh)^beta+B^(-r)+h B^(-sigma)].       (CIE15)
+
+This union bound uses no independence of the incoming D and Y.
+Its three terms are respectively spatial PTC, the ordinary initial
+velocity moment, and the conditional stable maximal estimate.
+Choose B=h^(-beta/(beta+r)) for 0<h<=1. Then
+
+    P(A_I)<=C h^kappa, kappa=beta r/(beta+r)>0.      (CIE16)
+
+The last term in CIE15 has exponent greater than one and is harmless.
+Since N_I<=N_[s,T]1_(A_I), the already proved path-event estimate
+CIE11 gives
+
+    E N_I<=C h^kappa log(e/h).                     (CIE17)
+
+Constants are uniform for levels in a fixed compact set. Coarea
+therefore gives the SAME bound for
+
+    sup_delta E integral_I eta_delta(D_t)|Y_t|dt,
+
+with the usual compact enlargement for the mollifier's levels.
+PRC8 gives it for E TV(R;I) as well. In the original full-tail law
+r may be any fixed exponent below sigma; no endpoint sigma-moment
+is assumed. The negative barrier exponent a affects constants and
+the admissible row class, but no longer appears in kappa.
+
+This sharpens the initial positive/negative-power interpolation
+modulus while retaining every actual-law and source qualification.
+It remains a positive time modulus, not absolute continuity of the
+rank clock or domination by ordinary phase occupation.

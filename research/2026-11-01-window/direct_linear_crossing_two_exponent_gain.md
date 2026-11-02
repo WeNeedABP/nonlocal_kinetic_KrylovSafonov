@@ -96,3 +96,28 @@ actual crossing/rank-variation clock. It does not make that clock
 absolutely continuous in time. It does not identify its velocity
 representative with ordinary occupation, control a mixed graph/source
 trace, or extend AAP/NPT to arbitrary ellipticity contrast.
+
+## LTG4. The audited strict-contrast extension
+
+The identical argument also applies under SCL1 and SCL8 in
+`lower_activity_strict_contrast_linear_trace.md` (source blob
+`3a5d3596c507e971aae4a8fac494ee7020d97021`):
+
+    0<sigma<1,    lambda P_sigma-Lambda N_sigma>0.
+
+SCL8 supplies one fixed negative crossing power 1-a. Its positive
+potential before endpoint renormalization has multiplier M_*/q and
+growth C(1+|Y|^q+|D|^(q/(1+sigma)))/q, uniformly for small positive q.
+The same conditional first-hit proof therefore costs C(1+B^q)/q.
+For the local-floor extension its global q-Holder bound in Y pays
+the finite large-mark error by C/q times its q moment, independently
+of D; one need not use a buffered logarithmic estimate at that
+optional source. Thus LTG4's uniform positive-power input remains
+valid in this strict-contrast class as well.
+
+The all-meeting and rank passages are supplied by SCL's audited LPC
+and BLT extensions. Accordingly LTG7--8 hold in this wider class,
+with constants depending on its strict margin. Fixed projected scalar
+traces inherit the same conclusion when the already audited projection
+and finite-activity error hypotheses are used. The contrast equality
+case is excluded, and no arbitrary-contrast claim is added.

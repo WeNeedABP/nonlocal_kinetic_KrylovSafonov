@@ -1,7 +1,8 @@
 # Independent audit of the all-speed linear time modulus
 
 Date: 2026-11-02. Auditor: `/root/lower_activity`.
-Source: `carrier_packing_linear_crossing_time_modulus.md`, LTM1--3,
+Source: `carrier_packing_linear_crossing_time_modulus.md`, blob
+`b6cdffac7110803c6e991539f6a579ce0e79cc2d`, LTM1--3,
 read in full on this date. Verdict: **NO_GAP_FOUND**.
 
 The positive-power source potential has cost C(1+B^q) at a crossing

@@ -1,0 +1,20 @@
+{
+  "status": "floating-point diagnostic; not a proof premise",
+  "date_utc": "2026-11-02",
+  "equation": "min_{a in [1/contrast,1]} a h'(u)+u(1-u h(u))=gamma",
+  "matching": "equal constants in the two logarithmic tails of integral h",
+  "solver": "scipy solve_ivp Radau, analytic piecewise Jacobian, brentq",
+  "radius": 18.0,
+  "rtol": 2e-8,
+  "atol": 2e-10,
+  "results": [
+    {"contrast": 1, "gamma": 0.3645055665421295, "mismatch_at_zero": 1.813799364309298, "matching_residual_radius24": -2.4953465660969287e-10},
+    {"contrast": 2, "gamma": 0.24369492076383661, "mismatch_at_zero": 1.2989623110386792, "matching_residual_radius24": -2.9666778337319316e-9},
+    {"contrast": 5, "gamma": 0.10611493249633504, "mismatch_at_zero": 0.6453818436621783, "matching_residual_radius24": 6.3448579031791935e-9},
+    {"contrast": 10, "gamma": 0.019255323318287883, "mismatch_at_zero": 0.13442982027362607, "matching_residual_radius24": -7.165503277100499e-9},
+    {"contrast": 30, "gamma": -0.08454330475787397, "mismatch_at_zero": -0.78961322100717, "matching_residual_radius24": -6.170138917465425e-7},
+    {"contrast": 100, "gamma": -0.15024334258994365, "mismatch_at_zero": -2.1149208234993435, "matching_residual_radius24": -1.2564620108018384e-8},
+    {"contrast": 300, "gamma": -0.1755192070128598, "mismatch_at_zero": -3.8009502293967654, "matching_residual_radius24": 3.214920172309524e-9},
+    {"contrast": 1000, "gamma": -0.18387355164270305, "mismatch_at_zero": -6.460440024882883, "matching_residual_radius24": 1.5480379619023724e-8}
+  ]
+}

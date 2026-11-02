@@ -190,3 +190,285 @@ critical coefficient must therefore introduce another actual estimate
 linking the large physical entropy to these bounded defects or to
 a genuinely paid fine edge. The already proved defect bounds and
 their chronological algebra alone supply no such link.
+
+## DHC7. Full future Gram comparison at arbitrary fine spatial resolution
+
+The natural Student scale restriction in DHC7 is unnecessary if the
+ACTUAL recent cap is retained. Here is a separate Gaussian proof;
+it does not assert the false cap-free Gaussian analogue of DHC4.
+
+Let m,n,d be common Gaussian observations with positive covariance
+Sigma of latent measures satisfying n<=K m and 0<=d<=delta m,
+0<=delta<=1. Additional common convolution, including the original
+fixed rational velocity observation, is permitted. Write M=mass(m),
+A=e^T Sigma^(-1)e, r=n/m, c=d/m. Gaussian score Jensen gives
+
+    J_e(m,n)<=4 K M A,
+    int m |partial_e c|^2<=4 delta^2 M A.          (DHC10)
+
+For the second estimate, expand partial c=(partial d-c partial m)/m
+and use d<=delta m, mass(d)<=delta M, and the ordinary Gaussian
+Fisher bounds for d and m. These are integral score bounds; no
+pointwise Gaussian score bound is asserted.
+
+Set a=partial_e log r and b=partial_e log(1+c), interpreting the
+integrals by positive approximation at zero n. Then
+
+    J_e(m+d,n)=int n [r/(1+c+r)](a-b)^2.
+
+The change from r/(1+r) to r/(1+c+r) costs at most delta J_e(m,n).
+Moreover int n b^2<=K int m (partial c)^2<=4 delta^2 K M A.
+Cauchy--Schwarz bounds the cross term, and therefore
+
+    |J_e(m+d,n)-J_e(m,n)|<=C delta K M A.          (DHC11)
+
+The same argument applies throughout an additional Gaussian heat
+step; its covariance only increases. The old-entropy defect remains
+between -N log(1+delta) and zero. Thus
+
+    |L_q^e(m+d,n)-L_q^e(m,n)|
+                    <=C delta K M min(q A,1).     (DHC12)
+
+Likewise, if b<=a_* m with fixed a_*, Gaussian score Jensen and
+the bounded-ratio entropy cap give
+
+    L_q^e(m,b)<=C_(a_*) M min(q A,1).              (DHC13)
+
+Apply fixed-old convexity DHC2 to the ACTUAL decomposition in DHC4,
+then DHC12 to its old denominator. Conditioning first on the actual
+clock and then on the independent auxiliary covariance gives
+
+    L_q^e(mD,nD)<=eta L_q^e(m0,n0)
+             +C M[(1-eta)+delta K]min(q A,1).      (DHC14)
+
+Here K=1/h is the actual latent recent cap. Priors do not change when
+the inserted AUXILIARY q atom is added. Take Sigma to be the entire
+independent future directional Gram on an interval of length ell,
+with any additional positive spatial blur. DGI2 proves, for both
+e=(0,theta) and e=(-ell theta,theta),
+
+    E (tau e^T Sigma^(-1)e)^alpha<=C/ell.
+
+Stable q integration of DHC14, followed by averaging the auxiliary
+clock, therefore yields
+
+    L_tilt^D<=eta L_tilt^physical
+       +C M[(1-eta)+delta/h]/ell.                 (DHC15)
+
+The same holds for the vertical loss. The normalization tau is
+included in the inserted heat and cancels in the inverse-Gram bound.
+The auxiliary clock is independent of the actual priors, so its
+inverse-moment expectation separates from M; this is not inferred
+for a clock that controls those priors. With delta<=C ell and
+1-eta<=ell/h, the error in DHC15 is C M/h. Averaging physical time
+costs at most C M_* T/h under the existing old-mass bound.
+
+This version is uniform in arbitrarily fine additional spatial blur,
+at a fixed upper-q cutoff and every sigma in (0,2). It uses the full
+infinite small-q auxiliary Gram; finite empty-clock bands alone do
+not supply its inverse bound. The existing positive-blur limit or
+a temporary Gaussian regularization may be used to pass to that
+Gram. It changes neither the exact cancellation DHC9 nor the remaining
+physical-current obligation.
+
+## DHC8. A sharper entropy-paid Gaussian old-addition bound
+
+There is also a cap-free replacement for DHC11, with entropy on its
+right side. Assume F=H_psi(m,n)<infinity and M,N>0. Put
+
+    D=KL((n/N) dz || (m/M) dz).
+
+Lift the probability n/N through the OLD Gaussian posterior. Its
+relative entropy against the original old-prior-times-Gaussian law
+is exactly D. The Gaussian exponential moment of any normalized
+one-dimensional noise projection and the entropy variational bound
+give its second moment at most 4D+2 log 2. Consequently
+
+    int n |partial_e log m|^2<=C N(D+1) A,
+    int n |partial_e log n|^2<=N A,
+    int n |partial_e c|^2<=C delta^2 N(D+1) A.
+
+For the last line, partial c is the old-posterior covariance of the
+bounded latent label d/m in [0,delta] with the Gaussian score. The
+same coefficient/cross/square calculation as DHC11 now proves
+
+    |J_e(m+d,n)-J_e(m,n)|<=C delta N(D+1) A
+                           <=C delta(F+M+N) A.   (DHC16)
+
+The second inequality uses
+
+    N D=int n log(n/m)-N log(N/M)
+        <=F+N+M/euler.
+
+During a common heat step F decreases, so the analogous heat bound
+is C delta(F+M+N)min(q A,1). Its stable q integral costs
+C delta(F+M+N) A^alpha. For a random auxiliary Gram this expression
+must still be averaged JOINTLY: F depends on that Gram. Replacing F
+by the entropy before the independent Gaussian observation is a
+valid upper bound and restores independence, but that finer-prior
+entropy need not already have a uniform bound. DHC15 is the complete
+uniform actual fallback; DHC16 records precisely the weaker-than-cap
+information cost when such a finer entropy is separately available.
+
+## DHC9. The actual old/recent joint cap
+
+For the original A-count flag W and accepted discounted weight Z_h,
+the pathwise sum of accepted birth weights is at most 1-W. Hence
+
+    h Z_h<=1-W,   G=2-W.
+
+The actual old Doob addition is d=c_ell W rho, where
+c_ell=1-exp(-lambda_A ell/2). Dividing the pathwise inequality
+W+2h Z_h<=2-W by G, then applying the common observation, proves
+
+    d/(c_ell m)<=1-2h r,   r=n/m,                 (DHC17)
+
+when c_ell>0. At c_ell=0 the addition is zero. This is an INEQUALITY,
+not a functional relation between the observed ratios. In particular
+r<=1/(2h), but r[d/(c_ell m)] can still have order 1/h. DHC17 alone
+therefore does not improve the h power in the old Gaussian payment.
+
+## DHC10. Dependence and finite-band audit of the full-Gram payment
+
+The hypothesis is RDC's two-clock model: actual physical/current
+priors are conditional measures given the actual future B time/q
+clock C, while the entire auxiliary Poisson clock Ctilde is independent
+of the actual path, A seeds and C. The latent measure inequalities
+in DHC4 hold fiberwise in C by RSG's preserved A compensator. Neither
+the accepted source nor either latent prior reads Ctilde. Thus M,N,
+delta and the latent caps in DHC14 can be fixed before averaging
+Sigma(Ctilde). Conditional priors may depend arbitrarily on C;
+no independence from the ACTUAL clock is required.
+
+The relevant master cutoff Q>0 is fixed. Its auxiliary q intensity
+has the uniform stable lower bound on (0,q0] for some fixed q0<=Q,
+and a stable upper bound on (0,Q]. These are exactly the DGI
+hypotheses. They also hold for bounded-increment selected channels
+when their small-q truncated Gaussian acceptance probability stays
+bounded below. No exact Gaussian physical endpoint law is needed.
+
+For a fully explicit limiting construction, first keep a positive
+spatial base blur and a temporary positive Gaussian velocity blur.
+Let Sigma_n increase through finite q-band covariances to Sigma.
+At fixed temporary blurs all inverses are finite, and
+
+    e^T(Sigma_n+Sigma_base)^(-1)e
+        decreases to e^T(Sigma+Sigma_base)^(-1)e.
+
+The initial positive base supplies an integrable deterministic upper
+bound. Hence the expectations of their alpha powers converge, and
+the limit is at most C/ell by DGI. One must take this auxiliary
+band limit BEFORE discarding the temporary Gaussian blur; an empty
+finite clock has no uniform inverse bound by itself.
+
+At each fixed extra q, Gaussian kernels converge in L1 after the
+positive base convolution. The common ratios stay in a fixed finite
+cap (h is fixed during this limit), on which the homogeneous entropy
+integrand has bounded first derivatives. Thus both entropies and
+their q heat losses converge. First integrate q away from zero,
+then use DHC12--14 and the inverse-moment bound for the small-q tail.
+Equivalently apply DHC12--14 directly to the almost surely positive
+full Gram; its stable q integral is absolutely integrable. These
+give the same full-Gram inequality.
+
+An actual-clock finite-band exhaustion is separate: its conditional
+expectations converge in L1 after common positive observation, by
+the product conditional-expectation argument of PBC. The caps and
+mass constants persist under each coarsening. Auxiliary independence
+persists, so the preceding uniform estimate survives that exhaustion.
+
+Finally, at fixed ell>0 the full Sigma is almost surely positive.
+The temporary Gaussian blurs can be removed using L1 kernel
+convergence, entropy continuity on the cap, and the bound
+e^T(Sigma+Sigma_base)^(-1)e<=e^T Sigma^(-1)e. The original rational
+velocity observation remains fixed. Therefore DHC15 really is
+uniform down to arbitrarily fine extra spatial blur, including zero
+extra blur at each fixed positive ell. This does not assert any
+zero-lag convergence of the chronological current, nor interchange
+the shrinking lag with an unregularized finite-clock inverse.
+
+## DHC11. Two-sided heat comparison at the same fine observation
+
+The attenuation part also has an absolute heat payment. Directly,
+
+ J_e(m,eta n)-eta J_e(m,n)
+   =-eta(1-eta) int m (partial_e r)^2
+                                  /[(1+eta r)(1+r)].
+
+Since eta(1+r)/(1+eta r)<=1, its absolute value is at most
+(1-eta) J_rev, where
+
+    J_rev=int m [partial_e log(m/(m+n))]^2
+          <=4(M+N) A.                            (DHC18)
+
+The last inequality follows from ordinary Gaussian Fisher Jensen
+and m<=m+n; it needs no cap on n/m. The attenuation entropy defect
+lies between eta N log eta and zero, whose width is at most
+(1-eta)N. Consequently its before/after heat difference satisfies
+
+ |L_q(m,eta n)-eta L_q(m,n)|
+              <=C(1-eta)(M+N)min(q A,1).         (DHC19)
+
+For a positive recent addition b<=k m, 0<=k<=k0 fixed, set c=b/m.
+In J_e(m,n+b), the coefficient change from 1/(1+r) to 1/(1+r+c)
+has absolute size at most k J_rev. Also
+int m(partial c)^2<=4k^2 M A. Cauchy--Schwarz against J_rev bounds
+the cross term by C k(M+N)A, and the square term by C_(k0)k M A.
+The entropy addition defect lies in
+
+    0<=H(m,n+b)-H(m,n)<=k N+M psi(k),
+
+by DST1. Thus, including the large-q cap,
+
+ |L_q(m,n+b)-L_q(m,n)|
+                    <=C_(k0) k(M+N)min(q A,1).   (DHC20)
+
+Apply DHC19 to the physical pair, DHC20 to its eta attenuation and
+actual beta addition (k=K_ell<=C(1-eta)), and DHC12 to the final old
+addition. In that last step the numerator cap is
+K'=eta/h+K_ell<=C/h for small h. This gives the pointwise estimate
+
+ |L_q(mD,nD)-eta L_q(m0,n0)|
+   <=C{[(1-eta)+K_ell](M+N)
+                              +delta K' M}min(q A,1).       (DHC21)
+
+All three steps use the SAME original prior and the SAME independent
+auxiliary Gaussian observation; no actual Palm prior is frozen or
+changed. DHC10 justifies the full-Gram average. Stable q and angle
+integration, then physical-time averaging, yield
+
+    |L_tilt^D-eta L_tilt^physical|<=C_T,R/h,
+    |L_v^D-eta L_v^physical|<=C_T,R/h,             (DHC22)
+
+where the absolute values may also be placed inside the physical-time
+integral. We used int M_s ds<=M_*T, int N_s ds<=L,
+delta<=C ell and (1-eta)+K_ell<=C min(ell/h,1). These are actual
+source/mass bounds, not an assumed entropy bound. The comparison is
+uniform in extra spatial blur, at fixed master cutoff and every
+stable order in (0,2). It strengthens DHC15 to an absolute response
+payment. The leading coefficient on the physical loss is still eta,
+and the exact chronological cancellation DHC9 remains in force.
+
+## DHC12. The actual old response alone has only a logarithmic h cost
+
+The entropy-paid estimate DHC16 has a useful immediate actual bound.
+If n<=K m then
+
+    H_psi(m,n)<=N log(1+K),
+
+because psi(r)<=r log(1+r). This holds after every common observation,
+so its right side is independent of the resampled Gaussian Gram.
+In DHC16 and its heat version one may therefore replace F+M+N by
+M+N[1+log(1+K)] before averaging that Gram. Stable q integration gives
+
+ E int |L_q(m+d,n)-L_q(m,n)| nu(dq)
+       <=C(delta/ell){M+N[1+log(1+K)]}.            (DHC23)
+
+For the actual final numerator K=eta/h+K_ell<=C/h and delta<=C ell,
+the old-denominator part of the total heat comparison is only
+O(M+N log(1/h)), or O(M_*T+L log(1/h)) after time averaging (with
+the bounded future mass included). This is stronger than its C/h
+fallback. It still uses the actual cap through its entropy bound;
+it is not the false cap-free mass-only Gaussian perturbation estimate.
+The attenuation and bounded future-birth parts of DHC22 retain their
+C/h costs, and no critical-coefficient improvement follows.

@@ -15,10 +15,14 @@ Branch **main**. The fixed eight-hour window is **1 November 2026 18:46:29 UTC t
 
 ## Bottlenecks and next actions
 
-The [Student criterion](research/2026-11-01-window/stable_diagnostic_full_phase_student_current_criterion.md) isolates a sufficient **signed integrated covariance-shear bound C_R/h**, uniform as spatial blur vanishes. Its Gaussian current is paid from above. [Actual resolution bounds](research/2026-11-01-window/stable_diagnostic_conditioned_student_resolution_bound.md) pay coarse observations but retain log(hR/S) at fine spatial scale S. Resampling and Doob comparisons retain coefficient one. Next: prove signed cancellation at the fine physical observation, keeping both endpoints and original source history.
+The [Student criterion](research/2026-11-01-window/stable_diagnostic_full_phase_student_current_criterion.md) isolates a sufficient **signed integrated covariance-shear bound C_R/h**, uniform as spatial blur vanishes. Its Gaussian current is paid from above. [Actual resolution bounds](research/2026-11-01-window/stable_diagnostic_conditioned_student_resolution_bound.md) pay coarse observations but retain log(hR/S) at fine spatial scale S. The [Doob/physical current transfer](research/2026-11-01-window/stable_diagnostic_doob_physical_current_transfer.md) is now paid uniformly in fine spatial resolution. Its same leading factor retains coefficient one. Next: prove signed cancellation at the fine physical observation, keeping both endpoints and original source history.
+
+The audited [high-contrast construction](research/2026-11-01-window/carrier_packing_high_contrast_phase_hitting.md) gives an actual single kinetic process that hits the phase origin for orders close to2. It rules out an all-contrast extension of the polarity mechanism; it is neither an independent-pair realization nor a Holder counterexample.
 
 The rank route needs transfer of the ordinary Borel graph identity to the finite rank-motion measure using the actual lower jump source. BV, exponential moments and a time modulus alone do not provide it. The direct route needs an initial/meeting-face closure preserving the shared solution.
 
 ## Restricted and failed shortcuts
 
 [JFG](research/2026-11-01-window/root_common_field_terminal_velocity_graph.md) and [CIS](research/2026-11-01-window/lower_activity_common_field_pointwise_information_separation.md) refute pointwise raw/noisy-information shortcuts on an actual common-field law; they are not classical counterexamples. HPS/TIP prohibit general phase-density shortcuts. [Fourier averaging](research/2026-11-01-window/root_pathwise_resolvent_oscillation.md) controls finite-label tests, not infinite-label information. [HSG](research/2026-11-01-window/direct_hps_allorders_spatial_gain.md) gives spatial smoothing in a proper structured Fourier class. Free Cantor examples prohibit automatic transfer of ordinary graph identities to singular collision traces. No complete proof or admissible classical counterexample is claimed.
+
+For a concise executable resumption, read [the final continuation obligations](research/2026-11-01-window/root_final_continuation_obligations.md).
