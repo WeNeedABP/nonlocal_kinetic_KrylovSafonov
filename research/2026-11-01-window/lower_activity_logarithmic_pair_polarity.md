@@ -162,3 +162,42 @@ The free smooth/Cantor diagnostic already has finite pair crossings
 and a whole ordinary graph. The lower floor is used here through the
 near-constant barrier and PTC, but no mixed source/trace domination has
 been proved. The unrestricted research target remains unresolved.
+
+## LPC6. Retained angular slack gives a critical spatial pair potential
+
+There is a second quantitative consequence of the same renormalization.
+In AAP6 choose M_* in M_q=M_*/q large enough to retain a strictly
+positive regular margin, not merely a nonnegative one. The even
+margin is c q(1+|u|)^q and the odd regular cost is at most
+C(1+|u|)^q. After the kinetic scaling this yields
+
+    (Y partial_D+L_K)U_q
+      >=2delta_0(D)|Y|^(1+q)
+          +c r(D)^(q-sigma)(1+|Y|/r(D))^q
+          -E_q(D,Y).                              (LPC9)
+
+The error E_q is the same uniformly integrable local-floor error
+already paid by BLT. The bulk term is nonnegative and locally
+integrable in D; its worst D exponent is -sigma/(1+sigma)>-1.
+Retain it through the two test mollifiers and the stopped Ito
+argument. The renormalized endpoint bounds remain uniform in q.
+After removing the centered velocity smoothing, then the D smoothing
+by Fatou, we obtain a uniform bound on its ordinary time integral.
+Finally q->0 gives
+
+    E integral_s^T |X_t-X'_t-z|^(-sigma/(1+sigma))dt
+                                                   <=C. (LPC10)
+
+The integral is interpreted as infinity at an exact zero, which
+does not affect the time integral at the isolated meeting times.
+Constants are uniform for z in a compact set. The same conclusion
+holds for the fixed projections in PLT.
+
+In particular the time-averaged projected pair occupation of a
+spatial interval of width rho is at most C rho^(sigma/(1+sigma)).
+At z=0 this is a finite spatial pair-energy statement for the ordinary
+marginals at almost every buffered time. It is not a bounded density,
+and it does not identify the separate crossing measure with ordinary
+occupation. Its derivation uses the SHIFTED AAP angular margin; the
+centered strict-contrast construction has the joint potential stated
+in SCL7 instead.

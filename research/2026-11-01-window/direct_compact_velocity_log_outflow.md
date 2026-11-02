@@ -39,7 +39,14 @@ Let u_i>=0, U_i=u_i+delta and F_i=-log U_i as in LVR. At a maximum of
 
 over all velocity variables, the contact velocities lie strictly inside
 the supports. Indeed F_i is bounded above by log(1/delta), whereas
-log phi_i tends to minus infinity at the support boundary. Define
+log phi_i tends to minus infinity at the support boundary.
+
+The supports of the bumps are assumed to lie in the source velocity
+domain where the original PDE holds. The time is interior or the top
+of the backward comparison interval, and the source positions are
+interior except for the explicitly treated ordered meeting face.
+
+Define
 
     m_i=U_i(v_i)/phi_i(v_i),
     R_i(v')=U_i(v')-m_i phi_i(v').

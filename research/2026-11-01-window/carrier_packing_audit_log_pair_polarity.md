@@ -35,3 +35,21 @@ strictly monotone two-sided neighborhood. Closedness of the zero set
 on the compact strip then makes it finite. BLT supplies its expected
 count. No statement simultaneous over uncountably many levels or at
 the initial joint origin is inferred.
+# Addendum: critical spatial potential
+
+The LPC6 append in source blob
+`11c98b4c4a5fc38468f36033a5d3c9d71795ea5c` also passes independent
+reconstruction. The uniform AAP margin is c q(1+|u|)^q; choosing
+M_*/q with strict slack leaves a q-independent positive coefficient
+after paying the odd profile. Its kinetic lift is
+r^(q-sigma)(1+|Y|/r)^q=r^(-sigma)(r+|Y|)^q. The worst spatial
+singularity is |D|^(-sigma/(1+sigma)), which is locally integrable.
+It is therefore legitimate to retain the nonnegative term through
+the actual-row convolutions and Ito formula. The BLT renormalized
+endpoint and cutoff bounds remain uniform in q. Fatou through the
+ordered smoothing limits and then q decreasing to zero proves the
+claimed pure spatial negative-power bound. Fixed projected versions
+and compact-level uniformity retain their earlier hypotheses. No
+ordinary density or source-trace domination follows merely from
+this finite fractional energy.
+

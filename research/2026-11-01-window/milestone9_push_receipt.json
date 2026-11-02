@@ -1,0 +1,10 @@
+{
+  "verified_at": "2026-11-02T01:21:58.298Z",
+  "head": "ea02231e63e2d32e18f1c71cfa557fc2cb103fcb",
+  "tree": "9f664a4a6c01b4ec9444d670e8c316a85cc990a8",
+  "entries": 3880,
+  "changed": 45,
+  "frozen_files": 388,
+  "all_frozen_files_verified": true,
+  "all_unrelated_blobs_preserved": true
+}

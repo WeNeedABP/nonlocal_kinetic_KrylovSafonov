@@ -54,6 +54,13 @@ This is a proof by those ingredients, not an assumption that an
 arbitrary change of reference leaves a strong-data-processing constant
 unchanged.
 
+The same proof applies to the TCP sum of finitely many whole
+populations: G_t=sum_i(2-W_i(t)) has conditional mean
+sum_i[2-exp(-lambda_i(t-u)/2)W_i(u)], whose jumps occur only in
+the finite union of A channels. B/REST compensators remain unchanged.
+The comparisons below then use the corresponding summed recent
+weight and fixed positive lower/upper bounds for G.
+
 ## OWC2. An independent current observation is an admissible initial label
 
 Fix s<t. Let Y be any measurable function of H_s and independent
@@ -120,41 +127,68 @@ OWC3 does not imply F_(Y,C)<=theta F_path, and it does not contract
 the C-independent entropy already present in F_Y. If the payoff is
 H_s-measurable, the left side is zero even when F_Y is large.
 
-## OWC4. The path entropy genuinely carries the rare-birth logarithm
+## OWC4. The path entropy has the exact leading coefficient
 
-The general upper bound is
+Let L=E sum_r b_r be the mass of the fixed actual accepted source,
+with a fixed remaining horizon delta_T>0. The path entropy satisfies
+the sharper exact asymptotic
 
-    F_path(t)<=E Z_h(t) log(1+1/h),                  (OWC4)
+    int_0^T F_path(t)dt=L log(1/h)+O(1), h->0.       (OWC4)
 
-because psi(r)<=r log(1+r). It cannot in general be replaced by an
-h-uniform mass cost, even for a fully admissible actual law.
+Here is a pathwise proof. Put
 
-More precisely, suppose the fixed accepted finite-A source has
-positive mass and a fixed remaining horizon delta_T>0. Its actual
-birth weights are b_r=W_(r-)/2 at accepted A events. Choose a finite
-K>=1 such that accepted births on {N_A(T)<=K} still have positive
-expected count. Such K exists by monotone convergence from the
-positive source mass and the almost surely finite total A count.
-On this event b_r>=2^(-K-1). For every t in [r,r+h], h<delta_T,
+    Y_h(t)=h Z_h(t)=sum_(r<=t) b_r exp(-(t-r)/h).
 
-    Z_h(t)>=2^(-K-1)e^(-1)/h,
-    G_t<=2.
+The whole-count construction gives sum b_r<=1, so 0<=Y_h<=1.
+Superadditivity of x log x on nonnegative numbers yields
 
-Hence, for all sufficiently small h, G_t psi(Z_h(t)/G_t) is at least
-c_K h^(-1)log(1/h) whenever one of these birth intervals is active.
-At most K such intervals overlap, so their union has length at least
-h/K times their number. Integrating in t and then taking expectation
-gives
+    Y_h log Y_h
+       >=sum_(r<=t) b_r exp(-(t-r)/h)
+                                  [log b_r-(t-r)/h].
 
-    int_0^T F_path(t)dt>=c_source log(1/h)            (OWC5)
+Integrate in t after division by h. With 0 log0=0, every birth's
+contribution is at least b_r(log b_r-1), because truncating the
+negative integrands at the horizon only increases their integrals.
+On the other hand Y_h log Y_h<=0. Therefore
 
-for some fixed c_source>0 and all small h. No anticipative quantity
-is compensated in this argument; it is a pathwise interval bound
-followed by expectation. Together with (OWC4) and the finite source
-mass, this gives the order log(1/h) for the integrated path entropy
-of every such nonzero fixed finite-A cohort.
+    sum_r b_r(log b_r-1)
+       <=int_0^T (Y_h/h)log Y_h dt<=0.              (OWC5)
 
-Thus OWC3's right side contains a real rare-birth information budget.
+In fact the lower bound is uniformly finite PATHWISE. If i is the
+index of an A event, its accepted birth weight is either 0 or 2^(-i),
+and hence
+
+    sum_r -b_r log b_r<=log2 sum_(i>=1) i 2^(-i)
+                                      =2 log2.
+
+Thus the middle quantity in OWC5 lies in [-(1+2log2),0], without any
+overlap argument or nonpredictable compensation. Fractional retention
+0<=b_i<=2^(-i) also works, with an additional absolute constant from
+-a log a<=1/e. For finitely many summed A channels, sum b_r is bounded
+by their number, and the same argument gives a fixed two-sided bound.
+
+Since Z_h log Z_h=Z_h log(1/h)+(Y_h/h)log Y_h, taking expectation gives
+
+    int_0^T E[Z_h log Z_h]dt=L_h log(1/h)+O(1),
+    L_h=E sum_r b_r[1-exp(-(T-r)/h)].               (OWC6)
+
+The terminal margin gives 0<=L-L_h<=L exp(-delta_T/h), so L_h can
+be replaced by L in OWC6 with bounded (indeed vanishing) error.
+Finally, for r>=0,
+
+    -r<=psi(r)-r log r<=1.
+
+Because 1<=G_t<=2, the difference between
+G_t psi(Z_h/G_t) and Z_h log Z_h is bounded below by
+-(1+log2)Z_h and above by G_t. Its integrated expectation is bounded
+uniformly in h by the finite source mass and horizon. This proves
+OWC4. The TCP sum has the same leading coefficient equal to its
+TOTAL source mass; only the bounded error changes.
+
+The pointwise upper bound
+F_path(t)<=E Z_h(t)log(1+1/h) also follows directly from the cap and
+psi(r)<=r log(1+r). The exact leading term shows that OWC3's right
+side contains a real rare-birth information budget.
 The actual spatial recent entropy from the singular-source reduction
 need only diverge without a specified rate; it cannot be substituted
 for this path entropy by an unsupported comparison. Resampling the
