@@ -1,0 +1,13 @@
+{
+  "start_utc": "2026-11-02 08:37:06 UTC",
+  "fixed_deadline_utc": "2026-11-02 16:37:06 UTC",
+  "observed_boundary_utc": "2026-11-02 16:37:10 UTC",
+  "wall_elapsed_seconds": 28804,
+  "active_compute_time_separately_measured": false,
+  "boundary_reason": "authorized eight-hour window reached fixed deadline",
+  "outcome": "unrestricted target unresolved",
+  "last_verified_research_commit": "29451f24028921b37b832b889207a59bf3d6dc63",
+  "last_verified_research_tree": "6dba3c372a9149df01030a79abcce7b4368f7c7f",
+  "research_publication_verified_utc": "2026-11-02 16:33:01 UTC",
+  "post_boundary_activity": "final preservation, verification and reporting only"
+}

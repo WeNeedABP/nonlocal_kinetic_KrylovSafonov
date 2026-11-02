@@ -1,3 +1,23 @@
+# Completed eight-hour research window — exact target unresolved
+
+## Completed research window — actual boundary
+
+OBSERVED_START_UTC: 2026-11-02 08:37:06 UTC.
+FIXED_DEADLINE_UTC: 2026-11-02 16:37:06 UTC.
+OBSERVED_BOUNDARY_UTC: 2026-11-02 16:37:10 UTC.
+MEASURED_WALL_ELAPSED: 8 hours 0 minutes 4 seconds. Active computation time is not separately measured.
+BOUNDARY_REASON: the newly authorized eight-hour project window reached its fixed deadline. The unrestricted target remains unresolved. No claim of background continuation is made. Only final saving, commit/ref verification and reporting follow this boundary.
+
+LAST_VERIFIED_RESEARCH_COMMIT: 29451f24028921b37b832b889207a59bf3d6dc63, tree 6dba3c372a9149df01030a79abcce7b4368f7c7f, main; verified 2026-11-02 16:33:01 UTC. Its 267 snapshot files and 4,209 preserved prior blobs were verified, including 20 changed files. Receipt: research/2026-11-02-window/publication_milestone_10.json. The final boundary records are saved in the following preservation commit; its identity is reported in the final response and visible in branch history. Earlier ACTIVE receipts are historical snapshots, not the present execution status.
+
+OUTCOME: exact source-clock bridges, physical jump identities and the remaining quantitative entropy/normal-current obligations are proved and independently audited in their stated auxiliary scope. The three proper-class Holder conclusions retain their explicit extra hypotheses. No full unrestricted Holder proof or admissible classical counterexample was obtained.
+
+NEXT_EXECUTABLE_ACTION: keep a physical small-jump cutoff in the full-phase entropy balance and prove uniformly, for the same actual source/law and with both entropy faces, h E R_non(I) >= integral log(1+g_h^src) d beta_src^I - C; then remove the cutoff in the permitted fixed-age order. Test against the exact theta=1 mixture and the two final calibrations. Alternatively pay precisely EMD's pressure-weighted tag-asymmetry mass.
+
+The earlier ACTIVE milestone narratives below are preserved as dated research history. The final current mathematical state and exact obligations are at the beginning of checkpoint.md and in the tenth milestone below.
+
+---
+
 # Tenth milestone — exact source-clock bridges and final quantitative gates
 
 Snapshot: 2026-11-02 16:31:46 UTC. The fixed eight-hour window remains ACTIVE pending its actual boundary. The unrestricted target remains unresolved.

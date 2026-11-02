@@ -1,6 +1,7 @@
 # A fixed nonatomic entrance-age kernel retaining the full leading logarithm
 
-Date: 2026-11-02. Author: /root. Status: elementary proved
+Date: 2026-11-02. Author: /root; independently checked by
+/root/rank_source. Status: elementary proved
 calibration of the precise remaining quantitative implication.
 This is an abstract finite age kernel, not a construction of an
 admissible source bridge or a counterexample to the launch target.
@@ -28,6 +29,21 @@ Consequently
 
 `h g_h -> 0`, but
 `log(1+g_h)/log(1/h) -> 1`.
+
+
+The asymptotic can be sharpened without extra assumptions. Put
+L=log(1/h). For sufficiently small h, integration up to h/L and
+splitting at h L^2 give
+
+`exp(-1/L)/(L+log L) <= h g_h
+   <= 1/(L-2 log L)+exp(-L^2)`.
+
+Hence `h log(1/h) g_h -> 1`, and therefore
+
+`log(1+g_h)=log(1/h)-log log(1/h)+o(1)`.
+
+The missing atom improves the source logarithm only by a
+doubly logarithmic term in this single fixed example.
 
 The first limit is also immediate from dominated convergence;
 the two explicit inequalities prove the second without any

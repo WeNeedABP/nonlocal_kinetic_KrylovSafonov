@@ -1,6 +1,6 @@
 # Source index — new window of 2 November 2026
 
-Window: 08:37:06–16:37:06 UTC. Tenth material snapshot prepared at 2026-11-02 16:31:46 UTC; execution remains ACTIVE until the fixed deadline. Status labels mean written mathematical review, not formal verification. All paths are relative to this folder. Exact target: ../../launch_message.txt and ../../checkpoint.md. Earlier frozen versions remain in Git history and audit records.
+Window: 08:37:06–16:37:06 UTC. Tenth material snapshot prepared at 2026-11-02 16:31:46 UTC; the window is now COMPLETED; observed boundary 2026-11-02 16:37:10 UTC. Status labels mean written mathematical review, not formal verification. All paths are relative to this folder. Exact target: ../../launch_message.txt and ../../checkpoint.md. Earlier frozen versions remain in Git history and audit records.
 
 ## current_actual_age_source_interaction.md
 
@@ -1409,7 +1409,7 @@ Window: 08:37:06–16:37:06 UTC. Tenth material snapshot prepared at 2026-11-02 
 ## root_no_atom_logarithm_calibration.md
 
 - File: [root_no_atom_logarithm_calibration.md](root_no_atom_logarithm_calibration.md)
-- Git blob: `f98b2a6c8f5be3b2deba8e3186cf934576ac1d02`
+- Git blob: `779d5c49c6cb400ca72aef0ecf4e284e32aeb85d`
 - PROVED fixed nonatomic probability age kernel: h g_h tends to zero but log(1+g_h)/log(1/h) tends to one. All kernel-mass moments are bounded. Abstract calibration only, not a claimed actual source bridge.
 
 ## root_nonlocal_power_coercivity_audit.md
@@ -1579,3 +1579,15 @@ Window: 08:37:06–16:37:06 UTC. Tenth material snapshot prepared at 2026-11-02 
 - File: [root_weighted_source_clock_power.md](root_weighted_source_clock_power.md)
 - Git blob: `1e1f50c975ebe254878de10bfcd33ff3a9b4744b`
 - CHECKED universal weighted source-Palm clock moments O(h^(eta p)) for eta below the actual PTC exponent, with bounded jumps/bracket, incoming velocity localization and explicit ordinary moments. Recent-source pressure O(h^eta); logarithmic-age pressure O(h^(eta-1)/log(1/h)). No linear/unweighted/receiving conclusion.
+
+## publication_milestone_10.json
+
+- File: [publication_milestone_10.json](publication_milestone_10.json)
+- Git blob: `78a377edb3571157e48bdcbbf810efbb83d5fb81`
+- Verified publication receipt for the final mathematical snapshot, before the fixed window boundary.
+
+## final_window_receipt.json
+
+- File: [final_window_receipt.json](final_window_receipt.json)
+- Git blob: `7998f06193fad99950260470ff3f60dfd9948b03`
+- Actual observed fixed-window boundary, measured elapsed time, unresolved outcome and post-boundary preservation scope.

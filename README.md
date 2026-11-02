@@ -2,7 +2,7 @@
 
 **The unrestricted problem remains unresolved.** The target is a structural Euclidean interior Holder estimate for bounded classical kinetic solutions with arbitrary measurable increment-even stable-comparable kernels. The complete statement is [launch_message.txt](launch_message.txt), retained verbatim in [checkpoint.md](checkpoint.md). Increment evenness does not imply source-receiver symmetry.
 
-Branch **main**. Active NEW eight-hour window: **2 November 2026 08:37:06–16:37:06 UTC**, including orientation. Keep this deadline fixed across resumptions.
+Branch **main**. Completed eight-hour window: **2 November 2026 08:37:06–16:37:06 UTC**, including orientation. The observed execution boundary and measured elapsed time are recorded in the checkpoint.
 
 ## Locate the evidence
 
@@ -16,7 +16,7 @@ Branch **main**. Active NEW eight-hour window: **2 November 2026 08:37:06–16:3
 
 **Exact nonlinear entropy boundary:** [RBE/ARE](research/2026-11-02-window/root_reverse_entropy_and_annular_audit.md) express the fine current as an actual source Bregman defect minus reverse convex dissipation. [LRE](research/2026-11-02-window/root_local_reverse_entropy_measure.md) gives a local signed spacetime measure. [FPE](research/2026-11-02-window/root_phase_entropy_and_mark_locality_audit.md) proves the full original-row entropy phase equation and a normal physical threshold current. Actual postjump traces, simultaneous jump costs and both faces are retained.
 
-**Exact entrance kernels and clock jumps:** [PJP/JGI and final audit](research/2026-11-02-window/root_projected_clock_trace_and_final_gates_audit.md) identify the whole source entrance-age kernel with the actual limiting-clock past bridge and prove eventwise `Delta C=m0=p theta` at every physical source-annular jump. The exact kernel mixture gives `g_h=a_h(pre)+p/h` on a conditional `theta=1` sector. Existence or exclusion of that sector is unproved. Remaining clock jumps can occur only at continuous phase points, but are not eliminated. [Two final calibrations](research/2026-11-02-window/root_no_atom_logarithm_calibration.md) clarify why continuity and removal of the zero-age atom require additional arguments. All these auxiliary statements retain scalar bounded-jump whole-graph/moment premises.
+**Exact entrance kernels and clock jumps:** [PJP/JGI and final audit](research/2026-11-02-window/root_projected_clock_trace_and_final_gates_audit.md) identify the whole source entrance-age kernel with the actual limiting-clock past bridge and prove eventwise `Delta C=m0=p theta` at every physical source-annular jump. The exact kernel mixture gives `g_h=a_h(pre)+p/h` on a conditional `theta=1` sector. Existence or exclusion of that sector is unproved. Remaining clock jumps can occur only at continuous phase points, but are not eliminated. The [continuous-phase crossing clock](research/2026-11-02-window/root_transverse_crossing_clock_calibration.md) and [nonatomic age kernel](research/2026-11-02-window/root_no_atom_logarithm_calibration.md) clarify why clock continuity and a sufficiently strong age rate require additional arguments. All these auxiliary statements retain scalar bounded-jump whole-graph/moment premises.
 
 ## Bottleneck and next action
 

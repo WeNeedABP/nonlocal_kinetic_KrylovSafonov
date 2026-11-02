@@ -1,6 +1,20 @@
 # Research checkpoint — 2 November 2026 window
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; NEW authorized eight-hour window ACTIVE.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; NEW authorized eight-hour window COMPLETED at its fixed deadline.
+
+## Completed research window — actual boundary
+
+OBSERVED_START_UTC: 2026-11-02 08:37:06 UTC.
+FIXED_DEADLINE_UTC: 2026-11-02 16:37:06 UTC.
+OBSERVED_BOUNDARY_UTC: 2026-11-02 16:37:10 UTC.
+MEASURED_WALL_ELAPSED: 8 hours 0 minutes 4 seconds. Active computation time is not separately measured.
+BOUNDARY_REASON: the newly authorized eight-hour project window reached its fixed deadline. The unrestricted target remains unresolved. No claim of background continuation is made. Only final saving, commit/ref verification and reporting follow this boundary.
+
+LAST_VERIFIED_RESEARCH_COMMIT: 29451f24028921b37b832b889207a59bf3d6dc63, tree 6dba3c372a9149df01030a79abcce7b4368f7c7f, main; verified 2026-11-02 16:33:01 UTC. Its 267 snapshot files and 4,209 preserved prior blobs were verified, including 20 changed files. Receipt: research/2026-11-02-window/publication_milestone_10.json. The final boundary records are saved in the following preservation commit; its identity is reported in the final response and visible in branch history. Earlier ACTIVE receipts are historical snapshots, not the present execution status.
+
+OUTCOME: exact source-clock bridges, physical jump identities and the remaining quantitative entropy/normal-current obligations are proved and independently audited in their stated auxiliary scope. The three proper-class Holder conclusions retain their explicit extra hypotheses. No full unrestricted Holder proof or admissible classical counterexample was obtained.
+
+NEXT_EXECUTABLE_ACTION: keep a physical small-jump cutoff in the full-phase entropy balance and prove uniformly, for the same actual source/law and with both entropy faces, h E R_non(I) >= integral log(1+g_h^src) d beta_src^I - C; then remove the cutoff in the permitted fixed-age order. Test against the exact theta=1 mixture and the two final calibrations. Alternatively pay precisely EMD's pressure-weighted tag-asymmetry mass.
 
 ## Repository and execution
 
@@ -156,9 +170,9 @@ CHECKED ANALYTIC LEMMA: direct_variable_weight_averaging_gain.md extends the LIN
 4. Geometric alternative: pay EMD's explicit inverse-Minty tag-asymmetry mass |Delta psi(a)|/|Delta V| against pressure, or prove the needed signed cancellation/normal actual-cohort restriction. FPE's normal PHYSICAL current, QEV's q-degenerate energy and AGT's value traces do not pay it. The focal route retains common time, the strict actual clock, singular current and true exits.
 5. Scope and refutation: full pressure/source domination fails on positive-q source sectors. Proper weight/sector hypotheses cannot be substituted into the target. To refute the target requires one fixed (d,s,lambda,Lambda) and admissible bounded classical solutions defeating every Holder exponent; none of the saved calibrations meets that requirement.
 
-## Active execution and continuation
+## Historical execution receipts and continuation
 
-LAST_MILESTONE_CLOCK: 2026-11-02 16:31:46 UTC. Fixed deadline remains 2026-11-02T16:37:06Z. This is an ACTIVE checkpoint; final research and publication checks are in progress.
+LAST_MILESTONE_CLOCK: 2026-11-02 16:31:46 UTC. Fixed deadline remains 2026-11-02T16:37:06Z. This was the final ACTIVE snapshot; the completed-window block above records the actual boundary.
 
 Root alone edits this checkpoint, README and publication metadata. The three research workers completed their final independent audits; root is performing the final calibration and publication checks. All new mathematical notes are in research/2026-11-02-window/.
 
