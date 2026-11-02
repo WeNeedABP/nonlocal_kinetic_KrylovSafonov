@@ -132,3 +132,37 @@ with precisely the stated factor p(1+K)^b and no 1/b. In the
 capped near-log regime this is a uniform additive mass cost. This
 extension is correct and remains an observation-parameter estimate,
 not a physical or spatial-current estimate.
+
+## F. Full-phase shear identity and its singular-limit qualification
+
+Extended source receipt through RCA7: Git blob
+`247a8aca1de410d055ee3a44460062c1b2366f02`.
+The first term of I_ij becomes -int R_A n partial_ij ell after one
+integration by parts. In the second, r partial_j ell is exactly
+partial_j[r-log(1+r)], so it becomes a symmetric mixed-derivative
+pairing as well. Thus I is symmetric. At a fixed nonsingular A and
+finite cap, derivatives may be placed on the Student-smoothed densities
+before the probability resolvent R_A; their L1 norms are finite.
+The ratio tests and required second derivatives are bounded at this
+fixed cap, which justifies the integrations and cutoff removal.
+
+Differentiating p_hat_A gives the exact first-noise-moment multiplier
+-i A xi exp(-sqrt(xi^T A xi)). This is -A grad R_A f. Therefore
+P_A=int (A U)_v.grad_x ell. Symmetry of I implies
+P_A=(JA+AJ^T):I/2, and integration by parts in RCA1 gives
+partial_H F=-H:I/2. Both signs in RCA10 are correct.
+
+For A=diag(epsilon^2 I,R^2 I), the normalized shear matrix has
+off-diagonal blocks (R/epsilon)I and norm R/epsilon. RCA11 is
+therefore not uniform in spatial blur. The strengthened RCA5 warning
+correctly distinguishes weak convergence of the noise marginal from
+entropy convergence: a spatial atom makes epsilon W_x disclose W_x
+for every epsilon>0, and W_x is correlated with the velocity noise
+through the common Student mixing temperature.
+
+Finally, on symmetric n-by-n matrices the determinant of congruence
+A->SAS^T is (det S)^(n+1). With S=exp(tJ) and tr J=0 this is one,
+so the shear vector field has zero Lebesgue divergence. Its covariance
+domain boundary fluxes still have to be retained. The appended
+identity and qualification have no gap and do not supply a signed
+physical rectangle or an entropy limit for the degenerate family.

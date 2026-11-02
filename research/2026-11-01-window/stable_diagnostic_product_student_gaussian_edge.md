@@ -119,3 +119,20 @@ The present background bounds that score by C/S at each positive S,
 which diverges as ell->0. No signed current estimate uniform in that
 limit, scale-difference telescope, or complete physical rectangle has
 been proved by PSG1--5.
+
+## PSG4. A fixed upper-q clock also has a mass edge
+
+The scale-truncated choice is not necessary for this alternative
+observation family. Keep ANY FIXED selected upper-q clock with
+c1=int q nu_B(dq)<infinity. Then
+
+    E tr(D^(-1)Sigma_ell)
+              <=C tau c1[ell^3/S^2+ell/R^2].
+
+Choose instead S=ell^(3/2). The Gaussian amplitude edge is uniformly
+bounded by C tau c1 N(theta2-theta1)[1+ell/R^2], for every stable
+order in the target. This spatial Student noise is larger than the
+typical stable spatial scale when sigma<2, but still tends to zero
+and has the same independent-noise entropy diagonal from PSG3.
+The parameter S is again held fixed during each fixed-lag derivative.
+No current estimate is asserted by this choice.
