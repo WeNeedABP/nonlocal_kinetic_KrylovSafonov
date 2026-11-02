@@ -1,3 +1,13 @@
+# Current research index — 2 November 2026, new eight-hour window
+
+The exact unrestricted target remains unresolved. Active deadline: **2026-11-02 16:37:06 UTC**, fixed from the observed 08:37:06 UTC start. Read [README.md](README.md), [checkpoint.md](checkpoint.md), and the [new source index with frozen hashes](research/2026-11-02-window/SOURCE_INDEX.md) first.
+
+The new milestone contains independently checked multidimensional switching-time minorization for deterministic additive rows and Borel velocity-only transport; small-mass Fisher/heat stability and sharp removal logarithms; actual lag-strip current transfer; source-Palm and quantile response identities; and sharp subcritical residual compression. Every restriction and remaining interface is retained in the source index. The inherited near-local exact-target theorem remains a partial positive result. No full target proof or admissible classical counterexample is claimed.
+
+The full historical index follows unchanged.
+
+---
+
 # Completed continuation — 1 November 2026
 
 The exact unrestricted target remains unresolved. Fixed window 2026-11-01T18:46:29Z to 2026-11-02T02:46:29Z has ended at its authorized deadline. See README.md and checkpoint.md for the current mathematical state; exact frozen source hashes for milestone 12 follow.
