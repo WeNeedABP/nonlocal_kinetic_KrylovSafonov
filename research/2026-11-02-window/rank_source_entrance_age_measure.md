@@ -230,3 +230,67 @@ and its continuation rather than an ordinary-null-set substitution.
 Dependencies: EOS/SRG, RTP/RCT, GCD/SCF, and the actual Poisson source
 moment bounds. The Cantor calibration is
 `../2026-10-28-window/deterministic_cantor_split_source_obstruction.md`.
+
+## EAM7. End-of-window refinement: exact projected-clock representation
+
+The subsequent PCA--PJP--JGI chain now makes this boundary obstruction
+more concrete. It remains within the SAME scalar bounded-jump EOS law.
+
+PCA constructs continuous intrinsic state-projected pressure-age clocks
+C_ell, with a possibly cadlag increasing intrinsic limit C and exact
+phase characteristic nu_C=beta_src. JGI supplies uniform all-p bounds
+E C_ell(T)^p<=p^p E N_I^p. These moment bounds do not prove continuity.
+
+PJP's actual forward-tag increment estimate pays the weak clock limit
+at the POSTjump value. It identifies the ENTIRE coherent entrance
+age--mark kernel with the actual post past-age kernel sampled by C.
+It then gives the exact atom formula
+
+                    m0=p theta_ann,
+
+where p is the genuine source coin probability and theta_ann is the
+annular jump-characteristic density of C relative to beta_src.
+JGI's arbitrary bounded past-label argument upgrades the mean formula
+to the actual eventwise identity
+
+                    Delta C_tau=m0(tau,Z_tau)
+
+at every physical jump in the source annulus, including rejected
+source coins. This physical jump component is independent of the
+chosen PCA weak subsequence. C has no jumps at physical marks outside
+the source support. Its remaining jumps, if any, occur at times where
+the phase is continuous.
+
+Writing theta=m0/p, the full entrance measure splits exactly as
+
+ kappa_src=theta[kappa_pre+p delta_(0,w0)]
+                            +(1-theta)kappa_rem,
+
+where w0=v-u(t,x), kappa_pre is the ordinary incoming conditional
+age--mark kernel, and kappa_rem is the actual kernel of C minus its
+identified physical jump component. The latter has no zero-age atom.
+On theta=1 the exact finite-h receiving trace is
+
+                         g_h^src=a_h(pre)+p/h.
+
+Thus the annular scalar optimizer in ARE is explicitly permitted by
+the remaining clock sector; these results do not rule it out. MEL
+also proves the coherent zero-age mark is exactly w0, and that a
+source-A age tag has zero entrance atom at physical jump marks outside
+A. JRS therefore makes each fixed disjoint-band reverse remainder
+o(1/h), without a bound uniform as those bands approach zero.
+
+The final obligations remain quantitative and source-specific:
+exclude or control the identified physical jump sector theta>0;
+control the small-age mass of the remaining bridge; or pay the missing
+reverse dissipation uniformly over progressively smaller physical
+jump scales. A continuity theorem for C would remove the atom but
+would still need a quantitative small-age estimate to close the
+uniform entropy/current bound. Neither continuity, such an estimate,
+nor the original unrestricted Holder theorem is claimed here.
+
+Precise supporting files: `rank_projected_clock_postjump_trace.md`
+(PJP1--12), `rank_projected_clock_jump_identification.md` (JGI1--12),
+`rank_marked_entrance_atom_locality.md` (MEL1--12), and
+`current_source_jump_remainder_scale.md` (JRS1--8). Their proofs and
+independent audits retain the full source and stopping chronology.

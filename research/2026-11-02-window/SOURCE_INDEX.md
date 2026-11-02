@@ -1,6 +1,6 @@
 # Source index — new window of 2 November 2026
 
-Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 16:10:39 UTC; execution remains ACTIVE. Status labels mean written mathematical review, not formal verification. All paths are relative to this folder. Exact target: ../../launch_message.txt and ../../checkpoint.md. Earlier frozen versions remain in Git history and audit records. Newer live edits are not silently substituted for these hashes.
+Window: 08:37:06–16:37:06 UTC. Tenth material snapshot prepared at 2026-11-02 16:31:46 UTC; execution remains ACTIVE until the fixed deadline. Status labels mean written mathematical review, not formal verification. All paths are relative to this folder. Exact target: ../../launch_message.txt and ../../checkpoint.md. Earlier frozen versions remain in Git history and audit records.
 
 ## current_actual_age_source_interaction.md
 
@@ -56,6 +56,12 @@ Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 
 - Git blob: `0b50b536ddc90b9776285fb97097c1e175dabc3b`
 - Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
 
+## current_audit_entrance_atom_clock_and_marks.md
+
+- File: [current_audit_entrance_atom_clock_and_marks.md](current_audit_entrance_atom_clock_and_marks.md)
+- Git blob: `79527610c65d4a674d09a999d35322c9f4ba87f9`
+- INDEPENDENT WRITTEN AUDIT; its complete verdict, frozen versions and exact scope govern. No unrestricted target claim.
+
 ## current_audit_extreme_occupation_selection.md
 
 - File: [current_audit_extreme_occupation_selection.md](current_audit_extreme_occupation_selection.md)
@@ -97,6 +103,12 @@ Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 
 - File: [current_audit_pressure_pair_anchor_algebra.md](current_audit_pressure_pair_anchor_algebra.md)
 - Git blob: `9c2d19a1b376a02c1a7a355dfbc4fdbe807d6b14`
 - Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
+
+## current_audit_projected_clock_exact_trace.md
+
+- File: [current_audit_projected_clock_exact_trace.md](current_audit_projected_clock_exact_trace.md)
+- Git blob: `0dfe43be8e34e6858593fe6a2db7debbfe522958`
+- INDEPENDENT WRITTEN AUDIT; its complete verdict, frozen versions and exact scope govern. No unrestricted target claim.
 
 ## current_audit_quadratic_density_coordinate.md
 
@@ -157,6 +169,18 @@ Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 
 - File: [current_complementary_doob_center_identity.md](current_complementary_doob_center_identity.md)
 - Git blob: `c5bad40cd9376fcfe6258d9e66a36237a0e3b947`
 - CHECKED complementary same-state Doob center and row identities, with explicit first-tail integrability/bounded-mark scope. Soft envelope has uniformly positive center derivative but retains an unpaid mixed space-center derivative and rough-row averaging issue.
+
+## current_convex_label_fisher_probe.py
+
+- File: [current_convex_label_fisher_probe.py](current_convex_label_fisher_probe.py)
+- Git blob: `ac005e1f6e0f2c21a598e24f99a2108364c5cc4f`
+- Publication receipt or supporting research artifact; inspect its complete contents and recorded scope.
+
+## current_entropy_threshold_minty_mass_debt.md
+
+- File: [current_entropy_threshold_minty_mass_debt.md](current_entropy_threshold_minty_mass_debt.md)
+- Git blob: `0aeedd662db594d75d37730eaaa9f16e66bfd946`
+- CHECKED EMD exact four-term inverse-Minty Hessian algebra for the genuine physical entropy current. Three terms are paid; the tag-asymmetry pressure mass |Delta psi(a)|/|Delta V| or signed cancellation is still required.
 
 ## current_even_source_signed_gap_cancellation.md
 
@@ -362,6 +386,12 @@ Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 
 - Git blob: `07659f69fa6c1f3f2723577173af8f9a73d7e8f8`
 - CHECKED independent direct audit of exact same-flag cap-cone Fisher/entropy-loss inequality and bounded tag-current budget. Does not transfer a positive Fisher inequality to the indefinite Student shear.
 
+## direct_actual_thinning_entropy_scale.md
+
+- File: [direct_actual_thinning_entropy_scale.md](direct_actual_thinning_entropy_scale.md)
+- Git blob: `d35c8441677cbcadfe5b34992874b97b36b38fa1`
+- CHECKED TES independent source thinning: rate-normalized posterior unchanged; the theta=O(h) favorable-current diagonal also destroys the entropy divergence needed for contradiction.
+
 ## direct_affine_tag_covariance_balance.md
 
 - File: [direct_affine_tag_covariance_balance.md](direct_affine_tag_covariance_balance.md)
@@ -397,6 +427,12 @@ Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 
 - File: [direct_audit_doob_and_descent_identities.md](direct_audit_doob_and_descent_identities.md)
 - Git blob: `b289985bb1855567534731e696183d19f5a79bc7`
 - Written independent audit of the frozen versions and exact scopes named inside; its verdict governs. No unrestricted target claim.
+
+## direct_audit_entropy_minty_mass_debt.md
+
+- File: [direct_audit_entropy_minty_mass_debt.md](direct_audit_entropy_minty_mass_debt.md)
+- Git blob: `f2e2a848a6b1fde9b1309639e0644efd41ac7dde`
+- INDEPENDENT WRITTEN AUDIT; its complete verdict, frozen versions and exact scope govern. No unrestricted target claim.
 
 ## direct_audit_extremal_clock_identification.md
 
@@ -463,6 +499,18 @@ Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 
 - File: [direct_audit_multidimensional_switching_minorization.md](direct_audit_multidimensional_switching_minorization.md)
 - Git blob: `44ac85d75ed3423b22a94ec7c8748196d991a306`
 - CHECKED independent reconstruction of MSM1–6: actual channel independence, 3d-jump configuration, midpoint cancellation, vector contraction, measurable volume comparison and uniform positive-time constants.
+
+## direct_audit_projected_clock_jump_identification.md
+
+- File: [direct_audit_projected_clock_jump_identification.md](direct_audit_projected_clock_jump_identification.md)
+- Git blob: `c090c72b458c21dd1e13ef0fa94014cfc56b7113`
+- INDEPENDENT WRITTEN AUDIT; its complete verdict, frozen versions and exact scope govern. No unrestricted target claim.
+
+## direct_audit_projected_clock_postjump_trace.md
+
+- File: [direct_audit_projected_clock_postjump_trace.md](direct_audit_projected_clock_postjump_trace.md)
+- Git blob: `20b9313a9f9ad45bbdc53722d33a66fa71b0b26b`
+- INDEPENDENT WRITTEN AUDIT; its complete verdict, frozen versions and exact scope govern. No unrestricted target claim.
 
 ## direct_audit_quadratic_volume_distortion.md
 
@@ -588,7 +636,13 @@ Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 
 
 - File: [direct_entrance_atom_clock_jump_bound.md](direct_entrance_atom_clock_jump_bound.md)
 - Git blob: `a838903debd75c052ef82b83d3cb9f8025403666`
-- CHECKED EJC Mazur/Portmanteau with the correct two-sided envelope bounds the entrance-atom measure by simultaneous source jumps of the projected clock. Hence m0<=p theta_ann<=p and a quantitative jump-energy cost. The scalar optimizer remains allowed.
+- CHECKED EJC original upper bound m0<=p theta<=p from correct two-sided Portmanteau. PJP/JGI subsequently strengthen it to exact m0=p theta and eventwise physical jump identification.
+
+## direct_final_continuation_receipt.md
+
+- File: [direct_final_continuation_receipt.md](direct_final_continuation_receipt.md)
+- Git blob: `f6ce55cbd2831b8394ce101c408b2cc79deb9b30`
+- FINAL independent continuation receipt: frozen source/audit hashes, strongest exact results, scopes, unresolved logarithmic dissipation and inverse-Minty mass obligations.
 
 ## direct_fixed_weight_reversible_overlap.md
 
@@ -793,6 +847,72 @@ Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 
 - File: [direct_zero_speed_focal_entrance_gate.md](direct_zero_speed_focal_entrance_gate.md)
 - Git blob: `29f0363a6d75e3fe8ef1213920c5498fcdc889fb`
 - CHECKED ZFE vertical zero-speed path solves only bare focal generator and generally violates actual common time coordinate. Full-phase birth pays actual clock germ q/(Vpost-Q_t), including zero germ at critical births. Not a target counterexample.
+
+## initial_checkpoint.md
+
+- File: [initial_checkpoint.md](initial_checkpoint.md)
+- Git blob: `8b9e1b7419d2553b47b8dea7450916ea60e96dd7`
+- Publication receipt or supporting research artifact; inspect its complete contents and recorded scope.
+
+## initial_readme.md
+
+- File: [initial_readme.md](initial_readme.md)
+- Git blob: `5a00215e3b83e93099a13dad56a4787f7bd27065`
+- Publication receipt or supporting research artifact; inspect its complete contents and recorded scope.
+
+## publication_milestone_1.json
+
+- File: [publication_milestone_1.json](publication_milestone_1.json)
+- Git blob: `86e31e49ea801b2cb16a0e5dff14c6965e157922`
+- Publication receipt or supporting research artifact; inspect its complete contents and recorded scope.
+
+## publication_milestone_2.json
+
+- File: [publication_milestone_2.json](publication_milestone_2.json)
+- Git blob: `7add4b4fa00b96e3a7143ade271faea4432c0920`
+- Publication receipt or supporting research artifact; inspect its complete contents and recorded scope.
+
+## publication_milestone_3.json
+
+- File: [publication_milestone_3.json](publication_milestone_3.json)
+- Git blob: `f72950195449f36b84a47bca665cb3962114dceb`
+- Publication receipt or supporting research artifact; inspect its complete contents and recorded scope.
+
+## publication_milestone_4.json
+
+- File: [publication_milestone_4.json](publication_milestone_4.json)
+- Git blob: `4301b2676042593508baa87735acb0a71df38263`
+- Publication receipt or supporting research artifact; inspect its complete contents and recorded scope.
+
+## publication_milestone_5.json
+
+- File: [publication_milestone_5.json](publication_milestone_5.json)
+- Git blob: `024250597833a66ecf498a2bcc0116e7a528efdd`
+- Publication receipt or supporting research artifact; inspect its complete contents and recorded scope.
+
+## publication_milestone_6.json
+
+- File: [publication_milestone_6.json](publication_milestone_6.json)
+- Git blob: `6a6b49904a1c885fe250c1fadd1d05f45ab20c40`
+- Publication receipt or supporting research artifact; inspect its complete contents and recorded scope.
+
+## publication_milestone_7.json
+
+- File: [publication_milestone_7.json](publication_milestone_7.json)
+- Git blob: `057ff4fbbd71aca58254a6ea7c4f45a0ed33c093`
+- Publication receipt or supporting research artifact; inspect its complete contents and recorded scope.
+
+## publication_milestone_8.json
+
+- File: [publication_milestone_8.json](publication_milestone_8.json)
+- Git blob: `718b5f168056bcab9dc960b5a5de8e5040cf039c`
+- Publication receipt or supporting research artifact; inspect its complete contents and recorded scope.
+
+## publication_milestone_9.json
+
+- File: [publication_milestone_9.json](publication_milestone_9.json)
+- Git blob: `17fa13b74ce025821260b78efcd4af084564ee39`
+- Publication receipt or supporting research artifact; inspect its complete contents and recorded scope.
 
 ## rank_annular_reverse_entropy_aggregation.md
 
@@ -1013,8 +1133,8 @@ Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 
 ## rank_marked_entrance_atom_locality.md
 
 - File: [rank_marked_entrance_atom_locality.md](rank_marked_entrance_atom_locality.md)
-- Git blob: `91a1085e57e3790c5dec1ff13e620dd53625abc9`
-- CHECKED MEL coherent marked entrance kernel has zero-age mark measure m0 delta_(v-u). Disjoint fixed physical bands have no source-age entrance atom and o(1/h) reverse jump remainder. No uniform shrinking-band summability.
+- Git blob: `1a2061adbdaa041a832531f504cc2909db0313c6`
+- CHECKED MEL source zero-age mark measure m0 delta_(v-u), disjoint fixed physical-band atom vanishing and o(1/h) remainder. Rejected coins in the same source annulus are not excluded.
 
 ## rank_markov_support_selection_obstruction.md
 
@@ -1046,6 +1166,18 @@ Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 
 - Git blob: `edf5e14170a5fa5d78ca7ba857409183757c7848`
 - CHECKED one actual endpoint equals ordinary graph velocity on absolutely continuous pressure. New compact C2 entropy tests have Lipschitz Minty lifts by globally bounded affine interpolants. Quadratic lift retains its H10 moment scope; singular pressure/other endpoint remain open.
 
+## rank_projected_clock_jump_identification.md
+
+- File: [rank_projected_clock_jump_identification.md](rank_projected_clock_jump_identification.md)
+- Git blob: `1f377af301f47e885a6f62f6156351c2dd6d4069`
+- CHECKED JGI: arbitrary bounded event labels identify Delta C=m0=p theta at every physical annular event, including rejected coins; all finite clock moments and the exact theta-mixture of past kernels are paid. Remainder jumps at continuous phase points remain open.
+
+## rank_projected_clock_postjump_trace.md
+
+- File: [rank_projected_clock_postjump_trace.md](rank_projected_clock_postjump_trace.md)
+- Git blob: `0a3203e99e7ad299e974b7c7f9655329772468cb`
+- CHECKED PJP: stochastic forward freezing of actual tags passes exactly through PCA weak clocks. The source entrance age--mark kernel equals the actual limiting-clock POSTpast kernel. This is not actual source-Palm past-bridge equality.
+
 ## rank_proportional_hessian_source_criterion.md
 
 - File: [rank_proportional_hessian_source_criterion.md](rank_proportional_hessian_source_criterion.md)
@@ -1061,8 +1193,8 @@ Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 
 ## rank_source_entrance_age_measure.md
 
 - File: [rank_source_entrance_age_measure.md](rank_source_entrance_age_measure.md)
-- Git blob: `b1fbbd7021b55cc67ea98fdc114e6d362a8b6d3b`
-- CHECKED EAM coherent source entrance-age kernel, with h g_h tending to its zero-age atom. Continuous-clock overlap removes that atom. Positive-q source mass is singular to the full pressure clock; no universal overlap or no-atom result.
+- Git blob: `b16ef3322f919e02ca8b58a6d6bd32eb502b026f`
+- CHECKED EAM coherent entrance-age kernel, all fixed moments, h g_h to m0, actual continuous-clock overlap removes atom. PJP/JGI provide its exact limiting-clock bridge and mixture; no universal overlap or zero-atom assertion.
 
 ## rank_source_full_clock_on_ac_sources.md
 
@@ -1274,6 +1406,12 @@ Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 
 - Git blob: `0b26a292f820e9b5fcf2ba1db0cc47e71cfb2e23`
 - CHECKED all-dimensional positive phase-density component for deterministic time/mark-dependent even stable rows and Borel velocity-only transport within bounded distance of v. Uses 3d jumps and multidimensional middle-time contraction. Does not cover arbitrary state-dependent rows.
 
+## root_no_atom_logarithm_calibration.md
+
+- File: [root_no_atom_logarithm_calibration.md](root_no_atom_logarithm_calibration.md)
+- Git blob: `f98b2a6c8f5be3b2deba8e3186cf934576ac1d02`
+- PROVED fixed nonatomic probability age kernel: h g_h tends to zero but log(1+g_h)/log(1/h) tends to one. All kernel-mass moments are bounded. Abstract calibration only, not a claimed actual source bridge.
+
 ## root_nonlocal_power_coercivity_audit.md
 
 - File: [root_nonlocal_power_coercivity_audit.md](root_nonlocal_power_coercivity_audit.md)
@@ -1309,6 +1447,12 @@ Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 
 - File: [root_pressure_chart_and_resolvent_audit.md](root_pressure_chart_and_resolvent_audit.md)
 - Git blob: `1737c44ac5ded1456e657af6fb1fdd9a1c52d235`
 - CHECKED independent root reconstruction of MCC, HBC/PPA, GRC and GPC at the frozen versions listed; retains scalar/moment, nonlinear-regularization, first-stage and contact-localization limits.
+
+## root_projected_clock_trace_and_final_gates_audit.md
+
+- File: [root_projected_clock_trace_and_final_gates_audit.md](root_projected_clock_trace_and_final_gates_audit.md)
+- Git blob: `9420b6c195a55628f5884f49aa193dde83c5fe38`
+- CHECKED root independent full PJP/JGI/TES/EMD reconstruction, full-kernel equality, eventwise physical jump identity and exact mixture. Final frozen corollaries reread. No unrestricted target or remaining-clock continuity claim.
 
 ## root_quadratic_common_potential_volume_distortion.md
 
@@ -1405,6 +1549,12 @@ Window: 08:37:06–16:37:06 UTC. Ninth material snapshot prepared at 2026-11-02 
 - File: [root_temporal_trace_and_focal_entrance_audit.md](root_temporal_trace_and_focal_entrance_audit.md)
 - Git blob: `ee284582474592eba51f232c3cbf13400c2bec7e`
 - Root complete RCT/ZFE reconstruction, distinguishing canonical temporal clock traces from offgraph ordinary values, and bare zero-speed focal solutions from actual common-coordinate dynamics.
+
+## root_transverse_crossing_clock_calibration.md
+
+- File: [root_transverse_crossing_clock_calibration.md](root_transverse_crossing_clock_calibration.md)
+- Git blob: `d775a23554574ed287c7a73e16ef6f8115c288c1`
+- PROVED calibration: an intrinsic L2 clock in constant truncated-stable kinetic Markov dynamics jumps at continuous phase points. Its characteristic is singular to a genuine source's, so it is not a PCA or target counterexample.
 
 ## root_universal_source_and_current_audit.md
 

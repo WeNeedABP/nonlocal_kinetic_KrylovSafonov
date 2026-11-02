@@ -160,9 +160,11 @@ measure is equivalent, with bounded density ratios, to the full actual
 B-jump measure. EOS/SRG mixed stopping rules identify the right germs
 on this common phase support. Thus MEL11 also holds under the FULL
 actual B-jump sampling law. A countable band cover gives the same
-conclusion at every actual non-A nonzero physical jump, outside the
-corresponding expected-count null sets. No assertion is made at zero
-mark or at a limit of infinitely many jumps.
+conclusion at every actual nonzero physical jump whose mark lies
+outside the mark support of A, outside the corresponding expected-count
+null sets. A rejected category coin INSIDE the same A mark support is
+not covered by this assertion and can retain the own-mark atom. No
+assertion is made at zero mark or at a limit of infinitely many jumps.
 
 If a complement cover requires nonsymmetric B sets, these are merely
 thinned source labels inside the SAME increment-even phase row. The
