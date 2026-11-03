@@ -1,0 +1,1140 @@
+{
+  "statement": "Finite-chain diagnostic for LER/HSE, retaining exact discrete entropy terms.\n\nThe physical model is the inherited periodic upwind kinetic chain. It omits\nunresolved stable marks and has artificial spatial jumps. No continuum or\nnormalized sharp-failure claim follows from this calculation.\n",
+  "parameters": {
+    "nx": 32,
+    "nv": 33,
+    "sigma": 1.0,
+    "contrast": 16.0,
+    "horizon": 1.0,
+    "separation": 0.25,
+    "iterations": 25,
+    "deltas": [
+      0.1,
+      0.03,
+      0.01
+    ],
+    "output": "research/2026-11-03-evening/defect_entropy_reference_probe_n32.json"
+  },
+  "model": {
+    "nx": 32,
+    "nv": 33,
+    "sigma": 1.0,
+    "contrast": 16.0,
+    "horizon": 1.0,
+    "lx": 4.0,
+    "lv": 8.0,
+    "dx": 0.125,
+    "dv": 0.24242424242424243,
+    "nt": 196,
+    "dt": 0.00510204081632653,
+    "qmax": 97.59964077552858
+  },
+  "band_offsets": [
+    [
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    [
+      16
+    ]
+  ],
+  "actual_separation": 0.25,
+  "optimized_tv": 0.5936693059039515,
+  "objective_curve": [
+    0.3125517345754949,
+    0.464065211060955,
+    0.5292014232666808,
+    0.5600274473109206,
+    0.5754223710208217,
+    0.5833601788383875,
+    0.5875862975078912,
+    0.5900854256066967,
+    0.5914463790259756,
+    0.5922341140541418,
+    0.5926833314982886,
+    0.5929602296233107,
+    0.5931438123553496,
+    0.5932766340372595,
+    0.5933673399480006,
+    0.5934278677772029,
+    0.5934694307962645,
+    0.5934990161591014,
+    0.5935218324105485,
+    0.5935745144688704,
+    0.5936058825590798,
+    0.5936267467928293,
+    0.5936415704338431,
+    0.5936529069852928,
+    0.5936615040796652,
+    0.5936693059039515
+  ],
+  "original_average_terminal_error": 0.20316534704802425,
+  "audits": [
+    {
+      "delta": 0.1,
+      "common": {
+        "delta": 0.1,
+        "label": null,
+        "initial_entropy": 0.528651988290717,
+        "terminal_entropy": 0.5741806022725271,
+        "initial_minus_terminal": -0.04552861398181007,
+        "terms": {
+          "jordan": 1.2391985225149251,
+          "lower_heat": 0.1413535989327229,
+          "extra_negative_heat": 0.56880704575984,
+          "row_alignment": 0.5577626950645395,
+          "actual_velocity_heat": 0.4259988351152717,
+          "signed_velocity_excess": -0.028724817242176556,
+          "artificial_transport_heat": 0.04185016514263709,
+          "euler_time_bregman": 0.025046368403003276
+        },
+        "checks": {
+          "max_mark_identity_error": 1.9984014443252818e-15,
+          "max_band_identity_error": 8.881784197001252e-16,
+          "max_selector_response_error": 1.6653345369377348e-16,
+          "min_heat": 0.0,
+          "full_discrete_entropy_identity_error": 2.983724378680108e-16,
+          "decomposition_identity_error": 5.689893001203927e-16,
+          "reference_min": 0.0,
+          "reference_max": 1.0
+        },
+        "age_bands": {
+          "0": {
+            "jordan": 0.5953015891105881,
+            "lower_heat": 0.09911007577410831,
+            "extra_negative_heat": 0.26717408046074753,
+            "row_alignment": 0.18491804618217547,
+            "actual_velocity_heat": 0.29497491178172147,
+            "signed_velocity_excess": 0.04409938669355706,
+            "artificial_transport_heat": 0.006040289757020835,
+            "euler_time_bregman": 0.0004437566423526507
+          },
+          "1": {
+            "jordan": 0.3756844642640016,
+            "lower_heat": 0.02728123414625783,
+            "extra_negative_heat": 0.16424697876317007,
+            "row_alignment": 0.18692789121213804,
+            "actual_velocity_heat": 0.09883939102569621,
+            "signed_velocity_excess": -0.0027716398575641727,
+            "artificial_transport_heat": 0.009019306447244423,
+            "euler_time_bregman": 0.0007704153761189584
+          },
+          "2": {
+            "jordan": 0.15957291025780004,
+            "lower_heat": 0.006991980700667285,
+            "extra_negative_heat": 0.06165750028599637,
+            "row_alignment": 0.10099588628866753,
+            "actual_velocity_heat": 0.02221813191521341,
+            "signed_velocity_excess": -0.010072457017531058,
+            "artificial_transport_heat": 0.009319126487152487,
+            "euler_time_bregman": 0.000707967875064215
+          },
+          "3": {
+            "jordan": 0.047875682665932166,
+            "lower_heat": 0.0013979725658066608,
+            "extra_negative_heat": 0.012977964366845353,
+            "row_alignment": 0.0368965528754605,
+            "actual_velocity_heat": 0.0028352469956024204,
+            "signed_velocity_excess": -0.003396807142180352,
+            "artificial_transport_heat": 0.0056975819552360935,
+            "euler_time_bregman": 0.0004207515311616154
+          },
+          "4": {
+            "jordan": 0.023506411089736202,
+            "lower_heat": 0.0009179247238827128,
+            "extra_negative_heat": 0.008005621336662222,
+            "row_alignment": 0.016545818943580315,
+            "actual_velocity_heat": 0.0011845302539778802,
+            "signed_velocity_excess": -0.001962953914389048,
+            "artificial_transport_heat": 0.0034531560311439947,
+            "euler_time_bregman": 0.00034225105897997684
+          },
+          "5": {
+            "jordan": 0.015405085260109115,
+            "lower_heat": 0.0010130466150707058,
+            "extra_negative_heat": 0.008787155063471429,
+            "row_alignment": 0.010502148049784579,
+            "actual_velocity_heat": 0.0011826422807486889,
+            "signed_velocity_excess": -0.0048972644682176,
+            "artificial_transport_heat": 0.0022415421710249303,
+            "euler_time_bregman": 0.0012992284504153016
+          },
+          "6": {
+            "jordan": 0.013660503267901358,
+            "lower_heat": 0.0016679189028601176,
+            "extra_negative_heat": 0.01477177471197278,
+            "row_alignment": 0.011139357102984573,
+            "actual_velocity_heat": 0.0017891016582132634,
+            "signed_velocity_excess": -0.013918547449916115,
+            "artificial_transport_heat": 0.0023094392109860276,
+            "euler_time_bregman": 0.0034315785584667115
+          },
+          "7": {
+            "jordan": 0.008191876598856227,
+            "lower_heat": 0.002973445504069167,
+            "extra_negative_heat": 0.031185970770974295,
+            "row_alignment": 0.009836994409748043,
+            "actual_velocity_heat": 0.002974879204098402,
+            "signed_velocity_excess": -0.03580453408593528,
+            "artificial_transport_heat": 0.00376972308282832,
+            "euler_time_bregman": 0.017630418910443847
+          }
+        },
+        "reference_upper_fraction": 0.06020408163265306
+      },
+      "separate_branches": [
+        {
+          "delta": 0.1,
+          "label": 0,
+          "initial_entropy": 0.5220190957137594,
+          "terminal_entropy": 0.5632371425301919,
+          "initial_minus_terminal": -0.041218046816432485,
+          "terms": {
+            "jordan": 1.242325029298918,
+            "lower_heat": 0.14150669010835112,
+            "extra_negative_heat": 0.5617289009420644,
+            "row_alignment": 0.5610906679097658,
+            "actual_velocity_heat": 0.4302679269576991,
+            "signed_velocity_excess": -0.022001229661263038,
+            "artificial_transport_heat": 0.04180275152967685,
+            "euler_time_bregman": 0.02258593437450737
+          },
+          "checks": {
+            "max_mark_identity_error": 1.7763568394002505e-15,
+            "max_band_identity_error": 2.6020852139652106e-16,
+            "max_selector_response_error": 1.1102230246251565e-16,
+            "min_heat": 0.0,
+            "full_discrete_entropy_identity_error": 2.7755575615628914e-17,
+            "decomposition_identity_error": 1.2836953722228372e-16,
+            "reference_min": 0.0,
+            "reference_max": 1.0
+          },
+          "age_bands": {
+            "0": {
+              "jordan": 0.5939900408772482,
+              "lower_heat": 0.09899850541663636,
+              "extra_negative_heat": 0.26522715209735975,
+              "row_alignment": 0.18742957642763272,
+              "actual_velocity_heat": 0.29693254872192576,
+              "signed_velocity_excess": 0.042334806935619494,
+              "artificial_transport_heat": 0.006022450251434024,
+              "euler_time_bregman": 0.00044460254246880896
+            },
+            "1": {
+              "jordan": 0.3763922628341067,
+              "lower_heat": 0.027485095988395186,
+              "extra_negative_heat": 0.16286629676202177,
+              "row_alignment": 0.18948947413270706,
+              "actual_velocity_heat": 0.10052359787106442,
+              "signed_velocity_excess": -0.0034486040490171884,
+              "artificial_transport_heat": 0.009056610885355287,
+              "euler_time_bregman": 0.0007938061644082783
+            },
+            "2": {
+              "jordan": 0.15983621369281936,
+              "lower_heat": 0.007128369954229288,
+              "extra_negative_heat": 0.06180669930241776,
+              "row_alignment": 0.10092020676925338,
+              "actual_velocity_heat": 0.022736649310822404,
+              "signed_velocity_excess": -0.010019062333081186,
+              "artificial_transport_heat": 0.009373749731965036,
+              "euler_time_bregman": 0.000713854500500318
+            },
+            "3": {
+              "jordan": 0.04951372226655163,
+              "lower_heat": 0.0015543235524827386,
+              "extra_negative_heat": 0.014154036225920324,
+              "row_alignment": 0.0372200879457146,
+              "actual_velocity_heat": 0.003146733100609165,
+              "signed_velocity_excess": -0.0034147254575660466,
+              "artificial_transport_heat": 0.005684403924461754,
+              "euler_time_bregman": 0.0004380230958768774
+            },
+            "4": {
+              "jordan": 0.02464188407927948,
+              "lower_heat": 0.0010223773151204324,
+              "extra_negative_heat": 0.008582369772794434,
+              "row_alignment": 0.017056033861074644,
+              "actual_velocity_heat": 0.001318352128135032,
+              "signed_velocity_excess": -0.0020188968697100297,
+              "artificial_transport_heat": 0.0034555757048443923,
+              "euler_time_bregman": 0.0003447431326713928
+            },
+            "5": {
+              "jordan": 0.01567021129042962,
+              "lower_heat": 0.00099470652071043,
+              "extra_negative_heat": 0.008297564970419967,
+              "row_alignment": 0.010081154880646667,
+              "actual_velocity_heat": 0.0011638850785751073,
+              "signed_velocity_excess": -0.0037032150813474394,
+              "artificial_transport_heat": 0.002206095360553382,
+              "euler_time_bregman": 0.001025594922643603
+            },
+            "6": {
+              "jordan": 0.013971103811656014,
+              "lower_heat": 0.0015887975762522415,
+              "extra_negative_heat": 0.013385565012907013,
+              "row_alignment": 0.010248422795013572,
+              "actual_velocity_heat": 0.0017102132620135588,
+              "signed_velocity_excess": -0.011251681572516811,
+              "artificial_transport_heat": 0.002234142588234632,
+              "euler_time_bregman": 0.0031110430905548
+            },
+            "7": {
+              "jordan": 0.008309590446826727,
+              "lower_heat": 0.002734513784524425,
+              "extra_negative_heat": 0.027409216798223175,
+              "row_alignment": 0.008645711097722952,
+              "actual_velocity_heat": 0.0027359474845536614,
+              "signed_velocity_excess": -0.030479851233643822,
+              "artificial_transport_heat": 0.00376972308282832,
+              "euler_time_bregman": 0.015714266925383295
+            }
+          },
+          "reference_upper_fraction": 0.05612244897959184
+        },
+        {
+          "delta": 0.1,
+          "label": 1,
+          "initial_entropy": 0.5355447751098635,
+          "terminal_entropy": 0.5851240620148624,
+          "initial_minus_terminal": -0.04957928690499891,
+          "terms": {
+            "jordan": 1.22335943909432,
+            "lower_heat": 0.13984011289323656,
+            "extra_negative_heat": 0.5685731732011393,
+            "row_alignment": 0.5501926618201342,
+            "actual_velocity_heat": 0.4167528602367154,
+            "signed_velocity_excess": -0.03524650882019055,
+            "artificial_transport_heat": 0.04181124716445,
+            "euler_time_bregman": 0.02747846907964151
+          },
+          "checks": {
+            "max_mark_identity_error": 1.7763568394002505e-15,
+            "max_band_identity_error": 2.393918396847994e-16,
+            "max_selector_response_error": 1.6653345369377348e-16,
+            "min_heat": 0.0,
+            "full_discrete_entropy_identity_error": 1.249000902703301e-16,
+            "decomposition_identity_error": 6.800116025829084e-16,
+            "reference_min": 0.0,
+            "reference_max": 1.0
+          },
+          "age_bands": {
+            "0": {
+              "jordan": 0.587987030657821,
+              "lower_heat": 0.09785637657935678,
+              "extra_negative_heat": 0.26323951268750906,
+              "row_alignment": 0.18054998900737104,
+              "actual_velocity_heat": 0.2882891240573725,
+              "signed_velocity_excess": 0.04634115238358378,
+              "artificial_transport_heat": 0.005938926253023803,
+              "euler_time_bregman": 0.0004329565751856264
+            },
+            "1": {
+              "jordan": 0.37296523946036325,
+              "lower_heat": 0.026995906711686952,
+              "extra_negative_heat": 0.16398774420106582,
+              "row_alignment": 0.18399955441040522,
+              "actual_velocity_heat": 0.09677357056649113,
+              "signed_velocity_excess": -0.0020179658627946717,
+              "artificial_transport_heat": 0.00894570232699083,
+              "euler_time_bregman": 0.00076981800611819
+            },
+            "2": {
+              "jordan": 0.15811605571739262,
+              "lower_heat": 0.006884094205245978,
+              "extra_negative_heat": 0.06148574770636868,
+              "row_alignment": 0.09985514379116103,
+              "actual_velocity_heat": 0.02174802111040342,
+              "signed_velocity_excess": -0.010108929985383167,
+              "artificial_transport_heat": 0.009303168241480753,
+              "euler_time_bregman": 0.0007069725140646379
+            },
+            "3": {
+              "jordan": 0.045633630911840445,
+              "lower_heat": 0.0012603821339767112,
+              "extra_negative_heat": 0.011820765837620638,
+              "row_alignment": 0.03587594433785398,
+              "actual_velocity_heat": 0.0025690042871050604,
+              "signed_velocity_excess": -0.0033234613976108984,
+              "artificial_transport_heat": 0.005721180062839294,
+              "euler_time_bregman": 0.0004137318747290469
+            },
+            "4": {
+              "jordan": 0.02221700094129028,
+              "lower_heat": 0.0008449910525729803,
+              "extra_negative_heat": 0.0075887142976634485,
+              "row_alignment": 0.015831939956721632,
+              "actual_velocity_heat": 0.0010828896672802455,
+              "signed_velocity_excess": -0.0020486443656677795,
+              "artificial_transport_heat": 0.0034704986789936805,
+              "euler_time_bregman": 0.0004477785656687176
+            },
+            "5": {
+              "jordan": 0.015016415930579497,
+              "lower_heat": 0.0010389447573152463,
+              "extra_negative_heat": 0.009329979316147964,
+              "row_alignment": 0.01102152118389192,
+              "actual_velocity_heat": 0.0012084495700069445,
+              "signed_velocity_excess": -0.006374029326775635,
+              "artificial_transport_heat": 0.002277312684555897,
+              "euler_time_bregman": 0.0014085266219922691
+            },
+            "6": {
+              "jordan": 0.0133499027241467,
+              "lower_heat": 0.0017470402294679944,
+              "extra_negative_heat": 0.016157984411038547,
+              "row_alignment": 0.012030291410955575,
+              "actual_velocity_heat": 0.0018679900544129671,
+              "signed_velocity_excess": -0.016585413327315415,
+              "artificial_transport_heat": 0.0023847358337374227,
+              "euler_time_bregman": 0.003752114026378623
+            },
+            "7": {
+              "jordan": 0.008074162750885728,
+              "lower_heat": 0.0032123772236139075,
+              "extra_negative_heat": 0.034962724743725415,
+              "row_alignment": 0.011028277721773136,
+              "actual_velocity_heat": 0.003213810923643143,
+              "signed_velocity_excess": -0.041129216938226736,
+              "artificial_transport_heat": 0.00376972308282832,
+              "euler_time_bregman": 0.0195465708955044
+            }
+          },
+          "reference_upper_fraction": 0.0653061224489796
+        }
+      ],
+      "common_reference_overlap": 0.7832092874471739,
+      "separate_reference_overlap": 0.7820132985947735,
+      "separate_average_terms": {
+        "jordan": 1.2328422341966192,
+        "lower_heat": 0.14067340150079383,
+        "extra_negative_heat": 0.5651510370716019,
+        "row_alignment": 0.55564166486495,
+        "actual_velocity_heat": 0.4235103935972072,
+        "signed_velocity_excess": -0.028623869240726796,
+        "artificial_transport_heat": 0.041806999347063424,
+        "euler_time_bregman": 0.02503220172707444
+      },
+      "separate_average_initial_entropy": 0.5287819354118115
+    },
+    {
+      "delta": 0.03,
+      "common": {
+        "delta": 0.03,
+        "label": null,
+        "initial_entropy": 0.556201836501943,
+        "terminal_entropy": 0.7471264823511625,
+        "initial_minus_terminal": -0.19092464584921953,
+        "terms": {
+          "jordan": 0.9235281889094457,
+          "lower_heat": 0.1091595415007929,
+          "extra_negative_heat": 0.5485508593346099,
+          "row_alignment": 0.4835606674969702,
+          "actual_velocity_heat": 0.2993226074533319,
+          "signed_velocity_excess": -0.21774287942292747,
+          "artificial_transport_heat": 0.08284871492294335,
+          "euler_time_bregman": 0.10966694849665141
+        },
+        "checks": {
+          "max_mark_identity_error": 5.329070518200751e-15,
+          "max_band_identity_error": 8.881784197001252e-16,
+          "max_selector_response_error": 1.457167719820518e-16,
+          "min_heat": 0.0,
+          "full_discrete_entropy_identity_error": 1.6653345369377348e-16,
+          "decomposition_identity_error": 1.6653345369377348e-16,
+          "reference_min": 0.0,
+          "reference_max": 1.0
+        },
+        "age_bands": {
+          "0": {
+            "jordan": 0.4645394158679242,
+            "lower_heat": 0.07255799845935233,
+            "extra_negative_heat": 0.2004878449876118,
+            "row_alignment": 0.15916893313711097,
+            "actual_velocity_heat": 0.21504867413316733,
+            "signed_velocity_excess": 0.03232463928384939,
+            "artificial_transport_heat": 0.00736564490336371,
+            "euler_time_bregman": 0.0004613761837699066
+          },
+          "1": {
+            "jordan": 0.2601236671245339,
+            "lower_heat": 0.015156057494504853,
+            "extra_negative_heat": 0.10647879496268498,
+            "row_alignment": 0.15672656003101762,
+            "actual_velocity_heat": 0.052843891308709715,
+            "signed_velocity_excess": -0.01823774536367351,
+            "artificial_transport_heat": 0.015357277330859375,
+            "euler_time_bregman": 0.0011316663222307342
+          },
+          "2": {
+            "jordan": 0.0939033246586063,
+            "lower_heat": 0.0040224416535732,
+            "extra_negative_heat": 0.03798635192581148,
+            "row_alignment": 0.071305028152421,
+            "actual_velocity_heat": 0.011675517974211454,
+            "signed_velocity_excess": -0.019410497073199334,
+            "artificial_transport_heat": 0.018595771082362746,
+            "euler_time_bregman": 0.0014445015438637246
+          },
+          "3": {
+            "jordan": 0.04033006747011391,
+            "lower_heat": 0.0010989005812061534,
+            "extra_negative_heat": 0.011418823171570187,
+            "row_alignment": 0.03295036957032869,
+            "actual_velocity_heat": 0.002358711177926373,
+            "signed_velocity_excess": -0.00513802585299113,
+            "artificial_transport_heat": 0.012628684432384994,
+            "euler_time_bregman": 0.0011440513032867229
+          },
+          "4": {
+            "jordan": 0.02410291440463939,
+            "lower_heat": 0.0013197054102612768,
+            "extra_negative_heat": 0.013570736233322502,
+            "row_alignment": 0.019238615942057984,
+            "actual_velocity_heat": 0.0017513819510167616,
+            "signed_velocity_excess": -0.01002614318100237,
+            "artificial_transport_heat": 0.007351557096372091,
+            "euler_time_bregman": 0.0021053973708287026
+          },
+          "5": {
+            "jordan": 0.01695659807110817,
+            "lower_heat": 0.0019525005701536771,
+            "extra_negative_heat": 0.02038058890144826,
+            "row_alignment": 0.014655080830667846,
+            "actual_velocity_heat": 0.002318639195407392,
+            "signed_velocity_excess": -0.020031572231161615,
+            "artificial_transport_heat": 0.0044431946214953146,
+            "euler_time_bregman": 0.003120035967182907
+          },
+          "6": {
+            "jordan": 0.014823595236070814,
+            "lower_heat": 0.0033617954481350116,
+            "extra_negative_heat": 0.0359911596277748,
+            "row_alignment": 0.015009708099620857,
+            "actual_velocity_heat": 0.0036307215374194834,
+            "signed_velocity_excess": -0.039539067939459854,
+            "artificial_transport_heat": 0.004327544091187872,
+            "euler_time_bregman": 0.008596717313893595
+          },
+          "7": {
+            "jordan": 0.008748606076448399,
+            "lower_heat": 0.009690141883606432,
+            "extra_negative_heat": 0.12223655952438581,
+            "row_alignment": 0.01450637173374516,
+            "actual_velocity_heat": 0.009695070175473657,
+            "signed_velocity_excess": -0.13768446706528903,
+            "artificial_transport_heat": 0.012779041364917275,
+            "euler_time_bregman": 0.09166320249159512
+          }
+        },
+        "reference_upper_fraction": 0.2653061224489796
+      },
+      "separate_branches": [
+        {
+          "delta": 0.03,
+          "label": 0,
+          "initial_entropy": 0.5522737416814248,
+          "terminal_entropy": 0.7309884336278373,
+          "initial_minus_terminal": -0.17871469194641243,
+          "terms": {
+            "jordan": 0.9403585921532117,
+            "lower_heat": 0.10971848649684751,
+            "extra_negative_heat": 0.5384161523973594,
+            "row_alignment": 0.4865739467944966,
+            "actual_velocity_heat": 0.30451551236667757,
+            "signed_velocity_excess": -0.1943499935354923,
+            "artificial_transport_heat": 0.08250521751353737,
+            "euler_time_bregman": 0.09814051910261723
+          },
+          "checks": {
+            "max_mark_identity_error": 5.329070518200751e-15,
+            "max_band_identity_error": 8.881784197001252e-16,
+            "max_selector_response_error": 1.249000902703301e-16,
+            "min_heat": 0.0,
+            "full_discrete_entropy_identity_error": 0.0,
+            "decomposition_identity_error": 4.163336342344337e-16,
+            "reference_min": 0.0,
+            "reference_max": 1.0
+          },
+          "age_bands": {
+            "0": {
+              "jordan": 0.47278967675015554,
+              "lower_heat": 0.0739137410382861,
+              "extra_negative_heat": 0.20529083622819594,
+              "row_alignment": 0.1618835800116832,
+              "actual_velocity_heat": 0.2201693133341938,
+              "signed_velocity_excess": 0.031701519471990416,
+              "artificial_transport_heat": 0.007466387163426702,
+              "euler_time_bregman": 0.00047300760127638535
+            },
+            "1": {
+              "jordan": 0.26406311452915704,
+              "lower_heat": 0.015384691745980283,
+              "extra_negative_heat": 0.10851002973789502,
+              "row_alignment": 0.15870187838485303,
+              "actual_velocity_heat": 0.053793014523941585,
+              "signed_velocity_excess": -0.018533485339571366,
+              "artificial_transport_heat": 0.015295939737399965,
+              "euler_time_bregman": 0.0011413954371692493
+            },
+            "2": {
+              "jordan": 0.09576438549055816,
+              "lower_heat": 0.004085156140739587,
+              "extra_negative_heat": 0.03857609336734066,
+              "row_alignment": 0.07248788952345503,
+              "actual_velocity_heat": 0.011818952524011755,
+              "signed_velocity_excess": -0.01938475354097709,
+              "artificial_transport_heat": 0.018480590597000468,
+              "euler_time_bregman": 0.0014782820812837137
+            },
+            "3": {
+              "jordan": 0.04177928127331399,
+              "lower_heat": 0.0011702540023622841,
+              "extra_negative_heat": 0.012139277618553667,
+              "row_alignment": 0.033796131927991475,
+              "actual_velocity_heat": 0.002498905389575607,
+              "signed_velocity_excess": -0.0053263822755934285,
+              "artificial_transport_heat": 0.012592207016956448,
+              "euler_time_bregman": 0.0011495586664788397
+            },
+            "4": {
+              "jordan": 0.024536482569879937,
+              "lower_heat": 0.00130461696556524,
+              "extra_negative_heat": 0.013234700792105751,
+              "row_alignment": 0.018795095907332224,
+              "actual_velocity_heat": 0.001734527767243123,
+              "signed_velocity_excess": -0.008797931095123276,
+              "artificial_transport_heat": 0.007331816653243464,
+              "euler_time_bregman": 0.0020098190740092687
+            },
+            "5": {
+              "jordan": 0.017396765043002735,
+              "lower_heat": 0.0019117805900843502,
+              "extra_negative_heat": 0.019586103856682312,
+              "row_alignment": 0.014111889014269102,
+              "actual_velocity_heat": 0.0022782481270586107,
+              "signed_velocity_excess": -0.018213008418033028,
+              "artificial_transport_heat": 0.004397957155808802,
+              "euler_time_bregman": 0.0030371895605528876
+            },
+            "6": {
+              "jordan": 0.01515456660247517,
+              "lower_heat": 0.003222851279969846,
+              "extra_negative_heat": 0.03364591959411354,
+              "row_alignment": 0.014047866251842187,
+              "actual_velocity_heat": 0.003492227674925904,
+              "signed_velocity_excess": -0.035762070523450394,
+              "artificial_transport_heat": 0.004161277824784251,
+              "euler_time_bregman": 0.007932807436238263
+            },
+            "7": {
+              "jordan": 0.00887431989466932,
+              "lower_heat": 0.008725394733859883,
+              "extra_negative_heat": 0.10743319120247258,
+              "row_alignment": 0.012749615773071014,
+              "actual_velocity_heat": 0.00873032302572711,
+              "signed_velocity_excess": -0.12003388181473416,
+              "artificial_transport_heat": 0.012779041364917275,
+              "euler_time_bregman": 0.08091845924560861
+            }
+          },
+          "reference_upper_fraction": 0.25816326530612244
+        },
+        {
+          "delta": 0.03,
+          "label": 1,
+          "initial_entropy": 0.5592105303805721,
+          "terminal_entropy": 0.7632645310744877,
+          "initial_minus_terminal": -0.20405400069391555,
+          "terms": {
+            "jordan": 0.917693181562585,
+            "lower_heat": 0.11035912953929397,
+            "extra_negative_heat": 0.5654753386285768,
+            "row_alignment": 0.4838179235062915,
+            "actual_velocity_heat": 0.30034748084606566,
+            "signed_velocity_excess": -0.24195921011157853,
+            "artificial_transport_heat": 0.08329906252893707,
+            "euler_time_bregman": 0.1212042719466
+          },
+          "checks": {
+            "max_mark_identity_error": 5.329070518200751e-15,
+            "max_band_identity_error": 3.552713678800501e-15,
+            "max_selector_response_error": 2.185751579730777e-16,
+            "min_heat": 0.0,
+            "full_discrete_entropy_identity_error": 5.551115123125783e-17,
+            "decomposition_identity_error": 1.2490009027033011e-15,
+            "reference_min": 0.0,
+            "reference_max": 1.0
+          },
+          "age_bands": {
+            "0": {
+              "jordan": 0.46665593013793366,
+              "lower_heat": 0.07293859776340371,
+              "extra_negative_heat": 0.20224650631500501,
+              "row_alignment": 0.15920079379512886,
+              "actual_velocity_heat": 0.21616754934571047,
+              "signed_velocity_excess": 0.032270032264395745,
+              "artificial_transport_heat": 0.0074358576186875315,
+              "euler_time_bregman": 0.00046596650606854927
+            },
+            "1": {
+              "jordan": 0.2558384209683659,
+              "lower_heat": 0.014893937801116667,
+              "extra_negative_heat": 0.10413348303557826,
+              "row_alignment": 0.15462189774052962,
+              "actual_velocity_heat": 0.05174859241960794,
+              "signed_velocity_excess": -0.01781089760885852,
+              "artificial_transport_heat": 0.015376711378831936,
+              "euler_time_bregman": 0.001120648624931206
+            },
+            "2": {
+              "jordan": 0.09279291040727441,
+              "lower_heat": 0.0040003950561101394,
+              "extra_negative_heat": 0.03778594304280372,
+              "row_alignment": 0.07056380058807186,
+              "actual_velocity_heat": 0.011624361086934433,
+              "signed_velocity_excess": -0.019557228279711264,
+              "artificial_transport_heat": 0.01868382006317698,
+              "euler_time_bregman": 0.0014381005137050385
+            },
+            "3": {
+              "jordan": 0.039145166528115755,
+              "lower_heat": 0.0010425558638301458,
+              "extra_negative_heat": 0.010851233106701776,
+              "row_alignment": 0.0323163451168923,
+              "actual_velocity_heat": 0.0022506788701335215,
+              "signed_velocity_excess": -0.005064967559308437,
+              "artificial_transport_heat": 0.01267009211904932,
+              "euler_time_bregman": 0.0011921418892195598
+            },
+            "4": {
+              "jordan": 0.02362880629378755,
+              "lower_heat": 0.001334793854957313,
+              "extra_negative_heat": 0.013906771674539253,
+              "row_alignment": 0.019682135976783748,
+              "actual_velocity_heat": 0.0017682361347904007,
+              "signed_velocity_excess": -0.011294895212492764,
+              "artificial_transport_heat": 0.007371297539500716,
+              "euler_time_bregman": 0.0021159591097321424
+            },
+            "5": {
+              "jordan": 0.016516431099213608,
+              "lower_heat": 0.0019932205502230043,
+              "extra_negative_heat": 0.021175073946214214,
+              "row_alignment": 0.015198272647066594,
+              "actual_velocity_heat": 0.0023590302637561734,
+              "signed_velocity_excess": -0.021850136044290196,
+              "artificial_transport_heat": 0.004488432087181827,
+              "euler_time_bregman": 0.0032028823738129257
+            },
+            "6": {
+              "jordan": 0.014492623869666458,
+              "lower_heat": 0.0035007396163001764,
+              "extra_negative_heat": 0.03833639966143606,
+              "row_alignment": 0.015971549947399525,
+              "actual_velocity_heat": 0.003769215399913064,
+              "signed_velocity_excess": -0.043316065355469315,
+              "artificial_transport_heat": 0.004493810357591494,
+              "euler_time_bregman": 0.00926062719154893
+            },
+            "7": {
+              "jordan": 0.008622892258227476,
+              "lower_heat": 0.010654889033352979,
+              "extra_negative_heat": 0.13703992784629904,
+              "row_alignment": 0.016263127694419306,
+              "actual_velocity_heat": 0.010659817325220203,
+              "signed_velocity_excess": -0.15533505231584385,
+              "artificial_transport_heat": 0.012779041364917275,
+              "euler_time_bregman": 0.10240794573758163
+            }
+          },
+          "reference_upper_fraction": 0.27040816326530615
+        }
+      ],
+      "common_reference_overlap": 0.8382767854038367,
+      "separate_reference_overlap": 0.8376176928641725,
+      "separate_average_terms": {
+        "jordan": 0.9290258868578983,
+        "lower_heat": 0.11003880801807074,
+        "extra_negative_heat": 0.5519457455129682,
+        "row_alignment": 0.48519593515039405,
+        "actual_velocity_heat": 0.3024314966063716,
+        "signed_velocity_excess": -0.2181546018235354,
+        "artificial_transport_heat": 0.08290214002123722,
+        "euler_time_bregman": 0.10967239552460861
+      },
+      "separate_average_initial_entropy": 0.5557421360309984
+    },
+    {
+      "delta": 0.01,
+      "common": {
+        "delta": 0.01,
+        "label": null,
+        "initial_entropy": 0.5625508465703637,
+        "terminal_entropy": 0.9474848579155226,
+        "initial_minus_terminal": -0.3849340113451589,
+        "terms": {
+          "jordan": 0.7485367349191676,
+          "lower_heat": 0.112151780260692,
+          "extra_negative_heat": 0.8003914124955444,
+          "row_alignment": 0.4582184099609356,
+          "actual_velocity_heat": 0.26048990015791257,
+          "signed_velocity_excess": -0.6222248677980053,
+          "artificial_transport_heat": 0.14754250890433504,
+          "euler_time_bregman": 0.3848333653571814
+        },
+        "checks": {
+          "max_mark_identity_error": 1.1546319456101628e-14,
+          "max_band_identity_error": 7.105427357601002e-15,
+          "max_selector_response_error": 4.440892098500626e-16,
+          "min_heat": 0.0,
+          "full_discrete_entropy_identity_error": 1.1102230246251565e-16,
+          "decomposition_identity_error": 1.1102230246251565e-15,
+          "reference_min": 0.0,
+          "reference_max": 1.0
+        },
+        "age_bands": {
+          "0": {
+            "jordan": 0.3904422925033794,
+            "lower_heat": 0.058260855648857905,
+            "extra_negative_heat": 0.16255423982932973,
+            "row_alignment": 0.14596399288131862,
+            "actual_velocity_heat": 0.17306475383634676,
+            "signed_velocity_excess": 0.02366320414387325,
+            "artificial_transport_heat": 0.008215799870598563,
+            "euler_time_bregman": 0.00046338332680397276
+          },
+          "1": {
+            "jordan": 0.17512431959929892,
+            "lower_heat": 0.00945349801298161,
+            "extra_negative_heat": 0.06740455877770231,
+            "row_alignment": 0.12231259846825622,
+            "actual_velocity_heat": 0.030623909679812624,
+            "signed_velocity_excess": -0.02404633565964119,
+            "artificial_transport_heat": 0.020031634759339386,
+            "euler_time_bregman": 0.0014232553357965208
+          },
+          "2": {
+            "jordan": 0.07948698931874909,
+            "lower_heat": 0.0047329141071176676,
+            "extra_negative_heat": 0.04712927298179245,
+            "row_alignment": 0.07603298434070463,
+            "actual_velocity_heat": 0.01339998913462227,
+            "signed_velocity_excess": -0.04840818211086571,
+            "artificial_transport_heat": 0.030397116988333816,
+            "euler_time_bregman": 0.002649646601031927
+          },
+          "3": {
+            "jordan": 0.03630693658786037,
+            "lower_heat": 0.001309901720430631,
+            "extra_negative_heat": 0.014480244872651782,
+            "row_alignment": 0.03581321815072556,
+            "actual_velocity_heat": 0.003219254430571225,
+            "signed_velocity_excess": -0.015296428155947584,
+            "artificial_transport_heat": 0.023425881756817268,
+            "euler_time_bregman": 0.0026567764799945545
+          },
+          "4": {
+            "jordan": 0.025459131048486537,
+            "lower_heat": 0.001873430196272266,
+            "extra_negative_heat": 0.020645735694692052,
+            "row_alignment": 0.02404154300817918,
+            "actual_velocity_heat": 0.0026475309887260753,
+            "signed_velocity_excess": -0.02110157785065696,
+            "artificial_transport_heat": 0.01351525609517791,
+            "euler_time_bregman": 0.003417934003216107
+          },
+          "5": {
+            "jordan": 0.0175570698032195,
+            "lower_heat": 0.0028619284528616116,
+            "extra_negative_heat": 0.03267200414732937,
+            "row_alignment": 0.017406763802425583,
+            "actual_velocity_heat": 0.0034274302777565053,
+            "signed_velocity_excess": -0.03538362659939707,
+            "artificial_transport_heat": 0.007400932543192592,
+            "euler_time_bregman": 0.005425220855253963
+          },
+          "6": {
+            "jordan": 0.015238150257438347,
+            "lower_heat": 0.005395192593296983,
+            "extra_negative_heat": 0.06420976499730634,
+            "row_alignment": 0.017714491333709857,
+            "actual_velocity_heat": 0.005828165645012346,
+            "signed_velocity_excess": -0.07208129866687484,
+            "artificial_transport_heat": 0.00644899526841952,
+            "euler_time_bregman": 0.017002012821247265
+          },
+          "7": {
+            "jordan": 0.008921845800734506,
+            "lower_heat": 0.028264059528873377,
+            "extra_negative_heat": 0.39129559119474056,
+            "row_alignment": 0.018932817975615725,
+            "actual_velocity_heat": 0.028278866165064784,
+            "signed_velocity_excess": -0.4295706228984953,
+            "artificial_transport_heat": 0.03810689162245605,
+            "euler_time_bregman": 0.3517951359338371
+          }
+        },
+        "reference_upper_fraction": 0.4204081632653061
+      },
+      "separate_branches": [
+        {
+          "delta": 0.01,
+          "label": 0,
+          "initial_entropy": 0.5596534146600955,
+          "terminal_entropy": 0.9264224761864248,
+          "initial_minus_terminal": -0.36676906152632927,
+          "terms": {
+            "jordan": 0.7552894985531942,
+            "lower_heat": 0.1096350188548558,
+            "extra_negative_heat": 0.7514684980583068,
+            "row_alignment": 0.4555954383171994,
+            "actual_velocity_heat": 0.26034375739374394,
+            "signed_velocity_excess": -0.5614094566771682,
+            "artificial_transport_heat": 0.14734309090674222,
+            "euler_time_bregman": 0.3419834860575813
+          },
+          "checks": {
+            "max_mark_identity_error": 1.1546319456101628e-14,
+            "max_band_identity_error": 3.552713678800501e-15,
+            "max_selector_response_error": 4.440892098500626e-16,
+            "min_heat": 0.0,
+            "full_discrete_entropy_identity_error": 5.551115123125783e-17,
+            "decomposition_identity_error": 3.3306690738754696e-16,
+            "reference_min": 0.0,
+            "reference_max": 1.0
+          },
+          "age_bands": {
+            "0": {
+              "jordan": 0.395308803324221,
+              "lower_heat": 0.05913166728087627,
+              "extra_negative_heat": 0.16534723419729336,
+              "row_alignment": 0.1476075932278595,
+              "actual_velocity_heat": 0.17629050269008112,
+              "signed_velocity_excess": 0.023222308618191908,
+              "artificial_transport_heat": 0.008271311572969599,
+              "euler_time_bregman": 0.0004675665248922576
+            },
+            "1": {
+              "jordan": 0.1756011950939472,
+              "lower_heat": 0.009452685459179953,
+              "extra_negative_heat": 0.0675435899407408,
+              "row_alignment": 0.12259599846304962,
+              "actual_velocity_heat": 0.03066180759869419,
+              "signed_velocity_excess": -0.0239910787690231,
+              "artificial_transport_heat": 0.02001477108073063,
+              "euler_time_bregman": 0.0014266417126099012
+            },
+            "2": {
+              "jordan": 0.0793427195144861,
+              "lower_heat": 0.004720145311322984,
+              "extra_negative_heat": 0.04698323017439597,
+              "row_alignment": 0.07607791539618515,
+              "actual_velocity_heat": 0.013365570281559023,
+              "signed_velocity_excess": -0.04843857136741803,
+              "artificial_transport_heat": 0.03042641058859635,
+              "euler_time_bregman": 0.002656843734748781
+            },
+            "3": {
+              "jordan": 0.036453865801418954,
+              "lower_heat": 0.0013056193791572488,
+              "extra_negative_heat": 0.014375925916801176,
+              "row_alignment": 0.035469373052305096,
+              "actual_velocity_heat": 0.003214979360986265,
+              "signed_velocity_excess": -0.014697052546844568,
+              "artificial_transport_heat": 0.023425390852530363,
+              "euler_time_bregman": 0.002654891916133534
+            },
+            "4": {
+              "jordan": 0.025947942979177206,
+              "lower_heat": 0.0018547536393930157,
+              "extra_negative_heat": 0.020252262273803615,
+              "row_alignment": 0.02359313978116862,
+              "actual_velocity_heat": 0.002626693532921584,
+              "signed_velocity_excess": -0.019752212715188042,
+              "artificial_transport_heat": 0.013502552879758614,
+              "euler_time_bregman": 0.0034055156761543283
+            },
+            "5": {
+              "jordan": 0.018009195602737744,
+              "lower_heat": 0.0028130887281314454,
+              "extra_negative_heat": 0.031747248822091616,
+              "row_alignment": 0.01686487937273972,
+              "actual_velocity_heat": 0.0033789520294999573,
+              "signed_velocity_excess": -0.03341602132022504,
+              "artificial_transport_heat": 0.007362219033436342,
+              "euler_time_bregman": 0.005326826928885291
+            },
+            "6": {
+              "jordan": 0.015575727235711422,
+              "lower_heat": 0.005220877995522063,
+              "extra_negative_heat": 0.06131097930606189,
+              "row_alignment": 0.016746530128416127,
+              "actual_velocity_heat": 0.005654264202537624,
+              "signed_velocity_excess": -0.06770266019428867,
+              "artificial_transport_heat": 0.00623354327626429,
+              "euler_time_bregman": 0.016108567313736045
+            },
+            "7": {
+              "jordan": 0.009050049001494455,
+              "lower_heat": 0.02513618106127282,
+              "extra_negative_heat": 0.3439080274271188,
+              "row_alignment": 0.01664000889547542,
+              "actual_velocity_heat": 0.02515098769746423,
+              "signed_velocity_excess": -0.37663416838237257,
+              "artificial_transport_heat": 0.038106891622456056,
+              "euler_time_bregman": 0.3099366322504211
+            }
+          },
+          "reference_upper_fraction": 0.41836734693877553
+        },
+        {
+          "delta": 0.01,
+          "label": 1,
+          "initial_entropy": 0.5649747072414918,
+          "terminal_entropy": 0.9685472396446203,
+          "initial_minus_terminal": -0.4035725324031285,
+          "terms": {
+            "jordan": 0.7452326977981937,
+            "lower_heat": 0.1155662551458828,
+            "extra_negative_heat": 0.851714386981472,
+            "row_alignment": 0.46138579535581387,
+            "actual_velocity_heat": 0.2638745226779414,
+            "signed_velocity_excess": -0.6834337396849747,
+            "artificial_transport_heat": 0.14782558951405533,
+            "euler_time_bregman": 0.42768679679590105
+          },
+          "checks": {
+            "max_mark_identity_error": 1.0658141036401503e-14,
+            "max_band_identity_error": 1.7763568394002505e-15,
+            "max_selector_response_error": 2.393918396847994e-16,
+            "min_heat": 0.0,
+            "full_discrete_entropy_identity_error": 4.440892098500626e-16,
+            "decomposition_identity_error": 3.3306690738754696e-16,
+            "reference_min": 0.0,
+            "reference_max": 1.0
+          },
+          "age_bands": {
+            "0": {
+              "jordan": 0.39018114431748707,
+              "lower_heat": 0.05835897685114013,
+              "extra_negative_heat": 0.1627424181567244,
+              "row_alignment": 0.14554300717965632,
+              "actual_velocity_heat": 0.17334096480539582,
+              "signed_velocity_excess": 0.023536742129965947,
+              "artificial_transport_heat": 0.008262146834097662,
+              "euler_time_bregman": 0.0004593360234942463
+            },
+            "1": {
+              "jordan": 0.1734908079827562,
+              "lower_heat": 0.00938309121183708,
+              "extra_negative_heat": 0.06668441496799517,
+              "row_alignment": 0.12135099757972677,
+              "actual_velocity_heat": 0.030322531694008014,
+              "signed_velocity_excess": -0.023927695776802843,
+              "artificial_transport_heat": 0.020030302384205362,
+              "euler_time_bregman": 0.001423285203324029
+            },
+            "2": {
+              "jordan": 0.079631259123012,
+              "lower_heat": 0.004745682902912355,
+              "extra_negative_heat": 0.047275315789188886,
+              "row_alignment": 0.07598805328522416,
+              "actual_velocity_heat": 0.01343440798768551,
+              "signed_velocity_excess": -0.04837779285431333,
+              "artificial_transport_heat": 0.03036782338807128,
+              "euler_time_bregman": 0.002642449467315074
+            },
+            "3": {
+              "jordan": 0.036160007374301806,
+              "lower_heat": 0.0013141840617040131,
+              "extra_negative_heat": 0.01458456382850239,
+              "row_alignment": 0.036157063249146006,
+              "actual_velocity_heat": 0.003223529500156184,
+              "signed_velocity_excess": -0.0158958037650506,
+              "artificial_transport_heat": 0.023426372661104162,
+              "euler_time_bregman": 0.0026586610438555764
+            },
+            "4": {
+              "jordan": 0.024970319117795865,
+              "lower_heat": 0.0018921067531515166,
+              "extra_negative_heat": 0.021039209115580493,
+              "row_alignment": 0.024489946235189748,
+              "actual_velocity_heat": 0.0026683684445305677,
+              "signed_velocity_excess": -0.02245094298612589,
+              "artificial_transport_heat": 0.01352795931059721,
+              "euler_time_bregman": 0.0034303523302778856
+            },
+            "5": {
+              "jordan": 0.017104944003701255,
+              "lower_heat": 0.0029107681775917774,
+              "extra_negative_heat": 0.03359675947256712,
+              "row_alignment": 0.017948648232111453,
+              "actual_velocity_heat": 0.0034759085260130536,
+              "signed_velocity_excess": -0.037351231878569105,
+              "artificial_transport_heat": 0.007439646052948843,
+              "euler_time_bregman": 0.005523614781622633
+            },
+            "6": {
+              "jordan": 0.014900573279165271,
+              "lower_heat": 0.005569507191071903,
+              "extra_negative_heat": 0.06710855068855079,
+              "row_alignment": 0.018682452539003587,
+              "actual_velocity_heat": 0.006002067087487068,
+              "signed_velocity_excess": -0.076459937139461,
+              "artificial_transport_heat": 0.006664447260574749,
+              "euler_time_bregman": 0.01789545832875849
+            },
+            "7": {
+              "jordan": 0.008793642599974553,
+              "lower_heat": 0.03139193799647393,
+              "extra_negative_heat": 0.43868315496236243,
+              "row_alignment": 0.021225627055756032,
+              "actual_velocity_heat": 0.031406744632665344,
+              "signed_velocity_excess": -0.48250707741461785,
+              "artificial_transport_heat": 0.03810689162245605,
+              "euler_time_bregman": 0.3936536396172531
+            }
+          },
+          "reference_upper_fraction": 0.42244897959183675
+        }
+      ],
+      "common_reference_overlap": 0.850460803339011,
+      "separate_reference_overlap": 0.8501903852749555,
+      "separate_average_terms": {
+        "jordan": 0.7502610981756939,
+        "lower_heat": 0.11260063700036929,
+        "extra_negative_heat": 0.8015914425198893,
+        "row_alignment": 0.4584906168365066,
+        "actual_velocity_heat": 0.2621091400358427,
+        "signed_velocity_excess": -0.6224215981810715,
+        "artificial_transport_heat": 0.1475843402103988,
+        "euler_time_bregman": 0.38483514142674113
+      },
+      "separate_average_initial_entropy": 0.5623140609507937
+    }
+  ],
+  "elapsed_seconds": 11.799666888000502,
+  "code_sha256": "1d1a0165638e8456d96d6cdbd7144090692822725179171f740df750b8bcfbfd",
+  "inherited_code_sha256": "d8b9cf41a9a6672fc0557c39010d1184fc1da8bb3c6eef5ca2ba287ecb72180d"
+}

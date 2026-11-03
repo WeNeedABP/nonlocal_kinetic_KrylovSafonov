@@ -2,7 +2,29 @@
 
 Fixed window: 2026-11-03 18:33:10 UTC to 2026-11-04 02:33:10 UTC. This index is an in-window milestone. Exact target: ../../launch_message.txt, retained verbatim in ../../checkpoint.md. The unrestricted target remains unresolved.
 
-## Current fourth milestone: original-law gates and microscopic trace
+## Current fifth milestone: actual signed geometry, spatial tests, and reflection classes
+
+The full target remains unresolved. All identities and estimates below retain
+their exact actual-law or proper-class premises. The independent receipts
+reconstruct the arguments; they are not formal verification.
+
+| ID | Exact source and blob | Independent receipt | Scope |
+|---|---|---|---|
+| HSE | [defect_entropy_heat_aware_signed_envelope.md](defect_entropy_heat_aware_signed_envelope.md)<br>`78fd64604e45ec71d1892d54df85e05e0c450f39` | [root_audit_heat_aware_entropy_envelope.md](root_audit_heat_aware_entropy_envelope.md)<br>`37f5a1c249531f6723016071f577ae6a30f7bd13` | Exact actual signed entropy identity and sharp frozen coefficient envelope; moderate curvature opposing the population mean remains unpaid. |
+| FST | [defect_full_tail_spatial_terminal_test.md](defect_full_tail_spatial_terminal_test.md)<br>`9bc387cfcbcfb491f385b17f5e9fb3ca1138378e` | [root_audit_full_tail_spatial_terminal.md](root_audit_full_tail_spatial_terminal.md)<br>`92e67295af4defd14ce05dcf45331115abc575c9` | Full-tail spatial-only terminal test, polynomial vanishing label error, retained sharp spatial modulus; no spatial-copy or reference-defect bound. |
+| FSW | [comm_first_successful_actual_annular_window.md](comm_first_successful_actual_annular_window.md)<br>`715c3031a1debbc5c35b9dd35e296d39ec309258` | [defect_audit_first_successful_annular_window.md](defect_audit_first_successful_annular_window.md)<br>`2c954a0492fb217ccb5fd96bded7a65f4d811943` | Actual first success and random inspection, no inverse-success loss in velocity-copy purity; spatial-copy and selected incoming overlap unpaid. |
+| RLO | [comm_real_line_nonkinetic_occupation_obstruction.md](comm_real_line_nonkinetic_occupation_obstruction.md)<br>`26b7c0f7d7e7a2b22dad4939a4993b34905bcac7` | [defect_audit_real_line_projected_occupation.md](defect_audit_real_line_projected_occupation.md)<br>`6f1cf3bb35acf7cdc4b44db7360d76c249148915` | Same-row real-line singular occupation and kinetic outgoing-projection embedding; no common classical color or normalized anchors. |
+| VRH | [counter_coordinate_reflection_holder.md](counter_coordinate_reflection_holder.md)<br>`f2a66a35848715c473ec6dbdd1126d4cbf7a92a5` | [root_audit_reflection_and_velocity_interpolation.md](root_audit_reflection_and_velocity_interpolation.md)<br>`8d3a208f07f08073c8e95e14aa990a0c092e12e0` | Actual reflected-source parabolic reduction and finite-cutoff ordinary Holder proof; proper solution class, arbitrary kernel. |
+| VSI/CIR | [counter_velocity_to_spatial_holder.md](counter_velocity_to_spatial_holder.md)<br>`4369b44379c4f9cd1d0c30fc3977f2fce97babfa` | [root_audit_reflection_and_velocity_interpolation.md](root_audit_reflection_and_velocity_interpolation.md)<br>`8d3a208f07f08073c8e95e14aa990a0c092e12e0` | Central inversion suffices for the full interior estimate. VSI is an alternative proof of the ALREADY established VM25 conditional interpolation, not new implication scope. |
+| RCG | [root_reflection_center_graph_holder.md](root_reflection_center_graph_holder.md)<br>`b8c41cd05eab40f9d0088b3f62fd8ec48707d37d` | [counter_audit_reflection_center_graph.md](counter_audit_reflection_center_graph.md)<br>`3e12c2318a1e74c047fdc9463223a1cf5e53f158` | Reflection about a bounded C1 center with spatial Lipschitz constant L; structural exponent and C(1+L)^(beta/sigma), no b_t bound. |
+
+The HSE diagnostic files are [defect_entropy_reference_probe.py](defect_entropy_reference_probe.py)<br>`7baeb3956392eedd699eeb546a38098b49dd0e86`, [defect_entropy_reference_probe_n32.json](defect_entropy_reference_probe_n32.json)<br>`ebf83562617298650f49e20fd6304cbd64f56bda`, and [defect_entropy_reference_probe_results.md](defect_entropy_reference_probe_results.md)<br>`e9265dcc18a5f8ad2072f0fd0a44c3f900cc5e1d`. The completed finite chain verifies the exact discrete signed ledger, including upwind heat and Euler Bregman correction; it has no continuum normalization and does not prove a target estimate.
+
+Additional written receipts now exist for SCC: [comm_audit_static_continuous_copy.md](comm_audit_static_continuous_copy.md)<br>`6879f711b69b4a66f2b150cb90f1adfad42f532c`, and MIL: [comm_audit_microscopic_annular_intervention.md](comm_audit_microscopic_annular_intervention.md)<br>`9dc5c4bef82dc75c2db6bf2fdeec1601d619e3fd`. Their audited source versions are unchanged from milestone four.
+
+VM25 provenance: ../../velocity_modulus_interpolation_20261025.md, blob `5ac0e9e16884740a83678312b98953d597b4e08d`. The inherited sharp temporal extension STE and explicit all-horizon AHB budgets were recovered and used, not reclassified as new results. RCG preserves its reflection premise; it does not produce a center for a general solution.
+
+## Previous fourth milestone: original-law gates and microscopic trace
 
 The unrestricted target remains unresolved. The following complete auxiliary
 results have the stated scopes. Independent receipts are reconstructions,
@@ -21,7 +43,7 @@ not formal verification. Missing premises are not promoted to conclusions.
 | MIL | [defect_microscopic_annular_intervention_ledger.md](defect_microscopic_annular_intervention_ledger.md)<br>`2203faaeef08cc62984797dfc6ff19833465836d` | [root_audit_microscopic_annular_intervention.md](root_audit_microscopic_annular_intervention.md)<br>`7442ade54919fe727313a97fb865e01043bd1295` | Bounded microscopic likelihood, actual new-source/energy ledger, smoothed colored-law TV; spatial-copy loss unpaid. |
 | SEO | [comm_suppression_endpoint_occupation_amplification.md](comm_suppression_endpoint_occupation_amplification.md)<br>`ad74b9db8565d56b2dada62fa69794854ac024ad` | [defect_audit_suppression_endpoint_occupation.md](defect_audit_suppression_endpoint_occupation.md)<br>`8c3670feaef19edffc8829fecb01101fffbee03a` | Polynomial suppression amplification under one-color finite-horizon budgets; no normalized opposite anchors or ancient extension. |
 | QSE | [counter_quadratic_shear_envelope_probe.md](counter_quadratic_shear_envelope_probe.md)<br>`89e221ac6b17802de1bcc59cd37ce342ae888d89` | [root_audit_quadratic_shear_envelope.md](root_audit_quadratic_shear_envelope.md)<br>`df320dac1d7bbc0f6d2d875f29c390045a2eba11` | Exact envelope receiving slack, transport and critical penalty; obstruction only to the stated relaxed reduction. |
-| SCC | [root_static_continuous_kernel_copy_obstruction.md](root_static_continuous_kernel_copy_obstruction.md)<br>`c19c51e067f7838deebd7a47255e8ce00cc6f75e` | Communication checked the displayed static calculation; written receipt pending. | Static continuous-kernel zero-energy/positive-copy-loss example; positive-time dynamics and normalized anchors absent. |
+| SCC | [root_static_continuous_kernel_copy_obstruction.md](root_static_continuous_kernel_copy_obstruction.md)<br>`c19c51e067f7838deebd7a47255e8ce00cc6f75e` | [comm_audit_static_continuous_copy.md](comm_audit_static_continuous_copy.md)<br>`6879f711b69b4a66f2b150cb90f1adfad42f532c` | Static continuous-kernel zero-energy/positive-copy-loss example; positive-time dynamics and normalized anchors absent. |
 
 LER's terminal error is smaller than EOR's, but its selected test and heat are
 different; no numerical ordering is inferred. WCR retains original marginal

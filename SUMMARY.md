@@ -1,3 +1,15 @@
+# Fifth milestone — 3 November 2026 evening continuation
+
+**Target unresolved; fixed window active until 2026-11-04 02:33:10 UTC.** The exact authoritative statement remains verbatim in checkpoint.md and launch_message.txt. Exact source hashes and independent reconstructions are in research/2026-11-03-evening/SOURCE_INDEX.md.
+
+- HSE gives the exact actual signed entropy identity R=D min(P,N)-lambda C-D Q-C_row and its sharp frozen coefficient envelope. Both heat and actual-row misalignment are retained. Only moderate curvature opposing the population mean can contribute positively; its actual occupation is unpaid. A finite-chain diagnostic verifies the full discrete algebra with upwind heat and time-discretization correction, but has no continuum normalization.
+- FST uses the full original receiving tail and a fixed plateau map to construct a spatial-only terminal test at a buffered deterministic time, with polynomially vanishing label error and the sharp spatial alpha/(1+sigma) modulus. It needs neither posterior-copy density nor an occupation transfer, but does not bound the signed reference defect.
+- FSW uses the first successful actual guaranteed-two-mark block, complete potential-clock conditioning and random inspection to pay velocity-copy purity on exactly the selected population, without inverse-success or likelihood loss. The spatial copy and selected incoming overlap remain unpaid. RLO proves that generic outgoing-projection Krylov bounds fail even for a common full stable physical row; no common classical color or normalized opposite anchors are present in that obstruction.
+- VRH/CIR establish full interior Holder regularity for solutions with central velocity inversion, while the kernel remains arbitrary. RCG permits reflection about a bounded C1 center b(t,x), with spatial Lipschitz constant L, structural exponent and constant C(1+L)^(beta/sigma), without a b_t bound. These are proper classes. The general velocity-to-joint implication was already inherited from VM25; VSI is a different proof mechanism and is not claimed as an expanded theorem scope.
+- The next unrestricted steps remain actual signed HSE control with FST tests, sufficient WCR slow encounters, or FSW spatial-copy and incoming-overlap estimates. No target theorem or fixed-tuple zero-exponent counterexample has been obtained. Publication is not an execution boundary.
+
+---
+
 # Fourth milestone — 3 November 2026 evening continuation
 
 **Target unresolved; fixed window active until 2026-11-04 02:33:10 UTC.** The authoritative target remains verbatim in checkpoint.md and launch_message.txt. Exact proof hashes and independent receipts are in research/2026-11-03-evening/SOURCE_INDEX.md.
