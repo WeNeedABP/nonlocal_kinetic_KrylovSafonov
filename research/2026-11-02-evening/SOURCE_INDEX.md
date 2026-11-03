@@ -1,6 +1,6 @@
 # Evening source index — active window
 
-Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Eighth milestone prepared after the observed 02:30:06 UTC clock; historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
+Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Ninth milestone prepared after the observed 03:30:17 UTC clock; historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
 
 ## root_initial_results_audit.md
 
@@ -519,3 +519,87 @@ Every result below is auxiliary in its stated scope. CHECKED means the written p
 - [trace_short_slab_stretched_entropy_h1.md](trace_short_slab_stretched_entropy_h1.md), blob `6ac0e7170465ee5a95de30169f5479c95cf99362`. CHECKED: HST: uniform H1 compact entropy potentials and whole-work convergence for actual short-slab laws after smooth interior localization; all true cutoff terms retained, no sharp endpoint trace claim.
 
 - [trace_weighted_chart_transition_obstruction.md](trace_weighted_chart_transition_obstruction.md), blob `a41ca31af4c20ce93fbf439824f584ea7fc9fa88`. CHECKED: WCO: comparable weighted moment matrices and actual nonatomic free whole-graph streams do not imply a Lipschitz chart transition; no stable-floor target counterexample.
+
+## Ninth milestone: all-order full tails, finite source clocks and actual receiver traces
+
+All statements below retain their auxiliary scopes. CHECKED denotes a written independent audit or root reconstruction, not formal verification. The complete exact target remains unresolved.
+
+- [copy_audit_first_source_good_slab.md](copy_audit_first_source_good_slab.md), blob `0bdd607c0ce4b98fa41161588e0cdc2b4c76de26`. CHECKED: Independent GSL audit of simultaneous deterministic first-source slab selection and true postsource/terminal fidelity without inverse-h loss.
+
+- [copy_averaged_cohort_bridge_and_true_faces.md](copy_averaged_cohort_bridge_and_true_faces.md), blob `10a9c5a237c4c635cfd3d107ad4f0dfa8e8b2c04`. CHECKED: ACB: averaged pure-cohort fidelity bridge, exact terminal cutoff source, and the distinction between global mass and local conservation.
+
+- [copy_ball_source_vertical_receiver_trace.md](copy_ball_source_vertical_receiver_trace.md), blob `165ac2d32d5796e0dd9274425c32ac2bfe47112b`. CHECKED: BVT: legal finite uniform-ball source gives exact original-U receiver domination on positive normal vertical connectors; original thresholds have mass B0^2/6 and no readout compensator.
+
+- [copy_bounded_moment_binary_current_interface.md](copy_bounded_moment_binary_current_interface.md), blob `6df7a4e034721f2202fc7cced87ae58b2c8909b8`. CHECKED: BCI: all-order binary matrix-product mass, lawful time-after-space observation, un-killed original-U monotone-pressure trace, exponential clocks and weak-sigma pressure-mark tails.
+
+- [copy_good_slab_conservative_chart_and_energy.md](copy_good_slab_conservative_chart_and_energy.md), blob `0d9f76549b6674b673ce454831ec78ad04db80bd`. CHECKED: GSC: the actual common good slab retains conservative moments, true forced-postvalue fidelity, paid changed-law drift and full quadratic energy uniformly in h.
+
+- [copy_good_slab_crossing_restart_and_caps.md](copy_good_slab_crossing_restart_and_caps.md), blob `72799dea76fafcb9f7b5ecb7fc4a7c8cc463beef`. CHECKED: GCR: conditional crossing/count/linear-tube clocks and weak-sigma tails transfer to the same selected law by splitting at its actual bounded source events.
+
+- [copy_good_slab_original_profile_pressure.md](copy_good_slab_original_profile_pressure.md), blob `2fe470c66aa876e53a6ba8284c713754bc7ab4d4`. CHECKED: GSP: original-profile pressure trace on the selected law, with actual postsource square values and genuine velocity-exit faces.
+
+- [copy_one_sign_discrete_ancient_profiles.md](copy_one_sign_discrete_ancient_profiles.md), blob `e09bde34f700815abd79f0e6bffd77ae61924140`. CHECKED: SDP: one-sign classical ancient discrete homogeneous profiles of positive sub-stable degree vanish in all active dimensions; no sign-changing degree floor or unrestricted Liouville claim.
+
+- [entropy_actual_short_slab_tilt_limit.md](entropy_actual_short_slab_tilt_limit.md), blob `44fd5c2d48911aaaf868987600c79254f59fb42c`. CHECKED: ASL: actual restarted source-law limit in the raw stretched chart; mixed velocity persists despite H1 chains and noncritical normalized time.
+
+- [entropy_all_order_bounded_chart_slab_limit.md](entropy_all_order_bounded_chart_slab_limit.md), blob `1c73e67d879bae51bb8f7f47ba8f13eec674fa77`. CHECKED: ABL: full-tail all-order bounded-moment short-slab limit without global phase moments; exact cancellation makes transport/pressure vanish while mixed velocity and source work survive.
+
+- [entropy_audit_all_order_renormalized_threshold.md](entropy_audit_all_order_renormalized_threshold.md), blob `55c98cdef4f871ed07556cb72ffb10c726208546`. CHECKED: Independent RHF audit of the all-order positive compact-threshold flux, exact derivative, local transport and retained threshold faces.
+
+- [entropy_audit_averaged_cohort_bridge.md](entropy_audit_averaged_cohort_bridge.md), blob `86dc7f1f69782989099f692f3de370d90e4acdbd`. CHECKED: Independent ACB audit of averaged optional sampling, first-source cap and the true spatial terminal-source correction.
+
+- [entropy_audit_bounded_monotone_moment_chart.md](entropy_audit_bounded_monotone_moment_chart.md), blob `8045de71014bb01a32806cba4b7de2a1479345cf`. CHECKED: Independent BMC audit of bounded monotone covariance, two-scalar inversion, Lipschitz entropy chains and full-tail current calculus.
+
+- [entropy_audit_bounded_moment_binary_current.md](entropy_audit_bounded_moment_binary_current.md), blob `b5fba4c059b6c98502b15c7e64dcd9130de98235`. CHECKED: Independent complete BCI audit of actual binary algebra, legal observation diagonal, original-U pressure and uniform pressure-mark tails.
+
+- [entropy_audit_full_tail_short_slab_sobolev.md](entropy_audit_full_tail_short_slab_sobolev.md), blob `07a56b43eeacd5c74287281ec18c6f8363bf0a6a`. CHECKED: Independent FWS audit of uniform W1p compact entropy and whole-product passage for 1<p<sigma.
+
+- [entropy_audit_good_slab_profile_pressure.md](entropy_audit_good_slab_profile_pressure.md), blob `968ad53e2e105c074d01f4460a1c1454a8e583cd`. CHECKED: Independent GSP audit of the full selected-law error product with actual forced postvalues and profile bracket.
+
+- [entropy_audit_normalized_short_slab_clock.md](entropy_audit_normalized_short_slab_clock.md), blob `62781624f714af1f77d0336f57a94af029f69f79`. CHECKED: Independent NSC audit of normalized H1 time, rescaled phase Jacobians and the precise absence of h-limit graph closure.
+
+- [entropy_audit_one_sign_discrete_ancient_profiles.md](entropy_audit_one_sign_discrete_ancient_profiles.md), blob `1bd9744260bce08e4350edb67d860a677be878f3`. CHECKED: Independent SDP audit of periodic Lyapunov minimum, all-dimensional fixed-open-set support and exact logarithmic scaling period.
+
+- [entropy_deletion_clock_completed_chart.md](entropy_deletion_clock_completed_chart.md), blob `eef311a5cda4e055742732d1a3d648bca1a6fe8c`. CHECKED: DCK: a particular completed negative-source clock with positive atom interpolation, spatial-only observation, exact physical pushback and favorable marked deletion work.
+
+- [entropy_full_tail_short_slab_limit.md](entropy_full_tail_short_slab_limit.md), blob `5947cce4ce873c0d08ba19280998aa59f1b5748e`. CHECKED: FSL: full stable-tail sigma>1 short-slab law/current/work limit using p<sigma moments and pair primitives instead of global velocity square moments.
+
+- [entropy_short_slab_limit_current_and_work.md](entropy_short_slab_limit_current_and_work.md), blob `489d2047f867c34d09a70e25e4e7197bb3b71ae0`. CHECKED: SLC: explicit actual limiting current, source and generally nonzero compact entropy work after the raw stretched short-slab limit.
+
+- [root_all_order_renormalized_threshold_current.md](root_all_order_renormalized_threshold_current.md), blob `2024eac9d5d8f4123c4e51cb9cc9e58930e930b0`. CHECKED: RHF: exact original-row positive compact-threshold renormalization at every stable order, local transport payment and directional extension retaining the full spatial flux.
+
+- [root_full_tail_conservative_entropy_lift.md](root_full_tail_conservative_entropy_lift.md), blob `f4c49150c1bf1fc194388b05cb0734cc6911ab0a`. CHECKED: FRC: full-tail sigma>1 conservative raw-chart lift from actual martingale/local primitive identities, retaining every original mark and true face.
+
+- [root_measure_clock_bounded_moment_chart.md](root_measure_clock_bounded_moment_chart.md), blob `ca74c551d2bc91ec3c3e46a48b05ecfc784914e8`. CHECKED: MC: finite source-TIME-MEASURE nonconservative bounded-moment chart with uniformly Lipschitz compact entropy, source-atom completion and exact no-cemetery nonlinear FPE application in its inherited scope.
+
+- [root_ninth_interface_audit.md](root_ninth_interface_audit.md), blob `1d6a3e8ba004c6c68eb2a1eb16873ed10862f43c`. CHECKED: Root NIA: full proof reconstructions and actual all-order killed-binary own-chart corollary; mixed-law, source-rate, original-threshold and proper-class distinctions retained.
+
+- [trace_audit_actual_binary_owned_chart.md](trace_audit_actual_binary_owned_chart.md), blob `8b8b01ee727d8375ff4643b1051d692fcdad10d8`. CHECKED: Independent NIA3-only audit of actual killed-law cumulative balances, finite source clock and simultaneous normal color lifts in the same own chart.
+
+- [trace_audit_actual_short_slab_tilt_limit.md](trace_audit_actual_short_slab_tilt_limit.md), blob `68c79f84e0c050ad7556751761a38023b7a50114`. CHECKED: Independent ASL audit of explicit source-time law, uniform marked CDF convergence and raw pair-pressure disappearance.
+
+- [trace_audit_all_order_bounded_chart_limit.md](trace_audit_all_order_bounded_chart_limit.md), blob `01e2c3baac0c047e2257b956376ae7942c6e3162`. CHECKED: Independent ABL audit of all-order bounded-product cancellations, actual full-tail phase limit and surviving source work.
+
+- [trace_audit_ball_source_vertical_receiver.md](trace_audit_ball_source_vertical_receiver.md), blob `b9fcd961c7418915cf42e3e43aae24b022cfcdd2`. CHECKED: Independent BVT audit including original-threshold positive connector, exact B0^2/6 mass, true receiver trace and absence of a mass-additive subcurrent conclusion.
+
+- [trace_audit_deletion_clock_completed_chart.md](trace_audit_deletion_clock_completed_chart.md), blob `36d38c33319a9674aca7719d9c97e5dabf86bd12`. CHECKED: Independent DCK audit of singular-continuous and atomic completion, scalar-clock observation, exact pushback and marked deletion-only sign.
+
+- [trace_audit_full_tail_conservative_entropy_lift.md](trace_audit_full_tail_conservative_entropy_lift.md), blob `2a8a88cb37f314fe66b921a92bfdc4a51d9636a8`. CHECKED: Independent FRC audit of local quadratic transport without global square moments, full hinge bound and actual inverse pushback.
+
+- [trace_audit_full_tail_short_slab_limit.md](trace_audit_full_tail_short_slab_limit.md), blob `214f7c1bcffaab7dbe1a7222ddb4daff3fd23da1`. CHECKED: Independent FSL audit of p-moment CDF/pressure bounds and the exact full-tail limiting work.
+
+- [trace_audit_good_slab_chart_and_energy.md](trace_audit_good_slab_chart_and_energy.md), blob `675cb388043d4cda242cec63c96ce27e0f352dd0`. CHECKED: Independent GSC audit of simultaneous square selection, actual forced drift, full quadratic energy and conservative source moments.
+
+- [trace_audit_good_slab_crossing_restart.md](trace_audit_good_slab_crossing_restart.md), blob `2e4bb05d188ebad1e3366beb839824bacb78f07c`. CHECKED: Independent GCR audit of residual segment extension, true source postmark restarts and all-order clock/tail transfer.
+
+- [trace_audit_measure_clock_bounded_moment_chart.md](trace_audit_measure_clock_bounded_moment_chart.md), blob `c64db74cb7209d51ebf54573865728c13c9502e7`. CHECKED: Independent MC audit of finite time-measure domination, signed mass-source determinant, completed chains and the corrected inherited logarithmic entropy.
+
+- [trace_audit_short_slab_limit_current.md](trace_audit_short_slab_limit_current.md), blob `a881e5f977683156a99f554e0561e4d733b46cb8`. CHECKED: Independent SLC audit of vanished ordinary components, retained source/endpoint faces and nonzero limiting entropy work.
+
+- [trace_bounded_monotone_moment_chart.md](trace_bounded_monotone_moment_chart.md), blob `0374640cb5ac478f3fd0e12196447fd1d4e34107`. CHECKED: BMC: arctangent moment chart for actual full-tail scalar laws at all orders, local first flux, direct inverse, uniformly Lipschitz compact entropy and exact full current.
+
+- [trace_first_source_good_slab_fidelity.md](trace_first_source_good_slab_fidelity.md), blob `c31c759024c320ff67c7a42f009d2b4d97ddd1c7`. CHECKED: GSL: one common actual first-source slab pays untruncated two-label postsource and terminal fidelity uniformly in h, with fixed source-rate and survival costs.
+
+- [trace_full_tail_short_slab_sobolev.md](trace_full_tail_short_slab_sobolev.md), blob `300bc6159b89d46cab21e688a5d8f4e85db19892`. CHECKED: FWS: full-tail short-slab W1p chains and exact whole-work convergence for 1<p<sigma; no uniform H1 assertion.
+
+- [trace_normalized_short_slab_clock.md](trace_normalized_short_slab_clock.md), blob `25ae8a9fc3b2884d49b05c4ab4c319828cd646da`. CHECKED: NSC: H1 normalized time and rescaled phase Jacobians in stretched short slabs, with source domination but no automatic limiting graph.
