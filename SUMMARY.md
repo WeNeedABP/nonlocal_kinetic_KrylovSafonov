@@ -1,3 +1,15 @@
+# 3 November 2026 — new eight-hour window, first positive-age/current milestone
+
+Target v1 is **UNRESOLVED**. Fixed authorized window: **2026-11-03 07:40:46–15:40:46 UTC**. The exact target and live continuation state are in [checkpoint.md](checkpoint.md). The new [source index](research/2026-11-03-window/SOURCE_INDEX.md) records every current-window note's exact Git blob, scope and review provenance. The prior index below is preserved verbatim.
+
+**CHECKED auxiliary progress:** [PAP](research/2026-11-03-window/root_positive_age_full_tail_pressure_decay.md) derives full-tail h^gamma pressure decay from fixed positive original age, true selected left laws and a conditional potential at the genuine first velocity exit. [FCW](research/2026-11-03-window/pairing_full_tail_original_profile_chart_work.md) pays the WHOLE same-chart original-U work by C_K h^gamma+C Delta^kappa/h+C Delta+C/K, kappa=sigma/(2+3sigma), including actual source/death/smooth-cutoff faces. PAP has two independent reconstructions; FCW has a [root audit](research/2026-11-03-window/root_audit_whole_chart_work.md). These scalar, fixed-source, immutable-binary statements do not identify the ORIGINAL-P/EWR current or prove positive macroscopic overlap.
+
+**Diagnostics retained with exact scope:** PCT/SCP refute physical-fidelity-only pressure payment from fresh O(h)-separated anchors, which lack PAP's positive age. SRS/DFC/STS separate small residual path error, terminal singularity and normalized terminal occupations; they have no low-energy sharp binary profile. TJM is a true finite-cutoff three-jump minorant; CHT's cutoff-uniform vanishing-floor estimate remains an unproved sufficient premise. The exact supporting notes and scope receipts are linked in the source index.
+
+**Current bottleneck:** original/selected current transfer, actual same-field macroscopic communication, and nonlinear source-age differences on same-color pairs without clearance. Do not sum a one-slab h^gamma bound over order 1/h slabs, infer a graph/positive subcurrent, or replace the original future.
+
+---
+
 ## Final fixed-stop refinement and window closure — 3 November 2026
 
 The unrestricted target remains UNRESOLVED. [KRC](research/2026-11-02-evening/entropy_fixed_stop_colored_cdf_chart.md) and its [independent audit](research/2026-11-02-evening/trace_audit_fixed_stop_colored_cdf_chart.md) add fixed-K,R colored-CDF Lipschitz bounds and bounded base variation in the same MC chart. No K,R-uniform limit, positive parallel domination or favorable signed work is claimed. [Root's closing check](research/2026-11-02-evening/root_closing_interface_check.md) verifies the exact adjugates and the PWF rate, and specifies the remaining pressure-amplified intermediate receiver pairing. The exact target and observed execution boundary are in [checkpoint.md](checkpoint.md).
