@@ -1,0 +1,89 @@
+{
+  "kind": "post_interruption_recovery_and_publication_verification",
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "main",
+  "user_request": "Recover and save everything available to the main branch.",
+  "recovery_session_first_observed_utc": "2026-11-03T07:32:27Z",
+  "verification_clock_observation_utc": "2026-11-03T07:37:00Z",
+  "research_snapshot_already_on_main": {
+    "commit": "dcad9e5aad2953344cee2722ff3015d73f885398",
+    "tree": "f7c0f87cf275ea917f16123005f7ee3f24381506",
+    "commit_date_utc": "2026-11-03T04:09:41Z",
+    "parent_commit": "5e1bbae253cdb929925e302aed0a937151c87208",
+    "message": "Close eight-hour research window: fixed-stop colored CDF chart, audits, and exact continuation gate",
+    "evening_research_subtree": "40919f023fca80f39da01103bb69e7a723b52fe7",
+    "subtree_response_truncated": false,
+    "remote_ref_rechecked_before_receipt_write": true
+  },
+  "verification_scope": {
+    "method": "Read the immutable closing commit and its research subtree through the GitHub connector; compare the recorded recovery-manifest path/blob identities with the committed tree. This is a persistence check, not a fresh mathematical audit or a new full-repository byte-download verification.",
+    "branches_returned": ["main"],
+    "recovery_manifest": {
+      "path": "research/2026-11-02-evening/recovery_manifest_20261103.json",
+      "sha": "6729841aa91585a2f657b7f4d40a4df6f21db2fb",
+      "entries_compared": 28,
+      "all_entries_present_with_recorded_blob_sha": true
+    },
+    "copy_rescue_manifest": {
+      "path": "research/2026-11-02-evening/copy_rescue_manifest_20261103.json",
+      "sha": "5c7a74fa919ddee09338b504044a6efebdc73971",
+      "entries_compared": 8,
+      "all_current_entry_and_named_audit_blob_shas_match": true
+    },
+    "final_additions_verified": [
+      {
+        "path": "research/2026-11-02-evening/entropy_fixed_stop_colored_cdf_chart.md",
+        "sha": "adaf278289aef39f6246b198691d3dfbe3ca9c47"
+      },
+      {
+        "path": "research/2026-11-02-evening/trace_audit_fixed_stop_colored_cdf_chart.md",
+        "sha": "a4e4aa797077deb5af213fb6b61ab7c8eae6f2c9"
+      },
+      {
+        "path": "research/2026-11-02-evening/root_closing_interface_check.md",
+        "sha": "99c759038076609c868b34fadba5c19e9825ed5d"
+      }
+    ],
+    "source_index": {
+      "path": "research/2026-11-02-evening/SOURCE_INDEX.md",
+      "sha": "4f676d495913ccfd96c8c37059b9cb49a9594777"
+    },
+    "earlier_publication_receipt_read": {
+      "path": "research/2026-11-02-evening/publication_milestone_10.json",
+      "sha": "02a99b1a924275ab47a847085d8af187b0b5d091",
+      "scope_note": "Its 285-file verification, preservation counts and ACTIVE status describe the earlier 04:03:40 UTC snapshot. They are historical receipt claims, not newly rerun checks or the current window status."
+    },
+    "missing_current_manifest_entries": []
+  },
+  "recovery_limitations": [
+    {
+      "path": "research/2026-11-02-evening/copy_audit_ball_source_spatial_segregation.md",
+      "unavailable_former_blob": "8bd40583e7ff884b505c585df282844456500aba",
+      "direct_blob_retrieval_result_in_this_session": "GitHub returned 404 Not Found.",
+      "preserved_reconstructed_blob": "1745c39e16d45c8419143924e45db7105d09cf0e",
+      "qualification": "The explicitly labeled reconstructed audit is present on main. The unavailable former bytes were not recreated or represented as byte-identically recovered. The corresponding primary mathematical note is preserved at its recorded hash."
+    },
+    {
+      "previous_executor_workspace": "/workspace/scratch/d4130d53fc5c/nonlocal_kinetic_KrylovSafonov",
+      "available_in_this_session": false,
+      "qualification": "The former workspace is not mounted. Searches of the available /mnt, /tmp and /home/oai locations found no surviving repository checkout. This session cannot certify or recover unknown files that existed only in the lost executor. No additional local research changes were found."
+    }
+  ],
+  "preservation_policy": {
+    "action": "Add only this verification receipt to the existing main branch through the GitHub contents API.",
+    "existing_research_files_rewritten": false,
+    "files_deleted": false,
+    "force_push_used": false,
+    "checkpoint_summary_and_authoritative_target": "Retained unchanged in the complete existing base tree.",
+    "receipt_commit_identity": "Available from this file's Git history and the final recovery report; no self-referential commit SHA is asserted here."
+  },
+  "research_state_unchanged": {
+    "target_status": "UNRESOLVED",
+    "window_status": "ENDED",
+    "fixed_start_utc": "2026-11-02T20:09:12Z",
+    "fixed_deadline_utc": "2026-11-03T04:09:12Z",
+    "new_research_window_started": false,
+    "next_action_source": "checkpoint.md and research/2026-11-02-evening/root_closing_interface_check.md"
+  },
+  "outcome": "All available artifacts identified by the two saved recovery manifests, plus the final closing additions, are present on main. Preserve their explicit reconstruction qualifications."
+}
