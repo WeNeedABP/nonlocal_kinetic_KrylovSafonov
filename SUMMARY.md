@@ -1,3 +1,191 @@
+SIXTH MILESTONE — SHARP WEAK VELOCITY ENDPOINT; FIRST-HIT MOMENTS; EXACT SIGN AND PROVENANCE CHECKS
+
+The unrestricted target remains UNRESOLVED. Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC; this is an active checkpoint, not an execution boundary.
+
+VCW proves an upper-row-only, full-tail weak critical local velocity exponent 1+sigma by a flat scaled odd test and the actual maximal tail at stopped endpoints. WCT transfers it to the full independent kinetic observer uniformly in fixed h, attains the endpoint Lorentz pairing and sharpens HCT's original-family classification exponent to (1+sigma)/(1+2sigma). Strong critical moments already diverge for the constant additive row. No joint spacetime density is inferred.
+
+FPM/HPM give actual first-spatial/hyperplane-hit moment bounds with full residual coordinates. NIP improves the complete fast-inward hit; the exact constant-row outward return has positive logarithmic cost. Stationary gauge rescaling cannot remove its transport debit for free. No contracting full cycle is proved.
+
+FCT/NCT now give a direct same-receiver prelimit logarithmic budget and natural outgoing absolute-current limit. Source recovery shows the limiting Dini property was already implied by SCL/LDB/LDN and BDC/BSD. ARE's signed mixed/revealed boundary remains. MIF's positive broad-initial-velocity free semigroup converges to the same outgoing current, including its covariance; UPT pays one uniform microscopic transport tail, not the macroscopic sign.
+
+SSF records the exponential suppression fidelity cost. RSN refutes a proposed repeated-source normal-current inference with a purely singular chronological network outside the target stable martingale class. Individual binary fidelity stops must not be identified with EMD's different nonlinear entropy weight. The exact target, its near-local partial resolution, and all earlier supporting arguments remain intact.
+
+FILE: research/2026-11-02-evening/copy_audit_hyperplane_full_phase_moments.md
+SOURCE_HASH: 939c8cc1a01e8efea3de01522b0214f4697f13ea
+SUMMARY: Independent HPM audit: projected stopping trials control all velocity and position coordinates; no simultaneous position meeting.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/copy_audit_stationary_weighted_gauge_obstruction.md
+SOURCE_HASH: f7d4221f718dba8c2846699e19deb46e4d8ad582
+SUMMARY: Independent SGO audit of the stationary homogeneous gauge tradeoff.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/copy_audit_weak_critical_streaming_tail.md
+SOURCE_HASH: 516424b83542c495e928f25311142cb3628c08dd
+SUMMARY: Independent VCW1–7 audit: maximal stopped endpoints, full-tail weak critical estimate, conditional/vector/noise consequences and additive strong-endpoint failure.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/copy_broad_velocity_second_order_response_cancellation.md
+SOURCE_HASH: 97ef3726aa95f4238440bd782952af1305eb75aa
+SUMMARY: SOR: velocity integration cancels the first-order spatial perspective error; exact all-mark mixed increment cost and compatible growing-radius scale, without a current sign.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/copy_fixed_channel_macro_observer_trace.md
+SOURCE_HASH: 5fc889c0851bc750b17e172711875405fe6205e5
+SUMMARY: FCT provenance addendum: direct same-receiver prelimit unweighted full-observer log budget is distinguished from inherited limiting Dini currents; prior mathematical sections unchanged.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/copy_free_semigroup_with_initial_vertical_noise.md
+SOURCE_HASH: 98ff48ca50754756b5a1639f25222c109f5bef16
+SUMMARY: MIF: positive free semigroup from macro vertical initial noise, correct information face, entire broad-noise response limit and a frozen Cauchy positive-current calibration.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/copy_product_observer_full_vertical_budget.md
+SOURCE_HASH: 23f1616fb777c1e6510421902b8d893ef287aad8
+SUMMARY: PVB: original source pays the full product-observer vertical response/energy at the critical logarithmic weight; genuine killed transport remains distinct; inherited Dini provenance reconciled.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/copy_uniform_product_transport_from_original_receiver.md
+SOURCE_HASH: 506c15098ecd078ec38fd0e51fb6dfb0b48e4519
+SUMMARY: UPT: original receiver color and a genuinely monotone conditional spatial channel give uniform prelimit microscopic product-transport tails on polynomial sharp windows.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/copy_weak_critical_observed_velocity_tail.md
+SOURCE_HASH: 2b6adc9b315d7471501112dcbc01dddf03057be1
+SUMMARY: WCT: full observed weak velocity exponent 1+sigma uniformly in fixed h; endpoint Lorentz pairing and HCT exponent (1+sigma)/(1+2sigma), with physical-time and spatial-score restrictions.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/entropy_audit_complete_fast_inward_passage.md
+SOURCE_HASH: ca8da4ffe7f206f79cf93a1a83b7db2fb095aeb0
+SUMMARY: Independent NIP audit, including bad-stop continuation, capped logarithm subtraction and true finite-window faces.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/entropy_audit_scalar_first_passage_moments.md
+SOURCE_HASH: f349ce1d3a54dfa222dcc067bbfd447845d9cd81
+SUMMARY: Independent FPM audit of finite-channel conditioning, even residual row, adaptive scale contraction and first-hit moment consequences.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/entropy_audit_second_order_broad_velocity_response.md
+SOURCE_HASH: 324fcf118229218f83d4a872949ec22c81607990
+SUMMARY: Independent SOR audit of centered likelihood cancellation, large-mark correction and scale feasibility.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/entropy_audit_uniform_product_transport.md
+SOURCE_HASH: e90d0dbe216d9879e7d2ac54844aa9e56406c32b
+SUMMARY: Independent UPT audit of conditional-on-observed-velocity monotonicity and original receiver-to-label payment.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/entropy_fixed_channel_natural_amplitude_trace.md
+SOURCE_HASH: ccb74621d6bad7c1998a9c923bbc422728656273
+SUMMARY: NCT: direct one-receiver prelimit log budget transfers through a genuine velocity exit to one actual limit; natural entire response and precise energies are integrable. Limiting Dini scope is inherited, with exact source reconciliation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/entropy_global_killed_outgoing_trace.md
+SOURCE_HASH: a956639e422966fd183d398a867b6b3a5e2adccc
+SUMMARY: GKO: original-law global outgoing risk at a fixed true velocity exit; paid logarithmic-logarithmic inflated upper-amplitude wedge. Natural-surface and macroscopic sign obligations retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/entropy_repeated_transverse_source_singular_network.md
+SOURCE_HASH: e85dea10ae3a6dd1c2cbff40ea3ad3c2d25d2b1b
+SUMMARY: RSN: actual repeated Poisson sources and bounded losses on a purely singular transverse network refute an abstract normal-current exchange inference. Planned velocity jumps violate the target row.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/entropy_small_jump_suppression_fidelity_cost.md
+SOURCE_HASH: ce9072da156d1a34da34f534b8e06cf09e908c0a
+SUMMARY: SSF: exact exponential fidelity amplification under finite-channel suppression and the resulting double-exponential resolution requirement for the available logarithmic comparison; clock calibration is outside the target profile class.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/root_sixth_milestone_interface_audit.md
+SOURCE_HASH: 439f9ab33f83472c27f953163bf1397225440fb8
+SUMMARY: Root reconstruction of NCT/GKO, inherited Dini scope, exact ARE boundary, MIF limit, weak critical endpoint and the distinction between the binary label and EMD's nonlinear entropy tag.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/root_weak_critical_streaming_velocity_tail.md
+SOURCE_HASH: ed5319f3f24534a10b8318dab3a1f6f96c8ef515
+SUMMARY: VCW: upper-row-only flat odd cutoff proves the exact weak critical time-collapsed velocity tail, first-flux tail and critical Orlicz moments; no position moment; strong critical endpoint fails for the additive row.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/trace_audit_initial_vertical_free_copy.md
+SOURCE_HASH: 1bd0f8ed08822e72e6b1eae04f300c4bbcec7bea
+SUMMARY: Independent MIF1–7 audit, including entire-response convergence and exact Cauchy positive-current coefficient.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/trace_audit_product_observer_vertical_budget.md
+SOURCE_HASH: 3b8ffe722c17ab760dcf09b395c9ca7ac74aa89b
+SUMMARY: Independent PVB audit and provenance-only acknowledgment; exact full vertical weights and true exit scope retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/trace_audit_repeated_source_singular_network.md
+SOURCE_HASH: 73a3a7aa8be1bd8b2ce17240c68d23b1bd343791
+SUMMARY: Independent RSN audit of measurable polygonal continuations, all source generations, exact normal-current equations and pure singularity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/trace_audit_suppression_fidelity_cost.md
+SOURCE_HASH: 2688a8ff93650a7bf9340c70f023ca4f01977e15
+SUMMARY: Independent SSF audit of clock martingale, likelihood cost, linear subcoupling domination and affordable-resolution criterion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/trace_audit_weak_critical_observed_tail.md
+SOURCE_HASH: 734d42b3e79ddf5e49242852373315dcb3716cc9
+SUMMARY: Independent combined VCW/WCT audit, with primary additive-kernel check, uniform h scaling, endpoint pairing and original-family classification exponent.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/trace_complete_fast_inward_passage.md
+SOURCE_HASH: d13b495b3a2ba7c363a1b4df7fe12872bd1bb115
+SUMMARY: NIP: complete inward first-hit moment v^alpha[1+C alpha d/v^(1+sigma)], retaining actual bad-exit continuation and no-hit faces; conditional inward contact exclusion only.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/trace_hyperplane_passage_full_phase_moments.md
+SOURCE_HASH: 14b2059b1ad5e5da5ec044fb3288e264528079a4
+SUMMARY: HPM: all-dimensional first hyperplane passage with full residual phase moments, using FPM scalar trials and actual conditional vector increment moments.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/trace_outgoing_return_log_source_check.md
+SOURCE_HASH: 3d658a74717df4c20a31f585606626d01cb065d9
+SUMMARY: Primary-source check: the constant symmetric stable first spatial return from outgoing velocity has E log(return speed)=pi cot(pi sigma/[2(1+sigma)])>0; this blocks an unqualified inward-to-outward contraction extension.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/trace_stationary_weighted_gauge_transport_obstruction.md
+SOURCE_HASH: c9cbd73cfa572ff0ea2b725223a443b3c0648380
+SUMMARY: SGO: stationary homogeneous spatial weighting, uniform velocity jets and outgoing transport debit cannot all remain uniform; no exclusion of arbitrary time-dependent schemes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+FILE: research/2026-11-02-evening/trace_uniform_scalar_first_passage_moments.md
+SOURCE_HASH: 8d8ed2e85857faf6f2289a7b5880daeb467aba7a
+SUMMARY: FPM: arbitrary adapted full even stable scalar rows have structural positive first-spatial-hit time and stopped-radius moments; exact conditional and original-profile comparison scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and audit versions govern; no full-target claim.
+READ_NEXT: The named theorem, source and independent audit sections.
+
+===== PREVIOUS SUMMARY PRESERVED VERBATIM BELOW =====
+
 # 2 November 2026 evening: fifth research milestone (window ACTIVE)
 
 The exact target remains unresolved. Fixed authorized window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. At the 23:58:15 observation, 3 hours 49 minutes 3 seconds had elapsed; no execution boundary had occurred. See README.md and checkpoint.md for the authoritative target and live continuation point.

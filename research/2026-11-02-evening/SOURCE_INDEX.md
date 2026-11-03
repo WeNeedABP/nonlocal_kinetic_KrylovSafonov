@@ -1,6 +1,6 @@
 # Evening source index — active window
 
-Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Fifth milestone prepared after 23:58 UTC; historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
+Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Sixth milestone prepared after 00:38 UTC; historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
 
 ## root_initial_results_audit.md
 
@@ -330,3 +330,68 @@ Prepared during the still-active window after 23:10 UTC. Exact candidate version
 
 - [publication_milestone_4.json](publication_milestone_4.json), blob `22744f58d308b25b18b7325555b3709b59e349a9`. PUBLICATION RECEIPT: verified fourth commit, all 100 snapshot hashes, and preservation of 4300 preceding blobs.
 
+
+
+## Sixth milestone: critical endpoint, true first hits and retained signed gates
+
+The exact target remains unresolved. NCT/GKO were reconstructed by root; other new theorem packets have the independent receipts listed below. Limiting Dini currents were inherited from SCL/LDB/LDN/BDC/BSD; FCT keeps its direct same-receiver prelimit contribution.
+
+- [copy_audit_hyperplane_full_phase_moments.md](copy_audit_hyperplane_full_phase_moments.md), blob `939c8cc1a01e8efea3de01522b0214f4697f13ea`. CHECKED within the stated scope: Independent HPM audit: projected stopping trials control all velocity and position coordinates; no simultaneous position meeting.
+
+- [copy_audit_stationary_weighted_gauge_obstruction.md](copy_audit_stationary_weighted_gauge_obstruction.md), blob `f7d4221f718dba8c2846699e19deb46e4d8ad582`. CHECKED within the stated scope: Independent SGO audit of the stationary homogeneous gauge tradeoff.
+
+- [copy_audit_weak_critical_streaming_tail.md](copy_audit_weak_critical_streaming_tail.md), blob `516424b83542c495e928f25311142cb3628c08dd`. CHECKED within the stated scope: Independent VCW1–7 audit: maximal stopped endpoints, full-tail weak critical estimate, conditional/vector/noise consequences and additive strong-endpoint failure.
+
+- [copy_broad_velocity_second_order_response_cancellation.md](copy_broad_velocity_second_order_response_cancellation.md), blob `97ef3726aa95f4238440bd782952af1305eb75aa`. CHECKED within the stated scope: SOR: velocity integration cancels the first-order spatial perspective error; exact all-mark mixed increment cost and compatible growing-radius scale, without a current sign.
+
+- [copy_fixed_channel_macro_observer_trace.md](copy_fixed_channel_macro_observer_trace.md), blob `5fc889c0851bc750b17e172711875405fe6205e5`. CHECKED within the stated scope: FCT provenance addendum: direct same-receiver prelimit unweighted full-observer log budget is distinguished from inherited limiting Dini currents; prior mathematical sections unchanged.
+
+- [copy_free_semigroup_with_initial_vertical_noise.md](copy_free_semigroup_with_initial_vertical_noise.md), blob `98ff48ca50754756b5a1639f25222c109f5bef16`. CHECKED within the stated scope: MIF: positive free semigroup from macro vertical initial noise, correct information face, entire broad-noise response limit and a frozen Cauchy positive-current calibration.
+
+- [copy_product_observer_full_vertical_budget.md](copy_product_observer_full_vertical_budget.md), blob `23f1616fb777c1e6510421902b8d893ef287aad8`. CHECKED within the stated scope: PVB: original source pays the full product-observer vertical response/energy at the critical logarithmic weight; genuine killed transport remains distinct; inherited Dini provenance reconciled.
+
+- [copy_uniform_product_transport_from_original_receiver.md](copy_uniform_product_transport_from_original_receiver.md), blob `506c15098ecd078ec38fd0e51fb6dfb0b48e4519`. CHECKED within the stated scope: UPT: original receiver color and a genuinely monotone conditional spatial channel give uniform prelimit microscopic product-transport tails on polynomial sharp windows.
+
+- [copy_weak_critical_observed_velocity_tail.md](copy_weak_critical_observed_velocity_tail.md), blob `2b6adc9b315d7471501112dcbc01dddf03057be1`. CHECKED within the stated scope: WCT: full observed weak velocity exponent 1+sigma uniformly in fixed h; endpoint Lorentz pairing and HCT exponent (1+sigma)/(1+2sigma), with physical-time and spatial-score restrictions.
+
+- [entropy_audit_complete_fast_inward_passage.md](entropy_audit_complete_fast_inward_passage.md), blob `ca8da4ffe7f206f79cf93a1a83b7db2fb095aeb0`. CHECKED within the stated scope: Independent NIP audit, including bad-stop continuation, capped logarithm subtraction and true finite-window faces.
+
+- [entropy_audit_scalar_first_passage_moments.md](entropy_audit_scalar_first_passage_moments.md), blob `f349ce1d3a54dfa222dcc067bbfd447845d9cd81`. CHECKED within the stated scope: Independent FPM audit of finite-channel conditioning, even residual row, adaptive scale contraction and first-hit moment consequences.
+
+- [entropy_audit_second_order_broad_velocity_response.md](entropy_audit_second_order_broad_velocity_response.md), blob `324fcf118229218f83d4a872949ec22c81607990`. CHECKED within the stated scope: Independent SOR audit of centered likelihood cancellation, large-mark correction and scale feasibility.
+
+- [entropy_audit_uniform_product_transport.md](entropy_audit_uniform_product_transport.md), blob `e90d0dbe216d9879e7d2ac54844aa9e56406c32b`. CHECKED within the stated scope: Independent UPT audit of conditional-on-observed-velocity monotonicity and original receiver-to-label payment.
+
+- [entropy_fixed_channel_natural_amplitude_trace.md](entropy_fixed_channel_natural_amplitude_trace.md), blob `ccb74621d6bad7c1998a9c923bbc422728656273`. CHECKED within the stated scope: NCT: direct one-receiver prelimit log budget transfers through a genuine velocity exit to one actual limit; natural entire response and precise energies are integrable. Limiting Dini scope is inherited, with exact source reconciliation.
+
+- [entropy_global_killed_outgoing_trace.md](entropy_global_killed_outgoing_trace.md), blob `a956639e422966fd183d398a867b6b3a5e2adccc`. CHECKED within the stated scope: GKO: original-law global outgoing risk at a fixed true velocity exit; paid logarithmic-logarithmic inflated upper-amplitude wedge. Natural-surface and macroscopic sign obligations retained.
+
+- [entropy_repeated_transverse_source_singular_network.md](entropy_repeated_transverse_source_singular_network.md), blob `e85dea10ae3a6dd1c2cbff40ea3ad3c2d25d2b1b`. CHECKED within the stated scope: RSN: actual repeated Poisson sources and bounded losses on a purely singular transverse network refute an abstract normal-current exchange inference. Planned velocity jumps violate the target row.
+
+- [entropy_small_jump_suppression_fidelity_cost.md](entropy_small_jump_suppression_fidelity_cost.md), blob `ce9072da156d1a34da34f534b8e06cf09e908c0a`. CHECKED within the stated scope: SSF: exact exponential fidelity amplification under finite-channel suppression and the resulting double-exponential resolution requirement for the available logarithmic comparison; clock calibration is outside the target profile class.
+
+- [root_sixth_milestone_interface_audit.md](root_sixth_milestone_interface_audit.md), blob `439f9ab33f83472c27f953163bf1397225440fb8`. CHECKED within the stated scope: Root reconstruction of NCT/GKO, inherited Dini scope, exact ARE boundary, MIF limit, weak critical endpoint and the distinction between the binary label and EMD's nonlinear entropy tag.
+
+- [root_weak_critical_streaming_velocity_tail.md](root_weak_critical_streaming_velocity_tail.md), blob `ed5319f3f24534a10b8318dab3a1f6f96c8ef515`. CHECKED within the stated scope: VCW: upper-row-only flat odd cutoff proves the exact weak critical time-collapsed velocity tail, first-flux tail and critical Orlicz moments; no position moment; strong critical endpoint fails for the additive row.
+
+- [trace_audit_initial_vertical_free_copy.md](trace_audit_initial_vertical_free_copy.md), blob `1bd0f8ed08822e72e6b1eae04f300c4bbcec7bea`. CHECKED within the stated scope: Independent MIF1–7 audit, including entire-response convergence and exact Cauchy positive-current coefficient.
+
+- [trace_audit_product_observer_vertical_budget.md](trace_audit_product_observer_vertical_budget.md), blob `3b8ffe722c17ab760dcf09b395c9ca7ac74aa89b`. CHECKED within the stated scope: Independent PVB audit and provenance-only acknowledgment; exact full vertical weights and true exit scope retained.
+
+- [trace_audit_repeated_source_singular_network.md](trace_audit_repeated_source_singular_network.md), blob `73a3a7aa8be1bd8b2ce17240c68d23b1bd343791`. CHECKED within the stated scope: Independent RSN audit of measurable polygonal continuations, all source generations, exact normal-current equations and pure singularity.
+
+- [trace_audit_suppression_fidelity_cost.md](trace_audit_suppression_fidelity_cost.md), blob `2688a8ff93650a7bf9340c70f023ca4f01977e15`. CHECKED within the stated scope: Independent SSF audit of clock martingale, likelihood cost, linear subcoupling domination and affordable-resolution criterion.
+
+- [trace_audit_weak_critical_observed_tail.md](trace_audit_weak_critical_observed_tail.md), blob `734d42b3e79ddf5e49242852373315dcb3716cc9`. CHECKED within the stated scope: Independent combined VCW/WCT audit, with primary additive-kernel check, uniform h scaling, endpoint pairing and original-family classification exponent.
+
+- [trace_complete_fast_inward_passage.md](trace_complete_fast_inward_passage.md), blob `d13b495b3a2ba7c363a1b4df7fe12872bd1bb115`. CHECKED within the stated scope: NIP: complete inward first-hit moment v^alpha[1+C alpha d/v^(1+sigma)], retaining actual bad-exit continuation and no-hit faces; conditional inward contact exclusion only.
+
+- [trace_hyperplane_passage_full_phase_moments.md](trace_hyperplane_passage_full_phase_moments.md), blob `14b2059b1ad5e5da5ec044fb3288e264528079a4`. CHECKED within the stated scope: HPM: all-dimensional first hyperplane passage with full residual phase moments, using FPM scalar trials and actual conditional vector increment moments.
+
+- [trace_outgoing_return_log_source_check.md](trace_outgoing_return_log_source_check.md), blob `3d658a74717df4c20a31f585606626d01cb065d9`. CHECKED within the stated scope: Primary-source check: the constant symmetric stable first spatial return from outgoing velocity has E log(return speed)=pi cot(pi sigma/[2(1+sigma)])>0; this blocks an unqualified inward-to-outward contraction extension.
+
+- [trace_stationary_weighted_gauge_transport_obstruction.md](trace_stationary_weighted_gauge_transport_obstruction.md), blob `c9cbd73cfa572ff0ea2b725223a443b3c0648380`. CHECKED within the stated scope: SGO: stationary homogeneous spatial weighting, uniform velocity jets and outgoing transport debit cannot all remain uniform; no exclusion of arbitrary time-dependent schemes.
+
+- [trace_uniform_scalar_first_passage_moments.md](trace_uniform_scalar_first_passage_moments.md), blob `8d8ed2e85857faf6f2289a7b5880daeb467aba7a`. CHECKED within the stated scope: FPM: arbitrary adapted full even stable scalar rows have structural positive first-spatial-hit time and stopped-radius moments; exact conditional and original-profile comparison scope.
+
+Publication receipt for the preceding snapshot: [publication_milestone_5.json](publication_milestone_5.json), main `74bc9364ed531f158dacfa3b0f5c2617a410b68a`. The sixth receipt is written only after actual remote verification.

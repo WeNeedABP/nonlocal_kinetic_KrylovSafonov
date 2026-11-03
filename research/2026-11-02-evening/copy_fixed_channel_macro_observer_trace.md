@@ -276,3 +276,46 @@ separate, quantitatively paid comparison such as the bounded-velocity
 broad-channel lemma BVC6. In particular, no original SSD full vertical
 energy or natural-characteristic response is asserted paid merely by
 writing the logarithmic risk budget.
+
+## FCT7. Reconciliation with the inherited logarithmic and Dini results
+
+After FCT6 was written, exact source recovery showed that limiting Dini
+uncertainty and finite binary currents on fixed velocity localizations
+were already available through a different, stronger-geometric route.
+SCL2.1 bounds logarithmic distance against EVERY same-time subcoupling
+of the W(V)-weighted tagged occupations. LDB's hierarchical matching
+turns that into a Dini spatial-label uncertainty bound; LDN extends it
+to stable noises using only their logarithmic moment. LDB4 explicitly
+permits unweighted populations dominated by a fixed multiple of the
+weighted one, including genuine fixed-velocity cutoffs. BDC and BSD
+already pay the binary coefficient commutator and corresponding finite
+quadratic/Shannon information currents for their actual triangular
+smoother, with the signed reveal obstruction retained.
+
+The direct SAME-receiver layer cake in FCT11--13 is the useful formulation
+here. It gives a uniform prelimit truncated logarithmic budget for a
+FULL macro observer on the un-killed Q law without a velocity weight,
+receiver radius, or velocity-moment conversion. Its fixed-limit version
+has that same full-observer scope. We do not describe the already known
+fixed-cutoff Dini spatial uncertainty, or the mere finiteness of binary
+currents after such localization, as newly established consequences.
+The prior finite-alpha all-subcoupling argument can itself yield various
+localized truncated budgets; FCT's claim is the direct global retained-
+velocity source formulation, not a first discovery of layer cake or of
+logarithmic separation in this research program.
+
+No novelty claim is needed for the validity of FCT11--14. Neither the
+old nor the present finite-current statements remove ARE's signed
+mixed/revealed boundary cancellation. The precise older sources read
+for this reconciliation are:
+
+- SCL, `../2026-10-28-window/sharp_profile_conditional_logarithmic_separation.md`,
+  `766c76142ace8a00585203303dc942847864ab49`, sections 1--2 and 5.
+- LDB, `../2026-10-28-continuation/rank_log_transport_dini_label_blur.md`,
+  `77bbb229a15e1a8fba87e97ccff2d449c7209c28`, sections 1--4.
+- LDN, `../2026-10-28-continuation/rank_log_transport_dini_noise_extension.md`,
+  `4edb8c5cea96a4e51bebc82d3a9669dc273392f8`, sections 1--2.
+- BDC, `../2026-10-28-continuation/row_binary_dini_commutator.md`,
+  `194f213fa829d6d1ce9edbb10fbb0aae07b642ec`, sections 1--6.
+- BSD, `../2026-10-28-continuation/row_binary_shannon_dini_interface.md`,
+  `ca96985393c1a2d8a17ab3f3d6b46e28175bf24c`, sections 1 and 3--6.
