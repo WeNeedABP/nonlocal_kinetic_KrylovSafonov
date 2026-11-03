@@ -1,0 +1,146 @@
+{
+  "statement": "Finite periodic cutoff Markov diagnostic; no full-row or continuum conclusion.",
+  "common_field": true,
+  "numerical_model": {
+    "nx": 32,
+    "nv": 33,
+    "sigma": 0.5,
+    "lower": 1.0,
+    "upper": 4.0,
+    "horizon": 1.0,
+    "lx": 4.0,
+    "lv": 8.0,
+    "dx": 0.125,
+    "dv": 0.24242424242424243,
+    "nt": 76,
+    "dt": 0.013157894736842105,
+    "euler_max_exit_probability": 0.4987037361531368,
+    "start_x": [
+      -0.25,
+      0.25
+    ],
+    "start_v": 0.0,
+    "streaming": "positive upwind generator, periodic x",
+    "velocity": "periodic finite velocity grid, dyadic shell rows; unresolved small and outside marks omitted"
+  },
+  "baseline_tv": 0.6395200991162411,
+  "constant_high_tv": 0.24128056789178098,
+  "optimized_tv": 0.6764555917215231,
+  "optimized_common_mass": 0.32354440827847686,
+  "objective_curve": [
+    0.6395200991162411,
+    0.6566136434991489,
+    0.6651888948201391,
+    0.669950702623751,
+    0.6728367028386237,
+    0.6744528730502364,
+    0.6753394485578645,
+    0.6758479276748197,
+    0.6761208657777804,
+    0.6762707579124279,
+    0.6763502718996447,
+    0.6763939313658837,
+    0.6764223738000699,
+    0.6764376473306861,
+    0.6764459498263515,
+    0.6764504884001246,
+    0.6764529016488405,
+    0.6764542054098446,
+    0.6764549187519049,
+    0.6764553359517742,
+    0.6764555917215234
+  ],
+  "accepted_steps": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "band_summaries": [
+    {
+      "offsets": [
+        1
+      ],
+      "min": 1.0,
+      "max": 3.999997138977051,
+      "mean": 1.809699281408456,
+      "fraction_above_mid": 0.2697617623604466
+    },
+    {
+      "offsets": [
+        2,
+        3
+      ],
+      "min": 1.0,
+      "max": 3.999997138977051,
+      "mean": 1.7464270702959819,
+      "fraction_above_mid": 0.24880382775119617
+    },
+    {
+      "offsets": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "min": 1.0,
+      "max": 3.999997138977051,
+      "mean": 1.75628364200227,
+      "fraction_above_mid": 0.25214314194577353
+    },
+    {
+      "offsets": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "min": 1.0,
+      "max": 3.999997138977051,
+      "mean": 1.9000785859863154,
+      "fraction_above_mid": 0.30003987240829344
+    },
+    {
+      "offsets": [
+        16
+      ],
+      "min": 1.0,
+      "max": 3.999997138977051,
+      "mean": 2.1162698070683548,
+      "fraction_above_mid": 0.37208433014354064
+    }
+  ],
+  "checks": {
+    "mass0": 1.0,
+    "mass1": 1.0,
+    "min_probability0": 1.7574810716164853e-05,
+    "min_probability1": 1.7574810716164853e-05,
+    "common_mass_plus_tv": 1.0,
+    "gradient_finite_difference": 0.0010289574053912176,
+    "gradient_prediction": 0.0010289574110246178,
+    "gradient_absolute_error": 5.633400213325701e-12,
+    "adjoint_duality_error": 0.0
+  },
+  "elapsed_seconds": 1.6318171659995642,
+  "code_sha256": "c09ff467f6307d10532aeccb914bc8f11c7105fcff4e0cda98855179428227f5"
+}

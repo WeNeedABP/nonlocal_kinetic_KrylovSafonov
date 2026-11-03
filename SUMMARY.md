@@ -1,3 +1,46 @@
+# 3 November 2026 — third active-window milestone
+
+Target v1 remains UNRESOLVED. Fixed new window: 07:40:46–15:40:46 UTC.
+See the concise [README](README.md), exact [checkpoint](checkpoint.md), and
+[current exact-version source index](research/2026-11-03-window/SOURCE_INDEX.md).
+This prefix preserves the complete previous summary beneath it.
+
+**New checked positive interfaces.** ACE gives same-physical-law coarse
+source-age relative entropy; ACS verifies the exact stable observation and
+immutable-tag extension. CST transfers the ORIGINAL EWR signed current to
+seeded LINEAR source age with all four faces, at error
+C[eta tau0^(-1-2/sigma)+eta^sigma tau0^(-sigma)]. LAF pays its time-integrated
+original-profile fidelity uniformly in eta through the exact terminal
+count correlation, under the displayed tail payment; unnormalized weighted
+jump energy still costs 1/eta. RLF/BRC/LBF retain actual source POSTvalues,
+original futures and receiving-log profile work. FAN supplies the genuine
+normal velocity-segment current in all dimensions with explicit bounded
+receiver oscillation and singular-kernel rates. No spatial anchor or
+parallel horizontal subcurrent is inferred.
+
+**Sharper limits of the methods.** GSF proves the CGL floor h~epsilon^2 is
+optimal in order. CSI rules out uniform full-phase density integrability
+from fixed smooth initial data. AEO, using one fixed broad actual source,
+gives divergent fine PHASE age entropy on actual full-row laws from the
+same smooth initial law; it lacks the whole graph and is not a target
+counterexample. SAC's signed physical-test cancellation survives restoring
+its log weight. LCG identifies the unpaid nonlinear coarea multiplier and
+critical level range; its base-only calibration is kept distinct from AEO.
+HCE gives the hybrid's complete entropy balance and an actual sign
+calibration; FRT quantifies the tiny-channel receiver-width loss. FIS and
+FBC retain exact full-row dissipation/forecast terms but leave their stated
+scale/sign obligations. The saved same-field numerical probe is a finite
+local search with verified discrete adjoints, not a continuum certificate.
+
+**Current bottleneck.** Obtain a favorable ORIGINAL spatial-current bound
+or structural same-field time-position overlap. Test CST+LAF with the true
+source/energy/death ledger; do not identify linear age with nonlinear
+psi-posterior age. The conditional whole-graph receiving-log gate still
+needs its actual source-sensitive cancellation. Source-clock singular
+parts and true source-to-horizontal traces are the next active probes.
+
+---
+
 # 3 November 2026 — second active-window milestone
 
 **Exact target still unresolved. Fixed authorized window: 07:40:46–15:40:46 UTC.** The complete authoritative statement remains in launch_message.txt and verbatim in checkpoint.md. README.md is the concise current overview; research/2026-11-03-window/SOURCE_INDEX.md records exact versions and scope.
