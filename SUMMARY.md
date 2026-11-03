@@ -1,3 +1,17 @@
+# Sixth evening milestone — 3 November 2026, fixed window still active
+
+The unrestricted classical-solution target remains **UNRESOLVED**. Fixed deadline: 4 November 2026 02:33:10 UTC. The exact authoritative target and all historical arguments remain preserved. Current overview: README.md; exact proof versions and audits: research/2026-11-03-evening/SOURCE_INDEX.md; detailed state: checkpoint.md.
+
+New audited results: CGT directly compares the actual future Gaussian spatial observation with the incoming point X+hV, retaining the immutable tag and the same posterior in L1 and L2. GRB improves original-law spatial-copy risk to C sqrt(ellog(s)/s) using a growing receiving ball and the compact-initial R^(-sigma) maximal tail. UCT pays uncapped full linear receiving error on the existing TSC absolute-curvature controlled law, obtaining C/sqrt(s) there. RWT separately pays the spatial copy on a randomized actual two-mark window. Neither route proves the still-required incoming cross-color overlap.
+
+FTS/FTA give actual focal terminal spatial singularity under one full stable kinetic row, even from separated deterministic anchors; the shared classical near-binary profile is absent. NSE gives an exactly normalized static spatial entropy calibration with positive instantaneous signed error, but fails the required dynamic source bound. ZCN gives genuine h=0 profiles for which finite-band coupling noise is not linearly paid by color energy, in geometry outside the target's interior normalization. These are scoped obstructions, not target counterexamples.
+
+SVH proves the target estimate for pure K=a(f)nu with one bounded positive Borel activity, by a checked symmetric enthalpy reduction; its general symmetric-J variant retains extra ratio dependence. BVS extends moving-center reflection regularity to any balanced fixed orthogonal symmetry family, including threefold rotation, without a center time-derivative bound. The inherited near-local exact theorem for s sufficiently close to one has been restored to README; it is not new in this window.
+
+Next actions remain actual chronological signed HSE control, incoming outgoing-position overlap using the common profile, and sufficient WCR slow encounters. Publication is an in-window save, not the end of execution. Earlier SUMMARY bytes follow unchanged.
+
+---
+
 # Fifth milestone — 3 November 2026 evening continuation
 
 **Target unresolved; fixed window active until 2026-11-04 02:33:10 UTC.** The exact authoritative statement remains verbatim in checkpoint.md and launch_message.txt. Exact source hashes and independent reconstructions are in research/2026-11-03-evening/SOURCE_INDEX.md.
