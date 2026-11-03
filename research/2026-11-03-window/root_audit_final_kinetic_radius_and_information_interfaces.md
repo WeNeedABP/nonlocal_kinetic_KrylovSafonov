@@ -164,3 +164,31 @@ Far pairs use boundedness and delta>=c r^(1+sigma). No lower bound
 on the actual transformed distance is assumed. If the reference
 premise is only up to u_0, choose r_0^sigma<=u_0 exactly as SBC.
 This affects only the allowed fixed constants. NO_GAP_FOUND.
+
+## Boundary coefficient in the lower construction
+
+Read BCL alternative_critical_second_order_boundary_lower.md completely;
+final title-corrected blob e9da7534758895ceb81801f6cb2f98a58fd83df1.
+Root proposed the envelope and separately reconstructed the uniform
+constants. The log envelope is u^2/(2ell)-(u log u)/ell-Du. Once
+u is sufficiently large compared with D ell, its derivative is
+positive and bounded by u/ell, while its second u derivative is
+(1-1/u)/ell. The saved cutoff-integral extension is smooth, globally
+nondecreasing, equals the exact envelope beyond L_D, and has relative
+first/second derivative bounds independent of D after L_D is chosen.
+Its constant lower branch preserves the signed primitive bound by
+monotone variation; there is no hidden D-dependent oscillatory
+primitive in the residual coefficient.
+
+The full ratio is asymptotic to
+exp(-D ell-ell/2-1) L/log L. All residual and last-annular-interval
+constants are uniform in D; hence choosing D first buys the prescribed
+contrast, and shrinking one FIXED core afterwards pays the asymptotic
+errors. Unlike CKL, the ratio need not tend to zero. Its sufficiently
+small finite bound is exactly what the coefficient correction needs.
+All kinetic-radius regularization, transport, bump and true departure
+terms remain those of KRL. The joint-density action estimate is unchanged.
+At physical distance delta the lower exponent is
+c_theta T^2-T log T/ell-C T. No matching second-order upper coefficient
+or optimal linear remainder is claimed. The independent communication
+audit targets the same final blob. NO_GAP_FOUND in this lower-family scope.

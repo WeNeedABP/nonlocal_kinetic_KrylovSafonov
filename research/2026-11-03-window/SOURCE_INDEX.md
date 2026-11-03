@@ -1,4 +1,4 @@
-# Source index — 3 November 2026 active window
+# Source index — 3 November 2026 research window
 
 Fixed window: 07:40:46–15:40:46 UTC. Target v1 remains UNRESOLVED.
 Git blob hashes identify the exact local source bytes. CHECKED means a written mathematical argument with the recorded independent LLM scrutiny, not formal verification or a full-target audit. All extra premises remain attached.
@@ -376,3 +376,18 @@ The KRL joint kinetic radius removes SLM's earlier dimension restriction. CKL re
 | [root_audit_final_kinetic_radius_and_information_interfaces.md](root_audit_final_kinetic_radius_and_information_interfaces.md)<br>263d0b7c68b700bb0f0435cd9508829359548301 | **Root audit of the final kinetic-radius and information interfaces.** AUDIT receipt; mathematical reconstruction in the stated scope, not formal verification. |
 | [root_audit_quantitative_moduli_and_population_controls.md](root_audit_quantitative_moduli_and_population_controls.md)<br>7a5cb2d2b350350f3d71175cd16dc3d16d713ead | **Root reconstruction of quantitative moduli and actual population controls.** AUDIT receipt; mathematical reconstruction in the stated scope, not formal verification. |
 | [root_reference_class_holder_synthesis.md](root_reference_class_holder_synthesis.md)<br>abbd956319e6929546326f34b7ee46b52f6e2de4 | **Sharp reference-class Holder theorems and the budget scaling corollary.** CHECKED scoped result; exact extra premises and unresolved target retained. |
+
+
+## Closing audited refinements and publication evidence
+
+BCL attains the constructive second-order lower boundary with a finite linear remainder; it does not prove the optimal second-order upper modulus. WHS proves that the actual small weight source cannot erase the positive heat limit. The continuation point is updated accordingly. Later entries for an existing path identify its final version; old source bytes remain in Git history.
+
+| File / exact Git blob | Status |
+|---|---|
+| [alternative_audit_weighted_copy_heat_survival.md](alternative_audit_weighted_copy_heat_survival.md)<br>e0ebb0bae47b656c4ea3721108bfd92b7906ee24 | **Independent audit of weighted copy-heat survival.** AUDIT receipt; stated scope only, not formal verification. |
+| [alternative_critical_second_order_boundary_lower.md](alternative_critical_second_order_boundary_lower.md)<br>e9da7534758895ceb81801f6cb2f98a58fd83df1 | **The boundary second-order coefficient in the lower construction is attained.** CHECKED scoped result; unrestricted target remains unresolved. |
+| [communication_audit_critical_second_order_lower.md](communication_audit_critical_second_order_lower.md)<br>656f2f46c7a61862cd187a3068fb36cbc43b44bf | **Independent audit of the attained second-order lower boundary.** AUDIT receipt; stated scope only, not formal verification. |
+| [publication_receipt_09.md](publication_receipt_09.md)<br>5d3f53e780e5365ed3f8321fbea105a273293d90 | **Publication receipt — ninth milestone.** PUBLICATION receipt; exact verification evidence. |
+| [root_audit_final_kinetic_radius_and_information_interfaces.md](root_audit_final_kinetic_radius_and_information_interfaces.md)<br>3ede3a1de347b52fb88ea42135085ae938c0c870 | **Root audit of the final kinetic-radius and information interfaces.** AUDIT receipt; stated scope only, not formal verification. |
+| [root_reference_class_holder_synthesis.md](root_reference_class_holder_synthesis.md)<br>2e0c04b5d3df061454ad39cabdd9c74a83b27c7c | **Sharp reference-class Holder theorems and the budget scaling corollary.** CHECKED scoped result; unrestricted target remains unresolved. |
+| [root_weighted_copy_heat_survival.md](root_weighted_copy_heat_survival.md)<br>32fdc940d4f9d090039d753194ae55e89bd78d10 | **Positive copy heat survives the near-identity weighted population.** CHECKED scoped result; unrestricted target remains unresolved. |

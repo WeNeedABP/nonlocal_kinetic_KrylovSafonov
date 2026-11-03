@@ -1,3 +1,22 @@
+# 3 November 2026 — closing mathematical audit
+
+The exact unrestricted target remains UNRESOLVED. Final timing and publication state are in checkpoint.md. The fixed authorized window is 07:40:46–15:40:46 UTC.
+
+**Final lower-family refinement (BCL).** The critical-leading power-Kato lower modulus now attains the constructive coefficient beta0=1/|log(1-theta)| with a finite linear remainder:
+
+    delta^alpha* exp(c_theta T^2-beta0 T log T-C T),
+    T=loglog(e^e/delta), c_theta=1/(2|log(1-theta)|).
+
+The explicit globally monotone envelope extension makes all residual and annular-response constants independent of the auxiliary D. Choose D once to fit the fixed ellipticity contrast, then choose one fixed core. This retains the full exact classical PDE, actual departure and receiving values, bounded forcing and exterior values, and the all-dimensional joint-density Kato estimate. The matching optimal second-order upper modulus remains open. Final BCL source e9da7534758895ceb81801f6cb2f98a58fd83df1; independent audit 656f2f46c7a61862cd187a3068fb36cbc43b44bf.
+
+**Final unrestricted-row obstruction (WHS).** GWT's near-identity weighted population changes integrated positive copy heat by only O(R^(-sigma)), uniformly in the lower copy floor and intensity, with both copy faces and decreasing bounded copy weights retained. Its genuine spatial weight source is also O(R^(-sigma)). Consequently that source alone cannot cancel any established positive heat limit for the SAME conservative original population in its already proved limit order. A killed population still requires its true death source. Source 32fdc940d4f9d090039d753194ae55e89bd78d10; independent audit e0ebb0bae47b656c4ea3721108bfd92b7906ee24.
+
+**Concrete next action.** Return to PGC's signed defect for the original two-anchor terminal readout. Decompose the exact additive backward curvature/coefficient pairing by mark scale and test which signed pieces the original jump-energy budget controls, preserving common time, true POSTsources, original futures and exits. A complete information-current route instead needs a new signed quantity. Small physical work, the small weight source, and the alternate linear-width band bound do not close the present reduction.
+
+All previous summaries are preserved verbatim below. Exact target, root reviews, independent audit receipts and publication evidence remain in the repository.
+
+---
+
 # 3 November 2026 — ninth milestone, final mathematical audit
 
 The fixed window remains 07:40:46–15:40:46 UTC. The unrestricted exact target is UNRESOLVED. This summary adds the latest results without altering any historical summary below. See README.md, checkpoint.md and research/2026-11-03-window/SOURCE_INDEX.md for precise scope and proof hashes.

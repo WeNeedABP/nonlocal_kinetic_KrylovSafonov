@@ -190,8 +190,12 @@ Choosing c between a proposed smaller coefficient and c_theta proves
 failure for every leading coefficient below c_theta. CKL additionally gives the explicit lower factor
 exp(c_theta T^2-beta T log T-C_beta T) for every
 beta>1/|log(1-theta)|, with all complete-PDE and budget properties
-retained. The exact lower-order factor at the critical coefficient
-remains unresolved.
+retained. BCL sharpens that constructive lower bound to beta=1/|log(1-theta)|
+with a finite negative linear remainder. Its final source is
+alternative_critical_second_order_boundary_lower.md,
+e9da7534758895ceb81801f6cb2f98a58fd83df1, independently audited in
+656f2f46c7a61862cd187a3068fb36cbc43b44bf. The exact second-order
+upper modulus and optimal lower-order factor remain unresolved.
 
 Exact sources: QKM communication_quantitative_kato_endpoint_modulus.md,
 591ebd35b6b8b61cfb16a30721a64ccbddfa0bab; SLM
