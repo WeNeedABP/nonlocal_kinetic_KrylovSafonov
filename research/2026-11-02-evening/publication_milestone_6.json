@@ -1,0 +1,627 @@
+{
+  "commit": "cfcc132d8bde8098a5146649a515f21793c65c49",
+  "tree": "70f1d0525217241f346b163f374fb567d7f888b9",
+  "parent": "74bc9364ed531f158dacfa3b0f5c2617a410b68a",
+  "verified_at": "2026-11-03 00:40:27 UTC",
+  "snapshot_files": 154,
+  "changed_files": 34,
+  "preserved_blobs": 4349,
+  "snapshot": [
+    {
+      "path": "README.md",
+      "sha": "eaf071011c2ebbe5ca6d3586b14c510f445132af"
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "7550e0d1d3d7fef99d700d3b17f68f6649360708"
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "e50a7c86f2aeaa20bb56adc1d3b9902a34a089cb"
+    },
+    {
+      "path": "research/2026-11-02-evening/SOURCE_INDEX.md",
+      "sha": "37b743e8e9b77c64a0619e8423b1eb50f53db84f"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_actual_local_velocity_moments.md",
+      "sha": "36c9949faf1711676fbe7a6d7b0ef2111ce51b15"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_broad_velocity_channel_transfer.md",
+      "sha": "42c5486b06ae58c22f63040108950ad0a3d9a482"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_conditional_copy_moments.md",
+      "sha": "c6ed57fa4bf52de1a27c43872cbe4827a2f63fcc"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_expanding_receiver_information.md",
+      "sha": "39012a720611d55af174d5fe74b2b2d1ad79b59d"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_exponential_rectangle_reduction.md",
+      "sha": "84f52238354e666d0c457e47618c71e985352958"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_hyperplane_full_phase_moments.md",
+      "sha": "939c8cc1a01e8efea3de01522b0214f4697f13ea"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_isotropic_square_root_debit.md",
+      "sha": "53c2dbcff35bf01c14be7dc69ebac07ccf1b4f55"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_log_inflated_amplitude_wedge.md",
+      "sha": "0ded63cd6e7a96b448c06613654365b906f9505b"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_spatial_trace_threshold.md",
+      "sha": "bd880a3c1aacccdd2670b897951af6222f99be1f"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_stationary_weighted_gauge_obstruction.md",
+      "sha": "f7d4221f718dba8c2846699e19deb46e4d8ad582"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_weak_critical_streaming_tail.md",
+      "sha": "516424b83542c495e928f25311142cb3628c08dd"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_broad_velocity_second_order_response_cancellation.md",
+      "sha": "97ef3726aa95f4238440bd782952af1305eb75aa"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_fixed_channel_macro_observer_trace.md",
+      "sha": "5fc889c0851bc750b17e172711875405fe6205e5"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_free_semigroup_with_initial_vertical_noise.md",
+      "sha": "98ff48ca50754756b5a1639f25222c109f5bef16"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_full_phase_macro_noise_original_profile_trace.md",
+      "sha": "de6187d2933f0c5ab344f1c381c3dee87f99bb35"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_full_phase_vertical_transfer_microcell_calibration.md",
+      "sha": "b73886bc3b500f17ebb2c31b98f0cacdeade33a8"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_independent_amplitude_and_true_wedge_budgets.md",
+      "sha": "00fc07d6a6c2241bb925f5e116b475342fe3c754"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_joint_dyadic_receiver_cap_budget.md",
+      "sha": "20edd42b05fdf450db012649c5052512c371fbff"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_original_profile_spatial_trace_poisson.md",
+      "sha": "3bbea01809952f61915f6758eaa86d7ff5164f93"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_outgoing_projection_and_amplitude_debit.md",
+      "sha": "09b16b9a781399b531063b2a94ce28d4ff30ed41"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_product_observer_full_vertical_budget.md",
+      "sha": "23f1616fb777c1e6510421902b8d893ef287aad8"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_spatial_flux_refitting_and_true_faces.md",
+      "sha": "7d7a4973148fe61a89157ea6101c4cb293aac211"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_stable_regression_combined_transport.md",
+      "sha": "cd664878fda2f2c87b4d00c6335671ec2b8bf451"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_uniform_product_transport_from_original_receiver.md",
+      "sha": "506c15098ecd078ec38fd0e51fb6dfb0b48e4519"
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_weak_critical_observed_velocity_tail.md",
+      "sha": "2b6adc9b315d7471501112dcbc01dddf03057be1"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_audit_binary_defect_and_response.md",
+      "sha": "d7f790ddbd7ebc5fbfb59742dbe2bb8ba059d203"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_audit_common_receiving_trace.md",
+      "sha": "bb6735d06a234280ad411a5fce09256f17e420a3"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_audit_entrance_dimension.md",
+      "sha": "a6993e9ca45019c1b19108e47785cbf6a41f64dd"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_audit_exact_profile_selection.md",
+      "sha": "0c5c0c7b2d8c92fd588eb731aa930b5ddebcec27"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_audit_injective_minty_subflow.md",
+      "sha": "c0795c16db37d65e9a1f19af96f799067854887c"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_audit_original_current_minty_gate.md",
+      "sha": "d3f743325ad572590ff38795e24448b0e725f686"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_audit_physical_response.md",
+      "sha": "25c00260495f9eaf95b9bda8adfa1562aab7c4bd"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_audit_uniform_clocks_and_lift.md",
+      "sha": "3ae5b5323dcbf46295e45b36dbc7d38116465491"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_audit_weighted_source_clock.md",
+      "sha": "9c283a0cafce452ed97522a523b2f96c07d53560"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_binary_defect_clock_representation.md",
+      "sha": "524284a912dfcebb358b3c0db9a0af5ae3272e8f"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_full_floor_short_time_calibration.md",
+      "sha": "031aa3c6852da8bcf87ebdf32628998edf10ae25"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_full_row_observation_risk.md",
+      "sha": "8ce5579356327f65352d91e95da7835688fe14a3"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_marked_source_current_bridge.md",
+      "sha": "5e68823e63cdee49a64cba532cc6e4f088ea1341"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_original_profile_copy_horizon_bridge.md",
+      "sha": "2a73152fa7d1b53d4d2d223ab60c6dea054f5cd7"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_proposal_information_calibration.md",
+      "sha": "806e0417d841e106ada0df68c7f69d2055536586"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_shannon_defect_clock.md",
+      "sha": "953efcd947d914079f3c6a2d50c69839c128d0c3"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_source_paid_spatial_information.md",
+      "sha": "672669c451e79d66766b349ce2bbd14f119d4da1"
+    },
+    {
+      "path": "research/2026-11-02-evening/covariance_spatial_predictor_current.md",
+      "sha": "f9e84092138cfd6075a62fc90b8aabc78c9c1ea6"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_annular_free_source_density.md",
+      "sha": "02cca360630b927dc3ed3720af679735c5c81f6c"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_actual_crossing_cap_faces.md",
+      "sha": "bf1e84ca302188b175b6cd84dd7f0bb9ea11f696"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_actual_weighted_pair_pressure.md",
+      "sha": "b964ba01ddaee431c88d08361314538b500b50ed"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_capped_pressure_linear_error.md",
+      "sha": "add333870ab86377737266b6eded670d040d1d0b"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_characteristic_trace_scalar_calibration.md",
+      "sha": "048d2f75139c06fda3df5dbeeb1edc117f77de71"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_complete_fast_inward_passage.md",
+      "sha": "ca8da4ffe7f206f79cf93a1a83b7db2fb095aeb0"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_fixed_channel_layer_cake.md",
+      "sha": "3118b5ad03b1efada6c73808c2f0b70a5fdffd67"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_full_macro_original_profile_trace.md",
+      "sha": "03cd6214c3048bec841776184f4b4aaef236723b"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_full_row_observation_risk.md",
+      "sha": "385b97cd7f8d36fde93f288857ffb1b4c9adba64"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_independent_amplitude_wedge.md",
+      "sha": "ac7027838ce57fb57d46e042ebaf545520cec24d"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_original_martingale_pressure_error.md",
+      "sha": "92ed167f182f3fa242fbf87d2e7c9d3eb2d92ced"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_outgoing_local_trace_wedge.md",
+      "sha": "d7e0ab8830fa69a114ad8bd769f27aa314fa8b1d"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_outgoing_projection_and_debit.md",
+      "sha": "4d4e71344727652602814ae81fad34d25d946ac6"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_scalar_first_passage_moments.md",
+      "sha": "f349ce1d3a54dfa222dcc067bbfd447845d9cd81"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_second_order_broad_velocity_response.md",
+      "sha": "324fcf118229218f83d4a872949ec22c81607990"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_sharp_characteristic_birth_modulus.md",
+      "sha": "bcb9490298bc9d7cdebb9e1417ca855d7fe80766"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_uniform_product_transport.md",
+      "sha": "e90d0dbe216d9879e7d2ac54844aa9e56406c32b"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_broad_velocity_channel_transfer.md",
+      "sha": "f9866cb6fa3267a1dc5cacfbf70ccd098d9c7f33"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_canonical_reverse_source_compensator.md",
+      "sha": "5161053d37eb2bb9dba8def98b154da97496bd6f"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_compensator_atom_remainder_scale.md",
+      "sha": "a1e7e492200ca95798af4aa6cf9e01772e0c74b7"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_continuous_source_clock_reset_calibration.md",
+      "sha": "600fa819f4c54cce8825b56c1d4bda6e5d2df69a"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_diffuse_even_mixing_graph_obstruction.md",
+      "sha": "9ed46e9d554154cae874a92316c6fd6427609867"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_entrance_dimension_and_required_dissipation.md",
+      "sha": "222d010cb49aa67bd9d7cc6d8d8898c0eb96ae37"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_first_source_logarithmic_geometry.md",
+      "sha": "0a6b96b211176729a8d9f5191f19022ae392ebef"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_fixed_channel_natural_amplitude_trace.md",
+      "sha": "ccb74621d6bad7c1998a9c923bbc422728656273"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_free_source_common_minorant.md",
+      "sha": "ee66a906a68eb65d12fa3de8e548b38e25aa2fb1"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_full_row_age_trace_and_coin_assembly.md",
+      "sha": "e1c476a9eeac57fc19e5a1d3fb5bf6602db074e2"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_global_killed_outgoing_trace.md",
+      "sha": "a956639e422966fd183d398a867b6b3a5e2adccc"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_injective_minty_subflow_countertest.md",
+      "sha": "a492e69f14e846af1092173063007066ddfe871d"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_isotropic_response_score_and_square_root_debit.md",
+      "sha": "3657e4cd5157a508cff5c0d28e8197c9131e856d"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_log_inflated_characteristic_wedge.md",
+      "sha": "a516bd5fb2e7b2b0502eac421e780a1872c18072"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_normal_subcurrent_lift_obstruction.md",
+      "sha": "6651dd5699df07b4519ad08b5c4da6ad0c9d48aa"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_original_current_minty_mass_gate.md",
+      "sha": "09f8b7971e4b8f220395d020217fd1d86e37bda0"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_repeated_transverse_source_singular_network.md",
+      "sha": "e85dea10ae3a6dd1c2cbff40ea3ad3c2d25d2b1b"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_small_jump_suppression_fidelity_cost.md",
+      "sha": "ce9072da156d1a34da34f534b8e06cf09e908c0a"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_spatial_trace_summability_threshold.md",
+      "sha": "08a8ca8aa386945bc303d75a086698e88a96d24b"
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_uniform_normalized_clocks_and_phase_split.md",
+      "sha": "7db234b38106f9b63e3518cd2e4763be7ec3e024"
+    },
+    {
+      "path": "research/2026-11-02-evening/initial_checkpoint.md",
+      "sha": "ce59e828b3a52060274de11f54a9cc7fc86eb402"
+    },
+    {
+      "path": "research/2026-11-02-evening/initial_readme.md",
+      "sha": "722e810c58bea9af69bef80672e12cc459b3f69d"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_audit_binary_defect_clock.md",
+      "sha": "511a5424619fdbcabe3ad6dd04d6a1411288269c"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_audit_canonical_reverse_source_compensator.md",
+      "sha": "ab04cbf70b8011042a45026ddcf4ad833fbde472"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_audit_compensator_atom_remainder.md",
+      "sha": "bfd95ba7ed3378f8a265503344aeedc116e8ed2b"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_audit_continuous_source_reset_calibration.md",
+      "sha": "11d8cc526a9899673077bcba815899e41674b098"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_audit_full_floor_short_time_calibration.md",
+      "sha": "8539da91a5d22230114e982fa3b831cbc30a1ac6"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_audit_full_row_age_trace.md",
+      "sha": "9f9aff092e10d0d6132a9d8fcebcb6b5dae0d024"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_audit_full_row_colored_source_compensator.md",
+      "sha": "a21d0deb733b97711bec479f6801b47cfdc75ab7"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_audit_marked_source_current_bridge.md",
+      "sha": "dbf88d1793c46ba28aab93e56765cd5d34f0ec74"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_audit_original_profile_copy_horizon.md",
+      "sha": "e6b0e01663577686c697f6ded57a6aae1ff68f33"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_audit_proposal_calibration.md",
+      "sha": "84ddaa618c3fe0d2568ffeb5f33aad085931309c"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_audit_shannon_and_source_color_budget.md",
+      "sha": "97724c5664b7afe0af452268e2ccef8b3f5b2f75"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_audit_source_paid_spatial_information.md",
+      "sha": "2014eb026a927d0ac0b15762076cb98c8957cf7e"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_audit_spatial_predictor_and_risk.md",
+      "sha": "ce212ea70ec27d7d90a1682d47b396c60e41fa9e"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_binary_entropy_defect_measure.md",
+      "sha": "7b933e227ccab023df16d8301cfc352ebfca9349"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_common_receiving_posterior_trace.md",
+      "sha": "cbd4848fdb39c43531bd92e4050d6742d4954710"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_exact_profile_extreme_selection.md",
+      "sha": "2fd20078ff6731c29ad0317dff66f41bcafe94cc"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_finite_proposal_response.md",
+      "sha": "d521caf4f09e72250d16f80eea2f5ca6eb70a5e8"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_full_row_weighted_source_clock.md",
+      "sha": "222529982efb7fa8a078b84495e20910e331bf1f"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_observation_variance_source_response.md",
+      "sha": "159a21989afd5bfb10c89d7ff5b854475d0e77bb"
+    },
+    {
+      "path": "research/2026-11-02-evening/physical_stopping_clock_profile_trace.md",
+      "sha": "e4b2ff76a8dc5ec5d4924ea71c3d232b20310503"
+    },
+    {
+      "path": "research/2026-11-02-evening/publication_milestone_1.json",
+      "sha": "b2fe0c61aee87d9bddaa452bb008ef54d8945471"
+    },
+    {
+      "path": "research/2026-11-02-evening/publication_milestone_2.json",
+      "sha": "7aa0585386c60df8022ea8ccefd7f2db8bd2a976"
+    },
+    {
+      "path": "research/2026-11-02-evening/publication_milestone_3.json",
+      "sha": "cb2238abbcf9edd67cdb5737f889aab701f68cb9"
+    },
+    {
+      "path": "research/2026-11-02-evening/publication_milestone_4.json",
+      "sha": "22744f58d308b25b18b7325555b3709b59e349a9"
+    },
+    {
+      "path": "research/2026-11-02-evening/publication_milestone_5.json",
+      "sha": "9c926c1aa122c8856a39ef7f16a9c8280c8928ee"
+    },
+    {
+      "path": "research/2026-11-02-evening/root_characteristic_trace_scalar_calibration.md",
+      "sha": "dd8db270f1fa407556c1c40ede9288379b4cdd35"
+    },
+    {
+      "path": "research/2026-11-02-evening/root_exponential_rectangle_current_reduction.md",
+      "sha": "eef042befe06f2fde5a5e206bba7b154bb39a08b"
+    },
+    {
+      "path": "research/2026-11-02-evening/root_external_theorem_interfaces.md",
+      "sha": "539a9276a44b54aa53c220506de2dc62c6c1230f"
+    },
+    {
+      "path": "research/2026-11-02-evening/root_full_row_colored_source_compensator.md",
+      "sha": "7df7ac4fa129f15304f942725d401f7f0c3dc31b"
+    },
+    {
+      "path": "research/2026-11-02-evening/root_initial_results_audit.md",
+      "sha": "c8f9b99602e6976d98b66761c521feebda4c092c"
+    },
+    {
+      "path": "research/2026-11-02-evening/root_local_moment_and_current_audit.md",
+      "sha": "565d6e6c309a1a5c51d132947069d3a052246a4b"
+    },
+    {
+      "path": "research/2026-11-02-evening/root_local_spatial_trace_higher_clock_cap.md",
+      "sha": "3ef54b65fbe7918bba6f1510718d269112249297"
+    },
+    {
+      "path": "research/2026-11-02-evening/root_near_local_and_approximation_recovery.md",
+      "sha": "568b92c9f8b75600f6217da0fede0afc4ecfdf53"
+    },
+    {
+      "path": "research/2026-11-02-evening/root_receiving_and_spatial_trace_audit.md",
+      "sha": "2e2ddd75bc2faf28d531cde85c2c594a6fecb36d"
+    },
+    {
+      "path": "research/2026-11-02-evening/root_selection_defect_and_clock_audit.md",
+      "sha": "92acb0820a37461b65a6c56674a44ed3b3a08468"
+    },
+    {
+      "path": "research/2026-11-02-evening/root_sixth_milestone_interface_audit.md",
+      "sha": "439f9ab33f83472c27f953163bf1397225440fb8"
+    },
+    {
+      "path": "research/2026-11-02-evening/root_source_color_relative_entropy.md",
+      "sha": "45df5aa45263d6f6c63e2f74227f57743686f59c"
+    },
+    {
+      "path": "research/2026-11-02-evening/root_weak_critical_streaming_velocity_tail.md",
+      "sha": "ed5319f3f24534a10b8318dab3a1f6f96c8ef515"
+    },
+    {
+      "path": "research/2026-11-02-evening/summary_prefix_milestone_1.txt",
+      "sha": "5bb8ceb17cf43d5c43805a0841c3cf1c8ff9464e"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_actual_crossing_cap_and_stop_faces.md",
+      "sha": "f12f07c511d091dff87b433d7fb011262642ec0a"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_actual_local_velocity_moments.md",
+      "sha": "40797f3c3ec8a4a9f71d73bba2a8ce2d14f80878"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_actual_weighted_pair_pressure.md",
+      "sha": "f3eef48fdc5887446e49ad950c119a8ce3a1fe10"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_additive_copy_conditional_velocity_moments.md",
+      "sha": "de3bb457be277d25b7fa623c27209ab1cc588249"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_annular_free_source_density.md",
+      "sha": "e04242f12c9334e1bfd36663f0ca13390675a3f5"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_first_source_logarithmic_geometry.md",
+      "sha": "694d096d93a9917ff748113ae185880d212ef1ad"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_fixed_channel_macro_observer.md",
+      "sha": "0f4baa64578b7d5bfab114a5c9e52004839cc587"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_free_source_common_minorant.md",
+      "sha": "c3cc8425764f42d8774a07806ef532bcdc50e173"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_full_phase_microcell_transfer.md",
+      "sha": "6ace05704c2608588fc9d815fcec325ec1a0e314"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_initial_vertical_free_copy.md",
+      "sha": "1bd0f8ed08822e72e6b1eae04f300c4bbcec7bea"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_joint_dyadic_receiver_cap_budget.md",
+      "sha": "6869b913cf82554155684336c5019f44d3307598"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_local_trace_higher_clock_cap.md",
+      "sha": "abd040736c87b04c26327fdc764c2840dddccd26"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_product_observer_vertical_budget.md",
+      "sha": "3b8ffe722c17ab760dcf09b395c9ca7ac74aa89b"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_repeated_source_singular_network.md",
+      "sha": "73a3a7aa8be1bd8b2ce17240c68d23b1bd343791"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_spatial_flux_and_poisson_trace.md",
+      "sha": "815b62516a3082a75eea2fd8444795c26dc5308f"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_stable_regression_combined_transport.md",
+      "sha": "fa752b2494775cd7f9731155eb771f15ce76f181"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_suppression_fidelity_cost.md",
+      "sha": "2688a8ff93650a7bf9340c70f023ca4f01977e15"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_weak_critical_observed_tail.md",
+      "sha": "734d42b3e79ddf5e49242852373315dcb3716cc9"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_capped_pressure_linear_profile_error.md",
+      "sha": "4a3b45c3036e1b1dc37c97e480671caf08e71184"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_complete_fast_inward_passage.md",
+      "sha": "d13b495b3a2ba7c363a1b4df7fe12872bd1bb115"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_copy_fractional_pressure_identity.md",
+      "sha": "ca8ec059a1316d00ab10d35ac17c4620c7772ced"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_hyperplane_passage_full_phase_moments.md",
+      "sha": "14b2059b1ad5e5da5ec044fb3288e264528079a4"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_original_martingale_pressure_error.md",
+      "sha": "93023e43c6f8c758a58f29d2f59b5193490c546c"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_outgoing_return_log_source_check.md",
+      "sha": "3d658a74717df4c20a31f585606626d01cb065d9"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_pressure_scope_reconciliation.md",
+      "sha": "9db278611f5002ba104dcfdf5dfb31d3fd4c08f1"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_sharp_characteristic_birth_modulus.md",
+      "sha": "414c169a79d0e7d09cf4d7ed644e73a99ee2d142"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_spatial_information_expanding_receiver_ball.md",
+      "sha": "58cccc89ca4faf951889cf176e478cef7756d6d1"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_stationary_weighted_gauge_transport_obstruction.md",
+      "sha": "c9cbd73cfa572ff0ea2b725223a443b3c0648380"
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_uniform_scalar_first_passage_moments.md",
+      "sha": "8d8ed2e85857faf6f2289a7b5880daeb467aba7a"
+    }
+  ]
+}

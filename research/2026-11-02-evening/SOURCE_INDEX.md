@@ -1,6 +1,6 @@
 # Evening source index — active window
 
-Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Sixth milestone prepared after 00:38 UTC; historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
+Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Seventh milestone prepared after 01:23 UTC; historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
 
 ## root_initial_results_audit.md
 
@@ -395,3 +395,66 @@ The exact target remains unresolved. NCT/GKO were reconstructed by root; other n
 - [trace_uniform_scalar_first_passage_moments.md](trace_uniform_scalar_first_passage_moments.md), blob `8d8ed2e85857faf6f2289a7b5880daeb467aba7a`. CHECKED within the stated scope: FPM: arbitrary adapted full even stable scalar rows have structural positive first-spatial-hit time and stopped-radius moments; exact conditional and original-profile comparison scope.
 
 Publication receipt for the preceding snapshot: [publication_milestone_5.json](publication_milestone_5.json), main `74bc9364ed531f158dacfa3b0f5c2617a410b68a`. The sixth receipt is written only after actual remote verification.
+
+## Seventh milestone: un-killed crossings, corrected charts and homogeneous profiles
+
+- [copy_ancient_homogeneous_ornstein_uhlenbeck_gap.md](copy_ancient_homogeneous_ornstein_uhlenbeck_gap.md), blob `deac493c48f58a4eedffa7ce84dcab077b2ead56`. CHECKED: AHO1–7 gives a positive degree floor for every nonzero ancient parabolic-homogeneous classical profile with one active position and arbitrary velocity dimension; no general homogeneous-tangent reduction.
+
+- [copy_audit_all_order_local_observer_transport.md](copy_audit_all_order_local_observer_transport.md), blob `ec49377f4d8aea8c2cb238dd0c352e95354c9a14`. CHECKED: Independent AOT audit of the observation-likelihood tail, exact global debit and all-order cutoff payment.
+
+- [copy_audit_unkilled_local_product_transport.md](copy_audit_unkilled_local_product_transport.md), blob `0540ab3b96c7c4d21f1768e956e62b857ec5a6cd`. CHECKED: Independent ULT audit of original-label un-killed local transport for sigma>1.
+
+- [copy_audit_weak_critical_crossing_tail.md](copy_audit_weak_critical_crossing_tail.md), blob `cf8289ec7539a56e11a4daf3b992e26a38823735`. CHECKED: Independent CWT audit of the weak crossing-speed endpoint, additive sharpness and fidelity-only ordered balance.
+
+- [copy_discrete_homogeneous_profile_degree_floor.md](copy_discrete_homogeneous_profile_degree_floor.md), blob `e9b708a549d2fa5b01c101b5caa11964c53dbcce`. CHECKED: DHP positive degree floor for scalar stationary continuous-viscosity profiles with uniformly bounded discrete dilation periods; inherited classical stationary scope distinguished.
+
+- [copy_homogeneous_profile_positive_degree_floor.md](copy_homogeneous_profile_positive_degree_floor.md), blob `181e5251f4d9ec5830596c950295f8a30ade25ca`. CHECKED: HPD centered quadratic-drift oscillation and direct global stationary homogeneous viscosity degree floor; corrected ST/PSH provenance.
+
+- [entropy_all_order_local_observer_transport.md](entropy_all_order_local_observer_transport.md), blob `f61746e2cca023624e3abe92b6c7910f977de898`. CHECKED: AOT pays original-law microscopic transport at all stable orders on compact observation windows, with no physical velocity stop and no macro sign.
+
+- [entropy_audit_cemetery_physical_source_and_time_atoms.md](entropy_audit_cemetery_physical_source_and_time_atoms.md), blob `a894ee8eab9f02b4b1e81ef5d5e4f6863b515e3a`. CHECKED: Independent CBL source, composed receiver, convex correction and time-atom product audit in its specified version.
+
+- [entropy_audit_discrete_homogeneous_degree_floor.md](entropy_audit_discrete_homogeneous_degree_floor.md), blob `0ba5771806346d6b2c62deffb3fb956580815ab2`. CHECKED: Independent DHP half-relaxed stability, saturated fibers and bounded-period audit.
+
+- [entropy_audit_forced_fidelity_exit.md](entropy_audit_forced_fidelity_exit.md), blob `ffc5ed4412a2ae3e28fee7ed386adf02f6a0b3eb`. CHECKED: Independent HFE predictable receiving hazard, postvalue payment and exponential-loss audit.
+
+- [entropy_audit_homogeneous_positive_degree_floor.md](entropy_audit_homogeneous_positive_degree_floor.md), blob `390e65270de397b216f2a99bc189860a28b0430a`. CHECKED: Independent HPD centered lemma and compactness proof, including direct primary parabolic-source check and inherited stationary correction.
+
+- [entropy_audit_individual_fidelity_cross_current.md](entropy_audit_individual_fidelity_cross_current.md), blob `3bfb653e5e1fa1712ead83331a09662370b0864f`. CHECKED: Independent FSG original-profile clearance, ordered current, conditional tube clocks and individual-death nonmeeting audit.
+
+- [entropy_audit_uniform_crossing_restart.md](entropy_audit_uniform_crossing_restart.md), blob `e1b0c25e4702e59172aea1be833cf86341acc4cc`. CHECKED: Independent UCR rare first-change, overshoot and radius-free conditional count audit.
+
+- [entropy_finite_source_cemetery_chart.md](entropy_finite_source_cemetery_chart.md), blob `e05bec448a782fb86581c9003fc9c993991c57ca`. CHECKED: FSC explicit forward/backward cemetery completion of a positive finite-source law, moving-CDF mixed payment and normal lift in its OWN chart; independent trace and root audits, old-chart/TEC transfer unproved.
+
+- [entropy_unkilled_local_transport_from_critical_tail.md](entropy_unkilled_local_transport_from_critical_tail.md), blob `103722b652dda4f0341bdd6c8e1dfa28f1956588`. CHECKED: ULT mixed weak-tail/risk/debit bound pays uniform original-label microscopic local transport without velocity killing for sigma>1.
+
+- [root_audit_cemetery_convex_binary_lift.md](root_audit_cemetery_convex_binary_lift.md), blob `538b290eaca531350197556825702c96aa4783c3`. CHECKED: Root CBL1–8 audit of true marks, full moment product, sequential smoothing, convex resolvent pushback and the vanishing superunit correction.
+
+- [root_audit_fidelity_crossing_velocity_moments.md](root_audit_fidelity_crossing_velocity_moments.md), blob `dc3f5c488e55de7c9a494d0d6e9e8daf527db741`. CHECKED: Root FCV audit of individual crossing-velocity tails, marked-clock UI and compact-threshold all-tail binary matrix payment.
+
+- [root_audit_finite_source_cemetery_chart.md](root_audit_finite_source_cemetery_chart.md), blob `05ed34dd4df303a7de755ab316492457cd768846`. CHECKED: Root FSC1–8 audit of finite-source completion, positive mixed-line payment, composed hinge source and the precise old-chart transfer limitation.
+
+- [root_seventh_interface_audit.md](root_seventh_interface_audit.md), blob `1078e692c4d8b608e90f356fd13012c1f3133ad3`. CHECKED: Root reconstruction of HPD/DHP, ULT/AOT, HFE, AHO1–7 and stationary provenance, with all remaining sign and approximation gates retained.
+
+- [root_uniform_crossing_restart_without_velocity_stop.md](root_uniform_crossing_restart_without_velocity_stop.md), blob `ef151b6dc274e24aa4acc1c7bd1acc4ced13b291`. CHECKED: UCR pays the first substantial relative-velocity change before BPT restart, proving uniform conditional counts and exponential linear tubes without velocity exits at every order.
+
+- [root_weak_critical_crossing_velocity_tail.md](root_weak_critical_crossing_velocity_tail.md), blob `718776702aa5dd03bde5821b3f75682875709bec`. CHECKED: CWT sharp weak-sigma crossing-speed tail from actual streaming flux, additive critical-moment divergence and full-tail fidelity-only ordered current.
+
+- [trace_audit_ancient_homogeneous_ou_floor.md](trace_audit_ancient_homogeneous_ou_floor.md), blob `48f9472e21a99ca895df976910f24532f164f9bf`. CHECKED: Independent AHO Lyapunov, quotient comparison, actual fixed-set crossing and eigenprofile audit, with version scope inside.
+
+- [trace_audit_ancient_one_sign_profile.md](trace_audit_ancient_one_sign_profile.md), blob `46fb3328e5bccec0fad321db05a910b0f0df2255`. CHECKED: Independent AHO7 audit excluding nonzero one-sign eigenprofiles, completing the all-nonzero ancient homogeneous degree floor.
+
+- [trace_audit_finite_source_cemetery_chart.md](trace_audit_finite_source_cemetery_chart.md), blob `989b7fed299378a33729b2e26c748f2b5ff9109e`. CHECKED: Independent FSC source signs, time atoms, moving-CDF bound and exact FPE specialization audit; own-chart scope retained.
+
+- [trace_audit_homogeneous_profile_degree_floor.md](trace_audit_homogeneous_profile_degree_floor.md), blob `4a113bb93ecd397b30eb72108e2a55dc15f9084e`. CHECKED: Independent HPD ordinary-parabolic interface, fiber extremum and corrected stationary provenance audit; centered lemma separately audited.
+
+- [trace_audit_outgoing_return_source_check.md](trace_audit_outgoing_return_source_check.md), blob `0e70215b566ea174400da41b3ff08e42e0d5d3bf`. CHECKED: Independent primary Mellin first-return formula and positive logarithmic-cost audit.
+
+- [trace_cemetery_convex_binary_lift.md](trace_cemetery_convex_binary_lift.md), blob `2efb6f4038d1e50be70bb32693d41e9baaa2b513`. CHECKED: CBL finite binary normal lift after an explicit cemetery continuation and convex momentum correction; source/death faces and superunit removal limits retained.
+
+- [trace_fidelity_crossing_velocity_moments.md](trace_fidelity_crossing_velocity_moments.md), blob `d3093f9291e9c7f3aafd4e7fb1900a94d6a20348`. CHECKED: FCV individual crossing-velocity weak tails and sigma>1 marked linear-tube/full binary matrix bound; compact threshold algebra avoids an unnecessary common-velocity pressure moment.
+
+- [trace_full_row_forced_fidelity_exit.md](trace_full_row_forced_fidelity_exit.md), blob `982ef28e96d2decbb1bde639ccf0f25a133f5433`. CHECKED: HFE actual positive receiving hazard forces genuine postvalue fidelity exits; its exponential opportunity does not close the deletion budget.
+
+- [trace_individual_fidelity_stops_cross_current.md](trace_individual_fidelity_stops_cross_current.md), blob `945d82144d96b02ee4b5684f609d5de56c9c48b5`. CHECKED: FSG same-profile individual stops pay every fresh opposite-label gap, exact chronological binary current, true faces and positive-death nonmeeting.
+
