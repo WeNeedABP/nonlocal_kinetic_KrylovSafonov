@@ -1,3 +1,17 @@
+# 3 November 2026 — second active-window milestone
+
+**Exact target still unresolved. Fixed authorized window: 07:40:46–15:40:46 UTC.** The complete authoritative statement remains in launch_message.txt and verbatim in checkpoint.md. README.md is the concise current overview; research/2026-11-03-window/SOURCE_INDEX.md records exact versions and scope.
+
+- **CGL/EGR, independently checked:** actual adapted normalized even bounded-jump laws have a quantitative Gaussian-observed time-occupation Lp estimate for copy h >= C epsilon^2. Even fourth-order Taylor remainder, widened Gaussian and same-lower-face amplitude absorption are explicit. No initial density or moment is required. The original full-row receiving trace is not proved. See alternative_coarse_gaussian_density_lindeberg.md, root_even_jump_gaussian_information_remainder.md and both audit receipts.
+- **NIB/HGT, independently checked:** near-identity actual source conditioning and a rare-gap hybrid have small genuine source variation. Complete numerator, inverse-map and boundary transfer reaches a fixed original-P chart under a common observation/completion. This transfers the common current but provides no favorable macroscopic sign. Sharp restricted prefix faces remain unpaid.
+- **APT, independently checked:** ordinary nonlinear posterior-age total pressure decays on a buffered short slab. The antisymmetric age current and favorable receiving-log sign are not covered.
+- **Explicit correction:** SRT5 incorrectly identified two threshold gauges and differentiated a merely continuous profile. pairing_smooth_tag_original_threshold_correction.md replaces it with a valid base-only multiplier theorem for the unchanged original-r/RHF normal current. Preserve the frozen predecessor as a documented correction.
+- **CEF/DCG scope:** same-future communication follows under an extra additive entrance; tiny-path-error terminal singularity is not a same-field counterexample. CGL's feasible physical blur still leaves a classifier coefficient D_R/log(1/blur); taking alpha smaller does not remove an available exponential suppression factor.
+
+Next: retain exact full-row large-jump dissipation in the Gaussian identity, and inspect the hybrid's complete copy-entropy/source pairing. Do not infer a full solution from the new auxiliary results or sum short-slab h^gamma over 1/h slabs. Earlier research and the previous milestone index follow verbatim.
+
+---
+
 # 3 November 2026 — new eight-hour window, first positive-age/current milestone
 
 Target v1 is **UNRESOLVED**. Fixed authorized window: **2026-11-03 07:40:46–15:40:46 UTC**. The exact target and live continuation state are in [checkpoint.md](checkpoint.md). The new [source index](research/2026-11-03-window/SOURCE_INDEX.md) records every current-window note's exact Git blob, scope and review provenance. The prior index below is preserved verbatim.
