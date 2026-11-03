@@ -1,3 +1,33 @@
+# Continuation update — eighth milestone, 3 November 2026
+
+**The unrestricted exact target remains unresolved.** This active update follows the observed 02:30:06 UTC clock. The fixed authorized window is still 2 November 20:09:12 UTC–3 November 04:09:12 UTC. Complete target and current next actions are in [checkpoint.md](checkpoint.md); the concise overview is [README.md](README.md). Every earlier summary byte is retained below this prefix.
+
+## Actual source laws and conservative raw charts
+
+[LMT](research/2026-11-02-evening/entropy_linear_age_martingale_tilt_chart.md) constructs a positive linear-age **path martingale** on a length-ell h slab. Its exact weighted phase law conserves mass and momentum. Its distinguished original source has the original post-source future, with a verified born/unborn flag dynamics. [PCT](research/2026-11-02-evening/copy_terminal_pure_source_cohort_tilt.md) gives the pure terminal restarted source cohort. Its direct path-density construction remains valid when its terminal background vanishes and its conditional pre-birth row becomes unbounded. These are actual laws, not an assumed superposition theorem; the state-projected row alone is not declared Markov.
+
+[RCC](research/2026-11-02-evening/root_raw_conservative_compact_entropy_lift.md) proves the full original-row normal-current lift and compact entropy chains in their **raw conservative chart without a velocity cutoff, cemetery or time stretch**. A compact entropy's affine interpolation is bounded even for an unbounded second velocity endpoint. Integrating the exact threshold pair formula supplies a second velocity gap and a bounded horizontal base density. The proof retains all bounded-jump marks, signed phase sources, true time faces and actual inverse-resolvent pushback. Its constants are uniform in observation scale; fixed-h entropy Lipschitz constants can grow as 1/h. The free extension is allowed to focus outside the actual slab, so no nonexistent global smooth forward chart is used.
+
+[HST](research/2026-11-02-evening/trace_short_slab_stretched_entropy_h1.md) gives a separate **uniform H1** refinement with a bounded-total-mass time stretch. The unbounded-velocity source term is paid by integral beta P. After a specified smooth interior time localization, the whole current and all of its signed divergence terms have uniformly bounded base densities. Strong L2 potentials then pass the complete work identity. No uniform Lipschitz estimate, unpaid sharp endpoint trace or arbitrary history restriction is claimed.
+
+## Source geometry and checked obstructions
+
+[TCM](research/2026-11-02-evening/entropy_two_cemetery_moment_completion.md) completes two finite moment sources by two exterior positive cemetery populations. [OCC](research/2026-11-02-evening/entropy_owned_chart_compact_entropy_calculus.md) supplies the completed own-chart entropy chain and current product rule, with the active/cemetery distinction kept exact. [WCO](research/2026-11-02-evening/trace_weighted_chart_transition_obstruction.md) shows that comparable positive weights and moment matrices still need not give a Lipschitz chart transition. The already audited [IMS](research/2026-11-02-evening/entropy_injective_minty_subflow_countertest.md) also excludes a generic positive subcurrent lifting theorem even through an injective convex Minty map. Both countertests lack the target's stable lower floor.
+
+[MBC](research/2026-11-02-evening/trace_marked_boundary_source_cohorts.md) constructs marked geometric source cohorts with exact source/sink cancellation and original birth marks. [OIW](research/2026-11-02-evening/trace_owned_chart_inactive_entropy_work.md) proves zero inactive entropy work on positive active chart density, including collapsed inverse determinants. Remaining zero-density work is confined to critical physical time. Actual source births do not start on that critical set, but later entry is not excluded. These geometric cohorts have not been identified with the original stochastic future supplied by LMT/PCT.
+
+[LAC](research/2026-11-02-evening/entropy_logarithmic_age_source_and_chart_budget.md) improves the direct source/chart budget to O(c log c) and pays the scaled original-source Bregman divergence by an absolute constant. Its exact receiving-log/non-source-dissipation gate remains. The inherited JRS leading entrance-atom reduction is explicitly acknowledged.
+
+[CBT](research/2026-11-02-evening/copy_pure_cohort_likelihood_and_ballistic_transfer.md) calculates the pure cohort's log(1/h)+O(1) path information cost and the sharp bounded-error amplification epsilon/h. It also proves a coupling to a ballistic reference using the actual original row before and after the distinguished source. The reference has an explicit positive terminal phase density. The valid comparison is for fixed open/Lipschitz tests or eroded Borel sets; moving positive-volume Borel overlap is not supplied. The clipped-fidelity comparison retains its O(h) term.
+
+## Quantitative OU route
+
+[VHO](research/2026-11-02-evening/copy_viscosity_ornstein_uhlenbeck_hitting_transfer.md) extends the inherited AHO homogeneous degree floor to continuous patched-viscosity profiles in one active position and arbitrary velocity dimension. [ERF](research/2026-11-02-evening/copy_robust_euler_residual_ou_oscillation.md) proves compact oscillation <=C_R(gamma N+H) under an explicit Euler-residual sandwich. [LOA](research/2026-11-02-evening/copy_logarithmic_orbit_average_exact_defect.md) computes the exact averaging Jensen defect and the finer actual-row covariance. [OEJ](research/2026-11-02-evening/copy_original_energy_to_ou_jensen_interface.md) separates the same-occupation large-mark energy estimate from the additional small-mark Hessian requirement. Noncollapse, common occupation and a vanishing defect for an actual sharp family are still unproved.
+
+The [eighth root audit](research/2026-11-02-evening/root_eighth_interface_audit.md), RCC's independent audit and the source-specific receipts reconstruct the exact statements above. Their blob versions are in [SOURCE_INDEX.md](research/2026-11-02-evening/SOURCE_INDEX.md). Work continues on normalized short-slab time, the actual phase-law limit and averaging true cohort fidelities with all terminal faces retained. No completed proof or admissible classical counterexample is claimed.
+
+---
+
 SEVENTH MILESTONE — FULL-TAIL CROSSING RESTARTS; UN-KILLED LOCAL TRANSPORT; CORRECTED BINARY LIFTS; ANCIENT HOMOGENEOUS DEGREE FLOOR
 
 The unrestricted target remains UNRESOLVED. Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. This is an active research checkpoint, not an execution boundary.

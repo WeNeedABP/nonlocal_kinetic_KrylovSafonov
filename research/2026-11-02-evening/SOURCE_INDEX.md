@@ -1,6 +1,6 @@
 # Evening source index — active window
 
-Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Seventh milestone prepared after 01:23 UTC; historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
+Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Eighth milestone prepared after the observed 02:30:06 UTC clock; historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
 
 ## root_initial_results_audit.md
 
@@ -458,3 +458,64 @@ Publication receipt for the preceding snapshot: [publication_milestone_5.json](p
 
 - [trace_individual_fidelity_stops_cross_current.md](trace_individual_fidelity_stops_cross_current.md), blob `945d82144d96b02ee4b5684f609d5de56c9c48b5`. CHECKED: FSG same-profile individual stops pay every fresh opposite-label gap, exact chronological binary current, true faces and positive-death nonmeeting.
 
+## Eighth milestone: actual source tilts, raw entropy lifts and quantitative OU interfaces
+
+Every result below is auxiliary in its stated scope. CHECKED means the written proof and stated version have a recorded independent or root reconstruction; it is not formal verification and does not resolve the unrestricted target.
+
+- [copy_audit_linear_age_martingale_chart.md](copy_audit_linear_age_martingale_chart.md), blob `aed5f5992c7778da73634b0342523222943213e8`. CHECKED: Independent audit of LMT: actual positive martingale, enhanced row, conservative moments, original-future distinguished flag, and exact remaining tagged-current interface.
+
+- [copy_audit_logarithmic_age_source_budget.md](copy_audit_logarithmic_age_source_budget.md), blob `7909cfa431d9b3a5043844d8b17d40eed0b5c1a4`. CHECKED: Independent audit of LAC: direct logarithmic age/source bounds, original-source Bregman payment and inherited JRS provenance.
+
+- [copy_logarithmic_orbit_average_exact_defect.md](copy_logarithmic_orbit_average_exact_defect.md), blob `4ebff8be2e946322c5cb44e5eeaeb0e617a14907`. CHECKED: LOA: exact logarithmic-orbit Jensen defect and actual-row covariance; quantitative ERF interface retains endpoint error, common occupation and noncollapse.
+
+- [copy_original_energy_to_ou_jensen_interface.md](copy_original_energy_to_ou_jensen_interface.md), blob `1af0ff6d69d7823ce2c0ec628114fce1d021feb6`. CHECKED: OEJ: same-occupation large-mark energy estimate, conditional small-mark Hessian payment, ripple obstruction and finite-annulus likelihood scope.
+
+- [copy_pure_cohort_likelihood_and_ballistic_transfer.md](copy_pure_cohort_likelihood_and_ballistic_transfer.md), blob `239c508d0cffbe2ac68c96eef6e21a68cfe696ff`. CHECKED: CBT: exact log(1/h) path information cost, sharp bounded-fidelity epsilon/h amplification, actual ballistic coupling and explicit terminal density for fixed open/Lipschitz tests; moving Borel overlap remains unpaid.
+
+- [copy_robust_euler_residual_ou_oscillation.md](copy_robust_euler_residual_ou_oscillation.md), blob `529cda9dbb6b8eef57bd51ee11650cff5436d89d`. CHECKED: ERF: compact OU oscillation bounded by C_R(gamma N+H), with a precisely stated Euler-residual sandwich; no residual extraction from a general sharp family.
+
+- [copy_terminal_pure_source_cohort_tilt.md](copy_terminal_pure_source_cohort_tilt.md), blob `c4ff309bfaa6d8bd0b2c2a5eec16389641ecf65c`. CHECKED: PCT: actual terminal pure-source tilt, conserved first two moments and one distinguished source with original postfuture; endpoint conditional row may diverge but direct existence is paid.
+
+- [copy_viscosity_ornstein_uhlenbeck_hitting_transfer.md](copy_viscosity_ornstein_uhlenbeck_hitting_transfer.md), blob `e4c9dc400ff1cdd2345cc0a583c4d008dc44d89c`. CHECKED: VHO: ancient homogeneous degree floor extends to continuous patched-viscosity profiles in one active position and arbitrary velocity dimension; one-sided drift/Jensen approximation is paid.
+
+- [entropy_audit_marked_boundary_source_cohorts.md](entropy_audit_marked_boundary_source_cohorts.md), blob `6a02cc21a251d90c2f9a46e1f614031e6a8fc2d0`. CHECKED: Independent MBC audit of cycle removal, exact source/sink cancellation, original mark selection and limits of stochastic-future identification.
+
+- [entropy_audit_owned_chart_inactive_work.md](entropy_audit_owned_chart_inactive_work.md), blob `044080b1552cf32750ff0906bf652183acf68c63`. CHECKED: Independent OIW audit including the Borel joint phase graph, first Jacobian, exact time projection, positive-density inactive work and critical-time remainder.
+
+- [entropy_audit_terminal_pure_source_cohort.md](entropy_audit_terminal_pure_source_cohort.md), blob `cc5781562df848da8e017289e790999532b3bf17`. CHECKED: Independent PCT audit of the direct terminal density, original distinguished source/future, forced one-event flag and conservative moments.
+
+- [entropy_audit_stretched_short_slab_h1.md](entropy_audit_stretched_short_slab_h1.md), blob `024adac9d8cf454397fa95854bd3f62318ffc5f1`. CHECKED: Independent HST audit of source-square H1, whole-current base bounds, all four localization boundaries and strong-L2 whole-work passage.
+
+- [entropy_linear_age_martingale_tilt_chart.md](entropy_linear_age_martingale_tilt_chart.md), blob `40de10f98b32229ca3356010845e08fc4632d8e8`. CHECKED: LMT: positive linear-age path martingale yields an actual conservative whole-graph law with exact weighted marginals and original marked future; no positive born-subcurrent identification.
+
+- [entropy_logarithmic_age_source_and_chart_budget.md](entropy_logarithmic_age_source_and_chart_budget.md), blob `e66b02c47e844a23d47258155a76a595dac243a4`. CHECKED: LAC: direct O(c log c) phase-source/chart budget and O(1) scaled original-source Bregman cost, with exact remaining receiving-log/non-source-dissipation gate.
+
+- [entropy_owned_chart_compact_entropy_calculus.md](entropy_owned_chart_compact_entropy_calculus.md), blob `5697a2620905ca513212dd908f0ba104edf18ed5`. CHECKED: OCC: own completed-chart compact entropy chains, symmetric pressure calculus and legal whole-current product rule, with exact active/cemetery distinction.
+
+- [entropy_two_cemetery_moment_completion.md](entropy_two_cemetery_moment_completion.md), blob `5ff4e90651890ae0ea1c67454246c9ccd6e9ad3d`. CHECKED: TCM: two exterior positive cemetery populations cancel both finite mass and momentum sources; raw convexity and exact phase transfers retained.
+
+- [root_eighth_interface_audit.md](root_eighth_interface_audit.md), blob `b5d008b4bc0f208ebe300d454ab61e8eb7f00730`. CHECKED: Root full-proof audit EIA1–13: source completion, chart obstruction, viscosity/OU averaging, source budgets, marked cohorts, actual tilts, H1 and ballistic transfer; exact scopes and provenance retained.
+
+- [root_raw_conservative_compact_entropy_lift.md](root_raw_conservative_compact_entropy_lift.md), blob `eb9003f8eedcd66969e6aed7b2ac5f5315ce7c5a`. CHECKED: RCC: raw conservative normal-current lift and compact entropy chains without velocity cutoff, cemetery or time stretch; fixed-h actual source and endpoint faces; independent trace audit.
+
+- [trace_audit_logarithmic_average_energy_interface.md](trace_audit_logarithmic_average_energy_interface.md), blob `eb09aa68f367b63a40963888e015fc0a2594b235`. CHECKED: Independent LOA/OEJ audit of exact averaging covariance, same-occupation energy estimate, ripple calibration and infinite-small-mark likelihood limitation.
+
+- [trace_audit_owned_chart_entropy_calculus.md](trace_audit_owned_chart_entropy_calculus.md), blob `c17780caf2c2fd3f63e25d9ebff31d6ca588db0d`. CHECKED: Independent OCC audit of completed determinant, entropy adjugates, base-density current bound and full product rule.
+
+- [trace_audit_raw_conservative_entropy_lift.md](trace_audit_raw_conservative_entropy_lift.md), blob `839bbdb9519d8d0e421798d790c40c88b5549495`. CHECKED: Independent RCC audit of exterior resolvent scope, unbounded-velocity affine entropy bound, threshold second gap, original faces and physical pushback.
+
+- [trace_audit_robust_euler_residual.md](trace_audit_robust_euler_residual.md), blob `b7ab67035d59663d1e544e8e47ee6b0d7311253f`. CHECKED: Independent ERF audit of the exterior quotient, receiving tails, compact fixed-set hit and exact slice qualifications.
+
+- [trace_audit_two_cemetery_completion.md](trace_audit_two_cemetery_completion.md), blob `1b608d6cbf07f403b71e8c075f6ce0ca948ecb0f`. CHECKED: Independent TCM audit of both moment cancellations, reflected moving-CDF payment and retained phase source.
+
+- [trace_audit_viscosity_ou_hitting_transfer.md](trace_audit_viscosity_ou_hitting_transfer.md), blob `1ec67f2539a23bb397f2acd139d048bc6889f713`. CHECKED: Independent VHO audit of one-sided inf-convolution, monotone OU drift, Jensen defect and actual fixed-set hitting passage.
+
+- [trace_audit_pure_cohort_ballistic_transfer.md](trace_audit_pure_cohort_ballistic_transfer.md), blob `d0fb3d94026b375fedb41b5c630eb2d3a3840745`. CHECKED: Independent CBT audit, including the corrected clipped-error comparison and retained O(h) fidelity term.
+
+- [trace_marked_boundary_source_cohorts.md](trace_marked_boundary_source_cohorts.md), blob `0325d2704a3f9c2f89f6586777a972517c3617e2`. CHECKED: MBC: genuine marked normal-current boundary cohorts with exact cancellation, live birth mass and original physical marks; not identified with original stochastic histories.
+
+- [trace_owned_chart_inactive_entropy_work.md](trace_owned_chart_inactive_entropy_work.md), blob `bdd85471c4300dd2c8ba67adf9dfc1a0182111c6`. CHECKED: OIW: inactive compact entropy work vanishes on positive active density and off critical physical time on zero density; births lie on positive density, later critical entry remains possible.
+
+- [trace_short_slab_stretched_entropy_h1.md](trace_short_slab_stretched_entropy_h1.md), blob `6ac0e7170465ee5a95de30169f5479c95cf99362`. CHECKED: HST: uniform H1 compact entropy potentials and whole-work convergence for actual short-slab laws after smooth interior localization; all true cutoff terms retained, no sharp endpoint trace claim.
+
+- [trace_weighted_chart_transition_obstruction.md](trace_weighted_chart_transition_obstruction.md), blob `a41ca31af4c20ce93fbf439824f584ea7fc9fa88`. CHECKED: WCO: comparable weighted moment matrices and actual nonatomic free whole-graph streams do not imply a Lipschitz chart transition; no stable-floor target counterexample.

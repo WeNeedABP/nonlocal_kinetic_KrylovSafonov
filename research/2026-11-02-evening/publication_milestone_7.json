@@ -1,0 +1,16 @@
+{
+  "milestone": 7,
+  "commit": "d7e7e179ef4833d1406842c3e2143cbfe564c70d",
+  "tree": "369b8082f2305b45794da5cb2197dbafc4f7ab76",
+  "parent": "cfcc132d8bde8098a5146649a515f21793c65c49",
+  "verified_at_utc": "2026-11-03 01:31:45 UTC",
+  "snapshot_files": 185,
+  "changed_snapshot_files": 35,
+  "unchanged_preceding_blobs_preserved": 4379,
+  "unmaterialized_blobs_preserved": 4229,
+  "remote_tree_entries": 4445,
+  "remote_tree_truncated": false,
+  "branch": "main",
+  "push": "non-force expected-head update succeeded; actual main independently fetched and complete successor tree verified",
+  "publication_note": "The original verification script encountered a JSON parse error after the successful push. The actual main commit and full tree were independently refetched and every frozen snapshot hash and preceding untouched blob was checked."
+}
