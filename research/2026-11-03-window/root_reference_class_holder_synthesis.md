@@ -52,8 +52,9 @@ and the fixed interior margins. These are full Euclidean Holder
 estimates. At sigma=1 an intermediate velocity estimate is Zygmund,
 but alpha_*=1/2 is an ordinary Holder exponent.
 
-No endpoint for 0<theta<1 is asserted in this synthesis. No action
-or reference premise is inferred from the unrestricted kernel bounds.
+For 0<theta<1 the pure endpoint generally fails; the sharp near-endpoint
+modulus is recorded in RHT6 below. No action or reference premise is
+inferred from the unrestricted kernel bounds.
 
 ## RHT3. Proof dependencies and the endpoint scaling step
 
@@ -155,6 +156,71 @@ alternative_audit_radial_endpoint_counterfamily.md,
 communication_power_kato_endpoint_counterfamily.md,
 fc477139c1088c15d8108c4c39cfd9f0a9dccafc, remains as a separately
 audited d>=2 construction with exact zero response to its spatial bump.
+
+## RHT6. Sharp squared-logarithmic endpoint modulus in every dimension
+
+The later quantitative QKM/SLM proof retains the exact defect recurrence
+q_(j+1)=(1-theta)q_j and uses summable polynomial interior buffers.
+For rho equal to the Euclidean distance of a sufficiently close interior
+pair and T_rho=loglog(e^e/rho), set
+
+    c_theta=1/[2|log(1-theta)|].
+
+For arbitrary budget MBS proves
+
+    |f(z)-f(z')| <= C[(1+B^(1/theta))M+H] rho^alpha_*
+       exp(c_theta T_rho^2+C T_rho log(e+T_rho)).
+
+Thus every strictly larger coefficient than c_theta in front of
+T_rho^2 supplies a uniform modulus. MBS uses SBC to normalize the budget and gives the displayed
+separate data/forcing dependence without changing the leading
+coefficient. Its exact source is communication_sharp_modulus_budget_scaling.md,
+afc10840e6353471841f55b8d84a7b72f5b1aa3d, audited in the final root receipt. No endpoint limit of exploding Holder
+constants is taken: each scale uses finitely many checked iterations.
+
+KRL uses the smooth kinetic radius
+rho_r=(|x|^2+(|v|^2+r^2)^(1+sigma))^(1/[2(1+sigma)])
+and a fully specified annular correction to construct a uniformly
+bounded classical family at a FIXED power-Kato budget. Its spatial
+endpoint quotient grows like exp(c[loglog(e/r)]^2) for EVERY
+c<c_theta and EVERY d>=1, 0<sigma<2, at any fixed strict contrast.
+The joint additive phase density pays the kinetic action singularity,
+removing the earlier velocity-only dimension restriction in SLM.
+Choosing c between a proposed smaller coefficient and c_theta proves
+failure for every leading coefficient below c_theta. CKL additionally gives the explicit lower factor
+exp(c_theta T^2-beta T log T-C_beta T) for every
+beta>1/|log(1-theta)|, with all complete-PDE and budget properties
+retained. The exact lower-order factor at the critical coefficient
+remains unresolved.
+
+Exact sources: QKM communication_quantitative_kato_endpoint_modulus.md,
+591ebd35b6b8b61cfb16a30721a64ccbddfa0bab; SLM
+communication_sharp_leading_kato_modulus.md,
+a5f7a40c9a48854db4cb92f3ca12b0ea196fcfb5; KRL
+communication_kinetic_radius_sharp_modulus_lower.md,
+8b43eac7a29746953277599d9d362edb363e58a1. Independent audit receipts
+and the root reconstruction are indexed in SOURCE_INDEX.md.
+
+The critical-leading lower refinement is
+communication_critical_leading_kato_lower_modulus.md,
+f396e154f9bfa550a06532c3067e3e5df8b1e95c.
+
+## RHT7. Linear Kato is exactly the bounded-action class
+
+LKB proves that the ALL-start, ALL-small-time bound
+E_R integral_0^h b<=Bh is equivalent to b<=B almost everywhere,
+with the SAME B. Its adjoint approximate-identity argument uses
+Lebesgue-preserving additive kinetic translations and nonnegative
+truncations of b; it requires no regularity of the time-dependent
+reference coefficients. Conversely the positive-time additive
+phase density pays essential-null sets. A power greater than one
+forces b=0 almost everywhere. Thus the linear-Kato endpoint does
+not silently enlarge the bounded-discrepancy class.
+
+Exact source: communication_linear_kato_equals_bounded_action.md,
+1065865cfd114e23a1a984cd6caf46db8de1d2f4; independent audit
+alternative_audit_linear_kato_scope.md,
+5bd06f7f4bd7ead8fc949d3c6f876b8431f0339e.
 
 ## Exact proof and audit versions
 

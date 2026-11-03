@@ -1,3 +1,15 @@
+# 3 November 2026 — ninth milestone, final mathematical audit
+
+The fixed window remains 07:40:46–15:40:46 UTC. The unrestricted exact target is UNRESOLVED. This summary adds the latest results without altering any historical summary below. See README.md, checkpoint.md and research/2026-11-03-window/SOURCE_INDEX.md for precise scope and proof hashes.
+
+**Sharp reference-class modulus.** QKM/SLM prove the endpoint-power modulus with leading squared-logarithmic coefficient c_theta=1/(2|log(1-theta)|), plus C T log T. KRL's smooth joint kinetic radius removes the former velocity-only dimension restriction: in EVERY dimension and order, explicit complete classical families at a fixed power-Kato budget defeat every smaller leading coefficient. CKL further gives lower exponent c_theta T^2-beta T log T-C_beta T for every beta>1/|log(1-theta)|. MBS gives the exact prefactor C[(1+B^(1/theta))M+H]. LKB proves uniform linear Kato is equivalent to b<=B almost everywhere, with the same B. These extra coefficient premises are not consequences of the unrestricted target; the exact critical lower-order factor is still open.
+
+**Original-law interfaces.** FVP/DCP preserve actual births, exponential decay and genuine PRE-weight/POST-phase deaths in posterior forcing. HMI uses the genuine half-spatial-copy information decrement. NPA pays absolute physical work above the natural copy floor 1/A; WNA gives an all-order weighted full-tail result, and UAW an unweighted result for sigma>1. Numerical applications require the copy-weight scope; all physical source atoms require the complete perspective segment. BAT/GWT improve the global spatial trace to log S/[S loglog S]. GWT aligns that trace, WPD covariance and an O(R^(-sigma)) actual spatial source on one positive population, with all-four-face signed current transfer. LCB pays a critical absolute physical-work band for LINEAR spatial width h, but converting to the original kinetic-copy parameter adds an unpaid inverse-width factor.
+
+**Remaining decisive obligation.** The full source-corrected information current still contains positive copy heat. Small physical work, covariance and normal-current transfer do not cancel it. Next use GWT's common population to test a complete signed balance retaining all sources/faces and the desired lower quantity, or directly bound PGC's signed additive-reference generator defect. No proof or refutation of the exact unrestricted positive-exponent statement is claimed.
+
+---
+
 # 3 November 2026 — eighth active-window milestone
 
 **Target v1 remains UNRESOLVED. Fixed deadline: 15:40:46 UTC.**
