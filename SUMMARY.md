@@ -1,3 +1,56 @@
+# 3 November 2026 — sixth active-window milestone
+
+**Target v1 remains UNRESOLVED. Fixed window: 07:40:46–15:40:46 UTC.**
+The exact target is retained in [checkpoint.md](checkpoint.md). The [README](README.md)
+and [source index](research/2026-11-03-window/SOURCE_INDEX.md) locate the complete
+arguments and independent audits. Every prior summary byte is preserved below.
+
+**Actual action, density and communication.** QAC proves absolute continuity of
+finite-quadratic-action physical path components and entropy/occupation bounds
+under expected action. QGS/QAR give same-calendar-time full-phase overlap under
+a deterministic action budget relative to an incoming-known additive profile.
+The reference can vary in time/marks/history, but must be fixed before the
+future unfolds. These are additional premises absent from the exact target.
+
+**Full-current transfer and a precise heat obstruction.** ACT and HRA provide
+new source-age/copy limit regimes. BCM adds a small genuine broad-source cohort
+to the ordinary population: its own current converges to the original at fixed
+copy amplitude, uniformly down to zero copy horizon, while both true birth and
+age-death clocks stay finite. The death measure converges weakly to the same
+POSTarrival measure; neither sign is negligible in variation. LCA computes the
+surviving large-copy heat explicitly and shows that physical-time work vanishes.
+BHR extends this to general fixed convex binary entropies. The heat equals the
+fine-face information, so a static entropy cancellation removes the lower
+quantity as well. Relative current transfer has not supplied an upper sign.
+
+**Profile-sensitive comparison replaces an excessive action requirement.**
+PIR/PFR give actual classical Fourier calibrations invisible to arbitrarily
+large row action, including finite-annular Borel state feedback. Conditional
+PPL preserves any supplied sharp original profile and initial labels under
+finite annular law perturbations, with structural fidelity/energy re-established
+directly under the new law. It defeats a preassigned action deduction without
+asserting a failure family exists. PGC instead isolates the SIGNED original-law
+generator contrast against an additive backward continuation of a common
+terminal profile. Exact mode cancellation pays it in the calibrations; the
+general sharp-family defect remains unpaid. Its explicit composition companion
+retains the continuous bracket for a nonclassical MRP profile.
+
+**Other exact extensions and scope tests.** HPT extends actual Holder graph
+exclusion to scalar velocity hyperplanes with regular variable normals. RAF
+proves conditional reset-arrival-clock Frostman bounds without synchronization.
+CPR realizes the inverse-age receiver loss with a deterministic classical state
+profile on a fresh short horizon; normalized positive-age two-anchor premises
+remain outside that calibration. OAL obtains relative colored observed-age
+likelihoods and risk-weighted bounds for both posterior refits, with its precise
+compact-observation or sigma>1 heavy-observation hypotheses.
+
+Next: a same-population chart bridge for BCM with both source signs; a paid
+PGC signed defect; and an exact classical proper-class consequence of quadratic
+action. The unrestricted target and arbitrary Borel graph time occupation
+remain unresolved. Research continues within the fixed authorized window.
+
+---
+
 # 3 November 2026 — fifth active-window milestone
 
 **Target v1 remains UNRESOLVED. Fixed window: 07:40:46–15:40:46 UTC.**
