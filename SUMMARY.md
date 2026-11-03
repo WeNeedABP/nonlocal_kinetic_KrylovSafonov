@@ -1,3 +1,16 @@
+# Fourth milestone — 3 November 2026 evening continuation
+
+**Target unresolved; fixed window active until 2026-11-04 02:33:10 UTC.** The authoritative target remains verbatim in checkpoint.md and launch_message.txt. Exact proof hashes and independent receipts are in research/2026-11-03-evening/SOURCE_INDEX.md.
+
+- BOR constructs a backward additive reference with the remaining signed-curvature gate entirely in original occupation; for sigma<1 the full-horizon remainder vanishes. EOR retains entropy heat. LER simplifies to an exact immutable-label entropy gate for all sigma<2 with O(alpha log(e/alpha)) terminal error and identifies the moderate symmetric-curvature region not yet paid.
+- MCR/WCR give original-profile matched resets, a relative-speed weighted spatial-tube hazard, and a structural conditional color-exit probability at a slow kinetic-scale near encounter. The frequency of such encounters from the opposite anchors remains unproved.
+- LRV pays an actual local velocity posterior trace. MIL gives an R-independent microscopic annular intervention, exact new-source ledger and TV comparison of already Gaussian-observed colored laws. The additional spatial-copy trace remains unpaid. LPT, SCC and SEO establish scoped obstacles to weaker moment/static/one-color transfers, not target counterexamples.
+- MER proves uniform Holder regularity for moving uniformly elliptic ellipsoidal radial profiles by determinant normalization and 2d actual-source averaging. QSE retains the exact critical cost and receiving slack in a general quadratic-shear envelope probe; the proper-class theorem cannot be applied by simply dropping that slack.
+
+All prior summaries and arguments follow unchanged. Publication milestones do not end the active research window.
+
+---
+
 ## 3 November 2026 evening window — third audited milestone
 
 **UNRESOLVED; fixed window remains active until 4 November 02:33:10 UTC.**

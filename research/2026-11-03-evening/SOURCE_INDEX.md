@@ -2,7 +2,34 @@
 
 Fixed window: 2026-11-03 18:33:10 UTC to 2026-11-04 02:33:10 UTC. This index is an in-window milestone. Exact target: ../../launch_message.txt, retained verbatim in ../../checkpoint.md. The unrestricted target remains unresolved.
 
-## Third milestone: current audited progress and scope corrections
+## Current fourth milestone: original-law gates and microscopic trace
+
+The unrestricted target remains unresolved. The following complete auxiliary
+results have the stated scopes. Independent receipts are reconstructions,
+not formal verification. Missing premises are not promoted to conclusions.
+
+| ID | Exact source and blob | Independent receipt | Scope |
+|---|---|---|---|
+| BOR | [root_backward_original_law_reference.md](root_backward_original_law_reference.md)<br>`cd1e99a4e8b648b3cf5dd735635c72c5d169aec9` | [defect_audit_backward_original_reference.md](defect_audit_backward_original_reference.md)<br>`1cdbbb6a103b5b81053d7b33a823bc40282dbdff` | Backward reference selected in original occupation; sigma<1 vanishing remainder; Jordan curvature remains unpaid. |
+| EOR | [root_entropy_optimized_reference.md](root_entropy_optimized_reference.md)<br>`2aca13c10941f1e6cf8307cf2a5501e6a8676037` | [comm_audit_entropy_optimized_reference.md](comm_audit_entropy_optimized_reference.md)<br>`4488fd1df74234f9edc6cab351c79d2626ebf9c4` | All-order entropy-weighted backward selector; positive heat retained; selected excess unpaid. |
+| LER | [defect_label_entropy_relative_jump_geometry.md](defect_label_entropy_relative_jump_geometry.md)<br>`6dabd2c15a7658d4655ea23a3d71ff0f85bf1424` | [root_audit_label_entropy_relative_geometry.md](root_audit_label_entropy_relative_geometry.md)<br>`a450ffdb1890198beb8e90ea0d6d581f65610aca` | Exact immutable-bit ledger, O(alpha log(e/alpha)) terminal error, paid paired-heat geometry; moderate symmetric curvature unpaid. |
+| MCR | [counter_matched_color_reset_hazard.md](counter_matched_color_reset_hazard.md)<br>`8291bda505087ab187b27f5a13252153690d857b` | [root_audit_matched_color_reset.md](root_audit_matched_color_reset.md)<br>`0868b674db69e52f62bae205a9fcbd621862b7a4` | Exact finite common channel and width-free spatial-tube hazard; original-profile relaxed scope explicit. |
+| WCR | [counter_relative_speed_color_reset.md](counter_relative_speed_color_reset.md)<br>`819819f8eab5ae5a6745684885525df3e6b50102` | [root_audit_relative_speed_color_reset.md](root_audit_relative_speed_color_reset.md)<br>`833a1952e9999fcbf8bc95064465d7ac0cfd1540` | Relative-speed adaptive source, weighted hazard and structural slow-encounter exit probability; encounter frequency unpaid. |
+| MER | [counter_moving_ellipsoidal_radial_holder.md](counter_moving_ellipsoidal_radial_holder.md)<br>`323a588680ca239c0524b5abd8a8ef65c38f3723` | [root_audit_moving_ellipsoidal_radial.md](root_audit_moving_ellipsoidal_radial.md)<br>`9ed8980660312d18b36603ad27c283d888aab7f7` | Determinant-normalized moving ellipsoidal proper class; actual 2d traces; fixed-common-patch time scope. |
+| LRV | [defect_local_receiving_velocity_posterior_trace.md](defect_local_receiving_velocity_posterior_trace.md)<br>`6ee2e0170d00320ef99a06aff6275c1652e5b674` | [root_audit_local_velocity_trace_and_lattice.md](root_audit_local_velocity_trace_and_lattice.md)<br>`870b8ebc6f1a0a2d2401b7e0c4f306787598d54f` | Alpha-free local receiving-velocity posterior trace with exact X; no iteration through uncharged populations. |
+| LPT | [defect_lattice_posterior_trace_obstruction.md](defect_lattice_posterior_trace_obstruction.md)<br>`c6c3eb1e23428a3e9906957b20d746cca8a40ff1` | [root_audit_local_velocity_trace_and_lattice.md](root_audit_local_velocity_trace_and_lattice.md)<br>`870b8ebc6f1a0a2d2401b7e0c4f306787598d54f` | Moment-only lattice obstruction to a mesoscopic trace; outside the continuous stable lower class and target normalization. |
+| MIL | [defect_microscopic_annular_intervention_ledger.md](defect_microscopic_annular_intervention_ledger.md)<br>`2203faaeef08cc62984797dfc6ff19833465836d` | [root_audit_microscopic_annular_intervention.md](root_audit_microscopic_annular_intervention.md)<br>`7442ade54919fe727313a97fb865e01043bd1295` | Bounded microscopic likelihood, actual new-source/energy ledger, smoothed colored-law TV; spatial-copy loss unpaid. |
+| SEO | [comm_suppression_endpoint_occupation_amplification.md](comm_suppression_endpoint_occupation_amplification.md)<br>`ad74b9db8565d56b2dada62fa69794854ac024ad` | [defect_audit_suppression_endpoint_occupation.md](defect_audit_suppression_endpoint_occupation.md)<br>`8c3670feaef19edffc8829fecb01101fffbee03a` | Polynomial suppression amplification under one-color finite-horizon budgets; no normalized opposite anchors or ancient extension. |
+| QSE | [counter_quadratic_shear_envelope_probe.md](counter_quadratic_shear_envelope_probe.md)<br>`89e221ac6b17802de1bcc59cd37ce342ae888d89` | [root_audit_quadratic_shear_envelope.md](root_audit_quadratic_shear_envelope.md)<br>`df320dac1d7bbc0f6d2d875f29c390045a2eba11` | Exact envelope receiving slack, transport and critical penalty; obstruction only to the stated relaxed reduction. |
+| SCC | [root_static_continuous_kernel_copy_obstruction.md](root_static_continuous_kernel_copy_obstruction.md)<br>`c19c51e067f7838deebd7a47255e8ce00cc6f75e` | Communication checked the displayed static calculation; written receipt pending. | Static continuous-kernel zero-energy/positive-copy-loss example; positive-time dynamics and normalized anchors absent. |
+
+LER's terminal error is smaller than EOR's, but its selected test and heat are
+different; no numerical ordering is inferred. WCR retains original marginal
+evenness, not evenness of the coupled difference row. MIL compares already
+smoothed colored laws and permits only bounded shears in microscopic scaled
+coordinates. None of these distinctions may be dropped in applying the notes.
+
+## Previous third milestone: audited progress and scope corrections
 
 The following versions govern the new progress. OSP/TSB/QSH supply explicit
 finite-clock estimates; TRH/MRH/RCE are proper-class applications. EMR/ERC
@@ -92,10 +119,9 @@ The center and nonzero-velocity sine contrast analyses are now independently aud
 
 ## Current next action
 
-Bound EMR/CEP's exact signed coefficient correlation using the full normalized
-original profile, or prove a fresh spatial receiving trace for the continuous
-truncated stable lower kernel at a Gaussian-compatible copy scale. The old
-D_R/log(1/blur) classifier ratio is not paid by decreasing alpha. Every
-source/exit face and positive copy/receiving heat remains explicit. VCS's
-own-law drift debt is an alternative unproved gate. Proper-class results
-retain their identities and cannot replace this full-target obligation.
+Use the full normalized common-profile geometry to bound LER's selected
+moderate symmetric-curvature occupation, construct a sufficient frequency
+of WCR's slow kinetic-scale encounters, or pay MIL's spatial-copy loss by
+actual microscopic dynamics and receiving energy. Preserve all true source,
+exit and positive heat terms. These are unproved alternative gates. The
+fixed deadline remains 2026-11-04 02:33:10 UTC; publication is not a boundary.

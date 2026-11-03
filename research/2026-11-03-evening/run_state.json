@@ -8,8 +8,8 @@
   "tree_entries": 4848,
   "materialization": "selective; no complete Git checkout",
   "publication_method": "GitHub Git data API with base_tree and non-force expected_sha ref update",
-  "latest_published_head": "75872893fee52770a9d3d0a17382bde307dc269e",
-  "latest_published_tree": "665a2e2bec392cda76f4f87d69be6e61bf9fe428",
-  "publication_verified_utc": "2026-11-03T19:54:43Z",
+  "latest_published_head": "ff2f1e8fcea03f4c51e183d7b025a595d557eb62",
+  "latest_published_tree": "157e83f1351fa9287438c91ccf1155e972a86d5c",
+  "publication_verified_utc": "2026-11-03T20:56:31Z",
   "status": "ACTIVE; unrestricted target unresolved"
 }

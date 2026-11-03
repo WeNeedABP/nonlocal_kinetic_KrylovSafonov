@@ -21,3 +21,13 @@ Tree: 665a2e2bec392cda76f4f87d69be6e61bf9fe428.
 The update was non-force and required the expected parent head. A fresh branch read verified the published commit at 2026-11-03 19:54:43 UTC. The complete recursive tree was not truncated: 4914 entries. All 38 task-file hashes matched the frozen snapshot; all 4843 other previous non-tree entries retained their exact blob hashes and modes. The authoritative target block remains unchanged, with the SHA256 recorded above. Earlier SUMMARY bytes were preserved under the second new prefix.
 
 Elapsed wall time at this verification was 1 hour 21 minutes 33 seconds. The fixed research deadline remains 2026-11-04 02:33:10 UTC; this milestone does not end the active window. This receipt and any changes made after the frozen snapshot will be included in a later publication.
+
+## Milestone 3
+
+Parent: 75872893fee52770a9d3d0a17382bde307dc269e.
+Commit pushed to main: ff2f1e8fcea03f4c51e183d7b025a595d557eb62.
+Tree: 157e83f1351fa9287438c91ccf1155e972a86d5c.
+
+The update was non-force and required the expected parent head. A fresh branch read verified the published commit at 2026-11-03 20:56:31 UTC. The complete recursive tree was not truncated: 4944 entries. All 37 task-file hashes matched the frozen snapshot; all 4874 other previous non-tree entries retained their exact hashes and modes. The authoritative target block including its markers has SHA256 6471c5b268738d6b7e19b5de5acaef919cb66a382863228ea0baac238ef8ce64, unchanged. The previous SUMMARY bytes were preserved beneath the third prefix.
+
+Elapsed wall time was 2 hours 23 minutes 21 seconds; the fixed deadline remains 2026-11-04 02:33:10 UTC. This is a publication milestone, not an execution boundary. This receipt and subsequent active notes are pending a later commit.
