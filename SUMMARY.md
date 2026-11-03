@@ -1,3 +1,11 @@
+## Final fixed-stop refinement and window closure — 3 November 2026
+
+The unrestricted target remains UNRESOLVED. [KRC](research/2026-11-02-evening/entropy_fixed_stop_colored_cdf_chart.md) and its [independent audit](research/2026-11-02-evening/trace_audit_fixed_stop_colored_cdf_chart.md) add fixed-K,R colored-CDF Lipschitz bounds and bounded base variation in the same MC chart. No K,R-uniform limit, positive parallel domination or favorable signed work is claimed. [Root's closing check](research/2026-11-02-evening/root_closing_interface_check.md) verifies the exact adjugates and the PWF rate, and specifies the remaining pressure-amplified intermediate receiver pairing. The exact target and observed execution boundary are in [checkpoint.md](checkpoint.md).
+
+Milestone 10 was pushed as `5e1bbae253cdb929925e302aed0a937151c87208` and independently verified at 04:03:40 UTC: all 285 snapshot files, 33 changed files, 4481 unchanged preceding blobs, all 4229 outside-snapshot blobs, and verbatim target/historical SUMMARY preservation. The executor failed at 03:53:48 UTC; audits and preservation continued through GitHub. The fixed deadline remains 04:09:12 UTC.
+
+---
+
 # Continuation update — tenth milestone, 3 November 2026
 
 **The unrestricted exact target remains unresolved.** The new proofs refine the actual receiver/current interfaces; they do not establish the final structural Holder estimate or an admissible classical counterexample. The exact statement and next executable action are in [checkpoint.md](checkpoint.md). The fixed window remains 2 November 20:09:12 UTC–3 November 04:09:12 UTC. All earlier summary bytes are retained below.

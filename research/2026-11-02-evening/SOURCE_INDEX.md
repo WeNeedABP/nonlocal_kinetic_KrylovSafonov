@@ -1,6 +1,6 @@
-# Evening source index — active window
+# Evening source index — final window snapshot
 
-Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Tenth milestone prepared after the observed 04:01:17 UTC clock; historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
+Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Milestone 10 was independently verified at 04:03:40 UTC; the final KRC proof and audit were then added. Historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
 
 ## root_initial_results_audit.md
 
@@ -663,3 +663,9 @@ CHECKED means a written independent audit or root reconstruction, not formal ver
 - [trace_audit_directional_chord_receiver.md](trace_audit_directional_chord_receiver.md), blob `e36d5527081581471466ac37b0b3f47df00e05b5`. CHECKED: Independent complete DCR audit, with corrected exact source filename and mixed-prephase/projected-boundary distinction.
 
 - [copy_rescue_manifest_20261103.json](copy_rescue_manifest_20261103.json), blob `5c7a74fa919ddee09338b504044a6efebdc73971`. CHECKED: Copy worker's machine-readable exact/reconstructed recovery manifest; no worker branch mutation.
+
+## Final fixed-stop colored CDF refinement
+
+- [entropy_fixed_stop_colored_cdf_chart.md](entropy_fixed_stop_colored_cdf_chart.md), blob `adaf278289aef39f6246b198691d3dfbe3ca9c47`: KRC1--4 prove Lipschitz colored CDFs and bounded base variation in the SAME MC chart at fixed genuine fidelity/velocity stops K,R. Fixed-profile temporal observation, actual source/death faces, and K,R dependence are essential. No positive parallel domination or favorable mixed sign.
+- [trace_audit_fixed_stop_colored_cdf_chart.md](trace_audit_fixed_stop_colored_cdf_chart.md), blob `a4e4aa797077deb5af213fb6b61ab7c8eae6f2c9`: independent full-source audit, NO_GAP_FOUND in that scope.
+- [root_closing_interface_check.md](root_closing_interface_check.md): root's independent adjugate and PWF exponent checks; exact pressure-amplification and next signed-pairing obligation.

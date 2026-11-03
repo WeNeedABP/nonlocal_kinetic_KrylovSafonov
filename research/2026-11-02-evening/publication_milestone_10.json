@@ -1,0 +1,22 @@
+{
+  "milestone": 10,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "main",
+  "parent_commit": "f2095ba68b7c3a607c7e3b895e9cee5baa6e7969",
+  "commit": "5e1bbae253cdb929925e302aed0a937151c87208",
+  "tree": "12f67f7a2e92ae94d93f21a8280114bc300a2a4e",
+  "verified_at_utc": "2026-11-03 04:03:40 UTC",
+  "snapshot_files_verified": 285,
+  "changed_files": 33,
+  "unchanged_preceding_blobs_preserved": 4481,
+  "outside_snapshot_blobs_preserved": 4229,
+  "full_tree_entries": 4545,
+  "full_tree_truncated": false,
+  "exact_target_verbatim_verified": true,
+  "historical_summary_bytes_preserved": true,
+  "executor_interruption_utc": "2026-11-03 03:53:48 UTC",
+  "fixed_window_start_utc": "2026-11-02 20:09:12 UTC",
+  "fixed_deadline_utc": "2026-11-03 04:09:12 UTC",
+  "target_status": "UNRESOLVED",
+  "window_status": "ACTIVE"
+}

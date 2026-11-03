@@ -1,6 +1,6 @@
 # Research checkpoint — 2 November 2026 evening continuation
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new authorized eight-hour window ACTIVE.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; authorized eight-hour window ENDED.
 
 ## Execution and repository
 
@@ -81,9 +81,18 @@ Inherited proper-class Holder results and the scalar bounded-jump whole-graph en
 
 The inherited NTC theorem also resolves the EXACT target, with no extra row hypothesis, whenever s is sufficiently close to one for the fixed dimension and contrast. Its existential threshold is structural. Root recovered and reconstructed the NLB/VP normalization, viscosity/time bridge, and JSR/TVA/TRC approximation chain in root_near_local_and_approximation_recovery.md. This was omitted from the initial evening overview and is now restored. Good-order openness does not rule out degeneration at a lower endpoint.
 
-## Current mathematical state — tenth milestone being prepared, ACTIVE
+## Final mathematical state — window ended, target UNRESOLVED
 
-Last observed clock for this update: 2026-11-03 04:01:17 UTC, elapsed 7 hours 52 minutes 5 seconds from the fixed observed start. This is a live research checkpoint. The fixed deadline remains 2026-11-03 04:09:12 UTC; there is no execution boundary yet.
+OBSERVED_CLOSING_CHECK_UTC: 2026-11-03 04:09:14 UTC. The fixed eight-hour research deadline 2026-11-03 04:09:12 UTC has passed. Elapsed wall time at this observation: 8 hours 0 minutes 2 seconds. Active CPU time was not measured. Substantive research is closed for this authorized window; final commit/ref verification may finish just after this observed boundary. No unattended or background continuation is running.
+
+
+### Final fixed-stop colored-CDF refinement
+
+KRC (entropy_fixed_stop_colored_cdf_chart.md, blob adaf278289aef39f6246b198691d3dfbe3ca9c47) proves colored CDFs uniformly Lipschitz and the binary lift's base variation bounded in the SAME MC chart at fixed genuine K,R stops. Its common time observation uses each fixed original profile's actual temporal modulus. Trace's full independent audit is a4e4aa797077deb5af213fb6b61ab7c8eae6f2c9. Root independently checked both exact adjugates and the pressure limitation in root_closing_interface_check.md. Constants depend on K,R; no favorable signed work or positive parallel-subcurrent statement follows.
+
+Milestone 10 was COMMITTED AND PUSHED to main as 5e1bbae253cdb929925e302aed0a937151c87208, tree 12f67f7a2e92ae94d93f21a8280114bc300a2a4e, parent f2095ba68b7c3a607c7e3b895e9cee5baa6e7969. Independent verification at 04:03:40 UTC checked all 285 snapshot files, 33 changed files, 4481 unchanged preceding blobs and all 4229 outside-snapshot blobs. The full tree has 4545 entries and is not truncated; the literal target and all historical SUMMARY bytes were verified. Receipt: publication_milestone_10.json. This final closing snapshot adds KRC, its independent audit, root's final check and current summaries on that exact complete base tree. Its commit SHA and final ref verification are reported in the closing response; they cannot be embedded self-referentially in the same commit.
+
+The historical milestone paragraphs below describe their THEN-current pending work. They do not override this final status. All final worker rescue manifests were reconciled; the authoritative pushed snapshot retains the original source hashes or clearly labels new recovery/audit text. The current bottleneck is pressure-amplified/rescaled own-chart work and actual macroscopic spatial communication, not the already-paid fixed-physical-test work.
 
 ### Tenth milestone: exact receivers and whole PHYSICAL work
 
@@ -264,8 +273,8 @@ Milestone 8 was COMMITTED AND PUSHED as ec9bdfa90591bb76b38cf40018abf58179f59957
 
 Milestone 9 was COMMITTED AND PUSHED as f2095ba68b7c3a607c7e3b895e9cee5baa6e7969, tree 6682aa844d599c8ccc945d8479b7ed2de2946cd5, parent ec9bdfa90591bb76b38cf40018abf58179f59957. Verification at 2026-11-03 03:32:47 UTC checked all 256 snapshot files, 45 changed files, 4440 unchanged preceding blobs and all 4229 outside-snapshot blobs. The full tree had 4516 entries and was not truncated. Receipt: research/2026-11-02-evening/publication_milestone_9.json. The later connector-recovery snapshot is being published separately.
 
-Root owns README, checkpoint, SUMMARY, source index and publication. The earlier workers finished or stopped with the interrupted publication call; all their notes were preserved. Active workers are trace_geometry (geometry and independent audits), copy_current (spatial current/copy identities and nested source budgets), entropy_gate (source entropy, Minty and free-source geometry). New notes and frozen audit receipts are in research/2026-11-02-evening/. The source index records exact scopes and hashes. Every unmaterialized original repository blob is preserved through full-base-tree publication; no complete local checkout is assumed.
+Root owns README, checkpoint, SUMMARY, source index and publication. The earlier workers finished or stopped with the interrupted publication call; all their notes were preserved. The final active workers trace_geometry, copy_current and entropy_gate have finished their source notes and independent audits; their final results and recovered hashes are incorporated. No background continuation is claimed. New notes and frozen audit receipts are in research/2026-11-02-evening/. The source index records exact scopes and hashes. Every unmaterialized original repository blob is preserved through full-base-tree publication; no complete local checkout is assumed.
 
-NEXT_EXECUTABLE_ACTION: use the ACTUAL LMT/PCT source law to control born-tag pressure or critical-time entropy work, retaining the original marked future. HST now pays uniform whole-work compactness after smooth localization; test a normalized slab-time coordinate and the actual h-limit phase law without assuming that the whole velocity graph survives its unbounded weights. Integrate PCT fidelities over genuine slab starts to test whether the pointwise epsilon/h cost can be removed with all time faces retained. For the general route, EWR still needs a favorable mixed-current bound; the OU alternative needs a noncollapsing actual sharp profile with vanishing Euler/averaging defect. Do not revisit generic chart transition or dominated lifting without new actual-source structure: WCO/IMS exclude them. The target remains unresolved.
+NEXT_EXECUTABLE_ACTION: At fixed genuine fidelity/velocity stops K,R, use KRC5 in the SAME MC chart to expand div(c_I T_J)-c_I div T_J and isolate its exact signed intermediate receiver term. Seek a favorable bound from actual original-row receiving energy, with all source/death/threshold faces and true source POSTvalues. PWF controls fixed physical tests only. Account for forward-chart pressure amplification and the Q_i-to-original-P law interface before using EWR. Track constants when K,R are removed. An alternative is a structural positive lower overlap for SOT's original selected-slab time-position laws. See root_closing_interface_check.md. No generic positive-subcurrent or continuous-compensator shortcut is permitted by IMS/SPC.
 
-BOUNDARY_REASON: none; genuine execution continues within the fixed eight-hour window.
+BOUNDARY_REASON: fixed eight-hour research window expired with the exact target unresolved. The executor became unavailable at 03:53:48 UTC; genuine source reads, derivations, independent audits and GitHub preservation continued through the remaining window. Final publication verification is administrative closure, not a new research window.
