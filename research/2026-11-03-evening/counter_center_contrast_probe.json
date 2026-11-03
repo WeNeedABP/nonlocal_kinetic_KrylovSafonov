@@ -1,0 +1,153 @@
+{
+  "purpose": "Floating-point diagnostic for exact asymptotic TCA5; no certified quadrature or tail error bound is claimed",
+  "arithmetic": "IEEE-754 double",
+  "numpy_version": "2.3.5",
+  "positive_peak_intervals": 40,
+  "source": "counter_center_contrast_asymptotic.md",
+  "results": [
+    {
+      "sigma": 0.5,
+      "A_sigma": 1.4535576518017526,
+      "D_sigma": 1.6968387918938885,
+      "D_over_A": 1.1673694468125002,
+      "rows": [
+        {
+          "p": 0.03,
+          "P": 0.00815209996739724,
+          "N": 1.7456325776176407,
+          "quad_reported_absolute_error": 9.050649082850398e-17,
+          "P_over_A_p_3_2": 1.0793327449157737,
+          "N_over_D": 1.028755699101676,
+          "necessary_contrast": 214.13287184884427,
+          "contrast_rescaled": 1.1126670408385009
+        },
+        {
+          "p": 0.01,
+          "P": 0.0014903526919249558,
+          "N": 1.711757425373273,
+          "quad_reported_absolute_error": 1.6546238733871682e-17,
+          "P_over_A_p_3_2": 1.0253137810375763,
+          "N_over_D": 1.008792015806483,
+          "necessary_contrast": 1148.5586161235085,
+          "contrast_rescaled": 1.1485586161235086
+        },
+        {
+          "p": 0.003,
+          "P": 0.00024063088878144916,
+          "N": 1.7010950782823449,
+          "quad_reported_absolute_error": 2.671539531611802e-18,
+          "P_over_A_p_3_2": 1.0074818509739845,
+          "N_over_D": 1.0025083622609228,
+          "necessary_contrast": 7069.313033321126,
+          "contrast_rescaled": 1.161606664324575
+        },
+        {
+          "p": 0.001,
+          "P": 4.6079681942131417e-05,
+          "N": 1.6982221914400273,
+          "quad_reported_absolute_error": 5.115872385955837e-19,
+          "P_over_A_p_3_2": 1.002483448885868,
+          "N_over_D": 1.0008152804808257,
+          "necessary_contrast": 36854.03457369168,
+          "contrast_rescaled": 1.165426902194583
+        }
+      ]
+    },
+    {
+      "sigma": 1.0,
+      "A_sigma": 0.055753073573049775,
+      "D_sigma": 0.5824562520131803,
+      "D_over_A": 10.447069814904898,
+      "rows": [
+        {
+          "p": 0.03,
+          "P": 0.00031853701727451394,
+          "N": 0.5994538430439199,
+          "quad_reported_absolute_error": 3.5364713077358655e-18,
+          "P_over_A_p_3_2": 1.0995353911107022,
+          "N_over_D": 1.0291826055124136,
+          "necessary_contrast": 1881.8969555658048,
+          "contrast_rescaled": 9.77862342494749
+        },
+        {
+          "p": 0.01,
+          "P": 5.754276551024701e-05,
+          "N": 0.5879600196225178,
+          "quad_reported_absolute_error": 6.388530317008258e-19,
+          "P_over_A_p_3_2": 1.0321003277936294,
+          "N_over_D": 1.0094492377587405,
+          "necessary_contrast": 10217.792183064541,
+          "contrast_rescaled": 10.21779218306454
+        },
+        {
+          "p": 0.003,
+          "P": 9.248387797921752e-06,
+          "N": 0.584087608681042,
+          "quad_reported_absolute_error": 1.0267773073915079e-19,
+          "P_over_A_p_3_2": 1.0095209491186565,
+          "N_over_D": 1.0028008226578788,
+          "necessary_contrast": 63155.61386951086,
+          "contrast_rescaled": 10.377526304825167
+        },
+        {
+          "p": 0.001,
+          "P": 1.7686442402141895e-06,
+          "N": 0.5829976084261419,
+          "quad_reported_absolute_error": 1.9635895578564595e-20,
+          "P_over_A_p_3_2": 1.003163379376156,
+          "N_over_D": 1.0009294370368427,
+          "necessary_contrast": 329629.665011398,
+          "contrast_rescaled": 10.423805257943306
+        }
+      ]
+    },
+    {
+      "sigma": 1.5,
+      "A_sigma": 0.002397155779063526,
+      "D_sigma": 0.2817131047516933,
+      "D_over_A": 117.5197320141403,
+      "rows": [
+        {
+          "p": 0.03,
+          "P": 1.4309395801447372e-05,
+          "N": 0.28851790835240315,
+          "quad_reported_absolute_error": 1.588662068724142e-19,
+          "P_over_A_p_3_2": 1.1487966405940733,
+          "N_over_D": 1.0241550836149695,
+          "necessary_contrast": 20162.829539121423,
+          "contrast_rescaled": 104.76913555832662
+        },
+        {
+          "p": 0.01,
+          "P": 2.512062566674563e-06,
+          "N": 0.28392542553711364,
+          "quad_reported_absolute_error": 2.788949700821068e-20,
+          "P_over_A_p_3_2": 1.0479346351266026,
+          "N_over_D": 1.0078530985889715,
+          "necessary_contrast": 113024.82243225756,
+          "contrast_rescaled": 113.02482243225755
+        },
+        {
+          "p": 0.003,
+          "P": 3.9949084730636656e-07,
+          "N": 0.2823708992613233,
+          "quad_reported_absolute_error": 4.435239368065408e-21,
+          "P_over_A_p_3_2": 1.0142118816048156,
+          "N_over_D": 1.0023349801572412,
+          "necessary_contrast": 706826.9552738343,
+          "contrast_rescaled": 116.14352029685224
+        },
+        {
+          "p": 0.001,
+          "P": 7.616262895108e-08,
+          "N": 0.28193178707770844,
+          "quad_reported_absolute_error": 8.455750427747155e-22,
+          "P_over_A_p_3_2": 1.004721437693896,
+          "N_over_D": 1.0007762589752716,
+          "necessary_contrast": 3701707.6610997235,
+          "contrast_rescaled": 117.05827441169798
+        }
+      ]
+    }
+  ]
+}

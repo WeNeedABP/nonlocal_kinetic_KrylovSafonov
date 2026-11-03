@@ -1,0 +1,249 @@
+{
+  "statement": "Finite periodic control diagnostic for the exact PCR signed residual.\n\nQuestion: on two-anchor optimized SAME-field finite kinetic chains, how do\nthe signed defect, paired cancellation residual, actual profile bracket,\nand absolute physical defect compare, especially as anchor separation falls?\n\nThis is a finite-grid diagnostic, not a continuum theorem or counterexample.\nStreaming is a positive upwind generator and has artificial spatial jumps.\nVelocity is periodic and omits unresolved small and exterior stable marks.\n",
+  "model": {
+    "nx": 16,
+    "nv": 17,
+    "sigma": 1.0,
+    "contrast": 4.0,
+    "horizon": 0.5,
+    "lx": 4.0,
+    "lv": 8.0,
+    "dx": 0.25,
+    "dv": 0.47058823529411764,
+    "nt": 24,
+    "dt": 0.020833333333333332,
+    "qmax": 23.324113702200602,
+    "band_offsets": [
+      [
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8
+      ]
+    ],
+    "actual_separation": 0.5
+  },
+  "baseline_tv": 0.8246754398637257,
+  "optimized_tv": 0.835841268205657,
+  "objective_curve": [
+    0.8246754398637257,
+    0.8311493327663653,
+    0.8343017894184699,
+    0.835841268205657
+  ],
+  "accepted_steps": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "pcr": {
+    "actual_gap": 0.835841268205657,
+    "actual_error_sum": 0.16415873179434304,
+    "initial_profile_values": [
+      0.07899190008872374,
+      0.9148331682943807
+    ],
+    "reference_gap": 0.8245538288403624,
+    "reference_common_mass": 0.17532456013627434,
+    "signed_defect": 0.011287439365294747,
+    "paired_cancellation_upper": 0.01364652009195491,
+    "absolute_reference_charge": 0.012740653974260472,
+    "actual_velocity_charge": 0.07455954559864099,
+    "artificial_streaming_charge": 0.08696993495093255,
+    "euler_bracket_correction": 0.010863858257630808,
+    "discrete_bracket": 0.15066562229194275,
+    "endpoint_bracket": 0.15066562229194289,
+    "age_bands": {
+      "0": {
+        "remaining_age_upper": 0.5,
+        "signed_defect": 0.0062407838069808005,
+        "paired_upper": 0.007564993372675684,
+        "absolute_reference_charge": 0.006430641395219762,
+        "time_width": 0.25,
+        "bands": [
+          {
+            "signed": 0.0016078772822647849,
+            "upper": 0.002172302717636975,
+            "positive": 0.0007241009058789916,
+            "negative": 0.03902079624256911
+          },
+          {
+            "signed": 0.001777371190015155,
+            "upper": 0.0021163533907048084,
+            "positive": 0.0007054511302349363,
+            "negative": 0.037471193318426604
+          },
+          {
+            "signed": 0.002181558983749978,
+            "upper": 0.002506058178656345,
+            "positive": 0.0008353527262187817,
+            "negative": 0.02781452527821269
+          },
+          {
+            "signed": 0.0006739763509508825,
+            "upper": 0.0007702790856775569,
+            "positive": 0.00025675969522585227,
+            "negative": 0.0033970609514114222
+          }
+        ]
+      },
+      "1": {
+        "remaining_age_upper": 0.25,
+        "signed_defect": 0.003551879337042928,
+        "paired_upper": 0.004235018840735576,
+        "absolute_reference_charge": 0.0041173936274876725,
+        "time_width": 0.12499999999999999,
+        "bands": [
+          {
+            "signed": 0.001450882423691719,
+            "upper": 0.0017417495990136016,
+            "positive": 0.0005805831996712005,
+            "negative": 0.0067597715465378535
+          },
+          {
+            "signed": 0.0011049720418039076,
+            "upper": 0.0013457690547705253,
+            "positive": 0.0004485896849235084,
+            "negative": 0.008196445542653521
+          },
+          {
+            "signed": 0.0007579396260617147,
+            "upper": 0.0008743993161276516,
+            "positive": 0.0002914664387092172,
+            "negative": 0.007363023085276529
+          },
+          {
+            "signed": 0.00023808524548558566,
+            "upper": 0.000273100870823797,
+            "positive": 9.103362360793234e-05,
+            "negative": 0.001165753793895742
+          }
+        ]
+      },
+      "2": {
+        "remaining_age_upper": 0.125,
+        "signed_defect": 0.001145359825556633,
+        "paired_upper": 0.0014044047681512123,
+        "absolute_reference_charge": 0.0016297181530248543,
+        "time_width": 0.0625,
+        "bands": [
+          {
+            "signed": 0.0006643831417124814,
+            "upper": 0.0008272705207239044,
+            "positive": 0.0002757568402413014,
+            "negative": 0.0018722869287982817
+          },
+          {
+            "signed": 0.00045445539195877483,
+            "upper": 0.0005376614957920273,
+            "positive": 0.00017922049859734243,
+            "negative": 0.0021711640355235075
+          },
+          {
+            "signed": 2.279391140751623e-05,
+            "upper": 3.4060941922849616e-05,
+            "positive": 1.1353647307616538e-05,
+            "negative": 0.002841202433074546
+          },
+          {
+            "signed": 3.7273804778603905e-06,
+            "upper": 5.411809712431128e-06,
+            "positive": 1.803936570810376e-06,
+            "negative": 0.00039378536509014915
+          }
+        ]
+      },
+      "3": {
+        "remaining_age_upper": 0.0625,
+        "signed_defect": 0.00034941639571438174,
+        "paired_upper": 0.0004364411133404786,
+        "absolute_reference_charge": 0.0005629007985281818,
+        "time_width": 0.041666666666666664,
+        "bands": [
+          {
+            "signed": 0.00021311097200042933,
+            "upper": 0.00026005030007401095,
+            "positive": 8.668343335800365e-05,
+            "negative": 0.0010721287253850989
+          },
+          {
+            "signed": 0.00013586703134849017,
+            "upper": 0.000173615779669195,
+            "positive": 5.7871926556398327e-05,
+            "negative": 0.0012101659604203544
+          },
+          {
+            "signed": 3.304044482822636e-08,
+            "upper": 2.0400982353727443e-06,
+            "positive": 6.80032745124248e-07,
+            "negative": 0.002709500413805969
+          },
+          {
+            "signed": 4.0535192063401495e-07,
+            "upper": 7.349353618998618e-07,
+            "positive": 2.449784539666206e-07,
+            "negative": 0.00022799430509549046
+          }
+        ]
+      },
+      "4": {
+        "remaining_age_upper": 0.03125,
+        "signed_defect": 0.0,
+        "paired_upper": 5.661997051960119e-06,
+        "absolute_reference_charge": 0.0,
+        "time_width": 0.020833333333333332,
+        "bands": [
+          {
+            "signed": 0.0,
+            "upper": 4.159834568787026e-06,
+            "positive": 1.3866115229290087e-06,
+            "negative": 0.0005628080493140777
+          },
+          {
+            "signed": 0.0,
+            "upper": 1.5021624831730926e-06,
+            "positive": 5.007208277243642e-07,
+            "negative": 0.0006633575532777607
+          },
+          {
+            "signed": 0.0,
+            "upper": 0.0,
+            "positive": 0.0,
+            "negative": 0.0018985511148531605
+          },
+          {
+            "signed": 0.0,
+            "upper": 0.0,
+            "positive": 0.0,
+            "negative": 0.0001455648540924638
+          }
+        ]
+      }
+    },
+    "checks": {
+      "dual_signed_identity_error": 2.203098814490545e-16,
+      "paired_bound_margin": 0.002359080726660162,
+      "bracket_identity_error": 1.3877787807814457e-16,
+      "pgc_margin": 0.00012161102336344376,
+      "reference_mass0": 1.0000000000000002,
+      "reference_mass1": 1.0000000000000002,
+      "reference_min_probability": 0.0,
+      "backward_min": 0.0,
+      "backward_max": 1.0,
+      "backward_initial_gap_error": 0.0
+    }
+  },
+  "elapsed_seconds": 0.07970458599447738,
+  "code_sha256": "12585a39e0d920dd648682fa5aba1b4f5cc0b4dc69dae8a92d866d56ef885384",
+  "inherited_code_sha256": "6b43ec4fa18465b63428c14a1f998debe9ce9560337fe498ae9e4390a038b9b4"
+}

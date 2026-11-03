@@ -1,3 +1,19 @@
+# Continuation milestone — 3 November 2026 evening
+
+The exact unrestricted target remains **UNRESOLVED**. This is an in-window research milestone under the new fixed eight-hour authorization, 2026-11-03 18:33:10 UTC to 2026-11-04 02:33:10 UTC. Complete new sources, frozen versions and independent audit receipts are indexed in [research/2026-11-03-evening/SOURCE_INDEX.md](research/2026-11-03-evening/SOURCE_INDEX.md). The authoritative target remains `launch_message.txt`, copied verbatim in `checkpoint.md`.
+
+**HCP:** actual bounded smooth classical kinetic-radius power families, Borel increment-even full rows and uniformly bounded actual forcing exclude alpha>p/(1+sigma) at sufficiently high fixed contrast Lambda>=C(1+lambda)p^(-(sigma+3)/2). Exact receiving annuli pay both full curvature signs and an explicit convex Pucci interpolation matches transport. The independent root audit found no gap. Each p uses one fixed tuple, but the required contrast grows as p tends to zero. This constrains a possible structural exponent, not the existence of some positive exponent at a fixed tuple. FSO and MPL rule out the tested slowly varying positive-core radial profiles and long-lived moving peaks; SMD proves endpoint spatial damping for one genuinely sheared cosine phase.
+
+**MAD/PCR:** the original generator-defect mark/age ledger now retains the additive receiving shift (h w,w), and a causal common deterministic additive reference has been constructed and audited. Its smaller-Jordan-mass upper bound does not by itself close the proof. AWO and BCMO show positive absolute or balanced reference-curvature work with vanishing original bracket, while all true signed defects cancel. Their small-amplitude one-color data do not refute a criterion that uses normalized opposite anchors.
+
+**PFRR/PFO:** every supplied classical profile admits an exact jointly measurable finite-cutoff response-preserving row after one structural interval enlargement; Lf, L(f squared), jump energy, f and h stay unchanged pointwise. The output is Borel for Borel input. This does not give a uniform path budget: a smooth profile forces infinite prescribed-reference action along an actual positive-probability crossing event, including a constructive midpoint realization. These statements have written independent audits and retain their exact reference and interval scopes.
+
+**Computation:** two same-field finite periodic chain searches at sigma1, contrast16, horizon1 and separation0.25 produce terminal total variation 0.593881222 on 32x33 and 0.610690111 on 64x65. Exact dual and bracket identities hold within 7e-16 after keeping artificial upwind spatial-jump energy and the Euler correction. Errors are not near zero; no continuum conclusion follows. Code, outputs and a scope note are saved.
+
+**Next:** exploit normalized nearly binary data through plateau clipping, pay direct clipped generator and genuine exits by the original bracket, and estimate the remaining signed additive-continuation error. Do not substitute the clipped original for its additive continuation. A sharper HCP contrast analysis is active. The inherited information-copy heat and whole-Borel-graph occupation obligations remain unresolved.
+
+---
+
 # 3 November 2026 — closing mathematical audit
 
 The exact unrestricted target remains UNRESOLVED. Final timing and publication state are in checkpoint.md. The fixed authorized window is 07:40:46–15:40:46 UTC.

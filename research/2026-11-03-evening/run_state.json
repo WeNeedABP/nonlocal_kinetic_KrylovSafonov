@@ -1,0 +1,11 @@
+{
+  "observed_start_utc": "2026-11-03T18:33:10Z",
+  "fixed_deadline_utc": "2026-11-04T02:33:10Z",
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "main",
+  "initial_head": "b09fc4bba03e55b593d9a2cdaaa3de73d434980b",
+  "initial_tree": "174ee77e2fbf4a7a0bc06fc6413ad1c6e24ef44e",
+  "tree_entries": 4848,
+  "materialization": "selective; no complete Git checkout",
+  "publication_method": "GitHub Git data API with base_tree and non-force expected_sha ref update"
+}
