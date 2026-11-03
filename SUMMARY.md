@@ -1,3 +1,19 @@
+# Second continuation milestone — sharper contrast and signed reductions
+
+The exact unrestricted target remains **UNRESOLVED**. The same fixed window, 2026-11-03 18:33:10 UTC to 2026-11-04 02:33:10 UTC, is active. The first audited milestone is pushed as a6aadbaf7a1d906dc37ec947117529f0f482a424. Current exact proof versions and receipts are indexed in [research/2026-11-03-evening/SOURCE_INDEX.md](research/2026-11-03-evening/SOURCE_INDEX.md).
+
+**FPL:** flat logarithmic plateaus give complete smooth classical counterfamilies with uniform data and an explicit finite-annulus coefficient correction whenever Lambda/lambda>=1+C/p. They exclude alpha>p/(1+sigma), so any successful general exponent is at most O(lambda/Lambda) at high contrast. A matching c/p necessary contrast holds within that family. UPD/CED extend the fixed-contrast degree floor to every bounded-period shape and then to nonperiodic shapes with comparable opposite full extrema, with no derivative-size premise. LSB excludes unbounded fixed-shape log-period stretching. MPC proves full Euclidean positive Hölder regularity for one fixed compact moving packet even through arbitrarily late scale collapse; its shape-dependent constants remain explicit. All have separate written audits. None refutes some positive exponent at a fixed structural tuple.
+
+**PSC/HIE:** the actual continuous sharp terminal payoff has a valid original-law Dynkin limit and a signed terminal tail C delta^(alpha/sigma). The exact MRP clipped color supplies stronger L1/BV data than generic bracket fidelity. Huber stopping pays internal receiving energy by epsilon times that budget and retains the true jump-exit overshoot. For sigma<1, epsilon=rho=alpha^[2/(3-sigma)] pays coarse original-color, fine additive-test and exit terms at rate alpha^[(1-sigma)/(3-sigma)]. One precise signed coarse continuation difference, HIE11, remains. This improves the earlier generic sqrt(J alpha) accounting; it does not estimate the remaining difference.
+
+**VCS/OID/PEV:** visible-capacity feasibility, or a small positive debt under the constructed new law, gives own-law energy and finite-discrepancy-rate coupling to additive references. That gate is still conditional. OID gives an optimized-reference positive-debt obstruction at sigma<1, but lacks the complete sharp-alpha/opposite-anchor premises. PEV proves these premises matter in the invariant uniform-phase class: positive entropy plus the sharp modulus and Haar mass O(alpha) force absolute work O(sqrt(alpha)log(e/alpha)). The primary stable-kernel time-score fact was freshly checked by root. Transfer from actual original-law fidelity to that invariant mean remains missing.
+
+**Numerical follow-up:** on 64 x 65 the optimized terminal TV decreases from 0.758376210 to 0.383069868 as anchor separation decreases from 0.5 to 0.0625. Position refinement to 128 x 65 at 0.0625 yields 0.420371248. Exact discrete checks remain below 2e-15; no continuum exponent, upper optimum or small-error failure family follows. All runs are complete and saved.
+
+**Next executable actions:** control HIE11 or VCS's exact own-law debt using the normalized same-profile data; finish and audit the separate one-sided radial renewal argument. The inherited positive copy heat and arbitrary-Borel-graph occupation gates remain open.
+
+---
+
 # Continuation milestone — 3 November 2026 evening
 
 The exact unrestricted target remains **UNRESOLVED**. This is an in-window research milestone under the new fixed eight-hour authorization, 2026-11-03 18:33:10 UTC to 2026-11-04 02:33:10 UTC. Complete new sources, frozen versions and independent audit receipts are indexed in [research/2026-11-03-evening/SOURCE_INDEX.md](research/2026-11-03-evening/SOURCE_INDEX.md). The authoritative target remains `launch_message.txt`, copied verbatim in `checkpoint.md`.

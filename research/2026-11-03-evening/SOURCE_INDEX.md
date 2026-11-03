@@ -2,6 +2,30 @@
 
 Fixed window: 2026-11-03 18:33:10 UTC to 2026-11-04 02:33:10 UTC. This index is an in-window milestone. Exact target: ../../launch_message.txt, retained verbatim in ../../checkpoint.md. The unrestricted target remains unresolved.
 
+## Second milestone: new audited results
+
+The following versions govern the later progress. FPL improves HCP quantitatively. HIE supersedes interpreting PSC6's generic coarse bound as unavoidable. CED extends UPD and removes periodicity. None is a complete unrestricted resolution.
+
+| ID | Exact source and blob | Independent receipt | Scope |
+|---|---|---|---|
+| FPL | [counter_flat_plateau_linear_contrast.md](counter_flat_plateau_linear_contrast.md)<br>`f7960b656a81386e324a4a707bef027b60a2f259` | [comm_audit_flat_plateau_linear_contrast.md](comm_audit_flat_plateau_linear_contrast.md)<br>`6abc6e4b9d7636101760f1b56358baa5b7f7e415` | Actual exponent restriction O(lambda/Lambda), complete fixed-power families; fixed-tuple target unresolved. |
+| UPD | [root_uniform_periodic_shape_degree_floor.md](root_uniform_periodic_shape_degree_floor.md)<br>`d95f58a5f56bb4957548c0ca8de47575e15177dc` | [counter_audit_uniform_periodic_shape_floor.md](counter_audit_uniform_periodic_shape_floor.md)<br>`cab8e47c7391b162502489b3dbf5a9278e6ed185` | Degree floor for every bounded-period radial log shape, without derivative bounds. |
+| CED | [root_comparable_extrema_degree_floor.md](root_comparable_extrema_degree_floor.md)<br>`d89e3acd3a292aa84b40ddaf5a5b857d6bfa5d69` | [counter_audit_comparable_extrema_floor.md](counter_audit_comparable_extrema_floor.md)<br>`6a851feb0c90e97bc39a7d86feb2a71771220ebb` | Nonperiodic comparable opposite extrema; explicit small-r wording companion. |
+| LSB | [counter_long_log_sign_block_obstruction.md](counter_long_log_sign_block_obstruction.md)<br>`b9ece5b1289a4c6cbae4a08bc30f7f91f7cb55e7` | [root_audit_long_log_sign_block.md](root_audit_long_log_sign_block.md)<br>`0ce062f8c324e60b2edf095077446e2157b749d0` | Finite-source long-sign-block estimate and fixed-shape period-stretch obstruction. |
+| MPC | [counter_moving_packet_scale_collapse.md](counter_moving_packet_scale_collapse.md)<br>`cf69199395ffc7d0daf3e386fec31f8149ac1a2d` | [root_audit_moving_packet_scale_collapse.md](root_audit_moving_packet_scale_collapse.md)<br>`c0a3087e7d639f12a73474a2e951886d0a6ad350` | Full Euclidean positive exponent for one fixed compact moving packet, including late collapse; shape-dependent constants. |
+| TCA | [counter_center_contrast_asymptotic.md](counter_center_contrast_asymptotic.md)<br>`237e05063e6e993137ac79c0603ad6ab432322ac` | [comm_audit_nonzero_velocity_contrast.md](comm_audit_nonzero_velocity_contrast.md)<br>`6f8d0446ed99028ae0468525550ccb25176e1349` | Exact center contrast asymptotic for the sine family; quantitatively superseded by FPL. |
+| NVC | [counter_nonzero_velocity_sharp_contrast.md](counter_nonzero_velocity_sharp_contrast.md)<br>`63ac086a834e9ef6bb96c4631e2b3508a1860c76` | [comm_audit_nonzero_velocity_contrast.md](comm_audit_nonzero_velocity_contrast.md)<br>`6f8d0446ed99028ae0468525550ccb25176e1349` | Sharp one-dimensional sine-family contrast order up to constants; FPL is a stronger different shape. |
+| PSC | [defect_plateau_stopped_signed_criterion.md](defect_plateau_stopped_signed_criterion.md)<br>`3b63886f1a8a8c7c66ea6faf4d9c2e27228b55bb` | [comm_audit_plateau_stopped_signed_criterion.md](comm_audit_plateau_stopped_signed_criterion.md)<br>`e21ba8dbb0a097ba57edfb10bedfe02442286ad8` | Continuous sharp terminal admissibility, true plateau exits, signed terminal tail; also root_audit_plateau_stopped_signed_criterion.md. |
+| HIE | [defect_huber_internal_energy_and_subcritical_residual.md](defect_huber_internal_energy_and_subcritical_residual.md)<br>`6f02ad745a80af6b61b2c5ac34e8424f0873ec66` | [comm_audit_huber_internal_energy.md](comm_audit_huber_internal_energy.md)<br>`6604c53f2c58e547283d65114372b2e784dfa7af` | Exact MRP clipped L1/BV input; Huber internal energy and sigma<1 diagonal; coarse continuation error remains. |
+| FVA | [comm_flattened_observable_visible_action.md](comm_flattened_observable_visible_action.md)<br>`21d61880fb9ae35e27a16ba2e100ad6730fd59d2` | [defect_audit_visible_capacity_bridge.md](defect_audit_visible_capacity_bridge.md)<br>`30a76e41b0b9c69c8f331583335f50cd2b9c57c0` | Visible observable response reduction and exact occupation-transfer limitation. |
+| VCS | [comm_visible_capacity_supermartingale_bridge.md](comm_visible_capacity_supermartingale_bridge.md)<br>`1a1b19cd7715591743b183856f9b15fc5a70b3d2` | [defect_audit_visible_capacity_bridge.md](defect_audit_visible_capacity_bridge.md)<br>`30a76e41b0b9c69c8f331583335f50cd2b9c57c0` | Own-law energy and discrepancy-rate coupling conditional on explicit visible capacity or small debt. |
+| OID | [comm_optimized_reference_positive_drift_obstruction.md](comm_optimized_reference_positive_drift_obstruction.md)<br>`4366f9991eb387e06a4ecb99a30abff2e5238423` | [defect_audit_optimized_positive_drift_obstruction.md](defect_audit_optimized_positive_drift_obstruction.md)<br>`f7b5e8d7be188b94bd6a938e68b267f34ac87b5e` | Optimized positive-debt obstruction at sigma<1; lacks linked sharp-alpha/opposite-anchor premises. |
+| PEV | [defect_positive_entropy_semigroup_variation.md](defect_positive_entropy_semigroup_variation.md)<br>`5d3b6ff2d124a12d828d7a7adf6d972254e104aa` | [root_audit_positive_entropy_variation.md](root_audit_positive_entropy_variation.md)<br>`484c70b28797d42535b4ca6569b8a711a4ee59ca` | Positive entropy pays invariant-semigroup absolute work; full sharp normalization defeats the uniform-phase AWO calibration. |
+
+[comm_visible_capacity_plateau_structure.md](comm_visible_capacity_plateau_structure.md) records the literal visible-curvature sign simplification and the optimized single-cosine calibration; VCS remains frozen at its separately audited version. [defect_audit_finite_action_path_obstruction.md](defect_audit_finite_action_path_obstruction.md) supplies a second independent PFRR/PFO reconstruction. [root_paired_reference_control_results.md](root_paired_reference_control_results.md) now includes the completed shrinking-separation and spatial-refinement runs, retaining all discrete/continuum limits.
+
+The one-sided radial renewal argument and any new signed transfer for HIE are still active work, not established here.
+
 ## Audited mathematical results
 
 All paths below are relative to this directory. A review receipt is an independent written reconstruction, not formal verification. Frozen Git blob identifiers identify exact proof bytes.
@@ -23,7 +47,7 @@ All paths below are relative to this directory. A review receipt is an independe
 
 [root_paired_reference_control_results.md](root_paired_reference_control_results.md) describes the finite-chain PCR experiment, exact algebra checks, limitations, runnable code and full JSON outputs. These are diagnostics, not a continuum theorem.
 
-[counter_center_contrast_asymptotic.md](counter_center_contrast_asymptotic.md), blob `237e05063e6e993137ac79c0603ad6ab432322ac`, is a newly written center contrast asymptotic awaiting independent audit; its diagnostic Python and JSON are retained. A stronger nonzero-velocity contrast analysis and original-law plateau-clipping identity are active work, not yet certified results.
+The center and nonzero-velocity sine contrast analyses are now independently audited and indexed above. Their diagnostic Python/JSON are retained. FPL supersedes their contrast rate using a different shape. PSC/HIE are now independently audited; their exact continuation-error obligation is still open.
 
 ## Recovery and inherited sources
 
@@ -31,4 +55,4 @@ All paths below are relative to this directory. A review receipt is an independe
 
 ## Current next action
 
-Control the signed continuation error for normalized opposite-anchor profiles after plateau clipping and genuine stopping. Preserve actual-law budgets and all source/exit faces. Absolute action and smaller-sign curvature mass alone are insufficient. In parallel sharpen the contrast cost of the complete HCP template; varying contrast is not a refutation of the fixed-tuple target.
+Control HIE11's signed coarse continuation error using the full normalized original-law data, or pay VCS's own-law drift debt. Preserve every source/exit face. PEV shows the normalization excludes some auxiliary obstructions but supplies no occupation transfer. In parallel complete and audit the proposed one-sided radial renewal theorem; it remains a proper-class investigation.

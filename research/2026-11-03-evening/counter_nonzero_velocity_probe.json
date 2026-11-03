@@ -1,0 +1,4480 @@
+{
+  "scope": "Floating-point diagnostic of NVC8, no certified error bound",
+  "source": "counter_nonzero_velocity_sharp_contrast.md",
+  "arithmetic": "IEEE-754 double",
+  "even_binomial_terms": 8,
+  "logarithmic_peaks_examined": 20,
+  "compact_mark_range_not_certified": "The analytic proof, not this script, excludes all earlier compact positive marks.",
+  "results": [
+    {
+      "sigma": 0.5,
+      "a_sigma": 1.75,
+      "rows": [
+        {
+          "p": 0.001,
+          "P_estimate": 9.212431509715278e-05,
+          "P_over_b_power": 0.5565890026826201,
+          "first_positive_peak": 1,
+          "first_peak_mark_radius": 535.4916555247646,
+          "predicted_transition_radius": 12.031825601340968,
+          "peaks": [
+            {
+              "index": 1,
+              "log_center": 6.283185307179586,
+              "peak_offset": 5.227788197694044e-06,
+              "log_width": 0.22393224835555825,
+              "positive_height": 0.012602416235050946,
+              "mass": 8.131066905706952e-05,
+              "quad_reported_error": 9.027297693483486e-19
+            },
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": -2.0020308264982368e-11,
+              "log_width": 0.31640238365869144,
+              "positive_height": 0.02529130579170083,
+              "mass": 9.964564984243392e-06,
+              "quad_reported_error": 1.1062889475880623e-19
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": 5.711837899833013e-10,
+              "log_width": 0.38710618855746987,
+              "positive_height": 0.03805664158508856,
+              "mass": 7.928237857430915e-07,
+              "quad_reported_error": 8.802112214024621e-21
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -3.7990317399733976e-11,
+              "log_width": 0.4465232073971513,
+              "positive_height": 0.050902436842581,
+              "mass": 5.286486103342023e-08,
+              "quad_reported_error": 5.869178591291239e-22
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": 4.036653103888291e-09,
+              "log_width": 0.49870464348538723,
+              "positive_height": 0.06382919870983142,
+              "mass": 3.199744624627694e-09,
+              "quad_reported_error": 3.552430155182244e-23
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -4.1465979885129494e-10,
+              "log_width": 0.5457304963181882,
+              "positive_height": 0.07683743751662205,
+              "mass": 1.8216766012375705e-10,
+              "quad_reported_error": 2.0224673061148504e-24
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 2.402633460298038e-09,
+              "log_width": 0.5888377267892722,
+              "positive_height": 0.08992766680932629,
+              "mass": 9.942061620396226e-12,
+              "quad_reported_error": 1.1037905723205982e-25
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": 6.76468744641276e-10,
+              "log_width": 0.6288331560594607,
+              "positive_height": 0.10310040337118284,
+              "mass": 5.26078138300984e-13,
+              "quad_reported_error": 5.8406406189368986e-27
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 2.346465632959748e-09,
+              "log_width": 0.6662778096067279,
+              "positive_height": 0.11635616724269753,
+              "mass": 2.7187283986637377e-14,
+              "quad_reported_error": 3.018394865898763e-28
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -1.619119610516973e-09,
+              "log_width": 0.7015806080139617,
+              "positive_height": 0.12969548174217382,
+              "mass": 1.379080922958067e-15,
+              "quad_reported_error": 1.5310873934893578e-29
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -1.5920899086844987e-09,
+              "log_width": 0.7350505871756452,
+              "positive_height": 0.14311887348637253,
+              "mass": 6.89076406253112e-17,
+              "quad_reported_error": 7.6502849194816325e-31
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": 2.3069206979863676e-10,
+              "log_width": 0.766928097377193,
+              "positive_height": 0.15662687241130208,
+              "mass": 3.400476181776204e-18,
+              "quad_reported_error": 3.7752869516973806e-32
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 2.8913006420453117e-09,
+              "log_width": 0.7974044841535779,
+              "positive_height": 0.1702200117931394,
+              "mass": 1.6606317267269627e-19,
+              "quad_reported_error": 1.8436715784353047e-33
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": -1.8376174309354216e-10,
+              "log_width": 0.8266350586584247,
+              "positive_height": 0.18389882826928297,
+              "mass": 8.037883606028537e-21,
+              "quad_reported_error": 8.923843448669961e-35
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -7.726814336043779e-11,
+              "log_width": 0.8547479593377376,
+              "positive_height": 0.19766386185953863,
+              "mass": 3.860813577989552e-22,
+              "quad_reported_error": 4.286364128069434e-36
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 1.920322044394965e-09,
+              "log_width": 0.8818503922841929,
+              "positive_height": 0.21151565598743857,
+              "mass": 1.842108184456045e-23,
+              "quad_reported_error": 2.0451509202335462e-37
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -4.1500594249993555e-10,
+              "log_width": 0.908033140234129,
+              "positive_height": 0.22545475750169505,
+              "mass": 8.737811874370454e-25,
+              "quad_reported_error": 9.700919927769174e-39
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 2.8825370557853754e-09,
+              "log_width": 0.933373893645506,
+              "positive_height": 0.23948171669778892,
+              "mass": 4.123188166192738e-26,
+              "quad_reported_error": 4.5776584369691544e-40
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 1.2999260325100086e-09,
+              "log_width": 0.9579397595926127,
+              "positive_height": 0.253597087339695,
+              "mass": 1.9366486208846995e-27,
+              "quad_reported_error": 2.1501118895147493e-41
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": 6.4516452564196005e-09,
+              "log_width": 0.9817891837898378,
+              "positive_height": 0.26780142668174334,
+              "mass": 9.058627528362776e-29,
+              "quad_reported_error": 1.0057096853491627e-42
+            }
+          ]
+        },
+        {
+          "p": 0.0001,
+          "P_estimate": 2.897119252664509e-06,
+          "P_over_b_power": 0.5949547444853995,
+          "first_positive_peak": 1,
+          "first_peak_mark_radius": 535.4916555247646,
+          "predicted_transition_radius": 32.95051144911304,
+          "peaks": [
+            {
+              "index": 1,
+              "log_center": 6.283185307179586,
+              "peak_offset": 5.230912592521406e-06,
+              "log_width": 0.07079182237333553,
+              "positive_height": 0.001253542405036318,
+              "mass": 2.5565713166946186e-06,
+              "quad_reported_error": 2.8383643398906184e-20
+            },
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.9658498340935095e-10,
+              "log_width": 0.10024413207952433,
+              "positive_height": 0.002514853896499985,
+              "mass": 3.1386063707244706e-07,
+              "quad_reported_error": 3.484553058013507e-21
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -7.989754321029923e-11,
+              "log_width": 0.12276062947066096,
+              "positive_height": 0.003773466456529106,
+              "mass": 2.49225756769085e-08,
+              "quad_reported_error": 2.7669617349466713e-22
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": 2.3874424595691534e-10,
+              "log_width": 0.14173691933647256,
+              "positive_height": 0.005032870062460472,
+              "mass": 1.6585181047088377e-09,
+              "quad_reported_error": 1.841324986605428e-23
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -4.3905076678606244e-10,
+              "log_width": 0.15845009643373453,
+              "positive_height": 0.006293065223663438,
+              "mass": 1.0018539927893087e-10,
+              "quad_reported_error": 1.112281370107336e-24
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -2.0282068285438446e-10,
+              "log_width": 0.17355520432482296,
+              "positive_height": 0.0075540524376431694,
+              "mass": 5.69240128832732e-12,
+              "quad_reported_error": 6.319834975706896e-26
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": -8.977578928388738e-12,
+              "log_width": 0.1874414108402997,
+              "positive_height": 0.008815832202217481,
+              "mass": 3.1005226426045054e-13,
+              "quad_reported_error": 3.4422716261911575e-27
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": -3.3613264638484655e-10,
+              "log_width": 0.2003623074292194,
+              "positive_height": 0.010078405015517074,
+              "mass": 1.637351986419704e-14,
+              "quad_reported_error": 1.8178258747388917e-28
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": -9.1961657392523e-11,
+              "log_width": 0.2124940580340823,
+              "positive_height": 0.011341771375985736,
+              "mass": 8.444813575704299e-16,
+              "quad_reported_error": 9.37562647041401e-30
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": 5.825152745024535e-10,
+              "log_width": 0.22396494014035045,
+              "positive_height": 0.012605931782380522,
+              "mass": 4.2750927688077133e-17,
+              "quad_reported_error": 4.746306424338834e-31
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": 9.54934937235376e-10,
+              "log_width": 0.23487180312942746,
+              "positive_height": 0.013870886733771981,
+              "mass": 2.131836140869592e-18,
+              "quad_reported_error": 2.3668135683214596e-32
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": 4.462484108444999e-10,
+              "log_width": 0.24528989728390765,
+              "positive_height": 0.01513663672954433,
+              "mass": 1.0499193021686632e-19,
+              "quad_reported_error": 1.1656445832660269e-33
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 9.908738253254899e-10,
+              "log_width": 0.255279071518159,
+              "positive_height": 0.016403182269395647,
+              "mass": 5.117034515625252e-21,
+              "quad_reported_error": 5.68104953704879e-35
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": 4.475800255562344e-10,
+              "log_width": 0.26488785621936406,
+              "positive_height": 0.017670523853338088,
+              "mass": 2.471807508674862e-22,
+              "quad_reported_error": 2.7442576085721784e-36
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": 5.331684335389338e-10,
+              "log_width": 0.2741562516010655,
+              "positive_height": 0.018938661981698073,
+              "mass": 1.1848919984424771e-23,
+              "quad_reported_error": 1.3154943783649532e-37
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 4.2975833766736827e-10,
+              "log_width": 0.28311769044706614,
+              "positive_height": 0.020207597155116486,
+              "mass": 5.642104755469212e-25,
+              "quad_reported_error": 6.263994606869008e-39
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": 3.0293208690647434e-10,
+              "log_width": 0.29180045572192714,
+              "positive_height": 0.02147732987454887,
+              "mass": 2.6708767980763216e-26,
+              "quad_reported_error": 2.9652689171614476e-40
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 8.8661726465194e-11,
+              "log_width": 0.300228727421282,
+              "positive_height": 0.022747860641265622,
+              "mass": 1.2577911705251683e-27,
+              "quad_reported_error": 1.3964287176872682e-41
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 3.2960157959209324e-10,
+              "log_width": 0.30842337071520687,
+              "positive_height": 0.024019189956852205,
+              "mass": 5.89589180233373e-29,
+              "quad_reported_error": 6.5457548296496205e-43
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -4.2822320031251726e-11,
+              "log_width": 0.3164025394863719,
+              "positive_height": 0.025291318323209338,
+              "mass": 2.7522217674861984e-30,
+              "quad_reported_error": 3.0555799751377213e-44
+            }
+          ]
+        },
+        {
+          "p": 1e-05,
+          "P_estimate": 8.857695078115115e-08,
+          "P_over_b_power": 0.6922225821184587,
+          "first_positive_peak": 1,
+          "first_peak_mark_radius": 535.4916555247646,
+          "predicted_transition_radius": 93.19812035693121,
+          "peaks": [
+            {
+              "index": 1,
+              "log_center": 6.283185307179586,
+              "peak_offset": 5.230880762806495e-06,
+              "log_width": 0.022106305512930913,
+              "positive_height": 0.0001221801098118707,
+              "mass": 7.78123214549657e-08,
+              "quad_reported_error": 8.638903087883699e-22
+            },
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 2.4642647655062775e-11,
+              "log_width": 0.03170595355371601,
+              "positive_height": 0.00025134319214006103,
+              "mass": 9.921215621574607e-09,
+              "quad_reported_error": 1.101476201534291e-22
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -9.700150944718557e-11,
+              "log_width": 0.03883129830112843,
+              "positive_height": 0.00037702665122028254,
+              "mass": 7.876531344462253e-10,
+              "quad_reported_error": 8.744706452803733e-24
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -5.648655372396402e-11,
+              "log_width": 0.04483805150196228,
+              "positive_height": 0.0005027179953094685,
+              "mass": 5.2405432273657574e-11,
+              "quad_reported_error": 5.81817175256489e-25
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -3.6227431772092317e-10,
+              "log_width": 0.050129940596363345,
+              "positive_height": 0.000628417237066786,
+              "mass": 3.165005903550141e-12,
+              "quad_reported_error": 3.513862427195914e-26
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": 1.2773212297473552e-10,
+              "log_width": 0.05491402346747542,
+              "positive_height": 0.0007541243769885186,
+              "mass": 1.7979582001798486e-13,
+              "quad_reported_error": 1.9961345911532744e-27
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 1.6151845411121392e-10,
+              "log_width": 0.059313303318880475,
+              "positive_height": 0.000879839415570938,
+              "mass": 9.79113351263976e-15,
+              "quad_reported_error": 1.087034186291165e-28
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": 2.1135895881789144e-11,
+              "log_width": 0.063407924397168,
+              "positive_height": 0.0010055623533103473,
+              "mass": 5.16956607497229e-16,
+              "quad_reported_error": 5.7393712837553344e-30
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 2.5265639553627035e-12,
+              "log_width": 0.06725355567696083,
+              "positive_height": 0.0011312931907030807,
+              "mass": 2.6657294620933758e-17,
+              "quad_reported_error": 2.9595542262376993e-31
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -7.758710365821845e-11,
+              "log_width": 0.0708907298286459,
+              "positive_height": 0.0012570319282455035,
+              "mass": 1.349228497274144e-18,
+              "quad_reported_error": 1.497944543154155e-32
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -1.576173943055789e-10,
+              "log_width": 0.07435004606735779,
+              "positive_height": 0.0013827785664340126,
+              "mass": 6.726787847414897e-20,
+              "quad_reported_error": 7.4682347499687136e-34
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -3.257340223470186e-10,
+              "log_width": 0.07765527719004722,
+              "positive_height": 0.0015085331057650357,
+              "mass": 3.3122550438067402e-21,
+              "quad_reported_error": 3.6773418130650495e-35
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 1.1753332194353213e-10,
+              "log_width": 0.08082532865323819,
+              "positive_height": 0.0016342955467350323,
+              "mass": 1.613987353363561e-22,
+              "quad_reported_error": 1.7918859211580442e-36
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": 4.910843133594338e-11,
+              "log_width": 0.0838755290896482,
+              "positive_height": 0.0017600658898404915,
+              "mass": 7.794896454462604e-24,
+              "quad_reported_error": 8.65407351831338e-38
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": 2.5467085777308867e-10,
+              "log_width": 0.08681851162330582,
+              "positive_height": 0.0018858441355779354,
+              "mass": 3.7358409965482424e-25,
+              "quad_reported_error": 4.147616690706449e-39
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 4.397647193528474e-10,
+              "log_width": 0.08966483420877083,
+              "positive_height": 0.0020116302844439176,
+              "mass": 1.778544218920975e-26,
+              "quad_reported_error": 1.9745807421600314e-40
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -1.0116812450358877e-10,
+              "log_width": 0.09242342765878453,
+              "positive_height": 0.0021374243369350204,
+              "mass": 8.417657937254715e-28,
+              "quad_reported_error": 9.345477655358886e-42
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": -5.914202250453077e-10,
+              "log_width": 0.09510192648181245,
+              "positive_height": 0.002263226293547859,
+              "mass": 3.963326467857824e-29,
+              "quad_reported_error": 4.400176298722051e-43
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 1.810479369210291e-10,
+              "log_width": 0.09770691794993927,
+              "positive_height": 0.00238903615477908,
+              "mass": 1.8574395550821085e-30,
+              "quad_reported_error": 2.0621721609016637e-44
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": 2.741923957101904e-10,
+              "log_width": 0.10024413282033134,
+              "positive_height": 0.0025148539211253605,
+              "mass": 8.668869804283535e-32,
+              "quad_reported_error": 9.624378854193354e-46
+            }
+          ]
+        },
+        {
+          "p": 1e-06,
+          "P_estimate": 1.9166210046814178e-09,
+          "P_over_b_power": 0.6122010920688988,
+          "first_positive_peak": 1,
+          "first_peak_mark_radius": 535.4916555247646,
+          "predicted_transition_radius": 269.0397993802069,
+          "peaks": [
+            {
+              "index": 1,
+              "log_center": 6.283185307179586,
+              "peak_offset": 5.230935671860518e-06,
+              "log_width": 0.006026243295256908,
+              "positive_height": 9.079063053766964e-06,
+              "mass": 1.5762277808623305e-09,
+              "quad_reported_error": 1.7499643743671748e-23
+            },
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": -3.274877829850822e-11,
+              "log_width": 0.01002648967294374,
+              "positive_height": 2.5132886981328127e-05,
+              "mass": 3.137237613884897e-10,
+              "quad_reported_error": 3.483033432655099e-24
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -1.91536468475293e-11,
+              "log_width": 0.012279881916873157,
+              "positive_height": 3.7699467151007154e-05,
+              "mass": 2.490630019821926e-11,
+              "quad_reported_error": 2.7651547938289123e-25
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -8.48154811372543e-11,
+              "log_width": 0.01417957141181297,
+              "positive_height": 5.0266114117385e-05,
+              "mass": 1.6570740815585663e-12,
+              "quad_reported_error": 1.839721798855905e-26
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": 2.3264348407983918e-12,
+              "log_width": 0.015853226182813693,
+              "positive_height": 6.283284004254007e-05,
+              "mass": 1.0007637026611699e-13,
+              "quad_reported_error": 1.1110709049035548e-27
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -3.426469214285353e-11,
+              "log_width": 0.01736632099309692,
+              "positive_height": 7.539964492701088e-05,
+              "mass": 5.684967883834651e-15,
+              "quad_reported_error": 6.311582238887781e-29
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 6.041548141790827e-11,
+              "log_width": 0.01875775089712843,
+              "positive_height": 8.796652877129356e-05,
+              "mass": 3.095799325182748e-16,
+              "quad_reported_error": 3.4370276904369086e-30
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": 3.6697782481466775e-11,
+              "log_width": 0.02005285820162167,
+              "positive_height": 0.00010053349157588423,
+              "mass": 1.6345014979698302e-17,
+              "quad_reported_error": 1.8146611968304138e-31
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": -7.343179561107036e-12,
+              "log_width": 0.021269245751613305,
+              "positive_height": 0.00011310053334127902,
+              "mass": 8.428275201663839e-19,
+              "quad_reported_error": 9.357265186764429e-33
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -2.69106656383297e-11,
+              "log_width": 0.0224197300849949,
+              "positive_height": 0.00012566765406797406,
+              "mass": 4.265790717922877e-20,
+              "quad_reported_error": 4.735979073270254e-34
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -1.4927407319559642e-11,
+              "log_width": 0.023513986662818894,
+              "positive_height": 0.00013823485375646545,
+              "mass": 2.1267339985370288e-21,
+              "quad_reported_error": 2.3611490524289334e-35
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -2.3764152323775255e-11,
+              "log_width": 0.02455953236380285,
+              "positive_height": 0.00015080213240724932,
+              "mass": 1.0471782575846741e-22,
+              "quad_reported_error": 1.1626014124573582e-36
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": -2.4743944678143422e-11,
+              "log_width": 0.025562344973279024,
+              "positive_height": 0.00016336949002082187,
+              "mass": 5.102563017882643e-24,
+              "quad_reported_error": 5.664982947054135e-38
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": -2.0114175583371155e-11,
+              "log_width": 0.026527271261712646,
+              "positive_height": 0.00017593692659767914,
+              "mass": 2.4642797220742176e-25,
+              "quad_reported_error": 2.735900086563678e-39
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -6.632915455868516e-11,
+              "log_width": 0.027458305667100003,
+              "positive_height": 0.00018850444213831737,
+              "mass": 1.1810259484631636e-26,
+              "quad_reported_error": 1.3112022006635676e-40
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 7.508691119396456e-11,
+              "log_width": 0.028358786452873534,
+              "positive_height": 0.0002010720366432327,
+              "mass": 5.622469734036541e-28,
+              "quad_reported_error": 6.242195353985447e-42
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": 2.9707349100294286e-12,
+              "log_width": 0.02923153737846125,
+              "positive_height": 0.00021363971011292122,
+              "mass": 2.661001599557306e-29,
+              "quad_reported_error": 2.9543052443928917e-43
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 2.53054897410374e-11,
+              "log_width": 0.03007897231280528,
+              "positive_height": 0.00022620746254787907,
+              "mass": 1.252867410180361e-30,
+              "quad_reported_error": 1.390962245584727e-44
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 2.5278210412639106e-11,
+              "log_width": 0.030903173991334444,
+              "positive_height": 0.00023877529394860246,
+              "mass": 5.871530990187152e-32,
+              "quad_reported_error": 6.51870889510592e-46
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -1.7937440735502648e-11,
+              "log_width": 0.03170595432313891,
+              "positive_height": 0.00025134320431558757,
+              "mass": 2.7402522988130225e-33,
+              "quad_reported_error": 3.042291195424232e-47
+            }
+          ]
+        },
+        {
+          "p": 1e-07,
+          "P_estimate": 1.0764069670016863e-11,
+          "P_over_b_power": 0.14763097052283072,
+          "first_positive_peak": 2,
+          "first_peak_mark_radius": 286751.31313665316,
+          "predicted_transition_radius": 787.6678795236079,
+          "peaks": [
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.1874356215572639e-11,
+              "log_width": 0.003170653502636579,
+              "positive_height": 2.513263540437196e-06,
+              "mass": 9.920712342441426e-12,
+              "quad_reported_error": 1.1014203263261443e-25
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": 1.4098889725933772e-12,
+              "log_width": 0.0038832506051300906,
+              "positive_height": 3.7699147373251388e-06,
+              "mass": 7.876016906359653e-13,
+              "quad_reported_error": 8.744135311777482e-27
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": 4.625386606233991e-12,
+              "log_width": 0.0044839910948679725,
+              "positive_height": 5.026554562295753e-06,
+              "mass": 5.240086864298134e-14,
+              "quad_reported_error": 5.817665087779627e-28
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": 4.8633814068204986e-12,
+              "log_width": 0.005013253924327587,
+              "positive_height": 6.283195176794293e-06,
+              "mass": 3.1646613822404953e-15,
+              "quad_reported_error": 3.5134799317054717e-29
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -4.174245644865929e-12,
+              "log_width": 0.005491743946616164,
+              "positive_height": 7.539836580863665e-06,
+              "mass": 1.797723345219326e-16,
+              "quad_reported_error": 1.9958738497686547e-30
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 2.272889721670618e-12,
+              "log_width": 0.005931760795506086,
+              "positive_height": 8.796478774504366e-06,
+              "mass": 9.789641415060157e-18,
+              "quad_reported_error": 1.0868685301823784e-31
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": -8.266376755862014e-12,
+              "log_width": 0.00634131836367602,
+              "positive_height": 1.005312175771689e-05,
+              "mass": 5.16866573279451e-19,
+              "quad_reported_error": 5.738371703139521e-33
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 1.43314251044026e-11,
+              "log_width": 0.00672598312058355,
+              "positive_height": 1.1309765530501735e-05,
+              "mass": 2.6652071628502484e-20,
+              "quad_reported_error": 2.958974357592235e-34
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -1.797303365055934e-11,
+              "log_width": 0.007089807979187032,
+              "positive_height": 1.25664100928594e-05,
+              "mass": 1.34893477044831e-21,
+              "quad_reported_error": 1.497618440869164e-35
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -1.3227991947149988e-13,
+              "log_width": 0.007435852561719608,
+              "positive_height": 1.3823055444790375e-05,
+              "mass": 6.725176994785684e-23,
+              "quad_reported_error": 7.466446344290482e-37
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -4.658812854470161e-10,
+              "log_width": 0.007766493890550112,
+              "positive_height": 1.5079701586294946e-05,
+              "mass": 3.311389761755977e-24,
+              "quad_reported_error": 3.676381157009497e-38
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 5.749711348739039e-12,
+              "log_width": 0.0080836222869951,
+              "positive_height": 1.6336348517374256e-05,
+              "mass": 1.6135305877089752e-25,
+              "quad_reported_error": 1.791378809411465e-39
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": 4.10268068601186e-12,
+              "log_width": 0.008388770416460209,
+              "positive_height": 1.7592996238028145e-05,
+              "mass": 7.792520787120168e-27,
+              "quad_reported_error": 8.651435997730958e-41
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -4.658655736623012e-10,
+              "log_width": 0.00868320141514247,
+              "positive_height": 1.8849644748257115e-05,
+              "mass": 3.734621096739598e-28,
+              "quad_reported_error": 4.146262329851156e-42
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": -4.659435991222847e-10,
+              "log_width": 0.008967970920239269,
+              "positive_height": 2.01062940480621e-05,
+              "mass": 1.7779247401212078e-29,
+              "quad_reported_error": 1.9738929825332628e-43
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -4.659435965670423e-10,
+              "log_width": 0.009243971869876518,
+              "positive_height": 2.1362944137443373e-05,
+              "mass": 8.414542785054849e-31,
+              "quad_reported_error": 9.342019141661382e-45
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 1.2814745503209753e-11,
+              "log_width": 0.009511967584594206,
+              "positive_height": 2.2619595016401647e-05,
+              "mass": 3.961773477697563e-32,
+              "quad_reported_error": 4.398452133289114e-46
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 6.914196537054209e-12,
+              "log_width": 0.009772616672323063,
+              "positive_height": 2.3876246684936993e-05,
+              "mass": 1.856671306234281e-33,
+              "quad_reported_error": 2.0613192333421636e-47
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -5.434723284013765e-12,
+              "log_width": 0.010026492099057215,
+              "positive_height": 2.513289914305011e-05,
+              "mass": 8.665095617601179e-35,
+              "quad_reported_error": 9.620188665239371e-49
+            }
+          ]
+        },
+        {
+          "p": 1e-08,
+          "P_estimate": 3.403691362760684e-13,
+          "P_over_b_power": 0.20780942473308017,
+          "first_positive_peak": 2,
+          "first_peak_mark_radius": 286751.31313665316,
+          "predicted_transition_radius": 2329.9530089232803,
+          "peaks": [
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.823959713253548e-11,
+              "log_width": 0.0010026270297407431,
+              "positive_height": 2.513152665203137e-07,
+              "mass": 3.1369985212094676e-13,
+              "quad_reported_error": 3.482767986461818e-27
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -4.668435724627029e-11,
+              "log_width": 0.001227992010889478,
+              "positive_height": 3.7699115391893963e-07,
+              "mass": 2.4906137522006275e-14,
+              "quad_reported_error": 2.7651367331411906e-28
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -4.664825808514652e-11,
+              "log_width": 0.0014179630213281469,
+              "positive_height": 5.026548877398381e-07,
+              "mass": 1.6570596509671086e-15,
+              "quad_reported_error": 1.8397057776810095e-29
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -4.6672650814846545e-11,
+              "log_width": 0.0015853308360346588,
+              "positive_height": 6.283186294140109e-07,
+              "mass": 1.0007528087582132e-16,
+              "quad_reported_error": 1.1110588102416645e-30
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -2.660078906143573e-13,
+              "log_width": 0.0017366429018233454,
+              "positive_height": 7.539823789838717e-07,
+              "mass": 5.684893622807461e-18,
+              "quad_reported_error": 6.311499792585564e-32
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": -2.578539173536706e-13,
+              "log_width": 0.0018757887024313997,
+              "positive_height": 8.796461364494168e-07,
+              "mass": 3.095752145799517e-19,
+              "quad_reported_error": 3.436975310799359e-33
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": -4.663183825619677e-11,
+              "log_width": 0.0020053024517089654,
+              "positive_height": 1.0053099018106467e-06,
+              "mass": 1.634473030002532e-20,
+              "quad_reported_error": 1.8146295910376553e-34
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": -4.66318265605824e-11,
+              "log_width": 0.0021269444206249806,
+              "positive_height": 1.1309736750675663e-06,
+              "mass": 8.428110057931631e-22,
+              "quad_reported_error": 9.357081840390558e-36
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -4.663184669874772e-11,
+              "log_width": 0.0022419962517775628,
+              "positive_height": 1.2566374562201738e-06,
+              "mass": 4.26569784691642e-23,
+              "quad_reported_error": 4.735875965740566e-37
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -4.6616299765355136e-11,
+              "log_width": 0.0023514254818048086,
+              "positive_height": 1.38230124526847e-06,
+              "mass": 2.126683067068923e-24,
+              "quad_reported_error": 2.3610925071403645e-38
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -1.3411005080265958e-12,
+              "log_width": 0.0024559837904435107,
+              "positive_height": 1.5079650422124573e-06,
+              "mass": 1.0471508997370185e-25,
+              "quad_reported_error": 1.1625710391449866e-39
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": -4.663068033633083e-11,
+              "log_width": 0.0025562689491339264,
+              "positive_height": 1.6336288470521298e-06,
+              "mass": 5.102418603142904e-27,
+              "quad_reported_error": 5.664822614484982e-41
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": -1.0434254620793124e-12,
+              "log_width": 0.0026527656286668227,
+              "positive_height": 1.7592926597874965e-06,
+              "mass": 2.4642046121092207e-28,
+              "quad_reported_error": 2.73581669775116e-42
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -8.455093166257055e-13,
+              "log_width": 0.002745873267270495,
+              "positive_height": 1.8849564804185512e-06,
+              "mass": 1.1809873802119616e-29,
+              "quad_reported_error": 1.3111593813030638e-43
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": -4.6687747165205476e-11,
+              "log_width": 0.0028359256862848605,
+              "positive_height": 2.0106203089452954e-06,
+              "mass": 5.6222738829049725e-31,
+              "quad_reported_error": 6.241977915549782e-45
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -4.666421938403077e-11,
+              "log_width": 0.0029232052571319,
+              "positive_height": 2.1362841453677328e-06,
+              "mass": 2.6609031139514736e-32,
+              "quad_reported_error": 2.9541959034057026e-46
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": -4.6687746794745976e-11,
+              "log_width": 0.0030079533625731398,
+              "positive_height": 2.261947989685862e-06,
+              "mass": 1.2528183130568062e-33,
+              "quad_reported_error": 1.3909077368277137e-47
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": -4.666423108862272e-11,
+              "log_width": 0.003090378272390345,
+              "positive_height": 2.3876118418996835e-06,
+              "mass": 5.871288115017317e-35,
+              "quad_reported_error": 6.51843924950026e-49
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -4.7196240795059764e-11,
+              "log_width": 0.0031706611740229883,
+              "positive_height": 2.5132757020091982e-06,
+              "mass": 2.7401329828824498e-36,
+              "quad_reported_error": 3.0421587281309056e-50
+            }
+          ]
+        },
+        {
+          "p": 1e-10,
+          "P_estimate": 3.3811752583984293e-16,
+          "P_over_b_power": 0.44176390385529546,
+          "first_positive_peak": 2,
+          "first_peak_mark_radius": 286751.31313665316,
+          "predicted_transition_radius": 20839.733249330515,
+          "peaks": [
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.8319528808085668e-11,
+              "log_width": 0.0001000222488248457,
+              "positive_height": 2.501112567726489e-09,
+              "mass": 3.114482438835134e-16,
+              "quad_reported_error": 3.457770113385476e-30
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -4.635848305350684e-13,
+              "log_width": 0.00012279920422425436,
+              "positive_height": 3.769911145449298e-09,
+              "mass": 2.490613547920579e-17,
+              "quad_reported_error": 2.7651365063447775e-31
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -8.321864070900341e-13,
+              "log_width": 0.00014179630801201525,
+              "positive_height": 5.0265482520600685e-09,
+              "mass": 1.657059506662085e-18,
+              "quad_reported_error": 1.8397056174702496e-32
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -4.670153153085721e-13,
+              "log_width": 0.00015853309182120774,
+              "positive_height": 6.283185317049192e-09,
+              "mass": 1.0007526998200829e-19,
+              "quad_reported_error": 1.1110586892960438e-33
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -3.752804185090967e-14,
+              "log_width": 0.00017366430098486696,
+              "positive_height": 7.539822382827735e-09,
+              "mass": 5.684892880204485e-21,
+              "quad_reported_error": 6.311498968130641e-35
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 1.6736282242453335e-13,
+              "log_width": 0.00018757888385458315,
+              "positive_height": 8.796459449395847e-09,
+              "mass": 3.095751674011058e-22,
+              "quad_reported_error": 3.4369747870089484e-36
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": -3.0096798771410743e-13,
+              "log_width": 0.00020053026180360566,
+              "positive_height": 1.0053096516753526e-08,
+              "mass": 1.6344727453265462e-23,
+              "quad_reported_error": 1.8146292749838211e-37
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 8.187397311864673e-14,
+              "log_width": 0.00021269446190836,
+              "positive_height": 1.1309733584900775e-08,
+              "mass": 8.428108406518278e-25,
+              "quad_reported_error": 9.35708000695343e-39
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -4.565057011298044e-13,
+              "log_width": 0.00022419964841937978,
+              "positive_height": 1.256637065383759e-08,
+              "mass": 4.265696918221282e-26,
+              "quad_reported_error": 4.73587493468184e-40
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": 2.0673110299753608e-13,
+              "log_width": 0.00023514257499569947,
+              "positive_height": 1.3823007723563975e-08,
+              "mass": 2.1266825577632214e-27,
+              "quad_reported_error": 2.3610919416974477e-41
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -3.2671659809933277e-13,
+              "log_width": 0.0002455984095984334,
+              "positive_height": 1.507964479407993e-08,
+              "mass": 1.0471506261637904e-28,
+              "quad_reported_error": 1.16257073541769e-42
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": -4.0721357572834847e-13,
+              "log_width": 0.0002556269293653144,
+              "positive_height": 1.6336281865385453e-08,
+              "mass": 5.102417159025471e-30,
+              "quad_reported_error": 5.664821011192556e-44
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": -4.603347570500376e-13,
+              "log_width": 0.0002652766013693397,
+              "positive_height": 1.7592918937480543e-08,
+              "mass": 2.464203861026325e-31,
+              "quad_reported_error": 2.735815863881635e-45
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -3.332016041139664e-13,
+              "log_width": 0.0002745873694278082,
+              "positive_height": 1.88495560103652e-08,
+              "mass": 1.1809869945386517e-32,
+              "quad_reported_error": 1.3111589531196752e-46
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": -4.0721357572834847e-13,
+              "log_width": 0.0002835926156697181,
+              "positive_height": 2.0106193084039426e-08,
+              "mass": 5.622271924443434e-34,
+              "quad_reported_error": 6.241975741220689e-48
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -4.603486348374338e-13,
+              "log_width": 0.0002923205772322491,
+              "positive_height": 2.1362830158503227e-08,
+              "mass": 2.660902129121979e-35,
+              "quad_reported_error": 2.9541948100253224e-49
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": -3.332016041139664e-13,
+              "log_width": 0.000300795392388734,
+              "positive_height": 2.2619467233756588e-08,
+              "mass": 1.252817822099577e-36,
+              "quad_reported_error": 1.3909071917556938e-50
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": -4.004440505431942e-13,
+              "log_width": 0.00030903788811258105,
+              "positive_height": 2.3876104309799516e-08,
+              "mass": 5.871285686338691e-38,
+              "quad_reported_error": 6.518436553125329e-52
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -3.4706423521371253e-13,
+              "log_width": 0.000317066183144419,
+              "positive_height": 2.513274138663202e-08,
+              "mass": 2.740131789760896e-39,
+              "quad_reported_error": 3.0421574034998857e-53
+            }
+          ]
+        },
+        {
+          "p": 1e-12,
+          "P_estimate": 1.4298953265782488e-19,
+          "P_over_b_power": 0.42939759820431816,
+          "first_positive_peak": 2,
+          "first_peak_mark_radius": 286751.31313665316,
+          "predicted_transition_radius": 190239.8665508126,
+          "peaks": [
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.8119783307359257e-11,
+              "log_width": 7.203106140773115e-06,
+              "positive_height": 1.2971184519523649e-11,
+              "mass": 1.1632029232814188e-19,
+              "quad_reported_error": 1.2914146677383206e-33
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": 2.0731189891054047e-15,
+              "log_width": 1.2279913583937358e-05,
+              "positive_height": 3.7699069431921e-11,
+              "mass": 2.4906093854126426e-20,
+              "quad_reported_error": 2.7651318850326263e-34
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": 3.138680324651683e-14,
+              "log_width": 1.4179630807257484e-05,
+              "positive_height": 5.026548245792044e-11,
+              "mass": 1.6570595052117945e-21,
+              "quad_reported_error": 1.839705615860104e-35
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -3.687578001694435e-14,
+              "log_width": 1.5853309190195913e-05,
+              "positive_height": 6.283185307278283e-11,
+              "mass": 1.0007526987307016e-22,
+              "quad_reported_error": 1.1110586880865874e-36
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": 1.836193333084751e-14,
+              "log_width": 1.736643010928124e-05,
+              "positive_height": 7.539822368757626e-11,
+              "mass": 5.6848928727784545e-24,
+              "quad_reported_error": 6.311498959886091e-38
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 1.8361933330847515e-14,
+              "log_width": 1.8757888399200976e-05,
+              "positive_height": 8.796459430244865e-11,
+              "mass": 3.095751669293173e-25,
+              "quad_reported_error": 3.436974781771044e-39
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": 1.836193333084751e-14,
+              "log_width": 2.0053026196879968e-05,
+              "positive_height": 1.005309649174e-10,
+              "mass": 1.634472742479786e-26,
+              "quad_reported_error": 1.8146292718232827e-40
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 3.5571956368831525e-15,
+              "log_width": 2.1269446212679317e-05,
+              "positive_height": 1.130973355324303e-10,
+              "mass": 8.428108390004143e-28,
+              "quad_reported_error": 9.357079988619058e-42
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": 9.599399260805188e-14,
+              "log_width": 2.2419964863416052e-05,
+              "positive_height": 1.2566370614753957e-10,
+              "mass": 4.2656969089343303e-29,
+              "quad_reported_error": 4.735874924371253e-43
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 2.3514257525931158e-05,
+              "positive_height": 1.3823007676272777e-10,
+              "mass": 2.1266825526701657e-30,
+              "quad_reported_error": 2.36109193604302e-44
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 2.4559840990275706e-05,
+              "positive_height": 1.5079644737799498e-10,
+              "mass": 1.0471506234280595e-31,
+              "quad_reported_error": 1.1625707323804184e-45
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 2.556269297094953e-05,
+              "positive_height": 1.6336281799334112e-10,
+              "mass": 5.102417144584295e-33,
+              "quad_reported_error": 5.664820995159631e-47
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": 3.138680324651683e-14,
+              "log_width": 2.652766017542691e-05,
+              "positive_height": 1.7592918860876619e-10,
+              "mass": 2.4642038535154966e-34,
+              "quad_reported_error": 2.7358158555429406e-48
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": 1.2537706685960613e-13,
+              "log_width": 2.7458736985478707e-05,
+              "positive_height": 1.8849555922427022e-10,
+              "mass": 1.1809869906819197e-35,
+              "quad_reported_error": 1.3111589488378425e-49
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 1.2537706685960613e-13,
+              "log_width": 2.8359261614012172e-05,
+              "positive_height": 2.0106192983985322e-10,
+              "mass": 5.622271904858824e-37,
+              "quad_reported_error": 6.241975719477404e-51
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 2.923205777474419e-05,
+              "positive_height": 2.136283004555152e-10,
+              "mass": 2.660902119273684e-38,
+              "quad_reported_error": 2.9541947990915186e-52
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 3.0079539294976834e-05,
+              "positive_height": 2.2619467107125611e-10,
+              "mass": 1.2528178171900073e-39,
+              "quad_reported_error": 1.3909071863049763e-53
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 9.598011482086168e-14,
+              "log_width": 3.0903788876891964e-05,
+              "positive_height": 2.3876104168707595e-10,
+              "mass": 5.871285662051911e-41,
+              "quad_reported_error": 6.518436526161586e-55
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": 3.6089403897218783e-14,
+              "log_width": 3.170661838248675e-05,
+              "positive_height": 2.5132741230297483e-10,
+              "mass": 2.740131777829685e-42,
+              "quad_reported_error": 3.04215739025358e-56
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sigma": 1.0,
+      "a_sigma": 2.0,
+      "rows": [
+        {
+          "p": 0.001,
+          "P_estimate": 3.5357591048605507e-06,
+          "P_over_b_power": 0.07409839166577928,
+          "first_positive_peak": 1,
+          "first_peak_mark_radius": 535.4916555247646,
+          "predicted_transition_radius": 12.031825601340968,
+          "peaks": [
+            {
+              "index": 1,
+              "log_center": 6.283185307179586,
+              "peak_offset": 5.227788197694044e-06,
+              "log_width": 0.22393224835555825,
+              "positive_height": 0.012602416235050946,
+              "mass": 3.5170515281153084e-06,
+              "quad_reported_error": 3.904711585306706e-20
+            },
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": -2.0020308264982368e-11,
+              "log_width": 0.31640238365869144,
+              "positive_height": 0.02529130579170083,
+              "mass": 1.8643230703233498e-08,
+              "quad_reported_error": 2.069814398012848e-22
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": 5.711837899833013e-10,
+              "log_width": 0.38710618855746987,
+              "positive_height": 0.03805664158508856,
+              "mass": 6.416050833220228e-11,
+              "quad_reported_error": 7.123247362206518e-25
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -3.7990317399733976e-11,
+              "log_width": 0.4465232073971513,
+              "positive_height": 0.050902436842581,
+              "mass": 1.850480220256815e-13,
+              "quad_reported_error": 2.054445747142547e-27
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": 4.036653103888291e-09,
+              "log_width": 0.49870464348538723,
+              "positive_height": 0.06382919870983142,
+              "mass": 4.844587892401123e-16,
+              "quad_reported_error": 5.378573022963987e-30
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -4.1465979885129494e-10,
+              "log_width": 0.5457304963181882,
+              "positive_height": 0.07683743751662205,
+              "mass": 1.1929848294995347e-18,
+              "quad_reported_error": 1.3244792257389002e-32
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 2.402633460298038e-09,
+              "log_width": 0.5888377267892722,
+              "positive_height": 0.08992766680932629,
+              "mass": 2.8161784526436274e-21,
+              "quad_reported_error": 3.1265861595782015e-35
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": 6.76468744641276e-10,
+              "log_width": 0.6288331560594607,
+              "positive_height": 0.10310040337118284,
+              "mass": 6.4454318996012105e-24,
+              "quad_reported_error": 7.155866898590724e-38
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 2.346465632959748e-09,
+              "log_width": 0.6662778096067279,
+              "positive_height": 0.11635616724269753,
+              "mass": 1.4407333861110575e-26,
+              "quad_reported_error": 1.5995353776066618e-40
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -1.619119610516973e-09,
+              "log_width": 0.7015806080139617,
+              "positive_height": 0.12969548174217382,
+              "mass": 3.1609786435970907e-29,
+              "quad_reported_error": 3.509391270469887e-43
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -1.5920899086844987e-09,
+              "log_width": 0.7350505871756452,
+              "positive_height": 0.14311887348637253,
+              "mass": 6.831423375438319e-32,
+              "quad_reported_error": 7.584403522374128e-46
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": 2.3069206979863676e-10,
+              "log_width": 0.766928097377193,
+              "positive_height": 0.15662687241130208,
+              "mass": 1.4581210326021801e-34,
+              "quad_reported_error": 1.6188395430851487e-48
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 2.8913006420453117e-09,
+              "log_width": 0.7974044841535779,
+              "positive_height": 0.1702200117931394,
+              "mass": 3.0798899475832203e-37,
+              "quad_reported_error": 3.4193647331184574e-51
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": -1.8376174309354216e-10,
+              "log_width": 0.8266350586584247,
+              "positive_height": 0.18389882826928297,
+              "mass": 6.4477714316538714e-40,
+              "quad_reported_error": 7.158464300942436e-54
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -7.726814336043779e-11,
+              "log_width": 0.8547479593377376,
+              "positive_height": 0.19766386185953863,
+              "mass": 1.3395250448243187e-42,
+              "quad_reported_error": 1.4871715468260036e-56
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 1.920322044394965e-09,
+              "log_width": 0.8818503922841929,
+              "positive_height": 0.21151565598743857,
+              "mass": 2.764326037272778e-45,
+              "quad_reported_error": 3.0690184141510566e-59
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -4.1500594249993555e-10,
+              "log_width": 0.908033140234129,
+              "positive_height": 0.22545475750169505,
+              "mass": 5.671226574378566e-48,
+              "quad_reported_error": 6.296326320741136e-62
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 2.8825370557853754e-09,
+              "log_width": 0.933373893645506,
+              "positive_height": 0.23948171669778892,
+              "mass": 1.1574592168759641e-50,
+              "quad_reported_error": 1.2850378726402978e-64
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 1.2999260325100086e-09,
+              "log_width": 0.9579397595926127,
+              "positive_height": 0.253597087339695,
+              "mass": 2.3513629755409474e-53,
+              "quad_reported_error": 2.6105373146966786e-67
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": 6.4516452564196005e-09,
+              "log_width": 0.9817891837898378,
+              "positive_height": 0.26780142668174334,
+              "mass": 4.756917562642678e-56,
+              "quad_reported_error": 5.2812394042896816e-70
+            }
+          ]
+        },
+        {
+          "p": 0.0001,
+          "P_estimate": 1.110778022079684e-07,
+          "P_over_b_power": 0.1309410798422832,
+          "first_positive_peak": 1,
+          "first_peak_mark_radius": 535.4916555247646,
+          "predicted_transition_radius": 32.95051144911304,
+          "peaks": [
+            {
+              "index": 1,
+              "log_center": 6.283185307179586,
+              "peak_offset": 5.230912592521406e-06,
+              "log_width": 0.07079182237333553,
+              "positive_height": 0.001253542405036318,
+              "mass": 1.1048955738411389e-07,
+              "quad_reported_error": 1.2266805058848572e-21
+            },
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.9658498340935095e-10,
+              "log_width": 0.10024413207952433,
+              "positive_height": 0.002514853896499985,
+              "mass": 5.86227214494501e-10,
+              "quad_reported_error": 6.508429511936653e-24
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -7.989754321029923e-11,
+              "log_width": 0.12276062947066096,
+              "positive_height": 0.003773466456529106,
+              "mass": 2.011808218262593e-12,
+              "quad_reported_error": 2.2335558050452435e-26
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": 2.3874424595691534e-10,
+              "log_width": 0.14173691933647256,
+              "positive_height": 0.005032870062460472,
+              "mass": 5.785999355064432e-15,
+              "quad_reported_error": 6.423749704458838e-29
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -4.3905076678606244e-10,
+              "log_width": 0.15845009643373453,
+              "positive_height": 0.006293065223663438,
+              "mass": 1.5105221090683187e-17,
+              "quad_reported_error": 1.6770164246929994e-31
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -2.0282068285438446e-10,
+              "log_width": 0.17355520432482296,
+              "positive_height": 0.0075540524376431694,
+              "mass": 3.7092203095851285e-20,
+              "quad_reported_error": 4.118061791108662e-34
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": -8.977578928388738e-12,
+              "log_width": 0.1874414108402997,
+              "positive_height": 0.008815832202217481,
+              "mass": 8.731452083924141e-23,
+              "quad_reported_error": 9.693859141983885e-37
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": -3.3613264638484655e-10,
+              "log_width": 0.2003623074292194,
+              "positive_height": 0.010078405015517074,
+              "mass": 1.9927739845100876e-25,
+              "quad_reported_error": 2.2124235604771144e-39
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": -9.1961657392523e-11,
+              "log_width": 0.2124940580340823,
+              "positive_height": 0.011341771375985736,
+              "mass": 4.4419172717847765e-28,
+              "quad_reported_error": 4.931518828615619e-42
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": 5.825152745024535e-10,
+              "log_width": 0.22396494014035045,
+              "positive_height": 0.012605931782380522,
+              "mass": 9.718300566555045e-31,
+              "quad_reported_error": 1.0789481049217112e-44
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": 9.54934937235376e-10,
+              "log_width": 0.23487180312942746,
+              "positive_height": 0.013870886733771981,
+              "mass": 2.09441609900689e-33,
+              "quad_reported_error": 2.3252689762630505e-47
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": 4.462484108444999e-10,
+              "log_width": 0.24528989728390765,
+              "positive_height": 0.01513663672954433,
+              "mass": 4.457890634406079e-36,
+              "quad_reported_error": 4.949252823578475e-50
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 9.908738253254899e-10,
+              "log_width": 0.255279071518159,
+              "positive_height": 0.016403182269395647,
+              "mass": 9.389796019461501e-39,
+              "quad_reported_error": 1.0424767737339802e-52
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": 4.475800255562344e-10,
+              "log_width": 0.26488785621936406,
+              "positive_height": 0.017670523853338088,
+              "mass": 1.960273909718503e-41,
+              "quad_reported_error": 2.1763412291414576e-55
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": 5.331684335389338e-10,
+              "log_width": 0.2741562516010655,
+              "positive_height": 0.018938661981698073,
+              "mass": 4.061113800461171e-44,
+              "quad_reported_error": 4.508742046894966e-58
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 4.2975833766736827e-10,
+              "log_width": 0.28311769044706614,
+              "positive_height": 0.020207597155116486,
+              "mass": 8.35741171395196e-47,
+              "quad_reported_error": 9.27859091110146e-61
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": 3.0293208690647434e-10,
+              "log_width": 0.29180045572192714,
+              "positive_height": 0.02147732987454887,
+              "mass": 1.7098135173241365e-49,
+              "quad_reported_error": 1.89827433474858e-63
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 8.8661726465194e-11,
+              "log_width": 0.300228727421282,
+              "positive_height": 0.022747860641265622,
+              "mass": 3.479907101762272e-52,
+              "quad_reported_error": 3.863472987933072e-66
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 3.2960157959209324e-10,
+              "log_width": 0.30842337071520687,
+              "positive_height": 0.024019189956852205,
+              "mass": 7.049735301277926e-55,
+              "quad_reported_error": 7.826778448991518e-69
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -4.2822320031251726e-11,
+              "log_width": 0.3164025394863719,
+              "positive_height": 0.025291318323209338,
+              "mass": 1.4222335109439615e-57,
+              "quad_reported_error": 1.5789963902434604e-71
+            }
+          ]
+        },
+        {
+          "p": 1e-05,
+          "P_estimate": 3.38118871481106e-09,
+          "P_over_b_power": 0.2550926965668127,
+          "first_positive_peak": 1,
+          "first_peak_mark_radius": 535.4916555247646,
+          "predicted_transition_radius": 93.19812035693121,
+          "peaks": [
+            {
+              "index": 1,
+              "log_center": 6.283185307179586,
+              "peak_offset": 5.230880762806495e-06,
+              "log_width": 0.022106305512930913,
+              "positive_height": 0.0001221801098118707,
+              "mass": 3.3625973153217105e-09,
+              "quad_reported_error": 3.7332329620129007e-23
+            },
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 2.4642647655062775e-11,
+              "log_width": 0.03170595355371601,
+              "positive_height": 0.00025134319214006103,
+              "mass": 1.8527651223526733e-11,
+              "quad_reported_error": 2.0569824980583832e-25
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -9.700150944718557e-11,
+              "log_width": 0.03883129830112843,
+              "positive_height": 0.00037702665122028254,
+              "mass": 6.356502508192494e-14,
+              "quad_reported_error": 7.057135440682864e-28
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -5.648655372396402e-11,
+              "log_width": 0.04483805150196228,
+              "positive_height": 0.0005027179953094685,
+              "mass": 1.8276257290707354e-16,
+              "quad_reported_error": 2.0290721648116685e-30
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -3.6227431772092317e-10,
+              "log_width": 0.050129940596363345,
+              "positive_height": 0.000628417237066786,
+              "mass": 4.769943320598197e-19,
+              "quad_reported_error": 5.295700900685093e-33
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": 1.2773212297473552e-10,
+              "log_width": 0.05491402346747542,
+              "positive_height": 0.0007541243769885186,
+              "mass": 1.170970685982324e-21,
+              "quad_reported_error": 1.30003861673869e-35
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 1.6151845411121392e-10,
+              "log_width": 0.059313303318880475,
+              "positive_height": 0.000879839415570938,
+              "mass": 2.755669585660052e-24,
+              "quad_reported_error": 3.0594078222590544e-38
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": 2.1135895881789144e-11,
+              "log_width": 0.063407924397168,
+              "positive_height": 0.0010055623533103473,
+              "mass": 6.287471053979238e-27,
+              "quad_reported_error": 6.980495130791951e-41
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 2.5265639553627035e-12,
+              "log_width": 0.06725355567696083,
+              "positive_height": 0.0011312931907030807,
+              "mass": 1.4010889808884496e-29,
+              "quad_reported_error": 1.5555212461309526e-43
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -7.758710365821845e-11,
+              "log_width": 0.0708907298286459,
+              "positive_height": 0.0012570319282455035,
+              "mass": 3.0645230224352705e-32,
+              "quad_reported_error": 3.4023040190015122e-46
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -1.576173943055789e-10,
+              "log_width": 0.07435004606735779,
+              "positive_height": 0.0013827785664340126,
+              "mass": 6.602567518022871e-35,
+              "quad_reported_error": 7.330322480151165e-49
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -3.257340223470186e-10,
+              "log_width": 0.07765527719004722,
+              "positive_height": 0.0015085331057650357,
+              "mass": 1.40493627866901e-37,
+              "quad_reported_error": 1.55979260470952e-51
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 1.1753332194353213e-10,
+              "log_width": 0.08082532865323819,
+              "positive_height": 0.0016342955467350323,
+              "mass": 2.9584260719444854e-40,
+              "quad_reported_error": 3.2845127417241276e-54
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": 4.910843133594338e-11,
+              "log_width": 0.0838755290896482,
+              "positive_height": 0.0017600658898404915,
+              "mass": 6.1744557246477266e-43,
+              "quad_reported_error": 6.855022910032512e-57
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": 2.5467085777308867e-10,
+              "log_width": 0.08681851162330582,
+              "positive_height": 0.0018858441355779354,
+              "mass": 1.2788053668784555e-45,
+              "quad_reported_error": 1.4197591623226818e-59
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 4.397647193528474e-10,
+              "log_width": 0.08966483420877083,
+              "positive_height": 0.0020116302844439176,
+              "mass": 2.6309250130025194e-48,
+              "quad_reported_error": 2.9209135254976367e-62
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -1.0116812450358877e-10,
+              "log_width": 0.09242342765878453,
+              "positive_height": 0.0021374243369350204,
+              "mass": 5.380997771576496e-51,
+              "quad_reported_error": 5.974107621460886e-65
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": -5.914202250453077e-10,
+              "log_width": 0.09510192648181245,
+              "positive_height": 0.002263226293547859,
+              "mass": 1.094861342279548e-53,
+              "quad_reported_error": 1.2155402709707586e-67
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 1.810479369210291e-10,
+              "log_width": 0.09770691794993927,
+              "positive_height": 0.00238903615477908,
+              "mass": 2.2173880338629634e-56,
+              "quad_reported_error": 2.461795249722968e-70
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": 2.741923957101904e-10,
+              "log_width": 0.10024413282033134,
+              "positive_height": 0.0025148539211253605,
+              "mass": 4.472158893365265e-59,
+              "quad_reported_error": 4.965093773196276e-73
+            }
+          ]
+        },
+        {
+          "p": 1e-06,
+          "P_estimate": 6.870272470199108e-11,
+          "P_over_b_power": 0.35994826376011857,
+          "first_positive_peak": 1,
+          "first_peak_mark_radius": 535.4916555247646,
+          "predicted_transition_radius": 269.0397993802069,
+          "peaks": [
+            {
+              "index": 1,
+              "log_center": 6.283185307179586,
+              "peak_offset": 5.230935671860518e-06,
+              "log_width": 0.006026243295256908,
+              "positive_height": 9.079063053766964e-06,
+              "mass": 6.811484671369016e-11,
+              "quad_reported_error": 7.562267114035199e-25
+            },
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": -3.274877829850822e-11,
+              "log_width": 0.01002648967294374,
+              "positive_height": 2.5132886981328127e-05,
+              "mass": 5.858622622822774e-13,
+              "quad_reported_error": 6.504377728447668e-27
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -1.91536468475293e-11,
+              "log_width": 0.012279881916873157,
+              "positive_height": 3.7699467151007154e-05,
+              "mass": 2.009932093362515e-15,
+              "quad_reported_error": 2.2314728879841042e-29
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -8.48154811372543e-11,
+              "log_width": 0.01417957141181297,
+              "positive_height": 5.0266114117385e-05,
+              "mass": 5.7788064173473154e-18,
+              "quad_reported_error": 6.415763939390603e-32
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": 2.3264348407983918e-12,
+              "log_width": 0.015853226182813693,
+              "positive_height": 6.283284004254007e-05,
+              "mass": 1.508175295504179e-20,
+              "quad_reported_error": 1.6744109382395889e-34
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -3.426469214285353e-11,
+              "log_width": 0.01736632099309692,
+              "positive_height": 7.539964492701088e-05,
+              "mass": 3.7023063196873096e-23,
+              "quad_reported_error": 4.110385720332077e-37
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 6.041548141790827e-11,
+              "log_width": 0.01875775089712843,
+              "positive_height": 8.796652877129356e-05,
+              "mass": 8.712467869577256e-26,
+              "quad_reported_error": 9.672782430111555e-40
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": 3.6697782481466775e-11,
+              "log_width": 0.02005285820162167,
+              "positive_height": 0.00010053349157588423,
+              "mass": 1.9878232534084445e-28,
+              "quad_reported_error": 2.2069271448193423e-42
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": -7.343179561107036e-12,
+              "log_width": 0.021269245751613305,
+              "positive_height": 0.00011310053334127902,
+              "mass": 4.429505109582353e-31,
+              "quad_reported_error": 4.9177385603531056e-45
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -2.69106656383297e-11,
+              "log_width": 0.0224197300849949,
+              "positive_height": 0.00012566765406797406,
+              "mass": 9.688133162581284e-34,
+              "quad_reported_error": 1.0755988502732276e-47
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -1.4927407319559642e-11,
+              "log_width": 0.023513986662818894,
+              "positive_height": 0.00013823485375646545,
+              "mass": 2.0872659283880322e-36,
+              "quad_reported_error": 2.3173306922119965e-50
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -2.3764152323775255e-11,
+              "log_width": 0.02455953236380285,
+              "positive_height": 0.00015080213240724932,
+              "mass": 4.441291534048871e-39,
+              "quad_reported_error": 4.930824120173838e-53
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": -2.4743944678143422e-11,
+              "log_width": 0.025562344973279024,
+              "positive_height": 0.00016336949002082187,
+              "mass": 9.351926782496976e-42,
+              "quad_reported_error": 1.0382724438536801e-55
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": -2.0114175583371155e-11,
+              "log_width": 0.026527271261712646,
+              "positive_height": 0.00017593692659767914,
+              "mass": 1.9517616473814613e-44,
+              "quad_reported_error": 2.166890719503224e-58
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -6.632915455868516e-11,
+              "log_width": 0.027458305667100003,
+              "positive_height": 0.00018850444213831737,
+              "mass": 4.0422230245812046e-47,
+              "quad_reported_error": 4.487769072559994e-61
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 7.508691119396456e-11,
+              "log_width": 0.028358786452873534,
+              "positive_height": 0.0002010720366432327,
+              "mass": 8.315952759539932e-50,
+              "quad_reported_error": 9.23256222533634e-64
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": 2.9707349100294286e-12,
+              "log_width": 0.02923153737846125,
+              "positive_height": 0.00021363971011292122,
+              "mass": 1.7008032549684284e-52,
+              "quad_reported_error": 1.8882709340233597e-66
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 2.53054897410374e-11,
+              "log_width": 0.03007897231280528,
+              "positive_height": 0.00022620746254787907,
+              "mass": 3.4604940797780094e-55,
+              "quad_reported_error": 3.84192020394859e-69
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 2.5278210412639106e-11,
+              "log_width": 0.030903173991334444,
+              "positive_height": 0.00023877529394860246,
+              "mass": 7.008231044362721e-58,
+              "quad_reported_error": 7.780699467344299e-72
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -1.7937440735502648e-11,
+              "log_width": 0.03170595432313891,
+              "positive_height": 0.00025134320431558757,
+              "mass": 1.4134213911300267e-60,
+              "quad_reported_error": 1.5692129719302745e-74
+            }
+          ]
+        },
+        {
+          "p": 1e-07,
+          "P_estimate": 1.8590107961582167e-14,
+          "P_over_b_power": 0.007155738388292098,
+          "first_positive_peak": 2,
+          "first_peak_mark_radius": 286751.31313665316,
+          "predicted_transition_radius": 787.6678795236079,
+          "peaks": [
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.1874356215572639e-11,
+              "log_width": 0.003170653502636579,
+              "positive_height": 2.513263540437196e-06,
+              "mass": 1.8526365649208104e-14,
+              "quad_reported_error": 2.0568397706375423e-28
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": 1.4098889725933772e-12,
+              "log_width": 0.0038832506051300906,
+              "positive_height": 3.7699147373251388e-06,
+              "mass": 6.355909444277536e-17,
+              "quad_reported_error": 7.0564770074694034e-31
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": 4.625386606233991e-12,
+              "log_width": 0.0044839910948679725,
+              "positive_height": 5.026554562295753e-06,
+              "mass": 1.8273983761203416e-19,
+              "quad_reported_error": 2.0288197523314253e-33
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": 4.8633814068204986e-12,
+              "log_width": 0.005013253924327587,
+              "positive_height": 6.283195176794293e-06,
+              "mass": 4.769201621226442e-22,
+              "quad_reported_error": 5.29487744896522e-36
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -4.174245644865929e-12,
+              "log_width": 0.005491743946616164,
+              "positive_height": 7.539836580863665e-06,
+              "mass": 1.1707521951157045e-24,
+              "quad_reported_error": 1.299796043147899e-38
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 2.272889721670618e-12,
+              "log_width": 0.005931760795506086,
+              "positive_height": 8.796478774504366e-06,
+              "mass": 2.755069722060621e-27,
+              "quad_reported_error": 3.0587418398793324e-41
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": -8.266376755862014e-12,
+              "log_width": 0.00634131836367602,
+              "positive_height": 1.005312175771689e-05,
+              "mass": 6.285906881587389e-30,
+              "quad_reported_error": 6.978758550588036e-44
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 1.43314251044026e-11,
+              "log_width": 0.00672598312058355,
+              "positive_height": 1.1309765530501735e-05,
+              "mass": 1.400696861644611e-32,
+              "quad_reported_error": 1.5550859063180441e-46
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -1.797303365055934e-11,
+              "log_width": 0.007089807979187032,
+              "positive_height": 1.25664100928594e-05,
+              "mass": 3.0635700856030976e-35,
+              "quad_reported_error": 3.4012460465894203e-49
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -1.3227991947149988e-13,
+              "log_width": 0.007435852561719608,
+              "positive_height": 1.3823055444790375e-05,
+              "mass": 6.60030913264182e-38,
+              "quad_reported_error": 7.327815168702646e-52
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -4.658812854470161e-10,
+              "log_width": 0.007766493890550112,
+              "positive_height": 1.5079701586294946e-05,
+              "mass": 1.4044120488969157e-40,
+              "quad_reported_error": 1.5592105927463467e-54
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 5.749711348739039e-12,
+              "log_width": 0.0080836222869951,
+              "positive_height": 1.6336348517374256e-05,
+              "mass": 2.9572302151603993e-43,
+              "quad_reported_error": 3.2831850739882816e-57
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": 4.10268068601186e-12,
+              "log_width": 0.008388770416460209,
+              "positive_height": 1.7592996238028145e-05,
+              "mass": 6.171767948453439e-46,
+              "quad_reported_error": 6.852038879016574e-60
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -4.658655736623012e-10,
+              "log_width": 0.00868320141514247,
+              "positive_height": 1.8849644748257115e-05,
+              "mass": 1.2782089452508068e-48,
+              "quad_reported_error": 1.4190970012992818e-62
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": -4.659435991222847e-10,
+              "log_width": 0.008967970920239269,
+              "positive_height": 2.01062940480621e-05,
+              "mass": 2.62961620056325e-51,
+              "quad_reported_error": 2.9194604517926437e-65
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -4.659435965670423e-10,
+              "log_width": 0.009243971869876518,
+              "positive_height": 2.1362944137443373e-05,
+              "mass": 5.378153624953637e-54,
+              "quad_reported_error": 5.970949984394776e-68
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 1.2814745503209753e-11,
+              "log_width": 0.009511967584594206,
+              "positive_height": 2.2619595016401647e-05,
+              "mass": 1.0942486207209285e-56,
+              "quad_reported_error": 1.214860013388695e-70
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 6.914196537054209e-12,
+              "log_width": 0.009772616672323063,
+              "positive_height": 2.3876246684936993e-05,
+              "mass": 2.216078194248868e-59,
+              "quad_reported_error": 2.4603410356248333e-73
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -5.434723284013765e-12,
+              "log_width": 0.010026492099057215,
+              "positive_height": 2.513289914305011e-05,
+              "mass": 4.469378147325906e-62,
+              "quad_reported_error": 4.9620065249177454e-76
+            }
+          ]
+        },
+        {
+          "p": 1e-08,
+          "P_estimate": 5.878322270101842e-16,
+          "P_over_b_power": 0.017323755296016735,
+          "first_positive_peak": 2,
+          "first_peak_mark_radius": 286751.31313665316,
+          "predicted_transition_radius": 2329.9530089232803,
+          "peaks": [
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.823959713253548e-11,
+              "log_width": 0.0010026270297407431,
+              "positive_height": 2.513152665203137e-07,
+              "mass": 5.858165198176361e-16,
+              "quad_reported_error": 6.50386988507319e-30
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -4.668435724627029e-11,
+              "log_width": 0.001227992010889478,
+              "positive_height": 3.7699115391893963e-07,
+              "mass": 2.0099133393945256e-18,
+              "quad_reported_error": 2.2314520668970387e-32
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -4.664825808514652e-11,
+              "log_width": 0.0014179630213281469,
+              "positive_height": 5.026548877398381e-07,
+              "mass": 5.7787345254356304e-21,
+              "quad_reported_error": 6.415684123334964e-35
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -4.6672650814846545e-11,
+              "log_width": 0.0015853308360346588,
+              "positive_height": 6.283186294140109e-07,
+              "mass": 1.5081518422637292e-23,
+              "quad_reported_error": 1.6743848999120391e-37
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -2.660078906143573e-13,
+              "log_width": 0.0017366429018233454,
+              "positive_height": 7.539823789838717e-07,
+              "mass": 3.7022372315060054e-26,
+              "quad_reported_error": 4.1103090170424634e-40
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": -2.578539173536706e-13,
+              "log_width": 0.0018757887024313997,
+              "positive_height": 8.796461364494168e-07,
+              "mass": 8.712278190895705e-29,
+              "quad_reported_error": 9.672571844472016e-43
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": -4.663183825619677e-11,
+              "log_width": 0.0020053024517089654,
+              "positive_height": 1.0053099018106467e-06,
+              "mass": 1.987773794312166e-31,
+              "quad_reported_error": 2.206872234191877e-45
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": -4.66318265605824e-11,
+              "log_width": 0.0021269444206249806,
+              "positive_height": 1.1309736750675663e-06,
+              "mass": 4.429381122834361e-34,
+              "quad_reported_error": 4.917600907410736e-48
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -4.663184669874772e-11,
+              "log_width": 0.0022419962517775628,
+              "positive_height": 1.2566374562201738e-06,
+              "mass": 9.68783185033606e-37,
+              "quad_reported_error": 1.0755653978940027e-50
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -4.6616299765355136e-11,
+              "log_width": 0.0023514254818048086,
+              "positive_height": 1.38230124526847e-06,
+              "mass": 2.0871945204849154e-39,
+              "quad_reported_error": 2.3172514135138165e-53
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -1.3411005080265958e-12,
+              "log_width": 0.0024559837904435107,
+              "positive_height": 1.5079650422124573e-06,
+              "mass": 4.4411257794953323e-42,
+              "quad_reported_error": 4.930640095652065e-56
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": -4.663068033633083e-11,
+              "log_width": 0.0025562689491339264,
+              "positive_height": 1.6336288470521298e-06,
+              "mass": 9.351548672187388e-45,
+              "quad_reported_error": 1.0382304651765248e-58
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": -1.0434254620793124e-12,
+              "log_width": 0.0026527656286668227,
+              "positive_height": 1.7592926597874965e-06,
+              "mass": 1.9516766651730665e-47,
+              "quad_reported_error": 2.1667963702987807e-61
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -8.455093166257055e-13,
+              "log_width": 0.002745873267270495,
+              "positive_height": 1.8849564804185512e-06,
+              "mass": 4.0420344496941427e-50,
+              "quad_reported_error": 4.487559712378511e-64
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": -4.6687747165205476e-11,
+              "log_width": 0.0028359256862848605,
+              "positive_height": 2.0106203089452954e-06,
+              "mass": 8.315538947187495e-53,
+              "quad_reported_error": 9.232102801334791e-67
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -4.666421938403077e-11,
+              "log_width": 0.0029232052571319,
+              "positive_height": 2.1362841453677328e-06,
+              "mass": 1.7007133313897447e-55,
+              "quad_reported_error": 1.8881710987958487e-69
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": -4.6687746794745976e-11,
+              "log_width": 0.0030079533625731398,
+              "positive_height": 2.261947989685862e-06,
+              "mass": 3.4603003571614045e-58,
+              "quad_reported_error": 3.8417051286392444e-72
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": -4.666423108862272e-11,
+              "log_width": 0.003090378272390345,
+              "positive_height": 2.3876118418996835e-06,
+              "mass": 7.007816919932904e-61,
+              "quad_reported_error": 7.780239696867257e-75
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -4.7196240795059764e-11,
+              "log_width": 0.0031706611740229883,
+              "positive_height": 2.5132757020091982e-06,
+              "mass": 1.4133334747854375e-63,
+              "quad_reported_error": 1.569115365180271e-77
+            }
+          ]
+        },
+        {
+          "p": 1e-10,
+          "P_estimate": 5.836274664179932e-19,
+          "P_over_b_power": 0.1100789668636864,
+          "first_positive_peak": 2,
+          "first_peak_mark_radius": 286751.31313665316,
+          "predicted_transition_radius": 20839.733249330515,
+          "peaks": [
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.8319528808085668e-11,
+              "log_width": 0.0001000222488248457,
+              "positive_height": 2.501112567726489e-09,
+              "mass": 5.8161175944728e-19,
+              "quad_reported_error": 6.457187667311182e-33
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -4.635848305350684e-13,
+              "log_width": 0.00012279920422425436,
+              "positive_height": 3.769911145449298e-09,
+              "mass": 2.009913118280844e-21,
+              "quad_reported_error": 2.231451821411539e-35
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -8.321864070900341e-13,
+              "log_width": 0.00014179630801201525,
+              "positive_height": 5.0265482520600685e-09,
+              "mass": 5.778733806520003e-24,
+              "quad_reported_error": 6.415683325178283e-38
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -4.670153153085721e-13,
+              "log_width": 0.00015853309182120774,
+              "positive_height": 6.283185317049192e-09,
+              "mass": 1.5081516077328133e-26,
+              "quad_reported_error": 1.6743846395304164e-40
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -3.752804185090967e-14,
+              "log_width": 0.00017366430098486696,
+              "positive_height": 7.539822382827735e-09,
+              "mass": 3.702236540629359e-29,
+              "quad_reported_error": 4.110308250015303e-43
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 1.6736282242453335e-13,
+              "log_width": 0.00018757888385458315,
+              "positive_height": 8.796459449395847e-09,
+              "mass": 8.712276294125215e-32,
+              "quad_reported_error": 9.672569738633746e-46
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": -3.0096798771410743e-13,
+              "log_width": 0.00020053026180360566,
+              "positive_height": 1.0053096516753526e-08,
+              "mass": 1.987773299726019e-34,
+              "quad_reported_error": 2.2068716850909484e-48
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 8.187397311864673e-14,
+              "log_width": 0.00021269446190836,
+              "positive_height": 1.1309733584900775e-08,
+              "mass": 4.429379882980351e-37,
+              "quad_reported_error": 4.917599530896268e-51
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -4.565057011298044e-13,
+              "log_width": 0.00022419964841937978,
+              "positive_height": 1.256637065383759e-08,
+              "mass": 9.687828837249723e-40,
+              "quad_reported_error": 1.0755650633742202e-53
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": 2.0673110299753608e-13,
+              "log_width": 0.00023514257499569947,
+              "positive_height": 1.3823007723563975e-08,
+              "mass": 2.0871938064152478e-42,
+              "quad_reported_error": 2.31725062073723e-56
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -3.2671659809933277e-13,
+              "log_width": 0.0002455984095984334,
+              "positive_height": 1.507964479407993e-08,
+              "mass": 4.4411241219733833e-45,
+              "quad_reported_error": 4.930638255433033e-59
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": -4.0721357572834847e-13,
+              "log_width": 0.0002556269293653144,
+              "positive_height": 1.6336281865385453e-08,
+              "mass": 9.351544891142382e-48,
+              "quad_reported_error": 1.0382300453962025e-61
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": -4.603347570500376e-13,
+              "log_width": 0.0002652766013693397,
+              "positive_height": 1.7592918937480543e-08,
+              "mass": 1.9516758153649941e-50,
+              "quad_reported_error": 2.1667954268222923e-64
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -3.332016041139664e-13,
+              "log_width": 0.0002745873694278082,
+              "positive_height": 1.88495560103652e-08,
+              "mass": 4.0420325639784725e-53,
+              "quad_reported_error": 4.487557618813557e-67
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": -4.0721357572834847e-13,
+              "log_width": 0.0002835926156697181,
+              "positive_height": 2.0106193084039426e-08,
+              "mass": 8.315534809141472e-56,
+              "quad_reported_error": 9.232098207180821e-70
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -4.603486348374338e-13,
+              "log_width": 0.0002923205772322491,
+              "positive_height": 2.1362830158503227e-08,
+              "mass": 1.70071243217181e-58,
+              "quad_reported_error": 1.888170100463393e-72
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": -3.332016041139664e-13,
+              "log_width": 0.000300795392388734,
+              "positive_height": 2.2619467233756588e-08,
+              "mass": 3.460298419975872e-61,
+              "quad_reported_error": 3.841702977931263e-75
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": -4.004440505431942e-13,
+              "log_width": 0.00030903788811258105,
+              "positive_height": 2.3876104309799516e-08,
+              "mass": 7.007812778780131e-64,
+              "quad_reported_error": 7.780235099264101e-78
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -3.4706423521371253e-13,
+              "log_width": 0.000317066183144419,
+              "positive_height": 2.513274138663202e-08,
+              "mass": 1.4133325956424069e-66,
+              "quad_reported_error": 1.5691143891354363e-80
+            }
+          ]
+        },
+        {
+          "p": 1e-12,
+          "P_estimate": 2.192371880675866e-22,
+          "P_over_b_power": 0.2871576256214019,
+          "first_positive_peak": 2,
+          "first_peak_mark_radius": 286751.31313665316,
+          "predicted_transition_radius": 190239.8665508126,
+          "peaks": [
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.8119783307359257e-11,
+              "log_width": 7.203106140773115e-06,
+              "positive_height": 1.2971184519523649e-11,
+              "mass": 2.1722148445656714e-22,
+              "quad_reported_error": 2.4116429348693644e-36
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": 2.0731189891054047e-15,
+              "log_width": 1.2279913583937358e-05,
+              "positive_height": 3.7699069431921e-11,
+              "mass": 2.009909758594414e-24,
+              "quad_reported_error": 2.2314480914103084e-38
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": 3.138680324651683e-14,
+              "log_width": 1.4179630807257484e-05,
+              "positive_height": 5.026548245792044e-11,
+              "mass": 5.7787337993055996e-27,
+              "quad_reported_error": 6.415683317168685e-41
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -3.687578001694435e-14,
+              "log_width": 1.5853309190195913e-05,
+              "positive_height": 6.283185307278283e-11,
+              "mass": 1.5081516053875043e-29,
+              "quad_reported_error": 1.6743846369266007e-43
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": 1.836193333084751e-14,
+              "log_width": 1.736643010928124e-05,
+              "positive_height": 7.539822368757626e-11,
+              "mass": 3.7022365337205916e-32,
+              "quad_reported_error": 4.1103082423450306e-46
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 1.8361933330847515e-14,
+              "log_width": 1.8757888399200976e-05,
+              "positive_height": 8.796459430244865e-11,
+              "mass": 8.71227627515751e-35,
+              "quad_reported_error": 9.672569717575363e-49
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": 1.836193333084751e-14,
+              "log_width": 2.0053026196879968e-05,
+              "positive_height": 1.005309649174e-10,
+              "mass": 1.987773294780157e-37,
+              "quad_reported_error": 2.2068716795999382e-51
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 3.5571956368831525e-15,
+              "log_width": 2.1269446212679317e-05,
+              "positive_height": 1.130973355324303e-10,
+              "mass": 4.42937987058181e-40,
+              "quad_reported_error": 4.917599517131121e-54
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": 9.599399260805188e-14,
+              "log_width": 2.2419964863416052e-05,
+              "positive_height": 1.2566370614753957e-10,
+              "mass": 9.687828807118858e-43,
+              "quad_reported_error": 1.075565060029022e-56
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 2.3514257525931158e-05,
+              "positive_height": 1.3823007676272777e-10,
+              "mass": 2.0871937992745526e-45,
+              "quad_reported_error": 2.3172506128094655e-59
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 2.4559840990275706e-05,
+              "positive_height": 1.5079644737799498e-10,
+              "mass": 4.441124105398172e-48,
+              "quad_reported_error": 4.930638237030851e-62
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 2.556269297094953e-05,
+              "positive_height": 1.6336281799334112e-10,
+              "mass": 9.35154485333192e-51,
+              "quad_reported_error": 1.0382300411983981e-64
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": 3.138680324651683e-14,
+              "log_width": 2.652766017542691e-05,
+              "positive_height": 1.7592918860876619e-10,
+              "mass": 1.9516758068669128e-53,
+              "quad_reported_error": 2.1667954173875267e-67
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": 1.2537706685960613e-13,
+              "log_width": 2.7458736985478707e-05,
+              "positive_height": 1.8849555922427022e-10,
+              "mass": 4.0420325451213204e-56,
+              "quad_reported_error": 4.487557597877912e-70
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 1.2537706685960613e-13,
+              "log_width": 2.8359261614012172e-05,
+              "positive_height": 2.0106192983985322e-10,
+              "mass": 8.315534767761024e-59,
+              "quad_reported_error": 9.232098161239292e-73
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 2.923205777474419e-05,
+              "positive_height": 2.136283004555152e-10,
+              "mass": 1.7007124231796288e-61,
+              "quad_reported_error": 1.8881700904800666e-75
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 3.0079539294976834e-05,
+              "positive_height": 2.2619467107125611e-10,
+              "mass": 3.4602984006040275e-64,
+              "quad_reported_error": 3.8417029564241945e-78
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 9.598011482086168e-14,
+              "log_width": 3.0903788876891964e-05,
+              "positive_height": 2.3876104168707595e-10,
+              "mass": 7.007812737368607e-67,
+              "quad_reported_error": 7.780235053288072e-81
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": 3.6089403897218783e-14,
+              "log_width": 3.170661838248675e-05,
+              "positive_height": 2.5132741230297483e-10,
+              "mass": 1.4133325868509798e-69,
+              "quad_reported_error": 1.5691143793749915e-83
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sigma": 1.5,
+      "a_sigma": 2.25,
+      "rows": [
+        {
+          "p": 0.001,
+          "P_estimate": 1.522584575664764e-07,
+          "P_over_b_power": 0.011068105833558396,
+          "first_positive_peak": 1,
+          "first_peak_mark_radius": 535.4916555247646,
+          "predicted_transition_radius": 12.031825601340968,
+          "peaks": [
+            {
+              "index": 1,
+              "log_center": 6.283185307179586,
+              "peak_offset": 5.227788197694044e-06,
+              "log_width": 0.22393224835555825,
+              "positive_height": 0.012602416235050946,
+              "mass": 1.5222352820104693e-07,
+              "quad_reported_error": 1.6900206589847916e-21
+            },
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": -2.0020308264982368e-11,
+              "log_width": 0.31640238365869144,
+              "positive_height": 0.02529130579170083,
+              "mass": 3.4924162794612346e-11,
+              "quad_reported_error": 3.8773609650335884e-25
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": 5.711837899833013e-10,
+              "log_width": 0.38710618855746987,
+              "positive_height": 0.03805664158508856,
+              "mass": 5.201985431499451e-15,
+              "quad_reported_error": 5.775363999815322e-29
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -3.7990317399733976e-11,
+              "log_width": 0.4465232073971513,
+              "positive_height": 0.050902436842581,
+              "mass": 6.493493060272033e-19,
+              "quad_reported_error": 7.20922550575768e-33
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": 4.036653103888291e-09,
+              "log_width": 0.49870464348538723,
+              "positive_height": 0.06382919870983142,
+              "mass": 7.357656146202762e-23,
+              "quad_reported_error": 8.168639260789104e-37
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -4.1465979885129494e-10,
+              "log_width": 0.5457304963181882,
+              "positive_height": 0.07683743751662205,
+              "mass": 7.841559181240307e-27,
+              "quad_reported_error": 8.705879551973779e-41
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 2.402633460298038e-09,
+              "log_width": 0.5888377267892722,
+              "positive_height": 0.08992766680932629,
+              "mass": 8.011405132839503e-31,
+              "quad_reported_error": 8.894446438078578e-45
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": 6.76468744641276e-10,
+              "log_width": 0.6288331560594607,
+              "positive_height": 0.10310040337118284,
+              "mass": 7.935563199136407e-35,
+              "quad_reported_error": 8.810244977049306e-49
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 2.346465632959748e-09,
+              "log_width": 0.6662778096067279,
+              "positive_height": 0.11635616724269753,
+              "mass": 7.676844954571323e-39,
+              "quad_reported_error": 8.523010025042547e-53
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -1.619119610516973e-09,
+              "log_width": 0.7015806080139617,
+              "positive_height": 0.12969548174217382,
+              "mass": 7.289376191218334e-43,
+              "quad_reported_error": 8.092833282645023e-57
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -1.5920899086844987e-09,
+              "log_width": 0.7350505871756452,
+              "positive_height": 0.14311887348637253,
+              "mass": 6.817826012983339e-47,
+              "quad_reported_error": 7.569307417502433e-61
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": 2.3069206979863676e-10,
+              "log_width": 0.766928097377193,
+              "positive_height": 0.15662687241130208,
+              "mass": 6.297823390533857e-51,
+              "quad_reported_error": 6.991988533193556e-65
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 2.8913006420453117e-09,
+              "log_width": 0.7974044841535779,
+              "positive_height": 0.1702200117931394,
+              "mass": 5.756925305248314e-55,
+              "quad_reported_error": 6.391471024933885e-69
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": -1.8376174309354216e-10,
+              "log_width": 0.8266350586584247,
+              "positive_height": 0.18389882826928297,
+              "mass": 5.215787009672032e-59,
+              "quad_reported_error": 5.790686829678684e-73
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -7.726814336043779e-11,
+              "log_width": 0.8547479593377376,
+              "positive_height": 0.19766386185953863,
+              "mass": 4.6893453568286854e-63,
+              "quad_reported_error": 5.2062191855702765e-77
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 1.920322044394965e-09,
+              "log_width": 0.8818503922841929,
+              "positive_height": 0.21151565598743857,
+              "mass": 4.187918103934736e-67,
+              "quad_reported_error": 4.649523104232873e-81
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -4.1500594249993555e-10,
+              "log_width": 0.908033140234129,
+              "positive_height": 0.22545475750169505,
+              "mass": 3.718175126062436e-71,
+              "quad_reported_error": 4.128003634543061e-85
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 2.8825370557853754e-09,
+              "log_width": 0.933373893645506,
+              "positive_height": 0.23948171669778892,
+              "mass": 3.2839677276080364e-75,
+              "quad_reported_error": 3.645936583316396e-89
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 1.2999260325100086e-09,
+              "log_width": 0.9579397595926127,
+              "positive_height": 0.253597087339695,
+              "mass": 2.8870189432988405e-79,
+              "quad_reported_error": 3.2052349033793617e-93
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": 6.4516452564196005e-09,
+              "log_width": 0.9817891837898378,
+              "positive_height": 0.26780142668174334,
+              "mass": 2.527486324950258e-83,
+              "quad_reported_error": 2.806073512384997e-97
+            }
+          ]
+        },
+        {
+          "p": 0.0001,
+          "P_estimate": 4.776517271310179e-09,
+          "P_over_b_power": 0.03232146760744987,
+          "first_positive_peak": 1,
+          "first_peak_mark_radius": 535.4916555247646,
+          "predicted_transition_radius": 32.95051144911304,
+          "peaks": [
+            {
+              "index": 1,
+              "log_center": 6.283185307179586,
+              "peak_offset": 5.230912592521406e-06,
+              "log_width": 0.07079182237333553,
+              "positive_height": 0.001253542405036318,
+              "mass": 4.775422019305317e-09,
+              "quad_reported_error": 5.301783478134722e-23
+            },
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.9658498340935095e-10,
+              "log_width": 0.10024413207952433,
+              "positive_height": 0.002514853896499985,
+              "mass": 1.095089556252837e-12,
+              "quad_reported_error": 1.2157936393784452e-26
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -7.989754321029923e-11,
+              "log_width": 0.12276062947066096,
+              "positive_height": 0.003773466456529106,
+              "mass": 1.624284164186735e-16,
+              "quad_reported_error": 1.8033176776141412e-30
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": 2.3874424595691534e-10,
+              "log_width": 0.14173691933647256,
+              "positive_height": 0.005032870062460472,
+              "mass": 2.0190428892350125e-20,
+              "quad_reported_error": 2.24158790333441e-34
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -4.3905076678606244e-10,
+              "log_width": 0.15845009643373453,
+              "positive_height": 0.006293065223663438,
+              "mass": 2.2781690184249182e-24,
+              "quad_reported_error": 2.5292756982430367e-38
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -2.0282068285438446e-10,
+              "log_width": 0.17355520432482296,
+              "positive_height": 0.0075540524376431694,
+              "mass": 2.4178710543731765e-28,
+              "quad_reported_error": 2.6843761151398043e-42
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": -8.977578928388738e-12,
+              "log_width": 0.1874414108402997,
+              "positive_height": 0.008815832202217481,
+              "mass": 2.4599631096249402e-32,
+              "quad_reported_error": 2.7311076840341065e-46
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": -3.3613264638484655e-10,
+              "log_width": 0.2003623074292194,
+              "positive_height": 0.010078405015517074,
+              "mass": 2.4265639250542245e-36,
+              "quad_reported_error": 2.6940271403199926e-50
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": -9.1961657392523e-11,
+              "log_width": 0.2124940580340823,
+              "positive_height": 0.011341771375985736,
+              "mass": 2.337737215950527e-40,
+              "quad_reported_error": 2.595409682671387e-54
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": 5.825152745024535e-10,
+              "log_width": 0.22396494014035045,
+              "positive_height": 0.012605931782380522,
+              "mass": 2.2105841159301877e-44,
+              "quad_reported_error": 2.4542413833763406e-58
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": 9.54934937235376e-10,
+              "log_width": 0.23487180312942746,
+              "positive_height": 0.013870886733771981,
+              "mass": 2.0590701355261532e-48,
+              "quad_reported_error": 2.2860270737791768e-62
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": 4.462484108444999e-10,
+              "log_width": 0.24528989728390765,
+              "positive_height": 0.01513663672954433,
+              "mass": 1.894213800003257e-52,
+              "quad_reported_error": 2.1029997743263273e-66
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 9.908738253254899e-10,
+              "log_width": 0.255279071518159,
+              "positive_height": 0.016403182269395647,
+              "mass": 1.7244361529975017e-56,
+              "quad_reported_error": 1.9145087215538554e-70
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": 4.475800255562344e-10,
+              "log_width": 0.26488785621936406,
+              "positive_height": 0.017670523853338088,
+              "mass": 1.555962251150683e-60,
+              "quad_reported_error": 1.727465116675079e-74
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": 5.331684335389338e-10,
+              "log_width": 0.2741562516010655,
+              "positive_height": 0.018938661981698073,
+              "mass": 1.3932169584117141e-64,
+              "quad_reported_error": 1.5467815455269142e-78
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 4.2975833766736827e-10,
+              "log_width": 0.28311769044706614,
+              "positive_height": 0.020207597155116486,
+              "mass": 1.2391864233572518e-68,
+              "quad_reported_error": 1.3757732990141178e-82
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": 3.0293208690647434e-10,
+              "log_width": 0.29180045572192714,
+              "positive_height": 0.02147732987454887,
+              "mass": 1.0957331789655952e-72,
+              "quad_reported_error": 1.216508204133321e-86
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 8.8661726465194e-11,
+              "log_width": 0.300228727421282,
+              "positive_height": 0.022747860641265622,
+              "mass": 9.638620788578443e-77,
+              "quad_reported_error": 1.0701018725110471e-90
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 3.2960157959209324e-10,
+              "log_width": 0.30842337071520687,
+              "positive_height": 0.024019189956852205,
+              "mass": 8.439392641992847e-81,
+              "quad_reported_error": 9.36960802499259e-95
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -4.2822320031251726e-11,
+              "log_width": 0.3164025394863719,
+              "positive_height": 0.025291318323209338,
+              "mass": 7.358687979320104e-85,
+              "quad_reported_error": 8.169784825673546e-99
+            }
+          ]
+        },
+        {
+          "p": 1e-05,
+          "P_estimate": 1.4534745013443702e-10,
+          "P_over_b_power": 0.10586188135411775,
+          "first_positive_peak": 1,
+          "first_peak_mark_radius": 535.4916555247646,
+          "predicted_transition_radius": 93.19812035693121,
+          "peaks": [
+            {
+              "index": 1,
+              "log_center": 6.283185307179586,
+              "peak_offset": 5.230880762806495e-06,
+              "log_width": 0.022106305512930913,
+              "positive_height": 0.0001221801098118707,
+              "mass": 1.4531284458934608e-10,
+              "quad_reported_error": 1.6132966583686912e-24
+            },
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 2.4642647655062775e-11,
+              "log_width": 0.03170595355371601,
+              "positive_height": 0.00025134319214006103,
+              "mass": 3.460041454491453e-14,
+              "quad_reported_error": 3.841417688933927e-28
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -9.700150944718557e-11,
+              "log_width": 0.03883129830112843,
+              "positive_height": 0.00037702665122028254,
+              "mass": 5.129908574786153e-18,
+              "quad_reported_error": 5.695342613949609e-32
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -5.648655372396402e-11,
+              "log_width": 0.04483805150196228,
+              "positive_height": 0.0005027179953094685,
+              "mass": 6.373957047715431e-22,
+              "quad_reported_error": 7.076513872345459e-36
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -3.6227431772092317e-10,
+              "log_width": 0.050129940596363345,
+              "positive_height": 0.000628417237066786,
+              "mass": 7.188951505708213e-26,
+              "quad_reported_error": 7.981339484550945e-40
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": 1.2773212297473552e-10,
+              "log_width": 0.05491402346747542,
+              "positive_height": 0.0007541243769885186,
+              "mass": 7.626562339047278e-30,
+              "quad_reported_error": 8.467185107549378e-44
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 1.6151845411121392e-10,
+              "log_width": 0.059313303318880475,
+              "positive_height": 0.000879839415570938,
+              "mass": 7.756046601873323e-34,
+              "quad_reported_error": 8.610941517465469e-48
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": 2.1135895881789144e-11,
+              "log_width": 0.063407924397168,
+              "positive_height": 0.0010055623533103473,
+              "mass": 7.647504315004124e-38,
+              "quad_reported_error": 8.490435371437814e-52
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 2.5265639553627035e-12,
+              "log_width": 0.06725355567696083,
+              "positive_height": 0.0011312931907030807,
+              "mass": 7.364443154431702e-42,
+              "quad_reported_error": 8.176174353593194e-56
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -7.758710365821845e-11,
+              "log_width": 0.0708907298286459,
+              "positive_height": 0.0012570319282455035,
+              "mass": 6.960934535213465e-46,
+              "quad_reported_error": 7.7281897939024e-60
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -1.576173943055789e-10,
+              "log_width": 0.07435004606735779,
+              "positive_height": 0.0013827785664340126,
+              "mass": 6.481088860232393e-50,
+              "quad_reported_error": 7.195454077271616e-64
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -3.257340223470186e-10,
+              "log_width": 0.07765527719004722,
+              "positive_height": 0.0015085331057650357,
+              "mass": 5.959670041713567e-54,
+              "quad_reported_error": 6.616562899479168e-68
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 1.1753332194353213e-10,
+              "log_width": 0.08082532865323819,
+              "positive_height": 0.0016342955467350323,
+              "mass": 5.4232143839266384e-58,
+              "quad_reported_error": 6.020977476513687e-72
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": 4.910843133594338e-11,
+              "log_width": 0.0838755290896482,
+              "positive_height": 0.0017600658898404915,
+              "mass": 4.891310076739777e-62,
+              "quad_reported_error": 5.4304450677775415e-76
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": 2.5467085777308867e-10,
+              "log_width": 0.08681851162330582,
+              "positive_height": 0.0018858441355779354,
+              "mass": 4.377855542367551e-66,
+              "quad_reported_error": 4.860396021619308e-80
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 4.397647193528474e-10,
+              "log_width": 0.08966483420877083,
+              "positive_height": 0.0020116302844439176,
+              "mass": 3.8922068130856075e-70,
+              "quad_reported_error": 4.321217620490546e-84
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -1.0116812450358877e-10,
+              "log_width": 0.09242342765878453,
+              "positive_height": 0.0021374243369350204,
+              "mass": 3.440176400704066e-74,
+              "quad_reported_error": 3.819363048833753e-88
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": -5.914202250453077e-10,
+              "log_width": 0.09510192648181245,
+              "positive_height": 0.002263226293547859,
+              "mass": 3.0248753518052874e-78,
+              "quad_reported_error": 3.35828626219535e-92
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 1.810479369210291e-10,
+              "log_width": 0.09770691794993927,
+              "positive_height": 0.00238903615477908,
+              "mass": 2.647405833669208e-82,
+              "quad_reported_error": 2.939210912066512e-96
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": 2.741923957101904e-10,
+              "log_width": 0.10024413282033134,
+              "positive_height": 0.0025148539211253605,
+              "mass": 2.307419230026481e-86,
+              "quad_reported_error": 2.5617499566382496e-100
+            }
+          ]
+        },
+        {
+          "p": 1e-06,
+          "P_estimate": 2.944599290063132e-12,
+          "P_over_b_power": 0.2530466487781354,
+          "first_positive_peak": 1,
+          "first_peak_mark_radius": 535.4916555247646,
+          "predicted_transition_radius": 269.0397993802069,
+          "peaks": [
+            {
+              "index": 1,
+              "log_center": 6.283185307179586,
+              "peak_offset": 5.230935671860518e-06,
+              "log_width": 0.006026243295256908,
+              "positive_height": 9.079063053766964e-06,
+              "mass": 2.9435050601811008e-12,
+              "quad_reported_error": 3.267947090913715e-26
+            },
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": -3.274877829850822e-11,
+              "log_width": 0.01002648967294374,
+              "positive_height": 2.5132886981328127e-05,
+              "mass": 1.094067660561619e-15,
+              "quad_reported_error": 1.2146591072532897e-29
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -1.91536468475293e-11,
+              "log_width": 0.012279881916873157,
+              "positive_height": 3.7699467151007154e-05,
+              "mass": 1.622013146312364e-19,
+              "quad_reported_error": 1.800796341280679e-33
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -8.48154811372543e-11,
+              "log_width": 0.01417957141181297,
+              "positive_height": 5.0266114117385e-05,
+              "mass": 2.0152803009569407e-23,
+              "quad_reported_error": 2.23741059119591e-37
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": 2.3264348407983918e-12,
+              "log_width": 0.015853226182813693,
+              "positive_height": 6.283284004254007e-05,
+              "mass": 2.27286407535783e-27,
+              "quad_reported_error": 2.52338602830563e-41
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -3.426469214285353e-11,
+              "log_width": 0.01736632099309692,
+              "positive_height": 7.539964492701088e-05,
+              "mass": 2.411117184539155e-31,
+              "quad_reported_error": 2.676877813344752e-45
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 6.041548141790827e-11,
+              "log_width": 0.01875775089712843,
+              "positive_height": 8.796652877129356e-05,
+              "mass": 2.4519493111343837e-35,
+              "quad_reported_error": 2.7222105804351843e-49
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": 3.6697782481466775e-11,
+              "log_width": 0.02005285820162167,
+              "positive_height": 0.00010053349157588423,
+              "mass": 2.417532901199796e-39,
+              "quad_reported_error": 2.684000689700867e-53
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": -7.343179561107036e-12,
+              "log_width": 0.021269245751613305,
+              "positive_height": 0.00011310053334127902,
+              "mass": 2.3279527536318623e-43,
+              "quad_reported_error": 2.5845467473216286e-57
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -2.69106656383297e-11,
+              "log_width": 0.0224197300849949,
+              "positive_height": 0.00012566765406797406,
+              "mass": 2.2003075186581143e-47,
+              "quad_reported_error": 2.4428320684700848e-61
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -1.4927407319559642e-11,
+              "log_width": 0.023513986662818894,
+              "positive_height": 0.00013823485375646545,
+              "mass": 2.0485444672300305e-51,
+              "quad_reported_error": 2.274341234487254e-65
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -2.3764152323775255e-11,
+              "log_width": 0.02455953236380285,
+              "positive_height": 0.00015080213240724932,
+              "mass": 1.8836543888746967e-55,
+              "quad_reported_error": 2.0912764729649164e-69
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": -2.4743944678143422e-11,
+              "log_width": 0.025562344973279024,
+              "positive_height": 0.00016336949002082187,
+              "mass": 1.7140258451121414e-59,
+              "quad_reported_error": 1.902950958046092e-73
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": -2.0114175583371155e-11,
+              "log_width": 0.026527271261712646,
+              "positive_height": 0.00017593692659767914,
+              "mass": 1.545850092256863e-63,
+              "quad_reported_error": 1.7162383650424918e-77
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -6.632915455868516e-11,
+              "log_width": 0.027458305667100003,
+              "positive_height": 0.00018850444213831737,
+              "mass": 1.3835192182907584e-67,
+              "quad_reported_error": 1.536014891157798e-81
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 7.508691119396456e-11,
+              "log_width": 0.028358786452873534,
+              "positive_height": 0.0002010720366432327,
+              "mass": 1.2299891107977754e-71,
+              "quad_reported_error": 1.365562230845913e-85
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": 2.9707349100294286e-12,
+              "log_width": 0.02923153737846125,
+              "positive_height": 0.00021363971011292122,
+              "mass": 1.087095404005127e-75,
+              "quad_reported_error": 1.2069183474906786e-89
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 2.53054897410374e-11,
+              "log_width": 0.03007897231280528,
+              "positive_height": 0.00022620746254787907,
+              "mass": 9.558197942968054e-80,
+              "quad_reported_error": 1.0611731430207943e-93
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 2.5278210412639106e-11,
+              "log_width": 0.030903173991334444,
+              "positive_height": 0.00023877529394860246,
+              "mass": 8.36509059720461e-84,
+              "quad_reported_error": 9.287116184091959e-98
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -1.7937440735502648e-11,
+              "log_width": 0.03170595432313891,
+              "positive_height": 0.00025134320431558757,
+              "mass": 7.290515303225679e-88,
+              "quad_reported_error": 8.094097951023204e-102
+            }
+          ]
+        },
+        {
+          "p": 1e-07,
+          "P_estimate": 3.4602067573175904e-17,
+          "P_over_b_power": 0.00037380590730240834,
+          "first_positive_peak": 2,
+          "first_peak_mark_radius": 286751.31313665316,
+          "predicted_transition_radius": 787.6678795236079,
+          "peaks": [
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.1874356215572639e-11,
+              "log_width": 0.003170653502636579,
+              "positive_height": 2.513263540437196e-06,
+              "mass": 3.459693774515144e-17,
+              "quad_reported_error": 3.8410316866190276e-31
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": 1.4098889725933772e-12,
+              "log_width": 0.0038832506051300906,
+              "positive_height": 3.7699147373251388e-06,
+              "mass": 5.129190675809073e-21,
+              "quad_reported_error": 5.6945455859759e-35
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": 4.625386606233991e-12,
+              "log_width": 0.0044839910948679725,
+              "positive_height": 5.026554562295753e-06,
+              "mass": 6.372767762834469e-25,
+              "quad_reported_error": 7.075193500887776e-39
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": 4.8633814068204986e-12,
+              "log_width": 0.005013253924327587,
+              "positive_height": 6.283195176794293e-06,
+              "mass": 7.187274877869044e-29,
+              "quad_reported_error": 7.979478053720173e-43
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -4.174245644865929e-12,
+              "log_width": 0.005491743946616164,
+              "positive_height": 7.539836580863665e-06,
+              "mass": 7.624427989652402e-33,
+              "quad_reported_error": 8.464815503708591e-47
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 2.272889721670618e-12,
+              "log_width": 0.005931760795506086,
+              "positive_height": 8.796478774504366e-06,
+              "mass": 7.753514342381582e-37,
+              "quad_reported_error": 8.608130144673411e-51
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": -8.266376755862014e-12,
+              "log_width": 0.00634131836367602,
+              "positive_height": 1.005312175771689e-05,
+              "mass": 7.644650907573097e-41,
+              "quad_reported_error": 8.487267452809252e-55
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 1.43314251044026e-11,
+              "log_width": 0.00672598312058355,
+              "positive_height": 1.1309765530501735e-05,
+              "mass": 7.361351999284374e-45,
+              "quad_reported_error": 8.172742481975942e-59
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -1.797303365055934e-11,
+              "log_width": 0.007089807979187032,
+              "positive_height": 1.25664100928594e-05,
+              "mass": 6.957688223370443e-49,
+              "quad_reported_error": 7.724585663749166e-63
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -1.3227991947149988e-13,
+              "log_width": 0.007435852561719608,
+              "positive_height": 1.3823055444790375e-05,
+              "mass": 6.477764197052236e-53,
+              "quad_reported_error": 7.191762959659882e-67
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -4.658812854470161e-10,
+              "log_width": 0.007766493890550112,
+              "positive_height": 1.5079701586294946e-05,
+              "mass": 5.956335049999272e-57,
+              "quad_reported_error": 6.612860314891024e-71
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 5.749711348739039e-12,
+              "log_width": 0.0080836222869951,
+              "positive_height": 1.6336348517374256e-05,
+              "mass": 5.419926808488222e-61,
+              "quad_reported_error": 6.017327534566765e-75
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": 4.10268068601186e-12,
+              "log_width": 0.008388770416460209,
+              "positive_height": 1.7592996238028145e-05,
+              "mass": 4.888116972201727e-65,
+              "quad_reported_error": 5.426900009599364e-79
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -4.658655736623012e-10,
+              "log_width": 0.00868320141514247,
+              "positive_height": 1.8849644748257115e-05,
+              "mass": 4.374793600816884e-69,
+              "quad_reported_error": 4.8569965836097e-83
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": -4.659435991222847e-10,
+              "log_width": 0.008967970920239269,
+              "positive_height": 2.01062940480621e-05,
+              "mass": 3.8893031621548154e-73,
+              "quad_reported_error": 4.317993920371704e-87
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -4.659435965670423e-10,
+              "log_width": 0.009243971869876518,
+              "positive_height": 2.1362944137443373e-05,
+              "mass": 3.4374496687221005e-77,
+              "quad_reported_error": 3.816335768205393e-91
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 1.2814745503209753e-11,
+              "log_width": 0.009511967584594206,
+              "positive_height": 2.2619595016401647e-05,
+              "mass": 3.022336852138237e-81,
+              "quad_reported_error": 3.3554679614169885e-95
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 6.914196537054209e-12,
+              "log_width": 0.009772616672323063,
+              "positive_height": 2.3876246684936993e-05,
+              "mass": 2.6450607650803575e-85,
+              "quad_reported_error": 2.9366073629248447e-99
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -5.434723284013765e-12,
+              "log_width": 0.010026492099057215,
+              "positive_height": 2.513289914305011e-05,
+              "mass": 2.3052678247214045e-89,
+              "quad_reported_error": 2.5593614169332526e-103
+            }
+          ]
+        },
+        {
+          "p": 1e-08,
+          "P_estimate": 1.0941410556038195e-18,
+          "P_over_b_power": 0.0015564513271940604,
+          "first_positive_peak": 2,
+          "first_peak_mark_radius": 286751.31313665316,
+          "predicted_transition_radius": 2329.9530089232803,
+          "peaks": [
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.823959713253548e-11,
+              "log_width": 0.0010026270297407431,
+              "positive_height": 2.513152665203137e-07,
+              "mass": 1.0939788364046288e-18,
+              "quad_reported_error": 1.2145604926290564e-32
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -4.668435724627029e-11,
+              "log_width": 0.001227992010889478,
+              "positive_height": 3.7699115391893963e-07,
+              "mass": 1.6219904449070724e-22,
+              "quad_reported_error": 1.8007711376578334e-36
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -4.664825808514652e-11,
+              "log_width": 0.0014179630213281469,
+              "positive_height": 5.026548877398381e-07,
+              "mass": 2.01524269420531e-26,
+              "quad_reported_error": 2.237368839314369e-40
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -4.6672650814846545e-11,
+              "log_width": 0.0015853308360346588,
+              "positive_height": 6.283186294140109e-07,
+              "mass": 2.2728110587089256e-30,
+              "quad_reported_error": 2.523327168001328e-44
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -2.660078906143573e-13,
+              "log_width": 0.0017366429018233454,
+              "positive_height": 7.539823789838717e-07,
+              "mass": 2.4110496949466907e-34,
+              "quad_reported_error": 2.676802884845276e-48
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": -2.578539173536706e-13,
+              "log_width": 0.0018757887024313997,
+              "positive_height": 8.796461364494168e-07,
+              "mass": 2.4518692401447475e-38,
+              "quad_reported_error": 2.7221216837788858e-52
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": -4.663183825619677e-11,
+              "log_width": 0.0020053024517089654,
+              "positive_height": 1.0053099018106467e-06,
+              "mass": 2.4174426762852346e-42,
+              "quad_reported_error": 2.6839005199233264e-56
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": -4.66318265605824e-11,
+              "log_width": 0.0021269444206249806,
+              "positive_height": 1.1309736750675663e-06,
+              "mass": 2.3278550120865235e-46,
+              "quad_reported_error": 2.5844382324075306e-60
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -4.663184669874772e-11,
+              "log_width": 0.0022419962517775628,
+              "positive_height": 1.2566374562201738e-06,
+              "mass": 2.200204872111493e-50,
+              "quad_reported_error": 2.4427181079106275e-64
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": -4.6616299765355136e-11,
+              "log_width": 0.0023514254818048086,
+              "positive_height": 1.38230124526847e-06,
+              "mass": 2.048439344296713e-54,
+              "quad_reported_error": 2.274224524586269e-68
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -1.3411005080265958e-12,
+              "log_width": 0.0024559837904435107,
+              "positive_height": 1.5079650422124573e-06,
+              "mass": 1.8835489404034438e-58,
+              "quad_reported_error": 2.0911594016442202e-72
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": -4.663068033633083e-11,
+              "log_width": 0.0025562689491339264,
+              "positive_height": 1.6336288470521298e-06,
+              "mass": 1.7139218969133286e-62,
+              "quad_reported_error": 1.9028355523624018e-76
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": -1.0434254620793124e-12,
+              "log_width": 0.0026527656286668227,
+              "positive_height": 1.7592926597874965e-06,
+              "mass": 1.5457491320825856e-66,
+              "quad_reported_error": 1.716126276732439e-80
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -8.455093166257055e-13,
+              "log_width": 0.002745873267270495,
+              "positive_height": 1.8849564804185512e-06,
+              "mass": 1.3834224062077144e-70,
+              "quad_reported_error": 1.5359074081541404e-84
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": -4.6687747165205476e-11,
+              "log_width": 0.0028359256862848605,
+              "positive_height": 2.0106203089452954e-06,
+              "mass": 1.2298973044336032e-74,
+              "quad_reported_error": 1.365460305306602e-88
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -4.666421938403077e-11,
+              "log_width": 0.0029232052571319,
+              "positive_height": 2.1362841453677328e-06,
+              "mass": 1.0870091922375047e-78,
+              "quad_reported_error": 1.2068226332012706e-92
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": -4.6687746794745976e-11,
+              "log_width": 0.0030079533625731398,
+              "positive_height": 2.261947989685862e-06,
+              "mass": 9.557395347092749e-83,
+              "quad_reported_error": 1.0610840369787708e-96
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": -4.666423108862272e-11,
+              "log_width": 0.003090378272390345,
+              "positive_height": 2.3876118418996835e-06,
+              "mass": 8.364349165628878e-87,
+              "quad_reported_error": 9.286293029685398e-101
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -4.7196240795059764e-11,
+              "log_width": 0.0031706611740229883,
+              "positive_height": 2.5132757020091982e-06,
+              "mass": 7.289835108157282e-91,
+              "quad_reported_error": 8.093342782797033e-105
+            }
+          ]
+        },
+        {
+          "p": 1e-10,
+          "P_estimate": 1.0862888723591534e-21,
+          "P_over_b_power": 0.029577402485255082,
+          "first_positive_peak": 2,
+          "first_peak_mark_radius": 286751.31313665316,
+          "predicted_transition_radius": 20839.733249330515,
+          "peaks": [
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.8319528808085668e-11,
+              "log_width": 0.0001000222488248457,
+              "positive_height": 2.501112567726489e-09,
+              "mass": 1.0861266531853773e-21,
+              "quad_reported_error": 1.205842818025468e-35
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": -4.635848305350684e-13,
+              "log_width": 0.00012279920422425436,
+              "positive_height": 3.769911145449298e-09,
+              "mass": 1.621990190799252e-25,
+              "quad_reported_error": 1.8007708555414805e-39
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": -8.321864070900341e-13,
+              "log_width": 0.00014179630801201525,
+              "positive_height": 5.0265482520600685e-09,
+              "mass": 2.015242318139619e-29,
+              "quad_reported_error": 2.23736842179758e-43
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -4.670153153085721e-13,
+              "log_width": 0.00015853309182120774,
+              "positive_height": 6.283185317049192e-09,
+              "mass": 2.272810528545711e-33,
+              "quad_reported_error": 2.52332657940192e-47
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": -3.752804185090967e-14,
+              "log_width": 0.00017366430098486696,
+              "positive_height": 7.539822382827735e-09,
+              "mass": 2.411049020055674e-37,
+              "quad_reported_error": 2.67680213556573e-51
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 1.6736282242453335e-13,
+              "log_width": 0.00018757888385458315,
+              "positive_height": 8.796459449395847e-09,
+              "mass": 2.4518684394415445e-41,
+              "quad_reported_error": 2.722120794819754e-55
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": -3.0096798771410743e-13,
+              "log_width": 0.00020053026180360566,
+              "positive_height": 1.0053096516753526e-08,
+              "mass": 2.4174417740446128e-45,
+              "quad_reported_error": 2.6838995182350142e-59
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 8.187397311864673e-14,
+              "log_width": 0.00021269446190836,
+              "positive_height": 1.1309733584900775e-08,
+              "mass": 2.327854034681371e-49,
+              "quad_reported_error": 2.5844371472698263e-63
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": -4.565057011298044e-13,
+              "log_width": 0.00022419964841937978,
+              "positive_height": 1.256637065383759e-08,
+              "mass": 2.200203845657955e-53,
+              "quad_reported_error": 2.4427169683182757e-67
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": 2.0673110299753608e-13,
+              "log_width": 0.00023514257499569947,
+              "positive_height": 1.3823007723563975e-08,
+              "mass": 2.0484382930807407e-57,
+              "quad_reported_error": 2.2742233575020928e-71
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": -3.2671659809933277e-13,
+              "log_width": 0.0002455984095984334,
+              "positive_height": 1.507964479407993e-08,
+              "mass": 1.883547885933272e-61,
+              "quad_reported_error": 2.0911582309471562e-75
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": -4.0721357572834847e-13,
+              "log_width": 0.0002556269293653144,
+              "positive_height": 1.6336281865385453e-08,
+              "mass": 1.7139208574468142e-65,
+              "quad_reported_error": 1.9028343983227438e-79
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": -4.603347570500376e-13,
+              "log_width": 0.0002652766013693397,
+              "positive_height": 1.7592918937480543e-08,
+              "mass": 1.5457481224969647e-69,
+              "quad_reported_error": 1.7161251558672374e-83
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": -3.332016041139664e-13,
+              "log_width": 0.0002745873694278082,
+              "positive_height": 1.88495560103652e-08,
+              "mass": 1.3834214381033879e-73,
+              "quad_reported_error": 1.535906333342427e-87
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": -4.0721357572834847e-13,
+              "log_width": 0.0002835926156697181,
+              "positive_height": 2.0106193084039426e-08,
+              "mass": 1.2298963863866074e-77,
+              "quad_reported_error": 1.3654592860696894e-91
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": -4.603486348374338e-13,
+              "log_width": 0.0002923205772322491,
+              "positive_height": 2.1362830158503227e-08,
+              "mass": 1.087008330136401e-81,
+              "quad_reported_error": 1.2068216760767756e-95
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": -3.332016041139664e-13,
+              "log_width": 0.000300795392388734,
+              "positive_height": 2.2619467233756588e-08,
+              "mass": 9.557387321297022e-86,
+              "quad_reported_error": 1.0610831459364502e-99
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": -4.004440505431942e-13,
+              "log_width": 0.00030903788811258105,
+              "positive_height": 2.3876104309799516e-08,
+              "mass": 8.364341751471725e-90,
+              "quad_reported_error": 9.286284798317417e-104
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": -3.4706423521371253e-13,
+              "log_width": 0.000317066183144419,
+              "positive_height": 2.513274138663202e-08,
+              "mass": 7.289828306359497e-94,
+              "quad_reported_error": 8.093335231284523e-108
+            }
+          ]
+        },
+        {
+          "p": 1e-12,
+          "P_estimate": 4.058109012187695e-25,
+          "P_over_b_power": 0.23183585639213733,
+          "first_positive_peak": 2,
+          "first_peak_mark_radius": 286751.31313665316,
+          "predicted_transition_radius": 190239.8665508126,
+          "peaks": [
+            {
+              "index": 2,
+              "log_center": 12.566370614359172,
+              "peak_offset": 1.8119783307359257e-11,
+              "log_width": 7.203106140773115e-06,
+              "positive_height": 1.2971184519523649e-11,
+              "mass": 4.056486823161941e-25,
+              "quad_reported_error": 4.5036050701629426e-39
+            },
+            {
+              "index": 3,
+              "log_center": 18.84955592153876,
+              "peak_offset": 2.0731189891054047e-15,
+              "log_width": 1.2279913583937358e-05,
+              "positive_height": 3.7699069431921e-11,
+              "mass": 1.6219874787918097e-28,
+              "quad_reported_error": 1.800767844608375e-42
+            },
+            {
+              "index": 4,
+              "log_center": 25.132741228718345,
+              "peak_offset": 3.138680324651683e-14,
+              "log_width": 1.4179630807257484e-05,
+              "positive_height": 5.026548245792044e-11,
+              "mass": 2.015242314370157e-32,
+              "quad_reported_error": 2.237368417612636e-46
+            },
+            {
+              "index": 5,
+              "log_center": 31.41592653589793,
+              "peak_offset": -3.687578001694435e-14,
+              "log_width": 1.5853309190195913e-05,
+              "positive_height": 6.283185307278283e-11,
+              "mass": 2.2728105232440805e-36,
+              "quad_reported_error": 2.523326573515928e-50
+            },
+            {
+              "index": 6,
+              "log_center": 37.69911184307752,
+              "peak_offset": 1.836193333084751e-14,
+              "log_width": 1.736643010928124e-05,
+              "positive_height": 7.539822368757626e-11,
+              "mass": 2.4110490133067635e-40,
+              "quad_reported_error": 2.676802128072935e-54
+            },
+            {
+              "index": 7,
+              "log_center": 43.982297150257104,
+              "peak_offset": 1.8361933330847515e-14,
+              "log_width": 1.8757888399200976e-05,
+              "positive_height": 8.796459430244865e-11,
+              "mass": 2.451868431434515e-44,
+              "quad_reported_error": 2.7221207859301657e-58
+            },
+            {
+              "index": 8,
+              "log_center": 50.26548245743669,
+              "peak_offset": 1.836193333084751e-14,
+              "log_width": 2.0053026196879968e-05,
+              "positive_height": 1.005309649174e-10,
+              "mass": 2.4174417650222014e-48,
+              "quad_reported_error": 2.683899508218125e-62
+            },
+            {
+              "index": 9,
+              "log_center": 56.548667764616276,
+              "peak_offset": 3.5571956368831525e-15,
+              "log_width": 2.1269446212679317e-05,
+              "positive_height": 1.130973355324303e-10,
+              "mass": 2.3278540249073217e-52,
+              "quad_reported_error": 2.584437136418451e-66
+            },
+            {
+              "index": 10,
+              "log_center": 62.83185307179586,
+              "peak_offset": 9.599399260805188e-14,
+              "log_width": 2.2419964863416052e-05,
+              "positive_height": 1.2566370614753957e-10,
+              "mass": 2.2002038353934202e-56,
+              "quad_reported_error": 2.442716956922353e-70
+            },
+            {
+              "index": 11,
+              "log_center": 69.11503837897544,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 2.3514257525931158e-05,
+              "positive_height": 1.3823007676272777e-10,
+              "mass": 2.048438282568583e-60,
+              "quad_reported_error": 2.2742233458312538e-74
+            },
+            {
+              "index": 12,
+              "log_center": 75.39822368615503,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 2.4559840990275706e-05,
+              "positive_height": 1.5079644737799498e-10,
+              "mass": 1.8835478753885774e-64,
+              "quad_reported_error": 2.0911582192401936e-78
+            },
+            {
+              "index": 13,
+              "log_center": 81.68140899333463,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 2.556269297094953e-05,
+              "positive_height": 1.6336281799334112e-10,
+              "mass": 1.7139208470521433e-68,
+              "quad_reported_error": 1.9028343867823407e-82
+            },
+            {
+              "index": 14,
+              "log_center": 87.96459430051421,
+              "peak_offset": 3.138680324651683e-14,
+              "log_width": 2.652766017542691e-05,
+              "positive_height": 1.7592918860876619e-10,
+              "mass": 1.545748112401111e-72,
+              "quad_reported_error": 1.7161251446585876e-86
+            },
+            {
+              "index": 15,
+              "log_center": 94.24777960769379,
+              "peak_offset": 1.2537706685960613e-13,
+              "log_width": 2.7458736985478707e-05,
+              "positive_height": 1.8849555922427022e-10,
+              "mass": 1.3834214284223492e-76,
+              "quad_reported_error": 1.535906322594315e-90
+            },
+            {
+              "index": 16,
+              "log_center": 100.53096491487338,
+              "peak_offset": 1.2537706685960613e-13,
+              "log_width": 2.8359261614012172e-05,
+              "positive_height": 2.0106192983985322e-10,
+              "mass": 1.2298963772061474e-80,
+              "quad_reported_error": 1.3654592758773315e-94
+            },
+            {
+              "index": 17,
+              "log_center": 106.81415022205297,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 2.923205777474419e-05,
+              "positive_height": 2.136283004555152e-10,
+              "mass": 1.087008321515384e-84,
+              "quad_reported_error": 1.2068216665055243e-98
+            },
+            {
+              "index": 18,
+              "log_center": 113.09733552923255,
+              "peak_offset": 1.0053542239656349e-14,
+              "log_width": 3.0079539294976834e-05,
+              "positive_height": 2.2619467107125611e-10,
+              "mass": 9.557387241039109e-89,
+              "quad_reported_error": 1.061083137026032e-102
+            },
+            {
+              "index": 19,
+              "log_center": 119.38052083641213,
+              "peak_offset": 9.598011482086168e-14,
+              "log_width": 3.0903788876891964e-05,
+              "positive_height": 2.3876104168707595e-10,
+              "mass": 8.364341677330174e-93,
+              "quad_reported_error": 9.28628471600376e-107
+            },
+            {
+              "index": 20,
+              "log_center": 125.66370614359172,
+              "peak_offset": 3.6089403897218783e-14,
+              "log_width": 3.170661838248675e-05,
+              "positive_height": 2.5132741230297483e-10,
+              "mass": 7.289828238341529e-97,
+              "quad_reported_error": 8.093335155769408e-111
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

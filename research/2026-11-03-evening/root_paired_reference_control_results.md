@@ -49,3 +49,19 @@ The two errors are not close to zero, and the bracket is not close to zero. Thes
 ## Exact limitations
 
 Velocity is periodic; small continuum marks below the mesh and real exterior marks are absent. Upwind transport produces artificial spatial jumps. The optimization is a finite nonconvex local search, and its terminal indicator is not a smooth classical continuum payoff. There is no proved convergence theorem for the optimized controls, no rigorous extremal bound, and no fixed-contrast continuum counterexample. The computation is useful for checking algebra and locating signed work, and is recorded at precisely that scope.
+
+## Follow-up: shrinking anchor separation and spatial refinement
+
+The same sigma1/contrast16/horizon1 setup was optimized for 100 iterations at each displayed separation, starting from the additive row each time. These runs address whether the distinct-anchor diagnostic approaches the sharp small-error regime as the incoming points move together.
+
+| Position x velocity grid | Initial spatial separation | Baseline TV | Optimized TV | Measured seconds |
+|---|---:|---:|---:|---:|
+| 64 x 65 | 0.5 | 0.531405041 | 0.758376210 | 120.835 |
+| 64 x 65 | 0.25 | 0.314907432 | 0.610690111 | 108.711 |
+| 64 x 65 | 0.125 | 0.169709280 | 0.486428287 | 123.643 |
+| 64 x 65 | 0.0625 | 0.088974982 | 0.383069868 | 121.254 |
+| 128 x 65 | 0.0625 | 0.091195356 | 0.420371248 | 203.238 |
+
+Additional files are `root_pcr_c16_n64_v65_sep05.json`, `root_pcr_c16_n64_v65_sep0125.json`, `root_pcr_c16_n64_v65_sep00625.json`, and `root_pcr_c16_n128_v65_sep00625.json`. The last run refines position and time while retaining the velocity grid. It increases the optimized TV at the smallest common separation, so discretization remains material. Across these runs the exact discrete dual/bracket checks stay below 2e-15.
+
+The observed terminal TV decreases as the initial separation decreases on the fixed grid, and the corresponding classification error increases. These local searches therefore provide no approach to a small-error sharp failure family. Neither a continuum decay exponent nor an upper bound on the true optimum is inferred. No further numerical job is active at this milestone.
