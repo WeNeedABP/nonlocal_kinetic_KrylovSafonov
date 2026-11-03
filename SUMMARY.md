@@ -1,3 +1,59 @@
+# 3 November 2026 — fifth active-window milestone
+
+**Target v1 remains UNRESOLVED. Fixed window: 07:40:46–15:40:46 UTC.**
+The authoritative target remains verbatim in [checkpoint.md](checkpoint.md).
+The [README](README.md) and [exact-version index](research/2026-11-03-window/SOURCE_INDEX.md)
+locate complete statements and independent audits. Every prior summary byte
+is preserved below.
+
+**Natural-scale observed covariance and arbitrary decoders.** NPF/NPE/WPC
+prove all-dimensional selected posterior covariance floors, inverse moments,
+and density-weighted pointwise floors at positive observation scale. Bounded
+terminal weighting removes full-row moment assumptions without changing the
+actual dynamics. DOC gives a simpler direct arbitrary-Borel decoder small-ball
+bound by integrating out a bounded independent copy kernel before conditional
+PTC. It also gives a robust moment-free prediction floor, allows copy-dependent
+bounded selection, and prices unbounded weights explicitly. All scales vanish
+with the copy; arbitrary exact-position graph time occupation remains open.
+
+**Observed density consequence and profile limitation.** PWC combines the
+weighted covariance theorem with the positive spacetime moment tensor and
+Serre's compensated-integrability estimate. Its Lp bound has an explicit
+negative power of the copy scale, so uniform fine-copy integrability does not
+follow. QTG identifies the squared transport residual needed by a direct
+inverse-covariance gradient argument. A genuine classical stable profile shows
+that small fidelity and bracket do not pay that square. The calibration is
+not for the exact Bayes posterior and does not satisfy normalized sharp-family
+amplitude; the posterior-specific bridge remains an active route.
+
+**Sharp source-tail criterion in every dimension.** NST permits noneven source
+marks by truncated-mean compensation while retaining the even physical full
+row. DNT proves necessity for each fixed stable-dominated source and every
+fixed dimension using an all-direction quadratic information debit. Both
+posterior refits and all four faces are retained. RSC computes the exact
+state-dependent reset-current correction; cancellation of physical velocity
+current leaves copy heat and does not supply EWR's favorable absolute sign.
+
+**Actual reset overlap and the missing clock.** RTC proves a genuine scalar
+next-reset position/POSTvelocity minorant after erasing reset time. RCT shows,
+on the same constant full-stable row, that erased overlap of order h may have
+full time-phase overlap only of order h squared. Conditional clock information
+remains order one even though the clock alone is independent of color. This
+blocks uniform lifting of the erased minorant, not fixed-scale overlap.
+
+**Finite computational extension.** Three matched 32x33, sigma=1, 100-iteration
+searches at contrasts16/64/256 show increasingly strong time-averaged decoding
+of bounded circular features. The finite adjoint and positivity checks pass;
+periodic velocity, omitted small marks and omitted tails prevent a continuum
+conclusion. No exact-graph or target counterexample is asserted.
+
+Next: test the exact Bayes-posterior transport identity, fixed-scale reset-clock
+synchronization, and the true classical-profile POST trace. All new auxiliary
+results above have independently reviewed proofs. This is an intermediate
+publication, not the end of the authorized research window.
+
+---
+
 # 3 November 2026 — fourth active-window milestone
 
 **Target v1 remains UNRESOLVED. Fixed window: 07:40:46–15:40:46 UTC.**
