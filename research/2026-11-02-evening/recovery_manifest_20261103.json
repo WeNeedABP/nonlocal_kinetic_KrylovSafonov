@@ -1,0 +1,172 @@
+{
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "base_commit": "f2095ba68b7c3a607c7e3b895e9cee5baa6e7969",
+  "fixed_start_utc": "2026-11-02 20:09:12 UTC",
+  "fixed_deadline_utc": "2026-11-03 04:09:12 UTC",
+  "executor_disconnected_utc": "2026-11-03 03:53:48 UTC",
+  "connector_continuation": true,
+  "branch_owner": "/root",
+  "worker_operations": "CREATE_BLOB only; root performs complete-base-tree non-force expected-head publication.",
+  "exact_primary_rescues": [
+    "BSA",
+    "IBW",
+    "BSS",
+    "SOT",
+    "BVW",
+    "FVW",
+    "VLF",
+    "MSI",
+    "PVT",
+    "SPC"
+  ],
+  "new_connector_sources": [
+    "DCR",
+    "PWF"
+  ],
+  "explicit_recovery_versions": [
+    "copy_audit_ball_source_spatial_segregation.md",
+    "root_final_window_interface_audit.md"
+  ],
+  "entries": [
+    {
+      "path": "research/2026-11-02-evening/copy_ball_source_absorption_and_work.md",
+      "sha": "b47f539048c5fb593d1be778efe4120a487fa8d0",
+      "description": "BSA: exact positive source absorption retains all threshold faces and leaves compact base-entropy work unchanged; explicit positive-work diagnostic."
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_intrinsic_binary_entropy_work.md",
+      "sha": "e49f6b3538c4bbb0994b66e744743b810e81c5d6",
+      "description": "IBW: intrinsic normal binary whole compact-entropy work, with the finite but unsigned asymmetric tag term."
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_ball_source_spatial_segregation.md",
+      "sha": "c611c2c16915bb4a17923202b9ea06457a056b70",
+      "description": "BSS: actual source-space overlap upper bound, exact prevelocity/rate balance and growing-ball square-root segregation."
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_source_segregation_original_occupation.md",
+      "sha": "71133b015320fa3ded205ee5e704c57c51dbc441",
+      "description": "SOT: all-dimensional common-ball minorant and exact same-source/original-occupation mixture; inherited spatial-risk provenance retained."
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_ball_source_original_profile_vertical_work.md",
+      "sha": "66125a0cf98f6a1cb2d527af75f5b072eef5fa71",
+      "description": "BVW: actual receiver control of positive vertical current and signed boundary; original-U threshold distribution work and uniform growing-ball normalization."
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_full_row_compensated_vertical_profile_work.md",
+      "sha": "609f3466a94a73bf54d6e0498678a55b9481540e",
+      "description": "FVW: full original-row compensated vertical work paid by actual energy and local first flux at every stable order, with exact mark-truncation scope."
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_full_row_vertical_label_fidelity.md",
+      "sha": "edc5bd005f8a24e783a92f672ba44a5cc20b94c1",
+      "description": "VLF: un-killed full original-row vertical label fidelity from actual energy plus ordinary-time error, with marked physical-base passage."
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_matched_source_inward_log_contraction.md",
+      "sha": "3b51179ae6c543a3ec7ed5bb7137ad8f79b9ea39",
+      "description": "MSI: strict scalar near-inward matched-source logarithmic contraction with all overshoots, failed sources and complete hitting faces."
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_terminal_velocity_contact_coupling.md",
+      "sha": "2e91057004fdc1cba94da1710de88024d41aadd3",
+      "description": "PVT: all-dimensional finite-terminal contraction in a fixed velocity-dominated cone using the exact eighth gauge; prior DSC exclusion credited."
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_source_postvalue_compensator_obstruction.md",
+      "sha": "78d31ccc6d4ebdeb601d47e1ced42fa919d4dc9d",
+      "description": "SPC: exact Poisson countertest to transferring continuous/open-future clock control to weighted true source postvalues."
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_ball_chord_directional_receiving_trace.md",
+      "sha": "c789bde0d68fc64b750aa01bcffd99d8a982047e",
+      "description": "DCR: all-dimensional marked chord receiver/boundary work; mixed preperpendicular phase and projected-only source identity explicit."
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_whole_physical_current_profile_fidelity.md",
+      "sha": "3204f9ba2a0b3f75aee8f7c46994987628233903",
+      "description": "PWF: whole un-killed physical-current receiver fidelity and original-U work with rate Delta^(sigma/(2+3sigma)); no uniform own-chart or sharp-time trace claim."
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_ball_source_absorption.md",
+      "sha": "c9df4664a2042598b0e05145c17c4d521b3e1cf7",
+      "description": "Independent BSA audit, exact original-threshold signs and unchanged whole work."
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_ball_source_vertical_profile_work.md",
+      "sha": "9877841503ecbc61eaafd397afd4ca53b016bd1e",
+      "description": "Independent BVW audit including the co-derived normalized growing-ball formula."
+    },
+    {
+      "path": "research/2026-11-02-evening/entropy_audit_full_row_vertical_label_fidelity.md",
+      "sha": "bda14f789b974f8ee5806bf61609d0bddeaeec1b",
+      "description": "Independent VLF audit of the complete rescued source; new connector-saved audit after executor failure."
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_intrinsic_binary_entropy_work.md",
+      "sha": "94f3b97099c1d9542dddb6cd7c0be845b0dee233",
+      "description": "Independent IBW audit of actual cumulative premises and intrinsic normal-current work."
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_full_row_vertical_profile_work.md",
+      "sha": "6d527f0d0af33f58b9b07ca45d7fdb3a31ec6ee1",
+      "description": "Independent FVW audit of all kernel regimes, exact actual receiving energy and canonical product limitations."
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_ball_source_spatial_segregation.md",
+      "sha": "1745c39e16d45c8419143924e45db7105d09cf0e",
+      "description": "Reconstructed BSS audit after executor failure; new version explicitly distinguishes unavailable old receipt bytes."
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_source_original_occupation_mixture.md",
+      "sha": "443686cd5fb851a68142cdd35451707921f935d2",
+      "description": "Independent SOT audit of the common mixture weight and both overlap-transfer directions."
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_matched_source_inward_log_contraction.md",
+      "sha": "1245049a1e89eb9451bcd5227c7bb6c5a4f240a6",
+      "description": "Independent MSI audit including corrected predictable barycenter-row realization."
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_terminal_velocity_contact_coupling.md",
+      "sha": "aea2c31946c7c48a13a91f467d253f9a9bb92772",
+      "description": "Independent PVT audit including the fixed near-velocity cone in every dimension."
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_audit_source_postvalue_compensator_obstruction.md",
+      "sha": "4623c48c1f9a696b5eacb69fbff1aabbba9766b9",
+      "description": "Independent SPC audit of the exact missing postjump product and current-atom distinction."
+    },
+    {
+      "path": "research/2026-11-02-evening/root_final_window_interface_audit.md",
+      "sha": "cdfed86bc779d2453ac597f95d83e8a7148f9717",
+      "description": "Root recovery audit reconstructing final receiver, physical-work, source-overlap and coupling interfaces; recovery/version provenance explicit."
+    },
+    {
+      "path": "research/2026-11-02-evening/root_final_primary_source_check.md",
+      "sha": "6b7dca4ee012dc11f4ce0992868be7a206c3f4d0",
+      "description": "Targeted primary-source recheck: local second-order theorem and nonlocal Harnack failure do not themselves resolve the saved Holder target."
+    },
+    {
+      "path": "research/2026-11-02-evening/publication_milestone_9.json",
+      "sha": "e11b3f4a0f01de90139cfdd6705324eef16cef1c",
+      "description": "Verified ninth publication receipt, reconstructed from the already checked remote result."
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_whole_physical_current_fidelity.md",
+      "sha": "8f7721b1af9fca36c02ffe58dd0d8f1ce3cb261f",
+      "description": "Independent full PWF audit through the rescued connector blob; physical/own-chart and time-face distinctions preserved."
+    },
+    {
+      "path": "research/2026-11-02-evening/trace_audit_directional_chord_receiver.md",
+      "sha": "e36d5527081581471466ac37b0b3f47df00e05b5",
+      "description": "Independent complete DCR audit, with corrected exact source filename and mixed-prephase/projected-boundary distinction."
+    },
+    {
+      "path": "research/2026-11-02-evening/copy_rescue_manifest_20261103.json",
+      "sha": "5c7a74fa919ddee09338b504044a6efebdc73971",
+      "description": "Copy worker's machine-readable exact/reconstructed recovery manifest; no worker branch mutation."
+    }
+  ]
+}

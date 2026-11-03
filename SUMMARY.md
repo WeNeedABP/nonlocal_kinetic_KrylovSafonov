@@ -1,3 +1,37 @@
+# Continuation update — tenth milestone, 3 November 2026
+
+**The unrestricted exact target remains unresolved.** The new proofs refine the actual receiver/current interfaces; they do not establish the final structural Holder estimate or an admissible classical counterexample. The exact statement and next executable action are in [checkpoint.md](checkpoint.md). The fixed window remains 2 November 20:09:12 UTC–3 November 04:09:12 UTC. All earlier summary bytes are retained below.
+
+## Original-profile work: what is now paid
+
+[BSA](research/2026-11-02-evening/copy_ball_source_absorption_and_work.md) absorbs the actual extra ball-source boundary into a positive original-threshold vertical current with every true face retained. This leaves compact base-entropy work exactly unchanged; its explicit conservative frozen-source example still has nonzero work. [IBW](research/2026-11-02-evening/copy_intrinsic_binary_entropy_work.md) gives intrinsic normal binary compact-entropy work, retaining the finite but unsigned asymmetric mixed-label term.
+
+[BVW](research/2026-11-02-evening/copy_ball_source_original_profile_vertical_work.md) pays the original continuous profile on both the positive source connector and its entire signed threshold boundary. Integration by parts gives a small original-U work distribution in a norm using only the test and its threshold derivative. Every same-base measurable push preserves that norm with physical marks retained. Correct geometric normalization for a growing ball gives fixed positive mass 1/6 and uniform small work. [DCR](research/2026-11-02-evening/entropy_ball_chord_directional_receiving_trace.md) gives an arbitrary-dimensional marked chord version. Its mixed preperpendicular phase is explicitly distinguished from the true full prephase; only the projected directional boundary is the actual cumulative source.
+
+[FVW](research/2026-11-02-evening/copy_full_row_compensated_vertical_profile_work.md) pays the ENTIRE original-row vertical work at every 0<sigma<2. Its weighted-square kernel bound uses the original receiving jump energy and actual local first flux. A genuine mark cutoff defines the canonical compensated distribution and is removed by weighted convergence. The estimate is O(sqrt(Delta)) on fixed physical-base/threshold compacts. It is not arbitrary multiplication by a principal-value derivative or an automatic whole-current trace. [VLF](research/2026-11-02-evening/trace_full_row_vertical_label_fidelity.md) also gives un-killed full-row vertical label fidelity from actual energy and ordinary-time original-U error.
+
+[PWF](research/2026-11-02-evening/copy_whole_physical_current_profile_fidelity.md) then pays the WHOLE un-killed PHYSICAL current's original-U fidelity and intrinsic work. Its low/high velocity estimate balances sqrt(Delta) R^(1+sigma/2)+R Delta+R^(-sigma), giving exponent sigma/(2+3sigma). Its finite entire boundary is controlled by the actual ball-source receiver trace. Genuine smooth cutoff faces are retained; sharp fixed-time endpoints are not inferred from time-integrated energy.
+
+The critical limitation is quantitative: an own-chart test pulls back with the forward derivative DS, and a normalized-time test can cost 1/h. Those factors can amplify horizontal errors. PWF is therefore not a uniform pressure-amplified/rescaled horizontal-work theorem. The remaining target obligation is now stated at that exact interface.
+
+## Actual overlap and true source clocks
+
+[BSS](research/2026-11-02-evening/entropy_ball_source_spatial_segregation.md) proves an exact necessary source time-position segregation condition. [SOT](research/2026-11-02-evening/entropy_source_segregation_original_occupation.md) extends the common-ball minorant to every dimension and gives the exact common-weight mixture between the selected source and ORIGINAL occupation on that slab. Rare-channel receiving cost and prevelocity tails balance to O(sqrt(Delta)); changing channel/slab/postvelocity scale is explicit. The original spatial-risk conclusion already has OLU/PST provenance. No positive overlap lower bound is supplied.
+
+[SPC](research/2026-11-02-evening/entropy_source_postvalue_compensator_obstruction.md) gives a precise Poisson diagnostic: a bounded continuous compensator and even a bounded open-future potential do not pay true postsource error at a large current jump atom. The missing quadratic jump product is computed exactly. This excludes one invalid pressure-to-source shortcut, not the kinetic target.
+
+## Actual coupling blocks and provenance
+
+[MSI](research/2026-11-02-evening/trace_matched_source_inward_log_contraction.md) proves strict scalar near-inward logarithmic contraction with one matched finite source, including true overshoots, failed source events, pending-source exits and complete hitting faces. [PVT](research/2026-11-02-evening/trace_terminal_velocity_contact_coupling.md) instead uses a finite terminal time and the AUTHORITATIVE eighth-power gauge. It gives contraction in a fixed velocity-dominated cone in every dimension and either orientation. The relaxed construction retains admissible predictable barycenter rows and original-profile martingales; it does not assert a prescribed old Borel row or independent limiting futures. DSC already excluded pure-velocity raw contacts. A full cycle from the remaining macroscopic spatial configurations is still unpaid.
+
+The [final root audit](research/2026-11-02-evening/root_final_window_interface_audit.md) reconstructs these interfaces; each substantive new proof has a separate independent receipt. Exact versions are in [SOURCE_INDEX.md](research/2026-11-02-evening/SOURCE_INDEX.md).
+
+## Actual environment interruption and preservation
+
+The executor disconnected at 03:53:48 UTC, after 7 hours 44 minutes 36 seconds. GitHub and clock tools remained available. Research audits and preservation continued without resetting the deadline. Previously saved new primary proofs were rescued with EXACT audited blob hashes. DCR/PWF and new audit receipts were saved directly through the connector where local writes could not be confirmed. The BSS audit and root final synthesis have explicitly identified recovery versions. All unrelated prior blobs remain protected by a complete-base-tree, non-force expected-head publication. This is active execution and recovery, not a claim of unattended continuation after a response.
+
+---
+
 # Continuation update — ninth milestone, 3 November 2026
 
 **The unrestricted exact target remains unresolved.** This live update follows the observed 03:30:17 UTC clock. The fixed window is 2 November 20:09:12 UTC–3 November 04:09:12 UTC. The complete target remains verbatim in [checkpoint.md](checkpoint.md), and [README.md](README.md) is the concise overview. All earlier summary bytes are preserved below this prefix.

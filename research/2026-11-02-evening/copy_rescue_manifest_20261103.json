@@ -1,0 +1,66 @@
+{
+  "kind": "copy_current_post_milestone9_rescue",
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch_mutations_performed": false,
+  "all_paths_relative_to": "research/2026-11-02-evening/",
+  "executor_disconnection_utc": "2026-11-03T03:53:48Z",
+  "entries": [
+    {
+      "path": "copy_ball_source_original_profile_vertical_work.md",
+      "sha": "66125a0cf98f6a1cb2d527af75f5b072eef5fa71",
+      "restoration": "exact frozen hash",
+      "audit_path": "entropy_audit_ball_source_vertical_profile_work.md",
+      "audit_sha": "9877841503ecbc61eaafd397afd4ca53b016bd1e"
+    },
+    {
+      "path": "copy_full_row_compensated_vertical_profile_work.md",
+      "sha": "609f3466a94a73bf54d6e0498678a55b9481540e",
+      "restoration": "exact frozen hash",
+      "audit_path": "trace_audit_full_row_vertical_profile_work.md",
+      "audit_sha": "6d527f0d0af33f58b9b07ca45d7fdb3a31ec6ee1"
+    },
+    {
+      "path": "copy_whole_physical_current_profile_fidelity.md",
+      "sha": "3204f9ba2a0b3f75aee8f7c46994987628233903",
+      "restoration": "new authoritative connector blob; local write unconfirmed and hung cell terminated",
+      "audit_path": "trace_audit_whole_physical_current_fidelity.md",
+      "audit_sha": "8f7721b1af9fca36c02ffe58dd0d8f1ce3cb261f"
+    },
+    {
+      "path": "copy_audit_matched_source_inward_log_contraction.md",
+      "sha": "1245049a1e89eb9451bcd5227c7bb6c5a4f240a6",
+      "restoration": "exact frozen hash",
+      "audited_source_sha": "3b51179ae6c543a3ec7ed5bb7137ad8f79b9ea39"
+    },
+    {
+      "path": "copy_audit_source_original_occupation_mixture.md",
+      "sha": "443686cd5fb851a68142cdd35451707921f935d2",
+      "restoration": "exact frozen hash",
+      "audited_source_sha": "71133b015320fa3ded205ee5e704c57c51dbc441"
+    },
+    {
+      "path": "copy_audit_terminal_velocity_contact_coupling.md",
+      "sha": "aea2c31946c7c48a13a91f467d253f9a9bb92772",
+      "restoration": "exact frozen hash",
+      "audited_source_sha": "2e91057004fdc1cba94da1710de88024d41aadd3"
+    },
+    {
+      "path": "copy_audit_source_postvalue_compensator_obstruction.md",
+      "sha": "4623c48c1f9a696b5eacb69fbff1aabbba9766b9",
+      "restoration": "exact frozen hash",
+      "audited_source_sha": "78d31ccc6d4ebdeb601d47e1ced42fa919d4dc9d"
+    },
+    {
+      "path": "copy_audit_ball_source_spatial_segregation.md",
+      "sha": "1745c39e16d45c8419143924e45db7105d09cf0e",
+      "restoration": "explicitly reconstructed recovery receipt, not byte-identical",
+      "former_unavailable_sha": "8bd40583e7ff884b505c585df282844456500aba",
+      "audited_source_sha": "c611c2c16915bb4a17923202b9ea06457a056b70"
+    }
+  ],
+  "root_owns_additional_rescues": [
+    "copy_ball_source_absorption_and_work.md",
+    "copy_intrinsic_binary_entropy_work.md"
+  ],
+  "scope": "No target resolution. Whole physical profile work is paid; pressure-amplified/rescaled own-chart horizontal work and actual signed spatial communication remain unpaid."
+}

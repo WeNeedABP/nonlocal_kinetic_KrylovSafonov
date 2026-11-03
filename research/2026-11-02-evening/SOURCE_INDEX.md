@@ -1,6 +1,6 @@
 # Evening source index — active window
 
-Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Ninth milestone prepared after the observed 03:30:17 UTC clock; historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
+Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Tenth milestone prepared after the observed 04:01:17 UTC clock; historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
 
 ## root_initial_results_audit.md
 
@@ -603,3 +603,63 @@ All statements below retain their auxiliary scopes. CHECKED denotes a written in
 - [trace_full_tail_short_slab_sobolev.md](trace_full_tail_short_slab_sobolev.md), blob `300bc6159b89d46cab21e688a5d8f4e85db19892`. CHECKED: FWS: full-tail short-slab W1p chains and exact whole-work convergence for 1<p<sigma; no uniform H1 assertion.
 
 - [trace_normalized_short_slab_clock.md](trace_normalized_short_slab_clock.md), blob `25ae8a9fc3b2884d49b05c4ab4c319828cd646da`. CHECKED: NSC: H1 normalized time and rescaled phase Jacobians in stretched short slabs, with source domination but no automatic limiting graph.
+
+## Tenth milestone: original-profile physical work, exact receivers and recovered final audits
+
+CHECKED means a written independent audit or root reconstruction, not formal verification. These auxiliary results do not resolve the exact target. The executor disconnected at 03:53:48 UTC; primary notes with saved hashes were rescued exactly through GitHub. PWF/DCR and their final audits were connector-saved new versions; the BSS audit and root synthesis identify their recovery status explicitly.
+
+- [copy_ball_source_absorption_and_work.md](copy_ball_source_absorption_and_work.md), blob `b47f539048c5fb593d1be778efe4120a487fa8d0`. CHECKED: BSA: exact positive source absorption retains all threshold faces and leaves compact base-entropy work unchanged; explicit positive-work diagnostic.
+
+- [copy_intrinsic_binary_entropy_work.md](copy_intrinsic_binary_entropy_work.md), blob `e49f6b3538c4bbb0994b66e744743b810e81c5d6`. CHECKED: IBW: intrinsic normal binary whole compact-entropy work, with the finite but unsigned asymmetric tag term.
+
+- [entropy_ball_source_spatial_segregation.md](entropy_ball_source_spatial_segregation.md), blob `c611c2c16915bb4a17923202b9ea06457a056b70`. CHECKED: BSS: actual source-space overlap upper bound, exact prevelocity/rate balance and growing-ball square-root segregation.
+
+- [entropy_source_segregation_original_occupation.md](entropy_source_segregation_original_occupation.md), blob `71133b015320fa3ded205ee5e704c57c51dbc441`. CHECKED: SOT: all-dimensional common-ball minorant and exact same-source/original-occupation mixture; inherited spatial-risk provenance retained.
+
+- [copy_ball_source_original_profile_vertical_work.md](copy_ball_source_original_profile_vertical_work.md), blob `66125a0cf98f6a1cb2d527af75f5b072eef5fa71`. CHECKED: BVW: actual receiver control of positive vertical current and signed boundary; original-U threshold distribution work and uniform growing-ball normalization.
+
+- [copy_full_row_compensated_vertical_profile_work.md](copy_full_row_compensated_vertical_profile_work.md), blob `609f3466a94a73bf54d6e0498678a55b9481540e`. CHECKED: FVW: full original-row compensated vertical work paid by actual energy and local first flux at every stable order, with exact mark-truncation scope.
+
+- [trace_full_row_vertical_label_fidelity.md](trace_full_row_vertical_label_fidelity.md), blob `edc5bd005f8a24e783a92f672ba44a5cc20b94c1`. CHECKED: VLF: un-killed full original-row vertical label fidelity from actual energy plus ordinary-time error, with marked physical-base passage.
+
+- [trace_matched_source_inward_log_contraction.md](trace_matched_source_inward_log_contraction.md), blob `3b51179ae6c543a3ec7ed5bb7137ad8f79b9ea39`. CHECKED: MSI: strict scalar near-inward matched-source logarithmic contraction with all overshoots, failed sources and complete hitting faces.
+
+- [trace_terminal_velocity_contact_coupling.md](trace_terminal_velocity_contact_coupling.md), blob `2e91057004fdc1cba94da1710de88024d41aadd3`. CHECKED: PVT: all-dimensional finite-terminal contraction in a fixed velocity-dominated cone using the exact eighth gauge; prior DSC exclusion credited.
+
+- [entropy_source_postvalue_compensator_obstruction.md](entropy_source_postvalue_compensator_obstruction.md), blob `78d31ccc6d4ebdeb601d47e1ced42fa919d4dc9d`. CHECKED: SPC: exact Poisson countertest to transferring continuous/open-future clock control to weighted true source postvalues.
+
+- [entropy_ball_chord_directional_receiving_trace.md](entropy_ball_chord_directional_receiving_trace.md), blob `c789bde0d68fc64b750aa01bcffd99d8a982047e`. CHECKED: DCR: all-dimensional marked chord receiver/boundary work; mixed preperpendicular phase and projected-only source identity explicit.
+
+- [copy_whole_physical_current_profile_fidelity.md](copy_whole_physical_current_profile_fidelity.md), blob `3204f9ba2a0b3f75aee8f7c46994987628233903`. CHECKED: PWF: whole un-killed physical-current receiver fidelity and original-U work with rate Delta^(sigma/(2+3sigma)); no uniform own-chart or sharp-time trace claim.
+
+- [entropy_audit_ball_source_absorption.md](entropy_audit_ball_source_absorption.md), blob `c9df4664a2042598b0e05145c17c4d521b3e1cf7`. CHECKED: Independent BSA audit, exact original-threshold signs and unchanged whole work.
+
+- [entropy_audit_ball_source_vertical_profile_work.md](entropy_audit_ball_source_vertical_profile_work.md), blob `9877841503ecbc61eaafd397afd4ca53b016bd1e`. CHECKED: Independent BVW audit including the co-derived normalized growing-ball formula.
+
+- [entropy_audit_full_row_vertical_label_fidelity.md](entropy_audit_full_row_vertical_label_fidelity.md), blob `bda14f789b974f8ee5806bf61609d0bddeaeec1b`. CHECKED: Independent VLF audit of the complete rescued source; new connector-saved audit after executor failure.
+
+- [trace_audit_intrinsic_binary_entropy_work.md](trace_audit_intrinsic_binary_entropy_work.md), blob `94f3b97099c1d9542dddb6cd7c0be845b0dee233`. CHECKED: Independent IBW audit of actual cumulative premises and intrinsic normal-current work.
+
+- [trace_audit_full_row_vertical_profile_work.md](trace_audit_full_row_vertical_profile_work.md), blob `6d527f0d0af33f58b9b07ca45d7fdb3a31ec6ee1`. CHECKED: Independent FVW audit of all kernel regimes, exact actual receiving energy and canonical product limitations.
+
+- [copy_audit_ball_source_spatial_segregation.md](copy_audit_ball_source_spatial_segregation.md), blob `1745c39e16d45c8419143924e45db7105d09cf0e`. CHECKED: Reconstructed BSS audit after executor failure; new version explicitly distinguishes unavailable old receipt bytes.
+
+- [copy_audit_source_original_occupation_mixture.md](copy_audit_source_original_occupation_mixture.md), blob `443686cd5fb851a68142cdd35451707921f935d2`. CHECKED: Independent SOT audit of the common mixture weight and both overlap-transfer directions.
+
+- [copy_audit_matched_source_inward_log_contraction.md](copy_audit_matched_source_inward_log_contraction.md), blob `1245049a1e89eb9451bcd5227c7bb6c5a4f240a6`. CHECKED: Independent MSI audit including corrected predictable barycenter-row realization.
+
+- [copy_audit_terminal_velocity_contact_coupling.md](copy_audit_terminal_velocity_contact_coupling.md), blob `aea2c31946c7c48a13a91f467d253f9a9bb92772`. CHECKED: Independent PVT audit including the fixed near-velocity cone in every dimension.
+
+- [copy_audit_source_postvalue_compensator_obstruction.md](copy_audit_source_postvalue_compensator_obstruction.md), blob `4623c48c1f9a696b5eacb69fbff1aabbba9766b9`. CHECKED: Independent SPC audit of the exact missing postjump product and current-atom distinction.
+
+- [root_final_window_interface_audit.md](root_final_window_interface_audit.md), blob `cdfed86bc779d2453ac597f95d83e8a7148f9717`. CHECKED: Root recovery audit reconstructing final receiver, physical-work, source-overlap and coupling interfaces; recovery/version provenance explicit.
+
+- [root_final_primary_source_check.md](root_final_primary_source_check.md), blob `6b7dca4ee012dc11f4ce0992868be7a206c3f4d0`. CHECKED: Targeted primary-source recheck: local second-order theorem and nonlocal Harnack failure do not themselves resolve the saved Holder target.
+
+- [publication_milestone_9.json](publication_milestone_9.json), blob `e11b3f4a0f01de90139cfdd6705324eef16cef1c`. CHECKED: Verified ninth publication receipt, reconstructed from the already checked remote result.
+
+- [trace_audit_whole_physical_current_fidelity.md](trace_audit_whole_physical_current_fidelity.md), blob `8f7721b1af9fca36c02ffe58dd0d8f1ce3cb261f`. CHECKED: Independent full PWF audit through the rescued connector blob; physical/own-chart and time-face distinctions preserved.
+
+- [trace_audit_directional_chord_receiver.md](trace_audit_directional_chord_receiver.md), blob `e36d5527081581471466ac37b0b3f47df00e05b5`. CHECKED: Independent complete DCR audit, with corrected exact source filename and mixed-prephase/projected-boundary distinction.
+
+- [copy_rescue_manifest_20261103.json](copy_rescue_manifest_20261103.json), blob `5c7a74fa919ddee09338b504044a6efebdc73971`. CHECKED: Copy worker's machine-readable exact/reconstructed recovery manifest; no worker branch mutation.
