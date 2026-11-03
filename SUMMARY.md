@@ -1,3 +1,59 @@
+# 3 November 2026 — eighth active-window milestone
+
+**Target v1 remains UNRESOLVED. Fixed deadline: 15:40:46 UTC.**
+The [checkpoint](checkpoint.md), [overview](README.md) and
+[exact proof index](research/2026-11-03-window/SOURCE_INDEX.md) retain
+all definitions, hypotheses, prior evidence and continuation interfaces.
+Every earlier summary byte is preserved below.
+
+**Sharp extra-class regularity is now classified.** The [RHT synthesis](research/2026-11-03-window/root_reference_class_holder_synthesis.md)
+records the strongest audited theorem. With sigma=2s, a uniform quadratic
+reference budget or linear reference-Kato budget gives the endpoint
+alpha*=sigma/(1+sigma), with C[(1+B)M+H]. ANY positive power-Kato budget
+gives every strict subendpoint. The new mechanisms are payoff-variance
+bootstrap, bounded-contrast mark interpolation, direct critical derivative
+tails, and exact Galilean budget scaling. These retain the original
+classical/essential-data and full-tail exit scope, with explicit additional
+reference hypotheses.
+
+**Endpoint counterfamilies are actual classical PDE constructions.**
+ASX excludes every exponent above alpha* with one fixed additive row.
+PKE and its all-dimensional extension RKE keep a FIXED sublinear power-Kato
+budget, fixed strict ellipticity contrast, and bounded actual f,h, but their
+endpoint norm diverges. The radial construction uses a signed logarithmic
+background and an even finite-annulus correction to the FULL profile.
+It does not refute the exact target's existence of a smaller exponent.
+Both positive and negative proper-class statements have independent audits.
+
+**Posterior floors now survive genuine stopping.** WPD gives an all-dimensional
+weighted pointwise covariance floor and a scale-dependent density bound without
+initial moments. RDP restarts from each genuinely alive short-window history;
+only recent deaths cost mass, yielding error C ell Pdeath. SMP extends the
+floor to the actual finite-clock stopped BCM mixtures through their positive
+ordinary component, with exceptional weighted output mass
+C[(ell/Psi)Pdeath+eta T], separately for both immutable colors.
+No moving age weight is misidentified with an original row.
+
+**The two actual current interfaces are now paid, but their gauge remains
+substantive.** RFC randomizes genuine fidelity thresholds to obtain an atomless
+common source clock and canonical colored normal-current transfer. RVC adds
+true velocity stops and transfers the complete mixed colored-CDF work. KCT
+separately transfers the full copied-information current uniformly in the lower
+copy face. Source-caused newborn cancellation, PRE cohort weights at TRUE
+POSTdeath states, missing spatial births, and all four faces are explicit.
+
+**The remaining multiplier is identified and tested.** CIG, with its REQUIRED
+CIS companion, gives the exact multiplier 2b_y/p and cumulative-source
+correction, while the full EWR work adds nonnegative copy heat. Its actual
+short-duration calibration prevents an unweighted work-variation shortcut.
+PIG shows the inverse-density issue persists at fixed positive age even with
+excellent covariance. DMP gives a positive, density-sensitive square-root
+payment conditional on a quantitative source-corrected work rate; its required
+copy-range companion is retained. That rate and the favorable full-current
+bound remain unproved. Research continues to the fixed deadline.
+
+---
+
 # 3 November 2026 — seventh active-window milestone
 
 **Target v1 remains UNRESOLVED. Fixed deadline: 15:40:46 UTC.**
