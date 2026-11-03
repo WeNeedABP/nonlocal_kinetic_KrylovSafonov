@@ -1,3 +1,64 @@
+## 3 November 2026 evening window — third audited milestone
+
+**UNRESOLVED; fixed window remains active until 4 November 02:33:10 UTC.**
+The exact target remains in launch_message.txt and checkpoint.md. Current
+proof versions and reviews are in research/2026-11-03-evening/SOURCE_INDEX.md.
+Earlier summaries below are retained verbatim.
+
+**New time-dependent proper-class results.** OSP proves a finite-cutoff
+one-sided parabolic Holder theorem for arbitrary Borel rows with one common
+decreasing weak-scaling base of order below one; TSB permits a common
+measurable physical-time base. An explicit reset coupling yields an exponent
+of order lambda/Lambda. TRH applies it to arbitrary time-dependent radial
+profiles. MRH uses opposite actual spatial sources to cancel moving-center
+speed, including a Borel radial scale without differentiating it. QSH gives
+the vector positive-orthant version for f=G(t,x+v squared coordinatewise).
+RCE averages 2^d actual spatial signs to cancel arbitrary translations and
+skew frame rotation for coupled coordinate-energy profiles. Fixed-core or
+fixed-common-patch spacetime conclusions retain their exact profile
+identities. QSH/OSP/TSB and the applications have separate reconstructions.
+True tails are truncated BEFORE essential source inequalities are evaluated
+on null fibers, then restored by boundedness. No continuity of the arbitrary
+far exterior is used.
+
+**Sharper all-order signed reductions.** EMR's shifted entropy and moving
+mark cutoff pay the full horizon without a color stop or terminal buffer.
+For sigma<1 the remaining error is
+O(alpha^[2(1-sigma)/(4-sigma)] log(e/alpha)^[(2-sigma)/(4-sigma)]), around
+one explicit signed original-law coarse response of the additive
+continuation minus the original color. ERC pays mixed receiving work at
+rate O((alpha log(e/alpha))^((2-sigma)/4)) for every sigma<2. It legally
+replaces the original label in the defect by the original clipped color,
+but does not bound the resulting color-weighted defect. CEP's exact
+cross-entropy ledger has the positive initial additive overlap AND the
+nonnegative receiving Bregman heat on the same side. Its vanishing mixed
+and source errors do not erase the remaining signed coefficient correlation.
+
+**Actual posterior terminal tests.** EBC selects a small-risk/small-heat
+copy band on the same weighted alive population while retaining within-color
+covariance. CPT back-smooths its genuine posterior into a spatial terminal
+test with exact weighted error 2R and a structural alpha modulus. PLT pays
+its log loss by 2R log(eM/R), and true deaths cost p_d log(e/delta), not
+p_d/delta. The signed and entropy reductions therefore admit spatial-only
+terminal tests with their actual terminal and exit values. The projected
+row still reads hidden phase/history. No common projected Markov equation
+or signed-defect upper bound follows.
+
+**Provenance corrections and current bottleneck.** LOG/ROD give an explicit
+nonhomogeneous overshoot/renewal mechanism; RLH's local refinement remains
+author-complete without separate independent review. Stationary radial
+Holder scope was already implied by inherited PSH, as RSP checks. BMK's
+bounded-jump Gaussian occupation proof was reconstructed and audited, but
+BMK1--4 already occur in CGL/EGR, including the moment-only extension.
+Its marginal interpolation is a small companion only. The full-target
+next step is to pay EMR/CEP's signed residual using the normalized common
+profile, or prove a fresh spatial receiving trace from the continuous
+truncated stable lower kernel at a compatible copy scale. Generic
+large-jump suppression retains the already known D_R/log(1/blur) classifier
+obstruction; taking alpha smaller alone does not remove it. Positive
+information copy heat remains present. No fixed-tuple refutation or
+unrestricted proof is claimed.
+
 # Second continuation milestone — sharper contrast and signed reductions
 
 The exact unrestricted target remains **UNRESOLVED**. The same fixed window, 2026-11-03 18:33:10 UTC to 2026-11-04 02:33:10 UTC, is active. The first audited milestone is pushed as a6aadbaf7a1d906dc37ec947117529f0f482a424. Current exact proof versions and receipts are indexed in [research/2026-11-03-evening/SOURCE_INDEX.md](research/2026-11-03-evening/SOURCE_INDEX.md).

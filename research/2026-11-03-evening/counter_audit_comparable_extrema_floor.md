@@ -79,3 +79,13 @@ or the original unrestricted target.
 
 The stated fixed-p, fixed-amplitude bounded-forcing consequence is
 valid. No change in target parameters or hidden normalization is used.
+
+## Version companion: explicit small-scale wording
+
+The root author adopted the recommended statement clarification in
+`root_comparable_extrema_degree_floor.md`, now frozen at Git blob
+`d89e3acd3a292aa84b40ddaf5a5b857d6bfa5d69`. The statement now says
+"for sufficiently small r" directly before CED2. The proof and
+mathematical content are unchanged. I inspected the updated statement;
+the **NO_GAP_FOUND** verdict above applies to this clarified version
+with the same scope and provenance.

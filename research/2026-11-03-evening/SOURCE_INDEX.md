@@ -2,7 +2,44 @@
 
 Fixed window: 2026-11-03 18:33:10 UTC to 2026-11-04 02:33:10 UTC. This index is an in-window milestone. Exact target: ../../launch_message.txt, retained verbatim in ../../checkpoint.md. The unrestricted target remains unresolved.
 
-## Second milestone: new audited results
+## Third milestone: current audited progress and scope corrections
+
+The following versions govern the new progress. OSP/TSB/QSH supply explicit
+finite-clock estimates; TRH/MRH/RCE are proper-class applications. EMR/ERC
+sharpen the exact signed reduction. CEP/PLT retain positive receiving heat.
+Neither this milestone nor a positive-copy Gaussian estimate resolves the
+unrestricted target. Written independent reconstruction is not formal proof
+verification; root application audits identify their own analytic inputs.
+
+| ID | Exact source and Git blob | Independent receipt | Scope |
+|---|---|---|---|
+| OSP | [root_one_sided_weak_scaling_parabolic_holder.md](root_one_sided_weak_scaling_parabolic_holder.md)<br>`f5ea4f2955ae9186970bf4deb3f6071b56526c0d` | [counter_audit_one_sided_parabolic_holder.md](counter_audit_one_sided_parabolic_holder.md)<br>`3eeb41e29dcc0c9cfcea2665cb92fe000cef0162` | Finite-cutoff one-sided parabolic Holder estimate; arbitrary measurable row, common decreasing weak-scaling base; explicit exponent of order lambda/Lambda. |
+| TSB | [root_time_dependent_one_sided_base.md](root_time_dependent_one_sided_base.md)<br>`26f13fefb22cee6a9b62e8dc942ba805bcd6de1a` | [counter_audit_time_dependent_one_sided_base.md](counter_audit_time_dependent_one_sided_base.md)<br>`a7aee824de9ef0a406561e43694f3c6c15d25bb7` | Same theorem for a common measurable physical-time base; no unrelated state-dependent-base assertion. |
+| TRH | [counter_time_dependent_radial_holder.md](counter_time_dependent_radial_holder.md)<br>`c9c490f026c872299bbd7c176807edaf0bf9165b` | [root_audit_time_dependent_and_moving_radial.md](root_audit_time_dependent_and_moving_radial.md)<br>`5d9857a50e2e30cae07e6a8b7a18c691ec994c1b` | Arbitrary time-dependent radial profile, fixed core, localized true-tail source transfer; structural phase exponent of order lambda/Lambda. |
+| MRH | [counter_moving_radial_holder.md](counter_moving_radial_holder.md)<br>`f099d511911829a1072fa1512299566237b79ceb` | [root_audit_time_dependent_and_moving_radial.md](root_audit_time_dependent_and_moving_radial.md)<br>`5d9857a50e2e30cae07e6a8b7a18c691ec994c1b` | Opposite actual sources cancel center speed; Borel moving scale; same-time estimates, full time only on a fixed common patch. |
+| QSH | [root_quadratic_shear_profile_holder.md](root_quadratic_shear_profile_holder.md)<br>`b8bea80a8992d579cbac90f4d365eb550851eb49` | [counter_audit_quadratic_shear_profile_holder.md](counter_audit_quadratic_shear_profile_holder.md)<br>`3d7900f8cb0ab7ff7bc823eefd4b8e04a08ead26` | Arbitrary coupled G(t,x+v squared coordinatewise); vector receiving reset, exact positive-orthant pushforward; fixed-core Euclidean estimate. |
+| RCE | [counter_rotating_coordinate_energy_holder.md](counter_rotating_coordinate_energy_holder.md)<br>`2485ea3c4a02a29c7cf4838a439d54d6dfd846a8` | [root_audit_rotating_coordinate_energy.md](root_audit_rotating_coordinate_energy.md)<br>`16f94a503ccd47b4c5cb7906929869fac1a656f9` | Moving/rotating coordinate energies; actual 2^d sign average cancels translations and skew rotation; face limit and fixed-patch time scope. |
+| LOG | [counter_log_overshoot_geometric_coupling.md](counter_log_overshoot_geometric_coupling.md)<br>`4b93ff0dbfb766990d28cbdd9ac4a773b9bf067c` | [comm_audit_log_overshoot.md](comm_audit_log_overshoot.md)<br>`c381a7aac898460a6f48e154e740adeef2e6d325` | Uniform nonhomogeneous log-layer overshoot coupling; finite-cutoff chains, common kernel sequence. |
+| ROD | [counter_radial_log_oscillation_decay.md](counter_radial_log_oscillation_decay.md)<br>`448a269d0aace82a09f6cbe42baa3e112890bd2c` | [root_audit_radial_log_oscillation.md](root_audit_radial_log_oscillation.md)<br>`57940edd03c2154f86a08e7170d854442200f810` | Uniform stationary radial core oscillation decay; current audit includes localized source-interface correction. |
+| RLH | [counter_radial_local_log_holder.md](counter_radial_local_log_holder.md)<br>`f40568db33195676c61e297348fd35fa28914fad` | Status explicitly retained in source | Author-complete local log refinement, no separate independent audit; mechanism only, stationary radial scope already inherited. |
+| RSP | [counter_radial_scope_inherited_planar.md](counter_radial_scope_inherited_planar.md)<br>`86f4ff745d8762a0f9c9c59b8658688d91ccc2d7` | Status explicitly retained in source | Exact scope reconciliation: inherited PSH already implies stationary radial Holder; localized source transfer; not a new theorem. |
+| EMR | [defect_entropy_moving_cutoff_residual.md](defect_entropy_moving_cutoff_residual.md)<br>`badd6e46f0e7380cf14d952d7efcbc87311aee0f` | [root_audit_entropy_moving_cutoff.md](root_audit_entropy_moving_cutoff.md)<br>`6419dd30a35fad0fb7bfccd21f158a8d2abe62d6` | Full-horizon moving-cutoff signed residual; all other terms vanish for sigma<1; second independent reconstruction in ERC audit. |
+| ERC | [defect_entropy_reference_covariation.md](defect_entropy_reference_covariation.md)<br>`3c65c685dbe01af88bb7e1f2a88f34154569e7af` | [comm_audit_entropy_reference_covariation.md](comm_audit_entropy_reference_covariation.md)<br>`58a2d1ba3c5f9b44fabf632572397213ec13a5f5` | Absolute mixed receiving work vanishes for every sigma<2; label replacement leaves color-weighted signed defect. |
+| EBC | [comm_entropy_good_copy_band_with_covariance.md](comm_entropy_good_copy_band_with_covariance.md)<br>`61b31433e7800140ac7f33a816fd1958e05a37e8` | [defect_audit_entropy_good_copy_band.md](defect_audit_entropy_good_copy_band.md)<br>`3b749061e04f10bbe2da85b25eed8c02d84b170d` | Same-population small-risk/small-heat copy band with within-color covariance; no common-label covariance or physical reparametrization payment. |
+| CPT | [defect_copy_posterior_terminal_test_bridge.md](defect_copy_posterior_terminal_test_bridge.md)<br>`88679e363b14bef4727aff52625aac92f1186ae0` | [root_audit_copy_posterior_terminal_bridge.md](root_audit_copy_posterior_terminal_bridge.md)<br>`55988c0f7600c40bdeaec51036672eaa9363d9ff` | Back-smoothed true posterior, exact 2R weighted error, structural terminal test and spatial reference; true deaths retained. |
+| CEP | [defect_cross_entropy_pair_potential_ledger.md](defect_cross_entropy_pair_potential_ledger.md)<br>`6cdc1da696c7e1255299dbc16a53c3d732803227` | [root_audit_cross_entropy_and_posterior_log_loss.md](root_audit_cross_entropy_and_posterior_log_loss.md)<br>`418956b3f814e36d30cda905cdeb4df4cbc77e2a` | Exact original/reference cross-entropy ledger; positive receiving heat and initial overlap remain on same side. |
+| PLT | [defect_posterior_log_loss_terminal_bridge.md](defect_posterior_log_loss_terminal_bridge.md)<br>`d378a347f10ea03729184faabd2d9c956a8f7633` | [root_audit_cross_entropy_and_posterior_log_loss.md](root_audit_cross_entropy_and_posterior_log_loss.md)<br>`418956b3f814e36d30cda905cdeb4df4cbc77e2a` | Bayes log-loss terminal bridge <=2R log(eM/R); true death penalty logarithmic, no defect upper bound. |
+| BMK | [comm_bounded_jump_mesoscopic_krylov.md](comm_bounded_jump_mesoscopic_krylov.md)<br>`d9479933fac674a83de5cc395096947959744770` | [defect_audit_bounded_jump_mesoscopic_krylov.md](defect_audit_bounded_jump_mesoscopic_krylov.md)<br>`cfb7f7f2e9a1251c8dfc5b17c09856e1f5ee73b1` | Verified reconstruction of inherited CGL/EGR, NOT a new Gaussian theorem; spatial marginal companion and exact remaining trace limitation. |
+
+The source corrections in ROD/RSP first truncate the TRUE exterior before
+using continuity on null source fibers. Their full bounded tails are paid,
+not assumed continuous. The current ROD audit records that correction.
+Stationary radial regularity was already inherited through PSH. BMK1--4
+likewise duplicate CGL/EGR, including the moment-only formulation; the
+exact provenance is in the BMK source and audit. Neither is counted as an
+expanded established theorem class.
+
+## Previous second milestone: audited results
 
 The following versions govern the later progress. FPL improves HCP quantitatively. HIE supersedes interpreting PSC6's generic coarse bound as unavoidable. CED extends UPD and removes periodicity. None is a complete unrestricted resolution.
 
@@ -10,7 +47,7 @@ The following versions govern the later progress. FPL improves HCP quantitativel
 |---|---|---|---|
 | FPL | [counter_flat_plateau_linear_contrast.md](counter_flat_plateau_linear_contrast.md)<br>`f7960b656a81386e324a4a707bef027b60a2f259` | [comm_audit_flat_plateau_linear_contrast.md](comm_audit_flat_plateau_linear_contrast.md)<br>`6abc6e4b9d7636101760f1b56358baa5b7f7e415` | Actual exponent restriction O(lambda/Lambda), complete fixed-power families; fixed-tuple target unresolved. |
 | UPD | [root_uniform_periodic_shape_degree_floor.md](root_uniform_periodic_shape_degree_floor.md)<br>`d95f58a5f56bb4957548c0ca8de47575e15177dc` | [counter_audit_uniform_periodic_shape_floor.md](counter_audit_uniform_periodic_shape_floor.md)<br>`cab8e47c7391b162502489b3dbf5a9278e6ed185` | Degree floor for every bounded-period radial log shape, without derivative bounds. |
-| CED | [root_comparable_extrema_degree_floor.md](root_comparable_extrema_degree_floor.md)<br>`d89e3acd3a292aa84b40ddaf5a5b857d6bfa5d69` | [counter_audit_comparable_extrema_floor.md](counter_audit_comparable_extrema_floor.md)<br>`6a851feb0c90e97bc39a7d86feb2a71771220ebb` | Nonperiodic comparable opposite extrema; explicit small-r wording companion. |
+| CED | [root_comparable_extrema_degree_floor.md](root_comparable_extrema_degree_floor.md)<br>`d89e3acd3a292aa84b40ddaf5a5b857d6bfa5d69` | [counter_audit_comparable_extrema_floor.md](counter_audit_comparable_extrema_floor.md)<br>`450b3c71e70c804704b857b792ba1b2cc9f79014` | Nonperiodic comparable opposite extrema; explicit small-r wording companion. |
 | LSB | [counter_long_log_sign_block_obstruction.md](counter_long_log_sign_block_obstruction.md)<br>`b9ece5b1289a4c6cbae4a08bc30f7f91f7cb55e7` | [root_audit_long_log_sign_block.md](root_audit_long_log_sign_block.md)<br>`0ce062f8c324e60b2edf095077446e2157b749d0` | Finite-source long-sign-block estimate and fixed-shape period-stretch obstruction. |
 | MPC | [counter_moving_packet_scale_collapse.md](counter_moving_packet_scale_collapse.md)<br>`cf69199395ffc7d0daf3e386fec31f8149ac1a2d` | [root_audit_moving_packet_scale_collapse.md](root_audit_moving_packet_scale_collapse.md)<br>`c0a3087e7d639f12a73474a2e951886d0a6ad350` | Full Euclidean positive exponent for one fixed compact moving packet, including late collapse; shape-dependent constants. |
 | TCA | [counter_center_contrast_asymptotic.md](counter_center_contrast_asymptotic.md)<br>`237e05063e6e993137ac79c0603ad6ab432322ac` | [comm_audit_nonzero_velocity_contrast.md](comm_audit_nonzero_velocity_contrast.md)<br>`6f8d0446ed99028ae0468525550ccb25176e1349` | Exact center contrast asymptotic for the sine family; quantitatively superseded by FPL. |
@@ -24,7 +61,7 @@ The following versions govern the later progress. FPL improves HCP quantitativel
 
 [comm_visible_capacity_plateau_structure.md](comm_visible_capacity_plateau_structure.md) records the literal visible-curvature sign simplification and the optimized single-cosine calibration; VCS remains frozen at its separately audited version. [defect_audit_finite_action_path_obstruction.md](defect_audit_finite_action_path_obstruction.md) supplies a second independent PFRR/PFO reconstruction. [root_paired_reference_control_results.md](root_paired_reference_control_results.md) now includes the completed shrinking-separation and spatial-refinement runs, retaining all discrete/continuum limits.
 
-The one-sided radial renewal argument and any new signed transfer for HIE are still active work, not established here.
+The third milestone above supplies the completed one-sided renewal and parabolic estimates and the sharper EMR/ERC signed reductions; the remaining signed defect is still unpaid.
 
 ## Audited mathematical results
 
@@ -55,4 +92,10 @@ The center and nonzero-velocity sine contrast analyses are now independently aud
 
 ## Current next action
 
-Control HIE11's signed coarse continuation error using the full normalized original-law data, or pay VCS's own-law drift debt. Preserve every source/exit face. PEV shows the normalization excludes some auxiliary obstructions but supplies no occupation transfer. In parallel complete and audit the proposed one-sided radial renewal theorem; it remains a proper-class investigation.
+Bound EMR/CEP's exact signed coefficient correlation using the full normalized
+original profile, or prove a fresh spatial receiving trace for the continuous
+truncated stable lower kernel at a Gaussian-compatible copy scale. The old
+D_R/log(1/blur) classifier ratio is not paid by decreasing alpha. Every
+source/exit face and positive copy/receiving heat remains explicit. VCS's
+own-law drift debt is an alternative unproved gate. Proper-class results
+retain their identities and cannot replace this full-target obligation.
