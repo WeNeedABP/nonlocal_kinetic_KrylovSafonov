@@ -113,3 +113,17 @@ measure. Locally uniform removal of the spatial smoothing proves joint
 convexity and the stated distributional Hessian. This extends the older
 bounded-jump momentum/hinge scope, without paying the separate signed
 tag-difference or pressure-lifting obligations.
+
+## Provenance reconciliation
+
+The append-only provenance correction at LVM blob
+`40797f3c3ec8a4a9f71d73bba2a8ce2d14f80878` leaves all mathematical
+sections unchanged. I read `trace_pressure_scope_reconciliation.md`
+(blob `9db278611f5002ba104dcfdf5dfb31d3fd4c08f1`) and acknowledge its
+exact recovery of MAP8 and WCP: the full-tail sigma>1 momentum, local
+second moment and convex-hinge interfaces were already proved there.
+Accordingly the wording above about extending an older bounded-jump
+scope is superseded as a novelty statement. LVM6 is a valid reconstruction
+of that inherited interface. The all-order substable-test moments,
+uniform observed local moments and their un-killed information/capped-
+source applications remain the relevant refinements audited here.

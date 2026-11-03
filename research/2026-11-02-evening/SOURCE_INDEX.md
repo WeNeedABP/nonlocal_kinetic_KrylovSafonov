@@ -1,6 +1,6 @@
 # Evening source index — active window
 
-Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Fourth milestone prepared after 23:10 UTC; historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
+Fixed window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. Fifth milestone prepared after 23:58 UTC; historical entries are retained below. Status labels describe written review, not formal verification. The exact unrestricted target remains unresolved. All file names below are relative to this directory.
 
 ## root_initial_results_audit.md
 
@@ -270,4 +270,63 @@ Prepared during the still-active window after 23:10 UTC. Exact candidate version
 - [root_local_moment_and_current_audit.md](root_local_moment_and_current_audit.md), blob `565d6e6c309a1a5c51d132947069d3a052246a4b`. RECONSTRUCTION: root checks LVM, EWR/HCT audit routing, ISR1–7 and CPT; shared authorship and remaining gates are explicit.
 
 - [publication_milestone_3.json](publication_milestone_3.json), blob `cb2238abbcf9edd67cdb5737f889aab701f68cb9`. PUBLICATION RECEIPT: verified third commit, full snapshot hashes and preserved preceding blobs.
+
+
+## Fifth milestone: actual upper bands, strong receiver budget and pressure caps
+
+- [root_near_local_and_approximation_recovery.md](root_near_local_and_approximation_recovery.md), blob `568b92c9f8b75600f6217da0fede0afc4ecfdf53`. RECOVERY AUDIT: root reconstructs the inherited NTC/NLB/VP near-local exact-target theorem and JSR/TVA/TRC approximation. External local diffusion inputs and unresolved lower-order endpoint are explicit.
+
+- [copy_independent_amplitude_and_true_wedge_budgets.md](copy_independent_amplitude_and_true_wedge_budgets.md), blob `00fc07d6a6c2241bb925f5e116b475342fe3c754`. CHECKED ASR: exact independent-amplitude field, localized monotonicity error, all directed faces, tight upper-band weighted debit and projected vertical energy; natural lower surface remains characteristic.
+
+- [entropy_audit_independent_amplitude_wedge.md](entropy_audit_independent_amplitude_wedge.md), blob `ac7027838ce57fb57d46e042ebaf545520cec24d`. CHECKED: independent ASR1–8 reconstruction with all cutoff and boundary costs.
+
+- [entropy_log_inflated_characteristic_wedge.md](entropy_log_inflated_characteristic_wedge.md), blob `a516bd5fb2e7b2b0502eac421e780a1872c18072`. CHECKED LIW: paid band at L(h)[log(1/h)]^k, matched critical square-root summability and normalized differential energy; no characteristic trace inferred.
+
+- [copy_audit_log_inflated_amplitude_wedge.md](copy_audit_log_inflated_amplitude_wedge.md), blob `0ded63cd6e7a96b448c06613654365b906f9505b`. CHECKED: independent LIW exponent, exact-width, face and current-budget audit.
+
+- [root_characteristic_trace_scalar_calibration.md](root_characteristic_trace_scalar_calibration.md), blob `dd8db270f1fa407556c1c40ede9288379b4cdd35`. CHECKED CTC: explicit scalar family obeys ASR/LIW identities and response/band estimates but has divergent absolute natural response. Not an actual law or stable-posterior realization. The newer FCT strong logarithmic risk budget is an additional premise absent here.
+
+- [entropy_audit_characteristic_trace_scalar_calibration.md](entropy_audit_characteristic_trace_scalar_calibration.md), blob `048d2f75139c06fda3df5dbeeb1edc117f77de71`. CHECKED: independent CTC algebra, upper budgets, natural absolute divergence and same-band response-difference refinement.
+
+- [trace_original_martingale_pressure_error.md](trace_original_martingale_pressure_error.md), blob `93023e43c6f8c758a58f29d2f59b5193490c546c`. CHECKED PET: original continuous-profile squared error is O(alpha) on every genuinely killed pressure limit, including singular parts; all cross brackets and post-exit endpoints paid.
+
+- [entropy_audit_original_martingale_pressure_error.md](entropy_audit_original_martingale_pressure_error.md), blob `92ed167f182f3fa242fbf87d2e7c9d3eb2d92ced`. CHECKED: independent PET original-martingale reconstruction.
+
+- [trace_capped_pressure_linear_profile_error.md](trace_capped_pressure_linear_profile_error.md), blob `4a3b45c3036e1b1dc37c97e480671caf08e71184`. CHECKED PCP: actual chronological pair-pressure cap gives linear O(K alpha) original-profile error and exponential cap-loss control, without claiming a normal lifted subcurrent.
+
+- [entropy_audit_capped_pressure_linear_error.md](entropy_audit_capped_pressure_linear_error.md), blob `add333870ab86377737266b6eded670d040d1d0b`. CHECKED: independent PCP future-potential, exact inverse-clock sampling and weak pressure-limit audit.
+
+- [trace_actual_crossing_cap_and_stop_faces.md](trace_actual_crossing_cap_and_stop_faces.md), blob `f12f07c511d091dff87b433d7fb011262642ec0a`. CHECKED ACS: full sigma>1 canonical crossing cap and physical stop faces; fresh-partner and fractional pressure-atom allocation distinctions retained.
+
+- [entropy_audit_actual_crossing_cap_faces.md](entropy_audit_actual_crossing_cap_faces.md), blob `bf1e84ca302188b175b6cd84dd7f0bb9ea11f696`. CHECKED: independent ACS, including direct crossing-clock optional sampling and the two noncommuting restriction operations.
+
+- [trace_pressure_scope_reconciliation.md](trace_pressure_scope_reconciliation.md), blob `9db278611f5002ba104dcfdf5dfb31d3fd4c08f1`. PROVENANCE CORRECTION: MAP8/WCP already cover the full-tail scalar pressure and stronger tube moments; PSH already proves all-order singular projected velocity hyperplanes. Whole-graph and singular-restriction gates remain.
+
+- [trace_actual_local_velocity_moments.md](trace_actual_local_velocity_moments.md), blob `40797f3c3ec8a4a9f71d73bba2a8ce2d14f80878`. CHECKED LVM with provenance addendum: all-order time-collapsed moments and un-killed spatial flux remain valid; sigma>1 convex/momentum consequences are independent reconstructions of inherited scope.
+
+- [copy_audit_actual_local_velocity_moments.md](copy_audit_actual_local_velocity_moments.md), blob `36c9949faf1711676fbe7a6d7b0ef2111ce51b15`. CHECKED: LVM1–6 audit with the inherited full-tail provenance correction.
+
+- [trace_actual_weighted_pair_pressure.md](trace_actual_weighted_pair_pressure.md), blob `f3eef48fdc5887446e49ad950c119a8ce3a1fe10`. CHECKED AWP with provenance correction: valid weighted actual pair pressure, already implied in scope by inherited stronger WCP moments; no new all-order or whole-graph theorem.
+
+- [entropy_audit_actual_weighted_pair_pressure.md](entropy_audit_actual_weighted_pair_pressure.md), blob `b964ba01ddaee431c88d08361314538b500b50ed`. CHECKED: independent AWP audit with disclosed WCP/MAP provenance correction.
+
+- [copy_full_phase_vertical_transfer_microcell_calibration.md](copy_full_phase_vertical_transfer_microcell_calibration.md), blob `b73886bc3b500f17ebb2c31b98f0cacdeade33a8`. CHECKED MVC: compact rare-microcell priors satisfy log-risk and projected upper-band budgets while SSD triangular full-phase critical vertical energy diverges. No original-U/source/chronological realization is claimed.
+
+- [trace_audit_full_phase_microcell_transfer.md](trace_audit_full_phase_microcell_transfer.md), blob `6ace05704c2608588fc9d815fcec325ec1a0e314`. CHECKED: independent MVC using the exact SSD triangular copy, with the missing physical premise explicit.
+
+- [copy_full_phase_macro_noise_original_profile_trace.md](copy_full_phase_macro_noise_original_profile_trace.md), blob `de6187d2933f0c5ab344f1c381c3dee87f99bb35`. CHECKED MCT: original actual receiving clock gives a global retained-velocity macro-observer trace, including its small-amplitude refinement. Does not imply a spatial-only trace or energy budget.
+
+- [entropy_audit_full_macro_original_profile_trace.md](entropy_audit_full_macro_original_profile_trace.md), blob `03cd6214c3048bec841776184f4b4aaef236723b`. CHECKED: independent MCT actual clock, marginal receiver and classifier audit.
+
+- [copy_fixed_channel_macro_observer_trace.md](copy_fixed_channel_macro_observer_trace.md), blob `e9240dbe4cbc5eade82ad788474baa19c93cfbb6`. CHECKED FCT1–6: one explicit residual full-row law, exact first-birth receiver, O(alpha) live-profile drift, inverse-log full-observer risk and a stronger integrated logarithmic risk budget. Only a fixed actual limit obtains its own vanishing tail; no uniform alpha-tail assertion.
+
+- [trace_audit_fixed_channel_macro_observer.md](trace_audit_fixed_channel_macro_observer.md), blob `0f4baa64578b7d5bfab114a5c9e52004839cc587`. CHECKED: independent FCT1–5 law-change, drift and classifier audit at the frozen pre-layer-cake version.
+
+- [entropy_audit_fixed_channel_layer_cake.md](entropy_audit_fixed_channel_layer_cake.md), blob `3118b5ad03b1efada6c73808c2f0b70a5fdffd67`. CHECKED: independent FCT6 exact layer cake, same-law/receiver requirement, positive-scale continuity and Fatou; non-tightness caveat retained.
+
+- [entropy_broad_velocity_channel_transfer.md](entropy_broad_velocity_channel_transfer.md), blob `f9866cb6fa3267a1dc5cacfbf70ccd098d9c7f33`. CHECKED BVC: designed broad independent velocity channel pays full vertical energy and entire response transfer on a genuine alive population. All exits and spatial-noise removal are retained; not SSD's original smoother.
+
+- [copy_audit_broad_velocity_channel_transfer.md](copy_audit_broad_velocity_channel_transfer.md), blob `42c5486b06ae58c22f63040108950ad0a3d9a482`. CHECKED: independent BVC posterior derivatives, second-difference response, genuine alive-risk and signed information sink audit.
+
+- [publication_milestone_4.json](publication_milestone_4.json), blob `22744f58d308b25b18b7325555b3709b59e349a9`. PUBLICATION RECEIPT: verified fourth commit, all 100 snapshot hashes, and preservation of 4300 preceding blobs.
 

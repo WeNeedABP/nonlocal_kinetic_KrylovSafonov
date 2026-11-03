@@ -119,3 +119,13 @@ pressure probes can now retain the full actual stable row at sigma>1,
 without importing a bounded-jump law or an unavailable global velocity
 moment. The macro spatial-color covariance and the target Hölder estimate
 remain unresolved.
+
+## Provenance correction after exact source recovery
+
+`trace_pressure_scope_reconciliation.md` records the recovered MAP8 and
+WCP1--8 full-tail H^p scope. The sigma>1 actual local-second-moment,
+convex-potential and low pressure-label-moment consequences were already
+paid there, without deleting large jumps. Any earlier wording suggesting
+that those particular interfaces were newly extended from bounded jumps
+is superseded by that reconciliation. The derivations here remain valid;
+no new singular-carrier or whole-graph exclusion follows from them.

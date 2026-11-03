@@ -1,3 +1,19 @@
+# 2 November 2026 evening: fifth research milestone (window ACTIVE)
+
+The exact target remains unresolved. Fixed authorized window: 2026-11-02 20:09:12 UTC to 2026-11-03 04:09:12 UTC. At the 23:58:15 observation, 3 hours 49 minutes 3 seconds had elapsed; no execution boundary had occurred. See README.md and checkpoint.md for the authoritative target and live continuation point.
+
+The inherited NTC exact-target theorem for orders sufficiently close to one has been restored to the overview. The new root recovery audit reconstructs its fixed-exponent blowup, local viscosity/time bridge, exact normalization and JSR/TVA/TRC fixed-order approximation. This is an inherited proper-order result, not a new all-order resolution.
+
+ASR now pays a genuine localized upper-amplitude debit and projected vertical energy with every directed face. LIW moves this budget to only a power of log(1/h) above the natural kinetic amplitude and pays the critical square-root response there. CTC shows why these scalar bounds alone do not imply an absolute characteristic trace; MVC separately tests the full-phase transfer on compact frozen priors. Both calibrations explicitly lack the actual sharp-law premise needed for a target counterexample.
+
+FCT6 supplies a stronger original-profile input: one fixed finite removed channel and the SAME receiver at every observation scale give a finite logarithmic-scale full-observer risk integral by exact layer cake. The residual law and the original U's O(alpha) drift correction are explicit. There is no uniform alpha-tail tightness claim; positive-scale compact-limit continuity plus Fatou gives an integrable risk for one actual limit. Transferring this to genuinely killed outgoing observations and the natural absolute current is the immediate next calculation. BVC supplies a checked broad-velocity channel comparison, while retaining the real spatial-noise removal term.
+
+PET/PCP/ACS now carry the original continuous profile onto actual killed and canonical crossing-pressure caps with quadratic or linear error as stated, genuine chronology, and post-stop records. Source recovery corrects novelty: MAP8/WCP already cover full-tail sigma>1 pressure, and PSH already gives the all-order singular projected velocity-hyperplane statement. Capped pressure still does not automatically produce a normal Minty subcurrent or pay the inverse-gap term.
+
+Exact versions and separate written audits are in research/2026-11-02-evening/SOURCE_INDEX.md. Prior summaries and all supporting arguments are preserved below. The active research continues toward a favorable full-law current or communication gain.
+
+---
+
 # 2026-11-02 evening continuation — fourth research milestone
 
 **Target v1 remains unresolved; the fixed eight-hour window is ACTIVE until 2026-11-03 04:09:12 UTC.** Start: 2026-11-02 20:09:12 UTC. The exact target is unchanged in [launch_message.txt](launch_message.txt) and [checkpoint.md](checkpoint.md). [README.md](README.md) is the current overview; [SOURCE_INDEX](research/2026-11-02-evening/SOURCE_INDEX.md) identifies frozen versions and audit scopes.
