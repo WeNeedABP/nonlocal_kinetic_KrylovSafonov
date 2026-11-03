@@ -1,3 +1,48 @@
+# 3 November 2026 — seventh active-window milestone
+
+**Target v1 remains UNRESOLVED. Fixed deadline: 15:40:46 UTC.**
+The exact statement, [checkpoint](checkpoint.md), [overview](README.md) and
+[versioned proof index](research/2026-11-03-window/SOURCE_INDEX.md) remain the
+continuation entry points. Every prior summary byte is preserved below.
+
+**New actual classical Holder theorems for proper classes.** QHT realizes the
+full original row by a quadratic likelihood, pays entropy and occupation AC,
+and retains all true local exits and essential source norms. QHD's local dyadic
+smoothing improves its exponent to sigma/[2(1+sigma)] under a uniform quadratic
+reference budget B, with C(1+sqrt(B)). KQH/KQD allow a uniform reference Kato
+budget B h^theta instead and give theta sigma/[2(1+sigma)]. Their explicit kernel
+has unbounded instantaneous quadratic action and infinite mark-L1 discrepancy.
+Every added action/reference premise is explicit; these do not cover all rows.
+
+**Pointwise noisy posterior dispersion under unrestricted full rows.** MSD's
+genuine multiscale source proof gives selected decoder tails with mass exponent
+two and the scale Psi_sigma(ell): ell, ell log(1/ell), or ell^(2/(1+sigma)). PSD
+uses heavy-copy relative generator estimates and weighted terminal/count tests
+to make this a POINTWISE ordinary posterior floor, with all inverse powers and
+linear selected-output mass. Its matched stable copy is included. It also
+extends relative source-age likelihood to all dimensions/orders at fixed copy.
+HBC independently proves the floor through a direct coercive velocity barrier.
+In scalar velocity its specific positive weight gives a finite covariance floor
+without moments and a scale-dependent L2 observed-density consequence through
+Serre's checked absolute-divergence theorem. No unblurred density is inferred.
+
+**The true chart and macroscopic pressure transfer are now identified.** MCT
+uses injective Lipschitz pushback uniqueness of normal currents to identify the
+regular-clock uncolored broad-cohort own-chart limit. Both actual birth and
+age-death faces have the same limit. MCP gives precise O(eta^gamma) and
+O(eta^(1+gamma)) cohort pressure changes while the ordinary-ordinary term remains.
+Its time-observation statement is local before compact exhaustion. BDC and MSC
+pay fixed-test and original-martingale-multiplier signed source cancellations,
+without confusing those gauges with EWR or dropping the true death.
+
+Next: randomized fidelity thresholds and a common atomless clock; immutable
+color normality with its genuine unsigned crossing trace; a stronger weighted
+posterior barrier and variance-bootstrap theorem now under review. The original
+signed PGC defect, absolute EWR current sign and unrestricted target remain
+unresolved. Research continues within the authorized window.
+
+---
+
 # 3 November 2026 — sixth active-window milestone
 
 **Target v1 remains UNRESOLVED. Fixed window: 07:40:46–15:40:46 UTC.**
