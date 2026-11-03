@@ -1,0 +1,763 @@
+{
+  "statement": "Finite periodic cutoff Markov local optimization; no continuum or graph conclusion.",
+  "objective": "time_average",
+  "features": 2,
+  "initial_law": "Uniform probability on the finite periodic phase grid.",
+  "numerical_model": {
+    "nx": 64,
+    "nv": 65,
+    "sigma": 1.0,
+    "lower": 1.0,
+    "upper": 16.0,
+    "horizon": 1.0,
+    "buffer": 0.5,
+    "lx": 4.0,
+    "lv": 8.0,
+    "dx": 0.0625,
+    "dv": 0.12307692307692308,
+    "nt": 394,
+    "dt": 0.0025380710659898475,
+    "euler_max_exit_probability": 0.49899692391014616,
+    "streaming": "positive upwind generator, periodic position",
+    "velocity": "periodic finite velocity grid; dyadic symmetric increment bands",
+    "omissions": "unresolved small marks and all outside velocity-grid marks"
+  },
+  "seed": 20261103,
+  "seed_spatial_mode": 2,
+  "baseline_objective": 0.0,
+  "optimized_objective": 0.3151815809168226,
+  "objective_curve": [
+    0.006723951058641144,
+    0.05504530383263837,
+    0.11811155198096643,
+    0.17267042868480742,
+    0.2101296049986717,
+    0.2331407714739378,
+    0.24691863154670246,
+    0.25588721914999657,
+    0.2626438327748094,
+    0.26819246906266647,
+    0.2730194564728796,
+    0.2774429896187243,
+    0.28154746707610123,
+    0.28530227773517297,
+    0.2887198684090554,
+    0.29179583162953737,
+    0.29453683693854216,
+    0.29694738597809195,
+    0.2990725976508757,
+    0.30095661098827636,
+    0.3026314689965092,
+    0.3041360658793401,
+    0.30550931369959033,
+    0.3068038195759277,
+    0.30803295745938386,
+    0.3092146685997309,
+    0.31036325020670474,
+    0.3114968510328529,
+    0.312653579714518,
+    0.31387447412614095,
+    0.3151815809168226
+  ],
+  "accepted_steps": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "terminal": {
+    "explained_by_position": 0.3340011880828223,
+    "conditional_risk": 0.663128188924553,
+    "marginal_feature_variance": 0.9971293770073753,
+    "per_feature_explained": [
+      0.37256708014437584,
+      0.2954352960212687
+    ],
+    "per_feature_risk": [
+      0.6271092064774919,
+      0.6991471713716141
+    ]
+  },
+  "buffer_sample_average_explained": 0.31527711191766544,
+  "buffer_sample_average_conditional_risk": 0.6749688759400398,
+  "sampled_time_statistics": [
+    {
+      "time": 0.0,
+      "explained_by_position": 0.0,
+      "conditional_risk": 1.0,
+      "marginal_feature_variance": 1.0,
+      "per_feature_explained": [
+        0.0,
+        0.0
+      ],
+      "per_feature_risk": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "time": 0.02284263959390863,
+      "explained_by_position": 0.0027458237171845154,
+      "conditional_risk": 0.996391591757235,
+      "marginal_feature_variance": 0.9991374154744195,
+      "per_feature_explained": [
+        0.0010707999230821752,
+        0.004420847511286856
+      ],
+      "per_feature_risk": [
+        0.9988642394987078,
+        0.9939189440157623
+      ]
+    },
+    {
+      "time": 0.04568527918781726,
+      "explained_by_position": 0.009785518085840595,
+      "conditional_risk": 0.9870448687200105,
+      "marginal_feature_variance": 0.9968303868058511,
+      "per_feature_explained": [
+        0.003206344825250885,
+        0.016364691346430305
+      ],
+      "per_feature_risk": [
+        0.9965167775646487,
+        0.9775729598753723
+      ]
+    },
+    {
+      "time": 0.06852791878172589,
+      "explained_by_position": 0.019533704081916507,
+      "conditional_risk": 0.9741097543019893,
+      "marginal_feature_variance": 0.9936434583839058,
+      "per_feature_explained": [
+        0.005986799443500794,
+        0.03308060872033222
+      ],
+      "per_feature_risk": [
+        0.993459860998819,
+        0.9547596476051596
+      ]
+    },
+    {
+      "time": 0.09137055837563451,
+      "explained_by_position": 0.030886907016681033,
+      "conditional_risk": 0.9592035260949473,
+      "marginal_feature_variance": 0.9900904331116284,
+      "per_feature_explained": [
+        0.0095557779352256,
+        0.05221803609813647
+      ],
+      "per_feature_risk": [
+        0.9896384391173018,
+        0.9287686130725928
+      ]
+    },
+    {
+      "time": 0.11421319796954314,
+      "explained_by_position": 0.04304426179588735,
+      "conditional_risk": 0.9434389840012976,
+      "marginal_feature_variance": 0.9864832457971848,
+      "per_feature_explained": [
+        0.01432386092951323,
+        0.07176466266226147
+      ],
+      "per_feature_risk": [
+        0.984671956238466,
+        0.902206011764129
+      ]
+    },
+    {
+      "time": 0.13705583756345177,
+      "explained_by_position": 0.0553054686932571,
+      "conditional_risk": 0.9276412767354587,
+      "marginal_feature_variance": 0.9829467454287159,
+      "per_feature_explained": [
+        0.020775187984644578,
+        0.08983574940186963
+      ],
+      "per_feature_risk": [
+        0.9780436516769376,
+        0.8772389017939798
+      ]
+    },
+    {
+      "time": 0.15989847715736039,
+      "explained_by_position": 0.06741901784772246,
+      "conditional_risk": 0.9122972775205398,
+      "marginal_feature_variance": 0.9797162953682623,
+      "per_feature_explained": [
+        0.029186216949382563,
+        0.10565181874606235
+      ],
+      "per_feature_risk": [
+        0.9694990742741428,
+        0.8550954807669369
+      ]
+    },
+    {
+      "time": 0.18274111675126903,
+      "explained_by_position": 0.07936714899813038,
+      "conditional_risk": 0.8976284499212608,
+      "marginal_feature_variance": 0.9769955989193911,
+      "per_feature_explained": [
+        0.03969662388784582,
+        0.11903767410841494
+      ],
+      "per_feature_risk": [
+        0.95890329471379,
+        0.8363536051287315
+      ]
+    },
+    {
+      "time": 0.20558375634517764,
+      "explained_by_position": 0.09141457691943605,
+      "conditional_risk": 0.8833441850642512,
+      "marginal_feature_variance": 0.9747587619836872,
+      "per_feature_explained": [
+        0.05247271348171094,
+        0.13035644035716115
+      ],
+      "per_feature_risk": [
+        0.9460944827826285,
+        0.8205938873458737
+      ]
+    },
+    {
+      "time": 0.22842639593908629,
+      "explained_by_position": 0.1037930869077458,
+      "conditional_risk": 0.8692030808438227,
+      "marginal_feature_variance": 0.9729961677515685,
+      "per_feature_explained": [
+        0.06755297465330962,
+        0.140033199162182
+      ],
+      "per_feature_risk": [
+        0.9310212883095188,
+        0.8073848733781266
+      ]
+    },
+    {
+      "time": 0.2512690355329949,
+      "explained_by_position": 0.11662280529716851,
+      "conditional_risk": 0.8550069803622924,
+      "marginal_feature_variance": 0.9716297856594609,
+      "per_feature_explained": [
+        0.08489554709023767,
+        0.14835006350409935
+      ],
+      "per_feature_risk": [
+        0.9137159543766069,
+        0.7962980063479778
+      ]
+    },
+    {
+      "time": 0.27411167512690354,
+      "explained_by_position": 0.12992623027916617,
+      "conditional_risk": 0.840687498203879,
+      "marginal_feature_variance": 0.9706137284830452,
+      "per_feature_explained": [
+        0.104355219854052,
+        0.15549724070428034
+      ],
+      "per_feature_risk": [
+        0.8943059360446082,
+        0.7870690603631498
+      ]
+    },
+    {
+      "time": 0.2969543147208122,
+      "explained_by_position": 0.14386243092044343,
+      "conditional_risk": 0.8260466466435781,
+      "marginal_feature_variance": 0.9699090775640216,
+      "per_feature_explained": [
+        0.12582733122434958,
+        0.16189753061653728
+      ],
+      "per_feature_risk": [
+        0.8729006171422315,
+        0.7791926761449246
+      ]
+    },
+    {
+      "time": 0.31979695431472077,
+      "explained_by_position": 0.15842280319989477,
+      "conditional_risk": 0.8110592041137502,
+      "marginal_feature_variance": 0.969482007313645,
+      "per_feature_explained": [
+        0.1492843578939906,
+        0.1675612485057989
+      ],
+      "per_feature_risk": [
+        0.8495214397097558,
+        0.7725969685177446
+      ]
+    },
+    {
+      "time": 0.3426395939086294,
+      "explained_by_position": 0.17356212731380705,
+      "conditional_risk": 0.7957668990908731,
+      "marginal_feature_variance": 0.9693290264046801,
+      "per_feature_explained": [
+        0.17439645388305683,
+        0.17272780074455726
+      ],
+      "per_feature_risk": [
+        0.8244919311430072,
+        0.7670418670387389
+      ]
+    },
+    {
+      "time": 0.36548223350253806,
+      "explained_by_position": 0.1888695164104338,
+      "conditional_risk": 0.7804696282076999,
+      "marginal_feature_variance": 0.9693391446181338,
+      "per_feature_explained": [
+        0.20056896371978164,
+        0.17717006910108596
+      ],
+      "per_feature_risk": [
+        0.7984100945679349,
+        0.7625291618474649
+      ]
+    },
+    {
+      "time": 0.38832487309644664,
+      "explained_by_position": 0.20433754335420046,
+      "conditional_risk": 0.7652252539432198,
+      "marginal_feature_variance": 0.9695627972974202,
+      "per_feature_explained": [
+        0.2276268480852242,
+        0.18104823862317673
+      ],
+      "per_feature_risk": [
+        0.771451567218129,
+        0.7589989406683105
+      ]
+    },
+    {
+      "time": 0.4111675126903553,
+      "explained_by_position": 0.22037538268842022,
+      "conditional_risk": 0.7497609402742379,
+      "marginal_feature_variance": 0.9701363229626581,
+      "per_feature_explained": [
+        0.2556563061548565,
+        0.1850944592219839
+      ],
+      "per_feature_risk": [
+        0.743531142770276,
+        0.7559907377781998
+      ]
+    },
+    {
+      "time": 0.43401015228426393,
+      "explained_by_position": 0.23718679183945385,
+      "conditional_risk": 0.7338568774871945,
+      "marginal_feature_variance": 0.9710436693266484,
+      "per_feature_explained": [
+        0.2843238894881717,
+        0.19004969419073595
+      ],
+      "per_feature_risk": [
+        0.7149762012933423,
+        0.7527375536810468
+      ]
+    },
+    {
+      "time": 0.45685279187817257,
+      "explained_by_position": 0.2542848574686054,
+      "conditional_risk": 0.7179601781354183,
+      "marginal_feature_variance": 0.9722450356040238,
+      "per_feature_explained": [
+        0.3128029965291587,
+        0.19576671840805204
+      ],
+      "per_feature_risk": [
+        0.6866047880316148,
+        0.7493155682392219
+      ]
+    },
+    {
+      "time": 0.47969543147208116,
+      "explained_by_position": 0.27188199516596107,
+      "conditional_risk": 0.7018079447067991,
+      "marginal_feature_variance": 0.9736899398727601,
+      "per_feature_explained": [
+        0.3406253320206353,
+        0.20313865831128686
+      ],
+      "per_feature_risk": [
+        0.6588871986799238,
+        0.7447286907336742
+      ]
+    },
+    {
+      "time": 0.5025380710659898,
+      "explained_by_position": 0.2894969794104713,
+      "conditional_risk": 0.6858750031801032,
+      "marginal_feature_variance": 0.9753719825905744,
+      "per_feature_explained": [
+        0.3666395441291816,
+        0.212354414691761
+      ],
+      "per_feature_risk": [
+        0.6329617050056342,
+        0.7387883013545722
+      ]
+    },
+    {
+      "time": 0.5253807106598984,
+      "explained_by_position": 0.30520617473814665,
+      "conditional_risk": 0.6719068889650425,
+      "marginal_feature_variance": 0.9771130637031892,
+      "per_feature_explained": [
+        0.3895173772115319,
+        0.22089497226476143
+      ],
+      "per_feature_risk": [
+        0.6101509243396561,
+        0.7336628535904288
+      ]
+    },
+    {
+      "time": 0.5482233502538071,
+      "explained_by_position": 0.31728713787720914,
+      "conditional_risk": 0.661532316144266,
+      "marginal_feature_variance": 0.9788194540214752,
+      "per_feature_explained": [
+        0.4081782616997438,
+        0.2263960140546745
+      ],
+      "per_feature_risk": [
+        0.5915386793730547,
+        0.7315259529154773
+      ]
+    },
+    {
+      "time": 0.5710659898477157,
+      "explained_by_position": 0.325227930429036,
+      "conditional_risk": 0.6554650849232997,
+      "marginal_feature_variance": 0.9806930153523358,
+      "per_feature_explained": [
+        0.4219738255377298,
+        0.22848203532034228
+      ],
+      "per_feature_risk": [
+        0.577774724942591,
+        0.7331554449040085
+      ]
+    },
+    {
+      "time": 0.5939086294416244,
+      "explained_by_position": 0.32867373291343915,
+      "conditional_risk": 0.6541384900393533,
+      "marginal_feature_variance": 0.9828122229527925,
+      "per_feature_explained": [
+        0.4303262209543583,
+        0.22702124487252
+      ],
+      "per_feature_risk": [
+        0.5694394164846165,
+        0.7388375635940901
+      ]
+    },
+    {
+      "time": 0.6167512690355329,
+      "explained_by_position": 0.3277357128112727,
+      "conditional_risk": 0.6572569799172934,
+      "marginal_feature_variance": 0.9849926927285659,
+      "per_feature_explained": [
+        0.43278111678460934,
+        0.22269030883793603
+      ],
+      "per_feature_risk": [
+        0.5669810492777639,
+        0.7475329105568227
+      ]
+    },
+    {
+      "time": 0.6395939086294415,
+      "explained_by_position": 0.32303950745487137,
+      "conditional_risk": 0.6640349028814863,
+      "marginal_feature_variance": 0.9870744103363576,
+      "per_feature_explained": [
+        0.4290990912970221,
+        0.21697992361272064
+      ],
+      "per_feature_risk": [
+        0.570637789846117,
+        0.7574320159168555
+      ]
+    },
+    {
+      "time": 0.6624365482233502,
+      "explained_by_position": 0.31584218638447503,
+      "conditional_risk": 0.6730918695645056,
+      "marginal_feature_variance": 0.9889340559489805,
+      "per_feature_explained": [
+        0.42004298886007807,
+        0.211641383908872
+      ],
+      "per_feature_risk": [
+        0.5796518812287931,
+        0.766531857900218
+      ]
+    },
+    {
+      "time": 0.6852791878172588,
+      "explained_by_position": 0.30728897150280393,
+      "conditional_risk": 0.6832442692717262,
+      "marginal_feature_variance": 0.9905332407745301,
+      "per_feature_explained": [
+        0.40685093130250266,
+        0.20772701170310517
+      ],
+      "per_feature_risk": [
+        0.5927877017915328,
+        0.7737008367519195
+      ]
+    },
+    {
+      "time": 0.7081218274111675,
+      "explained_by_position": 0.2987008964753268,
+      "conditional_risk": 0.6931393647578424,
+      "marginal_feature_variance": 0.9918402612331692,
+      "per_feature_explained": [
+        0.3913859646108887,
+        0.20601582833976495
+      ],
+      "per_feature_risk": [
+        0.6081795779079433,
+        0.7780991516077416
+      ]
+    },
+    {
+      "time": 0.7309644670050761,
+      "explained_by_position": 0.29108579986254823,
+      "conditional_risk": 0.7017858016381527,
+      "marginal_feature_variance": 0.9928716015007011,
+      "per_feature_explained": [
+        0.3760272218551729,
+        0.20614437786992362
+      ],
+      "per_feature_risk": [
+        0.6234554769743645,
+        0.7801161263019409
+      ]
+    },
+    {
+      "time": 0.7538071065989848,
+      "explained_by_position": 0.2853245672753511,
+      "conditional_risk": 0.7082462642035897,
+      "marginal_feature_variance": 0.9935708314789409,
+      "per_feature_explained": [
+        0.36334250726885925,
+        0.20730662728184296
+      ],
+      "per_feature_risk": [
+        0.6360511975387793,
+        0.7804413308684002
+      ]
+    },
+    {
+      "time": 0.7766497461928933,
+      "explained_by_position": 0.28264487998717563,
+      "conditional_risk": 0.7113066375375856,
+      "marginal_feature_variance": 0.9939515175247613,
+      "per_feature_explained": [
+        0.35509018121416674,
+        0.21019957876018452
+      ],
+      "per_feature_risk": [
+        0.6442088961963959,
+        0.7784043788787752
+      ]
+    },
+    {
+      "time": 0.7994923857868019,
+      "explained_by_position": 0.28430763803990167,
+      "conditional_risk": 0.7097762159888472,
+      "marginal_feature_variance": 0.9940838540287489,
+      "per_feature_explained": [
+        0.35206121070939134,
+        0.21655406537041197
+      ],
+      "per_feature_risk": [
+        0.6471569136038978,
+        0.7723955183737967
+      ]
+    },
+    {
+      "time": 0.8223350253807106,
+      "explained_by_position": 0.2909858460308698,
+      "conditional_risk": 0.703218215449655,
+      "marginal_feature_variance": 0.9942040614805248,
+      "per_feature_explained": [
+        0.3543505060049881,
+        0.22762118605675152
+      ],
+      "per_feature_risk": [
+        0.6448295922478051,
+        0.7616068386515049
+      ]
+    },
+    {
+      "time": 0.8451776649746192,
+      "explained_by_position": 0.3017335712168041,
+      "conditional_risk": 0.6926607698421525,
+      "marginal_feature_variance": 0.9943943410589566,
+      "per_feature_explained": [
+        0.36122355279313206,
+        0.2422435896404762
+      ],
+      "per_feature_risk": [
+        0.637959806669931,
+        0.7473617330143739
+      ]
+    },
+    {
+      "time": 0.8680203045685279,
+      "explained_by_position": 0.31483634068980537,
+      "conditional_risk": 0.6798720315555844,
+      "marginal_feature_variance": 0.9947083722453898,
+      "per_feature_explained": [
+        0.3712521573254097,
+        0.258420524054201
+      ],
+      "per_feature_risk": [
+        0.6279712443396184,
+        0.7317728187715504
+      ]
+    },
+    {
+      "time": 0.8908629441624365,
+      "explained_by_position": 0.32815497115201586,
+      "conditional_risk": 0.6669630274922278,
+      "marginal_feature_variance": 0.9951179986442437,
+      "per_feature_explained": [
+        0.3819233353090204,
+        0.27438660699501133
+      ],
+      "per_feature_risk": [
+        0.6173630915185537,
+        0.7165629634659019
+      ]
+    },
+    {
+      "time": 0.9137055837563451,
+      "explained_by_position": 0.3399923765166507,
+      "conditional_risk": 0.655637310538659,
+      "marginal_feature_variance": 0.9956296870553097,
+      "per_feature_explained": [
+        0.3904555107014758,
+        0.28952924233182564
+      ],
+      "per_feature_risk": [
+        0.6089043856002418,
+        0.7023702354770762
+      ]
+    },
+    {
+      "time": 0.9365482233502538,
+      "explained_by_position": 0.34926347471701685,
+      "conditional_risk": 0.6469070936393023,
+      "marginal_feature_variance": 0.9961705683563192,
+      "per_feature_explained": [
+        0.39505639369357803,
+        0.30347055574045567
+      ],
+      "per_feature_risk": [
+        0.604394261686712,
+        0.6894199255918927
+      ]
+    },
+    {
+      "time": 0.9593908629441623,
+      "explained_by_position": 0.3544834546299157,
+      "conditional_risk": 0.6421039459860115,
+      "marginal_feature_variance": 0.9965874006159272,
+      "per_feature_explained": [
+        0.39488008238304656,
+        0.3140868268767848
+      ],
+      "per_feature_risk": [
+        0.6046550395749788,
+        0.6795528523970442
+      ]
+    },
+    {
+      "time": 0.982233502538071,
+      "explained_by_position": 0.35303115045155564,
+      "conditional_risk": 0.6438694129188496,
+      "marginal_feature_variance": 0.9969005633704052,
+      "per_feature_explained": [
+        0.3888336649347761,
+        0.3172286359683351
+      ],
+      "per_feature_risk": [
+        0.6107699619995111,
+        0.6769688638381881
+      ]
+    },
+    {
+      "time": 0.9999999999999999,
+      "explained_by_position": 0.3340011880828223,
+      "conditional_risk": 0.663128188924553,
+      "marginal_feature_variance": 0.9971293770073753,
+      "per_feature_explained": [
+        0.37256708014437584,
+        0.2954352960212687
+      ],
+      "per_feature_risk": [
+        0.6271092064774919,
+        0.6991471713716141
+      ]
+    }
+  ],
+  "control_band_means": [
+    12.798889512580178,
+    12.228552427843018,
+    11.108898596048283,
+    9.682112399786886,
+    9.001763297044366,
+    8.503799027373246
+  ],
+  "checks": {
+    "max_mass_error_over_time": 2.220446049250313e-16,
+    "minimum_probability": 6.164931106250594e-06,
+    "max_identity_error": 2.220446049250313e-16,
+    "gradient_finite_difference": -1.2157982953731049e-08,
+    "gradient_prediction": -1.2157909867847309e-08,
+    "gradient_absolute_error": 7.308588373947143e-14,
+    "control_min": 1.0000000039115973,
+    "control_max": 15.999999996088428
+  },
+  "elapsed_seconds": 47.81860333400073,
+  "control_sha256": "a8af645939c2ac7a3e5605bb95be4b7a5ca8f3dff9051253840b0a985acd61b9",
+  "code_sha256": "7abccd7c19f2949b8fa0f05c348712e0b6be82c5aa8a414d7f502ddd11f31cf2",
+  "model_code_sha256": "d8b9cf41a9a6672fc0557c39010d1184fc1da8bb3c6eef5ca2ba287ecb72180d"
+}

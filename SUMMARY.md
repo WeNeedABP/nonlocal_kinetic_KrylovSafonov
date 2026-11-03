@@ -1,3 +1,52 @@
+# 3 November 2026 — fourth active-window milestone
+
+**Target v1 remains UNRESOLVED. Fixed window: 07:40:46–15:40:46 UTC.**
+The exact statement is retained in [checkpoint.md](checkpoint.md); the concise
+[README](README.md) and [exact-version index](research/2026-11-03-window/SOURCE_INDEX.md)
+locate proofs and independent audit receipts. All earlier summary bytes follow unchanged.
+
+**Actual graph exclusion.** BGS straightens a Lipschitz terminal velocity graph by
+an exact backward Burgers flow and a predictable matrix transform, then applies
+full-row conditional projection concentration. It gives a quantitative graph-tube
+bound in every dimension/order without density, moment or Markov assumptions.
+Corrected HPG excludes positive-mass Holder graph pieces above 1/(1+sigma), and
+little-Holder pieces at that threshold. SBG extends to a small-jump lower floor,
+with its explicit exponent-range correction. Arbitrary Borel graph time occupation
+remains open; inherited JFG already prevents an unrestricted terminal exclusion.
+
+**Sharp source-current transfer.** STT proves the weak first-tail condition
+r Gamma{|W|>r}->0 is sufficient for actual fixed-copy linear-age current transfer,
+and necessary for a universal scalar statement, with all four faces and relative
+refitting remainder paid. SFE identifies the first signed fractional-information
+defect; HSA produces genuine finite/divergent anomalies outside the tail criterion.
+WRC pays uniform age-weighted time tails and receiver caps but retains the exact
+inverse-age POST trace. None of these relative identities supplies EWR's favorable
+absolute current sign.
+
+**Owned-chart activation ledger.** PCW/IRL locate scaled positive inactive work
+and the nonpositive singular reverse-clock debit in the exact scalar bounded-jump
+whole-graph chart. The common-extension convention is mandatory for subcurrents.
+Linear-age total inactive work vanishes. OMB pays true cohort physical variation;
+LCF/BVC give uniform entropy CDF limits and bounded-BV entire-arc potential decay.
+A derivative/source trace, rather than bounded-BV potential displacement, is still
+needed to prevent rapid activation.
+
+**Precisely scoped countertests.** CRB contracts two different additive references,
+but RRO exhibits actual rows for which sparse reference refresh cannot pay the
+comparison discrepancy. TFC/MRT/MFR show why geometric fertility, martingale
+routing and unconditional Frostman projections do not replace the actual stable
+characteristics. Six finite-grid decoding searches and their audited discrete
+adjoint distinguish terminal encoding from persistent decoding; no optimization
+or continuum conclusion is claimed. Inherited small-contrast and time-dependent
+additive-reference target theorems have been restored explicitly to the overview.
+
+Next: audit the natural-scale posterior covariance consequence of BGS and the
+genuine constant-rate reset-source current calculation; continue toward EWR's
+original-law sign, actual same-field overlap, or the whole-graph source trace.
+This is an intermediate publication, not the end of the authorized window.
+
+---
+
 # 3 November 2026 — third active-window milestone
 
 Target v1 remains UNRESOLVED. Fixed new window: 07:40:46–15:40:46 UTC.
