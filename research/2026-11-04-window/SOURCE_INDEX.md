@@ -1,6 +1,248 @@
 # Source index — 4 November 2026 research window
 
-Fixed window: 07:46:33–15:46:33 UTC. Exact unrestricted target remains UNRESOLVED. CHECKED means written mathematical reconstruction, not formal verification. Current bottleneck: pay CSL/YCD's signed functional, including microscopic covariance and singular initial trace, or supply a faithful decoder on the exact observed experiment. Historical sources and previous indices remain intact.
+Fixed window: 07:46:33–15:46:33 UTC. Exact unrestricted target remains UNRESOLVED. CHECKED means written mathematical reconstruction, not formal verification. Current bottleneck: bridge the actual infinite small-jump core with cutoff-uniform native fidelity, or pay CSL/YCD's signed functional including microscopic covariance and singular initial trace. Historical sources and previous indices remain intact.
+
+## Third milestone: native budgets, actual finite-clock occupation and overlap
+
+FILE: research/2026-11-04-window/challenge_homogeneous_maximizer_compression.md
+SOURCE_HASH: 6a20a2913ef99f249154da646d2af908cea4a15d
+SUMMARY: HMC: CHECKED zero-source fixed-buffer Cantor winner calibration with singular extra contact-path occupation and a positive lower Lebesgue component.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: core_audit_homogeneous_maximizer_compression.md; blocks upper UI from one-color NET budgets only; lacks sharp two-anchor normalization and expanding source domain.
+READ_NEXT: Full construction, exact inverse map, and final limitations.
+
+FILE: research/2026-11-04-window/core_audit_homogeneous_maximizer_compression.md
+SOURCE_HASH: debdf63aef342281ac1203fafef2fd8acf850efc
+SUMMARY: Independent reconstruction of HMC: NO_GAP_FOUND in the stated auxiliary scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source 6a20a2913ef99f249154da646d2af908cea4a15d; lower coverage remains a possible route.
+READ_NEXT: Full construction, exact inverse map, and final limitations.
+
+FILE: research/2026-11-04-window/core_buffered_adjoint_maximal_regularities.md
+SOURCE_HASH: c6bb9281fb7ccea6b5067a1594f88d976438def1
+SUMMARY: BAM: CHECKED. Critical positive-time adjoint L2 regularity; strong-forcing premise retained; torus product-defect calibration fails the native small-source condition.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_native_buffer_audits.md; alpha-zero rough product and initial strip remain unpaid.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/core_native_extremal_receiver_damping.md
+SOURCE_HASH: 5bcb69b2ed326f6bc21c831ec5c039bf549c037c
+SUMMARY: NED: CHECKED strengthened supremum version. Native maxima and fixed buffer pay all active receiving deficits.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_native_buffer_audits.md and challenge_audit_native_extremal_damping.md; no occupation coverage.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/challenge_native_positive_log_reduction.md
+SOURCE_HASH: 8f745ef1accf947ec3e7c52abe9cce6754af8230
+SUMMARY: NPL: CHECKED. Globally positive native complementary fields, controlled logarithmic source and compact fixed-debit contacts.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_native_buffer_audits.md; contact communication remains unproved.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/core_near_extremal_transport_envelope.md
+SOURCE_HASH: a2df8ab8a4492258f59e4dff574ade80b5dc83b0
+SUMMARY: NET: CHECKED selected relaxed contact curves with linear original-row curvature and common receiving-fibre budgets.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_near_extremal_transport.md; no arbitrary convexified-curve claim, endpoint coverage or law transfer.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/challenge_natural_scale_contact_barrier_cancellation.md
+SOURCE_HASH: 4cf8f184ad0ab8d2bbb2cf70222b031c75801403
+SUMMARY: NSC: CHECKED exact natural-scale derivative and obstruction to the specific inward logarithm plus polynomial far-barrier repair.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_near_extremal_transport.md; not a general contact impossibility or target counterexample.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/regularization_velocity_observation_horizontal_flux.md
+SOURCE_HASH: 1604c8c4a3612bb53d0aa69b42ff5ad29a15a338
+SUMMARY: VOF: CHECKED exact velocity-only observation; actual position preserved, explicit horizontal current and paid same-position decoder.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: challenge_audit_velocity_observation_flux.md; spatial compactness not obtained from action alone.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/challenge_horizontal_flux_quantization_counterexample.md
+SOURCE_HASH: a39af40760823deb81aa0d9886d1a556b21263e0
+SUMMARY: HQC: CHECKED quantized-transport obstruction to a generic small-horizontal-action mixing statement.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: regularization_audit_horizontal_flux_quantization.md; lacks exact native covariance/observation identities.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/core_velocity_observation_colored_current.md
+SOURCE_HASH: 73692896ea51051c34296cea82fb197c2dc4f5b7
+SUMMARY: VCC: CHECKED faithful velocity observation pays rough coefficient-information work; exact horizontal entropy current retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_velocity_colored_current.md; horizontal absolute work/compactness remains open.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/regularization_gaussian_colored_chord_current.md
+SOURCE_HASH: 4b738659fe6d23ddb24220bb7cfabe3f0ba8e359
+SUMMARY: GCC: CHECKED Gaussian conditional-moment payment of matrix information and velocity energy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: core_audit_gaussian_colored_chord_current.md; coefficient only has observed moment bounds, and mixed current remains.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/regularization_poisson_clock_spatial_mixing.md
+SOURCE_HASH: dd2a7ee9dc28fc2521dcdf80cf640af11b24376f
+SUMMARY: PCM: CHECKED additive Poisson-clock spatial TV smoothing; arbitrary feedback gets only the literal one-proposal overlap stated.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: challenge_audit_poisson_clock_mixing.md; independence not transferred to feedback clocks.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/regularization_lattice_clock_spatial_krylov.md
+SOURCE_HASH: 3082050377f656297ae941eaa8c534b2b005c9ab
+SUMMARY: LCK: CHECKED one-dimensional actual spatial occupation Lq after second jump, with O(epsilon²) remainder.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: challenge_audit_lattice_clock_spatial_krylov.md; fixed nearest-neighbor class.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/regularization_annular_clock_spatial_krylov.md
+SOURCE_HASH: 4f34127fb305394634834bd22f1ce55ac16b91b9
+SUMMARY: ACK: CHECKED finite annular fixed-mark-domination spatial occupation theorem.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: challenge_audit_annular_phase_clock.md; moving atoms and infinite inter-flight noise excluded.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/regularization_annular_clock_phase_krylov.md
+SOURCE_HASH: 52ab23e3945f20880e2fae17bb09eb3d8a42176e
+SUMMARY: APK: CHECKED one-dimensional continuous-mark actual phase Lp after second jump; enlarged covariance pays long lags.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: challenge_audit_annular_phase_clock.md; no extra small-jump core.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/root_finite_clock_block_nonconcentration.md
+SOURCE_HASH: 316f22e67ff9972e564def01900697857bfdecff
+SUMMARY: FBN: CHECKED all-dimensional finite-clock block smoothing and asymptotic occupation uniform integrability.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: core_audit_finite_clock_block_nonconcentration.md; intermediate block/count-cap result, strengthened by FCP/TJK.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/root_finite_clock_power_occupation.md
+SOURCE_HASH: feac4a3d752890436a3c837a011a8dc894611e09
+SUMMARY: FCP: CHECKED fixed occupation power with O(epsilon²) remainder using first successful backward blocks.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: regularization_audit_finite_clock_power_occupation.md; retrospective population has NO asserted forward PDE.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/regularization_annular_clock_spatial_compactness.md
+SOURCE_HASH: 956ff12f5791bd8fce32f31b34d015bc9738cc38
+SUMMARY: ASC: CHECKED one-dimensional adapted population, exact birth/current equation and strong spatial occupation compactness.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: challenge_audit_annular_spatial_compactness.md; generalized in TSCM.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/regularization_three_jump_phase_krylov.md
+SOURCE_HASH: bfce06ef4905bb8bc576904d68816798a19d95c0
+SUMMARY: TJK: CHECKED all-dimensional actual adapted phase Lq after third jump, with O(epsilon²) earlier occupation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: challenge_audit_three_jump_phase_krylov.md; finite continuous-mark density/rate/covariance premises essential.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/regularization_three_jump_spatial_compactness.md
+SOURCE_HASH: 0d081b2bb06b2aa63c3e4bc5db7c564ac232c010
+SUMMARY: TSCM: CHECKED measure-source averaging reduction and total-variation compactness of actual spatial occupations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: challenge_audit_three_jump_spatial_compactness.md; no infinite inter-flight noise.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/root_finite_clock_decoder_risk_floor.md
+SOURCE_HASH: 43d1ef3b451a483ef3a7915cea313e79a28f662e
+SUMMARY: FDR: CHECKED actual martingale diffusion limit, positive-a.e. integrated occupation and uniform asymptotic position-decoder risk floor.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: core_audit_finite_clock_decoder_risk_floor.md; finite continuous-mark class, not terminal UI or stable-core transfer.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/regularization_lattice_phase_cells_compactness.md
+SOURCE_HASH: 6d18f4d0c1d79107bbfc9ede9736ca382368facb
+SUMMARY: LPC: CHECKED adapted coordinate-lattice counting-density estimate, exact cell current and spatial TV compactness.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_lattice_phase_cells.md, including checked FDR risk-floor corollary; fixed coordinate lattice only.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/root_recovered_source_scope_checks.md
+SOURCE_HASH: 3f8c415aa7df067a39bbb5905b88de75079ca5f9
+SUMMARY: Source-scope reconciliation for FRA/DO/HZS/NKO/QSP/UCT/BHR/SCB, primary local paper and near-local theorem.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited source hypotheses remain; none supplies the unrestricted missing bridge.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/root_native_buffer_audits.md
+SOURCE_HASH: 9550b8d0429c2b68e0cde596f46f6c410d0df527
+SUMMARY: Independent written reconstruction of BAM, strengthened NED and NPL: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/root_audit_near_extremal_transport.md
+SOURCE_HASH: 1cf3aa8953cbb7fa66caa14ea7cfd42f0e4d72e6
+SUMMARY: Independent written reconstruction of NET and natural-scale far-barrier calculation: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/challenge_audit_native_extremal_damping.md
+SOURCE_HASH: bc6e05ab04f252e265edf46cab1b75d056e48868
+SUMMARY: Independent written reconstruction of NED strengthened active-maxima scope: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/challenge_audit_velocity_observation_flux.md
+SOURCE_HASH: 4a476fbec46fe4014507adc6e964243a766bc482
+SUMMARY: Independent written reconstruction of VOF: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/regularization_audit_horizontal_flux_quantization.md
+SOURCE_HASH: 46230e5ca687df6cb555b1c0f10249dfe58a0174
+SUMMARY: Independent written reconstruction of HQC: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/root_audit_velocity_colored_current.md
+SOURCE_HASH: 365e81296c54349e98fc8c9b3604bcd1b7a50184
+SUMMARY: Independent written reconstruction of VCC: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/core_audit_gaussian_colored_chord_current.md
+SOURCE_HASH: 9004b0b4c96e7774efea2e91f630beeaa8737431
+SUMMARY: Independent written reconstruction of GCC: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/challenge_audit_poisson_clock_mixing.md
+SOURCE_HASH: 3d81b0fbacf2e3964540737de90113f8641c0957
+SUMMARY: Independent written reconstruction of PCM: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/challenge_audit_lattice_clock_spatial_krylov.md
+SOURCE_HASH: d3e529674a8e80514b96d4bb204bd0fcce4a033f
+SUMMARY: Independent written reconstruction of LCK: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/challenge_audit_annular_phase_clock.md
+SOURCE_HASH: b2c0e12eeaed3863b11de78432d99d2af68a506d
+SUMMARY: Independent written reconstruction of ACK and APK: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/core_audit_finite_clock_block_nonconcentration.md
+SOURCE_HASH: d77183f23b9b02b757676dad6dceaacd66571058
+SUMMARY: Independent written reconstruction of FBN: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/regularization_audit_finite_clock_power_occupation.md
+SOURCE_HASH: 1ca05363f0b4c65bdd8fd9d91ae95db4ad1462e2
+SUMMARY: Independent written reconstruction of FCP: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/challenge_audit_annular_spatial_compactness.md
+SOURCE_HASH: 67650ede61ca099d39543d742d3ffae1ce9e7f15
+SUMMARY: Independent written reconstruction of ASC: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/challenge_audit_three_jump_phase_krylov.md
+SOURCE_HASH: c45fd495cb6c1738452cfe7cb2ebb920344a061d
+SUMMARY: Independent written reconstruction of TJK: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/challenge_audit_three_jump_spatial_compactness.md
+SOURCE_HASH: e390aec87ba71315049adc0efed8ba4482ffc7cb
+SUMMARY: Independent written reconstruction of TSCM: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/core_audit_finite_clock_decoder_risk_floor.md
+SOURCE_HASH: 6e4b17261c38218e324c75db96dd61fc843e7e36
+SUMMARY: Independent written reconstruction of FDR with TJK/TSCM inputs: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
+
+FILE: research/2026-11-04-window/root_audit_lattice_phase_cells.md
+SOURCE_HASH: 9c43d4a7f2957d3ebf3491eab1c3325f20ec520a
+SUMMARY: Independent written reconstruction of LPC and its FDR risk-floor corollary: NO_GAP_FOUND in stated scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities and qualifications are retained in the audit; not formal verification.
+READ_NEXT: Full statement, exact proof interface, and final scope section.
 
 ## Second milestone: exact signed and observed-law interfaces
 
@@ -143,7 +385,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current checkpoint and audited sources supers
 READ_NEXT: Only if reconstructing chronology.
 
 FILE: research/2026-11-04-window/publication_log.md
-SOURCE_HASH: c641bbfb53d680e8a4a7d76611616dc24d54417b
+SOURCE_HASH: ee038a5655b88555dc5396f9be5f7aefe12a589b
 SUMMARY: Verified publication receipts, base-tree preservation and precise readback times.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly verified ref updates count as pushed; later local files may be pending.
 READ_NEXT: Most recent receipt.

@@ -1,32 +1,30 @@
 # Current research summary — 4 November 2026
 
-The exact unrestricted target remains **UNRESOLVED**. The new eight-hour window is **2026-11-04 07:46:33–15:46:33 UTC**, fixed across resumptions. Read [README.md](README.md), [checkpoint.md](checkpoint.md), then the [current proof/audit index](research/2026-11-04-window/SOURCE_INDEX.md).
-
-The complete previous index is preserved byte-exactly as [initial_SUMMARY.md](research/2026-11-04-window/initial_SUMMARY.md). The [previous source index](research/2026-11-03-evening/SOURCE_INDEX.md) remains the map for inherited proofs; none has been deleted.
+The exact unrestricted target remains **UNRESOLVED**. The active eight-hour window is **2026-11-04 07:46:33–15:46:33 UTC**, fixed across resumptions. Read [README.md](README.md), [checkpoint.md](checkpoint.md), then the [proof/audit index](research/2026-11-04-window/SOURCE_INDEX.md). The complete previous index is preserved byte-exactly as [initial_SUMMARY.md](research/2026-11-04-window/initial_SUMMARY.md); inherited supporting proofs remain intact.
 
 ## Current mathematical position
 
-SCG/NCI/CSL now give a signed fixed-radius contradiction gate on native classical target failures and a derivative-free actual-law limit. NBC separately justifies the constant baseline core by an adjoint frequency estimate. YCD passes alpha to zero with strongly compact positive-time densities, retaining correlated original coefficients, a nonnegative selector covariance, and possible loss of the singular initial-fibre trace. Paying the resulting signed functional is the primary open obligation.
+SCG/NCI/CSL give the exact signed finite-radius gate on native classical failures. NBC/BAM justify baseline critical adjoint pairings at fixed exponent. YCD retains the genuine coefficient-curvature covariance and possible singular initial trace. NED and NET now pay near-extremal receiving and selected transport-curve budgets from the original source and fixed buffer; their spatial occupation coverage is not established.
 
-LCC/RSP/SRF give original-law communication at a selected common time, with quantitative completion error and a fixed observed Bayes-risk floor. BOD supplies an exact heavy-tail observed diffusion representation and a paid large-jump deletion. The prior BMK/CGL Gaussian occupation theorem remains stronger at its stated anisotropic observation scale. None of these occupation/coupling results supplies the missing faithful spatial decoder.
+The strongest new proper-class theorem is TJK → TSCM → FDR: for finite bounded continuous-mark clocks with structural density, rate and covariance bounds, actual phase occupation after the third jump has a uniform power bound, actual position occupation is compact in total variation, and every common position-only decoder has a uniform positive asymptotic risk. The proof retains actual full-history controls and uses positive time-integrated occupation of their actual diffusion limits. LPC plus its root audit extends the same conclusion to fixed coordinate-lattice clocks through an adapted counting-density/cell-current construction. These theorems are independently checked; an additional infinite small-jump core is outside their hypotheses.
 
-EHC's large positive variation is an unbuffered realization artifact; exact signed perturbation cancellation avoids demanding that excessive norm. The original native source, fixed ancient buffer, actual law, original row, and true receiving/exiting values remain load-bearing throughout.
+LCC/RSP/SRF and BOD/BMK remain valid coupling/observation alternatives. VOF/VCC/GCC preserve the actual position and rigorously pay coefficient-information terms for faithful velocity observations, while retaining the horizontal mixed current. HQC blocks a generic small-action shortcut. Native two-anchor geometry and infinite-core fidelity remain the concrete missing interfaces; no complete target proof or fixed-parameter refutation is claimed.
 
 FILE: README.md
-SOURCE_HASH: c31c60806e22c4e6e93fed011732ca49f2e73c6f
-SUMMARY: Concise overview of the exact target, checked interfaces and present bottleneck.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No complete target proof or fixed-parameter counterexample.
-READ_NEXT: Bottleneck and source links.
+SOURCE_HASH: 29112fca022d432691f0c60996c9046378a174d1
+SUMMARY: Concise current overview and proof navigation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved.
+READ_NEXT: Named exact statement and scope.
 
 FILE: checkpoint.md
-SOURCE_HASH: 17d22f638cb32f128da930f66c3a36f0cd20cd59
-SUMMARY: Active execution state, fixed new deadline and complete authoritative target verbatim.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No complete target proof or fixed-parameter counterexample.
-READ_NEXT: Current mathematical state and next executable action.
+SOURCE_HASH: 58ca598c2d5977d0bc7281169c49e348c097d584
+SUMMARY: Active fixed window, complete authoritative target and exact remaining obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved.
+READ_NEXT: Named exact statement and scope.
 
 FILE: research/2026-11-04-window/SOURCE_INDEX.md
-SOURCE_HASH: 586cb4413840b03c37c7a158ea765a02d9b0dfa9
-SUMMARY: Exact blob identities, proof scopes, audits and inherited-source reconciliation.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: No complete target proof or fixed-parameter counterexample.
-READ_NEXT: The named source and its written independent review.
+SOURCE_HASH: ebeb1c60c587270b6d3bbd73c33c54736bec7a5b
+SUMMARY: Frozen proof identities, independent audits and inherited-source reconciliation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved.
+READ_NEXT: Named exact statement and scope.
 
