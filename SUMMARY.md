@@ -1,3 +1,17 @@
+# Tenth milestone — complete fixed-amplitude crossings and direct small-only feedback
+
+The exact unrestricted target remains UNRESOLVED. Fixed deadline: 2026-11-04 02:33:10 UTC. Complete proof and audit versions are in [the source index](research/2026-11-03-evening/SOURCE_INDEX.md).
+
+- [OJD](research/2026-11-03-evening/root_one_jump_spatial_domination.md) proves the generically sharp short-slab spatial floor h^(2+sigma) with one predictably selected original jump. [MCD](research/2026-11-03-evening/counter_all_cells_fixed_amplitude_debt.md) counts every time cell and forces complete middle-band crossings.
+- [WCD](research/2026-11-03-evening/comm_weighted_complete_crossing_debt.md) retains the natural velocity weight, giving a fixed-proxy crossing debt alpha^(-1/(2+2sigma)) on TSC's own law. [GCD](research/2026-11-03-evening/counter_growing_receiver_complete_crossing_debt.md) changes to an expanding receiver and improves its power to 1/(1+2sigma), with all radius/clipping costs retained. Original-P versions keep their explicit count logarithm. [WOT](research/2026-11-03-evening/comm_weighted_occupation_exponent_optimality.md) proves generic weighted-floor sharpness.
+- [RVB](research/2026-11-03-evening/comm_resonant_tail_variation_calibration.md) is a genuine bounded-forcing classical family with divergent ordinary averaged BV, compatible with positive Holder regularity. Its tiny amplitudes do not defeat the full-crossing requirement. [WAI](research/2026-11-03-evening/counter_weak_average_time_derivative_test.md) isolates the exact surviving flux and nondivergence source-curvature terms.
+- [CTO](research/2026-11-03-evening/root_clock_adapted_terminal_observation.md) widens the terminal observation to pay receiving work and heat from suitable first clock moments; bare clock-weighted fidelity remains separate.
+- [SOC](research/2026-11-03-evening/defect_small_only_common_feedback_criterion.md) needs only a small-mark completion, no finite factors or far-tail replacement. It proves polynomial compact-anchor communication and retains its exact unpaid row action. [AFC](research/2026-11-03-evening/defect_common_feedback_action_budget_calibration.md) shows that arbitrary far-completion actions can actually diverge; it does not refute the small-only route or the target.
+
+The next tests are a common-profile source transfer on the actual completed law, a fixed-amplitude crossing upper bound, and the earlier buffered signed excess. Research continues within the fixed window.
+
+---
+
 # Ninth milestone — actual common feedback, trace compactness, and absolute entropy heat
 
 Window remains active, with fixed deadline 2026-11-04 02:33:10 UTC. The exact unrestricted target remains UNRESOLVED. Sources and independent audit hashes are recorded in [the current source index](research/2026-11-03-evening/SOURCE_INDEX.md).

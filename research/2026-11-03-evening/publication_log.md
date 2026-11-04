@@ -69,3 +69,8 @@ Published commit `02b3ec9aeb2f61bc6b479a699634a625d53e2bb9` on main, tree `36f26
 ## Eighth milestone — verified 2026-11-04 01:02:24 UTC
 
 Published commit `8c7d945bc64dcb96375c70b9d3dce741ca360103` on main, tree `939341362cad3ea3e5df318fa941f74a4f8a12ab`. Expected-head non-force update from `02b3ec9aeb2f61bc6b479a699634a625d53e2bb9`. All 19 task-owned blob hashes verified; all 4978 other pre-existing non-tree entries preserved. Recursive tree: 5030 entries, not truncated. Elapsed 6h 29m 14s. Fixed deadline unchanged at 02:33:10 UTC. Subsequent BV-capacity and quantitative-closure probes remain active work.
+
+### Ninth-milestone publication receipt
+
+Verified at 2026-11-04 01:26:05 UTC: main is `abcabc3ae166923da770c64d5dc22332659576e0`, tree `a16e326f370541a67015a02c550e5f9d3dda6edc`. All 15 changed blob hashes and 4991 other leaves verified; 5039 tree entries, not truncated. Expected-head non-force update succeeded. Elapsed 6h 52m 55s; fixed deadline 02:33:10 UTC. This supersedes the preceding preparation status. Research continues.
+

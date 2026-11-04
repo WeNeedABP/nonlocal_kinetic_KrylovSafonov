@@ -73,7 +73,34 @@ the stated hypotheses.
 
 Prove the displayed Euclidean interior Holder estimate for every fixed d,s,lambda,Lambda and every admissible measurable increment-even stable-comparable row and bounded classical solution. A refutation needs a fixed tuple for which every alpha in (0,1) and finite C fails. Increment evenness is NOT source-receiver symmetry. No continuity, factorization, density, weight, contrast restriction, moment or whole-graph premise may be added. Auxiliary conclusions retain all extra premises. Actual laws, common physical time, original profile traces, source POSTvalues, true exit faces, cutoff order and structural uniformity are critical interfaces.
 
-## Current evening-window progress — ninth milestone
+## Current evening-window progress — tenth milestone
+
+The exact target remains UNRESOLVED. At the observed clock 2026-11-04 01:52:05 UTC, elapsed time was 7h 18m 55s. Fixed deadline: 2026-11-04 02:33:10 UTC. This milestone is being prepared on verified main abcabc3ae166923da770c64d5dc22332659576e0; no new push is claimed until its receipt. All preceding proofs and the authoritative target are retained.
+
+**One-jump domination and complete crossings (OJD/CTD/MCD).** For a tested spatial set E, choose the sign of the first selected large jump predictably toward the side of the current position containing at least half of Leb(E). A jump of size L=C/h, its no-other-large-jump event, and its correctly scaled small-martingale error have probability c h L^(-sigma). The successful monotone segment covers half of E at speed at most 3L. This proves the unchanged-law short-slab floor c h^(2+sigma) Leb(E), uniformly after compact tagged restarts. A separated deterministic start gives the matching generic upper power. No same-time density is inferred.
+
+Truncated variation at a fixed threshold 1/16 counts only substantive changes. Retaining ALL good time cells improves the abstract occupation exponent p to a complete-crossing lower bound e^(-1/(p-1)). The conclusion counts actual passages between 1/4 and 3/4, not arbitrarily small oscillations. The OJD input gives an unweighted exponent 1/(1+sigma).
+
+**Natural weights and expanding receivers (WCD/GCD/WOT).** Keep the original velocity weight a(v)=(1+|v|)^(-1-sigma). OLU then pays proxy fidelity by C alpha L(alpha), L~log(1/alpha)/loglog(1/alpha), without a velocity moment-tail loss. On TSC's OWN Q population, UCT pays it by C alpha with no recording logarithm. The same actual one-jump segment pays its speed weight, giving h^(3+2sigma). Therefore the fixed compact-velocity proxy has at least c alpha^(-1/(2+2sigma))-C integrated complete temporal crossings on every fixed interior rectangle, using Q. The original-P statement retains L(alpha). WOT's conditional return-excursion argument proves this generic weighted occupation exponent sharp.
+
+GCD instead averages over velocity radius R and keeps a_R(v)=(1+|v|/R)^(-1-sigma). Its Q deficit is C alpha R^sigma; its exact short-cell floor is c h^(2+sigma)(1+C/(hR))^(-1-sigma). Optimizing R comparable to the number of time cells yields R_alpha=alpha^(-1/(1+2sigma)) and at least that order of full crossings for THIS expanding proxy. The true growing-ball clipping error is O(alpha log(1/alpha)), not the O(alpha) compact-ball error. No fixed-proxy improvement or crossing upper bound is asserted.
+
+**Ordinary BV is too strong; the exact upper-bound test survives (RVB/WAI).** The global classical constant-kernel family
+
+    f_N=1/2+epsilon_N sin(N(x-c t)) /
+                    [N sqrt((v-c)^2+N^(-2/(1+sigma)))]
+
+has bounded forcing, including the full stable tail. Its velocity average has amplitude of order epsilon_N log(N)/N, so both ordinary temporal and spatial variations diverge like epsilon_N log N. One can have epsilon_N->0 and forcing->0 while these variations diverge; a fixed positive Holder modulus is retained. It lacks the sharp two-color normalization and makes no complete fixed-band crossings. WAI keeps the exact averaged spatial flux derivative, the adjoint product difference delta_w^2[psi k], and the true clipping remainder. Its small-mark Lebesgue source integral is not paid by an actual-occupation curvature budget. A fixed-amplitude upper bound remains a meaningful, unproved route.
+
+**Clock-adapted terminal observation (CTO).** RHT's pointwise receiving response is at most C(h/ell)^sigma, independent of the label and delta. For any finite positive random clock of expected mass a_h, its absolute work PLUS heat is therefore at most C h^sigma a_h/ell^sigma. If h^sigma a_h->0, a wider ell_h->0 pays this response and HOC's comparison exponent simultaneously. Bounded first moments and ell=sqrt(h) give O(h^(sigma/2)); no uniform integrability is needed for this receiving quantity. Bare clock-weighted endpoint loss, valid compensator identification, and the earlier buffer are separate. Terminal risk selection uses a width fixed from a clock bound uniform over the admissible terminal times.
+
+**Direct small-only common feedback and an actual action obstruction (SOC/AFC).** SOC completes only |w|<=r, keeping every old far jump and the original stable interval. Its conditional C2 weak error is C Hessian(F)r^(2-sigma). CFB applies on the unbounded but finite-measure mark set {|w|>r}, with no finite factorization premise. Two selected additive baseline jumps, followed by the first potential proposal, give compact-anchor endpoint overlap at least c r^(2sigma(1+sigma)). The remaining exact action is the same-population integral of posterior ambiguity times squared conditional-row contrast. Current logarithmic trace and quadratic approximation estimates do not pay it.
+
+AFC proves that a different completion, which also adds far jumps, can have this exact action diverge while smooth approximation errors vanish and a common smooth classical profile has small fixed-short-horizon source/energy/curvature budgets. Its shared phase density and contamination argument are actual-law proofs. It is not normalized sharp failure and does not refute SOC's small-only choice. The action is a cost of a chosen approximation, not an intrinsic obstruction of the original equation.
+
+**Next executable actions.** Test an alternative to paying full path KL: finite-remainder common-feedback averaging also preserves uncolored one-time marginals, which may transfer an already paid common-profile source budget by Jensen. That budget on the completed law must first be proved. In parallel test a sufficient upper bound for WCD/GCD's actual full crossings; PVT's fixed O(alpha) velocity-modulus gain alone does not turn their middle-band transitions into sharp velocity contacts. The earlier FBC signed excess remains the other main gate. Continue until the fixed deadline; publication is not the boundary.
+
+## Previous evening-window progress — ninth milestone
 
 The exact target remains UNRESOLVED. At the observed clock 2026-11-04 01:23:54 UTC, elapsed time was 6h 50m 44s. Fixed deadline: 2026-11-04 02:33:10 UTC. This milestone is being prepared on verified main 8c7d945bc64dcb96375c70b9d3dce741ca360103; no new push is claimed until a verified receipt. This update supersedes earlier next actions and preserves every preceding proof and the exact target block.
 
@@ -104,6 +131,10 @@ No crossing-time density or simultaneous colored overlap is inferred. Both state
 The unregularized endpoint entropy and exact ledger follow by Jensen, HOC density domination, and a justified delta limit. For a continuous adapted clock A, the required weight is B=int ((tau-t)/ell)^sigma dA; inverse stopping levels and WPT give the same conclusion when B has the specified Lp or uniform-integrability control. The unweighted clock alone is not enough. This strengthens the terminal excision while leaving the earlier FBC buffered signed excess unpaid.
 
 **Next executable actions.** Test whether the exact CFB action can be controlled by the common sharp-profile budgets, rather than its crude M R bound. Test the SAME proxy's time-variation equation, retaining the nondivergence adjoint term and full tails. A direct bounded-forcing oscillatory calibration suggests ordinary BV upper bounds are too strong; a fixed-amplitude truncated-variation version of VPD/TVD is being derived. Continue actual work until the fixed deadline; this milestone is not an execution boundary.
+
+### Ninth-milestone publication receipt
+
+Verified at 2026-11-04 01:26:05 UTC: main is `abcabc3ae166923da770c64d5dc22332659576e0`, tree `a16e326f370541a67015a02c550e5f9d3dda6edc`. All 15 changed blob hashes and 4991 other leaves verified; 5039 tree entries, not truncated. Expected-head non-force update succeeded. Elapsed 6h 52m 55s; fixed deadline 02:33:10 UTC. This supersedes the preceding preparation status. Research continues.
 
 ## Previous evening-window progress — eighth milestone
 
