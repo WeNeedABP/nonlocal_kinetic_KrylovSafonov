@@ -73,7 +73,39 @@ the stated hypotheses.
 
 Prove the displayed Euclidean interior Holder estimate for every fixed d,s,lambda,Lambda and every admissible measurable increment-even stable-comparable row and bounded classical solution. A refutation needs a fixed tuple for which every alpha in (0,1) and finite C fails. Increment evenness is NOT source-receiver symmetry. No continuity, factorization, density, weight, contrast restriction, moment or whole-graph premise may be added. Auxiliary conclusions retain all extra premises. Actual laws, common physical time, original profile traces, source POSTvalues, true exit faces, cutoff order and structural uniformity are critical interfaces.
 
-## Current evening-window progress — eighth milestone
+## Current evening-window progress — ninth milestone
+
+The exact target remains UNRESOLVED. At the observed clock 2026-11-04 01:23:54 UTC, elapsed time was 6h 50m 44s. Fixed deadline: 2026-11-04 02:33:10 UTC. This milestone is being prepared on verified main 8c7d945bc64dcb96375c70b9d3dce741ca360103; no new push is claimed until a verified receipt. This update supersedes earlier next actions and preserves every preceding proof and the exact target block.
+
+**Common finite-annulus feedback (CFB).** The actual MRA/BMA rows equal a deterministic additive baseline plus a bounded nonnegative remainder on a finite annulus S. Conditioning the finite remainder on the current tagged phase gives Borel tagwise rows. Literal baseline-plus-Poisson-proposal processes realize them; bounded-operator Duhamel and TV Gronwall prove equality with the original tagged ONE-TIME marginals. The arithmetic posterior mixture of the two rows is a genuine common state feedback. The exact path KL in the direction old tagwise mimic to common law equals the old-population Jensen gap of k log k, comparable to
+
+    A = integral pi_0 pi_1 integral_S |k_1-k_0|^2 nu(dw) dmu dt.
+
+This pays terminal tests by C sqrt(A). Conditioning on the first independent potential proposal gives a direct endpoint modulus C d_kin^gamma[T^(-gamma/sigma)+M^(gamma/sigma)], gamma<min(1,sigma), without claiming the Borel backward expectation is classical. Therefore a small old terminal error and sufficiently close initial anchors force a positive exact action. Current upper bounds A<=C M R and R<=C[omega(log(1/a))+kappa a^-2] do not close: M grows as a negative power of kappa while omega only decays logarithmically. The actual action itself has not been bounded below or ruled out by that failure of available upper estimates.
+
+**Actual BV trace compactness (BTR).** In d=1, SPC supplies mu(B(z,r))<=C r^(1+kappa) in two-dimensional time-space. An elementary mollifier potential estimate gives the actual trace interpolation
+
+    integral |g^pr|dmu <= C (|Dg|+||g||_1)^(1-kappa)||g||_1^kappa.
+
+The growth bound annihilates the BV approximate-discontinuity exceptional set. Thus a uniformly BV family converging in Lebesgue L1 has the correct joint precise trace under WEAKLY VARYING tagged occupations. Faithful proxies consequently give I=u^pr(t,X_t). A nonbinary extension of PBT uses a BV slice's continuity point and full support of both tags at the SAME deterministic time to contradict this. The representative issue is paid under a uniform BV hypothesis; the equation has not supplied that hypothesis. Root checked the complete argument, SPC/TFS sources, and the primary BV fine-property/slicing statement.
+
+**Quantitative variation debts (VPD/TVD).** The original OLU unit-velocity average has deficit at most C[alpha log(2/alpha)]^theta, theta=beta/(1+sigma+beta), in d=1. TFS's complete stretched-exponential support bound gives spatial variation at least c(log(1/alpha))^((2-sigma)/(2sigma))-C on every fixed interior rectangle. For temporal variation, OSD can be restarted from a compact positive-mass part of each tag at every deterministic time. With steering velocity L=C/h, its actual time-erased spatial domination on an interval of length h is c h^(3+2sigma) dx. A finite measurable choice of a low-oscillation time cell and wrong tag gives
+
+    integral_B Var_J m_alpha(.,x) dx
+        >= c[alpha log(2/alpha)]^(-theta/(3+2sigma))-C.
+
+No crossing-time density or simultaneous colored overlap is inferred. Both statements are necessary complexity bounds on the SAME unchanged laws. Their upper-bound counterparts remain unproved.
+
+**Absolute final-strip entropy (RHT).** For the HOC heavy-tail posterior, convolution preserves a relative full-tail centered-generator bound, a relative gradient bound, and polynomial shift ratios for both U and 1-U. The logarithmic Bregman receiving integral is at most C w log(e/w), uniformly down to delta=0, where w is the source's wrong-label probability. The rare far receivers are paid by their stable-measure mass O(w) and a logarithmic layer integral. On the natural final strip this proves
+
+    E integral (absolute coefficient work + positive receiving heat) dt
+                      <= C r log(e/r).
+
+The unregularized endpoint entropy and exact ledger follow by Jensen, HOC density domination, and a justified delta limit. For a continuous adapted clock A, the required weight is B=int ((tau-t)/ell)^sigma dA; inverse stopping levels and WPT give the same conclusion when B has the specified Lp or uniform-integrability control. The unweighted clock alone is not enough. This strengthens the terminal excision while leaving the earlier FBC buffered signed excess unpaid.
+
+**Next executable actions.** Test whether the exact CFB action can be controlled by the common sharp-profile budgets, rather than its crude M R bound. Test the SAME proxy's time-variation equation, retaining the nondivergence adjoint term and full tails. A direct bounded-forcing oscillatory calibration suggests ordinary BV upper bounds are too strong; a fixed-amplitude truncated-variation version of VPD/TVD is being derived. Continue actual work until the fixed deadline; this milestone is not an execution boundary.
+
+## Previous evening-window progress — eighth milestone
 
 The exact target remains UNRESOLVED. The fixed deadline is 2026-11-04 02:33:10 UTC. At observed clock 2026-11-04 00:59:44 UTC, elapsed time was 6 hours 26 minutes 34 seconds. The eighth milestone is being prepared on verified main 02b3ec9aeb2f61bc6b479a699634a625d53e2bb9; no publication is claimed until a subsequent verified receipt. This section supersedes older next actions while preserving all earlier supporting notes and the exact target block.
 
@@ -97,6 +129,10 @@ At ell=h0^((1+sigma)/sigma), the factor is structural on the terminal strip. Thu
 **Precise spatial-label exclusion (PBT).** For any binary measurable u, outside one time-null set, every point of a ball on which its spatial slice is essentially constant has that same JOINT spacetime approximate value. Countably many rational balls and time Lebesgue differentiation prove this statement simultaneously in space. If the actual conserved tag equals this specified joint precise representative, TFS full support of BOTH tags at the SAME deterministic time prohibits any such ball. Therefore in every dimension both spatial colors have positive Lebesgue measure in every ball for a.e. time. In d=1 this excludes locally BV binary spatial slices even on a positive-measure set of times, without a temporal BV premise or a uniform variation bound. The initial CDO/interface detour was removed after root reconstruction. Root checked the exact TFS source and the primary BV slicing statement; a written audit records the final version. The unrestricted tag's compatibility with a Lebesgue precise representative and its spatial BV are not established.
 
 **Next executable actions.** Test whether BMA's complexity/error relation can be matched to a genuine quantitative communication or signed-buffered-defect bound, without applying HHC to two history-dependent tag laws as if they were one common PDE solution. Investigate the concrete capacity interface for uniformly BV faithful approximants: the existing SPC occupation growth bound may pay convergence to a precise representative under varying actual measures. Neither a BV bound nor the unrestricted communication gate is assumed. Continue actual research until the fixed deadline or a genuine execution boundary; this publication is not the end of the run.
+
+### Eighth-milestone publication receipt
+
+Verified at 2026-11-04 01:02:24 UTC: main is `8c7d945bc64dcb96375c70b9d3dce741ca360103`, tree `939341362cad3ea3e5df318fa941f74a4f8a12ab`. All 19 changed blob hashes and 4978 other leaves verified; 5030 tree entries, not truncated. Expected-head non-force update succeeded. Elapsed 6h 29m 14s; fixed deadline 02:33:10 UTC. This supersedes the preceding preparation status.
 
 ## Previous evening-window progress — seventh milestone
 

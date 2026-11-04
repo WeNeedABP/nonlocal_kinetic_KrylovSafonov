@@ -2,7 +2,27 @@
 
 Fixed window: 2026-11-03 18:33:10 UTC to 2026-11-04 02:33:10 UTC. This index is an in-window milestone. Exact target: ../../launch_message.txt, retained verbatim in ../../checkpoint.md. The unrestricted target remains unresolved.
 
-## Current eighth milestone: actual finite-factor laws and heavy-tail future comparison
+## Current ninth milestone: common feedback, actual BV traces, and absolute entropy heat
+
+The unrestricted target remains unresolved. All five sources below have independent written reconstructions; the root has read the complete sources or the complete independent receipts and checked their interfaces. No review is formal verification.
+
+| ID | Exact source and blob | Independent receipt | Scope |
+|---|---|---|---|
+| CFB | [defect_finite_annulus_common_feedback_bridge.md](defect_finite_annulus_common_feedback_bridge.md)<br>`1117cb9c7606cb67a7e2d1c282634a66c776588b` | [root_audit_finite_annulus_common_feedback.md](root_audit_finite_annulus_common_feedback.md)<br>`9b5c6a26e8da288e704ff81cb5e6386dbb071c86` | Finite-annulus tagwise Markov mimics; exact old-to-common-feedback KL; first-proposal smoothing and an unpaid quantitative closing criterion. |
+| BTR | [counter_bv_actual_trace_compactness.md](counter_bv_actual_trace_compactness.md)<br>`eabcfc945218b8812a267f1b7d43bfd42c47b578` | [root_audit_bv_trace_and_spatial_variation.md](root_audit_bv_trace_and_spatial_variation.md)<br>`a26ce53e9b9d003ca19e449193630334886b7cb4` | In d=1, uniform BV plus actual Frostman growth pays precise traces under varying occupations; full tagged support rules out faithful uniformly BV proxies. |
+| VPD | [counter_faithful_proxy_spatial_variation_debt.md](counter_faithful_proxy_spatial_variation_debt.md)<br>`148e0ea29ca0fd471d4c6eb249db3a9e9c2660cd` | [root_audit_bv_trace_and_spatial_variation.md](root_audit_bv_trace_and_spatial_variation.md)<br>`a26ce53e9b9d003ca19e449193630334886b7cb4` | Necessary spatial variation at least a power of log(1/alpha); preserves the stretched-exponential support cost. |
+| TVD | [counter_faithful_proxy_temporal_variation_debt.md](counter_faithful_proxy_temporal_variation_debt.md)<br>`5cb41fbb76bc87e9cc82285514a26262c9f34a67` | [comm_audit_temporal_variation_debt.md](comm_audit_temporal_variation_debt.md)<br>`0e6a8cb7215ab5531d661d68faeb5e5241979075` | Actual short-slab spatial domination gives a power lower bound for temporal variation of the same original proxies. |
+| RHT | [comm_heavy_tail_receiving_heat.md](comm_heavy_tail_receiving_heat.md)<br>`2a620c39ecd91345ead0f13eb348d7ab7b28df97` | [defect_audit_heavy_tail_receiving_heat.md](defect_audit_heavy_tail_receiving_heat.md)<br>`bb9d24e1bc456dd569cba7cf7973e45d6e129f7e` | Full receiving tail and delta-uniform absolute entropy work PLUS positive heat on the final strip; paid continuous weighted clocks. |
+
+CFB's exact action is the old-population integral of pi_0 pi_1 times the squared conditional-row contrast over the finite annulus. The arithmetic row mixture minimizes the common-feedback KL cost. Its baseline plus finite proposals has a direct endpoint modulus C d_kin^gamma[T^(-gamma/sigma)+M^(gamma/sigma)], without applying a classical regularity theorem to a merely Borel backward expectation. Current BMA and logarithmic spatial-risk bounds do not make this action small.
+
+BTR's trace interpolation is integral |g^pr|dmu <= C (BV(g)+L1(g))^(1-kappa)L1(g)^kappa. Its strict occupation growth exponent is available in the required codimension only in d=1. It pays the representative premise previously left separate by PBT. VPD and TVD require no limiting representative: they work directly with continuous finite-alpha proxies and their original actual laws. They prove lower bounds, not variation control from the equation.
+
+RHT replaces CTE's signed terminal-strip payment by a bound on the sum of absolute coefficient work and positive receiving heat. The unregularized logarithm is allowed. For a continuous adapted clock A, the required mass is B=int ((tau-t)/ell)^sigma dA; uniform integrability of B pays its loss. An unweighted clock bound is insufficient on shrinking strips. The earlier buffered excess remains open.
+
+The next mathematical tests are the exact CFB action, a genuinely sufficient proxy-variation upper bound, and the earlier FBC signed excess. Tiny oscillations may defeat ordinary BV bounds; a fixed-amplitude excursion version is under investigation. The fixed deadline remains 02:33:10 UTC.
+
+## Previous eighth milestone: actual finite-factor laws and heavy-tail future comparison
 
 The unrestricted target remains unresolved; fixed deadline unchanged. All notes below have written independent reconstructions. No audit is formal verification. The actual-law constructions pay a genuine population change for their stated tests, while the unrestricted communication and rough-profile interfaces remain open.
 

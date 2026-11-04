@@ -1,3 +1,16 @@
+# Ninth milestone — actual common feedback, trace compactness, and absolute entropy heat
+
+Window remains active, with fixed deadline 2026-11-04 02:33:10 UTC. The exact unrestricted target remains UNRESOLVED. Sources and independent audit hashes are recorded in [the current source index](research/2026-11-03-evening/SOURCE_INDEX.md).
+
+- [CFB](research/2026-11-03-evening/defect_finite_annulus_common_feedback_bridge.md) constructs literal finite-annulus tagwise Markov mimics preserving original tagged marginals, then one common feedback. Its exact old-to-common KL is the ambiguity-weighted row-contrast action. First-proposal smoothing gives a paid closing criterion; current BMA/logarithmic-risk rates do not close it.
+- [BTR](research/2026-11-03-evening/counter_bv_actual_trace_compactness.md) uses SPC's supercritical occupation growth in d=1 to pass uniformly BV faithful proxies to their JOINT precise representative under varying actual laws. Full tagged support then excludes that uniform BV bound.
+- [VPD](research/2026-11-03-evening/counter_faithful_proxy_spatial_variation_debt.md) and [TVD](research/2026-11-03-evening/counter_faithful_proxy_temporal_variation_debt.md) prove necessary spatial logarithmic and temporal power variation growth for the unchanged OLU proxies. They do not provide upper bounds or time-resolved spatial densities.
+- [RHT](research/2026-11-03-evening/comm_heavy_tail_receiving_heat.md) pays the sum of absolute entropy work and positive receiving heat by C r log(e/r) on the final strip, including delta=0. Continuous stopping clocks require the explicit weighted mass int ((tau-t)/ell)^sigma dA. The earlier buffered signed excess remains open.
+
+The next tests are CFB's exact action and a fixed-amplitude proxy-oscillation upper bound, while preserving all old-population, tail, and common-profile interfaces.
+
+---
+
 # Eighth milestone — actual finite-factor approximation and heavy-tail future comparison (2026-11-04)
 
 The unrestricted target is unchanged and UNRESOLVED. Fixed run deadline: 2026-11-04 02:33:10 UTC. Exact source/audit hashes are in research/2026-11-03-evening/SOURCE_INDEX.md.
