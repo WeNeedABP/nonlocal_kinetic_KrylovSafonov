@@ -1,6 +1,154 @@
 # Source index — 4 November 2026 research window
 
-New fixed window: 07:46:33–15:46:33 UTC. Exact target remains UNRESOLVED. CHECKED means written mathematical review, not formal verification. Historical sources remain intact.
+Fixed window: 07:46:33–15:46:33 UTC. Exact unrestricted target remains UNRESOLVED. CHECKED means written mathematical reconstruction, not formal verification. Current bottleneck: pay CSL/YCD's signed functional, including microscopic covariance and singular initial trace, or supply a faithful decoder on the exact observed experiment. Historical sources and previous indices remain intact.
+
+## Second milestone: exact signed and observed-law interfaces
+
+FILE: research/2026-11-04-window/challenge_signed_finite_core_gate.md
+SOURCE_HASH: 0568f2f81e6b8d15ab0584bb1230f3107651746c
+SUMMARY: SCG: CHECKED. Exact signed classical core ledger and positive fixed-r communication gate; same-row perturbation cancellation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_signed_finite_core_gate.md; a small signed response on the actual native law is unproved.
+READ_NEXT: SCG1--4 and same-row cancellation.
+
+FILE: research/2026-11-04-window/root_native_classical_failure_interface.md
+SOURCE_HASH: c45d18bd327ed2d39805ddb4a85b829cb6dd9aa8
+SUMMARY: NCI: CHECKED. Native target-failure blowups retain original rows/source, near-sharp modulus, fixed buffer, true velocity exterior and post-exit tail payment.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: challenge_audit_native_classical_interface.md; this constructs the exact interface but does not pay its signed core.
+READ_NEXT: NCI3--5 and source/exit ledger.
+
+FILE: research/2026-11-04-window/challenge_smooth_selector_signed_limit.md
+SOURCE_HASH: 11a28b6ac5c30d043c2068c73d5369eeec0cda7c
+SUMMARY: CSL: CHECKED. Fixed-width tanh selector has actual path-law TV continuity; signed response passes through endpoints and honest original coarse weak-star row.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_smooth_selector_signed_limit.md; fixed-r fixed-eta J_bar still needs an alpha-small upper payment.
+READ_NEXT: CSL3--6.
+
+FILE: research/2026-11-04-window/core_native_adjoint_baseline_compactness.md
+SOURCE_HASH: fcd0125b644a38dfbdd71e256ca5b569d6812ae9
+SUMMARY: NBC: CHECKED corrected scope. Poisson-channel derivative proof, true killed mild balance and dyadic adjoint estimate pass the baseline core at fixed alpha.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_native_adjoint_baseline_compactness.md; bound loses 1/alpha; arbitrary original-row multiplication remains unpaid.
+READ_NEXT: NBC2--5, NBC7--10.
+
+FILE: research/2026-11-04-window/challenge_alpha_young_measure_core_defect.md
+SOURCE_HASH: 3f8565f180dad31f16cc555290d8c47bb776ded7
+SUMMARY: YCD: CHECKED. Strong positive-time L1 density compactness permits a joint original-row Young measure; exact averaged-horizon limit retains covariance and initial-fibre trace debt.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_alpha_young_measure_core_defect.md; neither nonnegative selector covariance nor initial trace loss is shown to vanish.
+READ_NEXT: YCD5--7, especially exact functional YCD7.
+
+FILE: research/2026-11-04-window/regularization_repeated_stopped_prefix_coupling.md
+SOURCE_HASH: 1be435e9c74916b3378e985133aae4434c2d5835
+SUMMARY: RSP: CHECKED. True joint time/phase prefix coupling, own conditional future resampling, stage optional inequalities and improved log-time exponent sigma+2sigma^2.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: core_audit_repeated_stopped_prefix.md; no continuous-time common martingale filtration or faithful observed decoder is claimed.
+READ_NEXT: RSP3--7.
+
+FILE: research/2026-11-04-window/regularization_stopped_observed_risk_floor.md
+SOURCE_HASH: b5869d8e77a80ca6850a8013c5c7abd7a9d468c6
+SUMMARY: SRF: CHECKED consequence of RSP. Bayes risk at least 1/8 for a sufficiently wide normalized Gaussian observation at the exact selected common time.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_stopped_observed_risk_floor.md; profile fidelity at that same observation and exponential physical horizon are unpaid.
+READ_NEXT: SRF1--5.
+
+FILE: research/2026-11-04-window/root_bounded_jump_observation_diffusion.md
+SOURCE_HASH: 199e9398e258129e9e82cacc5b7d6aa37d68dfe5
+SUMMARY: BOD: CHECKED in stated pure-jump finite-moment scope. Exact positive segment-matrix diffusion representation for heavy-tail observed one-time laws; explicit deletion likelihood and diffusive scaling.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: core_audit_bounded_jump_observation_diffusion.md and regularization_audit_bounded_jump_observation_diffusion.md. BOD7 reconciles prior BMK/CGL; spatial decoder remains unproved.
+READ_NEXT: BOD2--5 and BOD6--7 limitations.
+
+FILE: research/2026-11-04-window/root_audit_signed_finite_core_gate.md
+SOURCE_HASH: c585622516cbfe6c6943c7c0f146b23924d0cded
+SUMMARY: Parent reconstruction of SCG: NO GAP FOUND.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identified in audit; signed gate only.
+READ_NEXT: Exact ledger and same-law perturbation identity.
+
+FILE: research/2026-11-04-window/challenge_audit_native_classical_interface.md
+SOURCE_HASH: 5416fc389cf0c5ba9807e5b61bd00f4185021f98
+SUMMARY: Separate-agent reconstruction of NCI: NO GAP FOUND after regularity repair.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Native equation and true exterior preserved; no C-infinity extension of merely classical data assumed.
+READ_NEXT: Corrected Ito extension and polynomial tail.
+
+FILE: research/2026-11-04-window/root_audit_smooth_selector_signed_limit.md
+SOURCE_HASH: f104726ba4c39b0b6d57f3ce191b794df90f1447
+SUMMARY: Parent reconstruction of CSL: NO GAP FOUND.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual original coarse row retained; no singular pointwise generator passage.
+READ_NEXT: Path agreement and weak-star pairing.
+
+FILE: research/2026-11-04-window/root_audit_native_adjoint_baseline_compactness.md
+SOURCE_HASH: 350484487d50b767a51b5d8a92100d3c195a9e17
+SUMMARY: Parent reconstruction of NBC: NO GAP FOUND in corrected classical integrability scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: General compact velocity alone is insufficient; compact native application is valid.
+READ_NEXT: Derivative kernel, output blocks and actual exit sink.
+
+FILE: research/2026-11-04-window/root_audit_alpha_young_measure_core_defect.md
+SOURCE_HASH: d0c831ec10b897ab732587d25af3b64ff326e674
+SUMMARY: Parent reconstruction of YCD: NO GAP FOUND.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Strong density pairing, correlated original row, averaged terminal time, covariance and initial trace retained.
+READ_NEXT: All paragraphs.
+
+FILE: research/2026-11-04-window/core_audit_repeated_stopped_prefix.md
+SOURCE_HASH: 589996360fb6b89c7a80a2aa682c539839f77c85
+SUMMARY: Separate-agent reconstruction of RSP: NO GAP FOUND.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen input1be435e9c74916b3378e985133aae4434c2d5835; stage filtration distinction essential.
+READ_NEXT: Alternating own-prefix/own-future kernels.
+
+FILE: research/2026-11-04-window/root_audit_stopped_observed_risk_floor.md
+SOURCE_HASH: 58d2a1caa39cb7ed63831bc7e1be216eed019031
+SUMMARY: Parent check of SRF conditional on audited RSP: NO GAP FOUND.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Includes exact common time and selected-error payment; no decoder transfer.
+READ_NEXT: Gaussian TV and classification factors.
+
+FILE: research/2026-11-04-window/core_audit_bounded_jump_observation_diffusion.md
+SOURCE_HASH: 5bd7bbe475a5f3263d23250b0822677fc4f015e2
+SUMMARY: Independent detailed BOD reconstruction: NO GAP FOUND; final-version receipt included.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Primary HZ2.7 checked; no observed path-law or tag-decoder identity asserted.
+READ_NEXT: Segment matrix, time-measurable diffusion identification, deletion compensators, provenance.
+
+FILE: research/2026-11-04-window/regularization_audit_bounded_jump_observation_diffusion.md
+SOURCE_HASH: d7fd5752d74ee25308ae4849efaf830860686cd9
+SUMMARY: Second independent BOD reconstruction: NO GAP FOUND for compact-initial application.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Square-integrable velocity requires finite initial second moment; otherwise formulate for increments or condition on initial state.
+READ_NEXT: Scope qualification and exact covariance calculation.
+
+FILE: research/2026-11-04-window/core_fixed_radius_variation_calibration.md
+SOURCE_HASH: a03e820c16ff612a1a7e24e70752c3ee95891602
+SUMMARY: Independent positive-variation calibration, preserved intermediate mathematical work.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: EHC supplies the stronger fully reviewed construction. Not a target counterexample.
+READ_NEXT: Construction and stated limits.
+
+FILE: research/2026-11-04-window/core_logtime_completion_and_stopping_coupling.md
+SOURCE_HASH: 045cc9ffe4b3b3e024228200489a7f9ecda72381
+SUMMARY: Independent short-log-block completion/coupling derivation, preserved supporting proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: RSP audit compares the same total log-time exponent. Use frozen LCC/RSP audited sources for current claims.
+READ_NEXT: Short-block exponent and stage coupling.
+
+FILE: research/2026-11-04-window/regularization_source_interface_check.md
+SOURCE_HASH: c89fe1eef51d7964dcc4859cf5d6e9858f4abdd2
+SUMMARY: Source/interface reconciliation for stopped observed risk.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Distinguishes fixed-terminal trace from the selected actual stopping experiment.
+READ_NEXT: Named source scopes.
+
+FILE: research/2026-11-04-window/core_message_to_root.md
+SOURCE_HASH: cb50a29d85e76b22417231cc4793c88a64ff9c9e
+SUMMARY: Preserved intermediate working communication, not a final theorem receipt.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current audited notes and checkpoint supersede preliminary status.
+READ_NEXT: Only if reconstructing chronology.
+
+FILE: research/2026-11-04-window/core_peer_signed_status.md
+SOURCE_HASH: 8c82201e77d5669d9ae10aa8a16eeeb25c244da2
+SUMMARY: Preserved intermediate signed-route status message.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current SCG/NCI/CSL/NBC/YCD sources govern.
+READ_NEXT: Only if reconstructing chronology.
+
+FILE: research/2026-11-04-window/core_progress.md
+SOURCE_HASH: 338492a08fb21fba00bcd4cbc70b1e4c25550759
+SUMMARY: Preserved intermediate progress note.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current checkpoint and audited sources supersede preliminary plans.
+READ_NEXT: Only if reconstructing chronology.
+
+FILE: research/2026-11-04-window/publication_log.md
+SOURCE_HASH: c641bbfb53d680e8a4a7d76611616dc24d54417b
+SUMMARY: Verified publication receipts, base-tree preservation and precise readback times.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly verified ref updates count as pushed; later local files may be pending.
+READ_NEXT: Most recent receipt.
+
+## First milestone and inherited dependencies
 
 FILE: research/2026-11-04-window/root_log_time_completion_coupling.md
 SOURCE_HASH: dddfdbce6a74941797bc3a91ced9b9736ed1ddc9
@@ -48,16 +196,25 @@ READ_NEXT: Prior strongest regime results and FCS/TCO/LFR route.
 
 The following are navigation entries. Their complete statements retain all hypotheses. The initial Git tree records exact upstream blob identities; source materialization is checked before reuse.
 
-- [sharp_profile_relaxed_martingale_realization_20261027a.md](../../sharp_profile_relaxed_martingale_realization_20261027a.md), current local Git blob `24bf43568433987c8b6f000bae1ca60d227d8b25`. Exact source and its named prior audit govern.
-- [two_sided_classical_viscosity_approximation_20261027a.md](../../two_sided_classical_viscosity_approximation_20261027a.md), current local Git blob `4ea38731d3b7478b40173aba2bde5e2674200c79`. Exact source and its named prior audit govern.
-- [research/2026-10-30-window/current_ancient_horizon_curvature_budget.md](../../research/2026-10-30-window/current_ancient_horizon_curvature_budget.md), current local Git blob `7bcb05dfa5d649560a120b4d974a958df6a5faae`. Exact source and its named prior audit govern.
-- [research/2026-10-30-window/cutoff_lamperti_classifier_scale_cancellation.md](../../research/2026-10-30-window/cutoff_lamperti_classifier_scale_cancellation.md), current local Git blob `0a97e8900661f881e24f2357620bb4ec1bebaf52`. Exact source and its named prior audit govern.
-- [research/2026-11-03-evening/defect_finite_core_sign_control_source_gate.md](../../research/2026-11-03-evening/defect_finite_core_sign_control_source_gate.md), current local Git blob `2a9c626655b5929c81a4107d760de85779d94f20`. Exact source and its named prior audit govern.
-- [research/2026-11-03-evening/defect_tagwise_finite_core_stopping_overlap.md](../../research/2026-11-03-evening/defect_tagwise_finite_core_stopping_overlap.md), current local Git blob `ac64e198416dad58199eb8a0957fe9c14f280ffb`. Exact source and its named prior audit govern.
-- [research/2026-11-03-evening/counter_localized_finite_core_receiver_bridge.md](../../research/2026-11-03-evening/counter_localized_finite_core_receiver_bridge.md), current local Git blob `167e7076eb9b05147b2ee713e3628cba74e33df1`. Exact source and its named prior audit govern.
-- [research/2026-11-03-evening/defect_core_envelope_and_terminal_scale_test.md](../../research/2026-11-03-evening/defect_core_envelope_and_terminal_scale_test.md), current local Git blob `096e1227999a1fa86d073ea0c1f56f464cb31d3b`. Exact source and its named prior audit govern.
-- [research/2026-11-03-evening/comm_stopping_birth_continuation_trace.md](../../research/2026-11-03-evening/comm_stopping_birth_continuation_trace.md), current local Git blob `80c4f946edcb5c09caf5edc2f5f36aec0225bea2`. Exact source and its named prior audit govern.
-- [research/2026-11-03-evening/root_stopping_clock_posterior_transfer.md](../../research/2026-11-03-evening/root_stopping_clock_posterior_transfer.md), current local Git blob `b6f067e40b3dd2e81150c0072da9d5a4898917eb`. Exact source and its named prior audit govern.
-- [research/2026-11-03-evening/defect_small_only_common_feedback_criterion.md](../../research/2026-11-03-evening/defect_small_only_common_feedback_criterion.md), current local Git blob `c274ec695a3ad2cf10e5ba8ce1dc1e40117c3f38`. Exact source and its named prior audit govern.
-- [actual_power_contact_velocity_flattening_20261027a.md](../../actual_power_contact_velocity_flattening_20261027a.md), current local Git blob `6adfc7f2fdb9e022da2f407c8cd2bb134b4101be`. Exact source and its named prior audit govern.
-- [zero_exponent_contact_fibre_purity_20261027a.md](../../zero_exponent_contact_fibre_purity_20261027a.md), current local Git blob `2253ab1fcc668366f0c5c24deebc9e8139f17655`. Exact source and its named prior audit govern.
+- [sharp_profile_relaxed_martingale_realization_20261027a.md](../../sharp_profile_relaxed_martingale_realization_20261027a.md), starting upstream Git blob `24bf43568433987c8b6f000bae1ca60d227d8b25`. Exact source and its named prior audit govern.
+- [two_sided_classical_viscosity_approximation_20261027a.md](../../two_sided_classical_viscosity_approximation_20261027a.md), starting upstream Git blob `4ea38731d3b7478b40173aba2bde5e2674200c79`. Exact source and its named prior audit govern.
+- [research/2026-10-30-window/current_ancient_horizon_curvature_budget.md](../../research/2026-10-30-window/current_ancient_horizon_curvature_budget.md), starting upstream Git blob `1f03dfed40ed048469ae409ca9921d6bc36be82c`. Exact source and its named prior audit govern.
+- [research/2026-10-30-window/cutoff_lamperti_classifier_scale_cancellation.md](../../research/2026-10-30-window/cutoff_lamperti_classifier_scale_cancellation.md), starting upstream Git blob `0a97e8900661f881e24f2357620bb4ec1bebaf52`. Exact source and its named prior audit govern.
+- [research/2026-11-03-evening/defect_finite_core_sign_control_source_gate.md](../../research/2026-11-03-evening/defect_finite_core_sign_control_source_gate.md), starting upstream Git blob `2a9c626655b5929c81a4107d760de85779d94f20`. Exact source and its named prior audit govern.
+- [research/2026-11-03-evening/defect_tagwise_finite_core_stopping_overlap.md](../../research/2026-11-03-evening/defect_tagwise_finite_core_stopping_overlap.md), starting upstream Git blob `ac64e198416dad58199eb8a0957fe9c14f280ffb`. Exact source and its named prior audit govern.
+- [research/2026-11-03-evening/counter_localized_finite_core_receiver_bridge.md](../../research/2026-11-03-evening/counter_localized_finite_core_receiver_bridge.md), starting upstream Git blob `167e7076eb9b05147b2ee713e3628cba74e33df1`. Exact source and its named prior audit govern.
+- [research/2026-11-03-evening/defect_core_envelope_and_terminal_scale_test.md](../../research/2026-11-03-evening/defect_core_envelope_and_terminal_scale_test.md), starting upstream Git blob `096e1227999a1fa86d073ea0c1f56f464cb31d3b`. Exact source and its named prior audit govern.
+- [research/2026-11-03-evening/comm_stopping_birth_continuation_trace.md](../../research/2026-11-03-evening/comm_stopping_birth_continuation_trace.md), starting upstream Git blob `80c4f946edcb5c09caf5edc2f5f36aec0225bea2`. Exact source and its named prior audit govern.
+- [research/2026-11-03-evening/root_stopping_clock_posterior_transfer.md](../../research/2026-11-03-evening/root_stopping_clock_posterior_transfer.md), starting upstream Git blob `b6f067e40b3dd2e81150c0072da9d5a4898917eb`. Exact source and its named prior audit govern.
+- [research/2026-11-03-evening/defect_small_only_common_feedback_criterion.md](../../research/2026-11-03-evening/defect_small_only_common_feedback_criterion.md), starting upstream Git blob `c274ec695a3ad2cf10e5ba8ce1dc1e40117c3f38`. Exact source and its named prior audit govern.
+- [actual_power_contact_velocity_flattening_20261027a.md](../../actual_power_contact_velocity_flattening_20261027a.md), starting upstream Git blob `6adfc7f2fdb9e022da2f407c8cd2bb134b4101be`. Exact source and its named prior audit govern.
+- [zero_exponent_contact_fibre_purity_20261027a.md](../../zero_exponent_contact_fibre_purity_20261027a.md), starting upstream Git blob `2253ab1fcc668366f0c5c24deebc9e8139f17655`. Exact source and its named prior audit govern.
+
+## Additional exact sources checked in the second milestone
+
+- `same_time_sharp_failure_profiles_20261027a.md`, immutable starting blob `13af34dfef791bb2d2ff03f3a6b14ffc1cb20e43`: native sharp target-failure normalization.
+- `near_local_weighted_holder_blowup_20261026b.md`, immutable starting blob `2ff92ef6aa9d1194fdce93e7cd52a9d6e6b63879`: weighted blowup and scale accounting.
+- `local_kinetic_viscosity_pucci_bridge_20261026b.md`, immutable starting blob `04ffb067a9eeee263f6c70ec7e6af0c090d9b868`: proper local diffusion/viscosity bridge; extra premises retained.
+- `time_dependent_hilbert_factor_entropy_20261027a.md`, immutable starting blob `eff91afb0c68f258a3da65c19a9ef658eb9bef95`: arbitrary physical-time factor variation with a fixed Hilbert factor bound.
+- `research/2026-11-03-evening/comm_bounded_jump_mesoscopic_krylov.md`, immutable starting blob `d9479933fac674a83de5cc395096947959744770`: BMK: prior Gaussian mesoscopic occupation result, itself CGL/EGR reconstruction.
+- `research/2026-11-03-evening/defect_audit_bounded_jump_mesoscopic_krylov.md`, immutable starting blob `cfb7f7f2e9a1251c8dfc5b17c09856e1f5ee73b1`: BMK audit and provenance correction.
