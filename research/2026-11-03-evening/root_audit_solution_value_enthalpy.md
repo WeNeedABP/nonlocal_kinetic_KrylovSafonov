@@ -70,3 +70,17 @@ a_+/a_- is retained explicitly unless it is already controlled by the
 original structural bounds. The factorization is not automatic for an
 arbitrary measurable mark-dependent row. The unrestricted problem is
 therefore unchanged.
+
+## Provenance reconciliation after the sixth milestone
+
+The scope-only revision of the source, blob
+59b08f6b8f343dee325018e5b18e986a14852572, leaves the audited analytic
+argument unchanged. The inherited bounded-Hilbert factorization corollary
+HHC, hilbert_factorization_holder_corollary_20261027a.md, blob
+91d0e17d7e2a61655f7f81243d59059d028f830a, already proves the exact target
+for EVERY scalar activity a(t,x,v)nu, not only a(f)nu. Root read that
+corollary and its complete independent audit d90945d607b1d944bc9883cee3c8f211d4e1cc13.
+The pure-scalar enthalpy argument is therefore an alternative proof, not
+new theorem scope. General symmetric J without a uniform Hilbert factor
+norm is the potentially broader factorization class in SVH. Its separate
+symmetry premise and explicit activity-ratio dependence remain mandatory.

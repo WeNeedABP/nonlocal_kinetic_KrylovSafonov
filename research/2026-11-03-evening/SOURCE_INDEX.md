@@ -2,7 +2,29 @@
 
 Fixed window: 2026-11-03 18:33:10 UTC to 2026-11-04 02:33:10 UTC. This index is an in-window milestone. Exact target: ../../launch_message.txt, retained verbatim in ../../checkpoint.md. The unrestricted target remains unresolved.
 
-## Current sixth milestone: chronological spatial traces, focal limits, and proper classes
+## Current seventh milestone: buffered actual defect and moving simplex symmetry
+
+The unrestricted target remains unresolved. The deadline is unchanged. Every result below retains its own actual-law or exact-symmetry hypotheses. Independent audit means a written reconstruction, not formal verification.
+
+| ID | Exact current source and blob | Independent receipt | Scope |
+|---|---|---|---|
+| CTE | [defect_chronological_terminal_entropy_excision.md](defect_chronological_terminal_entropy_excision.md)<br>`b5aaf6ee0ede260003cdbc462d053ac17ff187f6` | [comm_audit_chronological_terminal_entropy_excision.md](comm_audit_chronological_terminal_entropy_excision.md)<br>`757e90143d123f5e06de7a2032813c2476b95f8b` | Final physical strip has a small absolute SIGNED entropy integral; positive earlier excess remains. |
+| FBC | [defect_fixed_buffer_entropy_compactness.md](defect_fixed_buffer_entropy_compactness.md)<br>`d00f06f46bc77dae85b522c740aabb43f8b7561b` | [comm_audit_fixed_buffer_entropy_compactness.md](comm_audit_fixed_buffer_entropy_compactness.md)<br>`0c12f8a4dfd2ebfa0910c595a51b0f805301ce68` | Moving posterior and terminal time, strong L1 response weights, actual relaxed control and optimized reference pass on a fixed buffer. |
+| EBN | [counter_extremal_baseline_negative_curvature.md](counter_extremal_baseline_negative_curvature.md)<br>`0874f4d23bef6391f1e64b4200b2ca564a5a7ff8` | [root_audit_extremal_baseline_negative_curvature.md](root_audit_extremal_baseline_negative_curvature.md)<br>`a553169514fd516d5d6e459bef1ee89163a3678b` | Low-baseline excess action is exactly a negative-curvature term; small action does not make the changed activity clock rare. |
+| MVF | [root_moving_velocity_frame_symmetry_holder.md](root_moving_velocity_frame_symmetry_holder.md)<br>`003878280e24e2906daec285b87e7bddc23ebd0d` | [counter_audit_moving_velocity_frame.md](counter_audit_moving_velocity_frame.md)<br>`b5812e1b0cadb6ad2eec5879c7c03f4e38a556e0` | Moving-frame chain rule and skew-safe matrix flow. Current source adds a scope-only clarification to audited frozen f8d40d09da8b99a9385b266c15641b782f132afc. |
+| TFD | [counter_tangential_frame_divergence_holder.md](counter_tangential_frame_divergence_holder.md)<br>`7a5ec334782f6d2cd3e7e97707e82f19a442bd01` | [root_audit_tangential_frame_divergence.md](root_audit_tangential_frame_divergence.md)<br>`d6c7548bfb950fdb1fc07212fd24eecd33d3c37b` | Tangential quadratic cancellation and bounded averaged strain; planar and tetrahedral divergence classes. |
+| DVS | [root_simplex_symmetry_one_sided_divergence.md](root_simplex_symmetry_one_sided_divergence.md)<br>`6aab0c54918d2ab31deb1f6f6df744314ce6fde2` | [counter_audit_simplex_one_sided_divergence.md](counter_audit_simplex_one_sided_divergence.md)<br>`a3a9bb08978962c1d749d10aa7b2cb877d7cb8ab` | All-dimensional moving simplex symmetry; only div b<=dL; conformal scalar clock removes stronger compression. |
+| FHS | [comm_fixed_profile_hunt_selection.md](comm_fixed_profile_hunt_selection.md)<br>`14bef5e94e3b23037833b936e145fc4dfdbb01c8` | [root_audit_fixed_profile_hunt_selection.md](root_audit_fixed_profile_hunt_selection.md)<br>`58f9de8bf760c98a71f27cb92355514c9c5bdf1d` | All-point Borel Hunt phase family for a FIXED continuous profile, with its exact martingale. No uniform mixing or limiting graph theorem. |
+
+FBC's fixed h0 and delta are chosen BEFORE alpha tends to zero. The spatial-copy risk at that fixed scale need not vanish in that limit. Its whole-scale trace conclusions use all fixed scales followed by scale tending to zero. Its finite-cell smooth-response approximation is on the same actual occupation; it does not alone substitute an actual new finite-factor compensator. A separate actual mark-redistribution construction is the next active probe.
+
+DVS's scalar clock uses only an upper divergence bound; TFD's more general anisotropic averaged-strain theorem retains a two-sided matrix norm bound. Planar C3/C5 groups are unchanged by conjugating the frame, so moving them alone is not new symmetry scope. TFD's tetrahedral and DVS's all-dimensional simplex calculations state the genuine extensions and their exact additional solution symmetries.
+
+SVH's scope-only revision is [counter_solution_value_enthalpy_holder.md](counter_solution_value_enthalpy_holder.md), blob `59b08f6b8f343dee325018e5b18e986a14852572`; the updated [root receipt](root_audit_solution_value_enthalpy.md) is `f880cd5ed70b95d2ed7f80ca4c6d6d9d1c3ec3e1`. Arbitrary scalar a(t,x,v)nu was ALREADY covered by inherited HHC/RF; the pure a(f)nu argument is an alternative proof. General symmetric J retains its additional activity ratio and need not have a bounded Hilbert factor norm.
+
+The complete [scope reconciliation](root_recovered_scope_reconciliation.md), blob `4f959a921fed923de738aa06ea1e17f61404dd7c`, restores SH and HHC alongside NTC, and records the broader ST/PSH and focal classes. These are inherited results, not new achievements of this window. The main next action is still a signed buffered-defect bound, positive incoming spatial overlap, or sufficient slow encounters using the full sharp profile.
+
+## Previous sixth milestone: chronological spatial traces, focal limits, and proper classes
 
 The target remains unresolved. Inherited NTC already proves the exact unrestricted estimate for s sufficiently close to one; its omission from the former overview is corrected. NRA (../2026-11-02-evening/root_near_local_and_approximation_recovery.md, blob `568b92c9f8b75600f6217da0fede0afc4ecfdf53`) rechecks its fixed-exponent compactness, local viscosity bridge and normalization. This result predates the present window.
 

@@ -1,3 +1,17 @@
+# Seventh evening milestone — 4 November 2026, fixed window still active
+
+The unrestricted target remains **UNRESOLVED**. The fixed deadline is 02:33:10 UTC on 4 November; the observed start remains 18:33:10 UTC on 3 November. The exact target is retained verbatim in checkpoint.md. README.md and research/2026-11-03-evening/SOURCE_INDEX.md locate the complete current proofs and independent audit versions.
+
+CTE bounds the final physical strip's SIGNED entropy excess using the actual chronological spatial posterior. FBC then passes the earlier positive excess, moving posterior terminal test, optimized deterministic reference and actual relaxed controls to a genuine limiting law at fixed h0 and delta. Positive receiving heat is retained. The resulting smooth buffered signed excess is still unpaid. Finite-cell approximation of its response alone does not replace the actual compensator.
+
+DVS proves the full target conclusion for an exact moving regular-simplex solution-symmetry class in every dimension. A bounded C1 velocity center needs only div b<=dL; the constant is C(1+L)^(beta/sigma), with no frame-derivative bound, other center-gradient bound or lower divergence bound. Tangential quadratic cancellation leaves isotropic strain, and a scalar clock absorbs arbitrarily strong compression. TFD proves the broader averaged-strain criterion and planar/tetrahedral examples. All are proper classes. The planar cyclic group is unchanged by frame conjugation and is not miscounted as new symmetry scope.
+
+FHS supplies one all-point Borel Hunt phase family preserving one FIXED continuous sharp profile martingale. It adds no uniform mixing, limiting graph theorem or preservation of Markov selection as alpha tends to zero. EBN exactly identifies low-baseline extra action with negative curvature and gives a calibration showing why small field action does not imply rare changed activity.
+
+Inherited SH, HHC/RF, ST/PSH and normal focal results were reconciled with the overview. In particular arbitrary scalar a(t,x,v)nu was already solved, so SVH's pure a(f)nu case is an alternative proof. The unrestricted target, same-law signed-defect/overlap gates and fixed-tuple quantifiers remain unchanged. The next active probe is an actual finite-factor mark-redistribution coupling with its explicit fidelity/complexity cost.
+
+---
+
 # Sixth evening milestone — 3 November 2026, fixed window still active
 
 The unrestricted classical-solution target remains **UNRESOLVED**. Fixed deadline: 4 November 2026 02:33:10 UTC. The exact authoritative target and all historical arguments remain preserved. Current overview: README.md; exact proof versions and audits: research/2026-11-03-evening/SOURCE_INDEX.md; detailed state: checkpoint.md.

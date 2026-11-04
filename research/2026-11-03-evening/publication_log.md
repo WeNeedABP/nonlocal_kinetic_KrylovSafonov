@@ -51,3 +51,13 @@ Tree: 3e433f6cb1b1eecd3aaa3d90dfac9759bfd9c54b.
 The non-force update required the expected parent head. A fresh branch read verified the publication at 2026-11-03 22:37:56 UTC. The complete recursive tree was not truncated: 4984 entries. All 24 changed task hashes matched the frozen snapshot; all 4927 other previous non-tree entries retained exact hashes and modes. The exact authoritative target block retained SHA256 6471c5b268738d6b7e19b5de5acaef919cb66a382863228ea0baac238ef8ce64. All previous SUMMARY bytes were preserved beneath the fifth prefix.
 
 Elapsed wall time was 4 hours 4 minutes 46 seconds. The fixed deadline remains 2026-11-04 02:33:10 UTC. This publication milestone does not end the active research window. This receipt and subsequent notes are pending a later commit.
+
+## Milestone 6
+
+Parent: 645fcfa8349dd73012dbb2fb32eba84767e525be.
+Commit pushed to main: 5e4f54a0afa86e6fdea67783d71fbf2045f369c2.
+Tree: 51cdf5f5c7b4739867329916c4f7068ca02b43f4.
+
+The non-force update required the expected parent head. A fresh branch read verified publication at 2026-11-03 23:28:30 UTC. The complete recursive tree was not truncated: 5002 entries. All 24 changed task hashes matched the frozen snapshot; all 4945 other previous non-tree entries retained exact hashes and modes. The authoritative target block has unchanged SHA256 6471c5b268738d6b7e19b5de5acaef919cb66a382863228ea0baac238ef8ce64. Every earlier SUMMARY byte was preserved beneath the sixth prefix.
+
+Elapsed wall time was 4 hours 55 minutes 20 seconds. The fixed deadline remains 2026-11-04 02:33:10 UTC. This is an active-window publication, not an execution boundary. This after-commit receipt and subsequent notes are pending a later commit.

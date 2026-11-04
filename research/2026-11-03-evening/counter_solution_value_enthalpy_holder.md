@@ -4,11 +4,13 @@ Date: 3 November 2026. Author: `/root/counterexample`.
 Status: complete proper-class candidate with an explicit external theorem;
 independent audit requested. Abbreviation: SVH.
 
-This excludes a particular high-contrast mechanism: assigning the scalar
-collision activity as one fixed measurable function of the solution's
-value. A monotone change of dependent variable makes its velocity kernel
-symmetric between source and receiver. It does not symmetrize an arbitrary
-increment-even row. The unrestricted saved problem remains unresolved.
+This gives a monotone dependent-variable conjugacy for a solution-value
+factor multiplying a symmetric receiving kernel. The pure scalar stable
+case already belongs to the repository's stronger inherited theorem for
+arbitrary scalar activity a(t,x,v); here it receives an alternate proof.
+The general symmetric receiving factor J is the potentially broader
+scope. The transform does not symmetrize an arbitrary increment-even
+row. The unrestricted saved problem remains unresolved.
 
 ## SVH1. Statement, including the precise extra factorization
 
@@ -42,7 +44,8 @@ bound on a or J. In particular, for
 the EXACT requested estimate holds with constants depending only
 on d,s,lambda,Lambda. Arbitrary measurable choices of a between
 the fixed bounds are allowed, including sharp changes between the
-two color levels.
+two color levels. This scalar conclusion is inherited from RF/HHC
+even for arbitrary a(t,x,v), and is not claimed as new theorem scope.
 
 More generally, if only the original lambda,Lambda bounds and an
 additional fixed activity contrast kappa=a_+/a_- are retained,
@@ -235,11 +238,33 @@ and kappa Lambda. This explains the stated additional-kappa version.
 
 ## SVH6. Provenance and exact remaining scope
 
-The available summary and targeted materialized filenames were checked
-for enthalpy, Kirchhoff, solution-value and conjugacy variants; no
-matching inherited claim was found there. This is an elementary
-conjugacy application of an established divergence-form theorem,
-not a new proof of that theorem or of the unrestricted research target.
+The initial targeted search for enthalpy, Kirchhoff, solution-value and
+conjugacy variants did not identify this transform. A later full source
+reconciliation recovered the stronger inherited SCALAR activity theorem:
+
+* `../../radial_factorization.md`, frozen
+  `2976bbe198b02b44ac166bae5c9d8d3e36d5a2d3`, RF1--RF5;
+* `../../hilbert_factorization_holder_corollary_20261027a.md`, frozen
+  `91d0e17d7e2a61655f7f81243d59059d028f830a`, HHC1--HHC6.
+
+Both complete notes were recovered and read. They already prove the
+exact classical Holder conclusion for arbitrary scalar
+`K(t,x,v,v+w)=a(t,x,v)|w|^(-d-sigma)` with the original stable bounds.
+In HHC this is the one-dimensional Hilbert factorization b=a, c=1,
+with factor product at most Lambda. No solution-value restriction is
+needed there. Therefore the special case (SVH3) is an ALTERNATE
+enthalpy proof of an inherited class, not a newly regular class or a
+new exclusion of arbitrary scalar color activity.
+
+The general factorization (SVH1)--(SVH2) allows an arbitrary symmetric
+receiving kernel J with no asserted uniform separated/Hilbert factor
+norm. Its solution-value conjugacy therefore need not fall within the
+inherited RF/HHC quantitative classes. The precise new scope, insofar
+as it is not covered by other inherited results, is this symmetric-J
+factorization and its explicit measurable chain-rule/weak-solution
+interface. This is an elementary application of the established
+Imbert--Silvestre divergence-form theorem, not a new proof of that
+theorem or of the unrestricted research target.
 
 The factor a must be ONE function of the scalar solution value.
 Allowing an unrelated a(t,x,v,w), or different solution-value factors
