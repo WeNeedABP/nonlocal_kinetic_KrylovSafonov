@@ -1,6 +1,140 @@
 # Source index — 4 November 2026 research window
 
-Fixed window: 07:46:33–15:46:33 UTC. Exact unrestricted target remains UNRESOLVED. CHECKED means written mathematical reconstruction, not formal verification. Current bottleneck: bridge the actual infinite small-jump core with cutoff-uniform native fidelity, or pay CSL/YCD's signed functional including microscopic covariance and singular initial trace. Historical sources and previous indices remain intact.
+Fixed window: 07:46:33–15:46:33 UTC. Exact unrestricted target remains UNRESOLVED. CHECKED means written mathematical reconstruction, not formal verification. Current bottleneck: pay OEG/JSE full-tail overlap and cutoff/horizon/onset costs, the IWB earliest-time face, or CSL/YCD's signed covariance/initial-trace functional. Historical sources and previous indices remain intact.
+
+## Fourth milestone: exact envelope laws, additive-core occupation and native geometry
+
+FILE: research/2026-11-04-window/core_sharp_confinement_logarithmic_separation.md
+SOURCE_HASH: a2c9f6ebbe18ccb00371ececc97d555bc5a2a7ac
+SUMMARY: SCL: CHECKED sharp fixed-strip confinement and integrable logarithmic separation of two selected near-extremal paths.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_sharp_confinement_separation.md; no exclusion of isolated transversal meetings.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/core_native_brownian_center_envelope_law.md
+SOURCE_HASH: 15ac751466206b6d6582058b09d1e3eaa28de537
+SUMMARY: NSE: CHECKED actual Brownian-center envelope height/curvature/decoder budgets.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_native_stochastic_envelope.md; physical transport follows active winners, not the Brownian center.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/core_native_well_branching_source_constraint.md
+SOURCE_HASH: 4ea4954f754ef893522e0df27f6987bc28d76a57
+SUMMARY: NWC: CHECKED compensated contact-tail bound and fixed-shape carrier source constraint with actual far receivers.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_contact_tail_and_clock_scopes.md; variable depth/width require the separate VWS constraints.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/challenge_variable_well_source_geometry.md
+SOURCE_HASH: 15f78a35581ffa72d5fdcb5153173ce6ed1be332
+SUMMARY: VWS: CHECKED variable well depth/width transport tests; Jacobian-width and pinning-width relations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: core_audit_variable_well_source_geometry.md and root contact-tail audit; tiny-depth division and startup/reset cost retained.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/regularization_additive_inner_phase_compactness.md
+SOURCE_HASH: 2d72acc538d218f142cfab5edcd422703982bc2b
+SUMMARY: AIC: CHECKED actual phase occupation and spatial TV compactness with an additive infinite inner core and finite outer clock.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: core_audit_additive_inner_phase_compactness.md; full-filtration deterministic inner compensator essential; no arbitrary variable-core conclusion.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/regularization_universal_diffusion_risk_floor.md
+SOURCE_HASH: c39de81d9b53d3a623c93ee5c31221a9ac37a8d3
+SUMMARY: UDR: CHECKED covariance/initial-data-only diffusion risk floor and class-dependent finite-clock onset.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: core_audit_universal_diffusion_risk_floor.md; iterated native decoder-fidelity criterion remains unproved.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/regularization_cutoff_ratio_constants.md
+SOURCE_HASH: 1c44a4b4d2a41c2711fa28bf1a5cd3f1df9904c3
+SUMMARY: CRC: CHECKED explicit cutoff-ratio price in the annular occupation estimate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_contact_tail_and_clock_scopes.md; upper proof constant only, not a concentration counterexample.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/regularization_variable_inner_clock_revelation.md
+SOURCE_HASH: 41ee570b761241e282fbfc22b36fdb0ee93a9911
+SUMMARY: VCR: CHECKED variable infinite small counts can reveal an outer event time despite vanishing path variance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_contact_tail_and_clock_scopes.md; conditioning obstruction, not a spatial decoder or target counterexample.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/challenge_transport_invariant_weighted_barrier.md
+SOURCE_HASH: 498b8dd260773b7a468c9246e8ddcd62fdd5a150
+SUMMARY: IWB: CHECKED invariant weighted barrier and fixed-strip inward logarithmic contact estimate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: root_audit_weighted_barrier_and_joint_envelopes.md; earliest forward time face and growing-horizon constants remain open.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/core_joint_stable_envelope_actual_law.md
+SOURCE_HASH: e63712914b06e38720522aef1134762d1bae7f0c
+SUMMARY: JSE: CHECKED exact kinetic stable envelope law pays native curvature and receiving-envelope gap on the same actual law.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: challenge_audit_joint_stable_envelope_law.md and root joint-envelope audit; arbitrary infinite-core overlap remains unproved.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/regularization_upper_core_ordered_envelopes.md
+SOURCE_HASH: 071c35ad2341df54ff0f8a12f5eabbf892149953
+SUMMARY: OEG: CHECKED constant-upper-core ordered envelopes with one common decoder on the two rebuilt laws.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: core_audit_upper_core_ordered_envelopes.md and root joint-envelope audit; tail/horizon/diffusive-onset bridge remains unpaid.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/root_audit_sharp_confinement_separation.md
+SOURCE_HASH: 41f21c12e344f8e9c371d23eef45ecfb7423582b
+SUMMARY: Independent written reconstruction of SCL: NO_GAP_FOUND in the stated auxiliary scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities, actual-law premises and unresolved interfaces are retained; not formal verification.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/root_audit_native_stochastic_envelope.md
+SOURCE_HASH: a2c053e34eef9ea3d125d9ea1804514f7e12084d
+SUMMARY: Independent written reconstruction of NSE: NO_GAP_FOUND in the stated auxiliary scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities, actual-law premises and unresolved interfaces are retained; not formal verification.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/root_audit_contact_tail_and_clock_scopes.md
+SOURCE_HASH: d769c8aa8b3cf9f38fa8de031eb5a06ed5ad613c
+SUMMARY: Independent written reconstruction of NWC, VWS, CRC, VCR and AIC/UDR scope reconciliation: NO_GAP_FOUND in the stated auxiliary scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities, actual-law premises and unresolved interfaces are retained; not formal verification.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/core_audit_variable_well_source_geometry.md
+SOURCE_HASH: e8c1f44b109a86ad4f00abe296bd3f0b52f97988
+SUMMARY: Independent written reconstruction of VWS: NO_GAP_FOUND in the stated auxiliary scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities, actual-law premises and unresolved interfaces are retained; not formal verification.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/core_audit_additive_inner_phase_compactness.md
+SOURCE_HASH: 4216b05915fe4b7660cf1a3b83aed8f6c32a337e
+SUMMARY: Independent written reconstruction of AIC: NO_GAP_FOUND in the stated auxiliary scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities, actual-law premises and unresolved interfaces are retained; not formal verification.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/core_audit_universal_diffusion_risk_floor.md
+SOURCE_HASH: 1668fc3cf0de901085c9fc723a9334563ab5b6e6
+SUMMARY: Independent written reconstruction of UDR: NO_GAP_FOUND in the stated auxiliary scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities, actual-law premises and unresolved interfaces are retained; not formal verification.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/root_audit_weighted_barrier_and_joint_envelopes.md
+SOURCE_HASH: 41b0fa53b44871c04762bb77211ce8735682b3be
+SUMMARY: Independent written reconstruction of IWB, JSE and OEG: NO_GAP_FOUND in the stated auxiliary scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities, actual-law premises and unresolved interfaces are retained; not formal verification.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/challenge_audit_joint_stable_envelope_law.md
+SOURCE_HASH: 6965536c7eedffd1a595c1b169c36bce0575ef7e
+SUMMARY: Independent written reconstruction of JSE: NO_GAP_FOUND in the stated auxiliary scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities, actual-law premises and unresolved interfaces are retained; not formal verification.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: research/2026-11-04-window/core_audit_upper_core_ordered_envelopes.md
+SOURCE_HASH: 773db4293cc75a30f91356ff98d740dc1dbdb43f
+SUMMARY: Independent written reconstruction of OEG: NO_GAP_FOUND in the stated auxiliary scopes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen source identities, actual-law premises and unresolved interfaces are retained; not formal verification.
+READ_NEXT: Complete statement, exact limit order, proof and scope.
+
+FILE: kinetic_joint_supconvolution_20261025.md
+SOURCE_HASH: c138d366c25797fb5c68015a3078ba1e7ede0c2b
+SUMMARY: KJS inherited source read completely: exact Galilean joint contact transport and source-map geometry.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: JSE/OEG explicitly build on this source; nonsmooth normal-cone caveats are not discarded.
+READ_NEXT: Full joint penalty and contact identities.
+
+FILE: kinetic_monge_ampere_energy_20261025.md
+SOURCE_HASH: da13a5ee9f4bd7cc2cab16952c9ecfd2f5903129
+SUMMARY: KME inherited source read completely: Monge--Ampere variation and exact transport cofactor flux.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Collision sign with arbitrary source rows and normal-cone passage remain unpaid.
+READ_NEXT: Full energy identity and collision limitation.
 
 ## Third milestone: native budgets, actual finite-clock occupation and overlap
 

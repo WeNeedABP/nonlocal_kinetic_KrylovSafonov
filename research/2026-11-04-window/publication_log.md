@@ -40,3 +40,31 @@ written reviews and scope corrections, as well as preserved intermediate
 research notes. BOD's final initial-moment scope was narrowed explicitly
 and recorded in integrator receipts. Mathematical work continues; this
 receipt itself is a local addition pending the next publication.
+
+## Milestone three
+
+At 2026-11-04 11:02:45 UTC, fresh upstream ref readback confirmed main at
+`a3cdb7c0177f58d1880abc27c77326a5815c3da1`, parent
+`c82047f66cfa5fe0d00f9d7e69384903908633d1`, tree
+`61c9a8951e67e2cec176d672ef7f4d025bd817c4`.
+
+Message: Prove actual finite-clock occupation and decoder overlap; audit native source and contact budgets.
+
+The complete recursive candidate tree contained 5168 entries and was not
+truncated. Verification found five changed existing leaves (README, SUMMARY,
+checkpoint, current SOURCE_INDEX and publication_log), 40 new leaves,
+5088 unchanged prior blobs, no missing paths and no unrelated changes.
+Every changed/new leaf matched its frozen manifest Git blob identity.
+The exact target was compared byte for byte against the archived initial
+checkpoint. The non-force expected-head update and independent ref
+readback both succeeded.
+
+The bundle includes BAM/NED/NPL/NET and their native-source audits;
+VOF/VCC/GCC and the HQC scope counter-calibration; PCM/LCK/ACK/APK,
+FBN/FCP/ASC/TJK/TSCM, FDR and their independent audits; LPC with the
+checked lattice decoder-risk corollary; HMC's exact zero-source Cantor
+calibration and audit; natural-scale barrier cancellation and source
+reconciliation. All auxiliary restrictions remain explicit.
+
+Research continues within the fixed window. This receipt and subsequent
+local amendments are pending until the next verified publication.
