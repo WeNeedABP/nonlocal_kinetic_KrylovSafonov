@@ -15,10 +15,14 @@ handoffs below for subsequent results.
   upper-core envelopes, full latent entropy, and the exact scale ledger.
 - [Core-response handoff](core_handoff_1505.md): native envelope laws,
   receiving-gap work, source-controlled contact results and their limitations.
+- [Late core source improvement](core_late_handoff_1524.md): the exact
+  integrable logarithmic barrier and bounded decaying additive source.
 - [Late challenge handoff](challenge_handoff_1521.md): DRC/RSC, finite loci,
   log-power barriers and the finite-height coverage gate.
 - [CFE](regularization_contact_fibre_envelope_initialization.md): common
   actual contact-fiber initialization and its explicit near-ballistic tube.
+- [Final challenge addendum](challenge_handoff_1541.md): audited
+  receiving-transport source/path bounds and final contact/Jacobian checks.
 - The preservation manifest lists exact blobs added on the isolated backup
   branch. Historical status notes do not override frozen proofs and audits.
 
@@ -44,7 +48,11 @@ with a bounded decaying additive source. FLR then retains synchronized
 extended positive supersolutions whose opposite finite sublevels are
 separated. CFE pays uniform L1 receiving fibers at genuine lower contacts
 and initializes every bounded velocity-center family with height
-O(b^(d/(d+2))). All of these statements have exact audit receipts.
+O(b^(d/(d+2))) as b tends to infinity (with its contact-fiber constant
+fixed). All of these statements have exact audit receipts.
+FCE (`regularization_finite_contact_existence.md`) also proves that
+genuine finite lower contacts exist in every buffered future interval,
+separately for each color; their projections are not yet shown to meet.
 
 ## Remaining gate and excluded shortcuts
 
@@ -69,3 +77,23 @@ LPB and the common-fiber CFE bounds, or obtain a new full-tail actual-law
 overlap estimate with native trace fidelity. Retain the explicit reset
 height, source, tail and temporal costs.
 
+RTD (`challenge_receiver_transport_damping.md`, with two audit receipts)
+adds one native test: positive transport on a receiving velocity ball
+forces receiving height that a bounded quadratic contact must pay.
+It excludes an affine smooth-velocity realization of the generic
+CFL/GEC expansion, but does not cover arbitrary intermediate-velocity
+transport. The backup publication receipt records the isolated branch
+and preservation checks; copied parent drafts remain historical.
+RTP retains the fixed-radius positive-curvature ledger of the actual
+NET-selected path and pays such receiving transport gaps in time.
+It does not identify arbitrary Gibbs expansion with those gaps.
+
+
+## Actual boundary
+
+The fixed window is closed. The filesystem became unavailable during
+final verification; the next successful clock was 15:47:25 UTC, after
+the 15:46:33 deadline. The final connector-only preservation uses the
+already loaded 15:43 snapshot. See the checkpoint for exact timing and
+the publication receipt for the isolated-branch status. An unconfirmed
+late candidate save is excluded; no post-deadline research is claimed.

@@ -8,7 +8,8 @@ preservation fallback while the root agent is capacity-errored.
 - Start: **2026-11-04 07:46:33 UTC**.
 - Deadline: **2026-11-04 15:46:33 UTC**.
 - This draft was recorded at **2026-11-04 15:23:15 UTC**.
-- Research remains active at this checkpoint; the deadline has not moved.
+- The fixed window is now closed. The first successful post-boundary clock was
+  **2026-11-04 15:47:25 UTC**; see the exact boundary record below.
 - Mathematical status: **UNRESOLVED**. No complete target proof or
   fixed-parameter counterexample to every positive exponent is claimed.
 
@@ -35,8 +36,14 @@ authorization. Main, inherited blobs, and root-owned README/checkpoint/
 SUMMARY/publication-log contents are not to be changed by the fallback.
 
 At draft time, no child commit or branch publication had yet occurred.
-Record actual branch, commits and verification in the final checkpoint
-update and publication receipt; do not infer success from this plan.
+The intermediate preservation subsequently succeeded and was verified
+at **2026-11-04 15:30:58 UTC**: branch
+`research/2026-11-04-window-child-backup-1530`, commit
+`cb29b2c7eb06ffe3ae3527554e235360230a8cb4`, with exactly 62 new paths.
+Full-tree verification found zero inherited blob changes. Main remained
+at the base commit. The exact record is
+`regularization_backup_publication.md`. This milestone did not end
+research; the fixed deadline remained unchanged.
 
 ## Current supported outcome and next action
 
@@ -49,8 +56,16 @@ finite-locus reduction, LPB's logarithmic confinement and bounded
 decaying additive source, and CFE's common actual contact-fiber
 initialization. A genuine finite lower contact pays uniform local L1
 on the same actual prelimit receiving fiber. This yields center-envelope
-height O(b^(d/(d+2))) and the explicit selected endpoint tube
+height O(b^(d/(d+2))) as b tends to infinity at fixed contact-fiber
+constant, and the explicit selected endpoint tube
 t[b^(-sigma/(d+2))+t]^(1/sigma), with finite fixed-b height.
+
+The audited FCE lemma supplies genuine finite lower contacts in every
+buffered future time interval, separately for each color. RTD and its
+fixed-receiving-radius selected-path corollary RTP pay a receiving
+transport gap whenever the required velocity ball exists. Neither
+result supplies overlap of the two contact projections or proves that
+general Gibbs expansion must create that receiving transport gap.
 
 The exact missing obligation is a source-controlled finite-height
 spatial coverage or overlap theorem for those native finite loci.
@@ -127,8 +142,26 @@ the stated hypotheses.
 
 ## Boundary record
 
-Pending while this window is active. Replace this section at the actual
-execution boundary with the observed clock, elapsed time, exact reason,
-and verified preservation branch/commit status. No background work after
-a final response is claimed.
+The filesystem environment became **unavailable** during a final
+snapshot-verification read after the last confirmed pre-boundary clock,
+**2026-11-04 15:45:55 UTC**. That read did not complete and was terminated.
+The next successful clock was **2026-11-04 15:47:25 UTC**, after the fixed
+15:46:33 deadline: **8 hours 00 minutes 52 seconds** had elapsed since
+the authorized start at that observation. The exact instant of the
+environment transition was not separately timestamped.
+
+No new mathematics was pursued after the deadline. The final preservation
+uses the complete 75-file payload already loaded and checked at 15:43,
+plus this boundary update and a final manifest, through the still-working
+GitHub connector. No successful filesystem write after the outage is
+claimed. A late candidate save attempted by core_challenge was not
+confirmed; that unverified candidate is excluded from the publication.
+
+The initial isolated backup is verified at commit
+cb29b2c7eb06ffe3ae3527554e235360230a8cb4. The final update is a descendant
+on the SAME backup branch, made with an expected-head lease; the final
+response records its returned commit and verification. Main and every
+inherited source/state path remain outside this update. The publication
+receipt and final manifest identify the exact scope. No background
+continuation after the final response is claimed.
 
