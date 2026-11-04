@@ -1,6 +1,6 @@
 # Research checkpoint — 3 November 2026 evening continuation
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; NEW authorized eight-hour window ACTIVE.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; authorized eight-hour window CLOSED.
 
 ## Execution and repository
 
@@ -73,7 +73,91 @@ the stated hypotheses.
 
 Prove the displayed Euclidean interior Holder estimate for every fixed d,s,lambda,Lambda and every admissible measurable increment-even stable-comparable row and bounded classical solution. A refutation needs a fixed tuple for which every alpha in (0,1) and finite C fails. Increment evenness is NOT source-receiver symmetry. No continuity, factorization, density, weight, contrast restriction, moment or whole-graph premise may be added. Auxiliary conclusions retain all extra premises. Actual laws, common physical time, original profile traces, source POSTvalues, true exit faces, cutoff order and structural uniformity are critical interfaces.
 
-## Current evening-window progress — tenth milestone
+## Final execution boundary and saved continuation
+
+The authorized research window is CLOSED. It began at 2026-11-03 18:33:10 UTC and its unchanged deadline was 2026-11-04 02:33:10 UTC, exactly eight hours later. The unrestricted target remains UNRESOLVED.
+
+The complete final mathematical tree was uploaded and verified before the boundary, at observed clock 02:32:30 UTC: tree `30c578a26ea7ee84cdc52c6da9ed27fc3f72a067`, with 32 changed task-owned leaves verified, 5022 other existing leaves preserved, and 5087 total tree entries, not truncated. The execution workspace then became unavailable during optional local cross-reference QA. That pending local call was terminated; no mathematical result depends on it. The first subsequent available clock was 2026-11-04 02:34:23 UTC, elapsed 8h 01m 13s. The fixed research deadline had passed. No further mathematical investigation is claimed after the boundary; only connector-based preservation and publication continue.
+
+The latest proofs and all independent audit receipts, including HGR's final all-order risk floor, were already included in the verified tree. No final mathematical source is lost with the executor. The following closure edits only record state and the continuation point.
+
+**Strongest final route.** TCO/LFR use actual stopped classical realizations, retain true source, post-exit and receiving values, and force a positive microscopic core response on their OWN finite-core sign laws. In d=1 the lower power is sigma(1+sigma); in d>=2 it is sigma+2sigma². Fixing one sufficiently small radius is enough: a bound K_(n,r_0)<=C(r_0)alpha+o_n(1), with the approximation limit taken before alpha tends to zero, would contradict this positive lower bound. That bound is unproved. The earlier original-law curvature budget does not establish it.
+
+**Other supported results.** The final Gaussian-observed risk floor holds for every 0<sigma<2 with the explicit power/logarithmic loss in HGR. Full-crossing lower bounds, the moving-simplex one-sided-divergence theorem, and paid final-strip entropy/future comparisons remain established in their exact scopes. No complete target proof or fixed-parameter counterexample was obtained.
+
+**Publication identity.** The commit containing this closing section is the final window snapshot on main. Its parent is the preceding verified main `89a976cd83d1cef86f9ed8267b07870c96d95277`. Publication uses a full preserved base tree and an expected-head NON-FORCE ref update, followed by fresh branch/tree readback. The final self-referential commit identifier and verification time are reported in the accompanying final response. No unrelated leaf is intentionally changed or deleted. The local workspace was a selective materialization, never a complete checkout; it is unavailable at closeout.
+
+A future resumption requires a new authorized research window. Start with this section, README.md and the final source index; recover the exact target below unchanged, then work directly on the fixed-radius prelimit core-response bound.
+
+## Final mathematical progress — eleventh milestone
+
+The exact target remains UNRESOLVED. At observed clock 2026-11-04 02:25:41 UTC, elapsed time was 7h 52m 31s. The fixed deadline remains 02:33:10 UTC. This audited bundle is being prepared on verified main 89a976cd83d1cef86f9ed8267b07870c96d95277. Research continues through the authorized boundary; no later push is claimed until readback.
+
+**The direct source route now has one concrete prelimit debt (FCS/TCO/LFR).** Keep a constant l=lambda/2 core below r and choose the two extreme admissible rows above r according to the immutable tag's paired raw curvature. This constructs a literal finite-proposal law Q_(n,r), with rate C r^(-sigma), from the SAME classical approximating field W_n for both initial tags. Its exact wrong-color drift is e_I g_n + R_(n,r)^I - A_(n,r)^I, where A controls the absolute coarse curvature and
+
+    R_(n,r)^I = (1/2) integral_(|w|<=r)
+                       (l-k_n)e_I delta_w^2 W_n nu(dw).
+
+Only the positive part of this core response is adverse. Putting the negative source and coarse curvature in the decreasing clock and retaining the true range/exit envelope proves stopped fidelity and the coarse-curvature budget. The positive CORE work is
+
+    K_(n,r) = E_(Q_(n,r)) integral_0^(T wedge exit_n)
+                                      (R_(n,r)^I)_+ dt.
+
+It is measured on this newly constructed law. The full TSC law's old budget cannot be substituted for it.
+
+**The component does not require equal feedback rows (TCO).** OJC/OAI's final interval with no POTENTIAL proposals removes every finite feedback term. Its additive submeasure is common to every compact incoming phase, so the two tagwise feedbacks can differ. CFB's tagwise mimics preserve SOC's deterministic endpoint marginals, which is enough for these endpoint bounds. The exact compact-anchor SOC criteria therefore DROP the likelihood action:
+
+    e_old + C Hess(F) r^(2-sigma) >= c r^(sigma(1+sigma)),
+
+or, for F(X_T+hV_T),
+
+    e_old + C_H Hess(F) r^(2-sigma)
+                              >= c r^sigma(h+r^sigma)^sigma.
+
+CFB's DIFFERENT close-anchor modulus still needs a common feedback and retains its likelihood interface. A deterministic-marginal mimic does not preserve an arbitrary stopping-clock joint law.
+
+**Joint stopping-time communication improves the full-phase gate (TCO).** Work directly on the literal tagwise finite-core law. Let the first selected additive annular jump occur anywhere in a fixed macroscopic interval, and stop at the second selected jump, the first time plus h, or the global cap, whichever comes first. On the subevent with gap in [h/2,h] and no potential proposal in that gap, two mark coordinates generate a common JOINT(time,phase) density. Their phase Jacobian is gap^d; integrating the first time at fixed second time supplies a factor h. For h=c/(1+M), the common mass is c h^(1+2sigma). This is a genuine bounded stopping time on the literal law and applies to the SAME time-dependent raw profile. It gives alpha+H_r>=c r^(sigma+2sigma²) in every dimension. In d=1 the one-jump deterministic full-phase component gives the stronger exponent sigma(1+sigma).
+
+**The classical and exit interfaces are paid before the limit (LFR/TCO).** MRP2 supplies one global smooth bounded W_n approximating U_alpha inside an expanding source cylinder, with true receiving-tail residual O(L_n^(alpha-sigma)) and global bound C L_n^alpha. The sign law stops at the actual first exit. Its POST-exit W_n value remains in the martingale ledger, costing C L_n^(alpha-beta), beta<min(1,sigma). Finite-proposal additive evolution has positive-time phase density and therefore pays any Lebesgue-a.e. source exceptions. The continuous limiting profile is never differentiated.
+
+LFR transfers the coarse curvature to an actual spatial receiver average on the SAME tagwise law. Its normalized core hole is (r/R)^d; its true far receivers are explicitly paid. Alive compact prefix mass is charged BEFORE multiplying the rare communication event, and the entire successful last interval stays inside the cylinder when L_n is large after fixed r. This independently gives, in d>=2,
+
+    alpha + K_(n,r) >= c r^(sigma+2sigma²)
+           - C[n^(-1)+L_n^(alpha-beta)+L_n^(alpha-sigma)].
+
+TCO obtains the same exponent directly through its stopping experiment and a conservative explicit exit subtraction. In d=1 its deterministic full-phase version has exponent sigma(1+sigma). The order of choices is alpha and r FIRST, then the classical approximation/cylinder large enough to pay the displayed errors. Thus classicality of the continuous MRP limit is no longer an unpaid premise of this prelimit route.
+
+**A positive observed-risk consequence (ORF).** For any actual admissible history-dependent stable law with balanced compact initial tags, let R_a(h) be the Bayes error for I observed through X_T+hV_T+aG. Gaussian smoothing of its Bayes classifier has Hessian at most C a^(-2) and EXACT original expected binary loss R_a(h). The action-free endpoint bound above therefore gives
+
+    R_a(h)+C a^(-2)r^(2-sigma)
+                       >=c r^sigma(h+r^sigma)^sigma.
+
+Optimizing proves R_a(0)>=c a^[2sigma(1+sigma)/(2-2sigma-sigma²)] for sigma<sqrt(3)-1. For fixed positive outgoing age and sigma<1, it gives R_a(h)>=c_h a^[sigma/(1-sigma)]. These are noisy-observation lower bounds, not an unobserved density theorem. They are compatible with the currently known logarithmic sharp-profile upper bounds and do not resolve the target.
+
+**Separate source and current bridges remain valid (JMT/GAF/GMD).** Finite-remainder common-feedback averaging preserves uncolored one-time marginals. Conditional Jensen transfers the absolute source of a common classical profile; true range envelopes then rebuild stopped tagged fidelity. This avoids a full-path likelihood comparison when that source is already paid, but is no longer needed for TCO's direct tagwise gate. The growing velocity proxy has centered receiving flux and an actual weighted error-current remainder O(R_alpha^(-sigma)), where R_alpha=alpha^(-1/(1+2sigma)). The exact distributional transport identity avoids a chain rule on singular occupation. It does not identify the actual current with the independent receiver moment or bound complete crossings. GAF retains the full pointwise forcing and higher-moment residual in its calibration.
+
+**Failed quantitative payments (CET).** Opposite tags ask for opposite one-sided envelopes. Ordered endpoint tests can still force overlap, but the cross-tag source budget under one common law is not free. The alpha-Hölder quadratic-envelope allowance is exactly (1-alpha/2)(alpha epsilon)^(alpha/(2-alpha)); achieving a fixed small error from this bound requires exponentially small epsilon. Its semiconvex core allowance r^(2-sigma)/epsilon does not then beat a communication power at alpha=o(r^p). This is a failure of the displayed upper estimates, not a lower bound on the actual response. TCO now makes a COMMON feedback unnecessary for ordered-envelope endpoint comparisons: the separate literal tagwise laws share the needed component. Their one-sided kinetic source/fidelity and envelope-rate costs are still unpaid. Likewise current logarithmic observed risks do not beat OAI's polynomial component.
+
+**Final sharpening: all-order observed-risk floors (HGR).** The added core noise has bounded jumps and conditional Bernstein tail exp[-c a²/(r^(2-sigma)+ra)]. A Gaussian good-shift comparison pays the completed classifier loss by C times the ORIGINAL risk at width sqrt(2)a, plus that tail. Choosing r=[kappa a²/log(e/a)]^(1/(2-sigma)) proves, for EVERY 0<sigma<2,
+
+    R_a(0) >= c a^[2sigma(1+sigma)/(2-sigma)]
+                  log(e/a)^[-sigma(1+sigma)/(2-sigma)],
+
+and, at each fixed positive outgoing age,
+
+    R_a(h) >= c_h a^[2sigma/(2-sigma)]
+                    log(e/a)^[-sigma/(2-sigma)].
+
+This supersedes ORF's low-order restrictions. The actual-law class explicitly has X'=V, zero symmetric-truncation drift and no continuous velocity martingale. These floors still decay much faster than the known logarithmic sharp-profile upper bounds. No unrestricted Holder conclusion follows.
+
+**Next executable mathematical action — fixed radius suffices.** Fix ONE sufficiently small structural core radius r_0>0, then use the available smooth classical approximations for a candidate family alpha_j down to zero. At each alpha_j take the approximation index large enough to pay the true source/exit/tail errors. The audited gate forces
+
+    liminf_(j->infinity) liminf_(n->infinity) K_(n,r_0)
+                                                 >= c r_0^p >0,
+
+with p=sigma(1+sigma) in d=1 and p=sigma+2sigma² in d>=2. Thus ANY fixed-radius vanishing upper bound on these OWN actual laws, for example K_(n,r_0)<=C(r_0)alpha_j+o_n(1), would already close this route. An optimized small-r power is sufficient but is NOT necessary. The crucial missing point is uniformity through the classical approximation, not an ability to send r to zero for each individually smooth field. The bound K_(n,r)<=C_n r^(2-sigma) reverses the required order and leaves C_n uncontrolled. Alternatively the existing FBC signed excess or the SAME faithful proxies' complete crossings could still be used. None of these remaining obligations is asserted solved.
+
+## Previous evening-window progress — tenth milestone
 
 The exact target remains UNRESOLVED. At the observed clock 2026-11-04 01:52:05 UTC, elapsed time was 7h 18m 55s. Fixed deadline: 2026-11-04 02:33:10 UTC. This milestone is being prepared on verified main abcabc3ae166923da770c64d5dc22332659576e0; no new push is claimed until its receipt. All preceding proofs and the authoritative target are retained.
 
@@ -99,6 +183,10 @@ has bounded forcing, including the full stable tail. Its velocity average has am
 AFC proves that a different completion, which also adds far jumps, can have this exact action diverge while smooth approximation errors vanish and a common smooth classical profile has small fixed-short-horizon source/energy/curvature budgets. Its shared phase density and contamination argument are actual-law proofs. It is not normalized sharp failure and does not refute SOC's small-only choice. The action is a cost of a chosen approximation, not an intrinsic obstruction of the original equation.
 
 **Next executable actions.** Test an alternative to paying full path KL: finite-remainder common-feedback averaging also preserves uncolored one-time marginals, which may transfer an already paid common-profile source budget by Jensen. That budget on the completed law must first be proved. In parallel test a sufficient upper bound for WCD/GCD's actual full crossings; PVT's fixed O(alpha) velocity-modulus gain alone does not turn their middle-band transitions into sharp velocity contacts. The earlier FBC signed excess remains the other main gate. Continue until the fixed deadline; publication is not the boundary.
+
+### Tenth-milestone publication receipt
+
+Verified at 2026-11-04 01:54:10 UTC: main is `89a976cd83d1cef86f9ed8267b07870c96d95277`, tree `11012c2e30acad2d1f76d08cb3533e52db6910c4`. All 28 changed blob hashes and 5000 other leaves verified; 5061 tree entries, not truncated. Expected-head non-force update succeeded. Elapsed 7h 21m 00s; fixed deadline remains 02:33:10 UTC. This supersedes the preceding preparation status. Research continues.
 
 ## Previous evening-window progress — ninth milestone
 

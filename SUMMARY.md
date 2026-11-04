@@ -1,3 +1,25 @@
+# Final closure — 2026-11-04 02:34:23 UTC
+
+The authorized eight-hour research window is closed; its fixed deadline was 2026-11-04 02:33:10 UTC. The exact unrestricted problem remains unresolved. All audited mathematical sources were uploaded and verified before the boundary. The executor then became unavailable during optional local QA, so final preservation continued through GitHub. The commit containing this entry is the final snapshot; its verified identifier is reported separately.
+
+The next executable action is the FIXED-RADIUS prelimit core-response estimate in checkpoint.md. Choosing one small structural radius first is sufficient; a bound C(r_0)alpha+o_n(1) on the actual stopped sign laws would close the route. Classical approximation, true sources, post-exit values and receiving tails are already explicit and paid. HGR's all-order noisy-risk lower bounds remain compatible with the known logarithmic upper traces. No complete proof or counterexample is claimed.
+
+---
+
+# 2026-11-04 02:31 UTC — eleventh evening-window milestone
+
+The unrestricted target is still unresolved. The authorized fixed window is 2026-11-03 18:33:10 UTC to 2026-11-04 02:33:10 UTC. The exact target remains in launch_message.txt and checkpoint.md. Full proofs and exact audit hashes are in research/2026-11-03-evening/SOURCE_INDEX.md.
+
+The strongest new direct criterion is now a PRELIMIT positive-core source gate. Literal tagwise finite-proposal laws share a quiet additive component even when their feedback rows differ. Thus SOC's compact-anchor endpoint bound needs no CFB likelihood action. A two-baseline-jump bounded stopping experiment gives a common JOINT(time,phase) component of mass (1+M)^(-1-2sigma). FCS's actual stopped raw fidelity then forces alpha+H_r>=c r^(sigma+2sigma²) in all dimensions; d=1 retains the stronger deterministic one-jump exponent sigma(1+sigma).
+
+TCO and LFR keep one global smooth classical realization BEFORE the MRP limit, stop at the true source exit, retain its POST-exit value, and pay the original residual and all receiving tails. The resulting explicit debit is n^-1+L_n^(alpha-beta)+L_n^(alpha-sigma). Choose the classical index after fixed alpha,r. The remaining obligation is a sufficiently small positive core response on THESE newly constructed laws, not a classicality assumption on the continuous limit. The old TSC-law curvature budget cannot be inserted into them.
+
+ORF optimizes the action-free small-completion bound into Gaussian-observed Bayes-risk lower powers: 2sigma(1+sigma)/(2-2sigma-sigma²) for spatial observations when sigma<sqrt(3)-1, and sigma/(1-sigma) for fixed positive outgoing age when sigma<1. These remain compatible with the known logarithmic upper risk bounds. JMT independently transfers a paid common profile's absolute source by uncolored marginal equality and Jensen. GAF/GMD pay a vanishing actual weighted error-current remainder at the expanding-receiver scale, without a false chain rule or identification of receiver and actual flux. CET records why the displayed envelope and logarithmic estimates do not close these gates.
+
+All principal new notes have independent written reconstructions; these are mathematical audits, not formal verification. The latest checkpoint contains the exact remaining sequence-level obligation and execution status. Earlier summaries and supporting arguments below are preserved.
+
+---
+
 # Tenth milestone — complete fixed-amplitude crossings and direct small-only feedback
 
 The exact unrestricted target remains UNRESOLVED. Fixed deadline: 2026-11-04 02:33:10 UTC. Complete proof and audit versions are in [the source index](research/2026-11-03-evening/SOURCE_INDEX.md).

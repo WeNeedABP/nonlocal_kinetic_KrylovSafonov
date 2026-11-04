@@ -8,8 +8,16 @@
   "tree_entries": 4848,
   "materialization": "selective; no complete Git checkout",
   "publication_method": "GitHub Git data API with base_tree and non-force expected_sha ref update",
-  "latest_published_head": "abcabc3ae166923da770c64d5dc22332659576e0",
-  "latest_published_tree": "a16e326f370541a67015a02c550e5f9d3dda6edc",
-  "publication_verified_utc": "2026-11-04T01:26:05Z",
-  "status": "ACTIVE; unrestricted target unresolved"
+  "status": "CLOSED; unrestricted target unresolved",
+  "preceding_verified_head": "89a976cd83d1cef86f9ed8267b07870c96d95277",
+  "preceding_verified_tree": "11012c2e30acad2d1f76d08cb3533e52db6910c4",
+  "preceding_publication_verified_utc": "2026-11-04T01:54:10Z",
+  "closure_recorded_utc": "2026-11-04T02:34:23Z",
+  "elapsed_at_closure_seconds": 28873,
+  "research_budget_seconds": 28800,
+  "final_math_tree": "30c578a26ea7ee84cdc52c6da9ed27fc3f72a067",
+  "final_math_tree_verified_utc": "2026-11-04T02:32:30Z",
+  "boundary_reason": "Fixed research deadline expired; executor became unavailable during final local QA. GitHub connector publication continued afterward.",
+  "final_snapshot_identity": "The commit containing this file; exact verified head reported in the final response.",
+  "next_action": "Fix one structural core radius and estimate the positive core response on the actual stopped classical sign laws uniformly through the approximation limit."
 }
