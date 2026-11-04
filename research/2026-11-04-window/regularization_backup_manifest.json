@@ -1,0 +1,389 @@
+{
+  "format_version": 1,
+  "window_start_utc": "2026-11-04 07:46:33 UTC",
+  "fixed_deadline_utc": "2026-11-04 15:46:33 UTC",
+  "recorded_utc": "2026-11-04 15:28:32 UTC",
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "base_commit": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
+  "base_tree": "bd96712cad5a9e3410352d79e960a83e6905e0ce",
+  "planned_backup_branch": "research/2026-11-04-window-child-backup-1530",
+  "scope": "Only paths absent from the verified base tree. No main ref update; no inherited file replacement. This manifest does not include itself.",
+  "mathematical_status": "UNRESOLVED",
+  "reason": "Parent repeatedly capacity-errored; direct followup to root disallowed. Children preserved new task-owned research under user's explicit commit/push authorization.",
+  "excluded_existing_local_changes": [
+    {
+      "path": "research/2026-11-04-window/publication_log.md",
+      "local_sha": "c0c216f1f9e5bcaee628c89a8d67f43c54ddd01f",
+      "reason": "Preserve inherited remote blob; root publication reservation."
+    }
+  ],
+  "files": [
+    {
+      "path": "research/2026-11-04-window/challenge_additive_time_space_positivity.md",
+      "sha": "37a3b5ea95e200f7536ecf76bb6f27d94f758088",
+      "sha256": "18be35e8eac18ae49a04b81ea50c555324e962da96c21d45fab48178c1280b18",
+      "size": 7607
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_audit_binary_current_demodulation.md",
+      "sha": "6ce6841c377922e66cf5d0ce3fea77d665afd7b5",
+      "sha256": "cbcbecf7123f414b1a065306b2fd502d454214b613e0426fff91c3b74eebf0cc",
+      "size": 4662
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_audit_contact_fibre_initialization.md",
+      "sha": "37c53471807fe146063a35f3f12ee634b747ce51",
+      "sha256": "ce5967eced4f6aa1117adeb66e921a5ea4e9155c27ff3f1054718cc3cfe19d9f",
+      "size": 3999
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_audit_gibbs_endpoint_calibration.md",
+      "sha": "7cf963f1b08c84f92ecc6fbb6f64edbbb4e639dc",
+      "sha256": "217c610dcd357a016bbd4068e6311cc7a4dca4ec87b4cf3185e052c70e155831",
+      "size": 2180
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_audit_log_power_native_barrier.md",
+      "sha": "05403f5d6c99830f5b9d2f98d6de5ce6f2790b99",
+      "sha256": "3de0786b7fb08be541fe87790e5aa099047197f9bdab7be155a710690e8c5332",
+      "size": 3707
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_audit_mesoscopic_observed_compactness.md",
+      "sha": "588956258c53c25e58673502961df46f2451d022",
+      "sha256": "6eb232bc2b82a8cbb8c59e456de58667555b9c1a47eac811a7b551be9138a625",
+      "size": 6241
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_audit_one_sided_relative_contact.md",
+      "sha": "98ced985ed6212923e4793d4a306c678fec105fa",
+      "sha256": "19433b8ca11671072cdfe3aa583751f4d3b383db107fac439fcc60c5ee45eaa3",
+      "size": 3444
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_audit_pure_singular_contact_population.md",
+      "sha": "07b7722a53d13e2724d7cd0d3ca494f7af305989",
+      "sha256": "4984f044643ee17b51f46ba6da1c5f2178ac47f8a02fc4bd590e1fd06d87bf7d",
+      "size": 3593
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_audit_raw_gap_noncompression.md",
+      "sha": "eb171059ec6ec1137438289481d476fa8f173869",
+      "sha256": "f0d0d1f0b371ec5d20ae20db70af49d8438fa486fd31284db534c5c9a287b764",
+      "size": 2514
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_audit_soft_minimum_jacobian.md",
+      "sha": "764afd86ecd72bf62c28a881078f83e6e1e43e77",
+      "sha256": "085938c3de3330eafafc26bd7a458c67e7ae020333a481e4ce9df824d33fd3ed",
+      "size": 2135
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_barriers_outside_generator_domain.md",
+      "sha": "2908e75e3b7bc251a7ef7085f684b11d0de3e827",
+      "sha256": "c6794beb5de8b95b1685400f2d1093d38de20e9ad632df1bed986fdfdb935b8e",
+      "size": 5346
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_convexified_contact_flow_ledger.md",
+      "sha": "6ee5dc5a1d3a90cb01fc99c318f3708a74c46e76",
+      "sha256": "5ac0647473a689577f71e6969c720fe0aa32e66fc7f9156cfa0ebc51f183967f",
+      "size": 4020
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_coupled_deficit_logarithm.md",
+      "sha": "190197575e994ad06b7d97e9f23a8d0f7e003967",
+      "sha256": "213a731c3d51c9b87665df2130a967f8a7b112b0f2b65e3b9ec20bff5fc9f79a",
+      "size": 8490
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_dimensionless_ratio_contact.md",
+      "sha": "a36e0daa13381a93ff17e453d376ec1b4933b349",
+      "sha256": "299f08fa556e86e38155add0c98db71eb3a47407b1fb30a382886ff530eea601",
+      "size": 10355
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_handoff_1358.md",
+      "sha": "61d855c60d5cda8cae1f267b5ae08f5eb655a6bc",
+      "sha256": "0f4e65a25e5320cc6bc4d59a4ad4f7de161d9fa65aba84e35620d27f748c61f0",
+      "size": 7976
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_handoff_1521.md",
+      "sha": "35ed18ae20782d207ffe393a2cc9690457cf3d59",
+      "sha256": "75c56e071c3a7b382f2c9d9aa2d03de57bea5368f6f7b46e1df87ac73a156264",
+      "size": 10213
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_inward_power_contact_scale_test.md",
+      "sha": "c37470c668821521d011d4342b7e61c338a1ea38",
+      "sha256": "78f4591da5425bb1a16853f22572c5bd92f3f79d6c5478c1a802e94f72c47159",
+      "size": 6390
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_log_source_cancellation_and_ancient_face.md",
+      "sha": "6b8723cabae2535fc6af18317536c9523584d038",
+      "sha256": "db40680f0606823d06bd4a1a58f00540f4ddef1de3e63fb58e36f8c05ccbf03d",
+      "size": 11396
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_native_finite_locus_reduction.md",
+      "sha": "9b1d427185a693d19b7930ff652bf8a839cddb37",
+      "sha256": "7f78a501309dad67d37b3f37d65cc02fb6435e4f1c750ce6b18cced2aea643d4",
+      "size": 9523
+    },
+    {
+      "path": "research/2026-11-04-window/challenge_ratio_scale_stationary_calibration.md",
+      "sha": "91b472f90c28f1a4492b0493f70d6ee0703f601e",
+      "sha256": "983f875e89f8497e0d654c4a3ea1043063aa3ce06a9a409103dfd0232f11ade3",
+      "size": 6690
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_constant_row_log_envelope.md",
+      "sha": "f6841026faa98c8bbaef07b38bcc152c45d58c09",
+      "sha256": "9883855364fa1ca510a72c6e19741fa20226739e6ff7125278474eac3a57c221",
+      "size": 5845
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_coupled_log_and_additive_barrier.md",
+      "sha": "13ec39985bfa29a11dbfa54f0b6f548726d3d0f4",
+      "sha256": "8cff3119c17759483aa0b0e23cfd98b611f8b2e11517284a82f5c0c1b8519841",
+      "size": 4462
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_entropy_deficit_corollaries.md",
+      "sha": "668503f4b6f299db474e0a125254f436174b6679",
+      "sha256": "386abcfcea24d81b8704d4e69f9131edc2e0834811d75fa06c02c6cc122a8c39",
+      "size": 1721
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_full_latent_entropy_deficit.md",
+      "sha": "7d81efd69e931aa71e4e11e5af39d04ba1f07938",
+      "sha256": "0d1ada585884972160a861f70bd5b46b7f946657d8f0c6664ed413bc8965f49b",
+      "size": 4398
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_native_finite_locus_reduction.md",
+      "sha": "ad0ad58a21bcd480dfd2a9079dfb11c8afd143a4",
+      "sha256": "ee494341369c26d1322f61904b27facb5f82bc98ef728bbf3e8835836d258627",
+      "size": 5891
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_ratio_scale_stationary_calibration.md",
+      "sha": "351826728cf0f565b1d1b1f466de41882589d452",
+      "sha256": "2702064c6176e53301ab69729350c5efa0ce2d9c008ac8d21db7b69c645c95d0",
+      "size": 3935
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_retained_cosh_coercivity.md",
+      "sha": "d15e29becbf043dbcad5f887d3db258584a4eb1d",
+      "sha256": "16d4dd0ffecda11d8a3aa88b80f1275dfec001c41981bb2317c21632e094a60f",
+      "size": 3263
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_upper_core_scale_ledger.md",
+      "sha": "2103fd5d6a0ba94415b22987fe4087fe8db6b455",
+      "sha256": "65554ff17faf82f97ecbc8655bc1e3c3379c996756a505c0e3b07225ad30e63a",
+      "size": 3124
+    },
+    {
+      "path": "research/2026-11-04-window/core_capped_logarithmic_gradient_scope.md",
+      "sha": "c58d23186e18d7c9c4d2e92da2315613bb28b608",
+      "sha256": "652080ec8bac447763cbd24ab76636bbdc9dbcb93cc8931a2bc837a9ded3ed91",
+      "size": 4064
+    },
+    {
+      "path": "research/2026-11-04-window/core_file_manifest_1505.json",
+      "sha": "8cfed8959f28d6c333d79788876bc36cedb2442f",
+      "sha256": "6532c4e00af63e8c4de85b8ebb0f98a7fc5f889b664b1c2e0113bc3827dc1b73",
+      "size": 10426
+    },
+    {
+      "path": "research/2026-11-04-window/core_file_manifest_1524.json",
+      "sha": "677732940fbd140c044d698bf62d1300b2309382",
+      "sha256": "a9f06fb0335ab2dd027756d06521e27eff45477637bbd290e49f60a9b41018dd",
+      "size": 11274
+    },
+    {
+      "path": "research/2026-11-04-window/core_file_manifest_1526.json",
+      "sha": "b6c08b7acf47e4b3176dbbac3dac96344bb4aa28",
+      "sha256": "b6339aa972e2e3959f372cd38b28d3e0719d1ee0e35fa0ce27a00a46eb43b5ba",
+      "size": 11542
+    },
+    {
+      "path": "research/2026-11-04-window/core_general_temporal_scale_contact_identity.md",
+      "sha": "2c16d1a3b466f62c3bf885a71e7e035db0f830ce",
+      "sha256": "db77283e6d349afb918d104868241749776bab9c859a2f47adb1a7d4e94df3c0",
+      "size": 3977
+    },
+    {
+      "path": "research/2026-11-04-window/core_handoff_1505.md",
+      "sha": "ebcce73106dc5a7eacd47e9c5614f0db707340af",
+      "sha256": "21f7582f5199e30668c1a8269b425672d2e9b4f1709e35b23d0a8df72f34efba",
+      "size": 7807
+    },
+    {
+      "path": "research/2026-11-04-window/core_large_power_capped_native_barrier.md",
+      "sha": "c150a01ce3d432a1e09508da04ee05964069d077",
+      "sha256": "cdf1bc17c9e4d33d8bf316965492f4d2eb5377c4a31f82a472d820e03fd366df",
+      "size": 8588
+    },
+    {
+      "path": "research/2026-11-04-window/core_late_handoff_1524.md",
+      "sha": "e8f339bb2c5ceae5537679c8b0a6d3ac9aeb536b",
+      "sha256": "7808007e0b3ea7f59c2956dcc2f0cad25ffdcc3773cf95ed83e1f916e81df127",
+      "size": 6256
+    },
+    {
+      "path": "research/2026-11-04-window/core_log_power_positive_native_barrier.md",
+      "sha": "c591ecec4c62239a4c9f26567af3cba1280250a2",
+      "sha256": "21c41d87e905243840299ac76e318143f12578af51ab47a07390ce86d2a8d105",
+      "size": 8652
+    },
+    {
+      "path": "research/2026-11-04-window/core_one_sided_relative_contact_test.md",
+      "sha": "da11ef59738a1d1a95932d14f94b1fda5f8fed20",
+      "sha256": "5302d310dd42e68cee17cae0810edd5c6b440cd8d7eff6ce25765309720933ce",
+      "size": 6780
+    },
+    {
+      "path": "research/2026-11-04-window/core_pure_singular_native_contact_population.md",
+      "sha": "f7bed5bd208df52216b5391e75ed41e04fd1379d",
+      "sha256": "d4d149822ccb9d492cfb0e88d344bf34bfea334880e969f84ad6546c9d13bf7f",
+      "size": 12047
+    },
+    {
+      "path": "research/2026-11-04-window/core_raw_receiving_gap_no_compression.md",
+      "sha": "a34d5311d25b71e368914b02d1d0fae78841872e",
+      "sha256": "ebc5e40f1a3eb43a3c583107158ce094e90d4c216afc7d0e5965c2f8580aec6f",
+      "size": 7574
+    },
+    {
+      "path": "research/2026-11-04-window/core_soft_minimum_transport_jacobian.md",
+      "sha": "29b5127ee3b9df25b56830d5b89b03ddf6d14a24",
+      "sha256": "220508914cb71836999dcc34814a5e51c62a55784b4e9d1a98033c4a26914418",
+      "size": 5328
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_audit_capped_gradient_scope.md",
+      "sha": "bc9e6892be9592e3e68aabf532205d2268a8ad50",
+      "sha256": "3c0c8714943c46d580adefd692c14289d6502fcce6ce861f15f48f1613964272",
+      "size": 2171
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_audit_convexified_contact_flow.md",
+      "sha": "122ad0b3c1037b8d91d264e9b9e6f433a60f7acb",
+      "sha256": "75b8f0ac5694b88979b99cfc5b7d5797e5f81ec21c52b40200603ff930e20750",
+      "size": 1691
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_audit_dimensionless_ratio_contact.md",
+      "sha": "19447708340bdc7a1492899b10cf5d5066d53846",
+      "sha256": "cc5c6049c8813243c373170bafcf548ef0f5897f2544c468cf7e86351f30bad6",
+      "size": 5185
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_audit_large_power_capped_barrier.md",
+      "sha": "62d0216790fdb9a4de9e6c91c78a5764187365ad",
+      "sha256": "7c2f8a6156a5835f90434b552c92ce2baa160c265c3866c82c824ffbe33452ea",
+      "size": 4258
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_audit_temporal_scale_identity.md",
+      "sha": "f595ad3a5f761bd1d3db870f2e8234b0eb79a731",
+      "sha256": "be1ccac0477867323a55c1186414dc87d939afdee4373e2a15960ee96c1253e5",
+      "size": 1579
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_audit_variable_cutoff_clock.md",
+      "sha": "084e3fbbc9ca673f7d1d1a06d8ab47bb3e3fe74b",
+      "sha256": "0c253f58e7ec921020488e7a442e870384978b56fab280aa86d24e20b5bb74d1",
+      "size": 2925
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_backup_checkpoint.md",
+      "sha": "f1df1f7409ca17c31629ede99c1156bce75c197b",
+      "sha256": "6e5976df713dcb62918bedf41c10e51186daeeddca772484d2820f04c10e3548",
+      "size": 5421
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_backup_overview.md",
+      "sha": "01a3d46c101b79556e3a6215a668d9412143eb4a",
+      "sha256": "c82cf5db5e64f0191a49c090ea0b1a023c58b573f21d4b6fa83c757e6a542a58",
+      "size": 3929
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_binary_current_demodulation.md",
+      "sha": "b41ae91626d744be5e16656d0ba2010af7a6f8c2",
+      "sha256": "61bb757b4283ecb080362adc9751f142f2ea55b44f45e7f9a49159820f3ac7c9",
+      "size": 11707
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_contact_fibre_envelope_initialization.md",
+      "sha": "9a9e9563a5fdbd0bd2442dad76a7b28dd33ce0ee",
+      "sha256": "1a7fbeaece31a14d9b1a0657731e3da9f1317a318cf3d7864667bef74c88d88c",
+      "size": 7706
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_entropy_deficit_quantitative_corollaries.md",
+      "sha": "f4d1c21aaeb6c5331e2e88c9dc69ae0dabbb0846",
+      "sha256": "e5c9b1d7cbe8ae62c31335e14cd44792ad52c1dfafa5941d1f0dfd3163bbc483",
+      "size": 6246
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_full_latent_entropy_deficit.md",
+      "sha": "d8ca15327aefd82c61e24dd55f8010a4d5d8e2a0",
+      "sha256": "eebee652907f229e30ae2377799774c5efefa98c8b286fe203f4b9cc963210b6",
+      "size": 13205
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_gibbs_endpoint_height_calibration.md",
+      "sha": "2a1b6d7bba07e659644a7bb228f6dcde0716e9b2",
+      "sha256": "bc9f1738bf6083f9651ce598136701b71b018a59e3ccd51ac23d23473d38337b",
+      "size": 3948
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_handoff_1454.md",
+      "sha": "18a376e215d0d23bd69f9fc930afa2486113cc62",
+      "sha256": "4c922cab9c9d20163b8e21fb91b8d1ce112de366032267b54c8941b60993f04e",
+      "size": 8797
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_mesoscopic_observed_spatial_compactness.md",
+      "sha": "144d4dfa77570745e19fa5cde302164c9e5f5119",
+      "sha256": "07b4016f10d5566e98dc70d8aa78b8d9fa38be79ec72718dd649544f006677d7",
+      "size": 14992
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_retained_cosh_contact_coercivity.md",
+      "sha": "40eacd41743a1a115094eed0c5b3c0dfed832ebc",
+      "sha256": "d71bc3a981981889298e0ac5259d23e3efc4588aae841f3b282b1faa78f50120",
+      "size": 8659
+    },
+    {
+      "path": "research/2026-11-04-window/regularization_upper_core_diffusive_scale_ledger.md",
+      "sha": "5f3181810a6b43f859860d95a1d8a2bb438e4f04",
+      "sha256": "ab2506be6f4261e7ab49008a39346a780e7d518eb401f8e07d560740b630dc18",
+      "size": 12776
+    },
+    {
+      "path": "research/2026-11-04-window/root_audit_observed_compactness_and_temporal_ledger.md",
+      "sha": "5c12e01de950ae681a6a877943a7697f251e4b65",
+      "sha256": "eee6ceb6b12b9767e8772ba4f72e2c5696f582f68fe796d440f5612d2cd0ebcf",
+      "size": 7575
+    },
+    {
+      "path": "research/2026-11-04-window/root_constant_row_log_envelope_tradeoff.md",
+      "sha": "fc0f21673892231e97a28ceedbdafdb03036864b",
+      "sha256": "c7836873bac663348e4791629a699ee9dc8dd4cb0c0bc59997dd3bacda403332",
+      "size": 8950
+    },
+    {
+      "path": "research/2026-11-04-window/root_variable_cutoff_clock_lower_bound.md",
+      "sha": "36e4ffa10b6b7dc966b6a4eec66f70217578a97e",
+      "sha256": "7ff7d6bf52a69a92e198cf76c8aef9cdb3dd2c90a1137a50d64c85a605ddc61e",
+      "size": 4090
+    }
+  ]
+}
+

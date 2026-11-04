@@ -1,0 +1,260 @@
+{
+  "observed_clock_utc": "2026-11-04 15:26:23 UTC",
+  "fixed_start_utc": "2026-11-04 07:46:33 UTC",
+  "fixed_deadline_utc": "2026-11-04 15:46:33 UTC",
+  "publication_by_this_child": "none",
+  "files": [
+    {
+      "path": "research/2026-11-04-window/core_audit_additive_inner_phase_compactness.md",
+      "bytes": 7781,
+      "git_blob_sha1": "4216b05915fe4b7660cf1a3b83aed8f6c32a337e",
+      "sha256": "be6689de703604762f3d683d7c8bc15adfb5c23f58c05119de077670e8d4b2af"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_bounded_jump_observation_diffusion.md",
+      "bytes": 12010,
+      "git_blob_sha1": "5bd7bbe475a5f3263d23250b0822677fc4f015e2",
+      "sha256": "5c66318e3bbc8570602f9ca78351c279911a1b5b9383b606cb62d4dc54f16583"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_constant_row_log_envelope.md",
+      "bytes": 5845,
+      "git_blob_sha1": "f6841026faa98c8bbaef07b38bcc152c45d58c09",
+      "sha256": "9883855364fa1ca510a72c6e19741fa20226739e6ff7125278474eac3a57c221"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_coupled_log_and_additive_barrier.md",
+      "bytes": 4462,
+      "git_blob_sha1": "13ec39985bfa29a11dbfa54f0b6f548726d3d0f4",
+      "sha256": "8cff3119c17759483aa0b0e23cfd98b611f8b2e11517284a82f5c0c1b8519841"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_entropy_deficit_corollaries.md",
+      "bytes": 1721,
+      "git_blob_sha1": "668503f4b6f299db474e0a125254f436174b6679",
+      "sha256": "386abcfcea24d81b8704d4e69f9131edc2e0834811d75fa06c02c6cc122a8c39"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_finite_clock_block_nonconcentration.md",
+      "bytes": 7944,
+      "git_blob_sha1": "d77183f23b9b02b757676dad6dceaacd66571058",
+      "sha256": "6856eb0b8510c969816aeef4f0db2f591b1070d62ac59f7018a584f8edb3e9bb"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_finite_clock_decoder_risk_floor.md",
+      "bytes": 8493,
+      "git_blob_sha1": "6e4b17261c38218e324c75db96dd61fc843e7e36",
+      "sha256": "2e3d345882af025b74a8c7ec681194a6d242be443c2a645e6a28783c438d3850"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_full_latent_entropy_deficit.md",
+      "bytes": 4398,
+      "git_blob_sha1": "7d81efd69e931aa71e4e11e5af39d04ba1f07938",
+      "sha256": "0d1ada585884972160a861f70bd5b46b7f946657d8f0c6664ed413bc8965f49b"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_gaussian_colored_chord_current.md",
+      "bytes": 5848,
+      "git_blob_sha1": "9004b0b4c96e7774efea2e91f630beeaa8737431",
+      "sha256": "90738679def8e3fc66bb02188b2033884e44ec3d1c7a3d4a30cc4e1cab50d0fb"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_homogeneous_maximizer_compression.md",
+      "bytes": 3880,
+      "git_blob_sha1": "debdf63aef342281ac1203fafef2fd8acf850efc",
+      "sha256": "11129f10d1d26b0ce7c14dc063cfe7f86c0a7e50710d205a19b23cb228540556"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_native_finite_locus_reduction.md",
+      "bytes": 5891,
+      "git_blob_sha1": "ad0ad58a21bcd480dfd2a9079dfb11c8afd143a4",
+      "sha256": "ee494341369c26d1322f61904b27facb5f82bc98ef728bbf3e8835836d258627"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_ratio_scale_stationary_calibration.md",
+      "bytes": 3935,
+      "git_blob_sha1": "351826728cf0f565b1d1b1f466de41882589d452",
+      "sha256": "2702064c6176e53301ab69729350c5efa0ce2d9c008ac8d21db7b69c645c95d0"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_repeated_stopped_prefix.md",
+      "bytes": 9376,
+      "git_blob_sha1": "589996360fb6b89c7a80a2aa682c539839f77c85",
+      "sha256": "15ca1d676389d42fad866df68ffd898a8f58ca1ac80ccd71f08614fc3ff704cd"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_retained_cosh_coercivity.md",
+      "bytes": 3263,
+      "git_blob_sha1": "d15e29becbf043dbcad5f887d3db258584a4eb1d",
+      "sha256": "16d4dd0ffecda11d8a3aa88b80f1275dfec001c41981bb2317c21632e094a60f"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_universal_diffusion_risk_floor.md",
+      "bytes": 4180,
+      "git_blob_sha1": "1668fc3cf0de901085c9fc723a9334563ab5b6e6",
+      "sha256": "ec1b1c8a06611e64a6252af44e8228ab14ea95ba0048ccf891168ddd671ba0c4"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_upper_core_ordered_envelopes.md",
+      "bytes": 9108,
+      "git_blob_sha1": "773db4293cc75a30f91356ff98d740dc1dbdb43f",
+      "sha256": "85d6538ce5829d51323129dd0b07d52f4382003c20aaf2a2d9a28ccbca0cf586"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_upper_core_scale_ledger.md",
+      "bytes": 3124,
+      "git_blob_sha1": "2103fd5d6a0ba94415b22987fe4087fe8db6b455",
+      "sha256": "65554ff17faf82f97ecbc8655bc1e3c3379c996756a505c0e3b07225ad30e63a"
+    },
+    {
+      "path": "research/2026-11-04-window/core_audit_variable_well_source_geometry.md",
+      "bytes": 4340,
+      "git_blob_sha1": "e8c1f44b109a86ad4f00abe296bd3f0b52f97988",
+      "sha256": "013e9d4e9ce4abb0d9a712339f23699c2a732b1d40bf1056ab9825f0e69e5b78"
+    },
+    {
+      "path": "research/2026-11-04-window/core_buffered_adjoint_maximal_regularities.md",
+      "bytes": 14011,
+      "git_blob_sha1": "c6bb9281fb7ccea6b5067a1594f88d976438def1",
+      "sha256": "ff4782e52c22f7cc8a80c5d7427506e3c200a51d8dac25fac42605b152213724"
+    },
+    {
+      "path": "research/2026-11-04-window/core_capped_logarithmic_gradient_scope.md",
+      "bytes": 4064,
+      "git_blob_sha1": "c58d23186e18d7c9c4d2e92da2315613bb28b608",
+      "sha256": "652080ec8bac447763cbd24ab76636bbdc9dbcb93cc8931a2bc837a9ded3ed91"
+    },
+    {
+      "path": "research/2026-11-04-window/core_fixed_radius_variation_calibration.md",
+      "bytes": 10999,
+      "git_blob_sha1": "a03e820c16ff612a1a7e24e70752c3ee95891602",
+      "sha256": "ce0cc273f65660e065f39501923e742d0fe9d4a536a6e2d9cce7fe99262fe072"
+    },
+    {
+      "path": "research/2026-11-04-window/core_general_temporal_scale_contact_identity.md",
+      "bytes": 3977,
+      "git_blob_sha1": "2c16d1a3b466f62c3bf885a71e7e035db0f830ce",
+      "sha256": "db77283e6d349afb918d104868241749776bab9c859a2f47adb1a7d4e94df3c0"
+    },
+    {
+      "path": "research/2026-11-04-window/core_handoff_1505.md",
+      "bytes": 7807,
+      "git_blob_sha1": "ebcce73106dc5a7eacd47e9c5614f0db707340af",
+      "sha256": "21f7582f5199e30668c1a8269b425672d2e9b4f1709e35b23d0a8df72f34efba"
+    },
+    {
+      "path": "research/2026-11-04-window/core_joint_stable_envelope_actual_law.md",
+      "bytes": 13096,
+      "git_blob_sha1": "e63712914b06e38720522aef1134762d1bae7f0c",
+      "sha256": "dd3d72a602470f4ad025f60a2a85f708ae6c72d64ac29ccfc840ae2e64a31e90"
+    },
+    {
+      "path": "research/2026-11-04-window/core_large_power_capped_native_barrier.md",
+      "bytes": 8588,
+      "git_blob_sha1": "c150a01ce3d432a1e09508da04ee05964069d077",
+      "sha256": "cdf1bc17c9e4d33d8bf316965492f4d2eb5377c4a31f82a472d820e03fd366df"
+    },
+    {
+      "path": "research/2026-11-04-window/core_late_handoff_1524.md",
+      "bytes": 6256,
+      "git_blob_sha1": "e8f339bb2c5ceae5537679c8b0a6d3ac9aeb536b",
+      "sha256": "7808007e0b3ea7f59c2956dcc2f0cad25ffdcc3773cf95ed83e1f916e81df127"
+    },
+    {
+      "path": "research/2026-11-04-window/core_log_power_positive_native_barrier.md",
+      "bytes": 8652,
+      "git_blob_sha1": "c591ecec4c62239a4c9f26567af3cba1280250a2",
+      "sha256": "21c41d87e905243840299ac76e318143f12578af51ab47a07390ce86d2a8d105"
+    },
+    {
+      "path": "research/2026-11-04-window/core_logtime_completion_and_stopping_coupling.md",
+      "bytes": 15410,
+      "git_blob_sha1": "045cc9ffe4b3b3e024228200489a7f9ecda72381",
+      "sha256": "272467cc5f0c4198362ada438a6836b89bc69ab74da26585c22e5633088533aa"
+    },
+    {
+      "path": "research/2026-11-04-window/core_message_to_root.md",
+      "bytes": 3227,
+      "git_blob_sha1": "cb50a29d85e76b22417231cc4793c88a64ff9c9e",
+      "sha256": "96a0e06099b4268845238744c3a0ab0c99a1ece36a2501e25b1adbb3d8deaaba"
+    },
+    {
+      "path": "research/2026-11-04-window/core_native_adjoint_baseline_compactness.md",
+      "bytes": 18817,
+      "git_blob_sha1": "fcd0125b644a38dfbdd71e256ca5b569d6812ae9",
+      "sha256": "c236abbfd8e58d2c1689f68ef76b30d9ad224fb9ef7dbcde992fb45f5d3d6feb"
+    },
+    {
+      "path": "research/2026-11-04-window/core_native_brownian_center_envelope_law.md",
+      "bytes": 11450,
+      "git_blob_sha1": "15ac751466206b6d6582058b09d1e3eaa28de537",
+      "sha256": "fdcd5175a23251a535964fee7deff7745949a675c8c3dac3ba83599ab4767a7d"
+    },
+    {
+      "path": "research/2026-11-04-window/core_native_extremal_receiver_damping.md",
+      "bytes": 10441,
+      "git_blob_sha1": "5bcb69b2ed326f6bc21c831ec5c039bf549c037c",
+      "sha256": "a7e9049f606cc4d5164eb18a0ad042c15561ab208fad6dbc46fed4c42fbc8e5c"
+    },
+    {
+      "path": "research/2026-11-04-window/core_native_well_branching_source_constraint.md",
+      "bytes": 10982,
+      "git_blob_sha1": "4ea4954f754ef893522e0df27f6987bc28d76a57",
+      "sha256": "b36b52fe38817f614e6920335f9c25063c2b0ad89171dbe9559f3fe9c60acb53"
+    },
+    {
+      "path": "research/2026-11-04-window/core_near_extremal_transport_envelope.md",
+      "bytes": 10606,
+      "git_blob_sha1": "a2df8ab8a4492258f59e4dff574ade80b5dc83b0",
+      "sha256": "a7e0e8e9c16825560ecfebb5e1dc86335edfafc1646ca62d07499a84c0e295c6"
+    },
+    {
+      "path": "research/2026-11-04-window/core_one_sided_relative_contact_test.md",
+      "bytes": 6780,
+      "git_blob_sha1": "da11ef59738a1d1a95932d14f94b1fda5f8fed20",
+      "sha256": "5302d310dd42e68cee17cae0810edd5c6b440cd8d7eff6ce25765309720933ce"
+    },
+    {
+      "path": "research/2026-11-04-window/core_peer_signed_status.md",
+      "bytes": 1060,
+      "git_blob_sha1": "8c82201e77d5669d9ae10aa8a16eeeb25c244da2",
+      "sha256": "8a01623bf944cc217faf24f88fb6326793490fc765d118f82e41b5f415c6a3ae"
+    },
+    {
+      "path": "research/2026-11-04-window/core_progress.md",
+      "bytes": 1127,
+      "git_blob_sha1": "338492a08fb21fba00bcd4cbc70b1e4c25550759",
+      "sha256": "6b1ab74f36d0dfaa3b8bfff8baa3174c5bf488869fb9d77cc7d13320633dcca7"
+    },
+    {
+      "path": "research/2026-11-04-window/core_pure_singular_native_contact_population.md",
+      "bytes": 12047,
+      "git_blob_sha1": "f7bed5bd208df52216b5391e75ed41e04fd1379d",
+      "sha256": "d4d149822ccb9d492cfb0e88d344bf34bfea334880e969f84ad6546c9d13bf7f"
+    },
+    {
+      "path": "research/2026-11-04-window/core_raw_receiving_gap_no_compression.md",
+      "bytes": 7574,
+      "git_blob_sha1": "a34d5311d25b71e368914b02d1d0fae78841872e",
+      "sha256": "ebc5e40f1a3eb43a3c583107158ce094e90d4c216afc7d0e5965c2f8580aec6f"
+    },
+    {
+      "path": "research/2026-11-04-window/core_sharp_confinement_logarithmic_separation.md",
+      "bytes": 12783,
+      "git_blob_sha1": "a2c9f6ebbe18ccb00371ececc97d555bc5a2a7ac",
+      "sha256": "8cb240541e39e32b46294b0271ddce783abde5cb147a4d10cadf9f2b2080e279"
+    },
+    {
+      "path": "research/2026-11-04-window/core_soft_minimum_transport_jacobian.md",
+      "bytes": 5328,
+      "git_blob_sha1": "29b5127ee3b9df25b56830d5b89b03ddf6d14a24",
+      "sha256": "220508914cb71836999dcc34814a5e51c62a55784b4e9d1a98033c4a26914418"
+    },
+    {
+      "path": "research/2026-11-04-window/core_velocity_observation_colored_current.md",
+      "bytes": 8808,
+      "git_blob_sha1": "73692896ea51051c34296cea82fb197c2dc4f5b7",
+      "sha256": "ec167f45bc95c4e81dd06c35fd1b9bccb1ebb648382031e4f2f132a1fcbab6ae"
+    }
+  ]
+}
