@@ -1,3 +1,15 @@
+# Eighth milestone — actual finite-factor approximation and heavy-tail future comparison (2026-11-04)
+
+The unrestricted target is unchanged and UNRESOLVED. Fixed run deadline: 2026-11-04 02:33:10 UTC. Exact source/audit hashes are in research/2026-11-03-evening/SOURCE_INDEX.md.
+
+MRA constructs a genuine coadapted finite-cell row in the original stable interval and pays full-tail, path, smooth-terminal and Gaussian-observed transfers. BMA strengthens smooth weak transfer by mean-preserving barycentric annular marks, a retained lambda/2 baseline, and added missing small/large intensity Lambda-k. Its actual row stays in a structurally enlarged stable interval. Conditional centering given the OLD history cancels the Taylor linear term; C2 fidelity error is C(1+Hessian F)kappa with J<=C kappa^(-d/sigma) and R_H<=C kappa^(-d/(2sigma)). The factors retain old hidden history and the regularity constants still depend on R_H.
+
+SCT extends chronological traces to actual stopping births and arbitrary honest new short futures, with optional/maximal purity and signed stopped entropy. PTR improves the observation tail argument. HOC gives the stronger result: a polynomial observation with tail exponent beta<=sigma has bounded relative stable generator, so exponential sub/supermartingales compare every actual conditional observed future with the incoming focal kernel. At natural strip scale, two future observed tagged densities are mutually dominated and the SAME original posterior transfers with linear risk cost. Selecting beta=sigma gives error C omega(S/2)^(sigma/(d+sigma)). Macroscopic fine-resolution comparison still has its explicit exponential cost.
+
+WPT sums these comparisons over weighted original stopping births: total weight A in Lp gives C||A||p r^(1-1/p); uniform integrability also suffices, whereas a first-moment bound alone does not. PBT proves that a joint-precise actual conserved spatial tag must have both colors in every spatial ball at a.e. time. In d=1 this excludes any locally BV binary spatial slices on a positive-measure set of times, with no temporal BV assumption. Its representative compatibility is not automatically supplied by ordinary L1 compactness.
+
+All displayed results have written independent audits. No unrestricted overlap, buffered signed-excess bound, sharp-profile transfer to the new finite-factor laws, or fixed-parameter counterexample has been obtained. The next probes are the actual complexity/communication match and the SPC-capacity trace of faithful BV approximants.
+
 # Seventh evening milestone — 4 November 2026, fixed window still active
 
 The unrestricted target remains **UNRESOLVED**. The fixed deadline is 02:33:10 UTC on 4 November; the observed start remains 18:33:10 UTC on 3 November. The exact target is retained verbatim in checkpoint.md. README.md and research/2026-11-03-evening/SOURCE_INDEX.md locate the complete current proofs and independent audit versions.

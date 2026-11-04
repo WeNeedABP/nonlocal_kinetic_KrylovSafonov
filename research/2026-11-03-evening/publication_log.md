@@ -61,3 +61,7 @@ Tree: 51cdf5f5c7b4739867329916c4f7068ca02b43f4.
 The non-force update required the expected parent head. A fresh branch read verified publication at 2026-11-03 23:28:30 UTC. The complete recursive tree was not truncated: 5002 entries. All 24 changed task hashes matched the frozen snapshot; all 4945 other previous non-tree entries retained exact hashes and modes. The authoritative target block has unchanged SHA256 6471c5b268738d6b7e19b5de5acaef919cb66a382863228ea0baac238ef8ce64. Every earlier SUMMARY byte was preserved beneath the sixth prefix.
 
 Elapsed wall time was 4 hours 55 minutes 20 seconds. The fixed deadline remains 2026-11-04 02:33:10 UTC. This is an active-window publication, not an execution boundary. This after-commit receipt and subsequent notes are pending a later commit.
+
+## Seventh milestone — verified 2026-11-04 00:31:04 UTC
+
+Published commit `02b3ec9aeb2f61bc6b479a699634a625d53e2bb9` on main, tree `36f2624d0b5fad93f3f7c0adaf5bcf0270a9e330`. Expected-head non-force update from `5e4f54a0afa86e6fdea67783d71fbf2045f369c2`. All 23 task-owned blob hashes verified; all 4961 other pre-existing non-tree entries preserved. Recursive tree: 5017 entries, not truncated. Elapsed 5h 57m 54s. Fixed deadline unchanged at 02:33:10 UTC. Actual mark redistribution is subsequent work, not included in this milestone.

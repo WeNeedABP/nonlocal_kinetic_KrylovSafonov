@@ -2,7 +2,27 @@
 
 Fixed window: 2026-11-03 18:33:10 UTC to 2026-11-04 02:33:10 UTC. This index is an in-window milestone. Exact target: ../../launch_message.txt, retained verbatim in ../../checkpoint.md. The unrestricted target remains unresolved.
 
-## Current seventh milestone: buffered actual defect and moving simplex symmetry
+## Current eighth milestone: actual finite-factor laws and heavy-tail future comparison
+
+The unrestricted target remains unresolved; fixed deadline unchanged. All notes below have written independent reconstructions. No audit is formal verification. The actual-law constructions pay a genuine population change for their stated tests, while the unrestricted communication and rough-profile interfaces remain open.
+
+| ID | Exact current source and blob | Independent receipt | Scope |
+|---|---|---|---|
+| MRA | [defect_actual_mark_redistribution_finite_factor.md](defect_actual_mark_redistribution_finite_factor.md)<br>`14319b113e33e0dbd4cd4b70d0e16f0628aa5dec` | [comm_audit_actual_mark_redistribution.md](comm_audit_actual_mark_redistribution.md)<br>`b4db778de8afb66f315b00d31729fd6249212604` | Actual coadapted finite-factor row in the original interval; strong, smooth-terminal and Gaussian-observed transfers. |
+| BMA | [root_barycentric_mark_approximation.md](root_barycentric_mark_approximation.md)<br>`e144b94527fa310f1678fcc5f351b47e1fc720f8` | [comm_audit_barycentric_mark_approximation.md](comm_audit_barycentric_mark_approximation.md)<br>`5fba57d5888cf2561ae89be8285c4ecb20fb74a6` | Conditionally centered actual approximation; fixed enlarged interval, C2 weak error O(kappa), R_H<=C kappa^(-d/(2sigma)). |
+| SCT | [comm_stopping_birth_continuation_trace.md](comm_stopping_birth_continuation_trace.md)<br>`80c4f946edcb5c09caf5edc2f5f36aec0225bea2` | [defect_audit_stopping_birth_continuation.md](defect_audit_stopping_birth_continuation.md)<br>`c4b26e74ba2a62b8aaf7c00ac3ff0d334659924f` | Arbitrary original stopping births and actual new short futures; optional/maximal purity and signed stopped entropy. |
+| PTR | [root_polynomial_terminal_risk_transfer.md](root_polynomial_terminal_risk_transfer.md)<br>`a7ddfe3c11b2b6219752a3977c873904e1a04984` | [defect_audit_heavy_tail_future_comparison.md](defect_audit_heavy_tail_future_comparison.md)<br>`487fdc228ffbef0b26cd984e8566cd56edddebbb` | Truncated polynomial-translation moment gives power risk transfer; HOC supplies a stronger version. |
+| HOC | [root_heavy_tail_conditional_density_comparison.md](root_heavy_tail_conditional_density_comparison.md)<br>`f48f8b8558ed459614e476a29af5af268e0f3ce5` | [defect_audit_heavy_tail_future_comparison.md](defect_audit_heavy_tail_future_comparison.md)<br>`487fdc228ffbef0b26cd984e8566cd56edddebbb` | Full-tail relative generator yields two-sided conditional OBSERVED densities and linear same-posterior risk transfer. |
+| WPT | [root_stopping_clock_posterior_transfer.md](root_stopping_clock_posterior_transfer.md)<br>`b6f067e40b3dd2e81150c0072da9d5a4898917eb` | [comm_audit_stopping_clock_posterior_transfer.md](comm_audit_stopping_clock_posterior_transfer.md)<br>`eaa6b41fcaaf6d1f82cd8fb5590c65c205af14a8` | Many actual stopping births: total weight Lp or uniform integrability pays new-future posterior fidelity. |
+| PBT | [counter_precise_bv_spatial_tag_exclusion.md](counter_precise_bv_spatial_tag_exclusion.md)<br>`0ea5423cc7dd6dcf241397952f0f2a08c48f20bd` | [root_audit_precise_spatial_tag_exclusion.md](root_audit_precise_spatial_tag_exclusion.md)<br>`a1ae352c770f11e10823107c9a9bb33df99d8889` | A joint-precise actual spatial tag has both colors in every ball a.e. time; excludes 1D BV spatial slices, without temporal BV. |
+
+HOC uses p_beta(z)=c(1+|z|^2)^(-(d+beta)/2), beta<=sigma. Its absolute centered stable generator is at most C p_beta. For the actual focal coordinate X_t+(tau-t)V_t, exponential sub/supermartingales give a conditional comparison factor exp(C h^(1+sigma)/ell^sigma). At ell=h0^((1+sigma)/sigma), this is structural throughout the final strip. The beta=sigma posterior risk selected from GRB/UCT is at most C omega(S/2)^(sigma/(d+sigma)), S=log(1/ell). At a macroscopic horizon the exponential factor is NOT uniform as ell tends to zero. HOC supersedes the earlier terminal-strip modulus, without removing the earlier buffered HSE/FBC excess.
+
+BMA's new row retains a lambda/2 baseline, barycentrically rounds residual annular marks, and completes the original small/large ranges by ADDING Lambda-k. Its analytic conditional centering uses the full OLD history only after the causal construction. The independent added-tail event preserves linear cancellation. Rank J<=C kappa^(-d/sigma) is an upper bound, not a complexity lower bound. State averaging of its uncolored vector occupation is sufficient for PEA; it does not produce one common path feedback or a conserved sharp profile under both new tag laws.
+
+PBT's final proof needs only TFS full tagged support and the rational-ball/time-density representative lemma. The original CDO/interface detour is unnecessary. Ordinary Lebesgue L1 compactness alone has not yet been used to pay actual representative compatibility; that capacity interface is being investigated separately.
+
+## Previous seventh milestone: buffered actual defect and moving simplex symmetry
 
 The unrestricted target remains unresolved. The deadline is unchanged. Every result below retains its own actual-law or exact-symmetry hypotheses. Independent audit means a written reconstruction, not formal verification.
 
