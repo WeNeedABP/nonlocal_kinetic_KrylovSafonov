@@ -19,5 +19,12 @@
   "final_math_tree_verified_utc": "2026-11-04T02:32:30Z",
   "boundary_reason": "Fixed research deadline expired; executor became unavailable during final local QA. GitHub connector publication continued afterward.",
   "final_snapshot_identity": "The commit containing this file; exact verified head reported in the final response.",
-  "next_action": "Fix one structural core radius and estimate the positive core response on the actual stopped classical sign laws uniformly through the approximation limit."
+  "next_action": "Fix one structural core radius and estimate the positive core response on the actual stopped classical sign laws uniformly through the approximation limit.",
+  "workspace_recovery_recorded_utc": "2026-11-04T07:39:18Z",
+  "workspace_status": "Recovered; final research materialization restored and hash-verified. Selective materialization, not a complete Git checkout.",
+  "last_verified_research_commit": "9b123a05cd4bb4c34bf60342fd8365dc355758c4",
+  "last_verified_research_tree": "88c060e29ec12b4a1e799f96f993e70711938fe3",
+  "recovery_directory": "research/2026-11-04-recovery",
+  "recovery_archive_blob": "d1b0d050229b3c07d865d1bb5e579ccae9794c9a",
+  "recovery_scope": "Preservation only; no new research window; original deadline and unresolved status unchanged."
 }

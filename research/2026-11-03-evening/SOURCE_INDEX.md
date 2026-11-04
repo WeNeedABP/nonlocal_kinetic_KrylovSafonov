@@ -2,6 +2,8 @@
 
 Fixed window: 2026-11-03 18:33:10 UTC to 2026-11-04 02:33:10 UTC. This is the final source index for the completed eight-hour window. All principal new proof notes have independent written audits; publication closeout continued through the GitHub connector after executor loss. Exact target: ../../launch_message.txt, retained verbatim in ../../checkpoint.md. The unrestricted target remains unresolved.
 
+Preservation recovery on 4 November 2026 restored and hash-verified the final sources. The [recovery record](../2026-11-04-recovery/README.md) preserves the earlier workspace and publication snapshots. Mathematical source versions below are unchanged.
+
 ## Final eleventh milestone: positive core response, one-jump communication, and actual current defects
 
 The exact target remains unresolved. All results below retain their actual-law, classical-profile, or stated dimension restrictions. The independent written audits are mathematical reconstructions, not formal verification.

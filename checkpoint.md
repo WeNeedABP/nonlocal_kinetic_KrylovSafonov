@@ -2,6 +2,16 @@
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; authorized eight-hour window CLOSED.
 
+## Post-window workspace recovery — 4 November 2026
+
+The user requested recovery and preservation of all available work. Recovery began at 2026-11-04 07:30:32 UTC (08:30:32 CET). This is preservation only; the original research window remains CLOSED, its deadline is unchanged, and the target remains UNRESOLVED.
+
+The final research commit 9b123a05cd4bb4c34bf60342fd8365dc355758c4 and tree 88c060e29ec12b4a1e799f96f993e70711938fe3 were intact. The restored local materialization was older, with milestone-three-era state. Before refreshing it, all 169 available research files were preserved byte-exactly in research/2026-11-04-recovery/restored_workspace.tar.xz, including all nine external research_sync files. The three snapshots retain 107 historical content versions across 97 paths. Every archive entry passed a SHA256 round-trip check.
+
+All 238 files from the final evening research directory and seven changed root/inherited files were then restored or verified against the immutable final research head: 148 downloads and 97 already-identical files, 245 checked targets. Independent readback confirmed the final HGR/TCO/LFR/ORF proofs and audits, 222 index links, and all 25 final-milestone source/audit hash pairs. No recovered mathematical draft was missing from the published final head. Four inherited local notes differed only by an extra trailing newline; their original bytes remain in the archive.
+
+The recovery commit adds this record, a detailed manifest and verification receipts while preserving the final mathematical sources. The authoritative target block is unchanged. See research/2026-11-04-recovery/README.md for the complete recovery inventory and extraction instructions. The next mathematical action remains the fixed-radius positive-core response estimate recorded below; no new research window is started by this recovery.
+
 ## Execution and repository
 
 OBSERVED_START_UTC: 2026-11-03 18:33:10 UTC.

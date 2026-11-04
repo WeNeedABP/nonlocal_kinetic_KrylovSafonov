@@ -1,0 +1,36 @@
+{
+  "scope": "User-requested post-window recovery and preservation; no mathematical investigation or new research window.",
+  "recovery_started_at_utc": "2026-11-04T07:30:32Z",
+  "recovery_recorded_at_utc": "2026-11-04T07:39:18Z",
+  "research_commit": "9b123a05cd4bb4c34bf60342fd8365dc355758c4",
+  "research_tree": "88c060e29ec12b4a1e799f96f993e70711938fe3",
+  "original_window_start_utc": "2026-11-03T18:33:10Z",
+  "original_window_deadline_utc": "2026-11-04T02:33:10Z",
+  "research_status": "CLOSED; exact target unresolved",
+  "restored_snapshot_files": 169,
+  "restored_snapshot_file_bytes": 7636454,
+  "external_recovery_files": 9,
+  "embedded_snapshot_versions": 107,
+  "embedded_snapshot_unique_paths": 97,
+  "initial_repository_comparison": {
+    "identical_to_final_head": 149,
+    "older_status_files": 6,
+    "extra_trailing_newline_only": 4,
+    "generated_cache": 1
+  },
+  "restored_targets": 245,
+  "downloaded_targets": 148,
+  "already_exact_targets": 97,
+  "final_evening_files": 238,
+  "independent_baseline_index_checks": {
+    "resolving_same_directory_links": 222,
+    "matching_final_milestone_source_audit_pairs": 25
+  },
+  "archive_file": "restored_workspace.tar.xz",
+  "archive_bytes": 905176,
+  "archive_sha256": "8e76720b4b35e334aee0f8c6d84a9dc51a76003918fee0c387cf7c49d249cdc3",
+  "archive_git_blob_sha1": "d1b0d050229b3c07d865d1bb5e579ccae9794c9a",
+  "archive_roundtrip_all_entries_verified": true,
+  "target_block_sha256": "6471c5b268738d6b7e19b5de5acaef919cb66a382863228ea0baac238ef8ce64",
+  "recovery_commit_identity": "The commit containing this receipt; exact verified branch head reported in the final response."
+}

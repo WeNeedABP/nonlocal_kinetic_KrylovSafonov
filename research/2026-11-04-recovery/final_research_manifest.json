@@ -1,0 +1,1232 @@
+{
+  "reference_commit": "9b123a05cd4bb4c34bf60342fd8365dc355758c4",
+  "reference_tree": "88c060e29ec12b4a1e799f96f993e70711938fe3",
+  "scope": "All 238 final evening-window files, plus seven root/inherited files whose restored copies differed. Navigation metadata may receive an additional recovery annotation in the commit containing this manifest; mathematical source files remain unchanged.",
+  "files": [
+    {
+      "path": "checkpoint.md",
+      "git_blob_sha1": "c2dcf4f09ec2191dc60c4755509b203fb81e3080",
+      "bytes": 105149
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha1": "cf4a117755724984692f46177305522271766cbd",
+      "bytes": 8748
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_all_order_gaussian_observed_risk_floor.md",
+      "git_blob_sha1": "f2cb93bad8aac21efbdf8b1d05e486398b2fe3fd",
+      "bytes": 8919
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_absolute_work.md",
+      "git_blob_sha1": "768201bb8ad0c953a6f53d73f5d1215916a2c954",
+      "bytes": 7885
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_actual_mark_redistribution.md",
+      "git_blob_sha1": "b4db778de8afb66f315b00d31729fd6249212604",
+      "bytes": 7021
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_balanced_curvature_mass.md",
+      "git_blob_sha1": "9e690345ae4bc4d30e48e91461be9d90ee087faa",
+      "bytes": 4882
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_barycentric_mark_approximation.md",
+      "git_blob_sha1": "5fba57d5888cf2561ae89be8285c4ecb20fb74a6",
+      "bytes": 7307
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_chronological_terminal_entropy_excision.md",
+      "git_blob_sha1": "757e90143d123f5e06de7a2032813c2476b95f8b",
+      "bytes": 6001
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_chronological_trace_and_growing_receiver.md",
+      "git_blob_sha1": "062280905b3a53772cdb019da10de60f2aaa95ae",
+      "bytes": 8397
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_common_profile_jensen_transfer.md",
+      "git_blob_sha1": "ae0827e99b98c885840e6504752f318a0c9b0bb1",
+      "bytes": 7472
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_controlled_curvature_uncapped_trace.md",
+      "git_blob_sha1": "5aac12d8f0653f6feec0379fed949bd8a97a6fae",
+      "bytes": 4622
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_entropy_optimized_reference.md",
+      "git_blob_sha1": "4488fd1df74234f9edc6cab351c79d2626ebf9c4",
+      "bytes": 4971
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_entropy_reference_covariation.md",
+      "git_blob_sha1": "58a2d1ba3c5f9b44fabf632572397213ec13a5f5",
+      "bytes": 5827
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_finite_core_source_gate.md",
+      "git_blob_sha1": "9c4857f00eee6855b6c6e1dd2c612f2187c04420",
+      "bytes": 6835
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_finite_core_spatial_receiver_bridge.md",
+      "git_blob_sha1": "bead1397a1bdf442f95665feb188b613e7392e24",
+      "bytes": 7322
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_fixed_buffer_entropy_compactness.md",
+      "git_blob_sha1": "0c12f8a4dfd2ebfa0910c595a51b0f805301ce68",
+      "bytes": 5820
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_fixed_threshold_all_cells_debt.md",
+      "git_blob_sha1": "60dfcb08c4bcf1e29a8b403b422db24da25ed976",
+      "bytes": 8797
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_flat_plateau_linear_contrast.md",
+      "git_blob_sha1": "6abc6e4b9d7636101760f1b56358baa5b7f7e415",
+      "bytes": 6758
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_growing_average_flux_upper_test.md",
+      "git_blob_sha1": "e894f510930e256d399b1e2ec0ec46af3dc1523b",
+      "bytes": 6920
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_growing_receiver_crossing_debt.md",
+      "git_blob_sha1": "3e31b22d8e410a41192b32f888bb5eca7fc7fc9c",
+      "bytes": 5424
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_high_contrast_power_families.md",
+      "git_blob_sha1": "9e184e372731f5176c2cae591b414c413c78919e",
+      "bytes": 4963
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_huber_internal_energy.md",
+      "git_blob_sha1": "6604c53f2c58e547283d65114372b2e784dfa7af",
+      "bytes": 6870
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_log_overshoot.md",
+      "git_blob_sha1": "c381a7aac898460a6f48e154e740adeef2e6d325",
+      "bytes": 6401
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_microscopic_annular_intervention.md",
+      "git_blob_sha1": "9dc5c4bef82dc75c2db6bf2fdeec1601d619e3fd",
+      "bytes": 2836
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_no_likelihood_observed_risk_floor.md",
+      "git_blob_sha1": "4d35d5edf671330d1218a1f6715da8d7eea6c433",
+      "bytes": 4456
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_nonzero_velocity_contrast.md",
+      "git_blob_sha1": "6f8d0446ed99028ae0468525550ccb25176e1349",
+      "bytes": 7508
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_outgoing_observation_communication.md",
+      "git_blob_sha1": "70231f316e0ee0030b8ed5e114475553e56d157c",
+      "bytes": 7100
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_plateau_stopped_signed_criterion.md",
+      "git_blob_sha1": "e21ba8dbb0a097ba57edfb10bedfe02442286ad8",
+      "bytes": 6767
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_static_continuous_copy.md",
+      "git_blob_sha1": "6879f711b69b4a66f2b150cb90f1adfad42f532c",
+      "bytes": 1486
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_stopped_overlap_and_classical_localization.md",
+      "git_blob_sha1": "67f91b016eb919ca01f7f8d56aa1240a57d0f215",
+      "bytes": 10319
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_stopping_clock_posterior_transfer.md",
+      "git_blob_sha1": "eaa6b41fcaaf6d1f82cd8fb5590c65c205af14a8",
+      "bytes": 3941
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_audit_temporal_variation_debt.md",
+      "git_blob_sha1": "0e6a8cb7215ab5531d661d68faeb5e5241979075",
+      "bytes": 6684
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_bounded_jump_mesoscopic_krylov.md",
+      "git_blob_sha1": "d9479933fac674a83de5cc395096947959744770",
+      "bytes": 13719
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_entropy_good_copy_band_with_covariance.md",
+      "git_blob_sha1": "61b31433e7800140ac7f33a816fd1958e05a37e8",
+      "bytes": 9459
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_first_successful_actual_annular_window.md",
+      "git_blob_sha1": "715c3031a1debbc5c35b9dd35e296d39ec309258",
+      "bytes": 13109
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_fixed_profile_hunt_selection.md",
+      "git_blob_sha1": "14bef5e94e3b23037833b936e145fc4dfdbb01c8",
+      "bytes": 16642
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_flattened_observable_visible_action.md",
+      "git_blob_sha1": "21d61880fb9ae35e27a16ba2e100ad6730fd59d2",
+      "bytes": 7563
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_focal_terminal_spatial_singularity.md",
+      "git_blob_sha1": "cfc07cc3f7c3f9502dc48a2ccc82f1123bc5bc0a",
+      "bytes": 10341
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_focal_terminal_two_anchor_variant.md",
+      "git_blob_sha1": "e06423689cfd62957a611f9708dca55c7cb13c87",
+      "bytes": 7331
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_heavy_tail_receiving_heat.md",
+      "git_blob_sha1": "2a620c39ecd91345ead0f13eb348d7ab7b28df97",
+      "bytes": 14282
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_optimized_reference_positive_drift_obstruction.md",
+      "git_blob_sha1": "4366f9991eb387e06a4ecb99a30abff2e5238423",
+      "bytes": 16025
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_pointwise_finite_action_infinite_path_obstruction.md",
+      "git_blob_sha1": "298984937fddb61be67643b08572b799661d9cf1",
+      "bytes": 16667
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_profile_exact_finite_action_row_replacement.md",
+      "git_blob_sha1": "19a38ef821bd3290851340dae72244961578fe2e",
+      "bytes": 12289
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_randomized_window_spatial_trace.md",
+      "git_blob_sha1": "b5c971d84e1c9225f334602591d5ca08befdb412",
+      "bytes": 14123
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_real_line_nonkinetic_occupation_obstruction.md",
+      "git_blob_sha1": "26b7c0f7d7e7a2b22dad4939a4993b34905bcac7",
+      "bytes": 11508
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_resonant_tail_variation_calibration.md",
+      "git_blob_sha1": "757cf28ab2fd8b64977b7ea192c2b07a0cba13bf",
+      "bytes": 9066
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_stopping_birth_continuation_trace.md",
+      "git_blob_sha1": "80c4f946edcb5c09caf5edc2f5f36aec0225bea2",
+      "bytes": 10929
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_suppression_endpoint_occupation_amplification.md",
+      "git_blob_sha1": "ad74b9db8565d56b2dada62fa69794854ac024ad",
+      "bytes": 7996
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_visible_capacity_plateau_structure.md",
+      "git_blob_sha1": "fbe4b46b85f81f055c92851e8ae09e6da9f27429",
+      "bytes": 3582
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_visible_capacity_supermartingale_bridge.md",
+      "git_blob_sha1": "1a1b19cd7715591743b183856f9b15fc5a70b3d2",
+      "bytes": 12016
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_weighted_complete_crossing_debt.md",
+      "git_blob_sha1": "9c510d0b8d43dafac3c1d0989647a310a2057c11",
+      "bytes": 11564
+    },
+    {
+      "path": "research/2026-11-03-evening/comm_weighted_occupation_exponent_optimality.md",
+      "git_blob_sha1": "e3c310a9c85bea6aa8f1c3c0e4ea5420dd9b6511",
+      "bytes": 5564
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_all_cells_fixed_amplitude_debt.md",
+      "git_blob_sha1": "46da6108e81f64363a25ed307fab56c3e7a34a2a",
+      "bytes": 8036
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_audit_balanced_velocity_symmetry.md",
+      "git_blob_sha1": "5a07b3ed1b5a69dbb634c40ef1b2e0002211eddb",
+      "bytes": 5029
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_audit_causal_paired_reference.md",
+      "git_blob_sha1": "127da84908b02d422d3af67ae16b52448a87e0fc",
+      "bytes": 7415
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_audit_comparable_extrema_floor.md",
+      "git_blob_sha1": "450b3c71e70c804704b857b792ba1b2cc9f79014",
+      "bytes": 4179
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_audit_moving_velocity_frame.md",
+      "git_blob_sha1": "b5812e1b0cadb6ad2eec5879c7c03f4e38a556e0",
+      "bytes": 6118
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_audit_one_jump_common_feedback_overlap.md",
+      "git_blob_sha1": "97b941c6be843f195061787ad78cd7c67b41e682",
+      "bytes": 8365
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_audit_one_jump_spatial_domination.md",
+      "git_blob_sha1": "1035e8554aa9e1e9d00c2e4c042ab06c06bfdb8a",
+      "bytes": 5478
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_audit_one_sided_parabolic_holder.md",
+      "git_blob_sha1": "3eeb41e29dcc0c9cfcea2665cb92fe000cef0162",
+      "bytes": 6459
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_audit_quadratic_shear_profile_holder.md",
+      "git_blob_sha1": "3d7900f8cb0ab7ff7bc823eefd4b8e04a08ead26",
+      "bytes": 8565
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_audit_reflection_center_graph.md",
+      "git_blob_sha1": "3e12c2318a1e74c047fdc9463223a1cf5e53f158",
+      "bytes": 8872
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_audit_resonant_tail_variation.md",
+      "git_blob_sha1": "92aca73496549546bb485c9c5ca8f1baa7c94a32",
+      "bytes": 2840
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_audit_simplex_one_sided_divergence.md",
+      "git_blob_sha1": "a3a9bb08978962c1d749d10aa7b2cb877d7cb8ab",
+      "bytes": 9138
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_audit_time_dependent_one_sided_base.md",
+      "git_blob_sha1": "a7aee824de9ef0a406561e43694f3c6c15d25bb7",
+      "bytes": 4106
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_audit_uniform_periodic_shape_floor.md",
+      "git_blob_sha1": "cab8e47c7391b162502489b3dbf5a9278e6ed185",
+      "bytes": 6284
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_audit_weighted_complete_crossing_debt.md",
+      "git_blob_sha1": "fe3e7ae4ff0c923ca424193bd3c3f4a13e8199c6",
+      "bytes": 7243
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_bv_actual_trace_compactness.md",
+      "git_blob_sha1": "eabcfc945218b8812a267f1b7d43bfd42c47b578",
+      "bytes": 13366
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_center_contrast_asymptotic.md",
+      "git_blob_sha1": "237e05063e6e993137ac79c0603ad6ab432322ac",
+      "bytes": 8449
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_center_contrast_probe.json",
+      "git_blob_sha1": "ef2807c111456171cb76dc202ad88b1e27a354ec",
+      "bytes": 5262
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_center_contrast_probe.py",
+      "git_blob_sha1": "be34a33cb20df9fcac28d25167e78d847c09d8f4",
+      "bytes": 2090
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_coordinate_reflection_holder.md",
+      "git_blob_sha1": "f2a66a35848715c473ec6dbdd1126d4cbf7a92a5",
+      "bytes": 17845
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_extremal_baseline_negative_curvature.md",
+      "git_blob_sha1": "0874f4d23bef6391f1e64b4200b2ca564a5a7ff8",
+      "bytes": 11944
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_faithful_proxy_spatial_variation_debt.md",
+      "git_blob_sha1": "148e0ea29ca0fd471d4c6eb249db3a9e9c2660cd",
+      "bytes": 9005
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_faithful_proxy_temporal_variation_debt.md",
+      "git_blob_sha1": "5cb41fbb76bc87e9cc82285514a26262c9f34a67",
+      "bytes": 9290
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_finite_core_spatial_receiver_bridge.md",
+      "git_blob_sha1": "64fa3897c768e0f3b510e820bf6ec303ba5f4a6a",
+      "bytes": 11567
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_fixed_contrast_slow_envelope_obstruction.md",
+      "git_blob_sha1": "cfe443e9e964df41b1672156dcfdd486286c3764",
+      "bytes": 13333
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_fixed_threshold_variation_debt.md",
+      "git_blob_sha1": "9c07d197c99b88d5134e30452b00a9d706be98d2",
+      "bytes": 8376
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_flat_plateau_linear_contrast.md",
+      "git_blob_sha1": "f7960b656a81386e324a4a707bef027b60a2f259",
+      "bytes": 15310
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_growing_average_flux_upper_test.md",
+      "git_blob_sha1": "3466fd6ec7bfd6b8edc0c3101dd79c8c32038a23",
+      "bytes": 12673
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_growing_proxy_weighted_current_defect.md",
+      "git_blob_sha1": "226e2a07f203401abaa247d631eef43a839a018e",
+      "bytes": 8397
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_growing_receiver_complete_crossing_debt.md",
+      "git_blob_sha1": "2867182933f15fa13f006ba6c7fcb4619baad6a6",
+      "bytes": 10371
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_high_contrast_power_families.md",
+      "git_blob_sha1": "3e4b4d19de60e1e94bb7470525b22fc3b2997386",
+      "bytes": 12598
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_localized_finite_core_receiver_bridge.md",
+      "git_blob_sha1": "167e7076eb9b05147b2ee713e3628cba74e33df1",
+      "bytes": 12591
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_log_overshoot_geometric_coupling.md",
+      "git_blob_sha1": "4b93ff0dbfb766990d28cbdd9ac4a773b9bf067c",
+      "bytes": 13497
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_long_log_sign_block_obstruction.md",
+      "git_blob_sha1": "b9ece5b1289a4c6cbae4a08bc30f7f91f7cb55e7",
+      "bytes": 10635
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_matched_color_reset_hazard.md",
+      "git_blob_sha1": "8291bda505087ab187b27f5a13252153690d857b",
+      "bytes": 16823
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_moving_ellipsoidal_radial_holder.md",
+      "git_blob_sha1": "323a588680ca239c0524b5abd8a8ef65c38f3723",
+      "bytes": 8936
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_moving_packet_scale_collapse.md",
+      "git_blob_sha1": "cf69199395ffc7d0daf3e386fec31f8149ac1a2d",
+      "bytes": 11814
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_moving_peak_lifetime.md",
+      "git_blob_sha1": "e9780e30022fa1446a20156b1099326737148b07",
+      "bytes": 8635
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_moving_radial_holder.md",
+      "git_blob_sha1": "f099d511911829a1072fa1512299566237b79ceb",
+      "bytes": 14553
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_nonzero_velocity_probe.json",
+      "git_blob_sha1": "19a7d0770a3301b18c40b1319831a4e8ea7abddb",
+      "bytes": 179334
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_nonzero_velocity_probe.py",
+      "git_blob_sha1": "9e7d017a9d432950f369101ae03e27b532372cf2",
+      "bytes": 2813
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_nonzero_velocity_sharp_contrast.md",
+      "git_blob_sha1": "63ac086a834e9ef6bb96c4631e2b3508a1860c76",
+      "bytes": 13582
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_precise_bv_spatial_tag_exclusion.md",
+      "git_blob_sha1": "0ea5423cc7dd6dcf241397952f0f2a08c48f20bd",
+      "bytes": 10461
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_quadratic_shear_envelope_probe.md",
+      "git_blob_sha1": "89e221ac6b17802de1bcc59cd37ce342ae888d89",
+      "bytes": 9605
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_radial_local_log_holder.md",
+      "git_blob_sha1": "f40568db33195676c61e297348fd35fa28914fad",
+      "bytes": 17937
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_radial_log_oscillation_decay.md",
+      "git_blob_sha1": "448a269d0aace82a09f6cbe42baa3e112890bd2c",
+      "bytes": 14791
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_radial_scope_inherited_planar.md",
+      "git_blob_sha1": "86f4ff745d8762a0f9c9c59b8658688d91ccc2d7",
+      "bytes": 5478
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_relative_speed_color_reset.md",
+      "git_blob_sha1": "819819f8eab5ae5a6745684885525df3e6b50102",
+      "bytes": 12664
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_rotating_coordinate_energy_holder.md",
+      "git_blob_sha1": "2485ea3c4a02a29c7cf4838a439d54d6dfd846a8",
+      "bytes": 14509
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_sheared_mode_damping.md",
+      "git_blob_sha1": "9acbb12ed173a4b7f214f613853c7e4650f82dbb",
+      "bytes": 7722
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_solution_value_enthalpy_holder.md",
+      "git_blob_sha1": "59b08f6b8f343dee325018e5b18e986a14852572",
+      "bytes": 12763
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_tangential_frame_divergence_holder.md",
+      "git_blob_sha1": "7a5ec334782f6d2cd3e7e97707e82f19a442bd01",
+      "bytes": 10296
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_time_dependent_radial_holder.md",
+      "git_blob_sha1": "c9c490f026c872299bbd7c176807edaf0bf9165b",
+      "bytes": 14371
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_velocity_to_spatial_holder.md",
+      "git_blob_sha1": "4369b44379c4f9cd1d0c30fc3977f2fce97babfa",
+      "bytes": 16657
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_weak_average_time_derivative_test.md",
+      "git_blob_sha1": "0f2c79bdc9c7b69d0d3a92c39ac95963a585e73e",
+      "bytes": 12772
+    },
+    {
+      "path": "research/2026-11-03-evening/counter_zero_source_color_noise_calibration.md",
+      "git_blob_sha1": "15e6f81b6b0b5dbfa8aa97955250926c12120c98",
+      "bytes": 6876
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_absolute_work_lacunary_obstruction.md",
+      "git_blob_sha1": "baaced7a7a138a1d2413f221644d36e0b1ea0881",
+      "bytes": 10883
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_actual_mark_redistribution_finite_factor.md",
+      "git_blob_sha1": "14319b113e33e0dbd4cd4b70d0e16f0628aa5dec",
+      "bytes": 16895
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_all_order_gaussian_risk_floor.md",
+      "git_blob_sha1": "a5a0c93a0cda6f8ef74d690d27ec9238731cf490",
+      "bytes": 4223
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_backward_original_reference.md",
+      "git_blob_sha1": "1cdbbb6a103b5b81053d7b33a823bc40282dbdff",
+      "bytes": 12120
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_bounded_jump_mesoscopic_krylov.md",
+      "git_blob_sha1": "cfb7f7f2e9a1251c8dfc5b17c09856e1f5ee73b1",
+      "bytes": 12019
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_clock_adapted_observation.md",
+      "git_blob_sha1": "2d80ff00fec61881b2bc682b79b254230634322e",
+      "bytes": 4875
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_entropy_good_copy_band.md",
+      "git_blob_sha1": "3b749061e04f10bbe2da85b25eed8c02d84b170d",
+      "bytes": 6525
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_finite_action_path_obstruction.md",
+      "git_blob_sha1": "7902650e39439b60da6f62dd54b63038620f1a93",
+      "bytes": 5929
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_finite_core_spatial_receiver.md",
+      "git_blob_sha1": "967ab9e99eb440cf6f2b1a33f8ce4fd5f4f8c733",
+      "bytes": 5551
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_first_successful_annular_window.md",
+      "git_blob_sha1": "2c954a0492fb217ccb5fd96bded7a65f4d811943",
+      "bytes": 7240
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_heavy_tail_future_comparison.md",
+      "git_blob_sha1": "487fdc228ffbef0b26cd984e8566cd56edddebbb",
+      "bytes": 9781
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_heavy_tail_receiving_heat.md",
+      "git_blob_sha1": "bb9d24e1bc456dd569cba7cf7973e45d6e129f7e",
+      "bytes": 10622
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_localized_finite_core_receiver.md",
+      "git_blob_sha1": "a7e39be1dee2983c8b18670213c40d57202e0033",
+      "bytes": 6134
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_no_likelihood_observed_risk_floor.md",
+      "git_blob_sha1": "0ddf41439a197929a7eff360cda1726b34abe3ab",
+      "bytes": 4133
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_optimized_positive_drift_obstruction.md",
+      "git_blob_sha1": "f7b5e8d7be188b94bd6a938e68b267f34ac87b5e",
+      "bytes": 5847
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_randomized_window_spatial_trace.md",
+      "git_blob_sha1": "c31c82f50f4a285bbb099f73a1284b94a0c86372",
+      "bytes": 8939
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_real_line_projected_occupation.md",
+      "git_blob_sha1": "6f1cf3bb35acf7cdc4b44db7360d76c249148915",
+      "bytes": 7534
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_resonant_tail_variation.md",
+      "git_blob_sha1": "7b503864d748b29c0bf057c915cc11f05b5c8fe9",
+      "bytes": 3674
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_stopping_birth_continuation.md",
+      "git_blob_sha1": "c4b26e74ba2a62b8aaf7c00ac3ff0d334659924f",
+      "bytes": 6681
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_suppression_endpoint_occupation.md",
+      "git_blob_sha1": "8c3670feaef19edffc8829fecb01101fffbee03a",
+      "bytes": 3639
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_visible_capacity_bridge.md",
+      "git_blob_sha1": "30a76e41b0b9c69c8f331583335f50cd2b9c57c0",
+      "bytes": 5975
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_audit_weighted_occupation_optimality.md",
+      "git_blob_sha1": "add9ebb910dde0a73942409f76fd0c3ca12dd630",
+      "bytes": 3630
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_balanced_curvature_mass_obstruction.md",
+      "git_blob_sha1": "be3a5002412bc9ceb231d2441d82012758e3c60c",
+      "bytes": 8242
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_chronological_gaussian_outgoing_trace.md",
+      "git_blob_sha1": "0e11029ab85935b3b8cc5f8e5ab319a01b6ae4ba",
+      "bytes": 13666
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_chronological_terminal_entropy_excision.md",
+      "git_blob_sha1": "b5aaf6ee0ede260003cdbc462d053ac17ff187f6",
+      "bytes": 15046
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_common_feedback_action_budget_calibration.md",
+      "git_blob_sha1": "e85ea67738e8a1b4ae55550677c0cb249216bdde",
+      "bytes": 16928
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_common_profile_jensen_markov_transfer.md",
+      "git_blob_sha1": "553d843f0da9aafcdd8c0a2389284d19cfec899f",
+      "bytes": 10969
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_controlled_curvature_uncapped_spatial_trace.md",
+      "git_blob_sha1": "1efa64a567829cba3b575c59c958dcdd58a5fbd6",
+      "bytes": 8836
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_copy_posterior_terminal_test_bridge.md",
+      "git_blob_sha1": "88679e363b14bef4727aff52625aac92f1186ae0",
+      "bytes": 10824
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_core_envelope_and_terminal_scale_test.md",
+      "git_blob_sha1": "096e1227999a1fa86d073ea0c1f56f464cb31d3b",
+      "bytes": 8321
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_cross_entropy_pair_potential_ledger.md",
+      "git_blob_sha1": "6cdc1da696c7e1255299dbc16a53c3d732803227",
+      "bytes": 10185
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_entropy_heat_aware_signed_envelope.md",
+      "git_blob_sha1": "78fd64604e45ec71d1892d54df85e05e0c450f39",
+      "bytes": 9178
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_entropy_moving_cutoff_residual.md",
+      "git_blob_sha1": "badd6e46f0e7380cf14d952d7efcbc87311aee0f",
+      "bytes": 13531
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_entropy_reference_covariation.md",
+      "git_blob_sha1": "3c65c685dbe01af88bb7e1f2a88f34154569e7af",
+      "bytes": 7283
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_entropy_reference_probe_n32.json",
+      "git_blob_sha1": "ebf83562617298650f49e20fd6304cbd64f56bda",
+      "bytes": 49594
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_entropy_reference_probe_results.md",
+      "git_blob_sha1": "e9265dcc18a5f8ad2072f0fd0a44c3f900cc5e1d",
+      "bytes": 5964
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_entropy_reference_probe.py",
+      "git_blob_sha1": "7baeb3956392eedd699eeb546a38098b49dd0e86",
+      "bytes": 10174
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_finite_annulus_common_feedback_bridge.md",
+      "git_blob_sha1": "1117cb9c7606cb67a7e2d1c282634a66c776588b",
+      "bytes": 18622
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_finite_core_sign_control_source_gate.md",
+      "git_blob_sha1": "2a9c626655b5929c81a4107d760de85779d94f20",
+      "bytes": 11813
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_fixed_buffer_entropy_compactness.md",
+      "git_blob_sha1": "d00f06f46bc77dae85b522c740aabb43f8b7561b",
+      "bytes": 17957
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_full_tail_spatial_terminal_test.md",
+      "git_blob_sha1": "9bc387cfcbcfb491f385b17f5e9fb3ca1138378e",
+      "bytes": 6947
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_growing_receiver_ball_spatial_trace.md",
+      "git_blob_sha1": "5c21d342bd6ff47b3630299a2bcce739583eb961",
+      "bytes": 9850
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_huber_internal_energy_and_subcritical_residual.md",
+      "git_blob_sha1": "6f02ad745a80af6b61b2c5ac34e8424f0873ec66",
+      "bytes": 11425
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_label_entropy_relative_jump_geometry.md",
+      "git_blob_sha1": "6dabd2c15a7658d4655ea23a3d71ff0f85bf1424",
+      "bytes": 11677
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_lattice_posterior_trace_obstruction.md",
+      "git_blob_sha1": "c6c3eb1e23428a3e9906957b20d746cca8a40ff1",
+      "bytes": 6207
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_local_receiving_velocity_posterior_trace.md",
+      "git_blob_sha1": "6ee2e0170d00320ef99a06aff6275c1652e5b674",
+      "bytes": 7078
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_mark_age_signed_decomposition.md",
+      "git_blob_sha1": "c534307752188689af68655814934db98d7027b6",
+      "bytes": 12411
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_microscopic_annular_intervention_ledger.md",
+      "git_blob_sha1": "2203faaeef08cc62984797dfc6ff19833465836d",
+      "bytes": 10348
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_normalized_spatial_entropy_static_calibration.md",
+      "git_blob_sha1": "5d7929cb5b36d130c15e0f90dc15641b9e515209",
+      "bytes": 10799
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_one_jump_common_feedback_spatial_overlap.md",
+      "git_blob_sha1": "666f7db8ca258d4d48e317c5272a918585fd1b8a",
+      "bytes": 12070
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_outgoing_observation_communication_interpolation.md",
+      "git_blob_sha1": "b36fdf7ac51bc6d10f082b8a3b68926d1d68f938",
+      "bytes": 5337
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_plateau_stopped_signed_criterion.md",
+      "git_blob_sha1": "3b63886f1a8a8c7c66ea6faf4d9c2e27228b55bb",
+      "bytes": 13718
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_positive_entropy_semigroup_variation.md",
+      "git_blob_sha1": "5d3b6ff2d124a12d828d7a7adf6d972254e104aa",
+      "bytes": 11560
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_posterior_log_loss_terminal_bridge.md",
+      "git_blob_sha1": "d378a347f10ea03729184faabd2d9c956a8f7633",
+      "bytes": 8460
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_small_only_common_feedback_criterion.md",
+      "git_blob_sha1": "c274ec695a3ad2cf10e5ba8ce1dc1e40117c3f38",
+      "bytes": 15124
+    },
+    {
+      "path": "research/2026-11-03-evening/defect_tagwise_finite_core_stopping_overlap.md",
+      "git_blob_sha1": "ac64e198416dad58199eb8a0957fe9c14f280ffb",
+      "bytes": 15196
+    },
+    {
+      "path": "research/2026-11-03-evening/initial_checkpoint.md",
+      "git_blob_sha1": "9f3628f994f7ac8563ef3efc5bd7f26ad4777fa1",
+      "bytes": 30241
+    },
+    {
+      "path": "research/2026-11-03-evening/initial_README.md",
+      "git_blob_sha1": "34605b8e47cef68cafa5dfbdbf03cae3a4995c6c",
+      "bytes": 5056
+    },
+    {
+      "path": "research/2026-11-03-evening/publication_log.md",
+      "git_blob_sha1": "d723b4ed12baed833572dbbee7e0fa69c9032dc6",
+      "bytes": 8843
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_bv_trace_and_spatial_variation.md",
+      "git_blob_sha1": "a26ce53e9b9d003ca19e449193630334886b7cb4",
+      "bytes": 5851
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_common_feedback_action_calibration.md",
+      "git_blob_sha1": "96a53ea281c06fe227debc6f6dd4ffe436049873",
+      "bytes": 6159
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_copy_posterior_terminal_bridge.md",
+      "git_blob_sha1": "55988c0f7600c40bdeaec51036672eaa9363d9ff",
+      "bytes": 5046
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_core_envelope_scale_test.md",
+      "git_blob_sha1": "e63dfbd9260a25f48f677ca1407e1abd6c25ab80",
+      "bytes": 2840
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_cross_entropy_and_posterior_log_loss.md",
+      "git_blob_sha1": "418956b3f814e36d30cda905cdeb4df4cbc77e2a",
+      "bytes": 4810
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_entropy_moving_cutoff.md",
+      "git_blob_sha1": "6419dd30a35fad0fb7bfccd21f158a8d2abe62d6",
+      "bytes": 5474
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_extremal_baseline_negative_curvature.md",
+      "git_blob_sha1": "a553169514fd516d5d6e459bef1ee89163a3678b",
+      "bytes": 4794
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_finite_action_replacement_and_path_obstruction.md",
+      "git_blob_sha1": "469ae3e107ad48b01f11324d18fb3603237c9a7e",
+      "bytes": 6571
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_finite_annulus_common_feedback.md",
+      "git_blob_sha1": "9b5c6a26e8da288e704ff81cb5e6386dbb071c86",
+      "bytes": 5373
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_fixed_contrast_slow_envelope.md",
+      "git_blob_sha1": "aa71c325d19158d9038621934c74512d037936a4",
+      "bytes": 4034
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_fixed_profile_hunt_selection.md",
+      "git_blob_sha1": "58f9de8bf760c98a71f27cb92355514c9c5bdf1d",
+      "bytes": 6101
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_focal_terminal_spatial_singularity.md",
+      "git_blob_sha1": "59d5f88e120eba33e03904c8e2f66cd0d00fb460",
+      "bytes": 4211
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_full_tail_spatial_terminal.md",
+      "git_blob_sha1": "92e67295af4defd14ce05dcf45331115abc575c9",
+      "bytes": 3043
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_growing_proxy_current_defect.md",
+      "git_blob_sha1": "9ba22eb08a2ac00e5376fde480d3e9d08ae38a57",
+      "bytes": 4492
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_heat_aware_entropy_envelope.md",
+      "git_blob_sha1": "37f5a1c249531f6723016071f577ae6a30f7bd13",
+      "bytes": 2943
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_high_contrast_power_families.md",
+      "git_blob_sha1": "97ceb5d4f8f1d47f680fb3644aba2a009d49532a",
+      "bytes": 3803
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_label_entropy_relative_geometry.md",
+      "git_blob_sha1": "a450ffdb1890198beb8e90ea0d6d581f65610aca",
+      "bytes": 3994
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_local_velocity_trace_and_lattice.md",
+      "git_blob_sha1": "870b8ebc6f1a0a2d2401b7e0c4f306787598d54f",
+      "bytes": 3683
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_long_log_sign_block.md",
+      "git_blob_sha1": "0ce062f8c324e60b2edf095077446e2157b749d0",
+      "bytes": 3003
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_mark_age_decomposition.md",
+      "git_blob_sha1": "5b6efa64065e477c1ae60876864f428b0dd924db",
+      "bytes": 3727
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_matched_color_reset.md",
+      "git_blob_sha1": "0868b674db69e52f62bae205a9fcbd621862b7a4",
+      "bytes": 6253
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_microscopic_annular_intervention.md",
+      "git_blob_sha1": "7442ade54919fe727313a97fb865e01043bd1295",
+      "bytes": 3315
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_moving_ellipsoidal_radial.md",
+      "git_blob_sha1": "9ed8980660312d18b36603ad27c283d888aab7f7",
+      "bytes": 2971
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_moving_packet_scale_collapse.md",
+      "git_blob_sha1": "c0a3087e7d639f12a73474a2e951886d0a6ad350",
+      "bytes": 3946
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_moving_peak_lifetime.md",
+      "git_blob_sha1": "c30cd69930ad72c024b7f0878ba6ff12cdf74bbc",
+      "bytes": 2715
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_normalized_spatial_entropy_calibration.md",
+      "git_blob_sha1": "4a78b7cf351a2533e07aa0e0f52b3504b0fb9203",
+      "bytes": 3663
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_plateau_stopped_signed_criterion.md",
+      "git_blob_sha1": "9e03db6121f04402a2ff53c603e1f0e64e773433",
+      "bytes": 4045
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_positive_entropy_variation.md",
+      "git_blob_sha1": "484c70b28797d42535b4ca6569b8a711a4ee59ca",
+      "bytes": 3845
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_precise_spatial_tag_exclusion.md",
+      "git_blob_sha1": "a1ae352c770f11e10823107c9a9bb33df99d8889",
+      "bytes": 6459
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_quadratic_shear_envelope.md",
+      "git_blob_sha1": "df320dac1d7bbc0f6d2d875f29c390045a2eba11",
+      "bytes": 2756
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_radial_log_oscillation.md",
+      "git_blob_sha1": "57940edd03c2154f86a08e7170d854442200f810",
+      "bytes": 6474
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_reflection_and_velocity_interpolation.md",
+      "git_blob_sha1": "8d3a208f07f08073c8e95e14aa990a0c092e12e0",
+      "bytes": 6837
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_relative_speed_color_reset.md",
+      "git_blob_sha1": "833a1952e9999fcbf8bc95064465d7ac0cfd1540",
+      "bytes": 4471
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_rotating_coordinate_energy.md",
+      "git_blob_sha1": "16f94a503ccd47b4c5cb7906929869fac1a656f9",
+      "bytes": 4934
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_sheared_mode_damping.md",
+      "git_blob_sha1": "ca31b40637e309933c375ded908767a699859b18",
+      "bytes": 2919
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_small_only_common_feedback.md",
+      "git_blob_sha1": "7f21edc3a846b1b11a4a3427b11f7de0691fcae9",
+      "bytes": 6147
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_solution_value_enthalpy.md",
+      "git_blob_sha1": "f880cd5ed70b95d2ed7f80ca4c6d6d9d1c3ec3e1",
+      "bytes": 4781
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_tangential_frame_divergence.md",
+      "git_blob_sha1": "d6c7548bfb950fdb1fc07212fd24eecd33d3c37b",
+      "bytes": 4818
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_time_dependent_and_moving_radial.md",
+      "git_blob_sha1": "5d9857a50e2e30cae07e6a8b7a18c691ec994c1b",
+      "bytes": 6910
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_weak_average_time_test.md",
+      "git_blob_sha1": "c65329388cfdf203185336586aa0fb4d1f59a955",
+      "bytes": 3197
+    },
+    {
+      "path": "research/2026-11-03-evening/root_audit_zero_source_noise_and_point_anchors.md",
+      "git_blob_sha1": "66991721b4528aef5b65d28b7eb5698600a381df",
+      "bytes": 4366
+    },
+    {
+      "path": "research/2026-11-03-evening/root_backward_original_law_reference.md",
+      "git_blob_sha1": "cd1e99a4e8b648b3cf5dd735635c72c5d169aec9",
+      "bytes": 14210
+    },
+    {
+      "path": "research/2026-11-03-evening/root_balanced_velocity_symmetry_holder.md",
+      "git_blob_sha1": "39db3185418fc75846af293c9901400f910e18fa",
+      "bytes": 6354
+    },
+    {
+      "path": "research/2026-11-03-evening/root_barycentric_mark_approximation.md",
+      "git_blob_sha1": "e144b94527fa310f1678fcc5f351b47e1fc720f8",
+      "bytes": 16145
+    },
+    {
+      "path": "research/2026-11-03-evening/root_causal_paired_curvature_reference.md",
+      "git_blob_sha1": "d2ab65f0e4fd79cb4ad9adb73202c59755bde00e",
+      "bytes": 10520
+    },
+    {
+      "path": "research/2026-11-03-evening/root_clock_adapted_terminal_observation.md",
+      "git_blob_sha1": "e015d0b5876bfdd1cb90176017a62e6128e5a1b9",
+      "bytes": 7963
+    },
+    {
+      "path": "research/2026-11-03-evening/root_comparable_extrema_degree_floor.md",
+      "git_blob_sha1": "d89e3acd3a292aa84b40ddaf5a5b857d6bfa5d69",
+      "bytes": 4519
+    },
+    {
+      "path": "research/2026-11-03-evening/root_entropy_optimized_reference.md",
+      "git_blob_sha1": "2aca13c10941f1e6cf8307cf2a5501e6a8676037",
+      "bytes": 8867
+    },
+    {
+      "path": "research/2026-11-03-evening/root_heavy_tail_conditional_density_comparison.md",
+      "git_blob_sha1": "f48f8b8558ed459614e476a29af5af268e0f3ce5",
+      "bytes": 12176
+    },
+    {
+      "path": "research/2026-11-03-evening/root_moving_velocity_frame_symmetry_holder.md",
+      "git_blob_sha1": "003878280e24e2906daec285b87e7bddc23ebd0d",
+      "bytes": 10773
+    },
+    {
+      "path": "research/2026-11-03-evening/root_no_likelihood_observed_risk_floor.md",
+      "git_blob_sha1": "50b680b3380d645af154b5e7ff7656c2e63df26c",
+      "bytes": 7503
+    },
+    {
+      "path": "research/2026-11-03-evening/root_one_jump_spatial_domination.md",
+      "git_blob_sha1": "1ae2662f9af83a633d39a78b2e6177c4411e6ba3",
+      "bytes": 9532
+    },
+    {
+      "path": "research/2026-11-03-evening/root_one_sided_weak_scaling_parabolic_holder.md",
+      "git_blob_sha1": "f5ea4f2955ae9186970bf4deb3f6071b56526c0d",
+      "bytes": 13989
+    },
+    {
+      "path": "research/2026-11-03-evening/root_paired_reference_control_probe.py",
+      "git_blob_sha1": "4abb9c5d323843fffb85039a8f00290b8d440766",
+      "bytes": 8966
+    },
+    {
+      "path": "research/2026-11-03-evening/root_paired_reference_control_results.md",
+      "git_blob_sha1": "47b5e8e90f261dd449a4b80539c0e4a750f5d038",
+      "bytes": 6707
+    },
+    {
+      "path": "research/2026-11-03-evening/root_pcr_c16_n128_v65_sep00625.json",
+      "git_blob_sha1": "d408f05bdfef01697f1ed4f76a4e3265d9cf678a",
+      "bytes": 21565
+    },
+    {
+      "path": "research/2026-11-03-evening/root_pcr_c16_n32_v33_sep025.json",
+      "git_blob_sha1": "2e98cc5210ef1f2f4d9a74aebda4a81036cd9c62",
+      "bytes": 16316
+    },
+    {
+      "path": "research/2026-11-03-evening/root_pcr_c16_n64_v65_sep00625.json",
+      "git_blob_sha1": "33a69366d07a1e97558ed56bf92b1cf95f4fc256",
+      "bytes": 19977
+    },
+    {
+      "path": "research/2026-11-03-evening/root_pcr_c16_n64_v65_sep0125.json",
+      "git_blob_sha1": "511f5ea06bb0aa1497848221896f3ac8ce91d765",
+      "bytes": 19991
+    },
+    {
+      "path": "research/2026-11-03-evening/root_pcr_c16_n64_v65_sep025.json",
+      "git_blob_sha1": "f4f8b05aa8395b39c85dac53a566c6306a8da9a2",
+      "bytes": 19833
+    },
+    {
+      "path": "research/2026-11-03-evening/root_pcr_c16_n64_v65_sep05.json",
+      "git_blob_sha1": "b46420066895b9f949e33d97dead9008d8b5efec",
+      "bytes": 19901
+    },
+    {
+      "path": "research/2026-11-03-evening/root_pcr_probe_small.json",
+      "git_blob_sha1": "95b837622cb09072726fb7cc047cd805006b9ee2",
+      "bytes": 8018
+    },
+    {
+      "path": "research/2026-11-03-evening/root_polynomial_terminal_risk_transfer.md",
+      "git_blob_sha1": "a7ddfe3c11b2b6219752a3977c873904e1a04984",
+      "bytes": 13849
+    },
+    {
+      "path": "research/2026-11-03-evening/root_quadratic_shear_profile_holder.md",
+      "git_blob_sha1": "b8bea80a8992d579cbac90f4d365eb550851eb49",
+      "bytes": 11888
+    },
+    {
+      "path": "research/2026-11-03-evening/root_recovered_scope_reconciliation.md",
+      "git_blob_sha1": "4f959a921fed923de738aa06ea1e17f61404dd7c",
+      "bytes": 5394
+    },
+    {
+      "path": "research/2026-11-03-evening/root_reflection_center_graph_holder.md",
+      "git_blob_sha1": "b8c41cd05eab40f9d0088b3f62fd8ec48707d37d",
+      "bytes": 11327
+    },
+    {
+      "path": "research/2026-11-03-evening/root_simplex_symmetry_one_sided_divergence.md",
+      "git_blob_sha1": "6aab0c54918d2ab31deb1f6f6df744314ce6fde2",
+      "bytes": 14281
+    },
+    {
+      "path": "research/2026-11-03-evening/root_static_continuous_kernel_copy_obstruction.md",
+      "git_blob_sha1": "c19c51e067f7838deebd7a47255e8ce00cc6f75e",
+      "bytes": 3313
+    },
+    {
+      "path": "research/2026-11-03-evening/root_stopping_clock_posterior_transfer.md",
+      "git_blob_sha1": "b6f067e40b3dd2e81150c0072da9d5a4898917eb",
+      "bytes": 6757
+    },
+    {
+      "path": "research/2026-11-03-evening/root_time_dependent_one_sided_base.md",
+      "git_blob_sha1": "26f13fefb22cee6a9b62e8dc942ba805bcd6de1a",
+      "bytes": 5406
+    },
+    {
+      "path": "research/2026-11-03-evening/root_uniform_periodic_shape_degree_floor.md",
+      "git_blob_sha1": "d95f58a5f56bb4957548c0ca8de47575e15177dc",
+      "bytes": 8998
+    },
+    {
+      "path": "research/2026-11-03-evening/run_state.json",
+      "git_blob_sha1": "efad18dff9069434cdba331a3dfd36239cf3c711",
+      "bytes": 1452
+    },
+    {
+      "path": "research/2026-11-03-evening/SOURCE_INDEX.md",
+      "git_blob_sha1": "2a001cd28883b434b21a7f361a9a1d9f70f1b1e7",
+      "bytes": 66228
+    },
+    {
+      "path": "research/2026-11-03-window/alternative_stopped_mixture_posterior_floor.md",
+      "git_blob_sha1": "744453e33900aa51ff0a9c1fe37d89575aa495df",
+      "bytes": 6283
+    },
+    {
+      "path": "research/2026-11-03-window/pairing_colored_cdf_information_gauge_and_multiplier.md",
+      "git_blob_sha1": "41e433c88a08cf0c184bf3f521703b0fc880d488",
+      "bytes": 15077
+    },
+    {
+      "path": "research/2026-11-03-window/pairing_information_calibration_current_and_compact_scope.md",
+      "git_blob_sha1": "332df23aa044844b605e5bd3d0b8b9e1ff1ba6ea",
+      "bytes": 5180
+    },
+    {
+      "path": "research/2026-11-03-window/pairing_linear_width_critical_information_bands.md",
+      "git_blob_sha1": "29af871b558691ec45387ccd7e4bcad5c6adc7ae",
+      "bytes": 7056
+    },
+    {
+      "path": "SUMMARY.md",
+      "git_blob_sha1": "53c6b569bdcaa3078752fb7c582c176cfbb861fc",
+      "bytes": 850203
+    }
+  ]
+}

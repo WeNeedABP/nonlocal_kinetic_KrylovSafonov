@@ -1,0 +1,9 @@
+{
+  "file": "restored_workspace.tar.xz",
+  "entries": 169,
+  "uncompressed_file_bytes": 7636454,
+  "compressed_bytes": 905176,
+  "sha256": "8e76720b4b35e334aee0f8c6d84a9dc51a76003918fee0c387cf7c49d249cdc3",
+  "git_blob_sha1": "d1b0d050229b3c07d865d1bb5e579ccae9794c9a",
+  "archive_roundtrip_verified": true
+}
