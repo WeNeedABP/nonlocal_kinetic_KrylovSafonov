@@ -1,22 +1,47 @@
-# nonlocal_kinetic_KrylovSafonov
+# Nonlocal kinetic Krylov–Safonov research
 
-**The unrestricted Hölder problem remains unresolved.** The complete authoritative target is [launch_message.txt](launch_message.txt), retained verbatim in [checkpoint.md](checkpoint.md): uniform Euclidean interior Hölder estimates for bounded classical kinetic solutions with arbitrary measurable, increment-even stable-comparable kernels. Increment evenness is not source–receiver symmetry. A refutation must defeat every positive exponent for one fixed parameter tuple.
+**Goal:** prove or refute uniform interior Hölder continuity for the kinetic Kolmogorov equation with arbitrary measurable, increment-even, stable-comparable diffusion in nondivergence form.
 
-Branch **main**. **Active window: 4 November 2026, 07:46:33–15:46:33 UTC**, including orientation and fixed across resumptions. The [research procedure](mathematical_research_goal.md) governs. The explicit eight-hour authorization supersedes legacy four-hour wording. Publication receipts are in the [log](research/2026-11-04-window/publication_log.md).
+**Current mathematical status: UNRESOLVED.** The repository contains substantial results for restricted classes, audited auxiliary arguments, conditional reductions, and obstructions to particular methods. It contains no recorded complete proof of the unrestricted target and no fixed-parameter counterexample defeating every positive exponent.
 
-## Read next
+This navigation was organized on **5 November 2026** from main `3a339cb0` and the later backup tip `63db8e10`. The latter includes 76 additional files and the closed 4 November handoff. Old research-window deadlines are historical metadata.
 
-[Current source index](research/2026-11-04-window/SOURCE_INDEX.md) → precise proof and audit → [checkpoint](checkpoint.md). [SUMMARY.md](SUMMARY.md) is the compact index. The prior overview and full index remain in [initial_README.md](research/2026-11-04-window/initial_README.md) and [initial_SUMMARY.md](research/2026-11-04-window/initial_SUMMARY.md); inherited proofs remain intact.
+## Start here
 
-## Strongest supported results
+| Question | Read |
+|---|---|
+| What is the exact problem, including its quantifiers? | [Target and scope](docs/research/TARGET.md), with the verbatim [original statement](launch_message.txt) |
+| Where should a research AI resume? | [SUMMARY.md](SUMMARY.md) → [checkpoint.md](checkpoint.md) → [current state](docs/research/CURRENT_STATE.md) |
+| What has already been established, under which assumptions? | [Results by scope](docs/research/RESULTS.md) |
+| What approaches have been tried, and why did they stop? | [Approach ledger](docs/research/APPROACHES.md) |
+| What exact steps remain? | [Open obligations and acceptance criteria](docs/research/OPEN_PROBLEMS.md) |
+| Where is a particular proof, audit, experiment, or old checkpoint? | [Complete catalog](docs/research/catalog/README.md) and [chronological map](docs/research/TIMELINE.md) |
+| How should new work be recorded? | [AI instructions](AGENTS.md), [organization and maintenance](docs/research/ORGANIZATION.md), [research procedure](mathematical_research_goal.md) |
+| What was preserved, and what historical gaps exist? | [Provenance and preservation](docs/research/PROVENANCE.md) |
 
-- **Exact kinetic envelope laws.** [JSE](research/2026-11-04-window/core_joint_stable_envelope_actual_law.md), using the inherited Galilean convolution, constructs actual stable-comparable laws with exact position derivative equal to velocity. The native source pays full input curvature, output curvature and the nonnegative receiving-envelope gap. [OEG](research/2026-11-04-window/regularization_upper_core_ordered_envelopes.md) constructs ordered high/low envelopes with a constant upper core, and a common position-only decoder directly on their new laws. At fixed horizon its risk tends to zero like an inverse square root of the logarithmic core scale. Full-tail overlap and diffusion onset remain unpaid.
-- **Actual occupation and universal diffusion overlap.** [TJK](research/2026-11-04-window/regularization_three_jump_phase_krylov.md) → [TSCM](research/2026-11-04-window/regularization_three_jump_spatial_compactness.md) → [FDR](research/2026-11-04-window/root_finite_clock_decoder_risk_floor.md) prove phase occupation bounds, total-variation compactness of position occupation, and a positive decoder-risk floor for bounded finite continuous-mark clocks. [LPC](research/2026-11-04-window/regularization_lattice_phase_cells_compactness.md) covers fixed coordinate lattices. [AIC](research/2026-11-04-window/regularization_additive_inner_phase_compactness.md) permits an additive infinite inner core with deterministic full-filtration compensator. [UDR](research/2026-11-04-window/regularization_universal_diffusion_risk_floor.md) makes the limiting risk floor depend only on covariance and initial bounds; the small-jump onset still depends on the fixed clock class.
-- **Native contact restrictions.** NED/NET pay original-source extrema and selected transport budgets. [NWC](research/2026-11-04-window/core_native_well_branching_source_constraint.md) and [VWS](research/2026-11-04-window/challenge_variable_well_source_geometry.md) tie carrier compression to well width/depth and pinning strength, with actual exterior receivers retained. [IWB](research/2026-11-04-window/challenge_transport_invariant_weighted_barrier.md) removes the earlier spatial-power barrier cancellation and controls fixed-strip inward contacts; the earliest-time face remains open.
-- **Signed and observed alternatives.** SCG/NCI/CSL/NBC/YCD retain the exact signed core functional on native failures, including its unresolved coefficient-curvature covariance and initial trace. LCC/RSP/SRF and BOD/BMK retain valid coupling/observation results. VOF/VCC/GCC pay coefficient-information terms with the exact horizontal current still present. The [source index](research/2026-11-04-window/SOURCE_INDEX.md) identifies each proof and audit.
+## Latest research frontier
 
-## Bottleneck and next concrete action
+The late 4 November work constructs synchronized native limits, stronger source barriers, receiving-fiber initialization, and genuine finite contacts for each color. **The central remaining step is source-controlled spatial overlap of the two finite-height lower-contact projections.** Contact existence and endpoint tubes alone do not prove that overlap.
 
-Quantify whether OEG's small decoder risk can coexist with a positive common occupation component of its actual full-tail laws. Any bounded-jump reduction must pay large-jump suppression, the physical horizon, transformed envelope penalties and the class-dependent diffusion onset. In parallel, test the exact IWB source/receiver cancellation at the earliest-time face and whether JSE's receiving-gap work forces common coverage.
+Actual envelope-law overlap and the exact signed finite-core response remain alternative routes. Each has an explicit unpaid interface. Read [CURRENT_STATE.md](docs/research/CURRENT_STATE.md) before choosing a route; [OPEN_PROBLEMS.md](docs/research/OPEN_PROBLEMS.md) gives concrete success and failure criteria.
 
-Parked shortcuts include unpaid old-to-new decoder transfer, weak path convergence used as total-variation convergence, and conditioning on a variable infinite inner path: [VCR](research/2026-11-04-window/regularization_variable_inner_clock_revelation.md) shows that path can reveal a macroscopic outer event time even when its variance tends to zero. HQC and HMC obstruct particular generic density claims without refuting the target. Proper-class, near-local, small-contrast and factorized results retain their extra hypotheses. No complete proof or exact fixed-parameter counterexample is available.
+## Find existing work
+
+From a normal checkout, using Python 3.10 or later and no additional packages:
+
+~~~bash
+python tools/research_index.py search "copy heat"
+python tools/research_index.py search "contact" --collection 2026-11-04-window
+python tools/research_index.py search "near_local" --role audit-or-reconstruction
+python tools/research_index.py verify
+~~~
+
+The catalog inventories **5,229 existing source files**. Search uses matching-version inherited summaries by default; historical versions remain available explicitly. File names and catalog roles are retrieval hints, never proof verdicts.
+
+## Preservation
+
+All existing research paths, computations, data, manuscripts, and archives are retained. Only the three root navigation documents were replaced; their original exact Git blobs are preserved under [archive/2026-11-04-main](docs/research/archive/2026-11-04-main/README.md), with original-location links recorded in [PROVENANCE.md](docs/research/PROVENANCE.md). Existing branches and history remain intact.
+
+The numerical archive already had a documented gap: 143 of 167 parts are present. This organization preserves the available parts and records that limitation; see [the original archive status](numeric_archive_upload_status_20261027a.md).
+
+“Checked” and “NO_GAP_FOUND” refer to the written review documented in a source and its version-matched audit. They do not mean formal verification. This organization provides a complete inventory and a selective, source-linked research synthesis.

@@ -1,0 +1,69 @@
+# Current research state
+
+**Outcome: OPEN_TARGET.** No complete proof of the unrestricted estimate and no fixed-parameter counterexample defeating every positive exponent is recorded. This synthesis was prepared on 5 November 2026 from the final preserved 4 November sources at commit `63db8e10ba659bfc621ec38b95b4eaa33ad7ee22`. The historical research window is closed.
+
+The source chain is [final overview](../../research/2026-11-04-window/regularization_backup_overview.md) → [final checkpoint](../../research/2026-11-04-window/regularization_backup_checkpoint.md) → [late challenge handoff](../../research/2026-11-04-window/challenge_handoff_1541.md). The previous root overview stopped at milestone four and omitted this later work. See [PROVENANCE](PROVENANCE.md) for its exact preserved version.
+
+## The most concrete current gap
+
+The late native-contact route has reduced the problem to **source-controlled spatial overlap of finite-height lower-contact projections**. It has already supplied the following ingredients:
+
+| Window-scoped result | What is available | Exact limitation |
+|---|---|---|
+| 4 Nov **FLR** | One common subsequence gives synchronized extended lower-semicontinuous native limits, separated finite sublevels, and almost-everywhere finite receiving fibers at genuine lower contacts. | Finite-height spatial propagation is open. |
+| 4 Nov **LPB** | An integrable logarithmic barrier improves the native inequality to a bounded decaying additive source, retaining original rows and receiving values. | The improved source alone does not give propagation. |
+| 4 Nov **CFE** | A genuine contact gives local L1 control of the same actual prelimit receiving fiber, initialization of bounded velocity centers, and selected endpoint tubes. | Endpoint tubes do not establish coverage; selection may be discontinuous and limiting steering may lose finite height. |
+| 4 Nov **FCE** | Each color has a genuine finite lower contact in every buffered future time interval. | Their times and spatial projections need not coincide. |
+| 4 Nov **RTD/RTP** | Certain positive receiving-transport gaps are paid at lower contacts or along actual selected occupations. | No general implication from failed coverage or Gibbs expansion to these gaps has been proved. |
+
+Canonical proof and exact audit pairs, with blob identities and section locators, are in [claims.json](claims.json). Direct reading: [FLR](../../research/2026-11-04-window/challenge_native_finite_locus_reduction.md), [LPB](../../research/2026-11-04-window/core_log_power_positive_native_barrier.md), [CFE](../../research/2026-11-04-window/regularization_contact_fibre_envelope_initialization.md), [FCE](../../research/2026-11-04-window/regularization_finite_contact_existence.md), [RTD](../../research/2026-11-04-window/challenge_receiver_transport_damping.md), [RTP](../../research/2026-11-04-window/challenge_receiver_transport_path_budget.md).
+
+Why overlap would matter: at a genuine finite lower contact, almost every receiving velocity has finite height. If both colors had such contacts over one common spacetime point, their finite receiving fibers would intersect, contradicting the finite-sublevel separation. **Existence of contacts separately is weaker than a common spacetime projection.** This is the live missing step, not a completed contradiction. [FLR §§FLR2–5](../../research/2026-11-04-window/challenge_native_finite_locus_reduction.md)
+
+### Two quantitative corrections
+
+CFE's initialization bound is
+
+$$
+C\left(K_R+K_R^{2/(d+2)}b^{d/(d+2)}\right).
+$$
+
+For fixed contact constant this is \(O(1+b^{d/(d+2)})\); the simplified power is a large-\(b\) statement. At fixed positive time, sending the steering parameter \(b\) to infinity can send endpoint height to infinity. An accurate spatial endpoint with unbounded height does not close the argument. [CFE audit](../../research/2026-11-04-window/challenge_audit_contact_fibre_initialization.md)
+
+RTP retains **fixed finite-radius positive curvature**, with that radius chosen before the native index limit. It does not justify passing the full positive Borel far tail. [Amended RTP audit](../../research/2026-11-04-window/core_audit_receiver_transport_path_budget.md)
+
+## Alternative route: actual laws and common occupation
+
+**JSE** constructs actual stable-comparable joint envelope laws with exact \(X'=V\), retaining native input curvature, output curvature, and nonnegative receiving-gap work. **OEG** constructs ordered high/low envelopes with a constant upper inner core and a single position decoder directly on their two new laws. The decoder and its risk are established directly on those new laws; this is not a general license to transfer estimates between laws. [JSE](../../research/2026-11-04-window/core_joint_stable_envelope_actual_law.md), [OEG](../../research/2026-11-04-window/regularization_upper_core_ordered_envelopes.md), [root audit](../../research/2026-11-04-window/root_audit_weighted_barrier_and_joint_envelopes.md)
+
+For a fixed horizon, OEG's decoder risk tends to zero in the stated iterated limits. Contradiction still requires common occupation of those same actual full-tail laws at compatible costs. The finite-clock TJK/TSCM/FDR and lattice LPC chains give substantial results in their exact classes. **AIC** permits an additive infinite inner driver with a deterministic compensator relative to the full filtration; it excludes arbitrary variable inner feedback. **UDR** makes the limiting diffusion floor universal in covariance and compact initial data, but its onset remains class-dependent. [Milestone-four index](../../research/2026-11-04-window/SOURCE_INDEX.md), [AIC](../../research/2026-11-04-window/regularization_additive_inner_phase_compactness.md), [UDR](../../research/2026-11-04-window/regularization_universal_diffusion_risk_floor.md)
+
+The later **MOC** conclusion concerns Gaussian-observed spatial occupation for its bounded-jump covariance/moment class. It does not give unobserved arbitrary-Borel decoder transfer or a general terminal density. [MOC](../../research/2026-11-04-window/regularization_mesoscopic_observed_spatial_compactness.md), [audit](../../research/2026-11-04-window/challenge_audit_mesoscopic_observed_compactness.md)
+
+**ODS has already tested the obvious parameter optimization.** The existing observed estimates require
+
+$$
+\frac{e^{CN}(1+\log(2+N)+b\beta^{2-\sigma})}{\log b}\ll1,
+\qquad
+\frac{b}{N^3\log b}\ll1.
+$$
+
+These sufficient bounds cannot close together at large \(N\). The unobserved route instead retains an unpaid joint choice involving the class-dependent onset. This blocks repeating the same calculation unchanged; it does not prove better full-tail estimates impossible. [ODS §§ODS5–6](../../research/2026-11-04-window/regularization_upper_core_diffusive_scale_ledger.md), [audit](../../research/2026-11-04-window/core_audit_upper_core_scale_ledger.md)
+
+## Alternative route: exact signed core response
+
+The SCG/NCI/CSL/NBC/YCD chain retains the original row, fixed buffer, native source, actual receivers, and true exit values. Positive-time strong density compactness and a joint Young-measure limit are available. The decisive functional still contains **coefficient-curvature covariance** and possible **singular initial-fiber trace loss**.
+
+Neither compactness nor the interior source distribution proves its smallness or sign. Even a vanishing interior distribution would not by itself pay the trace. The exact functional is equation **(YCD7) in section YCD5**; section YCD7 separately treats the source/trace issue. [CSL](../../research/2026-11-04-window/challenge_smooth_selector_signed_limit.md), [YCD](../../research/2026-11-04-window/challenge_alpha_young_measure_core_defect.md), [YCD audit](../../research/2026-11-04-window/root_audit_alpha_young_measure_core_defect.md)
+
+## Entropy and older restricted results
+
+FHB/FQC provide a strict coefficient improvement in full-source Shannon entropy growth, with the full original stable row retained. Entropy may still diverge as observation scale vanishes. These results do not establish phase uniform integrability, tag overlap, or a native decoder lower bound. [FHB](../../research/2026-11-04-window/regularization_full_latent_entropy_deficit.md), [audit](../../research/2026-11-04-window/core_audit_full_latent_entropy_deficit.md)
+
+Near-local orders, small contrast, bounded Hilbert factorization, and several geometric or solution-symmetry classes have recorded regularity theorems. Their hypotheses and constants are mapped in [RESULTS](RESULTS.md). They are reusable achievements, and their additional assumptions prevent them from resolving the unrestricted target.
+
+## Choose the next task
+
+Start with **OPEN-1**, finite-height native overlap, and use **OPEN-2** to test its receiving-work geometry. **OPEN-3** and **OPEN-4** preserve the actual-law and signed-core alternatives. Each task's starting files, successful output, and known failed shortcut are in [OPEN_PROBLEMS](OPEN_PROBLEMS.md).
+
+The order is a research-planning recommendation drawn from the latest handoff, not a new theorem or a promise that one route must succeed. Written source/audit review is not formal verification.
