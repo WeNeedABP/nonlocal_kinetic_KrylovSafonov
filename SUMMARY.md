@@ -1,32 +1,125 @@
-# Current research summary — 4 November 2026
+# Research summary — organization snapshot, 5 November 2026
 
-The exact unrestricted target remains **UNRESOLVED**. The active eight-hour window is **2026-11-04 07:46:33–15:46:33 UTC**, fixed across resumptions. Read [README.md](README.md), [checkpoint.md](checkpoint.md), then the [proof/audit index](research/2026-11-04-window/SOURCE_INDEX.md). The prior full index and supporting arguments remain intact.
+**Target v1 remains UNRESOLVED.** No complete proof or fixed-parameter every-exponent refutation is recorded. The final preserved research is at backup commit `63db8e10ba659bfc621ec38b95b4eaa33ad7ee22`, two commits and 76 files ahead of the original main baseline. The historical 4 November window is closed.
 
-## Current mathematical position
+## Resume efficiently
 
-JSE now constructs an actual stable-comparable Galilean envelope law with exact X'=V, full native curvature and nonnegative receiving-envelope-gap work. OEG constructs ordered high/low envelopes with a constant upper core and a common position decoder directly on the two new laws. At fixed horizon its risk is O(1/sqrt(log(1/r))) as the core radius r tends to zero in the stated iterated limits. These are audited auxiliary results. Their full-tail overlap, cutoff-dependent diffusion onset and physical horizon still prevent a final contradiction.
+Read [the exact target](docs/research/TARGET.md) and [checkpoint](checkpoint.md), then [CURRENT_STATE](docs/research/CURRENT_STATE.md). The clearest latest task is **source-controlled finite-height spatial overlap of native lower-contact projections**: FLR/LPB/CFE/FCE provide structure, improved source, fiber initialization and contacts, but do not give overlap.
 
-TJK/TSCM/FDR and LPC prove actual occupation compactness and decoder risk floors for finite continuous-mark and coordinate-lattice classes. AIC extends this to an ADDITIVE infinite inner core with deterministic full-filtration compensator. UDR makes the limiting diffusion floor universal in covariance and initial bounds, while retaining the class-dependent onset. VCR shows why the same initial enlargement is invalid for a variable infinite core: its fine jump counts can reveal an outer event time despite vanishing variance.
+[OPEN_PROBLEMS](docs/research/OPEN_PROBLEMS.md) gives acceptance criteria and starting sources. Its other gates retain actual full-tail occupation/decoder costs, the signed coefficient-curvature covariance and initial trace, and a separate invariant-weight scope reconciliation.
 
-Native source work also advanced: NWC/VWS tie carrier compression to well width/depth and pinning width, with the original receiving exterior retained. IWB removes the previous far spatial-power barrier cancellation using a transport-invariant velocity weight and excludes high interior/terminal contacts on fixed strips. Its earliest-time face remains open. SCL/NSE and NED/NET retain their precise contact and selected-law scopes.
+Before trying a method, inspect [RESULTS](docs/research/RESULTS.md) and [APPROACHES](docs/research/APPROACHES.md). Proper-class theorems keep every extra premise. Small physical work does not remove copy heat; weak path convergence does not preserve arbitrary Borel decoders; finite contacts and endpoint tubes do not establish finite-height coverage.
 
-The signed SCG/NCI/CSL/NBC/YCD route still retains a coefficient-curvature covariance and possible initial trace defect. Observed-current and coupling alternatives remain checked with their stated missing fidelity/current premises. No complete target proof or fixed-parameter refutation is claimed. The next concrete calculations test OEG's tail/horizon/onset feasibility, JSE receiving-gap coverage, and the exact IWB temporal source cancellation.
+The [catalog](docs/research/catalog/README.md) inventories all 5,229 source files; [claims.json](docs/research/claims.json) gives 29 curated result/auxiliary records with exact source and audit identities. Matching hashes establish version agreement, not proof validity. Read the actual source and review before using a load-bearing claim.
+
+## Compact current-document index
+
+Entries below identify exact current bytes of the maintained navigation and exact archived originals. Historical research-file summaries remain in the catalog and original dated indexes. Whole-repository mathematical review is not claimed.
 
 FILE: README.md
-SOURCE_HASH: 890a994e082ab5666aba10e71e531cef896f7f6e
-SUMMARY: Concise current overview and proof navigation.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved.
-READ_NEXT: Named exact statement and scope.
+SOURCE_HASH: 2538f05bdea740985a8bdb972252ba435ccc0ff2
+SUMMARY: Current project entry point, unresolved target, latest native overlap gap, navigation and preservation scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: AGENTS.md
+SOURCE_HASH: 457aebb42d8cc98983e47accf6eb85dcf8afd2c7
+SUMMARY: Summary-first AI retrieval, exact target contract, versioned evidence discipline and no-loss maintenance instructions. Historical launches do not authorize a new window.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
 
 FILE: checkpoint.md
+SOURCE_HASH: 2ca3351ed399093bbce31253d875adc028e7cff9
+SUMMARY: Organization handoff with verbatim exact target, closed historical window, latest native gate and alternative actual-law/signed-core obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: docs/research/README.md
+SOURCE_HASH: 6b36d5b73e4e41091f3b1422a91c19b213a5b503
+SUMMARY: Reading paths, claim-status vocabulary, source precedence and distinction between mathematical outcome, audit evidence and provenance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: docs/research/TARGET.md
+SOURCE_HASH: 7cec0ec9965a2ec783f4c80b2af915ee29632f24
+SUMMARY: Exact authoritative target copied verbatim; readable assumptions and fixed-tuple/all-exponent refutation quantifiers.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: docs/research/CURRENT_STATE.md
+SOURCE_HASH: eac69dcfb98f1ff7f842df6c7910277c8834b49b
+SUMMARY: Latest FLR/LPB/CFE/FCE finite-height spatial overlap gate; actual-law and signed-core alternatives; corrected CFE/RTP scopes. Target remains unresolved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: docs/research/RESULTS.md
+SOURCE_HASH: 1a7105732f4fa05e7179c4affef8d67ee775f172
+SUMMARY: Fifteen recorded proper regularity regimes with exact additional assumptions and proof/audit links; approximation corrections and invariant-weight reconciliation warning.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: docs/research/APPROACHES.md
+SOURCE_HASH: ec6690199c4050b98b0e3d5881444a894ff49a0e
+SUMMARY: Fourteen grouped approaches, reusable progress, exact failed inference or open interface, and condition for a materially new attempt.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: docs/research/OPEN_PROBLEMS.md
+SOURCE_HASH: 2b67291c877c52ff8914254789df8a2f0705243c
+SUMMARY: OPEN-1 through OPEN-6: native overlap, receiving-work geometry, full-tail actual laws, signed covariance/trace, invariant-weight scope audit and final target assembly.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: docs/research/TIMELINE.md
+SOURCE_HASH: a522ffcb85678b213d5a67aede357181e99ca77b
+SUMMARY: Chronological map of all nineteen source collections with exact file counts and correction chains; initial snapshots distinguished from final states.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: docs/research/ORGANIZATION.md
+SOURCE_HASH: 2f93d807ca3bd36fdd634ba75c89c3dec6c09b9b
+SUMMARY: Preserved-path navigation design; future dated research layout, minimum record, update workflow, catalog rebuilding and strict baseline verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: docs/research/NOTE_TEMPLATE.md
+SOURCE_HASH: c9655ce8be7d3304026c27a30e5f6d1f709b9d76
+SUMMARY: Reusable claim/attempt recording template covering exact scope, evidence, failed step, matching audit and next test. Not a research result.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: docs/research/PROVENANCE.md
+SOURCE_HASH: 0ecef1d13540b4c06e6a630bc760e9a07c470cd9
+SUMMARY: Complete main/backup preservation checks, exact original-navigation archives, known incomplete numerical archive and content-review limits.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: docs/research/catalog/README.md
+SOURCE_HASH: 1c1254afa04615acff7375c4e49a513269ac07d5
+SUMMARY: Complete frozen inventory schema and offline search/verify/build commands. Source-reported summaries and headers are distinct from current proof verdicts.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: docs/research/archive/2026-11-04-main/README.md
+SOURCE_HASH: 890a994e082ab5666aba10e71e531cef896f7f6e
+SUMMARY: HISTORICAL exact original root navigation bytes from the main baseline; retained for provenance, not the latest frontier. Relative links use the original repository-root context.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: docs/research/archive/2026-11-04-main/SUMMARY.md
+SOURCE_HASH: 8acf5e0306c9cd9ec6b725808de54d7b4ddb17a0
+SUMMARY: HISTORICAL exact original root navigation bytes from the main baseline; retained for provenance, not the latest frontier. Relative links use the original repository-root context.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
+
+FILE: docs/research/archive/2026-11-04-main/checkpoint.md
 SOURCE_HASH: 02a5e862425455b3dafb8fce520db81ab296236f
-SUMMARY: Active fixed window, exact target and remaining obligations.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved.
-READ_NEXT: Named exact statement and scope.
+SUMMARY: HISTORICAL exact original root navigation bytes from the main baseline; retained for provenance, not the latest frontier. Relative links use the original repository-root context.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
+READ_NEXT: Named document and its specific source/audit links.
 
-FILE: research/2026-11-04-window/SOURCE_INDEX.md
-SOURCE_HASH: aab64540e1926a4d01706c5b2ee4e28d5dae7789
-SUMMARY: Frozen proofs, audits and inherited-source reconciliation.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved.
-READ_NEXT: Named exact statement and scope.
-
+FILE: mathematical_research_goal.md
+SOURCE_HASH: 64805277286a091ae28f0cbea6b485e5fb8ce8d3
+SUMMARY: Existing mathematical research procedure, including exact target fidelity, scoped evidence and summary-first retrieval. Apply within the current user's task and authorization.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Historical time windows do not renew themselves.
+READ_NEXT: Sections 2, 7, 9 and 10; full file when conducting mathematical research.
