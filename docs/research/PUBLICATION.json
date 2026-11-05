@@ -1,7 +1,52 @@
 {
-  "status": "prepared_for_publication",
+  "status": "published_payload_verified",
   "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
-  "research_snapshot": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
+  "organization_branch": "organization/research-map-2026-11-05",
+  "verified_payload_commit": "2a9388e30299821104dc86b33d5e67ab2d9b04e5",
+  "verified_payload_tree": "9c1f4e93ab52cf591fadd5d227b3b78826ef3e49",
+  "payload_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/2a9388e30299821104dc86b33d5e67ab2d9b04e5",
+  "source_snapshot": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
+  "source_tree": "2375bb6fc311a3b1aa804a763b3745ba4223155f",
   "main_baseline": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-  "note": "This preliminary record will be replaced by a receipt after complete remote payload readback. It is not a claim of publication."
+  "original_main_unchanged_at_readback": true,
+  "original_backup_branch_unchanged_at_readback": true,
+  "branch_commit_and_parent_readback_verified": true,
+  "observed_utc": "2026-11-05 09:55:15 UTC",
+  "remote_tree_verification": {
+    "base_files": 5229,
+    "new_files": 5267,
+    "unchanged_original_paths": 5226,
+    "changed_navigation": [
+      "README.md",
+      "SUMMARY.md",
+      "checkpoint.md"
+    ],
+    "archived_originals": 3,
+    "deleted_paths": 0,
+    "added_paths": 38,
+    "tree": "9c1f4e93ab52cf591fadd5d227b3b78826ef3e49",
+    "parent_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
+    "all_task_blob_hashes_match": true
+  },
+  "local_verification": {
+    "source_files": 5229,
+    "final_files": 5267,
+    "task_files": 41,
+    "added_paths": 38,
+    "deleted_paths": 0,
+    "existing_changed_paths": [
+      "README.md",
+      "SUMMARY.md",
+      "checkpoint.md"
+    ],
+    "exact_navigation_archives": 3,
+    "relative_links_checked": 309,
+    "broken_new_links": 0,
+    "target_blocks_match": true,
+    "curated_claims": 29,
+    "source_audit_hash_references_checked": 70,
+    "scope": "Complete tree/metadata verification and selected content review, not independent re-proving of all notes"
+  },
+  "publication_method": "Child of existing backup, complete inherited tree, no deletions, no force update; exact existing blobs reused for original navigation archives.",
+  "receipt_scope": "This receipt verifies the complete organization payload commit above. It is added in a subsequent documentation-only commit; it does not claim to hash itself or certify mathematical proofs."
 }
