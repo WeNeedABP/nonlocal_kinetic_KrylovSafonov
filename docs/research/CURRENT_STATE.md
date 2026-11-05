@@ -4,6 +4,14 @@
 
 The source chain is [final overview](../../research/2026-11-04-window/regularization_backup_overview.md) → [final checkpoint](../../research/2026-11-04-window/regularization_backup_checkpoint.md) → [late challenge handoff](../../research/2026-11-04-window/challenge_handoff_1541.md). The previous root overview stopped at milestone four and omitted this later work. See [PROVENANCE](PROVENANCE.md) for its exact preserved version.
 
+## New research, 5 November 2026
+
+The current continuation is on `research/2026-11-05-native-overlap`; the new window starts at 20:48:53 UTC on 5 November and has fixed deadline 06:48:53 UTC on 6 November. The exact target is unchanged.
+
+The [merged time–phase barrier](../../research/2026-11-05-native-overlap/notes/native_overlap_merged_time_phase_barrier.md) improves LPB: inserting `(2+t)^(1/sigma)` inside the radial phase mass gives `T h_i+M^-h_i<=C/(2+t)` for the synchronized positive native limits. It retains the original rows and full receiving values. The [root reconstruction](../../research/2026-11-05-native-overlap/audits/root_audit_merged_time_phase_barrier.md) found no gap in this auxiliary scope. The integrated source is `C log((2+H)/2)` only after the native limit at fixed H.
+
+A [logarithmic near-collision bound](../../research/2026-11-05-native-overlap/notes/root_logarithmic_near_collision_budget.md) has a [matching independent audit](../../research/2026-11-05-native-overlap/audits/receiving_geometry_audit_logarithmic_near_collision.md) finding no gap in its stated scope. It applies to the actual fixed-radius NET/RTP selected-path class and does not exclude isolated crossings. Synchronization of minimum contacts and their defect measure is under active investigation. These additions do not close OPEN-1. ODS already had a logarithmic horizon range cost; its exponential deleted-tail potential remains.
+
 ## The most concrete current gap
 
 The late native-contact route has reduced the problem to **source-controlled spatial overlap of finite-height lower-contact projections**. It has already supplied the following ingredients:

@@ -1,45 +1,51 @@
-# Research checkpoint — organization handoff, 5 November 2026
+# Research checkpoint — native overlap continuation, 5 November 2026
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED.
+PROJECT_STATE_AND_TARGET_VERSION: ACTIVE RESEARCH; exact Target v1 UNRESOLVED.
 
-## Current task and provenance
-
-This checkpoint organizes existing research. No new mathematical proof is claimed and no new timed research window was started. The last recorded research window, 4 November 2026, is closed. Earlier “ACTIVE” text is preserved as execution history.
+## Execution and repository
 
 REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov.
-SOURCE_MAIN_COMMIT: 3a339cb02ff17627835fc1773b24c6b6ffbb56cd.
-LATEST_PRESERVED_RESEARCH_COMMIT: 63db8e10ba659bfc621ec38b95b4eaa33ad7ee22.
+SOURCE_MAIN_COMMIT: 8a4de38661f3fbb25ac5ae613f63a1bc90751685.
+WORKING_BRANCH: research/2026-11-05-native-overlap; upstream origin/main.
+GIT_SYNC: COMMIT_AND_PUSH, authorized by current launch; no force updates.
+OBSERVED_START: 2026-11-05 20:48:53 UTC (21:48:53 Europe/Zurich).
+FIXED_DEADLINE: 2026-11-06 06:48:53 UTC (07:48:53 Europe/Zurich).
+PROJECT_WINDOW_BUDGET: NEW 10 hours including orientation; this explicit value controls over later four-hour wording. Preserve this deadline across resumptions.
+ACTUAL_MODE: interactive execution with tools, computation and independent workers.
+ACCESS: authenticated GitHub connector; direct Git clone lacks credentials; authentic sparse checkout reconstructed from verified Git objects.
+PREVIOUS_CHECKPOINT: research/2026-11-05-native-overlap/initial_checkpoint.md.
 
-The latter is two commits ahead of main and adds 76 files without changing any inherited source. The organization retains all 5,229 files and archives the exact previous root navigation. Read [provenance](docs/research/PROVENANCE.md) for scope and the known pre-existing partial numerical archive.
+## Authoritative target and contract
 
-## Read next
+The complete marked target below is verbatim from launch_message.txt (blob 524f80602f92cc3a7529e4dff5a6d3a849de0c50) and the inherited checkpoint. Readable scope: docs/research/TARGET.md.
 
-[SUMMARY.md](SUMMARY.md) → [current state](docs/research/CURRENT_STATE.md) → [open obligations](docs/research/OPEN_PROBLEMS.md) → the exact proof and matching audit. The [results](docs/research/RESULTS.md), [approach ledger](docs/research/APPROACHES.md), [claim records](docs/research/claims.json), and [catalog](docs/research/catalog/README.md) prevent rediscovery and scope drift.
+Prove the Euclidean interior Hölder estimate for every fixed d>=1, s in (0,1), and 0<lambda<=Lambda, uniformly over all measurable increment-even stable-comparable kernels and bounded classical solutions with bounded forcing. Constants depend only on this tuple. Do not add coefficient regularity or source-receiver symmetry.
 
-## Supported progress and unresolved gates
+Negation: ONE fixed permitted tuple for which every alpha in (0,1) and finite C is defeated by an admissible bounded classical example. Contrast-dependent exponent ceilings and process-only counterexamples are insufficient.
 
-- **Primary native route:** FLR supplies synchronized finite-locus structure; LPB improves its source; CFE initializes the same actual receiving fiber; FCE supplies genuine finite contacts for each color. **Source-controlled finite-height spatial overlap of their contact projections is still open.** RTD/RTP pay specified receiving transport gaps, but not a general expansion-to-gap implication.
-- **Actual-law alternative:** JSE/OEG supply exact envelope laws and a common decoder directly on OEG's new laws. Full-tail common occupation and compatible horizon/onset costs remain open. UDR and MOC retain their exact comparison and observation scopes. ODS has already identified the limitation of the current parameter estimates.
-- **Signed-core alternative:** CSL/YCD retain coefficient-curvature covariance and possible singular initial-fiber trace loss. Positive-time compactness does not pay either defect.
-- **Already recorded proper classes:** near-local order, small contrast, Hilbert-factor and other controlled-complexity kernels, specified geometric/solution classes, and additive-reference classes. Exact premises and audit versions are in the results ledger.
+Critical interfaces: actual full receiving tails and true exits; same row/law/profile; native diagonal and finite height; allowed constant dependencies; Euclidean norm in final assembly.
 
-NEXT_RESEARCH_ACTION_IF_AUTHORIZED: OPEN-1, a finite-height native propagation/overlap theorem with fixed-parameter order and genuine contact projections.
+## Recovered state and immediate mathematics
 
-SUPPORTING_TEST: OPEN-2, relate general endpoint-coverage loss to payable receiving work.
+Primary gate OPEN-1: source-controlled spatial overlap of genuine finite lower-contact projections. FLR/LPB/CFE/FCE provide synchronized native extended lsc limits, separated finite sublevels, bounded decaying source, actual fiber initialization, and separate contacts. Read each exact statement and matching audit before reuse; none proves overlap.
 
-ALTERNATIVES: OPEN-3, a compatible full-tail actual-law bridge; OPEN-4, the complete signed core response.
+Supporting gate OPEN-2: pay loss of endpoint coverage using original receiving work. RTD/RTP currently cover specified gaps only. OPEN-3 actual full-tail law overlap and OPEN-4 exact signed covariance/trace remain alternatives.
 
-FINAL_GATE: OPEN-6, full target normalization and quantifier audit only after a sufficient mathematical gate is closed.
+NEXT_ACTION: formulate and test finite-height propagation on a buffered compact with steering parameters fixed before the native limit. Determine whether lower-contact receiving integrability forces a spatial set with interior or a common projection. Do not infer this from endpoint tubes or arbitrary convexification; divergent steering height does not close the gate.
 
-## Non-repetition guardrails
+## New supported result and active obligations
 
-Do not infer overlap from separate contact existence, endpoint tubes, weak path convergence, or generic convexification. Do not condition freely on a variable infinite inner path. Do not turn a class-dependent diffusion onset into a uniform cutoff estimate. Do not cancel positive copy heat, forget actual receiving tails or post-exit values, or substitute a method counterexample for a fixed-tuple classical counterexample.
+MTP: the merged time–phase barrier gives the globally decaying source `C/(2+t)` for the same native positive limit class. Proof: `research/2026-11-05-native-overlap/notes/native_overlap_merged_time_phase_barrier.md`, blob `b44b21627a56a54f3dcba9c6a8ce1b21124ad63b`. Root independent reconstruction: `research/2026-11-05-native-overlap/audits/root_audit_merged_time_phase_barrier.md`, blob `94ea913f5a6aa9c976bdedf4d62247590dcb7277`, NO_GAP_FOUND in the scoped auxiliary result. The limiting source budget is logarithmic at each fixed horizon; growing-horizon diagonals remain separate.
 
-The [approach ledger](docs/research/APPROACHES.md) records the concrete failure and reopening condition for each family. Written scoped audit evidence is not formal verification.
+LNC: audited source-paid logarithmic near-collision bound for actual NET/RTP paths; `notes/root_logarithmic_near_collision_budget.md`, blob `328b3ae71a3e28ce788c4cd4611d394df500bdce`. Independent audit: `audits/receiving_geometry_audit_logarithmic_near_collision.md`, NO_GAP_FOUND in its stated scope. It does not exclude isolated crossings. Native-minimum synchronization and a relative-minimum source ledger are being derived. The source improvement alone does not remove ODS's exponential deleted-tail cost.
+
+## Workers and artifacts
+
+Parent owns checkpoint/navigation and final target audit. Workers native_overlap and receiving_geometry handle distinct mathematical subproblems. Worker repository_setup completed verified sparse Git access and is now testing an actual-law covariance-telescope obstruction against the Hao–Zhang transfer route.
+
+Root README.md is the established concise overview. New work belongs in research/2026-11-05-native-overlap/. The MTP auxiliary result above is audited; the exact target remains unresolved. Historical checkpoints and source bytes remain preserved. First milestone publication is being prepared.
 
 ## Exact target
-
-The following marked block is verbatim from the original launch. The readable contract and precise negation are in [TARGET.md](docs/research/TARGET.md).
 
 <TARGET_PROBLEM_BEGIN>
 
@@ -93,3 +99,4 @@ the stated hypotheses.
 ```
 
 <TARGET_PROBLEM_END>
+
