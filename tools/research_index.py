@@ -11,10 +11,13 @@ import collections
 import hashlib
 import json
 import os
+import posixpath
 from pathlib import Path, PurePosixPath
 import re
 import subprocess
 import sys
+
+import repository_layout as layout_tools
 
 REPO = Path(__file__).resolve().parents[1]
 DEFAULT_CATALOG = REPO / "docs/research/catalog"
@@ -31,24 +34,7 @@ def blob_hash(data: bytes) -> str:
 
 
 def read_tree(ref: str, tree_json: str | None = None) -> dict[str, dict]:
-    if tree_json:
-        obj = json.loads(Path(tree_json).read_text())
-        if isinstance(obj, dict) and obj.get("truncated"):
-            raise SystemExit("Refusing truncated Git tree: " + tree_json)
-        rows = obj["tree"] if isinstance(obj, dict) else obj
-        if len({r["path"] for r in rows}) != len(rows):
-            raise SystemExit("Duplicate paths in Git tree: " + tree_json)
-        return {r["path"]: r for r in rows if r["type"] in ("blob", "commit")}
-    rows = {}
-    for raw in git("ls-tree", "-rzl", "--full-tree", ref).split(b"\0"):
-        if not raw:
-            continue
-        meta, path = raw.split(b"\t", 1)
-        mode, kind, sha, size = meta.decode().split()
-        name = path.decode()
-        rows[name] = dict(path=name, mode=mode, type=kind, sha=sha,
-                          size=int(size) if size != "-" else None)
-    return rows
+    return layout_tools.read_tree(ref, tree_json, REPO)
 
 
 def collection(path: str) -> str:
@@ -82,11 +68,61 @@ def role(path: str) -> str:
     return "research-note" if suffix == ".md" else "other"
 
 
-def resolve_target(target: str, index: str, tree: dict, relative: bool = False) -> str | None:
+def resolve_target(target: str, index: str, tree: dict, relative: bool = False,
+                   layout=None, expected_sha: str | None = None,
+                   original_index: str | None = None) -> str | None:
     target = target.strip().strip("`<>").split("#", 1)[0]
-    joined = os.path.normpath(str(PurePosixPath(index).parent / target)).replace(os.sep, "/")
-    choices = (joined, target) if relative else (target, joined)
-    return next((p for p in choices if p in tree), None)
+    context = original_index or index
+    joined = posixpath.normpath(str(PurePosixPath(context).parent / target))
+    originals = (joined, target) if relative else (target, joined)
+    choices = []
+    for path in originals:
+        moved = layout.preserved_path(path) if layout else path
+        # Frozen index bytes retain their old path context. New indexes prefer
+        # their explicit current paths. A recorded hash disambiguates versions.
+        choices.extend((moved, path) if original_index is not None else (path, moved))
+    current_joined = posixpath.normpath(str(PurePosixPath(index).parent / target))
+    choices.append(current_joined)
+    choices = list(dict.fromkeys(p for p in choices if p in tree))
+    if expected_sha:
+        exact = next((p for p in choices if tree[p]["sha"] == expected_sha), None)
+        if exact:
+            return exact
+    return choices[0] if choices else None
+
+
+def catalog_candidates(path: str, sha: str, metadata: dict, layout) -> list[str]:
+    candidates = [path]
+    archive = metadata.get("original_navigation_archives", {}).get(path)
+    if archive:
+        candidates.append(archive)
+        if layout:
+            candidates.append(layout.preserved_path(archive, sha))
+    if layout:
+        candidates.append(layout.preserved_path(path, sha))
+    return list(dict.fromkeys(candidates))
+
+
+def catalog_location(path: str, sha: str, metadata: dict, layout) -> str:
+    """Resolve an exact catalog version without changing the frozen record."""
+    archive = metadata.get("original_navigation_archives", {}).get(path)
+    if archive:
+        return layout.preserved_path(archive, sha) if layout else archive
+    return layout.preserved_path(path, sha) if layout else path
+
+
+def record_locations(record: dict, metadata: dict, layout) -> dict:
+    located = dict(record)
+    path = record["path"]
+    located["original_path"] = path
+    located["resolved_path"] = catalog_location(path, record["git_blob_sha"], metadata, layout)
+    row = layout.by_original.get(path) if layout else None
+    located["current_path"] = row["current_path"] if row else located["resolved_path"]
+    located["current_collection"] = collection(located["resolved_path"])
+    located["source_summaries"] = [dict(entry, resolved_index_path=catalog_location(
+        entry["index_path"], entry["index_blob_sha"], metadata, layout))
+        for entry in record["source_summaries"]]
+    return located
 
 
 def compact(text: str, limit: int = 1100) -> str:
@@ -94,16 +130,19 @@ def compact(text: str, limit: int = 1100) -> str:
     return text if len(text) <= limit else text[:limit].rsplit(" ", 1)[0] + " … [excerpt]"
 
 
-def parse_index(index: str, content: str, tree: dict) -> list[dict]:
+def parse_index(index: str, content: str, tree: dict, layout=None,
+                original_index: str | None = None) -> list[dict]:
     """Retain multiple frozen versions; compare each recorded hash to the tree."""
     entries = []
 
     def add(target: str, sha: str | None, summary: str, location: str, dependency: str = "", relative: bool = False):
-        path = resolve_target(target, index, tree, relative)
+        path = resolve_target(target, index, tree, relative, layout, sha, original_index)
         if path is None:
             return
         entries.append(dict(path=path, index_path=index,
                             index_blob_sha=tree[index]["sha"], locator=location,
+                            **({"original_index_path": original_index, "recorded_target_path": target}
+                               if original_index is not None and original_index != index else {}),
                             recorded_target_blob_sha=sha,
                             hash_status=("matches_snapshot" if sha == tree[path]["sha"] else
                                          "different_version" if sha else "not_recorded"),
@@ -176,14 +215,28 @@ def build(args):
     tree = read_tree(args.ref, args.tree_json)
     main = read_tree(args.main_ref, args.main_tree_json) if args.main_ref or args.main_tree_json else tree
     source_root = Path(args.source_root) if args.source_root else None
+    layout = layout_tools.load_layout(REPO, required=False)
+
+    def index_context(path):
+        row = layout.by_preserved.get(path) if layout else None
+        return row["original_path"] if row and layout_tools.identity(tree[path]) == layout_tools.record_identity(row) else None
+
+    def root_summary(path):
+        return path is not None and "/" not in path and path.startswith("SUMMARY") and path.endswith(".md")
+
+    # A migrated root summary is still an input. Its old path context matters
+    # for both bare FILE entries and links relative to the original index.
     index_paths = sorted(p for p in tree if p.endswith("/SOURCE_INDEX.md") or
-                         ("/" not in p and p.startswith("SUMMARY") and p.endswith(".md")))
+                         root_summary(p) or root_summary(index_context(p)))
     imported = collections.defaultdict(list)
     inputs = []
     unavailable = []
     for path in index_paths:
+        context = index_context(path)
         if source_root:
             local = source_root / path
+            if not local.exists() and context:
+                local = source_root / context
             if not local.exists():
                 unavailable.append(path)
                 continue
@@ -192,12 +245,15 @@ def build(args):
             data = git("show", f"{args.ref}:{path}")
         if blob_hash(data) != tree[path]["sha"]:
             raise SystemExit("Index bytes differ from selected tree: " + path)
-        parsed = parse_index(path, data.decode(), tree)
-        inputs.append(dict(path=path, blob_sha=tree[path]["sha"], imported_entries=len(parsed)))
+        parsed = parse_index(path, data.decode(), tree, layout, context)
+        inputs.append(dict(path=path, original_path=context or path,
+                           blob_sha=tree[path]["sha"], imported_entries=len(parsed)))
         for entry in parsed:
             imported[entry.pop("path")].append(entry)
     shards = collections.defaultdict(list)
     headers_count = 0
+    additions_count = 0
+    relocated_count = 0
     for path, item in sorted(tree.items()):
         group = collection(path)
         records = imported[path]
@@ -211,10 +267,15 @@ def build(args):
                 header = dict(source_blob_sha=item["sha"], excerpt=compact(data.decode()[:1400], 800),
                               meaning="Whitespace-compacted source-header excerpt, not a curated summary or audit verdict")
                 headers_count += 1
-        original = main.get(path)
+        source_path = index_context(path) or path
+        original = main.get(path) or main.get(source_path)
+        additions_count += original is None
+        relocated_count += source_path != path
         provenance = ("backup_addition" if not original else "main" if
                       all(item.get(k) == original.get(k) for k in ("sha", "mode", "type")) else "modified_from_main")
-        shards[group].append(dict(path=path, git_blob_sha=item["sha"], mode=item["mode"],
+        shards[group].append(dict(path=path,
+                                 **({"migration_original_path": source_path} if source_path != path else {}),
+                                 git_blob_sha=item["sha"], mode=item["mode"],
                                  object_type=item["type"], size_bytes=item.get("size"),
                                  collection=group, artifact_role_hint=role(path),
                                  role_basis="filename heuristic, not claim status",
@@ -231,7 +292,8 @@ def build(args):
     meta = dict(schema_version=1, repository="lukasniebel/nonlocal_kinetic_KrylovSafonov",
                 snapshot_commit=args.ref, base_main_commit=args.main_ref,
                 scope="All files in the selected immutable tree; no source paths excluded.",
-                files=len(tree), main_files=len(main), backup_additions=len(set(tree) - set(main)),
+                files=len(tree), main_files=len(main), backup_additions=additions_count,
+                relocated_from_original_paths=relocated_count,
                 files_with_imported_summaries=sum(bool(v) for v in imported.values()),
                 files_with_source_header_excerpts=headers_count,
                 imported_summary_entries=sum(counts.values()), summary_hash_counts=dict(counts),
@@ -246,11 +308,13 @@ def build(args):
 
 
 def search(args):
-    _, records = load_catalog(Path(args.catalog))
+    metadata, records = load_catalog(Path(args.catalog))
+    layout = layout_tools.load_layout(REPO, required=False)
     words = args.query.casefold().split()
     matches = []
-    for record in records:
-        if args.collection and args.collection not in record["collection"]:
+    for original in records:
+        record = record_locations(original, metadata, layout)
+        if args.collection and args.collection not in record["collection"] and args.collection not in str(PurePosixPath(record["resolved_path"]).parent):
             continue
         if args.role and args.role != record["artifact_role_hint"]:
             continue
@@ -258,7 +322,8 @@ def search(args):
         # Match source bytes by default. This does not establish current review status.
         usable = evidence if args.include_historical else [e for e in evidence if e["hash_status"] == "matches_snapshot"]
         header = record.get("source_header_excerpt")
-        haystack = (record["path"] + " " + " ".join(e["summary_excerpt"] + " " + e.get("dependencies_excerpt", "") for e in usable)
+        haystack = (record["path"] + " " + record["resolved_path"] + " " + record["current_path"] + " " +
+                    " ".join(e["summary_excerpt"] + " " + e.get("dependencies_excerpt", "") for e in usable)
                     + " " + (header["excerpt"] if header else "")).casefold()
         if all(w in haystack for w in words):
             matches.append((record, usable))
@@ -266,13 +331,17 @@ def search(args):
         if args.json:
             print(json.dumps(record, ensure_ascii=False))
         else:
-            print(record["path"])
+            print(record["resolved_path"])
+            if record["path"] != record["resolved_path"]:
+                print("  Original catalog path: " + record["path"])
+            if record["current_path"] != record["resolved_path"]:
+                print("  Current navigation: " + record["current_path"] + " (the catalogued version is preserved above)")
             print("  " + record["artifact_role_hint"] + " | " + record["git_blob_sha"] + " | " + record["provenance"])
             if usable:
                 # Multiple versions are available in --json; display a bounded excerpt.
                 entry = usable[-1]
                 print("  [source-reported; " + entry["hash_status"] + "] " + compact(entry["summary_excerpt"], 320))
-                print("  Source index: " + entry["index_path"] + " (" + entry["locator"] + ")")
+                print("  Source index: " + entry["resolved_index_path"] + " (" + entry["locator"] + ")")
                 if entry.get("dependencies_excerpt"):
                     print("  Obligations/scope: " + compact(entry["dependencies_excerpt"], 260))
             elif record.get("source_header_excerpt"):
@@ -281,44 +350,57 @@ def search(args):
                 print("  No matching-version imported summary. Read source and audit.")
     print(f"{len(matches)} match(es); showing {min(len(matches), args.limit)}.", file=sys.stderr)
     if matches:
-        print("Source-reported excerpts are navigation, not current proof verdicts. Read source and matching audit; --json retains all versions.", file=sys.stderr)
+        print("Source-reported excerpts are navigation, not current proof verdicts. Read source and matching audit; --json retains all versions and original paths.", file=sys.stderr)
 
 
 def verify(args):
     meta, records = load_catalog(Path(args.catalog))
     tree = read_tree(args.ref, args.tree_json)
+    layout = layout_tools.load_layout(REPO, required=False)
     if len(records) != meta["files"] or len({r["path"] for r in records}) != len(records):
         raise SystemExit("Catalog count/uniqueness failure")
     failures = []
-    preserved = relocated = 0
+    counts = collections.Counter()
+    by_path = {r["path"]: r for r in records}
     for r in records:
         expected = (r["git_blob_sha"], r["mode"], r["object_type"])
-        item = tree.get(r["path"])
-        actual = (item["sha"], item["mode"], item["type"]) if item else None
-        if actual == expected:
-            preserved += 1
-            continue
-        archive = meta["original_navigation_archives"].get(r["path"])
-        old = tree.get(archive) if archive else None
-        old_actual = (old["sha"], old["mode"], old["type"]) if old else None
-        if item and old_actual == expected:
-            relocated += 1
-        else:
+        candidates = catalog_candidates(r["path"], r["git_blob_sha"], meta, layout)
+        location = next((p for p in candidates if layout_tools.identity(tree.get(p)) == expected), None)
+        if location is None:
             failures.append(r["path"])
-    # Require archival originals even when a root navigation file was not rewritten.
-    for path, archive in meta["original_navigation_archives"].items():
-        expected = next(r for r in records if r["path"] == path)
-        item = tree.get(archive)
-        if not item or item["sha"] != expected["git_blob_sha"]:
+        elif location == r["path"]:
+            counts["preserved_at_original_path"] += 1
+        elif r["path"] in meta.get("original_navigation_archives", {}):
+            counts["replaced_navigation_preserved_in_archive"] += 1
+        else:
+            counts["relocated_sources"] += 1
+    # Require the catalog's exact original navigation versions, not just a
+    # later migration archive of another version at the same original path.
+    for path, archive in meta.get("original_navigation_archives", {}).items():
+        record = by_path.get(path)
+        if record is None:
+            failures.append("navigation archive has no catalog record: " + path)
+            continue
+        expected = (record["git_blob_sha"], record["mode"], record["object_type"])
+        candidates = [archive]
+        if layout:
+            candidates.append(layout.preserved_path(archive, record["git_blob_sha"]))
+        if not any(layout_tools.identity(tree.get(p)) == expected for p in candidates):
             failures.append("missing exact navigation archive: " + archive)
-    print(json.dumps(dict(snapshot_files=len(records), preserved_at_original_path=preserved,
-                          replaced_navigation_preserved_in_archive=relocated,
+    print(json.dumps(dict(snapshot_files=len(records),
+                          preserved_at_original_path=counts["preserved_at_original_path"],
+                          relocated_sources=counts["relocated_sources"],
+                          replaced_navigation_preserved_in_archive=counts["replaced_navigation_preserved_in_archive"],
+                          migration_overlay=layout is not None,
+                          scope="Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
                           failures=failures), indent=2))
     return 1 if failures else 0
 
 
 def main():
+    global REPO, DEFAULT_CATALOG
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=REPO, help="Repository root (default: parent of tools)")
     commands = parser.add_subparsers(dest="command", required=True)
     b = commands.add_parser("build", help="Build a new frozen catalog; output must not exist")
     b.add_argument("--ref", default="HEAD")
@@ -332,7 +414,7 @@ def main():
     b.set_defaults(func=build)
     s = commands.add_parser("search", help="Search file paths and matching-version summary excerpts")
     s.add_argument("query")
-    s.add_argument("--catalog", default=str(DEFAULT_CATALOG))
+    s.add_argument("--catalog")
     s.add_argument("--collection")
     s.add_argument("--role")
     s.add_argument("--limit", type=int, default=20)
@@ -340,12 +422,21 @@ def main():
     s.add_argument("--json", action="store_true")
     s.set_defaults(func=search)
     v = commands.add_parser("verify", help="Check every source file against a current Git tree")
-    v.add_argument("--catalog", default=str(DEFAULT_CATALOG))
+    v.add_argument("--catalog")
     v.add_argument("--ref", default="HEAD")
     v.add_argument("--tree-json")
     v.set_defaults(func=verify)
     args = parser.parse_args()
-    return args.func(args) or 0
+    REPO = args.root.resolve()
+    DEFAULT_CATALOG = REPO / "docs/research/catalog"
+    if hasattr(args, "catalog") and args.catalog is None:
+        args.catalog = str(DEFAULT_CATALOG)
+    if hasattr(args, "limit") and args.limit < 1:
+        parser.error("--limit must be positive")
+    try:
+        return args.func(args) or 0
+    except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as error:
+        parser.exit(1, "Error: " + str(error) + "\n")
 
 
 if __name__ == "__main__":

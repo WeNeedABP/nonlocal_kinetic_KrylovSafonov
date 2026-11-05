@@ -1,6 +1,6 @@
 # Research navigation
 
-This is the maintained map of a preserved research archive. The sources remain in their original locations so that links, audit versions, data references, and branch provenance remain meaningful.
+This is the maintained map of a preserved research archive. Sources retain their exact original bytes, hashes and provenance. The user-requested [physical cleanup](migration-2026-11-05/README.md) places legacy notes, checkpoints and computations in dedicated folders and records every old-to-new location. Current navigation uses the new paths; historical notes retain their original link context, available through lookup and original-layout export.
 
 ## Choose a reading depth
 

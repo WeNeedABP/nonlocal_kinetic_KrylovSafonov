@@ -24,7 +24,9 @@ Keep the Euclidean norm, full receiving tails, actual classical-solution hypothe
 
 ## Preservation and updates
 
-Preserve existing source/data paths and bytes for this organization scheme. Do not delete, deduplicate, overwrite historical checkpoints, execute old publication scripts, or run old experiments simply to “clean up.” Identical blobs at different paths can carry distinct provenance. If a later user requests a migration, retain exact originals, path mappings and hashes.
+Preserve every historical source/data blob and its provenance. The user-authorized physical cleanup is recorded in `docs/research/migration-2026-11-05/`: every pre-cleanup file has an exact `preserved_path`, original Git hash, mode and type. A separate `current_path` identifies updated navigation. Do not delete, deduplicate, overwrite historical checkpoints, execute old publication scripts, or run old experiments simply to “clean up.” Identical blobs at different paths carry distinct provenance.
+
+Use `tools/repository_layout.py locate <old-path>` for historical names. Frozen notes, catalogs and source indexes retain their original path strings and hash context. Maintained navigation uses the new locations; an original-layout export makes ordinary copies for historical relative links and script paths. Do not recreate thousands of root stubs or assume a relocated historical command has been tested.
 
 New research belongs in `research/YYYY-MM-DD-topic/`, using the structure in `docs/research/ORGANIZATION.md`. Add a short result/attempt record, exact source hash, precise assumptions, proof/audit links, blocker, and next test. Update current navigation when the frontier changes; keep historical windows frozen.
 
@@ -37,8 +39,10 @@ python tools/research_index.py search "native finite"
 python tools/research_index.py search "entropy" --collection 2026-11-03-window --limit 15
 python tools/research_index.py search "Hölder" --include-historical --json
 python tools/research_index.py verify
+python tools/repository_layout.py verify
+python tools/repository_layout.py locate small_contrast_holder.md
 ~~~
 
-The frozen catalog covers research through backup commit `63db8e10ba659bfc621ec38b95b4eaa33ad7ee22`. New files after that snapshot must be recorded in current navigation and a new catalog snapshot. Do not quietly describe this inventory as current after later research has been added.
+The full cleanup manifest covers all 5,267 files from merged main `8a4de38661f3fbb25ac5ae613f63a1bc90751685`. Its verifier reconstructs the original Git tree identity and checks every preserved object. The older frozen catalog covers research through backup commit `63db8e10ba659bfc621ec38b95b4eaa33ad7ee22`. New files after that snapshot must be recorded in current navigation and a new catalog snapshot. Do not quietly describe this inventory as current after later research has been added.
 
 This task organized sources; it did not resume mathematical research, rerun the numerical archive, or independently re-prove every note.

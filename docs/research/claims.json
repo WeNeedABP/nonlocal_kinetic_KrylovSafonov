@@ -24,7 +24,11 @@
       "sections": "FLR2–5",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "claim_kind": "current_auxiliary_or_conditional_route",
-      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification"
+      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification",
+      "original_source": "research/2026-11-04-window/challenge_native_finite_locus_reduction.md",
+      "original_audit_paths": [
+        "research/2026-11-04-window/core_audit_native_finite_locus_reduction.md"
+      ]
     },
     {
       "id": "2026-11-04/LPB",
@@ -43,7 +47,11 @@
       "sections": "LPB1–4, especially LPB10–11",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "claim_kind": "current_auxiliary_or_conditional_route",
-      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification"
+      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification",
+      "original_source": "research/2026-11-04-window/core_log_power_positive_native_barrier.md",
+      "original_audit_paths": [
+        "research/2026-11-04-window/challenge_audit_log_power_native_barrier.md"
+      ]
     },
     {
       "id": "2026-11-04/CFE",
@@ -62,7 +70,11 @@
       "sections": "CFE1–4; corrected CFE3, CFE5–6",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "claim_kind": "current_auxiliary_or_conditional_route",
-      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification"
+      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification",
+      "original_source": "research/2026-11-04-window/regularization_contact_fibre_envelope_initialization.md",
+      "original_audit_paths": [
+        "research/2026-11-04-window/challenge_audit_contact_fibre_initialization.md"
+      ]
     },
     {
       "id": "2026-11-04/FCE",
@@ -81,7 +93,11 @@
       "sections": "Sections 1–3",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "claim_kind": "current_auxiliary_or_conditional_route",
-      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification"
+      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification",
+      "original_source": "research/2026-11-04-window/regularization_finite_contact_existence.md",
+      "original_audit_paths": [
+        "research/2026-11-04-window/challenge_audit_finite_contact_existence.md"
+      ]
     },
     {
       "id": "2026-11-04/RTD",
@@ -102,7 +118,12 @@
       "sections": "RTD1–3",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "claim_kind": "current_auxiliary_or_conditional_route",
-      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification"
+      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification",
+      "original_source": "research/2026-11-04-window/challenge_receiver_transport_damping.md",
+      "original_audit_paths": [
+        "research/2026-11-04-window/core_audit_receiver_transport_damping.md",
+        "research/2026-11-04-window/regularization_audit_receiver_transport_damping.md"
+      ]
     },
     {
       "id": "2026-11-04/RTP",
@@ -121,7 +142,11 @@
       "sections": "RTP1–3",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "claim_kind": "current_auxiliary_or_conditional_route",
-      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification"
+      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification",
+      "original_source": "research/2026-11-04-window/challenge_receiver_transport_path_budget.md",
+      "original_audit_paths": [
+        "research/2026-11-04-window/core_audit_receiver_transport_path_budget.md"
+      ]
     },
     {
       "id": "2026-11-04/JSE",
@@ -142,7 +167,12 @@
       "sections": "JSE1–7",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "claim_kind": "current_auxiliary_or_conditional_route",
-      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification"
+      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification",
+      "original_source": "research/2026-11-04-window/core_joint_stable_envelope_actual_law.md",
+      "original_audit_paths": [
+        "research/2026-11-04-window/challenge_audit_joint_stable_envelope_law.md",
+        "research/2026-11-04-window/root_audit_weighted_barrier_and_joint_envelopes.md"
+      ]
     },
     {
       "id": "2026-11-04/OEG",
@@ -163,7 +193,12 @@
       "sections": "OEG1–8",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "claim_kind": "current_auxiliary_or_conditional_route",
-      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification"
+      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification",
+      "original_source": "research/2026-11-04-window/regularization_upper_core_ordered_envelopes.md",
+      "original_audit_paths": [
+        "research/2026-11-04-window/core_audit_upper_core_ordered_envelopes.md",
+        "research/2026-11-04-window/root_audit_weighted_barrier_and_joint_envelopes.md"
+      ]
     },
     {
       "id": "2026-11-04/UDR",
@@ -182,7 +217,11 @@
       "sections": "UDR1–4; UDR7–8",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "claim_kind": "current_auxiliary_or_conditional_route",
-      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification"
+      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification",
+      "original_source": "research/2026-11-04-window/regularization_universal_diffusion_risk_floor.md",
+      "original_audit_paths": [
+        "research/2026-11-04-window/core_audit_universal_diffusion_risk_floor.md"
+      ]
     },
     {
       "id": "2026-11-04/MOC",
@@ -201,7 +240,11 @@
       "sections": "MOC1–6",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "claim_kind": "current_auxiliary_or_conditional_route",
-      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification"
+      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification",
+      "original_source": "research/2026-11-04-window/regularization_mesoscopic_observed_spatial_compactness.md",
+      "original_audit_paths": [
+        "research/2026-11-04-window/challenge_audit_mesoscopic_observed_compactness.md"
+      ]
     },
     {
       "id": "2026-11-04/ODS",
@@ -220,7 +263,11 @@
       "sections": "ODS5–6; ODS15–17",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "claim_kind": "current_auxiliary_or_conditional_route",
-      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification"
+      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification",
+      "original_source": "research/2026-11-04-window/regularization_upper_core_diffusive_scale_ledger.md",
+      "original_audit_paths": [
+        "research/2026-11-04-window/core_audit_upper_core_scale_ledger.md"
+      ]
     },
     {
       "id": "2026-11-04/CSL",
@@ -239,7 +286,11 @@
       "sections": "CSL1–6; CSL9–11",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "claim_kind": "current_auxiliary_or_conditional_route",
-      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification"
+      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification",
+      "original_source": "research/2026-11-04-window/challenge_smooth_selector_signed_limit.md",
+      "original_audit_paths": [
+        "research/2026-11-04-window/root_audit_smooth_selector_signed_limit.md"
+      ]
     },
     {
       "id": "2026-11-04/YCD",
@@ -258,7 +309,11 @@
       "sections": "Section YCD5 equation (YCD7); sections YCD6–7",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "claim_kind": "current_auxiliary_or_conditional_route",
-      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification"
+      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification",
+      "original_source": "research/2026-11-04-window/challenge_alpha_young_measure_core_defect.md",
+      "original_audit_paths": [
+        "research/2026-11-04-window/root_audit_alpha_young_measure_core_defect.md"
+      ]
     },
     {
       "id": "2026-11-04/FHB",
@@ -277,17 +332,21 @@
       "sections": "FHB5–6; FHB17",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "claim_kind": "current_auxiliary_or_conditional_route",
-      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification"
+      "organization_review": "Source/audit scope and identifiers inspected; not a fresh proof certification",
+      "original_source": "research/2026-11-04-window/regularization_full_latent_entropy_deficit.md",
+      "original_audit_paths": [
+        "research/2026-11-04-window/core_audit_full_latent_entropy_deficit.md"
+      ]
     },
     {
       "id": "REG-NL",
       "claim_kind": "restricted_regularity",
       "repository_claim_status": "reported_proved_in_scope",
-      "source": "near_local_exact_target_corollary_20261026b.md",
+      "source": "research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md",
       "source_blob": "bb2b49a6f8421da2b1f8f40affb84e95fa748009",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "audit_paths": [
-        "near_local_chain_fresh_audit_20261027a.md"
+        "research/legacy-root/notes/2026-10-27a/near_local_chain_fresh_audit_20261027a.md"
       ],
       "audit_blobs": [
         "cbe11c4e743ce0feb0936271858df6a4984d5fdd"
@@ -295,18 +354,22 @@
       "scope_and_open_obligations": "s_bar(d,lambda,Lambda)<s<1; fixed tuple, existential near-local threshold",
       "audit_evidence": "Fresh audit reconstructs the named NLB/VP/NTC chain; later Nov 2 recovery also reconciles its exact original-domain scope.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "near_local_exact_target_corollary_20261026b.md",
+      "original_audit_paths": [
+        "near_local_chain_fresh_audit_20261027a.md"
+      ]
     },
     {
       "id": "REG-SC",
       "claim_kind": "restricted_regularity",
       "repository_claim_status": "reported_proved_in_scope",
-      "source": "small_contrast_holder.md",
+      "source": "research/legacy-root/notes/undated/small_contrast_holder.md",
       "source_blob": "7aef75dccbcd68275be69ba320bcf6bf25f04c4b",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "audit_paths": [
-        "small_contrast_holder_audit.md",
-        "small_contrast_independent_audit.md"
+        "research/legacy-root/notes/undated/small_contrast_holder_audit.md",
+        "research/legacy-root/notes/undated/small_contrast_independent_audit.md"
       ],
       "audit_blobs": [
         "140846a8facdb28d190459830405740007db4e03",
@@ -315,17 +378,22 @@
       "scope_and_open_obligations": "Lambda/lambda sufficiently near 1 at every stable order; unrestricted measurable base/radial/angular dependence",
       "audit_evidence": "Audits freeze proof blob 4962c5331f142199a498714e2e0ec9a2bd78e2bb; current proof states its later change is status text only.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "small_contrast_holder.md",
+      "original_audit_paths": [
+        "small_contrast_holder_audit.md",
+        "small_contrast_independent_audit.md"
+      ]
     },
     {
       "id": "REG-HF",
       "claim_kind": "restricted_regularity",
       "repository_claim_status": "reported_proved_in_scope",
-      "source": "hilbert_factorization_holder_corollary_20261027a.md",
+      "source": "research/legacy-root/notes/2026-10-27a/hilbert_factorization_holder_corollary_20261027a.md",
       "source_blob": "91d0e17d7e2a61655f7f81243d59059d028f830a",
       "source_commit": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
       "audit_paths": [
-        "hilbert_factor_holder_closure_independent_audit_20261027a.md"
+        "research/legacy-root/notes/2026-10-27a/hilbert_factor_holder_closure_independent_audit_20261027a.md"
       ],
       "audit_blobs": [
         "d90945d607b1d944bc9883cee3c8f211d4e1cc13"
@@ -333,7 +401,11 @@
       "scope_and_open_obligations": "k=<b(t,x,v),c(t,w)> on separable H, strongly measurable, bounded product norm R_H; c even; constants retain R_H",
       "audit_evidence": "Audit names exactly current HHC blob 91d0e17d7e2a61655f7f81243d59059d028f830a and THF dependency.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "hilbert_factorization_holder_corollary_20261027a.md",
+      "original_audit_paths": [
+        "hilbert_factor_holder_closure_independent_audit_20261027a.md"
+      ]
     },
     {
       "id": "REG-RF",
@@ -351,7 +423,11 @@
       "scope_and_open_obligations": "Finite N arbitrary measurable radial pieces; constants retain N; N-uniform theorem equivalent to full target",
       "audit_evidence": "Historical scoped manuscript closure review; consult RESULTS.md and audit README for incorporated corrections, not exact-current-byte certification.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "research/2026-10-28/manuscripts/nonperturbative_all_order_kinetic_regularity.tex",
+      "original_audit_paths": [
+        "research/2026-10-28/audits/np_closure_scoped_review.md"
+      ]
     },
     {
       "id": "REG-HILBERT-DIRECTION",
@@ -371,7 +447,12 @@
       "scope_and_open_obligations": "Direction-indexed Hilbert coefficient budget, time-varying baseline/radial vectors, fixed bound M; distinguish single-global-label HHC",
       "audit_evidence": "Historical manuscript scoped reviews; final theorem incorporates corrections.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "research/2026-10-28/manuscripts/infinite_radial_fields_kinetic_regularity.tex",
+      "original_audit_paths": [
+        "research/2026-10-28/audits/continuation_radial_audit1.md",
+        "research/2026-10-28/audits/continuation_radial_audit2.md"
+      ]
     },
     {
       "id": "REG-DINI",
@@ -389,7 +470,11 @@
       "scope_and_open_obligations": "Bounded Hilbert factor plus uniform square-Dini increment remainder; constants retain norms",
       "audit_evidence": "Audit explicitly names current proof blob 33be1fbd4882c82c9ad125709b199092016940f8, including the strict-enlargement addition.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "research/2026-10-28-window/entropy_approximation_square_dini_holder.md",
+      "original_audit_paths": [
+        "research/2026-10-28-window/entropy_approximation_square_dini_holder_audit.md"
+      ]
     },
     {
       "id": "REG-LOGWINDOW",
@@ -407,7 +492,11 @@
       "scope_and_open_obligations": "Common deterministic increment envelope with bounded square mass on sufficiently long log windows; exact proof's norm/window parameters retained",
       "audit_evidence": "Audit path verified; precise frozen-source relation should be read before relying on this extension.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "research/2026-10-28-window/entropy_approximation_sliding_log_square_holder.md",
+      "original_audit_paths": [
+        "research/2026-10-28-window/counterexample_probe_sliding_log_square_audit.md"
+      ]
     },
     {
       "id": "REG-SPARSE",
@@ -427,7 +516,12 @@
       "scope_and_open_obligations": "Globally shared radial-band geometry, fixed log widths and sufficiently separated gaps; not arbitrary full-amplitude all-scale radial variation",
       "audit_evidence": "Independent/adversarial audit paths verified in tree; preserve restricted-TVA dependence.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "research/2026-10-28-window/entropy_approximation_sparse_annulus_holder.md",
+      "original_audit_paths": [
+        "research/2026-10-28-window/sparse_annulus_holder_independent_audit.md",
+        "research/2026-10-28-window/counterexample_probe_sparse_annulus_adversarial_audit.md"
+      ]
     },
     {
       "id": "REG-PSH",
@@ -445,7 +539,11 @@
       "scope_and_open_obligations": "Stationary f(q,v), q=e.x one active position coordinate; arbitrary velocity dimension and full admissible rows",
       "audit_evidence": "Audit names exactly current proof blob ca515cb48068f2035f7e33d02cae35c98bcd2384; NO_GAP_FOUND in PSH1–7.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "research/2026-10-28-window/planar_stationary_holder_all_velocity_dimensions.md",
+      "original_audit_paths": [
+        "research/2026-10-28-window/label_rigidity_planar_stationary_audit.md"
+      ]
     },
     {
       "id": "REG-APH",
@@ -463,7 +561,11 @@
       "scope_and_open_obligations": "Solution f=F(a t+b.x,v); uniform a,b; not arbitrary spacetime dependence",
       "audit_evidence": "Proof/audit names verified; avoid confusing with older similarly named coefficient-class root files.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "research/2026-10-28-window/label_rigidity_affine_phase_holder.md",
+      "original_audit_paths": [
+        "research/2026-10-28-window/counterexample_probe_affine_phase_holder_audit.md"
+      ]
     },
     {
       "id": "REG-QPU",
@@ -483,7 +585,12 @@
       "scope_and_open_obligations": "K=κ(x1+a t+q t²/2, v+q t e1,w); no separate t or transverse x or original v1; structural constants uniform a,q",
       "audit_evidence": "Independent audit names exactly current QPU blob 76854a5661090e143c4a901cb9b3ad00353703fb.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "research/2026-10-28-continuation/quadratic_phase_uniform_exact_holder.md",
+      "original_audit_paths": [
+        "research/2026-10-28-continuation/quadratic_uniform_accelerated_holder_independent_audit.md",
+        "research/2026-10-28-continuation/quadratic_uniform_root_audit.md"
+      ]
     },
     {
       "id": "REG-APP",
@@ -503,7 +610,12 @@
       "scope_and_open_obligations": "Nonzero polynomial P(t,x,v) degree≤D; each component of P≠0 has coefficient κ_C(a_C t+b_C.x,v,w) for full receiving row; constants retain D",
       "audit_evidence": "Independent audit reconstructs precise APP statement and raw/limiting-clock and killing-domain clarification.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "research/2026-10-28-continuation/late_algebraic_phase_pasting_exact_holder.md",
+      "original_audit_paths": [
+        "research/2026-10-28-continuation/algebraic_phase_pasting_independent_audit.md",
+        "research/2026-10-28-continuation/algebraic_phase_pasting_root_audit.md"
+      ]
     },
     {
       "id": "REG-NFH",
@@ -521,7 +633,11 @@
       "scope_and_open_obligations": "K=κ(t,x+(S−tI)v,w), no separate v; S real normal; similarity variant pays condition number",
       "audit_evidence": "Audit names exactly current NFH blob 9e7210dadbf55a100d7afb4a9daf27231bc290d5; NFH1 and precisely quantified NFH5.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "research/2026-10-28-continuation/normal_focal_kernel_exact_holder.md",
+      "original_audit_paths": [
+        "research/2026-10-28-continuation/normal_focal_holder_coupling_audit.md"
+      ]
     },
     {
       "id": "REG-REF",
@@ -547,7 +663,15 @@
       "scope_and_open_obligations": "One additive reference, quadratic discrepancy; theta=1 gives alpha*=sigma/(1+sigma) with C[(1+B)M+H]; theta<1 every alpha<alpha*, log-modulus subtleties remain",
       "audit_evidence": "Synthesis has multiple independently audited exact inputs, listed in its final section. Do not claim any one listed audit covers every later line of the synthesis.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "research/2026-11-03-window/root_reference_class_holder_synthesis.md",
+      "original_audit_paths": [
+        "research/2026-11-03-window/pairing_audit_quadratic_reference_classical_holder.md",
+        "research/2026-11-03-window/alternative_audit_reference_kato_holder.md",
+        "research/2026-11-03-window/alternative_audit_kato_interpolation_and_budget_scaling.md",
+        "research/2026-11-03-window/alternative_audit_weak_tail_endpoint_holder.md",
+        "research/2026-11-03-window/root_audit_kato_iteration_and_additive_endpoint.md"
+      ]
     },
     {
       "id": "REG-DVS",
@@ -565,7 +689,13 @@
       "scope_and_open_obligations": "Exact local moving regular-simplex solution symmetry; C1 b,O; |b|≤1/8; div b≤dL; constants pay (1+L)^(beta/sigma)",
       "audit_evidence": "Audit names exactly current DVS blob 6aab0c54918d2ab31deb1f6f6df744314ce6fde2.",
       "inherited_from_main": "3a339cb02ff17627835fc1773b24c6b6ffbb56cd",
-      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls"
+      "organization_review": "Primary scope and cited review routing inspected selectively; exact-version qualification in audit_evidence controls",
+      "original_source": "research/2026-11-03-evening/root_simplex_symmetry_one_sided_divergence.md",
+      "original_audit_paths": [
+        "research/2026-11-03-evening/counter_audit_simplex_one_sided_divergence.md"
+      ]
     }
-  ]
+  ],
+  "path_context": "source and audit_paths are current physical locations; original_source and original_audit_paths retain paths at source_commit. Hashes, claim scope and audit evidence are unchanged.",
+  "migration_manifest": "docs/research/migration-2026-11-05/files.jsonl"
 }
