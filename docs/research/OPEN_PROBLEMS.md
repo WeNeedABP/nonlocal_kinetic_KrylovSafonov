@@ -6,11 +6,11 @@
 
 **Priority:** primary continuation recommended by the latest handoffs.
 
-**Already available:** synchronized native limits and finite-level separation (FLR), bounded decaying additive source (LPB), initialization on the same actual receiving fiber (CFE), and genuine finite contacts for each color in every buffered future interval (FCE).
+**Already available:** synchronized native limits and finite-level separation (FLR), bounded decaying additive source (LPB), initialization on the same actual receiving fiber (CFE), and genuine finite contacts for each color in every buffered future interval (FCE). The 5 November [GMT/SPC/GBR/CML chain](../../research/2026-11-05-native-overlap/README.md) adds simultaneous minimum fibers, the full minimum-defect measure, arbitrarily late fixed blocks with bounded selected relative heights, and uniformly confined natural-scale initial phase centers with one common receiving ball. MDS strengthens physical separation but retains its rescaling debit.
 
 **Missing statement:** a source-controlled spatial propagation or viable correspondence theorem giving an intersection of the two genuine finite lower-contact projections at one common spacetime point, with finite height and the original receiver structure retained.
 
-**Concrete next test:** write a quantitative propagation statement on one buffered compact, keeping the contact constant and steering parameter fixed before the native index limit. Track exactly which endpoint correspondences preserve the source/height budget. Determine whether their projected images must overlap.
+**Concrete next test:** prove an interaction or coverage statement for the CML/GBR uniformly confined, common-ball selected families on one fixed buffered block. Keep steering parameters fixed before the native limit. Determine whether failure of coverage forces actual receiving/pressure work, or whether source-paid rendezvous contradicts MDS's physical finite-level separation.
 
 **Acceptance:** genuine finite contacts over the same \((t,x)\), or another rigorously proved implication yielding intersecting finite loci and the existing separation contradiction. Constants and parameter order must permit the target normalization.
 

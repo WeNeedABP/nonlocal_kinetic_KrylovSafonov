@@ -6,12 +6,15 @@ PROJECT_STATE_AND_TARGET_VERSION: ACTIVE RESEARCH; exact Target v1 UNRESOLVED.
 
 REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov.
 SOURCE_MAIN_COMMIT: 8a4de38661f3fbb25ac5ae613f63a1bc90751685.
-WORKING_BRANCH: research/2026-11-05-native-overlap; upstream origin/main.
+WORKING_BRANCH: research/2026-11-05-native-overlap; upstream origin/research/2026-11-05-native-overlap.
 GIT_SYNC: COMMIT_AND_PUSH, authorized by current launch; no force updates.
 OBSERVED_START: 2026-11-05 20:48:53 UTC (21:48:53 Europe/Zurich).
 FIXED_DEADLINE: 2026-11-06 06:48:53 UTC (07:48:53 Europe/Zurich).
 PROJECT_WINDOW_BUDGET: NEW 10 hours including orientation; this explicit value controls over later four-hour wording. Preserve this deadline across resumptions.
-ACTUAL_MODE: interactive execution with tools, computation and independent workers.
+ACTUAL_MODE: active interactive execution with tools and actual workers; no end-of-window handoff.
+LAST_OBSERVED_CLOCK: 2026-11-05 21:40:09 UTC, elapsed 51 minutes 16 seconds from the fixed start.
+PUBLISHED_MILESTONE_1: b93ceaa68b314bea64e36961b26708a4cd81d870; remote readback verified, all 5,263 inherited non-navigation files unchanged.
+CURRENT_PUBLICATION: second audited milestone prepared; consult actual branch HEAD for its resulting commit.
 ACCESS: authenticated GitHub connector; direct Git clone lacks credentials; authentic sparse checkout reconstructed from verified Git objects.
 PREVIOUS_CHECKPOINT: research/2026-11-05-native-overlap/initial_checkpoint.md.
 
@@ -33,17 +36,28 @@ Supporting gate OPEN-2: pay loss of endpoint coverage using original receiving w
 
 NEXT_ACTION: formulate and test finite-height propagation on a buffered compact with steering parameters fixed before the native limit. Determine whether lower-contact receiving integrability forces a spatial set with interior or a common projection. Do not infer this from endpoint tubes or arbitrary convexification; divergent steering height does not close the gate.
 
-## New supported result and active obligations
+## Audited progress and exact remaining obligations
 
-MTP: the merged time–phase barrier gives the globally decaying source `C/(2+t)` for the same native positive limit class. Proof: `research/2026-11-05-native-overlap/notes/native_overlap_merged_time_phase_barrier.md`, blob `b44b21627a56a54f3dcba9c6a8ce1b21124ad63b`. Root independent reconstruction: `research/2026-11-05-native-overlap/audits/root_audit_merged_time_phase_barrier.md`, blob `94ea913f5a6aa9c976bdedf4d62247590dcb7277`, NO_GAP_FOUND in the scoped auxiliary result. The limiting source budget is logarithmic at each fixed horizon; growing-horizon diagonals remain separate.
+The current directory’s README and SOURCE_INDEX record exact source/audit versions. All results below are auxiliary, conditional on the preserved native failure reduction; none resolves the original estimate.
 
-LNC: audited source-paid logarithmic near-collision bound for actual NET/RTP paths; `notes/root_logarithmic_near_collision_budget.md`, blob `328b3ae71a3e28ce788c4cd4611d394df500bdce`. Independent audit: `audits/receiving_geometry_audit_logarithmic_near_collision.md`, NO_GAP_FOUND in its stated scope. It does not exclude isolated crossings. Native-minimum synchronization and a relative-minimum source ledger are being derived. The source improvement alone does not remove ODS's exponential deleted-tail cost.
+- MTP: the same original native rows and full receivers admit source C/(2+t), with logarithmic cumulative source after the native limit at each fixed horizon.
+- LNC: an integrated logarithmic near-collision bound holds on actual NET/RTP selected paths. Isolated crossings remain possible.
+- GMT: simultaneous global minimum fibers at common almost-everywhere times; same-epigraph identification of the minima; full positive defect measure A/(2+t) dt-Dm, including singular downward losses.
+- SPC/GBR: normalized phase-power confinement and arbitrarily late fixed good blocks with bounded total defect and uniformly bounded selected height relative to the minima. The actual minimum increments telescope before the native limit.
+- CML: the barrier’s retained negative transport pays every minimizing phase location at common good times. Both families initialize on one common absolute receiving velocity ball, with natural-scale compact centers. Their actual selected ledger retains both receiving curvature and pressure.
+- MDS: a fixed mass multiplier L gives shifted-minimum upper growth coefficient epsilon_L=O(L^-sigma). Retaining exact barrier credit yields physical relative-level separation. The rescaled logarithm still loses log L+(1/sigma)log(2+t), and downward minimum variation is not assumed small.
+- KJN: actual conservative full-tail jump laws with fixed ellipticity and the same smooth positive density obstruct the specified fine-Gaussian covariance telescope. This is not a target counterexample and has no fixed coarse observation.
+- KJC: adding one fixed transported coarse Gaussian velocity observation to that entire KJN family bounds its logarithmic loss by C(h_*^(1/sigma)+sum rho_j), uniformly in N. The exact shell resonance has summable width. This family-specific result supplies no general occupation theorem.
 
-## Workers and artifacts
+MAIN_UNPAID_OBLIGATION: prove a source-paid interaction or coverage theorem for the CML/GBR uniformly confined, common-ball, bounded-relative-height selected families. The original source must pay any new paths or receiving-image expansion. Do not import an arbitrary convexified inclusion’s endpoints, or assign ordinary-time receiving bounds to isolated collision traces.
 
-Parent owns checkpoint/navigation and final target audit. Workers native_overlap and receiving_geometry handle distinct mathematical subproblems. Worker repository_setup completed verified sparse Git access and is now testing an actual-law covariance-telescope obstruction against the Hao–Zhang transfer route.
+NEXT_EXECUTABLE_ACTION: test whether failed finite-height coverage forces a debit in CML19 beyond the available curvature/pressure budget; in parallel test repeated actual selected rendezvous against MDS physical separation. The actual-law alternative now asks for a coarse-observation estimate with a native-paid mixing norm, rather than one depending on smooth-density derivatives.
 
-Root README.md is the established concise overview. New work belongs in research/2026-11-05-native-overlap/. The MTP auxiliary result above is audited; the exact target remains unresolved. Historical checkpoints and source bytes remain preserved. First milestone publication is being prepared.
+## Active work and preservation
+
+Root owns checkpoint/navigation/publication and whole-target audit. Worker native_overlap studies physical-separation interaction; receiving_pressure studies general source payment of branching; kjn_audit studies coarse observation beyond the constructed smooth-density family. Prior setup work established verified sparse Git access.
+
+New source notes and version-specific audits are in research/2026-11-05-native-overlap/. Exact initial navigation is preserved there. Historical source files remain unchanged. A new explicitly dated catalog snapshot will cover the newly published milestone; the older catalog remains a frozen historical inventory. The fixed deadline above has not been extended.
 
 ## Exact target
 

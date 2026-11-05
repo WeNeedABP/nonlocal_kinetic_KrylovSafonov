@@ -10,7 +10,25 @@ The current continuation is on `research/2026-11-05-native-overlap`; the new win
 
 The [merged time–phase barrier](../../research/2026-11-05-native-overlap/notes/native_overlap_merged_time_phase_barrier.md) improves LPB: inserting `(2+t)^(1/sigma)` inside the radial phase mass gives `T h_i+M^-h_i<=C/(2+t)` for the synchronized positive native limits. It retains the original rows and full receiving values. The [root reconstruction](../../research/2026-11-05-native-overlap/audits/root_audit_merged_time_phase_barrier.md) found no gap in this auxiliary scope. The integrated source is `C log((2+H)/2)` only after the native limit at fixed H.
 
-A [logarithmic near-collision bound](../../research/2026-11-05-native-overlap/notes/root_logarithmic_near_collision_budget.md) has a [matching independent audit](../../research/2026-11-05-native-overlap/audits/receiving_geometry_audit_logarithmic_near_collision.md) finding no gap in its stated scope. It applies to the actual fixed-radius NET/RTP selected-path class and does not exclude isolated crossings. Synchronization of minimum contacts and their defect measure is under active investigation. These additions do not close OPEN-1. ODS already had a logarithmic horizon range cost; its exponential deleted-tail potential remains.
+A [logarithmic near-collision bound](../../research/2026-11-05-native-overlap/notes/root_logarithmic_near_collision_budget.md) has a [matching independent audit](../../research/2026-11-05-native-overlap/audits/receiving_geometry_audit_logarithmic_near_collision.md) finding no gap in its stated scope. It applies to the actual fixed-radius NET/RTP selected-path class and does not exclude isolated crossings.
+
+The subsequent audited positive chain is:
+
+| Result | New supported interface | Limit retained |
+|---|---|---|
+| [GMT](../../research/2026-11-05-native-overlap/notes/native_overlap_global_minimum_time_budget.md) | Both native global minimum fibers have receiving budgets at common almost-everywhere times. Their limiting minima are identified with the same epigraph limits. | The full positive defect measure includes singular downward minimum losses. |
+| [SPC](../../research/2026-11-05-native-overlap/notes/native_overlap_scaled_power_confinement.md) and [CML](../../research/2026-11-05-native-overlap/notes/receiving_geometry_coercive_minimum_location.md) | A normalized phase-power barrier has source `C/(2+t)` and favorable location pressure. The same defect pays every minimizing phase at common good times. | Uniform natural-scale compactness is a good-time conclusion, not an all-time one. |
+| [GBR](../../research/2026-11-05-native-overlap/notes/receiving_geometry_good_blocks_relative_envelopes.md), strengthened by CML | Arbitrarily late fixed blocks have uniformly bounded defect, selected relative height, and receiving averages on one common absolute velocity ball. | Source/receiver parameters and the block precede the native limit. Endpoint tubes still do not prove coverage. |
+| [MDS](../../research/2026-11-05-native-overlap/notes/native_overlap_mass_dilation_exact_separation.md) | A fixed mass dilation makes the shifted-minimum upper growth coefficient arbitrarily small; exact barrier credit improves physical finite-level separation. | The logarithmic kinetic rescaling debit survives, and downward minimum variation can remain substantial. |
+
+Every entry has a version-matched independent or root reconstruction in the
+[current source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md).
+The central unpaid step is interaction of the two uniformly confined,
+common-ball, bounded-relative-height selected families. These additions do
+not close OPEN-1. ODS already had a logarithmic horizon range cost; its
+exponential deleted-tail potential remains.
+
+Separately, [KJN](../../research/2026-11-05-native-overlap/notes/krylov_jump_actual_forward_null_telescope_obstruction.md), with [independent audit](../../research/2026-11-05-native-overlap/audits/kjn_independent_audit.md), constructs actual conservative kinetic jump laws with fixed ellipticity and exactly the same smooth positive density, while a specified fine-Gaussian covariance-label telescope has loss growing linearly in the number of scales. It blocks that method premise under actual evolution alone. It does not refute occupation regularity or the classical target, and does not include a fixed coarse velocity observation.
 
 ## The most concrete current gap
 

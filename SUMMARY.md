@@ -1,8 +1,8 @@
 # Research summary — active continuation, 5 November 2026
 
-**Target v1 remains UNRESOLVED.** The current work is [research/2026-11-05-native-overlap](research/2026-11-05-native-overlap/README.md), with [its concise source index](research/2026-11-05-native-overlap/SOURCE_INDEX.md). MTP is an audited auxiliary improvement to the native source: `C/(2+t)` globally, giving a logarithmic cumulative source after the native limit at each fixed horizon. Finite-height spatial overlap remains open. LNC has a matching independent audit in its selected-path scope; synchronized minimum and relative-minimum arguments are in progress.
+**Target v1 remains UNRESOLVED.** The current work is [research/2026-11-05-native-overlap](research/2026-11-05-native-overlap/README.md), with [exact source/audit identities](research/2026-11-05-native-overlap/SOURCE_INDEX.md). The audited MTP/GMT/SPC/GBR/CML chain now gives simultaneous minimum fibers, the full defect measure, fixed good blocks with bounded selected relative heights, and uniformly confined initial centers with one common receiving ball. Finite-height spatial interaction remains open. MDS improves physical separation while retaining rescaling loss. KJN and KJC precisely distinguish failure of one fine covariance telescope from summability for that same family after fixed coarse observation.
 
-The new fixed window and exact target are retained in [checkpoint.md](checkpoint.md). The frozen catalog below covers the historical snapshot, not these new files. New sources are separately versioned in the current source index. The prior root summary is preserved in the new directory.
+The fixed new window and verbatim exact target remain in [checkpoint.md](checkpoint.md). The first milestone was pushed as b93ceaa; the next audited milestone is being published. Research is continuing. The older catalog below is historical, and new source identities are in the current source index.
 
 ## Inherited organization index
 
@@ -24,7 +24,7 @@ The [catalog](docs/research/catalog/README.md) inventories all 5,229 source file
 Entries below identify exact current bytes of the maintained navigation and exact archived originals. Historical research-file summaries remain in the catalog and original dated indexes. Whole-repository mathematical review is not claimed.
 
 FILE: README.md
-SOURCE_HASH: fdef70bf7d57d3eb420b76287f74af7eb30c0a44
+SOURCE_HASH: a38fbb0648ccc9bff10797fc843591a4d34d36fb
 SUMMARY: Current project entry point, unresolved target, latest native overlap gap, navigation and preservation scope.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
@@ -36,8 +36,8 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; 
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: checkpoint.md
-SOURCE_HASH: 8d635465682a5a480f91980e4df5054f5480a427
-SUMMARY: Active 5 November checkpoint with fixed new window, verbatim exact target, audited MTP source improvement, LNC draft and live mathematical obligations.
+SOURCE_HASH: 7fd52fcec364db0586b1a36f70f786268bb2f046
+SUMMARY: Active 5 November checkpoint with fixed window, verbatim target, audited minimum/common-receiver chain, covariance tests and exact unpaid interaction gate.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
 
@@ -54,7 +54,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; 
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: docs/research/CURRENT_STATE.md
-SOURCE_HASH: b981a764189a8d3e9fa7653a24e98a36c2280dba
+SOURCE_HASH: 8fd506e780994f42c447c5d4828ff6e51311704e
 SUMMARY: Latest FLR/LPB/CFE/FCE finite-height spatial overlap gate; actual-law and signed-core alternatives; corrected CFE/RTP scopes. Target remains unresolved.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
@@ -72,7 +72,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; 
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: docs/research/OPEN_PROBLEMS.md
-SOURCE_HASH: 2b67291c877c52ff8914254789df8a2f0705243c
+SOURCE_HASH: be85bc56fbe35803bbd29f35b49b6ddc9e1c6fe6
 SUMMARY: OPEN-1 through OPEN-6: native overlap, receiving-work geometry, full-tail actual laws, signed covariance/trace, invariant-weight scope audit and final target assembly.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.

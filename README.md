@@ -21,7 +21,9 @@ This navigation was organized on **5 November 2026** from main `3a339cb0` and th
 
 ## Latest research frontier
 
-**Active continuation, 5 November:** [the current research directory](research/2026-11-05-native-overlap/README.md) records a new merged time–phase barrier. Its audited conditional native reduction has the globally decaying source `C/(2+t)`, so its fixed-horizon limiting source budget is logarithmic. [Proof](research/2026-11-05-native-overlap/notes/native_overlap_merged_time_phase_barrier.md) · [independent reconstruction](research/2026-11-05-native-overlap/audits/root_audit_merged_time_phase_barrier.md). Spatial finite-height overlap is still open.
+**Active continuation, 5 November:** [the current research directory](research/2026-11-05-native-overlap/README.md) records an audited chain from the source `C/(2+t)` to simultaneous minimum fibers, their full defect measure, bounded relative-height paths on fixed late blocks, and uniformly bounded natural-scale initial phase centers. [The coercive minimum-location proof](research/2026-11-05-native-overlap/notes/receiving_geometry_coercive_minimum_location.md) pays a common receiving ball for both colors; [its audit](research/2026-11-05-native-overlap/audits/root_audit_coercive_minimum_location.md) retains the precise selected-path scope. The missing step is now interaction or coverage of these two budgeted families.
+
+An audited mass-dilation calculation improves physical finite-level separation while retaining the kinetic rescaling loss. An independent actual-law construction obstructs one fine-Gaussian covariance telescope; it is not a counterexample to the target. Exact proof/audit versions and limitations are in the current directory's [source index](research/2026-11-05-native-overlap/SOURCE_INDEX.md).
 
 The late 4 November work constructs synchronized native limits, stronger source barriers, receiving-fiber initialization, and genuine finite contacts for each color. **The central remaining step is source-controlled spatial overlap of the two finite-height lower-contact projections.** Contact existence and endpoint tubes alone do not prove that overlap.
 
