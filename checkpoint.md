@@ -12,9 +12,11 @@ OBSERVED_START: 2026-11-05 20:48:53 UTC (21:48:53 Europe/Zurich).
 FIXED_DEADLINE: 2026-11-06 06:48:53 UTC (07:48:53 Europe/Zurich).
 PROJECT_WINDOW_BUDGET: NEW 10 hours including orientation; this explicit value controls over later four-hour wording. Preserve this deadline across resumptions.
 ACTUAL_MODE: active interactive execution with tools and actual workers; no end-of-window handoff.
-LAST_OBSERVED_CLOCK: 2026-11-05 21:40:09 UTC, elapsed 51 minutes 16 seconds from the fixed start.
+LAST_OBSERVED_CLOCK: 2026-11-05 22:48:44 UTC, elapsed 1 hour 59 minutes 51 seconds from the fixed start. Work continues; this is not an end boundary.
 PUBLISHED_MILESTONE_1: b93ceaa68b314bea64e36961b26708a4cd81d870; remote readback verified, all 5,263 inherited non-navigation files unchanged.
-CURRENT_PUBLICATION: second audited milestone prepared; consult actual branch HEAD for its resulting commit.
+PUBLISHED_MILESTONE_2: 959cde99729f511cc6d5b5e7b9a63c9c71a4cafa; remote full-tree verification retained every unrelated file.
+PUBLISHED_CATALOG: 6d33790bb633cf4aac1727c1a0bd931cb95a1c59; complete dated snapshot of all 5,292 files at milestone two, including explicitly selective summary coverage.
+CURRENT_PUBLICATION: third audited milestone prepared; consult actual branch HEAD for its resulting commit. Current pre-publication HEAD is 6d33790bb633cf4aac1727c1a0bd931cb95a1c59.
 ACCESS: authenticated GitHub connector; direct Git clone lacks credentials; authentic sparse checkout reconstructed from verified Git objects.
 PREVIOUS_CHECKPOINT: research/2026-11-05-native-overlap/initial_checkpoint.md.
 
@@ -34,7 +36,7 @@ Primary gate OPEN-1: source-controlled spatial overlap of genuine finite lower-c
 
 Supporting gate OPEN-2: pay loss of endpoint coverage using original receiving work. RTD/RTP currently cover specified gaps only. OPEN-3 actual full-tail law overlap and OPEN-4 exact signed covariance/trace remain alternatives.
 
-NEXT_ACTION: formulate and test finite-height propagation on a buffered compact with steering parameters fixed before the native limit. Determine whether lower-contact receiving integrability forces a spatial set with interior or a common projection. Do not infer this from endpoint tubes or arbitrary convexification; divergent steering height does not close the gate.
+NEXT_ACTION: use the full native source at off-contact incoming receivers across a near-collision region. NFD now gives dense finite spatial projections at every positive time, but its height cost diverges like a power of inverse resolution. A receiver trace, persistent rendezvous or finite-center image estimate must do more than that density theorem. Do not infer overlap from disjoint dense F_sigma sets or isolated path crossings.
 
 ## Audited progress and exact remaining obligations
 
@@ -48,16 +50,22 @@ The current directory’s README and SOURCE_INDEX record exact source/audit vers
 - MDS: a fixed mass multiplier L gives shifted-minimum upper growth coefficient epsilon_L=O(L^-sigma). Retaining exact barrier credit yields physical relative-level separation. The rescaled logarithm still loses log L+(1/sigma)log(2+t), and downward minimum variation is not assumed small.
 - KJN: actual conservative full-tail jump laws with fixed ellipticity and the same smooth positive density obstruct the specified fine-Gaussian covariance telescope. This is not a target counterexample and has no fixed coarse observation.
 - KJC: adding one fixed transported coarse Gaussian velocity observation to that entire KJN family bounds its logarithmic loss by C(h_*^(1/sigma)+sum rho_j), uniformly in N. The exact shell resonance has summable width. This family-specific result supplies no general occupation theorem.
+- NFD/TPR: source-sensitive exact-time density of each finite spatial projection, with uniform r-dense level height M_H+C r^(-(d+sigma)); direct finite-height plane reach at some time. Genuine lower-contact projections are dense in spacetime, not proved dense at every fixed time. No finite-level interior or overlap follows.
+- BMS/PWS: Brownian integration smooths a strictly increasing autonomous scalar graph; genuine spatially dependent proximal graphs can keep disjoint occupations despite full finite fibers and all-moment budgets. The wall violates the original source at incoming receivers and is excluded by NFD for native limits.
+- GSP/FGR/GCF: exact Gibbs covariance-pressure and weak spacetime ledgers; arbitrarily large instantaneous expansion with zero receiving transport gap; Gaussian-center cofactors move signed source weights into explicit center faces. The complete third flux reconstructs an unpaid transformed center drift. Prescribed-path essential-source traces remain separate.
+- KCR/UCD: a fractional smoothing sum pays the fixed-coarse covariance telescope; an actual singular-phase proper class satisfies it. Every literal OEG constant-core law has a quantitative Lp bound paid by its last potential proposal, with polynomial core-radius cost. The cost is not uniform as the core vanishes.
+- KPG/KCT/KSE: an exact kinetic curve with ordinary projection/Fourier bounds defeats the coarse telescope with genuine annular labels, but fails their forward equation. One small power factor cancels the geometric sum only before Shannon normalization; variable-p bounds do not give uniform integrability.
 
 MAIN_UNPAID_OBLIGATION: prove a source-paid interaction or coverage theorem for the CML/GBR uniformly confined, common-ball, bounded-relative-height selected families. The original source must pay any new paths or receiving-image expansion. Do not import an arbitrary convexified inclusion’s endpoints, or assign ordinary-time receiving bounds to isolated collision traces.
 
-NEXT_EXECUTABLE_ACTION: test whether failed finite-height coverage forces a debit in CML19 beyond the available curvature/pressure budget; in parallel test repeated actual selected rendezvous against MDS physical separation. The actual-law alternative now asks for a coarse-observation estimate with a native-paid mixing norm, rather than one depending on smooth-density derivatives.
+NEXT_EXECUTABLE_ACTION: retain the off-contact receiver equation through a near-collision region and seek a source-paid trace or persistent rendezvous. In parallel test the finite-center GCF face/drift and actual forward-law conditional velocity nondegeneracy over positive physical time. KCR's sufficient smoothing norm, or a direct critical covariance payment, must be paid for those same native laws.
+ALTERNATIVE_ACTION: use the inherited determinant-weighted projected estimate PWI with a quantitative tail bound for conditional velocity covariance; retain physical time and actual full-tail jump dynamics. BPF's positive scalar flux does not turn its fractional-mass transport equation into a local kinetic diffusion.
 
 ## Active work and preservation
 
-Root owns checkpoint/navigation/publication and whole-target audit. Worker native_overlap studies physical-separation interaction; receiving_pressure studies general source payment of branching; kjn_audit studies coarse observation beyond the constructed smooth-density family. Prior setup work established verified sparse Git access.
+Root owns checkpoint/navigation/publication and whole-target audit. Worker native_overlap studies receiver-source traces and repeated rendezvous; receiving_pressure studies source-sensitive propagation and moving-boundary receiving traces; kjn_audit studies actual positive-time conditional anti-graph dynamics. Separate version-specific audits are preserved. Prior setup work established verified sparse Git access.
 
-New source notes and version-specific audits are in research/2026-11-05-native-overlap/. Exact initial navigation is preserved there. Historical source files remain unchanged. A new explicitly dated catalog snapshot will cover the newly published milestone; the older catalog remains a frozen historical inventory. The fixed deadline above has not been extended.
+New source notes and version-specific audits are in research/2026-11-05-native-overlap/. Exact initial navigation is preserved there. Historical source files remain unchanged. The completed catalog snapshot is docs/research/catalog-2026-11-05-milestone2/; newer sources are in the current source index. The fixed deadline above has not been extended. No complete target candidate or final execution boundary has occurred.
 
 ## Exact target
 

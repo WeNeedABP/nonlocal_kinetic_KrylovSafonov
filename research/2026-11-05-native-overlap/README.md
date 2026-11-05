@@ -22,6 +22,12 @@ orientation; no claim is made that this duration has already elapsed.
 | Mass dilation and exact separation (MDS) | Audited auxiliary lemma. Subtracting the exact scalar barrier gives an arbitrarily small upper growth coefficient for shifted minima; retained barrier credit strengthens physical separation. The kinetic rescaling debit remains. | [Proof](notes/native_overlap_mass_dilation_exact_separation.md); [root audit](audits/root_audit_mass_dilation_exact_separation.md). |
 | Fixed coarse observation (KJC) | Audited family-specific upper bound. Adding one fixed freely transported Gaussian velocity observation makes the entire KJN family’s logarithmic loss uniformly summable; the exact shell resonance is retained. | [Proof](notes/krylov_jump_fixed_coarse_observation_bound.md); [root reconstruction](audits/root_audit_fixed_coarse_observation_bound.md). |
 | Actual-law covariance challenge (KJN) | Audited method obstruction. Actual full-tail laws with one common smooth density defeat the specified fine-Gaussian covariance telescope. No coarse-observation or target counterexample follows. | [Proof](notes/krylov_jump_actual_forward_null_telescope_obstruction.md); [independent audit](audits/kjn_independent_audit.md). |
+| Exact-time finite projection density (NFD), with tilted plane reach (TPR) | Audited source-sensitive propagation. Every positive-time finite projection is dense; uniform radius-r approximation costs height O(r^(-(d+sigma))). No fixed finite-level interior or overlap follows. | [NFD](notes/receiving_geometry_dense_finite_spatial_projections.md), [audit](audits/root_audit_dense_finite_spatial_projections.md); [TPR](notes/native_overlap_tilted_minimum_plane_reach.md), [audit](audits/receiving_pressure_audit_tilted_plane_reach.md). |
+| Brownian autonomous smoothing and proximal wall (BMS/PWS) | Audited proper-class smoothing and obstruction. Brownian time integration smooths a strictly increasing scalar autonomous graph. Spatial feedback can preserve disjoint occupations with full finite fibers and all-moment budgets; the wall violates the original source at incoming receivers. | [BMS](notes/native_overlap_brownian_autonomous_monotone_smoothing.md), [audit](audits/receiving_pressure_audit_brownian_monotone_smoothing.md); [PWS](notes/native_overlap_proximal_wall_source_obstruction.md), [audit](audits/receiving_pressure_audit_proximal_wall.md). |
+| Gibbs pressure and Gaussian-center cofactors (GSP/GCF) | Audited exact identities. Signed means convert to positive center weights plus true center faces; the third flux reconstructs an unpaid transformed center drift. Essential source caps do not automatically hold on one prescribed contact path. | [GSP](notes/receiving_geometry_gibbs_spacetime_pressure_ledger.md), [audit](audits/native_overlap_audit_gibbs_pressure_and_free_transport.md); [GCF](notes/receiving_geometry_gibbs_center_cofactor_balance.md), [audit](audits/kjn_audit_gibbs_center_cofactor_balance.md). |
+| Free-transport Gibbs calibration (FGR) | Audited. Instantaneous Gibbs expansion can be arbitrarily large with zero receiving transport gap and bounded source. The integrated signed Jacobian remains small. | [Proof](notes/receiving_geometry_free_transport_gibbs_rate_calibration.md); [audit](audits/native_overlap_audit_gibbs_pressure_and_free_transport.md). |
+| Coarse fractional criterion and upper-core cost (KCR/UCD) | Audited sufficient criterion, including an actual singular-phase proper class. Literal OEG laws satisfy it at fixed core radius with polynomial cost r^(-d(sigma+2)(p-1)); the uniform core limit is unpaid. | [KCR](notes/krylov_jump_coarse_fractional_smoothing_criterion.md), [audit](audits/root_audit_coarse_fractional_smoothing_criterion.md); [UCD](notes/krylov_jump_upper_core_density_cost.md), [audit](audits/root_audit_phase_gain_and_upper_core_density.md). |
+| Kinetic curve and small-power tests (KPG/KCT/KSE) | Audited interface tests. Kinematics, ordinary projection concentration and Fourier decay do not pay the coarse telescope without actual forward dynamics. Varying p towards one does not give entropy or uniform integrability from the recorded bounds. | [KPG](notes/krylov_jump_phase_gain_calibration.md), [audit](audits/root_audit_phase_gain_and_upper_core_density.md); [KCT](notes/krylov_jump_coarse_kinetic_curve_obstruction.md), [audit](audits/root_audit_coarse_curve_telescope.md); [KSE](notes/krylov_jump_small_power_entropy_factor_ledger.md), [audit](audits/root_audit_small_power_entropy_factor.md). |
 
 ## Current bottleneck
 
@@ -30,15 +36,17 @@ lower-contact projections. The inherited FLR/CFE/FCE chain supplies separated
 finite sublevels, actual receiving fibers, and separate contacts. MTP improves
 the source cost; it does not fill the spatial gap.
 
-The next concrete action is to prove an interaction statement for the
-uniformly confined, common-ball CML/GBR selected families. Test whether
-failure of finite-height endpoint coverage forces a debit in their actual
-receiving/pressure ledger, or whether repeated source-paid rendezvous can
-contradict MDS's physical separation. No such interaction is proved yet.
+NFD now excludes open spatial walls. The next concrete action is to use the
+full native source at off-contact receivers across a near-collision region,
+or to pay the finite-center face and drift in GCF. Repeated isolated crossings
+and dense finite projections alone do not force interaction. The actual-law
+alternative asks for positive-time conditional velocity nondegeneracy or a
+direct coarse covariance payment using the forward jump equation.
 
-The first milestone is pushed at `b93ceaa68b314bea64e36961b26708a4cd81d870`
-on `research/2026-11-05-native-overlap`. The next audited milestone is being
-published. This is continuing research, not an end-of-window handoff.
+Published milestones are `b93ceaa` and `959cde9`; the complete milestone-two
+tree catalog was published as `6d33790`. The next audited mathematical
+milestone is being published on `research/2026-11-05-native-overlap`.
+This is continuing research, not an end-of-window handoff.
 
 ## Preserved limits and provenance
 

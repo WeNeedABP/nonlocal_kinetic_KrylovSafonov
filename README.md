@@ -15,19 +15,19 @@ This navigation was organized on **5 November 2026** from main `3a339cb0` and th
 | What has already been established, under which assumptions? | [Results by scope](docs/research/RESULTS.md) |
 | What approaches have been tried, and why did they stop? | [Approach ledger](docs/research/APPROACHES.md) |
 | What exact steps remain? | [Open obligations and acceptance criteria](docs/research/OPEN_PROBLEMS.md) |
-| Where is a particular proof, audit, experiment, or old checkpoint? | [Complete catalog](docs/research/catalog/README.md) and [chronological map](docs/research/TIMELINE.md) |
+| Where is a particular proof, audit, experiment, or old checkpoint? | [5 November milestone catalog](docs/research/catalog-2026-11-05-milestone2/README.md), [historical catalog](docs/research/catalog/README.md), and [chronological map](docs/research/TIMELINE.md) |
 | How should new work be recorded? | [AI instructions](AGENTS.md), [organization and maintenance](docs/research/ORGANIZATION.md), [research procedure](mathematical_research_goal.md) |
 | What was preserved, and what historical gaps exist? | [Provenance and preservation](docs/research/PROVENANCE.md) |
 
 ## Latest research frontier
 
-**Active continuation, 5 November:** [the current research directory](research/2026-11-05-native-overlap/README.md) records an audited chain from the source `C/(2+t)` to simultaneous minimum fibers, their full defect measure, bounded relative-height paths on fixed late blocks, and uniformly bounded natural-scale initial phase centers. [The coercive minimum-location proof](research/2026-11-05-native-overlap/notes/receiving_geometry_coercive_minimum_location.md) pays a common receiving ball for both colors; [its audit](research/2026-11-05-native-overlap/audits/root_audit_coercive_minimum_location.md) retains the precise selected-path scope. The missing step is now interaction or coverage of these two budgeted families.
+**Active continuation, 5 November:** the audited [native propagation theorem](research/2026-11-05-native-overlap/notes/receiving_geometry_dense_finite_spatial_projections.md) shows that each color's finite spatial projection is dense at every positive time. On a fixed compact region, radius-`r` approximation costs height at most `C r^(-(d+sigma))`. This uses actual minimum fibers and selected source-paid paths. The divergent height cost does not give finite-level interior or overlap; [the audit](research/2026-11-05-native-overlap/audits/root_audit_dense_finite_spatial_projections.md) keeps these distinctions explicit.
 
-An audited mass-dilation calculation improves physical finite-level separation while retaining the kinetic rescaling loss. An independent actual-law construction obstructs one fine-Gaussian covariance telescope; it is not a counterexample to the target. Exact proof/audit versions and limitations are in the current directory's [source index](research/2026-11-05-native-overlap/SOURCE_INDEX.md).
+The supporting chain supplies source `C/(2+t)`, the full minimum-defect measure, bounded relative-height paths on fixed late blocks, and common receiving-ball initialization. Brownian time integration smooths an autonomous scalar monotone graph, but a spatial wall calibration shows that graph and moment bounds alone do not handle native feedback. The original source at off-contact receiving velocities remains essential.
 
-The late 4 November work constructs synchronized native limits, stronger source barriers, receiving-fiber initialization, and genuine finite contacts for each color. **The central remaining step is source-controlled spatial overlap of the two finite-height lower-contact projections.** Contact existence and endpoint tubes alone do not prove that overlap.
+The alternative covariance route now has a [fractional coarse-observation criterion](research/2026-11-05-native-overlap/notes/krylov_jump_coarse_fractional_smoothing_criterion.md) and a quantitative constant-core density bound. Its radius cost is polynomial and still diverges. The Gibbs calculation retains exact center faces and a transformed center drift. These are auxiliary results with explicit open premises, not a target solution. Exact proof/audit pairs are in the [current source index](research/2026-11-05-native-overlap/SOURCE_INDEX.md).
 
-Actual envelope-law overlap and the exact signed finite-core response remain alternative routes. Each has an explicit unpaid interface. Read [CURRENT_STATE.md](docs/research/CURRENT_STATE.md) before choosing a route; [OPEN_PROBLEMS.md](docs/research/OPEN_PROBLEMS.md) gives concrete success and failure criteria.
+**The central remaining step is source-controlled spatial overlap at finite height.** Read [CURRENT_STATE.md](docs/research/CURRENT_STATE.md) and [OPEN_PROBLEMS.md](docs/research/OPEN_PROBLEMS.md) for the precise receiver-trace and actual-law conditional-velocity obligations.
 
 ## Find existing work
 
@@ -40,7 +40,7 @@ python tools/research_index.py search "near_local" --role audit-or-reconstructio
 python tools/research_index.py verify
 ~~~
 
-The catalog inventories **5,229 existing source files**. Search uses matching-version inherited summaries by default; historical versions remain available explicitly. File names and catalog roles are retrieval hints, never proof verdicts.
+The historical catalog inventories **5,229 source files**. The new [milestone-two snapshot](docs/research/catalog-2026-11-05-milestone2/README.md) inventories all **5,292 files** at commit `959cde9`, with its selective summary-import coverage explicitly recorded. Newer work is indexed in the current research directory. File names and catalog roles are retrieval hints, never proof verdicts.
 
 ## Preservation
 

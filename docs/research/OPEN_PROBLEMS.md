@@ -10,7 +10,9 @@
 
 **Missing statement:** a source-controlled spatial propagation or viable correspondence theorem giving an intersection of the two genuine finite lower-contact projections at one common spacetime point, with finite height and the original receiver structure retained.
 
-**Concrete next test:** prove an interaction or coverage statement for the CML/GBR uniformly confined, common-ball selected families on one fixed buffered block. Keep steering parameters fixed before the native limit. Determine whether failure of coverage forces actual receiving/pressure work, or whether source-paid rendezvous contradicts MDS's physical finite-level separation.
+**New propagation:** [NFD](../../research/2026-11-05-native-overlap/notes/receiving_geometry_dense_finite_spatial_projections.md), with [audit](../../research/2026-11-05-native-overlap/audits/root_audit_dense_finite_spatial_projections.md), proves each finite spatial projection dense at every positive time, with radius-r approximation at height O(r^(-(d+sigma))). It excludes open spatial walls. It does not put an open set inside any fixed finite level, synchronize lower-contact fibers, or force two dense F_sigma sets to intersect.
+
+**Concrete next test:** use the full off-contact receiving source across a near-collision region to obtain a stronger trace or finite-height propagation statement. Keep steering parameters fixed before the native limit. A successful estimate must improve on NFD's divergent height cost or directly produce a common genuine contact projection. Isolated crossing counts and the LNC logarithmic budget alone do not do this.
 
 **Acceptance:** genuine finite contacts over the same \((t,x)\), or another rigorously proved implication yielding intersecting finite loci and the existing separation contradiction. Constants and parameter order must permit the target normalization.
 
@@ -24,11 +26,11 @@
 
 **Missing statement:** show that general expansion of a viable/Gibbs endpoint image, or failure of finite-height coverage, forces a quantitatively payable receiving-transport gap or another part of original receiving work.
 
-**Concrete next test:** extend RTD's actual receiving-ball argument beyond its excluded affine smooth interpolation. Identify the required velocity ball along a true selected path and state a measurable selection with a fixed finite receiving radius before taking the native limit.
+**Concrete next test:** on a fixed finite center domain, combine the exact GSP/GCF Gibbs pressure and cofactor balance with CML's common receiving bound. Pay the center face, transformed center drift, original collision mean and inverse-covariance costs explicitly. [GCF](../../research/2026-11-05-native-overlap/notes/receiving_geometry_gibbs_center_cofactor_balance.md) organizes the third flux; it does not erase it for fixed or Brownian centers.
 
 **Acceptance:** a geometric implication whose entire height debit is controlled by native source/receiving budgets. It must apply to the native class, not an unrelated controlled-flow model.
 
-**Known failure test:** CFL constructs extra convexified paths with large height loss even when actual branches have zero loss. GEC produces a large receiving-image debit from an exponentially small initial preimage. An initial exceptional-set estimate or degree theorem without height control does not pay this.
+**Known failure test:** CFL constructs extra convexified paths with large height loss even when actual branches have zero loss. GEC produces a large receiving-image debit from an exponentially small initial preimage. FGR has arbitrarily large instantaneous Gibbs expansion, bounded source and zero receiving transport gap, while its signed integrated Jacobian is small. PWS shows that even full finite fibers and Brownian-proximal moment budgets cannot replace the native off-contact source. An initial exceptional-set estimate or degree theorem without height control does not pay the gate.
 
 **Read:** [RTD](../../research/2026-11-04-window/challenge_receiver_transport_damping.md), [RTP](../../research/2026-11-04-window/challenge_receiver_transport_path_budget.md), [CFL](../../research/2026-11-04-window/challenge_convexified_contact_flow_ledger.md), [GEC](../../research/2026-11-04-window/regularization_gibbs_endpoint_height_calibration.md), [late challenge handoff](../../research/2026-11-04-window/challenge_handoff_1541.md).
 
@@ -40,11 +42,11 @@
 
 **Missing statement:** positive common spatial occupation for the actual native/JSE/OEG laws at costs compatible with their decoder budget, or a quantitatively paid full-tail-to-diffusion/observation bridge.
 
-**Concrete next test:** choose one mechanism that changes an unpaid ODS term: full-tail-preserving observed compactness, a sharper large-jump/horizon estimate, or an explicit onset bound for the same cutoff class. State the entire parameter ledger before trying a diagonal limit.
+**Concrete next test:** use actual forward jump dynamics to prove positive-time conditional velocity nondegeneracy given the retained position, or directly pay the fixed-coarse covariance telescope. KCR gives an explicit sufficient fractional smoothing sum; UCD pays it for every fixed OEG core radius with polynomial deterioration. Neither supplies a uniform vanishing-core limit. BMS supplies qualitative overlap only in its autonomous scalar graph class.
 
 **Acceptance:** the same law, common physical time, common profile/decoder, actual full receiving tails, true exits, and quantitatively compatible limiting order produce a positive overlap lower bound exceeding the paid decoder error.
 
-**Known failure test:** a universal limiting floor with class-dependent onset is not uniform convergence. Weak path closeness does not transfer arbitrary Borel decoders. Conditioning on the whole variable infinite inner path is blocked by VCR. Repeating ODS's incompatible sufficient estimates does not advance the proof.
+**Known failure test:** a universal limiting floor with class-dependent onset is not uniform convergence. Weak path closeness does not transfer arbitrary Borel decoders. Conditioning on the whole variable infinite inner path is blocked by VCR. KCT defeats the coarse telescope with kinematics and ordinary concentration/Fourier estimates but deliberately fails the actual forward equation. KSE shows that cancelling one p-1 factor at the power level does not pay Shannon normalization or uniform integrability. Repeating ODS's incompatible estimates does not advance the proof.
 
 **Read:** [OEG](../../research/2026-11-04-window/regularization_upper_core_ordered_envelopes.md), [JSE](../../research/2026-11-04-window/core_joint_stable_envelope_actual_law.md), [UDR](../../research/2026-11-04-window/regularization_universal_diffusion_risk_floor.md), [ODS](../../research/2026-11-04-window/regularization_upper_core_diffusive_scale_ledger.md), [VCR](../../research/2026-11-04-window/regularization_variable_inner_clock_revelation.md), [regularization handoff](../../research/2026-11-04-window/regularization_handoff_1454.md).
 
