@@ -40,6 +40,12 @@ orientation; no claim is made that this duration has already elapsed.
 | Entropy sublevel localization and signed face test (ESC/GAV) | Audited pointwise confinement of covariance, mean and inverse center. Absolute spacetime center-face variation can nevertheless diverge under bounded actual sources for sigma<1/2; signed total remains bounded. | [ESC](notes/receiving_geometry_entropy_sublevel_center_compactness.md), [audit](audits/root_audit_entropy_sublevel_center_compactness.md); [GAV](notes/receiving_geometry_spacetime_center_face_variation.md), [audit](audits/root_audit_spacetime_center_face_variation.md). |
 | Refined posterior and exact projected/phase costs (NVR/NPI/NFI) | Audited stronger conditional exponents, projected Lp cost rho^(-2d(p-1)), entropy coefficient 2d and legitimate fine-phase coefficient 3d. These bounds still do not satisfy KCR or replace FHB's adverse information. | [NVR](notes/krylov_actual_short_history_posterior_refinement.md), [NPI](notes/krylov_actual_matched_scale_projected_integrability.md), [NFI](notes/krylov_actual_projected_gain_entropy_interface.md); [NPI audit](audits/root_audit_matched_scale_projected_integrability.md), [refinement/interface audit](audits/root_audit_posterior_refinement_and_entropy_interface.md). |
 
+| Actual transport and exponential full ledger (NTR/NEL) | Audited O(alpha) physical-flight W variation and retained reselection work; all positive height/curvature/color/center/flight terms have simultaneous exponential tails. The unweighted switch count still needs an unproved mesh relation. | [NTR](notes/native_overlap_transport_and_reselection_ledger.md), [audit](audits/root_audit_transport_and_reselection_ledger.md); [NEL](notes/receiving_geometry_native_exponential_positive_ledger.md), [audit](audits/root_audit_native_exponential_positive_ledger.md). |
+| Source-paid scalar outward fan (SOF) | Audited actual ordered scalar family with a common positive-probability range event, using a finite-radius minimum seed of subquadratic growth. Endpoint-map AC would imply overlap but is unproved. | [Proof](notes/native_overlap_scalar_source_paid_outward_fan.md); [audit](audits/root_audit_scalar_source_paid_outward_fan.md). |
+| Actual final-block comparison and native gate (QPS/QPE/QPD) | Audited actual Palm comparison and relative Lp on h=r^B, B>sigma+1; valid spatial decoder transfer. Unobserved affine-carrier error remains unpaid. | [QPS](notes/krylov_actual_core_palm_final_block_comparison.md), [QPE](notes/krylov_actual_core_palm_relative_power.md), [audit](audits/root_audit_constant_core_palm_comparison_and_power.md); [QPD](notes/krylov_actual_core_palm_native_decoder_gate.md), [audit](audits/root_audit_native_decoder_carrier_gate.md). |
+| Actual own-field source and ballistic transfer (QOC/QBT) | Audited own-phase deficit uniform in source age and fixed-positive-age spatial decoder fidelity. A nonnegative semiconcavity estimate pays ballistic tests; the tested macroscopic matching coefficients remain incompatible with the logarithmic gap. | [QOC](notes/krylov_actual_own_field_source_cohort_budget.md), [audit](audits/root_audit_own_field_source_cohort_budget.md); [QBT](notes/krylov_actual_ballistic_own_field_transfer.md), [audit](audits/root_audit_ballistic_own_field_transfer.md). |
+| Low-height signed cutoff balance (GLC) | Audited removal of the infinite center face under the complete drift. A genuine signed height-level contribution remains and has no covariance-based favorable sign. | [Proof](notes/receiving_geometry_legendre_height_cutoff_balance.md); [audit](audits/root_audit_legendre_height_cutoff_balance.md). |
+
 ## Current bottleneck
 
 Prove a source-controlled **finite-height spatial overlap** of the two native
@@ -47,18 +53,9 @@ lower-contact projections. The inherited FLR/CFE/FCE chain supplies separated
 finite sublevels, actual receiving fibers, and separate contacts. MTP improves
 the source cost; it does not fill the spatial gap.
 
-NFD now excludes open spatial walls. The next concrete action is to use the
-full native source at off-contact receivers across a near-collision region,
-or to pay the finite-center face and drift in GCF. Repeated isolated crossings
-and dense finite projections alone do not force interaction. NBG now adds an actual adaptive-curvature budget, while GSE identifies the
-precise positive signed debit that needs an upper bound. The actual-law
-alternative tests the matched-scale NVP covariance tail in PWI and KCR,
-retaining its deterioration as spatial blur vanishes.
+NFD excludes open spatial walls. The scalar next step is to prove AC, or a sufficient image-null-set property, for the actual SOF limiting ordered parameter fan using the full source. NTR isolates velocity reselection as the common-color trace problem, and NEL pays all its positive work with exponential tails. The actual-law route now has QOC fixed-age source fidelity; it still needs a spatial communication or unobserved carrier identity. GLC retains the signed level term in the Gibbs alternative.
 
-Published milestones are `b93ceaa`, `959cde9`, `73db292` and `d697a3e`; the
-complete milestone-two tree catalog was published as `6d33790`. The fifth
-audited mathematical milestone is being published on this same branch.
-This is continuing research, not an end-of-window handoff.
+Published mathematical milestones are b93ceaa, 959cde9, 73db292, d697a3e and 52a269c; the milestone-two catalog was published as 6d33790. The sixth audited milestone is being published on this same branch. Research continues within the fixed window; this is not an end-of-window handoff.
 
 ## Preserved limits and provenance
 

@@ -12,13 +12,14 @@ OBSERVED_START: 2026-11-05 20:48:53 UTC (21:48:53 Europe/Zurich).
 FIXED_DEADLINE: 2026-11-06 06:48:53 UTC (07:48:53 Europe/Zurich).
 PROJECT_WINDOW_BUDGET: NEW 10 hours including orientation; this explicit value controls over later four-hour wording. Preserve this deadline across resumptions.
 ACTUAL_MODE: active interactive execution with tools and actual workers; no end-of-window handoff.
-LAST_OBSERVED_CLOCK: 2026-11-06 00:49:07 UTC, elapsed 4 hours 00 minutes 14 seconds from the fixed start. Work continues within the authorized ten-hour window; this is not an end boundary.
+LAST_OBSERVED_CLOCK: 2026-11-06 01:31:09 UTC, elapsed 4 hours 42 minutes 16 seconds from the fixed start. Work continues; this is not an end boundary.
 PUBLISHED_MILESTONE_1: b93ceaa68b314bea64e36961b26708a4cd81d870; remote readback verified, all 5,263 inherited non-navigation files unchanged.
 PUBLISHED_MILESTONE_2: 959cde99729f511cc6d5b5e7b9a63c9c71a4cafa; remote full-tree verification retained every unrelated file.
 PUBLISHED_CATALOG: 6d33790bb633cf4aac1727c1a0bd931cb95a1c59; complete dated snapshot of all 5,292 files at milestone two, including explicitly selective summary coverage.
 PUBLISHED_MILESTONE_3: 73db292e6728e12144706dfd6a860388004b0dcb; remote readback and full-tree preservation verified.
 PUBLISHED_MILESTONE_4: d697a3e7897b687764c903a1d6b32534b49413f1; remote readback verified, all 5,331 files outside its planned set preserved.
-CURRENT_PUBLICATION: fifth audited milestone prepared; consult actual branch HEAD for its resulting commit. Current pre-publication HEAD is d697a3e7897b687764c903a1d6b32534b49413f1.
+PUBLISHED_MILESTONE_5: 52a269c5a20c075b5b29a2b63eb8a947b72d31ec; remote readback verified, all 5,343 files outside its planned set preserved.
+CURRENT_PUBLICATION: sixth audited milestone prepared; consult actual branch HEAD for its resulting commit. Current pre-publication HEAD is 52a269c5a20c075b5b29a2b63eb8a947b72d31ec.
 ACCESS: authenticated GitHub connector; direct Git clone lacks credentials; authentic sparse checkout reconstructed from verified Git objects.
 PREVIOUS_CHECKPOINT: research/2026-11-05-native-overlap/initial_checkpoint.md.
 
@@ -38,7 +39,7 @@ Primary gate OPEN-1: source-controlled spatial overlap of genuine finite lower-c
 
 Supporting gate OPEN-2: pay loss of endpoint coverage using original receiving work. RTD/RTP currently cover specified gaps only. OPEN-3 actual full-tail law overlap and OPEN-4 exact signed covariance/trace remain alternatives.
 
-NEXT_ACTION: use the full native source at off-contact incoming receivers across a near-collision region. NFD now gives dense finite spatial projections at every positive time, but its height cost diverges like a power of inverse resolution. A receiver trace, persistent rendezvous or finite-center image estimate must do more than that density theorem. Do not infer overlap from disjoint dense F_sigma sets or isolated path crossings.
+NEXT_ACTION: prove a source-paid image-null-set or absolute-continuity property for the actual scalar SOF ordered fan, whose common outward range is now paid. Use the full off-contact source and retained work to exclude singular expansion. In parallel test QOC actual own-phase source fidelity in a spatial communication identity. Do not infer overlap from range, dense finite projections or isolated crossings alone.
 
 ## Audited progress and exact remaining obligations
 
@@ -65,14 +66,20 @@ The current directory’s README and SOURCE_INDEX record exact source/audit vers
 - KCR/UCD: a fractional smoothing sum pays the fixed-coarse covariance telescope; an actual singular-phase proper class satisfies it. Every literal OEG constant-core law has a quantitative Lp bound paid by its last potential proposal, with polynomial core-radius cost. The cost is not uniform as the core vanishes.
 - KPG/KCT/KSE: an exact kinetic curve with ordinary projection/Fourier bounds defeats the coarse telescope with genuine annular labels, but fails their forward equation. One small power factor cancels the geometric sum only before Shannon normalization; variable-p bounds do not give uniform integrability.
 
+- NTR/NEL: absolute W curvature and O(alpha) physical-flight variation are paid on the actual common-profile law. The predictable reselection gain is retained. The whole positive height/receiving/color/Bregman/flight ledger has simultaneous exponential tails. A time-weighted switch count does not supply the missing alpha/mesh relation.
+- SOF: in d=1, actual common-time finite-radius minimum seeds initialize an ordered offset fan whose two outer endpoints bracket any prescribed fixed interval on one common positive-probability event. Absolute continuity of the retained limiting parameter maps would yield overlap, but is not proved. Higher-dimensional ordering is not asserted.
+- QPS/QPE/QPD: a true constant-core final-block Palm comparison gives uniform relative Lp at h=r^B, B>sigma+1, and valid spatial decoder transfer with static tags and conservative exit payment. An unobserved affine-carrier trace remains separate; its approximate cost contains e_r/h or sqrt(e_r/h).
+- QOC/QBT: actual OEG source cohorts retain their own phase deficit uniformly in age; their curvature has a 1/h cost, yielding fixed-positive-age spatial decoder fidelity. A buffered nonnegative semiconcavity estimate transfers the own observable to ballistic tests. The tested large-mark/noise coefficients remain incompatible with the logarithmic envelope gap; this is not a lower bound on true error.
+- GLC: the full GCF drift permits legitimate low-height center localization. The retained mixed-gradient height-level term has no favorable sign; an instantaneous bounded-source calibration verifies both signs without claiming an unbounded integrated debit.
+
 MAIN_UNPAID_OBLIGATION: prove a source-paid interaction or coverage theorem for the CML/GBR uniformly confined, common-ball, bounded-relative-height selected families. The original source must pay any new paths or receiving-image expansion. Do not import an arbitrary convexified inclusion’s endpoints, or assign ordinary-time receiving bounds to isolated collision traces.
 
-NEXT_EXECUTABLE_ACTION: control actual changes of the now strongly retained NUP binary current color, using original off-contact source plus center and postflight-reselection work. NCS pays microscopic center innovations and NTC excludes rapid weak time mixing; genuine switching remains. In parallel, retain signed GSE height-level fluxes after ESC localization, and test the literal-core final-block source comparison at the exact OEG/native parameter order. The new NPI/NFI exponent ledger does not close KCR.
+NEXT_EXECUTABLE_ACTION: obtain a source-paid expansion/AC estimate for the SOF scalar limiting fan, or a current-color reselection trace from NTR/NEL. The scalar two-copy center-crossing calculation is a new unaudited candidate, not an established native covariance product. In parallel derive a source/transport identity using QOC current own-color fidelity directly, preserving its distinction from an affine velocity carrier.
 ALTERNATIVE_ACTION: use the inherited determinant-weighted projected estimate PWI with a quantitative tail bound for conditional velocity covariance; retain physical time and actual full-tail jump dynamics. BPF's positive scalar flux does not turn its fractional-mass transport equation into a local kinetic diffusion.
 
 ## Active work and preservation
 
-Root owns checkpoint/navigation/publication and whole-target audit and developed NCL/NCS. Worker native_overlap studies genuine current-color changes and postflight reselection work after NTC; receiving_pressure studies signed low-height Gibbs fluxes after ESC/NWM; kjn_audit studies a literal-core final-block Palm comparison and relative-power upgrade against the exact OEG source order. Those newest Palm/cutoff calculations are not included among the audited results here. All three are executing. Separate version-specific audits are preserved.
+Root owns checkpoint/navigation/publication and whole-target audit and developed NCL/NCS. Worker native_overlap studies scalar endpoint AC and actual current-color reselection; receiving_pressure studies scalar center-crossing work and the exact common-graph/no-atom scope, while retaining the signed Gibbs gate; kjn_audit studies actual own-field source/ballistic transfer and its native carrier interface. QPS/QPE/QPD, QOC/QBT, NTR/NEL, SOF and GLC now have version-specific root audits. Newer crossing/no-atom candidates are not promoted here. All three workers are executing.
 
 New source notes and version-specific audits are in research/2026-11-05-native-overlap/. Exact initial navigation is preserved there. Historical source files remain unchanged. The completed catalog snapshot is docs/research/catalog-2026-11-05-milestone2/; newer sources are in the current source index. The fixed deadline above has not been extended. No complete target candidate or final execution boundary has occurred.
 

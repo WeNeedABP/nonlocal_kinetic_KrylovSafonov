@@ -3,7 +3,7 @@
 Version identities are not proof certificates. Matching audit receipts cover only their stated scopes. The dated complete tree catalog is a frozen milestone-two inventory; this index includes the newer research and selected inherited source checks.
 
 FILE: research/2026-11-05-native-overlap/README.md
-SOURCE_HASH: 03da3ac3885473bd826ae2e6754c0ec778f0eb00
+SOURCE_HASH: 8e15968894174b8c51cf2daa5c783f9128815e76
 SUMMARY: Current navigation or exact preserved initial source; not a new mathematical theorem.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and native order retained; finite-height spatial overlap and unrestricted target unresolved.
 READ_NEXT: Named proof, matching audit and explicit remaining interface.
@@ -577,3 +577,123 @@ SOURCE_HASH: 7076955408faf1a59d95f86772bee6f2cbd0d5cf
 SUMMARY: Exact inherited independent STE reconstruction, fully re-read for NTC: characteristic penalty, global collision bound, additive compact error and retained record mass.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original sharp failure-profile and viscosity-sandwich inputs retained.
 READ_NEXT: NTC and its new independent audit.
+
+FILE: research/2026-11-05-native-overlap/notes/krylov_actual_core_palm_final_block_comparison.md
+SOURCE_HASH: cce1a32869d96a2932e4f4aefadfd079130d4699
+SUMMARY: CHECKED actual constant-core final-block Palm comparison. A genuine no-background-proposal submeasure and additive stable spatial TV bound give an observed recent-source upper comparison with error delta(1+r^(-sigma))+h delta^(-1-1/sigma)+exp(-delta/h). The reference is conservative, feedback is retained, and no fixed-age uniform core limit is claimed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, actual law and limit order retained. Native spatial overlap and the unrestricted target remain unresolved.
+READ_NEXT: QPS statements, matching root audit and final unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/krylov_actual_core_palm_relative_power.md
+SOURCE_HASH: 5e3e8f3ed6232f26a3d231b4d4f3708badeaa260
+SUMMARY: CHECKED relative Lp bound from the QPS positive residual and true Poisson second moment. On h=r^B, B>sigma+1, fixed powers in the explicit range are uniform relative to the varying old laws. Exact position is retained. This does not establish unobserved affine-carrier escape or fixed-age comparison.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, actual law and limit order retained. Native spatial overlap and the unrestricted target remain unresolved.
+READ_NEXT: QPE statements, matching root audit and final unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/krylov_actual_core_palm_native_decoder_gate.md
+SOURCE_HASH: 4a6b337eb1df522ac9150b041a67d0f05e910099
+SUMMARY: CHECKED spatial decoder transfer on the QPE diagonal, including a static initial tag and conservative exit payment. RSE needs exact old phase annihilation; an approximate TSE trace costs sqrt(e_r/h), or e_r/h under the actual telescoping cap. Own spatial color is not an affine velocity relation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, actual law and limit order retained. Native spatial overlap and the unrestricted target remain unresolved.
+READ_NEXT: QPD statements, matching root audit and final unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/krylov_actual_own_field_source_cohort_budget.md
+SOURCE_HASH: 617affca3c5a2a761eb3aa143c6b5f3201bb4f9b
+SUMMARY: CHECKED actual OEG own-phase source-cohort deficit O(alpha(1+b r^(2-sigma))) uniformly in age, using even source pairing and conditional Dynkin. Cohort curvature keeps a 1/h cost. This supplies fixed-positive-age common spatial decoder fidelity, without transferring a different law or claiming affine-carrier escape.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, actual law and limit order retained. Native spatial overlap and the unrestricted target remain unresolved.
+READ_NEXT: QOC statements, matching root audit and final unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/krylov_actual_ballistic_own_field_transfer.md
+SOURCE_HASH: 1101a0e34f1aec3e404473161c344fb617a7ed24
+SUMMARY: CHECKED buffered nonnegative semiconcavity square-root estimate and actual-to-ballistic own-observable transfer. Noise costs alpha b h^(2/sigma), with no additive bad-event probability. Normalized macroscopic marks cost alpha h^(-sigma); the proved sufficient coefficients remain polynomial rather than logarithmic. No actual-error lower bound or target obstruction is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, actual law and limit order retained. Native spatial overlap and the unrestricted target remain unresolved.
+READ_NEXT: QBT statements, matching root audit and final unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/native_overlap_transport_and_reselection_ledger.md
+SOURCE_HASH: af51c920e170693817f8f039c5a21ca936f14544
+SUMMARY: CHECKED actual common-profile absolute W curvature, O(alpha) physical-flight variation, and retained predictable reselection gain. Time-weighted color switches are O(alpha); the unweighted estimate needs alpha/h small, which the allowed field-dependent mesh order does not supply. Original Borel tails and exceptional source points are paid explicitly.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, actual law and limit order retained. Native spatial overlap and the unrestricted target remain unresolved.
+READ_NEXT: NTR statements, matching root audit and final unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/native_overlap_scalar_source_paid_outward_fan.md
+SOURCE_HASH: 8722c1037b5281e83375a0a2b2e89c891a4c2300
+SUMMARY: CHECKED scalar ordered actual fan with a common positive-probability outward range event. GMT on finite receiver balls gives subquadratic R^sigma initial height, then actual stopped source ledgers pay the endpoints. AC of the retained limiting parameter maps would give a common spatial component, but remains unproved; no higher-dimensional ordering is claimed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, actual law and limit order retained. Native spatial overlap and the unrestricted target remain unresolved.
+READ_NEXT: SOF statements, matching root audit and final unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/receiving_geometry_legendre_height_cutoff_balance.md
+SOURCE_HASH: 90a59a0213d814fed1ccface49a9ebee22a56a9e
+SUMMARY: CHECKED exact low-Legendre-height cutoff balance. ESC removes the infinite center face under the full transformed center drift, retaining signed level terms. A bounded-source free-transport calibration gives either sign and unbounded instantaneous mixed gradient product. No integrated signed debit or native overlap follows.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, actual law and limit order retained. Native spatial overlap and the unrestricted target remain unresolved.
+READ_NEXT: GLC statements, matching root audit and final unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/receiving_geometry_native_exponential_positive_ledger.md
+SOURCE_HASH: 2990772868628cd36ecafeaba00b213c478fd78c
+SUMMARY: CHECKED simultaneous exponential tails for native height, receiving curvature, current-color energy, Gaussian Bregman work and predictable flight-reselection gain. A fixed maximum reference and exact Gaussian Laplace calculation avoid a height stop. A separately proved event probability p costs log(1/p); no endpoint probability is supplied.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source, actual law and limit order retained. Native spatial overlap and the unrestricted target remain unresolved.
+READ_NEXT: NEL statements, matching root audit and final unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_ballistic_own_field_transfer.md
+SOURCE_HASH: 254fe32b01d4ce3c824a257f54124244e3a6efbb
+SUMMARY: CHECKED version-specific independent root reconstruction. Exact frozen candidate, actual review scope, fragile calculation and remaining obligations are recorded; NO_GAP_FOUND is not formal verification or target resolution.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the named candidate with its preserved source and native order.
+READ_NEXT: Candidate version and scoped verdict.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_constant_core_palm_comparison_and_power.md
+SOURCE_HASH: fea3063017039fb2f0b650303f4706560264723c
+SUMMARY: CHECKED version-specific independent root reconstruction. Exact frozen candidate, actual review scope, fragile calculation and remaining obligations are recorded; NO_GAP_FOUND is not formal verification or target resolution.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the named candidate with its preserved source and native order.
+READ_NEXT: Candidate version and scoped verdict.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_legendre_height_cutoff_balance.md
+SOURCE_HASH: 15df114834e8b2dba54225525ff35be8c76fca74
+SUMMARY: CHECKED version-specific independent root reconstruction. Exact frozen candidate, actual review scope, fragile calculation and remaining obligations are recorded; NO_GAP_FOUND is not formal verification or target resolution.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the named candidate with its preserved source and native order.
+READ_NEXT: Candidate version and scoped verdict.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_native_decoder_carrier_gate.md
+SOURCE_HASH: 3ed9569308e15b8c15ef9a8c1556b3cf8f0063a9
+SUMMARY: CHECKED version-specific independent root reconstruction. Exact frozen candidate, actual review scope, fragile calculation and remaining obligations are recorded; NO_GAP_FOUND is not formal verification or target resolution.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the named candidate with its preserved source and native order.
+READ_NEXT: Candidate version and scoped verdict.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_native_exponential_positive_ledger.md
+SOURCE_HASH: e69d22b5ad0b50568a759c4684a5c121e6ffc9e5
+SUMMARY: CHECKED version-specific independent root reconstruction. Exact frozen candidate, actual review scope, fragile calculation and remaining obligations are recorded; NO_GAP_FOUND is not formal verification or target resolution.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the named candidate with its preserved source and native order.
+READ_NEXT: Candidate version and scoped verdict.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_own_field_source_cohort_budget.md
+SOURCE_HASH: 4951a4c7e9423cbf60f0be7e0b95c03b3af72a57
+SUMMARY: CHECKED version-specific independent root reconstruction. Exact frozen candidate, actual review scope, fragile calculation and remaining obligations are recorded; NO_GAP_FOUND is not formal verification or target resolution.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the named candidate with its preserved source and native order.
+READ_NEXT: Candidate version and scoped verdict.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_scalar_source_paid_outward_fan.md
+SOURCE_HASH: 3d40030dd07710b70cbc908dddfe8cc5355fed77
+SUMMARY: CHECKED version-specific independent root reconstruction. Exact frozen candidate, actual review scope, fragile calculation and remaining obligations are recorded; NO_GAP_FOUND is not formal verification or target resolution.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the named candidate with its preserved source and native order.
+READ_NEXT: Candidate version and scoped verdict.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_transport_and_reselection_ledger.md
+SOURCE_HASH: 93c5db87cd4b83042537609f0316392df9ef8f68
+SUMMARY: CHECKED version-specific independent root reconstruction. Exact frozen candidate, actual review scope, fragile calculation and remaining obligations are recorded; NO_GAP_FOUND is not formal verification or target resolution.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the named candidate with its preserved source and native order.
+READ_NEXT: Candidate version and scoped verdict.
+
+FILE: research/2026-10-30-window/scalar_recent_source_entropy_concentration.md
+SOURCE_HASH: 27cfa85826d82e1dcf1447a959f7dddaac580156
+SUMMARY: RSE exact fixed-old-measure affine null-vector annihilation and source entropy concentration; read completely for the QPD interface. No quantitative prelimit carrier modulus is supplied.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact original source scope retained; cited as an interface check, not a new theorem.
+READ_NEXT: Exact source/cohort identity used by QPS or QPD.
+
+FILE: research/2026-10-30-second-window/age_transverse_source_linear_escape.md
+SOURCE_HASH: b91e31ae31e83f6eafd7db70bee6a8b3f3575cb4
+SUMMARY: TSE actual fixed transverse source has O(h) recent occupation on its fixed hyperplane carrier. Exact old phase support and the fixed normal modulus are material; read completely for QPD.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact original source scope retained; cited as an interface check, not a new theorem.
+READ_NEXT: Exact source/cohort identity used by QPS or QPD.
+
+FILE: research/2026-11-01-window/stable_diagnostic_actual_palm_gate.md
+SOURCE_HASH: 0e8ec7da652f85a20263b92bde52a9eb795c7d5a
+SUMMARY: APG actual Palm endpoint information uses recomputed future feedback and true Poisson counts. QPS averages the finite background clock and does not assert APG full-clock conditional uniformity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact original source scope retained; cited as an interface check, not a new theorem.
+READ_NEXT: Exact source/cohort identity used by QPS or QPD.

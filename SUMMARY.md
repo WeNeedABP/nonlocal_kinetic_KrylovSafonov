@@ -2,9 +2,9 @@
 
 **Target v1 remains UNRESOLVED.** Current proofs and version-matched audits are in [the research directory](research/2026-11-05-native-overlap/README.md) and its [source index](research/2026-11-05-native-overlap/SOURCE_INDEX.md). NFD now proves each native finite spatial projection dense at every positive time, with radius-r approximation at height O(r^(-(d+sigma))). This source-sensitive propagation excludes open spatial walls, but gives no finite-level interior or common lower-contact projection.
 
-The native common union profile now retains receiver energy and center work on one actual scheme. NCL/NCS pay finite-height center geometry and microscopic fresh-noise color uncertainty; NTC gives strong L1 time compactness and a binary limit. Genuine current-color changes and initial-label retention remain open. NWM adds stopped exponential work moments; SOP gives scalar actual-fan order. ESC confines low Gibbs entropy sublevels, while GAV requires signed face cancellations. NVR/NPI/NFI strengthen actual posterior bounds and compute their exact projected/fine-phase losses; the written coarse entropy gate still does not close. TMO/BCO/BTA remain proper-class overlap theorems without evolving-position dependence.
+NTR pays actual physical-flight color variation and isolates the velocity-reselection trace. NEL gives exponential tails for the full positive selected ledger. SOF now pays a scalar ordered fan with a common outward range; AC of its limiting parameter maps remains open. On actual jump laws, QPS/QPE/QPD give short-age relative-power and decoder transfer with an explicit affine-carrier gate. QOC separately gives own-phase purity uniform in source age and fixed-positive-age spatial decoder fidelity; QBT pays ballistic tests but retains the macroscopic scale mismatch. GLC localizes low-height centers while preserving indefinite signed level terms. All these auxiliary statements have version-matched audits; the unrestricted target remains unresolved.
 
-The fixed 10-hour window and verbatim exact target remain in [checkpoint.md](checkpoint.md). Published milestones are b93ceaa and 959cde9; the complete [milestone-two catalog](docs/research/catalog-2026-11-05-milestone2/README.md) was published as 6d33790. The third and fourth audited milestones are `73db292` and `d697a3e`; the fifth is being published. Research continues; no complete candidate or execution boundary has occurred.
+The fixed 10-hour window and verbatim target remain in [checkpoint.md](checkpoint.md). Published mathematical milestones are b93ceaa, 959cde9, 73db292, d697a3e and 52a269c; the milestone-two catalog is 6d33790. The sixth audited milestone is being published. Research continues; no complete candidate or execution boundary has occurred.
 
 ## Inherited organization index
 
@@ -26,7 +26,7 @@ The [catalog](docs/research/catalog/README.md) inventories all 5,229 source file
 Entries below identify exact current bytes of the maintained navigation and exact archived originals. Historical research-file summaries remain in the catalog and original dated indexes. Whole-repository mathematical review is not claimed.
 
 FILE: README.md
-SOURCE_HASH: 71db01ac44425e055ebd6b539f111eba55aeb313
+SOURCE_HASH: ddf6b8e88a6178a0efbbdef2f5c2e0b0c59343fb
 SUMMARY: Current project entry point, unresolved target, latest native overlap gap, navigation and preservation scope.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
@@ -38,7 +38,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; 
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: checkpoint.md
-SOURCE_HASH: e1ab73e8d4fa6d9b421ab4ca0e72b386fddc0334
+SOURCE_HASH: 15d2d231bf3f30b2f22383f28ad0e34b9a8f08e2
 SUMMARY: Active 5 November checkpoint with fixed window, verbatim target, audited minimum/common-receiver chain, covariance tests and exact unpaid interaction gate.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
@@ -56,7 +56,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; 
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: docs/research/CURRENT_STATE.md
-SOURCE_HASH: 3b00dcc7d8995dedf16e39941f94733861bbb24b
+SOURCE_HASH: 76a71736bc2f6957eb1e2fecbfaca262874bbb6d
 SUMMARY: Latest FLR/LPB/CFE/FCE finite-height spatial overlap gate; actual-law and signed-core alternatives; corrected CFE/RTP scopes. Target remains unresolved.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
@@ -74,7 +74,7 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; 
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: docs/research/OPEN_PROBLEMS.md
-SOURCE_HASH: fc1efc45a740ee692bdecb904fb26e93e1aaa608
+SOURCE_HASH: f4f7d6f6610cf1116d4998a001608e5bb198a99a
 SUMMARY: OPEN-1 through OPEN-6: native overlap, receiving-work geometry, full-tail actual laws, signed covariance/trace, invariant-weight scope audit and final target assembly.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
@@ -134,13 +134,13 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Historical time windows do not renew themselv
 READ_NEXT: Sections 2, 7, 9 and 10; full file when conducting mathematical research.
 
 FILE: research/2026-11-05-native-overlap/README.md
-SOURCE_HASH: 03da3ac3885473bd826ae2e6754c0ec778f0eb00
+SOURCE_HASH: 8e15968894174b8c51cf2daa5c783f9128815e76
 SUMMARY: Current window result map and explicit unresolved receiver-trace/actual-law gates; fixed deadline unchanged.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Scope and proof validity remain governed by the named sources and their audits.
 READ_NEXT: Current result or exact-source entry relevant to the next mathematical action.
 
 FILE: research/2026-11-05-native-overlap/SOURCE_INDEX.md
-SOURCE_HASH: 03f40f7a51dc6609a3e8bbb2347b66f02fa02638
+SOURCE_HASH: f1f938f5b8d3f3c175c685f12d424f92a4818ec9
 SUMMARY: Complete short entries for current-window notes, audits, preserved starting files and selected inherited source checks, with exact blob hashes. This is the delegated per-file research index.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Scope and proof validity remain governed by the named sources and their audits.
 READ_NEXT: Current result or exact-source entry relevant to the next mathematical action.
