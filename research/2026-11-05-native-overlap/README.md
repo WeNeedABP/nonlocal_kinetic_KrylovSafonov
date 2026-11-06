@@ -34,6 +34,12 @@ orientation; no claim is made that this duration has already elapsed.
 | Legendre receiver seed and fan debit (GSE) | Audited native seed geometry and necessary signed debit. Two actual-source ballistic fans arrive at common endpoints; complementarity forces positive collision-and-mixed-covariance debit. Its upper payment is open. | [Proof](notes/receiving_geometry_legendre_seed_and_fan_debit.md); [audit](audits/root_audit_legendre_seed_and_fan_debit.md). |
 | Actual noisy-observation posterior (NVP) | Audited conditional/submeasure posterior slab concentration, pair energies and covariance tails at natural kinetic scales, including full fixed-coarse KCR observation. The scale vanishes with spatial blur; exact-position conditioning remains open. | [Proof](notes/krylov_actual_natural_observation_posterior.md); [audit](audits/root_audit_actual_natural_observation_posterior.md). |
 
+| Common native profile and center label geometry (NUP/NCL/NCS) | Audited actual scheme. One positive profile retains Gamma(W)/alpha and Bregman work; sharp finite-height separation bounds center-label BV. Actual fresh-Gaussian conditional color variance has vanishing time integral, without a conditional center density. | [NUP](notes/native_overlap_union_profile_energy_ledger.md), [audit](audits/root_audit_union_profile_energy_ledger.md); [NCL](notes/root_native_center_label_variation.md), [audit](audits/native_overlap_audit_center_label_variation.md); [NCS](notes/root_native_center_step_color_variance.md), [audit](audits/native_overlap_audit_center_step_color_variance.md). |
+| Strong current-color time compactness (NTC) | Audited actual-law logarithmic lag modulus and strong L1 tightness. The retained limit is binary; rapid time mixing is controlled. Genuine changes and initial-label retention remain open. | [Proof](notes/native_overlap_temporal_color_compactness.md); [audit](audits/root_audit_temporal_color_compactness.md). |
+| Stopped work moments and scalar ordered fan (NWM/SOP) | Audited conditional restart/factorial/exponential work bounds and identical realized/compensator limits; compatible actual scalar Euler ordering. Neither controls endpoint feedback amplification or common image. | [NWM](notes/receiving_geometry_stopped_bregman_work_moments.md), [audit](audits/root_audit_stopped_bregman_work_moments.md); [SOP](notes/native_overlap_scalar_ordered_proximal_fan.md), [audit](audits/root_audit_scalar_ordered_proximal_fan.md). |
+| Entropy sublevel localization and signed face test (ESC/GAV) | Audited pointwise confinement of covariance, mean and inverse center. Absolute spacetime center-face variation can nevertheless diverge under bounded actual sources for sigma<1/2; signed total remains bounded. | [ESC](notes/receiving_geometry_entropy_sublevel_center_compactness.md), [audit](audits/root_audit_entropy_sublevel_center_compactness.md); [GAV](notes/receiving_geometry_spacetime_center_face_variation.md), [audit](audits/root_audit_spacetime_center_face_variation.md). |
+| Refined posterior and exact projected/phase costs (NVR/NPI/NFI) | Audited stronger conditional exponents, projected Lp cost rho^(-2d(p-1)), entropy coefficient 2d and legitimate fine-phase coefficient 3d. These bounds still do not satisfy KCR or replace FHB's adverse information. | [NVR](notes/krylov_actual_short_history_posterior_refinement.md), [NPI](notes/krylov_actual_matched_scale_projected_integrability.md), [NFI](notes/krylov_actual_projected_gain_entropy_interface.md); [NPI audit](audits/root_audit_matched_scale_projected_integrability.md), [refinement/interface audit](audits/root_audit_posterior_refinement_and_entropy_interface.md). |
+
 ## Current bottleneck
 
 Prove a source-controlled **finite-height spatial overlap** of the two native
@@ -49,9 +55,9 @@ precise positive signed debit that needs an upper bound. The actual-law
 alternative tests the matched-scale NVP covariance tail in PWI and KCR,
 retaining its deterioration as spatial blur vanishes.
 
-Published milestones are `b93ceaa`, `959cde9` and `73db292`; the complete
-milestone-two tree catalog was published as `6d33790`. The fourth audited
-mathematical milestone is being published on `research/2026-11-05-native-overlap`.
+Published milestones are `b93ceaa`, `959cde9`, `73db292` and `d697a3e`; the
+complete milestone-two tree catalog was published as `6d33790`. The fifth
+audited mathematical milestone is being published on this same branch.
 This is continuing research, not an end-of-window handoff.
 
 ## Preserved limits and provenance

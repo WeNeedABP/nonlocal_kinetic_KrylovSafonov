@@ -3,7 +3,7 @@
 Version identities are not proof certificates. Matching audit receipts cover only their stated scopes. The dated complete tree catalog is a frozen milestone-two inventory; this index includes the newer research and selected inherited source checks.
 
 FILE: research/2026-11-05-native-overlap/README.md
-SOURCE_HASH: 9624e9ec4ebb0e56e3efc1baf9246d40d67e8584
+SOURCE_HASH: 03da3ac3885473bd826ae2e6754c0ec778f0eb00
 SUMMARY: Current navigation or exact preserved initial source; not a new mathematical theorem.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and native order retained; finite-height spatial overlap and unrestricted target unresolved.
 READ_NEXT: Named proof, matching audit and explicit remaining interface.
@@ -439,3 +439,141 @@ SOURCE_HASH: 775a04e4550b65c10e010bb23cd901c08bf592b7
 SUMMARY: FCR2 selected original jump and bounded likelihood escape, re-read as the load-bearing PTC input. No blanket future-skeleton independence or velocity density is inferred.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited source/audit scope retained; current use is the named exact interface.
 READ_NEXT: NBG or NVP and the corresponding new independent audit.
+
+FILE: research/2026-11-05-native-overlap/notes/krylov_actual_matched_scale_projected_integrability.md
+SOURCE_HASH: 8f253e6845910542919432df4178cb391db77fa5
+SUMMARY: NPI CHECKED physical-time projected integrability from actual noisy posterior covariance and PWI: exact cost rho^(-2d(p-1)), explicit small-power constants and entropy coefficient 2d. Uniform blur removal remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_matched_scale_projected_integrability.md
+SOURCE_HASH: 9a73fa31434bda80a1c7fa2a6373c5cb175b02a3
+SUMMARY: Independent root NO_GAP_FOUND review of NPI against the primary Serre theorem and PSH/PWI currents, covariance determinant algebra, exponents and the positive-entropy limit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/krylov_actual_projected_gain_entropy_interface.md
+SOURCE_HASH: 929e24ea5cae006c57b09ac67152d2c556bfd95d
+SUMMARY: NFI CHECKED exact transfer of NPI to fine phase, with exponent 3d. This estimate fails KCR's a<1/p sufficient condition; an entropy upper ceiling does not reduce FHB's adverse full-source information.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/krylov_actual_short_history_posterior_refinement.md
+SOURCE_HASH: 562040d0c65f09d34b1183e525e33b332960231e
+SUMMARY: NVR CHECKED stronger actual posterior exponents by shorter-age conditioning and return to the original history. Conditional/submeasure forms preserved; natural covariance and NPI scale losses unchanged.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_posterior_refinement_and_entropy_interface.md
+SOURCE_HASH: 6a37514b838c1e9ab37c71c3c3953f90f29223b7
+SUMMARY: Independent root NO_GAP_FOUND review of NVR and NFI: conditional age optimization, mixture convexity, fine Gaussian conditional-density transfer and exact KCR/FHB scope and sign checks.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/native_overlap_union_profile_energy_ledger.md
+SOURCE_HASH: 41c531a50b51b66026e944c381dbc97957c41284
+SUMMARY: NUP CHECKED one positive common native profile U=Phi(W)/alpha+K Psi4alpha; same actual selected ledger retains receiver curvature, square color energy and Bregman work. Current-label decoding only. Its generic weak-mixing caveat is addressed for the native construction by later NTC; genuine switching remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_union_profile_energy_ledger.md
+SOURCE_HASH: 9a7ecb8f389895ca7628a176b19af053d4b9cd0f
+SUMMARY: Independent root NO_GAP_FOUND reconstruction of NUP positivity, full-tail chain rule, common epigraph, actual split-step energy and current-label receiver classification. No initial-label or switching-trace payment.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/root_native_center_label_variation.md
+SOURCE_HASH: e83a29d1bd6b04befbb53aefdbd56c96af15392b
+SUMMARY: NCL CHECKED sharp native finite-height separation of all opposite-color winning velocities at one fiber; uniform center-label BV and translation modulus. Independent-center Gaussian modulus is conditional on an explicit density premise.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/audits/native_overlap_audit_center_label_variation.md
+SOURCE_HASH: d0c26df13e1307e03969d091fb2293fd3f187b9c
+SUMMARY: Independent NO_GAP_FOUND review of NCL including native far-Borel attainment order, o(alpha) sharpness, compact color sets, convex Hessian composition and conditional-center scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/root_native_center_step_color_variance.md
+SOURCE_HASH: 629e33c3deda9867b887a5570fcf9b482db9cedf
+SUMMARY: NCS CHECKED actual postflight fresh-Gaussian color variance is paid by NBG work: time-integrated conditional variance vanishes with mesh, no conditional C|X density. Predictable color changes remain open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/audits/native_overlap_audit_center_step_color_variance.md
+SOURCE_HASH: fd01bdbe3362b45ce4c5097087d24c27b84f1de1
+SUMMARY: Independent NO_GAP_FOUND review of NCS Gaussian/BV/heat-potential estimate, h^(-1/2) factor, explicit mesh rate and source/height stop. Time weighting and missing label retention retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/native_overlap_scalar_ordered_proximal_fan.md
+SOURCE_HASH: 0712ee799c77f8e15491e2fda3b19538446cceab
+SUMMARY: SOP CHECKED scalar actual proximal Euler order under hL<=b delta, with compatible independent-initial-Gaussian offset family. No uniform endpoint absolute continuity/range; arbitrary extensions keep their own source gate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_scalar_ordered_proximal_fan.md
+SOURCE_HASH: 69539d33ce68aa5573be4d157432ac0f7b7d8782
+SUMMARY: Independent root NO_GAP_FOUND review of SOP two-minimizer comparison, mesh order, countable family adaptedness, finite anchor initialization and common-exit limitation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/native_overlap_temporal_color_compactness.md
+SOURCE_HASH: 82cfdb8c54295d043442d33ce23976a01fca9564
+SUMMARY: NTC CHECKED actual current-color logarithmic time-translation bound from STE and NUP receiver error; strong L1 tightness preserves binary purity in the occupation limit. Genuine color changes remain possible.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_temporal_color_compactness.md
+SOURCE_HASH: 5d8b7ce975f23d23427baad7e26ebb3a27a946b2
+SUMMARY: Independent root NO_GAP_FOUND review of NTC against full STE proof/audit, two-time record mass, action bound, stopping, L1 compactness and actual native mesh order.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/receiving_geometry_entropy_sublevel_center_compactness.md
+SOURCE_HASH: 257e9b75407b57c2b7f24c2a29c465e8529ed6be
+SUMMARY: ESC CHECKED a single low Legendre-entropy value at any source confines covariance, mean and inverse center with explicit constants. It enables compact low-height cutoffs but leaves level flux and height propagation unpaid.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_entropy_sublevel_center_compactness.md
+SOURCE_HASH: 314de960a444fb6a106c22b524bd5386b8e50d9f
+SUMMARY: Independent root NO_GAP_FOUND reconstruction of ESC entropy/covariance bound, negative mean-zero projection mass, center tilt bound and exact cutoff scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/receiving_geometry_spacetime_center_face_variation.md
+SOURCE_HASH: ec964eaddd1b9f31482ee2831e8e99b9fe61468d
+SUMMARY: GAV CHECKED sigma<1/2 bounded smooth free-transport sources with nondegenerate Gibbs covariance and divergent absolute spacetime center face. Rudin–Shapiro packet and nonlinear Plancherel error proved; signed total remains bounded.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_spacetime_center_face_variation.md
+SOURCE_HASH: 6768825763ee578ec678951a7b93a1b39fdf302c
+SUMMARY: Independent root NO_GAP_FOUND reconstruction of GAV packet/source, Fourier face lower bound, summable nonlinear derivative estimate and true signed cancellation. Not a native target counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/notes/receiving_geometry_stopped_bregman_work_moments.md
+SOURCE_HASH: 49f9c9b735d676b9c0a24615eddb249b09e2c288
+SUMMARY: NWM CHECKED fixed-height stopped native work has conditional restart bounds, factorial and small exponential moments; realized and compensator random work limits agree. No rough Hessian/path identification or endpoint control.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_stopped_bregman_work_moments.md
+SOURCE_HASH: e01bf61eee8372eb282c158e6cacc3ab70edc68a
+SUMMARY: Independent root NO_GAP_FOUND review of NWM restart maximum range, Gaussian increment tails, ordered products, full moment passage and compensator-measure identification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source/audit scope and native limiting order govern. Genuine color switching, signed propagation and uniform actual-law source comparison remain open.
+READ_NEXT: Named proof and matching audit, followed by its specific unpaid interface.
+
+FILE: sharp_temporal_extension_of_same_time_profiles_20261027a.md
+SOURCE_HASH: a1de247bcedcfc1a67087f94cacc7252ab3a76b2
+SUMMARY: STE inherited sharp 1+C alpha spacetime modulus and fixed-mass logarithmic record bound, fully re-read for NTC; it is a failure-profile consequence, not a general target theorem.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original sharp failure-profile and viscosity-sandwich inputs retained.
+READ_NEXT: NTC and its new independent audit.
+
+FILE: sharp_temporal_extension_direct_audit_20261027a.md
+SOURCE_HASH: 7076955408faf1a59d95f86772bee6f2cbd0d5cf
+SUMMARY: Exact inherited independent STE reconstruction, fully re-read for NTC: characteristic penalty, global collision bound, additive compact error and retained record mass.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original sharp failure-profile and viscosity-sandwich inputs retained.
+READ_NEXT: NTC and its new independent audit.
