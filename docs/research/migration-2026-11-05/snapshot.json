@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "baseline_commit": "8a4de38661f3fbb25ac5ae613f63a1bc90751685",
+  "baseline_tree": "09727a198c0d232c3584ea1e38d64c674f5f6241",
+  "baseline_files": 5267,
+  "manifest": "files.jsonl",
+  "manifest_git_blob_sha": "c523cfb1a9d5742ca3d581453e6a226d7552c145",
+  "date": "2026-11-05",
+  "root_files_before": 1906,
+  "root_files_after": 6,
+  "actions": {
+    "archived-before-edit": 13,
+    "moved": 2109,
+    "unchanged": 3145
+  },
+  "originals_archive": "docs/research/archive/2026-11-05-before-cleanup",
+  "meaning": "Every baseline path has a distinct preserved_path with exact original bytes, mode and type. current_path may contain updated navigation; preserved_path is authoritative for original identity.",
+  "historical_links": "Source text retains original path spelling. Use locate or export-original-layout; maintained navigation uses current locations.",
+  "mathematical_change": "None; no proof edits or experiment/recovery execution."
+}

@@ -1,8 +1,16 @@
 # Research file catalog
 
+> **Physical cleanup, 5 November 2026.** The JSON/JSONL catalog snapshot remains
+> byte-for-byte frozen at its scientific baseline. Its paths are historical.
+> `tools/research_index.py search` and `verify` now resolve the exact recorded
+> versions through the [complete migration map](../migration-2026-11-05/README.md).
+> Use `tools/repository_layout.py locate <old-path>` for a current location and
+> immutable original URL; use `export-original-layout` for old relative links
+> and execution context. The original version of this catalog guide is archived.
+
 This is a complete, frozen inventory of the **5,229 files** at commit
 `63db8e10ba659bfc621ec38b95b4eaa33ad7ee22`, with source-reported text to help
-find relevant work. File paths remain unchanged. The catalog describes that
+find relevant work. Catalog paths retain their historical spelling; the migration overlay resolves physical moves. The catalog describes that
 immutable source snapshot, including the 76 later backup additions; it does
 not inventory the new organization files themselves.
 
@@ -93,7 +101,7 @@ than creating duplicate file records.
 |---|---|
 | `path` | Original repository-relative POSIX path in the frozen source snapshot. |
 | `git_blob_sha`, `mode`, `object_type`, `size_bytes` | Git object identity and file metadata used for preservation checks. |
-| `collection` | Physical research window or archive grouping; root files use `root`. |
+| `collection` | Original snapshot research window or archive grouping; former root files keep `root` after physical migration. |
 | `artifact_role_hint`, `role_basis` | Filename-based retrieval hint with an explicit limitation. |
 | `provenance` | `main` for an identical baseline object; `backup_addition` for a path absent from the supplied baseline; `modified_from_main` for changed content/mode/type at an existing baseline path. This snapshot contains no `modified_from_main` records. |
 | `mathematical_review` | States that the organization has not independently re-proved the source. |
@@ -116,8 +124,8 @@ verdict. The 70 late-backup Markdown files all have such header excerpts.
 ## Stable paths and original navigation versions
 
 These rows describe the frozen snapshot even when a later navigation change
-occupies the same path. In this organization, exactly three root navigation
-documents have new current text. Their old bytes are retained through the
+occupies the same path. The earlier navigation organization replaced exactly
+three root documents. Their older bytes are retained through the
 `original_navigation_archives` mapping in `snapshot.json`:
 
 | Frozen source path | Exact original |
@@ -132,8 +140,10 @@ The archival copies retain links written relative to their original
 [SUMMARY](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/blob/3a339cb02ff17627835fc1773b24c6b6ffbb56cd/SUMMARY.md)
 or
 [checkpoint](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/blob/3a339cb02ff17627835fc1773b24c6b6ffbb56cd/checkpoint.md)
-at the immutable original commit. Every other research path remains in its
-established location.
+at the immutable original commit. The later physical cleanup moves legacy
+research and computation paths with exact bytes intact. Use its manifest to
+resolve the new preservation location; later edited navigation has a separate
+pre-cleanup archive and is never substituted for these older catalog versions.
 
 To inspect exact historical bytes in a Git checkout, use the snapshot commit
 rather than assuming the working file is the same version:
@@ -152,9 +162,12 @@ python tools/research_index.py verify --ref HEAD
 ```
 
 The check compares committed tree objects, **not uncommitted working-tree
-edits**. Every baseline path must retain its object/mode/type, except the
-three explicitly configured navigation files whose exact originals must
-exist in the archive. New files are allowed. A complete candidate tree
+edits**. Every baseline object/mode/type must be present at its original or
+explicitly mapped preservation path. The three older navigation originals must
+still exist in their designated archive. Version-specific lookup prevents a
+newer file at the same name from satisfying an older hash. New files are allowed.
+Run `python tools/repository_layout.py verify` as well to check the complete
+5,267-file pre-cleanup baseline, including later navigation and tooling. A complete candidate tree
 obtained through GitHub can be checked with `--tree-json PATH` instead;
 the caller must supply the tree from the intended commit. Truncated tree
 responses and duplicate paths are rejected.
@@ -193,8 +206,9 @@ research file.
 
 ## Shards
 
-Shards follow the existing physical collections. They do not move or
-deduplicate the source files.
+Shards follow the physical collections of the frozen scientific snapshot.
+They remain historical provenance groups after physical moves; neither the
+catalog nor the migration deduplicates source files.
 
 | Collection | Files | Shard |
 |---|---:|---|

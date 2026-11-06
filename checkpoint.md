@@ -93,3 +93,9 @@ the stated hypotheses.
 ```
 
 <TARGET_PROBLEM_END>
+
+## Physical organization handoff — 5 November 2026
+
+The mathematical handoff and exact target above are unchanged. The repository root now holds six entry files. Former root notes and audits live under `research/legacy-root/notes/`, checkpoints under `research/legacy-root/checkpoints/`, historical session records under `research/legacy-root/session-records/`, and computational artifacts under `experiments/legacy-root/`. Existing dated research windows retain their internal layout.
+
+The [cleanup manifest](docs/research/migration-2026-11-05/README.md) accounts for all 5,267 pre-cleanup files at `8a4de38661f3fbb25ac5ae613f63a1bc90751685`. Use `python tools/repository_layout.py locate <old-path>` for old names; use the original-layout export for historical link or execution context. This organizational work did not reopen the research window, change a proof, or rerun experiments.

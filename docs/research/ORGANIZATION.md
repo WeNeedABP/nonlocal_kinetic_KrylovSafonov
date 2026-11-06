@@ -2,7 +2,9 @@
 
 ## Design
 
-The repository has a large, interlinked historical record. Its filenames, relative links, exact source hashes, proof/audit pairs, and recovery copies all carry evidence. This organization adds a maintained navigation layer while retaining the underlying paths. Physical relocation of thousands of existing sources would create unnecessary link and provenance risk.
+The repository has a large, interlinked historical record. Filenames, exact source hashes, proof/audit pairs, recovery copies and historical link context all carry evidence. The current user requested a physical cleanup with no information deleted. The [5 November migration](migration-2026-11-05/README.md) therefore moves existing blobs into a clear layout and records every original path and exact preserved destination. Earlier path-preserving navigation remains archived.
+
+The root holds six entry files. `research/legacy-root/notes/<filename-session>/` groups historical notes and audits together without inferring mathematical status or an author's date. `undated` means no session token appears in the filename. Checkpoints and session records have separate directories. Existing dated research windows remain intact. `experiments/legacy-root/` keeps numerical scripts, data and outputs together because scripts import one another across dates; its [family indexes](../../experiments/legacy-root/README.md) provide finer navigation.
 
 There are three complementary views:
 
@@ -12,7 +14,9 @@ There are three complementary views:
 | [Approach ledger](APPROACHES.md), [timeline](TIMELINE.md) | Learn what was attempted, what changed, and why a route stalled. | Historical evidence with explicit scope and reopening conditions. |
 | [Catalog](catalog/README.md), [claims.json](claims.json) | Retrieve exact files, versions, source/audit pairs, and preserved summaries. | Git byte identities plus separately labeled source-reported metadata. |
 
-Only root `README.md`, `SUMMARY.md`, and `checkpoint.md` are refreshed as entry points. Their original exact blobs are archived. Mathematical source notes, experiments, output files, old indexes and all existing branches remain intact. See [PROVENANCE](PROVENANCE.md).
+Maintained navigation and retrieval tools are updated for the new paths. Every edited existing file has an exact pre-cleanup archival copy, and every existing file has an individual entry in the complete migration manifest. Mathematical source notes, computations, output files, old indexes, catalogs and existing branches retain their contents and identity. See [PROVENANCE](PROVENANCE.md).
+
+Historical notes and manifests keep their original path strings. Their raw relative links are not rewritten; use the lookup tool or immutable original-layout view. The exporter makes ordinary copies, so `Path(__file__).resolve()` sees the historical layout. Never substitute symlinks or execute historical publication/recovery scripts during organization.
 
 ## Suggested layout for new research
 
@@ -73,9 +77,10 @@ Run the preservation check from a real checkout:
 
 ~~~bash
 python tools/research_index.py verify
+python tools/repository_layout.py verify
 ~~~
 
-This compares the frozen source inventory to the selected current Git tree. Every research file must keep its original path, blob, mode and type. The only baseline exceptions are the three root entry documents whose exact originals must exist in the recorded archive paths. The final organization verification additionally checks new document links, exact target equality, source/audit hashes, and the complete published tree.
+This compares the frozen source inventory to the selected current Git tree. Every catalog source must retain its exact blob, mode and type at its original or explicitly mapped preservation path. The catalog's older original-navigation archives remain a separate hash-specific version layer. Run `python tools/repository_layout.py verify` as well: it checks all 5,267 pre-cleanup files, including navigation and tools, and reconstructs the immutable baseline tree from the manifest. The final organization verification additionally checks new document links, exact target equality, source/audit hashes, and the complete published tree.
 
 A later legitimate mathematical source edit will cause this strict frozen-baseline check to fail. That is a signal to inspect and document the change, preserve the previous version, and establish a new appropriate verification baseline; it is not permission to overwrite the record or call a changed proof unchanged.
 

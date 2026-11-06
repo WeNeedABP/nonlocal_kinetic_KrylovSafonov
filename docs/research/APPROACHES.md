@@ -12,7 +12,7 @@ For the latest priorities, use [CURRENT_STATE](CURRENT_STATE.md) and [OPEN_PROBL
 
 **Revisit when:** a nondegenerating continuation budget or a separately justified endpoint criterion is available. The old original-density approximation gap has already been addressed and should not be rediscovered.
 
-**Evidence:** [near-local exact corollary](../../near_local_exact_target_corollary_20261026b.md), [quantified continuation](../../quantitative_order_continuation_radius_20261027a.md), [endpoint criterion](../../parameter_continuity_and_endpoint_criterion_20261027a.md), [historical lessons §3](../../research/2026-10-28/LESSONS.md).
+**Evidence:** [near-local exact corollary](../../research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md), [quantified continuation](../../research/legacy-root/notes/2026-10-27a/quantitative_order_continuation_radius_20261027a.md), [endpoint criterion](../../research/legacy-root/notes/2026-10-27a/parameter_continuity_and_endpoint_criterion_20261027a.md), [historical lessons §3](../../research/2026-10-28/LESSONS.md).
 
 ## A02 — Coefficient complexity and entropy budgets
 
@@ -22,7 +22,7 @@ For the latest priorities, use [CURRENT_STATE](CURRENT_STATE.md) and [OPEN_PROBL
 
 **Revisit when:** the proposed class genuinely has a bounded budget, or a new estimate uses actual sharp-family dynamics to avoid the uncontrolled parameter.
 
-**Evidence:** [Hilbert-factor closure](../../hilbert_factorization_holder_corollary_20261027a.md), [results §§4–5](../../research/2026-10-28/RESULTS.md), [square-Dini extension](../../research/2026-10-28-window/entropy_approximation_square_dini_holder.md).
+**Evidence:** [Hilbert-factor closure](../../research/legacy-root/notes/2026-10-27a/hilbert_factorization_holder_corollary_20261027a.md), [results §§4–5](../../research/2026-10-28/RESULTS.md), [square-Dini extension](../../research/2026-10-28-window/entropy_approximation_square_dini_holder.md).
 
 ## A03 — Original-law spatial segregation and common occupation
 
@@ -32,7 +32,7 @@ For the latest priorities, use [CURRENT_STATE](CURRENT_STATE.md) and [OPEN_PROBL
 
 **Revisit when:** the same required laws acquire common occupation with a paid budget, or a justified rough transport identity excludes the tag. The latest envelope constructions in A14 pay particular interfaces and must be distinguished from a generic law-transfer claim.
 
-**Evidence:** [spatial-label reduction](../../limiting_spatial_label_partition_20261027a.md), [original-law tag upgrade](../../research/2026-10-29-window/binary_original_law_spatial_tag_upgrade.md), [historical frontier §§2–3](../../research/2026-10-28/FRONTIER.md).
+**Evidence:** [spatial-label reduction](../../research/legacy-root/notes/2026-10-27a/limiting_spatial_label_partition_20261027a.md), [original-law tag upgrade](../../research/2026-10-29-window/binary_original_law_spatial_tag_upgrade.md), [historical frontier §§2–3](../../research/2026-10-28/FRONTIER.md).
 
 ## A04 — Gaussian resets, observations, and young-age traces
 
@@ -42,7 +42,7 @@ For the latest priorities, use [CURRENT_STATE](CURRENT_STATE.md) and [OPEN_PROBL
 
 **Revisit when:** a quantitative same-law predictor or relative-uniform-integrability estimate works in the required order and at the required scale. OEG's own-law decoder is a construction-specific advance, not general Borel transfer.
 
-**Evidence:** [finite Gaussian resets](../../finite_gaussian_reset_equivalence_20261027a.md), [exact trace criterion](../../fast_reset_trace_resolution_criterion_20261027a.md), [fixed-endpoint failure](../../research/2026-10-28-window/reset_trace_fixed_endpoint_entropy_failure.md).
+**Evidence:** [finite Gaussian resets](../../research/legacy-root/notes/2026-10-27a/finite_gaussian_reset_equivalence_20261027a.md), [exact trace criterion](../../research/legacy-root/notes/2026-10-27a/fast_reset_trace_resolution_criterion_20261027a.md), [fixed-endpoint failure](../../research/2026-10-28-window/reset_trace_fixed_endpoint_entropy_failure.md).
 
 ## A05 — Entropy, future copies, and physical information currents
 
@@ -149,7 +149,7 @@ For the latest priorities, use [CURRENT_STATE](CURRENT_STATE.md) and [OPEN_PROBL
 
 ## Corrections that must remain visible
 
-- **Already repaired:** TVA/TRC provide the original-density two-sided approximation interface. Older manuscript frontier language is historical. [Approximation](../../two_sided_classical_viscosity_approximation_20261027a.md), [receiving compacts](../../two_sided_approximation_receiving_compacts_20261027a.md)
+- **Already repaired:** TVA/TRC provide the original-density two-sided approximation interface. Older manuscript frontier language is historical. [Approximation](../../research/legacy-root/notes/2026-10-27a/two_sided_classical_viscosity_approximation_20261027a.md), [receiving compacts](../../research/legacy-root/notes/2026-10-27a/two_sided_approximation_receiving_compacts_20261027a.md)
 - **Retracted premise:** the sharp ancient profile is continuous, not automatically classical. PCR supplies a separate classical approximation for the required correctors. [PCR repair](../../research/2026-10-30-second-window/root_classical_cylinder_corrector_repair.md)
 - **Pending scope audit:** broad common-invariant-weight claims need the recorded reconciliation with the infinite-sector example. [Scope reconciliation](../../research/2026-11-03-evening/root_recovered_scope_reconciliation.md)
 - **Late quantitative corrections:** retain CFE's constant term and RTP's fixed receiving radius. [Current state](CURRENT_STATE.md#two-quantitative-corrections)

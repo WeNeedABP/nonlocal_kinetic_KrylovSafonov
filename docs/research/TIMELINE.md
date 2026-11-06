@@ -6,7 +6,7 @@ Counts are exact file-path counts at the combined research snapshot `63db8e10…
 
 | Period / entry point | Files | Main role or progression |
 |---|---:|---|
-| [Before 28 Oct and legacy handoffs](../../SUMMARY_archive_at_055480d.md) | 1,905 | Root research notes, early proof/audit chains, experiments and rolling summaries. |
+| [Legacy root corpus and handoffs](../../research/legacy-root/checkpoints/SUMMARY_archive_at_055480d.md) | 1,905 | Root research notes, early proof/audit chains, experiments and rolling summaries. |
 | [28 Oct manuscript synthesis](../../research/2026-10-28/RESULTS.md) | 43 | Five manuscript packages; restricted results, audits, lessons and explicit frontier. |
 | [28 Oct daytime](../../research/2026-10-28-window/README.md) | 274 | Square-Dini and sparse-band extensions; graph/receiver diagnostics; planar stationary and affine solution classes. |
 | [28 Oct continuation](../../research/2026-10-28-continuation/FINAL_HANDOFF.md) | 356 | Accelerated and normal-focal classes, algebraic pasting, coupling and source refinements. |
@@ -23,10 +23,18 @@ Counts are exact file-path counts at the combined research snapshot `63db8e10…
 | [3–4 Nov evening](../../research/2026-11-03-evening/SOURCE_INDEX.md) | 238 | Moving-simplex class, fixed-profile Hunt selection, signed defect compactness and finite-core receiver gate. |
 | [4 Nov recovery](../../research/2026-11-04-recovery/README.md) | 7 | Restored prior workspace, manifests and receipts; not the newest mathematical handoff. |
 | [4 Nov, including late backup](../../research/2026-11-04-window/regularization_backup_overview.md) | 168 | Milestone-four actual laws/occupation and signed interfaces; later LPB/FLR/CFE/FCE native finite-height overlap gate. |
-| [28 Oct numerical recovery](../../numeric_archive_upload_status_20261027a.md) | 64 | Reproduction scripts, provenance and pending-parts records. |
-| [27–28 Oct numerical archive](../../numeric_archive_upload_status_20261027a.md) | 145 | 143 archived binary parts plus index/manifest; known 24-part gap. |
+| [28 Oct numerical recovery](../../research/legacy-root/session-records/numeric_archive_upload_status_20261027a.md) | 64 | Reproduction scripts, provenance and pending-parts records. |
+| [27–28 Oct numerical archive](../../research/legacy-root/session-records/numeric_archive_upload_status_20261027a.md) | 145 | 143 archived binary parts plus index/manifest; known 24-part gap. |
 
-**Total: 5,229 source files.** The root legacy corpus still has 1,905 files; the navigation layer provides topical access without changing those paths.
+**Total: 5,229 source files in that frozen scientific snapshot.** These counts
+describe original provenance collections, not today's physical folders. The
+later merged-main cleanup baseline has 5,267 files, including the navigation
+layer. The former root corpus is now divided between [legacy notes and
+handoffs](../../research/legacy-root/README.md) and
+[computational artifacts](../../experiments/legacy-root/README.md). Its original
+catalog collection remains `root`; the migration-aware search reports current
+locations without changing the frozen record. Filename sessions do not assert
+creation dates; some legacy root records refer to 28–30 October.
 
 ## Changes that alter how older notes should be read
 

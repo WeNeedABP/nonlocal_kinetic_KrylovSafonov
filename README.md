@@ -4,7 +4,7 @@
 
 **Current mathematical status: UNRESOLVED.** The repository contains substantial results for restricted classes, audited auxiliary arguments, conditional reductions, and obstructions to particular methods. It contains no recorded complete proof of the unrestricted target and no fixed-parameter counterexample defeating every positive exponent.
 
-This navigation was organized on **5 November 2026** from main `3a339cb0` and the later backup tip `63db8e10`. The latter includes 76 additional files and the closed 4 November handoff. Old research-window deadlines are historical metadata.
+The research map was assembled on **5 November 2026** from main `3a339cb0` and the later backup tip `63db8e10`, including 76 additional files and the closed 4 November handoff. The subsequent physical cleanup uses merged main `8a4de386` as its complete **5,267-file preservation baseline**. Old research-window deadlines remain historical metadata.
 
 ## Start here
 
@@ -18,6 +18,20 @@ This navigation was organized on **5 November 2026** from main `3a339cb0` and th
 | Where is a particular proof, audit, experiment, or old checkpoint? | [Complete catalog](docs/research/catalog/README.md) and [chronological map](docs/research/TIMELINE.md) |
 | How should new work be recorded? | [AI instructions](AGENTS.md), [organization and maintenance](docs/research/ORGANIZATION.md), [research procedure](mathematical_research_goal.md) |
 | What was preserved, and what historical gaps exist? | [Provenance and preservation](docs/research/PROVENANCE.md) |
+
+## Repository layout
+
+| Location | Contents |
+|---|---|
+| Root entry files | This guide, AI instructions, current summary/checkpoint, the exact launch statement, and the research procedure. |
+| [Research](research/README.md) | Existing dated research windows and their internal provenance, retained together. |
+| [Legacy research](research/legacy-root/README.md) | Former root notes and matching audits grouped by literal filename session, plus checkpoints and session records. |
+| [Experiments](experiments/README.md) | Legacy numerical code, inputs, outputs, figures, solver artifacts, archive parts and recovery records. Related scripts and data remain together. |
+| [Research map](docs/research/README.md) | Target, current state, results, attempted approaches, open obligations and chronology. |
+| [Cleanup and path map](docs/research/migration-2026-11-05/README.md) | Every original file's exact preserved location and hash, original-layout export, and verification commands. |
+| [Tools](tools/repository_layout.py) | Offline search, old-path lookup, no-loss checks and a copied historical layout. |
+
+Folder names express provenance and artifact function. They do not certify a proof or decide whether an attempt is useful.
 
 ## Latest research frontier
 
@@ -34,14 +48,18 @@ python tools/research_index.py search "copy heat"
 python tools/research_index.py search "contact" --collection 2026-11-04-window
 python tools/research_index.py search "near_local" --role audit-or-reconstruction
 python tools/research_index.py verify
+python tools/repository_layout.py locate small_contrast_holder.md
+python tools/repository_layout.py verify
 ~~~
 
 The catalog inventories **5,229 existing source files**. Search uses matching-version inherited summaries by default; historical versions remain available explicitly. File names and catalog roles are retrieval hints, never proof verdicts.
 
 ## Preservation
 
-All existing research paths, computations, data, manuscripts, and archives are retained. Only the three root navigation documents were replaced; their original exact Git blobs are preserved under [archive/2026-11-04-main](docs/research/archive/2026-11-04-main/README.md), with original-location links recorded in [PROVENANCE.md](docs/research/PROVENANCE.md). Existing branches and history remain intact.
+Every one of the **5,267 pre-cleanup files** has an exact, individually mapped preserved copy in the organized tree. Moves reuse the original Git blobs, filenames, modes and types. Identical files at different paths retain separate provenance; nothing is deduplicated. Exact pre-cleanup copies of edited navigation and tooling live in [the preservation archive](docs/research/archive/2026-11-05-before-cleanup/INDEX.md). Existing branches and commit history remain intact.
 
-The numerical archive already had a documented gap: 143 of 167 parts are present. This organization preserves the available parts and records that limitation; see [the original archive status](numeric_archive_upload_status_20261027a.md).
+Historical source text, recorded hashes, numerical outputs and the frozen 5,229-source catalog retain their exact bytes. Consequently, historical path spellings and relative links retain their original context. Maintained navigation links use the new locations. Use `repository_layout.py locate` to resolve an old path, or [browse/export the original layout](docs/research/migration-2026-11-05/README.md#historical-paths-and-original-layout) when following a historical note's links or commands.
 
-“Checked” and “NO_GAP_FOUND” refer to the written review documented in a source and its version-matched audit. They do not mean formal verification. This organization provides a complete inventory and a selective, source-linked research synthesis.
+The numerical archive already had a documented gap: **143 of 167 parts** are present. All existing parts remain; [the original status record](research/legacy-root/session-records/numeric_archive_upload_status_20261027a.md) and recovery evidence are retained. The cleanup does not regenerate experiments or retry missing uploads.
+
+“Checked” and “NO_GAP_FOUND” refer to the written review documented in a source and its version-matched audit. They do not mean formal verification. This cleanup changes organization and navigation; the mathematical target and recorded scientific conclusions are unchanged.

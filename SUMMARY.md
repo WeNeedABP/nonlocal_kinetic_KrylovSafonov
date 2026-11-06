@@ -12,30 +12,45 @@ Before trying a method, inspect [RESULTS](docs/research/RESULTS.md) and [APPROAC
 
 The [catalog](docs/research/catalog/README.md) inventories all 5,229 source files; [claims.json](docs/research/claims.json) gives 29 curated result/auxiliary records with exact source and audit identities. Matching hashes establish version agreement, not proof validity. Read the actual source and review before using a load-bearing claim.
 
+## Physical layout and preservation
+
+The cleanup starts at merged main `8a4de38661f3fbb25ac5ae613f63a1bc90751685` and
+accounts for all 5,267 pre-cleanup files. The root has six entry files; former
+root notes/audits, historical checkpoints/session records and numerical artifacts
+are organized under [research](research/README.md) and [experiments](experiments/README.md).
+Existing dated research windows stay intact. Every edited navigation/tool file
+has an exact archived original; historical source bytes and the scientific catalog
+remain unchanged.
+
+Read the [cleanup guide](docs/research/migration-2026-11-05/README.md) for the
+complete original-to-preserved path/hash map, lookup, copied original-layout
+export and both preservation checks. Historical links retain original context.
+The mathematical frontier, scopes and target above are unchanged.
+
 ## Compact current-document index
 
 Entries below identify exact current bytes of the maintained navigation and exact archived originals. Historical research-file summaries remain in the catalog and original dated indexes. Whole-repository mathematical review is not claimed.
 
 FILE: README.md
-SOURCE_HASH: 2538f05bdea740985a8bdb972252ba435ccc0ff2
+SOURCE_HASH: ce8241b4b93c138cc54f521ce01bbe93d866958f
 SUMMARY: Current project entry point, unresolved target, latest native overlap gap, navigation and preservation scope.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: AGENTS.md
-SOURCE_HASH: 457aebb42d8cc98983e47accf6eb85dcf8afd2c7
+SOURCE_HASH: dfd14d6433beb6109b531c21ba6f05e6adb5a1f5
 SUMMARY: Summary-first AI retrieval, exact target contract, versioned evidence discipline and no-loss maintenance instructions. Historical launches do not authorize a new window.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: checkpoint.md
-SOURCE_HASH: 2ca3351ed399093bbce31253d875adc028e7cff9
+SOURCE_HASH: 9896d9a7b4f4c65a653e7db9927d8fade189a2b7
 SUMMARY: Organization handoff with verbatim exact target, closed historical window, latest native gate and alternative actual-law/signed-core obligations.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: docs/research/README.md
-SOURCE_HASH: 6b36d5b73e4e41091f3b1422a91c19b213a5b503
+SOURCE_HASH: bf04dbc7d8f717ec9f4e5c63d793d3914e83c733
 SUMMARY: Reading paths, claim-status vocabulary, source precedence and distinction between mathematical outcome, audit evidence and provenance.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
@@ -53,13 +68,13 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; 
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: docs/research/RESULTS.md
-SOURCE_HASH: 1a7105732f4fa05e7179c4affef8d67ee775f172
+SOURCE_HASH: 0796cd1a0fecddab7c4c8be00c759c2175195bf1
 SUMMARY: Fifteen recorded proper regularity regimes with exact additional assumptions and proof/audit links; approximation corrections and invariant-weight reconciliation warning.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: docs/research/APPROACHES.md
-SOURCE_HASH: ec6690199c4050b98b0e3d5881444a894ff49a0e
+SOURCE_HASH: 755bb3bb48af66b09e0fff87ec6a4db5dc746c26
 SUMMARY: Fourteen grouped approaches, reusable progress, exact failed inference or open interface, and condition for a materially new attempt.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
@@ -71,14 +86,14 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; 
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: docs/research/TIMELINE.md
-SOURCE_HASH: a522ffcb85678b213d5a67aede357181e99ca77b
+SOURCE_HASH: 79a1f0b4bd02e0dfd6d5e7cb19df4ab6d524bf49
 SUMMARY: Chronological map of all nineteen source collections with exact file counts and correction chains; initial snapshots distinguished from final states.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: docs/research/ORGANIZATION.md
-SOURCE_HASH: 2f93d807ca3bd36fdd634ba75c89c3dec6c09b9b
-SUMMARY: Preserved-path navigation design; future dated research layout, minimum record, update workflow, catalog rebuilding and strict baseline verification.
+SOURCE_HASH: 29e0f520a420d97fe168ef81d1365035edfeeda6
+SUMMARY: Physical folder layout, exact-source preservation map, future dated research layout, minimum record, catalog rebuilding and hash-specific baseline verification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
 
@@ -89,13 +104,13 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; 
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: docs/research/PROVENANCE.md
-SOURCE_HASH: 0ecef1d13540b4c06e6a630bc760e9a07c470cd9
-SUMMARY: Complete main/backup preservation checks, exact original-navigation archives, known incomplete numerical archive and content-review limits.
+SOURCE_HASH: 53d976119862aff13812b563e7b837dff9fb8901
+SUMMARY: Complete main/backup preservation history and later 5,267-file cleanup baseline; exact original-navigation archives, known incomplete numerical archive and content-review limits.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.
 
 FILE: docs/research/catalog/README.md
-SOURCE_HASH: 1c1254afa04615acff7375c4e49a513269ac07d5
+SOURCE_HASH: 71e75869bdce9147e0fcb06b8726e5923f399b47
 SUMMARY: Complete frozen inventory schema and offline search/verify/build commands. Source-reported summaries and headers are distinct from current proof verdicts.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact cited sources and audit scopes govern; the unrestricted target is unresolved.
 READ_NEXT: Named document and its specific source/audit links.

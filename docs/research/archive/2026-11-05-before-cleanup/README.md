@@ -1,0 +1,47 @@
+# Nonlocal kinetic Krylov–Safonov research
+
+**Goal:** prove or refute uniform interior Hölder continuity for the kinetic Kolmogorov equation with arbitrary measurable, increment-even, stable-comparable diffusion in nondivergence form.
+
+**Current mathematical status: UNRESOLVED.** The repository contains substantial results for restricted classes, audited auxiliary arguments, conditional reductions, and obstructions to particular methods. It contains no recorded complete proof of the unrestricted target and no fixed-parameter counterexample defeating every positive exponent.
+
+This navigation was organized on **5 November 2026** from main `3a339cb0` and the later backup tip `63db8e10`. The latter includes 76 additional files and the closed 4 November handoff. Old research-window deadlines are historical metadata.
+
+## Start here
+
+| Question | Read |
+|---|---|
+| What is the exact problem, including its quantifiers? | [Target and scope](docs/research/TARGET.md), with the verbatim [original statement](launch_message.txt) |
+| Where should a research AI resume? | [SUMMARY.md](SUMMARY.md) → [checkpoint.md](checkpoint.md) → [current state](docs/research/CURRENT_STATE.md) |
+| What has already been established, under which assumptions? | [Results by scope](docs/research/RESULTS.md) |
+| What approaches have been tried, and why did they stop? | [Approach ledger](docs/research/APPROACHES.md) |
+| What exact steps remain? | [Open obligations and acceptance criteria](docs/research/OPEN_PROBLEMS.md) |
+| Where is a particular proof, audit, experiment, or old checkpoint? | [Complete catalog](docs/research/catalog/README.md) and [chronological map](docs/research/TIMELINE.md) |
+| How should new work be recorded? | [AI instructions](AGENTS.md), [organization and maintenance](docs/research/ORGANIZATION.md), [research procedure](mathematical_research_goal.md) |
+| What was preserved, and what historical gaps exist? | [Provenance and preservation](docs/research/PROVENANCE.md) |
+
+## Latest research frontier
+
+The late 4 November work constructs synchronized native limits, stronger source barriers, receiving-fiber initialization, and genuine finite contacts for each color. **The central remaining step is source-controlled spatial overlap of the two finite-height lower-contact projections.** Contact existence and endpoint tubes alone do not prove that overlap.
+
+Actual envelope-law overlap and the exact signed finite-core response remain alternative routes. Each has an explicit unpaid interface. Read [CURRENT_STATE.md](docs/research/CURRENT_STATE.md) before choosing a route; [OPEN_PROBLEMS.md](docs/research/OPEN_PROBLEMS.md) gives concrete success and failure criteria.
+
+## Find existing work
+
+From a normal checkout, using Python 3.10 or later and no additional packages:
+
+~~~bash
+python tools/research_index.py search "copy heat"
+python tools/research_index.py search "contact" --collection 2026-11-04-window
+python tools/research_index.py search "near_local" --role audit-or-reconstruction
+python tools/research_index.py verify
+~~~
+
+The catalog inventories **5,229 existing source files**. Search uses matching-version inherited summaries by default; historical versions remain available explicitly. File names and catalog roles are retrieval hints, never proof verdicts.
+
+## Preservation
+
+All existing research paths, computations, data, manuscripts, and archives are retained. Only the three root navigation documents were replaced; their original exact Git blobs are preserved under [archive/2026-11-04-main](docs/research/archive/2026-11-04-main/README.md), with original-location links recorded in [PROVENANCE.md](docs/research/PROVENANCE.md). Existing branches and history remain intact.
+
+The numerical archive already had a documented gap: 143 of 167 parts are present. This organization preserves the available parts and records that limitation; see [the original archive status](numeric_archive_upload_status_20261027a.md).
+
+“Checked” and “NO_GAP_FOUND” refer to the written review documented in a source and its version-matched audit. They do not mean formal verification. This organization provides a complete inventory and a selective, source-linked research synthesis.

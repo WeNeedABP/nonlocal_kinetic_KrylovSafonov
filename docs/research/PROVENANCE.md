@@ -1,16 +1,21 @@
 # Provenance and preservation
 
-This organization is based on the complete research snapshot at
-`63db8e10ba659bfc621ec38b95b4eaa33ad7ee22`. It preserves the original research
-paths and adds a maintained navigation layer. The mathematical target remains
+The scientific catalog is based on the complete research snapshot at
+`63db8e10ba659bfc621ec38b95b4eaa33ad7ee22`. A later, user-requested physical
+cleanup uses merged main `8a4de38661f3fbb25ac5ae613f63a1bc90751685`, tree
+`09727a198c0d232c3584ea1e38d64c674f5f6241`, as its 5,267-file baseline.
+Every file from that baseline retains an individual exact preserved copy;
+the [migration manifest](migration-2026-11-05/README.md) records its location.
+The complete pre-cleanup version of this document is also archived. The mathematical target remains
 unresolved; the latest recorded research window is closed. For the research
 conclusions, start with [current state](CURRENT_STATE.md), then the exact
 source and audit for the result you intend to use.
 
-This document records the verified source baseline and the preservation
-contract. Verification of the published organization commit and remote branch
-belongs in its separate [publication record](PUBLICATION.json); this document is not a remote
-publication receipt.
+This document records the source baseline and preservation contract. The
+existing [publication record](PUBLICATION.json) concerns the earlier navigation
+organization; it is retained as historical evidence. Current cleanup checks
+are documented in [the migration guide](migration-2026-11-05/README.md).
+Neither record should be interpreted as a new mathematical certification.
 
 ## The later backup is part of the research record
 
@@ -69,14 +74,15 @@ file. The exact text between the target markers in the backup checkpoint was
 also compared with [launch_message.txt](../../launch_message.txt) and is
 identical. This checks the preserved target statement, not a proof of it.
 
-## Exactly three original navigation documents are archived
+## Earlier navigation archive: three originals from the research snapshot
 
-The organization replaces the navigation text at `README.md`, `SUMMARY.md`
-and `checkpoint.md`. Their complete original contents are retained unchanged
-under `docs/research/archive/2026-11-04-main/`. These are the only existing
-paths designated for replacement by this organization; research sources,
-audits, code, outputs, manuscripts and earlier archives retain their original
-paths and bytes.
+The earlier navigation organization replaced `README.md`, `SUMMARY.md` and
+`checkpoint.md`. Their complete original contents remain unchanged under
+`docs/research/archive/2026-11-04-main/`. This is the older version layer used
+by the frozen 5,229-file catalog. The physical cleanup separately archives
+every maintained file it edits under
+`docs/research/archive/2026-11-05-before-cleanup/`, with exact path/hash records
+in its manifest. Ordinary research moves preserve the original blobs.
 
 | Original document | Exact archival copy | Original Git blob |
 |---|---|---|
@@ -94,16 +100,18 @@ and
 [checkpoint](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/blob/3a339cb02ff17627835fc1773b24c6b6ffbb56cd/checkpoint.md).
 Rewriting these archival links would change the preserved original bytes.
 
-The [preservation tool](../../tools/research_index.py) checks every baseline
-file against a candidate Git tree. It permits a changed navigation file only
-when its exact original object remains in the configured archive and the
-original path still exists. It also requires all three archival copies.
-All other baseline files must match at their original paths. Commit ancestry
-and remote publication are checked separately.
+The [catalog preservation tool](../../tools/research_index.py) resolves each
+source by its recorded hash, using its older navigation archive when needed
+and the physical migration map for moved objects. It does not substitute a
+newer document merely because the filename is unchanged. The
+[full migration verifier](../../tools/repository_layout.py) separately checks
+all 5,267 pre-cleanup files, unique destinations, blob/mode/type equality and
+the reconstructed original Git tree. Commit ancestry and remote publication
+are checked separately.
 
 ## Duplicate files and earlier recovery records remain meaningful
 
-The baseline has **5,229 paths containing 5,212 distinct blob objects**:
+The frozen scientific baseline has **5,229 paths containing 5,212 distinct blob objects**:
 13 groups share identical blobs, accounting for 17 additional path
 occurrences. These paths are retained. Reproduction scripts, repeated outputs
 and historical copies can have identical bytes while documenting different
@@ -127,12 +135,12 @@ no recovery of that unavailable payload is claimed.
 ## Known numerical archive gap predates this organization
 
 The
-[numerical archive status](../../numeric_archive_upload_status_20261027a.md)
+[numerical archive status](../../research/legacy-root/session-records/numeric_archive_upload_status_20261027a.md)
 records an intentionally partial upload: **143 of 167 binary parts** are in
-`numeric_archive_20261027a/`. The current baseline tree confirms the 143
+`experiments/legacy-root/numeric_archive_20261027a/`. The current baseline tree confirms the 143
 present parts. The absent parts are **0115–0123 and 0152–0166**, totaling
 **2,105,064 bytes**. Their identities remain in the
-[pending-parts record](../../recovery_20261028/pending_archive_parts.json).
+[pending-parts record](../../experiments/legacy-root/recovery_20261028/pending_archive_parts.json).
 
 The historical record states that the user declined the further transfer.
 This organization preserves the existing parts and their status; it does not
@@ -143,7 +151,7 @@ historical output was completely uploaded.”
 
 ## Coverage and interpretation limits
 
-The catalog covers every baseline path. Its text is a retrieval aid:
+The catalog covers every path in the frozen scientific baseline; the later migration manifest separately covers all 5,267 pre-cleanup files. Its text is a retrieval aid:
 
 - **4,424 paths** have imported summaries from the 18 frozen source indexes.
 - **86 additional paths** have explicitly labeled source-header excerpts,
