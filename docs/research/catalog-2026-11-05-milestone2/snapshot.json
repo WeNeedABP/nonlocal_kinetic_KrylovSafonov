@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "snapshot_commit": "959cde99729f511cc6d5b5e7b9a63c9c71a4cafa",
+  "base_main_commit": null,
+  "scope": "All files in the selected immutable tree; no source paths excluded.",
+  "files": 5292,
+  "main_files": 5292,
+  "backup_additions": 0,
+  "files_with_imported_summaries": 42,
+  "files_with_source_header_excerpts": 47,
+  "imported_summary_entries": 42,
+  "summary_hash_counts": {
+    "matches_snapshot": 42
+  },
+  "source_indexes": [
+    {
+      "path": "SUMMARY.md",
+      "blob_sha": "4ee8f33505ff6caa706c6adbb38ddf187630871e",
+      "imported_entries": 18
+    },
+    {
+      "path": "research/2026-11-05-native-overlap/SOURCE_INDEX.md",
+      "blob_sha": "e2bb7a61b33432e084962c47603062e8c5070d71",
+      "imported_entries": 24
+    }
+  ],
+  "unavailable_indexes": [
+    "SUMMARY_20261027a_part01.md",
+    "SUMMARY_20261027a_part02.md",
+    "SUMMARY_20261027a_part03.md",
+    "SUMMARY_20261027a_part04.md",
+    "SUMMARY_archive_at_055480d.md",
+    "research/2026-10-28-continuation/SOURCE_INDEX.md",
+    "research/2026-10-28-window/SOURCE_INDEX.md",
+    "research/2026-10-28/SOURCE_INDEX.md",
+    "research/2026-10-29-window/SOURCE_INDEX.md",
+    "research/2026-10-30-second-window/SOURCE_INDEX.md",
+    "research/2026-10-30-window/SOURCE_INDEX.md",
+    "research/2026-11-01-window/SOURCE_INDEX.md",
+    "research/2026-11-02-evening/SOURCE_INDEX.md",
+    "research/2026-11-02-window/SOURCE_INDEX.md",
+    "research/2026-11-03-evening/SOURCE_INDEX.md",
+    "research/2026-11-03-window/SOURCE_INDEX.md",
+    "research/2026-11-04-window/SOURCE_INDEX.md"
+  ],
+  "shards": [
+    {
+      "path": "files-2026-10-28.jsonl",
+      "collection": "2026-10-28",
+      "file_count": 43
+    },
+    {
+      "path": "files-2026-10-28-continuation.jsonl",
+      "collection": "2026-10-28-continuation",
+      "file_count": 356
+    },
+    {
+      "path": "files-2026-10-28-window.jsonl",
+      "collection": "2026-10-28-window",
+      "file_count": 274
+    },
+    {
+      "path": "files-2026-10-29-branch-consolidation.jsonl",
+      "collection": "2026-10-29-branch-consolidation",
+      "file_count": 9
+    },
+    {
+      "path": "files-2026-10-29-window.jsonl",
+      "collection": "2026-10-29-window",
+      "file_count": 240
+    },
+    {
+      "path": "files-2026-10-29-wrapup.jsonl",
+      "collection": "2026-10-29-wrapup",
+      "file_count": 3
+    },
+    {
+      "path": "files-2026-10-30-second-window.jsonl",
+      "collection": "2026-10-30-second-window",
+      "file_count": 221
+    },
+    {
+      "path": "files-2026-10-30-window.jsonl",
+      "collection": "2026-10-30-window",
+      "file_count": 209
+    },
+    {
+      "path": "files-2026-11-01-window.jsonl",
+      "collection": "2026-11-01-window",
+      "file_count": 496
+    },
+    {
+      "path": "files-2026-11-02-evening.jsonl",
+      "collection": "2026-11-02-evening",
+      "file_count": 287
+    },
+    {
+      "path": "files-2026-11-02-strategy.jsonl",
+      "collection": "2026-11-02-strategy",
+      "file_count": 1
+    },
+    {
+      "path": "files-2026-11-02-window.jsonl",
+      "collection": "2026-11-02-window",
+      "file_count": 266
+    },
+    {
+      "path": "files-2026-11-03-evening.jsonl",
+      "collection": "2026-11-03-evening",
+      "file_count": 238
+    },
+    {
+      "path": "files-2026-11-03-window.jsonl",
+      "collection": "2026-11-03-window",
+      "file_count": 297
+    },
+    {
+      "path": "files-2026-11-04-recovery.jsonl",
+      "collection": "2026-11-04-recovery",
+      "file_count": 7
+    },
+    {
+      "path": "files-2026-11-04-window.jsonl",
+      "collection": "2026-11-04-window",
+      "file_count": 168
+    },
+    {
+      "path": "files-2026-11-05-native-overlap.jsonl",
+      "collection": "2026-11-05-native-overlap",
+      "file_count": 25
+    },
+    {
+      "path": "files-docs.jsonl",
+      "collection": "docs",
+      "file_count": 36
+    },
+    {
+      "path": "files-numeric_archive_20261027a.jsonl",
+      "collection": "numeric_archive_20261027a",
+      "file_count": 145
+    },
+    {
+      "path": "files-recovery_20261028.jsonl",
+      "collection": "recovery_20261028",
+      "file_count": 64
+    },
+    {
+      "path": "files-root.jsonl",
+      "collection": "root",
+      "file_count": 1906
+    },
+    {
+      "path": "files-tools.jsonl",
+      "collection": "tools",
+      "file_count": 1
+    }
+  ],
+  "status_warning": "Imported summaries are source-reported navigation, not adopted proof verdicts. Different-version entries remain historical; even matching hashes do not validate mathematics.",
+  "original_navigation_archives": {}
+}

@@ -2,6 +2,24 @@
 
 Use this map to locate the right window; use [CURRENT_STATE](CURRENT_STATE.md) for the latest frontier. An `initial_README.md` or `initial_checkpoint.md` records the state inherited at the start of a window. It need not describe that window's final results.
 
+## Recovered 5–6 November continuation
+
+The [native-overlap window](../../research/2026-11-05-native-overlap/README.md) adds **97 exact research files**: 48 notes, 43 audits and six navigation/target/initial-state files. Its [source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) identifies reviewed versions. The separate 24-file milestone-two catalog records an earlier stage, not the final recovered tip.
+
+| Original commit | Recorded commit time (UTC) | Progression |
+|---|---|---|
+| [`b93ceaa`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b93ceaa68b314bea64e36961b26708a4cd81d870) | 2026-11-05 21:10:15 | Resume native overlap research with decaying-source barrier and logarithmic collision budget |
+| [`959cde9`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/959cde99729f511cc6d5b5e7b9a63c9c71a4cafa) | 2026-11-05 21:44:03 | Pay common-time minimum geometry and audit the covariance observation interface |
+| [`6d33790`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/6d33790bb633cf4aac1727c1a0bd931cb95a1c59) | 2026-11-05 21:54:53 | Record the complete tree catalog for the second research milestone |
+| [`73db292`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/73db292e6728e12144706dfd6a860388004b0dcb) | 2026-11-05 22:53:03 | Prove exact-time finite projection density and audit native overlap interfaces |
+| [`d697a3e`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/d697a3e7897b687764c903a1d6b32534b49413f1) | 2026-11-06 00:12:28 | Prove time-integrated Brownian overlap and retain native curvature and posterior budgets |
+| [`52a269c`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/52a269c5a20c075b5b29a2b63eb8a947b72d31ec) | 2026-11-06 00:51:42 | Retain native color time compactness and quantify center work and posterior costs |
+| [`b84ef4c`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232) | 2026-11-06 01:33:32 | Pay scalar outward range and actual source-cohort fidelity with exponential native ledgers |
+
+The [6 November recovery](recovery-2026-11-06/README.md) combines this seven-commit chain with the physical organization on main. The known tip is mid-window; later work and final closure remain unknown. Current navigation advances to SOF endpoint-map regularity, the NUP/NTR/NEL common-profile/reselection ledger, QOC/QBT actual source cohorts and the signed GLC boundary. All full-target gates remain open.
+
+## Earlier frozen scientific collections
+
 Counts are exact file-path counts at the combined research snapshot `63db8e10…`, including proofs, audits, code, data and preservation records. They are not counts of independent theorems. Every collection has a complete catalog shard.
 
 | Period / entry point | Files | Main role or progression |
@@ -44,6 +62,7 @@ creation dates; some legacy root records refer to 28–30 October.
 | Sharp ancient profile treated as classically smooth. | PCR retracts the unsupported compact-C2 premise and supplies separate classical approximations. | [PCR correction](../../research/2026-10-30-second-window/root_classical_cylinder_corrector_repair.md) |
 | Fast copies or small physical work should remove the information-current gap. | LCA/WHS retain positive copy heat. | [Approach A05](APPROACHES.md#a05--entropy-future-copies-and-physical-information-currents) |
 | Root main checkpoint is the latest 4 November state. | Two later backup commits add 76 files and close the window while preserving root files unchanged. | [Provenance](PROVENANCE.md), [final backup checkpoint](../../research/2026-11-04-window/regularization_backup_checkpoint.md) |
-| Finite contacts or endpoint tubes automatically yield overlap. | Late FLR/LPB/CFE/FCE sharpen the gate but leave finite-height spatial coverage unproved. | [Current state](CURRENT_STATE.md), [OPEN-1](OPEN_PROBLEMS.md) |
+| Finite contacts, dense projections, ordered fans or an outer range event automatically yield overlap. | FLR/LPB/CFE/FCE, NFD and SOF advance the native geometry; finite-height common occupation and endpoint-map regularity remain unpaid. | [Current state](CURRENT_STATE.md), [OPEN-1](OPEN_PROBLEMS.md) |
+| Age-uniform own-phase fidelity may be combined freely with short-age Palm comparison. | QOC spatial fidelity retains inverse age, QBT keeps separate ballistic source/noise costs, and QPS/QPE use short age. One compatible actual-law parameter ledger is required. | [OPEN-3](OPEN_PROBLEMS.md) |
 
 Historical branches, recovery copies and audit versions are evidence of how the research developed. Newer dates alone do not establish validity; exact source/audit scope controls.

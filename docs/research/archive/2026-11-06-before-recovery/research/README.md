@@ -1,0 +1,30 @@
+# Research collections
+
+Start with the [current state](../docs/research/CURRENT_STATE.md), [exact target](../docs/research/TARGET.md),
+and [approach ledger](../docs/research/APPROACHES.md). The unrestricted target remains unresolved.
+
+The existing dated windows retain their internal layout and exact original bytes.
+The [legacy root collection](legacy-root/README.md) contains the newly sorted early
+notes, audits, historical checkpoints and session records. Computational artifacts
+are in [experiments](../experiments/README.md).
+
+| Preserved window | Existing files | Directory |
+|---|---:|---|
+| `2026-10-28` | 43 | [Browse](2026-10-28/) |
+| `2026-10-28-continuation` | 356 | [Browse](2026-10-28-continuation/) |
+| `2026-10-28-window` | 274 | [Browse](2026-10-28-window/) |
+| `2026-10-29-branch-consolidation` | 9 | [Browse](2026-10-29-branch-consolidation/) |
+| `2026-10-29-window` | 240 | [Browse](2026-10-29-window/) |
+| `2026-10-29-wrapup` | 3 | [Browse](2026-10-29-wrapup/) |
+| `2026-10-30-second-window` | 221 | [Browse](2026-10-30-second-window/) |
+| `2026-10-30-window` | 209 | [Browse](2026-10-30-window/) |
+| `2026-11-01-window` | 496 | [Browse](2026-11-01-window/) |
+| `2026-11-02-evening` | 287 | [Browse](2026-11-02-evening/) |
+| `2026-11-02-strategy` | 1 | [Browse](2026-11-02-strategy/) |
+| `2026-11-02-window` | 266 | [Browse](2026-11-02-window/) |
+| `2026-11-03-evening` | 238 | [Browse](2026-11-03-evening/) |
+| `2026-11-03-window` | 297 | [Browse](2026-11-03-window/) |
+| `2026-11-04-recovery` | 7 | [Browse](2026-11-04-recovery/) |
+| `2026-11-04-window` | 168 | [Browse](2026-11-04-window/) |
+
+Counts describe pre-cleanup files. Read the [chronological map](../docs/research/TIMELINE.md) for context; dates alone do not determine claim validity.

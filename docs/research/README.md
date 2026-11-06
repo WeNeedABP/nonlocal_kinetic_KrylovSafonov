@@ -8,9 +8,9 @@ This is the maintained map of a preserved research archive. Sources retain their
 
 **Planning:** [results](RESULTS.md), [approach ledger](APPROACHES.md), [open obligations](OPEN_PROBLEMS.md). These separate reusable theorems from incomplete bridges and identify attempts that need a changed ingredient before repetition.
 
-**Proof work:** follow a specific result's source and matching audit, checking versions in [claims.json](claims.json) or the [catalog](catalog/README.md). A summary is a retrieval aid; load-bearing arguments require the full statement, proof, assumptions, and audit scope.
+**Proof work:** follow a specific result's source and matching audit, checking versions in [claims.json](claims.json) or the [recovery catalog](catalog-2026-11-06-recovered/README.md). A summary is a retrieval aid; load-bearing arguments require the full statement, proof, assumptions, and audit scope.
 
-**History and integrity:** [timeline](TIMELINE.md), [provenance](PROVENANCE.md), and original window indexes. These explain how claims evolved and which copies are drafts or recovered records.
+**History and integrity:** [recovery report](recovery-2026-11-06/README.md), [timeline](TIMELINE.md), [provenance](PROVENANCE.md), and original window indexes. These explain how claims evolved and which copies are drafts or recovered records.
 
 ## Status vocabulary
 
@@ -28,8 +28,10 @@ These labels are distinct from file roles such as proof, audit, checkpoint, expe
 
 ## Source precedence
 
-The mathematical target comes from the exact marked block in [launch_message.txt](../../launch_message.txt). The latest recorded handoff comes from [the final 4 November backup overview](../../research/2026-11-04-window/regularization_backup_overview.md) and [checkpoint](../../research/2026-11-04-window/regularization_backup_checkpoint.md), which include later work than the old root overview.
+The mathematical target comes from the unchanged marked block in [launch_message.txt](../../launch_message.txt). The latest recovered work is the sixth mathematical milestone at `b84ef4c26ed4f389b0c84f55ad7003303ccbf232`, preserved in [the native-overlap window](../../research/2026-11-05-native-overlap/README.md) and [its exact source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md). That checkpoint is mid-window, not a final closure record. Current navigation reconciles it with the organized layout; original active-window wording stays frozen.
 
-For an individual result, use the exact source version and its matching audit. A newer filename or an impressive status word does not override an explicit correction. Old source-index entries remain historical evidence; the actual selected Git tree determines current bytes.
+The [final 4 November overview](../../research/2026-11-04-window/regularization_backup_overview.md) and [checkpoint](../../research/2026-11-04-window/regularization_backup_checkpoint.md) remain the inherited contact/law/signed-core foundation. Their former designation as the latest frontier is superseded by the recovered work.
 
-The organization snapshot includes every file at `63db8e10ba659bfc621ec38b95b4eaa33ad7ee22`, which is two commits ahead of the original main baseline. The last recorded research window is closed. This map does not create a new timed research authorization.
+For an individual result, use its exact source version and matching audit. A newer filename or status word does not override an explicit correction. Old source-index entries remain evidence; the selected Git tree determines the bytes.
+
+The [recovery catalog](catalog-2026-11-06-recovered/README.md) is the current integrated inventory. The [original catalog](catalog/README.md) covers the frozen 5,229-source snapshot, while the [milestone-two catalog](catalog-2026-11-05-milestone2/README.md) covers an earlier stage of the recovered window. They are retained unchanged and have different scopes. Recovery found seven known branch commits; it does not establish that all of the user's estimated 10–15 commits were found. No new timed research authorization is created.

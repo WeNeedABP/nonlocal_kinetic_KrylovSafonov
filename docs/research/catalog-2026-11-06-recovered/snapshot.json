@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "snapshot_commit": "4a853244d39f5d46ad0f94310c2a2eb8d11ba3a7",
+  "base_main_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+  "scope": "All files in the selected immutable tree; no source paths excluded.",
+  "files": 5458,
+  "main_files": 5300,
+  "backup_additions": 132,
+  "relocated_from_original_paths": 2150,
+  "files_with_imported_summaries": 4573,
+  "files_with_source_header_excerpts": 29,
+  "imported_summary_entries": 4782,
+  "summary_hash_counts": {
+    "matches_snapshot": 4766,
+    "different_version": 16
+  },
+  "source_indexes": [
+    {
+      "path": "SUMMARY.md",
+      "original_path": "SUMMARY.md",
+      "blob_sha": "37dbf677800ac73558153f7cc1bd45d94a832e42",
+      "imported_entries": 27
+    },
+    {
+      "path": "docs/research/archive/2026-11-05-before-cleanup/SUMMARY.md",
+      "original_path": "SUMMARY.md",
+      "blob_sha": "40823a6d5c2c40d2e9dec7966965d3f785a49739",
+      "imported_entries": 18
+    },
+    {
+      "path": "docs/research/archive/2026-11-05-milestone2-navigation/SUMMARY.md",
+      "original_path": "SUMMARY.md",
+      "blob_sha": "4ee8f33505ff6caa706c6adbb38ddf187630871e",
+      "imported_entries": 18
+    },
+    {
+      "path": "docs/research/archive/2026-11-05-milestone2-navigation/research/2026-11-05-native-overlap/SOURCE_INDEX.md",
+      "original_path": "research/2026-11-05-native-overlap/SOURCE_INDEX.md",
+      "blob_sha": "e2bb7a61b33432e084962c47603062e8c5070d71",
+      "imported_entries": 24
+    },
+    {
+      "path": "docs/research/archive/2026-11-05-native-overlap-navigation/SUMMARY.md",
+      "original_path": "SUMMARY.md",
+      "blob_sha": "7f49615e7d2ef70c563ad05424e47a74fa0285ed",
+      "imported_entries": 21
+    },
+    {
+      "path": "docs/research/archive/2026-11-06-before-recovery/SUMMARY.md",
+      "original_path": "SUMMARY.md",
+      "blob_sha": "8be86fd5d7ac62efc9951f1592e4da088730cbda",
+      "imported_entries": 18
+    },
+    {
+      "path": "research/2026-10-28-continuation/SOURCE_INDEX.md",
+      "original_path": "research/2026-10-28-continuation/SOURCE_INDEX.md",
+      "blob_sha": "fee309cdeccc80019423f1a180a089f75b1e4f68",
+      "imported_entries": 354
+    },
+    {
+      "path": "research/2026-10-28-window/SOURCE_INDEX.md",
+      "original_path": "research/2026-10-28-window/SOURCE_INDEX.md",
+      "blob_sha": "6dc2cd3d26b6f03021a4d17cc18ca344634cdd88",
+      "imported_entries": 272
+    },
+    {
+      "path": "research/2026-10-28/SOURCE_INDEX.md",
+      "original_path": "research/2026-10-28/SOURCE_INDEX.md",
+      "blob_sha": "9d249a8eb3e01e44c4eef4449db0ee2568fa2ee8",
+      "imported_entries": 44
+    },
+    {
+      "path": "research/2026-10-29-window/SOURCE_INDEX.md",
+      "original_path": "research/2026-10-29-window/SOURCE_INDEX.md",
+      "blob_sha": "953058dc5c029c583cd3c9d29721c6ddc8285c17",
+      "imported_entries": 238
+    },
+    {
+      "path": "research/2026-10-30-second-window/SOURCE_INDEX.md",
+      "original_path": "research/2026-10-30-second-window/SOURCE_INDEX.md",
+      "blob_sha": "9753e831a18fd16127cba322c43530ad534830a7",
+      "imported_entries": 219
+    },
+    {
+      "path": "research/2026-10-30-window/SOURCE_INDEX.md",
+      "original_path": "research/2026-10-30-window/SOURCE_INDEX.md",
+      "blob_sha": "3e19d2c454a727401c382082461d767c2253ed75",
+      "imported_entries": 201
+    },
+    {
+      "path": "research/2026-11-01-window/SOURCE_INDEX.md",
+      "original_path": "research/2026-11-01-window/SOURCE_INDEX.md",
+      "blob_sha": "cab8a7879ffc032a566d927be76c52118812dd78",
+      "imported_entries": 450
+    },
+    {
+      "path": "research/2026-11-02-evening/SOURCE_INDEX.md",
+      "original_path": "research/2026-11-02-evening/SOURCE_INDEX.md",
+      "blob_sha": "4f676d495913ccfd96c8c37059b9cb49a9594777",
+      "imported_entries": 280
+    },
+    {
+      "path": "research/2026-11-02-window/SOURCE_INDEX.md",
+      "original_path": "research/2026-11-02-window/SOURCE_INDEX.md",
+      "blob_sha": "1e0b069b0644c5f710afcd909b391de921738fe1",
+      "imported_entries": 265
+    },
+    {
+      "path": "research/2026-11-03-evening/SOURCE_INDEX.md",
+      "original_path": "research/2026-11-03-evening/SOURCE_INDEX.md",
+      "blob_sha": "c24d97601ded29137f31850cdd2523b8b6dc15bb",
+      "imported_entries": 210
+    },
+    {
+      "path": "research/2026-11-03-window/SOURCE_INDEX.md",
+      "original_path": "research/2026-11-03-window/SOURCE_INDEX.md",
+      "blob_sha": "3cbcbb853e2ac12e41faceaaeec9201c6b93548a",
+      "imported_entries": 318
+    },
+    {
+      "path": "research/2026-11-04-window/SOURCE_INDEX.md",
+      "original_path": "research/2026-11-04-window/SOURCE_INDEX.md",
+      "blob_sha": "aab64540e1926a4d01706c5b2ee4e28d5dae7789",
+      "imported_entries": 106
+    },
+    {
+      "path": "research/2026-11-05-native-overlap/SOURCE_INDEX.md",
+      "original_path": "research/2026-11-05-native-overlap/SOURCE_INDEX.md",
+      "blob_sha": "f1f938f5b8d3f3c175c685f12d424f92a4818ec9",
+      "imported_entries": 116
+    },
+    {
+      "path": "research/legacy-root/checkpoints/SUMMARY_20261027a_part01.md",
+      "original_path": "SUMMARY_20261027a_part01.md",
+      "blob_sha": "ab00b1c4132064cad59cba5329b6b60cee95a0ff",
+      "imported_entries": 65
+    },
+    {
+      "path": "research/legacy-root/checkpoints/SUMMARY_20261027a_part02.md",
+      "original_path": "SUMMARY_20261027a_part02.md",
+      "blob_sha": "4519d642fb9b5ac8a9e5d0803a541ade648c6a1b",
+      "imported_entries": 65
+    },
+    {
+      "path": "research/legacy-root/checkpoints/SUMMARY_20261027a_part03.md",
+      "original_path": "SUMMARY_20261027a_part03.md",
+      "blob_sha": "f9a23d8079d9c6dba19770ff30cf8f4dd05a1760",
+      "imported_entries": 66
+    },
+    {
+      "path": "research/legacy-root/checkpoints/SUMMARY_20261027a_part04.md",
+      "original_path": "SUMMARY_20261027a_part04.md",
+      "blob_sha": "2f959e27981d4d9ca3c3f7e901e713403330e37a",
+      "imported_entries": 49
+    },
+    {
+      "path": "research/legacy-root/checkpoints/SUMMARY_archive_at_055480d.md",
+      "original_path": "SUMMARY_archive_at_055480d.md",
+      "blob_sha": "b79b285396a2880ffb0740d37e712b90fd7bade5",
+      "imported_entries": 1338
+    }
+  ],
+  "unavailable_indexes": [],
+  "shards": [
+    {
+      "path": "files-2026-10-28.jsonl",
+      "collection": "2026-10-28",
+      "file_count": 43
+    },
+    {
+      "path": "files-2026-10-28-continuation.jsonl",
+      "collection": "2026-10-28-continuation",
+      "file_count": 356
+    },
+    {
+      "path": "files-2026-10-28-window.jsonl",
+      "collection": "2026-10-28-window",
+      "file_count": 274
+    },
+    {
+      "path": "files-2026-10-29-branch-consolidation.jsonl",
+      "collection": "2026-10-29-branch-consolidation",
+      "file_count": 9
+    },
+    {
+      "path": "files-2026-10-29-window.jsonl",
+      "collection": "2026-10-29-window",
+      "file_count": 240
+    },
+    {
+      "path": "files-2026-10-29-wrapup.jsonl",
+      "collection": "2026-10-29-wrapup",
+      "file_count": 3
+    },
+    {
+      "path": "files-2026-10-30-second-window.jsonl",
+      "collection": "2026-10-30-second-window",
+      "file_count": 221
+    },
+    {
+      "path": "files-2026-10-30-window.jsonl",
+      "collection": "2026-10-30-window",
+      "file_count": 209
+    },
+    {
+      "path": "files-2026-11-01-window.jsonl",
+      "collection": "2026-11-01-window",
+      "file_count": 496
+    },
+    {
+      "path": "files-2026-11-02-evening.jsonl",
+      "collection": "2026-11-02-evening",
+      "file_count": 287
+    },
+    {
+      "path": "files-2026-11-02-strategy.jsonl",
+      "collection": "2026-11-02-strategy",
+      "file_count": 1
+    },
+    {
+      "path": "files-2026-11-02-window.jsonl",
+      "collection": "2026-11-02-window",
+      "file_count": 266
+    },
+    {
+      "path": "files-2026-11-03-evening.jsonl",
+      "collection": "2026-11-03-evening",
+      "file_count": 238
+    },
+    {
+      "path": "files-2026-11-03-window.jsonl",
+      "collection": "2026-11-03-window",
+      "file_count": 297
+    },
+    {
+      "path": "files-2026-11-04-recovery.jsonl",
+      "collection": "2026-11-04-recovery",
+      "file_count": 7
+    },
+    {
+      "path": "files-2026-11-04-window.jsonl",
+      "collection": "2026-11-04-window",
+      "file_count": 168
+    },
+    {
+      "path": "files-2026-11-05-native-overlap.jsonl",
+      "collection": "2026-11-05-native-overlap",
+      "file_count": 97
+    },
+    {
+      "path": "files-docs.jsonl",
+      "collection": "docs",
+      "file_count": 113
+    },
+    {
+      "path": "files-experiments.jsonl",
+      "collection": "experiments",
+      "file_count": 733
+    },
+    {
+      "path": "files-legacy-root.jsonl",
+      "collection": "legacy-root",
+      "file_count": 1390
+    },
+    {
+      "path": "files-research.jsonl",
+      "collection": "research",
+      "file_count": 1
+    },
+    {
+      "path": "files-root.jsonl",
+      "collection": "root",
+      "file_count": 6
+    },
+    {
+      "path": "files-tools.jsonl",
+      "collection": "tools",
+      "file_count": 3
+    }
+  ],
+  "status_warning": "Imported summaries are source-reported navigation, not adopted proof verdicts. Different-version entries remain historical; even matching hashes do not validate mathematics.",
+  "original_navigation_archives": {}
+}

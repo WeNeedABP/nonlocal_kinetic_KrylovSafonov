@@ -1,19 +1,31 @@
 # Provenance and preservation
 
-The scientific catalog is based on the complete research snapshot at
+## Latest recovery — 6 November 2026
+
+Seven original branch commits through `b84ef4c26ed4f389b0c84f55ad7003303ccbf232` are reconnected with organized main `c747b08b2d998cc936ae8bfee9d74942d7809563`. They share ancestor `8a4de38661f3fbb25ac5ae613f63a1bc90751685`; the research side has seven commits and the organization side has two. The recovery keeps both histories through a merge and retains the organized folder layout.
+
+The branch delta is **121 additions, five navigation modifications and no deletions**. The 97-file research window contains 48 notes and 43 audits, plus six target/navigation/initial records. Its 24-file milestone-two catalog is frozen at `959cde9`. Current navigation records the latest recovered mathematical scopes; the target remains unresolved.
+
+All 5,300 organized-main files and all 5,388 recovered-tip files have exact preserved versions. The [recovery report](recovery-2026-11-06/README.md), [seven-commit list](recovery-2026-11-06/commits.json), [delta manifest](recovery-2026-11-06/files.jsonl), and [exact navigation version map](recovery-2026-11-06/preservation.json) make the integration reviewable. The [recovery catalog](catalog-2026-11-06-recovered/README.md) inventories the integrated payload; both older catalogs remain available.
+
+**Recovery boundary:** the known tip was a mid-window milestone and explicitly said research was continuing. Only seven of the estimated 10–15 commits could be identified. No successor was found through accessible refs, PR history, workflow/release records or commit searches; the connector could not read repository events and personal context was disabled. These limits do not prove that later commits never existed. A later hash or surviving clone may extend recovery. Original active/deadline text is preserved as history, without declaring the window closed or renewing it.
+
+## Historical source and cleanup baselines
+
+The original scientific catalog is based on the complete research snapshot at
 `63db8e10ba659bfc621ec38b95b4eaa33ad7ee22`. A later, user-requested physical
 cleanup uses merged main `8a4de38661f3fbb25ac5ae613f63a1bc90751685`, tree
 `09727a198c0d232c3584ea1e38d64c674f5f6241`, as its 5,267-file baseline.
 Every file from that baseline retains an individual exact preserved copy;
 the [migration manifest](migration-2026-11-05/README.md) records its location.
 The complete pre-cleanup version of this document is also archived. The mathematical target remains
-unresolved; the latest recorded research window is closed. For the research
+unresolved. The 4 November window was closed; the recovered 5–6 November tip does not establish closure of its later window. For the research
 conclusions, start with [current state](CURRENT_STATE.md), then the exact
 source and audit for the result you intend to use.
 
 This document records the source baseline and preservation contract. The
 existing [publication record](PUBLICATION.json) concerns the earlier navigation
-organization; it is retained as historical evidence. Current cleanup checks
+organization; it is retained as historical evidence. Historical cleanup checks
 are documented in [the migration guide](migration-2026-11-05/README.md).
 Neither record should be interpreted as a new mathematical certification.
 
@@ -28,7 +40,7 @@ divergent research conflict to resolve:
 | First late-window backup | `cb29b2c7eb06ffe3ae3527554e235360230a8cb4` | `39e4e9bf8c5bf12d24bce343e95ce8b3472e96c0` |
 | Final late-window backup; catalog baseline | `63db8e10ba659bfc621ec38b95b4eaa33ad7ee22` | `2375bb6fc311a3b1aa804a763b3745ba4223155f` |
 
-The final backup is **two commits ahead of the original main baseline and zero
+That 4 November backup is **two commits ahead of its original main baseline and zero
 behind**. Its branch name at inspection was
 `research/2026-11-04-window-child-backup-1530`. The two commits add **76 files:
 70 Markdown notes and six JSON records**, all in
@@ -151,7 +163,7 @@ historical output was completely uploaded.”
 
 ## Coverage and interpretation limits
 
-The catalog covers every path in the frozen scientific baseline; the later migration manifest separately covers all 5,267 pre-cleanup files. Its text is a retrieval aid:
+The original catalog covers every path in its frozen scientific baseline; the later migration manifest separately covers all 5,267 pre-cleanup files. Its text is a retrieval aid:
 
 - **4,424 paths** have imported summaries from the 18 frozen source indexes.
 - **86 additional paths** have explicitly labeled source-header excerpts,

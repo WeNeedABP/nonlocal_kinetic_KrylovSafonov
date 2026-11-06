@@ -1,0 +1,83 @@
+{
+  "common_ancestor": "8a4de38661f3fbb25ac5ae613f63a1bc90751685",
+  "recovered_tip": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+  "commits": [
+    {
+      "sha": "b93ceaa68b314bea64e36961b26708a4cd81d870",
+      "parents": [
+        "8a4de38661f3fbb25ac5ae613f63a1bc90751685"
+      ],
+      "tree": "b40feea122fa9a91d93693b62d5b2d1225e54994",
+      "authored_at": "2026-11-05T21:10:15Z",
+      "committed_at": "2026-11-05T21:10:15Z",
+      "message": "Resume native overlap research with decaying-source barrier and logarithmic collision budget\n\nRecord the newly authorized fixed 10-hour window and preserve the exact target and initial navigation. Prove and independently reconstruct a merged time-phase barrier giving source C/(2+t) on the same original native rows and receivers. Add the audited, selected-path logarithmic near-collision estimate. The unrestricted target and finite-height spatial overlap remain unresolved.",
+      "url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b93ceaa68b314bea64e36961b26708a4cd81d870"
+    },
+    {
+      "sha": "959cde99729f511cc6d5b5e7b9a63c9c71a4cafa",
+      "parents": [
+        "b93ceaa68b314bea64e36961b26708a4cd81d870"
+      ],
+      "tree": "1fdf230796e8ba1522b892216e1d6906663da51d",
+      "authored_at": "2026-11-05T21:44:03Z",
+      "committed_at": "2026-11-05T21:44:03Z",
+      "message": "Pay common-time minimum geometry and audit the covariance observation interface\n\nProve and audit simultaneous minimum fibers with the full defect measure, fixed late-block relative envelopes, and coercive phase-location payment on a common receiving ball. Retain exact barrier credit in physical finite-level separation, including the kinetic rescaling debit. Construct and independently review an actual-law fine-Gaussian covariance telescope obstruction, then prove its entire family has summable loss after a fixed coarse velocity observation. Preserve the exact target and all inherited mathematical sources. Finite-height spatial interaction and the unrestricted target remain unresolved.",
+      "url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/959cde99729f511cc6d5b5e7b9a63c9c71a4cafa"
+    },
+    {
+      "sha": "6d33790bb633cf4aac1727c1a0bd931cb95a1c59",
+      "parents": [
+        "959cde99729f511cc6d5b5e7b9a63c9c71a4cafa"
+      ],
+      "tree": "14111c16e1fa0aca341435e97d3c39ce6f2cbe93",
+      "authored_at": "2026-11-05T21:54:53Z",
+      "committed_at": "2026-11-05T21:54:53Z",
+      "message": "Record the complete tree catalog for the second research milestone\n\nFreeze all 5,292 path and blob identities at 959cde9 with selectively materialized exact summaries and source-header excerpts. Preserve the older catalog and explicitly record unavailable historical summary indexes, snapshot scope, and the distinction between byte agreement and mathematical review.",
+      "url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/6d33790bb633cf4aac1727c1a0bd931cb95a1c59"
+    },
+    {
+      "sha": "73db292e6728e12144706dfd6a860388004b0dcb",
+      "parents": [
+        "6d33790bb633cf4aac1727c1a0bd931cb95a1c59"
+      ],
+      "tree": "091a01783ac0fce35dba9dacac0c4318e560cc9c",
+      "authored_at": "2026-11-05T22:53:03Z",
+      "committed_at": "2026-11-05T22:53:03Z",
+      "message": "Prove exact-time finite projection density and audit native overlap interfaces",
+      "url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/73db292e6728e12144706dfd6a860388004b0dcb"
+    },
+    {
+      "sha": "d697a3e7897b687764c903a1d6b32534b49413f1",
+      "parents": [
+        "73db292e6728e12144706dfd6a860388004b0dcb"
+      ],
+      "tree": "fc37f7496b95cb349df9b3b5ef7d560bcf2f9b95",
+      "authored_at": "2026-11-06T00:12:28Z",
+      "committed_at": "2026-11-06T00:12:28Z",
+      "message": "Prove time-integrated Brownian overlap and retain native curvature and posterior budgets",
+      "url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/d697a3e7897b687764c903a1d6b32534b49413f1"
+    },
+    {
+      "sha": "52a269c5a20c075b5b29a2b63eb8a947b72d31ec",
+      "parents": [
+        "d697a3e7897b687764c903a1d6b32534b49413f1"
+      ],
+      "tree": "0028b1bb1944e0a5f0306543d16ab1a0fd62adb3",
+      "authored_at": "2026-11-06T00:51:42Z",
+      "committed_at": "2026-11-06T00:51:42Z",
+      "message": "Retain native color time compactness and quantify center work and posterior costs",
+      "url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/52a269c5a20c075b5b29a2b63eb8a947b72d31ec"
+    },
+    {
+      "sha": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "parents": [
+        "52a269c5a20c075b5b29a2b63eb8a947b72d31ec"
+      ],
+      "tree": "19c9b61fa905185f1d31214bd4554f08006778cb",
+      "authored_at": "2026-11-06T01:33:32Z",
+      "committed_at": "2026-11-06T01:33:32Z",
+      "message": "Pay scalar outward range and actual source-cohort fidelity with exponential native ledgers",
+      "url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232"
+    }
+  ]
+}
