@@ -1,45 +1,44 @@
-# Research checkpoint — organization handoff, 5 November 2026
+# Research checkpoint — recovered branch handoff, 6 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED.
 
-## Current task and provenance
+## Recovery scope and current authorization
 
-This checkpoint organizes existing research. No new mathematical proof is claimed and no new timed research window was started. The last recorded research window, 4 November 2026, is closed. Earlier “ACTIVE” text is preserved as execution history.
+This handoff integrates preserved research; it does not start or continue a timed mathematical research window. The recovered checkpoint at `b84ef4c` was a mid-window sixth mathematical milestone. Its recorded 6 November deadline is historical; neither window closure nor the recovery of every later commit is established.
 
 REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov.
-SOURCE_MAIN_COMMIT: 3a339cb02ff17627835fc1773b24c6b6ffbb56cd.
-LATEST_PRESERVED_RESEARCH_COMMIT: 63db8e10ba659bfc621ec38b95b4eaa33ad7ee22.
+ORGANIZED_MAIN_BEFORE_RECOVERY: c747b08b2d998cc936ae8bfee9d74942d7809563.
+COMMON_ANCESTOR: 8a4de38661f3fbb25ac5ae613f63a1bc90751685.
+LATEST_RECOVERED_RESEARCH_COMMIT: b84ef4c26ed4f389b0c84f55ad7003303ccbf232.
+RECOVERED_BRANCH_COMMITS: 7; six mathematical milestones and one historical catalog commit.
 
-The latter is two commits ahead of main and adds 76 files without changing any inherited source. The organization retains all 5,229 files and archives the exact previous root navigation. Read [provenance](docs/research/PROVENANCE.md) for scope and the known pre-existing partial numerical archive.
+The delta contains 121 added files and five updated navigation files, with no branch deletions. All 97 files in the recovered research window and the 24-file historical catalog are unchanged. The [recovery report](docs/research/recovery-2026-11-06/README.md) records the exact chain, search limits and prior navigation versions.
 
 ## Read next
 
-[SUMMARY.md](SUMMARY.md) → [current state](docs/research/CURRENT_STATE.md) → [open obligations](docs/research/OPEN_PROBLEMS.md) → the exact proof and matching audit. The [results](docs/research/RESULTS.md), [approach ledger](docs/research/APPROACHES.md), [claim records](docs/research/claims.json), and [catalog](docs/research/catalog/README.md) prevent rediscovery and scope drift.
+[SUMMARY.md](SUMMARY.md) → [current state](docs/research/CURRENT_STATE.md) → [open obligations](docs/research/OPEN_PROBLEMS.md) → the exact proof and matching audit. Use [results](docs/research/RESULTS.md), [approach history](docs/research/APPROACHES.md), [claim records](docs/research/claims.json), and the [new catalog](docs/research/catalog-2026-11-06-recovered/README.md).
 
 ## Supported progress and unresolved gates
 
-- **Primary native route:** FLR supplies synchronized finite-locus structure; LPB improves its source; CFE initializes the same actual receiving fiber; FCE supplies genuine finite contacts for each color. **Source-controlled finite-height spatial overlap of their contact projections is still open.** RTD/RTP pay specified receiving transport gaps, but not a general expansion-to-gap implication.
-- **Actual-law alternative:** JSE/OEG supply exact envelope laws and a common decoder directly on OEG's new laws. Full-tail common occupation and compatible horizon/onset costs remain open. UDR and MOC retain their exact comparison and observation scopes. ODS has already identified the limitation of the current parameter estimates.
-- **Signed-core alternative:** CSL/YCD retain coefficient-curvature covariance and possible singular initial-fiber trace loss. Positive-time compactness does not pay either defect.
-- **Already recorded proper classes:** near-local order, small contrast, Hilbert-factor and other controlled-complexity kernels, specified geometric/solution classes, and additive-reference classes. Exact premises and audit versions are in the results ledger.
+- **Native route:** FLR/LPB/CFE/FCE remain the inherited contact framework. MTP/CML/NFD improve source, common-time geometry and finite-projection density; density does not establish overlap at one fixed finite height.
+- **Scalar fan:** SOF pays the common outer range event in the actual ordered scalar family. Its limiting endpoint map still needs absolute continuity, or a replacement criterion giving both target coverage and null-image control. Scalar progress does not establish the target in every dimension.
+- **Common-profile work:** NUP/NTR/NEL preserve the same positive profile and control simultaneous positive work exponentially. Time-weighted switches retain their mesh dependence; work control does not alone prove no switching or a probability lower bound.
+- **Actual-law alternative:** QOC's own-phase deficit is uniform in source age; spatial decoder fidelity still keeps an inverse-age curvature cost. QBT separately bounds ballistic observables but retains unresolved source/noise costs in its tested macroscopic regime. QPS/QPE operate at short age and retain an unpaid affine-carrier/communication interface. Do not combine these regimes without one compatible parameter ledger.
+- **Signed alternatives:** GCF/GLC retain the complete transformed drift and signed height-level contribution. The inherited CSL/YCD route still owes covariance and singular initial-fiber trace control.
+- **Restricted results:** all earlier additional premises and constant dependencies remain explicit; the recovered Brownian/coarse-observation conclusions are auxiliary proper-class results, not new unrestricted Hölder theorems.
 
-NEXT_RESEARCH_ACTION_IF_AUTHORIZED: OPEN-1, a finite-height native propagation/overlap theorem with fixed-parameter order and genuine contact projections.
-
-SUPPORTING_TEST: OPEN-2, relate general endpoint-coverage loss to payable receiving work.
-
-ALTERNATIVES: OPEN-3, a compatible full-tail actual-law bridge; OPEN-4, the complete signed core response.
-
-FINAL_GATE: OPEN-6, full target normalization and quantifier audit only after a sufficient mathematical gate is closed.
+NEXT_RESEARCH_ACTION_IF_AUTHORIZED: OPEN-1's actual scalar endpoint-map regularity test, preserving original source/receiver identities; consult its all-dimensional acceptance condition.
+SUPPORTING_TEST: OPEN-2's signed GSE/GLC upper-debit estimate, retaining the complete drift and space/time/height-level faces.
+ALTERNATIVES: OPEN-3's actual-cohort/carrier communication, or OPEN-4's complete signed core response.
+FINAL_GATE: OPEN-6 only after a target-sufficient gate is proved and all original quantifiers are checked.
 
 ## Non-repetition guardrails
 
-Do not infer overlap from separate contact existence, endpoint tubes, weak path convergence, or generic convexification. Do not condition freely on a variable infinite inner path. Do not turn a class-dependent diffusion onset into a uniform cutoff estimate. Do not cancel positive copy heat, forget actual receiving tails or post-exit values, or substitute a method counterexample for a fixed-tuple classical counterexample.
-
-The [approach ledger](docs/research/APPROACHES.md) records the concrete failure and reopening condition for each family. Written scoped audit evidence is not formal verification.
+Do not infer common overlap from dense finite projections, separate contacts, range bounds, endpoint tubes or order alone. Do not drop the inverse source-age cost, trade a time-weighted switch estimate for an unweighted count, or transfer arbitrary Borel decoders through weak convergence. Keep actual laws, full receiving tails, true exits, scalar/all-dimensional scope and parameter order explicit. A method obstruction does not refute the original target.
 
 ## Exact target
 
-The following marked block is verbatim from the original launch. The readable contract and precise negation are in [TARGET.md](docs/research/TARGET.md).
+The following block is unchanged from the original launch. See [TARGET.md](docs/research/TARGET.md) for the readable contract.
 
 <TARGET_PROBLEM_BEGIN>
 
@@ -94,8 +93,8 @@ the stated hypotheses.
 
 <TARGET_PROBLEM_END>
 
-## Physical organization handoff — 5 November 2026
+## Preservation and structure
 
-The mathematical handoff and exact target above are unchanged. The repository root now holds six entry files. Former root notes and audits live under `research/legacy-root/notes/`, checkpoints under `research/legacy-root/checkpoints/`, historical session records under `research/legacy-root/session-records/`, and computational artifacts under `experiments/legacy-root/`. Existing dated research windows retain their internal layout.
+The root retains six entry files. Legacy sources remain under `research/legacy-root/` and computations under `experiments/legacy-root/`; all dated windows keep their internal structure. The new window is `research/2026-11-05-native-overlap/`.
 
-The [cleanup manifest](docs/research/migration-2026-11-05/README.md) accounts for all 5,267 pre-cleanup files at `8a4de38661f3fbb25ac5ae613f63a1bc90751685`. Use `python tools/repository_layout.py locate <old-path>` for old names; use the original-layout export for historical link or execution context. This organizational work did not reopen the research window, change a proof, or rerun experiments.
+The frozen [physical migration](docs/research/migration-2026-11-05/README.md) preserves all 5,267 pre-cleanup files. The [recovery version map](docs/research/recovery-2026-11-06/preservation.json) additionally preserves every edited navigation/tool version from the 5,300-file organized main and all five branch navigation originals. Run `python tools/verify_recovery.py` together with the catalog and migration checks.

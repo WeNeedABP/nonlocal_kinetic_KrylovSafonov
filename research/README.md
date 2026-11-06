@@ -26,5 +26,6 @@ are in [experiments](../experiments/README.md).
 | `2026-11-03-window` | 297 | [Browse](2026-11-03-window/) |
 | `2026-11-04-recovery` | 7 | [Browse](2026-11-04-recovery/) |
 | `2026-11-04-window` | 168 | [Browse](2026-11-04-window/) |
+| `2026-11-05-native-overlap` | 97 | [Recovered through b84ef4c](2026-11-05-native-overlap/README.md) |
 
-Counts describe pre-cleanup files. Read the [chronological map](../docs/research/TIMELINE.md) for context; dates alone do not determine claim validity.
+Earlier counts describe the pre-cleanup windows; the 97-file native-overlap row is the recovered tip from 5–6 November. Its historical active-window text is frozen; [the recovery report](../docs/research/recovery-2026-11-06/README.md) records seven known commits and the unknown successor boundary. Read the [chronological map](../docs/research/TIMELINE.md) for context; dates alone do not determine claim validity.

@@ -77,7 +77,7 @@ def resolve_target(target: str, index: str, tree: dict, relative: bool = False,
     originals = (joined, target) if relative else (target, joined)
     choices = []
     for path in originals:
-        moved = layout.preserved_path(path) if layout else path
+        moved = layout.preserved_path(path, expected_sha) if layout else path
         # Frozen index bytes retain their old path context. New indexes prefer
         # their explicit current paths. A recorded hash disambiguates versions.
         choices.extend((moved, path) if original_index is not None else (path, moved))
@@ -117,7 +117,7 @@ def record_locations(record: dict, metadata: dict, layout) -> dict:
     located["original_path"] = path
     located["resolved_path"] = catalog_location(path, record["git_blob_sha"], metadata, layout)
     row = layout.by_original.get(path) if layout else None
-    located["current_path"] = row["current_path"] if row else located["resolved_path"]
+    located["current_path"] = row["current_path"] if row else path
     located["current_collection"] = collection(located["resolved_path"])
     located["source_summaries"] = [dict(entry, resolved_index_path=catalog_location(
         entry["index_path"], entry["index_blob_sha"], metadata, layout))
@@ -218,8 +218,13 @@ def build(args):
     layout = layout_tools.load_layout(REPO, required=False)
 
     def index_context(path):
-        row = layout.by_preserved.get(path) if layout else None
-        return row["original_path"] if row and layout_tools.identity(tree[path]) == layout_tools.record_identity(row) else None
+        if layout is None:
+            return None
+        row = layout.archive_by_preserved.get(path) or layout.by_preserved.get(path)
+        if row and layout_tools.identity(tree[path]) == layout_tools.record_identity(row):
+            context = layout.original_context(path, tree[path]["sha"])
+            return context if context != path else None
+        return None
 
     def root_summary(path):
         return path is not None and "/" not in path and path.startswith("SUMMARY") and path.endswith(".md")
@@ -392,6 +397,7 @@ def verify(args):
                           relocated_sources=counts["relocated_sources"],
                           replaced_navigation_preserved_in_archive=counts["replaced_navigation_preserved_in_archive"],
                           migration_overlay=layout is not None,
+                          preservation_overlay=bool(layout and layout.archives),
                           scope="Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
                           failures=failures), indent=2))
     return 1 if failures else 0

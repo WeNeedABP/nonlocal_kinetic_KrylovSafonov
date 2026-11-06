@@ -1,0 +1,83 @@
+# Open obligations and next research tasks
+
+**Exact target: unresolved.** These tasks are extracted from the final preserved research state, not an authorization to start a new time window. Read [TARGET](TARGET.md), [CURRENT_STATE](CURRENT_STATE.md), and the relevant [approach history](APPROACHES.md) first.
+
+## OPEN-1 — Native finite-height spatial overlap
+
+**Priority:** primary continuation recommended by the latest handoffs.
+
+**Already available:** synchronized native limits and finite-level separation (FLR), bounded decaying additive source (LPB), initialization on the same actual receiving fiber (CFE), and genuine finite contacts for each color in every buffered future interval (FCE). The 5 November [GMT/SPC/GBR/CML chain](../../research/2026-11-05-native-overlap/README.md) adds simultaneous minimum fibers, the full minimum-defect measure, arbitrarily late fixed blocks with bounded selected relative heights, and uniformly confined natural-scale initial phase centers with one common receiving ball. MDS strengthens physical separation but retains its rescaling debit.
+
+**Missing statement:** a source-controlled spatial propagation or viable correspondence theorem giving an intersection of the two genuine finite lower-contact projections at one common spacetime point, with finite height and the original receiver structure retained.
+
+**New propagation:** [NFD](../../research/2026-11-05-native-overlap/notes/receiving_geometry_dense_finite_spatial_projections.md), with [audit](../../research/2026-11-05-native-overlap/audits/root_audit_dense_finite_spatial_projections.md), proves each finite spatial projection dense at every positive time, with radius-r approximation at height O(r^(-(d+sigma))). It excludes open spatial walls. It does not put an open set inside any fixed finite level, synchronize lower-contact fibers, or force two dense F_sigma sets to intersect.
+
+**Concrete next test:** prove a source-paid AC or image-null-set estimate for the [SOF actual scalar ordered fan](../../research/2026-11-05-native-overlap/notes/native_overlap_scalar_source_paid_outward_fan.md), whose common outer range is now paid. Alternatively control genuine changes of the NUP current color: NTR pays ordinary flight variation and retains reselection work, but its switch count is time weighted. NTC already gives strong binary time compactness. NEL supplies exponential tails for the simultaneous positive ledger. Keep every path, height and native parameter order explicit; higher dimensions still need their own geometric argument.
+
+**Acceptance:** genuine finite contacts over the same \((t,x)\), or another rigorously proved implication yielding intersecting finite loci and the existing separation contradiction. Constants and parameter order must permit the target normalization.
+
+**Known failure test:** pointwise existence of each color's contacts, approximate endpoint tubes, or an arbitrary convexification is insufficient. If a sequence gains steering accuracy only by sending height to infinity, it has not proved the required statement.
+
+**Read:** [FLR §§FLR2–5](../../research/2026-11-04-window/challenge_native_finite_locus_reduction.md), [LPB](../../research/2026-11-04-window/core_log_power_positive_native_barrier.md), [CFE](../../research/2026-11-04-window/regularization_contact_fibre_envelope_initialization.md), [FCE](../../research/2026-11-04-window/regularization_finite_contact_existence.md), and their exact audits in [claims.json](claims.json).
+
+## OPEN-2 — Pay the geometry of coverage
+
+**Role:** a specific supporting route to OPEN-1.
+
+**Missing statement:** show that general expansion of a viable/Gibbs endpoint image, or failure of finite-height coverage, forces a quantitatively payable receiving-transport gap or another part of original receiving work.
+
+**Concrete next test:** upper-bound the explicitly signed collision, mixed-covariance and height-level debit in [GSE](../../research/2026-11-05-native-overlap/notes/receiving_geometry_legendre_seed_and_fan_debit.md). ESC and GLC legitimately remove the infinite center face at low height under the full GCF drift, but the mixed level product is indefinite. GAV excludes an absolute face bound. NEL pays actual positive selected work exponentially, but supplies no arbitrary-fan source budget or endpoint probability.
+
+**Acceptance:** a geometric implication whose entire height debit is controlled by native source/receiving budgets. It must apply to the native class, not an unrelated controlled-flow model.
+
+**Known failure test:** CFL constructs extra convexified paths with large height loss even when actual branches have zero loss. GEC produces a large receiving-image debit from an exponentially small initial preimage. FGR has arbitrarily large instantaneous Gibbs expansion, bounded source and zero receiving transport gap, while its signed integrated Jacobian is small. PWS shows that even full finite fibers and Brownian-proximal moment budgets cannot replace the native off-contact source. An initial exceptional-set estimate or degree theorem without height control does not pay the gate.
+
+**Read:** [RTD](../../research/2026-11-04-window/challenge_receiver_transport_damping.md), [RTP](../../research/2026-11-04-window/challenge_receiver_transport_path_budget.md), [CFL](../../research/2026-11-04-window/challenge_convexified_contact_flow_ledger.md), [GEC](../../research/2026-11-04-window/regularization_gibbs_endpoint_height_calibration.md), [late challenge handoff](../../research/2026-11-04-window/challenge_handoff_1541.md).
+
+## OPEN-3 — Full-tail actual-law occupation and decoder fidelity
+
+**Role:** an alternative route; no dependence on solving OPEN-1 is asserted.
+
+**Already available:** JSE exact kinetic envelope laws, OEG own-law common decoders, fixed-class finite-clock occupation, UDR's universal limiting diffusion floor, and MOC's observed compactness.
+
+**Missing statement:** positive common spatial occupation for the actual native/JSE/OEG laws at costs compatible with their decoder budget, or a quantitatively paid full-tail-to-diffusion/observation bridge.
+
+**Concrete next test:** use [QOC](../../research/2026-11-05-native-overlap/notes/krylov_actual_own_field_source_cohort_budget.md) own-phase and fixed-positive-age decoder fidelity in a genuine spatial communication identity. QPS/QPE supply a separate short-age relative-power comparison; QPD retains the unobserved affine-carrier error e_r/h or sqrt(e_r/h). QBT gives a source-sensitive ballistic observable bound, but the tested large-mark/noise costs still exceed the logarithmic envelope gap. NVR/NPI/NFI retain their exact blur losses and do not close KCR. Do not infer an affine normal from a binary spatial decoder.
+
+**Acceptance:** the same law, common physical time, common profile/decoder, actual full receiving tails, true exits, and quantitatively compatible limiting order produce a positive overlap lower bound exceeding the paid decoder error.
+
+**Known failure test:** a universal limiting floor with class-dependent onset is not uniform convergence. Weak path closeness does not transfer arbitrary Borel decoders. Conditioning on the whole variable infinite inner path is blocked by VCR. KCT defeats the coarse telescope with kinematics and ordinary concentration/Fourier estimates but deliberately fails the actual forward equation. KSE shows that cancelling one p-1 factor at the power level does not pay Shannon normalization or uniform integrability. Repeating ODS's incompatible estimates does not advance the proof.
+
+**Read:** [OEG](../../research/2026-11-04-window/regularization_upper_core_ordered_envelopes.md), [JSE](../../research/2026-11-04-window/core_joint_stable_envelope_actual_law.md), [UDR](../../research/2026-11-04-window/regularization_universal_diffusion_risk_floor.md), [ODS](../../research/2026-11-04-window/regularization_upper_core_diffusive_scale_ledger.md), [VCR](../../research/2026-11-04-window/regularization_variable_inner_clock_revelation.md), [regularization handoff](../../research/2026-11-04-window/regularization_handoff_1454.md).
+
+## OPEN-4 — The signed finite-core defect
+
+**Role:** a distinct alternative.
+
+**Missing statement:** smallness or the required sign of the exact CSL/YCD response, including the coefficient-curvature correlation and the prescribed singular initial-fiber trace.
+
+**Concrete next test:** isolate the selector covariance term in YCD's joint Young measure and identify a native structural identity controlling it. Separately derive the initial trace passage with its exact cutoff/buffer order.
+
+**Acceptance:** the complete derivative-free functional is controlled, not only its interior distribution. If covariance and trace are handled by different lemmas, record both dependencies explicitly.
+
+**Known failure test:** replacing a correlated moment by a product of separate weak limits, or declaring the initial term zero from positive-time density compactness, leaves the decisive gap.
+
+**Read:** [CSL](../../research/2026-11-04-window/challenge_smooth_selector_signed_limit.md), [CSL audit](../../research/2026-11-04-window/root_audit_smooth_selector_signed_limit.md), [YCD section YCD5, equation (YCD7), and sections YCD6–7](../../research/2026-11-04-window/challenge_alpha_young_measure_core_defect.md), [YCD audit](../../research/2026-11-04-window/root_audit_alpha_young_measure_core_defect.md).
+
+## OPEN-5 — Reconcile the broad invariant-weight scope
+
+**Role:** a bounded source-audit task, separate from closing the unrestricted theorem.
+
+The later scope reconciliation explicitly withholds promotion of the broad common-invariant-weight theorem until it is reconciled with the infinite-sector example. Compare the exact hypotheses and conclusions; identify whether there is a legitimate additional premise, a harmless coexistence, or an affected theorem statement.
+
+**Acceptance:** a written source-by-source scope reconciliation with exact versions and any downstream status corrections. Do not silently list all invariant-weight kernels as solved.
+
+**Read:** [scope reconciliation, “Current guardrails”](../../research/2026-11-03-evening/root_recovered_scope_reconciliation.md), [infinite-sector example](../../research/2026-11-02-window/current_invariant_infinite_sector_example.md), [its audit](../../research/2026-11-02-window/direct_audit_invariant_infinite_sector_example.md), and the cited invariant-weight theorem in that source chain.
+
+## OPEN-6 — Whole-target assembly and audit
+
+**Dependency:** complete a genuinely target-sufficient gate first. This is an audit requirement, not a missing lemma that can replace OPEN-1, OPEN-3, or OPEN-4.
+
+Assemble the full argument from the original assumptions. Check Euclidean interior Hölder norm, every fixed dimension/order/contrast, constants depending only on the allowed tuple, classical hypotheses, full tails and true exits, and all approximation orders. For a refutation, hold one tuple fixed and defeat every positive exponent and finite constant with admissible bounded classical examples.
+
+Use the full-candidate procedure in [mathematical_research_goal.md](../../mathematical_research_goal.md). Restricted theorems, exponent ceilings, generic singular processes, and failed proof mechanisms cannot substitute for this final quantifier check.

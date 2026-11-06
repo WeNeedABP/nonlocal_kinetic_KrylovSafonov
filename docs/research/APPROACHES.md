@@ -4,6 +4,8 @@ This ledger groups repeated attempts by their decisive mathematical dependency. 
 
 For the latest priorities, use [CURRENT_STATE](CURRENT_STATE.md) and [OPEN_PROBLEMS](OPEN_PROBLEMS.md). For completed proper-class theorems, use [RESULTS](RESULTS.md). “Revisit when” is an organizing recommendation based on the recorded obstruction, not a newly proved impossibility statement.
 
+Updated on 6 November 2026 through recovered commit `b84ef4c26ed4f389b0c84f55ad7003303ccbf232`. A15–A17 record the recovered continuation's narrower remaining interfaces. Earlier entries retain their original scopes and should be read with these later developments.
+
 ## A01 — Near-local compactness and continuation in the order
 
 **What survived:** the exact target in a contrast-dependent near-local band, the original-density viscosity approximation bridge, good-parameter openness, and quantified continuation.
@@ -30,7 +32,7 @@ For the latest priorities, use [CURRENT_STATE](CURRENT_STATE.md) and [OPEN_PROBL
 
 **Where the extension stops:** sharing a generator does not give a common law selection or uniqueness. Separately dominated child populations can converge back to different parents without producing common nonzero spatial occupation. Receivers at isolated births are not automatically ordinary-time occupation.
 
-**Revisit when:** the same required laws acquire common occupation with a paid budget, or a justified rough transport identity excludes the tag. The latest envelope constructions in A14 pay particular interfaces and must be distinguished from a generic law-transfer claim.
+**Revisit when:** the same required laws acquire common occupation with a paid budget, or a justified rough transport identity excludes the tag. The later envelope and source-cohort constructions in A14 and A16 pay particular interfaces and must be distinguished from a generic law-transfer claim.
 
 **Evidence:** [spatial-label reduction](../../research/legacy-root/notes/2026-10-27a/limiting_spatial_label_partition_20261027a.md), [original-law tag upgrade](../../research/2026-10-29-window/binary_original_law_spatial_tag_upgrade.md), [historical frontier §§2–3](../../research/2026-10-28/FRONTIER.md).
 
@@ -126,15 +128,15 @@ For the latest priorities, use [CURRENT_STATE](CURRENT_STATE.md) and [OPEN_PROBL
 
 ## A13 — Native contacts and finite-core response
 
-**What survived:** the 3 November tagwise finite-core overlap and classical/source/receiver/post-exit bridge; then 4 November exact envelope laws, synchronized native loci, improved source barriers, actual fiber initialization, and finite contact existence.
+**What survived:** the 3 November tagwise finite-core overlap and classical/source/receiver/post-exit bridge; the 4 November exact envelope laws, synchronized native loci, improved source barriers, actual fiber initialization, and finite contact existence; then the recovered MTP/GMT/CML source and minimum geometry, NFD exact-time density, and the selected-law advances in A15.
 
-**Current gap:** source-controlled finite-height overlap of the lower-contact projections. The late FLR/LPB/CFE/FCE state advances the older positive-core and earliest-face checkpoints. The exact signed CSL/YCD response remains a separate alternative.
+**Current gap:** source-controlled finite-height overlap of the lower-contact projections. NFD's dense finite projections have a height cost that diverges with spatial resolution. SOF pays the scalar fan's outer range but leaves absolute continuity of its limiting parameter maps open. NTR/NEL pay flight and positive work without proving initial-color retention. The exact signed CSL/YCD response remains a separate alternative.
 
 **Revisit through:** [OPEN-1](OPEN_PROBLEMS.md#open-1--native-finite-height-spatial-overlap) and [OPEN-4](OPEN_PROBLEMS.md#open-4--the-signed-finite-core-defect), with their current sources. Do not restart from an earlier handoff without checking which interface was subsequently paid.
 
-**Evidence:** [historical finite-core gate](../../research/2026-11-03-evening/defect_tagwise_finite_core_stopping_overlap.md), [latest preservation overview](../../research/2026-11-04-window/regularization_backup_overview.md), [late challenge handoff](../../research/2026-11-04-window/challenge_handoff_1541.md).
+**Evidence:** [historical finite-core gate](../../research/2026-11-03-evening/defect_tagwise_finite_core_stopping_overlap.md), [4 November preservation overview](../../research/2026-11-04-window/regularization_backup_overview.md), [late challenge handoff](../../research/2026-11-04-window/challenge_handoff_1541.md), and the [recovered result/audit map](RESULTS.md#recovered-56-november-auxiliary-and-conditional-results).
 
-## A14 — Latest actual-law, observation, and endpoint-geometry tests
+## A14 — 4 November actual-law, observation, and endpoint-geometry tests
 
 | Tempting inference | Recorded result | Ingredient needed for another attempt |
 |---|---|---|
@@ -147,10 +149,47 @@ For the latest priorities, use [CURRENT_STATE](CURRENT_STATE.md) and [OPEN_PROBL
 
 **Evidence:** [UDR](../../research/2026-11-04-window/regularization_universal_diffusion_risk_floor.md), [ODS](../../research/2026-11-04-window/regularization_upper_core_diffusive_scale_ledger.md), [VCR](../../research/2026-11-04-window/regularization_variable_inner_clock_revelation.md), [CFL](../../research/2026-11-04-window/challenge_convexified_contact_flow_ledger.md), [GEC](../../research/2026-11-04-window/regularization_gibbs_endpoint_height_calibration.md), [FHB](../../research/2026-11-04-window/regularization_full_latent_entropy_deficit.md).
 
+## A15 — Native selected-law work, scalar ordering, and endpoint geometry
+
+**What survived:** MTP improves the limiting source to $C/(2+t)$; GMT/CML retain full minimum defects and common good-time receiver seeds. NFD proves exact-time density of finite projections, with resolution-dependent height. BTA proves common endpoint mass for deterministic time/center proximal profiles with a time-integrated receiver seed, in every dimension. The actual NUP construction retains one native profile, current-color receiver energy and Bregman work; NCS controls fresh-center conditional uncertainty, and NTC gives strong binary time compactness. NTR pays ordinary-flight scalar variation, while NEL supplies simultaneous exponential upper tails for the entire positive ledger.
+
+**Exact remaining scalar gate:** SOF constructs actual ordered individual-color fans with position feedback and a source-paid common outward range event. Absolute continuity of the retained limiting maps from initial center parameter to endpoint would yield common time-retaining spatial occupation and the finite-locus contradiction. That absolute continuity has not been proved. Monotonicity plus bracketing endpoints alone permits jumps or singular continuous growth; finite-field smoothness and an integrated center Hessian do not automatically control the limiting endpoint image.
+
+**Exact remaining common-profile gate:** NTR's unweighted switch estimate is $C\alpha/h+o(\alpha)/h$. The permitted procedure chooses each mesh after its classical field and gives no lower mesh bound $h\gg\alpha$. NTC permits genuine color changes, and NEL's flight-reselection work can be arbitrarily small at a nearly tied switch. None of these results establishes initial-label retention. Exponential upper tails can restrict an event already known to have positive probability; they do not supply that lower probability.
+
+**Revisit when:** an actual-source estimate proves the required endpoint-map absolute continuity, or a source-paid reselection trace closes the switch gate. For dimensions above one, provide a separate geometric argument. Any transfer of BTA must first handle the profile's dependence on the evolving position; conditioning on a Gaussian residual cannot freeze that feedback for free.
+
+**Evidence:** [SOF and exact remaining criterion](../../research/2026-11-05-native-overlap/notes/native_overlap_scalar_source_paid_outward_fan.md), [SOF audit](../../research/2026-11-05-native-overlap/audits/root_audit_scalar_source_paid_outward_fan.md); [NTR](../../research/2026-11-05-native-overlap/notes/native_overlap_transport_and_reselection_ledger.md), [audit](../../research/2026-11-05-native-overlap/audits/root_audit_transport_and_reselection_ledger.md); [NEL](../../research/2026-11-05-native-overlap/notes/receiving_geometry_native_exponential_positive_ledger.md), [audit](../../research/2026-11-05-native-overlap/audits/root_audit_native_exponential_positive_ledger.md); [BTA](../../research/2026-11-05-native-overlap/notes/root_brownian_overlap_time_integrated_receiver_seed.md), [audit](../../research/2026-11-05-native-overlap/audits/native_overlap_audit_time_integrated_receiver_brownian_overlap.md). The broader source/audit chain is in [RESULTS](RESULTS.md#recovered-56-november-auxiliary-and-conditional-results).
+
+## A16 — Actual jump-law covariance, Palm cohorts, and own-field fidelity
+
+**What survived:** the recovered work separates three different interfaces. KCR gives a sufficient physical-time fractional smoothing sum for the fixed-coarse covariance telescope; UCD pays it for each literal constant core with an explicit polynomial radius cost. QPS/QPE give actual final-block Palm comparison and relative powers on a shrinking core/age diagonal. QPD validly transfers the spatial decoder to each law's own source cohort. Independently, QOC controls its own phase deficit at bounded source ages and yields spatial-decoder fidelity at each fixed positive age. QBT transfers that nonnegative own observable to buffered ballistic tests.
+
+**Observation and exponent obstructions:** KJN defeats the specified fine-Gaussian telescope even for actual full-tail laws with one smooth density, but adding the fixed coarse observation controls that family. KCT defeats the coarse telescope under kinetic/Fourier geometry alone, but its curve fails the actual forward equation. NPI's projected $2d$ cost becomes a fine-phase $3d$ cost under the justified transfer in NFI; this upper estimate is insufficient for KCR. KSE shows that letting $p\downarrow1$ in the available power bounds does not produce normalized Shannon control or uniform integrability. These tests have distinct hypotheses and do not combine into an actual-law no-go theorem.
+
+**First missing carrier step:** QPD's direct RSE substitution lacks the unobserved affine-velocity carrier relation for the varying prelimit laws. Its quantitative escape variant needs $e_r=o(h)$, with $h=r^B$ and $B>\sigma+1$. A fixed velocity observation cannot be reversed to pay that physical-velocity event. Nor does a binary spatial decoder identify a velocity hyperplane. The valid decoder error tends to zero only logarithmically in that construction, so dividing it by the shrinking age is a separate unpaid step.
+
+**Source-sensitive improvement and remaining cost:** QOC removes the generic inverse-age loss from the integrated own phase deficit by paying the actual postjump birth deficit before age weighting. Its curvature still costs $(1+h^{-1})D_n$. This supplies fixed-positive-age spatial fidelity without establishing a carrier or communicating the two tagged laws. QBT's macroscopic sufficient coefficients $h^{-\sigma}+b h^{2/\sigma}$ have a positive-power minimum in $b$, incompatible with the available logarithmic gap. That optimization is not a lower bound for the true error and does not rule out another matching argument.
+
+**Revisit when:** the same actual laws supply an unobserved carrier/escape estimate in the required order, or a spatial source identity uses QOC's own-color observable without replacing it by a velocity slab or dividing an uncontrolled error by age. A new telescope estimate must retain physical time, its observation kernel, the source current, the core limit, and the exact normalization.
+
+**Evidence:** [KCR](../../research/2026-11-05-native-overlap/notes/krylov_jump_coarse_fractional_smoothing_criterion.md), [KSE](../../research/2026-11-05-native-overlap/notes/krylov_jump_small_power_entropy_factor_ledger.md), [NFI](../../research/2026-11-05-native-overlap/notes/krylov_actual_projected_gain_entropy_interface.md); [QPD](../../research/2026-11-05-native-overlap/notes/krylov_actual_core_palm_native_decoder_gate.md), [audit](../../research/2026-11-05-native-overlap/audits/root_audit_native_decoder_carrier_gate.md); [QOC](../../research/2026-11-05-native-overlap/notes/krylov_actual_own_field_source_cohort_budget.md), [audit](../../research/2026-11-05-native-overlap/audits/root_audit_own_field_source_cohort_budget.md); [QBT](../../research/2026-11-05-native-overlap/notes/krylov_actual_ballistic_own_field_transfer.md), [audit](../../research/2026-11-05-native-overlap/audits/root_audit_ballistic_own_field_transfer.md). Exact identities and the remaining paired audits are in [claims.json](claims.json) and [RESULTS](RESULTS.md#recovered-56-november-auxiliary-and-conditional-results).
+
+## A17 — Signed Gibbs and Legendre height propagation
+
+**What survived:** GSP/GCF give exact finite-index pressure and cofactor identities with the full actual transformed center drift. GSE supplies native receiver seed geometry and a necessary signed debit for two ballistic fans reaching common endpoints. ESC confines finite-entropy sublevels; GLC consequently removes the center-at-infinity face for a legitimate low-height cutoff.
+
+**Where the extension stops:** the original collision mean and mixed covariance/transport flux remain unpaid. GLC retains a real height-level term involving two different gradients, so positive covariance supplies no favorable sign. FGR already allows arbitrarily large instantaneous Gibbs expansion with zero receiving transport gap. GAV strengthens the warning: at fixed $d=1$, $0<\sigma<1/2$, bounded smooth original-source fields with nondegenerate seeds have unbounded absolute spacetime center-face variation, while the complete signed total remains bounded.
+
+**Revisit when:** the combined collision, mixed flux and height-level terms admit a source-controlled signed estimate with the true time/space faces and native limit order retained. A prescribed contact path still needs justification for evaluating an essential source bound. A zeroth center-mass identity or an absolute-value estimate cannot silently replace the missing signed height payment. The calibrations do not supply complementary sharp native fields or refute the target.
+
+**Evidence:** [GCF](../../research/2026-11-05-native-overlap/notes/receiving_geometry_gibbs_center_cofactor_balance.md), [audit](../../research/2026-11-05-native-overlap/audits/kjn_audit_gibbs_center_cofactor_balance.md); [GSE](../../research/2026-11-05-native-overlap/notes/receiving_geometry_legendre_seed_and_fan_debit.md), [audit](../../research/2026-11-05-native-overlap/audits/root_audit_legendre_seed_and_fan_debit.md); [GAV](../../research/2026-11-05-native-overlap/notes/receiving_geometry_spacetime_center_face_variation.md), [audit](../../research/2026-11-05-native-overlap/audits/root_audit_spacetime_center_face_variation.md); [GLC](../../research/2026-11-05-native-overlap/notes/receiving_geometry_legendre_height_cutoff_balance.md), [audit](../../research/2026-11-05-native-overlap/audits/root_audit_legendre_height_cutoff_balance.md).
+
 ## Corrections that must remain visible
 
 - **Already repaired:** TVA/TRC provide the original-density two-sided approximation interface. Older manuscript frontier language is historical. [Approximation](../../research/legacy-root/notes/2026-10-27a/two_sided_classical_viscosity_approximation_20261027a.md), [receiving compacts](../../research/legacy-root/notes/2026-10-27a/two_sided_approximation_receiving_compacts_20261027a.md)
 - **Retracted premise:** the sharp ancient profile is continuous, not automatically classical. PCR supplies a separate classical approximation for the required correctors. [PCR repair](../../research/2026-10-30-second-window/root_classical_cylinder_corrector_repair.md)
 - **Pending scope audit:** broad common-invariant-weight claims need the recorded reconciliation with the infinite-sector example. [Scope reconciliation](../../research/2026-11-03-evening/root_recovered_scope_reconciliation.md)
 - **Late quantitative corrections:** retain CFE's constant term and RTP's fixed receiving radius. [Current state](CURRENT_STATE.md#two-quantitative-corrections)
+- **Recovered distinctions:** SOF's endpoint absolute continuity, NTR's mesh rate, QPD's unobserved carrier error, QOC's inverse-age curvature cost, and GLC's signed height-level term remain open or retained exactly as stated in A15–A17. Written auxiliary progress does not close the target.
 - **Version discipline:** a matching source hash does not turn a historical “audit requested” summary into the latest audit verdict. Read the matching receipt and explicit revision relation.

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
-  "source_snapshot": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
+  "source_snapshot": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
   "target_status": "OPEN_TARGET",
-  "updated_on": "2026-11-05",
-  "interpretation": "29 curated source/audit records. Claim status, audit evidence, scope and provenance are separate. This organization does not certify the proofs or infer audit coverage solely from file existence.",
-  "source_hash_meaning": "Current source and audit blob identities. audit_evidence states whether an audit covers exactly these proof bytes, an earlier status-only version, or constituent/historical scope.",
+  "updated_on": "2026-11-06",
+  "interpretation": "54 curated source/audit records: all 29 earlier records are retained, with 25 added from the recovered native-overlap continuation. Claim status, audit evidence, scope and provenance remain separate. This recovery integration does not certify proofs or infer audit coverage solely from file existence.",
+  "source_hash_meaning": "Source and audit blob identities at each record's source_commit. Earlier records retain their original audit/version qualifications. Each new recovered record explicitly matches its source blob to the named written audit; that match is version evidence, not mathematical verification.",
   "claims": [
     {
       "id": "2026-11-04/FLR",
@@ -694,8 +694,692 @@
       "original_audit_paths": [
         "research/2026-11-03-evening/counter_audit_simplex_one_sided_divergence.md"
       ]
+    },
+    {
+      "id": "2026-11-05/MTP",
+      "abbreviation": "MTP",
+      "source": "research/2026-11-05-native-overlap/notes/native_overlap_merged_time_phase_barrier.md",
+      "source_blob": "b44b21627a56a54f3dcba9c6a8ce1b21124ad63b",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_merged_time_phase_barrier.md"
+      ],
+      "audit_blobs": [
+        "94ea913f5a6aa9c976bdedf4d62247590dcb7277"
+      ],
+      "repository_claim_status": "audited_auxiliary",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "Merged time/phase log-power barrier retains the original increment-even row and receiving values, positivity and complementary finite-level separation. On every horizon fixed before the native limit its source tends to C/(2+t), with logarithmic cumulative cost. No arbitrary growing-horizon diagonal, removal of ODS deleted-tail potential, or spatial overlap is proved.",
+      "sections": "Sections 1–6; explicit barrier/source calculation, fixed-horizon native passage and remaining limits",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "native_source_geometry",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/native_overlap_merged_time_phase_barrier.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_merged_time_phase_barrier.md"
+      ],
+      "audit_named_source_blobs": [
+        "b44b21627a56a54f3dcba9c6a8ce1b21124ad63b"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/CML",
+      "abbreviation": "CML",
+      "source": "research/2026-11-05-native-overlap/notes/receiving_geometry_coercive_minimum_location.md",
+      "source_blob": "d02ecf1d6b88db9cd3fc1df2d4379a92aeaac25d",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_coercive_minimum_location.md"
+      ],
+      "audit_blobs": [
+        "119a8d36cb9e84759e025fa76934375a36ad7cf6"
+      ],
+      "repository_claim_status": "audited_auxiliary",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "The favorable coercive transport term and the same full minimum-defect budget confine both minima at common good times on natural kinetic scales. A common absolute receiving ball and initialization follow with constants uniform in the late time scale. Singular minimum losses and the actual selected-path pressure/curvature ledger remain. The two spatial fibers need not agree; no endpoint coverage or common occupation follows.",
+      "sections": "CML5–10 and CML19; common-good-time scaling and receiving initialization",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "native_source_geometry",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/receiving_geometry_coercive_minimum_location.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_coercive_minimum_location.md"
+      ],
+      "audit_named_source_blobs": [
+        "d02ecf1d6b88db9cd3fc1df2d4379a92aeaac25d"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/NFD",
+      "abbreviation": "NFD",
+      "source": "research/2026-11-05-native-overlap/notes/receiving_geometry_dense_finite_spatial_projections.md",
+      "source_blob": "0eb0d76b5954db04a7ea870a552d4f4ef92e8762",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_dense_finite_spatial_projections.md"
+      ],
+      "audit_blobs": [
+        "496f84080f2d9b68a6df48369ae71a81b65dca09"
+      ],
+      "repository_claim_status": "audited_auxiliary",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "For the same joint native epigraph limits, each finite spatial projection is dense at every positive time. On a fixed buffered compact/time strip, resolution r costs height M_H+C r^(-(d+sigma)), with all steering choices before the native index. This is not finite-level interior, exact-time lower-contact density, occupation density, or two-color overlap; the height diverges as r tends to zero.",
+      "sections": "NFD1–2 and the uniform height-versus-resolution construction; finite-point/lower-contact distinction",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "native_source_geometry",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/receiving_geometry_dense_finite_spatial_projections.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_dense_finite_spatial_projections.md"
+      ],
+      "audit_named_source_blobs": [
+        "0eb0d76b5954db04a7ea870a552d4f4ef92e8762"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/BTA",
+      "abbreviation": "BTA",
+      "source": "research/2026-11-05-native-overlap/notes/root_brownian_overlap_time_integrated_receiver_seed.md",
+      "source_blob": "92da52c52ae7b3ea5532c520866ffebca2b8a1c7",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/native_overlap_audit_time_integrated_receiver_brownian_overlap.md"
+      ],
+      "audit_blobs": [
+        "87d709685c042d3993bb60976cf7f9cf6368da30"
+      ],
+      "repository_claim_status": "audited_proper_class",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "In every dimension, deterministic jointly Borel time-dependent nonnegative proximal velocity profiles with one common finite time-integrated receiver L1 bound give Brownian-center endpoint laws a uniform positive common absolutely continuous component. Constants retain dimension, horizon, proximal coefficient, initial bounds, target radius and receiver seed. Additional singular mass is allowed. The profile cannot depend on evolving physical position; no new Hölder regime or native overlap theorem is obtained.",
+      "sections": "BTA1–3, BTA7–17; time-integrated receiver seed and common endpoint component",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "restricted_auxiliary_law",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/root_brownian_overlap_time_integrated_receiver_seed.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/native_overlap_audit_time_integrated_receiver_brownian_overlap.md"
+      ],
+      "audit_named_source_blobs": [
+        "92da52c52ae7b3ea5532c520866ffebca2b8a1c7"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/KJN",
+      "abbreviation": "KJN",
+      "source": "research/2026-11-05-native-overlap/notes/krylov_jump_actual_forward_null_telescope_obstruction.md",
+      "source_blob": "0bc93e4f9a16932038df04ae60c83b05b8ee289b",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/kjn_independent_audit.md"
+      ],
+      "audit_blobs": [
+        "ea53636ea4e49d89c3772739d035d1e7b4b12017"
+      ],
+      "repository_claim_status": "audited_method_obstruction",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "For fixed 0<sigma<2, 1<p<2 and the specified fine Gaussian observation in one velocity dimension, actual full-tail stable-comparable jump laws with one common smooth random-initial-data density have unbounded covariance-label telescope loss with bounded edges. The additional fixed coarse velocity observation is absent. No point-initial-data claim, all-observation obstruction, general Krylov counterexample, or classical target refutation follows.",
+      "sections": "KJN1–KJN7; actual forward-null construction, observation and parameter order",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "method_obstruction",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/krylov_jump_actual_forward_null_telescope_obstruction.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/kjn_independent_audit.md"
+      ],
+      "audit_named_source_blobs": [
+        "0bc93e4f9a16932038df04ae60c83b05b8ee289b"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/KCR",
+      "abbreviation": "KCR",
+      "source": "research/2026-11-05-native-overlap/notes/krylov_jump_coarse_fractional_smoothing_criterion.md",
+      "source_blob": "6e00719a9c40c373e326cdeb74fe7d4c7ca93376",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_coarse_fractional_smoothing_criterion.md"
+      ],
+      "audit_blobs": [
+        "23b3da55a0bda674c117471bd594853288262895"
+      ],
+      "repository_claim_status": "conditional_reduction",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "A physical-time sum of fine-smoothed Lp powers weighted by T^((1-1/p)/sigma) suffices for the specified fixed-coarse covariance telescope, retaining bounded actual labels and their logarithmic-radius variation. The criterion holds in the stated autonomous-velocity class with independent bounded-density initial position, including an inherited singular example. Its phase-geometry sum is unproved for general native laws; time-erased occupation has the wrong Jensen direction. Source-current, decoder, full-tail and changing-shear interfaces remain separate.",
+      "sections": "KCR1–KCR6; single-band Fourier gain, dyadic sum and proper-class application",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "conditional_observation_criterion",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/krylov_jump_coarse_fractional_smoothing_criterion.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_coarse_fractional_smoothing_criterion.md"
+      ],
+      "audit_named_source_blobs": [
+        "6e00719a9c40c373e326cdeb74fe7d4c7ca93376"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/UCD",
+      "abbreviation": "UCD",
+      "source": "research/2026-11-05-native-overlap/notes/krylov_jump_upper_core_density_cost.md",
+      "source_blob": "3c32b8cfb5197d9709bdf2d68bedab600fa6c427",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_phase_gain_and_upper_core_density.md"
+      ],
+      "audit_blobs": [
+        "56dd4c1f18cbef3a3d4a4adae5589b7a66d5d1ad"
+      ],
+      "repository_claim_status": "audited_auxiliary",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "Literal OEG laws with a constant additive inner core and an independent finite potential outer clock admit positive-time phase Lp bounds and pay KCR at each fixed core radius r. For Q=d(1+2/sigma) and Q(p-1)<1, the physical-time cost is C_p r^(-d(sigma+2)(p-1)). The proof conditions on the last potential proposal, not the last accepted jump. It does not cover arbitrary variable inner feedback or pay the uniform r-to-zero limit.",
+      "sections": "UC2 and UC7; short-age inner kernel and last-potential-proposal mixture",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "constant_core_density_bound",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/krylov_jump_upper_core_density_cost.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_phase_gain_and_upper_core_density.md"
+      ],
+      "audit_named_source_blobs": [
+        "3c32b8cfb5197d9709bdf2d68bedab600fa6c427"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/KCT",
+      "abbreviation": "KCT",
+      "source": "research/2026-11-05-native-overlap/notes/krylov_jump_coarse_kinetic_curve_obstruction.md",
+      "source_blob": "609b00003fa0609f5ff0fb63f698321be06d6810",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_coarse_curve_telescope.md"
+      ],
+      "audit_blobs": [
+        "38028e3b238f923018b9b25f30e51e7fd6a51443"
+      ],
+      "repository_claim_status": "audited_method_obstruction",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "A kinetic curve with genuine even stable-comparable covariance labels has bounded coarse-observed power/potential/Shannon edges but covariance telescope loss growing linearly with the number of annuli, including at p=1. It satisfies the recorded projection and Fourier tests. Its compact velocity support violates the positive full-tail forward equation, so it is not an actual stable forward law or native population and supplies no target counterexample.",
+      "sections": "KCT11 and the fine-noise asymptotic; explicit 0<h<=H range and failure of the forward law",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "observation_level_obstruction",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/krylov_jump_coarse_kinetic_curve_obstruction.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_coarse_curve_telescope.md"
+      ],
+      "audit_named_source_blobs": [
+        "609b00003fa0609f5ff0fb63f698321be06d6810"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/KSE",
+      "abbreviation": "KSE",
+      "source": "research/2026-11-05-native-overlap/notes/krylov_jump_small_power_entropy_factor_ledger.md",
+      "source_blob": "833166041517a299f3d810c43cb90c184d5ee06b",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_small_power_entropy_factor.md"
+      ],
+      "audit_blobs": [
+        "a52febd9e2ba1e52bc416054e8684ea9ff17ead3"
+      ],
+      "repository_claim_status": "audited_method_obstruction",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "The KCR/UCD small-power ledger has one physical p-1 factor; normalized entropy division removes that same factor. Bounded or mass-convergent varying-power integrals can coexist with concentration and divergent entropy. A uniform mass-plus-O(p-1) estimate would suffice, but is not supplied. Gaussian-label and concentrating-density calibrations are functional examples, not native OEG laws; no impossibility of a different direct Shannon argument is claimed.",
+      "sections": "Small-power factor count, KCR geometric sum, KSE5 and mass-plus-O(p-1) criterion",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "normalization_and_integrability_obstruction",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/krylov_jump_small_power_entropy_factor_ledger.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_small_power_entropy_factor.md"
+      ],
+      "audit_named_source_blobs": [
+        "833166041517a299f3d810c43cb90c184d5ee06b"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/NPI",
+      "abbreviation": "NPI",
+      "source": "research/2026-11-05-native-overlap/notes/krylov_actual_matched_scale_projected_integrability.md",
+      "source_blob": "8f253e6845910542919432df4178cb391db77fa5",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_matched_scale_projected_integrability.md"
+      ],
+      "audit_blobs": [
+        "9a73fa31434bda80a1c7fa2a6373c5cb175b02a3"
+      ],
+      "repository_claim_status": "audited_auxiliary",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "For the actual Gaussian-velocity-weighted stopped kinetic current at fixed spatial blur, posterior determinant tails and compensated integrability yield the physical-time projected Lp cost rho^(-2d(p-1)) for 1<p<1+gamma/[d(gamma+2)], with the stated source/exit divergence terms. The positive-entropy ceiling has coefficient 2d on log(1/rho). This is a projected, blurred bound, not a fine phase-density estimate or unblurred conditional nondegeneracy; the logarithm is not removed.",
+      "sections": "NPI7, NPI10, NPI12–13 and positive-entropy estimate",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "actual_observed_integrability",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/krylov_actual_matched_scale_projected_integrability.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_matched_scale_projected_integrability.md"
+      ],
+      "audit_named_source_blobs": [
+        "8f253e6845910542919432df4178cb391db77fa5"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/NFI",
+      "abbreviation": "NFI",
+      "source": "research/2026-11-05-native-overlap/notes/krylov_actual_projected_gain_entropy_interface.md",
+      "source_blob": "929e24ea5cae006c57b09ac67152d2c556bfd95d",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_posterior_refinement_and_entropy_interface.md"
+      ],
+      "audit_blobs": [
+        "6a37514b838c1e9ab37c71c3c3953f90f29223b7"
+      ],
+      "repository_claim_status": "audited_interface_limit",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "The justified transfer of NPI to the full fine Gaussian phase observation adds rho^(-d(p-1)), giving total exponent 3d and the corresponding positive-entropy coefficient. This upper estimate is insufficient for KCR for every fixed p>1; it does not prove actual divergence. A projected entropy ceiling cannot replace FHB adverse information or its exact heat identity. Observation kernels, physical-time buffers and stopped/weighted scopes remain distinct.",
+      "sections": "NFI3 and the KCR/FHB interface checks",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "observation_interface_ledger",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/krylov_actual_projected_gain_entropy_interface.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_posterior_refinement_and_entropy_interface.md"
+      ],
+      "audit_named_source_blobs": [
+        "929e24ea5cae006c57b09ac67152d2c556bfd95d"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/GCF",
+      "abbreviation": "GCF",
+      "source": "research/2026-11-05-native-overlap/notes/receiving_geometry_gibbs_center_cofactor_balance.md",
+      "source_blob": "0d16a2ed6474a7bb97a476bedd7ea19bf88a5cf1",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/kjn_audit_gibbs_center_cofactor_balance.md"
+      ],
+      "audit_blobs": [
+        "8d215c13f7f2cc3bb1ac1de283e7b61a12b6cd72"
+      ],
+      "repository_claim_status": "audited_exact_identity",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "In the stated smooth finite-index compact-velocity Gibbs setting, cofactor/Piola identities convert the signed conditional mean into a positive center-weighted mean plus its exact center face and recover the full conservative transformed center drift. The additional positive-convex-prior hypothesis gives a center-mass identity only. Original collision signs, inverse covariance, time/space/center faces and rough-limit passage remain unpaid; an essential source bound cannot be assigned to a prescribed contact curve.",
+      "sections": "GCF1–12, especially GCF4–9 and the mean-coordinate mixed derivative",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "signed_gibbs_geometry",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/receiving_geometry_gibbs_center_cofactor_balance.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/kjn_audit_gibbs_center_cofactor_balance.md"
+      ],
+      "audit_named_source_blobs": [
+        "0d16a2ed6474a7bb97a476bedd7ea19bf88a5cf1"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/GAV",
+      "abbreviation": "GAV",
+      "source": "research/2026-11-05-native-overlap/notes/receiving_geometry_spacetime_center_face_variation.md",
+      "source_blob": "ec964eaddd1b9f31482ee2831e8e99b9fe61468d",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_spacetime_center_face_variation.md"
+      ],
+      "audit_blobs": [
+        "6768825763ee578ec678951a7b93a1b39fdf302c"
+      ],
+      "repository_claim_status": "audited_method_obstruction",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "At fixed d=1 and 0<sigma<1/2, bounded smooth free-transport fields with a fixed full constant even stable row, uniformly bounded original forcing and nondegenerate Gibbs seeds have absolute spacetime center-face variation at least c N^(1/2-sigma). The complete signed total remains bounded. This rules out the stated absolute-variation payment; it is not a complementary native failure family or an obstruction to a correctly signed estimate.",
+      "sections": "GAV1–3, GAV9 and GAV15; exact signed continuity balance",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "signed_flux_calibration",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/receiving_geometry_spacetime_center_face_variation.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_spacetime_center_face_variation.md"
+      ],
+      "audit_named_source_blobs": [
+        "ec964eaddd1b9f31482ee2831e8e99b9fe61468d"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/GLC",
+      "abbreviation": "GLC",
+      "source": "research/2026-11-05-native-overlap/notes/receiving_geometry_legendre_height_cutoff_balance.md",
+      "source_blob": "90a59a0213d814fed1ccface49a9ebee22a56a9e",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_legendre_height_cutoff_balance.md"
+      ],
+      "audit_blobs": [
+        "15df114834e8b2dba54225525ff35be8c76fca74"
+      ],
+      "repository_claim_status": "audited_exact_identity",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "At smooth finite index, ESC localization on a fixed low-height Legendre sublevel removes the center-at-infinity face under the complete GCF drift. Physical time/space faces and the actual signed height-level term remain. The mixed-gradient product has no sign from covariance positivity; the fixed 0<sigma<1 calibration gives either sign and unbounded instantaneous size at bounded source/height. No integrated signed-debit bound, rough measure product, propagation or target counterexample is proved.",
+      "sections": "GLC1–5 and Sections 1–4",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "signed_gibbs_geometry",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/receiving_geometry_legendre_height_cutoff_balance.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_legendre_height_cutoff_balance.md"
+      ],
+      "audit_named_source_blobs": [
+        "90a59a0213d814fed1ccface49a9ebee22a56a9e"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/NUP",
+      "abbreviation": "NUP",
+      "source": "research/2026-11-05-native-overlap/notes/native_overlap_union_profile_energy_ledger.md",
+      "source_blob": "41c531a50b51b66026e944c381dbc97957c41284",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_union_profile_energy_ledger.md"
+      ],
+      "audit_blobs": [
+        "9a7ecb8f389895ca7628a176b19af053d4b9cd0f"
+      ],
+      "repository_claim_status": "audited_auxiliary",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "One globally positive common native proximal profile has limiting finite locus equal to the union of the two original color loci. Its own actual split-step construction retains positive receiving curvature, full-source square-increment color energy and Gaussian Bregman work, with finite-radius essential-source passage and true exit convention. Current-color receiving classification is paid in ordinary time. Initial-color retention and a singular switching-trace estimate remain open; no original-law budget is transferred to another law.",
+      "sections": "NUP1–5, NUP11–18 and Sections 5–6",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "native_selected_law_ledger",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/native_overlap_union_profile_energy_ledger.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_union_profile_energy_ledger.md"
+      ],
+      "audit_named_source_blobs": [
+        "41c531a50b51b66026e944c381dbc97957c41284"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/NCS",
+      "abbreviation": "NCS",
+      "source": "research/2026-11-05-native-overlap/notes/root_native_center_step_color_variance.md",
+      "source_blob": "629e33c3deda9867b887a5570fcf9b482db9cedf",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/native_overlap_audit_center_step_color_variance.md"
+      ],
+      "audit_blobs": [
+        "fd01bdbe3362b45ce4c5097087d24c27b84f1de1"
+      ],
+      "repository_claim_status": "audited_auxiliary",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "At fixed finite height and source/center localization, the actual fresh Gaussian center increment and the local native BV label bound yield vanishing time-integrated conditional current-color variance, with the stated mesh^(1/10) logarithmic bound. This needs no old conditional center density. The time weights are essential; no unweighted switch count, moving-fiber variation bound or initial-label retention follows.",
+      "sections": "NCS1–8; conditional Gaussian/BV estimate and stopped sum",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "native_selected_color_geometry",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/root_native_center_step_color_variance.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/native_overlap_audit_center_step_color_variance.md"
+      ],
+      "audit_named_source_blobs": [
+        "629e33c3deda9867b887a5570fcf9b482db9cedf"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/NTC",
+      "abbreviation": "NTC",
+      "source": "research/2026-11-05-native-overlap/notes/native_overlap_temporal_color_compactness.md",
+      "source_blob": "82cfdb8c54295d043442d33ce23976a01fca9564",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_temporal_color_compactness.md"
+      ],
+      "audit_blobs": [
+        "5d8b7ce975f23d23427baad7e26ebb3a27a946b2"
+      ],
+      "repository_claim_status": "audited_auxiliary",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "For the actual stopped common-profile scheme, the inherited sharp temporal decoder modulus, its own O(alpha) receiving error and path action give a logarithmic lag modulus and strong L1 time tightness of the current color. Retained limits remain binary rather than mixed by rapid time oscillation. Genuine changes, singular switching and initial-label retention remain possible; constants and native/mesh/stopping order are retained.",
+      "sections": "NTC1–5, NTC10 and strong-L1/native application sections",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "native_selected_color_compactness",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/native_overlap_temporal_color_compactness.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_temporal_color_compactness.md"
+      ],
+      "audit_named_source_blobs": [
+        "82cfdb8c54295d043442d33ce23976a01fca9564"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/NTR",
+      "abbreviation": "NTR",
+      "source": "research/2026-11-05-native-overlap/notes/native_overlap_transport_and_reselection_ledger.md",
+      "source_blob": "af51c920e170693817f8f039c5a21ca936f14544",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_transport_and_reselection_ledger.md"
+      ],
+      "audit_blobs": [
+        "93c5db87cd4b83042537609f0316392df9ef8f68"
+      ],
+      "repository_claim_status": "audited_auxiliary_and_conditional_criterion",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "On the actual NUP scheme with admitted finite receiving radii and meshes chosen after each classical field, full absolute W curvature and total straight-flight W variation are O(alpha). Predictable flight-reselection gain is retained. The time-weighted switch bound yields only C alpha/h+o(alpha)/h unweighted. Initial-color retention would follow from an additional admissible h with alpha/h tending to zero, but the permitted refinement order supplies no such rate; positive work may be tiny at a tied switch.",
+      "sections": "NTR1–12 and Sections 1–6",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "native_selected_reselection_gate",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/native_overlap_transport_and_reselection_ledger.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_transport_and_reselection_ledger.md"
+      ],
+      "audit_named_source_blobs": [
+        "af51c920e170693817f8f039c5a21ca936f14544"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/NEL",
+      "abbreviation": "NEL",
+      "source": "research/2026-11-05-native-overlap/notes/receiving_geometry_native_exponential_positive_ledger.md",
+      "source_blob": "2990772868628cd36ecafeaba00b213c478fd78c",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_native_exponential_positive_ledger.md"
+      ],
+      "audit_blobs": [
+        "e69d22b5ad0b50568a759c4684a5c121e6ffc9e5"
+      ],
+      "repository_claim_status": "audited_auxiliary",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "On the exact NSE/NUP selected schemes, a fixed deterministic upper reference and the full fresh Gaussian increment give simultaneous exponential tails for normalized height, receiving curvature, NUP color energy, Gaussian Bregman work and NTR flight-reselection gain, without an extra height stop. Retained weak work marks and random velocity/spatial bounds preserve the stated native order. Constants depend on fixed b, horizon, structural/initial bounds and maximum range. The result supplies no endpoint-event lower probability, unweighted switch count, overlap, signed Gibbs payment or rough Hessian-times-occupation identity.",
+      "sections": "NEL1–18, including NEL17a–c and the retained-limit construction",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "native_selected_exponential_ledger",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/receiving_geometry_native_exponential_positive_ledger.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_native_exponential_positive_ledger.md"
+      ],
+      "audit_named_source_blobs": [
+        "2990772868628cd36ecafeaba00b213c478fd78c"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/SOF",
+      "abbreviation": "SOF",
+      "source": "research/2026-11-05-native-overlap/notes/native_overlap_scalar_source_paid_outward_fan.md",
+      "source_blob": "8722c1037b5281e83375a0a2b2e89c891a4c2300",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_scalar_source_paid_outward_fan.md"
+      ],
+      "audit_blobs": [
+        "3d40030dd07710b70cbc908dddfe8cc5355fed77"
+      ],
+      "repository_claim_status": "conditional_reduction",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "For d=1, actual ordered individual-color initial-center families retain position feedback and their own source/receiver budgets. A finite-radius common minimum seed costs epsilon^(-1)R^sigma; because sigma<2 it pays a common outward range event of probability at least 3/4 with fixed finite parameters before the native index. Absolute continuity of the retained limiting endpoint parameter maps would yield common time-retaining spatial occupation and the native contradiction. That AC premise is unproved; order and outer range alone permit jumps/singular parts. No higher-dimensional ordering or scalar target resolution is claimed.",
+      "sections": "SOF1–13, especially Sections 3–5 and the repaired finite-radius/parameter identification",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "scalar_native_overlap_criterion",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/native_overlap_scalar_source_paid_outward_fan.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_scalar_source_paid_outward_fan.md"
+      ],
+      "audit_named_source_blobs": [
+        "8722c1037b5281e83375a0a2b2e89c891a4c2300"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/QPS",
+      "abbreviation": "QPS",
+      "source": "research/2026-11-05-native-overlap/notes/krylov_actual_core_palm_final_block_comparison.md",
+      "source_blob": "cce1a32869d96a2932e4f4aefadfd079130d4699",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_constant_core_palm_comparison_and_power.md"
+      ],
+      "audit_blobs": [
+        "fea3063017039fb2f0b650303f4706560264723c"
+      ],
+      "repository_claim_status": "audited_auxiliary",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "Literal constant-core OEG-type laws retain actual even bounded source jumps and causal weights. A final block without independent background potential proposals permits an additive-core comparison after a fixed bounded-shift-ratio velocity observation, with error C[delta(1+r^(-sigma))+h delta^(-1-1/sigma)+exp(-delta/h)]. Physical time and position stay exact. The old reference is conservative; stops on cohorts preserve the upper bound but stopped old references need exit payment. The diagonal requires delta=r^A, h=r^B, A>sigma and B>A(1+1/sigma); no fixed-positive-age uniform core limit or comparison of two tagged laws is supplied.",
+      "sections": "QPS1–19, especially QPS15–17 and Section 5",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "actual_constant_core_palm_comparison",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/krylov_actual_core_palm_final_block_comparison.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_constant_core_palm_comparison_and_power.md"
+      ],
+      "audit_named_source_blobs": [
+        "cce1a32869d96a2932e4f4aefadfd079130d4699"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/QPE",
+      "abbreviation": "QPE",
+      "source": "research/2026-11-05-native-overlap/notes/krylov_actual_core_palm_relative_power.md",
+      "source_blob": "5e3e8f3ed6232f26a3d231b4d4f3708badeaa260",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_constant_core_palm_comparison_and_power.md"
+      ],
+      "audit_blobs": [
+        "fea3063017039fb2f0b650303f4706560264723c"
+      ],
+      "repository_claim_status": "audited_auxiliary",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "The true Poisson source-count second moment and QPS residual comparison give uniform physical-time relative Lp bounds against each varying conservative observed old law on h=r^B. For B>sigma+1 and e=sigma(B-sigma-1)/(2sigma+1), require 1<p<1+e/(B+e); any p<1+sigma/(3sigma+1) is possible only after choosing sufficiently large finite B. Projection preserves the bound, and old weights m>=P are allowed. It is not an absolute density bound, a stopped-reference comparison, common tagged occupation, or fixed-positive-age uniform core passage.",
+      "sections": "QPE1–12, especially QPE8–12 and Section 5",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "actual_relative_power_bound",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/krylov_actual_core_palm_relative_power.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_constant_core_palm_comparison_and_power.md"
+      ],
+      "audit_named_source_blobs": [
+        "5e3e8f3ed6232f26a3d231b4d4f3708badeaa260"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/QPD",
+      "abbreviation": "QPD",
+      "source": "research/2026-11-05-native-overlap/notes/krylov_actual_core_palm_native_decoder_gate.md",
+      "source_blob": "4a6b337eb1df522ac9150b041a67d0f05e910099",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_native_decoder_carrier_gate.md"
+      ],
+      "audit_blobs": [
+        "3ed9569308e15b8c15ef9a8c1556b3cf8f0063a9"
+      ],
+      "repository_claim_status": "audited_transfer_and_open_gate",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "QPE validly transfers each static tagged OEG law's spatial decoder to its own actual recent cohort on r=b^(-a), h=r^B with a>1/(2-sigma), B>sigma+1 and permitted p. The error is C(log b)^(-(p-1)/(2p)), with conservative-reference exits paid. The first direct RSE gap is an unobserved prelimit affine-velocity carrier identity: the TSE variant requires e_r=o(h), with C sqrt(e_r/h)+Ch escape cost at fixed transverse scale. A spatial decoder or noisy velocity law cannot provide that graph relation. A first-order trace dividing the displayed logarithmic error by h remains unpaid.",
+      "sections": "QPD1–7; static-tag/exit convention and Sections 2–5",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "actual_native_decoder_interface",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/krylov_actual_core_palm_native_decoder_gate.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_native_decoder_carrier_gate.md"
+      ],
+      "audit_named_source_blobs": [
+        "4a6b337eb1df522ac9150b041a67d0f05e910099"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/QOC",
+      "abbreviation": "QOC",
+      "source": "research/2026-11-05-native-overlap/notes/krylov_actual_own_field_source_cohort_budget.md",
+      "source_blob": "617affca3c5a2a761eb3aa143c6b5f3201bb4f9b",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_own_field_source_cohort_budget.md"
+      ],
+      "audit_blobs": [
+        "4951a4c7e9423cbf60f0be7e0b95c03b3af72a57"
+      ],
+      "repository_claim_status": "audited_auxiliary",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "On each literal OEG tagged law, its actual even source channel and nonnegative corrected own deficit pay the integrated postjump birth deficit before age weighting. The own phase-color error is O(D_n) uniformly over bounded probability-age kernels, while cohort curvature for exponential/uniform ages retains C(1+1/h)D_n. True exits, original receivers and source-weighted moments are retained. The common spatial decoder tends to zero for each fixed positive h in the stated native/core order, independently of QPE; this does not improve the much shorter h=r^B bound. Current own color is not an affine velocity slab and supplies no carrier/overlap theorem.",
+      "sections": "QOC1–23, especially QOC14, QOC16–23 and Section 6",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "actual_own_field_source_fidelity",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/krylov_actual_own_field_source_cohort_budget.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_own_field_source_cohort_budget.md"
+      ],
+      "audit_named_source_blobs": [
+        "617affca3c5a2a761eb3aa143c6b5f3201bb4f9b"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
+    },
+    {
+      "id": "2026-11-05/QBT",
+      "abbreviation": "QBT",
+      "source": "research/2026-11-05-native-overlap/notes/krylov_actual_ballistic_own_field_transfer.md",
+      "source_blob": "1101a0e34f1aec3e404473161c344fb617a7ed24",
+      "audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_ballistic_own_field_transfer.md"
+      ],
+      "audit_blobs": [
+        "254fe32b01d4ce3c824a257f54124244e3a6efbb"
+      ],
+      "repository_claim_status": "audited_auxiliary_and_scale_limit",
+      "audit_evidence": "The preserved written NO_GAP_FOUND reconstruction explicitly names this exact source blob. Its stated limits are retained below; the review is LLM mathematical scrutiny, not formal verification.",
+      "scope_and_open_obligations": "A buffered nonnegative semiconcavity square-root inequality transfers literal OEG own-field purity to ballistic tests of actual source births, with source-averaged error C[D_n+alpha b h^(2/sigma)]. It compares this observable, not arbitrary laws in TV. Large marks R~1/h incur normalized birth cost h^(-sigma); minimizing h^(-sigma)+b h^(2/sigma) gives a positive-power b cost, incompatible with the available logarithmic sharp gap. The velocity-aligned variant keeps its good-event restriction and has no paid matching interface. These are limits of the displayed sufficient bounds, not lower bounds on true error or a no-go theorem for other strategies.",
+      "sections": "QBT1–20, especially QBT10–14 and the macroscopic scale ledger QBT17–20",
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "claim_kind": "actual_ballistic_observable_transfer",
+      "organization_review": "Recovery integration checked the recorded statement, source/audit blob identity and scope; not an independent re-proof or target certification.",
+      "original_source": "research/2026-11-05-native-overlap/notes/krylov_actual_ballistic_own_field_transfer.md",
+      "original_audit_paths": [
+        "research/2026-11-05-native-overlap/audits/root_audit_ballistic_own_field_transfer.md"
+      ],
+      "audit_named_source_blobs": [
+        "1101a0e34f1aec3e404473161c344fb617a7ed24"
+      ],
+      "audit_version_relation": "exact recovered source blob explicitly named in the written audit"
     }
   ],
   "path_context": "source and audit_paths are current physical locations; original_source and original_audit_paths retain paths at source_commit. Hashes, claim scope and audit evidence are unchanged.",
-  "migration_manifest": "docs/research/migration-2026-11-05/files.jsonl"
+  "migration_manifest": "docs/research/migration-2026-11-05/files.jsonl",
+  "earlier_source_snapshot": "63db8e10ba659bfc621ec38b95b4eaa33ad7ee22",
+  "recovery_scope": {
+    "recovered_head": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+    "branch_unique_commits": 7,
+    "recovered_window": "research/2026-11-05-native-overlap",
+    "new_records": 25,
+    "retained_records": 29,
+    "completeness": "This is the recovered history through the identified head, not a claim that every commit recalled from the deleted branch has been located."
+  }
 }

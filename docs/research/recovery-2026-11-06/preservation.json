@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "purpose": "Exact previous versions of maintained navigation and tools; supplements, never rewrites, the frozen physical migration.",
+  "archives": [
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "AGENTS.md",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/AGENTS.md",
+      "git_blob_sha": "dfd14d6433beb6109b531c21ba6f05e6adb5a1f5",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5024
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/README.md",
+      "git_blob_sha": "ce8241b4b93c138cc54f521ce01bbe93d866958f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6344
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/SUMMARY.md",
+      "git_blob_sha": "8be86fd5d7ac62efc9951f1592e4da088730cbda",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10715
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/checkpoint.md",
+      "git_blob_sha": "9896d9a7b4f4c65a653e7db9927d8fade189a2b7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6206
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/docs/research/APPROACHES.md",
+      "git_blob_sha": "755bb3bb48af66b09e0fff87ec6a4db5dc746c26",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 17604
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/docs/research/CURRENT_STATE.md",
+      "git_blob_sha": "eac69dcfb98f1ff7f842df6c7910277c8834b49b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9206
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/docs/research/OPEN_PROBLEMS.md",
+      "git_blob_sha": "2b67291c877c52ff8914254789df8a2f0705243c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8938
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "docs/research/ORGANIZATION.md",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/docs/research/ORGANIZATION.md",
+      "git_blob_sha": "29e0f520a420d97fe168ef81d1365035edfeeda6",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7469
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "docs/research/PROVENANCE.md",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/docs/research/PROVENANCE.md",
+      "git_blob_sha": "53d976119862aff13812b563e7b837dff9fb8901",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10427
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "docs/research/README.md",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/docs/research/README.md",
+      "git_blob_sha": "bf04dbc7d8f717ec9f4e5c63d793d3914e83c733",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3499
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "docs/research/RESULTS.md",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/docs/research/RESULTS.md",
+      "git_blob_sha": "0796cd1a0fecddab7c4c8be00c759c2175195bf1",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 15838
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "docs/research/TIMELINE.md",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/docs/research/TIMELINE.md",
+      "git_blob_sha": "79a1f0b4bd02e0dfd6d5e7cb19df4ab6d524bf49",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6251
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "docs/research/claims.json",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/docs/research/claims.json",
+      "git_blob_sha": "e9f8d442be525a22ca75be0f7db01928255291fc",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 41707
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "research/README.md",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/research/README.md",
+      "git_blob_sha": "cc1ce14a85efe949b313d2a1a670c66dbf6a9738",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 1770
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/tools/repository_layout.py",
+      "git_blob_sha": "ffc830c35a853e2f08718f586d7f1dfc64ccf8ec",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 19319
+    },
+    {
+      "source_commit": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+      "original_path": "tools/research_index.py",
+      "preserved_path": "docs/research/archive/2026-11-06-before-recovery/tools/research_index.py",
+      "git_blob_sha": "92199e608567ef8148307b292ddee0db0c00991a",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 23116
+    },
+    {
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-05-native-overlap-navigation/README.md",
+      "git_blob_sha": "ddf6b8e88a6178a0efbbdef2f5c2e0b0c59343fb",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7031
+    },
+    {
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-05-native-overlap-navigation/SUMMARY.md",
+      "git_blob_sha": "7f49615e7d2ef70c563ad05424e47a74fa0285ed",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 12891
+    },
+    {
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-05-native-overlap-navigation/checkpoint.md",
+      "git_blob_sha": "15d2d231bf3f30b2f22383f28ad0e34b9a8f08e2",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 15543
+    },
+    {
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-05-native-overlap-navigation/docs/research/CURRENT_STATE.md",
+      "git_blob_sha": "76a71736bc2f6957eb1e2fecbfaca262874bbb6d",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 27668
+    },
+    {
+      "source_commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-05-native-overlap-navigation/docs/research/OPEN_PROBLEMS.md",
+      "git_blob_sha": "f4f7d6f6610cf1116d4998a001608e5bb198a99a",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11317
+    },
+    {
+      "source_commit": "959cde99729f511cc6d5b5e7b9a63c9c71a4cafa",
+      "original_path": "research/2026-11-05-native-overlap/README.md",
+      "preserved_path": "docs/research/archive/2026-11-05-milestone2-navigation/research/2026-11-05-native-overlap/README.md",
+      "git_blob_sha": "d4464a4ddc325c533c4935f57c80f361dab0405e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5163
+    },
+    {
+      "source_commit": "959cde99729f511cc6d5b5e7b9a63c9c71a4cafa",
+      "original_path": "research/2026-11-05-native-overlap/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-05-milestone2-navigation/research/2026-11-05-native-overlap/SOURCE_INDEX.md",
+      "git_blob_sha": "e2bb7a61b33432e084962c47603062e8c5070d71",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11913
+    },
+    {
+      "source_commit": "959cde99729f511cc6d5b5e7b9a63c9c71a4cafa",
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-05-milestone2-navigation/docs/research/CURRENT_STATE.md",
+      "git_blob_sha": "8fd506e780994f42c447c5d4828ff6e51311704e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 13143
+    },
+    {
+      "source_commit": "959cde99729f511cc6d5b5e7b9a63c9c71a4cafa",
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-05-milestone2-navigation/docs/research/OPEN_PROBLEMS.md",
+      "git_blob_sha": "be85bc56fbe35803bbd29f35b49b6ddc9e1c6fe6",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9391
+    },
+    {
+      "source_commit": "959cde99729f511cc6d5b5e7b9a63c9c71a4cafa",
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-05-milestone2-navigation/README.md",
+      "git_blob_sha": "a38fbb0648ccc9bff10797fc843591a4d34d36fb",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5340
+    },
+    {
+      "source_commit": "959cde99729f511cc6d5b5e7b9a63c9c71a4cafa",
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-05-milestone2-navigation/SUMMARY.md",
+      "git_blob_sha": "4ee8f33505ff6caa706c6adbb38ddf187630871e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10872
+    },
+    {
+      "source_commit": "959cde99729f511cc6d5b5e7b9a63c9c71a4cafa",
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-05-milestone2-navigation/checkpoint.md",
+      "git_blob_sha": "7fd52fcec364db0586b1a36f70f786268bb2f046",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8536
+    }
+  ]
+}

@@ -9,7 +9,7 @@
 
 ## Mathematical contract
 
-The unrestricted target is unresolved in the latest recorded research. Preserve all hypotheses and quantifiers. In particular, increment evenness is not source–receiver symmetry; constants must depend only on the permitted fixed parameter tuple; and a refutation must defeat every positive exponent for one fixed tuple.
+The unrestricted target is unresolved in the latest recovered research through `b84ef4c26ed4f389b0c84f55ad7003303ccbf232`. Preserve all hypotheses and quantifiers. In particular, increment evenness is not source–receiver symmetry; constants must depend only on the permitted fixed parameter tuple; and a refutation must defeat every positive exponent for one fixed tuple.
 
 Keep the Euclidean norm, full receiving tails, actual classical-solution hypotheses, true exit values, law/profile identity, and limiting order explicit. Retain extra premises on every proper-class theorem. `sigma=2s` is common notation; acronyms are reused across windows, so identify claims by window and path.
 
@@ -19,7 +19,7 @@ Keep the Euclidean norm, full receiving tails, actual classical-solution hypothe
 - Record claim status separately from audit evidence and provenance. A source header saying “audit requested” can have a later matching audit. An audit of old bytes does not automatically cover new bytes.
 - “CHECKED” / “NO_GAP_FOUND” describe the written review performed; neither means formal verification.
 - A failed proof invalidates that argument, not automatically its conclusion. A process-level or density counterexample need not meet the classical target. A contrast-dependent exponent ceiling does not refute all positive exponents at a fixed tuple.
-- The catalog preserves historical summaries and hashes. `matches_snapshot` means byte-version agreement, not mathematical validity. Read the actual source and audit before reuse.
+- The catalogs preserve historical summaries and hashes. The recovery catalog is `docs/research/catalog-2026-11-06-recovered`; the default catalog and milestone-two catalog are older frozen baselines. `matches_snapshot` means byte-version agreement, not mathematical validity. Read the actual source and audit before reuse.
 - When correcting a claim, record the earliest invalid step, affected dependencies, valid surviving scope, and what would justify reopening it.
 
 ## Preservation and updates
@@ -32,17 +32,25 @@ New research belongs in `research/YYYY-MM-DD-topic/`, using the structure in `do
 
 Use a review branch for organizational changes. Preserve full base trees and existing history, inspect concurrent changes, and use non-force updates. No merge, force push, branch deletion, external message, or binary archive recovery is implied by this file.
 
+## Recovery boundary
+
+The 6 November recovery reconnects seven known commits and preserves 97 native-overlap files plus a 24-file historical catalog. The user recalled about 10–15 deleted commits. The recovered tip is explicitly mid-window; do not claim that later work was found or that the window closed. Its active-window text is historical. See `docs/research/recovery-2026-11-06/README.md`.
+
+Maintained navigation reflects SOF endpoint-map regularity, NUP/NTR/NEL work/reselection scopes and QOC fixed-age spatial fidelity and QBT ballistic observable costs. Preserve the exact age, dimension and law/profile restrictions. The recovery version map preserves every edited main file and the five branch navigation originals; tools resolve archives by exact hash. Never rewrite a frozen catalog merely to make a newer claim appear in it.
+
 ## Retrieval and verification
 
 ~~~bash
-python tools/research_index.py search "native finite"
+python tools/research_index.py search "source cohort" --catalog docs/research/catalog-2026-11-06-recovered
+python tools/research_index.py verify --catalog docs/research/catalog-2026-11-06-recovered
 python tools/research_index.py search "entropy" --collection 2026-11-03-window --limit 15
 python tools/research_index.py search "Hölder" --include-historical --json
 python tools/research_index.py verify
 python tools/repository_layout.py verify
+python tools/verify_recovery.py
 python tools/repository_layout.py locate small_contrast_holder.md
 ~~~
 
-The full cleanup manifest covers all 5,267 files from merged main `8a4de38661f3fbb25ac5ae613f63a1bc90751685`. Its verifier reconstructs the original Git tree identity and checks every preserved object. The older frozen catalog covers research through backup commit `63db8e10ba659bfc621ec38b95b4eaa33ad7ee22`. New files after that snapshot must be recorded in current navigation and a new catalog snapshot. Do not quietly describe this inventory as current after later research has been added.
+The full cleanup manifest covers all 5,267 files from merged main `8a4de38661f3fbb25ac5ae613f63a1bc90751685`. Its verifier reconstructs the original Git tree identity and checks every preserved object. The older frozen catalog covers research through backup commit `63db8e10ba659bfc621ec38b95b4eaa33ad7ee22`. The recovered additions are recorded in current navigation and `docs/research/catalog-2026-11-06-recovered`. Future additions require another dated snapshot. Do not quietly describe this inventory as current after later research has been added.
 
-This task organized sources; it did not resume mathematical research, rerun the numerical archive, or independently re-prove every note.
+This recovery reconciled existing written work; it did not resume mathematical research, rerun the numerical archive, or independently re-prove every note.
