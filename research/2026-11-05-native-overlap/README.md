@@ -29,6 +29,11 @@ orientation; no claim is made that this duration has already elapsed.
 | Coarse fractional criterion and upper-core cost (KCR/UCD) | Audited sufficient criterion, including an actual singular-phase proper class. Literal OEG laws satisfy it at fixed core radius with polynomial cost r^(-d(sigma+2)(p-1)); the uniform core limit is unpaid. | [KCR](notes/krylov_jump_coarse_fractional_smoothing_criterion.md), [audit](audits/root_audit_coarse_fractional_smoothing_criterion.md); [UCD](notes/krylov_jump_upper_core_density_cost.md), [audit](audits/root_audit_phase_gain_and_upper_core_density.md). |
 | Kinetic curve and small-power tests (KPG/KCT/KSE) | Audited interface tests. Kinematics, ordinary projection concentration and Fourier decay do not pay the coarse telescope without actual forward dynamics. Varying p towards one does not give entropy or uniform integrability from the recorded bounds. | [KPG](notes/krylov_jump_phase_gain_calibration.md), [audit](audits/root_audit_phase_gain_and_upper_core_density.md); [KCT](notes/krylov_jump_coarse_kinetic_curve_obstruction.md), [audit](audits/root_audit_coarse_curve_telescope.md); [KSE](notes/krylov_jump_small_power_entropy_factor_ledger.md), [audit](audits/root_audit_small_power_entropy_factor.md). |
 
+| Time-dependent Brownian convex overlap (TMO/BCO/BTA) | Audited proper-class common-component theorems, all dimensions. Deterministic time-dependent proximal receiver profiles need only a time-integrated L1 seed; a positive Monge–Ampere remainder controls large-seed times. Evolving-position feedback remains open. | [TMO](notes/root_time_dependent_monotone_overlap.md), [audit](audits/native_overlap_audit_time_dependent_monotone_overlap.md); [BCO](notes/root_multidimensional_brownian_monotone_overlap.md), [audit](audits/kjn_audit_multidimensional_brownian_monotone_overlap.md); [BTA](notes/root_brownian_overlap_time_integrated_receiver_seed.md), [audit](audits/native_overlap_audit_time_integrated_receiver_brownian_overlap.md). |
+| Native Gaussian Bregman work (NBG) | Audited actual selected-scheme curvature budget. Retaining the convex center remainder gives uniform positive work on the same diagonal and weak work-measure limits. No rough occupation-times-Hessian identification. | [Proof](notes/root_native_gaussian_bregman_budget.md); [audit](audits/receiving_pressure_audit_gaussian_bregman_budget.md). |
+| Legendre receiver seed and fan debit (GSE) | Audited native seed geometry and necessary signed debit. Two actual-source ballistic fans arrive at common endpoints; complementarity forces positive collision-and-mixed-covariance debit. Its upper payment is open. | [Proof](notes/receiving_geometry_legendre_seed_and_fan_debit.md); [audit](audits/root_audit_legendre_seed_and_fan_debit.md). |
+| Actual noisy-observation posterior (NVP) | Audited conditional/submeasure posterior slab concentration, pair energies and covariance tails at natural kinetic scales, including full fixed-coarse KCR observation. The scale vanishes with spatial blur; exact-position conditioning remains open. | [Proof](notes/krylov_actual_natural_observation_posterior.md); [audit](audits/root_audit_actual_natural_observation_posterior.md). |
+
 ## Current bottleneck
 
 Prove a source-controlled **finite-height spatial overlap** of the two native
@@ -39,13 +44,14 @@ the source cost; it does not fill the spatial gap.
 NFD now excludes open spatial walls. The next concrete action is to use the
 full native source at off-contact receivers across a near-collision region,
 or to pay the finite-center face and drift in GCF. Repeated isolated crossings
-and dense finite projections alone do not force interaction. The actual-law
-alternative asks for positive-time conditional velocity nondegeneracy or a
-direct coarse covariance payment using the forward jump equation.
+and dense finite projections alone do not force interaction. NBG now adds an actual adaptive-curvature budget, while GSE identifies the
+precise positive signed debit that needs an upper bound. The actual-law
+alternative tests the matched-scale NVP covariance tail in PWI and KCR,
+retaining its deterioration as spatial blur vanishes.
 
-Published milestones are `b93ceaa` and `959cde9`; the complete milestone-two
-tree catalog was published as `6d33790`. The next audited mathematical
-milestone is being published on `research/2026-11-05-native-overlap`.
+Published milestones are `b93ceaa`, `959cde9` and `73db292`; the complete
+milestone-two tree catalog was published as `6d33790`. The fourth audited
+mathematical milestone is being published on `research/2026-11-05-native-overlap`.
 This is continuing research, not an end-of-window handoff.
 
 ## Preserved limits and provenance

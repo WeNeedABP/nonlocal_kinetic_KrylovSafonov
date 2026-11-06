@@ -337,3 +337,105 @@ SOURCE_HASH: 6d530444482eacf598b0fe22195f4840d23d2feb
 SUMMARY: KABP velocity Legendre source, contact-only joint ABP obstruction, and finite-scale dual slope spread for sigma>=1 re-read. None supplies a full native overlap theorem.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited source and its original audit control scope. Current use is limited to the stated interface.
 READ_NEXT: Exact formula used in the current version-specific audit; do not infer a target theorem.
+
+FILE: research/2026-11-05-native-overlap/notes/root_time_dependent_monotone_overlap.md
+SOURCE_HASH: 81dc97abe0ed01f21a1f1b5b7e54acbaff241b48
+SUMMARY: TMO CHECKED scalar time-dependent monotone Brownian common-component theorem; flat pieces allowed, deterministic time dependence and uniform receiver seed retained. No evolving-position feedback.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and version-specific audits govern. Native spatial feedback, signed debit payment and uniform observation removal remain unresolved.
+READ_NEXT: Named proof/audit and its explicit next mathematical gate.
+
+FILE: research/2026-11-05-native-overlap/audits/native_overlap_audit_time_dependent_monotone_overlap.md
+SOURCE_HASH: e52ef35db008f168f55fc49fb5ed3de8c6e6dd34
+SUMMARY: Independent NO_GAP_FOUND review of TMO: conditional Gaussian derivative, local absolute continuity, image coverage and common-component parameter order.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and version-specific audits govern. Native spatial feedback, signed debit payment and uniform observation removal remain unresolved.
+READ_NEXT: Named proof/audit and its explicit next mathematical gate.
+
+FILE: research/2026-11-05-native-overlap/notes/root_multidimensional_brownian_monotone_overlap.md
+SOURCE_HASH: 3a7e91271b5c92a6f9431ec11296ea02eb455242
+SUMMARY: BCO CHECKED all-dimensional Brownian convex-gradient overlap. Hessian surface growth and Kac moments yield conditional Sobolev image control; deterministic time dependence remains a premise.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and version-specific audits govern. Native spatial feedback, signed debit payment and uniform observation removal remain unresolved.
+READ_NEXT: Named proof/audit and its explicit next mathematical gate.
+
+FILE: research/2026-11-05-native-overlap/audits/kjn_audit_multidimensional_brownian_monotone_overlap.md
+SOURCE_HASH: b3823ad981e8015fcc288b9f15d5638fb0b01ec2
+SUMMARY: Independent NO_GAP_FOUND review of BCO, including reversed prefix Brownian clock, all-dimensional Hessian bounds, convex extension and common-component proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and version-specific audits govern. Native spatial feedback, signed debit payment and uniform observation removal remain unresolved.
+READ_NEXT: Named proof/audit and its explicit next mathematical gate.
+
+FILE: research/2026-11-05-native-overlap/notes/root_brownian_overlap_time_integrated_receiver_seed.md
+SOURCE_HASH: 92da52c52ae7b3ea5532c520866ffebca2b8a1c7
+SUMMARY: BTA CHECKED all-dimensional deterministic-time proximal overlap under only a time-integrated receiver L1 seed. Positive Monge–Ampere increments control omitted high-seed times; no evolving-position dependence.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and version-specific audits govern. Native spatial feedback, signed debit payment and uniform observation removal remain unresolved.
+READ_NEXT: Named proof/audit and its explicit next mathematical gate.
+
+FILE: research/2026-11-05-native-overlap/audits/native_overlap_audit_time_integrated_receiver_brownian_overlap.md
+SOURCE_HASH: 87d709685c042d3993bb60976cf7f9cf6368da30
+SUMMARY: Independent NO_GAP_FOUND review of BTA, including total Monge–Ampere increment, high-seed truncation, noncircular outward estimate and pushforward measure domination.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and version-specific audits govern. Native spatial feedback, signed debit payment and uniform observation removal remain unresolved.
+READ_NEXT: Named proof/audit and its explicit next mathematical gate.
+
+FILE: research/2026-11-05-native-overlap/notes/root_native_gaussian_bregman_budget.md
+SOURCE_HASH: 4e800bf771666424f65c879bafbe8883890a53a2
+SUMMARY: NBG CHECKED actual native stochastic-envelope center Bregman budget. Exact positive remainder and heat-Hessian work are paid on the selected diagonal; positive work-measure limits retained without rough Hessian-product identification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and version-specific audits govern. Native spatial feedback, signed debit payment and uniform observation removal remain unresolved.
+READ_NEXT: Named proof/audit and its explicit next mathematical gate.
+
+FILE: research/2026-11-05-native-overlap/audits/receiving_pressure_audit_gaussian_bregman_budget.md
+SOURCE_HASH: df6e7dc0a4b34a7ab2e89a58905d8fb3e689f146
+SUMMARY: Independent NO_GAP_FOUND review of NBG: postflight selection before fresh Gaussian, exact positive sign, stopping/overshoot, native parameter order and adaptive-threshold diagnostic.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and version-specific audits govern. Native spatial feedback, signed debit payment and uniform observation removal remain unresolved.
+READ_NEXT: Named proof/audit and its explicit next mathematical gate.
+
+FILE: research/2026-11-05-native-overlap/notes/receiving_geometry_legendre_seed_and_fan_debit.md
+SOURCE_HASH: 06bdaf1ca54f9c327258cdac046fa8ce08570b3a
+SUMMARY: GSE CHECKED actual receiver Legendre seed, bounded inverse centers/covariance and same-endpoint ballistic-fan identity. Complementary native profiles force a positive necessary signed collision-and-mixed-covariance debit; upper payment remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and version-specific audits govern. Native spatial feedback, signed debit payment and uniform observation removal remain unresolved.
+READ_NEXT: Named proof/audit and its explicit next mathematical gate.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_legendre_seed_and_fan_debit.md
+SOURCE_HASH: c582f617840cf33141158dbac1514f309101810e
+SUMMARY: Independent root NO_GAP_FOUND reconstruction of GSE seed geometry, entropy/covariance bounds, complementary lower gap and source-valid fan integration; no upper-debit claim.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and version-specific audits govern. Native spatial feedback, signed debit payment and uniform observation removal remain unresolved.
+READ_NEXT: Named proof/audit and its explicit next mathematical gate.
+
+FILE: research/2026-11-05-native-overlap/notes/krylov_actual_natural_observation_posterior.md
+SOURCE_HASH: 3b5b5cd83952cfdfa440f28b11b1d4858d381dce
+SUMMARY: NVP CHECKED actual-history conditional and submeasure-weighted posterior slab concentration after natural kinetic Gaussian observations, including KCR. Pair energies and covariance tails hold at vanishing natural scales; exact-position limit open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and version-specific audits govern. Native spatial feedback, signed debit payment and uniform observation removal remain unresolved.
+READ_NEXT: Named proof/audit and its explicit next mathematical gate.
+
+FILE: research/2026-11-05-native-overlap/audits/root_audit_actual_natural_observation_posterior.md
+SOURCE_HASH: 270372d2460255d413c656a429a3590fa48f03ac
+SUMMARY: Independent root NO_GAP_FOUND reconstruction of NVP against exact PTC/FCR inputs, likelihood-envelope optimization, KCR Gaussian block and covariance tails; no blur removal or PWI-application audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source hypotheses and version-specific audits govern. Native spatial feedback, signed debit payment and uniform observation removal remain unresolved.
+READ_NEXT: Named proof/audit and its explicit next mathematical gate.
+
+FILE: research/2026-11-04-window/core_native_brownian_center_envelope_law.md
+SOURCE_HASH: 15ac751466206b6d6582058b09d1e3eaa28de537
+SUMMARY: NSE actual native Brownian-center envelope scheme and stopped height/receiving ledger, re-read for NBG. The new budget retains a favorable term already present in the exact finite-step center identity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited source/audit scope retained; current use is the named exact interface.
+READ_NEXT: NBG or NVP and the corresponding new independent audit.
+
+FILE: research/2026-11-04-window/root_audit_native_stochastic_envelope.md
+SOURCE_HASH: a2c053e34eef9ea3d125d9ea1804514f7e12084d
+SUMMARY: Inherited exact NSE audit, re-read for NBG stopping, tail and native limiting order. It does not itself contain the newly retained Bregman work theorem.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited source/audit scope retained; current use is the named exact interface.
+READ_NEXT: NBG or NVP and the corresponding new independent audit.
+
+FILE: research/2026-10-28-continuation/source_power_terminal_projection_concentration.md
+SOURCE_HASH: b2e48bd3e2adf15c23fc469d1f9b6860b004ccca
+SUMMARY: PTC inherited actual conditional scalar projection Frostman estimate and maximal increment tail, fully re-read for NVP; no density or exact-position conditioning conclusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited source/audit scope retained; current use is the named exact interface.
+READ_NEXT: NBG or NVP and the corresponding new independent audit.
+
+FILE: research/2026-10-28-continuation/source_power_terminal_projection_concentration_audit.md
+SOURCE_HASH: e186a2682c2534d91c2c9efce5d7206a1a6d5408
+SUMMARY: Exact inherited PTC audit, fully re-read: original-law selected escape, annular recursion, ratio-band induction and conditional focal projection.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited source/audit scope retained; current use is the named exact interface.
+READ_NEXT: NBG or NVP and the corresponding new independent audit.
+
+FILE: research/2026-10-28-continuation/counter_bv_focal_rigidity.md
+SOURCE_HASH: 775a04e4550b65c10e010bb23cd901c08bf592b7
+SUMMARY: FCR2 selected original jump and bounded likelihood escape, re-read as the load-bearing PTC input. No blanket future-skeleton independence or velocity density is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited source/audit scope retained; current use is the named exact interface.
+READ_NEXT: NBG or NVP and the corresponding new independent audit.

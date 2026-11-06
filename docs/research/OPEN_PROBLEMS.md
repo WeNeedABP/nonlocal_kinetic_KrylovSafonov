@@ -26,7 +26,7 @@
 
 **Missing statement:** show that general expansion of a viable/Gibbs endpoint image, or failure of finite-height coverage, forces a quantitatively payable receiving-transport gap or another part of original receiving work.
 
-**Concrete next test:** on a fixed finite center domain, combine the exact GSP/GCF Gibbs pressure and cofactor balance with CML's common receiving bound. Pay the center face, transformed center drift, original collision mean and inverse-covariance costs explicitly. [GCF](../../research/2026-11-05-native-overlap/notes/receiving_geometry_gibbs_center_cofactor_balance.md) organizes the third flux; it does not erase it for fixed or Brownian centers.
+**Concrete next test:** upper-bound the explicitly signed collision-and-mixed-covariance debit in [GSE](../../research/2026-11-05-native-overlap/notes/receiving_geometry_legendre_seed_and_fan_debit.md). Actual receiver seeds initialize bounded Legendre heights and centers; complementarity at common ballistic-fan endpoints forces a positive lower debit. A smaller source-paid upper bound would yield a contradiction. [GCF](../../research/2026-11-05-native-overlap/notes/receiving_geometry_gibbs_center_cofactor_balance.md) retains the center faces and transformed drift. In parallel, use the actual [NBG](../../research/2026-11-05-native-overlap/notes/root_native_gaussian_bregman_budget.md) Bregman budget to restrict adapted center feedback; it does not alone pay spatial derivatives.
 
 **Acceptance:** a geometric implication whose entire height debit is controlled by native source/receiving budgets. It must apply to the native class, not an unrelated controlled-flow model.
 
@@ -42,7 +42,7 @@
 
 **Missing statement:** positive common spatial occupation for the actual native/JSE/OEG laws at costs compatible with their decoder budget, or a quantitatively paid full-tail-to-diffusion/observation bridge.
 
-**Concrete next test:** use actual forward jump dynamics to prove positive-time conditional velocity nondegeneracy given the retained position, or directly pay the fixed-coarse covariance telescope. KCR gives an explicit sufficient fractional smoothing sum; UCD pays it for every fixed OEG core radius with polynomial deterioration. Neither supplies a uniform vanishing-core limit. BMS supplies qualitative overlap only in its autonomous scalar graph class.
+**Concrete next test:** insert [NVP](../../research/2026-11-05-native-overlap/notes/krylov_actual_natural_observation_posterior.md) into the physical-time-retaining PWI estimate at the matched natural spatial blur. NVP gives actual posterior covariance tails at scale h^(2/sigma), but that scale vanishes. Compare the exact resulting entropy cost with KCR's fractional criterion or pay the critical signed covariance directly. UCD still deteriorates at a vanishing OEG core. [BTA](../../research/2026-11-05-native-overlap/notes/root_brownian_overlap_time_integrated_receiver_seed.md) supplies quantitative overlap in all dimensions under deterministic time-dependent receiver profiles with only a time-integrated seed; dependence on evolving position remains the absent premise.
 
 **Acceptance:** the same law, common physical time, common profile/decoder, actual full receiving tails, true exits, and quantitatively compatible limiting order produce a positive overlap lower bound exceeding the paid decoder error.
 

@@ -42,6 +42,18 @@ Separately, [KJN](../../research/2026-11-05-native-overlap/notes/krylov_jump_act
 
 The next executable questions are now the full-source receiver trace through a near-collision region, finite-center Gibbs face payment, and positive-time conditional velocity nondegeneracy for the actual jump laws. The inherited PWI determinant-weighted projected estimate and BPF positive scalar flux are consistent with these routes; their conditional covariance and fractional-mass transport gates remain unpaid.
 
+### Audited developments across midnight, same fixed window
+
+[TMO](../../research/2026-11-05-native-overlap/notes/root_time_dependent_monotone_overlap.md) extends scalar Brownian smoothing to deterministic time-dependent monotone graphs, including flat pieces. [BCO](../../research/2026-11-05-native-overlap/notes/root_multidimensional_brownian_monotone_overlap.md) proves a quantitative common spatial component in every dimension for convex-gradient fields. Hessian surface-growth and conditional Brownian Kac bounds pay the required image estimate. [BTA](../../research/2026-11-05-native-overlap/notes/root_brownian_overlap_time_integrated_receiver_seed.md) requires only a time-integrated receiver L1 seed: removing large-seed times leaves a positive Monge–Ampere remainder with small total mass. These are audited proper-class overlap results with **no dependence on evolving position**.
+
+[NBG](../../research/2026-11-05-native-overlap/notes/root_native_gaussian_bregman_budget.md) is an actual native-scheme improvement. Retaining the favorable convex remainder at every fresh Gaussian center increment bounds its total expected Bregman work uniformly on the same selected diagonal. The resulting positive work measures have weak limits. The rough limit is not identified with an occupation measure multiplied by a Hessian. A generic residual-tracking threshold fails this budget, showing that arbitrary adapted fields are broader than the native class.
+
+[GSE](../../research/2026-11-05-native-overlap/notes/receiving_geometry_legendre_seed_and_fan_debit.md) uses the actual CML/GBR receiver seeds to bound Legendre heights, inverse centers and covariance at the seed time. Two ballistic fans from the two original spatial seeds arrive at common endpoints. Complementarity then forces a strictly positive signed collision-and-mixed-covariance debit. Spacetime fan integration legitimately uses the essential source bound. The required **upper bound** on that debit, including actual collision means and center/mean drift, remains open.
+
+[NVP](../../research/2026-11-05-native-overlap/notes/krylov_actual_natural_observation_posterior.md) uses actual-history conditional jump concentration and a Gaussian likelihood-envelope lemma to prove posterior slab concentration, directional pair energies and covariance tails. It holds for actual positive submeasures and for natural position/focal blur or the full fixed-coarse KCR observation. Its covariance scale is `h^(2/sigma)`, while positional blur is `h^(1+1/sigma)`. This gives a concrete matched-scale input to PWI, not exact-position conditional nondegeneracy or a uniform blur-removal theorem. All six new sources have version-matched audits in the current source index.
+
+The next action is to connect NBG's native adaptive-curvature restriction and the full off-contact source, or to upper-bound GSE's necessary signed debit. The separate actual-law branch tests NVP in PWI with its scale loss retained. The fixed deadline remains 06:48:53 UTC; this is continuing research.
+
 ## The most concrete current gap
 
 The late native-contact route has reduced the problem to **source-controlled spatial overlap of finite-height lower-contact projections**. It has already supplied the following ingredients:
