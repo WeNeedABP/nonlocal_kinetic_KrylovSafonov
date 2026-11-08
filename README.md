@@ -20,6 +20,14 @@
 | How should new work be recorded? | [AI instructions](AGENTS.md), [organization and maintenance](docs/research/ORGANIZATION.md), [research procedure](mathematical_research_goal.md) |
 | What was preserved, and what gaps remain? | [Provenance](docs/research/PROVENANCE.md) and [recovery boundaries](docs/research/recovery-2026-11-06/README.md#recovery-boundary) |
 
+## Active continuation — 8 November 2026
+
+The new eight-hour research window starts at **22:06:28 UTC on 8 November** and has the fixed deadline **06:06:28 UTC on 9 November**. [Current window](research/2026-11-08-endpoint-communication/README.md), [exact source/audit index](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md), [checkpoint](checkpoint.md).
+
+The first reviewed advances sharpen the same open overlap gate. **SCJ** shows that a bounded upper source alone permits jumps in actual scalar endpoint fans, even with finite full tails and controlled center response; it fails the lower-source information supplied by the exact native pair. **SDO** replaces complete endpoint absolute continuity by a quantitative singular-image-defect threshold. **ICC** pays same-fiber inverse center compression at orders at least one. **ESH** extends actual-law deficit and curvature budgets to exponentially weighted source histories. **CT/IC** identify the signed common-flight cross-transport cost and rule out its proposed instantaneous payment on shrinking strips. These are auxiliary results and method obstructions, with version-specific audits; the target remains unresolved.
+
+The next concrete action is to use the **paired original source** to bound the scalar image defect, or to prove fixed-age communication of the same actual source cohorts. Cross-transport must be retained over a fixed native time block. The inherited research and recovery boundary below remain unchanged.
+
 ## Latest recovered frontier
 
 The inherited FLR/LPB/CFE/FCE route still requires **source-controlled overlap of genuine finite-height contact projections**. The recovered work advances the concrete interfaces:

@@ -1,44 +1,60 @@
-# Research checkpoint — recovered branch handoff, 6 November 2026
+# Research checkpoint — active continuation, 8 November 2026
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; substantive continuation active.
 
-## Recovery scope and current authorization
+## Execution and repository
 
-This handoff integrates preserved research; it does not start or continue a timed mathematical research window. The recovered checkpoint at `b84ef4c` was a mid-window sixth mathematical milestone. Its recorded 6 November deadline is historical; neither window closure nor the recovery of every later commit is established.
+- Repository: `lukasniebel/nonlocal_kinetic_KrylovSafonov`; working branch `main`, upstream `origin/main`.
+- Starting main commit: `4d6aecb025493e2acb992fe41969cd16aabb9b44`; exact base tree `10a1bec72e81034963468a24fef3cd3b69771836`.
+- NEW authorized budget: eight hours. The explicit `PROJECT_WINDOW_BUDGET: 8 hours` controls the launch's repeated four-hour prose.
+- Observed start: **2026-11-08 22:06:28 UTC** (23:06:28 Europe/Zurich).
+- Fixed deadline: **2026-11-09 06:06:28 UTC** (07:06:28 Europe/Zurich). Preserve this deadline across resumptions of this run.
+- Mode: actual interactive tool execution with independent workers and an observed clock. No background continuation after a response is implied.
+- Git synchronization: ordinary task-owned commits and non-force pushes authorized. Git CLI cloning lacked authentication; the selected GitHub connector can read and write. An exact shallow sparse local checkout was reconstructed from the authorized Git objects, retaining the entire base tree. Historical blobs not consulted are intentionally unmaterialized. Publication will use the full remote base tree and compare the expected head.
+- No pre-existing local research changes were present. Existing remote recovery branches and all historical source versions remain intact.
 
-REPOSITORY: lukasniebel/nonlocal_kinetic_KrylovSafonov.
-ORGANIZED_MAIN_BEFORE_RECOVERY: c747b08b2d998cc936ae8bfee9d74942d7809563.
-COMMON_ANCESTOR: 8a4de38661f3fbb25ac5ae613f63a1bc90751685.
-LATEST_RECOVERED_RESEARCH_COMMIT: b84ef4c26ed4f389b0c84f55ad7003303ccbf232.
-RECOVERED_BRANCH_COMMITS: 7; six mathematical milestones and one historical catalog commit.
+## Exact mathematical contract and source
 
-The delta contains 121 added files and five updated navigation files, with no branch deletions. All 97 files in the recovered research window and the 24-file historical catalog are unchanged. The [recovery report](docs/research/recovery-2026-11-06/README.md) records the exact chain, search limits and prior navigation versions.
+Authoritative source: the complete marked block in `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, also copied unchanged in `docs/research/TARGET.md` and below.
 
-## Read next
+For every fixed `(d,s,lambda,Lambda)`, establish a positive Euclidean interior Hölder exponent and finite constant uniform over all stated classical solutions and increment-even measurable kernels, or refute this for one fixed tuple and every positive exponent. Increment evenness is not source–receiver symmetry. Preserve all receiving tails, the original bounded source, actual classical hypotheses, true exit values, law/profile identity and limiting order.
 
-[SUMMARY.md](SUMMARY.md) → [current state](docs/research/CURRENT_STATE.md) → [open obligations](docs/research/OPEN_PROBLEMS.md) → the exact proof and matching audit. Use [results](docs/research/RESULTS.md), [approach history](docs/research/APPROACHES.md), [claim records](docs/research/claims.json), and the [new catalog](docs/research/catalog-2026-11-06-recovered/README.md).
+## Recovered state and active mathematical actions
 
-## Supported progress and unresolved gates
+The exact recovered frontier through `b84ef4c` is preserved in `research/2026-11-05-native-overlap/` and documented in `docs/research/CURRENT_STATE.md`. The initial handoff and maintained navigation bytes are archived in this window's `inherited/` directory. `README.md` remains the established repository overview.
 
-- **Native route:** FLR/LPB/CFE/FCE remain the inherited contact framework. MTP/CML/NFD improve source, common-time geometry and finite-projection density; density does not establish overlap at one fixed finite height.
-- **Scalar fan:** SOF pays the common outer range event in the actual ordered scalar family. Its limiting endpoint map still needs absolute continuity, or a replacement criterion giving both target coverage and null-image control. Scalar progress does not establish the target in every dimension.
-- **Common-profile work:** NUP/NTR/NEL preserve the same positive profile and control simultaneous positive work exponentially. Time-weighted switches retain their mesh dependence; work control does not alone prove no switching or a probability lower bound.
-- **Actual-law alternative:** QOC's own-phase deficit is uniform in source age; spatial decoder fidelity still keeps an inverse-age curvature cost. QBT separately bounds ballistic observables but retains unresolved source/noise costs in its tested macroscopic regime. QPS/QPE operate at short age and retain an unpaid affine-carrier/communication interface. Do not combine these regimes without one compatible parameter ledger.
-- **Signed alternatives:** GCF/GLC retain the complete transformed drift and signed height-level contribution. The inherited CSL/YCD route still owes covariance and singular initial-fiber trace control.
-- **Restricted results:** all earlier additional premises and constant dependencies remain explicit; the recovered Brownian/coarse-observation conclusions are auxiliary proper-class results, not new unrestricted Hölder theorems.
+1. **Scalar endpoint regularity:** SOF gives actual ordered individual-color families with a common positive-probability outward range. Prove absolute continuity, or an adequate coverage and null-image property, for their retained limiting parameter maps. Scalar only; the all-dimensional gate remains separate.
+2. **Actual cohort communication:** QOC pays own-phase deficit at bounded ages and common spatial-decoder fidelity at every fixed positive age. Derive a communication identity for the same actual laws without the unpaid short-age carrier or incompatible ballistic source/noise cost.
+3. **Current-color trace:** NTR pays ordinary physical-flight variation, but reselection retains only a time-weighted switch count. Derive a source-sensitive continuous-time trace rather than imposing an unsupported relation between native exponent and mesh.
+4. **Root supporting work:** test how the original off-contact source enters spatial propagation; inspect the full signed Gibbs debit and look for a source-based replacement for uncontrolled endpoint geometry.
 
-NEXT_RESEARCH_ACTION_IF_AUTHORIZED: OPEN-1's actual scalar endpoint-map regularity test, preserving original source/receiver identities; consult its all-dimensional acceptance condition.
-SUPPORTING_TEST: OPEN-2's signed GSE/GLC upper-debit estimate, retaining the complete drift and space/time/height-level faces.
-ALTERNATIVES: OPEN-3's actual-cohort/carrier communication, or OPEN-4's complete signed core response.
-FINAL_GATE: OPEN-6 only after a target-sufficient gate is proved and all original quantifiers are checked.
+The saved PWS calibration shows that full receiving fibers, finite path budgets and exponential finite-level separation alone permit a wall; its off-contact source violates the native bound. This is a method obstruction, not a target counterexample. Existing source/trace restrictions are retained.
 
-## Non-repetition guardrails
+## Reviewed progress in this active window
 
-Do not infer common overlap from dense finite projections, separate contacts, range bounds, endpoint tubes or order alone. Do not drop the inverse source-age cost, trade a time-weighted switch estimate for an unweighted count, or transfer arbitrary Borel decoders through weak convergence. Keep actual laws, full receiving tails, true exits, scalar/all-dimensional scope and parameter order explicit. A method obstruction does not refute the original target.
+Six scoped auxiliary sources now have version-specific independent written audits; their exact hashes are in [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md).
 
-## Exact target
+- **SCJ:** an actual scalar proximal endpoint fan can develop a jump despite global finiteness, a bounded upper original source, full receiving curvature and bounded center response. The negative source is unbounded, so this is not a native pair or target counterexample.
+- **SDO:** sufficiently small paired singular Stieltjes image defects on the actual SOF range event give a nonzero common occupation component. The quantitative native defect bound remains open; full endpoint absolute continuity is stronger than needed.
+- **ICC:** in every dimension, positive receiving curvature controls compression of two same-fiber winners for sigma>=1. This is inverse-response information, not an expansion or endpoint regularity theorem.
+- **ESH:** a small exponential tilt of actual finite source counts is absorbed by the own-field curvature budget. Finite source genealogies and exact QOC age bounds survive. Communication remains open.
+- **CT/IC:** smooth branch reselection has a local-time trace; a common-state two-envelope ledger retains an indispensable signed cross-transport debit. Its proposed instantaneous absolute payment fails on actual small-source shrinking strips. Fixed-block payment is open.
 
-The following block is unchanged from the original launch. See [TARGET.md](docs/research/TARGET.md) for the readable contract.
+## Workers and current actions
+
+Active workers: /root/scalar_endpoint, /root/cohort_communication, /root/reselection_trace. Root owns shared navigation and publication. All work remains in research/2026-11-08-endpoint-communication/; historical sources are unchanged.
+
+NEXT_ACTION: derive a bound on SDO's actual expected singular image defect using the paired LOWER source consequence and full receiving curvature; test this against SCJ rather than relying on one-profile path moments.
+
+PARALLEL_ACTIONS: communicate the same actual fixed-positive-age cohorts after ESH; pay the signed common-flight cross-transport term over a fixed native block. The trace worker is developing a locally optimized common-flight pressure criterion; it remains a separate candidate until independently audited.
+
+ALTERNATIVE_ACTION: retain the complete signed collision, mixed covariance and height-level flux in GSE/GLC. Avoid repeating the failed absolute natural-scale coefficient telescope or generic normal-current trace inference.
+
+## Publication and timing checkpoint
+
+Milestone preparation observed at 2026-11-08 22:36:06 UTC, 29 minutes 38 seconds after the fixed start. The research window remains ACTIVE; no boundary has been reached. Reviewed milestone files and updated navigation are being prepared for an ordinary non-force commit to main. No commit/push is claimed by this text before its publication receipt. The exact starting navigation is preserved in this window's inherited/ directory.
+
+## Exact target (unchanged)
 
 <TARGET_PROBLEM_BEGIN>
 
@@ -92,9 +108,3 @@ the stated hypotheses.
 ```
 
 <TARGET_PROBLEM_END>
-
-## Preservation and structure
-
-The root retains six entry files. Legacy sources remain under `research/legacy-root/` and computations under `experiments/legacy-root/`; all dated windows keep their internal structure. The new window is `research/2026-11-05-native-overlap/`.
-
-The frozen [physical migration](docs/research/migration-2026-11-05/README.md) preserves all 5,267 pre-cleanup files. The [recovery version map](docs/research/recovery-2026-11-06/preservation.json) additionally preserves every edited navigation/tool version from the 5,300-file organized main and all five branch navigation originals. Run `python tools/verify_recovery.py` together with the catalog and migration checks.
