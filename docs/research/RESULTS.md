@@ -60,11 +60,19 @@ The recovered source headers often still say “audit requested.” The named au
 
 **PCR: continuous-profile correction.** The authoritative ancient sharp profile is continuous, not known classical. The [classical-cylinder repair](../../research/2026-10-30-second-window/root_classical_cylinder_corrector_repair.md#pcr1-the-material-input-correction) explicitly corrects an earlier unsupported compact-$C^2$ premise. It uses separate classical approximations for the corrector construction and retains the original profile for classification; its realized profile martingale may have a continuous component. Do not differentiate that profile without a separately justified interface.
 
-## NEEDS_RECONCILIATION: broad invariant-weight claims
+## RECONCILED: the precise common-invariant-weight class
 
-The [recovered scope note](../../research/2026-11-03-evening/root_recovered_scope_reconciliation.md#current-guardrails) says the broad common-invariant-weight theorem must be reconciled with the later [infinite-sector example](../../research/2026-11-02-window/current_invariant_infinite_sector_example.md) before its broadest statement is promoted. The example has an [independent audit](../../research/2026-11-02-window/direct_audit_invariant_infinite_sector_example.md), but the scope note does not report the separate theorem reconciliation as completed.
+The earlier guardrail is resolved by [ISR](../../research/2026-11-08-endpoint-communication/notes/common_invariant_weight_scope_reconciliation.md), frozen blob `886107959f96237cdb1ef3c25478a8358a88c257`, and its [independent scope audit](../../research/2026-11-08-endpoint-communication/audits/cohort_audit_common_invariant_weight_scope_reconciliation.md), blob `b01b1d595ea5a3c5436db83784edae4486617924`.
 
-Keep this item **NEEDS_RECONCILIATION**. Compare the exact adjoint-weight, reversible-weight and square-sector hypotheses before using a broad conclusion. This warning does not withdraw the clean regimes above or constitute a counterexample to the target.
+The exact CIW theorem assumes a global admissible velocity extension and ONE positive bounded velocity-only weight q, common to almost every spacetime parameter, with distributional L* q=0. Its Holder constants also depend on the ratio of the weight bounds. Its matching complete inherited audit supports the full evolution/regularity argument. IWS separately supplies a bilinear form/coercivity estimate; it alone does not construct the evolution.
+
+The later IWE example has the common weight q=1, even at every radial cutoff, but an infinite pointwise receiver-antisymmetric square-sector integral for every bounded positive weight. CIW uses a bounded H^s bilinear form, not that stronger pointwise square-sector condition. The example therefore belongs to CIW's proper class and does not contradict its theorem. Both dyadic orientations and the exact angular cancellation are reconstructed in ISR and its audit.
+
+This correction closes OPEN-5 only. Spacetime-dependent, parameter-dependent, unbounded or merely local weights are not included, and the unrestricted target supplies no common invariant weight. No historical source or audit was changed. The former navigation bytes are preserved in this window's [inherited RESULTS](../../research/2026-11-08-endpoint-communication/inherited/docs/research/RESULTS.md).
+
+## Reviewed continuation, 8 November 2026
+
+The [current window overview](../../research/2026-11-08-endpoint-communication/README.md) and [version-specific source index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) record fifteen checked auxiliary or proper-class sources. The strongest new proper-class conclusion is AFC's finite-original-value spatial coverage from paired source and uniform off-contact velocity curvature. The strongest actual-cohort comparison is BST's buffered decoder transfer beyond the finite-proposal clock scale. The scalar image-defect gate, native off-contact transport payment and inter-tag communication remain open. These results do not change the unrestricted target status.
 
 ## Version and reuse discipline
 

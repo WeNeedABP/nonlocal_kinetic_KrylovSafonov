@@ -193,7 +193,7 @@ ancestral weight \(e^{\theta N_{s-}}\). For a probability age density
 
 \[
  \nu_{h}^{\rm anc}(t)
- =E\sum_{s<t,\ s\ {m source}}
+ =E\sum_{s<t,\ s\ {\rm source}}
  e^{\theta N_{s-}}a_s1_{\{s<\zeta,t<\zeta\}}
  k_h(t-s)\delta_{Z_t}.                                      \tag{ESH11}
 \]

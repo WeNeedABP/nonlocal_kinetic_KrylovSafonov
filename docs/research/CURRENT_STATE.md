@@ -6,17 +6,18 @@ The inherited 4 November sources remain at commit `63db8e10ba659bfc621ec38b95b4e
 
 The [exact target](TARGET.md) is unchanged. The [recovered source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) identifies the written proof/audit versions. “Audited” below means the recorded scoped written review; recovery and matching hashes do not formally verify a proof.
 
-## Current continuation: source signs, image defects and actual histories
+## Current continuation: paired source, actual laws and the remaining transport cost
 
-The active window and its fixed deadline are recorded in [checkpoint](../../checkpoint.md). New reviewed sources and exact audits are in [the 8 November source index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md).
+The active window's fixed deadline and publication state are in [checkpoint](../../checkpoint.md). Fifteen new reviewed sources, with exact proof/audit versions, are indexed in [the 8 November window](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md).
 
-- **SCJ** supplies an actual scalar endpoint jump under globally finite profiles, a uniform upper original source, full receiving curvature and bounded center Hessians. Its negative source is unbounded; it does not meet the paired native lower-source consequence or exact native profile form. Thus SOF's endpoint gap cannot be closed from its one-profile upper-source ledger alone.
-- **SDO** gives a weaker sufficient scalar criterion: the expected time-integrated singular Stieltjes image defects of the same two fans on their common range event must be smaller than the target interval mass on that event. This yields a nonzero common occupation component, without a quantitative total-variation overlap bound. The required native defect estimate is open.
-- **ICC** controls same-fiber inverse center compression by positive receiving curvature for sigma>=1 in all dimensions. It does not bound spatial endpoint expansion; SCJ demonstrates the distinction.
-- **ESH** absorbs a small exponential source-count tilt into the actual own-field curvature budget and hence pays finite source genealogies and the stated QOC cohort ages. It does not supply an age-uniform carrier or fixed-age inter-color communication.
-- **CT/IC** identify the smooth branch local-time trace and the signed common-flight cross-transport debit. An actual small-source shrinking-strip example disproves the proposed instantaneous absolute payment. Fixed-block signed payment and compatible common continuation remain open.
+- **SCJ/SDO/ICC:** scalar endpoint jumps remain possible with only an upper source; the native paired lower source excludes that calibration. A small total singular image defect suffices for overlap. Curvature controls inverse center compression at sigma>=1, not spatial expansion.
+- **PAV/UL/AFC:** two-sided original source controls affine velocity tilts for arbitrary measurable even rows. AFC propagates finite ORIGINAL values across a spatial interval without proximal convexity or smooth winners. Its uniform off-contact full-curvature and separated velocity-potential hypotheses are additional and remain unproved for general native profiles.
+- **CEC/CWD:** actual energy-capped center controls preserve measure class and have their own source ledger. Actual exponential center work controls smooth endpoint derivatives under a compatible relative derivative bound and a common stop. Ordinary absolute characteristic variation alone still permits SCJ's endpoint jump.
+- **CT/IC/OC:** the exact common-flight trace retains signed cross transport. Optimizing the common flight gives a positive pressure whose local cap also pays lifespan; bounded simultaneous envelopes force pressure of order alpha^-1. A native integrated upper payment is missing. IC remains a shrinking-strip method calibration.
+- **ESH/DCT/BST:** finite source histories have exponential weighted budgets. A buffered common spatial decoder transfers to actual source cohorts at ages of order sqrt(log b/b), using stable increment bounds with fully recomputed feedback. The old error is not o(age), and inter-tag communication remains open.
+- **ISR:** OPEN-5's scope guardrail is resolved. CIW's common-invariant-weight bilinear form is compatible with IWE's infinite pointwise square-sector cost. The inherited full theorem retains its common velocity-only bounded positive weight, global extension, and matching complete audit. This supplies no general invariant weight.
 
-The immediate native test uses the complementary color and exact same-row sum identity to recover both source signs. The all-dimensional overlap problem remains unresolved even if the scalar SDO gate is closed. Historical source scopes below are retained.
+Current executable tests: retain the original rows in a fixed-receiver spacetime transport identity; identify the exact unpaid receiver-fan curvature integral; and test signed own-phase cohort excess cancellation before age division. The same actual observable, source law, true exits, and all time/age faces must survive. The all-dimensional native overlap problem remains separate from the scalar gate. Historical scopes below are retained.
 
 ## Latest recovered frontier
 
