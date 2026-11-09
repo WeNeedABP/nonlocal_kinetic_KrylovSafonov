@@ -513,3 +513,123 @@ TAS preserves its exact prior label-only version in [notes/versions/transport_al
 - [audits/scalar_audit_dyadic_segment_radius_selection.md](audits/scalar_audit_dyadic_segment_radius_selection.md), blob `f83ad64c124fa1853361f6713c972af1a2b9efa3`.
 
 The NAE scalar full-flux identity, MC/FMC covariance obstruction and NDF/LTF autonomous Fourier theorem are recovered inherited results. Their new uses above do not reclassify those results as new discoveries. The separate scalar DRS audit discloses its authorship of SSR/SLC inputs; the cohort audit independently reconstructs those three new sources.
+
+## CSM
+
+- Source: [notes/concentrated_source_clock_and_diagonal_martingale_budget.md](notes/concentrated_source_clock_and_diagonal_martingale_budget.md)
+- Source Git blob: `7717f2a3c6eceb558ab9cb944bb9f0fde8661a57`
+- Claim scope: A diagonal source martingale pays concentrated raw, clipped and full-bracket clocks; a narrow compact birth has an explicit absolute normalized source bound.
+- Audit: [audits/root_audit_concentrated_source_clocks.md](audits/root_audit_concentrated_source_clocks.md)
+- Audit Git blob: `4c5cb57f9ba5475410e293e26efd6e6d819f3487`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and review limitations remain in the audit.
+- Remaining obligation or exclusion: The high-count and young-age requirements force a narrow birth. This does not preserve a broad birth smoothing at positive age.
+
+## TSL
+
+- Source: [notes/actual_two_source_log_distance_ledger.md](notes/actual_two_source_log_distance_ledger.md)
+- Source Git blob: `ecf851df063de98e7022913d358dbe2d0f056804`
+- Claim scope: An exact two-source logarithmic separation ledger retains residual row mismatch and all marginal jump channels; the specified short focusing/merging protocol has positive expected log expansion.
+- Audit: [audits/root_audit_two_source_log_distance.md](audits/root_audit_two_source_log_distance.md)
+- Audit Git blob: `5c305fe775f053fd790f52f1b80cc4b4da312d39`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and review limitations remain in the audit.
+- Remaining obligation or exclusion: This is a failure of that coupling protocol, not all couplings or the target. It does not give arbitrary terminal-law TV comparison.
+
+## EAS
+
+- Source: [notes/enhanced_annular_segment_receivers_and_born_current.md](notes/enhanced_annular_segment_receivers_and_born_current.md)
+- Source Git blob: `82d96c4214e4f1670b56d9ffdcda025aee382d0f`
+- Claim scope: For scalar velocity and every order, enhanced exact annular receivers have a cusp-sensitive, integrable normalized revealed birth-current bound; actual source labels and all faces are paid.
+- Audit: [audits/paired_trace_audit_enhanced_annular_receivers.md](audits/paired_trace_audit_enhanced_annular_receivers.md)
+- Audit Git blob: `65dad2b052c35e37225da1aa5aaa6c60d052e513`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and review limitations remain in the audit.
+- Remaining obligation or exclusion: The estimate is at literal birth. Its ordinary-prior tensor is not identified with a live weighted tensor by small TV.
+
+## MAS
+
+- Source: [notes/multiplicative_aligned_segment_source_and_selfconsistent_row.md](notes/multiplicative_aligned_segment_source_and_selfconsistent_row.md)
+- Source Git blob: `52b04ca379551a62d9a52c362027edb4f80258ac`
+- Claim scope: A self-consistent admissible row and an actual multiplicative likelihood align the exact segment tensor with the COMPLETE tilted row on the SAME weighted population, preserving at least half the native curvature margin.
+- Audit: [audits/root_audit_multiplicative_aligned_source.md](audits/root_audit_multiplicative_aligned_source.md)
+- Audit Git blob: `d0401ad66742951d22dc42fe9e32896477fbbb4f`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and review limitations remain in the audit.
+- Remaining obligation or exclusion: The directed equation is T_k+S=T_q; adding S again to T_q is invalid. The signed covariance and full complementary tail remain.
+
+## FLS
+
+- Source: [notes/localized_full_scalar_flux_positive_lp_source.md](notes/localized_full_scalar_flux_positive_lp_source.md)
+- Source Git blob: `817f3d4f519649256f097195eefc1ded52737b12`
+- Claim scope: For scalar order above one, a genuine weighted gamma source realizes the receiving-localized full flux with sharp Lp marks, true refit and fixed-horizon native inheritance; the decaying full flux is invariant under bounded forward-null row perturbations.
+- Audit: [audits/root_audit_localized_full_flux_and_born_current.md](audits/root_audit_localized_full_flux_and_born_current.md)
+- Audit Git blob: `9fc86cdbc885a22864ba4f2a49e2397b0d64f37d`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and review limitations remain in the audit.
+- Remaining obligation or exclusion: The receiving complement, generally noneven explicit source and actual future remain. No faithful local process follows; L2 marks can fail.
+
+## FBC
+
+- Source: [notes/full_scalar_flux_besov_born_current_and_potential_obstruction.md](notes/full_scalar_flux_besov_born_current_and_potential_obstruction.md)
+- Source Git blob: `d9cb6f9af96966330d863a87a00cc414aae1ad03`
+- Claim scope: For scalar order above one, full-flux translation bounds give an integrable UNNORMALIZED hidden-birth current; exact potential examples rule out stated Gaussian and low-power perspective comparisons.
+- Audit: [audits/root_audit_localized_full_flux_and_born_current.md](audits/root_audit_localized_full_flux_and_born_current.md)
+- Audit Git blob: `9fc86cdbc885a22864ba4f2a49e2397b0d64f37d`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and review limitations remain in the audit.
+- Remaining obligation or exclusion: No division by a vanishing risk is justified. This is separate from FAR and AGF revealed normalized estimates.
+
+## FAR
+
+- Source: [notes/full_scalar_flux_annular_reveal_and_normalized_birth.md](notes/full_scalar_flux_annular_reveal_and_normalized_birth.md)
+- Source Git blob: `db7602eb027fb385a6367eb568d494b47da9d89e`
+- Claim scope: For scalar order above one, all original annuli of the localized full flux plus specified backgrounds give a normalized revealed birth bound, a paid countable Lp reveal, and explicit slower native inheritance.
+- Audit: [audits/root_audit_full_scalar_annular_reveal.md](audits/root_audit_full_scalar_annular_reveal.md)
+- Audit Git blob: `e40d381f1032642377ebd1261f92acf9d87e5ed6`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and review limitations remain in the audit.
+- Remaining obligation or exclusion: Literal birth scores do not propagate. The full receiving complement and true source/refit remain; no hidden-mixture theorem is asserted.
+
+## CAT
+
+- Source: [notes/compact_smoothed_annular_tensor_sources_and_exact_defect.md](notes/compact_smoothed_annular_tensor_sources_and_exact_defect.md)
+- Source Git blob: `df55de80ffd1d51ed3d21342b8c5e78d5913e71a`
+- Claim scope: In every dimension and order, compactly smoothed annular tensors have true positive finite-frame sources and an integrable revealed birth clock. The exact original-core defect is a bounded signed stable-type row with paid raw-field action.
+- Audit: [audits/root_audit_compact_annular_tensor_defect.md](audits/root_audit_compact_annular_tensor_defect.md)
+- Audit Git blob: `c5024b29aa2e45d32d2dc3fe7d2c60ece720b561`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and review limitations remain in the audit.
+- Remaining obligation or exclusion: The copied defect still contains a receiver/posterior commutator and a signed square. Its weak raw-field bound does not pay that full current.
+
+## AGF
+
+- Source: [notes/all_order_scalar_gauged_flux_receivers.md](notes/all_order_scalar_gauged_flux_receivers.md)
+- Source Git blob: `dd9b3202636301eabad8732fd430dab4d4c6c083`
+- Claim scope: For EVERY scalar order, an explicit outer-annulus constant gauge gives a globally defined full-generator flux with a positive receiving localization, normalized revealed birth clock, strict p<1+sigma mark range and native exponent 2sigma/(1+2sigma).
+- Audit: [audits/scalar_audit_all_order_gauged_flux_receivers.md](audits/scalar_audit_all_order_gauged_flux_receivers.md)
+- Audit Git blob: `9a0f846f1e8beeb7272975ed8cfc9b12286d665a`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and review limitations remain in the audit.
+- Remaining obligation or exclusion: The global flux and receiving complement are signed. The localized birth depends on the chosen constant gauge; FLS flux invariance is not imported. Positive age and higher dimensions remain open.
+
+## SCS
+
+- Source: [notes/positive_smoothed_core_complement_source.md](notes/positive_smoothed_core_complement_source.md)
+- Source Git blob: `176e26ec590b4dd831d8177e4dd8cd16b7e81a69`
+- Claim scope: A positive smooth complementary source is aligned with its complete actual fixed-point row. Its exact source pays the same-population TRUE smooth receiving refit at the full rate while its positive clock is smaller by B^(sigma-2).
+- Audit: [audits/root_audit_positive_smooth_complement_source.md](audits/root_audit_positive_smooth_complement_source.md)
+- Audit Git blob: `c5b5ce66c816d081aa847073c6712ffd36049c0f`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and review limitations remain in the audit.
+- Remaining obligation or exclusion: The original unsmoothed core difference and complementary tail remain. A live-current comparison to the smooth birth is not proved.
+
+## MQC
+
+- Source: [notes/variable_radius_multiplicative_quadratic_clock.md](notes/variable_radius_multiplicative_quadratic_clock.md)
+- Source Git blob: `021621f312450332d6b11667fe54fc8842ccb0a0`
+- Claim scope: One aligned changing-radius protocol has no population-selection jumps, an exact favorable additive source square, and a strictly positive terminal L2 likelihood even with infinite linear clock and finite quadratic clock.
+- Audit: [audits/root_audit_variable_radius_quadratic_clock.md](audits/root_audit_variable_radius_quadratic_clock.md)
+- Audit Git blob: `a02faa5ea2aa250cbb3838da0a4c40b27509556b`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and review limitations remain in the audit.
+- Remaining obligation or exclusion: There is no deterministic floor in the infinite-clock example, no claim of absolute phase-current integrability, and no resulting positive-age current upper bound.
+
+## RBP
+
+- Source: [notes/multiplicative_source_bin_refresh_and_common_prior_birth.md](notes/multiplicative_source_bin_refresh_and_common_prior_birth.md)
+- Source Git blob: `d7a570f3b791ba9b1b64ef2cd39a20800e3eaa11`
+- Claim scope: One aggregate multiplicative likelihood and refreshes only at added events give every revealed birth bin the SAME weighted prior, a no-added-event joint floor and exact source/refit inequalities.
+- Audit: [audits/root_audit_refreshed_bin_common_prior.md](audits/root_audit_refreshed_bin_common_prior.md)
+- Audit Git blob: `0d17ccecf39bb517db3118e598c86fe17b783adc`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and review limitations remain in the audit.
+- Remaining obligation or exclusion: The revealed spatial label source is generally nonzero and retained. A complete physical row needs its postreceiver label correction. Infinite-clock terminal labels and positive-age propagation are not established.

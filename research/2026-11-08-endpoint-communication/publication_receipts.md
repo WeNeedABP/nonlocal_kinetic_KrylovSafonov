@@ -32,3 +32,12 @@ Subsequent receipts will be recorded only after an observed successful ref updat
 - Published 13 further reviewed sources and exact audits, with navigation updated to 28 sources. The SCC/TAS method obstructions, PSC/SAO actual occupation, signed SAC/SST balances, and raw RTC decoder rate remain scoped as stated.
 - Remote main was reread at the new commit. The identical commit object was reconstructed locally and both local main and origin/main were updated. Original non-navigation blobs and the exact target were verified preserved.
 - Research remains ACTIVE under the fixed 06:06:28 UTC deadline. This receipt update records the observed push after the published commit; it will be included in the next ordinary milestone.
+
+## Milestone four — observed publication
+
+- Successful expected-head, non-force ref update observed: **2026-11-09 01:58:51 UTC**, elapsed 3 hours 52 minutes 23 seconds.
+- Commit: `0bbcb0527b028388a551ffbe413a52cc7886b89e`; tree: `5d03c8a90e376a5867d00ca1caa2d042a8c2328f`; parent: `b75bed24aa77e18000fc362db3b7203876617969`.
+- Published 49 task-owned paths, including 22 further scoped mathematical sources (50 indexed total), exact written audits, provenance addenda and navigation updates.
+- The remote full-tree hash matched the complete local sparse-index tree. All 101 materialized inherited non-navigation files matched their original blob identities, and the authoritative target block was unchanged.
+- The exact commit object was reconstructed locally and main/origin-main reconciled. A post-update remote ref read is recorded by the execution tools.
+- Research continues under the fixed deadline. This post-publication receipt will be included in the next ordinary milestone.

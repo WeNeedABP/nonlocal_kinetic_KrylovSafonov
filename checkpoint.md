@@ -32,25 +32,25 @@ The saved PWS calibration shows that full receiving fibers, finite path budgets 
 
 ## Reviewed progress in this active window
 
-Fifty scoped sources now have exact written reviews in [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md). No complete target resolution is established.
+Sixty-two scoped sources have version-specific written reviews in [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md). The unrestricted target remains unresolved.
 
-- **CAP/LHP:** positive ordinary-floor source populations, a diagonal count martingale, finite normalized phase source cost, all four signed spatial-current faces, and explicit long-history native logarithmic pressure. The positive-age current upper bound remains unproved.
-- **SSR/SLC/DRS:** true marked original-jump receivers represent the finite segment tensor. Incoming rate bias is retained. An exact incoming/POST error identity pays positive source pressure. Dyadic radius changes have summable TV cost, with actual nonlinear information jumps and all exterior faces. Native logarithmic pressure survives; normalized coefficient-tensor variation is not paid.
-- **RIC/LCV:** raw physical curvature, live drift, full bracket and source terms are paid. A signed coefficient covariance against copied second differences, minus its Dirichlet square, remains. Generic instantaneous covariance obstructions were already MC/FMC; provenance is explicit.
-- **GSB:** an actual gamma-stable source dominates the normalized tensor as a bounded latent mark. Revealing dyadic scale bins has a paid countable-label cost and gives an integrated revealed-bin instantaneous birth-current bound. Hidden mixtures, tensor-weighted posteriors and positive-age propagation are not covered.
-- **CCA/SGC/GFE:** common original-source core budgets, true exits and annular receivers are established. Shifted covariant rows have uniform common occupation using inherited NDF/LTF; finite relative jump action supplies a separate transfer criterion. Both are additional coefficient assumptions.
-- **JSC/LSR/SCC/TAS:** generic normalized intermediate-radius tensor telescopes, persistence of birth scores, and absolute ballistic-fan curvature payment fail in their stated method scopes. Their complete signed actions preserve cancellations. These are not target counterexamples.
-- **SRA/provenance:** the scalar full-flux identity is inherited NAE; new resistance and two-measure Poincare bounds do not imply occupation density, closability or a faithful local realization. Earlier endpoint, center-control, selected-source and invariant-weight conclusions retain their precise scopes.
+- MAS aligns the exact segment tensor with its complete actual tilted row on the same weighted population; direct TSC drift retains at least half its curvature margin.
+- SCS builds a positive smooth complementary source and pays the TRUE receiving refit at full source rate, with a smaller positive clock. Its unsmoothed original core and tail remain.
+- MQC gives one variable-radius protocol, no population-selection jumps, an exact favorable additive source square, and a positive terminal L2 likelihood with finite quadratic but infinite linear clock. RBP gives all birth bins one weighted prior and a true no-added-event floor, while retaining the revealed spatial source and complete-row label correction.
+- EAS/FAR give scalar normalized revealed birth bounds; AGF reaches every scalar order using an explicit outer constant gauge, strict mark range p<1+sigma and native rate alpha^(2sigma/(1+2sigma)). The globally signed receiving complement and gauge noninvariance remain. FBC's hidden-birth bound is unnormalized.
+- CAT supplies all-dimensional compactly smoothed annular tensors and an exact signed stable-type defect with paid raw-field action. Its copied posterior commutator and signed square remain.
+- CAP/LHP/RIC/LCV/CSM pay faces, actual source clocks, long-history native pressure, raw curvature, live variation and bracket. The remaining signed copied coefficient covariance requires a temporal upper bound.
+- CCA/SGC close original-source common occupation only under the extra shifted-covariant premise. JSC, LSR, TSL and SCC/TAS are scoped method obstructions, not target counterexamples. All inherited flux/Fourier/covariance provenance is retained.
 
 ## Workers and current executable actions
 
 Active workers: /root/scalar_endpoint, /root/paired_trace, /root/cohort_decoder. Root owns shared navigation, audits and publication.
 
-NEXT_ACTION: derive a signed temporal identity coupling the true source receiving square, full original-row current and live common-field covariance. Preserve full core plus tail, discrete reveal information, radius-selection jumps and all physical/copy faces. Test whether the retained negative receiver square pays any covariance contribution without assuming propagated scores.
+NEXT_ACTION: derive or sharply test the signed temporal comparison of the full original-row current with its smooth true birth, using SCS or RBP receiving refit. Preserve the original negative jump square, core plus full tail, label source and all physical/copy faces. Instantaneous purity and bare absolute flux derivatives do not suffice.
 
-PARALLEL_ACTION: investigate a color-restricted actual continuation comparison for CCA beyond the autonomous shifted-covariant class. Constant-field purity cannot control arbitrary future-kernel TV; only a justified color-specific functional could improve this.
+PARALLEL_ACTION: check which proposed current absorptions fail even after the true source/refit debits are retained, and then identify the exact additional native temporal term needed. Continue to distinguish inherited MC/FMC instantaneous obstructions from any strengthened source-specific guard.
 
-PARKED_FAILURES: generic absolute ballistic-fan payment, generic coefficient-potential telescoping and automatic persistence of birth scores are refuted in their displayed scopes. Instantaneous physical purity does not pay copied covariance. A small positive-population TV error does not pay normalized tensor variation. No unproved faithful local process is inferred from scalar flux inequalities.
+PARKED_FAILURES: generic absolute fan payment, generic normalized tensor-potential telescoping, automatic birth-score propagation, and the specified short focusing/merging protocol. A scalar positive localized flux is not a faithful local process, and its gauge complement is not discarded.
 
 ## Publication and timing checkpoint
 
@@ -60,7 +60,9 @@ Milestone two was successfully published as **d75e6a32c44c52886c3cbfe48525392a4c
 
 Milestone three was successfully published as **b75bed24aa77e18000fc362db3b7203876617969**, tree `b0edef10343c90c0324aec8d22ba5c65d17d67b6`, with the expected-head non-force update observed at **2026-11-09 00:12:07 UTC** (elapsed 2 hours 5 minutes 39 seconds). Local and remote heads were reconciled. It includes thirteen further reviewed sources, for 28 indexed sources. The window remains ACTIVE; the fixed deadline is unchanged.
 
-Milestone four is locally prepared with 22 further reviewed sources (50 total), provenance addenda and exact audits. Its publication is not yet observed in this checkpoint version. Observed preparation clock: 2026-11-09 01:55:39 UTC; the research window remains ACTIVE under the unchanged deadline.
+Milestone four was successfully published as **0bbcb0527b028388a551ffbe413a52cc7886b89e**, full tree `5d03c8a90e376a5867d00ca1caa2d042a8c2328f`, with an expected-head non-force update observed at **2026-11-09 01:58:51 UTC** (elapsed 3 hours 52 minutes 23 seconds). It adds 22 reviewed sources, for 50 indexed source/review records, and exact provenance addenda. All 101 materialized inherited non-navigation files and the exact target were verified unchanged. Local and remote heads were reconciled. Research remains ACTIVE under the fixed 06:06:28 UTC deadline.
+
+Milestone five is locally prepared with twelve additional reviewed sources, for 62 indexed records. Preparation clock: **2026-11-09 02:58:20 UTC**. Publication is not yet observed in this version; research remains ACTIVE under the unchanged deadline.
 
 ## Exact target (unchanged)
 
