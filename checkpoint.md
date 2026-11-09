@@ -32,30 +32,34 @@ The saved PWS calibration shows that full receiving fibers, finite path budgets 
 
 ## Reviewed progress in this active window
 
-Fifteen scoped mathematical sources now have version-specific written reviews in [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md). Exact original hypotheses, source traces and limit orders remain mandatory.
+Twenty-eight scoped sources now have version-specific reviews in [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md).
 
-- **SCJ/SDO/ICC:** upper source alone permits scalar fan jumps; sufficiently small paired singular image defect gives overlap; positive receiving curvature controls inverse center compression at sigma>=1.
-- **PAV/UL/AFC:** both source signs repair the affine-tilt class. AFC gives finite ORIGINAL values on a spatial interval without convexity or smooth winners, under its uniform off-contact curvature and separated-potential assumptions. General native profiles are not shown to satisfy them.
-- **CEC/CWD:** averaged initialization costs R^sigma; actual energy-capped center controls preserve measure class and have their own source ledger. Actual exponential center work pays smooth endpoint derivatives under a compatible relative derivative bound. The general control/relative-bound premises remain open.
-- **CT/IC/OC:** common-flight signed pressure and local-time trace are explicit. The optimized local pressure cap pays lifespan; bounded coexistence forces pressure of order alpha^-1. IC excludes an instantaneous payment on its shrinking-strip class. Fixed-native-block payment remains open.
-- **ESH/DCT/BST:** actual finite source histories retain weighted budgets. A buffered common spatial decoder transfers at source ages of order sqrt(log b/b), with actual postbirth feedback and no finite-clock restriction. Old decoder error is not o(age).
-- **ISR:** OPEN-5 is closed as a scope reconciliation. CIW's bilinear form and IWE's infinite pointwise square-sector cost are compatible. The inherited common-weight theorem retains every additional premise and its complete audit; it does not cover the general target.
+- **SCC/TAS:** one fixed ellipticity tuple, bounded smooth zero-source complementary fields, and a fixed seed can have divergent cancelling curvature on the ORIGINAL straight fan. Generic absolute fan payment is false. The fields remain uniformly Lipschitz and do not refute the target.
+- **PSC/SAO:** exact genuine-minimizer covariance gives affine ACTUAL proximal endpoints and explicit common occupation for the same TAS fields. This distinguishes the actual occupation from the divergent trace.
+- **RTC:** on raw TSC Q, conditional full-curvature control gives old/cohort physical decoder error C sqrt(alpha/h), hence o(h) for h=alpha^theta, theta<1/3. It is a recovered physical interface, not a claim that Q equals MRP P or that copied refitting is paid.
+- **SAC/SST:** signed own-phase excess cancels the old baseline; the positive actual segment measure supplies transport, with a first velocity moment for sigma>1. Common decoder/copied Bayes identification remains unpaid.
+- **FRT/IAT/BFD/RVA:** exact signed receiver and necessary fan identities are available; bounded receiver-adjoint tests fail even for a fixed invariant kernel at sigma>=1. RVA closes coverage only under its additional relative shape premise.
+- **AFC/ACR/CEC/CWD:** source-sensitive proper classes and actual-control/work criteria retain their uniform shape, reference seed, energy and common-stop premises.
+- **SCJ/SAG/SDO/ICC and CT/OC:** selected budgets alone permit endpoint defects when a required source sign is absent. The native singular-image threshold and integrated signed cross-pressure payment remain open.
+- **ISR:** OPEN-5 is closed as a scope reconciliation only. CIW keeps its global extension and common bounded invariant weight.
 
 ## Workers and current executable actions
 
-Active workers: `/root/scalar_endpoint`, `/root/paired_trace`, `/root/cohort_decoder`. Root owns shared navigation, independent audits and publication. New work remains in `research/2026-11-08-endpoint-communication/`; historical sources are unchanged.
+Active workers: /root/scalar_endpoint, /root/paired_trace, /root/cohort_decoder. Root owns shared navigation, independent audits and publication.
 
-NEXT_ACTION: derive and pay a fixed-receiver spacetime transport identity using the paired original source. Keep the original off-contact collision rows, receiving-fan measure, and source-trace justification. A selected-law receiving budget cannot be reassigned to that fan.
+NEXT_ACTION: compare the SAME raw old and actual source-cohort populations after independent spatial copying. Retain cross-refitting and all time, age and copy faces. Test a fixed ordinary-population floor and explicitly compute every extra derivative introduced by copy-dependent source marks.
 
-PARALLEL_ACTIONS: test signed actual-cohort excess cancellation with every initial/terminal age face and source-rate dependence retained; then establish its relation to the SAME common spatial decoder. Test the exact nonconvex shifted-graph control interface, without inferring unproved energy from bulk coefficient bounds. Scalar SDO and all-dimensional coverage remain open.
+PARALLEL_ACTION: seek a signed or geometry-sensitive original transport quantity that tolerates TAS cancellation and still forces native overlap. PSC/SAO are concrete cancellation tests, not general native hypotheses.
 
-PARKED_FAILURES: one-profile upper source, ordinary absolute characteristic variation, generic dense support, independent endpoint freezing, instantaneous absolute cross-transport payment, and dividing the logarithmic decoder risk by a shrinking source age do not close the native gate. No target counterexample follows from these method calibrations.
+PARKED_FAILURES: generic absolute ballistic-fan payment is now REFUTED in its proposed scope. One-profile source, ordinary selected variation, dense support, independent endpoint freezing, and identifying physical decoder purity with copied purity do not close the gate. Finite phase points of opposite colors at one (t,x) need not have finite full receiving fibers there; isolated switches are not excluded by that topology alone.
 
 ## Publication and timing checkpoint
 
 The first ordinary non-force milestone was successfully published to `main` as `572fc43cbc669f0d78357a9a74655971cf309b3c`, full tree `1321881d2db45c8539a17811fb5fab8ccfb0f4b7`, observed at approximately 2026-11-08 22:39:04 UTC. Local and remote heads were reconciled. See [publication receipts](research/2026-11-08-endpoint-communication/publication_receipts.md).
 
-Second-milestone preparation observed at **2026-11-08 23:32:53 UTC**, 1 hour 26 minutes 25 seconds after the fixed start. The research window remains ACTIVE and the fixed deadline is unchanged. The new reviewed sources and navigation are local until an observed subsequent ref-update receipt; this preparation text does not itself claim their publication. The exact initial navigation is preserved in this window's inherited/ directory. New SAC signed-proxy and FRT receiver-transport candidates are being independently checked; they are not promoted by the fifteen-source reviewed index.
+Milestone two was successfully published as **d75e6a32c44c52886c3cbfe48525392a4cb4c5f2**, full tree `d0cbbb8d11979b18bcf32edec3622298152e396f`, with the successful non-force ref update observed at **2026-11-08 23:33:59 UTC**, 1 hour 27 minutes 31 seconds after the fixed start. Local and remote heads were verified equal. The research window remains ACTIVE and its fixed deadline is unchanged. The exact initial navigation is preserved in this window's inherited/ directory.
+
+Milestone three is locally prepared with thirteen further reviewed sources and their exact audits. Publication has not yet been observed at this checkpoint version. The window remains ACTIVE; the fixed deadline is unchanged.
 
 ## Exact target (unchanged)
 

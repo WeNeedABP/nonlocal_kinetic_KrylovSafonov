@@ -152,3 +152,135 @@ Target v1 remains unresolved. Entries below identify frozen written sources and 
 - Audit Git blob: `b01b1d595ea5a3c5436db83784edae4486617924`
 - Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary or proper-class scope.
 - Remaining obligation or exclusion: Retains a globally admissible extension and one bounded positive velocity-only weight common to all spacetime parameters; the general target supplies neither.
+
+## SAC
+
+- Source: [notes/cohort_signed_concave_deficit_age_cancellation.md](notes/cohort_signed_concave_deficit_age_cancellation.md)
+- Source Git blob: `6094c539846546fa32247ed72f1d06f110a75448`
+- Claim scope: An exact signed own-phase cohort identity cancels the old baseline before age division, retaining both age faces, true exits and nonnegative slack.
+- Audit: [audits/root_audit_signed_cohort_age_cancellation.md](audits/root_audit_signed_cohort_age_cancellation.md)
+- Audit Git blob: `6c87c451b9d2d04418223dd1ea69be99756fc691`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary, proper-class or method-obstruction scope.
+- Remaining obligation or exclusion: The concave phase proxy is not an identified common spatial decoder or Bayes perspective.
+
+## FRT
+
+- Source: [notes/scalar_fixed_receiver_transport_adjoint_gate.md](notes/scalar_fixed_receiver_transport_adjoint_gate.md)
+- Source Git blob: `40714eae0359dc7268d42569591b2318b7910b70`
+- Claim scope: A fixed original receiver test gives an exact signed spacetime transport identity; specified adjoint bounds pay its collision mean.
+- Audit: [audits/root_audit_fixed_receiver_transport.md](audits/root_audit_fixed_receiver_transport.md)
+- Audit Git blob: `a3c74d1f8334d230d19177b8e9e2d38065373789`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary, proper-class or method-obstruction scope.
+- Remaining obligation or exclusion: General measurable rows need not satisfy the receiver-adjoint estimate, and absolute transport is not bounded.
+
+## ACR
+
+- Source: [notes/affine_tilt_exact_center_rectification_interface.md](notes/affine_tilt_exact_center_rectification_interface.md)
+- Source Git blob: `236a015a344cc3013c25c4a30ca64613631cc1a2`
+- Claim scope: A predictable actual center control exactly removes affine-tilt position feedback at every mesh step; paid energy and reference overlap would transfer a common component.
+- Audit: [audits/root_audit_exact_center_rectification.md](audits/root_audit_exact_center_rectification.md)
+- Audit Git blob: `958fe34924096c2cbd998d195f736934fc98b737`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary, proper-class or method-obstruction scope.
+- Remaining obligation or exclusion: Uniform reference seed and control-energy tightness remain additional unpaid premises.
+
+## BFD
+
+- Source: [notes/ballistic_receiver_fan_negative_curvature_debit.md](notes/ballistic_receiver_fan_negative_curvature_debit.md)
+- Source Git blob: `3dd64119a0eeee9748fd4d15459f6ac83d0ea616`
+- Claim scope: The original source and positive full tails give a necessary negative-curvature debit on an off-contact ballistic fan, in all dimensions and orders.
+- Audit: [audits/root_audit_ballistic_negative_curvature_debit.md](audits/root_audit_ballistic_negative_curvature_debit.md)
+- Audit Git blob: `3dfd4d50568f8f56d41e9ede2ba783650713fe92`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary, proper-class or method-obstruction scope.
+- Remaining obligation or exclusion: TAS disproves a general uniform absolute payment of that debit. A signed or geometry-sensitive replacement is required.
+
+## IAT
+
+- Source: [notes/invariant_receiver_adjoint_threshold.md](notes/invariant_receiver_adjoint_threshold.md)
+- Source Git blob: `432a27249c509a6d2e77e7b49036b6727772e3ca`
+- Claim scope: One fixed invariant kernel and receiver test defeat a bounded positive-L1 adjoint estimate at sigma>=1; below one any common bounded invariant weight pays the stated commutator test.
+- Audit: [audits/root_audit_invariant_receiver_adjoint.md](audits/root_audit_invariant_receiver_adjoint.md)
+- Audit Git blob: `0e955648c0b91ae619dc3c402ef77928ed79ab94`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary, proper-class or method-obstruction scope.
+- Remaining obligation or exclusion: The obstruction is instantaneous, with growing profile suprema; no native source-bounded counterexample or general adjoint Lp bound is asserted.
+
+## RVA
+
+- Source: [notes/relative_velocity_curvature_absorption.md](notes/relative_velocity_curvature_absorption.md)
+- Source Git blob: `57b73b881978fc0aaf528de5b8e9bd12d38e7182`
+- Claim scope: An explicit relative lower-Hessian assumption absorbs negative curvature and proves original receiving-cylinder coverage for a proper class, including fixed finite velocity rank.
+- Audit: [audits/root_audit_relative_velocity_curvature.md](audits/root_audit_relative_velocity_curvature.md)
+- Audit Git blob: `8b436be0da6d63e23b50f8f3658b5b8bb4098e0f`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary, proper-class or method-obstruction scope.
+- Remaining obligation or exclusion: The relative shape premise is additional. SCC and TAS refute its generic pointwise or unweighted fan substitutes.
+
+## SCC
+
+- Source: [notes/source_compatible_saddle_curvature_calibration.md](notes/source_compatible_saddle_curvature_calibration.md)
+- Source Git blob: `66e8758d03a4442b815fed069db318a53efeaa0f`
+- Claim scope: Bounded smooth stationary zero-source solutions at one fixed ellipticity tuple have unbounded balanced positive and negative curvature at a receiver.
+- Audit: [audits/root_audit_source_compatible_saddle_obstructions.md](audits/root_audit_source_compatible_saddle_obstructions.md)
+- Audit Git blob: `1df18a90470d81a3f1e0ae264b730d1f826972c9`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary, proper-class or method-obstruction scope.
+- Remaining obligation or exclusion: A method counterexample only; the profiles are uniformly Lipschitz and their fixed-fiber curvature is integrable.
+
+## TAS
+
+- Source: [notes/transport_aligned_saddle_fan_curvature_obstruction.md](notes/transport_aligned_saddle_fan_curvature_obstruction.md)
+- Source Git blob: `48975e8b05bb4e0d80439146d27d3e27dba9b5bb`
+- Claim scope: The exact kinetic shear of SCC has divergent absolute curvature on an entire original ballistic fan, with fixed bounded seed, fixed full height and both zero source signs.
+- Audit: [audits/root_audit_source_compatible_saddle_obstructions.md](audits/root_audit_source_compatible_saddle_obstructions.md)
+- Audit Git blob: `1df18a90470d81a3f1e0ae264b730d1f826972c9`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary, proper-class or method-obstruction scope.
+- Remaining obligation or exclusion: The original collision cancels exactly. The target estimate is not refuted; complementary height is fixed.
+
+## PSC
+
+- Source: [notes/actual_proximal_shear_covariance.md](notes/actual_proximal_shear_covariance.md)
+- Source Git blob: `bc2b2605cce1decbf737a4c9561fc2789debd7e5`
+- Claim scope: A specified quadratic-core shear class has exact covariance of genuine global minimizer sets and affine actual common-noise endpoints, yielding conditional quantitative occupation domination.
+- Audit: [audits/paired_trace_audit_actual_proximal_shear_covariance.md](audits/paired_trace_audit_actual_proximal_shear_covariance.md)
+- Audit Git blob: `4ed772b8169f6f447393a49ca5bbe21ff8411b2e`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary, proper-class or method-obstruction scope.
+- Remaining obligation or exclusion: Canonical translation-equivariant selection, common core localization and original-domain coverage are additional premises.
+
+## SAO
+
+- Source: [notes/transport_aligned_saddle_actual_occupation.md](notes/transport_aligned_saddle_actual_occupation.md)
+- Source Git blob: `449fc05319ae611154f029e2078d4925fbb7b1f9`
+- Claim scope: The same bounded TAS fields have an explicit uniform common finite-height component under their actual proximal occupations despite their divergent distinct straight-fan cost.
+- Audit: [audits/paired_trace_audit_actual_proximal_shear_covariance.md](audits/paired_trace_audit_actual_proximal_shear_covariance.md)
+- Audit Git blob: `4ed772b8169f6f447393a49ca5bbe21ff8411b2e`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary, proper-class or method-obstruction scope.
+- Remaining obligation or exclusion: This reconciles one calibration; arbitrary native position feedback is not shear covariant.
+
+## SST
+
+- Source: [notes/cohort_spatially_tested_signed_deficit_transport.md](notes/cohort_spatially_tested_signed_deficit_transport.md)
+- Source Git blob: `a1f4cb33246c46e91ee7025f03de11093632ce1b`
+- Claim scope: A positive actual path-segment measure supplies a spatially tested signed cohort identity; its first velocity moment is paid at sigma>1.
+- Audit: [audits/root_audit_spatial_signed_cohort_transport.md](audits/root_audit_spatial_signed_cohort_transport.md)
+- Audit Git blob: `b2a839bfcad9034b4820216106fd7cced4b90cd8`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary, proper-class or method-obstruction scope.
+- Remaining obligation or exclusion: Only a one-sided signed own-phase test is controlled; copied Bayes information and communication remain unpaid.
+
+## RTC
+
+- Source: [notes/raw_tsc_cohort_decoder_and_copy_current_gate.md](notes/raw_tsc_cohort_decoder_and_copy_current_gate.md)
+- Source Git blob: `63823e2abd360d50e506a018ab3124928fd72626`
+- Claim scope: On the RAW actual TSC law, conditional full curvature gives old-plus-cohort physical decoder error C sqrt(alpha/h), hence o(h) when h=alpha^theta and theta<1/3.
+- Audit: [audits/scalar_audit_raw_tsc_cohort_decoder.md](audits/scalar_audit_raw_tsc_cohort_decoder.md)
+- Audit Git blob: `cb8bdba0f5221bc36066de803f5848c192ceefc9`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary, proper-class or method-obstruction scope.
+- Remaining obligation or exclusion: This recovers and sharpens an existing physical interface; it does not identify TSC Q with MRP P, pay copied refitting, or produce an affine velocity carrier.
+
+## SAG
+
+- Source: [notes/scalar_selected_budget_attractive_guard.md](notes/scalar_selected_budget_attractive_guard.md)
+- Source Git blob: `efea87e6596996837aed7bb3bed14f910930e049`
+- Claim scope: Actual smooth attractive fans can converge to an unconditional spatial atom while all listed selected-path budgets remain bounded.
+- Audit: [audits/root_audit_attractive_selected_budget_guard.md](audits/root_audit_attractive_selected_budget_guard.md)
+- Audit Git blob: `d79ee2f4e0dbd27bbbee6ba04a4903db495eff4f`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary, proper-class or method-obstruction scope.
+- Remaining obligation or exclusion: The original off-contact upper source diverges; this is not a source-compatible native or target counterexample.
+
+TAS preserves its exact prior label-only version in [notes/versions/transport_aligned_saddle_fan_curvature_obstruction.55099a5c4497.md](notes/versions/transport_aligned_saddle_fan_curvature_obstruction.55099a5c4497.md), blob `55099a5c449742f9193ede71bbe86b6947a2bdd7`. Its old abbreviation TSC is not the inherited sign-controlled TSC law. SST also has a separately labeled same-author reconstruction; the independent review above is the root audit.

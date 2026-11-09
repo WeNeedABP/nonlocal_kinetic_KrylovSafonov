@@ -70,9 +70,9 @@ The later IWE example has the common weight q=1, even at every radial cutoff, bu
 
 This correction closes OPEN-5 only. Spacetime-dependent, parameter-dependent, unbounded or merely local weights are not included, and the unrestricted target supplies no common invariant weight. No historical source or audit was changed. The former navigation bytes are preserved in this window's [inherited RESULTS](../../research/2026-11-08-endpoint-communication/inherited/docs/research/RESULTS.md).
 
-## Reviewed continuation, 8 November 2026
+## Reviewed continuation, 8–9 November 2026
 
-The [current window overview](../../research/2026-11-08-endpoint-communication/README.md) and [version-specific source index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) record fifteen checked auxiliary or proper-class sources. The strongest new proper-class conclusion is AFC's finite-original-value spatial coverage from paired source and uniform off-contact velocity curvature. The strongest actual-cohort comparison is BST's buffered decoder transfer beyond the finite-proposal clock scale. The scalar image-defect gate, native off-contact transport payment and inter-tag communication remain open. These results do not change the unrestricted target status.
+The [current overview](../../research/2026-11-08-endpoint-communication/README.md) and [version-specific index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) record 28 checked auxiliary, proper-class or method-obstruction sources. SCC/TAS exclude general absolute ballistic-fan curvature payment with a fixed-tuple bounded zero-source calibration. PSC/SAO give actual common occupation for the same calibration. AFC and RVA are additional-shape coverage results; ACR is a conditional exact-control interface. SAC/SST supply signed own-phase age cancellation and actual transport measures. RTC recovers physical raw-law decoder error o(age), while copied fidelity and refitting remain unpaid. These advances do not add a complete unrestricted theorem or a new target refutation. Earlier Holder-regime counts and historical proof scopes remain unchanged.
 
 ## Version and reuse discipline
 

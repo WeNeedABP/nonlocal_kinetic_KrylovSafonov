@@ -6,18 +6,20 @@ The inherited 4 November sources remain at commit `63db8e10ba659bfc621ec38b95b4e
 
 The [exact target](TARGET.md) is unchanged. The [recovered source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) identifies the written proof/audit versions. “Audited” below means the recorded scoped written review; recovery and matching hashes do not formally verify a proof.
 
-## Current continuation: paired source, actual laws and the remaining transport cost
+## Current continuation: signed source transport and copied-information comparison
 
-The active window's fixed deadline and publication state are in [checkpoint](../../checkpoint.md). Fifteen new reviewed sources, with exact proof/audit versions, are indexed in [the 8 November window](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md).
+The fixed deadline and observed publication state are in [checkpoint](../../checkpoint.md). The [current exact index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) contains **28 reviewed sources**, each with its frozen proof and scoped audit.
 
-- **SCJ/SDO/ICC:** scalar endpoint jumps remain possible with only an upper source; the native paired lower source excludes that calibration. A small total singular image defect suffices for overlap. Curvature controls inverse center compression at sigma>=1, not spatial expansion.
-- **PAV/UL/AFC:** two-sided original source controls affine velocity tilts for arbitrary measurable even rows. AFC propagates finite ORIGINAL values across a spatial interval without proximal convexity or smooth winners. Its uniform off-contact full-curvature and separated velocity-potential hypotheses are additional and remain unproved for general native profiles.
-- **CEC/CWD:** actual energy-capped center controls preserve measure class and have their own source ledger. Actual exponential center work controls smooth endpoint derivatives under a compatible relative derivative bound and a common stop. Ordinary absolute characteristic variation alone still permits SCJ's endpoint jump.
-- **CT/IC/OC:** the exact common-flight trace retains signed cross transport. Optimizing the common flight gives a positive pressure whose local cap also pays lifespan; bounded simultaneous envelopes force pressure of order alpha^-1. A native integrated upper payment is missing. IC remains a shrinking-strip method calibration.
-- **ESH/DCT/BST:** finite source histories have exponential weighted budgets. A buffered common spatial decoder transfers to actual source cohorts at ages of order sqrt(log b/b), using stable increment bounds with fully recomputed feedback. The old error is not o(age), and inter-tag communication remains open.
-- **ISR:** OPEN-5's scope guardrail is resolved. CIW's common-invariant-weight bilinear form is compatible with IWE's infinite pointwise square-sector cost. The inherited full theorem retains its common velocity-only bounded positive weight, global extension, and matching complete audit. This supplies no general invariant weight.
+- **SCC/TAS:** bounded smooth zero-source fields at one fixed ellipticity tuple disprove generic pointwise curvature absorption and unweighted absolute ballistic-fan payment. The profiles remain uniformly Lipschitz. No target counterexample follows.
+- **PSC/SAO:** exact genuine-selector shear covariance produces affine actual endpoints and explicit common occupation. This holds for the SAME TAS calibration, despite its distinct divergent straight-fan curvature. General position feedback is still unpaid.
+- **FRT/BFD/RVA:** fixed-receiver signed identities and the necessary original fan debit are valid. RVA closes finite-locus coverage under a relative velocity-shape assumption, including fixed finite velocity rank. The source does not imply that premise.
+- **SAC/SST:** signed own-phase cohort excess cancels the old baseline with all age and exit faces retained. SST provides the actual positive segment measure and, above order one, a paid first velocity moment. The proxy-to-common-decoder/Bayes identification is open.
+- **RTC:** the RAW actual TSC law has physical old/cohort decoder error C sqrt(alpha/h), giving o(h) for h=alpha^theta, theta<1/3. This recovers a physical interface with a direct conditional-curvature proof. The copied populations, cross-refitting and positive RSC copy-information residue remain separate. TSC Q is not MRP P.
+- **AFC/ACR/CEC/CWD:** proper-class coverage and actual-control/work interfaces retain their additional shape, reference seed, energy, derivative and common-stop hypotheses.
+- **SCJ/SAG/SDO/ICC and CT/OC:** selected work alone permits jumps or atoms if a source sign is absent; a quantitative scalar image defect remains sufficient but unpaid. Common-flight pressure and its local-time trace still require signed native upper payment.
+- **ISR/IAT:** OPEN-5 is reconciled, while the invariant receiver-adjoint obstruction is separately explicit. No general common invariant weight or adjoint Lp bound is asserted.
 
-Current executable tests: retain the original rows in a fixed-receiver spacetime transport identity; identify the exact unpaid receiver-fan curvature integral; and test signed own-phase cohort excess cancellation before age division. The same actual observable, source law, true exits, and all time/age faces must survive. The all-dimensional native overlap problem remains separate from the scalar gate. Historical scopes below are retained.
+NEXT: compare copied information and refitting on the SAME raw actual law, retaining every time, age, copy and source-selection face; test a fixed ordinary-population floor. In parallel seek a signed or geometry-sensitive source quantity that allows TAS cancellation yet forces native finite-height overlap. Do not revive the now-refuted universal absolute fan-curvature estimate. Historical scopes below remain unchanged.
 
 ## Latest recovered frontier
 

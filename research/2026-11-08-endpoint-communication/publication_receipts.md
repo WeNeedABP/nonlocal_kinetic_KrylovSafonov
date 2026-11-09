@@ -13,4 +13,14 @@ The fixed research window is 2026-11-08 22:06:28 UTC to 2026-11-09 06:06:28 UTC.
 - Local exact commit reconstruction and local/remote branch reconciliation were verified afterwards. The local index retains the full inherited tree, including unmaterialized historical blobs.
 - Scope: six new auxiliary mathematical sources, four scoped audits, exact source index, current-window navigation, five exact inherited navigation backups, and corresponding root navigation updates. The complete authoritative target and historical proof sources were preserved.
 
+## Milestone two
+
+- Parent: `572fc43cbc669f0d78357a9a74655971cf309b3c`.
+- Published commit: `d75e6a32c44c52886c3cbfe48525392a4cb4c5f2`.
+- Full tree: `d0cbbb8d11979b18bcf32edec3622298152e396f`.
+- Message: `Advance paired-source coverage and buffered actual-law decoder estimates`.
+- Successful non-force ref update with the expected parent; observed clock immediately afterwards: **2026-11-08 23:33:59 UTC**.
+- The returned remote commit was reconstructed byte for byte locally, its hash verified, and local main/origin-main refs reconciled. A subsequent remote ref read confirmed the same head.
+- Scope: 29 task-owned changed/new paths, including nine further independently reviewed mathematical sources, matching audits, an exact RESULTS navigation backup, and live navigation updates. The reviewed index now contains fifteen sources. The full indexed tree was compared against every inherited non-navigation blob, and the authoritative target block was checked byte for byte.
+
 Subsequent receipts will be recorded only after an observed successful ref update. A preparation checkpoint is not a publication receipt.
