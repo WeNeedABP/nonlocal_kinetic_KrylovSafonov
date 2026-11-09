@@ -7,11 +7,11 @@
 
 **Target unresolved; fixed window ACTIVE, 08:23:21–16:23:21 UTC.** Sources and exact reviews are in the [current index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md).
 
-The target remains open at a spatial communication or complete signed-current estimate on the same actual law. The most concrete current objects are ASR's genuine source-chain conductance and MRA's untagged second-resolvent increment acting on the actual copy-variance field. A lower conductance bound or a signed bound with a paid fine face would be substantive closure; neither is proved. The fixed Student collision clock itself is no longer listed as missing.
+The unrestricted target remains open at a full signed-current estimate or a lower spatial communication estimate on the same native law. The active potential calculation must align the coefficient energy with a genuine kinetic copy, preserve a positive corrected uncertainty, and pay its moving-cutoff, covariance and spatial boundary terms. A scalar identity, an ordinary refit estimate, or a bounded potential alone is insufficient.
 
-The next actions are to test the actual source-gain commutator without differentiating the rough row, determine whether ASR repairs any earlier short-flight transfer loss, and retain genuine temporal Fisher/transport information beyond GDT's unit spatial debit. FPRC supplies the exact conditional rectangle closure if such a signed potential is obtained. Preserve all true cap/source faces, prior identities and fixed-tuple target quantifiers.
+The next concrete actions are to test the endpoint-minimum coefficient-energy comparison inherited from the factorized-kernel proof against TSA/CTJ, retain the exact constants in the signed correction, and test whether the native folded-field relation pays the surviving PSO action. ASR's lower conductance question remains a separate alternative. FPRC supplies a conditional rectangle closure after an actual matching signed inequality and fine face are proved. Preserve full receiving tails, true cap/source records and the fixed-tuple target quantifiers.
 
-Paid interfaces include ordinary receiving traces, SAP's reserved-source prior alignment, CPB's actual classical transport, EBT's own source trace, RSE's complete scale energy and ASR's all-event native conductance. These do not authorize an off-prior kinetic test or a copied-resolvent commutation. The exact fixed Student collision bound is already paid (FSS); its full mixed transport flux remains.
+The source-time commutator and quantitative ordinary refit gates are now paid in SCW/QSR. PSO shows why they do not imply a vanishing optimal-loss second resolvent action for the general actual-source class. A successful use of this route must exploit the additional native field/curvature structure. The pure-velocity cutoff primitive LCP and covariance identity CTJ have separate, explicit unpaid spatial/matrix faces.
 
 ## Inherited 9 November reduction (before the new window)
 

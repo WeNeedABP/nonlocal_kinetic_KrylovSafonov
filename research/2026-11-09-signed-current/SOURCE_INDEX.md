@@ -1,6 +1,6 @@
 # Exact sources and scoped reviews — 9 November 2026
 
-Target remains unresolved. Forty-three frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
+Target remains unresolved. Sixty-one frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
 ## OPRT
 
 FILE: [notes/ordinary_posterior_cadlag_receiving_trace.md](notes/ordinary_posterior_cadlag_receiving_trace.md)
@@ -349,11 +349,11 @@ FILE: [notes/smooth_rows_do_not_give_uniform_terminal_overlap.md](notes/smooth_r
 
 SOURCE_HASH: `6477dda19c893a9588353ae1c56801d02188d3b2`
 
-SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Conditional on the explicitly inherited finite invariant-measure input, smooth finite-shell projected rows do not have a uniform terminal overlap from the same smooth compact initial density.
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Smooth finite-shell projected rows do not have a uniform terminal overlap from the same smooth compact initial density. The inherited finite invariant-measure input has now been separately reconstructed in this window.
 
 REVIEW: [audits/root_audit_smooth_projected_terminal_overlap.md](audits/root_audit_smooth_projected_terminal_overlap.md), blob `70ea2f1084d0a035ef4af63d5969ba237af25350`.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The finite invariant theorem remains an identified inherited input. This is a generic projected-law obstruction, not a common-profile native counterexample or target refutation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The finite invariant theorem is checked in root_audit_finite_shell_invariant_input.md below. The separate RLO path/reset passage remains its own input. This is a generic projected-law obstruction, not a common-profile native counterexample or target refutation.
 
 READ_NEXT: Source exact hypotheses and final remaining-obligation section.
 
@@ -595,7 +595,272 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: A lower conductance estimate for this actual 
 
 READ_NEXT: Source exact hypotheses and final remaining-obligation section.
 
+## SCW
+
+FILE: [notes/actual_source_commutator_and_copied_birth_time_regularity.md](notes/actual_source_commutator_and_copied_birth_time_regularity.md)
+
+SOURCE_HASH: `6cb0c6842ea7db8081ee4385c8851b937975a7bb`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The exact killed-source commutator gives copied birth-time absolute continuity and an O(h) capped resolvent commutator without differentiating the rough row.
+
+REVIEW: [audits/root_audit_source_commutator_and_birth_time.md](audits/root_audit_source_commutator_and_birth_time.md), blob `8a39743035a3eac1ebe9efde28690abfd0ce4011`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The first-source killing is G-J, not G minus the incoming rate. No O(h squared) second increment or regularity of the actual continued phase is inferred.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## ZPM
+
+FILE: [notes/zero_posterior_energy_copied_prior_motion_addendum.md](notes/zero_posterior_energy_copied_prior_motion_addendum.md)
+
+SOURCE_HASH: `98252cc00103465c28f91f899c270fa3888badf6`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A finite-state example has zero ordinary posterior energy but a nonzero copied-prior second action.
+
+REVIEW: [audits/receiving_trace_audit_zero_energy_prior_motion.md](audits/receiving_trace_audit_zero_energy_prior_motion.md), blob `9f6190ef09a7e62ac3155deb1cb47b60fbf200d4`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This is an abstract prior diagnostic without kinetic transport or a full stable tail. PSO below supplies a genuine kinetic optimal-posterior diagnostic, still without native folded-field structure.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## BTR
+
+FILE: [notes/ballistic_transfer_revisit_with_native_source_trace.md](notes/ballistic_transfer_revisit_with_native_source_trace.md)
+
+SOURCE_HASH: `79ce327941117bc4ad881ad4c76b4b9ef5045ffb`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A rare product source gains its rate in the spatial birth-classification error, but its actual receiving refit and selected terminal risk keep a different normalization.
+
+REVIEW: [audits/coefficient_audit_rare_source_spatial_birth_refit.md](audits/coefficient_audit_rare_source_spatial_birth_refit.md), blob `b8cc55a004748df30d9fbb870739add472e205b5`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The remaining D divided by the rare rate is not removed by ASR. The inherited two-row OEG test cannot be treated as a common-field law or applied to an arbitrary Borel decoder.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## CMN
+
+FILE: [notes/conditional_marginal_tensor_potential_and_fine_face.md](notes/conditional_marginal_tensor_potential_and_fine_face.md)
+
+SOURCE_HASH: `7f96b16c3936fb297c9f8263bb946223730e0f36`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Conditional velocity-density normalization gives a convex tensor potential and nonnegative binary polarization with a paid native fine face.
+
+REVIEW: [audits/native_audit_conditional_marginal_tensor_potential.md](audits/native_audit_conditional_marginal_tensor_potential.md), blob `ddff359038bf7d61f83589212085d065afeeac61`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Its weight can be much smaller than the physical density. A comparable reference restores weight comparison but leaves the spatial reference score and arbitrary-contrast absorption unpaid.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## MNT
+
+FILE: [notes/marginal_normalized_entropy_full_transport_interface.md](notes/marginal_normalized_entropy_full_transport_interface.md)
+
+SOURCE_HASH: `846e7fbb8352994709658b15d6c10bb46e2e766e`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The complete marginal-normalized entropy identity retains the mixed transport terms and the physical marginal flux.
+
+REVIEW: [audits/coefficient_audit_marginal_normalized_transport.md](audits/coefficient_audit_marginal_normalized_transport.md), blob `f396937933ae0b2a276d39f18faf1a69780ae5a7`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The term involving v times the spatial marginal gradient minus the physical velocity flux derivative is not paid by CPB. First moments cannot be assumed when sigma is at most one.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## TFC
+
+FILE: [notes/temporal_gaussian_fisher_commutator_and_fine_face.md](notes/temporal_gaussian_fisher_commutator_and_fine_face.md)
+
+SOURCE_HASH: `6fdd85f463629c88adff51386fee6708c09c94bf`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The exact temporal Gaussian Fisher ledger retains coefficient gradients, Hessian terms and full outer contributions. A product-birth calculation tests instantaneous gain.
+
+REVIEW: [audits/coefficient_audit_temporal_fisher_identity.md](audits/coefficient_audit_temporal_fisher_identity.md), blob `ffb9b99fa9c59c23a7b3cc6767f9f90775c4910c`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The displayed one-sided single-density bounds do not give a signed binary Fisher inequality or the missing kinetic gain.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## NSB
+
+FILE: [notes/natural_cutoff_tensor_positive_shell_boundary.md](notes/natural_cutoff_tensor_positive_shell_boundary.md)
+
+SOURCE_HASH: `6fe4667b43f26549738c5c23b7d86673f90c0df0`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The natural-scale normalized tensor potential has a positive shell term; a radial logarithmic oscillation has unbounded positive variation over shrinking scales.
+
+REVIEW: [audits/root_audit_natural_cutoff_shell.md](audits/root_audit_natural_cutoff_shell.md), blob `9f4be75b06920cd2e78e6ec0a4859e2d0c8aced2`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This is a fixed-prior potential diagnostic. LCP below retains the outer action and gives a different linear primitive with damping.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## QSR
+
+FILE: [notes/quantitative_copied_source_refit_from_time_regular_birth.md](notes/quantitative_copied_source_refit_from_time_regular_birth.md)
+
+SOURCE_HASH: `021ee2f2971ff65903a2f6c544bf7c9f722fa710`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Actual time-regular product births and a fixed positive copy give quantitative birth and scale posterior refit squares O(h to the power 1+gamma), with exact initial, postbirth and cap records.
+
+REVIEW: [audits/coefficient_audit_quantitative_copied_source_refit.md](audits/coefficient_audit_quantitative_copied_source_refit.md), blob `d28f0e74530d62b6d820fd4c82a4ea82fb80d3a9`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original immutable tags are required for the proved colorwise source-time estimate. A Borel birth recoloring is not automatically covered; a small refit square does not erase the second-prior action.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## PSC
+
+FILE: [notes/product_birth_scores_control_short_actual_age_current.md](notes/product_birth_scores_control_short_actual_age_current.md)
+
+SOURCE_HASH: `03efad28fe1f52d423ce4253a6cde9c6dc1738c4`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A genuine product receiver yields a short actual-age copied current bound with polynomial copy-scale constants and a native fine face along sufficiently fast age schedules, for every stable order.
+
+REVIEW: [audits/coefficient_audit_product_birth_actual_age_current.md](audits/coefficient_audit_product_birth_actual_age_current.md), blob `746dad0025c0e1ec9986a3142fbdf33c74a66f63`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete source action divided by age and the changing-age derivative remain. A fast schedule does not provide the mean-age cancellation by itself.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## BBF
+
+FILE: [notes/ballistic_binary_fisher_native_fine_face_and_full_ledger.md](notes/ballistic_binary_fisher_native_fine_face_and_full_ledger.md)
+
+SOURCE_HASH: `bb782dd31ae58a21c4fd68c99c57ecc4234668ba`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Gaussian binary Fisher information has a uniform risk-log-risk fine bound in the stated covariance directions; the complete ballistic ledger fixes the sign and all coefficient terms.
+
+REVIEW: [audits/receiving_trace_audit_ballistic_binary_fisher.md](audits/receiving_trace_audit_ballistic_binary_fisher.md), blob `6d1bd857a4cbe534583a49354a80f8ff86792537`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The favorable cancellation produces risk minus Fisher rather than an automatically positive risk-plus-potential. The binary Hessian difference has no general favorable sign; the Student variant keeps its wider horizontal flux.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## SLP
+
+FILE: [notes/sublinear_overlap_linear_tensor_potential.md](notes/sublinear_overlap_linear_tensor_potential.md)
+
+SOURCE_HASH: `7879700e381e7b3ac2a2572ad3c697e79888163c`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A fixed small monomial overlap has a linear physical-flux potential, exact weighted scalar heat identity, arbitrary-contrast positive third contraction, and a native fine bound by a positive power of risk.
+
+REVIEW: [audits/native_audit_sublinear_overlap_and_linear_cutoff.md](audits/native_audit_sublinear_overlap_and_linear_cutoff.md), blob `5e377b1f5b5673b3adb3a3754caa2dd9aafa11c8`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The matching matrix derivative is covariance divergence. The scalar identity does not pay the Student mixed transport or identify a genuine kinetic copy-age derivative.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## LCP
+
+FILE: [notes/linear_cutoff_outer_primitive_and_native_damping.md](notes/linear_cutoff_outer_primitive_and_native_damping.md)
+
+SOURCE_HASH: `fc6eb0f145a41cbe499c9b1626c0ff8db733769b`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. An explicit signed outer-action primitive cancels interior cutoff variation and remains positive at a fixed small heat-to-cutoff ratio. Natural normalization leaves favorable damping and a fine-observation shell source.
+
+REVIEW: [audits/native_audit_sublinear_overlap_and_linear_cutoff.md](audits/native_audit_sublinear_overlap_and_linear_cutoff.md), blob `5e377b1f5b5673b3adb3a3754caa2dd9aafa11c8`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Its E(0) is zero pure-velocity heat with the same other spatial observation. A moving spatial copy changes this boundary and adds a derivative; the scalar damped identity is not a kinetic closure.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## TSA
+
+FILE: [notes/two_slope_stable_auxiliary_flow_and_energy_interface.md](notes/two_slope_stable_auxiliary_flow_and_energy_interface.md)
+
+SOURCE_HASH: `8fb435cafe4fab800edaa3892540d08d269b0fa7`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A two-slope stable copy has a positive full physical commutator and a positive, phase-coercive auxiliary generator; exact label dissipation exposes its shifted-prior interface.
+
+REVIEW: [audits/root_audit_two_slope_auxiliary_flow.md](audits/root_audit_two_slope_auxiliary_flow.md), blob `e2805bf40243f52b66501e954071cd695fdbf228`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The vertical coefficient energy requires an actual comparison to this common auxiliary flow. A naive elliptic stable covariance has a sign-changing transport commutator. Its corrected sign is preserved in v2.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## FJL
+
+FILE: [notes/finite_jump_sublinear_overlap_linear_label_identity.md](notes/finite_jump_sublinear_overlap_linear_label_identity.md)
+
+SOURCE_HASH: `7b4cfd3d0219ede91650e08e6b8a9e1a28367142`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The small-power linear potential has a global full-jump gradient-Bregman identity and coercive sign at an aligned mark, without an infinitesimal approximation.
+
+REVIEW: [audits/coefficient_audit_finite_jump_sublinear_identity.md](audits/coefficient_audit_finite_jump_sublinear_identity.md), blob `768360d946d4eb3f9c3d216acfff5e7df9b1f57a`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted rows have infinitely many distinct mark labels. Their separate derivatives do not sum to a bounded common-flow potential. Factorized rows are already a proved restricted class in the inherited research.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## PSR
+
+FILE: [notes/periodic_actual_source_second_resolvent_test.md](notes/periodic_actual_source_second_resolvent_test.md)
+
+SOURCE_HASH: `8f917f560f1fcf41b868c7738746a5b7e46fce31`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A smooth periodic actual kinetic row and genuine product birth retain a nonzero first-order second resolvent increment on a fixed smooth copied test. The microscopic mean is exactly the negative stable energy.
+
+REVIEW: [audits/root_audit_periodic_actual_source_resolvent.md](audits/root_audit_periodic_actual_source_resolvent.md), blob `943015cb1268ad42a0dc9c4140a051b77b6be14f`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The generic-test construction alone does not use a current optimal posterior. PSO proves that stronger statement below. Neither supplies the original shrinking native field budget.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## PSO
+
+FILE: [notes/actual_source_optimal_posterior_second_increment.md](notes/actual_source_optimal_posterior_second_increment.md)
+
+SOURCE_HASH: `4c9c87d0b9046441de799182cc14574cc4e430f0`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. For stable order between one and two, the same genuine kinetic source family has a strictly positive limiting MRA second-prior action on its CURRENT optimal copied loss. Uniform copied-test correctors, quadratic refits and every source/cap edge are retained.
+
+REVIEW: [audits/native_audit_actual_source_optimal_posterior_second_increment.md](audits/native_audit_actual_source_optimal_posterior_second_increment.md), blob `d07ee36a0af9936ca6bd271404d0a0e0ab92b910`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This excludes payment from source-time regularity and posterior optimality alone. It is not a target counterexample: no common native folded field with vanishing fixed-horizon budget is supplied.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## CDF
+
+FILE: [notes/covariance_domain_oblique_boundary_flux.md](notes/covariance_domain_oblique_boundary_flux.md)
+
+SOURCE_HASH: `b7ad92029c8732bb23db81b093ee22a2f68f6b43`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The covariance conservation equation has nonnegative, generally positive flux on oblique rank faces, while the paid pure-velocity face is characteristic. A determinant cutoff retains a singular debit.
+
+REVIEW: [audits/receiving_trace_audit_covariance_domain_flux.md](audits/receiving_trace_audit_covariance_domain_flux.md), blob `96ae57f0da32bf2d5faab464d8305c5ba5b6fb82`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This is conditional covariance geometry. Backward characteristics from the pure-velocity face are possible; their Jacobian and amplification, rather than mere existence, need control.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## CTJ
+
+FILE: [notes/covariance_transport_and_linear_label_jensen_gap.md](notes/covariance_transport_and_linear_label_jensen_gap.md)
+
+SOURCE_HASH: `fc1c2b70cc772bb32d4d8de868738af9bc837bd2`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The exact conditional covariance continuity equation, a quantitative linear-label Jensen gap, and a jointly concave quadratic-label correction have been reconstructed. The correction has a paid absolute-overlap fine face.
+
+REVIEW: [audits/root_audit_covariance_transport_and_jensen_gap.md](audits/root_audit_covariance_transport_and_jensen_gap.md), blob `0ebe7e842d6c2a8c3a7f54fed13c87b832d136f8`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Its signed corrected-functional differential inequality remains to be proved for the same full current. Bounded label ratios, covariance faces, full stable weights and all-mark alignment are separate obligations.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
 ## Provenance and supporting review
+
+FILE: [audits/root_audit_finite_shell_invariant_input.md](audits/root_audit_finite_shell_invariant_input.md)
+
+SOURCE_HASH: `7d73579edfeb6f256525f1607515239b9a10006d`
+
+SUMMARY: Separate reconstruction of the exact inherited finite-shell invariant densities, microscopic product limit and singularity selection. This removes the uninspected invariant-input premise of the current STO review; native kinetic/classical compatibility is still absent.
+
+FILE: [audits/periodic_resolvent_energy_numerical_check.md](audits/periodic_resolvent_energy_numerical_check.md)
+
+SOURCE_HASH: `67e5ff07d6809bfb4490c2fbc4232a2564d0ed95`
+
+SUMMARY: Recorded finite Fourier computation confirming the analytic periodic energy identity. Numerical support is separate from the written PSR/PSO proofs.
+
 
 FILE: [notes/local_velocity_provenance_addendum.md](notes/local_velocity_provenance_addendum.md)
 
@@ -653,6 +918,9 @@ These preserve exact prior bytes; their historical status wording is not a curre
 | [versions/selected_actual_age_binary_spatial_decoder_v1.md](versions/selected_actual_age_binary_spatial_decoder_v1.md) | `7dc527ad2878160fa81a29d8d5c48322a9ead078` | Preserved prior version/navigation |
 | [versions/selected_actual_age_binary_spatial_decoder_v2.md](versions/selected_actual_age_binary_spatial_decoder_v2.md) | `2b2ccc112fb34b1c46fcc5eb53e3ce50350bd2cd` | Preserved prior version/navigation |
 | [versions/hidden_first_source_age_resolvent_and_exact_faces_v1.md](versions/hidden_first_source_age_resolvent_and_exact_faces_v1.md) | `14f73cd6bcb6f9dfef3ed070f031a0d6ec2eef09` | Preserved prior version |
+| [versions/ballistic_binary_fisher_native_fine_face_and_full_ledger_v1.md](versions/ballistic_binary_fisher_native_fine_face_and_full_ledger_v1.md) | `0056b7d58770f72ad4b4b033277f8afc41756653` | Preserved prior source version |
+| [versions/quantitative_copied_source_refit_from_time_regular_birth_v1.md](versions/quantitative_copied_source_refit_from_time_regular_birth_v1.md) | `1968d156266d0977333a25f3358c49f6b57d9b89` | Preserved prior source version |
+| [versions/two_slope_stable_auxiliary_flow_and_energy_interface_v1.md](versions/two_slope_stable_auxiliary_flow_and_energy_interface_v1.md) | `9699019619216ac1234683dba9e260eced823696` | Preserved prior source version |
 | [inherited/README.md](inherited/README.md) | `6c499b419f2b9f7f629544950948f7afed0e7f5e` | Preserved prior version/navigation |
 | [inherited/SUMMARY.md](inherited/SUMMARY.md) | `59050f7c736c8f982e3a7ae7756a082b857e88ca` | Preserved prior version/navigation |
 | [inherited/checkpoint.md](inherited/checkpoint.md) | `584f887648ac632c95a20806224f85c4b5b7cea8` | Preserved prior version/navigation |

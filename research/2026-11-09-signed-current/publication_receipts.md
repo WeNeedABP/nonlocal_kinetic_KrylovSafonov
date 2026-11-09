@@ -34,3 +34,11 @@
 - The first non-force ref update timed out. An explicit reread showed the old head; an expected-parent retry succeeded. A further independent ref read confirmed the new commit on main.
 - Local main and origin/main agree at this commit. Unreviewed active drafts were excluded and preserved.
 - The target is still unresolved. This is an active research milestone within the unchanged eight-hour window, not an execution boundary.
+
+## Fourth reviewed milestone — 12:24 UTC
+
+- Commit: `d668cf5796ab84d8f59e6d7bbbf85898c2344822`; tree `92b89ecffc84ce6f4cfe49878503e3e7815889bc`; parent `e321a200496f5af06f0e1deaec43fa0261955643`.
+- Commit timestamp: 2026-11-09 12:24:33 UTC. Remote `main` independently reread at 12:24:52 UTC and matched the new commit.
+- Thirty-five selected task files; forty-three indexed scoped source/review records. Exact target block and fixed deadline verified unchanged.
+- Non-force update used the verified expected parent. The reconstructed local commit hash and index tree match GitHub exactly.
+- Research remains active; later source/audit work is not part of this frozen milestone.
