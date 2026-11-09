@@ -22,11 +22,11 @@
 
 ## Active continuation — 8 November 2026
 
-The fixed eight-hour window runs from **2026-11-08 22:06:28 UTC to 2026-11-09 06:06:28 UTC**. [Current overview](research/2026-11-08-endpoint-communication/README.md), [62 exact source/review records](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md), [checkpoint](checkpoint.md), [observed publication receipts](research/2026-11-08-endpoint-communication/publication_receipts.md). Research remains active.
+The fixed eight-hour window runs from **2026-11-08 22:06:28 UTC to 2026-11-09 06:06:28 UTC**. [Current overview](research/2026-11-08-endpoint-communication/README.md), [76 exact source/review records](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md), [checkpoint](checkpoint.md), [observed publication receipts](research/2026-11-08-endpoint-communication/publication_receipts.md). Research remains active.
 
-**The unrestricted target remains open.** MAS aligns an exact segment tensor with the complete tilted row on the same weighted population. SCS pays the true smooth receiving refit at its full source rate. MQC supplies a finite-quadratic/infinite-linear source protocol with a favorable exact square, while RBP gives all revealed birth bins one weighted prior and retains their spatial label reaction. EAS/FAR/AGF provide normalized scalar birth estimates, including every scalar order with AGF's explicit signed flux gauge. CAT supplies an all-dimensional smoothed tensor and its exact signed defect.
+**The unrestricted target remains open.** Actual smooth sources now retain finite positive information clocks and their true receiving refits. STP/BVS/QVE reduce the native logarithmic pressure to the original spatial current through an exact signed comparison; the improved error is H^(-sigma) at every positive copy floor. TSF pays two genuine source receptions and the actual temporal increment, leaving a precise signed free-flight trace whose upper bound would give communication.
 
-The central unresolved step is a **signed temporal upper bound for the live copied coefficient current**, using those source/refit terms while retaining the original core and tail. Birth scores do not automatically survive positive age. CCA/SGC establish common original-source overlap only with the additional shifted-covariant hypothesis. Exact method obstructions and all historical scopes remain in the source index; none is a counterexample to the target.
+The full-forward-action convex quotient FQM has a rigorous convolution/de Bruijn lemma, but its uncolored version loses the colored action and the common-row colored repair can be infeasible. FQS excludes the separate exponent-one repair while retaining density-power potentials as an active test. FQC and GTO sharply limit particular absolute-derivative and covariance-sign shortcuts. All are scoped auxiliary results; no complete theorem or target counterexample follows.
 
 ## Latest recovered frontier
 

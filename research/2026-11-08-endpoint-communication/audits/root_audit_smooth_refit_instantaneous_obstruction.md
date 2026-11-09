@@ -1,0 +1,16 @@
+# Root audit: instantaneous smooth-refit obstruction and its temporal debit
+
+Date: 2026-11-09 UTC. Reviewer: `/root`.
+
+Reviewed the full IRF note, `notes/smooth_source_refit_instantaneous_current_obstruction.md`, frozen blob `544486f847b9bffc2f1df555d93b35a1579c6145`, with its MC/FMC provenance and SCS source definitions. The root requested a test of the exact source/refit comparison and a native temporal check; the displayed construction and its proof were supplied by `/root/paired_trace`.
+
+The periodic posterior and coefficient algebra were recomputed. The conditional covariance is exactly `-delta z(1-epsilon^2 z_2)/2`. Its contribution is linear in epsilon, whereas the FULL favorable jump square is quadratic. Period integration gives the constants and signs in IRF6--7. The lower bound on the positive Fourier factor K follows from the nonzero stable characteristic function, with no product-copy assumption.
+
+The finite-box approximation retains both signed current terms. Fixed-copy relative scores give an integrable `min(|w|^2,1)` envelope uniformly in the prior. Interior periodic convolution, then removal of small-probability boundary/copy-tail events, gives the stated Cesaro limit. Moving the two spatial anchors is continuous under the same positive-copy envelope. The resulting single finite prior has a common smooth state row and a common spatial field with exact tag values and zero velocity curvature.
+
+The exact kinetic dilation keeps every structural parameter fixed, scales the risk trivially, and scales the complete original residual current by `n^sigma`. The SCS fixed-point channel is applicable as an auxiliary source to these rows even though they are not native TSC rows. At time zero its incoming weighted prior is exactly the original finite prior. Its actual receiving refit, additive information-loss gap and source current have the stated bounded masses. Hence the proposed fixed-width instantaneous comparison fails with the original negative square already included. The result is stronger only in this source-specific sense than the inherited generic covariance obstruction.
+
+The temporal exclusion was checked separately. The scalar speed time change constructs an actual kinetic law with row `k_h`; its ODE coefficients are locally Lipschitz in position and its stable path is locally bounded. The fixed velocity tube has positive probability by finite large-jump suppression and the small-jump L2 maximal estimate. On that event the actual path crosses the whole field transition. Therefore the integrated transport variation is at least one on a fixed positive-probability event. Kinetic scaling gives IRF20, and the exact SCS likelihood floor transfers the same nonnegative path debit to its complete row, giving IRF21.
+
+**NO GAP FOUND in the stated auxiliary obstruction and temporal lower bound.** This is not a target counterexample: its actual field variation stays bounded below on the shrinking block and cannot satisfy a native vanishing variation budget. It rules out the specified instantaneous source/refit absorption, including after any fixed extra multiple of the negative jump square, while leaving a signed native temporal estimate open.
+

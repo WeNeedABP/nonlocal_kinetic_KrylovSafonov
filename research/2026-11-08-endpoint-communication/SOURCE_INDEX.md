@@ -633,3 +633,143 @@ The NAE scalar full-flux identity, MC/FMC covariance obstruction and NDF/LTF aut
 - Audit Git blob: `0d17ccecf39bb517db3118e598c86fe17b783adc`
 - Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and review limitations remain in the audit.
 - Remaining obligation or exclusion: The revealed spatial label source is generally nonzero and retained. A complete physical row needs its postreceiver label correction. Infinite-clock terminal labels and positive-age propagation are not established.
+
+## IRF
+
+- Source: [notes/smooth_source_refit_instantaneous_current_obstruction.md](notes/smooth_source_refit_instantaneous_current_obstruction.md)
+- Source Git blob: `544486f847b9bffc2f1df555d93b35a1579c6145`
+- Claim scope: An exact smooth-source/refit obstruction retains the full negative jump square and defeats the stated instantaneous absorption; its genuine transport variation stays bounded below.
+- Audit: [audits/root_audit_smooth_refit_instantaneous_obstruction.md](audits/root_audit_smooth_refit_instantaneous_obstruction.md)
+- Audit Git blob: `0a07e68c50e335d38e161f1986b4d11591746c91`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: It is excluded by the native vanishing temporal budget and is not a target counterexample.
+
+## AHC
+
+- Source: [notes/absolute_flux_hessian_critical_clock_obstruction.md](notes/absolute_flux_hessian_critical_clock_obstruction.md)
+- Source Git blob: `e96d014824a32e60108e98137f04795aecbd0059`
+- Claim scope: For every scalar stable order, absolute domination of the copied full localized flux Hessian requires a critical c/tau clock.
+- Audit: [audits/root_audit_absolute_flux_critical_clock.md](audits/root_audit_absolute_flux_critical_clock.md)
+- Audit Git blob: `34ec2f9e991313235cc9fd88567afef5d7ad15c2`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: This is an absolute derivative bound at a point prior, not a lower bound on a colored current; inherited GRC clock provenance is retained.
+
+## SSB
+
+- Source: [notes/transport_compatible_shear_and_velocity_score_barrier.md](notes/transport_compatible_shear_and_velocity_score_barrier.md)
+- Source Git blob: `fd2f0be8d07c8838e725963d479cd1e592a0636c`
+- Claim scope: The exact transport-compatible shear preserves x+tau v and cannot improve the physical velocity relative scores beyond the original kinetic-copy scale.
+- Audit: [audits/paired_trace_audit_transport_compatible_shear.md](audits/paired_trace_audit_transport_compatible_shear.md)
+- Audit Git blob: `76d56f6800b80118daac13a41153ed35febc2a0d`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: It is a derivative-certificate guard. Identical tag laws still have zero current.
+
+## STP
+
+- Source: [notes/student_smoothing_temporal_log_gap_and_native_faces.md](notes/student_smoothing_temporal_log_gap_and_native_faces.md)
+- Source Git blob: `4e9be74162b202664b30ab3cc0cda9405ffb64a2`
+- Claim scope: A fixed Student observation has an exact signed temporal log-gap identity with all faces; native curvature pays its fine smoothing error while logarithmic pressure moves to its explicit transport covariance.
+- Audit: [audits/scalar_audit_student_temporal_log_gap.md](audits/scalar_audit_student_temporal_log_gap.md)
+- Audit Git blob: `405d8dbbad781b1ddb31f5134228e8cc729b819b`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: The signed covariance has no upper bound. The complete row and the same physical population are retained.
+
+## VSC
+
+- Source: [notes/variable_smooth_complement_finite_positive_clock.md](notes/variable_smooth_complement_finite_positive_clock.md)
+- Source Git blob: `a17ac2810883eba6b28662007a690e74e66a2593`
+- Claim scope: One actual changing smooth-source protocol has infinite added activity, finite quadratic likelihood cost, finite positive information clock, positive terminal L2 likelihood and two retained coercive refit/gap terms.
+- Audit: [audits/root_audit_variable_smooth_positive_clock.md](audits/root_audit_variable_smooth_positive_clock.md)
+- Audit Git blob: `7947b642a8de19abc79e981caeec10d9a0412bf9`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: The changing observation derivative remains, and its generic born current still costs 1/tau.
+
+## BVS
+
+- Source: [notes/broad_velocity_observation_signed_spatial_current.md](notes/broad_velocity_observation_signed_spatial_current.md)
+- Source Git blob: `c77a8da6001003fd21ad3bdf1e1a70b9a60273e4`
+- Claim scope: A broad velocity observation compares its genuine signed transport covariance to the original spatial current, uniformly through positive fine floors with all physical/copy faces.
+- Audit: [audits/root_audit_broad_velocity_signed_comparison.md](audits/root_audit_broad_velocity_signed_comparison.md)
+- Audit Git blob: `137b486a585d19a4b0edc1bee3d68bf48beda8ba`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: This returns the original spatial-current gate; it does not bound either positive part. QVE separately sharpens the information exponent.
+
+## GSC
+
+- Source: [notes/gamma_scale_compensation_and_quadratic_clock.md](notes/gamma_scale_compensation_and_quadratic_clock.md)
+- Source Git blob: `3b2c90e5e1776f86cadb201ab2497de05e02608d`
+- Claim scope: Gamma observation scale evolution has an exact actual source cancellation; bounded stable capacity forces H^sigma=O(r), and finite quadratic cost forces H^sigma=o(r).
+- Audit: [audits/cohort_audit_gamma_scale_compensation.md](audits/cohort_audit_gamma_scale_compensation.md)
+- Audit Git blob: `20ced843a1dc2999f1a0d12c58e030f21f4fbc17`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: The original row and transport remain. No all-shape relative-score theorem or actual current divergence is asserted.
+
+## KAO
+
+- Source: [notes/common_core_kato_action_overlap.md](notes/common_core_kato_action_overlap.md)
+- Source Git blob: `2a13744f476899e5960f238adb97df4578149c9b`
+- Claim scope: The inherited KQH exponential-action method is refitted to CCA stopped profiles and a proved common reference occupation, with an explicit inverse moment and common-mass constant.
+- Audit: [audits/root_audit_kato_action_overlap_interface.md](audits/root_audit_kato_action_overlap_interface.md)
+- Audit Git blob: `321af03141ae92f2ff967ba6c9bd76a19c94c4df`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: Original profile/source compatibility, reference overlap and the additional action bound remain separate premises; the Kato method itself is inherited.
+
+## QVE
+
+- Source: [notes/quadratic_velocity_erasure_and_critical_tail.md](notes/quadratic_velocity_erasure_and_critical_tail.md)
+- Source Git blob: `ae6486a799a14bd0bbc48131d3a8719e0e87e778`
+- Claim scope: Conditional Hellinger convexity and the actual weak-critical velocity tail give C_H<=C H^(-sigma), uniformly at positive and zero copy. Signed normalized-current comparison and fine native error vanish for H^sigma=alpha^(-1/2), eta=alpha^theta, every theta<1/2.
+- Audit: [audits/scalar_audit_quadratic_velocity_erasure.md](audits/scalar_audit_quadratic_velocity_erasure.md)
+- Audit Git blob: `df93c0d94497f3868568ae1be121acf941107528`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: The ordinary zero-copy sqrt(alpha) decoder was already in RTC. No upper bound for the original spatial current follows.
+
+## FQM
+
+- Source: [notes/forward_action_convex_quotient_and_colored_copy_gate.md](notes/forward_action_convex_quotient_and_colored_copy_gate.md)
+- Source Git blob: `adf32f4b731ff034355e5b2afb07989ad928c2c3`
+- Claim scope: A fixed finite-weight full-forward-action convex quotient has a unique minimizer, convolution contraction and a true Gaussian dissipation inequality; an exact periodic witness has zero quotient but positive full colored current.
+- Audit: [audits/root_audit_forward_action_convex_quotient.md](audits/root_audit_forward_action_convex_quotient.md)
+- Audit Git blob: `f86a1cd1106b3c17984090043ae66a58f4c97be9`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: Preserving both colors with one receiving row can be infeasible after copying. The witness is periodic and lacks native common-field budgets.
+
+## FQS
+
+- Source: [notes/separate_color_perspective_minima_current_obstruction.md](notes/separate_color_perspective_minima_current_obstruction.md)
+- Source Git blob: `7bcbec636dcbc3e14fd894529466f6a7068a99f7`
+- Claim scope: Separate exponent-one forward-action minima are solved exactly; their true Gaussian derivative can be O(r^2) while the full signed current is positive of order r^(-sigma), already at positive copy age.
+- Audit: [audits/root_audit_separate_color_minima.md](audits/root_audit_separate_color_minima.md)
+- Audit Git blob: `cde1844df33aa0fd865f260fc5d4d4ab1aad2a40`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: This excludes that perspective repair, not density-power potentials with 1<p<2 and their retained density-gradient terms.
+
+## TSF
+
+- Source: [notes/two_source_flight_native_temporal_trace.md](notes/two_source_flight_native_temporal_trace.md)
+- Source Git blob: `df02722e5b0d204c4f8293b20a1d6e918068852d`
+- Claim scope: Two genuine sources have a paid age-averaged actual second-POST decoder and temporal increment. Their explicit free two-source comparison overlaps, forcing an order-one signed free/actual field trace under native failure.
+- Audit: [audits/root_audit_two_source_free_flight_trace.md](audits/root_audit_two_source_free_flight_trace.md)
+- Audit Git blob: `0f7b2f42c2e1079941b09c5ae71fccf5e2d7a759`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: The signed upper trace is open. Oblique terminal forecast differences are not the live vertical curvature budget; no actual density or common semigroup is inferred.
+
+## FQC
+
+- Source: [notes/finite_quadratic_convolution_scale_negligibility.md](notes/finite_quadratic_convolution_scale_negligibility.md)
+- Source Git blob: `e6520c5ba80ee67d1dd808f7e2d68cdf441a55a5`
+- Claim scope: Any fixed deterministic even convolutional source with finite quadratic mark action is negligible at the stable copy scale; its convolved point-prior stable derivative still has L1 size asymptotic to c/r.
+- Audit: [audits/cohort_audit_finite_quadratic_convolution_scale.md](audits/cohort_audit_finite_quadratic_convolution_scale.md)
+- Audit Git blob: `787744a8daf1418348f5a8613c1389e153c6cd1d`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: This extends GSC beyond Gamma but concerns absolute derivatives only. Uniformity over varying protocols requires action-tail equiintegrability.
+
+## GTO
+
+- Source: [notes/gaussian_transport_covariance_order_and_score_barrier.md](notes/gaussian_transport_covariance_order_and_score_barrier.md)
+- Source Git blob: `292a7918331e7506a0f2acca2da6bcd88c4a6a4c`
+- Claim scope: Every Gaussian covariance path making its extra information correction nonpositive obeys transported PSD order; preserving a small fine spatial blur retains physical-velocity score costs at the kinetic-copy scale.
+- Audit: [audits/root_audit_gaussian_transport_covariance_order.md](audits/root_audit_gaussian_transport_covariance_order.md)
+- Audit Git blob: `b3b5644b2e1e7ecb2ff68421751397b4e0ecac15`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: It concerns sign-favorable Gaussian corrections and a relative-score certificate, not an actual current lower bound or all signed cancellations.

@@ -32,25 +32,24 @@ The saved PWS calibration shows that full receiving fibers, finite path budgets 
 
 ## Reviewed progress in this active window
 
-Sixty-two scoped sources have version-specific written reviews in [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md). The unrestricted target remains unresolved.
+Seventy-six scoped sources have version-specific written reviews in [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md). The unrestricted target remains unresolved.
 
-- MAS aligns the exact segment tensor with its complete actual tilted row on the same weighted population; direct TSC drift retains at least half its curvature margin.
-- SCS builds a positive smooth complementary source and pays the TRUE receiving refit at full source rate, with a smaller positive clock. Its unsmoothed original core and tail remain.
-- MQC gives one variable-radius protocol, no population-selection jumps, an exact favorable additive source square, and a positive terminal L2 likelihood with finite quadratic but infinite linear clock. RBP gives all birth bins one weighted prior and a true no-added-event floor, while retaining the revealed spatial source and complete-row label correction.
-- EAS/FAR give scalar normalized revealed birth bounds; AGF reaches every scalar order using an explicit outer constant gauge, strict mark range p<1+sigma and native rate alpha^(2sigma/(1+2sigma)). The globally signed receiving complement and gauge noninvariance remain. FBC's hidden-birth bound is unnormalized.
-- CAT supplies all-dimensional compactly smoothed annular tensors and an exact signed stable-type defect with paid raw-field action. Its copied posterior commutator and signed square remain.
-- CAP/LHP/RIC/LCV/CSM pay faces, actual source clocks, long-history native pressure, raw curvature, live variation and bracket. The remaining signed copied coefficient covariance requires a temporal upper bound.
-- CCA/SGC close original-source common occupation only under the extra shifted-covariant premise. JSC, LSR, TSL and SCC/TAS are scoped method obstructions, not target counterexamples. All inherited flux/Fourier/covariance provenance is retained.
+- MAS/SCS/VSC align complete actual rows with their weighted tensors and true smooth refits; VSC has finite quadratic and positive information clocks and retained coercive terms despite infinite source activity.
+- STP/BVS/QVE preserve all signed faces and return logarithmic pressure to the original spatial current. QVE gives the full H^(-sigma) positive-copy erasure and native eta=alpha^theta for theta<1/2. RTC already supplied the ordinary zero-copy sqrt(alpha) decoder.
+- TSF pays two true source receptions and the actual temporal increment after averaging the second source age. Its explicit free two-mark kernel overlaps, leaving one exact signed free/actual field trace to bound from above.
+- FQM gives full-action convex minimization, convolution contraction and Gaussian dissipation, with an exact uncolored/colored feasibility guard. FQS solves separate exponent-one minima and shows their dissipation does not pay their current. Density-power variants remain active.
+- AHC/GSC/FQC and SSB/GTO isolate critical absolute-derivative and specified covariance-sign limitations. FQC requires a fixed finite-action protocol; uniform families need equiintegrable action tails. These are not target counterexamples.
+- EAS/FAR/AGF, CAT, RBP and CCA/SGC retain their earlier literal-birth, tensor/defect, label-source and proper-class scopes. KAO's method is inherited from KQH and still requires reference overlap and the additional action premise.
 
 ## Workers and current executable actions
 
 Active workers: /root/scalar_endpoint, /root/paired_trace, /root/cohort_decoder. Root owns shared navigation, audits and publication.
 
-NEXT_ACTION: derive or sharply test the signed temporal comparison of the full original-row current with its smooth true birth, using SCS or RBP receiving refit. Preserve the original negative jump square, core plus full tail, label source and all physical/copy faces. Instantaneous purity and bare absolute flux derivatives do not suffice.
+NEXT_ACTION: derive a signed native upper estimate for TSF15, the free two-source endpoint minus the genuine second POST endpoint tested on the SAME raw common field. The actual temporal increment and receiving errors are already paid. Retain oblique terminal forecast differences instead of replacing them by live vertical curvature.
 
-PARALLEL_ACTION: check which proposed current absorptions fail even after the true source/refit debits are retained, and then identify the exact additional native temporal term needed. Continue to distinguish inherited MC/FMC instantaneous obstructions from any strengthened source-specific guard.
+PARALLEL_ACTION: derive a density-power full-forward-action occupation estimate. Keep its negative core entropy, exact Gaussian Hessian, full-tail term and changing normalized mark-weight variation. A generic old-row tensor obstruction does not automatically apply after full-action minimization.
 
-PARKED_FAILURES: generic absolute fan payment, generic normalized tensor-potential telescoping, automatic birth-score propagation, and the specified short focusing/merging protocol. A scalar positive localized flux is not a faithful local process, and its gauge complement is not discarded.
+PARKED_FAILURES: automatic positive-age score propagation; generic absolute fan or flux payment; instantaneous purity/refit absorption; uncolored or separate exponent-one potential payment of the colored current; the specified short focusing/merging protocol. No failed method is a target counterexample.
 
 ## Publication and timing checkpoint
 
@@ -62,7 +61,9 @@ Milestone three was successfully published as **b75bed24aa77e18000fc362db3b72038
 
 Milestone four was successfully published as **0bbcb0527b028388a551ffbe413a52cc7886b89e**, full tree `5d03c8a90e376a5867d00ca1caa2d042a8c2328f`, with an expected-head non-force update observed at **2026-11-09 01:58:51 UTC** (elapsed 3 hours 52 minutes 23 seconds). It adds 22 reviewed sources, for 50 indexed source/review records, and exact provenance addenda. All 101 materialized inherited non-navigation files and the exact target were verified unchanged. Local and remote heads were reconciled. Research remains ACTIVE under the fixed 06:06:28 UTC deadline.
 
-Milestone five is locally prepared with twelve additional reviewed sources, for 62 indexed records. Preparation clock: **2026-11-09 02:58:20 UTC**. Publication is not yet observed in this version; research remains ACTIVE under the unchanged deadline.
+Milestone five was successfully published as **ecc198dd9e9e81d9d08346ee52c3d8bd94c8b780**, full tree `0ad8b5909f327e28b4168058afc380b1acbcc5e6`, with the expected-head non-force update observed at **2026-11-09 03:00:56 UTC** (elapsed 4 hours 54 minutes 28 seconds). It adds twelve reviewed sources, for 62 indexed records. All 104 materialized inherited non-navigation files and the exact target were verified unchanged. Local and remote heads were verified and reconciled. Research remains ACTIVE under the fixed 06:06:28 UTC deadline.
+
+Milestone six is locally prepared with fourteen additional reviewed sources, for 76 indexed records. Preparation is in the active fixed window; no successful publication of this milestone is asserted in this version. The 06:06:28 UTC deadline is unchanged.
 
 ## Exact target (unchanged)
 

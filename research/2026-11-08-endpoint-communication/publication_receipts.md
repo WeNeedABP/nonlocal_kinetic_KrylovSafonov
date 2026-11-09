@@ -41,3 +41,14 @@ Subsequent receipts will be recorded only after an observed successful ref updat
 - The remote full-tree hash matched the complete local sparse-index tree. All 101 materialized inherited non-navigation files matched their original blob identities, and the authoritative target block was unchanged.
 - The exact commit object was reconstructed locally and main/origin-main reconciled. A post-update remote ref read is recorded by the execution tools.
 - Research continues under the fixed deadline. This post-publication receipt will be included in the next ordinary milestone.
+
+## Milestone five — observed publication
+
+- Commit: `ecc198dd9e9e81d9d08346ee52c3d8bd94c8b780`.
+- Parent: `0bbcb0527b028388a551ffbe413a52cc7886b89e`.
+- Full tree: `0ad8b5909f327e28b4168058afc380b1acbcc5e6`; exactly matched local `git write-tree --missing-ok`.
+- Expected-head, non-force main update succeeded at observed **2026-11-09 03:00:56 UTC**; elapsed **4 hours 54 minutes 28 seconds** from the fixed start.
+- Remote head re-read after the update matched; exact Git commit object and local main/origin-main were reconciled.
+- Thirty-two task-owned paths: twelve new main sources and their scoped audits plus current navigation, for 62 indexed records.
+- All 104 materialized original non-navigation files and authoritative target blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50` remained unchanged. The complete inherited tree was retained.
+- The fixed deadline remains **2026-11-09 06:06:28 UTC**. This is a mid-window publication; substantive research continues. This receipt was written after the successful update and is pending the next publication.

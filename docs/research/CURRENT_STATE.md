@@ -6,18 +6,18 @@ The inherited 4 November sources remain at commit `63db8e10ba659bfc621ec38b95b4e
 
 The [exact target](TARGET.md) is unchanged. The [recovered source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) identifies the written proof/audit versions. “Audited” below means the recorded scoped written review; recovery and matching hashes do not formally verify a proof.
 
-## Current continuation: same-population sources and the temporal covariance gate
+## Current continuation: signed spatial pressure and a native two-source trace
 
-The fixed deadline and observed publication state are in [checkpoint](../../checkpoint.md). The [current exact index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) has **62 scoped source/review records**; historical catalogs remain frozen.
+The fixed deadline and observed publication state are in [checkpoint](../../checkpoint.md). The [current exact index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) has **76 scoped source/review records**; historical catalogs remain frozen.
 
-- **MAS/SCS:** an exact segment tensor and a smooth complementary source can be formed on the SAME weighted population's COMPLETE admissible row. Direct native TSC drift retains a strict curvature margin. SCS pays the true receiving refit at full source rate with a smaller positive clock. The unsmoothed core and tail remain.
-- **MQC/RBP:** one radius protocol removes population-selection jumps and has a finite quadratic/infinite linear example with a favorable additive square. One aggregate likelihood with refreshed labels supplies a common weighted birth prior and a true coarse-risk floor. Its revealed spatial source and complete-row label correction are explicit, not zero by assumption.
-- **EAS/FAR/AGF/FBC:** scalar annular cusp bounds yield normalized revealed birth clocks. FAR includes the original localized full flux above order one; AGF reaches every scalar order by an explicit constant gauge, with a signed receiving complement and no gauge invariance claim. FBC separately controls an unnormalized hidden birth. Positive-age descendants remain different populations.
-- **CAT:** compactly smoothed annular tensors have positive finite-direction actual sources in every dimension. Their exact signed defect has paid raw-field action, while its receiver/posterior commutator and signed square remain.
-- **CAP/LHP/RIC/LCV/CSM:** all physical/copy faces, explicit source clocks, native logarithmic pressure, raw curvature, live variation and full bracket are paid. The central open quantity remains the signed copied coefficient covariance minus the retained jump square.
-- **CCA/SGC and guards:** common original-source annular budgets close overlap under the extra shifted-covariant premise. General state dependence lacks that continuation. JSC, LSR, TSL and SCC/TAS exclude only their stated method shortcuts. The original NAE/RAE flux, MC/FMC obstruction and NDF/LTF Fourier results retain their inherited provenance.
+- **MAS/SCS/VSC:** actual complete rows and weighted tensors align. The true smooth receiving refit is paid, and one variable protocol has finite quadratic and positive information clocks despite infinite source activity. Its original current and changing observation derivative remain.
+- **STP/BVS/QVE:** all physical/copy faces yield an exact signed reduction to the original spatial current. Conditional Hellinger erasure improves the uniform information error to H^(-sigma), with native eta=alpha^theta for every theta<1/2. This is still a necessary pressure statement, not its upper bound; RTC already had the zero-copy sqrt(alpha) decoder.
+- **TSF:** two true source receptions and the actual temporal increment are paid after age averaging. The free two-mark kernel overlaps. Native failure forces a signed free/actual common-field trace bounded below away from zero; its native upper bound is open.
+- **FQM/FQS:** the full-action quotient has a valid fixed-weight convolution/de Bruijn lemma. Uncolored constraints lose the original colored action, common-row colored constraints can be infeasible, and separate exponent-one minima have an exact positive-copy current obstruction. Density-power potentials remain a distinct test.
+- **AHC/GSC/FQC/SSB/GTO:** absolute derivative clocks, finite-quadratic convolution compensation and specified Gaussian/shear score repairs have precise limitations. These are method guards, not target counterexamples or universal current lower bounds.
+- **Preserved interfaces:** EAS/FAR/AGF scalar births, CAT's all-dimensional tensor/defect, RBP's label source, and CCA/SGC proper-class overlap retain their original scopes. KAO refits the inherited KQH exponential-action method; it does not prove that premise for arbitrary native rows.
 
-NEXT: use the true receiving refit in a signed temporal estimate for the full original-row current. Keep core plus tail, label reaction and all endpoints. Neither a birth-only bound nor a raw-field defect bound resolves this remaining step.
+NEXT: estimate the exact TSF signed trace or pay the density-power potential's changing mark weight, preserving original profiles, full rows, negative squares, and all time/copy faces.
 
 ## Latest recovered frontier
 
