@@ -1,6 +1,6 @@
 # Exact sources and scoped reviews — 9 November 2026
 
-Target remains unresolved. Twenty-three frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
+Target remains unresolved. Thirty frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
 ## OPRT
 
 FILE: [notes/ordinary_posterior_cadlag_receiving_trace.md](notes/ordinary_posterior_cadlag_receiving_trace.md)
@@ -315,6 +315,104 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: The coefficient action is weighted, not a ful
 
 READ_NEXT: Source final scope and the precise remaining interface.
 
+## TFV
+
+FILE: [notes/transported_fixed_velocity_observation_and_native_fine_face.md](notes/transported_fixed_velocity_observation_and_native_fine_face.md)
+
+SOURCE_HASH: `68c81526cb857e6d7cbc8a123e24260e9ea595f0`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The reflected kinetic copy started with fixed coarse velocity noise has an exact complete canonical-posterior ledger, a source-paid averaged fine face and a positive coarse face.
+
+REVIEW: [audits/root_audit_transported_fixed_velocity_observation.md](audits/root_audit_transported_fixed_velocity_observation.md), blob `005b59593cc8d38b0b29ef18da2b5391d128ece2`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The projection v+x/tau cancels the coarse noise. Pure velocity scores remain critical; the full signed current is not bounded.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## GCN
+
+FILE: [notes/galilean_coarse_noise_native_transport_identity.md](notes/galilean_coarse_noise_native_transport_identity.md)
+
+SOURCE_HASH: `b5ad7ba7e6e713ba0747922c84c97f1e9ae37e78`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The same-path Galilean observation preserves the actual classical transport action exactly and puts oblique derivatives on fixed coarse noise.
+
+REVIEW: [audits/receiving_trace_audit_galilean_coarse_native_transport.md](audits/receiving_trace_audit_galilean_coarse_native_transport.md), blob `b4b2bd6995b16ee9af08f70b2b84a01ecf807a63`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The directed operator commutes with the oblique derivative. No free hypocoercive commutator or transfer to unrelated observation priors follows.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## STO
+
+FILE: [notes/smooth_rows_do_not_give_uniform_terminal_overlap.md](notes/smooth_rows_do_not_give_uniform_terminal_overlap.md)
+
+SOURCE_HASH: `6477dda19c893a9588353ae1c56801d02188d3b2`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Conditional on the explicitly inherited finite invariant-measure input, smooth finite-shell projected rows do not have a uniform terminal overlap from the same smooth compact initial density.
+
+REVIEW: [audits/root_audit_smooth_projected_terminal_overlap.md](audits/root_audit_smooth_projected_terminal_overlap.md), blob `70ea2f1084d0a035ef4af63d5969ba237af25350`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The finite invariant theorem remains an identified inherited input. This is a generic projected-law obstruction, not a common-profile native counterexample or target refutation.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## FSC
+
+FILE: [notes/full_signed_current_fixed_oblique_student_obstruction.md](notes/full_signed_current_fixed_oblique_student_obstruction.md)
+
+SOURCE_HASH: `1d7fca5502087a1408d5a8aff9be88f4c0a78e99`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A three-atom Cauchy calibration gives a strictly positive leading 1/tau complete signed current with fixed oblique Student noise, while its fixed source square stays bounded.
+
+REVIEW: [audits/receiving_trace_audit_full_signed_fixed_oblique_current.md](audits/receiving_trace_audit_full_signed_fixed_oblique_current.md), blob `8168f163936b207a2f6d34477f061af45411cdef`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This frozen row/profile calibration has no paid temporal native source ledger. It excludes the stated instantaneous bound, not a same-law integrated closure.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## FST
+
+FILE: [notes/fixed_segment_tensor_native_coarse_refit.md](notes/fixed_segment_tensor_native_coarse_refit.md)
+
+SOURCE_HASH: `59d39643e1bcfea79a06556ecbedca48b80b5d34`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A fixed physical small-jump tensor becomes a bounded elliptic matrix label after fixed Student velocity smoothing. OPRT pays its coarse-posterior alignment, and the exact later covariance decomposition retains the full mixed transport flux.
+
+REVIEW: [audits/root_audit_fixed_segment_tensor.md](audits/root_audit_fixed_segment_tensor.md), blob `baf89d1be10cf4f3b69885ef78f44a949c05bd88`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The fixed-label covariance and the mixed space/velocity derivative remain. Gaussian smoothing gives finite label moments and an exact constant mixed flux, not positive full-phase diffusion.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## SAD
+
+FILE: [notes/selected_actual_age_binary_spatial_decoder.md](notes/selected_actual_age_binary_spatial_decoder.md)
+
+SOURCE_HASH: `e4a51c7f736f7bc47cd2fd042d2a0b1da3b7f3a9`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. One ordinary receiving-average binary decoder works on actual compact-source age records. For the global source-inflow baseline, arrival error is O(sqrt(D)) and birth error O(h sqrt(D)); h=D^theta, theta<1/2, makes their information difference o(h).
+
+REVIEW: [audits/root_audit_selected_actual_age_decoder.md](audits/root_audit_selected_actual_age_decoder.md), blob `a80d4a684f007fff6417123ea011fc3438cbe107`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The entire ordinary-population baseline has the separate local exponent (sigma+1)/(3sigma+2). Independent-copy fidelity, posterior-score transfer and source-equation test regularity are not proved.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## FVE
+
+FILE: [notes/focal_velocity_envelopes_preserve_one_sided_pucci.md](notes/focal_velocity_envelopes_preserve_one_sided_pucci.md)
+
+SOURCE_HASH: `822fc2352e80403f49c38a1b2f6f0076c3ea2be9`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Penalized focal velocity envelopes of one classical profile satisfy the exact one-sided nonkinetic Pucci inequalities with coefficient (L-t)^sigma and full-tail error O(epsilon p).
+
+REVIEW: [audits/native_audit_focal_velocity_envelope.md](audits/native_audit_focal_velocity_envelope.md), blob `38ccec55bac561585b9c64fb3bf04cdeeb9d1489`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The equation must hold at each actual winning source. The two envelopes are not compared; native payments have not been transferred to off-prior winners.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
 ## Provenance and supporting review
 
 FILE: [notes/local_velocity_provenance_addendum.md](notes/local_velocity_provenance_addendum.md)
@@ -341,6 +439,18 @@ SOURCE_HASH: `afef05daf281b620ea923b4cd6dd3ac830d7854e`
 
 SUMMARY: Actual output of the exact MHC calculation, independently reproduced in its audit.
 
+FILE: [experiments/fsc_cauchy_current_diagnostic.py](experiments/fsc_cauchy_current_diagnostic.py)
+
+SOURCE_HASH: `04769c237cec97473a4183db35a1c0d8b4d0e55e`
+
+SUMMARY: Numerical quadrature for FSC's analytically derived Cauchy current coefficient; this supports the written calculation and does not replace its proof.
+
+FILE: [experiments/outputs/fsc_cauchy_current_diagnostic.json](experiments/outputs/fsc_cauchy_current_diagnostic.json)
+
+SOURCE_HASH: `78401c89e341ce748d499ff1588252d5189576b5`
+
+SUMMARY: Recorded FSC diagnostic output. The small-separation ratio approaches the positive analytic coefficient.
+
 ## Preserved versions and inherited navigation
 
 These preserve exact prior bytes; their historical status wording is not a current instruction.
@@ -356,6 +466,10 @@ These preserve exact prior bytes; their historical status wording is not a curre
 | [versions/ordinary_posterior_stopping_time_version_v1.md](versions/ordinary_posterior_stopping_time_version_v1.md) | `941f8615e3adf089aa42256e526d6666a0e3a9ef` | Preserved prior version/navigation |
 | [versions/ordinary_posterior_stopping_time_version_v2.md](versions/ordinary_posterior_stopping_time_version_v2.md) | `d444564019610c59260ca6061ac762069427bf51` | Preserved prior version/navigation |
 | [versions/receiving_trace_audit_classical_prelimit_bridge_v1.md](versions/receiving_trace_audit_classical_prelimit_bridge_v1.md) | `89742f5e5a5a3d76e76d84ce40318a8458ff1c34` | Preserved prior version/navigation |
+| [versions/fixed_segment_tensor_native_coarse_refit_v1.md](versions/fixed_segment_tensor_native_coarse_refit_v1.md) | `d7975dbd69dc2dda8b70b19d01bb3b0a09f35fdd` | Preserved prior version/navigation |
+| [versions/galilean_coarse_noise_native_transport_identity_v1.md](versions/galilean_coarse_noise_native_transport_identity_v1.md) | `f138eb45d78b582b1d0d0c6842014952f8414774` | Preserved prior version/navigation |
+| [versions/selected_actual_age_binary_spatial_decoder_v1.md](versions/selected_actual_age_binary_spatial_decoder_v1.md) | `7dc527ad2878160fa81a29d8d5c48322a9ead078` | Preserved prior version/navigation |
+| [versions/selected_actual_age_binary_spatial_decoder_v2.md](versions/selected_actual_age_binary_spatial_decoder_v2.md) | `2b2ccc112fb34b1c46fcc5eb53e3ce50350bd2cd` | Preserved prior version/navigation |
 | [inherited/README.md](inherited/README.md) | `6c499b419f2b9f7f629544950948f7afed0e7f5e` | Preserved prior version/navigation |
 | [inherited/SUMMARY.md](inherited/SUMMARY.md) | `59050f7c736c8f982e3a7ae7756a082b857e88ca` | Preserved prior version/navigation |
 | [inherited/checkpoint.md](inherited/checkpoint.md) | `584f887648ac632c95a20806224f85c4b5b7cea8` | Preserved prior version/navigation |

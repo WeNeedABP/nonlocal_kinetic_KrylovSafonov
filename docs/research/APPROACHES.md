@@ -205,3 +205,13 @@ CPB recovers absolute transport and collision payment on the original classical 
 The current changed premise is exact source alignment plus separately paid classical transport. Test it in a reflected kinetic observation with fixed initial velocity noise, retaining its full signed current and oblique-versus-vertical score geometry. The separate CFC fixed-radius versus native-error gate is still open. LHV's local endpoint refinement credits older moment and decoder gains.
 
 Evidence: [current exact sources and reviews](../../research/2026-11-09-signed-current/SOURCE_INDEX.md). Historical proof and catalog bytes remain frozen.
+
+## A19 — Fixed coarse observations and actual source ages
+
+**What survived:** TFV gives an exact reflected-copy ledger and source-paid averaged fine face. GCN preserves the actual classical transport under its same-path Galilean transform. FST gives a fixed physical matrix label, its paid coarse alignment, and the complete remaining mixed flux. SAD supplies a common physical birth/arrival decoder at every age exponent below one half on its source-inflow baseline. FVE proves a one-sided focal-envelope Pucci inequality.
+
+**Where the extension stops:** the oblique observation retains critical pure velocity scores; FSC has a positive complete frozen signed current. Pure vertical smoothing instead leaves an indefinite mixed spatial/velocity derivative. SAD's physical decoder is not automatically stable under an independent copy. FVE's winners are new off-prior states. STO rules out generic projected-law overlap in its explicitly inherited invariant-measure scope, without addressing common-profile native compatibility.
+
+**Revisit when:** retain the full mixed flux in a fixed-label potential, derive a same-prior exponential source-age balance with its copied birth refit, or pay the classical focal winner comparison. None of these obligations is discharged by smooth approximating rows alone.
+
+**Evidence:** [exact current source/review index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md), entries TFV, GCN, STO, FSC, FST, SAD and FVE. Earlier source and audit bytes remain preserved.
