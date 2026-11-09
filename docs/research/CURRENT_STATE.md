@@ -6,18 +6,17 @@ The inherited 4 November sources remain at commit `63db8e10ba659bfc621ec38b95b4e
 
 The [exact target](TARGET.md) is unchanged. The [recovered source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) identifies the written proof/audit versions. “Audited” below means the recorded scoped written review; recovery and matching hashes do not formally verify a proof.
 
-## Current continuation: critical sources, positive receiving action and native spatial trace
+## Current continuation: finite-debit native current and a common pointwise row
 
-The fixed deadline and observed publication state are in [checkpoint](../../checkpoint.md). The [exact index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) has **85 scoped source/review records**; historical catalogs remain frozen.
+The [exact index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) has **94 scoped source/review records**. The fixed deadline and observed publication state are in [checkpoint](../../checkpoint.md).
 
-- **CSP/SIG:** one actual critical terminal law and measurable diagonal family retain native budgets despite terminal likelihood non-uniform-integrability. A combined entropy pays the changing Student scale with the true source gap and retains both refits. The original collision current and spatial commutator remain.
-- **LAR:** an explicit positive angular Laplace construction represents each complete smoothed colored collision action by a constant stable core and a finite-rate remainder in every dimension. This is a receiving identity; its transport term remains and its generic current clock is critical.
-- **SFT/TSF/RLE:** genuine source receiving and temporal budgets isolate exact signed free/actual traces. RLE quantifies retrospective overlap efficiency. No coadapted coupling or actual spatial density is inferred.
-- **FPC/FCT:** favorable censoring and common-field concave control retain actual native budgets, full curvature and paid branch changes. Remaining field-preserving jumps can still change spatial motion; censoring loses the outer lower stable bound.
-- **PQM/MCG:** power full-action entropy and radius estimates hold, but fixed finite weights fail the critical envelope and matched same-box constant cores can be infeasible. Generic full-phase Lebesgue occupation is excluded by inherited RLO/KCR examples, without resolving the native problem.
-- **Earlier sources:** STP/BVS/QVE, VSC/FQC/GTO, EAS/FAR/AGF, CAT/RBP and CCA/SGC/KAO keep all original scopes and additional premises.
+- **NBR/VSW:** every source, observation-scale, transport and native temporal error has a finite normalized debit. VSW also pays the entire less observed current using its vanishing weight and r0<=r1. One fully observed Student current and its source penalties remain at every sigma.
+- **PSR/PGT/HAR:** the Student Pearson channel is a genuine positive probability with the full stable tail. Its weighted transport estimate holds at every order. The complete collision action has an exact constant inner receiving core in an enlarged box; all colored rows and tails remain.
+- **FHC/FPR:** one common fixed-strip Hunt phase family carries the native folded constraints. FPR identifies an explicit continuous pointwise row independent of tag/history, with a summable O(alpha^2) debit. No uniform communication modulus follows.
+- **OST/SFT/TSF/RLE:** actual time-erased scalar occupation is now controlled without a velocity stop, but native same-time spatial traces and conditional hitting-time kernels remain unpaid. Earlier erased-time results are explicitly credited.
+- **Preserved scopes:** PQM/MCG/FQC/GTO are method guards; STP/BVS/QVE, scalar births, tensors and proper-class overlap retain their original hypotheses. No target counterexample or complete proof is present.
 
-NEXT: audit the exact positive Bessel/Yukawa source payment of the mixed transport, keeping the remaining critical collision clock and all native physical/copy faces. Continue the same-field spatial trace in parallel.
+NEXT: bound the signed normalized VSW30 covariance current with both negative squares and its additional Student penalty. Check the unchanged-law deterministic source split before differentiating any full-action potential across copy scales.
 
 ## Latest recovered frontier
 

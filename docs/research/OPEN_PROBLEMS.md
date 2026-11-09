@@ -4,11 +4,11 @@
 
 ## Active 9 November reduction
 
-The [85-source current index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) leaves the same core obligation: an upper bound for the signed native spatial communication trace or its equivalent information current. SFT gives a purely spatial one-source trace; TSF supplies the two-source phase trace; RLE states the quantitative overlap/displacement efficiency required. FPC/FCT pay actual field variation and branch changes, not spatial displacement of field-preserving jumps.
+The [94-source index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) reduces the information route to one precise original signed current. VSW28 forces logarithmic pressure after all source, scale, transport, less observed current and native errors have been paid. VSW30 expresses that current using PSR's single finite receiving mark law, with a constant stable negative square, a finite-mark negative square and the exact colored covariance. Prove an upper estimate for its SIGNED normalized integral, preserving the extra Student source penalty. The generic C H^(-sigma)r estimate remains nonintegrable.
 
-CSP now supplies the actual critical terminal law, and SIG pays the changing Student scale with its source gap. LAR preserves each full smoothed collision action through a positive finite-rate receiving representation. The next constructive test uses a Bessel/Yukawa source identity to pay the mixed transport; the remaining generic collision clock is still C/tau and must not be integrated as finite.
+FPR supplies an explicit common continuous pointwise row and a fixed-strip Hunt family with the full native field ledger. Its alpha-dependent modulus does not imply uniform overlap. A deterministic source split on one unchanged physical law is the next interface to check for fixed-time potential estimates.
 
-PQM's changing mark-weight diagonal remains a distinct open route. MCG excludes only an exact constant matched core in the same box. Inherited RLO/KCR examples exclude generic full-phase Lebesgue occupation without native common-field hypotheses. All full tails, true POST futures, complete rows, negative squares and physical/copy faces remain mandatory.
+The equivalent SFT/TSF spatial trace remains open. OST's unstopped time-erased occupation and MFC's moving-frame AC do not supply its conditional physical-time kernel or the decoder's Eulerian temporal variation. All complete tails, actual POST values, true source histories and moving physical/copy faces remain part of the obligation.
 
 ## OPEN-1 — Native finite-height spatial overlap
 

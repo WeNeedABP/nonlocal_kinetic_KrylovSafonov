@@ -863,3 +863,95 @@ The NAE scalar full-flux identity, MC/FMC covariance obstruction and NDF/LTF aut
 - Audit Git blob: `9636176e63b4944a274a29f4ca8d4e99eb13dcda`
 - Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
 - Remaining obligation or exclusion: The underlying relaxed row can still depend on history and the initial tag. Its common-field censor loses the outer lower bound and leaves spatial displacement unpaid.
+
+## BYR
+
+- Source: [notes/bessel_yukawa_source_resolvent_and_transport_payment.md](notes/bessel_yukawa_source_resolvent_and_transport_payment.md)
+- Source Git blob: `4ec4e2dfd23f58af13e4a592c70788a2d14cee0d`
+- Claim scope: An explicitly positive Bessel/Yukawa ladder gives an exact receiving Fisher/refit identity and a genuine source payment of scale and mixed transport at every stable order.
+- Audit: [audits/cohort_audit_bessel_yukawa_transport_payment.md](audits/cohort_audit_bessel_yukawa_transport_payment.md)
+- Audit Git blob: `c839397fe6920d584bc3c738df200eabb42bbd4d`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; exact contribution disclosures and limitations remain in the written audit.
+- Remaining obligation or exclusion: Its fixed critical scale leaves a small nonintegrable transport clock; NBR separately removes that clock. The original collision current remains.
+
+## HAR
+
+- Source: [notes/hard_annular_positive_receiving_refit.md](notes/hard_annular_positive_receiving_refit.md)
+- Source Git blob: `f62fe6ce7a7eccd25857cd44ea588e9476f0b638`
+- Claim scope: A Fourier annular inverse acting on positive slowly varying tensor amplitudes gives a positive full colored receiving action with an EXACT constant inner stable core, in an enlarged structural box.
+- Audit: [audits/scalar_audit_hard_annular_receiving_refit.md](audits/scalar_audit_hard_annular_receiving_refit.md)
+- Audit Git blob: `b812debf8cbf3e9e52bebd11f2d16f9135255482`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; exact contribution disclosures and limitations remain in the written audit.
+- Remaining obligation or exclusion: The outer term is the full outer EXCESS action, as clarified by the attached addendum. Distinct colored rows and the physical transport remain; the rate is still critical.
+
+## OST
+
+- Source: [notes/oscillation_partition_time_erased_spatial_density.md](notes/oscillation_partition_time_erased_spatial_density.md)
+- Source Git blob: `c5797a8b33d7d6c8c57eddc1f406e256dc3e7277`
+- Claim scope: An actual velocity-oscillation partition and inherited PTC concentration give uniform weak-Lp time-erased scalar spatial occupation with no velocity stop or initial moment; an explicit temporal-BV test norm is paid.
+- Audit: [audits/cohort_audit_oscillation_partition_occupation.md](audits/cohort_audit_oscillation_partition_occupation.md)
+- Audit Git blob: `aa58f156d6530ce1cf777171f9547b7a67f66860`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; exact contribution disclosures and limitations remain in the written audit.
+- Remaining obligation or exclusion: Time erasure and earlier TPD/MFC/UTM provenance are explicit. No joint physical-time density or spatial-decoder temporal-BV bound follows.
+
+## NBR
+
+- Source: [notes/native_bessel_refit_finite_transport_debit.md](notes/native_bessel_refit_finite_transport_debit.md)
+- Source Git blob: `e7761ba4d18d6a289d76f0964aa4f490f88d4ea7`
+- Claim scope: A logarithmically narrower actual Bessel source pays every scale, mixed transport and live-field temporal/source error with a finite normalized debit, leaving an exact full-action original collision current and retained source penalty.
+- Audit: [audits/root_audit_native_bessel_finite_transport_debit.md](audits/root_audit_native_bessel_finite_transport_debit.md)
+- Audit Git blob: `5eb60dc22e1b98540c756972b306fa1034123c31`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; exact contribution disclosures and limitations remain in the written audit.
+- Remaining obligation or exclusion: The remaining signed native current has no upper estimate; its generic receiving rate grows like a logarithmic factor divided by tau.
+
+## PSR
+
+- Source: [notes/positive_student_pearson_source_and_receiving_row.md](notes/positive_student_pearson_source_and_receiving_row.md)
+- Source Git blob: `b977412115d5499523cc2c73fcad1b98b5ebd48a`
+- Claim scope: The primary Ismail Stieltjes formula gives a positive all-dimensional Student Pearson channel with full stable tails, gradient/multiplier bounds, and one finite mark law for the entire LAR receiving remainder. Its exact completed square retains the colored covariance.
+- Audit: [audits/cohort_audit_positive_student_pearson_source.md](audits/cohort_audit_positive_student_pearson_source.md)
+- Audit Git blob: `d0b23400ff1f321bb068f85fe1194b4adcb15d3f`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; exact contribution disclosures and limitations remain in the written audit.
+- Remaining obligation or exclusion: Version 1 covariance sign is corrected in version 2 and archived. Direct Student scale-floor absorption requires sigma>=1; VSW supplies a separate all-order route.
+
+## PGT
+
+- Source: [notes/student_pearson_weighted_transport_payment.md](notes/student_pearson_weighted_transport_payment.md)
+- Source Git blob: `42658aa4cde94cdd0dc7d3535fe2d06dadcc18ab`
+- Claim scope: A local-cube and unweighted Fourier argument bounds the Pearson gradient commutator by its true source Dirichlet square at every sigma, without global A2 weights or finite channel Fisher information.
+- Audit: [audits/scalar_audit_student_pearson_weighted_transport.md](audits/scalar_audit_student_pearson_weighted_transport.md)
+- Audit Git blob: `b737f4149887f528a99f41d13b8b28ba0bcb1e81`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; exact contribution disclosures and limitations remain in the written audit.
+- Remaining obligation or exclusion: The changing Student scale and original collision covariance are separate; VSW combines the former with an actual weighted source.
+
+## FHC
+
+- Source: [notes/folded_curvature_common_hunt_family.md](notes/folded_curvature_common_hunt_family.md)
+- Source Git blob: `61ab2f0e0d4518f56a95b69403bbf3992af91323`
+- Claim scope: The inherited FHS all-birth Hunt selection extends to folded phase-only supermartingale and curvature constraints, giving a common selected phase family with its own full native ledger.
+- Audit: [audits/paired_trace_audit_folded_curvature_hunt_family.md](audits/paired_trace_audit_folded_curvature_hunt_family.md)
+- Audit Git blob: `116dafab437054a3d4366bc572db1bbf78948b74`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; exact contribution disclosures and limitations remain in the written audit.
+- Remaining obligation or exclusion: Fixed profile and finite strip only; arbitrary weak limits are not declared Markov. No uniform transition or overlap estimate is supplied.
+
+## VSW
+
+- Source: [notes/vanishing_weight_student_native_ledger.md](notes/vanishing_weight_student_native_ledger.md)
+- Source Git blob: `83abcf0a852fb2d5de3db0c0ee7b8052f577771f`
+- Claim scope: Two true sources and a vanishing weight pay the entire less observed current, Student scale, Pearson transport and live native errors with finite normalized clocks. One fully observed Student current with a common finite Gamma mark law remains at EVERY stable order.
+- Audit: [audits/root_audit_vanishing_weight_student_ledger.md](audits/root_audit_vanishing_weight_student_ledger.md)
+- Audit Git blob: `6b154843dfaeece227748b87ddc49279fb1cc82a`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; exact contribution disclosures and limitations remain in the written audit.
+- Remaining obligation or exclusion: The exact signed covariance and both negative squares still require a native temporal upper estimate. The weight cost uses r0<=r1, not a divergent a-prime/a clock.
+
+## FPR
+
+- Source: [notes/pointwise_folded_pucci_row_native_realization.md](notes/pointwise_folded_pucci_row_native_realization.md)
+- Source Git blob: `7c1ff7b4ed5a69584c75f81e158f04698308def3`
+- Claim scope: An explicit continuous folded Pucci row is fixed pointwise before realization, independent of history and tag. It has a common finite-strip Hunt family with full raw curvature/BV/native estimates and a summable O(alpha^2) smoothing debit.
+- Audit: [audits/paired_trace_audit_pointwise_folded_pucci_row.md](audits/paired_trace_audit_pointwise_folded_pucci_row.md)
+- Audit Git blob: `7b5937872c29589b921b3048a48f503e08561798`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; exact contribution disclosures and limitations remain in the written audit.
+- Remaining obligation or exclusion: Its continuity modulus is not uniform in alpha or mark scale; no quantitative spatial communication follows. A global actual law is distinguished from consistency of finite-strip Hunt selections.
+
+HAR outer-action clarification: [notes/hard_annular_outer_action_clarification.md](notes/hard_annular_outer_action_clarification.md), Git blob `3ecc227ae982b86f2ecf433a1707fbcc2136fb61`. PSR version 1 is retained verbatim in [versions/positive_student_pearson_source_and_receiving_row_v1.md](versions/positive_student_pearson_source_and_receiving_row_v1.md); the indexed source is corrected version 2.

@@ -22,11 +22,11 @@
 
 ## Active continuation — 8 November 2026
 
-The fixed eight-hour window runs from **2026-11-08 22:06:28 UTC to 2026-11-09 06:06:28 UTC**. [Current overview](research/2026-11-08-endpoint-communication/README.md), [85 exact source/review records](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md), [checkpoint](checkpoint.md), [publication receipts](research/2026-11-08-endpoint-communication/publication_receipts.md). Research remains active.
+The fixed eight-hour window runs from **2026-11-08 22:06:28 UTC to 2026-11-09 06:06:28 UTC**. [Current overview](research/2026-11-08-endpoint-communication/README.md), [94 exact source/review records](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md), [checkpoint](checkpoint.md), [publication receipts](research/2026-11-08-endpoint-communication/publication_receipts.md). Research remains active.
 
-**The unrestricted target remains open.** CSP constructs an actual critical source terminal law; SIG pays its changing observation scale with a true source gap. LAR gives an exact positive finite-rate representation of the smoothed complete collision action in every dimension, while retaining the transport commutator. SFT isolates a purely spatial native free/actual trace after one genuine source. FPC/FCT give actual controlled laws with uniform native budgets and paid branch changes, but do not pay spatial displacement.
+**The unrestricted target remains open.** NBR and VSW now pay every observation-scale, transport, source and native temporal error with a finite normalized debit. VSW leaves one fully observed signed collision current, with a common finite receiving mark law at every stable order and both favorable squares retained. PSR supplies the positive Student channel, PGT its weighted transport estimate, and HAR an exact constant inner receiving core in an enlarged box.
 
-PQM sharpens the full-action potential and its signed radius gate; MCG excludes only a same-box constant-core shortcut. The next test is an exact positive Bessel/Yukawa source identity for the remaining transport and critical collision clock. All results retain scoped audits; none is a complete target proof or counterexample.
+FPR separately constructs an explicit continuous pointwise row shared by both tags and a common fixed-strip Hunt family, while preserving full native curvature/BV estimates with a summable O(alpha^2) debit. Its modulus is not alpha-uniform. The remaining task is quantitative: pay the exact signed covariance or the same-physical-time spatial trace. No complete proof or target counterexample follows.
 
 ## Latest recovered frontier
 

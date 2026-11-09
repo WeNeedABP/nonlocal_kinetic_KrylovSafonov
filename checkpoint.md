@@ -32,24 +32,23 @@ The saved PWS calibration shows that full receiving fibers, finite path budgets 
 
 ## Reviewed progress in this active window
 
-Eighty-five scoped sources have version-specific written reviews in [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md). The unrestricted target remains unresolved.
+Ninety-four scoped sources have version-specific written reviews in [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md). The unrestricted target remains unresolved.
 
-- CSP constructs the critical actual terminal law and measurable diagonal family with direct native budgets and finite positive debit, despite infinite quadratic likelihood cost. SIG pays its changing Student scale by a true source information gap, retaining both receiving refits.
-- LAR gives an exact positive all-dimensional receiving representation of the complete smoothed collision action by a constant stable core plus finite-rate jumps. The spatial commutator and a critical generic rate remain.
-- SFT/TSF pay genuine source receptions and actual temporal terms, leaving exact signed free/actual spatial or phase traces. RLE gives their retrospective logarithmic overlap-efficiency requirement.
-- FPC and FCT retain actual native budgets under favorable finite-pair censorship or common-field concave control. FCT pays raw BV and buffered branch passages. Field-preserving velocity jumps can still change spatial motion; no common Markov selection follows.
-- PQM proves power full-action entropy and signed radius estimates; MCG excludes only same-box matched constant cores. Generic full-phase occupation is unavailable by inherited RLO/KCR examples. The changing-weight diagonal remains open.
-- Earlier STP/BVS/QVE signed erasure, VSC/FQC/GTO clock and covariance results, scalar births, tensor/defect, label-source and proper-class overlap retain their exact scopes.
+- NBR makes the live-field Bessel transport debit integrable. VSW's two-source vanishing-weight ledger also pays the entire less observed current, Student scale, Pearson transport and every native source/BV/bracket error. One fully observed original collision current remains at every stable order.
+- PSR proves the positive Student Pearson convolution, full stable-tail source and exact common finite mark representation. PGT pays its weighted transport at all orders. HAR gives an exact constant inner receiving core in an enlarged box. Distinct colored rows, full tails and both favorable squares remain.
+- FHC selects a common folded-curvature Hunt phase family. FPR prescribes an explicit continuous pointwise row independent of history and tag, identifies its generator and retains the complete native ledger with summable O(alpha^2) smoothing error. No alpha-uniform transition or overlap estimate follows.
+- OST removes the velocity-stop and initial-moment premises from scalar time-erased occupation. Its stronger time-dependent test requires an Eulerian temporal-BV norm. SFT/TSF/RLE still retain the exact same-time spatial trace gate.
+- The earlier full-action quotient, source/tensor, signed erasure and proper-class results retain their scopes. PSR's v1 covariance sign was corrected in v2 and the original bytes were archived. HAR's outer excess action is clarified by a separate addendum.
 
 ## Workers and current executable actions
 
 Active workers: /root/scalar_endpoint, /root/paired_trace, /root/cohort_decoder. Root owns shared navigation, independent audits and publication.
 
-NEXT_ACTION: derive and independently audit the Bessel/Yukawa observation identity whose genuine positive source controls receiving velocity Fisher energy and may pay the mixed spatial transport. Preserve the original physical law and complete row. Determine whether the remaining C/tau collision bound admits a signed, source-coercive or native integrated improvement.
+NEXT_ACTION: prove a signed normalized upper bound for VSW30, with both negative squares, the exact finite-mark colored covariance and the additional Student source penalty. Every other term in VSW28 has a finite debit or a vanishing native error. No generic critical rate bound settles this.
 
-PARALLEL_ACTION: estimate the exact SFT/TSF signed free/actual trace using the same common field and actual source records. RLE identifies a quantitative overlap/displacement efficiency threshold; FPC/FCT do not pay forecast displacement merely by paying field or branch variation.
+PARALLEL_ACTION: verify the simpler instantaneous decomposition of both actual source channels from one fixed physical row. This should preserve a single mu_t across copy horizons and remove a population-selection issue, while retaining explicit observation/weight derivatives in future potential telescopes. FPR's explicit common pointwise row is a second available actual-law input, but must use its own source-margin argument.
 
-PARKED_FAILURES: automatic receiving score propagation; generic absolute derivative clocks; full-phase Lebesgue occupation for arbitrary stable laws; uncolored or exponent-one payment of the colored current; exact same-box constant matched cores; replacing live field variation by oblique forecast control. None is a target counterexample.
+PARKED_FAILURES: arbitrary receiving-score propagation; generic absolute derivative clocks; generic full-phase Lebesgue occupation; exact same-box constant matched cores; replacing field variation by forecast displacement; time-erased density as a same-time decoder estimate. No failed method is a target counterexample.
 
 ## Publication and timing checkpoint
 
@@ -65,7 +64,9 @@ Milestone five was successfully published as **ecc198dd9e9e81d9d08346ee52c3d8bd9
 
 Milestone six was successfully published as **5a11fda9f0d7197f3b98deb3ca8455cf4aadfd95**, full tree `b7314a25afebfafb35e1cc37d225078b36a8ea47`, with the expected-head non-force update observed at **2026-11-09 04:07:06 UTC** (elapsed 6 hours 0 minutes 38 seconds). It adds fourteen reviewed sources, for 76 indexed records. All 104 materialized inherited non-navigation files and the exact target remained unchanged. Local and remote heads were verified and reconciled. Substantive research remains ACTIVE until the fixed 06:06:28 UTC deadline.
 
-Milestone seven is locally prepared with nine additional reviewed sources, for 85 indexed records. Its publication is not asserted in this version. Research remains ACTIVE under the fixed 06:06:28 UTC deadline.
+Milestone seven was successfully published as **9b0086c89dc2055ab41c212719bdd4c70190d542**, full tree `0830364583cfe2a0077e6e80dacdc58998a7dd3d`, with the expected-head non-force update observed at **2026-11-09 04:56:02 UTC** (elapsed 6 hours 49 minutes 34 seconds). It adds nine reviewed sources, for 85 indexed records. All 108 materialized inherited non-navigation files and the exact target remained unchanged. Local and remote heads were verified and reconciled. Substantive research remains ACTIVE until the fixed 06:06:28 UTC deadline.
+
+Milestone eight is locally prepared with nine additional reviewed sources, for 94 indexed records. Its successful publication is not asserted in this version. Research remains ACTIVE under the fixed 06:06:28 UTC deadline.
 
 ## Exact target (unchanged)
 
