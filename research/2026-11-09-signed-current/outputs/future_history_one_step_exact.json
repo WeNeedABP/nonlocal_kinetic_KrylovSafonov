@@ -1,0 +1,70 @@
+{
+  "scope": "Exact finite Markov-channel calculation; not a PDE counterexample",
+  "states": 4,
+  "noise": [
+    "9/20",
+    "1/20",
+    "9/20",
+    "1/20"
+  ],
+  "initial_colored_masses": [
+    [
+      "7/20",
+      "0",
+      "0",
+      "3/20"
+    ],
+    [
+      "0",
+      "7/20",
+      "3/20",
+      "0"
+    ]
+  ],
+  "row_by_source": [
+    [
+      "0",
+      "1/10",
+      "4/5",
+      "1/10"
+    ],
+    [
+      "0",
+      "1/10",
+      "4/5",
+      "1/10"
+    ],
+    [
+      "0",
+      "2/5",
+      "1/5",
+      "2/5"
+    ],
+    [
+      "0",
+      "2/5",
+      "1/5",
+      "2/5"
+    ]
+  ],
+  "posterior": [
+    "17/50",
+    "33/50",
+    "17/50",
+    "33/50"
+  ],
+  "risk_R": "561/2500",
+  "incoming_revelation_G": "15876/368125",
+  "backward_physical_current_T": "16/625",
+  "receiving_hiding_H": "6452/368125",
+  "derivative_of_history_risk_Q": "-6452/368125",
+  "derivative_of_R_plus_Q": "2972/368125",
+  "T_over_G": "2356/3969",
+  "hidden_additive_floor": "1/20",
+  "floor_physical_current": "-32/3125",
+  "residual_current_with_matched_copy": "112/3125",
+  "residual_incoming_revelation": "3213/59375",
+  "residual_receiving_hiding": "217/11875",
+  "residual_R_plus_Q_current_with_matched_copy": "1043/59375",
+  "assertions": "passed"
+}

@@ -1,4 +1,4 @@
-# Current research state — completed window, 8–9 November 2026
+# Current research state — active continuation, 9 November 2026
 
 **Outcome: OPEN_TARGET.** No complete proof of the unrestricted estimate and no fixed-parameter counterexample defeating every positive exponent is recorded in the recovered sources. This synthesis incorporates the seven identifiable branch commits through [`b84ef4c26ed4f389b0c84f55ad7003303ccbf232`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232), including the milestone-two catalog commit. The recovered research is in [the 5–6 November native-overlap window](../../research/2026-11-05-native-overlap/README.md); [PROVENANCE](PROVENANCE.md) records the history and recovery boundary. Recovery of any later, unidentified commits is not established.
 
@@ -6,7 +6,15 @@ The inherited 4 November sources remain at commit `63db8e10ba659bfc621ec38b95b4e
 
 The [exact target](TARGET.md) is unchanged. The [recovered source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) identifies the written proof/audit versions. “Audited” below means the recorded scoped written review; recovery and matching hashes do not formally verify a proof.
 
-## Current continuation: unchanged native law and a conditional closing test
+## Current continuation — physical receiving traces, 9 November 2026
+
+**Target unresolved; new fixed window ACTIVE, 08:23:21–16:23:21 UTC.** The [current exact source index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md) records OPRT/OPE/OPS/LSTL: canonical ordinary posterior receiving traces, squared and entropy dissipation, full-phase stopping control, and the fixed-law instantaneous limit of the old last-source refit. Those specific physical trace obligations are now paid under the common-family premises.
+
+The copied prior-refit remains: after the phase prior changes mu to muG, the posterior of the same field under a mixed kinetic observation need not equal the ordinary copied posterior. CFC supplies a common folded finite-core law with its own density and native energy, but its shrinking-core compactness remains unproved. LHV supplies a critical local endpoint refinement; older local moments and exponents above one half are credited explicitly.
+
+The active next tests are the complete selective short-history two-face identity, and a radius-uniform estimate on CFC's own law. Exact hypotheses, reviews and live worker state are in the [checkpoint](../../checkpoint.md). The prior continuation below is historical and is superseded only in these stated interfaces.
+
+## Prior 8–9 November continuation: unchanged native law and conditional closing test
 
 **OUTCOME: RESEARCH CHECKPOINT.** The fixed eight-hour window ran from **2026-11-08 22:06:28 UTC** to **2026-11-09 06:06:28 UTC**. Its deadline was observed reached at **2026-11-09 06:06:32 UTC** (elapsed **8:00:04**). Substantive research stopped at this actual budget boundary; final preservation/publication follows. No platform failure or mathematical resolution is claimed.
 

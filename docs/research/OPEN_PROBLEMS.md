@@ -2,7 +2,17 @@
 
 **Exact target: unresolved.** This handoff includes the seven identifiable commits through [`b84ef4c26ed4f389b0c84f55ad7003303ccbf232`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232); later unidentified branch history is outside the verified recovery. Read [TARGET](TARGET.md), [CURRENT_STATE](CURRENT_STATE.md), and the relevant [approach history](APPROACHES.md) first. The [recovered source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) records exact proof/audit versions. These are continuation tasks extracted from the sources; historical deadlines do not authorize a new research window.
 
-## Latest 9 November reduction
+
+## Updated obligations — 9 November new window
+
+**Target unresolved; new fixed window ACTIVE, 08:23:21–16:23:21 UTC.** The [current exact source index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md) records OPRT/OPE/OPS/LSTL: canonical ordinary posterior receiving traces, squared and entropy dissipation, full-phase stopping control, and the fixed-law instantaneous limit of the old last-source refit. Those specific physical trace obligations are now paid under the common-family premises.
+
+The copied prior-refit remains: after the phase prior changes mu to muG, the posterior of the same field under a mixed kinetic observation need not equal the ordinary copied posterior. CFC supplies a common folded finite-core law with its own density and native energy, but its shrinking-core compactness remains unproved. LHV supplies a critical local endpoint refinement; older local moments and exponents above one half are credited explicitly.
+
+The active next tests are the complete selective short-history two-face identity, and a radius-uniform estimate on CFC's own law. Exact hypotheses, reviews and live worker state are in the [checkpoint](../../checkpoint.md). The prior continuation below is historical and is superseded only in these stated interfaces.
+
+
+## Inherited 9 November reduction (before the new window)
 
 The [102-source index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) leaves one precise signed original current. OSW puts VSW's finite-debit ledger on ONE unchanged physical law, keeping both favorable squares and the additional Student source penalty. The lower logarithmic pressure is proved; its native signed upper estimate is not.
 

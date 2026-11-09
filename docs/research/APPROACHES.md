@@ -193,3 +193,13 @@ Updated on 6 November 2026 through recovered commit `b84ef4c26ed4f389b0c84f55ad7
 - **Late quantitative corrections:** retain CFE's constant term and RTP's fixed receiving radius. [Current state](CURRENT_STATE.md#two-quantitative-corrections)
 - **Recovered distinctions:** SOF's endpoint absolute continuity, NTR's mesh rate, QPD's unobserved carrier error, QOC's inverse-age curvature cost, and GLC's signed height-level term remain open or retained exactly as stated in A15–A17. Written auxiliary progress does not close the target.
 - **Version discipline:** a matching source hash does not turn a historical “audit requested” summary into the latest audit verdict. Read the matching receipt and explicit revision relation.
+
+## A18 — Canonical physical posterior traces and selective-current tests (9 November)
+
+OPRT/OPE construct and pay the ordinary posterior on actual jump receivers, including quadratic and entropy birth-to-ordinary refits. OPS gives a full-phase stopping version and maximal tag bound; LSTL resolves the old fixed-law last-source limit. These remove the specific physical receiving-version gap, not the copied observation's change of prior or a spatial-only crossing trace.
+
+Weighted optimal predictors still leave the native refit. An instantaneous rough-row potential requires paid coefficient variation. A future-history risk removes receiving hiding J, not incoming revelation G; an exact finite model checks the sign, and infinite small-mark activity can reveal phase immediately. Selective short histories must retain their actual conditioning, selection and forgetting terms.
+
+CFC changes the old finite-core selector to one common folded row, so density and posterior energy are on the same law. Its quantitative obstruction is now the explicit raw small-core error versus the loss of fixed-radius compactness. LHV is a critical local-tail refinement; older local moments and >1/2 decoder exponents are not new. Reopening an older current route requires using the new trace or true endpoint gain in an exact unpaid term.
+
+Evidence: [current exact sources and reviews](../../research/2026-11-09-signed-current/SOURCE_INDEX.md). All historical proof and catalog bytes remain frozen.

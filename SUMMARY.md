@@ -1,29 +1,98 @@
-# Research summary — completed window, 8–9 November 2026
+# Research summary — active continuation, 9 November 2026
 
-**OUTCOME: RESEARCH CHECKPOINT. Target v1 is UNRESOLVED.** The complete [launch_message.txt](launch_message.txt) remains unchanged in [TARGET](docs/research/TARGET.md) and [checkpoint](checkpoint.md). No complete unrestricted proof or fixed-tuple classical counterexample has been obtained.
+Target v1 remains UNRESOLVED. The new fixed window is 08:23:21–16:23:21 UTC (09:23:21–17:23:21 Europe/Zurich). This is an active milestone, not an execution boundary.
 
-The fixed eight-hour window ran from **2026-11-08 22:06:28 UTC** to **2026-11-09 06:06:28 UTC**. Its deadline was observed reached at **2026-11-09 06:06:32 UTC** (elapsed **8:00:04**). Substantive research stopped at this actual budget boundary; final preservation/publication follows. No platform failure or mathematical resolution is claimed.
+The strongest new result is the ordinary physical posterior receiving trace and its squared/KL dissipation; the old last-source limit is closed in its precise fixed-law scope. The signed copied prior-refit and shrinking-core compactness remain open.
 
-## Strongest supported results
+## Current navigation and exact source versions
 
-1. **One unchanged actual law with a finite-debit information ledger.** NBR/VSW pay the changing observation scale, mixed transport, native source mismatch, BV/full bracket errors, and the entire less observed current. OSW splits its two deterministic positive channels from the lower floor of ONE existing law; the physical population is independent of the copy horizon. The original native energies partition exactly. The sole surviving signed fully observed current retains a constant stable negative square, a finite-mark negative square, and an additional Student source penalty. Its normalized lower pressure is logarithmic in 1/alpha. No upper estimate is proved.
-2. **Positive full-tail observation and receiving kernels.** PSR derives a genuinely positive Student Pearson convolution from the primary Ismail Stieltjes representation. It gives exact tail/gradient control and one finite receiving mark law for the full collision remainder. PGT supplies the all-order weighted transport estimate. HAR gives an exact constant inner stable core in an enlarged structural box, retaining the outer excess and every original tail. The colored rows remain distinct. PSR's first-version covariance-sign correction is documented and the original version archived.
-3. **A common pointwise actual family, including source perturbations.** FPR fixes an explicit continuous folded Pucci row before realization and identifies its generator, independent of tag and hidden history. The common fixed-strip Hunt family preserves full raw curvature, raw/clipped BV, bracket and fidelity with a summable O(alpha^2) smoothing debit. FSA proves that sufficiently small deterministic added sources preserve the phase multiplicative-functional structure, strong Markov property and actual terminal extension. Small native estimates concern the original near-bit mixture; arbitrary births have finite locally uniform budgets. No alpha-uniform continuity or overlap follows.
-4. **Density-free actual information identities and ordinary birth dissipation.** HPI proves that the physical posterior of the initial tag is a reverse martingale. Its total expected squared variation over any deterministic partition equals the increase of physical Bayes risk and is O(alpha+alpha^2). A direct jump-subset expansion identifies the selected source perturbation with independent-clock interlacing, without martingale-problem uniqueness. USC obtains this representation on the unchanged law. UBG then uses concavity, exactly-one-birth paths and a vanishing O(clock-mass squared) partition error to remove the clock observation: the ordinary incoming true birth gaps, summed over all deterministic channels and all births, are paid by the physical risk increase. It also pays the source-induced change of the clock-hiding deficit. The NEW birth posterior remains distinct from the old ordinary posterior on its receiving measure.
-5. **An absolutely paid native receiving-refit difference.** CBRF proves that full absolute curvature survives clipping using the raw curvature and the two convex Tanaka clocks. The even-source action on the native squared prediction error is consequently absolutely integrable with the native small budget. Combining it with UBG pays the absolute source-weighted difference between the true birth field-refit and its incoming field-refit. Neither individual baseline is asserted integrable against an infinite source clock; no transfer through the kinetic observation is supplied.
-6. **A precise conditional closing theorem.** CRP proves that a nonnegative potential Q comparable to live variance R closes the contradiction if its signed derivative absorbs the remaining current with integrable clocks and native errors. Addition of R+Q and Gronwall suffice. The natural weighted-risk derivative has an exact extra refit term; independent auxiliary marks do not automatically match the physical mark diagonal. No potential meeting the full criterion is asserted.
-7. **Refined occupation and trace interfaces.** OST removes the velocity-stop and initial-moment requirements from scalar time-erased weak-Lp occupation. Its time-dependent test estimate needs Eulerian temporal BV, which the native along-path budget does not supply. Earlier TPD/MFC/UTM results are explicitly credited. SFT/TSF/RLE continue to isolate the same-time spatial trace and genuine overlap efficiency.
+FILE: [README.md](README.md)
 
-## Exact records and reuse discipline
+SOURCE_HASH: `4f5354e61c14491b8cae5589d18755eb343b9e8d`
 
-The [window overview](research/2026-11-08-endpoint-communication/README.md) and [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) are the concise continuation index. The latter contains **102 exact source/review records**, including each source path, Git blob, claim scope, review path/blob, dependencies and exclusions. Read the precise source and audit before relying on any claim. CHECKED / NO_GAP_FOUND means a scoped written reconstruction, not formal verification or a whole-target certificate. Historical mathematical source bytes, exact target and catalogs remain unchanged.
+SUMMARY: Concise established overview; exact target, active frontier, parked methods.
 
-## Next executable action and success test
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
 
-Construct a nonnegative coefficient-risk potential Q with 0<=Q<=C R and prove CRP4 for the signed surviving current on the unchanged common physical law. The actual derivative must retain the receiving refit, the physical mark diagonal, the observation/mark-scale terms and all physical/copy faces. CRP then closes by adding R+Q and applying Gronwall. A bounded potential without that differential estimate is insufficient.
+READ_NEXT: Use checkpoint and the exact current source index.
 
-Success means the signed-measure inequality CRP4 holds with structural constants, a genuinely nonnegative Q<=C R, the actual fine/coarse traces, an integrable positive clock and O(alpha) averaged native error. Then CRP7–8 contradict the coarse positive risk. Failure means identifying and preserving the first unpayable term, not replacing it by a generic critical H^(-sigma)R bound.
+FILE: [checkpoint.md](checkpoint.md)
 
-**Alternative:** Use UBG's ordinary-law source birth-gap payment and the native field receiving-refit difference to control the corresponding copied receiving current or obtain same-physical-time spatial communication. UBG removes the source-clock observation for the true birth gap; it does not identify the old posterior on a different receiving measure. The copied-row covariance, that receiving trace, and the matching-time spatial step remain unproved. The separately saved positive_age_receiving_trace_followup.md records a last-source finite-cell identity with ordinary incoming and endpoint posteriors; its instantaneous trace limit has not been independently audited or proved.
+SOURCE_HASH: `9ad550b54d850b2be4723133baf8d379ea100d7b`
 
-The workers' final notes and scoped audits are saved in the same window. Publication status is recorded in [receipts](research/2026-11-08-endpoint-communication/publication_receipts.md) and the actual Git history. A new research window requires renewed authorization; the expired deadline of this run must not be silently extended.
+SUMMARY: Full unchanged target, fixed deadline, audited auxiliary results and actual active routes.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+
+READ_NEXT: Execute the short-history two-face identity or CFC radius-uniform test.
+
+FILE: [research/2026-11-09-signed-current/README.md](research/2026-11-09-signed-current/README.md)
+
+SOURCE_HASH: `5519f23c5761690d00f8926011c90c68a2ff2c7a`
+
+SUMMARY: One-page window result and remaining-interface overview.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+
+READ_NEXT: OPRT/OPE/OPS/LSTL and CFC scopes.
+
+FILE: [research/2026-11-09-signed-current/SOURCE_INDEX.md](research/2026-11-09-signed-current/SOURCE_INDEX.md)
+
+SOURCE_HASH: `e7d0e93e10ee84e293671c503e3319fbc8ed164b`
+
+SUMMARY: Eight new exact source/review pairs, supporting artifacts, preserved versions and load-bearing inherited entry points.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+
+READ_NEXT: Read source plus matching audit before relying on a claim.
+
+FILE: [docs/research/TARGET.md](docs/research/TARGET.md)
+
+SOURCE_HASH: `7cec0ec9965a2ec783f4c80b2af915ee29632f24`
+
+SUMMARY: Complete authoritative mathematical target and quantifier contract.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+
+READ_NEXT: Preserve all hypotheses and the fixed-tuple/all-exponent negation.
+
+FILE: [mathematical_research_goal.md](mathematical_research_goal.md)
+
+SOURCE_HASH: `64805277286a091ae28f0cbea6b485e5fb8ce8d3`
+
+SUMMARY: Research procedure; substantive mathematics and exact evidence discipline.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+
+READ_NEXT: Current launch supplies the new window and target-recovery override.
+
+FILE: [docs/research/CURRENT_STATE.md](docs/research/CURRENT_STATE.md)
+
+SOURCE_HASH: `b418ceb58ea6dc5f86c5dc266322cabd576fcaac`
+
+SUMMARY: Maintained current synthesis, with prior frontier explicitly historical.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+
+READ_NEXT: Current physical trace versus copied prior-refit distinction.
+
+FILE: [docs/research/OPEN_PROBLEMS.md](docs/research/OPEN_PROBLEMS.md)
+
+SOURCE_HASH: `ac4fb71ac96ebb13b670fb2aea3577b9bc8e8dd6`
+
+SUMMARY: Exact remaining native and alternative obligations.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+
+READ_NEXT: Updated obligations for this window; inherited gates retain scope.
+
+FILE: [docs/research/APPROACHES.md](docs/research/APPROACHES.md)
+
+SOURCE_HASH: `51bf7eff352673695046a15a2ee315a4d8d8c31d`
+
+SUMMARY: Failed/parked methods and changed premises.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+
+READ_NEXT: A18 and the relevant inherited exclusion before retrying a method.
+
