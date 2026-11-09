@@ -1,6 +1,6 @@
 # Exact sources and scoped reviews — 9 November 2026
 
-Target remains unresolved. Ninety-six frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
+Target remains unresolved. Ninety-nine frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. All listed sources are frozen at the final window boundary; preserved diagnostics retain their stated scopes.
 ## OPRT
 
 FILE: [notes/ordinary_posterior_cadlag_receiving_trace.md](notes/ordinary_posterior_cadlag_receiving_trace.md)
@@ -1338,6 +1338,48 @@ REVIEW: [audits/coefficient_audit_even_refreshed_risk_ledger.md](audits/coeffici
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: No two-jump trace is invented. The remaining combined transport term is not signed by mean preservation; at low stable order no absolute first moment is asserted. The fixed-horizon native transport estimate is still open.
 
 READ_NEXT: Exact identities and the remaining signed action in the source.
+
+## CFR
+
+FILE: [notes/native_small_colored_flux_and_reaction_defects.md](notes/native_small_colored_flux_and_reaction_defects.md)
+
+SOURCE_HASH: `02185e35f4e597933a3e33d227b5e1d211bf8cdb`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The actual product-source energy bounds the pre-observation colored flux defect by C D^(1-1/q_*), q_*=min(2,d+sigma)>1, and its reaction defect by C sqrt(D). The exact two-color continuity system is retained as an identity of measures.
+
+REVIEW: [audits/coefficient_audit_native_colored_flux_reaction.md](audits/coefficient_audit_native_colored_flux_reaction.md), blob `96bb8d101faac683cf653bb767d07dfc297a841b`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This does not renormalize the rough common transport, differentiate the posterior, or pay a vanishing-copy derivative.
+
+READ_NEXT: Exact source identities and the remaining native signed estimate.
+
+## VFB
+
+FILE: [notes/same_prior_variance_power_fidelity_and_native_faces.md](notes/same_prior_variance_power_fidelity_and_native_faces.md)
+
+SOURCE_HASH: `7cf942cf905cc28f8542fb153470b73f7912fefa`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Same-prior L2 label fidelity transfers conditional-variance powers for 0<p<=1/2 and the actual fixed-Student fine/coarse faces. Native stopped semimartingale fidelity supplies the error without a source-count factor.
+
+REVIEW: [audits/coefficient_audit_same_prior_variance_power_fidelity.md](audits/coefficient_audit_same_prior_variance_power_fidelity.md), blob `9afb8dabcc579ab4430487af04f9db8562f88e94`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The exponent is fixed before the native limit. Face fidelity does not pay its derivative or the complete singular live-label correction.
+
+READ_NEXT: Exact source identities and the remaining native signed estimate.
+
+## LVC
+
+FILE: [notes/live_variance_power_coupled_jump_loss.md](notes/live_variance_power_coupled_jump_loss.md)
+
+SOURCE_HASH: `5fac168f71e0b6444f79a2245a7f429055f0d04c`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The full live-label bracket and mixed moment terms regroup exactly into a receiving tangent-loss difference. The actual receiving field and signed material derivative are retained.
+
+REVIEW: [audits/receiving_trace_audit_live_variance_coupled_loss.md](audits/receiving_trace_audit_live_variance_coupled_loss.md), blob `0c3d89e75bcd3ee22861890482f3c39ebe28b8a6`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This is an equivalent signed formula, not an estimate. The receiving variance weight remains singular; the frozen-label tilt comparison does not apply to a changed label. The audit discloses authorship of VPC and prior algebra discussion.
+
+READ_NEXT: Exact source identities and the remaining native signed estimate.
 
 ## Provenance and supporting review
 

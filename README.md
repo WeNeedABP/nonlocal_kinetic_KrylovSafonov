@@ -1,5 +1,7 @@
 # Nonlocal kinetic Krylov–Safonov research
 
+The fixed eight-hour research budget was observed reached at **2026-11-09 16:23:36 UTC**, elapsed **8:00:15** from the observed start. Substantive research stopped at this budget boundary. Final preservation and publication follow; no background continuation or complete resolution is claimed.
+
 **Goal:** prove or refute a uniform Euclidean interior Hölder estimate for bounded classical kinetic equations with arbitrary measurable, increment-even, stable-comparable kernels. **The unrestricted target remains unresolved.** The complete authoritative statement is [TARGET](docs/research/TARGET.md), copied verbatim from [launch_message.txt](launch_message.txt).
 
 ## Resume here
@@ -15,7 +17,7 @@
 
 ## Current continuation
 
-The authorized window is **9 November 2026, 09:23:21–17:23:21 CET** (08:23:21–16:23:21 UTC). Research is active. Its deadline stays fixed across resumptions.
+The authorized window is **9 November 2026, 09:23:21–17:23:21 CET** (08:23:21–16:23:21 UTC). The research window has ended at its observed budget boundary.
 
 OPRT/OPE/OPS and CPB provide the canonical ordinary receiving trace, full posterior jump energy, and absolute classical transport/curvature on one common actual law. SAP pays the ordinary genuine-source refit. True exits, receiving tails, original tags and the order of native limits remain part of these inputs.
 
@@ -25,9 +27,11 @@ Two precise current formulations remain. EPR preserves an even residual row and 
 
 SIT pays an averaged finite birth-time intertwiner, but its direction is distinct from the terminal current. CAM excludes a generic product-cohort current bound only on its shrinking horizon. PFR, LPC and CPI show that small-power fine rates and even the entire frozen signed current can both scale with p; they have no fixed-horizon native realization. FCD retains the carrier derivative, KRD the removed receiving loss, and LNC the distinction between local native-small and risk-sized corrections. VPC extends the frozen current to powers of conditional variance for continuous labels, retaining the full signed native correction. None refutes the target.
 
+CFR bounds the native colored flux and reaction defects before copying, with no actual velocity moment. Its measure-valued continuity system leaves the common rough spatial transport unresolved. VFB transfers the actual fixed-Student faces to a fixed power of the live conditional variance through same-prior fidelity. LVC exactly combines the favorable bracket and mixed moments into a receiving tangent-loss difference; its singular receiving weight and material derivative remain unbounded. None supplies the missing current estimate.
+
 The hidden-age ASC/FAS/ATF route and JGR's one-component Osgood payment remain available with their exact scopes. A fixed-floor polynomial estimate is still not a whole-characteristic bound.
 
-See the [exact source/review index](research/2026-11-09-signed-current/SOURCE_INDEX.md) for ninety-six scoped records. Written review is not formal verification.
+See the [exact source/review index](research/2026-11-09-signed-current/SOURCE_INDEX.md) for ninety-nine scoped records. Written review is not formal verification.
 
 ## Bottleneck and next action
 

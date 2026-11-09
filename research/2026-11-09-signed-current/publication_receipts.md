@@ -66,3 +66,17 @@
 - Thirty-five selected task files; eighty-four indexed scoped source/review records. Every indexed current source and matching review hash was checked, and the complete authoritative target was unchanged.
 - The full remote tree equals the local index. The non-force update used the verified parent; local main and origin/main were atomically reconciled to the byte-identical commit.
 - The checked frontier includes DCA/NDC native deterministic-age faces, the full-current CAM scope test, STI source-time identity, and exact potential-branch derivative gates. The target and its signed-current obligation remain open. Research continues within the fixed deadline.
+
+## Eighth reviewed milestone — 16:08:14 UTC
+
+- Commit: `47a1cceb7c7464f17de1e667baa50bd2529ea5d9`; tree: `85d5c2d4b066eb5ff06dfd80626a19e5b1952577`; parent: `c6474bfae03e48508ca4b0cfa79ab24d7eb586e2`.
+- Commit timestamp: 2026-11-09 16:08:06 UTC. Remote main and the exact commit were independently reread at 16:08:14 UTC.
+- Thirty-six selected task files; ninety-six indexed scoped source/review records. Every indexed current source and primary review hash was checked, along with the unchanged authoritative target.
+- The full remote tree matched the local index. Expected-parent non-force publication succeeded; both local refs were atomically reconciled to the byte-identical commit.
+- EPR allocates the source squares, RPT/ERN give refreshed risks with native faces and relative collision bounds, NOC gives an Osgood sufficient criterion, and the complete remaining transport actions are explicit. The unrestricted target is open. The fixed16:23:21 UTC deadline is unchanged; final work continues.
+
+## Final budget-boundary snapshot
+
+The fixed eight-hour research budget was observed reached at **2026-11-09 16:23:36 UTC**, elapsed **8:00:15** from the observed start. Substantive research stopped at this budget boundary. Final preservation and publication follow; no background continuation or complete resolution is claimed.
+
+The latest preceding verified publication is `47a1cceb7c7464f17de1e667baa50bd2529ea5d9`, tree `85d5c2d4b066eb5ff06dfd80626a19e5b1952577`. The final snapshot adds CFR, VFB and LVC with their exact reviews, updates the index to 99 scoped records, preserves the complete target verbatim, and records the unresolved transport obligation. This snapshot is to be committed and pushed as a descendant of that verified head; the final response and repository head identify the resulting commit. No self-referential commit hash is asserted in its own contents.

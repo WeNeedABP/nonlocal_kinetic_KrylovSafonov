@@ -1,14 +1,16 @@
-# Research summary — active continuation, 9 November 2026
+# Research summary — completed window, 9 November 2026
 
-Target v1 remains UNRESOLVED. Fixed window: 08:23:21–16:23:21 UTC (09:23:21–17:23:21 Europe/Zurich). This is an active research milestone, not an execution boundary.
+Target v1 remains UNRESOLVED. Fixed window: 08:23:21–16:23:21 UTC (09:23:21–17:23:21 Europe/Zurich). The fixed eight-hour research budget was observed reached at **2026-11-09 16:23:36 UTC**, elapsed **8:00:15** from the observed start. Substantive research stopped at this budget boundary. Final preservation and publication follow; no background continuation or complete resolution is claimed.
 
-The native deterministic faces and all-order legality are established. EPR now allocates the even residual and source squares without double counting. RPT/ERN provide separate refreshed risks with their own native faces and only a combined transport term left beyond relative collision bounds. NOC supplies an Osgood sufficient closing criterion. Neither remaining current estimate is proved. The seventh reviewed milestone is pushed as `c6474bfae03e48508ca4b0cfa79ab24d7eb586e2`; the eighth is being prepared. Research continues.
+The native deterministic faces and all-order legality are established. EPR now allocates the even residual and source squares without double counting. RPT/ERN provide separate refreshed risks with their own native faces and only a combined transport term left beyond relative collision bounds. NOC supplies an Osgood sufficient closing criterion. Neither remaining current estimate is proved. The eighth reviewed milestone is pushed as `47a1cceb7c7464f17de1e667baa50bd2529ea5d9`; the remote head was independently verified. The research window has ended. Final preservation follows.
+
+CFR bounds the native colored flux and reaction defects before copying, with no actual velocity moment. Its measure-valued continuity system leaves the common rough spatial transport unresolved. VFB transfers the actual fixed-Student faces to a fixed power of the live conditional variance through same-prior fidelity. LVC exactly combines the favorable bracket and mixed moments into a receiving tangent-loss difference; its singular receiving weight and material derivative remain unbounded. None supplies the missing current estimate.
 
 ## Current navigation and exact versions
 
 FILE: [README.md](README.md)
 
-SOURCE_HASH: `ea54c7a713c49901f9d44976e8020050bfc6295b`
+SOURCE_HASH: `49fb3f321404a704af973bd2ee1515a8b3dbd09c`
 
 SUMMARY: Concise overview and exact target path.
 
@@ -18,17 +20,17 @@ READ_NEXT: EPR old-prior residual or RPT transport-only ledger.
 
 FILE: [checkpoint.md](checkpoint.md)
 
-SOURCE_HASH: `5b505fc6b2268e48b2b0bb540563038345f58212`
+SOURCE_HASH: `6fe280266757c2d8f2681104c2621ce3ca3946be`
 
-SUMMARY: Unchanged target, fixed deadline and actual active state.
+SUMMARY: Unchanged target, fixed deadline and actual boundary state.
 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and scoped reviews govern reuse.
 
-READ_NEXT: Continue before the fixed16:23:21 UTC deadline.
+READ_NEXT: Resume from the exact remaining obligations in a newly authorized window.
 
 FILE: [research/2026-11-09-signed-current/README.md](research/2026-11-09-signed-current/README.md)
 
-SOURCE_HASH: `0e0408675eb6232a2000892bdddcdd32a9a1fc8d`
+SOURCE_HASH: `27a7de798e2c8bdc84f16e2ceaa4eb25b8c879be`
 
 SUMMARY: Current one-page research overview.
 
@@ -38,9 +40,9 @@ READ_NEXT: The two exact native current formulations.
 
 FILE: [research/2026-11-09-signed-current/SOURCE_INDEX.md](research/2026-11-09-signed-current/SOURCE_INDEX.md)
 
-SOURCE_HASH: `439ec5084a3690b9e4b136d660e9dee60dcd3926`
+SOURCE_HASH: `b3cb4e2e7d20971cb5187a852bc8a5867e6491d1`
 
-SUMMARY: Ninety-six frozen scoped source/review records and preserved versions.
+SUMMARY: Ninety-nine frozen scoped source/review records and preserved versions.
 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and scoped reviews govern reuse.
 
@@ -68,7 +70,7 @@ READ_NEXT: The eight-hour deadline remains fixed.
 
 FILE: [docs/research/CURRENT_STATE.md](docs/research/CURRENT_STATE.md)
 
-SOURCE_HASH: `e8a5352cbc5b3b9938d001eec7cd6b51f20b7607`
+SOURCE_HASH: `edd69fc8666d360e809dfac2ea719299dfb415f5`
 
 SUMMARY: Current synthesis and preserved historical state.
 
@@ -78,7 +80,7 @@ READ_NEXT: EPR, RPT and the conditional NOC criterion.
 
 FILE: [docs/research/OPEN_PROBLEMS.md](docs/research/OPEN_PROBLEMS.md)
 
-SOURCE_HASH: `201087015a93f76e6fc8356f760050d3bd74d53c`
+SOURCE_HASH: `7b06ec2dad22e06a6322c750051f309a86835a7d`
 
 SUMMARY: Exact remaining mathematical obligations.
 
@@ -88,7 +90,7 @@ READ_NEXT: Use genuine fixed-horizon native premises, not generic product struct
 
 FILE: [docs/research/APPROACHES.md](docs/research/APPROACHES.md)
 
-SOURCE_HASH: `fe3ffc4efeaeca7e4cd85af836d027a35f16989c`
+SOURCE_HASH: `59344361091e15f81d0069466ec186c07bb0c33f`
 
 SUMMARY: Approach history with precise failed-premise scope.
 

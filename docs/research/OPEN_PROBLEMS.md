@@ -1,11 +1,13 @@
-# Open obligations — active continuation, 9 November 2026
+# Open obligations — completed window, 9 November 2026
+
+The fixed eight-hour research budget was observed reached at **2026-11-09 16:23:36 UTC**, elapsed **8:00:15** from the observed start. Substantive research stopped at this budget boundary. Final preservation and publication follow; no background continuation or complete resolution is claimed.
 
 **Exact target: unresolved.** The historical recovery sections include the seven identifiable commits through [`b84ef4c26ed4f389b0c84f55ad7003303ccbf232`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232); later unidentified branch history is outside the verified recovery. Read [TARGET](TARGET.md), [CURRENT_STATE](CURRENT_STATE.md), and the relevant [approach history](APPROACHES.md) first. The [recovered source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) records exact proof/audit versions. These are continuation tasks extracted from the sources; historical deadlines do not authorize a new research window.
 
 
-## Updated obligations — 9 November active window
+## Updated obligations — 9 November completed window
 
-**Target unresolved; fixed window ACTIVE, 08:23:21–16:23:21 UTC.** Sources and exact reviews are in the [current index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md).
+**Target unresolved; fixed window ENDED, 08:23:21–16:23:21 UTC.** Sources and exact reviews are in the [current index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md).
 
 The unrestricted target remains open. One sufficient next result is an integrable native upper estimate for EPR's explicit old-prior residual, retaining both its negative stable square and its correctly reserved product-prior refit. NOC permits an Osgood risk term, not just a linear one, provided its time coefficient is uniformly integrable and every positive error vanishes after the prescribed native/age averaging.
 
@@ -131,3 +133,9 @@ CIW requires one bounded positive invariant velocity weight, independent of time
 Assemble the full argument from the original assumptions. Check Euclidean interior Hölder norm, every fixed dimension/order/contrast, constants depending only on the allowed tuple, classical hypotheses, full tails and true exits, and all approximation orders. For a refutation, hold one tuple fixed and defeat every positive exponent and finite constant with admissible bounded classical examples.
 
 Use the full-candidate procedure in [mathematical_research_goal.md](../../mathematical_research_goal.md). Restricted theorems, exponent ceilings, generic singular processes, and failed proof mechanisms cannot substitute for this final quantifier check.
+
+## Final window continuation interface
+
+CFR bounds the native colored flux and reaction defects before copying, with no actual velocity moment. Its measure-valued continuity system leaves the common rough spatial transport unresolved. VFB transfers the actual fixed-Student faces to a fixed power of the live conditional variance through same-prior fidelity. LVC exactly combines the favorable bracket and mixed moments into a receiving tangent-loss difference; its singular receiving weight and material derivative remain unbounded. None supplies the missing current estimate.
+
+The next executable step is to use CFR9 inside the SAME combined transport action RPT11, or to estimate ERN9 directly, along c=L-tau. Keep the source-velocity flux: the refreshed receiver density does not replace it by receiving velocity times density. Establish a uniformly integrable linear/Osgood clock plus an age-averaged error tending to zero. A pre-copy total-variation bound alone does not pay the fine-copy spatial score. For the separate live-variance route, first justify the full stopped prelimit product identity, then estimate LVC5 uniformly in the variance regularizer; that stopped extension is a future task, not an established result.

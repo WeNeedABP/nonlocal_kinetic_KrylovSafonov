@@ -1,4 +1,6 @@
-# Current research state — active continuation, 9 November 2026
+# Current research state — completed window, 9 November 2026
+
+The fixed eight-hour research budget was observed reached at **2026-11-09 16:23:36 UTC**, elapsed **8:00:15** from the observed start. Substantive research stopped at this budget boundary. Final preservation and publication follow; no background continuation or complete resolution is claimed.
 
 **Outcome: OPEN_TARGET.** No complete proof of the unrestricted estimate and no fixed-parameter counterexample defeating every positive exponent is recorded in the recovered sources. The historical recovery below incorporates the seven identifiable branch commits through [`b84ef4c26ed4f389b0c84f55ad7003303ccbf232`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232), including the milestone-two catalog commit. The recovered research is in [the 5–6 November native-overlap window](../../research/2026-11-05-native-overlap/README.md); [PROVENANCE](PROVENANCE.md) records the history and recovery boundary. The current continuation was recovered from the configured main head `1301b54e249300db80a89fd724669595831cf708`; its first reviewed milestone is `f3616aa42964b1ed74436d29e07237a22b38598b`. Historical recovery limitations below refer to that earlier recovery, not the active checkout.
 
@@ -8,7 +10,7 @@ The [exact target](TARGET.md) is unchanged. The [recovered source index](../../r
 
 ## Current continuation — two precise native current formulations, 9 November 2026
 
-**Target unresolved; fixed window ACTIVE, 08:23:21–16:23:21 UTC.** The [current exact source index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md) identifies ninety-six reviewed records and their precise scopes.
+**Target unresolved; fixed window ENDED, 08:23:21–16:23:21 UTC.** The [current exact source index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md) identifies ninety-nine reviewed records and their precise scopes.
 
 OPRT/OPE/OPS and CPB provide the canonical ordinary receiving trace, full posterior jump energy, and absolute classical transport/curvature on one common actual law. SAP pays the ordinary genuine-source refit. True exits, receiving tails, original tags and the order of native limits remain part of these inputs.
 
@@ -17,6 +19,8 @@ DCA combines the inherited CAR deterministic-age identity with the genuine FIRST
 Two precise current formulations remain. EPR preserves an even residual row and the fixed copy amplitude while reserving the genuine product receiving square. It pays the product-tested curvature and leaves an explicit old-prior cross term with its negative stable square. RPT uses a separate refreshed-product risk with its OWN native fine and coarse faces; all physical coefficient production and the entire reference collision are bounded by that risk. Its remaining term is a combined transport action. SRK supplies the full reflected-kernel collision bound; ERN then gives the even refreshed risk its own single-channel native fine face and product-half coarse floor. Its combined transport action is still open.
 
 SIT pays an averaged finite birth-time intertwiner, but its direction is distinct from the terminal current. CAM excludes a generic product-cohort current bound only on its shrinking horizon. PFR, LPC and CPI show that small-power fine rates and even the entire frozen signed current can both scale with p; they have no fixed-horizon native realization. FCD retains the carrier derivative, KRD the removed receiving loss, and LNC the distinction between local native-small and risk-sized corrections. VPC extends the frozen current to powers of conditional variance for continuous labels, retaining the full signed native correction. None refutes the target.
+
+CFR bounds the native colored flux and reaction defects before copying, with no actual velocity moment. Its measure-valued continuity system leaves the common rough spatial transport unresolved. VFB transfers the actual fixed-Student faces to a fixed power of the live conditional variance through same-prior fidelity. LVC exactly combines the favorable bracket and mixed moments into a receiving tangent-loss difference; its singular receiving weight and material derivative remain unbounded. None supplies the missing current estimate.
 
 The hidden-age ASC/FAS/ATF route and JGR's one-component Osgood payment remain available with their exact scopes. A fixed-floor polynomial estimate is still not a whole-characteristic bound.
 
