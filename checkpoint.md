@@ -32,26 +32,25 @@ The saved PWS calibration shows that full receiving fibers, finite path budgets 
 
 ## Reviewed progress in this active window
 
-Twenty-eight scoped sources now have version-specific reviews in [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md).
+Fifty scoped sources now have exact written reviews in [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md). No complete target resolution is established.
 
-- **SCC/TAS:** one fixed ellipticity tuple, bounded smooth zero-source complementary fields, and a fixed seed can have divergent cancelling curvature on the ORIGINAL straight fan. Generic absolute fan payment is false. The fields remain uniformly Lipschitz and do not refute the target.
-- **PSC/SAO:** exact genuine-minimizer covariance gives affine ACTUAL proximal endpoints and explicit common occupation for the same TAS fields. This distinguishes the actual occupation from the divergent trace.
-- **RTC:** on raw TSC Q, conditional full-curvature control gives old/cohort physical decoder error C sqrt(alpha/h), hence o(h) for h=alpha^theta, theta<1/3. It is a recovered physical interface, not a claim that Q equals MRP P or that copied refitting is paid.
-- **SAC/SST:** signed own-phase excess cancels the old baseline; the positive actual segment measure supplies transport, with a first velocity moment for sigma>1. Common decoder/copied Bayes identification remains unpaid.
-- **FRT/IAT/BFD/RVA:** exact signed receiver and necessary fan identities are available; bounded receiver-adjoint tests fail even for a fixed invariant kernel at sigma>=1. RVA closes coverage only under its additional relative shape premise.
-- **AFC/ACR/CEC/CWD:** source-sensitive proper classes and actual-control/work criteria retain their uniform shape, reference seed, energy and common-stop premises.
-- **SCJ/SAG/SDO/ICC and CT/OC:** selected budgets alone permit endpoint defects when a required source sign is absent. The native singular-image threshold and integrated signed cross-pressure payment remain open.
-- **ISR:** OPEN-5 is closed as a scope reconciliation only. CIW keeps its global extension and common bounded invariant weight.
+- **CAP/LHP:** positive ordinary-floor source populations, a diagonal count martingale, finite normalized phase source cost, all four signed spatial-current faces, and explicit long-history native logarithmic pressure. The positive-age current upper bound remains unproved.
+- **SSR/SLC/DRS:** true marked original-jump receivers represent the finite segment tensor. Incoming rate bias is retained. An exact incoming/POST error identity pays positive source pressure. Dyadic radius changes have summable TV cost, with actual nonlinear information jumps and all exterior faces. Native logarithmic pressure survives; normalized coefficient-tensor variation is not paid.
+- **RIC/LCV:** raw physical curvature, live drift, full bracket and source terms are paid. A signed coefficient covariance against copied second differences, minus its Dirichlet square, remains. Generic instantaneous covariance obstructions were already MC/FMC; provenance is explicit.
+- **GSB:** an actual gamma-stable source dominates the normalized tensor as a bounded latent mark. Revealing dyadic scale bins has a paid countable-label cost and gives an integrated revealed-bin instantaneous birth-current bound. Hidden mixtures, tensor-weighted posteriors and positive-age propagation are not covered.
+- **CCA/SGC/GFE:** common original-source core budgets, true exits and annular receivers are established. Shifted covariant rows have uniform common occupation using inherited NDF/LTF; finite relative jump action supplies a separate transfer criterion. Both are additional coefficient assumptions.
+- **JSC/LSR/SCC/TAS:** generic normalized intermediate-radius tensor telescopes, persistence of birth scores, and absolute ballistic-fan curvature payment fail in their stated method scopes. Their complete signed actions preserve cancellations. These are not target counterexamples.
+- **SRA/provenance:** the scalar full-flux identity is inherited NAE; new resistance and two-measure Poincare bounds do not imply occupation density, closability or a faithful local realization. Earlier endpoint, center-control, selected-source and invariant-weight conclusions retain their precise scopes.
 
 ## Workers and current executable actions
 
-Active workers: /root/scalar_endpoint, /root/paired_trace, /root/cohort_decoder. Root owns shared navigation, independent audits and publication.
+Active workers: /root/scalar_endpoint, /root/paired_trace, /root/cohort_decoder. Root owns shared navigation, audits and publication.
 
-NEXT_ACTION: compare the SAME raw old and actual source-cohort populations after independent spatial copying. Retain cross-refitting and all time, age and copy faces. Test a fixed ordinary-population floor and explicitly compute every extra derivative introduced by copy-dependent source marks.
+NEXT_ACTION: derive a signed temporal identity coupling the true source receiving square, full original-row current and live common-field covariance. Preserve full core plus tail, discrete reveal information, radius-selection jumps and all physical/copy faces. Test whether the retained negative receiver square pays any covariance contribution without assuming propagated scores.
 
-PARALLEL_ACTION: seek a signed or geometry-sensitive original transport quantity that tolerates TAS cancellation and still forces native overlap. PSC/SAO are concrete cancellation tests, not general native hypotheses.
+PARALLEL_ACTION: investigate a color-restricted actual continuation comparison for CCA beyond the autonomous shifted-covariant class. Constant-field purity cannot control arbitrary future-kernel TV; only a justified color-specific functional could improve this.
 
-PARKED_FAILURES: generic absolute ballistic-fan payment is now REFUTED in its proposed scope. One-profile source, ordinary selected variation, dense support, independent endpoint freezing, and identifying physical decoder purity with copied purity do not close the gate. Finite phase points of opposite colors at one (t,x) need not have finite full receiving fibers there; isolated switches are not excluded by that topology alone.
+PARKED_FAILURES: generic absolute ballistic-fan payment, generic coefficient-potential telescoping and automatic persistence of birth scores are refuted in their displayed scopes. Instantaneous physical purity does not pay copied covariance. A small positive-population TV error does not pay normalized tensor variation. No unproved faithful local process is inferred from scalar flux inequalities.
 
 ## Publication and timing checkpoint
 
@@ -59,7 +58,9 @@ The first ordinary non-force milestone was successfully published to `main` as `
 
 Milestone two was successfully published as **d75e6a32c44c52886c3cbfe48525392a4cb4c5f2**, full tree `d0cbbb8d11979b18bcf32edec3622298152e396f`, with the successful non-force ref update observed at **2026-11-08 23:33:59 UTC**, 1 hour 27 minutes 31 seconds after the fixed start. Local and remote heads were verified equal. The research window remains ACTIVE and its fixed deadline is unchanged. The exact initial navigation is preserved in this window's inherited/ directory.
 
-Milestone three is locally prepared with thirteen further reviewed sources and their exact audits. Publication has not yet been observed at this checkpoint version. The window remains ACTIVE; the fixed deadline is unchanged.
+Milestone three was successfully published as **b75bed24aa77e18000fc362db3b7203876617969**, tree `b0edef10343c90c0324aec8d22ba5c65d17d67b6`, with the expected-head non-force update observed at **2026-11-09 00:12:07 UTC** (elapsed 2 hours 5 minutes 39 seconds). Local and remote heads were reconciled. It includes thirteen further reviewed sources, for 28 indexed sources. The window remains ACTIVE; the fixed deadline is unchanged.
+
+Milestone four is locally prepared with 22 further reviewed sources (50 total), provenance addenda and exact audits. Its publication is not yet observed in this checkpoint version. Observed preparation clock: 2026-11-09 01:55:39 UTC; the research window remains ACTIVE under the unchanged deadline.
 
 ## Exact target (unchanged)
 

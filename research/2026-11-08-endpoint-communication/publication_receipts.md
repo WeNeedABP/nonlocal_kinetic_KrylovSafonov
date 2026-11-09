@@ -24,3 +24,11 @@ The fixed research window is 2026-11-08 22:06:28 UTC to 2026-11-09 06:06:28 UTC.
 - Scope: 29 task-owned changed/new paths, including nine further independently reviewed mathematical sources, matching audits, an exact RESULTS navigation backup, and live navigation updates. The reviewed index now contains fifteen sources. The full indexed tree was compared against every inherited non-navigation blob, and the authoritative target block was checked byte for byte.
 
 Subsequent receipts will be recorded only after an observed successful ref update. A preparation checkpoint is not a publication receipt.
+
+## Milestone three — observed publication
+
+- Successful expected-head, non-force update observed: **2026-11-09 00:12:07 UTC**, 2 hours 5 minutes 39 seconds after the fixed start.
+- Commit: `b75bed24aa77e18000fc362db3b7203876617969`; tree: `b0edef10343c90c0324aec8d22ba5c65d17d67b6`; parent: `d75e6a32c44c52886c3cbfe48525392a4cb4c5f2`.
+- Published 13 further reviewed sources and exact audits, with navigation updated to 28 sources. The SCC/TAS method obstructions, PSC/SAO actual occupation, signed SAC/SST balances, and raw RTC decoder rate remain scoped as stated.
+- Remote main was reread at the new commit. The identical commit object was reconstructed locally and both local main and origin/main were updated. Original non-navigation blobs and the exact target were verified preserved.
+- Research remains ACTIVE under the fixed 06:06:28 UTC deadline. This receipt update records the observed push after the published commit; it will be included in the next ordinary milestone.

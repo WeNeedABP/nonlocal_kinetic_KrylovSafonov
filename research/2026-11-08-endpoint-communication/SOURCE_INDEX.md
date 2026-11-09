@@ -284,3 +284,232 @@ Target v1 remains unresolved. Entries below identify frozen written sources and 
 - Remaining obligation or exclusion: The original off-contact upper source diverges; this is not a source-compatible native or target counterexample.
 
 TAS preserves its exact prior label-only version in [notes/versions/transport_aligned_saddle_fan_curvature_obstruction.55099a5c4497.md](notes/versions/transport_aligned_saddle_fan_curvature_obstruction.55099a5c4497.md), blob `55099a5c449742f9193ede71bbe86b6947a2bdd7`. Its old abbreviation TSC is not the inherited sign-controlled TSC law. SST also has a separately labeled same-author reconstruction; the independent review above is the root audit.
+
+## ARSC
+
+- Source: [notes/annular_receiver_signed_core_fan_criterion.md](notes/annular_receiver_signed_core_fan_criterion.md)
+- Source Git blob: `b9df4e5e82114ded81e061d203e6d049b766df6c`
+- Claim scope: An original-source annular inequality retains a signed finite core; a lower bound on every weighted core prefix pays finite-height receiver coverage.
+- Audit: [audits/root_audit_annular_signed_fan_and_alignment.md](audits/root_audit_annular_signed_fan_and_alignment.md)
+- Audit Git blob: `a2573a70542f5f87f8773f43d943a0dc6a87d980`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: The signed prefix payment is an additional premise; an arbitrary Borel row is integrated only against admissible absolutely continuous fan measures.
+
+## ARFB
+
+- Source: [notes/annular_receiver_future_buffer_signed_test.md](notes/annular_receiver_future_buffer_signed_test.md)
+- Source Git blob: `1e77e7d66c7b61723c54db33bf6305ee6b55e7f4`
+- Claim scope: A terminal-zero future-buffer test reduces the receiver criterion to a lower bound on the SUM of two signed core tests.
+- Audit: [audits/root_audit_annular_signed_fan_and_alignment.md](audits/root_audit_annular_signed_fan_and_alignment.md)
+- Audit Git blob: `a2573a70542f5f87f8773f43d943a0dc6a87d980`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: The paired sum is unpaid on different native anchor measures; same-anchor TAS cancellation is a consistency check only.
+
+## PSMA
+
+- Source: [notes/paired_source_measure_alignment_identity.md](notes/paired_source_measure_alignment_identity.md)
+- Source Git blob: `b970125a373434d44656b3b67ab8ab78bcabe290`
+- Claim scope: An exact paired source-measure identity separates measure alignment from smooth barrier cost; actual recoloring births have a paid opposite-low-height bound.
+- Audit: [audits/root_audit_annular_signed_fan_and_alignment.md](audits/root_audit_annular_signed_fan_and_alignment.md)
+- Audit Git blob: `a2573a70542f5f87f8773f43d943a0dc6a87d980`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: A reset preserves instantaneous spatial support. Aligning source measures after transport and counting continuous winner changes remain unpaid.
+
+## RPF
+
+- Source: [notes/raw_decoder_ordinary_floor_refit.md](notes/raw_decoder_ordinary_floor_refit.md)
+- Source Git blob: `a835a7cfc77c27b65f89a61573fdab672f12a373`
+- Claim scope: An ordinary-population floor pays old-weighted physical refitting and yields compatible raw age/floor exponent choices.
+- Audit: [audits/paired_trace_audit_raw_decoder_ordinary_floor_refit.md](audits/paired_trace_audit_raw_decoder_ordinary_floor_refit.md)
+- Audit Git blob: `bf2cc1514ed6f425d36e3bece8f66b4869735eb1`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: This one-sided physical comparison retains all copy faces and does not remove the positive copy-information residue.
+
+## CDR
+
+- Source: [notes/copy_velocity_dependent_reset_selection_and_reaction.md](notes/copy_velocity_dependent_reset_selection_and_reaction.md)
+- Source Git blob: `50947437f36113963a2c6fecf60a504a1f703db4`
+- Claim scope: A copy-dependent true reset has an explicit selection current and reaction cost, with a fixed-amplitude integrable bound.
+- Audit: [audits/scalar_audit_copy_dependent_reset_reaction.md](audits/scalar_audit_copy_dependent_reset_reaction.md)
+- Audit Git blob: `5c512fb7155fcc4b33a630eb779ab93904c2bf2b`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: Moving copied dissipation into the age reaction does not cancel it for free.
+
+## CBA
+
+- Source: [notes/commuting_velocity_source_copy_debit_and_log_age_balance.md](notes/commuting_velocity_source_copy_debit_and_log_age_balance.md)
+- Source Git blob: `433611e7f5e6f5e249fb05c0f00d851a6d5d6f1a`
+- Claim scope: A fixed additive source commutes with joint copying and has an exact information/refitting ledger, including the true age-zero birth debit.
+- Audit: [audits/root_audit_common_core_and_commuting_birth.md](audits/root_audit_common_core_and_commuting_birth.md)
+- Audit Git blob: `502ae33a92e732d78819832376982ec84c5a7474`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: The leading birth loss cancels against the corresponding age-risk difference; physical label purity does not pay copied birth loss.
+
+## CAP
+
+- Source: [notes/copy_aligned_positive_age_kernel_clock_and_transfer.md](notes/copy_aligned_positive_age_kernel_clock_and_transfer.md)
+- Source Git blob: `8d7628339d889c1fb8b759d78be4474338b9de7e`
+- Claim scope: A positive ordinary floor and diagonal compensated-count weight give zero spatial directed reaction, a finite full-phase source clock, and a uniform four-face signed current comparison.
+- Audit: [audits/paired_trace_audit_copy_aligned_positive_age_kernel.md](audits/paired_trace_audit_copy_aligned_positive_age_kernel.md)
+- Audit Git blob: `76e752008f8a8e8b6323d74d79a1fdd4e7ec2f19`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: The comparison is for complete signed spatial currents. Positive-age descendants need not retain birth scores, and a macroscopic cohort fraction needs genuine history.
+
+## JSF
+
+- Source: [notes/exact_positive_jump_segment_flux.md](notes/exact_positive_jump_segment_flux.md)
+- Source Git blob: `e0188708ab2e323db9494e2faa0de5e1eea961cf`
+- Claim scope: An all-dimensional finite-radius positive segment tensor represents the exact original core; Gaussian weighted-perspective bounds hold at a matched radius.
+- Audit: [audits/scalar_audit_positive_jump_segment_flux.md](audits/scalar_audit_positive_jump_segment_flux.md)
+- Audit Git blob: `d9e3ef86e2d014aa4108ca95841eb1c3af0244b8`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: The scalar full-flux identity was already NAE. No pointwise tensor/density upper bound or varying-radius telescope follows; signed null perturbations require the stated integrability addendum.
+
+## JSC
+
+- Source: [notes/exact_segment_flux_intermediate_annulus_obstruction.md](notes/exact_segment_flux_intermediate_annulus_obstruction.md)
+- Source Git blob: `5ec25bbabded9a73d42273518819bc6a8b959bb0`
+- Claim scope: The same actual forward-null KJN family gives arbitrarily many intermediate-radius normalized tensor losses despite unchanged actual law and bounded entropy.
+- Audit: [audits/scalar_audit_positive_jump_segment_flux.md](audits/scalar_audit_positive_jump_segment_flux.md)
+- Audit Git blob: `d9e3ef86e2d014aa4108ca95841eb1c3af0244b8`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: The complete core plus tail cancels exactly. This excludes a generic coefficient-potential telescope, not the target or a full signed-action estimate.
+
+## CCA
+
+- Source: [notes/common_core_actual_law_annular_receiver_budget.md](notes/common_core_actual_law_annular_receiver_budget.md)
+- Source Git blob: `63e2d4351ff4dfb4124679ea362681a162dcccb6`
+- Claim scope: One common source-continuous core row and a genuine jump realization pay both original positive profiles and their annular receiver budgets, retaining true exits.
+- Audit: [audits/root_audit_common_core_and_commuting_birth.md](audits/root_audit_common_core_and_commuting_birth.md)
+- Audit Git blob: `502ae33a92e732d78819832376982ec84c5a7474`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: A common nonzero spatial occupation component remains an additional premise; weak ballistic closeness is not a TV overlap theorem.
+
+## LHP
+
+- Source: [notes/long_history_aligned_cohort_budget_and_log_pressure.md](notes/long_history_aligned_cohort_budget_and_log_pressure.md)
+- Source Git blob: `dccb2993af8d7b11044a9082357c4e4ec7ac2c76`
+- Claim scope: On the raw all-horizon law, true source conditioning pays long-history CAP budgets and produces logarithmic coarse-to-fine phase pressure with explicit horizon constants.
+- Audit: [audits/root_audit_long_history_aligned_pressure.md](audits/root_audit_long_history_aligned_pressure.md)
+- Audit Git blob: `3e62b602f9d4a81dfd4b536857d7c65327855162`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: LHP26, a sufficient C0+C1 log L positive-age current upper estimate, is explicitly unproved. A birth-only bound is insufficient.
+
+## GRC
+
+- Source: [notes/common_core_galilean_row_overlap.md](notes/common_core_galilean_row_overlap.md)
+- Source Git blob: `ff03b2f9a8f99a6c53317aaf292426fa8a9aaa25`
+- Claim scope: A common original Galilean-covariant row gives an actual affine boost and a uniform common occupation component, closing CCA within that class.
+- Audit: [audits/root_audit_covariant_core_and_finite_action.md](audits/root_audit_covariant_core_and_finite_action.md)
+- Audit Git blob: `28bda6a4d81b8cf029e704f2a2b560144c15271f`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: The initial-fibre covariance origin is an additional hypothesis; SGC later removes that origin restriction within the shifted class.
+
+## GFE
+
+- Source: [notes/common_core_finite_energy_row_overlap.md](notes/common_core_finite_energy_row_overlap.md)
+- Source Git blob: `742046e5ed1249ac52aeef8bb5bf318dfb2b3a2d`
+- Claim scope: Finite original-row relative jump action transfers covariant overlap to the actual row with an explicit likelihood cost, and source budgets are rebuilt on that law.
+- Audit: [audits/root_audit_covariant_core_and_finite_action.md](audits/root_audit_covariant_core_and_finite_action.md)
+- Audit Git blob: `28bda6a4d81b8cf029e704f2a2b560144c15271f`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: The action assumption is additional. Smooth source dependence alone need not make whole-path laws equivalent under a boost.
+
+## LSR
+
+- Source: [notes/last_source_phase_ledger_and_birth_score_obstruction.md](notes/last_source_phase_ledger_and_birth_score_obstruction.md)
+- Source Git blob: `89a711c10b1e2165f50444f0cc0445964bfe657a`
+- Claim scope: The exact last-source ledger retains killing, birth and ancestry information; a periodic smooth common row destroys uniform birth scores at positive age.
+- Audit: [audits/paired_trace_audit_last_source_and_receiver_commutator.md](audits/paired_trace_audit_last_source_and_receiver_commutator.md)
+- Audit Git blob: `b2f9c9321a04599b56782ac9a0f1020b13c312bf`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: This is a source-propagation method obstruction, not a native two-color counterexample or a target refutation.
+
+## RIC
+
+- Source: [notes/raw_field_insertion_and_receiver_posterior_commutator.md](notes/raw_field_insertion_and_receiver_posterior_commutator.md)
+- Source Git blob: `f9e9157554d5f8b78ac50cce236b7fba2271027d`
+- Claim scope: The paired current splits into a raw physical-field term paid by full original curvature and an explicit receiving posterior commutator with negative squares retained.
+- Audit: [audits/paired_trace_audit_last_source_and_receiver_commutator.md](audits/paired_trace_audit_last_source_and_receiver_commutator.md)
+- Audit Git blob: `b2f9c9321a04599b56782ac9a0f1020b13c312bf`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: The generic instantaneous covariance obstruction was already MC/FMC. The new reduction leaves a signed temporal commutator estimate unpaid.
+
+## LCV
+
+- Source: [notes/live_common_field_variance_and_temporal_covariance_reduction.md](notes/live_common_field_variance_and_temporal_covariance_reduction.md)
+- Source Git blob: `f066d819b4eb1a71c447b6ac84d110b2e2c0553c`
+- Claim scope: A live common-field conditional variance identity pays actual drift, full bracket and source terms under CAP, leaving regularized covariance-minus-Dirichlet pressure.
+- Audit: [audits/root_audit_live_common_field_variance.md](audits/root_audit_live_common_field_variance.md)
+- Audit Git blob: `a2f3776b2683810ad6f2bb7272d320b319143ee3`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: The common-row covariance current is still unpaid. The original weighted row and the separate source are retained without a second diagonal-tilt generator.
+
+## SRA
+
+- Source: [notes/scalar_full_flux_resistance_and_two_measure_gate.md](notes/scalar_full_flux_resistance_and_two_measure_gate.md)
+- Source Git blob: `bfccf6754787eac97c00afba4fc4a42362dd94cc`
+- Claim scope: For scalar order above one, the recovered full flux has an explicit resistance estimate, A1/reverse-Hoelder bounds and a two-measure Poincare inequality.
+- Audit: [audits/paired_trace_audit_scalar_flux_resistance.md](audits/paired_trace_audit_scalar_flux_resistance.md)
+- Audit Git blob: `fedc86c73c8ef6a7768ee004542cdbbbfda5ef2c`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: These do not make the occupation density absolutely continuous, prove a closable local form, or construct a faithful local process. The colored flux commutator remains essential.
+
+## SSR
+
+- Source: [notes/actual_segment_tensor_source_and_aligned_clock.md](notes/actual_segment_tensor_source_and_aligned_clock.md)
+- Source Git blob: `8f47f6ada11c42eeccc6981fd85bf13532666ea2`
+- Claim scope: The finite segment tensor is exactly a direction-marked TRUE POSTreceiver population of a dominated even actual channel; its variable-compensator CAP population is O(R^(sigma/2)) close to the ordinary law.
+- Audit: [audits/cohort_audit_segment_source_clock_and_radius_selection.md](audits/cohort_audit_segment_source_clock_and_radius_selection.md)
+- Audit Git blob: `aa3c8d5113b89c09ace9d964def372926ea82a4f`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: The actual rate-weighted incoming partner must be retained. Positive population closeness is not a variation estimate for the normalized tensor.
+
+## SLC
+
+- Source: [notes/segment_source_finite_positive_log_clock.md](notes/segment_source_finite_positive_log_clock.md)
+- Source Git blob: `6f839e31065f19a7f1d23f904088410ed41dde6e`
+- Claim scope: For the true segment source, an exact incoming-error minus POSTbirth-error identity bounds positive normalized source cost by its deterministic finite clock, without a common-state channel assumption.
+- Audit: [audits/cohort_audit_segment_source_clock_and_radius_selection.md](audits/cohort_audit_segment_source_clock_and_radius_selection.md)
+- Audit Git blob: `aa3c8d5113b89c09ace9d964def372926ea82a4f`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: The negative receiving square has not yet been linked to a paid signed temporal covariance estimate. True deaths would add their explicit mass term.
+
+## DRS
+
+- Source: [notes/dyadic_segment_radius_selection_and_regularized_pressure.md](notes/dyadic_segment_radius_selection_and_regularized_pressure.md)
+- Source Git blob: `c4820fec4f07e483e4896b82d268cd71a911dd2a`
+- Claim scope: Deterministic dyadic radius changes have summable tagged-TV selection cost, retain exact nonlinear information jumps and all four faces, and preserve native logarithmic regularized pressure.
+- Audit: [audits/cohort_audit_segment_source_clock_and_radius_selection.md](audits/cohort_audit_segment_source_clock_and_radius_selection.md)
+- Audit Git blob: `aa3c8d5113b89c09ace9d964def372926ea82a4f`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: Only positive receiver-population changes are paid. The normalized coefficient tensor and complementary large-jump action are not bounded; JSC remains a valid guard.
+
+## SGC
+
+- Source: [notes/common_core_shifted_covariance_inherited_fourier.md](notes/common_core_shifted_covariance_inherited_fourier.md)
+- Source Git blob: `8094cdf5dc296ef10f863a28c61ffe44dfe01003`
+- Claim scope: The inherited NDF/LTF Fourier theorem closes CCA for k(t,x-(t+c)v,w), uniformly in any real covariance origin c, on the same source-selected true-exit core law.
+- Audit: [audits/root_audit_shifted_covariant_core_overlap.md](audits/root_audit_shifted_covariant_core_overlap.md)
+- Audit Git blob: `c8efc9d021ab91afb3fe3fbadbc3037c6f4f7dd8`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: This is a proper-class bridge. General hidden physical-state dependence destroys the common continuation; the audit specifies a tube radius below the available mark core.
+
+## GSB
+
+- Source: [notes/gamma_stable_receiver_dyadic_reveal_born_current.md](notes/gamma_stable_receiver_dyadic_reveal_born_current.md)
+- Source Git blob: `cfb435dc4e0f691e35cec53661e0001c5776df42`
+- Claim scope: An actual gamma-stable source dominates the normalized segment tensor as a bounded latent mark; a paid dyadic scale reveal gives an integrated revealed-bin birth-current bound C[1+log(1+H/R^sigma)].
+- Audit: [audits/root_audit_gamma_stable_revealed_born_current.md](audits/root_audit_gamma_stable_revealed_born_current.md)
+- Audit Git blob: `94cbc229544b497e7a1d84bbf4744cacc75aa56b`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; audit qualifications and prior contributions are retained in the written review.
+- Remaining obligation or exclusion: The estimate is birth-only and revealed-bin. Neither a hidden-mixture or matrix-weighted posterior bound nor positive-age score propagation is inferred.
+
+## Addenda and provenance
+
+- [notes/exact_segment_signed_integrability_addendum.md](notes/exact_segment_signed_integrability_addendum.md), blob `1a625793696191b073e40f7f9d45cec11733554d`.
+- [notes/scalar_full_flux_recovered_nae_provenance.md](notes/scalar_full_flux_recovered_nae_provenance.md), blob `fa7d85c5cd656d38bfe79bcaebbae8b0899823d9`.
+- [notes/raw_covariance_recovered_provenance.md](notes/raw_covariance_recovered_provenance.md), blob `74dda30b71e39738a9e888394d31a7f7dbc4bb3a`.
+- [audits/scalar_audit_dyadic_segment_radius_selection.md](audits/scalar_audit_dyadic_segment_radius_selection.md), blob `f83ad64c124fa1853361f6713c972af1a2b9efa3`.
+
+The NAE scalar full-flux identity, MC/FMC covariance obstruction and NDF/LTF autonomous Fourier theorem are recovered inherited results. Their new uses above do not reclassify those results as new discoveries. The separate scalar DRS audit discloses its authorship of SSR/SLC inputs; the cohort audit independently reconstructs those three new sources.

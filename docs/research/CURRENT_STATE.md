@@ -6,20 +6,19 @@ The inherited 4 November sources remain at commit `63db8e10ba659bfc621ec38b95b4e
 
 The [exact target](TARGET.md) is unchanged. The [recovered source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) identifies the written proof/audit versions. “Audited” below means the recorded scoped written review; recovery and matching hashes do not formally verify a proof.
 
-## Current continuation: signed source transport and copied-information comparison
+## Current continuation: actual segment sources and the signed covariance gate
 
-The fixed deadline and observed publication state are in [checkpoint](../../checkpoint.md). The [current exact index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) contains **28 reviewed sources**, each with its frozen proof and scoped audit.
+The fixed deadline and observed publication state are in [checkpoint](../../checkpoint.md). The [current exact index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) contains **50 scoped source/review records**. Historical catalogs below remain frozen.
 
-- **SCC/TAS:** bounded smooth zero-source fields at one fixed ellipticity tuple disprove generic pointwise curvature absorption and unweighted absolute ballistic-fan payment. The profiles remain uniformly Lipschitz. No target counterexample follows.
-- **PSC/SAO:** exact genuine-selector shear covariance produces affine actual endpoints and explicit common occupation. This holds for the SAME TAS calibration, despite its distinct divergent straight-fan curvature. General position feedback is still unpaid.
-- **FRT/BFD/RVA:** fixed-receiver signed identities and the necessary original fan debit are valid. RVA closes finite-locus coverage under a relative velocity-shape assumption, including fixed finite velocity rank. The source does not imply that premise.
-- **SAC/SST:** signed own-phase cohort excess cancels the old baseline with all age and exit faces retained. SST provides the actual positive segment measure and, above order one, a paid first velocity moment. The proxy-to-common-decoder/Bayes identification is open.
-- **RTC:** the RAW actual TSC law has physical old/cohort decoder error C sqrt(alpha/h), giving o(h) for h=alpha^theta, theta<1/3. This recovers a physical interface with a direct conditional-curvature proof. The copied populations, cross-refitting and positive RSC copy-information residue remain separate. TSC Q is not MRP P.
-- **AFC/ACR/CEC/CWD:** proper-class coverage and actual-control/work interfaces retain their additional shape, reference seed, energy, derivative and common-stop hypotheses.
-- **SCJ/SAG/SDO/ICC and CT/OC:** selected work alone permits jumps or atoms if a source sign is absent; a quantitative scalar image defect remains sufficient but unpaid. Common-flight pressure and its local-time trace still require signed native upper payment.
-- **ISR/IAT:** OPEN-5 is reconciled, while the invariant receiver-adjoint obstruction is separately explicit. No general common invariant weight or adjoint Lp bound is asserted.
+- **CAP/LHP:** an ordinary floor and diagonal count martingale pay the complete signed spatial-current comparison and the positive full-phase source clock. Explicit long-history raw budgets yield logarithmic native pressure. A positive-age current upper bound is still needed.
+- **SSR/SLC/DRS:** the finite segment tensor is a true marked jump-receiver population; its incoming rate-weighted partner is retained. The positive logarithmic source cost is finite without a common-state channel assumption. Dyadic radius-selection faces have a summable TV payment, and every finite nonlinear information jump and outer face is retained. This is not a normalized tensor variation estimate.
+- **RIC/LCV:** after raw full curvature, actual field drift/bracket and source costs, the remaining quantity is signed conditional coefficient covariance against copied second differences minus the retained Dirichlet square. The generic instantaneous obstruction is inherited MC/FMC; the new result is the precise actual-law temporal reduction.
+- **GSB:** an actual gamma-stable source dominates the tensor as a bounded latent mark. A paid dyadic label reveal gives an integrated revealed-bin instantaneous birth-current bound. Positive-age score propagation, hidden mixtures and matrix-weighted posterior bounds remain separate.
+- **CCA/SGC/GFE:** one common original-source core law pays annular receiving budgets. Shifted covariance gives uniform common occupation through inherited NDF/LTF, with arbitrary real covariance origin. A finite relative-action assumption also transfers overlap. Neither premise is supplied by an arbitrary measurable row.
+- **JSC/LSR and SCC/TAS:** a generic intermediate-radius coefficient-potential telescope, automatic persistence of birth scores, and generic absolute ballistic-fan curvature payment are refuted in their stated method scopes. Complete signed actions retain their cancellations. No target counterexample results.
+- **SRA and provenance:** scalar full flux was already NAE; its new resistance and two-measure Poincare bounds do not construct a faithful local process or a closable form. All earlier endpoint, proper-shape and control interfaces retain their indexed scope. ISR's OPEN-5 reconciliation stays closed.
 
-NEXT: compare copied information and refitting on the SAME raw actual law, retaining every time, age, copy and source-selection face; test a fixed ordinary-population floor. In parallel seek a signed or geometry-sensitive source quantity that allows TAS cancellation yet forces native finite-height overlap. Do not revive the now-refuted universal absolute fan-curvature estimate. Historical scopes below remain unchanged.
+NEXT: couple the true source receiving square to the full original-row covariance current in a signed temporal identity. Keep core plus tail, actual labels, radius jumps and all physical/copy faces. In parallel, investigate a color-restricted replacement for autonomous common continuation. No unrestricted theorem or counterexample has been established.
 
 ## Latest recovered frontier
 

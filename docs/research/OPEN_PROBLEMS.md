@@ -2,6 +2,12 @@
 
 **Exact target: unresolved.** This handoff includes the seven identifiable commits through [`b84ef4c26ed4f389b0c84f55ad7003303ccbf232`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232); later unidentified branch history is outside the verified recovery. Read [TARGET](TARGET.md), [CURRENT_STATE](CURRENT_STATE.md), and the relevant [approach history](APPROACHES.md) first. The [recovered source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) records exact proof/audit versions. These are continuation tasks extracted from the sources; historical deadlines do not authorize a new research window.
 
+## Active 9 November reduction
+
+The current [50-source index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) supersedes only the earlier NEXT tests below, not their proof scopes. CAP resolves the fixed-floor signed spatial-current comparison with all faces; SSR/SLC/DRS resolve the actual segment-source, positive source-clock and deterministic dyadic population-selection costs. The central open requirement is now a **signed temporal bound on RIC/LCV's copied coefficient covariance minus its Dirichlet square**, using the same live field, true receiving square and full core-plus-tail action. JSC rules out a generic normalized coefficient telescope; LSR rules out automatic positive-age birth-score propagation. GSB supplies a paid revealed-bin birth-only estimate whose temporal use is still open.
+
+For OPEN-1, CCA supplies a common original-source core law and annular budgets. SGC proves overlap for the extra shifted-covariant class `k(t,x-(t+c)v,w)` with constants uniform in `c`, using inherited NDF/LTF. GFE needs an additional finite relative-action assumption. The general row has neither a proved common autonomous continuation nor a paid source-measure alignment. SRA's scalar two-measure Poincare bound does not itself produce a faithful local process or absolute continuity of occupation.
+
 ## OPEN-1 — Native finite-height spatial overlap
 
 **Priority:** the primary native route in the recovered handoff, with a concrete scalar endpoint-map problem and a distinct current-color trace problem.
