@@ -20,13 +20,15 @@
 | How should new work be recorded? | [AI instructions](AGENTS.md), [organization and maintenance](docs/research/ORGANIZATION.md), [research procedure](mathematical_research_goal.md) |
 | What was preserved, and what gaps remain? | [Provenance](docs/research/PROVENANCE.md) and [recovery boundaries](docs/research/recovery-2026-11-06/README.md#recovery-boundary) |
 
-## Active continuation — 8 November 2026
+## Latest continuation — 8–9 November 2026
 
-The fixed eight-hour window runs from **2026-11-08 22:06:28 UTC to 2026-11-09 06:06:28 UTC**. [Current overview](research/2026-11-08-endpoint-communication/README.md), [94 exact source/review records](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md), [checkpoint](checkpoint.md), [publication receipts](research/2026-11-08-endpoint-communication/publication_receipts.md). Research remains active.
+**OUTCOME: RESEARCH CHECKPOINT; target unresolved.** The fixed eight-hour window ran from **2026-11-08 22:06:28 UTC** to **2026-11-09 06:06:28 UTC**. Its deadline was observed reached at **2026-11-09 06:06:32 UTC** (elapsed **8:00:04**). Substantive research stopped at this actual budget boundary; final preservation/publication follows. No platform failure or mathematical resolution is claimed. [Overview](research/2026-11-08-endpoint-communication/README.md), [102 exact source/review records](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md), [checkpoint](checkpoint.md), [publication receipts](research/2026-11-08-endpoint-communication/publication_receipts.md).
 
-**The unrestricted target remains open.** NBR and VSW now pay every observation-scale, transport, source and native temporal error with a finite normalized debit. VSW leaves one fully observed signed collision current, with a common finite receiving mark law at every stable order and both favorable squares retained. PSR supplies the positive Student channel, PGT its weighted transport estimate, and HAR an exact constant inner receiving core in an enlarged box.
+NBR/VSW now pay every source, observation-scale, transport, less observed current and native temporal error with finite normalized debits. OSW strengthens this to ONE unchanged physical law at every copy horizon by splitting genuine source channels from its lower stable floor. One signed fully observed Student collision current remains, with both favorable squares retained. PSR/PGT/HAR supply its positive finite mark law, paid mixed transport and exact constant inner receiving core in an enlarged box.
 
-FPR separately constructs an explicit continuous pointwise row shared by both tags and a common fixed-strip Hunt family, while preserving full native curvature/BV estimates with a summable O(alpha^2) debit. Its modulus is not alpha-uniform. The remaining task is quantitative: pay the exact signed covariance or the same-physical-time spatial trace. No complete proof or target counterexample follows.
+FPR/FSA separately give a common pointwise Hunt phase family and preserve it under small deterministic genuine sources, with the same native field budget. HPI proves physical information monotonicity and paid clock-revealed birth losses without assuming phase densities. UBG then removes the clock for the true birth gap by risk concavity and a vanishing source-clock partition error. The resulting native field refit difference is paid without multiplying fidelity by an infinite source clock. None of these claims supplies an alpha-uniform overlap estimate.
+
+The concrete next test is CRP: construct a nonnegative potential comparable to the live variance whose signed derivative absorbs the remaining current. Its sufficient Gronwall theorem is proved, while its coefficient refit, physical mark diagonal and changing observation terms remain unproved. The exact unrestricted Hölder estimate and its fixed-parameter classical negation remain undecided.
 
 ## Latest recovered frontier
 

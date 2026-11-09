@@ -1,6 +1,6 @@
-# Research checkpoint — active continuation, 8 November 2026
+# Research checkpoint — completed window, 8–9 November 2026
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; substantive continuation active.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; OUTCOME: RESEARCH CHECKPOINT; fixed window ended.
 
 ## Execution and repository
 
@@ -19,7 +19,7 @@ Authoritative source: the complete marked block in `launch_message.txt`, blob `5
 
 For every fixed `(d,s,lambda,Lambda)`, establish a positive Euclidean interior Hölder exponent and finite constant uniform over all stated classical solutions and increment-even measurable kernels, or refute this for one fixed tuple and every positive exponent. Increment evenness is not source–receiver symmetry. Preserve all receiving tails, the original bounded source, actual classical hypotheses, true exit values, law/profile identity and limiting order.
 
-## Recovered state and active mathematical actions
+## Recovered starting state (historical orientation)
 
 The exact recovered frontier through `b84ef4c` is preserved in `research/2026-11-05-native-overlap/` and documented in `docs/research/CURRENT_STATE.md`. The initial handoff and maintained navigation bytes are archived in this window's `inherited/` directory. `README.md` remains the established repository overview.
 
@@ -30,25 +30,32 @@ The exact recovered frontier through `b84ef4c` is preserved in `research/2026-11
 
 The saved PWS calibration shows that full receiving fibers, finite path budgets and exponential finite-level separation alone permit a wall; its off-contact source violates the native bound. This is a method obstruction, not a target counterexample. Existing source/trace restrictions are retained.
 
-## Reviewed progress in this active window
+## Reviewed progress in this completed window
 
-Ninety-four scoped sources have version-specific written reviews in [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md). The unrestricted target remains unresolved.
+The [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) contains **102 scoped sources with exact written reviews**. The unrestricted target remains unresolved.
 
-- NBR makes the live-field Bessel transport debit integrable. VSW's two-source vanishing-weight ledger also pays the entire less observed current, Student scale, Pearson transport and every native source/BV/bracket error. One fully observed original collision current remains at every stable order.
-- PSR proves the positive Student Pearson convolution, full stable-tail source and exact common finite mark representation. PGT pays its weighted transport at all orders. HAR gives an exact constant inner receiving core in an enlarged box. Distinct colored rows, full tails and both favorable squares remain.
-- FHC selects a common folded-curvature Hunt phase family. FPR prescribes an explicit continuous pointwise row independent of history and tag, identifies its generator and retains the complete native ledger with summable O(alpha^2) smoothing error. No alpha-uniform transition or overlap estimate follows.
-- OST removes the velocity-stop and initial-moment premises from scalar time-erased occupation. Its stronger time-dependent test requires an Eulerian temporal-BV norm. SFT/TSF/RLE still retain the exact same-time spatial trace gate.
-- The earlier full-action quotient, source/tensor, signed erasure and proper-class results retain their scopes. PSR's v1 covariance sign was corrected in v2 and the original bytes were archived. HAR's outer excess action is clarified by a separate addendum.
+- OSW strengthens NBR/VSW's finite-debit ledger to ONE unchanged law at every copy horizon. Both true source channels are marked from its lower floor; native energies partition the old bracket and the linear coefficient covariance is unchanged.
+- PSR/PGT/HAR give the positive Pearson channel, all-order weighted transport and exact constant inner receiving core in an enlarged box. Both negative squares, distinct colored rows and full tails remain.
+- FPR/FSA give a common pointwise Hunt family, direct native curvature/BV/bracket estimates and genuine-source preservation through the actual terminal phase. The small estimates apply to the prescribed near-bit mixture. The continuity modulus is not alpha-uniform.
+- HPI proves physical posterior reverse-martingale identities and paid clock-revealed birth gaps. USC places the exact interlacing on the unchanged law. UBG removes the clock for the ordinary true birth gap, sums multiple channels, and pays the source-induced change in hiding deficit. The native clipped-field receiving-refit difference is paid as a signed difference, without asserting either individual baseline has a finite source-clock integral.
+- CRP gives a rigorous conditional additive-potential closing theorem and an exact weighted-risk derivative. Its mark-diagonal/refit/parameter terms are unresolved; no suitable full potential is claimed.
+- OST and the earlier source/tensor/quotient/trace results retain their stated scopes. PSR's corrected sign and archived v1 remain explicit; frozen historical sources and catalogs are preserved.
 
-## Workers and current executable actions
+## Workers, exact obligations and continuation
 
-Active workers: /root/scalar_endpoint, /root/paired_trace, /root/cohort_decoder. Root owns shared navigation, independent audits and publication.
+ARTIFACTS_AND_ACTUAL_WORKER_STATE: /root/scalar_endpoint, /root/paired_trace and /root/cohort_decoder have saved their final sources and scoped audits. Substantive work is stopped at the fixed deadline. Root performs final preservation and authorized ordinary non-force publication only. No background work is promised after the response.
 
-NEXT_ACTION: prove a signed normalized upper bound for VSW30, with both negative squares, the exact finite-mark colored covariance and the additional Student source penalty. Every other term in VSW28 has a finite debit or a vanishing native error. No generic critical rate bound settles this.
+NEXT_ACTION: Construct a nonnegative coefficient-risk potential Q with 0<=Q<=C R and prove CRP4 for the signed surviving current on the unchanged common physical law. The actual derivative must retain the receiving refit, the physical mark diagonal, the observation/mark-scale terms and all physical/copy faces. CRP then closes by adding R+Q and applying Gronwall. A bounded potential without that differential estimate is insufficient.
 
-PARALLEL_ACTION: verify the simpler instantaneous decomposition of both actual source channels from one fixed physical row. This should preserve a single mu_t across copy horizons and remove a population-selection issue, while retaining explicit observation/weight derivatives in future potential telescopes. FPR's explicit common pointwise row is a second available actual-law input, but must use its own source-margin argument.
+ALTERNATIVE_ACTION: Use UBG's ordinary-law source birth-gap payment and the native field receiving-refit difference to control the corresponding copied receiving current or obtain same-physical-time spatial communication. UBG removes the source-clock observation for the true birth gap; it does not identify the old posterior on a different receiving measure. The copied-row covariance, that receiving trace, and the matching-time spatial step remain unproved. The separately saved positive_age_receiving_trace_followup.md records a last-source finite-cell identity with ordinary incoming and endpoint posteriors; its instantaneous trace limit has not been independently audited or proved.
 
-PARKED_FAILURES: arbitrary receiving-score propagation; generic absolute derivative clocks; generic full-phase Lebesgue occupation; exact same-box constant matched cores; replacing field variation by forecast displacement; time-erased density as a same-time decoder estimate. No failed method is a target counterexample.
+PARKED_FAILURES: arbitrary receiving-score propagation; generic critical absolute clocks; generic full-phase Lebesgue occupation; same-box exact constant matched cores; field variation substituted for forecast displacement; erased-time density substituted for same-time communication; a bounded coefficient potential substituted for its missing signed derivative. These are method limitations, not target counterexamples.
+
+## Actual execution boundary
+
+The fixed eight-hour window ran from **2026-11-08 22:06:28 UTC** to **2026-11-09 06:06:28 UTC**. Its deadline was observed reached at **2026-11-09 06:06:32 UTC** (elapsed **8:00:04**). Substantive research stopped at this actual budget boundary; final preservation/publication follows. No platform failure or mathematical resolution is claimed.
+
+The explicit NEW PROJECT_WINDOW_BUDGET of eight hours was used; the repeated four-hour prose did not shorten this authorized window. The deadline was never reset across resumptions. Final save/publish operations may follow the substantive deadline and are reported separately. A later continuation must recover this checkpoint and obtain a new authorized window rather than assume this one is active.
 
 ## Publication and timing checkpoint
 
@@ -66,7 +73,9 @@ Milestone six was successfully published as **5a11fda9f0d7197f3b98deb3ca8455cf4a
 
 Milestone seven was successfully published as **9b0086c89dc2055ab41c212719bdd4c70190d542**, full tree `0830364583cfe2a0077e6e80dacdc58998a7dd3d`, with the expected-head non-force update observed at **2026-11-09 04:56:02 UTC** (elapsed 6 hours 49 minutes 34 seconds). It adds nine reviewed sources, for 85 indexed records. All 108 materialized inherited non-navigation files and the exact target remained unchanged. Local and remote heads were verified and reconciled. Substantive research remains ACTIVE until the fixed 06:06:28 UTC deadline.
 
-Milestone eight is locally prepared with nine additional reviewed sources, for 94 indexed records. Its successful publication is not asserted in this version. Research remains ACTIVE under the fixed 06:06:28 UTC deadline.
+Milestone eight was successfully published as **e6d3b2a0bd64eac507ef26e4858c5b5c32f09fb5**, full tree `563443ce4b69fba363a823a235da22bd9cd6a008`, with the expected-head non-force update observed at **2026-11-09 05:38:58 UTC** (elapsed 7 hours 32 minutes 30 seconds). It adds nine reviewed sources, for 94 indexed records. All 113 materialized inherited non-navigation files and the exact target remained unchanged. Local and remote heads were verified and reconciled. Substantive research remains ACTIVE until the fixed 06:06:28 UTC deadline.
+
+The closing snapshot contains 102 indexed source/review records and the exact boundary above. The eight prior successful milestones are recorded here; the final ordinary publication is being completed against their verified head. Its observed receipt will be appended after that operation.
 
 ## Exact target (unchanged)
 

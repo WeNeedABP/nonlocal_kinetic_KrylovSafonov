@@ -955,3 +955,85 @@ The NAE scalar full-flux identity, MC/FMC covariance obstruction and NDF/LTF aut
 - Remaining obligation or exclusion: Its continuity modulus is not uniform in alpha or mark scale; no quantitative spatial communication follows. A global actual law is distinguished from consistency of finite-strip Hunt selections.
 
 HAR outer-action clarification: [notes/hard_annular_outer_action_clarification.md](notes/hard_annular_outer_action_clarification.md), Git blob `3ecc227ae982b86f2ecf433a1707fbcc2136fb61`. PSR version 1 is retained verbatim in [versions/positive_student_pearson_source_and_receiving_row_v1.md](versions/positive_student_pearson_source_and_receiving_row_v1.md); the indexed source is corrected version 2.
+
+## OSW
+
+- Source: [notes/original_law_two_source_student_ledger.md](notes/original_law_two_source_student_ledger.md)
+- Source Git blob: `ce20227dc1f4e70a3716d2e8e2d98ece2f1d6171`
+- Claim scope: The full two-source Student native ledger holds on ONE unchanged actual law: deterministic channels split from its lower floor, source energies partition the old bracket, and every copy horizon uses the same physical population.
+- Audit: [audits/root_audit_original_law_two_source_student_ledger.md](audits/root_audit_original_law_two_source_student_ledger.md)
+- Audit Git blob: `4abb23f85b2fed0372a21fb4dae09efb071097e6`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; conditional premises and contribution disclosures remain explicit in the source and audit.
+- Remaining obligation or exclusion: The linear coefficient covariance is unchanged by the deterministic split. The signed remaining current and all derivatives of a later coefficient potential remain obligations.
+
+## FSA
+
+- Source: [notes/pointwise_folded_row_genuine_source_preservation.md](notes/pointwise_folded_row_genuine_source_preservation.md)
+- Source Git blob: `673f720a5ed36f6f03816bd46e9f9504ac385afc`
+- Claim scope: Small deterministic genuine sources preserve the explicit common pointwise folded family through a phase multiplicative functional, including its actual terminal strong Markov/Hunt extension and directly proved native curvature/BV budgets.
+- Audit: [audits/paired_trace_audit_pointwise_source_hunt_preservation.md](audits/paired_trace_audit_pointwise_source_hunt_preservation.md)
+- Audit Git blob: `a0595710d520049751a0d724fc8f3547ad2d7da9`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; conditional premises and contribution disclosures remain explicit in the source and audit.
+- Remaining obligation or exclusion: Small native errors apply to the prescribed near-bit initial mixture; arbitrary births have finite locally uniform budgets. No uniform transition modulus or spatial communication estimate follows.
+
+## CRP
+
+- Source: [notes/coefficient_risk_potential_and_mark_diagonal.md](notes/coefficient_risk_potential_and_mark_diagonal.md)
+- Source Git blob: `3da9aa7a228c9cd3232f34c7d77ee283fad1c1c5`
+- Claim scope: A precise CONDITIONAL closing theorem: a nonnegative coefficient-risk potential Q comparable to live variance R, with the stated signed derivative bound, closes by adding R+Q and Gronwall. The exact frozen-label weighted-risk derivative includes its receiving refit.
+- Audit: [audits/paired_trace_audit_coefficient_risk_potential.md](audits/paired_trace_audit_coefficient_risk_potential.md)
+- Audit Git blob: `78f61f6f2adc9423911fc6b388bbf54b5d4d8702`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; conditional premises and contribution disclosures remain explicit in the source and audit.
+- Remaining obligation or exclusion: No potential satisfying the native criterion is constructed. Physical mark-diagonal alignment, receiving refit, changing observation weights and physical-time work remain unpaid.
+
+## HPI
+
+- Source: [notes/common_hunt_physical_information_and_source_clock_dissipation.md](notes/common_hunt_physical_information_and_source_clock_dissipation.md)
+- Source Git blob: `4b634b0f797637932076ec6346b7230dd28641f6`
+- Claim scope: The common physical posterior is a reverse martingale with an exact finite-partition information-loss identity. A product-subset compensation argument identifies the selected source law with independent-clock interlacing and pays the sum of clock-revealed actual birth Bayes gaps, including an infinite terminal clock.
+- Audit: [audits/scalar_audit_common_hunt_information_and_source_clocks.md](audits/scalar_audit_common_hunt_information_and_source_clocks.md)
+- Audit Git blob: `aead5cfe8146f5438f1625b71693687001065e08`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; conditional premises and contribution disclosures remain explicit in the source and audit.
+- Remaining obligation or exclusion: No ordinary same-posterior receiving trace follows. UBG separately removes the source-clock observation for the true birth Bayes gap.
+
+## FOS
+
+- Source: [notes/fixed_common_hunt_input_for_student_ledger.md](notes/fixed_common_hunt_input_for_student_ledger.md)
+- Source Git blob: `e59fbe5b3beaa2ae2de2892eb043fef18a75efb7`
+- Claim scope: FPR's explicit common pointwise Hunt family supplies every physical-law hypothesis of OSW, so the all-order finite-debit Student ledger holds on that one common family with O(alpha)+O(alpha squared) native error and no physical row addition.
+- Audit: [audits/root_audit_common_hunt_student_and_source_clock_transfer.md](audits/root_audit_common_hunt_student_and_source_clock_transfer.md)
+- Audit Git blob: `d3c548dc19b591665cb2da2d41bf9503736ca56a`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; conditional premises and contribution disclosures remain explicit in the source and audit.
+- Remaining obligation or exclusion: Conditioned receiving rows may still differ across field labels. No uniform modulus or signed-current upper bound is inferred.
+
+## USC
+
+- Source: [notes/unchanged_common_row_source_clock_corollary.md](notes/unchanged_common_row_source_clock_corollary.md)
+- Source Git blob: `b8de7278c1b68c9e941566a057b08c3393d7d9bd`
+- Claim scope: Exact inverse negative and positive phase likelihoods identify an independent-source-clock interlacing of the UNCHANGED selected common physical law. Its true birth information budget uses only that original native law, with no residual-law smallness requirement.
+- Audit: [audits/root_audit_common_hunt_student_and_source_clock_transfer.md](audits/root_audit_common_hunt_student_and_source_clock_transfer.md)
+- Audit Git blob: `d3c548dc19b591665cb2da2d41bf9503736ca56a`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; conditional premises and contribution disclosures remain explicit in the source and audit.
+- Remaining obligation or exclusion: The clock remains observed in this corollary. Its original-law birth-gap clock removal is separately proved in UBG; the ordinary receiving trace remains open.
+
+## UBG
+
+- Source: [notes/unobserved_source_birth_information_gap.md](notes/unobserved_source_birth_information_gap.md)
+- Source Git blob: `e9554427202a5e77a289860b99f52c0c53e6714d`
+- Claim scope: Concavity of Bayes risk, exactly-one-birth interlacing and a vanishing squared-clock partition error pay the sum of ordinary incoming true birth Bayes gaps by physical risk increase, with the clock unobserved. The source-induced change in hiding deficit is absolutely paid; multiple deterministic channels and infinite terminal clocks are included.
+- Audit: [audits/paired_trace_audit_unobserved_birth_gap.md](audits/paired_trace_audit_unobserved_birth_gap.md)
+- Audit Git blob: `8ae21557651c4d63b0ba7e8f4ef5046d86e90fa9`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; conditional premises and contribution disclosures remain explicit in the source and audit.
+- Remaining obligation or exclusion: The receiving posterior is the NEW genuine birth posterior. The old same-predictor receiving square, copied-row covariance and same-time spatial communication do not follow.
+
+## CBRF
+
+- Source: [notes/native_clipped_curvature_and_relative_birth_refit.md](notes/native_clipped_curvature_and_relative_birth_refit.md)
+- Source Git blob: `6f50d7b5b3974bedba713b407994f87787f7adf0`
+- Claim scope: Full absolute curvature survives clipping through the native convex Tanaka clocks. The even-source squared prediction-error action is absolutely paid; combining it with UBG pays the absolute source-weighted difference between genuine birth and incoming native-field refits, including summed channels and infinite terminal clocks.
+- Audit: [audits/scalar_audit_native_clipped_curvature_relative_refit.md](audits/scalar_audit_native_clipped_curvature_relative_refit.md)
+- Audit Git blob: `f203eb7d5be87333f7edfec2d4d9cf4029835f1b`
+- Review status: CHECKED / NO_GAP_FOUND in the stated scope; conditional premises and contribution disclosures remain explicit in the source and audit.
+- Remaining obligation or exclusion: Neither refit baseline is individually multiplied by the source clock. No old-posterior receiving trace, kinetic-copy transfer, or same-time spatial communication is asserted.
+
+Additional preserved scope note: [positive_age_receiving_trace_followup.md](notes/positive_age_receiving_trace_followup.md), Git blob `d9f2d4d359e0e77030599d850fe99c5595254f7b`. FOLLOW-UP, not separately independently audited: a finite-cell mixture-concavity identity pays an integrated positive-age endpoint refit. The instantaneous receiving-trace limit remains open; componentwise absolute continuity is explicitly not inferred.

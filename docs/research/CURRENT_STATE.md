@@ -1,4 +1,4 @@
-# Current research state — active continuation, 8 November 2026
+# Current research state — completed window, 8–9 November 2026
 
 **Outcome: OPEN_TARGET.** No complete proof of the unrestricted estimate and no fixed-parameter counterexample defeating every positive exponent is recorded in the recovered sources. This synthesis incorporates the seven identifiable branch commits through [`b84ef4c26ed4f389b0c84f55ad7003303ccbf232`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232), including the milestone-two catalog commit. The recovered research is in [the 5–6 November native-overlap window](../../research/2026-11-05-native-overlap/README.md); [PROVENANCE](PROVENANCE.md) records the history and recovery boundary. Recovery of any later, unidentified commits is not established.
 
@@ -6,17 +6,19 @@ The inherited 4 November sources remain at commit `63db8e10ba659bfc621ec38b95b4e
 
 The [exact target](TARGET.md) is unchanged. The [recovered source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) identifies the written proof/audit versions. “Audited” below means the recorded scoped written review; recovery and matching hashes do not formally verify a proof.
 
-## Current continuation: finite-debit native current and a common pointwise row
+## Current continuation: unchanged native law and a conditional closing test
 
-The [exact index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) has **94 scoped source/review records**. The fixed deadline and observed publication state are in [checkpoint](../../checkpoint.md).
+**OUTCOME: RESEARCH CHECKPOINT.** The fixed eight-hour window ran from **2026-11-08 22:06:28 UTC** to **2026-11-09 06:06:28 UTC**. Its deadline was observed reached at **2026-11-09 06:06:32 UTC** (elapsed **8:00:04**). Substantive research stopped at this actual budget boundary; final preservation/publication follows. No platform failure or mathematical resolution is claimed.
 
-- **NBR/VSW:** every source, observation-scale, transport and native temporal error has a finite normalized debit. VSW also pays the entire less observed current using its vanishing weight and r0<=r1. One fully observed Student current and its source penalties remain at every sigma.
-- **PSR/PGT/HAR:** the Student Pearson channel is a genuine positive probability with the full stable tail. Its weighted transport estimate holds at every order. The complete collision action has an exact constant inner receiving core in an enlarged box; all colored rows and tails remain.
-- **FHC/FPR:** one common fixed-strip Hunt phase family carries the native folded constraints. FPR identifies an explicit continuous pointwise row independent of tag/history, with a summable O(alpha^2) debit. No uniform communication modulus follows.
-- **OST/SFT/TSF/RLE:** actual time-erased scalar occupation is now controlled without a velocity stop, but native same-time spatial traces and conditional hitting-time kernels remain unpaid. Earlier erased-time results are explicitly credited.
-- **Preserved scopes:** PQM/MCG/FQC/GTO are method guards; STP/BVS/QVE, scalar births, tensors and proper-class overlap retain their original hypotheses. No target counterexample or complete proof is present.
+The [exact index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) has **102 scoped source/review records**. NBR/VSW pay every non-collision native cost, including the less observed current. OSW obtains the same ledger on one unchanged physical law and one population across copy horizons. Its source-energy partition and unchanged coefficient covariance are exact.
 
-NEXT: bound the signed normalized VSW30 covariance current with both negative squares and its additional Student penalty. Check the unchanged-law deterministic source split before differentiating any full-action potential across copy scales.
+PSR/PGT/HAR give a positive full-tail Pearson source, all-order weighted transport and a constant inner receiving core in an enlarged box. FPR/FSA give one common pointwise Hunt family with the native ledger and a rigorous small-source/terminal extension. HPI gives physical reverse-martingale partition identities and clock-revealed true birth dissipation; USC places it on the unchanged law; UBG removes the clock for the ordinary true birth gap and pays the change in hiding deficit. The native clipped-field refit difference is consequently paid without a source-rate-times-fidelity estimate. These are auxiliary results; no uniform overlap follows.
+
+CRP is a proved conditional closing theorem. Its required nonnegative coefficient-risk potential is not constructed; the signed derivative still has refit, mark-diagonal, scale and physical-time obligations. Both favorable current squares remain. OST's time-erased occupation and earlier same-time trace results retain their separate scopes.
+
+NEXT_ACTION: Construct a nonnegative coefficient-risk potential Q with 0<=Q<=C R and prove CRP4 for the signed surviving current on the unchanged common physical law. The actual derivative must retain the receiving refit, the physical mark diagonal, the observation/mark-scale terms and all physical/copy faces. CRP then closes by adding R+Q and applying Gronwall. A bounded potential without that differential estimate is insufficient.
+
+ALTERNATIVE_ACTION: Use UBG's ordinary-law source birth-gap payment and the native field receiving-refit difference to control the corresponding copied receiving current or obtain same-physical-time spatial communication. UBG removes the source-clock observation for the true birth gap; it does not identify the old posterior on a different receiving measure. The copied-row covariance, that receiving trace, and the matching-time spatial step remain unproved. The separately saved positive_age_receiving_trace_followup.md records a last-source finite-cell identity with ordinary incoming and endpoint posteriors; its instantaneous trace limit has not been independently audited or proved.
 
 ## Latest recovered frontier
 
