@@ -42,3 +42,11 @@
 - Thirty-five selected task files; forty-three indexed scoped source/review records. Exact target block and fixed deadline verified unchanged.
 - Non-force update used the verified expected parent. The reconstructed local commit hash and index tree match GitHub exactly.
 - Research remains active; later source/audit work is not part of this frozen milestone.
+
+## Fifth reviewed milestone — 13:50:58 UTC
+
+- Commit: `2ab5e6ea297fd2d879ddae52c0cfc94672742f98`; tree: `243488e6836f9c1e89e8282d087f9fc15a3b8352`; parent: `d668cf5796ab84d8f59e6d7bbbf85898c2344822`.
+- Forty-nine explicitly selected files, including sixty-one indexed scoped source/review records and preserved versions. Unreviewed ongoing drafts were not staged.
+- The remote tree matched `git write-tree --missing-ok` exactly; the non-force main update used the expected parent. Remote ref and commit were independently fetched after the update.
+- The exact raw commit was reconstructed locally; both local main and origin/main now match. The complete authoritative target and fixed deadline are unchanged.
+- Two frozen sources retained their existing blank line at EOF to preserve audited hashes; the remaining whitespace check passed. Research continues; this is not an execution boundary.

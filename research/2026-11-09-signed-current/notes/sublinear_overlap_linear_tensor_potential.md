@@ -50,7 +50,7 @@ Let \(\eta\) be an auxiliary common **pure velocity unit heat** parameter:
 \(\partial_tP_i=N_i''\). It need not be the complete physical equation.
 For \(E=\int R\), \(\mathcal L=\int\mathscr L\), integration by parts gives
 \[
-E_{\rm phys}'=\frac12\partial_\eta\mathcal L+rac12\mathcal T,
+E_{\rm phys}'=\frac12\partial_\eta\mathcal L+\frac12\mathcal T,
 \quad
 \mathcal T=\int\sum_{i,j,k}N_iR_{ijk}P_j'P_k'.                 \tag{SLP4}
 \]

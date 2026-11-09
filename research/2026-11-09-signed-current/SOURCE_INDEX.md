@@ -1,6 +1,6 @@
 # Exact sources and scoped reviews — 9 November 2026
 
-Target remains unresolved. Sixty-one frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
+Target remains unresolved. Seventy-five frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
 ## OPRT
 
 FILE: [notes/ordinary_posterior_cadlag_receiving_trace.md](notes/ordinary_posterior_cadlag_receiving_trace.md)
@@ -739,13 +739,15 @@ READ_NEXT: Source exact hypotheses and final remaining-obligation section.
 
 FILE: [notes/sublinear_overlap_linear_tensor_potential.md](notes/sublinear_overlap_linear_tensor_potential.md)
 
-SOURCE_HASH: `7879700e381e7b3ac2a2572ad3c697e79888163c`
+SOURCE_HASH: `a5d0e9798b7d8e8057903733d72a059622422968`
 
 SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A fixed small monomial overlap has a linear physical-flux potential, exact weighted scalar heat identity, arbitrary-contrast positive third contraction, and a native fine bound by a positive power of risk.
 
 REVIEW: [audits/native_audit_sublinear_overlap_and_linear_cutoff.md](audits/native_audit_sublinear_overlap_and_linear_cutoff.md), blob `5e377b1f5b5673b3adb3a3754caa2dd9aafa11c8`.
 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The matching matrix derivative is covariance divergence. The scalar identity does not pay the Student mixed transport or identify a genuine kinetic copy-age derivative.
+
+RENDERING_RECONCILIATION: [audits/root_audit_rendering_only_source_repairs.md](audits/root_audit_rendering_only_source_repairs.md), blob `78a172ac0b4c7fc181dc6ce4519b46afc173c077`, verifies the only change from the preserved, mathematically audited old version.
 
 READ_NEXT: Source exact hypotheses and final remaining-obligation section.
 
@@ -815,7 +817,7 @@ SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. For stable or
 
 REVIEW: [audits/native_audit_actual_source_optimal_posterior_second_increment.md](audits/native_audit_actual_source_optimal_posterior_second_increment.md), blob `d07ee36a0af9936ca6bd271404d0a0e0ab92b910`.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: This excludes payment from source-time regularity and posterior optimality alone. It is not a target counterexample: no common native folded field with vanishing fixed-horizon budget is supplied.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This excludes vanishing of that isolated second-prior action from source-time regularity and optimality alone. PSCOMP shows that the full physical current absorbs it in this same family. It is not a target counterexample and has no shrinking native folded-field budget.
 
 READ_NEXT: Source exact hypotheses and final remaining-obligation section.
 
@@ -847,7 +849,222 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Its signed corrected-functional differential 
 
 READ_NEXT: Source exact hypotheses and final remaining-obligation section.
 
+## PMN
+
+FILE: [notes/probability_mark_normalization_retains_critical_label_action.md](notes/probability_mark_normalization_retains_critical_label_action.md)
+
+SOURCE_HASH: `07baeac69ee3203a15e67b79a809827a5c9bb664`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Normalizing the stable marks to a probability leaves an exact moving-measure action; a finite-shell Haar example has unbounded positive label action while its potential stays bounded.
+
+REVIEW: [audits/root_audit_probability_mark_normalization.md](audits/root_audit_probability_mark_normalization.md), blob `71d6912266cdef225ce9623a06fc8ce5ced05649`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This tests label-only energy on a frozen auxiliary prior. It is not an actual native kinetic counterexample; the full posterior current can be zero.
+
+READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
+
+## MET
+
+FILE: [notes/monomial_minimum_endpoint_transfer_and_constant_gate.md](notes/monomial_minimum_endpoint_transfer_and_constant_gate.md)
+
+SOURCE_HASH: `80f3cf15137f7752bf8904da876eb90bc2a4e544`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A global endpoint-minimum Bregman inequality repairs the shifted-prior transfer to the two-slope auxiliary flow. The exact corrected-functional constants are retained.
+
+REVIEW: [audits/receiving_trace_audit_monomial_minimum_endpoint_transfer.md](audits/receiving_trace_audit_monomial_minimum_endpoint_transfer.md), blob `96c1cc47517bcecffc43447ccd5d1db84601cd22`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Positivity of the resulting correction still has a quantitative constant gate. Increasing an added entropy normalization cancels from that gate. Infinitely many distinct mark labels are not summed into one bounded potential.
+
+READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
+
+## TCM
+
+FILE: [notes/tag_covariance_energy_can_miss_the_same_posterior_current.md](notes/tag_covariance_energy_can_miss_the_same_posterior_current.md)
+
+SOURCE_HASH: `33abaf14d4f6ae062ab570eb3d5300e274212905`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A fine deterministic tag and one common shell row can have arbitrarily large tag-contrast energy while its same-posterior full signed current tends to zero.
+
+REVIEW: [audits/native_audit_tag_contrast_and_same_posterior_current.md](audits/native_audit_tag_contrast_and_same_posterior_current.md), blob `84a27f0e10b8ae8495b8119f20583e0db0eec0bb`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This is a frozen Haar-prior diagnostic. It shows why actual posterior curvature matters; it supplies neither an actual forward native law nor a target counterexample.
+
+READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
+
+## SCE
+
+FILE: [notes/static_two_outcome_selection_preserves_copy_scores.md](notes/static_two_outcome_selection_preserves_copy_scores.md)
+
+SOURCE_HASH: `30d4bf1ccdd13ad233d9881c22319e839360a485`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Revealing both acceptance and rejection in a static selected experiment preserves the common-copy posterior scores after every finite history. The selected current has an exact information derivative and a finite Hellinger-clock risk floor.
+
+REVIEW: [audits/root_audit_static_two_outcome_selection.md](audits/root_audit_static_two_outcome_selection.md), blob `c3a40b2f3533672122311162818f2348566a9681`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The copy derivative still includes selector and likelihood work. The finite-cutoff experiment is not yet a full physical/copy potential or an infinite-history closure.
+
+READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
+
+## DCO
+
+FILE: [notes/density_concentration_excludes_unconditional_overlap_closure.md](notes/density_concentration_excludes_unconditional_overlap_closure.md)
+
+SOURCE_HASH: `608d3d3f357e9812cceba2e27099e07b5387e72e`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Actual periodic stable rows with an independent fair tag have risk one quarter while their identity-fine sublinear absolute overlap tends to zero by density concentration. This excludes the specified unconditional all-row closure comparable only to that overlap.
+
+REVIEW: [audits/native_audit_density_concentration_overlap_scope.md](audits/native_audit_density_concentration_overlap_scope.md), blob `e3eccf119b7693e30629779300cd1ed4a5fd9019`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The construction does not satisfy a shrinking native folded-field budget and does not refute the target. Native-dependent corrections, true-risk fine bounds, or fixed-Student fine observations remain outside the test.
+
+READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
+
+## PSCOMP
+
+FILE: [notes/periodic_source_complete_current_and_scale_cancellation.md](notes/periodic_source_complete_current_and_scale_cancellation.md)
+
+SOURCE_HASH: `e68f74725755d1543aa68749abccdf607c4d6816`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. In the exact PSO family, the full physical collision current absorbs its positive second-resolvent residual. The surviving coefficient is the positive mean of the gamma-two resolvent rate.
+
+REVIEW: [audits/root_audit_periodic_complete_current.md](audits/root_audit_periodic_complete_current.md), blob `fa04dff016a67093a8ad32870c6d31c2e569632e`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This corrects an overstrong obstruction interpretation of PSO. It is a fixed-positive-copy periodic calibration, not a general full-current bound. The cancellation direction is h prime equals minus one.
+
+READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
+
+## GTR
+
+FILE: [notes/gamma_two_resolvent_full_current_and_transport_remainder.md](notes/gamma_two_resolvent_full_current_and_transport_remainder.md)
+
+SOURCE_HASH: `ebacd3ea016f40c164bdae0aeab26e90531c616d`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The complete collision/source/age calculation has an exact gamma-two-prior replacement with its negative same-field square, actual coefficient covariance, prior-refit terms, transport remainder and true cap.
+
+REVIEW: [audits/root_audit_gamma_two_full_current.md](audits/root_audit_gamma_two_full_current.md), blob `01d2302782837c86b3725f27fc109b61eabacbb1`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This frozen entropy proof assumes sigma greater than one; ASC below removes that restriction with a faster fixed Student. FAS pays every term with polynomial positive-copy constants, while ATF isolates the remaining global characteristic criterion.
+
+READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
+
+## SVT
+
+FILE: [notes/soft_velocity_birth_tag_and_singular_base_trace_gate.md](notes/soft_velocity_birth_tag_and_singular_base_trace_gate.md)
+
+SOURCE_HASH: `6ea4be1f32e9e44e68af078b5d2c49362b33d836`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A genuine product-source bounded velocity tag has linear-age risk and own-posterior source/jump energy estimates at every stable order.
+
+REVIEW: [audits/receiving_trace_audit_soft_velocity_birth_tag.md](audits/receiving_trace_audit_soft_velocity_birth_tag.md), blob `2d6f5e86bca549e8a4fdd1a8ae22c495340b8a92`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The receiving velocity trace is not identified with a singular spatial graph representative. The inherited bounded-drift reset countermodel also satisfies this linear-age package, so the extra full stable zero-drift structure remains necessary.
+
+READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
+
+## BCA
+
+FILE: [notes/backward_covariance_characteristics_and_compression_gate.md](notes/backward_covariance_characteristics_and_compression_gate.md)
+
+SOURCE_HASH: `54e6e916730c53234399510dbb87abc5d0e472d7`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Backward covariance characteristics enter the positive cone with explicit Gramian bounds. Their exact transported quantity is overlap times the flow Jacobian. A Gaussian diagnostic disproves the proposed pointwise compression payment from the positive third form alone.
+
+REVIEW: [audits/native_audit_backward_covariance_compression.md](audits/native_audit_backward_covariance_compression.md), blob `4562fb681e4345f2430d79cd77fb96308fdac94e`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The diagnostic does not show bad compression along a full native characteristic. A signed temporal Jacobian estimate or a different controlled material measure is still possible.
+
+READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
+
+## GTF
+
+FILE: [notes/gamma_resolvent_transport_refit_at_fixed_copy_floor.md](notes/gamma_resolvent_transport_refit_at_fixed_copy_floor.md)
+
+SOURCE_HASH: `a3bc2cce5aff504b131d53db6d4468c32f977156`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. For a true original-tag compact product birth, the gamma transport remainder is O of a positive power of mean age at each positive copy floor. A logarithmic gamma ratio and the exact source cancellation remove the crude inverse-age loss.
+
+REVIEW: [audits/root_audit_gamma_transport_fixed_floor.md](audits/root_audit_gamma_transport_fixed_floor.md), blob `bb31f747199743bc3744f65396e7fe99b0e03f13`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The frozen theorem assumes sigma greater than one. FAS below extends the argument to all orders with faster fixed Student sources and ASC. No uniform zero-copy bound follows.
+
+READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
+
+## FCG
+
+FILE: [notes/fixed_policy_learning_cost_and_copy_derivative_gate.md](notes/fixed_policy_learning_cost_and_copy_derivative_gate.md)
+
+SOURCE_HASH: `22577e34b82fb959d6f60467ed79b019d7d1d152`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The full finite proposal history is the optimum over all thinnings of that fixed channel, with an exact no-event risk floor and learning derivative comparison. Integrable deterministic mark costs alone cannot supply a positive risk floor.
+
+REVIEW: [audits/root_audit_fixed_policy_learning_cost.md](audits/root_audit_fixed_policy_learning_cost.md), blob `4e71ade5061ebc85e645312128e82c87d62dd270`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A fixed channel removes selector derivatives but retains copy work, moving-cutoff work and a quantitative learning-length tradeoff. The finite static countertest is not a native kinetic counterexample.
+
+READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
+
+## ASC
+
+FILE: [notes/all_order_signed_copy_commutator_and_gamma_two_entropy.md](notes/all_order_signed_copy_commutator_and_gamma_two_entropy.md)
+
+SOURCE_HASH: `3507c1c689110942907dffb21754f356616a8fe1`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The signed Fourier identity expresses the kinetic copy transport kernel as a difference of stable directional operators. It proves the complete gamma-two entropy identity for every stable order without an actual first velocity moment.
+
+REVIEW: [audits/root_audit_all_order_gamma_entropy.md](audits/root_audit_all_order_gamma_entropy.md), blob `14a71a2786ddc117e760a57f66cda7a42815d213`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed positive copy and physical ages remain. The faster fixed observation Student and the exact deterministic cap are part of the statement. This is legality, not a closing current estimate.
+
+READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
+
+## ATF
+
+FILE: [notes/gamma_two_curvature_and_constant_total_age_faces.md](notes/gamma_two_curvature_and_constant_total_age_faces.md)
+
+SOURCE_HASH: `15015f764542b14e87e0093711fd5a06e06f51d1`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The same gamma-two covariance admits the product-birth curvature estimate with its negative square retained. The exact path h plus tau equals L connects a paid native fine face to a positive coarse face. Subtracting cap risk leaves an explicitly integrable exponential age debit.
+
+REVIEW: [audits/root_audit_constant_total_age_faces.md](audits/root_audit_constant_total_age_faces.md), blob `e7f7756361dc49fb9ec837f9c63e16d3377ba727`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A full interior signed estimate along the entire path is still required. The available polynomial small-age error is nonintegrable near tau zero when h stays near L. The conditional Gronwall criterion retains cap amplification.
+
+READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
+
+## FAS
+
+FILE: [notes/fast_student_sources_unify_all_order_current_and_transport.md](notes/fast_student_sources_unify_all_order_current_and_transport.md)
+
+SOURCE_HASH: `655afc4010e7585428f10ff8f6827bedbb64d677`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. One faster fixed Student product source unifies source-time regularity, first-order copied actual motion, gamma coefficient curvature and transport for all stable orders. Every term enters a complete two-parameter upper inequality with error C tau to minus N times h to a positive power and explicit cap tails.
+
+REVIEW: [audits/native_audit_fast_student_all_order_full_current.md](audits/native_audit_fast_student_all_order_full_current.md), blob `159307824949760a19f34debb3a32be1cea030c8`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The inequality follows partial tau minus partial h. A fast increasing age schedule pays its errors but has the wrong derivative; the exact decreasing characteristic starts outside the region paid by those estimates. ATF identifies its usable faces and exact remaining obligation.
+
+READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
+
 ## Provenance and supporting review
+
+FILE: [audits/coefficient_audit_covariance_and_concave_label_correction.md](audits/coefficient_audit_covariance_and_concave_label_correction.md)
+
+SOURCE_HASH: `aa4b0b62efc3daf18902bf10aaa3e8262db25611`
+
+SUMMARY: Additional independent reconstruction of CTJ, with its remaining signed differential inequality left open.
+
+FILE: [audits/native_audit_static_two_outcome_score_experiment.md](audits/native_audit_static_two_outcome_score_experiment.md)
+
+SOURCE_HASH: `34f0fd67e1546bc065f6d9b1516574a95834334c`
+
+SUMMARY: Second independent review of SCE, including history score persistence and its exact copy derivative.
+
+FILE: [audits/root_audit_rendering_only_source_repairs.md](audits/root_audit_rendering_only_source_repairs.md)
+
+SOURCE_HASH: `78a172ac0b4c7fc181dc6ce4519b46afc173c077`
+
+SUMMARY: Exact byte reconciliation for the SLP and PMN LaTeX rendering repairs. Previous versions and original audit hashes remain preserved.
+
 
 FILE: [audits/root_audit_finite_shell_invariant_input.md](audits/root_audit_finite_shell_invariant_input.md)
 
@@ -921,6 +1138,11 @@ These preserve exact prior bytes; their historical status wording is not a curre
 | [versions/ballistic_binary_fisher_native_fine_face_and_full_ledger_v1.md](versions/ballistic_binary_fisher_native_fine_face_and_full_ledger_v1.md) | `0056b7d58770f72ad4b4b033277f8afc41756653` | Preserved prior source version |
 | [versions/quantitative_copied_source_refit_from_time_regular_birth_v1.md](versions/quantitative_copied_source_refit_from_time_regular_birth_v1.md) | `1968d156266d0977333a25f3358c49f6b57d9b89` | Preserved prior source version |
 | [versions/two_slope_stable_auxiliary_flow_and_energy_interface_v1.md](versions/two_slope_stable_auxiliary_flow_and_energy_interface_v1.md) | `9699019619216ac1234683dba9e260eced823696` | Preserved prior source version |
+| [versions/monomial_minimum_endpoint_transfer_and_constant_gate_v1.md](versions/monomial_minimum_endpoint_transfer_and_constant_gate_v1.md) | `eecbf32b7a521601b6bb10a3f7792678477dd9a9` | Preserved prior source version; current review names the corrected current source |
+| [versions/probability_mark_normalization_retains_critical_label_action_v1.md](versions/probability_mark_normalization_retains_critical_label_action_v1.md) | `b9c58385608b8546470960ece48fd1f19bc3c014` | Preserved prior source version; current review names the corrected current source |
+| [versions/sublinear_overlap_linear_tensor_potential_v1.md](versions/sublinear_overlap_linear_tensor_potential_v1.md) | `7879700e381e7b3ac2a2572ad3c697e79888163c` | Preserved prior source version; current review names the corrected current source |
+| [versions/gamma_two_curvature_and_constant_total_age_faces_v1.md](versions/gamma_two_curvature_and_constant_total_age_faces_v1.md) | `5cc6d8fdf60ac03e9f522b36f5e7f6ca2764e260` | Preserved prior source version; current review names the corrected current source |
+| [versions/fast_student_sources_unify_all_order_current_and_transport_v1.md](versions/fast_student_sources_unify_all_order_current_and_transport_v1.md) | `92d3152d36890ac3c53191a7f55d8e4be7f4b4da` | Preserved prior source version; current review names the corrected current source |
 | [inherited/README.md](inherited/README.md) | `6c499b419f2b9f7f629544950948f7afed0e7f5e` | Preserved prior version/navigation |
 | [inherited/SUMMARY.md](inherited/SUMMARY.md) | `59050f7c736c8f982e3a7ae7756a082b857e88ca` | Preserved prior version/navigation |
 | [inherited/checkpoint.md](inherited/checkpoint.md) | `584f887648ac632c95a20806224f85c4b5b7cea8` | Preserved prior version/navigation |

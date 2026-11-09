@@ -7,11 +7,11 @@
 
 **Target unresolved; fixed window ACTIVE, 08:23:21–16:23:21 UTC.** Sources and exact reviews are in the [current index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md).
 
-The unrestricted target remains open at a full signed-current estimate or a lower spatial communication estimate on the same native law. The active potential calculation must align the coefficient energy with a genuine kinetic copy, preserve a positive corrected uncertainty, and pay its moving-cutoff, covariance and spatial boundary terms. A scalar identity, an ordinary refit estimate, or a bounded potential alone is insufficient.
+The unrestricted target remains open. For the most developed source-age route, prove an integrable SAME-law upper bound for the full interior gamma-two current along h=L-tau, using the retained negative square and the native field/source estimates. ATF already supplies the two usable faces and exact cap payment; FAS supplies a full estimate only in the region where actual age is small relative to copy scale.
 
-The next concrete actions are to test the endpoint-minimum coefficient-energy comparison inherited from the factorized-kernel proof against TSA/CTJ, retain the exact constants in the signed correction, and test whether the native folded-field relation pays the surviving PSO action. ASR's lower conductance question remains a separate alternative. FPRC supplies a conditional rectangle closure after an actual matching signed inequality and fine face are proved. Preserve full receiving tails, true cap/source records and the fixed-tuple target quantifiers.
+The next concrete actions are to test a signed absorption of the copy commutator by that same gamma-two square, and to test comparable-age product-source geometry against spatially dependent periodic rows. The finite-carrier history refinement is a separate potential route. A lower spatial conductance estimate for ASR remains an alternative. Preserve actual law/tag identity, true exits, full tails and the fixed-tuple target quantifiers.
 
-The source-time commutator and quantitative ordinary refit gates are now paid in SCW/QSR. PSO shows why they do not imply a vanishing optimal-loss second resolvent action for the general actual-source class. A successful use of this route must exploit the additional native field/curvature structure. The pure-velocity cutoff primitive LCP and covariance identity CTJ have separate, explicit unpaid spatial/matrix faces.
+The isolated PSO second-prior action remains nonzero, but it is not an obstruction to the full current in that family: PSCOMP proves its cancellation there. ASC/FAS now pay every term at fixed positive copy/age for all stable orders. The remaining source-age gate is global compatibility with ATF's decreasing characteristic. The separate potential routes retain their constant, mark-label, covariance and native-comparability premises.
 
 ## Inherited 9 November reduction (before the new window)
 
