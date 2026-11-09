@@ -1,6 +1,6 @@
 # Exact sources and scoped reviews — 9 November 2026
 
-Target remains unresolved. Seventy-five frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
+Target remains unresolved. Eighty-four frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
 ## OPRT
 
 FILE: [notes/ordinary_posterior_cadlag_receiving_trace.md](notes/ordinary_posterior_cadlag_receiving_trace.md)
@@ -1045,7 +1045,164 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: The inequality follows partial tau minus part
 
 READ_NEXT: Exact source hypotheses, displayed identities and final scope section.
 
+## FSCAP
+
+FILE: [notes/all_mark_static_selection_with_finite_proposal_rate.md](notes/all_mark_static_selection_with_finite_proposal_rate.md)
+
+SOURCE_HASH: `a2f9c82251cc4c9b50a1e82a15d1ad8b2b947bff`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Capping the static selected experiment by a quadratic all-mark carrier gives finite proposal rate and loses only epsilon to the power 4 minus sigma times the critical copied-risk clock. The same-history score and Hellinger floor remain valid.
+
+REVIEW: [audits/coefficient_audit_finite_carrier_curvature_selection.md](audits/coefficient_audit_finite_carrier_curvature_selection.md), blob `d648aac97702f2869bf189d20e3ee2a75fc1fb6a`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This is a static experiment. Its changing carrier and joint likelihood must be differentiated; FCD below keeps the resulting mark-scale term.
+
+READ_NEXT: Exact displayed identities, hypotheses, limits and scope in the source.
+
+## FCD
+
+FILE: [notes/full_static_carrier_derivative_and_mark_scale_cancellation.md](notes/full_static_carrier_derivative_and_mark_scale_cancellation.md)
+
+SOURCE_HASH: `8882c3ca93bfbea0643286a2c078d75c2a564963`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The full finite-carrier risk derivative retains copy work, learning gain and the exact small-mark scale derivative. At fixed expected count the latter cancels the learning gain for mark-independent coefficients.
+
+REVIEW: [audits/native_audit_full_static_carrier_derivative.md](audits/native_audit_full_static_carrier_derivative.md), blob `49d0b35a9b8183bfcabfb0ae13a3473225cc5668`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete marked histories are Blackwell-equivalent in that calibration, not identical measures. Neither the quartic discarded-current error nor a finite count pays the complete native derivative.
+
+READ_NEXT: Exact displayed identities, hypotheses, limits and scope in the source.
+
+## BPC
+
+FILE: [notes/degree_one_binary_power_current_and_physical_baseline.md](notes/degree_one_binary_power_current_and_physical_baseline.md)
+
+SOURCE_HASH: `0ebe305b97559dbe0e760eb4f7559abbaa78b752`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A homogeneous degree-one binary power entropy has full signed current bounded above by C p E divided by copy age. Incoming revelation pays its full tail without a density-ratio assumption.
+
+REVIEW: [audits/receiving_trace_audit_degree_one_binary_power.md](audits/receiving_trace_audit_degree_one_binary_power.md), blob `6f433291f8dd5c3a788395e433eeea2ce2057c52`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Subtracting ordinary physical entropy leaves a critical native baseline C p A_p divided by copy age, in addition to its finite variation measure. The small p factor does not remove this baseline; KRD retains the receiving cost of a purity stop.
+
+READ_NEXT: Exact displayed identities, hypotheses, limits and scope in the source.
+
+## DCA
+
+FILE: [notes/deterministic_first_source_ages_and_paid_copy_faces.md](notes/deterministic_first_source_ages_and_paid_copy_faces.md)
+
+SOURCE_HASH: `e84ea6dec7d61ccef9a2b2b6c5cadbf5b229b646`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Combining inherited CAR deterministic ages with the genuine first-source cohort gives an exact same-prior current, an averaged native fixed-Student fine face and a positive coarse face before the cap. A precise integrable-current criterion would close the native contradiction.
+
+REVIEW: [audits/receiving_trace_audit_deterministic_source_age_faces.md](audits/receiving_trace_audit_deterministic_source_age_faces.md), blob `1de557cebff63fc0238d28bca9280fe9c7369219`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The two-age identity is inherited, explicitly credited. The full signed current at positive actual age and vanishing copy age remains unpaid; no gamma-prior or terminal-cap correction is needed in this formulation.
+
+READ_NEXT: Exact displayed identities, hypotheses, limits and scope in the source.
+
+## NDC
+
+FILE: [notes/natural_student_all_order_deterministic_characteristic.md](notes/natural_student_all_order_deterministic_characteristic.md)
+
+SOURCE_HASH: `8051538753ced208baf029f70db0987ca50bc181`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A shear of the entire deterministic-age observation cancels physical flight before expectation. Its L1 equation has only two collision convolutions, making DCA and both faces legal for a natural Student at every stable order, without any first absolute moment.
+
+REVIEW: [audits/native_audit_natural_student_characteristic.md](audits/native_audit_natural_student_characteristic.md), blob `edbe01c63d699507b4ac4d86c0a2ab447ea7b0e2`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The physical oblique direction and the noise vertical direction after shear remain distinct. This does not legalize separately divergent low-order hidden-age commutators or bound the coefficient covariance.
+
+READ_NEXT: Exact displayed identities, hypotheses, limits and scope in the source.
+
+## JGR
+
+FILE: [notes/signed_stable_commutator_same_gamma_prior_and_oblique_payment.md](notes/signed_stable_commutator_same_gamma_prior_and_oblique_payment.md)
+
+SOURCE_HASH: `e6b9b6343f6c1e8cbc2a6dd952655fd29e34fde1`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. An exact regrouping moves the vertical reference action onto the gamma-two prior. For a natural Student, its oblique commutator component has a same-prior Osgood bound with integrable log of inverse copy age and no inverse actual-age coefficient.
+
+REVIEW: [audits/root_audit_oblique_gamma_osgood_payment.md](audits/root_audit_oblique_gamma_osgood_payment.md), blob `b0e8c72bab551e676f5d3b073be9f7bb18cff2dd`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete separately split natural-Student identity here assumes sigma greater than one. The isolated relative kernel estimate is all-order; the coefficient covariance and combined output-transport/Student-shear terms remain open.
+
+READ_NEXT: Exact displayed identities, hypotheses, limits and scope in the source.
+
+## CAM
+
+FILE: [notes/comparable_age_common_row_microencoding_countertest.md](notes/comparable_age_common_row_microencoding_countertest.md)
+
+SOURCE_HASH: `c22972f64af2276be112be5378467986d201d616`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A smooth spatially dependent common stable row and an initial product cohort produce a fixed positive increase of full copied risk over a shrinking deterministic-age characteristic interval. The cell response includes the full physical flight.
+
+REVIEW: [audits/receiving_trace_audit_comparable_age_microencoding.md](audits/receiving_trace_audit_comparable_age_microencoding.md), blob `1739b85c17000903056b9bb89f5b2d9f1361d6e1`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This excludes a generic constant-times-risk bound from product structure alone. Its horizon and cohort width shrink; it does not meet the fixed-horizon native first-source premises and is not a counterexample to the target.
+
+READ_NEXT: Exact displayed identities, hypotheses, limits and scope in the source.
+
+## STI
+
+FILE: [notes/exact_first_source_time_interface_before_propagation.md](notes/exact_first_source_time_interface_before_propagation.md)
+
+SOURCE_HASH: `8cd4c6f32ddcb55411f24ea2b9b097aae60bff63`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The genuine first-source time relation has an unconditional finite bounded-operator intertwiner. Its full differential commutator is exact under an explicitly stated backward-domain hypothesis and keeps the original receiving row.
+
+REVIEW: [audits/root_audit_exact_first_source_time_interface.md](audits/root_audit_exact_first_source_time_interface.md), blob `83f299e849fe125ebe948bca267858a6eb08d732`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Future physical propagation precedes the observation. Output score bounds do not control its starting-state gradient; no quantitative estimate for the propagated posterior loss is proved.
+
+READ_NEXT: Exact displayed identities, hypotheses, limits and scope in the source.
+
+## KRD
+
+FILE: [notes/pure_tag_killing_and_singular_receiving_entropy_debit.md](notes/pure_tag_killing_and_singular_receiving_entropy_debit.md)
+
+SOURCE_HASH: `892916e9a2e51b56a9d10b259626cd802ecf8f86`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. An exact two-state calibration shows the singular power-entropy cost of removing physical receiving jumps. It cancels the corresponding negative full-row collision term; small killed mass alone does not pay it uniformly in the observation floor.
+
+REVIEW: [audits/coefficient_audit_pure_tag_killing_receiving_debit.md](audits/coefficient_audit_pure_tag_killing_receiving_debit.md), blob `ac4ef7c4c19eb1be3a6c56aa7018297f7d3f80b0`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A general binary observation can make the separated debit nonintegrable while the combined derivative is integrable. This is not a kinetic-copy or native counterexample and does not rule out a combined signed payment.
+
+READ_NEXT: Exact displayed identities, hypotheses, limits and scope in the source.
+
 ## Provenance and supporting review
+
+FILE: [audits/coefficient_audit_natural_student_deterministic_characteristic.md](audits/coefficient_audit_natural_student_deterministic_characteristic.md)
+
+SOURCE_HASH: `8e74ff72fa7377b5b7d1f44be755d7a09ec660ed`
+
+SUMMARY: Second independent reconstruction of NDC, including pointwise flight cancellation, the L1 equation and both native faces.
+
+FILE: [audits/coefficient_audit_same_gamma_oblique_osgood_payment.md](audits/coefficient_audit_same_gamma_oblique_osgood_payment.md)
+
+SOURCE_HASH: `df1431013051e502fa28c4bee4ec412480222c9f`
+
+SUMMARY: Independent reconstruction of the same-gamma oblique Osgood payment; the remaining full-current terms are retained.
+
+FILE: [audits/root_audit_comparable_age_cell_and_scope.md](audits/root_audit_comparable_age_cell_and_scope.md)
+
+SOURCE_HASH: `f9c2c7259acc76593e7c3eff7bbffdfbede8827e`
+
+SUMMARY: Root reconstruction of the periodic cell response, strict risk gap and precise distinction from a fixed-horizon native counterexample.
+
+FILE: [experiments/cam_periodic_response_check.py](experiments/cam_periodic_response_check.py)
+
+SOURCE_HASH: `dbbc5afdf550415d53cf0cab99769ee8fbb0bb07`
+
+SUMMARY: Reproducible finite Fourier computation for the CAM cell response. Numerical evidence is separate from the physical-coupling and two-scale proofs.
+
+FILE: [experiments/cam_periodic_response_results.json](experiments/cam_periodic_response_results.json)
+
+SOURCE_HASH: `e5f128b0a14d40d0fbd9cbd128467c0e478b23d5`
+
+SUMMARY: Recorded Fourier convergence and small-amplitude risk-gap coefficients. These support the cell formula only.
+
 
 FILE: [audits/coefficient_audit_covariance_and_concave_label_correction.md](audits/coefficient_audit_covariance_and_concave_label_correction.md)
 
@@ -1143,6 +1300,9 @@ These preserve exact prior bytes; their historical status wording is not a curre
 | [versions/sublinear_overlap_linear_tensor_potential_v1.md](versions/sublinear_overlap_linear_tensor_potential_v1.md) | `7879700e381e7b3ac2a2572ad3c697e79888163c` | Preserved prior source version; current review names the corrected current source |
 | [versions/gamma_two_curvature_and_constant_total_age_faces_v1.md](versions/gamma_two_curvature_and_constant_total_age_faces_v1.md) | `5cc6d8fdf60ac03e9f522b36f5e7f6ca2764e260` | Preserved prior source version; current review names the corrected current source |
 | [versions/fast_student_sources_unify_all_order_current_and_transport_v1.md](versions/fast_student_sources_unify_all_order_current_and_transport_v1.md) | `92d3152d36890ac3c53191a7f55d8e4be7f4b4da` | Preserved prior source version; current review names the corrected current source |
+| [versions/comparable_age_common_row_microencoding_countertest_v1.md](versions/comparable_age_common_row_microencoding_countertest_v1.md) | `8c4d6c2a6fab94d065f53dc9dd89dff9dc6d553e` | Preserved first version; current CAM clarifies shrinking-horizon native scope. |
+| [versions/full_static_carrier_derivative_and_mark_scale_cancellation_v1.md](versions/full_static_carrier_derivative_and_mark_scale_cancellation_v1.md) | `52ba93e625f3094af6af8083de64e197b3be0e73` | Preserved first version; current FCD distinguishes Blackwell equivalence from identical full marked laws. |
+| [versions/student_product_receiver_extension_of_gamma_transport_intermediate.md](versions/student_product_receiver_extension_of_gamma_transport_intermediate.md) | `40d806fe437114bae782818a39972bc1d558825d` | Superseded sigma-greater-than-one intermediate; the all-order FAS result is the active theorem. |
 | [inherited/README.md](inherited/README.md) | `6c499b419f2b9f7f629544950948f7afed0e7f5e` | Preserved prior version/navigation |
 | [inherited/SUMMARY.md](inherited/SUMMARY.md) | `59050f7c736c8f982e3a7ae7756a082b857e88ca` | Preserved prior version/navigation |
 | [inherited/checkpoint.md](inherited/checkpoint.md) | `584f887648ac632c95a20806224f85c4b5b7cea8` | Preserved prior version/navigation |
@@ -1169,3 +1329,5 @@ The preceding window has its own frozen [102-source index](../2026-11-08-endpoin
 | [research/2026-11-08-endpoint-communication/notes/positive_age_receiving_trace_followup.md](../../research/2026-11-08-endpoint-communication/notes/positive_age_receiving_trace_followup.md) | `d9f2d4d359e0e77030599d850fe99c5595254f7b` | Inherited positive-age limit question; LSTL answers its fixed-law scope |
 | [research/2026-11-02-evening/trace_actual_local_velocity_moments.md](../../research/2026-11-02-evening/trace_actual_local_velocity_moments.md) | `40797f3c3ec8a4a9f71d73bba2a8ce2d14f80878` | Inherited local moments and un-killed spatial balance |
 | [research/2026-11-02-evening/root_local_moment_and_current_audit.md](../../research/2026-11-02-evening/root_local_moment_and_current_audit.md) | `565d6e6c309a1a5c51d132947069d3a052246a4b` | Earlier local exponents and unresolved hidden-shear current |
+| [research/2026-10-29-window/binary_campbell_age_rectangle.md](../2026-10-29-window/binary_campbell_age_rectangle.md) | `9da361ce0edc205eed5a4e49bb0c1246426fb187` | Inherited CAR same-prior deterministic-age identity and signed-current pressure, reread in full before DCA |
+| [research/2026-10-29-window/root_campbell_age_balance_audit.md](../2026-10-29-window/root_campbell_age_balance_audit.md) | `dde3b3d768deea24911408a0e85430c89e5b313e` | Matching inherited CAR audit, reread in full |

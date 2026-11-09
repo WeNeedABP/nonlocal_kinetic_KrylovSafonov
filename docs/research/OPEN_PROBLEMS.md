@@ -7,11 +7,11 @@
 
 **Target unresolved; fixed window ACTIVE, 08:23:21–16:23:21 UTC.** Sources and exact reviews are in the [current index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md).
 
-The unrestricted target remains open. For the most developed source-age route, prove an integrable SAME-law upper bound for the full interior gamma-two current along h=L-tau, using the retained negative square and the native field/source estimates. ATF already supplies the two usable faces and exact cap payment; FAS supplies a full estimate only in the region where actual age is small relative to copy scale.
+The unrestricted target remains open. The most direct remaining obligation is DCA16: on the exact same-prior path c=L-tau, prove a signed upper estimate whose positive risk coefficient is integrable uniformly in the native law, with error tending to zero after averaging L in a fixed interval. The negative physical square must remain. DCA/NDC already provide both usable faces at every stable order.
 
-The next concrete actions are to test a signed absorption of the copy commutator by that same gamma-two square, and to test comparable-age product-source geometry against spatially dependent periodic rows. The finite-carrier history refinement is a separate potential route. A lower spatial conductance estimate for ASR remains an alternative. Preserve actual law/tag identity, true exits, full tails and the fixed-tuple target quantifiers.
+The next concrete action is to pair STI's finite first-source intertwiner with that current's actual optimal-loss test and the native source energy, without moving a starting-state derivative through the future propagator. A signed integrated estimate may use the genuine source-time history absent from CAM. A separate option is to control JGR's remaining coefficient covariance and combined transport term. Enlarging fixed-floor constants, dropping the BPC baseline or suppressing FCD's carrier derivative does not settle these obligations.
 
-The isolated PSO second-prior action remains nonzero, but it is not an obstruction to the full current in that family: PSCOMP proves its cancellation there. ASC/FAS now pay every term at fixed positive copy/age for all stable orders. The remaining source-age gate is global compatibility with ATF's decreasing characteristic. The separate potential routes retain their constant, mark-label, covariance and native-comparability premises.
+CAM excludes the generic product-cohort bound only on its shrinking horizon. It leaves the genuine first-source/native gate open. JGR's Osgood payment is one component, and NDC's all-order legality does not identify its two different oblique directions. FCD and KRD retain exact derivative/death terms which cannot be dropped. The earlier gamma characteristic, native spatial conductance and coefficient-potential routes remain available with their original hypotheses.
 
 ## Inherited 9 November reduction (before the new window)
 

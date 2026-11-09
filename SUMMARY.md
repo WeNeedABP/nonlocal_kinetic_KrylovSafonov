@@ -2,23 +2,23 @@
 
 Target v1 remains UNRESOLVED. Fixed window: 08:23:21–16:23:21 UTC (09:23:21–17:23:21 Europe/Zurich). This is an active research milestone, not an execution boundary.
 
-The checked frontier now has an exact complete gamma-two current at every stable order, a quantitative full two-parameter upper estimate from one genuine product source, and usable native fine/coarse faces on the exact decreasing-age characteristic. The remaining problem is its whole-path signed estimate near zero copy; the current small-age error is not integrable there. The fifth reviewed milestone is pushed as `2ab5e6ea297fd2d879ddae52c0cfc94672742f98`; the sixth is being prepared.
+The shortest checked route is now the inherited deterministic-age identity combined with current genuine first-source energy and an all-order natural-Student observation. Its native fine and coarse faces are proved without gamma replacement or a cap. The full signed upper current remains open. CAM excludes a generic product-cohort bound but has no fixed-horizon native realization; STI keeps the exact source-time relation. The sixth reviewed milestone is pushed as `325b382e015e6316ca821a1632c0e806a56f634c`; the seventh is being prepared. Research continues.
 
 ## Current navigation and exact versions
 
 FILE: [README.md](README.md)
 
-SOURCE_HASH: `b90e9b234663530d2bf42d121df278b00b886d7c`
+SOURCE_HASH: `ce5c3c6114f120fa58fbd939bb6dcbfe71ecb796`
 
 SUMMARY: Concise overview and authoritative target path.
 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and reviewed scopes govern reuse.
 
-READ_NEXT: ASC/FAS full all-order current and ATF characteristic gate.
+READ_NEXT: DCA/NDC exact same-prior native characteristic.
 
 FILE: [checkpoint.md](checkpoint.md)
 
-SOURCE_HASH: `6d892a420546ef38470a8e90b8664387f7c78e3c`
+SOURCE_HASH: `70f0b01b252d94ac15bd52c6a2dd9b84bf85cf83`
 
 SUMMARY: Unchanged exact target, fixed deadline and active execution/publication state.
 
@@ -28,19 +28,19 @@ READ_NEXT: Continue substantive work before 16:23:21 UTC.
 
 FILE: [research/2026-11-09-signed-current/README.md](research/2026-11-09-signed-current/README.md)
 
-SOURCE_HASH: `2a2798d936382217234474d1c13c8d96e8bbf77a`
+SOURCE_HASH: `5217505c4350072e2a5f6706212833475a6bb34b`
 
 SUMMARY: Current one-page research overview.
 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and reviewed scopes govern reuse.
 
-READ_NEXT: Full current on the complementary finite-age/zero-copy region.
+READ_NEXT: Same-prior signed current and genuine first-source history.
 
 FILE: [research/2026-11-09-signed-current/SOURCE_INDEX.md](research/2026-11-09-signed-current/SOURCE_INDEX.md)
 
-SOURCE_HASH: `7cc5e103eeea118e4acde48aa7e7e380492ef29e`
+SOURCE_HASH: `ab46af3ec64012b816c9c1c37ad345d3ee2c7a7b`
 
-SUMMARY: Seventy-five frozen scoped source/review records, with preserved prior versions.
+SUMMARY: Eighty-four frozen scoped source/review records, with preserved versions.
 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and reviewed scopes govern reuse.
 
@@ -68,17 +68,17 @@ READ_NEXT: The fixed eight-hour deadline remains unchanged.
 
 FILE: [docs/research/CURRENT_STATE.md](docs/research/CURRENT_STATE.md)
 
-SOURCE_HASH: `8c17f493e8aa7a3d1893cc2994fa06ca1727e43e`
+SOURCE_HASH: `c8e3b3e6345caebca36022f041f15bd28b9c34ad`
 
 SUMMARY: Maintained synthesis and preserved historical frontiers.
 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and reviewed scopes govern reuse.
 
-READ_NEXT: PSCOMP corrects the isolated-source obstruction; ASC/FAS and ATF retain the global gate.
+READ_NEXT: DCA/NDC faces; STI source-time relation; full current still open.
 
 FILE: [docs/research/OPEN_PROBLEMS.md](docs/research/OPEN_PROBLEMS.md)
 
-SOURCE_HASH: `678aded8eefd705192138dd589bce305e4dc8c02`
+SOURCE_HASH: `7d36ce0a0c3b573b8d5c3afb3074b3968a63eeff`
 
 SUMMARY: Exact unresolved mathematical obligations.
 
@@ -88,11 +88,11 @@ READ_NEXT: Integrable native signed current on the exact decreasing-age characte
 
 FILE: [docs/research/APPROACHES.md](docs/research/APPROACHES.md)
 
-SOURCE_HASH: `156fa1564aa0e184f7e357f361fc99b29c9ad9d9`
+SOURCE_HASH: `9bde7e64dd296a218e9e40bb1e7f082c5a34aeb6`
 
 SUMMARY: Approach history with precise failure scope and changed premises.
 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and reviewed scopes govern reuse.
 
-READ_NEXT: A22 and its exact sources before retrying a parked interface.
+READ_NEXT: A23 and its exact sources before retrying a parked interface.
 
