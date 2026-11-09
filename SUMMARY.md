@@ -1,98 +1,98 @@
 # Research summary — active continuation, 9 November 2026
 
-Target v1 remains UNRESOLVED. The new fixed window is 08:23:21–16:23:21 UTC (09:23:21–17:23:21 Europe/Zurich). This is an active milestone, not an execution boundary.
+Target v1 remains UNRESOLVED. Fixed window: 08:23:21–16:23:21 UTC (09:23:21–17:23:21 Europe/Zurich). This is an active research milestone, not an execution boundary.
 
-The strongest new result is the ordinary physical posterior receiving trace and its squared/KL dissipation; the old last-source limit is closed in its precise fixed-law scope. The signed copied prior-refit and shrinking-core compactness remain open.
+The principal advances are canonical physical receiving traces, source-paid ordinary copied-prior alignment, the complete canonical-posterior BV ledger, and separately paid transport on the original classical approximations' own laws. The coefficient-dependent signed current and same-time communication remain open.
 
-## Current navigation and exact source versions
+## Current navigation and exact versions
 
 FILE: [README.md](README.md)
 
-SOURCE_HASH: `4f5354e61c14491b8cae5589d18755eb343b9e8d`
+SOURCE_HASH: `042e8685a946339478c14d313247836265db6e52`
 
-SUMMARY: Concise established overview; exact target, active frontier, parked methods.
+SUMMARY: Concise current overview and exact target path.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
 
-READ_NEXT: Use checkpoint and the exact current source index.
+READ_NEXT: Current signed current and classical transport action.
 
 FILE: [checkpoint.md](checkpoint.md)
 
-SOURCE_HASH: `9ad550b54d850b2be4723133baf8d379ea100d7b`
+SOURCE_HASH: `d570bf4e63c80763b01ffaa3b1503edc297e97ab`
 
-SUMMARY: Full unchanged target, fixed deadline, audited auxiliary results and actual active routes.
+SUMMARY: Complete unchanged target, fixed deadline, publication and active worker state.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
 
-READ_NEXT: Execute the short-history two-face identity or CFC radius-uniform test.
+READ_NEXT: Execute the reflected-copy/current test on the same law.
 
 FILE: [research/2026-11-09-signed-current/README.md](research/2026-11-09-signed-current/README.md)
 
-SOURCE_HASH: `5519f23c5761690d00f8926011c90c68a2ff2c7a`
+SOURCE_HASH: `63005edf59892d36b32a17a2b749a208c09545af`
 
-SUMMARY: One-page window result and remaining-interface overview.
+SUMMARY: One-page window overview and live mathematical gates.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
 
-READ_NEXT: OPRT/OPE/OPS/LSTL and CFC scopes.
+READ_NEXT: SAP/CBL alignment and CPB classical transport.
 
 FILE: [research/2026-11-09-signed-current/SOURCE_INDEX.md](research/2026-11-09-signed-current/SOURCE_INDEX.md)
 
-SOURCE_HASH: `e7d0e93e10ee84e293671c503e3319fbc8ed164b`
+SOURCE_HASH: `4c2c3821bec13b1b469323063b3a5f9f915b91a0`
 
-SUMMARY: Eight new exact source/review pairs, supporting artifacts, preserved versions and load-bearing inherited entry points.
+SUMMARY: Twenty-three scoped frozen source/review pairs, preserved versions and inherited entry points.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
 
-READ_NEXT: Read source plus matching audit before relying on a claim.
+READ_NEXT: Read source and matching audit before reuse.
 
 FILE: [docs/research/TARGET.md](docs/research/TARGET.md)
 
 SOURCE_HASH: `7cec0ec9965a2ec783f4c80b2af915ee29632f24`
 
-SUMMARY: Complete authoritative mathematical target and quantifier contract.
+SUMMARY: Authoritative complete target and quantifier contract.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
 
-READ_NEXT: Preserve all hypotheses and the fixed-tuple/all-exponent negation.
+READ_NEXT: Preserve full tails and fixed-tuple/all-exponent negation.
 
 FILE: [mathematical_research_goal.md](mathematical_research_goal.md)
 
 SOURCE_HASH: `64805277286a091ae28f0cbea6b485e5fb8ce8d3`
 
-SUMMARY: Research procedure; substantive mathematics and exact evidence discipline.
+SUMMARY: Research procedure, substantive work and evidence discipline.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
 
-READ_NEXT: Current launch supplies the new window and target-recovery override.
+READ_NEXT: Current launch supplies target recovery and the new fixed window.
 
 FILE: [docs/research/CURRENT_STATE.md](docs/research/CURRENT_STATE.md)
 
-SOURCE_HASH: `b418ceb58ea6dc5f86c5dc266322cabd576fcaac`
+SOURCE_HASH: `1ba839ce63c6fce7c632ae99eb1929d054a92a94`
 
-SUMMARY: Maintained current synthesis, with prior frontier explicitly historical.
+SUMMARY: Maintained current synthesis with historical frontiers clearly identified.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
 
-READ_NEXT: Current physical trace versus copied prior-refit distinction.
+READ_NEXT: Ordinary source alignment is paid; coefficient-weighted current is not.
 
 FILE: [docs/research/OPEN_PROBLEMS.md](docs/research/OPEN_PROBLEMS.md)
 
-SOURCE_HASH: `ac4fb71ac96ebb13b670fb2aea3577b9bc8e8dd6`
+SOURCE_HASH: `4d99609dc0a919f921de97f072a2ea303b1d8bf8`
 
-SUMMARY: Exact remaining native and alternative obligations.
+SUMMARY: Exact current obligations and preserved alternative gates.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
 
-READ_NEXT: Updated obligations for this window; inherited gates retain scope.
+READ_NEXT: Same-law signed propagation and genuine score geometry.
 
 FILE: [docs/research/APPROACHES.md](docs/research/APPROACHES.md)
 
-SOURCE_HASH: `51bf7eff352673695046a15a2ee315a4d8d8c31d`
+SOURCE_HASH: `32b2a0d1775ab053022c7438847b4b40243e9e72`
 
-SUMMARY: Failed/parked methods and changed premises.
+SUMMARY: Failed methods, paid interfaces and specific changed premises.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target is unresolved; scopes and exact inputs are retained in the linked source.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
 
-READ_NEXT: A18 and the relevant inherited exclusion before retrying a method.
+READ_NEXT: A18 and the relevant historical exclusion before a retry.
 

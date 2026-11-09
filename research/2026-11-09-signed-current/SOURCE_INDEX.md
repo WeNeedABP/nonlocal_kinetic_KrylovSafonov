@@ -1,6 +1,6 @@
 # Exact sources and scoped reviews — 9 November 2026
 
-Target remains unresolved. Eight frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
+Target remains unresolved. Twenty-three frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
 ## OPRT
 
 FILE: [notes/ordinary_posterior_cadlag_receiving_trace.md](notes/ordinary_posterior_cadlag_receiving_trace.md)
@@ -11,7 +11,7 @@ SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A common stro
 
 REVIEW: [audits/root_audit_ordinary_posterior_receiving_trace.md](audits/root_audit_ordinary_posterior_receiving_trace.md), blob `f8ebd377492dce6dd5eddc03628be838bda30ab3`.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Common family and actual compensator are inputs; no copied-prior refit or spatial communication.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Common family and actual compensator are inputs. SAP below pays ordinary copied-prior refit using a reserved genuine source square; coefficient-weighted refit and spatial communication remain.
 
 READ_NEXT: Source final scope/next-test section; the indicated unresolved interface.
 ## OPE
@@ -24,7 +24,7 @@ SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Convex poster
 
 REVIEW: [audits/root_audit_ordinary_posterior_entropy.md](audits/root_audit_ordinary_posterior_entropy.md), blob `8ed454bfdf1720487f90b57009e16c89b10c3bf3`.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: OPRT; changing the phase prior from mu to muG after observation remains unpaid.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: OPRT; entropy contraction itself uses one receiving prior. SAP separately pays ordinary changed-prior refit with the genuine negative source square.
 
 READ_NEXT: Source final scope/next-test section; the indicated unresolved interface.
 ## OPS
@@ -105,6 +105,216 @@ REVIEW: [audits/root_audit_common_folded_finite_core.md](audits/root_audit_commo
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Classical field plus integrability/localization assumptions. A shrinking core loses fixed-radius compactness; native error versus overlap remains incompatible without a new estimate.
 
 READ_NEXT: Source final scope/next-test section; the indicated unresolved interface.
+## BWS
+
+FILE: [notes/backward_window_label_shift_at_actual_jumps.md](notes/backward_window_label_shift_at_actual_jumps.md)
+
+SOURCE_HASH: `34b3b24d6f800105b68a0a57d94480350fe613d0`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Backward-window label shifts at actual jumps cost rate times lag times physical risk increase. Shrinking deterministic lags are paid by a Stieltjes-Fubini multiplicity bound.
+
+REVIEW: [audits/root_audit_backward_window_label_shift.md](audits/root_audit_backward_window_label_shift.md), blob `5c3fe41e228ce747068f50656902ca4e0d619382`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The inverse upper-face lag and the actual predictable rate are retained; no forward Palm replacement.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
+## SMC
+
+FILE: [notes/small_mark_curvature_integrable_native_clock.md](notes/small_mark_curvature_integrable_native_clock.md)
+
+SOURCE_HASH: `cfa35efb35cb2bd9cf0f04cd5743da497d917488`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Relative second scores of the genuine kinetic copy give an integrable small-mark current clock for the stated logarithmically shortened cutoff.
+
+REVIEW: [audits/native_audit_small_mark_curvature_clock.md](audits/native_audit_small_mark_curvature_clock.md), blob `3e80eaf624370476ef092c874d9b38b427a9dc53`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only the stated small marks are paid; the complementary current remains.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
+## CSM
+
+FILE: [notes/curvature_selected_mark_information_clock.md](notes/curvature_selected_mark_information_clock.md)
+
+SOURCE_HASH: `bfd13423a1af65528770783aa64daa8212e48007`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A curvature-selected mark channel has a finite conditional Hellinger clock of order 1/tau although its raw count may be infinite.
+
+REVIEW: [audits/native_audit_curvature_selected_information_clock.md](audits/native_audit_curvature_selected_information_clock.md), blob `37f8b9f93b1221889e2947d0bfc8a9b8898ebb52`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: History-augmented relative score persistence and a favorable complete dynamic identity are not proved.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
+## GCR
+
+FILE: [notes/genuine_copy_scale_constant_receiving_core.md](notes/genuine_copy_scale_constant_receiving_core.md)
+
+SOURCE_HASH: `84f68cca047a5dcae1911441d9250736a85a0f3c`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Positive analytic receiving representations have a constant inner core at a fixed fraction of genuine copy scale and a finite outer clock of order 1/tau.
+
+REVIEW: [audits/receiving_trace_audit_genuine_copy_core.md](audits/receiving_trace_audit_genuine_copy_core.md), blob `334bfedb25a84b9969ec1e7ea11d17e2afc61c84`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Colored analytic receiving priors are not genuine physical source laws.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
+## SCF
+
+FILE: [notes/short_history_two_face_first_order_current.md](notes/short_history_two_face_first_order_current.md)
+
+SOURCE_HASH: `0fa3f96ccfce87599af40b151f8a6d17b132f163`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The complete short-history two-face calculation retains the first-order current T=G-J. An exact finite-channel diagnostic rules out automatic second-order cancellation.
+
+REVIEW: [audits/native_audit_short_history_first_order_current.md](audits/native_audit_short_history_first_order_current.md), blob `238e0fab249b417ee725f5dd2784f6c0412a4a32`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Method obstruction only; a different signed history functional would need a new estimate.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
+## NRH
+
+FILE: [notes/native_relative_folded_height_exponential_clock.md](notes/native_relative_folded_height_exponential_clock.md)
+
+SOURCE_HASH: `7ba22c6e64b07a5dc6cb1b6db5f0f2ba3de0e714`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A positive corrected folded height controls an exponential clock for its own curvature divided by height.
+
+REVIEW: [audits/receiving_trace_audit_native_relative_height_clock.md](audits/receiving_trace_audit_native_relative_height_clock.md), blob `807fcc33f5f9343cb27143682e51edd2b4f308ef`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Actual common law, positive global gauge and true localization premises are essential; no free law transfer.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
+## FRC
+
+FILE: [notes/frozen_folded_row_relative_curvature_obstruction.md](notes/frozen_folded_row_relative_curvature_obstruction.md)
+
+SOURCE_HASH: `2a420bb621c7b62e7287e01b4a9bdf37da5f0af0`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A genuine kinetic-copy calibration has positive localized FPR current with vanishing relative raw curvature.
+
+REVIEW: [audits/root_audit_frozen_folded_row_obstruction.md](audits/root_audit_frozen_folded_row_obstruction.md), blob `583b4ede3a3713e91cb689f5988520a0dc35728f`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Frozen positive-part obstruction only; the temporal source/transport budget is not small.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
+## NPG
+
+FILE: [notes/native_concave_power_ground_state_action.md](notes/native_concave_power_ground_state_action.md)
+
+SOURCE_HASH: `c0038d1bb7167b002456d57a2fe4cf26dc415958`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Concave powers pay the receiver-ratio Hellinger action and define a sub-Markov power transform with quantitative survival and risk transfer.
+
+REVIEW: [audits/root_audit_native_power_height_action.md](audits/root_audit_native_power_height_action.md), blob `cd6660f43021f7a010fcb790936f4d227df90b05`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Killing, changed truncation drift and loss of increment-evenness are retained; no common-time overlap.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
+## CPR
+
+FILE: [notes/continuous_clock_trace_and_power_record_purity.md](notes/continuous_clock_trace_and_power_record_purity.md)
+
+SOURCE_HASH: `77a8d530ce20dd10f491b2cd4bc068321d07ee20`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The actual posterior trace holds on continuous adapted clocks. A constructed last-death record for the power transform has posterior risk O(D^(1-p) log(e/D)).
+
+REVIEW: [audits/receiving_trace_audit_continuous_clock_power_record.md](audits/receiving_trace_audit_continuous_clock_power_record.md), blob `39fcc5a07f017c4620f52c34fb74a9768ea9504f`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The death time is an enlarged-record time, and different death phases do not establish same-time communication.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
+## CTP
+
+FILE: [notes/classical_native_transport_and_collision_payment.md](notes/classical_native_transport_and_collision_payment.md)
+
+SOURCE_HASH: `683475ca7ed9fd1d5e7433afd457e4116e866789`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The folded native curvature budget separately pays absolute transport and collision derivatives of the same classical field on its actual occupation.
+
+REVIEW: [audits/root_audit_classical_transport_payment.md](audits/root_audit_classical_transport_payment.md), blob `79b8c97b15822b803a24b6070c86bf50387bb3fc`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A bounded actual transport test is paid; arbitrary copied or free-flight receiving priors are not.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
+## CPB
+
+FILE: [notes/classical_prelimit_common_folded_transport_bridge.md](notes/classical_prelimit_common_folded_transport_bridge.md)
+
+SOURCE_HASH: `9c264371414cff9e6206dfe9c9abb6c36147c00d`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The original classical approximations admit their own common pointwise folded law, with full curvature, absolute transport and collision budgets O(alpha)+o_j and retained true exits.
+
+REVIEW: [audits/receiving_trace_audit_classical_prelimit_bridge.md](audits/receiving_trace_audit_classical_prelimit_bridge.md), blob `790be0c49ec3f659b2bcf76c9f001b2d94eb2b86`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Work at fixed classical index before passage; no derivative of the continuous ancient limit. Stopped label versus phase estimator and the future buffer are explicit.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
+## FPC
+
+FILE: [notes/first_product_source_cohort_native_ledger.md](notes/first_product_source_cohort_native_ledger.md)
+
+SOURCE_HASH: `df7c59b45683c4dee3b570780eceb1469e283adc`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The first genuine product-velocity source creates a positive, balanced time-fiber cohort with its own receiving and future posterior budget, without an event-count factor.
+
+REVIEW: [audits/native_audit_first_product_source_cohort.md](audits/native_audit_first_product_source_cohort.md), blob `09db6348d25dbfa596bf8a10dc31071fa8c62fe4`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The product score is available at birth only; score propagation under later state-dependent collisions is open.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
+## SAP
+
+FILE: [notes/genuine_source_square_pays_copied_prior_refit.md](notes/genuine_source_square_pays_copied_prior_refit.md)
+
+SOURCE_HASH: `2a1240c7a9b77a5a73c8a37586c2bc178ee65ba1`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A reserved part of the genuine negative observed-source square plus physical jump energy pays the ordinary same-field copied-prior refit. The immutable tag has the complete retained OSW ledger.
+
+REVIEW: [audits/root_audit_source_prior_alignment.md](audits/root_audit_source_prior_alignment.md), blob `49cfe2bba165b01e05bc1c443cb90390161f756d`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Further coefficient-dependent receiver tilts and test-square costs remain; budget coefficients must fit the retained negative squares.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
+## CBL
+
+FILE: [notes/canonical_posterior_complete_student_ledger.md](notes/canonical_posterior_complete_student_ledger.md)
+
+SOURCE_HASH: `aba9b1e91c041af40fa15b92a496f8c5bbc3548f`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The canonical ordinary posterior has the same full frozen current as the immutable tag. Subtracting physical risk gives the complete BV ledger, averaged zero fine face and positive coarse face.
+
+REVIEW: [audits/root_audit_canonical_posterior_complete_ledger.md](audits/root_audit_canonical_posterior_complete_ledger.md), blob `2064536394277d692ceba885795ae6a42a497775`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The physical information measure costs O(D); the full coefficient-dependent residual current remains unbounded.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
+## AFR
+
+FILE: [notes/adaptive_folded_regularizer_weighted_coefficient_clock.md](notes/adaptive_folded_regularizer_weighted_coefficient_clock.md)
+
+SOURCE_HASH: `b4d19cf9b8bcf35e523ff9db8639d5b13b267750`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Adaptive regularization pays a scale-weighted coefficient/Hellinger action on its own law. The required copy-scale choice incurs an explicit logarithmic clock, and a scaled genuine-copy calibration detects the critical 1/tau factor.
+
+REVIEW: [audits/root_audit_adaptive_folded_coefficient_clock.md](audits/root_audit_adaptive_folded_coefficient_clock.md), blob `90d093b70b7ae42e6eb89cb06c652c077a4bf4fb`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The coefficient action is weighted, not a full path likelihood. Local score range, outer tails, same-law gauge and temporal transport obligations remain.
+
+READ_NEXT: Source final scope and the precise remaining interface.
+
 ## Provenance and supporting review
 
 FILE: [notes/local_velocity_provenance_addendum.md](notes/local_velocity_provenance_addendum.md)
@@ -137,10 +347,15 @@ These preserve exact prior bytes; their historical status wording is not a curre
 
 | File | Git blob | Scope |
 |---|---|---|
+| [versions/adaptive_folded_regularizer_weighted_coefficient_clock_v1.md](versions/adaptive_folded_regularizer_weighted_coefficient_clock_v1.md) | `d85bc1f465f6e9be7e433db7273b39e66904d8e4` | Preserved prior version/navigation |
 | [versions/backward_window_label_shift_at_actual_jumps_v1.md](versions/backward_window_label_shift_at_actual_jumps_v1.md) | `dc580fab35c38d8239fc907cc6d64edf7edfcda4` | Preserved prior version/navigation |
+| [versions/classical_prelimit_common_folded_transport_bridge_v1.md](versions/classical_prelimit_common_folded_transport_bridge_v1.md) | `4129d40f1a484094a4fe6b7704a830d5d8e45897` | Preserved prior version/navigation |
+| [versions/continuous_clock_trace_and_power_record_purity_v1.md](versions/continuous_clock_trace_and_power_record_purity_v1.md) | `a3d5234469d9e7d5cc63edb3ad1c09f14ceb580e` | Preserved prior version/navigation |
+| [versions/native_concave_power_ground_state_action_v1.md](versions/native_concave_power_ground_state_action_v1.md) | `34b5b7d15ba6bee28282644cef2bbfa30447c176` | Preserved prior version/navigation |
 | [versions/ordinary_posterior_cadlag_receiving_trace_v1.md](versions/ordinary_posterior_cadlag_receiving_trace_v1.md) | `9c084f07865380343b1c898285e706af1d0a57eb` | Preserved prior version/navigation |
 | [versions/ordinary_posterior_stopping_time_version_v1.md](versions/ordinary_posterior_stopping_time_version_v1.md) | `941f8615e3adf089aa42256e526d6666a0e3a9ef` | Preserved prior version/navigation |
 | [versions/ordinary_posterior_stopping_time_version_v2.md](versions/ordinary_posterior_stopping_time_version_v2.md) | `d444564019610c59260ca6061ac762069427bf51` | Preserved prior version/navigation |
+| [versions/receiving_trace_audit_classical_prelimit_bridge_v1.md](versions/receiving_trace_audit_classical_prelimit_bridge_v1.md) | `89742f5e5a5a3d76e76d84ce40318a8458ff1c34` | Preserved prior version/navigation |
 | [inherited/README.md](inherited/README.md) | `6c499b419f2b9f7f629544950948f7afed0e7f5e` | Preserved prior version/navigation |
 | [inherited/SUMMARY.md](inherited/SUMMARY.md) | `59050f7c736c8f982e3a7ae7756a082b857e88ca` | Preserved prior version/navigation |
 | [inherited/checkpoint.md](inherited/checkpoint.md) | `584f887648ac632c95a20806224f85c4b5b7cea8` | Preserved prior version/navigation |

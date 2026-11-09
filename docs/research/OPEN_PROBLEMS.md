@@ -1,16 +1,17 @@
-# Open obligations — continuation, 8 November 2026
+# Open obligations — active continuation, 9 November 2026
 
-**Exact target: unresolved.** This handoff includes the seven identifiable commits through [`b84ef4c26ed4f389b0c84f55ad7003303ccbf232`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232); later unidentified branch history is outside the verified recovery. Read [TARGET](TARGET.md), [CURRENT_STATE](CURRENT_STATE.md), and the relevant [approach history](APPROACHES.md) first. The [recovered source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) records exact proof/audit versions. These are continuation tasks extracted from the sources; historical deadlines do not authorize a new research window.
+**Exact target: unresolved.** The historical recovery sections include the seven identifiable commits through [`b84ef4c26ed4f389b0c84f55ad7003303ccbf232`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232); later unidentified branch history is outside the verified recovery. Read [TARGET](TARGET.md), [CURRENT_STATE](CURRENT_STATE.md), and the relevant [approach history](APPROACHES.md) first. The [recovered source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) records exact proof/audit versions. These are continuation tasks extracted from the sources; historical deadlines do not authorize a new research window.
 
 
-## Updated obligations — 9 November new window
+## Updated obligations — 9 November active window
 
-**Target unresolved; new fixed window ACTIVE, 08:23:21–16:23:21 UTC.** The [current exact source index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md) records OPRT/OPE/OPS/LSTL: canonical ordinary posterior receiving traces, squared and entropy dissipation, full-phase stopping control, and the fixed-law instantaneous limit of the old last-source refit. Those specific physical trace obligations are now paid under the common-family premises.
+**Target unresolved; fixed window ACTIVE, 08:23:21–16:23:21 UTC.** Sources and exact reviews are in the [current index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md).
 
-The copied prior-refit remains: after the phase prior changes mu to muG, the posterior of the same field under a mixed kinetic observation need not equal the ordinary copied posterior. CFC supplies a common folded finite-core law with its own density and native energy, but its shrinking-core compactness remains unproved. LHV supplies a critical local endpoint refinement; older local moments and exponents above one half are credited explicitly.
+The remaining main obligation is a signed bound for the coefficient-dependent copied collision current, with its extra hidden receiver tilt, mark diagonal and complete time/observation changes. Ordinary source-prior refit is now paid in SAP's precise budget; arbitrary coefficient-weighted refit is not. Frozen raw-curvature bounds fail (FRC/AFR), and a complete short-history calculation leaves the original first-order current (SCF).
 
-The active next tests are the complete selective short-history two-face identity, and a radius-uniform estimate on CFC's own law. Exact hypotheses, reviews and live worker state are in the [checkpoint](../../checkpoint.md). The prior continuation below is historical and is superseded only in these stated interfaces.
+The current concrete action is a reflected kinetic copy started with fixed coarse velocity noise, together with the same-path Galilean transport identity and CPB's actual transport payment. Its exact PDE and fine-face source payment are under investigation; pure vertical scores may still retain the critical 1/tau factor. In parallel, test propagation of FPC's birth score under the full actual dynamics. No closing potential, unrestricted theorem or admissible counterexample is claimed.
 
+Paid interfaces: the actual ordinary receiving trace, its full jump energy, the fixed-law last-source limit, the ordinary copied-prior refit in SAP's reserved source budget, and CBL's canonical-posterior complete BV ledger. CPB supplies absolute classical transport on the same actual law; moving that payment to another receiving or copied prior still requires proof. Power-transform killing and score-propagation defects remain explicit.
 
 ## Inherited 9 November reduction (before the new window)
 
