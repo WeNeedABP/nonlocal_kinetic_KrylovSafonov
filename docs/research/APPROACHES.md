@@ -215,3 +215,13 @@ Evidence: [current exact sources and reviews](../../research/2026-11-09-signed-c
 **Revisit when:** retain the full mixed flux in a fixed-label potential, derive a same-prior exponential source-age balance with its copied birth refit, or pay the classical focal winner comparison. None of these obligations is discharged by smooth approximating rows alone.
 
 **Evidence:** [exact current source/review index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md), entries TFV, GCN, STO, FSC, FST, SAD and FVE. Earlier source and audit bytes remain preserved.
+
+## A20 — Complete exponential arrivals, scale energy and actual source renewal
+
+**What survived:** HSA/EBT/EAE retain exponential immigration, the true cap and the negative birth-refit square. IBR supplies one immutable spatial birth label. RSE constructs a common positive Markov scale channel and exact total native scale energy. ASR controls a single spatial bit at all actual product-source events and on their whole source graph, with no count multiplier.
+
+**Where the extension stops:** independent copying changes the receiving prior. MRA identifies an exact second resolvent increment against copy variance after the native posterior factors are separated; boundedness is not kinetic test regularity. ECS has a nonvanishing first-order copied source action despite o(h) own short-age spatial loss, but lacks the original vanishing native horizon budget. Actual source-chain conductance needs a lower communication estimate for its Borel partition, not only coarse accessibility.
+
+**Corrected fixed-observation scope:** FSS records that STP/LAR already pay the full fixed Student collision clock. Its mixed transport flux is still critical. GFT's Gaussian moment bound is useful, but BPF's stated binary fine-face optimization and GDT's repaired density telescope fail to close; GDT's spatial absorption ratio is at least one. These are scoped argument tests, not impossibility results for all potentials.
+
+**Revisit when:** use genuine source-gain/transport structure to estimate MRA's prior action, prove ASR source-chain conductance from the actual native premises, or supply a signed temporal gain beyond GDT. FPRC states the complete conditional rectangle needed for a potential closure. Evidence and exact versions: [current source index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md), HSA through ASR.

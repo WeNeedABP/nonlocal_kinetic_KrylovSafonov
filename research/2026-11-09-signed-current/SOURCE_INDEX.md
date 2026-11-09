@@ -1,6 +1,6 @@
 # Exact sources and scoped reviews — 9 November 2026
 
-Target remains unresolved. Thirty frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
+Target remains unresolved. Forty-three frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
 ## OPRT
 
 FILE: [notes/ordinary_posterior_cadlag_receiving_trace.md](notes/ordinary_posterior_cadlag_receiving_trace.md)
@@ -381,7 +381,7 @@ SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A fixed physi
 
 REVIEW: [audits/root_audit_fixed_segment_tensor.md](audits/root_audit_fixed_segment_tensor.md), blob `baf89d1be10cf4f3b69885ef78f44a949c05bd88`.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The fixed-label covariance and the mixed space/velocity derivative remain. Gaussian smoothing gives finite label moments and an exact constant mixed flux, not positive full-phase diffusion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: FSS corrects the scope: the fixed pure-vertical Student collision covariance is already bounded by the risk. The mixed space/velocity derivative remains. Gaussian smoothing gives finite label moments and an exact constant mixed flux, not positive full-phase diffusion.
 
 READ_NEXT: Source exact hypotheses and final remaining-obligation section.
 
@@ -410,6 +410,188 @@ SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Penalized foc
 REVIEW: [audits/native_audit_focal_velocity_envelope.md](audits/native_audit_focal_velocity_envelope.md), blob `38ccec55bac561585b9c64fb3bf04cdeeb9d1489`.
 
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The equation must hold at each actual winning source. The two envelopes are not compared; native payments have not been transferred to off-prior winners.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## HSA
+
+FILE: [notes/hidden_first_source_age_resolvent_and_exact_faces.md](notes/hidden_first_source_age_resolvent_and_exact_faces.md)
+
+SOURCE_HASH: `f217602b466765f49bdaad921292c9c1f033e22b`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The actual first-source exponential occupation has outflow exactly M/h, a complete true terminal face, and the source-inflow spatial decoder estimates.
+
+REVIEW: [audits/root_audit_hidden_source_age_resolvent.md](audits/root_audit_hidden_source_age_resolvent.md), blob `b91ad3b844a4415d9642b18e46ee3a17e12d8372`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fix the birth and its receiver-independent selection. The copied birth prior remains different; the interior record alone is not a complete resolvent.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## FPRC
+
+FILE: [notes/fixed_physical_time_potential_rectangle_closing_criterion.md](notes/fixed_physical_time_potential_rectangle_closing_criterion.md)
+
+SOURCE_HASH: `69127e75d8c458e52af236d9be511b51efe55ca8`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A fixed-physical-time potential inequality, averaged with a physical exponential weight, closes with its actual fine and terminal faces; no physical derivative of the potential is needed.
+
+REVIEW: [audits/native_audit_fixed_physical_time_potential_rectangle.md](audits/native_audit_fixed_physical_time_potential_rectangle.md), blob `7a9d7188a72270f1ca11f2a44238b7684e7c9356`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This is a conditional closing criterion. Its signed potential differential inequality and vanishing fine potential are not established.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## EBT
+
+FILE: [notes/exponential_source_posterior_receiving_trace.md](notes/exponential_source_posterior_receiving_trace.md)
+
+SOURCE_HASH: `1dd8b14c7c326386d61b02519ead8a9cdb0bb2b7`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The exponential alive occupation has its own canonical birth/receiving trace and full jump square, controlled by the complete birth-to-death information increment.
+
+REVIEW: [audits/coefficient_audit_exponential_source_posterior_trace.md](audits/coefficient_audit_exponential_source_posterior_trace.md), blob `e170690de359360af195f6c25cc4913e9cbea205`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The memoryless clock, true cap phase and selected source history are retained. No independent copied prior is substituted.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## EAE
+
+FILE: [notes/exponential_age_observed_entropy_and_birth_square.md](notes/exponential_age_observed_entropy_and_birth_square.md)
+
+SOURCE_HASH: `fcf4498fe632050a10d1211475ba115b0be10b3e`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The exact backward source action is [R(arrival copy)-R(birth copy)-birth-refit square]/h. Native relabeling exposes a bounded tag-blind prior test while retaining every face.
+
+REVIEW: [audits/root_audit_exponential_source_and_birth_relabel.md](audits/root_audit_exponential_source_and_birth_relabel.md), blob `45a7f00be731da709799cb8b92253ac26b05996e`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The favorable square pays its own alignment only within its actual coefficient. The Borel source test has no free kinetic derivative; copy-loss differences remain.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## GFT
+
+FILE: [notes/gaussian_fixed_tensor_entropy_and_shear_geometry.md](notes/gaussian_fixed_tensor_entropy_and_shear_geometry.md)
+
+SOURCE_HASH: `b23ab2b0d716549e79b4621a2edfae7258285b9a`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Gaussian fixed tensors have uniform entropy-moment bounds and an exact positive-amplitude de Bruijn identity. The complete shear geometry identifies the mixed term and leverage loss.
+
+REVIEW: [audits/root_audit_gaussian_tensor_shear.md](audits/root_audit_gaussian_tensor_shear.md), blob `2bcfbc009b144f62a713cfa6bcd5cff1f81c9bf6`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The mixed flux is indefinite. Moving the shear to eliminate it loses the fixed-label moment constant; no binary current closure follows.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## BPF
+
+FILE: [notes/binary_polarization_matrix_potential_fine_face_gate.md](notes/binary_polarization_matrix_potential_fine_face_gate.md)
+
+SOURCE_HASH: `36bbd00ea2d52419a69c013eb4575ab9efbee323`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The exact binary polarization retains a leading coefficient variance without a small exponent factor; the specified fine-floor optimization does not vanish.
+
+REVIEW: [audits/coefficient_audit_gaussian_tensor_and_binary_polarization.md](audits/coefficient_audit_gaussian_tensor_and_binary_polarization.md), blob `5d12b9307b6a919f3f3b2d059b2777b3b8e95314`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This tests the displayed bounds, not the actual error from below. Density entropy estimates cannot be subtracted to manufacture a binary estimate.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## FSS
+
+FILE: [notes/fixed_student_collision_scope_clarification.md](notes/fixed_student_collision_scope_clarification.md)
+
+SOURCE_HASH: `0e44acd85deb491bc337a7d67e39a6fa2b5ee683`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Scope correction: STP/LAR already pay the entire fixed pure-vertical Student collision clock. FST also implies a finite collision bound directly.
+
+REVIEW: [audits/root_audit_fixed_student_scope_correction.md](audits/root_audit_fixed_student_scope_correction.md), blob `744286e96953718a118fcf38f0735d19a114e824`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The remaining critical term in this observation is the mixed spatial/velocity transport current. Frozen FST and its old review are retained and interpreted with this correction.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## ECS
+
+FILE: [notes/constant_row_exponential_copied_source_action_test.md](notes/constant_row_exponential_copied_source_action_test.md)
+
+SOURCE_HASH: `0973adf49a7494e575a9edabd10cfb2aeb611dbc`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A genuine constant stable row and actual compact first reset have uncopied spatial loss o(h) but positive first-order copied source action, even retaining the birth-refit square.
+
+REVIEW: [audits/receiving_trace_audit_constant_row_copied_source_action.md](audits/receiving_trace_audit_constant_row_copied_source_action.md), blob `e97030b49011d7b80508eb8ef1cb591c9781d58b`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The original fixed-horizon native budget does not vanish. This is a source-interface obstruction, not a target counterexample.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## IBR
+
+FILE: [notes/immutable_spatial_birth_relabel_and_actual_resolvent.md](notes/immutable_spatial_birth_relabel_and_actual_resolvent.md)
+
+SOURCE_HASH: `f666e8fc893bb26015b7d242f41ad13562bd32de`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Assigning one spatial bit at the actual birth preserves the product receiver, gives observation-stable mismatch bounds, and an exact time-retaining resolvent almost-invariance estimate.
+
+REVIEW: [audits/root_audit_exponential_source_and_birth_relabel.md](audits/root_audit_exponential_source_and_birth_relabel.md), blob `45a7f00be731da709799cb8b92253ac26b05996e`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No single-flight uniform overlap follows. Repeated resets require actual source events; ASR provides that genuine renewal bookkeeping.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## RSE
+
+FILE: [notes/complete_resolvent_scale_markov_and_posterior_energy.md](notes/complete_resolvent_scale_markov_and_posterior_energy.md)
+
+SOURCE_HASH: `efc2329ebdb49d3d6bd016154da3709ecf9ffa05`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Complete capped exponential arrivals form a positive common Markov evolution in logarithmic mean age. The full scale receiving energy integrates exactly to the terminal-minus-birth risk, bounded by the native budget.
+
+REVIEW: [audits/root_audit_complete_resolvent_scale_energy.md](audits/root_audit_complete_resolvent_scale_energy.md), blob `51ed89f6f84771dfaae0a7e6feb3200c648528ec`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Birth, decoder and cap are fixed before varying the mean age. Independent copying does not commute; MRA keeps the changed-prior current.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## GDT
+
+FILE: [notes/gaussian_density_telescope_unit_spatial_debit.md](notes/gaussian_density_telescope_unit_spatial_debit.md)
+
+SOURCE_HASH: `019c5427fdd1a1abe9b7ee83811b85831abea6ee`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A monotone covariance repairs the fixed-tensor density-entropy telescope, but the exact spatial-amplitude comparison has an absorption coefficient strictly above one.
+
+REVIEW: [audits/coefficient_audit_gaussian_density_telescope.md](audits/coefficient_audit_gaussian_density_telescope.md), blob `935d4619b1d4a421d02578482a93665e43303a42`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The displayed positive-amplitude argument gives no spatial Krylov estimate. A genuine signed temporal gain beyond its discarded Fisher bound remains open.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## MRA
+
+FILE: [notes/changing_mean_age_copied_resolvent_and_prior_commutator.md](notes/changing_mean_age_copied_resolvent_and_prior_commutator.md)
+
+SOURCE_HASH: `2e6bf3bf6cf8aa7730627a47fee37f1771f4f072`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Changing the mean age retains two different copied refits and an exact second resolvent increment. Native posterior changes are separated from the remaining untagged copy-variance prior action.
+
+REVIEW: [audits/receiving_trace_audit_changing_mean_age_copied_resolvent.md](audits/receiving_trace_audit_changing_mean_age_copied_resolvent.md), blob `6edc1783d163ddb13d42bfafcabda26c38ef0734`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A bounded copy-variance field is not automatically a kinetic test. The rapid-time finite-state diagnostic excludes only a generic second-order bound.
+
+READ_NEXT: Source exact hypotheses and final remaining-obligation section.
+
+## ASR
+
+FILE: [notes/actual_product_source_renewal_and_native_conductance.md](notes/actual_product_source_renewal_and_native_conductance.md)
+
+SOURCE_HASH: `1eeeb144c7952306654a2a108172302157545fc4`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. All genuine product-source events carry one fixed spatial bit with total error O(D), without an event-count multiplier. The actual source chain has exact first/last faces, full posterior telescope and O(D) spatial conductance.
+
+REVIEW: [audits/coefficient_audit_actual_product_source_renewal.md](audits/coefficient_audit_actual_product_source_renewal.md), blob `51c6e592c5e76f8904814dac96bda2545cf635e1`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A lower conductance estimate for this actual time-retaining random-flight kernel is still missing. Full support or coarse-ball reachability does not imply it for arbitrary Borel colors.
 
 READ_NEXT: Source exact hypotheses and final remaining-obligation section.
 
@@ -470,6 +652,7 @@ These preserve exact prior bytes; their historical status wording is not a curre
 | [versions/galilean_coarse_noise_native_transport_identity_v1.md](versions/galilean_coarse_noise_native_transport_identity_v1.md) | `f138eb45d78b582b1d0d0c6842014952f8414774` | Preserved prior version/navigation |
 | [versions/selected_actual_age_binary_spatial_decoder_v1.md](versions/selected_actual_age_binary_spatial_decoder_v1.md) | `7dc527ad2878160fa81a29d8d5c48322a9ead078` | Preserved prior version/navigation |
 | [versions/selected_actual_age_binary_spatial_decoder_v2.md](versions/selected_actual_age_binary_spatial_decoder_v2.md) | `2b2ccc112fb34b1c46fcc5eb53e3ce50350bd2cd` | Preserved prior version/navigation |
+| [versions/hidden_first_source_age_resolvent_and_exact_faces_v1.md](versions/hidden_first_source_age_resolvent_and_exact_faces_v1.md) | `14f73cd6bcb6f9dfef3ed070f031a0d6ec2eef09` | Preserved prior version |
 | [inherited/README.md](inherited/README.md) | `6c499b419f2b9f7f629544950948f7afed0e7f5e` | Preserved prior version/navigation |
 | [inherited/SUMMARY.md](inherited/SUMMARY.md) | `59050f7c736c8f982e3a7ae7756a082b857e88ca` | Preserved prior version/navigation |
 | [inherited/checkpoint.md](inherited/checkpoint.md) | `584f887648ac632c95a20806224f85c4b5b7cea8` | Preserved prior version/navigation |

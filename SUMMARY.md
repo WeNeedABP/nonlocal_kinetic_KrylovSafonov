@@ -2,97 +2,97 @@
 
 Target v1 remains UNRESOLVED. Fixed window: 08:23:21–16:23:21 UTC (09:23:21–17:23:21 Europe/Zurich). This is an active research milestone, not an execution boundary.
 
-The checked frontier now includes the exact fixed-noise reflected-copy ledger, a fixed physical tensor with native coarse refit, and a common physical source/arrival decoder with O(sqrt(D)) error. The full signed current, its mixed transport flux, and copied communication remain open. The second reviewed milestone is pushed as `6ffe5b736c6432c93cab15144bbbfc5965ccc055`; the third is being prepared.
+The checked frontier now includes complete exponential source/scale records with exact native posterior energy, and an actual product-source renewal chain with total spatial conductance O(D). The copied-resolvent prior action and a lower spatial communication estimate remain open. The third reviewed milestone is pushed as `e321a200496f5af06f0e1deaec43fa0261955643`; the fourth is being prepared.
 
 ## Current navigation and exact versions
 
 FILE: [README.md](README.md)
 
-SOURCE_HASH: `8642ed8ef7add7e595d4d70dd26bb3e1e86badfb`
+SOURCE_HASH: `508032dd95c92f078be70f1b0909c5211e624b05`
 
-SUMMARY: Concise current overview and exact target path.
+SUMMARY: Concise overview and authoritative target path.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and reviewed scopes govern reuse.
 
-READ_NEXT: FST covariance/mixed flux and the source-age balance.
+READ_NEXT: RSE, ASR, MRA and the fixed Student scope correction.
 
 FILE: [checkpoint.md](checkpoint.md)
 
-SOURCE_HASH: `203d6a321a66533235cbe0d83f9b39da17567811`
+SOURCE_HASH: `933d38ff33fe8033b9c1e77460a9024e041f3ac1`
 
-SUMMARY: Complete unchanged target, fixed deadline, publication and active worker state.
+SUMMARY: Unchanged exact target, fixed deadline and active execution/publication state.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and reviewed scopes govern reuse.
 
-READ_NEXT: Continue substantive research before the fixed deadline.
+READ_NEXT: Continue substantive work before 16:23:21 UTC.
 
 FILE: [research/2026-11-09-signed-current/README.md](research/2026-11-09-signed-current/README.md)
 
-SOURCE_HASH: `30a88a33db8735923d5f491d3a63d44cc0ee0fe8`
+SOURCE_HASH: `53f32a2b1d58df1f025be7d537c5abeb5ed5cf04`
 
-SUMMARY: One-page window overview and live mathematical gates.
+SUMMARY: Current one-page research overview.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and reviewed scopes govern reuse.
 
-READ_NEXT: Read TFV/FST/SAD and their precise outstanding interfaces.
+READ_NEXT: Actual source-chain communication and the complete prior action.
 
 FILE: [research/2026-11-09-signed-current/SOURCE_INDEX.md](research/2026-11-09-signed-current/SOURCE_INDEX.md)
 
-SOURCE_HASH: `f640bf97ea98879bada5144a8c6d798f2fe8da11`
+SOURCE_HASH: `0b5fbcc84418a59e1d437b84318af4f0ebd6bcb3`
 
-SUMMARY: Thirty scoped frozen source/review pairs, diagnostics and preserved versions.
+SUMMARY: Forty-three frozen scoped source/review records, with preserved prior versions.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and reviewed scopes govern reuse.
 
-READ_NEXT: Read each source and matching audit before reuse.
+READ_NEXT: Read exact statements and matching reviews before reuse.
 
 FILE: [docs/research/TARGET.md](docs/research/TARGET.md)
 
 SOURCE_HASH: `7cec0ec9965a2ec783f4c80b2af915ee29632f24`
 
-SUMMARY: Authoritative complete target and quantifier contract.
+SUMMARY: Complete authoritative mathematical target and quantifiers.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and reviewed scopes govern reuse.
 
-READ_NEXT: Preserve full tails and the fixed-tuple/all-exponent negation.
+READ_NEXT: Preserve full tails and the fixed-tuple/all-positive-exponent contract.
 
 FILE: [mathematical_research_goal.md](mathematical_research_goal.md)
 
 SOURCE_HASH: `64805277286a091ae28f0cbea6b485e5fb8ce8d3`
 
-SUMMARY: Research procedure, substantive work and evidence discipline.
+SUMMARY: Research procedure; current launch renews its window.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and reviewed scopes govern reuse.
 
-READ_NEXT: Current launch supplies target recovery and the fixed eight-hour window.
+READ_NEXT: The fixed eight-hour deadline remains unchanged.
 
 FILE: [docs/research/CURRENT_STATE.md](docs/research/CURRENT_STATE.md)
 
-SOURCE_HASH: `1f1bb6a5ecc8a31f0e18100b3a77ea5e13d9f824`
+SOURCE_HASH: `bf97cae7ad007dc6df27d556ba790741595f5a97`
 
-SUMMARY: Maintained synthesis with historical frontiers clearly identified.
+SUMMARY: Maintained current synthesis and preserved historical frontiers.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and reviewed scopes govern reuse.
 
-READ_NEXT: Ordinary alignment is paid; complete signed propagation remains open.
+READ_NEXT: Paid traces and source identities are separate from spatial communication.
 
 FILE: [docs/research/OPEN_PROBLEMS.md](docs/research/OPEN_PROBLEMS.md)
 
-SOURCE_HASH: `ef6efda7a56f1d928098149d825e03d1d9b37615`
+SOURCE_HASH: `84b08f186268e52743409a7804db8ba353c1e574`
 
-SUMMARY: Exact current obligations and preserved alternative gates.
+SUMMARY: Exact unresolved mathematical obligations.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and reviewed scopes govern reuse.
 
-READ_NEXT: Fixed matrix covariance, mixed flux and copied source-age comparison.
+READ_NEXT: MRA prior action, ASR conductance and complete mixed transport.
 
 FILE: [docs/research/APPROACHES.md](docs/research/APPROACHES.md)
 
-SOURCE_HASH: `2d8e2b6e9699ad5ecc9dc41e662fc9612d1ac4e2`
+SOURCE_HASH: `b8e47b11f5a917afb196546e988f41cbd404e46f`
 
-SUMMARY: Failed methods, paid interfaces and specific changed premises.
+SUMMARY: Approach history with precise failure scope and changed premises.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: The unrestricted target remains unresolved; linked sources retain exact hypotheses and reviewed scope.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Target remains unresolved; exact linked hypotheses and reviewed scopes govern reuse.
 
-READ_NEXT: A19 and relevant older exclusions before a retry.
+READ_NEXT: A20 and the relevant inherited interface before a retry.
 

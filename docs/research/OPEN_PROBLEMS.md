@@ -7,11 +7,11 @@
 
 **Target unresolved; fixed window ACTIVE, 08:23:21–16:23:21 UTC.** Sources and exact reviews are in the [current index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md).
 
-The main obligation remains a signed bound for the complete coefficient-dependent copied current on the same actual law. Ordinary source-prior alignment is paid in SAP; coefficient-weighted refit is not. FST exposes a fixed matrix covariance and an explicit mixed transport flux. TFV/FSC show that fixed oblique noise alone does not remove the critical signed current. Generic projected-law overlap is also unavailable in STO's stated inherited scope.
+The target remains open at a spatial communication or complete signed-current estimate on the same actual law. The most concrete current objects are ASR's genuine source-chain conductance and MRA's untagged second-resolvent increment acting on the actual copy-variance field. A lower conductance bound or a signed bound with a paid fine face would be substantive closure; neither is proved. The fixed Student collision clock itself is no longer listed as missing.
 
-The next concrete action is to combine the fixed-tensor covariance potential with the complete mixed flux, and to derive the exponential first-source-age equation and entropy balance. Exponential damping has the same occupation prior after observation; the copied birth comparison still needs payment. In parallel, test whether actual classical compatibility compares the focal envelope winners. No closing potential, unrestricted theorem or admissible counterexample is claimed.
+The next actions are to test the actual source-gain commutator without differentiating the rough row, determine whether ASR repairs any earlier short-flight transfer loss, and retain genuine temporal Fisher/transport information beyond GDT's unit spatial debit. FPRC supplies the exact conditional rectangle closure if such a signed potential is obtained. Preserve all true cap/source faces, prior identities and fixed-tuple target quantifiers.
 
-Paid interfaces: the actual ordinary receiving trace, its full jump energy, the fixed-law last-source limit, the ordinary copied-prior refit in SAP's reserved source budget, and CBL's canonical-posterior complete BV ledger. CPB supplies absolute classical transport on the same actual law; moving that payment to another receiving or copied prior still requires proof. Power-transform killing and score-propagation defects remain explicit.
+Paid interfaces include ordinary receiving traces, SAP's reserved-source prior alignment, CPB's actual classical transport, EBT's own source trace, RSE's complete scale energy and ASR's all-event native conductance. These do not authorize an off-prior kinetic test or a copied-resolvent commutation. The exact fixed Student collision bound is already paid (FSS); its full mixed transport flux remains.
 
 ## Inherited 9 November reduction (before the new window)
 
