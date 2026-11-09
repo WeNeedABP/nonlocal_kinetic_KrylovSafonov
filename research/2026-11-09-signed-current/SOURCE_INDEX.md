@@ -1,6 +1,6 @@
 # Exact sources and scoped reviews — 9 November 2026
 
-Target remains unresolved. Eighty-four frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
+Target remains unresolved. Ninety-six frozen new source/review pairs below have written scoped reviews. CHECKED describes that review, not formal verification. Read the source and matching audit before reuse. Ongoing drafts are separate.
 ## OPRT
 
 FILE: [notes/ordinary_posterior_cadlag_receiving_trace.md](notes/ordinary_posterior_cadlag_receiving_trace.md)
@@ -1171,7 +1171,182 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: A general binary observation can make the sep
 
 READ_NEXT: Exact displayed identities, hypotheses, limits and scope in the source.
 
+## SIT
+
+FILE: [notes/finite_source_intertwiner_optimal_loss_telescope.md](notes/finite_source_intertwiner_optimal_loss_telescope.md)
+
+SOURCE_HASH: `07e369c6251bac0af082c88f31c6719965daef71`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The exact first-source finite difference, tested with the current later-birth loss, has a negative old-prior refit. Its weighted birth/age telescope is bounded by integrated risk with no copy clock and has an O(D) averaged native fine face.
+
+REVIEW: [audits/receiving_trace_audit_finite_source_optimal_loss_telescope.md](audits/receiving_trace_audit_finite_source_optimal_loss_telescope.md), blob `0e0e08bc196f6e49e7381711afbe43209ffe765c`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This is a source-time direction at fixed terminal time. The exact residual between it and the terminal/copy current remains; no starting derivative or operator exchange is inferred.
+
+READ_NEXT: Exact identities, hypotheses and final scope in the source.
+
+## FBC
+
+FILE: [notes/fresh_product_comparisons_and_exact_terminal_residual.md](notes/fresh_product_comparisons_and_exact_terminal_residual.md)
+
+SOURCE_HASH: `f365163bbcd0e11eee275c8eab692cdbf229a6d2`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A finite forward comparison to the fresh first source has a risk-over-actual-age upper bound and negative fresh-prior square. A product posterior pays a constant-clock component of the terminal current, and same-cohort refresh gives the exact genuine source refit.
+
+REVIEW: [audits/receiving_trace_audit_fresh_product_terminal_residual.md](audits/receiving_trace_audit_fresh_product_terminal_residual.md), blob `5463f2a7c3c95561b15931e37b57b2ffe089a19f`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The old-prior cross term is not a fresh-prior square. The source action already belongs to the full collision and cannot be counted twice; EPR below gives a compatible even reservation. CAM excludes only generic instantaneous absorption without fixed-horizon native premises.
+
+READ_NEXT: Exact identities, hypotheses and final scope in the source.
+
+## EPR
+
+FILE: [notes/even_product_reflected_reservation_and_exact_residual.md](notes/even_product_reflected_reservation_and_exact_residual.md)
+
+SOURCE_HASH: `ac92baa3792b74c72cb6eef8a5e37e0cb50832c6`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. An even product/reflected source pair reserves the genuine product refit while leaving the original copy amplitude and a strictly positive even residual row. The full current is bounded by C risk plus an explicit old-prior residual minus two correctly allocated product losses.
+
+REVIEW: [audits/receiving_trace_audit_even_product_reflected_reservation.md](audits/receiving_trace_audit_even_product_reflected_reservation.md), blob `c47aa9b00b15599568358479227ac3bd53ea5d8b`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The old-prior cross/negative-square combination remains. The fresh receiving refit keeps its own prior; no extra source square or residual symmetry is assumed. The reviewer supplied the reservation construction and reconstructed the accounting.
+
+READ_NEXT: Exact identities, hypotheses and final scope in the source.
+
+## RPT
+
+FILE: [notes/refreshed_product_risk_relative_collision_and_transport_ledger.md](notes/refreshed_product_risk_relative_collision_and_transport_ledger.md)
+
+SOURCE_HASH: `5aacd0b9148bc27869f1a364911f2effb49a4aeb`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A separate refreshed-product risk has its own native fine and positive coarse faces. Natural incoming and receiver tails make every physical collision production and complete reference-copy collision term relatively bounded by that risk. A fast observation Student makes the entire balance legal at all stable orders.
+
+REVIEW: [audits/native_audit_refreshed_product_risk.md](audits/native_audit_refreshed_product_risk.md), blob `3637061424e3d03b9d75c192cb5279fc5689d13f`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The sole remaining term in this ledger is its explicitly combined transport action. It is not a separately integrable natural-receiver velocity flux at low stable order, and its integrable native upper bound remains unproved.
+
+READ_NEXT: Exact identities, hypotheses and final scope in the source.
+
+## NOC
+
+FILE: [notes/native_characteristic_osgood_closing_criterion.md](notes/native_characteristic_osgood_closing_criterion.md)
+
+SOURCE_HASH: `560e5bbde0ca2be5cb3c47d942c5b3647661ec6f`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The native deterministic faces close under a full-current Osgood bound a r plus b r log(8/r), with uniformly integrable clocks and only an age-averaged vanishing positive error. The explicit coarse bound is C times the native fine/error mass to the power exp(-K_b).
+
+REVIEW: [audits/receiving_trace_audit_native_characteristic_osgood.md](audits/receiving_trace_audit_native_characteristic_osgood.md), blob `68477bb9941d2fc124bae3fa228723398602b2e6`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This is conditional: the complete current has not been bounded in this way. It does not transfer one hidden-age JGR component to another prior, and it does not permit the critical inverse-copy-age clock.
+
+READ_NEXT: Exact identities, hypotheses and final scope in the source.
+
+## PFR
+
+FILE: [notes/stable_tail_binary_power_fine_face_rate.md](notes/stable_tail_binary_power_fine_face_rate.md)
+
+SOURCE_HASH: `e1b830e39a36f871cc55e83650017ad382c39231`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A smooth pure-tag genuine kinetic-copy example has Brier risk of order copy age but power entropy of order copy age to p. A product-birth/transported-Student calibration gives a similar p-dependent lower exponent.
+
+REVIEW: [audits/receiving_trace_audit_binary_power_stable_tail_rate.md](audits/receiving_trace_audit_binary_power_stable_tail_rate.md), blob `54e0fa56e87cbebee9bb50420bd71adb872cc589`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A Brier fine rate cannot be inserted unchanged into the power entropy. These are frozen observation tests, not propagated-product or fixed-horizon native counterexamples.
+
+READ_NEXT: Exact identities, hypotheses and final scope in the source.
+
+## LPC
+
+FILE: [notes/sharp_local_power_clock_with_full_negative_collision.md](notes/sharp_local_power_clock_with_full_negative_collision.md)
+
+SOURCE_HASH: `e1532a3a30cdd79af7c3f6ce0c28b0b6e7a379af`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A common smooth full stable row and genuine copy can make both even receivers equal the selected posterior, so the complete local current remains positive of order p. The strict negative physical term is retained.
+
+REVIEW: [audits/native_audit_sharp_local_power_current.md](audits/native_audit_sharp_local_power_current.md), blob `8d79b1d3b7e7610c22a2c7af7f4796aea647a5d2`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The exact Haar calibration has a proved finite Euclidean approximation. No entire-mark or temporal sign is claimed here; CPI below separately addresses the entire frozen current, still outside the native source premises.
+
+READ_NEXT: Exact identities, hypotheses and final scope in the source.
+
+## CPI
+
+FILE: [notes/full_cauchy_copy_power_current_calibration.md](notes/full_cauchy_copy_power_current_calibration.md)
+
+SOURCE_HASH: `e6c6ff03747da78ea26c822797f387b412c0766c`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The entire Cauchy-copy power current, integrated over all marks and outputs, has a positive order-p expansion under one common smooth row. The exact rational integral is pi/2, and one fixed finite Euclidean smooth prior preserves the conclusion for all small p.
+
+REVIEW: [audits/receiving_trace_audit_complete_cauchy_power_current.md](audits/receiving_trace_audit_complete_cauchy_power_current.md), blob `982e243796dc16173579129a8901bba0098a0ed7`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: This is the initial physical face at a fixed positive copy age. It has no first-product-source or vanishing fixed-horizon native realization. It excludes a generic o(p) improvement by whole-current integration alone, not a native signed estimate.
+
+READ_NEXT: Exact identities, hypotheses and final scope in the source.
+
+## LNC
+
+FILE: [notes/local_native_corrections_and_posterior_orthogonality.md](notes/local_native_corrections_and_posterior_orthogonality.md)
+
+SOURCE_HASH: `3b193c7256d7489d7e9aa02458498aaf352bec56`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. Under an explicit binary-universality hypothesis, every local native-small correction splits into an identically zero posterior-orthogonality term and an endpoint-vanishing field term. The affine/quadratic product-rule class is classified exactly.
+
+REVIEW: [audits/root_audit_local_native_correction_classification.md](audits/root_audit_local_native_correction_classification.md), blob `f2937b91e6d5c30ccb7d816ea6b5d7513d649d63`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Risk-sized, history, nonlocal and dynamically restricted potentials are outside this class. The live-field and immutable-bit posteriors are distinguished; the wrong-posterior error has small amplitude but an unpaid derivative.
+
+READ_NEXT: Exact identities, hypotheses and final scope in the source.
+
+## SRK
+
+FILE: [notes/natural_student_reflected_kernel_collision_bound.md](notes/natural_student_reflected_kernel_collision_bound.md)
+
+SOURCE_HASH: `d436e6f147bc89ef977885ed574c64fdc2d9f424`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. A three-factor natural-Student inequality bounds the full physical collision acting before the reflected gain by the product and reflected receiving kernels. The estimate is all-order, full-tail and independent of coefficient regularity or first moments.
+
+REVIEW: [audits/coefficient_audit_natural_reflected_source_kernel.md](audits/coefficient_audit_natural_reflected_source_kernel.md), blob `112600f9e40a5c0632360430c5e28a361697fb75`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The orientation is L_q J only. No J L_q, transport, or automatic absorption follows; its receiving-loss coefficient is retained and is not assumed smaller than the reserved source credit.
+
+READ_NEXT: Exact identities, hypotheses and final scope in the source.
+
+## VPC
+
+FILE: [notes/continuous_label_conditional_variance_power_current.md](notes/continuous_label_conditional_variance_power_current.md)
+
+SOURCE_HASH: `47870297bb9c6b4cdad701c096a51fc21c54a9dc`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The homogeneous power of conditional variance retains a C p current bound for arbitrary bounded continuous frozen labels. Its exact live-label correction keeps the favorable native bracket and both mixed moment commutators.
+
+REVIEW: [audits/root_audit_continuous_label_variance_power.md](audits/root_audit_continuous_label_variance_power.md), blob `48a66fa65e8bb62418e8b689247b7ab2f7275c59`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The identity fine face has no p-independent rate. The complete singularly weighted live correction, true stops/exits and fixed-Student face remain separate obligations; no native upper bound is proved.
+
+READ_NEXT: Exact identities and the remaining signed action in the source.
+
+## ERN
+
+FILE: [notes/even_refreshed_risk_native_faces_and_transport_ledger.md](notes/even_refreshed_risk_native_faces_and_transport_ledger.md)
+
+SOURCE_HASH: `925e0cfa0a573dad110e80a968e440b4c627c9c2`
+
+SUMMARY: CHECKED in the stated auxiliary/conditional/method scope. The even product/reflected refreshed risk has relatively bounded incoming and reference collisions, a complete all-order combined transport ledger, and its own native fine and positive coarse faces. A pointwise comparison of the vertically observed gain to the same actual channel pays the fine face.
+
+REVIEW: [audits/coefficient_audit_even_refreshed_risk_ledger.md](audits/coefficient_audit_even_refreshed_risk_ledger.md), blob `a39b9b806f9d56df3368b8fb95866321768248f6`.
+
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: No two-jump trace is invented. The remaining combined transport term is not signed by mean preservation; at low stable order no absolute first moment is asserted. The fixed-horizon native transport estimate is still open.
+
+READ_NEXT: Exact identities and the remaining signed action in the source.
+
 ## Provenance and supporting review
+
+FILE: [audits/receiving_trace_audit_reflected_student_collision.md](audits/receiving_trace_audit_reflected_student_collision.md)
+
+SOURCE_HASH: `bed45c450a25b362607d8a3a3598273687b7634a`
+
+SUMMARY: Additional independent reconstruction of the full natural-Student reflected-kernel bound, retaining operator orientation and transport scope.
+
 
 FILE: [audits/coefficient_audit_natural_student_deterministic_characteristic.md](audits/coefficient_audit_natural_student_deterministic_characteristic.md)
 
@@ -1303,6 +1478,8 @@ These preserve exact prior bytes; their historical status wording is not a curre
 | [versions/comparable_age_common_row_microencoding_countertest_v1.md](versions/comparable_age_common_row_microencoding_countertest_v1.md) | `8c4d6c2a6fab94d065f53dc9dd89dff9dc6d553e` | Preserved first version; current CAM clarifies shrinking-horizon native scope. |
 | [versions/full_static_carrier_derivative_and_mark_scale_cancellation_v1.md](versions/full_static_carrier_derivative_and_mark_scale_cancellation_v1.md) | `52ba93e625f3094af6af8083de64e197b3be0e73` | Preserved first version; current FCD distinguishes Blackwell equivalence from identical full marked laws. |
 | [versions/student_product_receiver_extension_of_gamma_transport_intermediate.md](versions/student_product_receiver_extension_of_gamma_transport_intermediate.md) | `40d806fe437114bae782818a39972bc1d558825d` | Superseded sigma-greater-than-one intermediate; the all-order FAS result is the active theorem. |
+| [versions/fresh_product_comparisons_and_exact_terminal_residual_v1.md](versions/fresh_product_comparisons_and_exact_terminal_residual_v1.md) | `56cda123f23d0a3f7fb9c0410ca8cf727240e9d3` | Preserved first version; current FBC explicitly reserves the source square before combining decompositions. |
+| [versions/local_native_corrections_and_posterior_orthogonality_v1.md](versions/local_native_corrections_and_posterior_orthogonality_v1.md) | `a739cecb803f722b093d83be36dafa77d91b952a` | Preserved first version; current LNC separates the live-field posterior from the actual immutable-bit posterior. |
 | [inherited/README.md](inherited/README.md) | `6c499b419f2b9f7f629544950948f7afed0e7f5e` | Preserved prior version/navigation |
 | [inherited/SUMMARY.md](inherited/SUMMARY.md) | `59050f7c736c8f982e3a7ae7756a082b857e88ca` | Preserved prior version/navigation |
 | [inherited/checkpoint.md](inherited/checkpoint.md) | `584f887648ac632c95a20806224f85c4b5b7cea8` | Preserved prior version/navigation |
