@@ -773,3 +773,93 @@ The NAE scalar full-flux identity, MC/FMC covariance obstruction and NDF/LTF aut
 - Audit Git blob: `b3b5644b2e1e7ecb2ff68421751397b4e0ecac15`
 - Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
 - Remaining obligation or exclusion: It concerns sign-favorable Gaussian corrections and a relative-score certificate, not an actual current lower bound or all signed cancellations.
+
+## SFT
+
+- Source: [notes/single_source_native_spatial_flight_trace.md](notes/single_source_native_spatial_flight_trace.md)
+- Source Git blob: `f003d1e406821d0db5e12dc01be7893a3994b016`
+- Claim scope: One genuine source and its actual future have a paid spatial decoder. The free flight has common spatial overlap, forcing an order-one signed purely spatial free/actual trace.
+- Audit: [audits/root_audit_single_source_spatial_trace.md](audits/root_audit_single_source_spatial_trace.md)
+- Audit Git blob: `ddf5fdfc26e18e23a928d9c33e02e449865bde0a`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: Its exact outgoing forecast formula still contains oblique differences; the live vertical curvature does not bound them.
+
+## PQM
+
+- Source: [notes/power_forward_quotient_entropy_and_signed_radius_gate.md](notes/power_forward_quotient_entropy_and_signed_radius_gate.md)
+- Source Git blob: `cec8a7d126db01bcb85af06f19a27b3d9ffcb15e`
+- Claim scope: The full-action density-power quotient has an exact convex Hessian and a signed entropy-current inequality. Fixed finite mark weights fail the required critical envelope; variable weights have an exact signed radius bound retaining the nonzero baseline.
+- Audit: [audits/root_audit_power_quotient_entropy_radius.md](audits/root_audit_power_quotient_entropy_radius.md)
+- Audit Git blob: `13046c4ff00b739380e36a6294e3725779b4ea3d`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: The fixed-action radius witness does not settle a changing Gaussian diagonal. Generic full-phase Lebesgue occupation is unavailable by inherited actual-law examples.
+
+## MCG
+
+- Source: [notes/matched_gaussian_copy_constant_core_feasibility_guard.md](notes/matched_gaussian_copy_constant_core_feasibility_guard.md)
+- Source Git blob: `1ff7af8174a4b6f4a0dac77789d7b38c1969324b`
+- Claim scope: A complete periodic stable-action test excludes an exactly phase-constant matched Gaussian core inside the SAME structural row box and forces normalized core coefficient variance.
+- Audit: [audits/root_audit_matched_copy_constant_core_guard.md](audits/root_audit_matched_copy_constant_core_guard.md)
+- Audit Git blob: `4639997a8ffcc8f5aa127c92b9c37d8ee8092e40`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: It does not exclude enlarged receiving boxes, finite-rate nonconstant cores, or signed sources; it is not a native counterexample.
+
+## RLE
+
+- Source: [notes/retrospective_source_overlap_log_efficiency.md](notes/retrospective_source_overlap_log_efficiency.md)
+- Source Git blob: `d865219d53068abac403b414c2510386ef7220f9`
+- Claim scope: Actual two-source records admit a retrospective free-endpoint overlap coupling. Native modulus and raw own-error yield a quantitative logarithmic cost versus displacement requirement.
+- Audit: [audits/paired_trace_audit_retrospective_log_efficiency.md](audits/paired_trace_audit_retrospective_log_efficiency.md)
+- Audit Git blob: `f12eccefba57f9d8415486edfd731ab9e66b84d8`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: The coupling is retrospective, not coadapted. A protocol with sufficiently efficient overlap and actual displacement remains to be constructed.
+
+## FPC
+
+- Source: [notes/favorable_pair_censoring_native_budget.md](notes/favorable_pair_censoring_native_budget.md)
+- Source Git blob: `8dcb6f7d2ef624616b507502bda9ad713c949e3e`
+- Claim scope: Deleting only unfavorable-to-the-supermartingale finite outer pairs retains the genuine common source and uniform native raw, clipped, bracket and POST budgets; the retained outer field-jump variation is small.
+- Audit: [audits/root_audit_favorable_pair_censoring.md](audits/root_audit_favorable_pair_censoring.md)
+- Audit Git blob: `fa4c1a561d3fe925d7b86f7cc5227a660c299f0a`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: The stable outer lower bound is lost. Field variation does not pay velocity displacement or oblique forecasts; a height transform need not be even.
+
+## LAR
+
+- Source: [notes/positive_laplace_angular_receiving_refit.md](notes/positive_laplace_angular_receiving_refit.md)
+- Source Git blob: `172a5475a8568ade81dfd2e820f3d086007c6761`
+- Claim scope: After fixed Student smoothing, an explicit positive angular Laplace construction represents each complete colored collision action by a constant stable core plus a finite-rate nonconstant receiving row in every dimension.
+- Audit: [audits/paired_trace_audit_positive_laplace_angular_refit.md](audits/paired_trace_audit_positive_laplace_angular_refit.md)
+- Audit Git blob: `c398327acd4a89394d99662f4b1936911a34713d`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: This is a receiving action identity, not a replacement physical law. Its transport commutator remains, and the finite-rate current is bounded only by C H^(-sigma) times risk.
+
+## CSP
+
+- Source: [notes/critical_smooth_source_projective_native_law.md](notes/critical_smooth_source_projective_native_law.md)
+- Source Git blob: `b23244dc5c1cf244dd4b8c84efc73e8c115f9217`
+- Claim scope: A critical smooth-source protocol has one actual projective terminal law, a measurable diagonal family, native terminal budgets, finite positive information debit and retained source/refit coercion despite infinite quadratic likelihood cost.
+- Audit: [audits/root_audit_critical_projective_source_law.md](audits/root_audit_critical_projective_source_law.md)
+- Audit Git blob: `f68a23e026478d21f718df4e35a6e561406999a3`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: The terminal marked law has no old-law density. The original current and spatial transport still need an upper bound; no unmarked singularity is asserted.
+
+## SIG
+
+- Source: [notes/student_scale_gap_and_critical_source_absorption.md](notes/student_scale_gap_and_critical_source_absorption.md)
+- Source Git blob: `ce0b988bc4a8610a0a142d56f734527449d4c254`
+- Claim scope: An exact channel derivative bounds changing Student scale by its information gap. A combined two-level entropy uses the critical true source gap to absorb that scale derivative while retaining both refits.
+- Audit: [audits/scalar_audit_student_scale_gap_critical_absorption.md](audits/scalar_audit_student_scale_gap_critical_absorption.md)
+- Audit Git blob: `a936ca036d3a1c2192a35b97052db016cc2384da`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: CSP supplies the separately reviewed terminal-law input. The zeroth original collision current and first spatial commutator remain; the coarse normalized bound uses Delta<=r_*/c as detailed in the audit.
+
+## FCT
+
+- Source: [notes/folded_concave_field_control_and_branch_budget.md](notes/folded_concave_field_control_and_branch_budget.md)
+- Source Git blob: `b3f34dfd7a48b0688607428c506c076c3ae43a50`
+- Claim scope: A current-field correction and two concave limiting supermartingales give an actual law with pathwise raw drift domination, full curvature, both-tag fidelity, full clipped energy, POST budgets and paid buffered branch passages.
+- Audit: [audits/root_audit_folded_common_field_control.md](audits/root_audit_folded_common_field_control.md)
+- Audit Git blob: `9636176e63b4944a274a29f4ca8d4e99eb13dcda`
+- Review status: CHECKED / NO_GAP_FOUND in the stated auxiliary scope; contribution disclosures and limitations remain in the audit.
+- Remaining obligation or exclusion: The underlying relaxed row can still depend on history and the initial tag. Its common-field censor loses the outer lower bound and leaves spatial displacement unpaid.

@@ -6,18 +6,18 @@ The inherited 4 November sources remain at commit `63db8e10ba659bfc621ec38b95b4e
 
 The [exact target](TARGET.md) is unchanged. The [recovered source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) identifies the written proof/audit versions. “Audited” below means the recorded scoped written review; recovery and matching hashes do not formally verify a proof.
 
-## Current continuation: signed spatial pressure and a native two-source trace
+## Current continuation: critical sources, positive receiving action and native spatial trace
 
-The fixed deadline and observed publication state are in [checkpoint](../../checkpoint.md). The [current exact index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) has **76 scoped source/review records**; historical catalogs remain frozen.
+The fixed deadline and observed publication state are in [checkpoint](../../checkpoint.md). The [exact index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) has **85 scoped source/review records**; historical catalogs remain frozen.
 
-- **MAS/SCS/VSC:** actual complete rows and weighted tensors align. The true smooth receiving refit is paid, and one variable protocol has finite quadratic and positive information clocks despite infinite source activity. Its original current and changing observation derivative remain.
-- **STP/BVS/QVE:** all physical/copy faces yield an exact signed reduction to the original spatial current. Conditional Hellinger erasure improves the uniform information error to H^(-sigma), with native eta=alpha^theta for every theta<1/2. This is still a necessary pressure statement, not its upper bound; RTC already had the zero-copy sqrt(alpha) decoder.
-- **TSF:** two true source receptions and the actual temporal increment are paid after age averaging. The free two-mark kernel overlaps. Native failure forces a signed free/actual common-field trace bounded below away from zero; its native upper bound is open.
-- **FQM/FQS:** the full-action quotient has a valid fixed-weight convolution/de Bruijn lemma. Uncolored constraints lose the original colored action, common-row colored constraints can be infeasible, and separate exponent-one minima have an exact positive-copy current obstruction. Density-power potentials remain a distinct test.
-- **AHC/GSC/FQC/SSB/GTO:** absolute derivative clocks, finite-quadratic convolution compensation and specified Gaussian/shear score repairs have precise limitations. These are method guards, not target counterexamples or universal current lower bounds.
-- **Preserved interfaces:** EAS/FAR/AGF scalar births, CAT's all-dimensional tensor/defect, RBP's label source, and CCA/SGC proper-class overlap retain their original scopes. KAO refits the inherited KQH exponential-action method; it does not prove that premise for arbitrary native rows.
+- **CSP/SIG:** one actual critical terminal law and measurable diagonal family retain native budgets despite terminal likelihood non-uniform-integrability. A combined entropy pays the changing Student scale with the true source gap and retains both refits. The original collision current and spatial commutator remain.
+- **LAR:** an explicit positive angular Laplace construction represents each complete smoothed colored collision action by a constant stable core and a finite-rate remainder in every dimension. This is a receiving identity; its transport term remains and its generic current clock is critical.
+- **SFT/TSF/RLE:** genuine source receiving and temporal budgets isolate exact signed free/actual traces. RLE quantifies retrospective overlap efficiency. No coadapted coupling or actual spatial density is inferred.
+- **FPC/FCT:** favorable censoring and common-field concave control retain actual native budgets, full curvature and paid branch changes. Remaining field-preserving jumps can still change spatial motion; censoring loses the outer lower stable bound.
+- **PQM/MCG:** power full-action entropy and radius estimates hold, but fixed finite weights fail the critical envelope and matched same-box constant cores can be infeasible. Generic full-phase Lebesgue occupation is excluded by inherited RLO/KCR examples, without resolving the native problem.
+- **Earlier sources:** STP/BVS/QVE, VSC/FQC/GTO, EAS/FAR/AGF, CAT/RBP and CCA/SGC/KAO keep all original scopes and additional premises.
 
-NEXT: estimate the exact TSF signed trace or pay the density-power potential's changing mark weight, preserving original profiles, full rows, negative squares, and all time/copy faces.
+NEXT: audit the exact positive Bessel/Yukawa source payment of the mixed transport, keeping the remaining critical collision clock and all native physical/copy faces. Continue the same-field spatial trace in parallel.
 
 ## Latest recovered frontier
 

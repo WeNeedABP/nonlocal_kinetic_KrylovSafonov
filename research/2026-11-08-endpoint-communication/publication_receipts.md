@@ -52,3 +52,13 @@ Subsequent receipts will be recorded only after an observed successful ref updat
 - Thirty-two task-owned paths: twelve new main sources and their scoped audits plus current navigation, for 62 indexed records.
 - All 104 materialized original non-navigation files and authoritative target blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50` remained unchanged. The complete inherited tree was retained.
 - The fixed deadline remains **2026-11-09 06:06:28 UTC**. This is a mid-window publication; substantive research continues. This receipt was written after the successful update and is pending the next publication.
+
+## Milestone six — observed publication
+
+- Commit: `5a11fda9f0d7197f3b98deb3ca8455cf4aadfd95`; parent: `ecc198dd9e9e81d9d08346ee52c3d8bd94c8b780`.
+- Full tree: `b7314a25afebfafb35e1cc37d225078b36a8ea47`, exactly matching the complete local sparse-index tree.
+- Expected-head non-force main update succeeded at observed **2026-11-09 04:07:06 UTC**, elapsed **6 hours 0 minutes 38 seconds**.
+- Remote main was reread at the same commit. The exact commit object was reconstructed, hashed and written locally; main and origin/main were reconciled.
+- Thirty-eight task-owned paths include fourteen additional scoped sources and their written audits, one preserved pre-renaming source version, and current navigation. The index now has 76 source/review records.
+- All 104 materialized inherited non-navigation files and the complete authoritative target remained unchanged. The entire inherited tree was retained.
+- Research remains ACTIVE under the fixed **06:06:28 UTC** deadline. This receipt was written after the observed successful update and will be included in the next ordinary publication.

@@ -4,11 +4,11 @@
 
 ## Active 9 November reduction
 
-The [76-source current index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) sharpens two executable obligations. **TSF:** bound its exact signed free/actual two-source common-field trace from above, after the genuine second-POST and actual temporal terms have been paid. Its free phase kernel has overlap, but oblique terminal forecast differences are not controlled merely by live vertical curvature. **STP/BVS/QVE:** bound the same original spatial information current whose normalized logarithmic pressure is now transferred with error O(alpha^(1/2-theta)), any theta<1/2.
+The [85-source current index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) leaves the same core obligation: an upper bound for the signed native spatial communication trace or its equivalent information current. SFT gives a purely spatial one-source trace; TSF supplies the two-source phase trace; RLE states the quantitative overlap/displacement efficiency required. FPC/FCT pay actual field variation and branch changes, not spatial displacement of field-preserving jumps.
 
-The alternative full-action quotient FQM has a valid fixed-weight Gaussian telescope; its uncolored value loses the colored action, and common-row two-color feasibility can fail. FQS excludes separate exponent-one perspectives, leaving density-power occupation potentials with their extra gradient terms and changing mark-weight term as a precise active test. VSC supplies finite positive source clocks but does not remove that selection term or integrate the bare 1/tau bound.
+CSP now supplies the actual critical terminal law, and SIG pays the changing Student scale with its source gap. LAR preserves each full smoothed collision action through a positive finite-rate receiving representation. The next constructive test uses a Bessel/Yukawa source identity to pay the mixed transport; the remaining generic collision clock is still C/tau and must not be integrated as finite.
 
-Retain all original full tails, complete source rows, true POSTfutures, negative squares and physical/copy faces. FQC and GTO exclude only their deterministic convolutional or sign-favorable Gaussian absolute-score routes. CCA/SGC/KAO still require their proper-class reference/covariance/action premises; the unrestricted target has not inherited those premises.
+PQM's changing mark-weight diagonal remains a distinct open route. MCG excludes only an exact constant matched core in the same box. Inherited RLO/KCR examples exclude generic full-phase Lebesgue occupation without native common-field hypotheses. All full tails, true POST futures, complete rows, negative squares and physical/copy faces remain mandatory.
 
 ## OPEN-1 — Native finite-height spatial overlap
 

@@ -22,11 +22,11 @@
 
 ## Active continuation — 8 November 2026
 
-The fixed eight-hour window runs from **2026-11-08 22:06:28 UTC to 2026-11-09 06:06:28 UTC**. [Current overview](research/2026-11-08-endpoint-communication/README.md), [76 exact source/review records](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md), [checkpoint](checkpoint.md), [observed publication receipts](research/2026-11-08-endpoint-communication/publication_receipts.md). Research remains active.
+The fixed eight-hour window runs from **2026-11-08 22:06:28 UTC to 2026-11-09 06:06:28 UTC**. [Current overview](research/2026-11-08-endpoint-communication/README.md), [85 exact source/review records](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md), [checkpoint](checkpoint.md), [publication receipts](research/2026-11-08-endpoint-communication/publication_receipts.md). Research remains active.
 
-**The unrestricted target remains open.** Actual smooth sources now retain finite positive information clocks and their true receiving refits. STP/BVS/QVE reduce the native logarithmic pressure to the original spatial current through an exact signed comparison; the improved error is H^(-sigma) at every positive copy floor. TSF pays two genuine source receptions and the actual temporal increment, leaving a precise signed free-flight trace whose upper bound would give communication.
+**The unrestricted target remains open.** CSP constructs an actual critical source terminal law; SIG pays its changing observation scale with a true source gap. LAR gives an exact positive finite-rate representation of the smoothed complete collision action in every dimension, while retaining the transport commutator. SFT isolates a purely spatial native free/actual trace after one genuine source. FPC/FCT give actual controlled laws with uniform native budgets and paid branch changes, but do not pay spatial displacement.
 
-The full-forward-action convex quotient FQM has a rigorous convolution/de Bruijn lemma, but its uncolored version loses the colored action and the common-row colored repair can be infeasible. FQS excludes the separate exponent-one repair while retaining density-power potentials as an active test. FQC and GTO sharply limit particular absolute-derivative and covariance-sign shortcuts. All are scoped auxiliary results; no complete theorem or target counterexample follows.
+PQM sharpens the full-action potential and its signed radius gate; MCG excludes only a same-box constant-core shortcut. The next test is an exact positive Bessel/Yukawa source identity for the remaining transport and critical collision clock. All results retain scoped audits; none is a complete target proof or counterexample.
 
 ## Latest recovered frontier
 
