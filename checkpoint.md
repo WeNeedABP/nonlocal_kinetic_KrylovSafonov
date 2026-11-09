@@ -43,7 +43,7 @@ The [SOURCE_INDEX](research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) c
 
 ## Workers, exact obligations and continuation
 
-ARTIFACTS_AND_ACTUAL_WORKER_STATE: /root/scalar_endpoint, /root/paired_trace and /root/cohort_decoder have saved their final sources and scoped audits. Substantive work is stopped at the fixed deadline. Root performs final preservation and authorized ordinary non-force publication only. No background work is promised after the response.
+ARTIFACTS_AND_ACTUAL_WORKER_STATE: /root/scalar_endpoint, /root/paired_trace and /root/cohort_decoder have saved their final sources and scoped audits. Substantive work is stopped at the fixed deadline. Root completed the final research snapshot and its authorized ordinary non-force publication; the observed receipt is below. No background work is promised after the response.
 
 NEXT_ACTION: Construct a nonnegative coefficient-risk potential Q with 0<=Q<=C R and prove CRP4 for the signed surviving current on the unchanged common physical law. The actual derivative must retain the receiving refit, the physical mark diagonal, the observation/mark-scale terms and all physical/copy faces. CRP then closes by adding R+Q and applying Gronwall. A bounded potential without that differential estimate is insufficient.
 
@@ -75,7 +75,7 @@ Milestone seven was successfully published as **9b0086c89dc2055ab41c212719bdd4c7
 
 Milestone eight was successfully published as **e6d3b2a0bd64eac507ef26e4858c5b5c32f09fb5**, full tree `563443ce4b69fba363a823a235da22bd9cd6a008`, with the expected-head non-force update observed at **2026-11-09 05:38:58 UTC** (elapsed 7 hours 32 minutes 30 seconds). It adds nine reviewed sources, for 94 indexed records. All 113 materialized inherited non-navigation files and the exact target remained unchanged. Local and remote heads were verified and reconciled. Substantive research remains ACTIVE until the fixed 06:06:28 UTC deadline.
 
-The closing snapshot contains 102 indexed source/review records and the exact boundary above. The eight prior successful milestones are recorded here; the final ordinary publication is being completed against their verified head. Its observed receipt will be appended after that operation.
+Milestone nine — the final research snapshot — was successfully published as **46600a296402411737a952a5e25a2b0fc87541bf**, full tree `c7c747366f0e4618a91c945ebfdf4428e9cb7714`, with the expected-head non-force update observed at **2026-11-09 06:07:17 UTC**. It includes 102 indexed scoped source/review records, the separately marked unreviewed positive-age trace follow-up, and the closed-window checkpoint. All 113 materialized inherited non-navigation files and the exact target were verified unchanged. Local and remote full tree hashes matched before commit creation, and the remote head was reread successfully. The substantive deadline was observed at 06:06:32 UTC (elapsed 8 hours 0 minutes 4 seconds); the later publication was preservation only.
 
 ## Exact target (unchanged)
 
