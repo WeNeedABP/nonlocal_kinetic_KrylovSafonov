@@ -5,14 +5,14 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; active substantive resea
 ## Repository and execution
 
 - Repository: `lukasniebel/nonlocal_kinetic_KrylovSafonov`; local root `/workspace/scratch/f986a9116040/nonlocal_kin_krylov`.
-- Branch and publication base: remote `main` at `96a3a50877ad290a451b76d0527fc021c295b522`, tree `aea2be58246376cec0982352da4c19cff9db3f37`, independently re-read before this snapshot. Re-read upstream before every later mutation.
+- Branch and publication base: remote `main` at `770a5924cb6ef5417649f8cab871521bef6f6517`, tree `19b37100a82bafe434670e5b30da98cc7f02b62d`, independently re-read before this snapshot. Re-read upstream before every later mutation.
 - The inaccessible local main/index remain at `f5a3995bbe5a3e6750c299a062128030ff100023`; they are stale and must not overwrite the newer remote.
 - Original base: `37ab354a2f503457eb4a375cb8c360be4b3418cf`, tree `ceb06fd58cfec770d02cd6f7976833f3bea6a62d`. Exact sparse recovery preserved unmaterialized historical paths and all unrelated blobs/modes. No unrelated work was present at launch.
-- GIT_SYNC: ordinary task-owned commits and non-force pushes are authorized. Six milestones through `96a3a50877ad290a451b76d0527fc021c295b522` were pushed and independently verified. The sixth tree is `aea2be58246376cec0982352da4c19cff9db3f37`, created at 13:08:33 UTC and ref-verified at 13:08:45 UTC, with 17 task paths and all 6,061 other old blobs preserved. This snapshot prepares the seventh milestone from the freshly re-read remote head.
+- GIT_SYNC: ordinary task-owned commits and non-force pushes are authorized. Seven milestones through `770a5924cb6ef5417649f8cab871521bef6f6517` were pushed and independently verified. The seventh tree is `19b37100a82bafe434670e5b30da98cc7f02b62d`, created at 14:10:33 UTC and ref-verified at 14:10:46 UTC, with 35 task paths and all 6,074 other old blobs preserved. This snapshot prepares the eighth milestone from the freshly re-read remote head.
 - NEW authorized PROJECT_WINDOW_BUDGET: **8 hours**, governing the repeated four-hour prose.
 - Observed start: **2026-11-10 06:34:19 UTC**.
 - Fixed deadline: **2026-11-10 14:34:19 UTC**. Preserve it across resumptions.
-- Latest observed clock: **2026-11-10 14:09:13 UTC**; measured elapsed **7h 34m 54s**. Intermediate active snapshot, not an end-of-window claim.
+- Latest observed clock: **2026-11-10 14:22:31 UTC**; measured elapsed **7h 48m 12s**. Intermediate active snapshot, not an end-of-window claim.
 - Actual platform event: the local executor failed around 09:55 UTC and still returned “No usable execution environment is available” at the 14:06:57 UTC retry. GitHub and clock tools remain operational; analytic research and immutable-object publication continue. No local numerical execution or recovered inaccessible bytes are claimed.
 - Execution is interactive with actual parallel workers. No background continuation after a final response is claimed.
 
@@ -32,7 +32,15 @@ For every fixed `(d,s,lambda,Lambda)`, the desired assertion is one positive uni
 
 The earlier CGD/BRCI/BRP/LFC framework remains valid: exact supporting-plane defects, actual live-field cross, true receiving sources and smooth reference terms are separated. HSR/RPM retain their corrected pure-recent endpoint moments and full relative source/age motion. CWF/NCJ/DCF/NCE/NMS, BSC/NAS, BPS/TBC/DOP and other inherited interfaces retain their exact indexed scopes. No frozen or controlled diagnostic is promoted to a target counterexample.
 
-The index contains **75 records, 67 with matching scoped written reviews and eight unaudited**. The unaudited records remain SBB, TCC, BTT, HWC, TBG, BLC v2, RCM and CCS. CHECKED means a written review of the exact cited source in its stated scope; it is not formal verification.
+The index contains **78 records, 70 with matching scoped written reviews and eight unaudited**. The unaudited records remain SBB, TCC, BTT, HWC, TBG, BLC v2, RCM and CCS. CHECKED means a written review of the exact cited source in its stated scope; it is not formal verification.
+
+## Controlled-error allowance and fixed-prior stress tests
+
+**AFT** enlarges the filtered tolerance by an explicit additive amount. Its actual native budget is D=alpha+T epsilon, and its new Brier identity retains the entire filtered homogeneous sender. The filtered live cross is paid directly by the actual optional absolute-jump sum; base errors cost sqrt(D). The fine integral is O(1+D/alpha), because the spatial modulus still has exponent alpha/(1+sigma). Reciprocal-amplification averaging therefore costs (1+D/alpha)/H(Z)+G(Z)sqrt(D), plus the exact weighted extra error. A sufficiently slowly growing additive budget fits this conditional criterion. Accepted source volume improves only where curvature is small relative to the additive tolerance; typical broadness and mixing remain unproved.
+
+**LTD** retains one fixed prior, true tempered copy and linear fidelity, but has a degenerate velocity and fails power concentration. **BSP** removes those two weaknesses: its one fixed spatial density is bounded, its independent Gaussian velocity is positive with all moments, and every normalized phase projection has a uniformly bounded density. A global normalized alpha/2-Hölder decoder has linear fidelity, while the genuine ballistic-copy Brier risk is comparable to log(1/tau)^(-kappa), kappa>1, and has a positive fixed coarse face. It supplies no actual positive-age source/PDE history or current derivative estimate.
+
+The BSP audit makes one failure explicit: the displayed static decoder has infinite total spatial variation at every fixed alpha<=1, hence infinite integrated absolute transport under its Gaussian product prior. Smooth approximations have diverging variation. Literal free flight also loses small spatial bit error at a fixed positive time by the same Gaussian cell-convolution lower bound. These are failures of specified continuations, not a proof that every adaptive extension is impossible.
 
 ## Exact remaining obligations and next executable actions
 
@@ -46,7 +54,7 @@ PARKED WITHOUT A NEW PREMISE: generic finite-refinement current payment; referen
 
 ## Persistence and recovery
 
-This snapshot adds twelve source records with exact matching audits, and preserves seven superseded versions. All source/audit objects were frozen before tree assembly. The seventh successful publication is not asserted before the exact tree, commit parent and final ref are verified. The authoritative target suffix below is copied verbatim from the prior checkpoint.
+This snapshot adds three source records with exact matching audits; the preceding seven newly preserved versions remain intact. All source/audit objects were frozen before tree assembly. The eighth successful publication is not asserted before the exact tree, commit parent and final ref are verified. The authoritative target suffix below is copied verbatim from the prior checkpoint.
 
 Two historical recovery exceptions remain explicit. The original unpublished BLC source `008154d8f716ebb11df9303315b7307e3bb93756` and earlier NLI audit `540c759102bbe703bbde7df1d229982b55d2d32c` could not be recovered byte-for-byte after runtime loss. Explicit BLC v2 `99461adda3fe12ce0f6fa0514a80336f18232ee0` and fresh NLI audit `9f1f3c8ab7eb7a8a3e23a64cea92c0159796497a` are the recorded alternatives. No missing bytes are fabricated.
 

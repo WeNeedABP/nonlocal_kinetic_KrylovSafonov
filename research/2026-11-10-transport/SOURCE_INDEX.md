@@ -2,7 +2,7 @@
 
 Fixed run: **2026-11-10 06:34:19–14:34:19 UTC** (07:34:19–15:34:19 Europe/Zurich). The exact [target](../../docs/research/TARGET.md) remains **UNRESOLVED**. These are auxiliary theorems, conditional interfaces, diagnostics and method obstructions, not a complete proof or disproof.
 
-Snapshot clock: **2026-11-10 14:09:13 UTC**, elapsed **7h 34m 54s**. Six milestones through `96a3a50877ad290a451b76d0527fc021c295b522` were pushed and independently verified. The sixth tree is `aea2be58246376cec0982352da4c19cff9db3f37`, created at 13:08:33 UTC and ref-verified at 13:08:45 UTC, with 17 task paths and all 6,061 other old blobs preserved. This snapshot prepares the seventh milestone from the freshly re-read remote head. The inaccessible local main/index remain at `f5a3995bbe5a3e6750c299a062128030ff100023`; do not overwrite the newer remote. The executor remains unavailable, but GitHub and clock tools work. This index contains **75 current source records: 67 with scoped written reviews and eight unaudited**. No seventh publication is claimed before its verified ref update.
+Snapshot clock: **2026-11-10 14:22:31 UTC**, elapsed **7h 48m 12s**. Seven milestones through `770a5924cb6ef5417649f8cab871521bef6f6517` were pushed and independently verified. The seventh tree is `19b37100a82bafe434670e5b30da98cc7f02b62d`, created at 14:10:33 UTC and ref-verified at 14:10:46 UTC, with 35 task paths and all 6,074 other old blobs preserved. This snapshot prepares the eighth milestone from the freshly re-read remote head. The inaccessible local main/index remain at `f5a3995bbe5a3e6750c299a062128030ff100023`; do not overwrite the newer remote. The executor remains unavailable, but GitHub and clock tools work. This index contains **78 current source records: 70 with scoped written reviews and eight unaudited**. No eighth publication is claimed before its verified ref update.
 
 CHECKED / NO_GAP_FOUND means the linked written review found no gap in its stated scope; it is not formal verification. Exact source/audit hash pairs control review evidence. Frozen source headers requesting an audit are not rewritten when a later audit arrives.
 
@@ -458,6 +458,24 @@ CHECKED / NO_GAP_FOUND means the linked written review found no gap in its state
 - Matching audit: [independent_audit_general_amplification_criterion.md](audits/independent_audit_general_amplification_criterion.md), Git blob `96f095b93b0a178781a83c3fa06d95107c335547`.
 - Scope and remaining obligation: An actual current envelope with amplification G closes conditionally whenever integral dz/G diverges, with a tight remaining horizon clock and the exact amplification-weighted extra error. A deterministic positive floor pays the complete native error. Critical iterated-log clocks are included; a scalar example delimits what the fine budget alone implies.
 
+### LTD — CHECKED scoped auxiliary/interface
+
+- Source: [fixed_logarithmic_tail_prior_and_genuine_tempered_copy.md](notes/fixed_logarithmic_tail_prior_and_genuine_tempered_copy.md), Git blob `27ffe014e354e1a40c5df8150bf05b9be2958754`.
+- Matching audit: [transport_audit_fixed_logarithmic_tail_tempered_copy.md](audits/transport_audit_fixed_logarithmic_tail_tempered_copy.md), Git blob `9605028419d26a0e002b130d3bb40966c8996b0f`.
+- Scope and remaining obligation: One fixed logarithmic-tail prior retains the genuine tempered ballistic copy, normalized spatial modulus and linear fidelity, with integrable logarithmic risk and a positive coarse face. It lacks positive velocity product birth, native power concentration and actual source/PDE evolution; no current derivative is asserted.
+
+### AFT — CHECKED scoped auxiliary/interface
+
+- Source: [additive_filtered_tolerance_and_native_closing_budget.md](notes/additive_filtered_tolerance_and_native_closing_budget.md), Git blob `4ef430bf95004ef500f2e3b4cb7b4a0292e02d12`.
+- Matching audit: [independent_audit_additive_filtered_tolerance_closing_budget.md](audits/independent_audit_additive_filtered_tolerance_closing_budget.md), Git blob `b0af43e47d57fc6f78b053d92c54840260994045`.
+- Scope and remaining obligation: An additive filtered tolerance costs the exact native budget D=alpha+T epsilon. Its source cap and amplitude/rate threshold are explicit. A new Brier ledger retains the entire filtered sender, pays its live cross by actual absolute jumps, and has fine integral O(1+D/alpha). A slowly growing extra budget is compatible with the conditional reciprocal-amplification criterion; mixing and the new current bound remain unproved.
+
+### BSP — CHECKED scoped auxiliary/interface
+
+- Source: [bounded_density_striped_prior_and_genuine_ballistic_copy.md](notes/bounded_density_striped_prior_and_genuine_ballistic_copy.md), Git blob `70667c890670371f7e117884ddaa0136e7e90630`.
+- Matching audit: [independent_audit_bounded_density_striped_copy_prior.md](audits/independent_audit_bounded_density_striped_copy_prior.md), Git blob `da499d186eda8796b3dbc90e7ee6ca7487f9dd22`.
+- Scope and remaining obligation: One fixed uniform spatial prior, independent positive Gaussian velocity and fixed fair stripe bit have every normalized phase projection uniformly bounded in density. A normalized spatial decoder has linear native-scale fidelity, while the genuine ballistic copy has risk comparable to a supercritical logarithmic power and a positive coarse face. Actual positive-age source/PDE history and a signed-current inequality are not constructed.
+
 ## Preserved versions, inherited inputs and provenance
 
 The preceding [9 November source index](../2026-11-09-signed-current/SOURCE_INDEX.md) remains frozen, Git blob `b3cb4e2e7d20971cb5187a852bc8a5867e6491d1`. It contains the exact inherited DCA, CPB, RPT/ERN and NOC interfaces. Each current proof identifies its load-bearing sources and assumptions.
@@ -498,6 +516,9 @@ Original navigation is preserved under [inherited](inherited/). The [exact spars
 The original unpublished BLC note had expected blob `008154d8f716ebb11df9303315b7307e3bb93756`; its exact bytes were inaccessible after runtime loss and were not found remotely during recovery. BLC v2 above is an explicitly new reconstruction, not a byte-identical rescue; no version-1 file is fabricated. The earlier NLI audit had expected blob `540c759102bbe703bbde7df1d229982b55d2d32c`; its bytes were likewise unavailable. The new audit `9f1f3c8ab7eb7a8a3e23a64cea92c0159796497a` freshly reviews the rescued exact NLI source `ab373839124c55a376b0e9a88ee5009fe2c7dba8`. These expected historical identifiers remain recorded without a false persistence claim. All other source/audit objects rescued for the third milestone matched their recorded hashes before publication. The exceptions above remain historical provenance.
 
 ## Live frontier and next tests
+
+AFT now quantifies additive filtered error and rederives the new Brier current with its entire filtered sender retained. Its fine budget remembers D/alpha; slowly growing error allowances can fit GAC conditionally. LTD/BSP show that fixed-prior fine information alone is insufficient. BSP has bounded phase-projection densities and Gaussian product velocity but its static decoder has infinite transport variation, as proved in its audit. Actual chronology and the original PDE remain essential.
+
 
 LFB/GAC now give the strongest conditional current interface: the actual fixed-age fine Brier risk has a bounded logarithmic-scale integral, and reciprocal-amplification averaging permits coefficient-one and finite iterated-critical-log clocks with precise weighted errors. The actual signed-current estimate remains unproved. NPC/FCG/NPE add a uniform-in-finite-rate native package with restored linear spatial fidelity, full adaptive entropy and a state-dependent proposal clock. Their actual filtered sender/source remains explicit. FZL/AFZ and KPG delimit high-rate mixing and exact synchronous-flight shortcuts; all lack the target's two-anchor oscillation.
 

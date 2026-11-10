@@ -1,8 +1,8 @@
 # Research summary — 10 November 2026 continuation
 
-The exact target in [docs/research/TARGET.md](docs/research/TARGET.md) remains **UNRESOLVED**. [checkpoint.md](checkpoint.md) preserves the authoritative block and fixed window **2026-11-10 06:34:19–14:34:19 UTC**. Latest observed clock: **2026-11-10 14:09:13 UTC**, elapsed **7h 34m 54s**. This is an intermediate active snapshot.
+The exact target in [docs/research/TARGET.md](docs/research/TARGET.md) remains **UNRESOLVED**. [checkpoint.md](checkpoint.md) preserves the authoritative block and fixed window **2026-11-10 06:34:19–14:34:19 UTC**. Latest observed clock: **2026-11-10 14:22:31 UTC**, elapsed **7h 48m 12s**. This is an intermediate active snapshot.
 
-Use [README.md](README.md) for the one-page overview and the [current source index](research/2026-11-10-transport/SOURCE_INDEX.md) for all 75 current source records, exact source/audit pairs and preserved versions. The preceding 99-entry [9 November index](research/2026-11-09-signed-current/SOURCE_INDEX.md) and inherited proof bytes remain frozen.
+Use [README.md](README.md) for the one-page overview and the [current source index](research/2026-11-10-transport/SOURCE_INDEX.md) for all 78 current source records, exact source/audit pairs and preserved versions. The preceding 99-entry [9 November index](research/2026-11-09-signed-current/SOURCE_INDEX.md) and inherited proof bytes remain frozen.
 
 ## Current supported additions
 
@@ -81,7 +81,15 @@ This comparison is CONDITIONAL. The actual heterogeneous sender is still unbound
 
 NPC/FCG/NPE strengthen the alternative controlled-law package without an exponential reset-rate likelihood penalty. A flat-core g=1 on the fixed receiver makes Jg nonnegative, so only a lower potential bound is needed for a true conservative path martingale. The endpoint g factor pays moments and restores linear spatial fidelity. Its proposal intensity becomes lambda^g=M Pg/g, so inverse-intensity shots are mandatory. Their exact source is (P^g)^*mu^g, not a product receiver. The sharper NPE entropy bound is proved on that enlarged law itself, with true postproposal values and null events.
 
-The current index contains **75 records, 67 with matching scoped written audits and eight unaudited**. The eight unaudited records listed above are unchanged. Frozen source headers requesting a review are not rewritten when a later matching audit arrives.
+The current index contains **78 records, 70 with matching scoped written audits and eight unaudited**. The eight unaudited records listed above are unchanged. Frozen source headers requesting a review are not rewritten when a later matching audit arrives.
+
+## Controlled-error allowance and fixed-prior stress tests
+
+**AFT** enlarges the filtered tolerance by an explicit additive amount. Its actual native budget is D=alpha+T epsilon, and its new Brier identity retains the entire filtered homogeneous sender. The filtered live cross is paid directly by the actual optional absolute-jump sum; base errors cost sqrt(D). The fine integral is O(1+D/alpha), because the spatial modulus still has exponent alpha/(1+sigma). Reciprocal-amplification averaging therefore costs (1+D/alpha)/H(Z)+G(Z)sqrt(D), plus the exact weighted extra error. A sufficiently slowly growing additive budget fits this conditional criterion. Accepted source volume improves only where curvature is small relative to the additive tolerance; typical broadness and mixing remain unproved.
+
+**LTD** retains one fixed prior, true tempered copy and linear fidelity, but has a degenerate velocity and fails power concentration. **BSP** removes those two weaknesses: its one fixed spatial density is bounded, its independent Gaussian velocity is positive with all moments, and every normalized phase projection has a uniformly bounded density. A global normalized alpha/2-Hölder decoder has linear fidelity, while the genuine ballistic-copy Brier risk is comparable to log(1/tau)^(-kappa), kappa>1, and has a positive fixed coarse face. It supplies no actual positive-age source/PDE history or current derivative estimate.
+
+The BSP audit makes one failure explicit: the displayed static decoder has infinite total spatial variation at every fixed alpha<=1, hence infinite integrated absolute transport under its Gaussian product prior. Smooth approximations have diverging variation. Literal free flight also loses small spatial bit error at a fixed positive time by the same Gaussian cell-convolution lower bound. These are failures of specified continuations, not a proof that every adaptive extension is impossible.
 
 ## Live work and persistence
 
@@ -89,6 +97,6 @@ The next executable mathematical task is to establish the actual residual estima
 
 The spatial-only alternative still requires SCF16. The occupation route still requires actual spatial UI or a paid literal reset-birth normal trace; NMC's stable cusp cost cannot be assigned to the classical field without a new bridge.
 
-Six milestones through `96a3a50877ad290a451b76d0527fc021c295b522` were pushed and independently verified. The sixth tree is `aea2be58246376cec0982352da4c19cff9db3f37`, created at 13:08:33 UTC and ref-verified at 13:08:45 UTC, with 17 task paths and all 6,061 other old blobs preserved. This snapshot prepares the seventh milestone from the freshly re-read remote head. The inaccessible local main/index remain at the second milestone and must not overwrite the remote.
+Seven milestones through `770a5924cb6ef5417649f8cab871521bef6f6517` were pushed and independently verified. The seventh tree is `19b37100a82bafe434670e5b30da98cc7f02b62d`, created at 14:10:33 UTC and ref-verified at 14:10:46 UTC, with 35 task paths and all 6,074 other old blobs preserved. This snapshot prepares the eighth milestone from the freshly re-read remote head. The inaccessible local main/index remain at the second milestone and must not overwrite the remote.
 
 The local executor remains unavailable on the latest retry. GitHub and the observed clock continue to work, so research continues within the fixed deadline. Exact immutable sources and written audits are preserved before publication. The two BLC/NLI historical recovery exceptions remain explicit in the source index; no unavailable bytes are fabricated. No complete solution or final execution boundary is claimed in this intermediate snapshot.
