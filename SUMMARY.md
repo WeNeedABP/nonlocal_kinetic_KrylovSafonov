@@ -1,8 +1,8 @@
 # Research summary — 10 November 2026 continuation
 
-The exact target in [docs/research/TARGET.md](docs/research/TARGET.md) remains **UNRESOLVED**. [checkpoint.md](checkpoint.md) preserves the authoritative block and fixed window **2026-11-10 06:34:19–14:34:19 UTC**. Latest observed clock: **2026-11-10 13:08:07 UTC**, elapsed **6h 33m 48s**. This is an intermediate active snapshot.
+The exact target in [docs/research/TARGET.md](docs/research/TARGET.md) remains **UNRESOLVED**. [checkpoint.md](checkpoint.md) preserves the authoritative block and fixed window **2026-11-10 06:34:19–14:34:19 UTC**. Latest observed clock: **2026-11-10 14:09:13 UTC**, elapsed **7h 34m 54s**. This is an intermediate active snapshot.
 
-Use [README.md](README.md) for the one-page overview and the [current source index](research/2026-11-10-transport/SOURCE_INDEX.md) for all 63 current source records, exact source/audit pairs and preserved versions. The preceding 99-entry [9 November index](research/2026-11-09-signed-current/SOURCE_INDEX.md) and inherited proof bytes remain frozen.
+Use [README.md](README.md) for the one-page overview and the [current source index](research/2026-11-10-transport/SOURCE_INDEX.md) for all 75 current source records, exact source/audit pairs and preserved versions. The preceding 99-entry [9 November index](research/2026-11-09-signed-current/SOURCE_INDEX.md) and inherited proof bytes remain frozen.
 
 ## Current supported additions
 
@@ -42,7 +42,7 @@ These are scoped auxiliary results with matching written reviews, not formal ver
 | DTE, ATB | Native positive-age concentration excludes one block; canonical temporal costs are real, but an adaptive short-time bridge evades their universal extension | Use a fixed structural future and the full original equation comparison |
 | GDC | A common-row fair-bit example has zero Brier current but positive complete geometric-reference density current | Independent density factors require their own native current estimate |
 
-CGD is the strongest current-interface improvement in this snapshot. At one fixed source age and eta=sqrt(alpha), its paid error and fine potential are O(alpha^(p/2)), uniformly down to tau_f=exp(-c/alpha) within CBF's exact range. It retains half of the common defect. This does not overcome a positive inverse-age comparison clock; that amplification would still defeat the fine face.
+CGD supplies the floor-independent live-field reduction used by the later LFB/GAC frontier. At one fixed source age and eta=sqrt(alpha), its paid error and fine potential are O(alpha^(p/2)), uniformly down to tau_f=exp(-c/alpha) within CBF's exact range. It retains half of the common defect. This does not overcome a positive inverse-age comparison clock; that amplification would still defeat the fine face.
 
 RPM corrects the earlier overly cautious pure-recent moment sentence in HSR. The current HSR v3 records that correction; both earlier versions and the original proof audit are preserved. Its full source/age reference clock and the complete BRCI source must be counted exactly once.
 
@@ -57,12 +57,38 @@ RPM corrects the earlier overly cautious pure-recent moment sentence in HSR. The
 
 ANS retains the reference process's own true exit and forcing measure. A pointwise bound by the native curvature does not move that bound to a reference occupation. RRP supplies fresh estimates on its permitted new laws, which is stronger than a likelihood transfer, but does not establish that missing occupation comparison.
 
+## Integrated fine budget, adaptive reset package and new diagnostics
+
+| Results | Established conclusion | Exact unresolved premise |
+|---|---|---|
+| CGO | Matched fine/native error and subcritical logarithmic comparison criterion | Actual heterogeneous-current upper bound |
+| **LFB v2** | On one fixed-age native law, integral_z bar B_F(exp(-z))<=C up to c/alpha; direct Brier defect and O(sqrt(alpha)) native error | Its coefficient-one signed-current inequality LFB22 |
+| **GAC v2** | Reciprocal-amplification averaging closes if integral dz/G diverges; tight horizon clocks and exact weighted extra error; finite iterated critical logarithms included | The actual current envelope GAC8; a scalar sharpness test is not a kinetic realization |
+| PFA v2, CAV v2 | Exact safe-reset fold/absolute-jump identity and adaptive absorption; accepted volume and covariance on good interior senders | Source restrictions, deteriorating rate constants, and source-to-occupation transfer |
+| NPC | Full normalized-count native package and actual descendant shot refit, uniform in finite M,h | Ballistic filtered birth differs from the ordinary law |
+| FCG v2, NPE | Conservative flat-core transform restores linear spatial fidelity, counted endpoint moments, actual bracket and alpha Phi_sigma drift with the full entropy ledger | Fixed receiver radius; the transformed clock and filtered sender/source remain explicit |
+| RPC | Frozen complete signed current remains positive under all small allowed controls | Fixed-horizon native realization |
+| FZL v2, AFZ | Exact one-bit original-PDE filtered laws can freeze spatially on fixed horizons, including broad product starts | Missing two-anchor oscillation; no target counterexample |
+| KPG v2 | Exact fixed-future plane waves leave an infinite small-mark mismatch even for close equal-velocity states | Other couplings and genuine two-anchor communication remain possible |
+
+LFB retains the actual classifier's level-set tail before using layer cake. This is stronger than a separate C/z bound at each scale. The physical mixture age is fixed, so changing the logarithmic copy scale does not silently change the prior. The live-field Brier replacement is paid on the same law.
+
+GAC sets G(z)=exp(int_(exp(-z))^(tau_0) Gamma). Averaging each deterministic-floor comparison against dz/G(z) yields
+coarse risk <= C/[int dz/G]+C G(Z_alpha)sqrt(alpha)+the amplification-weighted extra error.
+A deterministic first-crossing floor can always make the full native amplification vanish while Z_alpha tends to infinity. If the reciprocal integral diverges, the right side tends to zero under the stated current premise. The critical 1/[tau log(1/tau)] clock, and any fixed finite chain of its critical iterated-log corrections, satisfy this condition. A generic positive C/tau clock does not.
+
+This comparison is CONDITIONAL. The actual heterogeneous sender is still unbounded by an admissible clock. The known source, drift and field-jump terms are paid; the main physical coefficient covariance is not.
+
+NPC/FCG/NPE strengthen the alternative controlled-law package without an exponential reset-rate likelihood penalty. A flat-core g=1 on the fixed receiver makes Jg nonnegative, so only a lower potential bound is needed for a true conservative path martingale. The endpoint g factor pays moments and restores linear spatial fidelity. Its proposal intensity becomes lambda^g=M Pg/g, so inverse-intensity shots are mandatory. Their exact source is (P^g)^*mu^g, not a product receiver. The sharper NPE entropy bound is proved on that enlarged law itself, with true postproposal values and null events.
+
+The current index contains **75 records, 67 with matching scoped written audits and eight unaudited**. The eight unaudited records listed above are unchanged. Frozen source headers requesting a review are not rewritten when a later matching audit arrives.
+
 ## Live work and persistence
 
-The next executable mathematical task is to control the exact signed residual in CGD11 for the actual native history, or to prove a same-law two-time receiving/overlap estimate that can pay it. The product source, strict future buffer, original pointwise equation comparison and actual later jumps remain load-bearing. Small-ball concentration alone, an arbitrary frozen prior, canonical field continuations or weak closeness to a reference law do not settle this.
+The next executable mathematical task is to establish the actual residual estimate GAC8 (or LFB22) for the complete Brier current with its retained half defect, or to prove a same-law two-time receiving/overlap theorem that can pay it. The product source, strict future buffer, original pointwise equation comparison and actual later jumps remain load-bearing. Small-ball concentration alone, an arbitrary frozen prior, canonical field continuations or weak closeness to a reference law do not settle this.
 
 The spatial-only alternative still requires SCF16. The occupation route still requires actual spatial UI or a paid literal reset-birth normal trace; NMC's stable cusp cost cannot be assigned to the classical field without a new bridge.
 
-Five milestones through `a8d3a66cfb8cc5b4a456d6fb5f1d5d5b5e30cd6f` were pushed and independently verified. The fifth tree is `18ef4bf856e1c7aac4f12697cfc6749d3dd84bad`, created at 12:25:01 UTC and ref-verified at 12:25:19 UTC, with 40 task paths and all 6,025 other old blobs preserved. This snapshot prepares the sixth milestone from that freshly checked remote head. The inaccessible local main/index remain at the second milestone and must not overwrite the remote.
+Six milestones through `96a3a50877ad290a451b76d0527fc021c295b522` were pushed and independently verified. The sixth tree is `aea2be58246376cec0982352da4c19cff9db3f37`, created at 13:08:33 UTC and ref-verified at 13:08:45 UTC, with 17 task paths and all 6,061 other old blobs preserved. This snapshot prepares the seventh milestone from the freshly re-read remote head. The inaccessible local main/index remain at the second milestone and must not overwrite the remote.
 
 The local executor remains unavailable on the latest retry. GitHub and the observed clock continue to work, so research continues within the fixed deadline. Exact immutable sources and written audits are preserved before publication. The two BLC/NLI historical recovery exceptions remain explicit in the source index; no unavailable bytes are fabricated. No complete solution or final execution boundary is claimed in this intermediate snapshot.

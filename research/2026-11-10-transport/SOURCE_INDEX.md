@@ -2,7 +2,7 @@
 
 Fixed run: **2026-11-10 06:34:19–14:34:19 UTC** (07:34:19–15:34:19 Europe/Zurich). The exact [target](../../docs/research/TARGET.md) remains **UNRESOLVED**. These are auxiliary theorems, conditional interfaces, diagnostics and method obstructions, not a complete proof or disproof.
 
-Snapshot clock: **2026-11-10 13:08:07 UTC**, elapsed **6h 33m 48s**. Five milestones through `a8d3a66cfb8cc5b4a456d6fb5f1d5d5b5e30cd6f` were pushed and independently verified. The fifth tree is `18ef4bf856e1c7aac4f12697cfc6749d3dd84bad`, created at 12:25:01 UTC and ref-verified at 12:25:19 UTC, with 40 task paths and all 6,025 other old blobs preserved. This snapshot prepares the sixth milestone from that freshly checked remote head. The inaccessible local main/index remain at `f5a3995bbe5a3e6750c299a062128030ff100023`; do not overwrite the newer remote. The executor remains unavailable, but GitHub and clock tools work. This index contains **63 current source records: 55 with scoped written reviews and eight unaudited**. No sixth publication is claimed before its verified ref update.
+Snapshot clock: **2026-11-10 14:09:13 UTC**, elapsed **7h 34m 54s**. Six milestones through `96a3a50877ad290a451b76d0527fc021c295b522` were pushed and independently verified. The sixth tree is `aea2be58246376cec0982352da4c19cff9db3f37`, created at 13:08:33 UTC and ref-verified at 13:08:45 UTC, with 17 task paths and all 6,061 other old blobs preserved. This snapshot prepares the seventh milestone from the freshly re-read remote head. The inaccessible local main/index remain at `f5a3995bbe5a3e6750c299a062128030ff100023`; do not overwrite the newer remote. The executor remains unavailable, but GitHub and clock tools work. This index contains **75 current source records: 67 with scoped written reviews and eight unaudited**. No seventh publication is claimed before its verified ref update.
 
 CHECKED / NO_GAP_FOUND means the linked written review found no gap in its stated scope; it is not formal verification. Exact source/audit hash pairs control review evidence. Frozen source headers requesting an audit are not rewritten when a later audit arrives.
 
@@ -386,6 +386,78 @@ CHECKED / NO_GAP_FOUND means the linked written review found no gap in its state
 - Matching audit: [root_audit_arbitrary_source_future_phase_fidelity.md](audits/root_audit_arbitrary_source_future_phase_fidelity.md), Git blob `7e520c5316aa0f522ff539768041b7588b4444a5`.
 - Scope and remaining obligation: Actual source births have O(alpha) phase fidelity at every prescribed available future age, with optional live-field readouts and full future work; the changed drift retains alpha Phi_sigma(alpha). A second spatial receiver, free flight and a different-prior posterior remain outside the conclusion.
 
+### RPC — CHECKED scoped auxiliary/interface
+
+- Source: [small_row_control_and_robust_positive_signed_current.md](notes/small_row_control_and_robust_positive_signed_current.md), Git blob `91664ac9f3a7adc43985cb05432f9bf9b45b36ff`.
+- Matching audit: [root_audit_small_row_control_signed_current.md](audits/root_audit_small_row_control_signed_current.md), Git blob `c867ce152fb40f2be55b9ba84592427ba60876d0`.
+- Scope and remaining obligation: Exact frozen Brier row optimization retains positive complete current under every admissible small even control; a common FPR field calibrates it. This is a frozen one-jet diagnostic, not a fixed-horizon native realization.
+
+### PFA v2 — CHECKED scoped auxiliary/interface
+
+- Source: [pointwise_filtered_reset_acceleration_and_receiver_collapse.md](notes/pointwise_filtered_reset_acceleration_and_receiver_collapse.md), Git blob `36da1038718b26d65ff5dad1977973196bf6fbf5`.
+- Matching audit: [independent_audit_pointwise_filtered_reset_acceleration.md](audits/independent_audit_pointwise_filtered_reset_acceleration.md), Git blob `86d374c3cfbb9d0d9a2f898f46af47c1a2add81b`.
+- Scope and remaining obligation: A same-branch filtered receiver has exact fold-plus-absolute-jump cost at most 2 delta. On an actual finite nonexplosive interlacing this pays full native work uniformly in the reset rate when delta M is paid. Accepted velocity spread can collapse; no mixing theorem follows.
+
+### FZL v2 — CHECKED scoped auxiliary/interface
+
+- Source: [filtered_reset_fixed_horizon_spatial_freezing.md](notes/filtered_reset_fixed_horizon_spatial_freezing.md), Git blob `0ae8e9856ab29e6e8f2c60aa0380b34a9184556e`.
+- Matching audit: [root_audit_filtered_reset_spatial_freezing.md](audits/root_audit_filtered_reset_spatial_freezing.md), Git blob `d371434b8b60bed99551ee62f1be23d36fbe2218`.
+- Scope and remaining obligation: Exact bounded original-PDE one-bit fields with a strict future buffer admit paid filtered resets for which spatial displacement vanishes on a fixed horizon. Both bounded and broad receivers are covered. This does not supply two-anchor oscillation or rule out fine-scale stripe mixing.
+
+### AFZ — CHECKED scoped auxiliary/interface
+
+- Source: [adaptive_curvature_filter_and_broad_product_spatial_freezing.md](notes/adaptive_curvature_filter_and_broad_product_spatial_freezing.md), Git blob `7b7409149777fa906e89c2623d6e64a97a5cd96a`.
+- Matching audit: [root_audit_adaptive_filter_broad_product_freezing.md](audits/root_audit_adaptive_filter_broad_product_freezing.md), Git blob `9c9e60156fdd17c541d05529d38b788debe42eb8`.
+- Scope and remaining obligation: A rational exact Cauchy solution permits the curvature-adapted filter and a genuinely broad product start while the same actual law freezes spatially on a fixed horizon. The full field work is paid; the example is single-bit and is not a target counterexample.
+
+### CAV v2 — CHECKED scoped auxiliary/interface
+
+- Source: [curvature_adapted_safe_resets_and_accepted_velocity_volume.md](notes/curvature_adapted_safe_resets_and_accepted_velocity_volume.md), Git blob `6afb434009ce944069301ece1ae8c2814f8b583d`.
+- Matching audit: [independent_audit_curvature_adapted_safe_receiving_volume.md](audits/independent_audit_curvature_adapted_safe_receiving_volume.md), Git blob `2c674764eddf509df6aa80abc248d6e363274304`.
+- Scope and remaining obligation: Adaptive delta=c A_W/M is absorbed by the native fold. A rearrangement bound gives accepted volume, density and covariance on good interior senders. The covariance is a source property, with branch, curvature and boundary restrictions and constants deteriorating in M; it is not occupation covariance.
+
+### KPG v2 — CHECKED scoped auxiliary/interface
+
+- Source: [kinetic_plane_wave_row_gap_and_synchronous_coupling_obstruction.md](notes/kinetic_plane_wave_row_gap_and_synchronous_coupling_obstruction.md), Git blob `ddf49e612a04347725bb6840f98a1f8d1d51e68b`.
+- Matching audit: [root_audit_kinetic_plane_wave_fixed_future_gap.md](audits/root_audit_kinetic_plane_wave_fixed_future_gap.md), Git blob `f4727dc8d8d8defffbccd1069f789f789875bcf0`.
+- Scope and remaining obligation: An exact kinetic plane-wave diagonal has vanishing native work, fixed positive remaining time and strict future buffer, yet arbitrarily close equal-velocity states have a structural rate mismatch at every small mark. No coadapted constant-difference flight leg exists there. Other couplings and two-anchor native communication remain open.
+
+### CGO — CHECKED scoped auxiliary/interface
+
+- Source: [subcritical_logarithmic_clock_and_optimized_native_floor.md](notes/subcritical_logarithmic_clock_and_optimized_native_floor.md), Git blob `c803b5d3eb2d358bc4b5345ff21143fd3bada4ed`.
+- Matching audit: [root_audit_optimized_logarithmic_current_clock.md](audits/root_audit_optimized_logarithmic_current_clock.md), Git blob `fefa8ea41906104c726a59359e58b8173e6f621b`.
+- Scope and remaining obligation: Optimizing eta and a less fine copy floor matches native and fine errors at alpha^(p/2). A current clock kappa/[tau log(e tau_*/tau)] with kappa<p, a tight remainder clock and the precise weighted extra error would close. This conditional pointwise-fine interface is strengthened by LFB/GAC.
+
+### NPC — CHECKED scoped auxiliary/interface
+
+- Source: [normalized_proposal_count_and_adaptive_reset_mixture_work.md](notes/normalized_proposal_count_and_adaptive_reset_mixture_work.md), Git blob `6f887c1742cb9e966841b643d2a6ce4421b01519`.
+- Matching audit: [independent_audit_normalized_proposal_count_native_mixture.md](audits/independent_audit_normalized_proposal_count_native_mixture.md), Git blob `a5f0d3eb59d4ee9ec4388e8aa4ef32710279e503`.
+- Scope and remaining obligation: The full proposal count normalized by M pays actual raw/clipped work, drift, bracket and mixture phase fidelity uniformly in finite M,h. Null events and true receiving values are retained. Shot refit works after every common observation, whereas source cancellation requires reset-invariant observations. Ballistic filtered birth remains unpaid.
+
+### LFB v2 — CHECKED scoped auxiliary/interface
+
+- Source: [integrated_logarithmic_fine_budget_and_critical_clock.md](notes/integrated_logarithmic_fine_budget_and_critical_clock.md), Git blob `c70dd6a3dca90da8b3718f11048982872a779bbe`.
+- Matching audit: [independent_audit_integrated_log_fine_budget_and_critical_clock.md](audits/independent_audit_integrated_log_fine_budget_and_critical_clock.md), Git blob `b069a51a5a4a321e86142537291e45ab49590912`.
+- Scope and remaining obligation: For the same fixed-age actual law, layer cake gives integral_z bar B_F(exp(-z)) <=C up to c/alpha. The direct unregularized Brier ledger pays native errors by sqrt(alpha) and retains half the common defect. Deterministic-floor averaging reaches the coefficient-one logarithmic clock, conditionally on the still-unproved actual signed-current bound.
+
+### FCG v2 — CHECKED scoped auxiliary/interface
+
+- Source: [flat_core_ground_state_for_adaptive_filtered_resets.md](notes/flat_core_ground_state_for_adaptive_filtered_resets.md), Git blob `c2c49d6b02fec27d1d2b795482503c77d2a5cb29`.
+- Matching audit: [transport_audit_flat_core_filtered_ground_state.md](audits/transport_audit_flat_core_filtered_ground_state.md), Git blob `42bcd3b7c8ab5cf6088a62086e8a65aa8861a358`.
+- Scope and remaining obligation: A natural-tail ground state equal to one on a fixed receiver ball gives a bounded conservative product-start path density independent of finite M. It restores linear spatial fidelity, counted endpoint m moments and full actual bracket. The transformed proposal clock is state dependent; inverse-intensity shots retain the actual filtered source. Constants need not be uniform in receiver radius.
+
+### NPE — CHECKED scoped auxiliary/interface
+
+- Source: [normalized_count_entropy_on_adaptive_reset_law.md](notes/normalized_count_entropy_on_adaptive_reset_law.md), Git blob `abd44ddffd12953e2994b79df4f5e38fb96f9e83`.
+- Matching audit: [root_audit_normalized_count_adaptive_entropy.md](audits/root_audit_normalized_count_adaptive_entropy.md), Git blob `8f1c5026f1cdf1647713f123c93ac8105be40e92`.
+- Scope and remaining obligation: The true postproposal entropy ledger has no M multiplier. It pays full base-plus-filter relative jump energy, and an even-base mark split sharpens FCG's changed-field drift to alpha Phi_sigma(alpha), uniformly in finite M,h at fixed receiver radius. Rough copied coefficient/current multipliers are outside the result.
+
+### GAC v2 — CHECKED scoped auxiliary/interface
+
+- Source: [integrated_fine_budget_and_general_amplification_criterion.md](notes/integrated_fine_budget_and_general_amplification_criterion.md), Git blob `369338011ea2f0a62edd4920776cbb9245f73264`.
+- Matching audit: [independent_audit_general_amplification_criterion.md](audits/independent_audit_general_amplification_criterion.md), Git blob `96f095b93b0a178781a83c3fa06d95107c335547`.
+- Scope and remaining obligation: An actual current envelope with amplification G closes conditionally whenever integral dz/G diverges, with a tight remaining horizon clock and the exact amplification-weighted extra error. A deterministic positive floor pays the complete native error. Critical iterated-log clocks are included; a scalar example delimits what the fine budget alone implies.
+
 ## Preserved versions, inherited inputs and provenance
 
 The preceding [9 November source index](../2026-11-09-signed-current/SOURCE_INDEX.md) remains frozen, Git blob `b3cb4e2e7d20971cb5187a852bc8a5867e6491d1`. It contains the exact inherited DCA, CPB, RPT/ERN and NOC interfaces. Each current proof identifies its load-bearing sources and assumptions.
@@ -411,6 +483,14 @@ The preceding [9 November source index](../2026-11-09-signed-current/SOURCE_INDE
 - [pointwise_folded_comparison_uniform_row_perturbations_v1.md](versions/pointwise_folded_comparison_uniform_row_perturbations_v1.md), Git blob `7978aef8a32b6a7c415db34ab3af4cb37647951b`.
 - [actual_source_births_arbitrary_prescribed_future_phase_fidelity_v1.md](versions/actual_source_births_arbitrary_prescribed_future_phase_fidelity_v1.md), Git blob `0f04dab5c3ee4dbc3c9efcab7b5dcdea196acb22`.
 
+- [pointwise_filtered_reset_acceleration_and_receiver_collapse_v1.md](versions/pointwise_filtered_reset_acceleration_and_receiver_collapse_v1.md), Git blob `e6d2ed1a8291a0a5a17bfdfb7e84ebc80396e726`.
+- [filtered_reset_fixed_horizon_spatial_freezing_v1.md](versions/filtered_reset_fixed_horizon_spatial_freezing_v1.md), Git blob `e45bdac63396ca34489881c8cbd50759f65ee306`.
+- [curvature_adapted_safe_resets_and_accepted_velocity_volume_v1.md](versions/curvature_adapted_safe_resets_and_accepted_velocity_volume_v1.md), Git blob `d8cf3a20fc9aec359b34244e76e67cdf4679f805`.
+- [kinetic_plane_wave_row_gap_and_synchronous_coupling_obstruction_v1.md](versions/kinetic_plane_wave_row_gap_and_synchronous_coupling_obstruction_v1.md), Git blob `5361cb8cb6d42daac61218b2e717b27681f9f5b9`.
+- [integrated_logarithmic_fine_budget_and_critical_clock_v1.md](versions/integrated_logarithmic_fine_budget_and_critical_clock_v1.md), Git blob `b17bf2b3590aa298cf508f18c7fceee4205429d7`.
+- [flat_core_ground_state_for_adaptive_filtered_resets_v1.md](versions/flat_core_ground_state_for_adaptive_filtered_resets_v1.md), Git blob `2c36a31bc3db7ce3f7bbf4bf4fbbd5cec0d9b0a5`.
+- [integrated_fine_budget_and_general_amplification_criterion_v1.md](versions/integrated_fine_budget_and_general_amplification_criterion_v1.md), Git blob `ee6c60eed952103b82c8b2f95310c1688a028459`.
+
 Original navigation is preserved under [inherited](inherited/). The [exact sparse recovery record](provenance/repository_reconstruction.md) records full base-tree and commit preservation. The [materialization helper](provenance/materialize_connector_blob.py) verifies exact fetched bytes and refuses to overwrite edited work.
 
 ## Runtime recovery exceptions
@@ -418,6 +498,11 @@ Original navigation is preserved under [inherited](inherited/). The [exact spars
 The original unpublished BLC note had expected blob `008154d8f716ebb11df9303315b7307e3bb93756`; its exact bytes were inaccessible after runtime loss and were not found remotely during recovery. BLC v2 above is an explicitly new reconstruction, not a byte-identical rescue; no version-1 file is fabricated. The earlier NLI audit had expected blob `540c759102bbe703bbde7df1d229982b55d2d32c`; its bytes were likewise unavailable. The new audit `9f1f3c8ab7eb7a8a3e23a64cea92c0159796497a` freshly reviews the rescued exact NLI source `ab373839124c55a376b0e9a88ee5009fe2c7dba8`. These expected historical identifiers remain recorded without a false persistence claim. All other source/audit objects rescued for the third milestone matched their recorded hashes before publication. The exceptions above remain historical provenance.
 
 ## Live frontier and next tests
+
+LFB/GAC now give the strongest conditional current interface: the actual fixed-age fine Brier risk has a bounded logarithmic-scale integral, and reciprocal-amplification averaging permits coefficient-one and finite iterated-critical-log clocks with precise weighted errors. The actual signed-current estimate remains unproved. NPC/FCG/NPE add a uniform-in-finite-rate native package with restored linear spatial fidelity, full adaptive entropy and a state-dependent proposal clock. Their actual filtered sender/source remains explicit. FZL/AFZ and KPG delimit high-rate mixing and exact synchronous-flight shortcuts; all lack the target's two-anchor oscillation.
+
+The following earlier interface details remain available:
+
 
 The exact native current now has a particularly explicit form in BRCI and CGD. The smooth reference, source, actual field BV and full jump cross are paid. CGD uses the actual common concavity defect to absorb the small-mark cross, pays all large marks, and retains half of that defect. With fixed h_0 and eta=sqrt(alpha), its fine face and native error are O(alpha^(p/2)) at tau_f=exp(-c/alpha). The remaining obligation is the **heterogeneous sender minus the remaining half common defect** on the evolving native law.
 
