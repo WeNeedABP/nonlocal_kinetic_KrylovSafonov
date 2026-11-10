@@ -2,7 +2,7 @@
 
 Fixed run: **2026-11-10 06:34:19–14:34:19 UTC** (07:34:19–15:34:19 Europe/Zurich). The exact [target](../../docs/research/TARGET.md) remains **UNRESOLVED**. These are auxiliary theorems, conditional interfaces, diagnostics and method obstructions, not a complete proof or disproof.
 
-Snapshot clock: **2026-11-10 11:06:38 UTC**, elapsed **4h 32m 19s**. Milestones `53da06854e665ea8ccb0e83342879b0e83ee7503`, `f5a3995bbe5a3e6750c299a062128030ff100023` and `186ea4cec215f680d8ef797785c930de5b770f51` were pushed and independently verified. The third tree is `d8870c4943b77b85b4a4748f8b21fd650c488129`, published at 10:12:55 UTC with 24 task paths and all 5,985 other prior blobs preserved. Remote `main` is at the third milestone; the inaccessible local main/index were last synchronized at the second and must not overwrite the remote. The local executor remains unavailable after the 09:55 UTC check; GitHub and clock tools remain available. This active snapshot contains 42 current source records, including seven unaudited records. New immutable blobs are verified before publication; no fourth publication is claimed here.
+Snapshot clock: **2026-11-10 12:24:13 UTC**, elapsed **5h 49m 54s**. Four milestones through `8d032d3b3e0798e934e2bbbe86371ea3446ddcba` were pushed and independently verified; the fourth tree is `71c286d99259c245e2b729e04980ac258d800357`, published at 11:07:26 UTC and ref-verified at 11:07:37 UTC. It contains 24 task paths with all 6,005 other old blobs preserved. This snapshot prepares the fifth milestone from that remote head. The inaccessible local main/index remain at `f5a3995bbe5a3e6750c299a062128030ff100023`; do not overwrite the newer remote. The executor remains unavailable, but GitHub and clock tools work. This index contains **58 current source records: 50 with scoped written reviews and eight unaudited**. No fifth publication is claimed before its verified ref update.
 
 CHECKED / NO_GAP_FOUND means the linked written review found no gap in its stated scope; it is not formal verification. Exact source/audit hash pairs control review evidence. Frozen source headers requesting an audit are not rewritten when a later audit arrives.
 
@@ -260,6 +260,102 @@ CHECKED / NO_GAP_FOUND means the linked written review found no gap in its state
 - Matching audit: [root_audit_nonuniform_density_signed_refinement.md](audits/root_audit_nonuniform_density_signed_refinement.md), Git blob `516f3ecb324f7a922df3a7bfefbf16b695adf3ef`.
 - Scope and remaining obligation: A nonuniform common density gives a positive COMPLETE natural/TBC frozen signed current of order epsilon while every fixed finite copy-refinement risk drop is O(epsilon^2). V2 realizes this on the real line with one fixed compact spatial prior and all velocity moments. It excludes a generic signed-refinement payment, but constructs neither a positive-age BSC mixture nor a field with the native fixed-horizon work bounds.
 
+### ODP — CHECKED scoped auxiliary/diagnostic
+
+- Source: [one_sided_density_reference_concave_power_potential.md](notes/one_sided_density_reference_concave_power_potential.md), Git blob `2429ceb94d046220dae172e51c0ea92b53479684`.
+- Matching audit: [root_audit_one_sided_concave_density_potential.md](audits/root_audit_one_sided_concave_density_potential.md), Git blob `8ef45f272ba06aab26698ca5903c1c5eb9ee394d`.
+- Scope and remaining obligation: One-sided logarithmic concave density potential and its full heterogeneous sender remainder; unbounded source derivatives remain outside its scope.
+
+### BRP — CHECKED scoped auxiliary/diagnostic
+
+- Source: [bounded_one_sided_reference_power_potential_and_source_payment.md](notes/bounded_one_sided_reference_power_potential_and_source_payment.md), Git blob `eac97c5503aef4ae3a4c8e34e9c179c865c9896e`.
+- Matching audit: [transport_audit_bounded_one_sided_reference_potential.md](audits/transport_audit_bounded_one_sided_reference_potential.md), Git blob `2e53881f19054c0486183929a91fc4583939f371`.
+- Scope and remaining obligation: A bounded one-sided degree-one concave power potential with regularized source/age and field-BV payments. Joint concavity does not make the conditional physical rows common.
+
+### LFC v2 — CHECKED scoped auxiliary/diagnostic
+
+- Source: [own_posterior_live_field_ballistic_current_with_extended_source.md](notes/own_posterior_live_field_ballistic_current_with_extended_source.md), Git blob `df1a5eba2e069c9084e513f7fdac5e80701ea37e`.
+- Matching audit: [independent_audit_own_posterior_live_field_ballistic_current.md](audits/independent_audit_own_posterior_live_field_ballistic_current.md), Git blob `0270b5d8be6a8075dc6d4dfbaed2235b016c2cb0`.
+- Scope and remaining obligation: The exact own stopped-field posterior current, true receiving source, reverse BV sign and live jump cross. A quarter of the original negative square remains after the stated payments; its heterogeneous covariance is open.
+
+### CWL — CHECKED scoped auxiliary/diagnostic
+
+- Source: [count_linear_capped_source_descendant_native_work.md](notes/count_linear_capped_source_descendant_native_work.md), Git blob `5b79ba1d4966e28126ace25668a0059067ff50d9`.
+- Matching audit: [root_audit_count_linear_capped_descendant_work.md](audits/root_audit_count_linear_capped_descendant_work.md), Git blob `3d92f3f52fb273b8dfc6b687249bbf151441f152`.
+- Scope and remaining obligation: Count-linear actual native work under capped high-rate descendants, including the acceleration drift paid by the same selected absolute-jump sum. The full likelihood cost remains; this does not supply spatial UI or a Borel normal trace.
+
+### HSR v3 — CHECKED scoped auxiliary/diagnostic
+
+- Source: [fixed_heavy_student_reference_motion_on_natural_ballistic_mixture.md](notes/fixed_heavy_student_reference_motion_on_natural_ballistic_mixture.md), Git blob `567965fefe21992a33a67d75b224e5c9947b5f0b`.
+- Matching audit: [root_audit_heavy_reference_v3_moment_correction.md](audits/root_audit_heavy_reference_v3_moment_correction.md), Git blob `fdee92c74e2eb1fab7c6cb177fb3013fdb52c4ea`.
+- Scope and remaining obligation: The fixed heavy Student reference has a pointwise constant homogeneous motion clock after one common birth-ball restriction. The v3 correction records RPM's stronger pure-recent moment; the complete v2 proof audit is retained separately.
+- Full earlier theorem audit: [root_audit_fixed_heavy_reference_motion.md](audits/root_audit_fixed_heavy_reference_motion.md), Git blob `0e8c4ff1f62b1d3d01ced4dbc63e29ea9f3fc51e`, against preserved v2; the linked current supplement checks the exact v3 correction.
+
+### BLF — CHECKED scoped auxiliary/diagnostic
+
+- Source: [bounded_reference_live_field_cross_and_source_payment.md](notes/bounded_reference_live_field_cross_and_source_payment.md), Git blob `ac8cd75cd6697e1f0ecc2d3b5ca778bdd5cd1a46`.
+- Matching audit: [independent_audit_bounded_reference_live_field_payment.md](audits/independent_audit_bounded_reference_live_field_payment.md), Git blob `7ff11714161f7e9cd126ee1042daf4ea4cee1c1d`.
+- Scope and remaining obligation: Full live-field completion of BRP with actual cross, BV, literal extended source and L-first fixed-h averaging. Its logarithmic fine-floor cross bound is sharpened by CGD when half of the common defect is spent.
+
+### CCS — Written source/age interface; unaudited
+
+- Source: [concave_cone_source_and_capped_age_payment.md](notes/concave_cone_source_and_capped_age_payment.md), Git blob `19b7c160985259fc32cea8da5ca4c97951d08a92`.
+- Scope and remaining obligation: Written cone source/capped-age upper bounds, with an inverse-age clock; no independent matching audit is recorded. CGD independently proves the fixed-age live source estimate it uses.
+
+### DNC — CHECKED scoped auxiliary/diagnostic
+
+- Source: [diluted_fpr_cauchy_current_with_frozen_native_deficits.md](notes/diluted_fpr_cauchy_current_with_frozen_native_deficits.md), Git blob `33a3ec774873e748fc2344ae209a381696b9b25a`.
+- Matching audit: [root_audit_diluted_fpr_cauchy_frozen_deficits.md](audits/root_audit_diluted_fpr_cauchy_frozen_deficits.md), Git blob `6c580516d2e44fd451fb6016a4112142ca73517a`.
+- Scope and remaining obligation: A full signed Cauchy current with an exact common FPR row, normalized spatial modulus and frozen O(alpha) deficits. It has no positive-age native history or fixed-horizon equation residual.
+
+### CRD — CHECKED scoped auxiliary/diagnostic
+
+- Source: [concentrated_fixed_reference_power_current_diagnostic.md](notes/concentrated_fixed_reference_power_current_diagnostic.md), Git blob `36c0e1aa2777178d787ba37574583f1f8332a8d8`.
+- Matching audit: [independent_audit_concentrated_fixed_reference_power_current.md](audits/independent_audit_concentrated_fixed_reference_power_current.md), Git blob `7c347b92ea58fe498afccdb174c9accefe501430`.
+- Scope and remaining obligation: All-mark signed inverse and complete reference tangent show that concentration preserves a positive BRP current. Its single block violates native PTC positive-age concentration and is not an admissible native counterexample.
+
+### DTE — CHECKED scoped auxiliary/diagnostic
+
+- Source: [positive_age_focal_concentration_and_diluted_block_temporal_obstruction.md](notes/positive_age_focal_concentration_and_diluted_block_temporal_obstruction.md), Git blob `796e3062c681ca3af1b1ebdfe50ec99437fca374`.
+- Matching audit: [transport_audit_diluted_block_temporal_obstruction.md](audits/transport_audit_diluted_block_temporal_obstruction.md), Git blob `e9b297d11e18545a6d49d4cd17b2d93f5894aaaf`.
+- Scope and remaining obligation: PTC transfers to actual natural ordinary/recent focal laws and excludes a single concentrated block; two canonical DNC continuations spend too much work. ATB shows that those short-window costs are not universal over adaptive fields.
+
+### RFA — CHECKED scoped auxiliary/diagnostic
+
+- Source: [replicated_frostman_array_and_full_signed_current.md](notes/replicated_frostman_array_and_full_signed_current.md), Git blob `3da73618f27b9ac7c6d38ca000e4152c2ed4ce65`.
+- Matching audit: [root_audit_replicated_frostman_signed_current.md](audits/root_audit_replicated_frostman_signed_current.md), Git blob `30cadd9543b9e09b9a4bb8c340e0f6a0e811bf28`.
+- Scope and remaining obligation: Replicated blocks satisfy every fixed sublinear linear-projection concentration bound while their full signed currents add. The literal FPR/own-field realization has frozen native deficits; no actual fixed-horizon product-started history is supplied.
+
+### BRCI — CHECKED scoped auxiliary/diagnostic
+
+- Source: [bounded_reference_exact_current_and_native_closing_interface.md](notes/bounded_reference_exact_current_and_native_closing_interface.md), Git blob `f2cdcb0798bb547a06b8761f67ddaaaa61b6386a`.
+- Matching audit: [independent_audit_bounded_reference_exact_native_current.md](audits/independent_audit_bounded_reference_exact_native_current.md), Git blob `55493b9f4c43dde9735a3b2ef4f8070ebe8767f8`.
+- Scope and remaining obligation: An exact artificial-reference-flow decomposition leaves a nonnegative common defect and one explicit heterogeneous sender. Reference motion and other native terms are paid; BRCI19 is an unresolved sufficient estimate, not a theorem.
+
+### RPM — CHECKED scoped auxiliary/diagnostic
+
+- Source: [exact_reset_renewal_endpoint_moments_and_full_relative_reference_clock.md](notes/exact_reset_renewal_endpoint_moments_and_full_relative_reference_clock.md), Git blob `b4ec2916f74605a35d41ff1d3cc23f49b0e21719`.
+- Matching audit: [transport_audit_reset_endpoint_moments_and_full_reference_clock.md](audits/transport_audit_reset_endpoint_moments_and_full_reference_clock.md), Git blob `1c29d000b7dab8b47cc93179ed5bb3ae35f5542b`.
+- Scope and remaining obligation: Exact true-reset renewal proves h-uniform pure-recent endpoint m moments and all fixed count-power endpoint moments. It also pays the FULL relative reference derivative, including literal source and varying age, with an integrable clock.
+
+### ATB — CHECKED scoped auxiliary/diagnostic
+
+- Source: [adaptive_temporal_bridge_and_paid_large_velocity_transport.md](notes/adaptive_temporal_bridge_and_paid_large_velocity_transport.md), Git blob `623312c6bb0bf48c287845dcfa4021af76c008e1`.
+- Matching audit: [root_audit_adaptive_temporal_bridge.md](audits/root_audit_adaptive_temporal_bridge.md), Git blob `56b85f1e280d8fb689c63ed99c8d842b51709188`.
+- Scope and remaining obligation: An actual adaptive short-horizon continuation of DNC has small work, including a bounded-adjoint payment for large velocities. It defeats a universal extension of the two canonical short-time costs, but supplies no fixed future, small PDE residual or product birth.
+
+### GDC — CHECKED scoped auxiliary/diagnostic
+
+- Source: [common_uncolored_row_positive_geometric_reference_current.md](notes/common_uncolored_row_positive_geometric_reference_current.md), Git blob `256ead091ce25be4f69f86b9d0e1e17c78901ae8`.
+- Matching audit: [root_audit_common_uncolored_geometric_current.md](audits/root_audit_common_uncolored_geometric_current.md), Git blob `8ccf8a01a4f75d8f9cac6e65daa72ea9cc16dcdd`.
+- Scope and remaining obligation: A common-row fair-bit circle example has zero Brier current but positive complete geometric-reference density current. It has no native fine purity; it warns against discarding an uncolored density term.
+
+### CGD — CHECKED scoped auxiliary/diagnostic
+
+- Source: [regularized_color_gradient_defect_and_floor_independent_live_payment.md](notes/regularized_color_gradient_defect_and_floor_independent_live_payment.md), Git blob `339b9379c796492031a1436546be9062e866fc4d`.
+- Matching audit: [independent_audit_color_gradient_defect_and_floor_independent_payment.md](audits/independent_audit_color_gradient_defect_and_floor_independent_payment.md), Git blob `185752ba1ffbb634798906207515c049f4d294a7`.
+- Scope and remaining obligation: Expanded-color-cone coercivity absorbs the small-mark live cross into half the common defect; complete large marks and fixed-age source are paid without a fine-floor logarithm. Eta=sqrt(alpha) gives O(alpha^(p/2)) errors and permits tau_f=exp(-c/alpha). The heterogeneous sender minus the remaining half defect is still open.
+
 ## Preserved versions, inherited inputs and provenance
 
 The preceding [9 November source index](../2026-11-09-signed-current/SOURCE_INDEX.md) remains frozen, Git blob `b3cb4e2e7d20971cb5187a852bc8a5867e6491d1`. It contains the exact inherited DCA, CPB, RPT/ERN and NOC interfaces. Each current proof identifies its load-bearing sources and assumptions.
@@ -276,6 +372,11 @@ The preceding [9 November source index](../2026-11-09-signed-current/SOURCE_INDE
 
 - [nonuniform_density_signed_current_refinement_obstruction_v1.md](versions/nonuniform_density_signed_current_refinement_obstruction_v1.md), Git blob `dde1a17c0fbe7fcbe4cc45c12f6ccfe4045837e1`.
 
+- [one_sided_density_reference_concave_power_potential_v1.md](versions/one_sided_density_reference_concave_power_potential_v1.md), Git blob `afcb1351f059787327c68e6f149c4e741099707b`.
+- [own_posterior_live_field_ballistic_current_with_extended_source_v1.md](versions/own_posterior_live_field_ballistic_current_with_extended_source_v1.md), Git blob `a09106895a3872e344cc863bb30d827ec45a8009`.
+- [fixed_heavy_student_reference_motion_on_natural_ballistic_mixture_v1.md](versions/fixed_heavy_student_reference_motion_on_natural_ballistic_mixture_v1.md), Git blob `06157729cb4c5b732b255386b400ba621c120b36`.
+- [fixed_heavy_student_reference_motion_on_natural_ballistic_mixture_v2.md](versions/fixed_heavy_student_reference_motion_on_natural_ballistic_mixture_v2.md), Git blob `ac8b718cba3b10c30a065b11cb26356039796d72`.
+
 Original navigation is preserved under [inherited](inherited/). The [exact sparse recovery record](provenance/repository_reconstruction.md) records full base-tree and commit preservation. The [materialization helper](provenance/materialize_connector_blob.py) verifies exact fetched bytes and refuses to overwrite edited work.
 
 ## Runtime recovery exceptions
@@ -284,8 +385,12 @@ The original unpublished BLC note had expected blob `008154d8f716ebb11df9303315b
 
 ## Live frontier and next tests
 
-BSC now pays the complete BALLISTIC mixture source and varying-age term by C epsilon, uniformly down to a positive fine floor, using the literal product birth and all actual later jumps. NAS supplies a different same-law annular source with its own paid copied equation; its near-identity receiver must not replace the broad product source. NCE/NMS sharpen actual native-field work. None estimates the **original even-row coefficient covariance together with its negative square** on the evolving native ballistic prior.
+The exact native current now has a particularly explicit form in BRCI and CGD. The smooth reference, source, actual field BV and full jump cross are paid. CGD uses the actual common concavity defect to absorb the small-mark cross, pays all large marks, and retains half of that defect. With fixed h_0 and eta=sqrt(alpha), its fine face and native error are O(alpha^(p/2)) at tau_f=exp(-c/alpha). The remaining obligation is the **heterogeneous sender minus the remaining half common defect** on the evolving native law.
 
-FPI controls an initial positive current through a frozen synthetic learning experiment. PFR excludes a generic positive-part linear payment by any fixed finite refinement of the original copy. SFR extends this obstruction to the complete signed current with a nonuniform density, including one fixed compact real-line prior. A successful current estimate must retain native physical compatibility, the complete signed cancellation and its actual changing prior. The spatial-only route still retains **SCF16**, the copied posterior error correlated with actual conditional mean velocity.
+RPM's literal reset renewal gives uniform pure-recent endpoint m moments and the full relative reference clock, including source and varying age. HSR v3 corrects its earlier caution explicitly. Neither result controls the actual density ratio or the heterogeneous sender.
 
-The occupation route still needs **actual spatial occupation UI** for FCD's fixed decoder or a paid **literal source-to-normal-field Borel trace**. NMC shows precisely that normal-cusp approximation is expensive under the full stable row and retains the literal source cost. The next trace action is a native construction or estimate that can pay this cost using the classical field; WJD/NMS bounds do not apply automatically to an unrelated Borel normal. Weak local equilibrium, path closeness and positive-age count-weight domination do not provide that bridge. The exact target remains unresolved.
+The obstruction tests now distinguish several false shortcuts. PFR/SFR exclude finite-refinement payment. CRD's single concentration is excluded by actual PTC; RFA distributes it over many blocks and satisfies every sublinear projection concentration bound while retaining the positive full current. DTE's canonical time evolutions fail, but ATB supplies a cheap adaptive continuation on a vanishing interval. GDC exhibits an additional uncolored current in a geometric reference even with equal color rows. None is a target counterexample. A closing argument must use genuine chronological compatibility, the fixed future and the original equation comparison.
+
+The spatial-only route still needs **SCF16**. The occupation route still needs **actual spatial UI** or a paid **literal source-normal Borel trace**. NMC's cusp cost remains; native field estimates, weak diffusion limits and close paths do not supply that missing trace.
+
+Current parallel tests address exact exponential count-weight dependence in the capped law and a same-law two-time receiving comparison for reset descendants. Their sources must be frozen and independently reviewed before stronger claims enter this index. The fixed deadline is unchanged and the target remains unresolved.
