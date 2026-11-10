@@ -1,8 +1,8 @@
 # Research summary — 10 November 2026 continuation
 
-The exact target in [docs/research/TARGET.md](docs/research/TARGET.md) remains **UNRESOLVED**. [checkpoint.md](checkpoint.md) preserves the authoritative block and fixed window **2026-11-10 06:34:19–14:34:19 UTC**. Latest observed clock: **11:06:38 UTC**, elapsed **4h 32m 19s**. This is an intermediate active snapshot.
+The exact target in [docs/research/TARGET.md](docs/research/TARGET.md) remains **UNRESOLVED**. [checkpoint.md](checkpoint.md) preserves the authoritative block and fixed window **2026-11-10 06:34:19–14:34:19 UTC**. Latest observed clock: **2026-11-10 13:08:07 UTC**, elapsed **6h 33m 48s**. This is an intermediate active snapshot.
 
-Use [README.md](README.md) for the one-page overview and the [current source index](research/2026-11-10-transport/SOURCE_INDEX.md) for all 42 current source records, exact source/audit pairs and preserved versions. The preceding 99-entry [9 November index](research/2026-11-09-signed-current/SOURCE_INDEX.md) and inherited proof bytes remain frozen.
+Use [README.md](README.md) for the one-page overview and the [current source index](research/2026-11-10-transport/SOURCE_INDEX.md) for all 63 current source records, exact source/audit pairs and preserved versions. The preceding 99-entry [9 November index](research/2026-11-09-signed-current/SOURCE_INDEX.md) and inherited proof bytes remain frozen.
 
 ## Current supported additions
 
@@ -46,12 +46,23 @@ CGD is the strongest current-interface improvement in this snapshot. At one fixe
 
 RPM corrects the earlier overly cautious pure-recent moment sentence in HSR. The current HSR v3 records that correction; both earlier versions and the original proof audit are preserved. Its full source/age reference clock and the complete BRCI source must be counted exactly once.
 
+## New chronological and controlled-law interfaces
+
+| Result | Supported conclusion | Remaining obligation |
+|---|---|---|
+| ECW | A fixed exponential count tilt pays full native work and improves the capped transfer by exp(-c R^2) | The leading exp(Theta(R^2 log R)) likelihood cost remains |
+| DAF v2 | Actual reset descendants retain phase fidelity at arbitrary prescribed available ages, with optional live-field readouts and full future work | A second spatial receiving velocity is not supplied |
+| RRP v2 | The pointwise fold remains coercive on each actual law in a structural even perturbation ball | Repeated small changes cannot reset the cumulative margin or reach an arbitrary reference row |
+| SOT, ANS v2 | Complete reference overlap is positive; the native-field adjoint component is paid and the remaining signed reference-error contribution is explicit | Actual two-time overlap or sufficient reference-error/occupation control |
+
+ANS retains the reference process's own true exit and forcing measure. A pointwise bound by the native curvature does not move that bound to a reference occupation. RRP supplies fresh estimates on its permitted new laws, which is stronger than a likelihood transfer, but does not establish that missing occupation comparison.
+
 ## Live work and persistence
 
 The next executable mathematical task is to control the exact signed residual in CGD11 for the actual native history, or to prove a same-law two-time receiving/overlap estimate that can pay it. The product source, strict future buffer, original pointwise equation comparison and actual later jumps remain load-bearing. Small-ball concentration alone, an arbitrary frozen prior, canonical field continuations or weak closeness to a reference law do not settle this.
 
 The spatial-only alternative still requires SCF16. The occupation route still requires actual spatial UI or a paid literal reset-birth normal trace; NMC's stable cusp cost cannot be assigned to the classical field without a new bridge.
 
-Four milestones through `8d032d3b3e0798e934e2bbbe86371ea3446ddcba` were pushed and independently verified. Its tree is `71c286d99259c245e2b729e04980ac258d800357`; it was published at 11:07:26 UTC and its ref verified at 11:07:37 UTC, with 24 task paths and all 6,005 other old blobs preserved. The next milestone is prepared from that verified remote head. The inaccessible local main/index remain at the second milestone and must not overwrite the remote.
+Five milestones through `a8d3a66cfb8cc5b4a456d6fb5f1d5d5b5e30cd6f` were pushed and independently verified. The fifth tree is `18ef4bf856e1c7aac4f12697cfc6749d3dd84bad`, created at 12:25:01 UTC and ref-verified at 12:25:19 UTC, with 40 task paths and all 6,025 other old blobs preserved. This snapshot prepares the sixth milestone from that freshly checked remote head. The inaccessible local main/index remain at the second milestone and must not overwrite the remote.
 
 The local executor remains unavailable on the latest retry. GitHub and the observed clock continue to work, so research continues within the fixed deadline. Exact immutable sources and written audits are preserved before publication. The two BLC/NLI historical recovery exceptions remain explicit in the source index; no unavailable bytes are fabricated. No complete solution or final execution boundary is claimed in this intermediate snapshot.

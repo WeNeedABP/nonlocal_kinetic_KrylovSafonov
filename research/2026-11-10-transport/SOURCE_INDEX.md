@@ -2,7 +2,7 @@
 
 Fixed run: **2026-11-10 06:34:19–14:34:19 UTC** (07:34:19–15:34:19 Europe/Zurich). The exact [target](../../docs/research/TARGET.md) remains **UNRESOLVED**. These are auxiliary theorems, conditional interfaces, diagnostics and method obstructions, not a complete proof or disproof.
 
-Snapshot clock: **2026-11-10 12:24:13 UTC**, elapsed **5h 49m 54s**. Four milestones through `8d032d3b3e0798e934e2bbbe86371ea3446ddcba` were pushed and independently verified; the fourth tree is `71c286d99259c245e2b729e04980ac258d800357`, published at 11:07:26 UTC and ref-verified at 11:07:37 UTC. It contains 24 task paths with all 6,005 other old blobs preserved. This snapshot prepares the fifth milestone from that remote head. The inaccessible local main/index remain at `f5a3995bbe5a3e6750c299a062128030ff100023`; do not overwrite the newer remote. The executor remains unavailable, but GitHub and clock tools work. This index contains **58 current source records: 50 with scoped written reviews and eight unaudited**. No fifth publication is claimed before its verified ref update.
+Snapshot clock: **2026-11-10 13:08:07 UTC**, elapsed **6h 33m 48s**. Five milestones through `a8d3a66cfb8cc5b4a456d6fb5f1d5d5b5e30cd6f` were pushed and independently verified. The fifth tree is `18ef4bf856e1c7aac4f12697cfc6749d3dd84bad`, created at 12:25:01 UTC and ref-verified at 12:25:19 UTC, with 40 task paths and all 6,025 other old blobs preserved. This snapshot prepares the sixth milestone from that freshly checked remote head. The inaccessible local main/index remain at `f5a3995bbe5a3e6750c299a062128030ff100023`; do not overwrite the newer remote. The executor remains unavailable, but GitHub and clock tools work. This index contains **63 current source records: 55 with scoped written reviews and eight unaudited**. No sixth publication is claimed before its verified ref update.
 
 CHECKED / NO_GAP_FOUND means the linked written review found no gap in its stated scope; it is not formal verification. Exact source/audit hash pairs control review evidence. Frozen source headers requesting an audit are not rewritten when a later audit arrives.
 
@@ -356,6 +356,36 @@ CHECKED / NO_GAP_FOUND means the linked written review found no gap in its state
 - Matching audit: [independent_audit_color_gradient_defect_and_floor_independent_payment.md](audits/independent_audit_color_gradient_defect_and_floor_independent_payment.md), Git blob `185752ba1ffbb634798906207515c049f4d294a7`.
 - Scope and remaining obligation: Expanded-color-cone coercivity absorbs the small-mark live cross into half the common defect; complete large marks and fixed-age source are paid without a fine-floor logarithm. Eta=sqrt(alpha) gives O(alpha^(p/2)) errors and permits tau_f=exp(-c/alpha). The heterogeneous sender minus the remaining half defect is still open.
 
+### ECW — CHECKED scoped auxiliary/interface
+
+- Source: [exponential_native_count_weights_and_dilated_channel_radius.md](notes/exponential_native_count_weights_and_dilated_channel_radius.md), Git blob `b900943077ffbdf3dfae6c94c3ec95bddbd760a2`.
+- Matching audit: [independent_audit_exponential_native_count_weights.md](audits/independent_audit_exponential_native_count_weights.md), Git blob `f26eeda894e92566ae21dafa66ee3a67ea8fe836`.
+- Scope and remaining obligation: A fixed admissible exponential count tilt pays all native work, factorial/count-power moments and the actual optional jump sums. It lowers the capped clock likelihood by exp(-c R^2), but its leading exp(Theta(R^2 log R)) cost remains; a radius-dependent tilt is not proved.
+
+### SOT — CHECKED scoped auxiliary/interface
+
+- Source: [striped_source_two_time_overlap_and_actual_adjoint_gate.md](notes/striped_source_two_time_overlap_and_actual_adjoint_gate.md), Git blob `4233cfef2560b0f52c927dea7247ef1f55dede41`.
+- Matching audit: [transport_audit_striped_source_overlap_and_actual_adjoint_gate.md](audits/transport_audit_striped_source_overlap_and_actual_adjoint_gate.md), Git blob `256a89b530804e9d48959ec4e0084e61dcb622b3`.
+- Scope and remaining obligation: The replicated striped source has positive overlap under the complete additive reference process. Actual Campbell/count identities identify a sufficient two-time overlap gate. No actual/reference occupation domination or varying-decoder transfer is proved.
+
+### ANS v2 — CHECKED scoped auxiliary/interface
+
+- Source: [native_adjoint_commutator_split_and_reference_error.md](notes/native_adjoint_commutator_split_and_reference_error.md), Git blob `336f1067855d825b41fab7a7dab3a2e1499d31cd`.
+- Matching audit: [independent_audit_native_adjoint_commutator_split.md](audits/independent_audit_native_adjoint_commutator_split.md), Git blob `f16866818bcabeee801f8f83c230aabf8766cbcc`.
+- Scope and remaining obligation: The native-field part of the source adjoint difference is O(alpha Phi_sigma(alpha)). A hypothetical native striped extension must retain a negative reference-error commutator of order omega. The pointwise equation pays its reference forcing only on a different, unbounded occupation; that comparison remains open.
+
+### RRP v2 — CHECKED scoped auxiliary/interface
+
+- Source: [pointwise_folded_comparison_uniform_row_perturbations.md](notes/pointwise_folded_comparison_uniform_row_perturbations.md), Git blob `af4902ae2fb3a7182a5275638cf8fa503bb8298c`.
+- Matching audit: [independent_audit_pointwise_folded_row_perturbation_family.md](audits/independent_audit_pointwise_folded_row_perturbation_family.md), Git blob `2bc2ff726f8528f99720c5a74737627548100c76`.
+- Scope and remaining obligation: CPB's pointwise folded coercivity and complete native estimates hold on each actually realized common law with an even row perturbation bounded by lambda/4. The cumulative margin cannot be reset by iteration; no arbitrary reference law or accelerated product clock is reached.
+
+### DAF v2 — CHECKED scoped auxiliary/interface
+
+- Source: [actual_source_births_arbitrary_prescribed_future_phase_fidelity.md](notes/actual_source_births_arbitrary_prescribed_future_phase_fidelity.md), Git blob `c0c8cf744fad95ae6c8f85e2670bf3afeec41f0c`.
+- Matching audit: [root_audit_arbitrary_source_future_phase_fidelity.md](audits/root_audit_arbitrary_source_future_phase_fidelity.md), Git blob `7e520c5316aa0f522ff539768041b7588b4444a5`.
+- Scope and remaining obligation: Actual source births have O(alpha) phase fidelity at every prescribed available future age, with optional live-field readouts and full future work; the changed drift retains alpha Phi_sigma(alpha). A second spatial receiver, free flight and a different-prior posterior remain outside the conclusion.
+
 ## Preserved versions, inherited inputs and provenance
 
 The preceding [9 November source index](../2026-11-09-signed-current/SOURCE_INDEX.md) remains frozen, Git blob `b3cb4e2e7d20971cb5187a852bc8a5867e6491d1`. It contains the exact inherited DCA, CPB, RPT/ERN and NOC interfaces. Each current proof identifies its load-bearing sources and assumptions.
@@ -377,6 +407,10 @@ The preceding [9 November source index](../2026-11-09-signed-current/SOURCE_INDE
 - [fixed_heavy_student_reference_motion_on_natural_ballistic_mixture_v1.md](versions/fixed_heavy_student_reference_motion_on_natural_ballistic_mixture_v1.md), Git blob `06157729cb4c5b732b255386b400ba621c120b36`.
 - [fixed_heavy_student_reference_motion_on_natural_ballistic_mixture_v2.md](versions/fixed_heavy_student_reference_motion_on_natural_ballistic_mixture_v2.md), Git blob `ac8b718cba3b10c30a065b11cb26356039796d72`.
 
+- [native_adjoint_commutator_split_and_reference_error_v1.md](versions/native_adjoint_commutator_split_and_reference_error_v1.md), Git blob `fde67f44f9eb436afd72ddd3a5098f9193614755`.
+- [pointwise_folded_comparison_uniform_row_perturbations_v1.md](versions/pointwise_folded_comparison_uniform_row_perturbations_v1.md), Git blob `7978aef8a32b6a7c415db34ab3af4cb37647951b`.
+- [actual_source_births_arbitrary_prescribed_future_phase_fidelity_v1.md](versions/actual_source_births_arbitrary_prescribed_future_phase_fidelity_v1.md), Git blob `0f04dab5c3ee4dbc3c9efcab7b5dcdea196acb22`.
+
 Original navigation is preserved under [inherited](inherited/). The [exact sparse recovery record](provenance/repository_reconstruction.md) records full base-tree and commit preservation. The [materialization helper](provenance/materialize_connector_blob.py) verifies exact fetched bytes and refuses to overwrite edited work.
 
 ## Runtime recovery exceptions
@@ -393,4 +427,6 @@ The obstruction tests now distinguish several false shortcuts. PFR/SFR exclude f
 
 The spatial-only route still needs **SCF16**. The occupation route still needs **actual spatial UI** or a paid **literal source-normal Borel trace**. NMC's cusp cost remains; native field estimates, weak diffusion limits and close paths do not supply that missing trace.
 
-Current parallel tests address exact exponential count-weight dependence in the capped law and a same-law two-time receiving comparison for reset descendants. Their sources must be frozen and independently reviewed before stronger claims enter this index. The fixed deadline is unchanged and the target remains unresolved.
+ECW now proves the fixed-tilt count extension; its leading high-rate likelihood cost persists. DAF supplies arbitrary prescribed source-future phase fidelity. RRP supplies a structural open family of actually realized common laws with native estimates, but its original margin is cumulative. SOT/ANS make the two-time source gate explicit: native-field adjoint work is paid, while the signed reference-error commutator and reference occupation comparison remain unpaid. The current controlled-reset tests must retain both the folded loss and actual field jumps; broad receiver mixing cannot be inferred from a filter alone.
+
+The fixed deadline is unchanged and the target remains unresolved.
