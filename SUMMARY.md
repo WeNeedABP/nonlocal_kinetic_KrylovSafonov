@@ -1,8 +1,8 @@
 # Research summary — 10 November 2026 continuation
 
-The exact target in [docs/research/TARGET.md](docs/research/TARGET.md) remains **UNRESOLVED**. [checkpoint.md](checkpoint.md) preserves the authoritative block and fixed window **2026-11-10 06:34:19–14:34:19 UTC**. Latest observed clock: **2026-11-10 14:22:31 UTC**, elapsed **7h 48m 12s**. This is an intermediate active snapshot.
+The exact target in [docs/research/TARGET.md](docs/research/TARGET.md) remains **UNRESOLVED**. [checkpoint.md](checkpoint.md) preserves the authoritative block and fixed window **2026-11-10 06:34:19–14:34:19 UTC**. Latest observed clock: **2026-11-10 14:34:35 UTC**, elapsed **8h 0m 16s**. This is the final measured boundary of the fixed eight-hour research window.
 
-Use [README.md](README.md) for the one-page overview and the [current source index](research/2026-11-10-transport/SOURCE_INDEX.md) for all 78 current source records, exact source/audit pairs and preserved versions. The preceding 99-entry [9 November index](research/2026-11-09-signed-current/SOURCE_INDEX.md) and inherited proof bytes remain frozen.
+Use [README.md](README.md) for the one-page overview and the [current source index](research/2026-11-10-transport/SOURCE_INDEX.md) for all 80 current source records, exact source/audit pairs and preserved versions. The preceding 99-entry [9 November index](research/2026-11-09-signed-current/SOURCE_INDEX.md) and inherited proof bytes remain frozen.
 
 ## Current supported additions
 
@@ -81,7 +81,7 @@ This comparison is CONDITIONAL. The actual heterogeneous sender is still unbound
 
 NPC/FCG/NPE strengthen the alternative controlled-law package without an exponential reset-rate likelihood penalty. A flat-core g=1 on the fixed receiver makes Jg nonnegative, so only a lower potential bound is needed for a true conservative path martingale. The endpoint g factor pays moments and restores linear spatial fidelity. Its proposal intensity becomes lambda^g=M Pg/g, so inverse-intensity shots are mandatory. Their exact source is (P^g)^*mu^g, not a product receiver. The sharper NPE entropy bound is proved on that enlarged law itself, with true postproposal values and null events.
 
-The current index contains **78 records, 70 with matching scoped written audits and eight unaudited**. The eight unaudited records listed above are unchanged. Frozen source headers requesting a review are not rewritten when a later matching audit arrives.
+The current index contains **80 records, 72 with matching scoped written audits and eight unaudited**. The eight unaudited records listed above are unchanged. Frozen source headers requesting a review are not rewritten when a later matching audit arrives.
 
 ## Controlled-error allowance and fixed-prior stress tests
 
@@ -91,12 +91,43 @@ The current index contains **78 records, 70 with matching scoped written audits 
 
 The BSP audit makes one failure explicit: the displayed static decoder has infinite total spatial variation at every fixed alpha<=1, hence infinite integrated absolute transport under its Gaussian product prior. Smooth approximations have diverging variation. Literal free flight also loses small spatial bit error at a fixed positive time by the same Gaussian cell-convolution lower bound. These are failures of specified continuations, not a proof that every adaptive extension is impossible.
 
-## Live work and persistence
+## Final mathematical state and next executable probe
+
+**BSA** sharpens BSP to the exact asymptotic
+B^I(exp(-z)) ~ [C_kappa/(4 kappa)] z^(-kappa), kappa>1.
+The genuine observation kernels are convolution ordered, so their positive continuous Stieltjes log-risk has increment kappa log c+o(1) on [exp(-c z),exp(-z)]. A corresponding live-risk statement retains its exact relative-error weight. This is the frozen copy channel; the native experiment also changes physical age. No actual kinetic-current counterexample follows.
+
+**PAV v2** is a checked CONDITIONAL classical-test calculation and a parked route. If a bounded classical backward test U with a residual paid on the new law is given, one small common even perturbation pays U's centered curvature while preserving W's native work. Its initialization is the actual original-law spatial error D_theta, which may be sublinear. The proof does not supply the new backward value's regularity, import linear fidelity from a different Doob law, or establish overlap.
+
+**Next executable action — unverified modified-baseline probe.** At fixed classical j, replace only marks |w|<rho of the folded row by a structural constant. Rewrite the fold integrand there as
+(q-k*) s delta^2 W_j - q R_W.
+The possible positive curvature error is at most C_j rho^(2-sigma), while the negative fold remainder remains. For |w|>=rho, test a smooth phase approximation within a reserved perturbation margin. This would give a constant small-jump base plus a bounded finite-activity smooth perturbation, a possible setting for constructing the classical U required by PAV. This idea was NOT completed or independently audited before the boundary. Prove the full buffered pointwise residual and actual-law native comparison before using it.
+
+Do not invoke a global C0-semigroup theorem on C_b^k for that construction: unbounded kinetic free flight is not strongly continuous there in the sup norm (the spatial test sin x already shows this). A pointwise or local-in-phase Duhamel construction with controlled derivatives needs its own proof, complete receiving tails, true exits and parameter order. Retain the actual D_theta throughout. Even a successful construction would still need a communication/current argument.
+
+
+A further UNVERIFIED implementation step was identified at the boundary: after constructing the smooth finite-activity baseline U, use a second smaller mark cutoff delta<rho for the U-based control. The possible U fold loss is C_U delta^(2-sigma), so delta must be chosen after U's individual derivatives. Reserve lambda/8 for phase mollification and lambda/8 for the U fold perturbation. The original W loss stays within its already paid rho cutoff. Smooth the terminal spatial decoder at fixed classical parameters and justify the deterministic time using its actual integrated fidelity.
+
+The proposed finite-activity operator B_t has a C_b^k norm bounded by the finite mark integral of the phase derivatives of its kernel, and the constant kinetic semigroup maps C_b^k with norm at most C_k(1+t)^k. These suggest a pointwise Duhamel series with factorial convergence. The local time-generator proof and both cutoff/true-exit passages remain UNVERIFIED. Do not interchange S_t A_0 f freely: v·grad_x f can be unbounded, and an untransformed stable velocity may lack a first moment. None of this is an audited new theorem or an overlap result.
+
+The main unresolved obligation remains GAC8/LFB22 on the actual fixed-horizon family, or AFT15 on its explicitly enlarged filtered law. The complete heterogeneous sender, retained half defect, true source and physical chronology must be kept together. No complete proof or counterexample to the exact target has been obtained.
+
+## Late executor restoration and exact recovery
+
+The executor first failed around 09:55 UTC, remained unavailable at 14:06:57 UTC, and a fresh pwd succeeded at **14:31:19 UTC**. The restored checkout still has its earlier modified navigation and untracked research files. No pull, reset, checkout, index rewrite or deletion was performed there. Its branch is stale relative to the published remote; preserve those local files before any later synchronization.
+
+At **14:31:55 UTC**, both previously inaccessible originals were recovered from the restored filesystem, hashed as Git blobs, uploaded, and the returned hashes compared exactly:
+- Original BLC note: [broad_source_clock_likelihood_cost_is_unavoidable.md](research/2026-11-10-transport/notes/broad_source_clock_likelihood_cost_is_unavoidable.md), blob 008154d8f716ebb11df9303315b7307e3bb93756.
+- Original NLI audit: [independent_audit_natural_low_moment_same_law_bridge.md](research/2026-11-10-transport/audits/independent_audit_natural_low_moment_same_law_bridge.md), blob 540c759102bbe703bbde7df1d229982b55d2d32c.
+
+The earlier BLC v2 reconstruction and fresh NLI re-audit remain preserved as distinct later work. The earlier outage and recovery-exception records are historical; the two original byte gaps are now resolved. Recovery does not add an independent audit to BLC or change its review status.
+
+## Final persistence and boundary
 
 The next executable mathematical task is to establish the actual residual estimate GAC8 (or LFB22) for the complete Brier current with its retained half defect, or to prove a same-law two-time receiving/overlap theorem that can pay it. The product source, strict future buffer, original pointwise equation comparison and actual later jumps remain load-bearing. Small-ball concentration alone, an arbitrary frozen prior, canonical field continuations or weak closeness to a reference law do not settle this.
 
 The spatial-only alternative still requires SCF16. The occupation route still requires actual spatial UI or a paid literal reset-birth normal trace; NMC's stable cusp cost cannot be assigned to the classical field without a new bridge.
 
-Seven milestones through `770a5924cb6ef5417649f8cab871521bef6f6517` were pushed and independently verified. The seventh tree is `19b37100a82bafe434670e5b30da98cc7f02b62d`, created at 14:10:33 UTC and ref-verified at 14:10:46 UTC, with 35 task paths and all 6,074 other old blobs preserved. This snapshot prepares the eighth milestone from the freshly re-read remote head. The inaccessible local main/index remain at the second milestone and must not overwrite the remote.
+Eight milestones through `8f6585fb7b59d7e3b4dec0449d7a3b304f30b42e` were pushed and independently verified. The eighth tree is `2be04e73fa7c5a1789782ea8378b3cfa685007a2`, created at 14:22:51 UTC and ref-verified at 14:23:05 UTC, with 10 task paths and all 6,105 other old blobs preserved. The current final handoff commit is assembled from that freshly checked upstream base and adds the last source/audit pairs, recovered original objects and final navigation. The inaccessible local main/index remain at the second milestone and must not overwrite the remote.
 
-The local executor remains unavailable on the latest retry. GitHub and the observed clock continue to work, so research continues within the fixed deadline. Exact immutable sources and written audits are preserved before publication. The two BLC/NLI historical recovery exceptions remain explicit in the source index; no unavailable bytes are fabricated. No complete solution or final execution boundary is claimed in this intermediate snapshot.
+The fixed deadline has been reached with no complete solution. All written sources, matching audits and preserved versions are in the final publication manifest. The executor's late return and exact recovery of both missing original objects are recorded above. No background continuation is claimed.

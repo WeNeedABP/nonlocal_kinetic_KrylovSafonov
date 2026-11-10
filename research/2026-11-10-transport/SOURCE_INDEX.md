@@ -2,7 +2,7 @@
 
 Fixed run: **2026-11-10 06:34:19–14:34:19 UTC** (07:34:19–15:34:19 Europe/Zurich). The exact [target](../../docs/research/TARGET.md) remains **UNRESOLVED**. These are auxiliary theorems, conditional interfaces, diagnostics and method obstructions, not a complete proof or disproof.
 
-Snapshot clock: **2026-11-10 14:22:31 UTC**, elapsed **7h 48m 12s**. Seven milestones through `770a5924cb6ef5417649f8cab871521bef6f6517` were pushed and independently verified. The seventh tree is `19b37100a82bafe434670e5b30da98cc7f02b62d`, created at 14:10:33 UTC and ref-verified at 14:10:46 UTC, with 35 task paths and all 6,074 other old blobs preserved. This snapshot prepares the eighth milestone from the freshly re-read remote head. The inaccessible local main/index remain at `f5a3995bbe5a3e6750c299a062128030ff100023`; do not overwrite the newer remote. The executor remains unavailable, but GitHub and clock tools work. This index contains **78 current source records: 70 with scoped written reviews and eight unaudited**. No eighth publication is claimed before its verified ref update.
+Final boundary clock: **2026-11-10 14:34:35 UTC**, elapsed **8h 0m 16s**. Eight milestones through `8f6585fb7b59d7e3b4dec0449d7a3b304f30b42e` were pushed and independently verified. The eighth tree is `2be04e73fa7c5a1789782ea8378b3cfa685007a2`, created at 14:22:51 UTC and ref-verified at 14:23:05 UTC, with 10 task paths and all 6,105 other old blobs preserved. The current final handoff commit is assembled from that freshly checked upstream base and adds the last source/audit pairs, recovered original objects and final navigation. The inaccessible local main/index remain at `f5a3995bbe5a3e6750c299a062128030ff100023`; do not overwrite the newer remote. The executor returned at 14:31:19 UTC; the stale checkout remains untouched. Both historical missing original objects were exactly recovered at 14:31:55 UTC. This index contains **80 current source records: 72 with scoped written reviews and eight unaudited**. The final handoff commit adds the remaining exact objects and final boundary record; its ref is verified before the user report.
 
 CHECKED / NO_GAP_FOUND means the linked written review found no gap in its stated scope; it is not formal verification. Exact source/audit hash pairs control review evidence. Frozen source headers requesting an audit are not rewritten when a later audit arrives.
 
@@ -476,6 +476,18 @@ CHECKED / NO_GAP_FOUND means the linked written review found no gap in its state
 - Matching audit: [independent_audit_bounded_density_striped_copy_prior.md](audits/independent_audit_bounded_density_striped_copy_prior.md), Git blob `da499d186eda8796b3dbc90e7ee6ca7487f9dd22`.
 - Scope and remaining obligation: One fixed uniform spatial prior, independent positive Gaussian velocity and fixed fair stripe bit have every normalized phase projection uniformly bounded in density. A normalized spatial decoder has linear native-scale fidelity, while the genuine ballistic copy has risk comparable to a supercritical logarithmic power and a positive coarse face. Actual positive-age source/PDE history and a signed-current inequality are not constructed.
 
+### BSA — CHECKED scoped auxiliary/interface
+
+- Source: [sharp_striped_copy_risk_and_averaged_logarithmic_clock.md](notes/sharp_striped_copy_risk_and_averaged_logarithmic_clock.md), Git blob `35101249ec073e710316a4dab8e93d6a40a73dcc`.
+- Matching audit: [independent_audit_sharp_striped_copy_logarithmic_clock.md](audits/independent_audit_sharp_striped_copy_logarithmic_clock.md), Git blob `e9fc165996a2373c0b553dafdc83e9ca3552654b`.
+- Scope and remaining obligation: The fixed BSP prior has exact immutable risk asymptotic C_kappa/(4 kappa) z^(-kappa), and the complete copy channel is convolution ordered. Its positive Stieltjes log-risk has averaged coefficient kappa>1, with a precise live-range relative-error lower bound. This is frozen-copy growth, not the native current with reverse physical evolution.
+
+### PAV v2 — CHECKED scoped auxiliary/interface
+
+- Source: [parked_adjoint_test_simultaneous_folded_work.md](notes/parked_adjoint_test_simultaneous_folded_work.md), Git blob `52b011282d61255913dd81785f63349c1400fd46`.
+- Matching audit: [transport_audit_parked_classical_adjoint_fold.md](audits/transport_audit_parked_classical_adjoint_fold.md), Git blob `1b03f7754b215e56be5cf3dafa57e8f72fc24354`.
+- Scope and remaining obligation: Given a bounded classical adjoint with a pointwise residual paid on the new actual law, one small common folded row perturbation pays its centered curvature while retaining the original field work. New backward-value regularity and the actual original-law spatial initialization are missing; the natural Doob law's linear error cannot be imported. This is a parked conditional calculation, not a closing bridge.
+
 ## Preserved versions, inherited inputs and provenance
 
 The preceding [9 November source index](../2026-11-09-signed-current/SOURCE_INDEX.md) remains frozen, Git blob `b3cb4e2e7d20971cb5187a852bc8a5867e6491d1`. It contains the exact inherited DCA, CPB, RPT/ERN and NOC interfaces. Each current proof identifies its load-bearing sources and assumptions.
@@ -509,13 +521,20 @@ The preceding [9 November source index](../2026-11-09-signed-current/SOURCE_INDE
 - [flat_core_ground_state_for_adaptive_filtered_resets_v1.md](versions/flat_core_ground_state_for_adaptive_filtered_resets_v1.md), Git blob `2c36a31bc3db7ce3f7bbf4bf4fbbd5cec0d9b0a5`.
 - [integrated_fine_budget_and_general_amplification_criterion_v1.md](versions/integrated_fine_budget_and_general_amplification_criterion_v1.md), Git blob `ee6c60eed952103b82c8b2f95310c1688a028459`.
 
+- [parked_adjoint_test_simultaneous_folded_work_v1.md](versions/parked_adjoint_test_simultaneous_folded_work_v1.md), Git blob `af59701bc4993a18b0d0c3862225781f327efc95`.
+- Recovered original [broad_source_clock_likelihood_cost_is_unavoidable.md](notes/broad_source_clock_likelihood_cost_is_unavoidable.md), Git blob `008154d8f716ebb11df9303315b7307e3bb93756`; BLC v2 remains distinct.
+- Recovered original [independent_audit_natural_low_moment_same_law_bridge.md](audits/independent_audit_natural_low_moment_same_law_bridge.md), Git blob `540c759102bbe703bbde7df1d229982b55d2d32c`; the later re-audit remains distinct.
+
 Original navigation is preserved under [inherited](inherited/). The [exact sparse recovery record](provenance/repository_reconstruction.md) records full base-tree and commit preservation. The [materialization helper](provenance/materialize_connector_blob.py) verifies exact fetched bytes and refuses to overwrite edited work.
 
-## Runtime recovery exceptions
+## Historical runtime recovery exceptions — now resolved
 
-The original unpublished BLC note had expected blob `008154d8f716ebb11df9303315b7307e3bb93756`; its exact bytes were inaccessible after runtime loss and were not found remotely during recovery. BLC v2 above is an explicitly new reconstruction, not a byte-identical rescue; no version-1 file is fabricated. The earlier NLI audit had expected blob `540c759102bbe703bbde7df1d229982b55d2d32c`; its bytes were likewise unavailable. The new audit `9f1f3c8ab7eb7a8a3e23a64cea92c0159796497a` freshly reviews the rescued exact NLI source `ab373839124c55a376b0e9a88ee5009fe2c7dba8`. These expected historical identifiers remain recorded without a false persistence claim. All other source/audit objects rescued for the third milestone matched their recorded hashes before publication. The exceptions above remain historical provenance.
+The original unpublished BLC note had expected blob `008154d8f716ebb11df9303315b7307e3bb93756`; its exact bytes were inaccessible after runtime loss and were not found remotely during recovery. BLC v2 above is an explicitly new reconstruction, not a byte-identical rescue; no version-1 file is fabricated. The earlier NLI audit had expected blob `540c759102bbe703bbde7df1d229982b55d2d32c`; its bytes were likewise unavailable. The new audit `9f1f3c8ab7eb7a8a3e23a64cea92c0159796497a` freshly reviews the rescued exact NLI source `ab373839124c55a376b0e9a88ee5009fe2c7dba8`. These expected historical identifiers remain recorded without a false persistence claim. All other source/audit objects rescued for the third milestone matched their recorded hashes before publication. Those statements describe the earlier outage only. At 14:31:19 UTC the executor returned, and at 14:31:55 UTC BOTH original files above were recovered, hashed and uploaded with exactly their expected Git blob IDs. They are now linked in the preserved-input list. The later BLC v2 and NLI re-audit remain separate work. No original byte gap remains.
 
-## Live frontier and next tests
+## Final frontier and next tests
+
+BSA proves the exact supercritical averaged frozen-copy clock with the full BSP data; it still lacks actual moving-age transport/source compatibility. PAV v2 establishes only a conditional simultaneous classical-test work bound. The checkpoint records a new, UNVERIFIED constant-small-jump/finite-activity modified-baseline construction to test next, with the global C_b^k semigroup caveat explicit. Neither supplies the missing native current bound.
+
 
 AFT now quantifies additive filtered error and rederives the new Brier current with its entire filtered sender retained. Its fine budget remembers D/alpha; slowly growing error allowances can fit GAC conditionally. LTD/BSP show that fixed-prior fine information alone is insufficient. BSP has bounded phase-projection densities and Gaussian product velocity but its static decoder has infinite transport variation, as proved in its audit. Actual chronology and the original PDE remain essential.
 
@@ -535,4 +554,4 @@ The spatial-only route still needs **SCF16**. The occupation route still needs *
 
 ECW now proves the fixed-tilt count extension; its leading high-rate likelihood cost persists. DAF supplies arbitrary prescribed source-future phase fidelity. RRP supplies a structural open family of actually realized common laws with native estimates, but its original margin is cumulative. SOT/ANS make the two-time source gate explicit: native-field adjoint work is paid, while the signed reference-error commutator and reference occupation comparison remain unpaid. The current controlled-reset tests must retain both the folded loss and actual field jumps; broad receiver mixing cannot be inferred from a filter alone.
 
-The fixed deadline is unchanged and the target remains unresolved.
+The fixed deadline has been reached; the target remains unresolved and no background execution is claimed.
