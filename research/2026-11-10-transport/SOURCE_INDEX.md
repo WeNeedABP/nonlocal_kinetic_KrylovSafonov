@@ -1,63 +1,163 @@
 # Source index — 10 November 2026 transport continuation
 
-Fixed run: 2026-11-10 06:34:19–14:34:19 UTC (07:34:19–15:34:19 Europe/Zurich). Exact target: [TARGET](../../docs/research/TARGET.md), still unresolved. These are new auxiliary results and diagnostics, not a complete proof or disproof.
+Fixed run: **2026-11-10 06:34:19–14:34:19 UTC** (07:34:19–15:34:19 Europe/Zurich). The exact [target](../../docs/research/TARGET.md) remains **UNRESOLVED**. These are auxiliary theorems, conditional interfaces, diagnostics and method obstructions, not a complete proof or disproof.
 
-CHECKED / NO_GAP_FOUND means the linked written review found no gap in its explicitly stated scope. It does not mean formal verification. Source headers requesting an audit are historical within a frozen version; the exact hash pair below controls the review evidence.
+Snapshot clock: **08:53:14 UTC**, elapsed **2h 18m 55s**. First milestone `53da06854e665ea8ccb0e83342879b0e83ee7503` was pushed and verified; the second milestone is being prepared and is **not yet pushed**.
 
-## EGD — CHECKED auxiliary
+CHECKED / NO_GAP_FOUND means the linked written review found no gap in its stated scope; it is not formal verification. Exact source/audit hash pairs control review evidence. Frozen source headers requesting an audit are not rewritten when a later audit arrives.
+
+## Current frozen sources and written review evidence
+
+### EGD — CHECKED auxiliary
 
 - Source: [even_gain_native_color_defects.md](notes/even_gain_native_color_defects.md), Git blob `8cfe1433d1147c70732eb3dd4ee4df265441685d`.
 - Matching audit: [root_audit_even_gain_and_source_chronology.md](audits/root_audit_even_gain_and_source_chronology.md), Git blob `03e24fcad6cf64627cb2219179116df1946c5236`.
-- Scope and remaining obligation: Even-gain native color defects; no vanishing-copy score payment.
+- Scope and remaining obligation: Even-gain native color and flux defects; no vanishing-copy spatial score.
 
-## NRR — CHECKED auxiliary
+### NRR — CHECKED auxiliary
 
 - Source: [natural_source_age_rectangles_and_count_free_native_bit.md](notes/natural_source_age_rectangles_and_count_free_native_bit.md), Git blob `9e74d22d92bacdc822a9cd8c2d6000fe2b79df67`.
 - Matching audit: [root_audit_even_gain_and_source_chronology.md](audits/root_audit_even_gain_and_source_chronology.md), Git blob `03e24fcad6cf64627cb2219179116df1946c5236`.
-- Scope and remaining obligation: Age-density and rectangle mass plus count-free source classifier; no spatial minorant.
+- Scope and remaining obligation: Actual age rectangles and count-free source classifier; no spatial minorant.
 
-## GSR — CHECKED auxiliary
+### GSR — CHECKED auxiliary
 
 - Source: [natural_ground_state_constant_reset_and_native_transfer.md](notes/natural_ground_state_constant_reset_and_native_transfer.md), Git blob `3e8d0d10144da0b1b380ba4f0c4e7e58f1cf2cf4`.
 - Matching audit: [transport_audit_natural_ground_state_reset.md](audits/transport_audit_natural_ground_state_reset.md), Git blob `5eb47ecbf978f31a926521f7955d11aacd89755c`.
-- Scope and remaining obligation: Natural ground-state constant reset and own native posterior/trace; no spatial communication theorem.
+- Scope and remaining obligation: Bounded path change, constant reset, own native posterior and moment above one; rough transport remains.
 
-## BPS — CHECKED auxiliary
+### BPS — CHECKED auxiliary
 
 - Source: [unweighted_ballistic_projection_native_faces_and_scalar_current.md](notes/unweighted_ballistic_projection_native_faces_and_scalar_current.md), Git blob `d636cb0366a843dbf1820ea8e55afec6abc6eed7`.
 - Matching audit: [root_audit_unweighted_ballistic_projection.md](audits/root_audit_unweighted_ballistic_projection.md), Git blob `d948f86078e4bc4ba1ecdf42f64ccae9e0ba8b98`.
-- Scope and remaining obligation: Unweighted spatial risk and exact scalar current/faces; critical covariance remains.
+- Scope and remaining obligation: Original-law spatial risk and scalar ballistic current/faces; original even-row covariance remains critical.
 
-## DOP — Written; audit in progress
+### DOP — CHECKED conditional auxiliary
 
 - Source: [natural_doob_odd_and_tail_scalar_current_payment.md](notes/natural_doob_odd_and_tail_scalar_current_payment.md), Git blob `998d6c31f1610640cf7a01d08b6c8466d52ad052`.
-- Matching audit: not yet recorded in this milestone.
-- Scope and remaining obligation: Conditional odd, ratio and tail payment for natural transformed scalar current.
+- Matching audit: [independent_audit_natural_doob_tempered_ballistic_current.md](audits/independent_audit_natural_doob_tempered_ballistic_current.md), Git blob `245d8b425bf4f42ea64665345e26e7a88f7c1b00`.
+- Scope and remaining obligation: Natural Doob odd, weight-ratio and full-tail costs are paid by risk; original even-row covariance remains.
 
-## TBC — Written; audit in progress
+### TBC — CHECKED conditional auxiliary
 
 - Source: [tempered_ballistic_copy_scores_and_conditional_native_ledger.md](notes/tempered_ballistic_copy_scores_and_conditional_native_ledger.md), Git blob `f23d3bc7796fb18dc49b423d1a43ad40fd456cfc`.
-- Matching audit: not yet recorded in this milestone.
-- Scope and remaining obligation: Tempered copy scores and conditional ledger; original even-row covariance remains.
+- Matching audit: [independent_audit_natural_doob_tempered_ballistic_current.md](audits/independent_audit_natural_doob_tempered_ballistic_current.md), Git blob `245d8b425bf4f42ea64665345e26e7a88f7c1b00`.
+- Scope and remaining obligation: Uniform relative copy scores and exact same-law ledger; native faces retain their stated receiver and law premises.
 
-## TCC — Written diagnostic; unaudited
+### FGT — CHECKED auxiliary
+
+- Source: [fast_student_ground_state_native_transfer_and_jump_moments.md](notes/fast_student_ground_state_native_transfer_and_jump_moments.md), Git blob `fae39520f1f63fe17a4e092914784ccfa9e8b9be`.
+- Matching audit: [root_audit_fast_ground_state_and_full_jump_bracket.md](audits/root_audit_fast_ground_state_and_full_jump_bracket.md), Git blob `e90ec477b6f2886374e38c06f4bc840e093b1900`.
+- Scope and remaining obligation: Lower potential bound gives native transfer, arbitrary fixed velocity moments and integrated full jump brackets; no spatial occupation theorem.
+
+### RLB — CHECKED auxiliary
+
+- Source: [source_start_residual_small_time_bracket_and_drift_moments.md](notes/source_start_residual_small_time_bracket_and_drift_moments.md), Git blob `c44860608dfb7f2ea970a4f48432859ea3b15ba7`.
+- Matching audit: [root_audit_source_start_residual_bracket.md](audits/root_audit_source_start_residual_bracket.md), Git blob `8eda4a2d68bff839c903c4fa5f19a3d6d181cad4`.
+- Scope and remaining obligation: Actual source-averaged residual short-leg bracket and drift bounds; not uniform in a specified starting velocity.
+
+### DLF — CHECKED auxiliary/conditional interface
+
+- Source: [double_even_source_removal_and_linear_spatial_fidelity.md](notes/double_even_source_removal_and_linear_spatial_fidelity.md), Git blob `c3c92502eb29eb6fb70f8c9886b7c8cec1a6abf7`.
+- Matching audit: [transport_audit_double_even_source_linear_fidelity.md](audits/transport_audit_double_even_source_linear_fidelity.md), Git blob `4a4d475cea85b95e45e68d9ea9ccd7b097f8a49c`.
+- Scope and remaining obligation: Removal of one reserved even channel gives linear spatial fidelity on its own changed law; logarithmic noisy risk needs the stated normalized modulus.
+
+### CFL — CHECKED auxiliary
+
+- Source: [clipped_native_curvature_and_direct_linear_spatial_fidelity.md](notes/clipped_native_curvature_and_direct_linear_spatial_fidelity.md), Git blob `78b977763852b4f062973019e640907d09d831bd`.
+- Matching audit: [transport_audit_direct_clipped_curvature_linear_fidelity.md](audits/transport_audit_direct_clipped_curvature_linear_fidelity.md), Git blob `13da9ce6f2db4041eb1a24316045e49071eab6a0`.
+- Scope and remaining obligation: Full native clipped curvature gives direct linear spatial fidelity on ordinary FGT, without the DLF removal; no copied-current payment.
+
+### SRC — CHECKED auxiliary/diagnostic
+
+- Source: [seeded_constant_reset_physical_refit_and_source_cancellation.md](notes/seeded_constant_reset_physical_refit_and_source_cancellation.md), Git blob `0902b10295b966c4f4f785e91f00b5370c97144e`.
+- Matching audit: [transport_audit_seeded_reset_refit_and_source_cancellation.md](audits/transport_audit_seeded_reset_refit_and_source_cancellation.md), Git blob `b0fdfc2b20200ad30d8a50af37efdb2cf8714fac`.
+- Scope and remaining obligation: Exact count weight, physical posterior refit and Brier source cancellation; spatial transport and raw normal-current divergence remain.
+
+### SCF — CHECKED auxiliary
+
+- Source: [seeded_source_copied_refit_slow_age_and_remaining_transport.md](notes/seeded_source_copied_refit_slow_age_and_remaining_transport.md), Git blob `f7a6b462c9564c8b0380d8ed564c6c55aae382d7`.
+- Matching audit: [root_audit_copied_source_and_ballistic_fine_floor.md](audits/root_audit_copied_source_and_ballistic_fine_floor.md), Git blob `9f8af6b52c76020c67495b8534e8c2d90d712140`.
+- Scope and remaining obligation: Spatial-only copied source/refit and one color-flux score vanish on a polynomial copy diagonal; mean-velocity term SCF16 remains.
+
+### CBF — CHECKED auxiliary interface
+
+- Source: [correlated_ballistic_log_trace_and_polynomial_fine_floor.md](notes/correlated_ballistic_log_trace_and_polynomial_fine_floor.md), Git blob `938529b7a5bb5f0cd8a5a514b8c591de0e652fa2`.
+- Matching audit: [root_audit_copied_source_and_ballistic_fine_floor.md](audits/root_audit_copied_source_and_ballistic_fine_floor.md), Git blob `9f8af6b52c76020c67495b8534e8c2d90d712140`.
+- Scope and remaining obligation: Correlated ballistic observation has logarithmic fine risk at a polynomial floor; critical risk/age amplification is unpaid.
+
+### RMG — CHECKED auxiliary/obstruction
+
+- Source: [constant_reset_normal_moment_and_occupation_domination_gate.md](notes/constant_reset_normal_moment_and_occupation_domination_gate.md), Git blob `5188621b5668cbe3586ba082c7e684e6802cf3b1`.
+- Matching audit: [independent_audit_constant_reset_normal_moment_gate.md](audits/independent_audit_constant_reset_normal_moment_gate.md), Git blob `d33e79ca137d9a84df8e8b3eb84671bc9a3f9595`.
+- Scope and remaining obligation: Normal moment matrix forces singular velocity support into an affine hyperplane; reset source itself lacks the needed normality/trace.
+
+### GMO — CHECKED auxiliary/obstruction
+
+- Source: [gaussian_ground_state_radial_sign_and_source_moment_obstruction.md](notes/gaussian_ground_state_radial_sign_and_source_moment_obstruction.md), Git blob `168205caa00d62c97fa820a40b997721b621bdc2`.
+- Matching audit: [independent_audit_gaussian_ground_state_obstruction.md](audits/independent_audit_gaussian_ground_state_obstruction.md), Git blob `e2deb11b2fe1a27ba00f969feb8ce44f86a0dce6`.
+- Scope and remaining obligation: Gaussian full drift is radially inward; source-start drift moments above one and some quadratic moments fail.
+
+### ARH — CHECKED auxiliary/conditional transfer
+
+- Source: [accelerated_reset_renewal_and_bounded_drift_diffusion_limit.md](notes/accelerated_reset_renewal_and_bounded_drift_diffusion_limit.md), Git blob `a9062efc0d77201e1f26605018251cc48eaa855b`.
+- Matching audit: [root_audit_accelerated_reset_diffusion_limit.md](audits/root_audit_accelerated_reset_diffusion_limit.md), Git blob `eda87d0b39ab0b1b9e21becc80bcfa6056195101`.
+- Scope and remaining obligation: Actual accelerated resets converge weakly to an overlapping bounded-drift diffusion; growing horizon and varying-decoder trace remain explicit.
+
+### FCD — CHECKED auxiliary/conditional criterion
+
+- Source: [fixed_clock_dilated_source_and_fast_weight_diffusion.md](notes/fixed_clock_dilated_source_and_fast_weight_diffusion.md), Git blob `f6bc228d23bce4e0fa99d8f04cefd983bed4ee21`.
+- Matching audit: [root_audit_fixed_clock_broad_source_diffusion.md](audits/root_audit_fixed_clock_broad_source_diffusion.md), Git blob `54db9418f005626bd46e9f07f3b27fa17269260d`.
+- Scope and remaining obligation: Broad source and fast weight give a fixed-physical-clock Brownian limit; actual spatial occupation uniform integrability is required to pass a fixed Borel decoder.
+
+### TCC — Written diagnostic; unaudited
 
 - Source: [frozen_tempered_ballistic_cauchy_current_calibration.md](notes/frozen_tempered_ballistic_cauchy_current_calibration.md), Git blob `4da1f45e01ea5cf986bb29cbee42b5da7e0c97f1`.
-- Matching audit: not yet recorded in this milestone.
+- Matching independent audit: none recorded; no promotion to CHECKED.
 - Scope and remaining obligation: Frozen-prior positive inverse-age current; not a fixed-horizon native family or target counterexample.
 
-## SBB — Written conditional bridge; unaudited
+### SBB — Written conditional bridge; unaudited
 
 - Source: [constant_reset_spatial_deficit_ballistic_bridge.md](notes/constant_reset_spatial_deficit_ballistic_bridge.md), Git blob `731216ff3416bca86e13b6a56bb979001081a15d`.
-- Matching audit: not yet recorded in this milestone.
-- Scope and remaining obligation: Needs uniform spatial semiconcavity or comparable decoder regularity, absent from current native premises.
+- Matching independent audit: none recorded; no promotion to CHECKED.
+- Scope and remaining obligation: Squared spatial deficit and conditional ballistic criterion; uniform spatial semiconcavity or comparable decoder regularity is missing.
 
-## Provenance and inherited inputs
+### BTT — Written trace reduction/diagnostic; unaudited
 
-The preceding 99-entry source index remains frozen at [9 November](../2026-11-09-signed-current/SOURCE_INDEX.md), Git blob b3cb4e2e7d20971cb5187a852bc8a5867e6491d1. Current notes state their exact load-bearing source hashes and assumptions. The original README, SUMMARY and checkpoint are preserved under [inherited](inherited/).
+- Source: [source_birth_singular_bundle_trace_gate.md](notes/source_birth_singular_bundle_trace_gate.md), Git blob `a14dde8be25243e21720d33031bb01bb6acaf925`.
+- Matching independent audit: none recorded; no promotion to CHECKED.
+- Scope and remaining obligation: Literal source-birth normal-field trace would remove singular occupation; right continuity and descendant absolute continuity do not identify that Borel trace.
 
-The [exact sparse recovery record](provenance/repository_reconstruction.md) describes preservation of the original commit and all base trees. The [materialization helper](provenance/materialize_connector_blob.py) verifies exact fetched blob bytes before importing them; it does not authorize overwriting edited files.
+### HWC — Written source check; unaudited
 
-BPS version 1 is preserved at [versions/unweighted_ballistic_projection_native_faces_and_scalar_current_v1.md](versions/unweighted_ballistic_projection_native_faces_and_scalar_current_v1.md), blob 0d01301a79d55b644520886e69cdf4b98cdc819e. The reviewed successor explicitly states the positive continuous Student receiver already used in its coarse-face proof.
+- Source: [hypoelliptic_wave_cone_primary_source_check.md](notes/hypoelliptic_wave_cone_primary_source_check.md), Git blob `9cfed6ccd75dc59640c87a67370e19f88f7f3cb8`.
+- Matching independent audit: none recorded; no promotion to CHECKED.
+- Scope and remaining obligation: The recent Carnot-group wave-cone theorem does not directly cover this nonlocal rough kernel or natural kinetic grading.
 
-Live next action: fast ground-state weights, their own trace and jump-moment bounds, then a concrete strong spatial occupation test for rapid resets. Check the earlier fast-reset archive before repeating its smoothed-mixing route. Weak law/path convergence alone does not transfer the varying native Borel decoder.
+### TBG — Written identity/diagnostic; unaudited
+
+- Source: [tempered_brier_gradient_correction_exact_covariance_diagnostic.md](notes/tempered_brier_gradient_correction_exact_covariance_diagnostic.md), Git blob `59b41dbcb11957627adb3269ea8b3e3acb2c8d4a`.
+- Matching independent audit: none recorded; no promotion to CHECKED.
+- Scope and remaining obligation: Risk-sized gradient correction has a legal fine face but retains original even covariance and signed higher derivatives; two-mode test excludes only universal scalar cancellation.
+
+### CAC — Written auxiliary/interface test; unaudited
+
+- Source: [capped_broad_source_acceleration_preserves_full_native_curvature.md](notes/capped_broad_source_acceleration_preserves_full_native_curvature.md), Git blob `f851e6d090107fb650ffa65b4e550c12bd28c709`.
+- Matching independent audit: none recorded; no promotion to CHECKED.
+- Scope and remaining obligation: Capped reset acceleration preserves the full native clipped-curvature package and weak Brownian limit; actual spatial UI and the amplified microscopic trace remain open.
+
+## Preserved versions, inherited inputs and provenance
+
+The preceding [9 November source index](../2026-11-09-signed-current/SOURCE_INDEX.md) remains frozen, Git blob `b3cb4e2e7d20971cb5187a852bc8a5867e6491d1`. It contains the exact inherited DCA, CPB, RPT/ERN and NOC interfaces. Each current proof identifies its load-bearing sources and assumptions.
+
+- [accelerated_reset_renewal_and_bounded_drift_diffusion_limit_v1.md](versions/accelerated_reset_renewal_and_bounded_drift_diffusion_limit_v1.md), Git blob `7bec153ba4b90486935f29b469329a288b45a8ff`.
+- [fast_student_ground_state_native_transfer_and_jump_moments_v1.md](versions/fast_student_ground_state_native_transfer_and_jump_moments_v1.md), Git blob `f9174f7422607ab80cc12984d87fc4b52fa1e081`.
+- [unweighted_ballistic_projection_native_faces_and_scalar_current_v1.md](versions/unweighted_ballistic_projection_native_faces_and_scalar_current_v1.md), Git blob `0d01301a79d55b644520886e69cdf4b98cdc819e`.
+
+Original navigation is preserved under [inherited](inherited/). The [exact sparse recovery record](provenance/repository_reconstruction.md) records full base-tree and commit preservation. The [materialization helper](provenance/materialize_connector_blob.py) verifies exact fetched bytes and refuses to overwrite edited work.
+
+## Live frontier and next tests
+
+The copied spatial route has paid source/refit and ordinary color-flux terms, but retains **SCF16**, the same-prior correlation of copied posterior error with actual conditional mean velocity. The ballistic route retains the **original even-row coefficient covariance** after DOP/TBC pay transformed odd/ratio/tail costs. CBF's logarithmic fine face does not pay a critical inverse-age amplification. TBG's unaudited exact correction retains this covariance at a higher spatial order.
+
+The independent occupation route now has genuine finite full brackets, exact renewal and overlapping weak diffusion limits. It still needs control of the **actual spatial occupation** (FCD) or a paid **literal source-to-normal-field Borel trace** (RMG/BTT). Weak local equilibrium, path closeness and count-weight absolute continuity alone do not supply either. The next action is a same-prior estimate of SCF16 or the surviving ballistic covariance, alongside an actual-occupation/trace test using full stable zero-PV dynamics beyond archived finite-activity countermodels.
