@@ -2,7 +2,7 @@
 
 Fixed run: **2026-11-10 06:34:19–14:34:19 UTC** (07:34:19–15:34:19 Europe/Zurich). The exact [target](../../docs/research/TARGET.md) remains **UNRESOLVED**. These are auxiliary theorems, conditional interfaces, diagnostics and method obstructions, not a complete proof or disproof.
 
-Snapshot clock: **08:53:14 UTC**, elapsed **2h 18m 55s**. First milestone `53da06854e665ea8ccb0e83342879b0e83ee7503` was pushed and verified; the second milestone is being prepared and is **not yet pushed**.
+Snapshot clock: **10:08:47 UTC**, elapsed **3h 34m 28s**. Milestones `53da06854e665ea8ccb0e83342879b0e83ee7503` and `f5a3995bbe5a3e6750c299a062128030ff100023` were pushed and verified; second tree `4909bb66967c083b9010def7d1f3110c42aae579`. A third milestone is being prepared, not claimed published here. The local executor became unavailable at the 09:55 UTC verification; GitHub remains available. Exact unpublished source/audit blobs are being recovered with expected-hash checks. A source reconstructed under different bytes requires its own explicit version and review.
 
 CHECKED / NO_GAP_FOUND means the linked written review found no gap in its stated scope; it is not formal verification. Exact source/audit hash pairs control review evidence. Frozen source headers requesting an audit are not rewritten when a later audit arrives.
 
@@ -140,11 +140,77 @@ CHECKED / NO_GAP_FOUND means the linked written review found no gap in its state
 - Matching independent audit: none recorded; no promotion to CHECKED.
 - Scope and remaining obligation: Risk-sized gradient correction has a legal fine face but retains original even covariance and signed higher derivatives; two-mode test excludes only universal scalar cancellation.
 
-### CAC — Written auxiliary/interface test; unaudited
+### CAC — CHECKED auxiliary/conditional interface
 
 - Source: [capped_broad_source_acceleration_preserves_full_native_curvature.md](notes/capped_broad_source_acceleration_preserves_full_native_curvature.md), Git blob `f851e6d090107fb650ffa65b4e550c12bd28c709`.
+- Matching audit: [transport_audit_capped_broad_source_native_curvature.md](audits/transport_audit_capped_broad_source_native_curvature.md), Git blob `62823a554d73ed411bec1f2b03a10f5c180dd49c`.
+- Scope and remaining obligation: Capped broad-source acceleration preserves full native work by a bounded path density and retains the weak Brownian limit. Actual spatial UI and amplified microscopic trace remain open.
+
+### HST — CHECKED auxiliary comparison
+
+- Source: [high_rate_seeded_reset_total_variation_and_uniform_source_refit.md](notes/high_rate_seeded_reset_total_variation_and_uniform_source_refit.md), Git blob `4f6bd2a92baa18b9baa033985f7d40865440438a`.
+- Matching audit: [transport_audit_high_rate_seeded_source_refit.md](audits/transport_audit_high_rate_seeded_source_refit.md), Git blob `41d245c729fdd2f6ddf7fff3fff90107d73b7caa`.
+- Scope and remaining obligation: Inverse-intensity seeded shot weights give exact variance, all-common-observation TV/refit and spatial source payment under capped acceleration. This compares actual descendants with the same actual law, not the instantaneous product source or literal birth normal field.
+
+### NLI — CHECKED same-law interface
+
+- Source: [natural_doob_linear_fidelity_and_low_moment_source_score.md](notes/natural_doob_linear_fidelity_and_low_moment_source_score.md), Git blob `ab373839124c55a376b0e9a88ee5009fe2c7dba8`.
+- Matching audit: [independent_reaudit_natural_low_moment_same_law_bridge_after_runtime_loss.md](audits/independent_reaudit_natural_low_moment_same_law_bridge_after_runtime_loss.md), Git blob `9f1f3c8ab7eb7a8a3e23a64cea92c0159796497a`.
+- Scope and remaining obligation: Natural-law linear fidelity, moments above one and one ordinary source-cohort color-flux score coexist with tempered-copy and logarithmic-face interfaces. The spatial and ballistic observations remain distinct; SCF16 remains.
+
+### CWF — CHECKED native count-weighted work
+
+- Source: [native_count_weighted_fold_and_uniform_mixture_fidelity.md](notes/native_count_weighted_fold_and_uniform_mixture_fidelity.md), Git blob `41e902b8db9f8a77f6255e2abbb16c97e4156c9e`.
+- Matching audit: [transport_audit_native_count_weighted_fold.md](audits/transport_audit_native_count_weighted_fold.md), Git blob `c069203ce56402fc11bf375d545d49fe03fa2772`.
+- Scope and remaining obligation: Native folded/Tanaka products retain receiving and exit terms and give linear count-weighted old curvature, transport/variation, receiving loss and spatial fidelity. Ordinary/recent mixture fidelity is uniform in age; this record alone does not replace old compensators by new ones.
+
+### WNC — CHECKED weighted native work
+
+- Source: [weighted_native_curvature_for_capped_seeded_source.md](notes/weighted_native_curvature_for_capped_seeded_source.md), Git blob `98ac52f400b5d354e44c762121dfd24f18c3ab16`.
+- Matching audit: [root_audit_weighted_native_and_changed_field_energy.md](audits/root_audit_weighted_native_and_changed_field_energy.md), Git blob `da1693c1c4657ab6ebeb0c449c0ebe44482b1320`.
+- Scope and remaining obligation: Native folded and clipping compensator second moments give full old curvature/transport/bracket work in L2. Actual capped shot-weight maxima then pay old work on actual descendants. The old/new compensator distinction is retained.
+
+### WJD — CHECKED actual changed-field work
+
+- Source: [weighted_changed_field_jump_clock_and_hellinger_drift.md](notes/weighted_changed_field_jump_clock_and_hellinger_drift.md), Git blob `51c272e42efe6c50a3b28de6b241386ef7e26050`.
+- Matching audit: [root_audit_weighted_native_and_changed_field_energy.md](audits/root_audit_weighted_native_and_changed_field_energy.md), Git blob `da1693c1c4657ab6ebeb0c449c0ebe44482b1320`.
+- Scope and remaining obligation: A common optional jump-square path functional yields the actual capped weighted bracket; a two-row full-tail Hellinger estimate and reset Jensen bound pay the changed drift. A slow acceleration diagonal preserves the package. No unrelated Borel normal-field trace is proved.
+
+### NCJ — CHECKED natural actual-field corollary
+
+- Source: [count_weighted_jumps_and_actual_natural_doob_field_drift.md](notes/count_weighted_jumps_and_actual_natural_doob_field_drift.md), Git blob `224316496e8306991e45c30dd9b261adbc79bb2b`.
+- Matching audit: [root_audit_count_weighted_actual_field_and_mixture.md](audits/root_audit_count_weighted_actual_field_and_mixture.md), Git blob `3c97644932fa0aac61f79883ff543dd4a6b25ba1`.
+- Scope and remaining obligation: Count-weighted native jump squares transfer as a common path functional to the actual natural transformed bracket; the full changed drift is paid, uniformly for the ordinary/recent mixture. No copied spatial transport closure follows.
+
+### OMI v2 — CHECKED auxiliary mixture interface
+
+- Source: [ordinary_recent_mixture_native_copied_source_and_uniform_moments.md](notes/ordinary_recent_mixture_native_copied_source_and_uniform_moments.md), Git blob `ff1ee2797a98e6109f83517479e6b06fcb4dbabc`.
+- Matching audit: [root_audit_count_weighted_actual_field_and_mixture.md](audits/root_audit_count_weighted_actual_field_and_mixture.md), Git blob `3c97644932fa0aac61f79883ff543dd4a6b25ba1`.
+- Scope and remaining obligation: The inherited ordinary/recent mixture has paid spatial-only copied source/refit, uniform moments and CWF/NCJ native actual-field work. Its mean-velocity copied transport remains. Version 1 is preserved separately; this review is for the exact v2 hash.
+
+### SAC — CHECKED conditional source/age ledger
+
+- Source: [capped_source_shots_and_varying_age_logarithmic_comparison.md](notes/capped_source_shots_and_varying_age_logarithmic_comparison.md), Git blob `f1048b449acebe68e47b8510fde681998bf7b572`.
+- Matching audit: [root_audit_capped_source_shots_and_logarithmic_age.md](audits/root_audit_capped_source_shots_and_logarithmic_age.md), Git blob `19de31dc461ee7edb70a4f92bca750779e17caed`.
+- Scope and remaining obligation: Capping auxiliary retained shots leaves the physical process unchanged and pays source/age clocks in a logarithmic comparison. Fixed positive age already has an integrable source clock. Full transport premise SAC14 remains unproved; this is not a ballistic source identity.
+
+### BLC v2 — Written likelihood-cost obstruction; unaudited
+
+- Source: [broad_source_clock_likelihood_cost_is_unavoidable_v2.md](notes/broad_source_clock_likelihood_cost_is_unavoidable_v2.md), Git blob `99461adda3fe12ce0f6fa0514a80336f18232ee0`.
 - Matching independent audit: none recorded; no promotion to CHECKED.
-- Scope and remaining obligation: Capped reset acceleration preserves the full native clipped-curvature package and weak Brownian limit; actual spatial UI and the amplified microscopic trace remain open.
+- Scope and remaining obligation: Poisson rare-count bounds force the exponential R-squared-log-R likelihood scale for universal first-moment transfer to broad-source acceleration. This tests a generic transfer estimate, not a native target counterexample or every field-specific identity.
+
+### RCM — Written relative-moment reduction; unaudited
+
+- Source: [relative_colored_moment_hierarchy_and_surviving_common_commutators.md](notes/relative_colored_moment_hierarchy_and_surviving_common_commutators.md), Git blob `6a58bda45bad44d86055b78a5026950acd5591a7`.
+- Matching independent audit: none recorded; no promotion to CHECKED.
+- Scope and remaining obligation: Uncopied colored moment defects and generator production are controlled; exact centered-stress source cancellation holds. Common conditional covariances and posterior derivatives survive copying and prevent an automatic finite moment closure.
+
+### DCF — CHECKED recent phase fidelity
+
+- Source: [decaying_count_overshoot_and_uniform_recent_phase_fidelity.md](notes/decaying_count_overshoot_and_uniform_recent_phase_fidelity.md), Git blob `8fcbbfec4c3cc6521ca3dd6c6aede7837c5d5002`.
+- Matching audit: [root_audit_decaying_count_recent_phase_fidelity.md](audits/root_audit_decaying_count_recent_phase_fidelity.md), Git blob `1502d6aabfc05af9c170a8641c1fb8b27dfdc2ae`.
+- Scope and remaining obligation: Source-conditioned instantaneous overshoot and true decaying-count death give recent phase L1 fidelity uniformly in age, with all true exits retained. The fixed-fast-weight count extension is checked. The recent spatial bound remains proportional to alpha divided by age; no new source-normal trace or copied current closure follows.
 
 ## Preserved versions, inherited inputs and provenance
 
@@ -154,10 +220,16 @@ The preceding [9 November source index](../2026-11-09-signed-current/SOURCE_INDE
 - [fast_student_ground_state_native_transfer_and_jump_moments_v1.md](versions/fast_student_ground_state_native_transfer_and_jump_moments_v1.md), Git blob `f9174f7422607ab80cc12984d87fc4b52fa1e081`.
 - [unweighted_ballistic_projection_native_faces_and_scalar_current_v1.md](versions/unweighted_ballistic_projection_native_faces_and_scalar_current_v1.md), Git blob `0d01301a79d55b644520886e69cdf4b98cdc819e`.
 
+- [ordinary_recent_mixture_native_copied_source_and_uniform_moments_v1.md](versions/ordinary_recent_mixture_native_copied_source_and_uniform_moments_v1.md), Git blob `51e269ea8fb6e6f7dfc7bf9e7a33836274985475`.
+
 Original navigation is preserved under [inherited](inherited/). The [exact sparse recovery record](provenance/repository_reconstruction.md) records full base-tree and commit preservation. The [materialization helper](provenance/materialize_connector_blob.py) verifies exact fetched bytes and refuses to overwrite edited work.
+
+## Runtime recovery exceptions
+
+The original unpublished BLC note had expected blob `008154d8f716ebb11df9303315b7307e3bb93756`; its exact bytes were inaccessible after runtime loss and were not found remotely during recovery. BLC v2 above is an explicitly new reconstruction, not a byte-identical rescue; no version-1 file is fabricated. The earlier NLI audit had expected blob `540c759102bbe703bbde7df1d229982b55d2d32c`; its bytes were likewise unavailable. The new audit `9f1f3c8ab7eb7a8a3e23a64cea92c0159796497a` freshly reviews the rescued exact NLI source `ab373839124c55a376b0e9a88ee5009fe2c7dba8`. These expected historical identifiers remain recorded without a false persistence claim. All other rescued source/audit objects must match their recorded hashes before publication.
 
 ## Live frontier and next tests
 
 The copied spatial route has paid source/refit and ordinary color-flux terms, but retains **SCF16**, the same-prior correlation of copied posterior error with actual conditional mean velocity. The ballistic route retains the **original even-row coefficient covariance** after DOP/TBC pay transformed odd/ratio/tail costs. CBF's logarithmic fine face does not pay a critical inverse-age amplification. TBG's unaudited exact correction retains this covariance at a higher spatial order.
 
-The independent occupation route now has genuine finite full brackets, exact renewal and overlapping weak diffusion limits. It still needs control of the **actual spatial occupation** (FCD) or a paid **literal source-to-normal-field Borel trace** (RMG/BTT). Weak local equilibrium, path closeness and count-weight absolute continuity alone do not supply either. The next action is a same-prior estimate of SCF16 or the surviving ballistic covariance, alongside an actual-occupation/trace test using full stable zero-PV dynamics beyond archived finite-activity countermodels.
+The independent occupation route now has genuine finite full brackets, exact renewal and overlapping weak diffusion limits. It still needs control of the **actual spatial occupation** (FCD) or a paid **literal source-to-normal-field Borel trace** (RMG/BTT). Weak local equilibrium, path closeness and count-weight absolute continuity alone do not supply either. The next action is a same-prior estimate of SCF16 or the surviving ballistic covariance, alongside an actual-occupation/trace test using full stable zero-PV dynamics beyond archived finite-activity countermodels. HST supplies all-observation descendant comparison, and WNC/WJD/NCJ supply actual weighted native work; none supplies the missing BTT trace for an unrelated Borel normal mismatch. SAC's source/age ledger remains conditional on SAC14. Preserve these distinctions when combining the new interfaces.
