@@ -2,7 +2,7 @@
 
 Fixed run: **2026-11-10 06:34:19–14:34:19 UTC** (07:34:19–15:34:19 Europe/Zurich). The exact [target](../../docs/research/TARGET.md) remains **UNRESOLVED**. These are auxiliary theorems, conditional interfaces, diagnostics and method obstructions, not a complete proof or disproof.
 
-Snapshot clock: **10:08:47 UTC**, elapsed **3h 34m 28s**. Milestones `53da06854e665ea8ccb0e83342879b0e83ee7503` and `f5a3995bbe5a3e6750c299a062128030ff100023` were pushed and verified; second tree `4909bb66967c083b9010def7d1f3110c42aae579`. A third milestone is being prepared, not claimed published here. The local executor became unavailable at the 09:55 UTC verification; GitHub remains available. Exact unpublished source/audit blobs are being recovered with expected-hash checks. A source reconstructed under different bytes requires its own explicit version and review.
+Snapshot clock: **2026-11-10 11:06:38 UTC**, elapsed **4h 32m 19s**. Milestones `53da06854e665ea8ccb0e83342879b0e83ee7503`, `f5a3995bbe5a3e6750c299a062128030ff100023` and `186ea4cec215f680d8ef797785c930de5b770f51` were pushed and independently verified. The third tree is `d8870c4943b77b85b4a4748f8b21fd650c488129`, published at 10:12:55 UTC with 24 task paths and all 5,985 other prior blobs preserved. Remote `main` is at the third milestone; the inaccessible local main/index were last synchronized at the second and must not overwrite the remote. The local executor remains unavailable after the 09:55 UTC check; GitHub and clock tools remain available. This active snapshot contains 42 current source records, including seven unaudited records. New immutable blobs are verified before publication; no fourth publication is claimed here.
 
 CHECKED / NO_GAP_FOUND means the linked written review found no gap in its stated scope; it is not formal verification. Exact source/audit hash pairs control review evidence. Frozen source headers requesting an audit are not rewritten when a later audit arrives.
 
@@ -212,6 +212,54 @@ CHECKED / NO_GAP_FOUND means the linked written review found no gap in its state
 - Matching audit: [root_audit_decaying_count_recent_phase_fidelity.md](audits/root_audit_decaying_count_recent_phase_fidelity.md), Git blob `1502d6aabfc05af9c170a8641c1fb8b27dfdc2ae`.
 - Scope and remaining obligation: Source-conditioned instantaneous overshoot and true decaying-count death give recent phase L1 fidelity uniformly in age, with all true exits retained. The fixed-fast-weight count extension is checked. The recent spatial bound remains proportional to alpha divided by age; no new source-normal trace or copied current closure follows.
 
+### FPI — CHECKED frozen experiment
+
+- Source: [frozen_all_mark_experiment_and_initial_positive_current.md](notes/frozen_all_mark_experiment_and_initial_positive_current.md), Git blob `7c211fe701e4b003838b52b2dd9523045e84c94d`.
+- Matching audit: [transport_audit_frozen_all_mark_initial_current.md](audits/transport_audit_frozen_all_mark_initial_current.md), Git blob `e61c9c669b63be70c8e76e9786fa39ad231a3fd6`.
+- Scope and remaining obligation: A consistent synthetic all-mark Poisson experiment bounds the INITIAL selected positive current by its finite-learning risk gain. No native physical/copy derivative or moving-scale telescope is proved.
+
+### BSC v2 — CHECKED full ballistic source/age payment
+
+- Source: [ballistic_recent_source_cancellation_and_full_mixture_current.md](notes/ballistic_recent_source_cancellation_and_full_mixture_current.md), Git blob `88882729ae4723847f06e644d59d3a4c33dbae9e`.
+- Matching audit: [root_audit_ballistic_recent_source_cancellation.md](audits/root_audit_ballistic_recent_source_cancellation.md), Git blob `4bdbd5f7e7609284732428b9ffec2901aa2f424a`.
+- Scope and remaining obligation: On the exact natural law, the observed recent population and literal product source differ by at most C h/tau, including the seed and every later jump. A varying h=epsilon tau^M pays the entire ballistic mixture source and age term by C epsilon without a source risk/h amplifier. The signed original even-row covariance with its retained negative square remains; v2 explicitly retains symmetric-PV pairing.
+
+### NMC v2 — CHECKED normal-cusp auxiliary obstruction
+
+- Source: [native_normal_mismatch_cusp_curvature_and_literal_birth_cost.md](notes/native_normal_mismatch_cusp_curvature_and_literal_birth_cost.md), Git blob `0b1e981f5258b62389557b2ea803902ea861cf8e`.
+- Matching audit: [transport_audit_literal_normal_cusp_cost.md](audits/transport_audit_literal_normal_cusp_cost.md), Git blob `fbb41ad08f539e3c0742af9075b3bee289cb8018`.
+- Scope and remaining obligation: For a fixed law whose occupation velocities lie in a measurable affine hyperplane, smooth PSD normal-cusp approximants incur full stable curvature/transport cost epsilon^(p-sigma); the recent equation also retains a positive literal product-birth cost divided by h. No native classical-field construction of those normal approximants is supplied. Each weighted population uses its own conditional row.
+
+### PFR — CHECKED frozen-prior method obstruction
+
+- Source: [positive_current_finite_copy_refinement_obstruction.md](notes/positive_current_finite_copy_refinement_obstruction.md), Git blob `89f3d23a049dfb2c843332b83a90841ddaf5787f`.
+- Matching audit: [root_audit_positive_current_refinement_obstruction.md](audits/root_audit_positive_current_refinement_obstruction.md), Git blob `0518127fa785d2ce987f9ccfc984d47362001b52`.
+- Scope and remaining obligation: Binary microstripes with one common increment-even row give positive selected current and FPI learning gain of order epsilon, while every fixed finite copy refinement gains only order epsilon^2. The complete signed current is negative to second order in this example. This excludes a generic positive-part refinement payment, not the native target.
+
+### NCE — CHECKED counted entropy and actual drift
+
+- Source: [counted_entropy_even_receiving_bound_and_sharp_doob_drift.md](notes/counted_entropy_even_receiving_bound_and_sharp_doob_drift.md), Git blob `29007ef3adf3fde811316d60c5235b257d13a6de`.
+- Matching audit: [independent_audit_counted_entropy_and_sharp_doob_drift.md](audits/independent_audit_counted_entropy_and_sharp_doob_drift.md), Git blob `5b58934786cfcdbcda44dfb4c46fe6fb2efd7546`.
+- Scope and remaining obligation: Counted entropy and original even receiving curvature give deficit-sensitive jump energy and actual ordinary/recent changed-field drift C D sqrt(log(e/D)), uniformly in age for the natural or each fixed fast Student law. The same optional jump sum transfers before actual changed-row compensation. All tails and true exits remain; no copied covariance is paid.
+
+### NAS v2 — CHECKED actual annular source/refit
+
+- Source: [actual_annular_jump_source_and_full_phase_refit.md](notes/actual_annular_jump_source_and_full_phase_refit.md), Git blob `4f1a24150d2e38d6c73bddc33854e0d3f0b4718b`.
+- Matching audit: [root_audit_actual_annular_source_full_phase.md](audits/root_audit_actual_annular_source_full_phase.md), Git blob `5d36471a1969c08a1530819b61bbb8a0b797ae89`.
+- Scope and remaining obligation: Actual annular jumps yield a same-law inverse-intensity source with all-observation TV error C delta^(sigma/2) h^(-1/2). For copies with verified physical-velocity Taylor bounds, the full source costs C[delta^(sigma/2)h^(-3/2)+delta^2/(h ell^2)]. Its receiver approaches the identity, not a broad product receiver; no unbounded-work or covariance transfer follows. V2 excludes unsupported updated-history Taylor substitutions.
+
+### NMS — CHECKED order-dependent native drift
+
+- Source: [native_mark_split_and_order_dependent_doob_drift.md](notes/native_mark_split_and_order_dependent_doob_drift.md), Git blob `dd50b8948b8b2512961c1e24f83f2c74c042882b`.
+- Matching audit: [root_audit_native_mark_split_drift_rates.md](audits/root_audit_native_mark_split_drift_rates.md), Git blob `7046edaa8e95cac95fa1aa56986cde156482ef55`.
+- Scope and remaining obligation: A native small/large mark split improves the actual mixture changed-field drift to C D Phi_sigma(D): Phi=1 for sigma<1, 1+log log(e/D) at sigma=1, and [log(e/D)]^(1-1/sigma) for sigma>1. The estimate is integrated, for fixed bounded velocity-Lipschitz multipliers, with full tails and native order. Rough coefficient covariance and literal normal trace remain.
+
+### SFR v2 — CHECKED signed frozen-prior method obstruction
+
+- Source: [nonuniform_density_signed_current_refinement_obstruction.md](notes/nonuniform_density_signed_current_refinement_obstruction.md), Git blob `0f7147e2882bfee47f10c80b645d672b03ada6af`.
+- Matching audit: [root_audit_nonuniform_density_signed_refinement.md](audits/root_audit_nonuniform_density_signed_refinement.md), Git blob `516f3ecb324f7a922df3a7bfefbf16b695adf3ef`.
+- Scope and remaining obligation: A nonuniform common density gives a positive COMPLETE natural/TBC frozen signed current of order epsilon while every fixed finite copy-refinement risk drop is O(epsilon^2). V2 realizes this on the real line with one fixed compact spatial prior and all velocity moments. It excludes a generic signed-refinement payment, but constructs neither a positive-age BSC mixture nor a field with the native fixed-horizon work bounds.
+
 ## Preserved versions, inherited inputs and provenance
 
 The preceding [9 November source index](../2026-11-09-signed-current/SOURCE_INDEX.md) remains frozen, Git blob `b3cb4e2e7d20971cb5187a852bc8a5867e6491d1`. It contains the exact inherited DCA, CPB, RPT/ERN and NOC interfaces. Each current proof identifies its load-bearing sources and assumptions.
@@ -222,14 +270,22 @@ The preceding [9 November source index](../2026-11-09-signed-current/SOURCE_INDE
 
 - [ordinary_recent_mixture_native_copied_source_and_uniform_moments_v1.md](versions/ordinary_recent_mixture_native_copied_source_and_uniform_moments_v1.md), Git blob `51e269ea8fb6e6f7dfc7bf9e7a33836274985475`.
 
+- [ballistic_recent_source_cancellation_and_full_mixture_current_v1.md](versions/ballistic_recent_source_cancellation_and_full_mixture_current_v1.md), Git blob `092c9d8ddaf50ac85d4d0bca5cac29a160d6bea1`.
+- [native_normal_mismatch_cusp_curvature_and_literal_birth_cost_v1.md](versions/native_normal_mismatch_cusp_curvature_and_literal_birth_cost_v1.md), Git blob `9d9bccbba98e922c05f21c6d2860f2916e4b6ea0`.
+- [actual_annular_jump_source_and_full_phase_refit_v1.md](versions/actual_annular_jump_source_and_full_phase_refit_v1.md), Git blob `f94d710216e1a7839702462371cc76e854f4a473`.
+
+- [nonuniform_density_signed_current_refinement_obstruction_v1.md](versions/nonuniform_density_signed_current_refinement_obstruction_v1.md), Git blob `dde1a17c0fbe7fcbe4cc45c12f6ccfe4045837e1`.
+
 Original navigation is preserved under [inherited](inherited/). The [exact sparse recovery record](provenance/repository_reconstruction.md) records full base-tree and commit preservation. The [materialization helper](provenance/materialize_connector_blob.py) verifies exact fetched bytes and refuses to overwrite edited work.
 
 ## Runtime recovery exceptions
 
-The original unpublished BLC note had expected blob `008154d8f716ebb11df9303315b7307e3bb93756`; its exact bytes were inaccessible after runtime loss and were not found remotely during recovery. BLC v2 above is an explicitly new reconstruction, not a byte-identical rescue; no version-1 file is fabricated. The earlier NLI audit had expected blob `540c759102bbe703bbde7df1d229982b55d2d32c`; its bytes were likewise unavailable. The new audit `9f1f3c8ab7eb7a8a3e23a64cea92c0159796497a` freshly reviews the rescued exact NLI source `ab373839124c55a376b0e9a88ee5009fe2c7dba8`. These expected historical identifiers remain recorded without a false persistence claim. All other rescued source/audit objects must match their recorded hashes before publication.
+The original unpublished BLC note had expected blob `008154d8f716ebb11df9303315b7307e3bb93756`; its exact bytes were inaccessible after runtime loss and were not found remotely during recovery. BLC v2 above is an explicitly new reconstruction, not a byte-identical rescue; no version-1 file is fabricated. The earlier NLI audit had expected blob `540c759102bbe703bbde7df1d229982b55d2d32c`; its bytes were likewise unavailable. The new audit `9f1f3c8ab7eb7a8a3e23a64cea92c0159796497a` freshly reviews the rescued exact NLI source `ab373839124c55a376b0e9a88ee5009fe2c7dba8`. These expected historical identifiers remain recorded without a false persistence claim. All other source/audit objects rescued for the third milestone matched their recorded hashes before publication. The exceptions above remain historical provenance.
 
 ## Live frontier and next tests
 
-The copied spatial route has paid source/refit and ordinary color-flux terms, but retains **SCF16**, the same-prior correlation of copied posterior error with actual conditional mean velocity. The ballistic route retains the **original even-row coefficient covariance** after DOP/TBC pay transformed odd/ratio/tail costs. CBF's logarithmic fine face does not pay a critical inverse-age amplification. TBG's unaudited exact correction retains this covariance at a higher spatial order.
+BSC now pays the complete BALLISTIC mixture source and varying-age term by C epsilon, uniformly down to a positive fine floor, using the literal product birth and all actual later jumps. NAS supplies a different same-law annular source with its own paid copied equation; its near-identity receiver must not replace the broad product source. NCE/NMS sharpen actual native-field work. None estimates the **original even-row coefficient covariance together with its negative square** on the evolving native ballistic prior.
 
-The independent occupation route now has genuine finite full brackets, exact renewal and overlapping weak diffusion limits. It still needs control of the **actual spatial occupation** (FCD) or a paid **literal source-to-normal-field Borel trace** (RMG/BTT). Weak local equilibrium, path closeness and count-weight absolute continuity alone do not supply either. The next action is a same-prior estimate of SCF16 or the surviving ballistic covariance, alongside an actual-occupation/trace test using full stable zero-PV dynamics beyond archived finite-activity countermodels. HST supplies all-observation descendant comparison, and WNC/WJD/NCJ supply actual weighted native work; none supplies the missing BTT trace for an unrelated Borel normal mismatch. SAC's source/age ledger remains conditional on SAC14. Preserve these distinctions when combining the new interfaces.
+FPI controls an initial positive current through a frozen synthetic learning experiment. PFR excludes a generic positive-part linear payment by any fixed finite refinement of the original copy. SFR extends this obstruction to the complete signed current with a nonuniform density, including one fixed compact real-line prior. A successful current estimate must retain native physical compatibility, the complete signed cancellation and its actual changing prior. The spatial-only route still retains **SCF16**, the copied posterior error correlated with actual conditional mean velocity.
+
+The occupation route still needs **actual spatial occupation UI** for FCD's fixed decoder or a paid **literal source-to-normal-field Borel trace**. NMC shows precisely that normal-cusp approximation is expensive under the full stable row and retains the literal source cost. The next trace action is a native construction or estimate that can pay this cost using the classical field; WJD/NMS bounds do not apply automatically to an unrelated Borel normal. Weak local equilibrium, path closeness and positive-age count-weight domination do not provide that bridge. The exact target remains unresolved.
