@@ -1,48 +1,61 @@
 # Research checkpoint — active continuation, 13 November 2026
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new authorized eight-hour window ACTIVE.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new eight-hour window ACTIVE.
 
 ## Execution and repository
 
-- Repository: `lukasniebel/nonlocal_kinetic_KrylovSafonov`; local root `/workspace/scratch/3283b20677bb/nonlocal_kin_krylov`.
-- Branch/upstream: `main` / `origin/main`; initial head `0694a20196ec0978d1de913310c95913aa6f8861`, full tree `8fe67f7b2933eb86cfb1337916fca57909d820cc`.
-- Initial working state: no existing usable checkout; an exact sparse checkout was reconstructed from the GitHub connector. All 6,122 initial blob references, modes and paths remain in the index and base trees. Materialized files are verified against their blob hashes. No unrelated modifications were present. Missing historical blobs are not deletions.
-- GIT_SYNC: COMMIT_AND_PUSH, authorized for task-owned research. Use non-force upstream updates and inspect concurrency before publication. This initial continuation checkpoint is local, not yet committed or pushed.
-- Observed start: **2026-11-13 09:14:57 UTC** (10:14:57 Europe/Berlin).
-- Fixed deadline: **2026-11-13 17:14:57 UTC** (18:14:57 Europe/Berlin).
-- The explicit eight-hour PROJECT_WINDOW_BUDGET governs the repeated four-hour prose. This is a new window; all older deadlines are historical. Preserve this deadline across resumptions of this run.
-- Actual capabilities: working executor, GitHub read/write connector, clock, web retrieval and three real parallel workers. No background continuation after a final response is promised.
+- Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov; branch main, upstream origin/main.
+- Local root: /workspace/scratch/3283b20677bb/nonlocal_kin_krylov.
+- Initial head: 0694a20196ec0978d1de913310c95913aa6f8861; full base tree 8fe67f7b2933eb86cfb1337916fca57909d820cc. An exact sparse checkout was reconstructed with all 6,122 initial blob references, modes and paths preserved; its initial working state was clean.
+- Last independently verified publication before this snapshot: 153b1048ac0a8241c51118c65368438d2e5894ab, tree 503773f8e8c1b98da6593474e353e3d0e9740f82. This mathematical milestone is assembled on that complete base. Inspect the remote head before later writes; use non-force updates.
+- GIT_SYNC: COMMIT_AND_PUSH, explicitly authorized for task-owned research. The initial checkpoint was pushed and independently verified. Current proof/audit objects are uploaded and listed in the current source index; their containing milestone commit is verified after publication.
+- Observed start: **2026-11-13 09:14:57 UTC**, 10:14:57 Europe/Berlin.
+- Fixed deadline: **2026-11-13 17:14:57 UTC**, 18:14:57 Europe/Berlin. The explicit eight-hour budget governs the repeated four-hour prose. Never reset this deadline during this run.
+- Latest observed clock used for this snapshot: **2026-11-13 09:49:17 UTC**, elapsed **34m 20s**. Work is continuing.
+- Actual runtime event: a worker's fresh clock/pwd check at 09:31:52 UTC found no usable executor; the platform subsequently marked the environment unavailable and the root's fresh pwd failed too. GitHub, clock and three real research workers continue to function. The executor outage is not presently a stopping boundary.
+- No background continuation after a final response is promised.
 
-## Exact authority and compact contract
+## Exact authority and contract
 
-Authority: the complete marked block in `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, identical to `docs/research/TARGET.md` and the retained block below. The marker block was compared exactly at launch. The target's original HTML-space escapes and all quantifiers are retained.
+The complete marked block comes from launch_message.txt, blob 524f80602f92cc3a7529e4dff5a6d3a849de0c50, and matches docs/research/TARGET.md exactly. Its marker-block SHA256 is 6471c5b268738d6b7e19b5de5acaef919cb66a382863228ea0baac238ef8ce64. It remains verbatim below, including original formatting.
 
-For every fixed `(d,s,lambda,Lambda)`, establish one positive exponent and finite constant, depending only on that tuple, for all specified classical solutions and measurable increment-even stable-comparable kernels. A refutation needs one fixed tuple defeating every positive exponent and finite constant. Retain the Euclidean norm, global velocity bound, full receiving tails, bounded source, true exits, original classical hypotheses and native order of limits. Increment evenness is not source–receiver symmetry.
+For each fixed (d,s,lambda,Lambda), the target asks for some positive Euclidean Hölder exponent and finite constant uniform over all specified classical solutions and measurable increment-even stable-comparable kernels. A refutation must defeat EVERY positive exponent for ONE fixed tuple. Retain the global velocity sup norm, bounded source, full receiving tails, true exits, original classical hypotheses and native limiting order. Increment evenness is not source–receiver symmetry.
 
-## Inherited supported frontier
+## Current supported results
 
-Read the preserved [previous checkpoint](research/2026-11-13-continuation/inherited/checkpoint.md) and the frozen [10 November source index](research/2026-11-10-transport/SOURCE_INDEX.md) for exact sources and matching scoped audits.
+Exact sources and version-bound audits are in [SOURCE_INDEX](research/2026-11-13-continuation/SOURCE_INDEX.md). Scoped written review is not formal verification.
 
-- LFB/GAC: fixed-age integrated logarithmic Brier-risk budget and a conditional closing theorem when the actual current amplification has divergent reciprocal integral. The actual heterogeneous-current bound GAC8/LFB22 is unproved.
-- CPB/RRP: pointwise classical folded work on each permitted common actual law, with cumulative even-row perturbation margin. Full tails, true exits and fixed-j limits are essential.
-- NPC/FCG/NPE/AFT: controlled adaptive-reset laws with native work, source and counted-entropy estimates. Their complete filtered sender and ballistic birth remain explicit; mixing is unproved.
-- SOT/ANS: additive-reference two-time overlap and paid native adjoint component. No actual/reference occupation domination is available.
-- PAV v2: conditional simultaneous folded work given a suitable classical adjoint and paid residual on the new law. Prior checkpoint left a constant-small-jump modified-baseline construction unproved.
+- **MBA:** the previous modified-baseline probe is now supplied. At fixed classical j, a constant small-mark core and smooth finite-activity remainder give a bounded classical adjoint. The correct original-law spatial initialization is sublinear; a later U-control pays W/U work on one actual law. Derivative and cutoff uniformity are NOT proved.
+- **IRB:** a Bellman envelope of one common integrated spatial reward pays curvature on the UNCHANGED qhat baseline. Fixed-j continuity and a monotone limit remove the inner control cutoff, giving full centered curvature and full jump energy on that same law. The limit is a bounded continuous supermartingale field, not an asserted classical transport solution. Its baseline still depends on j and rho.
+- **SBA:** literal qnew product births followed by complete qhat descendants have a small spatial-terminal decoder error and therefore small colored overlap. Its matching audit supplies the elementary fixed-core exponential lower bound; the dependence on rho remains unpaid.
+- **CSO:** a full actual constant-core natural law has a source minorant with a common endpoint-weighted kernel. In the explicit scalar Cauchy striped-array setting, optimizing source/age windows yields the necessary cost c omega epsilon^2. The compatible alpha/tau/core diagonal and native array realization remain extra unproved premises.
+- **NPD:** the actual even-row power current is bounded by a coefficient convex defect with a genuine gamma−1 factor. The required density-ratio bound follows from positivity, not a global density assumption. The physical mark diagonal remains.
+- **SMT/NMV:** an actual torus-projected stationary kinetic example defeats one positive normalized-mark telescope, and the exact variation of the normalized mark law is 2−sigma. Its uncontrolled endpoint debit yields a power loss. These are method limitations, not counterexamples to the target or to a signed native bound.
 
-Scoped written audits are not formal verification. Frozen-prior current examples, source covariance, weak diffusion limits and one-bit spatial freezing do not resolve the exact target.
+WFC is a frozen but as-yet unaudited weighted-future-copy calculation. It claims a useful convolution order at the cost of a worse physical clock; retain all restrictions until reviewed.
 
-## Active research and actual worker state
+The inherited LFB/GAC conditional criterion, CPB/RRP native work, NPC/FCG/NPE/AFT controlled-law package and their precise limitations remain available through the frozen [10 November index](research/2026-11-10-transport/SOURCE_INDEX.md). No complete solution has been obtained.
 
-1. `/root/smooth_baseline`: execute modified-baseline construction, local Duhamel regularity, buffered pointwise residual and subsequent classical-test control. A pointwise small-mark repair has been derived; a full written candidate and audit remain pending.
-2. `/root/current_bound`: derive the actual heterogeneous-current bound or a precise native obstruction. The new comparison probe examines whether the local kinetic coefficient-posterior telescope has a stable-kernel analogue; no external theorem is imported into the target.
-3. `/root/native_communication`: same-law two-time receiving/overlap from actual product sources and full chronology, distinct from the current and adjoint-regularization mechanisms.
-4. `/root`: target fidelity, preservation, independent reconstruction, cross-route synthesis and further substantive tests.
+## Live obligations and next action
 
-## Next executable action and remaining obligations
+1. Use IRB's same-baseline nonnegative Bellman loss or paired upper/lower values to derive a receiving/communication statement uniform in the ORIGINAL baseline regularization. The eliminated inner control cutoff must not be confused with that earlier baseline cutoff.
+2. Alternatively produce a legally ordered quantitative core/error diagonal for CSO, or a minorization mechanism that survives arbitrarily small cores. Individual derivative bounds do not supply that diagonal.
+3. The actual heterogeneous-current estimate GAC8/LFB22 remains open, with the complete sender, half common defect, actual source and physical chronology. A positive per-mark energy telescope cannot be substituted.
+4. The spatial-only route still needs its signed transport estimate; actual spatial occupation uniform integrability or a paid literal normal trace remains absent.
+5. Audit each new source before treating it as checked. A derivative-free full-phase Lp occupation theorem for arbitrary rows must not be assumed; inherited CSI/FIS counterexamples retain their proper scope.
 
-Freeze and independently audit the modified-baseline classical-adjoint construction, including its initialization on the correct law. Then test whether this additional native test-field work yields quantitative communication rather than merely another conditional ledger. In parallel, attack GAC8/LFB22 using actual chronology and the full retained half common defect.
+NEXT_ACTION: test whether paired integrated-reward Bellman values produce a genuine new source trace or nonnegative current potential. In parallel pursue the all-mark gray-band regularization probe and a bounded-label current mechanism. A quantitative overlap or a rigorously new obstruction is required; another change of notation is not closure.
 
-The target remains unresolved. A successful smooth-baseline construction alone is not a solution. The exact remaining closing alternatives are an admissible actual heterogeneous-current envelope, same-law two-time overlap, SCF16 on the spatial route, or actual spatial occupation uniform integrability/paid literal normal trace. Preserve old failures and revisit only with a new premise.
+## Actual workers and preservation
+
+- /root: IRB construction, CSO/MBA independent reconstruction, proof synthesis and sole branch publication.
+- /root/smooth_baseline: MBA/SBA and IRB independent audit; now testing gray-band all-mark regularization.
+- /root/current_bound: NPD/SMT/NMV and weighted-copy calculations; now bounded-label current mechanisms.
+- /root/native_communication: CSO, SBA and SMT/NMV audits; now core-independent source communication.
+
+All current note/audit objects in the index are stored in GitHub. MBA, NPD, SMT and the NPD audit match their exact pre-outage local hashes. Connector-only notes do not imply local filesystem writes. One earlier local root audit, 3f9e897d63f669b33953326558b5f1f9b07c55b0, awaits exact-byte recovery if the executor returns; a separate complete connector-written review fc7ac2971b11bbc63cb9090c5158552fed26e34f binds the same MBA source and is explicitly distinguished.
+
+The original README, SUMMARY and checkpoint are preserved in research/2026-11-13-continuation/inherited/. No historical proof, catalog, branch or unrelated blob is removed. The local checkout remains at the last synchronized initial checkpoint while later connector commits advance the remote; do not overwrite the newer remote from that stale checkout.
 
 ## Exact target (unchanged)
 

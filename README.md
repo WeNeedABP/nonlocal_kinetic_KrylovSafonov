@@ -1,30 +1,34 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**Active research window: 13 November 2026, 09:14:57–17:14:57 UTC. Target unresolved.**
+**Active window: 13 November 2026, 09:14:57–17:14:57 UTC. Target unresolved.**
 
 ## Problem and authority
 
-Prove or refute a uniform interior **Euclidean Hölder estimate** for bounded classical kinetic equations with arbitrary measurable, increment-even, stable-comparable kernels. The complete authoritative statement is [TARGET](docs/research/TARGET.md), copied exactly from [launch_message.txt](launch_message.txt) and retained in [checkpoint.md](checkpoint.md). Constants may depend only on the fixed tuple `(d,s,lambda,Lambda)`. A refutation must defeat every positive exponent for one fixed tuple.
+Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded classical kinetic equations with arbitrary measurable, increment-even, stable-comparable kernels. The complete authoritative statement is [TARGET](docs/research/TARGET.md), copied exactly from [launch_message.txt](launch_message.txt) and retained in [checkpoint.md](checkpoint.md). A refutation must defeat every positive exponent for one fixed structural tuple.
 
 ## Research map
 
 | File | Purpose |
 |---|---|
-| [checkpoint.md](checkpoint.md) | Fixed active deadline, exact target, live obligations and publication state |
-| [SUMMARY.md](SUMMARY.md) | Current source map, scopes and exact hashes |
-| [Current work](research/2026-11-13-continuation/README.md) | This window's proofs, probes and audits |
-| [10 November source index](research/2026-11-10-transport/SOURCE_INDEX.md) | 80 inherited result records and matching source/audit pairs |
-| [Previous handoff](research/2026-11-13-continuation/inherited/checkpoint.md) | Complete previous frontier and the unfinished modified-baseline probe |
-| [Approaches](docs/research/APPROACHES.md), [open obligations](docs/research/OPEN_PROBLEMS.md) | Earlier mechanisms, precise failures and reopening conditions |
+| [checkpoint.md](checkpoint.md) | Exact target, fixed deadline, live obligations and publication state |
+| [SUMMARY.md](SUMMARY.md) | Concise current source map |
+| [Current source index](research/2026-11-13-continuation/SOURCE_INDEX.md) | Exact new source/audit pairs and limitations |
+| [10 November index](research/2026-11-10-transport/SOURCE_INDEX.md) | Inherited results, proofs and audits |
+| [Previous handoff](research/2026-11-13-continuation/inherited/checkpoint.md) | Complete prior frontier, preserved unchanged |
+| [Approaches](docs/research/APPROACHES.md) | Earlier failures and precise reopening conditions |
 
-## Strongest inherited results and limits
+## Strongest supported progress
 
-**LFB/GAC** give a bounded integral of actual fixed-age Brier risk over logarithmic copy scales and a conditional closing criterion for current amplifications with divergent reciprocal integral. **The actual heterogeneous-current estimate is unproved.**
+**IRB removes the inner control cutoff on one unchanged baseline law.** An integrated-reward Bellman envelope has paid full centered curvature, full jump energy and small bit error. Its fixed-j monotone limit is continuous and yields a bounded supermartingale. Uniformity in the earlier baseline regularization and a classical transport derivative of that limit are not proved.
 
-**CPB/RRP** pay original classical folded work on each permitted common actual law. **NPC/FCG/NPE/AFT** extend native work to controlled reset laws, retaining their changed sender, source and ballistic birth. **SOT/ANS** isolate an actual two-time overlap/occupation gap. **PAV v2** is a conditional classical-adjoint calculation; it does not construct that adjoint or establish overlap.
+**MBA supplies the prior adjoint-construction gap.** Its legitimate classical backward value has correct original-law initialization and simultaneous native work. **SBA/CSO** turn actual product births into precise spatial overlap gates. CSO gives a polynomial core-size cost in its stated scalar Cauchy array; the required native/core diagonal remains unproved.
 
-Parked shortcuts include frozen-prior positivity promoted to a native counterexample, source covariance promoted to occupation covariance, close paths tested against changing Borel decoders, and weak diffusion limits without a paid spatial trace. Their exact scopes and supporting arguments remain in the historical indexes.
+**NPD retains a genuine small exponent factor in the nonlocal power current.** The physical mark diagonal remains. **SMT/NMV** show why one positive normalized-mark telescope fails, even on an actual stationary projected law; those examples do not refute the target.
 
-## Current bottleneck and next action
+The inherited **LFB/GAC** integrated fine-risk criterion remains conditional on the complete actual heterogeneous-current estimate. Scoped written audits are not formal verification.
 
-Execute and audit the prior modified-baseline probe: make the smallest marks constant, smooth the finite-activity remainder, and construct the classical adjoint with the full buffered residual and correct-law initialization. Use any resulting test-field work to attack actual communication. In parallel, seek GAC8/LFB22 for the complete heterogeneous sender minus the retained half common defect. No complete solution is presently claimed; fresh results will be added only with explicit assumptions and matching review evidence.
+## Bottleneck and next concrete action
+
+Exploit IRB's nonnegative Bellman loss or paired values to obtain receiving/communication uniform in the original baseline cutoff, or prove GAC8/LFB22 with the full sender, half defect, true source and chronology. A fixed-cutoff density lower bound alone is insufficient. Frozen-prior counterexamples, source covariance, close paths against changing Borel decoders and weak diffusion limits retain their previously recorded limitations.
+
+The executor became unavailable during the active window. Research and preservation continue through working GitHub and clock tools; this is not a final handoff. The [checkpoint](checkpoint.md) records exact persistence and recovery status.
