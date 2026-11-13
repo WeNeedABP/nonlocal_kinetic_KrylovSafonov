@@ -526,3 +526,107 @@ is small in weighted L2, and its own covariance is close to C_eta in
 weighted L1, with an explicit small exceptional set. The transport current
 is Ch/rho^2. Its exact 1/h source and changing-copy derivative remain;
 the ordinary parent's pressure cannot be replaced by this recent pressure.
+
+## AFRP — checked at its stated auxiliary scope
+
+Source: [native_affine_regression_potential_and_common_flux_cancellation.md](notes/native_affine_regression_potential_and_common_flux_cancellation.md),
+f31a2356620d6f3e968296b109cfd0504fb1183f.
+Scoped audit: [independent_audit_affine_regression_current_and_value_faces.md](audits/independent_audit_affine_regression_current_and_value_faces.md),
+ef6b3b051c02868c3549f9d5d43ebafac80e0655.
+Affine prediction cancels the first common transport term exactly. NDP pays the full physical mean against its actual quadratic bracket. Fine risk and a degree-uniform full-joint coarse floor are retained; the next transport moment remains.
+
+## PGRS — checked at its stated auxiliary scope
+
+Source: [polynomial_regression_student_score_and_degree_gain.md](notes/polynomial_regression_student_score_and_degree_gain.md),
+3c8c348a7e3b15516f1748669c431284c87ee92b.
+Scoped audit: [independent_audit_polynomial_regression_student_score_and_global_legality.md](audits/independent_audit_polynomial_regression_student_score_and_global_legality.md),
+082a9fb4e49e19aefd229ac1caafc0d0e1c008e4.
+The exact Student score replaces the spatial derivative by a conditional polynomial projection, including the fixed Gaussian error. Transport becomes a centered multiplication operator paired with the next-degree projection gain. Fixed-degree global legality uses the stated 4N+2 moments.
+
+## RKU — checked at its stated auxiliary scope
+
+Source: [reproducing_kernel_uniform_natural_polynomial_generator.md](notes/reproducing_kernel_uniform_natural_polynomial_generator.md),
+8b01af2e73168634b05d9cdff1469b252cb72211.
+Scoped audit: [root_audit_reproducing_kernel_uniform_polynomial_generator.md](audits/root_audit_reproducing_kernel_uniform_polynomial_generator.md),
+fd08fbf39af69372cc00ead43ad46fd4958fc223.
+One Schwartz reproducer gives |L_Q P|^2<=C_n Gamma_QP uniformly over every admissible polynomial degree in ONE fixed dimension. The moment ceiling and dimension dependence remain. Fixed-band graph-norm passage is not justified.
+
+## RGT — checked at its stated auxiliary scope
+
+Source: [global_raising_operator_form_of_polynomial_transport.md](notes/global_raising_operator_form_of_polynomial_transport.md),
+ce5264a2e26769d4514cd6e10f24a6d9eeaa38ff.
+Scoped audit: [root_audit_global_raising_operator_transport.md](audits/root_audit_global_raising_operator_transport.md),
+72c3ff7869ae24b3d58eed46b5d7bb4bf29eaa38.
+The same transport also equals -2 E[R S dot (Id-Pi_N)(Dg_N)] after global output integration. Only the top degree raises. A summed full-energy comparison controls degree increments, but no raising estimate is proved.
+
+## PCB — checked at its stated auxiliary scope
+
+Source: [polynomial_native_counts_and_same_bellman_additive_scale_work.md](notes/polynomial_native_counts_and_same_bellman_additive_scale_work.md),
+baf9ee27beb960309a751597b31b319747d9d51a.
+Scoped audit: [root_audit_polynomial_native_counts_same_bellman.md](audits/root_audit_polynomial_native_counts_same_bellman.md),
+ff38685e8cb9e79a692e765496ee33df6e2736ba.
+Fixed polynomial count induction and tag-blind kth-event splices give SAME-F literal additive receivers, final normalized curvature/bracket/kinetic variation and recent fidelity uniformly in the growing additive rate. Instantaneous recent work still costs alpha/h.
+
+## SFS — checked at its stated auxiliary scope
+
+Source: [critical_additive_source_field_substitution_and_full_square.md](notes/critical_additive_source_field_substitution_and_full_square.md),
+0ba6a62b797c85d86301aca4c83c732579cd61a1.
+Scoped audit: [root_audit_critical_additive_source_field_substitution.md](audits/root_audit_critical_additive_source_field_substitution.md),
+0f3f7f9f5e0dddc4e146e9315fa772e0190a8569.
+A receiving-F to parent-F substitution costs sqrt(alpha)/(h sqrt(kappa)); at h~tau and kappa h~1 it is integrable. The exact source retains (Var_recent-Var_ordinary)/h, the convolution debit, source refit, and the ENTIRE physical square.
+
+## LCT — checked at its stated auxiliary scope
+
+Source: [local_count_tilts_and_pointwise_critical_source_fidelity.md](notes/local_count_tilts_and_pointwise_critical_source_fidelity.md),
+78fe9efaf48416da618348d26535321e1beffd5a.
+Scoped audit: [root_audit_local_count_tilts_pointwise_fidelity.md](audits/root_audit_local_count_tilts_pointwise_fidelity.md),
+d7d57fe76e1ed679720351537a421272a92a23df.
+A past-window even-channel tilt, switched off before optimal continuation, gives pointwise SAME-F/U recent error C alpha[1+(kappa h)^-1]. At critical age it is O(alpha). Conditional FUTURE work inherits it; instantaneous work and posterior refits do not.
+
+## MCS — checked at its stated auxiliary scope
+
+Source: [common_poisson_marking_and_moving_critical_source_fine_budget.md](notes/common_poisson_marking_and_moving_critical_source_fine_budget.md),
+97c7fe17997ca77370752b28ca7d6184cc2b39a2.
+Scoped audit: [independent_audit_common_poisson_fine_budget_and_quadratic_scale_mixture.md](audits/independent_audit_common_poisson_fine_budget_and_quadratic_scale_mixture.md),
+d3c220d413af93cc306d7173d95b151e03e6f9a5.
+All scales are overlapping thinnings of one actual constant Poisson core. Its pathwise scale envelope A_Z<=C Z+R, with exponential R tail, permits the SAME ordinary decoder's correlated random threshold. This proves the actual moving critical-source fine budget.
+
+## QSM — checked at its stated auxiliary scope
+
+Source: [actual_scale_mixture_quadratic_prior_posterior_comparison.md](notes/actual_scale_mixture_quadratic_prior_posterior_comparison.md),
+50a030406fc80379be6cd7842c950f0928539442.
+Scoped audit: [independent_audit_common_poisson_fine_budget_and_quadratic_scale_mixture.md](audits/independent_audit_common_poisson_fine_budget_and_quadratic_scale_mixture.md),
+d3c220d413af93cc306d7173d95b151e03e6f9a5.
+The UNREVEALED scale mixture has full-prefix chi-squared distance C/Z to ordinary mu and squared common-field posterior refit C/Z under BOTH actual priors. Its moving fine budget is bounded. Revealing scale forfeits this full-prior comparison; no product prior is substituted.
+
+## HBA — checked at its stated auxiliary scope
+
+Source: [hidden_birth_absolute_time_current_and_positive_source_face.md](notes/hidden_birth_absolute_time_current_and_positive_source_face.md),
+1a995bcfbe23f20babad874b4c5dd4c7a3b847aa.
+Scoped audit: [independent_audit_hidden_birth_absolute_time_current.md](audits/independent_audit_hidden_birth_absolute_time_current.md),
+90822cf86b4e18a1386898c3f89beefbb3c06d9f.
+Original S can be hidden on a COMMON physical-time population, with literal +B_t inflow. Reverse risk has the favorable -E_B(I-g)^2 source, uniformly positive for every predictor on the true birth strip. The source replaces the coarse endpoint; no later joint coarse floor or coarea theorem is assumed.
+
+## BMT — checked at its stated auxiliary scope
+
+Source: [bridge_moment_closure_scale_and_count_cost.md](notes/bridge_moment_closure_scale_and_count_cost.md),
+7febc7cc5a0fd2749a0d811c21143d2a77765926.
+Scoped audit: [root_audit_bridge_moment_scale_and_count_cost.md](audits/root_audit_bridge_moment_scale_and_count_cost.md),
+f0085ea9432397e6aab8c1aa2b0c3e9b60ee44f3.
+Actual fixed-count bridge moments are close to broad product pressure at copied scales rho>>1/R when n~R^2. The available conditioning constant has log(1/p)>=cR^2 log R, while the resolved log interval is only O(log R). This is a failure of those upper bounds, not a lower bound on actual risk.
+
+## USL — checked at its stated auxiliary scope
+
+Source: [unrevealed_scale_source_stable_debit_and_rate_weighted_commutator.md](notes/unrevealed_scale_source_stable_debit_and_rate_weighted_commutator.md),
+25f466de084627b10a7087f61869d71e3cbd862d.
+Scoped audit: [root_audit_unrevealed_scale_source_signed_gate.md](audits/root_audit_unrevealed_scale_source_signed_gate.md),
+e4e3693229b33480ddf896c10f01b87c177c30c0.
+The complete mixture current has a coefficient-one normalization boundary, a genuine truncated stable source debit, the full physical square, and an exact rate-weighted commutator including its initial layer. The rate-weighted death prior does not self-average. USL20 is the explicit unpaid signed gate.
+
+## SPC — checked at its stated auxiliary scope
+
+Source: [subexponential_ground_state_uniform_polynomial_current.md](notes/subexponential_ground_state_uniform_polynomial_current.md),
+1e1b06e24fc87de902e1325ee228a517ba72051d.
+Scoped audit: [independent_audit_subexponential_combined_polynomial_current.md](audits/independent_audit_subexponential_combined_polynomial_current.md),
+3a29c1e0905034fa5076f0f29f3d6a774a54cfdd.
+A fixed subexponential ground state and Gevrey reproducer give a degree-independent upper bound for the COMPLETE nonconservative polynomial squared-loss current, retaining small energy and large receiving loss. All endpoint moments exist. The large natural rate cancels with reaction before integration; global regression passage and transport are not proved in this source.

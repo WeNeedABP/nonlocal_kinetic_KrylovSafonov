@@ -10,8 +10,8 @@ Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded 
 
 | File | Purpose |
 |---|---|
-| [checkpoint.md](checkpoint.md) | Exact target, fixed deadline, live obligations and publication state |
-| [SUMMARY.md](SUMMARY.md) | Concise supported-result map |
+| [checkpoint.md](checkpoint.md) | Exact target, fixed deadline, obligations and publication state |
+| [SUMMARY.md](SUMMARY.md) | Supported-result map |
 | [Current source index](research/2026-11-13-continuation/SOURCE_INDEX.md) | Exact proofs, audits and restrictions |
 | [10 November index](research/2026-11-10-transport/SOURCE_INDEX.md) | Inherited native-current and trace arguments |
 | [Previous handoff](research/2026-11-13-continuation/inherited/checkpoint.md) | Preserved prior frontier |
@@ -19,16 +19,16 @@ Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded 
 
 ## Strongest supported progress
 
-**NLA/NGB/NKT** provide a classical harmonic reward field and a continuous Bellman field on the actual natural law, with linear O(alpha) native fidelity, full jump work and a paid continuous kinetic variation remainder. **HVR/HPA/HSF/HPT** retain the complete conditional-variance square, pay its recent harmonic cost, and transfer the exact finite-age potential through tight scalar clocks.
+**NLA/NGB/NKT** give actual natural-law harmonic/Bellman fields with linear native fidelity, full jump work and a paid kinetic variation remainder. **HVR/HPA/HSF/HPT** retain the full variance square and exact source commutator.
 
-**NML/NDP** give sharp natural path moments, a target-preserving fixed dimension lift, and full drift/covariance pressure estimates. **SAC/FBR** supply actual small additive channels and fixed-count broad reset bridges with linear native calibration. **RMP** compares recent velocity moments after a spatial copy. Exact hypotheses and written audits are in the source index; none supplies the missing communication estimate.
+**AFRP/PGRS/RKU/RGT** now give a complete fixed-degree regression interface: leading transport cancels, an exact Student-score projection replaces spatial derivatives, and one physical constant works across admissible degrees in a fixed dimension. The remaining multiplication/raising operator is explicit. **SPC** supplies a separate fixed-dimensional, all-moment, degree-independent *combined* nonconservative physical inequality; its global regression passage remains open in that source.
+
+**PCB/LCT/MCS/QSM** give same-field critical-age work, pointwise recent fidelity, an actual moving-source logarithmic fine budget, and a quadratic comparison of the unrevealed scale mixture to ordinary mu. **HBA** legally hides original birth time while retaining physical time and a positive literal birth-source obligation.
 
 ## Bottleneck and next concrete action
 
-The unpaid ordinary-history term is
-`M=2 int R Cov(I,b(X)-Y_fresh|birth,O) dot grad posterior`,
-with b the ACTUAL conditional parent velocity. Prove a closing signed bound or actual spatial spacetime communication. The current probe regresses the immutable bit on velocity to cancel leading transport and isolate a higher-moment remainder; this probe is not yet an established closure.
+Two precise formulations remain: estimate the regression transport in PGRS16/RGT3, or bound **USL20**, the complete signed mixture current containing the physical square, stable source debit, rate-weighted commutator and negative endpoint loss. No closing estimate is proved.
 
-The product commutator's positive collision square cancels the retained negative square. Generic C/tau bounds do not close the logarithmic fine budget. **SMD** preserves the missing fresh-velocity dilation boundary; **SCK** shows that proportional births and bounded killing alone do not give a lower cone representation. Weak Brownian limits still do not pass varying native decoders. All earlier proofs and scoped failures remain preserved.
+The product collision square cancels the retained square; it cannot be spent twice. QSM's unweighted C/Z comparison does not control USL's rate-weighted source. SMD retains the fresh-velocity dilation boundary; SCK's cone-source countertest is not a native kinetic example. BMT records why the available rapid-reset moment bounds do not close. All earlier arguments remain preserved.
 
 Written audits are not formal verification. The executor is unavailable; research and preservation continue through GitHub and clock tools.

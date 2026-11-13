@@ -7,11 +7,11 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new eight-hour window AC
 - Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov; branch main, upstream origin/main.
 - Local root: /workspace/scratch/3283b20677bb/nonlocal_kin_krylov.
 - Initial head: 0694a20196ec0978d1de913310c95913aa6f8861; base tree 8fe67f7b2933eb86cfb1337916fca57909d820cc. The initial sparse checkout preserved all 6,122 original blob references, modes and paths and was clean.
-- Last independently verified publication before this snapshot: **3eacf698bb9db504597bb9963f71ca13be73d224**, tree **36c62ba16672f24d9a406914634b4203f59bcd87**. This snapshot uses that complete base. Read the live head before later writes and use a non-force expected-head update.
+- Last independently verified publication before this snapshot: **d25832c58f0f18f07de9886ce204110fc419e80a**, tree **32b7ac8746a1adf3c741f57973fa475c9934d790**. This snapshot uses that complete base. Read the live head before later writes and use a non-force expected-head update.
 - GIT_SYNC: COMMIT_AND_PUSH, explicitly authorized for task-owned research. The containing milestone is verified after publication; uploaded immutable sources alone are not described as branch-published.
 - Observed start: **2026-11-13 09:14:57 UTC**, 10:14:57 Europe/Berlin.
 - Fixed deadline: **2026-11-13 17:14:57 UTC**, 18:14:57 Europe/Berlin. The explicit eight-hour parameter governs the repeated four-hour prose. Never reset this deadline.
-- Clock for this snapshot: **2026-11-13 13:00:51 UTC**. Three hours, 45 minutes and 54 seconds have elapsed; the window remains open and work continues.
+- Clock for this snapshot: **2026-11-13 14:07:13 UTC**. Four hours, 52 minutes and 16 seconds have elapsed; the window remains open and work continues.
 - Actual runtime boundary so far: the executor became unavailable around 09:31:52 UTC; the platform confirmed it, and a root command also failed. GitHub, clock and all three research workers function. This outage is not presently a stopping boundary.
 - No continuation after a final response is promised.
 
@@ -120,6 +120,36 @@ No complete target solution exists.
     moment-valued copied TV comparison and explicit good-set pressure.
     Its source and exceptional set cannot be discarded.
 
+
+### Additional checked interfaces in this snapshot
+
+18. **AFRP**, f31a2356620d6f3e968296b109cfd0504fb1183f; audit ef6b3b051c02868c3549f9d5d43ebafac80e0655.
+    Affine prediction cancels the first common transport term exactly. NDP pays the full physical mean against its actual quadratic bracket. Fine risk and a degree-uniform full-joint coarse floor are retained; the next transport moment remains.
+19. **PGRS**, 3c8c348a7e3b15516f1748669c431284c87ee92b; audit 082a9fb4e49e19aefd229ac1caafc0d0e1c008e4.
+    The exact Student score replaces the spatial derivative by a conditional polynomial projection, including the fixed Gaussian error. Transport becomes a centered multiplication operator paired with the next-degree projection gain. Fixed-degree global legality uses the stated 4N+2 moments.
+20. **RKU**, 8b01af2e73168634b05d9cdff1469b252cb72211; audit fd08fbf39af69372cc00ead43ad46fd4958fc223.
+    One Schwartz reproducer gives |L_Q P|^2<=C_n Gamma_QP uniformly over every admissible polynomial degree in ONE fixed dimension. The moment ceiling and dimension dependence remain. Fixed-band graph-norm passage is not justified.
+21. **RGT**, ce5264a2e26769d4514cd6e10f24a6d9eeaa38ff; audit 72c3ff7869ae24b3d58eed46b5d7bb4bf29eaa38.
+    The same transport also equals -2 E[R S dot (Id-Pi_N)(Dg_N)] after global output integration. Only the top degree raises. A summed full-energy comparison controls degree increments, but no raising estimate is proved.
+22. **PCB**, baf9ee27beb960309a751597b31b319747d9d51a; audit ff38685e8cb9e79a692e765496ee33df6e2736ba.
+    Fixed polynomial count induction and tag-blind kth-event splices give SAME-F literal additive receivers, final normalized curvature/bracket/kinetic variation and recent fidelity uniformly in the growing additive rate. Instantaneous recent work still costs alpha/h.
+23. **SFS**, 0ba6a62b797c85d86301aca4c83c732579cd61a1; audit 0f3f7f9f5e0dddc4e146e9315fa772e0190a8569.
+    A receiving-F to parent-F substitution costs sqrt(alpha)/(h sqrt(kappa)); at h~tau and kappa h~1 it is integrable. The exact source retains (Var_recent-Var_ordinary)/h, the convolution debit, source refit, and the ENTIRE physical square.
+24. **LCT**, 78fe9efaf48416da618348d26535321e1beffd5a; audit d7d57fe76e1ed679720351537a421272a92a23df.
+    A past-window even-channel tilt, switched off before optimal continuation, gives pointwise SAME-F/U recent error C alpha[1+(kappa h)^-1]. At critical age it is O(alpha). Conditional FUTURE work inherits it; instantaneous work and posterior refits do not.
+25. **MCS**, 97c7fe17997ca77370752b28ca7d6184cc2b39a2; audit d3c220d413af93cc306d7173d95b151e03e6f9a5.
+    All scales are overlapping thinnings of one actual constant Poisson core. Its pathwise scale envelope A_Z<=C Z+R, with exponential R tail, permits the SAME ordinary decoder's correlated random threshold. This proves the actual moving critical-source fine budget.
+26. **QSM**, 50a030406fc80379be6cd7842c950f0928539442; audit d3c220d413af93cc306d7173d95b151e03e6f9a5.
+    The UNREVEALED scale mixture has full-prefix chi-squared distance C/Z to ordinary mu and squared common-field posterior refit C/Z under BOTH actual priors. Its moving fine budget is bounded. Revealing scale forfeits this full-prior comparison; no product prior is substituted.
+27. **HBA**, 1a995bcfbe23f20babad874b4c5dd4c7a3b847aa; audit 90822cf86b4e18a1386898c3f89beefbb3c06d9f.
+    Original S can be hidden on a COMMON physical-time population, with literal +B_t inflow. Reverse risk has the favorable -E_B(I-g)^2 source, uniformly positive for every predictor on the true birth strip. The source replaces the coarse endpoint; no later joint coarse floor or coarea theorem is assumed.
+28. **BMT**, 7febc7cc5a0fd2749a0d811c21143d2a77765926; audit f0085ea9432397e6aab8c1aa2b0c3e9b60ee44f3.
+    Actual fixed-count bridge moments are close to broad product pressure at copied scales rho>>1/R when n~R^2. The available conditioning constant has log(1/p)>=cR^2 log R, while the resolved log interval is only O(log R). This is a failure of those upper bounds, not a lower bound on actual risk.
+29. **USL**, 25f466de084627b10a7087f61869d71e3cbd862d; audit e4e3693229b33480ddf896c10f01b87c177c30c0.
+    The complete mixture current has a coefficient-one normalization boundary, a genuine truncated stable source debit, the full physical square, and an exact rate-weighted commutator including its initial layer. The rate-weighted death prior does not self-average. USL20 is the explicit unpaid signed gate.
+30. **SPC**, 1e1b06e24fc87de902e1325ee228a517ba72051d; audit 3a29c1e0905034fa5076f0f29f3d6a774a54cfdd.
+    A fixed subexponential ground state and Gevrey reproducer give a degree-independent upper bound for the COMPLETE nonconservative polynomial squared-loss current, retaining small energy and large receiving loss. All endpoint moments exist. The large natural rate cancels with reaction before integration; global regression passage and transport are not proved in this source.
+
 ## Exact remaining obligations
 
 The most explicit new frontier is HSF10, on the SAME actual ordinary
@@ -152,33 +182,37 @@ where b=E[V_parent|birth,X] and Y_fresh has the genuine product receiver.
 
 ## Next executable mathematical action
 
-Derive and audit a conditional velocity-regression potential on the SAME
-ordinary product observation. The prospective affine identity cancels
-first-order common transport and leaves a third-moment flux. A fixed-degree
-polynomial extension may convert that flux to a neighboring projection
-gain; its spatial-derivative/multiplication cost is still unproved.
-In parallel, test the scale-critical SAC recent source with the full
-negative square and a SAME-Bellman normalized-count extension. RMP plus
-FBR's rapid-reset moment approximation has an alpha-independent floor for
-fixed parameters and a severe explicit conditioning cost for growing ones;
-do not treat that approximation as a closed contradiction.
-NKT remains a pathwise BV measure, not an instantaneous source trace.
+Use the exact signed USL20 ledger on the SAME unrevealed actual scale
+mixture. Preserve its complete physical square, ordinary stable debit,
+rate-weighted R_Z, refit, negative endpoint, and literal initial layer.
+Try to pay the complete commutator, not its isolated positive pieces.
 
-Do not duplicate the already checked weak Gaussian/reset limits or
-import the local Hao--Zhang theorem into the unrestricted jump target.
-A fresh primary-source search on this run found the same local theorem
-and no directly applicable nonlocal replacement.
+In parallel, exploit PGRS16/RGT3's actual score-weighted raising term and
+retained physical dissipation. RKU gives a uniform physical constant only
+within one fixed-dimensional admissible degree range. SPC removes the
+finite-moment ceiling and degree dependence for a DIFFERENT combined
+nonconservative current; its global upper-ledger cutoff passage is being
+checked separately. Do not separate its potentially divergent full
+natural rate and reaction terms.
+
+HBA's common-absolute-time formulation is available with a positive
+literal birth source instead of a later joint coarse endpoint. It does
+not restore a time-erased coarea minorant.
+
+A uniform-large-age Poisson centering/column-gluing extension and a
+fine-endpoint signed-mixture comparison have been uploaded and are being
+audited. They are not premises of the checked sources in this snapshot.
 
 ## Active work and preservation
 
-- /root: conditional-regression analysis, source audits and sole branch
-  publication; exact target and fixed deadline preservation.
-- /root/smooth_baseline: FBR audit complete; SAC SAME-Bellman normalized
-  count transfer and actual scale-critical source calculation.
-- /root/current_bound: FBR/RMP; testing copied pressure and true reset
-  bridges against the complete signed source/flux obligation.
-- /root/native_communication: NML/NDP; affine and fixed-degree conditional
-  regression identities with the full physical jump generator.
+- /root: signed-current and regression synthesis, independent source
+  audits, sole branch publication, exact target/deadline preservation.
+- /root/smooth_baseline: MCS/QSM/USL; HBA audit complete; uniform-large-age
+  Poisson extension audit and complete mixture source sign.
+- /root/current_bound: AFRP/PGRS/MCS/QSM/SPC audits; HBA and RGT;
+  graph-norm shortcut parked with its exact boundary debt.
+- /root/native_communication: SPC and its global upper-ledger passage;
+  uniform-large-age Poisson centering; retained physical current.
 
 All listed immutable objects are uploaded; publication uses a complete
 base tree and checks preservation before advancing main. PRS/FRT and NLA/NGB earlier versions

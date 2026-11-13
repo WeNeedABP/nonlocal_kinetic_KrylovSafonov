@@ -98,6 +98,47 @@ or replacement exit has been introduced.
   births, bounded killing and upper domination alone. Neither is a target
   counterexample or a negative result for the complete native mechanism.
 
-Current prospective probe: finite-degree conditional velocity regression,
-with full natural polynomial dissipation and a higher-moment transport
-remainder. It has not yet yielded a closing estimate.
+The regression probe is now a checked exact interface, described below.
+It has not yielded a closing estimate.
+
+## Regression and moving-source interfaces now checked
+
+AFRP cancels first-order common transport by affine regression. PGRS proves
+its full conditional polynomial extension, exact Student-score identity,
+next-degree gain and fixed-degree global legality. RKU replaces the
+physical C_N by C_n across admissible degrees in one fixed dimension.
+RGT gives the alternative global score-weighted raising form. The actual
+conditional multiplication/raising cost remains unpaid; a fixed-band L2
+limit cannot silently pass through unbounded multiplication.
+
+SPC uses a DIFFERENT subexponential endpoint weight and combines the
+physical generator with its nonconservative reaction BEFORE integration.
+A Gevrey reproducer gives one constant for every polynomial degree in
+one dimension-general fixed setting, with all endpoint moments. This is
+not a conservative-generator bound; the source leaves global regression
+cutoff passage and transport open.
+
+PCB extends the SAME Bellman field's normalized source-count work to all
+additive scales. LCT's past-window tilt gives pointwise O(alpha) field
+fidelity at critical source age and pays conditional future work. SFS
+pays the receiving-field substitution without spending the physical
+square or asserting a posterior-refit estimate.
+
+MCS realizes all source scales by overlapping markings of ONE Poisson
+core. Its pathwise linear scale envelope permits a correlated decoder
+threshold and proves the genuinely moving-prior fine budget. QSM gives
+C/Z chi-squared prior comparison to ORDINARY mu and a squared posterior
+comparison on both actual priors for the UNREVEALED mixture. Its own
+moving fine budget also holds.
+
+USL keeps every mixture derivative. The source contains a true stable
+convolution debit and a rate-weighted death prior; the latter has a
+nonvanishing full-prefix variance and is not covered by QSM's comparison.
+USL20 is the complete unpaid signed current, including the negative
+physical square and endpoint loss. Its C/(tau Z^2) crude refit bound is
+not a vanishing amplified error under the coefficient-one clock.
+
+HBA hides S only after rebuilding the population at a common physical
+time. The literal product birth enters with a favorable reverse source
+loss and supplies a degree-uniform positive obligation. It replaces the
+coarse endpoint without asserting a later product law or coarea minorant.
