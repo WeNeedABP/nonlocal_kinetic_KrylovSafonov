@@ -992,3 +992,42 @@ Scope checks (read and checked by root; no new target theorem):
 - [late_primary_source_scope_check.md](notes/late_primary_source_scope_check.md), db17de9394c9793a6422c75730aca266159d13d2: checked primary papers and inherited nonkinetic/occupation scopes; no external theorem is imported as a closure.
 
 Version record: exact v1 blobs of NHR, PRC-S, PRC-L, TWR and PRC-G are retained in versions/. NHR v2 adds full true receiving transfers; PRC-S v2 clarifies target/backward sign conventions; PRC-L v2 adds the bounded-U moment envelope; TWR v2 clarifies the true stop/alive Palm convention; PRC-G v2 warns that varying the Gaussian width adds a new current. Their active statements and reviews are those linked above.
+
+## Final auxiliary advances: actual time-active posterior tests
+
+**The target and PCC6 remain unresolved.** PRC-T v2 proves full-time binary-posterior score uniform integrability at each fixed positive observation floor. Its finite-mark relative Lp estimate is combined with a small full-tail L1 remainder. BUI supplies the missing actual birth-output/current-output comparison, using bounded first-source intensity, monotone cumulative mass, phase tightness and positivity of the fixed-floor observation kernel. Neither result has a uniform vanishing-floor constant.
+
+HWT-D uses those estimates to justify the actual unrestricted BINARY posterior as a time-active test of the SAME harmonic receiver-average transport identity. It retains the full small and large bracket, true source and horizon-paid endpoints. NTS v3 proves the corresponding harmonic-posterior time-score estimate: the exact changing-target correction has full output/time L1 norm at most C_epsilon sqrt(d_j), paid by the SAME full jump energy. NTS does not itself repeat every step of a complete harmonic-posterior weak-transport product formula.
+
+These improvements do not produce a sign. For ebar=barU-u_I, its complete original-generator current still satisfies, after the paid transport/time-score errors are removed, the integrated identity
+integral Jbar = integral Sbar - Ebar(fine) + o(1).
+This is the same risk endpoint balance. It is not a dissipative bound and does not prove PCC6.
+
+The exact PRC covariance is a SMALL-MARK integral, 0<|w|<=1. The complete large-mark action stays as the bounded original outgoing rate times risk minus the true full receiving loss. No all-mark covariance integral is substituted.
+
+Exact new source/review pairs:
+- PRC-T v2: notes/postsource_posterior_time_scores_and_uniform_integrability.md, 01d865c78150257734c8a7e86da6659aef12fd56; v1 audit 84deab47d369936422ebb7f783aa0be5031f3807 and actual-source addendum b0a4f3ffb0cb133e867f82d15b92843e552f1d70.
+- BUI: notes/actual_first_source_output_uniform_absolute_continuity.md, bd07ccdd709b262bd5ed291d092da4fb573a9204; root audit 5c4686a044220fbe8f3892ee7ce5083cb5d666fa.
+- HWT-D: notes/weak_transport_with_actual_unrestricted_binary_posterior.md, e286419e478b8e17bdb269adf5c67a90d48a060d; scoped independent audit 0e70e0d37a4ce5622b697810be75cc4cf71805ad.
+- NTS v3: notes/native_harmonic_posterior_time_scores_from_full_jump_energy.md, cdc3c5b6da6270dee0e66638c287ec021a09148b; independent root audit 989af722b0058c843fd273b98ef9f05cde56036b.
+- HOS now has independent audit fb5b0549bf98635a861c6977c56e57063dc082d7. Its absolute time-variation gap remains; the new particular posterior tests do not authorize arbitrary temporal signs.
+
+PRC-T v1 and NTS v1/v2 remain byte-exact in versions/. Source and audit files are under the current continuation directory.
+
+
+### New immutable paths
+
+- [notes/postsource_posterior_time_scores_and_uniform_integrability.md](notes/postsource_posterior_time_scores_and_uniform_integrability.md), `01d865c78150257734c8a7e86da6659aef12fd56`.
+- [audits/independent_audit_postsource_binary_posterior_time_scores.md](audits/independent_audit_postsource_binary_posterior_time_scores.md), `84deab47d369936422ebb7f783aa0be5031f3807`.
+- [audits/independent_audit_actual_source_binary_time_score_extension.md](audits/independent_audit_actual_source_binary_time_score_extension.md), `b0a4f3ffb0cb133e867f82d15b92843e552f1d70`.
+- [versions/postsource_posterior_time_scores_and_uniform_integrability_v1.md](versions/postsource_posterior_time_scores_and_uniform_integrability_v1.md), `8c83514a9b0a49704523815c7dbedebbd58db243`.
+- [notes/actual_first_source_output_uniform_absolute_continuity.md](notes/actual_first_source_output_uniform_absolute_continuity.md), `bd07ccdd709b262bd5ed291d092da4fb573a9204`.
+- [audits/root_audit_actual_first_source_output_comparison.md](audits/root_audit_actual_first_source_output_comparison.md), `5c4686a044220fbe8f3892ee7ce5083cb5d666fa`.
+- [notes/weak_transport_with_actual_unrestricted_binary_posterior.md](notes/weak_transport_with_actual_unrestricted_binary_posterior.md), `e286419e478b8e17bdb269adf5c67a90d48a060d`.
+- [audits/independent_audit_time_active_weak_transport_bracket_and_localization.md](audits/independent_audit_time_active_weak_transport_bracket_and_localization.md), `0e70e0d37a4ce5622b697810be75cc4cf71805ad`.
+- [notes/native_harmonic_posterior_time_scores_from_full_jump_energy.md](notes/native_harmonic_posterior_time_scores_from_full_jump_energy.md), `cdc3c5b6da6270dee0e66638c287ec021a09148b`.
+- [audits/root_audit_native_harmonic_posterior_time_scores.md](audits/root_audit_native_harmonic_posterior_time_scores.md), `989af722b0058c843fd273b98ef9f05cde56036b`.
+- [versions/native_harmonic_posterior_time_scores_from_full_jump_energy_v1.md](versions/native_harmonic_posterior_time_scores_from_full_jump_energy_v1.md), `98d24d8bc2de0558361c2243b94357b7743c1173`.
+- [versions/native_harmonic_posterior_time_scores_from_full_jump_energy_v2.md](versions/native_harmonic_posterior_time_scores_from_full_jump_energy_v2.md), `d1456afc961f3102e60f2dc8931d4aeb62fd993b`.
+- [audits/independent_audit_fixed_test_transport_and_temporal_variation_scope.md](audits/independent_audit_fixed_test_transport_and_temporal_variation_scope.md), `fb5b0549bf98635a861c6977c56e57063dc082d7`.
+- [audits/root_audit_smooth_baseline_and_simultaneous_adjoint_work.md](audits/root_audit_smooth_baseline_and_simultaneous_adjoint_work.md), `3f9e897d63f669b33953326558b5f1f9b07c55b0`.

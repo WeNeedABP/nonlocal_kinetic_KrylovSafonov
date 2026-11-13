@@ -203,3 +203,25 @@ The active gates are BTH20's SAME-U high-pass covariance with a structural risk 
 - **PRC-G v2:** The observation kernel's global log-Hessian lower bound gives an ALL-MARK lower generator estimate, hence the unrestricted complete current J<=C[1+(tau/epsilon)^sigma]R for every actual prior. Its integrated source floor deteriorates like exp(-C epsilon^-sigma), so this valid fixed-floor bound does not close PRC-C. Making epsilon vary would introduce a separate unestimated noise current.
 
 The finite-dictionary approximation/legality gate is now removed at each fixed positive observation width by PRC-L. The primary open estimate is exactly PRC-C's PCC6, or its equivalent unrestricted SAME-U residual criterion. PRC-C proves only the conditional implication. The alternative SAME-W age trace now has the literal positive boundary identified in TWR. HOS records why fixed-test transport does not yet pay the inherited absolute time-variation occupation cost. No target proof or target counterexample has been obtained.
+
+## Final auxiliary advances: actual time-active posterior tests
+
+**The target and PCC6 remain unresolved.** PRC-T v2 proves full-time binary-posterior score uniform integrability at each fixed positive observation floor. Its finite-mark relative Lp estimate is combined with a small full-tail L1 remainder. BUI supplies the missing actual birth-output/current-output comparison, using bounded first-source intensity, monotone cumulative mass, phase tightness and positivity of the fixed-floor observation kernel. Neither result has a uniform vanishing-floor constant.
+
+HWT-D uses those estimates to justify the actual unrestricted BINARY posterior as a time-active test of the SAME harmonic receiver-average transport identity. It retains the full small and large bracket, true source and horizon-paid endpoints. NTS v3 proves the corresponding harmonic-posterior time-score estimate: the exact changing-target correction has full output/time L1 norm at most C_epsilon sqrt(d_j), paid by the SAME full jump energy. NTS does not itself repeat every step of a complete harmonic-posterior weak-transport product formula.
+
+These improvements do not produce a sign. For ebar=barU-u_I, its complete original-generator current still satisfies, after the paid transport/time-score errors are removed, the integrated identity
+integral Jbar = integral Sbar - Ebar(fine) + o(1).
+This is the same risk endpoint balance. It is not a dissipative bound and does not prove PCC6.
+
+The exact PRC covariance is a SMALL-MARK integral, 0<|w|<=1. The complete large-mark action stays as the bounded original outgoing rate times risk minus the true full receiving loss. No all-mark covariance integral is substituted.
+
+Exact new source/review pairs:
+- PRC-T v2: notes/postsource_posterior_time_scores_and_uniform_integrability.md, 01d865c78150257734c8a7e86da6659aef12fd56; v1 audit 84deab47d369936422ebb7f783aa0be5031f3807 and actual-source addendum b0a4f3ffb0cb133e867f82d15b92843e552f1d70.
+- BUI: notes/actual_first_source_output_uniform_absolute_continuity.md, bd07ccdd709b262bd5ed291d092da4fb573a9204; root audit 5c4686a044220fbe8f3892ee7ce5083cb5d666fa.
+- HWT-D: notes/weak_transport_with_actual_unrestricted_binary_posterior.md, e286419e478b8e17bdb269adf5c67a90d48a060d; scoped independent audit 0e70e0d37a4ce5622b697810be75cc4cf71805ad.
+- NTS v3: notes/native_harmonic_posterior_time_scores_from_full_jump_energy.md, cdc3c5b6da6270dee0e66638c287ec021a09148b; independent root audit 989af722b0058c843fd273b98ef9f05cde56036b.
+- HOS now has independent audit fb5b0549bf98635a861c6977c56e57063dc082d7. Its absolute time-variation gap remains; the new particular posterior tests do not authorize arbitrary temporal signs.
+
+PRC-T v1 and NTS v1/v2 remain byte-exact in versions/. Source and audit files are under the current continuation directory.
+

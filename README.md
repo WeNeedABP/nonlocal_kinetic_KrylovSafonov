@@ -30,8 +30,8 @@ Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded 
 
 Prove **PCC6** for the SAME native population, posterior and full physical receivers, using the fixed future reward and source chronology. Constants depending on the fixed observation width may multiply vanishing native errors; the risk clock must satisfy the stated structural requirement.
 
-Alternatively pay the **TWR7/TWR12** lower-age source potential together with its SAME-W phase tail and the actual accumulated-source current. **HWT** gives a signed fixed-test transport identity; **HOS** explains why it does not yet pay the older time-variation occupation interface.
+Alternatively pay the **TWR7/TWR12** lower-age source potential together with its SAME-W phase tail and the actual accumulated-source current. **PRC-T/BUI/HWT-D** now justify the actual time-active binary-posterior transport test; **NTS** pays the harmonic-posterior time score. These are fixed-floor estimates. **HOS** explains the remaining absolute time-variation occupation gap.
 
 **JPC, KEC/KEH, PRC-S** rule out specified approximation, local-energy and selector-only shortcuts. **KEF** shows that the explicit kinetic-encoding sinusoid loses fidelity under fixed future averaging. **PRC-G** gives a valid complete current bound whose floor-dependent clock is too costly to close. None is a target counterexample.
 
-Written audits are not formal verification. Research continues through the functioning GitHub and clock tools during the executor outage.
+Written audits are not formal verification. The final source index records the exact new proofs, their scoped audits and preserved earlier versions.

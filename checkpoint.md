@@ -7,12 +7,12 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new eight-hour window AC
 - Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov; branch main, upstream origin/main.
 - Local root: /workspace/scratch/3283b20677bb/nonlocal_kin_krylov.
 - Initial head: 0694a20196ec0978d1de913310c95913aa6f8861; base tree 8fe67f7b2933eb86cfb1337916fca57909d820cc. The initial sparse checkout preserved all 6,122 original blob references, modes and paths and was clean.
-- Last independently verified publication before this snapshot: **66d406905ae814621365f2c7330d39b1806f8035**, tree **af4103d67b3aee90232204d0ab37f453a17b75c0**. This snapshot uses that complete base. Read the live head before later writes and use a non-force expected-head update.
+- Last independently verified publication before this snapshot: **c035bab69a8d120e7b484bf0d472f42e880ee88e**, tree **d9ba47c2f03ce70da1cb09344a99c7a37f0b0508**. This snapshot uses that complete base. Read the live head before later writes and use a non-force expected-head update.
 - GIT_SYNC: COMMIT_AND_PUSH, explicitly authorized for task-owned research. The containing milestone is verified after publication; uploaded immutable sources alone are not described as branch-published.
 - Observed start: **2026-11-13 09:14:57 UTC**, 10:14:57 Europe/Berlin.
 - Fixed deadline: **2026-11-13 17:14:57 UTC**, 18:14:57 Europe/Berlin. The explicit eight-hour parameter governs the repeated four-hour prose. Never reset this deadline.
-- Clock for this snapshot: **2026-11-13 16:58:37 UTC**. 7 hours, 43 minutes and 40 seconds have elapsed; the fixed window remains open and work continues.
-- Actual runtime boundary so far: the executor became unavailable around 09:31:52 UTC; the platform confirmed it, and a root command also failed. GitHub, clock and all three research workers function. This outage is not presently a stopping boundary.
+- Clock for this snapshot: **2026-11-13 17:10:38 UTC**. 7 hours, 55 minutes and 41 seconds have elapsed; the fixed window remains open and final mathematical checks continue.
+- Actual runtime boundary so far: the executor became unavailable around 09:31:52 UTC; the platform confirmed it, and a root command also failed. GitHub, clock and all three research workers function. The executor returned by an observed successful probe at 17:10:38 UTC. The exact previously stranded audit was recovered and hash-matched; this outage was not the final stopping boundary.
 - No continuation after a final response is promised.
 
 ## Exact authority and contract
@@ -251,12 +251,33 @@ its contribution to that extension. HOS 30540a481d01ca06249b6ce395ea15f85ecc9082
 records the fixed-test versus time-variation gap; late source check
 db17de9394c9793a6422c75730aca266159d13d2 imports no external closure.
 
+## Final auxiliary advances: actual time-active posterior tests
+
+**The target and PCC6 remain unresolved.** PRC-T v2 proves full-time binary-posterior score uniform integrability at each fixed positive observation floor. Its finite-mark relative Lp estimate is combined with a small full-tail L1 remainder. BUI supplies the missing actual birth-output/current-output comparison, using bounded first-source intensity, monotone cumulative mass, phase tightness and positivity of the fixed-floor observation kernel. Neither result has a uniform vanishing-floor constant.
+
+HWT-D uses those estimates to justify the actual unrestricted BINARY posterior as a time-active test of the SAME harmonic receiver-average transport identity. It retains the full small and large bracket, true source and horizon-paid endpoints. NTS v3 proves the corresponding harmonic-posterior time-score estimate: the exact changing-target correction has full output/time L1 norm at most C_epsilon sqrt(d_j), paid by the SAME full jump energy. NTS does not itself repeat every step of a complete harmonic-posterior weak-transport product formula.
+
+These improvements do not produce a sign. For ebar=barU-u_I, its complete original-generator current still satisfies, after the paid transport/time-score errors are removed, the integrated identity
+integral Jbar = integral Sbar - Ebar(fine) + o(1).
+This is the same risk endpoint balance. It is not a dissipative bound and does not prove PCC6.
+
+The exact PRC covariance is a SMALL-MARK integral, 0<|w|<=1. The complete large-mark action stays as the bounded original outgoing rate times risk minus the true full receiving loss. No all-mark covariance integral is substituted.
+
+Exact new source/review pairs:
+- PRC-T v2: notes/postsource_posterior_time_scores_and_uniform_integrability.md, 01d865c78150257734c8a7e86da6659aef12fd56; v1 audit 84deab47d369936422ebb7f783aa0be5031f3807 and actual-source addendum b0a4f3ffb0cb133e867f82d15b92843e552f1d70.
+- BUI: notes/actual_first_source_output_uniform_absolute_continuity.md, bd07ccdd709b262bd5ed291d092da4fb573a9204; root audit 5c4686a044220fbe8f3892ee7ce5083cb5d666fa.
+- HWT-D: notes/weak_transport_with_actual_unrestricted_binary_posterior.md, e286419e478b8e17bdb269adf5c67a90d48a060d; scoped independent audit 0e70e0d37a4ce5622b697810be75cc4cf71805ad.
+- NTS v3: notes/native_harmonic_posterior_time_scores_from_full_jump_energy.md, cdc3c5b6da6270dee0e66638c287ec021a09148b; independent root audit 989af722b0058c843fd273b98ef9f05cde56036b.
+- HOS now has independent audit fb5b0549bf98635a861c6977c56e57063dc082d7. Its absolute time-variation gap remains; the new particular posterior tests do not authorize arbitrary temporal signs.
+
+PRC-T v1 and NTS v1/v2 remain byte-exact in versions/. Source and audit files are under the current continuation directory.
+
 ## Exact remaining obligations
 
 1. **Primary unrestricted current gate: PCC6--7, UNPROVED.**
    On the original HBA/JBP population, PRC-L now gives the full
    unrestricted current and true birth loss. PRC identifies
-       S_cov = integral p(dO) integral Cov_N(I,q(w)|O)
+       S_cov = integral p(dO) integral_(0<|w|<=1) Cov_N(I,q(w)|O)
                          delta^2_(tau w,w) u(O) nu(dw).
    Establish its exact weighted signed-prefix upper bound in PCC6
    by the retained half small square, COMPLETE large receiving loss,
@@ -274,8 +295,9 @@ db17de9394c9793a6422c75730aca266159d13d2 imports no external closure.
    PRC-G's proven clock C[1+(tau/epsilon)^sigma] instead weakens the
    source floor like exp(-C epsilon^-sigma) and does not close.
    Varying epsilon introduces an additional observation-noise current.
-   PRC-L does not authorize a time-active posterior in HWT's signed
-   fixed-test transport formula or prove a posterior time-Lp bound.
+   PRC-T/BUI/HWT-D now justify the actual binary-posterior time-active
+   test at each fixed floor; NTS pays the changing harmonic-target score.
+   Neither proves a full time-Lp bound or the needed covariance sign.
 4. **Accumulated-source alternative.** LCP/KLC cancel the upper face;
    their COMPLETE actual continued-source currents remain unpaid.
    LFT/KLC pay ordinary, very recent and fixed-old bands. TWR gives
@@ -338,10 +360,11 @@ base tree and verifies every existing blob before advancing main.
 The five new prior source versions in this milestone remain byte-exact
 in versions/, alongside all earlier preserved versions.
 
-One earlier local root audit awaits exact-byte recovery if the executor
-returns: audits/root_audit_smooth_baseline_and_simultaneous_adjoint_work.md,
-3f9e897d63f669b33953326558b5f1f9b07c55b0. The distinct complete connector
-review fc7ac2971b11bbc63cb9090c5158552fed26e34f does not impersonate those bytes.
+The executor returned near the deadline. The exact earlier local root audit,
+audits/root_audit_smooth_baseline_and_simultaneous_adjoint_work.md,
+was recovered and its original blob 3f9e897d63f669b33953326558b5f1f9b07c55b0
+matched on upload. The distinct connector review fc7ac2971b11bbc63cb9090c5158552fed26e34f
+is also preserved. No known mathematical note remains stranded.
 
 The original README, SUMMARY and checkpoint remain in
 research/2026-11-13-continuation/inherited/. Historical proofs, catalogs,

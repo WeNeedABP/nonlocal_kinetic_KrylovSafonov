@@ -15,7 +15,10 @@ Gaussian width, with full receivers and no approximation defect.
 identifies the actual conditional coefficient covariance.
 
 HRP/HRP-N/NHR provide equivalent same-field residual reductions.
-HWT gives only a signed fixed-test transport payment. PRC-G's valid
+PRC-T/BUI/HWT-D now pay the actual binary-posterior time-active transport test.
+NTS pays the SAME harmonic-posterior time-score correction. These fixed-floor
+auxiliary estimates do not sign the remaining covariance; HOS's absolute
+variation gap remains. PRC-G's valid
 floor-dependent clock does not satisfy the closure criterion.
 
 The alternative logarithmic-source route has actual LCP/KLC upper cancellation,
