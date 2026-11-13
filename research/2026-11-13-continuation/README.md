@@ -5,18 +5,18 @@ Exact task: [TARGET](../../docs/research/TARGET.md). Fixed window:
 0694a20196ec0978d1de913310c95913aa6f8861. The prior root overview,
 summary and checkpoint remain byte-exact in inherited/.
 
-The [current source index](SOURCE_INDEX.md) records the new exact proofs
-and matching scoped audits. MBA supplies the modified-baseline classical
-adjoint; IRB removes its later control cutoff while paying full curvature
-on one unchanged baseline; SBA/CSO give actual source/overlap gates with
-explicit remaining core dependence; NPD supplies a nonlocal power-current
-inequality; SMT/NMV delimit a normalized positive-mark telescope.
+The [source index](SOURCE_INDEX.md) binds every checked result to its
+exact source and scoped audit. The current constructive frontier is
+GSM's all-mark baseline, IRB's unchanged-law Bellman limit, FRT's
+linear counted-source work, and BPF's arbitrary fixed finite-channel
+transfer. The current information frontier is FRR's exact retained-half
+native-current identity with its still-auxiliary derivative.
 
-The target is unresolved. The next mathematical action is to extract
-a cutoff-uniform receiving/current estimate from the Bellman or paired
-source structure. WFC and further current probes retain their exact
-audit status in the index.
+The target remains unresolved. The next action is a structural actual
+communication estimate, or a valid native transfer of that current
+identity. Fixed-index smoothness and weak rapid-reset convergence do
+not resolve the same-observable source trace.
 
-The executor outage did not end this window. Current artifacts are
+The executor outage did not end the window. Current artifacts are
 preserved through GitHub; the root [checkpoint](../../checkpoint.md)
-records the fixed deadline, active workers and exact-byte recovery item.
+records the fixed deadline, active workers and recovery item.
