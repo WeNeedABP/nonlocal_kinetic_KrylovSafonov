@@ -1,17 +1,17 @@
-# Research checkpoint — active continuation, 13 November 2026
+# Research checkpoint — completed eight-hour window, 13 November 2026
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new eight-hour window ACTIVE.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; authorized eight-hour window COMPLETE.
 
 ## Execution and repository
 
 - Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov; branch main, upstream origin/main.
 - Local root: /workspace/scratch/3283b20677bb/nonlocal_kin_krylov.
 - Initial head: 0694a20196ec0978d1de913310c95913aa6f8861; base tree 8fe67f7b2933eb86cfb1337916fca57909d820cc. The initial sparse checkout preserved all 6,122 original blob references, modes and paths and was clean.
-- Last independently verified publication before this snapshot: **c035bab69a8d120e7b484bf0d472f42e880ee88e**, tree **d9ba47c2f03ce70da1cb09344a99c7a37f0b0508**. This snapshot uses that complete base. Read the live head before later writes and use a non-force expected-head update.
+- Last independently verified publication before this snapshot: **59280a3be28a2d7db522abc98acd57b657f82995**, tree **b3b6e90aec68ac71b4c58f67a42461362337d7f6**. This snapshot uses that complete base. Read the live head before later writes and use a non-force expected-head update.
 - GIT_SYNC: COMMIT_AND_PUSH, explicitly authorized for task-owned research. The containing milestone is verified after publication; uploaded immutable sources alone are not described as branch-published.
 - Observed start: **2026-11-13 09:14:57 UTC**, 10:14:57 Europe/Berlin.
 - Fixed deadline: **2026-11-13 17:14:57 UTC**, 18:14:57 Europe/Berlin. The explicit eight-hour parameter governs the repeated four-hour prose. Never reset this deadline.
-- Clock for this snapshot: **2026-11-13 17:10:38 UTC**. 7 hours, 55 minutes and 41 seconds have elapsed; the fixed window remains open and final mathematical checks continue.
+- Final boundary clock: **2026-11-13 17:15:06 UTC**. The fixed eight-hour research deadline has been reached. Only final preservation and publication verification follow.
 - Actual runtime boundary so far: the executor became unavailable around 09:31:52 UTC; the platform confirmed it, and a root command also failed. GitHub, clock and all three research workers function. The executor returned by an observed successful probe at 17:10:38 UTC. The exact previously stranded audit was recovered and hash-matched; this outage was not the final stopping boundary.
 - No continuation after a final response is promised.
 
@@ -347,10 +347,10 @@ root; its contributed v2 U-envelope extension also has a separate
 independent Section 6 audit. HOS and the primary-source check are
 explicit scope notes, not new closing theorems.
 
-## Active work and preservation
+## Final work ownership and preservation
 
 - /root: final exact-current checks, publication verification, exact
-  target and fixed deadline; research remains active in this snapshot.
+  target and fixed deadline; final handoff records the window boundary.
 - /root/native_communication: final covariance/clock compatibility checks.
 - /root/current_bound: actual source and fixed-test/time-alignment scope.
 - /root/smooth_baseline: SAME-W two-receiver age trace and independent audits.
@@ -371,6 +371,52 @@ research/2026-11-13-continuation/inherited/. Historical proofs, catalogs,
 branches and unrelated blobs are preserved. The local checkout is stale
 at the initial new-window checkpoint 153b1048...; do not overwrite the
 newer remote from it if the executor returns.
+
+## Final window handoff
+
+The fixed new window started at 2026-11-13 09:14:57 UTC and its deadline
+remained 2026-11-13 17:14:57 UTC throughout. The closing clock was 2026-11-13 17:15:06 UTC. The actual stopping boundary is the authorized fixed deadline; the research window was eight hours. Final saving and verification occur immediately afterward.
+
+The exact target remains UNRESOLVED. No complete proof or target
+counterexample was obtained. The next executable action is PCC6 with its
+exact small-mark covariance, retained half-small square, complete large
+receiving loss, structural risk clock, and native error uniform on every
+required fine prefix. HWT-D and NTS remove fixed-floor time-test obstacles,
+but the final sign check shows that their endpoint balance is not an
+independent dissipative estimate.
+
+Final sign check:
+[final_dynamic_transport_risk_identity_and_nonclosure.md](research/2026-11-13-continuation/notes/final_dynamic_transport_risk_identity_and_nonclosure.md),
+2170e8d1ddc908a99320fff397189c8e05f7ad7f.
+For w=exp(-C tau), the exact relation is
+integral wJbar = integral wSbar+C integral wEbar-w(tau_f)Ebar(tau_f)+o(1).
+Using this to infer the missing upper current bound would already assume
+the required source-to-fine lower bound. The source/fine obligation remains.
+
+The accumulated-source alternative still needs TWR's actual intermediate-age
+lower-boundary potential and SAME-W phase tail, jointly with its complete
+current. No change in normalization, prior, receiver or exit convention is
+authorized by these late auxiliary results.
+
+All task-owned mathematical notes, reviews and preserved versions are on
+main through the containing final commit. The last full research publication
+was independently verified at 17:12:09 UTC. This final commit adds the sign
+check and navigation handoff; its exact hash and verified head are reported
+in the closing response. It preserves all original paths and modes and every historical non-navigation
+blob; initial navigation versions remain in inherited/. The final tree
+contains 6,344 blobs.
+
+The executor returned near 17:10:38 UTC, allowing exact recovery of the
+previously stranded root audit. All five local untracked research files
+were hash-compared with the published objects. A final CLI fetch failed
+because the local GitHub transport lacked a username/credential; no local
+checkout or branch mutation was made. The remote connector publication is
+authoritative. The stale local sparse checkout and its untracked originals
+were preserved, not discarded. No commit or push remains pending after
+the final expected-head update is verified.
+
+No research continues after the final response. A future authorized window
+should retain this exact target and start from PCC6 and this closing handoff.
 
 ## Exact target (unchanged)
 

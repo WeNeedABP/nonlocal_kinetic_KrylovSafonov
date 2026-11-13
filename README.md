@@ -1,6 +1,6 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**Active window: 13 November 2026, 09:14:57–17:14:57 UTC. Target unresolved.**
+**Completed window: 13 November 2026, 09:14:57–17:14:57 UTC. Target unresolved.**
 
 ## Problem and authority
 

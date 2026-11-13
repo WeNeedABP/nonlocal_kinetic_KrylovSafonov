@@ -1,6 +1,6 @@
 # 13 November continuation
 
-Fixed active window: **2026-11-13 09:14:57–17:14:57 UTC**.
+Completed fixed window: **2026-11-13 09:14:57–17:14:57 UTC**.
 The exact target remains unresolved. Read the root [checkpoint](../../checkpoint.md)
 and [overview](../../README.md), then [SOURCE_INDEX.md](SOURCE_INDEX.md).
 

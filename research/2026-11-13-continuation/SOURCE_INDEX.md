@@ -1031,3 +1031,9 @@ PRC-T v1 and NTS v1/v2 remain byte-exact in versions/. Source and audit files ar
 - [versions/native_harmonic_posterior_time_scores_from_full_jump_energy_v2.md](versions/native_harmonic_posterior_time_scores_from_full_jump_energy_v2.md), `d1456afc961f3102e60f2dc8931d4aeb62fd993b`.
 - [audits/independent_audit_fixed_test_transport_and_temporal_variation_scope.md](audits/independent_audit_fixed_test_transport_and_temporal_variation_scope.md), `fb5b0549bf98635a861c6977c56e57063dc082d7`.
 - [audits/root_audit_smooth_baseline_and_simultaneous_adjoint_work.md](audits/root_audit_smooth_baseline_and_simultaneous_adjoint_work.md), `3f9e897d63f669b33953326558b5f1f9b07c55b0`.
+
+## Closing sign check
+
+The exact dynamic transport calculation returns the weighted risk endpoint balance; it does not prove a dissipative sign. See [the final sign check](notes/final_dynamic_transport_risk_identity_and_nonclosure.md), blob 2170e8d1ddc908a99320fff397189c8e05f7ad7f. The exact small-mark PCC6 obligation remains unproved. The original local audit was recovered byte-exact; all known research notes are preserved.
+
+The authorized eight-hour window ended at the fixed 17:14:57 UTC deadline; closing clock 2026-11-13 17:15:06 UTC. The target remains unresolved and the next executable obligation is PCC6. The final checkpoint records publication and local-checkout status.

@@ -225,3 +225,9 @@ Exact new source/review pairs:
 
 PRC-T v1 and NTS v1/v2 remain byte-exact in versions/. Source and audit files are under the current continuation directory.
 
+
+## Closing sign check
+
+The exact dynamic transport calculation returns the weighted risk endpoint balance; it does not prove a dissipative sign. See [the final sign check](research/2026-11-13-continuation/notes/final_dynamic_transport_risk_identity_and_nonclosure.md), blob 2170e8d1ddc908a99320fff397189c8e05f7ad7f. The exact small-mark PCC6 obligation remains unproved. The original local audit was recovered byte-exact; all known research notes are preserved.
+
+The authorized eight-hour window ended at the fixed 17:14:57 UTC deadline; closing clock 2026-11-13 17:15:06 UTC. The target remains unresolved and the next executable obligation is PCC6. The final checkpoint records publication and local-checkout status.
