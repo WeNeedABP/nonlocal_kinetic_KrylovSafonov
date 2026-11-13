@@ -2,20 +2,27 @@
 
 Fixed active window: **2026-11-13 09:14:57–17:14:57 UTC**.
 The exact target remains unresolved. Read the root [checkpoint](../../checkpoint.md)
-and [overview](../../README.md), then use [SOURCE_INDEX.md](SOURCE_INDEX.md)
-to locate each exact proof and its scoped written review.
+and [overview](../../README.md), then [SOURCE_INDEX.md](SOURCE_INDEX.md).
 
-The current strongest reductions are:
+## Current executable gate
 
-- STB's constant moving-recent fine budget and LKB/COA's matched logarithmic current.
-- Actual LCP/KLC upper-source cancellation, with LFT/KLC localizing the fine deficit to intermediate ages.
-- JBP's ballistic no-transport identity; BTR/BTR-U's fixed-model bounded approximation; BTR-H's full harmonic forcing payment.
-- PDS's product-source score estimate and KEC/KEF/KEH's exact limitations on generic propagation and short-time current shortcuts.
+[PRC-C](notes/unrestricted_current_signed_covariance_closure_criterion.md)
+states the exact UNPROVED weighted-prefix covariance estimate PCC6 and proves
+that it would close the native contradiction. [PRC-L](notes/fixed_floor_posterior_legality_for_complete_ballistic_current.md)
+now justifies unrestricted binary/U risk currents at every fixed positive
+Gaussian width, with full receivers and no approximation defect.
+[PRC](notes/conditional_physical_row_covariance_in_ballistic_bayes_current.md)
+identifies the actual conditional coefficient covariance.
 
-The next work is BTH20's SAME-U high-pass covariance with a structural risk clock,
-and LFT7/KLC13's SAME-field intermediate-age trace plus the continued-source current.
-Countertests are auxiliary and do not refute the original Hölder estimate.
+HRP/HRP-N/NHR provide equivalent same-field residual reductions.
+HWT gives only a signed fixed-test transport payment. PRC-G's valid
+floor-dependent clock does not satisfy the closure criterion.
 
-The inherited/ directory preserves the previous handoff. Earlier exact source
-versions remain in versions/. All paths, full receiving measures, true source
-cohorts and the native limit order remain attached to their supporting arguments.
+The alternative logarithmic-source route has actual LCP/KLC upper cancellation,
+LFT's paid recent/old fine bands, and TWR's precise positive intermediate-age
+two-receiver work boundary. That boundary and its continued-source current remain open.
+
+STB's constant moving-recent fine budget and all earlier source, work,
+countertest and conditional results remain catalogued with their exact reviews.
+Countertests are scoped auxiliary tests and do not refute the original target.
+The inherited/ and versions/ directories preserve earlier states.

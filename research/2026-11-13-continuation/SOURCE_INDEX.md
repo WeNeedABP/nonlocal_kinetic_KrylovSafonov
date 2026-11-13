@@ -891,3 +891,104 @@ Additional exact reviews:
 - KEC v2 Section 6a: [review_addendum_kinetic_encoding_spatial_future_reward.md](audits/review_addendum_kinetic_encoding_spatial_future_reward.md), e0cd57a85c48641b10294b21d4dc7591f1f1f35b, discloses the reviewer's contribution; [root_audit_kinetic_encoding_spatial_future_reward_extension.md](audits/root_audit_kinetic_encoding_spatial_future_reward_extension.md), 71619837e4550e539ff88487141d8bf54bbdef66, supplies an additional independent check.
 
 Version binding: BTR-U v2 changes only the full-source moment justification and version record; its v1 and original audit remain preserved. KEC v1's independent audit applies to the exact v1 blob a4a9088aef0551f4871e62fe684f00760c4102cb; v2's new Section 6a has the two separate reviews above. Both v1 sources are retained in versions/. KEC/KEH's observation floor and resolving frequency vary in the countertest; they do not refute BTR-U's fixed-dictionary native order.
+
+## Tenth milestone — unrestricted posterior legality and conditional closure
+
+### HRP
+
+Source: [literal_receiver_projection_of_same_harmonic_field.md](notes/literal_receiver_projection_of_same_harmonic_field.md),
+88bfb2c9942fcfa94a5e80361bd0f81c1bd87b71.
+Scoped written review: [independent_audit_literal_receiver_projection_of_harmonic_field.md](audits/independent_audit_literal_receiver_projection_of_harmonic_field.md),
+b3e12cfb58d8330647660f00154678128490837b.
+
+The actual constant product receiver projects SAME U to barU(t,x). Full Gamma_U controls its value variance; the one counted future reward strengthens ordinary and source absolute fidelity to linear d_j. The fixed-dictionary high-pass term may use barU at cost C_D d_j. The exact hidden-row conditional covariance and finite-model refit are retained; no spatial PDE or receiver-energy trace is inferred.
+
+### HRP-N
+
+Source: [spatial_receiver_residual_and_full_negative_form_transfer.md](notes/spatial_receiver_residual_and_full_negative_form_transfer.md),
+ea92bb8dddbfe9e244d35bf8a21f6d1ea6081534.
+Scoped written review: [independent_audit_spatial_receiver_residual_ledger.md](audits/independent_audit_spatial_receiver_residual_ledger.md),
+c0f36b30666ee232a290fe32c31cb7c900f3ba86.
+
+Because D_G barU=0, the remaining covariance is the actual spatial residual form -2 E[e D_G e]. Both small and COMPLETE large receiving negative forms transfer at linear native cost using parent Gamma_U. The differentiated envelope remains the U envelope. Its exact combined form is the original nonconservative current -G^-1 L_q(G e^2), with no stationary or favorable sign assumed.
+
+### NHR v2
+
+Source: [native_bellman_reproducer_work_and_residual_quadratic_form.md](notes/native_bellman_reproducer_work_and_residual_quadratic_form.md),
+21e461444962fbfcc2d1b0607bf0f8980812ccfa.
+Scoped written review: [independent_audit_native_bellman_reproducer_residual_reduction.md](audits/independent_audit_native_bellman_reproducer_residual_reduction.md),
+5bed34254e93ef08d6d5fb6d9c4fdd3ac8977ff3.
+
+The SAME continuous Bellman field has |D_G F|<=C A_gF+C sqrt(Gamma_S F), so its actual weighted integrated reproducer work is O(d_j+sqrt(d_j)). Its paired PV definition annihilates constants exactly. The residual quadratic reduction keeps true F receiving values, and binary affinity plus full D_g work transfers every large receiving loss with O(d_j) error. The quadratic sign remains open.
+
+### PRC
+
+Source: [conditional_physical_row_covariance_in_ballistic_bayes_current.md](notes/conditional_physical_row_covariance_in_ballistic_bayes_current.md),
+bcc24c5be9d723a0ef1df376fb913221e30739fc.
+Scoped written review: [independent_audit_conditional_row_covariance_ballistic_current.md](audits/independent_audit_conditional_row_covariance_ballistic_current.md),
+235bb480b63fe976351b0047d43806090fd0c8c5.
+
+At a positive symmetric cutoff, the COMPLETE unrestricted binary current is bounded by C R minus its true small square and full large receiving loss, plus exactly int p c(O,w) delta^2_(tau w,w)u nu. Here c=Cov(I,q|O)=u(1-u)(q_1-q_0) is even. Both ground-score errors cost structural risk. The covariance vanishes for conditionally color-independent rows and is paid at the actual product source; it is not paid on general native descendants.
+
+### HWT
+
+Source: [fixed_test_weak_transport_of_harmonic_receiver_average.md](notes/fixed_test_weak_transport_of_harmonic_receiver_average.md),
+e0c75d92c3274517b99dfc30d701f093e1a222b4.
+Scoped written review: [root_audit_fixed_test_weak_transport_of_receiver_average.md](audits/root_audit_fixed_test_weak_transport_of_receiver_average.md),
+988b80d2c5a60ce4ae8b4a8cbb273a663eeedc30.
+
+The SAME barU and barU^2 have a paid SIGNED weak transport pairing against fixed dictionary tests, after the exact Feynman--Kac path-weight conversion. True sources and both endpoint potentials are retained; fixed-floor horizon integration pays the fine potential. Selecting the predictor at the endpoint and holding it fixed along each characteristic avoids an unpaid switching variation. No absolute BV or time-active test estimate follows.
+
+### PRC-S v2
+
+Source: [selected_folded_row_positive_frozen_covariance_at_product_birth.md](notes/selected_folded_row_positive_frozen_covariance_at_product_birth.md),
+a2fa538586a985a5fd984c9af00d4bddefb30d23.
+Scoped written review: [independent_audit_selected_folded_row_positive_covariance.md](audits/independent_audit_selected_folded_row_positive_covariance.md),
+303ba8de27727a8f5a884c11b015033a06f530d6.
+
+The exact folded selector at a true full product birth yields a fixed POSITIVE signed PRC covariance on one fixed output/mark box while its local field error, curvature and PDE source vanish as alpha^2 and its jump energy as alpha^4. Positive Gaussian width is fixed before alpha. This excludes only local field-work-only payment; risk-sized payment, retained forms, full-output cancellations and the fixed future chronology remain available.
+
+### PRC-L v2
+
+Source: [fixed_floor_posterior_legality_for_complete_ballistic_current.md](notes/fixed_floor_posterior_legality_for_complete_ballistic_current.md),
+1869d07b4d3dfd8eae17a05b2f88b0e8178f6049.
+Scoped written review: [root_review_fixed_floor_unrestricted_posterior_current.md](audits/root_review_fixed_floor_unrestricted_posterior_current.md),
+e3d4012af17b6b51068c5032a77f5032fa1c0ba7.
+
+At each fixed positive Gaussian width, actual conditional Gaussian/rho scores give global output Lp derivative bounds, strong canonical small PV convergence and complete large-current integrability. L1 density evolution and concavity yield the unrestricted binary chain rule; bounded-U moment densities give the exact unrestricted harmonic envelope at each classical stage. SAME-field replacements cost C_epsilon sqrt(d_j), with no finite dictionary or approximation defect. The signed covariance remains open; epsilon constants may multiply vanishing errors, not an uncontrolled risk clock.
+
+### TWR v2
+
+Source: [actual_two_receiver_pairing_and_signed_age_work_boundary.md](notes/actual_two_receiver_pairing_and_signed_age_work_boundary.md),
+4b2132a1ae924d5887b398cfcce46e04a8762d51.
+Scoped written review: [independent_audit_two_receivers_and_signed_age_work_boundary.md](audits/independent_audit_two_receivers_and_signed_age_work_boundary.md),
+f034a0e53699fe5cc2fcd947fb095e4401516031.
+
+The literal second product receiving error is bounded by SAME-W sender error plus clipped curvature divided by the old ground. Endpoint-g cancellation pays actual counted curvature AND transport in ordinary age measure. Exact integration by parts retains the positive lower-age future-work boundary; the raw folded identity also keeps forcing, ground potential, true overshoot and clipping corrections. The combined phase tail and logarithmic age-work trace remain unpaid; continued exits cost d_j M.
+
+### PRC-C
+
+Source: [unrestricted_current_signed_covariance_closure_criterion.md](notes/unrestricted_current_signed_covariance_closure_criterion.md),
+d9abebd4ad91abb312fcdf3819f3826178b905ae.
+Scoped written review: [root_audit_unrestricted_current_closure_criterion.md](audits/root_audit_unrestricted_current_closure_criterion.md),
+50857ea924e6fddd4a4d4a7dd08d5778d2a28130.
+
+CONDITIONAL closure theorem: the exact weighted signed-prefix covariance estimate PCC6, with a STRUCTURAL risk clock and native-vanishing remainder at each fixed Gaussian floor, forces a positive fine risk at every scale. Its logarithmic integral contradicts JBP/LFB's constant fine budget in the stated fixed-range/fixed-floor native order. The equivalent unrestricted U criterion retains all true receiving forms. PCC6 itself is UNPROVED.
+
+### PRC-G v2
+
+Source: [log_semiconvex_observation_kernel_and_floor_dependent_clock.md](notes/log_semiconvex_observation_kernel_and_floor_dependent_clock.md),
+cc02a2fe6fc458a1d5b5522706158a7b62f6b527.
+Scoped written review: [root_audit_log_semiconvex_kernel_and_floor_clock.md](audits/root_audit_log_semiconvex_kernel_and_floor_clock.md),
+ec650cf595bacb146c120fc09d9f8de48f9e79e0.
+
+The observation kernel's global log-Hessian lower bound gives an ALL-MARK lower generator estimate, hence the unrestricted complete current J<=C[1+(tau/epsilon)^sigma]R for every actual prior. Its integrated source floor deteriorates like exp(-C epsilon^-sigma), so this valid fixed-floor bound does not close PRC-C. Making epsilon vary would introduce a separate unestimated noise current.
+
+Additional independent review: [independent_audit_unrestricted_harmonic_moment_envelope.md](audits/independent_audit_unrestricted_harmonic_moment_envelope.md), f56956717b290c43e0ad0debbed6fb27d6ad09b4, binds PRC-L v2 Section 6. Root's full review independently reconstructs its v1 core and discloses the contributed U-envelope extension.
+
+Scope checks (read and checked by root; no new target theorem):
+
+- [fixed_test_transport_and_time_variation_occupation_scope.md](notes/fixed_test_transport_and_time_variation_occupation_scope.md), 30540a481d01ca06249b6ce395ea15f85ecc9082: exact HWT/OST norm, measure, transport and endpoint distinctions; the oscillatory diagnostic is explicitly non-native.
+- [late_primary_source_scope_check.md](notes/late_primary_source_scope_check.md), db17de9394c9793a6422c75730aca266159d13d2: checked primary papers and inherited nonkinetic/occupation scopes; no external theorem is imported as a closure.
+
+Version record: exact v1 blobs of NHR, PRC-S, PRC-L, TWR and PRC-G are retained in versions/. NHR v2 adds full true receiving transfers; PRC-S v2 clarifies target/backward sign conventions; PRC-L v2 adds the bounded-U moment envelope; TWR v2 clarifies the true stop/alive Palm convention; PRC-G v2 warns that varying the Gaussian width adds a new current. Their active statements and reviews are those linked above.
