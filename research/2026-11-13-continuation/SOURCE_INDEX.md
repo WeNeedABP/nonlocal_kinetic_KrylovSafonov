@@ -18,11 +18,12 @@ constant-core Hessian error. Individual regularity constants remain
 j-dependent. No structural overlap theorem follows. V1 is preserved in
 versions/ with blob 21af13fd6d1ea596326c8b9d18366dff678e5820.
 
-## FRT — checked finite-rate interior laws and terminal count weights
+## FRT — checked interior laws, all-mark extension and terminal counts
 
 Source: [fixed_bellman_finite_rate_laws_and_counted_sources.md](notes/fixed_bellman_finite_rate_laws_and_counted_sources.md),
-8043f6a74c4fccd4a6772301cd2063ccba6fdb4a.
-Matching independent audit:
+a068751ba8137d64ace7efcb140d82286d453397 (v2).
+V1 8043f6a74c4fccd4a6772301cd2063ccba6fdb4a is preserved in versions/.
+Matching v1 independent audit:
 [independent_audit_fixed_bellman_finite_rate_counts.md](audits/independent_audit_fixed_bellman_finite_rate_counts.md),
 75b5f55542dac243f7bc6762fdd3461a4db3e6e0.
 The same Bellman limit has linear-in-D full curvature and pre-reward
@@ -30,7 +31,12 @@ energy/fidelity on each fixed strict-interior finite-rate even control
 law with uniformly vanishing small-mark mass. An actual finite-channel
 likelihood gives FINAL exponential count weights and literal full source
 descendant budgets. Audit Section 7 also proves the same-field receiving
-error at actual product births. No source-overlap lower bound is claimed.
+error at actual product births. V2 Section 7 extends the SAME limit to a fixed
+all-mark, phase-Lipschitz even perturbation in a strictly smaller amplitude ball.
+A radial common-noise coupling and same-space Fatou remove its control cutoff.
+Its separate addendum [independent_audit_all_mark_interior_bellman_transfer.md](audits/independent_audit_all_mark_interior_bellman_transfer.md),
+4cf9674b32026c0d049e3afb94aecda6f16457f1, checks that extension.
+No source-overlap lower bound or merely measurable-control theorem is claimed.
 
 ## BPF — checked arbitrary fixed finite-channel transfer
 
@@ -85,7 +91,8 @@ A smooth finite-cutoff Bellman value of one common integrated spatial
 reward pays truncated curvature on the unchanged qhat baseline.
 Fixed-j continuity permits a monotone locally uniform limit; Fatou pays
 full curvature and jump energy on that same law. The limiting field is
-not asserted classical, and baseline-cutoff uniformity remains open.
+not asserted classical. GSM subsequently removes the original baseline-core
+error for its explicitly constructed all-mark smooth law.
 
 ## SBA — checked true-birth spatial adjoint gate
 
@@ -154,6 +161,131 @@ r^(−beta−1) physical clock. Its matching joint audit is
 951f845b61d87ea0c4d35494dd582b2afad68899 (linked with FRR above).
 Its actual native-current applications remain open.
 
+## UBR — checked uncapped broad-reset Bellman work
+
+Source: [uncapped_broad_reset_bellman_work_and_actual_jump_bracket.md](notes/uncapped_broad_reset_bellman_work_and_actual_jump_bracket.md),
+4eb56152a329ef4909724bda8c24642ce5ac19d4.
+Matching scoped audit: [root_audit_uncapped_broad_reset_bellman_work.md](audits/root_audit_uncapped_broad_reset_bellman_work.md),
+8077c5b73d46bb2a0d9459d2914cac5e0b10b8d5.
+All moments of the same Bellman work, including its OPTIONAL jump-square sum,
+transfer to the uncapped FCD broad-reset law. Optimizing the likelihood exponent
+gives F_R(D)=C ell_R exp(CR^2)D^(1/ell_R), ell_R=1+(2+sigma)log R,
+in the stated large-R range. The diagonal R^2 log R=o(log(1/D)) pays full
+curvature, the ACTUAL changed bracket, the entropy drift correction, literal
+broad receiving fidelity and polynomial-age weighted work. Weak Brownian
+convergence still does not give the actual noisy trace.
+
+## PBA — checked actual product-source adapter
+
+Source: [product_born_bellman_and_uncapped_reset_adapter.md](notes/product_born_bellman_and_uncapped_reset_adapter.md),
+6ed9e7cb2d2a43adc05cb9915f2e22f5b4267abf.
+Matching scoped audit: [root_audit_product_born_bellman_adapter.md](audits/root_audit_product_born_bellman_adapter.md),
+5e3a0135536c8441a4e756b5c2dbe9563107a50e.
+Predictable pre-jump restriction selects genuine product births, including
+exit-causing jumps, with positive both-color mass at the SAME birth time.
+Normalized full descendants inherit the same Bellman field and all BPF
+potentials. The FCD initial tilt preserves the birth-time/position/tag law;
+its count is conditionally Poisson, and a mixture after averaging birth time.
+This closes UBR's initial-product premise without asserting spatial overlap.
+
+## TGL — checked pointwise tempered generator and live-to-bit bridge
+
+Source: [tempered_generator_bound_and_native_live_to_bit_current_transfer.md](notes/tempered_generator_bound_and_native_live_to_bit_current_transfer.md),
+e667ac43b34b61b50d2e313fbb5fff8040d355d8.
+Matching scoped audit: [root_audit_tempered_copy_live_to_bit_bridge.md](audits/root_audit_tempered_copy_live_to_bit_bridge.md),
+723968ea603e80ce7c9e381fa7f827ec5cfe0ae8.
+The exact TBC density is comparable to <z>^(-m)<tau^(1/sigma)z>^(-m).
+Its pointwise absolute small-mark generator bound pays every posterior refit
+when the live label is replaced by its immutable bit. Full tails retain their
+own favorable receiving debit. The weighted replacement error vanishes on
+GAC's floor; the same-prior immutable-bit current remains open.
+
+## VCF — checked varying-age logarithmic fine budget
+
+Source: [common_count_dominator_and_varying_age_logarithmic_fine_budget.md](notes/common_count_dominator_and_varying_age_logarithmic_fine_budget.md),
+38b492d4c1612c4b1f29682f464d8e5b5e766ab9.
+Matching scoped audit: [independent_audit_common_count_varying_age_fine_budget.md](audits/independent_audit_common_count_varying_age_fine_budget.md),
+eace8aaf0bf61e79c79fba6ef32111bec36e9382.
+One actual count dominator 1+N_c/a pays the layer cake BEFORE the age varies.
+The sharp integrated fine budget therefore holds for deterministic varying
+ages. BSC's complete immutable mixture source and age variation are paid with
+their actual amplification. Its heterogeneous-current premise is still open.
+
+## PCL — checked short-mixture current stability
+
+Source: [short_recent_mixture_and_ordinary_native_current_stability.md](notes/short_recent_mixture_and_ordinary_native_current_stability.md),
+a4fe5fadac6a24b48394bfb8f5951527004f3f1d.
+Matching scoped audit: [root_audit_short_recent_native_current_stability.md](audits/root_audit_short_recent_native_current_stability.md),
+77cdff4ffc84b048758219dff6a9b4304632940c.
+The small-mark Brier current is Lipschitz in the full latent prior at cost
+C/tau, including every posterior refit. Xi_h differs from the ordinary law
+by at most 2h in variation. On VCF's schedule this only changes the unresolved
+small-mark gate by a vanishing weighted error. No absolute tail comparison
+or general full-current equivalence is claimed.
+
+## RPI — checked pure-recent physical current and exact source gate
+
+Source: [product_posterior_scores_and_actual_pure_recent_current.md](notes/product_posterior_scores_and_actual_pure_recent_current.md),
+c97e547dc218923932421673fae4909986dfd7c8.
+Matching scoped audit: [independent_audit_product_posterior_and_pure_recent_current.md](audits/independent_audit_product_posterior_and_pure_recent_current.md),
+5b190c0400a56147da09be595944cd38c9cefc77.
+The genuine product receiver gives posterior scores at scale tau. The actual
+pure-recent retained-half physical current is bounded by C B_nu+C h/tau^2,
+and its logarithmic fine budget and positive coarse face survive the same
+fixed h=sqrt(alpha)tau_min^2. The COMPLETE remaining source is exactly
+S_h=[B_nu-B_product-int R|u_nu-u_product|^2]/h. A closing bound on this
+signed source, with GAC's weighted error, remains unproved.
+
+## CRS — checked causal-record ledger and empty-record test
+
+Source: [causal_row_snapshot_native_ledger_and_empty_record_test.md](notes/causal_row_snapshot_native_ledger_and_empty_record_test.md),
+f9cfd1d036cc5fc7706938fc56d980b2ee6b01f0.
+Matching scoped audit: [independent_audit_causal_row_snapshots_and_empty_record.md](audits/independent_audit_causal_row_snapshots_and_empty_record.md),
+2fbdc1f37075f379e68fec3b77be59ad46b61964.
+Actual independent row snapshots have an exact source/record ledger.
+The weighted positive empty-record current equals the unchanged original
+positive current, so simply making empty records rare does not buy the
+required error. This is a limitation of that construction, not a target
+counterexample or a disproof of every signed correction.
+
+## MEP — checked exponent work and normalization
+
+Source: [moving_exponents_bounded_reference_and_color_normalization.md](notes/moving_exponents_bounded_reference_and_color_normalization.md),
+f07b20f1601eb1c16b4839ee709553842a239aad.
+Matching scoped audit: [root_audit_moving_exponents_and_color_normalization.md](audits/root_audit_moving_exponents_and_color_normalization.md),
+0ceec55bdc37e6d73baeadb91e71971d5f5819c7.
+The mass-preserving bounded reference pays every explicit moving-exponent
+logarithmic term. Normalizing the color deficit to keep a nonzero coarse
+face cancels the proposed small exponent factor. The admissible concave
+alternative has an order-one Brier current in its limit. No current closure.
+
+## SOV — checked selected-row temporal diagnostic
+
+Source: [selected_folded_row_oscillation_with_small_original_source.md](notes/selected_folded_row_oscillation_with_small_original_source.md),
+4eaa97d5436f5d0e51a2960f9aecae2e14e30ee6.
+Matching scoped audit: [root_audit_selected_folded_row_temporal_oscillation.md](audits/root_audit_selected_folded_row_temporal_oscillation.md),
+9a587f6b261df9dd158654f7b48aed0e2b86f15a.
+A one-bit smooth original field has O(alpha) source and O(alpha^2) work,
+while its exact folded selector and every allowed GSM approximation have
+order-one fast temporal oscillations on an actual positive-probability
+compact path event. Fixed-rate row prediction fails. Two native anchors
+and two colors are absent; only an absolute-row-modulus shortcut is ruled out.
+
+## PRS — checked source-age-uniform Bellman fidelity and work potentials
+
+Source: [pure_recent_bellman_supremum_fidelity_and_work_potentials.md](notes/pure_recent_bellman_supremum_fidelity_and_work_potentials.md),
+f120a649cca1330799b33b2e262f122b671f4a2d (v2).
+Matching independent audit:
+[independent_audit_pure_recent_bellman_supremum_and_work_potentials.md](audits/independent_audit_pure_recent_bellman_supremum_and_work_potentials.md),
+9badf1e00010444b231ed785e69b3e2ca23d8269.
+Count-weighted maximal tails give native squared recent fidelity O(D) and
+absolute O(D log(1/D)), uniformly in age. On the uncapped broad-reset law,
+a retained count in the likelihood moment gives age-uniform power-loss
+fidelity and cumulative/future baseline-work potentials. Instantaneous
+work density still has a 1/h bound. V1 a4c9988beb299fcb0e447214e0084da541f98a5b
+is preserved in versions/; v2 corrects the large-multiplier domain and
+the work-moment scope. No sharp spatial modulus is assigned to Bellman V.
+
 ## Provenance and preservation
 
 The initial main head was 0694a20196ec0978d1de913310c95913aa6f8861.
@@ -161,7 +293,9 @@ The original overview, summary and checkpoint remain exact in inherited/.
 The initial new-window checkpoint was pushed as
 153b1048ac0a8241c51118c65368438d2e5894ab. The first mathematical milestone
 was independently verified at 96a287e4fc01d54f9f96307bce4d8f69a602d41a.
-This snapshot is assembled on its complete tree.
+The second milestone was independently verified at
+4b10121d8b0218d68932a7c777444e58faa1b614. This snapshot is assembled
+on its complete tree b3412eb93eac4504ad94d1feef1c768e6dd172bc.
 
 The executor became unavailable during this window; GitHub and clock
 tools continued to work. All source/audit objects listed above were
@@ -177,9 +311,15 @@ frozen MBA source; it does not impersonate those missing original bytes.
 
 ## Next concrete mathematical actions
 
-Use GSM/BPF to test actual source communication under fixed directed
-finite-channel controls, including a rigorous treatment of unsmoothed
-no-reset branches and changing decoders. For the current route, transfer
-FRR's exact auxiliary identity to native chronology or test a causal
-record/variable-exponent correction. Retain the full sender, half common
-defect, source and fine trace. GAC8/LFB22 and the exact target remain open.
+Bound the exact pure-recent source RPI21 on its unchanged native law, or
+the equivalent complete ordinary signed current with its receiving defect.
+In parallel, use UBR/PBA's paid work in an ACTUAL same-field trace; a weak
+Brownian limit or merely vanishing changed-law error is insufficient.
+
+A rate distinction is essential: LFB's sharp-exponent layer cake costs
+(spatial deficit)/alpha. The UBR power-loss bound alone is not an O(alpha)
+spatial deficit and does not transfer that fine budget. The Bellman field
+has no proved uniform sharp spatial modulus. Keep these laws and fields
+separate until an explicit bridge is proved.
+
+The fixed deadline remains 17:14:57 UTC. Research is continuing.

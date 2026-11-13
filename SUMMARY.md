@@ -1,46 +1,52 @@
 # Research summary — 13 November 2026 continuation
 
-The exact target is **UNRESOLVED**. Fixed active window:
+The exact target is **UNRESOLVED**. The fixed active window is
 **09:14:57–17:14:57 UTC on 13 November 2026**.
 [README](README.md) is the concise overview; [checkpoint](checkpoint.md)
-retains the complete authoritative statement and live execution state.
+retains the complete authoritative problem and execution state.
 
 The [current source index](research/2026-11-13-continuation/SOURCE_INDEX.md)
-contains the exact version-bound proof/audit pairs.
-The [inherited summary](research/2026-11-13-continuation/inherited/SUMMARY.md)
-and [10 November index](research/2026-11-10-transport/SOURCE_INDEX.md)
-remain preserved.
+binds the results below to exact proof versions and scoped written audits.
+CHECKED is not formal verification. Historical supporting proofs remain
+in the [10 November index](research/2026-11-10-transport/SOURCE_INDEX.md)
+and the preserved [inherited summary](research/2026-11-13-continuation/inherited/SUMMARY.md).
 
-| Claim | Supported conclusion | Still required |
+| Result | Supported conclusion | Remaining obligation |
 |---|---|---|
-| GSM | All-mark smooth baseline; actual gray exit paid; original core-Hessian error removed | Structural communication independent of fixed-j flow norms |
-| IRB | Same-law full Bellman curvature and jump energy after control-cutoff limit | Native receiving/current bridge; no classical limit derivative asserted |
-| FRT | Linear same-envelope work on fixed interior finite-rate laws; final count and source budgets | Spatial source-overlap lower bound |
-| BPF | Higher Bellman work moments; arbitrary fixed finite directed-channel transfer with D^beta loss | Actual trace/overlap beyond weak rapid-reset limits |
-| FRR | Exact retained-half native current equals a frozen-row information derivative minus dissipation | Transfer from auxiliary derivative to native chronology |
-| MBA, SBA, CSO | Classical adjoints and true source gates with explicit core dependence | Core-compatible diagonal where that older route is used |
-| NPD | Positive nonlocal power current has a genuine gamma−1 factor | Full physical mark diagonal / signed native telescope |
-| SMT, NMV, WFC | Audited obstructions and exact normalized/weighted-copy costs | A different native cancellation or closing estimate |
+| GSM / IRB | All-mark smooth baseline, paid gray exit, same-law full Bellman limit | Structural communication independent of fixed-index derivatives |
+| FRT v2 | Linear work on strict-interior finite-rate laws and fixed Lipschitz all-mark controls; actual counted sources | No arbitrary measurable-control theorem or overlap lower bound |
+| BPF / UBR | Higher work moments, uncapped broad-reset transfer, full changed bracket and entropy drift | Actual noisy trace; weak diffusion convergence is insufficient |
+| PBA | Genuine product starts, same-time both-color fibers, true receiving/exit chronology | Spatial communication |
+| PRS v2 | Pure-recent Bellman fidelity and work potentials uniform in source age | Instantaneous density work and source sign; no new spatial modulus |
+| TGL | Sharp tempered kernel bound; full small-mark live-to-bit refit | Same-prior immutable-bit current |
+| VCF | Varying-age logarithmic fine budget and paid mixture source/age | Same-mixture heterogeneous current |
+| PCL | Short mixture changes ordinary small-mark current only by a vanishing weighted error | A field-dependent signed estimate |
+| RPI | Pure-recent physical current <= C B+C h/tau^2; compatible fine/coarse faces | Exact source (B_nu-B_product-refit)/h |
+| FRR | Exact retained-half native current as frozen-row information derivative minus dissipation | Transfer from auxiliary parameter to native chronology |
+| CRS / MEP / SOV | Exact record-source, exponent-normalization and selected-row oscillation diagnostics | They do not close or refute the native current |
+| MBA / SBA / CSO | Earlier classical adjoint and constant-core source gates | Their original compatible core/native diagonal |
+| NPD / SMT / NMV / WFC | Power-current factor and precise positive-telescope/clock costs | A signed native cancellation |
 
-CHECKED means a scoped written audit, not formal verification.
-No target proof or fixed-tuple counterexample has been obtained.
+The current constructive focus is RPI's exact signed source and the
+conditional variance of a SAME-law linear reward adjoint. The literal
+product receiver and the ordinary spatial flux must remain visible.
+A new-law power-loss error does not supply LFB's O(alpha) spatial fidelity.
 
-## Procedure and authority
+## Authority and preservation
 
-- [mathematical_research_goal.md](mathematical_research_goal.md),
+- Procedure: [mathematical_research_goal.md](mathematical_research_goal.md),
   64805277286a091ae28f0cbea6b485e5fb8ce8d3.
-- [TARGET](docs/research/TARGET.md),
+- Target: [TARGET](docs/research/TARGET.md),
   7cec0ec9965a2ec783f4c80b2af915ee29632f24.
-- [Inherited source index](research/2026-11-10-transport/SOURCE_INDEX.md),
-  9bd1e85279f6e7eaf2fe50402be0f27d2686ff04.
-- [Prior checkpoint](research/2026-11-13-continuation/inherited/checkpoint.md),
+- Prior checkpoint: [inherited/checkpoint.md](research/2026-11-13-continuation/inherited/checkpoint.md),
   4722f24d71bbb6aa3d17718a6b6d5b0878351d89.
 
-The initial checkpoint 153b1048ac0a8241c51118c65368438d2e5894ab and
-first research milestone 96a287e4fc01d54f9f96307bce4d8f69a602d41a were
-pushed and independently verified. The next snapshot is built on the
-complete latter tree, preserving all historical objects.
+Verified new-window publications before this snapshot:
+153b1048ac0a8241c51118c65368438d2e5894ab,
+96a287e4fc01d54f9f96307bce4d8f69a602d41a, and
+4b10121d8b0218d68932a7c777444e58faa1b614.
+This milestone is assembled on the complete last tree.
 
-The executor outage has not ended the window. One earlier local root
-audit awaits exact-byte recovery; its distinct connector-written
-replacement review is complete and separately identified.
+The executor outage has not ended the window. One earlier local audit
+awaits exact-byte recovery; its separately identified connector review
+is complete. No historical proof or unrelated blob is deleted.

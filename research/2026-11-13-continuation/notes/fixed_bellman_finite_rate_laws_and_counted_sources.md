@@ -1,8 +1,13 @@
 # A fixed Bellman envelope on finite-rate interior laws and counted sources
 
 Date: 2026-11-13 UTC. Author: /root.
-Abbreviation: FRT. Version 1.
-Status: auxiliary theorem; independent audit requested.
+Abbreviation: FRT. Version 2.
+Version 1 is preserved at versions/fixed_bellman_finite_rate_laws_and_counted_sources_v1.md,
+blob 8043f6a74c4fccd4a6772301cd2063ccba6fdb4a, with independent audit
+75b5f55542dac243f7bc6762fdd3461a4db3e6e0.
+Sections 1--6 retain that theorem. New Section 7 extends its interior
+control conclusion to fixed phase-Lipschitz all-mark rows by a proved
+strong coupling. That extension requires a separate independent audit.
 The target Holder estimate remains unresolved.
 
 ## 1. Fixed objects and the exact additional scope
@@ -265,3 +270,180 @@ The unresolved action is to combine these same-test source budgets
 with a structural spatial communication mechanism. Positivity at
 each fixed smooth index, or close sample paths against changing
 Borel decoders, does not supply that mechanism.
+
+## 7. All-mark interior controls by a strong radial coupling
+
+This section replaces FRT2's finite-mass condition by a regularity
+hypothesis on one FIXED control, without enlarging its amplitude.
+The baseline is GSM's all-mark q_s. Let b(t,z,w) be Borel in time
+and marks, even in w, and satisfy
+
+    |b|<=eta'<eta,
+    |b(t,z,w)-b(t,z',w)|<=L_b |z-z'|                 (FRT18)
+
+uniformly in t,w. L_b is finite at the fixed classical index;
+it need not be structural or uniform in j. The control is
+deterministic in (t,z,w), with no tag dependence. Its total mark
+mass may be infinite.
+
+Put q_infty=q_s+b and
+q_n=q_s+b 1_(|w|>=delta_n), with the same delta_n as V_n.
+These rows are structurally bounded above and below. Reserve
+q0=lambda/4 as in GSM and set c_n=q_n-q0, c_infty=q_infty-q0.
+The residuals have a uniform positive lower bound and uniform
+phase-Lipschitz constant, independently of n.
+
+### 7.1 Actual laws and an explicit coupling
+
+For physical marks |y|<1, construct the residual amplitude F_n
+by the radial inverse from GSM:
+
+    integral_(R_n)^1 c_n(t,z,r theta) r^(-1-sigma)dr
+                       =rho^(-sigma)/sigma,
+    F_n(t,z,rho theta)=R_n theta.
+
+The same definition gives F_infty. Only a first-order phase
+Lipschitz bound is needed here; a radial cutoff discontinuity
+in c_n does not invalidate the monotone inverse.
+
+Indeed, the phase difference of the tail integral is at most
+L |z-z'| (R^(-sigma)-1)/sigma, while its radial slope has magnitude
+at least c R^(-1-sigma). Comparing the two monotone inverses,
+using their structural radial comparability, gives
+
+    |F_n(t,z,w)-F_n(t,z',w)|
+              <=C_j |z-z'| min(|w|,1),                         (FRT19)
+
+uniformly in n. For non-small |z-z'| the same bound follows
+from |F_n|<=C min(|w|,1). This direct comparison avoids
+differentiating the discontinuous mark cutoff.
+
+For every physical R>=delta_n, the c_n and c_infty tail
+integrals AGREE exactly. Hence F_n=F_infty whenever the
+infinite-row inverse radius is at least delta_n. In the
+remaining case structural comparability implies |w|<=C delta_n,
+and both amplitudes are at most C|w|. Consequently
+
+    sup_(t,z) integral |F_n-F_infty|^2 nu(dw)
+                              <=C delta_n^(2-sigma).           (FRT20)
+
+Use the same additive q0 small-jump noise and the same residual
+auxiliary Poisson marks for the two kinetic flows. Their
+physical large-mark rows are identical for delta_n<1.
+Couple their dominating large proposals and their acceptance
+marks. Until the first unmatched large proposal, every matched
+large jump cancels in the phase difference.
+
+As in the GSM audit, freeze the difference at the PRE-JUMP
+value of that first unmatched proposal. The small-amplitude
+L2 Lipschitz estimate, FRT20, the Poisson maximal inequality
+and Gronwall give
+
+    E sup_(t<=H, before mismatch)|Z_t^n-Z_t^infty|^2
+                              <=C_j delta_n^(2-sigma).         (FRT21)
+
+The common large row has finite integrated phase-Lipschitz
+constant. Its mismatch intensity is at most C_j|Z^n-Z^infty|;
+therefore
+
+    P(a large mismatch before H)
+                              <=C_j delta_n^(1-sigma/2).       (FRT22)
+
+This proves uniform-on-the-strip convergence in probability
+of the two coupled paths. On the no-mismatch event individual
+heavy common jumps cancel; no second moment of those individual
+full-tail paths is required. The exceptional mismatch event
+has vanishing probability and is not included in the L2 norm.
+
+The globally L2-Lipschitz radial coefficients and linear flight
+construct each small-jump strong law. Finite large-proposal
+interlacing supplies the full Markov laws. Thus q_infty is an
+actual constructed law; it is not inferred from weak convergence
+of unspecified martingale solutions.
+
+### 7.2 Uniform work before taking the changing-law limit
+
+For each n, b_n=b 1_(|w|>=delta_n) is a legitimate finite-cutoff
+IRB control. Its size is at most eta'. There is NO below-cutoff
+mismatch in the Bellman equation on q_n. Consequently the same
+proof as FRT4--8 gives
+
+    E_(q_n) integral_0^H A_(V_n,>=delta_n)dt
+        +sup_(t<=T1)E_(q_n)|V_n(t,Z_t)-I|
+        +E_(q_n) integral_0^T1 G_(q_n)(V_n)dt
+                              <=C_(eta-eta')(D+epsilon_n).     (FRT23)
+
+The finite rates of b_n can diverge. They do not enter this
+coercive Dynkin bound. The uniform D comes from the ORIGINAL
+pointwise W comparison on these actual controlled laws.
+
+There is also a GLOBAL conditional potential bound for curvature.
+From an arbitrary deterministic start (s,z), the pointwise inequality
+
+    J_n V_n-L_(b_n)V_n
+        >=(eta-eta') A_(V_n,>=delta_n)/2-C epsilon_n
+
+and nonnegativity of the reward imply
+
+    E_(q_n;s,z) integral_s^H A_(V_n,>=delta_n)dt
+        <= 2[V_n(s,z)+C epsilon_n(H-s)]/(eta-eta')
+        <= C_(eta-eta',H).                                    (FRT24)
+
+No tagged-start or native near-bit input is used in FRT24.
+
+### 7.3 The strong same-space passage
+
+Choose a subsequence along which the coupled paths converge
+uniformly almost surely, using FRT21--22. IRB/GSM already give
+local uniform convergence V_n->V_infty in time and phase,
+with one fixed-index phase/time modulus independent of n.
+Every cadlag limiting path has bounded range, and uniform
+path convergence keeps the coupled ranges in one random
+compact set.
+
+It follows that for every fixed nonzero w, the centered
+increments at (t,Z_t^n) converge to those of V_infty at
+(t,Z_t^infty), for dt nu(dw)-almost every (t,w).
+The row factors in the jump-energy integral also converge:
+the cutoff eventually excludes each fixed w, and the full
+rows are uniformly phase-Lipschitz.
+
+Fatou on the ONE underlying coupled probability space times
+dt nu(dw), followed by bounded convergence for fidelity, gives
+
+    E_(q_infty) integral_0^H A_(V_infty)dt
+        +sup_(t<=T1)E_(q_infty)|V_infty(t,Z_t)-I|
+        +E_(q_infty) integral_0^T1 G_(q_infty)(V_infty)dt
+                              <=C_(eta-eta')D.                (FRT25)
+
+The same per-start construction and Fatou applied to FRT24 give
+
+    sup_(s,z) E_(q_infty;s,z)
+                  integral_s^H A_(V_infty)(t,Z_t)dt
+                              <= C_(eta-eta',H).              (FRT26)
+
+The bound is uniform in the phase-Lipschitz constants, although
+those constants are used to prove convergence at each fixed
+index. A family b_j with finite individual L_(b_j) is therefore
+permitted in this conclusion, provided its common amplitude
+margin eta-eta' stays positive.
+
+Before the reward interval, V_n(t,Z_t^n)-C epsilon_n t is a
+supermartingale in the common driving-noise filtration.
+The coupled convergence is bounded in the value variable.
+Passing its conditional inequality against any bounded
+past-measurable test gives the supermartingale property of
+V_infty(t,Z_t^infty). This is still a process statement, not
+a newly asserted classical transport derivative.
+
+This is a legitimate changing-law passage because BOTH the
+strong coupling and the common value modulus have been proved.
+Weak convergence against an unrelated varying Borel decoder
+would not justify it. No all-mark measurable control lacking
+FRT18 is covered, and the original perturbation ball has not
+been widened.
+
+The exact next action remains a structural communication
+estimate. FRT25--26 enlarge the actual laws on which the same
+field's work is known; they do not provide a lower bound on
+spatial source overlap.

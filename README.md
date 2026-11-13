@@ -4,31 +4,36 @@
 
 ## Problem and authority
 
-Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded classical kinetic equations with arbitrary measurable, increment-even, stable-comparable kernels. The complete statement is [TARGET](docs/research/TARGET.md), copied exactly from [launch_message.txt](launch_message.txt) and retained in [checkpoint.md](checkpoint.md). A refutation must defeat every positive exponent for one fixed structural tuple.
+Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded classical kinetic equations with arbitrary measurable, increment-even, stable-comparable kernels. The complete statement is [TARGET](docs/research/TARGET.md), copied exactly from [launch_message.txt](launch_message.txt) and retained in [checkpoint.md](checkpoint.md). A refutation must defeat every positive exponent at one fixed structural tuple.
 
 ## Research map
 
 | File | Purpose |
 |---|---|
 | [checkpoint.md](checkpoint.md) | Exact target, fixed deadline, live obligations and publication state |
-| [SUMMARY.md](SUMMARY.md) | Concise current source map |
-| [Current source index](research/2026-11-13-continuation/SOURCE_INDEX.md) | Exact new proof/audit pairs and limitations |
-| [10 November index](research/2026-11-10-transport/SOURCE_INDEX.md) | Inherited results and supporting proofs |
-| [Previous handoff](research/2026-11-13-continuation/inherited/checkpoint.md) | Complete prior frontier, preserved unchanged |
-| [Approaches](docs/research/APPROACHES.md) | Earlier failures and precise reopening conditions |
+| [SUMMARY.md](SUMMARY.md) | Concise supported-result map |
+| [Current source index](research/2026-11-13-continuation/SOURCE_INDEX.md) | Exact new proofs, audits and restrictions |
+| [10 November index](research/2026-11-10-transport/SOURCE_INDEX.md) | Inherited native-current and trace arguments |
+| [Previous handoff](research/2026-11-13-continuation/inherited/checkpoint.md) | Prior frontier, preserved unchanged |
+| [Approaches](docs/research/APPROACHES.md) | Earlier failures and reopening conditions |
 
 ## Strongest supported progress
 
-**GSM removes the original constant-core error.** A paid gray-band exit permits an all-mark smooth baseline, its actual law and classical adjoints. **IRB** then removes the inner Bellman control cutoff on that unchanged law, retaining full curvature, jump energy and near-bit fidelity. Individual smoothing/flow constants remain unbounded in the native index.
+**GSM/IRB/FRT** construct an all-mark smooth baseline and one continuous Bellman limit with full curvature and jump energy. FRT now covers fixed phase-Lipschitz all-mark interior controls through a strong common-noise limit. Individual regularity constants remain unbounded in the native index.
 
-**FRT/BPF enlarge the same-envelope law interface.** FRT gives linear work on strict-interior finite-rate laws and actual counted source descendants. BPF derives higher moments from bounded conditional Bellman potentials and permits arbitrary fixed bounded finite-channel modifications, including directed receivers, with a stated power loss. Neither supplies a spatial overlap lower bound.
+**BPF/UBR/PBA** transfer the same Bellman work to actual uncapped broad-reset laws, including their full changed bracket and drift. A genuine product-born adapter supplies positive color masses in the same birth-time fibers. **PRS** pays recent-population near-bit errors uniformly in source age, while retaining the distinction between work potentials and instantaneous work.
 
-**FRR identifies the exact native residual current** with an auxiliary whole-row information derivative and a favorable defect, including the natural row's odd drift and full tails. The information potential is bounded by the live Brier risk. Its auxiliary derivative has not been transferred to native time/copy scale.
+**TGL/VCF/PCL/RPI** sharpen the original native-current route. TGL pays live-to-bit replacement; VCF removes the fixed-age restriction from the logarithmic fine budget. RPI bounds the actual pure-recent physical current by
+`C B_nu+C h/tau^2`, with a compatible fine budget and unchanged positive coarse face.
 
-**MBA/SBA/CSO** remain valid construction and source-overlap gates in their stated constant-core scopes. **NPD/SMT/NMV/WFC** supply the power-current reduction and precise limitations of positive mark telescopes and weighted-copy clocks. All checked claims have scoped written audits; those are not formal verification.
+The exact remaining RPI source is
+`[B_nu-B_product-int R|u_nu-u_product|^2]/h`.
+Its sign and transport contribution are unpaid. FRR's whole-row derivative remains auxiliary. CRS, MEP, SOV and PCL identify specific failed shortcuts; none refutes the target.
 
 ## Bottleneck and next concrete action
 
-Obtain structural spatial communication on the GSM/BPF actual laws, or prove the complete heterogeneous-current estimate GAC8/LFB22. Fixed-index smoothness, a fixed-core minorant, weak diffusion limits and close paths against changing Borel decoders do not close these obligations. The current tests are finite directed-reset communication and causal/variable-exponent corrections to the exact FRR current.
+Estimate the complete signed pure-recent source using the same native decoder, literal receiver and actual chronology. In parallel, test a linear reward adjoint and its exact conditional-variance ledger, retaining the full jump square.
 
-The executor is unavailable; research and preservation continue through working GitHub and clock tools. This is an active-window overview, not a final handoff.
+Weak Brownian limits do not pass varying decoders. The Bellman field has no proved sharp native spatial modulus; a vanishing power-loss fidelity cannot replace the O(alpha) fidelity in LFB. The earlier constant-core overlap gate still needs its stated compatible diagonal.
+
+All checked claims have scoped written audits, not formal verification. The executor is unavailable; research and preservation continue through GitHub and clock tools.
