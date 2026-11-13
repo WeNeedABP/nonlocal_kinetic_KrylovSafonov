@@ -7,11 +7,11 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new eight-hour window AC
 - Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov; branch main, upstream origin/main.
 - Local root: /workspace/scratch/3283b20677bb/nonlocal_kin_krylov.
 - Initial head: 0694a20196ec0978d1de913310c95913aa6f8861; base tree 8fe67f7b2933eb86cfb1337916fca57909d820cc. The initial sparse checkout preserved all 6,122 original blob references, modes and paths and was clean.
-- Last independently verified publication before this snapshot: **ffc312381b8e5bb33860b60858f7d39c933a4a8c**, tree **406d48b6e066a07c479e2c4651214871be4ae6c2**. This snapshot uses that complete base. Read the live head before later writes and use a non-force expected-head update.
+- Last independently verified publication before this snapshot: **b5e3e0f4466e3031949ad818e9d7b74b301d6c33**, tree **5913e65f3fe1bf3d5388f24061888b25ea789983**. This snapshot uses that complete base. Read the live head before later writes and use a non-force expected-head update.
 - GIT_SYNC: COMMIT_AND_PUSH, explicitly authorized for task-owned research. The containing milestone is verified after publication; uploaded immutable sources alone are not described as branch-published.
 - Observed start: **2026-11-13 09:14:57 UTC**, 10:14:57 Europe/Berlin.
 - Fixed deadline: **2026-11-13 17:14:57 UTC**, 18:14:57 Europe/Berlin. The explicit eight-hour parameter governs the repeated four-hour prose. Never reset this deadline.
-- Clock for this snapshot: **2026-11-13 14:56:29 UTC**. 5 hours, 41 minutes and 32 seconds have elapsed; the fixed window remains open and work continues.
+- Clock for this snapshot: **2026-11-13 15:42:01 UTC**. 6 hours, 27 minutes and 4 seconds have elapsed; the fixed window remains open and work continues.
 - Actual runtime boundary so far: the executor became unavailable around 09:31:52 UTC; the platform confirmed it, and a root command also failed. GitHub, clock and all three research workers function. This outage is not presently a stopping boundary.
 - No continuation after a final response is promised.
 
@@ -171,77 +171,87 @@ No complete target solution exists.
 39. **SRE**, dfef93bcf92f7fdf13191cb8f82e43495252377b; audit 1035cc3c816aa57a477d6de48cb5e145e19319c4.
     A faster frequency choice makes the same pointwise transport diverge while both exact SPC favorable physical forms and E1 stay bounded, and the adjacent-gain term is lower order. No fixed physical-form fraction repairs that pointwise estimate. Signed spacetime/cross-degree cancellation and native fidelity remain possible.
 
+### Eighth milestone: checked fine/source and bounded-predictor reductions
+
+40. **STB**, 8a30f8d9d82ae97508e65ba65730ba696582dc91; audit 6ca2ffc47079e6c33f76a212b1e40f537319f374.
+    The SAME Student-averaged native decoder has a sharp spacetime modulus. One latent-birth classifier and horizon-to-birth Fubini give a CONSTANT fine budget for every bounded velocity-only source with h_z<=C exp(-eta z), eta>0, without a lower bound on kappa h or h. Full natural path moments, true receivers and native order are retained. SAME F/U transfer costs d_j M. The earlier ROT/RMC small-epsilon fine penalty is unnecessary for this covered family.
+41. **LKB**, 370bddce4075afc00690479bd4b027b43a1d878c; audit 3070a4c3f93825de26c2248d0840d8c8b45f549d.
+    A positive logarithmic Student kernel has a full heterogeneous frozen-row lower bound paid by its lower endpoint plus C times the kernel. Its exact reverse current is R'<= [C+1/(tau Z)]R+[sigma L_hi-(sigma+1-C2 A^-sigma)L_lo]/(tau Z)-c1 D. All losses use the SAME mixture posterior. The positive upper endpoint remains unpaid.
+42. **COA**, 95ecaa663cc488b753332e8e9116370f789bb594; audit f2b88c09519204555de192f503e3155a83298c63.
+    One common OUTER age makes every inner-scale source exponentially recent. The true unrevealed population has STB's constant fine budget. Its complete source, age and scale derivatives transfer to LKB with the MATCHED residual dE-(C+Gamma)E; the integrating factor pays only its endpoints. The LKB endpoint losses and negative form stay on the instantaneous ordinary-parent law. A full homogeneous stable calibration shows fixed-birth cancellation returning through the source edge.
+43. **LAP**, 5e4a5153b5107d541951a39efca991467cc1f74d; audit 9211e2f7bd30e2e75de197e3ce7762fb77283a89.
+    The exact parameter current is (partial_tau-A/tau partial_A)R=C_phys+(R-L_lo)/(tau Z). Positive log-amplitude averaging retains its full moving upper trace. A finite-characteristic argument excludes removing that trace on a bounded amplitude interval by a universal locally integrable multiplicative clock alone. Risk-specific use of paid negative forms and genuine second populations remain open.
+44. **LCP**, 648b60757b8a97b5c3246fbb844c3058e4225924; audit 477bde0438e524dee76567222e62836d22e07245.
+    An actual UNKILLED upper-channel descendant population cancels LKB's upper face at the colored density level. The exact normalization G_L=Z[1+sigma log(Z/Z(L))] is critical. SAME F/U fidelity costs d_j after horizon Fubini, and amplified native future work costs d_j Zmax. Its actual heterogeneous current J_M and immutable fine budget remain open. Its normalized full-prefix path weights are not uniformly integrable; no phase/output impossibility follows.
+45. **JBP**, 8435117a14ed78899841d99957ccb64c3d01d5e1; audit 4eb2ca5823616c7029213307c0b9215b4ff7e0e0.
+    Global polynomials in F=X+tau V+epsilon Z and D=V-Y, weighted by g(V)h(F), have an exact no-transport ledger with one degree-independent physical constant, all joint moments, zero initial face and positive literal HBA source. The unrestricted native fine risk is paid; the precise joint-polynomial closure defect is not.
+46. **JPC**, 098631a6c39c051cf603f034cb559b58207c0939; audit d37d9a0d00d5a2c703e6ab28d31597bc25044b1a.
+    Every bounded member of polynomial L2 closure under a subexponential lower weight is constant, by scaled Gevrey reproducers. Three genuine large jumps give the required joint lower component for a full constant stable product-born law. Its translated two-color posterior is nonconstant and has a positive JBP closure defect. No native common near-bit countersequence is supplied.
+47. **BTR**, 701e3a868a5ce6d18a5b363f59aeb35094ea7d26; audit a2c06557263fedd9c5e48bff948b64dbc97479ad.
+    Bounded saturated and rational polynomial predictors are dense for every finite observation law and preserve the exact ballistic envelope. The complete SPC current gains the precise high-pass residual 2 E[(I-Phi) D_V Phi_hat], with full favorable small and large receiving forms retained. A degree-two bounded family gives pointwise current of order N^(sigma/2), so a generic pointwise extension fails. An integrated native payment remains open.
+48. **BTR-U**, b965ec43a5ee8f53ea12e429c5f7c73ece36f049; audit f99f6fa0ac86e20ae8987cdc5d18b2244a001d04.
+    At each fixed positive observation floor, compact observed-posterior regularity and uniform weighted tightness give ONE finite saturated-polynomial dictionary for all native stages. Its residual is dominated, after noise averaging, by the old Student ground. Thus I can be replaced by the SAME U/F in the integrated high-pass term at cost C_dictionary d_j, with fixed-model-then-native limit order. The remaining (U-Phi) covariance is not paid.
+49. **GOT**, 899c2b20e9267b5feec28ec7df8a80e6205cbae3; audit d139f6674fd3b604dec155526fae112d635deb07.
+    The centered Gaussian score identifies a negative top-degree square and a conditional bounded-focal degree average O(B^2 log^2 K/(K tau epsilon^2)). Fixed-degree centered integrability needs no X second moment. On the actual unbounded focal law the square cancels exactly against the Gaussian/receiver-score identity; the bounded-multiplier tail gate remains.
+50. **SPT**, 724318f8ca9608eca8322fee95c9a2bb2db46289; audit cdeed7a93133aa1bc30bc187af1d5f70574d0380.
+    A genuine finite product population has an exact affine transport potential. A Gaussian artificial receiver gives a favorable signed remainder without making the actual product velocity Gaussian. Every fixed Fourier degree has a boundary primitive; pointwise countertest spikes need not obstruct integrated estimates. The actual continued law retains explicit mixed residual moments and its full physical derivative.
+
+The RMC/ROT bounds above remain valid historical estimates. STB removes their small-age fine penalty for exponentially recent bounded-scale families, and COA's MATCHED residual has endpoint-only cost; a bare dE in a different current still needs its own clock payment.
+
 ## Exact remaining obligations
 
-The latest precise regression obligation is a SIGNED spacetime or cross-degree
-payment for the actual PGRS/RGT transport. SPC-G supplies its global physical
-ledger. PBC/SRF/SRE rule out the specified raw graph and pointwise adjacent-gain
-shortcuts, including an unweighted physical-form repair. They do not rule out
-a native-specific estimate or furnish a target counterexample.
-
-RMC supplies a legal deterministic-floor source-transfer interface, but its
-instantaneous parent-row current retains the fresh-velocity dilation. USL20
-remains a separate complete signed mixture gate; none of its retained terms
-has acquired a favorable sign by the new fine-budget estimates.
-
-The most explicit new frontier is HSF10, on the SAME actual ordinary
-spatial history:
-`M=2 int R Cov(I,b(birth,X)-Y_fresh | birth,O) dot grad posterior`,
-where b=E[V_parent|birth,X] and Y_fresh has the genuine product receiver.
-
-- Prove a closing upper estimate for M with GAC's tight horizon clocks,
-  reciprocal-divergent amplification and vanishing location-weighted
-  error, or prove actual native spatial spacetime communication.
-- The complete equivalent HVR source-minus-square remains unpaid.
-  Its positive collision square cancels D_h; it is not additional free
-  dissipation. The conditional color-velocity remainder is already paid.
-- HPT now pays the finite-h potential's SIGNED derivative and rough A
-  product for tight scalar clocks after birth/output integration, using
-  its uniform D/h+Ch/tau_min bound. No total-variation or conditional
-  birth-fiber clock estimate follows.
-- Preserve the exact full natural row, canonical drift, true receiving
-  tails, source chronology and original observed birth. HVR is matched
-  with NLA's explicit r0=r so the natural initial law is m0 times eta.
-- LFB still uses the original sharp theta/W decoder and costs
-  (spatial deficit)/alpha. NLA/NGB provide linear fidelity; UBR's merely
-  vanishing power-loss estimate remains insufficient by itself.
-- An actual overlap/trace is still needed on the broad-reset route.
-  Weak Brownian limits and FSD observed mixing leave the microscopic
-  decoder unresolved. Generic full-phase occupation UI is disproved
-  by the inherited CSI example; this is not a spatial spacetime refutation.
-- A target refutation must defeat every exponent at one fixed tuple.
-  No present auxiliary example meets that contract.
+1. **Bounded joint regression:** BTR12 has the full residual
+   2 E[(I-Phi) D_V Phi_hat]. BTU12 permits I -> SAME U/F with
+   O(C_dictionary d_j) error at fixed finite model and positive floors.
+   Pay the remaining (U-Phi) covariance together with the stated
+   small square and FULL large receiving loss. The quadratic bounded
+   countertest excludes a generic pointwise SPC extension.
+2. **Logarithmic kernel:** LKB/COA retain
+   sigma L_hi^ins-(sigma+1-C2 A^-sigma)L_lo^ins-c1 tau Z D_ins,
+   on ONE instantaneous mixture posterior. Prove a risk-clock plus
+   vanishing-error estimate, or a new actual signed cancellation.
+   COA's negative forms are not silently recent-law forms.
+3. **Accumulated top source:** LCP9 cancels the upper face at colored
+   density level and has G_L=Z[1+sigma log(Z/Z(L))]. Its ACTUAL J_M
+   and immutable fine budget remain unpaid. The source age distribution
+   is not exponentially recent, and its full-prefix path weights fail
+   UI. Neither fact refutes a native projected fine estimate.
+4. **Alternative older gates:** SPC-G's actual regression transport,
+   USL20's complete rate-weighted commutator, and HSF10/HVR's exact
+   source-minus-square remain open. Their physical squares cannot be
+   spent twice. QSM's unweighted comparison does not pay rate weights.
+5. **Original contract:** no result presently establishes the target
+   estimate or defeats all positive exponents at a fixed tuple.
+   Keep full receivers, true exits, original-even controls and the
+   fixed-alpha-then-classical native order.
 
 ## Next executable mathematical action
 
-Derive an integrated regression identity using the SAME actual law, keeping
-the full SPC-G favorable forms and HBA birth source. The algebraic
-pointwise adjacent-degree inequality is disproved by SRF/SRE; do not
-reopen it without an additional native or temporal premise.
+Derive an exact harmonic/Bellman product identity for BTU12 on the SAME
+original JBP population, with a legitimate active predictor and all
+ground-change terms retained. Test whether its residual covariance
+can be bounded by native paid work or a genuinely signed potential.
 
-In parallel, test the exact instantaneous additive-birth current RMC9
-after its deterministic-floor source transfer. Retain the heterogeneous
-PARENT row, fresh-velocity dilation, seed, and original common profile.
-The explicit USL20 gate remains available with all rate weights and signs.
+In parallel, use SAC16's counted SAME-theta spacetime fidelity and
+LCP's receiving future potentials to test a scale-weighted fine
+classifier for the accumulated population. Keep its old cohorts and
+the full heterogeneous J_M. A normalized positive mass or its
+critical clock alone is not a closing estimate.
 
-A Gaussian-output score/top-degree identity and signed product-source
-transport potentials have been uploaded and are awaiting independent
-root review. A joint ballistic polynomial reduction with endpoint
-weight g(V)h(X+tau V+epsilon Z) is being constructed. It cancels
-transport and supplies moments, but polynomial approximation of the
-native spatial decoder under its subexponential weight is unverified.
-No such approximation or complete solution is assumed.
+All eleven new source files in this milestone have matching scoped
+written audits. A further harmonic-product reduction is being
+developed; it is not claimed here before a frozen source and review.
 
 ## Active work and preservation
 
 - /root: exact-current synthesis, independent audits, sole branch
   publication, exact target and fixed deadline.
-- /root/smooth_baseline: SRF/SRE countertests and signed product-source
-  transport potentials; actual-law mixed-moment defect.
-- /root/current_bound: ROT/RMC, full source/dilation current, and
-  potential quantitative cancellation beyond the generic power clock.
-- /root/native_communication: RMC independent audit complete; Gaussian
-  output-score identity and joint ballistic polynomial reduction.
+- /root/smooth_baseline: LCP accumulated-source fine gate; BTR-U independent
+  audit complete; all previous signed-product and countertest sources retained.
+- /root/current_bound: BTR high-pass/native-work gate; STB and BTR audits
+  complete; COA common-outer-age transfer retained.
+- /root/native_communication: exact harmonic product identity for the
+  bounded joint regression; COA independent audit complete.
 
 All listed immutable objects are uploaded; publication uses a complete
 base tree and checks preservation before advancing main. PRS/FRT and NLA/NGB earlier versions

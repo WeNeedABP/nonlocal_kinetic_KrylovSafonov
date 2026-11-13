@@ -19,18 +19,16 @@ Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded 
 
 ## Strongest supported progress
 
-**NLA/NGB/NKT** give actual natural-law harmonic/Bellman fields with linear native fidelity, full jump work and paid kinetic variation. **HVR/HPA/HSF/HPT** retain the full variance square and exact source commutator.
+**NLA/NGB/NKT** provide same-law native fields, linear fidelity and full paid work. **STB** now gives a CONSTANT fine budget for arbitrary bounded additive velocity scales with exponentially shrinking source ages. It uses one sharp spacetime classifier at the true birth and integrates the horizon before the layer cake.
 
-**PGRS/RGT** identify the exact score-weighted regression transport. **SPC/SPC-G** now prove a global one-sided physical ledger for every finite degree in one fixed dimension, with one constant, all moments and the favorable **HBA** birth source. The nonconservative reaction is combined with the large receiving term before any limit.
+**LKB/COA** give a logarithmic kernel barrier and its exact transfer to a genuine common-outer-age population. The matched risk potential has only endpoint costs. The remaining term is the SAME-predictor upper scale loss, with lower loss and common square retained. **LCP** cancels that upper face using actual accumulated births and produces a critical iterated-log clock; its new physical current and immutable fine bound are still open.
 
-**MCS/QSM/ROT** give actual moving-prior fine budgets from one common Poisson core. **RMC** preserves every moving-age/scale derivative and uses a deterministic source family for each fine floor to pay the source-to-instantaneous-birth risk potential. The resulting current still contains the true heterogeneous parent row and fresh-velocity dilation.
+**SPC-G** gives the global all-degree physical ledger. **JBP** removes transport by joint ballistic regression, but leaves a polynomial closure defect. **BTR/BTR-U** remove that approximation defect using bounded predictors and isolate one exact high-pass covariance, with a legal fixed-dictionary native-label replacement.
 
 ## Bottleneck and next concrete action
 
-A closing signed current estimate remains missing. Test **USL20** with its full physical square, stable debit, rate weights and endpoint loss; or derive an integrated regression transport payment using the actual chronology.
+Pay the SAME-U high-pass covariance in **BTR12/BTU12** using the actual harmonic/Bellman work and retained receiving forms. In parallel, test **LCP9** with its full accumulated-population current and its actual nonrecent fine family. **USL20** remains an alternative complete signed gate.
 
-**PBC** disproves a generic raw multiplication graph bound. **SRF/SRE** disprove the proposed pointwise adjacent-degree estimate, even after adding fixed fractions of the retained physical forms. These are scoped product-source calibrations, not target counterexamples. Signed spacetime cancellation and native-specific bounds remain open.
-
-**CTM** supplies a true positive-copy transition minorant and posterior refit, but only a power clock. Product collision squares cannot be spent twice; unweighted QSM comparison cannot pay the rate-weighted USL term.
+**JPC** gives an actual product-born positive closure defect. **PBC/SRF/SRE** rule out specified generic graph and pointwise regression shortcuts; **LAP** rules out eliminating the top by positive bounded-amplitude averaging alone. These are scoped calibrations, not target counterexamples. No separately fitted risk, density assumption, or discarded receiving tail is used.
 
 Written audits are not formal verification. Research continues through the functioning GitHub and clock tools during the executor outage.

@@ -706,3 +706,107 @@ Scoped audit: [root_audit_product_source_physical_form_correction_countertest.md
 1035cc3c816aa57a477d6de48cb5e145e19319c4.
 A faster frequency choice makes the same pointwise transport diverge while both exact SPC favorable physical forms and E1 stay bounded, and the adjacent-gain term is lower order. No fixed physical-form fraction repairs that pointwise estimate. Signed spacetime/cross-degree cancellation and native fidelity remain possible.
 
+
+
+## Eighth milestone — checked spacetime fine bound and exact new current gates
+
+### STB
+
+Source: [spacetime_birth_classifier_and_constant_moving_recent_fine_budget.md](notes/spacetime_birth_classifier_and_constant_moving_recent_fine_budget.md),
+8a30f8d9d82ae97508e65ba65730ba696582dc91.
+Scoped written audit: [independent_audit_spacetime_birth_classifier_and_moving_fine_budget.md](audits/independent_audit_spacetime_birth_classifier_and_moving_fine_budget.md),
+6ca2ffc47079e6c33f76a212b1e40f537319f374.
+
+The SAME Student-averaged native decoder has a sharp spacetime modulus. One latent-birth classifier and horizon-to-birth Fubini give a CONSTANT fine budget for every bounded velocity-only source with h_z<=C exp(-eta z), eta>0, without a lower bound on kappa h or h. Full natural path moments, true receivers and native order are retained. SAME F/U transfer costs d_j M. The earlier ROT/RMC small-epsilon fine penalty is unnecessary for this covered family.
+
+### LKB
+
+Source: [logarithmic_kernel_barrier_and_upper_scale_boundary.md](notes/logarithmic_kernel_barrier_and_upper_scale_boundary.md),
+370bddce4075afc00690479bd4b027b43a1d878c.
+Scoped written audit: [independent_audit_logarithmic_kernel_barrier_and_upper_scale_boundary.md](audits/independent_audit_logarithmic_kernel_barrier_and_upper_scale_boundary.md),
+3070a4c3f93825de26c2248d0840d8c8b45f549d.
+
+A positive logarithmic Student kernel has a full heterogeneous frozen-row lower bound paid by its lower endpoint plus C times the kernel. Its exact reverse current is R'<= [C+1/(tau Z)]R+[sigma L_hi-(sigma+1-C2 A^-sigma)L_lo]/(tau Z)-c1 D. All losses use the SAME mixture posterior. The positive upper endpoint remains unpaid.
+
+### COA
+
+Source: [common_outer_age_logarithmic_current_and_birth_cancellation.md](notes/common_outer_age_logarithmic_current_and_birth_cancellation.md),
+95ecaa663cc488b753332e8e9116370f789bb594.
+Scoped written audit: [independent_audit_common_outer_age_logarithmic_transfer.md](audits/independent_audit_common_outer_age_logarithmic_transfer.md),
+f2b88c09519204555de192f503e3155a83298c63.
+
+One common OUTER age makes every inner-scale source exponentially recent. The true unrevealed population has STB's constant fine budget. Its complete source, age and scale derivatives transfer to LKB with the MATCHED residual dE-(C+Gamma)E; the integrating factor pays only its endpoints. The LKB endpoint losses and negative form stay on the instantaneous ordinary-parent law. A full homogeneous stable calibration shows fixed-birth cancellation returning through the source edge.
+
+### LAP
+
+Source: [log_amplitude_parameter_current_and_positive_averaging_obstruction.md](notes/log_amplitude_parameter_current_and_positive_averaging_obstruction.md),
+5e4a5153b5107d541951a39efca991467cc1f74d.
+Scoped written audit: [root_audit_log_amplitude_current_and_positive_averaging.md](audits/root_audit_log_amplitude_current_and_positive_averaging.md),
+9211e2f7bd30e2e75de197e3ce7762fb77283a89.
+
+The exact parameter current is (partial_tau-A/tau partial_A)R=C_phys+(R-L_lo)/(tau Z). Positive log-amplitude averaging retains its full moving upper trace. A finite-characteristic argument excludes removing that trace on a bounded amplitude interval by a universal locally integrable multiplicative clock alone. Risk-specific use of paid negative forms and genuine second populations remain open.
+
+### LCP
+
+Source: [accumulated_upper_source_and_critical_iterated_log_reduction.md](notes/accumulated_upper_source_and_critical_iterated_log_reduction.md),
+648b60757b8a97b5c3246fbb844c3058e4225924.
+Scoped written audit: [root_audit_accumulated_upper_source_and_critical_normalization.md](audits/root_audit_accumulated_upper_source_and_critical_normalization.md),
+477bde0438e524dee76567222e62836d22e07245.
+
+An actual UNKILLED upper-channel descendant population cancels LKB's upper face at the colored density level. The exact normalization G_L=Z[1+sigma log(Z/Z(L))] is critical. SAME F/U fidelity costs d_j after horizon Fubini, and amplified native future work costs d_j Zmax. Its actual heterogeneous current J_M and immutable fine budget remain open. Its normalized full-prefix path weights are not uniformly integrable; no phase/output impossibility follows.
+
+### JBP
+
+Source: [joint_ballistic_polynomial_no_transport_reduction.md](notes/joint_ballistic_polynomial_no_transport_reduction.md),
+8435117a14ed78899841d99957ccb64c3d01d5e1.
+Scoped written audit: [root_audit_joint_ballistic_polynomial_no_transport_reduction.md](audits/root_audit_joint_ballistic_polynomial_no_transport_reduction.md),
+4eb2ca5823616c7029213307c0b9215b4ff7e0e0.
+
+Global polynomials in F=X+tau V+epsilon Z and D=V-Y, weighted by g(V)h(F), have an exact no-transport ledger with one degree-independent physical constant, all joint moments, zero initial face and positive literal HBA source. The unrestricted native fine risk is paid; the precise joint-polynomial closure defect is not.
+
+### JPC
+
+Source: [actual_product_born_joint_polynomial_closure_countertest.md](notes/actual_product_born_joint_polynomial_closure_countertest.md),
+098631a6c39c051cf603f034cb559b58207c0939.
+Scoped written audit: [root_audit_actual_product_born_joint_polynomial_closure_countertest.md](audits/root_audit_actual_product_born_joint_polynomial_closure_countertest.md),
+d37d9a0d00d5a2c703e6ab28d31597bc25044b1a.
+
+Every bounded member of polynomial L2 closure under a subexponential lower weight is constant, by scaled Gevrey reproducers. Three genuine large jumps give the required joint lower component for a full constant stable product-born law. Its translated two-color posterior is nonconstant and has a positive JBP closure defect. No native common near-bit countersequence is supplied.
+
+### BTR
+
+Source: [bounded_nonlinear_polynomial_predictors_and_receiving_defect.md](notes/bounded_nonlinear_polynomial_predictors_and_receiving_defect.md),
+701e3a868a5ce6d18a5b363f59aeb35094ea7d26.
+Scoped written audit: [independent_audit_bounded_nonlinear_predictors_and_receiving_defect.md](audits/independent_audit_bounded_nonlinear_predictors_and_receiving_defect.md),
+a2c06557263fedd9c5e48bff948b64dbc97479ad.
+
+Bounded saturated and rational polynomial predictors are dense for every finite observation law and preserve the exact ballistic envelope. The complete SPC current gains the precise high-pass residual 2 E[(I-Phi) D_V Phi_hat], with full favorable small and large receiving forms retained. A degree-two bounded family gives pointwise current of order N^(sigma/2), so a generic pointwise extension fails. An integrated native payment remains open.
+
+### BTR-U
+
+Source: [uniform_fixed_floor_bounded_predictor_approximation.md](notes/uniform_fixed_floor_bounded_predictor_approximation.md),
+b965ec43a5ee8f53ea12e429c5f7c73ece36f049.
+Scoped written audit: [independent_audit_uniform_fixed_floor_bounded_predictors.md](audits/independent_audit_uniform_fixed_floor_bounded_predictors.md),
+f99f6fa0ac86e20ae8987cdc5d18b2244a001d04.
+
+At each fixed positive observation floor, compact observed-posterior regularity and uniform weighted tightness give ONE finite saturated-polynomial dictionary for all native stages. Its residual is dominated, after noise averaging, by the old Student ground. Thus I can be replaced by the SAME U/F in the integrated high-pass term at cost C_dictionary d_j, with fixed-model-then-native limit order. The remaining (U-Phi) covariance is not paid.
+
+### GOT
+
+Source: [gaussian_output_score_negative_top_degree_square.md](notes/gaussian_output_score_negative_top_degree_square.md),
+899c2b20e9267b5feec28ec7df8a80e6205cbae3.
+Scoped written audit: [root_audit_gaussian_output_score_and_top_degree_square.md](audits/root_audit_gaussian_output_score_and_top_degree_square.md),
+d139f6674fd3b604dec155526fae112d635deb07.
+
+The centered Gaussian score identifies a negative top-degree square and a conditional bounded-focal degree average O(B^2 log^2 K/(K tau epsilon^2)). Fixed-degree centered integrability needs no X second moment. On the actual unbounded focal law the square cancels exactly against the Gaussian/receiver-score identity; the bounded-multiplier tail gate remains.
+
+### SPT
+
+Source: [signed_product_transport_potentials_and_actual_law_defect.md](notes/signed_product_transport_potentials_and_actual_law_defect.md),
+724318f8ca9608eca8322fee95c9a2bb2db46289.
+Scoped written audit: [root_audit_signed_product_transport_potentials.md](audits/root_audit_signed_product_transport_potentials.md),
+cdeed7a93133aa1bc30bc187af1d5f70574d0380.
+
+A genuine finite product population has an exact affine transport potential. A Gaussian artificial receiver gives a favorable signed remainder without making the actual product velocity Gaussian. Every fixed Fourier degree has a boundary primitive; pointwise countertest spikes need not obstruct integrated estimates. The actual continued law retains explicit mixed residual moments and its full physical derivative.
+
+Version record: STB v1 only had an imprecise source-path label; v2 corrects it. LKB v1 had the density-generator translation sign corrected in v2 and must not be cited as the active statement. COA v2 clarifies wording/reference spacing. GOT v2 centers the focal coefficient and proves the fixed-degree Gaussian moment passage. LCP v2 adds the exact path non-UI statement. All five exact earlier blobs are retained in versions/.

@@ -4,19 +4,23 @@ Fixed active window: **2026-11-13 09:14:57–17:14:57 UTC**.
 The exact target remains unresolved. Read the root [checkpoint](../../checkpoint.md)
 and [source index](SOURCE_INDEX.md) before relying on a claim.
 
-Construction: GSM -> NLA -> NGB/NKT.
-Original source/current: RPI -> HVR/HPA -> HSF/HPT.
-Regression: AFRP -> PGRS/RKU/RGT -> SPC/SPC-G.
-The global all-degree physical ledger is proved; actual transport remains open.
-HBA supplies a common-time literal birth obligation.
-Critical source: SAC -> PCB/LCT -> MCS/QSM -> USL.
-ROT and RMC add the short-age fine estimate and exact deterministic-floor
-source transfer; fresh-velocity dilation remains in the resulting current.
+Native fields: GSM -> NLA -> NGB/NKT.
+Original current: RPI -> HVR/HPA -> HSF/HPT.
+Polynomial regression: AFRP -> PGRS/RGT -> SPC/SPC-G.
+Joint ballistic regression: JBP -> JPC closure calibration -> BTR/BTR-U.
+The bounded class has compatible fine/source faces and one explicit native
+high-pass covariance; a generic pointwise physical estimate is disproved.
 
-PBC/SRF/SRE park the generic graph and pointwise adjacent-degree shortcuts.
-CTM's positive-copy minorant retains posterior refit but gives only a power clock.
-MCS-A and UFE are available at their stated concentration/endpoint scopes.
+Critical sources: SAC -> PCB -> STB -> LKB/COA.
+STB gives a constant spacetime birth fine budget, and COA transfers the
+logarithmic current with an endpoint-only matched potential.
+LAP records the exact amplitude current and its positive-averaging obstruction.
+LCP uses actual accumulated births to cancel the upper face, retaining its
+new full physical current and nonrecent immutable fine gate.
+MCS/QSM/ROT/RMC and USL remain available at their precise original scopes.
 
-Sources are in notes/, scoped reviews in audits/, exact superseded
-versions in versions/, and prior summaries in inherited/. No density,
-instantaneous source trace, or silent change of prior is assumed.
+PBC/SRF/SRE park generic graph and pointwise adjacent-degree shortcuts.
+GOT and SPT give scoped score and signed-potential identities.
+All new source claims have matching written audits; these are not formal
+verification. Sources are in notes/, reviews in audits/, exact superseded
+versions in versions/, and prior summaries in inherited/.
