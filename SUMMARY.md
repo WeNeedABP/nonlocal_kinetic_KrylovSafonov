@@ -115,8 +115,9 @@ SPC uses a DIFFERENT subexponential endpoint weight and combines the
 physical generator with its nonconservative reaction BEFORE integration.
 A Gevrey reproducer gives one constant for every polynomial degree in
 one dimension-general fixed setting, with all endpoint moments. This is
-not a conservative-generator bound; the source leaves global regression
-cutoff passage and transport open.
+not a conservative-generator bound. SPC-G now proves the global one-sided
+cutoff passage, retaining favorable terms by monotone convergence; transport
+remains open.
 
 PCB extends the SAME Bellman field's normalized source-count work to all
 additive scales. LCT's past-window tilt gives pointwise O(alpha) field
@@ -142,3 +143,22 @@ HBA hides S only after rebuilding the population at a common physical
 time. The literal product birth enters with a favorable reverse source
 loss and supplies a degree-uniform positive obligation. It replaces the
 coarse endpoint without asserting a later product law or coarea minorant.
+
+
+## Latest checked extensions and countertests
+
+- **SPC-G:** The one-sided global regression ledger now follows from local original-generator tests, SPC before cutoff, and favorable monotone convergence. Every finite degree in one fixed dimension shares the physical constant, same-theta fine budget and positive HBA source. Separately divergent full rate/reaction terms are not integrated. Transport remains open.
+- **MCS-A:** Uniform h=M tau concentration yields a centered absolute-deviation envelope, a specified-classifier comparison, a uniform fine budget, bounded-field column gluing CK/sqrt(M), and positive source cost C/M. Increasing M also weakens the source debit. No polynomial-risk gluing or physical current closure is claimed.
+- **UFE:** Exact same-field risk difference keeps the negative refit and gives |Vbar-Vmu|<=Vmu+C sqrt(Vmu/Z). Its unnormalized Z difference vanishes at logarithmically averaged fine endpoints and is zero at the genuine seed. Nonconstant clock products and individual source terms remain unpaid.
+- **ROT:** Rotating one common uniform mark preserves every exact individual-scale SAC channel while bounding the scale length affected by one mark. At h=tau/(1+z), an all-parameter Poisson bound gives a correlated-threshold fine budget O(log Z/loglog Z), sufficient relative to the coefficient-one reciprocal integral. No moving-current sign follows.
+- **RMC:** The complete h,l,seed/source derivative transfers exactly to the instantaneous additive-birth parent-row current plus a signed risk potential. A deterministic fine floor r selects h_r=epsilon tau/(1+r), making that bare potential affordable; the partial seed mixture is never ordered. Fine budget costs epsilon^-1 log M/loglog M; SAME-field transfer costs alpha M and retained work alpha M^3/epsilon. The genuine dilation and heterogeneous parent current remain.
+- **PBC:** At a genuine constant-row product birth the retained large receiving form is equivalent to the polynomial L2 norm. Monomial multiplication grows like N^(2/beta), while normalized small energy tends to zero. Thus a generic degree-uniform raw multiplication graph bound fails; actual regression/score estimates are not refuted.
+- **CTM:** A pointwise TGL subsolution gives actual Q_(s,s+a)H_tau >= (tau/(tau+a))^C H_(tau+a), with full drift/tails. Its binary-risk lower bound retains the exact posterior refit. It remains a positive-copy result with only a power clock; no terminal overlap or closing source contraction follows.
+- **SRF:** A fixed compact product source with the actual eta_g and exponential artificial receiver defeats T1<=C(delta0+delta1)/tau. Gevrey localization and positive-Gaussian restoration give tau T1/(delta0+delta1) tending to infinity. This is an algebraic-interface countertest, not a native common-profile construction.
+- **SRE:** A faster frequency choice makes the same pointwise transport diverge while both exact SPC favorable physical forms and E1 stay bounded, and the adjacent-gain term is lower order. No fixed physical-form fraction repairs that pointwise estimate. Signed spacetime/cross-degree cancellation and native fidelity remain possible.
+
+The pointwise adjacent-degree route is now parked. The next regression action
+is an actual-law signed spacetime or cross-degree identity. A joint ballistic
+polynomial experiment with a second endpoint weight is being constructed;
+its fine polynomial approximation is unverified and is not an established
+closing premise.

@@ -7,11 +7,11 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new eight-hour window AC
 - Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov; branch main, upstream origin/main.
 - Local root: /workspace/scratch/3283b20677bb/nonlocal_kin_krylov.
 - Initial head: 0694a20196ec0978d1de913310c95913aa6f8861; base tree 8fe67f7b2933eb86cfb1337916fca57909d820cc. The initial sparse checkout preserved all 6,122 original blob references, modes and paths and was clean.
-- Last independently verified publication before this snapshot: **d25832c58f0f18f07de9886ce204110fc419e80a**, tree **32b7ac8746a1adf3c741f57973fa475c9934d790**. This snapshot uses that complete base. Read the live head before later writes and use a non-force expected-head update.
+- Last independently verified publication before this snapshot: **ffc312381b8e5bb33860b60858f7d39c933a4a8c**, tree **406d48b6e066a07c479e2c4651214871be4ae6c2**. This snapshot uses that complete base. Read the live head before later writes and use a non-force expected-head update.
 - GIT_SYNC: COMMIT_AND_PUSH, explicitly authorized for task-owned research. The containing milestone is verified after publication; uploaded immutable sources alone are not described as branch-published.
 - Observed start: **2026-11-13 09:14:57 UTC**, 10:14:57 Europe/Berlin.
 - Fixed deadline: **2026-11-13 17:14:57 UTC**, 18:14:57 Europe/Berlin. The explicit eight-hour parameter governs the repeated four-hour prose. Never reset this deadline.
-- Clock for this snapshot: **2026-11-13 14:07:13 UTC**. Four hours, 52 minutes and 16 seconds have elapsed; the window remains open and work continues.
+- Clock for this snapshot: **2026-11-13 14:56:29 UTC**. 5 hours, 41 minutes and 32 seconds have elapsed; the fixed window remains open and work continues.
 - Actual runtime boundary so far: the executor became unavailable around 09:31:52 UTC; the platform confirmed it, and a root command also failed. GitHub, clock and all three research workers function. This outage is not presently a stopping boundary.
 - No continuation after a final response is promised.
 
@@ -150,7 +150,39 @@ No complete target solution exists.
 30. **SPC**, 1e1b06e24fc87de902e1325ee228a517ba72051d; audit 3a29c1e0905034fa5076f0f29f3d6a774a54cfdd.
     A fixed subexponential ground state and Gevrey reproducer give a degree-independent upper bound for the COMPLETE nonconservative polynomial squared-loss current, retaining small energy and large receiving loss. All endpoint moments exist. The large natural rate cancels with reaction before integration; global regression passage and transport are not proved in this source.
 
+### Seventh milestone: checked extensions and calibrated limitations
+
+31. **SPC-G**, e489322fab3867442e0928e481de3d1d6f650e41; audit 2a0fef3c532d21c6a61c37103b1269a33454da73.
+    The one-sided global regression ledger now follows from local original-generator tests, SPC before cutoff, and favorable monotone convergence. Every finite degree in one fixed dimension shares the physical constant, same-theta fine budget and positive HBA source. Separately divergent full rate/reaction terms are not integrated. Transport remains open.
+32. **MCS-A**, 65b2b0a1008859729d4705fcea567274741ab1d9; audit 177030f5bec0b3b687e1a627faba635baf0968dd.
+    Uniform h=M tau concentration yields a centered absolute-deviation envelope, a specified-classifier comparison, a uniform fine budget, bounded-field column gluing CK/sqrt(M), and positive source cost C/M. Increasing M also weakens the source debit. No polynomial-risk gluing or physical current closure is claimed.
+33. **UFE**, 3e3b5398f07696099a00a3eedcc3d5de07c4d42d; audit 8e00f4502221b5ea60f2367730e7ebe13c72703a.
+    Exact same-field risk difference keeps the negative refit and gives |Vbar-Vmu|<=Vmu+C sqrt(Vmu/Z). Its unnormalized Z difference vanishes at logarithmically averaged fine endpoints and is zero at the genuine seed. Nonconstant clock products and individual source terms remain unpaid.
+34. **ROT**, 1df4bf61d566a1642e39b3f6d25026b573dea449; audit 27ce8fc0247fea4f51768d21c8d5af1ca6dfdf42.
+    Rotating one common uniform mark preserves every exact individual-scale SAC channel while bounding the scale length affected by one mark. At h=tau/(1+z), an all-parameter Poisson bound gives a correlated-threshold fine budget O(log Z/loglog Z), sufficient relative to the coefficient-one reciprocal integral. No moving-current sign follows.
+35. **RMC**, 762bf747fe17cc3616d92d77489f8cb7b2b9f32b; audit 51fa281c733e0d6c85c4278628f305076313fd9e.
+    The complete h,l,seed/source derivative transfers exactly to the instantaneous additive-birth parent-row current plus a signed risk potential. A deterministic fine floor r selects h_r=epsilon tau/(1+r), making that bare potential affordable; the partial seed mixture is never ordered. Fine budget costs epsilon^-1 log M/loglog M; SAME-field transfer costs alpha M and retained work alpha M^3/epsilon. The genuine dilation and heterogeneous parent current remain.
+36. **PBC**, 557d43ccc4135447364fda7a07febcf1c42fc637; audit 076508435fc8b2d13692a268cdf7f4d4609eabec.
+    At a genuine constant-row product birth the retained large receiving form is equivalent to the polynomial L2 norm. Monomial multiplication grows like N^(2/beta), while normalized small energy tends to zero. Thus a generic degree-uniform raw multiplication graph bound fails; actual regression/score estimates are not refuted.
+37. **CTM**, 08c224ae24e6b444567706e1dab0fd0fc9baace7; audit 00e2af940925c62f0c4a31d5c9d33abc23dfa04f.
+    A pointwise TGL subsolution gives actual Q_(s,s+a)H_tau >= (tau/(tau+a))^C H_(tau+a), with full drift/tails. Its binary-risk lower bound retains the exact posterior refit. It remains a positive-copy result with only a power clock; no terminal overlap or closing source contraction follows.
+38. **SRF**, d9a172b0039fb3331317d1c42e23cd515c8590b3; audit b792dee22e808674b0e45f5b20f26660764eda5e.
+    A fixed compact product source with the actual eta_g and exponential artificial receiver defeats T1<=C(delta0+delta1)/tau. Gevrey localization and positive-Gaussian restoration give tau T1/(delta0+delta1) tending to infinity. This is an algebraic-interface countertest, not a native common-profile construction.
+39. **SRE**, dfef93bcf92f7fdf13191cb8f82e43495252377b; audit 1035cc3c816aa57a477d6de48cb5e145e19319c4.
+    A faster frequency choice makes the same pointwise transport diverge while both exact SPC favorable physical forms and E1 stay bounded, and the adjacent-gain term is lower order. No fixed physical-form fraction repairs that pointwise estimate. Signed spacetime/cross-degree cancellation and native fidelity remain possible.
+
 ## Exact remaining obligations
+
+The latest precise regression obligation is a SIGNED spacetime or cross-degree
+payment for the actual PGRS/RGT transport. SPC-G supplies its global physical
+ledger. PBC/SRF/SRE rule out the specified raw graph and pointwise adjacent-gain
+shortcuts, including an unweighted physical-form repair. They do not rule out
+a native-specific estimate or furnish a target counterexample.
+
+RMC supplies a legal deterministic-floor source-transfer interface, but its
+instantaneous parent-row current retains the fresh-velocity dilation. USL20
+remains a separate complete signed mixture gate; none of its retained terms
+has acquired a favorable sign by the new fine-budget estimates.
 
 The most explicit new frontier is HSF10, on the SAME actual ordinary
 spatial history:
@@ -182,37 +214,34 @@ where b=E[V_parent|birth,X] and Y_fresh has the genuine product receiver.
 
 ## Next executable mathematical action
 
-Use the exact signed USL20 ledger on the SAME unrevealed actual scale
-mixture. Preserve its complete physical square, ordinary stable debit,
-rate-weighted R_Z, refit, negative endpoint, and literal initial layer.
-Try to pay the complete commutator, not its isolated positive pieces.
+Derive an integrated regression identity using the SAME actual law, keeping
+the full SPC-G favorable forms and HBA birth source. The algebraic
+pointwise adjacent-degree inequality is disproved by SRF/SRE; do not
+reopen it without an additional native or temporal premise.
 
-In parallel, exploit PGRS16/RGT3's actual score-weighted raising term and
-retained physical dissipation. RKU gives a uniform physical constant only
-within one fixed-dimensional admissible degree range. SPC removes the
-finite-moment ceiling and degree dependence for a DIFFERENT combined
-nonconservative current; its global upper-ledger cutoff passage is being
-checked separately. Do not separate its potentially divergent full
-natural rate and reaction terms.
+In parallel, test the exact instantaneous additive-birth current RMC9
+after its deterministic-floor source transfer. Retain the heterogeneous
+PARENT row, fresh-velocity dilation, seed, and original common profile.
+The explicit USL20 gate remains available with all rate weights and signs.
 
-HBA's common-absolute-time formulation is available with a positive
-literal birth source instead of a later joint coarse endpoint. It does
-not restore a time-erased coarea minorant.
-
-A uniform-large-age Poisson centering/column-gluing extension and a
-fine-endpoint signed-mixture comparison have been uploaded and are being
-audited. They are not premises of the checked sources in this snapshot.
+A Gaussian-output score/top-degree identity and signed product-source
+transport potentials have been uploaded and are awaiting independent
+root review. A joint ballistic polynomial reduction with endpoint
+weight g(V)h(X+tau V+epsilon Z) is being constructed. It cancels
+transport and supplies moments, but polynomial approximation of the
+native spatial decoder under its subexponential weight is unverified.
+No such approximation or complete solution is assumed.
 
 ## Active work and preservation
 
-- /root: signed-current and regression synthesis, independent source
-  audits, sole branch publication, exact target/deadline preservation.
-- /root/smooth_baseline: MCS/QSM/USL; HBA audit complete; uniform-large-age
-  Poisson extension audit and complete mixture source sign.
-- /root/current_bound: AFRP/PGRS/MCS/QSM/SPC audits; HBA and RGT;
-  graph-norm shortcut parked with its exact boundary debt.
-- /root/native_communication: SPC and its global upper-ledger passage;
-  uniform-large-age Poisson centering; retained physical current.
+- /root: exact-current synthesis, independent audits, sole branch
+  publication, exact target and fixed deadline.
+- /root/smooth_baseline: SRF/SRE countertests and signed product-source
+  transport potentials; actual-law mixed-moment defect.
+- /root/current_bound: ROT/RMC, full source/dilation current, and
+  potential quantitative cancellation beyond the generic power clock.
+- /root/native_communication: RMC independent audit complete; Gaussian
+  output-score identity and joint ballistic polynomial reduction.
 
 All listed immutable objects are uploaded; publication uses a complete
 base tree and checks preservation before advancing main. PRS/FRT and NLA/NGB earlier versions

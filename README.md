@@ -19,16 +19,18 @@ Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded 
 
 ## Strongest supported progress
 
-**NLA/NGB/NKT** give actual natural-law harmonic/Bellman fields with linear native fidelity, full jump work and a paid kinetic variation remainder. **HVR/HPA/HSF/HPT** retain the full variance square and exact source commutator.
+**NLA/NGB/NKT** give actual natural-law harmonic/Bellman fields with linear native fidelity, full jump work and paid kinetic variation. **HVR/HPA/HSF/HPT** retain the full variance square and exact source commutator.
 
-**AFRP/PGRS/RKU/RGT** now give a complete fixed-degree regression interface: leading transport cancels, an exact Student-score projection replaces spatial derivatives, and one physical constant works across admissible degrees in a fixed dimension. The remaining multiplication/raising operator is explicit. **SPC** supplies a separate fixed-dimensional, all-moment, degree-independent *combined* nonconservative physical inequality; its global regression passage remains open in that source.
+**PGRS/RGT** identify the exact score-weighted regression transport. **SPC/SPC-G** now prove a global one-sided physical ledger for every finite degree in one fixed dimension, with one constant, all moments and the favorable **HBA** birth source. The nonconservative reaction is combined with the large receiving term before any limit.
 
-**PCB/LCT/MCS/QSM** give same-field critical-age work, pointwise recent fidelity, an actual moving-source logarithmic fine budget, and a quadratic comparison of the unrevealed scale mixture to ordinary mu. **HBA** legally hides original birth time while retaining physical time and a positive literal birth-source obligation.
+**MCS/QSM/ROT** give actual moving-prior fine budgets from one common Poisson core. **RMC** preserves every moving-age/scale derivative and uses a deterministic source family for each fine floor to pay the source-to-instantaneous-birth risk potential. The resulting current still contains the true heterogeneous parent row and fresh-velocity dilation.
 
 ## Bottleneck and next concrete action
 
-Two precise formulations remain: estimate the regression transport in PGRS16/RGT3, or bound **USL20**, the complete signed mixture current containing the physical square, stable source debit, rate-weighted commutator and negative endpoint loss. No closing estimate is proved.
+A closing signed current estimate remains missing. Test **USL20** with its full physical square, stable debit, rate weights and endpoint loss; or derive an integrated regression transport payment using the actual chronology.
 
-The product collision square cancels the retained square; it cannot be spent twice. QSM's unweighted C/Z comparison does not control USL's rate-weighted source. SMD retains the fresh-velocity dilation boundary; SCK's cone-source countertest is not a native kinetic example. BMT records why the available rapid-reset moment bounds do not close. All earlier arguments remain preserved.
+**PBC** disproves a generic raw multiplication graph bound. **SRF/SRE** disprove the proposed pointwise adjacent-degree estimate, even after adding fixed fractions of the retained physical forms. These are scoped product-source calibrations, not target counterexamples. Signed spacetime cancellation and native-specific bounds remain open.
 
-Written audits are not formal verification. The executor is unavailable; research and preservation continue through GitHub and clock tools.
+**CTM** supplies a true positive-copy transition minorant and posterior refit, but only a power clock. Product collision squares cannot be spent twice; unweighted QSM comparison cannot pay the rate-weighted USL term.
+
+Written audits are not formal verification. Research continues through the functioning GitHub and clock tools during the executor outage.

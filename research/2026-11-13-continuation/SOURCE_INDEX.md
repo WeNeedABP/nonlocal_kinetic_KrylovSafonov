@@ -630,3 +630,79 @@ Source: [subexponential_ground_state_uniform_polynomial_current.md](notes/subexp
 Scoped audit: [independent_audit_subexponential_combined_polynomial_current.md](audits/independent_audit_subexponential_combined_polynomial_current.md),
 3a29c1e0905034fa5076f0f29f3d6a774a54cfdd.
 A fixed subexponential ground state and Gevrey reproducer give a degree-independent upper bound for the COMPLETE nonconservative polynomial squared-loss current, retaining small energy and large receiving loss. All endpoint moments exist. The large natural rate cancels with reaction before integration; global regression passage and transport are not proved in this source.
+
+
+## Seventh publication: global ledger, deterministic-floor source transfer, and calibrated limits
+
+### SPC-G — checked at its stated scope
+
+Source: [global_subexponential_polynomial_upper_ledger.md](notes/global_subexponential_polynomial_upper_ledger.md),
+e489322fab3867442e0928e481de3d1d6f650e41.
+Scoped audit: [independent_audit_global_subexponential_polynomial_upper_ledger.md](audits/independent_audit_global_subexponential_polynomial_upper_ledger.md),
+2a0fef3c532d21c6a61c37103b1269a33454da73.
+The one-sided global regression ledger now follows from local original-generator tests, SPC before cutoff, and favorable monotone convergence. Every finite degree in one fixed dimension shares the physical constant, same-theta fine budget and positive HBA source. Separately divergent full rate/reaction terms are not integrated. Transport remains open.
+
+### MCS-A — checked at its stated scope
+
+Source: [uniform_large_age_poisson_centering_and_column_gluing.md](notes/uniform_large_age_poisson_centering_and_column_gluing.md),
+65b2b0a1008859729d4705fcea567274741ab1d9.
+Scoped audit: [independent_audit_uniform_large_age_poisson_centering.md](audits/independent_audit_uniform_large_age_poisson_centering.md),
+177030f5bec0b3b687e1a627faba635baf0968dd.
+Uniform h=M tau concentration yields a centered absolute-deviation envelope, a specified-classifier comparison, a uniform fine budget, bounded-field column gluing CK/sqrt(M), and positive source cost C/M. Increasing M also weakens the source debit. No polynomial-risk gluing or physical current closure is claimed.
+
+### UFE — checked at its stated scope
+
+Source: [fine_endpoints_of_unnormalized_scale_mixture_difference.md](notes/fine_endpoints_of_unnormalized_scale_mixture_difference.md),
+3e3b5398f07696099a00a3eedcc3d5de07c4d42d.
+Scoped audit: [root_audit_fine_endpoints_of_unnormalized_scale_mixture_difference.md](audits/root_audit_fine_endpoints_of_unnormalized_scale_mixture_difference.md),
+8e00f4502221b5ea60f2367730e7ebe13c72703a.
+Exact same-field risk difference keeps the negative refit and gives |Vbar-Vmu|<=Vmu+C sqrt(Vmu/Z). Its unnormalized Z difference vanishes at logarithmically averaged fine endpoints and is zero at the genuine seed. Nonconstant clock products and individual source terms remain unpaid.
+
+### ROT — checked at its stated scope
+
+Source: [rotating_thinnings_and_critical_short_age_fine_budget.md](notes/rotating_thinnings_and_critical_short_age_fine_budget.md),
+1df4bf61d566a1642e39b3f6d25026b573dea449.
+Scoped audit: [independent_audit_rotating_thinnings_critical_short_age.md](audits/independent_audit_rotating_thinnings_critical_short_age.md),
+27ce8fc0247fea4f51768d21c8d5af1ca6dfdf42.
+Rotating one common uniform mark preserves every exact individual-scale SAC channel while bounding the scale length affected by one mark. At h=tau/(1+z), an all-parameter Poisson bound gives a correlated-threshold fine budget O(log Z/loglog Z), sufficient relative to the coefficient-one reciprocal integral. No moving-current sign follows.
+
+### RMC — checked at its stated scope
+
+Source: [exact_moving_age_current_and_deterministic_floor_family.md](notes/exact_moving_age_current_and_deterministic_floor_family.md),
+762bf747fe17cc3616d92d77489f8cb7b2b9f32b.
+Scoped audit: [independent_audit_moving_age_current_and_deterministic_floor_family.md](audits/independent_audit_moving_age_current_and_deterministic_floor_family.md),
+51fa281c733e0d6c85c4278628f305076313fd9e.
+The complete h,l,seed/source derivative transfers exactly to the instantaneous additive-birth parent-row current plus a signed risk potential. A deterministic fine floor r selects h_r=epsilon tau/(1+r), making that bare potential affordable; the partial seed mixture is never ordered. Fine budget costs epsilon^-1 log M/loglog M; SAME-field transfer costs alpha M and retained work alpha M^3/epsilon. The genuine dilation and heterogeneous parent current remain.
+
+### PBC — checked at its stated scope
+
+Source: [product_birth_receiving_form_and_raw_polynomial_graph_obstruction.md](notes/product_birth_receiving_form_and_raw_polynomial_graph_obstruction.md),
+557d43ccc4135447364fda7a07febcf1c42fc637.
+Scoped audit: [root_audit_product_birth_receiving_graph_obstruction.md](audits/root_audit_product_birth_receiving_graph_obstruction.md),
+076508435fc8b2d13692a268cdf7f4d4609eabec.
+At a genuine constant-row product birth the retained large receiving form is equivalent to the polynomial L2 norm. Monomial multiplication grows like N^(2/beta), while normalized small energy tends to zero. Thus a generic degree-uniform raw multiplication graph bound fails; actual regression/score estimates are not refuted.
+
+### CTM — checked at its stated scope
+
+Source: [actual_copied_transition_minorant_and_posterior_refit.md](notes/actual_copied_transition_minorant_and_posterior_refit.md),
+08c224ae24e6b444567706e1dab0fd0fc9baace7.
+Scoped audit: [root_audit_actual_copied_transition_minorant_and_refit.md](audits/root_audit_actual_copied_transition_minorant_and_refit.md),
+00e2af940925c62f0c4a31d5c9d33abc23dfa04f.
+A pointwise TGL subsolution gives actual Q_(s,s+a)H_tau >= (tau/(tau+a))^C H_(tau+a), with full drift/tails. Its binary-risk lower bound retains the exact posterior refit. It remains a positive-copy result with only a power clock; no terminal overlap or closing source contraction follows.
+
+### SRF — checked at its stated scope
+
+Source: [actual_product_source_countertest_for_adjacent_degree_transport.md](notes/actual_product_source_countertest_for_adjacent_degree_transport.md),
+d9a172b0039fb3331317d1c42e23cd515c8590b3.
+Scoped audit: [root_audit_actual_product_source_adjacent_degree_transport_countertest.md](audits/root_audit_actual_product_source_adjacent_degree_transport_countertest.md),
+b792dee22e808674b0e45f5b20f26660764eda5e.
+A fixed compact product source with the actual eta_g and exponential artificial receiver defeats T1<=C(delta0+delta1)/tau. Gevrey localization and positive-Gaussian restoration give tau T1/(delta0+delta1) tending to infinity. This is an algebraic-interface countertest, not a native common-profile construction.
+
+### SRE — checked at its stated scope
+
+Source: [actual_product_source_physical_form_correction_countertest.md](notes/actual_product_source_physical_form_correction_countertest.md),
+dfef93bcf92f7fdf13191cb8f82e43495252377b.
+Scoped audit: [root_audit_product_source_physical_form_correction_countertest.md](audits/root_audit_product_source_physical_form_correction_countertest.md),
+1035cc3c816aa57a477d6de48cb5e145e19319c4.
+A faster frequency choice makes the same pointwise transport diverge while both exact SPC favorable physical forms and E1 stay bounded, and the adjacent-gain term is lower order. No fixed physical-form fraction repairs that pointwise estimate. Signed spacetime/cross-degree cancellation and native fidelity remain possible.
+
