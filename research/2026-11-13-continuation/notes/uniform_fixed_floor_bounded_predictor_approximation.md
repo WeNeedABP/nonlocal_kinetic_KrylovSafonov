@@ -1,7 +1,7 @@
 # Uniform bounded predictors at a fixed observation floor
 
 Date: 2026-11-13 UTC. Author: /root/native_communication.
-Abbreviation: **BTR-U**, version 1.
+Abbreviation: **BTR-U**, version 2.
 Status: auxiliary uniform approximation and native-label replacement;
 independent audit requested. The remaining posterior covariance is open.
 
@@ -38,9 +38,17 @@ the original conservative continuation preserves it. For the moment
 bound, original q is even and bounded above by a structural constant.
 Its compensated small martingale has bounded square bracket, its
 large-jump beta_0 moment is bounded because beta_0<sigma, and the
-original Student receiver has the required moment. The source X is
-in the fixed compact birth region, while X'=V on the fixed horizon.
-The same elementary maximal-moment argument as STB gives BTU2.
+original Student receiver has the required moment. The original pre-source path starts in the fixed compact native
+anchor region and has the same uniform maximal beta_0 moment on the
+fixed horizon. For a genuine FIRST source, its selected multiplicity
+is at most one. Hence its spatial beta_0 moment is bounded directly by
+that original pre-source path supremum, without discarding any first
+birth. The source changes velocity only, so its receiver X is the
+same X. If an existing compact sender gate is already part of the
+retained cohort, that stronger convention also suffices; no NEW
+restriction is imposed here. After birth X'=V, and the original
+product receiver has the stated beta_0 moment. These observations
+give BTU2 for the full retained first-source population.
 
 Consequently there is one phase radius R_0 such that
 \[
@@ -256,3 +264,11 @@ Exact sources:
 - STB v2: 8a30f8d9d82ae97508e65ba65730ba696582dc91, for the related
   elementary maximal-moment argument; BTU2 here concerns the ORIGINAL
   bounded even row, not the Student natural-row moment formula.
+
+Version record: v1 was b965ec43a5ee8f53ea12e429c5f7c73ece36f049,
+audited at f99f6fa0ac86e20ae8987cdc5d18b2244a001d04. Version 2
+clarifies that the original first-source spatial moment follows from
+the pre-source path supremum and first-event multiplicity even when
+source tails are retained. An existing compact sender gate suffices
+where it was already chosen. No new gate, law, target, or conclusion
+is introduced; every later argument needs only BTU2--3.

@@ -810,3 +810,84 @@ cdeed7a93133aa1bc30bc187af1d5f70574d0380.
 A genuine finite product population has an exact affine transport potential. A Gaussian artificial receiver gives a favorable signed remainder without making the actual product velocity Gaussian. Every fixed Fourier degree has a boundary primitive; pointwise countertest spikes need not obstruct integrated estimates. The actual continued law retains explicit mixed residual moments and its full physical derivative.
 
 Version record: STB v1 only had an imprecise source-path label; v2 corrects it. LKB v1 had the density-generator translation sign corrected in v2 and must not be cited as the active statement. COA v2 clarifies wording/reference spacing. GOT v2 centers the focal coefficient and proves the fixed-degree Gaussian moment passage. LCP v2 adds the exact path non-UI statement. All five exact earlier blobs are retained in versions/.
+
+## Ninth milestone — exact harmonic forcing and native-age localization
+
+### BTR-U v2
+
+Source: [uniform_fixed_floor_bounded_predictor_approximation.md](notes/uniform_fixed_floor_bounded_predictor_approximation.md),
+49bf86b86b85dc08703200a2a3753f6cdb52e1de.
+Primary scoped review: [independent_audit_bounded_predictor_full_source_moment_addendum.md](audits/independent_audit_bounded_predictor_full_source_moment_addendum.md),
+c1c5cd06b7360eb516628b65678744ed3438ebbf.
+
+The full retained first-source population has the required uniform small phase moment by the original pre-source maximal estimate and first-event multiplicity. No source tail or new sender gate is removed. The fixed-floor finite dictionary and native order are unchanged; the v1 audit remains applicable to the byte-identical later sections.
+
+### BTR-H
+
+Source: [harmonic_product_identity_for_bounded_predictor_defect.md](notes/harmonic_product_identity_for_bounded_predictor_defect.md),
+45286c29866f9e90c407c830de4563570dc5a5e6.
+Primary scoped review: [root_audit_harmonic_product_identity_for_bounded_predictors.md](audits/root_audit_harmonic_product_identity_for_bounded_predictors.md),
+ee2c30f7ad5952a6ad2a625cf72b15b117c52609.
+
+The exact U-risk envelope keeps the original population, true receiving U, canonical small drift and all large marks. Every harmonic and ground-change forcing term is bounded by the FULL native Gamma_U, with a bounded risk clock. Only 2 E[(U-Phi) D_G Phi_hat] remains, beside the favorable small residual square and full large receiving loss. This does not claim that the high-pass covariance is paid.
+
+### PDS
+
+Source: [true_product_diagonal_score_and_complete_ballistic_current.md](notes/true_product_diagonal_score_and_complete_ballistic_current.md),
+410a970f3391132aad08d2e9c3828f49203097c6.
+Primary scoped review: [root_audit_true_product_diagonal_score_and_ballistic_current.md](audits/root_audit_true_product_diagonal_score_and_ballistic_current.md),
+f3b13d0699ff240181a7d7311f3e33287f7440ac.
+
+For a genuine product birth with bounded relative first/second receiver derivatives, the joint observation posterior has structural score bounds in its PHYSICAL direction tau partial_F+partial_D, independent of the Gaussian floor. Its complete frozen physical current has a bounded risk clock and retained negative forms. These bounds are at the actual source; propagation to continued rough-row populations is not established.
+
+### LFT
+
+Source: [unkilled_lcp_fine_gate_and_intermediate_age_source_trace.md](notes/unkilled_lcp_fine_gate_and_intermediate_age_source_trace.md),
+5f5cc9d684c412384c09b203d8d293236b22860b.
+Primary scoped review: [independent_audit_unkilled_fine_gate_and_intermediate_age_trace.md](audits/independent_audit_unkilled_fine_gate_and_intermediate_age_trace.md),
+afe415ddf03e6c9f723fec566f3dd5c7e5d75bff.
+
+ONE immutable spacetime classifier pays the ordinary, exponentially recent, and fixed-old parts of un-killed LCP. The exact remaining intermediate-age threshold trace has kernel dz/log z times dr/r, rather than the exponentially weighted age measure supplied by counted fidelity. A scalar first-event pulse satisfies those weaker bounds but makes this threshold trace large; it is explicitly not a kinetic decoder or a Brier-risk counterexample.
+
+### KLC
+
+Source: [killed_upper_source_current_and_intermediate_age_trace.md](notes/killed_upper_source_current_and_intermediate_age_trace.md),
+3521311fd439bd58eabdd9e7de03e01bc4a7321f.
+Primary scoped review: [root_audit_killed_upper_source_current_and_age_trace.md](audits/root_audit_killed_upper_source_current_and_age_trace.md),
+8769d4873a938523d937ad81282ad4b0a44e6857.
+
+Actual killing at delta/(tau z) gives bounded accumulated mass and exact upper-source cancellation. For 0<delta<=1 the UNNORMALIZED current has coefficient-one clock and amplification z. The source/energy/Fubini estimates and recent/fixed-old fine bands remain paid. Its complete continued-source current and intermediate trace z^(-delta) r^(delta-1) remain open; generic killing alone cannot evade the clock-versus-survival tradeoff.
+
+### KEC v2
+
+Source: [product_born_kinetic_encoding_and_short_harmonic_calibration.md](notes/product_born_kinetic_encoding_and_short_harmonic_calibration.md),
+6ed6d26b89f73dc75b5c90474d4dc2bba45447f2.
+Primary scoped review: [independent_audit_product_born_kinetic_encoding_and_short_harmonic_calibration.md](audits/independent_audit_product_born_kinetic_encoding_and_short_harmonic_calibration.md),
+6767146ff37bb6939c1f7405012142afdec22694.
+
+A smooth uniformly elliptic increment-even kinetic row produces a fixed actual product-born Bayes-risk drop in a shrinking time interval, while one SAME Student-natural harmonic field has vanishing full jump energy and label error. This refutes the STRUCTURAL-UNIFORM local risk-clock-plus-energy estimate, and separately disproves generic uniform velocity-score propagation. The spatial future-integral extension still has a shrinking reward window. It is not the native fixed-future/source chronology and does not refute a fixed-dictionary C_D Gamma_U estimate.
+
+### KEF
+
+Source: [fixed_future_averaging_destroys_explicit_kinetic_encoding_reward.md](notes/fixed_future_averaging_destroys_explicit_kinetic_encoding_reward.md),
+1a24810f2d2d24bbeabcd0d939ef93432913f9bd.
+Primary scoped review: [root_audit_fixed_future_averaging_of_kinetic_encoding.md](audits/root_audit_fixed_future_averaging_of_kinetic_encoding.md),
+b996cc5111520e132e12a155232123057c10d024.
+
+For KEC's SAME periodic row and sinusoidal spatial decoder, the full Student likelihood and a discrete Fourier summation give |chi_e(h)|<=C min(1,e/|sin(pi h/T)|). Every unit-mass future averaging weight with uniformly bounded height on a fixed interval has label error 1/2+O(e[1+|log e|]). Thus the explicit encoding mechanism loses the native fidelity under fixed future averaging; this is not a general native current theorem.
+
+### KEH
+
+Source: [one_kinetic_encoding_cohort_across_a_horizon_strip.md](notes/one_kinetic_encoding_cohort_across_a_horizon_strip.md),
+cf61bf93cc5238eb7e4e6928007de590fa7fa7c5.
+Primary scoped review: [root_audit_one_kinetic_encoding_cohort_across_horizon_strip.md](audits/root_audit_one_kinetic_encoding_cohort_across_horizon_strip.md),
+c84ac4cd6056bc42101fdfea61e7ed172b6675dc.
+
+ONE source, ONE coefficient row and ONE harmonic field realize KEC's fixed risk drop uniformly over a fixed observation-horizon strip. A correctly centered sine statistic supplies the common-law proof. Averaging only the observation horizon does not cure that local obstruction. The shrinking future reward and fixed-model qualifications remain exactly those of KEC/KEF.
+
+Additional exact reviews:
+
+- KLC: [independent_audit_killed_upper_source_current_and_age_trace.md](audits/independent_audit_killed_upper_source_current_and_age_trace.md), a8bbff2135f868dc3c583fa9faa8a8988949e054. Its author discloses authorship of the LFT input.
+- KEC v2 Section 6a: [review_addendum_kinetic_encoding_spatial_future_reward.md](audits/review_addendum_kinetic_encoding_spatial_future_reward.md), e0cd57a85c48641b10294b21d4dc7591f1f1f35b, discloses the reviewer's contribution; [root_audit_kinetic_encoding_spatial_future_reward_extension.md](audits/root_audit_kinetic_encoding_spatial_future_reward_extension.md), 71619837e4550e539ff88487141d8bf54bbdef66, supplies an additional independent check.
+
+Version binding: BTR-U v2 changes only the full-source moment justification and version record; its v1 and original audit remain preserved. KEC v1's independent audit applies to the exact v1 blob a4a9088aef0551f4871e62fe684f00760c4102cb; v2's new Section 6a has the two separate reviews above. Both v1 sources are retained in versions/. KEC/KEH's observation floor and resolving frequency vary in the countertest; they do not refute BTR-U's fixed-dictionary native order.

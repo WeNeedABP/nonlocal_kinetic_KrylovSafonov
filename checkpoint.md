@@ -7,11 +7,11 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new eight-hour window AC
 - Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov; branch main, upstream origin/main.
 - Local root: /workspace/scratch/3283b20677bb/nonlocal_kin_krylov.
 - Initial head: 0694a20196ec0978d1de913310c95913aa6f8861; base tree 8fe67f7b2933eb86cfb1337916fca57909d820cc. The initial sparse checkout preserved all 6,122 original blob references, modes and paths and was clean.
-- Last independently verified publication before this snapshot: **b5e3e0f4466e3031949ad818e9d7b74b301d6c33**, tree **5913e65f3fe1bf3d5388f24061888b25ea789983**. This snapshot uses that complete base. Read the live head before later writes and use a non-force expected-head update.
+- Last independently verified publication before this snapshot: **594b8aa34d7496278015f1d1c8cdf3a5f681e9a4**, tree **dee6401a87a22a3207eb825c1733253284ae9212**. This snapshot uses that complete base. Read the live head before later writes and use a non-force expected-head update.
 - GIT_SYNC: COMMIT_AND_PUSH, explicitly authorized for task-owned research. The containing milestone is verified after publication; uploaded immutable sources alone are not described as branch-published.
 - Observed start: **2026-11-13 09:14:57 UTC**, 10:14:57 Europe/Berlin.
 - Fixed deadline: **2026-11-13 17:14:57 UTC**, 18:14:57 Europe/Berlin. The explicit eight-hour parameter governs the repeated four-hour prose. Never reset this deadline.
-- Clock for this snapshot: **2026-11-13 15:42:01 UTC**. 6 hours, 27 minutes and 4 seconds have elapsed; the fixed window remains open and work continues.
+- Clock for this snapshot: **2026-11-13 16:25:38 UTC**. 7 hours, 10 minutes and 41 seconds have elapsed; the fixed window remains open and work continues.
 - Actual runtime boundary so far: the executor became unavailable around 09:31:52 UTC; the platform confirmed it, and a root command also failed. GitHub, clock and all three research workers function. This outage is not presently a stopping boundary.
 - No continuation after a final response is promised.
 
@@ -198,64 +198,102 @@ No complete target solution exists.
 
 The RMC/ROT bounds above remain valid historical estimates. STB removes their small-age fine penalty for exponentially recent bounded-scale families, and COA's MATCHED residual has endpoint-only cost; a bare dE in a different current still needs its own clock payment.
 
+### Ninth milestone: exact harmonic current, age localization and kinetic calibrations
+
+51. **BTR-U v2**, 49bf86b86b85dc08703200a2a3753f6cdb52e1de; primary scoped review c1c5cd06b7360eb516628b65678744ed3438ebbf.
+    The full retained first-source population has the required uniform small phase moment by the original pre-source maximal estimate and first-event multiplicity. No source tail or new sender gate is removed. The fixed-floor finite dictionary and native order are unchanged; the v1 audit remains applicable to the byte-identical later sections.
+52. **BTR-H**, 45286c29866f9e90c407c830de4563570dc5a5e6; primary scoped review ee2c30f7ad5952a6ad2a625cf72b15b117c52609.
+    The exact U-risk envelope keeps the original population, true receiving U, canonical small drift and all large marks. Every harmonic and ground-change forcing term is bounded by the FULL native Gamma_U, with a bounded risk clock. Only 2 E[(U-Phi) D_G Phi_hat] remains, beside the favorable small residual square and full large receiving loss. This does not claim that the high-pass covariance is paid.
+53. **PDS**, 410a970f3391132aad08d2e9c3828f49203097c6; primary scoped review f3b13d0699ff240181a7d7311f3e33287f7440ac.
+    For a genuine product birth with bounded relative first/second receiver derivatives, the joint observation posterior has structural score bounds in its PHYSICAL direction tau partial_F+partial_D, independent of the Gaussian floor. Its complete frozen physical current has a bounded risk clock and retained negative forms. These bounds are at the actual source; propagation to continued rough-row populations is not established.
+54. **LFT**, 5f5cc9d684c412384c09b203d8d293236b22860b; primary scoped review afe415ddf03e6c9f723fec566f3dd5c7e5d75bff.
+    ONE immutable spacetime classifier pays the ordinary, exponentially recent, and fixed-old parts of un-killed LCP. The exact remaining intermediate-age threshold trace has kernel dz/log z times dr/r, rather than the exponentially weighted age measure supplied by counted fidelity. A scalar first-event pulse satisfies those weaker bounds but makes this threshold trace large; it is explicitly not a kinetic decoder or a Brier-risk counterexample.
+55. **KLC**, 3521311fd439bd58eabdd9e7de03e01bc4a7321f; primary scoped review 8769d4873a938523d937ad81282ad4b0a44e6857.
+    Actual killing at delta/(tau z) gives bounded accumulated mass and exact upper-source cancellation. For 0<delta<=1 the UNNORMALIZED current has coefficient-one clock and amplification z. The source/energy/Fubini estimates and recent/fixed-old fine bands remain paid. Its complete continued-source current and intermediate trace z^(-delta) r^(delta-1) remain open; generic killing alone cannot evade the clock-versus-survival tradeoff.
+56. **KEC v2**, 6ed6d26b89f73dc75b5c90474d4dc2bba45447f2; primary scoped review 6767146ff37bb6939c1f7405012142afdec22694.
+    A smooth uniformly elliptic increment-even kinetic row produces a fixed actual product-born Bayes-risk drop in a shrinking time interval, while one SAME Student-natural harmonic field has vanishing full jump energy and label error. This refutes the STRUCTURAL-UNIFORM local risk-clock-plus-energy estimate, and separately disproves generic uniform velocity-score propagation. The spatial future-integral extension still has a shrinking reward window. It is not the native fixed-future/source chronology and does not refute a fixed-dictionary C_D Gamma_U estimate.
+57. **KEF**, 1a24810f2d2d24bbeabcd0d939ef93432913f9bd; primary scoped review b996cc5111520e132e12a155232123057c10d024.
+    For KEC's SAME periodic row and sinusoidal spatial decoder, the full Student likelihood and a discrete Fourier summation give |chi_e(h)|<=C min(1,e/|sin(pi h/T)|). Every unit-mass future averaging weight with uniformly bounded height on a fixed interval has label error 1/2+O(e[1+|log e|]). Thus the explicit encoding mechanism loses the native fidelity under fixed future averaging; this is not a general native current theorem.
+58. **KEH**, cf61bf93cc5238eb7e4e6928007de590fa7fa7c5; primary scoped review c84ac4cd6056bc42101fdfea61e7ed172b6675dc.
+    ONE source, ONE coefficient row and ONE harmonic field realize KEC's fixed risk drop uniformly over a fixed observation-horizon strip. A correctly centered sine statistic supplies the common-law proof. Averaging only the observation horizon does not cure that local obstruction. The shrinking future reward and fixed-model qualifications remain exactly those of KEC/KEF.
+
+KLC also has independent audit a8bbff2135f868dc3c583fa9faa8a8988949e054.
+KEC v2 Section 6a has contributor review e0cd57a85c48641b10294b21d4dc7591f1f1f35b
+and independent root audit 71619837e4550e539ff88487141d8bf54bbdef66.
+BTR-U v1 and KEC v1 are preserved byte-exact in versions/.
+
 ## Exact remaining obligations
 
-1. **Bounded joint regression:** BTR12 has the full residual
-   2 E[(I-Phi) D_V Phi_hat]. BTU12 permits I -> SAME U/F with
-   O(C_dictionary d_j) error at fixed finite model and positive floors.
-   Pay the remaining (U-Phi) covariance together with the stated
-   small square and FULL large receiving loss. The quadratic bounded
-   countertest excludes a generic pointwise SPC extension.
-2. **Logarithmic kernel:** LKB/COA retain
-   sigma L_hi^ins-(sigma+1-C2 A^-sigma)L_lo^ins-c1 tau Z D_ins,
-   on ONE instantaneous mixture posterior. Prove a risk-clock plus
-   vanishing-error estimate, or a new actual signed cancellation.
-   COA's negative forms are not silently recent-law forms.
-3. **Accumulated top source:** LCP9 cancels the upper face at colored
-   density level and has G_L=Z[1+sigma log(Z/Z(L))]. Its ACTUAL J_M
-   and immutable fine budget remain unpaid. The source age distribution
-   is not exponentially recent, and its full-prefix path weights fail
-   UI. Neither fact refutes a native projected fine estimate.
-4. **Alternative older gates:** SPC-G's actual regression transport,
-   USL20's complete rate-weighted commutator, and HSF10/HVR's exact
-   source-minus-square remain open. Their physical squares cannot be
-   spent twice. QSM's unweighted comparison does not pay rate weights.
-5. **Original contract:** no result presently establishes the target
-   estimate or defeats all positive exponents at a fixed tuple.
-   Keep full receivers, true exits, original-even controls and the
-   fixed-alpha-then-classical native order.
+1. **Bounded joint regression:** BTR-H's BTH18 pays all harmonic and
+   ground-change forcing. The sole new signed term is BTH20,
+   2 E_N[(U-Phi) D_G Phi_hat], for the legitimate U-risk selector.
+   Bound it using the retained small residual square and FULL large
+   receiving U loss, plus vanishing native work. A fixed-dictionary
+   constant multiplying d_j is legal; an uncontrolled such constant
+   multiplying risk is not a completed structural current estimate.
+   KEC does not refute the former fixed-model order.
+2. **Logarithmic kernel:** LKB/COA still retain
+   sigma L_hi^ins-(sigma+1-C2 A^-sigma)L_lo^ins-c1 tau Z D_ins
+   on ONE instantaneous mixture posterior. Its negative forms remain
+   instantaneous-law forms. A risk-clock payment or actual signed
+   cancellation remains necessary.
+3. **Accumulated top source:** LCP and killed KLC cancel that upper
+   face at the colored density level. KLC with 0<delta<=1 has bounded
+   mass and coefficient-one amplification z. Their COMPLETE actual
+   continued-source currents remain open. LFT/KLC pay ordinary, very
+   recent and fixed-old fine bands; the exact intermediate native
+   source-age trace remains. Ordinary counted da control does not
+   imply the required logarithmic dr trace.
+4. **Native chronology:** KEC/KEH disprove only a structural-uniform
+   LOCAL clock-plus-energy bound for their shrinking-reward family.
+   Their source and field are shared across a horizon strip, but they
+   do not satisfy the fixed future reward, selected sharp profile and
+   full native first-source-to-fine premises. KEF proves that their
+   explicit sinusoid fails fixed bounded future averaging.
+5. **Alternative older gates:** SPC-G's actual regression transport,
+   USL20's full rate-weighted commutator, and HSF10/HVR's exact
+   source-minus-square remain open. Physical squares cannot be spent
+   twice. QSM's unweighted comparison does not pay rate weights.
+6. **Original contract:** no result establishes the target estimate
+   or defeats all positive exponents at one fixed tuple. Keep full
+   receivers, true exits, original-even controls, and the fixed-alpha
+   then-classical native order.
 
 ## Next executable mathematical action
 
-Derive an exact harmonic/Bellman product identity for BTU12 on the SAME
-original JBP population, with a legitimate active predictor and all
-ground-change terms retained. Test whether its residual covariance
-can be bounded by native paid work or a genuinely signed potential.
+Use the literal full product receiver in Gamma_U to project the SAME
+harmonic field onto a spatial value, and test BTH20 against that exact
+projection while retaining its full residual squares. A current proof
+must keep its risk clock structural; it may use C_dictionary d_j in
+BTR-U's fixed-model native limit order.
 
-In parallel, use SAC16's counted SAME-theta spacetime fidelity and
-LCP's receiving future potentials to test a scale-weighted fine
-classifier for the accumulated population. Keep its old cohorts and
-the full heterogeneous J_M. A normalized positive mass or its
-critical clock alone is not a closing estimate.
+In parallel, derive a SAME-W two-receiver identity for the actual
+intermediate source-age trace in LFT7/KLC13. The scalar pulse already
+shows that counted time fidelity, conditional future-error bounds and
+a weak temporal modulus alone are insufficient. The missing estimate
+must exploit the deterministic kinetic field and its true curvature
+or a signed cancellation with the actual continued-source current.
 
-All eleven new source files in this milestone have matching scoped
-written audits. A further harmonic-product reduction is being
-developed; it is not claimed here before a frozen source and review.
+All eight sources in this milestone have the stated exact-source
+written reviews. KEC v1's independent audit is retained with its exact
+v1 bytes; its v2 contributed spatial extension has both a disclosed
+contributor review and a separate root audit. No complete result is
+claimed from a merely proposed estimate.
 
 ## Active work and preservation
 
-- /root: exact-current synthesis, independent audits, sole branch
-  publication, exact target and fixed deadline.
-- /root/smooth_baseline: LCP accumulated-source fine gate; BTR-U independent
-  audit complete; all previous signed-product and countertest sources retained.
-- /root/current_bound: BTR high-pass/native-work gate; STB and BTR audits
-  complete; COA common-outer-age transfer retained.
-- /root/native_communication: exact harmonic product identity for the
-  bounded joint regression; COA independent audit complete.
+- /root: current synthesis, independent audits, sole branch publication,
+  exact target and fixed deadline.
+- /root/native_communication: literal full-receiver spatial projection
+  for BTH20 and the fixed-model high-pass current.
+- /root/current_bound: fixed-future compatibility and current estimates;
+  KEC, KEF and KEH frozen with their exact limitations.
+- /root/smooth_baseline: SAME-W intermediate-age trace and a possible
+  Bellman residual quadratic-form reduction.
 
 All listed immutable objects are uploaded; publication uses a complete
-base tree and checks preservation before advancing main. PRS/FRT and NLA/NGB earlier versions
-are retained in versions/ with their exact original blobs.
+base tree and verifies preservation before advancing main. Earlier
+versions remain in versions/ with their exact original blobs.
 
 One earlier local root audit awaits exact-byte recovery if the executor
 returns: audits/root_audit_smooth_baseline_and_simultaneous_adjoint_work.md,

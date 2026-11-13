@@ -13,22 +13,24 @@ Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded 
 | [checkpoint.md](checkpoint.md) | Exact target, fixed deadline, obligations and publication state |
 | [SUMMARY.md](SUMMARY.md) | Supported-result map |
 | [Current source index](research/2026-11-13-continuation/SOURCE_INDEX.md) | Exact proofs, audits and restrictions |
-| [10 November index](research/2026-11-10-transport/SOURCE_INDEX.md) | Inherited native-current and trace arguments |
+| [10 November index](research/2026-11-10-transport/SOURCE_INDEX.md) | Inherited current and trace arguments |
 | [Previous handoff](research/2026-11-13-continuation/inherited/checkpoint.md) | Preserved prior frontier |
 | [Approaches](docs/research/APPROACHES.md) | Earlier failures and reopening conditions |
 
 ## Strongest supported progress
 
-**NLA/NGB/NKT** provide same-law native fields, linear fidelity and full paid work. **STB** now gives a CONSTANT fine budget for arbitrary bounded additive velocity scales with exponentially shrinking source ages. It uses one sharp spacetime classifier at the true birth and integrates the horizon before the layer cake.
+**NLA/NGB/NKT** provide same-law native fields, linear fidelity and full paid work. **STB** gives a CONSTANT fine budget for bounded velocity-only sources with exponentially shrinking ages, using one sharp spacetime classifier at the true birth.
 
-**LKB/COA** give a logarithmic kernel barrier and its exact transfer to a genuine common-outer-age population. The matched risk potential has only endpoint costs. The remaining term is the SAME-predictor upper scale loss, with lower loss and common square retained. **LCP** cancels that upper face using actual accumulated births and produces a critical iterated-log clock; its new physical current and immutable fine bound are still open.
+**LKB/COA** give the exact logarithmic-kernel current and an actual recent population with endpoint-only matched-potential cost. **LCP/KLC** cancel its upper face through actual source descendants; KLC adds killing while retaining bounded mass and a coefficient-one logarithmic clock. **LFT/KLC** pay the very recent and fixed-old fine bands. The intermediate-age trace and complete continued-source physical current remain open.
 
-**SPC-G** gives the global all-degree physical ledger. **JBP** removes transport by joint ballistic regression, but leaves a polynomial closure defect. **BTR/BTR-U** remove that approximation defect using bounded predictors and isolate one exact high-pass covariance, with a legal fixed-dictionary native-label replacement.
+**JBP** removes transport by joint ballistic regression; **JPC** identifies its genuine polynomial closure obstruction. **BTR/BTR-U** supply dense bounded predictors with a legal fixed-model native passage. **BTR-H** pays every harmonic and ground-change forcing term by full native jump energy and isolates the remaining high-pass covariance.
 
 ## Bottleneck and next concrete action
 
-Pay the SAME-U high-pass covariance in **BTR12/BTU12** using the actual harmonic/Bellman work and retained receiving forms. In parallel, test **LCP9** with its full accumulated-population current and its actual nonrecent fine family. **USL20** remains an alternative complete signed gate.
+Bound **BTH20**, the SAME-U covariance, by the retained small residual square, FULL large receiving loss and vanishing native work, while keeping a structural risk clock. Constants depending on a fixed dictionary may multiply native errors; arbitrary dictionary-dependent risk clocks do not close the argument.
 
-**JPC** gives an actual product-born positive closure defect. **PBC/SRF/SRE** rule out specified generic graph and pointwise regression shortcuts; **LAP** rules out eliminating the top by positive bounded-amplitude averaging alone. These are scoped calibrations, not target counterexamples. No separately fitted risk, density assumption, or discarded receiving tail is used.
+In parallel, use the SAME deterministic kinetic field to pay **LFT7/KLC13**, the intermediate source-age trace, together with the complete accumulated-population current. The older full **USL20** gate remains an alternative.
+
+**PDS** proves product-source physical-direction score bounds, but **KEC/KEH** show that generic propagation and a structural local harmonic-energy-only current estimate fail in a genuine short-time kinetic experiment. **KEF** proves that its explicit sinusoidal decoder loses fidelity under fixed future averaging. These are scoped auxiliary tests; they do not refute the native fixed-future route or the target.
 
 Written audits are not formal verification. Research continues through the functioning GitHub and clock tools during the executor outage.
