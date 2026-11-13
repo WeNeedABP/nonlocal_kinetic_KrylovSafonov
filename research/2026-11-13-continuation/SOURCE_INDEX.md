@@ -323,3 +323,98 @@ has no proved uniform sharp spatial modulus. Keep these laws and fields
 separate until an explicit bridge is proved.
 
 The fixed deadline remains 17:14:57 UTC. Research is continuing.
+
+
+## NLA — checked natural classical harmonic adjoint and linear recent fidelity
+
+Source: [natural_law_classical_reward_adjoint_and_linear_recent_fidelity.md](notes/natural_law_classical_reward_adjoint_and_linear_recent_fidelity.md),
+a0b78dd9cf86ae5c47327a3028c7754b878fd8e9 (v2).
+Root audit: [root_audit_natural_law_classical_reward_adjoint.md](audits/root_audit_natural_law_classical_reward_adjoint.md),
+6b7015a0133bbf424508c04e403df55020babf74.
+The full smooth natural row, including its canonical odd drift, has an actual
+classical backward evolution. The same future spatial reward gives a harmonic
+U before reward. Counted gray-stop algebra and the endpoint-g cancellation
+retain O(alpha) native fidelity. The identity |U-I|=E[|Y-I||F_t] pays literal
+receivers and ABSOLUTE seeded recent error uniformly in h. Choose the genuine
+initial receiver r0=r so its natural tilt is eta. The original theta alone
+retains the sharp spatial modulus. V1 869133cc5d3988fc96c9a54b1f768e4d1b76980d
+is preserved in versions/.
+
+## NGB — checked natural Bellman envelope on the linear native scale
+
+Source: [natural_bellman_envelope_and_linear_recent_fidelity.md](notes/natural_bellman_envelope_and_linear_recent_fidelity.md),
+2c07b3240b5265ba83bfe59e03f373e114d57ef8 (v2).
+Independent audit: [independent_audit_natural_bellman_linear_recent_fidelity.md](audits/independent_audit_natural_bellman_linear_recent_fidelity.md),
+8ac242d53d00185ba2b939a3b97983435263110b.
+Controls are even BEFORE transformation. The exact paid curvature is
+D_gV=[g_+(V_+-V)+g_-(V_--V)]/g, not ordinary delta^2V.
+Inner and outer CONTROL annuli give classical construction; the physical
+baseline remains full. A copied-control radial coupling gives a continuous
+same-law cutoff limit with full D_g work and full natural bracket O(alpha).
+An actual even-channel count tilt pays future Bellman work. Since
+V-U=E_future integral J, its absolute recent error is O(alpha) uniformly h,
+without the absolute-maximal logarithm. No sharp modulus or classical
+derivative for V_infinity is claimed. V1 2d8461435be30fe4d38c05a7b2e800b3a2e11f9a
+is preserved in versions/.
+
+## HVR — checked true conditional-variance and complete source ledger
+
+Source: [harmonic_variance_reduction_and_product_reset_commutator.md](notes/harmonic_variance_reduction_and_product_reset_commutator.md),
+39f5d7e13dbbb32466bbae912a7c1c5a05834c14.
+Independent audit: [independent_audit_harmonic_variance_product_reset_commutator.md](audits/independent_audit_harmonic_variance_product_reset_commutator.md),
+c849c748749cd94515880536a04aa82ef3fa6858.
+For the SAME harmonic U and actual seeded recent law,
+Var_h'=physical covariance-D_h+copy square+S_h^U,
+where D_h contains the FULL square |Delta U-Delta posterior|^2.
+Refitting to the immutable product posterior pays all other physical terms
+by C Var_h+Ch/tau^2+C epsilon_h/tau while retaining the entire D_h.
+The true source is represented by the product-reset commutator
+(A*Pi-Pi A*)mu. No sign of S_h^U-D_h is inferred.
+
+## HPA — checked counted harmonic energy and compatible polynomial floor
+
+Source: [counted_harmonic_energy_and_polynomial_source_age_floor.md](notes/counted_harmonic_energy_and_polynomial_source_age_floor.md),
+51a5fcb9f517c62ea3155d1cd1c2315f6646427c.
+Independent audit: [independent_audit_counted_harmonic_energy_and_polynomial_age.md](audits/independent_audit_counted_harmonic_energy_and_polynomial_age.md),
+d7acd1328e5bb31a967205067c6a6ea31daf102e.
+The exact product N(U-I)^2 has the genuine nonnegative receiving square.
+It pays the FINAL-count full harmonic bracket linearly. Instantaneous recent
+energy costs O(alpha/h), as stated. The choice h=alpha^(1/2),
+tau_min>=alpha^(1/8), G(Z)<=alpha^(-1/8) pays that cost and RPI's h/tau^2
+error while Z tends to infinity and GAC's reciprocal integral diverges.
+HSF reduces the amplification cap when its available velocity moment
+requires it. Literal field-label errors divided by h are covered;
+arbitrary output-density posterior changes are not.
+
+## HSF — checked reduction to the common conditional-velocity flux
+
+Source: [harmonic_source_square_and_common_velocity_flux.md](notes/harmonic_source_square_and_common_velocity_flux.md),
+b8ba41dbaba041e45205784d955c6bd6b9aab4ea.
+Independent audit: [independent_audit_harmonic_source_square_common_flux.md](audits/independent_audit_harmonic_source_square_common_flux.md),
+62a87276ce33460a7484647abb46ee3316c71e83.
+On the genuine ordinary spatial history and fresh receiver Y~eta,
+B_product'=M+F_color+D_copy, with
+M=2 integral R Cov(I,b(X)-Y|birth,O) dot grad posterior and
+b=E[V_parent|birth,X]. The conditional color-velocity defect F_color is paid
+by ordinary O(alpha) fidelity and a natural p>1 moment; the full tempered
+copy term is bounded by C B_product.
+The product commutator's collision square cancels the retained HVR square.
+At FINITE h an exact scalar-potential identity gives the same conclusion,
+with an explicitly paid signed G-weighted derivative error, including
+both endpoints. It does not give total variation of that derivative or
+permit multiplication by an arbitrary rough A clock.
+The common b/fresh-receiver flux M remains OPEN.
+
+## NKT — checked kinetic variation of the SAME natural Bellman limit
+
+Source: [natural_bellman_limit_kinetic_variation_clock.md](notes/natural_bellman_limit_kinetic_variation_clock.md),
+67572740022fb34a27c07e033f4f4d6797876b72.
+Root audit: [root_audit_natural_bellman_kinetic_variation_clock.md](audits/root_audit_natural_bellman_kinetic_variation_clock.md),
+0089524842aa2644020b5069e83629d49f6a980e.
+Doob--Meyer on the actual Poisson filtration and the paid D_g/bracket identify
+symmetric raw jump sums. Their remainder is a continuous BV kinetic path
+functional with O(alpha) variation, including the actual FINAL count weight.
+A fixed even-channel Girsanov correction justifies the changed expectation.
+Its recent variation costs alpha/h and is paid on the HPA floor.
+No classical transport derivative, product-source trace, or common-flux
+bound is asserted.

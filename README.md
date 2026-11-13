@@ -19,21 +19,17 @@ Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded 
 
 ## Strongest supported progress
 
-**GSM/IRB/FRT** construct an all-mark smooth baseline and one continuous Bellman limit with full curvature and jump energy. FRT now covers fixed phase-Lipschitz all-mark interior controls through a strong common-noise limit. Individual regularity constants remain unbounded in the native index.
+**NLA/NGB/NKT** now work on the actual natural law at the sharp linear native scale. NLA constructs a classical harmonic adjoint for one future reward; its absolute recent error is O(alpha), uniformly in reset age. NGB builds a Bellman limit with full ground-state centered curvature and full natural jump energy. NKT identifies a paid continuous kinetic variation remainder. These fields are not assigned the original decoder's sharp spatial modulus.
 
-**BPF/UBR/PBA** transfer the same Bellman work to actual uncapped broad-reset laws, including their full changed bracket and drift. A genuine product-born adapter supplies positive color masses in the same birth-time fibers. **PRS** pays recent-population near-bit errors uniformly in source age, while retaining the distinction between work potentials and instantaneous work.
+**RPI/HVR/HPA/HSF** isolate the source obstruction. RPI pays the actual recent physical current. HVR retains the complete negative jump square in a true conditional-variance ledger. HPA's polynomial age/floor pays instantaneous harmonic work. HSF identifies exactly what the square cancels and reduces the unpaid term to the ordinary common mean velocity and fresh receiver:
+`M=2 int R Cov(I,b(X)-Y|birth,O) dot grad posterior`.
 
-**TGL/VCF/PCL/RPI** sharpen the original native-current route. TGL pays live-to-bit replacement; VCF removes the fixed-age restriction from the logarithmic fine budget. RPI bounds the actual pure-recent physical current by
-`C B_nu+C h/tau^2`, with a compatible fine budget and unchanged positive coarse face.
-
-The exact remaining RPI source is
-`[B_nu-B_product-int R|u_nu-u_product|^2]/h`.
-Its sign and transport contribution are unpaid. FRR's whole-row derivative remains auxiliary. CRS, MEP, SOV and PCL identify specific failed shortcuts; none refutes the target.
+Earlier **GSM/IRB/FRT** all-mark constructions, **BPF/UBR/PBA/PRS** actual reset transfers, and **TGL/VCF/PCL** native-current comparisons remain available with their scoped audits. Full statements and dependencies are in the source index.
 
 ## Bottleneck and next concrete action
 
-Estimate the complete signed pure-recent source using the same native decoder, literal receiver and actual chronology. In parallel, test a linear reward adjoint and its exact conditional-variance ledger, retaining the full jump square.
+Prove a closing estimate for HSF's M on the **same actual ordinary history**, or prove an actual spatial spacetime communication estimate using genuine reset events. The conditional color-velocity defect is already paid; the common transport and receiver dilation are not.
 
-Weak Brownian limits do not pass varying decoders. The Bellman field has no proved sharp native spatial modulus; a vanishing power-loss fidelity cannot replace the O(alpha) fidelity in LFB. The earlier constant-core overlap gate still needs its stated compatible diagonal.
+A generic C/tau bound does not close GAC. The source's positive collision square cancels HVR's negative square; it cannot be spent twice. A small finite-h potential is paid only as a signed derivative with its stated weights. Weak Brownian limits do not pass varying decoders, and a merely vanishing power-loss fidelity does not replace O(alpha) in the sharp logarithmic fine budget.
 
 All checked claims have scoped written audits, not formal verification. The executor is unavailable; research and preservation continue through GitHub and clock tools.
