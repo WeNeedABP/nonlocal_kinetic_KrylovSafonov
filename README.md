@@ -12,24 +12,23 @@ Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded 
 |---|---|
 | [checkpoint.md](checkpoint.md) | Exact target, fixed deadline, live obligations and publication state |
 | [SUMMARY.md](SUMMARY.md) | Concise supported-result map |
-| [Current source index](research/2026-11-13-continuation/SOURCE_INDEX.md) | Exact new proofs, audits and restrictions |
+| [Current source index](research/2026-11-13-continuation/SOURCE_INDEX.md) | Exact proofs, audits and restrictions |
 | [10 November index](research/2026-11-10-transport/SOURCE_INDEX.md) | Inherited native-current and trace arguments |
-| [Previous handoff](research/2026-11-13-continuation/inherited/checkpoint.md) | Prior frontier, preserved unchanged |
+| [Previous handoff](research/2026-11-13-continuation/inherited/checkpoint.md) | Preserved prior frontier |
 | [Approaches](docs/research/APPROACHES.md) | Earlier failures and reopening conditions |
 
 ## Strongest supported progress
 
-**NLA/NGB/NKT** now work on the actual natural law at the sharp linear native scale. NLA constructs a classical harmonic adjoint for one future reward; its absolute recent error is O(alpha), uniformly in reset age. NGB builds a Bellman limit with full ground-state centered curvature and full natural jump energy. NKT identifies a paid continuous kinetic variation remainder. These fields are not assigned the original decoder's sharp spatial modulus.
+**NLA/NGB/NKT** provide a classical harmonic reward field and a continuous Bellman field on the actual natural law, with linear O(alpha) native fidelity, full jump work and a paid continuous kinetic variation remainder. **HVR/HPA/HSF/HPT** retain the complete conditional-variance square, pay its recent harmonic cost, and transfer the exact finite-age potential through tight scalar clocks.
 
-**RPI/HVR/HPA/HSF** isolate the source obstruction. RPI pays the actual recent physical current. HVR retains the complete negative jump square in a true conditional-variance ledger. HPA's polynomial age/floor pays instantaneous harmonic work. HSF identifies exactly what the square cancels and reduces the unpaid term to the ordinary common mean velocity and fresh receiver:
-`M=2 int R Cov(I,b(X)-Y|birth,O) dot grad posterior`.
-
-Earlier **GSM/IRB/FRT** all-mark constructions, **BPF/UBR/PBA/PRS** actual reset transfers, and **TGL/VCF/PCL** native-current comparisons remain available with their scoped audits. Full statements and dependencies are in the source index.
+**NML/NDP** give sharp natural path moments, a target-preserving fixed dimension lift, and full drift/covariance pressure estimates. **SAC/FBR** supply actual small additive channels and fixed-count broad reset bridges with linear native calibration. **RMP** compares recent velocity moments after a spatial copy. Exact hypotheses and written audits are in the source index; none supplies the missing communication estimate.
 
 ## Bottleneck and next concrete action
 
-Prove a closing estimate for HSF's M on the **same actual ordinary history**, or prove an actual spatial spacetime communication estimate using genuine reset events. The conditional color-velocity defect is already paid; the common transport and receiver dilation are not.
+The unpaid ordinary-history term is
+`M=2 int R Cov(I,b(X)-Y_fresh|birth,O) dot grad posterior`,
+with b the ACTUAL conditional parent velocity. Prove a closing signed bound or actual spatial spacetime communication. The current probe regresses the immutable bit on velocity to cancel leading transport and isolate a higher-moment remainder; this probe is not yet an established closure.
 
-A generic C/tau bound does not close GAC. The source's positive collision square cancels HVR's negative square; it cannot be spent twice. A small finite-h potential is paid only as a signed derivative with its stated weights. Weak Brownian limits do not pass varying decoders, and a merely vanishing power-loss fidelity does not replace O(alpha) in the sharp logarithmic fine budget.
+The product commutator's positive collision square cancels the retained negative square. Generic C/tau bounds do not close the logarithmic fine budget. **SMD** preserves the missing fresh-velocity dilation boundary; **SCK** shows that proportional births and bounded killing alone do not give a lower cone representation. Weak Brownian limits still do not pass varying native decoders. All earlier proofs and scoped failures remain preserved.
 
-All checked claims have scoped written audits, not formal verification. The executor is unavailable; research and preservation continue through GitHub and clock tools.
+Written audits are not formal verification. The executor is unavailable; research and preservation continue through GitHub and clock tools.

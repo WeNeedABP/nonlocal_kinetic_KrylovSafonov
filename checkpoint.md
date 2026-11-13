@@ -7,11 +7,11 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new eight-hour window AC
 - Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov; branch main, upstream origin/main.
 - Local root: /workspace/scratch/3283b20677bb/nonlocal_kin_krylov.
 - Initial head: 0694a20196ec0978d1de913310c95913aa6f8861; base tree 8fe67f7b2933eb86cfb1337916fca57909d820cc. The initial sparse checkout preserved all 6,122 original blob references, modes and paths and was clean.
-- Last independently verified publication before this snapshot: **98edcb4dbe2839c58198d782814f42ca6e75a879**, tree **235a246d5f3ed030a8e3f042215505ce6fc08dbc**. This snapshot uses that complete base. Read the live head before later writes and use a non-force expected-head update.
+- Last independently verified publication before this snapshot: **3eacf698bb9db504597bb9963f71ca13be73d224**, tree **36c62ba16672f24d9a406914634b4203f59bcd87**. This snapshot uses that complete base. Read the live head before later writes and use a non-force expected-head update.
 - GIT_SYNC: COMMIT_AND_PUSH, explicitly authorized for task-owned research. The containing milestone is verified after publication; uploaded immutable sources alone are not described as branch-published.
 - Observed start: **2026-11-13 09:14:57 UTC**, 10:14:57 Europe/Berlin.
 - Fixed deadline: **2026-11-13 17:14:57 UTC**, 18:14:57 Europe/Berlin. The explicit eight-hour parameter governs the repeated four-hour prose. Never reset this deadline.
-- Clock for this snapshot: **2026-11-13 12:03:14 UTC**. About two hours and 48 minutes have elapsed; the window remains open and work continues.
+- Clock for this snapshot: **2026-11-13 13:00:51 UTC**. Three hours, 45 minutes and 54 seconds have elapsed; the window remains open and work continues.
 - Actual runtime boundary so far: the executor became unavailable around 09:31:52 UTC; the platform confirmed it, and a root command also failed. GitHub, clock and all three research workers function. This outage is not presently a stopping boundary.
 - No continuation after a final response is promised.
 
@@ -83,6 +83,43 @@ No complete target solution exists.
 9. **FRR/CRS/MEP/SOV/MBA/SBA/CSO/NPD/SMT/NMV/WFC** and all inherited
    evidence remain preserved with their original qualifications.
 
+
+### Additional checked sources in this milestone
+
+10. HPT 58c0ca3bff86cb10b14414d3a658d63b5d6dd98f, audit
+    63d1303290bdf271dcc5b38d094e0324ce2ae896: pointwise recent fidelity
+    and exact tight aggregate scalar-clock potential transfer.
+11. NML v2 4e3c82f3e99140dcb5623cce6f500514d923e758, audit
+    860cc0e6c2ec920fe27f9508092543a28ddb3759: sharp natural maximal
+    tail R^(-d-2sigma), fixed count-weighted moments, exact fixed
+    dimension lift respecting the target's PV convention.
+12. NDP 58b6c550cdbce48c05f300f89e9c978ccefb2af8, root audit
+    d09aeb10bd8b6a47ae4b2ed0b4c50b19e969746d: full natural drift,
+    covariance and pressure production; the complete third-moment
+    inverse-pressure flux is retained.
+13. SAC 8cb7aba2f85ab5f2476d59afb802e22eeabde1df, root audit
+    53bfbb31669000bbe6b129c19b6fc5528b108122: genuine high-rate
+    additive channels, normalized source counts and same-U fidelity
+    uniformly in source scale and age.
+14. SMD f06df238881bcb874ec340cc80349b9866f0b083, root audit
+    f85648865967d96cf537cc0cfea08a6ea221f727: exact fresh-velocity
+    dilation and required upper scale boundary, with scoped static
+    calibrations.
+15. SCK 50cad442adcb060a83a00a09a4b703439b0a8656, audit
+    c2402ff7ed226daa39facea21c1a8e8498d97916: proportional births,
+    bounded killing and upper current domination alone do not give
+    a lower cone representation. Not a same-population kinetic example.
+16. FBR v4 fb706172f8e690db0cceef2cbcd6800dd7ba76ef, audit
+    72fa85eae928c724c29ae8af2b0d57faeb6ca7c1: exact fixed-count
+    broad Poisson bridge, disjoint unchanged old source and own
+    linear-scale NLA/NGB/NKT interfaces, with full canonical drift and
+    true count receivers. Two fixed tilts pay SAME-field receiving
+    variation. Fixed n,R only; the 1/p_(n,R) cost is explicit.
+17. RMP b5a7e59c1b45c1d6a4823c1963eb80493646a8b4, root audit
+    0b41cf1b47b9da047cb8c924ace833cd513132f1: actual recent
+    moment-valued copied TV comparison and explicit good-set pressure.
+    Its source and exceptional set cannot be discarded.
+
 ## Exact remaining obligations
 
 The most explicit new frontier is HSF10, on the SAME actual ordinary
@@ -96,9 +133,10 @@ where b=E[V_parent|birth,X] and Y_fresh has the genuine product receiver.
 - The complete equivalent HVR source-minus-square remains unpaid.
   Its positive collision square cancels D_h; it is not additional free
   dissipation. The conditional color-velocity remainder is already paid.
-- A finite-h small potential permits its stated SIGNED G-weighted
-  derivative payment. It does not control total variation or arbitrary
-  rough A times that derivative/potential.
+- HPT now pays the finite-h potential's SIGNED derivative and rough A
+  product for tight scalar clocks after birth/output integration, using
+  its uniform D/h+Ch/tau_min bound. No total-variation or conditional
+  birth-fiber clock estimate follows.
 - Preserve the exact full natural row, canonical drift, true receiving
   tails, source chronology and original observed birth. HVR is matched
   with NLA's explicit r0=r so the natural initial law is m0 times eta.
@@ -114,13 +152,17 @@ where b=E[V_parent|birth,X] and Y_fresh has the genuine product receiver.
 
 ## Next executable mathematical action
 
-Use the ordinary kinetic moment equations and the fact that
-b=E[V|birth,X] is an ACTUAL conditional mean to test an auxiliary
-finite-dimensional information/scale telescope for HSF10. In parallel,
-test whether genuine reset-born curves give a spatial spacetime
-communication estimate without assuming phase-density UI. NKT may be
-used only in identities that permit its pathwise BV measure; no
-instantaneous source trace has been proved.
+Derive and audit a conditional velocity-regression potential on the SAME
+ordinary product observation. The prospective affine identity cancels
+first-order common transport and leaves a third-moment flux. A fixed-degree
+polynomial extension may convert that flux to a neighboring projection
+gain; its spatial-derivative/multiplication cost is still unproved.
+In parallel, test the scale-critical SAC recent source with the full
+negative square and a SAME-Bellman normalized-count extension. RMP plus
+FBR's rapid-reset moment approximation has an alpha-independent floor for
+fixed parameters and a severe explicit conditioning cost for growing ones;
+do not treat that approximation as a closed contradiction.
+NKT remains a pathwise BV measure, not an instantaneous source trace.
 
 Do not duplicate the already checked weak Gaussian/reset limits or
 import the local Hao--Zhang theorem into the unrestricted jump target.
@@ -129,14 +171,14 @@ and no directly applicable nonlocal replacement.
 
 ## Active work and preservation
 
-- /root: synthesis and independent NLA/NKT audits; sole branch publisher;
-  exact target/deadline preservation; alternative communication analysis.
-- /root/smooth_baseline: natural adjoint and NGB/HVR audits; now actual
-  reset-born spatial spacetime communication and conditional-clock tests.
-- /root/current_bound: NGB/NKT and HPA/HSF audits; now common-velocity
-  flux and legal use of the same-limit kinetic variation.
-- /root/native_communication: HVR/HPA/HSF; now the actual conditional-mean
-  velocity and moment/auxiliary-potential identities.
+- /root: conditional-regression analysis, source audits and sole branch
+  publication; exact target and fixed deadline preservation.
+- /root/smooth_baseline: FBR audit complete; SAC SAME-Bellman normalized
+  count transfer and actual scale-critical source calculation.
+- /root/current_bound: FBR/RMP; testing copied pressure and true reset
+  bridges against the complete signed source/flux obligation.
+- /root/native_communication: NML/NDP; affine and fixed-degree conditional
+  regression identities with the full physical jump generator.
 
 All listed immutable objects are uploaded; publication uses a complete
 base tree and checks preservation before advancing main. PRS/FRT and NLA/NGB earlier versions

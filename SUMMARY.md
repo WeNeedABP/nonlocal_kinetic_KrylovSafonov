@@ -41,7 +41,8 @@ Exact sources and written audits are catalogued in the
   tempered-copy term. The collision commutator cancels the retained square.
   An exact finite-h scalar-potential identity identifies the same remaining
   M without a uniform Taylor expansion. Its derivative error is paid with
-  both endpoints under the specified deterministic amplification only.
+  both endpoints under the specified deterministic amplification. HPT now extends this payment
+  to arbitrary tight aggregate scalar clocks by a pointwise potential bound.
 
 The OPEN term is
 `M=2 int R Cov(I,b(X)-Y_fresh | birth,O) dot grad posterior`,
@@ -71,3 +72,32 @@ LFB's scale budget costs deficit/alpha; a power-loss estimate is not
 interchangeable with the new linear natural-law estimates.
 No source-receiver symmetry, uniform coefficient derivative, omitted tail,
 or replacement exit has been introduced.
+
+## Additional checked native ingredients
+
+- **HPT:** pointwise recent fidelity D/h makes the HSF potential uniformly
+  small; exact integration by parts pays signed derivatives and rough
+  scalar-clock products, after birth/output integration.
+- **NML:** natural path tails have the sharp power d+2sigma. Exact fixed
+  dimension lifting, including the original PV convention, permits any
+  prescribed finite moment without changing the target contract.
+- **NDP:** full natural drift/covariance produce c(I+b tensor b)-C Sigma
+  in the actual pressure equation. Its inverse-pressure third-moment flux
+  remains present; pair curvature gives L1, not uniform integrability.
+- **SAC:** genuine additive source channels at rate c l^-sigma preserve
+  SAME-U normalized-count fidelity and harmonic work uniformly in l,h.
+- **FBR v4:** a separately marked broad channel conditioned on a fixed
+  terminal count gives a true finite-state bridge. Its own fields and
+  untouched old source retain linear alpha with explicit 1/p_(n,R) cost.
+  Same-field variation uses two fixed tilts; no limiting J density is
+  claimed. No overlap or growing-count uniformity follows.
+- **RMP:** actual recent copied mass/velocity/covariance are close to the
+  product receiver; an exceptional set and the exact 1/h source remain.
+- **SMD/SCK:** the former retains the full additive-scale dilation boundary;
+  the latter disproves a lower cone representation from proportional
+  births, bounded killing and upper domination alone. Neither is a target
+  counterexample or a negative result for the complete native mechanism.
+
+Current prospective probe: finite-degree conditional velocity regression,
+with full natural polynomial dissipation and a higher-moment transport
+remainder. It has not yet yielded a closing estimate.

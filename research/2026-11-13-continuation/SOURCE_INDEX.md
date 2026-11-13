@@ -418,3 +418,111 @@ A fixed even-channel Girsanov correction justifies the changed expectation.
 Its recent variation costs alpha/h and is paid on the HPA floor.
 No classical transport derivative, product-source trace, or common-flux
 bound is asserted.
+
+## HPT — checked pointwise fidelity and tight scalar-clock transfer
+
+Source: [pointwise_harmonic_recent_fidelity_and_tight_clock_potential_transfer.md](notes/pointwise_harmonic_recent_fidelity_and_tight_clock_potential_transfer.md),
+58c0ca3bff86cb10b14414d3a658d63b5d6dd98f.
+Audit: [independent_audit_pointwise_recent_fidelity_and_tight_clock_transfer.md](audits/independent_audit_pointwise_recent_fidelity_and_tight_clock_transfer.md),
+63d1303290bdf271dcc5b38d094e0324ce2ae896.
+The same harmonic reward gives pointwise recent error D/h and the uniform
+aggregate potential bound delta=2D/h+Ch/tau_min. Exact integration by parts
+pays both signed dE and qE against the GAC integrating factor, including
+arbitrary nonnegative tight scalar clocks AFTER birth/output integration.
+HPA's polynomial floor makes the amplified error vanish. No fiberwise
+clock bound or common-flux sign is supplied. This supersedes HSF's
+earlier bookkeeping restriction for these aggregate scalar clocks.
+
+## NML — checked sharp natural path moments and exact fixed lift
+
+Source: [sharper_natural_path_moments_and_fixed_dimension_lift.md](notes/sharper_natural_path_moments_and_fixed_dimension_lift.md),
+4e3c82f3e99140dcb5623cce6f500514d923e758 (v2).
+Audit: [independent_audit_natural_path_moments_and_fixed_dimension_lift.md](audits/independent_audit_natural_path_moments_and_fixed_dimension_lift.md),
+860cc0e6c2ec920fe27f9508092543a28ddb3759.
+Optional natural-law weighting at the ACTUAL velocity exit improves the
+path tail to R^(-d-2sigma), sharp already at the product receiver. Every
+fixed moment below d+2sigma is available, including fixed count weights.
+An exact dimension lift preserves the complete target and its PV convention;
+one fixed higher dimension permits any prescribed fixed finite moment.
+No dimension may grow with alpha, and projected natural laws are not
+silently identified. V1 e0a9d017f5ac093459dff34e820eb0c39d6e9a53 is
+preserved in versions/.
+
+## NDP — checked full natural dissipation, pressure and pair curvature
+
+Source: [full_natural_dissipation_pressure_and_pair_curvature.md](notes/full_natural_dissipation_pressure_and_pair_curvature.md),
+58b6c550cdbce48c05f300f89e9c978ccefb2af8.
+Root audit: [root_audit_full_natural_dissipation_and_pressure.md](audits/root_audit_full_natural_dissipation_and_pressure.md),
+d09aeb10bd8b6a47ae4b2ed0b4c50b19e969746d.
+Full natural drift is inward and its covariance satisfies
+M2>=c(I+v tensor v), a_Q tensor a_Q<=C M2. The actual conditional
+pressure production is at least c(I+b tensor b)-C Sigma. The displayed
+matrix-pressure entropy retains its complete inverse-pressure-weighted
+third-moment flux. An actual pair-curvature estimate is L1, not uniform
+integrability. This sharpens ingredients of the old MPE interface without
+claiming its unresolved flux or heat-direction obligation is paid.
+
+## SAC — checked high-rate additive sources with the same harmonic field
+
+Source: [native_small_additive_channels_and_uniform_harmonic_fidelity.md](notes/native_small_additive_channels_and_uniform_harmonic_fidelity.md),
+8cb7aba2f85ab5f2476d59afb802e22eeabde1df.
+Root audit: [root_audit_native_small_additive_channels.md](audits/root_audit_native_small_additive_channels.md),
+53bfbb31669000bbe6b129c19b6fc5528b108122.
+A reserved original-even mechanism has a natural constant additive branch
+at rate kappa_l=c l^-sigma; its companion remains. Normalized final counts,
+gray exits, full source receiving estimates, harmonic energy and SAME-U
+recent fidelity remain O(alpha), uniformly in l and h. These are separate
+markings for each l, not simultaneously disjoint uncountably many channels.
+Positive-age posterior scores and the scale-critical source remain unpaid.
+
+## SMD — checked complete additive-scale dilation boundary
+
+Source: [additive_source_scale_mixture_and_exact_dilation_boundary.md](notes/additive_source_scale_mixture_and_exact_dilation_boundary.md),
+f06df238881bcb874ec340cc80349b9866f0b083.
+Root audit: [root_audit_additive_source_scale_dilation_boundary.md](audits/root_audit_additive_source_scale_dilation_boundary.md),
+f85648865967d96cf537cc0cfea08a6ea221f727.
+The instantaneous fresh-velocity term is exactly (l/tau)partial_l risk.
+A logarithmic scale mixture has a required positive upper boundary.
+Moving that boundary to R/tau removes it but changes the fine budget to a
+critical 1/log calibration. Monotone noise ordering is an extra premise.
+No actual-age source estimate or native counterexample is claimed.
+
+## SCK — checked limitation of proportional source and bounded killing
+
+Source: [proportional_source_bounded_killing_and_missing_lower_cone_representation.md](notes/proportional_source_bounded_killing_and_missing_lower_cone_representation.md),
+50cad442adcb060a83a00a09a4b703439b0a8656.
+Audit: [independent_audit_proportional_source_bounded_killing_countertest.md](audits/independent_audit_proportional_source_bounded_killing_countertest.md),
+c2402ff7ed226daa39facea21c1a8e8498d97916.
+Explicit two-cone normal currents have proportional births, bounded killing
+and upper domination by a measure with a singular line, yet miss that line.
+This parks a lower-representation inference from those properties ALONE.
+The example is not a conservative same-population kinetic model and has
+no full stable dynamics or native profile.
+
+## FBR — checked fixed-count broad bridges at the linear native scale
+
+Source: [fixed_count_broad_reset_bridges_and_linear_native_scale.md](notes/fixed_count_broad_reset_bridges_and_linear_native_scale.md),
+fb706172f8e690db0cceef2cbcd6800dd7ba76ef (v4).
+Audit: [independent_audit_fixed_count_broad_reset_bridges.md](audits/independent_audit_fixed_count_broad_reset_bridges.md),
+72fa85eae928c724c29ae8af2b0d57faeb6ca7c1.
+A separately reserved broad product channel conditioned on a FIXED terminal
+count has an exact finite-state Poisson-bridge generator and unchanged old
+source. Own NLA/NGB/NKT fields retain linear alpha with explicit 1/p_(n,R)
+cost. Removed same-k versus actual k+1 receivers, canonical drift, and
+SAME-field final-count variation are retained; the latter uses two fixed
+old-channel tilts. Classical future-J identities are passed at receivers,
+not asserted as a limiting density. V1--v3 are preserved as superseded
+versions. No overlap is proved, and n,R cannot grow silently with alpha.
+
+## RMP — checked moment-valued actual recent comparison
+
+Source: [recent_product_moments_and_copied_pressure.md](notes/recent_product_moments_and_copied_pressure.md),
+b5a7e59c1b45c1d6a4823c1963eb80493646a8b4.
+Root audit: [root_audit_recent_product_moments_and_pressure.md](audits/root_audit_recent_product_moments_and_pressure.md),
+0b41cf1b47b9da047cb8c924ace833cd513132f1.
+For a SPATIAL-ONLY copy, actual recent mass/first/second moments differ
+from the genuine product source by Ch/rho in colored TV. Its own mean
+is small in weighted L2, and its own covariance is close to C_eta in
+weighted L1, with an explicit small exceptional set. The transport current
+is Ch/rho^2. Its exact 1/h source and changing-copy derivative remain;
+the ordinary parent's pressure cannot be replaced by this recent pressure.
