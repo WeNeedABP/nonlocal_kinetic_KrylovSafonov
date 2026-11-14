@@ -1,6 +1,6 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**Completed window: 13 November 2026, 09:14:57–17:14:57 UTC. Target unresolved.**
+**Active continuation: 14 November 2026, 09:46:29–19:46:29 UTC. Target unresolved.**
 
 ## Problem and authority
 
@@ -12,11 +12,14 @@ Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded 
 |---|---|
 | [checkpoint.md](checkpoint.md) | Exact target, fixed deadline, obligations and publication state |
 | [SUMMARY.md](SUMMARY.md) | Supported-result map |
-| [Current source index](research/2026-11-13-continuation/SOURCE_INDEX.md) | Exact proofs, audits and restrictions |
-| [Previous handoff](research/2026-11-13-continuation/inherited/checkpoint.md) | Preserved prior frontier |
+| [Current source index](research/2026-11-14-continuation/SOURCE_INDEX.md) | New derivations, audits and restrictions |
+| [Prior source index](research/2026-11-13-continuation/SOURCE_INDEX.md) | Recovered proofs and exact supporting audits |
+| [Previous handoff](research/2026-11-14-continuation/inherited/checkpoint.md) | Preserved prior frontier |
 | [Approaches](docs/research/APPROACHES.md) | Earlier failures and reopening conditions |
 
 ## Strongest supported progress
+
+**14 November:** TSP now pays the auxiliary velocity-observation shift and isolates the remaining covariance in the spatial observation direction, with the same posterior and all receivers. MSO supplies an exact matching stable-reference observation with native source and fine faces. VGF/CMC/JAO test and exclude specific prior-independent observation-current shortcuts. These are reviewed auxiliary results; the native signed spatial covariance remains open. [Exact new sources and audits](research/2026-11-14-continuation/SOURCE_INDEX.md).
 
 **NLA/NGB/NKT** supply same-law native fields, linear fidelity and full paid work. **STB** gives a CONSTANT fine budget for bounded velocity-only sources with exponentially shrinking ages.
 

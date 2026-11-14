@@ -1,0 +1,233 @@
+# Supported research state
+
+Target v1 remains **UNRESOLVED**. The authoritative exact statement is
+[docs/research/TARGET.md](docs/research/TARGET.md); the complete unchanged
+text and fixed 09:14:57–17:14:57 UTC window are in [checkpoint.md](checkpoint.md).
+Exact sources and written audits are catalogued in the
+[current source index](research/2026-11-13-continuation/SOURCE_INDEX.md).
+
+## New natural-law route
+
+- **NLA v2:** counted gray-stop and full receiving estimates survive linearly.
+  The natural endpoint-g cancellation gives O(alpha) spatial fidelity.
+  A full non-even smooth natural law, with its canonical drift, has a
+  classical harmonic adjoint U=E_future Y. Its literal receiving and
+  absolute recent near-bit errors are O(alpha), uniformly in h.
+- **NGB v2:** original-even Bellman controls transform through the exact
+  D_g increment. Finite inner/outer control annuli and a cutoff-independent
+  coupling give a continuous same-law limit with full D_g work and full
+  natural bracket O(alpha). The identity V-U=E_future integral J and a
+  true final-count tilt preserve linear absolute recent fidelity.
+- **NKT:** the same limit has a continuous kinetic BV remainder after
+  symmetric physical jump sums are removed. Its variation and final-count
+  variation are O(alpha). This is a pathwise measure, not a classical
+  transport derivative or an instantaneous source trace.
+
+## Exact source and current reduction
+
+- **RPI:** actual pure-recent physical current is at most
+  C B_nu+C h/tau^2, with compatible original-decoder fine budget and
+  unchanged positive coarse face.
+- **HVR:** the actual harmonic conditional variance retains the complete
+  negative square integral Q|Delta U-Delta posterior|^2. Other physical
+  terms have explicit risk/refit bounds. The source is the full
+  product-reset commutator, not an auxiliary frozen-prior derivative.
+- **HPA:** the receiving product rule for N(U-I)^2 pays final-count
+  harmonic energy. Recent instantaneous work costs alpha/h. A polynomial
+  floor and h=alpha^(1/2) pay this cost, refit errors and literal field
+  errors while preserving the divergent GAC averaging interval.
+- **HSF:** the exact product Brier derivative equals the common-velocity
+  flux M, a paid conditional color-velocity defect, and a risk-sized
+  tempered-copy term. The collision commutator cancels the retained square.
+  An exact finite-h scalar-potential identity identifies the same remaining
+  M without a uniform Taylor expansion. Its derivative error is paid with
+  both endpoints under the specified deterministic amplification. HPT now extends this payment
+  to arbitrary tight aggregate scalar clocks by a pointwise potential bound.
+
+The OPEN term is
+`M=2 int R Cov(I,b(X)-Y_fresh | birth,O) dot grad posterior`,
+where b=E[V_parent|birth,X] comes from the genuine ordinary phase law.
+A closing logarithmic/tight-clock estimate, or actual native communication,
+is still required.
+
+## Preserved earlier results and limitations
+
+GSM supplies all-mark smooth actual baselines with paid gray exits.
+IRB/FRT give a single Bellman field and fixed strict-interior perturbation
+laws, including the audited phase-Lipschitz all-mark extension.
+BPF supplies conditional potentials and all work moments; UBR realizes
+uncapped broad resets with the same field's actual changed bracket and
+drift. PBA supplies genuine product-born initial data. PRS v2 separates
+recent bounded errors/work potentials from instantaneous work densities.
+
+TGL, VCF and PCL pay their exact current replacements and fine-budget
+extensions. FRR's full-row revelation identity remains auxiliary.
+CRS, MEP, SOV, SMT and NMV identify specific failed shortcuts, not target
+counterexamples. MBA/SBA/CSO and NPD remain available at their stated
+conditional scopes.
+
+Weak/path convergence is insufficient for varying native decoders.
+The original theta/W decoder alone has the sharp small-exponent modulus.
+LFB's scale budget costs deficit/alpha; a power-loss estimate is not
+interchangeable with the new linear natural-law estimates.
+No source-receiver symmetry, uniform coefficient derivative, omitted tail,
+or replacement exit has been introduced.
+
+## Additional checked native ingredients
+
+- **HPT:** pointwise recent fidelity D/h makes the HSF potential uniformly
+  small; exact integration by parts pays signed derivatives and rough
+  scalar-clock products, after birth/output integration.
+- **NML:** natural path tails have the sharp power d+2sigma. Exact fixed
+  dimension lifting, including the original PV convention, permits any
+  prescribed finite moment without changing the target contract.
+- **NDP:** full natural drift/covariance produce c(I+b tensor b)-C Sigma
+  in the actual pressure equation. Its inverse-pressure third-moment flux
+  remains present; pair curvature gives L1, not uniform integrability.
+- **SAC:** genuine additive source channels at rate c l^-sigma preserve
+  SAME-U normalized-count fidelity and harmonic work uniformly in l,h.
+- **FBR v4:** a separately marked broad channel conditioned on a fixed
+  terminal count gives a true finite-state bridge. Its own fields and
+  untouched old source retain linear alpha with explicit 1/p_(n,R) cost.
+  Same-field variation uses two fixed tilts; no limiting J density is
+  claimed. No overlap or growing-count uniformity follows.
+- **RMP:** actual recent copied mass/velocity/covariance are close to the
+  product receiver; an exceptional set and the exact 1/h source remain.
+- **SMD/SCK:** the former retains the full additive-scale dilation boundary;
+  the latter disproves a lower cone representation from proportional
+  births, bounded killing and upper domination alone. Neither is a target
+  counterexample or a negative result for the complete native mechanism.
+
+The regression probe is now a checked exact interface, described below.
+It has not yielded a closing estimate.
+
+## Regression and moving-source interfaces now checked
+
+AFRP cancels first-order common transport by affine regression. PGRS proves
+its full conditional polynomial extension, exact Student-score identity,
+next-degree gain and fixed-degree global legality. RKU replaces the
+physical C_N by C_n across admissible degrees in one fixed dimension.
+RGT gives the alternative global score-weighted raising form. The actual
+conditional multiplication/raising cost remains unpaid; a fixed-band L2
+limit cannot silently pass through unbounded multiplication.
+
+SPC uses a DIFFERENT subexponential endpoint weight and combines the
+physical generator with its nonconservative reaction BEFORE integration.
+A Gevrey reproducer gives one constant for every polynomial degree in
+one dimension-general fixed setting, with all endpoint moments. This is
+not a conservative-generator bound. SPC-G now proves the global one-sided
+cutoff passage, retaining favorable terms by monotone convergence; transport
+remains open.
+
+PCB extends the SAME Bellman field's normalized source-count work to all
+additive scales. LCT's past-window tilt gives pointwise O(alpha) field
+fidelity at critical source age and pays conditional future work. SFS
+pays the receiving-field substitution without spending the physical
+square or asserting a posterior-refit estimate.
+
+MCS realizes all source scales by overlapping markings of ONE Poisson
+core. Its pathwise linear scale envelope permits a correlated decoder
+threshold and proves the genuinely moving-prior fine budget. QSM gives
+C/Z chi-squared prior comparison to ORDINARY mu and a squared posterior
+comparison on both actual priors for the UNREVEALED mixture. Its own
+moving fine budget also holds.
+
+USL keeps every mixture derivative. The source contains a true stable
+convolution debit and a rate-weighted death prior; the latter has a
+nonvanishing full-prefix variance and is not covered by QSM's comparison.
+USL20 is the complete unpaid signed current, including the negative
+physical square and endpoint loss. Its C/(tau Z^2) crude refit bound is
+not a vanishing amplified error under the coefficient-one clock.
+
+HBA hides S only after rebuilding the population at a common physical
+time. The literal product birth enters with a favorable reverse source
+loss and supplies a degree-uniform positive obligation. It replaces the
+coarse endpoint without asserting a later product law or coarea minorant.
+
+
+## Latest checked extensions and countertests
+
+- **SPC-G:** The one-sided global regression ledger now follows from local original-generator tests, SPC before cutoff, and favorable monotone convergence. Every finite degree in one fixed dimension shares the physical constant, same-theta fine budget and positive HBA source. Separately divergent full rate/reaction terms are not integrated. Transport remains open.
+- **MCS-A:** Uniform h=M tau concentration yields a centered absolute-deviation envelope, a specified-classifier comparison, a uniform fine budget, bounded-field column gluing CK/sqrt(M), and positive source cost C/M. Increasing M also weakens the source debit. No polynomial-risk gluing or physical current closure is claimed.
+- **UFE:** Exact same-field risk difference keeps the negative refit and gives |Vbar-Vmu|<=Vmu+C sqrt(Vmu/Z). Its unnormalized Z difference vanishes at logarithmically averaged fine endpoints and is zero at the genuine seed. Nonconstant clock products and individual source terms remain unpaid.
+- **ROT:** Rotating one common uniform mark preserves every exact individual-scale SAC channel while bounding the scale length affected by one mark. At h=tau/(1+z), an all-parameter Poisson bound gives a correlated-threshold fine budget O(log Z/loglog Z), sufficient relative to the coefficient-one reciprocal integral. No moving-current sign follows.
+- **RMC:** The complete h,l,seed/source derivative transfers exactly to the instantaneous additive-birth parent-row current plus a signed risk potential. A deterministic fine floor r selects h_r=epsilon tau/(1+r), making that bare potential affordable; the partial seed mixture is never ordered. Fine budget costs epsilon^-1 log M/loglog M; SAME-field transfer costs alpha M and retained work alpha M^3/epsilon. The genuine dilation and heterogeneous parent current remain.
+- **PBC:** At a genuine constant-row product birth the retained large receiving form is equivalent to the polynomial L2 norm. Monomial multiplication grows like N^(2/beta), while normalized small energy tends to zero. Thus a generic degree-uniform raw multiplication graph bound fails; actual regression/score estimates are not refuted.
+- **CTM:** A pointwise TGL subsolution gives actual Q_(s,s+a)H_tau >= (tau/(tau+a))^C H_(tau+a), with full drift/tails. Its binary-risk lower bound retains the exact posterior refit. It remains a positive-copy result with only a power clock; no terminal overlap or closing source contraction follows.
+- **SRF:** A fixed compact product source with the actual eta_g and exponential artificial receiver defeats T1<=C(delta0+delta1)/tau. Gevrey localization and positive-Gaussian restoration give tau T1/(delta0+delta1) tending to infinity. This is an algebraic-interface countertest, not a native common-profile construction.
+- **SRE:** A faster frequency choice makes the same pointwise transport diverge while both exact SPC favorable physical forms and E1 stay bounded, and the adjacent-gain term is lower order. No fixed physical-form fraction repairs that pointwise estimate. Signed spacetime/cross-degree cancellation and native fidelity remain possible.
+
+The pointwise adjacent-degree route remains parked. The joint ballistic construction and its precise approximation defect are now checked below. STB/COA improve the earlier ROT/RMC fine and transfer budgets for their covered common-age family.
+
+
+## Eighth milestone: checked new reductions
+
+- **STB:** The SAME Student-averaged native decoder has a sharp spacetime modulus. One latent-birth classifier and horizon-to-birth Fubini give a CONSTANT fine budget for every bounded velocity-only source with h_z<=C exp(-eta z), eta>0, without a lower bound on kappa h or h. Full natural path moments, true receivers and native order are retained. SAME F/U transfer costs d_j M. The earlier ROT/RMC small-epsilon fine penalty is unnecessary for this covered family.
+- **LKB:** A positive logarithmic Student kernel has a full heterogeneous frozen-row lower bound paid by its lower endpoint plus C times the kernel. Its exact reverse current is R'<= [C+1/(tau Z)]R+[sigma L_hi-(sigma+1-C2 A^-sigma)L_lo]/(tau Z)-c1 D. All losses use the SAME mixture posterior. The positive upper endpoint remains unpaid.
+- **COA:** One common OUTER age makes every inner-scale source exponentially recent. The true unrevealed population has STB's constant fine budget. Its complete source, age and scale derivatives transfer to LKB with the MATCHED residual dE-(C+Gamma)E; the integrating factor pays only its endpoints. The LKB endpoint losses and negative form stay on the instantaneous ordinary-parent law. A full homogeneous stable calibration shows fixed-birth cancellation returning through the source edge.
+- **LAP:** The exact parameter current is (partial_tau-A/tau partial_A)R=C_phys+(R-L_lo)/(tau Z). Positive log-amplitude averaging retains its full moving upper trace. A finite-characteristic argument excludes removing that trace on a bounded amplitude interval by a universal locally integrable multiplicative clock alone. Risk-specific use of paid negative forms and genuine second populations remain open.
+- **LCP:** An actual UNKILLED upper-channel descendant population cancels LKB's upper face at the colored density level. The exact normalization G_L=Z[1+sigma log(Z/Z(L))] is critical. SAME F/U fidelity costs d_j after horizon Fubini, and amplified native future work costs d_j Zmax. Its actual heterogeneous current J_M and immutable fine budget remain open. Its normalized full-prefix path weights are not uniformly integrable; no phase/output impossibility follows.
+- **JBP:** Global polynomials in F=X+tau V+epsilon Z and D=V-Y, weighted by g(V)h(F), have an exact no-transport ledger with one degree-independent physical constant, all joint moments, zero initial face and positive literal HBA source. The unrestricted native fine risk is paid; the precise joint-polynomial closure defect is not.
+- **JPC:** Every bounded member of polynomial L2 closure under a subexponential lower weight is constant, by scaled Gevrey reproducers. Three genuine large jumps give the required joint lower component for a full constant stable product-born law. Its translated two-color posterior is nonconstant and has a positive JBP closure defect. No native common near-bit countersequence is supplied.
+- **BTR:** Bounded saturated and rational polynomial predictors are dense for every finite observation law and preserve the exact ballistic envelope. The complete SPC current gains the precise high-pass residual 2 E[(I-Phi) D_V Phi_hat], with full favorable small and large receiving forms retained. A degree-two bounded family gives pointwise current of order N^(sigma/2), so a generic pointwise extension fails. An integrated native payment remains open.
+- **BTR-U:** At each fixed positive observation floor, compact observed-posterior regularity and uniform weighted tightness give ONE finite saturated-polynomial dictionary for all native stages. Its residual is dominated, after noise averaging, by the old Student ground. Thus I can be replaced by the SAME U/F in the integrated high-pass term at cost C_dictionary d_j, with fixed-model-then-native limit order. The remaining (U-Phi) covariance is not paid.
+- **GOT:** The centered Gaussian score identifies a negative top-degree square and a conditional bounded-focal degree average O(B^2 log^2 K/(K tau epsilon^2)). Fixed-degree centered integrability needs no X second moment. On the actual unbounded focal law the square cancels exactly against the Gaussian/receiver-score identity; the bounded-multiplier tail gate remains.
+- **SPT:** A genuine finite product population has an exact affine transport potential. A Gaussian artificial receiver gives a favorable signed remainder without making the actual product velocity Gaussian. Every fixed Fourier degree has a boundary primitive; pointwise countertest spikes need not obstruct integrated estimates. The actual continued law retains explicit mixed residual moments and its full physical derivative.
+
+The eighth-milestone gates are refined by the next section; all their supporting files remain preserved.
+
+## Ninth milestone: exact harmonic current and the remaining age trace
+
+- **BTR-U v2:** The full retained first-source population has the required uniform small phase moment by the original pre-source maximal estimate and first-event multiplicity. No source tail or new sender gate is removed. The fixed-floor finite dictionary and native order are unchanged; the v1 audit remains applicable to the byte-identical later sections.
+- **BTR-H:** The exact U-risk envelope keeps the original population, true receiving U, canonical small drift and all large marks. Every harmonic and ground-change forcing term is bounded by the FULL native Gamma_U, with a bounded risk clock. Only 2 E[(U-Phi) D_G Phi_hat] remains, beside the favorable small residual square and full large receiving loss. This does not claim that the high-pass covariance is paid.
+- **PDS:** For a genuine product birth with bounded relative first/second receiver derivatives, the joint observation posterior has structural score bounds in its PHYSICAL direction tau partial_F+partial_D, independent of the Gaussian floor. Its complete frozen physical current has a bounded risk clock and retained negative forms. These bounds are at the actual source; propagation to continued rough-row populations is not established.
+- **LFT:** ONE immutable spacetime classifier pays the ordinary, exponentially recent, and fixed-old parts of un-killed LCP. The exact remaining intermediate-age threshold trace has kernel dz/log z times dr/r, rather than the exponentially weighted age measure supplied by counted fidelity. A scalar first-event pulse satisfies those weaker bounds but makes this threshold trace large; it is explicitly not a kinetic decoder or a Brier-risk counterexample.
+- **KLC:** Actual killing at delta/(tau z) gives bounded accumulated mass and exact upper-source cancellation. For 0<delta<=1 the UNNORMALIZED current has coefficient-one clock and amplification z. The source/energy/Fubini estimates and recent/fixed-old fine bands remain paid. Its complete continued-source current and intermediate trace z^(-delta) r^(delta-1) remain open; generic killing alone cannot evade the clock-versus-survival tradeoff.
+- **KEC v2:** A smooth uniformly elliptic increment-even kinetic row produces a fixed actual product-born Bayes-risk drop in a shrinking time interval, while one SAME Student-natural harmonic field has vanishing full jump energy and label error. This refutes the STRUCTURAL-UNIFORM local risk-clock-plus-energy estimate, and separately disproves generic uniform velocity-score propagation. The spatial future-integral extension still has a shrinking reward window. It is not the native fixed-future/source chronology and does not refute a fixed-dictionary C_D Gamma_U estimate.
+- **KEF:** For KEC's SAME periodic row and sinusoidal spatial decoder, the full Student likelihood and a discrete Fourier summation give |chi_e(h)|<=C min(1,e/|sin(pi h/T)|). Every unit-mass future averaging weight with uniformly bounded height on a fixed interval has label error 1/2+O(e[1+|log e|]). Thus the explicit encoding mechanism loses the native fidelity under fixed future averaging; this is not a general native current theorem.
+- **KEH:** ONE source, ONE coefficient row and ONE harmonic field realize KEC's fixed risk drop uniformly over a fixed observation-horizon strip. A correctly centered sine statistic supplies the common-law proof. Averaging only the observation horizon does not cure that local obstruction. The shrinking future reward and fixed-model qualifications remain exactly those of KEC/KEF.
+
+The active gates are BTH20's SAME-U high-pass covariance with a structural risk clock, and the actual accumulated-source current together with LFT7/KLC13's intermediate-age trace. KEC/KEH do not disprove a fixed-model C_dictionary Gamma_U payment or the fixed-future native route. No complete target proof or target counterexample has been obtained.
+
+## Tenth milestone: unrestricted currents and a precise conditional closure
+
+- **HRP:** The actual constant product receiver projects SAME U to barU(t,x). Full Gamma_U controls its value variance; the one counted future reward strengthens ordinary and source absolute fidelity to linear d_j. The fixed-dictionary high-pass term may use barU at cost C_D d_j. The exact hidden-row conditional covariance and finite-model refit are retained; no spatial PDE or receiver-energy trace is inferred.
+- **HRP-N:** Because D_G barU=0, the remaining covariance is the actual spatial residual form -2 E[e D_G e]. Both small and COMPLETE large receiving negative forms transfer at linear native cost using parent Gamma_U. The differentiated envelope remains the U envelope. Its exact combined form is the original nonconservative current -G^-1 L_q(G e^2), with no stationary or favorable sign assumed.
+- **NHR v2:** The SAME continuous Bellman field has |D_G F|<=C A_gF+C sqrt(Gamma_S F), so its actual weighted integrated reproducer work is O(d_j+sqrt(d_j)). Its paired PV definition annihilates constants exactly. The residual quadratic reduction keeps true F receiving values, and binary affinity plus full D_g work transfers every large receiving loss with O(d_j) error. The quadratic sign remains open.
+- **PRC:** At a positive symmetric cutoff, the COMPLETE unrestricted binary current is bounded by C R minus its true small square and full large receiving loss, plus exactly int p c(O,w) delta^2_(tau w,w)u nu. Here c=Cov(I,q|O)=u(1-u)(q_1-q_0) is even. Both ground-score errors cost structural risk. The covariance vanishes for conditionally color-independent rows and is paid at the actual product source; it is not paid on general native descendants.
+- **HWT:** The SAME barU and barU^2 have a paid SIGNED weak transport pairing against fixed dictionary tests, after the exact Feynman--Kac path-weight conversion. True sources and both endpoint potentials are retained; fixed-floor horizon integration pays the fine potential. Selecting the predictor at the endpoint and holding it fixed along each characteristic avoids an unpaid switching variation. No absolute BV or time-active test estimate follows.
+- **PRC-S v2:** The exact folded selector at a true full product birth yields a fixed POSITIVE signed PRC covariance on one fixed output/mark box while its local field error, curvature and PDE source vanish as alpha^2 and its jump energy as alpha^4. Positive Gaussian width is fixed before alpha. This excludes only local field-work-only payment; risk-sized payment, retained forms, full-output cancellations and the fixed future chronology remain available.
+- **PRC-L v2:** At each fixed positive Gaussian width, actual conditional Gaussian/rho scores give global output Lp derivative bounds, strong canonical small PV convergence and complete large-current integrability. L1 density evolution and concavity yield the unrestricted binary chain rule; bounded-U moment densities give the exact unrestricted harmonic envelope at each classical stage. SAME-field replacements cost C_epsilon sqrt(d_j), with no finite dictionary or approximation defect. The signed covariance remains open; epsilon constants may multiply vanishing errors, not an uncontrolled risk clock.
+- **TWR v2:** The literal second product receiving error is bounded by SAME-W sender error plus clipped curvature divided by the old ground. Endpoint-g cancellation pays actual counted curvature AND transport in ordinary age measure. Exact integration by parts retains the positive lower-age future-work boundary; the raw folded identity also keeps forcing, ground potential, true overshoot and clipping corrections. The combined phase tail and logarithmic age-work trace remain unpaid; continued exits cost d_j M.
+- **PRC-C:** CONDITIONAL closure theorem: the exact weighted signed-prefix covariance estimate PCC6, with a STRUCTURAL risk clock and native-vanishing remainder at each fixed Gaussian floor, forces a positive fine risk at every scale. Its logarithmic integral contradicts JBP/LFB's constant fine budget in the stated fixed-range/fixed-floor native order. The equivalent unrestricted U criterion retains all true receiving forms. PCC6 itself is UNPROVED.
+- **PRC-G v2:** The observation kernel's global log-Hessian lower bound gives an ALL-MARK lower generator estimate, hence the unrestricted complete current J<=C[1+(tau/epsilon)^sigma]R for every actual prior. Its integrated source floor deteriorates like exp(-C epsilon^-sigma), so this valid fixed-floor bound does not close PRC-C. Making epsilon vary would introduce a separate unestimated noise current.
+
+The finite-dictionary approximation/legality gate is now removed at each fixed positive observation width by PRC-L. The primary open estimate is exactly PRC-C's PCC6, or its equivalent unrestricted SAME-U residual criterion. PRC-C proves only the conditional implication. The alternative SAME-W age trace now has the literal positive boundary identified in TWR. HOS records why fixed-test transport does not yet pay the inherited absolute time-variation occupation cost. No target proof or target counterexample has been obtained.
+
+## Final auxiliary advances: actual time-active posterior tests
+
+**The target and PCC6 remain unresolved.** PRC-T v2 proves full-time binary-posterior score uniform integrability at each fixed positive observation floor. Its finite-mark relative Lp estimate is combined with a small full-tail L1 remainder. BUI supplies the missing actual birth-output/current-output comparison, using bounded first-source intensity, monotone cumulative mass, phase tightness and positivity of the fixed-floor observation kernel. Neither result has a uniform vanishing-floor constant.
+
+HWT-D uses those estimates to justify the actual unrestricted BINARY posterior as a time-active test of the SAME harmonic receiver-average transport identity. It retains the full small and large bracket, true source and horizon-paid endpoints. NTS v3 proves the corresponding harmonic-posterior time-score estimate: the exact changing-target correction has full output/time L1 norm at most C_epsilon sqrt(d_j), paid by the SAME full jump energy. NTS does not itself repeat every step of a complete harmonic-posterior weak-transport product formula.
+
+These improvements do not produce a sign. For ebar=barU-u_I, its complete original-generator current still satisfies, after the paid transport/time-score errors are removed, the integrated identity
+integral Jbar = integral Sbar - Ebar(fine) + o(1).
+This is the same risk endpoint balance. It is not a dissipative bound and does not prove PCC6.
+
+The exact PRC covariance is a SMALL-MARK integral, 0<|w|<=1. The complete large-mark action stays as the bounded original outgoing rate times risk minus the true full receiving loss. No all-mark covariance integral is substituted.
+
+Exact new source/review pairs:
+- PRC-T v2: notes/postsource_posterior_time_scores_and_uniform_integrability.md, 01d865c78150257734c8a7e86da6659aef12fd56; v1 audit 84deab47d369936422ebb7f783aa0be5031f3807 and actual-source addendum b0a4f3ffb0cb133e867f82d15b92843e552f1d70.
+- BUI: notes/actual_first_source_output_uniform_absolute_continuity.md, bd07ccdd709b262bd5ed291d092da4fb573a9204; root audit 5c4686a044220fbe8f3892ee7ce5083cb5d666fa.
+- HWT-D: notes/weak_transport_with_actual_unrestricted_binary_posterior.md, e286419e478b8e17bdb269adf5c67a90d48a060d; scoped independent audit 0e70e0d37a4ce5622b697810be75cc4cf71805ad.
+- NTS v3: notes/native_harmonic_posterior_time_scores_from_full_jump_energy.md, cdc3c5b6da6270dee0e66638c287ec021a09148b; independent root audit 989af722b0058c843fd273b98ef9f05cde56036b.
+- HOS now has independent audit fb5b0549bf98635a861c6977c56e57063dc082d7. Its absolute time-variation gap remains; the new particular posterior tests do not authorize arbitrary temporal signs.
+
+PRC-T v1 and NTS v1/v2 remain byte-exact in versions/. Source and audit files are under the current continuation directory.
+
+
+## Closing sign check
+
+The exact dynamic transport calculation returns the weighted risk endpoint balance; it does not prove a dissipative sign. See [the final sign check](research/2026-11-13-continuation/notes/final_dynamic_transport_risk_identity_and_nonclosure.md), blob 2170e8d1ddc908a99320fff397189c8e05f7ad7f. The exact small-mark PCC6 obligation remains unproved. The original local audit was recovered byte-exact; all known research notes are preserved.
+
+The authorized eight-hour window ended at the fixed 17:14:57 UTC deadline; closing clock 2026-11-13 17:15:06 UTC. The target remains unresolved and the next executable obligation is PCC6. The final checkpoint records publication and local-checkout status.

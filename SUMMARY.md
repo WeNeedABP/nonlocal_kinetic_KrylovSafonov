@@ -2,9 +2,14 @@
 
 Target v1 remains **UNRESOLVED**. The authoritative exact statement is
 [docs/research/TARGET.md](docs/research/TARGET.md); the complete unchanged
-text and fixed 09:14:57–17:14:57 UTC window are in [checkpoint.md](checkpoint.md).
-Exact sources and written audits are catalogued in the
-[current source index](research/2026-11-13-continuation/SOURCE_INDEX.md).
+text and new fixed 14 November 09:46:29–19:46:29 UTC window are in [checkpoint.md](checkpoint.md).
+New work is tracked in the [14 November index](research/2026-11-14-continuation/SOURCE_INDEX.md).
+Recovered exact sources and written audits are catalogued in the
+[13 November index](research/2026-11-13-continuation/SOURCE_INDEX.md).
+
+## 14 November continuation
+
+**Target unresolved.** TSP reduces the exact native covariance to pure spatial observation translations, paying the auxiliary velocity shift by an arbitrarily small fraction of the physical square plus structural risk. MSO gives a complete matching stable-reference current with coevolving terminal weight, the same native fine budget, and a positive literal source face. Its remaining covariance is open. VGF and CMC refute specified generic current bounds; JAO and RCG give precise amplitude/control limitations. None is a target counterexample. Every source and review has its current Git blob hash in the [new index](research/2026-11-14-continuation/SOURCE_INDEX.md).
 
 ## New natural-law route
 
