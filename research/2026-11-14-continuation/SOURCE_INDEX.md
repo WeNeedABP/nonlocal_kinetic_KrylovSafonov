@@ -1,6 +1,6 @@
 # 14 November 2026 continuation — source and result index
 
-Target v1 UNRESOLVED. Fixed window: 2026-11-14 09:46:29–19:46:29 UTC. Written checks are not formal verification.
+Target v1 UNRESOLVED. Completed window: 2026-11-14 09:46:29–19:46:29 UTC. Written checks are not formal verification.
 
 Authority: [TARGET](../../docs/research/TARGET.md); [preserved prior checkpoint](inherited/checkpoint.md); [prior exact proofs/audits](../2026-11-13-continuation/SOURCE_INDEX.md).
 
@@ -1064,3 +1064,35 @@ SOURCE_HASH: `7eb7c0076c86f11f6b91a934af295938340e5815`
 SUMMARY: CHECKED conditional interface. RVP excludes conditional density, not exact-fiber dispersion. The old-bit bounded covariance witness and its moment-free truncation are explicit; that particular witness vanishes at literal product birth. NKT pays its SAME pathwise BV measure, and a spatial-field trace plus evolved witness bound remain unproved. Recent weighting needs its own conditional centering and a fixed Borel witness version.
 EXACT_REVIEW: [audits/independent_audit_old_source_bit_covariance_interface.md](audits/independent_audit_old_source_bit_covariance_interface.md), `831269699b809aeb84f5885b8d58127debb12ef5`.
 READ_NEXT: OBV6 and the exact distinction between occupation and kinetic variation measures.
+
+### RFD
+FILE: [notes/the_existing_singular_carrier_can_have_exact_velocity_fiber_dispersion.md](notes/the_existing_singular_carrier_can_have_exact_velocity_fiber_dispersion.md)
+SOURCE_HASH: `01247222d44e74581368a4be0da26e4e6631f58d`
+SUMMARY: CHECKED positive consequence for the SAME one-dimensional RVP law, conditional on its inherited path construction. On genuine positive-age strips a=t-s<=(T-t)/3, conditioning on the inherited path gives consecutive velocity nodes of spacing P/(T-t); bounded Student neighbor ratios yield a structural exact-fiber slab bound. It persists under the stated endpoint grounds and normalized cohort mixtures. Thus the existing conditional-density obstruction can coexist with positive fiber dispersion. No native synchronized-field trace is supplied.
+EXACT_REVIEW: [audits/repo_setup_audit_existing_carrier_velocity_fiber_dispersion.md](audits/repo_setup_audit_existing_carrier_velocity_fiber_dispersion.md), `28c8d2675e60341c60e259082431c40ec59e2985`. Root read RVP and RFD in full and checked the branch interval, Jacobian and actual conditional mixtures; the underlying RLO construction was not re-audited here.
+READ_NEXT: RFD3--7 and the exact old-age/source restrictions.
+
+### Precise next coordinate test
+
+Changing the horizon integral to variables (physical t, lag tau) holds
+q_t and M_t fixed while tau varies; no time derivative of the merely
+measurable coefficient is then needed. The a=A tau trace still changes
+the ballistic output and normalization, and retains the actual horizon
+edges. Its remaining conditional W transport flux is not zero after
+output integration. The next IAG/NGM test should keep that flux with the
+combined outer correction and full marked diagonal, or use the exact
+FST/OBV source trace instead. No payment of that combined flux is proved.
+
+### BFL
+FILE: [notes/spatial_bit_fidelity_limits_the_old_bit_velocity_witness.md](notes/spatial_bit_fidelity_limits_the_old_bit_velocity_witness.md)
+SOURCE_HASH: `d258e3a9df8caf59c19e32f5b3c97e7d40e7610a`
+SUMMARY: CHECKED. On the SAME weighted fiber, the bounded-velocity old-bit covariance satisfies |C_R|<=2R E[1_(|V|<=R)|I-theta| | t,x]. Thus native spatial fidelity suppresses this particular bit witness at fixed R, without a moment premise. It does not suppress unmarked velocity dispersion.
+EXACT_REVIEW: [audits/repo_setup_audit_spatial_bit_fidelity_velocity_witness.md](audits/repo_setup_audit_spatial_bit_fidelity_velocity_witness.md), `0db9e4a324c7c94c37beaf9bdd54332a4182029e`.
+READ_NEXT: BFL2--3 and the same-weight scope.
+
+### BFM
+FILE: [notes/uniform_velocity_moments_limit_the_untruncated_bit_witness.md](notes/uniform_velocity_moments_limit_the_untruncated_bit_witness.md)
+SOURCE_HASH: `e0634abd3281b082a8ffcd2d75572765d02a94b1`
+SUMMARY: Root-derived elementary extension with an EXPLICIT uniform moment premise. The untruncated old-bit covariance has integral at most 4R epsilon+4 first-moment tail; if p>1 its integral is at most 4 M_p^(1/p) epsilon^(1-1/p). No uniform moment is inferred for uncontrolled native reweighting. Unmarked dispersion and the spatial derivative trace remain distinct.
+EXACT_REVIEW: [audits/covariance_audit_untruncated_bit_witness_moment_bound.md](audits/covariance_audit_untruncated_bit_witness_moment_bound.md), `56c54fc52db053edd61ff45745006845e22ecc0a`.
+READ_NEXT: BFM1--3 and the finite unnormalized measure convention.

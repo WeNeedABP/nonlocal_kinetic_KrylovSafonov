@@ -1,6 +1,6 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**Active continuation: 14 November 2026, 09:46:29–19:46:29 UTC. Target unresolved.**
+**Completed research window: 14 November 2026, 09:46:29–19:46:29 UTC. Target unresolved.**
 
 ## Problem and authority
 
@@ -35,6 +35,6 @@ Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded 
 
 ## Bottleneck and next concrete action
 
-Pay **RKR10's original signed terminal reaction** using actual native time/source structure. The next concrete test is the signed COMBINATION of IAG's explicit age, terminal-weight and physical/output corrections, keeping the native bit distinct from the coefficient label. An alternative is the exact spatial full-generator source trace required by [FVC](research/2026-11-14-continuation/notes/conditional_velocity_fiber_dispersion_and_exact_transport_coercivity.md): joint posterior spread alone does not give conditional velocity-fiber coercivity. CQS's cancellation, all actual receiver transport and source/coarse faces remain. MCF/PCL delimit the cost-gated route; PCR is restricted to original additive-row product cohorts.
+Pay **RKR10's original signed terminal reaction** using actual native time/source structure. Change horizon variables to fixed physical time and lag, then test the signed COMBINATION of IAG/NGM's outer corrections with the true ballistic flux and horizon edges. An alternative is the exact spatial full-generator source trace isolated in FST/OBV. Joint spread alone does not give [FVC](research/2026-11-14-continuation/notes/conditional_velocity_fiber_dispersion_and_exact_transport_coercivity.md)'s conditional-fiber coercivity; however [RFD](research/2026-11-14-continuation/notes/the_existing_singular_carrier_can_have_exact_velocity_fiber_dispersion.md) proves that the existing singular RVP law DOES have that weaker dispersion on specified old-source strips. Its synchronized native field trace remains missing. CQS's cancellation and all actual receiver/source faces must remain; MCF/PCL delimit the cost-gated alternative.
 
 The older **PCC6** conditional closure and **TWR7/TWR12** accumulated-source obligations remain available in SUMMARY. CRF/BCF/WTW and the newer birth classifier tradeoff rule out specified shortcuts, not the target. Finite-prefix constants, generic age-convolution ordering, time-erased occupation, and power-loss fidelity cannot replace the stated native bounds. Written audits are not formal verification.

@@ -1,6 +1,6 @@
-# Research checkpoint — active 14 November 2026 continuation
+# Research checkpoint — completed 14 November 2026 window
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. New authorized research window ACTIVE.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. Authorized 10-hour research window COMPLETE.
 
 ## Execution and repository
 
@@ -51,6 +51,16 @@ new independent SPL audit arrived afterward and remains an active file
 with this record and subsequent research. The fixed deadline is unchanged.
 
 Authoritative source: `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, marked block below; also `docs/research/TARGET.md`, blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`.
+Eleventh milestone publication: remote main was verified at
+`d8f162df64be34e74c98208685c03cb45fceefde`, tree
+`f5c05f74398c1d6f0ad424e9f266574d27e6cf62`. Created 19:40:23 UTC;
+remote readback 19:40:29 UTC. All 6,574 file entries were checked against
+the complete prior tree plus the exact 31-path snapshot. The local exact
+commit, full sparse index and both branch refs were synchronized without
+rewriting working files. Only the new RFD source/audit pair was pending
+at that synchronization. The final boundary snapshot will include that
+pair and the final overview/checkpoint updates.
+
 Exact marked-block SHA256: `6471c5b268738d6b7e19b5de5acaef919cb66a382863228ea0baac238ef8ce64`.
 
 The target asks, at EACH fixed tuple (d,s,lambda,Lambda), for SOME positive Euclidean Holder exponent and finite uniform constant. A refutation must defeat EVERY positive exponent at ONE fixed tuple. Preserve classical solutions, full velocity tails and boundedness, the exact spacetime domains, bounded h, genuine exits and all quantifiers. Increment evenness is not source-receiver symmetry.
@@ -75,7 +85,86 @@ Exact proofs, hashes and written reviews: [current source index](research/2026-1
 - **VGF** derives the exact extra Fisher current for a moving Gaussian and gives a full-current frozen-prior countertest. **CMC** gives a separate complete MSO current countertest at Cauchy order, with J/R~c/tau at any fixed nonzero contrast. Neither has the native fixed-source/future chronology; neither refutes PCC6 or the target.
 - **JAO** proves a sharp amplitude spectral threshold B_sigma>sigma+1 and an endpoint-diagonal Markov-ordering obstruction. **RCG** identifies the exact consumed robust-control radius. Their scoped written reviews found no gap; neither is a closing estimate.
 
-## Active work and exact obligations
+## Final boundary and exact continuation obligations
+
+The fixed research deadline expired at **2026-11-14 19:46:29 UTC**.
+The observed boundary was recorded at **2026-11-14 19:47:08 UTC**,
+10 hours 0 minutes 39 seconds after the measured start.
+Boundary reason: the newly authorized 10-hour project window expired.
+There is no complete audited proof or classical counterexample.
+No tool or context failure is being substituted for the deadline.
+Subsequent actions are limited to preserving and verifying this final
+snapshot. No background continuation after the final response is promised.
+
+The complete target block below is unchanged and was byte-checked
+against BOTH authoritative source files. Its quantifiers, classical
+solution requirement, full tails, fixed structural tuple and exact
+Euclidean Holder conclusion remain the research contract.
+
+### Strongest final supported results
+
+1. CGL/CGQ give one fixed compact prior with all-age, all-phase
+   likelihood-conditioned small-ball exponent 1/4 and a fixed smooth
+   velocity label with LINEAR logarithmic amplitude loss. SGL gives
+   arbitrarily large smooth spatial-label budgets on that same prior,
+   while proving the full kinetic transport work must be large.
+   These are frozen geometric obstructions, not target counterexamples.
+2. RKP/RKR pay the original complete physical current with a retained
+   favorable lower face and physical forms. The signed far terminal
+   reaction RKR10/PCC6 is still unpaid. MCF/PCL prove a complete fine
+   budget for the cost-gated population but show why its accepted source
+   support disappears in a long central range; full source/fine
+   compatibility for one closing population is still missing.
+3. FQI/FQD/BPE give genuine native cost fields and bridge estimates
+   with every moving edge and terminal atom. CQS proves the exact
+   square cancellation in the natural coupled ledger. RQB/DSF/SCA,
+   IAG/KDL and NGM supply the exact mixed-risk, actual amplitude and
+   ground interfaces, including their positive restricted payments.
+   No infinite marked or actual-law time telescope is claimed.
+4. FVC/FST/OBV isolate the exact conditional-fiber and same-field
+   transport trace. RFD proves positive exact-fiber dispersion for the
+   SAME inherited one-dimensional singular RVP law on specified genuine
+   old-source strips. BFL and BFM show that spatial bit fidelity instead
+   suppresses the particular old-bit covariance witness, with BFM's
+   moment premise explicitly conditional. The appropriate velocity
+   witness and the spatial derivative substitution remain to be paid.
+
+### Next executable research action
+
+Change the horizon integral to variables (physical t, lag tau), holding
+the original M_t and measurable q_t fixed. Derive the COMPLETE lag
+derivative of the IAG/KDL risk potential on a=A tau. Retain ballistic
+W transport, normalization and the true horizon edges. Then seek a
+signed estimate for that flux together with IAG/NGM's OUTER physical/
+output correction and actual terminal force, before aggregating the
+arbitrary mark-dependent q_w. The paired inner mismatch is already
+paid; its separate far-output pointwise domination is false.
+
+An alternative concrete interface is FST5/OBV6: estimate the COMBINED
+receiving collision and parent/receiver spatial mismatch under the same
+native weighted population, with enough uniform test control to use
+FVC. RFD prevents confusing absence of conditional densities with
+absence of dispersion; BFL/BFM prevent assuming the old-bit witness
+has a coercive floor where its own spatial fidelity is small.
+
+The actual-law BSD time/horizon telescope, full marked integration and
+gamma>1 fine face also remain open. None of the recorded failed
+inferences should be promoted to impossibility of the exact target.
+
+### Final preservation
+
+The final snapshot is the commit containing this boundary section.
+Its parent is the verified eleventh milestone
+`d8f162df64be34e74c98208685c03cb45fceefde`.
+It includes the final RFD/BFL/BFM source/audit pairs and updated overview,
+summary and source index. The ordinary non-force publication and remote
+readback are completed and reported by the final handoff; the containing
+Git commit identifies this snapshot without a self-referential hash.
+All mathematical workers have frozen their files. Prior research and
+unrelated historical entries are preserved through complete-tree checks.
+Written audits are not formal verification.
+
+## Earlier saves within this same window
 
 ### Eleventh milestone preparation (active work, clock 2026-11-14 19:39:19 UTC)
 

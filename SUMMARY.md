@@ -99,6 +99,33 @@ is a signed estimate for IAG/NGM's COMBINED outer corrections, or a
 uniformly tested bound for FST's combined source residual. In the latter
 route, OBV6 and the evolved exact-fiber witness must also be proved.
 
+The final positive check RFD goes beyond a logical distinction: the
+SAME one-dimensional RVP Student product-source law actually has
+structural exact-fiber dispersion on positive-age strips with elapsed
+age at most one third of the remaining terminal horizon. Conditional
+on its inherited path, the allowed initial-velocity branches form a
+consecutive integer interval; adjacent weights have bounded ratios.
+The resulting normalized slab bound survives the stated endpoint
+grounds and cohort mixing. This law still has the singular outgoing
+carrier and conditional-density obstruction. Its native synchronized
+field/trace package is not supplied. Thus a future fiber argument should
+not be abandoned merely because a conditional density is unavailable.
+
+For the amplitude test, first change horizon variables to (physical t,
+lag tau) so the original law and coefficient are held fixed. Derive
+the full lag derivative, including ballistic W transport, normalization
+and horizon edges, before attempting to integrate the marked current.
+This avoids an artificial q-time derivative but does not pay the flux.
+
+The final bit-witness check BFL proves, on the SAME weighted population,
+that the covariance of the bounded-velocity old-bit witness is at most
+2R times its spatial bit error. BFM extends this to the untruncated
+witness under an explicitly assumed uniform first-moment tail bound,
+or quantitatively a p>1 moment. No uncontrolled native moment premise
+is inferred. Hence strong spatial bit fidelity does not itself provide
+the old-bit mean-gap witness; an appropriate unmarked velocity witness
+and the genuine same-field trace remain the viable fiber obligations.
+
 All exact versions and their written audits are in the current source
 index. This section records progress within the original fixed window;
 it does not reset its 19:46:29 UTC deadline or claim target resolution.
