@@ -865,3 +865,101 @@ SOURCE_HASH: `c04f5f8915a0b558ca707514d117eacf36424428`
 SUMMARY: Code-and-artifact audit of the fixed-color matrix normalization, common age floors, full Cantor residual factors and same-color refinements. No continuum quadrature certificate or asymptotic theorem is inferred.
 
 The original target remains unresolved. RKR10/PCC6, compatible full reaction gain and native fine control for one augmented family, and the actual-law BSD telescope/fine face remain open. The fixed 19:46:29 UTC deadline is unchanged.
+
+## Tenth continuation milestone: all-age spread countercalibration and exact cost-square cancellation
+
+### FQI
+FILE: [notes/fine_cost_quadratic_identity_and_sliding_age_edge.md](notes/fine_cost_quadratic_identity_and_sliding_age_edge.md)
+SOURCE_HASH: `b570444daa55b2a21c67dd04c8352c2f208379bd`
+SUMMARY: CHECKED. Exact complete coupled-cost square and sliding-window ledger. The true moving upper edge is retained with a fixed critical budget, not a vanishing native error.
+EXACT_REVIEW: [audits/independent_audit_fine_cost_quadratic_sliding_edge.md](audits/independent_audit_fine_cost_quadratic_sliding_edge.md), `87a513344e23aa37bd880d018fc524c55b4bc7ed`.
+READ_NEXT: Exact hypotheses, full proof, and final native-scope exclusions.
+
+### FQD
+FILE: [notes/discounted_logarithmic_future_cost_and_its_true_terminal_atom.md](notes/discounted_logarithmic_future_cost_and_its_true_terminal_atom.md)
+SOURCE_HASH: `834794b5fbccbc9cbbbdeb2419350f36be25e709`
+SUMMARY: CHECKED. Original-law future age sampling with hazard p/(tau z) and its true terminal atom has critical work C[p+M(M/N)^p]. Certified receiver separation is only order p; its direct square/division loss remains.
+EXACT_REVIEW: [audits/independent_audit_discounted_future_cost_and_terminal_atom.md](audits/independent_audit_discounted_future_cost_and_terminal_atom.md), `2ed42386f89f216eca2d1e49bb3fe4fe12b3d87d`.
+READ_NEXT: Exact hypotheses, full proof, and final native-scope exclusions.
+
+### BPE
+FILE: [notes/native_near_bit_work_pays_the_positive_bridge_potential.md](notes/native_near_bit_work_pays_the_positive_bridge_potential.md)
+SOURCE_HASH: `fcc65e5000e0d47176c1fce4d91e63c2e34b8898`
+SUMMARY: CHECKED. Native weighted work, fine own-bit values and actual endpoints pay the complete nonnegative bridge potential on the SAME error. Refitted posterior correlation and receiving transport are not inferred.
+EXACT_REVIEW: [audits/independent_audit_native_error_bridge_potential.md](audits/independent_audit_native_error_bridge_potential.md), `2463111d9ba2355127561de077b55c7796d93715`.
+READ_NEXT: Exact hypotheses, full proof, and final native-scope exclusions.
+
+### CQS
+FILE: [notes/coupled_cost_square_cancellation_in_the_actual_observation_ledger.md](notes/coupled_cost_square_cancellation_in_the_actual_observation_ledger.md)
+SOURCE_HASH: `6db574d98f38d25abb49f70eb1efd498c6ee1c97`
+SUMMARY: CHECKED. The complete cost square cancels exactly in the natural weighted total-variance coupling, including all K-ratio marks and sources. Original-u variation and terminal reaction remain; other weighted combinations are not excluded.
+EXACT_REVIEW: [audits/independent_audit_coupled_cost_square_observation_cancellation.md](audits/independent_audit_coupled_cost_square_observation_cancellation.md), `eb75a02423f02b743ad0d61a46d0de04d21a36ff`.
+READ_NEXT: Exact hypotheses, full proof, and final native-scope exclusions.
+
+### GLB
+FILE: [notes/geometric_graph_rounding_has_a_uniform_two_comb_age_band.md](notes/geometric_graph_rounding_has_a_uniform_two_comb_age_band.md)
+SOURCE_HASH: `1940a0917f861d0bbc3a0d180acc9c601ddd9390`
+SUMMARY: CHECKED. Positive full logarithmic-age band gap for recursive rounded graphs, with exact shared denominators, global L1 comparison, old-parent gaps and complete stable tails.
+EXACT_REVIEW: [audits/independent_audit_geometric_two_comb_band.md](audits/independent_audit_geometric_two_comb_band.md), `7dce628256d0ebb922d0b86147d3f5b33e011955`.
+READ_NEXT: Exact hypotheses, full proof, and final native-scope exclusions.
+
+### GGP
+FILE: [notes/a_fixed_compact_graph_prior_has_linear_logarithmic_amplitude_loss.md](notes/a_fixed_compact_graph_prior_has_linear_logarithmic_amplitude_loss.md)
+SOURCE_HASH: `5bb50760e64f185783024ad102e19a0975573a0c`
+SUMMARY: CHECKED. For every stable order, ONE fixed compact nonproduct prior and ONE smooth velocity label have linear logarithmic-prefix amplitude loss. Smooth approximations preserve any prescribed finite prefix. No actual native law is constructed.
+EXACT_REVIEW: [audits/independent_audit_fixed_graph_linear_amplitude_loss.md](audits/independent_audit_fixed_graph_linear_amplitude_loss.md), `f5657a5cb63fa4bd13c52a3cfe1e90625fd9d05f`.
+READ_NEXT: Exact hypotheses, full proof, and final native-scope exclusions.
+
+### CGL
+FILE: [notes/commensurate_graph_has_all_scale_likelihood_spread_and_linear_amplitude_loss.md](notes/commensurate_graph_has_all_scale_likelihood_spread_and_linear_amplitude_loss.md)
+SOURCE_HASH: `f5d27575512523cac3abdef2197696128e1e7d06`
+SUMMARY: CHECKED. At sigma=1 the same fixed graph model has linear loss AND epsilon^(1/6) all-phase spread under every allowed normalized positive likelihood at every age. Compact smooth approximants retain identical spread constants. This refutes the frozen geometric inference, not the classical PDE target.
+EXACT_REVIEW: [audits/independent_audit_commensurate_graph_spread_and_amplitude_loss.md](audits/independent_audit_commensurate_graph_spread_and_amplitude_loss.md), `72761accc3c47a76fdff8b3b5359f788f963fa60`.
+READ_NEXT: Exact hypotheses, full proof, and final native-scope exclusions.
+
+### SPL
+FILE: [notes/fixed_spatial_labels_have_vanishing_small_age_amplitude_gap.md](notes/fixed_spatial_labels_have_vanishing_small_age_amplitude_gap.md)
+SOURCE_HASH: `bcd676c0787b9bf5ce89a4df08213dc8c90b268b`
+SUMMARY: CHECKED. Every fixed spatial L2 label under any fixed phase prior has vanishing small-age amplitude gap, with full velocity tails. No uniform native-family rate follows; auxiliary coefficient and immutable bit are distinguished.
+EXACT_REVIEW: [audits/root_audit_geometric_graph_and_all_scale_spread.md](audits/root_audit_geometric_graph_and_all_scale_spread.md), `983fda7c8bb18a752437accfeadd1c5b9c59d87f`.
+READ_NEXT: Exact hypotheses, full proof, and final native-scope exclusions.
+
+### Exact written reviews
+
+FILE: [audits/independent_audit_commensurate_graph_spread_and_amplitude_loss.md](audits/independent_audit_commensurate_graph_spread_and_amplitude_loss.md)
+SOURCE_HASH: `72761accc3c47a76fdff8b3b5359f788f963fa60`
+SUMMARY: Exact-file mathematical reconstruction at the stated scope; author contributions are disclosed. No formal verification or target resolution.
+
+FILE: [audits/independent_audit_coupled_cost_square_observation_cancellation.md](audits/independent_audit_coupled_cost_square_observation_cancellation.md)
+SOURCE_HASH: `eb75a02423f02b743ad0d61a46d0de04d21a36ff`
+SUMMARY: Exact-file mathematical reconstruction at the stated scope; author contributions are disclosed. No formal verification or target resolution.
+
+FILE: [audits/independent_audit_discounted_future_cost_and_terminal_atom.md](audits/independent_audit_discounted_future_cost_and_terminal_atom.md)
+SOURCE_HASH: `2ed42386f89f216eca2d1e49bb3fe4fe12b3d87d`
+SUMMARY: Exact-file mathematical reconstruction at the stated scope; author contributions are disclosed. No formal verification or target resolution.
+
+FILE: [audits/independent_audit_fine_cost_quadratic_sliding_edge.md](audits/independent_audit_fine_cost_quadratic_sliding_edge.md)
+SOURCE_HASH: `87a513344e23aa37bd880d018fc524c55b4bc7ed`
+SUMMARY: Exact-file mathematical reconstruction at the stated scope; author contributions are disclosed. No formal verification or target resolution.
+
+FILE: [audits/independent_audit_fixed_graph_linear_amplitude_loss.md](audits/independent_audit_fixed_graph_linear_amplitude_loss.md)
+SOURCE_HASH: `f5657a5cb63fa4bd13c52a3cfe1e90625fd9d05f`
+SUMMARY: Exact-file mathematical reconstruction at the stated scope; author contributions are disclosed. No formal verification or target resolution.
+
+FILE: [audits/independent_audit_geometric_two_comb_band.md](audits/independent_audit_geometric_two_comb_band.md)
+SOURCE_HASH: `7dce628256d0ebb922d0b86147d3f5b33e011955`
+SUMMARY: Exact-file mathematical reconstruction at the stated scope; author contributions are disclosed. No formal verification or target resolution.
+
+FILE: [audits/independent_audit_native_error_bridge_potential.md](audits/independent_audit_native_error_bridge_potential.md)
+SOURCE_HASH: `2463111d9ba2355127561de077b55c7796d93715`
+SUMMARY: Exact-file mathematical reconstruction at the stated scope; author contributions are disclosed. No formal verification or target resolution.
+
+FILE: [audits/root_audit_geometric_graph_and_all_scale_spread.md](audits/root_audit_geometric_graph_and_all_scale_spread.md)
+SOURCE_HASH: `983fda7c8bb18a752437accfeadd1c5b9c59d87f`
+SUMMARY: Exact-file mathematical reconstruction at the stated scope; author contributions are disclosed. No formal verification or target resolution.
+
+FILE: [audits/root_audit_signed_cost_windows_and_bridge_cancellation.md](audits/root_audit_signed_cost_windows_and_bridge_cancellation.md)
+SOURCE_HASH: `9d9de9d21834bf638741d1ef5943e93b2dd23842`
+SUMMARY: Exact-file mathematical reconstruction at the stated scope; author contributions are disclosed. No formal verification or target resolution.
+
+The general frozen-prior amplitude route based only on all-age likelihood spread is now excluded by CGL. The actual native-law signed current, full source/fine compatibility, and BSD actual-law time/horizon and gamma>1 fine-face obligations remain open. The fixed 19:46:29 UTC deadline is unchanged.

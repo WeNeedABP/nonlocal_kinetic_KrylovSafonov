@@ -29,6 +29,17 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. New authorized research 
 
 ## Exact authority and contract
 
+Publication update: ninth milestone is on remote `main` at
+`a38057b102306aabf84279bac4bee4d343e700e6`, tree
+`581020cca50f4e7fd9d7259085918563c2705289`. The commit was created
+at 18:29:06 UTC and its remote head read back at 18:29:14 UTC.
+All 6,530 non-directory file entries were verified against the complete
+prior tree plus the exact 31-path snapshot. The local exact commit,
+complete sparse index and both branch refs were synchronized without
+rewriting working files; the working tree was clean immediately after
+that synchronization. This publication record and subsequent research
+are active changes. The fixed deadline remains 19:46:29 UTC.
+
 Authoritative source: `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, marked block below; also `docs/research/TARGET.md`, blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`.
 Exact marked-block SHA256: `6471c5b268738d6b7e19b5de5acaef919cb66a382863228ea0baac238ef8ce64`.
 
@@ -55,6 +66,48 @@ Exact proofs, hashes and written reviews: [current source index](research/2026-1
 - **JAO** proves a sharp amplitude spectral threshold B_sigma>sigma+1 and an endpoint-diagonal Markov-ordering obstruction. **RCG** identifies the exact consumed robust-control radius. Their scoped written reviews found no gap; neither is a closing estimate.
 
 ## Active work and exact obligations
+
+### Tenth milestone preparation (active work, clock 19:02:06 UTC)
+
+Measured elapsed time: 9 hours 15 minutes 37 seconds. The fixed deadline
+remains 19:46:29 UTC, with 44 minutes 23 seconds left at this observation.
+This save is not an execution boundary. The exact target is unresolved.
+
+- GLB/GGP are checked: ONE fixed compact nonproduct graph prior and
+  ONE smooth velocity label have a positive full amplitude gap on every
+  geometric age band, so the logarithmic-prefix loss is linear. All
+  posterior denominators, discarded output signs and stable tails are
+  paid; the smooth corollary fixes the finite prefix before smoothing.
+- CGL is checked at sigma=1. Its exact odd-m cell arithmetic and digit
+  interleaving representation prove all-phase small-ball power 1/6
+  under every allowed positive kinetic likelihood at every age. Smooth
+  phase convolution preserves the SAME constants. The same model has
+  linear amplitude loss. Thus frozen all-age likelihood spread plus
+  compact moments does not imply the hoped-for amplitude estimate.
+  No actual kinetic q/source law or classical counterexample is supplied.
+- SPL proves vanishing small-age gap for a fixed spatial L2 label under
+  ANY fixed prior, with full velocity tails. Its nonuniformity matters
+  for the native changing spatial tags. An auxiliary coefficient label
+  is not automatically the native immutable bit.
+- FQI/FQD give exact signed cost ledgers: the sliding edge is real;
+  discounted sampling retains the true terminal atom and has critical
+  work C[p+M(M/N)^p]. The certified receiver separation is only order p.
+- BPE pays the complete positive bridge potential on the SAME bit
+  error by actual native work, fine values and endpoints. Posterior
+  refitting and receiving transport remain distinct. CQS proves exact
+  square cancellation in the natural total-variance cost coupling,
+  including all K-ratio marks and source terms. It excludes double
+  counting that square, not all asymmetric signed combinations.
+
+Next executable action: test an actual mixed-label signed inequality
+using the native immutable bit's integrable fine-risk/amplitude loss,
+while retaining the arbitrary coefficient label, actual source/future
+chronology, full denominators and physical negative forms. An arbitrary
+frozen coefficient-potential estimate based only on KLP-style spread is
+now ruled out by CGL. RKR10/PCC6 and the actual-law BSD telescope/fine
+face remain open. Root continues publication and exact-file audits;
+agents continue the remaining native-current tests. The exact target
+block below remains byte-identical to its authority.
 
 ### Ninth milestone preparation (active work, clock 18:22:48 UTC)
 

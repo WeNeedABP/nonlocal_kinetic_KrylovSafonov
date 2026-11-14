@@ -9,6 +9,70 @@ Recovered exact sources and written audits are catalogued in the
 
 ## 14 November continuation
 
+### Tenth milestone: all-age spread countercalibration and exact coupled-cost cancellation
+
+**The target remains unresolved.** The strongest new negative result is
+now substantially sharper than FCA/HVC. GLB proves a positive two-comb
+amplitude gap on an entire fixed logarithmic-age band, paying old-parent
+image gaps, both complete colored densities, their shared denominator,
+and every stable tail. GGP uses a uniformly convergent recursive graph
+to realize such a gap on every sufficiently small geometric band in ONE
+fixed compact prior with ONE smooth velocity label. Its amplitude loss
+is therefore at least `a log(H/h_f)-C`, for every stable order.
+
+At sigma=1, CGL's odd-integer construction makes every spatial parent
+subdivide into exact full cells. The residual graph law is expressed by
+two independent uniform digit streams: X is their interleaving and V a
+fixed linear combination. Conditioning on one stream gives a uniform
+`epsilon^(1/6)` small-ball bound for EVERY phase projection. Genuine
+parent conditioning preserves it under every positive likelihood with
+bounded normalized kinetic logarithmic gradient, at EVERY age. Phase
+convolution preserves the same constants. The SAME model also has the
+linear amplitude loss, including full real Cauchy tails; smooth finite-
+prefix approximations retain uniform spread and compact moments.
+
+Thus all-age frozen posterior spread and compact moments alone cannot
+pay the desired amplitude telescope. This is a proved obstruction to
+that inference, not an admissible original kinetic law, native tag
+sequence, or bounded classical PDE counterexample. In particular the
+auxiliary coefficient label must not be identified with the native
+immutable bit without an additional argument. Actual evolution, source
+chronology and receiving transport remain potential decisive inputs.
+
+SPL supplies a precise positive contrast: for ANY fixed phase prior,
+every L2 label measurable in X alone is recovered in mean square as
+the age tends to zero. Its amplitude gap vanishes pointwise and is
+sublinear on logarithmic prefixes, including arbitrary full velocity
+tails. The result has no uniform rate for a varying native spatial tag.
+The earlier SAC/SMT/SAT/SCT positive PRODUCT-prior theorems remain valid.
+
+On the main native route, FQI proves an exact coupled concave-cost
+square and the complete sliding-window generator. The moving upper
+edge is of order 1/tau and has a fixed critical budget; it cannot be
+deleted. FQD replaces that edge with actual future sampling of hazard
+`p/(tau z)`, including its TRUE terminal atom. Its critical native
+generator and full-square work are `C[p+M(M/N)^p]`; its certified
+common-focal receiver gap is only order p. The direct division/Young
+estimate spends that small factor and does not close.
+
+BPE strengthens the same-field interface: native weighted work, fine
+value error and actual endpoints pay the nonnegative complete bridge
+potential on the SAME immutable-bit error, uniformly in the fine floor.
+It does not automatically pay a refitted posterior correlation or the
+receiving T_W derivative. CQS tests the natural total-variance coupling
+of the new cost potential. Its negative bridge square and the positive
+weighted-variance square cancel EXACTLY, including the signed K-ratio
+correction and source decomposition. Keeping the old posterior adds
+its actual variation term and does not undo the cancellation. Other
+weighted combinations remain possible with their real costs retained.
+
+Current concrete work is the original RKR10 signed reaction, including
+a mixed-label test that uses the native bit's fine-risk budget rather
+than an arbitrary coefficient-label amplitude bound. The previously
+unresolved actual-law BSD time/horizon and gamma>1 fine-face obligations
+remain. Exact source hashes and audits are in the current index. The
+fixed research window is still active until 19:46:29 UTC.
+
 ### Ninth milestone: complete cost gates and positive self-similar amplitude theorems
 
 **The exact target is still unresolved.** MCF proves a complete constant
