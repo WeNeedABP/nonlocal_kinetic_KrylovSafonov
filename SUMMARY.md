@@ -9,6 +9,55 @@ Recovered exact sources and written audits are catalogued in the
 
 ## 14 November continuation
 
+### Seventh milestone: actual balanced births and paid receiver resolvents
+
+**Target still unresolved.** The new **CBR** construction centers the artificial
+terminal ground on Y, moves a real physical child to W=V+Y, and divides its
+birth measure by the receiving g. Both colored raw focal outputs are then
+exactly `beta a(F)`, where `a=p0 p1/(p0+p1)`. Fresh independent centered
+reference noise is a common convolution and preserves that equality.
+The literal source loss lies between `beta m_tau R/2` and `beta m_tau R`.
+For the chosen Student centered weight, `beta=C/tau` cancels the COMPLETE
+reaction in the current of the total feedback population. Positive-prefix
+existence and the full original physical law are retained. This is a
+checked source/current construction, **not a target proof**: its new,
+T-dependent population has no established constant native fine budget.
+
+**PBF/PBF-C** provide a short-band physical-mass bootstrap without any
+alpha loss. At CBR's actual clock the safe bands have short ADDITIVE
+z-length; the earlier weaker clock allowed short relative length.
+Joining bands retains the child endpoint faces. The exact global gate
+is a weighted future bad-decoder potential; current prereward H_i is
+not a pointwise current-decoder majorant. An exactly balanced raw birth
+also forces either bad-decoder parents or its explicit large-velocity
+displacement tail. A gate cannot retain the ungated source gain for free.
+
+For the ORIGINAL IRA population, **RLS/RLC** pay the absolute reaction
+through `c(tau z)^(1/(sigma+1))` by small fractions of the lower face and
+retained physical square, plus an integrable risk clock. The full
+same-observation source is one genuine marked receiving half. **PAC**
+proves the later source's rate-normalized constant fine budget and
+reduces its positive-age calibration to the explicit finite difference
+plus a Gaussian-translation error vanishing uniformly in the critical
+prefix. The larger-increment square/source risk and far reaction remain.
+
+**EGR** gives an exact exponential-average full-generator source trace.
+**BER** retains a favorable inner Bellman compensator, satisfies E_i<=H_i
+and contracts the original gap. Its compensated receiving trace is stated
+at the actual classical stages; the full-limit loss remains a nonnegative
+compensator unless identified separately. It does not replace q_W by q_V.
+**FOK** uses actual future observations under the original q law, preserving
+same-parent mass domination, displacement and the constant fine budget.
+Its true source floor depends on the hazard, and its terminal atom stays.
+**FOP** supplies the associated normalized product field with paid full
+Doob-generator, bracket and matching-square work. Its reverse variance
+identity still has a positive cross-prior forcing loss. FOK bounds that
+specific refit by a finite fine budget, not a native-vanishing error.
+
+All exact sources and their written audits are indexed below. The active
+research actions are the CBR/PBF descendant budget and an averaged
+fixed-label amplitude-gap test for BSD. No complete candidate exists.
+
 **Target unresolved.** TSP reduces the exact native covariance to pure spatial observation translations, paying the auxiliary velocity shift by an arbitrarily small fraction of the physical square plus structural risk. MSO gives a complete matching stable-reference current with coevolving terminal weight, the same native fine budget, and a positive literal source face. Its remaining covariance is open. VGF and CMC refute specified generic current bounds; JAO and RCG give precise amplitude/control limitations. None is a target counterexample. Every source and review has its current Git blob hash in the [new index](research/2026-11-14-continuation/SOURCE_INDEX.md).
 
 The second milestone added checked SAME-field velocity regularization (VSC/VSR/SVS), original-ground and literal source work (VWT/PSW), genuine-event maximal estimates (PSM/ASM), arbitrary-stopping fidelity for a distinct dynamic average (DAF), and conditional normalized count work from a two-sided same-reward gap (NCG). IRA introduced an infinite reference-velocity-age mixture with a constant fine budget and an exact critical current.

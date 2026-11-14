@@ -525,3 +525,87 @@ READ_NEXT: The displayed inequality and final scope/remaining obligation; retain
 Additional independent bridge/pair audit: [audits/independent_audit_reference_bridge_and_balanced_pair.md](audits/independent_audit_reference_bridge_and_balanced_pair.md), `800356cb4ecd58feda7e65c8d78f6686fe28931f`.
 
 The reference field currents are now paid at substantially sharper scopes, but the SAME-field spatial flux / receiver transport is still unproved. Testing the pair defect against its exact equation alone reproduces the risk ledger. Bounded feedback mass, joint covariance without the correct conditioning, and fixed-prefix estimates with uncontrolled floor constants are not closures. The exact target remains unresolved and the fixed research window is still active.
+
+## Seventh continuation milestone — physical source and resolvent interfaces
+
+### RLS
+
+FILE: [notes/reference_reaction_localization_and_same_observation_source_gain.md](notes/reference_reaction_localization_and_same_observation_source_gain.md)
+SOURCE_HASH: `a2fec1036256328c72a06595d6f54bba2749785b`
+SUMMARY: CHECKED at the displayed auxiliary scope. Inner lower-face absorption and a logarithmic SAME-observation finite-source gain. The original soft-ground far face is explicit; the separate Student experiment has an all-tail comparison with its stronger far clock.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and restrictions are in the source. Review: [audits/root_audit_localized_reference_reaction_and_source_gain.md](audits/root_audit_localized_reference_reaction_and_source_gain.md), `f08da807bd0b3f15226c5f2d6c6d3bcea06f5ca0`.
+READ_NEXT: The exact current/source formula and final remaining obligation.
+
+### RLC
+
+FILE: [notes/local_reference_source_calibration_and_retained_core_absorption.md](notes/local_reference_source_calibration_and_retained_core_absorption.md)
+SOURCE_HASH: `634994fec31dbbab1e0193d193c43531cae83982`
+SUMMARY: CHECKED at the displayed auxiliary scope. Exact finite-channel calibration pays the reaction through c(tau z)^(1/(sigma+1)) by retained physical dissipation and an integrable risk clock. The full observed source has one genuine marked half-channel realization.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and restrictions are in the source. Review: [audits/root_audit_local_source_calibration_and_positive_age_trace.md](audits/root_audit_local_source_calibration_and_positive_age_trace.md), `70bffe0213a65fc3d7d4dd7bcd09ee3fa47abbff`.
+READ_NEXT: The exact current/source formula and final remaining obligation.
+
+### PAC
+
+FILE: [notes/positive_age_source_calibration_reduces_to_a_finite_difference.md](notes/positive_age_source_calibration_reduces_to_a_finite_difference.md)
+SOURCE_HASH: `071d2f5e9357d6c1a69e30185aaa87794ff4a2cb`
+SUMMARY: CHECKED at the displayed auxiliary scope. Actual positive-age calibration reduces to the retained finite difference plus an explicit Gaussian-TV error. A positive age makes that error vanish uniformly in the critical prefix; the later source has a rate-normalized constant fine budget.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and restrictions are in the source. Review: [audits/root_audit_local_source_calibration_and_positive_age_trace.md](audits/root_audit_local_source_calibration_and_positive_age_trace.md), `70bffe0213a65fc3d7d4dd7bcd09ee3fa47abbff`.
+READ_NEXT: The exact current/source formula and final remaining obligation.
+
+### EGR
+
+FILE: [notes/native_exponential_average_has_literal_source_generator_trace.md](notes/native_exponential_average_has_literal_source_generator_trace.md)
+SOURCE_HASH: `56ddb7ee761b624b06bf5d1f059e15b685faab4e`
+SUMMARY: CHECKED at the displayed auxiliary scope. The actual exponential average has a literal FULL-generator receiving trace, conditional future work and ordinary full jump square. Separate receiving transport/collision and instantaneous receiving curvature are not inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and restrictions are in the source. Review: [audits/independent_audit_exponential_native_generator_trace.md](audits/independent_audit_exponential_native_generator_trace.md), `1e5703be7a8e9ef3af12edd28489e29b1b5c865f`.
+READ_NEXT: The exact current/source formula and final remaining obligation.
+
+### BER
+
+FILE: [notes/inner_bellman_exponential_resolvent_preserves_native_gap.md](notes/inner_bellman_exponential_resolvent_preserves_native_gap.md)
+SOURCE_HASH: `a415e483b57b8bf4e1ccfda5c5bce4915054e92a`
+SUMMARY: CHECKED at the displayed auxiliary scope. A strictly inner Bellman resolvent is dominated by the original bit envelopes and contracts their gap. It retains a favorable compensated classical receiving trace and conditional work; full-limit compensator and row-blend restrictions stay explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and restrictions are in the source. Review: [audits/independent_audit_inner_bellman_exponential_resolvent.md](audits/independent_audit_inner_bellman_exponential_resolvent.md), `40c429e90091862cd2ae494f4dfd3176b39a14dd`.
+READ_NEXT: The exact current/source formula and final remaining obligation.
+
+### FOK
+
+FILE: [notes/future_actual_kernel_sampling_preserves_native_fine_budget.md](notes/future_actual_kernel_sampling_preserves_native_fine_budget.md)
+SOURCE_HASH: `614a362d7bc7141b57123b585efe676eeb96247a`
+SUMMARY: CHECKED at the displayed auxiliary scope. Actual future observation sampling preserves same-parent domination, displacement and constant fine budget. True source/hazard dependence and terminal atom remain. Its cross-prior refit has a finite fine budget, not a vanishing one.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and restrictions are in the source. Review: [audits/independent_audit_future_actual_kernel_sampling.md](audits/independent_audit_future_actual_kernel_sampling.md), `b5c33cc66ba38ae4c68d5a26bfd3b73a975c18d1`.
+READ_NEXT: The exact current/source formula and final remaining obligation.
+
+### FOP
+
+FILE: [notes/future_product_resolvent_pays_combined_generator_and_matching_work.md](notes/future_product_resolvent_pays_combined_generator_and_matching_work.md)
+SOURCE_HASH: `b56c02f7a04b058e82251f3ae6150997c9305d53`
+SUMMARY: CHECKED at the displayed auxiliary scope. A normalized product resolvent has paid complete Doob generator, full bracket and matching-square work. The exact reverse variance equation retains the positive cross-prior forcing loss.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and restrictions are in the source. Review: [audits/independent_audit_future_product_resolvent.md](audits/independent_audit_future_product_resolvent.md), `ee62d83ce6356720ba6b84a4a1957fbc54a93680`.
+READ_NEXT: The exact current/source formula and final remaining obligation.
+
+### CBR
+
+FILE: [notes/centered_reference_noise_and_balanced_physical_child_source.md](notes/centered_reference_noise_and_balanced_physical_child_source.md)
+SOURCE_HASH: `814078e9ba9d8ed1943d40ed4591b8f03121b960`
+SUMMARY: CHECKED at the displayed auxiliary scope. Centering k on Y gives an actual balanced physical source whose equal colored outputs survive fresh reference sampling. Positive-prefix feedback at beta=C/tau cancels the complete reaction. Its augmented T-dependent native fine budget remains OPEN.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and restrictions are in the source. Review: [audits/root_audit_centered_reference_and_balanced_physical_source.md](audits/root_audit_centered_reference_and_balanced_physical_source.md), `112d025c3f07b70eb9543909fa429ac30d7acf11`.
+READ_NEXT: The exact current/source formula and final remaining obligation.
+
+### PBF
+
+FILE: [notes/physical_balanced_source_fine_budget_and_birth_gate.md](notes/physical_balanced_source_fine_budget_and_birth_gate.md)
+SOURCE_HASH: `c65ed5b181a2645abd1972f3d22c02e31f07d820`
+SUMMARY: CHECKED at the displayed auxiliary scope. Physical descendants have a short relative-band bootstrap at beta=C/(tau z). The long-band gate is the exact future bad-decoder potential; rejected/restarted faces and the balanced-birth classifier tradeoff remain explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and restrictions are in the source. Review: [audits/root_audit_physical_source_fine_budget_interfaces.md](audits/root_audit_physical_source_fine_budget_interfaces.md), `f0aa81058d07c923f9e112d3c9bfeab8a3bc585f`.
+READ_NEXT: The exact current/source formula and final remaining obligation.
+
+### PBF-C
+
+FILE: [notes/physical_source_fine_bootstrap_for_the_stronger_clock.md](notes/physical_source_fine_bootstrap_for_the_stronger_clock.md)
+SOURCE_HASH: `89f9964f93e90f45e6219c529d37be1b69c6d009`
+SUMMARY: CHECKED at the displayed auxiliary scope. At the ACTUAL CBR rate beta=C/tau the safe local bootstrap needs short ADDITIVE z-length and the sufficient future-potential gate is uniform. This clock adjustment does not prove a global fine budget.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and restrictions are in the source. Review: [audits/root_audit_physical_source_fine_budget_interfaces.md](audits/root_audit_physical_source_fine_budget_interfaces.md), `f0aa81058d07c923f9e112d3c9bfeab8a3bc585f`.
+READ_NEXT: The exact current/source formula and final remaining obligation.
+
+The centered-source current is paid for an augmented physical family; its uniform native fine budget is not. This distinction is essential. The original target, original far-reference signed current, and alternative BSD telescope remain unresolved. The fixed 19:46:29 UTC deadline is unchanged.

@@ -21,6 +21,8 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. New authorized research 
 - Fourth milestone published on remote `main`: `8fc56fdecab07bc9581b56d92f87f2b6f64f40ed`, tree `299adb1876b84860888cc83b1be8421db129072d`; created at 13:41:50 UTC and verified at 13:41:55 UTC. All 6,423 blobs were checked against the prior complete tree plus the exact 25-path snapshot, preserving unrelated history. The local exact commit, complete sparse index and both tracking refs were synchronized; the working tree was clean immediately afterward. This publication record and subsequent research are active work for the next commit.
 - Fifth milestone published on remote `main`: `bd47d1550bdad9a8a9d37a006a318165abf878de`, tree `0c0c3d8a865f761ba153b06f5e25c375af5ab2be`; created at 14:58:08 UTC and verified at 14:58:14 UTC. All 6,444 blobs were checked against the prior complete tree plus the exact 25-path snapshot. The local exact commit, complete sparse index and tracking refs were synchronized without overwriting newer worker files. WTW was already a newer uncommitted note at that point. This publication record and subsequent derivations remain active work. The fixed deadline is still 19:46:29 UTC.
 
+- Sixth milestone published on remote `main`: `49b4d64ce7231bb0d24f17405d873c482235dfff`, tree `387d43cf0c464a9ebc5fd2d5097e2d1c8c16c3f1`; created at 16:09:25 UTC and verified at 16:09:34 UTC. All 6,466 blobs were checked against the prior complete tree plus the exact 26-path snapshot. The local exact commit, complete sparse index and tracking refs were synchronized without rewriting any working files; the working tree was clean immediately afterward. Research continues, and this publication record plus subsequent work belong to a later commit. The fixed deadline remains 19:46:29 UTC.
+
 ## Exact authority and contract
 
 Authoritative source: `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, marked block below; also `docs/research/TARGET.md`, blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`.
@@ -49,6 +51,47 @@ Exact proofs, hashes and written reviews: [current source index](research/2026-1
 - **JAO** proves a sharp amplitude spectral threshold B_sigma>sigma+1 and an endpoint-diagonal Markov-ordering obstruction. **RCG** identifies the exact consumed robust-control radius. Their scoped written reviews found no gap; neither is a closing estimate.
 
 ## Active work and exact obligations
+
+### Seventh milestone preparation (active work, clock 16:58:39 UTC)
+
+Measured elapsed time: 7 hours 12 minutes 10 seconds. The fixed deadline
+is still 19:46:29 UTC. This save is not an execution boundary.
+
+- RLS/RLC and PAC passed exact root audits. The reaction through
+  c(tau z)^(1/(sigma+1)) is paid with an integrable extra risk clock;
+  the full larger source has a genuine one-channel realization and a
+  positive-age calibration with a vanishing explicit Gaussian error.
+  Larger-mark finite differences and the far reaction remain.
+- EGR and BER passed independent audits. The latter preserves the
+  original envelopes/gap and retains the favorable Bellman compensator
+  in a literal classical receiving trace. The full q_W-to-q_V replacement
+  and separate receiving transport remain unjustified.
+- FOK and FOP passed independent audits. Actual future-kernel sampling
+  preserves the original fine budget; its product field has paid full
+  generator, full bracket and matching-square work. The positive
+  cross-prior forcing/refit stays, with only a finite fine budget.
+- CBR passed the exact root audit. Centering k on Y repairs BCP's
+  independent-resampling source loss by moving the physical child to W.
+  The two new raw colored outputs are equal, and a fresh common reference
+  convolution preserves them. A true positive-prefix feedback population
+  with unchanged q continuation cancels the COMPLETE reaction at beta=C/tau.
+  Its own constant native fine budget is not established.
+- PBF/PBF-C passed the root audit. Physical descendants admit a short
+  ADDITIVE-z-band fine bootstrap at the actual CBR clock, with no alpha
+  loss. Global propagation retains real restart/death faces and the exact
+  future bad-decoder potential. A common-output source gate retains its
+  rejected gain. Current H_i is not a pointwise current-decoder majorant.
+  The native classifier proves an exact tradeoff between balanced birth
+  gain, bad parents and large-velocity displacement.
+
+Current actions: test the actual CBR descendants with the exact future
+bad-level potential, including any mass-conserving death term; and test
+an age-averaged FIXED-label coefficient-potential gap for BSD. The latter
+has a newly derived affine-prior subcase and numerical diagnostics still
+being checked, so it is not included as an established general result.
+The immutable exact target below remains unchanged. No complete candidate
+exists, and the run continues to its fixed deadline unless solved or a
+real platform boundary occurs.
 
 ### Sixth milestone preparation (active work, clock 16:05:16 UTC)
 
@@ -128,7 +171,7 @@ All new research belongs in `research/2026-11-14-continuation/`. Historical sour
 
 ## Next executable action
 
-Test the explicit RFM spatial posterior flux against the RHP compensated field-current estimate and a genuine RTC/DGS receiver identity, retaining its parent-source and spatial commutator. KLP-C/YRS/RAG supply exact complete-output covariance but not an exact-hidden-position conditional matrix. The correlated child factorization is now BCF; its cross-time amplification and fine budget must be paid, since bounded birth mass alone fails. The alternative BSD physical-time/horizon telescope remains open. Continue genuine research until the fixed deadline, an audited resolution, or an actual environment boundary.
+Test CBR's genuine physical descendants against PBF8's exact weighted future bad-level potential. At the cancelling beta=C/tau clock, PBF-C requires a uniform potential bound; short additive-band bootstraps cannot be glued while dropping their child endpoint faces. Any parent killing or normalization must retain its exact risk term. In parallel test a fixed-label, age-averaged amplitude gap for BSD, without inferring it from the affine-prior subcase or numerical probes. The original far-reference RKR reaction / RFM spatial flux remains available with RHP, EGR/BER and FOP at their exact scopes. Continue genuine research until the fixed deadline, an audited resolution, or an actual platform boundary.
 
 ## Exact target (unchanged)
 
