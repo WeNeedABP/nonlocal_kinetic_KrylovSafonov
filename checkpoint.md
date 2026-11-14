@@ -14,7 +14,7 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. New authorized research 
 - Fixed deadline: **2026-11-14 19:46:29 UTC** (20:46:29 Europe/Berlin).
 - The explicit newly authorized PROJECT_WINDOW_BUDGET of 10 hours controls the launch's repeated four-hour prose. This deadline remains fixed across resumptions of THIS run. Earlier windows are historical.
 - Actual capabilities: filesystem, computation, GitHub connector, external primary-source retrieval, clock, and three parallel research workers. No background continuation after the final response is promised.
-- Publication for this continuation: pending first research milestone; no new commit is claimed yet.
+- First milestone published and independently read back on remote `main`: `f9891a8008dca05c811d2065d9b57304bad6bb26`, tree `64758e60e6ba0d47b5a4fd136e9ec33a59b00b97`. The commit was created at 10:30:09 UTC; the remote head was verified at 10:33:29 UTC. All non-navigation historical blobs were preserved. The local sparse index, exact commit object, `main` and `origin/main` were synchronized to that commit without altering newer worker files. Later research remains in progress and may be uncommitted.
 
 ## Exact authority and contract
 
@@ -45,10 +45,20 @@ Exact proofs, hashes and written reviews: [current source index](research/2026-1
 
 ## Active work and exact obligations
 
+### Second milestone (active work, clock 11:33:20 UTC)
+
+Elapsed time at this observed clock is 1 hour 46 minutes 51 seconds. The fixed deadline is unchanged and research continues; this is not an execution boundary.
+
+- VSC/VSR/SVS: exact Student and stable velocity regularizations preserve original-sender curvature and receiving fidelity; independent stable-age variation is linear. VWT/PSW: original-ground action, full bracket, fixed-test transport and literal source work are checked.
+- PSM/ASM: genuine product/reset faces have simultaneous maximal fidelity, including all scales in a fixed bounded family. DAF: a DIFFERENT native dynamic-average field has arbitrary-stopping fidelity. No velocity score is transferred to that field.
+- NCG: the SAME reward's upper/lower gap controls full curvature conditionally from every starting phase, with normalized exponential count weights and honest receiving future-work potentials. The original control radius is retained.
+- IRA: a new infinite independent velocity-reference-age mixture has a genuine source floor and a CONSTANT fine budget. Its complete current has coefficient-one critical clock, a negative lower-age face, and an explicit signed terminal-ground reaction. IRA18 would close this route but is UNPROVED. Its construction and conditional implication have an independent written audit.
+- DGW and LGR are written candidates pending root audit. Uniform dynamic-average telescoping and predictable count extensions are being developed in separate files. Exact available hashes and scope restrictions are in the current source index.
+
 1. Prove PCC6 on every required prefix for the SAME native population/posterior, with structural risk clock, retained half small square and COMPLETE large receiving loss. Use fixed future reward chronology and the actual selected/control relation.
-2. Independently derive the full current for a variable or matching stable observation channel; determine whether its extra noise current can be paid without losing the source/fine contradiction.
+2. Test IRA18, keeping its terminal-ground dilation reaction and lower reference-age face together with the complete physical current. Existing frozen-prior countertests do not refute this native signed-prefix obligation.
 3. Test direct spatial communication from small full jump energy, genuine product births and physical transport, avoiding unsupported density, law-transfer or singular-trace assumptions.
-4. Root is checking finite-core/Krylov and fixed-future mechanisms against recorded obstructions. The HZ local diffusion theorem is not a stable-jump theorem; no external closure is imported.
+4. Combine new dynamic-average, same-field velocity and conditional count estimates only at their proved scopes. In particular a receiving future-work potential is not instantaneous receiving curvature. The HZ local diffusion theorem is not a stable-jump theorem; its scope was rechecked and no external closure was imported.
 
 ## Worker ownership
 

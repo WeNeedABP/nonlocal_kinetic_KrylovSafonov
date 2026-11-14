@@ -11,6 +11,8 @@ Recovered exact sources and written audits are catalogued in the
 
 **Target unresolved.** TSP reduces the exact native covariance to pure spatial observation translations, paying the auxiliary velocity shift by an arbitrarily small fraction of the physical square plus structural risk. MSO gives a complete matching stable-reference current with coevolving terminal weight, the same native fine budget, and a positive literal source face. Its remaining covariance is open. VGF and CMC refute specified generic current bounds; JAO and RCG give precise amplitude/control limitations. None is a target counterexample. Every source and review has its current Git blob hash in the [new index](research/2026-11-14-continuation/SOURCE_INDEX.md).
 
+The second milestone adds checked SAME-field velocity regularization (VSC/VSR/SVS), original-ground and literal source work (VWT/PSW), genuine-event maximal estimates (PSM/ASM), arbitrary-stopping fidelity for a distinct dynamic average (DAF), and conditional normalized count work from a two-sided same-reward gap (NCG). IRA introduces an infinite reference-velocity-age mixture with a constant fine budget and an exact critical current. Its signed covariance plus terminal-ground reaction is still unpaid; IRA18 is conditional. DGW and LGR are written follow-up candidates awaiting root review. No source or field is silently substituted into another result.
+
 ## New natural-law route
 
 - **NLA v2:** counted gray-stop and full receiving estimates survive linearly.
@@ -235,4 +237,4 @@ PRC-T v1 and NTS v1/v2 remain byte-exact in versions/. Source and audit files ar
 
 The exact dynamic transport calculation returns the weighted risk endpoint balance; it does not prove a dissipative sign. See [the final sign check](research/2026-11-13-continuation/notes/final_dynamic_transport_risk_identity_and_nonclosure.md), blob 2170e8d1ddc908a99320fff397189c8e05f7ad7f. The exact small-mark PCC6 obligation remains unproved. The original local audit was recovered byte-exact; all known research notes are preserved.
 
-The authorized eight-hour window ended at the fixed 17:14:57 UTC deadline; closing clock 2026-11-13 17:15:06 UTC. The target remains unresolved and the next executable obligation is PCC6. The final checkpoint records publication and local-checkout status.
+Historical 13 November window: its authorized eight hours ended at the fixed 17:14:57 UTC deadline; closing clock 2026-11-13 17:15:06 UTC. The NEW active 14 November window and its fixed deadline are recorded at the top of this file and in the current checkpoint. PCC6 and the new precisely stated alternatives remain open.

@@ -19,7 +19,9 @@ Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded 
 
 ## Strongest supported progress
 
-**14 November:** TSP now pays the auxiliary velocity-observation shift and isolates the remaining covariance in the spatial observation direction, with the same posterior and all receivers. MSO supplies an exact matching stable-reference observation with native source and fine faces. VGF/CMC/JAO test and exclude specific prior-independent observation-current shortcuts. These are reviewed auxiliary results; the native signed spatial covariance remains open. [Exact new sources and audits](research/2026-11-14-continuation/SOURCE_INDEX.md).
+**14 November:** TSP/SBO isolate the spatial covariance. VSC/VSR/SVS now pay exact velocity regularization, full curvature and independent stable-age variation at original senders. VWT/PSW extend this to original-ground and literal source work; PSM/ASM give simultaneous bounds at genuine reset faces. DAF gives arbitrary-stopping fidelity for a different dynamic-average field. NCG strengthens counted work to a conditional same-reward gap. All have scoped written reviews. [Exact sources and audits](research/2026-11-14-continuation/SOURCE_INDEX.md).
+
+**IRA** supplies a new infinite reference-velocity-age experiment with a constant fine budget and genuine source floor. Its upper age boundary cancels exactly; its terminal-ground dilation reaction is retained. The new critical signed-prefix criterion IRA18 is **unproved**. MSO remains an alternative exact reference experiment; VGF/CMC/JAO exclude specified generic shortcuts, not the target.
 
 **NLA/NGB/NKT** supply same-law native fields, linear fidelity and full paid work. **STB** gives a CONSTANT fine budget for bounded velocity-only sources with exponentially shrinking ages.
 
@@ -31,7 +33,7 @@ Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded 
 
 ## Bottleneck and next concrete action
 
-Prove **PCC6** for the SAME native population, posterior and full physical receivers, using the fixed future reward and source chronology. Constants depending on the fixed observation width may multiply vanishing native errors; the risk clock must satisfy the stated structural requirement.
+Prove **PCC6/SBO14**, or **IRA18** with its actual lower face and terminal-ground reaction, using the fixed future reward and source chronology. The new dynamic-average/count estimates are being tested in these exact currents. The velocity score and arbitrary-stopping fidelity currently belong to different fields; combining them requires a proof. Fixed-floor constants may multiply vanishing native errors, not an uncontrolled risk clock.
 
 Alternatively pay the **TWR7/TWR12** lower-age source potential together with its SAME-W phase tail and the actual accumulated-source current. **PRC-T/BUI/HWT-D** now justify the actual time-active binary-posterior transport test; **NTS** pays the harmonic-posterior time score. These are fixed-floor estimates. **HOS** explains the remaining absolute time-variation occupation gap.
 

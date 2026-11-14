@@ -91,3 +91,96 @@ SOURCE_HASH: `83e34da583dde56202973eb690de5a2c28e88774`
 SUMMARY: Scoped written reconstruction of the exact source version named in the audit; its verdict does not establish the original target.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: See the frozen candidate hash and excluded scope in the audit.
 READ_NEXT: Most fragile step and scope limits.
+
+## Second continuation milestone: regularization, actual event faces and a critical reference-age route
+
+### SBO
+FILE: [notes/spatial_ballistic_observation_retains_source_and_fine_closure.md](notes/spatial_ballistic_observation_retains_source_and_fine_closure.md)
+SOURCE_HASH: `788fb00422363ef647e102acf5cb263df3f57cf8`
+SUMMARY: CHECKED. Removing the auxiliary velocity output gives a new spatial posterior with the same positive source and constant fine budget. Its exact purely spatial covariance criterion remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Reviews: [audits/root_audit_spatial_ballistic_observation.md](audits/root_audit_spatial_ballistic_observation.md), `7f974f1e56a276fd4a87f0b388c3a28c56f78547`.
+READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
+
+### VSC
+FILE: [notes/native_velocity_smoothing_current_paid_at_original_senders.md](notes/native_velocity_smoothing_current_paid_at_original_senders.md)
+SOURCE_HASH: `0e8dbfa7bfd2da5b545a44c4989a5ad0b2361f6d`
+SUMMARY: CHECKED. Frozen-row Student convolution has a scale-uniform kernel bound by the stable mark density. Its centered SAME-field current and full receiving binary fidelity are paid at original senders. No hybrid kinetic occupation is substituted.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Reviews: [audits/independent_audit_native_student_velocity_regularization.md](audits/independent_audit_native_student_velocity_regularization.md), `9f55c897dfa6bff6e937a3fa4fa726aff8ea324a`.
+READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
+
+### VSR
+FILE: [notes/student_velocity_regularization_preserves_native_curvature.md](notes/student_velocity_regularization_preserves_native_curvature.md)
+SOURCE_HASH: `287c446373a1c18052956a1c3f581ec515f55706`
+SUMMARY: CHECKED. Positive velocity regularization preserves full centered curvature under its convolved ground. Its relative velocity derivatives are bounded by the binary loss at the displayed smoothing scale.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Reviews: [audits/independent_audit_native_student_velocity_regularization.md](audits/independent_audit_native_student_velocity_regularization.md), `9f55c897dfa6bff6e937a3fa4fa726aff8ea324a`.
+READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
+
+### SVS
+FILE: [notes/exact_stable_velocity_smoothing_and_native_age_derivative.md](notes/exact_stable_velocity_smoothing_and_native_age_derivative.md)
+SOURCE_HASH: `9dce9829c633bccbe2fe62fb62fa0976eafd9fa4`
+SUMMARY: CHECKED. Self-contained Gaussian subordination extends VSC/VSR to the exact stable velocity semigroup for every order. Its independent reference-age derivative has a linear original-sender budget without inverse-age loss.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Reviews: [audits/root_audit_exact_stable_velocity_smoothing.md](audits/root_audit_exact_stable_velocity_smoothing.md), `0478ad626db295076017c92cd858bc13bb349dac`.
+READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
+
+### VWT
+FILE: [notes/velocity_regularization_original_ground_and_linear_weak_transport.md](notes/velocity_regularization_original_ground_and_linear_weak_transport.md)
+SOURCE_HASH: `d3409471c116cdc61cd6f310fcf0deee84278c2b`
+SUMMARY: CHECKED. Full first-increment estimates return the regularized field to the original natural ground, with explicit constant/logarithmic/power scale losses. Actual source value, full bracket and fixed-smooth-test transport are paid linearly. No absolute transport norm is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Reviews: [audits/root_audit_original_ground_regularization_and_source_work.md](audits/root_audit_original_ground_regularization_and_source_work.md), `309ac813b9f61b5981dc6995300f489a7bf6e534`.
+READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
+
+### PSW
+FILE: [notes/smoothed_field_pointwise_curvature_and_literal_source_work.md](notes/smoothed_field_pointwise_curvature_and_literal_source_work.md)
+SOURCE_HASH: `92364577a92b7b8071714e253fb1ef6ed742b162`
+SUMMARY: CHECKED. Full smoothed-field curvature is bounded pointwise by l^(-sigma) times its binary loss. Thus original-ground action and complete jump bracket are paid at literal product-source faces. The unsmoothed receiving curvature and transport trace remain different.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Reviews: [audits/root_audit_original_ground_regularization_and_source_work.md](audits/root_audit_original_ground_regularization_and_source_work.md), `309ac813b9f61b5981dc6995300f489a7bf6e534`.
+READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
+
+### PSM
+FILE: [notes/product_reset_sampling_maximal_fidelity_for_regularized_fields.md](notes/product_reset_sampling_maximal_fidelity_for_regularized_fields.md)
+SOURCE_HASH: `a587239eee669bbd9123bab553df0b750a4c59f7`
+SUMMARY: CHECKED. The conditional future-work potential and the complete even/product channel give linear maximal fidelity at all genuine product reset events for a predictable smoothing schedule. Arbitrary physical stopping traces of the instantaneous regularization are excluded.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Reviews: [audits/independent_audit_product_reset_maximal_fidelity.md](audits/independent_audit_product_reset_maximal_fidelity.md), `31606f7f31f264d0c4a9ae688c4ad6510fe1f702`.
+READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
+
+### ASM
+FILE: [notes/all_scale_velocity_maximal_fidelity_at_genuine_reset_events.md](notes/all_scale_velocity_maximal_fidelity_at_genuine_reset_events.md)
+SOURCE_HASH: `60f46a1d6afe6bb205926132b61e9d1cfcc52b2e`
+SUMMARY: CHECKED. Local weighted maximal estimates and a full-tail L1 bound control every bounded Student scale or stable age at every genuine product/birth event, including postmark scale choice. Threshold probabilities and p>1 maximal moments are linear; a first-moment logarithm is retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Reviews: [audits/independent_audit_all_scale_reset_maximal_fidelity.md](audits/independent_audit_all_scale_reset_maximal_fidelity.md), `313cceb5b634c60473857fe9acfaaed5b7e7567e`.
+READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
+
+### DAF
+FILE: [notes/native_dynamic_average_has_arbitrary_stopping_fidelity.md](notes/native_dynamic_average_has_arbitrary_stopping_fidelity.md)
+SOURCE_HASH: `5ab9e7347759e0ceb81538c13a290a2d068fc5f6`
+SUMMARY: CHECKED with notation clarification. The actual dynamic average of a velocity regularization is pointwise close to F by its future-work gap. It has arbitrary-stopping and simultaneous-parameter near-bit fidelity. The velocity derivative estimate is not transferred to this different field.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Reviews: [audits/root_audit_dynamic_average_stopping_fidelity.md](audits/root_audit_dynamic_average_stopping_fidelity.md), `61b599c1f60ab071016a358057dc21337281c838`; [audits/author_clarification_dynamic_average_moment_notation.md](audits/author_clarification_dynamic_average_moment_notation.md), `159cec391814cfbe11c3da246c0e44765b04a55e`.
+READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
+
+### NCG
+FILE: [notes/conditional_two_sided_gap_pays_normalized_final_counts.md](notes/conditional_two_sided_gap_pays_normalized_final_counts.md)
+SOURCE_HASH: `6ab5fe9211e61239379e37d3895fc1ce0b2e60d1`
+SUMMARY: CHECKED. The upper-minus-lower envelope for the SAME reward bounds future full curvature conditionally from every state, including normalized exponential final counts and actual receiving future-work potentials. The same original control radius is retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Reviews: [audits/root_audit_conditional_normalized_count_gap.md](audits/root_audit_conditional_normalized_count_gap.md), `223e09f3ce368299ca2ac8d1c3a8022249d893cc`.
+READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
+
+### IRA
+FILE: [notes/infinite_reference_age_mixture_and_critical_ground_reaction.md](notes/infinite_reference_age_mixture_and_critical_ground_reaction.md)
+SOURCE_HASH: `7efbe8391d8029c7603886bca2c22c2c7f0bf4b5`
+SUMMARY: CHECKED auxiliary construction and conditional implication. An infinite independent velocity-age mixture with terminal velocity weight retains a constant native fine budget and source floor. Its exact current removes the upper age face but keeps a terminal-ground dilation reaction. IRA18 is the new UNPROVED critical signed-prefix criterion.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Reviews: [audits/covariance_audit_infinite_reference_age_mixture.md](audits/covariance_audit_infinite_reference_age_mixture.md), `ebf58f6e42f316835b57dc2f2dcacd05c60f0fe0`.
+READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
+
+### DGW
+FILE: [notes/dynamic_average_generator_and_weak_velocity_work.md](notes/dynamic_average_generator_and_weak_velocity_work.md)
+SOURCE_HASH: `0e483b4b2d69e95a7c42f7e25258e30154634779`
+SUMMARY: WRITTEN; root audit pending. Gives extended-generator and full-square work for DAF, plus weak velocity receiving variation through complementary Bellman majorants. Later uniform-scale telescope improvements are being written separately. No velocity score or A_gG is claimed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Independent review pending; do not treat this status as a target theorem.
+READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
+
+### LGR
+FILE: [notes/logarithmic_terminal_weight_fine_budget_and_sharp_reaction_test.md](notes/logarithmic_terminal_weight_fine_budget_and_sharp_reaction_test.md)
+SOURCE_HASH: `ea96b762f3e149070b11a179da878d81ca5f87e4`
+SUMMARY: WRITTEN; root audit pending. Logarithmic terminal tails preserve the IRA fine budget by a direct tail estimate. A scoped frozen Cauchy test identifies the additional ground-reaction exponent; it is not a native signed-prefix or target counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Independent review pending; do not treat this status as a target theorem.
+READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
