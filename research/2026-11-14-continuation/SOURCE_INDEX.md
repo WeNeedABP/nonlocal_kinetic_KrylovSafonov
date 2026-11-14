@@ -174,13 +174,95 @@ READ_NEXT: Displayed theorem, exact source/receiver or current identity, and fin
 ### DGW
 FILE: [notes/dynamic_average_generator_and_weak_velocity_work.md](notes/dynamic_average_generator_and_weak_velocity_work.md)
 SOURCE_HASH: `0e483b4b2d69e95a7c42f7e25258e30154634779`
-SUMMARY: WRITTEN; root audit pending. Gives extended-generator and full-square work for DAF, plus weak velocity receiving variation through complementary Bellman majorants. Later uniform-scale telescope improvements are being written separately. No velocity score or A_gG is claimed.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Independent review pending; do not treat this status as a target theorem.
+SUMMARY: CHECKED. Gives extended-generator and full-square work for DAF, plus linear weak velocity receiving variation for mark powers beta>sigma. DGS below improves its crude inverse-age generator bound. No velocity score or A_gG is claimed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review: [audits/root_audit_dynamic_average_telescope_and_recent_sources.md](audits/root_audit_dynamic_average_telescope_and_recent_sources.md), `01b689c0e4ee2965324a7ee920a899ef33971a20`. No target closure.
 READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
 
 ### LGR
 FILE: [notes/logarithmic_terminal_weight_fine_budget_and_sharp_reaction_test.md](notes/logarithmic_terminal_weight_fine_budget_and_sharp_reaction_test.md)
 SOURCE_HASH: `ea96b762f3e149070b11a179da878d81ca5f87e4`
-SUMMARY: WRITTEN; root audit pending. Logarithmic terminal tails preserve the IRA fine budget by a direct tail estimate. A scoped frozen Cauchy test identifies the additional ground-reaction exponent; it is not a native signed-prefix or target counterexample.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inherited inputs and excluded conclusions are stated in the source. Independent review pending; do not treat this status as a target theorem.
+SUMMARY: CHECKED. Logarithmic terminal tails preserve the IRA fine budget by a direct tail estimate. A scoped frozen Cauchy test identifies the additional ground-reaction exponent; it is not a native signed-prefix or target counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review: [audits/root_audit_logarithmic_terminal_weight.md](audits/root_audit_logarithmic_terminal_weight.md), `1c01e54a78cc8a6ab62e62e1ad5a7e7e98ea4df9`. No target closure.
 READ_NEXT: Displayed theorem, exact source/receiver or current identity, and final remaining-obligation section.
+
+## Third continuation milestone: complete physical current and genuine source interfaces
+
+### RKP
+
+FILE: [notes/reference_kernel_supersolution_pays_complete_physical_current.md](notes/reference_kernel_supersolution_pays_complete_physical_current.md)
+SOURCE_HASH: `d2e192bdf1acc218c770f314434f07260a7b53a8`
+SUMMARY: CHECKED. The infinite-age kernel has enough incoming logarithmic mass to pay the COMPLETE frozen physical current by C R+C L_a/(a z). A fixed structural age acceleration absorbs that face cost. Only the terminal-ground signed reaction remains.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviews: [audits/independent_audit_reference_kernel_supersolution.md](audits/independent_audit_reference_kernel_supersolution.md), `17b8742ce0d77af2cd44b642c8a2c99999e66867`. Exact input versions and remaining obligations are stated in the source.
+READ_NEXT: Exact current or source identity and final scope section.
+
+### RKR
+
+FILE: [notes/reference_kernel_bound_with_retained_physical_dissipation.md](notes/reference_kernel_bound_with_retained_physical_dissipation.md)
+SOURCE_HASH: `bab46f6afa2c623590d1bcb012530cd2bbad71a4`
+SUMMARY: CHECKED. Reserve a constant stable core and apply RKP to the still elliptic residual. This retains lambda_0/(4 Lambda_0) of the full small square and lambda_0/(2 Lambda_0) of the large receiving loss, with the SAME posterior. RKR10 is the narrowed OPEN signed-prefix obligation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviews: [audits/root_audit_reference_current_retained_dissipation.md](audits/root_audit_reference_current_retained_dissipation.md), `3aedfdd56a0eb49c2e1f9948210f1e678dac43c0`. Exact input versions and remaining obligations are stated in the source.
+READ_NEXT: Exact current or source identity and final scope section.
+
+### DGS
+
+FILE: [notes/dynamic_average_signed_time_telescope_and_scale_derivative.md](notes/dynamic_average_signed_time_telescope_and_scale_derivative.md)
+SOURCE_HASH: `a83e01c97a39d8a8b9fe012d2f33c076008c6418`
+SUMMARY: CHECKED. A positive supermartingale time-drop telescope gives uniform conditional absolute generator work and full square for matched dynamic averages, plus O(delta W) mismatch and paid diagnostic parameter derivatives. Exact horizon rectangles are distinguished from arbitrary diagonals.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviews: [audits/root_audit_dynamic_average_telescope_and_recent_sources.md](audits/root_audit_dynamic_average_telescope_and_recent_sources.md), `01b689c0e4ee2965324a7ee920a899ef33971a20`. Exact input versions and remaining obligations are stated in the source.
+READ_NEXT: Exact current or source identity and final scope section.
+
+### NCT
+
+FILE: [notes/adaptive_student_channels_and_maximal_future_potential_transfer.md](notes/adaptive_student_channels_and_maximal_future_potential_transfer.md)
+SOURCE_HASH: `9b23fb066a3b466bf412bba2e0d57dbf05e37aef`
+SUMMARY: CHECKED revised source. Conditional future potentials bounded by the same two-sided gap transfer through normalized actual count weights and adaptive genuine Student channels. A separate direct maximal receiving inequality applies to every nonnegative field dominated by Psi. Instantaneous receiving work is excluded.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviews: [audits/independent_audit_adaptive_potential_transfer.md](audits/independent_audit_adaptive_potential_transfer.md), `ea455aaf3a7cb083c3b5b2cdabb905796adaa719`. Exact input versions and remaining obligations are stated in the source.
+READ_NEXT: Exact current or source identity and final scope section.
+
+### RDI
+
+FILE: [notes/maximal_dynamic_mismatch_on_actual_recent_sources.md](notes/maximal_dynamic_mismatch_on_actual_recent_sources.md)
+SOURCE_HASH: `9fb5f3f16250a8f5f2550ab6a57bdb02332512f2`
+SUMMARY: CHECKED twice. The parameter fundamental theorem constructs ONE maximal mismatch field with future potential C D Psi. Actual receiver descendants with age density <=C/h pay its value by C(D/h)d_j. It gives simultaneous strong first-moment velocity fidelity there; no instantaneous O(D) face is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviews: [audits/root_audit_dynamic_average_telescope_and_recent_sources.md](audits/root_audit_dynamic_average_telescope_and_recent_sources.md), `01b689c0e4ee2965324a7ee920a899ef33971a20`; [audits/independent_audit_maximal_recent_dynamic_mismatch.md](audits/independent_audit_maximal_recent_dynamic_mismatch.md), `fb451f7eebb6ba3ac8388ad390283f4c380f6ca1`. Exact input versions and remaining obligations are stated in the source.
+READ_NEXT: Exact current or source identity and final scope section.
+
+### RTC v2
+
+FILE: [notes/recent_kinetic_test_trace_and_parent_receiver_commutator.md](notes/recent_kinetic_test_trace_and_parent_receiver_commutator.md)
+SOURCE_HASH: `ec6712b02bd0f94f0a9b5f770a103e21e443eff4`
+SUMMARY: CHECKED corrected version. Fixed-test kinetic transport of H_u on actual recent descendants is paid with explicit h/u costs. The full instantaneous source identity retains the parent source S^par, time-dependent receiving kernel, original-parent generator, endpoints, and parent/receiver velocity commutator. The last commutator is unpaid.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviews: [audits/root_audit_recent_transport_and_capacity_interface.md](audits/root_audit_recent_transport_and_capacity_interface.md), `96933861dd0611afe6b9b3fb59bb56ee8ea7ceb7`. Exact input versions and remaining obligations are stated in the source.
+READ_NEXT: Exact current or source identity and final scope section.
+
+### TGS
+
+FILE: [notes/terminal_ground_reaction_is_a_genuine_finite_source_face.md](notes/terminal_ground_reaction_is_a_genuine_finite_source_face.md)
+SOURCE_HASH: `68af9ef1ce1eaaeb3cc2671706463ecf7b1463e5`
+SUMMARY: CHECKED. The positive original terminal-ground reaction is dominated by two fixed finite actual even receiving channels. Complementary bit envelopes extend through the entire reward strip and pay actual descendant decoder fidelity. The inverse-age instantaneous posterior trace remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviews: [audits/independent_audit_terminal_ground_source_realization.md](audits/independent_audit_terminal_ground_source_realization.md), `a8d0252ebd41625234bc72562de48726e6991b39`. Exact input versions and remaining obligations are stated in the source.
+READ_NEXT: Exact current or source identity and final scope section.
+
+### CRF
+
+FILE: [notes/compact_reference_cutoff_and_exact_feedback_source_frontier.md](notes/compact_reference_cutoff_and_exact_feedback_source_frontier.md)
+SOURCE_HASH: `90f2be565b9fe8606ec2d598baac9f15fae9e9c3`
+SUMMARY: CHECKED. A compact reference-increment cutoff preserves RKP and turns its reaction into a SAME-copy genuine source loss with a logarithmic convolution gain. Exact feedback births cancel it, but mass grows as z^kappa and the normalized coefficient leaves the native control ball. No fine closure for that population.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviews: [audits/root_audit_compact_reference_feedback.md](audits/root_audit_compact_reference_feedback.md), `0836276a0d703da06dd28088c2295da2ad41ed97`. Exact input versions and remaining obligations are stated in the source.
+READ_NEXT: Exact current or source identity and final scope section.
+
+### NPR
+
+FILE: [notes/nonlinear_control_radius_renewal_and_spatial_capacity.md](notes/nonlinear_control_radius_renewal_and_spatial_capacity.md)
+SOURCE_HASH: `84b245884b664fa526b8b8aeb2058770025486d3`
+SUMMARY: CHECKED conditional interface and scoped local countertest. Uniform larger-radius power fidelity for all fixed-strip spatial rewards is equivalent to a time-retaining spatial occupation-capacity comparison. A concave power of the old gap alone cannot enlarge its radius. A native integrated comparison remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Reviews: [audits/root_audit_recent_transport_and_capacity_interface.md](audits/root_audit_recent_transport_and_capacity_interface.md), `96933861dd0611afe6b9b3fb59bb56ee8ea7ceb7`. Exact input versions and remaining obligations are stated in the source.
+READ_NEXT: Exact current or source identity and final scope section.
+
+### KAM
+
+FILE: [notes/kinetic_amplitude_mixture_exact_ground_and_sender_audit.md](notes/kinetic_amplitude_mixture_exact_ground_and_sender_audit.md)
+SOURCE_HASH: `79d7cf5dec87690a383f1d46077b9c24eeed5901`
+SUMMARY: WRITTEN; root review pending. A joint kinetic amplitude mixture retains a precise terminal-ground reaction. Removing the sender ground gives tails too heavy for the existing native domination. No reaction-free kinetic mixture is claimed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent review pending. Exact input versions and remaining obligations are stated in the source.
+READ_NEXT: Exact current or source identity and final scope section.

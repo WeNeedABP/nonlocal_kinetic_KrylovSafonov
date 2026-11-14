@@ -15,6 +15,7 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. New authorized research 
 - The explicit newly authorized PROJECT_WINDOW_BUDGET of 10 hours controls the launch's repeated four-hour prose. This deadline remains fixed across resumptions of THIS run. Earlier windows are historical.
 - Actual capabilities: filesystem, computation, GitHub connector, external primary-source retrieval, clock, and three parallel research workers. No background continuation after the final response is promised.
 - First milestone published and independently read back on remote `main`: `f9891a8008dca05c811d2065d9b57304bad6bb26`, tree `64758e60e6ba0d47b5a4fd136e9ec33a59b00b97`. The commit was created at 10:30:09 UTC; the remote head was verified at 10:33:29 UTC. All non-navigation historical blobs were preserved. The local sparse index, exact commit object, `main` and `origin/main` were synchronized to that commit without altering newer worker files. Later research remains in progress and may be uncommitted.
+- Second milestone published on remote `main`: `5792d4543f77fb7344687518d74e3676acc53fa1`, tree `feca7fe5da8896da013d0553c349b977ebcd2170`; created at 11:35:22 UTC and verified at 11:35:31 UTC. All 6,383 blobs were checked against the prior complete tree plus the exact 27-path snapshot; unrelated historical contents were preserved. The local exact commit/index and tracking refs were synchronized. Later worker notes and this publication record remain active work for a subsequent commit.
 
 ## Exact authority and contract
 
@@ -45,20 +46,26 @@ Exact proofs, hashes and written reviews: [current source index](research/2026-1
 
 ## Active work and exact obligations
 
-### Second milestone (active work, clock 11:33:20 UTC)
+### Third milestone preparation (active work, clock 12:27:09 UTC)
 
-Elapsed time at this observed clock is 1 hour 46 minutes 51 seconds. The fixed deadline is unchanged and research continues; this is not an execution boundary.
+Elapsed time at this observed clock is 2 hours 40 minutes 40 seconds. The fixed deadline is unchanged and research continues; this is not an execution boundary.
 
 - VSC/VSR/SVS: exact Student and stable velocity regularizations preserve original-sender curvature and receiving fidelity; independent stable-age variation is linear. VWT/PSW: original-ground action, full bracket, fixed-test transport and literal source work are checked.
 - PSM/ASM: genuine product/reset faces have simultaneous maximal fidelity, including all scales in a fixed bounded family. DAF: a DIFFERENT native dynamic-average field has arbitrary-stopping fidelity. No velocity score is transferred to that field.
 - NCG: the SAME reward's upper/lower gap controls full curvature conditionally from every starting phase, with normalized exponential count weights and honest receiving future-work potentials. The original control radius is retained.
-- IRA: a new infinite independent velocity-reference-age mixture has a genuine source floor and a CONSTANT fine budget. Its complete current has coefficient-one critical clock, a negative lower-age face, and an explicit signed terminal-ground reaction. IRA18 would close this route but is UNPROVED. Its construction and conditional implication have an independent written audit.
-- DGW and LGR are written candidates pending root audit. Uniform dynamic-average telescoping and predictable count extensions are being developed in separate files. Exact available hashes and scope restrictions are in the current source index.
+- IRA/RKP/RKR: the infinite velocity-reference experiment retains its genuine source and CONSTANT fine budget. The COMPLETE physical current is now paid by its lower-age face, with fixed portions of both physical negative forms retained. The narrowed terminal-ground signed-prefix criterion RKR10 is UNPROVED. These exact versions have independent written audits.
+- TGS: the positive terminal reaction is dominated by two fixed finite genuine receiving sources. Their actual descendants have linear sharp-decoder fidelity through the whole future reward strip. This does not pay the instantaneous posterior trace with factor 1/(tau z).
+- CRF: a compact reference-increment cutoff has the same physical-current bound. Its reaction is dominated by a SAME-copy actual source with a logarithmic convolution gain. Feedback births cancel it exactly, but their mass is z^kappa and normalization adds kappa/(tau z) to the clock. The added intensity leaves the fixed native control ball. No fine closure for that population is known.
+- DGW/DGS: the actual dynamic average has an age-uniform integrated generator bound, full jump-square work, and O(delta d_j) occupation mismatch with the instantaneous smoothing. The signed time telescope and diagnostic parameter derivatives are checked.
+- NCT/RDI: a fixed nonnegative maximal mismatch field has conditional future potential C D Psi. Genuine Student receiving and actual age-h descendants pay it by C(D/h)d_j. One inverse horizon factor is paid on a fixed band with D<=c h r. No instantaneous O(D) receiver value or arbitrary parameter generator is inferred.
+- RTC v2: a fixed-test kinetic trace on actual recent descendants is paid, with all h/u factors. The root audit found an omitted parent-birth scope in v1; v2 retains S^par in the source derivative and Duhamel commutator. The separate instantaneous parent/receiver transport term remains open.
+- LGR and NPR are checked at their auxiliary scopes. NPR equates a proposed nonlinear larger-radius fidelity theorem for all spatial rewards with a physical-time-retaining spatial occupation capacity comparison. Power loss alone cannot be inserted in the linear native fine budget.
+- KAM records a joint kinetic amplitude-mixture candidate with its terminal reaction and sender-ground obstruction; root review remains pending. The workers are pursuing the spatial-only HZ jump interface and native source chronology. The inherited VS/PTC/OST slab, terminal concentration and time-erased density results were recovered; they are existing inputs, not new claims.
 
 1. Prove PCC6 on every required prefix for the SAME native population/posterior, with structural risk clock, retained half small square and COMPLETE large receiving loss. Use fixed future reward chronology and the actual selected/control relation.
-2. Test IRA18, keeping its terminal-ground dilation reaction and lower reference-age face together with the complete physical current. Existing frozen-prior countertests do not refute this native signed-prefix obligation.
+2. Prove RKR10 for the terminal-ground reaction with its actual lower face and retained physical dissipation. The complete physical current is already paid by RKP/RKR. TGS/CRF now supply concrete receiving-source formulations, with their trace/mass costs retained. Existing frozen-prior countertests do not refute this native obligation.
 3. Test direct spatial communication from small full jump energy, genuine product births and physical transport, avoiding unsupported density, law-transfer or singular-trace assumptions.
-4. Combine new dynamic-average, same-field velocity and conditional count estimates only at their proved scopes. In particular a receiving future-work potential is not instantaneous receiving curvature. The HZ local diffusion theorem is not a stable-jump theorem; its scope was rechecked and no external closure was imported.
+4. Combine DGS/NCT/RDI/RTC only at their proved source and parameter scopes. In particular a receiving future-work potential is not instantaneous receiving curvature or transport. The HZ local diffusion theorem is not a stable-jump theorem; its spatial-only forcing mechanism is being examined afresh, and no external closure has been imported.
 
 ## Worker ownership
 
