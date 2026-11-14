@@ -25,6 +25,8 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. New authorized research 
 
 - Seventh milestone published on remote `main`: `9c3650b9d6083b1bc23c0b2736041c1247703d4d`, tree `9c73d193883ac65ffb04a8df91aaf9ba50e0e75e`; created at 17:00:51 UTC and verified at 17:00:57 UTC. All 6,484 blobs were checked against the prior complete tree plus the exact 22-path snapshot. The local exact commit, sparse index and tracking refs were synchronized without rewriting working files. The unfinished amplitude-probe script/results were deliberately excluded for their pending scope note and quadrature check. This publication record and subsequent work remain active changes. The fixed deadline is still 19:46:29 UTC.
 
+- Eighth milestone published on remote `main`: `4c4f9d0653af4f124c9906e3f9e17a2c43399a7a`, tree `a90d9bde14d55dc1c6660feea672e36ab62e4499`; created at 17:36:41 UTC and verified at 17:36:49 UTC. All 6,503 blobs were checked against the prior complete tree plus the exact 23-path snapshot, preserving unrelated history. The local exact commit, complete sparse index and tracking refs were synchronized without rewriting working files. The checked amplitude diagnostic and refinement are included. This publication record and subsequent research remain active changes; the fixed deadline is still 19:46:29 UTC.
+
 ## Exact authority and contract
 
 Authoritative source: `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, marked block below; also `docs/research/TARGET.md`, blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`.
@@ -53,6 +55,59 @@ Exact proofs, hashes and written reviews: [current source index](research/2026-1
 - **JAO** proves a sharp amplitude spectral threshold B_sigma>sigma+1 and an endpoint-diagonal Markov-ordering obstruction. **RCG** identifies the exact consumed robust-control radius. Their scoped written reviews found no gap; neither is a closing estimate.
 
 ## Active work and exact obligations
+
+### Ninth milestone preparation (active work, clock 18:22:48 UTC)
+
+Measured elapsed time: 8 hours 36 minutes 19 seconds. The fixed deadline
+is 19:46:29 UTC. This is a resumable research save, not an execution
+boundary. No complete candidate exists and research continues.
+
+- MCF proves the complete constant fine budget for its specified paired
+  mean-cost-gated physical replacement. The current retains the rejected
+  reaction. PCL proves an actual common-focal pair cost at least
+  c min(z,M-z), including unbounded starting velocities and full tails.
+  Hence the gate rejects every pair on a long central range for horizons
+  with bounded initial cost. PCA pays only the accepted reaction. Uniform
+  deaths, acceptance normalization and the old mean event clock cannot
+  silently restore the ungated gain.
+- FCF gives two common fine-cost correctors with exact ORIGINAL-law
+  generators and O(1/N) ordinary full-square work. Its ratio-denominator
+  bracket is paid. The literal receiver separation is z/N, and the
+  resulting N^2 Gamma/z^3 singular trace is unpaid. A two-prefix field
+  replacement is legal with its explicit O(M/N+sqrt(exp(M)/N)) error;
+  it does not supply a signed receiver identity. FCF is not the earlier
+  compact-feedback note CFC.
+- ACP proves all-scale likelihood spread for singular product Cantor
+  priors and uniform smooth approximations. SAC proves a constant
+  fixed-velocity-label amplitude budget for strongly separated spatial
+  self-similar product priors. SMT extends it with a spatial martingale
+  tail cost. SAT retains complete velocity tails. SCT proves sublinear
+  logarithmic-prefix loss for every FIXED L2 phase label and arbitrary
+  velocity probability, with an explicit finite-depth bound for bounded
+  labels. No uniform rate for native changing coefficients is supplied.
+- DRC rules out an extra rare-color logarithmic reaction discount from
+  the reference kernel alone. The exact squared posterior and all
+  kernel tails are retained; the priors are frozen, not native.
+- The product-Cantor fixed-label numerical probe and its quadrature/FFT
+  refinements are complete, with a scope note and raw data. The finite
+  diagnostic is consistent with SAC, which supplies the actual proof.
+  The separate joint-phase-label matrix experiment and its saved-matrix
+  audit are also complete: common age floors, one fixed coefficient and
+  infinite Cantor residual factors are retained. The limited refinement
+  identifies no growing-loss mechanism. It is diagnostic evidence, not
+  a theorem or a native-law example.
+
+Next executable research action: use FCF in the actual signed RKR10
+receiving transport/collision ledger, retaining its normalization and
+all parent/receiver terms; seek a cancellation that avoids the exposed
+singular trace. A new coupled concave-cost identity and its moving
+future-window endpoint are being investigated, not yet claimed here.
+In parallel, test whether a fixed-prior qualitative amplitude argument
+can go beyond the self-similar product theorem. The gamma>1 fine face and
+infinite coefficient-mark integration remain explicit BSD obligations.
+
+The exact target block below is unchanged. All historical notes and
+supporting arguments are preserved. Root owns navigation and publication.
 
 ### Eighth milestone preparation (active work, clock 17:35:23 UTC)
 

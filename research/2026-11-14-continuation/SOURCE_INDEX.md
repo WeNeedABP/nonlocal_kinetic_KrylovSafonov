@@ -716,3 +716,152 @@ SUMMARY: Exploratory finite Cauchy-mixture amplitude computation; seeded inputs 
 FILE: [notes/amplitude_gap_discrete_probe_refinement.json](notes/amplitude_gap_discrete_probe_refinement.json)
 SOURCE_HASH: `fdfe8c3f79795c02683a34cfb6039b43ed461a00`
 SUMMARY: Exploratory finite Cauchy-mixture amplitude computation; seeded inputs and quadrature refinement retained. Numerical optimization and matrix eigenvalue bounds are not certified proofs. Independent two-atom calibration is recorded in the FCA/CVE root audit.
+
+## Ninth continuation milestone: complete fine-cost gates and self-similar amplitude theorems
+
+### MCF
+FILE: [notes/mean_cost_gated_balanced_replacement_preserves_complete_native_fine_budget.md](notes/mean_cost_gated_balanced_replacement_preserves_complete_native_fine_budget.md)
+SOURCE_HASH: `6089f1d8d659daccad4dc4132495015b6910bfac`
+SUMMARY: CHECKED. Complete constant fine budget for the specified paired mean-cost-gated physical population, including full displacement tails. Mean source cost cancels uniform death cost. Rejected reaction remains.
+EXACT_REVIEW: [audits/independent_audit_mean_cost_gated_native_fine_transfer.md](audits/independent_audit_mean_cost_gated_native_fine_transfer.md), `745229ee9c4c388957e2c46f64c4c8caa90266bd`.
+READ_NEXT: Exact hypotheses, complete proof or numerical scope, and final unresolved obligations.
+
+### PCL
+FILE: [notes/common_focal_receiver_pair_has_a_positive_future_fine_cost.md](notes/common_focal_receiver_pair_has_a_positive_future_fine_cost.md)
+SOURCE_HASH: `220cbeaefadbd7f3d512ba72298355b5877ae06d`
+SUMMARY: CHECKED. Every actual opposite-color common-focal receiver pair costs at least c min(z,M-z). Full paths, arbitrary starting velocities and complete tails are retained. The cost gate has empty acceptance support on a long central range.
+EXACT_REVIEW: [audits/independent_audit_common_focal_future_fine_cost.md](audits/independent_audit_common_focal_future_fine_cost.md), `4e7c9f6908457bc9836e7c4c2ee49d20c4f96276`.
+READ_NEXT: Exact hypotheses, complete proof or numerical scope, and final unresolved obligations.
+
+### PCA
+FILE: [notes/cost_gate_has_a_uniform_accepted_reaction_budget.md](notes/cost_gate_has_a_uniform_accepted_reaction_budget.md)
+SOURCE_HASH: `6b5105fb505b8d4fa30fff5fbaebdf8870189ee1`
+SUMMARY: CHECKED corollary. The accepted reaction has a uniform weighted fine budget; it cannot be replaced by the entire reaction.
+EXACT_REVIEW: [audits/root_audit_fine_cost_gate_and_self_similar_extensions.md](audits/root_audit_fine_cost_gate_and_self_similar_extensions.md), `603f1aa8947b5e5ec634091c219b98d05b77c9ca`.
+READ_NEXT: Exact hypotheses, complete proof or numerical scope, and final unresolved obligations.
+
+### FCF
+FILE: [notes/common_fine_cost_correctors_and_their_original_law_work.md](notes/common_fine_cost_correctors_and_their_original_law_work.md)
+SOURCE_HASH: `a7308ded19b71a92defa07da448a2016c910e3e8`
+SUMMARY: CHECKED. Two common fine-cost fields have original-law O(1/N) ordinary full-generator and square work. The ratio denominator bracket is paid. Two-prefix replacement is legal with its explicit loss; z/N receiver separation leaves N^2 Gamma/z^3 unpaid. Distinct from earlier compact-feedback CFC.
+EXACT_REVIEW: [audits/independent_audit_common_fine_cost_correctors.md](audits/independent_audit_common_fine_cost_correctors.md), `bd63fb5c2e9e86562b4381a42017c52a3496bcec`.
+READ_NEXT: Exact hypotheses, complete proof or numerical scope, and final unresolved obligations.
+
+### ACP
+FILE: [notes/all_scale_likelihood_spread_for_product_cantor_priors.md](notes/all_scale_likelihood_spread_for_product_cantor_priors.md)
+SOURCE_HASH: `d84134762ced1ab9b6e4ea7f1757e5dbb52faf50`
+SUMMARY: CHECKED. All-scale bounded-likelihood phase spread for self-similar product priors and uniform smooth approximations. Singular conditional velocities show this premise does not imply a uniform conditional root-energy bound.
+EXACT_REVIEW: [audits/independent_audit_self_similar_amplitude_and_likelihood_spread.md](audits/independent_audit_self_similar_amplitude_and_likelihood_spread.md), `0793cbd629d45cb72439a184a1f0f15b1d393ba5`.
+READ_NEXT: Exact hypotheses, complete proof or numerical scope, and final unresolved obligations.
+
+### SAC
+FILE: [notes/self_similar_spatial_priors_have_a_fixed_velocity_label_amplitude_budget.md](notes/self_similar_spatial_priors_have_a_fixed_velocity_label_amplitude_budget.md)
+SOURCE_HASH: `db3b43fa486703db4441ba5622aa88b66d6ad825`
+SUMMARY: CHECKED. A constant full-age amplitude budget for bounded velocity labels under strongly separated self-similar spatial product priors. Coarse cylinder decoding and stable interval overlap are paid; smooth approximations are uniform. Gamma=1 only.
+EXACT_REVIEW: [audits/independent_audit_self_similar_amplitude_and_likelihood_spread.md](audits/independent_audit_self_similar_amplitude_and_likelihood_spread.md), `0793cbd629d45cb72439a184a1f0f15b1d393ba5`.
+READ_NEXT: Exact hypotheses, complete proof or numerical scope, and final unresolved obligations.
+
+### SMT
+FILE: [notes/self_similar_amplitude_budget_with_spatial_martingale_tail_energy.md](notes/self_similar_amplitude_budget_with_spatial_martingale_tail_energy.md)
+SOURCE_HASH: `84fb78795e74c6a8254fd4b95bbaf190688b0ddb`
+SUMMARY: CHECKED. Phase-label extension with explicit spatial martingale tail energy; terminal-label Jensen uses the same velocity gap operator. No generic finite tail-energy or gamma>1 claim.
+EXACT_REVIEW: [audits/independent_audit_self_similar_martingale_tail_amplitude.md](audits/independent_audit_self_similar_martingale_tail_amplitude.md), `06b731273530eb1b5e226e7113600346200ff36f`.
+READ_NEXT: Exact hypotheses, complete proof or numerical scope, and final unresolved obligations.
+
+### SAT
+FILE: [notes/self_similar_amplitude_budget_with_full_velocity_tails.md](notes/self_similar_amplitude_budget_with_full_velocity_tails.md)
+SOURCE_HASH: `da3d31300360dfcbabbcde65d896f8c6111dcdc1`
+SUMMARY: CHECKED. Full velocity prior is retained with exact finite-prefix truncation error. Positive moments give log-log cutoff growth; any fixed velocity probability gives sublinear logarithmic-prefix loss. No constant infinite-prefix bound is claimed.
+EXACT_REVIEW: [audits/root_audit_fine_cost_gate_and_self_similar_extensions.md](audits/root_audit_fine_cost_gate_and_self_similar_extensions.md), `603f1aa8947b5e5ec634091c219b98d05b77c9ca`.
+READ_NEXT: Exact hypotheses, complete proof or numerical scope, and final unresolved obligations.
+
+### SCT
+FILE: [notes/self_similar_amplitude_prefixes_are_sublinear_for_every_fixed_phase_label.md](notes/self_similar_amplitude_prefixes_are_sublinear_for_every_fixed_phase_label.md)
+SOURCE_HASH: `429d6a11ce327f1a49dc8e08aefae0efd33abb5d`
+SUMMARY: CHECKED. Explicit finite martingale-tail bound and o(log cutoff) for every FIXED L2 phase label and arbitrary velocity probability. No uniform rate for changing native labels or nonproduct laws.
+EXACT_REVIEW: [audits/independent_audit_arbitrary_fixed_label_sublinear_prefixes.md](audits/independent_audit_arbitrary_fixed_label_sublinear_prefixes.md), `e4c322f2b3eeb829ae6fb828af2b25c7f61b9cc8`.
+READ_NEXT: Exact hypotheses, complete proof or numerical scope, and final unresolved obligations.
+
+### DRC
+FILE: [notes/diffuse_rare_colors_prevent_a_uniform_reference_reaction_discount.md](notes/diffuse_rare_colors_prevent_a_uniform_reference_reaction_discount.md)
+SOURCE_HASH: `a80fc3ce39ac6544847dcbfa6333ec6bb37dd3a8`
+SUMMARY: CHECKED frozen calibration. Smooth separated diffuse colors disprove an extra rare-color logarithmic reaction discount, with exact squared posterior and all kernels retained. Not a native counterexample.
+EXACT_REVIEW: [audits/root_audit_fine_cost_gate_and_self_similar_extensions.md](audits/root_audit_fine_cost_gate_and_self_similar_extensions.md), `603f1aa8947b5e5ec634091c219b98d05b77c9ca`.
+READ_NEXT: Exact hypotheses, complete proof or numerical scope, and final unresolved obligations.
+
+### PCD
+FILE: [notes/product_cantor_amplitude_diagnostic_and_scope.md](notes/product_cantor_amplitude_diagnostic_and_scope.md)
+SOURCE_HASH: `94c1c787f0cd6b648f76d5f3ef77362f8cc972d8`
+SUMMARY: Reproducible fixed-velocity-label Cantor diagnostic, seeded logarithmic quadrature and doubled FFT checks. SAC separately proves the model theorem; finite numerical output proves no asymptotic claim.
+READ_NEXT: Exact hypotheses, complete proof or numerical scope, and final unresolved obligations.
+
+### JCM
+FILE: [notes/product_cantor_joint_phase_color_diagnostic_and_scope.md](notes/product_cantor_joint_phase_color_diagnostic_and_scope.md)
+SOURCE_HASH: `dd3ba871597acf14c43e7aa2a6d3c5fc74f830b1`
+SUMMARY: Reproducible joint phase-label matrix probe with infinite Cantor residual factors, one fixed color vector across ages, common floors, saved matrices and same-color refinement. No growing-loss mechanism or certified continuum bound was established.
+EXACT_REVIEW: [audits/independent_audit_joint_cantor_color_diagnostic.md](audits/independent_audit_joint_cantor_color_diagnostic.md), `c04f5f8915a0b558ca707514d117eacf36424428`.
+READ_NEXT: Exact hypotheses, complete proof or numerical scope, and final unresolved obligations.
+
+### Exact additional reviews and numerical artifacts
+
+FILE: [audits/independent_audit_arbitrary_fixed_label_sublinear_prefixes.md](audits/independent_audit_arbitrary_fixed_label_sublinear_prefixes.md)
+SOURCE_HASH: `e4c322f2b3eeb829ae6fb828af2b25c7f61b9cc8`
+SUMMARY: Scoped written reconstruction of the exact versions named in the review; not formal verification or target resolution.
+
+FILE: [audits/independent_audit_common_fine_cost_correctors.md](audits/independent_audit_common_fine_cost_correctors.md)
+SOURCE_HASH: `bd63fb5c2e9e86562b4381a42017c52a3496bcec`
+SUMMARY: Scoped written reconstruction of the exact versions named in the review; not formal verification or target resolution.
+
+FILE: [audits/independent_audit_common_focal_future_fine_cost.md](audits/independent_audit_common_focal_future_fine_cost.md)
+SOURCE_HASH: `4e7c9f6908457bc9836e7c4c2ee49d20c4f96276`
+SUMMARY: Scoped written reconstruction of the exact versions named in the review; not formal verification or target resolution.
+
+FILE: [audits/independent_audit_mean_cost_gated_native_fine_transfer.md](audits/independent_audit_mean_cost_gated_native_fine_transfer.md)
+SOURCE_HASH: `745229ee9c4c388957e2c46f64c4c8caa90266bd`
+SUMMARY: Scoped written reconstruction of the exact versions named in the review; not formal verification or target resolution.
+
+FILE: [audits/independent_audit_self_similar_amplitude_and_likelihood_spread.md](audits/independent_audit_self_similar_amplitude_and_likelihood_spread.md)
+SOURCE_HASH: `0793cbd629d45cb72439a184a1f0f15b1d393ba5`
+SUMMARY: Scoped written reconstruction of the exact versions named in the review; not formal verification or target resolution.
+
+FILE: [audits/independent_audit_self_similar_martingale_tail_amplitude.md](audits/independent_audit_self_similar_martingale_tail_amplitude.md)
+SOURCE_HASH: `06b731273530eb1b5e226e7113600346200ff36f`
+SUMMARY: Scoped written reconstruction of the exact versions named in the review; not formal verification or target resolution.
+
+FILE: [audits/root_audit_fine_cost_gate_and_self_similar_extensions.md](audits/root_audit_fine_cost_gate_and_self_similar_extensions.md)
+SOURCE_HASH: `603f1aa8947b5e5ec634091c219b98d05b77c9ca`
+SUMMARY: Scoped written reconstruction of the exact versions named in the review; not formal verification or target resolution.
+
+FILE: [notes/product_cantor_amplitude_probe.py](notes/product_cantor_amplitude_probe.py)
+SOURCE_HASH: `99ab08904c350e749a1a73f5f6d892e9bd28fc30`
+SUMMARY: Material numerical code or raw results; exact model, normalization, refinement, reproduction commands and limitations are in PCD or JCM.
+
+FILE: [notes/product_cantor_amplitude_probe_results.json](notes/product_cantor_amplitude_probe_results.json)
+SOURCE_HASH: `cb78bef576658dc5df371ceeec3f97cf72190936`
+SUMMARY: Material numerical code or raw results; exact model, normalization, refinement, reproduction commands and limitations are in PCD or JCM.
+
+FILE: [notes/product_cantor_amplitude_probe_refinement.json](notes/product_cantor_amplitude_probe_refinement.json)
+SOURCE_HASH: `c00275c8429bd29e7e60d5a0d9fa1ba9209a6eee`
+SUMMARY: Material numerical code or raw results; exact model, normalization, refinement, reproduction commands and limitations are in PCD or JCM.
+
+FILE: [notes/product_cantor_amplitude_probe_fft_check.json](notes/product_cantor_amplitude_probe_fft_check.json)
+SOURCE_HASH: `c2cda6e5dabda03e89f39e63ea689749ceb7042c`
+SUMMARY: Material numerical code or raw results; exact model, normalization, refinement, reproduction commands and limitations are in PCD or JCM.
+
+FILE: [notes/product_cantor_joint_color_matrix_probe.py](notes/product_cantor_joint_color_matrix_probe.py)
+SOURCE_HASH: `2426d630ff58227b6fa254f254774573f7477f80`
+SUMMARY: Material numerical code or raw results; exact model, normalization, refinement, reproduction commands and limitations are in PCD or JCM.
+
+FILE: [notes/product_cantor_joint_color_matrix_probe_results.json](notes/product_cantor_joint_color_matrix_probe_results.json)
+SOURCE_HASH: `cb9c75194a87a998a2cab0a1efb390347afbb1a5`
+SUMMARY: Material numerical code or raw results; exact model, normalization, refinement, reproduction commands and limitations are in PCD or JCM.
+
+FILE: [notes/product_cantor_joint_color_matrix_probe_refinement.json](notes/product_cantor_joint_color_matrix_probe_refinement.json)
+SOURCE_HASH: `2aa36e6b037cd2ef6da1cebb5405fd764d9d1e82`
+SUMMARY: Material numerical code or raw results; exact model, normalization, refinement, reproduction commands and limitations are in PCD or JCM.
+
+FILE: [audits/independent_audit_joint_cantor_color_diagnostic.md](audits/independent_audit_joint_cantor_color_diagnostic.md)
+SOURCE_HASH: `c04f5f8915a0b558ca707514d117eacf36424428`
+SUMMARY: Code-and-artifact audit of the fixed-color matrix normalization, common age floors, full Cantor residual factors and same-color refinements. No continuum quadrature certificate or asymptotic theorem is inferred.
+
+The original target remains unresolved. RKR10/PCC6, compatible full reaction gain and native fine control for one augmented family, and the actual-law BSD telescope/fine face remain open. The fixed 19:46:29 UTC deadline is unchanged.

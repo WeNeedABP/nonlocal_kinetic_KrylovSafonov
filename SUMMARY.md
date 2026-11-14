@@ -9,6 +9,71 @@ Recovered exact sources and written audits are catalogued in the
 
 ## 14 November continuation
 
+### Ninth milestone: complete cost gates and positive self-similar amplitude theorems
+
+**The exact target is still unresolved.** MCF proves a complete constant
+native fine budget for a precise paired mean-cost-gated replacement
+population. Its future value includes the sharp spatial decoder and the
+full displacement tail. Accepted receivers cost at most the current
+color mean plus epsilon; uniform color deaths cancel the mean exactly.
+The original layer-cake estimate is used only at the original initial
+population. The rejected reaction remains in the current.
+
+PCL proves that EVERY pair of actual opposite-color receivers with the
+same raw focal position has combined future complete cost at least
+`c min(z,M-z)`. The proof retains original even paths, arbitrary initial
+velocities, the Student ground and all reference tails. On horizons with
+bounded initial cost, MCF therefore accepts no pair throughout a long
+central range. No conditional renormalization can restore empty support.
+PCA gives a uniform budget for the accepted reaction alone. This narrows
+the source route: a compatible fine estimate and full reaction gain are
+still not available for the same population.
+
+FCF constructs two common near-bit fields from the complete fine costs
+under the ORIGINAL natural law. The complementary average has an exact
+deterministic-denominator generator; the literal ratio has an extra
+denominator bracket, paid by its own nonnegative common-cost energy.
+Both have O(1/N) ordinary full-generator and square work on a shorter
+prefix M. A short-prefix reaction replacement costs
+`O(M/N+sqrt(exp(M)/N))`. The receiver separation is only z/N, however,
+and the direct estimate amplifies work to `N^2 Gamma/z^3`. The signed
+RKR10 receiving current remains open. FCF is distinct from the older
+compact-feedback calibration abbreviated CFC.
+
+ACP proves all-scale bounded-likelihood phase spread for a concrete
+self-similar product family with singular velocity conditionals; uniform
+smooth approximations preserve it. Thus that spread does not imply CVE's
+conditional velocity root-energy premise. SAC nevertheless proves a
+constant amplitude budget for its fixed bounded velocity labels: a
+coarse spatial cylinder can be decoded with a summable complete stable
+tail cost, and the rescaled amplitude intervals telescope along each
+self-similar branch. Unequal fixed contraction ratios are permitted.
+
+SMT extends SAC to phase labels with finite spatial martingale tail
+energy. SAT keeps the full velocity prior, giving an explicit truncation
+error and log-log cutoff growth with a positive moment. SCT retains the
+finite stopping depth and proves sublinear logarithmic-prefix growth for
+EVERY fixed phase label in L2 and arbitrary velocity probability. Its
+bounded-label estimate displays the finite martingale-tail sum. There
+is no uniform rate for an arbitrary changing family of coefficients.
+All these are gamma=1 frozen-product-prior theorems; the actual-law
+time/horizon telescope, infinitely many coefficient marks and BSD's
+gamma>1 entropy fine face remain separate obligations.
+
+DRC disproves a further rare-color logarithmic discount based only on
+the reference kernel, using fixed smooth diffuse separated shapes and
+the exact squared posterior. It is a frozen calibration, not a native
+counterexample. The product-Cantor numerical diagnostic, seeded age
+quadrature, refined samples and doubled FFT checks are saved with their
+scope note. SAC supplies the proof for that fixed-label model; the
+computations do not establish an asymptotic theorem.
+
+Exact sources, independent written audits and data hashes are in the
+[current source index](research/2026-11-14-continuation/SOURCE_INDEX.md).
+Next: test the original signed receiver identity with FCF without losing
+its normalization scale, and examine general phase labels beyond the
+self-similar product setting. The fixed 19:46:29 UTC window remains active.
+
 ### Eighth milestone: conservative reaction replacement and exact entropy obstructions
 
 **The target remains unresolved.** RWB replaces the rough reaction bound
