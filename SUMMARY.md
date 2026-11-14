@@ -17,6 +17,35 @@ The third milestone substantially narrows this route: **RKP** pays the complete 
 
 **DGW/DGS** are checked: the signed time telescope removes the inverse-age integrated generator loss, and gives O(delta d_j) mismatch with an instantaneous velocity regularization. **NCT/RDI** pay one maximal mismatch field on actual recent receiver descendants, with the explicit D/h cost. **RTC v2** gives a fixed-smooth-test kinetic trace on those descendants; its corrected instantaneous-source identity retains all parent births and the parent/receiver transport commutator. **NPR** identifies nonlinear larger-radius reward comparison with a time-retaining spatial capacity estimate; the proposed pointwise concave-power shortcut fails at its stated algebraic scope. These results do not identify the dynamic and velocity-smoothed fields or infer an instantaneous receiving potential trace.
 
+The fourth milestone adds a checked projected entropy interface. **SAE** proves
+`-H_gamma'(a)<=C gamma(gamma-1)H_gamma(a)/a` for stable convolution of
+any finite positive prior. **BSD** bounds the exact coefficient increment
+at output shift h w by a Bregman drop: the small shifts retain their
+quadratic factor and the large shifts use amplitude `a+|h w|^sigma`.
+The constants do not lose an inverse power of gamma-1. The original
+row-weighted numerator remains fixed as the reference amplitude varies.
+The physical-time/horizon telescope and its fine edge are still unproved.
+
+**PFG/PFC** give an explicit positive spatial Sobolev gain for the projected
+Duhamel source under a mixed spatial/velocity carrier norm. PFC permits
+a singular Frostman velocity carrier, but does not establish the mixed
+norm for an arbitrary position-dependent law. Its position-independent
+application is weaker than the already saved NDF theorem. **AFH** instead
+applies to the actual arbitrary predictable even row and gives
+`int |E exp(i xi.X_T)|^2 dT<=C|xi|^[-beta/(1+sigma)]` away from the
+initial time. It is a per-frequency estimate, with no spatial shell sum.
+**SSC** compares control capacities after a fixed Student spatial blur;
+the two native blur-error terms are retained.
+
+**CFC** checks that a generic compact-copy feedback estimate still needs
+mass exponent at least sigma even with its actual posterior and retained
+physical forms. **KAM** is now checked, including the joint terminal
+reaction and failure of sender-ground domination when that factor is
+deleted. **LAP/SAP** independently reconstruct the existing ASN/NSA
+positive adjoint non-L2 profile; their explicit angular and fractional
+matching formulas are retained with corrected provenance. They neither
+refute the backward target nor exclude a projected exponent near L1.
+
 ## New natural-law route
 
 - **NLA v2:** counted gray-stop and full receiving estimates survive linearly.

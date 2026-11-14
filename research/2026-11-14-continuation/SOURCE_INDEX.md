@@ -263,6 +263,90 @@ READ_NEXT: Exact current or source identity and final scope section.
 
 FILE: [notes/kinetic_amplitude_mixture_exact_ground_and_sender_audit.md](notes/kinetic_amplitude_mixture_exact_ground_and_sender_audit.md)
 SOURCE_HASH: `79d7cf5dec87690a383f1d46077b9c24eeed5901`
-SUMMARY: WRITTEN; root review pending. A joint kinetic amplitude mixture retains a precise terminal-ground reaction. Removing the sender ground gives tails too heavy for the existing native domination. No reaction-free kinetic mixture is claimed.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Independent review pending. Exact input versions and remaining obligations are stated in the source.
+SUMMARY: CHECKED. A joint kinetic amplitude mixture retains a precise terminal-ground reaction. Removing the sender ground gives tails too heavy for the existing native domination. No reaction-free kinetic mixture is claimed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review: [audits/root_audit_projected_and_reference_interfaces.md](audits/root_audit_projected_and_reference_interfaces.md), `9e84b269015925a47c31ddad07cf961dd6b5c170`. Exact input versions and remaining obligations are stated in the source.
 READ_NEXT: Exact current or source identity and final scope section.
+
+## Fourth continuation milestone: projected entropy, actual horizon decay and corrected provenance
+
+### PFG
+
+FILE: [notes/projected_first_variation_has_spatial_sobolev_gain.md](notes/projected_first_variation_has_spatial_sobolev_gain.md)
+SOURCE_HASH: `d9c20641f954d9f09db3ab0d8a59f59c09aaf368`
+SUMMARY: CHECKED first-variation/full linear-map spatial block gain N^[-1/(2(1+sigma))]. The reference density domination is explicit; no arbitrary nonlinear-law carrier is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review: [audits/independent_audit_projected_first_variation_gain.md](audits/independent_audit_projected_first_variation_gain.md), `d6925a3477cc28b8ffe0d17aefaa4c9146e4fed1`. Exact input versions and excluded conclusions are stated in the source.
+READ_NEXT: Displayed estimate and final scope/remaining-obligation section.
+
+### PFC v2
+
+FILE: [notes/projected_frostman_carrier_sobolev_gain.md](notes/projected_frostman_carrier_sobolev_gain.md)
+SOURCE_HASH: `39a3baa2c6322da24ab522acdcb4b3312ed6f5dc`
+SUMMARY: CHECKED conditional mixed-carrier estimate with a possibly singular velocity measure whose scalar projections have Frostman exponent beta. The block gain is beta/[2(1+sigma)]. The x-independent corollary is weaker than prior NDF, explicitly credited.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review: [audits/independent_audit_projected_frostman_carrier_gain.md](audits/independent_audit_projected_frostman_carrier_gain.md), `d21f2470086284b9d6dcf588104c96fd3bfc9cd0`. Exact input versions and excluded conclusions are stated in the source.
+READ_NEXT: Displayed estimate and final scope/remaining-obligation section.
+
+### PSK v2
+
+FILE: [notes/projected_spatial_krylov_source_and_exact_current_gate.md](notes/projected_spatial_krylov_source_and_exact_current_gate.md)
+SOURCE_HASH: `81dfb81581fab99a5bffdf8121c02b7a9dbf5ec9`
+SUMMARY: CHECKED internal projected-current reduction and source scope. The exact entropy coefficient increment is mark/output diagonal. A compact focal prior rules out a generic age-order comparison. Version 2 corrects the KJN/KJC/KCT provenance; v1 is preserved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review: [audits/root_audit_projected_and_reference_interfaces.md](audits/root_audit_projected_and_reference_interfaces.md), `9e84b269015925a47c31ddad07cf961dd6b5c170`. Exact input versions and excluded conclusions are stated in the source.
+READ_NEXT: Displayed estimate and final scope/remaining-obligation section.
+
+### SSC
+
+FILE: [notes/student_smoothed_spatial_capacity_comparison.md](notes/student_smoothed_spatial_capacity_comparison.md)
+SOURCE_HASH: `79a79a1107819aa1213ba254f241fa59d9645575`
+SUMMARY: CHECKED actual-law comparison of spatial reward capacities after a fixed Student blur, with explicit epsilon power. Both unsmoothed native blur errors remain in the final bridge.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review: [audits/independent_audit_student_spatial_capacity_comparison.md](audits/independent_audit_student_spatial_capacity_comparison.md), `3a0ca4fa40372d57695373658209bdaaa93a480f`. Exact input versions and excluded conclusions are stated in the source.
+READ_NEXT: Displayed estimate and final scope/remaining-obligation section.
+
+### CFC
+
+FILE: [notes/compact_feedback_calibration_with_the_actual_posterior.md](notes/compact_feedback_calibration_with_the_actual_posterior.md)
+SOURCE_HASH: `4d35286d89997c923180293cd7654864cd50272f`
+SUMMARY: CHECKED auxiliary stripe calibration. Generic compact-copy source domination requires ell_b C_fb>=sigma even for its own posterior, vanishing lower face and retained physical forms. The prior has no native chronology.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review: [audits/root_audit_projected_and_reference_interfaces.md](audits/root_audit_projected_and_reference_interfaces.md), `9e84b269015925a47c31ddad07cf961dd6b5c170`. Exact input versions and excluded conclusions are stated in the source.
+READ_NEXT: Displayed estimate and final scope/remaining-obligation section.
+
+### SAE
+
+FILE: [notes/stable_amplitude_entropy_comparison_near_mass.md](notes/stable_amplitude_entropy_comparison_near_mass.md)
+SOURCE_HASH: `6bd59fc3388162d8ca1bd1ab7f4622e0164e974a`
+SUMMARY: CHECKED full-mark stable entropy estimate -H_gamma_prime<=C gamma(gamma-1)H_gamma/a for every finite positive prior. Fixed amplitude-ratio loss tends to one as gamma decreases to one. This does not compare different ballistic ages.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review: [audits/independent_audit_stable_amplitude_entropy_comparison.md](audits/independent_audit_stable_amplitude_entropy_comparison.md), `dc3a69ec3626470019cc17f3f68f20194ee59bc7`. Exact input versions and excluded conclusions are stated in the source.
+READ_NEXT: Displayed estimate and final scope/remaining-obligation section.
+
+### BSD v2
+
+FILE: [notes/stable_bregman_shift_drop_and_full_mark_entropy_interface.md](notes/stable_bregman_shift_drop_and_full_mark_entropy_interface.md)
+SOURCE_HASH: `77382dd366bbab325daa8a41653d4be9c10a3098`
+SUMMARY: CHECKED coefficient Bregman inequalities pay every output shift: quadratic small shifts by V(a/2)-V(a), all larger shifts by V(a)-V(a+|delta|^sigma). The exact full physical mark integral is retained. Original q numerators stay fixed across kappa. The physical-time/horizon integral and fine edge remain OPEN.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review: [audits/independent_audit_stable_bregman_shift_drop.md](audits/independent_audit_stable_bregman_shift_drop.md), `d56d1600d42e4c0536e853e42bf4ad09b7623bbd`. Exact input versions and excluded conclusions are stated in the source.
+READ_NEXT: Displayed estimate and final scope/remaining-obligation section.
+
+### AFH
+
+FILE: [notes/actual_spatial_fourier_decay_after_observation_time_averaging.md](notes/actual_spatial_fourier_decay_after_observation_time_averaging.md)
+SOURCE_HASH: `f24368bf15fd78968162cf35c53affddc9630f0d`
+SUMMARY: CHECKED actual-law per-frequency estimate int_{t0}^H |E exp(i xi.X_T)|^2 dT<=C|xi|^[-beta/(1+sigma)] for arbitrary predictable original-even rows. No density, initial moment or Markov property is assumed. There is no spatial Fourier-shell summation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review: [audits/independent_audit_actual_spatial_fourier_time_gain.md](audits/independent_audit_actual_spatial_fourier_time_gain.md), `92de8f78863d81307f0c1189a515d432e6de786a`. Exact input versions and excluded conclusions are stated in the source.
+READ_NEXT: Displayed estimate and final scope/remaining-obligation section.
+
+### LAP/SAP — reconstructed prior result
+
+FILE: [notes/strict_nonlocal_positive_adjoint_profile_outside_spatial_l2.md](notes/strict_nonlocal_positive_adjoint_profile_outside_spatial_l2.md)
+SOURCE_HASH: `133132c4adf5511321bd90a7a37951abe9ad6966`
+SUMMARY: CHECKED independent reconstruction of the existing ASN/NSA positive adjoint non-L2 theorem. New derivational details are the explicit local angular ratio and the exact second fractional matching constraint with two linear compact corrections. No native law realization or target counterexample. Read the provenance addendum.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Review: [audits/independent_audit_strict_nonlocal_adjoint_profile.md](audits/independent_audit_strict_nonlocal_adjoint_profile.md), `f899a05fb0aacdd8ded4b6bef8c1ccff2b14d1f5`. Exact input versions and excluded conclusions are stated in the source.
+READ_NEXT: Displayed estimate and final scope/remaining-obligation section.
+
+Additional exact provenance:
+
+- PFC v2 audit rebind: [audits/projected_frostman_carrier_provenance_rebind.md](audits/projected_frostman_carrier_provenance_rebind.md), `301f687a9569ee6921a283cde868814e624f97db`.
+- PSK v1 is preserved at [versions/projected_spatial_krylov_source_and_exact_current_gate_v1.md](versions/projected_spatial_krylov_source_and_exact_current_gate_v1.md), `8bf29928c3b0fff0af6131d50a08a73629856437`; its mathematics is unchanged in v2.
+- LAP exact local dependency: [notes/local_angular_adjoint_profile_and_strong_norm_warning.md](notes/local_angular_adjoint_profile_and_strong_norm_warning.md), `f2cd11f637b3e1a9c143808fcaa250ede2de4f13`.
+- Adjoint reconstruction provenance: [notes/adjoint_profile_reconstruction_provenance.md](notes/adjoint_profile_reconstruction_provenance.md), `4e37e0ba06797d753210018be2892c28990e27d6`. It credits ASN `e0634a8be2224f59bc04179863bde509efe1697f`, NSA `292227a25792001eea041490b653049cc5182ca5`, and their scope erratum `3957aace241e51f04f69f648c1aee1c87fd33373`.
+- Existing NDF `0f184cb691962419934f90accfa723bed27e1a36` is stronger than the new x-independent PFC corollary. VS/PTC/OST were also recovered and read as existing inputs; they are not new results of this window.
+
+The most concrete positive next action is to integrate BSD11's genuine mark-dependent amplitude drops through the actual physical-time/horizon rectangle. SAE pays fixed amplitude comparisons, but not the changing projected center. The native alternative remains RKR10/PCC6 with the actual fixed future reward and literal sources. No complete candidate exists.

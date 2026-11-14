@@ -25,6 +25,8 @@ Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded 
 
 **NLA/NGB/NKT** supply same-law native fields, linear fidelity and full paid work. **STB** gives a CONSTANT fine budget for bounded velocity-only sources with exponentially shrinking ages.
 
+**Projected entropy frontier:** SAE gives stable amplitude comparisons with loss tending to one as the entropy power tends to one. BSD pays the exact coefficient increment at every physical jump by a finite stable-amplitude Bregman drop, retaining all marks and the original numerator. Their remaining gate is the physical-time/horizon integral of those drops. AFH gives actual time-averaged Fourier decay per spatial frequency; PFG/PFC give a stronger block gain under an explicit mixed-carrier premise. These are checked estimates, not a spatial occupation theorem. SSC pays comparison only after a fixed spatial blur. The non-L2 adjoint warning reconstructed in LAP/SAP was already known in ASN/NSA.
+
 **PRC-L** now proves the complete UNRESTRICTED binary and harmonic-U risk currents at each fixed positive observation floor, including global posterior derivative integrability and the canonical PV. No finite-dictionary approximation defect remains. **BTR-H/HRP/HRP-N/NHR** pay harmonic/ground forcing and project to the actual spatial receiver residual while retaining the full negative receiving forms.
 
 **PRC** isolates the remaining conditional coefficient/color covariance. **PRC-C** proves an explicit CONDITIONAL closure theorem: its weighted signed-prefix estimate PCC6, with a structural risk clock, would contradict the constant fine budget. **PCC6 is unproved.**
@@ -33,7 +35,7 @@ Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded 
 
 ## Bottleneck and next concrete action
 
-Prove the narrowed **RKR10** signed terminal-reaction estimate, or the original **PCC6/SBO14**, using the fixed future reward and genuine sources. Test the new recent-source transport interface without replacing a future potential by an instantaneous trace. In parallel, investigate an actual spatial occupation comparison that retains physical time; NPR identifies the precise capacity estimate needed for nonlinear control-radius renewal. Existing velocity slabs and time-erased densities do not supply it. Fixed-floor constants may multiply vanishing native errors, not an uncontrolled risk clock.
+Prove the narrowed **RKR10** signed terminal-reaction estimate, or the original **PCC6/SBO14**, using the fixed future reward and genuine sources. For the projected route, integrate **BSD11** across amplitude, physical time and horizon with the SAME mark-dependent coefficient numerator, and pay the actual fine edge. Do not replace the drops by a critical H/h clock or assume an age-convolution order. NPR identifies the needed time-retaining capacity comparison. Existing velocity slabs, per-frequency Fourier decay and time-erased densities do not supply it. Fixed-floor constants may multiply vanishing native errors, not an uncontrolled risk clock.
 
 Alternatively pay the **TWR7/TWR12** lower-age source potential together with its SAME-W phase tail and the actual accumulated-source current. **PRC-T/BUI/HWT-D** now justify the actual time-active binary-posterior transport test; **NTS** pays the harmonic-posterior time score. These are fixed-floor estimates. **HOS** explains the remaining absolute time-variation occupation gap.
 

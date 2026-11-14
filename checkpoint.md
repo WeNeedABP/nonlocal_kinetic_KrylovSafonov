@@ -16,6 +16,7 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. New authorized research 
 - Actual capabilities: filesystem, computation, GitHub connector, external primary-source retrieval, clock, and three parallel research workers. No background continuation after the final response is promised.
 - First milestone published and independently read back on remote `main`: `f9891a8008dca05c811d2065d9b57304bad6bb26`, tree `64758e60e6ba0d47b5a4fd136e9ec33a59b00b97`. The commit was created at 10:30:09 UTC; the remote head was verified at 10:33:29 UTC. All non-navigation historical blobs were preserved. The local sparse index, exact commit object, `main` and `origin/main` were synchronized to that commit without altering newer worker files. Later research remains in progress and may be uncommitted.
 - Second milestone published on remote `main`: `5792d4543f77fb7344687518d74e3676acc53fa1`, tree `feca7fe5da8896da013d0553c349b977ebcd2170`; created at 11:35:22 UTC and verified at 11:35:31 UTC. All 6,383 blobs were checked against the prior complete tree plus the exact 27-path snapshot; unrelated historical contents were preserved. The local exact commit/index and tracking refs were synchronized. Later worker notes and this publication record remain active work for a subsequent commit.
+- Third milestone published on remote `main`: `7eb2c4b309df9d64a758d3c7d4d554f66bcb1cef`, tree `0422bd4ba42b0e047ad3d8f3f9153aaba06b38b8`; created at 12:28:45 UTC and verified at 12:28:50 UTC. All 6,402 blobs were checked against the prior complete tree plus the exact 23-path snapshot. The local exact commit, complete sparse index, `main` and `origin/main` were synchronized without changing worker contents; the working tree was clean immediately afterward. Research continues, and this publication record is active work for the next commit.
 
 ## Exact authority and contract
 
@@ -46,9 +47,9 @@ Exact proofs, hashes and written reviews: [current source index](research/2026-1
 
 ## Active work and exact obligations
 
-### Third milestone preparation (active work, clock 12:27:09 UTC)
+### Fourth milestone preparation (active work, clock 13:39:49 UTC)
 
-Elapsed time at this observed clock is 2 hours 40 minutes 40 seconds. The fixed deadline is unchanged and research continues; this is not an execution boundary.
+Elapsed time at this observed clock is 3 hours 53 minutes 20 seconds. The fixed deadline is unchanged and research continues; this is not an execution boundary.
 
 - VSC/VSR/SVS: exact Student and stable velocity regularizations preserve original-sender curvature and receiving fidelity; independent stable-age variation is linear. VWT/PSW: original-ground action, full bracket, fixed-test transport and literal source work are checked.
 - PSM/ASM: genuine product/reset faces have simultaneous maximal fidelity, including all scales in a fixed bounded family. DAF: a DIFFERENT native dynamic-average field has arbitrary-stopping fidelity. No velocity score is transferred to that field.
@@ -60,12 +61,16 @@ Elapsed time at this observed clock is 2 hours 40 minutes 40 seconds. The fixed 
 - NCT/RDI: a fixed nonnegative maximal mismatch field has conditional future potential C D Psi. Genuine Student receiving and actual age-h descendants pay it by C(D/h)d_j. One inverse horizon factor is paid on a fixed band with D<=c h r. No instantaneous O(D) receiver value or arbitrary parameter generator is inferred.
 - RTC v2: a fixed-test kinetic trace on actual recent descendants is paid, with all h/u factors. The root audit found an omitted parent-birth scope in v1; v2 retains S^par in the source derivative and Duhamel commutator. The separate instantaneous parent/receiver transport term remains open.
 - LGR and NPR are checked at their auxiliary scopes. NPR equates a proposed nonlinear larger-radius fidelity theorem for all spatial rewards with a physical-time-retaining spatial occupation capacity comparison. Power loss alone cannot be inserted in the linear native fine budget.
-- KAM records a joint kinetic amplitude-mixture candidate with its terminal reaction and sender-ground obstruction; root review remains pending. The workers are pursuing the spatial-only HZ jump interface and native source chronology. The inherited VS/PTC/OST slab, terminal concentration and time-erased density results were recovered; they are existing inputs, not new claims.
+- KAM is now checked: its joint kinetic amplitude mixture retains the terminal reaction, while deleting the sender ground loses native domination. CFC also checks the generic feedback lower exponent ell_b C_fb>=sigma with the same posterior and retained forms. Neither is a native counterexample.
+- SAE/BSD are checked new projected entropy ingredients. SAE gives the vanishing-exponent amplitude loss. BSD pays the exact coefficient mark/output diagonal by finite amplitude drops, including every large mark and with constants uniform near entropy power one. The original q numerator is fixed across kappa. The three-parameter time/horizon/amplitude telescope and actual fine edge remain unproved.
+- PFG/PFC give positive spatial Fourier-block gains under their explicit mixed-carrier premise. AFH gives actual-law per-frequency L2-in-observation-time decay without that premise, but has no spatial shell sum. SSC compares capacities only after a fixed Student blur, retaining the two unblurred error terms.
+- The inherited VS/PTC/OST/NDF sources were recovered in full as needed. The attempted stronger x-independent theorem was already NDF and is not counted as new. LAP/SAP independently reconstruct the existing ASN/NSA non-L2 adjoint warning; the exact fractional matching constraint is an additional derivation, not a new obstruction theorem. Their law-realization limitation is unchanged. PSK v2 corrects a KJN/KJC/KCT provenance sentence without changing its projected formulas.
 
 1. Prove PCC6 on every required prefix for the SAME native population/posterior, with structural risk clock, retained half small square and COMPLETE large receiving loss. Use fixed future reward chronology and the actual selected/control relation.
 2. Prove RKR10 for the terminal-ground reaction with its actual lower face and retained physical dissipation. The complete physical current is already paid by RKP/RKR. TGS/CRF now supply concrete receiving-source formulations, with their trace/mass costs retained. Existing frozen-prior countertests do not refute this native obligation.
 3. Test direct spatial communication from small full jump energy, genuine product births and physical transport, avoiding unsupported density, law-transfer or singular-trace assumptions.
-4. Combine DGS/NCT/RDI/RTC only at their proved source and parameter scopes. In particular a receiving future-work potential is not instantaneous receiving curvature or transport. The HZ local diffusion theorem is not a stable-jump theorem; its spatial-only forcing mechanism is being examined afresh, and no external closure has been imported.
+4. Integrate BSD11 with the same original mark-dependent numerator and a valid actual fine edge. Do not replace it by C(gamma-1)H/h, assume a generic ballistic-age convolution order, or infer a spatial Lp bound from AFH per-frequency decay.
+5. Combine DGS/NCT/RDI/RTC only at their proved source and parameter scopes. A receiving future-work potential is not instantaneous receiving curvature or transport. Capped crossing/recent-source variants still leave their receiving graph trace. The HZ local diffusion theorem is not a stable-jump theorem; no external unrestricted closure has been imported.
 
 ## Worker ownership
 
@@ -78,7 +83,7 @@ All new research belongs in `research/2026-11-14-continuation/`. Historical sour
 
 ## Next executable action
 
-Reconstruct the exact full native covariance current and test a genuinely new signed or chronological estimate. For each attempted route, save a concrete derivation or countertest, its precise scope, and the earliest unpaid implication. Continue genuine research while the window and environment permit it.
+Test a finite mark-probability coefficient potential or exact amplitude Fubini identity for BSD11, preserving its signed drops and the physical-time/horizon geometry. In parallel, test a genuinely bilinear native source/crossing trace using the same regularized field, rather than an arbitrary mismatch. Check targeted historical provenance before extending a known diagnostic. Continue genuine research until the fixed deadline, an audited resolution, or an actual environment boundary.
 
 ## Exact target (unchanged)
 
