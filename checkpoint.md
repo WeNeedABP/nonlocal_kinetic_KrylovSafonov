@@ -19,6 +19,7 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. New authorized research 
 - Third milestone published on remote `main`: `7eb2c4b309df9d64a758d3c7d4d554f66bcb1cef`, tree `0422bd4ba42b0e047ad3d8f3f9153aaba06b38b8`; created at 12:28:45 UTC and verified at 12:28:50 UTC. All 6,402 blobs were checked against the prior complete tree plus the exact 23-path snapshot. The local exact commit, complete sparse index, `main` and `origin/main` were synchronized without changing worker contents; the working tree was clean immediately afterward. Research continues, and this publication record is active work for the next commit.
 
 - Fourth milestone published on remote `main`: `8fc56fdecab07bc9581b56d92f87f2b6f64f40ed`, tree `299adb1876b84860888cc83b1be8421db129072d`; created at 13:41:50 UTC and verified at 13:41:55 UTC. All 6,423 blobs were checked against the prior complete tree plus the exact 25-path snapshot, preserving unrelated history. The local exact commit, complete sparse index and both tracking refs were synchronized; the working tree was clean immediately afterward. This publication record and subsequent research are active work for the next commit.
+- Fifth milestone published on remote `main`: `bd47d1550bdad9a8a9d37a006a318165abf878de`, tree `0c0c3d8a865f761ba153b06f5e25c375af5ab2be`; created at 14:58:08 UTC and verified at 14:58:14 UTC. All 6,444 blobs were checked against the prior complete tree plus the exact 25-path snapshot. The local exact commit, complete sparse index and tracking refs were synchronized without overwriting newer worker files. WTW was already a newer uncommitted note at that point. This publication record and subsequent derivations remain active work. The fixed deadline is still 19:46:29 UTC.
 
 ## Exact authority and contract
 
@@ -48,6 +49,43 @@ Exact proofs, hashes and written reviews: [current source index](research/2026-1
 - **JAO** proves a sharp amplitude spectral threshold B_sigma>sigma+1 and an endpoint-diagonal Markov-ordering obstruction. **RCG** identifies the exact consumed robust-control radius. Their scoped written reviews found no gap; neither is a closing estimate.
 
 ## Active work and exact obligations
+
+### Sixth milestone preparation (active work, clock 16:05:16 UTC)
+
+Measured elapsed time: 6 hours 18 minutes 47 seconds. Deadline remains
+19:46:29 UTC. Research continues; this is not an execution boundary.
+
+- KLP-C, YRS and RAG are checked: positive-test comparison, full finite
+  covariance, exact same-loss weighting and stronger deterministic age
+  moments. The native source buffer covers the whole fine population.
+  Joint covariance is not conditional covariance at exact hidden X/W.
+- RBE and RHP are checked: full reference square-root energy; true finite
+  prefix Doob law; exact pair/source potentials; pointwise half-reference
+  subsolution; compensated field-current absorption with a uniform linear
+  native remainder under the critical horizon average.
+- RFS and RFM are checked: full-tail field swap, linear first-moment
+  receiver work, legal output h=1, and the explicit first spatial flux.
+  Sigma lower-age faces cancel in its integration by parts, leaving one.
+  This reformulation has no new sign by itself.
+- PME is checked and pays the posterior mean-potential / near-bit error
+  product, including the pair denominator correction, at each fixed
+  prefix. Floor constants are not controlled on arbitrary growing
+  prefixes. Its paid defect equation alone is still the risk identity.
+- FPT is checked: the SAME frozen-classifier source loss has a genuine
+  positive-age trace. Its different later posterior cannot be substituted
+  by Bayes optimality in the needed direction.
+- BCF's exact correlated-child factorization is checked. Bounded inserted
+  risk mass and bounded total mass do not imply the constant fine budget;
+  two explicit scalar calibrations demonstrate this narrow failure.
+  They are not native counterexamples. WTW's widening calibration is
+  likewise checked and leaves its logarithmic reaction coefficient.
+
+Current mathematical actions: a signed finite-difference/pressure test for
+RFM's spatial flux retaining the second color-velocity covariance; a
+near-reference split that spends part of the lower face before a genuine
+source comparison; and a weak RTC/DGS receiver test against the actual
+fixed-floor posterior. No complete candidate exists. Preserve the
+original linear alpha fine budget and the fixed deadline.
 
 ### Fifth milestone preparation (active work, clock 14:47:34 UTC)
 
@@ -90,7 +128,7 @@ All new research belongs in `research/2026-11-14-continuation/`. Historical sour
 
 ## Next executable action
 
-Test PLP/PSP/KLP's SAME-observation posterior information in the signed RKR10 reaction or BSD physical-time/horizon interface, keeping the source-age/likelihood scales and the same native field. Root is deriving the associated positive-test comparison and finite IRA posterior moment/covariance consequences. A risk-selected feedback population is only exploratory: independent reference resampling squares a small loss, while correlated copies lose the factorization needed by RKP. Check that interface before any cancellation claim. Continue genuine research until the fixed deadline, an audited resolution, or an actual environment boundary.
+Test the explicit RFM spatial posterior flux against the RHP compensated field-current estimate and a genuine RTC/DGS receiver identity, retaining its parent-source and spatial commutator. KLP-C/YRS/RAG supply exact complete-output covariance but not an exact-hidden-position conditional matrix. The correlated child factorization is now BCF; its cross-time amplification and fine budget must be paid, since bounded birth mass alone fails. The alternative BSD physical-time/horizon telescope remains open. Continue genuine research until the fixed deadline, an audited resolution, or an actual environment boundary.
 
 ## Exact target (unchanged)
 

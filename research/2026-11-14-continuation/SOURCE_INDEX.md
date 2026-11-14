@@ -423,3 +423,105 @@ Additional exact reviews and parked calculation:
 - FHT, [notes/free_horizon_positive_tensor_and_matching_scale_loss.md](notes/free_horizon_positive_tensor_and_matching_scale_loss.md), `19f9473a72a7558350d240275327d55c051707e9`: PARKED direct tensor calculation. Its true endpoint flux leaves a matching-scale bound weaker than trivial convolution. No new integrability conclusion or complete independent audit is claimed.
 
 The new posterior theorems keep the same actual observation and native source where stated. They do not identify the native field on a different spatial receiver. The next action is to use these quantitative scales in RKR10 or the BSD physical-time/horizon integral, without substituting a generic one-bit potential or mixed spatial carrier. The exact target remains unresolved.
+
+## Sixth milestone: reference bridges, field currents and exact normalization errors
+
+### KLP-C
+
+FILE: [notes/kinetic_likelihood_comparison_and_ira_posterior_covariance.md](notes/kinetic_likelihood_comparison_and_ira_posterior_covariance.md)
+SOURCE_HASH: `a7a566c80d48cfb935fe9569a5088f5bc1c23a1c`
+SUMMARY: CHECKED. Two-sided native comparison for positive tests at the stated kinetic log-score scale; all-dimension finite IRA second moments; full joint covariance with the TRUE posterior reference ages. No unblurred measure or arbitrary-reward comparison.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact sources and exclusions are in the note. Review: [audits/independent_audit_kinetic_comparison_and_ira_covariance.md](audits/independent_audit_kinetic_comparison_and_ira_covariance.md), `3b6ee11674496a34c9dbac5547489e074749b5d2`.
+READ_NEXT: The displayed inequality and final scope/remaining obligation; retain every source and parameter restriction.
+
+### YRS
+
+FILE: [notes/young_source_reaction_budget_and_risk_weighted_posterior_spread.md](notes/young_source_reaction_budget_and_risk_weighted_posterior_spread.md)
+SOURCE_HASH: `35035b6e14077793112b1d2b518ef18bf0f5a2cc`
+SUMMARY: CHECKED. The young source reaction has a small fine-tail budget. The actual buffered first-birth geometry removes it exactly at sufficiently fine scales. Joint covariance passes to the SAME squared-loss posterior with its own age weights.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact sources and exclusions are in the note. Review: [audits/independent_audit_young_source_and_loss_weighted_covariance.md](audits/independent_audit_young_source_and_loss_weighted_covariance.md), `0d9c9b0c3e7ed02cbf394e03b4b7ee7397345fce`.
+READ_NEXT: The displayed inequality and final scope/remaining obligation; retain every source and parameter restriction.
+
+### RAG
+
+FILE: [notes/reference_age_moments_sharpen_joint_posterior_covariance.md](notes/reference_age_moments_sharpen_joint_posterior_covariance.md)
+SOURCE_HASH: `a44f21bc091c7c1cf38c119327ad5a663374325e`
+SUMMARY: CHECKED. Exact complete-age moments sharpen W covariance to tau^(1/sigma) in d=1 and tau^(2/sigma) log(e/tau) in d=2; V scales are tabulated. Full joint linear covariance is not conditional V covariance at an exact hidden X.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact sources and exclusions are in the note. Review: [audits/independent_audit_reference_age_covariance_moments.md](audits/independent_audit_reference_age_covariance_moments.md), `16b3735d442201c59b1e41047e6267de45116912`.
+READ_NEXT: The displayed inequality and final scope/remaining obligation; retain every source and parameter restriction.
+
+### FPT
+
+FILE: [notes/same_posterior_source_loss_has_a_uniform_positive_age_trace.md](notes/same_posterior_source_loss_has_a_uniform_positive_age_trace.md)
+SOURCE_HASH: `6b6e4af31789ff42e0559ae75ef24980871bb171`
+SUMMARY: CHECKED. The SAME frozen IRA classifier loss has a uniform genuine positive-age descendant trace. The moving-posterior calibration excess and the recent-age normalization remain explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact sources and exclusions are in the note. Review: [audits/independent_audit_same_posterior_positive_age_trace.md](audits/independent_audit_same_posterior_positive_age_trace.md), `d636a82641320cb60ac7479a934996f570377c87`.
+READ_NEXT: The displayed inequality and final scope/remaining obligation; retain every source and parameter restriction.
+
+### RBE
+
+FILE: [notes/reference_square_root_energy_and_paid_fixed_output_bridge.md](notes/reference_square_root_energy_and_paid_fixed_output_bridge.md)
+SOURCE_HASH: `4b0ab86d1c1b91b6762a6d1ffba6a3ef03f7d9a6`
+SUMMARY: CHECKED. The complete square-root energy of K_a equals C/a. Sending and receiving factors pay the FULL K generator difference by original native quadratic work. A genuine finite-prefix fixed-output Doob law and its complete pair/source/potential equation are constructed. Terminal k selection is retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact sources and exclusions are in the note. Review: [audits/root_audit_reference_square_root_bridge.md](audits/root_audit_reference_square_root_bridge.md), `7ae092174a7c6453cdb2cbb5d9a839107d8b1ebb`.
+READ_NEXT: The displayed inequality and final scope/remaining obligation; retain every source and parameter restriction.
+
+### RHP
+
+FILE: [notes/half_reference_subsolution_pays_compensated_field_current.md](notes/half_reference_subsolution_pays_compensated_field_current.md)
+SOURCE_HASH: `c20cfd466465cf2bb12bb6f939a0df2a41602ab0`
+SUMMARY: CHECKED. A half-reference space-time subsolution gives Gamma(sqrt K)/K<=ell_0+C. Centered drift and pair field currents are absorbed by a chosen fraction of this favorable FULL potential plus O(d_j), uniform in the fine floor after horizon averaging. The terminal reaction remains.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact sources and exclusions are in the note. Review: [audits/root_audit_half_reference_and_field_swap.md](audits/root_audit_half_reference_and_field_swap.md), `bfe2ffd2923561ce0156ef4bfbd2aed6f8dec2bb`.
+READ_NEXT: The displayed inequality and final scope/remaining obligation; retain every source and parameter restriction.
+
+### RFS
+
+FILE: [notes/reference_field_swap_is_paid_by_native_square_work.md](notes/reference_field_swap_is_paid_by_native_square_work.md)
+SOURCE_HASH: `1750efea8807ec9b854825811418703fdaf4d52e`
+SUMMARY: CHECKED. The SAME field may be moved from V to W in the ordinary or absolute-reaction square at native full-jump cost divided by z. The signed-reaction value replacements have explicit L d_j and L sqrt(d_j) prefix costs. No transport derivative is transferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact sources and exclusions are in the note. Review: [audits/root_audit_half_reference_and_field_swap.md](audits/root_audit_half_reference_and_field_swap.md), `bfe2ffd2923561ce0156ef4bfbd2aed6f8dec2bb`.
+READ_NEXT: The displayed inequality and final scope/remaining obligation; retain every source and parameter restriction.
+
+### PME
+
+FILE: [notes/fixed_prefix_posterior_mean_potential_error.md](notes/fixed_prefix_posterior_mean_potential_error.md)
+SOURCE_HASH: `1f641d29c99f84b4187d8cc7f23164539dfb0820`
+SUMMARY: CHECKED. Mass-relative compact output lower bounds and full-tail potential numerators pay an output conditional-mean potential times a vanishing conditional error, including the exact pair denominator defect. Constants depend on the fixed floor; no new current sign follows.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact sources and exclusions are in the note. Review: [audits/independent_audit_fixed_prefix_mean_potential_error.md](audits/independent_audit_fixed_prefix_mean_potential_error.md), `4a13f38ef580e3e4bf9d38f9161cbc7aa5a40c3c`.
+READ_NEXT: The displayed inequality and final scope/remaining obligation; retain every source and parameter restriction.
+
+### RFM
+
+FILE: [notes/reference_first_moment_receiving_and_exact_spatial_flux.md](notes/reference_first_moment_receiving_and_exact_spatial_flux.md)
+SOURCE_HASH: `1951095a5668be709884e1e06e2d21cfcbed7d55`
+SUMMARY: CHECKED. A finite even receiving channel pays reference first-moment field errors LINEARLY; velocity regularization pays its receiver derivative at fixed prefixes. Output weight h=1 is legal. Exact integration by parts leaves the explicit first spatial posterior flux and only one lower-age face; the raw-bit identity is equivalent to IRA.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact sources and exclusions are in the note. Review: [audits/independent_audit_reference_first_moment_and_flux.md](audits/independent_audit_reference_first_moment_and_flux.md), `432b1fb5273356257aac0109b151344835efa03b`.
+READ_NEXT: The displayed inequality and final scope/remaining obligation; retain every source and parameter restriction.
+
+### BCP
+
+FILE: [notes/balanced_two_copy_posterior_current_and_source_interface.md](notes/balanced_two_copy_posterior_current_and_source_interface.md)
+SOURCE_HASH: `0e45c9f2b441592c7095ef49ecd4ad0278c4c13b`
+SUMMARY: CHECKED. The common-core pair denominator cancellation gives an exact positive Jensen source. Balanced same-output births have mass 2 beta R and cubic loss at least beta R/2; independent reference resampling loses this gain. All residual row terms remain.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact sources and exclusions are in the note. Review: [audits/independent_audit_reference_bridge_and_balanced_pair.md](audits/independent_audit_reference_bridge_and_balanced_pair.md), `800356cb4ecd58feda7e65c8d78f6686fe28931f`.
+READ_NEXT: The displayed inequality and final scope/remaining obligation; retain every source and parameter restriction.
+
+### BCF
+
+FILE: [notes/balanced_child_factorization_and_fine_budget_amplification.md](notes/balanced_child_factorization_and_fine_budget_amplification.md)
+SOURCE_HASH: `80a67b048a902066f9b93f709791dbce9afd14cf`
+SUMMARY: CHECKED. Exact postbirth correlated-child factorization and the self-consistent two-color ODE. Scoped scalar examples show that bounded risk-selected birth mass and bounded total mass do NOT preserve the constant fine-risk budget. Native cross-time calibration is still required.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact sources and exclusions are in the note. Review: [audits/root_audit_balanced_child_and_widening_calibrations.md](audits/root_audit_balanced_child_and_widening_calibrations.md), `d443188541cffcb0ca65fad9a7fcd885ddee54ff`.
+READ_NEXT: The displayed inequality and final scope/remaining obligation; retain every source and parameter restriction.
+
+### WTW
+
+FILE: [notes/terminal_weight_widening_retains_logarithmic_reaction_clock.md](notes/terminal_weight_widening_retains_logarithmic_reaction_clock.md)
+SOURCE_HASH: `bbcc918b0df181d229ed8af710264d340dea6eb9`
+SUMMARY: CHECKED. A widening terminal weight keeps a constant fine budget with a weaker displacement power and retains its explicit V term. In the frozen Cauchy/logarithmic calibration, the adverse coefficient p is unchanged. This is not a native obstruction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact sources and exclusions are in the note. Review: [audits/root_audit_balanced_child_and_widening_calibrations.md](audits/root_audit_balanced_child_and_widening_calibrations.md), `d443188541cffcb0ca65fad9a7fcd885ddee54ff`.
+READ_NEXT: The displayed inequality and final scope/remaining obligation; retain every source and parameter restriction.
+
+Additional independent bridge/pair audit: [audits/independent_audit_reference_bridge_and_balanced_pair.md](audits/independent_audit_reference_bridge_and_balanced_pair.md), `800356cb4ecd58feda7e65c8d78f6686fe28931f`.
+
+The reference field currents are now paid at substantially sharper scopes, but the SAME-field spatial flux / receiver transport is still unproved. Testing the pair defect against its exact equation alone reproduces the risk ledger. Bounded feedback mass, joint covariance without the correct conditioning, and fixed-prefix estimates with uncontrolled floor constants are not closures. The exact target remains unresolved and the fixed research window is still active.

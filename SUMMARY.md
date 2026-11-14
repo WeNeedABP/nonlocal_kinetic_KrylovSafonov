@@ -82,6 +82,44 @@ work grows like sqrt(N) while the full favorable square and bit-information
 budgets stay bounded. Its fixed-future native chronology is absent, so
 RKR10/PCC6 and the original target remain open.
 
+### Sixth milestone: compensated reference field currents
+
+**KLP-C** proves the coarse positive-test comparison and finite IRA joint
+moments in every dimension and stable order. **YRS** places the full block
+covariance on the actual squared-loss posterior; the saved source windows
+remove young cohorts on a structural fine strip. **RAG** evaluates the
+true reference-age moments, improving the W lower scale to tau^(1/sigma)
+in dimension one and adding a logarithm in dimension two. These do not
+provide conditional V covariance at an exact hidden position.
+
+**RBE** proves the full square-root reference energy C/a, pays the full
+K drift weakly with both receiving factors, and constructs a genuine
+finite-prefix fixed-output Doob law. **RHP** strengthens this to a signed
+absorption: a half-reference subsolution makes the complete favorable
+potential dominate the square-root energy, leaving a linear native-work
+remainder uniform in the fine floor after horizon averaging. Its exact
+pair and conditional-variance currents retain terminal selection and
+all literal source terms.
+
+**RFS/RFM** transfer the SAME field from actual to reference velocity,
+including the absolute reaction weight. RFM's finite even channel pays
+a first-moment receiving error linearly and permits h=1. The exact
+integration by parts leaves one lower-age face and the spatial flux
+`-2 int p Cov(I,Y|F).grad u`. This is an exact reformulation, not a sign.
+**PME** pays the conditional-mean potential times the pair's near-bit
+defect at every fixed prefix, including the previously isolated
+denominator term. Testing that defect alone still returns the risk
+identity. **FPT** pays a genuine positive-age value trace for the SAME
+frozen classifier; its later-posterior calibration is retained.
+
+**BCP/BCF** give the balanced-pair source identities and exact postbirth
+child factorization. Their scalar calibrations rule out a mass-only
+fine-budget argument even when total augmented mass remains bounded.
+**WTW** shows that the tested terminal-weight widening keeps the same
+logarithmic adverse coefficient. All these restrictions are explicitly
+scoped; none supplies a target counterexample. The native spatial flux,
+receiver transport, and alternative BSD telescope remain open.
+
 - **NLA v2:** counted gray-stop and full receiving estimates survive linearly.
   The natural endpoint-g cancellation gives O(alpha) spatial fidelity.
   A full non-even smooth natural law, with its canonical drift, has a
