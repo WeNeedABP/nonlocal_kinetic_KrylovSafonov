@@ -9,6 +9,100 @@ Recovered exact sources and written audits are catalogued in the
 
 ## 14 November continuation
 
+### Final-window refinements: spatial labels, mixed risk and exact matching
+
+The target remains **UNRESOLVED**. CGQ improves CGL's all-age posterior
+projection exponent from 1/6 to 1/4 without changing the prior or its
+linear logarithmic amplitude loss. The large-velocity-coefficient case
+uses the existing conditional estimate; the small-coefficient case uses
+the full uniform spatial digit marginal. Both the likelihood and smooth
+convolution transfers keep the same constants.
+
+SGL fixes that SAME prior and, for every large N, chooses ONE smooth
+spatial label across all tested ages with near-bit error as small as
+prescribed and amplitude budget at least cN-C. Its velocity generator
+and jump square vanish. Its full kinetic transport work, even after
+optimizing over the temporal derivative, is at least c N m^(N/2).
+Thus the frozen geometry still fails to give a uniform spatial-label
+bound, while the actual native full-work hypothesis remains decisive.
+Uniform boundedness also supplies one fixed bounded measurable spatial
+label with divergent but sublinear infinite-prefix budget, consistent
+with SPL's fixed-label theorem. No fixed smooth infinite-budget example
+or admissible native small-work population is asserted.
+
+RQB introduces J_q=E[q(I-u)^2], using the ORIGINAL posterior u. It
+satisfies lambda R<=J_q<=Lambda R. For one actual common symmetric
+translation channel the complete reverse physical current is
+
+    C_q=-(1/2)partial_a J_q-(1/2)int v Gamma u
+                            -int (m/p)Gamma(p,u).
+
+DSF bounds the density cross by a fraction of the physical square and
+the SAME risk-weighted kernel Hellinger score. The conditional-variance
+square is retained, preventing an unjustified product of averages.
+The strict scalar coefficient contraction is true, but does not match
+the two physical jump endpoints automatically. SCA exhibits that edge
+failure and proves a different positive fact: when the complete current
+equals minus the SAME kernel action, its occurrence inside the favorable
+potential can be moved to the left. Arbitrarily large finite structural
+contrast then preserves a positive fraction of the negative forms.
+
+IAG now writes the simultaneous application requirements exactly.
+IRA's age-mixture kernel is not itself a heat semigroup; output
+translations also act on the terminal weight, while fixed-output
+physical translations act on the original velocity ground. All four
+moment forces and both incoming ground differences are retained.
+The scalar finite-upper-age comparison pays its positive age bulk,
+including the true upper face, without a small-contrast assumption.
+For arbitrary marked rows, differentiating J_(q_w) under a common stable
+amplitude is not its individual L_w derivative. The physical-time
+trace also includes the evolving law and sources; no derivative of
+measurable q is introduced.
+
+KDL gives a positive theorem directly on the ACTUAL confined likelihood:
+under positive lower-age deletion at a fixed physical snapshot,
+`Var(J_q)<= [Lambda+2(Lambda-lambda)] [R(a0)-R(a1)]`.
+The same unweighted posterior and full g/k factors remain. This is a
+total-variation estimate; changing normalization adds its actual scalar
+derivative. It still does not supply the full-mark or time telescope.
+
+FVC identifies exactly what a spatial full-transport argument needs:
+the directional median absolute dispersion of V conditioned on the
+EXACT (t,x). Its centered bounded-covariance dual and squared covariance
+formulas are proved. Literal native product births have structural
+dispersion, conditional on a paid full-generator source trace. A single
+CGL graph branch retains the all-age joint spread but has Dirac V|X,
+so the geometric premise alone cannot give this trace/coercivity route.
+No such frozen example is asserted to be an actual old-source law.
+
+NGM pays the actual paired INNER ground mismatch by any prescribed
+lower-face fraction plus structural risk. Its far-output test proves
+that separate pointwise absorption fails for the actual ground and
+terminal decay. In the matched scalar complete kernel current, the
+terminal commutator cancels exactly; the obstruction therefore concerns
+the split, not every combined integrated argument.
+
+FST gives the exact product-source substitution: the remaining terms
+are the receiving collision of B and (V-W).grad_x(B-theta), with the
+literal parent endpoint, test and birth ledger. Its full-stable face
+example shows why value agreement does not identify derivatives.
+OBV checks the genuine NKT/RVP sources: RVP excludes conditional density,
+not weaker fiber dispersion. The old-bit centered covariance witness
+is explicit and is zero at literal product birth, although other
+velocity witnesses give positive dispersion. NKT's paid pathwise BV
+measure still needs a same-field spatial trace, including a fixed
+Borel witness version on that possibly occupation-singular measure.
+
+The native signed terminal reaction, genuine source/fine compatibility
+and full mark aggregation remain unresolved. The next executable test
+is a signed estimate for IAG/NGM's COMBINED outer corrections, or a
+uniformly tested bound for FST's combined source residual. In the latter
+route, OBV6 and the evolved exact-fiber witness must also be proved.
+
+All exact versions and their written audits are in the current source
+index. This section records progress within the original fixed window;
+it does not reset its 19:46:29 UTC deadline or claim target resolution.
+
 ### Tenth milestone: all-age spread countercalibration and exact coupled-cost cancellation
 
 **The target remains unresolved.** The strongest new negative result is

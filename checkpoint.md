@@ -40,6 +40,16 @@ rewriting working files; the working tree was clean immediately after
 that synchronization. This publication record and subsequent research
 are active changes. The fixed deadline remains 19:46:29 UTC.
 
+Tenth milestone publication: remote `main` is
+`5cec9e4c8b0538ffc52f1d41e09d0fc2a7350635`, tree
+`a7380aec7745f4faac246cc4d3e16603cb1455e1`. The commit was created at
+19:04:58 UTC and the remote head verified at 19:05:05 UTC. All 6,547
+file entries were checked against the complete prior tree and the exact
+21-path snapshot. The exact local commit, complete sparse index and
+tracking refs were synchronized without rewriting working files. The
+new independent SPL audit arrived afterward and remains an active file
+with this record and subsequent research. The fixed deadline is unchanged.
+
 Authoritative source: `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, marked block below; also `docs/research/TARGET.md`, blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`.
 Exact marked-block SHA256: `6471c5b268738d6b7e19b5de5acaef919cb66a382863228ea0baac238ef8ce64`.
 
@@ -66,6 +76,54 @@ Exact proofs, hashes and written reviews: [current source index](research/2026-1
 - **JAO** proves a sharp amplitude spectral threshold B_sigma>sigma+1 and an endpoint-diagonal Markov-ordering obstruction. **RCG** identifies the exact consumed robust-control radius. Their scoped written reviews found no gap; neither is a closing estimate.
 
 ## Active work and exact obligations
+
+### Eleventh milestone preparation (active work, clock 2026-11-14 19:39:19 UTC)
+
+Measured elapsed time: 9 hours 52 minutes 50 seconds.
+The original fixed deadline remains 19:46:29 UTC. This save is not the
+execution boundary. The authoritative target remains UNRESOLVED.
+
+- CGQ strengthens the SAME CGL prior to all-age posterior projection
+  exponent 1/4. SGL supplies arbitrarily large budgets for varying smooth
+  spatial near-bit labels on that fixed prior, but their FULL kinetic
+  transport work is necessarily large. Its fixed measurable-label
+  corollary diverges sublinearly, consistently with SPL.
+- RQB/DSF give a risk-bounded one-channel potential, exact complete
+  current, and SAME correlated bit-loss kernel score. SCA permits
+  conditional feedback absorption for every finite contrast; its
+  edge calibration excludes a shortcut from scalar contraction alone.
+- IAG retains the ACTUAL age, terminal and physical/output ground
+  forces. KDL proves total variation of the fixed-q weighted risk is
+  bounded by the decrease of the SAME unnormalized risk under positive
+  lower-age deletion, including the real g/k weights and full tails.
+  Neither auxiliary amplitude derivative is a full physical-time
+  derivative, and no infinite unweighted coefficient-mark sum is made.
+- NGM pays the paired inner ground mismatch by any chosen lower-face
+  fraction plus risk. Its far-output pointwise domination fails at the
+  exact native tail exponents. A matched scalar complete-current
+  cancellation is retained, so no integrated impossibility is claimed.
+- FVC identifies exact conditional-fiber transport dispersion. FST's
+  literal product-source ledger retains receiving collision and
+  signed (V-W).grad(B-theta), with the actual parent faces. OBV reads
+  the NKT/RVP sources precisely: conditional density and dispersion
+  are different, the old-bit witness is zero at literal product birth,
+  and a spatial trace of the SAME kinetic BV measure remains unproved.
+  Its witness version must be fixed on that variation measure.
+
+All exact versions, independent written audits and root reconstructions
+are indexed in the current SOURCE_INDEX. Written audits are not formal
+verification. The final FVC parentheses change clarifies the expectation
+of the square and does not change the theorem.
+
+Next executable action: estimate the SIGNED COMBINATION of IAG/NGM's
+outer physical/output mismatch and actual terminal/age forces, with the
+same posterior, original q_w, real normalization and source faces.
+Bounding those outer terms separately by the favorable potential is
+now excluded by NGM. Alternatively prove a uniformly tested estimate
+for FST's combined receiving collision and spatial mismatch, together
+with the OBV6 same-field trace and an evolved conditional-fiber witness.
+RKR10/PCC6, compatible source/fine closure, and BSD's actual-law marked
+time/horizon telescope and gamma>1 fine face remain unresolved.
 
 ### Tenth milestone preparation (active work, clock 19:02:06 UTC)
 

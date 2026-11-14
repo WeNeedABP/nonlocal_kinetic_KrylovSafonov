@@ -963,3 +963,104 @@ SOURCE_HASH: `9d9de9d21834bf638741d1ef5943e93b2dd23842`
 SUMMARY: Exact-file mathematical reconstruction at the stated scope; author contributions are disclosed. No formal verification or target resolution.
 
 The general frozen-prior amplitude route based only on all-age likelihood spread is now excluded by CGL. The actual native-law signed current, full source/fine compatibility, and BSD actual-law time/horizon and gamma>1 fine-face obligations remain open. The fixed 19:46:29 UTC deadline is unchanged.
+
+## Final-window refinements: spatial labels and the mixed-risk identity
+
+### CGQ
+FILE: [notes/commensurate_graph_spread_improves_to_one_quarter.md](notes/commensurate_graph_spread_improves_to_one_quarter.md)
+SOURCE_HASH: `1f2875cbaf4cd879c420408c72ca0fb10ae799b9`
+SUMMARY: CHECKED. CGL's same fixed prior has the stronger epsilon^(1/4) all-phase posterior bound at EVERY age, under the same likelihoods and independent convolutions. Its linear amplitude loss is unchanged. No native kinetic realization follows.
+EXACT_REVIEW: [audits/independent_audit_one_quarter_graph_spread.md](audits/independent_audit_one_quarter_graph_spread.md), `247fe1c3f6bad94b80e1bed21c42ed2bd28882fa`.
+READ_NEXT: The two cases for b and the exact all-age transfer.
+
+### SGL
+FILE: [notes/fixed_spread_prior_has_large_spatial_label_amplitude_budgets.md](notes/fixed_spread_prior_has_large_spatial_label_amplitude_budgets.md)
+SOURCE_HASH: `c414a368e1c51bd1165e8812ff0e9fffbb79ea84`
+SUMMARY: CHECKED. On ONE fixed CGL prior, varying smooth spatial near-bit labels have order-N amplitude loss and zero velocity jump square. Their full kinetic transport work, optimized over the time derivative, is at least c N m^(N/2). A separate uniform-boundedness argument gives one fixed bounded measurable spatial label with divergent but sublinear prefixes. These are frozen, not native small-work examples.
+EXACT_REVIEW: [audits/independent_audit_spatial_labels_on_the_fixed_spread_prior.md](audits/independent_audit_spatial_labels_on_the_fixed_spread_prior.md), `e8d528d733b500b9da32dcbcde3f748bc42d667f`.
+READ_NEXT: The SAME label across bands, full comparison errors, and transport lower bound.
+
+### RQB
+FILE: [notes/row_weighted_bit_risk_identity_and_mixed_amplitude_gap.md](notes/row_weighted_bit_risk_identity_and_mixed_amplitude_gap.md)
+SOURCE_HASH: `cca0809e068ad19cc8c37c98636bd783d3a1f98a`
+SUMMARY: CHECKED. The coefficient-weighted prediction error is bounded by the SAME bit risk. Its exact one-channel derivative retains the complete physical current, square and density cross. Common-input Hilbert-space positivity gives mixed amplitude bounds O(sqrt(M)) and a weighted tail O(z_0^(-1/2)) under the stated fine premise. No full marked-current identification follows.
+EXACT_REVIEW: [audits/independent_audit_row_weighted_bit_risk_and_mixed_gap.md](audits/independent_audit_row_weighted_bit_risk_and_mixed_gap.md), `f4e0e09769a6a04b62c7432b094aa57ed39856e7`.
+READ_NEXT: RQB7, its exact one-channel hypotheses, and the full-mark diagonal.
+
+### DSF
+FILE: [notes/density_cross_uses_the_same_risk_weighted_kernel_score.md](notes/density_cross_uses_the_same_risk_weighted_kernel_score.md)
+SOURCE_HASH: `00d40e38cb1534fef2fff3cb541ab753c6ab2b76`
+SUMMARY: CHECKED v2. A complete density-cross factorization and Hellinger contraction retain the SAME correlated bit-loss kernel score. The strict scalar coefficient contraction is proved, with the different jump-endpoint weights explicitly excluded from that conclusion. Actual IRA kernel/channel matching and marked aggregation remain.
+EXACT_REVIEW: [audits/independent_audit_density_cross_kernel_score.md](audits/independent_audit_density_cross_kernel_score.md), `7cb4421be4ec10423cf8bca680b85f087f96797f`.
+READ_NEXT: DSF4--7 and the actual-output shift restriction.
+
+### SCA
+FILE: [notes/conditional_current_self_absorption_and_exact_edge_weight_obstruction.md](notes/conditional_current_self_absorption_and_exact_edge_weight_obstruction.md)
+SOURCE_HASH: `4b2bd7a739d5266cace86b618351d5712d3a4a48`
+SUMMARY: Exact conditional algebra: if the complete current and kernel score REALLY match, feedback absorption preserves negative forms without a small contrast coefficient. An exact one-edge example rules out deriving a sharp endpoint-matched bound from the scalar theta contraction alone. Full integrated/native matching is not supplied.
+EXACT_REVIEW: [audits/independent_audit_conditional_current_self_absorption.md](audits/independent_audit_conditional_current_self_absorption.md), `519e4ccabfb7323b46df096fcabc3f7631c95969`. Root also reconstructed SCA1--7.
+READ_NEXT: The three simultaneous SCA2 hypotheses and actual IRA exclusions.
+
+### Additional exact reviews
+
+FILE: [audits/independent_audit_fixed_spatial_label_amplitude_limit.md](audits/independent_audit_fixed_spatial_label_amplitude_limit.md)
+SOURCE_HASH: `6602101c7cd58a08d0de3056c13883d9f18b8d2c`
+SUMMARY: Independent exact-file reconstruction of SPL, including full velocity tails and its nonuniform native scope.
+
+FILE: [audits/root_audit_mixed_risk_and_spatial_label_refinements.md](audits/root_audit_mixed_risk_and_spatial_label_refinements.md)
+SOURCE_HASH: `4394d10aad68a6267f831bb3a4f0c404abfb569c`
+SUMMARY: Root reconstruction of exact RQB, DSF v2, SGL and CGQ. Root's contributions are disclosed; separate audits are pinned. No formal verification or target resolution.
+
+The exact native RKR10/PCC6 obligation remains open. A one-channel risk
+potential and a frozen all-age geometric counterexample must not be
+promoted to a full marked kinetic theorem in either direction.
+
+### IAG
+FILE: [notes/ira_amplitude_bit_risk_keeps_its_age_and_ground_forces.md](notes/ira_amplitude_bit_risk_keeps_its_age_and_ground_forces.md)
+SOURCE_HASH: `307e76b86c07e61a57a6605420b1705007251734`
+SUMMARY: CHECKED v2. Exact actual-IRA amplitude equation retains the positive age bulk, terminal-weight commutator, all four moment forces and both incoming physical/output ground mismatches. A finite-upper-age scalar model has a positive feedback payment, including its real upper face. The fixed-snapshot amplitude derivative is not the full physical trace a=A tau.
+EXACT_REVIEW: [audits/independent_audit_ira_amplitude_age_and_ground_forces.md](audits/independent_audit_ira_amplitude_age_and_ground_forces.md), `5568692735338f803986ea9a4fbdfe170797b081`.
+READ_NEXT: IAG11--16, the positive finite-mass calibration, and the exact actual-time restriction.
+
+### KDL
+FILE: [notes/positive_kernel_deletion_controls_weighted_bit_risk_variation.md](notes/positive_kernel_deletion_controls_weighted_bit_risk_variation.md)
+SOURCE_HASH: `ddad2a3575cd977115c49c21f4d28d84acb76e8d`
+SUMMARY: CHECKED. Under positive likelihood deletion, the TOTAL VARIATION of J_q is bounded by [Lambda+2(Lambda-lambda)] times the decrease of the SAME unnormalized bit risk. This applies directly to actual IRA lower-age variation, retaining g, k and full stable tails. Fixed snapshot, normalization and q are essential; no time telescope or infinite mark sum follows.
+EXACT_REVIEWS: [audits/independent_audit_positive_kernel_deletion_variation.md](audits/independent_audit_positive_kernel_deletion_variation.md), `1d200d65714ebf488424fa360d217ffce54bec3b`; [audits/independent_audit_positive_kernel_deletion_variation_by_independent_route.md](audits/independent_audit_positive_kernel_deletion_variation_by_independent_route.md), `e95c31421d03e18d85b2a49180f56f7386e81ef2`.
+READ_NEXT: KDL4--8 and the separate normalization and chronology terms.
+
+### FVC
+FILE: [notes/conditional_velocity_fiber_dispersion_and_exact_transport_coercivity.md](notes/conditional_velocity_fiber_dispersion_and_exact_transport_coercivity.md)
+SOURCE_HASH: `51672f7ed7c6f88610ddb4c0b660290f45356397`
+SUMMARY: CHECKED. Exact median, bounded centered dual, independent-pair and covariance formulas identify the conditional velocity-fiber input for full spatial transport coercivity. Literal product births have it, subject to a paid generator trace. One single CGL graph branch has all-age likelihood spread but Dirac V|X, so joint spread cannot supply that input. No actual native fiber counterexample is asserted.
+EXACT_REVIEW: [audits/independent_audit_exact_velocity_fiber_transport.md](audits/independent_audit_exact_velocity_fiber_transport.md), `d3f8f268b6f02017afa6627de85e31f9f676f6c4`. Final source clarifies the expectation-of-square parentheses only.
+READ_NEXT: FVC11--15 and the single-branch separation FVC16--18.
+
+FILE: [audits/independent_audit_row_weighted_risk_and_density_score.md](audits/independent_audit_row_weighted_risk_and_density_score.md)
+SOURCE_HASH: `fa2e5bec163b4ce87f7d07c231e775a4a71c85d9`
+SUMMARY: Additional independent reconstruction of exact RQB and DSF v2; all endpoint and mark restrictions are retained.
+
+FILE: [audits/root_audit_actual_amplitude_and_fiber_interfaces.md](audits/root_audit_actual_amplitude_and_fiber_interfaces.md)
+SOURCE_HASH: `59eec73130cf226371d8aff3622786fbd6096d48`
+SUMMARY: Root reconstruction of exact SCA, IAG v2, KDL and final FVC, with final NGM/FST/OBV checks. Contributions are disclosed and native target obligations retained.
+
+### NGM
+FILE: [notes/near_mark_ground_mismatch_and_its_far_output_tail.md](notes/near_mark_ground_mismatch_and_its_far_output_tail.md)
+SOURCE_HASH: `696d0415be43bca3db472f8421ca84438e2e0abd`
+SUMMARY: CHECKED v3. The actual IAG paired inner ground mismatch is paid by an arbitrarily small lower-face fraction plus C_eta risk. A far-output pointwise comparison fails for the exact native ground/terminal decay. The matched scalar COMPLETE kernel current cancels the terminal commutator, so this is not an integrated no-go result; actual characteristic dilation and marked rows remain.
+EXACT_REVIEW: [audits/independent_audit_near_ground_mismatch_and_far_tail.md](audits/independent_audit_near_ground_mismatch_and_far_tail.md), `4e1e5cf7941dfb17732e71e53b34eb72f34d2243`.
+READ_NEXT: NGM4, the exact tail exponents, and the combined scalar cancellation in Section 4.
+
+### FST
+FILE: [notes/source_generator_work_and_the_exact_spatial_field_substitution.md](notes/source_generator_work_and_the_exact_spatial_field_substitution.md)
+SOURCE_HASH: `c30aeb829b11095a61ce56bc2c4ed283e220314c`
+SUMMARY: CHECKED. Exact product-source substitution retains receiving collision, signed parent/receiver mismatch transport, and the literal parent endpoint/test/birth ledger. An explicit full-stable terminal-face example rules out derivative substitution from value agreement and face square work alone. No native prereward or integrated-work counterexample is asserted.
+EXACT_REVIEW: [audits/independent_audit_source_spatial_field_substitution.md](audits/independent_audit_source_spatial_field_substitution.md), `74688b87e7b89cf67612b8270a9ec32e8a34a3db`.
+READ_NEXT: FST5's combined source identity and its absolute-norm restriction.
+
+### OBV
+FILE: [notes/old_source_bit_covariance_and_native_kinetic_variation_interface.md](notes/old_source_bit_covariance_and_native_kinetic_variation_interface.md)
+SOURCE_HASH: `7eb7c0076c86f11f6b91a934af295938340e5815`
+SUMMARY: CHECKED conditional interface. RVP excludes conditional density, not exact-fiber dispersion. The old-bit bounded covariance witness and its moment-free truncation are explicit; that particular witness vanishes at literal product birth. NKT pays its SAME pathwise BV measure, and a spatial-field trace plus evolved witness bound remain unproved. Recent weighting needs its own conditional centering and a fixed Borel witness version.
+EXACT_REVIEW: [audits/independent_audit_old_source_bit_covariance_interface.md](audits/independent_audit_old_source_bit_covariance_interface.md), `831269699b809aeb84f5885b8d58127debb12ef5`.
+READ_NEXT: OBV6 and the exact distinction between occupation and kinetic variation measures.
