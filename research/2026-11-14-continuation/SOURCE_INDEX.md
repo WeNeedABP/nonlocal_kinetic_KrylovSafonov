@@ -609,3 +609,110 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and restrictions are in the sour
 READ_NEXT: The exact current/source formula and final remaining obligation.
 
 The centered-source current is paid for an augmented physical family; its uniform native fine budget is not. This distinction is essential. The original target, original far-reference signed current, and alternative BSD telescope remain unresolved. The fixed 19:46:29 UTC deadline is unchanged.
+
+## Eighth continuation milestone: conservative exact-reaction sources and fixed-label amplitude tests
+
+### RWB
+FILE: [notes/reaction_weighted_balanced_source_and_exact_field_work.md](notes/reaction_weighted_balanced_source_and_exact_field_work.md)
+SOURCE_HASH: `f1dcea6c868fc8876b22889db10fe117d922fe9a`
+SUMMARY: CHECKED. Exact score-weighted balanced source; T_chi<=min(m_k R,sigma P/z); critical total intensity and complete conditional receiver work. No native fine transfer.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and scope are retained in the source. Review: [audits/root_audit_reaction_weighted_conservative_source.md](audits/root_audit_reaction_weighted_conservative_source.md), `21e31f8bcd7ab94b4379258e979613b9ae8b0abb`.
+READ_NEXT: Exact theorem, source/current formulas, and final scope section.
+
+### BUD
+FILE: [notes/balanced_physical_replacement_with_uniform_color_deaths.md](notes/balanced_physical_replacement_with_uniform_color_deaths.md)
+SOURCE_HASH: `a0e42f909d24d5f7b7c0df864ca3932d45220224`
+SUMMARY: CHECKED. Uniform per-color deaths and bounded ground normalization preserve each weighted color mass. Net small-risk gain yields a c/z barrier; new-population fidelity remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and scope are retained in the source. Review: [audits/independent_audit_uniform_color_death_replacement.md](audits/independent_audit_uniform_color_death_replacement.md), `6f6ae36f37a34bb1b32380d589a11b6a8e611f1f`.
+READ_NEXT: Exact theorem, source/current formulas, and final scope section.
+
+### CRR
+FILE: [notes/conservative_reaction_weighted_replacement_and_exact_decoder_work.md](notes/conservative_reaction_weighted_replacement_and_exact_decoder_work.md)
+SOURCE_HASH: `746615eb0613fe12b861fc2901f33e0bea924a6e`
+SUMMARY: CHECKED. Conservative exact-reaction specialization has critical aggregate event clock and a genuine lower barrier. Frozen spatial error has an exact selection covariance; native fields also retain a selected finite difference.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and scope are retained in the source. Review: [audits/independent_audit_conservative_reaction_weighted_replacement.md](audits/independent_audit_conservative_reaction_weighted_replacement.md), `189cbfb9350c149d123be16f8822f3c16ab28125`.
+READ_NEXT: Exact theorem, source/current formulas, and final scope section.
+
+### PCR
+FILE: [notes/product_sources_with_additive_rows_have_small_conditional_reference_reaction.md](notes/product_sources_with_additive_rows_have_small_conditional_reference_reaction.md)
+SOURCE_HASH: `d9f077dc7d1bc9fd935999650ef2f0d5fc91e733`
+SUMMARY: CHECKED. Original additive-row Student product cohorts have q_i/p_i, lambda and A_i bounded by C/z, including the terminal ground and age zero. Feedback and general phase dependence are excluded.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and scope are retained in the source. Review: [audits/root_audit_product_source_scope_and_replacement_current.md](audits/root_audit_product_source_scope_and_replacement_current.md), `59fff5a7bfafe15845c7a93f9768bd53d4b4cb65`.
+READ_NEXT: Exact theorem, source/current formulas, and final scope section.
+
+### PKS
+FILE: [notes/paired_low_error_births_and_weighted_lineage_stopping_cost.md](notes/paired_low_error_births_and_weighted_lineage_stopping_cost.md)
+SOURCE_HASH: `aec3fa1f973355536d0bc2a66435cfa3a4b30487`
+SUMMARY: CHECKED. Coupled receiver acceptance preserves raw balance; finite killing penalties and uniform clones preserve a moving mean-error barrier. Weighted stopping cost is absorbable; rejected reaction and sharp-decoder conversion remain open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and scope are retained in the source. Review: [audits/root_audit_paired_acceptance_and_weighted_stopping.md](audits/root_audit_paired_acceptance_and_weighted_stopping.md), `127ceaf385592a2a5f3730018ba338f55ff51dbc`.
+READ_NEXT: Exact theorem, source/current formulas, and final scope section.
+
+### FCA
+FILE: [notes/fixed_label_projected_amplitude_gap_has_a_multilevel_comb_obstruction.md](notes/fixed_label_projected_amplitude_gap_has_a_multilevel_comb_obstruction.md)
+SOURCE_HASH: `7e13fa1d31aaa77772e11cfa9cc40552f9935a54`
+SUMMARY: CHECKED. One fixed coefficient and finite smooth compact priors have arbitrarily large age-averaged amplitude gaps. Full tails and hidden denominators are retained. Frozen-prior countercalibration only.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and scope are retained in the source. Review: [audits/root_audit_fixed_label_comb_and_conditional_energy.md](audits/root_audit_fixed_label_comb_and_conditional_energy.md), `fcbf5be948d1aca48920d05b3d1dd7f885696937`.
+READ_NEXT: Exact theorem, source/current formulas, and final scope section.
+
+### CVE
+FILE: [notes/conditional_velocity_ground_energy_pays_projected_amplitude_loss.md](notes/conditional_velocity_ground_energy_pays_projected_amplitude_loss.md)
+SOURCE_HASH: `a4d18c94956a7f8d5facfcf7fd5c9e6c966b26a1`
+SUMMARY: CHECKED. Conditional velocity root energy pays the hidden-mixture amplitude loss, allowing singular spatial marginals. Literal product sources qualify; generic evolved laws do not.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and scope are retained in the source. Review: [audits/root_audit_fixed_label_comb_and_conditional_energy.md](audits/root_audit_fixed_label_comb_and_conditional_energy.md), `fcbf5be948d1aca48920d05b3d1dd7f885696937`.
+READ_NEXT: Exact theorem, source/current formulas, and final scope section.
+
+### RVP
+FILE: [notes/real_line_singular_carrier_persists_from_full_product_sources.md](notes/real_line_singular_carrier_persists_from_full_product_sources.md)
+SOURCE_HASH: `84fecb4a1221fbe7e15d40527bbe12e2fd4581a1`
+SUMMARY: CHECKED conditional on inherited RLO. Full product initial velocities and simultaneous birth cohorts retain one actual outgoing null carrier. No nonzero positive ordinary-time subpopulation has conditional V|X density. No target counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and scope are retained in the source. Review: [audits/root_audit_product_source_scope_and_replacement_current.md](audits/root_audit_product_source_scope_and_replacement_current.md), `59fff5a7bfafe15845c7a93f9768bd53d4b4cb65`.
+READ_NEXT: Exact theorem, source/current formulas, and final scope section.
+
+### HVC
+FILE: [notes/hierarchical_comb_retains_selected_band_velocity_spread.md](notes/hierarchical_comb_retains_selected_band_velocity_spread.md)
+SOURCE_HASH: `bd57ae89855b89831b058b4e9cb94bc02984ceb5`
+SUMMARY: CHECKED. FCA persists with likelihood-conditioned velocity small balls and full joint covariance on every selected band. An explicit intermediate-age likelihood violates the all-age premise; no actual native law is asserted.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact inputs and scope are retained in the source. Review: [audits/independent_audit_hierarchical_comb_selected_band_spread.md](audits/independent_audit_hierarchical_comb_selected_band_spread.md), `ef8617c7c441a4a4b6b175d673fe0324783c65ef`.
+READ_NEXT: Exact theorem, source/current formulas, and final scope section.
+
+### Additional exact reviews and material diagnostics
+
+FILE: [audits/independent_audit_uniform_color_death_replacement.md](audits/independent_audit_uniform_color_death_replacement.md)
+SOURCE_HASH: `6f6ae36f37a34bb1b32380d589a11b6a8e611f1f`
+SUMMARY: Scoped written reconstruction of the exact versions named in the review. No formal verification or target resolution.
+
+FILE: [audits/root_audit_fixed_label_comb_and_conditional_energy.md](audits/root_audit_fixed_label_comb_and_conditional_energy.md)
+SOURCE_HASH: `fcbf5be948d1aca48920d05b3d1dd7f885696937`
+SUMMARY: Scoped written reconstruction of the exact versions named in the review. No formal verification or target resolution.
+
+FILE: [audits/root_audit_reaction_weighted_conservative_source.md](audits/root_audit_reaction_weighted_conservative_source.md)
+SOURCE_HASH: `21e31f8bcd7ab94b4379258e979613b9ae8b0abb`
+SUMMARY: Scoped written reconstruction of the exact versions named in the review. No formal verification or target resolution.
+
+FILE: [audits/root_audit_product_source_scope_and_replacement_current.md](audits/root_audit_product_source_scope_and_replacement_current.md)
+SOURCE_HASH: `59fff5a7bfafe15845c7a93f9768bd53d4b4cb65`
+SUMMARY: Scoped written reconstruction of the exact versions named in the review. No formal verification or target resolution.
+
+FILE: [audits/root_audit_paired_acceptance_and_weighted_stopping.md](audits/root_audit_paired_acceptance_and_weighted_stopping.md)
+SOURCE_HASH: `127ceaf385592a2a5f3730018ba338f55ff51dbc`
+SUMMARY: Scoped written reconstruction of the exact versions named in the review. No formal verification or target resolution.
+
+FILE: [audits/independent_audit_hierarchical_comb_selected_band_spread.md](audits/independent_audit_hierarchical_comb_selected_band_spread.md)
+SOURCE_HASH: `ef8617c7c441a4a4b6b175d673fe0324783c65ef`
+SUMMARY: Scoped written reconstruction of the exact versions named in the review. No formal verification or target resolution.
+
+FILE: [audits/independent_audit_conservative_reaction_weighted_replacement.md](audits/independent_audit_conservative_reaction_weighted_replacement.md)
+SOURCE_HASH: `189cbfb9350c149d123be16f8822f3c16ab28125`
+SUMMARY: Scoped written reconstruction of the exact versions named in the review. No formal verification or target resolution.
+
+FILE: [notes/amplitude_gap_discrete_probe.py](notes/amplitude_gap_discrete_probe.py)
+SOURCE_HASH: `752f25a4c1dcececa2beac3de7f09bc0ab9fbfb1`
+SUMMARY: Exploratory finite Cauchy-mixture amplitude computation; seeded inputs and quadrature refinement retained. Numerical optimization and matrix eigenvalue bounds are not certified proofs. Independent two-atom calibration is recorded in the FCA/CVE root audit.
+
+FILE: [notes/amplitude_gap_discrete_probe_results.json](notes/amplitude_gap_discrete_probe_results.json)
+SOURCE_HASH: `4947e5a8f832b8cf33e0bd424dd27fdf449b71ab`
+SUMMARY: Exploratory finite Cauchy-mixture amplitude computation; seeded inputs and quadrature refinement retained. Numerical optimization and matrix eigenvalue bounds are not certified proofs. Independent two-atom calibration is recorded in the FCA/CVE root audit.
+
+FILE: [notes/amplitude_gap_discrete_probe_refinement.json](notes/amplitude_gap_discrete_probe_refinement.json)
+SOURCE_HASH: `fdfe8c3f79795c02683a34cfb6039b43ed461a00`
+SUMMARY: Exploratory finite Cauchy-mixture amplitude computation; seeded inputs and quadrature refinement retained. Numerical optimization and matrix eigenvalue bounds are not certified proofs. Independent two-atom calibration is recorded in the FCA/CVE root audit.

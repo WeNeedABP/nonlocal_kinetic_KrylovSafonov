@@ -9,6 +9,67 @@ Recovered exact sources and written audits are catalogued in the
 
 ## 14 November continuation
 
+### Eighth milestone: conservative reaction replacement and exact entropy obstructions
+
+**The target remains unresolved.** RWB replaces the rough reaction bound
+by its exact score-weighted risk `T_chi`. Its common output selector
+preserves raw color balance and satisfies
+`T_chi<=min(m_k R,sigma P/z)`. BUD/CRR pair the physical births with
+uniform per-color deaths and the exact bounded ground normalization.
+Each receiving-g color mass is constant, the aggregate event clock is
+`C/(tau z)`, and the net source gain cancels the full reaction in the
+small-risk region. A first-crossing argument proves a structural `c/z`
+lower barrier for this new population on every positive prefix.
+
+The missing fine transfer is now an exact quantity. For a frozen spatial
+decoder, replacement work is the covariance of its error with the
+parent's selected birth rate. For a velocity-dependent native field it
+also contains the full selected receiving increment. A small mean event
+clock does not bound either term by the original linear error. PCR proves
+the conditional `C/z` rate bound for ORIGINAL product-source populations
+under additive rows, retaining the terminal Student ground and all ages;
+selected feedback and general phase-dependent rows are outside that proof.
+
+PKS accepts a coupled pair of receivers only when both have low SAME
+Bellman error, so the accepted raw output balance is exact. Bounded
+killing penalties above a moving level `h0 z`, with explicit uniform
+survivor cloning, preserve a mean-error barrier. The actual z-weighted
+killing/cloning current is absorbable into a reserve of accepted source
+gain. The rejected reaction `T_rej/tau` and the conversion from fixed-future
+Bellman error to the current sharp decoder remain unpaid. No limiting
+hard-stop receiving trace or global fine theorem is asserted.
+
+FCA proves that a fixed coefficient does not repair a generic projected
+amplitude telescope: for every N, a finite smooth compact phase prior
+reuses the same bit on N age bands with total amplitude loss at least cN.
+The complete stable tails and all hidden mixture denominators are paid.
+HVC strengthens this calibration with uniform likelihood-conditioned
+velocity spread and full joint covariance ON those bands. It explicitly
+violates the all-age premise at intermediate scales, so it does not refute
+the actual old-source KLP theorem or the target.
+
+CVE provides a complementary positive theorem. Conditional velocity
+root energy pays the exact hidden-mixture error, yielding an amplitude
+budget with an explicit `H times energy` term even for singular spatial
+marginals. Literal Student product births satisfy it. RVP extends RLO's
+actual real-line law to arbitrary full initial velocity distributions
+independent of uniform position, and to simultaneous product cohorts under
+one common row. Their outgoing null carrier excludes any nonzero ordinary-
+time subpopulation with conditional velocity density given X. Thus CVE's
+birth-face premise cannot be propagated generically after measurable-row
+evolution. This is an auxiliary obstruction, not a classical Hölder
+counterexample or a synchronized native failure sequence.
+
+The amplitude diagnostic and its doubled-quadrature results are saved.
+An independent two-atom Cauchy check agrees with the analytic integral;
+the numerical optimization is exploratory and proves none of the above
+theorems. Exact source hashes and separate written audits are in the
+[current index](research/2026-11-14-continuation/SOURCE_INDEX.md).
+
+Current actions are the CRR/PKS native error gates and an amplitude bound
+using KLP's full continuum of likelihood scales or an actual physical
+current. The window remains active with its fixed 19:46:29 UTC deadline.
+
 ### Seventh milestone: actual balanced births and paid receiver resolvents
 
 **Target still unresolved.** The new **CBR** construction centers the artificial

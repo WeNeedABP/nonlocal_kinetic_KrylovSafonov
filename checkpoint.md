@@ -23,6 +23,8 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. New authorized research 
 
 - Sixth milestone published on remote `main`: `49b4d64ce7231bb0d24f17405d873c482235dfff`, tree `387d43cf0c464a9ebc5fd2d5097e2d1c8c16c3f1`; created at 16:09:25 UTC and verified at 16:09:34 UTC. All 6,466 blobs were checked against the prior complete tree plus the exact 26-path snapshot. The local exact commit, complete sparse index and tracking refs were synchronized without rewriting any working files; the working tree was clean immediately afterward. Research continues, and this publication record plus subsequent work belong to a later commit. The fixed deadline remains 19:46:29 UTC.
 
+- Seventh milestone published on remote `main`: `9c3650b9d6083b1bc23c0b2736041c1247703d4d`, tree `9c73d193883ac65ffb04a8df91aaf9ba50e0e75e`; created at 17:00:51 UTC and verified at 17:00:57 UTC. All 6,484 blobs were checked against the prior complete tree plus the exact 22-path snapshot. The local exact commit, sparse index and tracking refs were synchronized without rewriting working files. The unfinished amplitude-probe script/results were deliberately excluded for their pending scope note and quadrature check. This publication record and subsequent work remain active changes. The fixed deadline is still 19:46:29 UTC.
+
 ## Exact authority and contract
 
 Authoritative source: `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, marked block below; also `docs/research/TARGET.md`, blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`.
@@ -51,6 +53,44 @@ Exact proofs, hashes and written reviews: [current source index](research/2026-1
 - **JAO** proves a sharp amplitude spectral threshold B_sigma>sigma+1 and an endpoint-diagonal Markov-ordering obstruction. **RCG** identifies the exact consumed robust-control radius. Their scoped written reviews found no gap; neither is a closing estimate.
 
 ## Active work and exact obligations
+
+### Eighth milestone preparation (active work, clock 17:35:23 UTC)
+
+Measured elapsed time: 7 hours 48 minutes 54 seconds. Deadline remains
+19:46:29 UTC. This is a research checkpoint, not an execution boundary.
+
+- RWB/BUD/CRR are checked: the exact centered reaction has a balanced
+  physical source; uniform color deaths and bounded ground correction
+  preserve both weighted masses. Total replacement intensity is critical
+  C P/(tau z). The actual new population has a c/z lower risk barrier.
+  Its native constant fine budget is not established. CRR13 and CRR15
+  isolate the exact selected-rate covariance and receiver increment.
+- PCR proves conditional reference-reaction bounds C/z for original
+  additive-row product-source cohorts, including the terminal ground,
+  all physical tails, and zero source age. Selected feedback does not
+  preserve that representation; general phase-dependent rows are excluded.
+- PKS is checked at finite bounded killing penalty: paired low-error
+  acceptance preserves raw balance; uniform survivor cloning and the
+  moving h0 z threshold give an absorbable weighted stop current. The
+  rejected reaction PKS18 and the current theta-versus-H conversion remain.
+- FCA proves unbounded age-averaged amplitude loss for one fixed label
+  and smooth compact frozen priors. HVC retains selected-band posterior
+  velocity spread and full joint covariance, but expressly violates the
+  all-age likelihood premise. Both have exact written audits and are
+  not native counterexamples. The finite Cauchy diagnostic and its
+  doubled-quadrature refinement are included with their limited scope.
+- CVE proves a positive amplitude budget with explicit conditional
+  velocity root energy. RVP extends the inherited real RLO law to full
+  product velocity sources and simultaneous cohorts under one common
+  row; no positive ordinary-time subpopulation has conditional V|X
+  density. Thus generic positive-age propagation of CVE is unavailable.
+
+Next executable actions: pay CRR13/15 or the rejected reaction PKS18
+with the original linear native error and a valid sharp-decoder conversion;
+and test a projected amplitude estimate using KLP's full continuum of
+likelihood scales or the actual physical current. The original RKR10
+signed gate remains open. No complete candidate exists. Research continues
+under the same fixed deadline, and the exact target block below is unchanged.
 
 ### Seventh milestone preparation (active work, clock 16:58:39 UTC)
 

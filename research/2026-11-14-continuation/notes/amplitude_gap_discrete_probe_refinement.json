@@ -1,0 +1,40 @@
+{
+  "warning": "Quadrature convergence diagnostic, not a certified numerical proof; colors are held fixed from original search.",
+  "quadrature": {
+    "cauchy_nodes": 160,
+    "log_age_nodes": 480
+  },
+  "log_age_interval": [
+    -11,
+    3
+  ],
+  "checks": [
+    {
+      "case": "random_32",
+      "fixed_original_colors": true,
+      "old_gap": 0.1268626099947367,
+      "refined_gap": 0.1268318513271561,
+      "absolute_change": 3.075866758059376e-05,
+      "constant_vector_error": 1.2150827577105637e-05,
+      "minimum_eigenvalue": -2.2327865925504783e-09
+    },
+    {
+      "case": "digital_32",
+      "fixed_original_colors": true,
+      "old_gap": 0.06899251674223283,
+      "refined_gap": 0.06897626724506625,
+      "absolute_change": 1.624949716658164e-05,
+      "constant_vector_error": 3.3208870252997985e-06,
+      "minimum_eigenvalue": -4.880409409935282e-10
+    },
+    {
+      "case": "grid_25",
+      "fixed_original_colors": true,
+      "old_gap": 0.16719381818480744,
+      "refined_gap": 0.16717981752880057,
+      "absolute_change": 1.4000656006873946e-05,
+      "constant_vector_error": 5.772378158737639e-06,
+      "minimum_eigenvalue": -4.1644198332995565e-10
+    }
+  ]
+}
