@@ -350,3 +350,76 @@ Additional exact provenance:
 - Existing NDF `0f184cb691962419934f90accfa723bed27e1a36` is stronger than the new x-independent PFC corollary. VS/PTC/OST were also recovered and read as existing inputs; they are not new results of this window.
 
 The most concrete positive next action is to integrate BSD11's genuine mark-dependent amplitude drops through the actual physical-time/horizon rectangle. SAE pays fixed amplitude comparisons, but not the changing projected center. The native alternative remains RKR10/PCC6 with the actual fixed future reward and literal sources. No complete candidate exists.
+
+## Fifth milestone: actual posterior spread and the full kinetic likelihood
+
+### SPV
+FILE: [notes/stable_spatial_observation_has_uniform_posterior_velocity_spread.md](notes/stable_spatial_observation_has_uniform_posterior_velocity_spread.md)
+SOURCE_HASH: `a65d5e874a3511d4ceb96be96a482a99716c3874`
+SUMMARY: CHECKED. Matching stable spatial noise gives pointwise actual posterior velocity slabs, bounded dispersion and output-weighted pair energies. The full actual law and older conditioning are retained; arbitrary future-selected submeasures are excluded.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and excluded conclusions are in the source. Review: [audits/independent_audit_stable_observation_posterior_spread.md](audits/independent_audit_stable_observation_posterior_spread.md), `4493f306430e4c8eee89d913cd1e836adc030c7d`.
+READ_NEXT: The theorem, actual-law/chronology proof, and final scale and scope restrictions.
+
+### SGP
+FILE: [notes/slow_velocity_ground_preserves_posterior_spread.md](notes/slow_velocity_ground_preserves_posterior_spread.md)
+SOURCE_HASH: `0ebcababf92b1775e1260ba722097fb8e8b67898`
+SUMMARY: CHECKED. Slow terminal grounds preserve posterior spread with appropriately heavy Student spatial noise. The finite-second-moment regime is separately restricted to sigma>1. This is not a replacement of the native fast ground.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and excluded conclusions are in the source. Review: [audits/independent_audit_slow_ground_posterior_spread.md](audits/independent_audit_slow_ground_posterior_spread.md), `ef9073aeecf6426ff6e7cd6e6fb2c32d72a4b156`.
+READ_NEXT: The theorem, actual-law/chronology proof, and final scale and scope restrictions.
+
+### FGP
+FILE: [notes/native_fast_ground_preserves_posterior_velocity_spread.md](notes/native_fast_ground_preserves_posterior_velocity_spread.md)
+SOURCE_HASH: `3902f9d13064fc96e82a8d493ba1ed3606bb388b`
+SUMMARY: CHECKED. The actual natural small/large split and genuine receiver line bound give posterior velocity spread for the native fast ground. Exact killed-small last-event chronology and bounded Feynman--Kac conversion preserve the native alpha power.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and excluded conclusions are in the source. Review: [audits/independent_audit_native_fast_ground_posterior_spread.md](audits/independent_audit_native_fast_ground_posterior_spread.md), `6fc44cb08da87a014bfa76db65feee64e286b217`.
+READ_NEXT: The theorem, actual-law/chronology proof, and final scale and scope restrictions.
+
+### GOP
+FILE: [notes/native_posterior_spread_for_general_smooth_observation_kernels.md](notes/native_posterior_spread_for_general_smooth_observation_kernels.md)
+SOURCE_HASH: `d2ac04479c87eab3bee2e7810f39a3f1053903a0`
+SUMMARY: CHECKED. Splitting at the actual rho scale permits general positive smooth observation kernels with bounded relative derivatives. It retains the canonical drift, C/h hazard over only h, and all receiving marks.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and excluded conclusions are in the source. Review: [audits/independent_audit_general_kernel_native_posterior_spread.md](audits/independent_audit_general_kernel_native_posterior_spread.md), `4ea78159f0fcea95e146eb6098d60ad901c3cb4a`.
+READ_NEXT: The theorem, actual-law/chronology proof, and final scale and scope restrictions.
+
+### PLP
+FILE: [notes/phase_likelihood_posterior_spread_and_exact_ira_observation.md](notes/phase_likelihood_posterior_spread_and_exact_ira_observation.md)
+SOURCE_HASH: `e1fd82f6d88049969eaee1acc275396d9693b65e`
+SUMMARY: CHECKED. A general phase-likelihood theorem applies to the EXACT IRA posterior, terminal k and every auxiliary Gaussian floor. Actual V has spread at tau^(1/sigma), with a sharper true-reference-age mixture scale. This version retains the old-source buffer and does not assert X/W spread.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and excluded conclusions are in the source. Review: [audits/root_audit_native_phase_likelihood_observation.md](audits/root_audit_native_phase_likelihood_observation.md), `f0ff54656cf3910aad1eb28239f34e0ce5f772d8`.
+READ_NEXT: The theorem, actual-law/chronology proof, and final scale and scope restrictions.
+
+### PSP
+FILE: [notes/native_product_sources_have_posterior_spread_at_every_age.md](notes/native_product_sources_have_posterior_spread_at_every_age.md)
+SOURCE_HASH: `f998306154b493f47ae87cacf99fb67493e367ec`
+SUMMARY: CHECKED. Genuine product-source eta supplies the young-cohort velocity spread, removing PLP/GOP source-age restrictions for the exact accumulated product population and literal birth face. No X/W newborn spread or receiving field trace follows.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and excluded conclusions are in the source. Review: [audits/independent_audit_native_product_source_posterior_spread.md](audits/independent_audit_native_product_source_posterior_spread.md), `3d239ab8a05ff0205ff9ebf862f63d7fbc39004a`.
+READ_NEXT: The theorem, actual-law/chronology proof, and final scale and scope restrictions.
+
+### KLP
+FILE: [notes/kinetic_likelihood_all_phase_posterior_concentration.md](notes/kinetic_likelihood_all_phase_posterior_concentration.md)
+SOURCE_HASH: `8f75ec6f2ea33f0a9a7d869ed6f05f0b894397da`
+SUMMARY: CHECKED. Every normalized phase projection has a posterior slab power under a positive bounded likelihood with bounded kinetic log-score. The complete large skeleton, observation-weighted count, constant reference comparison, and actual finite-channel likelihood are paid. The native smooth construction and old-source buffer are explicit; IRA hidden W is included without a new floor.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and excluded conclusions are in the source. Review: [audits/independent_audit_all_phase_likelihood_concentration.md](audits/independent_audit_all_phase_likelihood_concentration.md), `9dbaf6c20abab7dd8d7b57f37a55425e6ea816b2`.
+READ_NEXT: The theorem, actual-law/chronology proof, and final scale and scope restrictions.
+
+### MCE
+FILE: [notes/actual_outgoing_singularity_excludes_a_generic_spatial_carrier.md](notes/actual_outgoing_singularity_excludes_a_generic_spatial_carrier.md)
+SOURCE_HASH: `d918d1f1f79f49c8b7bef933e12d7f550aa25828`
+SUMMARY: CHECKED consequence of the existing RLO law. A generic mixed spatial carrier implies all affine outgoing projections are absolutely continuous, contradicting that actual example even at L1. No new target or spatial-time occupation counterexample is constructed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and excluded conclusions are in the source. Review: [audits/independent_audit_generic_mixed_carrier_exclusion.md](audits/independent_audit_generic_mixed_carrier_exclusion.md), `1e0d404856df4632c9c419949a1212d016820be5`.
+READ_NEXT: The theorem, actual-law/chronology proof, and final scale and scope restrictions.
+
+### FBW
+FILE: [notes/frozen_one_bit_stable_covariance_has_unbounded_amplitude_work.md](notes/frozen_one_bit_stable_covariance_has_unbounded_amplitude_work.md)
+SOURCE_HASH: `5c201694490c359eebfbe4ebd98be1bd29e94fdd`
+SUMMARY: CHECKED frozen experiment. One fixed binary label and one full even row have signed amplitude covariance work growing like sqrt(N), while the entire favorable square, bounded bit information and ordinary risk clock remain bounded. Positive-floor dithering makes the bit deterministic; native chronology is absent.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and excluded conclusions are in the source. Review: [audits/independent_audit_frozen_one_bit_amplitude_work.md](audits/independent_audit_frozen_one_bit_amplitude_work.md), `44ac88c88bf9aaa3e286cc349d84245d59143040`.
+READ_NEXT: The theorem, actual-law/chronology proof, and final scale and scope restrictions.
+
+Additional exact reviews and parked calculation:
+
+- KLP conceptual/chronology audit: [audits/independent_conceptual_audit_all_phase_likelihood_concentration.md](audits/independent_conceptual_audit_all_phase_likelihood_concentration.md), `508e18caa6a462e987328a14c5b097fee92a5b40`.
+- PSP second full review: [audits/independent_audit_every_age_product_source_posterior_spread.md](audits/independent_audit_every_age_product_source_posterior_spread.md), `b88269f17d95feedd23499d3a9e7090f13190922`.
+- FHT, [notes/free_horizon_positive_tensor_and_matching_scale_loss.md](notes/free_horizon_positive_tensor_and_matching_scale_loss.md), `19f9473a72a7558350d240275327d55c051707e9`: PARKED direct tensor calculation. Its true endpoint flux leaves a matching-scale bound weaker than trivial convolution. No new integrability conclusion or complete independent audit is claimed.
+
+The new posterior theorems keep the same actual observation and native source where stated. They do not identify the native field on a different spatial receiver. The next action is to use these quantitative scales in RKR10 or the BSD physical-time/horizon integral, without substituting a generic one-bit potential or mixed spatial carrier. The exact target remains unresolved.

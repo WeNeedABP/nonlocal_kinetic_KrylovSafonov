@@ -18,6 +18,8 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. New authorized research 
 - Second milestone published on remote `main`: `5792d4543f77fb7344687518d74e3676acc53fa1`, tree `feca7fe5da8896da013d0553c349b977ebcd2170`; created at 11:35:22 UTC and verified at 11:35:31 UTC. All 6,383 blobs were checked against the prior complete tree plus the exact 27-path snapshot; unrelated historical contents were preserved. The local exact commit/index and tracking refs were synchronized. Later worker notes and this publication record remain active work for a subsequent commit.
 - Third milestone published on remote `main`: `7eb2c4b309df9d64a758d3c7d4d554f66bcb1cef`, tree `0422bd4ba42b0e047ad3d8f3f9153aaba06b38b8`; created at 12:28:45 UTC and verified at 12:28:50 UTC. All 6,402 blobs were checked against the prior complete tree plus the exact 23-path snapshot. The local exact commit, complete sparse index, `main` and `origin/main` were synchronized without changing worker contents; the working tree was clean immediately afterward. Research continues, and this publication record is active work for the next commit.
 
+- Fourth milestone published on remote `main`: `8fc56fdecab07bc9581b56d92f87f2b6f64f40ed`, tree `299adb1876b84860888cc83b1be8421db129072d`; created at 13:41:50 UTC and verified at 13:41:55 UTC. All 6,423 blobs were checked against the prior complete tree plus the exact 25-path snapshot, preserving unrelated history. The local exact commit, complete sparse index and both tracking refs were synchronized; the working tree was clean immediately afterward. This publication record and subsequent research are active work for the next commit.
+
 ## Exact authority and contract
 
 Authoritative source: `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, marked block below; also `docs/research/TARGET.md`, blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`.
@@ -47,9 +49,14 @@ Exact proofs, hashes and written reviews: [current source index](research/2026-1
 
 ## Active work and exact obligations
 
-### Fourth milestone preparation (active work, clock 13:39:49 UTC)
+### Fifth milestone preparation (active work, clock 14:47:34 UTC)
 
-Elapsed time at this observed clock is 3 hours 53 minutes 20 seconds. The fixed deadline is unchanged and research continues; this is not an execution boundary.
+Elapsed time at this observed clock is 5 hours 1 minute 5 seconds. The fixed deadline is unchanged and research continues; this is not an execution boundary.
+
+- SPV proves actual pointwise posterior velocity spread under matching stable output noise. Its output-weighted pair-energy and bounded-dispersion consequences are relative and retain the natural scale. FGP/GOP extend this to the actual native fast ground and general positive bounded-score observation kernels through finite-channel chronology, without changing the native alpha power.
+- PLP applies a general phase likelihood to the EXACT IRA observation: the terminal k(W) and arbitrarily small/zero independent Gaussian floor are included, not replaced. Its actual-V spread has a source-age buffer. PSP removes that buffer for the genuine product population and literal birth face, and retains the sharper posterior-reference-age mixture scales. These sources and exact audits are saved.
+- KLP proves ALL normalized phase-projection spread under a positive bounded likelihood with kinetic log-score bounded by B. The proof retains the whole large-jump skeleton; its observation-weighted count is controlled using the primary Hou--Zhang CONSTANT-coefficient kinetic stable comparison. The native smooth-law construction is explicit. IRA X/W as well as V are covered after the true old-source buffer; Gaussian latents are conditioned first and positively mixed. This is not an unblurred density or field trace. Independent full and conceptual audits passed the exact source.
+- MCE checks that RLO's actual singular outgoing projection excludes a GENERIC mixed spatial carrier even at L1; PFC remains conditional or applicable to narrower laws. FBW checks a frozen one-bit, one-row signed amplitude current with unbounded work and bounded full dissipation/information. It is not native chronology. The direct free-horizon positive tensor FHT was parked after its displayed scale bound proved weaker than trivial convolution.
 
 - VSC/VSR/SVS: exact Student and stable velocity regularizations preserve original-sender curvature and receiving fidelity; independent stable-age variation is linear. VWT/PSW: original-ground action, full bracket, fixed-test transport and literal source work are checked.
 - PSM/ASM: genuine product/reset faces have simultaneous maximal fidelity, including all scales in a fixed bounded family. DAF: a DIFFERENT native dynamic-average field has arbitrary-stopping fidelity. No velocity score is transferred to that field.
@@ -83,7 +90,7 @@ All new research belongs in `research/2026-11-14-continuation/`. Historical sour
 
 ## Next executable action
 
-Test a finite mark-probability coefficient potential or exact amplitude Fubini identity for BSD11, preserving its signed drops and the physical-time/horizon geometry. In parallel, test a genuinely bilinear native source/crossing trace using the same regularized field, rather than an arbitrary mismatch. Check targeted historical provenance before extending a known diagnostic. Continue genuine research until the fixed deadline, an audited resolution, or an actual environment boundary.
+Test PLP/PSP/KLP's SAME-observation posterior information in the signed RKR10 reaction or BSD physical-time/horizon interface, keeping the source-age/likelihood scales and the same native field. Root is deriving the associated positive-test comparison and finite IRA posterior moment/covariance consequences. A risk-selected feedback population is only exploratory: independent reference resampling squares a small loss, while correlated copies lose the factorization needed by RKP. Check that interface before any cancellation claim. Continue genuine research until the fixed deadline, an audited resolution, or an actual environment boundary.
 
 ## Exact target (unchanged)
 

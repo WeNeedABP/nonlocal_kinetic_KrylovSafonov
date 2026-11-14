@@ -48,6 +48,40 @@ refute the backward target nor exclude a projected exponent near L1.
 
 ## New natural-law route
 
+The fifth milestone establishes actual posterior concentration at the
+kinetic observation scale. **SPV** gives a pointwise bound using matching
+stable spatial noise. **SGP/FGP/GOP** extend the argument to slow grounds,
+the actual native fast ground, and general positive observation kernels
+with bounded relative derivatives. FGP/GOP retain actual finite-channel
+chronology and the canonical natural drift. **PLP** integrates the
+reference increment first and applies the phase-likelihood theorem to
+IRA's exact posterior, including its terminal weight and every Gaussian
+floor. **PSP** removes the velocity-spread source-age buffer for the
+genuine product population and its literal birth face.
+
+**KLP** proves the stronger all-phase statement under any positive bounded
+likelihood L with `h rho |grad_x log L|+rho |grad_v log L|<=B`,
+`rho=h^(1/sigma)`: every unit phase projection has posterior slab
+probability at most `C epsilon^delta` at scales `(h rho,rho)`.
+Its native smooth-law proof conditions on an independent constant large
+jump skeleton only under a constructed base law. Bounded-jump exponential
+moments and PTC pay every frozen skeleton; a primary constant-coefficient
+kinetic heat-kernel comparison pays the likelihood-weighted count; a
+finite-channel likelihood restores the actual law. The original endpoint
+ground can be included directly. IRA's hidden W, as well as V, is covered
+after a true source-age buffer. No Holder inequality is applied to a
+native alpha error. Written audits found no gap at this stated scope.
+
+These posterior results retain positive observation scales. They neither
+remove blur nor identify a native field value at a spatial receiver.
+The free-horizon tensor test **FHT** still has a worse scale cost than
+trivial convolution. **MCE** records the direct consequence of the old
+RLO example that a generic spatial mixed carrier cannot be assumed.
+**FBW** gives a frozen one-bit row whose signed full amplitude covariance
+work grows like sqrt(N) while the full favorable square and bit-information
+budgets stay bounded. Its fixed-future native chronology is absent, so
+RKR10/PCC6 and the original target remain open.
+
 - **NLA v2:** counted gray-stop and full receiving estimates survive linearly.
   The natural endpoint-g cancellation gives O(alpha) spatial fidelity.
   A full non-even smooth natural law, with its canonical drift, has a
