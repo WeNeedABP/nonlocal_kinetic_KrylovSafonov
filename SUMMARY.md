@@ -9,6 +9,29 @@ Recovered exact sources and written audits are catalogued in the
 
 ## 15 November continuation
 
+### Eighth active bundle: power nonconcentration and a finite-rate native entropy gate
+
+**FCL** resolves the weak-chain obstruction for the leading HLO route by an actual finite-physical-rate approximation at each fixed native smooth stage. It preserves the literal original sources, all remaining receiving tails, the exact native Bellman work and the raw harmonic fine face. A copied-control radial coupling gives uniform-start value convergence; small omitted quadratic variation alone is not used as a substitute for coefficient stability. At positive cutoff the observed vector measures are absolutely continuous curves in L1. Their weighted outgoing term contains the RECEIVING native value, which yields a legitimate ordinary incoming posterior and a rigorous perspective entropy chain without spatial posterior derivatives.
+
+The exact sufficient gate is now **FCL27**: a lower bound on the GROUPED signed current Z_delta+R_delta by a strict negative fraction of its positive reference dissipation S_delta, plus a native error tending to zero, uniformly in the physical cutoff. The cutoff can then be removed after fixing the native smooth stage; no identification of limiting individual posterior traces is needed. This current absorption remains OPEN.
+
+**RBI** pays an additional part of the native receiving refit. Its exact balance is
+In+Diss+V(source)=Out+V(terminal)+Cross+Loss.
+The sender rate-bias score log(a_i^0/u_i) is even in the ORIGINAL physical mark because the common receiving ground cancels. It is bounded by log(Lambda/lambda), so its cross term is paid by the complete native centered curvature, without a cutoff-rate factor. The raw fine face pays V(terminal). Consequently incoming refit is bounded by sender rate bias plus a vanishing native error. Out itself is not paid and may carry the divergent small-mark rate; it must remain grouped with the actual uncolored current.
+
+**HMR/HTI/WPI** provide a new positive POWER bound for actual full laws in the specified multifocal Fourier class. HMR controls the full affine holding mark channel independently of physical mark subdivision. HTI gives a uniform product reference for the JOINT waiting-time and physical-mark transition. WPI records adaptive Whitney cells of the external terminal-time interval. Only the reference posterior is kept uniform; no uniformity is assumed for the true correlated posterior. A negative interval-width moment and a likelihood moment tending to one permit summation of all interaction orders at every fixed contrast reserve. This upgrades QFO's subpower modulus to
+integral |Phi(t;k)| dt <= C M(1+|k|)^(-gamma)
+and integral sup_x mu_t^X(B_r(x))^2 dt <= C M^2 r^gamma,
+for some structural gamma>0 on each positive time strip.
+
+**MTE/PTF/FMR** extend the power theorem. MTE allows overlapping fixed positive mark envelopes and arbitrary time amplitudes. PTF records PHYSICAL interaction times, so time-dependent phase centers and timewise Fourier routing become recorded output and do not reweight external time. FMR replaces a finite library by an explicit Borel subprobability Fourier-measure kernel, with no frequency moment needed when the perturbed physical activity is finite. Its direct finite-rate Dyson/Fubini argument concerns the same actual law. The representation with uniformly bounded Fourier variation is an extra hypothesis, not a consequence of a bounded measurable coefficient.
+
+**MTS** supplies the actual-law passage to full physical activity under a globally state-Lipschitz original row. Its odd radial maps agree exactly above the small cutoff; their squared discrepancy is O(delta^(2-sigma)). Matched complete large proposals cancel before the first mismatch, so no large-jump first moment is assumed. The resulting fixed-frequency convergence transfers FMR's bounds, whose final constants are independent of the individual Lipschitz constant. An arbitrary merely measurable state row is outside this passage.
+
+These power estimates still do not prove a common frequency-block bound, arbitrary-small-volume-set control, colored overlap, total variation continuity, or the unrestricted target. The leading next actions are FCL27's actual paired current and a genuinely common-output Fourier norm.
+
+**Observed execution interruption.** At 22:23:36 UTC the local execution environment became unavailable and shell/file commands began returning "No usable execution environment is available." GitHub and clock tools remained usable. All nine new mathematical source files and their eight original non-root audits were recovered from retained exact tool text and uploaded as blobs with hashes equal to their pre-interruption local hashes. A newly written scoped HTI recheck replaces an unrecoverable unpublished root audit text; its separate provenance is explicit. No mathematical source was reconstructed under an old hash. Connector-based preservation and mathematical work continued. The fixed deadline remains 16 November 00:37:22 UTC; this interruption is not represented as ten hours of execution.
+
 ### Seventh active bundle: all fixed orders, full-law nonconcentration and hidden shear
 
 **DWG/KSU/FAE/FIO** now control every fixed interaction coefficient for the dense disjoint-band cosine row, without matching phase frequencies to physical marks. The proof retains a common mass and arrival-age-density budget for each positive prefix component before taking frequency/time suprema. Large spatial excursions are split by their actual affine age slabs. The exact block estimate is `C_K M²(1+log N)^(K-1)/N`, hence every fixed coefficient belongs to `L²_t H_x^s` for s<1/2. FAE's raw labelled Lp estimate is explicitly insufficient under identical-phase mark subdivision.

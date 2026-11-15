@@ -1,6 +1,6 @@
 # Research checkpoint — active 15 November 2026 continuation
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. A new authorized 10-hour window is ACTIVE.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. A new authorized 10-hour window is ACTIVE. Local execution became unavailable at the observed 22:23:36 UTC; GitHub-based preservation and research continue.
 
 ## Execution and repository
 
@@ -17,28 +17,35 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. A new authorized 10-hour
 
 ## Latest publication and active timing
 
-Sixth milestone published as `185723ee0fa95a2a11da48926c1533a0da7bd248`,
-tree `d48996c6bf401fed85003553ab015662ddf58493`, verified at
-**20:46:11 UTC**. All 6,892 files were checked against the preceding
-complete tree: 6,802 unchanged, five intended updates, and 85 additions.
-The five updates are the four navigation files and the scoped LHP v4
-source correction. Local exact HEAD/tree and origin/main agree.
-The snapshot preserves the NRE/NPP/NHC/NGE/EGB/BPE entropy bundle,
-RVC/RMP/RTA proper-class theorems, DBI first-interaction estimate,
-all their version-specific reviews, completed exact f8 certificates,
-SGN refinements and the exact f32 point-source witness.
+Seventh milestone published as `4b0633b187287f4b8bba8be5b8f8dcffca5278ae`,
+tree `7730cb20b7713b3a7dbcb4d036807e3e608a1c50`, verified at
+**21:50:18 UTC**. All 6,937 non-directory entries were compared with the
+preceding complete tree: 6,888 unchanged, four intended navigation
+updates and 45 additions. Exact local HEAD/tree and origin/main agreed
+at that verification; the current inaccessible local checkout is not
+claimed to track subsequent connector-only commits automatically.
 
-Elapsed at verification: **6 hours 8 minutes 49 seconds**.
-The fixed deadline remains 2026-11-16 00:37:22 UTC. This publication
-is not an execution boundary. The seventh bundle is prepared at the observed
-**21:47:08 UTC**, elapsed **7 hours 9 minutes 46 seconds**. It includes
-HLO, FIO/QFO/QFR, AMI, their scoped reviews, the completed budgeted f32
-certificate and the audited v4 finite-pool/continuum discrepancy. These
-changes are still pending publication at this snapshot; no unfinished
-certificate is described as complete. The deadline remains fixed.
-The previous fifth milestone is
-`353e5e4497d9fa2417cbfd5120b0aa2a91a23d09`, verified19:30:16;
-fourth is `efa67c97f4818982c5f5bed419e70b758e674e0c`, verified18:36:52.
+Elapsed at the seventh verification: **7 hours 12 minutes 56 seconds**.
+At the observed **22:23:36 UTC**, elapsed **7 hours 46 minutes 14 seconds**,
+the execution environment became unavailable. Shell commands return
+"No usable execution environment is available." Clock and selected
+GitHub connector remain usable. No destructive local operation was
+performed and no vanished worktree is assumed deleted. The exact pending
+source and audit bytes were recovered from retained tool text and
+uploaded with their original Git blob hashes. One unpublished local
+root HTI audit text was unavailable; a new explicitly identified scoped
+recheck was written against the exact recovered source.
+
+The eighth bundle is being preserved through the connector. Until its
+commit/ref verification is recorded, the seventh commit above remains
+the last verified published head. Its prepared changes contain nine
+new source notes, nine reviews (including the new HTI recheck), and
+these four navigation updates. The previous complete tree is retained.
+
+The fixed deadline remains **2026-11-16 00:37:22 UTC**. The runtime failure
+is not represented as the end of the ten-hour window. Connector-based
+mathematical work continues while possible; no background continuation
+after a final answer is promised.
 
 ## Authority and contract
 
@@ -116,19 +123,41 @@ The v2/v3 sparse searches and their scoped audits retain actual completed runs, 
 
 The next exact actions are HLO10 with its actual receiving prior, a justified weak entropy passage, and physical-mark information estimates strong enough to improve QFO's common-output bound. The research window remains active until its fixed deadline.
 
+## Eighth active bundle: power nonconcentration and a finite-rate native entropy gate
+
+**FCL** resolves the weak-chain obstruction for the leading HLO route by an actual finite-physical-rate approximation at each fixed native smooth stage. It preserves the literal original sources, all remaining receiving tails, the exact native Bellman work and the raw harmonic fine face. A copied-control radial coupling gives uniform-start value convergence; small omitted quadratic variation alone is not used as a substitute for coefficient stability. At positive cutoff the observed vector measures are absolutely continuous curves in L1. Their weighted outgoing term contains the RECEIVING native value, which yields a legitimate ordinary incoming posterior and a rigorous perspective entropy chain without spatial posterior derivatives.
+
+The exact sufficient gate is now **FCL27**: a lower bound on the GROUPED signed current Z_delta+R_delta by a strict negative fraction of its positive reference dissipation S_delta, plus a native error tending to zero, uniformly in the physical cutoff. The cutoff can then be removed after fixing the native smooth stage; no identification of limiting individual posterior traces is needed. This current absorption remains OPEN.
+
+**RBI** pays an additional part of the native receiving refit. Its exact balance is
+In+Diss+V(source)=Out+V(terminal)+Cross+Loss.
+The sender rate-bias score log(a_i^0/u_i) is even in the ORIGINAL physical mark because the common receiving ground cancels. It is bounded by log(Lambda/lambda), so its cross term is paid by the complete native centered curvature, without a cutoff-rate factor. The raw fine face pays V(terminal). Consequently incoming refit is bounded by sender rate bias plus a vanishing native error. Out itself is not paid and may carry the divergent small-mark rate; it must remain grouped with the actual uncolored current.
+
+**HMR/HTI/WPI** provide a new positive POWER bound for actual full laws in the specified multifocal Fourier class. HMR controls the full affine holding mark channel independently of physical mark subdivision. HTI gives a uniform product reference for the JOINT waiting-time and physical-mark transition. WPI records adaptive Whitney cells of the external terminal-time interval. Only the reference posterior is kept uniform; no uniformity is assumed for the true correlated posterior. A negative interval-width moment and a likelihood moment tending to one permit summation of all interaction orders at every fixed contrast reserve. This upgrades QFO's subpower modulus to
+integral |Phi(t;k)| dt <= C M(1+|k|)^(-gamma)
+and integral sup_x mu_t^X(B_r(x))^2 dt <= C M^2 r^gamma,
+for some structural gamma>0 on each positive time strip.
+
+**MTE/PTF/FMR** extend the power theorem. MTE allows overlapping fixed positive mark envelopes and arbitrary time amplitudes. PTF records PHYSICAL interaction times, so time-dependent phase centers and timewise Fourier routing become recorded output and do not reweight external time. FMR replaces a finite library by an explicit Borel subprobability Fourier-measure kernel, with no frequency moment needed when the perturbed physical activity is finite. Its direct finite-rate Dyson/Fubini argument concerns the same actual law. The representation with uniformly bounded Fourier variation is an extra hypothesis, not a consequence of a bounded measurable coefficient.
+
+**MTS** supplies the actual-law passage to full physical activity under a globally state-Lipschitz original row. Its odd radial maps agree exactly above the small cutoff; their squared discrepancy is O(delta^(2-sigma)). Matched complete large proposals cancel before the first mismatch, so no large-jump first moment is assumed. The resulting fixed-frequency convergence transfers FMR's bounds, whose final constants are independent of the individual Lipschitz constant. An arbitrary merely measurable state row is outside this passage.
+
+These power estimates still do not prove a common frequency-block bound, arbitrary-small-volume-set control, colored overlap, total variation continuity, or the unrestricted target. The leading next actions are FCL27's actual paired current and a genuinely common-output Fourier norm.
+
+**Observed execution interruption.** At 22:23:36 UTC the local execution environment became unavailable and shell/file commands began returning "No usable execution environment is available." GitHub and clock tools remained usable. All nine new mathematical source files and their eight original non-root audits were recovered from retained exact tool text and uploaded as blobs with hashes equal to their pre-interruption local hashes. A newly written scoped HTI recheck replaces an unrecoverable unpublished root audit text; its separate provenance is explicit. No mathematical source was reconstructed under an old hash. Connector-based preservation and mathematical work continued. The fixed deadline remains 16 November 00:37:22 UTC; this interruption is not represented as ten hours of execution.
+
 ## Active mathematical actions and exact open obligations
 
-1. Spatial worker: test HLO10's native-only receiving refit and the exact measure/finite-cutoff entropy passage. A cutoff approximation must use verified fixed-stage coefficient/control stability; a small omitted quadratic bracket alone is insufficient for measurable state rows.
-2. Independent worker: test the affine physical-mark channel's actual-mixture information with an order tending to one. QFO's ball modulus alone does not imply arbitrary-set absolute continuity or colored overlap.
-3. Lag worker: retain the completed full f32 certificate, audit the augmented-pool code delta, and derive a genuine affine-holding mark-information estimate with its actual incoming state. An incoming-dependent reference distribution is not automatically a common-output estimate.
-4. Root: preserve the seventh audited bundle with every prior tree entry intact, audit new channel lemmas and the native entropy gates, and continue substantive research. No ongoing numerical search is needed to interpret the now-certified finite-pool discrepancies.
+1. Native route: prove FCL27's cutoff-uniform strict absorption of the actual GROUPED signed current Z_delta+R_delta by a strict fraction of S_delta plus a native vanishing error. RBI pays its even-score cross but does not pay sender bias Out. Keep divergent pieces grouped and retain both literal original colors, complete receivers and true anchor faces.
+2. Fourier route: derive a genuinely common-output frequency-block or bounded-classifier estimate. The proved WPI/PTF/FMR single-mode and small-ball powers are not an overlap theorem. A new convex-cell common-output test at small contrast is being investigated, not claimed.
+3. Parameter route: check whether the actual e-ground likelihood's same-original-state parameter regularity supplies a useful integrated payment. It does not by itself differentiate the fixed-observation sheared spatial prior.
+4. Preservation: complete the eighth connector commit with full-tree and expected-head verification. Preserve every existing entry and record that local index alignment is blocked by the unavailable runtime. No new numerical search is needed to interpret the already exact finite-pool discrepancies.
 
-The immediate analytic action remains strict absorption in HLO10/BPE22, or an equivalent exact raw-current estimate with its positive harmonic-relative cost. QSD20, OGC14 and CVP5 remain alternative interfaces. On the dense cosine-row route, the exact obligation is a partition-invariant common-output bound that upgrades full-law nonconcentration to useful bounded-classifier control. No complete target candidate exists; publication is not an execution boundary.
-
-No complete candidate exists. A solution claim requires a whole-target
-audit, including bounded classical solutions, arbitrary measurable rows,
-all velocity tails, the Euclidean conclusion and every quantifier.
-Historical notes and their supporting arguments remain untouched.
+Alternative QSD20, OGC14 and CVP5 gates remain conditional; archived
+failures are not silently reopened. A complete solution requires a
+whole-target audit covering bounded classical solutions, arbitrary
+measurable rows, every full velocity tail and every quantifier.
+No complete candidate or admissible all-exponent countersequence exists.
 
 ## Exact target (unchanged)
 
