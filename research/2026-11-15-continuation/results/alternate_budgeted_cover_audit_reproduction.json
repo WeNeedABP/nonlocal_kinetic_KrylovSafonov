@@ -1,0 +1,15 @@
+{
+  "self_test": {
+    "status": "PASS",
+    "unbudgeted_exact_payload_matches_frozen_STR": true,
+    "initial_complete_cover_leaves": 8,
+    "wall_clock_and_callback_stops_preserve_cover": true,
+    "invalid_budgets_rejected": true
+  },
+  "stop_requested_during_first_child": {
+    "leaf_calls_completed": 10,
+    "complete_cover_leaves": 9,
+    "total_volume": "2",
+    "stop_reason": "graceful_stop_with_valid_complete_time_cover"
+  }
+}

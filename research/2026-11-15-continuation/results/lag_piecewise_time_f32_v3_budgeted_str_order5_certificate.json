@@ -1,0 +1,854 @@
+{
+  "status": "C1_PIECEWISE_CLASSICAL_FULL_CLASS_SOURCE_UPPER_CERTIFIED",
+  "scope": "One explicit C1 physical-time profile, complete time cover, no target proof or countersequence",
+  "arithmetic": "outward integer dyadic intervals after exact rational knot checks",
+  "dimension": 1,
+  "sigma": 1,
+  "bits": 96,
+  "normalized_ellipticity": [
+    "1",
+    "16"
+  ],
+  "physical_ellipticity": [
+    "(1)/pi",
+    "(16)/pi"
+  ],
+  "optimal_kernel_definition": "q=c+d*clip((Tf-cL0f)/(dA),-1,1)*sign(centered_increment_f); zero clipping when dA=0",
+  "parameter_domain": {
+    "physical_t": [
+      "0",
+      "1"
+    ],
+    "u_equals_x_over_period": [
+      "0",
+      "1"
+    ],
+    "v": [
+      "-1",
+      "1"
+    ]
+  },
+  "time_piece_count": 8,
+  "exact_knot_checks": [
+    {
+      "physical_time": "1/8",
+      "values_match_exactly": true,
+      "first_physical_time_derivatives_match_exactly": true
+    },
+    {
+      "physical_time": "1/4",
+      "values_match_exactly": true,
+      "first_physical_time_derivatives_match_exactly": true
+    },
+    {
+      "physical_time": "3/8",
+      "values_match_exactly": true,
+      "first_physical_time_derivatives_match_exactly": true
+    },
+    {
+      "physical_time": "1/2",
+      "values_match_exactly": true,
+      "first_physical_time_derivatives_match_exactly": true
+    },
+    {
+      "physical_time": "5/8",
+      "values_match_exactly": true,
+      "first_physical_time_derivatives_match_exactly": true
+    },
+    {
+      "physical_time": "3/4",
+      "values_match_exactly": true,
+      "first_physical_time_derivatives_match_exactly": true
+    },
+    {
+      "physical_time": "7/8",
+      "values_match_exactly": true,
+      "first_physical_time_derivatives_match_exactly": true
+    }
+  ],
+  "time_pieces": [
+    {
+      "index": 0,
+      "left": "0",
+      "right": "1/8",
+      "local_bernstein_degree": 3,
+      "first_physical_derivative_factor": "8",
+      "exact_leaf_volume": "1/4"
+    },
+    {
+      "index": 1,
+      "left": "1/8",
+      "right": "1/4",
+      "local_bernstein_degree": 3,
+      "first_physical_derivative_factor": "8",
+      "exact_leaf_volume": "1/4"
+    },
+    {
+      "index": 2,
+      "left": "1/4",
+      "right": "3/8",
+      "local_bernstein_degree": 3,
+      "first_physical_derivative_factor": "8",
+      "exact_leaf_volume": "1/4"
+    },
+    {
+      "index": 3,
+      "left": "3/8",
+      "right": "1/2",
+      "local_bernstein_degree": 3,
+      "first_physical_derivative_factor": "8",
+      "exact_leaf_volume": "1/4"
+    },
+    {
+      "index": 4,
+      "left": "1/2",
+      "right": "5/8",
+      "local_bernstein_degree": 3,
+      "first_physical_derivative_factor": "8",
+      "exact_leaf_volume": "1/4"
+    },
+    {
+      "index": 5,
+      "left": "5/8",
+      "right": "3/4",
+      "local_bernstein_degree": 3,
+      "first_physical_derivative_factor": "8",
+      "exact_leaf_volume": "1/4"
+    },
+    {
+      "index": 6,
+      "left": "3/4",
+      "right": "7/8",
+      "local_bernstein_degree": 3,
+      "first_physical_derivative_factor": "8",
+      "exact_leaf_volume": "1/4"
+    },
+    {
+      "index": 7,
+      "left": "7/8",
+      "right": "1",
+      "local_bernstein_degree": 3,
+      "first_physical_derivative_factor": "8",
+      "exact_leaf_volume": "1/4"
+    }
+  ],
+  "solution_sup_upper": {
+    "scaled_integer": "218020071059473279510859230588",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "2.75180016979720655390564"
+  },
+  "solution_l1_control_upper": {
+    "scaled_integer": "599759884006239722478865968328",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "7.57003400019858092639001"
+  },
+  "optimal_source_sup_lower_from_centers": {
+    "scaled_integer": "25102444533262485253492229",
+    "scale_bits": 96,
+    "direction": "lower",
+    "decimal": "0.000316837393884314932898610"
+  },
+  "source_lower_witness": {
+    "box_t_u_v": [
+      [
+        "11/16",
+        "3/4"
+      ],
+      [
+        "3/8",
+        "1/2"
+      ],
+      [
+        "1/4",
+        "1/2"
+      ]
+    ],
+    "center_t_u_v": [
+      "23/32",
+      "7/16",
+      "3/8"
+    ],
+    "depth": 0,
+    "bound_reason": "full-mark support and centered total-order-5 Taylor; remainder uses actual support, physical-velocity center, and exact restricted Bernstein time controls, capped by the audited uniform-Lambda bound",
+    "source_upper": {
+      "scaled_integer": "4059702092532626558045466616579",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "51.2406442822867778801791"
+    },
+    "source_lower_at_center": {
+      "scaled_integer": "25102444533262485253492229",
+      "scale_bits": 96,
+      "direction": "lower",
+      "decimal": "0.000316837393884314932898610"
+    },
+    "source_upper_at_center": {
+      "scaled_integer": "25102444533262485253580959",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "0.000316837393884314932899731"
+    },
+    "B_center_interval_scaled": [
+      "1022452421559426222335519758207",
+      "1022452421559426222335519818346"
+    ],
+    "branches": {
+      "plus_B_minus_d_ell": {
+        "center_interval_scaled": [
+          "25102444533262485253500397",
+          "25102444533262485253572791"
+        ],
+        "taylor_polynomial_upper": {
+          "scaled_integer": "1256723282329557565291060083252",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "15.8620778577730555317714"
+        },
+        "absolute_remainder_upper": {
+          "scaled_integer": "2802978810203068992754406533327",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "35.3785664245137223484077"
+        },
+        "branch_upper": {
+          "scaled_integer": "4059702092532626558045466616579",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "51.2406442822867778801791"
+        },
+        "remainder_derivative_bounds_columns": [
+          "time_order",
+          "normalized_position_order",
+          "physical_velocity_order",
+          "chosen_scaled_bound",
+          "support_time_scaled_bound",
+          "uniform_scaled_bound"
+        ],
+        "remainder_derivative_bounds": [
+          [
+            0,
+            0,
+            6,
+            "271397528699798978043210197485766902",
+            "271397528699798978043210197485766902",
+            "999796877796684713755582007431524882"
+          ],
+          [
+            0,
+            1,
+            5,
+            "331699381511262554478597862032353013",
+            "331699381511262554478597862032353013",
+            "1967147518712392755076651032254767994"
+          ],
+          [
+            0,
+            2,
+            4,
+            "912549963358291502867651310586128731",
+            "912549963358291502867651310586128731",
+            "5629445710627471440741134050098040182"
+          ],
+          [
+            0,
+            3,
+            3,
+            "3328356738471940430666142956538029066",
+            "3328356738471940430666142956538029066",
+            "19267045632064936108644711189284355108"
+          ],
+          [
+            0,
+            4,
+            2,
+            "14538918169907412083244279940135433025",
+            "14538918169907412083244279940135433025",
+            "76114236586949303826746140874747485108"
+          ],
+          [
+            0,
+            5,
+            1,
+            "75376997146821061668123292882139594749",
+            "75376997146821061668123292882139594749",
+            "363561401325904768545373947000089564424"
+          ],
+          [
+            0,
+            6,
+            0,
+            "442207880510457452208782142222208000930",
+            "442207880510457452208782142222208000930",
+            "2048962179467711445317678357299643831620"
+          ],
+          [
+            1,
+            0,
+            5,
+            "870698700311650646530808320729271238",
+            "870698700311650646530808320729271238",
+            "4371537981921174892962685601777461218"
+          ],
+          [
+            1,
+            1,
+            4,
+            "1561326780741602203358002141021435955",
+            "1561326780741602203358002141021435955",
+            "8663853704749221221095048941585097286"
+          ],
+          [
+            1,
+            2,
+            3,
+            "4965355819537570313141292916085819188",
+            "4965355819537570313141292916085819188",
+            "23839837167363574791701784406735750852"
+          ],
+          [
+            1,
+            3,
+            2,
+            "20426621443786247168146484520144784609",
+            "20426621443786247168146484520144784609",
+            "84794835862383593530733717723650650410"
+          ],
+          [
+            1,
+            4,
+            1,
+            "103924732381963078003499289378933313955",
+            "103924732381963078003499289378933313955",
+            "432276741222110342355213314074069041458"
+          ],
+          [
+            1,
+            5,
+            0,
+            "606890021981817324047768796438742613477",
+            "606890021981817324047768796438742613477",
+            "2648349832013933777003553891246331425402"
+          ],
+          [
+            2,
+            0,
+            4,
+            "5486232800971146745457665650981970115",
+            "5486232800971146745457665650981970115",
+            "18133265141599700891563192459211959080"
+          ],
+          [
+            2,
+            1,
+            3,
+            "10593444671169436408432546456553701532",
+            "10593444671169436408432546456553701532",
+            "36249903561794546577333894966901124124"
+          ],
+          [
+            2,
+            2,
+            2,
+            "37469774694044252359447682567343875791",
+            "37469774694044252359447682567343875791",
+            "114412659036018823830638583780870769208"
+          ],
+          [
+            2,
+            3,
+            1,
+            "184908205859104717324189880390543341286",
+            "184908205859104717324189880390543341286",
+            "510377306788357672664025365256943210032"
+          ],
+          [
+            2,
+            4,
+            0,
+            "1085753825733369131580080678225136067454",
+            "1085753825733369131580080678225136067454",
+            "2788647203179727636003777020000320114502"
+          ],
+          [
+            3,
+            0,
+            3,
+            "19584750550429395054628482860394496170",
+            "19584750550429395054628482860394496170",
+            "40499180598193569298824131416076417376"
+          ],
+          [
+            3,
+            1,
+            2,
+            "46365915505802859179864022629679244232",
+            "46365915505802859179864022629679244232",
+            "93908109052085686166649143143144555180"
+          ],
+          [
+            3,
+            2,
+            1,
+            "190423913854175773657776851564268329909",
+            "190423913854175773657776851564268329909",
+            "386265209324156903761241625350572592282"
+          ],
+          [
+            3,
+            3,
+            0,
+            "1014823912872773533683278840802078704443",
+            "1014823912872773533683278840802078704443",
+            "2119288667419697537000747558687237308080"
+          ],
+          [
+            4,
+            0,
+            2,
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            4,
+            1,
+            1,
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            4,
+            2,
+            0,
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            5,
+            0,
+            1,
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            5,
+            1,
+            0,
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            6,
+            0,
+            0,
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "minus_B_minus_d_ell": {
+        "center_interval_scaled": [
+          "-2044879740674319182185786076156",
+          "-2044879740674319182185786003762"
+        ],
+        "taylor_polynomial_upper": {
+          "scaled_integer": "-119668590328890082322807943273",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "-1.51042995989393038698174"
+        },
+        "absolute_remainder_upper": {
+          "scaled_integer": "2768487690859278957381908209455",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "34.9432272944716718205553"
+        },
+        "branch_upper": {
+          "scaled_integer": "2648819100530388875059100266182",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "33.4327973345777414335736"
+        },
+        "remainder_derivative_bounds_columns": [
+          "time_order",
+          "normalized_position_order",
+          "physical_velocity_order",
+          "chosen_scaled_bound",
+          "support_time_scaled_bound",
+          "uniform_scaled_bound"
+        ],
+        "remainder_derivative_bounds": [
+          [
+            0,
+            0,
+            6,
+            "194613014825201544718415914115157040",
+            "194613014825201544718415914115157040",
+            "999796877796684713755582007431524882"
+          ],
+          [
+            0,
+            1,
+            5,
+            "325715050091660152387389939781748053",
+            "325715050091660152387389939781748053",
+            "1967147518712392755076651032254767994"
+          ],
+          [
+            0,
+            2,
+            4,
+            "902440165956905079336859360627890999",
+            "902440165956905079336859360627890999",
+            "5629445710627471440741134050098040182"
+          ],
+          [
+            0,
+            3,
+            3,
+            "3308869421518679280361987744601665354",
+            "3308869421518679280361987744601665354",
+            "19267045632064936108644711189284355108"
+          ],
+          [
+            0,
+            4,
+            2,
+            "14500071725636372304524849989483335315",
+            "14500071725636372304524849989483335315",
+            "76114236586949303826746140874747485108"
+          ],
+          [
+            0,
+            5,
+            1,
+            "75372138758474735483277559368654897059",
+            "75372138758474735483277559368654897059",
+            "363561401325904768545373947000089564424"
+          ],
+          [
+            0,
+            6,
+            0,
+            "441858020300766790667180323613289473904",
+            "441858020300766790667180323613289473904",
+            "2048962179467711445317678357299643831620"
+          ],
+          [
+            1,
+            0,
+            5,
+            "802835392037471100531058373788214328",
+            "802835392037471100531058373788214328",
+            "4371537981921174892962685601777461218"
+          ],
+          [
+            1,
+            1,
+            4,
+            "1600183710993885318226400293103438177",
+            "1600183710993885318226400293103438177",
+            "8663853704749221221095048941585097286"
+          ],
+          [
+            1,
+            2,
+            3,
+            "4986592284713147333311110820787151396",
+            "4986592284713147333311110820787151396",
+            "23839837167363574791701784406735750852"
+          ],
+          [
+            1,
+            3,
+            2,
+            "20228468043204792941499212820928161659",
+            "20228468043204792941499212820928161659",
+            "84794835862383593530733717723650650410"
+          ],
+          [
+            1,
+            4,
+            1,
+            "103255291256060240014801010031579142717",
+            "103255291256060240014801010031579142717",
+            "432276741222110342355213314074069041458"
+          ],
+          [
+            1,
+            5,
+            0,
+            "603853072770590282914583436767064509621",
+            "603853072770590282914583436767064509621",
+            "2648349832013933777003553891246331425402"
+          ],
+          [
+            2,
+            0,
+            4,
+            "5133833034637950441972063411014974745",
+            "5133833034637950441972063411014974745",
+            "18133265141599700891563192459211959080"
+          ],
+          [
+            2,
+            1,
+            3,
+            "10747737224344933577803258476476497552",
+            "10747737224344933577803258476476497552",
+            "36249903561794546577333894966901124124"
+          ],
+          [
+            2,
+            2,
+            2,
+            "37120871424607557311781713052420025239",
+            "37120871424607557311781713052420025239",
+            "114412659036018823830638583780870769208"
+          ],
+          [
+            2,
+            3,
+            1,
+            "182606824279811705524777131278689430130",
+            "182606824279811705524777131278689430130",
+            "510377306788357672664025365256943210032"
+          ],
+          [
+            2,
+            4,
+            0,
+            "1064447819023424322084357792726610439356",
+            "1064447819023424322084357792726610439356",
+            "2788647203179727636003777020000320114502"
+          ],
+          [
+            3,
+            0,
+            3,
+            "18157457385445713170411327217061677184",
+            "18157457385445713170411327217061677184",
+            "40499180598193569298824131416076417376"
+          ],
+          [
+            3,
+            1,
+            2,
+            "45068846216824724438748045910687935026",
+            "45068846216824724438748045910687935026",
+            "93908109052085686166649143143144555180"
+          ],
+          [
+            3,
+            2,
+            1,
+            "185988384322189761769150730905790485617",
+            "185988384322189761769150730905790485617",
+            "386265209324156903761241625350572592282"
+          ],
+          [
+            3,
+            3,
+            0,
+            "998716986049082104997328625573983483737",
+            "998716986049082104997328625573983483737",
+            "2119288667419697537000747558687237308080"
+          ],
+          [
+            4,
+            0,
+            2,
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            4,
+            1,
+            1,
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            4,
+            2,
+            0,
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            5,
+            0,
+            1,
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            5,
+            1,
+            0,
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            6,
+            0,
+            0,
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    "mark_support": {
+      "bands_theta_over_pi": [
+        [
+          "0",
+          "1/2",
+          -1
+        ],
+        [
+          "1/2",
+          "3/4",
+          -1
+        ],
+        [
+          "3/4",
+          "1",
+          -1
+        ]
+      ],
+      "unresolved_sign_cells": 0,
+      "absolute_integral_center_interval_scaled": [
+        "136323642548652394646702164985",
+        "136323642548652394646702168797"
+      ],
+      "center_integral_width": {
+        "scaled_integer": "3812",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.81142043312399520356722E-26"
+      },
+      "requested_center_mark_tolerance_met": true
+    },
+    "time_piece_index": 5,
+    "time_coordinate": "physical t, not the local Bernstein parameter",
+    "physical_time_interval": [
+      "5/8",
+      "3/4"
+    ],
+    "local_bernstein_time_at_center": "3/4",
+    "first_physical_time_derivative_factor": "8"
+  },
+  "optimal_source_sup_upper_on_Q": {
+    "scaled_integer": "886342552277230887035621144560",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "11.1872158100050933781265"
+  },
+  "source_gap_upper": {
+    "scaled_integer": "886317449832697624550367652331",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "11.1868989726112090631936"
+  },
+  "oscillation_lower": {
+    "scaled_integer": "79228162514264459404138916943",
+    "scale_bits": 96,
+    "direction": "lower",
+    "decimal": "1.00000000000000153746585"
+  },
+  "distance_upper": {
+    "scaled_integer": "2475880078570760549798248448",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "0.03125"
+  },
+  "oscillation_point_piece_indices": [
+    6,
+    5
+  ],
+  "normalized_oscillation_lower_exact": "79228162514264459404138916943/1104362623336704166546480375148",
+  "normalized_oscillation_lower_decimal": "0.0717410756576365409260019",
+  "adaptive": {
+    "stop_reason": "wall_clock_budget_with_valid_complete_time_cover",
+    "requested_target_met": false,
+    "target_source_upper": "1",
+    "source_gap_requested": "1/20",
+    "leaf_count": 2517,
+    "box_evaluations": 4010,
+    "max_leaves": 12000,
+    "max_depth": 30,
+    "maximum_used_depth": 3,
+    "leaves_above_current_target": 2065,
+    "exact_total_partition_volume": "2",
+    "taylor_order": 5,
+    "mark_sign_unresolved_cells_in_leaves": 17706,
+    "elapsed_seconds": 3661.1798267010017,
+    "wall_time_seconds_budget": 3600.0,
+    "budget_checked_only_between_complete_covers": true
+  },
+  "norm_grid": {
+    "nu": 48,
+    "nv": 64,
+    "spatial_degree": 3,
+    "velocity_degree": 8,
+    "exact_reconstruction_factor": "32/21",
+    "grid_maximum": {
+      "scaled_integer": "143075671632779339679001370073",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "1.80586886142941680100058"
+    },
+    "reconstruction_sup_upper": {
+      "scaled_integer": "218020071059473279510859230588",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "2.75180016979720655390564"
+    },
+    "time_control_polynomials_checked": 32
+  },
+  "input_sha256": "2fca2f8b6594b4700fb574b8e4aca1786b88eb79792ec58252dc74422b6b7451",
+  "remainder_refinement": {
+    "method": "actual fixed-support multipliers and exact restricted/elevated physical-time Bernstein controls",
+    "physical_velocity_remainder": "radius_v times the derivative Fourier norm of f_x",
+    "coarse_bound_cap": "each derivative bound is min(new exact bound, frozen uniform-Lambda bound)",
+    "time_derivatives": "formed and physically scaled BEFORE restriction; no local-time derivative substitution",
+    "engine_class": "frozen SupportRemainderEngine; no module-factory substitution"
+  },
+  "graceful_stop_signals_received": [],
+  "certifier_sha256": "254f4092135e9f55d5196eaf5627e41d7a0c7a34aa7ef298e61a62b96bd25079",
+  "piecewise_wrapper_sha256": "2e1ed12d5e58a5664918dc28ae749b1549d6779a0170900cdd115e7c4134e9af",
+  "support_specific_engine_sha256": "3ee9caf3a756bb70cba0513ab975081043593883cdb34861c26a41fcfc6a1e53",
+  "local_support_backend_sha256": "7688957c5368724f8c6736ba9a2b5acf9ca0a7e5099bd11f1a48709a8247706b",
+  "frc_backend_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717",
+  "full_certificate_archive": {
+    "path": "research/2026-11-15-continuation/results/raw/lag_piecewise_time_f32_v3_budgeted_str_order5_full_certificate.json.gz",
+    "compression": "gzip, lossless; deterministic mtime0",
+    "uncompressed_bytes": 50292436,
+    "uncompressed_sha256": "8e41316c1777b44adae5fa957aa8ce0da4852c5cb8e377d5b2ef106244b258e6",
+    "uncompressed_git_blob": "84b24a5aa1f01e91f4132a1b84c7428de34a8ffa",
+    "leaf_count": 2517,
+    "gzip_sha256": "a1f4a476276c159a817a36c670f3236f80817f08434d6dc4e56bac8ad77446e1",
+    "gzip_git_blob": "efa7a60ce34a8dd6f926c21c843a00f6aa2049ea",
+    "lossless_roundtrip_verified": true
+  },
+  "summary_scope": "Complete certified global cover; every leaf retained losslessly in the linked gzip. The requested source goal1 was not met.",
+  "separate_exact_source_lower_witness": {
+    "path": "research/2026-11-15-continuation/results/lag_piecewise_time_f32_v3_exact_source_peak_point.json",
+    "git_blob": "ff72661e511dec1c6da5c3dcfb2832977b428611",
+    "note": "An independently audited exact point certificate supplies the stronger lower source bound0.317594258229336111318177; this does not alter the complete-cover upper bound or the original leaf-center lower statistic."
+  }
+}

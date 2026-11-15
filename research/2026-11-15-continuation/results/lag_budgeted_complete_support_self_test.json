@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "unbudgeted_exact_payload_matches_frozen_STR": true,
+  "initial_complete_cover_leaves": 8,
+  "wall_clock_and_callback_stops_preserve_cover": true,
+  "invalid_budgets_rejected": true,
+  "graceful_stop_signals_received": [],
+  "certifier_sha256": "254f4092135e9f55d5196eaf5627e41d7a0c7a34aa7ef298e61a62b96bd25079",
+  "piecewise_wrapper_sha256": "2e1ed12d5e58a5664918dc28ae749b1549d6779a0170900cdd115e7c4134e9af",
+  "support_specific_engine_sha256": "3ee9caf3a756bb70cba0513ab975081043593883cdb34861c26a41fcfc6a1e53",
+  "local_support_backend_sha256": "7688957c5368724f8c6736ba9a2b5acf9ca0a7e5099bd11f1a48709a8247706b",
+  "frc_backend_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717"
+}

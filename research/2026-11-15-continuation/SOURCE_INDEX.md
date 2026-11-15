@@ -271,3 +271,67 @@ RVC v1, NHC v1 and LHP v3 are preserved in `versions/`. The exact
 unrestricted target remains unresolved. BPE22 retains the actual incoming
 conditional prior; no raw/output double counting or unproved entropy
 contraction is used.
+
+## Seventh checked bundle: complete fixed-order control and full-law nonconcentration
+
+The exact target remains unresolved. All claims below retain their stated
+row class, prior, observation and analytic scope. Reviews that share an
+ingredient with an author disclose that contribution. QFO/QFR have fresh
+independent full reviews.
+
+| ID | Exact source and Git blob | Review and precise scope |
+|---|---|---|
+| EHO v1 | [Source](notes/spatial_exact_harmonic_observation_retains_a_moving_fiber_current.md), `6c5d114edef58cf9c043a49866638d9c12548e76` | [Review](audits/root_audit_exact_harmonic_observation_ledger.md), `5644f1e2fb2819a62146702f5e5a7a22d1256841`; Exact-H smooth-test ledger; moving-fiber covariance and conditional posterior regularity retained |
+| HLO v1 | [Source](notes/spatial_hidden_shear_linear_observation_has_an_observable_reference_row.md), `56a62946d964e874cac216927bbdd1dc7dff6df6` | [Review](audits/root_audit_hidden_shear_linear_observation.md), `2ddea62cdb601b38f6544570de0621674091ba44`; Hidden shear; closed transport/receiver and observable harmonic reference; native refit and weak entropy passage open |
+| NPC v1 | [Source](notes/lag_logarithmic_native_velocity_work_does_not_algebraically_pay_the_hidden_spatial_covariance.md), `34e855eac723ba6df237ae34a144e944cd19c09a` | [Review](audits/root_audit_native_covariance_frozen_impulse_probe.md), `396da951317df1548ea24121a78235c4db22b4ea`; Frozen impulse calibration of hidden covariance; not an actual Bellman-pair or target obstruction |
+| DTV v1 | [Source](notes/alternate_native_adjoint_variations_lose_uniform_phase_total_variation.md), `929bf1a3ca6000c6c98ac4f512287e6cc852eeba` | [Review](audits/spatial_audit_native_adjoint_phase_total_variation.md), `6bcd802e1d0b39e87a19f450ac25e5fe1a4d00d4`; Actual first phase variation grows with band count inside the already closed position-independent class |
+| DWG v1 | [Source](notes/alternate_dense_interaction_words_retain_time_integrated_frequency_localization.md), `b3c885b1c7139248ccd5c09a50dadd30cf8cbd82` | [Review](audits/root_audit_dense_interaction_word_geometry.md), `cf24bcebc4f85d0b2fccad757ba6426543bce73c`; Exact all-word affine geometry and time/lattice localization; correlated weight gap stated |
+| LGC v1.1 | [Source](notes/alternate_velocity_carriers_force_logarithmic_and_power_losses_in_dense_spatial_occupation.md), `ea1b7936b2d74108e6f540d9ba51bee3b8b55aae` | [Review](audits/spatial_audit_velocity_carrier_native_power_loss.md), `648dc4184364c80621abd9c8f92540b7d7311b19`; Independent audit of unchanged v1 mathematics; fixed-contrast logarithmic and power occupation losses; family is SCH target-closed |
+| KSU v1 | [Source](notes/lag_second_interaction_has_a_logarithmic_joint_age_schur_bound.md), `195cf3402445997e8c26f92b6d8e652b7490c0a1` | [Review](audits/alternate_audit_second_interaction_joint_age_schur_bound.md), `5424bfde9c10167d94787f7618d15d49d7faa3ee`; Sharp second-order logarithmic block bound with arbitrary unmatched phase frequencies |
+| FAE v1 | [Source](notes/lag_finite_affine_prefix_clocks_and_their_mark_weighted_age_energy.md), `053c8ec9e3b01c190e8323e4d9f6542190c42ebe` | [Review](audits/root_audit_finite_affine_prefix_clocks.md), `a607af807fe99032d393ebec10a8a96c1de85d20`; Finite clock and affine age operator; raw labelled Lp energy cannot recover common output |
+| FIO v1 | [Source](notes/lag_all_finite_interaction_coefficients_have_uniform_spatial_occupation_bounds.md), `6331c39242d9ddd3b143cc7366762bc13d6bc410` | [Review](audits/root_audit_all_finite_interaction_occupation_bounds.md), `7c47b70ae1ef331a9b88cc52045ab0ee88a9c0cb`; Every fixed Taylor coefficient has block bound C_K M²(1+log N)^(K-1)/N; common positive prefix budgets precede suprema |
+| QFO v1 | [Source](notes/lag_quantitative_prefix_bounds_give_full_law_spatial_nonconcentration.md), `4803815e5e442ad691e9ffce1324793d1bf28d3e` | [Review](audits/spatial_audit_quantitative_full_law_fourier_nonconcentration.md), `39459250541cf21f11c08d29bab48c12318ad923`; Fresh independent audit: quantitative order recursion, actual full-law single-frequency decay and ball nonconcentration; no density/overlap claim |
+| QFR v1 | [Source](notes/lag_real_space_nonconcentration_and_kinetic_rescaling_closure.md), `ab4f2535159c194c7d61fa66488c0eb59b669efc` | [Review](audits/spatial_audit_real_space_nonconcentration_and_rescaling.md), `33683b61c6b7775de80e9d2a7b0677968ef7c87e`; Full real-space extension, arbitrary real/constant phases, exact kinetic rescaling and deterministic restart |
+| BSC v1 | [Source](code/lag_cauchy_budgeted_complete_support_certificate.py), `a988a6c9de1cf10cd3d19499c8b2b2694814f4a4` | [Review](audits/alternate_audit_budgeted_complete_source_cover.md), `25c70738cd71cafadec2f3c15c77521a541726cf`; Budget/signal scheduling around unchanged exact backend; stops only at complete leaf covers, whether source goal is met or not |
+
+Additional exact bindings:
+
+- [Additional independent DWG review](audits/spatial_audit_dense_interaction_word_geometry.md), `1211acfa50d75c65cca5a4437ee83ab6269b3dd2`.
+- [Additional FIO collaborative reconstruction, shared contributions disclosed](audits/alternate_collaborative_check_all_finite_interaction_occupation_bounds.md), `95e54d512853e0080f2964a1bfe05f9b60b41d3c`.
+- [Additional QFR root reconstruction](audits/root_audit_real_space_nonconcentration_and_rescaling.md), `cf89bcbf0734eaa76ba693341d94fa387c906ed7`.
+- [LGC v1.1 exact diff and SCH scope binding](audits/root_lgc_v11_scope_binding.md), `536acb4646761f245bf29f8b6586ce614fd1e3cc`.
+- [Preserved independently audited LGC v1](versions/alternate_velocity_carrier_occupation_lower_v1.md), `3f658826f863d0fd3bb5edf7e52697e017274103`.
+
+### Completed computations and retained exact distinctions
+
+The bounded-runtime f32 cover stopped on a complete partition after
+3661.18 measured seconds, with2517 leaves. Its source goal1 was unmet;
+the complete bound H<=11.1872158100050933781265 remains valid. SGN gives
+M<=1.99295239173908449305908 and normalized oscillation at least
+0.0758715658778670238221610 at time distance1/32. The full leaf JSON is
+losslessly archived; its small companion records exact hashes.
+
+The v4 augmented-pool candidate still has an exact continuum source point
+at least0.253846866292261292793242 despite reporting pool source5.57e-6.
+[ACP](notes/augmented_source_pool_still_misses_a_certified_continuous_peak.md)
+records the exact computation, full-mark point proof and remaining scope.
+The [scoped v4 delta and binding review](audits/lag_review_v4_augmented_pool_and_exact_peak_binding.md), `668bfbad2e7fdc362a3bcb0255c64dee48ee964b`, reconstructs the exact extra pool and reproduces all22 exact point fields. Its [receipt](results/lag_v4_augmented_pool_binding_review.json), `4ec9682ac509a7df27db1e0aaf5387293c57e51d`, retains those checks.
+
+| File | Exact Git blob | Scope |
+|---|---|---|
+| [augmented_source_pool_still_misses_a_certified_continuous_peak.md](notes/augmented_source_pool_still_misses_a_certified_continuous_peak.md) | `4707761321eb613a33a32d1a25c367bff0a820d6` | ACP execution and exact-point record |
+| [piecewise_c1_full_band_inverse_search_v4.py](code/piecewise_c1_full_band_inverse_search_v4.py) | `77d497246770afb3ee839cfeaf94da32878cd9c3` | Static extra finite pool on frozen v3 algebra; no continuum search claim |
+| [piecewise_v4_time_f32_augmented_pool.json](results/piecewise_v4_time_f32_augmented_pool.json) | `d21074a75db1786d7185756f3d6d2673199abbbd` | Completed floating candidate and pool hashes |
+| [piecewise_v4_time_f32_augmented_pool_certificate_input.json](results/piecewise_v4_time_f32_augmented_pool_certificate_input.json) | `2f09c41a5fe396054721f1b050bf9da54f80acb5` | Exact rational C1 profile for the independent backend |
+| [piecewise_v4_time_f32_augmented_pool_progress.json](results/piecewise_v4_time_f32_augmented_pool_progress.json) | `953735ba4564548100b7b78b060d170b86123254` | Final completed adaptive-cut state |
+| [piecewise_v4_time_f32_continuous_source_peaks.json](results/piecewise_v4_time_f32_continuous_source_peaks.json) | `d8c3f49f68cc5d90b90b10f67596c5dec0f12535` | Floating full-A continuous witness search |
+| [root_piecewise_time_f32_v4_exact_source_peak_point.json](results/root_piecewise_time_f32_v4_exact_source_peak_point.json) | `5694ea3b0a2373bc3becf3e7ecfb6a2d05964a03` | Exact all-mark point interval, not global upper |
+| [lag_piecewise_time_f32_v3_budgeted_str_order5_certificate.json](results/lag_piecewise_time_f32_v3_budgeted_str_order5_certificate.json) | `90493e733e1f20122ec22f002693cd35e64d5f16` | Concise full-cover certificate and payload binding |
+| [lag_piecewise_time_f32_v3_budgeted_str_order5_full_certificate.json.gz](results/raw/lag_piecewise_time_f32_v3_budgeted_str_order5_full_certificate.json.gz) | `efa7a60ce34a8dd6f926c21c843a00f6aa2049ea` | Lossless complete leaf payload |
+| [lag_piecewise_time_f32_v3_budgeted_str_order5_secant_norm_refinement.json](results/lag_piecewise_time_f32_v3_budgeted_str_order5_secant_norm_refinement.json) | `10ed49860583e8e583af268b6348390221daa4e8` | Audited SGN postprocessing of the complete parent |
+| [lag_budgeted_complete_support_self_test.json](results/lag_budgeted_complete_support_self_test.json) | `f9329f1787ac01762bbf47142935c1c3af3a3e24` | Complete-cover stopping checks |
+| [alternate_budgeted_cover_audit_reproduction.json](results/alternate_budgeted_cover_audit_reproduction.json) | `88cab81fc27005fa6b75ca3db37f38ecc2950793` | Independent scheduler reproduction |
+
+### Physical-mark information interface
+
+**AMI v1**, [proof](notes/alternate_affine_physical_mark_channels_have_bounded_interval_information.md), `2011a75477151d8fcb1a5dcc6a5e9a2e72af7667`, has the [scoped root audit](audits/root_audit_affine_interval_mark_information.md), `6bad3e9446e3e267d763f78c506c32fb2528ef35`. For a uniform affine interval prior the ACTUAL full-mark mixture has Renyi moment at most `[64(3/2)^sigma]^(p-1)/(2-p)`, for1<p<2, tending to1 as p decreases to1. The result is invariant under physical mark subdivision. Its exact reference-to-mixture conversion is also proved. An explicit geometric-age-prior example has information growing with the number of scales, so this theorem does not cover arbitrary correlated prefix ages. The genuine affine holding law and common-output iteration are separate next steps.

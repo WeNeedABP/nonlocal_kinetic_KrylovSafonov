@@ -17,20 +17,28 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. A new authorized 10-hour
 
 ## Latest publication and active timing
 
-Fifth milestone published as `353e5e4497d9fa2417cbfd5120b0aa2a91a23d09`,
-tree `b6fb002b3aa876bb31dda6a4cd2416ab95d6d218`, verified at
-**19:30:16 UTC**. All 6,807 files were checked: 6,725 prior files
-unchanged, four navigation updates, and 78 additions. Local exact
-HEAD/tree and origin/main agree. The snapshot includes the audited
-GBC/QSD/CRF/DPR/IRC/OSM/TCG/WFC/SCM/FSG/RBA/C1 bundle and its
-material computations, including the first complete continuum
-certificate. Fourth milestone remains `efa67c97f4818982c5f5bed419e70b758e674e0c`,
-verified at 18:36:52 UTC. Later C1 certificates and growing-complexity
-searches are pending the next publication.
+Sixth milestone published as `185723ee0fa95a2a11da48926c1533a0da7bd248`,
+tree `d48996c6bf401fed85003553ab015662ddf58493`, verified at
+**20:46:11 UTC**. All 6,892 files were checked against the preceding
+complete tree: 6,802 unchanged, five intended updates, and 85 additions.
+The five updates are the four navigation files and the scoped LHP v4
+source correction. Local exact HEAD/tree and origin/main agree.
+The snapshot preserves the NRE/NPP/NHC/NGE/EGB/BPE entropy bundle,
+RVC/RMP/RTA proper-class theorems, DBI first-interaction estimate,
+all their version-specific reviews, completed exact f8 certificates,
+SGN refinements and the exact f32 point-source witness.
 
-Elapsed at this verification: **4 hours 52 minutes 54 seconds**.
+Elapsed at verification: **6 hours 8 minutes 49 seconds**.
 The fixed deadline remains 2026-11-16 00:37:22 UTC. This publication
-is not an execution boundary; substantive research continues.
+is not an execution boundary. The seventh bundle is prepared at the observed
+**21:47:08 UTC**, elapsed **7 hours 9 minutes 46 seconds**. It includes
+HLO, FIO/QFO/QFR, AMI, their scoped reviews, the completed budgeted f32
+certificate and the audited v4 finite-pool/continuum discrepancy. These
+changes are still pending publication at this snapshot; no unfinished
+certificate is described as complete. The deadline remains fixed.
+The previous fifth milestone is
+`353e5e4497d9fa2417cbfd5120b0aa2a91a23d09`, verified19:30:16;
+fourth is `efa67c97f4818982c5f5bed419e70b758e674e0c`, verified18:36:52.
 
 ## Authority and contract
 
@@ -94,14 +102,28 @@ before using its summary. Written reviews are not formal verification.
 
 The v2/v3 sparse searches and their scoped audits retain actual completed runs, LP stops and complete-pool majorant checks. No all-exponent classical countersequence exists. The fixed 10-hour window continues; publication is not a stopping condition.
 
+### Seventh active bundle: all fixed orders, full-law nonconcentration and hidden shear
+
+**DWG/KSU/FAE/FIO** now control every fixed interaction coefficient for the dense disjoint-band cosine row, without matching phase frequencies to physical marks. The proof retains a common mass and arrival-age-density budget for each positive prefix component before taking frequency/time suprema. Large spatial excursions are split by their actual affine age slabs. The exact block estimate is `C_K M²(1+log N)^(K-1)/N`, hence every fixed coefficient belongs to `L²_t H_x^s` for s<1/2. FAE's raw labelled Lp estimate is explicitly insufficient under identical-phase mark subdivision.
+
+**QFO/QFR** improve the order bookkeeping through the positive operator `T phi(u)=u phi(u)+integral exp(-r)phi(u+r)dr`, whose iterates are `m! sum_(j<=m)u^j/j!`. A finite-order truncation and the actual geometric Fourier remainder yield SINGLE-frequency decay `exp(-c log N/log log N)` for the full law at every fixed contrast reserve. Positive Fejer/sinc kernels convert this to a uniform time-integrated spatial-ball nonconcentration modulus. QFR extends the theorem to full real space, arbitrary real phase frequencies and constant phase offsets, and proves exact closure under kinetic scaling and deterministic restart. These are actual-law proper-class theorems, independently audited. They do not give spatial density, TV continuity, arbitrary-small-volume-set control, colored overlap, or the unrestricted target.
+
+**LGC** gives a matching logarithmic second-order loss and a genuine full-law positive power loss in a stronger spatial occupation norm at one fixed ellipticity tuple. Its spatial spectrum is only{0,+N,-N}, so the entire constructed family is already covered by SCH's exact Holder theorem. This is an auxiliary occupation obstruction inside a target-closed class. **DTV** separately shows that first variations can have unbounded phase total variation inside the position-independent target-closed class. Neither is a target counterexample.
+
+**EHO/HLO** sharpen the native entropy interface. EHO observes the exact harmonic value and identifies its moving-fiber covariance. HLO instead hides the shear parameter and observes the exact sheared phase plus a noisy copy of that constant parameter. Transport, the physical receiver and the harmonic reference row then close in the observation, and both harmonic posterior errors vanish. The exact smooth-test ledger preserves the same source floor, fine face and linear/logarithmic native costs. HLO10's signed current with TWO native receiving errors remains unpaid. A full weak-posterior entropy/receiving-trace passage is a second explicit obligation. **NPC** shows why isolated velocity work does not algebraically pay a frozen hidden-spatial covariance; it does not construct an actual Bellman-pair obstruction.
+
+**BSC/ACP and exact computations.** The bounded-runtime certifier completed a full cover for the original time-frequency32 C1 candidate in3661.18 measured seconds, with2517 leaves. Its source goal1 was not met: the valid complete bound is H<=11.1872158100050933781265. SGN gives M<=1.99295239173908449305908, oscillation>=1 at time distance1/32, and normalized oscillation>=0.0758715658778670238221610. The full50,292,436-byte payload is preserved losslessly. The separately certified source peak remains at least0.317594258229336111318177. A new augmented-pool search finished in1430.55 seconds and reported source5.57e-6, but continuous separation and exact outward intervals prove a source point at least0.253846866292261292793242. All finite-pool values remain diagnostics; no all-exponent countersequence exists.
+
+The next exact actions are HLO10 with its actual receiving prior, a justified weak entropy passage, and physical-mark information estimates strong enough to improve QFO's common-output bound. The research window remains active until its fixed deadline.
+
 ## Active mathematical actions and exact open obligations
 
-1. Spatial worker: derive the exact current after adding the sheared harmonic value to the fine observation. Its H posterior error vanishes, but its moving level-set conditional prior and all jump/transport terms must remain. BPE22's strict absorption is still the leading unproved gate.
-2. Independent worker: test whether DBI's dense-spectrum first-interaction occupation gain extends through all ordered interactions. Fixed-degree rational poles, including arbitrary tail values and pole motion, are now closed proper classes and should not consume further generic probes.
-3. Lag worker: complete a bounded-runtime exact certificate of the time-frequency32 C1 profile and test whether the NEW logarithmic native work pays any PPH conditional coefficient covariance. The existing generic power clock alone is insufficient.
-4. Root: publish the sixth audited bundle with the complete prior tree preserved, continue checking the native entropy/refit route, and retain exact-vs-sampled numerical distinctions. Active new files remain pending until publication; no source claim depends on an unfinished certifier.
+1. Spatial worker: test HLO10's native-only receiving refit and the exact measure/finite-cutoff entropy passage. A cutoff approximation must use verified fixed-stage coefficient/control stability; a small omitted quadratic bracket alone is insufficient for measurable state rows.
+2. Independent worker: test the affine physical-mark channel's actual-mixture information with an order tending to one. QFO's ball modulus alone does not imply arbitrary-set absolute continuity or colored overlap.
+3. Lag worker: retain the completed full f32 certificate, audit the augmented-pool code delta, and derive a genuine affine-holding mark-information estimate with its actual incoming state. An incoming-dependent reference distribution is not automatically a common-output estimate.
+4. Root: preserve the seventh audited bundle with every prior tree entry intact, audit new channel lemmas and the native entropy gates, and continue substantive research. No ongoing numerical search is needed to interpret the now-certified finite-pool discrepancies.
 
-The immediate analytic action is BPE22, or an equivalent exact raw-current absorption with its positive harmonic-relative cost. QSD20, OGC14 and CVP5 remain alternative native interfaces. Do not identify a raw receiver entropy with a refitted posterior entropy, renew the control radius without proof, or infer a continuum source norm from a grid. This checkpoint remains active.
+The immediate analytic action remains strict absorption in HLO10/BPE22, or an equivalent exact raw-current estimate with its positive harmonic-relative cost. QSD20, OGC14 and CVP5 remain alternative interfaces. On the dense cosine-row route, the exact obligation is a partition-invariant common-output bound that upgrades full-law nonconcentration to useful bounded-classifier control. No complete target candidate exists; publication is not an execution boundary.
 
 No complete candidate exists. A solution claim requires a whole-target
 audit, including bounded classical solutions, arbitrary measurable rows,
