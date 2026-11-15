@@ -1,0 +1,51 @@
+{
+  "test": "central directional difference of the full controlled flow",
+  "metadata": {
+    "level": 0,
+    "nx": 16,
+    "nv": 8,
+    "hv": 1.0,
+    "dx": 0.0625,
+    "dt": 0.0625,
+    "nt": 8,
+    "nsub": 1,
+    "horizon": 0.5,
+    "blocks": 3,
+    "bands": 3,
+    "sigma": 1.0,
+    "lambda_": 1.0,
+    "Lambda": 3.0,
+    "velocity_radius": 4.0,
+    "initial_position_separation": 0.0625,
+    "maximal_euler_outgoing_mass": 0.1932815792735908,
+    "scope": "periodic finite kinetic diagnostic; no continuum certificate"
+  },
+  "metrics": {
+    "discrimination": 0.5357906195661466,
+    "spatial_tv": 0.4288495078233343,
+    "brier_risk": 0.36605234510846335,
+    "mass0": 1.0,
+    "mass1": 0.9999999999999999,
+    "minimum_density": 0.0015806017598079384
+  },
+  "checks": [
+    {
+      "epsilon": 0.001,
+      "finite_difference": 0.0036686669157015572,
+      "adjoint": 0.0036686669291143767,
+      "absolute_error": 1.3412819466207537e-11
+    },
+    {
+      "epsilon": 0.0003,
+      "finite_difference": 0.0036686669276549586,
+      "adjoint": 0.0036686669291143767,
+      "absolute_error": 1.4594180898497289e-12
+    },
+    {
+      "epsilon": 0.0001,
+      "finite_difference": 0.0036686669285801443,
+      "adjoint": 0.0036686669291143767,
+      "absolute_error": 5.342323805557214e-13
+    }
+  ]
+}

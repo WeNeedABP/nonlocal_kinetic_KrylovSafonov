@@ -1,0 +1,10 @@
+{
+  "status": "PASSED",
+  "checks": [
+    "complete band sum including m=0 and small marks",
+    "positive Fejer cardinal interpolation and reality",
+    "local arcsin-power transport remainder calibration"
+  ],
+  "scope": "exact arithmetic consistency checks; the analytic proof supplies global bounds",
+  "certifier_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717"
+}

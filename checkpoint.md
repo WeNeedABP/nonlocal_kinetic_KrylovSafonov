@@ -13,7 +13,7 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. A new authorized 10-hour
 - Fixed deadline: **2026-11-16 00:37:22 UTC** (01:37:22 Europe/Berlin).
 - The explicit newly authorized `PROJECT_WINDOW_BUDGET: 10 hours` controls the repeated four-hour prose. Keep this deadline fixed across resumptions of THIS run; prior windows are historical.
 - Available capabilities: filesystem, computation, selected GitHub connector, primary-source web retrieval, clock, and three parallel mathematical workers. No background continuation after the final response is promised.
-- Root owns shared navigation and publication. Workers own distinct new notes and requested reviews. First milestone committed and pushed non-forcibly to main as `dd98c90d034dacf8478df7f874364e3b306aac2a`, tree `0030b1ad127ea40a27988a8c26b571030c62dc68`; remote head and all 6,607 resulting entries were verified at 15:19:11 UTC. All 6,580 baseline entries were preserved except the five intended navigation updates; 27 files were added. The local exact commit/tree and origin/main now agree. Second milestone committed and pushed non-forcibly as `583d20daf997e4f3030d46d25336d2e9e1edc01a`, tree `24aa69e247615efb8ef214050ccd8a89f9fac3d6`; remote head and all 6,651 files were verified at 16:18:57 UTC. It adds 44 files and updates only four navigation files from the first milestone. Local HEAD and origin/main agree; later active work remains pending until the next publication.
+- Root owns shared navigation and publication. Workers own distinct new notes and requested reviews. First milestone committed and pushed non-forcibly to main as `dd98c90d034dacf8478df7f874364e3b306aac2a`, tree `0030b1ad127ea40a27988a8c26b571030c62dc68`; remote head and all 6,607 resulting entries were verified at 15:19:11 UTC. All 6,580 baseline entries were preserved except the five intended navigation updates; 27 files were added. Second milestone: `583d20daf997e4f3030d46d25336d2e9e1edc01a`, tree `24aa69e247615efb8ef214050ccd8a89f9fac3d6`, verified at 16:18:57 UTC; 44 additions and four navigation updates, 6,651 files. Third milestone: `5c00b588a1084b1fe311b14bf18b55ba34266251`, tree `6e2abc71e3f55eef91884fcbc2676897ffa3f513`, verified at **17:21:30 UTC**; 25 additions and four navigation updates, all **6,676** files checked against the prior full tree with no unintended changes. Local exact HEAD/tree and origin/main agree. Later active work remains pending until the next publication.
 
 ## Authority and contract
 
@@ -47,19 +47,28 @@ before using its summary. Written reviews are not formal verification.
 - CPF proves compact-parent polynomial fine approximation. OST proves uniform two-large-jump old spatial tails with compact final velocity under the complete original law; PTE uses them to refute the proposed fixed-compact positive polynomial-envelope gate. These do not refute optimal polynomial risk or the target.
 - LHP v3 keeps a literal compact first-birth gate and exponential receiving thinning, reveals every actual later large jump, and corrects only its known ballistic contribution. The full natural continuation is unchanged; corrected phase has exponential moments and conditional polynomials are dense. UPA v2 makes approximation uniform over native rows/history laws at each fixed positive Gaussian floor, with degree chosen before native limits. NAC gives a complete degree-independent small-current bound `C[1+(tau/epsilon)^sigma]E_N`, but the resulting lower floor is only `c exp(-C epsilon^-sigma)`. For epsilon=e^-M this cannot contradict the constant fine budget. These results and their exact audits are in the current index.
 
+### Fourth active bundle
+
+- SBL v2 gives an exact signed ballistic current with both endpoint faces. GSL uses the SAME harmonic reward, full natural law and genuine later product sources. Its exact ledger pays the unshifted row-difference action and ground reaction, leaving only GSL25's signed shifted-field remainder. Both have version-specific root audits.
+- CGN includes the changing-noise heat and gives a complete degree-independent power clock, an actual empty-history coarse face, and a scoped pointwise obstruction to an o(1/tau) clock. OGC cancels the constant original core and observable Gaussian score, retaining the marked coefficient covariance, positive heat, actual receiving square and all source/history faces. Neither current closes the fine budget.
+- OCT proves the outgoing common-row joint translation-TV bound. FSC/GRD excludes fixed temporal focal stages and identifies the active-rate-weighted gluing debit. The proper outgoing gate is now closed; it is no longer listed as an unresolved counterexample test.
+- PCE gives a checked exact periodic/full-tail classical embedding. LAC proves an exact lattice artifact in the first finite probe. The revised compact-receiver test holds one coarse common row fixed under state/time refinement; its D values at separation 1/16 are 0.585613, 0.584547, and 0.581785. These remain numerical diagnostics, not continuum estimates.
+- HSC reopens the already proved HHC exact Holder theorem (source 91d0e17d7e2a61655f7f81243d59059d028f830a; closure audit d90945d607b1d944bc9883cee3c8f211d4e1cc13). Fixed simultaneous B mark templates imply R_H<=Lambda sqrt(B), even with unbounded time switching. The revised B=7 test is inside this proved class. A genuine countersequence needs unbounded optimal mark-factor complexity; B growth alone does not prove it.
+- Complete original lattice dumps are preserved losslessly as gzip files with hashes in their concise JSON companions. The revised full coarse control is saved as NPZ. FRC's exact Cauchy band multipliers and integer outward-interval classical residual tool now have an independent analytical/code audit (6eb00527afbd1ef0145e4bf0f5589bc39e2971d7). It certifies its explicit finite profiles, not the earlier grid evolution. The unrestricted moving-mark-boundary Pucci extension is the next computational action.
+
 ## Active mathematical actions and exact open obligations
 
-1. Lag worker: improve the complete recorded-jump small current beyond NAC's fixed-noise power cost, retaining the generator added by any changing covariance and every source face. CVP5 remains an alternative exact signed-current target.
-2. Spatial worker: derive a signed native transport/parameter identity that pays BSL10's SAME-field spatial square-root increment. PAM excludes only a free gain from positive reference-age mixing. Existing high-rate reset diffusion limits give weak convergence, not the missing strong varying-decoder trace.
-3. Independent worker: continue the actual BFT fiber/occupation problem and test whether one common smooth outgoing row can yield a genuine classical counterexample via its joint terminal conditional translation law. Two different smooth rows glued only after a singular limit do not supply such a counterexample.
-4. Root: verify these interfaces and seek a native time-integrated analytic estimate; maintain exact proofs, source bindings and complete-tree publications. The second checked bundle is published; the next checked bundle is being prepared. This remains an active checkpoint, not the end of the research window.
+1. Lag worker: construct and check exact full-Cauchy band symbols and a posteriori equation-residual certificates for explicit smooth Fourier/Bernstein fields; retain fixed-band HHC scope. The optimized OGC14 current and CVP5 remain exact analytic alternatives.
+2. Spatial worker: estimate GSL25's actual signed shear defect using native work. The e/-e transformation must retain the sheared occupation; its two differences are even together, not automatically cancelling. A convex-transform ledger must keep its true ground and source faces.
+3. Independent worker: test simultaneous per-band focal feedback with growing optimal Hilbert factor norm, using the literal active gluing debit and one common row. Finite focal stages, sequential bounded-template updates, and the outgoing-only class are already excluded. A singular marginal alone does not provide initial-bit separation.
+4. Root: audit the new identities and exact numerical certificate, preserve all material outputs, and test the general native estimates. Prepare the fourth complete-tree publication while preserving subsequent worker changes. This is an active checkpoint, not the end of the research window.
 
-The immediate executable action is a signed actual-time estimate for
-BSL10 or the complete changing-noise version of LHP/NAC, with a useful
-fine clock. A distinct action is the joint terminal conditional-TV
-test under one common smooth outgoing row. More static score variants,
-weak diffusion limits, or unaudited singular-law substitutions do not
-address these precise remaining interfaces.
+The immediate executable action is a signed actual-law estimate for
+GSL25 or OGC14, retaining the exact positive source and native work.
+The independent route now has an explicit simultaneous multifocal band
+architecture and a full classical residual test, both still unproved as
+counterexamples. More static score variants, weak diffusion limits, or
+unaudited singular-law substitutions do not address these interfaces.
 
 No complete candidate exists. A solution claim requires a whole-target
 audit, including bounded classical solutions, arbitrary measurable rows,

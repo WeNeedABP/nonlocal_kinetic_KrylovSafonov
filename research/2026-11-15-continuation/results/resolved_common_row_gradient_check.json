@@ -1,0 +1,61 @@
+{
+  "test": "central directional difference of the full controlled flow",
+  "metadata": {
+    "control_x": 8,
+    "control_v": 8,
+    "refine_x": 2,
+    "refine_v": 3,
+    "nx": 16,
+    "nv": 24,
+    "hv": 0.3333333333333333,
+    "dx": 0.0625,
+    "dt": 0.0625,
+    "nt": 12,
+    "nsub": 4,
+    "min_substeps": 4,
+    "horizon": 0.75,
+    "blocks": 3,
+    "bands": 7,
+    "sigma": 1.0,
+    "normalized_lambda": 1.0,
+    "normalized_Lambda": 3.0,
+    "unnormalized_kernel_lambda": 0.31830988618379075,
+    "unnormalized_kernel_Lambda": 0.9549296585513722,
+    "velocity_radius": 4.0,
+    "initial_position_separation": 0.125,
+    "initial_velocity_support": 0.45,
+    "minimum_mark_over_initial_kinetic_scale": 0.9428090415820632,
+    "transport_remap_sd_upper_bound": 0.10825317547305482,
+    "transport_remap_sd_over_separation": 0.8660254037844386,
+    "maximal_euler_outgoing_mass": 0.1470064921723741,
+    "scope": "periodic finite kinetic diagnostic; no continuum certificate"
+  },
+  "metrics": {
+    "discrimination": 0.009713331482391533,
+    "spatial_tv": 0.049995760634596376,
+    "brier_risk": 0.4975716671294021,
+    "mass0": 1.0,
+    "mass1": 0.9999999999999998,
+    "minimum_density": 0.000791356206899531
+  },
+  "checks": [
+    {
+      "epsilon": 0.001,
+      "finite_difference": -0.0016341443040907358,
+      "adjoint": -0.0016341442828645518,
+      "absolute_error": 2.1226184004907722e-11
+    },
+    {
+      "epsilon": 0.0003,
+      "finite_difference": -0.0016341442847829745,
+      "adjoint": -0.0016341442828645518,
+      "absolute_error": 1.9184226689866746e-12
+    },
+    {
+      "epsilon": 0.0001,
+      "finite_difference": -0.0016341442830684894,
+      "adjoint": -0.0016341442828645518,
+      "absolute_error": 2.039375612827854e-13
+    }
+  ]
+}

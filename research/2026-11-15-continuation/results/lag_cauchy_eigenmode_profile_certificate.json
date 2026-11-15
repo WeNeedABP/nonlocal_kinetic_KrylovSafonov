@@ -1,0 +1,84 @@
+{
+  "status": "EXPLICIT_CLASSICAL_PROFILE_CERTIFIED",
+  "arithmetic": "integer dyadic intervals, outward rounding; decimal fields are display only",
+  "bits": 128,
+  "scope": "finite-scale evidence only; no continuum evolution or target refutation asserted",
+  "dimension": 1,
+  "sigma": 1,
+  "normalized_ellipticity": [
+    "1",
+    "1"
+  ],
+  "physical_ellipticity": [
+    "(1)/pi",
+    "(1)/pi"
+  ],
+  "band_count": 4,
+  "hilbert_factor_bound": "(1)*sqrt(4)/pi",
+  "solution_sup_upper": {
+    "scaled_integer": "340282366920938463463374607431768211456",
+    "scale_bits": 128,
+    "direction": "upper",
+    "decimal": "1"
+  },
+  "source_sup_upper_on_Q": {
+    "scaled_integer": "107570850209962899159955405921613186",
+    "scale_bits": 128,
+    "direction": "upper",
+    "decimal": "0.000316122316837404670053440"
+  },
+  "finite_fourier_residual_upper": {
+    "scaled_integer": "107570850209962899159955405921613186",
+    "scale_bits": 128,
+    "direction": "upper",
+    "decimal": "0.000316122316837404670053440"
+  },
+  "transport_approximation_error_upper": {
+    "scaled_integer": "429328145437576360334984236662279",
+    "scale_bits": 128,
+    "direction": "upper",
+    "decimal": "0.00000126168202402720115020011"
+  },
+  "x_derivative_upper": {
+    "scaled_integer": "0",
+    "scale_bits": 128,
+    "direction": "upper",
+    "decimal": "0"
+  },
+  "oscillation_lower": {
+    "scaled_integer": "3627020244096952098713142066266522618",
+    "scale_bits": 128,
+    "direction": "lower",
+    "decimal": "0.0106588545181351037053214"
+  },
+  "distance_upper": {
+    "scaled_integer": "85070591730234615865843651857942052864",
+    "scale_bits": 128,
+    "direction": "upper",
+    "decimal": "0.25"
+  },
+  "normalized_oscillation_lower_exact": "1813510122048476049356571033133261309/170194968885574213181267281418844912321",
+  "normalized_oscillation_lower_decimal": "0.0106554860811880898085334",
+  "point0_value_interval": [
+    "0.554723396532266305719181",
+    "0.554723396532266305719182"
+  ],
+  "point1_value_interval": [
+    "0.544064542014131202013860",
+    "0.544064542014131202013861"
+  ],
+  "residual_bernstein_degree": 8,
+  "residual_coefficient_counts": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "input_sha256": "29ace0f8aeab4b9e73cae764dc45433ae00d3cda5226151af2f9e19a9e6bfd66",
+  "certifier_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717"
+}

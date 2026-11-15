@@ -72,6 +72,52 @@ The `code/` and `results/` directories preserve the random probes and exact-kern
 LHP v1/v2 and UPA v1 are preserved in `versions/`. These are auxiliary
 results or calibrated method obstructions; none proves or refutes the target.
 
+## Fourth checked bundle: signed native defects and exact candidate scope
+
+| ID | Exact source and Git blob | Review and precise scope |
+|---|---|---|
+| SBL v2 | [Signed ballistic lift](notes/spatial_signed_ballistic_lift_and_exact_reference_age_faces.md), `a72ca5520e0b3a05b01784a73ebe47ef96b9bea6` | [Review](audits/root_audit_signed_ballistic_lift.md), `1ac5be88b8c2fe8ee687c03feb7f1b98c3b4bece`; full joint natural current, actual terminal and ballistic source faces, canonical signed limit; one-sided sign open |
+| GSL v1 | [Ground-conjugated shear defect](notes/spatial_ground_conjugated_galilean_shear_and_native_row_defect.md), `03a0b2b480ae49193e12665f8cb1baeb61fc7044` | [Review](audits/root_audit_ground_conjugated_shear_defect.md), `d788985cb6cf7b6304a5855c1c47ba1e9b29ac6c`; genuine later reset sources, positive common floor, full marks and ground clock; unshifted action paid, signed row/field remainder open |
+| CGN v1 | [Changing Gaussian power clock](notes/lag_changing_gaussian_noise_gives_a_power_clock_but_not_a_critical_kernel_clock.md), `6de0be396a2b338be2c3f16453d5b474eeb911c4` | [Review](audits/root_audit_changing_gaussian_power_clock.md), `27289df25f851607c9dafda55dc460a9e0faf07c`; complete changing-noise heat and actual history/source ledger; positive empty-history coarse face and power lower profile; pointwise o(1/tau) obstruction |
+| OGC v1 | [Optimized covariance reduction](notes/lag_optimized_gaussian_current_cancels_the_constant_core_but_retains_spatial_covariance.md), `19af158e6c82c6628b7865235bf3d174c91ade3b` | [Review](audits/root_audit_optimized_gaussian_covariance_reduction.md), `fbb91325d8781e74db576ee0a31091c42fe5d151`; exact Gaussian Euler and constant-core cancellations, paid ground commutator; marked coefficient covariance and signed localized primitive retained |
+| OCT v1 | [Outgoing joint translation-TV](notes/alternate_outgoing_common_row_conditional_translation_tv.md), `744bc937b6e4bc4c90ce2664e8ed9da526637ea1` | [Review](audits/spatial_audit_outgoing_conditional_translation_tv.md), `2ad01dc24b9a56c353788c2a24a5e7eba44082bc`; common outgoing Markov row with no separate V dependence; conditional transverse TV exponent sigma/(d+sigma); no general-row extension |
+| FSC/GRD v1 corrected | [Finite focal stages and gluing debit](notes/alternate_finite_focal_switches_and_active_gluing_rate_debit.md), `22814aa586e680498c4464ae544d047d995175a9` | [Review](audits/spatial_audit_finite_focal_stages_and_active_gluing_debit.md), `dcb08e59115fb29514ed0954b5323cfd61998a09`; exact fixed-stage focal exclusion and active-rate-weighted common-row mismatch; restricted selectors use the weighted pushforward |
+| PCE v1 | [Exact periodic classical embedding](notes/periodic_common_row_semigroup_test_has_an_exact_classical_target_embedding.md), `ab7ecc18574eee16d6f37e6dcba8f79477cb04be` | [Review](audits/spatial_audit_periodic_common_row_classical_embedding.md), `1a99a31e3814ce50d7c8300fc83e7ccc0c02936c`; full tail periodization, classical construction and common-law Brier-to-interior oscillation; continuum separation and all-exponent sequence unproved |
+| LAC v1 | [Exact lattice alias calibration](notes/exact_lattice_aliasing_calibration_for_the_common_row_probe.md), `9660814d0d825220c03aa4a2629397c472b13181` | [Review](audits/alternate_audit_exact_lattice_aliasing_calibration.md), `b64fa7f09c71f8f94fd684d3728d7a01a44d217c`; exact Nyquist/zeta residue and unresolved initial kinetic mark scale in the first probe; no continuum lower bound |
+| HSC v1 | [Fixed mark-complexity scope](notes/fixed_mark_complexity_closes_the_resolved_probe_class.md), `f9d1128cefc01e62310b96fdcc305c5f79dcceca` | [Review](audits/alternate_audit_fixed_mark_complexity_scope.md), `54a4711f67533df7f511f779eea96ab8be992313`; recovered exact HHC theorem, R_H<=Lambda sqrt(B), arbitrary time switching, same-control numerical refinements; proper-class calibration only |
+
+**FRC v1** adds [full Cauchy band symbols and explicit classical residual certificates](notes/lag_full_cauchy_band_symbols_and_explicit_classical_residual_certificates.md),
+`6508ef887a26c8968c6ba816abef4df6be1ad61a`, with
+[independent analytical/code audit](audits/alternate_audit_full_cauchy_classical_residual_certificate.md),
+`6eb00527afbd1ef0145e4bf0f5589bc39e2971d7`. The certifier
+[code](code/lag_full_cauchy_fourier_residual_certificate.py),
+`f82b53607d2d8549cc31904563852b8c3db4ddef`, retains every small and large
+mark, unaliased Fourier/Bernstein products, positive Fejer coefficient
+definitions, the true physical transport error and every norm required
+by the exact target. Integer outward intervals certify the two supplied
+profiles and an additional independent nonzero-transport calibration.
+These are explicit finite-scale classical examples, not a countersequence;
+fixed-band HHC scope remains. The proof idea was supplied by root and the
+derivation/implementation by the lag worker, as disclosed in the note.
+
+SBL v1 is preserved in `versions/`. The exact inherited HHC source is
+[the complete Hilbert-factor Holder theorem](../legacy-root/notes/2026-10-27a/hilbert_factorization_holder_corollary_20261027a.md),
+`91d0e17d7e2a61655f7f81243d59059d028f830a`, with
+[full closure audit](../legacy-root/notes/2026-10-27a/hilbert_factor_holder_closure_independent_audit_20261027a.md),
+`d90945d607b1d944bc9883cee3c8f211d4e1cc13`.
+It was already proved; this window reopens and applies it rather than
+claiming it as new. Bounded simultaneous mark-template count is covered
+even with infinitely many temporal stages. Unbounded optimal factor norm
+is a necessary escape for a countersequence.
+
+The common-row numerical code and complete material results are retained.
+Large original lattice JSON dumps are preserved losslessly under
+`results/raw/`, with their hashes and paths in the concise companions.
+The revised full coarse control is saved as an NPZ. Neither a local optimizer
+nor the reported fixed-scale refinements are proof certificates. FRC's exact
+classical residual certificates are a separate, independently audited object;
+they do not certify the earlier grid evolution.
+
 ## Inherited interfaces used
 
 The exact original references remain in the [14 November index](../2026-11-14-continuation/SOURCE_INDEX.md).
@@ -95,13 +141,13 @@ MSN/PCR/RPE rule out the specified static entropy source repairs, even with
 full product receivers; they do not establish the missing old-source
 chronology or low physical work.
 
-The next mathematical actions are true-time integration of CVP5 with the
-native field/work, a signed payment of BSL10's exact same-field spatial
-increment, and a native-compatible improvement of NAC's complete noise
-clock. BFT's averaged bad-fiber premise remains open. The independent
-route also tests the classical realization and joint-terminal conditional
-translation gate for ONE common smooth outgoing row. Two different rows
-glued only after singular limits cannot be substituted for that requirement.
+The immediate mathematical actions are a signed native estimate for GSL25's
+shear remainder, OGC14's marked coefficient/heat current, or CVP5's dilation.
+BFT's averaged bad-fiber premise remains open. OCT closes the proper outgoing
+conditional-translation gate; the counterexample route now requires essential
+separate velocity dependence and unbounded simultaneous mark-factor complexity.
+PCE and the exact Cauchy residual work keep its classical interface explicit.
+Two rows glued only after singular limits still do not satisfy that interface.
 
 These actions must retain the complete unchanged native law or explicitly
 justify a new actual-law transformation. The special RVP path representation,

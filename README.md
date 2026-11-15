@@ -2,41 +2,41 @@
 
 **Target v1 remains unresolved. Active window: 15 November 2026 14:37:22 UTC to 16 November 2026 00:37:22 UTC.**
 
-## Exact problem and authority
+## Exact problem and map
 
-Prove or refute a uniform interior **Euclidean Hölder estimate** for bounded classical kinetic equations with arbitrary measurable, increment-even, stable-comparable kernels. Read the complete [authoritative target](docs/research/TARGET.md), copied exactly from [launch_message.txt](launch_message.txt) and retained in [checkpoint.md](checkpoint.md). All velocity tails and the original quantifiers matter; increment evenness does not imply source-receiver symmetry.
-
-## Research map
+Prove or refute the uniform interior **Euclidean Hölder estimate** for bounded classical kinetic equations with arbitrary measurable, increment-even, stable-comparable kernels. The [complete authoritative target](docs/research/TARGET.md) is copied exactly from [launch_message.txt](launch_message.txt) and retained in [checkpoint.md](checkpoint.md). All velocity tails and every quantifier matter; increment evenness does not imply source-receiver symmetry.
 
 | File | Purpose |
 |---|---|
 | [checkpoint.md](checkpoint.md) | Exact target, fixed deadline, current obligations and publication state |
-| [Current source index](research/2026-11-15-continuation/SOURCE_INDEX.md) | New proofs, exact version hashes, audits and restrictions |
-| [SUMMARY.md](SUMMARY.md) | Supported results and the historical frontier |
-| [14 November source index](research/2026-11-14-continuation/SOURCE_INDEX.md) | Inherited proof/audit pairs and failed approaches |
+| [Current source index](research/2026-11-15-continuation/SOURCE_INDEX.md) | Exact proof versions, audits, computations and scope restrictions |
+| [SUMMARY.md](SUMMARY.md) | Supported results and preserved historical frontier |
+| [14 November index](research/2026-11-14-continuation/SOURCE_INDEX.md) | Inherited native inputs and proof/audit pairs |
 | [Inherited checkpoint](research/2026-11-15-continuation/inherited/checkpoint.md) | Complete preceding investigation, preserved unchanged |
 | [Approach ledger](docs/research/APPROACHES.md) | Earlier failures and conditions for reopening them |
 
 ## Strongest established results
 
-**Native current and source.** The inherited IRA observation has a literal positive source floor and a constant native fine-risk budget. RKP/RKR pay its complete original physical current while retaining two negative physical forms. Local terminal reaction is paid; the full signed far reaction is still open. The new LFT calculation writes every fixed-time lag term and actual horizon face. Telescoping reproduces the same missing inequality rather than proving it.
+**Exact proper-class theorems.** The inherited HHC theorem proves the exact classical target with an additional bounded Hilbert factor norm, allowing arbitrary physical-time dependence of the mark factors. Thus any fixed number of active mark templates is already covered, regardless of phase resolution or the number of time switches. NFH covers the normal focal/outgoing class without separate velocity dependence. New OCT proves its joint conditional translation-TV bound, and FSC excludes a fixed number of temporal focal stages. [HSC](research/2026-11-15-continuation/notes/fixed_mark_complexity_closes_the_resolved_probe_class.md) records the exact HHC application and numerical implications.
 
-**Conservative reference evolution.** KCO proves that the infinite-mass kernel `K_a=integral_a^infinity p_t dt/t` nevertheless satisfies `K_b=Q_(a,b)*K_a` for a genuine probability convolution. Its exact generator has both the stable part and an additional resolvent jump part of rate `1/a`. Coevolving a terminal weight gives a finite velocity observation with a fixed parent normalizer, the same native fine budget, and an exact coefficient-one logarithmic clock. The transition is common in the hidden velocity output, not automatically in the observed spatial coordinate. KCO and CVP have version-specific written audits. ROD permits the reference stable order to differ from the physical order, with the correct lower-face scaling and the same exact clock.
+**Native source and physical work.** IRA has a literal positive source floor and constant logarithmic fine-risk budget. RKP/RKR pay the full original physical current while retaining its negative forms. KCO constructs a conservative probability evolution for the infinite critical reference kernel; CVP and ROD retain a finite velocity observation, the complete physical payment and a coefficient-one logarithmic clock. **CVP5's signed terminal dilation remains open.** Telescoping and normalization do not remove it.
 
-**Normalized alternatives and their cost.** PNR independently normalizes each parent and retains the fine/source interfaces and full physical payment, again with an exact logarithmic clock. COF and GDF prove that both the common spatial-output bridge and the full age/dilation terminal repair incur a logarithmic fine-prefix cost. NCM verifies the compact two-color mass premise for the actual complete native population. These alternatives cannot inherit the velocity observation's constant fine budget. These are precise auxiliary results, not target counterexamples.
+**Actual spatial comparison.** BSA/BSL pay velocity alignment and prove an all-dimensional ballistic source floor for the same Bellman field, leaving one actual spatial square-root increment. SBL rewrites the comparison as an exact signed joint current. GSL instead follows the harmonic reward under a ground-conjugated Galilean shear. Genuine later product resets give a positive common source face; the action of the shifted row difference on the unshifted field is paid. **Its remaining row-difference/field-difference current is unbounded by the present argument.**
 
-**Actual source-path comparison.** BSA pays velocity alignment by the native conditional curvature potential. BSL combines it with an explicit all-dimensional ballistic source floor and obtains `c_source <= C d_birth + C X_spatial`, where the last term is a square-root difference of the SAME averaged field at the ballistic and actual positions, using the actual final velocity. That spatial term remains unpaid. NMO makes the small-time natural velocity estimate uniform over all starting velocities; PAM checks that a positive mixture of reference ages gives no gain in the source/work ratio.
+**Recorded jumps and optimized currents.** LHP records all actual large jumps, preserving the full law while giving corrected coordinates exponential moments. UPA proves uniform polynomial approximation at fixed positive noise. NAC gives a degree-independent small-current estimate; CGN includes the changing Gaussian generator and improves the actual lower communication profile to a power. OGC cancels the constant core and observable Gaussian score, retaining the exact marked coefficient covariance, positive heat and receiving form. **The power clock is still too costly for the native fine budget.**
 
-**Recorded large jumps and polynomial approximation.** OST proves old spatial tails survive every positive endpoint velocity weight. PTE rules out CPF's positive polynomial-envelope tail gate. LHP instead records every actual large jump and subtracts its known ballistic contribution; corrected coordinates have exponential moments. UPA gives uniform conditional polynomial approximation at fixed positive observation noise. NAC bounds the complete remaining small current independently of degree, but its rate `C[1+(tau/epsilon)^sigma]` gives a fine-floor cost too large for the native logarithmic budget. All later physical jumps remain in these constructions.
+**Spatial occupation.** FPI/BFT give quantitative compensated-integrability criteria under explicit actual-fiber dispersion/tail premises, still open for the general native law. OPF/BFP/QPF/LSD prove communication and occupation results for the special RVP product representation; that representation does not transfer to arbitrary kernels.
 
-**Exact spatial fibers.** FPI derives an affine refinement of compensated integrability: actual conditional velocity dispersion yields quantitative integrability of the physical occupation; any needed moment remains explicit. OPF/BFP/QPF prove quantitative communication of every balanced immutable label in the repository's specific singular-carrier product embedding, including all ground and tail costs. In its Student case the label-risk modulus has exponent `sigma/(6+4 sigma)`. The independent-initial-velocity representation is special; no transfer to arbitrary native kernels has been established.
+## Closed repairs and diagnostic limits
 
-**Limits of static repairs.** MSN proves a negative Shannon source derivative in every dimension and reference order. PCR retains this sign under the full product receiver and frozen spatial readability; RPE extends it to the stated proper entropies with regularly varying curvature exponent below two. KSR/KLF rule out proposed pointwise full kinetic-semigroup current bounds at explicit contrasts. None is a native low-work or classical PDE counterexample.
+- COF/GDF/NCM show that common spatial-output and full age/dilation repairs incur an unacceptable actual logarithmic fine-prefix cost.
+- OST/PTE rule out the proposed positive polynomial-tail envelope gate; optimal polynomial risk is not refuted.
+- MSN/PCR/RPE exclude the specified static entropy source repairs. KSR/KLF and CGN exclude specified pointwise kernel clocks. These are not native or classical counterexamples.
+- PCE provides an audited full-tail periodic classical embedding. LAC identifies an exact lattice artifact in the first numerical probe. The revised seven-band control has stable fixed-scale refinement values but is inside HHC's proved class. No continuum separation certificate or all-exponent counterexample exists.
+- FSC/GRD requires the full **active-rate-weighted** misclassification debit when gluing two different rows into one. Weak carrier separation or a small unweighted classifier error is insufficient.
 
-All statements above are linked to exact proof/audit pairs in the [current index](research/2026-11-15-continuation/SOURCE_INDEX.md). Written checks are not formal verification.
+Exact statements and version-specific written reviews are in the [current index](research/2026-11-15-continuation/SOURCE_INDEX.md). Written checks are not formal verification.
 
-## Bottleneck and next concrete action
+## Bottleneck and next executable action
 
-The principal open interfaces are **CVP5's signed terminal dilation**, **BSL10's actual spatial increment**, and a **native-compatible improvement of NAC's small-current clock**. Each retains the same source, field, full physical row and true exits. The next action is a signed time/observation identity using paid native work; a positive parameter mixture alone has now been calibrated and does not close the gap.
-
-The independent route tests BFT's averaged bad-fiber premise and the exact classical-solution interface of singular-law constructions. Fixed-time singularity, stopped-fiber concentration, and frozen priors are not substitutes for the required native time-integrated estimate or an admissible classical counterexample.
+The immediate analytic targets are **GSL25's signed native shear defect**, **OGC14's optimized coefficient/heat current**, and **CVP5's dilation**. They retain the same field, source, full physical row and real exits. The independent route tests a common-row construction with genuinely unbounded simultaneous mark-factor complexity; sequential single-template updates remain within HHC. **FRC** now supplies audited exact Cauchy band symbols and outward-interval full equation-residual certificates for explicit smooth fields. The next computational action is an unrestricted moving-mark-boundary Pucci selector, with every source norm retained. The unrestricted problem remains open.

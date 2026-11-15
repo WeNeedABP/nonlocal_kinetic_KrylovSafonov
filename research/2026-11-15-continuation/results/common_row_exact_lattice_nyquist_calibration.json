@@ -1,0 +1,65 @@
+{
+  "scope": "exact finite-grid identity, not a continuum lower bound",
+  "rows": [
+    {
+      "level": 0,
+      "hv": 1.0,
+      "delta": 0.0625,
+      "nt": 8,
+      "nsub": 4,
+      "psi_pi": -1.5707963267948974,
+      "exact_psi_pi": -1.5707963267948966,
+      "nyquist_formula": 0.6719317150599158,
+      "nyquist_observed": 0.6719317150599158,
+      "difference": 0.0,
+      "baseline": {
+        "discrimination": 1.111766268335159,
+        "spatial_tv": 0.6719317150599157,
+        "brier_risk": 0.22205843291621008,
+        "mass0": 0.9999999999999997,
+        "mass1": 0.9999999999999997,
+        "minimum_density": 3.246774718748528e-05
+      }
+    },
+    {
+      "level": 1,
+      "hv": 0.5,
+      "delta": 0.015625,
+      "nt": 16,
+      "nsub": 4,
+      "psi_pi": -3.141592653589794,
+      "exact_psi_pi": -3.141592653589793,
+      "nyquist_formula": 0.45149222970335984,
+      "nyquist_observed": 0.4514922297033602,
+      "difference": 3.885780586188048e-16,
+      "baseline": {
+        "discrimination": 0.6430656946584122,
+        "spatial_tv": 0.45149222970336017,
+        "brier_risk": 0.33923357633539697,
+        "mass0": 1.0000000000000002,
+        "mass1": 1.0000000000000002,
+        "minimum_density": 6.673292595252821e-06
+      }
+    },
+    {
+      "level": 2,
+      "hv": 0.25,
+      "delta": 0.00390625,
+      "nt": 32,
+      "nsub": 4,
+      "psi_pi": -6.28318530717959,
+      "exact_psi_pi": -6.283185307179586,
+      "nyquist_formula": 0.20384523348251143,
+      "nyquist_observed": 0.2038452334825116,
+      "difference": 1.6653345369377348e-16,
+      "baseline": {
+        "discrimination": 0.19870255656561375,
+        "spatial_tv": 0.2038452334825116,
+        "brier_risk": 0.45032436085859645,
+        "mass0": 0.9999999999999998,
+        "mass1": 0.9999999999999998,
+        "minimum_density": 1.2164284454598782e-06
+      }
+    }
+  ]
+}
