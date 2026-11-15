@@ -1,3 +1,5 @@
+> **Current navigation:** the material below records the 9 November state. For the active 15 November continuation and intervening results, use [README](../../README.md), [checkpoint](../../checkpoint.md), and [the current source index](../../research/2026-11-15-continuation/SOURCE_INDEX.md). The complete old navigation is preserved in `research/2026-11-15-continuation/inherited/`.
+
 # Open obligations — completed window, 9 November 2026
 
 The fixed eight-hour research budget was observed reached at **2026-11-09 16:23:36 UTC**, elapsed **8:00:15** from the observed start. Substantive research stopped at this budget boundary. Final preservation and publication follow; no background continuation or complete resolution is claimed.

@@ -2,10 +2,30 @@
 
 Target v1 remains **UNRESOLVED**. The authoritative exact statement is
 [docs/research/TARGET.md](docs/research/TARGET.md); the complete unchanged
-text and new fixed 14 November 09:46:29–19:46:29 UTC window are in [checkpoint.md](checkpoint.md).
-New work is tracked in the [14 November index](research/2026-11-14-continuation/SOURCE_INDEX.md).
+text and fixed 15 November 14:37:22 UTC – 16 November 00:37:22 UTC window are in [checkpoint.md](checkpoint.md).
+New work is tracked in the [15 November index](research/2026-11-15-continuation/SOURCE_INDEX.md). The [14 November index](research/2026-11-14-continuation/SOURCE_INDEX.md) preserves the inherited frontier.
 Recovered exact sources and written audits are catalogued in the
 [13 November index](research/2026-11-13-continuation/SOURCE_INDEX.md).
+
+## 15 November continuation
+
+The target remains **UNRESOLVED**. The current [source index](research/2026-11-15-continuation/SOURCE_INDEX.md) binds every new result to its exact version and written review. The new window starts at 14:37:22 UTC and ends at the fixed 00:37:22 UTC deadline; previous expired windows remain historical.
+
+**LFT** derives the complete fixed-physical-time lag derivative, including the four-moment amplitude test, ballistic conditional covariance, scalar normalization, lower-age deletion and both true horizon sides. Combining it with the forward physical current exactly recovers the inherited ledger. A smooth horizon cutoff can pay its interior derivative from the fine budget, but does not delete the actual coarse face or prove the missing terminal inequality.
+
+**PNR** normalizes the critical observation separately at each original parent. Its parent marginal is exactly g(V)M_t; full receiver moments, native fine fidelity, source floor and RKP/RKR payment survive. The normalizer is bounded by the exact coefficient-one clock with integrating factor E_1(CA tau). The actual terminal dilation remains unproved.
+
+**KCO** proves a new conservative evolution for the infinite-mass critical reference kernel. The reciprocal r(x)=1/[exp(x)E_1(x)] has the elementary probability representation r(x)=x+integral x/(x+s)rho(ds). Consequently K_b=Q_(a,b)*K_a, with Q a genuine probability convolution whose generator is L_0+(R_a-Id)/a. The resolvent receivers account exactly for the formerly separate positive age bulk. A coevolving soft terminal has a fixed parent normalizer and preserves the native displacement moment, source floor and constant fine budget. Its additional terminal force has the same exact E_1 critical clock. **CVP** writes the full original physical transfer and the remaining signed dilation obligation for that observation; independent review is pending at this checkpoint.
+
+**COF** tests the genuinely common spatial-output bridge. Its terminal weight has a uniform compact lower bound proportional to 1/E_1(Ca). Under explicitly stated compact mass of each color, the actual Brier risk is therefore at least c/log(1/tau), and its fine-prefix integral grows logarithmically. This blocks transferring the constant velocity-bridge fine budget to that output bridge. It neither disproves the target nor applies an unverified native mass premise.
+
+**FPI** obtains an affine determinant/divergence inequality and derives actual physical occupation integrability conditional on exact velocity-fiber dispersion. Grounded occupation requires no unweighted moment. With an explicit beta-moment budget, the unweighted estimate is weak L^(1+beta/d); the beta=1 strong endpoint retains its first moment assumption. The exact dispersion premise for arbitrary native laws is open.
+
+**OPF/BFP/QPF** quantify spatial label communication in the SAME singular-carrier product embedding used in the inherited obstruction. Finite-box branch Poincare, a common decoder rectangle, and paid path/receiver tails give Var(I)<=C_eta risk+eta for every immutable label and original positive endpoint ground. For the Student choices, Var(I)<=C risk^[sigma/(6+4sigma)]. Thus this particular law cannot support asymptotically exact common spatial decoding of balanced labels, even though its outgoing singular carrier persists. Its special path representation has not been established for arbitrary original kernels.
+
+The unconfined centered discrimination note **NCD** is a new candidate, not yet independently audited. It keeps an infinite reference measure but makes the centered discrimination finite under logarithmic parent moments. Its source is signed and its fine growth differs from the finite Brier observation; no native closure is claimed.
+
+The immediate obligations are CVP's signed terminal dilation, or a genuine native exact-fiber communication/dispersion argument with every source and transport trace retained. None of the new auxiliary results supplies a complete target solution.
 
 ## 14 November continuation
 
