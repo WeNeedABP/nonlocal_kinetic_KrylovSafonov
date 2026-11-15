@@ -1,0 +1,13 @@
+{
+  "profile": "t^2 cos(theta) cos(pi v/4)+t^3 sin(theta) sin(pi v/4)",
+  "physical_spatial_frequency": 8,
+  "pieces": 4,
+  "transport_error": 1.4210854715202004e-14,
+  "full_constant_row_source_error": 1.4210854715202004e-14,
+  "exact_rational_C1_knots": "passed",
+  "band_symbol_checks": {
+    "minimum_float_band_symbol": 0.0,
+    "full_symbol_sum_error": 1.3322676295501878e-15
+  },
+  "code_sha256": "20a8ced7be0824e987647dec8bc755e947c3ef5652db3333d30621a8d2585650"
+}

@@ -1,0 +1,40 @@
+{
+  "status": "PASSED",
+  "checks": [
+    "zero profile and complete partition",
+    "nonzero physical transport against exact sqrt(1+4pi^2)",
+    "full all-tail mark support multiplier and center integral",
+    "exact rational Fejer reconstruction norm path"
+  ],
+  "transport_source_lower": {
+    "scaled_integer": "332136594582348712911562303370",
+    "scale_bits": 96,
+    "direction": "lower",
+    "decimal": "4.19215319454809297767917"
+  },
+  "transport_source_upper": {
+    "scaled_integer": "553748785359834693420288389042",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "6.98929228934391945118169"
+  },
+  "transport_adaptive": {
+    "stop_reason": "requested_source_upper_met",
+    "requested_target_met": true,
+    "target_source_upper": "7",
+    "source_gap_requested": "1/20",
+    "leaf_count": 36,
+    "box_evaluations": 64,
+    "max_leaves": 512,
+    "max_depth": 30,
+    "maximum_used_depth": 4,
+    "leaves_above_current_target": 0,
+    "exact_partition_volume": "2",
+    "taylor_order": 3,
+    "mark_sign_unresolved_cells_in_leaves": 0,
+    "elapsed_seconds": 0.23420344899932388
+  },
+  "certifier_sha256": "7688957c5368724f8c6736ba9a2b5acf9ca0a7e5099bd11f1a48709a8247706b",
+  "frc_backend_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717",
+  "irc_backend_sha256": "7b69b4962aa476828ccf81534ff0c5f4c807501a60dfa5bda890b15e13e35f39"
+}

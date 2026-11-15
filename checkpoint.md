@@ -15,6 +15,20 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. A new authorized 10-hour
 - Available capabilities: filesystem, computation, selected GitHub connector, primary-source web retrieval, clock, and three parallel mathematical workers. No background continuation after the final response is promised.
 - Root owns shared navigation and publication. Workers own distinct new notes and requested reviews. First milestone committed and pushed non-forcibly to main as `dd98c90d034dacf8478df7f874364e3b306aac2a`, tree `0030b1ad127ea40a27988a8c26b571030c62dc68`; remote head and all 6,607 resulting entries were verified at 15:19:11 UTC. All 6,580 baseline entries were preserved except the five intended navigation updates; 27 files were added. Second milestone: `583d20daf997e4f3030d46d25336d2e9e1edc01a`, tree `24aa69e247615efb8ef214050ccd8a89f9fac3d6`, verified at 16:18:57 UTC; 44 additions and four navigation updates, 6,651 files. Third milestone: `5c00b588a1084b1fe311b14bf18b55ba34266251`, tree `6e2abc71e3f55eef91884fcbc2676897ffa3f513`, verified at **17:21:30 UTC**; 25 additions and four navigation updates, all **6,676** files checked against the prior full tree with no unintended changes. Local exact HEAD/tree and origin/main agree. Later active work remains pending until the next publication.
 
+## Latest publication and active timing
+
+Fourth milestone published as `efa67c97f4818982c5f5bed419e70b758e674e0c`,
+tree `a68670a0590584997b99834bea24a13db8f78f20`, verified at
+**18:36:52 UTC**. All 6,729 files were checked: 6,672 prior files
+unchanged, four navigation updates, and 53 additions. Local exact
+HEAD/tree and origin/main agree. The snapshot includes the audited
+SBL/GSL/CGN/OGC/OCT/FSC/PCE/LAC/HSC/FRC bundle and its material
+computations. The fifth audited bundle and completed last lattice run are pending the
+next publication. Last observed active time: 19:21:54 UTC; elapsed
+4 hours 44 minutes 32 seconds. This is a timing receipt, not a stop. The fixed research window is
+still active; this publication is not an execution boundary.
+
+
 ## Authority and contract
 
 Exact authority: the marked block in `launch_message.txt`, Git blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`; identical block in `docs/research/TARGET.md`, blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`.
@@ -56,19 +70,28 @@ before using its summary. Written reviews are not formal verification.
 - HSC reopens the already proved HHC exact Holder theorem (source 91d0e17d7e2a61655f7f81243d59059d028f830a; closure audit d90945d607b1d944bc9883cee3c8f211d4e1cc13). Fixed simultaneous B mark templates imply R_H<=Lambda sqrt(B), even with unbounded time switching. The revised B=7 test is inside this proved class. A genuine countersequence needs unbounded optimal mark-factor complexity; B growth alone does not prove it.
 - Complete original lattice dumps are preserved losslessly as gzip files with hashes in their concise JSON companions. The revised full coarse control is saved as NPZ. FRC's exact Cauchy band multipliers and integer outward-interval classical residual tool now have an independent analytical/code audit (6eb00527afbd1ef0145e4bf0f5589bc39e2971d7). It certifies its explicit finite profiles, not the earlier grid evolution. The unrestricted moving-mark-boundary Pucci extension is the next computational action.
 
+### Fifth active bundle
+
+- GBC v1 retains actual-row Bregman work. QSD v1 absorbs the quadratic row discrepancy into a positive shifted-row square and isolates the uncolored adjoint current Z_a. Its exact gate QSD20 is `Z_a >= -epsilon S_a-omega(d)`, epsilon<1. Native compensated variation, both terminal/source faces and the full original row remain.
+- CRF v1 proves compact-restart controlled near-bit fidelity for the SAME Bellman fields from ACTUAL raw-profile error. DPR v1 gives finite inverse-ground occupation, exact original forward equation, and derivative-free posterior elliptic regularization. Both sources, the posterior-prior refit and the native test-field trace remain explicit. Its logarithmic output entropy bound does not close QSD20.
+- IRC v2 gives the exact full-Cauchy inverse source selector; a threshold-row example lies outside bounded Hilbert factorization but is not a counterexample. OSM closes the full time-dependent one-spatial-harmonic class by XIH. TCG closes bounded temporal/velocity complexity. WFC extends the unwrapped Fourier chain with a Wiener-payoff restriction; SCH already covers the identified sparse class with arbitrary bounded payoff.
+- SCM's proof and implementation have independent audits. The first complete continuum calibration at `(d,s,lambda,Lambda)=(1,1/2,1/pi,16/pi)` certifies M<=1.06456039276337820846590, H<=0.248882802555783193333821, oscillation>=1.00000000000038099338320 and distance1/4. Its full exact leaf payload is preserved as lossless gzip with hashes. This is one finite example, not an all-exponent sequence.
+- FSG shows fixed certificate mark libraries are HHC-covered. RBA obtains relative full-mark approximation with O(velocity degree) bands after a fixed small ellipticity enlargement. The piecewise cubic C1 search and separate exact complete-time wrapper both passed scoped independent checks. Floating fine-grid source values are not continuum bounds.
+- Last original lattice optimization completed after 3690.891765888 seconds, D=.26251504466689896, TV=.30526797781091; its full control is losslessly archived. It remains a fixed-class diagnostic. Two global Bernstein LP runs were interrupted after solver degeneracy; all actual outputs are recorded, with no invented profile. Sparse piecewise optimization replaces that numerical method.
+
 ## Active mathematical actions and exact open obligations
 
-1. Lag worker: construct and check exact full-Cauchy band symbols and a posteriori equation-residual certificates for explicit smooth Fourier/Bernstein fields; retain fixed-band HHC scope. The optimized OGC14 current and CVP5 remain exact analytic alternatives.
-2. Spatial worker: estimate GSL25's actual signed shear defect using native work. The e/-e transformation must retain the sheared occupation; its two differences are even together, not automatically cancelling. A convex-transform ledger must keep its true ground and source faces.
-3. Independent worker: test simultaneous per-band focal feedback with growing optimal Hilbert factor norm, using the literal active gluing debit and one common row. Finite focal stages, sequential bounded-template updates, and the outgoing-only class are already excluded. A singular marginal alone does not provide initial-bit separation.
-4. Root: audit the new identities and exact numerical certificate, preserve all material outputs, and test the general native estimates. Prepare the fourth complete-tree publication while preserving subsequent worker changes. This is an active checkpoint, not the end of the research window.
+1. Spatial worker: control DPR's actual posterior refit and same-field conditional variance by QSD's positive square S_a, literal native fidelity and complete source potentials. Keep the uncolored original occupation and changed prior distinct.
+2. Lag worker: certify the first full-time piecewise profiles using exact outward intervals; separately derive the native padded-proposal environment ledger. Independence at a genuine product birth does not remove the environment-dependent decoder refit.
+3. Independent worker: audit new computational/analytic interfaces and examine dense-spectrum common-row mechanisms beyond XIH, HHC, stationary, OSM and SCH. A necessary escape is growing optimal mark-factor complexity, not merely a large displayed representation.
+4. Root: publish the fifth complete-tree audited bundle without changing the exact target, and test profiles whose actual temporal variation, velocity degree and mark complexity grow together. Active frequency32/M_v8/eight-piece runs are diagnostic until exact certification.
 
-The immediate executable action is a signed actual-law estimate for
-GSL25 or OGC14, retaining the exact positive source and native work.
-The independent route now has an explicit simultaneous multifocal band
-architecture and a full classical residual test, both still unproved as
-counterexamples. More static score variants, weak diffusion limits, or
-unaudited singular-law substitutions do not address these interfaces.
+The immediate analytic action is QSD20 absorption with DPR20--21 retained.
+The immediate computational action is the exact certificate of the first
+C1 profile, followed by jointly increasing time, velocity and mark
+complexity. OGC14 and CVP5 remain alternative exact native interfaces.
+Do not revisit fixed-class tests or frozen-prior repairs without a new
+reason. This checkpoint is active, not the end of execution.
 
 No complete candidate exists. A solution claim requires a whole-target
 audit, including bounded classical solutions, arbitrary measurable rows,

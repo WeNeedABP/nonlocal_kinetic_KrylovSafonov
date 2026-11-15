@@ -1,0 +1,39 @@
+{
+  "status": "PASSED",
+  "checks": [
+    "constant sign absolute integral",
+    "one and two interior mark sign changes",
+    "non-dyadic moving threshold root",
+    "complete Cauchy normalization for a velocity Fourier mode",
+    "two-mode full-class inverse residual against an independent exact formula",
+    "lower-source chart restriction rejects a spatial period above two"
+  ],
+  "absolute_integral_metadata": [
+    {
+      "cells": 1,
+      "width_scaled": 1,
+      "requested_tolerance_met": true
+    },
+    {
+      "cells": 2,
+      "width_scaled": 0,
+      "requested_tolerance_met": true
+    },
+    {
+      "cells": 4,
+      "width_scaled": 0,
+      "requested_tolerance_met": true
+    },
+    {
+      "cells": 39,
+      "width_scaled": 19246871905652154,
+      "requested_tolerance_met": true
+    }
+  ],
+  "two_mode_point_full_source_interval": [
+    "0.442971535211308535929022",
+    "0.442971535211308535929052"
+  ],
+  "certifier_sha256": "7b69b4962aa476828ccf81534ff0c5f4c807501a60dfa5bda890b15e13e35f39",
+  "backend_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717"
+}

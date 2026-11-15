@@ -1,0 +1,392 @@
+{
+  "status": "EXPLICIT_CLASSICAL_FULL_CLASS_SOURCE_UPPER_CERTIFIED",
+  "scope": "One explicit profile and one complete continuum source bound; no target proof or countersequence",
+  "arithmetic": "outward integer dyadic intervals; decimal fields and elapsed time are display metadata",
+  "dimension": 1,
+  "sigma": 1,
+  "bits": 96,
+  "normalized_ellipticity": [
+    "1",
+    "16"
+  ],
+  "physical_ellipticity": [
+    "(1)/pi",
+    "(16)/pi"
+  ],
+  "optimal_kernel_definition": "q=c+d*clip((Tf-cL0f)/(dA),-1,1)*sign(centered_increment_f); zero clipping when dA=0",
+  "parameter_domain": {
+    "t": [
+      "0",
+      "1"
+    ],
+    "u_equals_x_over_period": [
+      "0",
+      "1"
+    ],
+    "v": [
+      "-1",
+      "1"
+    ]
+  },
+  "solution_sup_upper": {
+    "scaled_integer": "84343163804106001580387103610",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "1.06456039276337820846590"
+  },
+  "solution_l1_control_upper": {
+    "scaled_integer": "146371793531336083503966314764",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "1.84747176870324516866893"
+  },
+  "optimal_source_sup_lower_from_centers": {
+    "scaled_integer": "0",
+    "scale_bits": 96,
+    "direction": "lower",
+    "decimal": "0"
+  },
+  "source_lower_witness": {
+    "box_t_u_v": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "1/4"
+      ],
+      [
+        "-1",
+        "-1/2"
+      ]
+    ],
+    "center_t_u_v": [
+      "1/2",
+      "1/8",
+      "-3/4"
+    ],
+    "depth": 0,
+    "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+    "source_upper": {
+      "scaled_integer": "26807854682433593022968207011532",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "338.362696189086466513285"
+    },
+    "source_lower_at_center": {
+      "scaled_integer": "0",
+      "scale_bits": 96,
+      "direction": "lower",
+      "decimal": "0"
+    },
+    "source_upper_at_center": {
+      "scaled_integer": "0",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "0"
+    },
+    "B_center_interval_scaled": [
+      "-16976919508870461475567643215",
+      "-16976919508870461475567633708"
+    ],
+    "branches": {
+      "plus_B_minus_d_ell": {
+        "center_interval_scaled": [
+          "-279033924891309844549355457520",
+          "-279033924891309844549355436733"
+        ],
+        "taylor_polynomial_upper": {
+          "scaled_integer": "392750544920255231642170902543",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.95720880626941122997590"
+        },
+        "absolute_remainder_upper": {
+          "scaled_integer": "26415104137513337791326036108989",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "333.405487382817055283309"
+        },
+        "branch_upper": {
+          "scaled_integer": "26807854682433593022968207011532",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "338.362696189086466513285"
+        }
+      },
+      "minus_B_minus_d_ell": {
+        "center_interval_scaled": [
+          "-245080085873568921598220180597",
+          "-245080085873568921598220159810"
+        ],
+        "taylor_polynomial_upper": {
+          "scaled_integer": "294133355262600881932154474425",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "3.71248487821038061205111"
+        },
+        "absolute_remainder_upper": {
+          "scaled_integer": "26415104137513337791326036108989",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "333.405487382817055283309"
+        },
+        "branch_upper": {
+          "scaled_integer": "26709237492775938673258190583414",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "337.117972261027435895360"
+        }
+      }
+    },
+    "mark_support": {
+      "bands_theta_over_pi": [
+        [
+          "0",
+          "1/2",
+          -1
+        ],
+        [
+          "1/2",
+          "9/16",
+          -1
+        ],
+        [
+          "9/16",
+          "19/32",
+          -1
+        ],
+        [
+          "19/32",
+          "5/8",
+          -1
+        ],
+        [
+          "5/8",
+          "41/64",
+          -1
+        ],
+        [
+          "41/64",
+          "83/128",
+          -1
+        ],
+        [
+          "83/128",
+          "21/32",
+          -1
+        ],
+        [
+          "21/32",
+          "85/128",
+          -1
+        ],
+        [
+          "85/128",
+          "171/256",
+          -1
+        ],
+        [
+          "171/256",
+          "43/64",
+          -1
+        ],
+        [
+          "43/64",
+          "173/256",
+          -1
+        ],
+        [
+          "173/256",
+          "87/128",
+          -1
+        ],
+        [
+          "87/128",
+          "175/256",
+          0
+        ],
+        [
+          "175/256",
+          "11/16",
+          0
+        ],
+        [
+          "11/16",
+          "177/256",
+          0
+        ],
+        [
+          "177/256",
+          "89/128",
+          0
+        ],
+        [
+          "89/128",
+          "179/256",
+          0
+        ],
+        [
+          "179/256",
+          "45/64",
+          0
+        ],
+        [
+          "45/64",
+          "181/256",
+          0
+        ],
+        [
+          "181/256",
+          "91/128",
+          -1
+        ],
+        [
+          "91/128",
+          "183/256",
+          -1
+        ],
+        [
+          "183/256",
+          "23/32",
+          -1
+        ],
+        [
+          "23/32",
+          "185/256",
+          -1
+        ],
+        [
+          "185/256",
+          "93/128",
+          -1
+        ],
+        [
+          "93/128",
+          "47/64",
+          -1
+        ],
+        [
+          "47/64",
+          "95/128",
+          -1
+        ],
+        [
+          "95/128",
+          "3/4",
+          -1
+        ],
+        [
+          "3/4",
+          "49/64",
+          -1
+        ],
+        [
+          "49/64",
+          "25/32",
+          -1
+        ],
+        [
+          "25/32",
+          "13/16",
+          -1
+        ],
+        [
+          "13/16",
+          "7/8",
+          -1
+        ],
+        [
+          "7/8",
+          "1",
+          -1
+        ]
+      ],
+      "unresolved_sign_cells": 7,
+      "absolute_integral_center_interval_scaled": [
+        "34951202816924436732123807035",
+        "34962863717047343653361766689"
+      ],
+      "center_integral_width": {
+        "scaled_integer": "11660900122906921237959654",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0.000147181251626370587318882"
+      },
+      "requested_center_mark_tolerance_met": false
+    }
+  },
+  "optimal_source_sup_upper_on_Q": {
+    "scaled_integer": "19718527127895154473103914969",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "0.248882802555783193333821"
+  },
+  "source_gap_upper": {
+    "scaled_integer": "19718527127895154473103914969",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "0.248882802555783193333821"
+  },
+  "oscillation_lower": {
+    "scaled_integer": "79228162514294522999225226855",
+    "scale_bits": 96,
+    "direction": "lower",
+    "decimal": "1.00000000000038099338320"
+  },
+  "distance_upper": {
+    "scaled_integer": "19807040628566084398385987584",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "0.25"
+  },
+  "normalized_oscillation_lower_exact": "79228162514294522999225226855/104061690932001156053491018579",
+  "normalized_oscillation_lower_decimal": "0.761357631273414168867098",
+  "adaptive": {
+    "stop_reason": "requested_source_upper_met",
+    "requested_target_met": true,
+    "target_source_upper": "1/4",
+    "source_gap_requested": "1/20",
+    "leaf_count": 1880,
+    "box_evaluations": 3744,
+    "max_leaves": 2048,
+    "max_depth": 30,
+    "maximum_used_depth": 10,
+    "leaves_above_current_target": 0,
+    "exact_partition_volume": "2",
+    "taylor_order": 3,
+    "mark_sign_unresolved_cells_in_leaves": 3524,
+    "elapsed_seconds": 431.4200821109989
+  },
+  "norm_grid": {
+    "nu": 48,
+    "nv": 64,
+    "spatial_degree": 3,
+    "velocity_degree": 4,
+    "exact_reconstruction_factor": "64/49",
+    "grid_maximum": {
+      "scaled_integer": "64575234787518657459983876201",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "0.815054050709461440856699"
+    },
+    "reconstruction_sup_upper": {
+      "scaled_integer": "84343163804106001580387103610",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "1.06456039276337820846590"
+    }
+  },
+  "input_sha256": "ff3fa947945ef4f8a1b4dc3c02d4b7a2241569529811899eacd19586db8d3203",
+  "certifier_sha256": "7688957c5368724f8c6736ba9a2b5acf9ca0a7e5099bd11f1a48709a8247706b",
+  "frc_backend_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717",
+  "irc_backend_sha256": "7b69b4962aa476828ccf81534ff0c5f4c807501a60dfa5bda890b15e13e35f39",
+  "record_format": "COMPACT_SUMMARY; complete exact leaf partition and support evidence are preserved in the linked lossless gzip",
+  "full_certificate_gzip": "raw/lag_local_support_root_frequency2_full_certificate.json.gz",
+  "full_certificate_uncompressed_sha256": "9a23d05acb346ca585103660a563ac1b853b738690bbcd8fcbe03655daff0f92",
+  "full_certificate_uncompressed_git_blob": "6df1860ae6b4763aa334db67d80669efa8a9d9d4",
+  "full_certificate_uncompressed_bytes": 8532367,
+  "full_certificate_gzip_sha256": "fe6c3775896182dbaf7fe96530cc24a48c407a66d2f17138958a167cf094e199",
+  "full_certificate_gzip_bytes": 708430
+}

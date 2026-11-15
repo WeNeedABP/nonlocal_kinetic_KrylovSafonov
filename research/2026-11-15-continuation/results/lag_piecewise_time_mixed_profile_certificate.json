@@ -1,0 +1,4736 @@
+{
+  "status": "C1_PIECEWISE_CLASSICAL_FULL_CLASS_SOURCE_UPPER_CERTIFIED",
+  "scope": "One explicit C1 physical-time profile, complete time cover, no target proof or countersequence",
+  "arithmetic": "outward integer dyadic intervals after exact rational knot checks",
+  "dimension": 1,
+  "sigma": 1,
+  "bits": 96,
+  "normalized_ellipticity": [
+    "1",
+    "3"
+  ],
+  "physical_ellipticity": [
+    "(1)/pi",
+    "(3)/pi"
+  ],
+  "optimal_kernel_definition": "q=c+d*clip((Tf-cL0f)/(dA),-1,1)*sign(centered_increment_f); zero clipping when dA=0",
+  "parameter_domain": {
+    "physical_t": [
+      "0",
+      "1"
+    ],
+    "u_equals_x_over_period": [
+      "0",
+      "1"
+    ],
+    "v": [
+      "-1",
+      "1"
+    ]
+  },
+  "time_piece_count": 2,
+  "exact_knot_checks": [
+    {
+      "physical_time": "1/4",
+      "values_match_exactly": true,
+      "first_physical_time_derivatives_match_exactly": true
+    }
+  ],
+  "time_pieces": [
+    {
+      "index": 0,
+      "left": "0",
+      "right": "1/4",
+      "local_bernstein_degree": 3,
+      "first_physical_derivative_factor": "4",
+      "exact_leaf_volume": "1/2"
+    },
+    {
+      "index": 1,
+      "left": "1/4",
+      "right": "1",
+      "local_bernstein_degree": 3,
+      "first_physical_derivative_factor": "4/3",
+      "exact_leaf_volume": "3/2"
+    }
+  ],
+  "solution_sup_upper": {
+    "scaled_integer": "158456325028528675187087900672",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "2"
+  },
+  "solution_l1_control_upper": {
+    "scaled_integer": "158456325028528675187087900672",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "2"
+  },
+  "optimal_source_sup_lower_from_centers": {
+    "scaled_integer": "405389115856547393982875248869",
+    "scale_bits": 96,
+    "direction": "lower",
+    "decimal": "5.11672999842146572451907"
+  },
+  "source_lower_witness": {
+    "box_t_u_v": [
+      [
+        "5/8",
+        "1"
+      ],
+      [
+        "0",
+        "1/8"
+      ],
+      [
+        "3/4",
+        "1"
+      ]
+    ],
+    "center_t_u_v": [
+      "13/16",
+      "1/16",
+      "7/8"
+    ],
+    "depth": 4,
+    "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+    "source_upper": {
+      "scaled_integer": "593618615664421222092982396300",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "7.49252029614526757656770"
+    },
+    "source_lower_at_center": {
+      "scaled_integer": "405389115856547393982875248869",
+      "scale_bits": 96,
+      "direction": "lower",
+      "decimal": "5.11672999842146572451907"
+    },
+    "source_upper_at_center": {
+      "scaled_integer": "405389115856547393982875249213",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "5.11672999842146572451908"
+    },
+    "B_center_interval_scaled": [
+      "453490196346461833764249845594",
+      "453490196346461833764249845904"
+    ],
+    "branches": {
+      "plus_B_minus_d_ell": {
+        "center_interval_scaled": [
+          "405389115856547393982875248868",
+          "405389115856547393982875249214"
+        ],
+        "taylor_polynomial_upper": {
+          "scaled_integer": "590576351595739212044699319749",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "7.45412152515099799451544"
+        },
+        "absolute_remainder_upper": {
+          "scaled_integer": "3042264068682010048283076551",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "0.0383987709942695820522612"
+        },
+        "branch_upper": {
+          "scaled_integer": "593618615664421222092982396300",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "7.49252029614526757656770"
+        }
+      },
+      "minus_B_minus_d_ell": {
+        "center_interval_scaled": [
+          "-501591276836376273545624442630",
+          "-501591276836376273545624442284"
+        ],
+        "taylor_polynomial_upper": {
+          "scaled_integer": "-295898022728940865189999317000",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "-3.73475811300895706922159"
+        },
+        "absolute_remainder_upper": {
+          "scaled_integer": "3042264068682010048283076551",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "0.0383987709942695820522612"
+        },
+        "branch_upper": {
+          "scaled_integer": "-292855758660258855141716240449",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "-3.69635934201468748716933"
+        }
+      }
+    },
+    "mark_support": {
+      "bands_theta_over_pi": [
+        [
+          "0",
+          "1",
+          1
+        ]
+      ],
+      "unresolved_sign_cells": 0,
+      "absolute_integral_center_interval_scaled": [
+        "48101080489914439781374596691",
+        "48101080489914439781374596725"
+      ],
+      "center_integral_width": {
+        "scaled_integer": "34",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.29140332440230422143981E-28"
+      },
+      "requested_center_mark_tolerance_met": true
+    },
+    "time_piece_index": 1,
+    "time_coordinate": "physical t, not the local Bernstein parameter",
+    "physical_time_interval": [
+      "1/4",
+      "1"
+    ],
+    "local_bernstein_time_at_center": "3/4",
+    "first_physical_time_derivative_factor": "4/3"
+  },
+  "optimal_source_sup_upper_on_Q": {
+    "scaled_integer": "593618615664421222092982396300",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "7.49252029614526757656770"
+  },
+  "source_gap_upper": {
+    "scaled_integer": "188229499807873828110107147431",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "2.37579029772380185204862"
+  },
+  "oscillation_lower": {
+    "scaled_integer": "42017078231089604939048953649",
+    "scale_bits": 96,
+    "direction": "lower",
+    "decimal": "0.530330085889910643300633"
+  },
+  "distance_upper": {
+    "scaled_integer": "9903520314283042199192993792",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "0.125"
+  },
+  "oscillation_point_piece_indices": [
+    1,
+    1
+  ],
+  "normalized_oscillation_lower_exact": "42017078231089604939048953649/752074940692949897280070296972",
+  "normalized_oscillation_lower_decimal": "0.0558682066874555570934924",
+  "adaptive": {
+    "stop_reason": "requested_source_upper_met",
+    "requested_target_met": true,
+    "target_source_upper": "15/2",
+    "source_gap_requested": "1/20",
+    "leaf_count": 36,
+    "box_evaluations": 56,
+    "max_leaves": 1024,
+    "max_depth": 30,
+    "maximum_used_depth": 4,
+    "leaves_above_current_target": 0,
+    "exact_total_partition_volume": "2",
+    "taylor_order": 3,
+    "mark_sign_unresolved_cells_in_leaves": 0,
+    "elapsed_seconds": 0.45890527099982137
+  },
+  "norm_grid": {
+    "nu": 24,
+    "nv": 16,
+    "spatial_degree": 1,
+    "velocity_degree": 1,
+    "exact_reconstruction_factor": "96/77",
+    "grid_maximum": {
+      "scaled_integer": "158456325028528675187087900672",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "2"
+    },
+    "reconstruction_sup_upper": {
+      "scaled_integer": "197555937697905880752732967072",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "2.49350649350649350649351"
+    },
+    "time_control_polynomials_checked": 8
+  },
+  "leaves": [
+    {
+      "box_t_u_v": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "-1",
+          "0"
+        ]
+      ],
+      "center_t_u_v": [
+        "1/8",
+        "1/8",
+        "-1/2"
+      ],
+      "depth": 0,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "323148849184963482176962223869",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.07871189902685624827458"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "91511687765705093964474617539",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "1.15503988558650738747677"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "91511687765705093964474617753",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "1.15503988558650738747678"
+      },
+      "B_center_interval_scaled": [
+        "149000695272640502627190843512",
+        "149000695272640502627190843694"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "91511687765705093964474617538",
+            "91511687765705093964474617754"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "300089804874840265591301601330",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.78766584193861269129339"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "323148849184963482176962223869",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.07871189902685624827458"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-206489702779575911289907069668",
+            "-206489702779575911289907069452"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "45063319888893211741318124175",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.568779061117061186385655"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "68122364199016428326978746714",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.859825118205304743366849"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 0,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "0",
+        "1/4"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "1/8",
+        "1/8",
+        "1/2"
+      ],
+      "depth": 0,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "310336080010450256431531439596",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "3.91699201599654617717710"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "135511869197738003198421710625",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "1.71040025285630316835375"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "135511869197738003198421710839",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "1.71040025285630316835376"
+      },
+      "B_center_interval_scaled": [
+        "193000876704673411861137936598",
+        "193000876704673411861137936780"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "135511869197738003198421710624",
+            "135511869197738003198421710840"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "287277035700327039845870817057",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.62594595890830262019590"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "310336080010450256431531439596",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.91699201599654617717710"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-250489884211608820523854162754",
+            "-250489884211608820523854162538"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-67476759837454968527329216687",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-0.851676445548088638147599"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "-44417715527331751941668594148",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-0.560630388459845081166405"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 0,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "0",
+        "1/4"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "-1",
+          "0"
+        ]
+      ],
+      "center_t_u_v": [
+        "1/8",
+        "3/8",
+        "-1/2"
+      ],
+      "depth": 0,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "310336080010450256431531439596",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "3.91699201599654617717710"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "135511869197738003198421710625",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "1.71040025285630316835375"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "135511869197738003198421710839",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "1.71040025285630316835376"
+      },
+      "B_center_interval_scaled": [
+        "193000876704673411861137936598",
+        "193000876704673411861137936780"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "135511869197738003198421710624",
+            "135511869197738003198421710840"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "287277035700327039845870817057",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.62594595890830262019590"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "310336080010450256431531439596",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.91699201599654617717710"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-250489884211608820523854162754",
+            "-250489884211608820523854162538"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-67476759837454968527329216687",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-0.851676445548088638147599"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "-44417715527331751941668594148",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-0.560630388459845081166405"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 0,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "0",
+        "1/4"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "1/8",
+        "3/8",
+        "1/2"
+      ],
+      "depth": 0,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "323148849184963482176962223869",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.07871189902685624827458"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "91511687765705093964474617539",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "1.15503988558650738747677"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "91511687765705093964474617753",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "1.15503988558650738747678"
+      },
+      "B_center_interval_scaled": [
+        "149000695272640502627190843512",
+        "149000695272640502627190843694"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "91511687765705093964474617538",
+            "91511687765705093964474617754"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "300089804874840265591301601330",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.78766584193861269129339"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "323148849184963482176962223869",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.07871189902685624827458"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-206489702779575911289907069668",
+            "-206489702779575911289907069452"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "45063319888893211741318124175",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.568779061117061186385655"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "68122364199016428326978746714",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.859825118205304743366849"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 0,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "0",
+        "1/4"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ],
+        [
+          "-1",
+          "0"
+        ]
+      ],
+      "center_t_u_v": [
+        "1/8",
+        "5/8",
+        "-1/2"
+      ],
+      "depth": 0,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "246894466770945701001383906697",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "3.11624628081579592392039"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "23466327248165723360957834161",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0.296186690483208119552070"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "23466327248165723360957834375",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0.296186690483208119552071"
+      },
+      "B_center_interval_scaled": [
+        "80955334755101132023674060134",
+        "80955334755101132023674060316"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "23466327248165723360957834160",
+            "23466327248165723360957834376"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "223835422460822484415723284158",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2.82520022372755236693919"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "246894466770945701001383906697",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.11624628081579592392039"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-138444342262036540686390286290",
+            "-138444342262036540686390286074"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "58615049136311881716619352015",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.739825931539921235314221"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "81674093446435098302279974554",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "1.03087198862816479229542"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 0,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "0",
+        "1/4"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "1/8",
+        "5/8",
+        "1/2"
+      ],
+      "depth": 0,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "197057040211196631933013655167",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "2.48720952193884637481276"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "0",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "0",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0"
+      },
+      "B_center_interval_scaled": [
+        "36955153323068222789726967048",
+        "36955153323068222789726967230"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-20533854183867185872989258926",
+            "-20533854183867185872989258710"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "173997995901073415347353032628",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2.19616346485060281783157"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "197057040211196631933013655167",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2.48720952193884637481276"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-94444160830003631452443193204",
+            "-94444160830003631452443192988"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "108504933128397767171465657074",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "1.36952479629781143964237"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "131563977438520983757126279613",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "1.66057085338605499662356"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 0,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "0",
+        "1/4"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "3/4",
+          "1"
+        ],
+        [
+          "-1",
+          "0"
+        ]
+      ],
+      "center_t_u_v": [
+        "1/8",
+        "7/8",
+        "-1/2"
+      ],
+      "depth": 0,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "197057040211196631933013655167",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "2.48720952193884637481276"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "0",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "0",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0"
+      },
+      "B_center_interval_scaled": [
+        "36955153323068222789726967048",
+        "36955153323068222789726967230"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-20533854183867185872989258926",
+            "-20533854183867185872989258710"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "173997995901073415347353032628",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2.19616346485060281783157"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "197057040211196631933013655167",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2.48720952193884637481276"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-94444160830003631452443193204",
+            "-94444160830003631452443192988"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "108504933128397767171465657074",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "1.36952479629781143964237"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "131563977438520983757126279613",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "1.66057085338605499662356"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 0,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "0",
+        "1/4"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "3/4",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "1/8",
+        "7/8",
+        "1/2"
+      ],
+      "depth": 0,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "246894466770945701001383906697",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "3.11624628081579592392039"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "23466327248165723360957834161",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0.296186690483208119552070"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "23466327248165723360957834375",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0.296186690483208119552071"
+      },
+      "B_center_interval_scaled": [
+        "80955334755101132023674060134",
+        "80955334755101132023674060316"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "23466327248165723360957834160",
+            "23466327248165723360957834376"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "223835422460822484415723284158",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2.82520022372755236693919"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "246894466770945701001383906697",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.11624628081579592392039"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-138444342262036540686390286290",
+            "-138444342262036540686390286074"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "58615049136311881716619352015",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.739825931539921235314221"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "23059044310123216585660622539",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.291046057088243556981195"
+          },
+          "branch_upper": {
+            "scaled_integer": "81674093446435098302279974554",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "1.03087198862816479229542"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 0,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "0",
+        "1/4"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "5/8"
+        ],
+        [
+          "0",
+          "1/8"
+        ],
+        [
+          "1/2",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "7/16",
+        "1/16",
+        "3/4"
+      ],
+      "depth": 3,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "402719641416594561459895988668",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "5.08303649405081700472924"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "232966689724596044033192198621",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "2.94045301987979879603633"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "232966689724596044033192198866",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "2.94045301987979879603634"
+      },
+      "B_center_interval_scaled": [
+        "284705429572548822894452187042",
+        "284705429572548822894452187254"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "232966689724596044033192198620",
+            "232966689724596044033192198866"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "398138860615716229724182113553",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.02521891182361840948247"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "4580780800878331735713875115",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0578175822271985952467676"
+          },
+          "branch_upper": {
+            "scaled_integer": "402719641416594561459895988668",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.08303649405081700472924"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-336444169420501601755712175676",
+            "-336444169420501601755712175430"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-167794806272075796584479011511",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-2.11786820427478435512209"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "4580780800878331735713875115",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0578175822271985952467676"
+          },
+          "branch_upper": {
+            "scaled_integer": "-163214025471197464848765136396",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-2.06005062204758575987532"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "51738739847952778861259988388",
+          "51738739847952778861259988421"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "33",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.16518557956694233257393E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/4",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "5/8"
+        ],
+        [
+          "3/8",
+          "1/2"
+        ],
+        [
+          "-1",
+          "-1/2"
+        ]
+      ],
+      "center_t_u_v": [
+        "7/16",
+        "7/16",
+        "-3/4"
+      ],
+      "depth": 3,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "402719641416594561459895988668",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "5.08303649405081700472924"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "232966689724596044033192198621",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "2.94045301987979879603633"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "232966689724596044033192198866",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "2.94045301987979879603634"
+      },
+      "B_center_interval_scaled": [
+        "284705429572548822894452187042",
+        "284705429572548822894452187254"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "232966689724596044033192198620",
+            "232966689724596044033192198866"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "398138860615716229724182113553",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.02521891182361840948247"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "4580780800878331735713875115",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0578175822271985952467676"
+          },
+          "branch_upper": {
+            "scaled_integer": "402719641416594561459895988668",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.08303649405081700472924"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-336444169420501601755712175676",
+            "-336444169420501601755712175430"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-167794806272075796584479011511",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-2.11786820427478435512209"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "4580780800878331735713875115",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0578175822271985952467676"
+          },
+          "branch_upper": {
+            "scaled_integer": "-163214025471197464848765136396",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-2.06005062204758575987532"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "51738739847952778861259988388",
+          "51738739847952778861259988421"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "33",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.16518557956694233257393E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/4",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "5/8"
+        ],
+        [
+          "1/2",
+          "5/8"
+        ],
+        [
+          "-1",
+          "-1/2"
+        ]
+      ],
+      "center_t_u_v": [
+        "7/16",
+        "9/16",
+        "-3/4"
+      ],
+      "depth": 3,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "392436837719165233538714792675",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.95324926472339193581231"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "172328079382720409168587964219",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "2.17508615514961925257941"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "172328079382720409168587964464",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "2.17508615514961925257942"
+      },
+      "B_center_interval_scaled": [
+        "224066819230673188029847952640",
+        "224066819230673188029847952852"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "172328079382720409168587964218",
+            "172328079382720409168587964464"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "387856056918286901803000917560",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.89543168249619334056554"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "4580780800878331735713875115",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0578175822271985952467676"
+          },
+          "branch_upper": {
+            "scaled_integer": "392436837719165233538714792675",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.95324926472339193581231"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-275805559078625966891107941274",
+            "-275805559078625966891107941028"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-61476007219395405268034237761",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-0.775936299271451460762340"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "4580780800878331735713875115",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0578175822271985952467676"
+          },
+          "branch_upper": {
+            "scaled_integer": "-56895226418517073532320362646",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-0.718118717044252865515573"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "51738739847952778861259988388",
+          "51738739847952778861259988421"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "33",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.16518557956694233257393E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/4",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "5/8"
+        ],
+        [
+          "7/8",
+          "1"
+        ],
+        [
+          "1/2",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "7/16",
+        "15/16",
+        "3/4"
+      ],
+      "depth": 3,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "392436837719165233538714792675",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.95324926472339193581231"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "172328079382720409168587964219",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "2.17508615514961925257941"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "172328079382720409168587964464",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "2.17508615514961925257942"
+      },
+      "B_center_interval_scaled": [
+        "224066819230673188029847952640",
+        "224066819230673188029847952852"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "172328079382720409168587964218",
+            "172328079382720409168587964464"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "387856056918286901803000917560",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.89543168249619334056554"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "4580780800878331735713875115",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0578175822271985952467676"
+          },
+          "branch_upper": {
+            "scaled_integer": "392436837719165233538714792675",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.95324926472339193581231"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-275805559078625966891107941274",
+            "-275805559078625966891107941028"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-61476007219395405268034237761",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-0.775936299271451460762340"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "4580780800878331735713875115",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0578175822271985952467676"
+          },
+          "branch_upper": {
+            "scaled_integer": "-56895226418517073532320362646",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-0.718118717044252865515573"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "51738739847952778861259988388",
+          "51738739847952778861259988421"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "33",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.16518557956694233257393E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/4",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "0",
+          "1/8"
+        ],
+        [
+          "-1",
+          "0"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "1/16",
+        "-1/2"
+      ],
+      "depth": 1,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "434174004152652348220465399444",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "5.48004636702868272141102"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "0",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "0",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0"
+      },
+      "B_center_interval_scaled": [
+        "1574801417470113100944004124",
+        "1574801417470113100944004322"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-55914206089465295561772221850",
+            "-55914206089465295561772221618"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "401236123430051229000364182486",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.06431186458239738786030"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "413586251703914484589660204148",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.22019239849784346461696"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-59063808924405521763660230296",
+            "-59063808924405521763660230064"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "421823875878789092631169377782",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.32416583311323664465436"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "434174004152652348220465399444",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.48004636702868272141102"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "0",
+          "1/8"
+        ],
+        [
+          "0",
+          "1/2"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "1/16",
+        "1/4"
+      ],
+      "depth": 2,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "378334402300511932478336291841",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.77525150520051670911941"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "163210569402240429487470583557",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "2.06000700032461050942304"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "163210569402240429487470583747",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "2.06000700032461050942305"
+      },
+      "B_center_interval_scaled": [
+        "224240574249873780714243767578",
+        "224240574249873780714243767736"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "163210569402240429487470583556",
+            "163210569402240429487470583748"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "371012292732355409033641183499",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.68283348948750251837834"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "7322109568156523444695108342",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0924180157130141907410667"
+          },
+          "branch_upper": {
+            "scaled_integer": "378334402300511932478336291841",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.77525150520051670911941"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-285270579097507131941016951758",
+            "-285270579097507131941016951566"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-70797331243635620835348070339",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-0.893587948993379477422361"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "7322109568156523444695108342",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0924180157130141907410667"
+          },
+          "branch_upper": {
+            "scaled_integer": "-63475221675479097390652961997",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-0.801169933280365286681295"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "61030004847633351226773183989",
+          "61030004847633351226773184021"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "1/8",
+          "1/4"
+        ],
+        [
+          "-1",
+          "0"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "3/16",
+        "-1/2"
+      ],
+      "depth": 1,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "425680662981416929877919555090",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "5.37284533015361614944323"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "71154468760488899940169201703",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0.898095658190711671249990"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "71154468760488899940169201939",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0.898095658190711671249991"
+      },
+      "B_center_interval_scaled": [
+        "128643476267424308602885427676",
+        "128643476267424308602885427880"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "71154468760488899940169201702",
+            "71154468760488899940169201940"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "413330534707553674288623533428",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.21696479623817007268657"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "425680662981416929877919555090",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.37284533015361614944323"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-186132483774359717265601653854",
+            "-186132483774359717265601653616"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "189578730835599558039421634811",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2.39281998748194577827550"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "201928859109462813628717656473",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2.54870052139739185503216"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "1/8",
+          "1/4"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "3/16",
+        "1/2"
+      ],
+      "depth": 1,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "501617060677510964444687275644",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "6.33129741696583207623873"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "190218101744195496877519503003",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "2.40088998290157734803521"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "190218101744195496877519503239",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "2.40088998290157734803522"
+      },
+      "B_center_interval_scaled": [
+        "247707109251130905540235728976",
+        "247707109251130905540235729180"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "190218101744195496877519503002",
+            "190218101744195496877519503240"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "489266932403647708855391253982",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "6.17541688305038599948207"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "501617060677510964444687275644",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "6.33129741696583207623873"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-305196116758066314202951955154",
+            "-305196116758066314202951954916"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-836526560276389949433377042",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-0.0105584495932968363360714"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "11513601713586865639862644620",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.145322084322149240420590"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "1/4",
+          "3/8"
+        ],
+        [
+          "-1",
+          "0"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "5/16",
+        "-1/2"
+      ],
+      "depth": 1,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "501617060677510964444687275644",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "6.33129741696583207623873"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "190218101744195496877519503003",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "2.40088998290157734803521"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "190218101744195496877519503239",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "2.40088998290157734803522"
+      },
+      "B_center_interval_scaled": [
+        "247707109251130905540235728976",
+        "247707109251130905540235729180"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "190218101744195496877519503002",
+            "190218101744195496877519503240"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "489266932403647708855391253982",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "6.17541688305038599948207"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "501617060677510964444687275644",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "6.33129741696583207623873"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-305196116758066314202951955154",
+            "-305196116758066314202951954916"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-836526560276389949433377042",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-0.0105584495932968363360714"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "11513601713586865639862644620",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.145322084322149240420590"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "1/4",
+          "3/8"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "5/16",
+        "1/2"
+      ],
+      "depth": 1,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "425680662981416929877919555090",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "5.37284533015361614944323"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "71154468760488899940169201703",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0.898095658190711671249990"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "71154468760488899940169201939",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0.898095658190711671249991"
+      },
+      "B_center_interval_scaled": [
+        "128643476267424308602885427676",
+        "128643476267424308602885427880"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "71154468760488899940169201702",
+            "71154468760488899940169201940"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "413330534707553674288623533428",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.21696479623817007268657"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "425680662981416929877919555090",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.37284533015361614944323"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-186132483774359717265601653854",
+            "-186132483774359717265601653616"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "189578730835599558039421634811",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2.39281998748194577827550"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "201928859109462813628717656473",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2.54870052139739185503216"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "3/8",
+          "1/2"
+        ],
+        [
+          "-1/2",
+          "0"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "7/16",
+        "-1/4"
+      ],
+      "depth": 2,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "378334402300511932478336291841",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.77525150520051670911941"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "163210569402240429487470583557",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "2.06000700032461050942304"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "163210569402240429487470583747",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "2.06000700032461050942305"
+      },
+      "B_center_interval_scaled": [
+        "224240574249873780714243767578",
+        "224240574249873780714243767736"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "163210569402240429487470583556",
+            "163210569402240429487470583748"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "371012292732355409033641183499",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.68283348948750251837834"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "7322109568156523444695108342",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0924180157130141907410667"
+          },
+          "branch_upper": {
+            "scaled_integer": "378334402300511932478336291841",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.77525150520051670911941"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-285270579097507131941016951758",
+            "-285270579097507131941016951566"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-70797331243635620835348070339",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-0.893587948993379477422361"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "7322109568156523444695108342",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0924180157130141907410667"
+          },
+          "branch_upper": {
+            "scaled_integer": "-63475221675479097390652961997",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-0.801169933280365286681295"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "61030004847633351226773183989",
+          "61030004847633351226773184021"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "3/8",
+          "1/2"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "7/16",
+        "1/2"
+      ],
+      "depth": 1,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "434174004152652348220465399444",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "5.48004636702868272141102"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "0",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "0",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0"
+      },
+      "B_center_interval_scaled": [
+        "1574801417470113100944004124",
+        "1574801417470113100944004322"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-55914206089465295561772221850",
+            "-55914206089465295561772221618"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "401236123430051229000364182486",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.06431186458239738786030"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "413586251703914484589660204148",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.22019239849784346461696"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-59063808924405521763660230296",
+            "-59063808924405521763660230064"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "421823875878789092631169377782",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.32416583311323664465436"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "434174004152652348220465399444",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.48004636702868272141102"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "1/2",
+          "5/8"
+        ],
+        [
+          "-1/2",
+          "0"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "9/16",
+        "-1/4"
+      ],
+      "depth": 2,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "341674747503610729491552551919",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.31254160970974405830058"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "102571959060364794622866349155",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "1.29464013559443096596612"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "102571959060364794622866349345",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "1.29464013559443096596613"
+      },
+      "B_center_interval_scaled": [
+        "163601963907998145849639533176",
+        "163601963907998145849639533334"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "102571959060364794622866349154",
+            "102571959060364794622866349346"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "334352637935454206046857443577",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.22012359399672986755951"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "7322109568156523444695108342",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0924180157130141907410667"
+          },
+          "branch_upper": {
+            "scaled_integer": "341674747503610729491552551919",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.31254160970974405830058"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-224631968755631497076412717356",
+            "-224631968755631497076412717164"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "9144616709572895415494159482",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.115421289846605835035489"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "7322109568156523444695108342",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0924180157130141907410667"
+          },
+          "branch_upper": {
+            "scaled_integer": "16466726277729418860189267824",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.207839305559620025776556"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "61030004847633351226773183989",
+          "61030004847633351226773184021"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "1/2",
+          "5/8"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "9/16",
+        "1/2"
+      ],
+      "depth": 1,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "446854703404579119329428644883",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "5.64009929328004847959176"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "1574801417470113100944004107",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0.0198767883476608949712489"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "1574801417470113100944004337",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0.0198767883476608949712491"
+      },
+      "B_center_interval_scaled": [
+        "-59063808924405521763660230278",
+        "-59063808924405521763660230080"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-116552816431340930426376456252",
+            "-116552816431340930426376456020"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "297315219931868280871701458182",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.75264565650300518276436"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "309665348205731536460997479844",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.90852619041845125952102"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "1574801417470113100944004106",
+            "1574801417470113100944004338"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "434504575130715863740132623221",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.48421875936460240283510"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "446854703404579119329428644883",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.64009929328004847959176"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "5/8",
+          "3/4"
+        ],
+        [
+          "-1",
+          "0"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "11/16",
+        "-1/2"
+      ],
+      "depth": 1,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "380700961681392086303122816456",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.80512168400788303558569"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "43823546253381917385263249975",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0.553130917879003835778853"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "43823546253381917385263250211",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0.553130917879003835778854"
+      },
+      "B_center_interval_scaled": [
+        "101312553760317326047979475948",
+        "101312553760317326047979476152"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "43823546253381917385263249974",
+            "43823546253381917385263250212"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "368350833407528830713826794794",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.64924115009243695882903"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "380700961681392086303122816456",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.80512168400788303558569"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-158801561267252734710695702126",
+            "-158801561267252734710695701888"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "159748545197359593748898388467",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2.01631011155406091393847"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "172098673471222849338194410129",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2.17219064546950699069513"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "5/8",
+          "3/4"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "11/16",
+        "1/2"
+      ],
+      "depth": 1,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "322844958105581691770282115661",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.07487625435534089568519"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "0",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "0",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0"
+      },
+      "B_center_interval_scaled": [
+        "-17751079223389270889370825352",
+        "-17751079223389270889370825148"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-75240086730324679552087051326",
+            "-75240086730324679552087051088"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "252745462949917690590291767919",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.19009623509081232241204"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "265095591223780946179587789581",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.34597676900625839916870"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-39737928283546137773345400826",
+            "-39737928283546137773345400588"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "310494829831718436180986093999",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.91899572043989481892853"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "322844958105581691770282115661",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.07487625435534089568519"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "3/4",
+          "7/8"
+        ],
+        [
+          "-1",
+          "0"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "13/16",
+        "-1/2"
+      ],
+      "depth": 1,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "322844958105581691770282115661",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.07487625435534089568519"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "0",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "0",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0"
+      },
+      "B_center_interval_scaled": [
+        "-17751079223389270889370825352",
+        "-17751079223389270889370825148"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-75240086730324679552087051326",
+            "-75240086730324679552087051088"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "252745462949917690590291767919",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.19009623509081232241204"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "265095591223780946179587789581",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.34597676900625839916870"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-39737928283546137773345400826",
+            "-39737928283546137773345400588"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "310494829831718436180986093999",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.91899572043989481892853"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "322844958105581691770282115661",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.07487625435534089568519"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "3/4",
+          "7/8"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "13/16",
+        "1/2"
+      ],
+      "depth": 1,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "380700961681392086303122816456",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.80512168400788303558569"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "43823546253381917385263249975",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0.553130917879003835778853"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "43823546253381917385263250211",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0.553130917879003835778854"
+      },
+      "B_center_interval_scaled": [
+        "101312553760317326047979475948",
+        "101312553760317326047979476152"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "43823546253381917385263249974",
+            "43823546253381917385263250212"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "368350833407528830713826794794",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.64924115009243695882903"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "380700961681392086303122816456",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.80512168400788303558569"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-158801561267252734710695702126",
+            "-158801561267252734710695701888"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "159748545197359593748898388467",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2.01631011155406091393847"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "172098673471222849338194410129",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2.17219064546950699069513"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "7/8",
+          "1"
+        ],
+        [
+          "-1",
+          "0"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "15/16",
+        "-1/2"
+      ],
+      "depth": 1,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "446854703404579119329428644883",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "5.64009929328004847959176"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "1574801417470113100944004107",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0.0198767883476608949712489"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "1574801417470113100944004337",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0.0198767883476608949712491"
+      },
+      "B_center_interval_scaled": [
+        "-59063808924405521763660230278",
+        "-59063808924405521763660230080"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-116552816431340930426376456252",
+            "-116552816431340930426376456020"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "297315219931868280871701458182",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.75264565650300518276436"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "309665348205731536460997479844",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "3.90852619041845125952102"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "1574801417470113100944004106",
+            "1574801417470113100944004338"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "434504575130715863740132623221",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.48421875936460240283510"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "12350128273863255589296021662",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.155880533915446076756662"
+          },
+          "branch_upper": {
+            "scaled_integer": "446854703404579119329428644883",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.64009929328004847959176"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "57489007506935408662716225941",
+          "57489007506935408662716225973"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "7/8",
+          "1"
+        ],
+        [
+          "0",
+          "1/2"
+        ]
+      ],
+      "center_t_u_v": [
+        "5/8",
+        "15/16",
+        "1/4"
+      ],
+      "depth": 2,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "341674747503610729491552551919",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.31254160970974405830058"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "102571959060364794622866349155",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "1.29464013559443096596612"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "102571959060364794622866349345",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "1.29464013559443096596613"
+      },
+      "B_center_interval_scaled": [
+        "163601963907998145849639533176",
+        "163601963907998145849639533334"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "102571959060364794622866349154",
+            "102571959060364794622866349346"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "334352637935454206046857443577",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.22012359399672986755951"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "7322109568156523444695108342",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0924180157130141907410667"
+          },
+          "branch_upper": {
+            "scaled_integer": "341674747503610729491552551919",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "4.31254160970974405830058"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-224631968755631497076412717356",
+            "-224631968755631497076412717164"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "9144616709572895415494159482",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.115421289846605835035489"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "7322109568156523444695108342",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0924180157130141907410667"
+          },
+          "branch_upper": {
+            "scaled_integer": "16466726277729418860189267824",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.207839305559620025776556"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "61030004847633351226773183989",
+          "61030004847633351226773184021"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "32",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.03896783473158044370806E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "1/2",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "5/8",
+          "1"
+        ],
+        [
+          "0",
+          "1/8"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ]
+      ],
+      "center_t_u_v": [
+        "13/16",
+        "1/16",
+        "5/8"
+      ],
+      "depth": 4,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "465656470661298432439606488056",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "5.87741095948629451475035"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "318746525025846050775226469146",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "4.02314675628705294351836"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "318746525025846050775226469431",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.02314675628705294351837"
+      },
+      "B_center_interval_scaled": [
+        "373624651883829186425866153300",
+        "373624651883829186425866153552"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "318746525025846050775226469146",
+            "318746525025846050775226469432"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "462614206592616422391323411505",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.83901218849202493269809"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "3042264068682010048283076551",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0383987709942695820522612"
+          },
+          "branch_upper": {
+            "scaled_integer": "465656470661298432439606488056",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.87741095948629451475035"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-428502778741812322076505837706",
+            "-428502778741812322076505837420"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-269246052041946103541173555566",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-3.39836294945589211619975"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "3042264068682010048283076551",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0383987709942695820522612"
+          },
+          "branch_upper": {
+            "scaled_integer": "-266203787973264093492890479015",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-3.35996417846162253414749"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "54878126857983135650639684121",
+          "54878126857983135650639684154"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "33",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.16518557956694233257393E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "3/4",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "5/8",
+          "1"
+        ],
+        [
+          "0",
+          "1/8"
+        ],
+        [
+          "3/4",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "13/16",
+        "1/16",
+        "7/8"
+      ],
+      "depth": 4,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "593618615664421222092982396300",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "7.49252029614526757656770"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "405389115856547393982875248869",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "5.11672999842146572451907"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "405389115856547393982875249213",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "5.11672999842146572451908"
+      },
+      "B_center_interval_scaled": [
+        "453490196346461833764249845594",
+        "453490196346461833764249845904"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "405389115856547393982875248868",
+            "405389115856547393982875249214"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "590576351595739212044699319749",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "7.45412152515099799451544"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "3042264068682010048283076551",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0383987709942695820522612"
+          },
+          "branch_upper": {
+            "scaled_integer": "593618615664421222092982396300",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "7.49252029614526757656770"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-501591276836376273545624442630",
+            "-501591276836376273545624442284"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-295898022728940865189999317000",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-3.73475811300895706922159"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "3042264068682010048283076551",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0383987709942695820522612"
+          },
+          "branch_upper": {
+            "scaled_integer": "-292855758660258855141716240449",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-3.69635934201468748716933"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "48101080489914439781374596691",
+          "48101080489914439781374596725"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "34",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.29140332440230422143981E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "3/4",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "5/8",
+          "1"
+        ],
+        [
+          "3/8",
+          "1/2"
+        ],
+        [
+          "-1",
+          "-3/4"
+        ]
+      ],
+      "center_t_u_v": [
+        "13/16",
+        "7/16",
+        "-7/8"
+      ],
+      "depth": 4,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "593618615664421222092982396300",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "7.49252029614526757656770"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "405389115856547393982875248869",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "5.11672999842146572451907"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "405389115856547393982875249213",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "5.11672999842146572451908"
+      },
+      "B_center_interval_scaled": [
+        "453490196346461833764249845594",
+        "453490196346461833764249845904"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "405389115856547393982875248868",
+            "405389115856547393982875249214"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "590576351595739212044699319749",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "7.45412152515099799451544"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "3042264068682010048283076551",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0383987709942695820522612"
+          },
+          "branch_upper": {
+            "scaled_integer": "593618615664421222092982396300",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "7.49252029614526757656770"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-501591276836376273545624442630",
+            "-501591276836376273545624442284"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-295898022728940865189999317000",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-3.73475811300895706922159"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "3042264068682010048283076551",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0383987709942695820522612"
+          },
+          "branch_upper": {
+            "scaled_integer": "-292855758660258855141716240449",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-3.69635934201468748716933"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "48101080489914439781374596691",
+          "48101080489914439781374596725"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "34",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.29140332440230422143981E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "3/4",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "5/8",
+          "1"
+        ],
+        [
+          "3/8",
+          "1/2"
+        ],
+        [
+          "-3/4",
+          "-1/2"
+        ]
+      ],
+      "center_t_u_v": [
+        "13/16",
+        "7/16",
+        "-5/8"
+      ],
+      "depth": 4,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "465656470661298432439606488056",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "5.87741095948629451475035"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "318746525025846050775226469146",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "4.02314675628705294351836"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "318746525025846050775226469431",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.02314675628705294351837"
+      },
+      "B_center_interval_scaled": [
+        "373624651883829186425866153300",
+        "373624651883829186425866153552"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "318746525025846050775226469146",
+            "318746525025846050775226469432"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "462614206592616422391323411505",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.83901218849202493269809"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "3042264068682010048283076551",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0383987709942695820522612"
+          },
+          "branch_upper": {
+            "scaled_integer": "465656470661298432439606488056",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "5.87741095948629451475035"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-428502778741812322076505837706",
+            "-428502778741812322076505837420"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-269246052041946103541173555566",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-3.39836294945589211619975"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "3042264068682010048283076551",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.0383987709942695820522612"
+          },
+          "branch_upper": {
+            "scaled_integer": "-266203787973264093492890479015",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-3.35996417846162253414749"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "54878126857983135650639684121",
+          "54878126857983135650639684154"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "33",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.16518557956694233257393E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "3/4",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "5/8",
+          "1"
+        ],
+        [
+          "1/2",
+          "9/16"
+        ],
+        [
+          "-1",
+          "-1/2"
+        ]
+      ],
+      "center_t_u_v": [
+        "13/16",
+        "17/32",
+        "-3/4"
+      ],
+      "depth": 4,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "556283998910546718161983344484",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "7.02129118304861166487869"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "333803365742511393851380567925",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "4.21319080424732831426680"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "333803365742511393851380568224",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.21319080424732831426681"
+      },
+      "B_center_interval_scaled": [
+        "385542105590464172712640556346",
+        "385542105590464172712640556612"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "333803365742511393851380567924",
+            "333803365742511393851380568224"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "555512115893430264687652343127",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "7.01154864967889628508140"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "771883017116453474331001357",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.00974253336971537979729133"
+          },
+          "branch_upper": {
+            "scaled_integer": "556283998910546718161983344484",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "7.02129118304861166487869"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-437280845438416951573900545034",
+            "-437280845438416951573900544734"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-220631478056932932061138289498",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-2.78476076000387064969718"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "771883017116453474331001357",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.00974253336971537979729133"
+          },
+          "branch_upper": {
+            "scaled_integer": "-219859595039816478586807288141",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-2.77501822663415526989989"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "51738739847952778861259988388",
+          "51738739847952778861259988421"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "33",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.16518557956694233257393E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "3/4",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "5/8",
+          "1"
+        ],
+        [
+          "9/16",
+          "5/8"
+        ],
+        [
+          "-1",
+          "-1/2"
+        ]
+      ],
+      "center_t_u_v": [
+        "13/16",
+        "19/32",
+        "-3/4"
+      ],
+      "depth": 4,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "485936090724465568139569338183",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "6.13337575053538602319443"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "259948287896957823701900426741",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "3.28100866721674137558569"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "259948287896957823701900427056",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "3.28100866721674137558570"
+      },
+      "B_center_interval_scaled": [
+        "311687027744910602563160415162",
+        "311687027744910602563160415444"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "259948287896957823701900426740",
+            "259948287896957823701900427056"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "485164207707349114665238336826",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "6.12363321716567064339714"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "771883017116453474331001357",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.00974253336971537979729133"
+          },
+          "branch_upper": {
+            "scaled_integer": "485936090724465568139569338183",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "6.13337575053538602319443"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-363425767592863381424420403866",
+            "-363425767592863381424420403550"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-144692903210788333780644286712",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-1.82628119369469968829635"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "771883017116453474331001357",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.00974253336971537979729133"
+          },
+          "branch_upper": {
+            "scaled_integer": "-143921020193671880306313285355",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-1.81653866032498430849905"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "51738739847952778861259988388",
+          "51738739847952778861259988421"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "33",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.16518557956694233257393E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "3/4",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "5/8",
+          "1"
+        ],
+        [
+          "7/8",
+          "15/16"
+        ],
+        [
+          "1/2",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "13/16",
+        "29/32",
+        "3/4"
+      ],
+      "depth": 4,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "485936090724465568139569338183",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "6.13337575053538602319443"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "259948287896957823701900426741",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "3.28100866721674137558569"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "259948287896957823701900427056",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "3.28100866721674137558570"
+      },
+      "B_center_interval_scaled": [
+        "311687027744910602563160415162",
+        "311687027744910602563160415444"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "259948287896957823701900426740",
+            "259948287896957823701900427056"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "485164207707349114665238336826",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "6.12363321716567064339714"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "771883017116453474331001357",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.00974253336971537979729133"
+          },
+          "branch_upper": {
+            "scaled_integer": "485936090724465568139569338183",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "6.13337575053538602319443"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-363425767592863381424420403866",
+            "-363425767592863381424420403550"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-144692903210788333780644286712",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-1.82628119369469968829635"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "771883017116453474331001357",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.00974253336971537979729133"
+          },
+          "branch_upper": {
+            "scaled_integer": "-143921020193671880306313285355",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-1.81653866032498430849905"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "51738739847952778861259988388",
+          "51738739847952778861259988421"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "33",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.16518557956694233257393E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "3/4",
+      "first_physical_time_derivative_factor": "4/3"
+    },
+    {
+      "box_t_u_v": [
+        [
+          "5/8",
+          "1"
+        ],
+        [
+          "15/16",
+          "1"
+        ],
+        [
+          "1/2",
+          "1"
+        ]
+      ],
+      "center_t_u_v": [
+        "13/16",
+        "31/32",
+        "3/4"
+      ],
+      "depth": 4,
+      "bound_reason": "full-mark support and centered total-order-3 Taylor with uniform derivative remainder",
+      "source_upper": {
+        "scaled_integer": "556283998910546718161983344484",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "7.02129118304861166487869"
+      },
+      "source_lower_at_center": {
+        "scaled_integer": "333803365742511393851380567925",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "4.21319080424732831426680"
+      },
+      "source_upper_at_center": {
+        "scaled_integer": "333803365742511393851380568224",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "4.21319080424732831426681"
+      },
+      "B_center_interval_scaled": [
+        "385542105590464172712640556346",
+        "385542105590464172712640556612"
+      ],
+      "branches": {
+        "plus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "333803365742511393851380567924",
+            "333803365742511393851380568224"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "555512115893430264687652343127",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "7.01154864967889628508140"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "771883017116453474331001357",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.00974253336971537979729133"
+          },
+          "branch_upper": {
+            "scaled_integer": "556283998910546718161983344484",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "7.02129118304861166487869"
+          }
+        },
+        "minus_B_minus_d_ell": {
+          "center_interval_scaled": [
+            "-437280845438416951573900545034",
+            "-437280845438416951573900544734"
+          ],
+          "taylor_polynomial_upper": {
+            "scaled_integer": "-220631478056932932061138289498",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-2.78476076000387064969718"
+          },
+          "absolute_remainder_upper": {
+            "scaled_integer": "771883017116453474331001357",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.00974253336971537979729133"
+          },
+          "branch_upper": {
+            "scaled_integer": "-219859595039816478586807288141",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "-2.77501822663415526989989"
+          }
+        }
+      },
+      "mark_support": {
+        "bands_theta_over_pi": [
+          [
+            "0",
+            "1",
+            1
+          ]
+        ],
+        "unresolved_sign_cells": 0,
+        "absolute_integral_center_interval_scaled": [
+          "51738739847952778861259988388",
+          "51738739847952778861259988421"
+        ],
+        "center_integral_width": {
+          "scaled_integer": "33",
+          "scale_bits": 96,
+          "direction": "upper",
+          "decimal": "4.16518557956694233257393E-28"
+        },
+        "requested_center_mark_tolerance_met": true
+      },
+      "time_piece_index": 1,
+      "time_coordinate": "physical t, not the local Bernstein parameter",
+      "physical_time_interval": [
+        "1/4",
+        "1"
+      ],
+      "local_bernstein_time_at_center": "3/4",
+      "first_physical_time_derivative_factor": "4/3"
+    }
+  ],
+  "input_sha256": "fade6e69ff292d6603425e58f7e547ab05614b682fcfb359777e5a6c880378be",
+  "certifier_sha256": "2e1ed12d5e58a5664918dc28ae749b1549d6779a0170900cdd115e7c4134e9af",
+  "local_support_backend_sha256": "7688957c5368724f8c6736ba9a2b5acf9ca0a7e5099bd11f1a48709a8247706b",
+  "frc_backend_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717",
+  "irc_backend_sha256": "7b69b4962aa476828ccf81534ff0c5f4c807501a60dfa5bda890b15e13e35f39"
+}

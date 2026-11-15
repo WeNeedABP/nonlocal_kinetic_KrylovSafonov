@@ -118,6 +118,64 @@ nor the reported fixed-scale refinements are proof certificates. FRC's exact
 classical residual certificates are a separate, independently audited object;
 they do not certify the earlier grid evolution.
 
+## Fifth checked bundle: native quadratic adjoint and full-class certificates
+
+| ID | Exact source and Git blob | Review and precise scope |
+|---|---|---|
+| GBC v1 | [Proof](notes/spatial_galilean_bregman_current_and_the_explicit_sheared_occupation.md), `b863b1154fb866de1d89160579d2e3de07b37fd8` | [Review](audits/alternate_audit_galilean_bregman_and_sheared_occupation.md), `0d5d06c170719544fd1bfa01d37979446ddd4848`; Positive actual-row Bregman work, paid ground cross term, exact sheared occupation; signed absorption remains open |
+| QSD v1 | [Proof](notes/spatial_native_quadratic_sector_cancellation_and_uncolored_adjoint_gate.md), `b2a3a73f191efa766fc21411a36ad74e2e478f8c` | [Review](audits/root_audit_native_quadratic_sector_cancellation.md), `0b62b8ea3c2f2ae01c5835f5b5494e276e2f3976`; Native quadratic sector cancellation; continuous possibly singular compensator retained; positive shifted-row square and uncolored adjoint gate QSD20 |
+| CRF v1 | [Proof](notes/compact_restart_controlled_fidelity_for_the_same_native_bellman_fields.md), `1ae38a19bba830441d0bf71021ecfc601dab4c3b` | [Review](audits/alternate_audit_compact_restart_controlled_fidelity.md), `35baa86187295863517d4fcd70827b42e1f15aa8`; Compact-restart controlled fidelity of the SAME Bellman fields from actual raw-profile error; no new modulus or changed-prior trace |
+| DPR v1 | [Proof](notes/spatial_degrounded_forward_comparison_and_posterior_refit.md), `0ab6fc70c9513878c7310e5d66fcce354c24391e` | [Review](audits/root_audit_degrounded_forward_comparison_and_posterior_refit.md), `631669c25680b6cb3d2f23210d1b560a7039db8c`; Finite inverse-ground forward measure, posterior elliptic convolution, both source terms and explicit posterior-prior refit; QSD test trace retained |
+| IRC v2 | [Proof](notes/lag_inverse_residual_selector_for_the_full_class_and_its_threshold_kernel.md), `6698f95d5c35eca629ea0759ba9c3b10654b0d02` | [Review](audits/alternate_audit_full_class_inverse_residual_and_threshold_factor.md), `541f023c1604bcb741a43f04cf457d7fc79f6b18`; Exact full-Cauchy inverse source selector; moving-threshold row outside bounded Hilbert factorization even a.e.; source LOWER certificate requires period<=2 |
+| OSM v1 | [Proof](notes/lag_one_spatial_fourier_mode_reduces_to_the_closed_position_independent_class.md), `314d6360dc0968ca75a4394183cc2532c122c668` | [Review](audits/alternate_audit_one_spatial_mode_position_independent_reduction.md), `ae658ac97a5290989ed41d76a8bbc96aa9ccb3c5`; All time-dependent single spatial harmonics reduce to proved XIH class; at least interacting modes or nontrivial mean needed |
+| TCG v1 | [Proof](notes/lag_temporal_and_velocity_complexity_gates_for_inverse_profiles.md), `82fff29fd43adcd600803c1f3ac024986a9827ad` | [Review](audits/alternate_audit_temporal_velocity_complexity_gates.md), `ba69065f7b2991d4e9af088529f970e40aa0646e`; Stationary slice and characteristic-rectangle gates; fixed time degree/bandwidth cannot defeat every exponent |
+| WFC v1.1 | [Proof](notes/alternate_multifocal_fourier_chain_and_wiener_payoff_gap.md), `3428817839d04be8a8943d6017b99b5d591a6299` | [Review](audits/spatial_audit_multifocal_frequency_chain_v1_1_binding.md), `95e88014dfa86e46fdec1eede48c267544f8f296`; Unwrapped transport with unmatched simultaneous focal frequencies and bands; payoff Wiener norm remains essential; original full v1 audit preserved |
+| SCM v1 | [Proof](notes/full_cauchy_support_minorants_and_adaptive_global_source_certificates.md), `0adbb77f8c0710be778bb1c5fb348eadb143bc0d` | [Review](audits/alternate_audit_full_cauchy_support_minorants_and_fejer_norm.md), `87c5d59784d13cf695b90508f3f87bafea7426ec`; Signed full-mark support minorants, complete adaptive Taylor cover and exact rational Fejer norm; finite explicit classical profiles |
+| FSG v1 | [Proof](notes/lag_finite_support_certificates_inherit_the_hilbert_factor_scope.md), `c141ed9b131dfaf47326eed0f6f910a043be0662` | [Review](audits/alternate_audit_finite_support_scope_and_relative_band_approximation.md), `45db40c9c4a23b62d89e29d870ce0e5a03fbb18a`; A fixed certificate mark library realizes a bounded-factor row and remains HHC-covered |
+| RBA v1 | [Proof](notes/lag_relative_full_mark_band_approximation_for_finite_velocity_profiles.md), `db26e4aa8b82ed1c65e3276f73efcdf6b7f2055f` | [Review](audits/alternate_audit_finite_support_scope_and_relative_band_approximation.md), `45db40c9c4a23b62d89e29d870ce0e5a03fbb18a`; Relative absolute-increment approximation with O(velocity degree) mark bands after fixed small ellipticity enlargement; self-contained L1 Bernstein step |
+| C1 wrapper v1 | [Proof](notes/lag_piecewise_c1_time_profiles_and_exact_complete_source_certificates.md), `064358f24a4801d579e9579ce3df32b711bbc812` | [Review](audits/alternate_audit_piecewise_c1_complete_source_wrapper.md), `d16d49c10502e982a446cfa9c7c99ffe1fbe5df1`; Exact rational knot matching and physical derivatives; full [0,1] prehistory, every phase/velocity cell and all physical marks |
+
+Additional exact bindings:
+
+- [Original WFC v1 full audit](audits/spatial_audit_multifocal_frequency_chain_and_wiener_gap.md), `a97780fa2a537358cd50f3e9b226e553aaefd39b`.
+- [Recovered SCH scope receipt](notes/alternate_recovered_sparse_fourier_class_scope_receipt.md), `4e98ac6583697589ba3ec3b466466f128e8263b2`.
+- [IRC v2 exact certifier](code/lag_full_cauchy_inverse_residual_certificate.py), `7cc77cbaf9e5bb08ba9429445855c837db9fee0f`.
+- [SCM adaptive certifier](code/lag_cauchy_local_support_certificate.py), `38fe10c51cab7cbf7d18bd3e65a5aa83157622b6`.
+- [SCM implementation audit](audits/alternate_audit_adaptive_full_cauchy_support_implementation.md), `d1649847394fc8a45fbf513b0f0e9f4d8e236e17`.
+- [First complete continuum calibration](notes/lag_audited_local_support_implementation_and_first_continuum_calibration.md), `11547889512a0422eca8822f3726549914412446`.
+- [Exact C1 time-piece wrapper](code/lag_cauchy_piecewise_time_support_certificate.py), `f73572c65751adf52bcf097202ca2db44beba5b1`.
+- [Floating global Bernstein search v2](code/multimode_inverse_cauchy_search.py), `29e8bb94f0eb8008e1e5551c9c6c6a8002644468`.
+- [Global search algebra/scope audit](audits/lag_audit_multimode_inverse_search_v2.md), `d73ab2a27989f8f36bb393b5ecfc8bf317e4652f`.
+- [Floating sparse C1 search](code/piecewise_c1_full_band_inverse_search.py), `8571bcf7e7041160a628b9ee63d0102e42ed5bfc`.
+- [Sparse search algebra/scope audit](audits/alternate_audit_piecewise_c1_full_band_search.md), `1c5687a0eba4bc0ccbbc59bde129d8f8114e096f`.
+
+The first full interacting-mode certificate at physical ellipticity
+`(1/pi,16/pi)` proves M<=1.06456039276337820846590,
+H<=0.248882802555783193333821, oscillation>=1.00000000000038099338320
+and distance1/4. Its complete 1,880-leaf exact cover is preserved in
+`results/raw/lag_local_support_root_frequency2_full_certificate.json.gz`;
+the concise JSON companion gives input/code/archive hashes, exact integer
+bounds and measured runtime. This is one explicit classical profile,
+not a countersequence. Unresolved sign cells keep support zero and do not
+invalidate the upper bound. The certificate includes the entire time
+interval, all spatial phases, |v|<=1 and every physical mark.
+
+The global Bernstein and sparse C1 searches remain floating diagnostics.
+Their sampled training/refinement bounds are not continuum source bounds.
+Two simplex runs were deliberately interrupted because of degeneracy;
+the stop records preserve actual outputs and do not fabricate coefficients.
+The separate IPM run that reached its solver time limit produced no profile.
+The first sparse C1 profiles preserve exact shared nodal values and slopes
+in their rational exports and have complete-time certifier inputs. Only
+subsequent exact certificates support continuum claims. Actual growing
+time variation, velocity bandwidth and optimal mark-factor complexity
+are required for any asymptotic counterexample investigation.
+
+IRC v1, WFC v1 and the original floating search are retained in `versions/`.
+All material numerical controls and complete certificate payloads are
+preserved; Python caches are excluded. The last lattice run is a fixed-class
+diagnostic and is archived losslessly with its concise measured summary.
+
 ## Inherited interfaces used
 
 The exact original references remain in the [14 November index](../2026-11-14-continuation/SOURCE_INDEX.md).
@@ -133,27 +191,31 @@ Every new note specifies which hypotheses and conditional native limits it uses.
 
 ## Current bottleneck and next actions
 
-The native signed dilation inequality CVP5 remains open, with ROD now
-allowing an independent reference order. The full age/dilation terminal
-repair is completed and fails its required constant fine budget (GDF/NCM).
-The common spatial-output repair has the same actual-law obstruction.
-MSN/PCR/RPE rule out the specified static entropy source repairs, even with
-full product receivers; they do not establish the missing old-source
-chronology or low physical work.
+QSD20 is the leading analytic gate: absorb the actual uncolored adjoint
+current with a strict fraction of the retained positive square and a
+vanishing native error. DPR20--21 identifies the exact posterior-prior
+refit after derivative-free regularization; the native square also needs
+an honest trace or conditional-variance passage. Both sources and the
+full original physical marks must stay in the ledger. CRF controls
+compact restart values only from actual raw-profile error; LFB classifier
+risk cannot be silently substituted for that quantity.
 
-The immediate mathematical actions are a signed native estimate for GSL25's
-shear remainder, OGC14's marked coefficient/heat current, or CVP5's dilation.
-BFT's averaged bad-fiber premise remains open. OCT closes the proper outgoing
-conditional-translation gate; the counterexample route now requires essential
-separate velocity dependence and unbounded simultaneous mark-factor complexity.
-PCE and the exact Cauchy residual work keep its classical interface explicit.
-Two rows glued only after singular limits still do not satisfy that interface.
+OGC14's optimized marked covariance/heat current and CVP5's signed
+terminal dilation remain alternative native interfaces. The complete
+spatial-output and full age/dilation repairs fail their constant fine
+budget. Static entropy or pointwise kernel obstructions do not close or
+refute the native estimate. The BFT actual-fiber tail premise is still open.
 
-These actions must retain the complete unchanged native law or explicitly
-justify a new actual-law transformation. The special RVP path representation,
-a stopped-front law, a singular fixed-time hitting trace, a weak diffusion
-limit, or a frozen prior cannot be substituted for the remaining obligation.
+The constructive route now uses exact inverse source selection and
+complete continuum residual certification. Jointly increase actual
+temporal variation, velocity degree and mark complexity, while preserving
+one common measurable even row and a globally bounded classical field.
+Single harmonics, position-independent rows, stationary profiles, fixed
+Hilbert factor norm, and the precisely stated sparse Fourier class are
+already closed. A singular marginal, a weak diffusion limit, or two rows
+glued only after a limit is not the target's classical interface.
 
-All coarse/fine faces, full physical/reference receiving tails, true
-overshoots, native parameter order and original source marginals remain
-obligations. No arbitrary finite-prefix constant closes the target.
+All original source marginals, coarse/fine faces, complete receiving tails,
+true exits, and the native parameter order remain obligations. The fixed
+window is active through 2026-11-16 00:37:22 UTC. No complete candidate
+or all-exponent countersequence exists.

@@ -1,0 +1,15 @@
+{
+  "status": "INDEPENDENT_FLOAT_ALGEBRA_CHECK_ONLY_NOT_CONTINUUM_CERTIFICATE",
+  "root_code_sha256": "642428035dedce1416fb420d741bb571ff5b18a8896eb20a456766b8f7926273",
+  "audit_code_sha256": "ddb128d7e1c197fcbd622446c750b4a73d8575a7cc03b5e981ca3fc63af86dc4",
+  "power_expansion_value_error": 2.220446049250313e-15,
+  "physical_transport_error": 2.3092638912203256e-14,
+  "nonconstant_exact_mark_row_error": 8.881784197001252e-16,
+  "constant_symbol_error": 3.552713678800501e-15,
+  "support_equality_at_old_error": 0.0,
+  "minimum_support_gap_over_40_new_profiles": 0.0,
+  "norm_grid_factor": 0.7218381504634037,
+  "norm_grid_upper_estimate": 10.835117217303388,
+  "independent_dense_norm_sample": 7.819515802649678,
+  "largest_norm_constraint_residual": 0.0
+}

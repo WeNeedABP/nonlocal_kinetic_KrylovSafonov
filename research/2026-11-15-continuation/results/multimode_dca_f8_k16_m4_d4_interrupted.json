@@ -1,0 +1,38 @@
+{
+  "status": "INTERRUPTED_FLOATING_SEARCH_NO_PROFILE_SAVED",
+  "reason": "Dense simplex degeneracy; replaced by independently equivalent inner LP with interior-point solver and iteration checkpoints. No source or optimization conclusion is inferred.",
+  "code_sha256": "642428035dedce1416fb420d741bb571ff5b18a8896eb20a456766b8f7926273",
+  "completed_iterations": [
+    {
+      "iteration": 0,
+      "cost": 2.0803348699968445,
+      "elapsed_seconds": 27.95307740300086,
+      "lp_iterations": 5886
+    },
+    {
+      "iteration": 1,
+      "cost": 2.0600422096545787,
+      "elapsed_seconds": 98.87199378400146,
+      "lp_iterations": 16440
+    },
+    {
+      "iteration": 2,
+      "cost": 2.0461827268974035,
+      "elapsed_seconds": 528.5063158850007,
+      "lp_iterations": 151694
+    },
+    {
+      "iteration": 3,
+      "cost": 2.040590690821648,
+      "elapsed_seconds": 552.2490512240001,
+      "lp_iterations": 4962
+    },
+    {
+      "iteration": 4,
+      "cost": 2.0384801630369873,
+      "elapsed_seconds": 574.8249712680008,
+      "lp_iterations": 3239
+    }
+  ],
+  "profile_coefficients": "No complete checkpoint emitted by v2 before interruption; none invented."
+}

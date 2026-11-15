@@ -1,0 +1,98 @@
+{
+  "status": "EXPLICIT_CLASSICAL_INVERSE_RESIDUAL_CERTIFIED",
+  "mode": "full_class",
+  "scope": "One explicit profile, no target proof or refutation sequence",
+  "dimension": 1,
+  "sigma": 1,
+  "normalized_ellipticity": [
+    "1",
+    "3"
+  ],
+  "physical_ellipticity": [
+    "(1)/pi",
+    "(3)/pi"
+  ],
+  "optimal_kernel_definition": "q=c+d*clip((Tf-cL0f)/(dA),-1,1)*sign(centered_increment_f)",
+  "zero_radius_convention": "Take the clipped scalar equal to zero",
+  "solution_sup_upper": {
+    "scaled_integer": "1361129467683753853853498429727072845824",
+    "scale_bits": 128,
+    "direction": "upper",
+    "decimal": "4"
+  },
+  "optimal_source_sup_lower_from_grid": {
+    "scaled_integer": "565394975983537306973157946647804176165",
+    "scale_bits": 128,
+    "direction": "lower",
+    "decimal": "1.66154650062987755795177"
+  },
+  "optimal_source_sup_upper_on_Q": {
+    "scaled_integer": "582613603734927922951617861641114511249",
+    "scale_bits": 128,
+    "direction": "upper",
+    "decimal": "1.71214749975655639852686"
+  },
+  "grid_source_upper": {
+    "scaled_integer": "565394975983537306973157946647804176734",
+    "scale_bits": 128,
+    "direction": "upper",
+    "decimal": "1.66154650062987755795178"
+  },
+  "proved_grid_remainder": {
+    "scaled_integer": "17218627751390615978459914993310334515",
+    "scale_bits": 128,
+    "direction": "upper",
+    "decimal": "0.0506009991266788405750792"
+  },
+  "source_lipschitz_upper": {
+    "t": {
+      "scaled_integer": "0",
+      "scale_bits": 128,
+      "direction": "upper",
+      "decimal": "0"
+    },
+    "x": {
+      "scaled_integer": "0",
+      "scale_bits": 128,
+      "direction": "upper",
+      "decimal": "0"
+    },
+    "v": {
+      "scaled_integer": "4407968704355997690485738238287445635694",
+      "scale_bits": 128,
+      "direction": "upper",
+      "decimal": "12.9538557764297831872203"
+    }
+  },
+  "source_grid": {
+    "nt": 1,
+    "nx": 1,
+    "nv": 256
+  },
+  "max_absolute_mark_integral_width": {
+    "scaled_integer": "33718923094544971846183",
+    "scale_bits": 128,
+    "direction": "upper",
+    "decimal": "9.90910090336219486722502E-17"
+  },
+  "max_mark_cells_used": 29,
+  "grid_points_missing_requested_mark_tolerance": 0,
+  "oscillation_lower": {
+    "scaled_integer": "6287162055855038079120303715587847338",
+    "scale_bits": 128,
+    "direction": "lower",
+    "decimal": "0.0184763086984045912503635"
+  },
+  "distance_upper": {
+    "scaled_integer": "85070591730234615865843651857942052864",
+    "scale_bits": 128,
+    "direction": "upper",
+    "decimal": "0.25"
+  },
+  "normalized_oscillation_lower_exact": "6287162055855038079120303715587847338/1943743071418681776805116291368187357073",
+  "normalized_oscillation_lower_decimal": "0.00323456435590853094153513",
+  "mark_scope": "All even measurable physical rows in the fixed ellipticity interval; the chosen sign row has state-dependent mark boundaries",
+  "input_sha256": "a667882c18f3b5ae6390cb9dc1ac7e301259c4837239659936f38d75c7558bba",
+  "certifier_sha256": "7b69b4962aa476828ccf81534ff0c5f4c807501a60dfa5bda890b15e13e35f39",
+  "backend_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717"
+}

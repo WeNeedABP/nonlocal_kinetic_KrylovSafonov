@@ -1,0 +1,9 @@
+{
+  "status": "INTERRUPTED_FLOATING_SEARCH_BEFORE_FIRST_LP_COMPLETION",
+  "reason": "Dense simplex solve emitted no completed iterate; replaced with time-bounded interior-point solver.",
+  "frequency": 32,
+  "velocity_degree": 8,
+  "time_degree": 8,
+  "code_sha256": "642428035dedce1416fb420d741bb571ff5b18a8896eb20a456766b8f7926273",
+  "observed_result": "No profile or objective reported."
+}

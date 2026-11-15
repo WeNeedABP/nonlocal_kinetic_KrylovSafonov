@@ -1,0 +1,48 @@
+{
+  "status": "PASSED",
+  "checks": [
+    "exact value and physical derivative matching at unequal time knots",
+    "physical 1/h time derivative checked independently at h=1/4",
+    "complete physical-time source cover for mixed transport/velocity profile",
+    "value jump, derivative jump, and missing time interval rejected",
+    "single-piece bounds identical to frozen audited local engine"
+  ],
+  "calibration_source_upper": {
+    "scaled_integer": "593618615664421222092982396300",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "7.49252029614526757656770"
+  },
+  "calibration_solution_upper": {
+    "scaled_integer": "158456325028528675187087900672",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "2"
+  },
+  "calibration_oscillation_lower": {
+    "scaled_integer": "42017078231089604939048953649",
+    "scale_bits": 96,
+    "direction": "lower",
+    "decimal": "0.530330085889910643300633"
+  },
+  "calibration_adaptive": {
+    "stop_reason": "requested_source_upper_met",
+    "requested_target_met": true,
+    "target_source_upper": "15/2",
+    "source_gap_requested": "1/20",
+    "leaf_count": 36,
+    "box_evaluations": 56,
+    "max_leaves": 1024,
+    "max_depth": 30,
+    "maximum_used_depth": 4,
+    "leaves_above_current_target": 0,
+    "exact_total_partition_volume": "2",
+    "taylor_order": 3,
+    "mark_sign_unresolved_cells_in_leaves": 0,
+    "elapsed_seconds": 0.46322513300037826
+  },
+  "certifier_sha256": "2e1ed12d5e58a5664918dc28ae749b1549d6779a0170900cdd115e7c4134e9af",
+  "local_support_backend_sha256": "7688957c5368724f8c6736ba9a2b5acf9ca0a7e5099bd11f1a48709a8247706b",
+  "frc_backend_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717",
+  "irc_backend_sha256": "7b69b4962aa476828ccf81534ff0c5f4c807501a60dfa5bda890b15e13e35f39"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "SEARCH_LP_STOPPED_WITHOUT_PROFILE",
+  "parameters": {
+    "mx": 3,
+    "mv": 8,
+    "degree": 8,
+    "frequency": 32,
+    "radius": 4.0,
+    "lower": 1.0,
+    "upper": 16.0,
+    "nt": 13,
+    "nx": 48,
+    "nv": 33,
+    "nq": 96,
+    "norm_nx": 48,
+    "norm_nv": 128,
+    "iterations": 6,
+    "seed": 0,
+    "warmstart": "research/2026-11-15-continuation/results/multimode_f8_k16_seed0.json",
+    "warm_velocity_scale": 2,
+    "target_kind": "space",
+    "time_gap": "1/16",
+    "lp_method": "highs-ipm",
+    "lp_time_limit": 180.0,
+    "zero_initial": false,
+    "output": "research/2026-11-15-continuation/results/multimode_v3_f32_k16_m8_d8.json"
+  },
+  "stop_reason": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "elapsed_seconds": 191.9056998289998
+}
