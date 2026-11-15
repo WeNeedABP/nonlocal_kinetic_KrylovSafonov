@@ -1,0 +1,18 @@
+{
+  "status": "PASSED",
+  "checks": [
+    "degree-zero factor is exactly one",
+    "sharp translated tensor cosine norm enclosed at ninety-six bits",
+    "invalid Nyquist and negative-degree inputs rejected",
+    "new exact factor is smaller than the old Fejer factor on the actual calibration grid"
+  ],
+  "calibration_secant_product_upper": "1.03956612989658003475472",
+  "sharp_tensor_cosine_norm_upper": {
+    "scaled_integer": "79228162514264337593543950417",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "1.00000000000000000000001"
+  },
+  "norm_refiner_sha256": "096b2f307c52cd8e19cf5355c7892aa8360443f1c2ad348ecef639e0be5a6002",
+  "frc_backend_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717"
+}

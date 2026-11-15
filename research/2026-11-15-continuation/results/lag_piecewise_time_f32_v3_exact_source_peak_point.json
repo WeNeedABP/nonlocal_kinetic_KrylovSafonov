@@ -1,0 +1,123 @@
+{
+  "status": "EXACT_FULL_CAUCHY_POINT_SOURCE_INTERVAL",
+  "scope": "The lower bound applies to every admissible row for this exact profile; no global source upper claim",
+  "bits": 96,
+  "normalized_ellipticity": [
+    "1",
+    "16"
+  ],
+  "physical_ellipticity": [
+    "(1)/pi",
+    "(16)/pi"
+  ],
+  "physical_point": [
+    "199754288727/274877906944",
+    "3960065407/274877906944",
+    "365541818193/1099511627776"
+  ],
+  "physical_point_decimal": [
+    "0.726701869014505064114929",
+    "0.0144066340253630187362433",
+    "0.332458346922976488713176"
+  ],
+  "normalized_position": "3960065407/8589934592",
+  "time_piece_index": 5,
+  "time_piece": [
+    "5/8",
+    "3/4"
+  ],
+  "Tf": {
+    "lower": {
+      "scaled_integer": "2033993350906887654944390748227",
+      "scale_bits": 96,
+      "direction": "lower",
+      "decimal": "25.6726053761588241422742"
+    },
+    "upper": {
+      "scaled_integer": "2033993350906887654944390795899",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "25.6726053761588241422743"
+    }
+  },
+  "L0_f": {
+    "lower": {
+      "scaled_integer": "125551933837643536220787601000",
+      "scale_bits": 96,
+      "direction": "lower",
+      "decimal": "1.58468819487059300193475"
+    },
+    "upper": {
+      "scaled_integer": "125551933837643536220787602348",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "1.58468819487059300193476"
+    }
+  },
+  "A_full_absolute_centered_increment": {
+    "lower": {
+      "scaled_integer": "125551933837643536220787601044",
+      "scale_bits": 96,
+      "direction": "lower",
+      "decimal": "1.58468819487059300193475"
+    },
+    "upper": {
+      "scaled_integer": "125551933837643536220787602310",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "1.58468819487059300193476"
+    }
+  },
+  "B_equals_Tf_minus_cL0": {
+    "lower": {
+      "scaled_integer": "966801913286917597067696128269",
+      "scale_bits": 96,
+      "direction": "lower",
+      "decimal": "12.2027557197587836258288"
+    },
+    "upper": {
+      "scaled_integer": "966801913286917597067696187399",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "12.2027557197587836258289"
+    }
+  },
+  "optimal_point_source_lower": {
+    "scaled_integer": "25162409504591075411789110944",
+    "scale_bits": 96,
+    "direction": "lower",
+    "decimal": "0.317594258229336111318177"
+  },
+  "optimal_point_source_upper": {
+    "scaled_integer": "25162409504591075411789179569",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "0.317594258229336111318179"
+  },
+  "mark_signs": [
+    -1
+  ],
+  "mark_bands_theta_over_pi": [
+    [
+      "0",
+      "1",
+      -1
+    ]
+  ],
+  "all_mark_cells_certified_nonnegative": false,
+  "all_mark_cells_certified_nonpositive": true,
+  "mark_cells": 1,
+  "arithmetic": "outward integer dyadic intervals with exact rational physical time, position and velocity",
+  "requested_point": [
+    "0.7267018690146405",
+    "0.014406634025024883",
+    "0.33245834692336534"
+  ],
+  "point_selection_dyadic_bits": 40,
+  "input_path": "research/2026-11-15-continuation/results/lag_piecewise_time_f32_v3_str_order5_input.json",
+  "input_sha256": "2fca2f8b6594b4700fb574b8e4aca1786b88eb79792ec58252dc74422b6b7451",
+  "certifier_sha256": "ae532dcc7a4bd427d1b3364ea4654c3fe2372e8f8d769e2bed31907ec680df1c",
+  "piecewise_wrapper_sha256": "2e1ed12d5e58a5664918dc28ae749b1549d6779a0170900cdd115e7c4134e9af",
+  "local_support_sha256": "7688957c5368724f8c6736ba9a2b5acf9ca0a7e5099bd11f1a48709a8247706b",
+  "frc_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717"
+}

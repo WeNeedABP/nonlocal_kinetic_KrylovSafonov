@@ -1,0 +1,7 @@
+{
+  "seed": 811,
+  "points": 300,
+  "majorant_equality_at_original_error": 0.0,
+  "maximum_upper_bound_violation": 4.547473508864641e-13,
+  "scope": "Floating algebra check; not continuum proof"
+}

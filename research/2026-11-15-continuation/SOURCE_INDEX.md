@@ -219,3 +219,55 @@ All original source marginals, coarse/fine faces, complete receiving tails,
 true exits, and the native parameter order remain obligations. The fixed
 window is active through 2026-11-16 00:37:22 UTC. No complete candidate
 or all-exponent countersequence exists.
+
+## Sixth checked bundle: full Bellman entropy and rational architecture gates
+
+| ID | Exact source and Git blob | Review and precise scope |
+|---|---|---|
+| NRE v1 | [Proof](notes/spatial_native_relative_entropy_sector_with_logarithmic_fidelity_cost.md), `8d185f432e44d26ada0ae25adb15f09420c35fca` | [Review](audits/root_audit_native_relative_entropy_sector.md), `28c9ce1908c6c93b5990b3c16ff3c1ca325e63fc`; Full joint entropy sector; bounded ground likelihood; original square-root debit retained in this version |
+| NPP v1 | [Proof](notes/spatial_native_posterior_entropy_source_floor_and_paired_refit.md), `7e18164e52b2ae92a06a9efd957d61b02a9c0297` | [Review](audits/root_audit_native_posterior_entropy_projection.md), `d7034d0933d3595af38e0caac4be0c2387bab11e`; Legal classifier-based projected source floor; exact grouped posterior refit; NPP19 open |
+| NHC v2 | [Proof](notes/spatial_native_entropy_coercivity_for_relative_harmonic_jump_ratios.md), `4f7a5da76af683eb3959ffb61adc3c0e83a65302` | [Review](audits/root_audit_native_relative_harmonic_entropy_coercivity.md), `515aa05e20b1361a9b2454ddbc56ed6aaa8c9ca6`; Relative harmonic jump coercivity and exact native endpoint cancellation; v1 preserved |
+| NGE v1 | [Proof](notes/spatial_native_gap_entropy_pays_logarithmic_bellman_work.md), `fa9b71519c264f56d6206990bc5db9434f018dae` | [Review](audits/root_review_native_gap_entropy_and_loss_domination.md), `72eb3cc58164084bff24f66e8207776f64b5e000`; Random-measure loss domination and logarithmic native gap work; collaborative review disclosed |
+| EGB v1 | [Proof](notes/spatial_bounded_ground_bellman_comparison_and_linear_entropy_cost.md), `a02cad54e21abbcb7efa8b671d65d4f724f5f842` | [Review](audits/root_audit_bounded_ground_bellman_value_comparison.md), `845af812146a8d123e434c174544f9a3569c2893`; Global pointwise bounded-ground Bellman comparison; literal source transfer; linear L_eta d error |
+| BPE v1 | [Proof](notes/spatial_full_bellman_pair_entropy_and_linear_logarithmic_sector.md), `1ac81b413e41d63945a4085f73d8ab642060fa73` | [Review](audits/root_audit_full_bellman_pair_entropy_sector.md), `f94ca437b6c6890a301b223f53ebf37ea8784041`; Full two-upper-cost entropy; legal p<1 logarithmic scale; actual BPE22 refit gate open |
+| DBI v1 | [Proof](notes/alternate_dense_multifocal_first_interaction_spatial_occupation.md), `86a4a52b2e9c1593a8ba66c8ffcd3922d463cb38` | [Review](audits/spatial_audit_dense_multifocal_first_interaction.md), `8427c4bee9f1f0663cd2de285604a16d6e3b8fc3`; Dense multifocal first interaction L2_t H_x^s for s<1/2; all-order passage open |
+| RVC v2 | [Proof](notes/alternate_rational_velocity_profiles_with_a_shrinking_pole_have_uniform_holder_control.md), `ac8f709bc8d8a68197713278c791d060859fb3b1` | [Review](audits/root_audit_rational_velocity_profile_holder_gate.md), `9d5ea34f109c0269cc3a478fbed4e7670d82f9cd`; Fixed pole, constant tail, subcritical angular degree growth at every stable order; v2 collaborative addendum explicit |
+| RMP v1 | [Proof](notes/alternate_moving_rational_poles_reduce_to_uniform_parabolic_velocity_control.md), `62f4b733dac915989f2589fe1b71aac48fe18b7a` | [Review](audits/root_audit_moving_rational_pole_holder_gate.md), `5fc30b1c4c25a1e59c420d176d1880e80fd34086`; Arbitrary C1 pole motion and subcritical degree relative to maximal pole; exact XIH slice input |
+| RTA v1 | [Proof](notes/alternate_rational_profiles_with_spatially_varying_tails_and_moving_poles.md), `a263b3b540f5e35fddf9af41b4dc7f7d13a13b39` | [Review](audits/root_audit_rational_profiles_with_general_tail.md), `497982bca710cba8aa80a2c6710b37f1fbedf089`; Fixed angular degree, arbitrary spatial tail and moving pole; full-tail threshold damping |
+| LHP v4 | [Proof](notes/lag_observing_large_jumps_restores_polynomial_density_but_loses_the_uniform_current.md), `3b257f6b31c4ba29b7e4ce56296dc365ef09d7e6` | [Review](audits/alternate_audit_large_history_same_time_source_binding.md), `7b5b5551cad3787a594e8a8b5f870dcc2f4e9614`; Correct same-physical-time two-color compact premise; original full paths and v3 preserved |
+| PPH v1 | [Proof](notes/lag_padded_upper_proposal_histories_and_the_exact_remaining_impulse_current.md), `7b28e51238b3b3fef6635d59c58a5cc2c73c907d` | [Review](audits/alternate_audit_padded_proposal_history_and_impulse_current.md), `a075ca537abde60f858d70784658987eea6ca28b`; Independent padded proposal environment at birth; hidden acceptance and impulse refit retained |
+| STR v1 | [Proof](notes/lag_fixed_support_and_local_time_controls_sharpen_the_exact_source_remainder.md), `6bdbabc3a8f5fca489c063d90ac66b5815ae93af` | [Review](audits/alternate_audit_fixed_support_physical_time_remainder.md), `073316b2351a6dc94293c39fdaa97b374c2c0bc3`; Exact fixed-support and local physical-time Taylor remainder; focused improvement is not a global certificate |
+| SGN v1 | [Proof](notes/lag_real_trigonometric_secant_grid_norm_and_exact_certificate_refinement.md), `ae093948b34438caf65b9796033b22d4035c1495` | [Review](audits/alternate_audit_real_trigonometric_secant_norm_refinement.md), `70cb03e0945af3bd9fc1febc569fffc89b703389`; Sharp real-trigonometric secant grid bound; exact norm-only parent-certificate refinement |
+
+Additional implementation and exact-result bindings:
+
+- [Finite-pool adaptive norm search v2](code/piecewise_c1_full_band_inverse_search_v2.py), `9e3dcc75d5bfc1614980ada490a7fd507258f526`.
+- [V2 implementation audit](audits/alternate_audit_piecewise_search_v2_norm_pool.md), `7fb2289213401139c875a522c0e501ef1a637d9b`.
+- [Complete-pool majorant search v3](code/piecewise_c1_full_band_inverse_search_v3.py), `91df87bbf73a1d7d6498266ce1aa0e52d8ee8a45`.
+- [V3 implementation audit](audits/alternate_audit_piecewise_search_v3_complete_pool_majorant.md), `360e9324b032ba8f76dcb0196075e3bd40a9fae9`.
+- [STR exact backend](code/lag_cauchy_support_specific_remainder_certificate.py), `a17655cb91db86ee17b95d03756702ab61d47f47`.
+- [SGN exact norm postprocessor](code/lag_real_trigonometric_secant_norm_refinement.py), `2d5a06ad9ebef40a4152141d080f9c02ce18b5f9`.
+- [Additional independently completed SGN review](audits/spatial_audit_real_trigonometric_secant_norm_refinement.md), `dd95f4634397076af1f38c0db6d182dc47334a1d`.
+- [Exact full-Cauchy point-source wrapper](code/lag_exact_full_cauchy_point_source_certificate.py), `c57129f4efa1a9b869bba1392425ee5c096f0ef6`.
+- [Exact point-wrapper/data audit](audits/alternate_audit_exact_full_cauchy_source_point.md), `d4074ad1256bd66d7c3624a592caf7e3f0c009ef`.
+- [Complete f8 spatial C1 source certificate](results/lag_piecewise_space_f8_order5_exact_certificate.json), `686ea2d74c659cf5553455840d794d950aa0cd7f`.
+- [Sharper f8 norm and normalized oscillation](results/lag_piecewise_space_f8_order5_secant_norm_refinement.json), `496f2dcd03092e67c3cafd9ba893477c74ded7cf`.
+- [Sharper frequency2 norm](results/lag_local_support_root_frequency2_secant_norm_refinement.json), `a6b2a425e256fcfb2ecd3474dd4aa6df5f525db4`.
+- [Exact f32 time-profile source lower witness](results/lag_piecewise_time_f32_v3_exact_source_peak_point.json), `ff72661e511dec1c6da5c3dcfb2832977b428611`.
+- [Floating root/continuous peak diagnostic; not a certificate](code/continuous_full_cauchy_source_peak_probe.py), `cb22768fa4e85d8ba8f35a8be42c2eb750ee7546`.
+- [Floating peak search and derivative checks](results/piecewise_v3_time_f32_continuous_source_peaks.json), `521b22aacda947da9a270a4dec219a3427ee877f`.
+
+The complete f8 order3/order5 exact leaf covers are retained losslessly in
+`results/raw/`; their concise companions bind the exact archives, inputs,
+backends, coverage and measured runtimes. The order5 upper is
+0.998305472456043893693408 and its SGN norm upper is
+1.23932424984539298741711, giving normalized oscillation at least
+0.446901464542348277211807 at distance1/16. The time-frequency32
+point lower bound 0.317594258229336111318177 is a genuine full-class
+source obligation, despite the much smaller finite-grid diagnostic.
+Its global certificate is still active and is not claimed here.
+
+RVC v1, NHC v1 and LHP v3 are preserved in `versions/`. The exact
+unrestricted target remains unresolved. BPE22 retains the actual incoming
+conditional prior; no raw/output double counting or unproved entropy
+contraction is used.

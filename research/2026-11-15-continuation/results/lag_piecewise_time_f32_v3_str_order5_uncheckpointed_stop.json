@@ -1,0 +1,17 @@
+{
+  "status": "STOPPED_WITHOUT_COMPLETE_LEAF_PAYLOAD",
+  "session_id": 48968,
+  "exit_code": 130,
+  "reason": "The uncheckpointed 12000-leaf schedule could exceed the fixed project deadline; restart with a separately saved graceful-stop wrapper.",
+  "last_printed_progress": {
+    "leaves": 1184,
+    "source_upper": "70.4406796133687606790876",
+    "source_lower": "0.000316837393884314932898610",
+    "elapsed_seconds": 1190.4396766009995
+  },
+  "scope": "Progress only; no completed global certificate is inferred from this record. The exact input and independent one-point source certificate remain saved.",
+  "stop_utc_bracket": [
+    "2026-11-15 20:36:16 UTC",
+    "2026-11-15 20:38:54 UTC"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "old_support_equality": 0.0,
+  "maximum_majorant_violation": 1.7053025658242404e-13,
+  "maximum_norm_linearity_error": 1.7763568394002505e-14,
+  "accepted_cost_violation": 1.1368683772161603e-13,
+  "points": 507,
+  "seed": 20261115,
+  "scope": "Independent floating full-pool majorant and signed norm-linearity check; not a continuum certificate"
+}

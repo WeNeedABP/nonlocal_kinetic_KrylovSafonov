@@ -1,0 +1,11 @@
+{
+  "purpose": "Adaptive norm oracle algebra calibration only",
+  "rng_seed": 123,
+  "complete_matrix_max_error": 0.0,
+  "subset_matrix_max_error": 0.0,
+  "complete_pool_value_error": 1.0658141036401503e-14,
+  "factor_difference": 0.0,
+  "pool_rows": 40960,
+  "initial_rows": 2560,
+  "scope": "No continuum source claim"
+}

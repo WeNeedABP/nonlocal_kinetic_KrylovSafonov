@@ -1,0 +1,33 @@
+{
+  "status": "SEARCH_STOPPED_WITHOUT_PROFILE",
+  "parameters": {
+    "frequency": 32,
+    "mx": 3,
+    "mv": 8,
+    "pieces": 8,
+    "radius": 4.0,
+    "lower": 1.0,
+    "upper": 16.0,
+    "bands": 256,
+    "nt_local": 5,
+    "nx": 24,
+    "nv": 17,
+    "norm_nx": 32,
+    "norm_nv": 64,
+    "iterations": 6,
+    "cuts": 256,
+    "cut_tolerance": 1e-05,
+    "lp_time_limit": 180.0,
+    "target_kind": "space",
+    "time_gap": "1/16",
+    "seed": 0,
+    "odd_spatial": true,
+    "zero_initial": false,
+    "warmstart": "research/2026-11-15-continuation/results/piecewise_space_f8_m4_t4.json",
+    "warm_velocity_scale": 2,
+    "output": "research/2026-11-15-continuation/results/piecewise_space_f32_m8_t8.json"
+  },
+  "stop_reason": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "history": [],
+  "code_sha256": "20a8ced7be0824e987647dec8bc755e947c3ef5652db3333d30621a8d2585650"
+}

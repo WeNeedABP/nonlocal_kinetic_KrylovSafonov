@@ -1,7 +1,7 @@
 # Observing large jumps restores polynomial density but loses the uniform current
 
 Date: 2026-11-15 UTC. Author: /root/lag_flux.
-Abbreviation: **LHP**, version 3.
+Abbreviation: **LHP**, version 4.
 Status: auxiliary construction and conditional current reduction.
 The remaining native small-jump current is not estimated here.
 
@@ -43,12 +43,38 @@ NLA proves, with structural constants,
 The full large-mark kernel is not pointwise bounded in w,v by the
 original kernel; only its actual total rate is used below.
 
-First apply the CAUSAL gate S in [a,b], X_S in K_x to the literal
-first births, where K_x is the fixed compact ball in NCM1 of
-`native_compact_color_mass_and_the_actual_output_bridge_cost.md`,
-blob `31486bd63d25acf9b11c776f089dc4fd977e7c5e`.
-That pinned source input gives a structural positive retained mass
-of EACH color after integration over [a,b]. This gate depends only
+First choose the fixed compact ball K_x and common birth strip [a,b]
+using the STRONGER time-by-time native source premise
+
+    m_i(ds,K_x)=m_(s,i)(K_x)ds,
+    m_(s,i)(K_x)>=m_*>0,       i=0,1, a.e. s in [a,b]. (LHP2b)
+
+This premise is DCA Section 1, blob
+`e84ea6dec7d61ccef9a2b2b6c5cadbf5b229b646`, together with its uniform
+spatial moment input. Its explicit first-source derivation is FPC7
+and the paragraph immediately following it in
+`../../2026-11-09-signed-current/notes/
+first_product_source_cohort_native_ledger.md`, blob
+`df7c59b45683c4dee3b570780eceb1469e283adc`. A uniform positive color
+mass and uniform spatial p-moment, p>0, leave at least half that mass
+in one fixed ball, separately at almost every s. For NLA's natural
+product source the same direct compact prebirth/survival argument
+is spelled out in Section 2 of the NCM audit
+`../audits/alternate_audit_native_compact_color_mass.md`: the stable
+maximal bound retains a fixed fraction of EACH initial tag on one
+compact through the prebirth horizon, g has a positive minimum there,
+and the bounded first-source rate loses at most its bound times the
+chosen short strip. The allowed prebirth gray/box gate loses only
+O(alpha)+o_j(1) in the prescribed native order. Enlarging K_x and
+shortening the structural strip if necessary gives (LHP2b).
+
+NCM1 itself, blob `31486bd63d25acf9b11c776f089dc4fd977e7c5e`, records
+only the integrated consequence. That weaker integrated statement
+alone would NOT prove the time-dependent source floor in Section 5:
+the two colors could otherwise occupy disjoint birth-time sets.
+
+Now apply the CAUSAL gate S in [a,b], X_S in K_x to the literal
+first births. This gate depends only
 on information available at birth, and it does not condition on
 later survival or alter any future physical transition. Since it
 does not depend on the receiving velocity, the product receiver
@@ -228,7 +254,8 @@ is exactly
 up to the fixed retained mass gamma. On compact x,f,d' and the
 buffered coarse source-age strip this has a structural positive
 lower bound by restricting |Z|<=1. Both colors retain structural
-source masses. Thus the literal source loss of EVERY polynomial
+source masses at the SAME physical birth time by (LHP2b). Thus the
+literal source loss of EVERY polynomial
 predictor, including history-dependent coefficients, has the same
 positive coarse lower bound. Its source history is always the
 same empty history; no mark can encode the color at that instant.
@@ -369,3 +396,14 @@ compact birth positions. Version 3 adds the causal NCM1 compact
 birth gate before the velocity thinning. This supplies the exact
 initial exponential-moment premise used in LHP7--9, while preserving
 positive source colors, the product receiver, and all future paths.
+
+Frozen v3, blob `47f27f763fd1cfae249dba6c43cf58dc963b0416`, is preserved
+in `../versions/lag_observing_large_jumps_v3.md`. While deriving the
+padded-proposal source ledger, the author noticed that the Section 5
+source floor needs color mass at the SAME physical birth time. Version
+3 cited only NCM1's integrated display. Version 4 explicitly retains
+and binds the stronger already inherited DCA/FPC time-by-time mass and
+moment input, with the direct native verification in the NCM audit.
+No source floor is inferred from integrated color balance alone.
+The prior v3 audit remains attached to the preserved v3 bytes; this
+source-interface clarification requires its own review.

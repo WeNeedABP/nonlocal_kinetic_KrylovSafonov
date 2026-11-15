@@ -1,0 +1,297 @@
+{
+  "status": "EXACT_FULL_CAUCHY_POINT_SOURCE_INTERVAL",
+  "scope": "The lower bound applies to every admissible row for this exact profile; no global source upper claim",
+  "bits": 96,
+  "normalized_ellipticity": [
+    "1",
+    "16"
+  ],
+  "physical_ellipticity": [
+    "(1)/pi",
+    "(16)/pi"
+  ],
+  "physical_point": [
+    "1/128",
+    "7/1024",
+    "-13/16"
+  ],
+  "physical_point_decimal": [
+    "0.0078125",
+    "0.0068359375",
+    "-0.8125"
+  ],
+  "normalized_position": "7/128",
+  "time_piece_index": 0,
+  "time_piece": [
+    "0",
+    "1/4"
+  ],
+  "Tf": {
+    "lower": {
+      "scaled_integer": "278050726771724217086603516168",
+      "scale_bits": 96,
+      "direction": "lower",
+      "decimal": "3.50949356829604139873946"
+    },
+    "upper": {
+      "scaled_integer": "278050726771724217086603536111",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "3.50949356829604139873947"
+    }
+  },
+  "L0_f": {
+    "lower": {
+      "scaled_integer": "15638240980258781296737088188",
+      "scale_bits": 96,
+      "direction": "lower",
+      "decimal": "0.197382350972020243527228"
+    },
+    "upper": {
+      "scaled_integer": "15638240980258781296737088686",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "0.197382350972020243527229"
+    }
+  },
+  "A_full_absolute_centered_increment": {
+    "lower": {
+      "scaled_integer": "16117194689720442179845217484",
+      "scale_bits": 96,
+      "direction": "lower",
+      "decimal": "0.203427596680898440184644"
+    },
+    "upper": {
+      "scaled_integer": "16117194689775820752038013370",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "0.203427596681597416034083"
+    }
+  },
+  "B_equals_Tf_minus_cL0": {
+    "lower": {
+      "scaled_integer": "145125678439524576064338262337",
+      "scale_bits": 96,
+      "direction": "lower",
+      "decimal": "1.83174358503386932875802"
+    },
+    "upper": {
+      "scaled_integer": "145125678439524576064338286513",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "1.83174358503386932875803"
+    }
+  },
+  "optimal_point_source_lower": {
+    "scaled_integer": "24246718266205920424053162062",
+    "scale_bits": 96,
+    "direction": "lower",
+    "decimal": "0.306036609921888708502404"
+  },
+  "optimal_point_source_upper": {
+    "scaled_integer": "24246718266621259715499155383",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "0.306036609927131027373188"
+  },
+  "mark_signs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "mark_bands_theta_over_pi": [
+    [
+      "0",
+      "1/16",
+      1
+    ],
+    [
+      "1/16",
+      "9/128",
+      1
+    ],
+    [
+      "9/128",
+      "19/256",
+      1
+    ],
+    [
+      "19/256",
+      "39/512",
+      1
+    ],
+    [
+      "39/512",
+      "157/2048",
+      1
+    ],
+    [
+      "157/2048",
+      "629/8192",
+      1
+    ],
+    [
+      "629/8192",
+      "1259/16384",
+      1
+    ],
+    [
+      "1259/16384",
+      "2519/32768",
+      1
+    ],
+    [
+      "2519/32768",
+      "40305/524288",
+      1
+    ],
+    [
+      "40305/524288",
+      "80611/1048576",
+      0
+    ],
+    [
+      "80611/1048576",
+      "20153/262144",
+      -1
+    ],
+    [
+      "20153/262144",
+      "10077/131072",
+      -1
+    ],
+    [
+      "10077/131072",
+      "5039/65536",
+      -1
+    ],
+    [
+      "5039/65536",
+      "315/4096",
+      -1
+    ],
+    [
+      "315/4096",
+      "79/1024",
+      -1
+    ],
+    [
+      "79/1024",
+      "5/64",
+      -1
+    ],
+    [
+      "5/64",
+      "3/32",
+      -1
+    ],
+    [
+      "3/32",
+      "1/8",
+      -1
+    ],
+    [
+      "1/8",
+      "1/4",
+      -1
+    ],
+    [
+      "1/4",
+      "1/2",
+      -1
+    ],
+    [
+      "1/2",
+      "5/8",
+      -1
+    ],
+    [
+      "5/8",
+      "11/16",
+      -1
+    ],
+    [
+      "11/16",
+      "45/64",
+      -1
+    ],
+    [
+      "45/64",
+      "23/32",
+      -1
+    ],
+    [
+      "23/32",
+      "47/64",
+      -1
+    ],
+    [
+      "47/64",
+      "3/4",
+      -1
+    ],
+    [
+      "3/4",
+      "25/32",
+      -1
+    ],
+    [
+      "25/32",
+      "13/16",
+      -1
+    ],
+    [
+      "13/16",
+      "7/8",
+      -1
+    ],
+    [
+      "7/8",
+      "1",
+      -1
+    ]
+  ],
+  "all_mark_cells_certified_nonnegative": false,
+  "all_mark_cells_certified_nonpositive": false,
+  "mark_cells": 30,
+  "arithmetic": "outward integer dyadic intervals with exact rational physical time, position and velocity",
+  "requested_point": [
+    "1/128",
+    "7/1024",
+    "-13/16"
+  ],
+  "point_selection_dyadic_bits": null,
+  "input_path": "research/2026-11-15-continuation/results/lag_piecewise_space_f8_order5_exact_input.json",
+  "input_sha256": "e83611c6e6b9bf86c339e4cfabbafb885acf1823acc2254a243fc3b05df87e15",
+  "certifier_sha256": "ae532dcc7a4bd427d1b3364ea4654c3fe2372e8f8d769e2bed31907ec680df1c",
+  "piecewise_wrapper_sha256": "2e1ed12d5e58a5664918dc28ae749b1549d6779a0170900cdd115e7c4134e9af",
+  "local_support_sha256": "7688957c5368724f8c6736ba9a2b5acf9ca0a7e5099bd11f1a48709a8247706b",
+  "frc_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717"
+}

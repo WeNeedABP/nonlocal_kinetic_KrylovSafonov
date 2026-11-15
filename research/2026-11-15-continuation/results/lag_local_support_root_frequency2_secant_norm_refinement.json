@@ -1,0 +1,88 @@
+{
+  "status": "REAL_TRIGONOMETRIC_NORM_REFINEMENT_OF_AUDITED_PARENT",
+  "scope": "Reuses the explicitly bound parent grid maximum and complete source certificate; no independent grid/source recomputation",
+  "bits": 96,
+  "input_sha256": "ff3fa947945ef4f8a1b4dc3c02d4b7a2241569529811899eacd19586db8d3203",
+  "parent_certificate_sha256": "a9ff593b1e2ba3b94570734e6d0078b9e9c53cbd526757e0a57456ffca9f360f",
+  "parent_certifier_sha256": "7688957c5368724f8c6736ba9a2b5acf9ca0a7e5099bd11f1a48709a8247706b",
+  "parent_source_status": "EXPLICIT_CLASSICAL_FULL_CLASS_SOURCE_UPPER_CERTIFIED",
+  "real_control_polynomials_verified": 5,
+  "spatial_degree": 3,
+  "velocity_degree": 4,
+  "norm_grid": {
+    "nu": 48,
+    "nv": 64,
+    "certified_grid_maximum_reused": {
+      "scaled_integer": "64575234787518657459983876201",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "0.815054050709461440856699"
+    }
+  },
+  "cosine_interval_scaled": {
+    "position": [
+      "77705815587385459894767493967",
+      "77705815587385459894767494006"
+    ],
+    "velocity": [
+      "77705815587385459894767493967",
+      "77705815587385459894767494006"
+    ]
+  },
+  "exact_rational_upper_for_secant_product": "6277101735386680763835789423207666416102355444464034512896/6038193776100757105567123204214148294780919965985381397089",
+  "secant_product_upper_decimal": "1.03956612989658003475472",
+  "original_solution_sup_upper": {
+    "scaled_integer": "84343163804106001580387103610",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "1.06456039276337820846590"
+  },
+  "secant_grid_solution_sup_upper": {
+    "scaled_integer": "67130226915223774501039878622",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "0.847302585152565722858222"
+  },
+  "solution_sup_upper": {
+    "scaled_integer": "67130226915223774501039878622",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "0.847302585152565722858222"
+  },
+  "optimal_source_sup_upper_on_Q": {
+    "scaled_integer": "19718527127895154473103914969",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "0.248882802555783193333821"
+  },
+  "oscillation_lower": {
+    "scaled_integer": "79228162514294522999225226855",
+    "scale_bits": 96,
+    "direction": "lower",
+    "decimal": "1.00000000000038099338320"
+  },
+  "distance_upper": {
+    "scaled_integer": "19807040628566084398385987584",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "0.25"
+  },
+  "points": [
+    [
+      "3/4",
+      "0",
+      "0"
+    ],
+    [
+      "3/4",
+      "1/4",
+      "0"
+    ]
+  ],
+  "normalized_oscillation_lower_exact": "79228162514294522999225226855/86848754043118928974143793591",
+  "normalized_oscillation_lower_decimal": "0.912254451859598216954784",
+  "parent_certificate_path": "research/2026-11-15-continuation/results/lag_local_support_root_frequency2_certificate.json",
+  "input_path": "research/2026-11-15-continuation/results/lag_local_support_root_frequency2_input.json",
+  "norm_refiner_sha256": "096b2f307c52cd8e19cf5355c7892aa8360443f1c2ad348ecef639e0be5a6002",
+  "frc_backend_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717"
+}

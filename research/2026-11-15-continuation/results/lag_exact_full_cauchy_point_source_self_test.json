@@ -1,0 +1,40 @@
+{
+  "status": "PASSED",
+  "checks": [
+    "full Cauchy eigenmode has exact minimal source pi/4 at its velocity maximum",
+    "physical v f_x transport is retained in a velocity-independent profile",
+    "PDE-cylinder boundary exclusions are enforced"
+  ],
+  "eigenmode_source_interval": {
+    "lower": {
+      "scaled_integer": "62225653328057771307630486152",
+      "scale_bits": 96,
+      "direction": "lower",
+      "decimal": "0.785398163397448309615660"
+    },
+    "upper": {
+      "scaled_integer": "62225653328057771307630486157",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "0.785398163397448309615661"
+    }
+  },
+  "transport_source_interval": {
+    "lower": {
+      "scaled_integer": "188023315270884867620573217416",
+      "scale_bits": 96,
+      "direction": "lower",
+      "decimal": "2.37318788299593486703179"
+    },
+    "upper": {
+      "scaled_integer": "188023315270884867620573217558",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "2.37318788299593486703180"
+    }
+  },
+  "certifier_sha256": "ae532dcc7a4bd427d1b3364ea4654c3fe2372e8f8d769e2bed31907ec680df1c",
+  "piecewise_wrapper_sha256": "2e1ed12d5e58a5664918dc28ae749b1549d6779a0170900cdd115e7c4134e9af",
+  "local_support_sha256": "7688957c5368724f8c6736ba9a2b5acf9ca0a7e5099bd11f1a48709a8247706b",
+  "frc_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717"
+}

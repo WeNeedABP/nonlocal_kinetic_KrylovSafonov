@@ -1,0 +1,43 @@
+{
+  "self_test": {
+    "status": "PASSED",
+    "checks": [
+      "degree-zero factor is exactly one",
+      "sharp translated tensor cosine norm enclosed at ninety-six bits",
+      "invalid Nyquist and negative-degree inputs rejected",
+      "new exact factor is smaller than the old Fejer factor on the actual calibration grid"
+    ],
+    "calibration_secant_product_upper": "1.03956612989658003475472",
+    "sharp_tensor_cosine_norm_upper": {
+      "scaled_integer": "79228162514264337593543950417",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "1.00000000000000000000001"
+    }
+  },
+  "saved_refinements": [
+    {
+      "file": "lag_local_support_root_frequency2_secant_norm_refinement.json",
+      "all_recomputed_fields_equal": true,
+      "solution_upper": "0.847302585152565722858222",
+      "source_upper_unchanged": "0.248882802555783193333821"
+    },
+    {
+      "file": "lag_piecewise_space_f8_order3_secant_norm_refinement.json",
+      "all_recomputed_fields_equal": true,
+      "solution_upper": "1.23932424984539298741711",
+      "source_upper_unchanged": "23.7715821237291844760636"
+    },
+    {
+      "file": "lag_piecewise_space_f8_order5_secant_norm_refinement.json",
+      "all_recomputed_fields_equal": true,
+      "solution_upper": "1.23932424984539298741711",
+      "source_upper_unchanged": "0.998305472456043893693408"
+    }
+  ],
+  "rejections": [
+    "exact input-byte mismatch",
+    "nonreal exact control",
+    "nonreal exact control"
+  ]
+}

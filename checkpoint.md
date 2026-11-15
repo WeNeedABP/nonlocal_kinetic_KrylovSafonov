@@ -17,17 +17,20 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. A new authorized 10-hour
 
 ## Latest publication and active timing
 
-Fourth milestone published as `efa67c97f4818982c5f5bed419e70b758e674e0c`,
-tree `a68670a0590584997b99834bea24a13db8f78f20`, verified at
-**18:36:52 UTC**. All 6,729 files were checked: 6,672 prior files
-unchanged, four navigation updates, and 53 additions. Local exact
+Fifth milestone published as `353e5e4497d9fa2417cbfd5120b0aa2a91a23d09`,
+tree `b6fb002b3aa876bb31dda6a4cd2416ab95d6d218`, verified at
+**19:30:16 UTC**. All 6,807 files were checked: 6,725 prior files
+unchanged, four navigation updates, and 78 additions. Local exact
 HEAD/tree and origin/main agree. The snapshot includes the audited
-SBL/GSL/CGN/OGC/OCT/FSC/PCE/LAC/HSC/FRC bundle and its material
-computations. The fifth audited bundle and completed last lattice run are pending the
-next publication. Last observed active time: 19:21:54 UTC; elapsed
-4 hours 44 minutes 32 seconds. This is a timing receipt, not a stop. The fixed research window is
-still active; this publication is not an execution boundary.
+GBC/QSD/CRF/DPR/IRC/OSM/TCG/WFC/SCM/FSG/RBA/C1 bundle and its
+material computations, including the first complete continuum
+certificate. Fourth milestone remains `efa67c97f4818982c5f5bed419e70b758e674e0c`,
+verified at 18:36:52 UTC. Later C1 certificates and growing-complexity
+searches are pending the next publication.
 
+Elapsed at this verification: **4 hours 52 minutes 54 seconds**.
+The fixed deadline remains 2026-11-16 00:37:22 UTC. This publication
+is not an execution boundary; substantive research continues.
 
 ## Authority and contract
 
@@ -59,7 +62,7 @@ before using its summary. Written reviews are not formal verification.
 - FPI/BFT give conditional compensated-integrability criteria with exact fiber and moment premises. OPF/BFP/QPF/LSD establish rigidity, quantitative label communication and spatial occupation for the special RVP product representation; no arbitrary-native-law transfer is proved. TFO/SFD/THC identify scoped barriers to fixed-time minorization, uniform stopped-fiber dispersion and finite-horizon covariance cancellation.
 - BSA/BSL now give a checked actual-law velocity alignment and an all-dimensional positive ballistic source floor for the SAME averaged Bellman field. The exact ledger is `c_src<=C d_birth+C(X_0+X_1)`. BSL10's nonnegative spatial square-root increment at the actual final velocity remains unpaid. BPO retains a separate d=1 unsmoothed coarea floor. NMO gives the small-scale natural maximal bound uniformly over all starting velocities; PAM proves that positive reference-age mixing has the same source/work scale.
 - CPF proves compact-parent polynomial fine approximation. OST proves uniform two-large-jump old spatial tails with compact final velocity under the complete original law; PTE uses them to refute the proposed fixed-compact positive polynomial-envelope gate. These do not refute optimal polynomial risk or the target.
-- LHP v3 keeps a literal compact first-birth gate and exponential receiving thinning, reveals every actual later large jump, and corrects only its known ballistic contribution. The full natural continuation is unchanged; corrected phase has exponential moments and conditional polynomials are dense. UPA v2 makes approximation uniform over native rows/history laws at each fixed positive Gaussian floor, with degree chosen before native limits. NAC gives a complete degree-independent small-current bound `C[1+(tau/epsilon)^sigma]E_N`, but the resulting lower floor is only `c exp(-C epsilon^-sigma)`. For epsilon=e^-M this cannot contradict the constant fine budget. These results and their exact audits are in the current index.
+- LHP v4 keeps a literal compact first-birth gate and exponential receiving thinning, reveals every actual later large jump, and corrects only its known ballistic contribution. The full natural continuation is unchanged; corrected phase has exponential moments and conditional polynomials are dense. UPA v2 makes approximation uniform over native rows/history laws at each fixed positive Gaussian floor, with degree chosen before native limits. NAC gives a complete degree-independent small-current bound `C[1+(tau/epsilon)^sigma]E_N`, but the resulting lower floor is only `c exp(-C epsilon^-sigma)`. For epsilon=e^-M this cannot contradict the constant fine budget. These results and their exact audits are in the current index.
 
 ### Fourth active bundle
 
@@ -79,19 +82,26 @@ before using its summary. Written reviews are not formal verification.
 - FSG shows fixed certificate mark libraries are HHC-covered. RBA obtains relative full-mark approximation with O(velocity degree) bands after a fixed small ellipticity enlargement. The piecewise cubic C1 search and separate exact complete-time wrapper both passed scoped independent checks. Floating fine-grid source values are not continuum bounds.
 - Last original lattice optimization completed after 3690.891765888 seconds, D=.26251504466689896, TV=.30526797781091; its full control is losslessly archived. It remains a fixed-class diagnostic. Two global Bernstein LP runs were interrupted after solver degeneracy; all actual outputs are recorded, with no invented profile. Sparse piecewise optimization replaces that numerical method.
 
+### Sixth active bundle: full native entropy, rational-family closure and exact peak checks
+
+**NRE/NPP/NHC** give the exact joint relative-entropy sector, a legal fine-observation source floor, and coercivity of the complete relative harmonic jump cost. NPP's posterior current retains ONE grouped sender/receiver refit, the true receiving ground and each actual conditional prior. The raw and output dissipations are not counted twice.
+
+**NGE** proves that the continuous native loss measures dominate the full Bellman curvature as random measures, including their singular parts, and pays logarithmic gap-weighted work. **EGB** reconstructs the Bellman pair under each bounded auxiliary ground. The exact unpenalized-control representation and bounded whole-prefix likelihood compare its own-bit costs globally, so the literal original later-source budget transfers pointwise. Its entropy error is linear, `C L_eta d`, with no square-root term. **BPE** then uses both complementary upper costs in generalized relative entropy. Their full unregularized coordinate jump entropy costs `C d log(e²M/d)`; affine clipping contracts it. The leading ledger is `c+S_eta <= C L_eta d-Z_eta`, with `S_eta >= (1-epsilon)J_eta-C(1+L_eta)d log(e²M/d)`. Every fixed scale `L_eta~alpha^(-p)`, p<1, is legal after the prescribed native passage. The grouped strict-absorption condition BPE22 remains OPEN.
+
+**RVC/RMP/RTA** close the proposed rational-pole architecture at their exact scopes. A fixed pole with subcritical angular degree growth has a positive explicit exponent for every stable order. Arbitrary C1 pole motion is handled through the actual bounded transport source and the inherited position-independent theorem on fixed-position parabolic slices. Fixed angular degree also allows a spatially varying tail: two exterior PDE identities bound its spatial derivative and expose a bounded flux; mollification plus full-tail damping gives amplitude exponent `min(sigma,(1+sigma)/2)`. The fixed-pole Euclidean exponent is `min(sigma/(1+sigma),1/2)`. These are proper-class theorems, not the unrestricted result. **DBI** establishes uniform `L²_t H_x^s`, s<1/2, for the dense multifocal FIRST interaction; all-order closure is unproved.
+
+**LHP v4/PPH** preserve the correct same-physical-time two-color source premise and the exact padded upper-proposal environment. Observing proposal marks does not remove hidden accept/reject decisions or the conditional refit. **STR/SGN** sharpen exact support remainders and real-trigonometric norm reconstruction. All completed full leaf payloads remain losslessly archived. The frequency2 example now has M<=0.847302585152565722858222 and the same H<=0.248882802555783193333821. The frequency8 spatial C1 example has M<=1.23932424984539298741711, H<=0.998305472456043893693408, oscillation>=1 and distance1/16. Its source is also at least0.3060199882619078461. The time-frequency32 profile has an independently certified source point at least0.317594258229336111318177, although its finite-grid search reported0.0007107419646459334. This discrepancy is explicitly retained; no finite-grid value is called a continuum bound.
+
+The v2/v3 sparse searches and their scoped audits retain actual completed runs, LP stops and complete-pool majorant checks. No all-exponent classical countersequence exists. The fixed 10-hour window continues; publication is not a stopping condition.
+
 ## Active mathematical actions and exact open obligations
 
-1. Spatial worker: control DPR's actual posterior refit and same-field conditional variance by QSD's positive square S_a, literal native fidelity and complete source potentials. Keep the uncolored original occupation and changed prior distinct.
-2. Lag worker: certify the first full-time piecewise profiles using exact outward intervals; separately derive the native padded-proposal environment ledger. Independence at a genuine product birth does not remove the environment-dependent decoder refit.
-3. Independent worker: audit new computational/analytic interfaces and examine dense-spectrum common-row mechanisms beyond XIH, HHC, stationary, OSM and SCH. A necessary escape is growing optimal mark-factor complexity, not merely a large displayed representation.
-4. Root: publish the fifth complete-tree audited bundle without changing the exact target, and test profiles whose actual temporal variation, velocity degree and mark complexity grow together. Active frequency32/M_v8/eight-piece runs are diagnostic until exact certification.
+1. Spatial worker: derive the exact current after adding the sheared harmonic value to the fine observation. Its H posterior error vanishes, but its moving level-set conditional prior and all jump/transport terms must remain. BPE22's strict absorption is still the leading unproved gate.
+2. Independent worker: test whether DBI's dense-spectrum first-interaction occupation gain extends through all ordered interactions. Fixed-degree rational poles, including arbitrary tail values and pole motion, are now closed proper classes and should not consume further generic probes.
+3. Lag worker: complete a bounded-runtime exact certificate of the time-frequency32 C1 profile and test whether the NEW logarithmic native work pays any PPH conditional coefficient covariance. The existing generic power clock alone is insufficient.
+4. Root: publish the sixth audited bundle with the complete prior tree preserved, continue checking the native entropy/refit route, and retain exact-vs-sampled numerical distinctions. Active new files remain pending until publication; no source claim depends on an unfinished certifier.
 
-The immediate analytic action is QSD20 absorption with DPR20--21 retained.
-The immediate computational action is the exact certificate of the first
-C1 profile, followed by jointly increasing time, velocity and mark
-complexity. OGC14 and CVP5 remain alternative exact native interfaces.
-Do not revisit fixed-class tests or frozen-prior repairs without a new
-reason. This checkpoint is active, not the end of execution.
+The immediate analytic action is BPE22, or an equivalent exact raw-current absorption with its positive harmonic-relative cost. QSD20, OGC14 and CVP5 remain alternative native interfaces. Do not identify a raw receiver entropy with a refitted posterior entropy, renew the control radius without proof, or infer a continuum source norm from a grid. This checkpoint remains active.
 
 No complete candidate exists. A solution claim requires a whole-target
 audit, including bounded classical solutions, arbitrary measurable rows,

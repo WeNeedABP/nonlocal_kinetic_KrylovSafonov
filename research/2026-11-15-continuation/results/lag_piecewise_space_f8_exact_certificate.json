@@ -1,0 +1,180 @@
+{
+  "status": "C1_PIECEWISE_CLASSICAL_FULL_CLASS_SOURCE_UPPER_CERTIFIED",
+  "scope": "One explicit C1 physical-time profile, complete time cover, no target proof or countersequence",
+  "arithmetic": "outward integer dyadic intervals after exact rational knot checks",
+  "dimension": 1,
+  "sigma": 1,
+  "bits": 96,
+  "normalized_ellipticity": [
+    "1",
+    "16"
+  ],
+  "physical_ellipticity": [
+    "(1)/pi",
+    "(16)/pi"
+  ],
+  "optimal_kernel_definition": "q=c+d*clip((Tf-cL0f)/(dA),-1,1)*sign(centered_increment_f); zero clipping when dA=0",
+  "parameter_domain": {
+    "physical_t": [
+      "0",
+      "1"
+    ],
+    "u_equals_x_over_period": [
+      "0",
+      "1"
+    ],
+    "v": [
+      "-1",
+      "1"
+    ]
+  },
+  "time_piece_count": 4,
+  "exact_knot_checks": [
+    {
+      "physical_time": "1/4",
+      "values_match_exactly": true,
+      "first_physical_time_derivatives_match_exactly": true
+    },
+    {
+      "physical_time": "1/2",
+      "values_match_exactly": true,
+      "first_physical_time_derivatives_match_exactly": true
+    },
+    {
+      "physical_time": "3/4",
+      "values_match_exactly": true,
+      "first_physical_time_derivatives_match_exactly": true
+    }
+  ],
+  "time_pieces": [
+    {
+      "index": 0,
+      "left": "0",
+      "right": "1/4",
+      "local_bernstein_degree": 3,
+      "first_physical_derivative_factor": "4",
+      "exact_leaf_volume": "1/2"
+    },
+    {
+      "index": 1,
+      "left": "1/4",
+      "right": "1/2",
+      "local_bernstein_degree": 3,
+      "first_physical_derivative_factor": "4",
+      "exact_leaf_volume": "1/2"
+    },
+    {
+      "index": 2,
+      "left": "1/2",
+      "right": "3/4",
+      "local_bernstein_degree": 3,
+      "first_physical_derivative_factor": "4",
+      "exact_leaf_volume": "1/2"
+    },
+    {
+      "index": 3,
+      "left": "3/4",
+      "right": "1",
+      "local_bernstein_degree": 3,
+      "first_physical_derivative_factor": "4",
+      "exact_leaf_volume": "1/2"
+    }
+  ],
+  "solution_sup_upper": {
+    "scaled_integer": "123366233082233915543975825200",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "1.55710077284731807900901"
+  },
+  "solution_l1_control_upper": {
+    "scaled_integer": "238944726135019746892401939429",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "3.01590644730653496068997"
+  },
+  "optimal_source_sup_lower_from_centers": {
+    "scaled_integer": "8024156148190726699701934551",
+    "scale_bits": 96,
+    "direction": "lower",
+    "decimal": "0.101279089323143744226428"
+  },
+  "optimal_source_sup_upper_on_Q": {
+    "scaled_integer": "1883378771719996806207569399702",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "23.7715821237291844760636"
+  },
+  "source_gap_upper": {
+    "scaled_integer": "1875354615571806079507867465151",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "23.6703030344060407318372"
+  },
+  "oscillation_lower": {
+    "scaled_integer": "79228162514264354738518318372",
+    "scale_bits": 96,
+    "direction": "lower",
+    "decimal": "1.00000000000000021639999"
+  },
+  "distance_upper": {
+    "scaled_integer": "4951760157141521099596496896",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "0.0625"
+  },
+  "oscillation_point_piece_indices": [
+    2,
+    2
+  ],
+  "normalized_oscillation_lower_exact": "39614081257132177369259159186/1003372502401115360875772612451",
+  "normalized_oscillation_lower_decimal": "0.0394809317201078420570831",
+  "adaptive": {
+    "stop_reason": "max_leaves_reached_with_valid_complete_time_cover",
+    "requested_target_met": false,
+    "target_source_upper": "2/5",
+    "source_gap_requested": "1/20",
+    "leaf_count": 3000,
+    "box_evaluations": 5936,
+    "max_leaves": 3000,
+    "max_depth": 30,
+    "maximum_used_depth": 6,
+    "leaves_above_current_target": 3000,
+    "exact_total_partition_volume": "2",
+    "taylor_order": 3,
+    "mark_sign_unresolved_cells_in_leaves": 3848,
+    "elapsed_seconds": 390.7232033850014
+  },
+  "norm_grid": {
+    "nu": 48,
+    "nv": 64,
+    "spatial_degree": 3,
+    "velocity_degree": 4,
+    "exact_reconstruction_factor": "64/49",
+    "grid_maximum": {
+      "scaled_integer": "94452272203585341588356491168",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "1.19215527921122790424128"
+    },
+    "reconstruction_sup_upper": {
+      "scaled_integer": "123366233082233915543975825200",
+      "scale_bits": 96,
+      "direction": "upper",
+      "decimal": "1.55710077284731807900901"
+    },
+    "time_control_polynomials_checked": 16
+  },
+  "input_sha256": "bf3dbee581f0559369eddd4813c2e1ae7f59461d13b6714bac7c09d2085decfc",
+  "certifier_sha256": "2e1ed12d5e58a5664918dc28ae749b1549d6779a0170900cdd115e7c4134e9af",
+  "local_support_backend_sha256": "7688957c5368724f8c6736ba9a2b5acf9ca0a7e5099bd11f1a48709a8247706b",
+  "frc_backend_sha256": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717",
+  "irc_backend_sha256": "7b69b4962aa476828ccf81534ff0c5f4c807501a60dfa5bda890b15e13e35f39",
+  "complete_payload": {
+    "path": "research/2026-11-15-continuation/results/raw/lag_piecewise_space_f8_order3_full_certificate.json.gz",
+    "uncompressed_bytes": 14088941,
+    "sha256": "c6113baf2765e815462bc568b1af089602fc3a91d902a252b3fe90976a6b2302",
+    "git_blob": "4f114d723adea56ae8b38b865c757b512c4c9a37",
+    "compression": "deterministic gzip, mtime=0",
+    "leaf_records_retained": 3000
+  }
+}

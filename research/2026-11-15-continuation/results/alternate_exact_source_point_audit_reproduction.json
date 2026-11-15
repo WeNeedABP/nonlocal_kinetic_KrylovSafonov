@@ -1,0 +1,57 @@
+{
+  "self_test": {
+    "status": "PASSED",
+    "checks": [
+      "full Cauchy eigenmode has exact minimal source pi/4 at its velocity maximum",
+      "physical v f_x transport is retained in a velocity-independent profile",
+      "PDE-cylinder boundary exclusions are enforced"
+    ],
+    "eigenmode_source_interval": {
+      "lower": {
+        "scaled_integer": "62225653328057771307630486152",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "0.785398163397448309615660"
+      },
+      "upper": {
+        "scaled_integer": "62225653328057771307630486157",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "0.785398163397448309615661"
+      }
+    },
+    "transport_source_interval": {
+      "lower": {
+        "scaled_integer": "188023315270884867620573217416",
+        "scale_bits": 96,
+        "direction": "lower",
+        "decimal": "2.37318788299593486703179"
+      },
+      "upper": {
+        "scaled_integer": "188023315270884867620573217558",
+        "scale_bits": 96,
+        "direction": "upper",
+        "decimal": "2.37318788299593486703180"
+      }
+    }
+  },
+  "saved_point_result_all_fields_equal": true,
+  "exact_point": [
+    "199754288727/274877906944",
+    "3960065407/274877906944",
+    "365541818193/1099511627776"
+  ],
+  "source_lower": {
+    "scaled_integer": "25162409504591075411789110944",
+    "scale_bits": 96,
+    "direction": "lower",
+    "decimal": "0.317594258229336111318177"
+  },
+  "source_upper": {
+    "scaled_integer": "25162409504591075411789179569",
+    "scale_bits": 96,
+    "direction": "upper",
+    "decimal": "0.317594258229336111318179"
+  },
+  "all_full_marks_nonpositive_polynomial": true
+}

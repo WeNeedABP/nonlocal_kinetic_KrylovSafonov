@@ -1,0 +1,20 @@
+{
+  "status": "INTENTIONALLY_STOPPED_OPTIONAL_COMPARISON_NO_COMPLETE_CERTIFICATE",
+  "stop_observed_utc": "2026-11-15 20:18:05 UTC",
+  "session_id": 64738,
+  "exit_code": 130,
+  "last_observed_progress": {
+    "leaves": 3168,
+    "source_upper": "7.46481091378547648117486",
+    "source_lower": "0.101279089323143744226428",
+    "elapsed_seconds": 1646.0339359729987
+  },
+  "measured_elapsed_scope": "Last progress-reported execution seconds; termination was observed separately at the UTC time above",
+  "reason": "Higher-order complete calibration was substantially more efficient; computation redirected to the new frequency-32 time candidate within the fixed research window",
+  "input_path": "research/2026-11-15-continuation/results/lag_piecewise_space_f8_support_remainder_input.json",
+  "certifier_path": "research/2026-11-15-continuation/code/lag_cauchy_support_specific_remainder_certificate.py",
+  "certifier_git_blob": "a17655cb91db86ee17b95d03756702ab61d47f47",
+  "audit_git_blob": "073316b2351a6dc94293c39fdaa97b374c2c0bc3",
+  "complete_leaf_payload_saved": false,
+  "scope": "Progress values are diagnostic only here; no completed global certificate is delivered for this interrupted run"
+}
