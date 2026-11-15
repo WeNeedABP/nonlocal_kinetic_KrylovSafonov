@@ -17,35 +17,28 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. A new authorized 10-hour
 
 ## Latest publication and active timing
 
-Seventh milestone published as `4b0633b187287f4b8bba8be5b8f8dcffca5278ae`,
-tree `7730cb20b7713b3a7dbcb4d036807e3e608a1c50`, verified at
-**21:50:18 UTC**. All 6,937 non-directory entries were compared with the
-preceding complete tree: 6,888 unchanged, four intended navigation
-updates and 45 additions. Exact local HEAD/tree and origin/main agreed
-at that verification; the current inaccessible local checkout is not
-claimed to track subsequent connector-only commits automatically.
+Eighth milestone published as `2a51778b250c412f199dcfbd56e57d651bd273bd`,
+tree `c827a7155ac6470cb3da94e616bcf4ce03944abc`, verified at
+**22:29:53 UTC**. All 6,955 non-directory entries were compared with the
+prior complete tree: 6,933 unchanged, four intended navigation updates
+and 18 additions. No unintended change or deletion occurred.
 
-Elapsed at the seventh verification: **7 hours 12 minutes 56 seconds**.
 At the observed **22:23:36 UTC**, elapsed **7 hours 46 minutes 14 seconds**,
-the execution environment became unavailable. Shell commands return
-"No usable execution environment is available." Clock and selected
-GitHub connector remain usable. No destructive local operation was
-performed and no vanished worktree is assumed deleted. The exact pending
-source and audit bytes were recovered from retained tool text and
-uploaded with their original Git blob hashes. One unpublished local
-root HTI audit text was unavailable; a new explicitly identified scoped
-recheck was written against the exact recovered source.
+the local execution environment became unavailable. Shell calls report
+"No usable execution environment is available." The clock, GitHub and
+mathematical collaboration remain usable. Connector-only research has
+continued. Local HEAD/index alignment after the seventh publication
+cannot be claimed while that environment is inaccessible.
 
-The eighth bundle is being preserved through the connector. Until its
-commit/ref verification is recorded, the seventh commit above remains
-the last verified published head. Its prepared changes contain nine
-new source notes, nine reviews (including the new HTI recheck), and
-these four navigation updates. The previous complete tree is retained.
+The ninth bundle contains the audited proper-class Hölder theorem,
+its exact supporting spatial/coupling chain, the native normalized
+harmonic reduction, preserved earlier versions and four navigation
+updates. Its commit/ref verification will be recorded at the next
+checkpoint update; until then the eighth commit above is the latest
+verified head. Every prior file is retained through the full base tree.
 
-The fixed deadline remains **2026-11-16 00:37:22 UTC**. The runtime failure
-is not represented as the end of the ten-hour window. Connector-based
-mathematical work continues while possible; no background continuation
-after a final answer is promised.
+The fixed deadline remains **2026-11-16 00:37:22 UTC**. No background
+continuation after a final answer is promised.
 
 ## Authority and contract
 
@@ -146,18 +139,31 @@ These power estimates still do not prove a common frequency-block bound, arbitra
 
 **Observed execution interruption.** At 22:23:36 UTC the local execution environment became unavailable and shell/file commands began returning "No usable execution environment is available." GitHub and clock tools remained usable. All nine new mathematical source files and their eight original non-root audits were recovered from retained exact tool text and uploaded as blobs with hashes equal to their pre-interruption local hashes. A newly written scoped HTI recheck replaces an unrecoverable unpublished root audit text; its separate provenance is explicit. No mathematical source was reconstructed under an old hash. Connector-based preservation and mathematical work continued. The fixed deadline remains 16 November 00:37:22 UTC; this interruption is not represented as ten hours of execution.
 
+### Ninth active bundle: a uniform proper-class Hölder theorem
+
+**MCH v2**, with the fresh whole-note audit, proves the exact classical interior Euclidean Hölder estimate for the CFE class at a structural small Fourier-contrast threshold. The constants are independent of the finite Fourier-library size, all frequencies, arbitrary time amplitudes, physical activity and individual coefficient regularity norms. This is a new proper-class theorem, not a resolution for arbitrary measurable rows.
+
+The checked chain is **CFR → AFC/CFE → COR → KMC → MCH**. CFR uses a common convex frequency/time reference to obtain an absolute spatial Fourier-block gain N^(-1/4). AFC identifies the actual spatial density in L^q_t C^alpha_x, and CFE retains full physical marks and arbitrary time amplitudes under fixed positive mark envelopes. COR combines that spatial regularity with an actual two-large-jump reachability event to force weighted spatial overlap. KMC marks and thins a genuine product-reset channel, compares all selected events with the first using an O(delta^2) factorial-count remainder, matches the first reset's physical time and phase, and then uses the same original Markov future.
+
+MCH iterates these actual segment couplings with a small fractional moment of a nondecreasing kinetic radius. It pays actual velocity overshoots, local exits, elapsed time and the bounded source. Dynkin is applied separately to each marginal at its own exit, conditionally only at stage boundaries; no within-attempt joint-filtration martingale is assumed. The essential source norm is justified by velocity continuity plus actual spatial occupation absolute continuity. Exterior essential-supremum exceptions are removed by the original jump receiving measure, not by extra exterior regularity. The resulting Euclidean exponent is alpha_E=alpha/(1+sigma)>0. The existing SCI3 classical convention (local C1 in t,x and C2 in v, bounded measurable exterior values) is unchanged.
+
+**PVO** shows why this proof cannot use a generic full-phase occupation-density shortcut: finite-shell rows of arbitrarily small fixed contrast have no uniform full-phase absolute-continuity modulus over the stated compact initial-law class. These examples lie in the already Hölder-closed position-independent class and do not refute the target.
+
+On the unrestricted native route, **SLC** isolates the exact upper-sector gate for the sender logarithmic defect. **EGLP v2/GPC** prove same-original-state parameter likelihood and full-mark negative Bellman curvature estimates, while retaining the true-anchor faces and a precise pinched-support obstruction. **HPC** replaces the native upper pair by a normalized actual harmonic pair, removes its loss term, retains the literal source/fine faces, and pays both signs of full parameter curvature. The remaining reference-row sender current is still unproved.
+
+A broader timewise Fourier-measure column argument (RFC) and a removal of its individual Lipschitz existence premise are being checked separately. They are not used to enlarge this published MCH theorem without their own exact reviews.
+
 ## Active mathematical actions and exact open obligations
 
-1. Native route: prove FCL27's cutoff-uniform strict absorption of the actual GROUPED signed current Z_delta+R_delta by a strict fraction of S_delta plus a native vanishing error. RBI pays its even-score cross but does not pay sender bias Out. Keep divergent pieces grouped and retain both literal original colors, complete receivers and true anchor faces.
-2. Fourier route: derive a genuinely common-output frequency-block or bounded-classifier estimate. The proved WPI/PTF/FMR single-mode and small-ball powers are not an overlap theorem. A new convex-cell common-output test at small contrast is being investigated, not claimed.
-3. Parameter route: check whether the actual e-ground likelihood's same-original-state parameter regularity supplies a useful integrated payment. It does not by itself differentiate the fixed-observation sheared spatial prior.
-4. Preservation: complete the eighth connector commit with full-tree and expected-head verification. Preserve every existing entry and record that local index alignment is blocked by the unavailable runtime. No new numerical search is needed to interpret the already exact finite-pool discrepancies.
+1. General native route: prove SLC11/HPC7's cutoff-uniform sender-current upper sector bound, retaining positive harmonic dissipation, literal original colors and complete receivers. A timewise bound with C D_raw is another sufficient route only if its actual anchor faces and native error are justified. The reference q(r,Y,w) term is unpaid.
+2. Proper-class expansion: independently audit RFC's reciprocal-frequency common columns and an actual full-law existence/uniqueness argument for general timewise Fourier measures. The published MCH result currently has the precise CFE scope; do not assign GSM to that class.
+3. Parameter route: use HPC's full absolute parameter-curvature and likelihood-score bounds only at the same original physical state. They do not control derivatives of the fixed-observation sheared state or remove GPC's pinched anchor layer.
+4. Preservation: publish the ninth exact proof/audit bundle with full-tree and expected-head verification. Local alignment is blocked by the unavailable runtime. No new numerical search is needed to interpret the already certified finite-pool discrepancies.
 
-Alternative QSD20, OGC14 and CVP5 gates remain conditional; archived
-failures are not silently reopened. A complete solution requires a
-whole-target audit covering bounded classical solutions, arbitrary
-measurable rows, every full velocity tail and every quantifier.
-No complete candidate or admissible all-exponent countersequence exists.
+Alternative QSD20, OGC14 and CVP5 gates remain conditional. A complete
+resolution still requires arbitrary measurable rows and every quantifier
+of the exact target below. There is no complete unrestricted proof or
+admissible all-exponent countersequence.
 
 ## Exact target (unchanged)
 

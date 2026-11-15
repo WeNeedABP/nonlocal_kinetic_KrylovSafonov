@@ -9,6 +9,21 @@ Recovered exact sources and written audits are catalogued in the
 
 ## 15 November continuation
 
+### Ninth active bundle: a uniform proper-class Hölder theorem
+
+**MCH v2**, with the fresh whole-note audit, proves the exact classical interior Euclidean Hölder estimate for the CFE class at a structural small Fourier-contrast threshold. The constants are independent of the finite Fourier-library size, all frequencies, arbitrary time amplitudes, physical activity and individual coefficient regularity norms. This is a new proper-class theorem, not a resolution for arbitrary measurable rows.
+
+The checked chain is **CFR → AFC/CFE → COR → KMC → MCH**. CFR uses a common convex frequency/time reference to obtain an absolute spatial Fourier-block gain N^(-1/4). AFC identifies the actual spatial density in L^q_t C^alpha_x, and CFE retains full physical marks and arbitrary time amplitudes under fixed positive mark envelopes. COR combines that spatial regularity with an actual two-large-jump reachability event to force weighted spatial overlap. KMC marks and thins a genuine product-reset channel, compares all selected events with the first using an O(delta^2) factorial-count remainder, matches the first reset's physical time and phase, and then uses the same original Markov future.
+
+MCH iterates these actual segment couplings with a small fractional moment of a nondecreasing kinetic radius. It pays actual velocity overshoots, local exits, elapsed time and the bounded source. Dynkin is applied separately to each marginal at its own exit, conditionally only at stage boundaries; no within-attempt joint-filtration martingale is assumed. The essential source norm is justified by velocity continuity plus actual spatial occupation absolute continuity. Exterior essential-supremum exceptions are removed by the original jump receiving measure, not by extra exterior regularity. The resulting Euclidean exponent is alpha_E=alpha/(1+sigma)>0. The existing SCI3 classical convention (local C1 in t,x and C2 in v, bounded measurable exterior values) is unchanged.
+
+**PVO** shows why this proof cannot use a generic full-phase occupation-density shortcut: finite-shell rows of arbitrarily small fixed contrast have no uniform full-phase absolute-continuity modulus over the stated compact initial-law class. These examples lie in the already Hölder-closed position-independent class and do not refute the target.
+
+On the unrestricted native route, **SLC** isolates the exact upper-sector gate for the sender logarithmic defect. **EGLP v2/GPC** prove same-original-state parameter likelihood and full-mark negative Bellman curvature estimates, while retaining the true-anchor faces and a precise pinched-support obstruction. **HPC** replaces the native upper pair by a normalized actual harmonic pair, removes its loss term, retains the literal source/fine faces, and pays both signs of full parameter curvature. The remaining reference-row sender current is still unproved.
+
+A broader timewise Fourier-measure column argument (RFC) and a removal of its individual Lipschitz existence premise are being checked separately. They are not used to enlarge this published MCH theorem without their own exact reviews.
+
+
 ### Eighth active bundle: power nonconcentration and a finite-rate native entropy gate
 
 **FCL** resolves the weak-chain obstruction for the leading HLO route by an actual finite-physical-rate approximation at each fixed native smooth stage. It preserves the literal original sources, all remaining receiving tails, the exact native Bellman work and the raw harmonic fine face. A copied-control radial coupling gives uniform-start value convergence; small omitted quadratic variation alone is not used as a substitute for coefficient stability. At positive cutoff the observed vector measures are absolutely continuous curves in L1. Their weighted outgoing term contains the RECEIVING native value, which yields a legitimate ordinary incoming posterior and a rigorous perspective entropy chain without spatial posterior derivatives.
