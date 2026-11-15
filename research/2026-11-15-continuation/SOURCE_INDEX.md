@@ -14,18 +14,44 @@ Every result below is auxiliary or conditional. No target solution is claimed.
 | LFT v1 | [Complete fixed-time trace](notes/lag_complete_fixed_time_trace_and_true_horizon_faces.md), `5b3979cf091ec0a29cfd6c6c19b10036bfb16e1d` | [Root audit](audits/root_audit_complete_fixed_time_lag_trace.md), `79fa55b9119dee535acd8b63b744c97fb2a1bef4`; exact likelihood, four-moment trace, both horizon sides and telescope equivalence |
 | PNR v1 | [Parent normalization and critical clock](notes/parent_normalized_reference_kernel_and_exact_critical_clock.md), `32456d354910ce754e029c2d051ea1a927b164a4` | [Spatial-worker audit](audits/spatial_audit_parent_normalized_reference.md), `6b95359a75daa4c04a30e7b2d5633eb90ece6715`; complete native fine/source/physical interfaces, conditional reaction closure |
 | KCO v2 | [Conservative critical-kernel flow](notes/lag_critical_reference_kernel_has_a_conservative_convolution_flow.md), `7ea22b4fa7b4aa2a0b4716b7de911d9b9b84816e` | [Root audit](audits/root_audit_conservative_reference_convolution.md), `7dead86c04a5356d6439d891a6437ef0ef47166b`; self-contained probability convolution, full resolvent generator, finite velocity bridge and critical clock; Section 9 collaboratively derived, as disclosed |
-| CVP v2 | [Fixed-ground physical transfer](notes/fixed_ground_physical_payment_for_the_coevolving_velocity_bridge.md), `5af623dcc8e27e37fc38c7a88b33c495aadc1dc9` | Independent review requested after repairing a v1 double-counted exact-current display; same original row and posterior, full receiving identity, retained RKR forms; CVP5 explicitly unproved |
+| CVP v2 | [Fixed-ground physical transfer](notes/fixed_ground_physical_payment_for_the_coevolving_velocity_bridge.md), `5af623dcc8e27e37fc38c7a88b33c495aadc1dc9` | [Lag-worker audit](audits/lag_audit_fixed_ground_physical_payment.md), `bd1fc070bfe97755e5d809c06fcbc68f8e2022b5`; repaired exact-current display, complete receivers and retained original physical forms; CVP5 explicitly unproved |
 | COF v1 | [Common-output fine cost](notes/common_output_reference_bridge_has_an_unavoidable_logarithmic_fine_cost.md), `5532ff28a3cc34892bb816c4f4af2ebf6cfdeb43` | [Lag-worker audit](audits/lag_audit_common_output_reference_bridge_fine_cost.md), `b6afac41e5b0d2c0b8665ee65c3c5d28310c7cba`; exact bridge and logarithmic fine lower bound under stated compact-color-mass premise |
 | FPI v1 | [Affine compensated integrability](notes/alternate_affine_compensated_integrability_from_exact_fiber_spread.md), `33dc01e04581a0e1cd37b03fe72d82fba0ddb18b` | [Spatial-worker audit](audits/spatial_audit_affine_fiber_compensated_integrability.md), `4c9379ddb686d17182e79f9036b666c10a027c45`; exact-fiber premise and any moment budget remain explicit |
 | OPF v1 | [Old product-fiber rigidity](notes/spatial_old_product_fibers_force_moment_ellipticity_and_label_rigidity.md), `c4d9f88a7c9c197923d7311e15b0b13fe8a15364` | [Independent-route audit](audits/alternate_audit_old_product_fiber_rigidity.md), `2bf927b617720be90295e400b365045f43df3594`; elementary exact rigidity and moment ellipticity for the stated RVP law; optional CAO external paragraph excluded |
 | BFP v1 | [Finite-box branch Poincare](notes/alternate_finite_box_branch_poincare_for_product_fibers.md), `88e053e4f98cef9033cc2f64a1740464663c9db9` | [Spatial-worker audit](audits/spatial_audit_finite_box_branch_poincare.md), `9fb5614a97506f6d83f866dc54c7f34162484d5d`; actual branch maps and paid finite receiving box |
 | QPF v1 | [Quantitative product-label communication](notes/spatial_quantitative_old_product_label_communication.md), `57772fc8fdc82a2c0552b1bc82f57c2c2b0c28d0` | [Independent-route audit](audits/alternate_audit_quantitative_product_label_communication.md), `13f93c56f3587817f22d525feff1fbab02e0e1bb`; hidden randomness, cross-path common decoder, original ground and explicit tails; no arbitrary-native-law transfer |
-| NCD v1 | [Unconfined centered discrimination](notes/lag_centered_discrimination_for_the_unconfined_critical_kernel.md), `e4e6ca1c76dbb39b1dc7b9ac3211eaeaa1db77e0` | Candidate awaiting independent audit; logarithmic-moment finiteness, conservative age contraction, signed source and distinct fine growth |
+| NCD v1 | [Unconfined centered discrimination](notes/lag_centered_discrimination_for_the_unconfined_critical_kernel.md), `e4e6ca1c76dbb39b1dc7b9ac3211eaeaa1db77e0` | [Root audit](audits/root_audit_unconfined_centered_discrimination.md), `a8abb5d5f7b1a92681efd80fa7ff97d95be4dd1d`; logarithmic-moment finiteness, conservative age contraction, signed source and distinct fine growth |
 
 KCO v1, `735f7fde448eb5a0b5752594d991f8e1ce8f34a5`, is preserved in
 [versions](versions/lag_critical_reference_kernel_convolution_v1.md).
 The exact old hash is recorded inside v2; verify the file rather than relying
 on a shortened citation. No v1-only review certifies the v2 additions.
+
+## Second milestone: checked extensions and scoped obstructions
+
+These results do not settle the target. In particular static source-sign failures and fixed-time singular laws do not supply a bounded classical counterexample.
+
+| ID | Exact source and Git blob | Review and precise scope |
+|---|---|---|
+| GDF v2 | [Proof](notes/full_age_dilation_terminal_flow_and_its_actual_fine_cost.md), `86b5c556d370932b7488682f22785520e8e3bf57` | [Review](audits/spatial_audit_full_age_dilation_terminal.md), `313c6670d4d2558fb4b56d84d5b4ca2bc9eaf56d`; Full age/dilation terminal, moving parent normalizer and hidden-X score; compact-color fine cost diverges logarithmically |
+| NCM v1 | [Proof](notes/native_compact_color_mass_and_the_actual_output_bridge_cost.md), `31486bd63d25acf9b11c776f089dc4fd977e7c5e` | [Review](audits/alternate_audit_native_compact_color_mass.md), `37cac23f28b8ba6cf4bdfab7253fbc81f15907bd`; Complete unstopped native continuation; full even-row maximal estimate verifies actual compact-color premise for COF/GDF |
+| ROD v1 | [Proof](notes/lag_reference_order_can_be_chosen_independently_of_physical_order.md), `c54664111a23b986c7f20448f017bbf3a8f436ba` | [Review](audits/root_audit_reference_order_decoupling.md), `6f66ac29e439b616f20864f74bb4c679cec493b1`; Independent reference order, correct physical scaling, unchanged receiving tails and exact critical clock; dilation open |
+| KSR v1 | [Proof](notes/lag_kinetic_critical_semigroup_residual_has_a_sharp_pointwise_obstruction.md), `b3c92373f04c223ea2f61f792bde3e2ff1847871` | [Review](audits/root_audit_kinetic_semigroup_residual_obstructions.md), `a0f4b4ebbb4fdc3a082b09737286494d8d386f0d`; True kinetic semigroup; Cauchy pointwise residual obstruction at contrast at least 5/3; no native signed obstruction |
+| KLF v1 | [Proof](notes/lag_kinetic_residual_obstruction_survives_a_fixed_lower_age_face.md), `52d4fba40310d3071e370307ccd058ba784e9094` | [Review](audits/root_audit_kinetic_semigroup_residual_obstructions.md), `a0f4b4ebbb4fdc3a082b09737286494d8d386f0d`; Ballistic receiving asymptotics retain any fixed lower-face payment; contrast at least 5/2 pointwise obstruction |
+| SSN v1 | [Proof](notes/shannon_compensated_source_is_negative_above_order_one.md), `f4e679dec4d6639b1a59ac38cb424c19f0a45554` | [Review](audits/lag_audit_shannon_compensated_negative_source.md), `7085777d066669aefbed6c021fc1207e3b30da66`; Full-tail three-atom Shannon source obstruction for one-dimensional reference order above one |
+| CTS v1 | [Proof](notes/alternate_cauchy_threshold_for_the_three_atom_shannon_family.md), `d64d7c7ae0ca04acb15eafa0ba62829b644a2d29` | [Review](audits/spatial_audit_cauchy_three_atom_threshold.md), `a2a2b1e0e91aa09fe6ce38b2ae7b305cdee5b14e`; The fixed three-atom SSN family becomes positive at and below order one; not a general source-sign theorem |
+| MSN v1 | [Proof](notes/lag_many_light_satellites_make_the_shannon_source_negative_at_every_order.md), `6c85c5498a6ccf7a064f6d43390b94508dceab8a` | [Review](audits/alternate_audit_many_light_satellite_shannon_obstruction.md), `dc0b9cae8eb054875be326de7678bc92dd86fd9a`; Finite many-satellite Shannon source obstruction in every dimension and every reference stable order; balanced variant |
+| PCR v1 | [Proof](notes/alternate_full_product_receivers_preserve_shannon_source_obstruction.md), `87f1f8d1b71b475b67a9a442b06e19e7bf25acb3` | [Review](audits/lag_audit_full_product_receiver_shannon_obstruction.md), `2a5be510ab956d792657030cee7bff4bfe5084b7`; MSN persists under fixed full Student receivers, endpoint ground and Gaussian; frozen spatial readability; no native chronology |
+| RPE v1 | [Proof](notes/lag_regularly_varying_proper_entropy_faces_have_signed_sources.md), `065ecdbca0e07de73d852f3aeb2c0c3b6e9fc3b6` | [Review](audits/alternate_audit_regularly_varying_proper_entropy_obstruction.md), `3389e08a729ad749e0062aad7ba454e7396da1f7`; Normalized proper losses with the stated integrability and locally uniform regularly varying curvature exponent below 2; excludes critical exponent 2 and arbitrary scores |
+| LSD v1 | [Proof](notes/alternate_all_age_product_spatial_density_from_lattice_sum.md), `df1a276b5601a1356ec1c7b4558a6271e4da0647` | [Review](audits/spatial_audit_all_age_lattice_density.md), `8d21b55602a45ca26ca89884668992a6a3c7375a`; Special RVP product law: all-age spatial density, weak L2 spacetime and strong Lp below 2; not arbitrary native dynamics |
+| TFO v1.1 | [Proof](notes/spatial_fixed_time_refresh_minorization_obstruction.md), `2c661d07d3a1d3753fcc3ae0facc5486e2877924` | [Review](audits/alternate_audit_fixed_time_refresh_obstruction.md), `0622f30605114a42993c3a42fa6a5aecac1ad56c`; Product birth clock and genuine finite refresh preserve inherited focal singularity; deterministic-time minorization fails; FTS already proved terminal mechanism |
+| SFD v1 | [Proof](notes/alternate_stopped_ballistic_front_forbids_uniform_fiber_dispersion.md), `1a00a6fa40c5df27f821ec3cc1ea8b1f99b0f178` | [Review](audits/spatial_audit_stopped_ballistic_fiber_front.md), `60e2c6695a58599a042b6fad8903d42e3898c868`; Stopped constant-row product law has sharp ballistic front; uniform fiber dispersion fails; actual native population is unstopped |
+| BFT v1 | [Proof](notes/alternate_bad_fiber_tail_compensated_integrability_criterion.md), `339731bd3e88a546ccd84b1d0ffb280cca129b25` | [Review](audits/spatial_audit_bad_fiber_tail_criterion.md), `eb67617d9939b28c8760ae996bb07339b919e592`; Complete moment tensor before restriction; quantitative occupation from explicit averaged bad-fiber tail and moment premises, still unproved natively |
+| THC v1 | [Proof](notes/spatial_two_horizon_native_current_calibration.md), `c8b09a4961f4afb0b5e88a2880ad282d3798d88c` | [Review](audits/alternate_audit_two_horizon_native_current.md), `875a5987d326c1b66b2dfc4a0fabfa2340d0ba0d`; One smooth unchanged original row makes every prescribed finite list of separate horizon risks initially decrease; no integrated native counterexample |
+
+**CCR v1**, [compensated centered risk](notes/lag_compensated_centered_risk_has_a_signed_source.md), `776098ece4fbf838c51a286e64122c263dbc4543`, is an additional analytic candidate awaiting a separate written audit. Its nonnegative finite risk still has a signed source. Supporting numerical calibrations are diagnostics, not proof certificates.
+
+The `code/` and `results/` directories preserve the random probes and exact-kernel numerical calibrations, including unsuccessful searches. The analytic MSN/RPE proofs do not depend on the random searches. Generated Python caches are excluded.
 
 ## Inherited interfaces used
 
@@ -42,15 +68,21 @@ Every new note specifies which hypotheses and conditional native limits it uses.
 
 ## Current bottleneck and next actions
 
-The native signed dilation inequality CVP5 remains open. A common channel
-in hidden W is insufficient for observed F=X+tau W. Root tests the full
-age-plus-dilation terminal flow; the lag worker tests the centered current
-and source without removing their changed signs or fine cost. In parallel,
-the spatial and independent-route workers test actual-law communication and
-exact conditional fiber dispersion using genuine q dynamics. The special
-RVP representation cannot be substituted without proof.
+The native signed dilation inequality CVP5 remains open, with ROD now
+allowing an independent reference order. The full age/dilation terminal
+repair is completed and fails its required constant fine budget (GDF/NCM).
+The common spatial-output repair has the same actual-law obstruction.
+MSN/PCR/RPE rule out the specified static entropy source repairs, even with
+full product receivers; they do not establish the missing old-source
+chronology or low physical work.
 
-All coarse/fine faces, full physical/reference receiving tails, true stopped
+The next mathematical actions are true-time integration of CVP5 with the
+native field/work, a curvature-weighted multi-path communication estimate,
+and the averaged bad-fiber tail premise in BFT. These must concern the
+complete unchanged native law. The special RVP path representation,
+a stopped-front law, a singular fixed-time hitting trace, or a frozen
+prior cannot be substituted for it.
+
+All coarse/fine faces, full physical/reference receiving tails, true
 overshoots, native parameter order and original source marginals remain
-obligations. No arbitrary finite-prefix constant or frozen-prior result
-closes the target by itself.
+obligations. No arbitrary finite-prefix constant closes the target.

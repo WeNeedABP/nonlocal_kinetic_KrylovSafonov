@@ -1,0 +1,101 @@
+{
+  "observed_utc": "2026-11-15T15:50:23.988819+00:00",
+  "source_hashes": {
+    "CCR_v1": "776098ece4fbf838c51a286e64122c263dbc4543",
+    "KSR_v1": "b3c92373f04c223ea2f61f792bde3e2ff1847871",
+    "KLF_v1": "52d4fba40310d3071e370307ccd058ba784e9094"
+  },
+  "scope": "Floating-point diagnostics only; exact proofs are in CCR/KSR/KLF.",
+  "CCR": {
+    "I_minus": -0.8309956601706677,
+    "I_plus": -0.053094120547791224,
+    "exact_expression_limit": -0.12225957438484977,
+    "proved_coarse_upper_bound": -0.06366197723675814,
+    "positive_floor_checks": [
+      {
+        "a": 0.01,
+        "source_derivative_divided_by_a": -0.3626835120854813,
+        "quadrature_error_estimate": 1.2069634813247023e-10
+      },
+      {
+        "a": 0.003,
+        "source_derivative_divided_by_a": -0.27850334696482,
+        "quadrature_error_estimate": 2.916476521443406e-11
+      },
+      {
+        "a": 0.001,
+        "source_derivative_divided_by_a": -0.19859607009820407,
+        "quadrature_error_estimate": 2.3076585417159437e-10
+      }
+    ]
+  },
+  "KSR_tail": [
+    {
+      "x": 2.0,
+      "20_pi_squared_x_fourth_f": 0.9524457009871011,
+      "expected_limit": 1.0
+    },
+    {
+      "x": 5.0,
+      "20_pi_squared_x_fourth_f": 0.9921178835866047,
+      "expected_limit": 1.0
+    },
+    {
+      "x": 10.0,
+      "20_pi_squared_x_fourth_f": 0.9980192905938943,
+      "expected_limit": 1.0
+    },
+    {
+      "x": 30.0,
+      "20_pi_squared_x_fourth_f": 0.9997795837052549,
+      "expected_limit": 1.0
+    },
+    {
+      "x": 100.0,
+      "20_pi_squared_x_fourth_f": 0.9999801590725186,
+      "expected_limit": 1.0
+    }
+  ],
+  "KLF_ballistic": [
+    {
+      "epsilon": 0.1,
+      "J3_over_epsilon": 0.31872413654083637,
+      "J4_over_epsilon": 0.31831000981657226,
+      "J4_prime": 0.3182997462885659,
+      "expected_limit_for_previous_three": 0.3183098861837907,
+      "A_LK_over_H_at_zero_floor": -1.0000644876233222,
+      "expected_ratio_limit": -1.0,
+      "quadrature_error_estimate_for_vector": 1.0650896593827025e-13
+    },
+    {
+      "epsilon": 0.03,
+      "J3_over_epsilon": 0.3183471235350854,
+      "J4_over_epsilon": 0.3183101630083836,
+      "J4_prime": 0.3183108096450228,
+      "expected_limit_for_previous_three": 0.3183098861837907,
+      "A_LK_over_H_at_zero_floor": -0.999995937065703,
+      "expected_ratio_limit": -1.0,
+      "quadrature_error_estimate_for_vector": 9.238703072000157e-15
+    },
+    {
+      "epsilon": 0.01,
+      "J3_over_epsilon": 0.31831394363548704,
+      "J4_over_epsilon": 0.3183099031540567,
+      "J4_prime": 0.3183099484300165,
+      "expected_limit_for_previous_three": 0.3183098861837907,
+      "A_LK_over_H_at_zero_floor": -0.9999997155227702,
+      "expected_ratio_limit": -1.0,
+      "quadrature_error_estimate_for_vector": 3.517377098223509e-15
+    },
+    {
+      "epsilon": 0.003,
+      "J3_over_epsilon": 0.31831024709472483,
+      "J4_over_epsilon": 0.31830988681734423,
+      "J4_prime": 0.3183098885766882,
+      "expected_limit_for_previous_three": 0.3183098861837907,
+      "A_LK_over_H_at_zero_floor": -0.9999999889457158,
+      "expected_ratio_limit": -1.0,
+      "quadrature_error_estimate_for_vector": 1.2039688221937022e-15
+    }
+  ]
+}

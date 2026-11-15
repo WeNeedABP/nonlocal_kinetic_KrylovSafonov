@@ -13,7 +13,7 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. A new authorized 10-hour
 - Fixed deadline: **2026-11-16 00:37:22 UTC** (01:37:22 Europe/Berlin).
 - The explicit newly authorized `PROJECT_WINDOW_BUDGET: 10 hours` controls the repeated four-hour prose. Keep this deadline fixed across resumptions of THIS run; prior windows are historical.
 - Available capabilities: filesystem, computation, selected GitHub connector, primary-source web retrieval, clock, and three parallel mathematical workers. No background continuation after the final response is promised.
-- Root owns shared navigation and publication. Workers own distinct new notes and requested reviews. The first mathematical milestone is being prepared for publication; no commit or push of this run has yet been reported as complete.
+- Root owns shared navigation and publication. Workers own distinct new notes and requested reviews. First milestone committed and pushed non-forcibly to main as `dd98c90d034dacf8478df7f874364e3b306aac2a`, tree `0030b1ad127ea40a27988a8c26b571030c62dc68`; remote head and all 6,607 resulting entries were verified at 15:19:11 UTC. All 6,580 baseline entries were preserved except the five intended navigation updates; 27 files were added. The local exact commit/tree and origin/main now agree. Subsequent active work is not included until the next publication.
 
 ## Authority and contract
 
@@ -30,30 +30,36 @@ The full prior checkpoint is preserved in [inherited/checkpoint.md](research/202
 - FVC/FST/OBV identify exact conditional-fiber dispersion and the combined source substitution/transport trace. RFD gives positive dispersion for one genuine singular RVP law on specified old-source strips. BFL/BFM show why the old-bit witness is suppressed by its own spatial fidelity; the unmarked witness and synchronized derivative trace remain open.
 - MCF/PCL delimit the cost-gated source alternative: complete fine budget is proved for the specified population, but acceptance vanishes on a long central range. GGP/CGL/CGQ/SGL are frozen-prior obstructions, not target counterexamples. No generic spread-to-amplitude shortcut is available.
 
-## New supported progress at the first milestone
+## Supported progress in this window
 
-The [15 November index](research/2026-11-15-continuation/SOURCE_INDEX.md) contains exact candidate/audit bindings. Read the actual proof before using a summary. Written checks are not formal verification.
+The [15 November index](research/2026-11-15-continuation/SOURCE_INDEX.md)
+binds current proofs to exact Git blobs and written audits. Read the proof
+before using its summary. Written reviews are not formal verification.
 
-- LFT completely identifies the fixed-time lag current and actual horizon faces; its telescope is equivalent to the inherited missing signed reaction, not a proof of it.
-- PNR retains native fine/source/physical interfaces after exact parent normalization and derives the coefficient-one E_1 logarithmic clock. Its terminal dilation is still open.
-- KCO proves a genuine conservative probability-convolution evolution for the infinite critical kernel. The full generator is the stable core plus a resolvent jump mixture of rate 1/a. Its coevolving velocity terminal retains the exact parent marginal, source floor, displacement bound and constant native fine budget. The terminal evolution is paid by the same coefficient-one clock. KCO v2 has a scope-specific root audit; Section 9 was collaboratively derived, as disclosed there.
-- CVP transfers the complete original physical RKP/RKR estimate to the fixed ground g/Z_* and isolates one sufficient signed-prefix inequality, CVP5. Independent audit is requested. No common observed-F transition is inferred from the hidden-W bridge.
-- COF proves an unavoidable logarithmic fine-prefix cost for the genuinely common spatial-output bridge under its explicit compact two-color mass premise. The velocity fine estimate cannot be transferred to that bridge.
-- FPI gives conditional physical occupation integrability from exact velocity-fiber dispersion, with explicit moment hypotheses. OPF/BFP/QPF give quantitative immutable-label communication for the same special RVP product embedding, including original grounds and all tails. The Student label-risk exponent is sigma/(6+4sigma), not a target Holder exponent.
-- NCD is a new unconfined centered-discrimination candidate awaiting independent audit. Its source has no universal sign and its separated spatial-bit example has logarithmic fine growth. It cannot borrow the finite Brier fine budget.
+- KCO proves conservative probability-convolution evolution of the infinite critical kernel and its full stable-plus-resolvent generator. CVP, now audited, transfers the original physical current to the coevolving velocity bridge. ROD independently chooses reference order beta and physical order sigma with the correct age schedule and coefficient-one logarithmic clock. CVP5 remains unproved.
+- LFT identifies every fixed-time lag and true horizon face. PNR gives exact parent normalization with the same critical clock. Neither telescope nor normalization closes dilation.
+- COF/GDF prove that a common spatial-output bridge and the completed full age/dilation terminal repair incur an unacceptable logarithmic fine-prefix cost. NCM verifies their compact-color mass premise for the actual complete unstopped native population using the full even-row maximal estimate. These are failed observation repairs, not target counterexamples.
+- NCD is audited: centered unconfined discrimination is finite under its logarithmic moment premise and contracts in reference age, but its source is signed and its fine growth differs. CCR is a further candidate awaiting separate review.
+- KSR/KLF rigorously exclude the proposed pointwise full kinetic-semigroup residual bounds at the stated contrasts, including any fixed lower-age-face payment in KLF. They do not refute a native signed integral estimate.
+- MSN proves a negative Shannon source derivative for every dimension and reference order. PCR retains it under a full product receiver and frozen spatial readability. RPE covers the stated proper losses with locally uniform regularly varying curvature exponent below two. These do not realize native old-source chronology or low full work; no classical PDE counterexample is asserted.
+- FPI/BFT give conditional compensated-integrability criteria with exact fiber and moment premises. OPF/BFP/QPF/LSD establish rigidity, quantitative label communication and spatial occupation for the special RVP product representation; no arbitrary-native-law transfer is proved. TFO/SFD/THC identify scoped barriers to fixed-time minorization, uniform stopped-fiber dispersion and finite-horizon covariance cancellation.
 
 ## Active mathematical actions and exact open obligations
 
-1. Root: audit and complete the fixed-ground physical transfer, then derive the FULL age-plus-dilation terminal coevolution. Check the parent normalizer, hidden-X dependence, and actual fine budget before using any favorable channel sign. The exact missing native inequality is CVP5 (equivalently the inherited signed terminal reaction at its own experiment).
-2. Lag worker: probe the full centered physical current and signed source in NCD; retain global centering and every original receiver. Review CVP separately.
-3. Spatial worker: test robustness of finite-box label communication for genuine original q through finite-radius jump blocks and martingale control. Dependence of residual paths on original initial V and X is an explicit obstacle.
-4. Independent worker: derive or refute exact conditional velocity-fiber dispersion using native martingale/moment identities, with no Markov projection or unproved same-law comparison.
+1. Lag worker: derive a true-time signed CVP5 estimate using the same actual native field, fidelity, complete original work and full receivers. ROD allows a convenient reference order but changes no physical law.
+2. Spatial worker: seek a curvature-weighted multi-path communication estimate that pays the exact crossing/rank/Lipschitz-modulus tradeoff. QBT's power/log loss and SHT's singular transverse hitting component are already checked barriers; small residual oscillation alone is insufficient.
+3. Independent worker: derive the actual averaged bad-fiber tail required by BFT from native work, rather than imposing uniform conditional dispersion or transferring the special independent-initial-velocity representation.
+4. Root: verify these interfaces and seek a native time-integrated analytic estimate; maintain exact proofs, source bindings and complete-tree publications. The second checked bundle is being published, not a final checkpoint.
 
-No complete candidate exists. Any solution claim requires a whole-target audit, including bounded classical solutions, arbitrary measurable rows, the Euclidean conclusion and all quantifiers. Historical notes and their exact supporting arguments remain untouched.
+The immediate executable action is a finite true-time identity or coercive
+estimate for CVP5, or a quantified native fiber/communication lemma whose
+right side is paid by the established work budget. More static score
+variants do not address this missing chronology.
 
-## Next executable action
-
-Write the age-plus-dilation generator and its backward terminal equation for the coevolving velocity observation. Determine whether its transported parent normalizer supplies a favorable native source/clock or merely moves the same spatial flux. Independently test the native exact-fiber premise rather than extending the special frozen representation by assumption.
+No complete candidate exists. A solution claim requires a whole-target
+audit, including bounded classical solutions, arbitrary measurable rows,
+all velocity tails, the Euclidean conclusion and every quantifier.
+Historical notes and their supporting arguments remain untouched.
 
 ## Exact target (unchanged)
 
