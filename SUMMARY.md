@@ -41,6 +41,18 @@ The immediate obligations are CVP's signed terminal dilation, or a genuine nativ
 
 The current work therefore returns to native time structure: the signed CVP5 prefix, curvature-weighted multi-path communication, and the averaged BFT fiber premise. Every result and its exact review binding is in the current index. No complete target candidate exists.
 
+### Third milestone: actual spatial increments and recorded jumps
+
+**BSA** compares a true postbirth trajectory with its deterministic ballistic flight, paying velocity alignment by the existing conditional curvature potential. It retains exactly the spatial square-root increment of the same positively averaged field, at the same actual final velocity. **BSL** expands that average into an explicit all-dimensional common source kernel. Its exact native ledger is `c_src<=C d_birth+C(X_0+X_1)`; the actual spatial increment is now the isolated obligation. **BPO** also gives a d=1 coarea floor for unsmoothed ballistic tests. **NMO** proves the small-scale natural velocity maximal bound uniformly over every starting velocity. **PAM** shows that positive reference-age mixing enlarges the source floor and its paid work coefficient in the same proportion; its mixed spatial remainder remains explicit.
+
+**CPF** constructs a polynomial fine classifier under compact parent positions, including the complete velocity and Gaussian tail payment. **OST** proves that the original old population has polynomial spatial annular tails even with final velocity in a fixed compact: one genuine large jump creates the excursion and a second returns the velocity. Every original future mark remains present. **PTE** uses those tails to refute CPF's literal positive polynomial-envelope tail gate, with `log T_n >= (2d/beta)n log n-O(n)`. This does not prove divergence of optimal polynomial risk.
+
+**LHP v3** instead records the finite actual postbirth large-jump history and subtracts its known ballistic contribution. A literal compact birth-position/time gate and exponential first receiver are the only thinnings; all later natural paths and exits remain unchanged. The corrected phase has uniform exponential moments, conditional polynomials are dense, the source history is empty for both colors, and the bounded large-record current is paid. **UPA v2** strengthens density to uniform finite-degree approximation over the whole native family at each fixed positive observation noise, so the degree may be chosen before the native limit. It also proves why uniformity as that noise vanishes cannot be inferred from exponential moments alone.
+
+**NAC** then bounds the complete small natural current, including canonical drift, by `C[1+(tau/epsilon)^sigma]E_N`, independently of polynomial degree and history. It uses the opposite-translate inequality for the full auxiliary noise and the ORIGINAL even row. The resulting actual communication lower bound is `c exp(-C epsilon^-sigma)`; with epsilon=e^-M it is too weak to contradict the constant fine-prefix budget. A changing covariance must retain its added observation generator. The same-target solution remains open.
+
+All of these statements have version-specific written reviews in the current source index. The remaining native obligations are the signed CVP5 dilation, BSL10's spatial increment, a useful improvement of the recorded-jump fine clock, or an admissible classical counterexample under one common row. The investigation is still active within its fixed 10-hour window.
+
 ## 14 November continuation
 
 ### Final-window refinements: spatial labels, mixed risk and exact matching

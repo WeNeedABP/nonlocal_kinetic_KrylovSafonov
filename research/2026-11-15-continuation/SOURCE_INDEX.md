@@ -53,6 +53,25 @@ These results do not settle the target. In particular static source-sign failure
 
 The `code/` and `results/` directories preserve the random probes and exact-kernel numerical calibrations, including unsuccessful searches. The analytic MSN/RPE proofs do not depend on the random searches. Generated Python caches are excluded.
 
+## Third checked bundle: original spatial increments and recorded jumps
+
+| ID | Exact source and Git blob | Review and precise scope |
+|---|---|---|
+| BSA v1 | [Actual age-averaged alignment](notes/spatial_age_averaged_velocity_alignment_and_remaining_position_increment.md), `de6a219ccfe3f6e143b45888a8a9f766393c4534` | [Review](audits/alternate_audit_age_averaged_velocity_alignment.md), `79dbd0e33771aa703dc49e4e7f505740f75c7c05`; actual velocity mismatch paid by ordinary conditional future curvature; same-field spatial root increment retained |
+| BPO v1 | [Product source-time overlap](notes/spatial_product_source_time_overlap_and_forced_native_position_debit.md), `384988fe8e6ae5c421d1a614f4f1ebe8cb73b982` | [Review](audits/alternate_audit_product_source_time_ballistic_overlap.md), `042d88190d9e9a1517be0ae3867457eaa7a1e54e`; d=1 coarea floor for unsmoothed ballistic tests; no actual-future density |
+| BSL v1 corrected | [All-dimensional source floor](notes/spatial_all_dimensional_ballistic_source_floor_for_the_same_smoothed_field.md), `bcd35c4f6fb5c09314a1252887a9dc293855616a` | [Review](audits/alternate_audit_all_dimensional_smoothed_ballistic_source_floor.md), `6cf999ee0368e71f8fe330b76bd2d2e7eb2d69da`; exact first-product lift and native ledger `c_src<=C d_birth+C(X_0+X_1)`; BSL10 remains unpaid |
+| NMO v1 | [Uniform natural small-scale maximal estimate](notes/alternate_natural_small_scale_maximal_bound_uniform_in_velocity.md), `59ed9f40f7a93c23bfb906d97918acde30c1ba57` | [Review](audits/spatial_audit_natural_uniform_small_scale_maximal_bound.md), `6ff1f16a2c44167c7f993096f1ebc6358f2e14d4`; full natural canonical drift, every starting velocity, radii at most one; no macroscopic uniformity claimed |
+| PAM v1 | [Positive reference-age calibration](notes/spatial_positive_reference_age_mixture_has_no_source_work_gain.md), `432badb52acb2ab74ab200d185456543ab4dda74` | [Review](audits/root_audit_positive_reference_age_source_work_calibration.md), `ac33821f7723124adad9170b85d1129ad751ac33`; separated-source kernel and exact source/work ratio; actual mixed increment remains |
+| CPF v1 | [Compact-parent polynomial fine gate](notes/lag_compact_parent_polynomial_fine_approximation_and_its_native_tail_gate.md), `d1270639a0d174f3f426333ec7afe93c6d728c79` | [Review](audits/alternate_audit_compact_parent_polynomial_fine_approximation.md), `ed29bbf251b7fe10b59c0289f8e66434b81695da`; conditional compact-parent approximation checked; its proposed native positive tail-envelope premise is subsequently refuted by PTE |
+| OST v1 | [Old spatial tails with compact final velocity](notes/original_old_source_spatial_tails_survive_endpoint_velocity_weights.md), `3bd49074f5e5ad1b9a9618480194cf3369b96b99` | [Review](audits/alternate_audit_original_old_source_spatial_tails.md), `6328b109ead3782cebed9bb2d480ae16cd1e1e27`; exact two-large-jump lower bound in the original full smooth native law, uniform annular tail of order `R^(-d-2sigma)` |
+| PTE v1 | [Positive polynomial-envelope gate fails](notes/native_spatial_tails_exclude_the_positive_polynomial_envelope_gate.md), `ee596a6e2816ef48dd476149fdf95ae5e963a174` | [Review](audits/alternate_audit_positive_polynomial_tail_envelope_obstruction.md), `cad9c4f5f9b19df08f990f5fa2df2750f1b0a2df`; actual envelope growth `log T_n>=(2d/beta)n log n-O(n)`; no conclusion about optimal polynomial risk |
+| LHP v3 | [Recorded jumps and corrected exponential moments](notes/lag_observing_large_jumps_restores_polynomial_density_but_loses_the_uniform_current.md), `47f27f763fd1cfae249dba6c43cf58dc963b0416` | [Review](audits/root_audit_recorded_large_jumps_and_conditional_polynomial_density.md), `16718d90e00fdd0469032f2fefd5356a1bfadad7`; explicit causal compact first-birth gate, all future marks, conditional polynomial density, positive source and complete history ledger; fixed-degree domination retained |
+| UPA v2 | [Uniform conditional polynomial approximation](notes/uniform_conditional_polynomial_approximation_after_fixed_observation_noise.md), `29433953709252fc1a67ea7e8d7bee506d733545` | [Review](audits/alternate_audit_uniform_conditional_polynomial_approximation.md), `435a0f0253b407a841c2d5f42fafb8f1f83151d4`; one degree before native limits at each fixed positive Gaussian floor; explicit failure of noise-to-zero uniformity |
+| NAC v1 | [Noise-averaged complete small-current bound](notes/lag_noise_averaging_bounds_the_small_current_at_a_power_cost_in_the_fixed_floor.md), `c9b0b816d5b5c5f0eb01eca99861205b1e8a981f` | [Collaborative root check](audits/root_audit_noise_averaged_small_current_and_its_clock.md), `4003248c562799f0e594b1c527de7b002f9f3d6b`; degree-independent rate `C[1+(tau/epsilon)^sigma]`, original even pairing and natural drift; resulting fine-floor clock insufficient |
+
+LHP v1/v2 and UPA v1 are preserved in `versions/`. These are auxiliary
+results or calibrated method obstructions; none proves or refutes the target.
+
 ## Inherited interfaces used
 
 The exact original references remain in the [14 November index](../2026-11-14-continuation/SOURCE_INDEX.md).
@@ -61,7 +80,7 @@ RKP `d2e192bdf1acc218c770f314434f07260a7b53a8`,
 RKR `bab46f6afa2c623590d1bcb012530cd2bbad71a4`,
 IAG v2 `307e76b86c07e61a57a6605420b1705007251734`,
 RFM `1951095a5668be709884e1e06e2d21cfcbed7d55`,
-JBP `8435117a14ed78899841d99957ccb64c3d01d5e1`,
+JBP `8435117a14ed78899841d99957ccb64c3d01d5e1d`,
 RVP `84fecb4a1221fbe7e15d40527bbe12e2fd4581a1`, and
 RLO `26b7c0f7d7e7a2b22dad4939a4993b34905bcac7`.
 Every new note specifies which hypotheses and conditional native limits it uses.
@@ -77,11 +96,17 @@ full product receivers; they do not establish the missing old-source
 chronology or low physical work.
 
 The next mathematical actions are true-time integration of CVP5 with the
-native field/work, a curvature-weighted multi-path communication estimate,
-and the averaged bad-fiber tail premise in BFT. These must concern the
-complete unchanged native law. The special RVP path representation,
-a stopped-front law, a singular fixed-time hitting trace, or a frozen
-prior cannot be substituted for it.
+native field/work, a signed payment of BSL10's exact same-field spatial
+increment, and a native-compatible improvement of NAC's complete noise
+clock. BFT's averaged bad-fiber premise remains open. The independent
+route also tests the classical realization and joint-terminal conditional
+translation gate for ONE common smooth outgoing row. Two different rows
+glued only after singular limits cannot be substituted for that requirement.
+
+These actions must retain the complete unchanged native law or explicitly
+justify a new actual-law transformation. The special RVP path representation,
+a stopped-front law, a singular fixed-time hitting trace, a weak diffusion
+limit, or a frozen prior cannot be substituted for the remaining obligation.
 
 All coarse/fine faces, full physical/reference receiving tails, true
 overshoots, native parameter order and original source marginals remain

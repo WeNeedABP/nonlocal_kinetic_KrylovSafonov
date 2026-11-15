@@ -13,7 +13,7 @@ PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. A new authorized 10-hour
 - Fixed deadline: **2026-11-16 00:37:22 UTC** (01:37:22 Europe/Berlin).
 - The explicit newly authorized `PROJECT_WINDOW_BUDGET: 10 hours` controls the repeated four-hour prose. Keep this deadline fixed across resumptions of THIS run; prior windows are historical.
 - Available capabilities: filesystem, computation, selected GitHub connector, primary-source web retrieval, clock, and three parallel mathematical workers. No background continuation after the final response is promised.
-- Root owns shared navigation and publication. Workers own distinct new notes and requested reviews. First milestone committed and pushed non-forcibly to main as `dd98c90d034dacf8478df7f874364e3b306aac2a`, tree `0030b1ad127ea40a27988a8c26b571030c62dc68`; remote head and all 6,607 resulting entries were verified at 15:19:11 UTC. All 6,580 baseline entries were preserved except the five intended navigation updates; 27 files were added. The local exact commit/tree and origin/main now agree. Subsequent active work is not included until the next publication.
+- Root owns shared navigation and publication. Workers own distinct new notes and requested reviews. First milestone committed and pushed non-forcibly to main as `dd98c90d034dacf8478df7f874364e3b306aac2a`, tree `0030b1ad127ea40a27988a8c26b571030c62dc68`; remote head and all 6,607 resulting entries were verified at 15:19:11 UTC. All 6,580 baseline entries were preserved except the five intended navigation updates; 27 files were added. The local exact commit/tree and origin/main now agree. Second milestone committed and pushed non-forcibly as `583d20daf997e4f3030d46d25336d2e9e1edc01a`, tree `24aa69e247615efb8ef214050ccd8a89f9fac3d6`; remote head and all 6,651 files were verified at 16:18:57 UTC. It adds 44 files and updates only four navigation files from the first milestone. Local HEAD and origin/main agree; later active work remains pending until the next publication.
 
 ## Authority and contract
 
@@ -43,18 +43,23 @@ before using its summary. Written reviews are not formal verification.
 - KSR/KLF rigorously exclude the proposed pointwise full kinetic-semigroup residual bounds at the stated contrasts, including any fixed lower-age-face payment in KLF. They do not refute a native signed integral estimate.
 - MSN proves a negative Shannon source derivative for every dimension and reference order. PCR retains it under a full product receiver and frozen spatial readability. RPE covers the stated proper losses with locally uniform regularly varying curvature exponent below two. These do not realize native old-source chronology or low full work; no classical PDE counterexample is asserted.
 - FPI/BFT give conditional compensated-integrability criteria with exact fiber and moment premises. OPF/BFP/QPF/LSD establish rigidity, quantitative label communication and spatial occupation for the special RVP product representation; no arbitrary-native-law transfer is proved. TFO/SFD/THC identify scoped barriers to fixed-time minorization, uniform stopped-fiber dispersion and finite-horizon covariance cancellation.
+- BSA/BSL now give a checked actual-law velocity alignment and an all-dimensional positive ballistic source floor for the SAME averaged Bellman field. The exact ledger is `c_src<=C d_birth+C(X_0+X_1)`. BSL10's nonnegative spatial square-root increment at the actual final velocity remains unpaid. BPO retains a separate d=1 unsmoothed coarea floor. NMO gives the small-scale natural maximal bound uniformly over all starting velocities; PAM proves that positive reference-age mixing has the same source/work scale.
+- CPF proves compact-parent polynomial fine approximation. OST proves uniform two-large-jump old spatial tails with compact final velocity under the complete original law; PTE uses them to refute the proposed fixed-compact positive polynomial-envelope gate. These do not refute optimal polynomial risk or the target.
+- LHP v3 keeps a literal compact first-birth gate and exponential receiving thinning, reveals every actual later large jump, and corrects only its known ballistic contribution. The full natural continuation is unchanged; corrected phase has exponential moments and conditional polynomials are dense. UPA v2 makes approximation uniform over native rows/history laws at each fixed positive Gaussian floor, with degree chosen before native limits. NAC gives a complete degree-independent small-current bound `C[1+(tau/epsilon)^sigma]E_N`, but the resulting lower floor is only `c exp(-C epsilon^-sigma)`. For epsilon=e^-M this cannot contradict the constant fine budget. These results and their exact audits are in the current index.
 
 ## Active mathematical actions and exact open obligations
 
-1. Lag worker: derive a true-time signed CVP5 estimate using the same actual native field, fidelity, complete original work and full receivers. ROD allows a convenient reference order but changes no physical law.
-2. Spatial worker: seek a curvature-weighted multi-path communication estimate that pays the exact crossing/rank/Lipschitz-modulus tradeoff. QBT's power/log loss and SHT's singular transverse hitting component are already checked barriers; small residual oscillation alone is insufficient.
-3. Independent worker: derive the actual averaged bad-fiber tail required by BFT from native work, rather than imposing uniform conditional dispersion or transferring the special independent-initial-velocity representation.
-4. Root: verify these interfaces and seek a native time-integrated analytic estimate; maintain exact proofs, source bindings and complete-tree publications. The second checked bundle is being published, not a final checkpoint.
+1. Lag worker: improve the complete recorded-jump small current beyond NAC's fixed-noise power cost, retaining the generator added by any changing covariance and every source face. CVP5 remains an alternative exact signed-current target.
+2. Spatial worker: derive a signed native transport/parameter identity that pays BSL10's SAME-field spatial square-root increment. PAM excludes only a free gain from positive reference-age mixing. Existing high-rate reset diffusion limits give weak convergence, not the missing strong varying-decoder trace.
+3. Independent worker: continue the actual BFT fiber/occupation problem and test whether one common smooth outgoing row can yield a genuine classical counterexample via its joint terminal conditional translation law. Two different smooth rows glued only after a singular limit do not supply such a counterexample.
+4. Root: verify these interfaces and seek a native time-integrated analytic estimate; maintain exact proofs, source bindings and complete-tree publications. The second checked bundle is published; the next checked bundle is being prepared. This remains an active checkpoint, not the end of the research window.
 
-The immediate executable action is a finite true-time identity or coercive
-estimate for CVP5, or a quantified native fiber/communication lemma whose
-right side is paid by the established work budget. More static score
-variants do not address this missing chronology.
+The immediate executable action is a signed actual-time estimate for
+BSL10 or the complete changing-noise version of LHP/NAC, with a useful
+fine clock. A distinct action is the joint terminal conditional-TV
+test under one common smooth outgoing row. More static score variants,
+weak diffusion limits, or unaudited singular-law substitutions do not
+address these precise remaining interfaces.
 
 No complete candidate exists. A solution claim requires a whole-target
 audit, including bounded classical solutions, arbitrary measurable rows,
