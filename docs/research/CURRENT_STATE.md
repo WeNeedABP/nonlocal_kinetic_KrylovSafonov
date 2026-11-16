@@ -1,3 +1,42 @@
+# Third evening milestone — 16 November 2026
+
+Target v1 remains **UNRESOLVED**. Fixed deadline: **17 November 2026
+05:39:07 UTC**. Two bundles are published and verified through
+`59a6d4e15277688d754535e72f53d01667b795a5`; this milestone preserves
+further reviewed results while the same research window continues.
+
+NET26 removes the entropy floor from the native binary current. Its new
+full-tail bound uses original mass and the Student ground, and its
+martingale payment is C d_j log(e^2/d_j). The resulting complete signed
+current transfer is uniform in spatial blur. BWT/JET prove related
+variance and fixed smooth joint-entropy transfers; APC shows an exact
+actual-law cancellation that prevents separating the mixed carriers.
+The incoming source/ordinary-posterior trace remains an explicit gap.
+
+DPF/WPG give a positive Sobolev gain for a literal product-forcing
+reference kinetic map above beta>sigma/(1+sigma). PTS proves the beta=1
+power threshold is sharp for that map. The actual HVR remainder and
+propagator do not inherit the product hypothesis. TCS/ACF retain all
+correlated clocks at every fixed outgoing-phase Fourier interaction
+order, but their order growth does not provide an amplitude sum.
+
+FSE/PGE separate finite-group Shannon entropy from maximum-cell mass.
+SSC checks that the inherited shell construction closes to one actual
+singular stationary law compatible with LMS's strict entropy deficit.
+FIM proves that a full future increment path can decode a genuinely
+fresh receiver even for a smooth full row; it also verifies endpoint
+moment nondegeneracy for an explicit independent spatial-density source
+class. This isolates the stronger Borel-subset domination still needed
+for arbitrary native old sources.
+
+Exact versions, source dependencies, limitations and independent written
+reviews are in the current source index. The next work is the actual
+source entropy trace, conditional endpoint moment domination, and the
+exact product-reset commutator. None is replaced by a snapshot or an
+auxiliary future law.
+
+---
+
 # Second evening milestone — 16 November 2026
 
 Target v1 remains UNRESOLVED; the fixed deadline remains **17 November

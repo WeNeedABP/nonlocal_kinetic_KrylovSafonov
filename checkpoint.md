@@ -1,8 +1,8 @@
 # Research checkpoint — active evening continuation, 16 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
-10-hour window is ACTIVE. The first reviewed bundle was published and
-verified; a second mathematical milestone is being preserved. This is
+10-hour window is ACTIVE. Two reviewed bundles were published and
+verified; a third mathematical milestone is being preserved. This is
 not a claim that the budget elapsed or that the target is resolved.
 
 ## Execution, repository and preservation
@@ -22,7 +22,7 @@ not a claim that the budget elapsed or that the target is resolved.
 - Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
 - This newly authorized ten-hour window governs residual four-hour wording.
   Keep this deadline fixed across resumptions of THIS run.
-- Latest observed clock: **2026-11-16 20:47:55 UTC**, elapsed **1:08:48**.
+- Latest observed clock: **2026-11-16 21:47:28 UTC**, elapsed **2:08:21**.
   This is measured wall time, not a claim of ten hours or active CPU time.
 - Shell, files, primary web sources, GitHub connector, clock and three
   workers are available. There is no claimed platform boundary or promised
@@ -34,7 +34,12 @@ not a claim that the budget elapsed or that the target is resolved.
   `16301b295e760ae350bf4e63ce4bde0ea6bd36ca`, all 7,068 paths checked,
   no unexpected changes or deletions. The exact receipt is
   `research/2026-11-16-evening-continuation/outputs/publication_01.json`.
-  Second publication is pending at these checkpoint bytes.
+  Second publication was verified at 20:53:55 UTC:
+  `59a6d4e15277688d754535e72f53d01667b795a5`, tree
+  `2696536fcd71e195ac83923ec412d5245f86a7b3`; all 7,102 resulting
+  paths checked with no unexpected changes or deletions. Receipt:
+  `research/2026-11-16-evening-continuation/outputs/publication_02.json`.
+  Third publication is pending at these checkpoint bytes.
 
 ## Exact authority and contract
 
@@ -141,6 +146,60 @@ This is a literal product snapshot, not a propagated-law theorem. Finite
 torus stationary-flux diagnostics remain numerical probes, not proofs
 or continuous kinetic counterexamples.
 
+## Third mathematical milestone
+
+All claims below have frozen versions and separate written reviews in the
+current source index. The exact target remains unresolved.
+
+- **NET26, CHECKED native auxiliary theorem:** unregularized binary entropy
+  current transfer, uniform in every positive spatial blur. A new full-tail
+  entropy flux bound uses original mass and the Student ground, with no
+  original velocity moment. Native full entropy work is at most
+  C d_j log(e^2/d_j), giving signed weak-current error at most
+  C d_j^(sigma/(1+sigma)) log(e^2/d_j). The same actual first cohort,
+  immutable tag and harmonic future reward are retained. Incoming external
+  birth traces, separate carriers and noisy spatial fidelity remain open.
+- **BWT/JET, CHECKED native auxiliary identities:** full-tail variance and
+  fixed C3 joint-entropy transfers hold uniformly in blur for complete
+  signed currents. BWT retains the true first-source term; JET retains
+  the full Hessian contraction. APC gives exact opposite nonzero mixed
+  summands cancelling in an actual full stable product-born law, so a
+  vanishing sum cannot be used as separate carrier control.
+- **DPF/WPG, CHECKED conditional reference-map estimates:** literal product
+  forcing with a spatial beta-Frostman carrier has spatial Sobolev gain
+  below (beta-sigma/(1+sigma))/2; WPG retains the terminal Student ground
+  and exact natural-generator interface. The exact HVR reset commutator
+  has additional transport terms and its propagated remainder is not
+  product. PTS proves the beta=1 strict-exponent threshold is sharp for
+  the reference forcing map, even for fixed positive row bounds.
+- **TCS/ACF, CHECKED proper-class coefficient estimates:** the actual
+  outgoing-phase Fourier word has third-order dyadic cost
+  C(1+log N)^2/N and every fixed K has cost
+  C^K(K+1)^A(K+log N)^(K-1)/N. Correlated adaptive-clock bands are retained
+  until Holder and backwards label/band summation. The resulting Sobolev
+  majorant grows like C_s^K poly(K) sqrt((K-1)!), so it does not sum any
+  fixed nonzero amplitude. An ordered physical-scale gain remains open.
+- **FSE/PGE/SSC, CHECKED entropy scope:** every finite-group stationary
+  law obeys the LMS entropy ceiling. A product-flip example computes an
+  exact Shannon benchmark and separates it from a maximum-cell exponent.
+  The inherited fixed-circle shell law genuinely closes to one actual
+  singular stationary law; its LMS deficit remains compatible with that
+  singularity. These are nonkinetic scope checks, not target counterexamples.
+- **FIM, CHECKED actual-law source analysis:** an explicit full-tail smooth
+  scalar row lets its entire future increment path decode the fresh
+  receiver, by the inherited GFE activity-count mechanism. The same law
+  still has a uniformly positive actual endpoint moment matrix when the
+  independent spatial birth density has a bounded positive plateau.
+  General singular or position-dependent source laws do not satisfy that
+  premise automatically; the needed Borel-subset domination is stated.
+
+The finite-cycle LP sweep attempted its 24 preplanned cases. All point
+LPs reported floating optima; 23 entropy searches completed, while the
+last kept three successful seed solves before a 90-second LP timeout.
+The original 19-case partial, resumed output, flux arrays, residuals and
+unknown original process-exit reason are preserved. No numerical solver
+remains running, and no exact/global entropy optimum is asserted.
+
 ## Active obligations and concrete actions
 
 1. **Native terminal information:** derive a same-law estimate using actual
@@ -158,12 +217,14 @@ or continuous kinetic counterexamples.
    in its block contraction. Repeating that perturbative argument at full
    discrepancy does not close it.
 
-NEXT_ACTION: test the two-color full-tail pressure/source identity against
-the actual repeated-product-source population, retaining the Borel-carrier
-commutator. Check product-source slope averaging at the exact stable mark
-order and seek a native work cancellation beyond arbitrary snapshots.
-In parallel, test whether LMS26's conditional bounds yield a stronger
-actual occupation estimate, without substituting auxiliary copied laws.
+NEXT_ACTION: use NET's same-law entropy work to test the exact incoming
+source/ordinary-posterior logarithmic trace and HEB7/LBE15. In parallel,
+seek actual conditional velocity-cone domination on every Borel subset
+of an open old-source region, retaining singular spatial births and
+position-dependent feedback. Check whether the HVR product-reset
+commutator can use DPF/WPG without replacing its actual propagator.
+The Fourier branch seeks an ordered PHYSICAL-SCALE summation gain;
+the raw time simplex and all-fixed-order estimate do not supply it.
 
 ALTERNATIVE_ACTION: an actual common-output communication estimate at
 arbitrary contrast. Preserve all partial results and explicit obstructions.

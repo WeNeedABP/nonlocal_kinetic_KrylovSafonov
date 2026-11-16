@@ -482,3 +482,221 @@ FILE: [versions/native_product_source_shear_averaging_and_stable_mark_cost_v1.md
 SOURCE_HASH: `2c03d3eb05def107765b3e4e00e99bf0ff0be097`
 
 SUMMARY: Exact superseded version preserved for review and correction provenance; use the current indexed source for status.
+
+## Third reviewed milestone
+
+Every CHECKED label below denotes the exact written scope of a separate review, not formal verification or a resolution of the unrestricted target.
+
+### BWT v1 — CHECKED at the stated scope
+
+FILE: [notes/challenge_two_color_pressure_and_uniform_native_weak_current_transfer.md](notes/challenge_two_color_pressure_and_uniform_native_weak_current_transfer.md)
+
+SOURCE_HASH: `3c8efae762f1364800c55472b0080414348be039`
+
+SUMMARY: Same-law full-tail variance and mixed-current transfer, uniform in blur, for the complete signed current; incoming source trace remains.
+
+READ_NEXT: [audits/fourier_audit_two_color_uniform_native_weak_current_transfer.md](audits/fourier_audit_two_color_uniform_native_weak_current_transfer.md), blob `d5efc86e2a0cbd22027762ed196ffa731610b87b`.
+
+### JET v1 — CHECKED at the stated scope
+
+FILE: [notes/challenge_joint_entropy_uniform_native_weak_transfer.md](notes/challenge_joint_entropy_uniform_native_weak_transfer.md)
+
+SOURCE_HASH: `e589ce2c243e2e7949ea9ba8f6a1624530b08c91`
+
+SUMMARY: Fixed C3 joint-entropy Hessian-current transfer; no singular entropy or separate-carrier bound is inferred.
+
+READ_NEXT: [audits/root_audit_actual_mixed_current_cancellation_and_joint_entropy_transfer.md](audits/root_audit_actual_mixed_current_cancellation_and_joint_entropy_transfer.md), blob `a6b2f384e150c2cd0f6714a928628ab5e0e9a672`.
+
+### APC v1 — CHECKED at the stated scope
+
+FILE: [notes/challenge_actual_product_birth_mixed_current_cancellation.md](notes/challenge_actual_product_birth_mixed_current_cancellation.md)
+
+SOURCE_HASH: `1f81c87bb7bae344c38c064ce73ea683d9b23600`
+
+SUMMARY: Actual full stable product-birth example with two opposite nonzero mixed carriers whose sum is exactly zero.
+
+READ_NEXT: [audits/root_audit_actual_mixed_current_cancellation_and_joint_entropy_transfer.md](audits/root_audit_actual_mixed_current_cancellation_and_joint_entropy_transfer.md), blob `a6b2f384e150c2cd0f6714a928628ab5e0e9a672`.
+
+### NET26 v1 — CHECKED at the stated scope
+
+FILE: [notes/root_unregularized_binary_entropy_current_transfer.md](notes/root_unregularized_binary_entropy_current_transfer.md)
+
+SOURCE_HASH: `e2a6dafda306a8d224565d8c3f4109178512939b`
+
+SUMMARY: Unregularized binary entropy current transfer; original-mass Student-tail estimate and same-native entropy work d log(1/d); after-birth complete-current scope.
+
+READ_NEXT: [audits/native_audit_unregularized_binary_entropy_current_transfer.md](audits/native_audit_unregularized_binary_entropy_current_transfer.md), blob `17889df9aad808715b5e2254a2e232c217e6f231`.
+
+### DPF v1 — CHECKED at the stated scope
+
+FILE: [notes/native_product_forcing_kinetic_duhamel_projection_gain.md](notes/native_product_forcing_kinetic_duhamel_projection_gain.md)
+
+SOURCE_HASH: `1edf8332b697796585f76f4aadda2016e786e186`
+
+SUMMARY: Reference kinetic Duhamel projection gain for literal product forcing with spatial Frostman exponent beta>sigma/(1+sigma).
+
+READ_NEXT: [audits/root_audit_product_forcing_and_weighted_reference_gain.md](audits/root_audit_product_forcing_and_weighted_reference_gain.md), blob `c42aefe13013cbefe6bcc94fb63feace384f44ff`.
+
+### WPG v1 — CHECKED at the stated scope
+
+FILE: [notes/native_weighted_product_duhamel_and_exact_ground_interface.md](notes/native_weighted_product_duhamel_and_exact_ground_interface.md)
+
+SOURCE_HASH: `5c5a8185c805bdb999c3d2bec025b4dd2cc00d3e`
+
+SUMMARY: Weighted reference projection gain, exact natural-ground conjugation and HVR commutator interface; actual nonproduct remainder is retained.
+
+READ_NEXT: [audits/root_audit_product_forcing_and_weighted_reference_gain.md](audits/root_audit_product_forcing_and_weighted_reference_gain.md), blob `c42aefe13013cbefe6bcc94fb63feace384f44ff`.
+
+### PTS v1 — CHECKED at the stated scope
+
+FILE: [notes/root_product_forcing_time_focus_sharpness.md](notes/root_product_forcing_time_focus_sharpness.md)
+
+SOURCE_HASH: `ffaf5a2850ba3231a2c8ad30ce0dc488b2dbbbaf`
+
+SUMMARY: Actual bounded positive forcing rows focus many short time windows, proving the beta=1 strict Sobolev power threshold sharp for the reference map.
+
+READ_NEXT: [audits/native_audit_product_forcing_time_focus_sharpness.md](audits/native_audit_product_forcing_time_focus_sharpness.md), blob `66b5ef80f40f787674bd7920d87d2270d34eeee3`.
+
+### TCS26 v1 — CHECKED at the stated scope
+
+FILE: [notes/fourier_third_interaction_joint_clock_packet_schur_bound.md](notes/fourier_third_interaction_joint_clock_packet_schur_bound.md)
+
+SOURCE_HASH: `094d76e2b37a50ce824fb5d25022ebdc122c27a1`
+
+SUMMARY: Correlated two-clock packet bound closes the exact third outgoing-phase Fourier coefficient with dyadic cost (1+log N)^2/N.
+
+READ_NEXT: [audits/root_audit_third_interaction_joint_clock_packet.md](audits/root_audit_third_interaction_joint_clock_packet.md), blob `b20bd30323aa4c0e80187dc639e3fc90e46996f1`.
+
+### ACF26 v1 — CHECKED at the stated scope
+
+FILE: [notes/fourier_all_fixed_order_clock_packets_and_factorial_gap.md](notes/fourier_all_fixed_order_clock_packets_and_factorial_gap.md)
+
+SOURCE_HASH: `09f827b0385eb485262575435cbbd0ca34382c6c`
+
+SUMMARY: Every fixed outgoing-phase Fourier interaction order has a correlated packet bound; square-root-factorial Sobolev majorant does not yield an amplitude sum.
+
+READ_NEXT: [audits/root_audit_all_fixed_order_clock_packets.md](audits/root_audit_all_fixed_order_clock_packets.md), blob `c1f8e31774a649e5bea61a227c39d040d1ffef75`.
+
+### FSE v1 — CHECKED at the stated scope
+
+FILE: [notes/fourier_finite_group_stationary_entropy_ceiling_and_lp_diagnostic.md](notes/fourier_finite_group_stationary_entropy_ceiling_and_lp_diagnostic.md)
+
+SOURCE_HASH: `b749b9e78b25ec58b216c32f9add67385df60d89`
+
+SUMMARY: Finite-group stationary LMS entropy ceiling. The accompanying floating LP searches are diagnostics, not proofs of global entropy optimality.
+
+READ_NEXT: [audits/root_audit_finite_stationary_entropy_and_product_group_benchmark.md](audits/root_audit_finite_stationary_entropy_and_product_group_benchmark.md), blob `364af99c221f54093b2f9e186d827118b0688cdc`.
+
+### PGE v1 — CHECKED at the stated scope
+
+FILE: [notes/fourier_product_group_exact_stationary_entropy_benchmark.md](notes/fourier_product_group_exact_stationary_entropy_benchmark.md)
+
+SOURCE_HASH: `ec5a78a77cc9704bf92bef2fcf3d60bcb60d16f6`
+
+SUMMARY: Exact product-flip stationary entropy and maximum-cell benchmark; group dimension grows and this is not a fixed Euclidean target example.
+
+READ_NEXT: [audits/root_audit_finite_stationary_entropy_and_product_group_benchmark.md](audits/root_audit_finite_stationary_entropy_and_product_group_benchmark.md), blob `364af99c221f54093b2f9e186d827118b0688cdc`.
+
+### FIM v1 — CHECKED at the stated scope
+
+FILE: [notes/challenge_future_increment_receiver_decoding_and_actual_endpoint_moments.md](notes/challenge_future_increment_receiver_decoding_and_actual_endpoint_moments.md)
+
+SOURCE_HASH: `7c351400ecccdc8cf876565912d9fb026254db9b`
+
+SUMMARY: Full-tail actual smooth-row future-increment receiver decoding, credited to GFE mechanism, and actual endpoint moment coercivity under an explicit independent spatial-density plateau premise.
+
+READ_NEXT: [audits/root_audit_future_increment_decoding_and_endpoint_matrix.md](audits/root_audit_future_increment_decoding_and_endpoint_matrix.md), blob `3677e1a4f5f9d73f24d4275f97599c2c503fcb0e`.
+
+FILE: [audits/fourier_review_stationary_shell_path_closure_and_entropy_scope.md](audits/fourier_review_stationary_shell_path_closure_and_entropy_scope.md)
+
+SOURCE_HASH: `5bc391e6cee4e8eeaf019791f1f44183c1261e77`
+
+SUMMARY: Checks inherited finite-shell stationary laws close to one actual fixed-circle law and that its singularity is compatible with the LMS entropy deficit; not a kinetic target counterexample.
+
+FILE: [notes/challenge_pressure_transfer_and_cancellation_provenance.md](notes/challenge_pressure_transfer_and_cancellation_provenance.md)
+
+SOURCE_HASH: `4a36c894c8600e2dfe34a9c6a8ea842194ff32bd`
+
+SUMMARY: Credits MSP/TFS/TCL and distinguishes the new full-tail same-native transfer and constrained actual cancellation statements.
+
+FILE: [notes/native_product_shear_coefficient_energy_and_fbc_scope_reconciliation.md](notes/native_product_shear_coefficient_energy_and_fbc_scope_reconciliation.md)
+
+SOURCE_HASH: `c197f77fdabe0f1bc39016275cd3be04f03560d0`
+
+SUMMARY: Credits the inherited FBC fresh-product binary-current payment; PRA coefficient-energy divergence does not invalidate that separately paid current.
+
+FILE: [versions/native_product_source_shear_averaging_and_stable_mark_cost_v2.md](versions/native_product_source_shear_averaging_and_stable_mark_cost_v2.md)
+
+SOURCE_HASH: `c39f0b41e5cdef92b58a28e7cc2cdd0c39217514`
+
+SUMMARY: Preserved exact reviewed PRA v2.
+
+FILE: [versions/native_product_source_shear_averaging_and_stable_mark_cost_v3_provenance_draft.md](versions/native_product_source_shear_averaging_and_stable_mark_cost_v3_provenance_draft.md)
+
+SOURCE_HASH: `b0b4d4f06765fe00299d2277c1324f313cc6a5e3`
+
+SUMMARY: Preserved transient provenance draft; current mathematical authority remains reviewed PRA v2 and its separate reconciliation note.
+
+FILE: [outputs/publication_02.json](outputs/publication_02.json)
+
+SOURCE_HASH: `12d3c44f2591a77605b283b7ecfc55f40c4ebe96`
+
+SUMMARY: Complete-path verification receipt for second publication, head59a6d4e, 7,102 non-directory paths.
+
+## Finite-cycle numerical diagnostic — completed planned sweep
+
+All 24 point LPs returned floating-point optimal reports. Twenty-three entropy-ascent cases completed; the last retained three successful seeds before its next LP hit the 90-second limit. No global entropy optimum or exact feasibility certificate is asserted. Maximum reported stationary residual was 2.80e-12; linear ellipticity violation was 1.93e-10, with the amplified q-ratio deviations disclosed in the report. The original 19-case partial and its unknown process-exit reason are preserved. No solver remains running.
+
+FILE: [experiments/fourier_stationary_flux_entropy_lp.py](experiments/fourier_stationary_flux_entropy_lp.py)
+
+SOURCE_HASH: `b503fcea23146eab1ae3162bc436b7e6362021d4`
+
+SUMMARY: Reproducible numerical diagnostic or its exact retained output; see `outputs/fourier_stationary_flux_lp_sweep_report.md` for completion, residual and timing scope.
+
+FILE: [experiments/fourier_stationary_flux_entropy_lp_resume.py](experiments/fourier_stationary_flux_entropy_lp_resume.py)
+
+SOURCE_HASH: `a38deb49f11228edcff990dbfadccb88460aaaa9`
+
+SUMMARY: Reproducible numerical diagnostic or its exact retained output; see `outputs/fourier_stationary_flux_lp_sweep_report.md` for completion, residual and timing scope.
+
+FILE: [outputs/fourier_stationary_flux_lp_pilot.json](outputs/fourier_stationary_flux_lp_pilot.json)
+
+SOURCE_HASH: `10ce2b468ba0f16526750c511b560bd54f3fa6bf`
+
+SUMMARY: Reproducible numerical diagnostic or its exact retained output; see `outputs/fourier_stationary_flux_lp_sweep_report.md` for completion, residual and timing scope.
+
+FILE: [outputs/fourier_stationary_flux_lp_pilot.npz](outputs/fourier_stationary_flux_lp_pilot.npz)
+
+SOURCE_HASH: `4f70ab146cb86662647245f32e1ac0ff052c172c`
+
+SUMMARY: Reproducible numerical diagnostic or its exact retained output; see `outputs/fourier_stationary_flux_lp_sweep_report.md` for completion, residual and timing scope.
+
+FILE: [outputs/fourier_stationary_flux_lp_sweep.json](outputs/fourier_stationary_flux_lp_sweep.json)
+
+SOURCE_HASH: `5f723931171e653eb8dba7baede0ef63157c80cc`
+
+SUMMARY: Reproducible numerical diagnostic or its exact retained output; see `outputs/fourier_stationary_flux_lp_sweep_report.md` for completion, residual and timing scope.
+
+FILE: [outputs/fourier_stationary_flux_lp_sweep.npz](outputs/fourier_stationary_flux_lp_sweep.npz)
+
+SOURCE_HASH: `5921211dc1d8e0470982f2518fd7c9760196a9ca`
+
+SUMMARY: Reproducible numerical diagnostic or its exact retained output; see `outputs/fourier_stationary_flux_lp_sweep_report.md` for completion, residual and timing scope.
+
+FILE: [outputs/fourier_stationary_flux_lp_sweep_report.md](outputs/fourier_stationary_flux_lp_sweep_report.md)
+
+SOURCE_HASH: `c8c4e7921517f23c8705b9cc72a98bd295108e31`
+
+SUMMARY: Reproducible numerical diagnostic or its exact retained output; see `outputs/fourier_stationary_flux_lp_sweep_report.md` for completion, residual and timing scope.
+
+FILE: [outputs/fourier_stationary_flux_lp_sweep_resumed.json](outputs/fourier_stationary_flux_lp_sweep_resumed.json)
+
+SOURCE_HASH: `a463a3f31e097c821d03c761d812036ecdb487c4`
+
+SUMMARY: Reproducible numerical diagnostic or its exact retained output; see `outputs/fourier_stationary_flux_lp_sweep_report.md` for completion, residual and timing scope.
+
+FILE: [outputs/fourier_stationary_flux_lp_sweep_resumed.npz](outputs/fourier_stationary_flux_lp_sweep_resumed.npz)
+
+SOURCE_HASH: `9016091661ead93ff23d74917da59fd029984642`
+
+SUMMARY: Reproducible numerical diagnostic or its exact retained output; see `outputs/fourier_stationary_flux_lp_sweep_report.md` for completion, residual and timing scope.

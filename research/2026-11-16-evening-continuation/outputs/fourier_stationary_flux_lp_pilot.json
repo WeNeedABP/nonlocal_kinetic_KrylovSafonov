@@ -1,0 +1,729 @@
+{
+  "description": "finite nonkinetic torus stationary even-row flux polytope",
+  "continuum_claim": false,
+  "entropy_search_global_certificate": false,
+  "source_sha256": "3c4bf6c49ef52533348aec3d485624f2f5a2ee041d604e689bd3b4fa2bc7e994",
+  "numpy_version": "2.3.5",
+  "scipy_version": "1.17.0",
+  "args": {
+    "sizes": "32,64,128",
+    "sigmas": "1.0",
+    "contrasts": "2,4,16",
+    "steps": 6,
+    "restarts": 1,
+    "seed": 20261116,
+    "time_limit": 60.0,
+    "output": "research/2026-11-16-evening-continuation/outputs/fourier_stationary_flux_lp_pilot.json"
+  },
+  "self_checks": [
+    {
+      "N": 8,
+      "contrast": 1.0,
+      "single_band": false,
+      "point_mass": 0.125,
+      "exact": 0.125,
+      "solve_seconds": 0.0045980930008227006
+    },
+    {
+      "N": 8,
+      "contrast": 4.0,
+      "single_band": true,
+      "point_mass": 0.36363636363636376,
+      "exact": 0.36363636363636365,
+      "solve_seconds": 0.0018039019996649586
+    },
+    {
+      "N": 2,
+      "contrast": 4.0,
+      "single_band": false,
+      "point_mass": 0.8,
+      "exact": 0.8,
+      "solve_seconds": 0.0012854890010203235
+    }
+  ],
+  "cases": [
+    {
+      "N": 32,
+      "sigma": 1.0,
+      "contrast": 2.0,
+      "lambda_normalized": 0.5,
+      "Lambda_normalized": 1.0,
+      "bands": 5,
+      "variables": 192,
+      "stationary_nonzeros": 1152,
+      "theta": 0.1111111111111111,
+      "rigorous_finite_entropy_ceiling": 0.3850817669777474,
+      "point_lp": {
+        "mass_optimum": 0.0814174298888313,
+        "entropy": 0.04480603927391013,
+        "entropy_over_logN": 0.012928290132469255,
+        "solve_seconds": 0.009309325003414415,
+        "solver_iterations": 328,
+        "certificate": {
+          "normalization_error": 8.881784197001252e-16,
+          "stationarity_max_abs": 2.9850118687599347e-16,
+          "ellipticity_constraint_violation": 2.7269853042355408e-15,
+          "negative_variable_violation": 0.0,
+          "min_mass": 0.02465192216857774,
+          "q_min": 0.4999999999999935,
+          "q_max": 1.0000000000001075
+        }
+      },
+      "best_feasible_entropy": 0.07341994409901326,
+      "best_entropy_over_logN": 0.02118451785079827,
+      "fraction_of_sector_ceiling": 0.19066066065718443,
+      "best_certificate": {
+        "normalization_error": 2.220446049250313e-16,
+        "stationarity_max_abs": 2.3849737289249884e-16,
+        "ellipticity_constraint_violation": 6.210310043996969e-16,
+        "negative_variable_violation": 0.0,
+        "min_mass": 0.016471118094599318,
+        "q_min": 0.5,
+        "q_max": 1.0000000000000355
+      },
+      "ascent_histories": [
+        {
+          "seed": "point",
+          "entropy_values": [
+            0.04480603927391013,
+            0.04656247009089744,
+            0.061115886714398104,
+            0.06266088071361085,
+            0.06266088071362769
+          ],
+          "solve_seconds": [
+            0.009309325003414415,
+            0.004931499999656808,
+            0.005920916999457404,
+            0.005362294003134593,
+            0.007361558004049584
+          ]
+        },
+        {
+          "seed": "seed0",
+          "entropy_values": [
+            0.06981601457219387,
+            0.07184363913525055,
+            0.07324571557561713,
+            0.07341994409901202,
+            0.07341994409901326
+          ],
+          "solve_seconds": [
+            0.006360172999848146,
+            0.005767609000031371,
+            0.005676642002072185,
+            0.00646643200161634,
+            0.005876351002370939
+          ]
+        }
+      ]
+    },
+    {
+      "N": 64,
+      "sigma": 1.0,
+      "contrast": 2.0,
+      "lambda_normalized": 0.5,
+      "Lambda_normalized": 1.0,
+      "bands": 6,
+      "variables": 448,
+      "stationary_nonzeros": 4416,
+      "theta": 0.1111111111111111,
+      "rigorous_finite_entropy_ceiling": 0.4620981203732968,
+      "point_lp": {
+        "mass_optimum": 0.047523340622969076,
+        "entropy": 0.04329645148703037,
+        "entropy_over_logN": 0.01041059597473805,
+        "solve_seconds": 0.026268818997778,
+        "solver_iterations": 703,
+        "certificate": {
+          "normalization_error": 8.104628079763643e-15,
+          "stationarity_max_abs": 8.524759809733565e-16,
+          "ellipticity_constraint_violation": 2.0712598303163077e-15,
+          "negative_variable_violation": 0.0,
+          "min_mass": 0.012285202540975365,
+          "q_min": 0.49999999999995204,
+          "q_max": 1.0000000000001685
+        }
+      },
+      "best_feasible_entropy": 0.0831599353706501,
+      "best_entropy_over_logN": 0.01999573772664727,
+      "fraction_of_sector_ceiling": 0.17996163953982544,
+      "best_certificate": {
+        "normalization_error": 3.774758283725532e-15,
+        "stationarity_max_abs": 2.0443055478687813e-16,
+        "ellipticity_constraint_violation": 6.416395192943014e-14,
+        "negative_variable_violation": 0.0,
+        "min_mass": 0.00780392018699937,
+        "q_min": 0.4999999999999139,
+        "q_max": 1.0000000000025493
+      },
+      "ascent_histories": [
+        {
+          "seed": "point",
+          "entropy_values": [
+            0.04329645148703037,
+            0.04591692388527403,
+            0.05894260452802032,
+            0.062418324151891705,
+            0.06485717039819733,
+            0.06506437033176567,
+            0.06513438760967372
+          ],
+          "solve_seconds": [
+            0.026268818997778,
+            0.02869446899421746,
+            0.023843998998927418,
+            0.025069349001569208,
+            0.02688675100216642,
+            0.027480547003506217,
+            0.031400006999319885
+          ]
+        },
+        {
+          "seed": "seed0",
+          "entropy_values": [
+            0.07844183109641442,
+            0.08115785965096771,
+            0.08224667181491926,
+            0.08251431242668957,
+            0.08269158666117288,
+            0.0828707103190468,
+            0.0831599353706501
+          ],
+          "solve_seconds": [
+            0.026527684996835887,
+            0.031743660001666285,
+            0.026895563998550642,
+            0.02796094500081381,
+            0.02996870200149715,
+            0.028581250000570435,
+            0.031036195003252942
+          ]
+        }
+      ]
+    },
+    {
+      "N": 128,
+      "sigma": 1.0,
+      "contrast": 2.0,
+      "lambda_normalized": 0.5,
+      "Lambda_normalized": 1.0,
+      "bands": 7,
+      "variables": 1024,
+      "stationary_nonzeros": 17152,
+      "theta": 0.1111111111111111,
+      "rigorous_finite_entropy_ceiling": 0.5391144737688462,
+      "point_lp": {
+        "mass_optimum": 0.02775690841791774,
+        "entropy": 0.041985342268179,
+        "entropy_over_logN": 0.008653149297189662,
+        "solve_seconds": 0.18631288900360232,
+        "solver_iterations": 2484,
+        "certificate": {
+          "normalization_error": 3.3306690738754696e-14,
+          "stationarity_max_abs": 5.0590624608792085e-15,
+          "ellipticity_constraint_violation": 3.442298529554577e-14,
+          "negative_variable_violation": 0.0,
+          "min_mass": 0.006176984653500698,
+          "q_min": 0.5,
+          "q_max": 1.0000000000055722
+        }
+      },
+      "best_feasible_entropy": 0.0950024970144725,
+      "best_entropy_over_logN": 0.019579947330692574,
+      "fraction_of_sector_ceiling": 0.17621952597623322,
+      "best_certificate": {
+        "normalization_error": 9.103828801926284e-15,
+        "stationarity_max_abs": 3.428481262250844e-16,
+        "ellipticity_constraint_violation": 3.787768709795358e-15,
+        "negative_variable_violation": 0.0,
+        "min_mass": 0.003941137035888217,
+        "q_min": 0.49999999999936384,
+        "q_max": 1.000000000000931
+      },
+      "ascent_histories": [
+        {
+          "seed": "point",
+          "entropy_values": [
+            0.041985342268179,
+            0.0455017459067897,
+            0.05718733278342787,
+            0.05766102306559249,
+            0.05780687035344473,
+            0.057806870353433557
+          ],
+          "solve_seconds": [
+            0.18631288900360232,
+            0.26506105400039814,
+            0.24870212899986655,
+            0.30884271700051613,
+            0.25548823199642356,
+            0.2452030670028762
+          ]
+        },
+        {
+          "seed": "seed0",
+          "entropy_values": [
+            0.0846327994339699,
+            0.08933487553630164,
+            0.09230038721249598,
+            0.09398044211771128,
+            0.09448547554819822,
+            0.09479092866802592,
+            0.0950024970144725
+          ],
+          "solve_seconds": [
+            0.21707887700176798,
+            0.2331855299999006,
+            0.2686876630032202,
+            0.34409800299908966,
+            0.27310249600122916,
+            0.25096534499607515,
+            0.22181728300347459
+          ]
+        }
+      ]
+    },
+    {
+      "N": 32,
+      "sigma": 1.0,
+      "contrast": 4.0,
+      "lambda_normalized": 0.25,
+      "Lambda_normalized": 1.0,
+      "bands": 5,
+      "variables": 192,
+      "stationary_nonzeros": 1152,
+      "theta": 0.36,
+      "rigorous_finite_entropy_ceiling": 1.2476649250079015,
+      "point_lp": {
+        "mass_optimum": 0.17872154070584234,
+        "entropy": 0.21869604023274797,
+        "entropy_over_logN": 0.06310233854116774,
+        "solve_seconds": 0.010254034998069983,
+        "solver_iterations": 413,
+        "certificate": {
+          "normalization_error": 4.440892098500626e-16,
+          "stationarity_max_abs": 1.1542687378823802e-16,
+          "ellipticity_constraint_violation": 2.6020852139652106e-18,
+          "negative_variable_violation": 0.0,
+          "min_mass": 0.01891713250723286,
+          "q_min": 0.2499999999999999,
+          "q_max": 1.0
+        }
+      },
+      "best_feasible_entropy": 0.2848562094741287,
+      "best_entropy_over_logN": 0.08219212815495065,
+      "fraction_of_sector_ceiling": 0.22831146709708514,
+      "best_certificate": {
+        "normalization_error": 1.7763568394002505e-15,
+        "stationarity_max_abs": 1.5134276481771486e-16,
+        "ellipticity_constraint_violation": 1.474514954580286e-16,
+        "negative_variable_violation": 0.0,
+        "min_mass": 0.007924783557243608,
+        "q_min": 0.2499999999999987,
+        "q_max": 1.0000000000000147
+      },
+      "ascent_histories": [
+        {
+          "seed": "point",
+          "entropy_values": [
+            0.21869604023274797,
+            0.21869604023274425
+          ],
+          "solve_seconds": [
+            0.010254034998069983,
+            0.007490919997508172
+          ]
+        },
+        {
+          "seed": "seed0",
+          "entropy_values": [
+            0.2667765398151779,
+            0.2790739026038742,
+            0.28050837918629806,
+            0.28485620947413126,
+            0.2848562094741287
+          ],
+          "solve_seconds": [
+            0.007804458997270558,
+            0.007636428999830969,
+            0.006714882001688238,
+            0.007462679001037031,
+            0.006542355004057754
+          ]
+        }
+      ]
+    },
+    {
+      "N": 64,
+      "sigma": 1.0,
+      "contrast": 4.0,
+      "lambda_normalized": 0.25,
+      "Lambda_normalized": 1.0,
+      "bands": 6,
+      "variables": 448,
+      "stationary_nonzeros": 4416,
+      "theta": 0.36,
+      "rigorous_finite_entropy_ceiling": 1.4971979100094817,
+      "point_lp": {
+        "mass_optimum": 0.1189041097591334,
+        "entropy": 0.20894846716291932,
+        "entropy_over_logN": 0.05024148622954902,
+        "solve_seconds": 0.02922631300316425,
+        "solver_iterations": 1111,
+        "certificate": {
+          "normalization_error": 1.3322676295501878e-15,
+          "stationarity_max_abs": 2.330509510416537e-16,
+          "ellipticity_constraint_violation": 9.222787464291393e-14,
+          "negative_variable_violation": 0.0,
+          "min_mass": 0.009457950955900029,
+          "q_min": 0.2499999999918342,
+          "q_max": 1.0000000000005231
+        }
+      },
+      "best_feasible_entropy": 0.31320555960650176,
+      "best_entropy_over_logN": 0.07531001793719212,
+      "fraction_of_sector_ceiling": 0.20919449426997813,
+      "best_certificate": {
+        "normalization_error": 1.9984014443252818e-15,
+        "stationarity_max_abs": 9.318251804391921e-17,
+        "ellipticity_constraint_violation": 1.0447198661722723e-13,
+        "negative_variable_violation": 0.0,
+        "min_mass": 0.004229376482511685,
+        "q_min": 0.2499999999999956,
+        "q_max": 1.0000000000023512
+      },
+      "ascent_histories": [
+        {
+          "seed": "point",
+          "entropy_values": [
+            0.20894846716291932,
+            0.21494013982897436,
+            0.26837102268966895,
+            0.27384795204834916,
+            0.2738479520483588
+          ],
+          "solve_seconds": [
+            0.02922631300316425,
+            0.028335123002761975,
+            0.026985247997799888,
+            0.02978673000325216,
+            0.0280921000012313
+          ]
+        },
+        {
+          "seed": "seed0",
+          "entropy_values": [
+            0.28505609707394897,
+            0.3027685420137324,
+            0.30827282612232304,
+            0.3118346391919333,
+            0.3123155041326746,
+            0.312855287068031,
+            0.31320555960650176
+          ],
+          "solve_seconds": [
+            0.03518655399966519,
+            0.028011939997668378,
+            0.029899157998443116,
+            0.0313983250016463,
+            0.03037688099720981,
+            0.030940942000597715,
+            0.03027534799912246
+          ]
+        }
+      ]
+    },
+    {
+      "N": 128,
+      "sigma": 1.0,
+      "contrast": 4.0,
+      "lambda_normalized": 0.25,
+      "Lambda_normalized": 1.0,
+      "bands": 7,
+      "variables": 1024,
+      "stationary_nonzeros": 17152,
+      "theta": 0.36,
+      "rigorous_finite_entropy_ceiling": 1.746730895011062,
+      "point_lp": {
+        "mass_optimum": 0.07903874180379518,
+        "entropy": 0.20056854585627096,
+        "entropy_over_logN": 0.04133703520930754,
+        "solve_seconds": 0.19762546499987366,
+        "solver_iterations": 2841,
+        "certificate": {
+          "normalization_error": 1.887379141862766e-15,
+          "stationarity_max_abs": 7.544668044981862e-17,
+          "ellipticity_constraint_violation": 8.478395936706296e-14,
+          "negative_variable_violation": 0.0,
+          "min_mass": 0.004792708633351564,
+          "q_min": 0.2499999999850906,
+          "q_max": 1.0000000000021405
+        }
+      },
+      "best_feasible_entropy": 0.37486195811077694,
+      "best_entropy_over_logN": 0.07725878399776347,
+      "fraction_of_sector_ceiling": 0.21460773332712074,
+      "best_certificate": {
+        "normalization_error": 0.0,
+        "stationarity_max_abs": 9.551048222032925e-16,
+        "ellipticity_constraint_violation": 5.065457601982626e-14,
+        "negative_variable_violation": 0.0,
+        "min_mass": 0.0018489576187627023,
+        "q_min": 0.24999999998527234,
+        "q_max": 1.0000000000080238
+      },
+      "ascent_histories": [
+        {
+          "seed": "point",
+          "entropy_values": [
+            0.20056854585627096,
+            0.21113505732012247,
+            0.24980258646351833,
+            0.25490521507930086,
+            0.2549052150793113
+          ],
+          "solve_seconds": [
+            0.19762546499987366,
+            0.19577456700062612,
+            0.20665566899697296,
+            0.2228561020019697,
+            0.20498434900218854
+          ]
+        },
+        {
+          "seed": "seed0",
+          "entropy_values": [
+            0.3567093839111986,
+            0.3698318730376086,
+            0.3734214742398727,
+            0.37461653614099694,
+            0.374744271991574,
+            0.3748619581107749,
+            0.37486195811077694
+          ],
+          "solve_seconds": [
+            0.2032710589992348,
+            0.191970936000871,
+            0.20438540599570842,
+            0.21261119699920528,
+            0.23125993999565253,
+            0.22947838999971282,
+            0.1812766430011834
+          ]
+        }
+      ]
+    },
+    {
+      "N": 32,
+      "sigma": 1.0,
+      "contrast": 16.0,
+      "lambda_normalized": 0.0625,
+      "Lambda_normalized": 1.0,
+      "bands": 5,
+      "variables": 192,
+      "stationary_nonzeros": 1152,
+      "theta": 0.7785467128027681,
+      "rigorous_finite_entropy_ceiling": 2.698237294567261,
+      "point_lp": {
+        "mass_optimum": 0.5114330066530219,
+        "entropy": 1.1472299033386897,
+        "entropy_over_logN": 0.3310205784612505,
+        "solve_seconds": 0.008143594997818582,
+        "solver_iterations": 365,
+        "certificate": {
+          "normalization_error": 2.220446049250313e-16,
+          "stationarity_max_abs": 2.3967644275507682e-17,
+          "ellipticity_constraint_violation": 6.097553018058477e-15,
+          "negative_variable_violation": 0.0,
+          "min_mass": 0.009446764436283065,
+          "q_min": 0.062499999999999986,
+          "q_max": 1.0000000000005749
+        }
+      },
+      "best_feasible_entropy": 1.1727818923998508,
+      "best_entropy_over_logN": 0.33839332404192773,
+      "fraction_of_sector_ceiling": 0.43464742510274273,
+      "best_certificate": {
+        "normalization_error": 1.1102230246251565e-16,
+        "stationarity_max_abs": 1.1121881410627865e-16,
+        "ellipticity_constraint_violation": 3.0403088900621267e-14,
+        "negative_variable_violation": 0.0,
+        "min_mass": 0.0039111849629203405,
+        "q_min": 0.06249999999604864,
+        "q_max": 1.0000000000000637
+      },
+      "ascent_histories": [
+        {
+          "seed": "point",
+          "entropy_values": [
+            1.1472299033386897,
+            1.1472299033386895
+          ],
+          "solve_seconds": [
+            0.008143594997818582,
+            0.006313232996035367
+          ]
+        },
+        {
+          "seed": "seed0",
+          "entropy_values": [
+            1.1573445528561719,
+            1.1727818923998488,
+            1.1727818923998508
+          ],
+          "solve_seconds": [
+            0.006290578996413387,
+            0.009972822001145687,
+            0.008921147004002705
+          ]
+        }
+      ]
+    },
+    {
+      "N": 64,
+      "sigma": 1.0,
+      "contrast": 16.0,
+      "lambda_normalized": 0.0625,
+      "Lambda_normalized": 1.0,
+      "bands": 6,
+      "variables": 448,
+      "stationary_nonzeros": 4416,
+      "theta": 0.7785467128027681,
+      "rigorous_finite_entropy_ceiling": 3.2378847534807127,
+      "point_lp": {
+        "mass_optimum": 0.4167842695472019,
+        "entropy": 1.1587044205528618,
+        "entropy_over_logN": 0.278609520231289,
+        "solve_seconds": 0.027512667002156377,
+        "solver_iterations": 795,
+        "certificate": {
+          "normalization_error": 3.3306690738754696e-16,
+          "stationarity_max_abs": 2.743025143641222e-16,
+          "ellipticity_constraint_violation": 6.5373054192185975e-15,
+          "negative_variable_violation": 0.0,
+          "min_mass": 0.004975544870248132,
+          "q_min": 0.062499999999999216,
+          "q_max": 1.0000000000011187
+        }
+      },
+      "best_feasible_entropy": 1.2557233365154565,
+      "best_entropy_over_logN": 0.3019376383865654,
+      "fraction_of_sector_ceiling": 0.38782212219429957,
+      "best_certificate": {
+        "normalization_error": 3.1086244689504383e-15,
+        "stationarity_max_abs": 2.8518879356047126e-16,
+        "ellipticity_constraint_violation": 3.7730235602495554e-15,
+        "negative_variable_violation": 0.0,
+        "min_mass": 0.0019044747790807398,
+        "q_min": 0.0625,
+        "q_max": 1.0000000000014246
+      },
+      "ascent_histories": [
+        {
+          "seed": "point",
+          "entropy_values": [
+            1.1587044205528618,
+            1.15870442055286
+          ],
+          "solve_seconds": [
+            0.027512667002156377,
+            0.029897954998887144
+          ]
+        },
+        {
+          "seed": "seed0",
+          "entropy_values": [
+            1.2333680231411246,
+            1.2520608096546697,
+            1.255539615776101,
+            1.2557233365154439,
+            1.2557233365154565
+          ],
+          "solve_seconds": [
+            0.028458765002142172,
+            0.02873279800405726,
+            0.027595821004069876,
+            0.024609412997961044,
+            0.028350066997518297
+          ]
+        }
+      ]
+    },
+    {
+      "N": 128,
+      "sigma": 1.0,
+      "contrast": 16.0,
+      "lambda_normalized": 0.0625,
+      "Lambda_normalized": 1.0,
+      "bands": 7,
+      "variables": 1024,
+      "stationary_nonzeros": 17152,
+      "theta": 0.7785467128027681,
+      "rigorous_finite_entropy_ceiling": 3.7775322123941653,
+      "point_lp": {
+        "mass_optimum": 0.3363941633045905,
+        "entropy": 1.146507211364159,
+        "entropy_over_logN": 0.236294324025501,
+        "solve_seconds": 0.16231740299554076,
+        "solver_iterations": 2102,
+        "certificate": {
+          "normalization_error": 0.0,
+          "stationarity_max_abs": 1.3653269549046088e-15,
+          "ellipticity_constraint_violation": 2.852926228591457e-14,
+          "negative_variable_violation": 0.0,
+          "min_mass": 0.0026361407575784253,
+          "q_min": 0.062499999999999244,
+          "q_max": 1.0000000000106053
+        }
+      },
+      "best_feasible_entropy": 1.412965985698874,
+      "best_entropy_over_logN": 0.29121128864465023,
+      "fraction_of_sector_ceiling": 0.37404472185912857,
+      "best_certificate": {
+        "normalization_error": 1.9984014443252818e-15,
+        "stationarity_max_abs": 1.6504332421620615e-16,
+        "ellipticity_constraint_violation": 2.5663973442051347e-14,
+        "negative_variable_violation": 0.0,
+        "min_mass": 0.00041236254428678805,
+        "q_min": 0.06249999998043029,
+        "q_max": 1.0000000000041234
+      },
+      "ascent_histories": [
+        {
+          "seed": "point",
+          "entropy_values": [
+            1.146507211364159,
+            1.1608947386763535,
+            1.1608947386764081
+          ],
+          "solve_seconds": [
+            0.16231740299554076,
+            0.2260090239942656,
+            0.17823243900056696
+          ]
+        },
+        {
+          "seed": "seed0",
+          "entropy_values": [
+            1.3388228220378815,
+            1.402374542638403,
+            1.412294064064917,
+            1.412908572288748,
+            1.4129659856988381,
+            1.412965985698874
+          ],
+          "solve_seconds": [
+            0.20595408000372117,
+            0.22147538600256667,
+            0.1739099280021037,
+            0.21680345200002193,
+            0.1847961370003759,
+            0.15940541199961444
+          ]
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 8.673580292001134
+}
