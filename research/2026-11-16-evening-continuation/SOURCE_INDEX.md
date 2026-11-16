@@ -231,3 +231,254 @@ FILE: `research/2026-11-16-continuation/notes/fractional_endpoint_posterior_ener
 SOURCE_HASH: `56770ab6352df8429c2868113c60a2321cec7b04`
 
 SUMMARY: FEP26: genuine rare-label outgoing-tail counterexample, with positive small-mark comparison. Not a native or classical target counterexample.
+
+
+## Second milestone — explicit entropy, actual reachability and exact native interfaces
+
+### LMS26 v1 — CHECKED auxiliary entropy theorem
+
+FILE: [notes/root_logarithmic_mean_sector_bound_and_sharp_entropy_deficit.md](notes/root_logarithmic_mean_sector_bound_and_sharp_entropy_deficit.md)
+
+SOURCE_HASH: `ff8d8aeeb3a213ad867723ceca5bd76efe4135ec`
+
+SUMMARY: Universal logarithmic-mean sector inequality with sharp pair ratio theta=((Lambda-lambda)/(Lambda+lambda))^2. Single-interval kinetic reflection yields pointwise entropy deficit delta=4lambdaLambda/(lambda+Lambda)^2. Existing full-law scope, exact weak chains, focal spatial information and conditional packing threshold; no density, overlap, or target resolution.
+
+READ_NEXT: [audits/fourier_audit_logarithmic_mean_sector_and_sharp_entropy_deficit.md](audits/fourier_audit_logarithmic_mean_sector_and_sharp_entropy_deficit.md). Every extra premise and limiting order in the source remains part of the claim.
+
+FILE: [audits/fourier_audit_logarithmic_mean_sector_and_sharp_entropy_deficit.md](audits/fourier_audit_logarithmic_mean_sector_and_sharp_entropy_deficit.md)
+
+SOURCE_HASH: `a1512103ddd0a38669e1baad4ddc92a33c47620d`
+
+SUMMARY: Separate written review at its explicitly recorded scope. A NO_GAP_FOUND verdict is not formal verification.
+
+### UPI26 v2 — CHECKED reconstruction with explicit inherited provenance
+
+FILE: [notes/fourier_universal_posterior_information_and_entropy_deficit.md](notes/fourier_universal_posterior_information_and_entropy_deficit.md)
+
+SOURCE_HASH: `72640e8a300f1acb54ff22139dcb0aa2196f6f37`
+
+SUMMARY: Reconstructs the full latent posterior information and strict entropy-deficit mechanism already present in FHB. Refines the scalar payment and weak-chain details; it is not a newly discovered full-posterior theorem.
+
+READ_NEXT: [audits/native_audit_universal_posterior_entropy_deficit.md](audits/native_audit_universal_posterior_entropy_deficit.md). Every extra premise and limiting order in the source remains part of the claim.
+
+FILE: [audits/native_audit_universal_posterior_entropy_deficit.md](audits/native_audit_universal_posterior_entropy_deficit.md)
+
+SOURCE_HASH: `f9146997b0d61ee2f5b8f19da4e68c7e36918fcf`
+
+SUMMARY: Separate written review at its explicitly recorded scope. A NO_GAP_FOUND verdict is not formal verification.
+
+### UQC26 v2 — CHECKED quantized and contrast refinements
+
+FILE: [notes/fourier_quantized_information_and_sharper_contrast_cost.md](notes/fourier_quantized_information_and_sharper_contrast_cost.md)
+
+SOURCE_HASH: `cd70554cab61e4e04a2978fa82ac92e22e12d444`
+
+SUMMARY: Time-averaged kinetic cell entropy and a sharper square-root coefficient cost. Spatial subtraction has its displayed positivity threshold. The main deficit is inherited; LMS26 now improves its explicit coefficient.
+
+READ_NEXT: [audits/native_audit_quantized_information_and_contrast_cost.md](audits/native_audit_quantized_information_and_contrast_cost.md). Every extra premise and limiting order in the source remains part of the claim.
+
+FILE: [audits/native_audit_quantized_information_and_contrast_cost.md](audits/native_audit_quantized_information_and_contrast_cost.md)
+
+SOURCE_HASH: `31978ec37754f9d79628866a0f9c5fbfcb3a4c72`
+
+SUMMARY: Separate written review at its explicitly recorded scope. A NO_GAP_FOUND verdict is not formal verification.
+
+### FCS26 v2 — CHECKED pointwise and focal consequences
+
+FILE: [notes/fourier_characteristic_entropy_bounds_and_focal_spatial_information.md](notes/fourier_characteristic_entropy_bounds_and_focal_spatial_information.md)
+
+SOURCE_HASH: `fff41d46c300538db8846a4241d466fd488b281a`
+
+SUMMARY: Entropy characteristics yield buffered-time bounds; direct focal spatial smoothing yields a positive cell-information coefficient for every contrast. LMS26 improves that coefficient.
+
+READ_NEXT: [audits/native_audit_characteristic_entropy_and_focal_spatial_information.md](audits/native_audit_characteristic_entropy_and_focal_spatial_information.md). Every extra premise and limiting order in the source remains part of the claim.
+
+FILE: [audits/native_audit_characteristic_entropy_and_focal_spatial_information.md](audits/native_audit_characteristic_entropy_and_focal_spatial_information.md)
+
+SOURCE_HASH: `2537ac680d59385e0b5cbe7311e489b9e1d3c025`
+
+SUMMARY: Separate written review at its explicitly recorded scope. A NO_GAP_FOUND verdict is not formal verification.
+
+### FCD26 v1 — CHECKED conditional packing consequence
+
+FILE: [notes/fourier_conditional_focal_information_and_terminal_packing_dimension.md](notes/fourier_conditional_focal_information_and_terminal_packing_dimension.md)
+
+SOURCE_HASH: `54b133d65d334c789a8bc44d70b78f2c31fd6656`
+
+SUMMARY: Conditional future laws and martingale convergence upgrade the spatial cell-information deficit to a lower packing-dimension threshold for every positive-mass terminal set. With LMS26 the threshold is delta d. This is not Hausdorff dimension, density or overlap.
+
+READ_NEXT: [audits/native_audit_conditional_focal_packing_dimension.md](audits/native_audit_conditional_focal_packing_dimension.md). Every extra premise and limiting order in the source remains part of the claim.
+
+FILE: [audits/native_audit_conditional_focal_packing_dimension.md](audits/native_audit_conditional_focal_packing_dimension.md)
+
+SOURCE_HASH: `b95088f7f817c19cc2fc3a016199f36decbdd914`
+
+SUMMARY: Separate written review at its explicitly recorded scope. A NO_GAP_FOUND verdict is not formal verification.
+
+### IFC v1 — CHECKED compact-path actual reachability
+
+FILE: [notes/challenge_iterated_forecast_corrections_and_weighted_spatial_reachability.md](notes/challenge_iterated_forecast_corrections_and_weighted_spatial_reachability.md)
+
+SOURCE_HASH: `5adba58800b2772c59c101b9b80e2585390e0561`
+
+SUMMARY: For every eta>0, each prescribed fixed-age spatial r-ball has original-law probability at least c r^(d+sigma+eta) on paths with velocity bounded independently of r. Full row, feedback, and endpoint weights retained; unit-box confinement and common unblurred measure are not asserted.
+
+READ_NEXT: [audits/root_audit_iterated_forecast_corrections.md](audits/root_audit_iterated_forecast_corrections.md). Every extra premise and limiting order in the source remains part of the claim.
+
+FILE: [audits/root_audit_iterated_forecast_corrections.md](audits/root_audit_iterated_forecast_corrections.md)
+
+SOURCE_HASH: `16419b906d46597c472a4c94db5d26783bde9312`
+
+SUMMARY: Separate written review at its explicitly recorded scope. A NO_GAP_FOUND verdict is not formal verification.
+
+### BIP v2 — CHECKED binary/full-information snapshot distinction
+
+FILE: [notes/native_binary_information_does_not_pay_the_full_posterior_pair.md](notes/native_binary_information_does_not_pay_the_full_posterior_pair.md)
+
+SOURCE_HASH: `65e3821788aa8505dc31281e833dbcc4671b071f`
+
+SUMMARY: Four compact latent atoms under one fixed kinetic observation make the negative physical-current to binary-Shannon-information ratio unbounded at every fixed nontrivial contrast. Full latent information remains positive. Snapshot, not native evolution.
+
+READ_NEXT: [audits/root_audit_binary_pair_and_spatial_realization.md](audits/root_audit_binary_pair_and_spatial_realization.md). Every extra premise and limiting order in the source remains part of the claim.
+
+FILE: [audits/root_audit_binary_pair_and_spatial_realization.md](audits/root_audit_binary_pair_and_spatial_realization.md)
+
+SOURCE_HASH: `a90eaeb31209862f115dce1838035046564b31ef`
+
+SUMMARY: Separate written review at its explicitly recorded scope. A NO_GAP_FOUND verdict is not formal verification.
+
+### BIS v1 — checked co-derived spatial realization
+
+FILE: [notes/native_binary_pair_calibration_with_spatial_labels.md](notes/native_binary_pair_calibration_with_spatial_labels.md)
+
+SOURCE_HASH: `3b04dd6fa1f71f2d7417c40d04949db568480a9e`
+
+SUMMARY: Realizes the BIP atoms with distinct spatial coordinates and smooth spatial-only bit and scalar row, with zero velocity bracket of the bit. Root review discloses co-derivation; not claimed as an independent discovery audit or native dynamic example.
+
+READ_NEXT: [audits/root_audit_binary_pair_and_spatial_realization.md](audits/root_audit_binary_pair_and_spatial_realization.md). Every extra premise and limiting order in the source remains part of the claim.
+
+### FMC26 v1 — CHECKED narrow contrast accounting
+
+FILE: [notes/native_fold_margin_cannot_lower_the_original_contrast.md](notes/native_fold_margin_cannot_lower_the_original_contrast.md)
+
+SOURCE_HASH: `65b7dd25b9d9d30a899bf754707cfcd808004059`
+
+SUMMARY: Spending a folded selector reserve while retaining strict full-curvature slack cannot improve the original worst-case ellipticity ratio. Same-source reward fidelity inside the established control ball is valid; nonlinear radius renewal is still open.
+
+READ_NEXT: [audits/root_audit_fold_margin_contrast_accounting.md](audits/root_audit_fold_margin_contrast_accounting.md). Every extra premise and limiting order in the source remains part of the claim.
+
+FILE: [audits/root_audit_fold_margin_contrast_accounting.md](audits/root_audit_fold_margin_contrast_accounting.md)
+
+SOURCE_HASH: `5834d863d1b37182ab6ffb223f795c067a8d3149`
+
+SUMMARY: Separate written review at its explicitly recorded scope. A NO_GAP_FOUND verdict is not formal verification.
+
+### BPA v2 — CHECKED full-tail pressure identity
+
+FILE: [notes/challenge_full_tail_bounded_coordinate_pressure_anomaly.md](notes/challenge_full_tail_bounded_coordinate_pressure_anomaly.md)
+
+SOURCE_HASH: `ab4a901b59b43e2b6a51d6d3433ecdd8a5466f4a`
+
+SUMMARY: On the same original endpoint-grounded full law, bounded arctan velocity yields exact pressure and velocity-resolved source identities, with flux error e^(sigma/(1+sigma)). Whole-graph entropy anomaly is conditional; native bit readability and singular-carrier localization do not supply that premise.
+
+READ_NEXT: [audits/fourier_audit_full_tail_bounded_coordinate_pressure_anomaly.md](audits/fourier_audit_full_tail_bounded_coordinate_pressure_anomaly.md). Every extra premise and limiting order in the source remains part of the claim.
+
+FILE: [audits/fourier_audit_full_tail_bounded_coordinate_pressure_anomaly.md](audits/fourier_audit_full_tail_bounded_coordinate_pressure_anomaly.md)
+
+SOURCE_HASH: `58bb6ba8916a57dabae6a81252530c78b07836ba`
+
+SUMMARY: Separate written review at its explicitly recorded scope. A NO_GAP_FOUND verdict is not formal verification.
+
+### PRA26 v2 — CHECKED product-snapshot projection and obstruction
+
+FILE: [notes/native_product_source_shear_averaging_and_stable_mark_cost.md](notes/native_product_source_shear_averaging_and_stable_mark_cost.md)
+
+SOURCE_HASH: `c39f0b41e5cdef92b58a28e7cc2cdd0c39217514`
+
+SUMMARY: A literal product source with spatial beta-Frostman measure and bounded velocity density has shear-averaged H^(beta/2) numerators for one shared bounded label. Local posterior bounds retain the full-mark threshold. Smooth combs force outgoing energy N^(sigma-beta) when beta<sigma. No propagated native product structure is asserted.
+
+READ_NEXT: [audits/root_audit_product_source_shear_averaging.md](audits/root_audit_product_source_shear_averaging.md). Every extra premise and limiting order in the source remains part of the claim.
+
+FILE: [audits/root_audit_product_source_shear_averaging.md](audits/root_audit_product_source_shear_averaging.md)
+
+SOURCE_HASH: `8cdffc240dc9f7c16289d62d96882c1be099fe2e`
+
+SUMMARY: Separate written review at its explicitly recorded scope. A NO_GAP_FOUND verdict is not formal verification.
+
+FILE: [notes/challenge_ifc_reachability_provenance_check.md](notes/challenge_ifc_reachability_provenance_check.md)
+
+SOURCE_HASH: `03e158c65780155067cb2cf3134a3c040d012fa7`
+
+SUMMARY: IFC v2 provenance correction credits earlier compact steering and records the stronger epsilon^sigma Student-noise floor from NCM compact mass. IFC is useful for positive-core kernels and compact-path reachability.
+
+FILE: [audits/root_rebind_entropy_provenance_revisions.md](audits/root_rebind_entropy_provenance_revisions.md)
+
+SOURCE_HASH: `3b42c48d0f901aa3193ba35dc37028a5a2725cd7`
+
+SUMMARY: Exact v1/v2 rebind for UPI/UQC/FCS: provenance and temporal-scope wording corrected; mathematical statements retained.
+
+FILE: [audits/root_rebind_pressure_and_product_projection_revisions.md](audits/root_rebind_pressure_and_product_projection_revisions.md)
+
+SOURCE_HASH: `7fcc85628a63a1abf1cce0b5b1b21ee37d74b789`
+
+SUMMARY: Exact v1/v2 rebind for BPA covariance wording and PRA C_F>=1 constant convention.
+
+FILE: [code/logarithmic_mean_sector_sanity.py](code/logarithmic_mean_sector_sanity.py)
+
+SOURCE_HASH: `c7c4d1b5ba92cc7e0159d9564572061f0bfc0a4d`
+
+SUMMARY: Reproducible numerical sanity probe only; the LMS proof and sharpness example are analytic.
+
+FILE: [outputs/logarithmic_mean_sector_sanity.json](outputs/logarithmic_mean_sector_sanity.json)
+
+SOURCE_HASH: `2ce5a8599b7d600f31579f6f33a5c3a7c75782bb`
+
+SUMMARY: Saved finite random-pair and exact-family numerical diagnostics. Not a proof.
+
+FILE: [outputs/publication_01.json](outputs/publication_01.json)
+
+SOURCE_HASH: `8844337d0c4d99a328983de9b4ec174976f7b5af`
+
+SUMMARY: Verified first publication receipt: every path checked against the complete base and frozen payload.
+
+FILE: [versions/challenge_full_tail_bounded_coordinate_pressure_anomaly_v1.md](versions/challenge_full_tail_bounded_coordinate_pressure_anomaly_v1.md)
+
+SOURCE_HASH: `a8eda3f32da694480ca8efe1026b265aac70f543`
+
+SUMMARY: Exact superseded version preserved for review and correction provenance; use the current indexed source for status.
+
+FILE: [versions/challenge_ifc_reachability_provenance_check_v1.md](versions/challenge_ifc_reachability_provenance_check_v1.md)
+
+SOURCE_HASH: `e9c55022e5510a98c4ea279ea31fabc89bffc634`
+
+SUMMARY: Exact superseded version preserved for review and correction provenance; use the current indexed source for status.
+
+FILE: [versions/fourier_characteristic_entropy_bounds_and_focal_spatial_information_v1.md](versions/fourier_characteristic_entropy_bounds_and_focal_spatial_information_v1.md)
+
+SOURCE_HASH: `820d0e36331f650f21af7e331c415e7608c0bf29`
+
+SUMMARY: Exact superseded version preserved for review and correction provenance; use the current indexed source for status.
+
+FILE: [versions/fourier_quantized_information_and_sharper_contrast_cost_v1.md](versions/fourier_quantized_information_and_sharper_contrast_cost_v1.md)
+
+SOURCE_HASH: `6140c04c969d326205e290527b8837d5c7ef2a76`
+
+SUMMARY: Exact superseded version preserved for review and correction provenance; use the current indexed source for status.
+
+FILE: [versions/fourier_universal_posterior_information_and_entropy_deficit_v1.md](versions/fourier_universal_posterior_information_and_entropy_deficit_v1.md)
+
+SOURCE_HASH: `6b63ce925e412a51594d1128dcd300a26730ec72`
+
+SUMMARY: Exact superseded version preserved for review and correction provenance; use the current indexed source for status.
+
+FILE: [versions/native_binary_information_does_not_pay_the_full_posterior_pair_v1.md](versions/native_binary_information_does_not_pay_the_full_posterior_pair_v1.md)
+
+SOURCE_HASH: `523caa0d092d08273782047fb38b66957831f53c`
+
+SUMMARY: Exact superseded version preserved for review and correction provenance; use the current indexed source for status.
+
+FILE: [versions/native_product_source_shear_averaging_and_stable_mark_cost_v1.md](versions/native_product_source_shear_averaging_and_stable_mark_cost_v1.md)
+
+SOURCE_HASH: `2c03d3eb05def107765b3e4e00e99bf0ff0be097`
+
+SUMMARY: Exact superseded version preserved for review and correction provenance; use the current indexed source for status.

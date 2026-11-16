@@ -33,12 +33,24 @@ Its smallness threshold is independent of the reference upper bound;
 localization constants still depend on the permitted ellipticity tuple.
 Arbitrary contrast-sized discrepancy is not covered.
 
-**Actual reachability and a conditional overlap gate.** [AJS](research/2026-11-16-evening-continuation/notes/challenge_adaptive_one_jump_polynomial_spatial_reachability.md)
-gives probability at least c r^(d+sigma) for a spatial r-ball at a fixed
-positive age, for every existing actual full law. Large velocities are
-retained. [BVO](research/2026-11-16-evening-continuation/notes/challenge_one_dimensional_bv_spatial_overlap_criterion.md)
-turns actual mixed-time spatial BV into common overlap in d=1. Its BV
-premise is open; auxiliary copied densities are different measures.
+**Explicit entropy deficit at every contrast.** [LMS26](research/2026-11-16-evening-continuation/notes/root_logarithmic_mean_sector_bound_and_sharp_entropy_deficit.md)
+proves the universal logarithmic-mean sector bound and the deficit
+delta=4 lambda Lambda/(lambda+Lambda)^2 for existing full even-row laws.
+One kinetic smoothing interval and its reflection symmetry give pointwise
+entropy bounds. Focal spatial smoothing and conditional-history arguments
+give a lower packing-dimension threshold delta d. This improves the
+inherited FHB deficit; it is not a density, overlap or target theorem.
+The universal pair coefficient is sharp; dynamical sharpness is open.
+
+**Actual reachability and a conditional overlap gate.** [IFC](research/2026-11-16-evening-continuation/notes/challenge_iterated_forecast_corrections_and_weighted_spatial_reachability.md)
+gives probability at least c r^(d+sigma+eta), for every eta>0, of reaching
+a prescribed spatial r-ball with velocity bounded independently of r.
+It uses the original full law. Its [provenance check](research/2026-11-16-evening-continuation/notes/challenge_ifc_reachability_provenance_check.md)
+credits earlier steering and separates positive-core noise from Student
+noise, where compact color mass already gives a stronger overlap floor.
+[BVO](research/2026-11-16-evening-continuation/notes/challenge_one_dimensional_bv_spatial_overlap_criterion.md)
+turns actual mixed-time spatial BV into common overlap in d=1; that
+actual BV premise remains open.
 
 **Native and reference-energy tools.** [SPH](research/2026-11-16-evening-continuation/notes/native_sublinear_halfline_barriers_and_true_anchor_weights.md)
 extends legal half-line anchor barriers to powers just below one.
@@ -64,8 +76,15 @@ comparison; MWE explains the surviving minimum-weight alternative.
 Generic phase densities and fractional graph-norm absorption remain
 excluded by the saved exact obstructions. None refutes the target.
 
-Next: use actual native dynamics to pay the same-law terminal information,
-or prove adequate actual spatial regularity/noisy-decoder fidelity.
-A common square-root posterior embedding is being tested against the
-mark diagonal; its information cost must remain explicit. Continue
-arbitrary-contrast communication beyond the first perturbative theorem.
+The common full-posterior argument was recovered already in FHB; the new
+UPI reconstruction is credited accordingly. Binary posterior information
+alone cannot replace its full latent cost, even at smooth spatial-label
+snapshots. Fold-margin accounting also shows that spending the old control
+reserve does not lower the original contrast.
+
+Next: use actual repeated sources and Bellman work to pay the same-law
+terminal information or adequate noisy spatial-decoder fidelity. The new
+full-tail bounded-coordinate pressure identity isolates an exact actual-law
+commutator; a native bound and singular-component localization remain
+open. Product-source shear averaging is being checked against the complete
+mark cost. Continue arbitrary-contrast communication; the target is open.

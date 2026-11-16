@@ -1,3 +1,31 @@
+# Second evening milestone — 16 November 2026
+
+Target v1 remains UNRESOLVED; the fixed deadline remains **17 November
+2026 05:39:07 UTC**. LMS26 now proves the explicit full-latent entropy
+deficit delta=4 lambda Lambda/(lambda+Lambda)^2 at every contrast, using
+a sharp logarithmic-mean pair inequality and a single-interval kinetic
+reflection. Conditional focal estimates give lower packing dimension
+delta d. These do not prove density or common overlap. The earlier FHB
+full-posterior mechanism is explicitly credited in UPI's reconstruction.
+
+IFC gives actual prescribed-ball probability c r^(d+sigma+eta), eta>0,
+with a velocity bound independent of r. Its provenance comparison retains
+the stronger preexisting Student-noise floor from compact color mass.
+BPA gives full-tail bounded-coordinate pressure and a conditional graph
+anomaly. PRA gives endpoint product-source shear averaging and an exact
+full-mark energy obstruction below the stable-order threshold. BIP/BIS
+and FMC identify precise information and contrast-accounting limitations.
+All statements have written scope-specific reviews in the current index.
+
+The active task remains a same-law native spatial communication or
+terminal-information estimate using repeated sources and actual Bellman
+work. Whole velocity readability, a product future law, a renewed control
+radius, and a binary replacement of full latent information are not
+established premises. The first milestone was verified at ae1cebf; the
+current checkpoint and source index identify the active continuation.
+
+---
+
 # Evening continuation update — 16 November 2026
 
 The exact target remains unresolved. The newly authorized fixed window is

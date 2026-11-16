@@ -1,8 +1,9 @@
 # Research checkpoint — active evening continuation, 16 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
-10-hour window is ACTIVE. A first reviewed bundle is ready for publication;
-this is not a claim that the budget elapsed or that the target is resolved.
+10-hour window is ACTIVE. The first reviewed bundle was published and
+verified; a second mathematical milestone is being preserved. This is
+not a claim that the budget elapsed or that the target is resolved.
 
 ## Execution, repository and preservation
 
@@ -21,14 +22,19 @@ this is not a claim that the budget elapsed or that the target is resolved.
 - Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
 - This newly authorized ten-hour window governs residual four-hour wording.
   Keep this deadline fixed across resumptions of THIS run.
-- Latest observed clock: **2026-11-16 19:58:59 UTC**, elapsed **0:19:52**.
+- Latest observed clock: **2026-11-16 20:47:55 UTC**, elapsed **1:08:48**.
   This is measured wall time, not a claim of ten hours or active CPU time.
 - Shell, files, primary web sources, GitHub connector, clock and three
   workers are available. There is no claimed platform boundary or promised
   background continuation after a final response.
 - Root owns navigation/publication; workers own distinct proofs and audits.
   Publish complete-base-tree changes with a non-force expected-head update
-  and verify all resulting paths. First publication is pending at these bytes.
+  and verify all resulting paths. First publication was verified at
+  20:01:24 UTC: `ae1cebf3bf2d157c061bca3014c99e2f8c34acaf`, tree
+  `16301b295e760ae350bf4e63ce4bde0ea6bd36ca`, all 7,068 paths checked,
+  no unexpected changes or deletions. The exact receipt is
+  `research/2026-11-16-evening-continuation/outputs/publication_01.json`.
+  Second publication is pending at these checkpoint bytes.
 
 ## Exact authority and contract
 
@@ -86,28 +92,78 @@ CHECKED means scoped written review, not formal verification.
   small density-energy error. The outgoing-weight variant retains an
   unsmall density term. No arbitrary mark-label diagonal payment follows.
 
+## Second mathematical milestone
+
+- **LMS26 v1, CHECKED auxiliary theorem:** universal logarithmic-mean
+  sector inequality, sharp universal pair ratio theta=((Lambda-lambda)/
+  (Lambda+lambda))^2, and explicit entropy deficit delta=1-theta.
+  A single kinetic smoothing interval is invariant under the reflection
+  (x,v)->(-x-hv,v), so both endpoint entropy energies are exactly Q/(ch).
+  The physical separated coefficient may be signed; its midpoint is
+  positive and the proof uses an algebraic inequality, not a new Markov
+  process. Full-tail weak chains and characteristics are separately audited.
+  The result concerns existing conservative laws; it asserts neither
+  general-law existence nor density/overlap nor target Holder regularity.
+- **UPI26/UQC26/FCS26, CHECKED reconstruction and refinements:** FHB already
+  contains the full posterior Hilbert embedding and some strict entropy
+  deficit. This provenance is now explicit in preserved v2 sources and
+  a root rebind audit. Quantized information, pointwise characteristics,
+  and focal spatial information retain their exact temporal scopes.
+- **FCD26, CHECKED conditional-history consequence:** the focal spatial
+  bound implies that every positive-mass terminal set has packing dimension
+  at least delta d, using LMS26's improved coefficient. This is not a
+  Hausdorff-dimension, absolute-continuity or communication theorem.
+- **IFC v1, CHECKED actual-law reachability:** for every eta>0, prescribed
+  fixed-age spatial r-balls have probability >=c r^(d+sigma+eta), on paths
+  with velocity bounded independently of r. Existing compact cascades are
+  credited. Stable/Student spatial noise already has the stronger
+  epsilon^sigma overlap floor from NCM compact mass alone; IFC's new
+  noise consequence applies with only a positive kernel core.
+- **BIP/BIS, checked snapshot algebra:** binary Shannon information cannot
+  replace full latent pair information, even for four compact atoms with
+  smooth spatial-only bit and row realizations. These are not native
+  dynamic counterexamples. BIS review is disclosed as co-derivation.
+- **FMC26, CHECKED narrow accounting:** inward changes within the folded
+  reserve do not lower the original contrast while retaining strict full
+  curvature payment. NGB/CRF source fidelity is valid inside its established
+  ball; enlarging that ball remains a genuinely new obligation.
+- **BPA v2, CHECKED full-tail identity:** bounded arctan velocity and the
+  original Student endpoint ground yield an exact pressure/segment-source
+  identity, with flux error O(epsilon_variance^(sigma/(1+sigma))). The
+  VRA entropy-anomaly mechanism is credited. Whole velocity readability
+  and a paid actual commutator remain absent from the native hypotheses.
+
+Exact hashes, frozen versions, scope distinctions and reviews are in the
+current source index. PRA26 v2 is separately CHECKED: product-source shear averaging reaches
+the endpoint H^(beta/2), but the full mark diagonal requires beta>sigma
+for arbitrary labels; a smooth comb forces divergence for beta<sigma.
+This is a literal product snapshot, not a propagated-law theorem. Finite
+torus stationary-flux diagnostics remain numerical probes, not proofs
+or continuous kinetic counterexamples.
+
 ## Active obligations and concrete actions
 
 1. **Native terminal information:** derive a same-law estimate using actual
    Bellman work and source chronology for LBE15/HEB7, or a quantitatively
    adequate actual spatial decoder fidelity. Scalar cap-only repair is
    parked by SAO; SPH does not reopen it.
-2. **Common posterior route:** test the square-root embedding of the ENTIRE
-   smoothing posterior as a Hilbert label. It controls bounded coefficient
-   averages without point-evaluation vectors, but incurs joint-minus-output
-   information dissipation. A candidate logarithmic entropy bound is being
-   derived; it is not yet checked or a density theorem.
-3. **Actual spatial communication:** use AJS/BVO only on their actual laws.
+2. **Full versus colored information:** LMS26 has now paid the full latent
+   current with an explicit deficit. A binary subtraction is not justified
+   by that inequality; BIP/BIS give exact snapshot obstructions. Use actual
+   Bellman/source chronology for any proposed extra cancellation.
+3. **Actual spatial communication:** use IFC/BVO only on their actual laws.
    Seek a native-paid noisy decoder rate beating the polynomial overlap;
    existing C/z fidelity at epsilon=e^(-z) does not imply that rate.
 4. **General contrast:** RLC's residual smallness is the remaining assumption
    in its block contraction. Repeating that perturbative argument at full
    discrepancy does not close it.
 
-NEXT_ACTION: finish and independently check the common-posterior physical
-entropy and auxiliary information identities, including all full-tail and
-physical/amplitude boundary terms. In parallel, use actual native dynamics
-at the noisy spatial trace, without substituting auxiliary copied measures.
+NEXT_ACTION: test the two-color full-tail pressure/source identity against
+the actual repeated-product-source population, retaining the Borel-carrier
+commutator. Check product-source slope averaging at the exact stable mark
+order and seek a native work cancellation beyond arbitrary snapshots.
+In parallel, test whether LMS26's conditional bounds yield a stronger
+actual occupation estimate, without substituting auxiliary copied laws.
 
 ALTERNATIVE_ACTION: an actual common-output communication estimate at
 arbitrary contrast. Preserve all partial results and explicit obstructions.

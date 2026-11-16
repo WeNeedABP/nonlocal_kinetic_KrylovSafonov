@@ -1,0 +1,43 @@
+{
+  "purpose": "Finite floating-point sanity check only; exact proof is LMS26.",
+  "cases": 20000,
+  "seed": 20261116,
+  "minimum_normalized_sector_margin": 5.281028098276315e-05,
+  "sharpness_examples": [
+    {
+      "contrast": 1.1,
+      "theta": 0.0022675736961451282,
+      "joint_to_output": 441.0000064681666,
+      "predicted_limit": 440.9999999999993,
+      "physical_current": 0.0
+    },
+    {
+      "contrast": 2,
+      "theta": 0.1111111111111111,
+      "joint_to_output": 9.000000002384686,
+      "predicted_limit": 9.0,
+      "physical_current": 0.0
+    },
+    {
+      "contrast": 4,
+      "theta": 0.36,
+      "joint_to_output": 2.7777777779713797,
+      "predicted_limit": 2.7777777777777777,
+      "physical_current": 8.881604263782387e-22
+    },
+    {
+      "contrast": 10,
+      "theta": 0.6694214876033059,
+      "joint_to_output": 1.493827160535522,
+      "predicted_limit": 1.493827160493827,
+      "physical_current": 1.0092855322110837e-21
+    },
+    {
+      "contrast": 100,
+      "theta": 0.9607881580237231,
+      "joint_to_output": 1.0408121620146238,
+      "predicted_limit": 1.0408121620242834,
+      "physical_current": 0.0
+    }
+  ]
+}

@@ -9,3 +9,7 @@ Starting main commit: `bcaa06dfac7acafb2a8d45dcef2bbbc588573dc3`, complete tree 
 The [source index](SOURCE_INDEX.md) identifies six first-bundle results and six distinct written reviews: RLC26 (proper-class theorem), AJS/SPH/MWE (auxiliary results), BVO (conditional overlap), and SAO (method obstruction). The original target remains unresolved. Reviewed statements retain all additional hypotheses. Superseded drafts and exact inherited navigation are preserved.
 
 Root owns shared navigation and publication. Three workers continue native information, arbitrary-contrast Fourier/posterior analysis, and actual-law communication. A milestone commit is preservation, not a stopping point. No background work after a final reply is promised.
+
+Second milestone: the independently reviewed LMS26 logarithmic-mean sector bound gives the explicit every-contrast deficit delta=4lambdaLambda/(lambda+Lambda)^2. UPI correctly credits the earlier FHB full-posterior mechanism. IFC gives compact-path prescribed-ball reachability; FCD gives a conditional packing threshold. BIP/BIS, FMC, BPA and PRA retain their respective snapshot, accounting, conditional-graph and literal-product scopes. The source index binds all versions and reviews.
+
+The first milestone was pushed and verified as `ae1cebf3bf2d157c061bca3014c99e2f8c34acaf`; its complete 7,068-path receipt is in `outputs/publication_01.json`. The second milestone is being published; research continues within the unchanged window.
