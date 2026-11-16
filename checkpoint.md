@@ -36,7 +36,12 @@ not a claim that the full window has elapsed.
   expected complete tree: five intended navigation updates and 13 additions;
   no other change or deletion. Local HEAD/index and origin/main agree.
   The receipt is `research/2026-11-16-continuation/outputs/publication_01.json`.
-  Later research changes remain pending until their next publication.
+  Second mathematical bundle published and fully verified as
+  `27ef2d5a5b50a397da6a0c4cd1f39311715e7c1d`, tree
+  `64e0dd8d4893ffcfdcf164767e388b51a9260cf3`: seven navigation updates,
+  twenty additions, all 7,016 files checked, no unrelated change/deletion.
+  Local main/index and origin/main agree. Receipt: `outputs/publication_02.json`
+  in this window. Later ongoing computation and new probes remain pending.
 
 ## Exact authority and mathematical contract
 
@@ -120,39 +125,76 @@ Exact source versions and their separate reviews are in the
   physical-time remainder and complete-cover scheduling. Four calibration
   boxes improve; no completed new global source bound has yet been claimed.
 
+## Third reviewed bundle and current gates
+
+Observed checkpoint clock: **2026-11-16 17:15:23 UTC**, elapsed 2:02:54.
+The fixed 01:12:29 UTC deadline is unchanged. Third publication is being
+prepared from frozen reviewed files only; its commit is not yet claimed.
+
+- **ASC/MSA, CHECKED:** fixed-time scalar/matrix averaged projections at
+  structural small Fourier contrast; decay delta<1 and delta<d respectively.
+  No conditional spatial density, joint-projection density, additive
+  Markov smoothing or general-contrast overlap is inferred.
+- **ABA26, CHECKED:** the inherited near-additive classical theorem admits
+  a proximity threshold depending on d,sigma and the stable lower reserve,
+  independent of the additive reference upper bound. Final localization
+  constants still depend on that upper bound. FMP/columns absorb arbitrary
+  Borel-time additive baselines by positive-word domination.
+- **CAP/EOF/EAW, CHECKED:** legal convex/running/fixed anchor profiles keep
+  the actual collision estimate but retain conditional-shear and upper
+  anchor terms. EAW's integrating factor amplifies its apparently small
+  terminal coefficient to the complete cohort mass.
+- **OPD/LBV/CBV, CHECKED:** positive observable-core posterior velocity
+  dissipation, explicit live-density W1,1/BV, and full local spacetime BV.
+  The collision vector has F_i>=-C g_i and ||F_i||_1<=2C||g_i||_1.
+  No domination or convergence of the true exit posterior is implied.
+- **CSL, CHECKED:** on one unchanged native ground law, broad compact
+  shears have a uniform positive birth floor; collision and conditional
+  shear-prior currents become arbitrarily small with a fixed-parameter
+  order. The exact upper-anchor K score retains a positive debit. This
+  isolates anchor information rather than closing LBE15.
+- **FGD26/BEP26, CHECKED:** one fixed continuous-off-diagonal even row
+  defeats all finite-p reference fractional graph bounds. Besov fine
+  index1 is sufficient and sharp; the reference resolvent does not gain
+  that endpoint. Circle and real-line statements are separately proved.
+  The smooth tests' sources grow, and they retain a positive Holder
+  modulus, so they are not target counterexamples.
+- **ETB26, CHECKED:** exact time Bernstein controls and a spatial/velocity
+  remainder sharpen specified boxes; every exact calibration was
+  independently reproduced. The frozen-cover cap driver checks an exact
+  recursive partition and retains all unvisited parent bounds. No final
+  global output is claimed until it is completed and checked.
+
 ## Actual computation and open research
 
-The continuous f32 exchange search reinjects fresh full-Cauchy source
-maxima after each round. Later witnesses expose earlier apparent gains;
-all sampled values remain diagnostics. A revised separator ranks SIGNED
-residuals and searches every time knot and both velocity faces. A separate
-complete-cover TBE26 certificate for profile006 is actively computing with
-its own recorded 90-minute cap, inside this unchanged project window.
-Its exact input, logs and all ongoing profiles are in this window's
-`code/` and `results/`; evolving outputs are excluded from the current
-mathematical publication until a stable result can be checked.
+The continuous f32 searches have completed. A common-witness reevaluation
+of all 79 accepted profiles uses 5848 identical witnesses, including rejected
+trial evidence. The best finite diagnostic is line-search profile 012,
+with found source about .0282466 and Fejer norm about 2.943415; these are NOT
+an upper source certificate. Earlier profile 006's apparent low residual
+was invalidated by an exact legal source floor at least .1647051147.
+Its 90-minute complete-cover run is still active. TBE26's parent remains
+unchanged; ETB26 will cap only completed frozen parent leaves.
 
-The native worker is testing age-concentrated legal anchor weights.
-Convex combinations of hinge weights retain the actual-row lower bound,
-but concentration at the terminal anchor can multiply the native error;
-no uniform terminal-prior rate has been proved. The Fourier worker is
-checking a spatial-only bootstrap beyond the small-contrast column
-threshold. Simple time subdivision does not reduce the contrast reserve,
-and full-phase density is already obstructed by inherited actual laws.
+The tested direct kinetic scaling seed at frequency 128 has a rigorous
+interior source witness above 1725.0406 because of expanded velocities and
+time extension. This seed is parked. The finite-profile records, exact
+point certificates and scaling explanation are being separately bound for
+a later computational publication. They do not defeat every exponent.
 
-NEXT_ACTION: pay HEB7 or LBE15 on the SAME native ensemble with structural
-constants and the original order of limits. Test the new anchor weights
-against their full time derivative and terminal factor before using them.
-The general SLC/HPC route remains available with its original scope.
+NEXT_ACTION: use native dynamics to control the surviving anchor-information
+or exit-versus-live posterior term, with its full true-terminal chronology.
+CBV supplies bulk compactness; it does not by itself select or pay the exit
+trace. The older timewise HEB7/reference-current gate remains open.
 
-ALTERNATIVE_ACTION: derive a genuinely new arbitrary-contrast spatial
-Fourier gain; do not claim that FMP's pointwise contraction alone sums the
-strong column bound. Continue the exact source separator/cover, record
-complete outputs, and distinguish any finite-profile certificate from a
-fixed-tuple all-exponent countersequence.
+ALTERNATIVE_ACTION: prove a general-contrast spatial communication mechanism,
+or complete the new residual tail/truncated-moment coupling criterion
+without pretending that a pointwise Fourier contraction sums strong
+columns. Finish and independently check the complete numerical cover and
+its exact-time cap. The mathematical workers and computation remain active.
 
-The exact target remains unresolved. The window is still ACTIVE;
-publication is a preservation milestone, not a stopping condition.
+The exact target remains unresolved. Publication is a preservation milestone,
+not a stopping condition for this fixed research window.
 
 ## Exact target (unchanged)
 

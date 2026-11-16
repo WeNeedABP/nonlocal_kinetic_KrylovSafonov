@@ -6,13 +6,27 @@ deadline 2026-11-17 01:12:29 UTC. Starting main commit: b0d16ae6ae33f19ac9055f15
 
 The [source index](SOURCE_INDEX.md) records exact proof versions, review
 provenance, extra assumptions and open premises. The full inherited
-checkpoint and navigation are in `inherited/`; their historical active
-window labels do not govern this run.
+checkpoint and navigation are in `inherited/`; historical window labels
+do not govern this run. Published milestones before this bundle are
+840918a643c7d36e2ac156f139707ec9cb295932 and
+27ef2d5a5b50a397da6a0c4cd1f39311715e7c1d, with full-tree receipts.
 
-New checked work: FMP/RFC26/FGA give actual Fourier-measure laws, spatial
-columns and their exact representation scope. IAA/OAH/HEB/LBE pay native
-actual-row terms at d=1 while retaining the reference or terminal-prior
-gate. RGA and FEP26 disprove specific proposed estimates; TBE26 improves
-exact finite-profile enclosure. Ongoing source searches and complete-cover
-computations are not final certificates. The unrestricted target remains
-open; publication does not end this fixed research window.
+Checked Fourier work now includes full-activity laws, reciprocal spatial
+columns, averaged scalar/matrix projections, and additive-baseline
+absorption with an upper-bound-independent proximity threshold. These
+retain explicit proper-class hypotheses. General small contrast was
+already covered by SH/TR.
+
+Native d=1 work pays actual-row terms, retains positive posterior
+velocity energy and proves local spacetime BV of the live auxiliary
+populations. Compact same-law shears isolate a positive anchor-information
+debit even as the other two currents become small. Convex age and
+exponential weight probes retain the terminal issue; no trace estimate or
+unrestricted theorem is claimed.
+
+FGD26/BEP26 sharpen the failed graph-norm route to one fixed row and its
+sharp Besov endpoint. FEP26 remains a full-tail posterior-energy
+obstruction. TBE26/ETB26 improve rigorous finite-profile enclosures.
+Global certificate/refinement outputs are checked separately from finite
+floating witness rankings. The target remains open and the fixed window
+is active; publication is preservation, not a stopping condition.

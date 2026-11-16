@@ -1,56 +1,59 @@
 # Active 16 November 2026 continuation
 
-Target v1 remains **UNRESOLVED**. Exact statement: [docs/research/TARGET.md](docs/research/TARGET.md).
-The fixed window is **2026-11-16 15:12:29 UTC to 2026-11-17 01:12:29 UTC**.
-Current exact proofs and reviews: [16 November source index](research/2026-11-16-continuation/SOURCE_INDEX.md).
-The preceding summary is preserved in [inherited/SUMMARY.md](research/2026-11-16-continuation/inherited/SUMMARY.md).
-First new publication: `840918a643c7d36e2ac156f139707ec9cb295932`, fully verified.
+Target v1 remains **UNRESOLVED**. Complete authority:
+[docs/research/TARGET.md](docs/research/TARGET.md). The fixed window is
+**2026-11-16 15:12:29 UTC to 2026-11-17 01:12:29 UTC**.
+Exact versions and scoped reviews: [16 November index](research/2026-11-16-continuation/SOURCE_INDEX.md).
+Published before the present bundle: 840918a643c7d36e2ac156f139707ec9cb295932
+and 27ef2d5a5b50a397da6a0c4cd1f39311715e7c1d, each fully tree-verified.
 
-**Recovery corrections.** The previous ninth bundle was already published.
-Its pending RFC/existence text was absent; the present sources are new
-reconstructions. General small contrast was already settled in SH1--SH6
-for arbitrary measurable rows. Fourier density conclusions retain their
-separate value without enlarging that target regime by themselves.
+**Scope recovery.** Earlier SH/TR already prove the exact target for small
+pointwise perturbations with arbitrary measurable radial/angular/base
+variation. New Fourier columns retain separate actual-law value; they
+are not relabeled as new qualitative small-contrast Holder regimes.
 
-**FMP/RFC26/FGA — CHECKED.** Actual full-activity Fourier-measure laws are
-well posed at every strict reserve. The new reciprocal-frequency common
-reference proves actual spatial columns for arbitrary physical-time
-routing, in every dimension, at structural small contrast: decay N^-delta
-for each fixed delta<1/(1+sigma), L2_t H_x^u for u<delta/2, and the stated
-mixed-time Holder density range. Finite frequency grids preserve the
-reserve and converge as actual laws. A forced-atom Fourier-variation
-argument proves that pointwise contrast alone cannot supply this extra
-representation, even for smooth scalar-in-mark coefficients.
+**Checked positive Fourier work.** FMP gives unique full-activity laws at
+every strict Fourier reserve; RFC26 gives reciprocal spatial columns
+with arbitrary timewise routing at small contrast. FGA preserves reserve
+under finite-grid approximation and proves the representation barrier.
+ASC/MSA add scalar/matrix averaged projections with decay delta<1 and delta<d, respectively.
+ABA26 shows that a common independent additive remainder does not worsen
+the translation coupling: the near-reference perturbation threshold is
+independent of the additive upper bound. Localization constants retain
+that bound. General contrast and arbitrary representation remain open.
 
-**IAA/OAH/HEB/LBE — CHECKED auxiliary d=1 progress.** Integrated anchor
-adjoints pay the actual-row native error. A legal one-sided anchor hinge
-pays the pure-bit actual current by its own entropy, retaining both true
-faces and unbounded shear tails. HEB's evolving balance leaves the exact
-TIMEWISE reference-row lower bound HEB7 open. The live Bayes alternative
-pays collisions and cancels common transport; its terminal score retains
-a nonnegative exit-versus-live Bregman defect. Native fidelity pays the
-exit entropy, but not this defect. LBE15 remains open. Changing the anchor
-weight must pay its own time derivative and terminal amplification.
+**Checked native work, d=1.** IAA/OAH pay actual-row terms with legal true
+anchors. HEB and LBE retain precise reference/current and terminal-prior
+gates. OPD keeps a positive observable-core Bregman velocity dissipation;
+LBV/CBV give explicit live-density compactness and full local spacetime BV,
+with bounded collision loss. CSL uses one unchanged native law and compact
+shears to make collision and shear-prior errors small while preserving a
+uniform birth floor. Its upper-anchor K score remains positively sized.
+CAP/EOF/EAW retain the exact clock and terminal terms, including the
+integrating-factor amplification of a small-looking exponential weight.
+No trace payment follows from these bulk estimates.
 
-**RGA/FEP26 — CHECKED method obstructions.** RGA defeats uniform fractional
-graph-norm absorption. FEP26 uses a genuine two-atom posterior to defeat
-full endpoint-energy domination by kinetic stable-noise dissipation,
-even after amplitude averaging; small marks admit a positive comparison.
-Neither is a classical-solution counterexample or a rejection of every
-native entropy method.
+**Checked proof-route obstructions.** FGD26 strengthens RGA to one fixed
+continuous-off-diagonal even row, with failure of every finite-p reference
+graph bound and an a.e. divergent modified PV on a reference-domain limit.
+BEP26 gives the sharp Besov fine-index-one bound and proves that the
+reference resolvent cannot gain it. The smooth family still has growing
+sources and a uniform positive Holder modulus. FEP26's genuine posterior
+example excludes full-tail endpoint-energy domination but retains a
+small-mark comparison. None is a target counterexample.
 
-**TBE26 — CHECKED exact computational refinement.** Tensor Bernstein
-coefficients sharpen the same Taylor-polynomial boxes while preserving
-the audited full-mark support, physical-time remainder and complete
-cover. Four exact calibrations improve. Dynamic source exchange and a
-new complete-cover run are active; later peaks revise earlier sampled
-residuals upward. No new global upper certificate or all-exponent
-countersequence is inferred from those evolving diagnostics.
+**Exact computation.** TBE26/ETB26 sharpen rigorous finite-profile bounds,
+with ETB keeping physical time polynomial-exact. The root reproduced all
+four new boxes and checked the frozen-cover cap algorithm. The ongoing
+parent cover and future cap need their own completed output verification.
+A 79-profile common-witness ranking is a diagnostic only; a frequency 128
+scaled seed is parked after an exact source witness above 1725. No finite
+profile is presented as a fixed-tuple all-exponent countersequence.
 
-**Next executable work.** Pay HEB7 or LBE15 with original native chronology,
-or obtain an arbitrary-contrast spatial-only Fourier improvement. Continue
-continuous source separation and exact complete-cover certification. The
-fixed project window remains open.
+**Next executable work.** Control the surviving native anchor information
+or timewise reference term; test the new residual-mass coupling criterion;
+seek actual spatial overlap at general contrast; finish and check the
+complete numerical cover. The fixed project window remains open.
 
 ---
 

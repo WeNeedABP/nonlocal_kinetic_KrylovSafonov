@@ -1,0 +1,16 @@
+{
+  "milestone": 2,
+  "commit": "27ef2d5a5b50a397da6a0c4cd1f39311715e7c1d",
+  "tree": "64e0dd8d4893ffcfdcf164767e388b51a9260cf3",
+  "parent": "840918a643c7d36e2ac156f139707ec9cb295932",
+  "verified_at_utc": "2026-11-16 16:09:15 UTC",
+  "verified_files": 7016,
+  "intended_updates": 7,
+  "intended_additions": 20,
+  "unrelated_changes": 0,
+  "deletions": 0,
+  "remote_branch": "main",
+  "force": false,
+  "complete_tree_match": true,
+  "note": "Verified explicit tree SHA after the connector's commit-treeish response echoed the requested commit ID in its top-level sha."
+}

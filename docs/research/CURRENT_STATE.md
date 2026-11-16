@@ -5,22 +5,28 @@ The exact target remains unresolved. The fixed window is
 See [current checkpoint](../../checkpoint.md) and
 [current exact proof/audit index](../../research/2026-11-16-continuation/SOURCE_INDEX.md).
 
-FMP/RFC26 now give actual full-activity laws and small-contrast spatial
-densities for arbitrary timewise Fourier-measure routing. FGA proves
-reserve-preserving approximation and a strict representation barrier.
-General small-contrast Holder regularity was already covered by SH.
+FMP/RFC26 establish actual full-activity Fourier-measure laws and
+small-contrast spatial densities. ASC/MSA add averaged projection norms;
+ABA26 removes additive-upper-bound dependence from the near-reference
+smallness threshold. Their extra hypotheses remain. SH/TR already cover
+the corresponding general small pointwise perturbation regimes.
 
-At d=1, IAA/OAH pay the actual native current with legal true-anchor
-weights. HEB7 still requires a TIMEWISE rough-reference lower bound.
-LBE's Bayes version pays collision and transport but leaves the exact
-terminal-prior Bregman defect LBE15. These are the current native gates;
-no unrestricted theorem or all-dimensional hinge conclusion is claimed.
-RGA and FEP26 are precise method obstructions. TBE26 improves exact
-finite-profile enclosure; ongoing source searches and complete-cover
-computation have not yet produced a new final global certificate.
+At d=1, OPD retains posterior velocity dissipation; LBV/CBV prove local
+spacetime BV of the auxiliary live densities and bounded collision loss.
+CSL makes collision and conditional-shear currents small while retaining
+a positive upper-anchor information debit. CAP/EOF/EAW show why changing
+scalar weights does not erase the true exit term. HEB7 and LBE15 remain
+open, and bulk compactness is not an exit-trace estimate.
+
+FGD26/BEP26 strengthen the fractional graph obstruction to one fixed row
+and identify its sharp Besov endpoint; they do not refute Holder regularity.
+ETB26 improves checked local source enclosures with exact physical time.
+Global complete-cover results and finite floating rankings are kept
+separate. The window remains active; the next task is the native
+information estimate or a new actual spatial communication argument.
 
 The preceding version is preserved byte-for-byte in the current window's
-`inherited/docs/research/` directory. Its detailed historical frontier follows.
+`inherited/docs/research/` directory. Its historical frontier follows.
 
 ---
 

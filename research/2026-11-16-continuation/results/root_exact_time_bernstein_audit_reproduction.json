@@ -1,0 +1,88 @@
+{
+  "status": "EXACT_ETB_REPRODUCTION_AND_PARTITION_CHECKS_PASSED",
+  "calibration_sha256": "a0d4255341b2d44a982ab7a598f546d65e0a1956bef901b72eeda62eca48fe9a",
+  "self_test": {
+    "status": "PASSED_EXACT_2D_BERNSTEIN_IDENTITIES",
+    "identities_checked": 56
+  },
+  "boxes": [
+    {
+      "bounds": [
+        [
+          "7/8",
+          "1"
+        ],
+        [
+          "0",
+          "1/16"
+        ],
+        [
+          "-1",
+          "-3/4"
+        ]
+      ],
+      "scaled_upper": "884934396206131308714981098699",
+      "exact_match": true
+    },
+    {
+      "bounds": [
+        [
+          "5/8",
+          "3/4"
+        ],
+        [
+          "0",
+          "1/16"
+        ],
+        [
+          "0",
+          "1/4"
+        ]
+      ],
+      "scaled_upper": "407696229565419346411105278525",
+      "exact_match": true
+    },
+    {
+      "bounds": [
+        [
+          "3/4",
+          "7/8"
+        ],
+        [
+          "1/4",
+          "5/16"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ]
+      ],
+      "scaled_upper": "1094754082638434455790498999936",
+      "exact_match": true
+    },
+    {
+      "bounds": [
+        [
+          "15/16",
+          "1"
+        ],
+        [
+          "0",
+          "1/32"
+        ],
+        [
+          "-1",
+          "-7/8"
+        ]
+      ],
+      "scaled_upper": "0",
+      "exact_match": true
+    }
+  ],
+  "partition_rejections": [
+    "hole",
+    "duplicate",
+    "overlap"
+  ],
+  "scope": "Exact same-box recomputation and independent coverage-check examples; no global source bound asserted."
+}

@@ -61,7 +61,7 @@ READ_NEXT: [notes/rough_mark_rows_defeat_uniform_fractional_graph_norm_absorptio
 
 FILE: [README.md](README.md)
 
-SOURCE_HASH: `3612e09dae3145d898a3c9168e97b29975acd203`
+SOURCE_HASH: `7cf5997d2de4881a97aa4a8761ae18db87f2dad2`
 
 SUMMARY: Exact scope, new fixed 10-hour authorization, inherited provenance and current gate. Navigation only.
 
@@ -259,6 +259,298 @@ SUMMARY: Complete local bounds for four boxes only, with support/remainder recor
 
 READ_NEXT: [notes/challenge_tensor_bernstein_enclosure_for_exact_source_profiles.md](notes/challenge_tensor_bernstein_enclosure_for_exact_source_profiles.md).
 
+## Third checked mathematical bundle
+
+### ASC v1 — CHECKED AUXILIARY
+
+FILE: [notes/fourier_averaged_affine_shear_columns_and_bootstrap_scope.md](notes/fourier_averaged_affine_shear_columns_and_bootstrap_scope.md)
+
+SOURCE_HASH: `69e6c650373a7f96b9e9c9099ba725d76e452b5a`
+
+SUMMARY: Fixed physical time, averaged scalar shear columns with every decay delta<1 at structural small Fourier contrast; no additive Markov bootstrap.
+
+READ_NEXT: [audits/root_audit_averaged_affine_shear_columns.md](audits/root_audit_averaged_affine_shear_columns.md).
+
+### ASC v1 review — NO_GAP_FOUND
+
+FILE: [audits/root_audit_averaged_affine_shear_columns.md](audits/root_audit_averaged_affine_shear_columns.md)
+
+SOURCE_HASH: `1b6079b35c1f1d6f350cbe430195da6dd7c56297`
+
+SUMMARY: Independent version-bound written reconstruction of the preceding source and its stated interfaces; no formal verification or unrestricted target conclusion.
+
+READ_NEXT: [notes/fourier_averaged_affine_shear_columns_and_bootstrap_scope.md](notes/fourier_averaged_affine_shear_columns_and_bootstrap_scope.md).
+
+### MSA v1 — CHECKED AUXILIARY
+
+FILE: [notes/fourier_matrix_shear_columns_and_no_additive_bootstrap.md](notes/fourier_matrix_shear_columns_and_no_additive_bootstrap.md)
+
+SOURCE_HASH: `e442217c304bb2af3097538b0cd4e8fa0742ab6c`
+
+SUMMARY: Matrix-averaged projection columns with delta<d at small Fourier contrast; two scalar parameters suffice in d=2; no actual-cohort overlap theorem.
+
+READ_NEXT: [audits/root_audit_matrix_shear_columns.md](audits/root_audit_matrix_shear_columns.md).
+
+### MSA v1 review — NO_GAP_FOUND
+
+FILE: [audits/root_audit_matrix_shear_columns.md](audits/root_audit_matrix_shear_columns.md)
+
+SOURCE_HASH: `1de82f4850992847b18cd9e71fb7a35d7ec093d5`
+
+SUMMARY: Independent version-bound written reconstruction of the preceding source and its stated interfaces; no formal verification or unrestricted target conclusion.
+
+READ_NEXT: [notes/fourier_matrix_shear_columns_and_no_additive_bootstrap.md](notes/fourier_matrix_shear_columns_and_no_additive_bootstrap.md).
+
+### ABA26 v1 — CHECKED AUXILIARY
+
+FILE: [notes/fourier_additive_baseline_absorption_and_uniform_contrast_threshold.md](notes/fourier_additive_baseline_absorption_and_uniform_contrast_threshold.md)
+
+SOURCE_HASH: `bc7e0518ac781e010a4f66a3f087f9e8d03de2c5`
+
+SUMMARY: The near-additive classical threshold is independent of the additive upper bound; full-activity Fourier laws and positive columns absorb arbitrary Borel-time additive baselines. Existing TR qualitative regime retained.
+
+READ_NEXT: [audits/native_audit_additive_baseline_absorption.md](audits/native_audit_additive_baseline_absorption.md).
+
+### ABA26 v1 review — NO_GAP_FOUND
+
+FILE: [audits/native_audit_additive_baseline_absorption.md](audits/native_audit_additive_baseline_absorption.md)
+
+SOURCE_HASH: `94816135ba26c3f5c6734c7975494bbb1d06a6db`
+
+SUMMARY: Independent version-bound written reconstruction of the preceding source and its stated interfaces; no formal verification or unrestricted target conclusion.
+
+READ_NEXT: [notes/fourier_additive_baseline_absorption_and_uniform_contrast_threshold.md](notes/fourier_additive_baseline_absorption_and_uniform_contrast_threshold.md).
+
+### CAP v1 — CHECKED AUXILIARY
+
+FILE: [notes/native_convex_age_profiles_and_residual_shear_flux.md](notes/native_convex_age_profiles_and_residual_shear_flux.md)
+
+SOURCE_HASH: `3cc6a19cd1c4e4781da03a492b925853fb9af1dd`
+
+SUMMARY: Convex decreasing running age profiles preserve the hinge collision bound; exact clock cancellation retains shear-prior flux and upper-anchor score.
+
+READ_NEXT: [audits/fourier_audit_convex_age_profiles_and_residual_shear_flux.md](audits/fourier_audit_convex_age_profiles_and_residual_shear_flux.md).
+
+### CAP v1 review — NO_GAP_FOUND
+
+FILE: [audits/fourier_audit_convex_age_profiles_and_residual_shear_flux.md](audits/fourier_audit_convex_age_profiles_and_residual_shear_flux.md)
+
+SOURCE_HASH: `6959e914d02c71b7379974c15a7292d96f9b499e`
+
+SUMMARY: Independent version-bound written reconstruction of the preceding source and its stated interfaces; no formal verification or unrestricted target conclusion.
+
+READ_NEXT: [notes/native_convex_age_profiles_and_residual_shear_flux.md](notes/native_convex_age_profiles_and_residual_shear_flux.md).
+
+### EOF v1 — CHECKED AUXILIARY
+
+FILE: [notes/fourier_exponential_offset_entropy_flux_and_shear_prior_gate.md](notes/fourier_exponential_offset_entropy_flux_and_shear_prior_gate.md)
+
+SOURCE_HASH: `a9bcac2906cf4ad89a264219455fe46eadf9b477`
+
+SUMMARY: Running exponential offset weight cancels exactly against its exit flux; the conditional shear prior and upper-anchor remainder remain.
+
+READ_NEXT: [audits/native_audit_exponential_offset_flux_and_shear_prior_gate.md](audits/native_audit_exponential_offset_flux_and_shear_prior_gate.md).
+
+### EOF v1 review — NO_GAP_FOUND
+
+FILE: [audits/native_audit_exponential_offset_flux_and_shear_prior_gate.md](audits/native_audit_exponential_offset_flux_and_shear_prior_gate.md)
+
+SOURCE_HASH: `fd8885bdfdd6a539bd0d70897e22b0d5d5dd18b8`
+
+SUMMARY: Independent version-bound written reconstruction of the preceding source and its stated interfaces; no formal verification or unrestricted target conclusion.
+
+READ_NEXT: [notes/fourier_exponential_offset_entropy_flux_and_shear_prior_gate.md](notes/fourier_exponential_offset_entropy_flux_and_shear_prior_gate.md).
+
+### EAW26 v1 — CHECKED AUXILIARY
+
+FILE: [notes/exponential_anchor_weights_and_terminal_amplification.md](notes/exponential_anchor_weights_and_terminal_amplification.md)
+
+SOURCE_HASH: `cfef6439df0e42b31a5658119e82f53656ee3f51`
+
+SUMMARY: Fixed exponential anchor weights are legal positive hinge mixtures, but their integrating factor amplifies the apparent terminal error to the whole cohort mass.
+
+READ_NEXT: [audits/native_audit_exponential_anchor_terminal_amplification.md](audits/native_audit_exponential_anchor_terminal_amplification.md).
+
+### EAW26 v1 review — NO_GAP_FOUND
+
+FILE: [audits/native_audit_exponential_anchor_terminal_amplification.md](audits/native_audit_exponential_anchor_terminal_amplification.md)
+
+SOURCE_HASH: `a488d89fdaea03274e46db6876697bf7965e047b`
+
+SUMMARY: Independent version-bound written reconstruction of the preceding source and its stated interfaces; no formal verification or unrestricted target conclusion.
+
+READ_NEXT: [notes/exponential_anchor_weights_and_terminal_amplification.md](notes/exponential_anchor_weights_and_terminal_amplification.md).
+
+### OPD v1 — CHECKED AUXILIARY
+
+FILE: [notes/native_observable_core_posterior_dissipation.md](notes/native_observable_core_posterior_dissipation.md)
+
+SOURCE_HASH: `bc80eb42d3a01fb6017d67d9c9ffaed7514fa5fc`
+
+SUMMARY: A common observable stable core retains a nonnegative posterior Bregman velocity energy, uniformly integrated at fixed clipping; no exit-trace payment.
+
+READ_NEXT: [audits/fourier_audit_observable_core_and_live_density_compactness.md](audits/fourier_audit_observable_core_and_live_density_compactness.md).
+
+### OPD v1 review — NO_GAP_FOUND
+
+FILE: [audits/fourier_audit_observable_core_and_live_density_compactness.md](audits/fourier_audit_observable_core_and_live_density_compactness.md)
+
+SOURCE_HASH: `84ffabf573a7d65c46b215a860270c8a1da2b247`
+
+SUMMARY: Independent version-bound written reconstruction of the preceding source and its stated interfaces; no formal verification or unrestricted target conclusion.
+
+READ_NEXT: [notes/native_observable_core_posterior_dissipation.md](notes/native_observable_core_posterior_dissipation.md).
+
+### LBV v1 — CHECKED AUXILIARY
+
+FILE: [notes/native_live_density_bv_and_local_spacetime_compactness.md](notes/native_live_density_bv_and_local_spacetime_compactness.md)
+
+SOURCE_HASH: `bfc593a359f1d2b177d291430c2758b09348b1dc`
+
+SUMMARY: Explicit auxiliary live density has uniform velocity W1,1 and spatial BV bounds, weak time variation and local L1 compactness; exit trace remains separate.
+
+READ_NEXT: [audits/fourier_audit_observable_core_and_live_density_compactness.md](audits/fourier_audit_observable_core_and_live_density_compactness.md).
+
+### CBV v1 — CHECKED AUXILIARY
+
+FILE: [notes/native_collision_gain_loss_and_spacetime_bv.md](notes/native_collision_gain_loss_and_spacetime_bv.md)
+
+SOURCE_HASH: `bd13a1dcc45cfee687e7378fe47dd493a7c74241`
+
+SUMMARY: Actual observed collision loss is bounded pointwise by C times its own density; conservation gives full L1 current and local spacetime BV. No common Markov projection or exit domination.
+
+READ_NEXT: [audits/fourier_audit_collision_gain_loss_and_spacetime_bv.md](audits/fourier_audit_collision_gain_loss_and_spacetime_bv.md).
+
+### CBV v1 review — NO_GAP_FOUND
+
+FILE: [audits/fourier_audit_collision_gain_loss_and_spacetime_bv.md](audits/fourier_audit_collision_gain_loss_and_spacetime_bv.md)
+
+SOURCE_HASH: `09519d9b229eaf9f5e6f29c51b2416a4ac2950c3`
+
+SUMMARY: Independent version-bound written reconstruction of the preceding source and its stated interfaces; no formal verification or unrestricted target conclusion.
+
+READ_NEXT: [notes/native_collision_gain_loss_and_spacetime_bv.md](notes/native_collision_gain_loss_and_spacetime_bv.md).
+
+### CSL v1 — CHECKED AUXILIARY
+
+FILE: [notes/native_compact_shear_same_law_and_anchor_information_reduction.md](notes/native_compact_shear_same_law_and_anchor_information_reduction.md)
+
+SOURCE_HASH: `11ad258fdecac3be69c822fb36ec92fced6251de`
+
+SUMMARY: Broad compact shears on one original native law make collision and conditional-shear flux small with a uniform birth floor; the explicit anchor-information debit survives.
+
+READ_NEXT: [audits/fourier_audit_compact_shear_same_law_anchor_reduction.md](audits/fourier_audit_compact_shear_same_law_anchor_reduction.md).
+
+### CSL v1 review — NO_GAP_FOUND
+
+FILE: [audits/fourier_audit_compact_shear_same_law_anchor_reduction.md](audits/fourier_audit_compact_shear_same_law_anchor_reduction.md)
+
+SOURCE_HASH: `552d0e3277511846495aabcaa6e1d91315b16822`
+
+SUMMARY: Independent version-bound written reconstruction of the preceding source and its stated interfaces; no formal verification or unrestricted target conclusion.
+
+READ_NEXT: [notes/native_compact_shear_same_law_and_anchor_information_reduction.md](notes/native_compact_shear_same_law_and_anchor_information_reduction.md).
+
+### FGD26 v1 — CHECKED AUXILIARY
+
+FILE: [notes/challenge_one_fixed_row_has_no_fractional_graph_domain.md](notes/challenge_one_fixed_row_has_no_fractional_graph_domain.md)
+
+SOURCE_HASH: `d9d83d42bd8ceabb0627051ae81ba5196a79b11f`
+
+SUMMARY: One fixed increment-even continuous-off-diagonal row defeats every finite-p fractional graph bound; its continuous reference-domain limit has modified PV +infinity a.e. Smooth tests have growing source and uniform positive Holder modulus.
+
+READ_NEXT: [audits/root_audit_one_fixed_row_fractional_graph_domain.md](audits/root_audit_one_fixed_row_fractional_graph_domain.md).
+
+### FGD26 v1 review — NO_GAP_FOUND
+
+FILE: [audits/root_audit_one_fixed_row_fractional_graph_domain.md](audits/root_audit_one_fixed_row_fractional_graph_domain.md)
+
+SOURCE_HASH: `cb746af4882a0fbbf1413b87c4dcaff745c3fbb7`
+
+SUMMARY: Independent version-bound written reconstruction of the preceding source and its stated interfaces; no formal verification or unrestricted target conclusion.
+
+READ_NEXT: [notes/challenge_one_fixed_row_has_no_fractional_graph_domain.md](notes/challenge_one_fixed_row_has_no_fractional_graph_domain.md).
+
+### BEP26 v1 — CHECKED AUXILIARY
+
+FILE: [notes/challenge_sharp_besov_endpoint_for_unrestricted_rows.md](notes/challenge_sharp_besov_endpoint_for_unrestricted_rows.md)
+
+SOURCE_HASH: `050010e96980052bb9c59daaab484ac4146d421f`
+
+SUMMARY: Arbitrary rows map velocity Besov B^sigma_(p,1) to Lp; the same fixed row defeats every larger fine index, and the reference resolvent does not gain the endpoint. Circle and real-line arguments checked.
+
+READ_NEXT: [audits/root_audit_sharp_besov_endpoint.md](audits/root_audit_sharp_besov_endpoint.md).
+
+### BEP26 v1 review — NO_GAP_FOUND
+
+FILE: [audits/root_audit_sharp_besov_endpoint.md](audits/root_audit_sharp_besov_endpoint.md)
+
+SOURCE_HASH: `9da36c2170c081c4bf215b4173f3dbdc8c9ea58f`
+
+SUMMARY: Independent version-bound written reconstruction of the preceding source and its stated interfaces; no formal verification or unrestricted target conclusion.
+
+READ_NEXT: [notes/challenge_sharp_besov_endpoint_for_unrestricted_rows.md](notes/challenge_sharp_besov_endpoint_for_unrestricted_rows.md).
+
+### ETB26 v1 — CHECKED AUXILIARY
+
+FILE: [notes/challenge_exact_time_bernstein_spatial_remainder.md](notes/challenge_exact_time_bernstein_spatial_remainder.md)
+
+SOURCE_HASH: `40df7565e06bfca07c1203962a12f97b40bef60b`
+
+SUMMARY: Exact physical-time Bernstein controls remove mixed-time Taylor remainders; four complete local boxes and a frozen-cover cap algorithm checked, without a new global certificate.
+
+READ_NEXT: [audits/root_audit_exact_time_bernstein_and_cover_refinement.md](audits/root_audit_exact_time_bernstein_and_cover_refinement.md).
+
+### ETB26 v1 review — NO_GAP_FOUND
+
+FILE: [audits/root_audit_exact_time_bernstein_and_cover_refinement.md](audits/root_audit_exact_time_bernstein_and_cover_refinement.md)
+
+SOURCE_HASH: `4df7033ed032cee392d8c3bc3bd2651ca87909b4`
+
+SUMMARY: Independent version-bound written reconstruction of the preceding source and its stated interfaces; no formal verification or unrestricted target conclusion.
+
+READ_NEXT: [notes/challenge_exact_time_bernstein_spatial_remainder.md](notes/challenge_exact_time_bernstein_spatial_remainder.md).
+
+### ETB26 engine
+
+FILE: [code/challenge_exact_time_bernstein_source_bound.py](code/challenge_exact_time_bernstein_source_bound.py)
+
+SOURCE_HASH: `c8bc00df4b5b2d89f13ec3b1ae4bddd69090aa84`
+
+SUMMARY: Exact physical-time controls, two-coordinate polynomial enclosure and complete outward remainder.
+
+READ_NEXT: [audits/root_audit_exact_time_bernstein_and_cover_refinement.md](audits/root_audit_exact_time_bernstein_and_cover_refinement.md).
+
+### Frozen-cover cap driver
+
+FILE: [code/challenge_refine_complete_cover_with_exact_time.py](code/challenge_refine_complete_cover_with_exact_time.py)
+
+SOURCE_HASH: `82bcf3b497dab93e9725023eeaaf1fa3df2371f2`
+
+SUMMARY: Exact recursive partition validation; every selected leaf gets a valid minimum and all unvisited parent bounds remain.
+
+READ_NEXT: [audits/root_audit_exact_time_bernstein_and_cover_refinement.md](audits/root_audit_exact_time_bernstein_and_cover_refinement.md).
+
+### ETB26 four-box calibration
+
+FILE: [results/challenge_exact_time_bernstein_same_box_calibration.json](results/challenge_exact_time_bernstein_same_box_calibration.json)
+
+SOURCE_HASH: `c0114bf045c1f69b1223201a5c7c0a59f72d54e8`
+
+SUMMARY: Frozen exact scaled-integer bounds for four specified complete boxes only.
+
+READ_NEXT: [notes/challenge_exact_time_bernstein_spatial_remainder.md](notes/challenge_exact_time_bernstein_spatial_remainder.md).
+
+### ETB26 root reproduction
+
+FILE: [results/root_exact_time_bernstein_audit_reproduction.json](results/root_exact_time_bernstein_audit_reproduction.json)
+
+SOURCE_HASH: `3b3ecbd5b3259f7b633e6616a2d61bd053a20a08`
+
+SUMMARY: All four bounds reproduced exactly; 56 rational identities and partition hole/duplicate/overlap rejection checks.
+
+READ_NEXT: [audits/root_audit_exact_time_bernstein_and_cover_refinement.md](audits/root_audit_exact_time_bernstein_and_cover_refinement.md).
+
 ## Inherited scope and decisive inputs
 
 | Source | Exact Git blob | Scope retained |
@@ -296,7 +588,8 @@ HEB7 requires a timewise rough-reference lower bound on the actual d=1
 native ensemble, or LBE15 requires payment of the exit-versus-live posterior
 defect. Actual-row terms and their true-anchor weights are now paid at that
 scope. Higher dimensions retain the original native gate. RFC26 is proved
-at small contrast; arbitrary-contrast spatial columns remain open. TBE26's
-ongoing complete-cover computation and dynamic source search must be read
-from their completed result records before making numerical conclusions.
+at small contrast; arbitrary-contrast spatial columns remain open. The complete-cover computation and its ETB26 refinement must be read from
+their completed result records before making global numerical conclusions.
+CSL isolates a positive anchor-information debit even when its collision
+and shear-prior errors are small; CBV bulk compactness does not pay it.
 The unrestricted fixed-contrast classical target remains unresolved.
