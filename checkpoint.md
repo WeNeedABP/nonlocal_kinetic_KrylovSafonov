@@ -1,8 +1,8 @@
 # Research checkpoint — active evening continuation, 16 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
-10-hour window is ACTIVE. Three reviewed bundles were published and
-verified; a fourth mathematical milestone is being preserved. This is
+10-hour window is ACTIVE. Four reviewed bundles were published and
+verified; a fifth mathematical milestone is being preserved. This is
 not a claim that the budget elapsed or that the target is resolved.
 
 ## Execution, repository and preservation
@@ -22,7 +22,7 @@ not a claim that the budget elapsed or that the target is resolved.
 - Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
 - This newly authorized ten-hour window governs residual four-hour wording.
   Keep this deadline fixed across resumptions of THIS run.
-- Latest observed clock: **2026-11-16 22:39:28 UTC**, elapsed **3:00:21**.
+- Latest observed clock: **2026-11-16 23:41:30 UTC**, elapsed **4:02:23**.
   This is measured wall time, not a claim of ten hours or active CPU time.
 - Shell, files, primary web sources, GitHub connector, clock and three
   workers are available. There is no claimed platform boundary or promised
@@ -45,7 +45,13 @@ not a claim that the budget elapsed or that the target is resolved.
   paths and three binary blobs were checked, with no unexpected changes
   or deletions. Exact local Git synchronization was verified at 21:50:09.
   Receipt: `research/2026-11-16-evening-continuation/outputs/publication_03.json`.
-  Fourth publication is pending at these checkpoint bytes.
+  Fourth publication was verified at 22:42:08 UTC:
+  `9ae238273a9f7bdb48811adec7f5025714ac13bf`, tree
+  `980736b7b63f5cbb60212fc5b5a5b0fe668133c2`; all 7,181 paths
+  checked, seven intended changes and 43 additions, no deletions.
+  Exact local HEAD/index synchronization was verified at 22:45:52.
+  Receipt: `research/2026-11-16-evening-continuation/outputs/publication_04.json`.
+  Fifth publication is pending at these checkpoint bytes.
 
 ## Exact authority and contract
 
@@ -262,6 +268,47 @@ dependence and all contrast when position dependence is absent; this
 stronger established regime is now linked in the overview. Target v1,
 its original Euclidean norm and all fixed-tuple quantifiers are unchanged.
 
+## Fifth mathematical milestone
+
+Frozen proofs and separate written reviews are in the source index.
+CHECKED remains a scoped review label, not formal certification.
+
+- **FNT v3 / LOR / NSC:** finite absolute residual activity or a uniform
+  strictly lower-order residual moment pays the SAME actual fixed-gap
+  harmonic receiving trace and actual cross TV. NSC gives a uniform
+  spatial harmonic decoder and the complete native communication
+  contradiction with the original birth fibers. The moment must hold
+  on the actual constructed rows. ASV already covers the corresponding
+  target-shaped lower-order class; no new unrestricted regime is claimed.
+- **FPR:** without that moment, the entire coarse backward contribution
+  is at most C M(delta/M)^(1/8). One exact common actual fine harmonic
+  remainder under reference Duhamel remains. FPR16 is OPEN, including
+  its same-parent trace and the receiver coefficient commutator.
+- **MCL / RPF / LPF / SBO / FSA:** positive Mellin frequency chains give
+  concentrating actual rows. LPF localizes the fixed smooth-product
+  family; SBO concatenates it into one actual timewise row with no finite
+  spatial L2 occupation density near interior (3/4,0). FSA retains
+  divergent finite norms along smooth finite-head rows with all tails.
+  These are adjoint occupation obstructions, not native near-bit
+  examples or bounded classical Holder counterexamples.
+- **TPD / LCS:** actual terminal powers of order lambda/Lambda are
+  achievable, and this order is sharp at d=2,sigma=1/4 as contrast grows,
+  even for one fixed smooth product source. The upper obstruction is
+  contrast dependent, never a fixed-tuple all-exponent refutation.
+- **RLM:** the true product-birth shifted label m+(r-S)n, with a uniform
+  l-th moment, gives all-order actual spatial Fourier decay of order l
+  at any strict reserve. Polynomial history cost replaces an erroneous
+  product of label moments. Native birth-time uniformity is still extra.
+- **KHD diagnostic:** monotone grids retained positivity and forward/backward
+  duality and found no divergent mechanism in the tested fixed-gap family.
+  A spectral shortcut violated positivity and is rejected. The velocity
+  box is killed with full exit rates; the reward is not NLA's native one.
+
+Inherited SH and ASV full sources and audits were reopened. The local
+Hao--Zhang primary proof and the older HZS nonlocal-interface source check
+were also read; neither supplies the missing arbitrary mark diagonal.
+The target, exact constants contract and fixed deadline are unchanged.
+
 ## Active obligations and concrete actions
 
 1. **Native terminal information:** derive a same-law estimate using actual
@@ -279,15 +326,16 @@ its original Euclidean norm and all fixed-tuple quantifiers are unchanged.
    in its block contraction. Repeating that perturbative argument at full
    discrepancy does not close it.
 
-NEXT_ACTION: control the actual immutable source-minus-square HBT21,
-or exploit the actual product-cross leg in HRC6 under its FULL current
-loss test. Use BAT only as its proved age measure and PRS only for an
-already compatible positive-power error. Check the finite-feedback
-fixed-gap harmonic receiving trace as a proper-class calibration.
-The Fourier branch retains the initial product receiver factor before
-history disintegration and tests a common spatial column norm. SML
-rules out the direct inside-history ell^p promotion. HEB7/LBE15's
-source/ordinary-prior trace and the general residual contrast remain open.
+NEXT_ACTION: estimate FPR16's exact fine-principal harmonic remainder
+on its original actual source parent, or pay HBT21's complete actual
+immutable source-minus-square. Keep the common reward, ground, birth
+record, all tails, true exits and the prescribed limit order. A newly
+proved Brier-weighted logarithmic conditioning bound would still need
+an exact compatible signed source pairing. The Fourier branch now tests
+mass-zero initial-law differences, where common adjoint concentration
+may cancel; generic local L2 columns are ruled out by SBO/FSA. RLM's
+shifted-label moment is a constructive extra premise, not target data.
+HEB7/LBE15's source/ordinary-prior trace remains open.
 
 ALTERNATIVE_ACTION: an actual common-output communication estimate at
 arbitrary contrast. Preserve all partial results and explicit obstructions.

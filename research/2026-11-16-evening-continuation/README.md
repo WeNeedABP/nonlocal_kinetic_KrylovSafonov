@@ -28,3 +28,16 @@ distinctions. Every checked statement has a frozen separate review in the
 source index. Fourth publication is pending at these bytes. The observed
 clock is 22:39:28 UTC, elapsed 3:00:21; the fixed deadline is unchanged,
 and substantive research continues.
+
+
+Fifth milestone: FNT/LOR/NSC prove actual native receiving and spatial
+decoder interfaces under an explicit lower-order residual condition;
+FPR isolates the remaining principal forcing. TPD/LCS quantify the
+optimal high-contrast concentration order. LPF/SBO/FSA give fixed-source
+local L2 obstructions, including one actual row and smooth finite-head
+approximants, while RLM gives a constructive shifted-label-moment column
+bound. The exact Holder target remains unresolved. The fourth publication
+was verified at 9ae238273a9f7bdb48811adec7f5025714ac13bf (7,181 paths,
+no unexpected changes/deletions); its receipt is outputs/publication_04.json.
+The fifth publication is pending at these bytes. Observed clock 23:41:30
+UTC, elapsed 4:02:23; the same deadline 05:39:07 UTC remains active.

@@ -1,3 +1,80 @@
+# Fifth evening milestone — 16 November 2026
+
+Target v1 remains **UNRESOLVED**. The fixed deadline is **17 November
+2026 05:39:07 UTC**. Four bundles are pushed and verified through
+`9ae238273a9f7bdb48811adec7f5025714ac13bf`, with all 7,181 paths checked.
+The observed clock for this preservation is 23:41:30 UTC, elapsed
+4:02:23 from the original start. Research remains active.
+
+FNT26 proves the actual fixed-gap receiving trace under a finite
+absolute residual activity bound, including pointwise Borel perturbation
+and genuine natural-law identification. LOR26 extends the native smooth
+stage estimate to a strictly lower-order weighted residual moment.
+Both pay actual propagated cross terms. NSC26 then constructs a uniform
+spatial Holder decoder from the SAME harmonic field and proves the
+complete conditional native communication contradiction using literal
+receiving fidelity, compact actual lower balls and the original birth
+fibers. The extra moment is required on the ACTUAL selected rows.
+The corresponding target-shaped regime is already in inherited ASV.
+
+For unrestricted native rows, FPR26 isolates the principal difficulty:
+receiving energy is bounded by C M(delta/M)^(1/8) plus one exact
+same-parent trace of the common actual harmonic fine forcing under
+reference Duhamel. Its bit dependence cancels. The desired vanishing
+of that remainder is OPEN, and an explicit same-mark receiver coefficient
+commutator prevents discarding the principal feedback. HBT21's complete
+immutable source-minus-square also remains unsigned. These are distinct
+obligations; paying a reference trace does not close the actual ledger.
+
+MCL/RPF construct exact Mellin and rounded-frequency actual concentrating
+laws. LPF adds a positive-definite compact source and all-real Fourier
+positivity, obtaining a local squared L2 lower bound
+c_R N^(43/64)/log^4(eN) from one fixed smooth product source. SBO26
+concatenates those bursts into ONE Borel actual row whose spatial
+occupation has no finite L2 density in any neighborhood of the interior
+point (3/4,0). Incoming nonnegative Fourier coefficients dominate the
+Haar solution, so no source is reset between bursts. FSA26 supplies
+smooth finite-head approximants with individually bounded positive-age
+spatial densities and finite local L2 norms tending to infinity. All
+stable tails, one fixed ellipticity interval and one fixed source remain.
+No native bit, classical backward counterexample or failure of weaker
+integrability is supplied by these adjoint obstructions.
+
+TPD26 gives an explicit actual terminal concentration exponent
+c(d,sigma)lambda/Lambda and exponents approaching dimension near a
+constant row. LCS26 differentiates the Mellin integral at zero, with
+an explicit positive angular-log coefficient, and constructs smooth
+product families forcing any uniform exponent to be at most
+C lambda/Lambda at high contrast. Thus that ORDER is sharp at
+d=2,sigma=1/4; every fixed positive ratio still has a positive power.
+
+RLM26 gives a positive all-contrast endpoint result under a different
+extra hypothesis. The exact product receiver factor retains the
+shift m+(r-S)n at the original birth S. One l-th label moment costs
+rho^K K^max(1,l) along K interactions and yields spatial Fourier decay
+of order l, hence L2 columns for l>d/2. Exponential shifted moments
+give exponential decay. Unbounded dense spatial labels are allowed,
+but later native births need a uniform shifted moment of their own.
+
+The accepted monotone harmonic-energy diagnostic did not find growth
+diverging with frequency at its fixed gap. Its source, killed velocity
+box and velocity-gated terminal reward are not the native package.
+A spectral shortcut produced negative mass and variance and is
+explicitly rejected, with its output preserved. No numerical theorem
+or counterexample is claimed.
+
+SH's complete arbitrary-Borel small-relative-contrast theorem, ASV's
+logarithmic-defect theorem and their audits were reopened and credited.
+A primary-source recheck confirms the recent Hao--Zhang theorem is
+local second-order; the earlier repository source bridge already
+isolates the missing nonlocal same-mark diagonal. The next work is
+the actual fine-principal remainder, the immutable source ledger, and
+initial-law difference cancellation. Every new checked statement is
+bound to a frozen source and a scoped separate written review in the
+current source index. Publication does not end this window.
+
+---
+
 # Fourth evening milestone — 16 November 2026
 
 Target v1 remains **UNRESOLVED**. The fixed deadline is **17 November

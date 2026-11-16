@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-11-16 22:42:08 UTC",
+  "head": "9ae238273a9f7bdb48811adec7f5025714ac13bf",
+  "tree": "980736b7b63f5cbb60212fc5b5a5b0fe668133c2",
+  "parent": "dc396cdd399854c114bc59b583b0cbb5a43f1022",
+  "expected_paths": 7181,
+  "actual_paths": 7181,
+  "changed": 7,
+  "added": 43,
+  "unexpected_changes": [],
+  "deleted_paths": [],
+  "all_payload_blobs_verified": true,
+  "ref_verified": true,
+  "binary_blobs": 0,
+  "local_head_verified": "9ae238273a9f7bdb48811adec7f5025714ac13bf",
+  "local_index_entries": 7181,
+  "local_sync_at_utc": "2026-11-16 22:45:52 UTC"
+}

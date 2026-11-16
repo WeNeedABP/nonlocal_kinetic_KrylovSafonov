@@ -917,3 +917,111 @@ The complete spatially homogeneous Fourier and Holder proofs were reopened. They
 - [Spatially homogeneous Fourier theorem](../legacy-root/notes/undated/spatially_homogeneous_fourier.md), `e9de79a9fab9997e16dfa03e76c0e0ac93eed51e`.
 - [Spatially homogeneous Holder theorem](../legacy-root/notes/undated/spatially_homogeneous_holder.md), `4f9f9b7dc6469c18380ea19ba3edc80bf86cf2ec`.
 - [Its inherited audit](../legacy-root/notes/undated/spatially_homogeneous_audit.md), `5390dd238389ffc1d1f07faf90875a9381ce8fb4`.
+
+## Fifth milestone — actual native proper classes and sharp spatial column limits
+
+### TPD26 — CHECKED at the stated scope
+FILE: [notes/root_explicit_actual_terminal_power_and_near_constant_dimension.md](notes/root_explicit_actual_terminal_power_and_near_constant_dimension.md)
+SOURCE_HASH: `6e9e5d8091c7a8ab3eb21ec18915d0580f7ef630`
+SUMMARY: Actual terminal-ball power c(d,sigma)lambda/Lambda for arbitrary predictable original-even rows, without a density or initial-moment premise. Near a constant row, the exponent approaches the full dimension. Exact kinetic focal clocks and conditional restarts retain their actual laws. PTC already supplied some all-contrast power; SH already proves the small-relative-contrast target regime.
+REVIEW: [audits/fourier_audit_explicit_actual_terminal_power.md](audits/fourier_audit_explicit_actual_terminal_power.md), `721f8252bd7cdc40aab6b7a7a0fb32ac1fce6b46`.
+
+READ_NEXT: The exact additional hypotheses and remaining obligation in the frozen source.
+
+### FNT26 v3 — CHECKED at the stated scope
+FILE: [notes/native_finite_activity_harmonic_receiving_trace_and_actual_cross_leg.md](notes/native_finite_activity_harmonic_receiving_trace_and_actual_cross_leg.md)
+SOURCE_HASH: `88af61c0382ad9242510aeb9abf12bf6705d40d1`
+SUMMARY: Uniform finite absolute residual activity pays the SAME native fixed-gap harmonic receiving trace by C(1+K) sqrt(M delta) log(e^2 M/delta), and the actual full-phase cross in TV. Gaussian initial-velocity scores, pointwise Borel bounded perturbations, exact ground change and inverse-ground UI are included. Finite activity is extra; immutable HBT source and unrestricted rows remain open.
+REVIEW: [audits/root_audit_finite_activity_harmonic_receiving_trace.md](audits/root_audit_finite_activity_harmonic_receiving_trace.md), `80c02f7a1768aea8800383f02b29790c1178e66f`.
+
+READ_NEXT: The exact additional hypotheses and remaining obligation in the frozen source.
+
+### LOR26 — CHECKED at the stated scope
+FILE: [notes/challenge_lower_order_residual_native_receiving_trace.md](notes/challenge_lower_order_residual_native_receiving_trace.md)
+SOURCE_HASH: `4285c7695af42592a912deba344573690d0e7be7`
+SUMMARY: At actual native smooth stages, a uniform residual moment integral |w|^theta |q-a0| nu with theta<sigma gives velocity Zygmund regularity, a positive-power receiving-energy bound and actual cross TV control. Infinite absolute activity is allowed. The uniform lower-order premise is not implied by the target.
+REVIEW: [audits/root_audit_lower_order_residual_native_receiving_trace.md](audits/root_audit_lower_order_residual_native_receiving_trace.md), `34e74dcccc3b2c405f407d03061ff64c2e6e7f98`.
+
+READ_NEXT: The exact additional hypotheses and remaining obligation in the frozen source.
+
+### NSC26 — CHECKED at the stated scope
+FILE: [notes/native_lower_order_spatial_decoder_and_native_communication.md](notes/native_lower_order_spatial_decoder_and_native_communication.md)
+SOURCE_HASH: `a9f8fb627d8ac9aeab4627d2aeb77187749c53dc`
+SUMMARY: Under LOR on the ACTUAL constructed rows, the exact fixed-gap harmonic decoder is uniformly spatially Holder for every gamma<sigma/(1+sigma). Literal receiving fidelity, original birth fibers, actual compact-path lower balls and the positive coarse Brier face give the complete native communication contradiction. Folded-class preservation is not presumed; inherited ASV already covers the corresponding target-shaped lower-order regime.
+REVIEW: [audits/challenge_audit_lower_order_spatial_decoder_and_native_communication.md](audits/challenge_audit_lower_order_spatial_decoder_and_native_communication.md), `98e883d7dbdfd2405aedd803d74da7c324c6d608`.
+
+READ_NEXT: The exact additional hypotheses and remaining obligation in the frozen source.
+
+### FPR26 — CHECKED at the stated scope
+FILE: [notes/challenge_principal_residual_fine_backward_remainder.md](notes/challenge_principal_residual_fine_backward_remainder.md)
+SOURCE_HASH: `2f5c19ac4d4d4bbb672aa7bbfbd602f36d7479e2`
+SUMMARY: For every unrestricted smooth native stage, receiving energy is at most C M(delta/M)^(1/8) plus the exact same-parent reference trace of the common actual harmonic fine-principal forcing. The bit cancels from this remainder. FPR16 smallness is OPEN; an explicit receiver coefficient commutator and the divergent annular Cauchy factor are retained.
+REVIEW: [audits/root_audit_principal_residual_fine_backward_remainder.md](audits/root_audit_principal_residual_fine_backward_remainder.md), `30a66919a366a52ac3fb3aa59130a96652417e6c`.
+
+READ_NEXT: The exact additional hypotheses and remaining obligation in the frozen source.
+
+### MCL26 v2 — CHECKED at the stated scope
+FILE: [notes/fourier_mellin_cusp_and_timewise_spatial_column_limit.md](notes/fourier_mellin_cusp_and_timewise_spatial_column_limit.md)
+SOURCE_HASH: `e2b3767e4c4cfec3710b5739866cab8428ebab0c`
+SUMMARY: A full Mellin sign calculation, finite stationary supersolution and actual forward domination produce a timewise focal spatial cusp and local non-L2 occupation in d=2,sigma=1/4. This version starts from a singular spatial cusp and atomic velocity; it is superseded in source strength by LPF/SBO, not a Holder counterexample.
+REVIEW: [audits/root_audit_mellin_cusp_and_timewise_spatial_column_limit.md](audits/root_audit_mellin_cusp_and_timewise_spatial_column_limit.md), `d5f29069bb065728d059d6f18d0c5b750bb9ff48`.
+
+READ_NEXT: The exact additional hypotheses and remaining obligation in the frozen source.
+
+### RPF26 — CHECKED at the stated scope
+FILE: [notes/fourier_rounded_mellin_modes_and_smooth_product_column_obstruction.md](notes/fourier_rounded_mellin_modes_and_smooth_product_column_obstruction.md)
+SOURCE_HASH: `dcc6037fe0d6a71ba4f88943ce7ebf8d87286e87`
+SUMMARY: Rounded Mellin labels yield an exact positive killed frequency chain, uniform power barriers and deterministic-time peaks. One fixed smooth compact spatial source and full smooth Student receiver give unbounded GLOBAL spatial L2 columns in a fixed strict-reserve timewise class. LPF supplies the stronger fixed-ball localization.
+REVIEW: [audits/root_audit_rounded_mellin_smooth_product_column_obstruction.md](audits/root_audit_rounded_mellin_smooth_product_column_obstruction.md), `54f58a03b546fed152e222804ae126569c18d1b0`.
+
+READ_NEXT: The exact additional hypotheses and remaining obligation in the frozen source.
+
+### LPF26 — CHECKED at the stated scope
+FILE: [notes/root_local_positive_fourier_product_column_obstruction.md](notes/root_local_positive_fourier_product_column_obstruction.md)
+SOURCE_HASH: `89f1761beb8b6e91c92177338718cc3c76fe5108`
+SUMMARY: A positive-definite compact source and positive real Fourier expansion localize the smooth-product column obstruction to every fixed spatial ball. The squared local norm is at least c_R N^(43/64)/log^4(eN). Same source and ellipticity interval for the whole family; no native bit or backward solution counterexample.
+REVIEW: [audits/fourier_audit_local_positive_fourier_product_columns.md](audits/fourier_audit_local_positive_fourier_product_columns.md), `6de77f18b4fe7849311ce9079b08784f4b6244fd`.
+
+READ_NEXT: The exact additional hypotheses and remaining obligation in the frozen source.
+
+### SBO26 — CHECKED at the stated scope
+FILE: [notes/root_single_row_smooth_product_local_l2_obstruction.md](notes/root_single_row_smooth_product_local_l2_obstruction.md)
+SOURCE_HASH: `45db9856cc1277a358495c30d721c5fd5d5fc668`
+SUMMARY: ONE actual Borel timewise Fourier-measure row, with one fixed smooth product source, has no finite spatial L2 occupation density in any neighborhood of the interior point (3/4,0). Positive incoming Fourier coefficients dominate Haar at every concentrating burst; clocks and full tails are exact. This does not prove singularity, failure of weaker integrability, colored separation or target failure.
+REVIEW: [audits/fourier_audit_single_row_smooth_product_l2_obstruction.md](audits/fourier_audit_single_row_smooth_product_l2_obstruction.md), `cb0cc4dd6ffb0b4b74b788a03f2ca6c488c0f520`.
+
+READ_NEXT: The exact additional hypotheses and remaining obligation in the frozen source.
+
+### FSA26 — CHECKED at the stated scope
+FILE: [notes/fourier_finite_head_smooth_approximations_preserve_local_column_blowup.md](notes/fourier_finite_head_smooth_approximations_preserve_local_column_blowup.md)
+SOURCE_HASH: `379ca34fa288ec0fe5920cc63a57d2788fab049b`
+SUMMARY: One deterministic sequence of finite-head rows, smooth in time and phase with finite stagewise derivative bounds, converges to the actual SBO law. Every stage has finite positive-age spatial L-infinity density via full-tail proposal-pattern domination, yet its finite local L2 norms diverge. The derivative/activity bounds are not uniform.
+REVIEW: [audits/root_audit_smooth_finite_head_local_column_obstruction.md](audits/root_audit_smooth_finite_head_local_column_obstruction.md), `2b1c78c99c22fd7dc26e60235453f782b7564d95`.
+
+READ_NEXT: The exact additional hypotheses and remaining obligation in the frozen source.
+
+### LCS26 — CHECKED at the stated scope
+FILE: [notes/root_linear_contrast_order_is_sharp_for_terminal_concentration.md](notes/root_linear_contrast_order_is_sharp_for_terminal_concentration.md)
+SOURCE_HASH: `653144846753962f653b8d7a6182d669864de19a`
+SUMMARY: The explicit paired angular logarithm gives R_0-prime(c)>0. With one fixed smooth product source, actual row families force the best uniform terminal-ball exponent to be at most C lambda/Lambda as that ratio tends to zero. Together with TPD this proves optimal ORDER at d=2,sigma=1/4, not an optimal numerical exponent or fixed-tuple all-exponent refutation.
+REVIEW: [audits/challenge_audit_linear_contrast_terminal_concentration.md](audits/challenge_audit_linear_contrast_terminal_concentration.md), `71ec08271ee16d100539ae420e320bad75a769b0`.
+
+READ_NEXT: The exact additional hypotheses and remaining obligation in the frozen source.
+
+### RLM26 — CHECKED at the stated scope
+FILE: [notes/fourier_shifted_receiver_label_moments_close_spatial_columns.md](notes/fourier_shifted_receiver_label_moments_close_spatial_columns.md)
+SOURCE_HASH: `08b6bd04c6e8371e8ee6986fb836572d19af35e3`
+SUMMARY: A uniform l-th moment of m+(r-S)n at the TRUE product birth time gives actual spatial Fourier decay of order l at every strict reserve, with polynomial interaction-count cost. For l>d/2 this pays L2 columns; exponential shifted moments give exponential decay. Dense unbounded spatial labels are allowed. The shifted moment and uniformity over native birth times remain extra premises.
+REVIEW: [audits/challenge_audit_shifted_receiver_label_spatial_columns.md](audits/challenge_audit_shifted_receiver_label_spatial_columns.md), `c0f6e357a35f1ceff36a8961d7a2f83dd338ea77`.
+
+READ_NEXT: The exact additional hypotheses and remaining obligation in the frozen source.
+
+### Diagnostic, provenance and preserved versions
+- [notes/challenge_kinetic_harmonic_diagnostic_report.md](notes/challenge_kinetic_harmonic_diagnostic_report.md), `15659442bee7f7838af0f53dc3a09751c6c094a0`.
+- [notes/root_rechecked_inherited_regimes_and_primary_source_boundary.md](notes/root_rechecked_inherited_regimes_and_primary_source_boundary.md), `72cf5f4f3deecf7549170d2805ae4c77d6cc5a66`.
+- [versions/fourier_mellin_cusp_and_timewise_spatial_column_limit_v1.md](versions/fourier_mellin_cusp_and_timewise_spatial_column_limit_v1.md), `97df7d7767178fcf234c797b0876da45b018b0dc`.
+- [versions/native_finite_activity_harmonic_receiving_trace_and_actual_cross_leg_v1.md](versions/native_finite_activity_harmonic_receiving_trace_and_actual_cross_leg_v1.md), `0c1c46dc1dd1b63c21fe780f75d33a5ee41aed2e`.
+- [versions/native_finite_activity_harmonic_receiving_trace_and_actual_cross_leg_v2.md](versions/native_finite_activity_harmonic_receiving_trace_and_actual_cross_leg_v2.md), `e235e3e2f88ebf5590aee935db4fbb969e66197b`.
+- [outputs/publication_04.json](outputs/publication_04.json), `7acc5f47692db94ba7738693ea75ccd3ea815edc`.
+
+KHD26 is numerical exploration only. Its accepted monotone grids did not show a divergent fixed-gap receiving-energy ratio. The spectral shortcut violated positivity and is explicitly rejected; its failed output is preserved. No convergence certificate or native counterexample is inferred. Exact commands, full-tail treatment and source/reward limitations are in the report.

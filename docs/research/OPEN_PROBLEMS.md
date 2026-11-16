@@ -1,3 +1,33 @@
+# Fifth evening frontier — active 16 November 2026
+
+The exact target remains unresolved and the fixed deadline remains
+17 November 05:39:07 UTC. FNT/LOR/NSC close the declared actual-row
+lower-order interface; the unrestricted principal part remains.
+
+1. Prove the SAME-parent fine remainder smallness FPR16. Its actual
+   harmonic field and its reference Duhamel future are different objects;
+   an actual occupation estimate does not silently change that future.
+2. Pay the actual HBT21 immutable source-minus-square under its complete
+   loss test, or the older HEB7/LBE15 incoming source/ordinary-prior trace.
+   HRC transport cancellation and a small derivative primitive do not
+   themselves give the required positive-error ledger.
+3. Test native differences and common colored overlap. SBO/FSA rule out
+   a generic local spatial L2 shortcut even with a smooth product source.
+   RLM closes columns only with a shifted-label moment at the TRUE birth
+   time; ordinary ellipticity supplies no such moment.
+4. If applying NSC to original target rows, verify uniform lower-order
+   class preservation through all actual selected rows. The target-shaped
+   lower-order proper class is already covered by ASV; do not relabel
+   that regime as a new unrestricted theorem.
+
+TPD/LCS show that a concentration exponent cannot have better than
+linear order in lambda/Lambda at high contrast, even from a fixed smooth
+product source. This ceiling does not defeat every positive exponent at
+one fixed tuple. Every older open obligation and scope caveat below is
+preserved. No complete target candidate is yet available for final audit.
+
+---
+
 # Fourth evening milestone — 16 November 2026
 
 Target v1 remains **UNRESOLVED**. The fixed deadline is **17 November
