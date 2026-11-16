@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-11-16 21:48:48 UTC",
+  "head": "dc396cdd399854c114bc59b583b0cbb5a43f1022",
+  "tree": "840dffa05ac01ffaa3067aea45aa504b569d3341",
+  "parent": "59a6d4e15277688d754535e72f53d01667b795a5",
+  "expected_paths": 7138,
+  "actual_paths": 7138,
+  "changed": 7,
+  "added": 36,
+  "unexpected_changes": [],
+  "deleted_paths": [],
+  "all_payload_blobs_verified": true,
+  "ref_verified": true,
+  "binary_blobs": 3
+}

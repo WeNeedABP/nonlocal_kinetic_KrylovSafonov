@@ -1,8 +1,8 @@
 # Research checkpoint — active evening continuation, 16 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
-10-hour window is ACTIVE. Two reviewed bundles were published and
-verified; a third mathematical milestone is being preserved. This is
+10-hour window is ACTIVE. Three reviewed bundles were published and
+verified; a fourth mathematical milestone is being preserved. This is
 not a claim that the budget elapsed or that the target is resolved.
 
 ## Execution, repository and preservation
@@ -22,7 +22,7 @@ not a claim that the budget elapsed or that the target is resolved.
 - Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
 - This newly authorized ten-hour window governs residual four-hour wording.
   Keep this deadline fixed across resumptions of THIS run.
-- Latest observed clock: **2026-11-16 21:47:28 UTC**, elapsed **2:08:21**.
+- Latest observed clock: **2026-11-16 22:39:28 UTC**, elapsed **3:00:21**.
   This is measured wall time, not a claim of ten hours or active CPU time.
 - Shell, files, primary web sources, GitHub connector, clock and three
   workers are available. There is no claimed platform boundary or promised
@@ -39,7 +39,13 @@ not a claim that the budget elapsed or that the target is resolved.
   `2696536fcd71e195ac83923ec412d5245f86a7b3`; all 7,102 resulting
   paths checked with no unexpected changes or deletions. Receipt:
   `research/2026-11-16-evening-continuation/outputs/publication_02.json`.
-  Third publication is pending at these checkpoint bytes.
+  Third publication was verified at 21:48:48 UTC:
+  `dc396cdd399854c114bc59b583b0cbb5a43f1022`, tree
+  `840dffa05ac01ffaa3067aea45aa504b569d3341`; all 7,138 resulting
+  paths and three binary blobs were checked, with no unexpected changes
+  or deletions. Exact local Git synchronization was verified at 21:50:09.
+  Receipt: `research/2026-11-16-evening-continuation/outputs/publication_03.json`.
+  Fourth publication is pending at these checkpoint bytes.
 
 ## Exact authority and contract
 
@@ -200,6 +206,62 @@ The original 19-case partial, resumed output, flux arrays, residuals and
 unknown original process-exit reason are preserved. No numerical solver
 remains running, and no exact/global entropy optimum is asserted.
 
+## Fourth mathematical milestone
+
+All checked statements below have separate frozen reviews in the current
+source index; scope does not expand merely because an audit found no gap.
+
+- **GPE/GWT:** global constant-reference L2 jump-energy trace in d=1 at
+  every 0<sigma<2, including terminal Fourier-L1 velocity weights. The
+  source curve is arbitrary. A full instantaneous newborn energy bound
+  is an explicit extra premise for the general bilinear application.
+- **FTC/TMP/ACP/WAC:** the actual parent's upper-stable stopping count,
+  full product receiver and complete marks give reference spatial gain
+  for sigma<1, without a spatial Frostman or velocity-moment premise.
+  The future operator remains the declared constant reference.
+- **PCF/GDC:** below order one, literal native receiving fidelity pays
+  the product cross in global L2 without the full instantaneous energy
+  premise. Exact ground division adds a small bounded product potential;
+  the native ground-divided rate is d^[sigma(1-sigma)/(2(1+2sigma))]
+  times sqrt(log(e/d)). All receiving tails and the actual parent remain.
+- **HRC v2/PRS:** full harmonic/color commutator algebra cancels transport.
+  The reference combined source has an L2-plus-small-measure payment;
+  Student-weighted endpoints stay linear even for killed age kernels.
+  The actual cross leg and velocity-dependent loss test remain unpaid.
+  A polynomial recent width can pay compatible positive-power errors
+  with one inverse width; fixed floors, actual signed measures and a
+  tight remaining A-clock are still required.
+- **BAT/HBT:** the same fixed-gap reward pays all positive-age newborn
+  bracket mass, not its density at age zero. The quadratic renewal and
+  harmonic square cancel exactly; the complete signed transfer returns
+  the actual immutable source-minus-square. Its sign is OPEN. Derivative
+  errors are small primitives under deterministic weights, not positive
+  error measures for arbitrary extra integrating factors.
+- **FHR v2/FST/FHE:** a direct near-one true-history fractional norm
+  contracts at every strict ratio; its broader time-averaged mode
+  consequence was already inherited in FMP14. Static first-clock
+  retention gives timewise mode decay. Weighted Riesz/Hausdorff and
+  countable-band same-law passages are checked, not spatial L2 columns.
+- **UWO/SML:** raw frequency norms, an assumed physical-scale factorial,
+  and a direct inside-history spatial square function fail in explicitly
+  scoped examples. No actual spatial-smoothing counterexample follows.
+- **FAM/ECP:** finite feedback activity pays an actual endpoint moment
+  floor, but generic compact Student product starts can have no open
+  conditional Gaussian moment floor under one state row. ECP retains
+  exact NSA coefficients by padding and credits CPS/AGH. The native
+  readable-tag/work package is not constructed. DPM is a weaker preserved
+  reconstruction; AQC is an unreviewed parked analytic draft.
+- **ESR/PEL:** source entropy substitution leaves an ordinary-prior
+  divergence; energy alone cannot give an extra positive reference
+  Sobolev power in the wider stationary upper-activity class. These
+  specific obstructions are not native or target counterexamples.
+
+The full inherited spatially homogeneous Fourier/Holder proofs were
+reopened. They already handle arbitrary measurable time/velocity/mark
+dependence and all contrast when position dependence is absent; this
+stronger established regime is now linked in the overview. Target v1,
+its original Euclidean norm and all fixed-tuple quantifiers are unchanged.
+
 ## Active obligations and concrete actions
 
 1. **Native terminal information:** derive a same-law estimate using actual
@@ -217,14 +279,15 @@ remains running, and no exact/global entropy optimum is asserted.
    in its block contraction. Repeating that perturbative argument at full
    discrepancy does not close it.
 
-NEXT_ACTION: use NET's same-law entropy work to test the exact incoming
-source/ordinary-posterior logarithmic trace and HEB7/LBE15. In parallel,
-seek actual conditional velocity-cone domination on every Borel subset
-of an open old-source region, retaining singular spatial births and
-position-dependent feedback. Check whether the HVR product-reset
-commutator can use DPF/WPG without replacing its actual propagator.
-The Fourier branch seeks an ordered PHYSICAL-SCALE summation gain;
-the raw time simplex and all-fixed-order estimate do not supply it.
+NEXT_ACTION: control the actual immutable source-minus-square HBT21,
+or exploit the actual product-cross leg in HRC6 under its FULL current
+loss test. Use BAT only as its proved age measure and PRS only for an
+already compatible positive-power error. Check the finite-feedback
+fixed-gap harmonic receiving trace as a proper-class calibration.
+The Fourier branch retains the initial product receiver factor before
+history disintegration and tests a common spatial column norm. SML
+rules out the direct inside-history ell^p promotion. HEB7/LBE15's
+source/ordinary-prior trace and the general residual contrast remain open.
 
 ALTERNATIVE_ACTION: an actual common-output communication estimate at
 arbitrary contrast. Preserve all partial results and explicit obstructions.

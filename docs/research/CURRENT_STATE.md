@@ -1,3 +1,60 @@
+# Fourth evening milestone — 16 November 2026
+
+Target v1 remains **UNRESOLVED**. The fixed deadline is **17 November
+2026 05:39:07 UTC**. Three bundles are pushed and fully verified through
+`dc396cdd399854c114bc59b583b0cbb5a43f1022` (7,138 paths). The fourth
+milestone preserves the following reviewed work while research continues.
+
+GPE/GWT prove a global L2 reference energy trace along arbitrary spatial
+curves for every stable order. ACP/WAC use the ACTUAL parent's oscillation
+clock to remove the fixed-carrier or spatial Frostman premise from the
+bounded-product reference estimate. For d=1 and sigma<1, PCF pays a native
+full-tail cross from literal receiving fidelity by coarse energy and fine
+first differences. GDC handles exact ground division and the extra product
+potential, giving power sigma(1-sigma)/(2(1+2sigma)). These future maps are
+still constant-reference maps; the actual propagator is not inferred.
+
+HRC's exact harmonic multiplication cancels the FULL transport commutator
+in U C-C_I. Its actual leg reduces to the actual cross plus small endpoints;
+its reference leg has only small literal product remainders. The terminal
+Student bound keeps endpoint errors linear, even under recent killing.
+PRS proves that any compatible positive-power error, with one 1/h and a
+fixed finite copy-scale loss, fits a polynomial recent width and a slowly
+growing logarithmic floor. It does not create a compatible signed ledger.
+
+BAT identifies the full native receiving-age bracket measure and pays its
+total mass by Cd, while leaving the boundary derivative at age zero open.
+HBT cancels the raw harmonic square with its quadratic renewal source and
+transfers the full source-minus-square to the immutable risk with no
+intrinsic d/h cost under deterministic amplification. The complete actual
+immutable source-minus-square is STILL unsigned. A merely small derivative
+primitive does not give a positive error measure or pay an arbitrary
+additional A-clock.
+
+FHR's direct true-history fractional norm contracts at every strict Fourier
+amplitude ratio. Its time-averaged mode consequence was already available
+in broader FMP14 and is credited. FST retains the first actual age to give
+timewise static single-mode decay; FHE records weighted Riesz/Hausdorff and
+same-law countable-band consequences. UWO and SML rule out specific raw
+norm/factorial/square-function promotions, not physical smoothing. The
+product receiver's exact terminal Fourier factor is the next column test.
+
+FAM gives a conditional endpoint moment floor in a finite-feedback-activity
+class. ECP strengthens the exact-coefficient compact-source realization
+and records a generic product-born state row with no open conditional
+Gaussian moment floor; the stronger CPS/AGH provenance is explicit. This
+does not realize native readable bits and vanishing work. ESR keeps the
+unpaid source-to-ordinary posterior defect after entropy substitution.
+
+Exact frozen sources, reviews and limitations are in the current source
+index. The inherited arbitrary-contrast POSITION-INDEPENDENT Holder theorem
+has also been reopened and is explicitly linked in the overview. The next
+mathematical action is the actual HBT21 source-square or HRC6 cross leg,
+retaining the full loss test; HEB7/LBE15 and unrestricted contrast remain
+open. No complete target solution or counterexample is claimed.
+
+---
+
 # Third evening milestone — 16 November 2026
 
 Target v1 remains **UNRESOLVED**. Fixed deadline: **17 November 2026

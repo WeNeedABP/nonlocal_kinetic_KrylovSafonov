@@ -700,3 +700,220 @@ FILE: [outputs/fourier_stationary_flux_lp_sweep_resumed.npz](outputs/fourier_sta
 SOURCE_HASH: `9016091661ead93ff23d74917da59fd029984642`
 
 SUMMARY: Reproducible numerical diagnostic or its exact retained output; see `outputs/fourier_stationary_flux_lp_sweep_report.md` for completion, residual and timing scope.
+
+## Fourth milestone — native product traces, exact cancellation and history norms
+
+### FTC26 — CHECKED reference estimate
+FILE: [notes/native_fixed_spatial_carrier_time_frequency_gain.md](notes/native_fixed_spatial_carrier_time_frequency_gain.md)
+SOURCE_HASH: `55552e80bb7e33cc20fcac8e8f017e2ef4c95a37`
+SUMMARY: A fixed spatial carrier and bounded product receiver give a full-tail reference block bound N^((sigma-1)/(2(1+sigma))) sqrt(log(eN)); positive Sobolev gain requires sigma<1. This fixed-carrier premise is superseded by ACP for actual moving parents.
+REVIEWS:
+- [audits/fourier_audit_fixed_spatial_carrier_time_frequency_gain.md](audits/fourier_audit_fixed_spatial_carrier_time_frequency_gain.md), `5076019cbd7c5ad7ba2a54e0ba35f7dad50b5734`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### TMP26 — CHECKED reference estimate
+FILE: [notes/native_transverse_moving_product_source_reference_gain.md](notes/native_transverse_moving_product_source_reference_gain.md)
+SOURCE_HASH: `1e5f008552530f6893d7d926748dd72a24273c0e`
+SUMMARY: A transverse receiver slice along a bounded-speed parent yields a full-tail constant-reference spatial gain. The exact intercept change and age Fourier multiplier are retained. The actual future is not substituted for the reference.
+REVIEWS:
+- [audits/root_audit_transverse_moving_product_source_gain.md](audits/root_audit_transverse_moving_product_source_gain.md), `9d13c0426ef4e069875530938581aab7bd4cdf2e`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### ACP26 — CHECKED actual-parent reference theorem
+FILE: [notes/native_actual_parent_clock_and_full_product_reference_gain.md](notes/native_actual_parent_clock_and_full_product_reference_gain.md)
+SOURCE_HASH: `f0afb7629eabfd7e0014ac1c54461452e41fb347`
+SUMMARY: The actual upper-stable oscillation count, full bounded receiver and all physical marks give the same block gain without a spatial Frostman or velocity-moment premise. The parent is actual; post-source propagation is the declared constant reference. Positive Sobolev gain is restricted to d=1, sigma<1.
+REVIEWS:
+- [audits/fourier_audit_actual_parent_product_reference_and_terminal_weight.md](audits/fourier_audit_actual_parent_product_reference_and_terminal_weight.md), `9c23158b5f33beffff50ac11692d0086eb3fd655`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### WAC26 — CHECKED weighted reference theorem
+FILE: [notes/native_weighted_actual_parent_product_reference_gain.md](notes/native_weighted_actual_parent_product_reference_gain.md)
+SOURCE_HASH: `d89891e5ef50ea1f6d5e476b1d2d5b5c760740e1`
+SUMMARY: Terminal Fourier weights preserve ACP, with a lower-order zero-potential term. W^{2,1} age control remains valid at affine frequency zeros for every sigma>0. Exact natural conjugation retains the HVR transport and nonproduct actual remainder.
+REVIEWS:
+- [audits/fourier_audit_actual_parent_product_reference_and_terminal_weight.md](audits/fourier_audit_actual_parent_product_reference_and_terminal_weight.md), `9c23158b5f33beffff50ac11692d0086eb3fd655`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### GPE26 — CHECKED global reference trace
+FILE: [notes/native_global_product_energy_reference_trace.md](notes/native_global_product_energy_reference_trace.md)
+SOURCE_HASH: `6116391306d809bcd4ca9ca05af353da2af6afb2`
+SUMMARY: In d=1 and every 0<sigma<2, the constant kinetic reference obeys a global L2 velocity-energy trace along ANY measurable spatial curve, with exact constant 2pi/a0. Literal product-cross output is bounded by the square root of actual source energy. Instantaneous fresh-receiver energy remains an extra premise.
+REVIEWS:
+- [audits/fourier_audit_global_product_energy_and_terminal_weight_trace.md](audits/fourier_audit_global_product_energy_and_terminal_weight_trace.md), `b4c7a1bc7a69296f96a3c50a041e7f272d06b52a`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### GWT26 — CHECKED terminal-weight trace
+FILE: [notes/native_global_product_energy_trace_with_terminal_weight.md](notes/native_global_product_energy_trace_with_terminal_weight.md)
+SOURCE_HASH: `235cad567b0e9a53700778a9426a9e8170ac92a0`
+SUMMARY: The global trace survives terminal velocity multiplication with Fourier L1 norm. The shifted Schur estimate is uniform in terminal frequency. Division of the source by the ground is a separate operation, subsequently handled in GDC only below order one.
+REVIEWS:
+- [audits/fourier_audit_global_product_energy_and_terminal_weight_trace.md](audits/fourier_audit_global_product_energy_and_terminal_weight_trace.md), `b4c7a1bc7a69296f96a3c50a041e7f272d06b52a`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### PCF26 — CHECKED native source/reference theorem
+FILE: [notes/native_low_order_product_cross_trace_from_fidelity.md](notes/native_low_order_product_cross_trace_from_fidelity.md)
+SOURCE_HASH: `04313bd31886cab2982c16b73f21984c629cb22f`
+SUMMARY: For d=1, sigma<1, the SAME native receiving fidelity pays the full-tail product cross under constant-reference propagation: C delta^((1-sigma)/2) sqrt(log(e/delta)) in global L2. Coarse marks use literal Student receiving errors; fine marks use a first-difference operator and a genuine dyadic square sum. No full instantaneous source Gamma premise or actual-propagator replacement is made.
+REVIEWS:
+- [audits/root_audit_low_order_product_cross_trace_from_fidelity.md](audits/root_audit_low_order_product_cross_trace_from_fidelity.md), `14e9cbd5f533c422346afa1941a1d504ed8b7d25`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### GDC26 — CHECKED exact ground division
+FILE: [notes/native_ground_divided_product_cross_and_retained_actual_leg.md](notes/native_ground_divided_product_cross_and_retained_actual_leg.md)
+SOURCE_HASH: `573484c923a8ad8edb56c3dbaafb04e0ee76ca0b`
+SUMMARY: Division by the native ground creates an explicitly bounded signed zeroth-order product source. The complete Student tail converts eta_g fidelity to r fidelity with exponent sigma/(1+2sigma), and terminal-ground reference output vanishes with power sigma(1-sigma)/(2(1+2sigma)). The actual evolved remainder is not product.
+REVIEWS:
+- [audits/root_audit_ground_divided_native_product_cross.md](audits/root_audit_ground_divided_native_product_cross.md), `03dbf92fab27f3f3c076ef8e4740c8975006adfb`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### HRC26 v2 — CHECKED combined commutator identity
+FILE: [notes/native_harmonic_reset_transport_cancellation_and_reference_payment.md](notes/native_harmonic_reset_transport_cancellation_and_reference_payment.md)
+SOURCE_HASH: `0a12c595b610ba8856590a6c7d8e90faf0b50009`
+SUMMARY: Exact harmonic multiplication cancels the FULL reset transport commutator in U C-C_I. The actual leg reduces to the actual product cross plus small endpoints. The reference leg has only literal small product remainders and an L2-plus-small-measure payment for sigma<1. Student-weighted endpoint errors stay linear, including the killed extra +k e_B. Full actual loss-test compatibility remains open.
+REVIEWS:
+- [audits/fourier_audit_harmonic_reset_cancellation_and_polynomial_floor.md](audits/fourier_audit_harmonic_reset_cancellation_and_polynomial_floor.md), `964fe073e395aca2f61a9ee241a253e7574b1081`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### PRS26 — CHECKED conditional parameter lemma
+FILE: [notes/native_polynomial_recent_width_and_logarithmic_floor_schedule.md](notes/native_polynomial_recent_width_and_logarithmic_floor_schedule.md)
+SOURCE_HASH: `f795b041744fb99fed787de03aaf71b4697ff87d`
+SUMMARY: A deterministic polynomial recent width and logarithmic copy floor pay any proved positive-power error with one inverse recent width and a fixed finite copy-scale loss, while preserving GAC reciprocal divergence and the native fine budget. The same signed ledger, compatible test and tight A-clock remain premises.
+REVIEWS:
+- [audits/fourier_audit_harmonic_reset_cancellation_and_polynomial_floor.md](audits/fourier_audit_harmonic_reset_cancellation_and_polynomial_floor.md), `964fe073e395aca2f61a9ee241a253e7574b1081`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### BAT26 — CHECKED native age identity
+FILE: [notes/challenge_exact_native_receiving_age_bracket_measure.md](notes/challenge_exact_native_receiving_age_bracket_measure.md)
+SOURCE_HASH: `8d6da52bcd740099d1f77f54789e406553136dbf`
+SUMMARY: For the SAME fixed-gap harmonic reward and genuine reset sources, B(h)=integral_0^h A(r)dr, B(Delta)<=Cd, and at each classical index A(0) is the literal newborn Gamma trace. The full entropy age measure is at most Cd log(e^2/d). No uniform boundary derivative estimate follows.
+REVIEWS:
+- [audits/root_audit_native_receiving_age_bracket_measure.md](audits/root_audit_native_receiving_age_bracket_measure.md), `4d5ce694bf20adcac561b8088c1579be4c8e3528`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### HBT26 — CHECKED native signed transfer
+FILE: [notes/challenge_harmonic_source_square_transfer_to_immutable_risk.md](notes/challenge_harmonic_source_square_transfer_to_immutable_risk.md)
+SOURCE_HASH: `a5ea5d5688beadd69fbd916179c24752334d5463`
+SUMMARY: The raw harmonic square cancels its quadratic renewal source exactly. The complete harmonic source-minus-square transfers to the immutable source-minus-square up to a small risk derivative, C times risk and the usual refit errors, with no intrinsic d/h cost under deterministic amplification. The remaining immutable source is unsigned; an arbitrary extra A-clock needs its own A|Delta| payment.
+REVIEWS:
+- [audits/root_audit_harmonic_source_square_transfer.md](audits/root_audit_harmonic_source_square_transfer.md), `969d90cb8b2bd1f2f77553a542c5df97d2afdcba`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### PEL26 — CHECKED narrow scaling obstruction
+FILE: [notes/native_product_energy_label_has_critical_reference_scaling.md](notes/native_product_energy_label_has_critical_reference_scaling.md)
+SOURCE_HASH: `a33ac62eab74649b2aa6ceeb6dca14d164626bfe`
+SUMMARY: A stationary upper-activity parent and smooth concentrated field attain output L2 comparable to square-root source energy. An additional positive Sobolev factor from energy alone fails in this wider reference-map class. The parent lacks lower stable activity and the field is not a fixed-gap native harmonic reward.
+REVIEWS:
+- [audits/root_audit_product_energy_critical_reference_scaling.md](audits/root_audit_product_energy_critical_reference_scaling.md), `c74931a3bfe34916b222fc7e0f852fdd554c8ce5`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### ESR26 — CHECKED entropy-source identity
+FILE: [notes/native_entropy_source_replacement_and_retained_prior_defect.md](notes/native_entropy_source_replacement_and_retained_prior_defect.md)
+SOURCE_HASH: `a283d353a955ac1f0ea828762ef4e1d0537c0ac9`
+SUMMARY: Replacing a native field by its bit in a source cross entropy costs explicit receiving fidelity and posterior log odds, with full-tail Student bounds. It leaves the source-to-ordinary prior divergence even at zero fidelity error; refitting does not identify distinct priors.
+REVIEWS:
+- [audits/root_audit_entropy_source_replacement_and_prior_defect.md](audits/root_audit_entropy_source_replacement_and_prior_defect.md), `b7537a513e5b1eace306a0f82ba5f26611b62a0c`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### FAM26 — CHECKED finite-activity proper class
+FILE: [notes/challenge_finite_feedback_activity_actual_conditional_moment_bound.md](notes/challenge_finite_feedback_activity_actual_conditional_moment_bound.md)
+SOURCE_HASH: `91081589bc39ed754e8308ef7312c6d90eb25d1a`
+SUMMARY: A finite deterministic feedback envelope gives an actual compact endpoint moment floor after a genuine product birth. The exact acceptance-word upper bound and one original lower-stable mark are retained. Constants deteriorate exponentially with feedback activity, so no infinite-activity limit follows.
+REVIEWS:
+- [audits/native_audit_finite_feedback_conditional_moment_bound.md](audits/native_audit_finite_feedback_conditional_moment_bound.md), `d5722332db8e3de2a74cdf58cb27b5c4fb4f3e18`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### ECP26 — CHECKED actual-law diagnostic
+FILE: [notes/challenge_exact_coefficient_compact_source_retention_and_moment_obstruction.md](notes/challenge_exact_coefficient_compact_source_retention_and_moment_obstruction.md)
+SOURCE_HASH: `4d44f4f1ed39d2b5fd8475f2141b09d664812606`
+SUMMARY: Positive padding and two off-axis limits retain the original NSA coefficient for a compact source. Common compact-spatial Student product embeddings and a single Borel state realization have no conditional Gaussian moment floor on any open positive-time region. CPS/AGH are credited; native immutable readability and vanishing work are absent.
+REVIEWS:
+- [audits/root_audit_exact_coefficient_compact_source_and_moment_obstruction.md](audits/root_audit_exact_coefficient_compact_source_and_moment_obstruction.md), `e140011e523f194e8204c96d01e9787b0f94855d`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### FHR26 v2 — CHECKED true-history mechanism
+FILE: [notes/fourier_fractional_history_resolvent_and_single_mode_decay.md](notes/fourier_fractional_history_resolvent_and_single_mode_decay.md)
+SOURCE_HASH: `5c45da62c6108f0ef9aba5a040f00ac82d5c19df`
+SUMMARY: A near-one fractional W^{alpha,1} norm contracts exact unnormalized clock/mark histories at every strict Fourier amplitude ratio. Its single-mode decay CONSEQUENCE was already proved in the broader inherited FMP14 class; the new reviewed object is the direct true-history norm. No unweighted spatial column follows.
+REVIEWS:
+- [audits/root_audit_fractional_history_resolvent.md](audits/root_audit_fractional_history_resolvent.md), `ca0380dc4b2849c4355430df143126cb08e54f4e`.
+- [audits/root_audit_fractional_history_v2_static_clock_and_riesz_closure.md](audits/root_audit_fractional_history_v2_static_clock_and_riesz_closure.md), `c5d2048bb3680ab40a13c744ce69b727bbb8a632`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### FST26 — CHECKED static proper-class estimate
+FILE: [notes/fourier_first_clock_static_phase_timewise_decay.md](notes/fourier_first_clock_static_phase_timewise_decay.md)
+SOURCE_HASH: `edb9153fd0014ce5ad07adbdbce46a678c7a5c36`
+SUMMARY: For static Fourier-phase rows, the first true waiting age has slope exactly the initial spatial frequency at every later prefix. Retaining that parameter gives pointwise-in-positive-time single-mode decay at arbitrary strict contrast, without a spatial lattice sum.
+REVIEWS:
+- [audits/root_audit_fractional_history_v2_static_clock_and_riesz_closure.md](audits/root_audit_fractional_history_v2_static_clock_and_riesz_closure.md), `c5d2048bb3680ab40a13c744ce69b727bbb8a632`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### FHE26 — CHECKED proper-class corollary and closure
+FILE: [notes/fourier_riesz_energy_and_countable_full_law_closure.md](notes/fourier_riesz_energy_and_countable_full_law_closure.md)
+SOURCE_HASH: `e75e629568e900b84f3a21cef611699948618f74`
+SUMMARY: Weighted Riesz-energy summation gives a lower Hausdorff dimension threshold for almost every time in the Fourier proper class. Countable outgoing bands pass to the SAME unique FMP law through omitted weighted mark mass. That full-activity regime was already inherited. Static FST gives the stated pointwise energy corollary.
+REVIEWS:
+- [audits/root_audit_fractional_history_v2_static_clock_and_riesz_closure.md](audits/root_audit_fractional_history_v2_static_clock_and_riesz_closure.md), `c5d2048bb3680ab40a13c744ce69b727bbb8a632`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### UWO26 — CHECKED specific norm obstructions
+FILE: [notes/fourier_unordered_scale_words_and_raw_frequency_norm_obstruction.md](notes/fourier_unordered_scale_words_and_raw_frequency_norm_obstruction.md)
+SOURCE_HASH: `c9f324ec23647575af06fdb9086d66cd27ada3bd`
+SUMMARY: Physical-scale permutations have genuine words with only exponential loss, so a simplex factorial is unavailable. Positive frequency rows remain substochastic, but raw finite-Lp velocity-frequency column norms can grow with the phase library. These are not obstructions to mixed physical-time/spatial norms.
+REVIEWS:
+- [audits/root_audit_unordered_scale_words_and_raw_frequency_norm.md](audits/root_audit_unordered_scale_words_and_raw_frequency_norm.md), `703a8d4c22ec09bc6d4a94d06c7c8ba86f7ddc8e`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### SML26 — CHECKED one-clock norm obstruction
+FILE: [notes/fourier_spatial_square_function_maximal_leakage_obstruction.md](notes/fourier_spatial_square_function_maximal_leakage_obstruction.md)
+SOURCE_HASH: `b29027b85fb881c0f17d0c574742c27613b7eeb0`
+SUMMARY: Two modes in one annulus give an alpha-independent factor strictly above one when a spatial ell^p square function, p>1, is put inside the history integral. The exact clock effect survives true horizons and finite perturbation support with all baseline tails. It excludes that norm promotion, not physical spatial smoothing.
+REVIEWS:
+- [audits/root_audit_spatial_square_function_clock_leakage.md](audits/root_audit_spatial_square_function_clock_leakage.md), `2807ea93f0e373b04a8d92c86fd7a0752bd3dcb3`.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### DPM26 — PRESERVED superseded diagnostic
+FILE: [notes/challenge_dense_product_births_without_an_open_conditional_moment_floor.md](notes/challenge_dense_product_births_without_an_open_conditional_moment_floor.md)
+SOURCE_HASH: `10223429f36f9b9cabb4eb7057bef22ebc02940e`
+SUMMARY: A weaker noncompact product/dense-focus reconstruction. The author recovered stronger CPS/AGH precursors; the reviewed compact-source/moment statement is ECP26. No separate newly reviewed claim or native counterexample is assigned to this draft.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### AQC26 — PARKED unreviewed analytic draft
+FILE: [notes/challenge_algebraic_adjoint_quotient_coercive_cutoff.md](notes/challenge_algebraic_adjoint_quotient_coercive_cutoff.md)
+SOURCE_HASH: `4904e10a4d37fe249addc441c4de5e569c531197`
+SUMMARY: Preserved adjoint quotient/Lyapunov exploration. It is not load-bearing for ECP or the current target and has no independent checked status in this window.
+
+READ_NEXT: The exact source and the remaining obligation in its final scope section.
+
+### Preserved versions and publication evidence
+- [versions/fourier_fractional_history_resolvent_and_single_mode_decay_v1.md](versions/fourier_fractional_history_resolvent_and_single_mode_decay_v1.md), `25e41ea8f0be6185da6a0e23cf4d4edb15ab789b`.
+- [versions/native_harmonic_reset_transport_cancellation_and_reference_payment_v1.md](versions/native_harmonic_reset_transport_cancellation_and_reference_payment_v1.md), `6acc6e5897fe5bb1ef8e52429d61feb608568e5b`.
+- [outputs/publication_03.json](outputs/publication_03.json), `87668673678f2dfd1bc5830dd2298be0311fd3c8`.
+
+### Strong inherited regimes rechecked during this continuation
+The complete spatially homogeneous Fourier and Holder proofs were reopened. They already handle arbitrary measurable time/velocity/mark dependence at every contrast when the row is independent of position. The Fourier bound acts on arbitrary bounded terminal velocity tests, not only characteristic tests. Do not claim this regime as new.
+- [Spatially homogeneous Fourier theorem](../legacy-root/notes/undated/spatially_homogeneous_fourier.md), `e9de79a9fab9997e16dfa03e76c0e0ac93eed51e`.
+- [Spatially homogeneous Holder theorem](../legacy-root/notes/undated/spatially_homogeneous_holder.md), `4f9f9b7dc6469c18380ea19ba3edc80bf86cf2ec`.
+- [Its inherited audit](../legacy-root/notes/undated/spatially_homogeneous_audit.md), `5390dd238389ffc1d1f07faf90875a9381ce8fb4`.

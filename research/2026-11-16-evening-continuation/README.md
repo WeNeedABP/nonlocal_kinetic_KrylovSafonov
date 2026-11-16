@@ -14,4 +14,17 @@ Second milestone: the independently reviewed LMS26 logarithmic-mean sector bound
 
 The first milestone was pushed and verified as `ae1cebf3bf2d157c061bca3014c99e2f8c34acaf`; its complete 7,068-path receipt is in `outputs/publication_01.json`. The second milestone was pushed and verified as `59a6d4e15277688d754535e72f53d01667b795a5`; all 7,102 paths were checked, with receipt `outputs/publication_02.json`. Research continues within the unchanged window.
 
-Third milestone: NET26 proves an unregularized native binary entropy-current transfer with full-tail control and entropy work d log(1/d). BWT/JET retain complete signed currents; APC demonstrates actual mixed-current cancellation. DPF/WPG and sharp PTS calibrate the literal product-forcing map. TCS/ACF prove all fixed outgoing-phase Fourier coefficient bounds but do not sum amplitudes. FSE/PGE/SSC clarify stationary entropy scope; FIM separates full-path receiver decoding from actual endpoint moment nondegeneracy in its explicit source class. The third publication is pending at these bytes; the exact target remains unresolved and the active window continues.
+Third milestone: NET26 proves an unregularized native binary entropy-current transfer with full-tail control and entropy work d log(1/d). BWT/JET retain complete signed currents; APC demonstrates actual mixed-current cancellation. DPF/WPG and sharp PTS calibrate the literal product-forcing map. TCS/ACF prove all fixed outgoing-phase Fourier coefficient bounds but do not sum amplitudes. FSE/PGE/SSC clarify stationary entropy scope; FIM separates full-path receiver decoding from actual endpoint moment nondegeneracy in its explicit source class. The third publication was pushed as dc396cdd399854c114bc59b583b0cbb5a43f1022 and fully verified at 21:48:48 UTC, with all 7,138 paths and three binary blobs checked; the exact target remains unresolved and the active window continues.
+
+
+Fourth milestone: GPE/GWT, ACP/WAC and PCF/GDC establish exact global
+reference traces and a native low-order fidelity payment with full tails.
+HRC retains and cancels the combined transport commutator; BAT/HBT isolate
+the actual age work and surviving immutable source-square. PRS verifies
+a legal polynomial recent-width schedule. FHR/FST/FHE give exact history
+and mode/energy results with inherited FMP provenance, while SML/UWO reject
+specific norm promotions. FAM/ECP retain actual-law and native-label scope
+distinctions. Every checked statement has a frozen separate review in the
+source index. Fourth publication is pending at these bytes. The observed
+clock is 22:39:28 UTC, elapsed 3:00:21; the fixed deadline is unchanged,
+and substantive research continues.
