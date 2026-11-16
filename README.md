@@ -1,80 +1,71 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**Target v1 remains unresolved. Active window: 16 November 2026 15:12:29 UTC
-through 17 November 2026 01:12:29 UTC.**
+**Target v1 remains unresolved. Current fixed window: 16 November 2026
+19:39:07 UTC to 17 November 2026 05:39:07 UTC.**
 
-## Exact problem and main files
+## Exact problem and navigation
 
-Prove or refute the uniform interior **Euclidean Holder estimate** for
+Establish or refute the uniform interior **Euclidean Hölder estimate** for
 bounded classical kinetic equations with arbitrary measurable,
 increment-even, stable-comparable kernels. The complete authoritative
-statement is [TARGET.md](docs/research/TARGET.md), copied exactly from
-[launch_message.txt](launch_message.txt) and retained in [checkpoint.md](checkpoint.md).
-Full velocity tails, the bounded source and every quantifier are essential.
+statement is [TARGET.md](docs/research/TARGET.md), copied from the original
+[launch_message.txt](launch_message.txt) and retained verbatim in the
+[current checkpoint](checkpoint.md). Full velocity tails, the source norm,
+and the fixed-tuple quantifier order are essential.
 
 | File | Purpose |
 |---|---|
-| [Current checkpoint](checkpoint.md) | Exact target, fixed deadline, obligations and publication state |
-| [Current source index](research/2026-11-16-continuation/SOURCE_INDEX.md) | Exact new proof versions and their audits |
-| [SUMMARY.md](SUMMARY.md) | Current supported results and historical frontier |
-| [15 November index](research/2026-11-15-continuation/SOURCE_INDEX.md) | Inherited entropy, spatial-column and coupling arguments |
-| [Inherited checkpoint](research/2026-11-16-continuation/inherited/checkpoint.md) | Previous complete state, preserved unchanged |
-| [Approach ledger](docs/research/APPROACHES.md) | Earlier failures and conditions for reopening them |
+| [Checkpoint](checkpoint.md) | Exact target, fixed window, current obligations and publication state |
+| [Current source index](research/2026-11-16-evening-continuation/SOURCE_INDEX.md) | Frozen new proofs, hypotheses and separate reviews |
+| [Previous source index](research/2026-11-16-continuation/SOURCE_INDEX.md) | Earlier 16 November Fourier and native arguments |
+| [SUMMARY.md](SUMMARY.md) | Current findings and preserved research history |
+| [Approach ledger](docs/research/APPROACHES.md) | Failed mechanisms and conditions for reopening |
+| [Inherited checkpoint](research/2026-11-16-evening-continuation/inherited/checkpoint.md) | Exact preceding state, unchanged |
 
-## Strongest established results
+## Strongest supported results
 
-**General small contrast is already covered.** The inherited
-[SH1--SH6 proof](research/legacy-root/notes/undated/small_contrast_holder.md)
-and its two written reviews prove the exact classical target for
-sufficiently small ellipticity contrast, with arbitrary measurable
-base/radial/angular dependence. Other established proper classes include
-the stated near-local band, position-independent rows, bounded Hilbert
-factorizations, stationary d=1 and specified rational architectures.
-Their hypotheses must be retained; they do not settle arbitrary contrast.
+**New proper-class Hölder theorem.** [RLC26](research/2026-11-16-evening-continuation/notes/fourier_residual_levy_budget_holder.md)
+proves the exact classical estimate when the absolute discrepancy from
+one additive even reference has uniformly small stable tail and truncated
+quadratic budgets. It permits full-contrast, state-dependent moving mark
+bands, signed differences, arbitrary coefficient complexity and full tails.
+Its smallness threshold is independent of the reference upper bound;
+localization constants still depend on the permitted ellipticity tuple.
+Arbitrary contrast-sized discrepancy is not covered.
 
-**New actual laws and projections.** [FMP](research/2026-11-16-continuation/notes/fourier_measure_full_activity_martingale_problem.md)
-constructs unique full-activity laws for explicit bounded Fourier-measure
-rows at every strict reserve, without frequency moments or state Lipschitz
-bounds. [RFC26](research/2026-11-16-continuation/notes/fourier_reciprocal_frequency_columns_for_timewise_measure_rows.md)
-now proves actual spatial densities for arbitrary timewise Fourier routing
-at small contrast, in every dimension. Its reciprocal coordinates retain
-one common reference and pay all small coordinate frequencies.
-[FGA](research/2026-11-16-continuation/notes/fourier_finite_grid_approximation_and_variation_scope.md)
-gives reserve-preserving approximations and proves that bounded pointwise
-contrast alone cannot supply this extra Fourier representation. ASC/MSA add
-averaged projection columns. [ABA26](research/2026-11-16-continuation/notes/fourier_additive_baseline_absorption_and_uniform_contrast_threshold.md) makes the near-additive perturbation threshold independent of
-the additive upper bound; it retains the earlier TR regime and locality constants.
+**Actual reachability and a conditional overlap gate.** [AJS](research/2026-11-16-evening-continuation/notes/challenge_adaptive_one_jump_polynomial_spatial_reachability.md)
+gives probability at least c r^(d+sigma) for a spatial r-ball at a fixed
+positive age, for every existing actual full law. Large velocities are
+retained. [BVO](research/2026-11-16-evening-continuation/notes/challenge_one_dimensional_bv_spatial_overlap_criterion.md)
+turns actual mixed-time spatial BV into common overlap in d=1. Its BV
+premise is open; auxiliary copied densities are different measures.
 
-**New native estimates, d=1.** [IAA/OAH/HEB](research/2026-11-16-continuation/notes/native_hinge_entropy_balance_and_timewise_reference_gate.md)
-pay the actual-row error and pure-bit logarithmic current, with legal
-true anchors and complete shear tails. HEB gives an exact evolving-entropy
-balance; its timewise rough-reference bound remains OPEN.
-[LBE](research/2026-11-16-continuation/notes/native_live_bayes_entropy_collision_bound_and_terminal_prior_defect.md)
-pays the live Bayes collision term but retains the exit-versus-live
-posterior defect. OPD retains positive velocity dissipation; LBV/CBV give
-local spacetime BV for the auxiliary live densities. [CSL](research/2026-11-16-continuation/notes/native_compact_shear_same_law_and_anchor_information_reduction.md) makes collision and shear-prior errors small, leaving an explicit
-positive anchor-information debit. Bulk compactness does not pay that trace.
+**Native and reference-energy tools.** [SPH](research/2026-11-16-evening-continuation/notes/native_sublinear_halfline_barriers_and_true_anchor_weights.md)
+extends legal half-line anchor barriers to powers just below one.
+[MWE](research/2026-11-16-evening-continuation/notes/root_minimum_weight_endpoint_energy_and_averaged_kinetic_directions.md)
+controls minimum-weight endpoint energy by averaged kinetic directions,
+with a small density error. Neither pays the terminal-prior defect or
+arbitrary mark-label diagonal by itself.
 
-## Failed or conditional routes
+Inherited SH/TR already prove small pointwise contrast with arbitrary
+measurable radial/angular/base dependence. Other proper classes, near-local
+orders and Fourier-law results retain their exact hypotheses and reviews.
+FMP constructs full-activity Fourier-measure laws at every strict reserve;
+RFC26 gives spatial densities at small Fourier contrast. These are not
+unrestricted existence or regularity theorems.
 
-[RGA](research/2026-11-16-continuation/notes/rough_mark_rows_defeat_uniform_fractional_graph_norm_absorption.md)
-excludes uniform fractional graph-norm absorption. [FGD26/BEP26](research/2026-11-16-continuation/notes/challenge_sharp_besov_endpoint_for_unrestricted_rows.md) strengthen this to one fixed row and identify the sharp Besov endpoint
-which the reference resolvent fails to gain. [FEP26](research/2026-11-16-continuation/notes/fractional_endpoint_posterior_energy_and_kinetic_tail_obstruction.md)
-disproves full endpoint-energy domination for genuine stable-noise
-posteriors, while proving a small-mark comparison. These are method
-obstructions, not classical counterexamples. Singular phase laws and
-finite numerical profiles also do not defeat every positive exponent.
-[TBE26](research/2026-11-16-continuation/notes/challenge_tensor_bernstein_enclosure_for_exact_source_profiles.md)
-rigorously improves finite-polynomial enclosures; ETB26 keeps cubic time
-exact and further sharpens checked local boxes. The global cover is still
-being completed. Finite witness rankings and a failed scaled seed are
-preserved separately, without a countersequence claim.
+## Failed routes and current bottleneck
 
-## Bottleneck and next concrete action
+[SAO](research/2026-11-16-evening-continuation/notes/native_scalar_anchor_weights_cannot_supply_an_osgood_trace_bound.md)
+now excludes **every scalar-anchor-only Osgood payment** of the live cap
+score, even with pure true-exit colors. Its examples do not satisfy all
+native dynamics. FEP26 excludes an outgoing-weight full-tail posterior
+comparison; MWE explains the surviving minimum-weight alternative.
+Generic phase densities and fractional graph-norm absorption remain
+excluded by the saved exact obstructions. None refutes the target.
 
-Control HEB7's timewise reference contribution or LBE15's terminal-prior
-defect on the same native ensemble. CAP/EOF/EAW show why scalar age/anchor changes retain the debit or amplify
-it after conjugation. Use the exact native information term next. In parallel,
-seek an arbitrary-contrast spatial Fourier improvement and continue the
-continuous source separator with exact certification. Version-bound audits
-are in the current index; written review is not formal verification.
+Next: use actual native dynamics to pay the same-law terminal information,
+or prove adequate actual spatial regularity/noisy-decoder fidelity.
+A common square-root posterior embedding is being tested against the
+mark diagonal; its information cost must remain explicit. Continue
+arbitrary-contrast communication beyond the first perturbative theorem.

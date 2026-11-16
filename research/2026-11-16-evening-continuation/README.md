@@ -1,0 +1,11 @@
+# Evening continuation, 16 November 2026
+
+The exact target is unchanged: see [authoritative statement](../../docs/research/TARGET.md) and [full checkpoint](../../checkpoint.md).
+
+Observed start: **2026-11-16 19:39:07 UTC**, fixed deadline **2026-11-17 05:39:07 UTC** (20:39:07–06:39:07 Europe/Zurich). The explicitly authorized new ten-hour budget governs the residual four-hour launch wording. Prior windows are historical.
+
+Starting main commit: `bcaa06dfac7acafb2a8d45dcef2bbbc588573dc3`, complete tree `da2fcc2b51258595aea6a9923f341bbbc5ea7dab`. Root reconstructed and hash-verified its exact Git commit (+0100 timestamps), all trees and the complete 7,046-entry sparse index. Original files were verified against their blobs; unrelated history and remote branches are preserved.
+
+The [source index](SOURCE_INDEX.md) identifies six first-bundle results and six distinct written reviews: RLC26 (proper-class theorem), AJS/SPH/MWE (auxiliary results), BVO (conditional overlap), and SAO (method obstruction). The original target remains unresolved. Reviewed statements retain all additional hypotheses. Superseded drafts and exact inherited navigation are preserved.
+
+Root owns shared navigation and publication. Three workers continue native information, arbitrary-contrast Fourier/posterior analysis, and actual-law communication. A milestone commit is preservation, not a stopping point. No background work after a final reply is promised.

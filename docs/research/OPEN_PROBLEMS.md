@@ -1,3 +1,25 @@
+# Evening continuation update — 16 November 2026
+
+The exact target remains unresolved. The newly authorized fixed window is
+2026-11-16 19:39:07 UTC to 2026-11-17 05:39:07 UTC. Read the
+[current overview](../../README.md), [checkpoint](../../checkpoint.md), and
+[current version-bound index](../../research/2026-11-16-evening-continuation/SOURCE_INDEX.md).
+
+RLC26 adds a proper-class Holder theorem for uniformly small residual Levy
+budgets, including signed state-adaptive moving mark bands. AJS improves
+actual spatial ball reachability to c r^(d+sigma). BVO supplies an alternative
+d=1 actual-BV overlap criterion, whose density/BV premise is still open.
+SPH permits sublinear true-anchor hinges, while SAO excludes any scalar
+anchor-only Osgood bound. MWE pays minimum-weight endpoint energies with
+a tunably small density error, retaining the arbitrary mark diagonal.
+
+The current obligations are actual native terminal information, adequate
+same-law spatial fidelity/regularity, and arbitrary-contrast communication.
+The entire prior navigation is preserved unchanged under this window's
+inherited directory. Historical deadlines below do not govern this run.
+
+---
+
 # 16 November 2026 active research update
 
 The exact target remains unresolved. The fixed window is

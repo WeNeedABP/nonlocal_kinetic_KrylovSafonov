@@ -1,3 +1,50 @@
+# Active evening continuation — 16 November 2026
+
+Target v1 remains **UNRESOLVED**. Fixed newly authorized window:
+**2026-11-16 19:39:07 UTC to 2026-11-17 05:39:07 UTC**.
+Authority: [TARGET.md](docs/research/TARGET.md). Exact proof versions and
+separate reviews: [current source index](research/2026-11-16-evening-continuation/SOURCE_INDEX.md).
+
+**RLC26 v2, checked proper-class theorem:** uniform Holder regularity under
+a small absolute residual Levy tail/truncated-quadratic budget about one
+additive Borel-time reference. The signed common-proposal coupling retains
+state-adaptive mark support, all tails and the actual classical equation.
+The threshold is independent of the additive upper bound. Full contrast
+on moving narrow log-radius bands is permitted. Unrestricted residual
+size remains open; this is not relabeled as the full target.
+
+**AJS v1, checked existing-law estimate:** one adaptive original jump gives
+fixed-time spatial ball probability at least c r^(d+sigma), retaining the
+conditional future and full tails. Endpoint Student costs and velocity
+excursions are explicit. **BVO v2, checked conditional gate:** in d=1,
+actual mixed-time spatial BV and these ball bounds force same-time overlap,
+with Student-weight BV cost exponent 3+4sigma. Actual BV remains unproved;
+CBV's auxiliary live measures cannot be substituted.
+
+**SAO v2, checked obstruction:** every scalar anchor-only Osgood cap bound
+fails for exact true-anchor observations, including smooth examples with
+pure exit colors. This is not a full native sequence. **SPH v2, checked:**
+sublinear half-line powers near one preserve the actual collision estimate,
+while retaining the cap score. Further scalar weight changes alone are
+parked. **MWE v1, checked:** full-tail minimum-weight endpoint energies
+admit a continuum-direction bound with arbitrarily small density error.
+Outgoing weights retain an unsmall density term; the mark diagonal is open.
+
+**Recovery reconciliation:** bcaa06d proves that the preceding third bundle
+was published even though its saved checkpoint still calls publication
+pending. Earlier computations described as running have no live local
+process in this new workspace; their saved source and output claims remain
+at their documented levels. No missing final numerical output was invented.
+
+**Next:** pay native terminal/anchor information using actual dynamics,
+or obtain actual spatial overlap/fidelity at general contrast. The complete
+smoothing posterior embedding is under investigation; no density result is
+inferred from a logarithmic information bound.
+
+---
+
+## Previous summary preserved below (historical timing)
+
 # Active 16 November 2026 continuation
 
 Target v1 remains **UNRESOLVED**. Complete authority:

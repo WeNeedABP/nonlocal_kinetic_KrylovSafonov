@@ -1,202 +1,119 @@
-# Research checkpoint — active 16 November 2026 continuation
+# Research checkpoint — active evening continuation, 16 November 2026
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The new authorized
-10-hour research window is ACTIVE. This is a continuing mathematical run,
-not a claim that the full window has elapsed.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
+10-hour window is ACTIVE. A first reviewed bundle is ready for publication;
+this is not a claim that the budget elapsed or that the target is resolved.
 
-## Repository, timing, and preservation
+## Execution, repository and preservation
 
 - Repository: `lukasniebel/nonlocal_kinetic_KrylovSafonov`.
-- Local root: `/workspace/scratch/720de654c55f/nonlocal_kin_krylov`.
+- Local root: `/workspace/scratch/7fa305d9bc66/nonlocal_kin_krylov`.
 - Branch/upstream: `main`, `origin/main`; GIT_SYNC: COMMIT_AND_PUSH.
-- Starting commit: `b0d16ae6ae33f19ac9055f157c6c709c1ce55ebc`;
-  complete tree `a139c3ef824e8e220f51b305cced4d0b8db30396`.
-- The original exact commit object and all tree objects were reconstructed
-  from the selected GitHub connector. Their Git hashes match; the original
-  +0100 author/committer offsets are retained. The complete sparse index
-  contains all 6,983 non-directory entries. The 12 initial materialized
-  files were byte-verified and initial status was clean.
-- CLI HTTPS Git transport lacks credentials. The selected GitHub connector
-  reads and writes the existing upstream. Publish complete-base-tree
-  changes with a non-force expected-head update and verify the full tree.
-- Observed start: **2026-11-16 15:12:29 UTC**
-  (**16:12:29 Europe/Zurich**).
-- Fixed deadline: **2026-11-17 01:12:29 UTC**
-  (**02:12:29 Europe/Zurich**).
-- The explicit newly authorized PROJECT_WINDOW_BUDGET of 10 hours governs
-  the residual four-hour wording. This deadline is fixed across resumptions
-  of THIS run; earlier window texts are historical.
-- Filesystem, shell computation, clock, selected GitHub connector, primary
-  web sources and three mathematical workers are available. No future
-  background work after a final response is promised.
-- Root owns shared navigation and publication. Workers own distinct new
-  proofs/audits. First milestone published and fully verified as
-  `840918a643c7d36e2ac156f139707ec9cb295932`, tree
-  `a89814db291badf2617d8617aa937a2a695d3710`. All 6,996 files match the
-  expected complete tree: five intended navigation updates and 13 additions;
-  no other change or deletion. Local HEAD/index and origin/main agree.
-  The receipt is `research/2026-11-16-continuation/outputs/publication_01.json`.
-  Second mathematical bundle published and fully verified as
-  `27ef2d5a5b50a397da6a0c4cd1f39311715e7c1d`, tree
-  `64e0dd8d4893ffcfdcf164767e388b51a9260cf3`: seven navigation updates,
-  twenty additions, all 7,016 files checked, no unrelated change/deletion.
-  Local main/index and origin/main agree. Receipt: `outputs/publication_02.json`
-  in this window. Later ongoing computation and new probes remain pending.
+- Starting head: `bcaa06dfac7acafb2a8d45dcef2bbbc588573dc3`;
+  complete base tree `da2fcc2b51258595aea6a9923f341bbbc5ea7dab`.
+- Exact original Git commit (+0100 offsets), all trees and a complete
+  7,046-entry sparse index were reconstructed through the selected GitHub
+  connector. Seventy materialized inherited files were byte-verified at
+  the first milestone; all inherited navigation originals are preserved.
+- No pre-existing local repository work was present. Task changes are
+  isolated to navigation and `research/2026-11-16-evening-continuation/`.
+- Observed start: **2026-11-16 19:39:07 UTC** (20:39:07 Europe/Zurich).
+- Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
+- This newly authorized ten-hour window governs residual four-hour wording.
+  Keep this deadline fixed across resumptions of THIS run.
+- Latest observed clock: **2026-11-16 19:58:59 UTC**, elapsed **0:19:52**.
+  This is measured wall time, not a claim of ten hours or active CPU time.
+- Shell, files, primary web sources, GitHub connector, clock and three
+  workers are available. There is no claimed platform boundary or promised
+  background continuation after a final response.
+- Root owns navigation/publication; workers own distinct proofs and audits.
+  Publish complete-base-tree changes with a non-force expected-head update
+  and verify all resulting paths. First publication is pending at these bytes.
 
-## Exact authority and mathematical contract
+## Exact authority and contract
 
-Authority: the complete marked block in `launch_message.txt`, Git blob
-`524f80602f92cc3a7529e4dff5a6d3a849de0c50`, reproduced identically in
+Complete source: `launch_message.txt`, blob
+`524f80602f92cc3a7529e4dff5a6d3a849de0c50`; the same target block is in
 `docs/research/TARGET.md`, blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`.
-It is retained verbatim below, including the original escaped space tokens.
+The exact marked text, including escaped space tokens, is retained below.
 
-For EACH fixed `(d,s,lambda,Lambda)`, establish SOME `alpha in (0,1)` and
-finite C that work for EVERY admissible kernel and bounded classical
-solution in the exact domains. A refutation must fix ONE such tuple and,
-for EVERY positive exponent and finite constant, supply an admissible
-bounded classical example violating its estimate. Full velocity tails,
-bounded h, Euclidean Holder norm, principal value, and all dependencies
-remain unchanged. Increment evenness is not source–receiver symmetry.
-
-Critical interfaces: actual law/profile identity; original even rows and
-true exits; classical realization of any counterexample; cutoff order;
-source/terminal/anchor faces; and uniformity in coefficient complexity.
+For EACH fixed (d,s,lambda,Lambda), some alpha>0 and finite C must work for
+EVERY admissible kernel and bounded classical solution. A disproof must
+fix ONE tuple and defeat EVERY positive exponent and finite constant.
+Keep Euclidean norms, full receiving tails, principal value, bounded h,
+actual classical hypotheses, true exits and correct limiting order.
+Increment evenness is not source-receiver symmetry. Every proper-class
+premise and law/profile identity remains explicit.
 
 ## Recovery reconciliation
 
-The full inherited checkpoint and four navigation files are preserved
-byte-for-byte under `research/2026-11-16-continuation/inherited/`.
-The starting commit proves that the previous ninth bundle WAS published,
-although its checkpoint still calls that publication pending. No later
-unpublished RFC or full-law existence proof was found in the complete tree.
-The new Fourier-measure proof is a fresh derivation, not recovered text.
+The previous checkpoint and navigation are preserved byte-for-byte under
+`research/2026-11-16-evening-continuation/inherited/`. Starting commit
+bcaa06d confirms that the preceding third bundle was published; its saved
+checkpoint's pending-publication text is stale. No old running computation
+is assumed to survive in this new workspace, and no missing final numerical
+certificate is inferred. Inherited small-contrast SH/TR already cover
+arbitrary measurable radial/angular/base dependence.
 
-The latest overview also under-emphasized an older general small-contrast
-result. SH1--SH6 already covers arbitrary measurable base, radial and
-angular dependence when `(Lambda-lambda)/(Lambda+lambda)` is structurally
-small. Its exact source and two audits are linked in the current index.
-The newer small-contrast Fourier Holder theorem therefore does not by
-itself enlarge that established target regime. Its actual spatial-column
-and reset-coupling results retain their separate value and scope.
+## First reviewed bundle
 
-## New supported results and current obligations
+Exact versions and separate audits are in the [current source index](research/2026-11-16-evening-continuation/SOURCE_INDEX.md).
+CHECKED means scoped written review, not formal verification.
 
-Exact source versions and their separate reviews are in the
-[research index](research/2026-11-16-continuation/SOURCE_INDEX.md).
+- **RLC26 v2, CHECKED proper-class theorem:** exact classical Holder estimate
+  under a small absolute residual Levy tail/truncated-moment budget about
+  one additive even reference. Allows signed, state-adaptive full-contrast
+  moving mark bands and all tails. Threshold independent of reference
+  upper bound; locality constants retain it. General residual size open.
+- **AJS v1, CHECKED auxiliary theorem:** every existing original-even stable
+  law from a compact start reaches a fixed-age spatial r-ball with probability
+  >=c r^(d+sigma). Adaptive original-jump marking retains all feedback and
+  tails. Velocity excursions grow as r^(-sigma/(1+sigma)); no fixed-velocity
+  confinement, density or arbitrary-Borel existence is asserted.
+- **BVO v2, CHECKED conditional overlap:** actual mixed-time BV spatial
+  densities in d=1 imply common overlap, with explicit power 3+4sigma of
+  the BV budget for native Student weighting. Actual BV is an extra OPEN
+  premise; auxiliary copied CBV densities do not satisfy it by identity.
+- **SAO v2, CHECKED method obstruction:** no scalar-anchor-only Osgood cap
+  payment follows from exact observation geometry, even with smooth
+  spatial profiles and pure true-exit colors. These are not native
+  dynamic examples and do not refute the target.
+- **SPH v2, CHECKED auxiliary theorem:** cutoff-uniform lower half-line
+  barriers with powers slightly below one preserve same-weight native
+  actual collision estimates. The true cap and exit-prior defect remain.
+- **MWE v1, CHECKED auxiliary lemma:** full minimum-weight endpoint energy
+  is bounded by averaged kinetic direction energies plus an arbitrarily
+  small density-energy error. The outgoing-weight variant retains an
+  unsmall density term. No arbitrary mark-label diagonal payment follows.
 
-- **FMP v1, CHECKED:** unique actual full-activity martingale laws for
-  explicit Borel Fourier-measure rows at every epsilon/a0<1; no frequency
-  moment or state Lipschitz premise. This is a proper representation class.
-- **RFC26 v1, CHECKED:** arbitrary timewise Fourier routing has absolute
-  spatial block gain N^(-delta) at structural small contrast, any fixed
-  0<delta<1/(1+sigma), all d. Actual densities lie in L2_t H_x^u,
-  u<delta/2, and Lq_t C_x^alpha in the stated strict range. The fixed
-  reciprocal chart, first physical-time cost and tiny-coordinate sums
-  were separately audited. The intermediate F1C proof is preserved;
-  RFC26 is the stronger reviewed theorem.
-- **FGA v1, CHECKED:** explicit finite-grid approximations keep the Fourier
-  reserve and converge as actual full path laws. Fixed-contrast smooth
-  polynomials can have arbitrarily large forced Fourier variation, so
-  no change of representation or baseline removes the extra hypothesis.
-- **IAA/OAH/HEB, CHECKED at d=1:** integrated anchor adjoints pay the native
-  actual-row error; one-sided true-anchor hinges bound the pure-bit actual
-  current by its OWN entropy with a uniform constant. Both true faces and
-  full shear tails are retained. The exact balance is
-  F'=birth+reference-actual-terminal, F(0)=F(B)=0. The OPEN sufficient
-  estimate HEB7 is reference >= -C F - vanishing L1 error, timewise or on
-  every subinterval. A bound only on the complete-window integral does
-  not close Gronwall. No all-dimensional hinge extension is claimed.
-- **LBE v1, CHECKED:** the same hinge pays the live Bayes entropy collision
-  term and common transport cancels. The terminal score is its own exit
-  entropy PLUS a nonnegative Bregman divergence of exit versus live
-  posteriors. Native fidelity pays the first term; LBE15's second-term
-  timewise payment is OPEN. Revealing the anchor would change the adjoint.
-- **RGA v2, CHECKED:** smooth disjoint shells disprove uniform fractional
-  graph-norm absorption for every finite p. The actual source grows on
-  the target ball, so this is not a classical counterexample.
-- **FEP26 v1, CHECKED:** a genuine rare two-atom posterior under the constant
-  kinetic stable smoothing has endpoint energy >=c R^(-1-sigma), but
-  amplitude-integrated kinetic energy and centered variance <=C R^(-2-sigma).
-  Full-tail endpoint-energy domination is false; small marks DO satisfy
-  a two-interior-direction comparison. This tests one fractional variance
-  method and does not supply a native or target counterexample.
-- **TBE26, CHECKED:** exact tensor Bernstein coefficients improve the
-  same finite Taylor-polynomial boxes, with unchanged full-mark support,
-  physical-time remainder and complete-cover scheduling. Four calibration
-  boxes improve; no completed new global source bound has yet been claimed.
+## Active obligations and concrete actions
 
-## Third reviewed bundle and current gates
+1. **Native terminal information:** derive a same-law estimate using actual
+   Bellman work and source chronology for LBE15/HEB7, or a quantitatively
+   adequate actual spatial decoder fidelity. Scalar cap-only repair is
+   parked by SAO; SPH does not reopen it.
+2. **Common posterior route:** test the square-root embedding of the ENTIRE
+   smoothing posterior as a Hilbert label. It controls bounded coefficient
+   averages without point-evaluation vectors, but incurs joint-minus-output
+   information dissipation. A candidate logarithmic entropy bound is being
+   derived; it is not yet checked or a density theorem.
+3. **Actual spatial communication:** use AJS/BVO only on their actual laws.
+   Seek a native-paid noisy decoder rate beating the polynomial overlap;
+   existing C/z fidelity at epsilon=e^(-z) does not imply that rate.
+4. **General contrast:** RLC's residual smallness is the remaining assumption
+   in its block contraction. Repeating that perturbative argument at full
+   discrepancy does not close it.
 
-Observed checkpoint clock: **2026-11-16 17:15:23 UTC**, elapsed 2:02:54.
-The fixed 01:12:29 UTC deadline is unchanged. Third publication is being
-prepared from frozen reviewed files only; its commit is not yet claimed.
+NEXT_ACTION: finish and independently check the common-posterior physical
+entropy and auxiliary information identities, including all full-tail and
+physical/amplitude boundary terms. In parallel, use actual native dynamics
+at the noisy spatial trace, without substituting auxiliary copied measures.
 
-- **ASC/MSA, CHECKED:** fixed-time scalar/matrix averaged projections at
-  structural small Fourier contrast; decay delta<1 and delta<d respectively.
-  No conditional spatial density, joint-projection density, additive
-  Markov smoothing or general-contrast overlap is inferred.
-- **ABA26, CHECKED:** the inherited near-additive classical theorem admits
-  a proximity threshold depending on d,sigma and the stable lower reserve,
-  independent of the additive reference upper bound. Final localization
-  constants still depend on that upper bound. FMP/columns absorb arbitrary
-  Borel-time additive baselines by positive-word domination.
-- **CAP/EOF/EAW, CHECKED:** legal convex/running/fixed anchor profiles keep
-  the actual collision estimate but retain conditional-shear and upper
-  anchor terms. EAW's integrating factor amplifies its apparently small
-  terminal coefficient to the complete cohort mass.
-- **OPD/LBV/CBV, CHECKED:** positive observable-core posterior velocity
-  dissipation, explicit live-density W1,1/BV, and full local spacetime BV.
-  The collision vector has F_i>=-C g_i and ||F_i||_1<=2C||g_i||_1.
-  No domination or convergence of the true exit posterior is implied.
-- **CSL, CHECKED:** on one unchanged native ground law, broad compact
-  shears have a uniform positive birth floor; collision and conditional
-  shear-prior currents become arbitrarily small with a fixed-parameter
-  order. The exact upper-anchor K score retains a positive debit. This
-  isolates anchor information rather than closing LBE15.
-- **FGD26/BEP26, CHECKED:** one fixed continuous-off-diagonal even row
-  defeats all finite-p reference fractional graph bounds. Besov fine
-  index1 is sufficient and sharp; the reference resolvent does not gain
-  that endpoint. Circle and real-line statements are separately proved.
-  The smooth tests' sources grow, and they retain a positive Holder
-  modulus, so they are not target counterexamples.
-- **ETB26, CHECKED:** exact time Bernstein controls and a spatial/velocity
-  remainder sharpen specified boxes; every exact calibration was
-  independently reproduced. The frozen-cover cap driver checks an exact
-  recursive partition and retains all unvisited parent bounds. No final
-  global output is claimed until it is completed and checked.
+ALTERNATIVE_ACTION: an actual common-output communication estimate at
+arbitrary contrast. Preserve all partial results and explicit obstructions.
+The target remains unresolved; publication does not end this active window.
 
-## Actual computation and open research
-
-The continuous f32 searches have completed. A common-witness reevaluation
-of all 79 accepted profiles uses 5848 identical witnesses, including rejected
-trial evidence. The best finite diagnostic is line-search profile 012,
-with found source about .0282466 and Fejer norm about 2.943415; these are NOT
-an upper source certificate. Earlier profile 006's apparent low residual
-was invalidated by an exact legal source floor at least .1647051147.
-Its 90-minute complete-cover run is still active. TBE26's parent remains
-unchanged; ETB26 will cap only completed frozen parent leaves.
-
-The tested direct kinetic scaling seed at frequency 128 has a rigorous
-interior source witness above 1725.0406 because of expanded velocities and
-time extension. This seed is parked. The finite-profile records, exact
-point certificates and scaling explanation are being separately bound for
-a later computational publication. They do not defeat every exponent.
-
-NEXT_ACTION: use native dynamics to control the surviving anchor-information
-or exit-versus-live posterior term, with its full true-terminal chronology.
-CBV supplies bulk compactness; it does not by itself select or pay the exit
-trace. The older timewise HEB7/reference-current gate remains open.
-
-ALTERNATIVE_ACTION: prove a general-contrast spatial communication mechanism,
-or complete the new residual tail/truncated-moment coupling criterion
-without pretending that a pointwise Fourier contraction sums strong
-columns. Finish and independently check the complete numerical cover and
-its exact-time cap. The mathematical workers and computation remain active.
-
-The exact target remains unresolved. Publication is a preservation milestone,
-not a stopping condition for this fixed research window.
-
-## Exact target (unchanged)
+## Exact target — unchanged
 
 <TARGET_PROBLEM_BEGIN>
 
