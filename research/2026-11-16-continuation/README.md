@@ -9,8 +9,10 @@ provenance, extra assumptions and open premises. The full inherited
 checkpoint and navigation are in `inherited/`; their historical active
 window labels do not govern this run.
 
-New checked work: FMP identifies full-activity Fourier-measure laws and
-removes an individual Lipschitz premise; RGA excludes a naive fractional
-Lp absorption route. The unrestricted sender-current gate remains open.
-Current work is on native anchor/current estimates and a common reference
-for timewise Fourier routing. No unrestricted resolution is claimed.
+New checked work: FMP/RFC26/FGA give actual Fourier-measure laws, spatial
+columns and their exact representation scope. IAA/OAH/HEB/LBE pay native
+actual-row terms at d=1 while retaining the reference or terminal-prior
+gate. RGA and FEP26 disprove specific proposed estimates; TBE26 improves
+exact finite-profile enclosure. Ongoing source searches and complete-cover
+computations are not final certificates. The unrestricted target remains
+open; publication does not end this fixed research window.

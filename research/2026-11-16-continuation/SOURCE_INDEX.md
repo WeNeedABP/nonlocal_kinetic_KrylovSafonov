@@ -61,11 +61,203 @@ READ_NEXT: [notes/rough_mark_rows_defeat_uniform_fractional_graph_norm_absorptio
 
 FILE: [README.md](README.md)
 
-SOURCE_HASH: `d0239ce4c3cc7289005618d1ee890436f2b91058`
+SOURCE_HASH: `3612e09dae3145d898a3c9168e97b29975acd203`
 
 SUMMARY: Exact scope, new fixed 10-hour authorization, inherited provenance and current gate. Navigation only.
 
 READ_NEXT: [../../checkpoint.md](../../checkpoint.md).
+
+## Second checked mathematical bundle
+
+### RFC26 v1 — CHECKED
+
+FILE: [notes/fourier_reciprocal_frequency_columns_for_timewise_measure_rows.md](notes/fourier_reciprocal_frequency_columns_for_timewise_measure_rows.md)
+
+SOURCE_HASH: `5d6b0db80435203876afb7475a595f3931a4049e`
+
+SUMMARY: All d, arbitrary timewise Fourier routing, actual full activity. At structural small contrast: spatial block decay N^-delta for any fixed delta<1/(1+sigma); actual L2_t H_x^u and mixed-time Holder densities. Exact reciprocal Jacobian and tiny-coordinate sum paid.
+
+READ_NEXT: [audits/challenge_audit_reciprocal_timewise_fourier_columns.md](audits/challenge_audit_reciprocal_timewise_fourier_columns.md).
+
+### RFC26 review — NO_GAP_FOUND
+
+FILE: [audits/challenge_audit_reciprocal_timewise_fourier_columns.md](audits/challenge_audit_reciprocal_timewise_fourier_columns.md)
+
+SOURCE_HASH: `b2f58486361ee4594f043ad0b88010eff125624e`
+
+SUMMARY: Independent reconstruction of all new geometry, first physical-time output, likelihood/volume budgets, annular summation and density. Root separately reconstructed the source.
+
+READ_NEXT: [notes/fourier_reciprocal_frequency_columns_for_timewise_measure_rows.md](notes/fourier_reciprocal_frequency_columns_for_timewise_measure_rows.md).
+
+### F1C v1 — PRESERVED INTERMEDIATE
+
+FILE: [notes/fourier_timewise_measure_rows_have_one_dimensional_spatial_columns.md](notes/fourier_timewise_measure_rows_have_one_dimensional_spatial_columns.md)
+
+SOURCE_HASH: `8478e83dc0e88f961922825b74cb3960d9d96bff`
+
+SUMMARY: Earlier one-dimensional lifted proof; RFC26 is the stronger reviewed all-dimensional result. No separate whole-note audit is asserted for F1C.
+
+READ_NEXT: [notes/fourier_reciprocal_frequency_columns_for_timewise_measure_rows.md](notes/fourier_reciprocal_frequency_columns_for_timewise_measure_rows.md).
+
+### IAA v1 — CHECKED AUXILIARY
+
+FILE: [notes/native_integrated_anchor_adjoint_and_error_payment.md](notes/native_integrated_anchor_adjoint_and_error_payment.md)
+
+SOURCE_HASH: `89292d6d6b0f5f1f0395f7b14387a8382c09e852`
+
+SUMMARY: d=1 actual-row native-error payment linear in the native budget, full integrated anchor adjoints and a two-profile pure-bit bound. Reference row remains unpaid.
+
+READ_NEXT: [audits/fourier_audit_integrated_anchor_and_one_sided_hinge.md](audits/fourier_audit_integrated_anchor_and_one_sided_hinge.md).
+
+### OAH v1 — CHECKED AUXILIARY
+
+FILE: [notes/native_one_sided_anchor_hinge_and_actual_logarithmic_current.md](notes/native_one_sided_anchor_hinge_and_actual_logarithmic_current.md)
+
+SOURCE_HASH: `eb2dc051f52601f84d0b8ad0976a5fc6f3d34f87`
+
+SUMMARY: d=1 one-sided true-anchor hinge pays the pure-bit actual current by its own entropy. Full shear tails and source/terminal faces retained.
+
+READ_NEXT: [audits/fourier_audit_integrated_anchor_and_one_sided_hinge.md](audits/fourier_audit_integrated_anchor_and_one_sided_hinge.md).
+
+### HEB v1 — CHECKED CONDITIONAL REDUCTION
+
+FILE: [notes/native_hinge_entropy_balance_and_timewise_reference_gate.md](notes/native_hinge_entropy_balance_and_timewise_reference_gate.md)
+
+SOURCE_HASH: `1f9a611696652bb792203a8d526f492b6f70ba13`
+
+SUMMARY: Exact live balance and integrating-factor implication. HEB7 timewise rough-reference lower bound is OPEN; whole-window payment alone is insufficient.
+
+READ_NEXT: [audits/fourier_audit_integrated_anchor_and_one_sided_hinge.md](audits/fourier_audit_integrated_anchor_and_one_sided_hinge.md).
+
+### IAA/OAH/HEB review — NO_GAP_FOUND
+
+FILE: [audits/fourier_audit_integrated_anchor_and_one_sided_hinge.md](audits/fourier_audit_integrated_anchor_and_one_sided_hinge.md)
+
+SOURCE_HASH: `d064b57dbfbea177e3cb63b68dd8547887d09671`
+
+SUMMARY: Independent all-cutoff hinge, full-tail adjoint, source/fine and evolving-ledger reconstruction; no closure of HEB7.
+
+READ_NEXT: [notes/native_hinge_entropy_balance_and_timewise_reference_gate.md](notes/native_hinge_entropy_balance_and_timewise_reference_gate.md).
+
+### LBE v1 — CHECKED CONDITIONAL REDUCTION
+
+FILE: [notes/native_live_bayes_entropy_collision_bound_and_terminal_prior_defect.md](notes/native_live_bayes_entropy_collision_bound_and_terminal_prior_defect.md)
+
+SOURCE_HASH: `be9aeab9a924aa015c31f7709c6ef603f539b709`
+
+SUMMARY: Same native live Bayes collision is paid and transport cancels. Exit entropy plus exact nonnegative exit-versus-live Bregman defect; LBE15 remains OPEN.
+
+READ_NEXT: [audits/fourier_audit_live_bayes_entropy_and_terminal_prior_defect.md](audits/fourier_audit_live_bayes_entropy_and_terminal_prior_defect.md).
+
+### LBE review — NO_GAP_FOUND
+
+FILE: [audits/fourier_audit_live_bayes_entropy_and_terminal_prior_defect.md](audits/fourier_audit_live_bayes_entropy_and_terminal_prior_defect.md)
+
+SOURCE_HASH: `c96ac291013811dfeb7076f14c4ac6759205a18e`
+
+SUMMARY: Independent density Jacobian, clipped homogeneous scores, finite-rate chain, birth and terminal-defect sign audit.
+
+READ_NEXT: [notes/native_live_bayes_entropy_collision_bound_and_terminal_prior_defect.md](notes/native_live_bayes_entropy_collision_bound_and_terminal_prior_defect.md).
+
+### FGA v1 — CHECKED
+
+FILE: [notes/fourier_finite_grid_approximation_and_variation_scope.md](notes/fourier_finite_grid_approximation_and_variation_scope.md)
+
+SOURCE_HASH: `471b421afb3272fb4cb46fcc5f8a70747142b119`
+
+SUMMARY: Finite grids preserve reserve and converge as actual laws; fixed-contrast smooth polynomials force unbounded Fourier variation under every representation/baseline.
+
+READ_NEXT: [audits/root_audit_fourier_grid_approximation_and_variation_scope.md](audits/root_audit_fourier_grid_approximation_and_variation_scope.md).
+
+### FGA review — NO_GAP_FOUND
+
+FILE: [audits/root_audit_fourier_grid_approximation_and_variation_scope.md](audits/root_audit_fourier_grid_approximation_and_variation_scope.md)
+
+SOURCE_HASH: `1c24cb7ef12c2bd2eec8815ed353b0c2855b7c8c`
+
+SUMMARY: Independent generator convergence, law tightness/identification, recursion and forced-atom variation proof.
+
+READ_NEXT: [notes/fourier_finite_grid_approximation_and_variation_scope.md](notes/fourier_finite_grid_approximation_and_variation_scope.md).
+
+### FEP26 v1 — CHECKED METHOD OBSTRUCTION
+
+FILE: [notes/fractional_endpoint_posterior_energy_and_kinetic_tail_obstruction.md](notes/fractional_endpoint_posterior_energy_and_kinetic_tail_obstruction.md)
+
+SOURCE_HASH: `56770ab6352df8429c2868113c60a2321cec7b04`
+
+SUMMARY: Genuine rare two-atom posterior defeats full endpoint-energy domination even after amplitude averaging; small-mark comparison holds in all d. Not a native or target counterexample.
+
+READ_NEXT: [audits/fourier_audit_endpoint_posterior_energy_tail_obstruction.md](audits/fourier_audit_endpoint_posterior_energy_tail_obstruction.md).
+
+### FEP26 review — NO_GAP_FOUND
+
+FILE: [audits/fourier_audit_endpoint_posterior_energy_tail_obstruction.md](audits/fourier_audit_endpoint_posterior_energy_tail_obstruction.md)
+
+SOURCE_HASH: `106e47fdb70500500b7eeca6516dad85264a90e7`
+
+SUMMARY: Independent primary kernel-source check, conditional variance, Levy vague limit/Fatou, tail lower bound and small-mark comparison.
+
+READ_NEXT: [notes/fractional_endpoint_posterior_energy_and_kinetic_tail_obstruction.md](notes/fractional_endpoint_posterior_energy_and_kinetic_tail_obstruction.md).
+
+### TBE26 v1 — CHECKED EXACT REFINEMENT
+
+FILE: [notes/challenge_tensor_bernstein_enclosure_for_exact_source_profiles.md](notes/challenge_tensor_bernstein_enclosure_for_exact_source_profiles.md)
+
+SOURCE_HASH: `2a918084dde7406a4c9f92e0e5afe6affceffcea`
+
+SUMMARY: Exact tensor Bernstein polynomial enclosures, intersected with inherited ranges and unchanged remainder. Four same-box calibrations; no global cylinder certificate here.
+
+READ_NEXT: [audits/root_audit_tensor_bernstein_source_enclosure.md](audits/root_audit_tensor_bernstein_source_enclosure.md).
+
+### TBE26 review — NO_GAP_FOUND
+
+FILE: [audits/root_audit_tensor_bernstein_source_enclosure.md](audits/root_audit_tensor_bernstein_source_enclosure.md)
+
+SOURCE_HASH: `8b31ff311ec621b7430b3c2c0d7d372ac4e13979`
+
+SUMMARY: Independent algebra/code/interface audit and reproduced exact self-test. Future complete-cover output needs separate result verification.
+
+READ_NEXT: [notes/challenge_tensor_bernstein_enclosure_for_exact_source_profiles.md](notes/challenge_tensor_bernstein_enclosure_for_exact_source_profiles.md).
+
+### TBE26 executable
+
+FILE: [code/challenge_tensor_bernstein_source_certificate.py](code/challenge_tensor_bernstein_source_certificate.py)
+
+SOURCE_HASH: `c51e86210619ea58737f7edb43101d1f5be8a8fe`
+
+SUMMARY: Outward rational coefficients and unchanged complete-cover factory; reviewed implementation.
+
+READ_NEXT: [audits/root_audit_tensor_bernstein_source_enclosure.md](audits/root_audit_tensor_bernstein_source_enclosure.md).
+
+### TBE26 calibration driver
+
+FILE: [code/challenge_compare_tensor_source_boxes.py](code/challenge_compare_tensor_source_boxes.py)
+
+SOURCE_HASH: `237d00e3bf1e3a5bfc1a00944fc959c97d2cb32a`
+
+SUMMARY: Same four physical-time boxes, unchanged exact supports and remainders; reproducible local comparison.
+
+READ_NEXT: [results/challenge_tensor_bernstein_same_box_calibration.json](results/challenge_tensor_bernstein_same_box_calibration.json).
+
+### TBE26 exact algebra output
+
+FILE: [results/challenge_tensor_bernstein_algebra_calibration.json](results/challenge_tensor_bernstein_algebra_calibration.json)
+
+SOURCE_HASH: `a181367e5e9ca7e67c483a5c7210f353f232e65f`
+
+SUMMARY: 62 exact monomial identities, rational endpoint order and mixed quadratic checks; not uniformity by sampling.
+
+READ_NEXT: [notes/challenge_tensor_bernstein_enclosure_for_exact_source_profiles.md](notes/challenge_tensor_bernstein_enclosure_for_exact_source_profiles.md).
+
+### TBE26 four-box output
+
+FILE: [results/challenge_tensor_bernstein_same_box_calibration.json](results/challenge_tensor_bernstein_same_box_calibration.json)
+
+SOURCE_HASH: `ab545fbe078bc89b756e24849a965fc8942a90d8`
+
+SUMMARY: Complete local bounds for four boxes only, with support/remainder records and exact integers.
+
+READ_NEXT: [notes/challenge_tensor_bernstein_enclosure_for_exact_source_profiles.md](notes/challenge_tensor_bernstein_enclosure_for_exact_source_profiles.md).
 
 ## Inherited scope and decisive inputs
 
@@ -100,8 +292,11 @@ starting tree. New derivations must be identified by their new paths/hashes.
 
 ## Current obligations
 
-SLC11/HPC7 needs the actual reference-row and pure-bit current controlled with
-all true-anchor faces. Native averaged-anchor work and a common reference
-for arbitrary timewise Fourier routing are in progress, with separate exact
-proof/review entries to be added after their next checked versions. The
-unrestricted fixed-contrast classical target remains unresolved.
+HEB7 requires a timewise rough-reference lower bound on the actual d=1
+native ensemble, or LBE15 requires payment of the exit-versus-live posterior
+defect. Actual-row terms and their true-anchor weights are now paid at that
+scope. Higher dimensions retain the original native gate. RFC26 is proved
+at small contrast; arbitrary-contrast spatial columns remain open. TBE26's
+ongoing complete-cover computation and dynamic source search must be read
+from their completed result records before making numerical conclusions.
+The unrestricted fixed-contrast classical target remains unresolved.

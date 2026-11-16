@@ -1,31 +1,56 @@
 # Active 16 November 2026 continuation
 
 Target v1 remains **UNRESOLVED**. Exact statement: [docs/research/TARGET.md](docs/research/TARGET.md).
-The fixed new window is **2026-11-16 15:12:29 UTC to 2026-11-17 01:12:29 UTC**.
+The fixed window is **2026-11-16 15:12:29 UTC to 2026-11-17 01:12:29 UTC**.
 Current exact proofs and reviews: [16 November source index](research/2026-11-16-continuation/SOURCE_INDEX.md).
-The complete preceding summary is preserved in [inherited/SUMMARY.md](research/2026-11-16-continuation/inherited/SUMMARY.md).
+The preceding summary is preserved in [inherited/SUMMARY.md](research/2026-11-16-continuation/inherited/SUMMARY.md).
+First new publication: `840918a643c7d36e2ac156f139707ec9cb295932`, fully verified.
 
-**Recovery corrections.** The prior ninth bundle was published as b0d16ae.
-The pending RFC/existence notes were not present in that complete tree;
-new arguments are being reconstructed. General sufficiently small contrast
-was already settled in SH1--SH6 for arbitrary measurable rows; newer Fourier
-small-contrast Holder conclusions do not enlarge that regime by themselves.
+**Recovery corrections.** The previous ninth bundle was already published.
+Its pending RFC/existence text was absent; the present sources are new
+reconstructions. General small contrast was already settled in SH1--SH6
+for arbitrary measurable rows. Fourier density conclusions retain their
+separate value without enlarging that target regime by themselves.
 
-**FMP v1 — CHECKED.** Full-activity martingale well-posedness and an exact
-outgoing-frequency Duhamel contraction for explicit Borel Fourier-measure
-rows, epsilon/a0<1, with no frequency moment or individual state Lipschitz
-premise. It extends inherited power nonconcentration and fixed-envelope
-small-contrast spatial columns. Representation and contrast scopes remain.
+**FMP/RFC26/FGA — CHECKED.** Actual full-activity Fourier-measure laws are
+well posed at every strict reserve. The new reciprocal-frequency common
+reference proves actual spatial columns for arbitrary physical-time
+routing, in every dimension, at structural small contrast: decay N^-delta
+for each fixed delta<1/(1+sigma), L2_t H_x^u for u<delta/2, and the stated
+mixed-time Holder density range. Finite frequency grids preserve the
+reserve and converge as actual laws. A forced-atom Fourier-variation
+argument proves that pointwise contrast alone cannot supply this extra
+representation, even for smooth scalar-in-mark coefficients.
 
-**RGA v2 — CHECKED.** Smooth disjoint-shell coefficients amplify the
-fractional operator graph norm by order sqrt(N) relative to the stable
-reference for every finite Lp, at any fixed positive contrast. The actual
-source grows on the target velocity ball, so this is a method obstruction.
+**IAA/OAH/HEB/LBE — CHECKED auxiliary d=1 progress.** Integrated anchor
+adjoints pay the actual-row native error. A legal one-sided anchor hinge
+pays the pure-bit actual current by its own entropy, retaining both true
+faces and unbounded shear tails. HEB's evolving balance leaves the exact
+TIMEWISE reference-row lower bound HEB7 open. The live Bayes alternative
+pays collisions and cancels common transport; its terminal score retains
+a nonnegative exit-versus-live Bregman defect. Native fidelity pays the
+exit entropy, but not this defect. LBE15 remains open. Changing the anchor
+weight must pay its own time derivative and terminal amplification.
 
-**Still open.** The actual native sender current needs a cutoff-uniform
-upper sector bound or a valid timewise Gronwall estimate, including the
-reference row, pure-bit contribution and all true-anchor faces. Averaged
-anchor-error and reciprocal-frequency work are in progress.
+**RGA/FEP26 — CHECKED method obstructions.** RGA defeats uniform fractional
+graph-norm absorption. FEP26 uses a genuine two-atom posterior to defeat
+full endpoint-energy domination by kinetic stable-noise dissipation,
+even after amplitude averaging; small marks admit a positive comparison.
+Neither is a classical-solution counterexample or a rejection of every
+native entropy method.
+
+**TBE26 — CHECKED exact computational refinement.** Tensor Bernstein
+coefficients sharpen the same Taylor-polynomial boxes while preserving
+the audited full-mark support, physical-time remainder and complete
+cover. Four exact calibrations improve. Dynamic source exchange and a
+new complete-cover run are active; later peaks revise earlier sampled
+residuals upward. No new global upper certificate or all-exponent
+countersequence is inferred from those evolving diagnostics.
+
+**Next executable work.** Pay HEB7 or LBE15 with original native chronology,
+or obtain an arbitrary-contrast spatial-only Fourier improvement. Continue
+continuous source separation and exact complete-cover certification. The
+fixed project window remains open.
 
 ---
 

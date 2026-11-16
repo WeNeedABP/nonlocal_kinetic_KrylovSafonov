@@ -1,0 +1,70 @@
+{
+  "status": "PASSED_EXACT_ALGEBRA_CALIBRATION",
+  "checks": [
+    {
+      "polynomial": "-(x-y)^2",
+      "ranges": {
+        "2": [
+          {
+            "scaled_integer": "-316912650057057350374175801344",
+            "scale_bits": 96,
+            "direction": "lower",
+            "decimal": "-4"
+          },
+          {
+            "scaled_integer": "158456325028528675187087900672",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "2"
+          }
+        ],
+        "4": [
+          {
+            "scaled_integer": "-316912650057057350374175801344",
+            "scale_bits": 96,
+            "direction": "lower",
+            "decimal": "-4"
+          },
+          {
+            "scaled_integer": "52818775009509558395695966892",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.666666666666666666666667"
+          }
+        ],
+        "8": [
+          {
+            "scaled_integer": "-316912650057057350374175801344",
+            "scale_bits": 96,
+            "direction": "lower",
+            "decimal": "-4"
+          },
+          {
+            "scaled_integer": "22636617861218382169583985812",
+            "scale_bits": 96,
+            "direction": "upper",
+            "decimal": "0.285714285714285714285715"
+          }
+        ]
+      }
+    },
+    {
+      "exact_monomial_bernstein_identities": 62
+    },
+    {
+      "negative_rational_endpoint_order": [
+        -8,
+        5
+      ]
+    }
+  ],
+  "scope": "Checks arithmetic implementation; uniform polynomial enclosure follows from the Bernstein identity and positivity.",
+  "code_sha256": "88a8aa05897f616fbc067e5bc9724d24c5917a512ad780ac81cb0dd1466fbff2",
+  "dependency_sha256": {
+    "lag_full_cauchy_fourier_residual_certificate.py": "a42bc3c313717248139e1cfea7b3cecf603de27ac9e481c3e2b2a5eadedba717",
+    "lag_cauchy_support_specific_remainder_certificate.py": "3ee9caf3a756bb70cba0513ab975081043593883cdb34861c26a41fcfc6a1e53",
+    "lag_cauchy_budgeted_complete_support_certificate.py": "254f4092135e9f55d5196eaf5627e41d7a0c7a34aa7ef298e61a62b96bd25079",
+    "lag_cauchy_piecewise_time_support_certificate.py": "2e1ed12d5e58a5664918dc28ae749b1549d6779a0170900cdd115e7c4134e9af",
+    "lag_cauchy_local_support_certificate.py": "7688957c5368724f8c6736ba9a2b5acf9ca0a7e5099bd11f1a48709a8247706b"
+  }
+}

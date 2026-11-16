@@ -1,21 +1,26 @@
 # 16 November 2026 active research update
 
-The exact target remains unresolved. The new fixed window is
+The exact target remains unresolved. The fixed window is
 16 November 15:12:29 UTC to 17 November 01:12:29 UTC.
 See [current checkpoint](../../checkpoint.md) and
 [current exact proof/audit index](../../research/2026-11-16-continuation/SOURCE_INDEX.md).
 
-FMP removes the individual state-Lipschitz premise from actual laws in the
-explicit bounded Fourier-measure class. RGA disproves uniform reference
-fractional graph-norm absorption. The main general gate remains SLC11/HPC7:
-the cutoff-uniform sender logarithmic current with reference row, pure bit
-and true-anchor faces. New averaged anchor and reciprocal-frequency
-calculations are under development. General small-contrast Holder estimates
-were already established by the older SH theorem for arbitrary measurable
-rows; Fourier refinements have their own stronger spatial-law conclusions.
+FMP/RFC26 now give actual full-activity laws and small-contrast spatial
+densities for arbitrary timewise Fourier-measure routing. FGA proves
+reserve-preserving approximation and a strict representation barrier.
+General small-contrast Holder regularity was already covered by SH.
+
+At d=1, IAA/OAH pay the actual native current with legal true-anchor
+weights. HEB7 still requires a TIMEWISE rough-reference lower bound.
+LBE's Bayes version pays collision and transport but leaves the exact
+terminal-prior Bregman defect LBE15. These are the current native gates;
+no unrestricted theorem or all-dimensional hinge conclusion is claimed.
+RGA and FEP26 are precise method obstructions. TBE26 improves exact
+finite-profile enclosure; ongoing source searches and complete-cover
+computation have not yet produced a new final global certificate.
 
 The preceding version is preserved byte-for-byte in the current window's
-`inherited/docs/research/` directory. Its detailed frontier remains below.
+`inherited/docs/research/` directory. Its detailed historical frontier follows.
 
 ---
 

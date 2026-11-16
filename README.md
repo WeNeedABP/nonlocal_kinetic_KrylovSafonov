@@ -32,37 +32,42 @@ the stated near-local band, position-independent rows, bounded Hilbert
 factorizations, stationary d=1 and specified rational architectures.
 Their hypotheses must be retained; they do not settle arbitrary contrast.
 
-**New actual-law theorem.**
-[FMP](research/2026-11-16-continuation/notes/fourier_measure_full_activity_martingale_problem.md)
-constructs and uniquely identifies full-activity laws for explicit bounded
-Fourier-measure rows without frequency moments or a state Lipschitz bound.
-Its [audit](research/2026-11-16-continuation/audits/root_audit_fourier_measure_full_activity_martingale_problem.md)
-checks the full outgoing-frequency contraction and limiting order.
-It removes an earlier auxiliary premise from power nonconcentration;
-fixed continuous envelopes also inherit small-contrast spatial densities.
-The Fourier representation is an extra assumption.
+**New actual spatial laws.** [FMP](research/2026-11-16-continuation/notes/fourier_measure_full_activity_martingale_problem.md)
+constructs unique full-activity laws for explicit bounded Fourier-measure
+rows at every strict reserve, without frequency moments or state Lipschitz
+bounds. [RFC26](research/2026-11-16-continuation/notes/fourier_reciprocal_frequency_columns_for_timewise_measure_rows.md)
+now proves actual spatial densities for arbitrary timewise Fourier routing
+at small contrast, in every dimension. Its reciprocal coordinates retain
+one common reference and pay all small coordinate frequencies.
+[FGA](research/2026-11-16-continuation/notes/fourier_finite_grid_approximation_and_variation_scope.md)
+gives reserve-preserving approximations and proves that bounded pointwise
+contrast alone cannot supply this extra Fourier representation.
 
-**General native reduction.** FCL/SLC/HPC preserve the actual laws,
-literal colors and full tails, reducing the missing estimate to a sender
-logarithmic row defect. The normalized harmonic pair has paid parameter
-curvature and small native entropy. **The reference-row current and
-pure-bit/true-anchor contributions remain open.**
+**New native estimates, d=1.** [IAA/OAH/HEB](research/2026-11-16-continuation/notes/native_hinge_entropy_balance_and_timewise_reference_gate.md)
+pay the actual-row error and pure-bit logarithmic current, with legal
+true anchors and complete shear tails. HEB gives an exact evolving-entropy
+balance; its timewise rough-reference bound remains OPEN.
+[LBE](research/2026-11-16-continuation/notes/native_live_bayes_entropy_collision_bound_and_terminal_prior_defect.md)
+pays the live Bayes collision term but retains the exit-versus-live
+posterior defect. Neither reduction closes the target.
 
 ## Failed or conditional routes
 
 [RGA](research/2026-11-16-continuation/notes/rough_mark_rows_defeat_uniform_fractional_graph_norm_absorption.md)
-excludes uniform fractional graph-norm absorption even for smooth
-small-contrast rows. It is not a classical counterexample. Earlier finite
-numerical certificates, singular-law examples and phase-occupation
-obstructions likewise do not defeat every Holder exponent at one fixed
-tuple. The newer Fourier small-contrast Holder theorem does not enlarge
-the older general small-contrast regime merely by its conclusion.
+excludes uniform fractional graph-norm absorption. [FEP26](research/2026-11-16-continuation/notes/fractional_endpoint_posterior_energy_and_kinetic_tail_obstruction.md)
+disproves full endpoint-energy domination for genuine stable-noise
+posteriors, while proving a small-mark comparison. These are method
+obstructions, not classical counterexamples. Singular phase laws and
+finite numerical profiles also do not defeat every positive exponent.
+[TBE26](research/2026-11-16-continuation/notes/challenge_tensor_bernstein_enclosure_for_exact_source_profiles.md)
+rigorously improves finite-polynomial enclosures; dynamic searches and a
+complete-cover certificate are running, with no new global bound claimed.
 
 ## Bottleneck and next concrete action
 
-Finish the full averaged native anchor-error estimate, then control the
-pure-bit and reference-row current by the positive harmonic dissipation
-or a justified timewise cross-entropy bound. In parallel, audit the
-common reciprocal-frequency reference for timewise Fourier routing.
-Unpublished preceding RFC work was not recovered; the current argument
-is being derived afresh. Written reviews are not formal verification.
+Control HEB7's timewise reference contribution or LBE15's terminal-prior
+defect on the same native ensemble. Test whether changing the legal anchor
+weights pays that defect without amplifying the native error. In parallel,
+seek an arbitrary-contrast spatial Fourier improvement and continue the
+continuous source separator with exact certification. Version-bound audits
+are in the current index; written review is not formal verification.

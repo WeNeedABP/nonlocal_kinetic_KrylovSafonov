@@ -30,8 +30,13 @@ not a claim that the full window has elapsed.
   web sources and three mathematical workers are available. No future
   background work after a final response is promised.
 - Root owns shared navigation and publication. Workers own distinct new
-  proofs/audits. Task-owned changes are pending the first current-window
-  publication; the verified upstream head remains the starting commit.
+  proofs/audits. First milestone published and fully verified as
+  `840918a643c7d36e2ac156f139707ec9cb295932`, tree
+  `a89814db291badf2617d8617aa937a2a695d3710`. All 6,996 files match the
+  expected complete tree: five intended navigation updates and 13 additions;
+  no other change or deletion. Local HEAD/index and origin/main agree.
+  The receipt is `research/2026-11-16-continuation/outputs/publication_01.json`.
+  Later research changes remain pending until their next publication.
 
 ## Exact authority and mathematical contract
 
@@ -69,73 +74,85 @@ The newer small-contrast Fourier Holder theorem therefore does not by
 itself enlarge that established target regime. Its actual spatial-column
 and reset-coupling results retain their separate value and scope.
 
-## New supported results
+## New supported results and current obligations
 
-Read the exact source and matching review via the current
+Exact source versions and their separate reviews are in the
 [research index](research/2026-11-16-continuation/SOURCE_INDEX.md).
 
-- **FMP v1:** existence and uniqueness of the actual full-activity kinetic
-  martingale law for explicit timewise bounded Fourier-subprobability rows,
-  at every fixed epsilon/a0<1, without a state Lipschitz or frequency-moment
-  assumption. Localized exponential tests give an outgoing-frequency
-  Duhamel operator of norm at most 1/a0. Cutoff limits are identified with
-  that unique law. Root audit found no material gap in the written proof
-  and its stated inherited estimate interfaces. This is a proper class.
-- **FMP corollaries:** the earlier Fourier power nonconcentration theorem
-  loses its individual Lipschitz premise; fixed continuous envelopes also
-  inherit the small-contrast absolute spatial columns and density norms.
-  General timewise routing is not assigned that latter conclusion by FMP.
-- **RGA v2:** smooth disjoint-shell rows at any fixed positive contrast
-  violate a uniform fractional H^(sigma,p)-to-Lp perturbation bound for
-  every finite p. Exact mean amplification is order N; reference norms
-  are O(sqrt(N)). The actual source grows in the target velocity ball, so
-  this is an operator-method obstruction, not a target counterexample.
-  Independent review covers the corrected local-source argument.
+- **FMP v1, CHECKED:** unique actual full-activity martingale laws for
+  explicit Borel Fourier-measure rows at every epsilon/a0<1; no frequency
+  moment or state Lipschitz premise. This is a proper representation class.
+- **RFC26 v1, CHECKED:** arbitrary timewise Fourier routing has absolute
+  spatial block gain N^(-delta) at structural small contrast, any fixed
+  0<delta<1/(1+sigma), all d. Actual densities lie in L2_t H_x^u,
+  u<delta/2, and Lq_t C_x^alpha in the stated strict range. The fixed
+  reciprocal chart, first physical-time cost and tiny-coordinate sums
+  were separately audited. The intermediate F1C proof is preserved;
+  RFC26 is the stronger reviewed theorem.
+- **FGA v1, CHECKED:** explicit finite-grid approximations keep the Fourier
+  reserve and converge as actual full path laws. Fixed-contrast smooth
+  polynomials can have arbitrarily large forced Fourier variation, so
+  no change of representation or baseline removes the extra hypothesis.
+- **IAA/OAH/HEB, CHECKED at d=1:** integrated anchor adjoints pay the native
+  actual-row error; one-sided true-anchor hinges bound the pure-bit actual
+  current by its OWN entropy with a uniform constant. Both true faces and
+  full shear tails are retained. The exact balance is
+  F'=birth+reference-actual-terminal, F(0)=F(B)=0. The OPEN sufficient
+  estimate HEB7 is reference >= -C F - vanishing L1 error, timewise or on
+  every subinterval. A bound only on the complete-window integral does
+  not close Gronwall. No all-dimensional hinge extension is claimed.
+- **LBE v1, CHECKED:** the same hinge pays the live Bayes entropy collision
+  term and common transport cancels. The terminal score is its own exit
+  entropy PLUS a nonnegative Bregman divergence of exit versus live
+  posteriors. Native fidelity pays the first term; LBE15's second-term
+  timewise payment is OPEN. Revealing the anchor would change the adjoint.
+- **RGA v2, CHECKED:** smooth disjoint shells disprove uniform fractional
+  graph-norm absorption for every finite p. The actual source grows on
+  the target ball, so this is not a classical counterexample.
+- **FEP26 v1, CHECKED:** a genuine rare two-atom posterior under the constant
+  kinetic stable smoothing has endpoint energy >=c R^(-1-sigma), but
+  amplitude-integrated kinetic energy and centered variance <=C R^(-2-sigma).
+  Full-tail endpoint-energy domination is false; small marks DO satisfy
+  a two-interior-direction comparison. This tests one fractional variance
+  method and does not supply a native or target counterexample.
+- **TBE26, CHECKED:** exact tensor Bernstein coefficients improve the
+  same finite Taylor-polynomial boxes, with unchanged full-mark support,
+  physical-time remainder and complete-cover scheduling. Four calibration
+  boxes improve; no completed new global source bound has yet been claimed.
 
-These are written mathematical reviews, not formal verification.
+## Actual computation and open research
 
-## Inherited load-bearing frontier and open obligations
+The continuous f32 exchange search reinjects fresh full-Cauchy source
+maxima after each round. Later witnesses expose earlier apparent gains;
+all sampled values remain diagnostics. A revised separator ranks SIGNED
+residuals and searches every time knot and both velocity faces. A separate
+complete-cover TBE26 certificate for profile006 is actively computing with
+its own recorded 90-minute cap, inside this unchanged project window.
+Its exact input, logs and all ongoing profiles are in this window's
+`code/` and `results/`; evolving outputs are excluded from the current
+mathematical publication until a stable result can be checked.
 
-- General native gate SLC11/HPC7/FCL27: bound the actual sender logarithmic
-  row defect by a strict fraction of its positive harmonic dissipation
-  plus a vanishing native error, uniformly in the physical cutoff and
-  native stage. A justified timewise Gronwall variant is also sufficient.
-- HPC supplies a normalized actual harmonic pair and pays both signs of
-  its full same-state parameter curvature. The reference-row current and
-  the pure-bit contribution remain unpaid; parameter derivatives do not
-  control physical phase derivatives.
-- Current native work tests averaged true-anchor errors. A pointwise
-  pinched-weight ratio obstruction does not itself rule out an integrated
-  boundary estimate. Any new weight must retain the exact source/fine
-  floors and every real anchor face.
-- Current Fourier work reconstructs a common frequency/time reference
-  for arbitrary timewise routing; new reciprocal-coordinate geometry is
-  under development and separate review. Its extra representation and
-  small-contrast assumptions must remain explicit.
-- The measure-geometric challenge has recovered the prior singular-carrier
-  rank obstruction: source-time directions cannot simply be promoted to
-  ordinary occupation directions. A new anti-sticky/trace argument is
-  needed to make that route target-sufficient.
+The native worker is testing age-concentrated legal anchor weights.
+Convex combinations of hinge weights retain the actual-row lower bound,
+but concentration at the terminal anchor can multiply the native error;
+no uniform terminal-prior rate has been proved. The Fourier worker is
+checking a spatial-only bootstrap beyond the small-contrast column
+threshold. Simple time subdivision does not reduce the contrast reserve,
+and full-phase density is already obstructed by inherited actual laws.
 
-## Parked routes and concrete continuation
+NEXT_ACTION: pay HEB7 or LBE15 on the SAME native ensemble with structural
+constants and the original order of limits. Test the new anchor weights
+against their full time derivative and terminal factor before using them.
+The general SLC/HPC route remains available with its original scope.
 
-Do not retry uniform fractional graph-norm absorption: RGA disproves it
-at every fixed positive contrast, already in a Holder-closed proper class.
-Do not treat singular laws, phase-density failures, finite-grid residuals,
-fixed-library examples, or a contrast-dependent exponent ceiling as the
-required all-exponent classical countersequence. The inherited approach
-ledger and source indexes retain the exact prior obstructions.
+ALTERNATIVE_ACTION: derive a genuinely new arbitrary-contrast spatial
+Fourier gain; do not claim that FMP's pointwise contraction alone sums the
+strong column bound. Continue the exact source separator/cover, record
+complete outputs, and distinguish any finite-profile certificate from a
+fixed-tuple all-exponent countersequence.
 
-NEXT_ACTION: finish the actual-row native-error anchor estimate with its
-full original source and terminal weights, then test whether the pure-bit
-actual current admits a timewise cross-entropy payment while retaining the
-reference row. Success requires a uniform bound that genuinely closes the
-SLC/HPC gate; an auxiliary error bound alone is not closure.
-
-ALTERNATIVE_ACTION: audit the reciprocal-frequency common-reference
-extension and identify the exact remaining representation barrier. Use the
-actual FMP law throughout. Continue substantive research within the fixed
-window; publication is a preservation milestone, not a stopping condition.
+The exact target remains unresolved. The window is still ACTIVE;
+publication is a preservation milestone, not a stopping condition.
 
 ## Exact target (unchanged)
 
