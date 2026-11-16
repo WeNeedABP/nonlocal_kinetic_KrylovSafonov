@@ -1,3 +1,36 @@
+# Active 16 November 2026 continuation
+
+Target v1 remains **UNRESOLVED**. Exact statement: [docs/research/TARGET.md](docs/research/TARGET.md).
+The fixed new window is **2026-11-16 15:12:29 UTC to 2026-11-17 01:12:29 UTC**.
+Current exact proofs and reviews: [16 November source index](research/2026-11-16-continuation/SOURCE_INDEX.md).
+The complete preceding summary is preserved in [inherited/SUMMARY.md](research/2026-11-16-continuation/inherited/SUMMARY.md).
+
+**Recovery corrections.** The prior ninth bundle was published as b0d16ae.
+The pending RFC/existence notes were not present in that complete tree;
+new arguments are being reconstructed. General sufficiently small contrast
+was already settled in SH1--SH6 for arbitrary measurable rows; newer Fourier
+small-contrast Holder conclusions do not enlarge that regime by themselves.
+
+**FMP v1 — CHECKED.** Full-activity martingale well-posedness and an exact
+outgoing-frequency Duhamel contraction for explicit Borel Fourier-measure
+rows, epsilon/a0<1, with no frequency moment or individual state Lipschitz
+premise. It extends inherited power nonconcentration and fixed-envelope
+small-contrast spatial columns. Representation and contrast scopes remain.
+
+**RGA v2 — CHECKED.** Smooth disjoint-shell coefficients amplify the
+fractional operator graph norm by order sqrt(N) relative to the stable
+reference for every finite Lp, at any fixed positive contrast. The actual
+source grows on the target velocity ball, so this is a method obstruction.
+
+**Still open.** The actual native sender current needs a cutoff-uniform
+upper sector bound or a valid timewise Gronwall estimate, including the
+reference row, pure-bit contribution and all true-anchor faces. Averaged
+anchor-error and reciprocal-frequency work are in progress.
+
+---
+
+## Preserved previous research summary (historical timing)
+
 # Supported research state
 
 Target v1 remains **UNRESOLVED**. The authoritative exact statement is

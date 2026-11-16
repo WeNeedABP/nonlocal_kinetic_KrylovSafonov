@@ -1,0 +1,9 @@
+{
+  "repository_name": "nonlocal_kin_krylov",
+  "execution_mode": "AUTO",
+  "start_utc": "2026-11-16T15:12:29Z",
+  "deadline_utc": "2026-11-17T01:12:29Z",
+  "budget_hours": 10,
+  "user_timezone": "Europe/Zurich",
+  "budget_interpretation": "Explicit PROJECT_WINDOW_BUDGET: 10 hours and new-window authorization govern; residual four-hour wording is superseded."
+}

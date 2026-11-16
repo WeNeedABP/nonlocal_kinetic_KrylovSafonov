@@ -1,3 +1,24 @@
+# 16 November 2026 active research update
+
+The exact target remains unresolved. The new fixed window is
+16 November 15:12:29 UTC to 17 November 01:12:29 UTC.
+See [current checkpoint](../../checkpoint.md) and
+[current exact proof/audit index](../../research/2026-11-16-continuation/SOURCE_INDEX.md).
+
+FMP removes the individual state-Lipschitz premise from actual laws in the
+explicit bounded Fourier-measure class. RGA disproves uniform reference
+fractional graph-norm absorption. The main general gate remains SLC11/HPC7:
+the cutoff-uniform sender logarithmic current with reference row, pure bit
+and true-anchor faces. New averaged anchor and reciprocal-frequency
+calculations are under development. General small-contrast Holder estimates
+were already established by the older SH theorem for arbitrary measurable
+rows; Fourier refinements have their own stronger spatial-law conclusions.
+
+The preceding version is preserved byte-for-byte in the current window's
+`inherited/docs/research/` directory. Its detailed frontier remains below.
+
+---
+
 > **Current navigation:** the material below records the 9 November state. For the active 15 November continuation and intervening results, use [README](../../README.md), [checkpoint](../../checkpoint.md), and [the current source index](../../research/2026-11-15-continuation/SOURCE_INDEX.md). The complete old navigation is preserved in `research/2026-11-15-continuation/inherited/`.
 
 # Current research state — completed window, 9 November 2026
