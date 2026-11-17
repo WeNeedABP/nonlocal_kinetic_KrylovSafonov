@@ -1,3 +1,31 @@
+# Current exact obligations — NEW 17 November window active
+
+Target v1 unresolved. Start 08:04:46 UTC; fixed deadline 18:04:46 UTC.
+
+1. Pay the SAME-law joint immutable pressure/observation/feature expression
+   in SSC27. P=int m tr(H Sigma^(-1)H^T) is smaller than the disproved
+   weighted residual M_e; no uniform linear payment of P is yet established.
+2. Improve the divergent fixed-noise OCL/OGC/PPC clocks, or find a compatible
+   changing-observation argument with a nonvanishing coarse face. PFF's
+   fine window and original time/birth weights must remain unchanged.
+3. For partial observation after a fixed-dimensional lift, preserve the
+   exact native decoder and source/exit construction. PPC proves its
+   auxiliary covariance/current theorem, not that target-facing interface.
+4. For recent laws pay the literal original-parent source and current refit.
+   For determinant entropy retain the zero-noise boundary. Actual two-color
+   communication remains an alternative, beyond ball reachability alone.
+
+ORD's requested separate audit is now complete (NO_GAP_FOUND in scope).
+RJC shows its current is small on a nonempty profile range. The stronger
+full-profile extension and compact-core coarse risk refinement are under
+separate review. No target-level candidate is ready for a resolution audit.
+
+NEXT ACTION: retain the exact Student profile-refit production and projected
+pressure in one ledger, test against original-color laws and the compact-core
+lower risk, and derive a paid coarse-to-fine propagation estimate.
+
+---
+
 # Final exact obligations — fixed research window closed
 
 2026-11-17 05:39:11 UTC; target v1 unresolved.

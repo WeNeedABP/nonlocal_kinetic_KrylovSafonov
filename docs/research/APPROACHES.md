@@ -1,3 +1,30 @@
+# 17 November morning method update
+
+The NEW authorized window is 08:04:46–18:04:46 UTC; target v1 unresolved.
+
+The pending ORD audit is complete. Its weighted-pressure obstruction does
+not extend automatically to the joint current: RJC proves an o(risk) current
+on a declared nonempty profile subrange of that SAME actual law. Original
+birth-color structure now supplies fixed-noise linear clocks (OCL/OGC), but
+their inverse-width growth is explicitly retained. PPC separates ambient and
+observed dimensions legally, preserving the full natural process, to obtain
+conditional moments and a sharper all-order projected-observation clock.
+Its native decoder/face bridge is not inferred from the exact target lift.
+
+SSC's exact Student scale identity retains a positive localized residual
+production and uses the smaller conditional projected pressure. Reopen this
+route through the JOINT signed pressure, noise-core production and physical
+damping, not through a generic M_e<=C(R+J) bound. The observation-only tail
+clock is sharp already at a genuine product birth; varying the Student tail
+margin requires retaining its classifier constants and any profile derivative.
+
+EPG/QUD were read precisely. Their entropy endpoint and noise-band bounds
+remain critical or worse after the stated interpolation. A fresh argument
+must add actual chronology or a different signed term; a logarithmic birth
+entropy or increasing auxiliary heat does not supply an unsmoothed density.
+
+---
+
 # Final method reconciliation at the fixed deadline
 
 2026-11-17 05:39:11 UTC. Exact target remains unresolved.
