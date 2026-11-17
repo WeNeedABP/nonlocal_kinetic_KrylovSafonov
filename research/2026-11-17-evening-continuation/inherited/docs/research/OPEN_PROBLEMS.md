@@ -1,0 +1,786 @@
+# Current open obligations — milestone six
+
+Target v1 unresolved; fixed window expired at 18:04:46 UTC on 17 November.
+The current recovery preserves existing work; the actions below are for a
+future authorized research window.
+
+
+1. Prove SGC's small-jump/continuous receiving estimate using the SAME
+   CPB/GSM transport/fold clocks, threshold averaging, or another actual
+   trace argument. Do not replace its posterior debit by mere exit mass.
+2. Complete the independently parameterized product-copy current and its
+   actual covariance-domain integration: coarse/fine fluxes, aperture
+   sides, leverage clock, moving cutoff labels and ALL physical marks.
+3. Use PAV's strong time-averaged scalar compactness only with a separately
+   paid material-time argument; the time-retaining Borel graph is open.
+4. Keep the earlier actual-law GPC/GFS/GLG/GSN interfaces, full affine
+   moments and true source records. Their weak-path results do not imply
+   rough-boundary communication. The Student boundary power remains.
+5. Audit any proposed final candidate against the complete original
+   classical problem and every fixed-tuple quantifier, full tail,
+   paired principal value, true exit and native weight.
+
+Exact statements and review hashes are in SOURCE_INDEX. Earlier milestone
+proofs and preserved navigation remain available. No complete proof or
+target counterexample exists.
+
+## Historical record below
+
+# Current open obligations — milestone five
+
+Target v1 unresolved; fixed window active until 18:04:46 UTC.
+
+## Exact remaining obligations and next executable actions
+
+1. Combine SFF's now-paid original-I fine face with a complete signed
+   Gaussian power/matrix current. Retain all observation directions,
+   changing small-mark labels, medium and large marks, coarse/source
+   faces, and the frozen exponent in each branch. GSP's static moving-
+   label telescope countertest remains applicable.
+2. For the alternative Hellinger route, extend HSC to the actual tensor
+   flux/covariance geometry and pay its critical leverage clock together
+   with HGF's true width cost. No new hard stop is needed for its face,
+   but any stop actually used must have its singular exit debit paid.
+3. Exclude the actual Borel two-color graph in GPC/GFS, or in BJM's exact
+   bounded-mark martingale reduction. The current normal-trace and Borel
+   occupation-transfer obstruction remains; weak convergence is not a
+   replacement. Original source labels and receiver chronology persist.
+4. The older Student route still has its exact boundary power. GCM's
+   improved endpoint force exponent and the paid physical clock do not
+   remove it. Ordinary focal/Fourier/refit currents retain their earlier
+   explicit gaps; statistically dominated coarsening is not a substitute.
+5. Any final proof or counterexample must meet the verbatim target,
+   including every fixed-tuple quantifier, classical scope, full tail,
+   paired principal value, true exit and original native weight.
+
+All current CHECKED claims have frozen proofs and independent written
+reviews in SOURCE_INDEX. Research continues within the original fixed
+ten-hour window; this saved milestone does not authorize a new deadline.
+
+## Historical record below
+
+# Current open obligations — milestone four
+
+Target v1 unresolved; fixed window active until 18:04:46 UTC.
+
+## Exact remaining obligations and next actions
+
+1. Exclude CWG/NRS's actual two positive spatially segregated colors under
+   the common full row, retaining Borel observation and true reset traces.
+   Weak convergence to Brownian motion and small path errors do not pass
+   arbitrary Borel labels.
+2. Pay OFA's ordinary coefficient correlation and the complete signed
+   old-parent/refit current, or use a new binary-centered matrix potential
+   that pays its moving-cutoff, density-score and focal-velocity currents.
+3. Beat the exact Student lower-noise boundary factor using retained native
+   physical chronology or a different complete observable. A positive
+   statistical coarsening bound is insufficient. Keep both fine/coarse
+   faces and translated physical-time averaging.
+4. If the Gaussian weak-limit route is used, prove its full flux passage
+   and superposition/physical-clock interface. Its actual source and
+   immutable finite-width current are checked; a global classical reward
+   construction has not been claimed.
+5. Any complete candidate still needs the full original hypotheses,
+   classical scope, fixed-tuple constants, full tails, true exits and
+   every quantifier audited against the verbatim target.
+
+The Gaussian endpoint and current chain is the principal positive gain of
+this milestone. It improves a real auxiliary family without claiming that
+the observation boundary has disappeared. Current proof/review hashes are
+in SOURCE_INDEX; old versions and supporting arguments remain preserved.
+
+## Historical record below
+
+# Current open obligations — 17 November milestone three
+
+Exact target unresolved; fixed authorized window active until 18:04:46 UTC.
+
+1. Exclude the actual spatially segregated two-color common-row laws from
+   CWG/NRS. Actual paths, marked product resets, and reciprocal ground
+   change (RGL) are now supported; Borel communication is still open.
+2. Pay the complete ordinary focal current minus the literal receiving
+   refit. APF/FPJ/PHE control the product source, not the correlated parent.
+   Isolate and pay its state-dependent small-mark coefficient correlation.
+3. Replace PFM/MAF's positive Fourier-velocity-measure premise with a
+   native relative-risk or common frequency-block estimate. FMD retains
+   the complex-phase defect; NFT is only a per-frequency/sparse-library
+   result. No density conclusion follows from these alone.
+4. Control the actual Student lower-noise boundary flux and tail-power
+   loss against the logarithmic fine-risk budget. Keep source chronology,
+   both observation/horizon faces and the mixed fresh receiver.
+5. Audit every target hypothesis, uniform constant, true exit, full tail,
+   classical solution and quantifier for any eventual complete candidate.
+
+Parked shortcuts: path closeness plus upper drift/bracket bounds, even
+with martingality, does not transfer a fixed Borel occupation decoder
+(KTO/MTO). These diagnostics lack the genuine even stable lower row.
+FRT/SRS concern terminal traces, not full-time segregation. RCD's recent
+descendant bound has an inverse-age loss and gives no age-zero normal trace.
+
+## Historical obligations below
+
+The reviewed results above supersede only their named interfaces.
+
+# Current open obligations — 17 November milestone two
+
+Target UNRESOLVED; fixed window active until 18:04:46 UTC.
+
+1. Pay the COMPLETE focal collision/observation ledger connecting APF's
+   actual positive-aged product coarse face to the same native fine face.
+2. Remove or control BND's actual zero-noise normal flux; a scalar
+   supersolution, positive coarse risk and logarithmic fine budget do not
+   suffice. Keep SLO's cross-moment forcing and unspent score squares.
+3. Use CWG's checked retained-time spatial-graph/common-row limit to
+   exclude that genuine segregated configuration using actual kinetics.
+   No absolute continuity or strong Feller assertion is supplied.
+4. Recent populations retain their literal original-parent refit/source.
+   Translated-start-time averaging is needed before applying a time-
+   integrated fine bound to a moving terminal curve.
+5. Whole-target audit remains mandatory for any eventual complete candidate.
+
+PCM/BAM/CND v2 now pay the full-velocity partial-observation covariance,
+moment and cylindrical-decoder interfaces at their exact scopes.
+PJD/PJF pay pressure with damping but retain the Student tail loss.
+APF pays a focal coarse face, not the intervening collision current.
+
+## Historical obligations below
+
+Older statements that these specific interfaces are wholly unavailable
+are superseded only by the reviewed results above.
+
+# Current exact obligations — NEW 17 November window active
+
+Target v1 unresolved. Start 08:04:46 UTC; fixed deadline 18:04:46 UTC.
+
+1. Pay the SAME-law joint immutable pressure/observation/feature expression
+   in SSC27. P=int m tr(H Sigma^(-1)H^T) is smaller than the disproved
+   weighted residual M_e; no uniform linear payment of P is yet established.
+2. Improve the divergent fixed-noise OCL/OGC/PPC clocks, or find a compatible
+   changing-observation argument with a nonvanishing coarse face. PFF's
+   fine window and original time/birth weights must remain unchanged.
+3. For partial observation after a fixed-dimensional lift, preserve the
+   exact native decoder and source/exit construction. PPC proves its
+   auxiliary covariance/current theorem, not that target-facing interface.
+4. For recent laws pay the literal original-parent source and current refit.
+   For determinant entropy retain the zero-noise boundary. Actual two-color
+   communication remains an alternative, beyond ball reachability alone.
+
+ORD's requested separate audit is now complete (NO_GAP_FOUND in scope).
+RJC shows its current is small on a nonempty profile range. The stronger
+full-profile extension and compact-core coarse risk refinement are under
+separate review. No target-level candidate is ready for a resolution audit.
+
+NEXT ACTION: retain the exact Student profile-refit production and projected
+pressure in one ledger, test against original-color laws and the compact-core
+lower risk, and derive a paid coarse-to-fine propagation estimate.
+
+---
+
+# Final exact obligations — fixed research window closed
+
+2026-11-17 05:39:11 UTC; target v1 unresolved.
+
+1. Bound the SAME ordinary immutable signed current T_I=2 int m E[e_I A tensor A]:grad b_I, preferably retaining the favorable full feature work. A separate M_e<=C R estimate is false by OAF; The root-complete ORD proof, pending independent audit, claims the stronger exclusion of M_e<=C(R+J) for its restricted fixed Student profile. No impossibility for the direct signed-current estimate, including retained damping, is proved.
+2. Connect the PFF averaged/selected polynomial-noise fine window to a verified nonvanishing coarse observation. Keep the actual time/birth weights, fixed-alpha classical order, and every changing-observation derivative. A TBC coarse face is not automatically a raw-X coarse face.
+3. In a recent formulation, pay the literal original-parent source (R_nu-R_B-refit)/h. Same-prior ZPT fidelity does not estimate a different incoming prior.
+4. Alternatively prove a uniform negative determinant/inverse-pressure budget at zero spatial noise, an exact-fiber premise sufficient for FVC/FPI/BFT, or actual two-color communication. The noisy MAL floor does not by itself imply these.
+
+NEXT ACTION: independently audit the final root-complete ORD refinement, then derive a joint pressure/score and retained-damping estimate for the immutable two-color law under its actual birth chronology, using ZAF/ARS/ZPT/PFF as frozen inputs. Check it against the OAF family before claiming a generic absolute-moment payment.
+
+The fixed authorized boundary is 2026-11-17 05:39:07 UTC. Further work needs a new user-authorized window; no work is represented as continuing after the final response.
+
+---
+
+# Current obligations after the fifteenth milestone
+
+2026-11-17 05:24:18 UTC; exact target unresolved.
+
+1. Pay the SAME ordinary signed third residual-pressure current after zero ridge. RPT's finite-p bound has exponent 1-2/p<1 and an inverse-noise factor. ARS isolates the exact weighted residual; it is not yet paid.
+2. Complete legal same-prior live-to-original-bit current transfer, then control the immutable current using its actual chronology and the same raw-position coarse/fine faces. Value contraction alone is insufficient.
+3. If using a recent population, pay the literal original-parent source and retain its refit. NRC's covariance-center correction and ZAF's source identity do not supply a sign.
+4. Alternatively obtain a uniform negative determinant/inverse-pressure budget at zero spatial noise, unblurred spread under FVC/FPI/BFT, or native two-color communication. MAL's all-output noisy floor is not any of these premises.
+
+The critical covariance improvement formerly listed first is now proved in MAL. NGB/TPD/PTC/HPG/NML antecedents remain credited. AFP is a literal-source calibration, not an ordinary-pressure impossibility theorem or counterexample to the target.
+
+---
+
+# Current obligations after the fourteenth milestone
+
+2026-11-17 05:08:41 UTC; exact target unresolved.
+
+1. Improve the physical last-mark inverse-pressure rate at sigma=1 by a fully proved multiscale disjoint-event argument. KCS already gives the exact ordinary noisy covariance scale and stronger sigma>1 concentration. No noisy floor may be promoted to an unblurred fiber floor without proof.
+2. Obtain a uniform inverse/negative determinant budget as spatial noise vanishes, or an alternative native two-color communication estimate. Even KCS's positive sigma>1 spatial ball power does not yield absolute continuity or overlap of two mutually singular populations.
+3. Pay the unchanged ordinary-parent signed source/current. RPS preserves the exact parent reduction even with a coercive zero-ridge recent predictor and vanishing recent clocks.
+4. Retain the earlier JSG14, full-generator stopping/fence and fresh-trace alternatives with their exact hypotheses, endpoints, full tails and chronology.
+
+The EPG/QUD smoothing calculations are now explicit checked limitations of those estimates, not general impossibility theorems. The inherited NGB intrinsic scale and FVC/FPI/BFT exact-fiber requirements are recorded accurately in the source index.
+
+---
+
+# Current obligations after the thirteenth milestone
+
+2026-11-17 04:45:22 UTC; target v1 remains unresolved.
+
+## 1. Uniform inverse pressure at the zero-noise face
+
+For the SAME ordinary full natural law, prove on a fixed positive physical strip a bound for
+
+    int m tr((Sigma+zeta I)^(-1)) dt dy
+
+uniform as the Student spatial width epsilon and auxiliary Gaussian variance 2a BOTH vanish, with a compatible positive ridge zeta. LME pays the complete third-pressure flux against heat and inverse production using an actual sixth moment with no output maximum. The missing step is integrating that inequality with every true entropy endpoint and Gaussian-age derivative. NPB then yields the conditional spatial L^(1+1/(2d)) interface. This still must be connected to the exact native communication statement.
+
+## 2. Unchanged ordinary-parent source
+
+RPO's every-output recent covariance floor and linear-risk transport clock hold for the precise seeded recent population. Prove the required signed estimate for
+
+    [B(N)-B(R)-int R|u-v|^2]/h,
+
+where R is the unchanged ordinary-parent output. Do not replace R by N, remove the seed, or divide an aggregate near-bit error by a rare-color mass. Small finite-age primitives can return the old-parent flux after differentiation.
+
+## 3. Alternate complete-potential routes
+
+URM's third-pressure current, NVR's matrix transport, VSR's reference-moment/intercept transport and CVW's exact weighted source remain. Carry coarse/fine faces, all full receiving marks, optimizer/scale derivatives and source refits together. The earlier JSG14, stopping/fence communication and fresh-trace obligations remain as recorded below.
+
+The latest proof/audit hashes and provenance corrections are in the current source index. No complete candidate has passed a target-level audit.
+
+---
+
+# Twelfth evening frontier — active 17 November 2026
+
+The exact target remains unresolved; fixed deadline 05:39:07 UTC.
+
+1. Pay the exact centered-pressure current left by LTA, or the full NVR matrix transport, on the same native law. Third moments justify the signed integral but do not pay it. Conditional covariance floors and zero-ridge passages remain unproved.
+2. NRT reduces bounded regression to a common-moment commutator plus paid native error. Relative moment balances alone are insufficient; use actual full-row chronology and fixed future reward.
+3. PWW now pays polynomial sender/receiver weights on ordinary harmonic work. An independent fresh receiving trace and unbounded current-chart density factors remain outside its scope.
+4. SXC gives a compact-sender, full-receiver near-extreme source crossing bound. Its coverage loss is logarithmic, and exterior rejected births cost the exact h^(-1) sink. Derive actual spatial communication without discarding either term.
+5. The inherited near-local band is established. Extending it to all orders requires a nondegenerating continuation budget, not openness alone. JSG14, FPR16, HEB7/LBE15 and actual spatial occupation remain alternatives.
+
+No complete target candidate is ready for a final resolution audit.
+
+---
+
+# Eleventh evening frontier — active 17 November 2026
+
+The exact target remains unresolved; fixed deadline 05:39:07 UTC.
+
+1. RGR/BCV now pay the COMPLETE ordinary live collision with a bounded
+   clock. Control their exact conditional-moment transport, on the same
+   population and current optimizer, and retain native coarse/fine faces.
+   Moving-width derivatives remain separate. VSA uses another potential.
+2. The d=1, sigma>1 affine-V regression isolates the third centered moment.
+   Actual moments below d+2sigma are available, but a moment bound does
+   not control this derivative or a zero-ridge pressure inverse.
+3. HCP's narrow raw convex components have genuine curvature production.
+   WMC pays mixed terms and RFO removes outer clipping. The complete
+   literal source subtracts that same production and returns OPJ; a new
+   parent-flux pairing and any global bad-sender defect are still needed.
+4. DPW excludes generic uniformly coercive Osgood-clock potentials for
+   shrinking velocity-terminal fields. Its horizon vanishes and the native
+   fixed-gap spatial reward is absent. It is not a target counterexample.
+5. JSG14, full-generator CLF communication, FPR16, HEB7/LBE15, and actual
+   small-power spatial occupation/fiber spread remain exact alternatives.
+
+Remote continuation is active after local runtime loss. No complete target
+candidate has been obtained.
+
+---
+
+# Tenth evening frontier — active 17 November 2026
+
+The exact target remains unresolved; fixed deadline 05:39:07 UTC.
+
+1. VSA/VAP now absorb ORDINARY transport by its TRUE self-reset. NGR
+   pays polynomial same-field current transfer. Prove a signed residual
+   collision bound retaining reset damping and a positive coarse face
+   as position width shrinks. Moving scales have separate terms.
+2. VFW/PVW exclude generic positive variance-weight closure, but lack
+   native fixed-gap future fidelity. Signed/time-adaptive potentials
+   and genuine native chronology remain open.
+3. Close JSG14 for its unchanged recent law and ordinary parent source.
+   FPT makes the current posterior a legal sharp-profile test; the full
+   product commutator subtracts the proposed fresh fold reserve.
+   Ground, clipping, sender scope and receiving exits remain.
+4. Communicate CLF with its FULL generator, small exit measure and
+   threshold-birth sink. FVS's weak moment approximation leaves an
+   uncontrolled decoder derivative; its formal two-moment calibration
+   fails the next full kinetic equation.
+5. ISC/TIS/CTE/ACP retain a positive critical clock. LCS pays live work
+   but does not replace its full seminorm by error-label information.
+   Actual spatial small-power occupation, FPI/BFT fiber spread,
+   FPR16 and HEB7/LBE15 remain distinct obligations.
+
+No complete target candidate is ready for a final resolution audit.
+
+---
+
+# Ninth evening frontier — active 17 November 2026
+
+The exact target remains unresolved; fixed deadline 05:39:07 UTC.
+
+1. Close the literal JSG14 source-minus-dissipation gate on its unchanged
+   native two-color law, with the required tight clock and reciprocal-
+   divergent amplification. All incoming losses use the CURRENT predictor.
+2. JKS/CLF now pay complete postbirth exit measures without an age-zero
+   crossing density. Prove communication for the full-generator equation
+   with small receiving exit measure and the threshold-birth sink; do not
+   assign the surviving component row the original lower bound.
+3. ISC/TIS/CTE pay the full mark space and identify normalized contrast
+   and exact Cauchy constants. Their G/tau term is still critical. AIG
+   excludes generic replacement by an adjacent-copy information gap.
+   Exploit native live harmonic work and chronology before any new bound.
+4. RSO's independent product observation has a favorable ordinary self-
+   reset source but an unpaid transport covariance. Its actual focal-copy
+   source can be adverse even at positive age. A useful improvement must
+   combine transport/source and use the SAME near-bit future field.
+5. Actual X-time small-power estimates remain possible. FPI/BFT requires
+   exact conditional fiber spread or a bad-fiber tail; weak recent/product
+   moment approximation cannot be multiplied by an uncontrolled decoder
+   derivative. FPR16 and HEB7/LBE15 remain distinct alternate obligations.
+
+No complete target candidate is available for a final resolution audit.
+
+---
+
+# Eighth evening frontier — active 17 November 2026
+
+The exact target remains unresolved; the fixed deadline is 05:39:07 UTC.
+
+1. Prove the exact JSG14 source-minus-square inequality for the SAME
+   native two-color law, predictor and literal source, with its required
+   tight clock and reciprocal-divergent amplification. OPJ's old-parent
+   flux survives both the product limit and ABF's valid birth forgetting.
+2. Pay SLB/DCP's separated-level age-zero source trace, or use the actual
+   age occupation without replacing it by a boundary density. Test
+   stopped/killed actual paths with their complete receiving operator.
+   ODR proves that the off-diagonal posterior alone reduces to the old
+   Brier source; its gray refit error is paid, not its unsigned source.
+3. Do not infer this trace from full energy or absolute transport.
+   WTO defeats a fidelity-weighted transport supremum; GTC defeats even
+   a local gray absolute transport integral while its actual separated
+   crossings remain paid. Both lack a nondegenerate two-color coarse face.
+4. A prospective small-power occupation estimate must concern actual
+   X-time, not phase space (AVS/HPS). SMT already blocks the positive
+   normalized moving-mark telescope, and SAG blocks replacing its signed
+   aggregate by one bounded scalar coefficient. A common-kernel relative
+   power argument must retain its parameter constant and exact actual
+   count/reference population; no deterministic cap is assumed on the
+   ordinary conservative law.
+5. FPR16's actual-parent/reference-future fine remainder, HEB7/LBE15's
+   incoming and ordinary traces, and genuinely two-color geometry remain
+   distinct alternatives. PFC's mixed carrier premise is not supplied
+   by a global velocity slab estimate or by forgetting original birth.
+
+No complete target candidate is available for a final resolution audit.
+
+---
+
+# Seventh evening frontier — active 17 November 2026
+
+The exact target remains unresolved; the fixed deadline is 05:39:07 UTC.
+
+1. Prove JSG14 for its SAME periodic joint-copy risk, actual original
+   birth and immutable color. The source minus D/4 needs tight clocks,
+   reciprocal-divergent amplification and a positive paid error measure.
+   JHT/JRT/JSG have paid all their displayed ancillary errors, not this
+   source. A live alternative must be established at the live risk;
+   unweighted fidelity cannot be multiplied by an unbounded clock.
+2. Control OPJ's actual old-parent spatial flux. Its finite-age correction
+   is a signed small primitive. In the product limit the fresh collision
+   current cancels; retaining it again as free dissipation is invalid.
+3. Test fixed separated-level crossings and the genuinely nondegenerate
+   two-color native package. NSM/RGT refute full receiving-energy payment,
+   including gray transforms and fixed-gap spatial time averages, but
+   lack those two distinctions. RGT's bad receivers also escape to infinity.
+4. Close FPR16's actual-parent/reference-future fine remainder, LDC's
+   exact source refit, or HEB7/LBE15's true incoming and ordinary traces.
+   These are different unpaid objects and remain explicitly separate.
+5. A small structural L^p occupation bound remains a possible positive
+   route. MZD now blocks generic L2 DIFFERENCE repair as well as positive
+   columns. Markwise coefficient potentials must pay their exact diagonal,
+   changing scale weights and all physical/observation faces; the local
+   finite-matrix Gaussian theorem does not supply those terms.
+
+FHT's positive exponent and BTG's extra bounded-transport gate prevent
+misreading the energy examples as a fixed-tuple Holder refutation.
+No complete target candidate is yet available for a final resolution audit.
+
+---
+
+# Sixth evening frontier — active 17 November 2026
+
+The exact target remains unresolved; the fixed deadline is 05:39:07 UTC.
+
+1. Pay the actual immutable source-minus-square (CMH or HBT21), including
+   its old-parent transport and current predictor. CMH v3 now transfers
+   the entire live harmonic square with a vanishing positive error; it
+   leaves this exact source obligation intact.
+2. Derive a joint physical/copy matrix estimate. MCP/MUL absorb plain-copy
+   heat from a retained feature reaction, while a whole covariant physical
+   estimate has already spent that reaction. Do not count it twice.
+3. Close the BLC log-conditioning potential with its exact LDC source
+   refit, or estimate FPR16's common fine harmonic remainder under its
+   actual parent/reference future. These are different unpaid objects.
+4. Strengthen the energy obstruction to the SAME natural spatial future
+   reward and then genuinely separated native colors. PSE gives exact
+   original-law spatial terminal rewards; LGE gives exact natural-law
+   velocity terminal rewards. Neither supplies the combination by name.
+5. Preserve HEB7/LBE15's real source and ordinary-prior trace. Existing
+   proper-class closures, common-focus overlap and adjoint concentration
+   obstructions do not settle that unrestricted native interface.
+
+No complete target candidate is yet available for a final resolution
+audit. The full earlier obligations and scope limitations are retained.
+
+---
+
+# Fifth evening frontier — active 16 November 2026
+
+The exact target remains unresolved and the fixed deadline remains
+17 November 05:39:07 UTC. FNT/LOR/NSC close the declared actual-row
+lower-order interface; the unrestricted principal part remains.
+
+1. Prove the SAME-parent fine remainder smallness FPR16. Its actual
+   harmonic field and its reference Duhamel future are different objects;
+   an actual occupation estimate does not silently change that future.
+2. Pay the actual HBT21 immutable source-minus-square under its complete
+   loss test, or the older HEB7/LBE15 incoming source/ordinary-prior trace.
+   HRC transport cancellation and a small derivative primitive do not
+   themselves give the required positive-error ledger.
+3. Test native differences and common colored overlap. SBO/FSA rule out
+   a generic local spatial L2 shortcut even with a smooth product source.
+   RLM closes columns only with a shifted-label moment at the TRUE birth
+   time; ordinary ellipticity supplies no such moment.
+4. If applying NSC to original target rows, verify uniform lower-order
+   class preservation through all actual selected rows. The target-shaped
+   lower-order proper class is already covered by ASV; do not relabel
+   that regime as a new unrestricted theorem.
+
+TPD/LCS show that a concentration exponent cannot have better than
+linear order in lambda/Lambda at high contrast, even from a fixed smooth
+product source. This ceiling does not defeat every positive exponent at
+one fixed tuple. Every older open obligation and scope caveat below is
+preserved. No complete target candidate is yet available for final audit.
+
+---
+
+# Fourth evening milestone — 16 November 2026
+
+Target v1 remains **UNRESOLVED**. The fixed deadline is **17 November
+2026 05:39:07 UTC**. Three bundles are pushed and fully verified through
+`dc396cdd399854c114bc59b583b0cbb5a43f1022` (7,138 paths). The fourth
+milestone preserves the following reviewed work while research continues.
+
+GPE/GWT prove a global L2 reference energy trace along arbitrary spatial
+curves for every stable order. ACP/WAC use the ACTUAL parent's oscillation
+clock to remove the fixed-carrier or spatial Frostman premise from the
+bounded-product reference estimate. For d=1 and sigma<1, PCF pays a native
+full-tail cross from literal receiving fidelity by coarse energy and fine
+first differences. GDC handles exact ground division and the extra product
+potential, giving power sigma(1-sigma)/(2(1+2sigma)). These future maps are
+still constant-reference maps; the actual propagator is not inferred.
+
+HRC's exact harmonic multiplication cancels the FULL transport commutator
+in U C-C_I. Its actual leg reduces to the actual cross plus small endpoints;
+its reference leg has only small literal product remainders. The terminal
+Student bound keeps endpoint errors linear, even under recent killing.
+PRS proves that any compatible positive-power error, with one 1/h and a
+fixed finite copy-scale loss, fits a polynomial recent width and a slowly
+growing logarithmic floor. It does not create a compatible signed ledger.
+
+BAT identifies the full native receiving-age bracket measure and pays its
+total mass by Cd, while leaving the boundary derivative at age zero open.
+HBT cancels the raw harmonic square with its quadratic renewal source and
+transfers the full source-minus-square to the immutable risk with no
+intrinsic d/h cost under deterministic amplification. The complete actual
+immutable source-minus-square is STILL unsigned. A merely small derivative
+primitive does not give a positive error measure or pay an arbitrary
+additional A-clock.
+
+FHR's direct true-history fractional norm contracts at every strict Fourier
+amplitude ratio. Its time-averaged mode consequence was already available
+in broader FMP14 and is credited. FST retains the first actual age to give
+timewise static single-mode decay; FHE records weighted Riesz/Hausdorff and
+same-law countable-band consequences. UWO and SML rule out specific raw
+norm/factorial/square-function promotions, not physical smoothing. The
+product receiver's exact terminal Fourier factor is the next column test.
+
+FAM gives a conditional endpoint moment floor in a finite-feedback-activity
+class. ECP strengthens the exact-coefficient compact-source realization
+and records a generic product-born state row with no open conditional
+Gaussian moment floor; the stronger CPS/AGH provenance is explicit. This
+does not realize native readable bits and vanishing work. ESR keeps the
+unpaid source-to-ordinary posterior defect after entropy substitution.
+
+Exact frozen sources, reviews and limitations are in the current source
+index. The inherited arbitrary-contrast POSITION-INDEPENDENT Holder theorem
+has also been reopened and is explicitly linked in the overview. The next
+mathematical action is the actual HBT21 source-square or HRC6 cross leg,
+retaining the full loss test; HEB7/LBE15 and unrestricted contrast remain
+open. No complete target solution or counterexample is claimed.
+
+---
+
+# Third evening milestone — 16 November 2026
+
+Target v1 remains **UNRESOLVED**. Fixed deadline: **17 November 2026
+05:39:07 UTC**. Two bundles are published and verified through
+`59a6d4e15277688d754535e72f53d01667b795a5`; this milestone preserves
+further reviewed results while the same research window continues.
+
+NET26 removes the entropy floor from the native binary current. Its new
+full-tail bound uses original mass and the Student ground, and its
+martingale payment is C d_j log(e^2/d_j). The resulting complete signed
+current transfer is uniform in spatial blur. BWT/JET prove related
+variance and fixed smooth joint-entropy transfers; APC shows an exact
+actual-law cancellation that prevents separating the mixed carriers.
+The incoming source/ordinary-posterior trace remains an explicit gap.
+
+DPF/WPG give a positive Sobolev gain for a literal product-forcing
+reference kinetic map above beta>sigma/(1+sigma). PTS proves the beta=1
+power threshold is sharp for that map. The actual HVR remainder and
+propagator do not inherit the product hypothesis. TCS/ACF retain all
+correlated clocks at every fixed outgoing-phase Fourier interaction
+order, but their order growth does not provide an amplitude sum.
+
+FSE/PGE separate finite-group Shannon entropy from maximum-cell mass.
+SSC checks that the inherited shell construction closes to one actual
+singular stationary law compatible with LMS's strict entropy deficit.
+FIM proves that a full future increment path can decode a genuinely
+fresh receiver even for a smooth full row; it also verifies endpoint
+moment nondegeneracy for an explicit independent spatial-density source
+class. This isolates the stronger Borel-subset domination still needed
+for arbitrary native old sources.
+
+Exact versions, source dependencies, limitations and independent written
+reviews are in the current source index. The next work is the actual
+source entropy trace, conditional endpoint moment domination, and the
+exact product-reset commutator. None is replaced by a snapshot or an
+auxiliary future law.
+
+---
+
+# Second evening milestone — 16 November 2026
+
+Target v1 remains UNRESOLVED; the fixed deadline remains **17 November
+2026 05:39:07 UTC**. LMS26 now proves the explicit full-latent entropy
+deficit delta=4 lambda Lambda/(lambda+Lambda)^2 at every contrast, using
+a sharp logarithmic-mean pair inequality and a single-interval kinetic
+reflection. Conditional focal estimates give lower packing dimension
+delta d. These do not prove density or common overlap. The earlier FHB
+full-posterior mechanism is explicitly credited in UPI's reconstruction.
+
+IFC gives actual prescribed-ball probability c r^(d+sigma+eta), eta>0,
+with a velocity bound independent of r. Its provenance comparison retains
+the stronger preexisting Student-noise floor from compact color mass.
+BPA gives full-tail bounded-coordinate pressure and a conditional graph
+anomaly. PRA gives endpoint product-source shear averaging and an exact
+full-mark energy obstruction below the stable-order threshold. BIP/BIS
+and FMC identify precise information and contrast-accounting limitations.
+All statements have written scope-specific reviews in the current index.
+
+The active task remains a same-law native spatial communication or
+terminal-information estimate using repeated sources and actual Bellman
+work. Whole velocity readability, a product future law, a renewed control
+radius, and a binary replacement of full latent information are not
+established premises. The first milestone was verified at ae1cebf; the
+current checkpoint and source index identify the active continuation.
+
+---
+
+# Evening continuation update — 16 November 2026
+
+The exact target remains unresolved. The newly authorized fixed window is
+2026-11-16 19:39:07 UTC to 2026-11-17 05:39:07 UTC. Read the
+[current overview](../../README.md), [checkpoint](../../checkpoint.md), and
+[current version-bound index](../../research/2026-11-16-evening-continuation/SOURCE_INDEX.md).
+
+RLC26 adds a proper-class Holder theorem for uniformly small residual Levy
+budgets, including signed state-adaptive moving mark bands. AJS improves
+actual spatial ball reachability to c r^(d+sigma). BVO supplies an alternative
+d=1 actual-BV overlap criterion, whose density/BV premise is still open.
+SPH permits sublinear true-anchor hinges, while SAO excludes any scalar
+anchor-only Osgood bound. MWE pays minimum-weight endpoint energies with
+a tunably small density error, retaining the arbitrary mark diagonal.
+
+The current obligations are actual native terminal information, adequate
+same-law spatial fidelity/regularity, and arbitrary-contrast communication.
+The entire prior navigation is preserved unchanged under this window's
+inherited directory. Historical deadlines below do not govern this run.
+
+---
+
+# 16 November 2026 active research update
+
+The exact target remains unresolved. The fixed window is
+16 November 15:12:29 UTC to 17 November 01:12:29 UTC.
+See [current checkpoint](../../checkpoint.md) and
+[current exact proof/audit index](../../research/2026-11-16-continuation/SOURCE_INDEX.md).
+
+FMP/RFC26 establish actual full-activity Fourier-measure laws and
+small-contrast spatial densities. ASC/MSA add averaged projection norms;
+ABA26 removes additive-upper-bound dependence from the near-reference
+smallness threshold. Their extra hypotheses remain. SH/TR already cover
+the corresponding general small pointwise perturbation regimes.
+
+At d=1, OPD retains posterior velocity dissipation; LBV/CBV prove local
+spacetime BV of the auxiliary live densities and bounded collision loss.
+CSL makes collision and conditional-shear currents small while retaining
+a positive upper-anchor information debit. CAP/EOF/EAW show why changing
+scalar weights does not erase the true exit term. HEB7 and LBE15 remain
+open, and bulk compactness is not an exit-trace estimate.
+
+FGD26/BEP26 strengthen the fractional graph obstruction to one fixed row
+and identify its sharp Besov endpoint; they do not refute Holder regularity.
+ETB26 improves checked local source enclosures with exact physical time.
+Global complete-cover results and finite floating rankings are kept
+separate. The window remains active; the next task is the native
+information estimate or a new actual spatial communication argument.
+
+The preceding version is preserved byte-for-byte in the current window's
+`inherited/docs/research/` directory. Its historical frontier follows.
+
+---
+
+> **Current navigation:** the material below records the 9 November state. For the active 15 November continuation and intervening results, use [README](../../README.md), [checkpoint](../../checkpoint.md), and [the current source index](../../research/2026-11-15-continuation/SOURCE_INDEX.md). The complete old navigation is preserved in `research/2026-11-15-continuation/inherited/`.
+
+# Open obligations — completed window, 9 November 2026
+
+The fixed eight-hour research budget was observed reached at **2026-11-09 16:23:36 UTC**, elapsed **8:00:15** from the observed start. Substantive research stopped at this budget boundary. Final preservation and publication follow; no background continuation or complete resolution is claimed.
+
+**Exact target: unresolved.** The historical recovery sections include the seven identifiable commits through [`b84ef4c26ed4f389b0c84f55ad7003303ccbf232`](https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232); later unidentified branch history is outside the verified recovery. Read [TARGET](TARGET.md), [CURRENT_STATE](CURRENT_STATE.md), and the relevant [approach history](APPROACHES.md) first. The [recovered source index](../../research/2026-11-05-native-overlap/SOURCE_INDEX.md) records exact proof/audit versions. These are continuation tasks extracted from the sources; historical deadlines do not authorize a new research window.
+
+
+## Updated obligations — 9 November completed window
+
+**Target unresolved; fixed window ENDED, 08:23:21–16:23:21 UTC.** Sources and exact reviews are in the [current index](../../research/2026-11-09-signed-current/SOURCE_INDEX.md).
+
+The unrestricted target remains open. One sufficient next result is an integrable native upper estimate for EPR's explicit old-prior residual, retaining both its negative stable square and its correctly reserved product-prior refit. NOC permits an Osgood risk term, not just a linear one, provided its time coefficient is uniformly integrable and every positive error vanishes after the prescribed native/age averaging.
+
+The other concrete route is the combined transport action RPT11 or its even refreshed version ERN9: bound the combined transport action of the refreshed-product risk by that risk (or the corresponding Osgood modulus) with an integrable clock and a vanishing native error. Its collision terms and its own two faces are already paid. Use the full fixed-horizon source/transport package absent from CAM; output derivative bounds alone do not control a different propagated or receiving prior.
+
+SIT has an exact paid source-time telescope, but the terminal-direction residual is explicit. EPR resolves symmetry and double-counting in the product-source split, not its old-prior cross term. RPT resolves relative collision production and both faces, not its spatial transport. SRK does not reverse the order of a rough receiving operator. ERN additionally pays the even refreshed risk's fine face through one actual channel. VPC gives a continuous frozen-label power estimate but retains the full signed singular native correction. The power-entropy diagnostics retain their nonnative scopes; the complete estimate remains undecided.
+
+## Inherited 9 November reduction (before the new window)
+
+The [102-source index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md) leaves one precise signed original current. OSW puts VSW's finite-debit ledger on ONE unchanged physical law, keeping both favorable squares and the additional Student source penalty. The lower logarithmic pressure is proved; its native signed upper estimate is not.
+
+NEXT_ACTION: Construct a nonnegative coefficient-risk potential Q with 0<=Q<=C R and prove CRP4 for the signed surviving current on the unchanged common physical law. The actual derivative must retain the receiving refit, the physical mark diagonal, the observation/mark-scale terms and all physical/copy faces. CRP then closes by adding R+Q and applying Gronwall. A bounded potential without that differential estimate is insufficient.
+
+ALTERNATIVE_ACTION: Use UBG's ordinary-law source birth-gap payment and the native field receiving-refit difference to control the corresponding copied receiving current or obtain same-physical-time spatial communication. UBG removes the source-clock observation for the true birth gap; it does not identify the old posterior on a different receiving measure. The copied-row covariance, that receiving trace, and the matching-time spatial step remain unproved. The separately saved positive_age_receiving_trace_followup.md records a last-source finite-cell identity with ordinary incoming and endpoint posteriors; its instantaneous trace limit has not been independently audited or proved.
+
+FPR's continuous pointwise row and FSA's common Hunt preservation do not imply a uniform modulus. HPI/USC/UBG pay genuine birth gaps, but do not identify the old ordinary receiving posterior. CBRF pays only the change of the native-field refit, not each baseline against the source rate. OST's unstopped time-erased occupation does not supply the decoder's Eulerian temporal BV or a matching-time spatial overlap. All full tails, actual POST values, source histories and physical/copy faces remain required. The fixed window has ended at its observed budget boundary, with the target unresolved.
+
+## OPEN-1 — Native finite-height spatial overlap
+
+**Priority:** the primary native route in the recovered handoff, with a concrete scalar endpoint-map problem and a distinct current-color trace problem.
+
+**Inherited inputs:** synchronized native limits and finite-level separation (FLR), the original-row logarithmic barrier (LPB), initialization on the same actual receiving fiber (CFE), and separate genuine finite contacts (FCE). The recovered MTP/GMT/SPC/GBR/CML chain adds logarithmic cumulative source, common minimum fibers with the full positive defect measure, good fixed blocks, bounded relative selected heights and confined initial centers with one common receiving ball. MDS strengthens physical separation while retaining its rescaling debit. Exact sources and audits are linked in the [window overview](../../research/2026-11-05-native-overlap/README.md).
+
+**Already paid propagation:** [NFD](../../research/2026-11-05-native-overlap/notes/receiving_geometry_dense_finite_spatial_projections.md), with [audit](../../research/2026-11-05-native-overlap/audits/root_audit_dense_finite_spatial_projections.md), makes each finite spatial projection dense at every positive time. Radius-\(r\) approximation on a fixed compact costs height \(M_H+C r^{-(d+\sigma)}\). This excludes open spatial walls but does not produce fixed finite-level interior, exact-time lower-contact density, or intersection of two dense \(F_\sigma\) sets.
+
+**Missing statement:** a source-controlled propagation or occupation argument giving common spacetime support with genuine finite receiving fibers for both colors, sufficient to contradict FLR's finite-level separation. The height, same-law receiving budgets and permitted limiting order must all survive.
+
+**Scalar next test:** prove the expected singular-image-defect inequality SDO9 in [SDO](../../research/2026-11-08-endpoint-communication/notes/scalar_endpoint_singular_defect_overlap.md) for the same retained SOF fans. It is weaker than full endpoint absolute continuity: the two singular Stieltjes masses on the common range event need only be smaller than the available spatial interval mass. [SCJ](../../research/2026-11-08-endpoint-communication/notes/scalar_ordered_fan_source_compatible_jump.md) proves that a uniform upper original source, finite full receiving curvature and strong center response alone allow an endpoint jump. It fails the lower-source consequence supplied by the exact native pair. Use that paired information explicitly. [Joint audit](../../research/2026-11-08-endpoint-communication/audits/root_audit_scalar_jump_and_image_defect.md). [ICC](../../research/2026-11-08-endpoint-communication/notes/curvature_controls_inverse_center_compression.md), with [audit](../../research/2026-11-08-endpoint-communication/audits/scalar_audit_inverse_center_compression.md), pays inverse center compression at sigma>=1 but does not control expansion across physical fibers. The inherited [SOF proof](../../research/2026-11-05-native-overlap/notes/native_overlap_scalar_source_paid_outward_fan.md) and [audit](../../research/2026-11-05-native-overlap/audits/root_audit_scalar_source_paid_outward_fan.md) retain their actual-law and receiving-radius order.
+
+**New source-sensitive interfaces:** [PAV](../../research/2026-11-08-endpoint-communication/notes/paired_source_affine_velocity_tilt_endpoint_repair.md) and [AFC](../../research/2026-11-08-endpoint-communication/notes/paired_source_affine_tilt_finite_height_coverage.md) repair the affine-tilt mechanism using both original source signs. AFC gives finite ORIGINAL values on a spatial box without any proximal-convexity premise, but requires uniformly bounded off-contact full curvature and x-independent velocity curvature. [CEC](../../research/2026-11-08-endpoint-communication/notes/scalar_actual_center_controls_and_variation.md) supplies actual energy-capped control interfaces; [CWD](../../research/2026-11-08-endpoint-communication/notes/center_work_controls_smooth_endpoint_derivatives.md) gives a sufficient relative-derivative/exponential-work criterion. Their general native premises remain unpaid. Exact audits are in the [current source index](../../research/2026-11-08-endpoint-communication/SOURCE_INDEX.md).
+
+**New exact geometry and obstruction:** [PSC](../../research/2026-11-08-endpoint-communication/notes/actual_proximal_shear_covariance.md) and [SAO](../../research/2026-11-08-endpoint-communication/notes/transport_aligned_saddle_actual_occupation.md) prove actual occupation for a shear class. [SCC/TAS](../../research/2026-11-08-endpoint-communication/notes/transport_aligned_saddle_fan_curvature_obstruction.md) disprove a general uniform absolute negative-curvature bound on an original ballistic fan, even with both zero source signs and bounded full heights. [RVA](../../research/2026-11-08-endpoint-communication/notes/relative_velocity_curvature_absorption.md) is a valid additional-shape theorem; its premise cannot be promoted to an unrestricted consequence. A signed or geometry-sensitive replacement is required. [SAG](../../research/2026-11-08-endpoint-communication/notes/scalar_selected_budget_attractive_guard.md) also permits an unconditional atom from selected budgets when the original upper source fails. Exact reviews are in the current index.
+
+**Common-profile next test:** control genuine changes of the NUP current color by a source-paid reselection trace. [NTR](../../research/2026-11-05-native-overlap/notes/native_overlap_transport_and_reselection_ledger.md) pays \(O(\alpha)\) physical-flight variation but only a time-weighted switch count. The resulting unweighted bound \(C\alpha/h+o(\alpha)/h\) requires an unproved compatible mesh relation to vanish. [NEL](../../research/2026-11-05-native-overlap/notes/receiving_geometry_native_exponential_positive_ledger.md) supplies simultaneous exponential positive-work bounds, with \(b\) and horizon dependence retained; it creates neither a switch count nor a reaching probability. [NTC](../../research/2026-11-05-native-overlap/notes/native_overlap_temporal_color_compactness.md) already gives strong binary time compactness, which permits isolated genuine switches. Exact reviews: [NTR audit](../../research/2026-11-05-native-overlap/audits/root_audit_transport_and_reselection_ledger.md), [NEL audit](../../research/2026-11-05-native-overlap/audits/root_audit_native_exponential_positive_ledger.md), [NTC audit](../../research/2026-11-05-native-overlap/audits/root_audit_temporal_color_compactness.md).
+
+**New trace interface:** [CT](../../research/2026-11-08-endpoint-communication/notes/reselection_two_envelope_cross_transport_trace.md) derives the exact signed cross-transport debit when both individual envelopes use one common physical flight. Its smooth two-branch trace is local time, not a finite crossing count. [IC](../../research/2026-11-08-endpoint-communication/notes/reselection_instantaneous_cross_transport_calibration.md) refutes an instantaneous absolute payment on actual shrinking-strip small-source fields, leaving a fixed-native-block signed estimate open. [Independent audit](../../research/2026-11-08-endpoint-communication/audits/root_audit_reselection_cross_transport.md).
+
+[OC](../../research/2026-11-08-endpoint-communication/notes/reselection_optimal_common_flight_cost.md) now optimizes the common physical flight and pays a short common lifespan under a local pressure cap. Thus bounded coexistence forces pressure of order alpha^-1. A signed fixed-block upper bound is the remaining obligation, rather than lifespan as a separate unsupported input in that locally capped regime.
+
+**Acceptance:** genuine finite contacts over the same \((t,x)\), or a rigorously established common nonzero occupation component retaining both original finite receiving fibers and the existing separation contradiction. All constants and limit orders must permit the target normalization. A successful SOF argument alone would address the scalar gate; higher dimensions still require their own geometric argument.
+
+**Known failure tests:** separate contacts, divergent-height steering, dense projections and arbitrary convexification do not establish overlap. Pointwise classical regularity of each prelimit fan does not prove absolute continuity of the limit. Native Bregman work is not yet an endpoint Stieltjes-derivative bound. Choosing a mesh after one field and then altering its native exponent does not justify \(h\gg\alpha\). Proper-class Brownian overlap with deterministic time/center dependence cannot be applied to physical-position feedback without a new argument.
+
+**Inherited source/audit map:** [FLR](../../research/2026-11-04-window/challenge_native_finite_locus_reduction.md), [LPB](../../research/2026-11-04-window/core_log_power_positive_native_barrier.md), [CFE](../../research/2026-11-04-window/regularization_contact_fibre_envelope_initialization.md), [FCE](../../research/2026-11-04-window/regularization_finite_contact_existence.md), and their exact records in [claims.json](claims.json).
+
+## OPEN-2 — Pay the geometry of coverage
+
+**Role:** a supporting route to OPEN-1 through signed Gibbs/Legendre geometry.
+
+**Already available:** [GSE](../../research/2026-11-05-native-overlap/notes/receiving_geometry_legendre_seed_and_fan_debit.md) bounds seed Legendre height, inverse centers and covariance from the actual CML/GBR receiving fibers. Two fans from the original spatial seeds reach common endpoints. Complementarity forces a strictly positive **necessary lower debit**. Its [audit](../../research/2026-11-05-native-overlap/audits/root_audit_legendre_seed_and_fan_debit.md) retains full collision means, mixed covariance derivatives, minimum increments and the source trace on the full spacetime fan.
+
+[ESC](../../research/2026-11-05-native-overlap/notes/receiving_geometry_entropy_sublevel_center_compactness.md) confines finite entropy sublevels in center coordinates. [GLC](../../research/2026-11-05-native-overlap/notes/receiving_geometry_legendre_height_cutoff_balance.md) consequently removes the infinite-center face on a fixed such sublevel under the complete GCF drift. It retains physical-space/time faces and the mixed height-level term. This is a legitimate localization step, not a propagation bound. See [ESC's audit](../../research/2026-11-05-native-overlap/audits/root_audit_entropy_sublevel_center_compactness.md) and [GLC's audit](../../research/2026-11-05-native-overlap/audits/root_audit_legendre_height_cutoff_balance.md).
+
+**Missing statement:** an upper estimate for the same signed fan debit, or a different quantitative implication from failed finite-height coverage to payable original receiving work.
+
+**Concrete next test:** keep the original collision mean, mixed covariance, complete center drift and true space/time/height-level faces in one identity, then prove an upper payment compatible with GSE's necessary lower bound. In GLC's cutoff formula the product \(\nabla_x\Phi\cdot\Sigma\nabla_u\Phi\) has two different gradients and either sign. Covariance positivity does not turn it into a square. The actual positive selected-law ledger in NEL cannot be reassigned to an arbitrary fan.
+
+**Acceptance:** a bound on the complete signed debit or a coverage theorem whose entire height loss is paid by the original source/receiver budgets. Essential source bounds must be used through a justified full spacetime/fan trace, not evaluated freely along one prescribed singular path.
+
+**Known failure tests:** CFL produces costly extra convexified paths even when actual branches have zero loss; GEC makes a large receiving-image debit from a tiny initial preimage. [FGR](../../research/2026-11-05-native-overlap/notes/receiving_geometry_free_transport_gibbs_rate_calibration.md) permits large instantaneous Gibbs expansion with bounded source and zero receiving gap; [its audit](../../research/2026-11-05-native-overlap/audits/native_overlap_audit_gibbs_pressure_and_free_transport.md) retains signed integrated cancellation. [GAV](../../research/2026-11-05-native-overlap/notes/receiving_geometry_spacetime_center_face_variation.md), with [audit](../../research/2026-11-05-native-overlap/audits/root_audit_spacetime_center_face_variation.md), excludes an absolute spacetime center-face bound in its stated \(\sigma<1/2\) class. [PWS](../../research/2026-11-05-native-overlap/notes/native_overlap_proximal_wall_source_obstruction.md), with [audit](../../research/2026-11-05-native-overlap/audits/receiving_pressure_audit_proximal_wall.md), shows why finite fibers and Brownian-proximal work moments do not replace the original off-contact source. None of these method calibrations is an unrestricted target refutation.
+
+**Inherited inputs:** [RTD](../../research/2026-11-04-window/challenge_receiver_transport_damping.md), [RTP](../../research/2026-11-04-window/challenge_receiver_transport_path_budget.md), [CFL](../../research/2026-11-04-window/challenge_convexified_contact_flow_ledger.md), [GEC](../../research/2026-11-04-window/regularization_gibbs_endpoint_height_calibration.md), and the [late challenge handoff](../../research/2026-11-04-window/challenge_handoff_1541.md).
+
+## OPEN-3 — Full-tail actual-law occupation and decoder fidelity
+
+**Role:** an alternative route; no dependence on solving OPEN-1 is asserted.
+
+**Inherited inputs:** JSE exact kinetic envelope laws, OEG own-law common decoders, fixed-class finite-clock occupation, UDR's universal limiting diffusion floor and MOC's observed compactness. Full receiving tails, true exits and each law's own feedback remain part of the hypotheses.
+
+**Recovered advance and its age restriction:**
+
+| Result | Valid conclusion | Cost or premise still retained |
+|---|---|---|
+| QPS/QPE | Actual Palm comparison and relative \(L^p\) against each law's own conservative old population, using the true source-count second moment. | Ages \(h=r^B\), \(B>\sigma+1\), and the stated permitted \(p>1\); the reference varies with \(r\). No absolute density estimate or common base for both tags. |
+| QPD | The common spatial decoder transfers to those short-age cohorts with static initial tags. | Logarithmic fidelity is not \(o(h)\); unobserved affine-carrier error remains unpaid. |
+| QOC | Actual own-phase source-cohort deficit is bounded uniformly for bounded ages by even source pairing and conditional stopped Dynkin. | Cohort curvature costs \((1+1/h)D_n\), so spatial decoder fidelity follows at each fixed positive age, not uniformly through QPE's shrinking age. |
+| QBT | Source-sensitive own-deficit estimates transfer to specified buffered ballistic tests. | No arbitrary-test total-variation comparison or paid velocity alignment; the tested macroscopic source/noise coefficients exceed the logarithmic gap. |
+
+**New history estimate:** [ESH](../../research/2026-11-08-endpoint-communication/notes/cohort_exponential_source_history_ledger.md), with [audit](../../research/2026-11-08-endpoint-communication/audits/root_audit_exponential_source_history_ledger.md), absorbs a sufficiently small exponential tilt of the actual finite source count into own-field curvature. It pays finite chronological source genealogies and weighted QOC cohorts. The curvature cost still contains inverse age, and no uniform young-age density or unobserved affine carrier follows.
+
+**Decoder-buffer advance:** [DCT](../../research/2026-11-08-endpoint-communication/notes/cohort_native_decoder_finite_clock_transfer.md) and [BST](../../research/2026-11-08-endpoint-communication/notes/cohort_buffered_decoder_stable_increment_transfer.md) use nested semiconcave low sets. BST transfers the same spatial decoder at ages of order sqrt(log b/b) by conditional stable velocity increments, without excluding later proposals or freezing feedback. The old risk of order (log b)^(-1/2) still exceeds this age. A signed own-phase excess identity may cancel a baseline, but must first be proved and then related to the SAME common spatial decoder; a phase proxy alone is insufficient.
+
+**Raw-law and signed advances:** [SAC](../../research/2026-11-08-endpoint-communication/notes/cohort_signed_concave_deficit_age_cancellation.md) and [SST](../../research/2026-11-08-endpoint-communication/notes/cohort_spatially_tested_signed_deficit_transport.md) prove signed own-phase excess cancellation and an actual transport measure. [RTC](../../research/2026-11-08-endpoint-communication/notes/raw_tsc_cohort_decoder_and_copy_current_gate.md) recovers physical decoder error o(h) on the raw TSC law with h=alpha^theta, theta<1/3. This changes the physical rate gate for THAT law; it does not upgrade OEG's logarithmic gap or identify TSC Q with MRP P. The active obstruction is copied fidelity and posterior refitting with all RSC copy-information faces retained. Test a fixed ordinary-population floor and fully account for any copy-dependent source marking.
+
+**Missing statement:** positive common spatial occupation for the actual native/JSE/OEG laws at costs compatible with their decoder budget, or a quantitatively paid bridge that produces such common mass while preserving law/profile identity.
+
+**Concrete next test:** use QOC's source-paid own-phase observable and fixed-positive-age decoder fidelity in a genuine spatial communication identity, without substituting a current own-color bad set for a velocity hyperplane. The alternative QPD route must derive an unobserved affine-carrier error \(e_r=o(r^B)\) for a positive fixed transverse source, or supply a different source identity that avoids both this carrier step and division of the logarithmic decoder error by \(h\). A diffuse transverse receiver can retain the same color, so binary spatial decoding alone supplies no affine normal.
+
+For a ballistic attempt, QBT's displayed sufficient coefficient is \(h^{-\sigma}+b h^{2/\sigma}\), divided by the available \(\log b\) gap after native normalization. Its optimized positive-power growth is incompatible with that particular test. A new attempt must improve the normalized birth cost or give a paid alignment/communication estimate; the calculation is not a lower bound on the actual error. NVR/NPI/NFI also retain their exact blur losses and do not close KCR by themselves.
+
+**Acceptance:** the same law, common physical time and common profile/decoder, actual full receiving tails, static-tag and true-exit conventions, and a compatible limiting order give a positive overlap lower bound exceeding the paid decoder error. A comparison to one tag's own varying reference does not on its own show communication between two tags.
+
+**Known failure tests:** a universal limiting diffusion floor with class-dependent onset is not uniform convergence. Weak path closeness does not transfer arbitrary Borel decoders. Conditioning on the whole variable infinite inner path is blocked by VCR. KJN defeats the specified fine-observation covariance telescope under actual evolution; KJC repairs that one family with an added fixed coarse observation, rather than solving the general coarse problem. KCT's coarse obstruction has exact kinematics but deliberately fails the actual positive-jump forward equation. KSE's single \(p-1\) factor does not pay Shannon normalization or uniform integrability. Repeating ODS's incompatible sufficient estimates does not advance the proof. Their exact sources and audits are in the [recovered overview](../../research/2026-11-05-native-overlap/README.md).
+
+**Latest source/audit pairs:** [QPS](../../research/2026-11-05-native-overlap/notes/krylov_actual_core_palm_final_block_comparison.md) and [QPE](../../research/2026-11-05-native-overlap/notes/krylov_actual_core_palm_relative_power.md) with [combined audit](../../research/2026-11-05-native-overlap/audits/root_audit_constant_core_palm_comparison_and_power.md); [QPD](../../research/2026-11-05-native-overlap/notes/krylov_actual_core_palm_native_decoder_gate.md) with [audit](../../research/2026-11-05-native-overlap/audits/root_audit_native_decoder_carrier_gate.md); [QOC](../../research/2026-11-05-native-overlap/notes/krylov_actual_own_field_source_cohort_budget.md) with [audit](../../research/2026-11-05-native-overlap/audits/root_audit_own_field_source_cohort_budget.md); [QBT](../../research/2026-11-05-native-overlap/notes/krylov_actual_ballistic_own_field_transfer.md) with [audit](../../research/2026-11-05-native-overlap/audits/root_audit_ballistic_own_field_transfer.md).
+
+**Inherited sources:** [OEG](../../research/2026-11-04-window/regularization_upper_core_ordered_envelopes.md), [JSE](../../research/2026-11-04-window/core_joint_stable_envelope_actual_law.md), [UDR](../../research/2026-11-04-window/regularization_universal_diffusion_risk_floor.md), [ODS](../../research/2026-11-04-window/regularization_upper_core_diffusive_scale_ledger.md), [VCR](../../research/2026-11-04-window/regularization_variable_inner_clock_revelation.md), and the [regularization handoff](../../research/2026-11-04-window/regularization_handoff_1454.md).
+
+## OPEN-4 — The signed finite-core defect
+
+**Role:** a distinct alternative.
+
+**Missing statement:** smallness or the required sign of the exact CSL/YCD response, including the coefficient-curvature correlation and the prescribed singular initial-fiber trace.
+
+**Concrete next test:** isolate the selector covariance term in YCD's joint Young measure and identify a native structural identity controlling it. Separately derive the initial trace passage with its exact cutoff/buffer order.
+
+**Acceptance:** the complete derivative-free functional is controlled, not only its interior distribution. If covariance and trace are handled by different lemmas, record both dependencies explicitly.
+
+**Known failure test:** replacing a correlated moment by a product of separate weak limits, or declaring the initial term zero from positive-time density compactness, leaves the decisive gap.
+
+**Read:** [CSL](../../research/2026-11-04-window/challenge_smooth_selector_signed_limit.md), [CSL audit](../../research/2026-11-04-window/root_audit_smooth_selector_signed_limit.md), [YCD section YCD5, equation (YCD7), and sections YCD6–7](../../research/2026-11-04-window/challenge_alpha_young_measure_core_defect.md), [YCD audit](../../research/2026-11-04-window/root_audit_alpha_young_measure_core_defect.md).
+
+## RESOLVED-5 — Common-invariant-weight scope reconciliation
+
+**Closed as a bounded scope-audit task; the unrestricted target remains open.** [ISR](../../research/2026-11-08-endpoint-communication/notes/common_invariant_weight_scope_reconciliation.md), with [independent audit](../../research/2026-11-08-endpoint-communication/audits/cohort_audit_common_invariant_weight_scope_reconciliation.md), compares the exact CIW, IWS and IWE sources and their recorded audits.
+
+CIW requires one bounded positive invariant velocity weight, independent of time and space, and a globally admissible extension. It uses a bounded bilinear H^s form. IWE has q=1 and satisfies those premises while its pointwise square-sector integral is infinite. Those facts coexist; no theorem premise is contradicted. The complete inherited CIW audit remains the evidence for its evolution and regularity steps. IWS alone is a form estimate, and no common invariant weight is supplied for arbitrary target kernels. Historical source bytes are unchanged.
+
+## OPEN-6 — Whole-target assembly and audit
+
+**Dependency:** complete a genuinely target-sufficient gate first. This is an audit requirement, not a missing lemma that can replace OPEN-1, OPEN-3, or OPEN-4.
+
+Assemble the full argument from the original assumptions. Check Euclidean interior Hölder norm, every fixed dimension/order/contrast, constants depending only on the allowed tuple, classical hypotheses, full tails and true exits, and all approximation orders. For a refutation, hold one tuple fixed and defeat every positive exponent and finite constant with admissible bounded classical examples.
+
+Use the full-candidate procedure in [mathematical_research_goal.md](../../mathematical_research_goal.md). Restricted theorems, exponent ceilings, generic singular processes, and failed proof mechanisms cannot substitute for this final quantifier check.
+
+## Final window continuation interface
+
+CFR bounds the native colored flux and reaction defects before copying, with no actual velocity moment. Its measure-valued continuity system leaves the common rough spatial transport unresolved. VFB transfers the actual fixed-Student faces to a fixed power of the live conditional variance through same-prior fidelity. LVC exactly combines the favorable bracket and mixed moments into a receiving tangent-loss difference; its singular receiving weight and material derivative remain unbounded. None supplies the missing current estimate.
+
+The next executable step is to use CFR9 inside the SAME combined transport action RPT11, or to estimate ERN9 directly, along c=L-tau. Keep the source-velocity flux: the refreshed receiver density does not replace it by receiving velocity times density. Establish a uniformly integrable linear/Osgood clock plus an age-averaged error tending to zero. A pre-copy total-variation bound alone does not pay the fine-copy spatial score. For the separate live-variance route, first justify the full stopped prelimit product identity, then estimate LVC5 uniformly in the variance regularizer; that stopped extension is a future task, not an established result.

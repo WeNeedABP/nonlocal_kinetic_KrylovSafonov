@@ -1,3 +1,29 @@
+# Active open obligations — 17 November evening
+
+Target v1 UNRESOLVED; unchanged deadline 2026-11-18 04:39:15 UTC.
+Sources and exact reviews: [evening index](../../research/2026-11-17-evening-continuation/SOURCE_INDEX.md).
+
+1. Pay SGC27's true small/continuous posterior-weighted receiving debit by a
+   positive power of native alpha. CER28 supplies exact continuous disintegration
+   and only C Delta/delta. The weighted transport and small first difference remain.
+2. Extend LLS28/NFI28's same-law source payment to the actual sublinear overlap
+   current, retaining its unbounded color gradients and full-tail convergence.
+3. Align WFD28's mark-dependent auxiliary derivatives into a complete current.
+   Retain original-I independent-copy priors, every face, source and clock. Test
+   OGQ28's exact signed residual in that current; L1 smallness alone is insufficient.
+4. Use PPC28's normalized covariance-face improvement without deleting PBC28's
+   determinant clock or treating collision decay as color information. A true
+   receiver may be paired with an independent ordinary copy only in the proved
+   bilinear scope. Random correlated covariance selection needs conditional control.
+5. Obtain PAV's missing material-time/Borel normal trace. One-sided domination
+   transfers positive bounds and Lp, not the original TV/Besov modulus.
+6. Audit any full candidate against the exact classical target, fixed-tuple
+   quantifiers, full tails, paired PV, true exits and limit order.
+
+No complete proof or fixed-tuple classical counterexample exists.
+
+## Preserved prior state
+
 # Current open obligations — milestone six
 
 Target v1 unresolved; fixed window expired at 18:04:46 UTC on 17 November.

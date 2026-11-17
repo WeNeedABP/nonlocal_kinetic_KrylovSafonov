@@ -1,3 +1,34 @@
+# Active route decisions — 17 November evening
+
+Target v1 UNRESOLVED; unchanged fixed eight-hour window remains active.
+Read the [evening source index](../../research/2026-11-17-evening-continuation/SOURCE_INDEX.md)
+before relying on any new claim.
+
+Continue the true same-law SGC exit gate and the original-I product current.
+CER28 closes the regular-level creeping and threshold-disintegration bookkeeping,
+but its inverse-threshold rate is not the missing native power. LLS28/NFI28 provide
+a genuine alternative using live labels with a paid source; a tensor extension
+must keep changing color masses and original prior normalizations explicitly.
+
+WFD28 pays the previously unpriced full-stable spatial-weight term in SLP/FJL
+and sharpens its symmetric exponent. Its mark labels still differ by direction
+and scale; no single bounded common potential has been established. OGQ28 now
+approximates the observed generator with polynomial logwidth complexity and a
+literal signed residual. Test that residual in the actual signed functional,
+not a classical equation whose derivatives have no uniform bound.
+
+PBC28's bilinear physical current is exact for all marks, but its bounded
+normalization has a real clock and vanishes even for identical diffuse colors.
+PPC28 improves its normalized faces; this does not remove that diagnostic.
+PPC v1's domination-to-Besov step was invalid and is explicitly repaired in v2.
+
+The inherited BIP26 four-atom and BCC27/BSC27 Gaussian score tests still forbid
+replacing full coefficient-posterior work by binary information alone. Any new
+native cancellation must use the actual field/dynamics. PAV scalar projection
+regularity and weak path approximation still do not yield joint Borel communication.
+
+## Preserved prior state
+
 # Current route decisions — milestone six
 
 Target v1 unresolved; fixed window expired at 18:04:46 UTC on 17 November.

@@ -1,3 +1,56 @@
+# Active continuation — 17 November 2026 evening
+
+## First mathematical milestone in the new window
+
+The exact target remains UNRESOLVED. Research is ACTIVE under the unchanged
+20:39:15--04:39:15 UTC window. This is a preservation milestone, not a handoff.
+The [evening source index](../../research/2026-11-17-evening-continuation/SOURCE_INDEX.md)
+records exact proof and review hashes.
+
+**Continuous exits are now isolated rigorously.** CER28 proves non-creeping at
+regular velocity levels for sigma>=1, a critical running-maximum transport bound,
+and exact threshold disintegration including secants and true jumps. Its native
+continuous debit is only C Delta/delta. This does not yet supply SGC's required
+positive-power posterior-weighted small/continuous debit.
+
+**Live labels have a paid same-law source.** LLS28 keeps the full original path
+and replaces immutable I by stopped clipped F only with its explicit signed source.
+The Gaussian source costs C[Delta+sqrt(Delta K)], K=int kappa^sigma. NFI28 improves
+this using evenness and near-bit error: C[Delta+(Delta K)^(1/sigma)] for sigma>1,
+C[Delta+Delta K log(e/(Delta K))] at sigma=1, and C Delta(1+K) below one.
+These estimates apply to the displayed bounded-gradient functionals. They do not
+pay arbitrary sublinear posterior derivatives or first-record gray exits.
+
+**The product current is better specified.** PBC28 gives the complete symmetric
+power matrix identity and an exact full-mark bilinear current. Its bounded
+determinant normalization has a real clock and vanishes even for identical diffuse
+colors; a zero normalized collision face alone has no color-communication meaning.
+WFD28 sharpens the inherited sublinear aligned defect and pays all its fixed-weight
+stable tails. The common auxiliary-flow alignment is still missing. Its scoped independent
+review found no gap in the displayed auxiliary theorem.
+
+**Actual pair concentration pays normalized covariance faces.** PPC28 gives full
+phase projection small balls for independent original laws at positive age, an
+all-age bounded-time-average version with a smaller exponent, and arbitrary true
+receivers against an independent ordinary copy. Every deterministic rank-deficient
+covariance face is controlled. One-sided natural-law domination transfers positive
+estimates and Lp densities, but not TV/Besov translation regularity. The v1 mistake
+has been repaired and preserved. No joint spacetime density follows.
+
+**A finite mark approximation is available after Gaussian observation.** OGQ28
+uses one declared logarithmic mark partition and exact cell averages, preserves
+ellipticity and the actual law, and leaves an explicit L1 signed generator residual.
+At maximal log width Z, its parameter count and factor bound are polynomial in Z
+while the integrated residual can tend to zero. Independent review is complete.
+An unweighted L1 residual cannot be paired freely with a sublinear color score.
+
+The next concrete calculations are: the weighted sublinear live-label source;
+the finite-label divergence with its actual covariance/mark faces; and the signed
+OGQ residual before absolute L1 loss. The PAV material-time/normal-trace interface
+also remains open. No fixed-tuple classical counterexample has been constructed.
+
+## Preserved prior state
+
 ## Recovery status — 17 November 2026
 
 **Target v1 UNRESOLVED. The fixed research window has EXPIRED.**

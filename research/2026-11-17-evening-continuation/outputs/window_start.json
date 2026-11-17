@@ -1,0 +1,13 @@
+{
+  "window": {
+    "start": "2026-11-17T20:39:15Z",
+    "deadline": "2026-11-18T04:39:15Z",
+    "hours": 8
+  },
+  "user_timezone": "Europe/Zurich",
+  "starting_commit": "d7bd35af4fbbcb4838ac3df154d4f704932eb533",
+  "starting_tree": "31689a0e1d032fa10be7c67a45d28a676a0bdf10",
+  "target_source": "launch_message.txt",
+  "target_blob": "524f80602f92cc3a7529e4dff5a6d3a849de0c50",
+  "state": "ACTIVE"
+}

@@ -1,0 +1,6 @@
+{
+  "power_identity_residual": "0",
+  "finite_edge_identity_residual": "0",
+  "p_equals_two_residual": "0",
+  "verification_scope": "Exact symbolic polynomial/rational algebra only; no target or analytic certification."
+}
