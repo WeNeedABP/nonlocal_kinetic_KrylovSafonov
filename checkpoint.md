@@ -14,12 +14,20 @@ The intervening gap is not certified active research time. Subsequent work
 only preserves existing arguments, records their status, and verifies the
 repository under the user's recovery request; it is not a new research window.
 
-Five publications were already verified through
-`21c42b554355f7266f164ddbe694cfd584547498`. The present recovery saves the
-remaining notes, matching reviews, calculations, superseded versions, and
-unfinished-work handoffs. Publication receipts and the recovery inventory
-are in this window's `outputs/` directory. A complete target proof or
-fixed-parameter counterexample has **not** been established.
+The recovered research batch was committed and pushed as
+`4de6a904990d67c8e39c523464cbe10832e31a06`, with tree
+`8c932fa0f43ba86155c5a5a6c3f2358b38b32321`. At **18:41:11 UTC**, the complete
+remote tree was checked: all **7,710 leaf paths**, modes, types and hashes
+matched the prior tree plus the 55-path recovery manifest, with no missing
+or unexpected paths. The local index matched that tree and the working
+state was clean after synchronization. The subsequent documentation commit
+records this receipt and final status; it changes no mathematical proof.
+
+All remaining notes, matching reviews, calculations, superseded versions,
+and unfinished-work handoffs are preserved. Publication receipts, the
+recovery inventory and verification record are in this window's `outputs/`
+directory. A complete target proof or fixed-parameter counterexample has
+**not** been established.
 
 The next executable mathematical action, in a future authorized window,
 is SGC27's SAME-law small/continuous receiving-debit estimate, with true
@@ -43,13 +51,14 @@ calculations are preserved as unproved drafts, not promoted to results.
 - Local root: /workspace/scratch/41f3f63a74dd/nonlocal_kin_krylov.
 - Branch/upstream: main / origin/main. GIT_SYNC: COMMIT_AND_PUSH.
 - Initial head: 5205aae875caa56c2a90d521d77fce7693287ec6.
-- Five verified publications: d4aceb26772b78990e437fdadfaac641ce2250bd,
+- Six verified research publications: d4aceb26772b78990e437fdadfaac641ce2250bd,
   7fcd89b0e2cd8f8128ed412c77cb312838d19de8,
   9a0483909af99286d5d75845d675241a4cb534f6,
   54b0b9fa63714451a902da45eafd7e8073e58ec8,
-  21c42b554355f7266f164ddbe694cfd584547498. Latest tree:
-  44686dc815f0d7253a1cb848d89df9d3c8a73757; all7,663 blob paths verified.
-  A sixth bundle is being assembled; its push is not presumed here.
+  21c42b554355f7266f164ddbe694cfd584547498,
+  4de6a904990d67c8e39c523464cbe10832e31a06. Latest research tree:
+  8c932fa0f43ba86155c5a5a6c3f2358b38b32321; all 7,710 leaf paths verified.
+  This documentation update records the successful publication receipt.
 - Access uses the GitHub connector; CLI clone lacks credentials. The exact
   sparse tree/index is reconstructed. Preserve unmaterialized paths and use
   git write-tree --missing-ok; do not reset/delete unrelated history.
@@ -71,7 +80,8 @@ For the actual recovery boundary and timing qualifications, see above.
 The fifth publication was verified at 14:21:20 UTC:
 `21c42b554355f7266f164ddbe694cfd584547498`, tree
 `44686dc815f0d7253a1cb848d89df9d3c8a73757`; all 7,663 blob paths.
-A sixth bundle is being assembled. Its publication is not presumed here.
+The sixth bundle was subsequently pushed and fully verified; see the
+recovery status above and outputs/publication_06_receipt.json.
 
 ## Strongest additions since publication five
 

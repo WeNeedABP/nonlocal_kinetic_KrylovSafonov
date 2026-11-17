@@ -2,7 +2,9 @@
 
 Fixed window, now EXPIRED: **08:04:46–18:04:46 UTC**. Target v1 **UNRESOLVED**.
 Start commit: `5205aae875caa56c2a90d521d77fce7693287ec6`.
-Five verified publications through `21c42b554355f7266f164ddbe694cfd584547498`.
+Six verified research publications through `4de6a904990d67c8e39c523464cbe10832e31a06`.
+Full recovery tree verification: all 7,710 leaf paths matched at 18:41:11 UTC.
+The following documentation commit records the receipt and final status.
 Complete target: [TARGET](../../docs/research/TARGET.md); verbatim in
 [checkpoint](../../checkpoint.md). The current task is recovery and preservation.
 Recovery clock: 18:30:54 UTC, after the unchanged 18:04:46 UTC deadline.

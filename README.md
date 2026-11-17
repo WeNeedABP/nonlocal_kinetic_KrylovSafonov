@@ -2,7 +2,9 @@
 
 **Exact target unresolved. Fixed research window EXPIRED:** 17 November 2026,
 **08:04:46–18:04:46 UTC** (09:04:46–19:04:46 Zurich).
-Latest pre-recovery verified publication: `21c42b554355f7266f164ddbe694cfd584547498`.
+Latest verified research publication: `4de6a904990d67c8e39c523464cbe10832e31a06`.
+All 7,710 paths in that research tree were verified; the subsequent
+documentation commit records the receipt and recovery status.
 Recovery observed at 19:30:54 Zurich, after the fixed deadline; the intervening
 execution gap is not counted as active research. Remaining work is preserved
 and repository publication is verified. See [checkpoint](checkpoint.md).

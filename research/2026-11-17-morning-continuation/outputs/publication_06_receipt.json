@@ -1,0 +1,54 @@
+{
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "main",
+  "base_sha": "21c42b554355f7266f164ddbe694cfd584547498",
+  "tree_sha": "8c932fa0f43ba86155c5a5a6c3f2358b38b32321",
+  "commit": {
+    "sha": "4de6a904990d67c8e39c523464cbe10832e31a06",
+    "node_id": "C_kwDOVUtEQNoAKDRkZTZhOTA0OTkwZDY3YzhlMzljNTIzNDY0Y2JlMTA4MzJlMzFhMDY",
+    "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/commits/4de6a904990d67c8e39c523464cbe10832e31a06",
+    "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/4de6a904990d67c8e39c523464cbe10832e31a06",
+    "author": {
+      "name": "Lukas Niebel",
+      "email": "104136171+lukasniebel@users.noreply.github.com",
+      "date": "2026-11-17T18:40:57Z"
+    },
+    "committer": {
+      "name": "Lukas Niebel",
+      "email": "104136171+lukasniebel@users.noreply.github.com",
+      "date": "2026-11-17T18:40:57Z"
+    },
+    "tree": {
+      "sha": "8c932fa0f43ba86155c5a5a6c3f2358b38b32321",
+      "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/trees/8c932fa0f43ba86155c5a5a6c3f2358b38b32321"
+    },
+    "message": "Preserve recovered research, scoped audits, and unfinished end-of-window handoffs",
+    "parents": [
+      {
+        "sha": "21c42b554355f7266f164ddbe694cfd584547498",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/commits/21c42b554355f7266f164ddbe694cfd584547498",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/21c42b554355f7266f164ddbe694cfd584547498"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "verified_at_utc": "2026-11-17 18:41:11 UTC",
+  "verification": {
+    "complete_recursive_tree": true,
+    "truncated": false,
+    "leaf_paths": 7710,
+    "tree_entries": 7863,
+    "changed_paths": 55,
+    "all_expected_paths_modes_types_hashes_match": true,
+    "no_unexpected_paths": true,
+    "branch_head_matches": true,
+    "all_prior_paths_preserved": true
+  }
+}
+

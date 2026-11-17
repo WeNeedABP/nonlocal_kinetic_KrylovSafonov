@@ -82,6 +82,21 @@ communication. No complete candidate currently bypasses these obligations.
 
 ## Publication verification
 
+The recovered research batch is pushed in commit
+`4de6a904990d67c8e39c523464cbe10832e31a06`, tree
+`8c932fa0f43ba86155c5a5a6c3f2358b38b32321`. Verification at **18:41:11 UTC**
+matched every one of **7,710 leaf paths** and all **7,863 recursive tree
+entries** against the prior full tree plus the **55 changed paths**. No
+previous path was lost, no unexpected path appeared, and each file mode,
+type and Git blob hash matched. Branch head and commit tree were independently
+checked. The synchronized local working tree was clean.
+
+The research window now contains **90 notes, 85 audit/inventory files,
+29 preserved versions, four calculation programs and five result files**.
+All 85 checked index entries bind exact source hashes to written reviews.
+The subsequent documentation commit adds the receipt and this completed
+status; its own branch/tree reconciliation is reported after publication.
+
 `outputs/recovery_inventory.json` records the exact materialized snapshot.
 `outputs/publication_01_receipt.json` through the later available receipts
 record verified commits. A successful publication is checked by comparing

@@ -1,0 +1,442 @@
+[
+  {
+    "path": "README.md",
+    "sha": "d9efd9d8695c67ae73763a8cf764b31f619d4c23",
+    "size": 4637,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "SUMMARY.md",
+    "sha": "047af2b182b8eb64b4e9d60768d0061a10efc820",
+    "size": 199943,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "checkpoint.md",
+    "sha": "a57c397921670afb6e4f8186de31b58d567b633c",
+    "size": 13068,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "docs/research/APPROACHES.md",
+    "sha": "3f8291608e08f9a448d40049842527784b5f9f84",
+    "size": 70403,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "docs/research/CURRENT_STATE.md",
+    "sha": "fbb4eb58b3755b427944705a48ff72b6ceb9a2f4",
+    "size": 144955,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "docs/research/OPEN_PROBLEMS.md",
+    "sha": "ff466b519752c462e6ca1cb02f07cedc1473e40b",
+    "size": 68567,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/README.md",
+    "sha": "849bb6d34502659a3805ae6b86d82e95209e6f0f",
+    "size": 1799,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/RECOVERY.md",
+    "sha": "003acea771f58a78fde592829c3c9adb7a154a47",
+    "size": 5370,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/SOURCE_INDEX.md",
+    "sha": "8057188d2d103390463efc43cd9eb68217b22b5d",
+    "size": 67512,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_brier_matrix_divergence_countertest.md",
+    "sha": "2527c1fbc7246be9b14bbb7945148996d5d5b07e",
+    "size": 3097,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_gaussian_ambiguity_fisher_interpolation.md",
+    "sha": "da3c137783e53e8798f47981e3067e70a66e80bd",
+    "size": 2503,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_hellinger_heat_orientation_countertest.md",
+    "sha": "f128d99e042b9f235e9dc2ef5da2dddac0b5d221",
+    "size": 3026,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_matrix_hellinger_covariance_divergence.md",
+    "sha": "f81d1af1de4f900f947149bf19049d4510305b4b",
+    "size": 4141,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/audit_pressure_preservation_inventory.md",
+    "sha": "3ab54a199d4d5cb1fa5a4aa0cea95c4e5682be15",
+    "size": 8141,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_asymmetric_hellinger_matrix_interval.md",
+    "sha": "6fd8c85877b61f0084cd6135660f61391961ba58",
+    "size": 3689,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_covariance_aperture_and_kinetic_weight.md",
+    "sha": "32ae6d0259a18893a028712c2fe85a052684a6ff",
+    "size": 3189,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_gaussian_joint_cutoff_small_gray_gate.md",
+    "sha": "ef29976b6fa6469beb5770bddde8d2b2cb05a188",
+    "size": 3301,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_gray_receiver_refit_and_denominator.md",
+    "sha": "b494e7656a8fc35d6af1854fe30b59eece0ae5f0",
+    "size": 3313,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_hellinger_gaussian_moments_product_remainder.md",
+    "sha": "1feaae064018f061c6d13caefcbb108f1a698319",
+    "size": 3210,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_logarithmic_ambiguity_potential.md",
+    "sha": "b31bae1eedd080c8addc75a4d7a7973c867832bf",
+    "size": 4769,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_one_projection_time_average_besov.md",
+    "sha": "5b54b1aaa30dd2ab148c5cb643dfee8bf50b6595",
+    "size": 4093,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_original_color_tensorized_hellinger.md",
+    "sha": "c4f7d90dfd458b54bd0ab3b3ee0a3ae6b397db8f",
+    "size": 4488,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_position_resolved_gray_jump_payment.md",
+    "sha": "aa69b25ddfddc1b9113a596014f83baeed10b3fe",
+    "size": 2944,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_pure_color_power_potential_jets.md",
+    "sha": "66bf81c2f84178e23850531a306cfe94d700158e",
+    "size": 3951,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_student_receiver_domination_and_spatial_channel.md",
+    "sha": "a6ee0e0a69a3f8583c7de7d8edeb90c509bb2509",
+    "size": 2498,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/code/root_power_potential_jet_check.py",
+    "sha": "3c1ed17e7a4ff94b81e3a9ae6de8e80d9358f462",
+    "size": 2267,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/alternative_asymmetric_hellinger_matrix_clock_and_exponent_interval.md",
+    "sha": "46497bb9279be318137479e524c126ba9cdb49a1",
+    "size": 11121,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/alternative_covariance_aperture_sides_and_kinetic_weight_ledger.md",
+    "sha": "0c2ff526ce761e9809a6dc9e3e0a24a1252fac06",
+    "size": 10278,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/alternative_logarithmic_ambiguity_potential_and_heat_orientation.md",
+    "sha": "e5d8edfb9d7364ade56a6626e77ef4a94338a8ad",
+    "size": 13967,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/alternative_original_color_tensorized_hellinger_current.md",
+    "sha": "23c4a61bf3d7e1a924e3880cc9b2c9ed1e13631a",
+    "size": 16831,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/alternative_preservation_checkpoint_after_window.md",
+    "sha": "4bb0bdd77290672dc37be7f3fe18ac69adabeafd",
+    "size": 4794,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_gaussian_joint_cutoff_clock_and_small_gray_gate.md",
+    "sha": "c7d805706ca3e8d5ef6f011b11ea43845c3a13bf",
+    "size": 10825,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_gaussian_joint_cutoff_clock_and_small_gray_gate_v1.md",
+    "sha": "2dd1de1eaaa9dc3724be495c5403f1d10ea15509",
+    "size": 10176,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_gray_receiving_posterior_refit_and_denominator_gate.md",
+    "sha": "c8bc647796d48f2f3ba0612e2eca07560d3cfd91",
+    "size": 13350,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_position_resolved_large_gray_jump_payment.md",
+    "sha": "7c2fc86548341314e3c97cb9aa508c52b4736a6a",
+    "size": 10349,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_student_large_receiver_domination_and_spatial_garbling.md",
+    "sha": "5f45a9a11c2e50b51dc61cb6b4d10007a38a5fc7",
+    "size": 8246,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_threshold_averaging_unfinished_checkpoint.md",
+    "sha": "7406d9bac24c0cd82eb5faf117952c6d4bb1d736",
+    "size": 10652,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/joint_current_brier_matrix_divergence_and_score_countertest.md",
+    "sha": "ad21732cb341a66153401a9793230ac64c037db4",
+    "size": 8453,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/joint_current_gaussian_ambiguity_fisher_interpolation.md",
+    "sha": "33bb6c600413908b6c9309a34a7afc7cbd3fc0ea",
+    "size": 5954,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/joint_current_hellinger_heat_orientation_countertest.md",
+    "sha": "64ab80bffccc82b75bd37881726c4b0992c20ee4",
+    "size": 6674,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/joint_current_hellinger_receiving_integrability_ledger_draft.md",
+    "sha": "4d9163c136a36622786ddc9c5767e6ba774e8798",
+    "size": 4187,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/joint_current_matrix_hellinger_covariance_divergence.md",
+    "sha": "c2e0d07b80642e25a6ac6931f9572e9bb28002da",
+    "size": 10300,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/root_hellinger_gaussian_moments_and_product_remainder.md",
+    "sha": "90184ee0d7a21d7126e0ba295e4a369244dd2609",
+    "size": 10383,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/root_one_projection_time_average_besov_density.md",
+    "sha": "8d61813e51b9604f6cf0a98c1229359ad5436f00",
+    "size": 11075,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/notes/root_pure_color_cones_and_power_potential_jet_obstruction.md",
+    "sha": "979cad3a8c6ead8d7ebc7f19fee19f3d29f4bd59",
+    "size": 8777,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/outputs/alternative_preservation_manifest.json",
+    "sha": "aaa0a5cd76c2a70497e622dee1bf44799d4ea1f3",
+    "size": 15094,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/outputs/publication_05_receipt.json",
+    "sha": "5a87403d5c799766b7edb88a3d593f839b0efd9d",
+    "size": 2929,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/outputs/recovery_inventory.json",
+    "sha": "afe67865ba749398d9b29c55c7f91ad409c096a0",
+    "size": 94380,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/results/root_power_potential_jet_check.json",
+    "sha": "6fd88d9c4fc09c814c5173647ebc0597957b8ac6",
+    "size": 2228,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/versions/README_publication_05.md",
+    "sha": "0e4b1381b6e69668e31f5e27bfabc172380cc50c",
+    "size": 4254,
+    "existing_blob": true,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/versions/SOURCE_INDEX_publication_05.md",
+    "sha": "7abb8571bce5f63d18a87d196b87d6530963dc6d",
+    "size": 54351,
+    "existing_blob": true,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/versions/alternative_asymmetric_hellinger_matrix_clock_and_exponent_interval_v1.md",
+    "sha": "9c20cc0c71903d0c1285c7296e9b3227a7e9294f",
+    "size": 9989,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/versions/alternative_original_color_tensorized_hellinger_current_v1.md",
+    "sha": "7e994dd5e61dc6bb044732b69fde9e0ddef98d12",
+    "size": 15122,
+    "existing_blob": false,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/versions/checkpoint_publication_05.md",
+    "sha": "ec9eb58729271f61bb5356da69f93ef306e97d66",
+    "size": 12242,
+    "existing_blob": true,
+    "mode": "100644",
+    "type": "blob"
+  },
+  {
+    "path": "research/2026-11-17-morning-continuation/versions/window_README_publication_05.md",
+    "sha": "a57d80444d32a70fecf4d5431b395ac350b95005",
+    "size": 1857,
+    "existing_blob": true,
+    "mode": "100644",
+    "type": "blob"
+  }
+]

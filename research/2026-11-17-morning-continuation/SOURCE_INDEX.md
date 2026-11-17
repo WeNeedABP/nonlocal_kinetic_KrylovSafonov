@@ -2,7 +2,7 @@
 
 Exact target v1 UNRESOLVED. Fixed research window:08:04:46–18:04:46 UTC.
 Window expired before user-requested recovery at18:30:54 UTC; no new research window.
-Latest verified publication before this recovery:21c42b554355f7266f164ddbe694cfd584547498.
+Latest verified research publication:4de6a904990d67c8e39c523464cbe10832e31a06.
 CHECKED means scoped internal written reconstruction at these exact bytes,
 not formal verification or target certification. Every premise remains part
 of the statement. Earlier indexes and corrected versions are preserved.
@@ -1186,18 +1186,19 @@ SUMMARY: Preserved exact work. Read its own status and any review; no checked ta
 
 ## Navigation and publication receipts
 
-- `README.md`: `d9efd9d8695c67ae73763a8cf764b31f619d4c23`
-- `SUMMARY.md`: `047af2b182b8eb64b4e9d60768d0061a10efc820`
-- `checkpoint.md`: `a57c397921670afb6e4f8186de31b58d567b633c`
-- `docs/research/CURRENT_STATE.md`: `fbb4eb58b3755b427944705a48ff72b6ceb9a2f4`
+- `README.md`: `f4a699defecf2cf5e4cff9d8b1f2c8083ec1995b`
+- `SUMMARY.md`: `deef27e5de38b31147aee47b7ffcdb9693ddc259`
+- `checkpoint.md`: `1617148274d7fa8a7ea28d2e4ca2cbc0033b82b0`
+- `docs/research/CURRENT_STATE.md`: `bdc6834bc7a8b32d246113a783e36dbc1e740696`
 - `docs/research/OPEN_PROBLEMS.md`: `ff466b519752c462e6ca1cb02f07cedc1473e40b`
 - `docs/research/APPROACHES.md`: `3f8291608e08f9a448d40049842527784b5f9f84`
-- `research/2026-11-17-morning-continuation/README.md`: `849bb6d34502659a3805ae6b86d82e95209e6f0f`
+- `research/2026-11-17-morning-continuation/README.md`: `c15906a820da6087930c410628e0f682a43ebb96`
 - `research/2026-11-17-morning-continuation/outputs/publication_01_receipt.json`: `601b777951cbdf5160785cd9d161debe7cd92ca2`
 - `research/2026-11-17-morning-continuation/outputs/publication_02_receipt.json`: `6f6b8d640a99233042421dcb093cd96ce888165e`
 - `research/2026-11-17-morning-continuation/outputs/publication_03_receipt.json`: `bab87cd2a73e10c50c0e7e0d1fa215b703cbeb73`
 - `research/2026-11-17-morning-continuation/outputs/publication_04_receipt.json`: `659811e4f03c2b76db52dd0125d5130796bf8d2c`
 - `research/2026-11-17-morning-continuation/outputs/publication_05_receipt.json`: `5a87403d5c799766b7edb88a3d593f839b0efd9d`
+- `research/2026-11-17-morning-continuation/outputs/publication_06_receipt.json`: `1d8d34c5cbbc6682114971013349cf09b0d73520`
 
 ## Exact target
 
