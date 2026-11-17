@@ -1,3 +1,15 @@
+# Fifteenth-window method update
+
+2026-11-17 05:24:18 UTC. Target unresolved; deadline unchanged.
+
+MAL's disjoint physical-annulus proof closes the previous critical logarithmic covariance improvement. It preserves one affine loss across all annuli and pays every complementary last-large component. APD extends this argument to all positive powers; neither result is an exact-X fiber assertion.
+
+NRC corrects the prior normalized-regression clock: an exact square comparison removes the unnecessary 1/rho factor. Together with MAL, ZAF gives a legal fixed-noise unpenalized ledger and nonlinear original-bit coarse coercivity. ARS/RPT then identify the precise residual-score pressure and its current finite-moment limitation.
+
+The proposed linear weighted-pressure payment is now ruled out at an ACTUAL fixed-gap product source by AFP, even after exact affine fitting. Its ordinary aged-law extension is unproved. The next useful test is same-prior zero-ridge live-to-immutable pressure transfer, then a signed immutable current estimate using actual chronology. A generic moment-only argument is insufficient.
+
+---
+
 # Fourteenth-window method update
 
 2026-11-17 05:08:41 UTC. Target unresolved; fixed deadline unchanged.

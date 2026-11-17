@@ -1,3 +1,36 @@
+# Fifteenth evening milestone — 17 November 2026
+
+Target v1 remains **UNRESOLVED**. Fixed deadline: **2026-11-17 05:39:07 UTC**.
+Fourteen bundles are pushed through 834cbb66f77ae0a2584f6741ee90dcbe8644adc9;
+all 7,433 remote paths were verified at 05:09:16 UTC.
+Observed preservation clock: **2026-11-17 05:24:18 UTC**, elapsed **9:45:11**.
+The fifteenth publication is pending at these frozen bytes.
+Research continues through the available GitHub tools after local runtime loss.
+
+These nine proof/correction records have scoped written audits. MAL has
+two separate full reconstructions and provenance rebinds. CHECKED means
+internal written mathematical review, not formal verification or external
+expert certification. Shared derivations and author involvement are disclosed.
+
+- **MAL26 v2:** At EVERY Student position output of the unchanged full natural law, the conditional covariance is at least c Phi_sigma(epsilon)I: Phi=epsilon for sigma<1, epsilon log(1/epsilon) for sigma=1, and epsilon^(2/(1+sigma)) for sigma>1. The proof uses disjoint actual annular events, the SAME affine loss and complete last-large complements. Original colors inherit it. This improves the critical inverse-pressure cost, not the strongest inherited scalar concentration result.
+- **APD26:** For every fixed p>0 and every affine intercept/direction, the same actual noisy conditional p-th loss is bounded below by c Psi_(p,sigma): epsilon^(p/(1+sigma)) below p=1+sigma, epsilon log(1/epsilon) at equality, and epsilon above. The p=1 case gives absolute noisy-position transport coercivity with factor epsilon^(1/(1+sigma)). It is not an exact-X fiber estimate or a paid source trace.
+- **RFP26 v2:** A fixed full natural row and fixed positive future spatial reward gap give literal-source scalar risk of order D^(-d-2sigma), but weighted k-th source pressure of order D^(k-d-2sigma). The ratio diverges as D^k. Terminal and fixed time-averaged spatial rewards are included. This one-color source calibration is not an ordinary-aged-law or target counterexample.
+- **ZAF26 v2:** MAL makes the actual unpenalized affine ledger legal at fixed positive blur and buffered age. Its complete collision has bounded clock 4C_L R+W_U and retained negative feature work. The ONLY ordinary transport is 2 int m E[e A tensor A]:grad b. Original-bit affine risk obeys R_I>=kappa B_I^2/(kappa B_I+M_2/4), and same-prior projection fidelity transfers the value. The literal source remains unsigned.
+- **NRC26:** The exact residual comparison E tilde_e^2<=P sharpens NVR's collision clock to 4C_L/(1+rho), uniformly down to rho=0. The full literal source retains own-value refit and the extra current/incoming covariance-center mismatch. A genuine product-birth short-edge proof supplies covariance at least c epsilon I on the entire strip and product-continuation mixtures at fixed epsilon. No pressure or source sign is obtained.
+- **NVR26 v2:** The main NVR note is corrected to the stronger NRC clock and no longer says a vanishing covariance penalty necessarily costs 1/rho. Its full collision and three-term transport identities are unchanged; scalar-risk coercivity still degenerates with rho. Version 1 and exact-change review are preserved, with NML's inherited moment/lift provenance explicit.
+- **RPT26:** The exact current-score projection and MAL give |T|<=C epsilon^(-1)Phi_sigma(epsilon)^(-1/2) R^(1-2/p)(E<V>^p)^(2/p) for one fixed actual p>4 moment. Every conditional fourth moment is retained. This is a legal same-law bound, but its finite-p clock is sublinear/non-Osgood and its noise factor diverges; it does not close propagation.
+- **ARS26 v2:** The zero-ridge optimizer satisfies partial_j F=Pi_aff(e s_j), hence E|grad F|^2<=C epsilon^(-2)R without inverse-Gram loss. The remaining weighted residual is M_e=E[e^2|V-vbar|^2], with |T|<=C epsilon^(-1)sqrt(R M_e). The inherited Gaussian heat identity gives |T|<=eta partial_a R+M_e/(2eta). HPG antecedents are credited; a scoped snapshot rules out a moment-only linear payment.
+- **AFP26:** At the SAME RFP literal product source with P_*=d+2sigma>4, exact affine risk is of order D^(-P_*), weighted residual of order D^(2-P_*), and retained affine velocity damping at most C D^(-P_*). Thus weighted residual/(risk+damping) diverges at least as D^2, even with finite fourth moments and constant source covariance. This does not transfer to an ordinary positive-age prior or refute a signed-current estimate.
+
+The target-facing pressure, literal old-parent source and observation
+endpoint obligations remain. A positive noisy covariance floor is not an
+unblurred fiber floor. NGB already supplied the intrinsic scale, NML the
+sharp actual moments/lift, TPD/PTC stronger scalar concentration in relevant
+regimes, and HPG the generic affine heat identity. Those antecedents are
+explicitly credited. No general density or native communication follows.
+
+---
+
 # Fourteenth evening milestone — 17 November 2026
 
 Target v1 remains **UNRESOLVED**. Fixed deadline: **2026-11-17 05:39:07 UTC**.

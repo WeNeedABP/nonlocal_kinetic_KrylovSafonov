@@ -1,8 +1,8 @@
 # Covariance-normalized velocity regression and the exact pressure transport gate
 
 Date: 2026-11-17 UTC. Author: /root.
-Identifier: **NVR26**, version 1.
-Status: complete auxiliary calculation; independent audit requested.
+Identifier: **NVR26**, version 2.
+Status: complete auxiliary calculation; version 2 corrects the clock using NRC26.
 The full target and the remaining pressure transport bound are OPEN.
 
 This refines BCV's affine-velocity calculation by penalizing the actual
@@ -10,7 +10,7 @@ conditional covariance as well as adding a positive scalar ridge. It
 restores uniform comparison with raw-position risk without assuming
 a conditional pressure lower bound. All derivatives of that covariance
 penalty are retained. The resulting physical collision has a bounded
-clock at each fixed positive covariance penalty, whereas the exact
+clock uniformly as the covariance penalty decreases to zero, whereas the exact
 transport retains a corresponding part of the raw spatial current.
 
 ## 1. Same actual law and the moment regime
@@ -145,7 +145,12 @@ A second exact identity is
 
     E_y tilde_e^2
       =Var_y U-A^2 b^T Sigma b-2A zeta |b|^2
-      <=Var_y U.                                         (NVR10)
+      <=p_y<=Var_y U,                                     (NVR10)
+
+where p_y=Var_y U-c^T D^(-1)c. Indeed the exact stronger identity is
+
+    p_y-E_y tilde_e^2
+       =A(A-1)b^T Sigma b+(2A-1)zeta|b|^2>=0.
 
 It follows by substituting c=(A Sigma+zeta Id)b. It remains valid
 for every positive zeta; tilde_e is not silently declared the
@@ -184,24 +189,25 @@ NVR2 and Young give
     2 b dot Gamma_Q(U,V)
       <=(A/2)b^T Gamma_Q(V)b+(2/A)Gamma_Q U.
 
-Using NVR9--10 yields the exact useful upper bound
+Using the exact residual comparison in NVR10 yields the sharper upper bound
 
     BOX:
     C_(rho,zeta)
-      <=(4C_L/rho) P_(rho,zeta)
+      <=(4C_L/A) P_(rho,zeta)
           +(2/A-1)W_U
           -(A/4) E[b^T Gamma_Q(V)b].                     (NVR13)
 
 It is uniform in epsilon and zeta. For A>=4, this implies
 
     C_(rho,zeta)
-      <=(4C_L/rho)P_(rho,zeta)-W_U/2
+      <=(4C_L/A)P_(rho,zeta)-W_U/2
           -(A/4)E[b^T Gamma_Q(V)b].                      (NVR14)
 
 For any rho>0, the possibly positive W_U coefficient in NVR13 is
 at most one, and the ordinary native work remains paid. Taking rho
-small costs the explicit 1/rho clock; it is not a uniform native
-limit. No conditional pressure floor is required.
+small does not worsen this collision clock. The scalar-risk comparison
+NVR9 still degenerates with rho. No conditional pressure floor is
+required for this positive-zeta estimate.
 
 The TRUE reset has an exact stronger identity. Since L_R V=-a_*V
 and E_y[tilde_e(V-vbar)]=zeta b,
@@ -321,9 +327,10 @@ raw-position observation and timing.
 
 Changing epsilon, rho or zeta in physical time creates their
 separate derivatives. They are not part of NVR17. In particular,
-a small rho may improve the explicit leading transport fraction
-but worsens the collision clock in NVR13. The complete native
-propagation gate is still open.
+a small rho improves the explicit leading transport fraction and the
+collision clock in NVR13 remains bounded. The residual-pressure current
+and the scalar-risk coercivity are separate obligations. The complete
+native propagation gate is still open.
 
 ## 7. Exact scope and provenance
 
@@ -349,3 +356,25 @@ It leaves a precise conditional-pressure transport expression.
 It neither closes the target nor removes the fixed future spatial
 reward, source, or current-predictor requirements.
 
+
+## Version 2 correction and provenance
+
+Version 1 is preserved at
+`../versions/root_covariance_normalized_velocity_regression_and_exact_pressure_gate_v1.md`.
+NRC26, `fourier_sharp_normalized_regression_clock_and_literal_source.md`,
+blob `985fd15e9f4a02040eba2fe1c1e194ef4d24a899`, found the exact
+residual comparison above. Root independently checked it in
+`../audits/root_audit_sharp_normalized_clock_literal_source_and_birth_edge.md`.
+The old 4C_L/rho estimate remains a valid weaker estimate for rho>0;
+the earlier wording that a small rho necessarily worsens the collision
+clock is corrected here. No collision or transport identity changed.
+NRC also gives the complete literal source and fixed-positive-noise
+birth-edge inverse legality; ZAF supplies the actual coarse-face bound.
+
+The sharp full actual path moments and exact fixed-dimensional lift
+were already established by NML v2,
+`../../2026-11-13-continuation/notes/sharper_natural_path_moments_and_fixed_dimension_lift.md`,
+blob `4e3c82f3e99140dcb5623cce6f500514d923e758`.
+BCV's later provenance correction credits this antecedent. A dimension
+lift requires rebuilding the full native law; no transformed-law
+projection is used. The unrestricted target remains unresolved.

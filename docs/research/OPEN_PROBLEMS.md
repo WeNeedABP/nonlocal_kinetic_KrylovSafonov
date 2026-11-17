@@ -1,3 +1,16 @@
+# Current obligations after the fifteenth milestone
+
+2026-11-17 05:24:18 UTC; exact target unresolved.
+
+1. Pay the SAME ordinary signed third residual-pressure current after zero ridge. RPT's finite-p bound has exponent 1-2/p<1 and an inverse-noise factor. ARS isolates the exact weighted residual; it is not yet paid.
+2. Complete legal same-prior live-to-original-bit current transfer, then control the immutable current using its actual chronology and the same raw-position coarse/fine faces. Value contraction alone is insufficient.
+3. If using a recent population, pay the literal original-parent source and retain its refit. NRC's covariance-center correction and ZAF's source identity do not supply a sign.
+4. Alternatively obtain a uniform negative determinant/inverse-pressure budget at zero spatial noise, unblurred spread under FVC/FPI/BFT, or native two-color communication. MAL's all-output noisy floor is not any of these premises.
+
+The critical covariance improvement formerly listed first is now proved in MAL. NGB/TPD/PTC/HPG/NML antecedents remain credited. AFP is a literal-source calibration, not an ordinary-pressure impossibility theorem or counterexample to the target.
+
+---
+
 # Current obligations after the fourteenth milestone
 
 2026-11-17 05:08:41 UTC; exact target unresolved.

@@ -1,3 +1,75 @@
+# Fifteenth milestone: exact frozen sources
+
+2026-11-17 05:24:18 UTC; elapsed 9:45:11; exact target unresolved.
+
+### MAL26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/native_multiscale_annular_covariance_and_critical_log_gain.md`, blob `339fb2fb8f461747a991a78c011f0af2b1660066`.
+- Scoped audit/review: `research/2026-11-16-evening-continuation/audits/challenge_audit_multiscale_annular_covariance_and_critical_log_gain.md`, blob `c59ff55b9d0052d7bd876e7d2dd6a9e997825949`.
+- Scope: At EVERY Student position output of the unchanged full natural law, the conditional covariance is at least c Phi_sigma(epsilon)I: Phi=epsilon for sigma<1, epsilon log(1/epsilon) for sigma=1, and epsilon^(2/(1+sigma)) for sigma>1. The proof uses disjoint actual annular events, the SAME affine loss and complete last-large complements. Original colors inherit it. This improves the critical inverse-pressure cost, not the strongest inherited scalar concentration result.
+
+### APD26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/root_all_affine_moments_and_noisy_absolute_transport.md`, blob `9464fb2371314312b9edce900137198606291906`.
+- Scoped audit/review: `research/2026-11-16-evening-continuation/audits/challenge_audit_all_affine_moments_and_noisy_absolute_transport.md`, blob `3d1efd781cf369731ba8b07fca7d0e9ab306b46d`.
+- Scope: For every fixed p>0 and every affine intercept/direction, the same actual noisy conditional p-th loss is bounded below by c Psi_(p,sigma): epsilon^(p/(1+sigma)) below p=1+sigma, epsilon log(1/epsilon) at equality, and epsilon above. The p=1 case gives absolute noisy-position transport coercivity with factor epsilon^(1/(1+sigma)). It is not an exact-X fiber estimate or a paid source trace.
+
+### RFP26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/challenge_fixed_gap_spatial_reward_and_source_pressure_sharpness.md`, blob `f67e67480d9e9815382e05c13ab6a86faa0cd997`.
+- Scoped audit/review: `research/2026-11-16-evening-continuation/audits/root_audit_fixed_gap_source_pressure_sharpness.md`, blob `fc4602cf3b7e628c10e2d1323642a76c4320be92`.
+- Scope: A fixed full natural row and fixed positive future spatial reward gap give literal-source scalar risk of order D^(-d-2sigma), but weighted k-th source pressure of order D^(k-d-2sigma). The ratio diverges as D^k. Terminal and fixed time-averaged spatial rewards are included. This one-color source calibration is not an ordinary-aged-law or target counterexample.
+
+### ZAF26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/native_zero_ridge_affine_risk_and_actual_coarse_coercivity.md`, blob `d2c5c15fb8a85feff665ae64adb598835bb55ad9`.
+- Scoped audit/review: `research/2026-11-16-evening-continuation/audits/challenge_audit_zero_ridge_affine_risk_and_coarse_coercivity.md`, blob `5139841aaf37344d263433e25d5b4bfc46094ea5`.
+- Scope: MAL makes the actual unpenalized affine ledger legal at fixed positive blur and buffered age. Its complete collision has bounded clock 4C_L R+W_U and retained negative feature work. The ONLY ordinary transport is 2 int m E[e A tensor A]:grad b. Original-bit affine risk obeys R_I>=kappa B_I^2/(kappa B_I+M_2/4), and same-prior projection fidelity transfers the value. The literal source remains unsigned.
+
+### NRC26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/fourier_sharp_normalized_regression_clock_and_literal_source.md`, blob `985fd15e9f4a02040eba2fe1c1e194ef4d24a899`.
+- Scoped audit/review: `research/2026-11-16-evening-continuation/audits/root_audit_sharp_normalized_clock_literal_source_and_birth_edge.md`, blob `96718a0a0ccc389ad5ca1cc4345064ced927d157`.
+- Scope: The exact residual comparison E tilde_e^2<=P sharpens NVR's collision clock to 4C_L/(1+rho), uniformly down to rho=0. The full literal source retains own-value refit and the extra current/incoming covariance-center mismatch. A genuine product-birth short-edge proof supplies covariance at least c epsilon I on the entire strip and product-continuation mixtures at fixed epsilon. No pressure or source sign is obtained.
+
+### NVR26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/root_covariance_normalized_velocity_regression_and_exact_pressure_gate.md`, blob `3201ef28484914371134c38004d526e36dec8ffa`.
+- Scoped audit/review: `research/2026-11-16-evening-continuation/audits/fourier_audit_normalized_regression_v2_sharp_clock.md`, blob `d9b2d7726e6300d429a6d49affee523fc816f658`.
+- Scope: The main NVR note is corrected to the stronger NRC clock and no longer says a vanishing covariance penalty necessarily costs 1/rho. Its full collision and three-term transport identities are unchanged; scalar-risk coercivity still degenerates with rho. Version 1 and exact-change review are preserved, with NML's inherited moment/lift provenance explicit.
+
+### RPT26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/fourier_direct_residual_pressure_bound_from_conditional_spread.md`, blob `f0bf7d5c6e34716f4fdc7a4cfe15d82ddf1171b9`.
+- Scoped audit/review: `research/2026-11-16-evening-continuation/audits/root_audit_direct_residual_pressure_bound.md`, blob `5981b9c8d21f59bd2884f38555dceda450ecd5b6`.
+- Scope: The exact current-score projection and MAL give |T|<=C epsilon^(-1)Phi_sigma(epsilon)^(-1/2) R^(1-2/p)(E<V>^p)^(2/p) for one fixed actual p>4 moment. Every conditional fourth moment is retained. This is a legal same-law bound, but its finite-p clock is sublinear/non-Osgood and its noise factor diverges; it does not close propagation.
+
+### ARS26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/native_affine_regression_scores_and_weighted_pressure_remainder.md`, blob `1d6a1b228045c2575974a15936762c43e79e1c7d`.
+- Scoped audit/review: `research/2026-11-16-evening-continuation/audits/fourier_audit_intrinsic_affine_scores_heat_and_weighted_pressure.md`, blob `7baddc887c0cbd39d227f757147bab8d76412d84`.
+- Scope: The zero-ridge optimizer satisfies partial_j F=Pi_aff(e s_j), hence E|grad F|^2<=C epsilon^(-2)R without inverse-Gram loss. The remaining weighted residual is M_e=E[e^2|V-vbar|^2], with |T|<=C epsilon^(-1)sqrt(R M_e). The inherited Gaussian heat identity gives |T|<=eta partial_a R+M_e/(2eta). HPG antecedents are credited; a scoped snapshot rules out a moment-only linear payment.
+
+### AFP26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/challenge_affine_source_residual_pressure_sharpness.md`, blob `4f729c9142cf22278f37aa93cb7effd100c28c0f`.
+- Scoped audit/review: `research/2026-11-16-evening-continuation/audits/root_audit_affine_source_residual_pressure_sharpness.md`, blob `eecbe958b4f68788189aca9875f14265b7ec3e4e`.
+- Scope: At the SAME RFP literal product source with P_*=d+2sigma>4, exact affine risk is of order D^(-P_*), weighted residual of order D^(2-P_*), and retained affine velocity damping at most C D^(-P_*). Thus weighted residual/(risk+damping) diverges at least as D^2, even with finite fourth moments and constant source covariance. This does not transfer to an ordinary positive-age prior or refute a signed-current estimate.
+
+Additional preserved versions/reviews:
+
+- `research/2026-11-16-evening-continuation/versions/native_multiscale_annular_covariance_and_critical_log_gain_v1.md`, blob `4bd95f84378fc3ca3fcc761321a4869808fe7cfd`.
+- `research/2026-11-16-evening-continuation/versions/challenge_audit_multiscale_annular_covariance_and_critical_log_gain_v1.md`, blob `651bc6631484d7c92e117877b7bfc1eef40e55c3`.
+- `research/2026-11-16-evening-continuation/audits/fourier_audit_multiscale_annular_covariance_and_log_gain.md`, blob `e4d7a5ff54cbd3a5cc73ad3f56fe06fbe0a12d0d`.
+- `research/2026-11-16-evening-continuation/audits/fourier_audit_multiscale_annular_covariance_v2_provenance.md`, blob `783095089fc0aae8b928aa37bd4250d36a04e2ee`.
+- `research/2026-11-16-evening-continuation/versions/challenge_fixed_gap_spatial_reward_and_source_pressure_sharpness_v1.md`, blob `5624e72c0f8a2696339923381add1ea96ef8536c`.
+- `research/2026-11-16-evening-continuation/versions/native_zero_ridge_affine_risk_and_actual_coarse_coercivity_v1.md`, blob `51a517d86d991baa83b906d04fffd87f8e8bebbe`.
+- `research/2026-11-16-evening-continuation/versions/root_covariance_normalized_velocity_regression_and_exact_pressure_gate_v1.md`, blob `9076534d2c74641282dcd294fae3d4d1a6f0c625`.
+- `research/2026-11-16-evening-continuation/versions/native_affine_regression_scores_and_weighted_pressure_remainder_v1.md`, blob `7833f74d641a99d24efd692172156f448bfe82c0`.
+- `research/2026-11-16-evening-continuation/versions/fourier_audit_intrinsic_affine_scores_heat_and_weighted_pressure_v1.md`, blob `fd3df665bbd1a286e4111877d3a2c36d3b1e3db5`.
+
+---
+
 # Fourteenth milestone: exact frozen sources
 
 2026-11-17 05:08:41 UTC; elapsed 9:29:34; exact target unresolved.

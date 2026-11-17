@@ -1,0 +1,184 @@
+{
+  "publication": 14,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "main",
+  "parent": "6c498b14e448eb66bb2cdaddd5456033c74cbbed",
+  "commit": "834cbb66f77ae0a2584f6741ee90dcbe8644adc9",
+  "tree": "9b97c789378d0c003517d833651391671daca056",
+  "verified_at": "2026-11-17 05:09:16 UTC",
+  "total_paths": 7433,
+  "modified": [
+    "README.md",
+    "SUMMARY.md",
+    "checkpoint.md",
+    "docs/research/APPROACHES.md",
+    "docs/research/CURRENT_STATE.md",
+    "docs/research/OPEN_PROBLEMS.md",
+    "research/2026-11-16-evening-continuation/README.md",
+    "research/2026-11-16-evening-continuation/SOURCE_INDEX.md",
+    "research/2026-11-16-evening-continuation/notes/fourier_full_natural_row_determinant_pressure_and_ridge_defect.md",
+    "research/2026-11-16-evening-continuation/notes/native_logarithmic_moment_entropy_and_sixth_moment_flux.md"
+  ],
+  "added": [
+    "research/2026-11-16-evening-continuation/notes/native_last_large_mark_conditional_velocity_spread.md",
+    "research/2026-11-16-evening-continuation/audits/challenge_audit_last_large_mark_intrinsic_conditional_spread.md",
+    "research/2026-11-16-evening-continuation/notes/challenge_recent_affine_source_correction_and_parent_flux.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_recent_affine_source_and_parent_flux.md",
+    "research/2026-11-16-evening-continuation/notes/native_log_pressure_endpoint_cutoff_and_smoothing_power.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_log_pressure_endpoint_and_smoothing_power.md",
+    "research/2026-11-16-evening-continuation/notes/fourier_subunit_determinant_entropy_and_optimized_noise_band.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_subunit_entropy_and_noise_band_budget.md",
+    "research/2026-11-16-evening-continuation/notes/root_true_reset_inverse_covariance_and_joint_chi_square.md",
+    "research/2026-11-16-evening-continuation/audits/challenge_audit_true_reset_inverse_covariance_and_joint_chi_square.md",
+    "research/2026-11-16-evening-continuation/audits/root_rebind_full_natural_entropy_stable_reference.md",
+    "research/2026-11-16-evening-continuation/audits/fourier_audit_logarithmic_moment_entropy_v2_stable_reference.md",
+    "research/2026-11-16-evening-continuation/versions/root_true_reset_inverse_covariance_and_joint_chi_square_v1.md",
+    "research/2026-11-16-evening-continuation/versions/challenge_audit_true_reset_inverse_covariance_and_joint_chi_square_v1.md",
+    "research/2026-11-16-evening-continuation/versions/fourier_full_natural_row_determinant_pressure_and_ridge_defect_v1.md",
+    "research/2026-11-16-evening-continuation/versions/native_logarithmic_moment_entropy_and_sixth_moment_flux_v1.md",
+    "research/2026-11-16-evening-continuation/versions/native_last_large_mark_conditional_velocity_spread_v1.md",
+    "research/2026-11-16-evening-continuation/versions/challenge_audit_last_large_mark_intrinsic_conditional_spread_v1.md",
+    "research/2026-11-16-evening-continuation/audits/fourier_audit_last_large_mark_conditional_velocity_spread.md",
+    "research/2026-11-16-evening-continuation/audits/fourier_audit_last_large_mark_v2_provenance_and_color_mixture.md",
+    "research/2026-11-16-evening-continuation/outputs/publication_13.json"
+  ],
+  "deleted": [],
+  "unexpected": [],
+  "payload": [
+    {
+      "path": "README.md",
+      "sha": "517efbbd7753a567c66285f831a462f4df5eaaa8",
+      "bytes": 6634
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "6c17878c719dcec6305219b0e8405debd9cc8688",
+      "bytes": 152818
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "2f14098688a8469214ee9545e82d33b802a6f20a",
+      "bytes": 58123
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "sha": "f01879f921be5bf3f3a470b793d5bccff6c246a9",
+      "bytes": 57634
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "sha": "b0e3fb85d2f9204d1a90d945a4a522fc90f6bdc4",
+      "bytes": 97824
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "sha": "cdc3253745e5ede84cdeb62413344c5d422b531a",
+      "bytes": 56150
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/README.md",
+      "sha": "a3b3c6b66eda96438dc25c8c4890ace66c48f7e7",
+      "bytes": 31860
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/SOURCE_INDEX.md",
+      "sha": "2c7e76ce4bf9c055a17b85186fa79c7caa822d72",
+      "bytes": 160906
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_last_large_mark_conditional_velocity_spread.md",
+      "sha": "0122ccf44a308c0f833da3ceb8aa4bbbf0fd6cf9"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/challenge_audit_last_large_mark_intrinsic_conditional_spread.md",
+      "sha": "ae4e863ed525c53dce676b7b3da527326154c10d"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_recent_affine_source_correction_and_parent_flux.md",
+      "sha": "bca258a682fed7d41472e77654f7ca06d38ce27c"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_recent_affine_source_and_parent_flux.md",
+      "sha": "916f5ade96f4c4007dc954a6bfd2f11e5169e4dc"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_log_pressure_endpoint_cutoff_and_smoothing_power.md",
+      "sha": "27c4f6f8b47ea5ab0afc9c5dfabb71cbbfb36aac"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_log_pressure_endpoint_and_smoothing_power.md",
+      "sha": "ff38b8664b489fbf4996b3c2415a9466267c8dae"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_subunit_determinant_entropy_and_optimized_noise_band.md",
+      "sha": "aeeb8c9a16962b33ba3f7f5910300f9e21757a11"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_subunit_entropy_and_noise_band_budget.md",
+      "sha": "7bd4f2640c76eecfa98187c53f2cba8033484975"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/root_true_reset_inverse_covariance_and_joint_chi_square.md",
+      "sha": "cfadade980cda049c7476be1e81c34a38b7079bf"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/challenge_audit_true_reset_inverse_covariance_and_joint_chi_square.md",
+      "sha": "99dd5f336a02f6023c1d393e74a33ad65b6560de"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_full_natural_row_determinant_pressure_and_ridge_defect.md",
+      "sha": "1d9511906b8095b536f55a7a3b620685c9b53f1a"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_rebind_full_natural_entropy_stable_reference.md",
+      "sha": "b2bd68dc543decb43796d69195c4df9fb8bc634c"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_logarithmic_moment_entropy_and_sixth_moment_flux.md",
+      "sha": "03c2bd70dafe632c1c60de78351309e3356ac12a"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/fourier_audit_logarithmic_moment_entropy_v2_stable_reference.md",
+      "sha": "cf9dd0900d0551d66d0309f178ee5282066985c6"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/root_true_reset_inverse_covariance_and_joint_chi_square_v1.md",
+      "sha": "fc5e1223aa0cfe5aa211609131fdb15df498462e"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/challenge_audit_true_reset_inverse_covariance_and_joint_chi_square_v1.md",
+      "sha": "b3ea8b45dcb98db95943cdd7b6353452d5252475"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/fourier_full_natural_row_determinant_pressure_and_ridge_defect_v1.md",
+      "sha": "75b33d8e8b1f2a0f8e560e155166d711ee565f85"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/native_logarithmic_moment_entropy_and_sixth_moment_flux_v1.md",
+      "sha": "bb113fa22cfe94e868ed373b4f28402794f4f984"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/native_last_large_mark_conditional_velocity_spread_v1.md",
+      "sha": "a4341c08368736863914673768b56cbe1d6b408a"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/challenge_audit_last_large_mark_intrinsic_conditional_spread_v1.md",
+      "sha": "a1c62ff5ac42c6e0d377b550fe0f44538fcad4cf"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/fourier_audit_last_large_mark_conditional_velocity_spread.md",
+      "sha": "c40af7e3809d6893c7e5f3b6e03eeb3dffb03697"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/fourier_audit_last_large_mark_v2_provenance_and_color_mixture.md",
+      "sha": "cf31c1b80bf42db6d327fb801689a5a6395e7100"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_13.json",
+      "sha": "1ff2ea7f801babcfa5ad0f44002375ca4a2bb215",
+      "bytes": 13262
+    }
+  ],
+  "status": "Pushed; complete remote tree, all payload blobs, exact parent and branch ref verified.",
+  "local_sync": "Unavailable after runtime disconnection; last synchronized local head was d985a5f9d41ee30190372994aa2f92cd69b373be. No claim of later local index synchronization."
+}

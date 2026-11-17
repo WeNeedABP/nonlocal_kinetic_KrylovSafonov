@@ -1,8 +1,8 @@
 # Research checkpoint — active evening continuation, 16 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
-10-hour window is ACTIVE. Thirteen reviewed bundles were published and
-verified; a fourteenth mathematical milestone is being preserved. This is
+10-hour window is ACTIVE. Fourteen reviewed bundles were published and
+verified; a fifteenth mathematical milestone is being preserved. This is
 not a claim that the budget elapsed or that the target is resolved.
 
 ## Execution, repository and preservation
@@ -22,7 +22,7 @@ not a claim that the budget elapsed or that the target is resolved.
 - Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
 - This newly authorized ten-hour window governs residual four-hour wording.
   Keep this deadline fixed across resumptions of THIS run.
-- Latest observed clock: **2026-11-17 05:08:41 UTC**, elapsed **9:29:34**.
+- Latest observed clock: **2026-11-17 05:24:18 UTC**, elapsed **9:45:11**.
   This is measured wall time, not a claim of ten hours or active CPU time.
 - The local runtime became unavailable after the 03:33:51 worker clock;
   exec recovery failed after 45 seconds. Root confirmed at 03:35:03 that
@@ -106,7 +106,12 @@ not a claim that the budget elapsed or that the target is resolved.
   c486c08b0249d586a92be0f9a51436e4cacbec14; all 7,412 remote paths
   checked, ten intended changes and 34 additions, no deletions.
   Receipt: research/2026-11-16-evening-continuation/outputs/publication_13.json.
-  Fourteenth publication is pending at these checkpoint bytes.
+  Fourteenth publication was verified at 05:09:16 UTC:
+  834cbb66f77ae0a2584f6741ee90dcbe8644adc9, tree
+  9b97c789378d0c003517d833651391671daca056; all 7,433 remote paths
+  checked, ten intended changes and 21 additions, no deletions.
+  Receipt: research/2026-11-16-evening-continuation/outputs/publication_14.json.
+  Fifteenth publication is pending at these checkpoint bytes.
 
 ## Exact authority and contract
 
@@ -618,72 +623,77 @@ or external expert certification.
 - **NME26 v2:** Notation-only clarification: Q is the multiplier relative to nu_d(dw)=|w|^(-d-sigma)dw. The full v1 ledger and separate original audit are unchanged and preserved.
 - **LME26 v2:** Notation-only clarification of the full stable reference measure, with exact byte-comparison audit rebind. The direct log entropy, sixth-moment flux payment and explicit zero-noise limitation are unchanged.
 
-## Recovered antecedent and exact novelty boundary
-
-The complete inherited NGB and its audit were reread:
-research/2026-10-30-window/scalar_noisy_position_arbitrary_hyperplane_bound.md,
-4c9f15064d9f5327c4c54b5ef6d42d48163d9508; audit
-ad783134549d53c8547075a473b10928f28cbc21.
-It already proves the intrinsic noisy-position velocity scale for the
-ORIGINAL even law with a Gaussian observation, a stopped covariance
-bad-set tail, and lower-exponent compensated-integrability smoothing.
-Positive sigma>1 small-ball powers already follow in that stopped scope.
-KCS's stronger every-output UNSTOPPED NATURAL floor, Student observation,
-full last-mark coverage and strong 1+1/d exponent are the current additions.
-The intrinsic scale itself is not a new discovery of this window.
-
-The inherited FVC/FPI/BFT exact-fiber conditions were also checked.
-They require unblurred conditional spread, or a scale-independent
-bad-fiber mass estimate. KCS's vanishing noisy-observation floor does
-not silently supply those premises.
-
-## Current mathematical action
-
-The complete physical last-large-mark proof is now checked.
-A multiscale variant is being tested at the critical order sigma=1:
-combine disjoint actual one-annular-jump events and use the SAME
-affine loss to pay their complementary last-large components.
-Only a frozen proof and separate audit may upgrade the currently
-published critical bound. Preserve full parents, killed suffixes,
-all receivers and the exact overlap/disjointness argument.
-
-The broader remaining gate is still a uniform zero-noise determinant
-budget or a signed native source/communication estimate. RPS proves
-that improved recent conditioning and even a coercive zero-ridge
-correction can leave the ordinary-parent flux exactly unchanged.
+## Fifteenth mathematical milestone
 
 
-## Active obligations and concrete actions
+Target v1 remains **UNRESOLVED**. Fixed deadline: **2026-11-17 05:39:07 UTC**.
+Fourteen bundles are pushed through 834cbb66f77ae0a2584f6741ee90dcbe8644adc9;
+all 7,433 remote paths were verified at 05:09:16 UTC.
+Observed preservation clock: **2026-11-17 05:24:18 UTC**, elapsed **9:45:11**.
+The fifteenth publication is pending at these frozen bytes.
+Research continues through the available GitHub tools after local runtime loss.
 
-1. **Native terminal information:** derive a same-law estimate using actual
-   Bellman work and source chronology for LBE15/HEB7, or a quantitatively
-   adequate actual spatial decoder fidelity. Scalar cap-only repair is
-   parked by SAO; SPH does not reopen it.
-2. **Full versus colored information:** LMS26 has now paid the full latent
-   current with an explicit deficit. A binary subtraction is not justified
-   by that inequality; BIP/BIS give exact snapshot obstructions. Use actual
-   Bellman/source chronology for any proposed extra cancellation.
-3. **Actual spatial communication:** use IFC/BVO only on their actual laws.
-   Seek a native-paid noisy decoder rate beating the polynomial overlap;
-   existing C/z fidelity at epsilon=e^(-z) does not imply that rate.
-4. **General contrast:** RLC's residual smallness is the remaining assumption
-   in its block contraction. Repeating that perturbative argument at full
-   discrepancy does not close it.
+These nine proof/correction records have scoped written audits. MAL has
+two separate full reconstructions and provenance rebinds. CHECKED means
+internal written mathematical review, not formal verification or external
+expert certification. Shared derivations and author involvement are disclosed.
 
-NEXT_ACTION: pay the remaining centered-pressure transport in LTA14/NVR17,
-or the same-law NRT common-moment commutator, retaining actual native field,
-current optimizer and raw-position coarse/fine faces. Full collision is
-paid; LTA also absorbs its two leading transport terms when rho/epsilon
-is bounded. PWW pays polynomial factors on ordinary physical work, not a
-conditional pressure or independent receiving trace. SXC gives compact
-near-extreme source crossings with full receivers and an explicit rejected-
-birth sink, but no spatial communication sign. Test whether full native
-chronology supplies that missing pairing. Every moving-width/ridge term
-remains. Continue through GitHub to fixed deadline 05:39:07 UTC.
+- **MAL26 v2:** At EVERY Student position output of the unchanged full natural law, the conditional covariance is at least c Phi_sigma(epsilon)I: Phi=epsilon for sigma<1, epsilon log(1/epsilon) for sigma=1, and epsilon^(2/(1+sigma)) for sigma>1. The proof uses disjoint actual annular events, the SAME affine loss and complete last-large complements. Original colors inherit it. This improves the critical inverse-pressure cost, not the strongest inherited scalar concentration result.
+- **APD26:** For every fixed p>0 and every affine intercept/direction, the same actual noisy conditional p-th loss is bounded below by c Psi_(p,sigma): epsilon^(p/(1+sigma)) below p=1+sigma, epsilon log(1/epsilon) at equality, and epsilon above. The p=1 case gives absolute noisy-position transport coercivity with factor epsilon^(1/(1+sigma)). It is not an exact-X fiber estimate or a paid source trace.
+- **RFP26 v2:** A fixed full natural row and fixed positive future spatial reward gap give literal-source scalar risk of order D^(-d-2sigma), but weighted k-th source pressure of order D^(k-d-2sigma). The ratio diverges as D^k. Terminal and fixed time-averaged spatial rewards are included. This one-color source calibration is not an ordinary-aged-law or target counterexample.
+- **ZAF26 v2:** MAL makes the actual unpenalized affine ledger legal at fixed positive blur and buffered age. Its complete collision has bounded clock 4C_L R+W_U and retained negative feature work. The ONLY ordinary transport is 2 int m E[e A tensor A]:grad b. Original-bit affine risk obeys R_I>=kappa B_I^2/(kappa B_I+M_2/4), and same-prior projection fidelity transfers the value. The literal source remains unsigned.
+- **NRC26:** The exact residual comparison E tilde_e^2<=P sharpens NVR's collision clock to 4C_L/(1+rho), uniformly down to rho=0. The full literal source retains own-value refit and the extra current/incoming covariance-center mismatch. A genuine product-birth short-edge proof supplies covariance at least c epsilon I on the entire strip and product-continuation mixtures at fixed epsilon. No pressure or source sign is obtained.
+- **NVR26 v2:** The main NVR note is corrected to the stronger NRC clock and no longer says a vanishing covariance penalty necessarily costs 1/rho. Its full collision and three-term transport identities are unchanged; scalar-risk coercivity still degenerates with rho. Version 1 and exact-change review are preserved, with NML's inherited moment/lift provenance explicit.
+- **RPT26:** The exact current-score projection and MAL give |T|<=C epsilon^(-1)Phi_sigma(epsilon)^(-1/2) R^(1-2/p)(E<V>^p)^(2/p) for one fixed actual p>4 moment. Every conditional fourth moment is retained. This is a legal same-law bound, but its finite-p clock is sublinear/non-Osgood and its noise factor diverges; it does not close propagation.
+- **ARS26 v2:** The zero-ridge optimizer satisfies partial_j F=Pi_aff(e s_j), hence E|grad F|^2<=C epsilon^(-2)R without inverse-Gram loss. The remaining weighted residual is M_e=E[e^2|V-vbar|^2], with |T|<=C epsilon^(-1)sqrt(R M_e). The inherited Gaussian heat identity gives |T|<=eta partial_a R+M_e/(2eta). HPG antecedents are credited; a scoped snapshot rules out a moment-only linear payment.
+- **AFP26:** At the SAME RFP literal product source with P_*=d+2sigma>4, exact affine risk is of order D^(-P_*), weighted residual of order D^(2-P_*), and retained affine velocity damping at most C D^(-P_*). Thus weighted residual/(risk+damping) diverges at least as D^2, even with finite fourth moments and constant source covariance. This does not transfer to an ordinary positive-age prior or refute a signed-current estimate.
 
-ALTERNATIVE_ACTION: an actual common-output communication estimate at
-arbitrary contrast. Preserve all partial results and explicit obstructions.
-The target remains unresolved; publication does not end this active window.
+The target-facing pressure, literal old-parent source and observation
+endpoint obligations remain. A positive noisy covariance floor is not an
+unblurred fiber floor. NGB already supplied the intrinsic scale, NML the
+sharp actual moments/lift, TPD/PTC stronger scalar concentration in relevant
+regimes, and HPG the generic affine heat identity. Those antecedents are
+explicitly credited. No general density or native communication follows.
+
+
+## Current mathematical action and exact remaining obligations
+
+The critical multiscale last-mark argument is complete and audited:
+MAL supplies the epsilon log(1/epsilon) covariance floor at sigma=1.
+Its per-color statement supports ZAF's zero-ridge coarse-face bound.
+NRC supplies a bounded full collision clock all the way to zero
+covariance penalty and a legal fixed-noise genuine product-birth edge.
+
+The ordinary signed residual-pressure current is still
+
+    T_U=2 int m E_y[e (V-vbar) tensor (V-vbar)]:grad_y b.
+
+ARS identifies its exact residual-score derivative. RPT's absolute
+finite-moment bound is sublinear and does not close propagation.
+AFP rules out one generic linear weighted-residual payment at the
+literal source; it does not establish a failure for an evolved
+ordinary prior or a signed-current estimate.
+
+NEXT_ACTION: quantify SAME-prior live-to-original-bit pressure transfer
+at zero ridge using MAL's floor and the exact score projection. Then
+estimate the immutable ordinary signed current using its actual
+birth/reward chronology. Keep all raw-observation faces and any moving
+noise derivative. A recent formulation additionally retains the exact
+original-parent source (R_nu-R_B-refit)/h, not a favorable substitute.
+
+ALTERNATIVE_ACTION: prove a uniform inverse/negative determinant budget
+as spatial noise vanishes, or an actual two-color communication bound.
+FVC/FPI/BFT require unblurred spread; the vanishing noisy floor does not
+supply it. Earlier JSG14, full-generator stopping/fence and fresh-trace
+gates retain their exact hypotheses, complete tails and endpoint order.
+
+Provenance checked in full: NGB already contained the intrinsic scale;
+NML the actual path moment range and fixed-dimensional lift; TPD/PTC
+stronger scalar concentration in relevant regimes; HPG the generic
+affine heat/Fisher identity. A fixed dimension lift rebuilds the whole
+native law. None permits a transformed-law projection or an exact-X
+posterior identification. Keep the fixed deadline 05:39:07 UTC.
+Publication is preservation, not a stopping point in this active window.
 
 ## Exact target — unchanged
 

@@ -5,93 +5,75 @@ to 17 November 2026 05:39:07 UTC.**
 
 ## Problem and navigation
 
-Prove or refute uniform interior Euclidean Holder regularity for bounded
-classical kinetic equations with measurable, increment-even,
-stable-comparable velocity kernels. The [complete target](docs/research/TARGET.md)
-comes from [launch_message.txt](launch_message.txt) and is retained exactly
-in the [checkpoint](checkpoint.md). Each fixed tuple must admit some
-positive exponent. Full tails and the exact classical hypotheses remain.
+Prove or refute interior Euclidean Holder regularity for bounded classical
+kinetic equations with arbitrary measurable, increment-even,
+stable-comparable velocity kernels. Every fixed (d,s,lambda,Lambda) must
+admit some positive exponent and finite uniform constant. The
+[complete statement](docs/research/TARGET.md), from
+[launch_message.txt](launch_message.txt), is retained exactly in the
+[checkpoint](checkpoint.md).
 
-| File | Purpose |
+| File | Contents |
 |---|---|
-| [Checkpoint](checkpoint.md) | Exact target, fixed deadline and publication state |
-| [Current state](docs/research/CURRENT_STATE.md) | Findings, qualifications and current gate |
-| [Source index](research/2026-11-16-evening-continuation/SOURCE_INDEX.md) | Frozen proofs, versions and scoped audits |
-| [Summary](SUMMARY.md) | Current and inherited results |
-| [Approach ledger](docs/research/APPROACHES.md) | Failed or parked routes and reopening conditions |
+| [Current state](docs/research/CURRENT_STATE.md) | Supported results and precise remaining gates |
+| [Source index](research/2026-11-16-evening-continuation/SOURCE_INDEX.md) | Frozen proofs, versions, dependencies and written audits |
+| [Summary](SUMMARY.md) | Current and inherited findings |
+| [Approaches](docs/research/APPROACHES.md) | Parked routes and conditions for reopening |
 
 ## Strongest supported results
 
-**Proper-class Holder theorems:** the inherited
-[contrast-dependent near-local band](research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md),
-arbitrary contrast [without position dependence](research/legacy-root/notes/undated/spatially_homogeneous_holder.md),
-[small relative contrast](research/legacy-root/notes/undated/small_contrast_holder.md),
-[controlled logarithmic defect](research/2026-10-28-window/reset_trace_augmented_scalar_viscosity_holder.md),
+Inherited proper-class Holder theorems cover the
+[near-local band](research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md),
+[position-independent rows](research/legacy-root/notes/undated/spatially_homogeneous_holder.md),
+[small contrast](research/legacy-root/notes/undated/small_contrast_holder.md),
+[controlled log defect](research/2026-10-28-window/reset_trace_augmented_scalar_viscosity_holder.md),
 and [small residual Levy budget](research/2026-11-16-evening-continuation/notes/fourier_residual_levy_budget_holder.md).
-The [stationary one-position-coordinate theorem](research/2026-10-28-window/planar_stationary_holder_all_velocity_dimensions.md)
-covers every velocity dimension. These do not cover the unrestricted target.
+They do not cover the unrestricted target.
 
-**Inherited actual-law input:**
+**Actual conditional spread:** [MAL](research/2026-11-16-evening-continuation/notes/native_multiscale_annular_covariance_and_critical_log_gain.md)
+proves, at EVERY Student position output of the full natural law,
+Cov(V|X+epsilon Z)>=c Phi_sigma(epsilon)I, where sigma=2s and
+
+| Order | Phi_sigma(epsilon) |
+|---|---|
+| sigma<1 | epsilon |
+| sigma=1 | epsilon log(1/epsilon) |
+| sigma>1 | epsilon^(2/(1+sigma)) |
+
+The moment and positive-age hypotheses remain explicit; original colors
+inherit the floor. [APD](research/2026-11-16-evening-continuation/notes/root_all_affine_moments_and_noisy_absolute_transport.md)
+extends the argument to every positive affine moment. The intrinsic scale
+was already in [NGB](research/2026-10-30-window/scalar_noisy_position_arbitrary_hyperplane_bound.md);
+[TPD](research/2026-11-16-evening-continuation/notes/root_explicit_actual_terminal_power_and_near_constant_dimension.md)
+and its PTC antecedent give stronger scalar concentration in relevant regimes.
+
+**Unpenalized affine prediction:** [ZAF](research/2026-11-16-evening-continuation/notes/native_zero_ridge_affine_risk_and_actual_coarse_coercivity.md)
+gives fixed-noise legality, quantitative original-bit coarse coercivity and
+an exact ordinary ledger. [NRC](research/2026-11-16-evening-continuation/notes/fourier_sharp_normalized_regression_clock_and_literal_source.md)
+removes an unnecessary 1/rho collision loss and retains the literal source.
+The sole zero-penalty transport is a signed residual third-pressure current.
+
+**Moment entropy:** [LME](research/2026-11-16-evening-continuation/notes/native_logarithmic_moment_entropy_and_sixth_moment_flux.md)
+pays logarithmic third-pressure flux with an actual sixth moment uniformly
+in observation widths. [NPB](research/2026-11-16-evening-continuation/notes/fourier_full_natural_positive_determinant_budget.md)
+gives the positive determinant budget. The uniform negative budget at
+vanishing spatial noise is still missing.
 [NML](research/2026-11-13-continuation/notes/sharper_natural_path_moments_and_fixed_dimension_lift.md)
-already proves sharp full path/count moments below d+2sigma and the exact
-fixed-dimensional target lift. Any lift rebuilds the full native law.
-Earlier current-window moment summaries are corrected by BCV/PWW v3.
+already supplies the sharp actual moments and fixed-dimensional full rebuild.
 
-**Actual conditional velocity spread:**
-[KCS](research/2026-11-16-evening-continuation/notes/native_last_large_mark_conditional_velocity_spread.md)
-proves an every-output covariance floor c epsilon^(2/(1+sigma))I
-for the complete ordinary natural law under Student position noise.
-It retains all last-large receivers and pays the no-large remainder.
-Original colors and immutable Brier mixtures inherit the floor.
-With the positive tensor budget, it gives strong exponent 1+1/d and
-spatial ball power d(sigma-1)/[(d+1)(sigma+1)] for sigma>1.
-The [older NGB](research/2026-10-30-window/scalar_noisy_position_arbitrary_hyperplane_bound.md)
-already contained the intrinsic scale and weaker stopped original-law
-estimates; that antecedent is credited.
+## Bottleneck and next action
 
-**Full moment entropy:**
-[NME](research/2026-11-16-evening-continuation/notes/fourier_full_natural_row_determinant_pressure_and_ridge_defect.md)
-retains the natural drift, full jumps, positive inverse-pressure
-production and exact ridge compression.
-[LME](research/2026-11-16-evening-continuation/notes/native_logarithmic_moment_entropy_and_sixth_moment_flux.md)
-pays its logarithmic third-pressure flux with an actual sixth moment,
-uniformly in observation widths. [RIP](research/2026-11-16-evening-continuation/notes/root_ridge_compression_absorption_by_inverse_pressure_production.md)
-absorbs ridge compression using the same production.
-[NPB](research/2026-11-16-evening-continuation/notes/fourier_full_natural_positive_determinant_budget.md)
-proves the positive determinant budget using Serre's checked measure theorem.
-The negative budget at vanishing spatial noise remains conditional.
+[RPT](research/2026-11-16-evening-continuation/notes/fourier_direct_residual_pressure_bound_from_conditional_spread.md)
+bounds the remaining current by a sublinear risk clock with an inverse-noise
+loss. [ARS](research/2026-11-16-evening-continuation/notes/native_affine_regression_scores_and_weighted_pressure_remainder.md)
+isolates its weighted residual. [AFP](research/2026-11-16-evening-continuation/notes/challenge_affine_source_residual_pressure_sharpness.md)
+proves that a proposed linear payment fails even at an actual fixed-gap
+product source; this is not an ordinary-current or target counterexample.
 
-**Same-law prediction and recent conditioning:**
-[NVR](research/2026-11-16-evening-continuation/notes/root_covariance_normalized_velocity_regression_and_exact_pressure_gate.md),
-[URM](research/2026-11-16-evening-continuation/notes/fourier_uniform_ridge_mixture_and_exact_pressure_current.md)
-and [VSR](research/2026-11-16-evening-continuation/notes/native_velocity_sobolev_regression_and_two_penalty_currents.md)
-give risk-comparable potentials and complete collision ledgers, with
-their remaining transport written exactly.
-[HPG](research/2026-11-16-evening-continuation/notes/challenge_gaussian_regression_pressure_geometry_and_fifth_flux.md)
-gives the positive regression heat metric;
-[CVW](research/2026-11-16-evening-continuation/notes/challenge_compact_velocity_weight_and_full_native_risk.md)
-gives compact weighted pressure without high-moment assumptions.
-[RPO](research/2026-11-16-evening-continuation/notes/challenge_every_output_recent_conditional_velocity_moments.md)
-gives an every-output recent covariance lower floor and, for sigma>1,
-a vanishing linear-risk transport clock under its explicit scale hierarchy.
-Its ordinary-parent source remains open.
-
-## Parked routes and next action
-
-Generic phase-density arguments are unavailable: inherited actual examples
-have singular full-phase occupation. [OPJ](research/2026-11-16-evening-continuation/notes/fourier_old_parent_flux_and_signed_recent_source_primitive.md)
-and the current source audits retain the old-parent flux. Positive critical transport clocks,
-small source primitives and canceled fresh curvature do not close
-communication. Velocity-terminal shrinking-time write examples do not
-refute the fixed-gap spatial target.
-
-The next action is to test a multiscale physical-last-mark improvement
-at sigma=1 with an exact disjoint-event ledger. [TRP](research/2026-11-16-evening-continuation/notes/root_true_reset_inverse_covariance_and_joint_chi_square.md)
-already gives the critical C/epsilon inverse-pressure cost by true-reset
-components and joint chi-square. [EPG](research/2026-11-16-evening-continuation/notes/native_log_pressure_endpoint_cutoff_and_smoothing_power.md)
-and [QUD](research/2026-11-16-evening-continuation/notes/fourier_subunit_determinant_entropy_and_optimized_noise_band.md)
-quantify the remaining noise losses in entropy approaches.
-A uniform zero-noise budget or signed ordinary-parent source estimate
-is still needed. [RPS](research/2026-11-16-evening-continuation/notes/challenge_recent_affine_source_correction_and_parent_flux.md)
-shows that a coercive recent affine correction can leave that parent
-flux unchanged. JSG14, stopping communication and fresh-trace gates remain open.
+Next: use actual ordinary birth/reward chronology to control the SIGNED
+residual-pressure current, transferring live to immutable targets only
+under the same current prior. If using recent populations, retain and pay
+the original-parent source. Exact-X fiber spread, native communication and
+uniform zero-noise determinant control remain open. Generic phase-density
+arguments, critical positive clocks, or a small recent-source primitive
+do not supply those missing conclusions.
