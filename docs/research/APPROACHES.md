@@ -1,3 +1,29 @@
+# Current route decisions — 17 November milestone two
+
+The exact target remains unresolved.
+
+- Continue the full focal current from APF's positive-aged literal source.
+  A positive source face does not pay propagation or alter its source term.
+- Keep PJD/PJF's exact pressure-plus-damping payment. Its bounded physical
+  clock is useful, but the remaining Student tail power is a real cost.
+- Keep SEE/SPB observation identities and BND's boundary debit. Do not impose
+  a reflecting zero-noise boundary or drop a profile-index endpoint.
+- Use BAM's birth-anchor cancellation for conditional moments. Do not
+  reintroduce CND v1's false compact first-source assertion. Corrected
+  CND v2 uses the actual low-order spatial tail; the source stays unchanged.
+- Test CWG's independently reviewed spatially segregated common-row limit. Open-set reachability alone does not exclude Borel segregation.
+- SLO's direct slope pairing recovers the existing affine ledger; a new
+  functional must retain genuinely additional covariance/score information.
+- The local ABP paper and finite-factorization nonlocal entropy theorem
+  were checked again. Their finite coefficient-information budget is not
+  available for an arbitrary measurable mark-dependent row. The existing
+  mark-diagonal obstruction remains; no unrestricted entropy claim follows.
+
+## Historical route ledger below
+
+Earlier material and failed probes are preserved with their original
+hypotheses. New reviewed statements above supersede only the named gates.
+
 # 17 November morning method update
 
 The NEW authorized window is 08:04:46–18:04:46 UTC; target v1 unresolved.

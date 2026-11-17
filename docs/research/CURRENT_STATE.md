@@ -1,3 +1,70 @@
+# Second mathematical milestone — 17 November 2026
+
+**Target v1 UNRESOLVED. The authorized ten-hour window remains ACTIVE.**
+Start 08:04:46 UTC; fixed deadline 18:04:46 UTC.
+Observed milestone clock: 09:18:45 UTC (elapsed 1 h 13 m 59 s).
+First bundle is pushed to main at `d4aceb26772b78990e437fdadfaac641ce2250bd`;
+its complete recursive tree was checked against all initial paths.
+This next snapshot is being assembled; no future publication is presumed.
+
+## Reviewed mathematical advances
+
+- **PCM27:** a Student marginal and conditional total covariance retain
+  the FULL ambient velocity covariance under partial position observation.
+- **BAM27:** anchored numerator/denominator comparisons give uniform
+  original-color conditional moments without any spatial birth moment.
+  The anchor is integrated before division; it is not revealed.
+- **CND27 v2:** the fixed-dimensional lift has a common cylindrical native
+  decoder with unchanged original source/count weights. Version 1 had an
+  unsupported compact-source premise; the audit found it and v2 uses the
+  actual small-order spatial tightness. The original source need not change.
+- **PJD27/PJF27:** projected pressure is bounded by A_epsilon R+B_epsilon J,
+  where B_epsilon=C epsilon^(-4b/p_*), with no inverse covariance loss.
+  An explicit shrinking-noise schedule pays this with retained damping.
+  The physical clock is bounded; the Student tail-power cost remains.
+- **SEE27/SPB27:** exact Student extension energy, identified zero/infinite
+  observation endpoints, profile mixtures and refits. Every boundary and
+  profile-index flux is retained.
+- **BND27:** the paid scalar Bessel supersolution has an adverse lower-noise
+  normal flux. A genuine product-edge observation example proves that
+  interior positivity and PFF-type fine decay do not remove it.
+- **CCA27 v2:** weak spatial tightness plus a velocity moment p>2 suffice
+  for the compact-core affine lower risk. Its OGC corollary keeps its
+  original stronger hypotheses.
+- **APF27:** actual annular evolution gives spatial covariance at positive
+  age; the literal product source then has a nonvanishing focal affine
+  risk even as additional observation noise vanishes. Full source/birth
+  weights are retained. Its focal propagation is still open.
+- **RJF27:** the absolute joint current is o(risk) throughout ORD's allowed
+  Student-profile range, on that exact q=1 one-color family.
+- **RLT27:** the exact reset-count likelihood threshold improves the
+  bounded-error transfer calculation, but does not supply a final-flight
+  strong trace.
+
+Exact sources, scopes and matching reviews are in the current SOURCE_INDEX.
+These are internal written reconstructions, not formal certification.
+
+## Current reductions and exact obligations
+
+**CWG27 v2** has passed its independent scoped audit: the complete PFF width budget,
+fixed-noise time compactness and actual full row fluxes appear to preserve
+a spatial color graph and one common natural forward row in the weak limit.
+It explicitly mixes birth records before observation; continuously revealed
+records require their own compactness. It asserts no density or Markov
+uniqueness. **SLO27**, independently checked, retains the full cross-moment forcing and unspent
+score squares. A direct slope pairing only recovers the original ledger.
+**BFE27**, independently checked, identifies a fractional boundary energy under stated positive
+spatial Gram-density hypotheses; those are not supplied for native limits.
+
+Next actions: use the checked SLO/BFE identities and CWG reduction; derive/pay the complete focal
+collision current from APF to the native fine face; or exclude the actual
+spatially segregated common-row configuration. Keep the literal original
+source, true exits, full marks and fixed-alpha order in every route.
+
+## Historical snapshots below
+
+The newest milestone above controls current status; earlier snapshots retain their original scopes and publication states.
+
 # First mathematical milestone — 17 November 2026 morning continuation
 
 **Exact target v1 UNRESOLVED; this NEW ten-hour window remains ACTIVE.**

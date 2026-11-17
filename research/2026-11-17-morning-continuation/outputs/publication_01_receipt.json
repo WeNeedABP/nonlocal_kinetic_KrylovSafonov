@@ -1,0 +1,167 @@
+{
+  "window": {
+    "start_utc": "2026-11-17 08:04:46 UTC",
+    "deadline_utc": "2026-11-17 18:04:46 UTC",
+    "budget_hours": 10
+  },
+  "commit": {
+    "sha": "d4aceb26772b78990e437fdadfaac641ce2250bd",
+    "node_id": "C_kwDOVUtEQNoAKGQ0YWNlYjI2NzcyYjc4OTkwZTQzN2ZkYWRmYWFjNjQxY2UyMjUwYmQ",
+    "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/commits/d4aceb26772b78990e437fdadfaac641ce2250bd",
+    "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/d4aceb26772b78990e437fdadfaac641ce2250bd",
+    "author": {
+      "name": "Lukas Niebel",
+      "email": "104136171+lukasniebel@users.noreply.github.com",
+      "date": "2026-11-17T08:41:36Z"
+    },
+    "committer": {
+      "name": "Lukas Niebel",
+      "email": "104136171+lukasniebel@users.noreply.github.com",
+      "date": "2026-11-17T08:41:36Z"
+    },
+    "tree": {
+      "sha": "d4cc45461bfe95bb0b163b003b980f5a47b2f946",
+      "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/trees/d4cc45461bfe95bb0b163b003b980f5a47b2f946"
+    },
+    "message": "Prove original-color pressure clocks and exact Student observation ledger\n\nContinue the authorized 17 November research window. Record audited fixed-noise original-color estimates, partial-position covariance and pressure, joint-current decay for the ORD example, and exact Student scale identities. Preserve the complete target and all inherited research. The unrestricted Holder problem remains unresolved.",
+    "parents": [
+      {
+        "sha": "5205aae875caa56c2a90d521d77fce7693287ec6",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/commits/5205aae875caa56c2a90d521d77fce7693287ec6",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/5205aae875caa56c2a90d521d77fce7693287ec6"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "base_sha": "5205aae875caa56c2a90d521d77fce7693287ec6",
+  "base_tree": "bfdac4faf9dd49c7d3a27ce02ee85ed5c9d9320e",
+  "published_branch": "main",
+  "verified_head": "d4aceb26772b78990e437fdadfaac641ce2250bd",
+  "verified_tree_entries": 7653,
+  "verified_blob_paths": 7504,
+  "changed_paths": [
+    {
+      "path": "README.md",
+      "sha": "6e20cd7f528bda7918096eca5dd404da5ecdd8c6"
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "010d15cc80680e63d88384d17cc2353433600401"
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "77e42bb2451745697869269d77bc041eeb558931"
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "sha": "86a81e3c54ffd9317df7cb72aa5b6c24f6174541"
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "sha": "f600471026f3dd13be807d21da49adb17bc310d5"
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "sha": "d48cf55595b61781c20e537f260be31350934f0c"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/README.md",
+      "sha": "8d6a3a5da3d0386b97e9e19023114eadf2207d26"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/SOURCE_INDEX.md",
+      "sha": "95ce9f2c056a8ac40e67895a94df47e66c666b25"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_original_color_fixed_noise_clocks.md",
+      "sha": "9065ae0513aff667083639dc1520e19e23d29138"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/audit_pressure_compact_core_affine_risk.md",
+      "sha": "e0950d42e0eb4f332821a80fb8e5117334765bca"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/audit_pressure_ordinary_damping_refinement.md",
+      "sha": "f13ab04ab17cf4875ef282c05bb61a6600976b58"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_partial_observation_color_pressure.md",
+      "sha": "6278d683e1fcb58a0619fdffe9178314312268c6"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/root_audit_remote_reward_joint_current_decay.md",
+      "sha": "2e1831c5d98eb4324451c4364e257d110c65f3ba"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/root_audit_student_scale_and_projected_pressure.md",
+      "sha": "4e1d3970f82e3b44fc8ff214954f61713124704d"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/inherited/README.md",
+      "sha": "2c9be1e1cade9ae90ffe433aa42d16362d9cd4be"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/inherited/SUMMARY.md",
+      "sha": "35c635623ad2e0c7918fd5a9a3bc5f1a38d145a9"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/inherited/checkpoint.md",
+      "sha": "c93949b1311a055b4cd67b21c2c9c862c6c98ccb"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/inherited/docs/research/APPROACHES.md",
+      "sha": "9e2fccf18748c6f70660db8bc97b9f70e92ba5f4"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/inherited/docs/research/CURRENT_STATE.md",
+      "sha": "565e5f190383c65853fd2d0913e170d057691bba"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/inherited/docs/research/OPEN_PROBLEMS.md",
+      "sha": "838ff0182cee6ecd1b5096de7e1108995a6e75f6"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_compact_core_affine_risk_and_improved_clock.md",
+      "sha": "f88bee9d488a9030eff7947e557bec39240f2a27"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_optimal_reset_likelihood_threshold.md",
+      "sha": "596f74253fe27011b17fca135d258b40d8fa2aba"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_original_color_fixed_noise_linear_current.md",
+      "sha": "7417a4a8ebde2ba4b9e402d8b987d89401b688bc"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_original_color_global_moment_clock.md",
+      "sha": "afcce394657fe527c86dc3b62dce0d50c6df2ed9"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_remote_reward_joint_current_decay.md",
+      "sha": "857dbab3ae369a86b0799dde8533363034efccc9"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_remote_reward_joint_current_full_profile.md",
+      "sha": "08321ddf2a40eb0f802005aee32dc654e9a107e6"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_student_profile_birth_and_refit_hierarchy.md",
+      "sha": "8d66ebbb186bbdbfa6c00b7bd6280e27c4a9805e"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_student_scale_and_projected_pressure.md",
+      "sha": "7f2a7d1cf6e1cb03c7d0df73693e9423e7c9ed90"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/root_partial_position_observation_and_projected_color_pressure.md",
+      "sha": "ceb96e2862ca84afb144935e06228a8e17aaa501"
+    }
+  ],
+  "verification": "Complete recursive tree equals initial tree plus exactly the manifest; no removed or unrelated changed paths."
+}

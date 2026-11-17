@@ -1,320 +1,321 @@
 # Source index — 17 November 2026 morning continuation
 
-NEW fixed window: 08:04:46–18:04:46 UTC. Exact target v1 UNRESOLVED.
-Starting commit `5205aae875caa56c2a90d521d77fce7693287ec6`.
-Every hash is a Git blob hash of the named source bytes. CHECKED means a
-scoped internal written reconstruction, not formal verification. A source
-header requesting review is reconciled by its matching review below.
-Historical navigation is preserved under `inherited/`; its old deadline
-and publication state remain historical.
+Exact target v1 UNRESOLVED. Fixed active window: 08:04:46–18:04:46 UTC.
+First publication: d4aceb26772b78990e437fdadfaac641ce2250bd.
+CHECKED means a scoped internal written reconstruction at the exact source
+bytes, not formal verification or target certification. Candidate premises
+and open obligations remain in their complete proofs. Historical index from
+the first publication is preserved under versions/SOURCE_INDEX_publication_01.md.
 
-## RJC27 v1 — CHECKED auxiliary theorem
+## RJC27 — CHECKED
 
 FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_remote_reward_joint_current_decay.md`
 
 SOURCE_HASH: `857dbab3ae369a86b0799dde8533363034efccc9`
 
-SUMMARY: Same actual OAF/ORD q=1 ordinary law and fixed noise; 1<beta<2sigma-2 gives absolute joint current o(risk). Original immutable bit is zero; no two-color or zero-noise conclusion.
-
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain both reward factors; compare to native original colors.
+SUMMARY: Same actual ORD/OAF family at fixed noise: absolute joint current is o(risk) on the stated narrower profile range.
 
 AUDIT: `audits/root_audit_remote_reward_joint_current_decay.md`, blob `2e1831c5d98eb4324451c4364e257d110c65f3ba`.
 
-READ_NEXT: supporting proof and stated scope before any reuse.
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-## OCL27 v1 — CHECKED auxiliary theorem
+## OCL27 — CHECKED
 
 FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_original_color_fixed_noise_linear_current.md`
 
 SOURCE_HASH: `7417a4a8ebde2ba4b9e402d8b987d89401b688bc`
 
-SUMMARY: Original product-born colors, sigma>3/2 and beta+3<d+2sigma. Conditional third moments yield a linear risk current clock with explicit inverse-width loss.
-
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Joint pressure with actual changing observation and retained damping.
+SUMMARY: Original-color conditional third moments give a fixed-noise linear pressure clock; its written high-order restrictions remain.
 
 AUDIT: `audits/alternative_audit_original_color_fixed_noise_clocks.md`, blob `9065ae0513aff667083639dc1520e19e23d29138`.
 
-READ_NEXT: supporting proof and stated scope before any reuse.
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-## OGC27 v1 — CHECKED auxiliary theorem
+## OGC27 — CHECKED
 
 FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_original_color_global_moment_clock.md`
 
 SOURCE_HASH: `afcce394657fe527c86dc3b62dce0d50c6df2ed9`
 
-SUMMARY: Original colors at every order under separate beta and third global moments. No beta+3 conditional moment used; constants are homogeneous in color masses, but noise clock diverges.
-
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: CCA improves its coarse lower risk; do not treat its clock as tight.
+SUMMARY: Separate global moments give original-color clocks; its spatial moment hypotheses remain on this theorem and its corollaries.
 
 AUDIT: `audits/alternative_audit_original_color_fixed_noise_clocks.md`, blob `9065ae0513aff667083639dc1520e19e23d29138`.
 
-READ_NEXT: supporting proof and stated scope before any reuse.
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-## PPC27 v1 — CHECKED auxiliary theorem
+## PPC27 — CHECKED
 
 FILE: `research/2026-11-17-morning-continuation/notes/root_partial_position_observation_and_projected_color_pressure.md`
 
 SOURCE_HASH: `ceb96e2862ca84afb144935e06228a8e17aaa501`
 
-SUMMARY: FULL ambient-D law, m-coordinate Student observation. Every-output covariance and conditional p_* moments give |T_I|<=C epsilon^(-1-3beta/p_*)Phi^-1 R_I with beta>m, beta+p_*<D+2sigma. D fixed.
-
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Native partial-coordinate decoder/face identity and paid noise path remain open.
+SUMMARY: Full ambient law, partial position and projected velocity feature. No projected-process identity. PCM and BAM supply subsequent extensions.
 
 AUDIT: `audits/joint_current_audit_partial_observation_color_pressure.md`, blob `6278d683e1fcb58a0619fdffe9178314312268c6`.
 
-READ_NEXT: supporting proof and stated scope before any reuse.
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-## SSC27 v1 — CHECKED auxiliary identities
+## SSC27 — CHECKED
 
 FILE: `research/2026-11-17-morning-continuation/notes/joint_current_student_scale_and_projected_pressure.md`
 
 SOURCE_HASH: `7f2a7d1cf6e1cb03c7d0df73693e9423e7c9ed90`
 
-SUMMARY: Exact Student scale envelope, localized residual production, projected pressure and complete moving-width source/refit ledger. Bare tail-margin clock is sharp at product birth.
-
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Pay joint projected pressure, feature work and localized residual with compatible faces.
+SUMMARY: Exact Student scale derivative, projected pressure and complete moving-width ledger with its true source refit.
 
 AUDIT: `audits/root_audit_student_scale_and_projected_pressure.md`, blob `4e1d3970f82e3b44fc8ff214954f61713124704d`.
 
-READ_NEXT: supporting proof and stated scope before any reuse.
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-## CCA27 v1 — CHECKED auxiliary theorem
+## CCA27 v2 — CHECKED
 
 FILE: `research/2026-11-17-morning-continuation/notes/alternative_compact_core_affine_risk_and_improved_clock.md`
 
-SOURCE_HASH: `f88bee9d488a9030eff7947e557bec39240f2a27`
+SOURCE_HASH: `72570f0f55850db2fee1bbe2fd51047b327d3adb`
 
-SUMMARY: Original-color affine risk >=c pi0 pi1 epsilon^(beta-m), by same-law compact core with retained velocity covariance and nonnegative optimizer domination. Includes its precise partial-observation scope.
+SUMMARY: Common compact core retains velocity covariance using weak spatial tightness and a velocity p>2 moment. Lower risk has the Student tail power.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Polynomial coarse loss still does not close PFF; constants/profile normalization retained.
+AUDIT: `audits/audit_pressure_compact_core_affine_risk_v2.md`, blob `4b1eba595428c48364302aca32d16dd5cbed4a38`.
 
-AUDIT: `audits/audit_pressure_compact_core_affine_risk.md`, blob `e0950d42e0eb4f332821a80fb8e5117334765bca`.
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-READ_NEXT: supporting proof and stated scope before any reuse.
-
-## RJF27 v1 — CANDIDATE, audit pending
+## RJF27 — CHECKED
 
 FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_remote_reward_joint_current_full_profile.md`
 
 SOURCE_HASH: `08321ddf2a40eb0f802005aee32dc654e9a107e6`
 
-SUMMARY: Claims joint current o(risk) throughout ORD Student profile range via a q=1 weighted spatial-density bound retaining all Poisson marks. RJC narrower theorem is independently checked.
+SUMMARY: Absolute joint current is o(risk) on the ENTIRE ORD profile range. Weighted q=1 spatial density includes every Poisson mark; fixed-width one-color scope.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Audit weighted density convolution, exponent endpoint and current product before reuse.
+AUDIT: `audits/root_audit_remote_reward_full_profile.md`, blob `7a80a25ba33689192c7fb1a48ec9ff91e9054a57`.
 
-AUDIT: pending at this snapshot; no checked status inferred.
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-READ_NEXT: supporting proof and stated scope before any reuse.
-
-## SPB27 v1 — CANDIDATE, audit pending
+## SPB27 — CHECKED
 
 FILE: `research/2026-11-17-morning-continuation/notes/joint_current_student_profile_birth_and_refit_hierarchy.md`
 
 SOURCE_HASH: `8d66ebbb186bbdbfa6c00b7bd6280e27c4a9805e`
 
-SUMMARY: Exact claimed Student profile-index/refit hierarchy, negative-binomial observation mixture and finite telescoping endpoint. No native closure claimed.
+SUMMARY: Exact Student profile/refit identities, negative-binomial observation mixture and finite hierarchy boundaries. No infinite telescoping closure.
 
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Audit mixture normalization and all index-boundary fluxes; test adjacent refit payment.
+AUDIT: `audits/root_audit_student_profile_hierarchy.md`, blob `5b06d34078bec2600baf62a81100f639fd6aae2a`.
 
-AUDIT: pending at this snapshot; no checked status inferred.
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-READ_NEXT: supporting proof and stated scope before any reuse.
+## RLT27 — CHECKED
 
-## Separate audit records
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_optimal_reset_likelihood_threshold.md`
 
-FILE: `research/2026-11-17-morning-continuation/audits/alternative_audit_original_color_fixed_noise_clocks.md`
+SOURCE_HASH: `596f74253fe27011b17fca135d258b40d8fa2aba`
 
-SOURCE_HASH: `9065ae0513aff667083639dc1520e19e23d29138`
+SUMMARY: Exact Poisson reset-likelihood transfer threshold for bounded errors. A final-flight strong decoder trace remains independent.
 
-SUMMARY: Scoped reconstruction with exact candidate version, provenance and remaining obligations in the file. Verdict does not certify the unrestricted target.
+AUDIT: `audits/audit_pressure_reset_likelihood_threshold.md`, blob `379fad08c574936dcd9d196d943ce347dd95b803`.
 
-READ_NEXT: candidate hash, fragile-step reconstruction and excluded scope.
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-FILE: `research/2026-11-17-morning-continuation/audits/audit_pressure_compact_core_affine_risk.md`
+## PCM27 — CHECKED
 
-SOURCE_HASH: `e0950d42e0eb4f332821a80fb8e5117334765bca`
+FILE: `research/2026-11-17-morning-continuation/notes/root_student_marginal_coarsening_full_velocity_covariance.md`
 
-SUMMARY: Scoped reconstruction with exact candidate version, provenance and remaining obligations in the file. Verdict does not certify the unrestricted target.
+SOURCE_HASH: `6cc817637fb8b69842e01e71e1bdaba4457a3731`
 
-READ_NEXT: candidate hash, fragile-step reconstruction and excluded scope.
+SUMMARY: Full velocity covariance at partial position outputs follows from an exact Student marginal and conditional variance; full-feature mixed ledger retained.
 
-FILE: `research/2026-11-17-morning-continuation/audits/audit_pressure_ordinary_damping_refinement.md`
+AUDIT: `audits/audit_pressure_full_velocity_partial_student_observation.md`, blob `26a36a328564392266915ebf0b8a28215e1c4edf`.
 
-SOURCE_HASH: `f13ab04ab17cf4875ef282c05bb61a6600976b58`
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-SUMMARY: Scoped reconstruction with exact candidate version, provenance and remaining obligations in the file. Verdict does not certify the unrestricted target.
+## PJD27 — CHECKED
 
-READ_NEXT: candidate hash, fragile-step reconstruction and excluded scope.
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_two_color_damping_and_paid_noise_schedule.md`
 
-FILE: `research/2026-11-17-morning-continuation/audits/joint_current_audit_partial_observation_color_pressure.md`
+SOURCE_HASH: `7c4456fac3bac84b92c570fd5897ce467114bdbb`
 
-SOURCE_HASH: `6278d683e1fcb58a0619fdffe9178314312268c6`
+SUMMARY: Projected pressure <=A_epsilon R+B_epsilon J without inverse covariance. Exact shrinking-noise schedule leaves bounded physical clock plus Student tail loss.
 
-SUMMARY: Scoped reconstruction with exact candidate version, provenance and remaining obligations in the file. Verdict does not certify the unrestricted target.
+AUDIT: `audits/joint_current_audit_projected_pressure_paid_schedule.md`, blob `1c62ee27187f7038f0d1441e3667b29056677b1a`.
 
-READ_NEXT: candidate hash, fragile-step reconstruction and excluded scope.
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-FILE: `research/2026-11-17-morning-continuation/audits/root_audit_remote_reward_joint_current_decay.md`
+## PJF27 — CHECKED
 
-SOURCE_HASH: `2e1831c5d98eb4324451c4364e257d110c65f3ba`
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_full_feature_paid_pressure_extension.md`
 
-SUMMARY: Scoped reconstruction with exact candidate version, provenance and remaining obligations in the file. Verdict does not certify the unrestricted target.
+SOURCE_HASH: `0352461eec735d72ba6aaee31b351df48c361325`
 
-READ_NEXT: candidate hash, fragile-step reconstruction and excluded scope.
+SUMMARY: PJD extends to full V features under partial X observation, with the full physical reset covariance and all remaining damping.
 
-FILE: `research/2026-11-17-morning-continuation/audits/root_audit_student_scale_and_projected_pressure.md`
+AUDIT: `audits/root_audit_full_feature_paid_pressure.md`, blob `d0ab9dae995ec233b010591edb5b1a22cc991a38`.
 
-SOURCE_HASH: `4e1d3970f82e3b44fc8ff214954f61713124704d`
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-SUMMARY: Scoped reconstruction with exact candidate version, provenance and remaining obligations in the file. Verdict does not certify the unrestricted target.
+## SEE27 — CHECKED
 
-READ_NEXT: candidate hash, fragile-step reconstruction and excluded scope.
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_student_extension_energy_and_boundary_flux.md`
 
-## Maintained navigation at this snapshot
+SOURCE_HASH: `bba22b78d98bab5da37db48fb3fcd6a37c871b9a`
 
-FILE: `README.md`
+SUMMARY: Exact Student extension PDE for optimized risk, identified endpoints, finite square-function budget and potentially positive/infinite lower normal flux.
 
-SOURCE_HASH: `6e20cd7f528bda7918096eca5dd404da5ecdd8c6`
+AUDIT: `audits/alternative_audit_student_extension_energy_and_boundary_flux.md`, blob `abbf4f54dc84609d9effa4ccba49910e02face23`.
 
-SUMMARY: Current target status, exact obligations, execution and proof navigation; claims require their source/audit pair.
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-READ_NEXT: current signed pressure/observation gate.
+## BND27 — CHECKED
 
-FILE: `checkpoint.md`
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_paid_bessel_supersolution_and_boundary_debit.md`
 
-SOURCE_HASH: `77e42bb2451745697869269d77bc041eeb558931`
+SOURCE_HASH: `a4aef614305a92f05e037910e5e8cd9f69ee95dd`
 
-SUMMARY: Current target status, exact obligations, execution and proof navigation; claims require their source/audit pair.
+SUMMARY: Pressure-paid Bessel supersolution retains an adverse lower-noise boundary flux. Scalar positivity and the fine budget alone do not close communication.
 
-READ_NEXT: current signed pressure/observation gate.
+AUDIT: `audits/audit_pressure_paid_bessel_supersolution.md`, blob `6a756cde979a437983154eacf2521a109b31826d`.
 
-FILE: `docs/research/CURRENT_STATE.md`
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-SOURCE_HASH: `86a81e3c54ffd9317df7cb72aa5b6c24f6174541`
+## BAM27 — CHECKED
 
-SUMMARY: Current target status, exact obligations, execution and proof navigation; claims require their source/audit pair.
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_birth_anchored_student_conditional_moments.md`
 
-READ_NEXT: current signed pressure/observation gate.
+SOURCE_HASH: `411ff2a60d1f636cd59959d7b51bb281222bd43a`
 
-FILE: `docs/research/OPEN_PROBLEMS.md`
+SUMMARY: Conditional velocity moments at every output without spatial source moments: anchor numerator/denominator at each true birth, mix the same factor, then divide.
 
-SOURCE_HASH: `f600471026f3dd13be807d21da49adb17bc310d5`
+AUDIT: `audits/joint_current_audit_birth_anchored_conditional_moments.md`, blob `7bc801d06f57612f696222136afe48060b54a769`.
 
-SUMMARY: Current target status, exact obligations, execution and proof navigation; claims require their source/audit pair.
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-READ_NEXT: current signed pressure/observation gate.
+## CND27 v2 — CHECKED
 
-FILE: `docs/research/APPROACHES.md`
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_fixed_dimension_cylindrical_decoder_and_native_weights.md`
 
-SOURCE_HASH: `d48cf55595b61781c20e537f260be31350934f0c`
+SOURCE_HASH: `929f7ebcc6d3a08ad7717d2ee37833c478fc3635`
 
-SUMMARY: Current target status, exact obligations, execution and proof navigation; claims require their source/audit pair.
+SUMMARY: Full-dimensional natural rebuild retains a common cylindrical decoder and exact source/count weights. Corrected v2 uses inherited low-order spatial tightness.
 
-READ_NEXT: current signed pressure/observation gate.
+AUDIT: `audits/audit_pressure_cylindrical_decoder_native_weights.md`, blob `340a23de3dc46c72e3e46ea0f9f759c770cf6196`.
 
-FILE: `research/2026-11-17-morning-continuation/README.md`
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-SOURCE_HASH: `8d6a3a5da3d0386b97e9e19023114eadf2207d26`
+## APF27 — CHECKED
 
-SUMMARY: Current target status, exact obligations, execution and proof navigation; claims require their source/audit pair.
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_aged_product_focal_affine_coarse_face.md`
 
-READ_NEXT: current signed pressure/observation gate.
+SOURCE_HASH: `0c17c5fd76a6e7e9bb614d4ed0eb8770851c277a`
 
-## Consulted inherited load-bearing sources
+SUMMARY: A positive-aged actual parent has compact-submeasure spatial covariance; its literal product reset has a positive focal affine coarse risk through zero extra noise.
 
-FILE: `mathematical_research_goal.md`
+AUDIT: `audits/joint_current_audit_aged_product_focal_affine_face.md`, blob `e8c39ef8f0659436538e6d47f4e08a8bdb534405`.
 
-SOURCE_HASH: `64805277286a091ae28f0cbea6b485e5fb8ce8d3`
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-SUMMARY: Inherited source inspected at this exact version; scope and dependency review are recorded in the current proof/audit that invokes it. Not a newly proved target theorem.
+## CWG27 v2 — CHECKED
 
-READ_NEXT: exact hypotheses and supporting proof, using the inherited index for earlier review provenance.
+FILE: `research/2026-11-17-morning-continuation/notes/root_retained_time_color_graph_and_common_forward_limit.md`
 
-FILE: `docs/research/TARGET.md`
+SOURCE_HASH: `365eddd66c37b4ff1eb362b1ef2024ded4e13b89`
 
-SOURCE_HASH: `7cec0ec9965a2ec783f4c80b2af915ee29632f24`
+SUMMARY: Retained-time fixed-noise compactness and the whole PFF width budget give a limiting spatial color graph; separate colored forward fluxes can then share one even row. Native per-color mass premise explicit.
 
-SUMMARY: Inherited source inspected at this exact version; scope and dependency review are recorded in the current proof/audit that invokes it. Not a newly proved target theorem.
+AUDIT: `audits/joint_current_audit_retained_time_color_graph_forward_limit.md`, blob `0732155593317a73bc6a50ae9f63c633e2582fcd`.
 
-READ_NEXT: exact hypotheses and supporting proof, using the inherited index for earlier review provenance.
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-FILE: `research/2026-11-13-continuation/notes/sharper_natural_path_moments_and_fixed_dimension_lift.md`
+## SLO27 — CHECKED
 
-SOURCE_HASH: `4e3c82f3e99140dcb5623cce6f500514d923e758`
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_cross_moment_forcing_and_unspent_score_squares.md`
 
-SUMMARY: Inherited source inspected at this exact version; scope and dependency review are recorded in the current proof/audit that invokes it. Not a newly proved target theorem.
+SOURCE_HASH: `678d7bdfc3a702ec8bba83f0303fa0d83488ab94`
 
-READ_NEXT: exact hypotheses and supporting proof, using the inherited index for earlier review provenance.
+SUMMARY: Full cross-moment slope equation and retained score squares. Pairing with the slope recovers the existing ledger; a new coercive pairing is still needed.
 
-FILE: `research/2026-11-16-evening-continuation/notes/native_last_large_mark_conditional_velocity_spread.md`
+AUDIT: `audits/audit_pressure_slope_forcing_and_unspent_scores.md`, blob `3d2a430c281c74558b38cb3eedb8066591867a43`.
 
-SOURCE_HASH: `0122ccf44a308c0f833da3ceb8aa4bbbf0fd6cf9`
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-SUMMARY: Inherited source inspected at this exact version; scope and dependency review are recorded in the current proof/audit that invokes it. Not a newly proved target theorem.
+## BFE27 — CHECKED
 
-READ_NEXT: exact hypotheses and supporting proof, using the inherited index for earlier review provenance.
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_student_boundary_fractional_energy.md`
 
-FILE: `research/2026-11-16-evening-continuation/notes/native_multiscale_annular_covariance_and_critical_log_gain.md`
+SOURCE_HASH: `9b52028b9217721865fb8beb2eba8020961e9bde`
 
-SOURCE_HASH: `339fb2fb8f461747a991a78c011f0af2b1660066`
+SUMMARY: Boundary normal flux equals an extended fractional coefficient energy under explicit positive spatial Gram-density hypotheses. Such density is not established for native limits.
 
-SUMMARY: Inherited source inspected at this exact version; scope and dependency review are recorded in the current proof/audit that invokes it. Not a newly proved target theorem.
+AUDIT: `audits/joint_current_audit_student_boundary_fractional_energy.md`, blob `0e6cb20c69fba0635da1f7ff0f59237a4111f974`.
 
-READ_NEXT: exact hypotheses and supporting proof, using the inherited index for earlier review provenance.
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-FILE: `research/2026-11-16-evening-continuation/notes/native_zero_ridge_affine_risk_and_actual_coarse_coercivity.md`
+## Additional working note — CANDIDATE
 
-SOURCE_HASH: `d2c5c15fb8a85feff665ae64adb598835bb55ad9`
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_uniform_short_time_ground_hellinger_comparison.md`
 
-SUMMARY: Inherited source inspected at this exact version; scope and dependency review are recorded in the current proof/audit that invokes it. Not a newly proved target theorem.
+SOURCE_HASH: `8c9abb0ca55891f7939345b1d1786cb199bdbc34`
 
-READ_NEXT: exact hypotheses and supporting proof, using the inherited index for earlier review provenance.
+SUMMARY: New working note; inspect its exact statement and obtain matching review before reliance.
 
-FILE: `research/2026-11-16-evening-continuation/notes/native_affine_regression_scores_and_weighted_pressure_remainder.md`
+## Additional working note — CANDIDATE
 
-SOURCE_HASH: `1d6a1b228045c2575974a15936762c43e79e1c7d`
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_slope_energy_pairing_returns_risk_ledger.md`
 
-SUMMARY: Inherited source inspected at this exact version; scope and dependency review are recorded in the current proof/audit that invokes it. Not a newly proved target theorem.
+SOURCE_HASH: `c1103082c64ba4432f4ee80f33c51c903dff647b`
 
-READ_NEXT: exact hypotheses and supporting proof, using the inherited index for earlier review provenance.
+SUMMARY: New working note; inspect its exact statement and obtain matching review before reliance.
 
-FILE: `research/2026-11-16-evening-continuation/notes/fourier_raw_position_fine_window_and_coarse_face_obligation.md`
+## Amendments and preserved versions
 
-SOURCE_HASH: `de00abb3341dcbd4479ec8f2f1173e73bf87e4e5`
+CND27 v1 had an unsupported compact first-source spatial support/high spatial
+moment assertion. Its scoped audit records GAP_FOUND. Version 2 repairs it
+using the actual low-order spatial tightness. BAM independently removes that
+spatial premise from the conditional velocity-moment interface.
+CCA27 v2 extends v1 using weak spatial tightness; its OGC corollary is not
+broadened. CWG27 v2 explicitly retains both native color mass bounds.
 
-SUMMARY: Inherited source inspected at this exact version; scope and dependency review are recorded in the current proof/audit that invokes it. Not a newly proved target theorem.
+- `versions/SOURCE_INDEX_publication_01.md`: `95ce9f2c056a8ac40e67895a94df47e66c666b25`
+- `versions/alternative_compact_core_affine_risk_and_improved_clock_v1.md`: `f88bee9d488a9030eff7947e557bec39240f2a27`
+- `versions/alternative_fixed_dimension_cylindrical_decoder_and_native_weights_v1.md`: `a64fda4bf5d813f7ed95939d765c8e61668fed9f`
+- `versions/root_retained_time_color_graph_and_common_forward_limit_v1.md`: `f1dfc302f9e48f15894f124e161e9d0029a0be6d`
 
-READ_NEXT: exact hypotheses and supporting proof, using the inherited index for earlier review provenance.
+## Exact review records
 
-FILE: `research/2026-11-16-evening-continuation/notes/native_logarithmic_moment_entropy_and_sixth_moment_flux.md`
+- `audits/alternative_audit_original_color_fixed_noise_clocks.md`: `9065ae0513aff667083639dc1520e19e23d29138`
+- `audits/alternative_audit_student_extension_energy_and_boundary_flux.md`: `abbf4f54dc84609d9effa4ccba49910e02face23`
+- `audits/audit_pressure_compact_core_affine_risk.md`: `e0950d42e0eb4f332821a80fb8e5117334765bca`
+- `audits/audit_pressure_compact_core_affine_risk_v2.md`: `4b1eba595428c48364302aca32d16dd5cbed4a38`
+- `audits/audit_pressure_cylindrical_decoder_native_weights.md`: `340a23de3dc46c72e3e46ea0f9f759c770cf6196`
+- `audits/audit_pressure_full_velocity_partial_student_observation.md`: `26a36a328564392266915ebf0b8a28215e1c4edf`
+- `audits/audit_pressure_ordinary_damping_refinement.md`: `f13ab04ab17cf4875ef282c05bb61a6600976b58`
+- `audits/audit_pressure_paid_bessel_supersolution.md`: `6a756cde979a437983154eacf2521a109b31826d`
+- `audits/audit_pressure_reset_likelihood_threshold.md`: `379fad08c574936dcd9d196d943ce347dd95b803`
+- `audits/audit_pressure_slope_forcing_and_unspent_scores.md`: `3d2a430c281c74558b38cb3eedb8066591867a43`
+- `audits/joint_current_audit_aged_product_focal_affine_face.md`: `e8c39ef8f0659436538e6d47f4e08a8bdb534405`
+- `audits/joint_current_audit_birth_anchored_conditional_moments.md`: `7bc801d06f57612f696222136afe48060b54a769`
+- `audits/joint_current_audit_partial_observation_color_pressure.md`: `6278d683e1fcb58a0619fdffe9178314312268c6`
+- `audits/joint_current_audit_projected_pressure_paid_schedule.md`: `1c62ee27187f7038f0d1441e3667b29056677b1a`
+- `audits/joint_current_audit_retained_time_color_graph_forward_limit.md`: `0732155593317a73bc6a50ae9f63c633e2582fcd`
+- `audits/joint_current_audit_student_boundary_fractional_energy.md`: `0e6cb20c69fba0635da1f7ff0f59237a4111f974`
+- `audits/root_audit_full_feature_paid_pressure.md`: `d0ab9dae995ec233b010591edb5b1a22cc991a38`
+- `audits/root_audit_remote_reward_full_profile.md`: `7a80a25ba33689192c7fb1a48ec9ff91e9054a57`
+- `audits/root_audit_remote_reward_joint_current_decay.md`: `2e1831c5d98eb4324451c4364e257d110c65f3ba`
+- `audits/root_audit_student_profile_hierarchy.md`: `5b06d34078bec2600baf62a81100f639fd6aae2a`
+- `audits/root_audit_student_scale_and_projected_pressure.md`: `4e1d3970f82e3b44fc8ff214954f61713124704d`
 
-SOURCE_HASH: `03c2bd70dafe632c1c60de78351309e3356ac12a`
+## Navigation and publication receipt at this snapshot
 
-SUMMARY: Inherited source inspected at this exact version; scope and dependency review are recorded in the current proof/audit that invokes it. Not a newly proved target theorem.
+- `README.md`: `aed1226904c088d1183bfa31c3d5a530a3c410c5`
+- `SUMMARY.md`: `6371200055053f8e0329f10f0a4021d8b000c61a`
+- `checkpoint.md`: `d2c35f96222a46c347d370a59e22a1ef7690403f`
+- `docs/research/CURRENT_STATE.md`: `5432f858d2bb3a90353a514315120cf314c55422`
+- `docs/research/OPEN_PROBLEMS.md`: `82e9bf1e54d287109acdf5ae83577f22665b10dc`
+- `docs/research/APPROACHES.md`: `eb47336dffe8e761121be5dad87883f203c86332`
+- `research/2026-11-17-morning-continuation/README.md`: `3beba287bf96180945e674c72eedf9cf1ada8271`
+- `research/2026-11-17-morning-continuation/outputs/publication_01_receipt.json`: `601b777951cbdf5160785cd9d161debe7cd92ca2`
 
-READ_NEXT: exact hypotheses and supporting proof, using the inherited index for earlier review provenance.
+## Inherited sources
 
-FILE: `research/2026-11-16-evening-continuation/notes/fourier_full_natural_positive_determinant_budget.md`
-
-SOURCE_HASH: `c5772d2f513c6cbff58ea8ce57999e0ec08ff8a7`
-
-SUMMARY: Inherited source inspected at this exact version; scope and dependency review are recorded in the current proof/audit that invokes it. Not a newly proved target theorem.
-
-READ_NEXT: exact hypotheses and supporting proof, using the inherited index for earlier review provenance.
-
-FILE: `research/2026-11-16-evening-continuation/notes/native_log_pressure_endpoint_cutoff_and_smoothing_power.md`
-
-SOURCE_HASH: `27c4f6f8b47ea5ab0afc9c5dfabb71cbbfb36aac`
-
-SUMMARY: Inherited source inspected at this exact version; scope and dependency review are recorded in the current proof/audit that invokes it. Not a newly proved target theorem.
-
-READ_NEXT: exact hypotheses and supporting proof, using the inherited index for earlier review provenance.
-
-FILE: `research/2026-11-16-evening-continuation/notes/fourier_subunit_determinant_entropy_and_optimized_noise_band.md`
-
-SOURCE_HASH: `aeeb8c9a16962b33ba3f7f5910300f9e21757a11`
-
-SUMMARY: Inherited source inspected at this exact version; scope and dependency review are recorded in the current proof/audit that invokes it. Not a newly proved target theorem.
-
-READ_NEXT: exact hypotheses and supporting proof, using the inherited index for earlier review provenance.
-
+The initial source index and the preserved first-publication index list
+the exact inherited dependencies. Every new proof and review above names
+the precise additional sources it read. The authoritative target remains
+launch_message.txt (524f80602f92cc3a7529e4dff5a6d3a849de0c50) and its exact
+TARGET.md copy (7cec0ec9965a2ec783f4c80b2af915ee29632f24).

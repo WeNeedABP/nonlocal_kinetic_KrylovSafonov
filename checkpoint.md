@@ -1,110 +1,112 @@
-# Research checkpoint — new ten-hour continuation, 17 November 2026
+# Research checkpoint — active ten-hour continuation, 17 November 2026
 
-PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; new authorized window ACTIVE.
-No complete proof or fixed-tuple counterexample is currently established.
+PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; authorized window ACTIVE.
+No complete proof or fixed-tuple counterexample is established.
 
-## Execution and repository
+## Fixed timing, exact target and repository
 
-- Repository: `lukasniebel/nonlocal_kinetic_KrylovSafonov`.
-- Root: `/workspace/scratch/41f3f63a74dd/nonlocal_kin_krylov`.
-- Branch/upstream: `main`, `origin/main`; GIT_SYNC: COMMIT_AND_PUSH.
-- Starting head: `5205aae875caa56c2a90d521d77fce7693287ec6`.
-- Complete starting tree: `bfdac4faf9dd49c7d3a27ce02ee85ed5c9d9320e`.
-- Observed start: **2026-11-17 08:04:46 UTC** (09:04:46 Europe/Zurich).
-- FIXED deadline: **2026-11-17 18:04:46 UTC** (19:04:46 Europe/Zurich).
-- The explicit ten-hour PROJECT_WINDOW_BUDGET controls residual four-hour wording.
-  This deadline is new for this launch and must remain fixed across its resumptions.
-- Direct clone lacks command-line credentials; the selected GitHub connector works.
-  Exact base commit and all tree objects/full sparse index reconstructed; only
-  targeted files materialized. No pre-existing local repository work existed.
-  Root owns preservation and publication; separate workers own scoped notes/audits.
-- Prior navigation/checkpoint bytes preserved in this window's `inherited/`.
-  The previous expired window does not control this launch. No historical
-  background task is assumed running. No new commit has yet been published.
-
-## Exact authority and contract
-
-Authoritative source: `launch_message.txt`, Git blob
-`524f80602f92cc3a7529e4dff5a6d3a849de0c50`; identical marked target in
-`docs/research/TARGET.md`, blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`.
-The complete target is retained verbatim below, including escaped spaces.
+- Observed start: **2026-11-17 08:04:46 UTC** (09:04:46 Zurich).
+- Fixed deadline: **2026-11-17 18:04:46 UTC** (19:04:46 Zurich).
+- Explicit ten-hour PROJECT_WINDOW_BUDGET controls residual four-hour prose.
+  Keep this deadline fixed across all resumptions of this run.
+- Last milestone clock: 09:18:45 UTC; elapsed 1 h 13 m 59 s. This is not an
+  end-of-run clock or a claim that execution continues after a final reply.
+- Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov.
+- Local root: /workspace/scratch/41f3f63a74dd/nonlocal_kin_krylov.
+- Branch/upstream: main / origin/main. GIT_SYNC: COMMIT_AND_PUSH.
+- Initial head: 5205aae875caa56c2a90d521d77fce7693287ec6.
+- Verified first publication: d4aceb26772b78990e437fdadfaac641ce2250bd.
+  Full tree d4cc45461bfe95bb0b163b003b980f5a47b2f946 preserves every initial
+  file and exactly the first manifest's changes. Local HEAD/index match it.
+  The second bundle is being assembled; its publication is not presumed.
+- Selected GitHub connector supplies repository access. Direct CLI clone
+  lacks credentials. Exact Git trees/full sparse index are reconstructed;
+  only relevant files are materialized. Do not delete unmaterialized paths.
+- Authoritative complete target: launch_message.txt, blob
+  524f80602f92cc3a7529e4dff5a6d3a849de0c50; identical block in
+  docs/research/TARGET.md, blob 7cec0ec9965a2ec783f4c80b2af915ee29632f24.
+  The exact block is retained below without changes.
 
 For EACH fixed (d,s,lambda,Lambda), some alpha in (0,1) and finite C must
-work for EVERY admissible kernel and bounded classical solution. A disproof
-must fix ONE tuple and defeat EVERY positive exponent and finite constant.
-Preserve Euclidean norms, full receiving tails, principal value, bounded h,
-actual classical hypotheses and true exit values. Increment evenness does
-not imply source-receiver symmetry. Extra premises remain on proper-class
-results and every stochastic law/profile identity and limit is explicit.
+work uniformly for all admitted kernels and classical solutions. A
+refutation must fix ONE tuple and defeat EVERY positive alpha and C.
+Preserve Euclidean norms, full tails, paired principal value, true exits,
+bounded h and all stated classical hypotheses. Row increment evenness
+is not source-receiver symmetry. Proper-class premises are not universal.
 
-## First mathematical milestone
+## Current mathematical state
 
-**Exact target v1 UNRESOLVED; this NEW ten-hour window remains ACTIVE.**
-Observed start: 2026-11-17 08:04:46 UTC; fixed deadline: 18:04:46 UTC.
-The initial head is `5205aae875caa56c2a90d521d77fce7693287ec6`.
-The exact target and original navigation were recovered without changing
-any mathematical hypothesis. Complete initial trees and the 7,481-file
-index were reconstructed; targeted local files are verified by Git hash.
-The first task-owned publication is pending at these bytes.
+**Target v1 UNRESOLVED. The authorized ten-hour window remains ACTIVE.**
+Start 08:04:46 UTC; fixed deadline 18:04:46 UTC.
+Observed milestone clock: 09:18:45 UTC (elapsed 1 h 13 m 59 s).
+First bundle is pushed to main at `d4aceb26772b78990e437fdadfaac641ce2250bd`;
+its complete recursive tree was checked against all initial paths.
+This next snapshot is being assembled; no future publication is presumed.
 
-## Supported changes to the frontier
+## Reviewed mathematical advances
 
-Every CHECKED claim below has a frozen source and a separate scoped written
-review in [this window's index](research/2026-11-17-morning-continuation/SOURCE_INDEX.md).
-This is internal mathematical scrutiny, not formal verification.
+- **PCM27:** a Student marginal and conditional total covariance retain
+  the FULL ambient velocity covariance under partial position observation.
+- **BAM27:** anchored numerator/denominator comparisons give uniform
+  original-color conditional moments without any spatial birth moment.
+  The anchor is integrated before division; it is not revealed.
+- **CND27 v2:** the fixed-dimensional lift has a common cylindrical native
+  decoder with unchanged original source/count weights. Version 1 had an
+  unsupported compact-source premise; the audit found it and v2 uses the
+  actual small-order spatial tightness. The original source need not change.
+- **PJD27/PJF27:** projected pressure is bounded by A_epsilon R+B_epsilon J,
+  where B_epsilon=C epsilon^(-4b/p_*), with no inverse covariance loss.
+  An explicit shrinking-noise schedule pays this with retained damping.
+  The physical clock is bounded; the Student tail-power cost remains.
+- **SEE27/SPB27:** exact Student extension energy, identified zero/infinite
+  observation endpoints, profile mixtures and refits. Every boundary and
+  profile-index flux is retained.
+- **BND27:** the paid scalar Bessel supersolution has an adverse lower-noise
+  normal flux. A genuine product-edge observation example proves that
+  interior positivity and PFF-type fine decay do not remove it.
+- **CCA27 v2:** weak spatial tightness plus a velocity moment p>2 suffice
+  for the compact-core affine lower risk. Its OGC corollary keeps its
+  original stronger hypotheses.
+- **APF27:** actual annular evolution gives spatial covariance at positive
+  age; the literal product source then has a nonvanishing focal affine
+  risk even as additional observation noise vanishes. Full source/birth
+  weights are retained. Its focal propagation is still open.
+- **RJF27:** the absolute joint current is o(risk) throughout ORD's allowed
+  Student-profile range, on that exact q=1 one-color family.
+- **RLT27:** the exact reset-count likelihood threshold improves the
+  bounded-error transfer calculation, but does not supply a final-flight
+  strong trace.
 
-- **ORD26:** the previously pending review found no gap in its fixed-law,
-  fixed-width one-color obstruction to separate weighted-pressure payment
-  by risk plus retained affine damping. No signed-current failure follows.
-- **RJC27:** on a nonempty narrower Student-profile range of the SAME actual
-  OAF/ORD family, the ABSOLUTE joint pressure/score contraction is o(risk).
-  Both reward-dependent factors are retained. This validates the importance
-  of estimating the joint current directly; the immutable bit is still zero.
-- **OCL27 / OGC27:** original product-born colors supply linear current
-  estimates at every fixed positive noise width. OCL uses conditional third
-  moments and requires sigma>3/2; OGC uses separate global moments and works
-  at all orders after the stated fixed rebuild. Both have explicit divergent
-  inverse-width clocks and retain all ordinary physical feature damping.
-- **PPC27:** the FULL ambient-D law admits an m-coordinate Student observation
-  with the same every-output covariance floor. Conditional p_* moments cost
-  epsilon^(-beta), when beta>m and beta+p_*<D+2sigma. Binary pressure then
-  obeys |T_I|<=C epsilon^(-1-3beta/p_*) Phi_sigma(epsilon)^(-1) R_I.
-  D is chosen once; no lower-dimensional natural-law identity is used.
-  The native partial-coordinate decoder/face interface remains separate.
-- **SSC27:** exact Student log-scale differentiation retains a localized
-  residual production. The complete moving-width ledger involves the
-  PROJECTED pressure P=int m tr(H Sigma^(-1)H^T), which is at most M_e,
-  together with negative feature work and negative noise-core residual.
-  The bare tail-margin scale clock is sharp at genuine product birth.
+Exact sources, scopes and matching reviews are in the current SOURCE_INDEX.
+These are internal written reconstructions, not formal certification.
 
-## Exact remaining gate and next action
+## Current reductions and exact obligations
 
-Pay the JOINT immutable pressure, retained full feature damping and actual
-observation-change production on the same original-color law. Fixed-noise
-linear clocks diverge too quickly for PFF's logarithmic fine risk. The
-larger weighted residual M_e is not a necessary intermediate quantity;
-its obstruction does not settle the smaller projected pressure P.
+**CWG27 v2** has passed its independent scoped audit: the complete PFF width budget,
+fixed-noise time compactness and actual full row fluxes appear to preserve
+a spatial color graph and one common natural forward row in the weak limit.
+It explicitly mixes birth records before observation; continuously revealed
+records require their own compactness. It asserts no density or Markov
+uniqueness. **SLO27**, independently checked, retains the full cross-moment forcing and unspent
+score squares. A direct slope pairing only recovers the original ledger.
+**BFE27**, independently checked, identifies a fractional boundary energy under stated positive
+spatial Gram-density hypotheses; those are not supplied for native limits.
 
-Connect the verified raw-position fine family to a nonvanishing compatible
-coarse observation, retaining original birth/time weights and the fixed-alpha
-classical order. A recent population still owes its literal original-parent
-source and optimizer refit. Alternatively close a genuine native two-color
-communication or zero-noise inverse-pressure argument.
+Next actions: use the checked SLO/BFE identities and CWG reduction; derive/pay the complete focal
+collision current from APF to the native fine face; or exclude the actual
+spatially segregated common-row configuration. Keep the literal original
+source, true exits, full marks and fixed-alpha order in every route.
 
-Active follow-ups: audit the full-profile remote-reward extension and the
-stronger compact-core risk floor; derive the exact Student profile/refit
-hierarchy; continue the actual reset/last-flight chronology. The root
-entropy probe was reconciled with EPG/QUD: their noise exponents remain
-critical or worse and cannot be republished as an unsmoothed density bound.
+## Work ownership and continuation
 
-## Work ownership and publication
+Root owns navigation, source index, preservation and publication.
+Workers audit_pressure, joint_current and alternative_route remain active.
+All task artifacts are under research/2026-11-17-morning-continuation/.
+Their exact hashes/statuses are in SOURCE_INDEX.md. No complete-candidate
+status is inferred from a scoped auxiliary review.
 
-Root owns shared navigation, source index and publication. Workers
-`audit_pressure`, `joint_current`, `alternative_route` remain active.
-First publication is being assembled from the separately reviewed frozen
-sources. All artifacts are in `research/2026-11-17-morning-continuation/`.
-No work is represented as continuing after a final response; this run is
-currently executing within its fixed window.
+Continue substantive mathematics within the fixed window. Do not stop at
+this checkpoint merely because a reviewed bundle has been saved.
 
 ## Exact target (verbatim)
 

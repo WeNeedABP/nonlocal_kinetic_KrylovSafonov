@@ -1,3 +1,30 @@
+# Current open obligations — 17 November milestone two
+
+Target UNRESOLVED; fixed window active until 18:04:46 UTC.
+
+1. Pay the COMPLETE focal collision/observation ledger connecting APF's
+   actual positive-aged product coarse face to the same native fine face.
+2. Remove or control BND's actual zero-noise normal flux; a scalar
+   supersolution, positive coarse risk and logarithmic fine budget do not
+   suffice. Keep SLO's cross-moment forcing and unspent score squares.
+3. Use CWG's checked retained-time spatial-graph/common-row limit to
+   exclude that genuine segregated configuration using actual kinetics.
+   No absolute continuity or strong Feller assertion is supplied.
+4. Recent populations retain their literal original-parent refit/source.
+   Translated-start-time averaging is needed before applying a time-
+   integrated fine bound to a moving terminal curve.
+5. Whole-target audit remains mandatory for any eventual complete candidate.
+
+PCM/BAM/CND v2 now pay the full-velocity partial-observation covariance,
+moment and cylindrical-decoder interfaces at their exact scopes.
+PJD/PJF pay pressure with damping but retain the Student tail loss.
+APF pays a focal coarse face, not the intervening collision current.
+
+## Historical obligations below
+
+Older statements that these specific interfaces are wholly unavailable
+are superseded only by the reviewed results above.
+
 # Current exact obligations — NEW 17 November window active
 
 Target v1 unresolved. Start 08:04:46 UTC; fixed deadline 18:04:46 UTC.
