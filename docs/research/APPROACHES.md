@@ -1,3 +1,38 @@
+# Current route decisions — milestone five
+
+Target v1 unresolved; fixed window active until 18:04:46 UTC.
+
+Prioritize the original-law Gaussian power route using SFF's now-paid
+fine face, with one frozen exponent in each predeclared branch. Do not
+reintroduce a new expanded-gray sink merely to obtain that endpoint.
+The complete signed matrix current, physical tails, moving labels and
+source/coarse faces are still required.
+
+HSC supplies a different full scalar Hellinger score payment through
+geometric-density semiconvexity. Its positive heat energies may help
+orientation, but the leverage clock and M^(1-r) width cost are genuine.
+MCO's positive channel-risk orientation is legal; Psi monotonicity is not.
+BSC rules out the specified Brier coefficient-bit C kappa B completion.
+Do not reuse that false estimate under the guise of positive mixtures.
+
+GPC and GFS now supply actual Gaussian laws at distinct precise scopes.
+BJM's graph-preserving bounded-mark deletion produces a force-free
+martingale law with a true annular increment channel. It is a zero-event
+reduction and does not transfer an O(alpha) prelimit rate through GLG.
+The Borel graph/normal trace remains a substantive obligation.
+
+The Student boundary factor remains even after GCM's critical endpoint
+improvement. GBC's full-row critical clock does not alone beat the old
+expanded-gray sink. An explicit small-clock/same-bound-selector proper-
+class calculation is active but is not yet a checked new theorem.
+
+Retain older failed-route diagnoses: GSP moving-cutoff one-edge failure,
+IPC/GIC statistical domination, ordinary focal coefficient correlation,
+complete Fourier temporal defects, and Bayesian density-normalization
+currents. A static inequality countertest is not a target counterexample.
+
+## Historical record below
+
 # Current route decisions — milestone four
 
 Target v1 unresolved; fixed window active until 18:04:46 UTC.

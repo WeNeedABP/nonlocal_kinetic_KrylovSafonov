@@ -1,0 +1,245 @@
+{
+  "window": {
+    "start_utc": "2026-11-17 08:04:46 UTC",
+    "deadline_utc": "2026-11-17 18:04:46 UTC",
+    "budget_hours": 10
+  },
+  "commit": {
+    "sha": "54b0b9fa63714451a902da45eafd7e8073e58ec8",
+    "node_id": "C_kwDOVUtEQNoAKDU0YjBiOWZhNjM3MTQ0NTFhOTAyZGE0NWVhZmQ3ZTgwNzNlNThlYzg",
+    "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/commits/54b0b9fa63714451a902da45eafd7e8073e58ec8",
+    "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/54b0b9fa63714451a902da45eafd7e8073e58ec8",
+    "author": {
+      "name": "Lukas Niebel",
+      "email": "104136171+lukasniebel@users.noreply.github.com",
+      "date": "2026-11-17T12:48:50Z"
+    },
+    "committer": {
+      "name": "Lukas Niebel",
+      "email": "104136171+lukasniebel@users.noreply.github.com",
+      "date": "2026-11-17T12:48:50Z"
+    },
+    "tree": {
+      "sha": "beba59ead13951fa7e296738ee43dad462e0e164",
+      "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/trees/beba59ead13951fa7e296738ee43dad462e0e164"
+    },
+    "message": "Rebuild Gaussian native sources and pay the full affine physical clock\n\nEstablish exact forward and reciprocal ground changes, stronger deterministic endpoint tails, actual-reset conditional covariance, and a complete affine noise path with bounded physical cost in every fixed dimension. Audit whole-decoder currents, Bayesian refit normalization, and Gaussian small-mark remainders. Correct positive-coarsening claims to their statistical scope and retain the moving-matrix telescope obstruction. The exact Holder target and Student boundary gate remain unresolved; the fixed ten-hour window remains active.",
+    "parents": [
+      {
+        "sha": "9a0483909af99286d5d75845d675241a4cb534f6",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/commits/9a0483909af99286d5d75845d675241a4cb534f6",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/9a0483909af99286d5d75845d675241a4cb534f6"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "base_sha": "9a0483909af99286d5d75845d675241a4cb534f6",
+  "base_tree": "b40f27a967c443a3a9b78e11c177baecdb942339",
+  "published_branch": "main",
+  "verified_head": "54b0b9fa63714451a902da45eafd7e8073e58ec8",
+  "verified_time": {
+    "current_time": "2026-11-17 12:49:06 UTC"
+  },
+  "verified_tree_entries": 7771,
+  "verified_blob_paths": 7618,
+  "changed_paths": [
+    {
+      "path": "README.md",
+      "sha": "8c93cd0933c400c2c9dc505c38292cb7b102fb3f"
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "54d769b4bb5227c56ccf7e42238322bca53b1dae"
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "68ec250b846eaeae92a62e3ed4b6c633691d4da8"
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "sha": "ca96f09b64b29a2618ca643b521f526a88d0c497"
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "sha": "e7d8fac1118355ad8e281acc424173353f31a8d0"
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "sha": "9e8d9e27b693dd52622096f78e59e28955950a96"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/README.md",
+      "sha": "8cf353793d8d72982560619daebfc69fe5334746"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/SOURCE_INDEX.md",
+      "sha": "f5904769f65209f8cd5ca5a1cec709f8f305e9d8"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_complete_off_resonant_transport_inverse.md",
+      "sha": "33f1cd6c79c51502b6e7904e4aeb805a6e267ad5"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_native_bit_fourier_sum.md",
+      "sha": "3c58b385dfe51b7a2fa7bb34db856b44a98217a5"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/audit_pressure_gaussian_endpoint_and_linear_affine_clock.md",
+      "sha": "23e08358576cd85d6b41f0e94d5b1f9d81bfb449"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/audit_pressure_localized_reciprocal_gaussian_ground.md",
+      "sha": "d851ab5170645ba0dfee6a0933eb4189abc50ef9"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/audit_pressure_native_bit_positive_sum_and_short_age.md",
+      "sha": "08597fcdc6fbb750afde6834d715991e04b80f91"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/audit_pressure_native_posterior_primitive_debit.md",
+      "sha": "54d229df985ab691cf8fc6f84743b69a964a0326"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_complete_decoder_deficit_transport.md",
+      "sha": "19f5fc824ea7e634b73d762fe22a8b07a7743b82"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_gaussian_small_mark_power_remainder.md",
+      "sha": "01056ac67d5b66551148c054f3e310df07190ad6"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_integrated_positive_coarsening.md",
+      "sha": "43a1939eb1f1bdfef66f3984ca6d142e19204c8f"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_regenerative_duration_area_formula.md",
+      "sha": "bee3df497a2a09e6f2ae9bee221cbd6390b0bad3"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/root_audit_bayesian_refit_and_gaussian_coarsening.md",
+      "sha": "3b55f0ccf61979afdbc0158d152d505061850364"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/root_audit_complete_decoder_primitive_coercivity.md",
+      "sha": "49222d42bdf52ef7699abba6cffd1a6f1bad8eb5"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/root_audit_gaussian_affine_matrix_sector.md",
+      "sha": "4204124051f1f1e394f7324817002d2d4a0bd250"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/root_audit_gaussian_source_ground_chain.md",
+      "sha": "e84736bb76670498bb5881b9d3a90140f4f5b7c5"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/root_audit_gaussian_versions_and_coarsening_scope.md",
+      "sha": "54c9d66dddd127a55a7b99835023fc016ac1e824"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/root_audit_ordinary_focal_affine_cancellation.md",
+      "sha": "e9a5ea806f1de53237de35b2b9d96247e71eedd4"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/code/alternative_gaussian_scale_potential_probe.py",
+      "sha": "ba33e67ffbaf1f0e8fc4afa01f7f69ed1f36ba17"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_gaussian_small_mark_power_remainder_and_scale_potential.md",
+      "sha": "094d26f47151a5b4b26024487a78dfb04cc01000"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_ordinary_focal_affine_cancellation_and_row_correlation.md",
+      "sha": "90be61d3756dcea11e7ce8b8dc0783ade8069938"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_regenerative_duration_area_formula_and_occupation.md",
+      "sha": "2f3cbebe2b42e97d0de35f63f5808693e4d5af93"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_bayesian_refit_primitive_and_density_current.md",
+      "sha": "9a9de0e9f464a0e76858a270d00bdabd6c2c5612"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_complete_decoder_deficit_transport_ledger.md",
+      "sha": "e8a144624930a531cb69bd20c7247928ecfb6b1a"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_gaussian_orlicz_positive_coarsening.md",
+      "sha": "8635e73b7d4f4e8f0c626b628b958a6ca3e427e5"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_integrated_positive_coarsening_current.md",
+      "sha": "5f2eb46d920a092f5d9260846bff22c8633a1249"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_positive_coarsening_statistical_domination.md",
+      "sha": "393646f16ed846a8368048f286ccc1fd7d8222c1"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_complete_decoder_primitive_coercivity.md",
+      "sha": "af378f9bd27c6896fff430b0b6e63b94767a63d9"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_complete_off_resonant_transport_inverse.md",
+      "sha": "fc2ff97a8dadd6f6cef87078defedcb2150c31f6"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_gaussian_affine_matrix_sector_and_weighted_clock.md",
+      "sha": "c5ed7b56f27c1e7e12edbe338dce85758e9c38df"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_gaussian_endpoint_upgrade_and_linear_affine_clock.md",
+      "sha": "486f6907661add1641c6785cfb8a856c9f8c3af7"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_gaussian_source_ground_and_native_moment_chain.md",
+      "sha": "52f55be84a1069fdd195627714488a30d665ca57"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_native_posterior_time_score_and_primitive_debit.md",
+      "sha": "bc0f8c53b73aa4bf24ce5bed02b9bdc8ee67abbe"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/root_localized_reciprocal_ground_change_and_gaussian_path_tails.md",
+      "sha": "6b1c9bd46e05b4bc651b473158e90b86c73b57b8"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/outputs/publication_03_receipt.json",
+      "sha": "bab87cd2a73e10c50c0e7e0d1fa215b703cbeb73"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/results/alternative_gaussian_scale_potential_probe.json",
+      "sha": "4d690e62df7d2957f07eae92f48e03db0d9286ca"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/README_publication_03.md",
+      "sha": "aa87fda4f4531cc07e33f40649e34e7a940dd11c"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/SOURCE_INDEX_publication_03.md",
+      "sha": "ce5a5ad1eb44734217780408512af384cbd3431b"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/alternative_gaussian_small_mark_power_remainder_and_scale_potential_v1.md",
+      "sha": "b9d3eedd8703be1924558414cca6cd0a571dff5f"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/checkpoint_publication_03.md",
+      "sha": "7dcf730aa2c6fac6a153e8ee1185f1cc6f37bda2"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/joint_current_gaussian_endpoint_upgrade_and_linear_affine_clock_v1.md",
+      "sha": "40f5c07803bd11eee8a950cee804f95d0f271626"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/window_README_publication_03.md",
+      "sha": "7ad8c5e31dab90d5c1f097233b54b1a72aa0eb4b"
+    }
+  ]
+}

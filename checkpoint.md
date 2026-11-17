@@ -3,148 +3,176 @@
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED; authorized window ACTIVE.
 No complete proof or fixed-tuple counterexample is established.
 
-## Fixed timing, exact target and repository
+## Fixed timing, repository and authoritative target
 
 - Observed start: **2026-11-17 08:04:46 UTC** (09:04:46 Zurich).
 - Fixed deadline: **2026-11-17 18:04:46 UTC** (19:04:46 Zurich).
-- Explicit ten-hour PROJECT_WINDOW_BUDGET controls residual four-hour prose.
-  Preserve this deadline across every resumption of this run.
-- Snapshot: **12:45:51 UTC**, elapsed **4 h 41 m 05 s**. Active research.
+- Explicit ten-hour PROJECT_WINDOW_BUDGET controls the residual four-hour
+  prose. Preserve this deadline across every resumption of this run.
+- Snapshot: **14:11:02 UTC**, elapsed **6 h 06 m 16 s**. Research active.
 - Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov.
 - Local root: /workspace/scratch/41f3f63a74dd/nonlocal_kin_krylov.
 - Branch/upstream: main / origin/main. GIT_SYNC: COMMIT_AND_PUSH.
 - Initial head: 5205aae875caa56c2a90d521d77fce7693287ec6.
-- Verified commits: d4aceb26772b78990e437fdadfaac641ce2250bd,
+- Four verified publications: d4aceb26772b78990e437fdadfaac641ce2250bd,
   7fcd89b0e2cd8f8128ed412c77cb312838d19de8,
-  9a0483909af99286d5d75845d675241a4cb534f6. Latest full tree:
-  b40f27a967c443a3a9b78e11c177baecdb942339; all 7,578 blob paths
-  verified. A fourth bundle is being assembled; its push is not presumed.
-- The GitHub connector supplies access; CLI clone has no credential.
-  Sparse trees/index are reconstructed. Only relevant files are materialized.
-  Preserve unmaterialized paths; use git write-tree --missing-ok.
+  9a0483909af99286d5d75845d675241a4cb534f6,
+  54b0b9fa63714451a902da45eafd7e8073e58ec8. Latest verified tree:
+  beba59ead13951fa7e296738ee43dad462e0e164; all 7,618 blob paths.
+  A fifth bundle is being assembled; its push is not presumed here.
+- The GitHub connector supplies access; CLI clone lacks credentials.
+  Sparse trees/index are reconstructed. Preserve unmaterialized paths;
+  use git write-tree --missing-ok. Do not reset/delete unrelated history.
 - Complete authority: launch_message.txt, blob
   524f80602f92cc3a7529e4dff5a6d3a849de0c50; exact TARGET.md copy
   7cec0ec9965a2ec783f4c80b2af915ee29632f24. Full target retained below.
 
 For EACH fixed (d,s,lambda,Lambda), some positive alpha and finite C must
-work for EVERY admitted kernel and bounded classical solution. Refutation
-fixes ONE tuple and defeats EVERY alpha and C. Retain Euclidean norms,
-full tails, paired PV, true exits, bounded source and original classical
-scope. Sender increment evenness is not receiver symmetry.
+work for EVERY admissible kernel and bounded classical solution. Refutation
+fixes ONE tuple and defeats EVERY alpha and C. Keep Euclidean norms,
+full tails, paired PV, true exits, bounded source and classical scope.
+Sender increment evenness is not source–receiver symmetry.
 
 ## Current mathematical state
 
 **Target v1 UNRESOLVED. Authorized window ACTIVE until 18:04:46 UTC.**
-Observed snapshot clock: **12:45:51 UTC**, elapsed **4 h 41 m 05 s**.
-Latest verified publication: `9a0483909af99286d5d75845d675241a4cb534f6`,
-tree `b40f27a967c443a3a9b78e11c177baecdb942339`; the next bundle is being
-assembled. This is not an end-of-run time or a promise of background work.
+Observed snapshot clock: **14:11:02 UTC**, elapsed **6 h 06 m 16 s**.
+Latest verified publication: `54b0b9fa63714451a902da45eafd7e8073e58ec8`,
+tree `beba59ead13951fa7e296738ee43dad462e0e164`; all 7,618 blob paths
+were verified. A fifth bundle is being assembled. This is not an end time.
 
-## Checked mathematical advances
+## Main advances, with their exact scope
 
-- **GSN27 / GLG27:** the original receiver is changed to a Gaussian BEFORE
-  selecting the true first source. The original even channel is dominated
-  by the lower row; its real receiving values, source records, colors and
-  true exits remain. The lower ground-potential bound proves the forward
-  law and linear counted native fidelity. GLG's localized reciprocal
-  martingales include exit overshoots and give the original even law for
-  any existing conservative natural law. Marked reset compensators change
-  under the reciprocal measure change; no count independence is claimed.
-- **GSN / GAC / GEL27 v2:** critical stopped endpoint and subcritical
-  maximal Gaussian moments are distinct. A stronger bounded-cutoff ODE
-  gives deterministic-time exponential moments at every exponent below
-  twice the ground exponent. The full restoring occupation pays the
-  square of the sharp anisotropic matrix sector factor. An actual last
-  reset gives every-output original-color covariance at least
-  c epsilon/sqrt(1+log(1/epsilon)). Conditional weighted covariance then
-  pays the complete immutable affine drift linearly. The all-dimensional
-  faster noise schedule has bounded total PHYSICAL cost, retaining
-  negative full work, the noise core, and the exact Student factor
-  (epsilon_final/epsilon_initial)^(beta-m). The latter still permits the
-  logarithmic native fine bound. No global classical Gaussian adjoint or
-  zero-width identity has been inserted.
-- **OFA27:** ordinary focal affine normal equations cancel every fixed-mark
-  reference term. The actual full current is bounded by risk minus half
-  its jump square PLUS a precise original-row/affine-error correlation.
-  This correlation vanishes for a common state-independent small-mark
-  row, but not for arbitrary measurable rows or hidden mixed birth labels.
-- **BFM27 / DPC27 / ORT27:** the whole same-noise bit decoder has a positive
-  finite Fourier sum, even though individual velocity Fourier measures
-  need not be positive. An actual short-age constant-row example keeps
-  that distinction sharp. A complete bounded scalar decoder has an exact
-  kinetic primitive identity. One whole off-resonant spacetime block has
-  a transport inverse with no Fourier coefficient-count loss. General
-  bounded cone decomposition, the resonant block, and the native temporal
-  primitive remain unpaid.
-- **DFT27 / NPD27:** the complete deficit transport equation keeps actual
-  post-reset source terms and count correlations. Combining it with the
-  primitive identity reproduces the uncolored forward equation, not a
-  free time-current cancellation. The exact copied posterior score has
-  ordinary density/strain terms; a fresh receiver does not replace them.
-- **IPC27 / GIC27 / IPC27-A:** integrated posterior scores and convolving
-  before absolute values improve specific current estimates. Their final
-  positive-coarsened-Brier bound is nevertheless dominated by the purely
-  statistical inequality B_coarse<=C(delta/epsilon)^(beta-1)B_fine. The
-  power is sharp at a genuine product birth. This explicit scope correction
-  preserves the original valid inequalities and prevents a false claim of
-  new dynamical coarsening progress.
-- **BRP27:** the true nested Bayesian refit is an exact positive conductance
-  form. Its density-weighted primitive has L1 norm at most
-  sqrt(8) delta sqrt(B_coarse-B_fine). Dividing by the actual density
-  introduces a complete mean-velocity, density-score, and coarse-current
-  commutator. A balanced compact actual product-birth example shows an
-  unweighted optimal-refit primitive can have macroscopic oscillation.
-- **GSP27 v2:** the same-prior Gaussian fourth-order small-mark remainder
-  gains p−1 by an explicit divergence, Gaussian square domination, and
-  weighted Fisher estimate. A weighted future covariance retains exact
-  kinetic transport. A single admissible shell row and a fixed smooth
-  finite prior show that the changing-cutoff matrix potentials do NOT
-  telescope to one fine edge. The spatial focal projection also retains
-  its changing latent-velocity current. Supporting symbolic/Fourier
-  arithmetic is saved; it is not an actual-law simulation or counterexample.
-- **RFA27:** a regenerative duration/area argument gives an autonomous
-  velocity-row occupation component and an explicit singular-remainder
-  bound. The stronger autonomous proper-class conclusion was already
-  established in XIH/NDF/ASO/ABG; this is not a new unrestricted regime.
+**SFF27 removes a real fine-face obstruction without a new hard stop.**
+On the SAME continued original q_s law, full-phase fidelity and the sharp
+field modulus give the inherited budget int B_z dz<=C. Over
+z in [log^2(1/alpha),alpha^(-1/2)], logarithmic averaging gives
+E[z B_z]<=C/ell_alpha with ell_alpha=log(z_max/z_min)->infinity.
+Choose eta_alpha=ell_alpha^(-1/2) and, in each PREDECLARED branch,
+p_z-1=eta_alpha/z. Freeze that exponent throughout its whole rectangle.
+Then density inflation tends to one and the normalized UNscaled bounded-
+matrix power fine face tends to zero. The full box/prelimit errors are
+removed at fixed alpha and its declared positive-floor family. Original
+birth/time weights and terminal-strip translations are retained. This
+improves BPF's previously insufficient fixed raw-floor parameter test;
+it does not pay a current or beat the separate Student boundary power.
 
-## Exact remaining obligations and next actions
+**GPC27 and GFS27 close distinct Gaussian law-construction interfaces.**
+GPC jointly limits actual native paths and a bounded even row-control
+measure. It retains original S, X, I, full tails, the canonical drift and
+the exact constant eta receiving channel. Its actual row may depend on
+history; a state-row projection is only a forward-equation statement.
+GFS instead realizes a GIVEN Gaussian forward curve with its specified
+Borel state row. A normalized stationary auxiliary spacetime process,
+complete restart cycles, exact de-killing, and total-variation occupation
+convergence pay the Borel martingale passage. Auxiliary restarts disappear.
+Both preserve the fixed graph only after the separate graph argument has
+established it; neither proves spatial communication or Markov uniqueness.
 
-1. Exclude CWG/NRS's actual two positive spatially segregated colors under
-   the common full row, retaining Borel observation and true reset traces.
-   Weak convergence to Brownian motion and small path errors do not pass
-   arbitrary Borel labels.
-2. Pay OFA's ordinary coefficient correlation and the complete signed
-   old-parent/refit current, or use a new binary-centered matrix potential
-   that pays its moving-cutoff, density-score and focal-velocity currents.
-3. Beat the exact Student lower-noise boundary factor using retained native
-   physical chronology or a different complete observable. A positive
-   statistical coarsening bound is insufficient. Keep both fine/coarse
-   faces and translated physical-time averaging.
-4. If the Gaussian weak-limit route is used, prove its full flux passage
-   and superposition/physical-clock interface. Its actual source and
-   immutable finite-width current are checked; a global classical reward
-   construction has not been claimed.
-5. Any complete candidate still needs the full original hypotheses,
-   classical scope, fixed-tuple constants, full tails, true exits and
-   every quantifier audited against the verbatim target.
+**GOL27, GCM27 and BJM27 sharpen actual path/current tools.**
+GOL uses a true last reset to give a Gaussian-output covariance floor
+c epsilon/[1+log M_i], with an integrable conditional exponential weight.
+The future posterior event only compares the incoming marginal; the
+actual reset gate is past-measurable. GCM reaches critical deterministic
+sector moments under explicit dimension thresholds, using endpoint tails
+rather than an illegal supercritical unbounded generator test. BJM applies
+the exact reciprocal and an explicit bounded finite-channel deletion only
+AFTER an exact graph exists. The resulting actual velocity is a bounded-
+jump martingale; its full affine collision is negative work. A genuine
+annular INCREMENT mark gives the conditional covariance floor previously
+supplied by an absolute reset. This does not transfer prelimit quantitative
+fidelity through an unbounded likelihood, and shrinking Gaussian noise
+still has its genuine unfavorable sign.
 
-The Gaussian endpoint and current chain is the principal positive gain of
-this milestone. It improves a real auxiliary family without claiming that
-the observation boundary has disappeared. Current proof/review hashes are
-in SOURCE_INDEX; old versions and supporting arguments remain preserved.
+**GBC27 is a complete full-even-row Gaussian Brier inequality.**
+The exact Gaussian cosh pair supplies a positive quadratic that pays the
+backward-copy Fisher term. All remaining marks have an integrable negative
+rate. The result is dB>=-C B/(T-s) ds-dK with the true killed mass and
+correct BV secants at atoms. It is a full-row statement, without a Taylor
+or matrix-gradient truncation. Its power lower bound does not by itself
+absorb the available expanded-gray mass. The subsequently audited GEC27
+refines the clock to gamma=d(a+2)[2 Lambda/(lambda sigma)-1],
+a=(2-sigma)/sigma, and constructs a native continuous selector within
+the ORIGINAL [lambda,Lambda]. Averaging terminal time pays the SAME
+actual removal measure for gamma<1. This supplies a restricted contradiction
+under the inherited reductions, with inherited near-local/small-contrast
+provenance; the unrestricted gamma>=1 case remains open.
+
+**BGR27, BCV27, BCC27 and MCO27 make several signed pieces explicit.**
+BGR pairs the fourth Gaussian remainder with the ORIGINAL noise and bit,
+retaining B log^2 and (p-1)B log^3 factors. Its corrected direct full-phase
+layer cake avoids an invalid natural/raw-X cohort transplant. It also
+pays the pure radial matrix-label variation, holding the prior and
+observation fixed. BCV gives exact coefficient-bit and weighted-divergence
+identities. BCC's far-above-interval centering pays the scalar coefficient-
+gradient part at arbitrary contrast, while explicitly retaining the full
+score. MCO extends that no-score algebra by a finite positive Lipschitz
+rank-one decomposition. Its covariance comparison acts on positive
+channel-risk Fisher matrices, with all extra directions and the positive
+coarse prefactor retained. These are not a complete current theorem.
+
+**BSC27 closes one false completion; HSC27 proves a different score bound.**
+An exact asymmetric beta-integral Gaussian example makes
+[J_B-b(-partial_tau Psi_b)]/(kappa B) diverge. Both colors can be balanced
+and latent support fixed compact. Thus positive Gaussian coefficient
+channels do not pay that particular Brier score by C kappa B. This is a
+static inequality countertest, not a native target counterexample.
+For Hellinger affinity h=sqrt(P_0P_1), log h IS Gaussian-semiconvex, so
+int h|grad log h|^2<=kappa int h. HSC combines this with the exact
+coefficient arithmetic-geometric potential to pay the COMPLETE scalar
+score at all contrast, retaining the coefficient-weighted affinity heat
+energy, ordinary affinity heat energy, and an explicit C kappa H clock.
+It remains a fixed-direction local-flux identity until every nonlocal
+remainder, physical mark and kinetic covariance direction is included.
+
+**GGF27 and HGF27 retain their proper roles.**
+GGF's earlier common expanded-gray stop has a small Gaussian fine face,
+with direct skipped-band flips costing O(alpha) and stopped-endpoint
+fidelity retained. Its hard exit has a real nonlinear debit; time atoms
+use finite BV secants. HGF observes that a bounded homogeneous affinity
+needs only vanishing Brier risk on the CONTINUED original law, so no new
+expanded stop is necessary for that face. Its full-width affinity cost is
+M^(1-r), not a constant. SFF is stronger for the original power/matrix face.
+
+## Exact remaining obligations and next executable actions
+
+1. Combine SFF's now-paid original-I fine face with a complete signed
+   Gaussian power/matrix current. Retain all observation directions,
+   changing small-mark labels, medium and large marks, coarse/source
+   faces, and the frozen exponent in each branch. GSP's static moving-
+   label telescope countertest remains applicable.
+2. For the alternative Hellinger route, extend HSC to the actual tensor
+   flux/covariance geometry and pay its critical leverage clock together
+   with HGF's true width cost. No new hard stop is needed for its face,
+   but any stop actually used must have its singular exit debit paid.
+3. Exclude the actual Borel two-color graph in GPC/GFS, or in BJM's exact
+   bounded-mark martingale reduction. The current normal-trace and Borel
+   occupation-transfer obstruction remains; weak convergence is not a
+   replacement. Original source labels and receiver chronology persist.
+4. The older Student route still has its exact boundary power. GCM's
+   improved endpoint force exponent and the paid physical clock do not
+   remove it. Ordinary focal/Fourier/refit currents retain their earlier
+   explicit gaps; statistically dominated coarsening is not a substitute.
+5. Any final proof or counterexample must meet the verbatim target,
+   including every fixed-tuple quantifier, classical scope, full tail,
+   paired principal value, true exit and original native weight.
+
+All current CHECKED claims have frozen proofs and independent written
+reviews in SOURCE_INDEX. Research continues within the original fixed
+ten-hour window; this saved milestone does not authorize a new deadline.
 
 ## Work ownership and immediate continuation
 
-Root owns navigation, evidence index and publication. Workers
-audit_pressure, joint_current and alternative_route remain active on
-distinct proof/review files. Current probes: Gaussian weak-law
-superposition with a physical-clock extension; binary-centered
-coefficient potentials and killed native fine faces; retained
-Student/source boundary gain. All are exploratory until written and
-reviewed. Current sources and frozen reviews are in this window's index.
+Root owns navigation, evidence index and publication. Workers joint_current,
+alternative_route and audit_pressure continue on distinct proof/review files.
+Current tasks: combine SFF with a complete original-law power current;
+extend HSC's geometric score and account for its clock/orientation;
+check the explicit GBC clock/same-bound-selector restricted regime; and
+test actual graph rigidity on BJM's drift-free law. Newly written candidates
+must be independently audited before a CHECKED claim is added.
 
-Continue mathematics within the fixed window after saving. No tool or
-context boundary has ended this authorized run at this snapshot.
+No tool or context boundary has ended this authorized run at this snapshot.
+Continue substantive research after saving; do not reset the deadline.
 
 ## Exact target (verbatim)
 

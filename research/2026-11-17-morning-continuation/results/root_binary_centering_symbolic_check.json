@@ -1,0 +1,8 @@
+{
+  "status": "EXACT_SYMBOLIC_IDENTITIES_VERIFIED",
+  "square_residual": "0",
+  "minimizer_z": "A*y/b",
+  "minimum": "y**2*(-3*A**2 + 2*A*b - 4*b*theta)/(2*b)",
+  "scope": "One physical direction, partial binary current with density score retained separately.",
+  "target_status": "UNRESOLVED"
+}

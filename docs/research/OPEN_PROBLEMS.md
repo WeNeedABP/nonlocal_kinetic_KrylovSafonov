@@ -1,3 +1,36 @@
+# Current open obligations — milestone five
+
+Target v1 unresolved; fixed window active until 18:04:46 UTC.
+
+## Exact remaining obligations and next executable actions
+
+1. Combine SFF's now-paid original-I fine face with a complete signed
+   Gaussian power/matrix current. Retain all observation directions,
+   changing small-mark labels, medium and large marks, coarse/source
+   faces, and the frozen exponent in each branch. GSP's static moving-
+   label telescope countertest remains applicable.
+2. For the alternative Hellinger route, extend HSC to the actual tensor
+   flux/covariance geometry and pay its critical leverage clock together
+   with HGF's true width cost. No new hard stop is needed for its face,
+   but any stop actually used must have its singular exit debit paid.
+3. Exclude the actual Borel two-color graph in GPC/GFS, or in BJM's exact
+   bounded-mark martingale reduction. The current normal-trace and Borel
+   occupation-transfer obstruction remains; weak convergence is not a
+   replacement. Original source labels and receiver chronology persist.
+4. The older Student route still has its exact boundary power. GCM's
+   improved endpoint force exponent and the paid physical clock do not
+   remove it. Ordinary focal/Fourier/refit currents retain their earlier
+   explicit gaps; statistically dominated coarsening is not a substitute.
+5. Any final proof or counterexample must meet the verbatim target,
+   including every fixed-tuple quantifier, classical scope, full tail,
+   paired principal value, true exit and original native weight.
+
+All current CHECKED claims have frozen proofs and independent written
+reviews in SOURCE_INDEX. Research continues within the original fixed
+ten-hour window; this saved milestone does not authorize a new deadline.
+
+## Historical record below
+
 # Current open obligations — milestone four
 
 Target v1 unresolved; fixed window active until 18:04:46 UTC.

@@ -2,28 +2,30 @@
 
 Fixed authorized window: **08:04:46–18:04:46 UTC**. Target v1 **UNRESOLVED**.
 Start commit: `5205aae875caa56c2a90d521d77fce7693287ec6`.
-Three verified publications through `9a0483909af99286d5d75845d675241a4cb534f6`.
+Four verified publications through `54b0b9fa63714451a902da45eafd7e8073e58ec8`.
 Complete target: [TARGET](../../docs/research/TARGET.md), retained verbatim
 in [checkpoint](../../checkpoint.md). Research remains active.
 
-The checked native graph/path chain is CWG–NRS–RGL. The product focal
-source/current chain is APF–FPJ–PHE; OFA isolates the ordinary correlated
-row term. DPC/DFT/ORT/NPD retain the complete whole-decoder time current.
+The main new fine-face result is **SFF**: logarithmic width selection,
+with a frozen density exponent in each declared branch, makes the original
+Gaussian matrix/power face vanish without a new hard-gray stop. **BGR**
+pays an actual binary remainder and pure scale-label variation.
 
-GSN–GLG–GAC–GEL now rebuild a Gaussian source, exact changes of law,
-deterministic-time endpoint exponent below 2a, true last-reset conditional
-covariance, and a full affine clock with bounded physical cost in every
-fixed dimension. The exact Student observation boundary factor remains.
+**GPC/GFS** close actual Gaussian path-limit and prescribed-forward-law
+interfaces, respectively. **GSN/GLG/GEL/GCM** give exact source/ground and
+moment/current tools. **GOL/BJM** provide actual Gaussian posterior floors
+and a drift-free bounded-mark reduction of an exact graph.
 
-GSP's Gaussian small-mark p−1 remainder is valid, but its static shell
-example refutes a moving-matrix one-edge telescope. BRP's true posterior
-refit has a paid weighted primitive and an unpaid density/current
-normalization. IPC27-A explicitly corrects the interpretation of
-IPC/GIC: their positive-risk consequence is weaker than statistical
-kernel moderation, despite valid improved signed-current estimates.
+**GBC** is a complete original-even-row Brier clock, with a critical power
+and true exit debit. Its independently checked **GEC** refinement pays
+the same exit measure after terminal averaging when its explicit gamma<1;
+this is a restricted parameter class only. **HSC** pays the complete scalar Hellinger score but
+retains its leverage clock. **BCC/MCO** pay no-score coefficient pieces
+and make a positive-channel orientation explicit. **BSC** refutes a
+specified stronger Brier score completion; it is not a target example.
+The full signed nonlocal current or genuine graph exclusion is still open.
 
 [SOURCE_INDEX](SOURCE_INDEX.md) binds exact proofs and written reviews.
-`versions/` keeps prior bytes; `outputs/` keeps publication receipts;
-`code/` and `results/` retain supporting arithmetic. Root owns navigation
-and publication. Continue substantive mathematics until the fixed deadline
-or a genuine execution boundary; this saved milestone does not end the run.
+`versions/` preserves prior bytes, `outputs/` publication receipts, and
+`code/`/`results/` reproducible supporting arithmetic. Continue substantive
+mathematics after this save until the fixed deadline or an actual boundary.
