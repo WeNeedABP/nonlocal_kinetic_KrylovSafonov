@@ -1,10 +1,11 @@
-# Source index — 17 November 2026 morning continuation
+# Source index — recovered end-of-window state, 17 November 2026
 
-Exact target v1 UNRESOLVED. Fixed active window: 08:04:46–18:04:46 UTC.
-Latest verified publication before this snapshot: 54b0b9fa63714451a902da45eafd7e8073e58ec8.
-CHECKED means scoped internal written reconstruction at the exact source bytes,
-not formal verification or target certification. Every additional premise remains
-part of the theorem. Earlier publication indexes are preserved in versions/.
+Exact target v1 UNRESOLVED. Fixed research window:08:04:46–18:04:46 UTC.
+Window expired before user-requested recovery at18:30:54 UTC; no new research window.
+Latest verified publication before this recovery:21c42b554355f7266f164ddbe694cfd584547498.
+CHECKED means scoped internal written reconstruction at these exact bytes,
+not formal verification or target certification. Every premise remains part
+of the statement. Earlier indexes and corrected versions are preserved.
 
 ## RJC27 — CHECKED
 
@@ -846,45 +847,249 @@ AUDIT: `audits/joint_current_audit_exact_gaussian_clock_and_averaged_gray_exits.
 
 READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-## Additional working note — CANDIDATE
+## AHD27 — CHECKED, scoped matrix inequality and static sharpness
+
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_asymmetric_hellinger_matrix_clock_and_exponent_interval.md`
+
+SOURCE_HASH: `46497bb9279be318137479e524c126ba9cdb49a1`
+
+SUMMARY: Natural asymmetric Hellinger covariance potential has an all-contrast coercive interval beta in [1/3,2/3]. Outside it the specified C kappa H repair fails in an exact static Gaussian test; no native target counterexample.
+
+AUDIT: `audits/joint_current_audit_asymmetric_hellinger_matrix_interval.md`, blob `6fd8c85877b61f0084cd6135660f61391961ba58`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## BMD27 — CHECKED, exact matrix identity and static countertest
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_brier_matrix_divergence_and_score_countertest.md`
+
+SOURCE_HASH: `ad21732cb341a66153401a9793230ac64c037db4`
+
+SUMMARY: Positive Brier matrix potential preserves linear B normalization, but an integrated static Gaussian test rules out its specified full-score C kappa B completion at large contrast.
+
+AUDIT: `audits/alternative_audit_brier_matrix_divergence_countertest.md`, blob `2527c1fbc7246be9b14bbb7945148996d5d5b07e`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## CAS27 — CHECKED, geometry and explicit unresolved terms
+
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_covariance_aperture_sides_and_kinetic_weight_ledger.md`
+
+SOURCE_HASH: `0c2ff526ce761e9809a6dc9e3e0a24a1252fac06`
+
+SUMMARY: Exact adverse covariance aperture side, partially coarse lower faces and weighted/moving kinetic covariance ledger. No covariance-domain closure.
+
+AUDIT: `audits/joint_current_audit_covariance_aperture_and_kinetic_weight.md`, blob `32ae6d0259a18893a028712c2fe85a052684a6ff`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## LAP27 — CHECKED, auxiliary fine bound and heat identities
+
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_logarithmic_ambiguity_potential_and_heat_orientation.md`
+
+SOURCE_HASH: `e5d8edfb9d7364ade56a6626e77ef4a94338a8ad`
+
+SUMMARY: Same-law selected logarithmic fine potentials need only a weak phase moment. Ambiguity entropy pays score with increasing heat orientation; fixed cap costs coarse zB and moving cap restores leverage clock.
+
+AUDIT: `audits/joint_current_audit_logarithmic_ambiguity_potential.md`, blob `b31bae1eedd080c8addc75a4d7a7973c867832bf`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## HOC27 — CHECKED, static full-mark orientation countertest
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_hellinger_heat_orientation_countertest.md`
+
+SOURCE_HASH: `64ab80bffccc82b75bd37881726c4b0992c20ee4`
+
+SUMMARY: Physical-direction heat cannot be replaced by negative full-covariance heat plus a universal leverage H error. Static prior scope, not positive-age native example.
+
+AUDIT: `audits/alternative_audit_hellinger_heat_orientation_countertest.md`, blob `f128d99e042b9f235e9dc2ef5da2dddac0b5d221`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## MHD27 — CHECKED, full matrix auxiliary current
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_matrix_hellinger_covariance_divergence.md`
+
+SOURCE_HASH: `c2e0d07b80642e25a6ac6931f9572e9bb28002da`
+
+SUMMARY: Positive matrix affinity potential has an exact covariance divergence. Full local score, retained heat energy and explicit clock are accounted for; actual kinetic covariance geometry and full nonlocal marks remain.
+
+AUDIT: `audits/alternative_audit_matrix_hellinger_covariance_divergence.md`, blob `f81d1af1de4f900f947149bf19049d4510305b4b`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## AFI27 — CHECKED, exact Gaussian Fisher interpolation
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_gaussian_ambiguity_fisher_interpolation.md`
+
+SOURCE_HASH: `33bb6c600413908b6c9309a34a7afc7cbd3fc0ea`
+
+SUMMARY: For Hq=int P U^q, q in [1/2,1], ambiguity Fisher is at most leverage Hq plus (2q-1)/(2q) times heat derivative. At q=1, G_b<=kappa B+ordinary Brier Fisher. Large-contrast/current limitations retained.
+
+AUDIT: `audits/alternative_audit_gaussian_ambiguity_fisher_interpolation.md`, blob `da3c137783e53e8798f47981e3067e70a66e80bd`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## GRD27 — CHECKED, actual ledger and scoped obstruction
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_gray_receiving_posterior_refit_and_denominator_gate.md`
+
+SOURCE_HASH: `c8bc647796d48f2f3ba0612e2eca07560d3cfd91`
+
+SUMMARY: True gray receiving debit includes an ordinary/receiving posterior-refit square; killed jump gain/sink cancel to sender loss. Gray overshoots and atomic secants retained. Geometry/fidelity alone do not give a local denominator.
+
+AUDIT: `audits/joint_current_audit_gray_receiver_refit_and_denominator.md`, blob `b494e7656a8fc35d6af1854fe30b59eece0ae5f0`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## RGP27 — CHECKED, actual large receiving interface
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_position_resolved_large_gray_jump_payment.md`
+
+SOURCE_HASH: `7c2fc86548341314e3c97cb9aa508c52b4736a6a`
+
+SUMMARY: With X exact and matched Student V noise, actual large-gray receiving loss has a positive-power bound from stopped own-color error. Small/continuous exits and a full copied current remain.
+
+AUDIT: `audits/joint_current_audit_position_resolved_gray_jump_payment.md`, blob `aa69b25ddfddc1b9113a596014f83baeed10b3fe`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## RGC27 — CHECKED, colorwise receiving domination
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_student_large_receiver_domination_and_spatial_garbling.md`
+
+SOURCE_HASH: `5f45a9a11c2e50b51dc61cb6b4d10007a38a5fc7`
+
+SUMMARY: Matched Student-convolved large receiver is dominated by stable rate times ordinary occupation, colorwise. Any subsequent common channel preserves domination, including independent spatial noise. No correlated-Gaussian or continuous-exit conclusion.
+
+AUDIT: `audits/joint_current_audit_student_receiver_domination_and_spatial_channel.md`, blob `a6ee0e0a69a3f8583c7de7d8edeb90c509bb2509`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## SGC27 — CHECKED CONDITIONAL reduction; SGC10 UNPROVED
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_gaussian_joint_cutoff_clock_and_small_gray_gate.md`
+
+SOURCE_HASH: `c7d805706ca3e8d5ef6f011b11ea43845c3a13bf`
+
+SUMMARY: Large killed Gaussian jumps cost only sender risk clock. Exact remaining external terms are true small/continuous receiving debits. An additional positive-power horizon-averaged payment would close every fixed contrast; that premise is explicitly unproved.
+
+AUDIT: `audits/joint_current_audit_gaussian_joint_cutoff_small_gray_gate.md`, blob `ef29976b6fa6469beb5770bddde8d2b2cb05a188`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## PCJ27 — CHECKED, all-jet static obstruction
+
+FILE: `research/2026-11-17-morning-continuation/notes/root_pure_color_cones_and_power_potential_jet_obstruction.md`
+
+SOURCE_HASH: `979cad3a8c6ead8d7ebc7f19fee19f3d29f4bd59`
+
+SUMMARY: Nonnegative convex pure-color-zero potential must vanish. An actual Gaussian jet makes BPF Qp heat Hessian negative while its power current is positive of order sqrt(p-1), excluding the specified pointwise completion; no integrated/native inference.
+
+AUDIT: `audits/joint_current_audit_pure_color_power_potential_jets.md`, blob `66bf81c2f84178e23850531a306cfe94d700158e`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## PAV27 — CHECKED, actual full-row time-averaged projection theorem
+
+FILE: `research/2026-11-17-morning-continuation/notes/root_one_projection_time_average_besov_density.md`
+
+SOURCE_HASH: `8d61813e51b9604f6cf0a98c1229359ad5436f00`
+
+SUMMARY: BV off-resonant measure plus the native velocity-slab bound proves B^eta_(1,infinity), eta=beta/(1+sigma+beta), and Lp for p<1/(1-eta), for one projection after a fixed C1 time average. True stops/colors retained; no time-retaining or joint density.
+
+AUDIT: `audits/joint_current_audit_one_projection_time_average_besov.md`, blob `5b54b1aaa30dd2ab148c5cb643dfee8bf50b6595`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## HGR27 — CHECKED, same-noise moment and small-remainder theorem
+
+FILE: `research/2026-11-17-morning-continuation/notes/root_hellinger_gaussian_moments_and_product_remainder.md`
+
+SOURCE_HASH: `90184ee0d7a21d7126e0ba295e4a369244dd2609`
+
+SUMMARY: Gaussian posterior tail min(H,Cexp(-ct^2)) yields an H log^2 remainder. Three independent covariance blocks bound all fixed decorated factors by the common upper-covariance Brier risk, paying the small fourth remainder by the linear width budget. Full tails and geometry remain.
+
+AUDIT: `audits/joint_current_audit_hellinger_gaussian_moments_product_remainder.md`, blob `1feaae064018f061c6d13caefcbb108f1a698319`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## TCH27 — CHECKED, independently parameterized replicated-law ledger
+
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_original_color_tensorized_hellinger_current.md`
+
+SOURCE_HASH: `23c4a61bf3d7e1a924e3880cc9b2c9ed1e13631a`
+
+SUMMARY: Initial-only equal-tag restriction preserves original block compensators and masses pi_i^k. Independent covariance divergences tensorize exactly; two/three copies recover linear B width budgets. Stronger k>2 tail/power fine estimate requires a uniform C/z bound at the exact tensorized prior, not merely an averaged source-fiber bound. Full marks, summed clock and geometry retained.
+
+AUDIT: `audits/joint_current_audit_original_color_tensorized_hellinger.md`, blob `c4f7d90dfd458b54bd0ab3b3ee0a3ae6b397db8f`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## Additional note — WORKING / NOT INDEPENDENTLY CERTIFIED HERE
+
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_preservation_checkpoint_after_window.md`
+
+SOURCE_HASH: `4bb0bdd77290672dc37be7f3fe18ac69adabeafd`
+
+SUMMARY: Preserved exact work. Read its own status and any review; no checked target conclusion is implied.
+
+## Additional note — ARCHIVED SUPERSEDED VERSION
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_gaussian_joint_cutoff_clock_and_small_gray_gate_v1.md`
+
+SOURCE_HASH: `2dd1de1eaaa9dc3724be495c5403f1d10ea15509`
+
+SUMMARY: Preserved exact work. Read its own status and any review; no checked target conclusion is implied.
+
+## Additional note — WORKING / NOT INDEPENDENTLY CERTIFIED HERE
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_threshold_averaging_unfinished_checkpoint.md`
+
+SOURCE_HASH: `7406d9bac24c0cd82eb5faf117952c6d4bb1d736`
+
+SUMMARY: Preserved exact work. Read its own status and any review; no checked target conclusion is implied.
+
+## Additional note — WORKING / NOT INDEPENDENTLY CERTIFIED HERE
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_hellinger_receiving_integrability_ledger_draft.md`
+
+SOURCE_HASH: `4d9163c136a36622786ddc9c5767e6ba774e8798`
+
+SUMMARY: Preserved exact work. Read its own status and any review; no checked target conclusion is implied.
+
+## Additional note — WORKING / NOT INDEPENDENTLY CERTIFIED HERE
 
 FILE: `research/2026-11-17-morning-continuation/notes/joint_current_slope_energy_pairing_returns_risk_ledger.md`
 
 SOURCE_HASH: `c1103082c64ba4432f4ee80f33c51c903dff647b`
 
-SUMMARY: Working note; inspect its exact statement and matching review before reliance.
+SUMMARY: Preserved exact work. Read its own status and any review; no checked target conclusion is implied.
 
-## Corrections and preserved versions
-
-CND27 v2 repairs the compact-source premise; BAM removes a high spatial
-moment premise from the conditional velocity estimate. CCA27 v2 keeps its
-proper-class scope. CWG27 v2 retains both colors. PHE27 v2 fixes its focal
-integrating-factor prose. RGL27 v2 keeps the fresh Palm receiver mixed.
-GEL27 v2 includes the all-dimensional faster physical schedule. GSP27 v2
-credits inherited Gaussian mechanisms. IPC27-A records statistical domination.
-GGF27 v2 uses exact nonlinear BV secants at time-atomic exits. BGR27 v2
-repairs a natural/raw-X cohort transplant by proving its same-law phase budget.
-BCC27 v2 distinguishes individual removal gradients from summed bounded-hazard
-payments and records BSC’s countertest to a stronger Brier score completion.
-SFF27 improves the fine-face parameter selection without changing BPF’s
-correct diagnosis of its earlier, weaker fixed-floor estimate.
+## Preserved versions and exact reviews
 
 - `versions/README_publication_02.md`: `aed1226904c088d1183bfa31c3d5a530a3c410c5`
 - `versions/README_publication_03.md`: `aa87fda4f4531cc07e33f40649e34e7a940dd11c`
 - `versions/README_publication_04.md`: `8c93cd0933c400c2c9dc505c38292cb7b102fb3f`
+- `versions/README_publication_05.md`: `0e4b1381b6e69668e31f5e27bfabc172380cc50c`
 - `versions/SOURCE_INDEX_publication_01.md`: `95ce9f2c056a8ac40e67895a94df47e66c666b25`
 - `versions/SOURCE_INDEX_publication_02.md`: `f6f83c8035cc2a51ffad03eff71c079d3ea41a30`
 - `versions/SOURCE_INDEX_publication_03.md`: `ce5a5ad1eb44734217780408512af384cbd3431b`
 - `versions/SOURCE_INDEX_publication_04.md`: `f5904769f65209f8cd5ca5a1cec709f8f305e9d8`
+- `versions/SOURCE_INDEX_publication_05.md`: `7abb8571bce5f63d18a87d196b87d6530963dc6d`
+- `versions/alternative_asymmetric_hellinger_matrix_clock_and_exponent_interval_v1.md`: `9c20cc0c71903d0c1285c7296e9b3227a7e9294f`
 - `versions/alternative_binary_gaussian_remainder_and_moving_label_budget_v1.md`: `6a781c7675408f70c4f76e6bd3f6c326e0e73571`
 - `versions/alternative_compact_core_affine_risk_and_improved_clock_v1.md`: `f88bee9d488a9030eff7947e557bec39240f2a27`
 - `versions/alternative_expanded_gray_gaussian_fine_faces_and_exit_current_v1.md`: `adcda82400e3aa11c85e5c1c59907baa1be62bba`
 - `versions/alternative_fixed_dimension_cylindrical_decoder_and_native_weights_v1.md`: `a64fda4bf5d813f7ed95939d765c8e61668fed9f`
 - `versions/alternative_gaussian_small_mark_power_remainder_and_scale_potential_v1.md`: `b9d3eedd8703be1924558414cca6cd0a571dff5f`
+- `versions/alternative_original_color_tensorized_hellinger_current_v1.md`: `7e994dd5e61dc6bb044732b69fde9e0ddef98d12`
 - `versions/alternative_product_focal_horizon_extension_and_direct_integral_v1.md`: `0cec230d7a01bd7699f50a34d4c7ce0f3e40774f`
 - `versions/checkpoint_publication_02.md`: `d2c35f96222a46c347d370a59e22a1ef7690403f`
 - `versions/checkpoint_publication_03.md`: `7dcf730aa2c6fac6a153e8ee1185f1cc6f37bda2`
 - `versions/checkpoint_publication_04.md`: `68ec250b846eaeae92a62e3ed4b6c633691d4da8`
+- `versions/checkpoint_publication_05.md`: `ec9eb58729271f61bb5356da69f93ef306e97d66`
 - `versions/joint_current_gaussian_endpoint_upgrade_and_linear_affine_clock_v1.md`: `40f5c07803bd11eee8a950cee804f95d0f271626`
 - `versions/root_binary_coefficient_centering_and_exit_payments_v1.md`: `776bae19ef3c32d2e252f26ceb8b73463fc990df`
 - `versions/root_reciprocal_ground_change_for_actual_natural_laws_v1.md`: `e1fc2dd881ab5f31eda6ac8d970655afa76ab49e`
@@ -892,13 +1097,15 @@ correct diagnosis of its earlier, weaker fixed-floor estimate.
 - `versions/window_README_publication_02.md`: `3beba287bf96180945e674c72eedf9cf1ada8271`
 - `versions/window_README_publication_03.md`: `7ad8c5e31dab90d5c1f097233b54b1a72aa0eb4b`
 - `versions/window_README_publication_04.md`: `8cf353793d8d72982560619daebfc69fe5334746`
-
-## Exact review records
-
+- `versions/window_README_publication_05.md`: `a57d80444d32a70fecf4d5431b395ac350b95005`
 - `audits/alternative_audit_binary_coefficient_centering_v2.md`: `a55422f6a1e84aad5a87026d9c769a8975d43021`
+- `audits/alternative_audit_brier_matrix_divergence_countertest.md`: `2527c1fbc7246be9b14bbb7945148996d5d5b07e`
 - `audits/alternative_audit_complete_off_resonant_transport_inverse.md`: `33f1cd6c79c51502b6e7904e4aeb805a6e267ad5`
 - `audits/alternative_audit_fourier_phase_defect.md`: `0f768d37ad17823614a21e8cbea2a4ef6d6eb8e4`
+- `audits/alternative_audit_gaussian_ambiguity_fisher_interpolation.md`: `da3c137783e53e8798f47981e3067e70a66e80bd`
 - `audits/alternative_audit_hellinger_geometric_score.md`: `f76b7cf729f8141a80482c6ea353162d93a40df0`
+- `audits/alternative_audit_hellinger_heat_orientation_countertest.md`: `f128d99e042b9f235e9dc2ef5da2dddac0b5d221`
+- `audits/alternative_audit_matrix_hellinger_covariance_divergence.md`: `f81d1af1de4f900f947149bf19049d4510305b4b`
 - `audits/alternative_audit_native_bit_fourier_sum.md`: `3c58b385dfe51b7a2fa7bb34db856b44a98217a5`
 - `audits/alternative_audit_original_color_fixed_noise_clocks.md`: `9065ae0513aff667083639dc1520e19e23d29138`
 - `audits/alternative_audit_positive_fourier_velocity_measure.md`: `7e1ce017bc4b59ef5a9839bd1750ff13ce6fec32`
@@ -920,30 +1127,42 @@ correct diagnosis of its earlier, weaker fixed-floor estimate.
 - `audits/audit_pressure_natural_superposition_and_marked_resets.md`: `35e369ff7e94de1c1519fc24af17962988b0190a`
 - `audits/audit_pressure_ordinary_damping_refinement.md`: `f13ab04ab17cf4875ef282c05bb61a6600976b58`
 - `audits/audit_pressure_paid_bessel_supersolution.md`: `6a756cde979a437983154eacf2521a109b31826d`
+- `audits/audit_pressure_preservation_inventory.md`: `3ab54a199d4d5cb1fa5a4aa0cea95c4e5682be15`
 - `audits/audit_pressure_reciprocal_ground_change.md`: `318e43b9855373cfc3e5077d3afd7f9640ff094b`
 - `audits/audit_pressure_reset_likelihood_threshold.md`: `379fad08c574936dcd9d196d943ce347dd95b803`
 - `audits/audit_pressure_slope_forcing_and_unspent_scores.md`: `3d2a430c281c74558b38cb3eedb8066591867a43`
 - `audits/audit_pressure_uniform_ground_hellinger_comparison.md`: `94b4d30d3b635263b8fe4dddcf279e5b53cc6a2d`
 - `audits/joint_current_audit_aged_product_focal_affine_face.md`: `e8c39ef8f0659436538e6d47f4e08a8bdb534405`
+- `audits/joint_current_audit_asymmetric_hellinger_matrix_interval.md`: `6fd8c85877b61f0084cd6135660f61391961ba58`
 - `audits/joint_current_audit_binary_gaussian_remainder_and_label_budget.md`: `ba9b12cbbab933f6c904a201e412feddfc6cddc8`
 - `audits/joint_current_audit_birth_anchored_conditional_moments.md`: `7bc801d06f57612f696222136afe48060b54a769`
 - `audits/joint_current_audit_bounded_mark_graph_and_annular_floor.md`: `49307803ef82551377d9e97f8dab860a615c86c7`
 - `audits/joint_current_audit_coefficient_bit_and_semiconvex_score.md`: `f3c45b347a283793d0f7bfa04e5ddc878dc94825`
 - `audits/joint_current_audit_coefficient_bit_gaussian_score_countertest.md`: `711b3960eb42c1ade8dec093ca6191b5e3913293`
 - `audits/joint_current_audit_complete_decoder_deficit_transport.md`: `19f5fc824ea7e634b73d762fe22a8b07a7743b82`
+- `audits/joint_current_audit_covariance_aperture_and_kinetic_weight.md`: `32ae6d0259a18893a028712c2fe85a052684a6ff`
 - `audits/joint_current_audit_edge_forcing_and_reset_explained_work.md`: `7b31587787bf99df5a12e0a763d5d18d885383a3`
 - `audits/joint_current_audit_exact_gaussian_clock_and_averaged_gray_exits.md`: `abc62cd66bbd85e3256911a916c2abb0bc53ad0a`
 - `audits/joint_current_audit_expanded_gray_gaussian_fine_faces.md`: `88fea0446d681ea51567f80b037db9603dae1ad3`
 - `audits/joint_current_audit_expanded_gray_gaussian_fine_faces_v2.md`: `f8b95f6719f5e31ece263ec56f59f1c18afe5b76`
+- `audits/joint_current_audit_gaussian_joint_cutoff_small_gray_gate.md`: `ef29976b6fa6469beb5770bddde8d2b2cb05a188`
 - `audits/joint_current_audit_gaussian_small_mark_power_remainder.md`: `01056ac67d5b66551148c054f3e310df07190ad6`
+- `audits/joint_current_audit_gray_receiver_refit_and_denominator.md`: `b494e7656a8fc35d6af1854fe30b59eece0ae5f0`
+- `audits/joint_current_audit_hellinger_gaussian_moments_product_remainder.md`: `1feaae064018f061c6d13caefcbb108f1a698319`
 - `audits/joint_current_audit_integrated_positive_coarsening.md`: `43a1939eb1f1bdfef66f3984ca6d142e19204c8f`
+- `audits/joint_current_audit_logarithmic_ambiguity_potential.md`: `b31bae1eedd080c8addc75a4d7a7973c867832bf`
+- `audits/joint_current_audit_one_projection_time_average_besov.md`: `5b54b1aaa30dd2ab148c5cb643dfee8bf50b6595`
+- `audits/joint_current_audit_original_color_tensorized_hellinger.md`: `c4f7d90dfd458b54bd0ab3b3ee0a3ae6b397db8f`
 - `audits/joint_current_audit_partial_observation_color_pressure.md`: `6278d683e1fcb58a0619fdffe9178314312268c6`
+- `audits/joint_current_audit_position_resolved_gray_jump_payment.md`: `aa69b25ddfddc1b9113a596014f83baeed10b3fe`
 - `audits/joint_current_audit_positive_fourier_submeasure_decay.md`: `ae1b11b14d5fca15a4ef676f7b96c452288395ae`
 - `audits/joint_current_audit_product_focal_horizon_extension.md`: `1a06a85952e9161b75ef2435bdad109fb7e02783`
 - `audits/joint_current_audit_projected_pressure_paid_schedule.md`: `1c62ee27187f7038f0d1441e3667b29056677b1a`
+- `audits/joint_current_audit_pure_color_power_potential_jets.md`: `66bf81c2f84178e23850531a306cfe94d700158e`
 - `audits/joint_current_audit_regenerative_duration_area_formula.md`: `bee3df497a2a09e6f2ae9bee221cbd6390b0bad3`
 - `audits/joint_current_audit_retained_time_color_graph_forward_limit.md`: `0732155593317a73bc6a50ae9f63c633e2582fcd`
 - `audits/joint_current_audit_student_boundary_fractional_energy.md`: `0e6cb20c69fba0635da1f7ff0f59237a4111f974`
+- `audits/joint_current_audit_student_receiver_domination_and_spatial_channel.md`: `a6ee0e0a69a3f8583c7de7d8edeb90c509bb2509`
 - `audits/joint_current_audit_unkilled_selected_gaussian_power_fine_face.md`: `bc98402ad9cc2ade1e945fd2e0ceea6ef671cd4e`
 - `audits/root_audit_bayesian_refit_and_gaussian_coarsening.md`: `3b55f0ccf61979afdbc0158d152d505061850364`
 - `audits/root_audit_complete_decoder_primitive_coercivity.md`: `49222d42bdf52ef7699abba6cffd1a6f1bad8eb5`
@@ -965,22 +1184,23 @@ correct diagnosis of its earlier, weaker fixed-floor estimate.
 - `audits/root_audit_student_profile_hierarchy.md`: `5b06d34078bec2600baf62a81100f639fd6aae2a`
 - `audits/root_audit_student_scale_and_projected_pressure.md`: `4e1d3970f82e3b44fc8ff214954f61713124704d`
 
-## Navigation and receipts at this snapshot
+## Navigation and publication receipts
 
-- `README.md`: `0e4b1381b6e69668e31f5e27bfabc172380cc50c`
-- `SUMMARY.md`: `65c941d6a74832eb875bdc2c951feb453b87275e`
-- `checkpoint.md`: `ec9eb58729271f61bb5356da69f93ef306e97d66`
-- `docs/research/CURRENT_STATE.md`: `e93c9e1be74c17530c4aa8d9c1a16e365e5d2b7a`
-- `docs/research/OPEN_PROBLEMS.md`: `2b538e0e136b7f060bf3889eaa631305565693a5`
-- `docs/research/APPROACHES.md`: `e2b8349b5e3f1abda57f674517559caeddcde024`
-- `research/2026-11-17-morning-continuation/README.md`: `a57d80444d32a70fecf4d5431b395ac350b95005`
+- `README.md`: `d9efd9d8695c67ae73763a8cf764b31f619d4c23`
+- `SUMMARY.md`: `047af2b182b8eb64b4e9d60768d0061a10efc820`
+- `checkpoint.md`: `a57c397921670afb6e4f8186de31b58d567b633c`
+- `docs/research/CURRENT_STATE.md`: `fbb4eb58b3755b427944705a48ff72b6ceb9a2f4`
+- `docs/research/OPEN_PROBLEMS.md`: `ff466b519752c462e6ca1cb02f07cedc1473e40b`
+- `docs/research/APPROACHES.md`: `3f8291608e08f9a448d40049842527784b5f9f84`
+- `research/2026-11-17-morning-continuation/README.md`: `849bb6d34502659a3805ae6b86d82e95209e6f0f`
 - `research/2026-11-17-morning-continuation/outputs/publication_01_receipt.json`: `601b777951cbdf5160785cd9d161debe7cd92ca2`
 - `research/2026-11-17-morning-continuation/outputs/publication_02_receipt.json`: `6f6b8d640a99233042421dcb093cd96ce888165e`
 - `research/2026-11-17-morning-continuation/outputs/publication_03_receipt.json`: `bab87cd2a73e10c50c0e7e0d1fa215b703cbeb73`
 - `research/2026-11-17-morning-continuation/outputs/publication_04_receipt.json`: `659811e4f03c2b76db52dd0125d5130796bf8d2c`
+- `research/2026-11-17-morning-continuation/outputs/publication_05_receipt.json`: `5a87403d5c799766b7edb88a3d593f839b0efd9d`
 
-## Exact target and inherited evidence
+## Exact target
 
-Each proof and audit records its complete inherited sources. The authority
-remains launch_message.txt (524f80602f92cc3a7529e4dff5a6d3a849de0c50),
-copied exactly in TARGET.md (7cec0ec9965a2ec783f4c80b2af915ee29632f24).
+Authority: launch_message.txt, blob524f80602f92cc3a7529e4dff5a6d3a849de0c50.
+Exact TARGET.md copy:7cec0ec9965a2ec783f4c80b2af915ee29632f24.
+Complete verbatim target remains in checkpoint.md.

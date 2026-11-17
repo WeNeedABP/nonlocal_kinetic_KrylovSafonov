@@ -1,0 +1,76 @@
+{
+  "identifier": "PCJ27",
+  "scope": "pointwise all-jet current only; no integrated native counterexample",
+  "exact_checks": {
+    "potential_hessian_residual": "0",
+    "current_hessian_residual": "0"
+  },
+  "parameters": {
+    "a0": 1,
+    "a1": 2,
+    "theta": "1/8",
+    "M": 2,
+    "Gaussian_variance": 1
+  },
+  "rows": [
+    {
+      "epsilon": "0.1",
+      "g": -3.1622776601683795,
+      "hessian_Q_over_P_power": -2.2802758086713637,
+      "J_over_P_power": -0.16193583742358933,
+      "R_over_P_power": 0.06696700846319259,
+      "J_over_R": -2.4181435178278115,
+      "J_over_sqrt_epsilon": -0.5120860810652752
+    },
+    {
+      "epsilon": "0.01",
+      "g": -10.0,
+      "hessian_Q_over_P_power": -1.7990305880454376,
+      "J_over_P_power": 0.0540311929185703,
+      "R_over_P_power": 0.006907504562964098,
+      "J_over_R": 7.82210021376878,
+      "J_over_sqrt_epsilon": 0.540311929185703
+    },
+    {
+      "epsilon": "0.001",
+      "g": -31.622776601683793,
+      "hessian_Q_over_P_power": -1.754769573854002,
+      "J_over_P_power": 0.027062546952667993,
+      "R_over_P_power": 0.000692907009547478,
+      "J_over_R": 39.05653511910917,
+      "J_over_sqrt_epsilon": 0.8557928765567985
+    },
+    {
+      "epsilon": "0.0001",
+      "g": -100.0,
+      "hessian_Q_over_P_power": -1.75047288038301,
+      "J_over_P_power": 0.0095449107053766,
+      "R_over_P_power": 6.931231584642809e-05,
+      "J_over_R": 137.70872591423424,
+      "J_over_sqrt_epsilon": 0.95449107053766
+    },
+    {
+      "epsilon": "0.000001",
+      "g": -1000.0,
+      "hessian_Q_over_P_power": -1.750004712121505,
+      "J_over_P_power": 0.0009954526900130807,
+      "R_over_P_power": 6.931469403334938e-07,
+      "J_over_R": 1436.1351570478525,
+      "J_over_sqrt_epsilon": 0.9954526900130806
+    },
+    {
+      "epsilon": "0.00000001",
+      "g": -10000.0,
+      "hessian_Q_over_P_power": -1.7500000471046335,
+      "J_over_P_power": 9.995453038733183e-05,
+      "R_over_P_power": 6.931471781576803e-09,
+      "J_over_R": 14420.39058039615,
+      "J_over_sqrt_epsilon": 0.9995453038733184
+    }
+  ],
+  "limits": {
+    "hessian_Q_over_P_power": "-7/4",
+    "J_over_sqrt_epsilon": "1",
+    "sqrt_epsilon_times_J_over_R": "1/log(2)"
+  }
+}

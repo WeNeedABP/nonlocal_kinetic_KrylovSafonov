@@ -1,0 +1,301 @@
+{
+  "recorded_utc": "2026-11-17 18:35:59 UTC",
+  "purpose": "Preservation after the fixed research deadline; no new research",
+  "outside_repository_artifacts": [],
+  "files": [
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_binary_coefficient_centering_v2.md",
+      "bytes": 4873,
+      "git_blob": "a55422f6a1e84aad5a87026d9c769a8975d43021",
+      "sha256": "4d326dd0a4e3aa0c2dde7beb8311ba5139ab134295df9a21811133b805bb3fc0"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_brier_matrix_divergence_countertest.md",
+      "bytes": 3097,
+      "git_blob": "2527c1fbc7246be9b14bbb7945148996d5d5b07e",
+      "sha256": "0ed8e7571d439132d2b4ccd1834970e2786ff312f27eab7411a0f5912437638f"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_complete_off_resonant_transport_inverse.md",
+      "bytes": 4275,
+      "git_blob": "33f1cd6c79c51502b6e7904e4aeb805a6e267ad5",
+      "sha256": "f918e7a214c41d89ded7d500ec462ad8db64ec5bf09b0825923b259cf5b2328a"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_fourier_phase_defect.md",
+      "bytes": 3636,
+      "git_blob": "0f768d37ad17823614a21e8cbea2a4ef6d6eb8e4",
+      "sha256": "a52a0afd8274838d2065db90708598764f785996b3416592bc48cdfad9133255"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_gaussian_ambiguity_fisher_interpolation.md",
+      "bytes": 2503,
+      "git_blob": "da3c137783e53e8798f47981e3067e70a66e80bd",
+      "sha256": "13cbe92d8e36d28c5473a56030c478a82ab749be96068af213ee399d0b0cfd08"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_hellinger_geometric_score.md",
+      "bytes": 4438,
+      "git_blob": "f76b7cf729f8141a80482c6ea353162d93a40df0",
+      "sha256": "1a5a7e9f2675b66599e6366f06d5e40326b9456143c01cb04c7927cecc4b2512"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_hellinger_heat_orientation_countertest.md",
+      "bytes": 3026,
+      "git_blob": "f128d99e042b9f235e9dc2ef5da2dddac0b5d221",
+      "sha256": "89f9d05370166e5aa3802b7bcbcfdee2a180d641814a02e3b1db4930e666760b"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_matrix_hellinger_covariance_divergence.md",
+      "bytes": 4141,
+      "git_blob": "f81d1af1de4f900f947149bf19049d4510305b4b",
+      "sha256": "fe57f140d69fd928fa0fb4e2ffab473617273bd410b0a20fe7241d4d1226b298"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_native_bit_fourier_sum.md",
+      "bytes": 4784,
+      "git_blob": "3c58b385dfe51b7a2fa7bb34db856b44a98217a5",
+      "sha256": "dcb17efe389e005d38f9511bc2218c6b5d4591011c0cf3fd0da07f26ce9ce90e"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_original_color_fixed_noise_clocks.md",
+      "bytes": 5717,
+      "git_blob": "9065ae0513aff667083639dc1520e19e23d29138",
+      "sha256": "40779cd94508244763af662a6ca9c5160b60c0bce4d90eb313db1336063cb20d"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_positive_fourier_velocity_measure.md",
+      "bytes": 6579,
+      "git_blob": "7e1ce017bc4b59ef5a9839bd1750ff13ce6fec32",
+      "sha256": "37400989e9673580c38eac0b8f85b6fb292a50ed2788f358288dd7d4478aeadd"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_student_extension_energy_and_boundary_flux.md",
+      "bytes": 6875,
+      "git_blob": "abbf4f54dc84609d9effa4ccba49910e02face23",
+      "sha256": "e7279e1fa9117c030594ee3127819555a8fecf7b48d96c7434776d5df4bc9dc8"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_vector_positive_fourier_measure.md",
+      "bytes": 2522,
+      "git_blob": "9e99fc2955babdd9332cb65ae737a6742fe7e890",
+      "sha256": "0ac9b7b67f7e8064a60a8a5db5953d58e157f4f996a6e55ee2662d72170c044b"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/code/alternative_coefficient_bit_score_probe.py",
+      "bytes": 6358,
+      "git_blob": "f792b01f9c1201eb8fe96e9d8efb069c01c4baf8",
+      "sha256": "23824d9e85fd2fb2b2cdd73be90eb2939039f4da510ecbe7b514d93807525839"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/code/alternative_gaussian_scale_potential_probe.py",
+      "bytes": 3264,
+      "git_blob": "ba33e67ffbaf1f0e8fc4afa01f7f69ed1f36ba17",
+      "sha256": "81a260b9ae30e107b7f8652fa37a30d5ca85a83396fff05017d2d18cd9d7cc82"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_aged_product_focal_affine_coarse_face.md",
+      "bytes": 16291,
+      "git_blob": "0c17c5fd76a6e7e9bb614d4ed0eb8770851c277a",
+      "sha256": "fa368add06f22e6d84308b5c170d6eb59e49064d71258a5d6d3f32cd8dfc4537"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_asymmetric_hellinger_matrix_clock_and_exponent_interval.md",
+      "bytes": 11121,
+      "git_blob": "46497bb9279be318137479e524c126ba9cdb49a1",
+      "sha256": "05d9a6f0e009bbb4a330c5bc01fa9705b4d69fc3a78bdd83ddf2fb4e4e0fea73"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_binary_gaussian_remainder_and_moving_label_budget.md",
+      "bytes": 16480,
+      "git_blob": "bd492bf2be595774ac9e6634a668012f8a67462c",
+      "sha256": "3fb4c8e73c05860c7c41c6ae9aec9d182342de56e82906a677f2a1167f50dc7f"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_centered_coefficient_bit_and_semiconvex_score_identity.md",
+      "bytes": 9509,
+      "git_blob": "26a80737e803e717c29fc3b48f445d21c3d0dee7",
+      "sha256": "b64c7cad122dea0e8113e676be5677864304597fb8fcc0d2c9f97801d14e3c98"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_coefficient_bit_score_gaussian_overlap_countertest.md",
+      "bytes": 9150,
+      "git_blob": "e75cb8bc2feddc02a91a5f5df781fd7a7b57de7f",
+      "sha256": "fefa4ca9565099928793fc58073746e290c418bff6bc01ea98ad36989e746dac"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_compact_core_affine_risk_and_improved_clock.md",
+      "bytes": 12933,
+      "git_blob": "72570f0f55850db2fee1bbe2fd51047b327d3adb",
+      "sha256": "78b6af94a9d3aeac3df50adfb5f95fdfcfb29b864f72fb0cfbe79189cbb3781c"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_covariance_aperture_sides_and_kinetic_weight_ledger.md",
+      "bytes": 10278,
+      "git_blob": "0c2ff526ce761e9809a6dc9e3e0a24a1252fac06",
+      "sha256": "2f4078c5611ff6a6596d8f73933c86085d404231bc6e4c9e50ad98ec646faa28"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_expanded_gray_gaussian_fine_faces_and_exit_current.md",
+      "bytes": 14233,
+      "git_blob": "1586efce4a48fbcfa1844ca5ee67918e88cb2065",
+      "sha256": "dc42c643688ae6bd5dbcb6805d187eb66d8e9f342470298d21acfee8fc94a577"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_fast_reset_focal_torus_trace_obstruction.md",
+      "bytes": 16793,
+      "git_blob": "1bfb6880a743e0107812aaa3e5eb2c46d694ee79",
+      "sha256": "e2d8a6f220bbf98fd9c77eac2530048e6ccfd5716db68258f287106c292b3da1"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_fixed_dimension_cylindrical_decoder_and_native_weights.md",
+      "bytes": 14803,
+      "git_blob": "929f7ebcc6d3a08ad7717d2ee37833c478fc3635",
+      "sha256": "5a9416d585b3b190c1b5b82aa5b3815804ae8a1e427e3a77652b4574ed691628"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_focal_product_affine_joint_collision_bound.md",
+      "bytes": 11970,
+      "git_blob": "b9630431778c020f42ee5431834aa3d320eb7bf6",
+      "sha256": "df0b7a3b4269f66562f641662354c6e1e1bb66742230f5dd3baf66408f91f4c8"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_full_even_row_gaussian_brier_clock.md",
+      "bytes": 9517,
+      "git_blob": "bc0082d3b62cf82363299596917b2678d0482ca8",
+      "sha256": "e4e3ae8c0787b8cea67ad430540e42b94441a34aacb7281e18d0011df1c1ed37"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_gaussian_small_mark_power_remainder_and_scale_potential.md",
+      "bytes": 18042,
+      "git_blob": "094d26f47151a5b4b26024487a78dfb04cc01000",
+      "sha256": "7942c020d2c43cf49bd3c4a8f7299255793bf7028394cd93f4a0ae5f5492e972"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_logarithmic_ambiguity_potential_and_heat_orientation.md",
+      "bytes": 13967,
+      "git_blob": "e5d8edfb9d7364ade56a6626e77ef4a94338a8ad",
+      "sha256": "d2d25c2080c0e2b152a35e50b3ef0083aaae61d6bf0e9045ef5938a5fd469ff3"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_optimal_reset_likelihood_threshold.md",
+      "bytes": 9704,
+      "git_blob": "596f74253fe27011b17fca135d258b40d8fa2aba",
+      "sha256": "9d8b5e5e1181b75deeb4df452399b2c6011c1c72bdc5f4d6481d9be879ee12d2"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_ordinary_focal_affine_cancellation_and_row_correlation.md",
+      "bytes": 10350,
+      "git_blob": "90be61d3756dcea11e7ce8b8dc0783ade8069938",
+      "sha256": "c9efa827d60da055ec1adff37356b62ed43c658246c7018c45f0278275018410"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_original_color_tensorized_hellinger_current.md",
+      "bytes": 16831,
+      "git_blob": "23c4a61bf3d7e1a924e3880cc9b2c9ed1e13631a",
+      "sha256": "9817134ab43571a040ee753913e25af80964153f1b629fd70a960c32f817cd8f"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_positive_fourier_submeasure_decay_from_native_small_balls.md",
+      "bytes": 15600,
+      "git_blob": "8c9710c09b76c2cca3ea147c1394f57ec44c30e2",
+      "sha256": "fecbbaf9f88831c53e070efa7d46852201222515b1523caaf2ab0ccb4038d3da"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_preservation_checkpoint_after_window.md",
+      "bytes": 4794,
+      "git_blob": "4bb0bdd77290672dc37be7f3fe18ac69adabeafd",
+      "sha256": "4322715f013bc35626fddfe6240c7a212e049cc413f950738fa936f388ece092"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_product_focal_horizon_extension_and_direct_integral.md",
+      "bytes": 13211,
+      "git_blob": "d2c00644fa2785ecb6699be08b630053ccec6c9e",
+      "sha256": "640f9a20426f8d74ea5135be0a4d8881d6cfeaac0ec7dce22794ef1ae70e8e3f"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_regenerative_duration_area_formula_and_occupation.md",
+      "bytes": 11738,
+      "git_blob": "2f3cbebe2b42e97d0de35f63f5808693e4d5af93",
+      "sha256": "43e8d5e12b38922f421f048be98366b997787314c172701c89d9fdfadbcdaf09"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_uniform_short_time_ground_hellinger_comparison.md",
+      "bytes": 6362,
+      "git_blob": "8c9abb0ca55891f7939345b1d1786cb199bdbc34",
+      "sha256": "29604b54ead79f51bc243b1601257a360be9494694f4a6d16b6b2b81e44b1b37"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_unkilled_selected_gaussian_power_fine_face.md",
+      "bytes": 11876,
+      "git_blob": "320742338a112dfbad318460c9729acc6d46aacc",
+      "sha256": "0bb8f3a39c468c2ace4d3f8619a339b62c422c21a872ea2322d3a95ea840e2ce"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/results/alternative_coefficient_bit_score_probe.json",
+      "bytes": 14768,
+      "git_blob": "cafc280f770c2ea308a920ff40d7be9b956c6d25",
+      "sha256": "84760cb626bcf97d82577b3369ed80921adeb462278d0f82eea1cc8c1c2d3762"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/results/alternative_coefficient_bit_score_scaling.json",
+      "bytes": 3641,
+      "git_blob": "f94511e4ac87e9ad3e7138c1334a71ead0f5232f",
+      "sha256": "052f54341830eae119f33ef4bcea402a579113535cef3f3626bd0c7c57e785d5"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/results/alternative_gaussian_scale_potential_probe.json",
+      "bytes": 1996,
+      "git_blob": "4d690e62df7d2957f07eae92f48e03db0d9286ca",
+      "sha256": "1286f32f521400bb9ba314b3c16bc9b62b5569f13cac1067b7bb3f35399f99fb"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/alternative_asymmetric_hellinger_matrix_clock_and_exponent_interval_v1.md",
+      "bytes": 9989,
+      "git_blob": "9c20cc0c71903d0c1285c7296e9b3227a7e9294f",
+      "sha256": "3c23afa78f319d6d38eea6ead1fe6f9c1a1d763facba344a0ecb537c84ab9129"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/alternative_binary_gaussian_remainder_and_moving_label_budget_v1.md",
+      "bytes": 14110,
+      "git_blob": "6a781c7675408f70c4f76e6bd3f6c326e0e73571",
+      "sha256": "d11970c93bcd61ce03416d2c548a76f36af6c572cc9eb7bba80adabcf67ad245"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/alternative_compact_core_affine_risk_and_improved_clock_v1.md",
+      "bytes": 9388,
+      "git_blob": "f88bee9d488a9030eff7947e557bec39240f2a27",
+      "sha256": "74a009e45423e14a1caf9c3bd0d529278cdeba94c08705c34ec26b7ae1fdbcdb"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/alternative_expanded_gray_gaussian_fine_faces_and_exit_current_v1.md",
+      "bytes": 12320,
+      "git_blob": "adcda82400e3aa11c85e5c1c59907baa1be62bba",
+      "sha256": "5cd6a17fa579d04e6067927b8959cc9ddb2756dec7e62286ce87bab0d2cc7418"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/alternative_fixed_dimension_cylindrical_decoder_and_native_weights_v1.md",
+      "bytes": 13528,
+      "git_blob": "a64fda4bf5d813f7ed95939d765c8e61668fed9f",
+      "sha256": "3e0b21c23c0cb3c537348def7d615fd405819b981da36cabf1f11acd51f8c0ac"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/alternative_gaussian_small_mark_power_remainder_and_scale_potential_v1.md",
+      "bytes": 16402,
+      "git_blob": "b9d3eedd8703be1924558414cca6cd0a571dff5f",
+      "sha256": "67d667a53b6b7a62d64735ac72c1934898f3804c759333d3dc98c8944309b8e8"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/alternative_original_color_tensorized_hellinger_current_v1.md",
+      "bytes": 15122,
+      "git_blob": "7e994dd5e61dc6bb044732b69fde9e0ddef98d12",
+      "sha256": "1dc240d39da4d3f174290597aac9cf20318fae813a92d45cc9fc1b115afa8fcc"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/alternative_product_focal_horizon_extension_and_direct_integral_v1.md",
+      "bytes": 12885,
+      "git_blob": "0cec230d7a01bd7699f50a34d4c7ce0f3e40774f",
+      "sha256": "aad17c504fa8ad5830a9336e98b5c4831194dba72369e309b8cf5c53abf61f20"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "main",
+  "base_sha": "54b0b9fa63714451a902da45eafd7e8073e58ec8",
+  "tree_sha": "44686dc815f0d7253a1cb848d89df9d3c8a73757",
+  "commit": {
+    "sha": "21c42b554355f7266f164ddbe694cfd584547498",
+    "node_id": "C_kwDOVUtEQNoAKDIxYzQyYjU1NDM1NWY3MjY2ZjE2NGRkYmU2OTRjZmQ1ODQ1NDc0OTg",
+    "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/commits/21c42b554355f7266f164ddbe694cfd584547498",
+    "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/21c42b554355f7266f164ddbe694cfd584547498",
+    "author": {
+      "name": "Lukas Niebel",
+      "email": "104136171+lukasniebel@users.noreply.github.com",
+      "date": "2026-11-17T14:21:05Z"
+    },
+    "committer": {
+      "name": "Lukas Niebel",
+      "email": "104136171+lukasniebel@users.noreply.github.com",
+      "date": "2026-11-17T14:21:05Z"
+    },
+    "tree": {
+      "sha": "44686dc815f0d7253a1cb848d89df9d3c8a73757",
+      "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/trees/44686dc815f0d7253a1cb848d89df9d3c8a73757"
+    },
+    "message": "Prove original-law selected fine faces and audit Gaussian currents\n\nPreserve exact target and fixed active research window. Add scoped proofs and independent audits for Gaussian path realization, posterior floors, critical endpoint moments, bounded-mark graph reduction, original-law power fine faces, scalar coefficient and Hellinger identities, and the restricted exact Gaussian clock. Record the exact Brier score countertest and keep the unrestricted target unresolved.",
+    "parents": [
+      {
+        "sha": "54b0b9fa63714451a902da45eafd7e8073e58ec8",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/commits/54b0b9fa63714451a902da45eafd7e8073e58ec8",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/54b0b9fa63714451a902da45eafd7e8073e58ec8"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "head": {
+    "ref": "refs/heads/main",
+    "node_id": "REF_kwDOVUtEQK9yZWZzL2hlYWRzL21haW4",
+    "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/refs/heads/main",
+    "object": {
+      "sha": "21c42b554355f7266f164ddbe694cfd584547498",
+      "type": "commit",
+      "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/commits/21c42b554355f7266f164ddbe694cfd584547498"
+    }
+  },
+  "verified_at": "2026-11-17 14:21:20 UTC",
+  "full_recursive_tree_verified": true,
+  "blob_paths": 7663,
+  "tree_entries": 7816,
+  "changed_paths": 53,
+  "window_start": "2026-11-17 08:04:46 UTC",
+  "window_deadline": "2026-11-17 18:04:46 UTC",
+  "target_status": "UNRESOLVED; research active"
+}

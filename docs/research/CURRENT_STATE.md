@@ -1,3 +1,153 @@
+## Recovery status — 17 November 2026
+
+**Target v1 UNRESOLVED. The fixed research window has EXPIRED.**
+Observed start: **08:04:46 UTC**; unchanged deadline: **18:04:46 UTC**
+(09:04:46–19:04:46 Zurich). The last recorded pre-interruption clock was
+**15:21:28 UTC**, 7 h 16 m 42 s after the start. The recovery clock read
+**18:30:54 UTC**, 10 h 26 m 08 s after the start, already beyond the deadline.
+The intervening gap is not certified active research time. Subsequent work
+only preserves existing arguments, records their status, and verifies the
+repository under the user's recovery request; it is not a new research window.
+
+Five publications were already verified through
+`21c42b554355f7266f164ddbe694cfd584547498`. The present recovery saves the
+remaining notes, matching reviews, calculations, superseded versions, and
+unfinished-work handoffs. Publication receipts and the recovery inventory
+are in this window's `outputs/` directory. A complete target proof or
+fixed-parameter counterexample has **not** been established.
+
+The next executable mathematical action, in a future authorized window,
+is SGC27's SAME-law small/continuous receiving-debit estimate, with true
+overshoots, threshold normalization, creeping, and the actual CPB/GSM
+transport/fold budget. Product-copy covariance boundary/clock closure and
+PAV's missing material-time argument are alternative unresolved interfaces.
+Existing speculative threshold/creeping and time-integrated affinity
+calculations are preserved as unproved drafts, not promoted to results.
+
+# Sixth mathematical milestone — 17 November 2026
+
+**Target v1 UNRESOLVED; fixed research window EXPIRED.**
+Mathematical milestone snapshot: **15:18:32 UTC**, elapsed **7 h 13 m 46 s**.
+Recovery timing and publication status are recorded above.
+The fifth publication was verified at 14:21:20 UTC:
+`21c42b554355f7266f164ddbe694cfd584547498`, tree
+`44686dc815f0d7253a1cb848d89df9d3c8a73757`; all 7,663 blob paths.
+A sixth bundle is being assembled. Its publication is not presumed here.
+
+## Strongest additions since publication five
+
+**PAV27 proves an actual one-projection time-averaged Lp density.**
+For the FULL original even row, a fixed C1 physical-time weight, either
+original tag, and any actual stop with its true endpoint, the occupation
+projected by e.X-ct has an L1 translation modulus C|h|^eta, where
+eta=beta/(1+sigma+beta)>0 and beta is the inherited velocity-slab exponent.
+The proof splits off a velocity slab and tests the rest with
+phi(e.X-ct) chi((e.V-c)/delta)/(e.V-c). The off-resonant measure has a
+BV density with variation C delta^(-1-sigma). The result gives Lp for
+1<=p<1/(1-eta), and strong L1 precompactness for tight projected families.
+It does NOT retain physical time or all spatial coordinates. Its native
+use still needs a paid material-time/decoder interface.
+
+**SGC27 narrows the Gaussian exit obligation.**
+The actual large-jump receiver gain cancels its literal killed receiver
+sink; only a bounded sender loss remains. With cutoff b(T-s)^(1/sigma),
+all larger marks therefore cost a structural B/(T-s) clock, with no
+separate large-exit mass debit. The remaining small physical Gaussian
+quadratic pays the backward-copy Fisher. The exact ledger is
+
+    dB >= -Gamma B/(T-s) ds - dD_small^T - dD_cont^T.
+
+Gamma is finite for EVERY fixed ellipticity tuple. SGC's conditional
+closing criterion asks for a retained-horizon average of the remaining
+TRUE small/continuous debits bounded by alpha^eta times a fixed power
+of log(1/alpha). That would beat the polylogarithmic fine-floor clock
+and close this route without Gamma<1. This premise is NOT proved.
+For its unrestricted use the original CPB/GSM wider folded row is legal;
+its paid transport/fold budget must not be transplanted to GEC's different
+same-bound selector. Gray jump overshoots and creeping remain genuine.
+
+**RGP27/RGC27 pay concrete receiving pieces on the actual law.**
+With X observed exactly and matched Student velocity noise, large gray
+jump receiving loss has a positive-power bound from the native stopped
+own-color error. Its convolved receiving measure is also dominated
+color by color by C epsilon^(-sigma) times ordinary occupation. This
+survives any further common observation channel, including independent
+spatial noise; a smaller incoming cutoff r costs C r^(-sigma). These
+are large-jump statements. They do not price continuous hitting, remove
+the small-cutoff divergence, or identify a correlated kinetic Gaussian
+with a Student/product channel. GRD retains the exact posterior-refit
+square, true receiving values and time-atomic secants.
+
+**MHD27 extends the full-score Hellinger algebra to matrices.**
+The positive matrix potential M(C)=int sqrt(P0 P1)(A0+A1)/2 has a
+covariance DIVERGENCE, not a freely interchangeable amplitude derivative.
+Its complete local current is paid by that divergence, a retained
+positive Hellinger heat energy, and an explicit leverage clock.
+Covariance order intervals have legally signed lower/upper fluxes.
+HOC/CAS show why that fact alone does not close the kinetic geometry:
+partially coarse lower faces and adverse aperture sides remain, as do
+moving-weight and moving-domain terms. The actual A_eff-dependent
+covariance adjoint is a concrete possible next interface, not a paid one.
+
+**AFI27 and AHD27 quantify the entropy choices.**
+For h_q=P[u(1-u)]^q, q in [1/2,1], Gaussian ambiguity Fisher is at most
+the leverage times H_q plus (2q-1)/(2q) times its positive heat derivative.
+For q=1 this is G_b<=kappa B+ordinary Brier Fisher, without a separate
+logarithmic risk loss. Large contrast still prevents the naive Young
+absorption. For the natural asymmetric Hellinger matrix potential, the
+all-contrast coercive exponent interval is beta in [1/3,2/3]; explicit
+static Gaussian examples exclude its beta-to-zero small-clock shortcut.
+
+**The newly paid fine face is preserved, but simpler completions fail.**
+SFF27 remains valid on the original continued law with a frozen exponent
+in every predeclared branch. LAP27 extends its selected fine control to
+bounded coefficient-color logarithmic potentials using only a weak phase
+moment. The capped ambiguity entropy has the wrong heat orientation for
+a positive decreasing potential; changing the cap restores the clock.
+PCJ27 proves a pure-color convexity obstruction and a Gaussian-realizable
+ALL-JET failure for the BPF Q_p: its heat Hessian is negative while the
+power current is positive of order sqrt(p-1). This is a pointwise static
+obstruction, not an integrated/native counterexample. BSC's different
+integrated score countertest remains valid.
+
+## Preserved product-copy calculation
+
+Independent actual copies with the SAME original color, keeping their
+covariance coordinates independent, tensorize Hellinger affinities and
+matrix divergence potentials. Two copies change the potential size from
+H to H^2<=B; three copies can absorb fixed Gaussian logarithmic remainder
+weights into a common upper-covariance Brier risk. HGR's same-noise
+Gaussian posterior moment/remainder proof and TCH version 2 have matching
+written audits in SOURCE_INDEX. TCH's stronger k>2 fine decay requires
+a uniform fidelity bound at the exact tensorized prior, not merely an
+outer source-fiber average. Tensor powers do not remove the summed
+critical clock or covariance boundary obligations. The positive-floor
+receiving-integrability draft and SEP slope-energy pairing remain
+unaudited and are not used as closing results.
+
+## Exact remaining obligations and next executable actions
+
+1. Prove SGC's small-jump/continuous receiving estimate using the SAME
+   CPB/GSM transport/fold clocks, threshold averaging, or another actual
+   trace argument. Do not replace its posterior debit by mere exit mass.
+2. Complete the independently parameterized product-copy current and its
+   actual covariance-domain integration: coarse/fine fluxes, aperture
+   sides, leverage clock, moving cutoff labels and ALL physical marks.
+3. Use PAV's strong time-averaged scalar compactness only with a separately
+   paid material-time argument; the time-retaining Borel graph is open.
+4. Keep the earlier actual-law GPC/GFS/GLG/GSN interfaces, full affine
+   moments and true source records. Their weak-path results do not imply
+   rough-boundary communication. The Student boundary power remains.
+5. Audit any proposed final candidate against the complete original
+   classical problem and every fixed-tuple quantifier, full tail,
+   paired principal value, true exit and native weight.
+
+Exact statements and review hashes are in SOURCE_INDEX. Earlier milestone
+proofs and preserved navigation remain available. The fixed window has
+expired. No complete proof or target counterexample exists.
+
+## Historical record below
+
 # Fifth mathematical milestone — 17 November 2026
 
 **Target v1 UNRESOLVED. Authorized window ACTIVE until 18:04:46 UTC.**

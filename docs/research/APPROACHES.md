@@ -1,3 +1,37 @@
+# Current route decisions — milestone six
+
+Target v1 unresolved; fixed window expired at 18:04:46 UTC on 17 November.
+The current recovery preserves existing work; the actions below are for a
+future authorized research window.
+
+Prioritize the SGC exact small/continuous receiving gate and the independent
+product-copy matrix current. Large gray jumps are now paid in SGC's Gaussian
+sender clock and in RGP/RGC's separately scoped Student receiving estimates.
+Threshold averaging must retain its actual normalization, creeping and the
+correct native folded law. GEC's gamma<1 restricted result is checked, but
+its different same-bound selector does not inherit CPB's absolute transport
+budget without proof.
+
+Use SFF's original-law normalized fine face. PCJ rules out a simple all-jet
+BPF Hessian completion; it does not rule out an integrated signed current.
+MHD's covariance divergence is valid, while HOC/CAS forbid dropping the
+extra covariance directions, partially coarse lower faces or aperture sides.
+LAP's fixed-cap score payment has a positive coarse entropy; its moving cap
+has the original leverage clock. AFI improves the ambiguity Fisher bound,
+but large contrast still matters. AHD excludes the natural beta-to-zero
+shortcut outside its proved all-contrast interval.
+
+PAV is a positive whole-frequency scalar projection estimate after one fixed
+C1 time average. Do not turn it into a time-retaining or joint density claim.
+The complete decoder's material-time current remains a concrete next task.
+The product-copy mechanism is preserved at its exact reviewed or draft
+scope in SOURCE_INDEX; original colors and source weights remain unchanged.
+
+All earlier failed-route diagnoses remain available below and in the frozen
+notes. No static auxiliary countertest is a counterexample to the target.
+
+## Historical record below
+
 # Current route decisions — milestone five
 
 Target v1 unresolved; fixed window active until 18:04:46 UTC.

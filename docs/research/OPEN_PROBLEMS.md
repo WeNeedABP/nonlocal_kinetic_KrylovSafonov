@@ -1,3 +1,31 @@
+# Current open obligations — milestone six
+
+Target v1 unresolved; fixed window expired at 18:04:46 UTC on 17 November.
+The current recovery preserves existing work; the actions below are for a
+future authorized research window.
+
+
+1. Prove SGC's small-jump/continuous receiving estimate using the SAME
+   CPB/GSM transport/fold clocks, threshold averaging, or another actual
+   trace argument. Do not replace its posterior debit by mere exit mass.
+2. Complete the independently parameterized product-copy current and its
+   actual covariance-domain integration: coarse/fine fluxes, aperture
+   sides, leverage clock, moving cutoff labels and ALL physical marks.
+3. Use PAV's strong time-averaged scalar compactness only with a separately
+   paid material-time argument; the time-retaining Borel graph is open.
+4. Keep the earlier actual-law GPC/GFS/GLG/GSN interfaces, full affine
+   moments and true source records. Their weak-path results do not imply
+   rough-boundary communication. The Student boundary power remains.
+5. Audit any proposed final candidate against the complete original
+   classical problem and every fixed-tuple quantifier, full tail,
+   paired principal value, true exit and native weight.
+
+Exact statements and review hashes are in SOURCE_INDEX. Earlier milestone
+proofs and preserved navigation remain available. No complete proof or
+target counterexample exists.
+
+## Historical record below
+
 # Current open obligations — milestone five
 
 Target v1 unresolved; fixed window active until 18:04:46 UTC.
