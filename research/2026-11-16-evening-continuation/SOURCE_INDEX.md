@@ -1,3 +1,103 @@
+# Thirteenth milestone: exact frozen sources
+
+2026-11-17 04:45:22 UTC; elapsed 9:06:15; exact target unresolved.
+Separate dependency audits retain their stated scopes. The prior full index follows intact.
+
+### URM26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/fourier_uniform_ridge_mixture_and_exact_pressure_current.md`, blob `ab086bbac05d8040135dfc55f5b0256b18fee080`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/root_audit_uniform_ridge_mixture_and_exact_pressure_current.md`, blob `4f2711579101ba988397e9e48d875ba96b427833`.
+- Scope: In d=1 and sigma>1, the uniform affine-ridge mixture retains a scalar-risk lower bound, complete collision and leading-transport absorption, and a legal zero lower-ridge limit. Its exact remaining third-pressure current, birth/source faces and moving upper-ridge derivative are retained.
+
+### HPG26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/challenge_gaussian_regression_pressure_geometry_and_fifth_flux.md`, blob `3fb9425f337c5384ea615b9d7ca9849f0522181e`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/fourier_audit_gaussian_regression_pressure_and_fifth_flux.md`, blob `2d89bae5dd034a5f5a413137abb31a52f024fea8`.
+- Scope: The covariance-normalized regression has an exact positive spatial-heat metric and a transport sector controlled by its fourth residual pressure. Same-prior pressure transfer is proved. An actual one-color wrapped-position example has finite fourth pressure but infinite absolute fifth transport flux; it is not a native two-color counterexample. Heat direction and zero-noise face remain.
+
+### VSR26 v3
+
+- Statement: `research/2026-11-16-evening-continuation/notes/native_velocity_sobolev_regression_and_two_penalty_currents.md`, blob `695e220b5e8ee3fb891079bfbcf142c39d7ec930`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/fourier_audit_velocity_sobolev_regression_and_penalty_currents.md`, blob `a6d163dadb4bb420e2bd4fa249a00b396b7d365b`.
+- Scope: A fixed-reference velocity Sobolev predictor has scalar-risk coercivity and complete paid collision, with exact intercept and reference-moment transport. The DIFFERENT actual-phase derivative penalty has only conditional optimizer algebra: mixed gradient, hidden-row covariance and coefficient commutator remain. The two favorable ledgers cannot be combined.
+
+### NME26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/fourier_full_natural_row_determinant_pressure_and_ridge_defect.md`, blob `75b33d8e8b1f2a0f8e560e155166d711ee565f85`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/native_audit_full_natural_determinant_pressure_and_ridge.md`, blob `b87dfda666b2f75f91ed18795e77b0d61a6ad2ee`.
+- Scope: The full natural moment entropy includes the true drift, complete receiving tails and exact ridge compression. Its directional sector retains inverse-covariance production and the inherited positive heat metric. Its third-pressure flux remains explicit; HMP and RIP below pay separate parts without supplying the zero-noise endpoint.
+
+### CVW26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/challenge_compact_velocity_weight_and_full_native_risk.md`, blob `70a73cf3bcb9ca8dbc6b3326fccea61e59afba4f`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/root_audit_compact_velocity_weight_and_native_risk.md`, blob `f520556172d96b3b2e5cc6b9f42918b413b341e2`.
+- Scope: At every stable order, a compact smooth velocity weight has a full-row supersolution bound. The exact weighted risk collision retains the RECEIVER-weighted physical square, and compact velocity controls transport pressure without a high-moment premise. Lost mass, literal weighted product source and the unfavorable fine-noise direction remain explicit.
+
+### HMP26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/native_high_moment_third_pressure_flux_absorption.md`, blob `df6f9a3df5a0b690ff5b0a3df908f0d9f053a888`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/root_audit_high_moment_third_pressure_flux_absorption.md`, blob `7bb1a92743ceb2dadaca59a6483ed3b9e4ada7e0`.
+- Scope: For p>=6+d(q-1), actual high moments pay the normalized third-pressure flux against heat dissipation and inverse-pressure production. The power-entropy remainder still depends on the fixed spatial observation width. An increasing Gaussian-age path gives a complete integrated inequality, not the required zero-noise bound. The NML fixed-dimensional lift is inherited.
+
+### NPB26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/fourier_full_natural_positive_determinant_budget.md`, blob `c5772d2f513c6cbff58ea8ce57999e0ec08ff8a7`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/challenge_audit_full_natural_positive_determinant_budget.md`, blob `5f6ee6aeac73a3c5e4436995bef8b6cfe4eb2879`.
+- Scope: Serre's verified positive-tensor measure theorem gives the full-natural positive determinant budget, with true time faces and the exact ridge divergence zeta grad m. The bound is uniform when zeta/epsilon is bounded. Its interpolation to spatial Lp still requires a uniform negative determinant budget as BOTH observation widths vanish.
+
+### RIP26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/root_ridge_compression_absorption_by_inverse_pressure_production.md`, blob `92fa48347ffe8bf2b14bc5fe441d706d0f0736f9`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/native_audit_ridge_compression_inverse_pressure_payment.md`, blob `558f355cdb4537517df4622da03e58dfe78dfe54`.
+- Scope: The same inverse-pressure production absorbs ridge compression at the critical q=1+1/d. Its remainder is C zeta^(3/2) epsilon^(-3), vanishing for zeta=epsilon^(2+beta). This is compatible with NPB and pays ONE term; the remaining entropy flux and unsmoothed production budget are not inferred.
+
+### LME26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/native_logarithmic_moment_entropy_and_sixth_moment_flux.md`, blob `bb113fa22cfe94e868ed373b4f28402794f4f984`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/fourier_audit_logarithmic_moment_entropy_and_sixth_flux.md`, blob `1715c2cc25309ef1f810c737a2f747c9f331ae9c`.
+- Scope: The direct logarithmic determinant entropy has an exact positive heat metric and a third-pressure flux with NO density-score term. An actual sixth velocity moment pays the flux with constants independent of all observation widths and ridge. True drift, ridge terms, entropy integrability and logarithmic birth edge are retained. A uniform inverse-pressure budget at vanishing noise would give spatial L^(1+1/(2d)); the increasing-heat estimate does not supply that endpoint.
+
+### RPO26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/challenge_every_output_recent_conditional_velocity_moments.md`, blob `ec9cdb5a1be2e221940719be5f2ab638778a3212`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/fourier_audit_every_output_recent_velocity_conditioning.md`, blob `611de8921c7a8399f914030222a7d19bd5de41ee`.
+- Scope: A color-homogeneous output floor pays posterior amplification of old ages. Bounded recent velocity features approach the true receiver at EVERY noisy spatial output, giving a compact-block covariance lower floor; upper moments/closeness retain separate stable-order restrictions. For sigma>1 the immutable recent transport has a vanishing LINEAR-risk clock when h log(1/epsilon)<<epsilon^2. The exact ordinary-parent source is unchanged.
+
+### BCV26 v3
+
+- Statement: `research/2026-11-16-evening-continuation/notes/challenge_bounded_covariance_risk_and_full_collision_closure.md`, blob `b3e159ab5d2e87ae880a3d81daac939337303beb`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/fourier_audit_bcv_pww_inherited_natural_moment_provenance.md`, blob `a902efd52bc4b04a1561a9f9a7843c402cc28d9d`.
+- Scope: Provenance correction: NML already proved the full natural path-moment range and exact fixed-dimensional lift. BCV retains its independent moment reconstruction and bounded-covariance risk/collision theorem; the stronger moments are inherited, not a new theorem of this window.
+
+### PWW26 v3
+
+- Statement: `research/2026-11-16-evening-continuation/notes/challenge_polynomial_native_path_weighted_harmonic_work.md`, blob `2ca2b6c925f7baeb37aeaacde17a15f2b3dc5ba7`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/fourier_audit_bcv_pww_inherited_natural_moment_provenance.md`, blob `a902efd52bc4b04a1561a9f9a7843c402cc28d9d`.
+- Scope: Provenance correction credits NML for sharp path/count moments and the fixed-dimensional lift. PWW's distinct addition remains small full sender/receiver polynomially weighted actual harmonic work from near-bit bracket moments; no fresh instantaneous receiver trace is inferred.
+
+### Additional provenance and versions
+
+- `research/2026-11-16-evening-continuation/versions/fourier_uniform_ridge_mixture_and_exact_pressure_current_v1.md`: `34e481366d26e02945a082086ea51796e755c93b`.
+- `research/2026-11-16-evening-continuation/versions/challenge_gaussian_regression_pressure_geometry_and_fifth_flux_v1.md`: `b0481fe61d15db68aa63e9efaaa8ebdece200ace`.
+- `research/2026-11-16-evening-continuation/audits/fourier_audit_gaussian_regression_pressure_v2_provenance.md`: `069bd0230eb82790dc1dc53f637efc844800a815`.
+- `research/2026-11-16-evening-continuation/versions/native_velocity_sobolev_regression_and_two_penalty_currents_v1.md`: `f8e9da3c4382044e3b22b046f65018737a180506`.
+- `research/2026-11-16-evening-continuation/versions/native_velocity_sobolev_regression_and_two_penalty_currents_v2.md`: `91955d47cae11b5873ea8bfa1cc3b91d053c5363`.
+- `research/2026-11-16-evening-continuation/versions/native_high_moment_third_pressure_flux_absorption_v1.md`: `7b48dba50b30935907c2c2e15972776c88debaf3`.
+- `research/2026-11-16-evening-continuation/versions/fourier_full_natural_positive_determinant_budget_v1.md`: `1aff6da9550216b94bb85c7d022890844f31ba98`.
+- `research/2026-11-16-evening-continuation/versions/challenge_audit_full_natural_positive_determinant_budget_v1.md`: `cef2134f99bec87b7aaf4c03471bee5bc480407e`.
+- `research/2026-11-16-evening-continuation/versions/challenge_every_output_recent_conditional_velocity_moments_v1.md`: `2bb5c7dcc323d7a73abdb505adb256a5e744c528`.
+- `research/2026-11-16-evening-continuation/versions/challenge_bounded_covariance_risk_and_full_collision_closure_v2.md`: `8be4e3e3899e49b9e9d41c6d86144feef922d328`.
+- `research/2026-11-16-evening-continuation/versions/challenge_polynomial_native_path_weighted_harmonic_work_v2.md`: `3af1816ad5c4deb455622d7767859a31d438b14e`.
+- RPO compact-block root supplement: `research/2026-11-16-evening-continuation/audits/root_supplement_recent_compact_block_covariance_floor.md`, `b9168ee68714721b2ccccc4de969e50fcd5cc41f`.
+
+### Corrected inherited moment provenance
+
+The complete NML v2 was reread: research/2026-11-13-continuation/notes/sharper_natural_path_moments_and_fixed_dimension_lift.md, blob 4e3c82f3e99140dcb5623cce6f500514d923e758, with audit 860cc0e6c2ec920fe27f9508092543a28ddb3759. It already proves actual path-supremum moments of every strict order below d+2sigma, count-weight extensions and an exact FIXED higher-dimensional target lift. Those are inherited results. BCV's moment calculation is an independent reconstruction, not a new range theorem. Any lift fixes D before alpha and rebuilds the ENTIRE natural law; projecting a transformed higher-dimensional posterior does not recover the old one.
+
+MPE, research/2026-10-29-window/root_matrix_pressure_entropy.md, blob 2cfd792ddee298a6fb368978e95f2f5f427ad6a4, already contains the determinant entropy family and generic Gaussian heat geometry for a truncated martingale law. NME extends the complete ledger to the actual full natural drift and ridge. LME derives its logarithmic member directly and removes the output-maximum loss in the third-pressure estimate.
+
+---
+
 # Exact source and audit index — evening continuation
 
 Fixed window: 2026-11-16 19:39:07 UTC through 2026-11-17 05:39:07 UTC. Target v1 remains UNRESOLVED. Every CHECKED label below describes a scoped written review, not formal verification.

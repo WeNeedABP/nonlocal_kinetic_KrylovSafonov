@@ -1,3 +1,17 @@
+# Thirteenth-window method update
+
+2026-11-17 04:45:22 UTC. Target unresolved; fixed deadline unchanged.
+
+1. The power determinant entropy's third-pressure estimate is now paid by HMP at fixed Student width. LME's directly derived logarithmic member removes that width loss using an actual sixth moment. The exact heat metric is favorable only on increasing Gaussian age. A correct unsmoothing boundary estimate is still necessary; a log initial bound alone does not close it.
+2. NPB supplies the full-natural positive determinant budget with drift and true time faces. RIP pays ridge compression even at the critical power. Neither supplies the negative determinant budget or spatial communication.
+3. RPO improves recent conditioning to every noisy output, including a compact-block covariance floor. Its literal source remains the ordinary product parent, so replacing it by a self-source is invalid. A vanishing recent transport clock does not pay that source.
+4. URM and VSR preserve their complete independent potentials. Their exact remaining pressure/intercept/reference currents cannot be paid by mixing favorable pieces of different ledgers. CVW's negative work uses the RECEIVER weight, not an omitted or sender-only weight.
+5. NML already supplies the sharp natural path moment range and fixed-dimensional lift. HPG's fifth absolute flux example is actual but one-color and wrapped; it is not a two-color target counterexample.
+
+Next: quantify the zero-noise endpoint in LME, or derive a signed ordinary-parent source estimate using RPO without changing the law or chronology.
+
+---
+
 # Approaches tried, their outcomes, and conditions for revisiting
 
 This ledger groups repeated attempts by their decisive mathematical dependency. Different acronyms or checkpoints often address the same gap. The entries distinguish useful results from failed extensions; a method obstruction does not automatically disprove the target.

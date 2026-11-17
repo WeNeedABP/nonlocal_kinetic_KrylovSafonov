@@ -1,3 +1,31 @@
+# Current obligations after the thirteenth milestone
+
+2026-11-17 04:45:22 UTC; target v1 remains unresolved.
+
+## 1. Uniform inverse pressure at the zero-noise face
+
+For the SAME ordinary full natural law, prove on a fixed positive physical strip a bound for
+
+    int m tr((Sigma+zeta I)^(-1)) dt dy
+
+uniform as the Student spatial width epsilon and auxiliary Gaussian variance 2a BOTH vanish, with a compatible positive ridge zeta. LME pays the complete third-pressure flux against heat and inverse production using an actual sixth moment with no output maximum. The missing step is integrating that inequality with every true entropy endpoint and Gaussian-age derivative. NPB then yields the conditional spatial L^(1+1/(2d)) interface. This still must be connected to the exact native communication statement.
+
+## 2. Unchanged ordinary-parent source
+
+RPO's every-output recent covariance floor and linear-risk transport clock hold for the precise seeded recent population. Prove the required signed estimate for
+
+    [B(N)-B(R)-int R|u-v|^2]/h,
+
+where R is the unchanged ordinary-parent output. Do not replace R by N, remove the seed, or divide an aggregate near-bit error by a rare-color mass. Small finite-age primitives can return the old-parent flux after differentiation.
+
+## 3. Alternate complete-potential routes
+
+URM's third-pressure current, NVR's matrix transport, VSR's reference-moment/intercept transport and CVW's exact weighted source remain. Carry coarse/fine faces, all full receiving marks, optimizer/scale derivatives and source refits together. The earlier JSG14, stopping/fence communication and fresh-trace obligations remain as recorded below.
+
+The latest proof/audit hashes and provenance corrections are in the current source index. No complete candidate has passed a target-level audit.
+
+---
+
 # Twelfth evening frontier — active 17 November 2026
 
 The exact target remains unresolved; fixed deadline 05:39:07 UTC.

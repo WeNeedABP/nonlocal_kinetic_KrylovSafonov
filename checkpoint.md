@@ -1,8 +1,8 @@
 # Research checkpoint — active evening continuation, 16 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
-10-hour window is ACTIVE. Eleven reviewed bundles were published and
-verified; a twelfth mathematical milestone is being preserved. This is
+10-hour window is ACTIVE. Twelve reviewed bundles were published and
+verified; a thirteenth mathematical milestone is being preserved. This is
 not a claim that the budget elapsed or that the target is resolved.
 
 ## Execution, repository and preservation
@@ -22,7 +22,7 @@ not a claim that the budget elapsed or that the target is resolved.
 - Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
 - This newly authorized ten-hour window governs residual four-hour wording.
   Keep this deadline fixed across resumptions of THIS run.
-- Latest observed clock: **2026-11-17 04:04:20 UTC**, elapsed **8:25:13**.
+- Latest observed clock: **2026-11-17 04:45:22 UTC**, elapsed **9:06:15**.
   This is measured wall time, not a claim of ten hours or active CPU time.
 - The local runtime became unavailable after the 03:33:51 worker clock;
   exec recovery failed after 45 seconds. Root confirmed at 03:35:03 that
@@ -96,7 +96,12 @@ not a claim that the budget elapsed or that the target is resolved.
   checked, eight intended changes and 16 additions, no deletions.
   Later local synchronization is unavailable after runtime disconnection.
   Receipt: research/2026-11-16-evening-continuation/outputs/publication_11.json.
-  Twelfth publication is pending at these checkpoint bytes.
+  Twelfth publication was verified at 04:04:45 UTC:
+  89206e8ef393a92b1cb3910e087fa7a7e991c690, tree
+  71a1f569b25e8c5f7b2c6827693bf18816268251; all 7,378 remote paths
+  checked, eight intended changes and 14 additions, no deletions.
+  Receipt: research/2026-11-16-evening-continuation/outputs/publication_12.json.
+  Thirteenth publication is pending at these checkpoint bytes.
 
 ## Exact authority and contract
 
@@ -548,6 +553,43 @@ Five frozen notes have separate scoped written audits. CHECKED means internal wr
 The inherited exact target also holds in a contrast-dependent near-local band: for each fixed d, lambda and Lambda there is s_bar<1 such that s_bar<s<1 is covered. The complete near-local corollary and its original-density viscosity recovery were reread. This is restored overview coverage of an inherited theorem, not a new result of this window. Openness of good orders does not establish all-order closedness; constants or exponents can degenerate.
 
 Authority: research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md, blob bb2b49a6f8421da2b1f8f40affb84e95fa748009; supporting recovery research/2026-11-02-evening/root_near_local_and_approximation_recovery.md. The fixed sharp exponent, vanishing normalized tail, original-density viscosity bridge and exact-domain rescaling are part of that inherited argument.
+
+## Thirteenth mathematical milestone
+
+Target v1 remains **UNRESOLVED**. Fixed deadline: **2026-11-17 05:39:07 UTC**.
+Twelve bundles are pushed through 89206e8ef393a92b1cb3910e087fa7a7e991c690; all 7,378 remote paths were verified at 04:04:45 UTC.
+Observed preservation clock: **2026-11-17 04:45:22 UTC**, elapsed **9:06:15**.
+The local runtime remains unavailable; remote mathematics and publication continue.
+The thirteenth publication is pending at these frozen bytes.
+
+Ten new scoped notes and two provenance revisions have separate written audits.
+CHECKED means internal written mathematical reconstruction, not formal verification or external expert certification.
+
+- **URM26 v2:** In d=1 and sigma>1, the uniform affine-ridge mixture retains a scalar-risk lower bound, complete collision and leading-transport absorption, and a legal zero lower-ridge limit. Its exact remaining third-pressure current, birth/source faces and moving upper-ridge derivative are retained.
+- **HPG26 v2:** The covariance-normalized regression has an exact positive spatial-heat metric and a transport sector controlled by its fourth residual pressure. Same-prior pressure transfer is proved. An actual one-color wrapped-position example has finite fourth pressure but infinite absolute fifth transport flux; it is not a native two-color counterexample. Heat direction and zero-noise face remain.
+- **VSR26 v3:** A fixed-reference velocity Sobolev predictor has scalar-risk coercivity and complete paid collision, with exact intercept and reference-moment transport. The DIFFERENT actual-phase derivative penalty has only conditional optimizer algebra: mixed gradient, hidden-row covariance and coefficient commutator remain. The two favorable ledgers cannot be combined.
+- **NME26:** The full natural moment entropy includes the true drift, complete receiving tails and exact ridge compression. Its directional sector retains inverse-covariance production and the inherited positive heat metric. Its third-pressure flux remains explicit; HMP and RIP below pay separate parts without supplying the zero-noise endpoint.
+- **CVW26:** At every stable order, a compact smooth velocity weight has a full-row supersolution bound. The exact weighted risk collision retains the RECEIVER-weighted physical square, and compact velocity controls transport pressure without a high-moment premise. Lost mass, literal weighted product source and the unfavorable fine-noise direction remain explicit.
+- **HMP26 v2:** For p>=6+d(q-1), actual high moments pay the normalized third-pressure flux against heat dissipation and inverse-pressure production. The power-entropy remainder still depends on the fixed spatial observation width. An increasing Gaussian-age path gives a complete integrated inequality, not the required zero-noise bound. The NML fixed-dimensional lift is inherited.
+- **NPB26 v2:** Serre's verified positive-tensor measure theorem gives the full-natural positive determinant budget, with true time faces and the exact ridge divergence zeta grad m. The bound is uniform when zeta/epsilon is bounded. Its interpolation to spatial Lp still requires a uniform negative determinant budget as BOTH observation widths vanish.
+- **RIP26:** The same inverse-pressure production absorbs ridge compression at the critical q=1+1/d. Its remainder is C zeta^(3/2) epsilon^(-3), vanishing for zeta=epsilon^(2+beta). This is compatible with NPB and pays ONE term; the remaining entropy flux and unsmoothed production budget are not inferred.
+- **LME26:** The direct logarithmic determinant entropy has an exact positive heat metric and a third-pressure flux with NO density-score term. An actual sixth velocity moment pays the flux with constants independent of all observation widths and ridge. True drift, ridge terms, entropy integrability and logarithmic birth edge are retained. A uniform inverse-pressure budget at vanishing noise would give spatial L^(1+1/(2d)); the increasing-heat estimate does not supply that endpoint.
+- **RPO26 v2:** A color-homogeneous output floor pays posterior amplification of old ages. Bounded recent velocity features approach the true receiver at EVERY noisy spatial output, giving a compact-block covariance lower floor; upper moments/closeness retain separate stable-order restrictions. For sigma>1 the immutable recent transport has a vanishing LINEAR-risk clock when h log(1/epsilon)<<epsilon^2. The exact ordinary-parent source is unchanged.
+- **BCV26 v3:** Provenance correction: NML already proved the full natural path-moment range and exact fixed-dimensional lift. BCV retains its independent moment reconstruction and bounded-covariance risk/collision theorem; the stronger moments are inherited, not a new theorem of this window.
+- **PWW26 v3:** Provenance correction credits NML for sharp path/count moments and the fixed-dimensional lift. PWW's distinct addition remains small full sender/receiver polynomially weighted actual harmonic work from near-bit bracket moments; no fresh instantaneous receiver trace is inferred.
+
+### Corrected inherited moment provenance
+
+The complete NML v2 was reread: research/2026-11-13-continuation/notes/sharper_natural_path_moments_and_fixed_dimension_lift.md, blob 4e3c82f3e99140dcb5623cce6f500514d923e758, with audit 860cc0e6c2ec920fe27f9508092543a28ddb3759. It already proves actual path-supremum moments of every strict order below d+2sigma, count-weight extensions and an exact FIXED higher-dimensional target lift. Those are inherited results. BCV's moment calculation is an independent reconstruction, not a new range theorem. Any lift fixes D before alpha and rebuilds the ENTIRE natural law; projecting a transformed higher-dimensional posterior does not recover the old one.
+
+MPE, research/2026-10-29-window/root_matrix_pressure_entropy.md, blob 2cfd792ddee298a6fb368978e95f2f5f427ad6a4, already contains the determinant entropy family and generic Gaussian heat geometry for a truncated martingale law. NME extends the complete ledger to the actual full natural drift and ridge. LME derives its logarithmic member directly and removes the output-maximum loss in the third-pressure estimate.
+
+### Current mathematical gate
+
+The logarithmic full-natural entropy now pays the third-pressure flux with an actual sixth moment and no spatial-width loss. The production it could deliver is int m tr((Sigma+zeta I)^(-1)); together with the checked positive determinant budget this would give spatial L^(1+1/(2d)). The missing estimate is UNIFORM production on a fixed physical strip as BOTH observation widths tend to zero, with true initial/final entropy and every Gaussian-age derivative retained. An increasing Gaussian-age characteristic does not reach that endpoint. A mere logarithmic initial bound is not a uniform bound.
+
+Separately, every-output recent covariance and a vanishing linear recent transport clock do not control the unchanged ordinary-parent source. The exact recent source still pairs its current predictor with the ordinary product parent, and its finite-age primitive can return the old-parent current. Neither route currently establishes two-color native communication or the exact Holder theorem.
+
 
 ## Active obligations and concrete actions
 

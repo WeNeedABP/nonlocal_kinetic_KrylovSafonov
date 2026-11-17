@@ -1,7 +1,9 @@
 # Bounded covariance risks with a uniform physical-collision clock
 
 Date: 2026-11-17 UTC. Author: /root/challenge_geometry.
-Identifier: **BCV26**, version 2, frozen for independent audit.
+Identifier: **BCV26**, version 3, frozen for independent audit.
+Version 3 adds inherited NML provenance only; all mathematical formulas
+and conclusions of version 2 are unchanged.
 Status: proved auxiliary same-native-field collision estimate and exact
 transport remainder. The unrestricted communication problem remains open.
 
@@ -474,3 +476,25 @@ by the present argument. No target Holder estimate, future-gap smoothing
 theorem, or admissible counterexample is claimed.
 
 Fixed project deadline: 2026-11-17 05:39:07 UTC.
+
+## Provenance correction in version 3: the full moment input is inherited
+
+The complete earlier NML v2 was recovered and read after the first audit:
+research/2026-11-13-continuation/notes/sharper_natural_path_moments_and_fixed_dimension_lift.md,
+blob 4e3c82f3e99140dcb5623cce6f500514d923e758; independent audit
+research/2026-11-13-continuation/audits/independent_audit_natural_path_moments_and_fixed_dimension_lift.md,
+blob 860cc0e6c2ec920fe27f9508092543a28ddb3759.
+
+NML9--13 already prove the sharp full natural path-supremum range
+p<d+2sigma, including fixed count weights, by the stopped exact
+original-to-natural likelihood. This is earlier and stronger provenance
+for the moment input reconstructed by the Lyapunov argument here.
+Neither that moment range nor the fixed-dimensional lifting principle
+is a new result of this research window. The displayed moment proof is
+retained as supporting mathematics; no formula or mathematical scope
+is changed. The distinct current result in BCV is its same-field
+covariance/regression ledger; the distinct result in PWW is the
+small-fidelity polynomially weighted optional/predictable quadratic
+work, including the actual postjump receiver weight. NML's path-moment
+bound alone does not supply that small-work estimate or either missing
+pressure/source sign.
