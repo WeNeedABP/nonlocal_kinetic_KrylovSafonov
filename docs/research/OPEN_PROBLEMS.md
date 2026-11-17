@@ -1,3 +1,18 @@
+# Final exact obligations — fixed research window closed
+
+2026-11-17 05:39:11 UTC; target v1 unresolved.
+
+1. Bound the SAME ordinary immutable signed current T_I=2 int m E[e_I A tensor A]:grad b_I, preferably retaining the favorable full feature work. A separate M_e<=C R estimate is false by OAF; The root-complete ORD proof, pending independent audit, claims the stronger exclusion of M_e<=C(R+J) for its restricted fixed Student profile. No impossibility for the direct signed-current estimate, including retained damping, is proved.
+2. Connect the PFF averaged/selected polynomial-noise fine window to a verified nonvanishing coarse observation. Keep the actual time/birth weights, fixed-alpha classical order, and every changing-observation derivative. A TBC coarse face is not automatically a raw-X coarse face.
+3. In a recent formulation, pay the literal original-parent source (R_nu-R_B-refit)/h. Same-prior ZPT fidelity does not estimate a different incoming prior.
+4. Alternatively prove a uniform negative determinant/inverse-pressure budget at zero spatial noise, an exact-fiber premise sufficient for FVC/FPI/BFT, or actual two-color communication. The noisy MAL floor does not by itself imply these.
+
+NEXT ACTION: independently audit the final root-complete ORD refinement, then derive a joint pressure/score and retained-damping estimate for the immutable two-color law under its actual birth chronology, using ZAF/ARS/ZPT/PFF as frozen inputs. Check it against the OAF family before claiming a generic absolute-moment payment.
+
+The fixed authorized boundary is 2026-11-17 05:39:07 UTC. Further work needs a new user-authorized window; no work is represented as continuing after the final response.
+
+---
+
 # Current obligations after the fifteenth milestone
 
 2026-11-17 05:24:18 UTC; exact target unresolved.

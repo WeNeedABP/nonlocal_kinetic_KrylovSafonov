@@ -1,0 +1,236 @@
+{
+  "publication": 15,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "main",
+  "parent": "834cbb66f77ae0a2584f6741ee90dcbe8644adc9",
+  "commit": "9bc5305883fe60968a655cd2906ddde7f2e16734",
+  "tree": "7bc1769f348f9a897267b75b5fcba97d3b8ad761",
+  "verified_at": "2026-11-17 05:25:07 UTC",
+  "total_paths": 7460,
+  "modified": [
+    "README.md",
+    "SUMMARY.md",
+    "checkpoint.md",
+    "docs/research/APPROACHES.md",
+    "docs/research/CURRENT_STATE.md",
+    "docs/research/OPEN_PROBLEMS.md",
+    "research/2026-11-16-evening-continuation/README.md",
+    "research/2026-11-16-evening-continuation/SOURCE_INDEX.md",
+    "research/2026-11-16-evening-continuation/notes/root_covariance_normalized_velocity_regression_and_exact_pressure_gate.md"
+  ],
+  "added": [
+    "research/2026-11-16-evening-continuation/audits/challenge_audit_all_affine_moments_and_noisy_absolute_transport.md",
+    "research/2026-11-16-evening-continuation/audits/challenge_audit_multiscale_annular_covariance_and_critical_log_gain.md",
+    "research/2026-11-16-evening-continuation/audits/challenge_audit_zero_ridge_affine_risk_and_coarse_coercivity.md",
+    "research/2026-11-16-evening-continuation/audits/fourier_audit_intrinsic_affine_scores_heat_and_weighted_pressure.md",
+    "research/2026-11-16-evening-continuation/audits/fourier_audit_multiscale_annular_covariance_and_log_gain.md",
+    "research/2026-11-16-evening-continuation/audits/fourier_audit_multiscale_annular_covariance_v2_provenance.md",
+    "research/2026-11-16-evening-continuation/audits/fourier_audit_normalized_regression_v2_sharp_clock.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_affine_source_residual_pressure_sharpness.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_direct_residual_pressure_bound.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_fixed_gap_source_pressure_sharpness.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_sharp_normalized_clock_literal_source_and_birth_edge.md",
+    "research/2026-11-16-evening-continuation/notes/challenge_affine_source_residual_pressure_sharpness.md",
+    "research/2026-11-16-evening-continuation/notes/challenge_fixed_gap_spatial_reward_and_source_pressure_sharpness.md",
+    "research/2026-11-16-evening-continuation/notes/fourier_direct_residual_pressure_bound_from_conditional_spread.md",
+    "research/2026-11-16-evening-continuation/notes/fourier_sharp_normalized_regression_clock_and_literal_source.md",
+    "research/2026-11-16-evening-continuation/notes/native_affine_regression_scores_and_weighted_pressure_remainder.md",
+    "research/2026-11-16-evening-continuation/notes/native_multiscale_annular_covariance_and_critical_log_gain.md",
+    "research/2026-11-16-evening-continuation/notes/native_zero_ridge_affine_risk_and_actual_coarse_coercivity.md",
+    "research/2026-11-16-evening-continuation/notes/root_all_affine_moments_and_noisy_absolute_transport.md",
+    "research/2026-11-16-evening-continuation/outputs/publication_14.json",
+    "research/2026-11-16-evening-continuation/versions/challenge_audit_multiscale_annular_covariance_and_critical_log_gain_v1.md",
+    "research/2026-11-16-evening-continuation/versions/challenge_fixed_gap_spatial_reward_and_source_pressure_sharpness_v1.md",
+    "research/2026-11-16-evening-continuation/versions/fourier_audit_intrinsic_affine_scores_heat_and_weighted_pressure_v1.md",
+    "research/2026-11-16-evening-continuation/versions/native_affine_regression_scores_and_weighted_pressure_remainder_v1.md",
+    "research/2026-11-16-evening-continuation/versions/native_multiscale_annular_covariance_and_critical_log_gain_v1.md",
+    "research/2026-11-16-evening-continuation/versions/native_zero_ridge_affine_risk_and_actual_coarse_coercivity_v1.md",
+    "research/2026-11-16-evening-continuation/versions/root_covariance_normalized_velocity_regression_and_exact_pressure_gate_v1.md"
+  ],
+  "deleted": [],
+  "unexpected": [],
+  "payload": [
+    {
+      "path": "README.md",
+      "sha": "50f4b09e2998bfad59713086eb1e5f81df76c062",
+      "bytes": 4920
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "fbf4d2b8c0d7f80972e7b65c061d11ab5a90ca45",
+      "bytes": 157717
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "4b20d13eedd64532798ebb5c9c2f1b1476077979",
+      "bytes": 61693
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "sha": "a56f891229a157ac9e075ed1451ae5f1b2cef02d",
+      "bytes": 58753
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "sha": "1d59139ace04d995b3bebd1f1999349022e829d6",
+      "bytes": 102723
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "sha": "02f01f869b145f8206a2b3004698586661ec6173",
+      "bytes": 57348
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/README.md",
+      "sha": "b2d01c5fa421c98177887f7aaf43492a9678cd6e",
+      "bytes": 36779
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/SOURCE_INDEX.md",
+      "sha": "ba0b40cbc441153a0dee47b6c4f08e9ec7b1353b",
+      "bytes": 169586
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_multiscale_annular_covariance_and_critical_log_gain.md",
+      "sha": "339fb2fb8f461747a991a78c011f0af2b1660066",
+      "bytes": 15274
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/challenge_audit_multiscale_annular_covariance_and_critical_log_gain.md",
+      "sha": "c59ff55b9d0052d7bd876e7d2dd6a9e997825949",
+      "bytes": 12408
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/root_all_affine_moments_and_noisy_absolute_transport.md",
+      "sha": "9464fb2371314312b9edce900137198606291906",
+      "bytes": 10678
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/challenge_audit_all_affine_moments_and_noisy_absolute_transport.md",
+      "sha": "3d1efd781cf369731ba8b07fca7d0e9ab306b46d",
+      "bytes": 8654
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_fixed_gap_spatial_reward_and_source_pressure_sharpness.md",
+      "sha": "f67e67480d9e9815382e05c13ab6a86faa0cd997",
+      "bytes": 12994
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_fixed_gap_source_pressure_sharpness.md",
+      "sha": "fc4602cf3b7e628c10e2d1323642a76c4320be92",
+      "bytes": 4601
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_zero_ridge_affine_risk_and_actual_coarse_coercivity.md",
+      "sha": "d2c5c15fb8a85feff665ae64adb598835bb55ad9",
+      "bytes": 11007
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/challenge_audit_zero_ridge_affine_risk_and_coarse_coercivity.md",
+      "sha": "5139841aaf37344d263433e25d5b4bfc46094ea5",
+      "bytes": 9732
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_sharp_normalized_regression_clock_and_literal_source.md",
+      "sha": "985fd15e9f4a02040eba2fe1c1e194ef4d24a899",
+      "bytes": 12326
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_sharp_normalized_clock_literal_source_and_birth_edge.md",
+      "sha": "96718a0a0ccc389ad5ca1cc4345064ced927d157",
+      "bytes": 4854
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/root_covariance_normalized_velocity_regression_and_exact_pressure_gate.md",
+      "sha": "3201ef28484914371134c38004d526e36dec8ffa",
+      "bytes": 15215
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/fourier_audit_normalized_regression_v2_sharp_clock.md",
+      "sha": "d9b2d7726e6300d429a6d49affee523fc816f658",
+      "bytes": 2359
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_direct_residual_pressure_bound_from_conditional_spread.md",
+      "sha": "f0bf7d5c6e34716f4fdc7a4cfe15d82ddf1171b9",
+      "bytes": 8904
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_direct_residual_pressure_bound.md",
+      "sha": "5981b9c8d21f59bd2884f38555dceda450ecd5b6",
+      "bytes": 3376
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_affine_regression_scores_and_weighted_pressure_remainder.md",
+      "sha": "1d6a1b228045c2575974a15936762c43e79e1c7d",
+      "bytes": 10938
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/fourier_audit_intrinsic_affine_scores_heat_and_weighted_pressure.md",
+      "sha": "7baddc887c0cbd39d227f757147bab8d76412d84",
+      "bytes": 6909
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_affine_source_residual_pressure_sharpness.md",
+      "sha": "4f729c9142cf22278f37aa93cb7effd100c28c0f",
+      "bytes": 9144
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_affine_source_residual_pressure_sharpness.md",
+      "sha": "eecbe958b4f68788189aca9875f14265b7ec3e4e",
+      "bytes": 3318
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/native_multiscale_annular_covariance_and_critical_log_gain_v1.md",
+      "sha": "4bd95f84378fc3ca3fcc761321a4869808fe7cfd",
+      "bytes": 14339
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/challenge_audit_multiscale_annular_covariance_and_critical_log_gain_v1.md",
+      "sha": "651bc6631484d7c92e117877b7bfc1eef40e55c3",
+      "bytes": 10884
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/fourier_audit_multiscale_annular_covariance_and_log_gain.md",
+      "sha": "e4d7a5ff54cbd3a5cc73ad3f56fe06fbe0a12d0d",
+      "bytes": 9130
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/fourier_audit_multiscale_annular_covariance_v2_provenance.md",
+      "sha": "783095089fc0aae8b928aa37bd4250d36a04e2ee",
+      "bytes": 1867
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/challenge_fixed_gap_spatial_reward_and_source_pressure_sharpness_v1.md",
+      "sha": "5624e72c0f8a2696339923381add1ea96ef8536c",
+      "bytes": 10022
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/native_zero_ridge_affine_risk_and_actual_coarse_coercivity_v1.md",
+      "sha": "51a517d86d991baa83b906d04fffd87f8e8bebbe",
+      "bytes": 10776
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/root_covariance_normalized_velocity_regression_and_exact_pressure_gate_v1.md",
+      "sha": "9076534d2c74641282dcd294fae3d4d1a6f0c625",
+      "bytes": 13636
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/native_affine_regression_scores_and_weighted_pressure_remainder_v1.md",
+      "sha": "7833f74d641a99d24efd692172156f448bfe82c0",
+      "bytes": 10108
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/fourier_audit_intrinsic_affine_scores_heat_and_weighted_pressure_v1.md",
+      "sha": "fd3df665bbd1a286e4111877d3a2c36d3b1e3db5",
+      "bytes": 6575
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_14.json",
+      "sha": "6904c9006c28649d1d33617ec6a17d60186cc271",
+      "bytes": 9220
+    }
+  ],
+  "status": "Pushed; complete remote tree, all payload blobs, exact parent and branch ref verified.",
+  "local_sync": "Unavailable after runtime disconnection; last synchronized local head was d985a5f9d41ee30190372994aa2f92cd69b373be. No claim of later local index synchronization."
+}

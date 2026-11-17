@@ -1,3 +1,72 @@
+# Final sixteenth milestone — research window closed
+
+**Exact target v1 remains UNRESOLVED.**
+Observed start: **2026-11-16 19:39:07 UTC**.
+Fixed authorized deadline: **2026-11-17 05:39:07 UTC**.
+Closing clock: **2026-11-17 05:39:11 UTC**; measured wall elapsed **10:00:04**.
+Research stopped at the fixed authorized window boundary. Final preservation
+and remote verification follow that boundary; no background continuation
+after the final response is claimed.
+
+Fifteen mathematical bundles were already pushed through
+9bc5305883fe60968a655cd2906ddde7f2e16734; all 7,460 remote paths and all
+36 payload blobs were verified at 05:25:07 UTC. The present closing bundle
+is the commit containing this update, built on that exact parent.
+The final response records its resulting hash and verification.
+Local synchronization remains unavailable after the runtime outage;
+the last synchronized local head is d985a5f9d41ee30190372994aa2f92cd69b373be.
+
+- **ZPT26:** The COMPLETE ordinary affine pressure current transfers from the live harmonic U to original immutable I at the SAME prior and raw observation: integrated error <=C epsilon^(-1)kappa_epsilon^(-1/2) Delta^((1-4/p)/2), for one fixed actual p>4 moment. Its actual time/birth weights and fixed-alpha order remain. No incoming-prior estimate is inferred.
+- **PFF26:** The inherited SAME-decoder STB classifier supplies an integrated/averaged or selected raw-position fine risk O(1/log(1/alpha))+2Delta on a predeclared polynomial noise window. With the stated quantitative fidelity, ZPT error vanishes uniformly on that window. A nonvanishing compatible coarse face and a paid changing-observation current are still absent. Exact reset/source fidelity and the HVR/STB antecedents are retained.
+- **OEX26 v2:** For q=1, L_1g(Dv)/g(Dv) tends to kappa_infty=(int g)/c_g and the natural generator on scaled tests supported away from zero tends to -kappa_infty f(v). The unchanged full-tail proofs are audited. The v2 status supplement identifies which subsequent tasks are resolved by HVL, HVE and OAF, preserving the historical v1 plan.
+- **HVL26:** For the same q=1 full natural law started at (Dx,Dv), scaled velocity tends in Skorokhod topology to v until an exponential return of rate kappa_infty, then zero; scaled position tends uniformly to x+(s wedge tau)v. Exact stopped core/bad channels, the small canonical drift and full post-core tails are paid. Uniform fixed-gap terminal and averaged spatial reward limits follow.
+- **HVE26:** Exact compact-prestate accepted-mark compensation plus HVL gives an all-dimensional actual ordinary rare-entrance submeasure limit of order D^(-d-2sigma). The multiple-count error is O(D^(-2(d+2sigma))). The original parent A_chi(s) remains unchanged. The result is a WEAK measure limit, not an optimized conditional-risk bound.
+- **OAF26 v2:** At fixed d=1 and 3/2<sigma<2, ONE q=1 ordinary law at positive age, fixed raw-position noise and genuine fixed-gap spatial reward has affine risk R_D comparable to D^(-1-2sigma), but finite centered residual pressure M_D>=cD^(1-2sigma); M_D/R_D>=cD^2. An exact original one-mark Jacobian gives a finite-D phase minorant and a uniform three-block affine lower error, including arbitrary conditional centers. This note rules out M<=CR for the actual ordinary law. ORD subsequently strengthens the separate damping comparison for a restricted fixed Student profile; signed-current bounds and the Holder target remain open.
+
+- **ORD26 final pre-deadline refinement:** For the OAF ordinary q=1 family, choose one fixed Student tail exponent 1<b_obs<2sigma-1. The actual joint path moment of order b_obs+2 gives a uniform-in-output second velocity moment at the fixed width. Conditional Schur and the full Gamma_V upper bound then give retained damping J_D<=C D^(-1-2sigma). Consequently M_D/(R_D+J_D)>=c D^2: even that separate weighted-pressure payment fails. The SIGNED joint pressure/score contraction remains untested. Review status: root-complete, frozen at 05:38:27 UTC; independent audit PENDING at the fixed deadline (the assigned reviewer did not fetch or check it before the window closed).
+
+## Exact remaining mathematical gate
+
+The strongest new all-output conditional result is MAL's full-natural
+covariance floor, including epsilon log(1/epsilon) at sigma=1.
+NRC removes the unnecessary 1/rho collision loss. ZAF/ARS isolate the
+same-law unpenalized signed current, ZPT pays its live-to-immutable
+replacement under its explicit premises, and PFF supplies a compatible
+selected fine WINDOW. These statements do not supply a nonvanishing
+coarse face or a paid change of observation.
+
+The target-facing current still is
+
+    T_I=2 int m E_y[e_I (V-vbar) tensor (V-vbar)]:grad_y b_I.
+
+NEXT EXECUTABLE ACTION: first independently audit ORD's fixed-width Student
+posterior-moment/damping refinement, which was frozen before the deadline
+but did not receive its assigned separate review. Then keep this joint
+pressure/score contraction and
+the favorable full feature term -int m E_y[b_I^T Gamma_Q(V)b_I].
+Derive a signed two-color estimate using the actual original-birth
+chronology, then connect the PFF fine family to a verified positive
+coarse observation with every observation derivative retained.
+Do not substitute a standalone M_e<=C R bound: OAF now disproves that
+intermediate payment even under an actual ordinary fixed-gap law.
+The final root-complete ORD proof, pending independent audit, additionally
+claims exclusion of M_e<=C(R+J), where J is the retained feature
+damping, for its explicit fixed Student-tail range. No direct estimate
+of the SIGNED joint pressure/score contraction, with or without that
+damping, has been disproved.
+
+For recent populations, the literal original-parent source
+(R_nu-R_B-refit)/h remains and must be paid under its own incoming prior.
+The alternative uniform zero-noise negative determinant budget and
+exact-fiber/native communication routes retain their earlier premises.
+
+CHECKED/NO_GAP_FOUND denotes scoped internal written review, not formal
+verification or external expert certification. Shared derivations,
+inherited antecedents and author involvement are disclosed in the audits.
+No full proof or fixed-tuple counterexample to the target was obtained.
+
+---
+
 # Fifteenth evening milestone — 17 November 2026
 
 Target v1 remains **UNRESOLVED**. Fixed deadline: **2026-11-17 05:39:07 UTC**.

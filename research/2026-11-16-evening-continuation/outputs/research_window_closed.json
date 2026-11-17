@@ -1,0 +1,29 @@
+{
+  "start": "2026-11-16 19:39:07 UTC",
+  "deadline": "2026-11-17 05:39:07 UTC",
+  "observed_end": "2026-11-17 05:39:11 UTC",
+  "elapsed_seconds": 36004,
+  "reason": "Fixed newly authorized ten-hour project deadline; research stopped. Subsequent operations are final preservation and verification.",
+  "local_runtime": "Unavailable since approximately 03:34 UTC; remote research continued through the fixed deadline.",
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "main",
+  "starting_head": "bcaa06dfac7acafb2a8d45dcef2bbbc588573dc3",
+  "last_preclosure_verified_head": "9bc5305883fe60968a655cd2906ddde7f2e16734",
+  "last_preclosure_verified_at": "2026-11-17 05:25:07 UTC",
+  "final_bundle": "The commit containing this file; its parent is last_preclosure_verified_head.",
+  "target": "UNRESOLVED",
+  "target_source": "docs/research/TARGET.md",
+  "target_blob": "7cec0ec9965a2ec783f4c80b2af915ee29632f24",
+  "exact_launch_blob": "524f80602f92cc3a7529e4dff5a6d3a849de0c50",
+  "last_local_sync_head": "d985a5f9d41ee30190372994aa2f92cd69b373be",
+  "last_local_sync_at": "2026-11-17 03:20:09 UTC",
+  "final_derivation": {
+    "id": "ORD26",
+    "proof_blob": "3e06d21687b49c4e3a911c4e287428366727c9b3",
+    "frozen_at": "2026-11-17 05:38:27 UTC",
+    "scope": "For the OAF ordinary q=1 family, choose one fixed Student tail exponent 1<b_obs<2sigma-1. The actual joint path moment of order b_obs+2 gives a uniform-in-output second velocity moment at the fixed width. Conditional Schur and the full Gamma_V upper bound then give retained damping J_D<=C D^(-1-2sigma). Consequently M_D/(R_D+J_D)>=c D^2: even that separate weighted-pressure payment fails. The SIGNED joint pressure/score contraction remains untested.",
+    "independent_review": "root-complete, frozen at 05:38:27 UTC; independent audit PENDING at the fixed deadline (the assigned reviewer did not fetch or check it before the window closed)"
+  },
+  "preservation_note": "Some newly created unattached blobs returned transient 404 during final verification; exact stored bytes were recreated with the same independently checked Git blob hashes before tree construction. No existing or unrelated file was deleted.",
+  "next_action": "Independently audit ORD26, then control the SAME immutable signed pressure/score contraction with compatible coarse/noise endpoints and the literal original-parent source."
+}

@@ -1,7 +1,7 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**Exact target unresolved. Active window: 16 November 2026 19:39:07 UTC
-to 17 November 2026 05:39:07 UTC.**
+**Exact target unresolved. The authorized research window ended at
+17 November 2026 05:39:07 UTC, after ten hours from the observed start.**
 
 ## Problem and navigation
 
@@ -63,17 +63,31 @@ already supplies the sharp actual moments and fixed-dimensional full rebuild.
 
 ## Bottleneck and next action
 
-[RPT](research/2026-11-16-evening-continuation/notes/fourier_direct_residual_pressure_bound_from_conditional_spread.md)
-bounds the remaining current by a sublinear risk clock with an inverse-noise
-loss. [ARS](research/2026-11-16-evening-continuation/notes/native_affine_regression_scores_and_weighted_pressure_remainder.md)
-isolates its weighted residual. [AFP](research/2026-11-16-evening-continuation/notes/challenge_affine_source_residual_pressure_sharpness.md)
-proves that a proposed linear payment fails even at an actual fixed-gap
-product source; this is not an ordinary-current or target counterexample.
+[ZPT](research/2026-11-16-evening-continuation/notes/native_same_prior_zero_ridge_pressure_current_transfer.md)
+pays the live-to-original-bit pressure-current error at the same prior.
+The inherited classifier, specialized in
+[PFF](research/2026-11-16-evening-continuation/notes/fourier_raw_position_fine_window_and_coarse_face_obligation.md),
+supplies a vanishing averaged/selected fine risk on a polynomial raw-noise
+window. Its physical-time and original-birth weights remain explicit.
+A compatible positive coarse face and a paid observation change remain open.
 
-Next: use actual ordinary birth/reward chronology to control the SIGNED
-residual-pressure current, transferring live to immutable targets only
-under the same current prior. If using recent populations, retain and pay
-the original-parent source. Exact-X fiber spread, native communication and
-uniform zero-noise determinant control remain open. Generic phase-density
-arguments, critical positive clocks, or a small recent-source primitive
-do not supply those missing conclusions.
+[ARS](research/2026-11-16-evening-continuation/notes/native_affine_regression_scores_and_weighted_pressure_remainder.md)
+isolates the signed residual-pressure current.
+[OAF](research/2026-11-16-evening-continuation/notes/challenge_ordinary_fixed_gap_affine_pressure_failure.md)
+proves that a separate bound of weighted residual by risk fails even for
+an actual ordinary fixed-gap spatial reward with finite fourth moments.
+The final, **independent-audit-pending** [ORD](research/2026-11-16-evening-continuation/notes/root_ordinary_affine_pressure_exceeds_risk_and_retained_damping.md) root proof claims the stronger exclusion of that separate payment
+by risk plus retained affine damping for a stated fixed Student profile.
+Its [HVL](research/2026-11-16-evening-continuation/notes/native_actual_high_velocity_excursion_semigroup_limit.md)
+and [HVE](research/2026-11-16-evening-continuation/notes/native_ordinary_rare_entrance_submeasure_limit.md)
+dependencies provide actual high-velocity continuation and entrance results.
+This is a one-color functional calibration, not a Holder counterexample.
+
+Next: estimate the JOINT signed immutable pressure/score contraction,
+retaining the negative full feature work, and connect the verified fine
+family to a positive coarse observation. If using recent populations,
+retain and pay the literal original-parent source. Generic phase-density
+arguments, a vanishing noisy floor, positive critical clocks or a small
+recent-source primitive do not establish native communication.
+The [checkpoint](checkpoint.md) records the final exact obligations,
+fixed deadline and publication state.

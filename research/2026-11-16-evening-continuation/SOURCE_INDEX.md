@@ -1,3 +1,59 @@
+# Final sixteenth milestone: exact frozen sources
+
+Window boundary: 2026-11-17 05:39:07 UTC. Closing observed clock 2026-11-17 05:39:11 UTC.
+Exact target unresolved. Final same-law hypotheses and limitations are retained.
+
+### ZPT26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/native_same_prior_zero_ridge_pressure_current_transfer.md`, blob `d7b01cbb23d3d2be6f34e36cc6ac8a5c58ab4a4f`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/fourier_audit_same_prior_zero_ridge_pressure_current_transfer.md`, blob `81024e82a741bfd66666750154bdd160f7a90564`.
+- Scope: The COMPLETE ordinary affine pressure current transfers from the live harmonic U to original immutable I at the SAME prior and raw observation: integrated error <=C epsilon^(-1)kappa_epsilon^(-1/2) Delta^((1-4/p)/2), for one fixed actual p>4 moment. Its actual time/birth weights and fixed-alpha order remain. No incoming-prior estimate is inferred.
+
+### PFF26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/fourier_raw_position_fine_window_and_coarse_face_obligation.md`, blob `de00abb3341dcbd4479ec8f2f1173e73bf87e4e5`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/root_audit_raw_position_fine_window_and_coarse_obligation.md`, blob `e0540a57445f2b460b46faa572c87fb5a42ce874`.
+- Scope: The inherited SAME-decoder STB classifier supplies an integrated/averaged or selected raw-position fine risk O(1/log(1/alpha))+2Delta on a predeclared polynomial noise window. With the stated quantitative fidelity, ZPT error vanishes uniformly on that window. A nonvanishing compatible coarse face and a paid changing-observation current are still absent. Exact reset/source fidelity and the HVR/STB antecedents are retained.
+
+### OEX26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/challenge_ordinary_high_velocity_excursion_next_test.md`, blob `9e911d021022e5aac9d89eba2582c39253113b5a`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/root_audit_ordinary_excursion_generator_asymptotic.md`, blob `f51566f4afe5f34353d5521daadb238f270e09d1`.
+- Scope: For q=1, L_1g(Dv)/g(Dv) tends to kappa_infty=(int g)/c_g and the natural generator on scaled tests supported away from zero tends to -kappa_infty f(v). The unchanged full-tail proofs are audited. The v2 status supplement identifies which subsequent tasks are resolved by HVL, HVE and OAF, preserving the historical v1 plan.
+
+### HVL26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/native_actual_high_velocity_excursion_semigroup_limit.md`, blob `b4cb41e42319580b8af56a9bf74a7d56f3054fe2`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/root_audit_actual_high_velocity_excursion_semigroup_limit.md`, blob `8a58f661839f50b0edaff92cec41e6b0a525b6e9`.
+- Scope: For the same q=1 full natural law started at (Dx,Dv), scaled velocity tends in Skorokhod topology to v until an exponential return of rate kappa_infty, then zero; scaled position tends uniformly to x+(s wedge tau)v. Exact stopped core/bad channels, the small canonical drift and full post-core tails are paid. Uniform fixed-gap terminal and averaged spatial reward limits follow.
+
+### HVE26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/native_ordinary_rare_entrance_submeasure_limit.md`, blob `b2c463536e2c4fe906ec761c9166c6babe292dff`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/root_audit_ordinary_rare_entrance_submeasure_limit.md`, blob `2803d932c9fbf8ef4d5c3a40fc2c77fed4c2caee`.
+- Scope: Exact compact-prestate accepted-mark compensation plus HVL gives an all-dimensional actual ordinary rare-entrance submeasure limit of order D^(-d-2sigma). The multiple-count error is O(D^(-2(d+2sigma))). The original parent A_chi(s) remains unchanged. The result is a WEAK measure limit, not an optimized conditional-risk bound.
+
+### OAF26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/challenge_ordinary_fixed_gap_affine_pressure_failure.md`, blob `276cefb0132555929a2162d4cd1ed17e960a2e15`.
+- Scoped audit: `research/2026-11-16-evening-continuation/audits/native_audit_ordinary_fixed_gap_affine_pressure_failure.md`, blob `c8c2bdc2602f096e7b0fd5b6ee508b134b7a193d`.
+- Scope: At fixed d=1 and 3/2<sigma<2, ONE q=1 ordinary law at positive age, fixed raw-position noise and genuine fixed-gap spatial reward has affine risk R_D comparable to D^(-1-2sigma), but finite centered residual pressure M_D>=cD^(1-2sigma); M_D/R_D>=cD^2. An exact original one-mark Jacobian gives a finite-D phase minorant and a uniform three-block affine lower error, including arbitrary conditional centers. This note rules out M<=CR for the actual ordinary law. ORD subsequently strengthens the separate damping comparison for a restricted fixed Student profile; signed-current bounds and the Holder target remain open.
+
+### ORD26 final pre-deadline proof
+
+- Statement: `research/2026-11-16-evening-continuation/notes/root_ordinary_affine_pressure_exceeds_risk_and_retained_damping.md`, blob `3e06d21687b49c4e3a911c4e287428366727c9b3`.
+- Scope: For the OAF ordinary q=1 family, choose one fixed Student tail exponent 1<b_obs<2sigma-1. The actual joint path moment of order b_obs+2 gives a uniform-in-output second velocity moment at the fixed width. Conditional Schur and the full Gamma_V upper bound then give retained damping J_D<=C D^(-1-2sigma). Consequently M_D/(R_D+J_D)>=c D^2: even that separate weighted-pressure payment fails. The SIGNED joint pressure/score contraction remains untested.
+- Review status: root-complete, frozen at 05:38:27 UTC; independent audit PENDING at the fixed deadline (the assigned reviewer did not fetch or check it before the window closed).
+
+Additional preserved sources/reviews:
+
+- `research/2026-11-16-evening-continuation/versions/challenge_ordinary_high_velocity_excursion_next_test_v1.md`, blob `be5996751ee88707cf1c429bb34c746be1411a80`.
+- `research/2026-11-16-evening-continuation/audits/root_rebind_ordinary_excursion_status_supplement.md`, blob `9d62aca701ee69de1205aa06db89b3b2115bfa71`.
+- `research/2026-11-16-evening-continuation/audits/challenge_audit_ordinary_rare_entrance_submeasure_limit.md`, blob `1415074368c4328b9a8aa4a4918cd180382c925a`.
+- `research/2026-11-16-evening-continuation/versions/challenge_ordinary_fixed_gap_affine_pressure_failure_v1.md`, blob `556f0a9b78cdec60cd53a5e9eb0cec7b12cebc1f`.
+
+---
+
 # Fifteenth milestone: exact frozen sources
 
 2026-11-17 05:24:18 UTC; elapsed 9:45:11; exact target unresolved.

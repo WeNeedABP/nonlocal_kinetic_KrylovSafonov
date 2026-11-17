@@ -1,3 +1,15 @@
+# Final method reconciliation at the fixed deadline
+
+2026-11-17 05:39:11 UTC. Exact target remains unresolved.
+
+MAL's multiscale actual covariance floor and NRC's bounded zero-penalty collision clock are established auxiliary inputs. ZPT and PFF now make the live-to-immutable current transfer and a selected fine raw-noise window compatible. The remaining issue is the signed immutable pressure together with a compatible coarse observation and every changing-noise current; it is incorrect to say that no polynomial fine window exists.
+
+The absolute intermediate estimate M_e<=C R is parked more decisively: OAF gives an ACTUAL ordinary positive-age fixed-gap example in d=1, sigma>3/2, with finite fourth moments and M_e/R unbounded. This does not show that H:grad b is large or that retained affine damping cannot help. The final ORD root proof, pending independent audit, would further rule out paying M_e separately by risk plus retained damping for an explicit fixed Student-tail range. Reopen this route through the JOINT pressure/score structure, a signed cancellation or a two-color chronological premise; the favorable damping can still be retained in that joint ledger.
+
+HVL proves the conservative high-start excursion limit, HVE a general-dimensional weak ordinary entrance measure, and OAF a separate finite-D one-dimensional phase minorant. Weak entrance convergence alone was never used to pass an optimizer infimum. The original-parent source and uniform zero-noise determinant alternatives remain open with their earlier exact restrictions.
+
+---
+
 # Fifteenth-window method update
 
 2026-11-17 05:24:18 UTC. Target unresolved; deadline unchanged.
