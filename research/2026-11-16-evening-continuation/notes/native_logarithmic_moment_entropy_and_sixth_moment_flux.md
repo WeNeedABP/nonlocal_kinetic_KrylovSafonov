@@ -1,7 +1,7 @@
 # Logarithmic moment entropy: a sixth-moment flux payment independent of the observation width
 
 Date: 2026-11-17 UTC. Author: /root/native_information.
-Identifier: **LME26**, version 1.
+Identifier: **LME26**, version 2.
 Status: complete scoped auxiliary ledger and estimate; independent audit requested.
 The vanishing-noise negative-production budget and target remain OPEN.
 
@@ -20,8 +20,9 @@ product birth, and every receiving mark of
     Q=q(t,x,v,w)g(v+w)/g(v),   g=c<v>^(-d-sigma),
     lambda<=q<=Lambda,        q(v,w)=q(v,-w).
 
-The canonical natural drift and the true constant reset are included
-once. No immutable label or replacement future field is needed here.
+Here Q is the jump multiplier relative to nu_d(dw)=|w|^(-d-sigma)dw;
+the actual complete jump measure is Q nu_d. The canonical natural drift
+and the true constant reset are included once. No immutable label or replacement future field is needed here.
 All moment quantities are from this SAME actual law.
 
 Assume a uniform actual velocity p-th moment for one p>=6 on the fixed
@@ -335,3 +336,6 @@ Logarithmic entropy growth alone is not such a route.
 Storage: GitHub blob only during the execution-server outage.
 Root owns tree, commit and publication.
 Fixed project deadline: 2026-11-17 05:39:07 UTC.
+
+Version 2 preserves v1 and explicitly states the inherited stable-measure
+multiplier convention for Q. All mathematics and scopes are unchanged.

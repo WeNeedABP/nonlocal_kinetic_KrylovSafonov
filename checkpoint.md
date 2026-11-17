@@ -1,8 +1,8 @@
 # Research checkpoint — active evening continuation, 16 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
-10-hour window is ACTIVE. Twelve reviewed bundles were published and
-verified; a thirteenth mathematical milestone is being preserved. This is
+10-hour window is ACTIVE. Thirteen reviewed bundles were published and
+verified; a fourteenth mathematical milestone is being preserved. This is
 not a claim that the budget elapsed or that the target is resolved.
 
 ## Execution, repository and preservation
@@ -22,7 +22,7 @@ not a claim that the budget elapsed or that the target is resolved.
 - Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
 - This newly authorized ten-hour window governs residual four-hour wording.
   Keep this deadline fixed across resumptions of THIS run.
-- Latest observed clock: **2026-11-17 04:45:22 UTC**, elapsed **9:06:15**.
+- Latest observed clock: **2026-11-17 05:08:41 UTC**, elapsed **9:29:34**.
   This is measured wall time, not a claim of ten hours or active CPU time.
 - The local runtime became unavailable after the 03:33:51 worker clock;
   exec recovery failed after 45 seconds. Root confirmed at 03:35:03 that
@@ -101,7 +101,12 @@ not a claim that the budget elapsed or that the target is resolved.
   71a1f569b25e8c5f7b2c6827693bf18816268251; all 7,378 remote paths
   checked, eight intended changes and 14 additions, no deletions.
   Receipt: research/2026-11-16-evening-continuation/outputs/publication_12.json.
-  Thirteenth publication is pending at these checkpoint bytes.
+  Thirteenth publication was verified at 04:46:12 UTC:
+  6c498b14e448eb66bb2cdaddd5456033c74cbbed, tree
+  c486c08b0249d586a92be0f9a51436e4cacbec14; all 7,412 remote paths
+  checked, ten intended changes and 34 additions, no deletions.
+  Receipt: research/2026-11-16-evening-continuation/outputs/publication_13.json.
+  Fourteenth publication is pending at these checkpoint bytes.
 
 ## Exact authority and contract
 
@@ -589,6 +594,63 @@ MPE, research/2026-10-29-window/root_matrix_pressure_entropy.md, blob 2cfd792dde
 The logarithmic full-natural entropy now pays the third-pressure flux with an actual sixth moment and no spatial-width loss. The production it could deliver is int m tr((Sigma+zeta I)^(-1)); together with the checked positive determinant budget this would give spatial L^(1+1/(2d)). The missing estimate is UNIFORM production on a fixed physical strip as BOTH observation widths tend to zero, with true initial/final entropy and every Gaussian-age derivative retained. An increasing Gaussian-age characteristic does not reach that endpoint. A mere logarithmic initial bound is not a uniform bound.
 
 Separately, every-output recent covariance and a vanishing linear recent transport clock do not control the unchanged ordinary-parent source. The exact recent source still pairs its current predictor with the ordinary product parent, and its finite-age primitive can return the old-parent current. Neither route currently establishes two-color native communication or the exact Holder theorem.
+
+
+## Fourteenth mathematical milestone
+
+Target v1 remains **UNRESOLVED**. Fixed deadline: **2026-11-17 05:39:07 UTC**.
+Thirteen bundles are pushed through 6c498b14e448eb66bb2cdaddd5456033c74cbbed;
+all 7,412 remote paths were verified at 04:46:12 UTC.
+Observed preservation clock: **2026-11-17 05:08:41 UTC**, elapsed **9:29:34**.
+The fourteenth publication is pending at these frozen bytes.
+Mathematical work continues through the available GitHub tools after local runtime loss.
+
+Five new scoped results and two notation revisions have written audits.
+KCS has two separate complete reconstructions and version-2 supplements.
+CHECKED means an internal written mathematical audit, not formal verification
+or external expert certification.
+
+- **KCS26 v2:** At every Student position output, the unchanged full natural law has conditional covariance at least c epsilon^(2/(1+sigma))I, uniformly over constructed smooth rows. Exact killed small segments, the whole last-large receiving tail and same-parent no-large remainder coverage are proved. The full positive tensor budget gives the strong exponent 1+1/d and, for sigma>1, spatial ball power d(sigma-1)/[(d+1)(sigma+1)]. Original-color and immutable Brier mixtures inherit the floor. NGB already contained the intrinsic scale and weaker stopped original-law estimates; density and native communication remain open.
+- **RPS26:** For sigma>1/2, exact young-leg first-moment and output-derivative bounds give a legal zero-ridge bounded-feature recent risk with (1-C xi^2) scalar-risk coercivity. Its complete source correction is at most C xi^2/(h epsilon^r) times risk and vanishes on the explicit scale hierarchy. For sigma>1 all recent correction currents vanish too, but their exact source identity still returns the ordinary-parent transport.
+- **EPG26:** A complete physical-cutoff argument and Gaussian inverse-covariance monotonicity give N(a)<=C[(1+log(1/a))/a]^gamma, gamma=(p-2)/(2p-6)>1/2. It requires no uniform entropy value at auxiliary age zero. Its exact determinant/ball exponent is nonpositive; it does not yield unsmoothed density or spatial concentration.
+- **QUD26:** For d/(d+2)<q<1 and the stated actual joint moments, determinant entropy has a positive heat metric and a uniform upper bound without an output maximum. The complete physical sector yields an optimized inverse-pressure noise-band budget. Its exact spatial interpolation is worse than the elementary probability smoothing bound; no gain is claimed.
+- **TRP26 v2:** An exact last-TRUE-reset decomposition and joint Student chi-square comparison prove int m tr(Sigma^(-1))<=C/epsilon on the unchanged ordinary law, uniform in nonnegative ridge. A compact Gram floor is proved for the actual residual components, with their induced drift retained. Positive determinant interpolation gives int m^(1+1/(2d))<=C epsilon^(-1/2), exactly critical for matching spatial balls, not a density or communication theorem.
+- **NME26 v2:** Notation-only clarification: Q is the multiplier relative to nu_d(dw)=|w|^(-d-sigma)dw. The full v1 ledger and separate original audit are unchanged and preserved.
+- **LME26 v2:** Notation-only clarification of the full stable reference measure, with exact byte-comparison audit rebind. The direct log entropy, sixth-moment flux payment and explicit zero-noise limitation are unchanged.
+
+## Recovered antecedent and exact novelty boundary
+
+The complete inherited NGB and its audit were reread:
+research/2026-10-30-window/scalar_noisy_position_arbitrary_hyperplane_bound.md,
+4c9f15064d9f5327c4c54b5ef6d42d48163d9508; audit
+ad783134549d53c8547075a473b10928f28cbc21.
+It already proves the intrinsic noisy-position velocity scale for the
+ORIGINAL even law with a Gaussian observation, a stopped covariance
+bad-set tail, and lower-exponent compensated-integrability smoothing.
+Positive sigma>1 small-ball powers already follow in that stopped scope.
+KCS's stronger every-output UNSTOPPED NATURAL floor, Student observation,
+full last-mark coverage and strong 1+1/d exponent are the current additions.
+The intrinsic scale itself is not a new discovery of this window.
+
+The inherited FVC/FPI/BFT exact-fiber conditions were also checked.
+They require unblurred conditional spread, or a scale-independent
+bad-fiber mass estimate. KCS's vanishing noisy-observation floor does
+not silently supply those premises.
+
+## Current mathematical action
+
+The complete physical last-large-mark proof is now checked.
+A multiscale variant is being tested at the critical order sigma=1:
+combine disjoint actual one-annular-jump events and use the SAME
+affine loss to pay their complementary last-large components.
+Only a frozen proof and separate audit may upgrade the currently
+published critical bound. Preserve full parents, killed suffixes,
+all receivers and the exact overlap/disjointness argument.
+
+The broader remaining gate is still a uniform zero-noise determinant
+budget or a signed native source/communication estimate. RPS proves
+that improved recent conditioning and even a coercive zero-ridge
+correction can leave the ordinary-parent flux exactly unchanged.
 
 
 ## Active obligations and concrete actions

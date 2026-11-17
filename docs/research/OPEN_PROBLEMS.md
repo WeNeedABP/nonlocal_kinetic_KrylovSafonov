@@ -1,3 +1,16 @@
+# Current obligations after the fourteenth milestone
+
+2026-11-17 05:08:41 UTC; exact target unresolved.
+
+1. Improve the physical last-mark inverse-pressure rate at sigma=1 by a fully proved multiscale disjoint-event argument. KCS already gives the exact ordinary noisy covariance scale and stronger sigma>1 concentration. No noisy floor may be promoted to an unblurred fiber floor without proof.
+2. Obtain a uniform inverse/negative determinant budget as spatial noise vanishes, or an alternative native two-color communication estimate. Even KCS's positive sigma>1 spatial ball power does not yield absolute continuity or overlap of two mutually singular populations.
+3. Pay the unchanged ordinary-parent signed source/current. RPS preserves the exact parent reduction even with a coercive zero-ridge recent predictor and vanishing recent clocks.
+4. Retain the earlier JSG14, full-generator stopping/fence and fresh-trace alternatives with their exact hypotheses, endpoints, full tails and chronology.
+
+The EPG/QUD smoothing calculations are now explicit checked limitations of those estimates, not general impossibility theorems. The inherited NGB intrinsic scale and FVC/FPI/BFT exact-fiber requirements are recorded accurately in the source index.
+
+---
+
 # Current obligations after the thirteenth milestone
 
 2026-11-17 04:45:22 UTC; target v1 remains unresolved.

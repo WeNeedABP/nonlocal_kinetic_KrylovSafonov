@@ -1,3 +1,64 @@
+# Fourteenth milestone: exact frozen sources
+
+2026-11-17 05:08:41 UTC; elapsed 9:29:34; exact target unresolved.
+
+### KCS26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/native_last_large_mark_conditional_velocity_spread.md`, blob `0122ccf44a308c0f833da3ceb8aa4bbbf0fd6cf9`.
+- Scoped audit/rebind: `research/2026-11-16-evening-continuation/audits/challenge_audit_last_large_mark_intrinsic_conditional_spread.md`, blob `ae4e863ed525c53dce676b7b3da527326154c10d`.
+- Scope: At every Student position output, the unchanged full natural law has conditional covariance at least c epsilon^(2/(1+sigma))I, uniformly over constructed smooth rows. Exact killed small segments, the whole last-large receiving tail and same-parent no-large remainder coverage are proved. The full positive tensor budget gives the strong exponent 1+1/d and, for sigma>1, spatial ball power d(sigma-1)/[(d+1)(sigma+1)]. Original-color and immutable Brier mixtures inherit the floor. NGB already contained the intrinsic scale and weaker stopped original-law estimates; density and native communication remain open.
+
+### RPS26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/challenge_recent_affine_source_correction_and_parent_flux.md`, blob `bca258a682fed7d41472e77654f7ca06d38ce27c`.
+- Scoped audit/rebind: `research/2026-11-16-evening-continuation/audits/root_audit_recent_affine_source_and_parent_flux.md`, blob `916f5ade96f4c4007dc954a6bfd2f11e5169e4dc`.
+- Scope: For sigma>1/2, exact young-leg first-moment and output-derivative bounds give a legal zero-ridge bounded-feature recent risk with (1-C xi^2) scalar-risk coercivity. Its complete source correction is at most C xi^2/(h epsilon^r) times risk and vanishes on the explicit scale hierarchy. For sigma>1 all recent correction currents vanish too, but their exact source identity still returns the ordinary-parent transport.
+
+### EPG26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/native_log_pressure_endpoint_cutoff_and_smoothing_power.md`, blob `27c4f6f8b47ea5ab0afc9c5dfabb71cbbfb36aac`.
+- Scoped audit/rebind: `research/2026-11-16-evening-continuation/audits/root_audit_log_pressure_endpoint_and_smoothing_power.md`, blob `ff38b8664b489fbf4996b3c2415a9466267c8dae`.
+- Scope: A complete physical-cutoff argument and Gaussian inverse-covariance monotonicity give N(a)<=C[(1+log(1/a))/a]^gamma, gamma=(p-2)/(2p-6)>1/2. It requires no uniform entropy value at auxiliary age zero. Its exact determinant/ball exponent is nonpositive; it does not yield unsmoothed density or spatial concentration.
+
+### QUD26
+
+- Statement: `research/2026-11-16-evening-continuation/notes/fourier_subunit_determinant_entropy_and_optimized_noise_band.md`, blob `aeeb8c9a16962b33ba3f7f5910300f9e21757a11`.
+- Scoped audit/rebind: `research/2026-11-16-evening-continuation/audits/root_audit_subunit_entropy_and_noise_band_budget.md`, blob `7bd4f2640c76eecfa98187c53f2cba8033484975`.
+- Scope: For d/(d+2)<q<1 and the stated actual joint moments, determinant entropy has a positive heat metric and a uniform upper bound without an output maximum. The complete physical sector yields an optimized inverse-pressure noise-band budget. Its exact spatial interpolation is worse than the elementary probability smoothing bound; no gain is claimed.
+
+### TRP26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/root_true_reset_inverse_covariance_and_joint_chi_square.md`, blob `cfadade980cda049c7476be1e81c34a38b7079bf`.
+- Scoped audit/rebind: `research/2026-11-16-evening-continuation/audits/challenge_audit_true_reset_inverse_covariance_and_joint_chi_square.md`, blob `99dd5f336a02f6023c1d393e74a33ad65b6560de`.
+- Scope: An exact last-TRUE-reset decomposition and joint Student chi-square comparison prove int m tr(Sigma^(-1))<=C/epsilon on the unchanged ordinary law, uniform in nonnegative ridge. A compact Gram floor is proved for the actual residual components, with their induced drift retained. Positive determinant interpolation gives int m^(1+1/(2d))<=C epsilon^(-1/2), exactly critical for matching spatial balls, not a density or communication theorem.
+
+### NME26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/fourier_full_natural_row_determinant_pressure_and_ridge_defect.md`, blob `1d9511906b8095b536f55a7a3b620685c9b53f1a`.
+- Scoped audit/rebind: `research/2026-11-16-evening-continuation/audits/root_rebind_full_natural_entropy_stable_reference.md`, blob `b2bd68dc543decb43796d69195c4df9fb8bc634c`.
+- Scope: Notation-only clarification: Q is the multiplier relative to nu_d(dw)=|w|^(-d-sigma)dw. The full v1 ledger and separate original audit are unchanged and preserved.
+
+### LME26 v2
+
+- Statement: `research/2026-11-16-evening-continuation/notes/native_logarithmic_moment_entropy_and_sixth_moment_flux.md`, blob `03c2bd70dafe632c1c60de78351309e3356ac12a`.
+- Scoped audit/rebind: `research/2026-11-16-evening-continuation/audits/fourier_audit_logarithmic_moment_entropy_v2_stable_reference.md`, blob `cf9dd0900d0551d66d0309f178ee5282066985c6`.
+- Scope: Notation-only clarification of the full stable reference measure, with exact byte-comparison audit rebind. The direct log entropy, sixth-moment flux payment and explicit zero-noise limitation are unchanged.
+
+### Separate reviews and preserved versions
+
+- `research/2026-11-16-evening-continuation/versions/root_true_reset_inverse_covariance_and_joint_chi_square_v1.md`: `fc5e1223aa0cfe5aa211609131fdb15df498462e`.
+- `research/2026-11-16-evening-continuation/versions/challenge_audit_true_reset_inverse_covariance_and_joint_chi_square_v1.md`: `b3ea8b45dcb98db95943cdd7b6353452d5252475`.
+- `research/2026-11-16-evening-continuation/versions/fourier_full_natural_row_determinant_pressure_and_ridge_defect_v1.md`: `75b33d8e8b1f2a0f8e560e155166d711ee565f85`.
+- `research/2026-11-16-evening-continuation/versions/native_logarithmic_moment_entropy_and_sixth_moment_flux_v1.md`: `bb113fa22cfe94e868ed373b4f28402794f4f984`.
+- `research/2026-11-16-evening-continuation/versions/native_last_large_mark_conditional_velocity_spread_v1.md`: `a4341c08368736863914673768b56cbe1d6b408a`.
+- `research/2026-11-16-evening-continuation/versions/challenge_audit_last_large_mark_intrinsic_conditional_spread_v1.md`: `a1c62ff5ac42c6e0d377b550fe0f44538fcad4cf`.
+- `research/2026-11-16-evening-continuation/audits/fourier_audit_last_large_mark_conditional_velocity_spread.md`: `c40af7e3809d6893c7e5f3b6e03eeb3dffb03697`.
+- `research/2026-11-16-evening-continuation/audits/fourier_audit_last_large_mark_v2_provenance_and_color_mixture.md`: `cf31c1b80bf42db6d327fb801689a5a6395e7100`.
+
+NGB antecedent: `research/2026-10-30-window/scalar_noisy_position_arbitrary_hyperplane_bound.md`, `4c9f15064d9f5327c4c54b5ef6d42d48163d9508`; complete audit `ad783134549d53c8547075a473b10928f28cbc21`. Read completely before rebinding KCS v2. The intrinsic scale is inherited.
+
+---
+
 # Thirteenth milestone: exact frozen sources
 
 2026-11-17 04:45:22 UTC; elapsed 9:06:15; exact target unresolved.

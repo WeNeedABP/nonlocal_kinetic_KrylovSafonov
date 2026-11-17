@@ -37,6 +37,18 @@ already proves sharp full path/count moments below d+2sigma and the exact
 fixed-dimensional target lift. Any lift rebuilds the full native law.
 Earlier current-window moment summaries are corrected by BCV/PWW v3.
 
+**Actual conditional velocity spread:**
+[KCS](research/2026-11-16-evening-continuation/notes/native_last_large_mark_conditional_velocity_spread.md)
+proves an every-output covariance floor c epsilon^(2/(1+sigma))I
+for the complete ordinary natural law under Student position noise.
+It retains all last-large receivers and pays the no-large remainder.
+Original colors and immutable Brier mixtures inherit the floor.
+With the positive tensor budget, it gives strong exponent 1+1/d and
+spatial ball power d(sigma-1)/[(d+1)(sigma+1)] for sigma>1.
+The [older NGB](research/2026-10-30-window/scalar_noisy_position_arbitrary_hyperplane_bound.md)
+already contained the intrinsic scale and weaker stopped original-law
+estimates; that antecedent is credited.
+
 **Full moment entropy:**
 [NME](research/2026-11-16-evening-continuation/notes/fourier_full_natural_row_determinant_pressure_and_ridge_defect.md)
 retains the natural drift, full jumps, positive inverse-pressure
@@ -73,9 +85,13 @@ small source primitives and canceled fresh curvature do not close
 communication. Velocity-terminal shrinking-time write examples do not
 refute the fixed-gap spatial target.
 
-The next concrete action is to control LME's inverse-pressure production
-on a fixed physical strip as BOTH observation widths vanish, retaining
-the true entropy endpoints. Its favorable increasing-noise path is
-insufficient. The alternative is a signed estimate of the exact
-ordinary-parent source using RPO's new recent bounds. JSG14, full-generator
-stopping communication and the inherited fresh-trace gates remain open.
+The next action is to test a multiscale physical-last-mark improvement
+at sigma=1 with an exact disjoint-event ledger. [TRP](research/2026-11-16-evening-continuation/notes/root_true_reset_inverse_covariance_and_joint_chi_square.md)
+already gives the critical C/epsilon inverse-pressure cost by true-reset
+components and joint chi-square. [EPG](research/2026-11-16-evening-continuation/notes/native_log_pressure_endpoint_cutoff_and_smoothing_power.md)
+and [QUD](research/2026-11-16-evening-continuation/notes/fourier_subunit_determinant_entropy_and_optimized_noise_band.md)
+quantify the remaining noise losses in entropy approaches.
+A uniform zero-noise budget or signed ordinary-parent source estimate
+is still needed. [RPS](research/2026-11-16-evening-continuation/notes/challenge_recent_affine_source_correction_and_parent_flux.md)
+shows that a coercive recent affine correction can leave that parent
+flux unchanged. JSG14, stopping communication and fresh-trace gates remain open.

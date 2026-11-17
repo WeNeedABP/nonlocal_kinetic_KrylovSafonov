@@ -1,3 +1,17 @@
+# Fourteenth-window method update
+
+2026-11-17 05:08:41 UTC. Target unresolved; fixed deadline unchanged.
+
+KCS's exact last-large physical mark gives an every-output full-natural covariance floor. The no-large histories are paid by a same-parent one-annular submeasure, and the receiving-hole ball argument retains all tails. This is stronger than the inherited original-law Gaussian bad-set estimate, but its covariance floor still vanishes with spatial noise. Exact-fiber FPI/BFT premises cannot be inferred from it.
+
+TRP pays true-reset posterior ratios by joint Student chi-square and reaches the critical C/epsilon inverse-pressure rate. EPG quantifies the logarithmic-entropy endpoint loss, while QUD proves a subunit noise-band estimate whose spatial scaling is worse than trivial probability smoothing. Their exact exponent calculations prevent silently treating a positive-age bound as an unsmoothed one.
+
+RPS's recent zero-ridge correction is genuinely coercive under its explicit scale hierarchy, but its complete source correction vanishes and the same ordinary-parent current survives. This is not an alternative source sign.
+
+The next concrete test is disjoint multiscale physical annular events at sigma=1, keeping the same affine loss and every complementary last-large component. No result of that ongoing test is yet used here.
+
+---
+
 # Thirteenth-window method update
 
 2026-11-17 04:45:22 UTC. Target unresolved; fixed deadline unchanged.

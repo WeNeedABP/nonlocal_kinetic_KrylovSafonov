@@ -1,7 +1,7 @@
 # Full natural-row determinant pressure entropy with an explicit positive-ridge defect
 
 Date: 2026-11-17 UTC. Author: /root/fourier_contrast.
-Identifier: **NME26**, version 1, frozen for independent audit.
+Identifier: **NME26**, version 2, notation-only clarification.
 Status: complete ordinary-law moment/entropy calculation and controlled
 subcritical ridge defect. The third-pressure flux remains OPEN.
 
@@ -21,6 +21,13 @@ construction,
     Q(t,x,v,w)=q(t,x,v,w) g(v+w)/g(v),
     g(v)=c<v>^(-d-sigma),
     lambda<=q<=Lambda,       q(t,x,v,w)=q(t,x,v,-w).
+
+Here Q is a multiplier relative to the full stable reference measure
+
+    nu_d(dw)=|w|^(-d-sigma)dw;
+
+thus the actual receiving jump measure is Q(t,x,v,w)nu_d(dw). The
+fixed reference normalization is included in all structural constants.
 
 Every receiving mark, the canonical natural drift, and the true constant
 eta reset remain. The population is conservative on the physical strip;
