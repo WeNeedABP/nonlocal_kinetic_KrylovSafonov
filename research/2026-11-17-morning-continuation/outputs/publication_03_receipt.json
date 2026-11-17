@@ -1,0 +1,251 @@
+{
+  "window": {
+    "start_utc": "2026-11-17 08:04:46 UTC",
+    "deadline_utc": "2026-11-17 18:04:46 UTC",
+    "budget_hours": 10
+  },
+  "commit": {
+    "sha": "9a0483909af99286d5d75845d675241a4cb534f6",
+    "node_id": "C_kwDOVUtEQNoAKDlhMDQ4MzkwOWFmOTkyODZkNWQ3NTg0NWQ2NzUyNDFhNGNiNTM0ZjY",
+    "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/commits/9a0483909af99286d5d75845d675241a4cb534f6",
+    "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/9a0483909af99286d5d75845d675241a4cb534f6",
+    "author": {
+      "name": "Lukas Niebel",
+      "email": "104136171+lukasniebel@users.noreply.github.com",
+      "date": "2026-11-17T10:58:53Z"
+    },
+    "committer": {
+      "name": "Lukas Niebel",
+      "email": "104136171+lukasniebel@users.noreply.github.com",
+      "date": "2026-11-17T10:58:53Z"
+    },
+    "tree": {
+      "sha": "b40f27a967c443a3a9b78e11c177baecdb942339",
+      "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/trees/b40f27a967c443a3a9b78e11c177baecdb942339"
+    },
+    "message": "Realize marked natural paths and audit focal and Fourier communication gates\n\nEstablish full-growth superposition, genuine reset Palm paths, and reciprocal ground change for product-born laws. Extend actual-row Fourier averaging and audit positive-measure phase constraints, focal product currents, and horizon energy. Preserve terminal and occupation diagnostics with their exact limitations. The unrestricted Holder target remains unresolved; the fixed 08:04:46–18:04:46 UTC window remains active.",
+    "parents": [
+      {
+        "sha": "7fcd89b0e2cd8f8128ed412c77cb312838d19de8",
+        "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/git/commits/7fcd89b0e2cd8f8128ed412c77cb312838d19de8",
+        "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/7fcd89b0e2cd8f8128ed412c77cb312838d19de8"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "base_sha": "7fcd89b0e2cd8f8128ed412c77cb312838d19de8",
+  "base_tree": "4ed6cca53752b0a8a0f031d61e5da2072b4e5010",
+  "published_branch": "main",
+  "verified_head": "9a0483909af99286d5d75845d675241a4cb534f6",
+  "verified_time": {
+    "current_time": "2026-11-17 10:59:04 UTC"
+  },
+  "verified_tree_entries": 7729,
+  "verified_blob_paths": 7578,
+  "changed_paths": [
+    {
+      "path": "README.md",
+      "sha": "aa87fda4f4531cc07e33f40649e34e7a940dd11c"
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "049740c0d536d29873d34494a8c5c97353d49800"
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "7dcf730aa2c6fac6a153e8ee1185f1cc6f37bda2"
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "sha": "77a095638acbeb94c98f2f4bc84dc3ee7c07164a"
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "sha": "d11e4bd7974e31807afdb53d9276a2e25fa00cc0"
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "sha": "0e05545484cb538e6ec5fc011f3129143048d973"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/README.md",
+      "sha": "7ad8c5e31dab90d5c1f097233b54b1a72aa0eb4b"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/SOURCE_INDEX.md",
+      "sha": "ce5a5ad1eb44734217780408512af384cbd3431b"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_fourier_phase_defect.md",
+      "sha": "0f768d37ad17823614a21e8cbea2a4ef6d6eb8e4"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_positive_fourier_velocity_measure.md",
+      "sha": "7e1ce017bc4b59ef5a9839bd1750ff13ce6fec32"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/alternative_audit_vector_positive_fourier_measure.md",
+      "sha": "9e99fc2955babdd9332cb65ae737a6742fe7e890"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/audit_pressure_fast_reset_focal_terminal_trace.md",
+      "sha": "ba973ff26f02d87f1267f7e7b2f706a396ed414c"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/audit_pressure_natural_superposition_and_marked_resets.md",
+      "sha": "35e369ff7e94de1c1519fc24af17962988b0190a"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/audit_pressure_reciprocal_ground_change.md",
+      "sha": "318e43b9855373cfc3e5077d3afd7f9640ff094b"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/audit_pressure_uniform_ground_hellinger_comparison.md",
+      "sha": "94b4d30d3b635263b8fe4dddcf279e5b53cc6a2d"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_edge_forcing_and_reset_explained_work.md",
+      "sha": "7b31587787bf99df5a12e0a763d5d18d885383a3"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_positive_fourier_submeasure_decay.md",
+      "sha": "ae1b11b14d5fca15a4ef676f7b96c452288395ae"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/joint_current_audit_product_focal_horizon_extension.md",
+      "sha": "1a06a85952e9161b75ef2435bdad109fb7e02783"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/root_audit_counted_reset_descendants.md",
+      "sha": "3eb0fde6e87da38a19a2c74b6cac3741839f3e94"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/root_audit_focal_product_joint_collision.md",
+      "sha": "5f842bdcaf417b386aaa92553fbfe13bb061916f"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/root_audit_kinematic_and_martingale_occupation_diagnostics.md",
+      "sha": "12198df6d6700e07fc1ad8b5b84bedb77fee1a0e"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/root_audit_moving_affine_fourier_frame.md",
+      "sha": "3961cb5a15c143c749f75af7654bb4dde0e7fb8f"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/root_audit_natural_fourier_time_average.md",
+      "sha": "434352b343aa6745e027b2d84fc4089531ff1cf7"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/audits/root_audit_stationary_flux_and_paired_phases.md",
+      "sha": "8b21ec3e8f81c930f3a5062b9579c79cbc112d5f"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_fast_reset_focal_torus_trace_obstruction.md",
+      "sha": "1bfb6880a743e0107812aaa3e5eb2c46d694ee79"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_focal_product_affine_joint_collision_bound.md",
+      "sha": "b9630431778c020f42ee5431834aa3d320eb7bf6"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_positive_fourier_submeasure_decay_from_native_small_balls.md",
+      "sha": "8c9710c09b76c2cca3ea147c1394f57ec44c30e2"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/alternative_product_focal_horizon_extension_and_direct_integral.md",
+      "sha": "d2c00644fa2785ecb6699be08b630053ccec6c9e"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_all_row_product_edge_slope_forcing.md",
+      "sha": "97a50ec115474ca59abfadb841f097d490a2ad16"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_martingale_time_occupation_rounding_diagnostic.md",
+      "sha": "ef88c5fd88e088445c48ad8ad20eb84eb1c92e64"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_moving_affine_frame_positive_fourier_bound.md",
+      "sha": "300a2163a09c6b73057efd9ebd28e7048861f064"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_natural_fourier_time_average_and_sparse_codes.md",
+      "sha": "eba4f32ad60b65acebe548f480efabd357f5a9a5"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/audit_pressure_reset_work_controls_explained_risk.md",
+      "sha": "fc6561c49358e3267b8621de742058f903e88f59"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_fourier_phase_defect_and_robust_product_obstruction.md",
+      "sha": "11759dc99ca0034c3011ae20ff501be28ac3d15e"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_kinematic_time_occupation_closeness_obstruction.md",
+      "sha": "09491fafbf9cae7c863b6413176e831b02d0ec7a"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_native_bit_positive_fourier_sum_and_short_age_test.md",
+      "sha": "39a1ff4cade45301f1fdc73e7da96d0ac794f923"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_positive_fourier_velocity_measure_kinetic_bound.md",
+      "sha": "9fcdd85a97f805e670c945fbc02c61395c7ac308"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_reset_descendant_count_domination.md",
+      "sha": "634b1630e799b271a25884eb21637f2e7f4821bb"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_stationary_natural_flux_and_paired_phase_obstruction.md",
+      "sha": "a1c899ff447bc315c504a12085d91cd1f0544b0b"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/joint_current_vector_frequency_positive_measure_corollary.md",
+      "sha": "94f29e8c4967456e40bf5ef101cf19571ffa88c7"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/root_natural_forward_superposition_and_marked_resets.md",
+      "sha": "583ed9a90d7b500a2c45f8335e213ff59512fdad"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/notes/root_reciprocal_ground_change_for_actual_natural_laws.md",
+      "sha": "b3b40494fff2b22ac458bd0d1bffb3608d5ab0ff"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/outputs/publication_02_receipt.json",
+      "sha": "6f6b8d640a99233042421dcb093cd96ce888165e"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/README_publication_02.md",
+      "sha": "aed1226904c088d1183bfa31c3d5a530a3c410c5"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/SOURCE_INDEX_publication_02.md",
+      "sha": "f6f83c8035cc2a51ffad03eff71c079d3ea41a30"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/alternative_product_focal_horizon_extension_and_direct_integral_v1.md",
+      "sha": "0cec230d7a01bd7699f50a34d4c7ce0f3e40774f"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/checkpoint_publication_02.md",
+      "sha": "d2c35f96222a46c347d370a59e22a1ef7690403f"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/root_reciprocal_ground_change_for_actual_natural_laws_v1.md",
+      "sha": "e1fc2dd881ab5f31eda6ac8d970655afa76ab49e"
+    },
+    {
+      "path": "research/2026-11-17-morning-continuation/versions/window_README_publication_02.md",
+      "sha": "3beba287bf96180945e674c72eedf9cf1ada8271"
+    }
+  ],
+  "verification": "Complete recursive tree equals publication two tree plus exactly the third manifest; no removed or unrelated changed paths."
+}
+

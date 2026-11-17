@@ -1,3 +1,35 @@
+# Current open obligations — milestone four
+
+Target v1 unresolved; fixed window active until 18:04:46 UTC.
+
+## Exact remaining obligations and next actions
+
+1. Exclude CWG/NRS's actual two positive spatially segregated colors under
+   the common full row, retaining Borel observation and true reset traces.
+   Weak convergence to Brownian motion and small path errors do not pass
+   arbitrary Borel labels.
+2. Pay OFA's ordinary coefficient correlation and the complete signed
+   old-parent/refit current, or use a new binary-centered matrix potential
+   that pays its moving-cutoff, density-score and focal-velocity currents.
+3. Beat the exact Student lower-noise boundary factor using retained native
+   physical chronology or a different complete observable. A positive
+   statistical coarsening bound is insufficient. Keep both fine/coarse
+   faces and translated physical-time averaging.
+4. If the Gaussian weak-limit route is used, prove its full flux passage
+   and superposition/physical-clock interface. Its actual source and
+   immutable finite-width current are checked; a global classical reward
+   construction has not been claimed.
+5. Any complete candidate still needs the full original hypotheses,
+   classical scope, fixed-tuple constants, full tails, true exits and
+   every quantifier audited against the verbatim target.
+
+The Gaussian endpoint and current chain is the principal positive gain of
+this milestone. It improves a real auxiliary family without claiming that
+the observation boundary has disappeared. Current proof/review hashes are
+in SOURCE_INDEX; old versions and supporting arguments remain preserved.
+
+## Historical record below
+
 # Current open obligations — 17 November milestone three
 
 Exact target unresolved; fixed authorized window active until 18:04:46 UTC.

@@ -2,66 +2,65 @@
 
 **Exact target unresolved. Authorized window active:** 17 November 2026,
 **08:04:46–18:04:46 UTC** (09:04:46–19:04:46 Zurich).
-Latest verified publication before this snapshot: `7fcd89b0e2cd8f8128ed412c77cb312838d19de8`.
+Latest verified publication before this snapshot: `9a0483909af99286d5d75845d675241a4cb534f6`.
 
 ## Problem and evidence map
 
 Prove or refute a uniform interior **Euclidean Holder estimate** for bounded
 classical kinetic solutions with arbitrary measurable increment-even,
-stable-comparable velocity kernels. The complete authority is
+stable-comparable velocity kernels. Complete authority:
 [launch_message.txt](launch_message.txt), copied exactly in
 [TARGET.md](docs/research/TARGET.md) and [checkpoint.md](checkpoint.md).
-Increment evenness is not source–receiver symmetry.
+Increment evenness is not source–receiver symmetry. A refutation must fix
+one parameter tuple and defeat every positive exponent.
 
 | File | Purpose |
 |---|---|
-| [Current state](docs/research/CURRENT_STATE.md) | Latest results, hypotheses and remaining gates |
-| [Current source index](research/2026-11-17-morning-continuation/SOURCE_INDEX.md) | Exact proofs, versions and matching reviews |
+| [Current state](docs/research/CURRENT_STATE.md) | Current results and exact remaining obligations |
+| [Source index](research/2026-11-17-morning-continuation/SOURCE_INDEX.md) | Frozen proof and matching review hashes |
 | [Inherited index](research/2026-11-16-evening-continuation/SOURCE_INDEX.md) | Earlier results and proper-class theorems |
-| [Summary](SUMMARY.md) | Current and historical evidence index |
-| [Open obligations](docs/research/OPEN_PROBLEMS.md), [approaches](docs/research/APPROACHES.md) | Executable next actions and parked shortcuts |
+| [Summary](SUMMARY.md) | Current and preserved historical milestones |
+| [Open problems](docs/research/OPEN_PROBLEMS.md), [approaches](docs/research/APPROACHES.md) | Executable actions and failed shortcuts |
 
-## Strongest current results
+## Strongest supported results
 
-The checked full-law chain retains full velocity covariance under partial
-position observation (PCM), conditional moments without spatial birth
-moments (BAM), and the corrected cylindrical native decoder (CND v2).
-PJD/PJF pay two-color pressure with actual collision damping. The exact
-Student extension (SEE/BND) retains a genuine lower-noise boundary debit;
-its tail-power cost still exceeds the known logarithmic fine gain.
+The checked **CWG–NRS–RGL** chain turns the native fine-width budget into
+an actual common-row spatial color graph, with full marked paths and
+reciprocal ground change. It supplies neither uniqueness nor communication.
+**APF–FPJ–PHE** give a positive focal product-source face and its complete
+collision/extension ledger. **OFA** now isolates the exact unpaid ordinary
+small-mark coefficient correlation; its cancellation needs an extra premise.
 
-The complete fine-width budget now gives a retained-time spatial color
-graph and common forward row in the weak limit:
-[CWG](research/2026-11-17-morning-continuation/notes/root_retained_time_color_graph_and_common_forward_limit.md).
-[NRS](research/2026-11-17-morning-continuation/notes/root_natural_forward_superposition_and_marked_resets.md)
-realizes those marginals by actual paths with genuine marked product resets.
-[RGL v2](research/2026-11-17-morning-continuation/notes/root_reciprocal_ground_change_for_actual_natural_laws.md)
-justifies the reciprocal ground change for the resulting product-born
-weak laws. These steps give neither uniqueness nor communication.
-[NFT](research/2026-11-17-morning-continuation/notes/audit_pressure_natural_fourier_time_average_and_sparse_codes.md)
-supplies a natural-law time-averaged Fourier bound and excludes a specified
-sparse-library spatial code; it does not sum a full frequency shell.
+A rebuilt Gaussian family now has its own true source and native fidelity
+([GSN](research/2026-11-17-morning-continuation/notes/joint_current_gaussian_source_ground_and_native_moment_chain.md)),
+an exact reciprocal change for any existing conservative natural law
+([GLG](research/2026-11-17-morning-continuation/notes/root_localized_reciprocal_ground_change_and_gaussian_path_tails.md)),
+and a complete full affine clock
+([GEL v2](research/2026-11-17-morning-continuation/notes/joint_current_gaussian_endpoint_upgrade_and_linear_affine_clock.md)).
+Bounded cutoffs give deterministic-time exponential moments below twice
+the ground exponent. Actual last resets give a conditional covariance
+floor; a faster noise schedule pays the entire physical clock in every
+fixed dimension. The exact Student boundary power remains.
 
-[APF](research/2026-11-17-morning-continuation/notes/alternative_aged_product_focal_affine_coarse_face.md)
-gives a positive focal coarse face at an actual aged product source.
-[FPJ](research/2026-11-17-morning-continuation/notes/alternative_focal_product_affine_joint_collision_bound.md)
-pays its complete focal collision uniformly in added noise.
-[PHE v2](research/2026-11-17-morning-continuation/notes/alternative_product_focal_horizon_extension_and_direct_integral.md)
-identifies its exact focal-horizon extension energy. Transfer to the
-correlated ordinary parent remains unpaid.
+**BFM/DPC/ORT/NPD/DFT** provide whole-decoder positivity and exact primitive,
+transport, temporal-cone, and deficit identities. They retain the ordinary
+time/velocity current; generic graph exclusion is still open. **GSP v2**
+gives a Gaussian small-mark remainder with a p−1 gain, but proves the
+moving-cutoff matrix cannot use the local theorem's one-edge telescope.
 
-PFM/MAF exclude opposite-phase and smoothly moving code architectures
-when their full phase-rotated Fourier velocity measure is positive.
-FMD retains the complex-phase corrections. Generic Borel transfer from
-path closeness is false even with a smooth receiver and martingality
-(KTO/MTO); those diagnostics lack the actual even stable lower row.
+## Bottleneck, corrections, and next action
 
-## Bottleneck and next action
+Pay a complete signed ordinary/source/observation current that beats the
+Student boundary power, or exclude the actual two-color Borel graph.
+The next probes are a binary-centered coefficient potential with every
+scale current retained, the genuine reset/graph trace, and the Gaussian
+weak-law interface. No global classical Gaussian reward has been asserted.
 
-Rule out two positive spatially segregated colors under the actual
-common-row paths, or pay the complete ordinary focal current/refit
-connecting the positive source to the native fine face. The active tests
-isolate its small-mark coefficient correlation and the missing complex
-Fourier-phase payment. Keep the original receiver mixed, full tails,
-birth weights and physical time. Proper-class Holder theorems retain
-their extra premises. All checked labels mean scoped internal review.
+IPC/GIC's positive-coarsening consequence is **weaker than ordinary
+statistical kernel moderation** (IPC27-A); their signed current estimates
+remain valid. BRP retains the density-normalization commutator of the true
+Bayesian refit. RFA is a new proof/count bound inside an already established
+autonomous proper class. Terminal singularity, weak path closeness,
+individual Fourier decay, and static algebraic examples are not target
+counterexamples or general communication theorems. All CHECKED labels mean
+scoped internal written review. Continue research within the fixed window.

@@ -1,3 +1,33 @@
+# Current route decisions — milestone four
+
+Target v1 unresolved; fixed window active until 18:04:46 UTC.
+
+Use the Gaussian GSN/GLG/GAC/GEL chain only with its rebuilt source and
+own posterior. Its full affine clock is paid; the exact Student tail factor
+is not. Do not transplant global classical Student-flow regularity.
+
+Use the actual CWG/NRS/RGL common-row graph as the target of a genuine
+communication argument. Keep the fresh receiver mixed. Investigate a
+binary-centered coefficient potential with every density/scale current,
+or the actual Borel graph trace at a reset. Never replace strong occupation
+transfer by weak path convergence.
+
+OFA isolates the original small-mark correlation in the ordinary focal
+current. BFM/DPC/ORT identify a complete decoder identity without individual
+positive Fourier-mode assumptions, but the ordinary temporal/resonant
+terms remain. DFT does not cancel them for free.
+
+IPC/GIC's positive coarsening is statistically dominated; use IPC27-A's
+corrected scope. BRP's normalized Bayesian primitive has explicit
+density/current terms. GSP's p−1 remainder does not repair its false
+moving-cutoff telescope; its spatial projection changes the latent prior.
+RFA remains inside the inherited autonomous proper class.
+
+No static calibration, terminal singular law, sparse-frequency estimate,
+or weaker-hypothesis martingale diagnostic is a target counterexample.
+
+## Historical record below
+
 # Current route decisions — 17 November milestone three
 
 The exact unrestricted target remains unresolved.

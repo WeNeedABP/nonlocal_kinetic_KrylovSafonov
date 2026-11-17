@@ -8,124 +8,143 @@ No complete proof or fixed-tuple counterexample is established.
 - Observed start: **2026-11-17 08:04:46 UTC** (09:04:46 Zurich).
 - Fixed deadline: **2026-11-17 18:04:46 UTC** (19:04:46 Zurich).
 - Explicit ten-hour PROJECT_WINDOW_BUDGET controls residual four-hour prose.
-  Keep this deadline fixed across resumptions of this run.
-- Milestone clock: 10:47:49 UTC; elapsed 2 h 43 m 03 s. This is an active
-  research snapshot, not an end-of-run time or background-work promise.
+  Preserve this deadline across every resumption of this run.
+- Snapshot: **12:45:51 UTC**, elapsed **4 h 41 m 05 s**. Active research.
 - Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov.
 - Local root: /workspace/scratch/41f3f63a74dd/nonlocal_kin_krylov.
 - Branch/upstream: main / origin/main. GIT_SYNC: COMMIT_AND_PUSH.
 - Initial head: 5205aae875caa56c2a90d521d77fce7693287ec6.
-- Verified publications: d4aceb26772b78990e437fdadfaac641ce2250bd and
-  7fcd89b0e2cd8f8128ed412c77cb312838d19de8. Latest full tree:
-  4ed6cca53752b0a8a0f031d61e5da2072b4e5010. All initial paths and exact
-  task-owned changes were verified. The next bundle is being assembled.
-- Selected GitHub connector supplies access. CLI clone has no credential.
-  Full sparse index/trees are reconstructed; only relevant files are
-  materialized. Do not delete unmaterialized paths or rerun old recovery.
+- Verified commits: d4aceb26772b78990e437fdadfaac641ce2250bd,
+  7fcd89b0e2cd8f8128ed412c77cb312838d19de8,
+  9a0483909af99286d5d75845d675241a4cb534f6. Latest full tree:
+  b40f27a967c443a3a9b78e11c177baecdb942339; all 7,578 blob paths
+  verified. A fourth bundle is being assembled; its push is not presumed.
+- The GitHub connector supplies access; CLI clone has no credential.
+  Sparse trees/index are reconstructed. Only relevant files are materialized.
+  Preserve unmaterialized paths; use git write-tree --missing-ok.
 - Complete authority: launch_message.txt, blob
-  524f80602f92cc3a7529e4dff5a6d3a849de0c50. Its exact TARGET.md copy is
-  7cec0ec9965a2ec783f4c80b2af915ee29632f24. The full block follows below.
+  524f80602f92cc3a7529e4dff5a6d3a849de0c50; exact TARGET.md copy
+  7cec0ec9965a2ec783f4c80b2af915ee29632f24. Full target retained below.
 
 For EACH fixed (d,s,lambda,Lambda), some positive alpha and finite C must
-work for EVERY admitted kernel and classical solution. A refutation fixes
-ONE tuple and defeats EVERY alpha>0 and C. Preserve Euclidean norms, full
-tails, paired PV, true exits, bounded h and the original classical scope.
-Increment evenness is not source-receiver symmetry.
+work for EVERY admitted kernel and bounded classical solution. Refutation
+fixes ONE tuple and defeats EVERY alpha and C. Retain Euclidean norms,
+full tails, paired PV, true exits, bounded source and original classical
+scope. Sender increment evenness is not receiver symmetry.
 
 ## Current mathematical state
 
 **Target v1 UNRESOLVED. Authorized window ACTIVE until 18:04:46 UTC.**
-Observed milestone clock: **10:47:49 UTC**, elapsed **2 h 43 m 03 s**
-from the fixed 08:04:46 start. Latest verified publication before this
-snapshot: `7fcd89b0e2cd8f8128ed412c77cb312838d19de8`, full tree
-`4ed6cca53752b0a8a0f031d61e5da2072b4e5010`.
-This next bundle is being assembled; a future push is not presumed.
+Observed snapshot clock: **12:45:51 UTC**, elapsed **4 h 41 m 05 s**.
+Latest verified publication: `9a0483909af99286d5d75845d675241a4cb534f6`,
+tree `b40f27a967c443a3a9b78e11c177baecdb942339`; the next bundle is being
+assembled. This is not an end-of-run time or a promise of background work.
 
-## Reviewed advances and exact scopes
+## Checked mathematical advances
 
-- **NRS27:** the CWG common forward row satisfies the published nonlocal
-  superposition theorem's full growth condition. A flagged construction
-  gives actual paths, the unchanged colored marginals, and a genuine
-  constant-rate eta reset channel. The Borel spatial graph holds both
-  for almost every path time and at every flagged reset. No common
-  Markov selection or uniqueness is claimed.
-- **RGL27 v2:** a direct full-natural Lyapunov bound makes the reciprocal
-  ground density a true martingale. Thus ANY actual product-born
-  natural law, including NRS Palm continuations, has the exact original
-  even-row representation used by NML/NFT. At a Palm birth the fresh
-  eta velocity must stay mixed; conditioning on its realized value
-  would change the initial law. Version 1 is preserved.
-- **NFT27:** the inherited actual-row single-frequency time average
-  extends through bounded Feynman–Kac weights and the full terminal
-  ground factor. It excludes spatial Riesz digits from one frequency
-  library with summable negative power, even with arbitrary time routing.
-  Dense libraries and generic complex Fourier structure remain open.
-- **FPJ27:** at a literal product receiver, the complete joint focal
-  generator and jump square are bounded by the affine residual,
-  uniformly in added observation noise and focal age. Both the paired
-  small marks and the full receiving tails are paid. This does not
-  transfer the product prior to its correlated ordinary parent.
-- **PHE27 v2:** source focal-horizon risk is exactly a Student extension
-  with the correct changed affine feature. Its derivative squares and
-  endpoint faces are explicit without a global second spatial moment.
-  The ordinary recent balance retains its original-parent current,
-  product refit and both horizon faces. The small-h clock still loses
-  the positive macroscopic source face.
-- **SFM27/PFM27/MAF27:** bounded genuine velocity tests exclude specified
-  stationary, moving opposite-phase, and moving affine-frame codes.
-  PFM/MAF require positivity of the FULL phase-rotated Fourier velocity
-  measure, with the stated comparison. The actual full natural row,
-  frame acceleration and any required moments are retained.
-- **FMD27:** the missing imaginary/signed Fourier-measure terms have an
-  exact physical ledger. A general native color graph does not supply
-  the positivity premise of the preceding exclusions.
-- **AEF27/REB27:** all-row product-edge slope forcing and the exact reset
-  work/explained-risk identity are checked. They give no positive-age
-  derivative propagation or uncharged extra damping.
-- **RCD27:** actual all-reset descendants have fixed-age Lp domination by
-  ordinary occupation. Normalized recent ages retain the h^(1-p) loss.
-  Actual Palm continuations, not an invented phase Markov kernel, are
-  required for a nonunique path representation.
-- **GHC27/FRT27/KTO27/MTO27:** the ground comparison is checked; fast
-  resets still need a terminal strong trace. Whole-time Borel transfer
-  from small path error also fails in the weaker drift and atomic
-  martingale classes. These are method diagnostics, not stable-row
-  occupation counterexamples or violations of the classical target.
+- **GSN27 / GLG27:** the original receiver is changed to a Gaussian BEFORE
+  selecting the true first source. The original even channel is dominated
+  by the lower row; its real receiving values, source records, colors and
+  true exits remain. The lower ground-potential bound proves the forward
+  law and linear counted native fidelity. GLG's localized reciprocal
+  martingales include exit overshoots and give the original even law for
+  any existing conservative natural law. Marked reset compensators change
+  under the reciprocal measure change; no count independence is claimed.
+- **GSN / GAC / GEL27 v2:** critical stopped endpoint and subcritical
+  maximal Gaussian moments are distinct. A stronger bounded-cutoff ODE
+  gives deterministic-time exponential moments at every exponent below
+  twice the ground exponent. The full restoring occupation pays the
+  square of the sharp anisotropic matrix sector factor. An actual last
+  reset gives every-output original-color covariance at least
+  c epsilon/sqrt(1+log(1/epsilon)). Conditional weighted covariance then
+  pays the complete immutable affine drift linearly. The all-dimensional
+  faster noise schedule has bounded total PHYSICAL cost, retaining
+  negative full work, the noise core, and the exact Student factor
+  (epsilon_final/epsilon_initial)^(beta-m). The latter still permits the
+  logarithmic native fine bound. No global classical Gaussian adjoint or
+  zero-width identity has been inserted.
+- **OFA27:** ordinary focal affine normal equations cancel every fixed-mark
+  reference term. The actual full current is bounded by risk minus half
+  its jump square PLUS a precise original-row/affine-error correlation.
+  This correlation vanishes for a common state-independent small-mark
+  row, but not for arbitrary measurable rows or hidden mixed birth labels.
+- **BFM27 / DPC27 / ORT27:** the whole same-noise bit decoder has a positive
+  finite Fourier sum, even though individual velocity Fourier measures
+  need not be positive. An actual short-age constant-row example keeps
+  that distinction sharp. A complete bounded scalar decoder has an exact
+  kinetic primitive identity. One whole off-resonant spacetime block has
+  a transport inverse with no Fourier coefficient-count loss. General
+  bounded cone decomposition, the resonant block, and the native temporal
+  primitive remain unpaid.
+- **DFT27 / NPD27:** the complete deficit transport equation keeps actual
+  post-reset source terms and count correlations. Combining it with the
+  primitive identity reproduces the uncolored forward equation, not a
+  free time-current cancellation. The exact copied posterior score has
+  ordinary density/strain terms; a fresh receiver does not replace them.
+- **IPC27 / GIC27 / IPC27-A:** integrated posterior scores and convolving
+  before absolute values improve specific current estimates. Their final
+  positive-coarsened-Brier bound is nevertheless dominated by the purely
+  statistical inequality B_coarse<=C(delta/epsilon)^(beta-1)B_fine. The
+  power is sharp at a genuine product birth. This explicit scope correction
+  preserves the original valid inequalities and prevents a false claim of
+  new dynamical coarsening progress.
+- **BRP27:** the true nested Bayesian refit is an exact positive conductance
+  form. Its density-weighted primitive has L1 norm at most
+  sqrt(8) delta sqrt(B_coarse-B_fine). Dividing by the actual density
+  introduces a complete mean-velocity, density-score, and coarse-current
+  commutator. A balanced compact actual product-birth example shows an
+  unweighted optimal-refit primitive can have macroscopic oscillation.
+- **GSP27 v2:** the same-prior Gaussian fourth-order small-mark remainder
+  gains p−1 by an explicit divergence, Gaussian square domination, and
+  weighted Fisher estimate. A weighted future covariance retains exact
+  kinetic transport. A single admissible shell row and a fixed smooth
+  finite prior show that the changing-cutoff matrix potentials do NOT
+  telescope to one fine edge. The spatial focal projection also retains
+  its changing latent-velocity current. Supporting symbolic/Fourier
+  arithmetic is saved; it is not an actual-law simulation or counterexample.
+- **RFA27:** a regenerative duration/area argument gives an autonomous
+  velocity-row occupation component and an explicit singular-remainder
+  bound. The stronger autonomous proper-class conclusion was already
+  established in XIH/NDF/ASO/ABG; this is not a new unrestricted regime.
 
-The earlier PCM/BAM/corrected CND v2, PJD/PJF, SEE/BND/SPB, APF and
-RJF results remain valid at their reviewed scopes. The original
-Student tail-power versus logarithmic fine-risk loss remains open.
-Exact source and audit hashes are in the current SOURCE_INDEX.
+## Exact remaining obligations and next actions
 
-## Current load-bearing obligations
+1. Exclude CWG/NRS's actual two positive spatially segregated colors under
+   the common full row, retaining Borel observation and true reset traces.
+   Weak convergence to Brownian motion and small path errors do not pass
+   arbitrary Borel labels.
+2. Pay OFA's ordinary coefficient correlation and the complete signed
+   old-parent/refit current, or use a new binary-centered matrix potential
+   that pays its moving-cutoff, density-score and focal-velocity currents.
+3. Beat the exact Student lower-noise boundary factor using retained native
+   physical chronology or a different complete observable. A positive
+   statistical coarsening bound is insufficient. Keep both fine/coarse
+   faces and translated physical-time averaging.
+4. If the Gaussian weak-limit route is used, prove its full flux passage
+   and superposition/physical-clock interface. Its actual source and
+   immutable finite-width current are checked; a global classical reward
+   construction has not been claimed.
+5. Any complete candidate still needs the full original hypotheses,
+   classical scope, fixed-tuple constants, full tails, true exits and
+   every quantifier audited against the verbatim target.
 
-1. Exclude the two positive spatially segregated colors in the actual
-   CWG/NRS common-row law. Representation and reset receiving identities
-   are now available; general Borel communication is not.
-2. Pay the COMPLETE ordinary focal current minus the literal receiving
-   refit. FPJ/PHE are source-side estimates. The active calculation
-   isolates the small-mark state/coefficient correlation; it must be
-   paid on the actual ordinary parent.
-3. Remove the positive-Fourier-measure premise in the code tests, using
-   an actual native relative-risk or common frequency-block estimate.
-   Per-frequency decay and marginal small balls alone do not do this.
-4. Retain the exact Student normal boundary flux, source chronology,
-   mixed fresh receiver, full tails and fixed-dimensional limiting order.
-   Any complete candidate still needs a whole-target classical audit.
+The Gaussian endpoint and current chain is the principal positive gain of
+this milestone. It improves a real auxiliary family without claiming that
+the observation boundary has disappeared. Current proof/review hashes are
+in SOURCE_INDEX; old versions and supporting arguments remain preserved.
 
-Research continues after this milestone. No elapsed-time boundary or
-complete resolution is being declared here.
-
-## Work ownership and continuation
+## Work ownership and immediate continuation
 
 Root owns navigation, evidence index and publication. Workers
 audit_pressure, joint_current and alternative_route remain active on
-distinct proof/audit files. All task artifacts are under
-research/2026-11-17-morning-continuation/. SOURCE_INDEX binds exact
-proof and review bytes. Internal scoped review is not formal verification.
+distinct proof/review files. Current probes: Gaussian weak-law
+superposition with a physical-clock extension; binary-centered
+coefficient potentials and killed native fine faces; retained
+Student/source boundary gain. All are exploratory until written and
+reviewed. Current sources and frozen reviews are in this window's index.
 
-Continue substantive mathematics within the fixed window. This milestone
-is not permission to stop merely because a bundle has been saved.
+Continue mathematics within the fixed window after saving. No tool or
+context boundary has ended this authorized run at this snapshot.
 
 ## Exact target (verbatim)
 

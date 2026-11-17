@@ -1,0 +1,62 @@
+{
+  "identifier": "GSP27",
+  "scope": "Static periodic coefficient potential; not an actual-law simulation.",
+  "symbolic_checks": {
+    "inverse_vv": "2*r**(-a - 1)*(a + 2)",
+    "velocity_schur_complement": "r**(a + 1)/(2*(a + 2))",
+    "checks_passed": true
+  },
+  "parameters": {
+    "sigma": 1.3,
+    "delta": 0.4,
+    "amplitude": 0.2,
+    "theta0": 0.2,
+    "theta1": 0.4,
+    "separation": 4,
+    "eta": 0.2
+  },
+  "rows": [
+    {
+      "shell_count": 1,
+      "logarithmic_potential_integral": 4.3062471977440646e-05,
+      "integral_per_shell": 4.3062471977440646e-05,
+      "quadrature_error_bound": 4.78089478866302e-19,
+      "fine_absolute_power_on_normalized_torus": 1.0
+    },
+    {
+      "shell_count": 2,
+      "logarithmic_potential_integral": 9.00374785907531e-05,
+      "integral_per_shell": 4.501873929537655e-05,
+      "quadrature_error_bound": 9.996168181064869e-19,
+      "fine_absolute_power_on_normalized_torus": 1.0
+    },
+    {
+      "shell_count": 4,
+      "logarithmic_potential_integral": 0.00018398749181737804,
+      "integral_per_shell": 4.599687295434451e-05,
+      "quadrature_error_bound": 2.042671496586857e-18,
+      "fine_absolute_power_on_normalized_torus": 1.0
+    },
+    {
+      "shell_count": 8,
+      "logarithmic_potential_integral": 0.0003718875182706279,
+      "integral_per_shell": 4.648593978382849e-05,
+      "quadrature_error_bound": 4.128780853547597e-18,
+      "fine_absolute_power_on_normalized_torus": 1.0
+    },
+    {
+      "shell_count": 16,
+      "logarithmic_potential_integral": 0.0007476875711771276,
+      "integral_per_shell": 4.673047319857048e-05,
+      "quadrature_error_bound": 8.300999567469076e-18,
+      "fine_absolute_power_on_normalized_torus": 1.0
+    },
+    {
+      "shell_count": 32,
+      "logarithmic_potential_integral": 0.0014992876769901271,
+      "integral_per_shell": 4.685273990594147e-05,
+      "quadrature_error_bound": 1.6645436995312038e-17,
+      "fine_absolute_power_on_normalized_torus": 1.0
+    }
+  ]
+}

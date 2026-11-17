@@ -1,7 +1,7 @@
 # Source index — 17 November 2026 morning continuation
 
 Exact target v1 UNRESOLVED. Fixed active window: 08:04:46–18:04:46 UTC.
-Latest verified publication before this snapshot: 7fcd89b0e2cd8f8128ed412c77cb312838d19de8.
+Latest verified publication before this snapshot: 9a0483909af99286d5d75845d675241a4cb534f6.
 CHECKED means scoped internal written reconstruction at the exact source bytes,
 not formal verification or target certification. Every extra premise remains
 part of its theorem. Earlier publication indexes are preserved in versions/.
@@ -462,13 +462,197 @@ AUDIT: `audits/joint_current_audit_positive_fourier_submeasure_decay.md`, blob `
 
 READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-## Additional working note — CANDIDATE
+## BFM27 — CHECKED
 
 FILE: `research/2026-11-17-morning-continuation/notes/joint_current_native_bit_positive_fourier_sum_and_short_age_test.md`
 
 SOURCE_HASH: `39a1ff4cade45301f1fdc73e7da96d0ac794f923`
 
-SUMMARY: Working note; inspect its exact statement and matching review before reliance.
+SUMMARY: Whole same-noise decoder has positive complete Fourier-sum deficit. Actual short-age Fourier velocity measures can retain a macroscopic complex part; no individual positivity or fixed-age counterexample is inferred.
+
+AUDIT: `audits/alternative_audit_native_bit_fourier_sum.md`, blob `3c58b385dfe51b7a2fa7bb34db856b44a98217a5`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## OFA27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_ordinary_focal_affine_cancellation_and_row_correlation.md`
+
+SOURCE_HASH: `90be61d3756dcea11e7ce8b8dc0783ade8069938`
+
+SUMMARY: Complete ordinary focal current keeps a precise small-mark original-row correlation. Normal equations cancel observation-measurable reference rows; arbitrary measurable coefficients do not satisfy that extra premise.
+
+AUDIT: `audits/root_audit_ordinary_focal_affine_cancellation.md`, blob `e9a5ea806f1de53237de35b2b9d96247e71eedd4`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## DPC27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_complete_decoder_primitive_coercivity.md`
+
+SOURCE_HASH: `af378f9bd27c6896fff430b0b6e63b94767a63d9`
+
+SUMMARY: Whole bounded scalar decoder has a kinetic primitive coercivity identity without Fourier l1/count loss; ordinary material time derivative and both temporal faces remain.
+
+AUDIT: `audits/root_audit_complete_decoder_primitive_coercivity.md`, blob `49222d42bdf52ef7699abba6cffd1a6f1bad8eb5`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## DFT27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_complete_decoder_deficit_transport_ledger.md`
+
+SOURCE_HASH: `e8a144624930a531cb69bd20c7247928ecfb6b1a`
+
+SUMMARY: Exact nonnegative deficit transport and actual post-reset count source. Combination with the primitive identity returns the uncolored forward equation, not a new time-current payment.
+
+AUDIT: `audits/joint_current_audit_complete_decoder_deficit_transport.md`, blob `19f5fc824ea7e634b73d762fe22a8b07a7743b82`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## ORT27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_complete_off_resonant_transport_inverse.md`
+
+SOURCE_HASH: `fc2ff97a8dadd6f6cef87078defedcb2150c31f6`
+
+SUMMARY: A whole bounded off-resonant spacetime frequency block has a transport inverse with no frequency-count loss. Bounded full decomposition and the resonant block remain additional obligations.
+
+AUDIT: `audits/alternative_audit_complete_off_resonant_transport_inverse.md`, blob `33f1cd6c79c51502b6e7904e4aeb805a6e267ad5`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## NPD27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_native_posterior_time_score_and_primitive_debit.md`
+
+SOURCE_HASH: `bc0f8c53b73aa4bf24ce5bed02b9bdc8ee67abbe`
+
+SUMMARY: Actual copied posterior time score and complete primitive retain density/strain terms; fixed-width estimates do not become a uniform native time-current bound.
+
+AUDIT: `audits/audit_pressure_native_posterior_primitive_debit.md`, blob `54d229df985ab691cf8fc6f84743b69a964a0326`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## IPC27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_integrated_positive_coarsening_current.md`
+
+SOURCE_HASH: `5f2eb46d920a092f5d9260846bff22c8633a1249`
+
+SUMMARY: Integrated same-prior time score and convolve-first primitive estimate are checked. IMPORTANT IPC27-A correction: the positive-coarsened-Brier conclusion is weaker than statistical kernel moderation and is not new dynamical coarsening progress.
+
+AUDIT: `audits/joint_current_audit_integrated_positive_coarsening.md`, blob `43a1939eb1f1bdfef66f3984ca6d142e19204c8f`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## RFA27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_regenerative_duration_area_formula_and_occupation.md`
+
+SOURCE_HASH: `2f3cbebe2b42e97d0de35f63f5808693e4d5af93`
+
+SUMMARY: Autonomous velocity-row regenerative area formula and count remainder; this remains inside the stronger inherited XIH/NDF/ASO/ABG proper class, with no general fixed-row Borel occupation transfer.
+
+AUDIT: `audits/joint_current_audit_regenerative_duration_area_formula.md`, blob `bee3df497a2a09e6f2ae9bee221cbd6390b0bad3`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## GLG27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/root_localized_reciprocal_ground_change_and_gaussian_path_tails.md`
+
+SOURCE_HASH: `6b1c9bd46e05b4bc651b473158e90b86c73b57b8`
+
+SUMMARY: Localized reciprocal martingale for any actual conservative natural law, full exit overshoots and original even row. Gaussian lower potential yields exact product-start path likelihood and bounded-test expectations; no weak-law existence is assumed away.
+
+AUDIT: `audits/audit_pressure_localized_reciprocal_gaussian_ground.md`, blob `d851ab5170645ba0dfee6a0933eb4189abc50ef9`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## GSN27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_gaussian_source_ground_and_native_moment_chain.md`
+
+SOURCE_HASH: `52f55be84a1069fdd195627714488a30d665ca57`
+
+SUMMARY: Rebuilt original Gaussian first source, full transformed law, counted native decoder/reward fidelity, exponential endpoint/path bounds and restoring occupation. Global classical Gaussian adjoint remains unclaimed.
+
+AUDIT: `audits/root_audit_gaussian_source_ground_chain.md`, blob `e84736bb76670498bb5881b9d3a90140f4f5b7c5`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## GAC27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_gaussian_affine_matrix_sector_and_weighted_clock.md`
+
+SOURCE_HASH: `c5ed7b56f27c1e7e12edbe338dce85758e9c38df`
+
+SUMMARY: Sharp anisotropic Gaussian drift/bracket sector, actual-reset full-V covariance floor, legal complete immutable affine ledger and retained weighted force. Its square-root payment is strengthened by GEL.
+
+AUDIT: `audits/root_audit_gaussian_affine_matrix_sector.md`, blob `4204124051f1f1e394f7324817002d2d4a0bd250`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## GEL27 v2 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_gaussian_endpoint_upgrade_and_linear_affine_clock.md`
+
+SOURCE_HASH: `486f6907661add1641c6785cfb8a856c9f8c3af7`
+
+SUMMARY: Bounded cutoffs give deterministic-time endpoint exponential moments below 2a. Actual last resets give c epsilon/sqrt(log) covariance; weighted covariance pays full affine force linearly. Faster all-dimensional noise schedule has bounded total physical cost, while exact Student boundary power remains.
+
+AUDIT: `audits/root_audit_gaussian_versions_and_coarsening_scope.md`, blob `54c9d66dddd127a55a7b99835023fc016ac1e824`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## GIC27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_gaussian_orlicz_positive_coarsening.md`
+
+SOURCE_HASH: `8635e73b7d4f4e8f0c626b628b958a6ca3e427e5`
+
+SUMMARY: Gaussian Orlicz posterior-time current on the actual product cohort. Positive coarsening is valid but statistically dominated by IPC27-A; no dynamical communication gain follows.
+
+AUDIT: `audits/root_audit_bayesian_refit_and_gaussian_coarsening.md`, blob `3b55f0ccf61979afdbc0158d152d505061850364`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## BRP27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_bayesian_refit_primitive_and_density_current.md`
+
+SOURCE_HASH: `9a9de0e9f464a0e76858a270d00bdabd6c2c5612`
+
+SUMMARY: True Bayesian refit conductance and small density-weighted primitive; exact normalization current retained. Balanced genuine product-birth calibration refutes a free unweighted O(delta) primitive.
+
+AUDIT: `audits/root_audit_bayesian_refit_and_gaussian_coarsening.md`, blob `3b55f0ccf61979afdbc0158d152d505061850364`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## IPC27-A — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_positive_coarsening_statistical_domination.md`
+
+SOURCE_HASH: `393646f16ed846a8368048f286ccc1fd7d8222c1`
+
+SUMMARY: Sharp purely statistical positive-coarsening power, extending to fixed nonnegative-loss decision classes. Explicitly narrows interpretation of IPC/GIC without changing their valid current estimates.
+
+AUDIT: `audits/root_audit_gaussian_versions_and_coarsening_scope.md`, blob `54c9d66dddd127a55a7b99835023fc016ac1e824`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## GSP27 v2 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_gaussian_small_mark_power_remainder_and_scale_potential.md`
+
+SOURCE_HASH: `094d26f47151a5b4b26024487a78dfb04cc01000`
+
+SUMMARY: Gaussian same-prior small-mark p−1 remainder and exact weighted kinetic covariance; static admissible shell row disproves moving-cutoff one-edge potential telescope. Spatial projection retains changing-prior velocity current. Inherited Gaussian mechanisms credited.
+
+AUDIT: `audits/root_audit_gaussian_versions_and_coarsening_scope.md`, blob `54c9d66dddd127a55a7b99835023fc016ac1e824`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
 ## Additional working note — CANDIDATE
 
@@ -486,21 +670,33 @@ the spatial moment premise from its conditional velocity estimate.
 CCA27 v2 keeps its restricted OGC corollary. CWG27 v2 retains both color masses.
 PHE27 v2 corrects the focal integrating-factor prose. RGL27 v2 explicitly
 keeps the fresh eta receiver mixed at a Palm birth. Prior bytes are preserved.
+GEL27 v2 incorporates the independently checked all-dimensional faster schedule.
+GSP27 v2 adds inherited Gaussian provenance without changing its mathematics.
+IPC27-A corrects the interpretation of IPC/GIC: their positive coarsening
+corollary is statistically dominated; the exact signed current bounds remain valid.
 
 - `versions/README_publication_02.md`: `aed1226904c088d1183bfa31c3d5a530a3c410c5`
+- `versions/README_publication_03.md`: `aa87fda4f4531cc07e33f40649e34e7a940dd11c`
 - `versions/SOURCE_INDEX_publication_01.md`: `95ce9f2c056a8ac40e67895a94df47e66c666b25`
 - `versions/SOURCE_INDEX_publication_02.md`: `f6f83c8035cc2a51ffad03eff71c079d3ea41a30`
+- `versions/SOURCE_INDEX_publication_03.md`: `ce5a5ad1eb44734217780408512af384cbd3431b`
 - `versions/alternative_compact_core_affine_risk_and_improved_clock_v1.md`: `f88bee9d488a9030eff7947e557bec39240f2a27`
 - `versions/alternative_fixed_dimension_cylindrical_decoder_and_native_weights_v1.md`: `a64fda4bf5d813f7ed95939d765c8e61668fed9f`
+- `versions/alternative_gaussian_small_mark_power_remainder_and_scale_potential_v1.md`: `b9d3eedd8703be1924558414cca6cd0a571dff5f`
 - `versions/alternative_product_focal_horizon_extension_and_direct_integral_v1.md`: `0cec230d7a01bd7699f50a34d4c7ce0f3e40774f`
 - `versions/checkpoint_publication_02.md`: `d2c35f96222a46c347d370a59e22a1ef7690403f`
+- `versions/checkpoint_publication_03.md`: `7dcf730aa2c6fac6a153e8ee1185f1cc6f37bda2`
+- `versions/joint_current_gaussian_endpoint_upgrade_and_linear_affine_clock_v1.md`: `40f5c07803bd11eee8a950cee804f95d0f271626`
 - `versions/root_reciprocal_ground_change_for_actual_natural_laws_v1.md`: `e1fc2dd881ab5f31eda6ac8d970655afa76ab49e`
 - `versions/root_retained_time_color_graph_and_common_forward_limit_v1.md`: `f1dfc302f9e48f15894f124e161e9d0029a0be6d`
 - `versions/window_README_publication_02.md`: `3beba287bf96180945e674c72eedf9cf1ada8271`
+- `versions/window_README_publication_03.md`: `7ad8c5e31dab90d5c1f097233b54b1a72aa0eb4b`
 
 ## Exact review records
 
+- `audits/alternative_audit_complete_off_resonant_transport_inverse.md`: `33f1cd6c79c51502b6e7904e4aeb805a6e267ad5`
 - `audits/alternative_audit_fourier_phase_defect.md`: `0f768d37ad17823614a21e8cbea2a4ef6d6eb8e4`
+- `audits/alternative_audit_native_bit_fourier_sum.md`: `3c58b385dfe51b7a2fa7bb34db856b44a98217a5`
 - `audits/alternative_audit_original_color_fixed_noise_clocks.md`: `9065ae0513aff667083639dc1520e19e23d29138`
 - `audits/alternative_audit_positive_fourier_velocity_measure.md`: `7e1ce017bc4b59ef5a9839bd1750ff13ce6fec32`
 - `audits/alternative_audit_student_extension_energy_and_boundary_flux.md`: `abbf4f54dc84609d9effa4ccba49910e02face23`
@@ -510,6 +706,10 @@ keeps the fresh eta receiver mixed at a Palm birth. Prior bytes are preserved.
 - `audits/audit_pressure_cylindrical_decoder_native_weights.md`: `340a23de3dc46c72e3e46ea0f9f759c770cf6196`
 - `audits/audit_pressure_fast_reset_focal_terminal_trace.md`: `ba973ff26f02d87f1267f7e7b2f706a396ed414c`
 - `audits/audit_pressure_full_velocity_partial_student_observation.md`: `26a36a328564392266915ebf0b8a28215e1c4edf`
+- `audits/audit_pressure_gaussian_endpoint_and_linear_affine_clock.md`: `23e08358576cd85d6b41f0e94d5b1f9d81bfb449`
+- `audits/audit_pressure_localized_reciprocal_gaussian_ground.md`: `d851ab5170645ba0dfee6a0933eb4189abc50ef9`
+- `audits/audit_pressure_native_bit_positive_sum_and_short_age.md`: `08597fcdc6fbb750afde6834d715991e04b80f91`
+- `audits/audit_pressure_native_posterior_primitive_debit.md`: `54d229df985ab691cf8fc6f84743b69a964a0326`
 - `audits/audit_pressure_natural_superposition_and_marked_resets.md`: `35e369ff7e94de1c1519fc24af17962988b0190a`
 - `audits/audit_pressure_ordinary_damping_refinement.md`: `f13ab04ab17cf4875ef282c05bb61a6600976b58`
 - `audits/audit_pressure_paid_bessel_supersolution.md`: `6a756cde979a437983154eacf2521a109b31826d`
@@ -519,19 +719,29 @@ keeps the fresh eta receiver mixed at a Palm birth. Prior bytes are preserved.
 - `audits/audit_pressure_uniform_ground_hellinger_comparison.md`: `94b4d30d3b635263b8fe4dddcf279e5b53cc6a2d`
 - `audits/joint_current_audit_aged_product_focal_affine_face.md`: `e8c39ef8f0659436538e6d47f4e08a8bdb534405`
 - `audits/joint_current_audit_birth_anchored_conditional_moments.md`: `7bc801d06f57612f696222136afe48060b54a769`
+- `audits/joint_current_audit_complete_decoder_deficit_transport.md`: `19f5fc824ea7e634b73d762fe22a8b07a7743b82`
 - `audits/joint_current_audit_edge_forcing_and_reset_explained_work.md`: `7b31587787bf99df5a12e0a763d5d18d885383a3`
+- `audits/joint_current_audit_gaussian_small_mark_power_remainder.md`: `01056ac67d5b66551148c054f3e310df07190ad6`
+- `audits/joint_current_audit_integrated_positive_coarsening.md`: `43a1939eb1f1bdfef66f3984ca6d142e19204c8f`
 - `audits/joint_current_audit_partial_observation_color_pressure.md`: `6278d683e1fcb58a0619fdffe9178314312268c6`
 - `audits/joint_current_audit_positive_fourier_submeasure_decay.md`: `ae1b11b14d5fca15a4ef676f7b96c452288395ae`
 - `audits/joint_current_audit_product_focal_horizon_extension.md`: `1a06a85952e9161b75ef2435bdad109fb7e02783`
 - `audits/joint_current_audit_projected_pressure_paid_schedule.md`: `1c62ee27187f7038f0d1441e3667b29056677b1a`
+- `audits/joint_current_audit_regenerative_duration_area_formula.md`: `bee3df497a2a09e6f2ae9bee221cbd6390b0bad3`
 - `audits/joint_current_audit_retained_time_color_graph_forward_limit.md`: `0732155593317a73bc6a50ae9f63c633e2582fcd`
 - `audits/joint_current_audit_student_boundary_fractional_energy.md`: `0e6cb20c69fba0635da1f7ff0f59237a4111f974`
+- `audits/root_audit_bayesian_refit_and_gaussian_coarsening.md`: `3b55f0ccf61979afdbc0158d152d505061850364`
+- `audits/root_audit_complete_decoder_primitive_coercivity.md`: `49222d42bdf52ef7699abba6cffd1a6f1bad8eb5`
 - `audits/root_audit_counted_reset_descendants.md`: `3eb0fde6e87da38a19a2c74b6cac3741839f3e94`
 - `audits/root_audit_focal_product_joint_collision.md`: `5f842bdcaf417b386aaa92553fbfe13bb061916f`
 - `audits/root_audit_full_feature_paid_pressure.md`: `d0ab9dae995ec233b010591edb5b1a22cc991a38`
+- `audits/root_audit_gaussian_affine_matrix_sector.md`: `4204124051f1f1e394f7324817002d2d4a0bd250`
+- `audits/root_audit_gaussian_source_ground_chain.md`: `e84736bb76670498bb5881b9d3a90140f4f5b7c5`
+- `audits/root_audit_gaussian_versions_and_coarsening_scope.md`: `54c9d66dddd127a55a7b99835023fc016ac1e824`
 - `audits/root_audit_kinematic_and_martingale_occupation_diagnostics.md`: `12198df6d6700e07fc1ad8b5b84bedb77fee1a0e`
 - `audits/root_audit_moving_affine_fourier_frame.md`: `3961cb5a15c143c749f75af7654bb4dde0e7fb8f`
 - `audits/root_audit_natural_fourier_time_average.md`: `434352b343aa6745e027b2d84fc4089531ff1cf7`
+- `audits/root_audit_ordinary_focal_affine_cancellation.md`: `e9a5ea806f1de53237de35b2b9d96247e71eedd4`
 - `audits/root_audit_remote_reward_full_profile.md`: `7a80a25ba33689192c7fb1a48ec9ff91e9054a57`
 - `audits/root_audit_remote_reward_joint_current_decay.md`: `2e1831c5d98eb4324451c4364e257d110c65f3ba`
 - `audits/root_audit_stationary_flux_and_paired_phases.md`: `8b21ec3e8f81c930f3a5062b9579c79cbc112d5f`
@@ -540,15 +750,16 @@ keeps the fresh eta receiver mixed at a Palm birth. Prior bytes are preserved.
 
 ## Navigation and receipts at this snapshot
 
-- `README.md`: `aa87fda4f4531cc07e33f40649e34e7a940dd11c`
-- `SUMMARY.md`: `049740c0d536d29873d34494a8c5c97353d49800`
-- `checkpoint.md`: `7dcf730aa2c6fac6a153e8ee1185f1cc6f37bda2`
-- `docs/research/CURRENT_STATE.md`: `d11e4bd7974e31807afdb53d9276a2e25fa00cc0`
-- `docs/research/OPEN_PROBLEMS.md`: `0e05545484cb538e6ec5fc011f3129143048d973`
-- `docs/research/APPROACHES.md`: `77a095638acbeb94c98f2f4bc84dc3ee7c07164a`
-- `research/2026-11-17-morning-continuation/README.md`: `7ad8c5e31dab90d5c1f097233b54b1a72aa0eb4b`
+- `README.md`: `8c93cd0933c400c2c9dc505c38292cb7b102fb3f`
+- `SUMMARY.md`: `54d769b4bb5227c56ccf7e42238322bca53b1dae`
+- `checkpoint.md`: `68ec250b846eaeae92a62e3ed4b6c633691d4da8`
+- `docs/research/CURRENT_STATE.md`: `e7d8fac1118355ad8e281acc424173353f31a8d0`
+- `docs/research/OPEN_PROBLEMS.md`: `9e8d9e27b693dd52622096f78e59e28955950a96`
+- `docs/research/APPROACHES.md`: `ca96f09b64b29a2618ca643b521f526a88d0c497`
+- `research/2026-11-17-morning-continuation/README.md`: `8cf353793d8d72982560619daebfc69fe5334746`
 - `research/2026-11-17-morning-continuation/outputs/publication_01_receipt.json`: `601b777951cbdf5160785cd9d161debe7cd92ca2`
 - `research/2026-11-17-morning-continuation/outputs/publication_02_receipt.json`: `6f6b8d640a99233042421dcb093cd96ce888165e`
+- `research/2026-11-17-morning-continuation/outputs/publication_03_receipt.json`: `bab87cd2a73e10c50c0e7e0d1fa215b703cbeb73`
 
 ## Inherited sources and target
 
