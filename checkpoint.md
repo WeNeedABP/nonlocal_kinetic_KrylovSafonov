@@ -1,8 +1,8 @@
 # Research checkpoint — active evening continuation, 16 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
-10-hour window is ACTIVE. Five reviewed bundles were published and
-verified; a sixth mathematical milestone is being preserved. This is
+10-hour window is ACTIVE. Six reviewed bundles were published and
+verified; a seventh mathematical milestone is being preserved. This is
 not a claim that the budget elapsed or that the target is resolved.
 
 ## Execution, repository and preservation
@@ -22,7 +22,7 @@ not a claim that the budget elapsed or that the target is resolved.
 - Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
 - This newly authorized ten-hour window governs residual four-hour wording.
   Keep this deadline fixed across resumptions of THIS run.
-- Latest observed clock: **2026-11-17 00:38:25 UTC**, elapsed **4:59:18**.
+- Latest observed clock: **2026-11-17 01:15:41 UTC**, elapsed **5:36:34**.
   This is measured wall time, not a claim of ten hours or active CPU time.
 - Shell, files, primary web sources, GitHub connector, clock and three
   workers are available. There is no claimed platform boundary or promised
@@ -57,7 +57,13 @@ not a claim that the budget elapsed or that the target is resolved.
   checked, seven intended changes and 42 additions, no deletions.
   Exact local HEAD/index synchronization was verified at 23:46:33.
   Receipt: `research/2026-11-16-evening-continuation/outputs/publication_05.json`.
-  Sixth publication is pending at these checkpoint bytes.
+  Sixth publication was verified at 00:41:12 UTC:
+  `bcce6c1ebcc35aac2d6d0556f32f7b7a6a081118`, tree
+  `081f4c51f63e1a21ddef74e67fc18a377d8b7f5c`; all 7,255 paths
+  checked, eight intended changes and 32 additions, no deletions.
+  Exact local HEAD/index synchronization was verified at 00:41:28.
+  Receipt: `research/2026-11-16-evening-continuation/outputs/publication_06.json`.
+  Seventh publication is pending at these checkpoint bytes.
 
 ## Exact authority and contract
 
@@ -357,6 +363,49 @@ into the jump setting. A natural spatial-terminal laminate candidate
 and a joint physical/copy construction are being independently pursued;
 they are not included as established sixth-bundle claims.
 
+## Seventh mathematical milestone
+
+Thirteen frozen mathematical notes have separate scoped written reviews.
+JCP separately reconciles inherited TFV/TSP provenance. The exact target
+and fixed deadline are unchanged; CHECKED is not formal certification.
+
+- **NSL/NSM:** fresh energy diverges for the SAME natural law and a fixed-
+  gap spatial terminal reward, then a genuine spatial TIME AVERAGE, while
+  one-color fidelity and actual ordinary/counted work vanish. Full tails,
+  exact selectors, actual parents and reward martingales are retained.
+- **RGT:** the reward need not have a small amplitude. Remote receivers
+  keep the energy in one fixed gray band, even for a transform flattened
+  near both bits. Exact relative tail margins and overlapping selector
+  regimes are proved; the natural 1/g identity gives uniform fourth
+  moments and actual counted fidelity. Receivers escape; fixed separated-
+  level crossings and a two-color coarse face remain absent.
+- **FHT/BTG:** the finite laminate has a definite positive Holder threshold
+  at each fixed template. Bounded Tf plus velocity C^a gives joint
+  C^(a/(1+a)) without a separate spatial-gradient assumption. Combined
+  with the primary nonlocal extremal theorem, this proves an extra-
+  bounded-transport proper-class gate, not the unrestricted target.
+- **PCM/JCF/JMK/JRT:** true-product covariant curvature is risk-sized.
+  The latent joint feature at the SAME spatial ballistic observation
+  makes the copy square directly absorbable by the actual physical
+  square. Two-jump matrix floors and periodic scores pay actual recent
+  refits through UNWEIGHTED metrics, retaining q at the actual sender.
+  The full current is <=C r-D/4+an explicitly polynomial h error.
+- **JHT v3/JSG:** the full harmonic-to-immutable transfer, recent current,
+  periodic tails and integrated fine budget have one compatible schedule.
+  The logarithmic costs Z R^(-p0) and delta Z remain. JSG14 is the exact
+  OPEN same-law source-minus-square closing criterion. The source keeps
+  its current predictor and favorable negative refit.
+- **OPJ:** the product risk has exactly old-parent transport plus risk-
+  sized copy heat. A finite-h identity retains a signed small primitive.
+  Fresh physical collision cancels in the product limit, so that
+  dissipation cannot be counted again as an independent source payment.
+- **MZD:** mass zero does not repair the L2 column obstruction. ONE fixed
+  actual FMP row and TWO fixed smooth product probabilities have a signed
+  spatial occupation difference that is locally non-L2 near an interior
+  point. A shifted coset retains one nonzero physical low mode and its
+  true survival probability. Weaker norms, TV overlap and small structural
+  L^p exponents are not excluded.
+
 ## Active obligations and concrete actions
 
 1. **Native terminal information:** derive a same-law estimate using actual
@@ -374,17 +423,18 @@ they are not included as established sixth-bundle claims.
    in its block contraction. Repeating that perturbative argument at full
    discrepancy does not close it.
 
-NEXT_ACTION: pay the complete immutable signed source-minus-square in
-CMH/HBT21, with the actual old-parent transport and same current predictor.
-The live harmonic transfer is now paid with a positive error. Obtain a
-joint physical/copy estimate without spending feature reaction twice;
-the independent copy can alternatively be augmented by its own velocity
-mark if its exact new ledger and score bounds are proved. FPR16's
-same-parent fine harmonic remainder and LDC's exact posterior refit
-remain separate open routes. Audit the new natural spatial-terminal
-laminate candidate, then impose future time averaging and genuine
-two-color separation. Never infer Holder failure from energy divergence.
-HEB7/LBE15's actual source/ordinary-prior trace remains open.
+NEXT_ACTION: prove JSG14 on the SAME periodic joint-copy family, using
+its literal source refit, retained D/4 and actual old-parent transport.
+JHT/JRT/JSG have paid the full current and their polynomial/fine-face
+errors. OPJ isolates the unpaid old-parent flux and prevents double
+counting fresh collisions in the product limit. Test fixed separated-
+level crossings and genuinely separated native colors; NSM/RGT's full
+gray-energy obstruction is one-color and RGT's receivers escape.
+In parallel test a complete small-power markwise occupation potential,
+including the exact mark diagonal and scale-weight derivative; MZD now
+rules out generic mass-zero L2 repair. FPR16, LDC and HEB7/LBE15 retain
+their distinct actual-law obligations. Do not infer Holder failure from
+energy divergence or change contrast while claiming a fixed-tuple result.
 
 ALTERNATIVE_ACTION: an actual common-output communication estimate at
 arbitrary contrast. Preserve all partial results and explicit obstructions.

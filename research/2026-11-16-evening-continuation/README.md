@@ -53,3 +53,18 @@ The fifth publication was verified at 168c0aecc9377bce7e98c0a83081687aeb5c0fed
 outputs/publication_05.json. Sixth publication is pending at these bytes.
 Observed clock 00:38:25 UTC, elapsed 4:59:18. Deadline 05:39:07 UTC is
 unchanged and research remains active.
+
+
+Seventh milestone: JCF/JMK/JRT and JHT/JSG pay the joint-copy current,
+harmonic transfer and all ancillary polynomial/fine-face errors, leaving
+the exact native source gate open. OPJ retains its old-parent flux and
+signed finite-age primitive. NSM/RGT give natural spatial time-average
+energy obstructions, including fixed gray values without amplitude
+scaling; FHT/BTG delimit their Holder scope. MZD extends actual local
+L2 failure to mass-zero differences of fixed smooth product sources.
+Thirteen frozen statements have separate written reviews, and JCP
+reconciles inherited copy provenance. Sixth publication was verified
+at bcce6c1ebcc35aac2d6d0556f32f7b7a6a081118 (7,255 paths), receipt
+outputs/publication_06.json. Seventh publication is pending at these bytes.
+Observed clock 01:15:41 UTC, elapsed 5:36:34. Research remains active;
+the fixed 05:39:07 UTC deadline and exact target are unchanged.

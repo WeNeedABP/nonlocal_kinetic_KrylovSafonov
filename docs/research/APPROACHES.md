@@ -298,3 +298,39 @@ coupling after correlated later births. Do not relabel these obligations.
 **Evidence:** [sixth milestone and frozen sources](../../research/2026-11-16-evening-continuation/SOURCE_INDEX.md),
 [CMH](../../research/2026-11-16-evening-continuation/notes/native_covariant_harmonic_matrix_square_and_immutable_transfer.md),
 [PSE](../../research/2026-11-16-evening-continuation/notes/root_periodic_eigenfunctions_and_spatial_reward_energy_obstruction.md).
+
+
+## A24 — Joint-copy source gate, gray receiving energy and mass-zero L2 (17 November)
+
+**What survived:** JCF's bounded latent joint feature preserves the same
+spatial TBC observation and makes physical/copy shifts identical. JMK's
+matrix floor, JRT's actual unweighted metric transfer and JHT's complete
+harmonic refit give JSG's single compatible schedule. The exact residual
+is JSG14, source minus a retained quarter of the physical square, with
+its literal negative refit. Older TFV/TSP matching-copy work is credited.
+
+**What remains unpaid:** OPJ proves the product-limit ledger is actual
+old-parent transport plus controlled copy heat. Fresh collisions cancel
+against the source. A signed small primitive cannot be promoted to a
+positive small error measure or differentiated against an uncontrolled
+clock. Generic C/tau amplification is still too large.
+
+**New obstructions:** NSM gives the same natural spatial time-average
+energy failure. RGT places it in a fixed gray band without amplitude
+scaling, using escaping receivers and exact full-tail relative margins.
+It does not force a fixed separated-level crossing or a two-color coarse
+face. FHT proves a positive Holder threshold for the fixed template;
+BTG excludes a fixed-tuple all-exponent failure with uniformly bounded Tf.
+MZD uses a nonzero frequency coset to show mass-zero signed differences
+can still fail local L2 under one actual row and fixed smooth sources.
+
+**Revisit when:** the actual source/old-parent flux has a GAC-admissible
+bound; fixed separated-level native data pay it; or a complete markwise
+small-power occupation rectangle controls its diagonal, parameter weights
+and physical faces. A small structural L^p estimate and TV overlap remain
+possible despite the L2 examples. Do not repeat the same-energy shortcut.
+
+**Evidence:** [seventh milestone sources and audits](../../research/2026-11-16-evening-continuation/SOURCE_INDEX.md),
+[JSG](../../research/2026-11-16-evening-continuation/notes/native_joint_frame_composite_schedule_and_exact_source_gate.md),
+[RGT](../../research/2026-11-16-evening-continuation/notes/challenge_remote_gray_receiver_energy_with_small_native_fidelity.md),
+[MZD](../../research/2026-11-16-evening-continuation/notes/fourier_mass_zero_cosets_and_single_row_local_l2_failure.md).

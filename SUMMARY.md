@@ -1,3 +1,77 @@
+# Seventh evening milestone — 17 November 2026
+
+Target v1 remains **UNRESOLVED**. The fixed deadline is **05:39:07 UTC**.
+Six bundles are pushed and verified through
+`bcce6c1ebcc35aac2d6d0556f32f7b7a6a081118`, with all 7,255 paths checked.
+The observed preservation clock is **01:15:41 UTC**, elapsed **5:36:34**.
+This is an active research checkpoint, not an end-of-window claim.
+
+The joint-copy matrix construction now closes the complete physical-plus-
+copy current bookkeeping. Its latent feature is psi(V+S_tau), driven by
+the SAME copy as the original spatial ballistic observation. Both jumps
+then have identical covariant shifts, so a fixed small copy intensity
+is absorbed directly by the actual full physical square. Two explicit
+finite copy jumps supply a matrix kernel floor; periodic output gives
+global quantitative derivative and refit bounds without inventing a
+relative score for the full joint density. The actual recent/product
+comparison keeps the rough physical row at its actual sender and
+transfers only unweighted matrix curvature metrics.
+
+JHT v3 transfers the whole actual harmonic ledger to the immutable one
+with a positive error. JSG gives one simultaneous polynomial schedule
+for that error, the larger recent-current powers, periodization and the
+fine integral. Both logarithmic face costs Z R^(-p0) and delta Z are
+retained. The exact OPEN source gate is
+
+    (S_I-D/4)d tau <= (A+Gamma)r d tau+de,
+
+with tight integrated horizon clocks, nonnegative vanishing weighted
+error and divergent reciprocal amplification integral. The source has
+the exact favorable negative predictor-refit square. OPJ nevertheless
+shows why this alone does not close it: as recent age vanishes, the
+fresh physical current cancels and the actual OLD parent's spatial
+flux remains. The finite-age correction is a small signed primitive,
+not a small positive measure. No square is counted a second time.
+
+NSL and NSM now combine natural-law propagation, a genuine spatial
+future reward and a fixed positive gap. NSM includes an actual spatial
+time average. RGT strengthens the obstruction further: its reward has
+no vanishing amplitude, and its divergent fresh Gamma Phi(U) lies inside
+one fixed gray interval where Phi has derivative one. Exact remote
+tail margins, one fixed ellipticity interval, a cutoff at the correct
+spatial scale, and the 1/g Lyapunov identity give actual one-color
+fidelity and ordinary/counted work tending to zero. The offending
+receivers escape to infinity. Neither fixed separated-level crossings
+nor the positive native two-color coarse face is supplied.
+
+FHT computes the finite template's exact positive Holder threshold.
+Changing the template to make that threshold tend to zero changes its
+ellipticity contrast. BTG, using the inherited backward rectangle and
+the primary Caffarelli--Silvestre extremal theorem, proves joint Holder
+regularity under an EXTRA uniform bound for Tf. It needs no separate
+bound for the spatial gradient. Thus this bounded-transport architecture
+does not refute every positive exponent at one fixed tuple.
+
+MZD rules out a further tempting repair of the L2 route. A shifted
+frequency coset transfers one fixed nonzero physical mode to arbitrarily
+many high modes under ONE actual timewise row. The true post-hit survival
+cost is uniformly bounded. Two fixed smooth compact spatial probability
+sources with a common Student receiver then have a mass-zero signed
+spatial occupation difference that is non-L2 near an interior point.
+The signed law, full-real Fourier positivity, actual burst entrance and
+local Parseval calculation are all checked. TV overlap and a sufficiently
+small structural L^p exponent remain possible.
+
+Thirteen frozen mathematical statements have separate scoped written
+reviews. JCP credits the older TFV/TSP matching-copy and velocity-shift
+arguments; the new scope is specifically the bounded joint feature at
+the same spatial observation. The next work is the exact source gate,
+fixed-level native structure, or a complete markwise small-power
+occupation estimate. Publication preserves progress and does not end
+the authorized research window.
+
+---
+
 # Sixth evening milestone — 17 November 2026
 
 Target v1 remains **UNRESOLVED**. The fixed deadline is **05:39:07 UTC**.

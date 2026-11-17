@@ -7,68 +7,67 @@
 
 Establish or refute the uniform interior Euclidean Holder estimate for
 bounded classical kinetic equations with measurable, increment-even,
-stable-comparable kernels. The complete [authoritative statement](docs/research/TARGET.md)
+stable-comparable kernels. The [complete target](docs/research/TARGET.md)
 comes from [launch_message.txt](launch_message.txt) and is retained exactly
-in the [checkpoint](checkpoint.md). Full tails and every fixed-tuple
-quantifier matter; increment evenness is not sender-receiver symmetry.
+in the [checkpoint](checkpoint.md). Each fixed tuple must admit SOME
+positive exponent; full tails and all classical hypotheses remain.
+Increment evenness is not sender-receiver symmetry.
 
 | File | Purpose |
 |---|---|
 | [Checkpoint](checkpoint.md) | Exact target, fixed deadline, obligations and publication state |
 | [Current source index](research/2026-11-16-evening-continuation/SOURCE_INDEX.md) | Frozen statements, scope and separate written audits |
-| [Previous source index](research/2026-11-16-continuation/SOURCE_INDEX.md) | Inherited actual Fourier laws and native interfaces |
-| [Summary](SUMMARY.md) | Current findings with the historical record preserved |
-| [Approach ledger](docs/research/APPROACHES.md) | Failed mechanisms and precise reopening conditions |
+| [Previous source index](research/2026-11-16-continuation/SOURCE_INDEX.md) | Inherited actual laws and native interfaces |
+| [Summary](SUMMARY.md) | Current findings with historical conclusions preserved |
+| [Approach ledger](docs/research/APPROACHES.md) | Failed mechanisms and exact reopening conditions |
 
 ## Strongest supported results
 
-**Restricted Holder regimes remain established:** arbitrary contrast
+**Proper-class Holder estimates remain established:** arbitrary contrast
 [without position dependence](research/legacy-root/notes/undated/spatially_homogeneous_holder.md),
 [small relative contrast](research/legacy-root/notes/undated/small_contrast_holder.md),
 [controlled logarithmic defect](research/2026-10-28-window/reset_trace_augmented_scalar_viscosity_holder.md),
-and [small absolute residual Levy budget](research/2026-11-16-evening-continuation/notes/fourier_residual_levy_budget_holder.md).
-[LOR/NSC](research/2026-11-16-evening-continuation/notes/native_lower_order_spatial_decoder_and_native_communication.md)
-also close actual native receiving and spatial communication under a
-uniform lower-order residual premise on the actual constructed rows.
-That target proper class was already covered by ASV.
+and [small residual Levy budget](research/2026-11-16-evening-continuation/notes/fourier_residual_levy_budget_holder.md).
+[BTG](research/2026-11-16-evening-continuation/notes/root_bounded_transport_velocity_to_joint_holder_gate.md)
+also proves a joint Holder gate under the EXTRA uniform boundedness of
+Tf; it needs no separate spatial-gradient bound. This premise is absent
+from the target.
 
-**Exact bounded matrix ledgers now retain their source and copy terms.**
-[SMB/NCM](research/2026-11-16-evening-continuation/notes/native_bounded_cone_matrix_risk_and_complete_kinetic_ledger.md)
-give a symmetric Bayes risk comparable to scalar Brier risk without a
-condition-number premise. [MCP/MUL](research/2026-11-16-evening-continuation/notes/fourier_live_matrix_copy_via_immutable_density_correction.md)
-pay plain-copy heat if the matching feature reaction remains unspent.
-[CMH](research/2026-11-16-evening-continuation/notes/native_covariant_harmonic_matrix_square_and_immutable_transfer.md)
-transfers the live harmonic source-minus-square to the entire immutable
-one with a vanishing positive error. Its final signed source is open.
+**The joint-copy matrix route now has one exact conditional source gate.**
+[JCF/JMK/JRT](research/2026-11-16-evening-continuation/notes/fourier_periodic_recent_product_covariant_current_transfer.md)
+retain the same spatial observation with a bounded latent joint feature,
+absorb copy heat without double spending the physical square, and pay
+the complete actual recent current. [JHT/JSG](research/2026-11-16-evening-continuation/notes/native_joint_frame_composite_schedule_and_exact_source_gate.md)
+pay harmonic refits, periodic tails and the integrated fine budget on
+one schedule. The literal source and old-parent transport are OPEN.
+[OPJ](research/2026-11-16-evening-continuation/notes/fourier_old_parent_flux_and_signed_recent_source_primitive.md)
+shows their exact product-limit ledger and signed finite-age correction.
 
-**Generic energy and spatial L2 shortcuts have exact obstructions.**
-[PSE](research/2026-11-16-evening-continuation/notes/root_periodic_eigenfunctions_and_spatial_reward_energy_obstruction.md)
-gives bounded zero-source classical kinetic solutions with unbounded
-full velocity energy, and ORIGINAL-law spatial terminal rewards with
-divergent receiving energy and vanishing one-color work.
-[LGE](research/2026-11-16-evening-continuation/notes/challenge_global_cauchy_eigenfunctions_and_fixed_gap_receiving_energy.md)
-gives a NATURAL-law version for velocity terminal rewards.
-[SBO/FSA](research/2026-11-16-evening-continuation/notes/root_single_row_smooth_product_local_l2_obstruction.md)
-give one actual smooth-product-source law with no local spatial L2
-occupation density and divergent finite norms along smooth approximants.
-None is a Holder counterexample or full native two-color separation.
+**Energy and L2 shortcuts have actual obstructions.**
+[NSM/RGT](research/2026-11-16-evening-continuation/notes/challenge_remote_gray_receiver_energy_with_small_native_fidelity.md)
+use the SAME natural fixed-gap spatial time-average reward: fresh
+receiving energy can diverge while one-color fidelity and counted work
+vanish, even inside one fixed gray band without amplitude scaling.
+The gray receivers escape, fixed separated-level crossings are untouched,
+and the native two-color coarse face is absent.
+[MZD](research/2026-11-16-evening-continuation/notes/fourier_mass_zero_cosets_and_single_row_local_l2_failure.md)
+extends the local spatial L2 obstruction to a mass-zero difference of
+two smooth product sources under ONE fixed actual row. It does not rule
+out TV overlap or a small structural L^p exponent.
+[FHT](research/2026-11-16-evening-continuation/notes/challenge_fixed_template_holder_threshold_and_transport_gate.md)
+proves the laminate's positive Holder threshold; energy blowup is not
+a fixed-tuple all-exponent counterexample.
 
 ## Bottleneck and next executable action
 
-Pay the complete immutable signed source-minus-square in
-[CMH](research/2026-11-16-evening-continuation/notes/native_covariant_harmonic_matrix_square_and_immutable_transfer.md)
-or [HBT21](research/2026-11-16-evening-continuation/notes/challenge_harmonic_source_square_transfer_to_immutable_risk.md),
-including the actual old-parent transport. BLC's logarithmic Gram bound
-does not pay LDC's posterior-refit term. The covariant physical current
-already includes feature reaction; it cannot spend that reaction again
-to absorb copy heat. The exact fine-principal remainder
-[FPR16](research/2026-11-16-evening-continuation/notes/challenge_principal_residual_fine_backward_remainder.md)
-is a separate open route. HEB7/LBE15's true incoming source and ordinary
-prior trace also remain open.
-
-The next adversarial action is to impose the same NATURAL spatial future
-reward on the energy construction, then test genuinely separated colors.
-The positive action is a joint physical/copy estimate with exact source
-chronology. Scalar cap-only repair, generic L2 columns, raw history norms,
-and an assumed conditional velocity-moment floor remain parked for their
-recorded reasons. No new theorem is inferred from a change of notation.
+Prove [JSG14](research/2026-11-16-evening-continuation/notes/native_joint_frame_composite_schedule_and_exact_source_gate.md)
+for the SAME actual original cohort: source minus the retained physical
+square must have a tight clock and a reciprocal-divergent amplification
+bound. Use the exact negative refit and actual old-parent flux; a generic
+C/tau estimate is insufficient. Test fixed separated-level crossings
+and genuine two-color structure, rather than another full-energy bound.
+The exact [FPR16](research/2026-11-16-evening-continuation/notes/challenge_principal_residual_fine_backward_remainder.md)
+fine-principal remainder and HEB7/LBE15's incoming/ordinary trace remain
+separate open routes. Generic L2 repair, scalar cap-only payment and an
+assumed conditional velocity floor stay parked. A markwise small-power
+occupation potential is being tested; no new theorem is assumed.

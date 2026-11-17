@@ -1156,3 +1156,117 @@ READ_NEXT: The exact same-prior objects, additional premises and remaining oblig
 - [outputs/publication_05.json](outputs/publication_05.json), `7b01cdce0f7609d79da1bb33965c6f40d24120f6`.
 
 LRE/LGE/PSE use only the finite uniformly indefinite template from Le--Sun--Tran, arXiv:2608.13380v1, Lemma 3.1. The full primary lemma and its proof were read and the constants rechecked. No local elliptic theorem is imported as a nonlocal regularity result. Separate audits disclose all co-development. CHECKED denotes a written scoped review, not formal certification.
+
+## Seventh milestone — joint-copy closure interface and same-law energy obstructions
+
+### NSL26 — CHECKED at the stated scope
+FILE: [notes/challenge_natural_spatial_terminal_laminate_receiving_energy.md](notes/challenge_natural_spatial_terminal_laminate_receiving_energy.md)
+SOURCE_HASH: `062422cb4a09e759f25a905a9e900e4c6cd6970e`
+SUMMARY: The SAME actual natural law and fixed-gap spatial terminal reward have divergent fresh receiving energy with vanishing one-color fidelity and ordinary/counted work. A global paired-mass margin, exact original-even selector, full tails and true compact parent mass are proved. Two-color coarse nondegeneracy remains absent.
+REVIEW: [audits/native_audit_natural_spatial_terminal_receiving_energy.md](audits/native_audit_natural_spatial_terminal_receiving_energy.md), `8934eb0a67331f4bf84db4bdbbde758fd9693d33`.
+
+READ_NEXT: The complete exact hypotheses and final unpaid obligation in the frozen proof.
+
+### NSM26 — CHECKED at the stated scope
+FILE: [notes/challenge_natural_time_averaged_spatial_reward_energy_obstruction.md](notes/challenge_natural_time_averaged_spatial_reward_energy_obstruction.md)
+SOURCE_HASH: `d1f525f036e9748beae35ca0737cdaa502488983`
+SUMMARY: The natural energy obstruction now uses a genuine later SPATIAL TIME AVERAGE with a fixed positive gap. Disjoint velocity-frequency segments and a far incoming channel supply a global margin; the accumulated-reward martingale pays actual counted work. It is still one-color and does not refute Holder regularity.
+REVIEW: [audits/native_audit_natural_time_averaged_spatial_receiving_energy.md](audits/native_audit_natural_time_averaged_spatial_receiving_energy.md), `b34a08530804c7ecf5b54bf845d2c9774e7aa162`.
+
+READ_NEXT: The complete exact hypotheses and final unpaid obligation in the frozen proof.
+
+### FHT26 — CHECKED at the stated scope
+FILE: [notes/challenge_fixed_template_holder_threshold_and_transport_gate.md](notes/challenge_fixed_template_holder_threshold_and_transport_gate.md)
+SOURCE_HASH: `59f372111cdefc55f49fb4f71256df63fdf7123c`
+SUMMARY: The fixed finite laminate has exact positive threshold beta_c=2 log(kappa)/(log(kappa)-log(c)/2): uniform C^beta_c, and divergence for every exponent above it. Letting c increase also changes the ellipticity contrast. A fixed-tuple all-exponent counterexample is not obtained.
+REVIEW: [audits/root_audit_fixed_template_holder_threshold.md](audits/root_audit_fixed_template_holder_threshold.md), `970ab1af368cdd55c21ac7928b5bc2e96abc9996`.
+
+READ_NEXT: The complete exact hypotheses and final unpaid obligation in the frozen proof.
+
+### BTG26 — CHECKED at the stated scope
+FILE: [notes/root_bounded_transport_velocity_to_joint_holder_gate.md](notes/root_bounded_transport_velocity_to_joint_holder_gate.md)
+SOURCE_HASH: `ad915aca23bacdeef33dedca2b120b6371495715`
+SUMMARY: A uniform velocity C^a modulus plus bounded transport derivative gives joint Euclidean C^(a/(1+a)) by the exact backward rectangle, without a separate spatial-gradient premise. With the EXTRA bounded-Tf assumption, Caffarelli--Silvestre extremal regularity supplies that velocity modulus for the target. The inherited VM25 rectangle is credited; bounded Tf is not a target hypothesis.
+REVIEW: [audits/challenge_audit_bounded_transport_joint_holder_gate.md](audits/challenge_audit_bounded_transport_joint_holder_gate.md), `9c1162373560a8d52e0c0d68e4cc4232ad5a7d89`.
+
+READ_NEXT: The complete exact hypotheses and final unpaid obligation in the frozen proof.
+
+### PCM26 — CHECKED at the stated scope
+FILE: [notes/fourier_full_tail_matrix_current_and_product_covariant_curvature.md](notes/fourier_full_tail_matrix_current_and_product_covariant_curvature.md)
+SOURCE_HASH: `6f44c45064f1987cbf41b9b9d4767a5a182c7515`
+SUMMARY: The complete natural covariant physical matrix current retains half its full square. At a true product source, exact receiver reweighting and matrix stationarity pay paired covariant curvature by the source risk. All physical tails remain. The whole covariant current already includes feature reaction.
+REVIEW: [audits/root_audit_full_tail_matrix_product_curvature.md](audits/root_audit_full_tail_matrix_product_curvature.md), `8946965f9ce054a1486c080f9f91bf57dd04f782`.
+
+READ_NEXT: The complete exact hypotheses and final unpaid obligation in the frozen proof.
+
+### JCF26 — CHECKED at the stated scope
+FILE: [notes/fourier_joint_copy_velocity_frame_and_covariant_absorption.md](notes/fourier_joint_copy_velocity_frame_and_covariant_absorption.md)
+SOURCE_HASH: `64d15cf226b12ea10331715bfab5b208c74e2a50`
+SUMMARY: At the SAME spatial ballistic observation, the latent bounded feature psi(V+S_tau) makes physical and copy shifts identical orthogonal covariant translations. The exact copy square is dominated by one quarter of the actual full physical square. The complete source remains current and literal. General matched phase copies are inherited; see JCP provenance.
+REVIEW: [audits/root_audit_joint_copy_covariant_absorption.md](audits/root_audit_joint_copy_covariant_absorption.md), `831a2e7bd3a50e6e7e157671434e1800c6f64b86`.
+
+READ_NEXT: The complete exact hypotheses and final unpaid obligation in the frozen proof.
+
+### JMK26 — CHECKED at the stated scope
+FILE: [notes/fourier_joint_copy_matrix_kernel_floor_and_periodic_scores.md](notes/fourier_joint_copy_matrix_kernel_floor_and_periodic_scores.md)
+SOURCE_HASH: `f3a922b215c404ab35fd4a441ea00b07f0941200`
+SUMMARY: An explicit two-jump component gives a uniform joint-copy matrix kernel floor. Finite trig frequencies give absolute derivative bounds; periodic output gives global matrix floors and quantitative Sylvester/refit bounds without assuming relative full joint-density scores. Quotient risk exceeds real-output risk by at most the actual output tail.
+REVIEW: [audits/root_audit_joint_copy_matrix_kernel_and_periodization.md](audits/root_audit_joint_copy_matrix_kernel_and_periodization.md), `8200d9251b53fc99cd2b8609d0fa1b5c1bd55fa6`.
+
+READ_NEXT: The complete exact hypotheses and final unpaid obligation in the frozen proof.
+
+### JHT26 v3 — CHECKED at the stated scope
+FILE: [notes/native_periodic_joint_copy_harmonic_transfer.md](notes/native_periodic_joint_copy_harmonic_transfer.md)
+SOURCE_HASH: `b4a40dd97005b23590600a9ddf57e6cc967cb49b`
+SUMMARY: The actual same-birth native harmonic ledger transfers to the ENTIRE immutable periodic joint-frame ledger with positive error. Full ordinary/recent/product moments and matrix floors pay every refit and the missing square fraction on polynomial scales. The integrated fine budget retains both Z R^(-p0) and delta Z logarithmic costs. The source remains open.
+REVIEW: [audits/root_audit_periodic_joint_harmonic_transfer.md](audits/root_audit_periodic_joint_harmonic_transfer.md), `e8304841fc0be6e8c482a8baaf86266c2ce06172`.
+
+READ_NEXT: The complete exact hypotheses and final unpaid obligation in the frozen proof.
+
+### JRT26 — CHECKED at the stated scope
+FILE: [notes/fourier_periodic_recent_product_covariant_current_transfer.md](notes/fourier_periodic_recent_product_covariant_current_transfer.md)
+SOURCE_HASH: `33780b0a3c5b54bbbcc4791c4c025e6e72add68e`
+SUMMARY: The actual seeded recent matrix densities and derivatives differ from literal product densities by C(h/tau)a_tau^(-d-j). Exact Sylvester refit and unweighted curvature-metric transfer give full physical-plus-copy current <=C risk-D/4+C h tau^(-Kcur)R^(24m). The rough q stays at the actual sender; no q-weighted measure transfer or source payment is made.
+REVIEW: [audits/root_audit_periodic_recent_product_current_transfer.md](audits/root_audit_periodic_recent_product_current_transfer.md), `0b0aa4029ad46d8cfa6762990f4e046a51fb6b85`.
+
+READ_NEXT: The complete exact hypotheses and final unpaid obligation in the frozen proof.
+
+### JSG26 — CHECKED at the stated scope
+FILE: [notes/native_joint_frame_composite_schedule_and_exact_source_gate.md](notes/native_joint_frame_composite_schedule_and_exact_source_gate.md)
+SOURCE_HASH: `fec603e4fc0bc3c7fea53ef6d10cea0a79d1ff47`
+SUMMARY: One explicit simultaneous polynomial schedule pays JHT, JRT, periodization and integrated fine-face costs. The exact conditional closing gate is (S_I-D/4)d tau <=(A+Gamma)r d tau+de, with tight clocks and reciprocal-divergent amplification. The literal source includes the negative refit. The gate itself is OPEN; live/immutable swaps under an unbounded clock are not presumed.
+REVIEW: [audits/root_audit_joint_frame_composite_source_gate.md](audits/root_audit_joint_frame_composite_source_gate.md), `79de8181057f8627e1479fab90fa6b1a76ec6a0d`.
+
+READ_NEXT: The complete exact hypotheses and final unpaid obligation in the frozen proof.
+
+### OPJ26 — CHECKED at the stated scope
+FILE: [notes/fourier_old_parent_flux_and_signed_recent_source_primitive.md](notes/fourier_old_parent_flux_and_signed_recent_source_primitive.md)
+SOURCE_HASH: `36e00215160bb55da97a55693c30b985670bebc5`
+SUMMARY: The literal product-risk derivative is exactly the actual old-parent transport flux plus risk-sized copy heat. At finite recent age the source equals this flux minus the physical/copy current plus a signed small derivative. Its primitive is quantitatively small; its total variation is not. Fresh physical dissipation cancels in the product limit and cannot be counted twice.
+REVIEW: [audits/root_audit_old_parent_flux_signed_primitive.md](audits/root_audit_old_parent_flux_signed_primitive.md), `fc725f6ae6a8d97dbe9af7abbaa93df420316ba6`.
+
+READ_NEXT: The complete exact hypotheses and final unpaid obligation in the frozen proof.
+
+### RGT26 — CHECKED at the stated scope
+FILE: [notes/challenge_remote_gray_receiver_energy_with_small_native_fidelity.md](notes/challenge_remote_gray_receiver_energy_with_small_native_fidelity.md)
+SOURCE_HASH: `afec2527e8471fb27d532a8d132757bf1a0653e4`
+SUMMARY: A fixed-gap natural spatial time-average reward WITHOUT amplitude scaling has divergent fresh Gamma Phi(U) inside one fixed gray band, while actual one-color fidelity and ordinary/counted work vanish. Remote receivers, exact relative full-tail margins, overlapping attainable intervals and the 1/g fourth-moment identity are proved. The offending receivers escape; separated-level crossings and two-color coarse separation are not refuted.
+REVIEW: [audits/native_audit_remote_gray_receiving_energy.md](audits/native_audit_remote_gray_receiving_energy.md), `0c5b98aeef2cbfb1de6a39fdc1a03b2e42139bda`.
+
+READ_NEXT: The complete exact hypotheses and final unpaid obligation in the frozen proof.
+
+### MZD26 — CHECKED at the stated scope
+FILE: [notes/fourier_mass_zero_cosets_and_single_row_local_l2_failure.md](notes/fourier_mass_zero_cosets_and_single_row_local_l2_failure.md)
+SOURCE_HASH: `e562d530b008ce192f948c53906847c0a014c451`
+SUMMARY: ONE actual fixed timewise FMP row sends TWO fixed smooth product probabilities to a mass-zero signed spatial occupation difference that is non-L2 in every neighborhood of an interior point. A shifted frequency coset transfers one fixed nonzero physical low mode, with the true post-hit survival cost retained. This blocks mass-zero L2 repair, not weaker norms, TV overlap, small structural L^p or target Holder regularity.
+REVIEW: [audits/root_audit_mass_zero_coset_local_l2_obstruction.md](audits/root_audit_mass_zero_coset_local_l2_obstruction.md), `d9652dc9e66aab86c199eafe502d4d12b0708a89`.
+
+READ_NEXT: The complete exact hypotheses and final unpaid obligation in the frozen proof.
+
+### Provenance, preserved versions and verified sixth publication
+- [notes/fourier_joint_copy_provenance_against_fixed_velocity_observations.md](notes/fourier_joint_copy_provenance_against_fixed_velocity_observations.md), `ffb4845fb852c88a01268f4869b160031611d048`.
+- [versions/native_periodic_joint_copy_harmonic_transfer_v1.md](versions/native_periodic_joint_copy_harmonic_transfer_v1.md), `b0d3a6e7d08d43fe584918e04dc8abcc7404597f`.
+- [versions/native_periodic_joint_copy_harmonic_transfer_v2.md](versions/native_periodic_joint_copy_harmonic_transfer_v2.md), `d007b8c5c92c67be98c2ecc1cf828dc336527c7c`.
+- [outputs/publication_06.json](outputs/publication_06.json), `4441f08763ef7f3b3a6296a09b197441e585416c`.
+
+JCP records the complete reread of TFV and TSP: full matched kinetic copies and absorption of auxiliary velocity shifts were already present. The new joint matrix feature retains the SAME spatial TBC observation. BTG credits the inherited VM25 rectangle. Caffarelli--Silvestre, CPAM 2009, Theorem 12.1 was checked in the complete primary text solely for the stated extra bounded-transport gate. CHECKED is scoped written review, not formal certification.

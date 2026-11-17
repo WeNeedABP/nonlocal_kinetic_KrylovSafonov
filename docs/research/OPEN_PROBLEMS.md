@@ -1,3 +1,35 @@
+# Seventh evening frontier — active 17 November 2026
+
+The exact target remains unresolved; the fixed deadline is 05:39:07 UTC.
+
+1. Prove JSG14 for its SAME periodic joint-copy risk, actual original
+   birth and immutable color. The source minus D/4 needs tight clocks,
+   reciprocal-divergent amplification and a positive paid error measure.
+   JHT/JRT/JSG have paid all their displayed ancillary errors, not this
+   source. A live alternative must be established at the live risk;
+   unweighted fidelity cannot be multiplied by an unbounded clock.
+2. Control OPJ's actual old-parent spatial flux. Its finite-age correction
+   is a signed small primitive. In the product limit the fresh collision
+   current cancels; retaining it again as free dissipation is invalid.
+3. Test fixed separated-level crossings and the genuinely nondegenerate
+   two-color native package. NSM/RGT refute full receiving-energy payment,
+   including gray transforms and fixed-gap spatial time averages, but
+   lack those two distinctions. RGT's bad receivers also escape to infinity.
+4. Close FPR16's actual-parent/reference-future fine remainder, LDC's
+   exact source refit, or HEB7/LBE15's true incoming and ordinary traces.
+   These are different unpaid objects and remain explicitly separate.
+5. A small structural L^p occupation bound remains a possible positive
+   route. MZD now blocks generic L2 DIFFERENCE repair as well as positive
+   columns. Markwise coefficient potentials must pay their exact diagonal,
+   changing scale weights and all physical/observation faces; the local
+   finite-matrix Gaussian theorem does not supply those terms.
+
+FHT's positive exponent and BTG's extra bounded-transport gate prevent
+misreading the energy examples as a fixed-tuple Holder refutation.
+No complete target candidate is yet available for a final resolution audit.
+
+---
+
 # Sixth evening frontier — active 17 November 2026
 
 The exact target remains unresolved; the fixed deadline is 05:39:07 UTC.
