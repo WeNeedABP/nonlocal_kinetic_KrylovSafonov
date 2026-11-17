@@ -1,3 +1,23 @@
+# Second-milestone open obligations — 17 November evening
+
+Target v1 UNRESOLVED; fixed deadline 2026-11-18 04:39:15 UTC.
+Exact sources/reviews: [evening index](../../research/2026-11-17-evening-continuation/SOURCE_INDEX.md).
+
+1. Prove SGC27's positive-power TRUE small/continuous receiving debit, or a paid
+   signed replacement on the SAME native law. CER28 alone gives Delta/delta.
+2. Complete the positive finite-channel aligned current after PTP28, retaining
+   every partially fine face, physical label and original prior. RPS/EPT now pay
+   the displayed sublinear sources; this source obstacle is no longer open.
+3. Use genuine common-field/physical evolution constraints beyond FND and PCJ.
+   Small-p tensor calibration is available, but QLC's old correction gate persists.
+4. Obtain MAT28's missing scaled normal trace or another native communication
+   step. Its new total-variation endpoint result is unscaled and fixed-law.
+5. Audit the majority candidate with its block-axis jump generator, true stops,
+   original initial masses and sharp near-bit separation loss. No formal gain in
+   error order may be used without its corresponding geometric cost.
+6. Preserve all exact target quantifiers, full tails, paired PV and classical
+   scope in any complete candidate; no target counterexample is established.
+
 # Active open obligations — 17 November evening
 
 Target v1 UNRESOLVED; unchanged deadline 2026-11-18 04:39:15 UTC.

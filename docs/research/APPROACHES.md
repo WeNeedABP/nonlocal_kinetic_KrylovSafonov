@@ -1,3 +1,22 @@
+# Second-milestone route decisions — 17 November evening
+
+Continue native posterior exits and the original common-field current. RPS/EPT
+repair the sublinear-source gap; JOP/PTP repair the positive finite-channel
+approximation interface. The remaining issue is a complete geometric/current
+argument, not just smallness of the observed residual.
+
+Do not repeat generic finite-divergence, diagonal-monotonicity or curl-free
+closures: FND28 and PCJ28 give exact scoped obstructions. Do not claim that p
+shrinking with rank repairs CTJ/MET: QLC28 retains every p factor and its gate.
+The uniform EPT source and face calibration itself remains valid.
+
+MAT28 strengthens actual descendant domination to a spatial Borel trace and,
+with many marks, total-variation convergence. The o(r) normal comparison is
+still missing. Full phase absolute continuity is false in the inherited class;
+all scalar projections or endpoint-direction reasoning cannot replace this step.
+New native majority calculations may amplify budgets, but their geometric root
+loss must be included before deciding whether they improve any closing rate.
+
 # Active route decisions — 17 November evening
 
 Target v1 UNRESOLVED; unchanged fixed eight-hour window remains active.

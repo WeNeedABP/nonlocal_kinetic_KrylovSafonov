@@ -1,5 +1,59 @@
 # Active continuation — 17 November 2026 evening
 
+## Second mathematical milestone in the active window
+
+The exact target remains UNRESOLVED. The fixed deadline remains 18 November
+2026 04:39:15 UTC; this is another preservation milestone, not a final handoff.
+The [evening source index](research/2026-11-17-evening-continuation/SOURCE_INDEX.md)
+binds each checked claim to exact proof and independent-review bytes.
+
+**The previously unbounded sublinear sources are now paid.** RPS28 adds the
+same positive Student reference to both original colors and retains its literal
+compensating source. Its first variations are bounded independently of the minimum
+Gaussian covariance. EPT28 evolves that reference by its exact nominal stable
+kinetic law, removing the reference compensator. It keeps the leading p factor
+in every gradient, giving controlled product sources when kp stays bounded even
+as p tends to zero and the number of copies grows. The direct padded Brier bound
+also preserves coarse and fine faces without constants exponential in the copy
+count. This pays specified live-label and observed-generator sources; it does not
+pay derivatives of all coefficient posteriors or covariance boundary fluxes.
+
+**The observed finite-mark approximation is stronger and positive.** JOP28
+uses a reversible Jackson projection to obtain a full stable observed-generator
+error C kappa^sigma(tau+N^(-sigma)). PTP28 obtains the same order with positive
+even tent channels and every coefficient in the original ellipticity interval.
+The number of channels is at most C J N^d, where J is the logarithmic radial
+range. The fixed-weight WFD error sums without a channel-count loss. All original
+small and large tails and the signed residual remain. These are same-law observed
+identities, not a replacement classical equation or a new common-flow theorem.
+
+**Two proposed current shortcuts have been excluded precisely.** FND28 gives
+an abstract two-channel divergence with positive comparable coefficient potentials
+and a vanishing all-fine corner; its missing mass is on genuine partially fine
+faces. PCJ28 realizes arbitrarily large signed potential derivatives from one
+smooth prior, an actual admissible full row and literal reference padding, while
+the affinity derivatives tend to zero. It refutes simple monotonicity/curl bounds,
+not a native zero-deficit theorem. QLC28 sharpens the old quadratic-label concavity
+constant to (p+2)M^2 and proves a uniform-p endpoint estimate; its constant gate
+still does not improve merely by sending p to zero.
+
+**The actual-law trace has improved without being overstated.** SPV28 gives
+Besov/Lp densities for all scalar spacetime projections after a fixed velocity
+cutoff and joint Fourier decay. MAT28 uses genuine annular lower-channel marks:
+at age h=c/a_r their recent endpoint densities have uniform Lp bounds, so fixed
+bounded Borel spatial tests agree between source and descendant. If c tends to
+infinity while h tends to zero, those descendants converge to the SAME ordinary
+occupation in total variation. The source-normal comparison still has no o(r)
+rate. An actual inherited phase-singular law disproves the analogous post-jump
+phase trace; spatial and phase assertions must remain separate.
+
+Current substantive tasks are the native small/continuous posterior exit payment,
+an actual common-field correction to the finite-channel current, and the scaled
+spatial source-normal trace. The majority amplification candidate is being tested
+with its exact loss of near-bit geometric separation. Generic endpoint tangency
+is already blocked by an inherited source-current example. No full candidate is
+claimed, and the fixed-tuple classical counterexample obligation remains unmet.
+
 ## First mathematical milestone in the new window
 
 The exact target remains UNRESOLVED. Research is ACTIVE under the unchanged

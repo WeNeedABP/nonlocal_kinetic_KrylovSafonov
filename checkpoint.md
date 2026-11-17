@@ -27,7 +27,10 @@ No complete proof or fixed-tuple counterexample has been established.
   the connector using the FULL base tree, expected-head check and non-force update.
 - Prior checkpoint and maintained navigation are preserved byte-exact in
   research/2026-11-17-evening-continuation/inherited/.
-- Current work is local and not yet committed/pushed.
+- First mathematical milestone pushed as f7093103f522d668024c90de9cb2f4cfde015d07.
+  Full tree verified at 2026-11-17 21:30:21 UTC: all 7741 leaf paths,
+  modes, types and hashes match. Local HEAD/index synchronized.
+  Newer notes and this receipt remain task-owned pending work until the next publication.
 
 ## Mathematical contract and exact authority
 
@@ -44,43 +47,43 @@ values, law/profile identity, structural constant dependencies and limiting orde
 
 ## Current evidence and next executable research
 
-See research/2026-11-17-evening-continuation/SOURCE_INDEX.md for the exact frozen
-new proof and independent-review hashes. The first milestone is summarized in
-README.md and docs/research/CURRENT_STATE.md. The full original target below
-is unchanged. All historical proofs, notes and overwritten navigation bytes
-remain preserved.
+Target v1 remains UNRESOLVED. The second milestone is described in README.md
+and docs/research/CURRENT_STATE.md. Exact checked versions and separate audits
+are indexed in research/2026-11-17-evening-continuation/SOURCE_INDEX.md.
 
-Established at written-review scope: CER28 continuous threshold exit geometry;
-LLS28 same-law live-label source; NFI28 even near-bit interpolation; PBC28 exact
-power/bilinear current and normalization obstruction; PPC28 actual pair/receiver
-projection bounds and normalized covariance faces. WFD28 and OGQ28 also have scoped independent written reviews at their frozen
-versions; neither supplies the complete missing current.
+New checked results after the first push: RPS28 positive reference padding;
+EPT28 evolving reference and uniform small-p tensor sources/faces; JOP28 and
+PTP28 N^(-sigma) observed approximations, the latter with positive even channels;
+FND28 abstract partially fine boundary obstruction; PCJ28 actual-prior derivative
+diagnostic; QLC28 sharp concavity constant and unchanged gate; SPV28 all scalar
+spacetime projections; MAT28 fixed-law spatial Borel trace and many-mark TV limit.
 
-SGC27 still needs a positive-power native bound for its TRUE averaged small and
-continuous posterior receiving debits. CER obtains only C Delta/delta. LLS/NFI
-avoid a new hard gray kill but do not pay unbounded sublinear score gradients.
-SFF27's fine face remains valid with its frozen exponent and SAME original prior.
-WFD's aligned full-mark derivatives still need a common integrated current.
-OGQ keeps the actual law and an explicit signed residual. PBC's determinant clock
-and all original source/coarse/side covariance faces remain. PAV/PPC are projection
-results, not a time-retaining joint density or Borel communication theorem.
+The remaining substantive gates are SGC's true positive-power small/continuous
+posterior receiving debit, the complete finite-channel aligned current using
+native common-field structure, or a scaled spatial source-normal trace. The
+sublinear source payment itself is now available under RPS/EPT's exact premises.
+FND/PCJ are scoped argument obstructions, not target counterexamples. Joint phase
+AC is false in the full class by inherited AVS/HPS and must not be used as a goal.
 
-Active tasks:
-1. receiving_exit: weighted sublinear live-label source or the true SGC weighted
-   transport/small-jump debit; preserve current true-exit and prior scopes.
-2. product_current: audit the new reference-padding construction, then finite-label aligned current/covariance
-   geometry or a rigorous signed-residual obstruction.
-3. material_time: material-time projection/Fourier and normal-trace
-   mechanisms without inventing a joint density from projection bounds.
-4. Root: audit and preserve results; test same-law signed errors, finite-parameter
-   geometry and the original common-field restriction. No complete candidate yet.
+Active next calculations:
+1. product_current and receiving_exit: exact native shared-bit majority budgets,
+   their true near-bit geometry and SGC/positive-reference interfaces; no closing
+   gain may be asserted until all k, p, source, clock and separation costs agree.
+2. receiving_exit: posterior-weighted small/continuous debit or combined signed
+   cancellation, preserving every true receiver and ordinary posterior.
+3. material_time: scaled normal/Taylor defect from an actual marked current.
+   MAT's TV comparison remains unscaled; generic endpoint tangency is invalid.
+4. Root: audit, preserve and test a concrete native communication mechanism.
 
-Repaired scope error: one-sided ground-law domination transfers positive-test
-small-ball/negative-moment/Lp statements, but not TV/Besov translation regularity.
-PPC v1 is preserved and v2 reviewed at its corrected bytes.
+EBD28 and MAG28 now have matching independent written audits in the index.
+Their native scaled-trace and posterior-current applications remain open. All earlier notes,
+navigation and superseded new versions are preserved. The exact target below
+is retained byte-for-byte from the original launch.
 
-Current pending publication: first mathematical milestone, task-owned changes only.
-No claim that the eight-hour window has elapsed. Keep the original deadline fixed.
+Publication one is fully verified as f7093103f522d668024c90de9cb2f4cfde015d07,
+7,741 leaf paths. Publication two is being prepared using that complete base tree.
+At the latest observed clock, 2026-11-17 21:56:52 UTC, elapsed time was 1:17:37.
+Research remains active; the original 04:39:15 UTC deadline is unchanged.
 
 ## Exact target (verbatim)
 
