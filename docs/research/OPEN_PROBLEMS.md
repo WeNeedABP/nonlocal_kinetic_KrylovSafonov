@@ -1,3 +1,33 @@
+# Current open obligations — 17 November milestone three
+
+Exact target unresolved; fixed authorized window active until 18:04:46 UTC.
+
+1. Exclude the actual spatially segregated two-color common-row laws from
+   CWG/NRS. Actual paths, marked product resets, and reciprocal ground
+   change (RGL) are now supported; Borel communication is still open.
+2. Pay the complete ordinary focal current minus the literal receiving
+   refit. APF/FPJ/PHE control the product source, not the correlated parent.
+   Isolate and pay its state-dependent small-mark coefficient correlation.
+3. Replace PFM/MAF's positive Fourier-velocity-measure premise with a
+   native relative-risk or common frequency-block estimate. FMD retains
+   the complex-phase defect; NFT is only a per-frequency/sparse-library
+   result. No density conclusion follows from these alone.
+4. Control the actual Student lower-noise boundary flux and tail-power
+   loss against the logarithmic fine-risk budget. Keep source chronology,
+   both observation/horizon faces and the mixed fresh receiver.
+5. Audit every target hypothesis, uniform constant, true exit, full tail,
+   classical solution and quantifier for any eventual complete candidate.
+
+Parked shortcuts: path closeness plus upper drift/bracket bounds, even
+with martingality, does not transfer a fixed Borel occupation decoder
+(KTO/MTO). These diagnostics lack the genuine even stable lower row.
+FRT/SRS concern terminal traces, not full-time segregation. RCD's recent
+descendant bound has an inverse-age loss and gives no age-zero normal trace.
+
+## Historical obligations below
+
+The reviewed results above supersede only their named interfaces.
+
 # Current open obligations — 17 November milestone two
 
 Target UNRESOLVED; fixed window active until 18:04:46 UTC.

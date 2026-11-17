@@ -1,3 +1,91 @@
+# Third mathematical milestone — 17 November 2026
+
+**Target v1 UNRESOLVED. Authorized window ACTIVE until 18:04:46 UTC.**
+Observed milestone clock: **10:47:49 UTC**, elapsed **2 h 43 m 03 s**
+from the fixed 08:04:46 start. Latest verified publication before this
+snapshot: `7fcd89b0e2cd8f8128ed412c77cb312838d19de8`, full tree
+`4ed6cca53752b0a8a0f031d61e5da2072b4e5010`.
+This next bundle is being assembled; a future push is not presumed.
+
+## Reviewed advances and exact scopes
+
+- **NRS27:** the CWG common forward row satisfies the published nonlocal
+  superposition theorem's full growth condition. A flagged construction
+  gives actual paths, the unchanged colored marginals, and a genuine
+  constant-rate eta reset channel. The Borel spatial graph holds both
+  for almost every path time and at every flagged reset. No common
+  Markov selection or uniqueness is claimed.
+- **RGL27 v2:** a direct full-natural Lyapunov bound makes the reciprocal
+  ground density a true martingale. Thus ANY actual product-born
+  natural law, including NRS Palm continuations, has the exact original
+  even-row representation used by NML/NFT. At a Palm birth the fresh
+  eta velocity must stay mixed; conditioning on its realized value
+  would change the initial law. Version 1 is preserved.
+- **NFT27:** the inherited actual-row single-frequency time average
+  extends through bounded Feynman–Kac weights and the full terminal
+  ground factor. It excludes spatial Riesz digits from one frequency
+  library with summable negative power, even with arbitrary time routing.
+  Dense libraries and generic complex Fourier structure remain open.
+- **FPJ27:** at a literal product receiver, the complete joint focal
+  generator and jump square are bounded by the affine residual,
+  uniformly in added observation noise and focal age. Both the paired
+  small marks and the full receiving tails are paid. This does not
+  transfer the product prior to its correlated ordinary parent.
+- **PHE27 v2:** source focal-horizon risk is exactly a Student extension
+  with the correct changed affine feature. Its derivative squares and
+  endpoint faces are explicit without a global second spatial moment.
+  The ordinary recent balance retains its original-parent current,
+  product refit and both horizon faces. The small-h clock still loses
+  the positive macroscopic source face.
+- **SFM27/PFM27/MAF27:** bounded genuine velocity tests exclude specified
+  stationary, moving opposite-phase, and moving affine-frame codes.
+  PFM/MAF require positivity of the FULL phase-rotated Fourier velocity
+  measure, with the stated comparison. The actual full natural row,
+  frame acceleration and any required moments are retained.
+- **FMD27:** the missing imaginary/signed Fourier-measure terms have an
+  exact physical ledger. A general native color graph does not supply
+  the positivity premise of the preceding exclusions.
+- **AEF27/REB27:** all-row product-edge slope forcing and the exact reset
+  work/explained-risk identity are checked. They give no positive-age
+  derivative propagation or uncharged extra damping.
+- **RCD27:** actual all-reset descendants have fixed-age Lp domination by
+  ordinary occupation. Normalized recent ages retain the h^(1-p) loss.
+  Actual Palm continuations, not an invented phase Markov kernel, are
+  required for a nonunique path representation.
+- **GHC27/FRT27/KTO27/MTO27:** the ground comparison is checked; fast
+  resets still need a terminal strong trace. Whole-time Borel transfer
+  from small path error also fails in the weaker drift and atomic
+  martingale classes. These are method diagnostics, not stable-row
+  occupation counterexamples or violations of the classical target.
+
+The earlier PCM/BAM/corrected CND v2, PJD/PJF, SEE/BND/SPB, APF and
+RJF results remain valid at their reviewed scopes. The original
+Student tail-power versus logarithmic fine-risk loss remains open.
+Exact source and audit hashes are in the current SOURCE_INDEX.
+
+## Current load-bearing obligations
+
+1. Exclude the two positive spatially segregated colors in the actual
+   CWG/NRS common-row law. Representation and reset receiving identities
+   are now available; general Borel communication is not.
+2. Pay the COMPLETE ordinary focal current minus the literal receiving
+   refit. FPJ/PHE are source-side estimates. The active calculation
+   isolates the small-mark state/coefficient correlation; it must be
+   paid on the actual ordinary parent.
+3. Remove the positive-Fourier-measure premise in the code tests, using
+   an actual native relative-risk or common frequency-block estimate.
+   Per-frequency decay and marginal small balls alone do not do this.
+4. Retain the exact Student normal boundary flux, source chronology,
+   mixed fresh receiver, full tails and fixed-dimensional limiting order.
+   Any complete candidate still needs a whole-target classical audit.
+
+Research continues after this milestone. No elapsed-time boundary or
+complete resolution is being declared here.
+
+## Historical snapshots below
+
+The newest milestone controls current status; earlier snapshots keep their original scopes.
+
 # Second mathematical milestone — 17 November 2026
 
 **Target v1 UNRESOLVED. The authorized ten-hour window remains ACTIVE.**

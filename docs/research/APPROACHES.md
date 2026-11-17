@@ -1,3 +1,37 @@
+# Current route decisions — 17 November milestone three
+
+The exact unrestricted target remains unresolved.
+
+- Use the checked CWG -> NRS -> RGL chain to work with actual common-row
+  colored paths and genuine marked receiver births. Keep the eta velocity
+  mixed when applying product-start theorems. Do not add Markov uniqueness.
+- Continue the ordinary focal current/refit calculation. FPJ gives a
+  complete product-prior clock and PHE gives its source horizon energy;
+  neither changes the prior of the ordinary current. Very small source
+  ages retain an adverse 1/h clock and lose the macroscopic coarse face.
+- NFT gives natural-law Fourier time averaging with full ground weights.
+  PFM/MAF exclude specified positive Fourier-measure code architectures,
+  including moving frames at the stated geometric cost. A generic native
+  color graph does not give that positivity. Work on FMD's exact complex
+  correction or a common frequency block, not a renamed sparse sum.
+- The stationary paired-phase product fails an exact bounded moment
+  test (SFM). No Galerkin or artificial periodic-velocity law is needed.
+- Retain PJD/PJF's damping payment and SEE/BND's actual lower-noise flux.
+  Do not replace the Student tail power by its logarithmic fine gain.
+- KTO/MTO rule out a weak-to-Borel inference under only upper path-error
+  bounds. Their missing time/mark structure is material; the actual
+  stable law must be used in any positive transfer proof.
+- PSH/RMG already supply the singular-occupation hyperplane reduction.
+  NRS marks the actual resets, but the Borel normal field still has no
+  free right trace there. RCD's shrinking-age factor does not fix that.
+- Existing finite-factorization entropy and local ABP theorems keep their
+  additional coefficient-information premises. No arbitrary-mark closure
+  is obtained by an independent-mark/physical-mark diagonal substitution.
+
+## Historical route ledger below
+
+Earlier proofs and failed probes remain preserved at their original scope.
+
 # Current route decisions — 17 November milestone two
 
 The exact target remains unresolved.

@@ -1,11 +1,10 @@
 # Source index — 17 November 2026 morning continuation
 
 Exact target v1 UNRESOLVED. Fixed active window: 08:04:46–18:04:46 UTC.
-First publication: d4aceb26772b78990e437fdadfaac641ce2250bd.
-CHECKED means a scoped internal written reconstruction at the exact source
-bytes, not formal verification or target certification. Candidate premises
-and open obligations remain in their complete proofs. Historical index from
-the first publication is preserved under versions/SOURCE_INDEX_publication_01.md.
+Latest verified publication before this snapshot: 7fcd89b0e2cd8f8128ed412c77cb312838d19de8.
+CHECKED means scoped internal written reconstruction at the exact source bytes,
+not formal verification or target certification. Every extra premise remains
+part of its theorem. Earlier publication indexes are preserved in versions/.
 
 ## RJC27 — CHECKED
 
@@ -247,13 +246,229 @@ AUDIT: `audits/joint_current_audit_student_boundary_fractional_energy.md`, blob 
 
 READ_NEXT: complete hypotheses, proof and limitations before reuse.
 
-## Additional working note — CANDIDATE
+## GHC27 — CHECKED
 
 FILE: `research/2026-11-17-morning-continuation/notes/alternative_uniform_short_time_ground_hellinger_comparison.md`
 
 SOURCE_HASH: `8c9abb0ca55891f7939345b1d1786cb199bdbc34`
 
-SUMMARY: New working note; inspect its exact statement and obtain matching review before reliance.
+SUMMARY: Uniform full-path short-time Hellinger comparison between original and natural rows, with canonical drift and complete receiving tails. Truncated specialization retains its r^(2-sigma) rate.
+
+AUDIT: `audits/audit_pressure_uniform_ground_hellinger_comparison.md`, blob `94b4d30d3b635263b8fe4dddcf279e5b53cc6a2d`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## FPJ27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_focal_product_affine_joint_collision_bound.md`
+
+SOURCE_HASH: `b9630431778c020f42ee5431834aa3d320eb7bf6`
+
+SUMMARY: At a literal product receiver, complete joint focal generator and jump square are controlled by affine residual, uniformly in noise and focal age. Ordinary-prior transfer remains open.
+
+AUDIT: `audits/root_audit_focal_product_joint_collision.md`, blob `5f842bdcaf417b386aaa92553fbfe13bb061916f`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## AEF27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_all_row_product_edge_slope_forcing.md`
+
+SOURCE_HASH: `97a50ec115474ca59abfadb841f097d490a2ad16`
+
+SUMMARY: All-row product-edge slope derivative equals the negative spatial color gradient plus a bounded binary force correction. Instantaneous trace scope only.
+
+AUDIT: `audits/joint_current_audit_edge_forcing_and_reset_explained_work.md`, blob `7b31587787bf99df5a12e0a763d5d18d885383a3`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## REB27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_reset_work_controls_explained_risk.md`
+
+SOURCE_HASH: `fc6561c49358e3267b8621de742058f903e88f59`
+
+SUMMARY: Exact reset work controls explained Brier risk and both affine receiving terms; no width loss or duplicate damping is introduced.
+
+AUDIT: `audits/joint_current_audit_edge_forcing_and_reset_explained_work.md`, blob `7b31587787bf99df5a12e0a763d5d18d885383a3`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## KTO27 — CHECKED — METHOD DIAGNOSTIC
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_kinematic_time_occupation_closeness_obstruction.md`
+
+SOURCE_HASH: `09491fafbf9cae7c863b6413176e831b02d0ec7a`
+
+SUMMARY: Smooth receiver and arbitrarily small bounded acceleration/path error do not transfer one fixed Borel spacetime occupation test. No elliptic jump row is present.
+
+AUDIT: `audits/root_audit_kinematic_and_martingale_occupation_diagnostics.md`, blob `12198df6d6700e07fc1ad8b5b84bedb77fee1a0e`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## MTO27 — CHECKED — METHOD DIAGNOSTIC
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_martingale_time_occupation_rounding_diagnostic.md`
+
+SOURCE_HASH: `ef88c5fd88e088445c48ad8ad20eb84eb1c92e64`
+
+SUMMARY: A true zero-drift martingale rounding construction has small bracket and the same full-time Borel-transfer failure. Its predictable atomic, non-even marks exclude the actual stable class.
+
+AUDIT: `audits/root_audit_kinematic_and_martingale_occupation_diagnostics.md`, blob `12198df6d6700e07fc1ad8b5b84bedb77fee1a0e`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## FRT27 — CHECKED — TERMINAL DIAGNOSTIC
+
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_fast_reset_focal_torus_trace_obstruction.md`
+
+SOURCE_HASH: `1bfb6880a743e0107812aaa3e5eb2c46d694ee79`
+
+SUMMARY: Fast-reset Brownian weak convergence can retain an order-one focal terminal TV defect. No whole-time occupation or native target counterexample is asserted.
+
+AUDIT: `audits/audit_pressure_fast_reset_focal_terminal_trace.md`, blob `ba973ff26f02d87f1267f7e7b2f706a396ed414c`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## RCD27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_reset_descendant_count_domination.md`
+
+SOURCE_HASH: `634b1630e799b271a25884eb21637f2e7f4821bb`
+
+SUMMARY: Actual all-reset descendants have fixed-age Lp domination by ordinary occupation. Normalized recent ages retain h^(1-p) loss; actual Palm continuation is needed without a Markov property.
+
+AUDIT: `audits/root_audit_counted_reset_descendants.md`, blob `3eb0fde6e87da38a19a2c74b6cac3741839f3e94`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## SFM27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_stationary_natural_flux_and_paired_phase_obstruction.md`
+
+SOURCE_HASH: `a1c899ff447bc315c504a12085d91cd1f0544b0b`
+
+SUMMARY: Scalar stationary full-natural spatial marginals are absolutely continuous; an exact bounded moment excludes the specified paired-phase product cascade at fixed ellipticity.
+
+AUDIT: `audits/root_audit_stationary_flux_and_paired_phases.md`, blob `8b21ec3e8f81c930f3a5062b9579c79cbc112d5f`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## PFM27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_positive_fourier_velocity_measure_kinetic_bound.md`
+
+SOURCE_HASH: `9fcdd85a97f805e670c945fbc02c61395c7ac308`
+
+SUMMARY: Positive phase-rotated Fourier velocity measures obey a bounded kinetic moment constraint; excludes moving opposite-phase prefixes without an acceleration loss, under its exact positivity premise.
+
+AUDIT: `audits/alternative_audit_positive_fourier_velocity_measure.md`, blob `7e1ce017bc4b59ef5a9839bd1750ff13ce6fec32`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## PHE27 v2 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_product_focal_horizon_extension_and_direct_integral.md`
+
+SOURCE_HASH: `d2c00644fa2785ecb6699be08b630053ccec6c9e`
+
+SUMMARY: Exact product-source focal-horizon Student extension, covariant energy and endpoints without global X^2. Ordinary direct-integral source/current/refit and both faces remain explicit.
+
+AUDIT: `audits/joint_current_audit_product_focal_horizon_extension.md`, blob `1a06a85952e9161b75ef2435bdad109fb7e02783`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## FMD27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_fourier_phase_defect_and_robust_product_obstruction.md`
+
+SOURCE_HASH: `11759dc99ca0034c3011ae20ff501be28ac3d15e`
+
+SUMMARY: Exact signed/imaginary Fourier-measure defect ledger and robust TV correction requirement for protected phase products; generic native positivity is not assumed.
+
+AUDIT: `audits/alternative_audit_fourier_phase_defect.md`, blob `0f768d37ad17823614a21e8cbea2a4ef6d6eb8e4`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## VFM27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_vector_frequency_positive_measure_corollary.md`
+
+SOURCE_HASH: `94f29e8c4967456e40bf5ef101cf19571ffa88c7`
+
+SUMMARY: PFM extends to full spatial torus vector frequencies and strongly dissociated opposite-phase vectors, with full real velocity and unchanged positivity restriction.
+
+AUDIT: `audits/alternative_audit_vector_positive_fourier_measure.md`, blob `9e99fc2955babdd9332cb65ae737a6742fe7e890`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## NFT27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_natural_fourier_time_average_and_sparse_codes.md`
+
+SOURCE_HASH: `eba4f32ad60b65acebe548f480efabd357f5a9a5`
+
+SUMMARY: Actual-row Fourier time averaging passes through terminal ground factors and bounded Feynman-Kac weights. Excludes a sparse prescribed spatial frequency library with unrestricted time routing, not a full shell.
+
+AUDIT: `audits/root_audit_natural_fourier_time_average.md`, blob `434352b343aa6745e027b2d84fc4089531ff1cf7`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## NRS27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/root_natural_forward_superposition_and_marked_resets.md`
+
+SOURCE_HASH: `583ed9a90d7b500a2c45f8335e213ff59512fdad`
+
+SUMMARY: Published nonlocal superposition plus full natural growth checks realize CWG marginals as actual colored paths with a genuine marked eta reset and Palm graph. No Markov uniqueness.
+
+AUDIT: `audits/audit_pressure_natural_superposition_and_marked_resets.md`, blob `35e369ff7e94de1c1519fc24af17962988b0190a`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## RGL27 v2 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/root_reciprocal_ground_change_for_actual_natural_laws.md`
+
+SOURCE_HASH: `b3b40494fff2b22ac458bd0d1bffb3608d5ab0ff`
+
+SUMMARY: Direct full-natural Lyapunov and stopped UI justify reciprocal ground change for arbitrary actual product-born laws, making NML/NFT applicable to NRS Palm continuations with fresh eta kept mixed.
+
+AUDIT: `audits/audit_pressure_reciprocal_ground_change.md`, blob `318e43b9855373cfc3e5077d3afd7f9640ff094b`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## MAF27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/audit_pressure_moving_affine_frame_positive_fourier_bound.md`
+
+SOURCE_HASH: `300a2163a09c6b73057efd9ebd28e7048861f064`
+
+SUMMARY: Positive Fourier velocity measure in a moving affine frame obeys an explicit acceleration/moment bound. Scalar affine-in-time dilation is moment free; positivity remains an extra premise.
+
+AUDIT: `audits/root_audit_moving_affine_fourier_frame.md`, blob `3961cb5a15c143c749f75af7654bb4dde0e7fb8f`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## PSF27 — CHECKED
+
+FILE: `research/2026-11-17-morning-continuation/notes/alternative_positive_fourier_submeasure_decay_from_native_small_balls.md`
+
+SOURCE_HASH: `8c9710c09b76c2cca3ea147c1394f57ec44c30e2`
+
+SUMMARY: A positive phase-rotated Fourier velocity submeasure obeys a native positive-age power bound without a lower measure comparison, using weighted full-row rational-test cost. Positivity remains an extra hypothesis.
+
+AUDIT: `audits/joint_current_audit_positive_fourier_submeasure_decay.md`, blob `ae1b11b14d5fca15a4ef676f7b96c452288395ae`.
+
+READ_NEXT: complete hypotheses, proof and limitations before reuse.
+
+## Additional working note — CANDIDATE
+
+FILE: `research/2026-11-17-morning-continuation/notes/joint_current_native_bit_positive_fourier_sum_and_short_age_test.md`
+
+SOURCE_HASH: `39a1ff4cade45301f1fdc73e7da96d0ac794f923`
+
+SUMMARY: Working note; inspect its exact statement and matching review before reliance.
 
 ## Additional working note — CANDIDATE
 
@@ -261,61 +476,83 @@ FILE: `research/2026-11-17-morning-continuation/notes/joint_current_slope_energy
 
 SOURCE_HASH: `c1103082c64ba4432f4ee80f33c51c903dff647b`
 
-SUMMARY: New working note; inspect its exact statement and obtain matching review before reliance.
+SUMMARY: Working note; inspect its exact statement and matching review before reliance.
 
-## Amendments and preserved versions
+## Corrections and preserved versions
 
-CND27 v1 had an unsupported compact first-source spatial support/high spatial
-moment assertion. Its scoped audit records GAP_FOUND. Version 2 repairs it
-using the actual low-order spatial tightness. BAM independently removes that
-spatial premise from the conditional velocity-moment interface.
-CCA27 v2 extends v1 using weak spatial tightness; its OGC corollary is not
-broadened. CWG27 v2 explicitly retains both native color mass bounds.
+CND27 v1 had an unsupported compact-source/high-spatial-moment assertion;
+v2 repairs it using the actual low-order spatial tightness, while BAM removes
+the spatial moment premise from its conditional velocity estimate.
+CCA27 v2 keeps its restricted OGC corollary. CWG27 v2 retains both color masses.
+PHE27 v2 corrects the focal integrating-factor prose. RGL27 v2 explicitly
+keeps the fresh eta receiver mixed at a Palm birth. Prior bytes are preserved.
 
+- `versions/README_publication_02.md`: `aed1226904c088d1183bfa31c3d5a530a3c410c5`
 - `versions/SOURCE_INDEX_publication_01.md`: `95ce9f2c056a8ac40e67895a94df47e66c666b25`
+- `versions/SOURCE_INDEX_publication_02.md`: `f6f83c8035cc2a51ffad03eff71c079d3ea41a30`
 - `versions/alternative_compact_core_affine_risk_and_improved_clock_v1.md`: `f88bee9d488a9030eff7947e557bec39240f2a27`
 - `versions/alternative_fixed_dimension_cylindrical_decoder_and_native_weights_v1.md`: `a64fda4bf5d813f7ed95939d765c8e61668fed9f`
+- `versions/alternative_product_focal_horizon_extension_and_direct_integral_v1.md`: `0cec230d7a01bd7699f50a34d4c7ce0f3e40774f`
+- `versions/checkpoint_publication_02.md`: `d2c35f96222a46c347d370a59e22a1ef7690403f`
+- `versions/root_reciprocal_ground_change_for_actual_natural_laws_v1.md`: `e1fc2dd881ab5f31eda6ac8d970655afa76ab49e`
 - `versions/root_retained_time_color_graph_and_common_forward_limit_v1.md`: `f1dfc302f9e48f15894f124e161e9d0029a0be6d`
+- `versions/window_README_publication_02.md`: `3beba287bf96180945e674c72eedf9cf1ada8271`
 
 ## Exact review records
 
+- `audits/alternative_audit_fourier_phase_defect.md`: `0f768d37ad17823614a21e8cbea2a4ef6d6eb8e4`
 - `audits/alternative_audit_original_color_fixed_noise_clocks.md`: `9065ae0513aff667083639dc1520e19e23d29138`
+- `audits/alternative_audit_positive_fourier_velocity_measure.md`: `7e1ce017bc4b59ef5a9839bd1750ff13ce6fec32`
 - `audits/alternative_audit_student_extension_energy_and_boundary_flux.md`: `abbf4f54dc84609d9effa4ccba49910e02face23`
+- `audits/alternative_audit_vector_positive_fourier_measure.md`: `9e99fc2955babdd9332cb65ae737a6742fe7e890`
 - `audits/audit_pressure_compact_core_affine_risk.md`: `e0950d42e0eb4f332821a80fb8e5117334765bca`
 - `audits/audit_pressure_compact_core_affine_risk_v2.md`: `4b1eba595428c48364302aca32d16dd5cbed4a38`
 - `audits/audit_pressure_cylindrical_decoder_native_weights.md`: `340a23de3dc46c72e3e46ea0f9f759c770cf6196`
+- `audits/audit_pressure_fast_reset_focal_terminal_trace.md`: `ba973ff26f02d87f1267f7e7b2f706a396ed414c`
 - `audits/audit_pressure_full_velocity_partial_student_observation.md`: `26a36a328564392266915ebf0b8a28215e1c4edf`
+- `audits/audit_pressure_natural_superposition_and_marked_resets.md`: `35e369ff7e94de1c1519fc24af17962988b0190a`
 - `audits/audit_pressure_ordinary_damping_refinement.md`: `f13ab04ab17cf4875ef282c05bb61a6600976b58`
 - `audits/audit_pressure_paid_bessel_supersolution.md`: `6a756cde979a437983154eacf2521a109b31826d`
+- `audits/audit_pressure_reciprocal_ground_change.md`: `318e43b9855373cfc3e5077d3afd7f9640ff094b`
 - `audits/audit_pressure_reset_likelihood_threshold.md`: `379fad08c574936dcd9d196d943ce347dd95b803`
 - `audits/audit_pressure_slope_forcing_and_unspent_scores.md`: `3d2a430c281c74558b38cb3eedb8066591867a43`
+- `audits/audit_pressure_uniform_ground_hellinger_comparison.md`: `94b4d30d3b635263b8fe4dddcf279e5b53cc6a2d`
 - `audits/joint_current_audit_aged_product_focal_affine_face.md`: `e8c39ef8f0659436538e6d47f4e08a8bdb534405`
 - `audits/joint_current_audit_birth_anchored_conditional_moments.md`: `7bc801d06f57612f696222136afe48060b54a769`
+- `audits/joint_current_audit_edge_forcing_and_reset_explained_work.md`: `7b31587787bf99df5a12e0a763d5d18d885383a3`
 - `audits/joint_current_audit_partial_observation_color_pressure.md`: `6278d683e1fcb58a0619fdffe9178314312268c6`
+- `audits/joint_current_audit_positive_fourier_submeasure_decay.md`: `ae1b11b14d5fca15a4ef676f7b96c452288395ae`
+- `audits/joint_current_audit_product_focal_horizon_extension.md`: `1a06a85952e9161b75ef2435bdad109fb7e02783`
 - `audits/joint_current_audit_projected_pressure_paid_schedule.md`: `1c62ee27187f7038f0d1441e3667b29056677b1a`
 - `audits/joint_current_audit_retained_time_color_graph_forward_limit.md`: `0732155593317a73bc6a50ae9f63c633e2582fcd`
 - `audits/joint_current_audit_student_boundary_fractional_energy.md`: `0e6cb20c69fba0635da1f7ff0f59237a4111f974`
+- `audits/root_audit_counted_reset_descendants.md`: `3eb0fde6e87da38a19a2c74b6cac3741839f3e94`
+- `audits/root_audit_focal_product_joint_collision.md`: `5f842bdcaf417b386aaa92553fbfe13bb061916f`
 - `audits/root_audit_full_feature_paid_pressure.md`: `d0ab9dae995ec233b010591edb5b1a22cc991a38`
+- `audits/root_audit_kinematic_and_martingale_occupation_diagnostics.md`: `12198df6d6700e07fc1ad8b5b84bedb77fee1a0e`
+- `audits/root_audit_moving_affine_fourier_frame.md`: `3961cb5a15c143c749f75af7654bb4dde0e7fb8f`
+- `audits/root_audit_natural_fourier_time_average.md`: `434352b343aa6745e027b2d84fc4089531ff1cf7`
 - `audits/root_audit_remote_reward_full_profile.md`: `7a80a25ba33689192c7fb1a48ec9ff91e9054a57`
 - `audits/root_audit_remote_reward_joint_current_decay.md`: `2e1831c5d98eb4324451c4364e257d110c65f3ba`
+- `audits/root_audit_stationary_flux_and_paired_phases.md`: `8b21ec3e8f81c930f3a5062b9579c79cbc112d5f`
 - `audits/root_audit_student_profile_hierarchy.md`: `5b06d34078bec2600baf62a81100f639fd6aae2a`
 - `audits/root_audit_student_scale_and_projected_pressure.md`: `4e1d3970f82e3b44fc8ff214954f61713124704d`
 
-## Navigation and publication receipt at this snapshot
+## Navigation and receipts at this snapshot
 
-- `README.md`: `aed1226904c088d1183bfa31c3d5a530a3c410c5`
-- `SUMMARY.md`: `6371200055053f8e0329f10f0a4021d8b000c61a`
-- `checkpoint.md`: `d2c35f96222a46c347d370a59e22a1ef7690403f`
-- `docs/research/CURRENT_STATE.md`: `5432f858d2bb3a90353a514315120cf314c55422`
-- `docs/research/OPEN_PROBLEMS.md`: `82e9bf1e54d287109acdf5ae83577f22665b10dc`
-- `docs/research/APPROACHES.md`: `eb47336dffe8e761121be5dad87883f203c86332`
-- `research/2026-11-17-morning-continuation/README.md`: `3beba287bf96180945e674c72eedf9cf1ada8271`
+- `README.md`: `aa87fda4f4531cc07e33f40649e34e7a940dd11c`
+- `SUMMARY.md`: `049740c0d536d29873d34494a8c5c97353d49800`
+- `checkpoint.md`: `7dcf730aa2c6fac6a153e8ee1185f1cc6f37bda2`
+- `docs/research/CURRENT_STATE.md`: `d11e4bd7974e31807afdb53d9276a2e25fa00cc0`
+- `docs/research/OPEN_PROBLEMS.md`: `0e05545484cb538e6ec5fc011f3129143048d973`
+- `docs/research/APPROACHES.md`: `77a095638acbeb94c98f2f4bc84dc3ee7c07164a`
+- `research/2026-11-17-morning-continuation/README.md`: `7ad8c5e31dab90d5c1f097233b54b1a72aa0eb4b`
 - `research/2026-11-17-morning-continuation/outputs/publication_01_receipt.json`: `601b777951cbdf5160785cd9d161debe7cd92ca2`
+- `research/2026-11-17-morning-continuation/outputs/publication_02_receipt.json`: `6f6b8d640a99233042421dcb093cd96ce888165e`
 
-## Inherited sources
+## Inherited sources and target
 
-The initial source index and the preserved first-publication index list
-the exact inherited dependencies. Every new proof and review above names
-the precise additional sources it read. The authoritative target remains
-launch_message.txt (524f80602f92cc3a7529e4dff5a6d3a849de0c50) and its exact
-TARGET.md copy (7cec0ec9965a2ec783f4c80b2af915ee29632f24).
+Each proof and review names its precise inherited inputs. The initial and
+earlier publication indexes retain their source snapshots. The complete
+authority remains launch_message.txt (524f80602f92cc3a7529e4dff5a6d3a849de0c50)
+and its exact TARGET.md copy (7cec0ec9965a2ec783f4c80b2af915ee29632f24).
