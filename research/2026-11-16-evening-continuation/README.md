@@ -82,3 +82,17 @@ prospective. Seventh publication was verified at c933921e57a3a074aa6ffa73857fbed
 (7,285 paths), receipt outputs/publication_07.json. Eighth publication is
 pending at these bytes. Observed clock 01:54:10 UTC, elapsed 6:15:03.
 Research remains active until the fixed 05:39:07 UTC deadline.
+
+
+Ninth milestone: JKS/CLF retain full ordinary sources with paid actual
+postbirth exits and the explicit fence-birth sink. RGC/ISC/TIS provide
+all-power, all-mark signed information sectors; CTE computes the exact
+Cauchy triangular constant and critical 4rho^2/tau clock. AIG excludes a
+generic adjacent-copy-gap replacement. RSO separates a favorable product-
+observation self-reset from its unpaid transport, and supplies an actual
+positive-age adverse focal-copy source with nonnative fidelity. Eight
+notes have separate scoped audits. Eighth publication was verified at
+a86842ad9c5b2a93f59336ff5e57702107d2fd8d (7,305 paths), receipt
+outputs/publication_08.json. Ninth publication is pending at these bytes.
+Observed clock 02:34:37 UTC, elapsed 6:55:30. Research remains active to
+the fixed 05:39:07 UTC deadline; the exact target is unresolved.

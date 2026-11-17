@@ -1,3 +1,80 @@
+# Ninth evening milestone — 17 November 2026
+
+Target v1 remains **UNRESOLVED**, with fixed deadline **05:39:07 UTC**.
+Eight bundles are pushed and verified through
+`a86842ad9c5b2a93f59336ff5e57702107d2fd8d`, all 7,305 paths checked.
+Observed preservation clock: **02:34:37 UTC**, elapsed **6:55:30**.
+This is an active research checkpoint, not an end-of-window claim.
+
+JKS and CLF bypass the need to estimate a fresh instantaneous crossing
+hazard. They stop the SAME actual paths strictly after each original or
+true-reset birth. Conditional Doob pays the entire exit probability by
+birth fidelity. JKS kills fixed-gap jumps; CLF records one common level
+component and also kills continuous boundary exits, overshoots and
+threshold births. The recent killed law retains the FULL ordinary
+literal source, the full generator, and a positive receiving exit measure.
+Writing the full source in CLF requires an explicit birth-on-fence sink.
+Integrated removed population costs O(delta), while its pointwise loss
+and total exit cost O(delta/h). Native faces survive. A surviving row,
+however, has deleted exactly the transitions needed for communication;
+its lower bound is not inherited. The full-row small-exit theorem remains
+an additional obligation.
+
+RGC proves a sharp power-gap covariance estimate under one common prior
+and kernel. Its finite-channel current retains the physical mark mass,
+and its Shannon normalization supplies no small parameter. ISC removes
+the divergent small-mark cost by exact increment-even midpoint
+cancellation, then uses a positive Stieltjes representation for every
+power between one and two. A separate argument retains the complete
+natural row, tempered copy, ground corrections and incoming tails.
+An immutable label must be measurable at birth, or the common row must
+hold explicitly in its enlarged filtration; an arbitrary future label
+does not satisfy this hypothesis.
+
+TIS sharpens the original bounded-row argument using the arithmetic
+endpoint weight and triangular kernel distance. Its complete receiving
+tail bound permits a midpoint copy even if the algebraic separated row
+is signed. The clock is C_d,sigma rho^2/tau, rho=(Lambda-lambda)/
+(Lambda+lambda), with retained dissipation. CTE computes the exact
+one-dimensional Cauchy triangular integral. Its best uniform kernel
+coefficient is 1/(2a); an exact negative midpoint subtraction yields
+the clock 4rho^2/tau, or 4rho^2/[(1-chi)^2 tau] with chi a0 dissipation
+reserved. An independent audit reconstructs all constants, the directed
+power transfer, and exact source and receiving-sink signs. Symbolic and
+high-precision checks corroborate the analytic integral. The final
+sector coefficient is not asserted sharp. Every nonzero such clock
+still has finite reciprocal amplification integral and does not close
+the native overlap argument.
+
+AIG proves why replacing the full latent deficit by an adjacent-copy
+gap is false in general. A balanced annular actual common row transfers
+a hidden high mode into a tiny low mode. At a genuine kinetic X-only
+initial snapshot its adverse current is linear in the low amplitude,
+while the adjacent gap is quadratic. Both physical signs, the true copy
+term and a binary version are explicit. The full hidden gap remains
+positive; this is not a native future-fidelity counterexample.
+
+RSO gives the exact favorable all-power self-reset source for independent
+raw-position/raw-velocity observations. It retains a genuine kinetic
+transport covariance. A separate fixed positive-age calculation under
+one actual q=1 natural law, a genuine Student product start and its true
+reset subchannel shows that a focal kinetic observation can have strictly
+positive reverse source, including current-predictor refitting. Its
+immutable coin has an explicit nonvanishing future-fidelity defect.
+Thus native chronology may still improve the combined current/source,
+but ordinary self-reset alone does not supply that improvement.
+
+Eight frozen notes have separate scoped written reviews. The older RTC,
+ST and planar PSH results already settle static one-active-coordinate
+geometry, while NTC controls a current color along a path rather than an
+Eulerian moving classifier. FPI/BFT's positive moment-tensor occupation
+route still needs exact conditional velocity spread; its general premise
+is not inferred from a recent product approximation against smooth tests.
+Next work concerns the combined SAME-field live current, reset transport,
+and common-level small-exit communication. Research continues.
+
+---
+
 # Eighth evening milestone — 17 November 2026
 
 Target v1 remains **UNRESOLVED**, with fixed deadline **05:39:07 UTC**.

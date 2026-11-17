@@ -1350,3 +1350,78 @@ READ_NEXT: The exact hypotheses, current predictor/source conventions, and final
 - [outputs/publication_07.json](outputs/publication_07.json), `ba87d757ec04acaab522e4137ecfec50b1a958ff`.
 
 MPT v2 corrects discovery provenance: SMT already supplies the actual stable-copy multiscale obstruction. The older AVS/HPS chain also already gives pure PHASE occupation singularity from smooth product sources; any remaining occupation proposal must concern actual X-time only. PFC requires an explicit mixed carrier density, excluded generically by MCE/RVP; marginal velocity Frostman control alone does not supply it. Complete relevant sources were reread, not silently promoted to target theorems. CHECKED means scoped written internal review.
+
+## Ninth milestone — stopped sources and full-mark information sectors
+
+### JKS26 — CHECKED at the stated scope
+FILE: [notes/native_actual_postbirth_crossing_kill_and_unchanged_source.md](notes/native_actual_postbirth_crossing_kill_and_unchanged_source.md)
+SOURCE_HASH: `4b2627d457b89d21a0e9c49580a8a56ea305fada`
+SUMMARY: Kill separated crossings strictly after each original or true-reset birth. Conditional Doob pays the complete exit probability by birth fidelity. The killed recent law retains the FULL ordinary literal source and full original generator with a receiving sink; integrated removed mass is O(delta), pointwise mass and total exit are O(delta/h). The birth jump is not tested and each later reset starts a new experiment. Residual killed rows lose their lower bound; communication remains open.
+REVIEW: [audits/root_audit_actual_postbirth_crossing_kill.md](audits/root_audit_actual_postbirth_crossing_kill.md), `2b35cc173357f0d7836907c620ab9a5b62f25f2d`.
+
+READ_NEXT: Exact common-law, label, source, and original-versus-natural-row hypotheses.
+
+### CLF26 v2 — CHECKED at the stated scope
+FILE: [notes/native_common_level_fence_and_full_generator_exit_measure.md](notes/native_common_level_fence_and_full_generator_exit_measure.md)
+SOURCE_HASH: `6f65e33509a6873d008e67857737e565f2413e71`
+SUMMARY: One threshold records the birth component independently of the immutable bit. Direct-sum killing includes continuous boundary exits, jump overshoots and threshold births. The full-source equation retains the explicit h^-1 threshold-birth sink and true receiving exit measure. Native faces survive with paid loss. The surviving component cannot inherit full-row communication.
+REVIEW: [audits/root_audit_common_level_fence_and_birth_sink.md](audits/root_audit_common_level_fence_and_birth_sink.md), `76c806d60772acd1b791ccf3aa19717bfac4f7ca`.
+
+READ_NEXT: Exact common-law, label, source, and original-versus-natural-row hypotheses.
+
+### RGC26 — CHECKED at the stated scope
+FILE: [notes/fourier_common_kernel_posterior_renyi_gap_and_mark_cost.md](notes/fourier_common_kernel_posterior_renyi_gap_and_mark_cost.md)
+SOURCE_HASH: `5e4bb67488e2cd36187ecfe573ed54564cb0def0`
+SUMMARY: Sharp common-prior power-gap covariance inequality for 1<gamma<=2, with constant R^2/[2gamma(gamma-1)], and exact finite-channel relative-square current. The Shannon normalization cancels a putative small parameter. Finite-channel mark mass diverges as the lower cutoff vanishes; ordinary count weights are not deterministically capped.
+REVIEW: [audits/challenge_audit_common_kernel_renyi_gap_and_mark_cost.md](audits/challenge_audit_common_kernel_renyi_gap_and_mark_cost.md), `fdccaeebd0e70a98341459e8ac8b890ed58dada1`.
+
+READ_NEXT: Exact common-law, label, source, and original-versus-natural-row hypotheses.
+
+### ISC26 v2 — CHECKED at the stated scope
+FILE: [notes/fourier_increment_weighted_common_information_sector_and_reverse_age_source.md](notes/fourier_increment_weighted_common_information_sector_and_reverse_age_source.md)
+SOURCE_HASH: `ab9184e622f2b62cfdedd174beec4cf1219866db`
+SUMMARY: Exact signed midpoint cancellation pays ALL original physical marks by a common information gap with C/tau clock. Positive Stieltjes transfer gives all powers with directed Bregman dissipation and uniform constants. A separate tempered-copy proof retains the full natural ground row and its odd/receiving corrections. Birth measurability or the common row in the enlarged label filtration is explicit. Literal reverse source remains unsigned.
+REVIEW: [audits/root_audit_full_mark_common_information_sector.md](audits/root_audit_full_mark_common_information_sector.md), `710dc42273d1aadce0b1d0ae01eee62e5272f9be`.
+
+READ_NEXT: Exact common-law, label, source, and original-versus-natural-row hypotheses.
+
+### TIS26 — CHECKED at the stated scope
+FILE: [notes/fourier_triangular_kernel_sector_and_midpoint_copy.md](notes/fourier_triangular_kernel_sector_and_midpoint_copy.md)
+SOURCE_HASH: `e0622fac3edaf66500416abf328696e2f42397ea`
+SUMMARY: Full receiving-tail triangular stable-kernel bound and exact posterior pair sector allow copy intensity (lambda+Lambda)/4. The separated effective row may be signed algebraically. For the original bounded even row the clock is C_d,sigma ((Lambda-lambda)/(Lambda+lambda))^2/tau, with retained dissipation. This is not a natural-row transfer or an integrable clock.
+REVIEW: [audits/root_audit_triangular_kernel_midpoint_sector.md](audits/root_audit_triangular_kernel_midpoint_sector.md), `b6160c4f32aa0961d3d6fbaad4d85a269ebfbf11`.
+
+READ_NEXT: Exact common-law, label, source, and original-versus-natural-row hypotheses.
+
+### CTE26 — CHECKED at the stated scope
+FILE: [notes/root_exact_cauchy_triangular_energy_and_midpoint_sector.md](notes/root_exact_cauchy_triangular_energy_and_midpoint_sector.md)
+SOURCE_HASH: `768bc5c678e68fee34aa5e6cd88f17f89bc75e0e`
+SUMMARY: Exact one-dimensional Cauchy triangular energy has best uniform kernel coefficient 1/(2a), with a closed rational-integral formula. An exact midpoint subtraction yields an original-row sector clock 4rho^2/tau, or 4rho^2/[(1-chi)^2 tau] while retaining chi a0 dissipation. All powers and exact source/receiving sink signs are checked. The sector constant is not claimed sharp; even a coefficient below one does not close GAC.
+REVIEW: [audits/native_audit_exact_cauchy_triangular_energy_and_sector.md](audits/native_audit_exact_cauchy_triangular_energy_and_sector.md), `a01b7cd85723576eefa41a7ed1c890e0f9746cae`.
+
+READ_NEXT: Exact common-law, label, source, and original-versus-natural-row hypotheses.
+
+### AIG26 — CHECKED at the stated scope
+FILE: [notes/challenge_adjacent_copy_gap_cannot_pay_common_row_current.md](notes/challenge_adjacent_copy_gap_cannot_pay_common_row_current.md)
+SOURCE_HASH: `97051c776f2f73044f86725dcb18ff5b3b0f0a2a`
+SUMMARY: One actual balanced annular common row transfers a high mode into a tiny low mode. At an exact X-only kinetic initial snapshot the adverse current is linear in that low amplitude while the adjacent-copy information gap is quadratic; their ratio diverges at fixed contrast. Both physical signs and a binary lift are explicit. Full hidden information stays positive and native near-bit future fidelity is absent.
+REVIEW: [audits/fourier_audit_adjacent_copy_gap_common_row_current.md](audits/fourier_audit_adjacent_copy_gap_common_row_current.md), `7fe78d5c6d2f594b523356bdb00e1c39693cb72e`.
+
+READ_NEXT: Exact common-law, label, source, and original-versus-natural-row hypotheses.
+
+### RSO26 — CHECKED at the stated scope
+FILE: [notes/challenge_self_reset_information_sign_and_kinetic_copy_geometry.md](notes/challenge_self_reset_information_sign_and_kinetic_copy_geometry.md)
+SOURCE_HASH: `30a26c3672c65b569434d2a4b8c6d0b2179c816a`
+SUMMARY: The ordinary self-reset has an exact nonpositive all-power reverse source for independent raw-position/raw-velocity observations, with two Bregman terms. Its transport covariance remains. One actual q=1 natural law, genuine Student product start and true reset channel gives a strictly positive focal-copy reverse source at fixed positive age. Its immutable coin has a fixed fidelity defect, so this does not refute a native chronology-sensitive estimate.
+REVIEW: [audits/root_audit_self_reset_product_sign_and_focal_countercalibration.md](audits/root_audit_self_reset_product_sign_and_focal_countercalibration.md), `5068638d3fc6161ba375ec2ad9a6067acf91c4b3`.
+
+READ_NEXT: Exact common-law, label, source, and original-versus-natural-row hypotheses.
+
+### Frozen predecessor versions, exact kernel check and eighth publication
+- [versions/fourier_increment_weighted_common_information_sector_and_reverse_age_source_v1.md](versions/fourier_increment_weighted_common_information_sector_and_reverse_age_source_v1.md), `7758c0bf70b2484d99ac0278da584509ac0021f6`.
+- [versions/native_common_level_fence_and_full_generator_exit_measure_v1.md](versions/native_common_level_fence_and_full_generator_exit_measure_v1.md), `12f33727b741201085c5e61b69d6fd89b9d73773`.
+- [experiments/cauchy_triangular_energy_check.py](experiments/cauchy_triangular_energy_check.py), `e61131ad219fb544c45529d67a0bd5d898fc0b17`.
+- [outputs/cauchy_triangular_energy_check.json](outputs/cauchy_triangular_energy_check.json), `289b9c87e20cf750e1dddac046561a4ee5a1c804`.
+- [outputs/publication_08.json](outputs/publication_08.json), `e0794535d891c0f8f314e09ec3d3ef7b783ae7f8`.
+
+The Cauchy calculation is analytically proved and separately reconstructed; symbolic/numerical checks are corroboration only. ISC v2 makes birth measurability explicit; an arbitrary future label does not preserve a common row. CLF v2 retains overshoot and birth-on-fence precision. RTC/ST/planar PSH already settle static one-active-coordinate geometry; NTC is current-path color compactness, not Eulerian decoder compactness. TBC already supplies the binary critical clock; new full-mark centering, normalized contrast, exact constants, and complete source identities do not remove it. CHECKED means scoped written internal review.

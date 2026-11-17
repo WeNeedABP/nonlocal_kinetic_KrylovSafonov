@@ -1,0 +1,52 @@
+{
+  "purpose": "Corroborate CTE1--5, not substitute for the analytic proof.",
+  "normalization": "p_1(y)=1/[pi(1+y^2)], nu(dh)=dh/[pi h^2]",
+  "symbolic_partial_fraction_remainder": "0",
+  "precision_decimal_digits": 70,
+  "rows": [
+    {
+      "y": "0",
+      "triangular_energy": "0.065924135947381181619916034379170783631683891748348707645192023749",
+      "ratio_to_cauchy_density": "0.207106781186547524400844362104849039284835937688474036588339869",
+      "absolute_error_against_formula": "0.0"
+    },
+    {
+      "y": "0.5",
+      "triangular_energy": "0.059417845420974258687049938325738695159531601076437074199129141782",
+      "ratio_to_cauchy_density": "0.23333333333333333333333333333333333333333333333333333333333333333",
+      "absolute_error_against_formula": "5.65979942427e-73"
+    },
+    {
+      "y": "1",
+      "triangular_energy": "0.045944074618482670792610541526080786783115540030553387733280501691",
+      "ratio_to_cauchy_density": "0.28867513459481288225457439025097872782380087563506343800930116324",
+      "absolute_error_against_formula": "5.65979942427e-73"
+    },
+    {
+      "y": "2",
+      "triangular_energy": "0.024296571845918614344971838606523435183758270599076062030446647298",
+      "ratio_to_cauchy_density": "0.38164965809277260327324280249019637973219824935522233761442308558",
+      "absolute_error_against_formula": "0.0"
+    },
+    {
+      "y": "5",
+      "triangular_energy": "0.0057410908289400369124901741266890321566141798093861330674384471297",
+      "ratio_to_cauchy_density": "0.46894038806653366364755318949361483917496925322141188302587951701",
+      "absolute_error_against_formula": "0.0"
+    },
+    {
+      "y": "20",
+      "triangular_energy": "0.00039501432296956128029661876791969749658316214082108720034685503464",
+      "ratio_to_cauchy_density": "0.49763061213667177467618738439040738706914538909084595837066239821",
+      "absolute_error_against_formula": "4.42171830021e-75"
+    },
+    {
+      "y": "100",
+      "triangular_energy": "0.000015910752278001488448321113546421590991549119511173994724940485518",
+      "ratio_to_cauchy_density": "0.49990100979903509399103831743269155009762966913472082079782018676",
+      "absolute_error_against_formula": "0.0"
+    }
+  ],
+  "best_uniform_kernel_ratio_proved_analytically": "1/2",
+  "sector_constant_optimality_claimed": false
+}

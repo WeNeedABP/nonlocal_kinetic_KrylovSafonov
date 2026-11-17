@@ -28,44 +28,46 @@ increment evenness is not sender-receiver symmetry.
 [small relative contrast](research/legacy-root/notes/undated/small_contrast_holder.md),
 [controlled logarithmic defect](research/2026-10-28-window/reset_trace_augmented_scalar_viscosity_holder.md),
 and [small residual Levy budget](research/2026-11-16-evening-continuation/notes/fourier_residual_levy_budget_holder.md).
+The inherited [planar stationary result](research/2026-10-28-window/planar_stationary_holder_all_velocity_dimensions.md)
+covers one active position coordinate in every velocity dimension.
 [BTG](research/2026-11-16-evening-continuation/notes/root_bounded_transport_velocity_to_joint_holder_gate.md)
-adds a gate under EXTRA bounded Tf, absent from the target.
+requires the EXTRA bounded-transport premise.
 
-**One exact conditional native source gate:**
+**Exact conditional native source gate:**
 [JCF/JMK/JRT and JHT/JSG](research/2026-11-16-evening-continuation/notes/native_joint_frame_composite_schedule_and_exact_source_gate.md)
-pay the complete joint-copy current, harmonic refits and ancillary
-errors on one schedule. JSG14's literal source minus the retained square
-is OPEN. [OPJ](research/2026-11-16-evening-continuation/notes/fourier_old_parent_flux_and_signed_recent_source_primitive.md)
+pay the joint-copy current and harmonic refits on one schedule; JSG14's
+literal source minus retained dissipation is OPEN.
+[OPJ](research/2026-11-16-evening-continuation/notes/fourier_old_parent_flux_and_signed_recent_source_primitive.md)
 identifies the actual old-parent transport that survives the product limit.
-[ABF](research/2026-11-16-evening-continuation/notes/native_absolute_clock_birth_forgetting_and_jensen_gap.md)
-validly hides birth time on an absolute clock but leaves that flux.
 
-**Separated level geometry is sharper than energy:**
-[SLB/SLT](research/2026-11-16-evening-continuation/notes/native_separated_level_crossings_and_exact_receiving_boundary.md)
-pay crossing tails and actual age occupation; the fresh age-zero trace
-remains open. [DCP/ODR](research/2026-11-16-evening-continuation/notes/native_disjoint_pair_off_diagonal_risk_and_literal_source.md)
-give a disjoint convex pair and exact posterior ledger, whose binary
-source is still Brier. [WTO/GTC](research/2026-11-16-evening-continuation/notes/challenge_gray_local_transport_cost_with_paid_separated_crossings.md)
-have divergent absolute transport costs despite small actual one-color
-fidelity/work and PAID fixed-level crossings. Their positive velocity
-Holder exponent and missing two-color coarse face prevent target claims.
+**Actual stopping without a fresh crossing-rate estimate:**
+[JKS/CLF](research/2026-11-16-evening-continuation/notes/native_common_level_fence_and_full_generator_exit_measure.md)
+retain the full ordinary source and generator, with paid receiving exit
+measures and an explicit threshold-birth sink. Coarse/fine native faces
+survive; communication for the two surviving components is OPEN.
+[WTO/GTC](research/2026-11-16-evening-continuation/notes/challenge_gray_local_transport_cost_with_paid_separated_crossings.md)
+exclude absolute-transport surrogates while separated crossings stay paid.
 
-**Occupation shortcuts remain delimited:**
-[MZD](research/2026-11-16-evening-continuation/notes/fourier_mass_zero_cosets_and_single_row_local_l2_failure.md)
-blocks generic spatial L2 repair even for mass-zero source differences.
-Inherited AVS already gives singular PHASE occupation; only actual X-time
-small-power estimates remain prospective. [MPT/SAG](research/2026-11-16-evening-continuation/notes/fourier_signed_stable_inverse_is_not_a_bounded_coefficient.md)
-retain the inherited moving-mark telescope obstruction and block a
-bounded scalar inverse-coefficient reduction. They do not exclude all
-signed operator methods or a small spatial L^p exponent.
+**Full-mark signed information estimates:**
+[ISC/TIS](research/2026-11-16-evening-continuation/notes/fourier_triangular_kernel_sector_and_midpoint_copy.md)
+give all-power common-kernel sectors; TIS normalizes original-row contrast,
+while ISC separately handles the full natural row.
+[CTE](research/2026-11-16-evening-continuation/notes/root_exact_cauchy_triangular_energy_and_midpoint_sector.md)
+computes the exact Cauchy kernel constant and the clock 4rho^2/tau.
+The clock remains critical. [AIG](research/2026-11-16-evening-continuation/notes/challenge_adjacent_copy_gap_cannot_pay_common_row_current.md)
+blocks a generic adjacent-copy-gap replacement.
+[RSO](research/2026-11-16-evening-continuation/notes/challenge_self_reset_information_sign_and_kinetic_copy_geometry.md)
+separates favorable product-observation self-reset from the unpaid kinetic
+transport; its actual focal-copy calibration has an adverse source sign.
 
 ## Bottleneck and next executable action
 
 Prove JSG14 for the SAME native two-color population, current predictor
 and literal source, with tight clocks and reciprocal-divergent
-amplification. Test actual path stopping at separated crossings or a
-signed old-parent current estimate; keep the source and killing terms
-exact. FPR16's actual-parent/reference-future remainder and HEB7/LBE15's
-incoming/ordinary traces remain distinct alternatives. Do not replace
-these obligations by full energy, absolute transport, a generic phase
-density, or an unproved small-power parameter gain.
+amplification. Alternatively prove communication for the full-generator
+common-level fence with its small exit measure. Test combined live
+harmonic/current and transport/reset identities before estimating terms
+separately. FPR16 and HEB7/LBE15 retain distinct actual-law obligations.
+Generic phase densities (AVS/HPS), spatial L2 (MZD), positive moving-mark
+telescopes (SMT), and bounded scalar inverse coefficients (SAG) cannot
+be substituted. Small structural spatial L^p remains prospective.

@@ -1,3 +1,31 @@
+# Ninth evening frontier — active 17 November 2026
+
+The exact target remains unresolved; fixed deadline 05:39:07 UTC.
+
+1. Close the literal JSG14 source-minus-dissipation gate on its unchanged
+   native two-color law, with the required tight clock and reciprocal-
+   divergent amplification. All incoming losses use the CURRENT predictor.
+2. JKS/CLF now pay complete postbirth exit measures without an age-zero
+   crossing density. Prove communication for the full-generator equation
+   with small receiving exit measure and the threshold-birth sink; do not
+   assign the surviving component row the original lower bound.
+3. ISC/TIS/CTE pay the full mark space and identify normalized contrast
+   and exact Cauchy constants. Their G/tau term is still critical. AIG
+   excludes generic replacement by an adjacent-copy information gap.
+   Exploit native live harmonic work and chronology before any new bound.
+4. RSO's independent product observation has a favorable ordinary self-
+   reset source but an unpaid transport covariance. Its actual focal-copy
+   source can be adverse even at positive age. A useful improvement must
+   combine transport/source and use the SAME near-bit future field.
+5. Actual X-time small-power estimates remain possible. FPI/BFT requires
+   exact conditional fiber spread or a bad-fiber tail; weak recent/product
+   moment approximation cannot be multiplied by an uncontrolled decoder
+   derivative. FPR16 and HEB7/LBE15 remain distinct alternate obligations.
+
+No complete target candidate is available for a final resolution audit.
+
+---
+
 # Eighth evening frontier — active 17 November 2026
 
 The exact target remains unresolved; the fixed deadline is 05:39:07 UTC.

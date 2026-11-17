@@ -1,8 +1,8 @@
 # Research checkpoint — active evening continuation, 16 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
-10-hour window is ACTIVE. Seven reviewed bundles were published and
-verified; an eighth mathematical milestone is being preserved. This is
+10-hour window is ACTIVE. Eight reviewed bundles were published and
+verified; a ninth mathematical milestone is being preserved. This is
 not a claim that the budget elapsed or that the target is resolved.
 
 ## Execution, repository and preservation
@@ -22,7 +22,7 @@ not a claim that the budget elapsed or that the target is resolved.
 - Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
 - This newly authorized ten-hour window governs residual four-hour wording.
   Keep this deadline fixed across resumptions of THIS run.
-- Latest observed clock: **2026-11-17 01:54:10 UTC**, elapsed **6:15:03**.
+- Latest observed clock: **2026-11-17 02:34:37 UTC**, elapsed **6:55:30**.
   This is measured wall time, not a claim of ten hours or active CPU time.
 - Shell, files, primary web sources, GitHub connector, clock and three
   workers are available. There is no claimed platform boundary or promised
@@ -69,7 +69,13 @@ not a claim that the budget elapsed or that the target is resolved.
   checked, eight intended changes and 30 additions, no deletions.
   Exact local HEAD/index synchronization was verified at 01:19:22.
   Receipt: `research/2026-11-16-evening-continuation/outputs/publication_07.json`.
-  Eighth publication is pending at these checkpoint bytes.
+  Eighth publication was verified at 01:56:27 UTC:
+  `a86842ad9c5b2a93f59336ff5e57702107d2fd8d`, tree
+  `25c44e69ad3e5e7f2f3e3c43785bce4fd44d1812`; all 7,305 paths
+  checked, eight intended changes and 20 additions, no deletions.
+  Exact local HEAD/index synchronization was verified at 01:56:35.
+  Receipt: `research/2026-11-16-evening-continuation/outputs/publication_08.json`.
+  Ninth publication is pending at these checkpoint bytes.
 
 ## Exact authority and contract
 
@@ -447,6 +453,37 @@ and fixed deadline are unchanged. CHECKED is internal written review.
   carrier density, not just global velocity Frostman bounds; MCE/RVP
   excludes that premise generically.
 
+## Ninth mathematical milestone
+
+Eight frozen notes have separate scoped written reviews. CHECKED means
+internal written reconstruction, not formal or external certification.
+
+- **JKS/CLF v2:** actual postbirth killing pays complete exit probability,
+  recent removed mass and receiving exit measures. Common-level stopping
+  includes continuous boundaries, overshoots and an explicit birth-on-
+  fence sink while retaining the full ordinary literal source. Native
+  faces survive; full-generator small-exit communication is still open.
+- **RGC/ISC v2:** sharp common-prior power covariance, exact signed
+  all-mark cancellation and a positive all-power Stieltjes transfer.
+  ISC has a separate complete natural-row proof. Birth-measurable label
+  or common-row enlarged filtration is required. The exact source has
+  no favorable sign and the information clock remains C/tau.
+- **TIS/CTE:** triangular stable-kernel sectors give normalized original-
+  row contrast with a midpoint copy. The Cauchy triangular integral has
+  exact best uniform kernel coefficient 1/(2a), yielding sector clock
+  4rho^2/tau and a retained-dissipation variant. All constants and source/
+  sink signs were independently checked. The resulting critical clock
+  does not close GAC, even when its coefficient is below one.
+- **AIG:** actual fixed-contrast high-to-low transfer makes an adverse
+  kinetic X-only snapshot current arbitrarily larger than an adjacent-
+  copy gap. Full hidden information stays positive; native future near-
+  bit fidelity is absent. This is a scoped surrogate obstruction.
+- **RSO:** independent raw-X/raw-V observation gives an exact favorable
+  ordinary self-reset source and leaves transport covariance. A genuine
+  positive-age natural-law calibration gives the opposite focal-copy
+  source sign, with exact current refit. Its fixed coin defect excludes
+  native fine fidelity, leaving chronology-sensitive improvements open.
+
 ## Active obligations and concrete actions
 
 1. **Native terminal information:** derive a same-law estimate using actual
@@ -464,17 +501,18 @@ and fixed deadline are unchanged. CHECKED is internal written review.
    in its block contraction. Repeating that perturbative argument at full
    discrepancy does not close it.
 
-NEXT_ACTION: close JSG14 for its unchanged native population, or use
-SLB/DCP's actual separated-crossing age occupation without assuming its
-age-zero source trace. Test actual stopped/killed paths with all receiving
-terms; ODR's off-diagonal posterior does not improve the Brier source by
-itself. ABF validly forgets birth time but leaves OPJ's old-parent flux.
-For a spatial small-power route keep actual X-time, signed mark effects,
-the exact parameter constant and actual count-weighted reference law.
-SMT already blocks the positive moving-mark telescope and SAG rules out
-its bounded scalar inverse-coefficient replacement. FPR16 and HEB7/LBE15
-retain their distinct full-law obligations. No derivative-energy example
-is a fixed-tuple all-positive-exponent target counterexample.
+NEXT_ACTION: close JSG14 for its unchanged native population by combining
+live harmonic work and literal source/current chronology, or prove
+communication for CLF's full-generator equation with its paid receiving
+exit and explicit birth sink. JKS/CLF replace the unpaid instantaneous
+crossing trace by an exact stopped experiment but do not create a lower
+bound for the surviving row. Test RSO's combined transport/self-reset
+identity. ISC/TIS/CTE's all-mark G/tau sector remains critical, and AIG
+blocks a generic adjacent-copy-gap substitution. FPI/BFT's actual fiber
+spread premise and FPR16/HEB7/LBE15 remain separate obligations. Static
+coarea and planar stationary regularity are already established; NTC is
+not an Eulerian moving-decoder theorem. No current calibration defeats
+every positive exponent at one fixed target tuple.
 
 ALTERNATIVE_ACTION: an actual common-output communication estimate at
 arbitrary contrast. Preserve all partial results and explicit obstructions.

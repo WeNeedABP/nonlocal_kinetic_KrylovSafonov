@@ -365,3 +365,27 @@ while paying its complete operator, the native two-color source admits
 a signed estimate, or a spatial-only relative-power argument supplies
 all parameter, mark and physical-face costs. See the
 [eighth milestone source/audit index](../../research/2026-11-16-evening-continuation/SOURCE_INDEX.md).
+
+
+## A26 — Paid postbirth exits and the full-mark relative-information sector
+
+**Established:** JKS/CLF retain full ordinary source and generator with
+paid actual receiving exits; CLF includes threshold-birth loss. RGC/ISC
+give sharp posterior gaps, exact all-mark cancellation, all-power
+transfer and a separate natural-row proof. TIS normalizes contrast;
+CTE computes exact Cauchy triangular energy and sector constants.
+RSO supplies the favorable independent-product self-reset source.
+
+**Still unpaid:** surviving component rows lack communication; all-mark
+information sectors retain G/tau; the literal source is unsigned.
+The product observation leaves transport covariance. AIG's actual X-only
+snapshot excludes an adjacent-copy-gap replacement. RSO's actual positive-
+age natural law has an adverse focal-copy source but lacks native fidelity.
+
+**Revisit when:** same-field live harmonic work pays the combined source/
+current, a full-row small-exit theorem communicates between CLF components,
+or independent-product transport can be absorbed by its true self-reset
+without changing the original parent. Exact conditional moment spread
+remains required for FPI/BFT. Static RTC/ST/planar PSH and TBC's binary
+critical clock are credited antecedents, not new closure mechanisms.
+See the ninth milestone in the current source index.

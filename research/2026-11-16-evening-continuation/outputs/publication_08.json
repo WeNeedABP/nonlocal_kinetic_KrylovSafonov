@@ -1,0 +1,168 @@
+{
+  "publication": 8,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "main",
+  "base_head": "c933921e57a3a074aa6ffa73857fbed07e015c8d",
+  "base_tree": "a5015e7840e20337bafd0f7ca59ec30f977c208e",
+  "commit": "a86842ad9c5b2a93f59336ff5e57702107d2fd8d",
+  "tree": "25c44e69ad3e5e7f2f3e3c43785bce4fd44d1812",
+  "verified_at_utc": "2026-11-17 01:56:27 UTC",
+  "complete_base_paths": 7285,
+  "complete_result_paths": 7305,
+  "modified_paths": 8,
+  "added_paths": 20,
+  "deleted_paths": 0,
+  "unexpected_paths": 0,
+  "payload_entries": 28,
+  "payload": [
+    {
+      "path": "README.md",
+      "sha": "f97c69a044a88da1073f7c56693340c0e794194a",
+      "bytes": 4680
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "56b0c6988bbe6dd2b7cf42b8755ef553c3753b94",
+      "bytes": 123785
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "aa62e15b3fb8276e3437a1faa551c16f8c431714",
+      "bytes": 31709
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "sha": "8bcff46900030179992c02d3912472874b38b548",
+      "bytes": 49223
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "sha": "8519ebb450d321c96fb73d30ac337f770a32d035",
+      "bytes": 68791
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "sha": "f37dc58ae8a8e9c3629d896d7fd1dc3024d0a97a",
+      "bytes": 47393
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/README.md",
+      "sha": "d38730e5fb3fd70d4ec3ead8b0f5c9740cadb1e8",
+      "bytes": 7123
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/SOURCE_INDEX.md",
+      "sha": "b7a6b48cc468ac3b777fe7085addbfe186b5fb4e",
+      "bytes": 110037
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/challenge_audit_disjoint_pair_off_diagonal_risk.md",
+      "sha": "0f7300d3736c4f640b306d944f442749d032baf0",
+      "bytes": 8745
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/fourier_audit_gray_local_transport_and_paid_crossings.md",
+      "sha": "a5cc54420d5e76bf9c20a337defa2678dfd6b259",
+      "bytes": 11239
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/native_audit_separated_level_transport_scale.md",
+      "sha": "f1281b8eddc3b477518bb61951aac70a435e9d44",
+      "bytes": 7943
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/native_audit_time_oscillating_cell_weighted_transport.md",
+      "sha": "92647812cd6e7b7bb66448150f874985184f8e45",
+      "bytes": 10679
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_absolute_clock_birth_forgetting.md",
+      "sha": "7071e18f957dc18c05747e78b09e4d4192981d0c",
+      "bytes": 4793
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_disjoint_convex_crossing_pair.md",
+      "sha": "2a9db93a9e562854fe9ac660f14e318294921ce3",
+      "bytes": 3469
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_moving_weight_gaussian_additions_and_provenance.md",
+      "sha": "294dea3fc79680ff27edc7a9edf38fb4f546696b",
+      "bytes": 4351
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_separated_level_boundary_reduction.md",
+      "sha": "a99b7786a22749b65c7df936f797f268da770289",
+      "bytes": 3835
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_signed_inverse_scalar_coefficient.md",
+      "sha": "317324f26addd4fc2c757dae9129878c8c64e280",
+      "bytes": 2617
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_disjoint_convex_pair_and_exact_crossing_ledger.md",
+      "sha": "69f30d2c08fef67dfab53908c2638bd91c4e1ecb",
+      "bytes": 9827
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_gray_local_transport_cost_with_paid_separated_crossings.md",
+      "sha": "f3b1e327575ff1359550a885592dce3d20fb42f3",
+      "bytes": 18959
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_separated_level_crossing_trace_and_transport_scale.md",
+      "sha": "bf8d3ecb9d5f9e8ef817074fa25319f244a02393",
+      "bytes": 14493
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_time_oscillating_cell_and_weighted_transport_fidelity.md",
+      "sha": "b64d972b2497c5c97e9c12eac563623037a5600e",
+      "bytes": 20053
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_moving_mark_weight_blocks_positive_heat_potential_telescope.md",
+      "sha": "f0ef3f32cfd9d6534d6c7a553c7871981e34f38e",
+      "bytes": 15831
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_signed_stable_inverse_is_not_a_bounded_coefficient.md",
+      "sha": "283351f9fe1d6c346e25716735f5b87a72bec2c8",
+      "bytes": 7205
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_absolute_clock_birth_forgetting_and_jensen_gap.md",
+      "sha": "f1ebb725e9d97e2bc9a9c39c4abd7c22ba4d00ad",
+      "bytes": 13753
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_disjoint_pair_off_diagonal_risk_and_literal_source.md",
+      "sha": "2d1c10ac60c728e903f49aee6b989da0b49936c6",
+      "bytes": 13785
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_separated_level_crossings_and_exact_receiving_boundary.md",
+      "sha": "b319dd96843e3b88b2b7b7c7c9c5a86192e7cdbe",
+      "bytes": 11979
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_07.json",
+      "sha": "ba87d757ec04acaab522e4137ecfec50b1a958ff",
+      "bytes": 8199
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/fourier_moving_mark_weight_blocks_positive_heat_potential_telescope_v1.md",
+      "sha": "a718390a1de2ac8b2295295e651b86a198cc9fd7",
+      "bytes": 14210
+    }
+  ],
+  "target_launch_blob": "524f80602f92cc3a7529e4dff5a6d3a849de0c50",
+  "target_statement_blob": "7cec0ec9965a2ec783f4c80b2af915ee29632f24",
+  "research_start_utc": "2026-11-16 19:39:07 UTC",
+  "fixed_deadline_utc": "2026-11-17 05:39:07 UTC",
+  "status": "Remote publication and exact local HEAD/index synchronization fully verified.",
+  "local_sync_verified_at_utc": "2026-11-17 01:56:35 UTC",
+  "local_head": "a86842ad9c5b2a93f59336ff5e57702107d2fd8d",
+  "local_index_tree": "25c44e69ad3e5e7f2f3e3c43785bce4fd44d1812",
+  "local_index_entries": 7305
+}
