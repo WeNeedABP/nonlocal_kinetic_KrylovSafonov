@@ -1,0 +1,17 @@
+{
+  "publication": 9,
+  "verified_at": "2026-11-17 02:37:32 UTC",
+  "parent": "a86842ad9c5b2a93f59336ff5e57702107d2fd8d",
+  "head": "931d71eb8d2fa9acecb1c161b370d25da87c6235",
+  "tree": "aa691f1b07c7231368b27a7481b7d530986f91a1",
+  "complete_paths": 7326,
+  "modified_paths": 8,
+  "added_paths": 21,
+  "deleted_paths": 0,
+  "unexpected_changes": 0,
+  "payload_blobs": 29,
+  "complete_tree_verified": true,
+  "ref_verified": true,
+  "local_sync_verified_at": "2026-11-17 02:37:37 UTC",
+  "local_sync_verified": true
+}

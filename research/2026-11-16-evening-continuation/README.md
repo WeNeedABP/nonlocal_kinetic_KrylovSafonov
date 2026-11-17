@@ -96,3 +96,29 @@ a86842ad9c5b2a93f59336ff5e57702107d2fd8d (7,305 paths), receipt
 outputs/publication_08.json. Ninth publication is pending at these bytes.
 Observed clock 02:34:37 UTC, elapsed 6:55:30. Research remains active to
 the fixed 05:39:07 UTC deadline; the exact target is unresolved.
+
+
+# Tenth evening milestone — 17 November 2026
+
+Target v1 remains **UNRESOLVED**, with fixed deadline **05:39:07 UTC**.
+Nine bundles are pushed through 931d71eb8d2fa9acecb1c161b370d25da87c6235, all 7,326 paths verified.
+Observed preservation clock: **2026-11-17 03:19:28 UTC**, elapsed **7:40:21**.
+This is an active research checkpoint, not an end-of-window claim.
+
+## Tenth mathematical milestone
+
+Ten frozen notes have nine distinct scoped written reviews. CHECKED means
+internal reconstruction, not formal or external certification.
+
+- **FVS26 v2:** An exact finite velocity stencil retains the actual fence, full ordinary source and receiving exits. Recent/product moments differ by O(h+delta) against fixed W1-infinity tests; multiplying this by an uncontrolled decoder derivative remains open. A realizable positive TWO-moment calibration defeats that stencil but fails an extra full velocity-square equation.
+- **LCS26:** Exact same-field live current equals frozen-label current plus 2A minus W. Centering retains physical dissipation and pays live corrections by actual bracket work. Error-label transfer controls only the error seminorm. Literal source, current refit and old-parent flux remain explicit.
+- **VSA26:** For the ORDINARY actual law and TRUE self-reset, reveal Gaussian velocity variance uniformly in (0,B). Variance integration absorbs transport by reset and leaves clock 2p^2 B/(a_* epsilon^2), with negative conditional-information and refit terms. B proportional to epsilon^2 keeps the clock bounded, including zero variance. Residual collision and a positive shrinking-position coarse face remain open.
+- **ACP26:** Within the discarded-dissipation Cauchy midpoint certificate, every admissible variable copy-age profile has asymptotic logarithmic coefficient at least 4[rho/(1-chi)]^2. A balanced constant profile attains it. This does not lower-bound actual currents or all methods; the reciprocal amplification integral remains finite for nonzero contrast.
+- **GVT26:** Full original/natural currents have same-prior label continuity with a logarithmic modulus and b^(-sigma/2) cost integrable at zero variance. Complete receiving tails, natural moments, live work and true-reset subtraction remain. NGR improves the modulus using actual chronology.
+- **VFW26:** For fixed contrast and 1<sigma<2, an actual natural law writes a product-born spatial bit into velocity on a shrinking interval. Observations at position width epsilon and velocity variance O(epsilon^2) lose a fixed risk amount, while integrated transport/reset is O(epsilon^sigma). Residual collision has no generic bounded risk clock. Native fixed-gap future fidelity is absent.
+- **PVW26:** An exact positive scalar variance-weight criterion has an optimal inverse-gamma distribution of shape one. A bounded transport clock forces fixed mass at variance O(epsilon^2), so VFW remains adverse there. Signed/time-adaptive potentials are not excluded; general weights use endpoint-defined signed residuals rather than an unproved absolute collision integral.
+- **VAP26:** Positive same-law reweighting extends VSA to every power 1<gamma<=2 with the identical clock and directed incoming Bregman refit. The covariance-b heat factor and zero endpoint are exact. Shannon gap limits exist but an incoming entropy refit can be infinite; no finite entropy ledger or small gamma-minus-one gain is claimed.
+- **NGR26:** Actual last-reset chronology, canonical natural drift and original product seed give a global polynomial raw-X Student/raw-V Gaussian observation floor at every age. Full-current low moments give positive-power label transfer integrable down to zero variance, paid on one polynomial native schedule. This is not a phase density, conditional spread, collision sign or positive shrinking-position coarse face.
+- **FPT26 v2:** The original stopped clipped sharp profile admits a quantitative old-parent pairing with the CURRENT source posterior using actual velocity moments above one. A raw affine fold has favorable field curvature, but its literal product commutator subtracts that same reserve. Ground terms, clipping compensators, original good-sender scope and endpoints remain; the source gate stays open.
+
+Tenth publication is pending at these bytes. Research continues to the fixed deadline.

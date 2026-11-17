@@ -1425,3 +1425,92 @@ READ_NEXT: Exact common-law, label, source, and original-versus-natural-row hypo
 - [outputs/publication_08.json](outputs/publication_08.json), `e0794535d891c0f8f314e09ec3d3ef7b783ae7f8`.
 
 The Cauchy calculation is analytically proved and separately reconstructed; symbolic/numerical checks are corroboration only. ISC v2 makes birth measurability explicit; an arbitrary future label does not preserve a common row. CLF v2 retains overshoot and birth-on-fence precision. RTC/ST/planar PSH already settle static one-active-coordinate geometry; NTC is current-path color compactness, not Eulerian decoder compactness. TBC already supplies the binary critical clock; new full-mark centering, normalized contrast, exact constants, and complete source identities do not remove it. CHECKED means scoped written internal review.
+
+## Tenth milestone — true self-reset transport and native full-current transfer
+
+### FVS26 v2 — CHECKED at the stated scope
+FILE: [notes/native_fence_finite_velocity_stencil_and_product_commutator.md](notes/native_fence_finite_velocity_stencil_and_product_commutator.md)
+SOURCE_HASH: 32996e76b24467a42f3fd3b1623c022a84558d3d
+SUMMARY: An exact finite velocity stencil retains the actual fence, full ordinary source and receiving exits. Recent/product moments differ by O(h+delta) against fixed W1-infinity tests; multiplying this by an uncontrolled decoder derivative remains open. A realizable positive TWO-moment calibration defeats that stencil but fails an extra full velocity-square equation.
+REVIEW: [audits/root_audit_fence_stencil_and_moment_calibration.md](audits/root_audit_fence_stencil_and_moment_calibration.md), da57e4f7fd819a4c2641aace9676a26fe8170a0b.
+
+READ_NEXT: Exact law, source, observation geometry, and residual obligations.
+
+### LCS26 — CHECKED at the stated scope
+FILE: [notes/fourier_live_harmonic_centered_current_and_native_source_obligation.md](notes/fourier_live_harmonic_centered_current_and_native_source_obligation.md)
+SOURCE_HASH: 16ced0ed377166d7c6a8707fc8c2854ab0641e17
+SUMMARY: Exact same-field live current equals frozen-label current plus 2A minus W. Centering retains physical dissipation and pays live corrections by actual bracket work. Error-label transfer controls only the error seminorm. Literal source, current refit and old-parent flux remain explicit.
+REVIEW: [audits/root_audit_live_harmonic_centered_sector_and_source.md](audits/root_audit_live_harmonic_centered_sector_and_source.md), bac6c5f0f3570123f9e2a210468eb9e76aef7d55.
+
+READ_NEXT: Exact law, source, observation geometry, and residual obligations.
+
+### VSA26 — CHECKED at the stated scope
+FILE: [notes/challenge_velocity_noise_average_and_actual_self_reset_transport_bound.md](notes/challenge_velocity_noise_average_and_actual_self_reset_transport_bound.md)
+SOURCE_HASH: 00dcd96b05902b1d29efdff39286fe677b237974
+SUMMARY: For the ORDINARY actual law and TRUE self-reset, reveal Gaussian velocity variance uniformly in (0,B). Variance integration absorbs transport by reset and leaves clock 2p^2 B/(a_* epsilon^2), with negative conditional-information and refit terms. B proportional to epsilon^2 keeps the clock bounded, including zero variance. Residual collision and a positive shrinking-position coarse face remain open.
+REVIEW: [audits/root_audit_velocity_noise_average_self_reset_transport.md](audits/root_audit_velocity_noise_average_self_reset_transport.md), 81a50f5d94e0227db1fd1b5d029fa6f74b492902.
+
+READ_NEXT: Exact law, source, observation geometry, and residual obligations.
+
+### ACP26 — CHECKED at the stated scope
+FILE: [notes/root_optimal_cauchy_copy_age_profile_within_midpoint_sector.md](notes/root_optimal_cauchy_copy_age_profile_within_midpoint_sector.md)
+SOURCE_HASH: 6c5d06988ed4725fc26c3625978b38b3368e5843
+SUMMARY: Within the discarded-dissipation Cauchy midpoint certificate, every admissible variable copy-age profile has asymptotic logarithmic coefficient at least 4[rho/(1-chi)]^2. A balanced constant profile attains it. This does not lower-bound actual currents or all methods; the reciprocal amplification integral remains finite for nonzero contrast.
+REVIEW: [audits/native_audit_optimal_cauchy_copy_age_profile.md](audits/native_audit_optimal_cauchy_copy_age_profile.md), 5e9c0885370c28823f9062e2e6f7cc33bfb8af36.
+
+READ_NEXT: Exact law, source, observation geometry, and residual obligations.
+
+### GVT26 — CHECKED at the stated scope
+FILE: [notes/fourier_gaussian_variance_average_full_current_native_transfer.md](notes/fourier_gaussian_variance_average_full_current_native_transfer.md)
+SOURCE_HASH: 68f3775202c341bca1b689e84ff8130c87acdef1
+SUMMARY: Full original/natural currents have same-prior label continuity with a logarithmic modulus and b^(-sigma/2) cost integrable at zero variance. Complete receiving tails, natural moments, live work and true-reset subtraction remain. NGR improves the modulus using actual chronology.
+REVIEW: [audits/root_audit_gaussian_full_current_transfer.md](audits/root_audit_gaussian_full_current_transfer.md), 7ced0a5636848f74950611f4bb5b4a030c239ba6.
+
+READ_NEXT: Exact law, source, observation geometry, and residual obligations.
+
+### VFW26 — CHECKED at the stated scope
+FILE: [notes/challenge_product_born_fast_write_tests_velocity_variance_potentials.md](notes/challenge_product_born_fast_write_tests_velocity_variance_potentials.md)
+SOURCE_HASH: 2cb94ce690245288a030beade13c8c5ea1bd4d82
+SUMMARY: For fixed contrast and 1<sigma<2, an actual natural law writes a product-born spatial bit into velocity on a shrinking interval. Observations at position width epsilon and velocity variance O(epsilon^2) lose a fixed risk amount, while integrated transport/reset is O(epsilon^sigma). Residual collision has no generic bounded risk clock. Native fixed-gap future fidelity is absent.
+REVIEW: [audits/root_audit_product_born_fast_write_and_positive_variance_weights.md](audits/root_audit_product_born_fast_write_and_positive_variance_weights.md), f8ab7429ee3d3d0a225206e270c292d42e65f040.
+
+READ_NEXT: Exact law, source, observation geometry, and residual obligations.
+
+### PVW26 — CHECKED at the stated scope
+FILE: [notes/challenge_optimal_positive_variance_weights_for_self_reset_absorption.md](notes/challenge_optimal_positive_variance_weights_for_self_reset_absorption.md)
+SOURCE_HASH: 3d097036f79d727023b9c28f005035528b12e46e
+SUMMARY: An exact positive scalar variance-weight criterion has an optimal inverse-gamma distribution of shape one. A bounded transport clock forces fixed mass at variance O(epsilon^2), so VFW remains adverse there. Signed/time-adaptive potentials are not excluded; general weights use endpoint-defined signed residuals rather than an unproved absolute collision integral.
+REVIEW: [audits/root_audit_product_born_fast_write_and_positive_variance_weights.md](audits/root_audit_product_born_fast_write_and_positive_variance_weights.md), f8ab7429ee3d3d0a225206e270c292d42e65f040.
+
+READ_NEXT: Exact law, source, observation geometry, and residual obligations.
+
+### VAP26 — CHECKED at the stated scope
+FILE: [notes/root_all_power_transport_self_reset_variance_average.md](notes/root_all_power_transport_self_reset_variance_average.md)
+SOURCE_HASH: cebcbc29fe714304b84580cf97cc65ab50ee5944
+SUMMARY: Positive same-law reweighting extends VSA to every power 1<gamma<=2 with the identical clock and directed incoming Bregman refit. The covariance-b heat factor and zero endpoint are exact. Shannon gap limits exist but an incoming entropy refit can be infinite; no finite entropy ledger or small gamma-minus-one gain is claimed.
+REVIEW: [audits/challenge_audit_all_power_self_reset_variance_average.md](audits/challenge_audit_all_power_self_reset_variance_average.md), 1a479b8b9dd66dd3165ae76e1d705861cd3b99af.
+
+READ_NEXT: Exact law, source, observation geometry, and residual obligations.
+
+### NGR26 — CHECKED at the stated scope
+FILE: [notes/fourier_true_reset_gaussian_floor_and_polynomial_native_current_transfer.md](notes/fourier_true_reset_gaussian_floor_and_polynomial_native_current_transfer.md)
+SOURCE_HASH: ccbf0de08ae560f6d7150aa7c16639587e68caed
+SUMMARY: Actual last-reset chronology, canonical natural drift and original product seed give a global polynomial raw-X Student/raw-V Gaussian observation floor at every age. Full-current low moments give positive-power label transfer integrable down to zero variance, paid on one polynomial native schedule. This is not a phase density, conditional spread, collision sign or positive shrinking-position coarse face.
+REVIEW: [audits/root_audit_true_reset_gaussian_floor_and_power_transfer.md](audits/root_audit_true_reset_gaussian_floor_and_power_transfer.md), 8534de97ecfc5ea3690854ca3de50dd21dce28ff.
+
+READ_NEXT: Exact law, source, observation geometry, and residual obligations.
+
+### FPT26 v2 — CHECKED at the stated scope
+FILE: [notes/native_folded_profile_pairing_with_current_source_posterior.md](notes/native_folded_profile_pairing_with_current_source_posterior.md)
+SOURCE_HASH: 52a197b9a4504b19e272aa8375aeb26b85d99c35
+SUMMARY: The original stopped clipped sharp profile admits a quantitative old-parent pairing with the CURRENT source posterior using actual velocity moments above one. A raw affine fold has favorable field curvature, but its literal product commutator subtracts that same reserve. Ground terms, clipping compensators, original good-sender scope and endpoints remain; the source gate stays open.
+REVIEW: [audits/root_audit_folded_profile_current_source_pairing.md](audits/root_audit_folded_profile_current_source_pairing.md), 0e91df7016436c4689aea8a76c8c4cb892e371b3.
+
+READ_NEXT: Exact law, source, observation geometry, and residual obligations.
+
+### Frozen predecessors and ninth publication
+- [versions/native_fence_finite_velocity_stencil_and_product_commutator_v1.md](versions/native_fence_finite_velocity_stencil_and_product_commutator_v1.md), ff368468b727ed9c06fc6ece62b36b884b2fb6bc.
+- [versions/native_folded_profile_pairing_with_current_source_posterior_v1.md](versions/native_folded_profile_pairing_with_current_source_posterior_v1.md), 3b3bae3e9580fd04467cc7e5542eebfb3fe7c2d9.
+- [outputs/publication_09.json](outputs/publication_09.json), e7edd4a05f6c07bac7ab167921510a226720eccd.
+
+Ten notes have nine distinct scoped written audits. FVS credits FPI/BFT/OPF, VSA credits BBF/TFC, and VFW credits XVW. CHECKED is internal written reconstruction, not formal or external certification. No note closes the target or constructs a native fixed-gap counterexample.

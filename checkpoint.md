@@ -1,8 +1,8 @@
 # Research checkpoint — active evening continuation, 16 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
-10-hour window is ACTIVE. Eight reviewed bundles were published and
-verified; a ninth mathematical milestone is being preserved. This is
+10-hour window is ACTIVE. Nine reviewed bundles were published and
+verified; a tenth mathematical milestone is being preserved. This is
 not a claim that the budget elapsed or that the target is resolved.
 
 ## Execution, repository and preservation
@@ -22,7 +22,7 @@ not a claim that the budget elapsed or that the target is resolved.
 - Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
 - This newly authorized ten-hour window governs residual four-hour wording.
   Keep this deadline fixed across resumptions of THIS run.
-- Latest observed clock: **2026-11-17 02:34:37 UTC**, elapsed **6:55:30**.
+- Latest observed clock: **2026-11-17 03:19:28 UTC**, elapsed **7:40:21**.
   This is measured wall time, not a claim of ten hours or active CPU time.
 - Shell, files, primary web sources, GitHub connector, clock and three
   workers are available. There is no claimed platform boundary or promised
@@ -75,7 +75,13 @@ not a claim that the budget elapsed or that the target is resolved.
   checked, eight intended changes and 20 additions, no deletions.
   Exact local HEAD/index synchronization was verified at 01:56:35.
   Receipt: `research/2026-11-16-evening-continuation/outputs/publication_08.json`.
-  Ninth publication is pending at these checkpoint bytes.
+  Ninth publication was verified at 02:37:32 UTC:
+  931d71eb8d2fa9acecb1c161b370d25da87c6235, tree
+  aa691f1b07c7231368b27a7481b7d530986f91a1; all 7,326 paths
+  checked, eight intended changes and 21 additions, no deletions.
+  Exact local HEAD/index synchronization was verified at 02:37:37.
+  Receipt: research/2026-11-16-evening-continuation/outputs/publication_09.json.
+  Tenth publication is pending at these checkpoint bytes.
 
 ## Exact authority and contract
 
@@ -484,6 +490,22 @@ internal written reconstruction, not formal or external certification.
   source sign, with exact current refit. Its fixed coin defect excludes
   native fine fidelity, leaving chronology-sensitive improvements open.
 
+## Tenth mathematical milestone
+
+Ten frozen notes have nine distinct scoped written reviews. CHECKED means
+internal reconstruction, not formal or external certification.
+
+- **FVS26 v2:** An exact finite velocity stencil retains the actual fence, full ordinary source and receiving exits. Recent/product moments differ by O(h+delta) against fixed W1-infinity tests; multiplying this by an uncontrolled decoder derivative remains open. A realizable positive TWO-moment calibration defeats that stencil but fails an extra full velocity-square equation.
+- **LCS26:** Exact same-field live current equals frozen-label current plus 2A minus W. Centering retains physical dissipation and pays live corrections by actual bracket work. Error-label transfer controls only the error seminorm. Literal source, current refit and old-parent flux remain explicit.
+- **VSA26:** For the ORDINARY actual law and TRUE self-reset, reveal Gaussian velocity variance uniformly in (0,B). Variance integration absorbs transport by reset and leaves clock 2p^2 B/(a_* epsilon^2), with negative conditional-information and refit terms. B proportional to epsilon^2 keeps the clock bounded, including zero variance. Residual collision and a positive shrinking-position coarse face remain open.
+- **ACP26:** Within the discarded-dissipation Cauchy midpoint certificate, every admissible variable copy-age profile has asymptotic logarithmic coefficient at least 4[rho/(1-chi)]^2. A balanced constant profile attains it. This does not lower-bound actual currents or all methods; the reciprocal amplification integral remains finite for nonzero contrast.
+- **GVT26:** Full original/natural currents have same-prior label continuity with a logarithmic modulus and b^(-sigma/2) cost integrable at zero variance. Complete receiving tails, natural moments, live work and true-reset subtraction remain. NGR improves the modulus using actual chronology.
+- **VFW26:** For fixed contrast and 1<sigma<2, an actual natural law writes a product-born spatial bit into velocity on a shrinking interval. Observations at position width epsilon and velocity variance O(epsilon^2) lose a fixed risk amount, while integrated transport/reset is O(epsilon^sigma). Residual collision has no generic bounded risk clock. Native fixed-gap future fidelity is absent.
+- **PVW26:** An exact positive scalar variance-weight criterion has an optimal inverse-gamma distribution of shape one. A bounded transport clock forces fixed mass at variance O(epsilon^2), so VFW remains adverse there. Signed/time-adaptive potentials are not excluded; general weights use endpoint-defined signed residuals rather than an unproved absolute collision integral.
+- **VAP26:** Positive same-law reweighting extends VSA to every power 1<gamma<=2 with the identical clock and directed incoming Bregman refit. The covariance-b heat factor and zero endpoint are exact. Shannon gap limits exist but an incoming entropy refit can be infinite; no finite entropy ledger or small gamma-minus-one gain is claimed.
+- **NGR26:** Actual last-reset chronology, canonical natural drift and original product seed give a global polynomial raw-X Student/raw-V Gaussian observation floor at every age. Full-current low moments give positive-power label transfer integrable down to zero variance, paid on one polynomial native schedule. This is not a phase density, conditional spread, collision sign or positive shrinking-position coarse face.
+- **FPT26 v2:** The original stopped clipped sharp profile admits a quantitative old-parent pairing with the CURRENT source posterior using actual velocity moments above one. A raw affine fold has favorable field curvature, but its literal product commutator subtracts that same reserve. Ground terms, clipping compensators, original good-sender scope and endpoints remain; the source gate stays open.
+
 ## Active obligations and concrete actions
 
 1. **Native terminal information:** derive a same-law estimate using actual
@@ -501,18 +523,16 @@ internal written reconstruction, not formal or external certification.
    in its block contraction. Repeating that perturbative argument at full
    discrepancy does not close it.
 
-NEXT_ACTION: close JSG14 for its unchanged native population by combining
-live harmonic work and literal source/current chronology, or prove
-communication for CLF's full-generator equation with its paid receiving
-exit and explicit birth sink. JKS/CLF replace the unpaid instantaneous
-crossing trace by an exact stopped experiment but do not create a lower
-bound for the surviving row. Test RSO's combined transport/self-reset
-identity. ISC/TIS/CTE's all-mark G/tau sector remains critical, and AIG
-blocks a generic adjacent-copy-gap substitution. FPI/BFT's actual fiber
-spread premise and FPR16/HEB7/LBE15 remain separate obligations. Static
-coarea and planar stationary regularity are already established; NTC is
-not an Eulerian moving-decoder theorem. No current calibration defeats
-every positive exponent at one fixed target tuple.
+NEXT_ACTION: combine VSA/VAP's bounded transport/self-reset clock with
+NGR's polynomial SAME-field full-current transfer. Pay the residual
+physical collision while retaining reset damping and a positive coarse
+face at shrinking position width. A signed variance correction may be
+tested; adding the full conditional-information gap cancels reset gain.
+VFW/PVW lack the native fixed-gap future fidelity. In the joint-copy
+route FPT supplies a legal CURRENT source-posterior sharp-profile test,
+but the literal product commutator subtracts its proposed fresh fold
+reserve. Retain ground, clipping, old-parent and receiving exit terms.
+Close JSG14 or full-generator CLF communication on the unchanged law.
 
 ALTERNATIVE_ACTION: an actual common-output communication estimate at
 arbitrary contrast. Preserve all partial results and explicit obstructions.

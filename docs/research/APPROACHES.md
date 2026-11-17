@@ -389,3 +389,32 @@ without changing the original parent. Exact conditional moment spread
 remains required for FPI/BFT. Static RTC/ST/planar PSH and TBC's binary
 critical clock are credited antecedents, not new closure mechanisms.
 See the ninth milestone in the current source index.
+
+## A27 — Revealed variance and true self-reset transport
+
+VSA/VAP absorb ORDINARY transport by the TRUE self-reset after revealed
+Gaussian-variance averaging, at every power, including zero variance.
+NGR uses actual reset chronology for polynomial same-field current
+transfer on a shrinking-width schedule. GVT gives a general logarithmic
+version. LCS retains exact live work and source refits.
+
+Residual collision and a positive shrinking-position coarse face remain
+unpaid. VFW's actual shrinking-interval fast writing defeats generic
+bounded clocks; PVW's positive-weight criterion forces low-noise mass.
+Neither supplies native fixed-gap future fidelity or excludes signed
+and time-adaptive potentials. Adding all conditional information returns
+raw-X risk and cancels reset gain. ACP shows variable copy age alone
+does not improve the Cauchy midpoint scalar certificate.
+
+## A28 — Current-posterior sharp-profile tests and actual moment stencils
+
+FPT's quantitative old-parent pairing is legal for the CURRENT source
+posterior. Its affine raw fold removes a raw square term, but the full
+literal product commutator subtracts the same fresh curvature reserve.
+Ground, clipping, sender scope and endpoints remain. A small primitive
+is not a small derivative. FVS retains the full source and receiving
+sinks; weak product moment approximation leaves decoder derivatives
+uncontrolled. Its positive two-moment calibration fails an extra full
+kinetic equation. Reopen with an actual weighted commutator estimate,
+full-generator small-exit communication or exact conditional fiber
+spread. See the tenth milestone and its scoped audits.

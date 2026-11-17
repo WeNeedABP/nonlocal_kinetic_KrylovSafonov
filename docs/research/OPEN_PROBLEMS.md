@@ -1,3 +1,31 @@
+# Tenth evening frontier — active 17 November 2026
+
+The exact target remains unresolved; fixed deadline 05:39:07 UTC.
+
+1. VSA/VAP now absorb ORDINARY transport by its TRUE self-reset. NGR
+   pays polynomial same-field current transfer. Prove a signed residual
+   collision bound retaining reset damping and a positive coarse face
+   as position width shrinks. Moving scales have separate terms.
+2. VFW/PVW exclude generic positive variance-weight closure, but lack
+   native fixed-gap future fidelity. Signed/time-adaptive potentials
+   and genuine native chronology remain open.
+3. Close JSG14 for its unchanged recent law and ordinary parent source.
+   FPT makes the current posterior a legal sharp-profile test; the full
+   product commutator subtracts the proposed fresh fold reserve.
+   Ground, clipping, sender scope and receiving exits remain.
+4. Communicate CLF with its FULL generator, small exit measure and
+   threshold-birth sink. FVS's weak moment approximation leaves an
+   uncontrolled decoder derivative; its formal two-moment calibration
+   fails the next full kinetic equation.
+5. ISC/TIS/CTE/ACP retain a positive critical clock. LCS pays live work
+   but does not replace its full seminorm by error-label information.
+   Actual spatial small-power occupation, FPI/BFT fiber spread,
+   FPR16 and HEB7/LBE15 remain distinct obligations.
+
+No complete target candidate is ready for a final resolution audit.
+
+---
+
 # Ninth evening frontier — active 17 November 2026
 
 The exact target remains unresolved; fixed deadline 05:39:07 UTC.
