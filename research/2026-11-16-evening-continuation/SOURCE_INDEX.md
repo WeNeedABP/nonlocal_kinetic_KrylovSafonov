@@ -1572,3 +1572,74 @@ READ_NEXT: Complete current-optimizer, full-tail, source, face and transport hyp
 - [outputs/runtime_recovery_20261117.json](outputs/runtime_recovery_20261117.json): exact recovery and continuing remote execution record.
 
 All pre-disconnection hashed proof/audit bytes in this bundle were recovered with exact Git blob matches. New BCV and post-disconnection audits were authored directly through the connector. The target and fixed deadline are unchanged.
+
+
+## Twelfth mathematical milestone — frozen remote sources
+
+### NVR26 — CHECKED scoped result
+
+FILE: [notes/root_covariance_normalized_velocity_regression_and_exact_pressure_gate.md](notes/root_covariance_normalized_velocity_regression_and_exact_pressure_gate.md)
+
+SOURCE_HASH: `9076534d2c74641282dcd294fae3d4d1a6f0c625`
+
+SUMMARY: For d+2sigma>3, a covariance-normalized affine-V ridge is uniformly comparable to raw-position risk, with complete collision bounded by a structural risk clock minus actual work and directional feature energy. A pointwise directional natural sector, all covariance-penalty derivatives and true-reset signs are proved. Exact matrix conditional-pressure transport remains. No conditional covariance floor or zero-ridge current limit is assumed.
+
+AUDIT: [audits/challenge_audit_covariance_normalized_velocity_regression.md](audits/challenge_audit_covariance_normalized_velocity_regression.md), frozen blob `e641ecb2223dd7eb59800c6f2e1385309130c6d1`.
+
+SCOPE: Complete candidate and audit read by root. NO_GAP_FOUND means the scope stated in that audit, not a complete target proof. Exact law, current optimizer, receiving tails and limit order remain as in the source.
+
+### LTA26 — CHECKED scoped result
+
+FILE: [notes/fourier_leading_regression_transport_absorption_and_pressure_gate.md](notes/fourier_leading_regression_transport_absorption_and_pressure_gate.md)
+
+SOURCE_HASH: `6d3b154a9955bb0805db8d408979bd02ff92b45e`
+
+SUMMARY: In d=1 and sigma>1, the constant-ridge affine-V risk has two leading transport terms absorbed by its retained collision energy whenever rho/epsilon stays bounded. The exact score identity leaves only 2 int m E[e(V-vbar)^2] partial_y b. Same-prior field transfer and product-birth face are exact; coarse timing, centered pressure and moving parameters remain.
+
+AUDIT: [audits/root_audit_leading_affine_regression_transport_absorption.md](audits/root_audit_leading_affine_regression_transport_absorption.md), frozen blob `d8bbf93f5ecd30c8809e71638467a91eb653e615`.
+
+SCOPE: Complete candidate and audit read by root. NO_GAP_FOUND means the scope stated in that audit, not a complete target proof. Exact law, current optimizer, receiving tails and limit order remain as in the source.
+
+### NRT26 v2 — CHECKED scoped result
+
+FILE: [notes/native_current_regression_and_common_moment_transport_gate.md](notes/native_current_regression_and_common_moment_transport_gate.md)
+
+SOURCE_HASH: `d99aef6957edf3636b80bf65816502af35d1a196`
+
+SUMMARY: The same-law bounded-feature current regression reduces to an exact common-moment commutator plus a positive-power native error, including conditional-product error terms. Full ordinary relative moment balances are retained with a smooth native classifier. A free-ballistic calibration shows those balances and moments alone cannot pay the current; it lacks the full lower row and product chronology and is not a target counterexample.
+
+AUDIT: [audits/fourier_audit_current_regression_common_moment_commutator.md](audits/fourier_audit_current_regression_common_moment_commutator.md), frozen blob `e42862bc6d7a355d50cb3a94cf2e8eac9fd1cd39`.
+
+SCOPE: Complete candidate and audit read by root. NO_GAP_FOUND means the scope stated in that audit, not a complete target proof. Exact law, current optimizer, receiving tails and limit order remain as in the source.
+
+### SXC26 v2 — CHECKED scoped result
+
+FILE: [notes/native_sharp_near_extreme_source_crossings_and_birth_sink.md](notes/native_sharp_near_extreme_source_crossings_and_birth_sink.md)
+
+SOURCE_HASH: `a652cd34e48468a5a989627f56fd9ab212bf3261`
+
+SUMMARY: Coefficient-one sharpness excludes marks below alpha^(1/(4sigma)) for near-extreme crossings at compact polynomial senders. Full receiving tails and actual product-source fidelity give O(alpha^(3/4)) after physical-time integration at source age zero. Near-bit coverage is only O(1/log(1/alpha)). Any rejected exterior births retain their exact h^(-1) sink; there is no unlocalized or fixed-physical-time trace.
+
+AUDIT: [audits/fourier_audit_sharp_near_extreme_source_crossings.md](audits/fourier_audit_sharp_near_extreme_source_crossings.md), frozen blob `fbf5f75ad18bfa4ad7016c2b2bb282a8497c4d0a`.
+
+SCOPE: Complete candidate and audit read by root. NO_GAP_FOUND means the scope stated in that audit, not a complete target proof. Exact law, current optimizer, receiving tails and limit order remain as in the source.
+
+### PWW26 v2 — CHECKED scoped result
+
+FILE: [notes/challenge_polynomial_native_path_weighted_harmonic_work.md](notes/challenge_polynomial_native_path_weighted_harmonic_work.md)
+
+SOURCE_HASH: `3af1816ad5c4deb455622d7767859a31d438b14e`
+
+SUMMARY: On the same actual pre-reward law, full sender-and-postjump-receiver work with polynomial velocity weight k<d+2sigma is O(delta^theta) for every theta<1-k/(d+2sigma). Higher Lyapunov powers, bounded near-bit martingale bracket moments and marked compensation pay the strict range. Actual count weights and recent-law h^(-1) cost retain separate seed and birth errors. No instantaneous fresh receiving energy is inferred.
+
+AUDIT: [audits/fourier_audit_polynomial_native_path_weighted_harmonic_work.md](audits/fourier_audit_polynomial_native_path_weighted_harmonic_work.md), frozen blob `8bf212d6de82e3850322f2dababb32f0cfddba65`.
+
+SCOPE: Complete candidate and audit read by root. NO_GAP_FOUND means the scope stated in that audit, not a complete target proof. Exact law, current optimizer, receiving tails and limit order remain as in the source.
+
+Preserved exact v1 blobs:
+
+- [versions/native_current_regression_and_common_moment_transport_gate_v1.md](versions/native_current_regression_and_common_moment_transport_gate_v1.md): `137abafa106d1faee46f7408ac2a88dfe709792f`.
+- [versions/native_sharp_near_extreme_source_crossings_and_birth_sink_v1.md](versions/native_sharp_near_extreme_source_crossings_and_birth_sink_v1.md): `cac9875023abcec5045fe8d9b8908c57044d41e5`.
+- [versions/challenge_polynomial_native_path_weighted_harmonic_work_v1.md](versions/challenge_polynomial_native_path_weighted_harmonic_work_v1.md): `ae95a9ab6dd6d822b048cdcdbb7723f9da949096`.
+
+Inherited near-local source reread: `research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md`, `bb2b49a6f8421da2b1f8f40affb84e95fa748009`; recovery `research/2026-11-02-evening/root_near_local_and_approximation_recovery.md`. Overview omission corrected; no new claim of all-order continuation.

@@ -23,7 +23,9 @@ increment evenness is not sender-receiver symmetry.
 
 ## Strongest supported results
 
-**Proper-class Holder estimates:** arbitrary contrast
+**Proper-class Holder estimates:** the inherited
+[contrast-dependent near-local band](research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md)
+for every fixed d, lambda and Lambda, arbitrary contrast
 [without position dependence](research/legacy-root/notes/undated/spatially_homogeneous_holder.md),
 [small relative contrast](research/legacy-root/notes/undated/small_contrast_holder.md),
 [controlled logarithmic defect](research/2026-10-28-window/reset_trace_augmented_scalar_viscosity_holder.md),
@@ -54,8 +56,15 @@ and [BCV](research/2026-11-16-evening-continuation/notes/challenge_bounded_covar
 use DIFFERENT raw-position covariance/regression potentials and pay their
 complete live collision with a bounded clock. Their exact conditional-
 moment transport remains OPEN; these separate estimates cannot be added.
-BCV also proves full natural moments below d+2sigma and isolates a third-
-centered-moment transport gate for affine V in d=1, sigma>1.
+BCV proves full natural moments below d+2sigma.
+[NVR](research/2026-11-16-evening-continuation/notes/root_covariance_normalized_velocity_regression_and_exact_pressure_gate.md)
+adds a uniformly risk-comparable covariance-normalized affine potential
+when d+2sigma>3.
+[LTA](research/2026-11-16-evening-continuation/notes/fourier_leading_regression_transport_absorption_and_pressure_gate.md)
+absorbs the two leading scalar affine transport terms; its centered
+third-pressure current remains.
+[NRT](research/2026-11-16-evening-continuation/notes/native_current_regression_and_common_moment_transport_gate.md)
+isolates the exact common-moment commutator and pays its native error.
 [DPW](research/2026-11-16-evening-continuation/notes/fourier_diagonal_near_perfect_write_and_coercive_potential_boundary.md)
 blocks generic coercive Osgood-clock closure for shrinking velocity-terminal
 writes; it has no fixed-gap native spatial reward.
@@ -76,13 +85,21 @@ clock persists.
 [LCS](research/2026-11-16-evening-continuation/notes/fourier_live_harmonic_centered_current_and_native_source_obligation.md)
 retains actual live work, ground corrections and literal source refits.
 
+**Two further same-native interfaces:**
+[PWW](research/2026-11-16-evening-continuation/notes/challenge_polynomial_native_path_weighted_harmonic_work.md)
+pays full sender/receiver polynomially weighted ordinary jump work below
+the strict natural moment threshold.
+[SXC](research/2026-11-16-evening-continuation/notes/native_sharp_near_extreme_source_crossings_and_birth_sink.md)
+pays near-extreme crossings at compact source senders with full receivers,
+physical-time integration and an explicit exterior-birth sink. Neither
+result supplies instantaneous fresh energy or spatial communication.
+
 ## Bottleneck and next executable action
 
-Control the exact current-regression/covariance transport while retaining
-the SAME native field and raw-position coarse/fine faces. Keep every
-conditional pressure, optimizer derivative and moving-width term. Test a
-covariance-normalized ridge without assuming a conditional pressure floor.
-Alternatively close JSG14 or full-generator CLF small-exit communication;
-FPR16 and HEB7/LBE15 remain distinct. Generic phase density, spatial L2,
-or a canceled fold reserve cannot be substituted. The fixed window
-continues through the GitHub connector after local runtime loss.
+Control LTA's remaining centered-pressure current or NVR's full matrix
+transport on the SAME native law. Use PWW only for actual polynomially
+weighted work; use SXC with its logarithmic coverage loss and exact birth
+sink. NRT's common-moment commutator is another exact formulation. Retain
+coarse/fine faces, every optimizer derivative and moving scale. JSG14,
+full-generator CLF communication, FPR16 and HEB7/LBE15 remain alternatives.
+The fixed window continues through GitHub after local runtime loss.

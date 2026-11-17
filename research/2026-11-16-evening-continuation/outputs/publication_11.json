@@ -1,0 +1,151 @@
+{
+  "publication": 11,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "main",
+  "parent": "d985a5f9d41ee30190372994aa2f92cd69b373be",
+  "commit": "dc407e9f2b72061abfea039f7bd6971e531625cd",
+  "tree": "47afb053c38e49855e64496ec48a894f14d85f32",
+  "verified_at": "2026-11-17 03:44:27 UTC",
+  "total_paths": 7364,
+  "modified": [
+    "README.md",
+    "SUMMARY.md",
+    "checkpoint.md",
+    "docs/research/APPROACHES.md",
+    "docs/research/CURRENT_STATE.md",
+    "docs/research/OPEN_PROBLEMS.md",
+    "research/2026-11-16-evening-continuation/README.md",
+    "research/2026-11-16-evening-continuation/SOURCE_INDEX.md"
+  ],
+  "added": [
+    "research/2026-11-16-evening-continuation/audits/fourier_audit_bounded_covariance_collision_and_affine_velocity.md",
+    "research/2026-11-16-evening-continuation/audits/fourier_audit_finite_velocity_regression_collision_and_transport.md",
+    "research/2026-11-16-evening-continuation/audits/fourier_audit_narrow_convex_fold_components_and_source_cancellation.md",
+    "research/2026-11-16-evening-continuation/audits/fourier_audit_raw_fold_source_overshoot_and_pairing.md",
+    "research/2026-11-16-evening-continuation/audits/fourier_audit_weighted_mixed_jump_curvature_interpolation.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_diagonal_near_perfect_write_and_coercive_potentials.md",
+    "research/2026-11-16-evening-continuation/notes/challenge_bounded_covariance_risk_and_full_collision_closure.md",
+    "research/2026-11-16-evening-continuation/notes/fourier_diagonal_near_perfect_write_and_coercive_potential_boundary.md",
+    "research/2026-11-16-evening-continuation/notes/native_narrow_convex_fold_components_and_complete_source_cancellation.md",
+    "research/2026-11-16-evening-continuation/notes/native_raw_fold_source_overshoot_and_unclipped_pairing.md",
+    "research/2026-11-16-evening-continuation/notes/native_weighted_mixed_jump_current_below_fold_curvature.md",
+    "research/2026-11-16-evening-continuation/notes/root_finite_velocity_regression_full_collision_and_transport_gate.md",
+    "research/2026-11-16-evening-continuation/outputs/publication_10.json",
+    "research/2026-11-16-evening-continuation/outputs/runtime_recovery_20261117.json",
+    "research/2026-11-16-evening-continuation/versions/challenge_bounded_covariance_risk_and_full_collision_closure_v1.md",
+    "research/2026-11-16-evening-continuation/versions/native_raw_fold_source_overshoot_and_unclipped_pairing_v1.md"
+  ],
+  "deleted": [],
+  "unexpected": [],
+  "payload": [
+    {
+      "path": "README.md",
+      "sha": "edc3149916fb9955e65763935f0ed872aa8eec0c",
+      "bytes": 5786
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "6dad9f3400dbc7fde728a241dd210958bd98e2d2",
+      "bytes": 41572
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "1f701800bf4149f073a8225c881c23c59d843e15",
+      "bytes": 136759
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "sha": "0bdd705cf57a48c442f6f0b00de126e7f3b89528",
+      "bytes": 81765
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "sha": "2064140fb9e39b74f754b8727b1e323d2ad92710",
+      "bytes": 51790
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "sha": "ac0061e3b62c1e64c48c3dcffc28cea85916eb3f",
+      "bytes": 53511
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/README.md",
+      "sha": "66381afbd705680e649186359758940423eaa88d",
+      "bytes": 15579
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/SOURCE_INDEX.md",
+      "sha": "8a0f16e218ea9239c9fc17fd64d1c6884480b505",
+      "bytes": 135570
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_weighted_mixed_jump_current_below_fold_curvature.md",
+      "sha": "0f49016f992df19e9c2fb30a751ba2455959d3b1"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/fourier_audit_weighted_mixed_jump_curvature_interpolation.md",
+      "sha": "7b6bfaa9a1e5c9ee98f9711413b6cb0f1681f36a"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_raw_fold_source_overshoot_and_unclipped_pairing.md",
+      "sha": "9cb41c9b9d249cdee8f303a237954563ebefd410"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/fourier_audit_raw_fold_source_overshoot_and_pairing.md",
+      "sha": "8a1ab71a33d8c8a374823c4d6292694961ab3244"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_narrow_convex_fold_components_and_complete_source_cancellation.md",
+      "sha": "a0da25ee7d7aadba43aeafb0f228624ecdaeb839"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/fourier_audit_narrow_convex_fold_components_and_source_cancellation.md",
+      "sha": "34593eccf92aa7e7d38002c684c58042359a09fc"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_diagonal_near_perfect_write_and_coercive_potential_boundary.md",
+      "sha": "06edba0cd596372fcc39f739bf0ddc26792a4de1"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_diagonal_near_perfect_write_and_coercive_potentials.md",
+      "sha": "a08a9f5c2a7b14ee5cf9c5bdc19ba1c24c4ae6a6"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/root_finite_velocity_regression_full_collision_and_transport_gate.md",
+      "sha": "46e047b40da47b982f42af832f53b7aa57bff0ad"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/fourier_audit_finite_velocity_regression_collision_and_transport.md",
+      "sha": "ad8917330795f8cf495616ce03053bfc85d2546d"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_bounded_covariance_risk_and_full_collision_closure.md",
+      "sha": "8be4e3e3899e49b9e9d41c6d86144feef922d328"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/fourier_audit_bounded_covariance_collision_and_affine_velocity.md",
+      "sha": "d456a76d35b1e986e3e734a5ecbbb492802cc809"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/native_raw_fold_source_overshoot_and_unclipped_pairing_v1.md",
+      "sha": "42fc995572c4683d88ce7577a4586ce5838aa9b3"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/challenge_bounded_covariance_risk_and_full_collision_closure_v1.md",
+      "sha": "ec1f2338547c72036eb15f4f54a5b5e2a3baaa4a"
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_10.json",
+      "sha": "e439771f2a73dc21360e1a860949cd660d4a473f",
+      "bytes": 9259
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/outputs/runtime_recovery_20261117.json",
+      "sha": "873506149ed7b5637cc2eb10bb73bc6b01ec4f13",
+      "bytes": 3315
+    }
+  ],
+  "status": "Pushed; complete remote tree, all payload blobs, exact parent and branch ref verified.",
+  "local_sync": "Unavailable after runtime disconnection; last synchronized local head was d985a5f9d41ee30190372994aa2f92cd69b373be. No claim of later local index synchronization.",
+  "hash_verification": "Pure JavaScript Git blob SHA-1 implementation checked against standard empty/abc vectors, all30 prior frozen payload hashes, and the pre-outage RGR hash."
+}

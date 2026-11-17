@@ -1,3 +1,17 @@
+# Twelfth evening frontier — active 17 November 2026
+
+The exact target remains unresolved; fixed deadline 05:39:07 UTC.
+
+1. Pay the exact centered-pressure current left by LTA, or the full NVR matrix transport, on the same native law. Third moments justify the signed integral but do not pay it. Conditional covariance floors and zero-ridge passages remain unproved.
+2. NRT reduces bounded regression to a common-moment commutator plus paid native error. Relative moment balances alone are insufficient; use actual full-row chronology and fixed future reward.
+3. PWW now pays polynomial sender/receiver weights on ordinary harmonic work. An independent fresh receiving trace and unbounded current-chart density factors remain outside its scope.
+4. SXC gives a compact-sender, full-receiver near-extreme source crossing bound. Its coverage loss is logarithmic, and exterior rejected births cost the exact h^(-1) sink. Derive actual spatial communication without discarding either term.
+5. The inherited near-local band is established. Extending it to all orders requires a nondegenerating continuation budget, not openness alone. JSG14, FPR16, HEB7/LBE15 and actual spatial occupation remain alternatives.
+
+No complete target candidate is ready for a final resolution audit.
+
+---
+
 # Eleventh evening frontier — active 17 November 2026
 
 The exact target remains unresolved; fixed deadline 05:39:07 UTC.

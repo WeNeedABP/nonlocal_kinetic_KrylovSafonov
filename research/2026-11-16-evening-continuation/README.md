@@ -145,3 +145,30 @@ written reconstruction, not formal or external certification.
 - **BCV26 v2:** A bounded conditional-covariance correction is uniformly comparable to raw-position risk and has full collision current at most C times risk minus half the actual harmonic work, with a separate true-reset gain. Exact transport retains conditional mean, covariance and third-moment terms. Full natural moments hold below d+2sigma. In d=1, sigma>1, unbounded affine-V ridge regression has paid collision and an exact third-centered-moment transport gate; zero-ridge and uniform pressure coercivity are not inferred.
 
 Eleventh publication is pending at these bytes. Remote research remains active.
+
+
+# Twelfth evening milestone — 17 November 2026
+
+Target v1 remains **UNRESOLVED**, with fixed deadline **05:39:07 UTC**.
+Eleven bundles are pushed through dc407e9f2b72061abfea039f7bd6971e531625cd; all 7,364 remote paths were verified at 03:44:27 UTC. Local synchronization stops at publication ten because the runtime is unavailable.
+Observed preservation clock: **2026-11-17 04:04:20 UTC**, elapsed **8:25:13**.
+Remote mathematical research and publication continue within the fixed window.
+
+## Twelfth mathematical milestone
+
+Five frozen notes have separate scoped written audits. CHECKED means internal written reconstruction, not formal or external certification.
+
+- **NVR26:** For d+2sigma>3, a covariance-normalized affine-V ridge is uniformly comparable to raw-position risk, with complete collision bounded by a structural risk clock minus actual work and directional feature energy. A pointwise directional natural sector, all covariance-penalty derivatives and true-reset signs are proved. Exact matrix conditional-pressure transport remains. No conditional covariance floor or zero-ridge current limit is assumed.
+- **LTA26:** In d=1 and sigma>1, the constant-ridge affine-V risk has two leading transport terms absorbed by its retained collision energy whenever rho/epsilon stays bounded. The exact score identity leaves only 2 int m E[e(V-vbar)^2] partial_y b. Same-prior field transfer and product-birth face are exact; coarse timing, centered pressure and moving parameters remain.
+- **NRT26 v2:** The same-law bounded-feature current regression reduces to an exact common-moment commutator plus a positive-power native error, including conditional-product error terms. Full ordinary relative moment balances are retained with a smooth native classifier. A free-ballistic calibration shows those balances and moments alone cannot pay the current; it lacks the full lower row and product chronology and is not a target counterexample.
+- **SXC26 v2:** Coefficient-one sharpness excludes marks below alpha^(1/(4sigma)) for near-extreme crossings at compact polynomial senders. Full receiving tails and actual product-source fidelity give O(alpha^(3/4)) after physical-time integration at source age zero. Near-bit coverage is only O(1/log(1/alpha)). Any rejected exterior births retain their exact h^(-1) sink; there is no unlocalized or fixed-physical-time trace.
+- **PWW26 v2:** On the same actual pre-reward law, full sender-and-postjump-receiver work with polynomial velocity weight k<d+2sigma is O(delta^theta) for every theta<1-k/(d+2sigma). Higher Lyapunov powers, bounded near-bit martingale bracket moments and marked compensation pay the strict range. Actual count weights and recent-law h^(-1) cost retain separate seed and birth errors. No instantaneous fresh receiving energy is inferred.
+
+### Inherited near-local theorem restored to the overview
+
+The inherited exact target also holds in a contrast-dependent near-local band: for each fixed d, lambda and Lambda there is s_bar<1 such that s_bar<s<1 is covered. The complete near-local corollary and its original-density viscosity recovery were reread. This is restored overview coverage of an inherited theorem, not a new result of this window. Openness of good orders does not establish all-order closedness; constants or exponents can degenerate.
+
+Authority: research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md, blob bb2b49a6f8421da2b1f8f40affb84e95fa748009; supporting recovery research/2026-11-02-evening/root_near_local_and_approximation_recovery.md. The fixed sharp exponent, vanishing normalized tail, original-density viscosity bridge and exact-domain rescaling are part of that inherited argument.
+
+
+Eleventh publication is pushed and remotely verified; the twelfth is pending at these bytes. Local HEAD/index remains at publication ten. All mathematical notes and audits after runtime loss are saved directly as exact remote blobs.

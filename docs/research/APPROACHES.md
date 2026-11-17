@@ -441,3 +441,12 @@ follow from the stronger pointwise input. Original-box/far-range defects
 remain explicit. DPW's diagonal near-perfect write additionally excludes
 generic coercive finite-total Osgood clocks, but lacks the fixed future
 spatial reward required by the native problem.
+
+
+## Twelfth evening update: affine pressure and actual weighted work
+
+NVR keeps covariance-penalty derivatives and gives a uniform raw-position risk comparison for d+2sigma>3. LTA pays two scalar affine transport terms with the retained collision coefficient-square energy, leaving a third-centered-pressure current. Ridge/noise manipulations must control that current for the same potential. NRT gives a common-moment commutator; its free-ballistic example excludes closure from relative balances alone but lacks native full-row chronology.
+
+PWW's strict polynomial ordinary-work range includes both actual jump endpoints and correlated reset counts. It does not manufacture a fresh receiving energy trace. SXC uses the exact coefficient-one sharp modulus at compact senders, all receiving tails, and slowly shrinking near-bit levels. Exterior births and logarithmic coverage are distinct unpaid costs. Revisit communication only with those terms retained.
+
+A01's inherited near-local theorem was missing from the concise overview and is now restored after rereading its exact corollary and viscosity-recovery note. It is inherited progress, not a new result in this window.

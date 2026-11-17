@@ -1,8 +1,8 @@
 # Research checkpoint — active evening continuation, 16 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
-10-hour window is ACTIVE. Ten reviewed bundles were published and
-verified; an eleventh mathematical milestone is being preserved. This is
+10-hour window is ACTIVE. Eleven reviewed bundles were published and
+verified; a twelfth mathematical milestone is being preserved. This is
 not a claim that the budget elapsed or that the target is resolved.
 
 ## Execution, repository and preservation
@@ -22,7 +22,7 @@ not a claim that the budget elapsed or that the target is resolved.
 - Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
 - This newly authorized ten-hour window governs residual four-hour wording.
   Keep this deadline fixed across resumptions of THIS run.
-- Latest observed clock: **2026-11-17 03:43:40 UTC**, elapsed **8:04:33**.
+- Latest observed clock: **2026-11-17 04:04:20 UTC**, elapsed **8:25:13**.
   This is measured wall time, not a claim of ten hours or active CPU time.
 - The local runtime became unavailable after the 03:33:51 worker clock;
   exec recovery failed after 45 seconds. Root confirmed at 03:35:03 that
@@ -90,7 +90,13 @@ not a claim that the budget elapsed or that the target is resolved.
   checked, eight intended changes and 22 additions, no deletions.
   Exact local HEAD/index synchronization was verified at 03:20:09.
   Receipt: research/2026-11-16-evening-continuation/outputs/publication_10.json.
-  Eleventh publication is pending at these checkpoint bytes.
+  Eleventh publication was verified at 03:44:27 UTC:
+  dc407e9f2b72061abfea039f7bd6971e531625cd, tree
+  47afb053c38e49855e64496ec48a894f14d85f32; all 7,364 remote paths
+  checked, eight intended changes and 16 additions, no deletions.
+  Later local synchronization is unavailable after runtime disconnection.
+  Receipt: research/2026-11-16-evening-continuation/outputs/publication_11.json.
+  Twelfth publication is pending at these checkpoint bytes.
 
 ## Exact authority and contract
 
@@ -527,6 +533,22 @@ written reconstruction, not formal or external certification.
 - **RGR26:** Finite bounded velocity regression with a positive ridge is uniformly comparable to raw-position risk. The complete live collision current is bounded by C times risk plus actual ordinary work minus a coefficient-square term, independent of position width. True reset supplies pointwise feature-energy coercivity, not a conditional Gram floor. The exact centered transport and ridge-penalty cancellation remain; VSA's different transport estimate cannot be added.
 - **BCV26 v2:** A bounded conditional-covariance correction is uniformly comparable to raw-position risk and has full collision current at most C times risk minus half the actual harmonic work, with a separate true-reset gain. Exact transport retains conditional mean, covariance and third-moment terms. Full natural moments hold below d+2sigma. In d=1, sigma>1, unbounded affine-V ridge regression has paid collision and an exact third-centered-moment transport gate; zero-ridge and uniform pressure coercivity are not inferred.
 
+## Twelfth mathematical milestone
+
+Five frozen notes have separate scoped written audits. CHECKED means internal written reconstruction, not formal or external certification.
+
+- **NVR26:** For d+2sigma>3, a covariance-normalized affine-V ridge is uniformly comparable to raw-position risk, with complete collision bounded by a structural risk clock minus actual work and directional feature energy. A pointwise directional natural sector, all covariance-penalty derivatives and true-reset signs are proved. Exact matrix conditional-pressure transport remains. No conditional covariance floor or zero-ridge current limit is assumed.
+- **LTA26:** In d=1 and sigma>1, the constant-ridge affine-V risk has two leading transport terms absorbed by its retained collision energy whenever rho/epsilon stays bounded. The exact score identity leaves only 2 int m E[e(V-vbar)^2] partial_y b. Same-prior field transfer and product-birth face are exact; coarse timing, centered pressure and moving parameters remain.
+- **NRT26 v2:** The same-law bounded-feature current regression reduces to an exact common-moment commutator plus a positive-power native error, including conditional-product error terms. Full ordinary relative moment balances are retained with a smooth native classifier. A free-ballistic calibration shows those balances and moments alone cannot pay the current; it lacks the full lower row and product chronology and is not a target counterexample.
+- **SXC26 v2:** Coefficient-one sharpness excludes marks below alpha^(1/(4sigma)) for near-extreme crossings at compact polynomial senders. Full receiving tails and actual product-source fidelity give O(alpha^(3/4)) after physical-time integration at source age zero. Near-bit coverage is only O(1/log(1/alpha)). Any rejected exterior births retain their exact h^(-1) sink; there is no unlocalized or fixed-physical-time trace.
+- **PWW26 v2:** On the same actual pre-reward law, full sender-and-postjump-receiver work with polynomial velocity weight k<d+2sigma is O(delta^theta) for every theta<1-k/(d+2sigma). Higher Lyapunov powers, bounded near-bit martingale bracket moments and marked compensation pay the strict range. Actual count weights and recent-law h^(-1) cost retain separate seed and birth errors. No instantaneous fresh receiving energy is inferred.
+
+### Inherited near-local theorem restored to the overview
+
+The inherited exact target also holds in a contrast-dependent near-local band: for each fixed d, lambda and Lambda there is s_bar<1 such that s_bar<s<1 is covered. The complete near-local corollary and its original-density viscosity recovery were reread. This is restored overview coverage of an inherited theorem, not a new result of this window. Openness of good orders does not establish all-order closedness; constants or exponents can degenerate.
+
+Authority: research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md, blob bb2b49a6f8421da2b1f8f40affb84e95fa748009; supporting recovery research/2026-11-02-evening/root_near_local_and_approximation_recovery.md. The fixed sharp exponent, vanishing normalized tail, original-density viscosity bridge and exact-domain rescaling are part of that inherited argument.
+
 ## Active obligations and concrete actions
 
 1. **Native terminal information:** derive a same-law estimate using actual
@@ -544,16 +566,16 @@ written reconstruction, not formal or external certification.
    in its block contraction. Repeating that perturbative argument at full
    discrepancy does not close it.
 
-NEXT_ACTION: pay the exact conditional-moment transport in RGR10,
-BCV18 or the restricted affine-V BCV30, retaining the SAME actual field,
-current optimizer and raw-position coarse/fine faces. Their full collision
-is now paid uniformly in observation width. VSA's transport estimate uses
-a different potential and cannot be added to them. A covariance-normalized
-ridge is being tested with its full metric derivative retained. HCP gives
-stronger raw component production, but its complete source cancels that
-production and returns OPJ. Keep the original-box/far-range defect explicit.
-Continue remotely using GitHub after local runtime loss; fixed deadline
-05:39:07 UTC is unchanged. JSG14 and alternate gates remain open.
+NEXT_ACTION: pay the remaining centered-pressure transport in LTA14/NVR17,
+or the same-law NRT common-moment commutator, retaining actual native field,
+current optimizer and raw-position coarse/fine faces. Full collision is
+paid; LTA also absorbs its two leading transport terms when rho/epsilon
+is bounded. PWW pays polynomial factors on ordinary physical work, not a
+conditional pressure or independent receiving trace. SXC gives compact
+near-extreme source crossings with full receivers and an explicit rejected-
+birth sink, but no spatial communication sign. Test whether full native
+chronology supplies that missing pairing. Every moving-width/ridge term
+remains. Continue through GitHub to fixed deadline 05:39:07 UTC.
 
 ALTERNATIVE_ACTION: an actual common-output communication estimate at
 arbitrary contrast. Preserve all partial results and explicit obstructions.
