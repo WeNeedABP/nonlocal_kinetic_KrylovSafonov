@@ -68,3 +68,17 @@ at bcce6c1ebcc35aac2d6d0556f32f7b7a6a081118 (7,255 paths), receipt
 outputs/publication_06.json. Seventh publication is pending at these bytes.
 Observed clock 01:15:41 UTC, elapsed 5:36:34. Research remains active;
 the fixed 05:39:07 UTC deadline and exact target are unchanged.
+
+
+Eighth milestone: SLB/SLT isolate fixed-level crossing tails and the open
+fresh trace. WTO/GTC defeat absolute-transport surrogates while their
+actual crossings are absent or paid. DCP/ODR gives the exact convex-pair
+and same-prior ledger, whose binary source remains Brier. ABF validly
+hides birth time without removing actual old-parent flux. MPT v2 credits
+the inherited SMT obstruction; SAG blocks a bounded scalar stable inverse.
+Nine notes have separate scoped written audits. General phase occupation
+is already singular by AVS/HPS; only actual X-time small-power bounds are
+prospective. Seventh publication was verified at c933921e57a3a074aa6ffa73857fbed07e015c8d
+(7,285 paths), receipt outputs/publication_07.json. Eighth publication is
+pending at these bytes. Observed clock 01:54:10 UTC, elapsed 6:15:03.
+Research remains active until the fixed 05:39:07 UTC deadline.

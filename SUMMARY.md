@@ -1,3 +1,76 @@
+# Eighth evening milestone — 17 November 2026
+
+Target v1 remains **UNRESOLVED**, with fixed deadline **05:39:07 UTC**.
+Seven bundles are pushed and verified through
+`c933921e57a3a074aa6ffa73857fbed07e015c8d`, all 7,285 paths checked.
+Observed preservation clock: **01:54:10 UTC**, elapsed **6:15:03**.
+This is an active research checkpoint, not an end-of-window claim.
+
+The investigation has isolated a finer native object than receiving
+energy. SLB pays the complete sender and receiving tails of jumps
+crossing two fixed field levels by product-source fidelity. Convex
+hinges pay the actual ordinary and counted crossing occupation, with
+the true accumulated-reward receiver. This controls newborn-age mass,
+not its age-zero source trace. SLT obtains a sufficient instantaneous
+bound by applying the original-even elliptic theorem at the adaptive
+velocity scale (1+sup_v|T U|)^(-1/sigma). That weighted-transport input
+is an extra condition.
+
+WTO and GTC show precisely why absolute transport is too strong a
+replacement. A small fast time oscillation in one terminal laminate
+cell makes fidelity times the transport supremum diverge. Oscillating
+all terminal cells in the remote gray construction also makes the
+local gray-restricted absolute transport integral diverge. Both retain
+one fixed contrast, full relative receiving tails, the SAME actual
+fixed-gap future spatial time-average reward, genuine product parents,
+and vanishing one-color fidelity/ordinary/counted work. Yet WTO's fixed
+crossings are eventually absent, and GTC has a uniform positive velocity
+Holder modulus that pays every fixed separated crossing by fidelity.
+These examples do not supply the native nondegenerate two-color face.
+
+DCP constructs two smooth convex cutoffs with disjoint supports. Their
+negative mixed carre is exactly the separated crossing current
+f0(U)J1+f1(U)J0. Bit-relative supporting-line defects give its complete
+native ordinary and count budget. ODR derives the entire off-diagonal
+posterior ledger under the unchanged base prior. A gray incoming-prior
+refit term is paid using JMK's GLOBAL floor on the existing JSG schedule;
+ordinary fidelity is not silently evaluated under a different prior.
+The apparent extra crossing gain cancels in the centered physical
+ledger. In the exact binary limit the remaining source is precisely
+Brier's unsigned risk-minus-source-risk plus its negative refit square.
+
+ABF tests forgetting original birth time. An absolute focal horizon
+permits a fixed mixture of already-born cohorts while preserving the
+same law, field, bit, receiver and common fine classifier. The original
+birth source is retained if earlier times are used. A new coarse bound
+uses actual moments and the positive copy floor, without pretending
+the mixed recent law is a product. Its exact nonnegative Jensen mixture
+penalty has an unsigned derivative. OPJ's actual old-parent flux remains.
+
+The coefficient-potential route also received two precise checks. MPT
+v2 credits SMT for the already established actual stable-copy multiscale
+telescope obstruction. Its additions are a full-real Gaussian initial
+snapshot and the exact moving-weight redistribution cost C/tau. The
+stationary signed current is zero; positive markwise bounds lose that
+cancellation. SAG shows that the scalar stable inverse of L_q^*1 can
+have oscillation growing with the number of physical mark scales even
+though the normalized sender symbol remains bounded. Its adjoint is an
+operator, not a bounded positive pointwise coefficient. This blocks that
+scalar reduction, not every signed operator argument.
+
+Nine frozen statements have separate scoped written audits. The older
+AVS/HPS result, reread in full at its load-bearing steps, already makes
+general PHASE occupation purely singular from smooth product sources.
+Any positive occupation proposal must therefore target actual X-time.
+PFC's mixed carrier norm is an additional premise, not a consequence of
+marginal velocity Frostman control; MCE/RVP exclude it generically.
+Small structural spatial L^p estimates and native TV communication
+remain open. Next actions are actual killed-path level geometry and
+the exact signed source/current, while preserving every source, copy,
+physical and time-boundary term. Research continues after preservation.
+
+---
+
 # Seventh evening milestone — 17 November 2026
 
 Target v1 remains **UNRESOLVED**. The fixed deadline is **05:39:07 UTC**.

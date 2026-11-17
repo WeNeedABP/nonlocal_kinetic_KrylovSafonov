@@ -1270,3 +1270,83 @@ READ_NEXT: The complete exact hypotheses and final unpaid obligation in the froz
 - [outputs/publication_06.json](outputs/publication_06.json), `4441f08763ef7f3b3a6296a09b197441e585416c`.
 
 JCP records the complete reread of TFV and TSP: full matched kinetic copies and absorption of auxiliary velocity shifts were already present. The new joint matrix feature retains the SAME spatial TBC observation. BTG credits the inherited VM25 rectangle. Caffarelli--Silvestre, CPAM 2009, Theorem 12.1 was checked in the complete primary text solely for the stated extra bounded-transport gate. CHECKED is scoped written review, not formal certification.
+
+## Eighth milestone — exact level geometry and the remaining signed source
+
+### SLB26 — CHECKED at the stated scope
+FILE: [notes/native_separated_level_crossings_and_exact_receiving_boundary.md](notes/native_separated_level_crossings_and_exact_receiving_boundary.md)
+SOURCE_HASH: `b319dd96843e3b88b2b7b7c7c9c5a86192e7cdbe`
+SUMMARY: Full Student sender/receiver tails pay fixed-level crossings above a physical mark cutoff by source fidelity. Convex hinges pay the complete actual ordinary and counted crossing occupation. Newborn-age crossing mass is paid, but its age-zero fresh trace remains OPEN.
+REVIEW: [audits/root_audit_separated_level_boundary_reduction.md](audits/root_audit_separated_level_boundary_reduction.md), `a99b7786a22749b65c7df936f797f268da770289`.
+
+READ_NEXT: The exact hypotheses, current predictor/source conventions, and final unpaid obligation.
+
+### SLT26 — CHECKED at the stated scope
+FILE: [notes/challenge_separated_level_crossing_trace_and_transport_scale.md](notes/challenge_separated_level_crossing_trace_and_transport_scale.md)
+SOURCE_HASH: `bf8d3ecb9d5f9e8ef817074fa25319f244a02393`
+SUMMARY: At frozen time/position the original-even elliptic theorem, applied at adaptive radius (1+sup_v|L^gU|)^(-1/sigma), excludes short fixed-gap crossings. Complete receiving exchange gives the sufficient fresh-source bound C(1+sup_v|T U|)epsilon_B. Its weighted transport premise is additional, not proved by native fidelity.
+REVIEW: [audits/native_audit_separated_level_transport_scale.md](audits/native_audit_separated_level_transport_scale.md), `f1281b8eddc3b477518bb61951aac70a435e9d44`.
+
+READ_NEXT: The exact hypotheses, current predictor/source conventions, and final unpaid obligation.
+
+### WTO26 — CHECKED at the stated scope
+FILE: [notes/challenge_time_oscillating_cell_and_weighted_transport_fidelity.md](notes/challenge_time_oscillating_cell_and_weighted_transport_fidelity.md)
+SOURCE_HASH: `b64d972b2497c5c97e9c12eac563623037a5600e`
+SUMMARY: A tiny rapidly time-oscillating terminal cell preserves the exact global full-tail selector margin at one fixed contrast. The same actual fixed-gap spatial time-average reward has vanishing one-color fidelity/work but divergent fidelity times sup-transport cost. Every fixed-level crossing is eventually zero. This refutes that surrogate premise implication only.
+REVIEW: [audits/native_audit_time_oscillating_cell_weighted_transport.md](audits/native_audit_time_oscillating_cell_weighted_transport.md), `92647812cd6e7b7bb66448150f874985184f8e45`.
+
+READ_NEXT: The exact hypotheses, current predictor/source conventions, and final unpaid obligation.
+
+### GTC26 — CHECKED at the stated scope
+FILE: [notes/challenge_gray_local_transport_cost_with_paid_separated_crossings.md](notes/challenge_gray_local_transport_cost_with_paid_separated_crossings.md)
+SOURCE_HASH: `f3b1e327575ff1359550a885592dce3d20fb42f3`
+SUMMARY: Oscillations in all terminal cells of the remote gray construction make the local gray-weighted absolute transport source diverge, despite small actual one-color fidelity and counted work. Full relative tail margins and the same future spatial reward are retained. A uniform positive velocity Holder exponent nevertheless pays ALL fixed separated-level crossings by fidelity. No two-color or target failure follows.
+REVIEW: [audits/fourier_audit_gray_local_transport_and_paid_crossings.md](audits/fourier_audit_gray_local_transport_and_paid_crossings.md), `a5cc54420d5e76bf9c20a337defa2678dfd6b259`.
+
+READ_NEXT: The exact hypotheses, current predictor/source conventions, and final unpaid obligation.
+
+### DCP26 — CHECKED at the stated scope
+FILE: [notes/challenge_disjoint_convex_pair_and_exact_crossing_ledger.md](notes/challenge_disjoint_convex_pair_and_exact_crossing_ledger.md)
+SOURCE_HASH: `69f30d2c08fef67dfab53908c2638bd91c4e1ecb`
+SUMMARY: Two disjoint smooth convex cutoffs have exact mixed-carre identity C=-Gamma(f0(U),f1(U))=f0(U)J1+f1(U)J0>=0, supported only on separated crossings. Bit-relative supporting-line defects pay its actual ordinary/count occupation with the true accumulated-reward receiver. Its literal fresh-source trace remains separate and open.
+REVIEW: [audits/root_audit_disjoint_convex_crossing_pair.md](audits/root_audit_disjoint_convex_crossing_pair.md), `2a9db93a9e562854fe9ac660f14e318294921ce3`.
+
+READ_NEXT: The exact hypotheses, current predictor/source conventions, and final unpaid obligation.
+
+### ODR26 — CHECKED at the stated scope
+FILE: [notes/native_disjoint_pair_off_diagonal_risk_and_literal_source.md](notes/native_disjoint_pair_off_diagonal_risk_and_literal_source.md)
+SOURCE_HASH: `2d1c10ac60c728e903f49aee6b989da0b49936c6`
+SUMMARY: The same-base-prior off-diagonal posterior risk has exact full physical/copy/source ledgers and native faces. Its incoming gray-posterior refit is paid by the global JMK floor on the JSG schedule. The apparent separated-crossing gain cancels in the centered ledger; in the binary limit the surviving source is precisely Brier, including its unsigned risk-minus-source-risk.
+REVIEW: [audits/challenge_audit_disjoint_pair_off_diagonal_risk.md](audits/challenge_audit_disjoint_pair_off_diagonal_risk.md), `0f7300d3736c4f640b306d944f442749d032baf0`.
+
+READ_NEXT: The exact hypotheses, current predictor/source conventions, and final unpaid obligation.
+
+### ABF26 — CHECKED at the stated scope
+FILE: [notes/native_absolute_clock_birth_forgetting_and_jensen_gap.md](notes/native_absolute_clock_birth_forgetting_and_jensen_gap.md)
+SOURCE_HASH: `f1ebb725e9d97e2bc9a9c39c4abd7c22ba4d00ad`
+SUMMARY: Using an absolute focal horizon legitimately hides original birth S after all cohorts are born, with unchanged actual law, field, bit, receiver and fine classifier. The original birth boundary is retained before then. Coarse/fine faces survive; the exact nonnegative mixture Jensen gap has an unsigned derivative and leaves OPJ old-parent flux. No coarea or source sign is gained.
+REVIEW: [audits/root_audit_absolute_clock_birth_forgetting.md](audits/root_audit_absolute_clock_birth_forgetting.md), `7071e18f957dc18c05747e78b09e4d4192981d0c`.
+
+READ_NEXT: The exact hypotheses, current predictor/source conventions, and final unpaid obligation.
+
+### MPT26 v2 — CHECKED at the stated scope
+FILE: [notes/fourier_moving_mark_weight_blocks_positive_heat_potential_telescope.md](notes/fourier_moving_mark_weight_blocks_positive_heat_potential_telescope.md)
+SOURCE_HASH: `f0ef3f32cfd9d6534d6c7a553c7871981e34f38e`
+SUMMARY: The main positive moving-mark telescope obstruction is inherited SMT, explicitly credited in v2. Additions reconstruct the complete Gaussian-copy phase realization, a full-real Gaussian initial snapshot, and the exact moving-weight derivative with total variation C/tau. Bounded normalized mass does not pay that redistribution. The actual stationary signed current remains zero.
+REVIEW: [audits/root_audit_moving_weight_gaussian_additions_and_provenance.md](audits/root_audit_moving_weight_gaussian_additions_and_provenance.md), `294dea3fc79680ff27edc7a9edf38fb4f546696b`.
+
+READ_NEXT: The exact hypotheses, current predictor/source conventions, and final unpaid obligation.
+
+### SAG26 — CHECKED at the stated scope
+FILE: [notes/fourier_signed_stable_inverse_is_not_a_bounded_coefficient.md](notes/fourier_signed_stable_inverse_is_not_a_bounded_coefficient.md)
+SOURCE_HASH: `283351f9fe1d6c346e25716735f5b87a72bec2c8`
+SUMMARY: For one finite actual annular row and a full-real wrapped-Haar initial law, the scalar stable inverse of L_q^*1 has oscillation growing with the number of mark scales and can become negative. The normalized sender symbol remains bounded; its adjoint is an operator, not a bounded positive multiplier. This is an initial-snapshot scalar-reduction obstruction, not a general signed-potential or spatial L^p impossibility.
+REVIEW: [audits/root_audit_signed_inverse_scalar_coefficient.md](audits/root_audit_signed_inverse_scalar_coefficient.md), `317324f26addd4fc2c757dae9129878c8c64e280`.
+
+READ_NEXT: The exact hypotheses, current predictor/source conventions, and final unpaid obligation.
+
+### Preserved provenance correction and verified seventh publication
+- [versions/fourier_moving_mark_weight_blocks_positive_heat_potential_telescope_v1.md](versions/fourier_moving_mark_weight_blocks_positive_heat_potential_telescope_v1.md), `a718390a1de2ac8b2295295e651b86a198cc9fd7`.
+- [outputs/publication_07.json](outputs/publication_07.json), `ba87d757ec04acaab522e4137ecfec50b1a958ff`.
+
+MPT v2 corrects discovery provenance: SMT already supplies the actual stable-copy multiscale obstruction. The older AVS/HPS chain also already gives pure PHASE occupation singularity from smooth product sources; any remaining occupation proposal must concern actual X-time only. PFC requires an explicit mixed carrier density, excluded generically by MCE/RVP; marginal velocity Frostman control alone does not supply it. Complete relevant sources were reread, not silently promoted to target theorems. CHECKED means scoped written internal review.

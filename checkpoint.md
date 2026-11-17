@@ -1,8 +1,8 @@
 # Research checkpoint — active evening continuation, 16 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
-10-hour window is ACTIVE. Six reviewed bundles were published and
-verified; a seventh mathematical milestone is being preserved. This is
+10-hour window is ACTIVE. Seven reviewed bundles were published and
+verified; an eighth mathematical milestone is being preserved. This is
 not a claim that the budget elapsed or that the target is resolved.
 
 ## Execution, repository and preservation
@@ -22,7 +22,7 @@ not a claim that the budget elapsed or that the target is resolved.
 - Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
 - This newly authorized ten-hour window governs residual four-hour wording.
   Keep this deadline fixed across resumptions of THIS run.
-- Latest observed clock: **2026-11-17 01:15:41 UTC**, elapsed **5:36:34**.
+- Latest observed clock: **2026-11-17 01:54:10 UTC**, elapsed **6:15:03**.
   This is measured wall time, not a claim of ten hours or active CPU time.
 - Shell, files, primary web sources, GitHub connector, clock and three
   workers are available. There is no claimed platform boundary or promised
@@ -63,7 +63,13 @@ not a claim that the budget elapsed or that the target is resolved.
   checked, eight intended changes and 32 additions, no deletions.
   Exact local HEAD/index synchronization was verified at 00:41:28.
   Receipt: `research/2026-11-16-evening-continuation/outputs/publication_06.json`.
-  Seventh publication is pending at these checkpoint bytes.
+  Seventh publication was verified at 01:18:46 UTC:
+  `c933921e57a3a074aa6ffa73857fbed07e015c8d`, tree
+  `a5015e7840e20337bafd0f7ca59ec30f977c208e`; all 7,285 paths
+  checked, eight intended changes and 30 additions, no deletions.
+  Exact local HEAD/index synchronization was verified at 01:19:22.
+  Receipt: `research/2026-11-16-evening-continuation/outputs/publication_07.json`.
+  Eighth publication is pending at these checkpoint bytes.
 
 ## Exact authority and contract
 
@@ -406,6 +412,41 @@ and fixed deadline are unchanged; CHECKED is not formal certification.
   true survival probability. Weaker norms, TV overlap and small structural
   L^p exponents are not excluded.
 
+## Eighth mathematical milestone
+
+Nine frozen notes have separate scoped written audits. The exact target
+and fixed deadline are unchanged. CHECKED is internal written review.
+
+- **SLB/SLT:** complete source crossing tails and actual age occupation
+  are paid. A frozen elliptic adaptive-radius argument gives the extra
+  sufficient weighted sup-transport gate. The literal age-zero trace
+  remains OPEN.
+- **WTO/GTC:** one-cell and all-terminal-cell time oscillations preserve
+  the exact fixed-contrast actual spatial reward law and full tails.
+  Fidelity-weighted sup transport, and even local gray absolute
+  transport, can diverge while native one-color fidelity/work vanish.
+  Nevertheless all fixed separated crossings are absent or paid.
+  GTC retains a uniform positive velocity Holder exponent.
+- **DCP/ODR:** the disjoint convex pair gives an exact signed crossing
+  current and actual counted budget. Its same-prior off-diagonal risk
+  retains full physical/copy/source terms. JMK pays the incoming gray
+  refit on the JSG schedule; the centered crossing gain cancels and
+  the binary limit is exactly the original Brier source.
+- **ABF:** original birth can legitimately be hidden on an absolute
+  clock after all cohorts are born. Native faces survive, while every
+  original birth boundary and actual old-parent current remain.
+  The nonnegative Jensen mixture gap has an unsigned derivative.
+- **MPT v2/SAG:** SMT already proves the positive moving-mark telescope
+  obstruction. MPT adds explicit Gaussian/signed-weight calculations
+  and corrects that provenance. SAG proves that a signed stable inverse
+  scalar coefficient need not stay bounded or positive, although the
+  sender symbol does. Neither excludes every signed operator route.
+- **Recovered scope:** AVS/HPS already gives pure PHASE occupation
+  singularity from smooth product starts. Any prospective small-power
+  bound concerns actual X-time only. PFC requires an additional mixed
+  carrier density, not just global velocity Frostman bounds; MCE/RVP
+  excludes that premise generically.
+
 ## Active obligations and concrete actions
 
 1. **Native terminal information:** derive a same-law estimate using actual
@@ -423,18 +464,17 @@ and fixed deadline are unchanged; CHECKED is not formal certification.
    in its block contraction. Repeating that perturbative argument at full
    discrepancy does not close it.
 
-NEXT_ACTION: prove JSG14 on the SAME periodic joint-copy family, using
-its literal source refit, retained D/4 and actual old-parent transport.
-JHT/JRT/JSG have paid the full current and their polynomial/fine-face
-errors. OPJ isolates the unpaid old-parent flux and prevents double
-counting fresh collisions in the product limit. Test fixed separated-
-level crossings and genuinely separated native colors; NSM/RGT's full
-gray-energy obstruction is one-color and RGT's receivers escape.
-In parallel test a complete small-power markwise occupation potential,
-including the exact mark diagonal and scale-weight derivative; MZD now
-rules out generic mass-zero L2 repair. FPR16, LDC and HEB7/LBE15 retain
-their distinct actual-law obligations. Do not infer Holder failure from
-energy divergence or change contrast while claiming a fixed-tuple result.
+NEXT_ACTION: close JSG14 for its unchanged native population, or use
+SLB/DCP's actual separated-crossing age occupation without assuming its
+age-zero source trace. Test actual stopped/killed paths with all receiving
+terms; ODR's off-diagonal posterior does not improve the Brier source by
+itself. ABF validly forgets birth time but leaves OPJ's old-parent flux.
+For a spatial small-power route keep actual X-time, signed mark effects,
+the exact parameter constant and actual count-weighted reference law.
+SMT already blocks the positive moving-mark telescope and SAG rules out
+its bounded scalar inverse-coefficient replacement. FPR16 and HEB7/LBE15
+retain their distinct full-law obligations. No derivative-energy example
+is a fixed-tuple all-positive-exponent target counterexample.
 
 ALTERNATIVE_ACTION: an actual common-output communication estimate at
 arbitrary contrast. Preserve all partial results and explicit obstructions.

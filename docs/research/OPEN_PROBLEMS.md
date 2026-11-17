@@ -1,3 +1,36 @@
+# Eighth evening frontier — active 17 November 2026
+
+The exact target remains unresolved; the fixed deadline is 05:39:07 UTC.
+
+1. Prove the exact JSG14 source-minus-square inequality for the SAME
+   native two-color law, predictor and literal source, with its required
+   tight clock and reciprocal-divergent amplification. OPJ's old-parent
+   flux survives both the product limit and ABF's valid birth forgetting.
+2. Pay SLB/DCP's separated-level age-zero source trace, or use the actual
+   age occupation without replacing it by a boundary density. Test
+   stopped/killed actual paths with their complete receiving operator.
+   ODR proves that the off-diagonal posterior alone reduces to the old
+   Brier source; its gray refit error is paid, not its unsigned source.
+3. Do not infer this trace from full energy or absolute transport.
+   WTO defeats a fidelity-weighted transport supremum; GTC defeats even
+   a local gray absolute transport integral while its actual separated
+   crossings remain paid. Both lack a nondegenerate two-color coarse face.
+4. A prospective small-power occupation estimate must concern actual
+   X-time, not phase space (AVS/HPS). SMT already blocks the positive
+   normalized moving-mark telescope, and SAG blocks replacing its signed
+   aggregate by one bounded scalar coefficient. A common-kernel relative
+   power argument must retain its parameter constant and exact actual
+   count/reference population; no deterministic cap is assumed on the
+   ordinary conservative law.
+5. FPR16's actual-parent/reference-future fine remainder, HEB7/LBE15's
+   incoming and ordinary traces, and genuinely two-color geometry remain
+   distinct alternatives. PFC's mixed carrier premise is not supplied
+   by a global velocity slab estimate or by forgetting original birth.
+
+No complete target candidate is available for a final resolution audit.
+
+---
+
 # Seventh evening frontier — active 17 November 2026
 
 The exact target remains unresolved; the fixed deadline is 05:39:07 UTC.

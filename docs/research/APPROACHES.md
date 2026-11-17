@@ -334,3 +334,34 @@ possible despite the L2 examples. Do not repeat the same-energy shortcut.
 [JSG](../../research/2026-11-16-evening-continuation/notes/native_joint_frame_composite_schedule_and_exact_source_gate.md),
 [RGT](../../research/2026-11-16-evening-continuation/notes/challenge_remote_gray_receiver_energy_with_small_native_fidelity.md),
 [MZD](../../research/2026-11-16-evening-continuation/notes/fourier_mass_zero_cosets_and_single_row_local_l2_failure.md).
+
+
+## A25 — Separated crossings, exact off-diagonal source, and signed potentials
+
+**What survived:** SLB pays full crossing tails and actual newborn-age
+mass. SLT gives a sufficient adaptive elliptic transport gate. DCP's
+disjoint convex pair yields an exact signed crossing current and native
+count budget. ODR retains the full same-prior posterior ledger and pays
+its incoming gray refit by a global copy floor. ABF legitimately hides
+original birth on an absolute clock without losing the common fine face.
+
+**Where these extensions stop:** the age-zero crossing source is still
+unpaid. ODR's centered crossing gain cancels; its binary specialization
+is Brier's original unsigned source. ABF retains actual old-parent flux
+and a Jensen penalty with unsigned derivative. WTO and GTC refute the
+two absolute-transport surrogates while fixed-level crossings stay paid.
+These are one-color calibrations, not native two-color failures.
+
+**Potential provenance and scope:** SMT already defeats a positive
+moving-mark telescope; MPT v2 records that provenance and computes its
+exact C/tau redistribution cost. SAG shows the signed scalar stable
+inverse can grow with mark-scale count; the bounded symbol is an operator
+coefficient. AVS/HPS already defeats general PHASE L^p occupation.
+Actual X-time small-power or signed operator estimates remain possible,
+but neither a mixed carrier density nor a parameter gain is assumed.
+
+**Revisit when:** actual stopping/killing retains enough communication
+while paying its complete operator, the native two-color source admits
+a signed estimate, or a spatial-only relative-power argument supplies
+all parameter, mark and physical-face costs. See the
+[eighth milestone source/audit index](../../research/2026-11-16-evening-continuation/SOURCE_INDEX.md).

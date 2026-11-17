@@ -1,0 +1,213 @@
+{
+  "publication": 7,
+  "verified_utc": "2026-11-17 01:18:46 UTC",
+  "parent": "bcce6c1ebcc35aac2d6d0556f32f7b7a6a081118",
+  "head": "c933921e57a3a074aa6ffa73857fbed07e015c8d",
+  "tree": "a5015e7840e20337bafd0f7ca59ec30f977c208e",
+  "branch": "main",
+  "remote_repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "base_paths": 7255,
+  "result_paths": 7285,
+  "intended_changes": 8,
+  "intended_additions": 30,
+  "unexpected_changes": [],
+  "deletions": [],
+  "payload_files": [
+    {
+      "path": "README.md",
+      "sha": "3125d75570e29d8157b64aa1173531a4b81bc7d6",
+      "bytes": 4844
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "6e4b20b4bd73061c98cd4479271016719f9bdeae",
+      "bytes": 119488
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "fa4aff4b3ba21730b710ae5b615a1a60c15ade08",
+      "bytes": 29316
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "sha": "f095879113dd19cc6f2d4d19c55021580951edea",
+      "bytes": 47429
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "sha": "78ece41ac6b1686313ac363af0e1468f4eaa8af0",
+      "bytes": 64494
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "sha": "e06231e19c9592c3b7b85dc9f9c0ad03f9034202",
+      "bytes": 45517
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/README.md",
+      "sha": "482cea61fe0d10739496fcf033939eda829f682a",
+      "bytes": 6242
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/SOURCE_INDEX.md",
+      "sha": "2d83aea4d75971ca025da48234a7fb5a8c4fe4a1",
+      "bytes": 100987
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/challenge_audit_bounded_transport_joint_holder_gate.md",
+      "sha": "9c1162373560a8d52e0c0d68e4cc4232ad5a7d89",
+      "bytes": 6552
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/native_audit_natural_spatial_terminal_receiving_energy.md",
+      "sha": "8934eb0a67331f4bf84db4bdbbde758fd9693d33",
+      "bytes": 11831
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/native_audit_natural_time_averaged_spatial_receiving_energy.md",
+      "sha": "b34a08530804c7ecf5b54bf845d2c9774e7aa162",
+      "bytes": 11948
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/native_audit_remote_gray_receiving_energy.md",
+      "sha": "0c5b98aeef2cbfb1de6a39fdc1a03b2e42139bda",
+      "bytes": 15109
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_fixed_template_holder_threshold.md",
+      "sha": "970ab1af368cdd55c21ac7928b5bc2e96abc9996",
+      "bytes": 3186
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_full_tail_matrix_product_curvature.md",
+      "sha": "8946965f9ce054a1486c080f9f91bf57dd04f782",
+      "bytes": 3528
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_joint_copy_covariant_absorption.md",
+      "sha": "831a2e7bd3a50e6e7e157671434e1800c6f64b86",
+      "bytes": 4427
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_joint_copy_matrix_kernel_and_periodization.md",
+      "sha": "8200d9251b53fc99cd2b8609d0fa1b5c1bd55fa6",
+      "bytes": 4431
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_joint_frame_composite_source_gate.md",
+      "sha": "79de8181057f8627e1479fab90fa6b1a76ec6a0d",
+      "bytes": 3571
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_mass_zero_coset_local_l2_obstruction.md",
+      "sha": "d9652dc9e66aab86c199eafe502d4d12b0708a89",
+      "bytes": 5226
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_old_parent_flux_signed_primitive.md",
+      "sha": "fc725f6ae6a8d97dbe9af7abbaa93df420316ba6",
+      "bytes": 2990
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_periodic_joint_harmonic_transfer.md",
+      "sha": "e8304841fc0be6e8c482a8baaf86266c2ce06172",
+      "bytes": 4999
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_periodic_recent_product_current_transfer.md",
+      "sha": "0b0aa4029ad46d8cfa6762990f4e046a51fb6b85",
+      "bytes": 3769
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_fixed_template_holder_threshold_and_transport_gate.md",
+      "sha": "59f372111cdefc55f49fb4f71256df63fdf7123c",
+      "bytes": 11348
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_natural_spatial_terminal_laminate_receiving_energy.md",
+      "sha": "062422cb4a09e759f25a905a9e900e4c6cd6970e",
+      "bytes": 26124
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_natural_time_averaged_spatial_reward_energy_obstruction.md",
+      "sha": "d1f525f036e9748beae35ca0737cdaa502488983",
+      "bytes": 17730
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_remote_gray_receiver_energy_with_small_native_fidelity.md",
+      "sha": "afec2527e8471fb27d532a8d132757bf1a0653e4",
+      "bytes": 22228
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_full_tail_matrix_current_and_product_covariant_curvature.md",
+      "sha": "6f44c45064f1987cbf41b9b9d4767a5a182c7515",
+      "bytes": 9034
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_joint_copy_matrix_kernel_floor_and_periodic_scores.md",
+      "sha": "f3a922b215c404ab35fd4a441ea00b07f0941200",
+      "bytes": 12011
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_joint_copy_provenance_against_fixed_velocity_observations.md",
+      "sha": "ffb4845fb852c88a01268f4869b160031611d048",
+      "bytes": 5401
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_joint_copy_velocity_frame_and_covariant_absorption.md",
+      "sha": "64d15cf226b12ea10331715bfab5b208c74e2a50",
+      "bytes": 12673
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_mass_zero_cosets_and_single_row_local_l2_failure.md",
+      "sha": "e562d530b008ce192f948c53906847c0a014c451",
+      "bytes": 17157
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_old_parent_flux_and_signed_recent_source_primitive.md",
+      "sha": "36e00215160bb55da97a55693c30b985670bebc5",
+      "bytes": 7989
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_periodic_recent_product_covariant_current_transfer.md",
+      "sha": "33780b0a3c5b54bbbcc4791c4c025e6e72add68e",
+      "bytes": 12184
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_joint_frame_composite_schedule_and_exact_source_gate.md",
+      "sha": "fec603e4fc0bc3c7fea53ef6d10cea0a79d1ff47",
+      "bytes": 11039
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_periodic_joint_copy_harmonic_transfer.md",
+      "sha": "b4a40dd97005b23590600a9ddf57e6cc967cb49b",
+      "bytes": 20360
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/root_bounded_transport_velocity_to_joint_holder_gate.md",
+      "sha": "ad915aca23bacdeef33dedca2b120b6371495715",
+      "bytes": 8009
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_06.json",
+      "sha": "4441f08763ef7f3b3a6296a09b197441e585416c",
+      "bytes": 580
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/native_periodic_joint_copy_harmonic_transfer_v1.md",
+      "sha": "b0d3a6e7d08d43fe584918e04dc8abcc7404597f",
+      "bytes": 17463
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/native_periodic_joint_copy_harmonic_transfer_v2.md",
+      "sha": "d007b8c5c92c67be98c2ecc1cf828dc336527c7c",
+      "bytes": 19283
+    }
+  ],
+  "complete_remote_tree_verified": true,
+  "local_sync_pending": false,
+  "local_sync_verified_utc": "2026-11-17 01:19:22 UTC",
+  "local_head": "c933921e57a3a074aa6ffa73857fbed07e015c8d",
+  "local_tree": "a5015e7840e20337bafd0f7ca59ec30f977c208e",
+  "complete_local_index_verified": true
+}
