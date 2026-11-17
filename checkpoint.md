@@ -789,3 +789,15 @@ the stated hypotheses.
 ```
 
 <TARGET_PROBLEM_END>
+
+## Post-window repository recovery — 17 November 2026
+
+The [preservation report](docs/research/recovery/2026-11-17-repository-integrity.md)
+and [verification data](docs/research/recovery/2026-11-17-repository-integrity.json)
+record a successful check of closing commit `f36c484b0c52868078fbdf9f4ee579695e81073a`.
+All 433 window files, 424 source-index blob references, 15 publication receipts,
+and the 16-commit research chain are present. No research artifacts were found
+missing. The local checkout was recovered from publication 2 to the final
+published snapshot with all current-window files materialized and hash-verified.
+This preservation-only task does not reopen the expired research window or
+change the unresolved-target and ORD26-independent-audit-pending statuses.

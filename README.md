@@ -91,3 +91,10 @@ arguments, a vanishing noisy floor, positive critical clocks or a small
 recent-source primitive do not establish native communication.
 The [checkpoint](checkpoint.md) records the final exact obligations,
 fixed deadline and publication state.
+
+## Repository preservation check
+
+The [17 November recovery report](docs/research/recovery/2026-11-17-repository-integrity.md)
+verifies the complete closing publication, exact target, source references and
+preserved versions, and records restoration of the local research checkout.
+The mathematical status and closed research deadline above are unchanged.

@@ -1,0 +1,242 @@
+{
+  "scope": "Repository preservation and recovery; mathematical status unchanged",
+  "result": "PASS: no missing recorded research artifacts or unique uncommitted local work found",
+  "recovery_started_utc": "2026-11-17 07:31:57 UTC",
+  "checked_at_utc": "2026-11-17 07:48:52 UTC",
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "main",
+  "verified_research_commit": "f36c484b0c52868078fbdf9f4ee579695e81073a",
+  "verified_research_tree": "de7fb0112fa0ea106d1eeee6da3f63e1c14fd12e",
+  "recursive_tree_truncated": false,
+  "blob_paths": 7479,
+  "unique_blobs": 7443,
+  "research_baseline_commit": "bcaa06dfac7acafb2a8d45dcef2bbbc588573dc3",
+  "research_baseline_tree": "da2fcc2b51258595aea6a9923f341bbbc5ea7dab",
+  "research_baseline_blob_paths": 7046,
+  "research_run_delta": {
+    "added_paths": 433,
+    "added_outside_research_window": 0,
+    "removed_paths": [],
+    "modified_existing_paths": [
+      {
+        "path": "README.md",
+        "before": "f99985419bb12915f6cce651c21f2b13f9fba426",
+        "after": "860951eca342688675c147472b42a6206d00d417"
+      },
+      {
+        "path": "SUMMARY.md",
+        "before": "9a7f6ac8e80fc13ffb288f2251571474caebc2bc",
+        "after": "35c635623ad2e0c7918fd5a9a3bc5f1a38d145a9"
+      },
+      {
+        "path": "checkpoint.md",
+        "before": "b9ff614047953e22286401c2b775ae9d9f51cab3",
+        "after": "9c4682ab5ce54e43ad4e0447d55448155cddc4a5"
+      },
+      {
+        "path": "docs/research/APPROACHES.md",
+        "before": "59344361091e15f81d0069466ec186c07bb0c33f",
+        "after": "9e2fccf18748c6f70660db8bc97b9f70e92ba5f4"
+      },
+      {
+        "path": "docs/research/CURRENT_STATE.md",
+        "before": "680ece74031b2d074fee2c2961395e83a731b8f2",
+        "after": "565e5f190383c65853fd2d0913e170d057691bba"
+      },
+      {
+        "path": "docs/research/OPEN_PROBLEMS.md",
+        "before": "781893e80d4f90332418ca116f8cca1ece4c2741",
+        "after": "838ff0182cee6ecd1b5096de7e1108995a6e75f6"
+      }
+    ]
+  },
+  "current_research_window_files": 433,
+  "research_publication_commits": 16,
+  "publication_receipts": [
+    {
+      "publication": 1,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_01.json",
+      "commit": "ae1cebf3bf2d157c061bca3014c99e2f8c34acaf",
+      "tree": "16301b295e760ae350bf4e63ce4bde0ea6bd36ca",
+      "parent": "bcaa06dfac7acafb2a8d45dcef2bbbc588573dc3",
+      "matches_actual_commit": true
+    },
+    {
+      "publication": 2,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_02.json",
+      "commit": "59a6d4e15277688d754535e72f53d01667b795a5",
+      "tree": "2696536fcd71e195ac83923ec412d5245f86a7b3",
+      "parent": "ae1cebf3bf2d157c061bca3014c99e2f8c34acaf",
+      "matches_actual_commit": true
+    },
+    {
+      "publication": 3,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_03.json",
+      "commit": "dc396cdd399854c114bc59b583b0cbb5a43f1022",
+      "tree": "840dffa05ac01ffaa3067aea45aa504b569d3341",
+      "parent": "59a6d4e15277688d754535e72f53d01667b795a5",
+      "matches_actual_commit": true
+    },
+    {
+      "publication": 4,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_04.json",
+      "commit": "9ae238273a9f7bdb48811adec7f5025714ac13bf",
+      "tree": "980736b7b63f5cbb60212fc5b5a5b0fe668133c2",
+      "parent": "dc396cdd399854c114bc59b583b0cbb5a43f1022",
+      "matches_actual_commit": true
+    },
+    {
+      "publication": 5,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_05.json",
+      "commit": "168c0aecc9377bce7e98c0a83081687aeb5c0fed",
+      "tree": "efdebba380b3814c44ae3b01966944075a0ae5e9",
+      "parent": "9ae238273a9f7bdb48811adec7f5025714ac13bf",
+      "matches_actual_commit": true
+    },
+    {
+      "publication": 6,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_06.json",
+      "commit": "bcce6c1ebcc35aac2d6d0556f32f7b7a6a081118",
+      "tree": "081f4c51f63e1a21ddef74e67fc18a377d8b7f5c",
+      "parent": "168c0aecc9377bce7e98c0a83081687aeb5c0fed",
+      "matches_actual_commit": true
+    },
+    {
+      "publication": 7,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_07.json",
+      "commit": "c933921e57a3a074aa6ffa73857fbed07e015c8d",
+      "tree": "a5015e7840e20337bafd0f7ca59ec30f977c208e",
+      "parent": "bcce6c1ebcc35aac2d6d0556f32f7b7a6a081118",
+      "matches_actual_commit": true
+    },
+    {
+      "publication": 8,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_08.json",
+      "commit": "a86842ad9c5b2a93f59336ff5e57702107d2fd8d",
+      "tree": "25c44e69ad3e5e7f2f3e3c43785bce4fd44d1812",
+      "parent": "c933921e57a3a074aa6ffa73857fbed07e015c8d",
+      "matches_actual_commit": true
+    },
+    {
+      "publication": 9,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_09.json",
+      "commit": "931d71eb8d2fa9acecb1c161b370d25da87c6235",
+      "tree": "aa691f1b07c7231368b27a7481b7d530986f91a1",
+      "parent": "a86842ad9c5b2a93f59336ff5e57702107d2fd8d",
+      "matches_actual_commit": true
+    },
+    {
+      "publication": 10,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_10.json",
+      "commit": "d985a5f9d41ee30190372994aa2f92cd69b373be",
+      "tree": "b25c286ca92df70acf1fd5520ec3f5a6366c8b5c",
+      "parent": "931d71eb8d2fa9acecb1c161b370d25da87c6235",
+      "matches_actual_commit": true
+    },
+    {
+      "publication": 11,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_11.json",
+      "commit": "dc407e9f2b72061abfea039f7bd6971e531625cd",
+      "tree": "47afb053c38e49855e64496ec48a894f14d85f32",
+      "parent": "d985a5f9d41ee30190372994aa2f92cd69b373be",
+      "matches_actual_commit": true
+    },
+    {
+      "publication": 12,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_12.json",
+      "commit": "89206e8ef393a92b1cb3910e087fa7a7e991c690",
+      "tree": "71a1f569b25e8c5f7b2c6827693bf18816268251",
+      "parent": "dc407e9f2b72061abfea039f7bd6971e531625cd",
+      "matches_actual_commit": true
+    },
+    {
+      "publication": 13,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_13.json",
+      "commit": "6c498b14e448eb66bb2cdaddd5456033c74cbbed",
+      "tree": "c486c08b0249d586a92be0f9a51436e4cacbec14",
+      "parent": "89206e8ef393a92b1cb3910e087fa7a7e991c690",
+      "matches_actual_commit": true
+    },
+    {
+      "publication": 14,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_14.json",
+      "commit": "834cbb66f77ae0a2584f6741ee90dcbe8644adc9",
+      "tree": "9b97c789378d0c003517d833651391671daca056",
+      "parent": "6c498b14e448eb66bb2cdaddd5456033c74cbbed",
+      "matches_actual_commit": true
+    },
+    {
+      "publication": 15,
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_15.json",
+      "commit": "9bc5305883fe60968a655cd2906ddde7f2e16734",
+      "tree": "7bc1769f348f9a897267b75b5fcba97d3b8ad761",
+      "parent": "834cbb66f77ae0a2584f6741ee90dcbe8644adc9",
+      "matches_actual_commit": true
+    }
+  ],
+  "closing_authority": {
+    "commit": "f36c484b0c52868078fbdf9f4ee579695e81073a",
+    "record": "research/2026-11-16-evening-continuation/outputs/research_window_closed.json",
+    "record_blob": "7d2b395830a61f688e252c7c0d2ced786bd25bdb",
+    "publication_16_json": "No separate receipt was created; the closing commit and closing record are authoritative."
+  },
+  "content_checks": {
+    "source_index_unique_blob_references": 424,
+    "missing_blob_references": [],
+    "exact_target_equal_in_three_authorities": true,
+    "exact_target_block_bytes": 1508,
+    "exact_target_block_sha256": "6471c5b268738d6b7e19b5de5acaef919cb66a382863228ea0baac238ef8ce64",
+    "relative_markdown_file_links_checked": 383,
+    "broken_relative_file_links": []
+  },
+  "local_snapshot_before_recovery": {
+    "head": "59a6d4e15277688d754535e72f53d01667b795a5",
+    "materialized_files": 210,
+    "exact_matches_to_final_remote": 202,
+    "unchanged_older_tracked_navigation_files": 8,
+    "unique_uncommitted_content": 0,
+    "backup_created": true
+  },
+  "local_restoration": {
+    "restored_head": "f36c484b0c52868078fbdf9f4ee579695e81073a",
+    "tree": "de7fb0112fa0ea106d1eeee6da3f63e1c14fd12e",
+    "clean": true,
+    "indexed_files": 7479,
+    "materialized_files": 572,
+    "unmaterialized_historical_files": 6907,
+    "current_window_materialized": 433,
+    "shallow_boundaries": [
+      "bcaa06dfac7acafb2a8d45dcef2bbbc588573dc3"
+    ],
+    "preserved_local_tip": "59a6d4e15277688d754535e72f53d01667b795a5",
+    "all_materialized_blob_hashes_match": true,
+    "commit_chain_count_from_baseline": 17
+  },
+  "exact_authority_blobs": {
+    "launch_message.txt": "524f80602f92cc3a7529e4dff5a6d3a849de0c50",
+    "docs/research/TARGET.md": "7cec0ec9965a2ec783f4c80b2af915ee29632f24",
+    "research/2026-11-16-evening-continuation/SOURCE_INDEX.md": "e250a547b88b3867b186324fb7d9778926c7e227"
+  },
+  "preservation_audit_findings": {
+    "source_index_explicit_path_hash_records": 342,
+    "superseded_path_hash_records_resolved_through_versions": 5,
+    "latest_milestone_path_hash_records_exact": 65,
+    "final_challenge_audits_binding_current_candidates": 6,
+    "last_RFP_AFP_OEX_OAF_versions_and_audits_present": true,
+    "PFF_ZPT_NRC_NVR_proofs_and_audits_present": true,
+    "ORD26_note_present": true,
+    "ORD26_independent_audit": "PENDING at original research deadline; unchanged by preservation check"
+  },
+  "research_status": {
+    "exact_target": "UNRESOLVED",
+    "window_started_utc": "2026-11-16 19:39:07 UTC",
+    "fixed_window_deadline_utc": "2026-11-17 05:39:07 UTC",
+    "new_research_performed_during_recovery": false
+  },
+  "scope_limits": [
+    "The remote recursive tree and committed object references were checked; this is not a new mathematical proof audit.",
+    "All 572 materialized files were checked byte-for-byte against Git blob hashes. The 6,907 historical files absent from this selective checkout remain indexed and present in the verified remote tree.",
+    "The restored local history is shallow at the pre-window baseline. Complete older history remains on GitHub.",
+    "Counts and hashes describe the closing research snapshot before this recovery report was added."
+  ]
+}
