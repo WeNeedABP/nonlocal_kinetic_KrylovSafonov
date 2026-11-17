@@ -1,3 +1,30 @@
+# Sixth evening frontier — active 17 November 2026
+
+The exact target remains unresolved; the fixed deadline is 05:39:07 UTC.
+
+1. Pay the actual immutable source-minus-square (CMH or HBT21), including
+   its old-parent transport and current predictor. CMH v3 now transfers
+   the entire live harmonic square with a vanishing positive error; it
+   leaves this exact source obligation intact.
+2. Derive a joint physical/copy matrix estimate. MCP/MUL absorb plain-copy
+   heat from a retained feature reaction, while a whole covariant physical
+   estimate has already spent that reaction. Do not count it twice.
+3. Close the BLC log-conditioning potential with its exact LDC source
+   refit, or estimate FPR16's common fine harmonic remainder under its
+   actual parent/reference future. These are different unpaid objects.
+4. Strengthen the energy obstruction to the SAME natural spatial future
+   reward and then genuinely separated native colors. PSE gives exact
+   original-law spatial terminal rewards; LGE gives exact natural-law
+   velocity terminal rewards. Neither supplies the combination by name.
+5. Preserve HEB7/LBE15's real source and ordinary-prior trace. Existing
+   proper-class closures, common-focus overlap and adjoint concentration
+   obstructions do not settle that unrestricted native interface.
+
+No complete target candidate is yet available for a final resolution
+audit. The full earlier obligations and scope limitations are retained.
+
+---
+
 # Fifth evening frontier — active 16 November 2026
 
 The exact target remains unresolved and the fixed deadline remains

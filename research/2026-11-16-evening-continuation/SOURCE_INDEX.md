@@ -1025,3 +1025,134 @@ READ_NEXT: The exact additional hypotheses and remaining obligation in the froze
 - [outputs/publication_04.json](outputs/publication_04.json), `7acc5f47692db94ba7738693ea75ccd3ea815edc`.
 
 KHD26 is numerical exploration only. Its accepted monotone grids did not show a divergent fixed-gap receiving-energy ratio. The spectral shortcut violated positivity and is explicitly rejected; its failed output is preserved. No convergence certificate or native counterexample is inferred. Exact commands, full-tail treatment and source/reward limitations are in the report.
+
+## Sixth milestone — exact matrix ledgers and harmonic energy obstructions
+
+### BLC26 v2 — CHECKED at the stated scope
+FILE: [notes/native_recent_brier_logarithmic_moment_condition.md](notes/native_recent_brier_logarithmic_moment_condition.md)
+SOURCE_HASH: `9675387c07ba3257a62d1e6d53048a951022ab4a`
+SUMMARY: On the actual recent law with its original birth observed, full phase-box lower masses and copy tails pay the Brier-weighted logarithmic conditional Gram determinant by C B[1+log(1/tau)+log(e/B)]. The literal source has its OWN current-posterior loss and corresponding logarithm. An inverse-power estimate has an unacceptable normalized clock; a complete signed Osgood ledger is still needed.
+REVIEW: [audits/root_audit_recent_brier_logarithmic_moment_condition.md](audits/root_audit_recent_brier_logarithmic_moment_condition.md), `3a2125e55e330ba5c2372b12c1947c973fd8602e`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### FDC26 — CHECKED at the stated scope
+FILE: [notes/fourier_common_focus_receiver_overlap_and_mass_zero_cancellation.md](notes/fourier_common_focus_receiver_overlap_and_mass_zero_cancellation.md)
+SOURCE_HASH: `bc36c97786b66a16947d4f6af01cdcd208b68c9e`
+SUMMARY: Actual common-focus rows push product-birth laws through one common Markov kernel. Translation TV and Student log-Lipschitz bounds give a positive common measure for compact spatial births despite possible concentration. This is an actual common-focus cancellation, not general phase coupling or a new Holder regime; inherited FPH already covers common focus.
+REVIEW: [audits/root_audit_common_focus_receiver_overlap.md](audits/root_audit_common_focus_receiver_overlap.md), `e2179a2574d251d3ee7b32dd31ea36a589b8a6d9`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### SMB26 — CHECKED at the stated scope
+FILE: [notes/fourier_symmetric_matrix_bayes_predictor_and_cone_risk.md](notes/fourier_symmetric_matrix_bayes_predictor_and_cone_risk.md)
+SOURCE_HASH: `d90b6f4e2c44ac36c162b1fb3c7a360c02d1bb42`
+SUMMARY: The symmetric Sylvester Bayes predictor lies between zero and identity, has an exact quadratic refit gap, and on a fixed bounded cone its risk is quantitatively equivalent to scalar Brier risk. The source keeps its CURRENT predictor and full refit; unrestricted parallel-sum degeneracy is avoided without assuming a Gram eigenvalue floor.
+REVIEW: [audits/root_audit_symmetric_bayes_and_natural_chart.md](audits/root_audit_symmetric_bayes_and_natural_chart.md), `6d0d27e52a4400d2f29f46812db2ae289ba50e20`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### NCF26 — CHECKED at the stated scope
+FILE: [notes/fourier_natural_bounded_chart_feature_generator.md](notes/fourier_natural_bounded_chart_feature_generator.md)
+SOURCE_HASH: `2f13418b8e84a6e5243070a0be7848c747f66b07`
+SUMMARY: For the natural full Student ground, the bounded velocity chart has bounded generator and positive genuine-reset covariance. Its matrix reaction supplies a coercive identity-matrix term, hence a negative retained predictor-deviation term in the reverse ledger. Fine pairs and both receiving tails are kept. Root co-development is disclosed in the audit.
+REVIEW: [audits/root_audit_symmetric_bayes_and_natural_chart.md](audits/root_audit_symmetric_bayes_and_natural_chart.md), `6d0d27e52a4400d2f29f46812db2ae289ba50e20`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### LDC26 — CHECKED at the stated scope
+FILE: [notes/native_logdet_corrector_source_and_exact_refit_current.md](notes/native_logdet_corrector_source_and_exact_refit_current.md)
+SOURCE_HASH: `d98db2382be2b6a93d466dd4e30305a580812a31`
+SUMMARY: The exact log-determinant source pairing retains an unsigned posterior-refit trace besides its favorable Bregman term. A scalar snapshot gives both signs even when the Bregman bracket is zero. BLC pays the potential but not the inverse/refit term or its zero-floor limit. This is an algebraic obstruction, not a native dynamic counterexample.
+REVIEW: [audits/root_audit_logdet_source_refit_current.md](audits/root_audit_logdet_source_refit_current.md), `dc8d6f58c06c43e41b682230ab9d44be2f9ae829`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### SPD26 — CHECKED at the stated scope
+FILE: [notes/fourier_symmetric_predictor_relative_derivative_bounds.md](notes/fourier_symmetric_predictor_relative_derivative_bounds.md)
+SOURCE_HASH: `9f91e89ce958d58bcdccc88fe028b9cd2c4577c2`
+SUMMARY: Relative quadratic-form derivative bounds on the two positive matrix measures yield condition-number-independent derivatives of their symmetric Bayes predictor. The proof fixes the eigenbasis only at the evaluation point and preserves its damping factors; it never differentiates eigenvectors. The relative kernel premise is explicit.
+REVIEW: [audits/root_audit_predictor_derivatives_and_rare_color_loss.md](audits/root_audit_predictor_derivatives_and_rare_color_loss.md), `7c8209bc9ac951b84bfc35bce752567ed45e88fb`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### RAL26 — CHECKED at the stated scope
+FILE: [notes/fourier_rare_color_matrix_first_loss_obstruction.md](notes/fourier_rare_color_matrix_first_loss_obstruction.md)
+SOURCE_HASH: `48c224d9e70bb8d3f03d995607106dd1a778e6f5`
+SUMMARY: Explicit compact chart and trig examples have Brier risk of order p but first absolute matrix error of order sqrt(p), with unweighted predictor deviation bounded away from zero. They can be realized as copied posterior snapshots, not as the full actual native chronology. Risk alone cannot pay the first matrix error.
+REVIEW: [audits/root_audit_predictor_derivatives_and_rare_color_loss.md](audits/root_audit_predictor_derivatives_and_rare_color_loss.md), `7c8209bc9ac951b84bfc35bce752567ed45e88fb`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### NCM26 — CHECKED at the stated scope
+FILE: [notes/native_bounded_cone_matrix_risk_and_complete_kinetic_ledger.md](notes/native_bounded_cone_matrix_risk_and_complete_kinetic_ledger.md)
+SOURCE_HASH: `6f0089762906965e7e1f3752547c47d74484abe1`
+SUMMARY: The same actual recent law, exact ballistic copy, bounded cone feature and current symmetric predictor yield the complete kinetic ledger: feature reaction, actual receiving mean, negative physical square, positive plain-copy heat, and literal source including refit. Positive-floor scores are condition free. Receiving and sender matrices remain distinct; source and mixed current are open.
+REVIEW: [audits/fourier_audit_bounded_cone_matrix_native_ledger.md](audits/fourier_audit_bounded_cone_matrix_native_ledger.md), `5a2d826a0c37ac987fe01d456746d46a13a7fc51`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### TCM26 — CHECKED at the stated scope
+FILE: [notes/native_translation_covariant_matrix_product_scores.md](notes/native_translation_covariant_matrix_product_scores.md)
+SOURCE_HASH: `692bc2ad4ff78ef45445ee8c54dc2b738383fdbf`
+SUMMARY: The trig cone carries an exact orthogonal translation representation. True product births give risk-weighted covariant predictor scores and copy energy of order source risk. The actual physical current uses covariant shifts, while the actual independent copy remains PLAIN in this construction. Feature reaction is already inside the covariant physical current and cannot be spent twice.
+REVIEW: [audits/fourier_audit_translation_covariant_product_matrix_energy.md](audits/fourier_audit_translation_covariant_product_matrix_energy.md), `e4d52f0a60f40171f862022d7449781487a26ec3`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### MCP26 — CHECKED at the stated scope
+FILE: [notes/fourier_plain_matrix_copy_absorption_by_retained_deviation.md](notes/fourier_plain_matrix_copy_absorption_by_retained_deviation.md)
+SOURCE_HASH: `ebb6b939636fcc7838022286677e08fa5194c6b3`
+SUMMARY: Weighted same-prior recent-source cancellation, exact equal-intensity half-copy convolution and full Student product derivatives give plain-copy heat at most C_G A0 T+C(A0,G)h/tau^2. Choosing A0 once and small pays it from a separately retained feature reaction. No source refit or fresh predictor is substituted, and the feature must not already have been spent elsewhere.
+REVIEW: [audits/root_audit_plain_and_live_matrix_copy_payment.md](audits/root_audit_plain_and_live_matrix_copy_payment.md), `dc0552d3804848e52f22b510060696ba1900e6ac`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### MUL26 — CHECKED at the stated scope
+FILE: [notes/fourier_live_matrix_copy_via_immutable_density_correction.md](notes/fourier_live_matrix_copy_via_immutable_density_correction.md)
+SOURCE_HASH: `2108b311c458ff7d5b1f2bb22c1086e6db2d7fc2`
+SUMMARY: The live harmonic predictor is tested against the same immutable matrix densities plus their exact fidelity correction. This pays plain-copy heat by C_G A0 T_U+C(h/tau^2+epsilon/tau) without differentiating eta U G. A matching unspent live feature reaction is required. Root co-development is disclosed.
+REVIEW: [audits/root_audit_plain_and_live_matrix_copy_payment.md](audits/root_audit_plain_and_live_matrix_copy_payment.md), `dc0552d3804848e52f22b510060696ba1900e6ac`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### CMH26 v3 — CHECKED at the stated scope
+FILE: [notes/native_covariant_harmonic_matrix_square_and_immutable_transfer.md](notes/native_covariant_harmonic_matrix_square_and_immutable_transfer.md)
+SOURCE_HASH: `4771bebb17b40f783767ea26747a623cb352804d`
+SUMMARY: The exact unit-norm covariant harmonic square has no leftover vector cross trace. Actual native bracket work, incoming tail moments, phase-box Gram bounds and Sylvester localization transfer the live source-minus-square to the ENTIRE immutable source-minus-square with a positive error of vanishing mass on an explicit polynomial schedule. A logarithmic bound pays the small missing square fraction. The final immutable source is still unsigned.
+REVIEW: [audits/root_audit_covariant_harmonic_matrix_transfer.md](audits/root_audit_covariant_harmonic_matrix_transfer.md), `81c8ffa0d7a154a660c741e6f0d426c98c1f7c6b`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### LRE26 — CHECKED at the stated scope
+FILE: [notes/challenge_laminate_full_tail_receiving_energy_and_forcing_gap.md](notes/challenge_laminate_full_tail_receiving_energy_and_forcing_gap.md)
+SOURCE_HASH: `b236402da3c40756ede72334e86e9a4ebb00fbf1`
+SUMMARY: The primary finite laminate template gives full nonlocal positive/negative increment balance and divergent fresh receiving energy at fixed stable comparability. Small bounded forcing and one-color fidelity/work can vanish while energy diverges. The natural ground and all outer tails are retained; exact harmonic fixed-gap reward is not supplied by this first calibration.
+REVIEW: [audits/root_audit_laminate_receiving_energy_calibration.md](audits/root_audit_laminate_receiving_energy_calibration.md), `01df9704dee97d8ecea2e4b08bfe13b4a780c4b7`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### LGE26 — CHECKED at the stated scope
+FILE: [notes/challenge_global_cauchy_eigenfunctions_and_fixed_gap_receiving_energy.md](notes/challenge_global_cauchy_eigenfunctions_and_fixed_gap_receiving_energy.md)
+SOURCE_HASH: `8f0e79b4f119ce51ba5e1417e47cfb0fef3a5d2b`
+SUMMARY: In d=3 at Cauchy order, an explicit bounded global natural-law eigenfunction is implanted with finite laminates. A uniform full-tail tanh selector produces exact eigenfunctions for one fixed original-even ellipticity interval. Actual fixed-gap VELOCITY terminal rewards then have unbounded fresh receiving energy despite vanishing one-color fidelity and ordinary/counted work. This does not yet supply a spatial native reward or two-color separation.
+REVIEW: [audits/native_audit_global_cauchy_eigenfunction_receiving_energy.md](audits/native_audit_global_cauchy_eigenfunction_receiving_energy.md), `56789fc684c5265a39097ddcb2f986e71a9b5d48`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### PSE26 v2 — CHECKED at the stated scope
+FILE: [notes/root_periodic_eigenfunctions_and_spatial_reward_energy_obstruction.md](notes/root_periodic_eigenfunctions_and_spatial_reward_energy_obstruction.md)
+SOURCE_HASH: `0855672464ef5ae504efaa7ad142b21af699c415`
+SUMMARY: Periodic full-tail exact eigenfunctions in d=3 for every fixed stable order give bounded zero-source CLASSICAL kinetic solutions with unbounded full velocity energy. The same focal construction gives ORIGINAL-law exact spatial terminal rewards with divergent actual product-receiver energy, true product marks and vanishing one-color fidelity/work. This is not a Holder counterexample, a NATURAL-law spatial-reward theorem or a two-color native example.
+REVIEW: [audits/challenge_audit_periodic_eigenfunctions_spatial_reward_energy.md](audits/challenge_audit_periodic_eigenfunctions_spatial_reward_energy.md), `54f935fef714a628ec1db3fbe9ab2ed270f499c9`.
+
+READ_NEXT: The exact same-prior objects, additional premises and remaining obligation in the frozen proof.
+
+### Preserved versions and verified fifth publication
+- [versions/native_recent_brier_logarithmic_moment_condition_v1.md](versions/native_recent_brier_logarithmic_moment_condition_v1.md), `cd41344fc3d6dbb9fe0836b556d3b3a86bce349d`.
+- [versions/native_covariant_harmonic_matrix_square_and_immutable_transfer_v1.md](versions/native_covariant_harmonic_matrix_square_and_immutable_transfer_v1.md), `ece10b6c64e45854f611956a78cc6b119b845232`.
+- [versions/native_covariant_harmonic_matrix_square_and_immutable_transfer_v2.md](versions/native_covariant_harmonic_matrix_square_and_immutable_transfer_v2.md), `4b5083a2cd94140cd896a2dbe07b3de3a60bc4da`.
+- [versions/root_periodic_eigenfunctions_and_spatial_reward_energy_obstruction_v1.md](versions/root_periodic_eigenfunctions_and_spatial_reward_energy_obstruction_v1.md), `83c07be720af45f2feb7d071c259871e969546e1`.
+- [outputs/publication_05.json](outputs/publication_05.json), `7b01cdce0f7609d79da1bb33965c6f40d24120f6`.
+
+LRE/LGE/PSE use only the finite uniformly indefinite template from Le--Sun--Tran, arXiv:2608.13380v1, Lemma 3.1. The full primary lemma and its proof were read and the constants rechecked. No local elliptic theorem is imported as a nonlocal regularity result. Separate audits disclose all co-development. CHECKED denotes a written scoped review, not formal certification.

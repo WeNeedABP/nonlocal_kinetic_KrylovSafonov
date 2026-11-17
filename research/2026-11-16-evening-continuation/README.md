@@ -41,3 +41,15 @@ was verified at 9ae238273a9f7bdb48811adec7f5025714ac13bf (7,181 paths,
 no unexpected changes/deletions); its receipt is outputs/publication_04.json.
 The fifth publication is pending at these bytes. Observed clock 23:41:30
 UTC, elapsed 4:02:23; the same deadline 05:39:07 UTC remains active.
+
+
+Sixth milestone: bounded cone prediction, exact source/copy/physical
+ledgers and CMH's positive-error full-square transfer are frozen with
+separate audits. LRE/LGE/PSE establish full-tail energy obstructions,
+including bounded zero-source classical kinetic solutions, while the
+Holder target and the full native two-color source remain unresolved.
+The fifth publication was verified at 168c0aecc9377bce7e98c0a83081687aeb5c0fed
+(7,223 paths, no unexpected changes/deletions), with receipt
+outputs/publication_05.json. Sixth publication is pending at these bytes.
+Observed clock 00:38:25 UTC, elapsed 4:59:18. Deadline 05:39:07 UTC is
+unchanged and research remains active.

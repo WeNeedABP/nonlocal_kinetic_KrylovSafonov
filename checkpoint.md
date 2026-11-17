@@ -1,8 +1,8 @@
 # Research checkpoint — active evening continuation, 16 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
-10-hour window is ACTIVE. Four reviewed bundles were published and
-verified; a fifth mathematical milestone is being preserved. This is
+10-hour window is ACTIVE. Five reviewed bundles were published and
+verified; a sixth mathematical milestone is being preserved. This is
 not a claim that the budget elapsed or that the target is resolved.
 
 ## Execution, repository and preservation
@@ -22,7 +22,7 @@ not a claim that the budget elapsed or that the target is resolved.
 - Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
 - This newly authorized ten-hour window governs residual four-hour wording.
   Keep this deadline fixed across resumptions of THIS run.
-- Latest observed clock: **2026-11-16 23:41:30 UTC**, elapsed **4:02:23**.
+- Latest observed clock: **2026-11-17 00:38:25 UTC**, elapsed **4:59:18**.
   This is measured wall time, not a claim of ten hours or active CPU time.
 - Shell, files, primary web sources, GitHub connector, clock and three
   workers are available. There is no claimed platform boundary or promised
@@ -51,7 +51,13 @@ not a claim that the budget elapsed or that the target is resolved.
   checked, seven intended changes and 43 additions, no deletions.
   Exact local HEAD/index synchronization was verified at 22:45:52.
   Receipt: `research/2026-11-16-evening-continuation/outputs/publication_04.json`.
-  Fifth publication is pending at these checkpoint bytes.
+  Fifth publication was verified at 23:46:10 UTC:
+  `168c0aecc9377bce7e98c0a83081687aeb5c0fed`, tree
+  `efdebba380b3814c44ae3b01966944075a0ae5e9`; all 7,223 paths
+  checked, seven intended changes and 42 additions, no deletions.
+  Exact local HEAD/index synchronization was verified at 23:46:33.
+  Receipt: `research/2026-11-16-evening-continuation/outputs/publication_05.json`.
+  Sixth publication is pending at these checkpoint bytes.
 
 ## Exact authority and contract
 
@@ -309,6 +315,48 @@ Hao--Zhang primary proof and the older HZS nonlocal-interface source check
 were also read; neither supplies the missing arbitrary mark diagonal.
 The target, exact constants contract and fixed deadline are unchanged.
 
+## Sixth mathematical milestone
+
+Fifteen frozen notes and twelve scoped written reviews are indexed.
+CHECKED means written review, not formal certification.
+
+- **SMB/NCF/SPD/NCM:** the symmetric Bayes risk is comparable to Brier
+  risk on a bounded cone; its predictor and derivatives need no assumed
+  eigenvalue floor under the exact relative kernel premises. The actual
+  matrix ledger keeps feature reaction, receiving mean, physical square,
+  plain-copy heat and the full source refit. All natural tails remain.
+- **BLC/LDC/RAL:** actual Brier-weighted log Gram conditioning is paid,
+  but its source has an unsigned posterior-refit term. First absolute
+  matrix error cannot in general be bounded by risk. The exhibited
+  algebraic snapshots do not claim actual native chronology.
+- **TCM/MCP/MUL:** exact trig covariance pays true-product covariant
+  scores. The actual plain-copy term is bounded by C_G A0 times a
+  retained feature deviation plus C(h/tau^2+epsilon/tau), using exact
+  half-copy splitting and same-prior weighted cancellation. A whole
+  covariant physical estimate already contains the feature reaction;
+  joint use must avoid spending it twice.
+- **CMH v3:** exact harmonic covariance removes the extra vector cross
+  trace. Actual bracket work, incoming moments and phase-box Gram bounds
+  transfer live source-minus-square to the ENTIRE immutable version,
+  with a vanishing positive error on explicit polynomial scales. The
+  final signed immutable source and old-parent transport remain open.
+- **LRE/LGE/PSE:** full-tail laminates give exact natural Cauchy velocity
+  eigenfunctions and original periodic eigenfunctions at every stable
+  order in d=3. PSE gives bounded zero-source classical kinetic solutions
+  with unbounded velocity energy. LGE's natural velocity terminal rewards
+  and PSE's original spatial terminal rewards have divergent receiving
+  energy with vanishing one-color fidelity and actual work. None is a
+  Holder refutation or a full natural two-color spatial-reward example.
+- **FDC:** actual common-focus product births share a positive common
+  measure despite individual concentration. This is a scoped common-law
+  cancellation, not a general phase coupling or new regularity regime.
+
+The finite primary Le--Sun--Tran template and its complete proof were
+read and constants verified. No local regularity theorem is imported
+into the jump setting. A natural spatial-terminal laminate candidate
+and a joint physical/copy construction are being independently pursued;
+they are not included as established sixth-bundle claims.
+
 ## Active obligations and concrete actions
 
 1. **Native terminal information:** derive a same-law estimate using actual
@@ -326,16 +374,17 @@ The target, exact constants contract and fixed deadline are unchanged.
    in its block contraction. Repeating that perturbative argument at full
    discrepancy does not close it.
 
-NEXT_ACTION: estimate FPR16's exact fine-principal harmonic remainder
-on its original actual source parent, or pay HBT21's complete actual
-immutable source-minus-square. Keep the common reward, ground, birth
-record, all tails, true exits and the prescribed limit order. A newly
-proved Brier-weighted logarithmic conditioning bound would still need
-an exact compatible signed source pairing. The Fourier branch now tests
-mass-zero initial-law differences, where common adjoint concentration
-may cancel; generic local L2 columns are ruled out by SBO/FSA. RLM's
-shifted-label moment is a constructive extra premise, not target data.
-HEB7/LBE15's source/ordinary-prior trace remains open.
+NEXT_ACTION: pay the complete immutable signed source-minus-square in
+CMH/HBT21, with the actual old-parent transport and same current predictor.
+The live harmonic transfer is now paid with a positive error. Obtain a
+joint physical/copy estimate without spending feature reaction twice;
+the independent copy can alternatively be augmented by its own velocity
+mark if its exact new ledger and score bounds are proved. FPR16's
+same-parent fine harmonic remainder and LDC's exact posterior refit
+remain separate open routes. Audit the new natural spatial-terminal
+laminate candidate, then impose future time averaging and genuine
+two-color separation. Never infer Holder failure from energy divergence.
+HEB7/LBE15's actual source/ordinary-prior trace remains open.
 
 ALTERNATIVE_ACTION: an actual common-output communication estimate at
 arbitrary contrast. Preserve all partial results and explicit obstructions.

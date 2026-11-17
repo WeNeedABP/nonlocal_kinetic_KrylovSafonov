@@ -271,3 +271,30 @@ ERN combines the reflected kernel bound with the separate refreshed-risk ledger:
 CFR bounds the native colored flux and reaction defects before copying, with no actual velocity moment. Its measure-valued continuity system leaves the common rough spatial transport unresolved. VFB transfers the actual fixed-Student faces to a fixed power of the live conditional variance through same-prior fidelity. LVC exactly combines the favorable bracket and mixed moments into a receiving tangent-loss difference; its singular receiving weight and material derivative remain unbounded. None supplies the missing current estimate.
 
 The next executable step is to use CFR9 inside the SAME combined transport action RPT11, or to estimate ERN9 directly, along c=L-tau. Keep the source-velocity flux: the refreshed receiver density does not replace it by receiving velocity times density. Establish a uniformly integrable linear/Osgood clock plus an age-averaged error tending to zero. A pre-copy total-variation bound alone does not pay the fine-copy spatial score. For the separate live-variance route, first justify the full stopped prelimit product identity, then estimate LVC5 uniformly in the variance regularizer; that stopped extension is a future task, not an established result.
+
+
+## A23 — Full energy, bounded matrix prediction, and exact source chronology (17 November)
+
+**What survived:** the symmetric cone Bayes risk, exact complete native
+matrix ledger, condition-free relative scores, and CMH's positive-error
+transfer of the entire harmonic source-minus-square. BLC pays logarithmic
+Gram conditioning. MCP/MUL pay plain-copy heat using a retained feature
+reaction. Their exact scopes and audits are in the current source index.
+
+**New obstructions:** LDC keeps an unsigned posterior refit; RAL separates
+first matrix loss from risk. LRE/LGE/PSE prove full-tail energy divergence,
+including exact natural velocity rewards, exact original spatial rewards,
+and zero-source bounded classical kinetic solutions. This rules out a
+generic full-energy shortcut, not a small Holder exponent. Whole covariant
+physical current bounds have already spent the feature reaction and may
+not spend it a second time to absorb plain-copy heat.
+
+**Revisit when:** a joint physical/copy ledger retains its needed sign,
+or the exact old-parent source is paid; for the adverse branch, impose
+the same natural spatial future reward and genuinely separated colors.
+Common-focus product overlap is real but does not supply general native
+coupling after correlated later births. Do not relabel these obligations.
+
+**Evidence:** [sixth milestone and frozen sources](../../research/2026-11-16-evening-continuation/SOURCE_INDEX.md),
+[CMH](../../research/2026-11-16-evening-continuation/notes/native_covariant_harmonic_matrix_square_and_immutable_transfer.md),
+[PSE](../../research/2026-11-16-evening-continuation/notes/root_periodic_eigenfunctions_and_spatial_reward_energy_obstruction.md).

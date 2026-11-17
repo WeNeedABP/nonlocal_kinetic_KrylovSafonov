@@ -1,3 +1,74 @@
+# Sixth evening milestone — 17 November 2026
+
+Target v1 remains **UNRESOLVED**. The fixed deadline is **05:39:07 UTC**.
+Five bundles are pushed and verified through
+`168c0aecc9377bce7e98c0a83081687aeb5c0fed`, with all 7,223 paths checked.
+The observed clock for this preservation is **00:38:25 UTC**, elapsed
+**4:59:18** from the original start. Research remains active.
+
+The bounded symmetric matrix Bayes predictor solves one Sylvester
+equation, remains between zero and identity, and on a fixed cone has
+risk comparable to scalar Brier risk. Its derivatives are condition
+free under exact relative kernel derivative premises. The actual recent
+law and exact ballistic copy give a complete matrix ledger retaining
+feature reaction, the actual receiving mean, negative physical square,
+positive plain-copy heat and the literal source refit. BLC pays the
+actual Brier-weighted log Gram determinant, but LDC exhibits the surviving
+unsigned posterior-refit trace. RAL proves that first absolute matrix
+error can be of order sqrt(p) while risk is only of order p. None of
+these snapshot obstructions is called a native dynamic counterexample.
+
+The trig cone has an exact orthogonal translation representation. Its
+covariant receiving square eliminates the apparent extra vector cross
+trace when the SAME harmonic equation is used. CMH v3 pays live-to-
+immutable source-and-square refits with actual native work, incoming
+moments and phase-box Gram bounds. Its entire immutable square is kept:
+a C/tau energy bound pays the missing small fraction by a logarithm.
+Explicit polynomial floors, recent width and Young parameter make the
+positive error mass vanish. This is stronger than a small signed
+primitive, but it does not determine the immutable source's sign.
+
+MCP/MUL pay the actual PLAIN copy by C_G A0 times the retained predictor
+deviation plus C(h/tau^2+epsilon/tau). Exact equal-intensity half-copy
+convolution is essential for the same-prior correction. Choosing the
+copy intensity once and small allows absorption only if the corresponding
+feature reaction has not already been spent. The WHOLE covariant
+physical current includes that reaction. A joint physical/copy estimate
+must therefore be derived before combining these separate inequalities.
+
+The new full-tail laminate constructions decisively sharpen the energy
+obstruction. LRE uses only the finite uniformly indefinite template of
+Le--Sun--Tran, with its primary proof and explicit constants checked.
+LGE gives globally exact natural-law Cauchy eigenfunctions in dimension
+three. Their actual fixed-gap VELOCITY terminal rewards have unbounded
+fresh receiving energy while one-color fidelity and ordinary/counted
+work vanish. PSE builds periodic exact eigenfunctions at every fixed
+stable order in dimension three, yielding bounded zero-source CLASSICAL
+kinetic solutions with unbounded velocity energy. A second PSE use gives
+exact ORIGINAL-law spatial terminal rewards with the same energy/work
+separation and genuine product marks. All full tails, one fixed kernel
+contrast and each individual classical stage are retained.
+
+Energy divergence does not refute any sufficiently small Holder exponent.
+The velocity-versus-spatial and original-versus-natural distinctions are
+not interchangeable. These one-color constructions still lack the
+genuinely separated native colors and their positive coarse face. A new
+natural spatial-terminal construction is being checked separately; it
+is not silently included in the frozen sixth-bundle assertions.
+
+FDC proves an exact positive common measure for common-focus product
+births even when the individual output laws concentrate. It does not
+extend to later correlated source births or establish general coupling;
+the inherited FPH already covers the common-focus regularity regime.
+SBO/FSA's local L2 obstruction and TPD/LCS's sharp high-contrast
+concentration order retain their previous scopes. The next work is the
+actual signed source/old-parent transport, a joint matrix physical/copy
+payment, and the natural spatial future-reward construction. All fifteen
+new frozen source statements have scoped separate written reviews.
+Publication preserves work and does not end the active window.
+
+---
+
 # Fifth evening milestone — 16 November 2026
 
 Target v1 remains **UNRESOLVED**. The fixed deadline is **17 November
