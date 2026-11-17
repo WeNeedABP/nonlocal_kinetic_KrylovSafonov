@@ -1,0 +1,200 @@
+{
+  "publication": 10,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "main",
+  "parent": "931d71eb8d2fa9acecb1c161b370d25da87c6235",
+  "commit": "d985a5f9d41ee30190372994aa2f92cd69b373be",
+  "tree": "b25c286ca92df70acf1fd5520ec3f5a6366c8b5c",
+  "verified_at": "2026-11-17 03:20:03 UTC",
+  "total_paths": 7348,
+  "modified": [
+    "README.md",
+    "SUMMARY.md",
+    "checkpoint.md",
+    "docs/research/APPROACHES.md",
+    "docs/research/CURRENT_STATE.md",
+    "docs/research/OPEN_PROBLEMS.md",
+    "research/2026-11-16-evening-continuation/README.md",
+    "research/2026-11-16-evening-continuation/SOURCE_INDEX.md"
+  ],
+  "added": [
+    "research/2026-11-16-evening-continuation/audits/challenge_audit_all_power_self_reset_variance_average.md",
+    "research/2026-11-16-evening-continuation/audits/native_audit_optimal_cauchy_copy_age_profile.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_fence_stencil_and_moment_calibration.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_folded_profile_current_source_pairing.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_gaussian_full_current_transfer.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_live_harmonic_centered_sector_and_source.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_product_born_fast_write_and_positive_variance_weights.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_true_reset_gaussian_floor_and_power_transfer.md",
+    "research/2026-11-16-evening-continuation/audits/root_audit_velocity_noise_average_self_reset_transport.md",
+    "research/2026-11-16-evening-continuation/notes/challenge_optimal_positive_variance_weights_for_self_reset_absorption.md",
+    "research/2026-11-16-evening-continuation/notes/challenge_product_born_fast_write_tests_velocity_variance_potentials.md",
+    "research/2026-11-16-evening-continuation/notes/challenge_velocity_noise_average_and_actual_self_reset_transport_bound.md",
+    "research/2026-11-16-evening-continuation/notes/fourier_gaussian_variance_average_full_current_native_transfer.md",
+    "research/2026-11-16-evening-continuation/notes/fourier_live_harmonic_centered_current_and_native_source_obligation.md",
+    "research/2026-11-16-evening-continuation/notes/fourier_true_reset_gaussian_floor_and_polynomial_native_current_transfer.md",
+    "research/2026-11-16-evening-continuation/notes/native_fence_finite_velocity_stencil_and_product_commutator.md",
+    "research/2026-11-16-evening-continuation/notes/native_folded_profile_pairing_with_current_source_posterior.md",
+    "research/2026-11-16-evening-continuation/notes/root_all_power_transport_self_reset_variance_average.md",
+    "research/2026-11-16-evening-continuation/notes/root_optimal_cauchy_copy_age_profile_within_midpoint_sector.md",
+    "research/2026-11-16-evening-continuation/outputs/publication_09.json",
+    "research/2026-11-16-evening-continuation/versions/native_fence_finite_velocity_stencil_and_product_commutator_v1.md",
+    "research/2026-11-16-evening-continuation/versions/native_folded_profile_pairing_with_current_source_posterior_v1.md"
+  ],
+  "deleted": [],
+  "unexpected": [],
+  "payload": [
+    {
+      "path": "README.md",
+      "sha": "6be2fdd8c91613459f061f0035b9dbacc5643530",
+      "bytes": 5051
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "f2b3bb0d62ef53b91f863915531b3826be13d293",
+      "bytes": 133022
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "44428a5007f3c5511cb775a86b339add116174d7",
+      "bytes": 38164
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "sha": "cd6abe10b59eefd9c42c5befde9b020821a50de7",
+      "bytes": 52203
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "sha": "275275e5f58549aa036c360bd774c8b3bdebda74",
+      "bytes": 78028
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "sha": "167e292ea6a39305e23d4ace434ced829f725e39",
+      "bytes": 50396
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/README.md",
+      "sha": "ad4cf9cc6c3e0b2db1b4343651742e5af4943133",
+      "bytes": 12280
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/SOURCE_INDEX.md",
+      "sha": "08e3afd5830f8c9c928211b6b1c3d7c131d8fd1a",
+      "bytes": 128777
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/challenge_audit_all_power_self_reset_variance_average.md",
+      "sha": "1a479b8b9dd66dd3165ae76e1d705861cd3b99af",
+      "bytes": 7538
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/native_audit_optimal_cauchy_copy_age_profile.md",
+      "sha": "5e9c0885370c28823f9062e2e6f7cc33bfb8af36",
+      "bytes": 6207
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_fence_stencil_and_moment_calibration.md",
+      "sha": "da57e4f7fd819a4c2641aace9676a26fe8170a0b",
+      "bytes": 4951
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_folded_profile_current_source_pairing.md",
+      "sha": "0e91df7016436c4689aea8a76c8c4cb892e371b3",
+      "bytes": 7762
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_gaussian_full_current_transfer.md",
+      "sha": "7ced0a5636848f74950611f4bb5b4a030c239ba6",
+      "bytes": 4359
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_live_harmonic_centered_sector_and_source.md",
+      "sha": "bac6c5f0f3570123f9e2a210468eb9e76aef7d55",
+      "bytes": 4341
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_product_born_fast_write_and_positive_variance_weights.md",
+      "sha": "f8ab7429ee3d3d0a225206e270c292d42e65f040",
+      "bytes": 6793
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_true_reset_gaussian_floor_and_power_transfer.md",
+      "sha": "8534de97ecfc5ea3690854ca3de50dd21dce28ff",
+      "bytes": 6078
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/audits/root_audit_velocity_noise_average_self_reset_transport.md",
+      "sha": "81a50f5d94e0227db1fd1b5d029fa6f74b492902",
+      "bytes": 4568
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_optimal_positive_variance_weights_for_self_reset_absorption.md",
+      "sha": "3d097036f79d727023b9c28f005035528b12e46e",
+      "bytes": 9710
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_product_born_fast_write_tests_velocity_variance_potentials.md",
+      "sha": "2cb94ce690245288a030beade13c8c5ea1bd4d82",
+      "bytes": 16134
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/challenge_velocity_noise_average_and_actual_self_reset_transport_bound.md",
+      "sha": "00dcd96b05902b1d29efdff39286fe677b237974",
+      "bytes": 13124
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_gaussian_variance_average_full_current_native_transfer.md",
+      "sha": "68f3775202c341bca1b689e84ff8130c87acdef1",
+      "bytes": 14559
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_live_harmonic_centered_current_and_native_source_obligation.md",
+      "sha": "16ced0ed377166d7c6a8707fc8c2854ab0641e17",
+      "bytes": 15221
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/fourier_true_reset_gaussian_floor_and_polynomial_native_current_transfer.md",
+      "sha": "ccbf0de08ae560f6d7150aa7c16639587e68caed",
+      "bytes": 14533
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_fence_finite_velocity_stencil_and_product_commutator.md",
+      "sha": "32996e76b24467a42f3fd3b1623c022a84558d3d",
+      "bytes": 15760
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/native_folded_profile_pairing_with_current_source_posterior.md",
+      "sha": "52a197b9a4504b19e272aa8375aeb26b85d99c35",
+      "bytes": 17324
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/root_all_power_transport_self_reset_variance_average.md",
+      "sha": "cebcbc29fe714304b84580cf97cc65ab50ee5944",
+      "bytes": 7278
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/notes/root_optimal_cauchy_copy_age_profile_within_midpoint_sector.md",
+      "sha": "6c5d06988ed4725fc26c3625978b38b3368e5843",
+      "bytes": 7984
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/outputs/publication_09.json",
+      "sha": "e7edd4a05f6c07bac7ab167921510a226720eccd",
+      "bytes": 517
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/native_fence_finite_velocity_stencil_and_product_commutator_v1.md",
+      "sha": "ff368468b727ed9c06fc6ece62b36b884b2fb6bc",
+      "bytes": 14751
+    },
+    {
+      "path": "research/2026-11-16-evening-continuation/versions/native_folded_profile_pairing_with_current_source_posterior_v1.md",
+      "sha": "3b3bae3e9580fd04467cc7e5542eebfb3fe7c2d9",
+      "bytes": 16588
+    }
+  ],
+  "status": "Pushed; complete remote tree, all payload blobs, parent, ref, exact local commit and complete index verified",
+  "local_synchronized_at": "2026-11-17 03:20:09 UTC"
+}

@@ -1514,3 +1514,61 @@ READ_NEXT: Exact law, source, observation geometry, and residual obligations.
 - [outputs/publication_09.json](outputs/publication_09.json), e7edd4a05f6c07bac7ab167921510a226720eccd.
 
 Ten notes have nine distinct scoped written audits. FVS credits FPI/BFT/OPF, VSA credits BBF/TFC, and VFW credits XVW. CHECKED is internal written reconstruction, not formal or external certification. No note closes the target or constructs a native fixed-gap counterexample.
+
+## Eleventh milestone — raw fold refinements and collision-paid potentials
+
+### WMC26 — CHECKED at the stated scope
+FILE: [notes/native_weighted_mixed_jump_current_below_fold_curvature.md](notes/native_weighted_mixed_jump_current_below_fold_curvature.md)
+SOURCE_HASH: 0f49016f992df19e9c2fb30a751ba2455959d3b1
+SUMMARY: A full-product weighted dyadic interpolation bounds mixed jump currents by arbitrarily small AVAILABLE absolute second curvature plus polynomial near-bit error, for every order below two. It retains complete natural receiving tails and the distinct heavier g norm. It does not make canceled or bad-sender curvature available.
+REVIEW: [audits/fourier_audit_weighted_mixed_jump_curvature_interpolation.md](audits/fourier_audit_weighted_mixed_jump_curvature_interpolation.md), 7b6bfaa9a1e5c9ee98f9711413b6cb0f1681f36a.
+
+READ_NEXT: Complete current-optimizer, full-tail, source, face and transport hypotheses.
+
+### RFO26 v2 — CHECKED at the stated scope
+FILE: [notes/native_raw_fold_source_overshoot_and_unclipped_pairing.md](notes/native_raw_fold_source_overshoot_and_unclipped_pairing.md)
+SOURCE_HASH: 9cb41c9b9d249cdee8f303a237954563ebefd410
+SUMMARY: The actual two-anchor range envelope pays every fixed finite raw source overshoot moment under both eta and normalized g. It permits the unclipped affine fold and quantitative current-posterior old-parent pairing. True box overshoots, raw Tanaka drift, good-sender scope and the negative full receiver commutator remain.
+REVIEW: [audits/fourier_audit_raw_fold_source_overshoot_and_pairing.md](audits/fourier_audit_raw_fold_source_overshoot_and_pairing.md), 8a1ab71a33d8c8a374823c4d6292694961ab3244.
+
+READ_NEXT: Complete current-optimizer, full-tail, source, face and transport hypotheses.
+
+### HCP26 — CHECKED at the stated scope
+FILE: [notes/native_narrow_convex_fold_components_and_complete_source_cancellation.md](notes/native_narrow_convex_fold_components_and_complete_source_cancellation.md)
+SOURCE_HASH: a0da25ee7d7aadba43aeafb0f228624ecdaeb839
+SUMMARY: Two narrow smooth raw convex bit profiles have positive absolute-curvature production under the SAME actual minimizing row on the original-box/near-range sender strip. The central-fold crossing case permits unrestricted receivers. Current positive Brier coefficients and all ground/mixed terms retain the exact opposite source production, which cancels and returns OPJ. Far-range/box defects remain explicit.
+REVIEW: [audits/fourier_audit_narrow_convex_fold_components_and_source_cancellation.md](audits/fourier_audit_narrow_convex_fold_components_and_source_cancellation.md), 34593eccf92aa7e7d38002c684c58042359a09fc.
+
+READ_NEXT: Complete current-optimizer, full-tail, source, face and transport hypotheses.
+
+### DPW26 — CHECKED at the stated scope
+FILE: [notes/fourier_diagonal_near_perfect_write_and_coercive_potential_boundary.md](notes/fourier_diagonal_near_perfect_write_and_coercive_potential_boundary.md)
+SOURCE_HASH: 06edba0cd596372fcc39f739bf0ddc26792a4de1
+SUMMARY: At any fixed strict contrast in d=1 and order above one, choosing observation scale after each finite XVW code gives an actual near-perfect velocity write on a vanishing interval. Revealed Gaussian-velocity risk falls from a fixed positive value to zero. This excludes generic coercive potentials with bounded-total Osgood clocks and vanishing errors. The future buffer shrinks and the terminal reward is velocity-dependent, so the native fixed-gap target is not refuted.
+REVIEW: [audits/root_audit_diagonal_near_perfect_write_and_coercive_potentials.md](audits/root_audit_diagonal_near_perfect_write_and_coercive_potentials.md), a08a9f5c2a7b14ee5cf9c5bdc19ba1c24c4ae6a6.
+
+READ_NEXT: Complete current-optimizer, full-tail, source, face and transport hypotheses.
+
+### RGR26 — CHECKED at the stated scope
+FILE: [notes/root_finite_velocity_regression_full_collision_and_transport_gate.md](notes/root_finite_velocity_regression_full_collision_and_transport_gate.md)
+SOURCE_HASH: 46e047b40da47b982f42af832f53b7aa57bff0ad
+SUMMARY: Finite bounded velocity regression with a positive ridge is uniformly comparable to raw-position risk. The complete live collision current is bounded by C times risk plus actual ordinary work minus a coefficient-square term, independent of position width. True reset supplies pointwise feature-energy coercivity, not a conditional Gram floor. The exact centered transport and ridge-penalty cancellation remain; VSA's different transport estimate cannot be added.
+REVIEW: [audits/fourier_audit_finite_velocity_regression_collision_and_transport.md](audits/fourier_audit_finite_velocity_regression_collision_and_transport.md), ad8917330795f8cf495616ce03053bfc85d2546d.
+
+READ_NEXT: Complete current-optimizer, full-tail, source, face and transport hypotheses.
+
+### BCV26 v2 — CHECKED at the stated scope
+FILE: [notes/challenge_bounded_covariance_risk_and_full_collision_closure.md](notes/challenge_bounded_covariance_risk_and_full_collision_closure.md)
+SOURCE_HASH: 8be4e3e3899e49b9e9d41c6d86144feef922d328
+SUMMARY: A bounded conditional-covariance correction is uniformly comparable to raw-position risk and has full collision current at most C times risk minus half the actual harmonic work, with a separate true-reset gain. Exact transport retains conditional mean, covariance and third-moment terms. Full natural moments hold below d+2sigma. In d=1, sigma>1, unbounded affine-V ridge regression has paid collision and an exact third-centered-moment transport gate; zero-ridge and uniform pressure coercivity are not inferred.
+REVIEW: [audits/fourier_audit_bounded_covariance_collision_and_affine_velocity.md](audits/fourier_audit_bounded_covariance_collision_and_affine_velocity.md), d456a76d35b1e986e3e734a5ecbbb492802cc809.
+
+READ_NEXT: Complete current-optimizer, full-tail, source, face and transport hypotheses.
+
+### Preserved versions and runtime recovery
+- [versions/native_raw_fold_source_overshoot_and_unclipped_pairing_v1.md](versions/native_raw_fold_source_overshoot_and_unclipped_pairing_v1.md), 42fc995572c4683d88ce7577a4586ce5838aa9b3.
+- [versions/challenge_bounded_covariance_risk_and_full_collision_closure_v1.md](versions/challenge_bounded_covariance_risk_and_full_collision_closure_v1.md), ec1f2338547c72036eb15f4f54a5b5e2a3baaa4a.
+- [outputs/publication_10.json](outputs/publication_10.json): complete tenth publication and local synchronization receipt.
+- [outputs/runtime_recovery_20261117.json](outputs/runtime_recovery_20261117.json): exact recovery and continuing remote execution record.
+
+All pre-disconnection hashed proof/audit bytes in this bundle were recovered with exact Git blob matches. New BCV and post-disconnection audits were authored directly through the connector. The target and fixed deadline are unchanged.

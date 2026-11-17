@@ -418,3 +418,26 @@ uncontrolled. Its positive two-moment calibration fails an extra full
 kinetic equation. Reopen with an actual weighted commutator estimate,
 full-generator small-exit communication or exact conditional fiber
 spread. See the tenth milestone and its scoped audits.
+
+## A29 — Collision-paid raw-position covariance and regression
+
+RGR and BCV supply uniformly risk-comparable ordinary-law potentials
+with a bounded full-collision clock, actual harmonic work and exact reset
+gain. Their remaining transport is a conditional covariance/pressure
+paired with current optimizer derivatives. BCV's full natural moments
+justify unbounded affine V for d=1,sigma>1, but not a zero-ridge inverse
+or a transport sign. VSA pays transport for another observation and
+cannot be added without a common potential. Reopen with a complete
+current-metric transport estimate and preserved native faces.
+
+## A30 — Raw curvature refinements and their exact cancellation
+
+WMC proves full-product mixed-jump interpolation at every order below
+two; RFO pays raw source overshoot under eta and g. HCP proves positive
+narrow convex-component curvature with unrestricted receivers and exact
+near-range sender scope. The full source subtracts this same production,
+including mixed terms, and returns OPJ. A fresh source sign does not
+follow from the stronger pointwise input. Original-box/far-range defects
+remain explicit. DPW's diagonal near-perfect write additionally excludes
+generic coercive finite-total Osgood clocks, but lacks the fixed future
+spatial reward required by the native problem.

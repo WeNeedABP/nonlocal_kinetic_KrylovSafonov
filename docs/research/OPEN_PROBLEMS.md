@@ -1,3 +1,29 @@
+# Eleventh evening frontier — active 17 November 2026
+
+The exact target remains unresolved; fixed deadline 05:39:07 UTC.
+
+1. RGR/BCV now pay the COMPLETE ordinary live collision with a bounded
+   clock. Control their exact conditional-moment transport, on the same
+   population and current optimizer, and retain native coarse/fine faces.
+   Moving-width derivatives remain separate. VSA uses another potential.
+2. The d=1, sigma>1 affine-V regression isolates the third centered moment.
+   Actual moments below d+2sigma are available, but a moment bound does
+   not control this derivative or a zero-ridge pressure inverse.
+3. HCP's narrow raw convex components have genuine curvature production.
+   WMC pays mixed terms and RFO removes outer clipping. The complete
+   literal source subtracts that same production and returns OPJ; a new
+   parent-flux pairing and any global bad-sender defect are still needed.
+4. DPW excludes generic uniformly coercive Osgood-clock potentials for
+   shrinking velocity-terminal fields. Its horizon vanishes and the native
+   fixed-gap spatial reward is absent. It is not a target counterexample.
+5. JSG14, full-generator CLF communication, FPR16, HEB7/LBE15, and actual
+   small-power spatial occupation/fiber spread remain exact alternatives.
+
+Remote continuation is active after local runtime loss. No complete target
+candidate has been obtained.
+
+---
+
 # Tenth evening frontier — active 17 November 2026
 
 The exact target remains unresolved; fixed deadline 05:39:07 UTC.

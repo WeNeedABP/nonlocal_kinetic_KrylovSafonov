@@ -1,8 +1,8 @@
 # Research checkpoint — active evening continuation, 16 November 2026
 
 PROJECT_STATE_AND_TARGET_VERSION: Target v1 UNRESOLVED. The newly authorized
-10-hour window is ACTIVE. Nine reviewed bundles were published and
-verified; a tenth mathematical milestone is being preserved. This is
+10-hour window is ACTIVE. Ten reviewed bundles were published and
+verified; an eleventh mathematical milestone is being preserved. This is
 not a claim that the budget elapsed or that the target is resolved.
 
 ## Execution, repository and preservation
@@ -22,11 +22,14 @@ not a claim that the budget elapsed or that the target is resolved.
 - Fixed deadline: **2026-11-17 05:39:07 UTC** (06:39:07 Europe/Zurich).
 - This newly authorized ten-hour window governs residual four-hour wording.
   Keep this deadline fixed across resumptions of THIS run.
-- Latest observed clock: **2026-11-17 03:19:28 UTC**, elapsed **7:40:21**.
+- Latest observed clock: **2026-11-17 03:43:40 UTC**, elapsed **8:04:33**.
   This is measured wall time, not a claim of ten hours or active CPU time.
-- Shell, files, primary web sources, GitHub connector, clock and three
-  workers are available. There is no claimed platform boundary or promised
-  background continuation after a final response.
+- The local runtime became unavailable after the 03:33:51 worker clock;
+  exec recovery failed after 45 seconds. Root confirmed at 03:35:03 that
+  GitHub and clock still work. New proofs were recovered as exact GitHub
+  blobs, and remote research/publication continue. Local HEAD/index was
+  last synchronized at publication ten; later local synchronization is
+  unavailable. No background continuation after a final response is claimed.
 - Root owns navigation/publication; workers own distinct proofs and audits.
   Publish complete-base-tree changes with a non-force expected-head update
   and verify all resulting paths. First publication was verified at
@@ -81,7 +84,13 @@ not a claim that the budget elapsed or that the target is resolved.
   checked, eight intended changes and 21 additions, no deletions.
   Exact local HEAD/index synchronization was verified at 02:37:37.
   Receipt: research/2026-11-16-evening-continuation/outputs/publication_09.json.
-  Tenth publication is pending at these checkpoint bytes.
+  Tenth publication was verified at 03:20:03 UTC:
+  d985a5f9d41ee30190372994aa2f92cd69b373be, tree
+  b25c286ca92df70acf1fd5520ec3f5a6366c8b5c; all 7,348 paths
+  checked, eight intended changes and 22 additions, no deletions.
+  Exact local HEAD/index synchronization was verified at 03:20:09.
+  Receipt: research/2026-11-16-evening-continuation/outputs/publication_10.json.
+  Eleventh publication is pending at these checkpoint bytes.
 
 ## Exact authority and contract
 
@@ -506,6 +515,18 @@ internal reconstruction, not formal or external certification.
 - **NGR26:** Actual last-reset chronology, canonical natural drift and original product seed give a global polynomial raw-X Student/raw-V Gaussian observation floor at every age. Full-current low moments give positive-power label transfer integrable down to zero variance, paid on one polynomial native schedule. This is not a phase density, conditional spread, collision sign or positive shrinking-position coarse face.
 - **FPT26 v2:** The original stopped clipped sharp profile admits a quantitative old-parent pairing with the CURRENT source posterior using actual velocity moments above one. A raw affine fold has favorable field curvature, but its literal product commutator subtracts that same reserve. Ground terms, clipping compensators, original good-sender scope and endpoints remain; the source gate stays open.
 
+## Eleventh mathematical milestone
+
+Six frozen notes have separate scoped written audits. CHECKED means internal
+written reconstruction, not formal or external certification.
+
+- **WMC26:** A full-product weighted dyadic interpolation bounds mixed jump currents by arbitrarily small AVAILABLE absolute second curvature plus polynomial near-bit error, for every order below two. It retains complete natural receiving tails and the distinct heavier g norm. It does not make canceled or bad-sender curvature available.
+- **RFO26 v2:** The actual two-anchor range envelope pays every fixed finite raw source overshoot moment under both eta and normalized g. It permits the unclipped affine fold and quantitative current-posterior old-parent pairing. True box overshoots, raw Tanaka drift, good-sender scope and the negative full receiver commutator remain.
+- **HCP26:** Two narrow smooth raw convex bit profiles have positive absolute-curvature production under the SAME actual minimizing row on the original-box/near-range sender strip. The central-fold crossing case permits unrestricted receivers. Current positive Brier coefficients and all ground/mixed terms retain the exact opposite source production, which cancels and returns OPJ. Far-range/box defects remain explicit.
+- **DPW26:** At any fixed strict contrast in d=1 and order above one, choosing observation scale after each finite XVW code gives an actual near-perfect velocity write on a vanishing interval. Revealed Gaussian-velocity risk falls from a fixed positive value to zero. This excludes generic coercive potentials with bounded-total Osgood clocks and vanishing errors. The future buffer shrinks and the terminal reward is velocity-dependent, so the native fixed-gap target is not refuted.
+- **RGR26:** Finite bounded velocity regression with a positive ridge is uniformly comparable to raw-position risk. The complete live collision current is bounded by C times risk plus actual ordinary work minus a coefficient-square term, independent of position width. True reset supplies pointwise feature-energy coercivity, not a conditional Gram floor. The exact centered transport and ridge-penalty cancellation remain; VSA's different transport estimate cannot be added.
+- **BCV26 v2:** A bounded conditional-covariance correction is uniformly comparable to raw-position risk and has full collision current at most C times risk minus half the actual harmonic work, with a separate true-reset gain. Exact transport retains conditional mean, covariance and third-moment terms. Full natural moments hold below d+2sigma. In d=1, sigma>1, unbounded affine-V ridge regression has paid collision and an exact third-centered-moment transport gate; zero-ridge and uniform pressure coercivity are not inferred.
+
 ## Active obligations and concrete actions
 
 1. **Native terminal information:** derive a same-law estimate using actual
@@ -523,16 +544,16 @@ internal reconstruction, not formal or external certification.
    in its block contraction. Repeating that perturbative argument at full
    discrepancy does not close it.
 
-NEXT_ACTION: combine VSA/VAP's bounded transport/self-reset clock with
-NGR's polynomial SAME-field full-current transfer. Pay the residual
-physical collision while retaining reset damping and a positive coarse
-face at shrinking position width. A signed variance correction may be
-tested; adding the full conditional-information gap cancels reset gain.
-VFW/PVW lack the native fixed-gap future fidelity. In the joint-copy
-route FPT supplies a legal CURRENT source-posterior sharp-profile test,
-but the literal product commutator subtracts its proposed fresh fold
-reserve. Retain ground, clipping, old-parent and receiving exit terms.
-Close JSG14 or full-generator CLF communication on the unchanged law.
+NEXT_ACTION: pay the exact conditional-moment transport in RGR10,
+BCV18 or the restricted affine-V BCV30, retaining the SAME actual field,
+current optimizer and raw-position coarse/fine faces. Their full collision
+is now paid uniformly in observation width. VSA's transport estimate uses
+a different potential and cannot be added to them. A covariance-normalized
+ridge is being tested with its full metric derivative retained. HCP gives
+stronger raw component production, but its complete source cancels that
+production and returns OPJ. Keep the original-box/far-range defect explicit.
+Continue remotely using GitHub after local runtime loss; fixed deadline
+05:39:07 UTC is unchanged. JSG14 and alternate gates remain open.
 
 ALTERNATIVE_ACTION: an actual common-output communication estimate at
 arbitrary contrast. Preserve all partial results and explicit obstructions.

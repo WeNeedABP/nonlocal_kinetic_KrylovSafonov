@@ -44,19 +44,28 @@ isolates a decoder-weighted moment commutator.
 legally tests the sharp profile with the CURRENT source posterior; the
 literal commutator subtracts the proposed fresh curvature reserve.
 
-**New true-reset transport estimate:**
+**Complementary ordinary-law information estimates:**
 [VSA/VAP](research/2026-11-16-evening-continuation/notes/root_all_power_transport_self_reset_variance_average.md)
-reveal Gaussian velocity variance and absorb kinetic transport by the
-ORDINARY law's true self-reset for every power between one and two.
-Variance proportional to squared position width gives a bounded clock,
-including zero variance.
+pay transport plus true self-reset for revealed velocity noise.
 [NGR](research/2026-11-16-evening-continuation/notes/fourier_true_reset_gaussian_floor_and_polynomial_native_current_transfer.md)
-uses actual reset chronology for a noisy observation floor and polynomial
-bit-to-live full-current transfer on one native schedule. Residual
-collision sign and a positive shrinking-position coarse face remain OPEN.
-[VFW/PVW](research/2026-11-16-evening-continuation/notes/challenge_optimal_positive_variance_weights_for_self_reset_absorption.md)
-exclude generic positive scalar variance-weight closure; their fast
-writing example lacks native fixed-gap future fidelity.
+pays polynomial same-field full-current transfer, including zero variance.
+[RGR](research/2026-11-16-evening-continuation/notes/root_finite_velocity_regression_full_collision_and_transport_gate.md)
+and [BCV](research/2026-11-16-evening-continuation/notes/challenge_bounded_covariance_risk_and_full_collision_closure.md)
+use DIFFERENT raw-position covariance/regression potentials and pay their
+complete live collision with a bounded clock. Their exact conditional-
+moment transport remains OPEN; these separate estimates cannot be added.
+BCV also proves full natural moments below d+2sigma and isolates a third-
+centered-moment transport gate for affine V in d=1, sigma>1.
+[DPW](research/2026-11-16-evening-continuation/notes/fourier_diagonal_near_perfect_write_and_coercive_potential_boundary.md)
+blocks generic coercive Osgood-clock closure for shrinking velocity-terminal
+writes; it has no fixed-gap native spatial reward.
+
+**Sharper raw folded components:**
+[WMC/RFO/HCP](research/2026-11-16-evening-continuation/notes/native_narrow_convex_fold_components_and_complete_source_cancellation.md)
+pay mixed terms and raw overshoot, and prove narrow convex-component
+curvature on the original-box/near-range sender strip. Their complete
+source commutator cancels the same production and returns the old-parent
+flux. Far-range and box defects remain explicit.
 
 **Signed full-mark sectors:**
 [ISC/TIS/CTE](research/2026-11-16-evening-continuation/notes/root_exact_cauchy_triangular_energy_and_midpoint_sector.md)
@@ -69,11 +78,11 @@ retains actual live work, ground corrections and literal source refits.
 
 ## Bottleneck and next executable action
 
-Combine the SAME live field, current predictor, true source and full
-collision term. Test a signed variance or folded-source correction that
-retains genuine reset damping without spending curvature twice. Prove
-JSG14 with tight clocks and reciprocal-divergent amplification, or full-
-generator small-exit communication for CLF. FPR16 and HEB7/LBE15 remain
-distinct alternatives. Generic phase densities, spatial L2, and bounded
-moving-mark or scalar inverse potentials cannot be substituted. Small
-structural spatial Lp and exact conditional fiber spread remain open.
+Control the exact current-regression/covariance transport while retaining
+the SAME native field and raw-position coarse/fine faces. Keep every
+conditional pressure, optimizer derivative and moving-width term. Test a
+covariance-normalized ridge without assuming a conditional pressure floor.
+Alternatively close JSG14 or full-generator CLF small-exit communication;
+FPR16 and HEB7/LBE15 remain distinct. Generic phase density, spatial L2,
+or a canceled fold reserve cannot be substituted. The fixed window
+continues through the GitHub connector after local runtime loss.

@@ -122,3 +122,26 @@ internal reconstruction, not formal or external certification.
 - **FPT26 v2:** The original stopped clipped sharp profile admits a quantitative old-parent pairing with the CURRENT source posterior using actual velocity moments above one. A raw affine fold has favorable field curvature, but its literal product commutator subtracts that same reserve. Ground terms, clipping compensators, original good-sender scope and endpoints remain; the source gate stays open.
 
 Tenth publication is pending at these bytes. Research continues to the fixed deadline.
+
+
+# Eleventh evening milestone — 17 November 2026
+
+Target v1 remains **UNRESOLVED**, with fixed deadline **05:39:07 UTC**.
+Ten bundles are pushed through d985a5f9d41ee30190372994aa2f92cd69b373be, all 7,348 paths verified.
+Observed preservation clock: **2026-11-17 03:43:40 UTC**, elapsed **8:04:33**.
+The local runtime disconnected; GitHub and clock remain available, and
+remote research and publication continue. This is not an end-of-window claim.
+
+## Eleventh mathematical milestone
+
+Six frozen notes have separate scoped written audits. CHECKED means internal
+written reconstruction, not formal or external certification.
+
+- **WMC26:** A full-product weighted dyadic interpolation bounds mixed jump currents by arbitrarily small AVAILABLE absolute second curvature plus polynomial near-bit error, for every order below two. It retains complete natural receiving tails and the distinct heavier g norm. It does not make canceled or bad-sender curvature available.
+- **RFO26 v2:** The actual two-anchor range envelope pays every fixed finite raw source overshoot moment under both eta and normalized g. It permits the unclipped affine fold and quantitative current-posterior old-parent pairing. True box overshoots, raw Tanaka drift, good-sender scope and the negative full receiver commutator remain.
+- **HCP26:** Two narrow smooth raw convex bit profiles have positive absolute-curvature production under the SAME actual minimizing row on the original-box/near-range sender strip. The central-fold crossing case permits unrestricted receivers. Current positive Brier coefficients and all ground/mixed terms retain the exact opposite source production, which cancels and returns OPJ. Far-range/box defects remain explicit.
+- **DPW26:** At any fixed strict contrast in d=1 and order above one, choosing observation scale after each finite XVW code gives an actual near-perfect velocity write on a vanishing interval. Revealed Gaussian-velocity risk falls from a fixed positive value to zero. This excludes generic coercive potentials with bounded-total Osgood clocks and vanishing errors. The future buffer shrinks and the terminal reward is velocity-dependent, so the native fixed-gap target is not refuted.
+- **RGR26:** Finite bounded velocity regression with a positive ridge is uniformly comparable to raw-position risk. The complete live collision current is bounded by C times risk plus actual ordinary work minus a coefficient-square term, independent of position width. True reset supplies pointwise feature-energy coercivity, not a conditional Gram floor. The exact centered transport and ridge-penalty cancellation remain; VSA's different transport estimate cannot be added.
+- **BCV26 v2:** A bounded conditional-covariance correction is uniformly comparable to raw-position risk and has full collision current at most C times risk minus half the actual harmonic work, with a separate true-reset gain. Exact transport retains conditional mean, covariance and third-moment terms. Full natural moments hold below d+2sigma. In d=1, sigma>1, unbounded affine-V ridge regression has paid collision and an exact third-centered-moment transport gate; zero-ridge and uniform pressure coercivity are not inferred.
+
+Eleventh publication is pending at these bytes. Remote research remains active.
