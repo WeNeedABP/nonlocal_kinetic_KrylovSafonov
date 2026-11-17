@@ -1,5 +1,59 @@
 # Active continuation — 17 November 2026 evening
 
+## Third mathematical milestone in the active window
+
+The exact target remains UNRESOLVED. The fixed deadline is still 18 November
+2026 04:39:15 UTC. This preservation milestone does not end the research window.
+Exact proof and review hashes are in the
+[evening source index](../../research/2026-11-17-evening-continuation/SOURCE_INDEX.md).
+
+**A complete small-power Gaussian clock is now proved and independently checked.**
+For the degree-one binary entropy R=P[u(1-u)]^p, GFC28 treats each original even
+mark with its actual coefficient posterior. RBD28 gives its sharp complete
+receiving rate defect, bounded by p[Lambda log(Lambda/lambda)-Lambda+lambda].
+DFG28 supplies the missing finite-difference/heat-Fisher comparison. Integrating
+the exact small-mark reserve and all large tails absorbs the ACTUAL backward
+kinetic Gaussian covariance derivative, giving
+`dE/ds >= positive Fisher reserve - p Gamma_* E/(T-s)`.
+Gamma_* is structural and independent of p. No derivative of the measurable
+row and no unsmoothed phase density was assumed.
+
+**The live-field source is now controlled much more directly.** GMC28 extends
+the same calculation to P Var(F|Y)^p using the positive two-by-two label moment
+matrix. It retains the complete signed native jump and drift terms. MSC28
+absorbs the mixed jump source into the SAME all-mark Bregman reserve and retains
+the favorable receiving square. The cost is a native bracket/variation measure
+with no covariance leverage or logarithmic-width factor. ASC28 further improves
+the bracket floor dependence by averaging under the actual sender posterior
+before Young's inequality; its exact proof and matching review are in the index.
+
+**The native closing obligation is narrower, but still open.** A power entropy's
+first variations are unbounded near a pure color. Positive regularization makes
+the tests legal but leaves a real epsilon^p identity baseline. The actual gray
+exit mass is only O(1/log L), which does not pay arbitrary inverse powers of that
+floor. BSC28 proves the complete endpoint/true-receiver ledger for any zero-axis
+bounded-slope entropy whose full clock exponent stays below one. The needed
+current is not available from ordinary truncation: RMP28 gives a full-stable
+same-row negative-current diagnostic for the proposed smooth truncations.
+
+**Two additional shortcuts have been excluded within their exact scopes.** RQC28
+computes the sharp 1/p joint-concavity cost of the specified quadratic
+color-conditional coefficient corrections. It does not exclude a nonlinear or
+signed correction. RAC28 constructs a single full constant-stable kinetic law
+whose delayed-entry stops remove vanishing mass but produce a divergent sum of
+horizon-averaged power-entropy debits. This refutes generic mass-power aggregation;
+it is not a native immediate gray stop, and it does not refute a signed theorem
+which retains simultaneous physical gains. CPH28 and AXP28 separately preserve
+their conditional-copy and sublinear-axis scopes.
+
+Current work uses the actual native time-strip field: reciprocal or capped
+endpoint weights, exact convex birth/mixed-source square completion, a signed
+fold correction, and weighted native bracket estimates. Static fidelity or
+instantaneous curvature alone cannot replace that temporal constraint. The
+finite-channel and spatial-normal-trace routes remain available with their
+previously recorded unresolved premises. No full proof or fixed-tuple classical
+counterexample is claimed.
+
 ## Second mathematical milestone in the active window
 
 The exact target remains UNRESOLVED. The fixed deadline remains 18 November

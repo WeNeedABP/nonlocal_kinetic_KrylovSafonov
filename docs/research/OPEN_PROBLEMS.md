@@ -1,3 +1,22 @@
+# Third-milestone open obligations — 17 November evening
+
+Target v1 UNRESOLVED; fixed deadline 2026-11-18 04:39:15 UTC.
+Exact current evidence: [evening index](../../research/2026-11-17-evening-continuation/SOURCE_INDEX.md).
+
+1. Close the native endpoint/true-receiver interface for the COMPLETE DFG/GMC
+   small-power Gaussian clock. The physical current and covariance Fisher
+   payment themselves are now established.
+2. Retain the real regularization baseline and the inverse-floor cost on true
+   gray sinks. BSC's bounded-slope closure is conditional; RMP excludes the
+   proposed generic smooth truncations. RAC excludes a generic K^p debit sum.
+3. Analyze convex endpoint-weight births and their exact mixed source together.
+   A separate positive birth bound does not automatically leave a Fisher reserve.
+   A signed fold correction must keep its shifted Gaussian tests and boundaries.
+4. Alternatively complete the previously recorded finite-channel aligned current
+   or the native scaled spatial normal trace, preserving their same-law premises.
+5. Audit any complete candidate against every target quantifier, original full
+   tail, paired PV, true exit, classical recovery and fixed-alpha limit order.
+
 # Second-milestone open obligations — 17 November evening
 
 Target v1 UNRESOLVED; fixed deadline 2026-11-18 04:39:15 UTC.

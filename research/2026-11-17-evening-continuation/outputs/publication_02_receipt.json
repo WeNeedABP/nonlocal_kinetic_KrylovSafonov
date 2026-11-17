@@ -1,0 +1,335 @@
+{
+  "publication": 2,
+  "parent_sha": "f7093103f522d668024c90de9cb2f4cfde015d07",
+  "commit_sha": "a0ca8df1d4628e91074a240526b6194ebd3a0ff4",
+  "tree_sha": "3cf864a6507b36476dbf9bdace9971dc82262ce1",
+  "remote_leaf_paths": 7773,
+  "all_paths_modes_types_and_hashes_match": true,
+  "verified_utc": "2026-11-17 22:14:53 UTC",
+  "unexpected_or_missing_paths": 0,
+  "manifest": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a668591dbd76ed6402c884a2fff9ef3a0f7667d4",
+      "size": 3304,
+      "known_remote_blob": false
+    },
+    {
+      "path": "SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a998b5573e2bea53f1500284bc1bdbe954499eaa",
+      "size": 207430,
+      "known_remote_blob": false
+    },
+    {
+      "path": "checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "079a649a56c63fec7992f2b0f80babf842d0a330",
+      "size": 6851,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0aa73ee43b19222dd20c49efcc5735ae387f37e1",
+      "size": 73290,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00b4d82164d8675e7a5eca73204a70dff88151f6",
+      "size": 152454,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2749636862c49341015c62149af5d3658716b5d4",
+      "size": 71476,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "966def7c431625523af1e4af715c8e47519e8502",
+      "size": 888,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/SOURCE_INDEX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e56409ea3e41ac6f2f30ecef446f53a1dbec4c5",
+      "size": 10855,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_positive_jackson_observed_mark_projection.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f2fc73f1a96c2103171411c3091a7a9cf54352a",
+      "size": 7425,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_sharp_quadratic_label_concavity.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f2cd40450a87feca4681e9ca82b737975d0587b",
+      "size": 5125,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_padded_channel_first_derivative_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0d6141c3d662452a62abe7c919ef742ff232960",
+      "size": 7047,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_positive_tent_mark_averaging.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efc0dee3d982d93a475f41ff3085231076159485",
+      "size": 8115,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_reference_padding_sublinear_sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02100bff42889baf3b7792bae17e6b30236b706c",
+      "size": 8574,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_evolving_reference_small_power.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e359b0638e31f94b2a948710f72050bf5b53e847",
+      "size": 6655,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_majority_native_budget.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b6ce1e73228f71d7b2ad3ea3891af1799034203",
+      "size": 8532,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_matched_annular_borel_trace.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "767d7a4b3d11cdd8b6372125bde363c8309a2b9e",
+      "size": 6787,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_spacetime_projection_besov.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbfb330e9217e07de63d00c1c468760f904e84b9",
+      "size": 6198,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/root_audit_endpoint_bundle_taylor_defect.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e79824bb0ad75dbd5651caeb409f8dd49a2ee27e",
+      "size": 4982,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/root_audit_finite_channel_divergence_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30672417ed02c2593d11556c801f7fbf85c1160e",
+      "size": 2346,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_endpoint_bundle_and_uniform_taylor_defect.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "425147c733c55feb5a38f357770b60d8e8755560",
+      "size": 11513,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_matched_annular_descendant_borel_trace.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ead463de47b3f9f38b014dc4ed4f5be2684eadc",
+      "size": 13274,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_positive_tent_mark_averaging.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90d3bca5a7a4313cc11a49f1a448e1f6a2eee8b4",
+      "size": 15058,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_spacetime_projection_besov_and_frequency.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3469c01e8c7029cbdd26c17f1fe1820fd8b420d2",
+      "size": 12683,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_evolving_reference_uniform_small_power_tensors.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26f10ae6d60fdf826302cda310551bfc3f53124a",
+      "size": 15718,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_finite_channel_divergence_corner_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fac61bfe85863420016d08ceabe5cdaeb1fe3fa3",
+      "size": 6369,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_majority_native_budget_and_sharp_modulus_tradeoff.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fca5f6b5f4b78c983b47342c5efaa8230b522d4",
+      "size": 13512,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_sharp_quadratic_label_concavity_constant.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac17f2b3d4c17748a1716df278a2bfad859339ac",
+      "size": 8088,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_padded_channel_first_derivative_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3e5e0d572883cc82a92e9675dc94dee59c44f57",
+      "size": 12968,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_reference_padding_sublinear_sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c59307f40489142159437438eb8b049ea892435",
+      "size": 14257,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_positive_jackson_observed_mark_projection.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3c4e22e051f5b4007fa0949dd7400471ae1ae3b",
+      "size": 14929,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/outputs/publication_01_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e7ccf7fb42fb02a9af11e35f592223104827712",
+      "size": 9554,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/material_audit_sharp_quadratic_label_concavity_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8eda6409cf1e2d1c8f7ba897f94377887a4cca40",
+      "size": 4793,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/material_matched_annular_descendant_borel_trace_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ece693cb7fd368fc735e388c5ce33d6cbcb8a82",
+      "size": 11533,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/material_positive_tent_mark_averaging_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0412ff96c45ebeb352d436fc60005e57e0090b9",
+      "size": 14314,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/product_evolving_reference_uniform_small_power_tensors_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ba3950720bdd13eb2f31b423dc1fdab67f912ba",
+      "size": 15216,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/product_sharp_quadratic_label_concavity_constant_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7131c7e80686aae8a6d501357510cc30567ea910",
+      "size": 7648,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/receiving_audit_evolving_reference_small_power_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e353583ece6f198fdcd19348f709bac79c31a85",
+      "size": 6504,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/receiving_audit_matched_annular_borel_trace_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0287534d583f3bcacabc802cd0478472301c6112",
+      "size": 6600,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/material_endpoint_bundle_and_uniform_taylor_defect_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27683c98772567feca190e2eb6f1380aab3e4019",
+      "size": 9867,
+      "known_remote_blob": true
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/root_audit_endpoint_bundle_taylor_defect_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27aba3ece752fdcf2e41b42ff8a541700d6e8941",
+      "size": 3835,
+      "known_remote_blob": true
+    }
+  ],
+  "target_verbatim_verified": true,
+  "local_head_and_index_synchronized": true,
+  "window_remains_active": true
+}

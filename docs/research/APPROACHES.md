@@ -1,3 +1,21 @@
+# Third-milestone route decisions — 17 November evening
+
+The complete Gaussian finite-mark/Fisher current is now available through
+GFC/RBD/DFG and its moment-matrix extension GMC. Focus on native temporal
+structure and exact signed sources, not another frozen-current derivation.
+MSC pays live sources without leverage; ASC sharpens the sender-averaged cost.
+
+Do not revive ordinary slow or sharp smooth zero-axis truncation by asserting a
+generic vanishing clock: RMP retains the full stable law and disproves those
+specific claims. Do not bound summed true receiving debits by a power of total
+removed mass without a native or signed mechanism: RAC is an actual-law
+counterdiagnostic. RQC's quadratic correction cost is sharp, but is not a
+no-go theorem for nonlinear coefficient-information differences.
+
+The next concrete tests concern endpoint-weight births, their mixed Gaussian
+source, and a native fold correction. Static fine faces and static zero-source
+snapshots must be separated from genuine control over a physical time strip.
+
 # Second-milestone route decisions — 17 November evening
 
 Continue native posterior exits and the original common-field current. RPS/EPT

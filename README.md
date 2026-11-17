@@ -2,7 +2,7 @@
 
 **Exact target unresolved. Eight-hour research window ACTIVE:**
 17 November 2026 **20:39:15 UTC** to 18 November **04:39:15 UTC**
-(21:39:15–05:39:15 Europe/Zurich). This deadline is fixed for this run.
+(21:39:15–05:39:15 Europe/Zurich). The deadline is fixed for this run.
 
 ## Problem and evidence map
 
@@ -15,39 +15,42 @@ A refutation must fix one parameter tuple and defeat every positive exponent.
 | File | Purpose |
 |---|---|
 | [Checkpoint](checkpoint.md) | Exact target, fixed timing, repository state and next actions |
-| [Current source index](research/2026-11-17-evening-continuation/SOURCE_INDEX.md) | Exact new proof/review hashes, scopes and active proposals |
-| [Current state](docs/research/CURRENT_STATE.md) and [summary](SUMMARY.md) | Supported current results and preserved earlier milestones |
-| [Morning source index](research/2026-11-17-morning-continuation/SOURCE_INDEX.md) | Inherited supporting proofs and matching audits |
+| [Current source index](research/2026-11-17-evening-continuation/SOURCE_INDEX.md) | Exact proof/review hashes, scopes and active proposals |
+| [Current state](docs/research/CURRENT_STATE.md) and [summary](SUMMARY.md) | Supported new results and preserved earlier milestones |
+| [Morning source index](research/2026-11-17-morning-continuation/SOURCE_INDEX.md) | Inherited CPB/SGC/SFF and supporting proofs |
 | [Open problems](docs/research/OPEN_PROBLEMS.md), [approaches](docs/research/APPROACHES.md) | Remaining obligations and tested failure mechanisms |
 
 ## Strongest results and their limits
 
-CPB v2 supplies O(alpha) curvature, absolute transport and clipped-label budgets
-on the SAME actual folded law. SGC27 pays all large killed jumps but needs a
-positive-power native bound for its true small/continuous posterior debit.
-CER28 proves the continuous threshold disintegration; its rate is only Delta/delta.
+**GFC28/RBD28/DFG28 now prove a full stable binary-power Gaussian current with
+adverse exponent p Gamma_*.** The exact finite-mark Fisher defect pays the
+actual backward kinetic covariance derivative; every original tail is retained.
+GMC28 extends it to a continuous label's conditional variance. MSC28 absorbs the
+complete live mixed source into the same all-mark reserve, without a Gaussian
+leverage cost. ASC28 improves its floor dependence with a matching independent review.
 
-LLS28/NFI28 pay exact live-label sources. RPS28/EPT28 now extend that payment to
-the sublinear overlaps through one positive common reference, including uniform
-small-p independent-copy bounds. WFD28 pays the full stable fixed-weight error.
-JOP28/PTP28 give improved same-law observed approximations; PTP has finitely many
-positive even channels in the original interval and a rank-independent weight
-clock. The complete aligned current, including all partially fine faces, is open.
+CPB v2 supplies O(alpha) curvature, absolute transport and label budgets on one
+actual native law. BSC28 gives an exact conditional closure if a zero-axis
+bounded-slope entropy has a full exponent below one. The existing small-power
+clock has singular axis slopes; regularization retains a real identity baseline.
+The native true-exit and fine-face interface therefore remains unresolved.
 
-PPC28/SPV28 give actual independent-pair and scalar spacetime projection bounds,
-not joint absolute continuity. MAT28 gives a fixed-law spatial Borel source trace
-and many-mark descendant convergence in total variation. It has no scaled normal
-trace. Actual full-row phase singularity is an established inherited obstruction.
+RPS/EPT pay the earlier positive-reference sublinear sources. JOP/PTP provide
+positive finite-channel observed approximations; their complete aligned current
+still needs all partially fine faces. PPC/SPV give scalar/pair projection bounds.
+MAT gives an actual fixed-law spatial Borel trace and descendant TV convergence,
+without the scaled normal trace. Full phase absolute continuity is false in the
+inherited class.
 
 ## Bottleneck, parked shortcuts and next action
 
-Use native common-field information to pay SGC's remaining exit debit, the full
-finite-channel current, or a scaled spatial normal trace. Majority amplification
-is being tested with its exact geometric loss; it is not yet a closing argument.
+Use the native field over an actual time strip to close the signed current or
+true receiver payment. Next: analyze endpoint-weight convex births jointly with
+the mixed source, and test the fold correction against its literal shifted tests.
 
-FND28 blocks a generic divergence-to-corner inference; PCJ28 blocks simple
-same-prior monotonicity/curl bounds; QLC28 shows that small p does not remove the
-old quadratic-label gate. PBC28's determinant clock remains real. Weak path
-convergence, endpoint tangency, and positive measure domination do not provide
-the missing Borel trace or Besov transfer. CHECKED means scoped written review,
-not formal verification or a completed resolution of the target.
+RMP blocks the proposed generic smooth slope-truncation clock. RAC blocks generic
+mass-power aggregation of summed receiving debits, while leaving immediate native
+stops and simultaneous gains open. FND/PCJ block generic corner/monotonicity steps;
+MAG retains the majority geometric loss; RQC records the specified quadratic
+correction's sharp 1/p cost. CHECKED means scoped written review, not a completed
+resolution of the target.
