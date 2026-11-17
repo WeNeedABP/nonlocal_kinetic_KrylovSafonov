@@ -47,46 +47,48 @@ values, law/profile identity, structural constant dependencies and limiting orde
 
 ## Current evidence and next executable research
 
-Target v1 remains UNRESOLVED. The third milestone is described in README.md,
-SUMMARY.md and docs/research/CURRENT_STATE.md. Exact checked proof and separate
-review bytes are indexed in research/2026-11-17-evening-continuation/SOURCE_INDEX.md.
+Target v1 remains UNRESOLVED. The fourth milestone is described in README.md,
+SUMMARY.md and docs/research/CURRENT_STATE.md. Exact checked proof and review
+bytes are indexed in research/2026-11-17-evening-continuation/SOURCE_INDEX.md.
 
-Strongest new result: GFC/RBD/DFG give the full conservative degree-one
-binary-power stable current, its exact finite Gaussian Fisher defect and the
-ACTUAL kinetic covariance clock p Gamma_*/(T-s). GMC proves the corresponding
-moment-matrix conditional-variance theorem. MSC pays every live jump mixed
-source into the same reserve without Gaussian leverage; ASC improves the
-bracket floor exponent by actual sender averaging, independently checked.
+PKC28 v2 proves a complete frozen-label full-stable Gaussian clock with explicit
+kinetic covariance and exponent Cp. RHI28 v1 gives a native expanded raw interval
+risk, favorable same-output hinge drift, arbitrary polynomial-log fine rate and
+true receiver bounds. BLC28 v1 removes the optional own-gray stop: use the same
+live raw field until only its true box exit, keeping all direct endpoint jumps
+and the original immutable bit. Central complete arrivals are nonnegative.
 
-The unresolved interface is native, not the frozen physical current: a pure
-power has unbounded axis slopes; fixed regularization has a positive identity
-baseline; actual gray removal mass is only O(1/log L). BSC proves the exact
-bounded-slope conditional gate. RMP refutes the proposed generic smooth cutoff
-clock, and RAC refutes generic mass-power aggregation of summed true debits.
-These do not refute the target or a native immediate-stop/signed-current theorem.
+DFB28 v2 supplies a positive timed raw-fold barrier with nonpositive combined
+drift. TCB28 gives an exact clock-compatible subtraction and once-available
+native reserves. NCT28 proves native counted/signed traces; stronger future-time
+estimates are active. LHC28 proves a scoped coarse Gaussian flattening lemma.
+Earlier GFC/RBD/DFG, GMC/MSC/ASC and all supporting arguments are preserved.
+
+The exact remaining gate is HGC11, with BLC's box-only refinement: the weighted
+combined signed tail mixed current must have vanishing negative total after
+adding only the legitimate native/convex reserves. It is NOT proved by the
+frozen clock, same-output drift, a generic mass estimate, or a pointwise A_W
+bound. Isolated fast odd profiles only diagnose that last shortcut; they are
+not native full-time or target counterexamples.
 
 Next executable work:
-1. Exact convex endpoint-weight birth/mixed-source calculation on the one
-   native law; retain a genuine Fisher reserve or identify its precise loss.
-2. Native fold correction with shifted Gaussian tests and positive-part faces,
-   using the paid full-time absolute transport and curvature budgets.
-3. Immediate native receiving cancellation or weighted bracket tiers; every
-   true receiver and the original ordinary posterior must remain.
-4. Keep finite-channel and scaled spatial-normal alternatives available with
-   their exact unresolved premises. Generic full phase AC is false.
-
-All supporting proofs, scoped counterdiagnostics, superseded versions and
-working notes are preserved. A pending review is not counted as CHECKED.
-The exact target below is retained byte-for-byte from the original launch.
+1. Full optimized interval-decision algebra on the actual row, including the
+   q-weighted centering defect and positive joint convexity remainder.
+2. Actual future-time/annular primitive using native near-bit errors, the
+   positive capped fold and all original prelimit source/receiver terms.
+3. If using a covariance auxiliary current, control its actual matrix flow,
+   partially fine sides and weights. A coarse amplitude-band estimate alone
+   is insufficient; generic full phase AC remains unavailable.
 
 Publication one: f7093103f522d668024c90de9cb2f4cfde015d07, all 7,741 leaf paths
 verified. Publication two: a0ca8df1d4628e91074a240526b6194ebd3a0ff4, all 7,773
-leaf paths verified at 2026-11-17 22:14:53 UTC. Local HEAD/index are synchronized
-to publication two. Publication three is being prepared from that full tree;
-newer research continues independently of the frozen publication snapshot.
+leaf paths verified. Publication three: dfbacb57218779ae50c0bf31cece0d18e1303a93,
+all 7,809 leaf paths verified at 2026-11-17 23:06:05 UTC. Local HEAD/index are
+synchronized to publication three. Publication four is being prepared from
+that complete tree while mathematical work continues.
 
-Latest observed clock: 2026-11-17 22:50:07 UTC, elapsed 2:10:52.
-Research remains ACTIVE. This is not an execution boundary or a final handoff.
+Latest observed clock: 2026-11-17 23:36:11 UTC, elapsed 2:56:56.
+Research remains ACTIVE. This is not an execution boundary or final handoff.
 The fixed 2026-11-18 04:39:15 UTC deadline is unchanged.
 
 ## Exact target (verbatim)

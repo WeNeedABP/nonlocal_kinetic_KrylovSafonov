@@ -1,5 +1,36 @@
 # Active continuation — 17 November 2026 evening
 
+## 17 November evening, fourth milestone: native interval-risk reduction
+
+Target v1 is UNRESOLVED. The fixed 20:39:15--04:39:15 UTC eight-hour window is
+ACTIVE. This is a research milestone, not a terminal handoff.
+
+The checked PKC28 v2 theorem gives a full stable frozen-label Gaussian clock
+with an explicit kinetic Gramian and exponent Cp, using positive population
+first variation and its exact Euler upper bound. Deterministic output padding
+does not add a particle loss. RHI28 v1 gives every expanded raw hinge a favorable
+native drift on the original CPB folded row, repairs its raw fine face, and pays
+the true own-gray overshoot ledger. BLC28 v1 then observes that this LIVE risk
+needs only the true box stop: direct flips stay alive with actual W and unchanged
+I, and complete central arrivals are nonnegative. No gray sink is necessary.
+
+DFB28 v2 adds a decreasing deterministic time buffer to obtain a globally
+positive raw-fold correction with nonpositive complete barrier drift. TCB28 v1
+subtracts it with coefficient A(T-t)^gamma, preserving the exact clock and
+favorable true-kill signs. NCT28 v1 improves native counted and signed-mark
+traces, but retains the separate endpoint-gradient current. LHC28 v1 proves
+fixed-large-horizon initial flattening for degree-one posterior potentials
+with a uniform modulus; it does not remove actual covariance-flow side terms.
+
+HGC28 is a checked CONDITIONAL implication with explicit parameter choices.
+Its open premise HGC11 is the combined weighted signed live current. The
+box-only refinement leaves only active tail senders, their exact convex births
+and coefficient-weighted decision mismatch. Future-time count/compensator
+estimates and the optimized decision algebra are being tested against this
+specific obligation. No complete proof or fixed-tuple classical counterexample
+has been established. All proof/review hashes are in the evening SOURCE_INDEX.
+
+
 ## Third mathematical milestone in the active window
 
 The exact target remains UNRESOLVED. The fixed deadline is still 18 November

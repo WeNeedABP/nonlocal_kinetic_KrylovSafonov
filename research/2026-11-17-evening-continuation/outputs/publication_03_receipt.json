@@ -1,0 +1,359 @@
+{
+  "publication": 3,
+  "parent_sha": "a0ca8df1d4628e91074a240526b6194ebd3a0ff4",
+  "commit_sha": "dfbacb57218779ae50c0bf31cece0d18e1303a93",
+  "tree_sha": "1d921128d20ca246f18ca435d1a2ffad03dbf701",
+  "remote_leaf_paths": 7809,
+  "all_leaf_paths_modes_types_hashes_match": true,
+  "remote_truncated": false,
+  "verified_utc": "2026-11-17 23:06:05 UTC",
+  "manifest": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdde7f0cde51517a49c0841e302038c142303ef7",
+      "size": 3426,
+      "known_remote_blob": false
+    },
+    {
+      "path": "SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97fe974909ce72ad7d1d72f6b025a9e4665fbc74",
+      "size": 210898,
+      "known_remote_blob": false
+    },
+    {
+      "path": "checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24933be0fc9399ee5171465812626b7c44d3088c",
+      "size": 6980,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9bcb13093aef08d2f9049bab7db300230b993cc4",
+      "size": 74334,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bc98a67367d81d1c78cd3d5a7c546f94f3ca6c8",
+      "size": 155928,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55aba31ba77c9bed96d7ac7cf50b0ec66708547f",
+      "size": 72696,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/SOURCE_INDEX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04a786d678f499aeac2a588ae42ad65db13f68f5",
+      "size": 18171,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_averaged_variance_source_absorption.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60cb0086cb213a9f28cd95bf150f978395e3a530",
+      "size": 5934,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_binary_power_quadratic_coefficient_concavity.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9097e8e88db7b9f8c2c33b6e4ac3cd7b475bd778",
+      "size": 3779,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_bounded_slope_native_clock_gate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf16af5c3301cca8e76540d8c933238adbe96565",
+      "size": 7255,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_defective_gaussian_fisher_kinetic_clock.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d079346626a01ce157b3bf7fb429b8894feda97b",
+      "size": 6973,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_gaussian_moment_matrix_variance_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a80731460fd530607c7c58777f8feb8569c48f1",
+      "size": 9309,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_repeated_stable_cohort_debits.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65fdb8035621de0e9458e26fe53e5eb54a34daba",
+      "size": 9266,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_sharp_binary_power_rate_defect.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8cac784b4857b6cac7f04cbb07f03ff1c0c6b4d5",
+      "size": 4388,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_slow_ramp_full_stable_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "732ac7b99f39cb93bf6d765f398e94f49c8e86b6",
+      "size": 10458,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_conditional_copy_padded_hellinger_debit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b697f4a5c9392162acdbe430aafc23d4da3ca7b",
+      "size": 5740,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_sublinear_homogeneous_axis_slope.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7adac33c218d5f501b21817060c0ef1fcaf792d0",
+      "size": 1880,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_endpoint_bundle_uniform_defect.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05c8040cb4480cceab1131690755b7ef6e1459c0",
+      "size": 7573,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_gaussian_finite_mark_power_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "144bbd75bcbd0bdc388fdfd593f704d264a906b4",
+      "size": 6645,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_live_variance_bregman_sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ef9ec4087b449c59dfbaafc48a58f577592f68a",
+      "size": 7255,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/experiments/product_gaussian_binary_power_current_probe.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de1b16df1d76cd956f68d9ec8b78fcde48ff6809",
+      "size": 2712,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_endpoint_power_color_fine_face_and_clock_gate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "029223857fad88764f8b29e3fb6426785f731e3d",
+      "size": 8854,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_logwidth_brier_budget_transition_calibration.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ab70fc829cee87591127a2c3d645d41e20b429a",
+      "size": 7445,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_native_fold_tangent_and_live_square_defect.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21d0251fb54c46e150e9cef8bdd9a4d7a090a67e",
+      "size": 6196,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_sublinear_homogeneous_axis_slope_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2b63c38f929294a022c6f6bd3346d2e36fe522f",
+      "size": 4215,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_degree_one_gaussian_power_local_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c2302ebc78fb0c81310a6a0794834d365a9b8d2",
+      "size": 8502,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_gaussian_finite_mark_binary_power_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e8c26a824096a5be95171fd9fd5ecef1d4dd8dd",
+      "size": 10771,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_gaussian_moment_matrix_variance_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84384f4090d427bf3c7e03e29db0a94ea8959f01",
+      "size": 13409,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_live_variance_bregman_source_absorption.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11039302ef68962f96bc3bb8fcdb0cf55f3c1155",
+      "size": 10000,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_slow_ramp_full_stable_current_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baded5cdfd2805c0795ab92d83c6698dc4243ccc",
+      "size": 14487,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_bounded_slope_native_integrable_clock_gate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3495e4ed5b58307b5464441ac178d7af788392e2",
+      "size": 10262,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_conditional_copy_padded_hellinger_debit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "203550292c339b52f4060eec2822bbe13cd2c620",
+      "size": 15264,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_endpoint_powers_with_quadratic_continuation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c684a95b39398b361f545001e32f50c3ea6afc6c",
+      "size": 9058,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_repeated_stable_cohorts_defeat_mass_power_debit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52f50677d54392159186a21ec925c4d30cadb197",
+      "size": 15194,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_small_power_folded_height_fine_face_calibration.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5595680d74ebbfb0a02213c1d91522b26527e7e7",
+      "size": 6496,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_averaged_variance_source_absorption.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9870481175f86d9f21dc627b0c05ac9355f09d49",
+      "size": 6865,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_binary_power_quadratic_coefficient_concavity.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35435e1b5910b09b08fff3457643ef8870ab779a",
+      "size": 6516,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_defective_gaussian_fisher_bridge_and_kinetic_clock.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c45f5ef67f64b5b5614a29d4c998a536cff4dde",
+      "size": 9438,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_sharp_finite_mark_binary_power_rate_defect.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71dc4b885976bbe939525fba351400f25eae260d",
+      "size": 6268,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/outputs/product_gaussian_binary_power_current_probe.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1604b0f2c859f6d903a6475bbc29872b053b87ac",
+      "size": 3830,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/outputs/publication_02_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20f602da632a793e8a1923b3932f185952db2b4e",
+      "size": 11363,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/material_audit_slow_ramp_full_stable_obstruction_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ee5d251a803f8c929c47fbec68a7ed81972e93b",
+      "size": 7797,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/product_slow_ramp_full_stable_current_obstruction_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "395b175c7394ad1bfad3208cd4f13389b314b9e2",
+      "size": 11351,
+      "known_remote_blob": false
+    }
+  ],
+  "target_verbatim_verified": true,
+  "local_head_and_index_synchronized": true,
+  "window_remains_active": true
+}
