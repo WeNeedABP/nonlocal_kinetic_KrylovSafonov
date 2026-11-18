@@ -174,3 +174,31 @@ Observed clock: 17:06:29 UTC, elapsed 02:50:39; fixed deadline unchanged. The un
 | CET audit | [scalar_review_conditional_zero_baseline_entropy_taper.md](notes/scalar_review_conditional_zero_baseline_entropy_taper.md) | NO_GAP_FOUND in conditional ledger; does not establish the missing entropy premise. Frozen blob `4454485ebdebb908c44a540d59e3cfd72948c670`. |
 
 The next action is the exact six-term concave power-source decomposition recorded in checkpoint.md, followed by its true native receiver ledger. The base DFG raw-power Fisher estimate remains valid; a clipped entropy has not inherited it.
+
+
+## Seventh active milestone — power chain and exact native limitations
+
+Observed clock 17:30:17 UTC, elapsed 03:14:27. Fixed deadline unchanged; target OPEN.
+
+| Claim | Source | Audited scope / exact limitation |
+|---|---|---|
+| SHC30 v2 | [communication_padded_shannon_history_and_true_receiver_currents.md](notes/communication_padded_shannon_history_and_true_receiver_currents.md) | CHECKED; updates the RPG source, proof unchanged. Frozen blob `75fa9954a5ce3248f3eaa81a12f70294a5380b57`. |
+| SHC audit v2 | [scalar_review_padded_shannon_history_native_receivers.md](notes/scalar_review_padded_shannon_history_native_receivers.md) | NO_GAP_FOUND; exact v2 delta checked. Frozen blob `f26c7dd73ee38b8bf5389d004f479922fa40d3b9`. |
+| CET30 v2 | [communication_conditional_zero_baseline_entropy_taper_closure.md](notes/communication_conditional_zero_baseline_entropy_taper_closure.md) | CONDITIONAL checked ledger; abrupt cap premise explicitly refuted. Frozen blob `fd50d6349635bce511291cdfbd8df3bf7cf04712`. |
+| CET audit v2 | [scalar_review_conditional_zero_baseline_entropy_taper.md](notes/scalar_review_conditional_zero_baseline_entropy_taper.md) | NO_GAP_FOUND in the conditional proof. Frozen blob `3a058f8f9c22cb0e2a74dad5159ea49750c2067e`. |
+| PSC30 | [forecast_exact_six_term_power_source_chain.md](notes/forecast_exact_six_term_power_source_chain.md) | CHECKED exact six-term concave source chain and unweighted common-channel production stability. Frozen blob `c700e70f2b6c7163011755ad58ea450544963f86`. |
+| PSC audit | [scalar_review_exact_six_term_power_source_chain.md](notes/scalar_review_exact_six_term_power_source_chain.md) | NO_GAP_FOUND; no weighted native transfer inferred. Frozen blob `0ed34bdd7f621eb84d6663dc5f13fbff085c8554`. |
+| PST30 | [scalar_power_entropy_seed_transport_and_full_dilation_stability.md](notes/scalar_power_entropy_seed_transport_and_full_dilation_stability.md) | CHECKED raw-power seed transport and full unweighted dilation difference. Frozen blob `2e80b5334d8780fb3fd05042907d149b09a04bea`. |
+| PST audit | [forecast_review_power_seed_transport.md](notes/forecast_review_power_seed_transport.md) | NO_GAP_FOUND; independent-noise moments and conditional Jensen checked. Frozen blob `d103379463d919fb37eb5de8f68d36d75914449e`. |
+| SGP30 v2 | [forecast_small_gaussian_poisson_power_current.md](notes/forecast_small_gaussian_poisson_power_current.md) | CHECKED full conservative DFG current with fixed small Gaussian plus rare Poisson noise. Frozen blob `9a4ebf914dde813cbbfc32046de616b6d4f5d980`. |
+| SGP audit | [scalar_review_small_gaussian_poisson_power_current.md](notes/scalar_review_small_gaussian_poisson_power_current.md) | NO_GAP_FOUND; full physical marks, copy derivative and weighted noise errors retained. Frozen blob `bc8b9934801fec527274b4ffa4a758fbe8038a71`. |
+| FRP30 v2 | [communication_frozen_true_receivers_raw_power_auxiliary_currents.md](notes/communication_frozen_true_receivers_raw_power_auxiliary_currents.md) | CHECKED unweighted six positive native currents with separately frozen true receipts; q_dead=0. Frozen blob `90858e05e71aabf11913b07883b1a628c2ec0b0d`. |
+| FRP first audit | [forecast_review_frozen_receiving_power_currents.md](notes/forecast_review_frozen_receiving_power_currents.md) | NO_GAP_FOUND for v1; v2 makes the terminal-mark trace explicit. Frozen blob `660c0fbed5734154166431b275be68a5779faadd`. |
+| FRP v2 audit | [scalar_review_frozen_receivers_raw_power_currents.md](notes/scalar_review_frozen_receivers_raw_power_currents.md) | NO_GAP_FOUND including terminal mark and weighted true receiving mass. Frozen blob `be5714c0214596adcec1f849cd9fccb6222597b5`. |
+| DRE30 v2 | [communication_delayed_true_receipts_and_killed_mark_cancellation.md](notes/communication_delayed_true_receipts_and_killed_mark_cancellation.md) | CHECKED cross-time low-own-height geometry and exact killed-folded-height cancellation; remaining removals unpaid. Frozen blob `06c5d48190bb77ef9b2206db15b976aedebacbaa`. |
+| DRE audit | [root_audit_delayed_receipts_and_killed_mark_cancellation.md](audits/root_audit_delayed_receipts_and_killed_mark_cancellation.md) | NO_GAP_FOUND; own/folded distinction repaired before audit. Frozen blob `b6c45cdcd7f399912986563366191f9c503a11d4`. |
+| BEC30 v2 | [scalar_uniform_bounded_gradient_entropy_clock_obstruction.md](notes/scalar_uniform_bounded_gradient_entropy_clock_obstruction.md) | CHECKED nonvanishing frozen clock defect for every bounded-gradient pure-zero entropy at every strict contrast. Frozen blob `1b092bac45a155fccf8831d92a3f007c4d990245`. |
+| BEC audit | [root_audit_bounded_gradient_entropy_clock_obstruction.md](audits/root_audit_bounded_gradient_entropy_clock_obstruction.md) | NO_GAP_FOUND; does not prove every finite clock exponent is at least one. Frozen blob `bb113ccd6ef4b5c0ac106e9784768e9f18764152`. |
+| CCO audit | [scalar_review_constant_row_cap_obstruction.md](notes/scalar_review_constant_row_cap_obstruction.md) | NO_GAP_FOUND in the fixed-covariance uniform-small-power obstruction. Frozen blob `e7a399cfe1bae777179d56d0f9249e75214df5b5`. |
+
+The new BEC theorem forbids a vanishing universal frozen defect over bounded-gradient pure-zero entropies; it does not rule out every finite subunit clock or a genuinely native field-dependent estimate. DRE v2 uses raw OWN height only in color geometry and FOLDED height in all actual receiving tangents. The active variational three-coefficient power-loss probe is explicitly unproved.

@@ -1,8 +1,8 @@
 # CET30 — Conditional early-taper closure for a zero-baseline bounded-gradient entropy
 
-**Version 1, 18 November 2026.** This note verifies the live-height source, two-endpoint native Bregman, true receiving, and fine-face ledger under a precise frozen Fisher-coercivity premise. The premise is NOT proved here.
+**Version 2, 18 November 2026.** This note verifies the live-height source, two-endpoint native Bregman, true receiving, and fine-face ledger under a precise frozen Fisher-coercivity premise. The premise is NOT proved here.
 
-**Current status of the proposed abrupt cap.** The linear-through-origin cap of the geometric binary entropy is under an active countertest; independent examples indicate that its uniform small-power frozen clock fails. It must not be treated as an established instance of the hypothesis below. The conditional theorem is reusable only if an entropy family actually satisfies the displayed frozen estimate.
+**Current status of the proposed abrupt cap.** CPC30, frozen blob `288e680f38220506d5d708f96c0d6e0f999a1368`, refutes the uniform small-power frozen clock for the linear-through-origin cap of the geometric binary entropy. The abrupt cap is a refuted auxiliary candidate, not an instance of the hypothesis below. The conditional theorem is reusable only if another entropy family actually satisfies the displayed frozen estimate.
 
 ## 1. Native sharp-sequence setting
 
@@ -111,7 +111,7 @@ Here \(c_0,C_0\) are structural and independent of \(A\). The number \(a_*>0\) c
 
 The same legal full-mark and Gaussian differentiation limits must hold for (10). If a nonsmooth entropy is proposed, it needs a smooth approximation satisfying (6)–(10) uniformly; an unspecified supergradient at a positive-measure corner is not a substitute.
 
-For the original unmodified geometric entropy, DFG supplies a bound of form (10) with \(a_*=p\), but its first variations are unbounded. The proposed abrupt cap would have bounded derivatives and exact pure zero, but is not known to retain (10), and is presently contradicted by the active frozen examples.
+For the original unmodified geometric entropy, DFG supplies a bound of form (10) with \(a_*=p\), but its first variations are unbounded. The proposed abrupt cap would have bounded derivatives and exact pure zero, but CPC30 refutes its claimed uniform small-power version of (10).
 
 ## 3. Exact two-endpoint live-height inequality
 
@@ -294,7 +294,7 @@ The native early-taper source/receiver ledger is complete under the retained-Fis
 6. linear full receiving prices for all other true exits and population atoms;
 7. an exact pure-color fine zero and a positive coarse face.
 
-For an abrupt cap at posterior \(\epsilon=A^{-b}\), its formal derivative scale would be \(D_A\asymp A^{b(1-p)}\), so the live ledger requires only \(b(1-p)<1\). This attractive arithmetic does NOT establish its frozen coercivity. The cap's junction curvature is under active countertest, and no uniform small-\(p\) current should be attributed to it without a valid independent proof.
+For an abrupt cap at posterior \(\epsilon=A^{-b}\), its formal derivative scale would be \(D_A\asymp A^{b(1-p)}\), so the live ledger requires only \(b(1-p)<1\). This attractive arithmetic does NOT establish its frozen coercivity. CPC30 proves the obstruction caused by its junction curvature; no uniform small-\(p\) current should be attributed to that abrupt cap.
 
 The remaining mathematical obligation is exactly to prove (10), with bounded first variations and exact endpoint zero, for an admissible entropy family — or to replace it by a field-dependent frozen estimate whose additional error is actually paid in the native ledger. The unrestricted target remains unresolved here.
 
@@ -310,3 +310,5 @@ ETP30 early-gray taper and fine geometry:
 `20486e40ead791c69f849ca896fa73d73ca697d1`.
 
 The capped zero-baseline entropy proposal was made by the root branch in this window. Its frozen premise is separate from the conditional live ledger proved in this note.
+
+Version 2 changes only the cap-candidate status and adds the frozen CPC obstruction reference. The conditional native proof is unchanged from v1 and is covered by audit `4454485ebdebb908c44a540d59e3cfd72948c670`.

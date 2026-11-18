@@ -1,9 +1,9 @@
 # Independent review of SHC30: padded Shannon history and full native receivers
 
-**SC-SHC30-A1, 18 November 2026. Reviewer: /root/repository_identity.**
+**SC-SHC30-A2, 18 November 2026. Reviewer: /root/repository_identity.**
 
-**Audited source:** SHC30 v1, blob
-`7b29cfe3345fb6e47e724409e26a7e46990f1a9b`,
+**Audited source:** SHC30 v2, blob
+`75fa9954a5ce3248f3eaa81a12f70294a5380b57`,
 `notes/communication_padded_shannon_history_and_true_receiver_currents.md`.
 
 **Outcome: NO_GAP_FOUND in the stated unweighted scope.**
@@ -15,7 +15,7 @@ This review reconstructs the main calculations rather than treating endpoint ent
 
 The reviewed observation sources are:
 
-* RPG30 v1, `40bf66a9df174a67e0a7aba08349165267a10d99`;
+* RPG30 v2, `7930c902a718342621f1e93d6f68b8336f39acd0`;
 * GMA30 v2, `8c7ffadac9ff6e1a08f14c2407714b2b68f6969f`.
 
 The physical-law inputs are the original folded decomposition, raw overshoot moments, true universal Bregman budget, and actual optional-plus-predictable work clock of CPB/MHA. The randomized gate is TSC30 v2, `efe661a8d7eb89386d03aa78879d24ce9ef96ef9`. The full power-hinge receiving identity is FNH30, `dea844896c405a7027642b6d49dd67c5190eb1f7`.
@@ -183,3 +183,8 @@ N_{S|J}>=R_{S|J}dt; the source's weaker bound by the sum of all three rare curre
 The resulting base taper-clock estimate has the advertised factor kappa/g. It still gives no contradiction: the base good dilation has order-one available mass, while the crude original clock and universal Bregman budgets are already small unweighted. The auxiliary channel's new Poisson generator is different from the physical row. No step of this review converts its production into original native work.
 
 **Conclusion:** SHC supplies a valid full receiver and history-current ledger at height scale. The remaining mathematical obligation is a coercive connection between original native receiving work and the base good dilation, or an independent genuine communication lower bound.
+
+
+## Version verification
+
+The complete SHC v1/v2 delta changes only its RPG citation and adds version provenance. Its exponential-seed schedule and native proof are unchanged. I read RPG v2's added unweighted polynomial schedules; the channel and source-label statements used by SHC are unchanged from v1. The earlier full audit is preserved as `f0ca63b239b2c3061aa81d90b2096041c7694379`.

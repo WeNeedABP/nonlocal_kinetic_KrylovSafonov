@@ -1,15 +1,15 @@
 # Review of the conditional zero-baseline entropy taper ledger
 
-**SC-CET30-A1, 18 November 2026. Reviewer: /root/repository_identity.**
+**SC-CET30-A2, 18 November 2026. Reviewer: /root/repository_identity.**
 
-**Audited source:** CET30 v1,
-`68249aaad66a2447f27b62ddffc917ef153b5c79`,
+**Audited source:** CET30 v2,
+`fd50d6349635bce511291cdfbd8df3bf7cf04712`,
 `notes/communication_conditional_zero_baseline_entropy_taper_closure.md`.
 
 **Outcome: NO_GAP_FOUND in the conditional native ledger.**
 The conclusion is conditional on the source's retained-Fisher estimate (10), with its stated parameter independence and legal full-mark limits. This review does not validate that premise for any new entropy family. In particular, the abrupt linear-through-origin cap is ruled out by CPC30, `288e680f38220506d5d708f96c0d6e0f999a1368`.
 
-The source's wording describing that cap as still under countertest should be updated to reflect this established obstruction. Its conditional theorem is unaffected.
+I compared the complete v1/v2 source delta: v2 changes only the cap status to refuted, its CPC reference, and version provenance. The conditional mathematical proof is unchanged. The earlier audit is preserved as `4454485ebdebb908c44a540d59e3cfd72948c670`.
 
 ## 1. Exact hypothesis used
 

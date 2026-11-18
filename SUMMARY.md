@@ -1,3 +1,13 @@
+# 18 November 2026, seventh active milestone
+
+At 17:30:17 UTC the fixed eight-hour window has elapsed 03:14:27 and remains active through 22:15:50 UTC. The target is still OPEN.
+
+PSC30's exact six-term concave identity, PST30's independent seed-transport estimate, and SGP30's small-Gaussian full-row current are now checked. FRP30 retains all true receivers in an auxiliary population and proves an unweighted six-current budget; the main observation and weighted transfer remain distinct obligations. DRE30 v2 gives cross-time color geometry and a useful complete killed-mark cancellation, with raw own and native folded heights explicitly separated. BEC30 v2 and its root audit exclude a vanishing universal frozen defect for every bounded-gradient pure-zero entropy at every strict contrast, without claiming a target counterexample or exclusion of every finite clock below one.
+
+The active new calculation is a three-coefficient shifted-power Bayes loss, including its exact Fisher correction, pure-color baseline, and full native receiving terms. [Proofs and limitations](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md). Earlier summary text remains unchanged.
+
+---
+
 # 18 November 2026, sixth active milestone
 
 At 17:06:29 UTC the fixed eight-hour window has elapsed 02:50:39 and remains active through 22:15:50 UTC. The unrestricted target remains open. The exact problem in checkpoint.md is unchanged.

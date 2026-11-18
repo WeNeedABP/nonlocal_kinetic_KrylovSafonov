@@ -1,6 +1,6 @@
 # SHC30 — Padded Shannon history currents with genuine receiving prices
 
-**Version 1, 18 November 2026.** This note gives an unweighted native current for a linear height-history augmentation. Its exact conditional-source entropy current pays the full receiving-reserve reoptimization even when the history weights are not pointwise close to one.
+**Version 2, 18 November 2026.** This note gives an unweighted native current for a linear height-history augmentation. Its exact conditional-source entropy current pays the full receiving-reserve reoptimization even when the history weights are not pointwise close to one.
 
 **Scope warning.** The resulting height-clock gain does not itself prove the Hölder target. The base observation dilation still has an order-one budget. The native clock and universal Bregman work already have small crude unweighted budgets. The new conclusion is the signed receiving-reserve comparison in Section 8, not a new coercive lower bound forcing original-path communication.
 
@@ -12,7 +12,7 @@ The actual folded law, classical approximation limit, and original true receiver
 * TSC30 v2, `efe661a8d7eb89386d03aa78879d24ce9ef96ef9`, for the independent randomized gate and exact initial-atom distinction;
 * FNH30, `dea844896c405a7027642b6d49dd67c5190eb1f7`, for the complete hinge-power native current;
 * GMA30 v2, `8c7ffadac9ff6e1a08f14c2407714b2b68f6969f`;
-* RPG30 v1, `40bf66a9df174a67e0a7aba08349165267a10d99`, for the actual auxiliary Markov observation, full original mark bound, good dilation, and explicit accumulated-seed defect.
+* RPG30 v2, `7930c902a718342621f1e93d6f68b8336f39acd0`, for the actual auxiliary Markov observation, full original mark bound, good dilation, and explicit accumulated-seed defect.
 
 RPG is an auxiliary observation on the existing original paths. It is never substituted for the original physical row. The present proof uses its stated channel estimates; the unrestricted original native-work versus good-dilation comparison remains open.
 
@@ -380,3 +380,5 @@ The rate furnished by (28) need not improve those crude estimates. A growing amp
 Most importantly, the BASE good observation dilation retains an order-one total budget. Nothing above forces original native positive work to offset that budget. The auxiliary observation's new Poisson production is still a different generator from the original sender-dependent stable row. A universal arbitrary-prior frozen domination is not asserted and would conflict with the known large-noise scaling obstruction.
 
 The remaining executable obligation is therefore an estimate connecting the actual original native receiving work, with its field-dependent height structure, to the base good dilation or to a genuine communication lower bound. SHC supplies a legal history and receiver ledger for such an estimate; it does not supply the missing coercivity.
+
+Version 2 updates the RPG frozen reference to audited v2 `7930c902a718342621f1e93d6f68b8336f39acd0`. The proof and exponential auxiliary-seed schedule are unchanged; v1's full unweighted native audit is `f0ca63b239b2c3061aa81d90b2096041c7694379`.
