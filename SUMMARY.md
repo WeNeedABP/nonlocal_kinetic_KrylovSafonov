@@ -1,12 +1,12 @@
 # 18 November 2026 continuation
 
-The unrestricted target remains open. The new positive results allow phase-dependent exceptional mark radii or a sparse set of exceptional times. Forecast overlap now survives a quantified entropy cost at fixed positive lag. High-contrast branching excludes some candidate occupation exponents. [Overview](README.md) · [Checkpoint](checkpoint.md) · [Proof and review index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
+The unrestricted target remains open. The new critical-volume coefficient theorem first evolves with the actual rough row. The all-contrast forecast comparison uses exactly the same stopped compact paths as the summable mark bound and forces a quantified late cost. Curved scalar-phase theorems provide another positive class. [Overview](README.md) · [Checkpoint](checkpoint.md) · [Proof and review index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
 
 | Current navigation | Git blob |
 |---|---|
-| [README.md](README.md) | `7b8c81032ef42568130f20366e41709d4490908b` |
-| [checkpoint.md](checkpoint.md) | `c721eb27736a395a477e22ad812888a48a79d42e` |
-| [research/2026-11-18-morning-continuation/SOURCE_INDEX.md](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | `0a9a0e91975d6766080652320364f9c1fecd1a88` |
+| [README.md](README.md) | `3ceab0f008247609c68577c65ddd223b30b76af9` |
+| [checkpoint.md](checkpoint.md) | `10aca3f9cc5d4767c8215f0d183e48c0a50d2105` |
+| [research/2026-11-18-morning-continuation/SOURCE_INDEX.md](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | `b7f716a42f8c77d5a48d1c568164354e9ab87422` |
 
 ## Previous window, historical record
 
