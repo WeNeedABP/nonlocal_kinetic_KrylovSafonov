@@ -1,5 +1,73 @@
 # Third-milestone route decisions — 17 November evening
 
+## Tenth milestone: a full rough-row current with an explicit Brier loss
+
+The exact target remains UNRESOLVED. Research is ACTIVE until the fixed
+deadline 2026-11-18 04:39:15 UTC. The newest positive result is no longer
+restricted to a finite coefficient dictionary.
+
+SKR checks an exact use of Hou--Zhang, arXiv:2410.18614v2, Theorem 1.1.
+FRA's unchanged second stable family is the autonomous isotropic kinetic
+kernel in that theorem after an x reflection. Matching lower and fixed-
+order derivative upper profiles give |D^j K_h|<=C_j h^(-j/sigma)K_h,
+uniformly in FRA's small first leg. Polynomial translation comparison
+also holds. This is an auxiliary kernel fact, not a heat-kernel estimate
+for the original measurable row. ESD's earlier weighted entropy proof
+remains valid but is sharpened by this exact-kernel information.
+
+BRC applies that comparison to each ORIGINAL mark, without a rank
+assumption or a replacement law. For Shannon entropy E and Brier overlap
+B, its exact covariance current is bounded in absolute value by C B/h.
+For CSP the full shared Euler defect costs C delta M_r/h, M_r=int P^r.
+Combining with the genuine FRA kinetic commutator proves
+
+    partial_t E_delta >= partial_h E_delta
+                             -C B_delta/h-C delta M_r/h.
+
+The complete paired currents, true large marks and both physical-time
+edges are retained. Fixed common-bit products add their explicit k
+factor to the losses. BRC gives the correctly signed time/scale rectangle.
+The missing result is now a native QUANTITATIVE comparison or cancellation
+of the accumulated Brier loss against the coarse entropy and time faces.
+A finite loss is not enough: E=h^a is compatible with the abstract
+inequality and vanishes at the fine face. No resolution is claimed.
+
+IWI uses KPF's exact fixed common-bit experiment. For fixed odd k>=3,
+Shannon entropy is integrable in logarithmic scale; the fixed-ceiling
+CSP repair adds only O(delta Z^2). SKR's relative source therefore has
+cost C[tau+epsilon B^(2d+sigma+1)+B^(-sigma)](1+delta Z^2), without the
+earlier extra width multiplier. Polylogarithmic accuracy parameters give
+R_H squared <=C_k Z(log Z)^C. HWI extends the calibration to a growing
+horizon but retains the full physical-time measure: for H polynomial
+in Z, native entropy width is O(log Z), and unnormalized dt still adds H.
+
+The native receiver route also gained an exact result. WRD's continuous
+downward and large-relative-drop ratios pass through smooth same-row
+multiaffine majority without a k loss (WMT); a block-axis non-creeping
+premise remains separate where needed. PTH proves whole-history pivotal
+compensator suppression for the original terminal Euler experiment,
+including the cancellation of one rare-branch reciprocal-p constant.
+Its true discount and outer-power loss remain. A full-to-alive Euler
+replacement is false under small missing mass alone, as PTH's fixed-
+compact Gaussian calibration shows. MNR independently keeps true large
+receiving events distinct from the continuous compensator.
+
+NAC/NDS/SHC now form a checked same-law short-time diagnostic: native
+fidelity, bracket, absolute derivative and strict hinge curvature budgets
+can all be O(h^2) while an observed entropy debit is order h. This does
+not model a complete fixed macroscopic native strip. PCS also rules out
+a generic p sqrt(k) common-copy clock in a fixed Cauchy observation, while
+retaining its distinction from FRA/native-specific geometry. CCK supplies
+a genuine color-centered backward reference identity, but its effective
+ellipticity and signed-potential gates remain. SMC's spatial moment
+identities retain the full-stable moment and finite-activity limitations.
+
+Next work: improve BRC using the actual native history, or establish a
+true marked receiving/current comparison with its full terminal
+population. The earlier conditional FLC closure, optional communication
+criterion OCC, source repairs and precisely scoped obstructions remain.
+
+
 ## Ninth milestone: positive channels and the exact remaining covariance current
 
 The exact target remains UNRESOLVED. Research remains ACTIVE within the

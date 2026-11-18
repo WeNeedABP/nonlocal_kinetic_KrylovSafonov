@@ -47,58 +47,64 @@ values, law/profile identity, structural constant dependencies and limiting orde
 
 ## Current evidence and next executable research
 
-Target v1 remains UNRESOLVED. The ninth milestone is described in README.md,
-SUMMARY.md and docs/research/CURRENT_STATE.md. Exact checked proof/review bytes
-are indexed in research/2026-11-17-evening-continuation/SOURCE_INDEX.md.
+Target v1 remains UNRESOLVED. The tenth milestone is recorded in README.md,
+SUMMARY.md and docs/research/CURRENT_STATE.md. Exact proof/review bytes are
+indexed in research/2026-11-17-evening-continuation/SOURCE_INDEX.md.
 
-PCE/CAC now give a positive-channel observed approximation and exact current
-split. Both whole-shell masks change only c_h; the latent vector b is fixed.
-Core, cell and true one-sided tail errors vanish with polynomial factor
-radius. The shared Euler defect is paid with a smaller polynomial density
-exponent and no channel-rank multiplier. The leading signed current is
-(r/2) sum_j integral delta_w Z_delta times delta_w(P C_j), with
-Z_delta=(P1^delta-P0^delta)/delta and C_j=u(1-u)(A1,j-A0,j).
-Its full signed payment is still missing, as are any omitted kinetic/copy/
-time faces. Unpolarized PEA inequalities cannot be subtracted.
+Newest main result: BRC28 proves a full ORIGINAL rough-row entropy current,
+using SKR28's precisely matched auxiliary stable kernel theorem. For
+Shannon, partial_t E>=partial_h E-C B/h; CSP adds C delta M_r/h. This keeps
+all actual marks, positive oblique entropy terms and the exact kinetic
+commutator. The common-bit product has its explicit k loss. No finite
+coefficient factorization is needed for this inequality.
 
-KPF checks the one-original-bit fixed-copy law, true axis-supported marks,
-R_H,k squared=k R_H squared, and polynomial stable fine boundaries. CCG's
-full Cauchy example rules out a copy-count independent coarse current.
-CSE/PSO/SCB/SCG retain precise local all-gradient potential obstructions;
-they are not general signed-integral or native-history impossibility
-theorems. RRC retains the exact reference score and coarse dilation.
+The missing mathematical obligation is a quantitative native comparison
+or cancellation of the integrated Brier/covariance loss against the coarse
+entropy and BOTH physical-time faces. The exact BRC rectangle is written.
+Finite width is not closure; an abstract E=h^a stress satisfies the weaker
+inequality and has a vanishing fine face. No target conclusion is inferred.
 
-OCC checks optional native phase-approach capacity and actual conditional
-terminal common-submeasure bounds. At a true position crossing the native
-deficits are already paid. Full phase overlap or vertical invariance on
-that crossing law remains unproved. Fixed-terminal couplings need only
-the actual marginals; a newly chosen random meeting time needs an admitted
-joint filtration. SBE's combined first-variation audit is now complete.
+IWI28 proves integrated Shannon width for KPF's original fixed common-bit
+copies, plus the precise delta Z^2 CSP repair. Combined with SKR's relative
+source this removes the crude extra Z multiplier and allows R_H squared
+at most C_k Z(log Z)^C. HWI retains growing-horizon fidelity, moment-tail
+and full physical-time weight costs. All classical errors are removed
+first at fixed alpha and on the complete predeclared finite-floor family.
 
-The earlier BSH/SAC/SBR native laws and exact reservoirs, NTE/EGE terminal
-entropy, DCS continued-phase interface, MOM/EWR all-dimensional source
-repairs, and FLC CONDITIONAL fractional-current closure remain valid at
-their written scopes. No full native current is inferred from NFS's
-near-cap part, and no generic phase absolute continuity is available.
+WRD/WMT transfer exact wide-row continuous and large-drop ratios through
+smooth same-row majority. PTH pays the entire continuous pivotal history
+under the ORIGINAL terminal Euler experiment, retaining its actual PKC
+discount and outer-power loss. Its full/alive mixed-population calibration
+shows why an exponentially small alive fine face cannot be substituted.
+MNR retains true jump-event weights. The block-axis non-creeping premise
+is still separate for sigma>=1 when a continuous level trace is used.
+
+NAC/NDS/SHC and PCS provide checked, precisely scoped short-step and
+copy-clock diagnostics. CCK's centered reference retains its effective
+ellipticity and signed-potential gates. ESD and SMC remain valid auxiliary
+results. Earlier FLC remains CONDITIONAL, and OCC's true terminal phase
+overlap lower bound remains open. No generic phase absolute continuity
+or complete current follows from the earlier partial reserves.
 
 Next executable actions:
-1. Pay the exact CAC covariance sum using actual native time history, or
-   a signed spatially integrated potential with all reference/copy faces.
-2. Test actual fixed-terminal phase overlap from equal positions and
-   differing velocities; preserve full rows and true reset/exit laws.
-3. Check a spatial-only moment/entropy identity as a separate alternative,
-   retaining stable moment limitations and finite-activity countertests.
+1. Use the actual native history in the exact BRC rectangle to pay its
+   Brier/covariance loss, rather than only bound that loss finitely.
+2. Derive a native marked-receiver or signed-reservoir estimate with the
+   actual full terminal Euler mass and any genuine change-of-population
+   term retained; PTH alone pays only the continuous original experiment.
+3. Test whether a quantitatively specified wide-row near-flat mechanism
+   yields communication; changing a zero-curvature selector convention
+   alone has not established any fast-reset effect.
 
-Publication eight is afdc7d99461cb236e67ed665a764ad1fbfe3d272, tree
-1bdc5810f8ddf1842a11ded4a3a9f9cde400fd9b. All 7,946 remote leaf paths
-were verified at 2026-11-18 02:29:44 UTC; local HEAD/index match it.
-Publication nine is being prepared from that full tree while research
+Latest verified publication is 3d384a1920eb7bb7de18fa04907f59b8ba454ece,
+tree 84748391ac501c6bb5a1051f3cfcec51ca6c3596. All 7,974 leaf paths were
+verified at 2026-11-18 03:01:41 UTC, and local HEAD/index match it.
+Publication ten is being prepared from the complete tree while research
 continues. No execution boundary has occurred.
 
-Latest observed clock: 2026-11-18 02:54:50 UTC, elapsed 6:15:35.
+Latest observed clock: 2026-11-18 03:31:39 UTC, elapsed 6:52:24.
 Research remains ACTIVE. Fixed deadline: 2026-11-18 04:39:15 UTC.
-Three actual workers continue alongside root. The later primary-source
-scope recheck is saved and supplies no theorem covering the exact target.
+Three actual workers continue alongside root.
 
 ## Exact target (verbatim)
 

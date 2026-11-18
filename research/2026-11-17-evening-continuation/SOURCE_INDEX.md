@@ -106,6 +106,22 @@ not formal verification or a complete target proof. Exact current bytes below.
 | OCC28 v2 | [material_optional_phase_approach_and_crossing_capacity.md](notes/material_optional_phase_approach_and_crossing_capacity.md)<br>`00fbd8098b5e1de5db9ad162782bb52ec5c7c87c` | [root_audit_optional_phase_approach_and_crossing_capacity.md](audits/root_audit_optional_phase_approach_and_crossing_capacity.md)<br>`aed6ba8c3089654dd3cab09d0b24f8ff94c3d25a` | CHECKED native optional phase-approach capacity and conditional actual-terminal common-submeasure bound. Position crossing alone gives no full-phase overlap. |
 | SBE28 v2 | [receiving_signed_euler_boundary_full_mark_test.md](notes/receiving_signed_euler_boundary_full_mark_test.md)<br>`4cf65712b0477f56c25459337683a23b9e2e5d0d` | [product_audit_signed_euler_boundary_current.md](audits/product_audit_signed_euler_boundary_current.md)<br>`50916225c4a1399c82046f3dbb56a1dd13773480` | CHECKED combined full-mark first-variation boundary test with negative signed reservoir current. Separate infinite derivatives and a full native small-error history are not claimed. |
 
+| ESD28 v1 | [root_relative_euler_stable_derivative_moments.md](notes/root_relative_euler_stable_derivative_moments.md)<br>`711677a18aa78f1069084084b028de2901456a93` | [product_audit_relative_euler_stable_derivative_moments.md](audits/product_audit_relative_euler_stable_derivative_moments.md)<br>`5a2da19bffd429a9eef6ad2f1b71d151d7af6ead` | CHECKED relative Euler-weighted Gaussian-mixture derivative moments, with an explicit entropy logarithm. SKR sharpens this for the exact autonomous stable auxiliary kernel. |
+| SMC28 v1 | [product_spatial_gaussian_moment_pressure_calibration.md](notes/product_spatial_gaussian_moment_pressure_calibration.md)<br>`90469e9d038d3a9a929cdb78d4ef7178e23cb903` | [material_audit_spatial_gaussian_moment_pressure.md](audits/material_audit_spatial_gaussian_moment_pressure.md)<br>`c55de1c3ee0c86c96286c160b8d3e3f4c572b5e8` | CHECKED spatial moment/entropy identities and their finite-activity calibration. A positive covariance budget alone does not give spatial absolute continuity. |
+| NAC28 v2 | [receiving_native_short_step_information_budget_test.md](notes/receiving_native_short_step_information_budget_test.md)<br>`1b1a1746a39813d08532aafa169729289bdc69bb` | [material_audit_native_short_step_information_budget.md](audits/material_audit_native_short_step_information_budget.md)<br>`0260ae8a7303fd1f6236d8891c2b79eb72f33e14` | CHECKED same full stable law, fixed compact priors and product Cauchy observation: order-h entropy debit coexists with order-h-squared native fidelity/bracket. Shrinking-horizon scope only. |
+| NDS28 v2 | [material_native_short_step_absolute_derivative_budgets.md](notes/material_native_short_step_absolute_derivative_budgets.md)<br>`aa000806bb00d8f7be73fe735afcc5955486c05d` | [receiving_audit_native_short_step_absolute_derivatives.md](audits/receiving_audit_native_short_step_absolute_derivatives.md)<br>`43f5af925161faeeca8264db80dbe14408c1ff30` | CHECKED the NAC full paired-curvature and transport budgets are also order h squared, with both terminal cutoffs retained. No fixed-strip counterexample. |
+| SHC28 v1 | [material_short_step_strict_curvature_hinge_calibration.md](notes/material_short_step_strict_curvature_hinge_calibration.md)<br>`6de2b4206e1e9ba0801605bfa8aa319a9457d04c` | [product_audit_short_step_strict_hinge_reserve.md](audits/product_audit_short_step_strict_hinge_reserve.md)<br>`ccf08d9c5f86db9da1929719f71aad0bf4e37d25` | CHECKED strict native hinge curvature reserve on the same short-step law, still with order-h observed debit. The complete fixed future strip remains outside this test. |
+| MNR28 v1 | [material_majority_near_cap_true_gaussian_receiver_test.md](notes/material_majority_near_cap_true_gaussian_receiver_test.md)<br>`71b58c27f4076ae74b2902c806ad1fcbab9bed86` | [product_audit_majority_near_cap_true_receiver.md](audits/product_audit_majority_near_cap_true_receiver.md)<br>`57993d91b92aa6ba99604e94977cf4b47bf64b67` | CHECKED actual finite-state majority history and Gaussian original-color Euler receiver: rare true exits can carry order-one relative terminal risk. No full-stable target counterexample. |
+| WRD28 v2 | [receiving_wide_row_near_cap_true_source_ratios.md](notes/receiving_wide_row_near_cap_true_source_ratios.md)<br>`ae05db6c8808e79b242e127732bca2763afa2188` | [product_audit_wide_row_near_cap_receivers.md](audits/product_audit_wide_row_near_cap_receivers.md)<br>`465a503e456e76ba98f1fdfcd69b1327b2c29f91` | CHECKED exact wide-row continuous-downward and large-relative-drop ratios; genuine future-test continuous payment and true receiving-event entropy costs remain distinct. |
+| CCK28 v1 | [product_color_centered_backward_observation_current.md](notes/product_color_centered_backward_observation_current.md)<br>`57b08a599941f275c40fa397a2c1170a2a7acaaa` | [receiving_audit_color_centered_backward_observation.md](audits/receiving_audit_color_centered_backward_observation.md)<br>`eca89bf7a60f37a32910231b24d14ea79eff0829` | CHECKED color-centered backward kernel identity, initial centered coarse cancellation and remaining effective-ellipticity/variance-potential gates. |
+| WMT28 v1 | [receiving_wide_row_multiaffine_receiver_transfer.md](notes/receiving_wide_row_multiaffine_receiver_transfer.md)<br>`d53fb1fad0f5fce5ca4c6171c3bc80e47e921df7` | [material_audit_wide_row_multiaffine_receiver_transfer.md](audits/material_audit_wide_row_multiaffine_receiver_transfer.md)<br>`bb996fc12a2693d11c46e8b5879490d685a61e4a` | CHECKED smooth same-row multiaffine transfer of WRD without a k loss. Block-axis continuous-level trace remains an explicit additional premise for sigma>=1. |
+| SKR28 v2 | [product_stable_kernel_relative_derivatives_and_cell_current.md](notes/product_stable_kernel_relative_derivatives_and_cell_current.md)<br>`d6d1362764f835a282ded962c6af64925e17fe31` | [receiving_audit_stable_relative_kernel_cell_current.md](audits/receiving_audit_stable_relative_kernel_cell_current.md)<br>`56258fd69c709bc7d1b853f78785479807c8a7a4` | CHECKED exact primary-kernel match, relative shifted fixed-order derivatives and relative original-row finite-cell errors including the true outer tail. No arbitrary-row heat-kernel theorem is asserted. |
+| IWI28 v1 | [root_integrable_common_bit_entropy_width_and_relative_sources.md](notes/root_integrable_common_bit_entropy_width_and_relative_sources.md)<br>`a85ee7c7903344e3f16ec68e38a42dee0b4c24f0` | [material_audit_integrable_common_bit_entropy_width.md](audits/material_audit_integrable_common_bit_entropy_width.md)<br>`25b8df109612274f81293948cdc797139bd38ad1` | CHECKED fixed common-bit product Shannon width integrability, CSP delta Z squared correction and nearly linear width factor cost. Original time scope retained. |
+| HWI28 v1 | [material_growing_horizon_entropy_width_calibration.md](notes/material_growing_horizon_entropy_width_calibration.md)<br>`0f769337b44613c9ec704c55762d41685e8789fb` | [receiving_audit_growing_horizon_entropy_width.md](audits/receiving_audit_growing_horizon_entropy_width.md)<br>`bc9579d794ac7393f0dd37d4b12ac816d1055648` | CHECKED exact growing-horizon native fidelity, fine face, entropy width and density-tail costs. The full physical-time weight is retained; no free slowdown follows. |
+| BRC28 v1 | [product_full_stable_brier_covariance_current_and_rectangle.md](notes/product_full_stable_brier_covariance_current_and_rectangle.md)<br>`ea7e5c9007b96aa5216c747a94e20e286222abe1` | [receiving_audit_full_stable_brier_current_rectangle.md](audits/receiving_audit_full_stable_brier_current_rectangle.md)<br>`91800df81c7a70cc0e01a22c98bc671728cacfcf` | CHECKED all-original-mark rough-row covariance bound by Brier overlap, small CSP radial defect, and exact physical/auxiliary rectangle. Quantitative absorption against coarse and time faces remains open. |
+| PCS28 v1 | [product_small_power_conditional_copy_clock_calibration.md](notes/product_small_power_conditional_copy_clock_calibration.md)<br>`e1dc90d389bc3c50e600f9f1736af87e0afc425e` | [material_audit_small_power_conditional_copy_clock.md](audits/material_audit_small_power_conditional_copy_clock.md)<br>`c58f59a7a0a74783d7a5bd59b0cd55092d63c7f3` | CHECKED a fixed positive Cauchy observation/common-row calibration defeats a generic p sqrt(k) copy clock even with nonvanishing coarse entropy; separate exact fine Cauchy scale-energy constant. |
+| PTH28 v1 | [receiving_full_history_pivotal_terminal_euler_bound.md](notes/receiving_full_history_pivotal_terminal_euler_bound.md)<br>`a29407bba13edccfcf4476e4ba6581af1ea6058b` | [root_audit_full_history_pivotal_terminal_euler.md](audits/root_audit_full_history_pivotal_terminal_euler.md)<br>`f39254f764fe25299d33189f4534c9b9ae87a176` | CHECKED genuine full-history pivotal compensator payment under the unchanged original-terminal Euler experiment. Actual discount and mixed full/alive population obstruction retained. |
+
 ## Corrections, provenance and computations
 
 CER v1 and LLS v1 are preserved under versions/. PPC v1 is likewise preserved.
@@ -398,3 +414,70 @@ only in its declared combined first-variation sense.
 Next work is a genuine native finite-time covariance or communication
 estimate, or a signed integrated/reference current with its full faces.
 The exact target, its quantifiers and the fixed deadline are unchanged.
+
+## Tenth milestone: a full rough-row current with an explicit Brier loss
+
+The exact target remains UNRESOLVED. Research is ACTIVE until the fixed
+deadline 2026-11-18 04:39:15 UTC. The newest positive result is no longer
+restricted to a finite coefficient dictionary.
+
+SKR checks an exact use of Hou--Zhang, arXiv:2410.18614v2, Theorem 1.1.
+FRA's unchanged second stable family is the autonomous isotropic kinetic
+kernel in that theorem after an x reflection. Matching lower and fixed-
+order derivative upper profiles give |D^j K_h|<=C_j h^(-j/sigma)K_h,
+uniformly in FRA's small first leg. Polynomial translation comparison
+also holds. This is an auxiliary kernel fact, not a heat-kernel estimate
+for the original measurable row. ESD's earlier weighted entropy proof
+remains valid but is sharpened by this exact-kernel information.
+
+BRC applies that comparison to each ORIGINAL mark, without a rank
+assumption or a replacement law. For Shannon entropy E and Brier overlap
+B, its exact covariance current is bounded in absolute value by C B/h.
+For CSP the full shared Euler defect costs C delta M_r/h, M_r=int P^r.
+Combining with the genuine FRA kinetic commutator proves
+
+    partial_t E_delta >= partial_h E_delta
+                             -C B_delta/h-C delta M_r/h.
+
+The complete paired currents, true large marks and both physical-time
+edges are retained. Fixed common-bit products add their explicit k
+factor to the losses. BRC gives the correctly signed time/scale rectangle.
+The missing result is now a native QUANTITATIVE comparison or cancellation
+of the accumulated Brier loss against the coarse entropy and time faces.
+A finite loss is not enough: E=h^a is compatible with the abstract
+inequality and vanishes at the fine face. No resolution is claimed.
+
+IWI uses KPF's exact fixed common-bit experiment. For fixed odd k>=3,
+Shannon entropy is integrable in logarithmic scale; the fixed-ceiling
+CSP repair adds only O(delta Z^2). SKR's relative source therefore has
+cost C[tau+epsilon B^(2d+sigma+1)+B^(-sigma)](1+delta Z^2), without the
+earlier extra width multiplier. Polylogarithmic accuracy parameters give
+R_H squared <=C_k Z(log Z)^C. HWI extends the calibration to a growing
+horizon but retains the full physical-time measure: for H polynomial
+in Z, native entropy width is O(log Z), and unnormalized dt still adds H.
+
+The native receiver route also gained an exact result. WRD's continuous
+downward and large-relative-drop ratios pass through smooth same-row
+multiaffine majority without a k loss (WMT); a block-axis non-creeping
+premise remains separate where needed. PTH proves whole-history pivotal
+compensator suppression for the original terminal Euler experiment,
+including the cancellation of one rare-branch reciprocal-p constant.
+Its true discount and outer-power loss remain. A full-to-alive Euler
+replacement is false under small missing mass alone, as PTH's fixed-
+compact Gaussian calibration shows. MNR independently keeps true large
+receiving events distinct from the continuous compensator.
+
+NAC/NDS/SHC now form a checked same-law short-time diagnostic: native
+fidelity, bracket, absolute derivative and strict hinge curvature budgets
+can all be O(h^2) while an observed entropy debit is order h. This does
+not model a complete fixed macroscopic native strip. PCS also rules out
+a generic p sqrt(k) common-copy clock in a fixed Cauchy observation, while
+retaining its distinction from FRA/native-specific geometry. CCK supplies
+a genuine color-centered backward reference identity, but its effective
+ellipticity and signed-potential gates remain. SMC's spatial moment
+identities retain the full-stable moment and finite-activity limitations.
+
+Next work: improve BRC using the actual native history, or establish a
+true marked receiving/current comparison with its full terminal
+population. The earlier conditional FLC closure, optional communication
+criterion OCC, source repairs and precisely scoped obstructions remain.

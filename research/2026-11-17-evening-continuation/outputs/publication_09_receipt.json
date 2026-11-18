@@ -1,0 +1,296 @@
+{
+  "publication": 9,
+  "parent_sha": "afdc7d99461cb236e67ed665a764ad1fbfe3d272",
+  "commit_sha": "3d384a1920eb7bb7de18fa04907f59b8ba454ece",
+  "tree_sha": "84748391ac501c6bb5a1051f3cfcec51ca6c3596",
+  "head_sha": "3d384a1920eb7bb7de18fa04907f59b8ba454ece",
+  "verified_utc": "2026-11-18 03:01:41 UTC",
+  "remote_leaf_paths": 7974,
+  "local_leaf_paths": 7974,
+  "full_path_mode_type_sha_equality": true,
+  "manifest": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa38b39de753992c74b06f3ca2432290e8ffc4b0",
+      "size": 4040,
+      "known_remote_blob": false
+    },
+    {
+      "path": "SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b937e0e56f2ae94c1a153c66b02aa9438702392b",
+      "size": 225285,
+      "known_remote_blob": false
+    },
+    {
+      "path": "checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fccfaf93198e910e124bf2c8b026e6f894792fec",
+      "size": 7545,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b94c5a513c77a94a5794d5c36626081e47fe2582",
+      "size": 88721,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3221382a1926f36a20e2b1b5be2520617dae8f9a",
+      "size": 170315,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e13ec2888eac2e9c0fdc1149a09975ae54a1fc64",
+      "size": 87083,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/SOURCE_INDEX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e5b96928c9dc9774122957ac6ce45b7a3271916",
+      "size": 66508,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_common_bit_coarse_cauchy_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdc521ce73b99c309472486912143957fb96be63",
+      "size": 5969,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_positive_channel_covariance_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e2d2810add381796cfdf676f23e08bce70e30ca",
+      "size": 6532,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_common_bit_stable_product_factor_interface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0795c9b3383021289d75097845959613c78fe5ef",
+      "size": 6338,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_concave_binary_finite_edge_density_score.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f5e1271efd56c2ad00812144bd8366537963cb9",
+      "size": 3760,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_relative_reference_entropy_calibration.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "add1815b14aa0d31bc42506bc3a0f28a1f8e84e1",
+      "size": 2555,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_signed_coarse_strip_and_gaussian_tests.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3b14a754ce911a4d51c7ec635684cf59597c91d",
+      "size": 5642,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_signed_euler_boundary_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50916225c4a1399c82046f3dbb56a1dd13773480",
+      "size": 3959,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_positive_cell_entropy_weighted_source.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c0d9a4bbd1fb751ac7ff520fef8c9bc9a66dd58",
+      "size": 6170,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_positive_channel_covariance_decomposition.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6b1a4be96d862c74cab05a17087cdbed4c87f6c",
+      "size": 5822,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_positive_scalar_log_strip_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4aa6f1793bd48ce56fb61f37138cd6c944fa239c",
+      "size": 6010,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/root_audit_optional_phase_approach_and_crossing_capacity.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aed6ba8c3089654dd3cab09d0b24f8ff94c3d25a",
+      "size": 2833,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_common_bit_product_stable_fine_and_factor_interface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce168742b3c4957b4f800b1abd6619c019708412",
+      "size": 13763,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_optional_phase_approach_and_crossing_capacity.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00fbd8098b5e1de5db9ad162782bb52ec5c7c87c",
+      "size": 11239,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_positive_channel_covariance_current_decomposition.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a0eec6bfb74193c7f775e928a6df3f89bf89950",
+      "size": 9547,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_positive_scalar_potential_log_density_strip_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0adc1c3371edbed97c45bb8f7a1e1aeb380d6795",
+      "size": 9941,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_common_bit_coarse_cauchy_current_growth.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e1c62c83e49b224a09321ee9e75b60f516fa8b4",
+      "size": 11863,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_concave_binary_finite_edge_density_score_test.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12465788fe017c9f54ec3f781d947f972dedf161",
+      "size": 9554,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_signed_coarse_band_log_density_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81a187c270567df328330b03f636ca73277b942a",
+      "size": 10939,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_signed_coarse_gaussian_integral_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fc9fc0ba2eddb1550ccf6668df5cd22a10d5d62",
+      "size": 9224,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_late_primary_source_scope_recheck.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a14450ca9fee7940e550ee8184bf4fa0be762a6",
+      "size": 1441,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_positive_cell_channels_entropy_weighted_source.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "559287ad7c3006b25da1517bcbae6aab5bd2a8d1",
+      "size": 6860,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_relative_reference_entropy_current_calibration.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea511f4b939e3d02e450b8ae4f74e8a8a1045c7e",
+      "size": 4778,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/outputs/publication_08_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7af42ee136706041e045b2d4bc3019a8b63f4139",
+      "size": 12772,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/material_optional_phase_approach_and_crossing_capacity_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2aa3e599cedc6c85722cd191d6e5d391a80f83e",
+      "size": 9377,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/product_audit_signed_coarse_strip_and_gaussian_tests_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0896fae4976e87798a06fd46f00ea09494dec51",
+      "size": 5279,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/receiving_common_bit_coarse_cauchy_current_growth_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa890884c0a052485e4a8b051bbbd198b7d5ed96",
+      "size": 11501,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/receiving_signed_coarse_gaussian_integral_obstruction_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e01ad45e648903db2bddf2c9fca3430447c163af",
+      "size": 8868,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/root_audit_optional_phase_approach_and_crossing_capacity_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6256a2b55b0a2c09cc501a9a77f79eca059720ef",
+      "size": 2156,
+      "known_remote_blob": false
+    }
+  ],
+  "target_verbatim_verified": true,
+  "local_head_and_index_synchronized": true,
+  "window_remains_active": true
+}
