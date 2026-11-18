@@ -1,3 +1,17 @@
+# 18 November 2026, tenth active milestone
+
+Observed checkpoint clock: 2026-11-18 19:15:38 UTC. The fixed eight-hour window began 14:15:50 UTC and continues through 22:15:50 UTC. **The unrestricted target is OPEN; research continues.**
+
+LAB and TLB give a global exponential-height envelope, with logarithmic rather than polynomial horizon source cost. NGE, now checked independently, removes gray stopping entirely from the exponential route: the original fold law and all gray/opposite jumps remain intact, weighted phase moments replace hard support, the actual seeded likelihood ratio is globally bounded, true box receipts vanish at the classical limit, and CPB label fidelity gives the fine face. At gamma=0 this needs no small exponential-scale condition.
+
+FHK is a new full original-stable-mark two-atom horizon theorem, with arbitrary phase separation, actual common receiving increments, polynomial cutoff dependence, and zero adverse age clock. Two independent reviews found no gap in that scope. Its pure-Gaussian un-killed current can be infinite, and the actual general-population/hidden-seed extension is unproved.
+
+HVP supplies an exact compressed general native functional and retained curvature reserve. HGO diagnoses why separately minimizing its receiving increments is too weak for an arbitrary-prior observability theorem at sigma>1. RHC now restores the actual height range and controls large sending heights at the true optimized weight; TLS pays the final short age section. EHC records an unweighted exponential conditional reduction to the actual general-population premise EN0, with independent review requested. Common receiving-field constraints and physical-time consistency remain central. This is not a PDE counterexample. The checked fixed-power FPC conditional route also remains available.
+
+The local sparse checkout was verified and fast-forwarded to the ninth remote milestone f2a345c5d46553236711c67b386f2bc84c9cc80a. Every changed task file matches its remote blob. Earlier distinct local drafts were preserved byte-for-byte and are now included under recovered versions. The pre-existing historical sparse/missing-object condition was retained; no unrelated work was erased. [Source index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md).
+
+---
+
 # 18 November 2026, ninth active milestone
 
 At the observed checkpoint clock 18:29:57 UTC, elapsed 04:14:07, the authorized eight-hour window remains active through 22:15:50 UTC. **The unrestricted target is OPEN.**
