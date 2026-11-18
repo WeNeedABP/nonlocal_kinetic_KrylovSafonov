@@ -1,12 +1,12 @@
 # 18 November 2026 continuation
 
-A new unrestricted-row theorem settles the exact question in one dimension at sufficiently small orders for every fixed contrast. The work also establishes a quantitative exponent, a partially regular higher-dimensional extension, and lower Hausdorff dimension and external-horizon density for true phase occupations. Remaining orders and dimensions are open. [Overview](README.md) · [Checkpoint](checkpoint.md) · [Proof and review index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
+The exact original estimate now holds for sufficiently small orders in every dimension and at every fixed ellipticity contrast. The new proof gives a dimensional ratio-dependent range and a positive exponent. Intermediate orders at unrestricted contrast remain open. [Overview](README.md) · [Checkpoint](checkpoint.md) · [Proof and review index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
 
 | Current navigation | Git blob |
 |---|---|
-| [README.md](README.md) | `e2a4bd4c6fa07389e8616f7cc1f5afc350b5eda4` |
-| [checkpoint.md](checkpoint.md) | `5c9bfa8c9f6e9312029466806ffb9070e149b321` |
-| [research/2026-11-18-morning-continuation/SOURCE_INDEX.md](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | `1c4a988e2c41dacae67b15be7c6d8c4dee8111dc` |
+| [README.md](README.md) | `1900279546ec554be67673b2c7b6a3a1a844ebe7` |
+| [checkpoint.md](checkpoint.md) | `e3a1c641cbb2f74a2235fd0da631c4832fbad0a5` |
+| [research/2026-11-18-morning-continuation/SOURCE_INDEX.md](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | `349d2ff4173fbb28c016c1c0823369718be70e39` |
 
 ## Previous window, historical record
 

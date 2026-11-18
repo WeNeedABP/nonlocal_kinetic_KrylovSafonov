@@ -4,7 +4,13 @@
 
 The fifteen-regime inventory below retains the earlier proofs and their scope. The auxiliary and conditional results from the recovered 5–6 November continuation are reconciled here through commit `b84ef4c26ed4f389b0c84f55ad7003303ccbf232`, as of 6 November 2026. This is a curated map, not a new mathematical certification or an exhaustive list of every auxiliary lemma. Exact source statements, dependency versions, and review scope govern; [claims.json](claims.json) records 54 structured source/audit records, including all 29 earlier records and 25 recovered records.
 
-## 18 November 2026. The full one-dimensional class at small orders
+## 18 November 2026. The full class in every dimension at small orders
+
+For every \(d\), the original estimate holds whenever \(\sigma=2s\le c_d(\lambda/\Lambda)^2\). One admissible Euclidean exponent is \(c'_d(\lambda/\Lambda)^2\sigma/(1+\sigma)\). A preparatory true jump produces a broad velocity distribution whose subsequent spatial forecast has Riesz potential of order greater than \(d-1\) under the actual row. Averaging a second true velocity over a full-dimensional shell gives overlap of the entire spatial intercept. Two separately stopped observations then coincide on a single free characteristic with an exponentially small physical-time difference.
+
+[Complete proof](../../research/2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md) · [Full scope audit](../../research/2026-11-18-morning-continuation/audits/audit_all_dimension_small_order_original_holder.md) · [Second reconstruction](../../research/2026-11-18-morning-continuation/audits/audit_receiver_all_dimension_small_order_original_holder.md) · [Preparation and potential](../../research/2026-11-18-morning-continuation/notes/native_riesz_forecast_contraction_broad_first_cohorts.md)
+
+## 18 November 2026. The sharper one-dimensional range
 
 For \(d=1\), \(\sigma=2s\), and \(0<\sigma<c\,\lambda/\Lambda\) with a universal constant \(c>0\), the original Euclidean interior estimate holds for every measurable increment-even kernel admitted by the target. There is no restriction on its dependence on time, position, velocity, mark direction or size beyond the original bounds and evenness. Two independently reconstructed proofs of the central time comparison use an actual conditional martingale and a deterministic viscosity envelope. The matching lower measure consists of genuine first-jump records on a continuum of remote velocities. Its gain scales as \(\lambda\alpha H/\sigma^3\), while the upper cost scales as \(C(1+\Lambda)\alpha H/\sigma^2\), before normalizing the coefficient scale.
 
