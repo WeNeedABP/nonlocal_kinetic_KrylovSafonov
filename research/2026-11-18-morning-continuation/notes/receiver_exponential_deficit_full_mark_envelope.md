@@ -1,6 +1,6 @@
 # Exact full-mark envelope for an exponential of the native deficit
 
-18 November 2026. Claim XDE29 v1. A full live-label physical current on the actual continued population; its Gaussian estimate involves the observed log amplitude. The remaining shrinking-observer cost is quantified below.
+18 November 2026. Claim XDE29 v2. A full live-label physical current on the actual continued population; its Gaussian estimate involves the observed log amplitude. The remaining shrinking-observer cost is quantified below.
 
 ## 1. One bounded deficit and the continued population
 
@@ -10,7 +10,7 @@ For any N>0 give this channel weight
 
     u_i=exp(-N d_i),       m_i=N d_i=-log u_i.
 
-The nonzero value `exp(-N r0)` at and after the true box exit is part of the population. This is a new observable; it is not the zero-receiver hinge power. A nonnegative physical Gaussian, stable or other kernel G observes the current free phase. For specificity take
+The nonzero value `exp(-N r0)` at and after the true box exit is part of the population. This is a new observable; it is not the zero-receiver hinge power. A strictly positive regular physical Gaussian, stable or other kernel G observes the current free phase; its smooth first variations are assumed wherever the log-kernel current is used. For specificity take
 
     Q_i(Y)=E_prob[G(Y-Z)u_i],
     E=int Q_0 Q_1/(Q_0+Q_1),

@@ -1,18 +1,12 @@
 # 18 November 2026 continuation
 
-The exact target remains unresolved. The [current overview](README.md)
-and [checkpoint](checkpoint.md) supersede historical active-window
-text below. Current proof versions, matching reviews and open obligations
-are listed in the [dated source index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md),
-Git blob `70492205bc03dba1f38dce7630fbe975e797bfd3`. SFB29 improves a spatial receiving
-exponent. NPR29 and OPS29 control the original-prior entropy currents.
-UPC29 bounds the full Gaussian current with an explicit absolute error.
+The unrestricted problem remains open. The [maintained overview](README.md) and [checkpoint](checkpoint.md) contain the current result and its exact scope. The [dated source index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) lists the logarithmic-deficit Hölder theorem, the high-contrast occupation obstruction, and the actual conditional entropy comparisons with their immutable proofs and reviews.
 
 | Current navigation | Git blob |
 |---|---|
-| [README.md](README.md) | `c9bc9e688e959dd94faba26722de99e39b358319` |
-| [checkpoint.md](checkpoint.md) | `c6ea54be3ef68d2584fc727bf1095f2786a4a973` |
-| [research/2026-11-18-morning-continuation/SOURCE_INDEX.md](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | `70492205bc03dba1f38dce7630fbe975e797bfd3` |
+| [README.md](README.md) | `ee7c53a2a5e9466b5c3647e7e70fd588d4cf8229` |
+| [checkpoint.md](checkpoint.md) | `e231ad371a5e07764dfea5d27ee8ebbe04683081` |
+| [research/2026-11-18-morning-continuation/SOURCE_INDEX.md](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | `4a9e1525ac9f43ce8a8f25756baee53df7f3ab61` |
 
 ## Previous window, historical record
 

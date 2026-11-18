@@ -1,12 +1,12 @@
 # Order-statistic stopping and exponentially small true receiving traces
 
-18 November 2026. OTR29 v1. This estimate uses the original common bit, the original marked phase law and its actual terminal receipts. It uses the stable observation of NST29 and the conditional-copy affinity argument of CPH28 with a different stop and unchanged priors. The result controls the fine-scale source in the entropy rectangle. Its coarse comparison remains open.
+18 November 2026. OTR29 v2. This estimate uses the original common bit, the original marked phase law and its actual terminal receipts. It uses the stable observation of NST29 and the conditional-copy affinity argument of CPH28 with a different stop and unchanged priors. The result controls the fine-scale source in the entropy rectangle. Its coarse comparison remains open.
 
 ## 1. Statuses of the independent original paths
 
 Use NST29 v2's single SBR28 law and stopped normalized smooth feature `U_(i,r)` on every declared cap. Fix `0<eta<1/4`. In copy b draw a threshold independently and uniformly in `[eta,2eta]`, independently of all paths and the original bit. Declare its individual failure at the first time the true deficit `1-U_(i,r)` reaches or exceeds that threshold, with an initial failure if the deficit already exceeds it. Record the actual terminal phase at this time and then continue that block's original phase and all its marks. Failure is permanent in the status label only. All copies and auxiliary thresholds are independent conditional only on the single original bit I. Enlarging the filtration with these independent thresholds leaves every row and its compensation unchanged.
 
-The one-block maximal inequality and (1) of NST29 give, conditional on I=i, an individual failure mass at most `a_r=(C_H alpha+o_j(1)+alpha^2)/(eta r)`. Fix k and an integer `t_*>k/2`. Stop the whole tuple at the `q=k-t_*+1`-th individual failure. Therefore a surviving tuple has at least t_* good (individually unfailed) coordinates. Conditional independence gives
+The one-block maximal inequality and (1) of NST29 give, conditional on I=i, an individual failure mass at most `a_r=(C_H alpha+o_j(1)+alpha^2)/(eta r)`. Fix k and an integer `floor(k/2)+1<=t_*<=k`. Stop the whole tuple at the `q=k-t_*+1`-th individual failure. Therefore a surviving tuple has at least t_* good (individually unfailed) coordinates. Conditional independence gives
 
     P_i(tuple removal by H) <= binom(k,q) a_r^q.                  (1)
 

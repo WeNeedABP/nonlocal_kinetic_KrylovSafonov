@@ -1,6 +1,6 @@
 # Rare-posterior suppression for the full-mark Brier current and censored powers
 
-**TBC29 v1.** 18 November 2026. This auxiliary theorem treats the
+**TBC29 v2.** 18 November 2026. This auxiliary theorem treats the
 two-oblique stable observation, the original marked row, and every
 fixed prior tilt. Its final error is a localized posterior term. Its
 integral on the entire decreasing-width history is open.
@@ -152,11 +152,18 @@ the exponential gives the same upper bound. No overlap hypothesis
 is needed for (3) or (6).
 
 For a separated survivor regime with $b\le C^k e^{-c k z}$ and
-$h=e^{-\sigma z}$, (7) is exponentially small in $kz$ for sufficiently
-large $z$ if $m_2\le ckz/2$. The bounded slope also yields
-$\mathcal H_{\theta,m}\le C e^m b$. Choosing $\theta$ of size
-a small constant divided by $k$ keeps the homogeneous characteristic
-clock integrable at its time face. This trades the unlimited endpoint
+$h=e^{-\sigma z}$, the localized debit per unit logarithmic width is exponentially small
+in $kz$ for sufficiently large $z$ if $m_2\le ckz/2$. For narrow
+averaging intervals the factor $(m_2-m_1)^{-1}$ can be replaced by
+$C\min(1,(m_2-m_1)^{-1})$, combining the averaged and individual
+bounds. The physical-time density retains $1/h=e^{\sigma z}$, so its
+own exponential decay needs a sufficiently large fixed $k$ relative
+to the displayed constants. The bounded slope also yields
+$\mathcal H_{\theta,m}\le C e^m b$. Choosing $\theta$ of size a small
+constant divided by $k$ makes the characteristic integrating factor
+$h^{-Ck\theta}$ integrable against ordinary $dh$ on a time face
+when $Ck\theta<1$. The coefficient $Ck\theta/h$ itself has divergent
+integral down to zero. This trades the unlimited endpoint
 slope of the untruncated fractional power for the explicit remainder
 (7). Its cumulative size, and that of the true receivers, relative
 to a positive coarse face through the initial intermediate-width range

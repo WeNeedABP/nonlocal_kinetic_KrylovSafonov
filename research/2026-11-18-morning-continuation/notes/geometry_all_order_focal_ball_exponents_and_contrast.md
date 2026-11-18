@@ -1,6 +1,7 @@
 # Deterministic focal balls at every stable order and both signs of contrast
 
-18 November 2026. AFC29 v1. Auxiliary theorem; independent audit requested.
+18 November 2026. AFC29 v2. Auxiliary theorem. Version 2 clarifies initial mixtures at
+zero contrast; the bounds and proof remain the same.
 
 ## Statement
 
@@ -21,8 +22,9 @@ when \(C_0\eta<d\). SFB29 gives a better lower exponent for sufficiently
 large contrast. The universal bounds also work for the terminal forecast
 \(X_T+uV_T\), uniformly for \(0\le u\le u_0\) with \(u_0\) fixed.
 The bounds use a deterministic observation time, chosen independently
-of the law. The zero-contrast unweighted laws have the exact stable
-density for the forecast.
+of the law. At zero contrast the unweighted forecast conditional on the initial
+phase has its translated, scaled stable density. A random initial phase
+gives the corresponding mixture.
 
 For each strict contrast, each \(T>0\) and each \(y\), there are two
 specific deterministic increment-even rows and their actual conservative

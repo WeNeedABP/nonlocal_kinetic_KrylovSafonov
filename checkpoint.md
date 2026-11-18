@@ -3,7 +3,7 @@
 **Target v1 remains unresolved.** New fixed eight-hour window, 06:25:20 to
 14:25:20 UTC on 18 November (07:25:20 to 15:25:20 Europe/Zurich). The
 explicit eight-hour project budget governs the conflicting four-hour wording.
-Last clock observation 2026-11-18 07:48:46 UTC, elapsed 1:23:26. Research is active at
+Last clock observation 2026-11-18 08:59:12 UTC, elapsed 2:33:52. Research is active at
 this checkpoint. The deadline stays fixed over any resumption of this run.
 
 ## Repository and exact contract
@@ -15,7 +15,7 @@ this checkpoint. The deadline stays fixed over any resumption of this run.
   8,012 initial leaves. The fresh sparse checkout verified the exact commit,
   every tree object and its initially clean index. Prior versions of the
   [checkpoint and overview](research/2026-11-18-morning-continuation/inherited/) retain their original bytes.
-- Last synchronized parent at this writing is `f46eaae68568de5550e7a166b7393afb856f5dd5`.
+- Base for this checkpoint is `8056e3cb3acea76c415eb142f7e730e56be95516`.
   Publication records and externally verified head are reported separately.
 - Authority `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`.
   The full marked block below agrees byte-for-byte with
@@ -28,38 +28,16 @@ this checkpoint. The deadline stays fixed over any resumption of this run.
 
 ## Results, open boundaries and next action
 
-The [dated index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) links exact proofs and independent
-reviews where completed. Separate research workers developed the spatial,
-original-bit entropy and true-receiver estimates. All verdicts are written
-mathematical reviews. The previous investigations remain preserved.
+The [dated index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) links the frozen proofs and their scoped matching independent reviews. The unrestricted target remains open.
 
-- SFB29 gives a lower spatial ball exponent strictly below `d+σ`, even
-  on a fixed compact velocity path. Its integrated blurred common mass is
-  at least `c r^(σ−ε)`. It does not give exact terminal phase equality.
-- NPR29 gives an all-prior signed Rényi comparison; OPS29 proves the
-  dimension-independent weak `1+σ` score and a sublinear positive-entropy
-  copy clock. These estimates retain the full actual row. No small signed
-  integrated covariance has been established.
-- BAC29 and RER29 isolate true level and marked receiver contributions.
-  A conditional marked hazard alone cannot pay the finite entropy decrement.
-  NST29 considers the changing alive population in the same stopped row.
-- UPC29 controls all Gaussian source heights with uniform power-dependent
-  coefficients. Its absolute low-source term is exponentially small before
-  propagation. FLC28 still needs smallness after its integrating factor.
-- FEF29 matches true ordinary-time receivers exactly in forecast coordinates.
-  JOC29 uses the original PCL future-cost potential to bound the full dyadic
-  sum of the restricted matched overlaps by its actual jump bracket. Ordinary
-  time, the two label conditionals and the restriction to cheap senders are
-  explicit. FPH29 rules out a uniform flat-volume lower bound at every
-  specified Cauchy focus, even on a single fixed actual row.
+- **Classical theorem.** LDK29 proves the stated Euclidean estimate on the original domains under a fixed upper Lévy envelope and a small logarithmic mean angular deficit. Its constants also depend on the allowed finite radial excess M. The CB7 classical testing convention and the scale-invariant structural hypotheses appear in the proof and audit.
+- **Occupation and obstruction.** SPK29 gives an actual projected occupation bound for all predictable even rows at small contrast, with strong spatial spacetime L² in d=1. HFP29 and HFL29 construct genuine higher-contrast rows defeating that specific power and L². They do not exhibit a violating classical solution.
+- **Spatial transfer.** SFB29 supplies compact-path ball mass of order r^(d+σ−ε). FEF29 matches complete physical mark receivers at the same forecast. JOC29 pays the whole dyadic sum for low-cost senders. PFC29 forces a pathwise cost on compact pairs with probability 1−C exp(−z), and bounds the affinity of the conditioned spatial forecasts. The conditioning changes the row and can reduce the local mass.
+- **Native entropy.** PBS29 keeps a positive mark production and gives quadratic contrast loss on a prior heat equation. TKH29 realizes it on a genuinely kinetic light-tailed observation with exact time-to-go differentiation. Original order-statistic receipts, correlated background choices, and the signed source comparison are explicitly priced. CHB29 records the cost of whole-path conditioning; its exact review status is in the index.
 
-**Next executable action.** Control the high-future-cost fraction of the
-FEF29 matched mass, or supply SFB29-like lower mass on JOC29's precise cheap
-subpopulations, so that its summable upper bound tests the same pair.
-On the Gaussian route test the signed low-source
-term in UPC29 against the remaining high-source reserve using the same
-time-dependent covariance. Discarding the time faces, changing the
-population, or recording only an unweighted small error cannot close either route.
+**Next executable action.** Use the true cumulative failure distribution and independent uncolored background paths to pay the intermediate receiving cost while retaining a positive coarse-to-fine entropy surplus. Test the complete comparison at small prior power with independently clocked copies. On the spatial route, obtain a positive local mass for the cost-conditioned forecasts in the same gate and on the same time interval as the fine bound. The fixed high-contrast focus precludes using the small-contrast spatial exponent as a universal shortcut.
+
+Research remains active at this checkpoint. The local executor became unavailable during this run. New written proofs have been preserved directly as immutable Git objects against the verified branch tree. The fixed deadline is unchanged.
 
 ## Exact target (verbatim)
 
