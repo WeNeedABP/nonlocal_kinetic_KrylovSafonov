@@ -17,7 +17,7 @@ Initial head was `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`. A concurrent main c
 
 ## Current bottleneck and next action
 
-**NPR27** remains the strongest conditional interface on the original common law. NWM/NVD/NPC pay its bit/field replacements and reduce the surviving covariance to a spatial receiving field; the exact variance envelope cancels the posterior derivative but not this commutator. Estimate it using complete actual material evolution while retaining the deformed square and curvature once. OTF now supplies actual physical-time fibers, but FME shows why mixed energy and a direct natural-scale tube insertion do not close the generic vector endpoint. IFO's native inverse-capture premise remains the scalar geometric alternative.
+**EMB16** is the strongest current sufficient interface, with FSO31's full stable observer. NPS retains exact shared-output entropy surplus; DPR/RSD pay the full-mark reduction to one sharp raw spatial decoder on an actual fixed-stop subpopulation. Bound its signed spatial covariance with the retained half physical square, native curvature and half exponential source. The actual material derivative and native inverse capture remain unproved. Small native errors now have NFE's vanishing mixed-fiber norm; the main covariance is not such an error.
 
 ## Second milestone: common-law current and actual entropy
 
@@ -104,6 +104,22 @@ The fifth milestone was verified published as `0e33819ac3009c2014473d45e8e8f5324
 | OTF31 | [Ordinary physical-time fibers](notes/alternative_ordinary_time_fibers_and_mixed_energy.md) | [Independent audit](audits/communication_audit_ordinary_time_fibers_and_mixed_energy.md), NO_GAP_FOUND | Actual scalar time-fiber/mixed energies, not joint time--position density |
 | IFO31 v2 | [Inverse-capture overlap gate](notes/communication_inverse_capture_overlap_gate.md) | [Independent audit](audits/alternative_audit_inverse_capture_overlap_gate.md), NO_GAP_FOUND | Native inverse-capture constant above one half remains unproved |
 | FME31 | [Free-fan mixed-energy endpoint test](notes/alternative_free_fan_mixed_energy_endpoint_test.md) | [Root audit](audits/root_audit_free_fan_mixed_energy_endpoint_test.md), NO_GAP_FOUND | Generic operator calibration only; source is not an actual full-jump law |
+
+## Seventh milestone: complete full-stable current and sharp raw decoder
+
+The sixth milestone was verified published as `3fb575b2d3e47560d3cc3212f3a208db042e2b6d`. Work through **19:32:24 UTC**, 4 hours 12 minutes 33 seconds into the fixed window. Research continues.
+
+| Claim | Source | Review | Exact remaining scope |
+|---|---|---|---|
+| EMB31 | [Mass-padded exponential current](notes/root_exponential_mass_padded_shared_current.md) | [Independent audit](audits/alternative_audit_exponential_mass_padded_current.md), NO_GAP_FOUND | Complete conditional reduction; signed EMB16 remains open |
+| FSO31 v3 | [Full stable observer](notes/root_full_stable_observer_mass_padded_current.md) | [Independent audit](audits/communication_audit_full_stable_mass_padded_observer.md), NO_GAP_FOUND | Actual observer tails and currents; no density of the physical law |
+| NPS31 v2 | [Exact shared receiving/output surplus](notes/native_shared_receiving_output_entropy_surpluses.md) | [Independent audit](audits/alternative_audit_shared_receiving_entropy_surpluses.md), NO_GAP_FOUND | Horizon KL decomposes the same surplus; no covariance sign |
+| DPR31 | [Full-mark spatial receiving current](notes/alternative_full_mark_spatial_decoder_current.md) | [Root audit](audits/root_audit_full_mark_raw_spatial_decoder.md), NO_GAP_FOUND | Paired directed convention; original sender coefficient |
+| RSD31 v2 | [Sharp raw spatial decoder](notes/alternative_raw_spatial_decoder_curvature_payment.md) | [Root audit](audits/root_audit_full_mark_raw_spatial_decoder.md), NO_GAP_FOUND | True fixed exit and vanishing source debit; material/spatial sign unpaid |
+| NFE31 | [Small native-error fiber norm](notes/alternative_native_error_fiber_energy.md) | [Root audit](audits/root_audit_native_error_energy_and_periodic_foci.md), NO_GAP_FOUND | Dominated bounded errors only, not main covariance or unbounded material weights |
+| RAC31 | [Sharp anchor remote cost](notes/communication_sharp_anchor_remote_receiver_cost.md) | [Independent audit](audits/alternative_audit_sharp_anchor_remote_receiver_cost.md), NO_GAP_FOUND | Static two-fiber jets; not an ancient or classical solution |
+| PFO31 | [Periodic focal transfer budget](notes/communication_periodic_crossing_focus_occupation_budget.md) | [Root audit](audits/root_audit_native_error_energy_and_periodic_foci.md), NO_GAP_FOUND | Absolute terminal transfer; modular coincidences and arbitrary multiplicity excluded |
+| FME31 additional audit | [Free-fan diagnostic](notes/alternative_free_fan_mixed_energy_endpoint_test.md) | [Independent audit](audits/communication_audit_free_fan_mixed_energy.md), NO_GAP_FOUND | Generic source calibration only |
 
 ## Source and audit hashes at this milestone
 
@@ -246,3 +262,27 @@ Original and concurrent navigation snapshots remain in [inherited](inherited/).
 - [audits/alternative_audit_inverse_capture_overlap_gate.md](audits/alternative_audit_inverse_capture_overlap_gate.md) — `6f39c798c2b8b85951bf0693ea6879835eedff13`
 - [audits/root_audit_free_fan_mixed_energy_endpoint_test.md](audits/root_audit_free_fan_mixed_energy_endpoint_test.md) — `45fe982fe9ca40135c7248610d3f41d064774cb8`
 - [versions/communication_inverse_capture_overlap_gate_v1.md](versions/communication_inverse_capture_overlap_gate_v1.md) — `7400dbb4910f063e8f70b012dd9aa4fb8f1292a0`
+
+### Seventh-milestone exact source, version and audit hashes
+
+- [audits/alternative_audit_exponential_mass_padded_current.md](audits/alternative_audit_exponential_mass_padded_current.md) — `c20cb83e65ec009b51b8c10c3745d04e89db2a1e`
+- [audits/alternative_audit_shared_receiving_entropy_surpluses.md](audits/alternative_audit_shared_receiving_entropy_surpluses.md) — `5b04f43315b110dcf69327ef8c557c7b10ca46d0`
+- [audits/alternative_audit_sharp_anchor_remote_receiver_cost.md](audits/alternative_audit_sharp_anchor_remote_receiver_cost.md) — `64c3e5aadf1bd4bbd5bcc3cc5e8525bef582f32f`
+- [audits/communication_audit_free_fan_mixed_energy.md](audits/communication_audit_free_fan_mixed_energy.md) — `9591e9664b4bac9d33cc1010ce914024201bd235`
+- [audits/communication_audit_full_stable_mass_padded_observer.md](audits/communication_audit_full_stable_mass_padded_observer.md) — `6292e931d2498d6308155a760369461fd96358a6`
+- [audits/root_audit_full_mark_raw_spatial_decoder.md](audits/root_audit_full_mark_raw_spatial_decoder.md) — `9bd6037621425189a29f035146349cfc17702629`
+- [audits/root_audit_native_error_energy_and_periodic_foci.md](audits/root_audit_native_error_energy_and_periodic_foci.md) — `71cb403d32875367482c6b0f49b50c2e8df29aba`
+- [notes/alternative_full_mark_spatial_decoder_current.md](notes/alternative_full_mark_spatial_decoder_current.md) — `8fffd84eac1e9846ef013debff117f4dd7e8b3d8`
+- [notes/alternative_native_error_fiber_energy.md](notes/alternative_native_error_fiber_energy.md) — `231702a6ff93e5ad4e641ed34c4102d5f6c1759a`
+- [notes/alternative_raw_spatial_decoder_curvature_payment.md](notes/alternative_raw_spatial_decoder_curvature_payment.md) — `7b16e55cb77dec90364c72eb79e4cc06d76b359c`
+- [notes/communication_periodic_crossing_focus_occupation_budget.md](notes/communication_periodic_crossing_focus_occupation_budget.md) — `2a8c96bb6b682601190bb4239b5869f6dada48f6`
+- [notes/communication_sharp_anchor_remote_receiver_cost.md](notes/communication_sharp_anchor_remote_receiver_cost.md) — `a0e59c1b1bb415c1947586588a2c68fe69664e18`
+- [notes/native_shared_receiving_output_entropy_surpluses.md](notes/native_shared_receiving_output_entropy_surpluses.md) — `87b9882d9ab2856a3018073cb36517b88e208382`
+- [notes/root_exponential_mass_padded_shared_current.md](notes/root_exponential_mass_padded_shared_current.md) — `fccaa59496b2f27bb6c799f25835a34772820041`
+- [notes/root_full_stable_observer_mass_padded_current.md](notes/root_full_stable_observer_mass_padded_current.md) — `886f185b8dce8a461e410146edb7e2fae466f03c`
+- [notes/versions/native_shared_receiving_output_entropy_surpluses_v1.md](notes/versions/native_shared_receiving_output_entropy_surpluses_v1.md) — `7b7ff1176b74cbfa8d770b541111afd00744607b`
+- [versions/alternative_raw_spatial_decoder_curvature_payment_v1.md](versions/alternative_raw_spatial_decoder_curvature_payment_v1.md) — `fc8131805ff7dabcd6d338bf02a560eee7029f52`
+- [versions/communication_audit_full_stable_mass_padded_observer_v1.md](versions/communication_audit_full_stable_mass_padded_observer_v1.md) — `d418a52a6fd7bf93316ec4d168448ae5a3630474`
+- [versions/communication_audit_full_stable_mass_padded_observer_v2.md](versions/communication_audit_full_stable_mass_padded_observer_v2.md) — `859e1b218332e4d3b79e122deaedc51b9cb0b5e9`
+- [versions/root_full_stable_observer_mass_padded_current_v1.md](versions/root_full_stable_observer_mass_padded_current_v1.md) — `683c7535c2e69261ecf3f1c7a16330c3ba92b298`
+- [versions/root_full_stable_observer_mass_padded_current_v2.md](versions/root_full_stable_observer_mass_padded_current_v2.md) — `a780613890a6940da3722fef03645527c2a8dadc`
