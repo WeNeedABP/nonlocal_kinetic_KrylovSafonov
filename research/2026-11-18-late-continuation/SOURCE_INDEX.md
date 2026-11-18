@@ -17,7 +17,7 @@ Initial head was `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`. A concurrent main c
 
 ## Current bottleneck and next action
 
-**NPR27** is now the strongest native conditional interface: the original common law, a positive power reservoir, a retained deformed Brier square that pays the genuine copy, and fully paid initial/fine/true-box faces. Its signed coefficient covariance remains unpaid. Use the actual selector and native material-bit work without spending the retained square or curvature twice. SFC20, DQC16 and NCC19 remain distinct alternatives. The occupation route still lacks physical-time concentration control; primitive and time-erased results do not supply it.
+**NPR27** remains the strongest conditional interface on the original common law. NWM/NVD/NPC pay its bit/field replacements and reduce the surviving covariance to a spatial receiving field; the exact variance envelope cancels the posterior derivative but not this commutator. Estimate it using complete actual material evolution while retaining the deformed square and curvature once. OTF now supplies actual physical-time fibers, but FME shows why mixed energy and a direct natural-scale tube insertion do not close the generic vector endpoint. IFO's native inverse-capture premise remains the scalar geometric alternative.
 
 ## Second milestone: common-law current and actual entropy
 
@@ -90,6 +90,20 @@ The fourth milestone was verified published as `72cfb2ba7a7ebebd215f16301abc33e4
 | TCS31 v2 | [Singular transverse crossing times](notes/communication_singular_transverse_crossing_times.md) | [Independent audit](audits/alternative_audit_singular_transverse_crossing_times.md), NO_GAP_FOUND | Actual fixed-contrast row, but no classical native target counterexample |
 
 The new spatial-clock identifier is **SCV31**; its earlier draft identifier SCE31 collided with the distinct same-source coefficient-energy result above. Exact older versions remain preserved. Numerical outputs never serve as theorem certificates.
+
+## Sixth milestone: actual spatial commutator and time-retaining occupation
+
+The fifth milestone was verified published as `0e33819ac3009c2014473d45e8e8f5324ac9d974`. This update records work through **19:01:13 UTC**, 3 hours 41 minutes 22 seconds into the fixed window. Research continues.
+
+| Claim | Source | Review | Exact remaining scope |
+|---|---|---|---|
+| PIR31 | [Independent-inner kernel density](notes/root_quantitative_inner_reference_density.md) | [Independent audit](audits/alternative_audit_quantitative_inner_reference_density.md), NO_GAP_FOUND | Bounded pointwise time variation; no arbitrary joint occupation or transferred native fidelity |
+| NWM31 | [Weighted actual bit transfer](notes/native_power_source_weighted_bit_transfer.md) | [Root combined audit](audits/root_audit_power_weighted_bit_and_spatial_replacement.md), NO_GAP_FOUND | Actual product/drift budget; no covariance sign |
+| NVD31 | [Spatial receiving covariance](notes/native_velocity_receiving_spatial_covariance.md) | [Root combined audit](audits/root_audit_power_weighted_bit_and_spatial_replacement.md), NO_GAP_FOUND | Original q at sender; material/spatial term unpaid |
+| NPC31 | [Actual-field variance identity](notes/native_actual_field_variance_commutator.md) | [Root combined audit](audits/root_audit_power_weighted_bit_and_spatial_replacement.md), NO_GAP_FOUND | Posterior derivative cancels; coefficient covariance survives |
+| OTF31 | [Ordinary physical-time fibers](notes/alternative_ordinary_time_fibers_and_mixed_energy.md) | [Independent audit](audits/communication_audit_ordinary_time_fibers_and_mixed_energy.md), NO_GAP_FOUND | Actual scalar time-fiber/mixed energies, not joint time--position density |
+| IFO31 v2 | [Inverse-capture overlap gate](notes/communication_inverse_capture_overlap_gate.md) | [Independent audit](audits/alternative_audit_inverse_capture_overlap_gate.md), NO_GAP_FOUND | Native inverse-capture constant above one half remains unproved |
+| FME31 | [Free-fan mixed-energy endpoint test](notes/alternative_free_fan_mixed_energy_endpoint_test.md) | [Root audit](audits/root_audit_free_fan_mixed_energy_endpoint_test.md), NO_GAP_FOUND | Generic operator calibration only; source is not an actual full-jump law |
 
 ## Source and audit hashes at this milestone
 
@@ -216,3 +230,19 @@ Hashes identify exact reviewed versions or explicitly scoped written/diagnostic 
 - [versions/root_stopped_fold_original_law_brier_current_v1.md](versions/root_stopped_fold_original_law_brier_current_v1.md) — `24bd3f7d59611b6ee95cb570e597268a128a5a6a`
 
 Original and concurrent navigation snapshots remain in [inherited](inherited/).
+
+### Sixth-milestone exact source and audit hashes
+
+- [notes/root_quantitative_inner_reference_density.md](notes/root_quantitative_inner_reference_density.md) — `5c08a6f4877462ae0d4270f5af6f2e6c2ca60a5a`
+- [notes/native_power_source_weighted_bit_transfer.md](notes/native_power_source_weighted_bit_transfer.md) — `77184c92f9ec892109f0d6d02dad40fe85767b7f`
+- [notes/native_velocity_receiving_spatial_covariance.md](notes/native_velocity_receiving_spatial_covariance.md) — `de5cf1d6db48b46dd2d807d38bf1e5f4b926fad6`
+- [notes/native_actual_field_variance_commutator.md](notes/native_actual_field_variance_commutator.md) — `14beb3d52f07254e7574970e5fa957355868ac2f`
+- [notes/alternative_ordinary_time_fibers_and_mixed_energy.md](notes/alternative_ordinary_time_fibers_and_mixed_energy.md) — `d7e33fc1a00bcf907c78071eaec998b9e0753311`
+- [notes/communication_inverse_capture_overlap_gate.md](notes/communication_inverse_capture_overlap_gate.md) — `7987b00c3e7ce33f316c2d51b48e471f46d149b3`
+- [notes/alternative_free_fan_mixed_energy_endpoint_test.md](notes/alternative_free_fan_mixed_energy_endpoint_test.md) — `a66ec39fdd00a5f29787c77a9bf0fa2d916d2a0b`
+- [audits/alternative_audit_quantitative_inner_reference_density.md](audits/alternative_audit_quantitative_inner_reference_density.md) — `df04309019d1016c75361647c0beedfea60558b6`
+- [audits/root_audit_power_weighted_bit_and_spatial_replacement.md](audits/root_audit_power_weighted_bit_and_spatial_replacement.md) — `028f9bf2cc31d100dfe1ef9d6f9509ebaf0c5b97`
+- [audits/communication_audit_ordinary_time_fibers_and_mixed_energy.md](audits/communication_audit_ordinary_time_fibers_and_mixed_energy.md) — `72f148de59c3b308c189ec8788ffa9c8232fde56`
+- [audits/alternative_audit_inverse_capture_overlap_gate.md](audits/alternative_audit_inverse_capture_overlap_gate.md) — `6f39c798c2b8b85951bf0693ea6879835eedff13`
+- [audits/root_audit_free_fan_mixed_energy_endpoint_test.md](audits/root_audit_free_fan_mixed_energy_endpoint_test.md) — `45fe982fe9ca40135c7248610d3f41d064774cb8`
+- [versions/communication_inverse_capture_overlap_gate_v1.md](versions/communication_inverse_capture_overlap_gate_v1.md) — `7400dbb4910f063e8f70b012dd9aa4fb8f1292a0`

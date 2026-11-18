@@ -1,5 +1,10 @@
 # Research summary
 
+## 2026-11-18 late continuation, sixth milestone: spatial covariance and physical-time fibers
+
+The exact target remains unresolved. The fixed **15:19:51--22:19:51 UTC** window remains active; this continuing milestone records work through **19:01:13 UTC**. NWM/NVD/NPC pay weighted bit/field changes on the actual common law, reduce NPR27's covariance to the common observed velocity at latent spatial positions, and cancel the canonical moving-posterior derivative. The spatial covariance itself remains unproved, with the retained NPR square and curvature still available. OTF proves a uniform physical-time fiber Frostman bound at almost every exact spatial position and a genuinely spatial-frequency-summed negative time norm; it and SCV give mixed time--velocity fiber energies for bounded original source weights. PIR quantifies the independent-inner reference density and bounded-time-variation occupation tests. IFO gives a scalar overlap theorem under an explicit native inverse-capture premise, still open. FME shows that mixed energies and, for sigma<=1, the full stated tube family alone do not repair the generic vector endpoint; its free fan is not an actual full-jump law. [Sources and exact-version reviews](research/2026-11-18-late-continuation/SOURCE_INDEX.md).
+
+
 ## 2026-11-18 late continuation, fifth milestone: common power-reservoir current
 
 The exact target remains unresolved. The fixed **15:19:51--22:19:51 UTC** window remains active; this continuing milestone records work through **18:11:06 UTC**. **NPR31 v2**, independently and root checked, retains a positive deformation of the complete shared-output Brier square after paying the exact power-feature source/cross. That square pays the genuine tempered observer at every mark. The native coarse/fine faces and literal box receivers are all paid without cap/branch sinks, a changed law, or a singular age clock. Its exact remaining signed coefficient-covariance gate is **NPR27**, not yet proved.
