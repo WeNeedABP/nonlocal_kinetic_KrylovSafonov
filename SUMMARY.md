@@ -1,3 +1,13 @@
+# 18 November 2026, fifth active milestone
+
+At 16:34:40 UTC the new fixed research window has elapsed 02:18:50; it remains active through 22:15:50 UTC. The unrestricted target remains open. The exact problem is unchanged in checkpoint.md.
+
+The two native tapered currents now have a complete finite-window comparison, including full receiving reserves and actual stopping overshoots (FNC30, independent audit pending). The remaining obstruction is quantitative: the paid decision-scale clock is too weak relative to the height taper. GMA30 is independently checked and controls unweighted integrated Gaussian dilation by a Markov entropy increase; SMD30 supplies a legal stable Markov observation with complete full-mark bounds, but its entropy comparison remains open. Independently checked JFT30 excludes all prescribed sufficiently smooth moving velocity hyperplanes under genuine stable noise. FSO30 upgrades the inherited full-phase occupation obstruction to one fixed smooth or Student product source.
+
+Sources, frozen versions, reviews and limitations: [afternoon source index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md). The next action is the height-scale entropy/current comparison, with every native receiver and source retained. Earlier summary text follows unchanged.
+
+---
+
 # Fourth afternoon milestone: native clock amplification and exact receiving energy
 
 The unrestricted target remains **UNRESOLVED**. The eight-hour window is active until **2026-11-18 22:15:50 UTC**, unchanged across resumptions. Last checkpoint clock: **15:52:21 UTC**, elapsed **01:36:31**. [Complete current source and audit index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md).

@@ -100,3 +100,55 @@ blob `cfc07cc3f7c3f9502dc48a2ccc82f1123bc5bc0a`.
 TFO v1.1, blob `2c661d07d3a1d3753fcc3ae0facc5486e2877924`,
 also records product births and a fixed-time refresh obstruction.
 These results do not establish singular ordinary spatial-time occupation or defeat every positive classical Hölder exponent at one tuple.
+
+## Fifth milestone: complete comparison, entropy channel and exact source scope
+
+| Claim / review | File | Status and scope |
+|---|---|---|
+| ETP30 | [communication_early_gray_taper_and_decoupled_fine_clock.md](notes/communication_early_gray_taper_and_decoupled_fine_clock.md) | Exact early-gray taper, fixed decision scale, fine clock controlled by g/alpha |
+| ETP review | [forecast_audit_early_gray_taper_auxiliary_stability.md](notes/forecast_audit_early_gray_taper_auxiliary_stability.md) | NO_GAP_FOUND |
+| NAC30 | [communication_exact_tapered_native_current_comparison.md](notes/communication_exact_tapered_native_current_comparison.md) | Two exact currents and finite positive hinge components |
+| NMC30 | [communication_record_gate_native_clock_reoptimization.md](notes/communication_record_gate_native_clock_reoptimization.md) | Actual decision bracketing and pointwise native clock absorption |
+| NAC/NMC review | [forecast_audit_taper_native_comparisons.md](notes/forecast_audit_taper_native_comparisons.md) | NO_GAP_FOUND |
+| FRC30 | [forecast_record_height_clock_and_receiving_reserve.md](notes/forecast_record_height_clock_and_receiving_reserve.md) | Actual height record, first moment and complete receiving birth |
+| FRC review | [scalar_review_native_record_height_clock.md](notes/scalar_review_native_record_height_clock.md) | NO_GAP_FOUND |
+| LDS30 v2 | [forecast_linear_auxiliary_stability_for_trimmed_taper.md](notes/forecast_linear_auxiliary_stability_for_trimmed_taper.md) | Linear optimized-risk comparison at the two actual trimmed decisions |
+| LDS review | [scalar_review_linear_auxiliary_stability_trimmed_taper.md](notes/scalar_review_linear_auxiliary_stability_trimmed_taper.md) | NO_GAP_FOUND; zero-gradient and fixed-delta clarifications incorporated |
+| GMA30 v2 | [root_gaussian_markov_channel_integrated_dilation.md](notes/root_gaussian_markov_channel_integrated_dilation.md) | Gaussian Markov channel and unweighted integrated dilation / entropy-source comparison |
+| GMA review | [forecast_audit_gaussian_markov_channel_dilation.md](notes/forecast_audit_gaussian_markov_channel_dilation.md) | NO_GAP_FOUND; explicit finite-trim bridge supplies untrimmed entropy |
+| MHA30 | [communication_actual_jump_work_clock_mixed_height_absorption.md](notes/communication_actual_jump_work_clock_mixed_height_absorption.md) | Optional plus predictable actual jump work pays both mixed-height endpoints |
+| MHA review | [forecast_audit_actual_jump_work_clock.md](notes/forecast_audit_actual_jump_work_clock.md) | NO_GAP_FOUND in live-to-live absorption |
+| TSC30 v2 | [communication_true_stopping_comparison_randomized_clock_gate.md](notes/communication_true_stopping_comparison_randomized_clock_gate.md) | Exact randomized gate, initial population secant and unbounded actual receivers |
+| TSC review | [scalar_review_randomized_clock_true_stopping_comparison.md](notes/scalar_review_randomized_clock_true_stopping_comparison.md) | NO_GAP_FOUND after initial-atom and original-mark clarifications |
+| FNC30 v1 | [communication_complete_finite_window_native_current_comparison.md](notes/communication_complete_finite_window_native_current_comparison.md) | Complete comparison via the positive-polynomial full native reserve; separate audit pending |
+| FSO30 | [scalar_fixed_product_sources_finite_head_phase_concentration.md](notes/scalar_fixed_product_sources_finite_head_phase_concentration.md) | One FIXED product source already has nonuniform finite-head full-phase occupation |
+| FSO review | [root_audit_fixed_product_source_phase_concentration.md](audits/root_audit_fixed_product_source_phase_concentration.md) | NO_GAP_FOUND; inherited invariant cascade and original reset checked |
+| JFT30 | [scalar_smooth_velocity_hyperplanes_native_flat_jets_and_escape.md](notes/scalar_smooth_velocity_hyperplanes_native_flat_jets_and_escape.md) | True stable laws have zero occupation of prescribed C^m moving velocity hyperplanes |
+| JFT review | [communication_audit_smooth_hyperplane_flat_jets.md](audits/communication_audit_smooth_hyperplane_flat_jets.md) | NO_GAP_FOUND in BV material jets and genuine all-scale escape |
+| SMD30 | [forecast_stable_markov_observation_density_full_marks.md](notes/forecast_stable_markov_observation_density_full_marks.md) | Stable observation channel with legal all-center derivative and full-mark bounds; entropy gate open |
+
+FNC closes the finite-window comparison, **not** its height-scale amplification problem. GMA is unweighted and Gaussian; SMD has full-mark bounds but its entropy-production gate remains open. JFT requires a prescribed smooth plane; FSO concerns full phase, not spatial-only occupation. All earlier supporting arguments remain above and in their source files.
+
+### Fifth-milestone frozen blobs
+
+- [notes/communication_early_gray_taper_and_decoupled_fine_clock.md](notes/communication_early_gray_taper_and_decoupled_fine_clock.md) — `20486e40ead791c69f849ca896fa73d73ca697d1`
+- [notes/forecast_audit_early_gray_taper_auxiliary_stability.md](notes/forecast_audit_early_gray_taper_auxiliary_stability.md) — `e0ad9db06e7b13cb084caa4b8133bb1b7b708fcd`
+- [notes/communication_exact_tapered_native_current_comparison.md](notes/communication_exact_tapered_native_current_comparison.md) — `80d622fa635bf9a0ae336bf34f0a515d6bea29bb`
+- [notes/communication_record_gate_native_clock_reoptimization.md](notes/communication_record_gate_native_clock_reoptimization.md) — `1d891b6a702d19a8ee362958e56a98bf8cf05385`
+- [notes/forecast_audit_taper_native_comparisons.md](notes/forecast_audit_taper_native_comparisons.md) — `9ecd08fe942df306efc3dcd53578f75a2e4106eb`
+- [notes/forecast_record_height_clock_and_receiving_reserve.md](notes/forecast_record_height_clock_and_receiving_reserve.md) — `4c2b5dc7289632d098e57b468e03d6ef31b0066c`
+- [notes/scalar_review_native_record_height_clock.md](notes/scalar_review_native_record_height_clock.md) — `a7b5ac1623adae9c664a18c7ee61d2937efd43c7`
+- [notes/forecast_linear_auxiliary_stability_for_trimmed_taper.md](notes/forecast_linear_auxiliary_stability_for_trimmed_taper.md) — `8e0eee66b4c41121506040b40890c4be270a79b4`
+- [notes/scalar_review_linear_auxiliary_stability_trimmed_taper.md](notes/scalar_review_linear_auxiliary_stability_trimmed_taper.md) — `0f002b6293ea942065c05f2f769a699f964d70b0`
+- [notes/root_gaussian_markov_channel_integrated_dilation.md](notes/root_gaussian_markov_channel_integrated_dilation.md) — `8c7ffadac9ff6e1a08f14c2407714b2b68f6969f`
+- [notes/forecast_audit_gaussian_markov_channel_dilation.md](notes/forecast_audit_gaussian_markov_channel_dilation.md) — `1b19c916c900cf103dc86b96ec80077921a91720`
+- [notes/communication_actual_jump_work_clock_mixed_height_absorption.md](notes/communication_actual_jump_work_clock_mixed_height_absorption.md) — `620e683e610a89420df4ab919f4f9122a00ad652`
+- [notes/forecast_audit_actual_jump_work_clock.md](notes/forecast_audit_actual_jump_work_clock.md) — `fb4006f42b4b03d70e50db4d1c6889f91f3470f0`
+- [notes/communication_true_stopping_comparison_randomized_clock_gate.md](notes/communication_true_stopping_comparison_randomized_clock_gate.md) — `efe661a8d7eb89386d03aa78879d24ce9ef96ef9`
+- [notes/scalar_review_randomized_clock_true_stopping_comparison.md](notes/scalar_review_randomized_clock_true_stopping_comparison.md) — `70ee342c2e2dcaf736cbd6486e6c1ba3b7e17555`
+- [notes/communication_complete_finite_window_native_current_comparison.md](notes/communication_complete_finite_window_native_current_comparison.md) — `3beb0f76e9346f8b1f1616a6f816d771a37069b5`
+- [notes/scalar_fixed_product_sources_finite_head_phase_concentration.md](notes/scalar_fixed_product_sources_finite_head_phase_concentration.md) — `64832f877725ca236158dff937b1e61f4cdfd281`
+- [audits/root_audit_fixed_product_source_phase_concentration.md](audits/root_audit_fixed_product_source_phase_concentration.md) — `5c490473f2b79ad1d9f34b3d7fe4085cc72c0cfe`
+- [notes/scalar_smooth_velocity_hyperplanes_native_flat_jets_and_escape.md](notes/scalar_smooth_velocity_hyperplanes_native_flat_jets_and_escape.md) — `21e02dd6e70087f3551843d2dbf58c15eef0dfa2`
+- [audits/communication_audit_smooth_hyperplane_flat_jets.md](audits/communication_audit_smooth_hyperplane_flat_jets.md) — `7a140ebd0281cd081649d877bae715198bbdbb33`
+- [notes/forecast_stable_markov_observation_density_full_marks.md](notes/forecast_stable_markov_observation_density_full_marks.md) — `f785b53c6602cded9a718a571480e821da1c9ba2`
