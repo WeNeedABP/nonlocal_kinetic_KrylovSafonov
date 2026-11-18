@@ -1,3 +1,13 @@
+# 18 November 2026, eighth active milestone
+
+At 17:50:57 UTC the fixed eight-hour window has elapsed 03:35:07 and continues through 22:15:50 UTC. Target OPEN.
+
+WUC30 closes weighted stability for an unscaled history augmentation at the same small observation. VHP30 gives the exact growing-power loss and its first-moment obstruction. COV30 closes the actual initial coarse face using compact initial ensembles, with an O(m/A) loss independent of small p. SGH30 proves the exact optimized Fisher form and a complete large-mark rate bound with an additive height baseline. NHG30 v2 proves exact Gaussian semiconvexity of F and K for nonpositive shifted heights, including moment-free finite relative entropies. FOA30 v2 pays actual opposite-color killing by the original folded reserve. All have written audits.
+
+The full small-mark estimate, changing native height/noise current, and remaining true gate/fine-face costs are open. The current native geometry probe uses equal gradient magnitudes at exact sharp contacts; it has not been propagated to evolving pairs. [Sources and scope](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md).
+
+---
+
 # 18 November 2026, seventh active milestone
 
 At 17:30:17 UTC the fixed eight-hour window has elapsed 03:14:27 and remains active through 22:15:50 UTC. The target is still OPEN.

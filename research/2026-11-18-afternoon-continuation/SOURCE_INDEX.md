@@ -202,3 +202,26 @@ Observed clock 17:30:17 UTC, elapsed 03:14:27. Fixed deadline unchanged; target 
 | CCO audit | [scalar_review_constant_row_cap_obstruction.md](notes/scalar_review_constant_row_cap_obstruction.md) | NO_GAP_FOUND in the fixed-covariance uniform-small-power obstruction. Frozen blob `e7a399cfe1bae777179d56d0f9249e75214df5b5`. |
 
 The new BEC theorem forbids a vanishing universal frozen defect over bounded-gradient pure-zero entropies; it does not rule out every finite subunit clock or a genuinely native field-dependent estimate. DRE v2 uses raw OWN height only in color geometry and FOLDED height in all actual receiving tangents. The active variational three-coefficient power-loss probe is explicitly unproved.
+
+
+## Eighth active milestone — weighted perturbations and the actual shifted optimizer
+
+Observed clock 17:50:57 UTC, elapsed 03:35:07. Fixed deadline unchanged; target OPEN.
+
+| Claim | Source | Scope and review |
+|---|---|---|
+| WUC30 | [scalar_weighted_unscaled_clock_native_current_stability.md](notes/scalar_weighted_unscaled_clock_native_current_stability.md) | CHECKED weighted native-current stability at the same small SGP observation for augmentation (alpha+C)tau; no height-scale amplification. Frozen blob `ff8fe79163503eb5ebfc57d31025ab93b8016a4f`. |
+| WUC audit | [forecast_review_weighted_unscaled_clock_stability.md](notes/forecast_review_weighted_unscaled_clock_stability.md) | NO_GAP_FOUND; terminal receivers, singular weight and alpha-power mass checked. Frozen blob `452680818a63acd1572097399eb2a9ba154e9f29`. |
+| VHP30 | [communication_three_slot_shifted_power_envelope_and_height_barrier.md](notes/communication_three_slot_shifted_power_envelope_and_height_barrier.md) | CHECKED exact envelope, ordinary source and negative-height baseline; arbitrary first-moment O(c) transfer is refuted. Frozen blob `3ceca443914ede5043cb4bc14407d4ab7cf0c9e7`. |
+| VHP audit | [forecast_review_three_slot_height_barrier.md](notes/forecast_review_three_slot_height_barrier.md) | NO_GAP_FOUND in static and ordinary-source scope. Frozen blob `1ea249b1a8ac06c8c379eeb9efc0cf8067e3ee1f`. |
+| SGH30 | [forecast_shifted_three_slot_heat_and_finite_rate.md](notes/forecast_shifted_three_slot_heat_and_finite_rate.md) | CHECKED actual optimized Fisher, defective log-semiconvexity and full large-mark rate with additive height baseline; small marks and native cross-current remain open. Frozen blob `f0fb6074c458bc9d92cdd4846b38948139a99e5b`. |
+| SGH audit | [communication_review_three_slot_heat_and_finite_rate.md](notes/communication_review_three_slot_heat_and_finite_rate.md) | NO_GAP_FOUND; finite rate is not integrated over infinite small-mark activity. Frozen blob `16a97777217d3086769a3fb95a00a93e40019585`. |
+| FOA30 v2 | [communication_fold_reserve_absorbs_opposite_killed_marks.md](notes/communication_fold_reserve_absorbs_opposite_killed_marks.md) | CHECKED actual opposite-kill negative part absorbed by original folded reserve plus exponentially small sender source. Frozen blob `2ff2424b48115c83ef0f917dedf5d7163c2fe6d8`. |
+| FOA audit | [scalar_review_fold_reserve_opposite_killed_marks.md](notes/scalar_review_fold_reserve_opposite_killed_marks.md) | NO_GAP_FOUND including exact paired factor and derivative-weighted classical remainder. Frozen blob `4cd8b4b8967b5d5c6c598a13b9c64715bc1c0c6c`. |
+| DRE second audit | [scalar_review_delayed_receipts_killed_mark_cancellation.md](notes/scalar_review_delayed_receipts_killed_mark_cancellation.md) | NO_GAP_FOUND for corrected own/folded receiving distinction. Frozen blob `ee8d7d531d0afd92c9672c5c3265e8eb8e33510d`. |
+| COV30 | [communication_initial_coarse_face_for_growing_three_slot_powers.md](notes/communication_initial_coarse_face_for_growing_three_slot_powers.md) | CHECKED positive initial coarse risk at fixed large horizon; conditional initial height mean and bounded likelihood core give O(m/A) loss. Frozen blob `38ceb7b2788b0348e88bba839ddf20e18cf11c2b`. |
+| COV root audit | [root_audit_initial_coarse_shifted_power_face.md](audits/root_audit_initial_coarse_shifted_power_face.md) | NO_GAP_FOUND; no evolved-prior flattening or deletion of retained initial secants. Frozen blob `fd64df05478ac386fe48de599332c806c7aef99e`. |
+| NHG30 v2 | [root_gaussian_semiconvexity_nonpositive_shifted_heights.md](notes/root_gaussian_semiconvexity_nonpositive_shifted_heights.md) | CHECKED exact Gaussian log-semiconvexity of optimized risk F and multiplier K for nonpositive heights; finite translate KL paid without phase moments. Frozen blob `15b083af398e062403685f82489dece7ce9b8c67`. |
+| NHG audit v2 | [scalar_review_nonpositive_height_gaussian_semiconvexity.md](notes/scalar_review_nonpositive_height_gaussian_semiconvexity.md) | NO_GAP_FOUND; reviewer supplied explicit cutoff Fisher/KL passage. Frozen blob `bd55c7af0e9cc805f09c7d42d051e3274e15a6a9`. |
+
+The first-moment VHP obstruction remains valid for arbitrary inputs; COV supplies the stronger actual INITIAL core hypothesis. NHG's nonpositive-height theorem cannot be applied to signed native heights by an unproved record subtraction. SGH's full finite-mark rate still needs an integrable small-mark defect. The unscaled WUC gain cannot be multiplied by 1/g without changing its small-mass argument.
