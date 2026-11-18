@@ -1,0 +1,272 @@
+{
+  "publication": 5,
+  "parent_sha": "06d644470fe15c36cc18c7804a4ddb34e77e7c57",
+  "commit_sha": "e9f7edc13787865f51b37dfd2151f1edf819f512",
+  "tree_sha": "5b8a316ad7999cdcb9e796782ea97a1f3747d8aa",
+  "verified_utc": "2026-11-18 00:33:31 UTC",
+  "remote_leaf_paths": 7864,
+  "local_leaf_paths": 7864,
+  "all_paths_modes_types_hashes_match": true,
+  "remote_tree_truncated": false,
+  "manifest": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20cd711b54b4582e9e2963b411fa03726773a912",
+      "size": 3303,
+      "known_remote_blob": false
+    },
+    {
+      "path": "SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdb2a096619e61e59992c26001fab039bfbc0bb9",
+      "size": 214878,
+      "known_remote_blob": false
+    },
+    {
+      "path": "checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2c537e32e6b6dfa548abee0308538b26867f7ee",
+      "size": 7085,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1056141e1e7c505648e22e914800a55615cdc54",
+      "size": 78314,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb2a9c4000c2b9ba806e0347f53ddaf6c9ae1cf2",
+      "size": 159908,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b7ba434826963586fa1338f162bddc0a49d5965",
+      "size": 76676,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/SOURCE_INDEX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff8a379c783b073f55ece1183438854de625833a",
+      "size": 32566,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_bounded_shifted_hinges_exact_reservoir.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e0717261d34640a93379c52ba4ab33c4f29ea4a",
+      "size": 8285,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_outward_raw_row_two_hinge_risk.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97cf9d13d431421e2e4126febdf2a150c09ab92a",
+      "size": 8391,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_uniform_extreme_hinge_native_bracket.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c32190d98f7cf5174420b7a1870b532ead19c870",
+      "size": 5366,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_optimized_backprojection_finite_population_tests.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "edcc9b96ea8d4a6d7409cb877b827fb2c5e4c3ce",
+      "size": 5000,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_scored_gaussian_squared_loss_compensation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9520f3e6fc740b8f28bc664ae48e2c0a29d5d10",
+      "size": 4081,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_capped_fold_hinge_second_moments.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01db894ed8efa828225af128d9dbb6a0503613ac",
+      "size": 5350,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_native_poisson_resolvent_odd_increment.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c370affae18019af8dd2724d07715053b53ae37",
+      "size": 5204,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_outward_smooth_fold_and_quadratic_reservoir.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37414669c7fec3dfd20ee5262dcbe41538888e7e",
+      "size": 7632,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_scored_gaussian_squared_loss.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42e810dc04fb79dcdf24a5c2fad6ba03f241e6de",
+      "size": 5147,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/root_audit_two_color_convex_birth_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c6c9ced2c856b4d0f175298c148ead0541c8498",
+      "size": 2683,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_bounded_hinge_strict_absolute_curvature_drift.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a22dbb8a01d3f61706da22733dc219b4af7ee5f",
+      "size": 7362,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_capped_fold_and_hinge_compensator_second_moments.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c5a339cd04d3cebe85fabf9aed0010d67f08d86",
+      "size": 9611,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_native_poisson_resolvent_odd_increment.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cf41c2f31e6ffb9922e5cbbe6b4eb8c113cf2b2",
+      "size": 12240,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_outward_quadratic_bracket_reservoir.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4ed05d63e1c9db71cbfa14a058bc88de2456720",
+      "size": 7638,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_smooth_fold_and_outward_hinges_common_row.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3463c7ec530b48965e3a94d01c6c2ec6dc478bc",
+      "size": 7195,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_bounded_hinge_majority_native_amplification.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e09304d4ede08c44222653a8ca04d2a71f22b0b4",
+      "size": 7815,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_outward_raw_row_and_two_hinge_risk.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2f42ef9e90a6543b4bff4cf436664d85c125702",
+      "size": 10399,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_targeted_segregated_kinetic_source_check.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fabad13561271aebbe5ceb400977c0459e099877",
+      "size": 2100,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_two_color_convex_birth_quadratic_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69fb5269ecd20649d25372794ee161f3ea216877",
+      "size": 6513,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_optimized_backprojection_finite_population_tests.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ac49a73e5f7ca7e0181b43c849fdb0b28baa7ed",
+      "size": 10144,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_uniform_extreme_hinge_native_bracket.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "052809bb28b70a95f4f37f0e74ced2d013d557e7",
+      "size": 6985,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_bounded_shifted_hinges_exact_reservoir.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f2970c0ef95bd764a1ccb81b0e7c92ca98228b3",
+      "size": 9318,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/outputs/publication_04_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a4e5568ba3ac5745e37fc1a452799bd0ffbe361",
+      "size": 10918,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/material_native_poisson_resolvent_odd_increment_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1833489b2cf59dd3e0a4298a15e011d5f8448b11",
+      "size": 11600,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/product_outward_raw_row_and_two_hinge_risk_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "485e7abbe4f85748536657f48cff857d905ee5ba",
+      "size": 10031,
+      "known_remote_blob": false
+    }
+  ],
+  "target_verbatim_verified": true,
+  "local_head_and_index_synchronized": true,
+  "window_remains_active": true
+}

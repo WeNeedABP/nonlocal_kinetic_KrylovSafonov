@@ -1,12 +1,12 @@
 # Bounded-hinge majority amplification with the original fine support gap
 
 Date: 2026-11-18 UTC. Author: /root/product_current.
-Identifier: **BMA28**, version 1.
+Identifier: **BMA28**, version 2.
 Status: exact native product-law, source, and face construction. The Gaussian clock/source closure remains open. This is not the earlier majority of a merely near-bit raw label: the exact zero supports furnished by BSH are essential.
 
 ## 1. The input and the declared common-bit product law
 
-Use BSH28's fixed common original or outward row and its actual bounded shifted hinge processes. Write
+Use the fixed common row on which BSH28's bounded shifted hinge conclusions have been established: OHR's declared outward row, or a separately proved compatible SFR variant. This note does not import those conclusions for an arbitrary original comparison row or the older CPB row. Write
 
     A_i(t)=a_i(t)/delta, i=0,1,
     0<=A_i<=1, A_0 A_1=0, A_0+A_1<=1.                 (BMA1)
@@ -117,5 +117,7 @@ A live-current calculation on the product state has k block-axis stable generato
 The construction does not make an existing padded source estimate close automatically. For example, a fixed outer-p first-variation bound proportional to epsilon_pad^(p-1) still multiplies BMA10. A polynomial-in-L padding inverse can dominate every fixed power of log L. Taking k large also increases product clocks and changes coarse constants; it cannot be declared free. The unresolved task is to use the actual pivotal factors in BMA4, or another combined current, before an outer-p source supremum loses this amplification.
 
 Provenance: BSH28 v1, blob 7f2970c0ef95bd764a1ccb81b0e7c92ca98228b3; MAG28 v1, blob 5fca5f6b5f4b78c983b47342c5efaa8230b522d4. The exact bounded-support majority construction, reservoir, and unchanged fine support argument are derived here.
+
+Version 2 preserves version 1 exactly and clarifies the input row declaration following material_time's audit. No formula, budget, or fine support claim changed.
 
 Fixed research window: 2026-11-17 20:39:15--2026-11-18 04:39:15 UTC.

@@ -23,34 +23,37 @@ A refutation must fix one parameter tuple and defeat every positive exponent.
 
 ## Strongest established results
 
-**PKC28 proves the complete frozen-label Gaussian current**, with every stable
-mark retained, an explicit kinetic covariance, and adverse exponent Cp.
-RHI/BLC give a live raw interval risk with checked coarse/fine faces and no
-required gray or opposite-endpoint kill. HGC states its exact conditional gate.
+**BSH28 constructs exactly bounded, disjoint native submartingales a0,a1**
+on an explicitly declared common row. A kinetic cutoff makes both true exit
+values zero. The positive reservoir J=delta^2-a0^2-a1^2 pays both full jump
+brackets and starts with expectation O(alpha delta). Original-bit fidelity
+is proved on that law. SFR preserves a compatible global fold/flip ledger;
+SAC strengthens each hinge drift to pay its full absolute paired curvature.
 
-**BSH28 now gives exactly bounded, disjoint native submartingales a0,a1 and an
-exact positive reservoir J=delta^2-a0^2-a1^2.** Its drift pays both full jump
-brackets, and E J(0)=O(alpha delta). A kinetic cutoff makes both true exit values
-zero. Original-bit fidelity is proved on the newly declared OHR row. SFR gives
-a compatible row with the global smooth-fold and flip ledger as well.
+**NFS28 now proves a full-stable fractional Gaussian-score reserve at near-cap
+senders.** All marks, Gaussian damping and positive outer first variations
+are retained. ECS supplies explicit structural constants for squares.
+The complete signed contribution of senders below the cap threshold remains
+uncontrolled; it is not replaced by an unweighted small-population estimate.
 
-SGS supplies a full-mark squared-loss/Gaussian compensation with no observation
-width in its integrated debt. UHB, CHM and POR respectively give uniform
-extreme-hinge brackets, compensator second moments, and an actual future-count
-resolvent. Each statement has a matching scoped written audit in the index.
+PKC28 proves the complete frozen-label Gaussian clock. SGS, UHB, CHM and POR
+give scored compensation, uniform hinge brackets, compensator moments and an
+actual future-count resolvent. MBH gives a bounded terminal martingale repair
+on a separate same-bound row; BMA gives majority amplification on full copies.
+Their distinct law, clock and receiving scopes are preserved in the index.
 
 ## Current bottleneck and next action
 
-The full physical-plus-observation signed current is still unproved. The
-available normalized reservoir is O(alpha/delta); taking absolute values and
-then applying the Gaussian clock does not close the fine-scale limit. Next:
-derive a weighted future-buffer bound without a rare-posterior supremum, or a
-combined observed-reservoir current that uses the native reserve only once.
+Derive the complete signed current using actual native future evolution to
+pay NFS's low-amplitude source term and supply the full required score moment.
+A conditional logarithmic covariance clock is being developed for precisely
+that premise. LMF and OEC already check Gaussian logarithmic Fisher bounds
+and the exact final clock normalization. None proves the missing premise.
 
-TCQ excludes the pure two-color convex-birth shortcut. OBC excludes a proposed
-finite-mark optimizing-row comparison, even after output integration. Neither
-is a native time-strip or target counterexample. Full-mark cap effects and the
-actual future evolution remain available. Earlier normal-trace and covariance
-flow approaches retain their unresolved premises; full phase absolute
-continuity cannot be assumed. CHECKED means written review, not formal proof
-verification or a resolution of the unrestricted target.
+LHM supplies an all-mark negative fractional current at low sources, and FSC
+excludes a uniform instantaneous quadratic Gaussian reserve at the cap.
+TCQ, OBC and PBF exclude specific convexity, row-optimization and baseline
+shortcuts. These are scoped method tests, not target counterexamples.
+Earlier normal-trace and covariance-flow approaches retain their unresolved
+premises; full phase absolute continuity cannot be assumed. CHECKED means
+written review, not formal verification or a complete target resolution.

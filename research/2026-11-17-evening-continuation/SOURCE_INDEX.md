@@ -47,7 +47,6 @@ not formal verification or a complete target proof. Exact current bytes below.
 | LHC28 v1 | [receiving_degree_one_interval_large_horizon_interface.md](notes/receiving_degree_one_interval_large_horizon_interface.md)<br>`0b8fd498fd8458e503a34f96b17d8a9e6a24310c` | [root_audit_interval_risk_native_interfaces.md](audits/root_audit_interval_risk_native_interfaces.md)<br>`d51512823f4cf5f6a404f411d0a97dfbbb455663` | CHECKED large FIXED-horizon flattening for degree-one potentials with a uniform modulus, and p=1/joint-convexity interfaces. No covariance-flow side control is inferred. |
 | TCB28 v1 | [receiving_clock_compatible_timed_fold_correction.md](notes/receiving_clock_compatible_timed_fold_correction.md)<br>`2ec49a40bc72a85aa9a84865c764afa0f9173765` | [root_audit_interval_risk_native_interfaces.md](audits/root_audit_interval_risk_native_interfaces.md)<br>`d51512823f4cf5f6a404f411d0a97dfbbb455663` | CHECKED clock-compatible subtraction of a positive height, favorable true-kill term and floor-independent new error. Its extra reserve weakens with age and is not a proved absorption. |
 | BLC28 v1 | [receiving_box_only_interval_risk_and_capped_fold.md](notes/receiving_box_only_interval_risk_and_capped_fold.md)<br>`719feb83e363a7c1cfd8ea3d7a8793c931f2bb98` | [root_audit_interval_risk_native_interfaces.md](audits/root_audit_interval_risk_native_interfaces.md)<br>`d51512823f4cf5f6a404f411d0a97dfbbb455663` | CHECKED box-only continuation of actual live raw labels, nonnegative complete central arrivals, and capped positive-fold reserve on every active tail. No gray or opposite sink is needed. |
-
 | SGS28 v1 | [root_scored_gaussian_squared_loss_compensation.md](notes/root_scored_gaussian_squared_loss_compensation.md)<br>`fa1231816ea54067088e3007fc58c480fcb75fef` | [product_audit_scored_gaussian_squared_loss_compensation.md](audits/product_audit_scored_gaussian_squared_loss_compensation.md)<br>`a9520f3e6fc740b8f28bc664ae48e2c0a29d5d10` | CHECKED exact full-mark Gaussian squared-loss compensation. The score averages without a width factor; its native quadratic debt is retained. |
 | UHB28 v1 | [receiving_uniform_extreme_hinge_native_bracket.md](notes/receiving_uniform_extreme_hinge_native_bracket.md)<br>`052809bb28b70a95f4f37f0e74ced2d013d557e7` | [material_audit_uniform_extreme_hinge_native_bracket.md](audits/material_audit_uniform_extreme_hinge_native_bracket.md)<br>`c32190d98f7cf5174420b7a1870b532ead19c870` | CHECKED all-real uniform domination by two extreme hinges and O(alpha delta) native quadratic variation, including output-selected decisions. |
 | POR28 v2 | [material_native_poisson_resolvent_odd_increment.md](notes/material_native_poisson_resolvent_odd_increment.md)<br>`3cf41c2f31e6ffb9922e5cbbe6b4eb8c113cf2b2` | [receiving_audit_native_poisson_resolvent_odd_increment.md](audits/receiving_audit_native_poisson_resolvent_odd_increment.md)<br>`7c370affae18019af8dd2724d07715053b53ae37` | CHECKED actual future Poisson-count resolvent with the correct lambda/2 channel and Bennett error. No weighted rare-posterior closure follows. |
@@ -58,6 +57,18 @@ not formal verification or a complete target proof. Exact current bytes below.
 | SFR28 v1 | [material_smooth_fold_and_outward_hinges_common_row.md](notes/material_smooth_fold_and_outward_hinges_common_row.md)<br>`b3463c7ec530b48965e3a94d01c6c2ec6dc478bc` | [receiving_audit_outward_smooth_fold_and_quadratic_reservoir.md](audits/receiving_audit_outward_smooth_fold_and_quadratic_reservoir.md)<br>`37414669c7fec3dfd20ee5262dcbe41538888e7e` | CHECKED one newly declared row preserving the outward hinges and a global smooth-fold/flip ledger; only slope-weighted raw curvature is asserted. |
 | BSH28 v1 | [root_bounded_shifted_hinges_exact_reservoir.md](notes/root_bounded_shifted_hinges_exact_reservoir.md)<br>`7f2970c0ef95bd764a1ccb81b0e7c92ca98228b3` | [material_audit_bounded_shifted_hinges_exact_reservoir.md](audits/material_audit_bounded_shifted_hinges_exact_reservoir.md)<br>`2e0717261d34640a93379c52ba4ab33c4f29ea4a` | CHECKED exactly bounded disjoint submartingales, kinetic cutoff with zero true receiving values, new-law original-bit fidelity, and exact positive reservoir paying both full brackets. |
 | OBC28 v1 | [receiving_optimized_backprojection_finite_population_tests.md](notes/receiving_optimized_backprojection_finite_population_tests.md)<br>`4ac49a73e5f7ca7e0181b43c849fdb0b28baa7ed` | [product_audit_optimized_backprojection_finite_population_tests.md](audits/product_audit_optimized_backprojection_finite_population_tests.md)<br>`edcc9b96ea8d4a6d7409cb877b827fb2c5e4c3ce` | CHECKED output-integrated finite-mark counterconfigurations to the proposed optimized-row shortcut, including a persistent original-contrast term. Not a full stable/native counterexample. |
+
+| SAC28 v1 | [material_bounded_hinge_strict_absolute_curvature_drift.md](notes/material_bounded_hinge_strict_absolute_curvature_drift.md)<br>`0a22dbb8a01d3f61706da22733dc219b4af7ee5f` | [receiving_audit_strict_bounded_hinge_curvature.md](audits/receiving_audit_strict_bounded_hinge_curvature.md)<br>`539e560a1b1e04893140762c71634ad041a85843` | CHECKED strengthened deterministic barrier gives strict full paired-curvature drift for both bounded hinges on the same OHR/SFR law; all bracket and transport budgets retained. |
+| BMA28 v2 | [product_bounded_hinge_majority_native_amplification.md](notes/product_bounded_hinge_majority_native_amplification.md)<br>`f7212a3e3057e89d7ae34a8fdab0a908ca942835` | [material_audit_bounded_hinge_majority_amplification.md](audits/material_audit_bounded_hinge_majority_amplification.md)<br>`9b896379295957f0f8fde828df2472ef7050d09b` | CHECKED independent copies conditional on the original bit give majority submartingales, higher-order native error, exact bracket reservoir and unchanged fine support gap; the product clock still grows with copy count. |
+| MBH28 v1 | [product_bounded_hinges_on_same_bound_martingale_row.md](notes/product_bounded_hinges_on_same_bound_martingale_row.md)<br>`072c669347fa61c169ac385316850b074375b551` | [material_audit_same_bound_martingale_hinges.md](audits/material_audit_same_bound_martingale_hinges.md)<br>`0bc907cae35b8fa8dcdaee2b4776d26a962b0742` | CHECKED inherited continuous same-bound row supports bounded hinges and an exact terminal martingale repair with a conditional full bracket; SAC strict curvature does not transfer. |
+| LMF28 v1 | [material_gaussian_score_mgf_logarithmic_fisher.md](notes/material_gaussian_score_mgf_logarithmic_fisher.md)<br>`36e5a1ec5d4304dfe30944af96d68133f232db53` | [receiving_audit_gaussian_score_mgf_log_fisher.md](audits/receiving_audit_gaussian_score_mgf_log_fisher.md)<br>`8c1ddd416d613dd8b852aa9e263ffa80a86d1696` | CHECKED no-floor Gaussian score exponential moment and logarithmic Fisher bound for fixed-reference powers and a degree-one binary perspective. |
+| OEC28 v2 | [receiving_osgood_clock_endpoint_closure_and_covariance_scale.md](notes/receiving_osgood_clock_endpoint_closure_and_covariance_scale.md)<br>`00ebffbf1b26c5ea025fd2f4bb6caa95e07f4dc9` | [material_audit_osgood_endpoint_covariance_scale.md](audits/material_audit_osgood_endpoint_covariance_scale.md)<br>`b6f726564755fc96871268b0f1fa7442efb4cc68` | CHECKED CONDITIONAL endpoint closure if the final normalized Osgood exponent is sufficiently small; exact covariance normalization shows that a raw 1/k alone gives no such improvement. |
+| PAG28 v1 | [receiving_pivotal_amplification_outer_power_rare_channel.md](notes/receiving_pivotal_amplification_outer_power_rare_channel.md)<br>`f2896742dc613e5627d6068b0c97fbc2d18d9169` | [product_audit_pivotal_outer_power_rare_channel.md](audits/product_audit_pivotal_outer_power_rare_channel.md)<br>`04a7d117b6f459db73d1f05a36cedfe353b7e370` | CHECKED native finite-channel calibration: an outer power can reduce the usable majority amplification to a rare-channel exponent kp. It tests a separate positive debt, not the full signed current. |
+| PBF28 v1 | [receiving_paired_baseline_four_channel_current_test.md](notes/receiving_paired_baseline_four_channel_current_test.md)<br>`fbdd21671139edd748e0a772e2d1b3ffb08f0c97` | [product_audit_paired_baseline_four_channel_current.md](audits/product_audit_paired_baseline_four_channel_current.md)<br>`b4dcdeb2f230ffa0cad6f573ec0eb6d4b572840c` | CHECKED favorable equal-baseline exit secants and exact four-channel local quadratic obstruction, with common Gaussian realizations and symbolic check; no native-strip counterexample. |
+| FSC28 v1 | [product_full_stable_capped_power_gaussian_reserve_test.md](notes/product_full_stable_capped_power_gaussian_reserve_test.md)<br>`4b8eaa03182ebb940a753563da674428693d82cf` | [receiving_audit_full_stable_capped_power_gaussian_reserve.md](audits/receiving_audit_full_stable_capped_power_gaussian_reserve.md)<br>`c12f6ac86f3650221c7c0e1291c3e65ee1a403d7` | CHECKED all-mark bounded receiver calibration: complete native current has fractional, not quadratic, Gaussian-score growth. A whole future strip is not constructed. |
+| NFS28 v1 | [product_near_cap_fractional_gaussian_score_reserve.md](notes/product_near_cap_fractional_gaussian_score_reserve.md)<br>`9495f8d5f316ed7a139eb4075090b355b61a8dbe` | [root_audit_near_cap_fractional_gaussian_score.md](audits/root_audit_near_cap_fractional_gaussian_score.md)<br>`3ccfb17c7f494ee78616703d65bea6612d786e3b` | CHECKED full d-dimensional stable fractional-score reserve for near-cap sources under actual SAC, all Gaussian damping and true receivers retained; the complete low-source current remains explicit. |
+| LHM28 v1 | [root_low_amplitude_all_mark_harmonic_mean_test.md](notes/root_low_amplitude_all_mark_harmonic_mean_test.md)<br>`cf74daa22f8bcb06fd119c48394acf1e1a721c1c` | [material_audit_low_amplitude_harmonic_mean.md](audits/material_audit_low_amplitude_harmonic_mean.md)<br>`2b3bc17a89ed6a5b3c3b789aef839e04cc219722` | CHECKED one-time common-field, full-stable negative fractional current at low-amplitude sources whose paired curvature is exactly zero. It does not satisfy the original near-bit whole-strip premises. |
+| ECS28 v1 | [root_explicit_square_cap_slack_fractional_reserve.md](notes/root_explicit_square_cap_slack_fractional_reserve.md)<br>`8b3374ca86c29596af140f8a53919350cdd5a0e3` | [product_audit_explicit_square_cap_slack_fractional_reserve.md](audits/product_audit_explicit_square_cap_slack_fractional_reserve.md)<br>`012311f3fef4e28144fd4eb9d3feb744abe0184a` | CHECKED exact n=2 cap minimum, explicit structural cap slack, and explicit full-mark fractional reserve constants; the same low-source gate remains. |
 
 ## Corrections, provenance and computations
 
@@ -177,3 +188,42 @@ All exact checked proof/review pairs appear in this source index. SAC strict
 curvature and BMA majority amplification are active follow-ups until their own
 matching reviews are recorded. A targeted primary-source check found no usable
 kinetic two-phase ACF theorem; no general literature-status conclusion is inferred.
+
+## Sixth milestone: a full-stable fractional score reserve near the cap
+
+Target v1 remains UNRESOLVED. The fixed 20:39:15--04:39:15 UTC window is
+ACTIVE. NFS28 proves a positive fractional Gaussian-score reserve, of the
+correct order sigma, at every sender sufficiently close to the bounded
+hinge cap. It uses SAC28's strict absolute paired-curvature drift on the
+same actual OHR/SFR law. The scalar minimum, every stable mark, Gaussian
+damping, positive output first variations and true receiving values are
+all included. ECS28 gives an explicit cap slack and constants for squares.
+
+This advances the algebra but does not close propagation. NFS retains the
+entire signed contribution from positive sources below that cap threshold.
+LHM28 gives a common-field, output-integrated all-mark negative current
+at such sources, despite zero paired curvature at the senders. FSC28 also
+shows why a uniform quadratic Gaussian reserve is too strong even at the
+cap. These are one-time diagnostics, not whole native-strip counterexamples.
+The next obligation is a bound that uses actual future evolution to pay the
+low-source current and replace the near-cap score by the required full one.
+
+MBH28 separately reuses the inherited continuous same-bound row and repairs
+the raw field into a bounded terminal martingale, with a conditional full
+bracket reserve. Its law does not automatically have SAC's strict curvature.
+BMA28 gives native majority amplification on conditionally independent full
+copies without losing the fine support gap; PAG28 retains the rare-output
+outer-power limitation. LMF28 supplies a no-floor logarithmic Fisher bound.
+OEC28 proves a conditional endpoint implication and checks the final covariance
+normalization: a raw 1/k coefficient is not a small normalized clock by itself.
+
+PBF28 checks a four-channel baseline proposal, including its genuine favorable
+receiving secant and a local quadratic obstruction. A targeted primary-source
+check of arXiv:2610.13921v1 and the saved positive Riesz-flux representation
+does not supply a nonlocal Aleksandrov theorem. Exact proof/review hashes and
+the unchanged scopes are in this window's source index.
+
+### Additional consulted source and computation records
+
+- ASC28 v1: `notes/root_local_aleksandrov_source_and_riesz_interface_check.md`, blob `597b7a7e4caa00927dc96026bb6837629023bf57`. Primary local Aleksandrov mechanism checked against the exact nonlocal target and saved PRF/audit bytes; no new nonlocal theorem.
+- PBF exact symbolic script: `notes/receiving_paired_baseline_symbolic_check.py`, blob `e464c6906b4847303fd7a8ca54e3f58f4f82c353`; scoped by the PBF proof and audit above.

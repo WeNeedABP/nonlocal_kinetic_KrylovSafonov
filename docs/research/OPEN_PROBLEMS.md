@@ -1,5 +1,40 @@
 # Third-milestone open obligations — 17 November evening
 
+## Sixth milestone: a full-stable fractional score reserve near the cap
+
+Target v1 remains UNRESOLVED. The fixed 20:39:15--04:39:15 UTC window is
+ACTIVE. NFS28 proves a positive fractional Gaussian-score reserve, of the
+correct order sigma, at every sender sufficiently close to the bounded
+hinge cap. It uses SAC28's strict absolute paired-curvature drift on the
+same actual OHR/SFR law. The scalar minimum, every stable mark, Gaussian
+damping, positive output first variations and true receiving values are
+all included. ECS28 gives an explicit cap slack and constants for squares.
+
+This advances the algebra but does not close propagation. NFS retains the
+entire signed contribution from positive sources below that cap threshold.
+LHM28 gives a common-field, output-integrated all-mark negative current
+at such sources, despite zero paired curvature at the senders. FSC28 also
+shows why a uniform quadratic Gaussian reserve is too strong even at the
+cap. These are one-time diagnostics, not whole native-strip counterexamples.
+The next obligation is a bound that uses actual future evolution to pay the
+low-source current and replace the near-cap score by the required full one.
+
+MBH28 separately reuses the inherited continuous same-bound row and repairs
+the raw field into a bounded terminal martingale, with a conditional full
+bracket reserve. Its law does not automatically have SAC's strict curvature.
+BMA28 gives native majority amplification on conditionally independent full
+copies without losing the fine support gap; PAG28 retains the rare-output
+outer-power limitation. LMF28 supplies a no-floor logarithmic Fisher bound.
+OEC28 proves a conditional endpoint implication and checks the final covariance
+normalization: a raw 1/k coefficient is not a small normalized clock by itself.
+
+PBF28 checks a four-channel baseline proposal, including its genuine favorable
+receiving secant and a local quadratic obstruction. A targeted primary-source
+check of arXiv:2610.13921v1 and the saved positive Riesz-flux representation
+does not supply a nonlocal Aleksandrov theorem. Exact proof/review hashes and
+the unchanged scopes are in this window's source index.
+
+
 ## Fifth milestone: exact bounded hinges and a positive bracket reservoir
 
 Target v1 remains UNRESOLVED. The fixed 20:39:15--04:39:15 UTC window is
