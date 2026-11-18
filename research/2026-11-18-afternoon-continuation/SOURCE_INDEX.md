@@ -120,10 +120,10 @@ These results do not establish singular ordinary spatial-time occupation or defe
 | MHA review | [forecast_audit_actual_jump_work_clock.md](notes/forecast_audit_actual_jump_work_clock.md) | NO_GAP_FOUND in live-to-live absorption |
 | TSC30 v2 | [communication_true_stopping_comparison_randomized_clock_gate.md](notes/communication_true_stopping_comparison_randomized_clock_gate.md) | Exact randomized gate, initial population secant and unbounded actual receivers |
 | TSC review | [scalar_review_randomized_clock_true_stopping_comparison.md](notes/scalar_review_randomized_clock_true_stopping_comparison.md) | NO_GAP_FOUND after initial-atom and original-mark clarifications |
-| FNC30 v1 | [communication_complete_finite_window_native_current_comparison.md](notes/communication_complete_finite_window_native_current_comparison.md) | Complete comparison via the positive-polynomial full native reserve; separate audit pending |
-| FSO30 | [scalar_fixed_product_sources_finite_head_phase_concentration.md](notes/scalar_fixed_product_sources_finite_head_phase_concentration.md) | One FIXED product source already has nonuniform finite-head full-phase occupation |
+| FNC30 v2 | [communication_complete_finite_window_native_current_comparison.md](notes/communication_complete_finite_window_native_current_comparison.md) | CHECKED complete comparison via the positive-polynomial full native reserve; see sixth-milestone audit |
+| FSO30 | [scalar_fixed_product_sources_finite_head_phase_concentration.md](notes/scalar_fixed_product_sources_finite_head_phase_concentration.md) | Alternate proof of inherited FIC fixed-source full-phase concentration; v2 corrects novelty |
 | FSO review | [root_audit_fixed_product_source_phase_concentration.md](audits/root_audit_fixed_product_source_phase_concentration.md) | NO_GAP_FOUND; inherited invariant cascade and original reset checked |
-| JFT30 | [scalar_smooth_velocity_hyperplanes_native_flat_jets_and_escape.md](notes/scalar_smooth_velocity_hyperplanes_native_flat_jets_and_escape.md) | True stable laws have zero occupation of prescribed C^m moving velocity hyperplanes |
+| JFT30 | [scalar_smooth_velocity_hyperplanes_native_flat_jets_and_escape.md](notes/scalar_smooth_velocity_hyperplanes_native_flat_jets_and_escape.md) | Alternate proof within inherited stronger CHX/NGB scope; v2 corrects novelty |
 | JFT review | [communication_audit_smooth_hyperplane_flat_jets.md](audits/communication_audit_smooth_hyperplane_flat_jets.md) | NO_GAP_FOUND in BV material jets and genuine all-scale escape |
 | SMD30 | [forecast_stable_markov_observation_density_full_marks.md](notes/forecast_stable_markov_observation_density_full_marks.md) | Stable observation channel with legal all-center derivative and full-mark bounds; entropy gate open |
 
@@ -152,3 +152,25 @@ FNC closes the finite-window comparison, **not** its height-scale amplification 
 - [notes/scalar_smooth_velocity_hyperplanes_native_flat_jets_and_escape.md](notes/scalar_smooth_velocity_hyperplanes_native_flat_jets_and_escape.md) — `21e02dd6e70087f3551843d2dbf58c15eef0dfa2`
 - [audits/communication_audit_smooth_hyperplane_flat_jets.md](audits/communication_audit_smooth_hyperplane_flat_jets.md) — `7a140ebd0281cd081649d877bae715198bbdbb33`
 - [notes/forecast_stable_markov_observation_density_full_marks.md](notes/forecast_stable_markov_observation_density_full_marks.md) — `f785b53c6602cded9a718a571480e821da1c9ba2`
+
+
+## Sixth active milestone — audited observation and height-history currents
+
+Observed clock: 17:06:29 UTC, elapsed 02:50:39; fixed deadline unchanged. The unrestricted target remains open. JFT/FSO novelty wording in earlier historical summaries is superseded by their v2 provenance corrections.
+
+| Claim | Source | Status and precise scope |
+|---|---|---|
+| RPG30 v2 | [forecast_rare_poisson_gaussian_markov_observation.md](notes/forecast_rare_poisson_gaussian_markov_observation.md) | CHECKED: genuine Gaussian/rare-Poisson Markov observation, complete original-mark bounds and separated integrated good dilation; root audit. Frozen blob `7930c902a718342621f1e93d6f68b8336f39acd0`. |
+| RPG audit | [root_audit_rare_poisson_gaussian_observation.md](audits/root_audit_rare_poisson_gaussian_observation.md) | NO_GAP_FOUND; joint discovery provenance stated. Frozen blob `b3efd3de634d9e7e154139b339f71c9f1bd76493`. |
+| SHC30 | [communication_padded_shannon_history_and_true_receiver_currents.md](notes/communication_padded_shannon_history_and_true_receiver_currents.md) | CHECKED: complete height-history and true receiving source-label current; no base coercivity theorem. Frozen blob `7b29cfe3345fb6e47e724409e26a7e46990f1a9b`. |
+| SHC audit | [scalar_review_padded_shannon_history_native_receivers.md](notes/scalar_review_padded_shannon_history_native_receivers.md) | NO_GAP_FOUND in the stated unweighted scope. Frozen blob `f0ca63b239b2c3061aa81d90b2096041c7694379`. |
+| FNC30 v2 | [communication_complete_finite_window_native_current_comparison.md](notes/communication_complete_finite_window_native_current_comparison.md) | CHECKED: full original population-atom argument and all native receiving work; gain still too weak. Frozen blob `e5e42d528ff816ddcd622f5f5b728a01ca045cd2`. |
+| FNC audit | [scalar_review_complete_finite_window_native_current.md](notes/scalar_review_complete_finite_window_native_current.md) | NO_GAP_FOUND; reviewer contribution to core idea disclosed. Frozen blob `0a921777667cbef3670877c17426bf27ed74f3ca`. |
+| FSO30 v2 | [scalar_fixed_product_sources_finite_head_phase_concentration.md](notes/scalar_fixed_product_sources_finite_head_phase_concentration.md) | PROVENANCE CORRECTION: alternate proof of inherited FIC fixed-source obstruction. Frozen blob `a7a4184192651cb303b3cf24432210d2b97fd404`. |
+| JFT30 v2 | [scalar_smooth_velocity_hyperplanes_native_flat_jets_and_escape.md](notes/scalar_smooth_velocity_hyperplanes_native_flat_jets_and_escape.md) | PROVENANCE CORRECTION: alternate proof within the stronger inherited CHX/NGB scope. Frozen blob `3abf123a550a5621dbbc83e6781d0a2234b3fa18`. |
+| CPC30 | [scalar_zero_baseline_cap_common_row_countertest.md](notes/scalar_zero_baseline_cap_common_row_countertest.md) | CHECKED auxiliary countertest: a common smooth allowed row defeats the cap's proposed uniform small-power clock. Frozen blob `288e680f38220506d5d708f96c0d6e0f999a1368`. |
+| CCO30 | [forecast_constant_row_zero_baseline_cap_obstruction.md](notes/forecast_constant_row_zero_baseline_cap_obstruction.md) | Author calculation: separate constant-row calibration; not used for the target. Frozen blob `cddd4b77c48e5cdb92a8a57a8a91905744551fdf`. |
+| CET30 v1 | [communication_conditional_zero_baseline_entropy_taper_closure.md](notes/communication_conditional_zero_baseline_entropy_taper_closure.md) | CONDITIONAL: full early-taper closure if a bounded-gradient, pure-zero entropy has the specified retained Fisher bound. The abrupt cap is now refuted by CPC. Frozen blob `68249aaad66a2447f27b62ddffc917ef153b5c79`. |
+| CET audit | [scalar_review_conditional_zero_baseline_entropy_taper.md](notes/scalar_review_conditional_zero_baseline_entropy_taper.md) | NO_GAP_FOUND in conditional ledger; does not establish the missing entropy premise. Frozen blob `4454485ebdebb908c44a540d59e3cfd72948c670`. |
+
+The next action is the exact six-term concave power-source decomposition recorded in checkpoint.md, followed by its true native receiver ledger. The base DFG raw-power Fisher estimate remains valid; a clipped entropy has not inherited it.

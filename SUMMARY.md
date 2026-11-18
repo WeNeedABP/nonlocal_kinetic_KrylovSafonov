@@ -1,3 +1,15 @@
+# 18 November 2026, sixth active milestone
+
+At 17:06:29 UTC the fixed eight-hour window has elapsed 02:50:39 and remains active through 22:15:50 UTC. The unrestricted target remains open. The exact problem in checkpoint.md is unchanged.
+
+RPG30 now supplies an audited Gaussian/rare-Poisson Markov observation with full original-mark bounds and integrated good entropy production. SHC30 pays the full true receiving reserve for a height-scale history augmentation. FNC30 v2 has passed a separate complete-ledger review. None yet forces original native work to offset the base dilation. CPC30 refutes the proposed zero-baseline linear cap's small-power clock; CET30 is a valid conditional closure criterion with that premise still missing. An exact six-term concave decomposition of the original power entropy is the active next calculation.
+
+**Provenance correction:** JFT is an alternate proof within the stronger inherited CHX/NGB plane-exclusion scope. FSO is an alternate proof of inherited FIC fixed smooth-source concentration, not an upgrade to a previously unknown source class. These corrections supersede the novelty wording in the preserved historical entry below. The mathematics of the alternate arguments remains available.
+
+[Current source index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md). Earlier summary text follows unchanged.
+
+---
+
 # 18 November 2026, fifth active milestone
 
 At 16:34:40 UTC the new fixed research window has elapsed 02:18:50; it remains active through 22:15:50 UTC. The unrestricted target remains open. The exact problem is unchanged in checkpoint.md.

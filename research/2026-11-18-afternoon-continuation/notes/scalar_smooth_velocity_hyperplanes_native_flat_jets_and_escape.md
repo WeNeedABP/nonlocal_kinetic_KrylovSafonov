@@ -1,6 +1,8 @@
 # Smooth velocity hyperplanes: material jet flatness and genuine jump escape
 
-**JFT30 v1, 18 November 2026.** This is a source-level auxiliary theorem for the original uniformly stable kinetic law. It extends the genuine jump-packing mechanism of JEP30 to smooth moving velocity hyperplanes for every stable order. For \(0<\sigma<1\), the new step is that pure-jump finite-variation velocity forces successive material jets of a smooth graph equation to vanish on its ordinary-time zero occupation. This replaces the first-order material-modulus requirement by a higher-order flatness estimate.
+**JFT30 v2, 18 November 2026.** This is an alternate source-level proof of an inherited hyperplane-exclusion conclusion. **It is not a new theorem-scope advance.** CHX, written on 28 October, already excludes critical spatial-Hölder velocity hyperplanes at every fixed positive time, with arbitrary measurable time dependence; this strictly includes the smooth fields treated here. The inherited NGB estimate also gives the present smooth-field conclusion directly.
+
+The proof below is preserved because it gives a different genuine jump-packing derivation. For \(0<\sigma<1\), pure-jump finite-variation velocity forces successive material jets of a smooth graph equation to vanish on its ordinary-time zero occupation, replacing a first-order material-modulus estimate by higher-order flatness. This is an alternate argument, not an enlargement of the known class. Section 8 records the exact prior implications and corrects v1's novelty wording.
 
 **Scope.** No density, monokinetic conditional law, Markov selection, or frozen future is assumed. The conclusion concerns occupation of a prescribed sufficiently smooth moving hyperplane. It does not supply regularity of the arbitrary measurable hyperplanes obtained from PSH/PWI, and it does not resolve the unrestricted Hölder target.
 
@@ -259,11 +261,11 @@ Letting \(a\downarrow0\) proves \(a_{K,M}=0\).
 
 Exhaust \(O\) by compact sets \(K\) and let \(M\uparrow\infty\). Monotone convergence proves (3). Countably many graph equations are handled by a countable union of their occupation-null events.
 
-## 7. What is new, and what remains missing
+## 7. The alternate proof mechanism and the unchanged missing bridge
 
 JEP30 already proves graph exclusion when a material modulus supplies a Dini-divergent escape time. If \(\sigma\ge1\), a \(C^1\) plane field already gives the critical escape \(h(r)=\varepsilon r^\sigma\) directly, so that part is a specialization of the earlier mechanism.
 
-For \(\sigma<1\), a first-order \(C^1\) estimate by itself gives an old-flight error \(O(h)\). It would force \(h=O(r)\), whose packing integral \(\int_0^R h(r)r^{-1-\sigma}dr\) is finite. The new finite-variation zero-set argument identifies vanishing material jets at the actual sending occupation. It replaces \(O(h)\) by \(O(h^m)\) and restores the logarithmically divergent critical choice \(h=\varepsilon r^\sigma\) whenever \(m\sigma\ge1\).
+For \(\sigma<1\), a first-order \(C^1\) estimate by itself gives an old-flight error \(O(h)\). It would force \(h=O(r)\), whose packing integral \(\int_0^R h(r)r^{-1-\sigma}dr\) is finite. The finite-variation zero-set argument used here identifies vanishing material jets at the actual sending occupation. It replaces \(O(h)\) by \(O(h^m)\) and restores the logarithmically divergent critical choice \(h=\varepsilon r^\sigma\) whenever \(m\sigma\ge1\).
 
 The argument uses real sending marks, the actual future upper estimate, and the original lower jump source. In particular it excludes the relevant smooth graph occupation without assuming that all conditional velocity mass lies on that graph.
 
@@ -283,4 +285,56 @@ The affine-support interface is the inherited PSH/PWI result, reconstructed with
 blob \`c73d1479cb398b7fe8df555833008096a61c56a4\`.
 No novelty claim is made for that interface.
 
-The new mathematical step in JFT30 is Section 2 together with its use in Sections 5--6 for \(0<\sigma<1\). The present v1 has an author proof and is submitted for independent audit. It is not labeled a resolution of the target.
+### 8.1 The stronger inherited CHX theorem
+
+The complete CHX source was recovered and read after v1:
+\`research/2026-10-28-window/label_rigidity_critical_hyperplane.md\`,
+blob \`bb58c0655d632c0699c0adfedfcb3b70d8d68abc\`.
+CHX1--4 prove the following stronger result for the same original-law characteristic class. If the spatial normal and center have a finite local Hölder constant at exponent
+\[
+ \eta=\frac1{1+\sigma},
+\]
+then at every fixed \(t>0\),
+\[
+ P(|X_t|\le B,\ |V_t|\le B,\
+       n(t,X_t)\cdot V_t=c(t,X_t))=0.
+\]
+No time regularity is assumed. Countable patches and stopped occupation are covered. CHX5a even permits a uniformly bounded critical modulus ratio along one deterministic sequence of spatial scales.
+
+Every \(C^m\) field in Section 1 is locally Lipschitz in space on compact time-space patches, uniformly on each such patch, hence has the required critical spatial Hölder bound there. The CHX fixed-time conclusion followed by Fubini therefore proves the entire theorem in Section 1, with strictly weaker regularity assumptions. The material-jet proof does not enlarge this inherited scope.
+
+### 8.2 A direct deduction from NGB already suffices for smooth fields
+
+NGB was also read completely:
+\`research/2026-10-30-window/scalar_noisy_position_arbitrary_hyperplane_bound.md\`,
+blob \`4c9f15064d9f5327c4c54b5ef6d42d48163d9508\`.
+
+At a buffered fixed time, let \(Y=X_t+\varepsilon G\), with independent standard Gaussian \(G\). NGB gives, for every Borel unit normal and center,
+\[
+ P(|n(Y)\cdot V_t-c(Y)|\le r)
+ \le C\min\{1,(r/\varepsilon^{1/(1+\sigma)})^\zeta\}.
+\]
+On a compact patch with \(|V_t|\le B\), suppose the fields are spatially Hölder of exponent \(\beta>1/(1+\sigma)\), with constant \(L\). On the exact unblurred hyperplane event and \(|G|\le R\), provided both spatial arguments remain in the patch,
+\[
+ |n(Y)\cdot V_t-c(Y)|
+ \le (B+1)L R^\beta\varepsilon^\beta.
+\]
+NGB bounds this event by
+\[
+ C[(B+1)L R^\beta
+       \varepsilon^{\beta-1/(1+\sigma)}]^\zeta
+ +P(|G|>R).
+\]
+First let \(\varepsilon\downarrow0\), then \(R\uparrow\infty\). Exhaust interior patches and bounded velocities. This proves zero fixed-time probability, and hence zero occupation, for every such supercritical spatial-Hölder field. In particular it proves all smooth cases of this note. Only local field values are used; extend the normal and center Borel-measurably away from the patch to apply the global NGB statement.
+
+At the exact critical exponent this elementary NGB limit does not vanish. CHX supplies that endpoint through a conditional marked-escape event and upward conditional-expectation convergence.
+
+### 8.3 Corrected status and preserved proof
+
+JFT30 v1 is preserved as blob
+\`21e02dd6e70087f3551843d2dbf58c15eef0dfa2\`.
+Its mathematical proof was independently audited with verdict NO_GAP_FOUND in
+\`7a140ebd0281cd081649d877bae715198bbdbb33\`.
+That audit validates the alternate proof, not a novelty claim.
+
+Version 2 corrects the attribution after the exact CHX/NGB overlap was recognized. Sections 1--6 are mathematically unchanged. Their BV-jet plus actual-jump-packing route is retained as a source interface and possible reusable proof mechanism. The theorem's scope is inherited and the missing measurable-plane regularity bridge remains exactly the one already identified in CHX5.

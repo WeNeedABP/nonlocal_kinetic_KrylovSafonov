@@ -1,12 +1,12 @@
 # FNC30 — A complete finite-window comparison of the two native currents
 
-**Version 1, 18 November 2026.** The added-clock current can be compared rigorously with the base tapered current, including its full true receiving reserve and its honest extra stop. This is an auxiliary comparison theorem. The added decision-clock work remains too small relative to the height taper to establish the original Hölder target.
+**Version 2, 18 November 2026.** The added-clock current can be compared rigorously with the base tapered current, including its full true receiving reserve and its honest extra stop. This is an auxiliary comparison theorem. The added decision-clock work remains too small relative to the height taper to establish the original Hölder target.
 
 The positive-polynomial native-measure estimate in Sections 3–4 was suggested independently by the repository-identity branch and checked here against the exact current. It avoids transferring an ordinary-output risk estimate to an unbounded native work measure.
 
 ## 1. Frozen sources and parameter scope
 
-Use ETP30 `20486e40ead791c69f849ca896fa73d73ca697d1`, NAC30 `80d622fa635bf9a0ae336bf34f0a515d6bea29bb`, NMC30 `1d891b6a702d19a8ee362958e56a98bf8cf05385`, LDS30 `d6c8e59ac874c35dc1526406b0093507b1a6d673`, and TSC30 v2 `efe661a8d7eb89386d03aa78879d24ce9ef96ef9`. MHA30 `620e683e610a89420df4ab919f4f9122a00ad652` supplies one admissible decision-independent actual clock. The existing independent audits cover the individual source interfaces; this new comparison is submitted for its own independent audit.
+Use ETP30 `20486e40ead791c69f849ca896fa73d73ca697d1`, NAC30 `80d622fa635bf9a0ae336bf34f0a515d6bea29bb`, NMC30 `1d891b6a702d19a8ee362958e56a98bf8cf05385`, LDS30 `8e0eee66b4c41121506040b40890c4be270a79b4`, and TSC30 v2 `efe661a8d7eb89386d03aa78879d24ce9ef96ef9`. MHA30 `620e683e610a89420df4ab919f4f9122a00ad652` supplies one admissible decision-independent actual clock. The existing independent audits cover the individual source interfaces; this new comparison is submitted for its own independent audit.
 
 Fix integer \(m\ge2\), integer \(q>2\), \(0<\chi\le1/2\), and fixed \(\delta>0\). Choose the finitely many powers \(m,\ldots,m+q\) and the FQS observation parameters so that **every one** of those powers satisfies the full-mark inverse-kernel hypotheses. In particular, merely choosing \(q\) large is not a substitute for checking the smallest power \(m\). This is a finite structural choice before the sharp sequence.
 
@@ -217,7 +217,9 @@ The extra source is bounded by \(C(1+b)\alpha^2/g\), and all source differences 
  \|D_b-D_0\|_{\rm TV}
  \le C b_{\max}[\kappa Z_1+m_C^\chi],                           \tag{22}
 \]
-with its separate exact initial-atom argument. Other original stopping events are kept with their original exact secants. Their receiving differences satisfy the same raw-moment bound whenever evaluated at a positive-time current decision; any fixed endpoint population removal is bounded through its optimized excess (19). The original phase and opposite-event estimates are still available and are not weakened.
+with its separate exact initial-atom argument. Other original stopping events are kept with their original exact secants. Their receiving differences satisfy the same raw-moment bound whenever evaluated at a positive-time current decision. For clarity, a positive-time atom of an original population-removal measure is at a deterministic time. The original mark compensator has physical \(dt\), so the probability of an original marked jump at that fixed time is zero; \(H\) and the stated \(C\) have continuous traces there. The receivers removed at such an atom consequently retain the live bounds \(|H|,C\le2\kappa\). Interpolate the finite removal between its two population measures. Every intermediate prior consists only of these same bounded live records, so (5) holds for that prior's own two optimizers. Integrating the resulting loss difference along the finite secant is legitimate. Across all such atoms the removed masses total at most one, while each record's clock is bounded by its original \(C_{S_0}\); the resulting summed difference is bounded by the same \(Cb_{\max}[\kappa Z_1+m_C^\chi]\) estimate. This argument never imposes a live bound on a general jump receiver. Initial gate atoms remain separately handled by TSC's \(Q_{\rm pre}-Q_{\rm post}\) argument. A fixed terminal population removal is likewise an endpoint face controlled by its optimized excess (19).
+
+The original phase and opposite-event estimates are still available and are not weakened. Version 2 inserts this explicit finite-secant argument and updates the LDS source citation to its independently audited v2; the positive-polynomial estimate and all displayed comparison bounds are unchanged.
 
 Subtract the TWO EXACT identities and integrate with the same weight:
 \[

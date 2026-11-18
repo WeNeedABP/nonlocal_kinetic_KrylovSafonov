@@ -1,13 +1,14 @@
 # Fixed product sources do not restore uniform phase occupation estimates
 
-**FSO30, version 1. 18 November 2026.**
+**FSO30, version 2. 18 November 2026.**
 Author: /root/repository_identity.
-Status: proved finite-law source-scope extension; independent audit requested.
+Status: recovered fixed-source obstruction, with a complete alternate finite-law proof. **The fixed smooth product-source conclusion is inherited, not a new theorem-scope advance.**
 
-This extends PVO's varying-invariant-source obstruction to ONE FIXED
-product source. The proof uses only finite-shell laws and one genuine
-original reset channel. No infinite-law uniqueness, path-limit
-identification, or glued Borel row is needed.
+After v1, an exact earlier source was recovered and read in full:
+\`research/legacy-root/notes/2026-10-25b/fixed_initial_forward_concentration_20261025b.md\`,
+blob \`250b9711a583fab99f4065d3afe7f30d28383f69\` (FIC), with its complete independent audit \`6f3ca9fb2e57304a8727089826278aefba567c02\`. FIC already proves nonuniform integrability, every \(L^p\) blowup for \(p>1\), and entropy blowup from one fixed smooth compact product seed, even for killed laws and at every time of any prescribed window bounded away from zero. It uses the same uniform original Haar-reset mechanism. Section 8 below records the precise overlap and the minor tight-source extension.
+
+The proof below is preserved as a direct long-window reconstruction using the nested finite heads and a singular invariant limit. It uses only finite-shell laws and one genuine original reset channel. No infinite-law uniqueness, path-limit identification, or glued Borel row is needed. PVO's narrower source statement was not the full inherited repository scope.
 
 The conclusion concerns full (t,x,v) occupation. It does not refute a
 spatial-only estimate, the synchronized native-field current, or the
@@ -71,7 +72,9 @@ to a probability mu carried by a Haar-null Borel set A.
 These are exactly the finite rows used in PVO, blob
 741a402823f80794aa585c59a676a1a902fc6923, read in full.
 PVO starts from mu_N and explicitly leaves a fixed Student source
-unclaimed. The next section removes that restriction.
+unclaimed. That limitation belongs to PVO alone: the earlier FIC already
+establishes the fixed smooth-source obstruction through the reset
+argument reconstructed next.
 
 ## 3. One original reset gives a uniform circle coupling
 
@@ -133,8 +136,8 @@ Combining this with (5), for EVERY t in [H,2H],
 
     P_N(V_t^N mod P in O_epsilon)>=7/8.                    (6)
 
-This is the step missing from the varying-source argument: the
-source g has remained fixed, while the genuine reset channel
+This is the same reset-transfer step already proved in FIC: the
+source g remains fixed, while the genuine reset channel
 erases its circle dependence at a rate uniform over all finite
 heads. There is no assumption that the real velocity distribution
 itself has become stationary.
@@ -251,7 +254,20 @@ everything above and are established elsewhere in the repository.
 - Related ULS30 v2 diagonal and fixed-source weak-limit argument:
   d02f9fa2e48a7d9d35b7ef00b00b8983c0707691.
 
-The new finite-law deduction is (4)--(9) with one fixed source.
-The invariant cascade and original reset mechanism are inherited.
-No additional theorem about the unrestricted classical target is
-claimed.
+### Exact FIC overlap and corrected status
+
+FIC, blob \`250b9711a583fab99f4065d3afe7f30d28383f69\`, was read completely, together with its audit \`6f3ca9fb2e57304a8727089826278aefba567c02\`. Its FIC1 proves the same total-variation reset contraction for arbitrary initial laws. FIC2 uses one fixed microscopic acceleration to reach the invariant concentration at every time in any prescribed strip \([\tau,T]\), \(\tau>0\). FIC3 localizes the real velocity with the original stable maximal estimate and derives non-UI, \(L^p\), and entropy consequences from the same fixed smooth seed. FIC4 adds the literal kinetic position and a fixed bounded killing domain, retaining the same fixed smooth product source.
+
+Accordingly, the smooth compact-source conclusion of Sections 1--6 is already contained in FIC, which is stronger in its explicit killed-law and prescribed-window statements. The present long-window proof does not enlarge that conclusion. Its use of one nested invariant sequence and open neighborhoods of its limiting carrier is an alternate organization of the inherited mechanism.
+
+The extension here to any one fixed velocity density, including a Student density, uses only tightness of that one initial probability in Section 5. FIC's reset estimate already applies to arbitrary initial laws; replacing its initial support bound by this fixed tightness cutoff gives the same extension immediately. It is a minor explicit scope extension, not a new concentration mechanism or a new obstruction to the target.
+
+FIC itself records an even earlier fixed bounded box-seed, time-averaged obstruction in \`finite_time_nonconcentration.md\`, blob \`1adc77b7c3f27f9bce7f4ffe81a709b7b60e4b2d\`. That additional citation is reported as FIC's provenance; it is not needed for the fully read FIC comparison above.
+
+Version 1 is preserved as blob
+\`64832f877725ca236158dff937b1e61f4cdfd281\`.
+Its new root reconstruction, blob
+\`5c490473f2b79ad1d9f34b3d7fe4085cc72c0cfe\`,
+audits the mathematics of the finite-law deduction. Version 2 corrects the novelty claim after the older exact FIC theorem and audit were recovered. The proof and quantifiers in Sections 1--7 are unchanged.
+
+No additional theorem about the unrestricted classical target is claimed.
