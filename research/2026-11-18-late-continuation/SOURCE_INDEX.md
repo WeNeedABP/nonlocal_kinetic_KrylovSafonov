@@ -17,7 +17,7 @@ Initial head was `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`. A concurrent main c
 
 ## Current bottleneck and next action
 
-The unrestricted target remains OPEN. **PES15/CRV11** retain the original-law actual-history covariance sign as the sufficient entropy gate. **FGP9--11** now supply a genuine finite-grid true-source comparison law without unique proximal minimizers; **PRM6--10** pay literal first records and their metric errors, retaining the actual physical lag and rare receiving-height normalization. The next concrete task is a source-sensitive clock/height comparison or simultaneous center communication on those SAME laws, with all real exits. The separate Gaussian **SMF25/35** current still lacks a valid nonunique/off-contact passage. **CML/PZG** show why contact summaries and velocity-gap reserves alone cannot fill that gap; **STP** extracts a real off-contact restriction. **HCO/HCA** delimit the direct local Gaussian proof transfer. None of these auxiliaries enlarges the unrestricted proved ranges.
+The unrestricted target remains OPEN. **PES15/CRV11** retain the actual-history coefficient-covariance sign as the sufficient original-law entropy gate. **RAP/LAP** now provide actual full stable source laws for nonsmooth compatible envelopes, including local source regions and honest exits; **CCB/CCR** preserve original reserves and receivers through capping. **UFP31** gives a common two-field row with conditional tag retention. The next concrete task is a complete native instantiation of that common law, followed by a source-paid actual-history or simultaneous-receiving comparison. For **PRM/PRD**, the true physical lag/material transfer between different velocity carriers is unpaid. The Gaussian **SMF** common-current route separately lacks its nonunique/off-contact passage. No range of the unrestricted target was enlarged.
 
 ## Second milestone: common-law current and actual entropy
 
@@ -216,6 +216,19 @@ Milestone thirteen was verified published as `ec9b701ce764bbfc6518926cdd9107e23d
 | PZG31 | [Proof](notes/root_compatible_lift_zero_jump_gap_spatial_calibration.md) | [Audit](audits/native_audit_compatible_lift_zero_jump_gap.md), NO_GAP_FOUND at declared scope | Velocity jump gap can vanish across large spatial gaps; calibration violates original source |
 | HCO31 | [Proof](notes/root_stable_horizon_convolution_order_obstruction.md) | [Audit](audits/native_audit_stable_horizon_convolution_order.md), NO_GAP_FOUND at declared scope | Exact Gaussian-style horizon/amplitude convolution ordering fails for full stable copies |
 | HCA31 v2 | [Proof](notes/root_stable_horizon_approximate_convolution.md) | [Audit](audits/communication_audit_stable_horizon_approximate_convolution.md), NO_GAP_FOUND at declared scope | Approximate factor has explicit TV/entropy-face error; summed clock error not paid |
+
+## Fifteenth milestone: genuine local source laws and a common two-field row
+
+Milestone fourteen was verified published as `c39539ff780cc5c4ed3ce110e77ab9e3a32dfefd`. Mathematical frontier through **22:16:00 UTC**; final scope and preservation review continues to the fixed deadline.
+
+| Claim | Source | Review | Exact scope or remaining obligation |
+|---|---|---|---|
+| RAP31 v2 | [Proof](notes/native_rough_compatible_proximal_annulus_law.md) | [Audit](audits/alternative_audit_rough_compatible_proximal_annulus_law.md), NO_GAP_FOUND at stated scope | Full stable nonsmooth-envelope law, class-D source and actual gap budget at global bounded-classical scope |
+| LAP31 | [Proof](notes/alternative_local_compatible_source_by_physical_clock.md) | [Audit](audits/native_audit_local_compatible_physical_clock_law.md), NO_GAP_FOUND at stated scope | Whole-generator time change localizes source; actual exit is taken AFTER the full law exists |
+| CCB31 | [Proof](notes/communication_concave_cap_true_contact_localization.md) | [Audit](audits/alternative_audit_concave_cap_true_contact_localization.md), NO_GAP_FOUND at stated scope | Low true contacts are unchanged by capping; a pre-margin FULL original reserve survives |
+| CCR31 | [Proof](notes/communication_capped_source_original_record_receivers.md) | [Audit](audits/alternative_audit_capped_source_original_record_receivers.md), NO_GAP_FOUND at stated scope | Original uncapped candidate receivers paid by full reserve, without identifying capped and original tails |
+| PRD31 | [Proof](notes/communication_first_record_decoder_and_carrier_cost.md) | [Audit](audits/alternative_audit_first_record_decoder_carrier_cost.md), NO_GAP_FOUND at stated scope | Raw-decoder rate cancellation and high-speed characteristic matching concern different observables |
+| UFP31 v2 | [Proof](notes/root_common_two_envelope_label_retention.md) | [Audit](audits/native_audit_common_two_envelope_label_retention.md), NO_GAP_FOUND at stated scope | Common union-envelope row; explicit height/modulus/gap conditions pay color changes, no common mass or history sign |
 
 ## Source and audit hashes at this milestone
 
@@ -537,3 +550,23 @@ Original and concurrent navigation snapshots remain in [inherited](inherited/).
 - [versions/communication_audit_stable_horizon_approximate_convolution_v1.md](versions/communication_audit_stable_horizon_approximate_convolution_v1.md) — `aba6258b82562e450605dc2c1ef1655905b6502e`
 - [versions/alternative_finite_grid_proximal_source_policy_v1.md](versions/alternative_finite_grid_proximal_source_policy_v1.md) — `59909132c80859bcce905926f3fe321d0df8031c`
 - [versions/root_audit_finite_grid_proximal_source_policy_v1.md](versions/root_audit_finite_grid_proximal_source_policy_v1.md) — `a3cd43ba208f42a0bff368cd7212a238d2e3b3f1`
+
+### Fifteenth-milestone exact new source, audit and preserved-version hashes
+
+- [audits/alternative_audit_capped_source_original_record_receivers.md](audits/alternative_audit_capped_source_original_record_receivers.md) — `3e0fe29c6499be2046ab50122e468481bf774537`
+- [audits/alternative_audit_concave_cap_true_contact_localization.md](audits/alternative_audit_concave_cap_true_contact_localization.md) — `b19736eb00fc5f4def74597c6a345e659731a4f5`
+- [audits/alternative_audit_first_record_decoder_carrier_cost.md](audits/alternative_audit_first_record_decoder_carrier_cost.md) — `3137fedfb4b9c3a824b131d176f97e451a0ff209`
+- [audits/alternative_audit_rough_compatible_proximal_annulus_law.md](audits/alternative_audit_rough_compatible_proximal_annulus_law.md) — `51292858ba6a56f3a3730929b7c616648400576b`
+- [audits/native_audit_common_two_envelope_label_retention.md](audits/native_audit_common_two_envelope_label_retention.md) — `8f89e2553faf0c13a8a2e248369e2aceba4236cb`
+- [audits/native_audit_finite_grid_proximal_source_policy.md](audits/native_audit_finite_grid_proximal_source_policy.md) — `266aebe4613061e9bd1ddb9da8011433cd43bf39`
+- [audits/native_audit_local_compatible_physical_clock_law.md](audits/native_audit_local_compatible_physical_clock_law.md) — `a771edb8172c3e99193b5d0d115a5a45baafd4b8`
+- [notes/alternative_local_compatible_source_by_physical_clock.md](notes/alternative_local_compatible_source_by_physical_clock.md) — `f86919b4500f1b71a0b01f14761f04677d1db563`
+- [notes/communication_capped_source_original_record_receivers.md](notes/communication_capped_source_original_record_receivers.md) — `4e189b543cf11e85fd41cd42313cd4c0c35d45cb`
+- [notes/communication_concave_cap_true_contact_localization.md](notes/communication_concave_cap_true_contact_localization.md) — `d9b7c19b329513d6f67fa31823f88be79d2dce56`
+- [notes/communication_first_record_decoder_and_carrier_cost.md](notes/communication_first_record_decoder_and_carrier_cost.md) — `cee7252776e7b42cbc34835c61f67ca0969ac3bf`
+- [notes/native_rough_compatible_proximal_annulus_law.md](notes/native_rough_compatible_proximal_annulus_law.md) — `fb217c8fcd68b05fd27c8e870c62a6fc3f8f8e52`
+- [notes/root_common_two_envelope_label_retention.md](notes/root_common_two_envelope_label_retention.md) — `3c7b0c4feb6bbfe45f813eb5892458b80ad6003f`
+- [versions/alternative_audit_rough_compatible_proximal_annulus_law_v1.md](versions/alternative_audit_rough_compatible_proximal_annulus_law_v1.md) — `8467941f74e9828ef4d77768beeac7a3a90cc5cd`
+- [versions/native_audit_common_two_envelope_label_retention_v1.md](versions/native_audit_common_two_envelope_label_retention_v1.md) — `5c0513ecb9e4f166990dfc02e857fd0214627fec`
+- [versions/native_rough_compatible_proximal_annulus_law_v1.md](versions/native_rough_compatible_proximal_annulus_law_v1.md) — `c36219c1b3a1268f013533646b0dfad25025a5e7`
+- [versions/root_common_two_envelope_label_retention_v1.md](versions/root_common_two_envelope_label_retention_v1.md) — `1f0c20074ade73e1e869712c181b5af0c9413e81`

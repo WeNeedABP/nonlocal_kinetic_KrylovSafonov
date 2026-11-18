@@ -1,5 +1,10 @@
 # Research summary
 
+## 2026-11-18 late continuation, fifteenth milestone and final review
+
+The exact target remains OPEN; no unrestricted theorem range or target counterexample was added. Work through **22:16:00 UTC**, 6 hours 56 minutes 9 seconds into the fixed **15:19:51--22:19:51 UTC** window, now enters final dependency/preservation review. **RAP/LAP** construct actual nonsmooth-envelope full stable source laws, with honest local exits taken after the full limit. **CCB/CCR** preserve a full original reserve through capping and pay uncapped receivers. **UFP31 v2** adds a common two-field row and conditional tag retention, paying direct jump flips by their true gap. **PRD** distinguishes raw-decoder and high-velocity receiving carriers. Actual common mass and **PES15/CRV11** remain unproved. [Exact sources, assumptions and audits](research/2026-11-18-late-continuation/SOURCE_INDEX.md).
+
+
 ## 2026-11-18 late continuation, fourteenth milestone: actual source policies and receiving clocks
 
 The target remains open. The fixed **15:19:51--22:19:51 UTC** window is active through **2026-11-18 22:08:35 UTC**, 6 hours 48 minutes 44 seconds elapsed. **PJL31 v2/VPJ31/FGP31** give compatible full-row source inheritance, its precise lower-test form, and an actual finite-grid policy without unique contacts. **PRM31 v2** pays genuine candidate records and cancels the rare rate in metric errors, but retains physical lag and B/m receiving height. **SMR/TML** retain determinant and local-time mass reserves, while **CML/PZG/STP** isolate the indispensable off-contact source information. **GPM** records exact Gibbs/focus identities. **HCO/HCA** distinguish an impossible exact stable convolution ordering from a valid approximate factor with an unpriced age sum. No unrestricted theorem range is enlarged. [Exact sources, scopes and audits](research/2026-11-18-late-continuation/SOURCE_INDEX.md).
