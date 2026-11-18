@@ -1,35 +1,26 @@
-# Research checkpoint, 18 November 2026
+# Research checkpoint, 18 November 2026 afternoon
 
-**Target v1 remains unresolved.** Fixed eight-hour window from 06:25:20 to 14:25:20 UTC on 18 November (07:25:20 to 15:25:20 Europe/Zurich). The explicitly renewed eight-hour budget governs the conflicting four-hour wording. Observed clock 2026-11-18 13:36:00 UTC, elapsed 07:10:40. Research is active at this checkpoint. The deadline stays fixed across resumptions of this run.
+**Target v1 remains unresolved. Research active.** New authorized eight-hour window observed at **2026-11-18 14:15:50 UTC**, fixed deadline **2026-11-18 22:15:50 UTC** (15:15:50–23:15:50 Europe/Zurich). This explicit new eight-hour budget governs the conflicting generic four-hour wording. The deadline remains fixed across resumptions of this run.
 
-## Repository and exact contract
+## Recovered state and current action
 
-- `lukasniebel/nonlocal_kinetic_KrylovSafonov` is the sole connected match
-  and is named by its original launch. Branch `main`, upstream `origin/main`.
-  Ordinary commits and non-force pushes of task-owned changes are authorized.
-- Starting head `80892999d77bab892ae27066df7dc2370a22041e`, complete tree `d963ca63197595b31bc0788126fd150c4d2cf84d`,
-  8,012 initial leaves. The fresh sparse checkout verified the exact commit,
-  every tree object and its initially clean index. Prior versions of the
-  [checkpoint and overview](research/2026-11-18-morning-continuation/inherited/) retain their original bytes.
-- Base for this checkpoint is `ab2696e6ea7b8c5aa4de59ed62710e3e7ac71099`.
-  Publication records and externally verified head are reported separately.
-- Authority `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`.
-  The full marked block below agrees byte-for-byte with
-  `docs/research/TARGET.md` and the previous checkpoint.
-- For every fixed tuple, find an exponent and constant valid for every
-  admissible kernel and bounded classical solution. A disproof must defeat
-  every positive exponent and finite constant at one fixed tuple.
-  Preserve the Euclidean metric, paired PV, full receiving tails, actual
-  classical hypotheses, true exits, laws, observation times and order of limits.
+Repository `lukasniebel/nonlocal_kinetic_KrylovSafonov`, the sole connected name match and repository in the original launch; the current user supplied `kinetic_krzlovSafonov`. Branch `main`, upstream `origin/main`, verified starting head `9a9cb4ac2eaa2b0860680c54e1589aa3c5a7866d`, complete tree `fe6e455addc1f6a6a5b1d3774983b41c18676264`. No prior local work was present. Direct Git HTTPS requires unavailable CLI credentials; the authorized GitHub connector works. A local sparse working copy preserves the complete original index and verified tree objects; selected blobs are materialized on demand. Ordinary task-owned commits and non-force publication are authorized. Current edits are initially local and uncommitted.
 
-## Results, open boundaries and next action
+Exact target authority: `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, matching `docs/research/TARGET.md` and the marked block retained below. Original checkpoint, README and index are preserved in `research/2026-11-18-afternoon-continuation/inherited/`.
 
-The [dated source index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) gives the exact proof and corresponding review versions.
+The proof obligation is a positive Euclidean exponent and finite uniform constant at every fixed structural tuple; a disproof must defeat every positive exponent at one fixed tuple. Keep paired principal values, increment evenness distinct from source–receiver symmetry, full exterior receiving tails, classical-solution admissibility, genuine marked laws and individual observation clocks.
 
-- **Exact original hypotheses at small orders.** ASH29 proves the original Euclidean Hölder estimate in every dimension for \(\sigma\le c_d(\lambda/\Lambda)^2\), with exponent \(c'_d(\lambda/\Lambda)^2\sigma/(1+\sigma)\). LSH29 proves a range and exponent linear in \(\lambda/\Lambda\) in dimension one. Independent checks cover the original source and exterior tails, fixed-exponent sharp blowup, separate stopped costs and the order dependence. [Full proof](research/2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md) · [Review](research/2026-11-18-morning-continuation/audits/audit_all_dimension_small_order_original_holder.md) · [One-dimensional proof](research/2026-11-18-morning-continuation/notes/native_one_dimensional_small_order_holder.md) · [Quantitative scalar exponent](research/2026-11-18-morning-continuation/notes/root_quantitative_low_order_and_partial_spatial_regularity.md)
-- **The full interception argument.** A first true tag produces smooth full-dimensional velocities with a common initial time distribution. For small \(\sigma\), \(|x|^{-(d-1/2)}\) is superharmonic for every original frozen row. Thus the actual future spatial potential stays uniformly bounded on the scale of its free flight. A full-vector shell average in Fourier space gives large overlap of the second-tag *entire spatial intercept*, with exactly matched postvelocity. Summing disjoint first and second records yields mass \(\gtrsim_d(\lambda/\Lambda)^2\) at an exponentially short clock lag. The proof compares two own-stop budgets without a coadapted joining. [Preparation](research/2026-11-18-morning-continuation/notes/native_riesz_forecast_contraction_broad_first_cohorts.md) · [Common sublaw and contradiction](research/2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md) · [Marginal upper budgets](research/2026-11-18-morning-continuation/notes/native_marginal_anchor_barriers_asynchronous_path_ranges.md)
-- **Other results.** DPC29, KTV29 and XLP29 give all-order proper coefficient classes. KFR29 proves a Hausdorff lower bound for the true scalar free phase with ordinary time integrated out. FHP29 bounds the exceptional external horizons. Actual one-dimensional transverse crossings force large jump work under the crossing law. [Regular patches](research/2026-11-18-morning-continuation/notes/receiver_mean_frequency_kinetic_patches_classical_holder.md) · [Exchange defects](research/2026-11-18-morning-continuation/notes/root_kinetic_tube_volume_exchange_defect_holder.md) · [Furstenberg estimate](research/2026-11-18-morning-continuation/notes/root_discretized_furstenberg_true_kinetic_phase_dimension.md) · [Singular horizons](research/2026-11-18-morning-continuation/notes/reviewer_frostman_external_horizon_projection_densities.md) · [True crossing trace](research/2026-11-18-morning-continuation/notes/geometry_transverse_secants_and_native_crossing_trace.md)
-- **Next executable comparison.** At an intermediate order, start from the two marked cohorts sharing the full label \((X_t-tV_t,V_t)\). Compare their true continuations at a common physical clock and test for a positive common measure, including the original future marks. Alternatively replace the superharmonic Riesz bound by an ordinary-time energy estimate and quantify the remaining sharp-clock lower gain. Neither consequence currently follows for arbitrary contrast and order. [Exact use of small order](research/2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md) · [Sampling obstruction](research/2026-11-18-morning-continuation/notes/geometry_actual_curvature_work_sampling_calibration.md) · [Open obligations](docs/research/OPEN_PROBLEMS.md)
+The inherited record establishes small-order full-kernel ranges, near-order-two and small-contrast ranges; its current bottleneck is unrestricted intermediate orders. Before relying on an inherited theorem, inspect its precise proof and matching audit. The latest complete small-order proof and review are `research/2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md` and its matching audit. The present first action is to examine whether the full-intercept marked overlap can be upgraded to a common physical clock or its order-dependent forecast energy bound replaced. Parallel derivations and version-specific audits will be recorded in the afternoon directory.
+
+## Current mathematical milestone
+
+Observed clock: 2026-11-18 14:27:19 UTC, elapsed 00:11:29. Research remains active; the fixed deadline is unchanged.
+
+DCO30 is a new checked auxiliary theorem: for one pair of genuine marked record measures with identical full intercept/velocity labels, a finite-tree subcoupling simultaneously maximizes every nested time-cell agreement. The original two separate nonnegative marginal slacks bound the sum of these overlaps over order 1/alpha resolutions, uniformly in the sharp exponent. Source and separate root audit are linked in `research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md`. This does not establish any native lower series.
+
+**Next action:** derive a uniform nonsummable lower bound for the actual nested clock overlaps of one marked experiment. Parallel tasks investigate scalar genuine-crossing trace payment and whether a large retained prepared spatial component has sufficient energy after arbitrary-row focusing. A positive full-time meet would suffice but is stronger than needed. Existing geometric power lower bounds have summable dyadic series and do not close the contradiction.
+
+The full prepared-population Riesz extension has a new high-contrast countertest under development; it is an auxiliary method obstruction, not a classical target counterexample. Root owns checkpoint/navigation/publication; three named mathematical workers are active on clock communication, scalar crossings and forecast energy. All work is stored under the afternoon directory, and inherited sources remain frozen.
 
 ## Exact target (verbatim)
 

@@ -5,10 +5,12 @@
 | File | Contents |
 |---|---|
 | [Checkpoint](checkpoint.md) | Exact target, research clock and next mathematical action |
-| [Current source index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | Proofs, independent reviews and their immutable versions |
+| [Current source index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md) | Current proofs, reviews and the preceding source index |
 | [Historical index](research/2026-11-17-evening-continuation/SOURCE_INDEX.md) | Earlier classical and entropy results |
 | [Summary](SUMMARY.md), [current state](docs/research/CURRENT_STATE.md) | Investigation history and dependencies |
 | [Approaches](docs/research/APPROACHES.md), [open problems](docs/research/OPEN_PROBLEMS.md) | Prior attempts and unresolved implications |
+
+**Afternoon advance: a stronger clock criterion.** A single coupling of genuine marked records now pays the sum of their overlaps over nested time resolutions. Any uniform nonsummable lower series would close the sharp-profile contradiction, even without a positive exact common-time meet. That lower series remains unproved. [Proof and independent reconstruction](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md)
 
 **New full-kernel theorem.** Write \(\sigma=2s\), \(\theta=\lambda/\Lambda\). In every dimension the original estimate holds for \(\sigma\le c_d\theta^2\), with Euclidean exponent \(c'_d\theta^2\sigma/(1+\sigma)\). In one dimension the same result holds with \(\theta\) in place of \(\theta^2\). The multidimensional proof uses a true first jump to spread the velocities and a second to match the entire spatial intercept and velocity. The constants \(c_d,c'_d>0\) are dimensional and are not numerically optimized. [Full proof](research/2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md) · [Review](research/2026-11-18-morning-continuation/audits/audit_all_dimension_small_order_original_holder.md) · [Riesz and first-mark derivation](research/2026-11-18-morning-continuation/notes/native_riesz_forecast_contraction_broad_first_cohorts.md) · [Sharper scalar range](research/2026-11-18-morning-continuation/notes/native_one_dimensional_small_order_holder.md) · [Review](research/2026-11-18-morning-continuation/audits/audit_entropy_quantitative_low_order_and_partial_spatial_regularity.md)
 

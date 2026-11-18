@@ -1,3 +1,21 @@
+# Afternoon continuation, 18 November 2026
+
+The exact unrestricted target remains unresolved. DCO30 proves a stronger genuine-record clock budget: the whole dyadic sum is bounded uniformly in the sharp exponent. A uniform nonsummable lower series is the new explicit open gate. [Current source index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md)
+
+FILE: research/2026-11-18-afternoon-continuation/notes/communication_dyadic_clock_overlap_budget.md
+SOURCE_HASH: 1876859cd15bda6de1fd77c91fd9cb5f4a83778b
+SUMMARY: CHECKED auxiliary theorem, with separate root review. A finite-tree subcoupling maximizes every nested clock-cell agreement; the original own-stop costs bound their full truncated dyadic sum. Genuine rounded continuations yield close phases at a common clock.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact sharp profile and MAP29 marginal slacks. No native nonsummable lower series or exact common-clock phase meet is proved.
+READ_NEXT: Sections 2–3 for the new coupling/sum; section 5 for the exact closure criterion.
+
+FILE: research/2026-11-18-afternoon-continuation/audits/root_audit_dyadic_clock_overlap_budget.md
+SOURCE_HASH: b46601b0572591fd953fb4393f7ff6ebde2300d2
+SUMMARY: NO_GAP_FOUND in the written root reconstruction of DCO30 v1. Finite-tree minima, measurability, fixed-order alpha-uniform clock comparison, rounded stopping and limiting numerical sum were checked. No formal verification or original-target resolution.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited blowup and genuine-law construction remain cited dependencies; native lower overlaps remain open.
+READ_NEXT: Final paragraph states the next executable mathematical obligation.
+
+## Inherited morning state
+
 # 18 November 2026 continuation
 
 The exact original estimate now holds for sufficiently small orders in every dimension and at every fixed ellipticity contrast. The new proof gives a dimensional ratio-dependent range and a positive exponent. Intermediate orders at unrestricted contrast remain open. [Overview](README.md) · [Checkpoint](checkpoint.md) · [Proof and review index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
