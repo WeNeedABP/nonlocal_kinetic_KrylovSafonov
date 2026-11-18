@@ -1,6 +1,6 @@
 # 18 November 2026 continuation
 
-The unrestricted target remains open. The new critical-volume coefficient theorem first evolves with the actual rough row. The all-contrast forecast comparison uses exactly the same stopped compact paths as the summable mark bound and forces a quantified late cost. Curved scalar-phase theorems provide another positive class. [Overview](../../README.md) · [Checkpoint](../../checkpoint.md) · [Proof and review index](../../research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
+The all-contrast classical estimate now applies when only the velocity-exchange defect is controlled on critical phase sets. Actual scalar zero-lag crossings and a cap-pressure inequality preserve further information for the unrestricted problem, which remains open. [Overview](../../README.md) · [Checkpoint](../../checkpoint.md) · [Proof and review index](../../research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
 
 ## Previous window, historical record
 
