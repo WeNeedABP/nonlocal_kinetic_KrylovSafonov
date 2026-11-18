@@ -1,6 +1,48 @@
 # COM-SFI30-A1 — Review of the homogeneous intrinsic-complexity construction
 
-Date: 2026-11-18. Reviewer: `/root/communication`. Review version 2.
+Date: 2026-11-18. Reviewer: `/root/communication`. Review version 3.
+
+## Final exact-selector correction
+
+The authoritative corrected source is SFI30 v3,
+`1744163b4e499fb4534182780e6b8bd007e0935a`, using VHC30 v4
+`de5789506a5626b469f09ccf44da39394e3f965b`.
+I compared both complete corrected diffs and reopened authoritative
+CPB v2 `9c264371414cff9e6206dfe9c9abb6c36147c00d` in full.
+CPB1 fixes `psi(s)=s/sqrt(1+s^2)`, not tanh. The earlier source
+and my earlier review incorrectly identified the tanh variant as
+that EXACT saved law. That identification is withdrawn; the old
+variant's analytic proof remains valid. The corrected source uses
+the actual rational psi in every row and native-clock formula.
+
+This is a complete repair, not an assertion that the two physical
+laws coincide. The original scalar coefficient and homogeneous
+equation do not depend on the smoothing function. For the actual
+psi, `psi'=(1+s^2)^(-3/2)` is positive and at most one, so every
+global low/high-mode derivative estimate is unchanged. The exact
+identity
+`x-x^2/sqrt(1+x^2)=x/[sqrt(1+x^2)(sqrt(1+x^2)+x)]<=1`
+for x>=0 preserves the full regularizer debit and lambda/4 clock.
+For tau=31/32, `psi(S)>=tau` exactly when
+`S>=tau/sqrt(1-tau^2)`. Increasing the structural C_* before the
+frequency choices therefore restores every robust phase-sign bound.
+Subsequently increasing n_* pays the correspondingly larger summed
+forcing/inverse error; the recursive ratio conditions remain feasible.
+
+The corrected continuous row has the same ellipticity interval and
+is realized by its OWN full-mark interlacing limit. RSP and PMG are
+uniform for every actual row in that interval. Their phase-refresh,
+per-time Gram and intrinsic nuclear estimates therefore apply anew
+to this law; no occupation transfer from the tanh law is used.
+No part of this argument requires exponential selector saturation.
+
+**Verdict for corrected SFI30 v3: NO_GAP_FOUND, including the
+exact saved CPB selector.** The earlier review bytes are preserved
+as `dd68f1e82ed707d5d41222f9b8b4e6ff659a8b7b`.
+The detailed historical variant review follows. Its old exact-law
+wording is superseded by this explicit correction.
+
+## Historical v1--v2 variant review
 
 **Verdict: NO_GAP_FOUND in SFI30's stated auxiliary theorem.**
 

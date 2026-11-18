@@ -3849,3 +3849,147 @@ SUMMARY: Updated concise overview and fifteenth active checkpoint, preserving ex
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target remains open.
 READ_NEXT: Surviving anchored moderate-risk current and normal trace obligations.
 
+
+
+## 2026-11-18, final afternoon checkpoint — authorized window ended
+
+Boundary observed 2026-11-18 22:15:55 UTC; measured start-to-boundary elapsed 28805 seconds, with fixed window 14:15:50–22:15:50 UTC. The exact unrestricted target is OPEN. Final preservation follows the research boundary. CCF records the inherited exact color-covariance continuation; CFR pays color-to-clipped-field replacement for the actual RPG/Shannon test, including fixed power age weights, with all full marks and the original common-fold law. The signed field-row flux and complete native/copy comparison remain open. Current SFI/VHC correct the saved selector from tanh to the actual rational psi and retain all conclusions on the reconstructed actual law; prior exact-law identification claims are explicitly superseded. Positive occupation theorems, full-future SFI method obstruction, normal trace gates, exact target, all audits and source versions are preserved. No background continuation is claimed.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_actual_color_covariance_flux_continuation.md`
+SOURCE_HASH: `68639ec03b7e9e0ecced1bcc2773c99cc42992da`
+SUMMARY: CHECKED applicability map for the inherited actual conditional color-rate covariance. Exact frozen common-row reserve, signed paired flux, true receiving-height correction and Gaussian copy remain separate; no coercivity claim.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_actual_color_covariance_flux.md`
+SOURCE_HASH: `94fc75044f527d24e97b9c0aa80f16824c54bf96`
+SUMMARY: Complete FCS source reopened; Euler/common-row split, paired sign, true first-variation normalization, height correction and copy factor checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_color_to_clipped_field_covariance_flux.md`
+SOURCE_HASH: `845f44e26787c284381c9983307fbe3cd764dceb`
+SUMMARY: CHECKED actual color-to-clipped-field covariance replacement. Full bounded-test estimate and exact unbounded Shannon extension for the real RPG observation; FAL/CPB fidelity pays the retained time/age replacement error after the classical-first limit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_review_color_to_clipped_field_flux.md`
+SOURCE_HASH: `185aec532c90ec73b8c4136ec14fedf8b0f657bc`
+SUMMARY: Actual CPB11/12 and RPG12-14 reopened; true senders, full stable radial integral, anisotropic scales, unbounded log-test increments and vanishing alpha limit checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/root_review_shannon_color_field_replacement.md`
+SOURCE_HASH: `f766f855cbcda8b7dc6853e65c5a8486fd611803`
+SUMMARY: Exact covariance identity, actual seeded derivative/shift bounds, complete paired mark estimate and original-law limit checked. The resulting field-row flux and full native/copy comparison remain unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_source_zero_future_intrinsic_radial_complexity.md`
+SOURCE_HASH: `1744163b4e499fb4534182780e6b8bd007e0935a`
+SUMMARY: CHECKED exact-CPB selector correction: psi(s)=s/sqrt(1+s²). The source-zero actual-future intrinsic complexity obstruction persists with structural constants; prior tanh versions were valid variants but incorrectly identified as the exact saved law.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_homogeneous_future_selected_remainder_obstruction.md`
+SOURCE_HASH: `de5789506a5626b469f09ccf44da39394e3f965b`
+SUMMARY: CHECKED exact saved rational selector, with the source-zero original equation, actual selected law and divergent canonical remainder preserved. Earlier tanh-law identification corrected explicitly.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_review_source_zero_intrinsic_complexity.md`
+SOURCE_HASH: `f9747e38bc64dfb3ee3b03c309a1f96ef15cc3ea`
+SUMMARY: Exact CPB source and corrected selector reopened; coercivity, Lipschitz bound, finite saturation threshold, actual-law realization and uniform marked Gram transfer checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_review_homogeneous_future_remainder_obstruction.md`
+SOURCE_HASH: `c01e8c67c155938aa18c406be340c7dd7e0d3cee`
+SUMMARY: Corrected rational selector and compact derivative lower bound checked on the actual new process; no transfer from the former tanh law.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_source_zero_intrinsic_radial_complexity.md`
+SOURCE_HASH: `9330ec2047dd8ccb5474cf7db18c401f24c84fa2`
+SUMMARY: Exact CPB selector, original source-zero equation, robust columns and per-time intrinsic complexity argument independently rechecked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/root_final_selector_and_weighted_replacement_audit.md`
+SOURCE_HASH: `2e8a354c3b7f103f6e3801df76ee55b3b812c3fb`
+SUMMARY: Explicitly corrects prior exact-selector provenance claims and reconstructs all affected estimates on the corrected actual law. Also pays CFR replacement under every fixed power age weight; no full-current estimate follows.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/forecast_actual_color_covariance_flux_continuation_v1.md`
+SOURCE_HASH: `a0b1bc0a585a0923ffb9322b58b4995cf122f407`
+SUMMARY: Exact prior frozen version preserved; current source and its explicit scope govern.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/forecast_actual_color_covariance_flux_continuation_v2.md`
+SOURCE_HASH: `5db61b5374d8a498055937b72a4774ac9883522c`
+SUMMARY: Exact prior frozen version preserved; current source and its explicit scope govern.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/communication_color_to_clipped_field_covariance_flux_v1.md`
+SOURCE_HASH: `220859aa9d4dc6602483226e8cc7a967a6904437`
+SUMMARY: Exact prior frozen version preserved; current source and its explicit scope govern.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/forecast_review_color_to_clipped_field_flux_v1.md`
+SOURCE_HASH: `26731c74d66000082f38a22ab5df37c095062f9f`
+SUMMARY: Exact prior frozen version preserved; current source and its explicit scope govern.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/forecast_source_zero_future_intrinsic_radial_complexity_v2.md`
+SOURCE_HASH: `2ee67a41ec2b43a6f49b7941942b8e35a7b66b5f`
+SUMMARY: Exact prior frozen version preserved; current source and its explicit scope govern.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/forecast_homogeneous_future_selected_remainder_obstruction_v3.md`
+SOURCE_HASH: `1c5835786ec57593809b6c46d7502da8fe4a7962`
+SUMMARY: Exact prior frozen version preserved; current source and its explicit scope govern.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/communication_review_source_zero_intrinsic_complexity_v2.md`
+SOURCE_HASH: `dd68f1e82ed707d5d41222f9b8b4e6ff659a8b7b`
+SUMMARY: Exact prior frozen version preserved; current source and its explicit scope govern.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/communication_review_homogeneous_future_remainder_obstruction_v1.md`
+SOURCE_HASH: `2e2501b04b177c39c429fc3f5e0033cbc2b4b0c8`
+SUMMARY: Exact prior frozen version preserved; current source and its explicit scope govern.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/scalar_review_source_zero_intrinsic_radial_complexity_v1.md`
+SOURCE_HASH: `9414e6c1dc31a4a5d1a96dfbc45ee71abe7f5517`
+SUMMARY: Exact prior frozen version preserved; current source and its explicit scope govern.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original common-fold law and exact declared limits; field-row covariance, OM0 and normal trace remain open.
+READ_NEXT: Actual Shannon replacement and complete unpaid covariance/native ledger.
+
+FILE: `README.md`
+SOURCE_HASH: `c2632b99f81171a89d19199c787d031a415f3bcd`
+SUMMARY: Final overview/checkpoint/index after the fixed eight-hour research window; complete target preserved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact target remains open.
+READ_NEXT: Outcome, actual boundary and next executable color-sensitive estimate.
+
+FILE: `checkpoint.md`
+SOURCE_HASH: `fc93d1e17de52b18d78457264c7987b40bae6c82`
+SUMMARY: Final overview/checkpoint/index after the fixed eight-hour research window; complete target preserved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact target remains open.
+READ_NEXT: Outcome, actual boundary and next executable color-sensitive estimate.
+
+FILE: `research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md`
+SOURCE_HASH: `03d6dfbccb59e4f26845fde9d7c462ac4ff9e8ad`
+SUMMARY: Final overview/checkpoint/index after the fixed eight-hour research window; complete target preserved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact target remains open.
+READ_NEXT: Outcome, actual boundary and next executable color-sensitive estimate.
+

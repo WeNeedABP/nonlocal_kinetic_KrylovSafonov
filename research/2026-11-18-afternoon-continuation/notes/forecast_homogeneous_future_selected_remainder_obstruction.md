@@ -1,6 +1,6 @@
 # VHC30 — Exact homogeneous future equation with a divergent selected remainder
 
-**18 November 2026, v3. Status: proved one-color auxiliary calibration;
+**18 November 2026, v4. Status: proved one-color auxiliary calibration;
 independent audit requested.**
 
 This strengthens FTM's stationary small-source calibration in one
@@ -23,9 +23,20 @@ GMR30 fe2c365ba0b30b0a3c7dbbf0ee457f969ed67447;
 LVO30 a8109ded0588cddb0ccd0b7205248b1bae4ef728.
 Versions 1 and 2 are preserved as 4c8d0a2474046f66a45f2fb35c4154ad5fe50b20
 and b753a0082d5fb4cecbf77f9199d9621ef6523720.
-This version restores the saved CPB time profile
-\(\varepsilon(t)=\alpha^2/(1+t)^2\); the fixed-strip estimates
-are unchanged up to structural constants.
+Version 3 is preserved as 1c5835786ec57593809b6c46d7502da8fe4a7962.
+It used tanh with the correct time profile, a valid selector variant,
+but incorrectly identified that smoothing function as the saved CPB law.
+This version corrects the actual smoothing function to the exact CPB1
+in CPB v2, blob 9c264371414cff9e6206dfe9c9abb6c36147c00d:
+\[
+ \psi(s)=\frac{s}{\sqrt{1+s^2}},\qquad
+ \varepsilon(t)=\frac{\alpha^2}{(1+t)^2}.
+\]
+The proof uses only odd monotonicity, \(0<\psi'(s)=(1+s^2)^{-3/2}\le1\),
+\(s\psi(s)\ge |s|-1\), a positive derivative lower bound on fixed
+bounded intervals, and saturation at a fixed finite argument.
+All these hold for this exact function. No exponential rate of
+saturation is used; all conclusions persist with structural constants.
 The real-mark phase-arc lemma in Section 4 was derived independently
 by /root/communication; its complete proof is included here.
 
@@ -148,7 +159,7 @@ Let \(r_0(w)=\min(w^2,1)\) and
 \(\varepsilon(t)=\alpha^2/(1+t)^2\), and use the saved smooth CPB selector
 \[
  q_n(t,v,w)=m-\frac{\Lambda}{2}
-      \tanh\!\left(\frac{\delta_w^2H_n(t,v)}
+      \psi\!\left(\frac{\delta_w^2H_n(t,v)}
                               {\varepsilon(t) r_0(w)}\right).
                                                                \tag{11}
 \]
@@ -159,14 +170,14 @@ Since the ORIGINAL row (7) is in \([\lambda,\Lambda]\),
 \[
  (T+L_{q_n})H_n
   =\frac12\int\delta_w^2H_n
-             \left[m-k_n-\frac{\Lambda}{2}\tanh
+             \left[m-k_n-\frac{\Lambda}{2}\psi
                     \left(\frac{\delta_w^2H_n}{\varepsilon(t)r_0(w)}\right)
              \right]\nu_\sigma(dw)
   \le-\frac{\lambda}{4}A_{H_n}+C_{\rm reg}\alpha^2,              \tag{12}
 \]
 where one may take
 \(C_{\rm reg}=(\Lambda/4)\int r_0(w)\nu_\sigma(dw)<\infty\).
-This uses \(s\tanh s\ge |s|-1\),
+This uses \(s\psi(s)\ge |s|-1\),
 \(|m-k_n|\le(\Lambda-\lambda)/2\), and
 \(\varepsilon(t)\le\alpha^2\).
 
@@ -251,7 +262,7 @@ are independent of \(n,\alpha\).
 The actual angular limit of (11) is
 \[
  q_{{\rm ang},n}(t,v)
-    =m-\frac{\Lambda}{2}\tanh\left(\frac{(1+t)^2\partial_{vv}H_n}{\alpha^2}\right).
+    =m-\frac{\Lambda}{2}\psi\left(\frac{(1+t)^2\partial_{vv}H_n}{\alpha^2}\right).
 \]
 For \(v\in J\), its argument is
 \[
@@ -270,7 +281,7 @@ Equations (3)–(5) give, uniformly for \(C_0/n\le |w|\le c_1\),
 Both arguments stay in a fixed bounded interval. Choose the fixed
 \(c_1\) small, \(C_0\) large, and then \(n\) large, so that the error
 inside the brackets in (16) is less than \(1/(4c_\sigma)\).
-The extra factor \((1+t)^2\) stays between one and four. Tanh has a fixed positive
+The extra factor \((1+t)^2\) stays between one and four. \(\psi\) has a fixed positive
 derivative lower bound on this bounded interval.
 
 It follows that the actual error \(e_n=q_n-q_{{\rm ang},n}\) has

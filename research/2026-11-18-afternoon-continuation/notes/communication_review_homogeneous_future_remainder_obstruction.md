@@ -1,6 +1,39 @@
 # COM-VHC30-A1 — Review of the exact homogeneous future calibration
 
-Date: 2026-11-18. Reviewer: `/root/communication`.
+Date: 2026-11-18. Reviewer: `/root/communication`. Review version 2.
+
+## Final exact-selector correction
+
+The authoritative corrected source is VHC30 v4,
+`de5789506a5626b469f09ccf44da39394e3f965b`.
+I compared its entire diff against the previously reviewed v3 and
+reopened CPB v2 `9c264371414cff9e6206dfe9c9abb6c36147c00d` in full.
+CPB1 fixes `psi(s)=s/sqrt(1+s^2)`, not tanh. Therefore the old
+review's identification of the tanh row with the EXACT saved CPB
+row is withdrawn; its analytic proof remains valid for that variant.
+Version 4 makes the actual row, clock integral and angular reference
+use this exact rational psi, with the same saved epsilon(t).
+
+The repair is mathematically complete. The exact derivative is
+`psi'(s)=(1+s^2)^(-3/2)`, hence psi is odd, increasing and
+1-Lipschitz, with positive derivative lower bound on every fixed
+bounded interval. For x=|s|,
+`x-x^2/sqrt(1+x^2)=x/[sqrt(1+x^2)(sqrt(1+x^2)+x)]<=1`,
+so the complete native clock inequality is unchanged. The true
+angular and finite-mark arguments remain in the same fixed interval;
+their nonzero separation therefore gives the same structural signed
+remainder lower bound using the displayed derivative. All full-mark,
+Fourier-inverse, initial-law and phase-refresh estimates are unchanged.
+The latter are uniform over every actual even row in the same bounds,
+so no transfer of occupation from the old tanh law is being made.
+
+**Verdict for the corrected VHC30 v4 exact-CPB theorem: NO_GAP_FOUND.**
+The earlier review bytes are preserved as
+`2e2501b04b177c39c429fc3f5e0033cbc2b4b0c8`.
+The detailed historical variant calculation follows, with its old
+exact-law identification understood only as corrected above.
+
+## Historical v3 variant calculation
 
 **Verdict: NO_GAP_FOUND in VHC30 v3's declared one-color,
 canonical-reference obstruction.**

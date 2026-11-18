@@ -1,6 +1,6 @@
 # SFI30 — Source-zero future fields with intrinsic selected-law radial complexity
 
-**18 November 2026, v2. Status: complete auxiliary theorem; independent
+**18 November 2026, v3. Status: complete auxiliary theorem; independent
 audit requested.**
 
 This combines the exact homogeneous future construction of VHC,
@@ -17,22 +17,37 @@ occupation. This is an obstruction to deriving that particular
 intrinsic coefficient budget from the listed one-color hypotheses,
 not a counterexample to the unrestricted Holder target.
 
-Sources: VHC30 v3 1c5835786ec57593809b6c46d7502da8fe4a7962;
+Sources: VHC30 v4 de5789506a5626b469f09ccf44da39394e3f965b;
 HSX30 c6898e71fe80970d1a7b543641127421af7fdae3;
 SAR30 8cc1992a150418414842b15addabd6b91b76966a and independent
 audit f043a1878656cd565cda9e1b0a2abd7c08f66eb0;
 RSP30 v3 3981eb7e5e3cf4273c845b1ce9ba6d405eae1881;
 PMG30 v2 9fee6962ccaf2e9264a0d6c44c5f846420d67a7e;
-VHC30 independent audit 2e2501b04b177c39c429fc3f5e0033cbc2b4b0c8;
+VHC30 prior-variant audit 2e2501b04b177c39c429fc3f5e0033cbc2b4b0c8;
 GMR30 fe2c365ba0b30b0a3c7dbbf0ee457f969ed67447.
 The target-time Gram/nuclear argument was developed jointly with
 /root/repository_identity; /root/communication supplies RSP's
 exact actual-mark input. /root identified the correct CPB time
 profile and the high-mode derivative summation check.
 Version 1 is preserved as b8ba0625d976598ec81c75a10d56182598c2826a.
-This version adds the completed PMG/source audit citations and makes
-the harmless final frequency rescaling explicit; the theorem and
-all estimates are unchanged.
+Version 2 is preserved as 2ee67a41ec2b43a6f49b7941942b8e35a7b66b5f.
+It used tanh with the correct time profile, a valid selector variant,
+but incorrectly called that smoothing function the saved CPB selector.
+This version uses the EXACT CPB1 function from CPB v2,
+blob 9c264371414cff9e6206dfe9c9abb6c36147c00d:
+\[
+ \psi(s)=s/\sqrt{1+s^2}.
+\]
+It is odd, increasing, and 1-Lipschitz, satisfies
+\(s\psi(s)\ge |s|-1\), and has positive derivative
+\((1+s^2)^{-3/2}\) on every fixed bounded interval.
+For \(\tau=31/32\), saturation \(\psi(S)\ge\tau\) holds when
+\(S\ge\tau/\sqrt{1-\tau^2}\); enlarge the structural \(C_*\)
+accordingly. These are every property of the smoothing function used
+below. No exponential saturation rate is used. All theorem estimates
+and quantifiers persist with structural constants; the actual selected
+law is now exactly the saved CPB law. The unchanged inverse construction,
+frequency rescaling, and actual-mark Gram proof retain their earlier audits.
 
 ## 1. The exact theorem and its quantifiers
 
@@ -49,7 +64,7 @@ small \(\alpha>0\), the construction below gives:
 * its actual selected row
 \[
  q_N(t,v,w)=m-\frac{\Lambda}{2}
-   \tanh\left(\frac{\delta_w^2H_N(t,v)}
+   \psi\left(\frac{\delta_w^2H_N(t,v)}
         {\varepsilon(t)r_0(w)}\right),\qquad
  m=(\lambda+\Lambda)/2,\quad
  \varepsilon(t)=\frac{\alpha^2}{(1+t)^2},\quad
@@ -178,13 +193,13 @@ with the ORIGINAL row (11) is
 \[
  (T+L_{q_N})H_N
  =\frac12\int\delta_w^2H_N
-    \left[m-k_N-\frac{\Lambda}{2}\tanh
+    \left[m-k_N-\frac{\Lambda}{2}\psi
                  \left(\frac{\delta_w^2H_N}{\varepsilon(t)r_0(w)}\right)
     \right]\nu_\sigma(dw)
  \le-\frac{\lambda}{4}A_{H_N}+C_{\rm reg}\alpha^2 .        \tag{12}
 \]
 Here \(C_{\rm reg}=(\Lambda/4)\int r_0\nu_\sigma\) is sufficient,
-because \(s\tanh s\ge|s|-1\), \(|m-k_N|\le(\Lambda-\lambda)/2\),
+because \(s\psi(s)\ge|s|-1\), \(|m-k_N|\le(\Lambda-\lambda)/2\),
 and \(\varepsilon(t)\le\alpha^2\).
 
 Define \(K_N=C_{\rm reg}\alpha^2-TH_N-L_{q_N}H_N\).
@@ -235,7 +250,7 @@ For \(w\in I_j\), the own mode has magnitude at least
  \frac{4c_j}{c_\sigma}\frac{K/L_0^2}{1-K/L_0^2}.
 \]
 Fix \(C_*\) large enough to dominate the bounded slow-mode term
-and make the remaining tanh value at least
+and make the remaining \(\psi\) value at least
 \(\tau=31/32\). Then choose \(n_*\) large enough that the summed
 error in (14) is harmless. Uniformly in \(N,t\le1\),
 \[
@@ -257,7 +272,7 @@ For \(l>j\), instead use
  \le4\|h_{n_l}'\|_\infty/w^2\le C n_j^2/n_l\).
 The two sums are bounded by \(C c_jn_j\) using (8).
 The slow mode and the factor \((1+t)^2\) are bounded.
-Tanh is 1-Lipschitz. This proof does NOT sum the nonsummable
+\(\psi\) is 1-Lipschitz. This proof does NOT sum the nonsummable
 third-derivative approximation errors over all higher modes.
 
 ## 5. Target-time actual innovations, without stationarity
