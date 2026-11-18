@@ -17,7 +17,7 @@ Initial head was `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`. A concurrent main c
 
 ## Current bottleneck and next action
 
-The original-law gates **PES15/CRV11** (or NLA11) have paid common true-logit tests, faces, receipts and raw replacement; their actual-history spatial covariance sign remains open. SHC/UCC now exclude a universal instantaneous Shannon closure from all the stated paid concave native corrections. The separate **SMF25/SMF35** true-position cofactor construction closes its smooth globally unique-minimizer comparison at one fixed spatial radius. **GPU31** proves that this uniqueness is an extra convexity premise, and identifies the exact noncontact receiving defect of completed gaps. A valid continuation must pay that defect using the original source, or retain common mass on a true-contact current; **JMA2--5** identify the Maxwell source/interface terms. RBA's Sobolev bridge is still off-law. None of these audited auxiliaries extends the unrestricted theorem range yet.
+The unrestricted target remains OPEN. **PES15/CRV11** retain the original-law actual-history covariance sign as the sufficient entropy gate. **FGP9--11** now supply a genuine finite-grid true-source comparison law without unique proximal minimizers; **PRM6--10** pay literal first records and their metric errors, retaining the actual physical lag and rare receiving-height normalization. The next concrete task is a source-sensitive clock/height comparison or simultaneous center communication on those SAME laws, with all real exits. The separate Gaussian **SMF25/35** current still lacks a valid nonunique/off-contact passage. **CML/PZG** show why contact summaries and velocity-gap reserves alone cannot fill that gap; **STP** extracts a real off-contact restriction. **HCO/HCA** delimit the direct local Gaussian proof transfer. None of these auxiliaries enlarges the unrestricted proved ranges.
 
 ## Second milestone: common-law current and actual entropy
 
@@ -197,6 +197,25 @@ The twelfth milestone was verified published as `cc507625c81a4651220c293c4192a27
 | NCB31 | [Proof](notes/native_powered_cap_clock_parameter_balance.md) | [Audit](audits/root_audit_powered_cap_clock_parameter_balance.md), NO_GAP_FOUND at declared scope | Failure of specified available cap certificate, not an actual-loss lower bound |
 | NCE31 | [Proof](notes/native_shrinking_annulus_history_entropy_calibration.md) | [Audit](audits/alternative_audit_shrinking_annulus_history_entropy.md), NO_GAP_FOUND at declared scope | Actual short annulus row-entropy obstruction; fixed-age score current still vanishes |
 | NDH31 | [Proof](notes/native_actual_tagged_grid_history_diagnostic.md) | [Audit](audits/communication_audit_actual_tagged_grid_history.md), NO_GAP_FOUND at declared scope | Finite-state adjoint/fold ledger and underresolved sampled entropy, no continuum claim |
+
+## Fourteenth milestone: true-source policies, noncontact defects and exact clock costs
+
+Milestone thirteen was verified published as `ec9b701ce764bbfc6518926cdd9107e23d49e568`. Work through **2026-11-18 22:08:35 UTC**, 6 hours 48 minutes 44 seconds into the fixed window. Research continues.
+
+| Claim | Source | Review | Exact scope or remaining obligation |
+|---|---|---|---|
+| CML31 | [Proof](notes/communication_complementary_maxwell_contact_ledger_obstruction.md) | [Audit](audits/native_audit_complementary_maxwell_contact_ledgers.md), NO_GAP_FOUND at declared scope | Complementary contact summaries do not pay completed spatial gaps; full off-contact PDE fails in the example |
+| TML31 v2 | [Proof](notes/alternative_transverse_maxwell_local_time_current.md) | [Audit](audits/communication_audit_transverse_maxwell_local_time.md), NO_GAP_FOUND at declared scope | Actual transverse local-time mass is paid; response weight and noncontact height are not |
+| SMR31 | [Proof](notes/communication_joint_moreau_determinant_reserve.md) | [Audit](audits/native_audit_joint_moreau_determinant_reserve.md), NO_GAP_FOUND at declared scope | Simultaneous smooth source/determinant budget; no rough gap-height payment |
+| GPM31 v2 | [Proof](notes/native_gibbs_and_focused_proximal_material_identities.md) | [Audit](audits/alternative_audit_gibbs_focused_material_identities.md), NO_GAP_FOUND at declared scope | Exact Gibbs covariance correction and fixed-focus material cancellation; no diagonal trace |
+| STP31 | [Proof](notes/native_static_spatial_template_persistence_barrier.md) | [Audit](audits/communication_audit_static_spatial_template_persistence.md), NO_GAP_FOUND at declared scope | Off-contact source forbids a uniformly small static-template repair on a fixed time strip |
+| PJL31 v2 | [Proof](notes/alternative_compatible_proximal_stable_center_lift.md) | [Audit](audits/native_audit_compatible_proximal_stable_center_lift.md), NO_GAP_FOUND at declared scope | True same-penalty velocity receiver; new actual law pays curvature and material work in smooth contact scope |
+| VPJ31 | [Proof](notes/alternative_compatible_envelope_lower_test_viscosity.md) | [Audit](audits/native_audit_compatible_lower_test_viscosity.md), NO_GAP_FOUND at declared scope | Nonunique LOWER-test source inheritance with complete receiver patch; not itself a Dynkin theorem |
+| FGP31 v2 | [Proof](notes/alternative_finite_grid_proximal_source_policy.md) | [Audit](audits/root_audit_finite_grid_proximal_source_policy.md), NO_GAP_FOUND at declared scope | Actual finite-grid source policy needs no unique minimizer; original phase, reset drops and full tails retained |
+| PRM31 v2 | [Proof](notes/communication_compatible_center_first_record_budget.md) | [Audit](audits/alternative_audit_compatible_center_first_record_budget.md), NO_GAP_FOUND at declared scope | Literal first-record height and metric errors paid, also under FGP; physical lag and normalized height remain |
+| PZG31 | [Proof](notes/root_compatible_lift_zero_jump_gap_spatial_calibration.md) | [Audit](audits/native_audit_compatible_lift_zero_jump_gap.md), NO_GAP_FOUND at declared scope | Velocity jump gap can vanish across large spatial gaps; calibration violates original source |
+| HCO31 | [Proof](notes/root_stable_horizon_convolution_order_obstruction.md) | [Audit](audits/native_audit_stable_horizon_convolution_order.md), NO_GAP_FOUND at declared scope | Exact Gaussian-style horizon/amplitude convolution ordering fails for full stable copies |
+| HCA31 v2 | [Proof](notes/root_stable_horizon_approximate_convolution.md) | [Audit](audits/communication_audit_stable_horizon_approximate_convolution.md), NO_GAP_FOUND at declared scope | Approximate factor has explicit TV/entropy-face error; summed clock error not paid |
 
 ## Source and audit hashes at this milestone
 
@@ -478,3 +497,43 @@ Original and concurrent navigation snapshots remain in [inherited](inherited/).
 - [versions/alternative_global_proximal_uniqueness_scope_v1.md](versions/alternative_global_proximal_uniqueness_scope_v1.md) — `0829972601c7e1292d588af8426c30fe534c3315`
 - [computations/native_tagged_adjoint_history_probe.py](computations/native_tagged_adjoint_history_probe.py) — `f51eb4f4fd74110e301d6920ba01f433fc205046`
 - [computations/native_tagged_adjoint_history_results.json](computations/native_tagged_adjoint_history_results.json) — `db0e49ef3fc03c081ea7067ab4a136eda5063e2c`
+
+### Fourteenth-milestone exact source, audit and preserved-version hashes
+
+- [notes/communication_complementary_maxwell_contact_ledger_obstruction.md](notes/communication_complementary_maxwell_contact_ledger_obstruction.md) — `4d3f1b3d2852b2e2ba07cfad265f07edfae3f859`
+- [audits/native_audit_complementary_maxwell_contact_ledgers.md](audits/native_audit_complementary_maxwell_contact_ledgers.md) — `501f2ddf141ebe1765e15d5c29ccf86c0f177ff1`
+- [notes/alternative_transverse_maxwell_local_time_current.md](notes/alternative_transverse_maxwell_local_time_current.md) — `35bf8d53ba30127f1215d69f1b4839fe9e797d81`
+- [audits/communication_audit_transverse_maxwell_local_time.md](audits/communication_audit_transverse_maxwell_local_time.md) — `3518f019f2e84fb1a2bef34e6421b66a53c62f3b`
+- [notes/communication_joint_moreau_determinant_reserve.md](notes/communication_joint_moreau_determinant_reserve.md) — `dae18061c0421ad82c55004e81a6dd930de52f1e`
+- [audits/native_audit_joint_moreau_determinant_reserve.md](audits/native_audit_joint_moreau_determinant_reserve.md) — `6fb7dfb9d1fc699285cc9e7659239973a0cdd136`
+- [notes/native_gibbs_and_focused_proximal_material_identities.md](notes/native_gibbs_and_focused_proximal_material_identities.md) — `db1838f7ef3cd7e08d9779353866b942be60807e`
+- [audits/alternative_audit_gibbs_focused_material_identities.md](audits/alternative_audit_gibbs_focused_material_identities.md) — `7151c0a9facbb0cc6b81efee9082f78a8cf37f29`
+- [notes/native_static_spatial_template_persistence_barrier.md](notes/native_static_spatial_template_persistence_barrier.md) — `bf120c2290a0de5e68f48936a227471787497aa8`
+- [audits/communication_audit_static_spatial_template_persistence.md](audits/communication_audit_static_spatial_template_persistence.md) — `b36313161ae41056a74fe16d5d27572fe3bdfa02`
+- [notes/alternative_compatible_proximal_stable_center_lift.md](notes/alternative_compatible_proximal_stable_center_lift.md) — `f1617115dd5b8abf30d52d03d140a15eb4926d56`
+- [audits/native_audit_compatible_proximal_stable_center_lift.md](audits/native_audit_compatible_proximal_stable_center_lift.md) — `73d63b5d1f1e151b64ab4fc274c55dee6684055a`
+- [notes/alternative_compatible_envelope_lower_test_viscosity.md](notes/alternative_compatible_envelope_lower_test_viscosity.md) — `cf2a1ab671e7e75bca96cd59217ec137a1c1a9c7`
+- [audits/native_audit_compatible_lower_test_viscosity.md](audits/native_audit_compatible_lower_test_viscosity.md) — `5b7badd4a4e6dc86a4a83fcef9229820eda63ab7`
+- [notes/alternative_finite_grid_proximal_source_policy.md](notes/alternative_finite_grid_proximal_source_policy.md) — `dbfa2a39fdfbb987562901f7715cd005983aa33a`
+- [audits/root_audit_finite_grid_proximal_source_policy.md](audits/root_audit_finite_grid_proximal_source_policy.md) — `1bdbe6bc1658eec17cb4aea925c152df4a8f5223`
+- [notes/communication_compatible_center_first_record_budget.md](notes/communication_compatible_center_first_record_budget.md) — `ac2aca0e6498f2f6b51f8ab2f83a818033e9d80f`
+- [audits/alternative_audit_compatible_center_first_record_budget.md](audits/alternative_audit_compatible_center_first_record_budget.md) — `f85a51d6bfe06043752de1e05247df7a4b3e0a47`
+- [notes/root_compatible_lift_zero_jump_gap_spatial_calibration.md](notes/root_compatible_lift_zero_jump_gap_spatial_calibration.md) — `2fde948636011d1e5e03565c8c0de1b18649c45e`
+- [audits/native_audit_compatible_lift_zero_jump_gap.md](audits/native_audit_compatible_lift_zero_jump_gap.md) — `72ff14b126e0aa32143063d7c9a6037e2a78b97c`
+- [notes/root_stable_horizon_convolution_order_obstruction.md](notes/root_stable_horizon_convolution_order_obstruction.md) — `d065bb537ecbce9968c9ec7150cf27f473242eae`
+- [audits/native_audit_stable_horizon_convolution_order.md](audits/native_audit_stable_horizon_convolution_order.md) — `31556563babd4dc7131d3ca28af5f61db35e77eb`
+- [notes/root_stable_horizon_approximate_convolution.md](notes/root_stable_horizon_approximate_convolution.md) — `2aee3d6acf76873fe2432b8ddb3cf96039a044ae`
+- [audits/communication_audit_stable_horizon_approximate_convolution.md](audits/communication_audit_stable_horizon_approximate_convolution.md) — `f4a394b10217bfe9418ca6b4c99de758a67f5da0`
+- [notes/root_late_primary_source_scope_check.md](notes/root_late_primary_source_scope_check.md) — `6e70aa34838313d547a3668424d06b9ecfb68413`
+- [audits/root_audit_gibbs_focused_material_identities.md](audits/root_audit_gibbs_focused_material_identities.md) — `41178f34ff5379592289d799fc4dcef3c0eb35c4`
+- [versions/alternative_audit_compatible_center_first_record_budget_v1.md](versions/alternative_audit_compatible_center_first_record_budget_v1.md) — `73efe8daab2ad6356d3b3fc0b58ef2f73c6d51fc`
+- [versions/alternative_compatible_proximal_stable_center_lift_v1.md](versions/alternative_compatible_proximal_stable_center_lift_v1.md) — `c7da0f088d80487d78b0c9a22d7ed1aefdfc5998`
+- [versions/alternative_transverse_maxwell_local_time_current_v1.md](versions/alternative_transverse_maxwell_local_time_current_v1.md) — `889fbf3c14eae758de7e1bac0e8015cf7807983a`
+- [versions/communication_audit_transverse_maxwell_local_time_v1.md](versions/communication_audit_transverse_maxwell_local_time_v1.md) — `e6725ce21743e4ad7ec88bf81815ff52ad17ef79`
+- [versions/communication_compatible_center_first_record_budget_v1.md](versions/communication_compatible_center_first_record_budget_v1.md) — `7bde8cdd5f696a6f29d2c16726509e400083e5b8`
+- [versions/native_audit_compatible_proximal_stable_center_lift_v1.md](versions/native_audit_compatible_proximal_stable_center_lift_v1.md) — `dec284166ea6e79027310ae37f2ec2b98a61da99`
+- [versions/native_gibbs_and_focused_proximal_material_identities_v1.md](versions/native_gibbs_and_focused_proximal_material_identities_v1.md) — `16d3a0c0943aa88aa282e01401e296a15a0acc85`
+- [versions/root_stable_horizon_approximate_convolution_v1.md](versions/root_stable_horizon_approximate_convolution_v1.md) — `35ebccf7eb73f53f98b76177d35815d867721b94`
+- [versions/communication_audit_stable_horizon_approximate_convolution_v1.md](versions/communication_audit_stable_horizon_approximate_convolution_v1.md) — `aba6258b82562e450605dc2c1ef1655905b6502e`
+- [versions/alternative_finite_grid_proximal_source_policy_v1.md](versions/alternative_finite_grid_proximal_source_policy_v1.md) — `59909132c80859bcce905926f3fe321d0df8031c`
+- [versions/root_audit_finite_grid_proximal_source_policy_v1.md](versions/root_audit_finite_grid_proximal_source_policy_v1.md) — `a3cd43ba208f42a0bff368cd7212a238d2e3b3f1`
