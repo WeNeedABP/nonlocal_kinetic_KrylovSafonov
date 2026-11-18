@@ -1,12 +1,12 @@
 # 18 November 2026 continuation
 
-A true positive-time porous-set estimate gives the classical Hölder conclusion under a kinetic tube-volume bound on the velocity-exchange defect. Signed mark discrepancies yield a separate theorem. True characteristic records and their actual time costs strengthen the necessary conditions on unrestricted sharp families. [Overview](README.md) · [Checkpoint](checkpoint.md) · [Proof and review index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
+The current window established all-contrast proper coefficient classes, true endpoint restrictions, quantitative concentration bounds for the ordinary free phase, and a one-dimensional transverse crossing trace for a hypothetical sharp family. The unrestricted comparison remains open. [Overview](README.md) · [Checkpoint](checkpoint.md) · [Proof and review index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
 
 | Current navigation | Git blob |
 |---|---|
-| [README.md](README.md) | `a29c12a64839d6add0fb9b79facdf7fd70ad2763` |
-| [checkpoint.md](checkpoint.md) | `b0b0600483fec1126b9a579def0df18000d9be21` |
-| [research/2026-11-18-morning-continuation/SOURCE_INDEX.md](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | `5ef4561d6ca8162933d8d33d7e489d9c740be16c` |
+| [README.md](README.md) | `356f74032ab084530393be8c81ad7feff2108a8a` |
+| [checkpoint.md](checkpoint.md) | `35d11f8ac175c2d74cc2f79caf85213047d1218a` |
+| [research/2026-11-18-morning-continuation/SOURCE_INDEX.md](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | `14c90c24629503111f920ca6fbdb129981b671e2` |
 
 ## Previous window, historical record
 
