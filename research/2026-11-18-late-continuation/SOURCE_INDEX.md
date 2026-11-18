@@ -17,7 +17,7 @@ Initial head was `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`. A concurrent main c
 
 ## Current bottleneck and next action
 
-The current analytic candidate is **DQC16**, the exact signed reference-row current on the explicitly constructed common Doob probability. Forward entropy pays the full changed-generator perturbation and TKH cancels shape dilation. Native actual-Q drift/bracket and classical material transport are available for a moving-posterior identity. Coefficient covariance remains: common q does not make it zero, and square completion can lose cancellation. NCC19 is a different original-law gate with a retained reserve. The parallel route seeks an actual infinite-tail moment or averaged-plane estimate.
+The simplest current is now **SFC20** on the original common even law, with a genuine logarithmic folded stop and an arbitrarily small polynomial fine floor. Its signed coefficient covariance remains unpaid. NFC31 supplies strict common-field curvature for a new observer comparison; NPT pays moving-test errors but not the main energy derivative. DQC16 and NCC19 remain distinct valid alternatives. The parallel routes require actual infinite-shell or refractory-block mismatch control, not generic marginal regularity.
 
 ## Second milestone: common-law current and actual entropy
 
@@ -57,7 +57,20 @@ The second milestone was verified published as `630ae23baaff1a172cfd829590ff32a2
 | BTR31 | [Shared-source block entropy](notes/alternative_multiscale_shared_source_entropy.md) | Written derivation; independent audit pending | Uniform actual entropy-tail control absent |
 | FCT31 | [Transverse crossing focus](notes/communication_transverse_crossing_focus.md) | [Independent audit](audits/alternative_audit_transverse_crossing_focus.md), NO_GAP_FOUND | Specified strong density exponents fail; native payment open |
 | CFS31 | [Singular joint crossing flux](notes/communication_singular_transverse_crossing_flux.md) | [Independent audit](audits/alternative_audit_singular_transverse_crossing_flux.md), NO_GAP_FOUND | Joint time--velocity flux is singular; time marginal remains bounded and native payment is open |
-| KWC31 | [Projected weak-endpoint calibration](notes/alternative_projected_vector_weak_endpoint_counterexample.md) | Written operator countertest; audit pending | Positive source is not an actual occupation law |
+| KWC31 | [Projected weak-endpoint calibration](notes/alternative_projected_vector_weak_endpoint_counterexample.md) | [Independent audit](audits/communication_audit_projected_vector_weak_endpoint.md), NO_GAP_FOUND | Positive source is not an actual occupation law |
+
+## Fourth milestone: folded stopping, strict curvature and actual plane variation
+
+The third milestone was verified published as `60a7302f61dc1570fd6fde656a0f3532b3f9ddef`. This update records work through **17:21:06 UTC**, 2 hours 1 minute 15 seconds into the fixed window. Research continues.
+
+| Claim | Source | Review and exact scope | Remaining obligation |
+|---|---|---|---|
+| SFC31 v2 | [Original-law stopped current](notes/root_stopped_fold_original_law_brier_current.md) | [Independent audit](audits/alternative_audit_stopped_fold_original_current.md), NO_GAP_FOUND | **SFC20** exact signed current; no age-weighted receipt estimate inferred |
+| NFC31 | [Strict common-fold curvature](notes/native_common_fold_strict_curvature_near_cap.md) | [Root audit](audits/root_audit_common_fold_strict_curvature.md), NO_GAP_FOUND | Near-cap observer propagation with its full receivers |
+| NPT31 | [Posterior covariance and moving tests](notes/native_posterior_covariance_and_material_test_control.md) | [Root audit](audits/root_audit_posterior_covariance_material_test.md), NO_GAP_FOUND | Main moving-test derivative reconstructs the Brier energy |
+| APV31 | [Actual refractory plane variation](notes/communication_averaged_plane_variation_refractory_ledger.md) | [Root audit](audits/root_audit_averaged_plane_refractory_ledger.md), NO_GAP_FOUND | Uniform vanishing of its actual small-covariance mismatch functional |
+| KWC31 | [Vector weak-endpoint failure](notes/alternative_projected_vector_weak_endpoint_counterexample.md) | [Independent audit](audits/communication_audit_projected_vector_weak_endpoint.md), NO_GAP_FOUND | Generic source only; actual kinetic source restrictions absent |
+| FVK31 | [Bounded-marginal free-fan refinement](notes/alternative_velocity_marginal_endpoint_counterexample.md) | [Independent audit](audits/communication_audit_velocity_marginal_endpoint.md), NO_GAP_FOUND | Exact free transport, but not the original full jump equation |
 
 ## Source and audit hashes at this milestone
 
@@ -71,7 +84,9 @@ NO_GAP_FOUND reviews do not constitute formal verification or a target certifica
 - [notes/alternative_multiscale_shared_source_entropy.md](notes/alternative_multiscale_shared_source_entropy.md) — `16f194d91993101bbd13563a888afcb3fb41c2d1`
 - [notes/alternative_projected_vector_weak_endpoint_counterexample.md](notes/alternative_projected_vector_weak_endpoint_counterexample.md) — `3bb57be01bfb16048926639263453e406d6a7121`
 - [notes/alternative_smooth_entrance_small_drift_beams.md](notes/alternative_smooth_entrance_small_drift_beams.md) — `5e99d8a33921f9b585fc29dd3ae88589c745a365`
+- [notes/alternative_velocity_marginal_endpoint_counterexample.md](notes/alternative_velocity_marginal_endpoint_counterexample.md) — `9682b58c2b28279eb5a478b70cda357ca2b556e7`
 - [notes/alternative_velocity_moment_shell_response.md](notes/alternative_velocity_moment_shell_response.md) — `2bf7abb926820e40dbe04412ee5fe4e3ce945a88`
+- [notes/communication_averaged_plane_variation_refractory_ledger.md](notes/communication_averaged_plane_variation_refractory_ledger.md) — `e5deeeb8f281eba1615489008e3fe0462ca2122b`
 - [notes/communication_complete_match_logarithmic_ledger.md](notes/communication_complete_match_logarithmic_ledger.md) — `794a3c983baa85e13552cd3e61f5c0104e62ee7e`
 - [notes/communication_complete_match_logarithmic_ledger_v2.md](notes/communication_complete_match_logarithmic_ledger_v2.md) — `8ddf0b41071b4d007790f510596351a71de656d1`
 - [notes/communication_full_tail_lag_minorant.md](notes/communication_full_tail_lag_minorant.md) — `cdfb1cfe575b51a297e2842734fbb6f6020c8980`
@@ -80,8 +95,10 @@ NO_GAP_FOUND reviews do not constitute formal verification or a target certifica
 - [notes/communication_native_lipschitz_fiber_curves.md](notes/communication_native_lipschitz_fiber_curves.md) — `bc137c1267b37d7832845475b10e794c115a5cec`
 - [notes/communication_singular_transverse_crossing_flux.md](notes/communication_singular_transverse_crossing_flux.md) — `75d6a6af54c88be020b046ddbe47b5825607b126`
 - [notes/communication_transverse_crossing_focus.md](notes/communication_transverse_crossing_focus.md) — `8c0a78c7f2c8aadba16beb878be3a01b1be78347`
+- [notes/native_common_fold_strict_curvature_near_cap.md](notes/native_common_fold_strict_curvature_near_cap.md) — `56d129073524b79e267918b34ce2af341689fe97`
 - [notes/native_doob_clipped_drift_and_bracket_transfer.md](notes/native_doob_clipped_drift_and_bracket_transfer.md) — `d1c353c52cdd3d31b3d178b70bc654b97038c5ce`
 - [notes/native_nonnegative_barrier_exponential_ledger.md](notes/native_nonnegative_barrier_exponential_ledger.md) — `44420c59906d769e7c42df891bcd838bf6ba6009`
+- [notes/native_posterior_covariance_and_material_test_control.md](notes/native_posterior_covariance_and_material_test_control.md) — `63dad1856cec0e5bc8ef8281d73c9754c26355cf`
 - [notes/native_power_law_fine_floor.md](notes/native_power_law_fine_floor.md) — `d44cd255e1b42db325046ea44cac471035b684b2`
 - [notes/native_selector_small_amplitude_conditional_contrast.md](notes/native_selector_small_amplitude_conditional_contrast.md) — `39ae1b235c0ea72cb27f4847828fd749e0ef315d`
 - [notes/native_stable_observation_fine_face_and_clock_limit.md](notes/native_stable_observation_fine_face_and_clock_limit.md) — `a1c2e8e5d8908d5d925dcc3d518297cc7b6c9b6e`
@@ -94,6 +111,7 @@ NO_GAP_FOUND reviews do not constitute formal verification or a target certifica
 - [notes/root_direct_doob_tempered_brier_current.md](notes/root_direct_doob_tempered_brier_current.md) — `8b2f0dc47f39b83652e51bdf1b3de2193603f9b8`
 - [notes/root_shared_receiver_fenchel_jensen_decomposition.md](notes/root_shared_receiver_fenchel_jensen_decomposition.md) — `d5296d9044b43a88d21bf6321aec3f7378963195`
 - [notes/root_source_weighted_coefficient_energy.md](notes/root_source_weighted_coefficient_energy.md) — `d79e7a08f0a453dcaf0d99c7ff1513bb1598351b`
+- [notes/root_stopped_fold_original_law_brier_current.md](notes/root_stopped_fold_original_law_brier_current.md) — `fd11b574902e2ad5e14f024ed8f0aa09d5845363`
 - [audits/alternative_audit_compensator_clock_forward_entropy.md](audits/alternative_audit_compensator_clock_forward_entropy.md) — `0fc5416910f5f0cd006090217155466e47ec3813`
 - [audits/alternative_audit_complete_match_logarithmic_ledger_v2.md](audits/alternative_audit_complete_match_logarithmic_ledger_v2.md) — `eee22c6e16c3e5310ac11e1ebbc81f8a6cd0e875`
 - [audits/alternative_audit_direct_doob_tempered_current.md](audits/alternative_audit_direct_doob_tempered_current.md) — `2f55bdc63f980d12237337f81b8e7a22693a057c`
@@ -102,21 +120,28 @@ NO_GAP_FOUND reviews do not constitute formal verification or a target certifica
 - [audits/alternative_audit_geometric_clock_lyapunov_retry.md](audits/alternative_audit_geometric_clock_lyapunov_retry.md) — `8152156c9943b9117fa614ab60838d5c23bf95d3`
 - [audits/alternative_audit_native_lipschitz_fiber_curves.md](audits/alternative_audit_native_lipschitz_fiber_curves.md) — `c3e9a1a65168411594b399631de048ba095a0c8f`
 - [audits/alternative_audit_shared_receiver_fenchel_jensen.md](audits/alternative_audit_shared_receiver_fenchel_jensen.md) — `6b0bc8477b39783f95dc9940d38e4338d66c7523`
+- [audits/alternative_audit_singular_transverse_crossing_flux.md](audits/alternative_audit_singular_transverse_crossing_flux.md) — `a7a96c3c7c272e7958a778134bf91f0be5eaeb83`
+- [audits/alternative_audit_stopped_fold_original_current.md](audits/alternative_audit_stopped_fold_original_current.md) — `0e9cea437f03119f0982f5a47deebf09cab087e1`
 - [audits/alternative_audit_tempered_common_brier_current.md](audits/alternative_audit_tempered_common_brier_current.md) — `3f6469981b31592feca3fc59ef8de32a3c985640`
 - [audits/alternative_audit_transverse_crossing_focus.md](audits/alternative_audit_transverse_crossing_focus.md) — `b7500450ec3749b0ef5ab50c846c82b16a485d23`
 - [audits/alternative_audit_truncated_exponential_full_mark_v2.md](audits/alternative_audit_truncated_exponential_full_mark_v2.md) — `a70bc0385d1a1b4d87f81e4d290ecd9f6ec606d7`
 - [audits/communication_audit_all_dimensional_velocity_moment_response.md](audits/communication_audit_all_dimensional_velocity_moment_response.md) — `204361b36f9570e589df1bf2d5875e8dd5f20dc5`
 - [audits/communication_audit_full_tail_receipt_time_intervals.md](audits/communication_audit_full_tail_receipt_time_intervals.md) — `c70085b33646e9bbebe2f0067135a59eee1b3278`
+- [audits/communication_audit_projected_vector_weak_endpoint.md](audits/communication_audit_projected_vector_weak_endpoint.md) — `3ebbe0dbdff62cbd652e520d02617b73367382c6`
 - [audits/communication_audit_true_short_age_total_variation.md](audits/communication_audit_true_short_age_total_variation.md) — `32a6dca6d32d8963c697f65a404da740d41fd07e`
+- [audits/communication_audit_velocity_marginal_endpoint.md](audits/communication_audit_velocity_marginal_endpoint.md) — `9b749163a3aef1a3e70261395fedb03a51c86adc`
 - [audits/communication_audit_velocity_moment_shell_operator.md](audits/communication_audit_velocity_moment_shell_operator.md) — `784d6e62d7a968627c433a5882af18207c1db956`
 - [audits/native_audit_bounded_common_doob_law.md](audits/native_audit_bounded_common_doob_law.md) — `48076fef6b1af61a1f5e0c1b47930e051668c79c`
 - [audits/native_audit_common_fold_bounded_exponential.md](audits/native_audit_common_fold_bounded_exponential.md) — `b4df9a238e781eeabe75caded527fa910d27fd3b`
 - [audits/native_audit_growing_power_faces.md](audits/native_audit_growing_power_faces.md) — `bc26dc8cc023f789a60e3ea346dfc9097ceca8df`
 - [audits/native_audit_source_weighted_coefficient_energy.md](audits/native_audit_source_weighted_coefficient_energy.md) — `07ed44f88177ff2b2ceb56d790d867a35f237e26`
 - [audits/root_audit_actual_covariance_plane_oscillations.md](audits/root_audit_actual_covariance_plane_oscillations.md) — `b40b24ac53c39d0cf526451580eec7de3ecdafa1`
+- [audits/root_audit_averaged_plane_refractory_ledger.md](audits/root_audit_averaged_plane_refractory_ledger.md) — `a764ebdb72f72911ec4f052046447a92ece61467`
+- [audits/root_audit_common_fold_strict_curvature.md](audits/root_audit_common_fold_strict_curvature.md) — `d4a0ebc8f1b84ad955f2840d9d3daa0eea5940ef`
 - [audits/root_audit_doob_native_drift_transfer.md](audits/root_audit_doob_native_drift_transfer.md) — `e832c6bf03e4c2c582b9ba319c1bd497bbabf121`
 - [audits/root_audit_geometric_clock_retry_and_scope.md](audits/root_audit_geometric_clock_retry_and_scope.md) — `f84508b82d5efa2e373745d9ac03700cac637419`
 - [audits/root_audit_nonnegative_barrier_exponential_ledger.md](audits/root_audit_nonnegative_barrier_exponential_ledger.md) — `004816b9cf6b49f149c700a928bbf26160811246`
+- [audits/root_audit_posterior_covariance_material_test.md](audits/root_audit_posterior_covariance_material_test.md) — `5ad48c9200585aee036ade45ad27b8b7cb4dc0e4`
 - [audits/root_audit_power_law_fine_floor.md](audits/root_audit_power_law_fine_floor.md) — `0691c01e78770efcec788238c4b6cc493f96786e`
 - [audits/root_audit_singular_beam_calibrations.md](audits/root_audit_singular_beam_calibrations.md) — `dc8e20619d17c4caff351dbc1b6491b747e8d78d`
 - [audits/root_audit_small_amplitude_selector.md](audits/root_audit_small_amplitude_selector.md) — `5ed8f2fe6a795cbb00c1e77d179f12d212c75da9`
@@ -124,7 +149,6 @@ NO_GAP_FOUND reviews do not constitute formal verification or a target certifica
 - [audits/root_audit_velocity_moment_response.md](audits/root_audit_velocity_moment_response.md) — `945561997107cee86ed9a4b8f630f4552d5d82ea`
 - [audits/root_audit_weighted_brier_compatible_current.md](audits/root_audit_weighted_brier_compatible_current.md) — `3144867a84226fb4c8fc698ab0b04caf22261843`
 - [versions/native_truncated_exponential_full_mark_ledger_v1.md](versions/native_truncated_exponential_full_mark_ledger_v1.md) — `c81f473ef73fdc0ac9e30899a39b644d8f503a8e`
+- [versions/root_stopped_fold_original_law_brier_current_v1.md](versions/root_stopped_fold_original_law_brier_current_v1.md) — `24bd3f7d59611b6ee95cb570e597268a128a5a6a`
 
 Original and concurrent navigation snapshots remain in [inherited](inherited/).
-
-- [audits/alternative_audit_singular_transverse_crossing_flux.md](audits/alternative_audit_singular_transverse_crossing_flux.md) — `a7a96c3c7c272e7958a778134bf91f0be5eaeb83`

@@ -1,5 +1,12 @@
 # Research summary
 
+## 2026-11-18 late continuation, fourth milestone: original-law folded stopping
+
+The target remains unresolved and the fixed **15:19:51--22:19:51 UTC** research window remains active. SFC31 v2 is independently checked: the positive folded supermartingale gives a genuine `O(1/log(1/alpha))` stop, quantitative separation of opposite live labels, and an arbitrarily small polynomial fine floor. The complete current is on the original common even law, with all receiving mass and the full positive reference square retained. Its exact **SFC20** signed covariance gate remains open. NFC31 proves strict absolute-curvature drift for the same common fold and every bounded exponential after enlarging only the deterministic barrier. NPT31 pays moving-posterior calibration errors while recording the remaining integration-by-parts circularity.
+
+APV31 gives a checked actual refractory-block plane-variation criterion whose native payment is open. The KWC/FVK generic projected endpoint countertests are checked; even bounded marginals and free transport do not replace the missing full jump equation. These are method calibrations, not classical target counterexamples. [Exact sources and audits](research/2026-11-18-late-continuation/SOURCE_INDEX.md).
+
+
 ## 2026-11-18 late continuation, third milestone: a direct-law signed current
 
 The unrestricted target remains open; this run continues within its fixed **15:19:51--22:19:51 UTC** window. DQC31 gives an audited current on the actual bounded-likelihood Doob law. The exact tempered observer removes its shape generator and forward entropy pays the full asymmetric perturbation. The initial tilt, coarse/fine faces and true box are controlled without a clock exit. Its exact signed coefficient-covariance condition **DQC16** remains open. NDT31 retains small actual native drift and bracket, including the changed compensated drift. SCE31 gives a same-source coefficient-energy estimate and states its scale loss. CST/NCC remain a distinct original-law formulation with a paid clock stop and a favorable reserve.
