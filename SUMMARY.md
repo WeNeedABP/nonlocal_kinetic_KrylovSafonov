@@ -3188,3 +3188,20 @@ SUMMARY: Finite incoming-flux disintegration, shared-receiver reserve, reciproca
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original frozen source; actual moderate-risk coercivity OM0 remains open.
 READ_NEXT: Scope and lost-clock/history qualifications.
 
+
+
+## 2026-11-18, twelfth afternoon milestone — checked native estimate and temporal boundary
+
+The fixed window remains 14:15:50–22:15:50 UTC. Target v1 remains OPEN; work continues. This publication follows verified head d211c8afe45554921d79708352ae499e3965a539.
+
+FAL transfers the actual risk/copy fine-age and complete low-risk payments to the ORIGINAL common folded CPB law, retaining an ordinary wrong-original-tag residue that vanishes in the original alpha schedule. The unresolved moderate-risk current can consequently be studied with one common phase row and one folded weight. Conditional posterior rows still need not coincide.
+
+HPC proves a new full native entropy lower bound for fixed higher-power exponential height weights. The exact constrained receiving support, actual reverse-output Gaussian score moment and full stable integration give entropy exponent rho=max(sigma/2,1−sigma/2)<1, uniformly in seed amplitude and color powers. Fine-age risk decays like exp[−c(log(1/r))^m], up to the explicitly retained seed/tag terms. The v2 finite-slot extension includes DFG's latent combined-color slot. Root and independent reviews found no gap in this auxiliary theorem. The actual Gaussian copy remains unabsorbed; the initial mass has super-logarithmic horizon dependence.
+
+FOS v2 gives a negative complete native current at fixed p for a single smooth bounded common field, finite Euclidean priors, prescribed selectors and the actual extremal comparison clock. Its global ratio lemma, full receiving-tail passage, real seed extension and common folded-row corollary are checked. MND's actual-history compensation makes the record height materially nonincreasing and enlarges the clock, but MNO's two unequal opposite oscillations still give a negative instantaneous full current. These tests have no authorized anchor source or whole-future classical evolution and do not refute OM0 or the target.
+
+TFG and PFL isolate one genuine temporal mechanism: constant-row spatial stripes cannot persist on a fixed future sharp-modulus strip. PFL closes a positive velocity-period average exactly and extracts a full-kernel uniform mixing component. The rough-row covariance that prevents using this calculation for the general target is explicitly retained.
+
+QHC's receiving conjugate shows why sharper height weights introduce a real negative score defect; HPC pays that defect instead of discarding it. PFD gives an independent smooth periodic invariant-measure countertest to a universal characteristic-function damping shortcut. The current primary-source scope check distinguishes the local second-order Hao–Zhang theorem and restricted Fourier applications from the original nonlocal operator; the inaccessible full-text symmetry definition of the Auscher–Niebel source is not guessed.
+
+Current next action: a physical-time native/receiver estimate on the actual evolving populations, or the exact actual marked-cohort spatial no-segregation bridge. Keep all true marks, original clocks, actual seed and classical-first limits. Do not substitute arbitrary priors, free flight, a copied material derivative or a frozen unweighted age telescope. Exact proof paths and SHA values are in the current source index.
