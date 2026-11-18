@@ -3205,3 +3205,179 @@ TFG and PFL isolate one genuine temporal mechanism: constant-row spatial stripes
 QHC's receiving conjugate shows why sharper height weights introduce a real negative score defect; HPC pays that defect instead of discarding it. PFD gives an independent smooth periodic invariant-measure countertest to a universal characteristic-function damping shortcut. The current primary-source scope check distinguishes the local second-order Hao–Zhang theorem and restricted Fourier applications from the original nonlocal operator; the inaccessible full-text symmetry definition of the Auscher–Niebel source is not guessed.
 
 Current next action: a physical-time native/receiver estimate on the actual evolving populations, or the exact actual marked-cohort spatial no-segregation bridge. Keep all true marks, original clocks, actual seed and classical-first limits. Do not substitute arbitrary priors, free flight, a copied material derivative or a frozen unweighted age telescope. Exact proof paths and SHA values are in the current source index.
+
+
+## 2026-11-18, thirteenth afternoon milestone — checked occupation and restricted Holder theorems
+
+The original target remains OPEN. The new window remains 14:15:50–22:15:50 UTC. Research continues after this publication. HAO proves structural phase Lgamma occupation for radius-homogeneous angular kernels, without initial moments; the finite Gaussian bridge and an infinite amplitude cascade pay the full copy and row debit. HMC supplies the actual process and audited growth/tail bridge for one shared deterministic radial profile. HFC extends the occupation estimate to a finite square-summable coefficient-feature budget and gives its stated full-feature-box Holder corollary. RPC gives an intrinsic lower bound showing why unrestricted ellipticity does not supply that budget. Earlier FRA27 results are explicitly distinguished.
+
+BRC/BGC retain a useful low-height sender-score reserve but leave even dual curvature and reverse variance unpaid. ZHS refutes a static small-height/small-clock repair under the full declared snapshot interface. RHM guards the fixed-color-power limit. SGB completes the genuine reset-to-Gaussian bounded-jump graph interface without asserting a measurable trace under small path error. The next task still needs the original equation and its actual physical-time populations.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/root_homogeneous_angular_kernel_occupation_estimate.md`
+SOURCE_HASH: `1ea2739e3064b519b0eebe5ff54d780806b3b267`
+SUMMARY: CHECKED structural phase-occupation Lgamma for radius-homogeneous angular stable rows; exact Gaussian bridge, full copy amplitude cascade, matching fine-face absorption, arbitrary initial probability law. Version 2 supplies the moment-free weak chain rule.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/root_homogeneous_angular_kernel_occupation_estimate_v1.md`
+SOURCE_HASH: `0cb62d1a2a6a0c079fcea5fadec94d11fc82d9a1`
+SUMMARY: Frozen complete proof reviewed independently by three agents; preserved unchanged.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_homogeneous_angular_occupation.md`
+SOURCE_HASH: `c68ea545825407fd904e2f0e9c8b33a9217c6c9b`
+SUMMARY: NO_GAP_FOUND in the complete restricted occupation proof, including full stable tails, infinite amplitude limit and identical fine faces.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_review_homogeneous_angular_occupation.md`
+SOURCE_HASH: `a526d5f015ca033bc5e0982604ee6aec52f1a927`
+SUMMARY: Independent covariance, copy coefficient, uniform small entropy power and age-telescope reconstruction; no gap found in the restricted theorem.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_review_homogeneous_angular_occupation.md`
+SOURCE_HASH: `d784e19ede76506a6a8596913c6940d22a74500a`
+SUMMARY: Independent full proof audit including moment-free weak chain rule and convergent infinite cascade; unrestricted target excluded.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_homogeneous_angular_weak_chain_rule.md`
+SOURCE_HASH: `bbabbf8ac31ca89bcc846a48e7d697a90615aeec`
+SUMMARY: Version-2 technical appendix checked: transport-canceling cutoff, full stable derivative convergence, L1 entropy chain and vanishing final copy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_radial_profile_occupation_and_holder_bridge.md`
+SOURCE_HASH: `184e39a61669320a86be09b4da6d97b60743d16f`
+SUMMARY: CHECKED occupation and classical Holder theorem for one deterministic radial profile shared by all sending phases; actual finite-interlacing laws, projected PO and exact angular selector; inherited CB2-CB7/NB2 dependencies retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_review_radial_profile_occupation_selector.md`
+SOURCE_HASH: `1fc0b93f86debc0bd1619e03637b545c5db8c263`
+SUMMARY: Mask factorization, native coercivity, finite-interlacing evolution, PO and time-measurable angular selector independently checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_review_radial_profile_holder_dependencies.md`
+SOURCE_HASH: `dc7644932478307983e07eba1381471a9106ad39`
+SUMMARY: Complete inherited PH/CB/NB growth, geometric covering and exterior-tail dependencies reopened and checked for the exact proper-class deduction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_square_summable_mark_features_occupation.md`
+SOURCE_HASH: `414ffc9af85e6a1f03b28ddd1b952ac7396e8d79`
+SUMMARY: CHECKED countable square-summable feature occupation theorem with debit budget K C_f; full-feature-box ellipticity supplies its classical Holder selector. FRA27 predecessor credited.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_review_square_summable_mark_features.md`
+SOURCE_HASH: `615612465cad78091551b15d78a7824fc7d6ff4c`
+SUMMARY: Exact countable feature factorization, positive feature shift, total debit and uniform selector tail independently checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/root_intrinsic_radial_feature_budget_obstruction.md`
+SOURCE_HASH: `ab637eabefe1e31384567f4442c5cd510f66e616`
+SUMMARY: Exact lower bound B^2 R^2 at least the sum of independent shell amplitudes squared for EVERY Hilbert factorization; admissible infinite radial-sign kernels have no finite structural budget. Not a solution counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_intrinsic_radial_feature_budget.md`
+SOURCE_HASH: `55bda34c82ebf26f20b3235de1689f980b5abfe4`
+SUMMARY: Weighted sign-table lower bound, opposite-pattern cancellation, Bochner band averages, null-set repair and sharpness across all alternative factorizations checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_lower_height_boundary_paired_receiver_reserve.md`
+SOURCE_HASH: `f2da30cf0097c690ce01baa98dffab6768c9531a`
+SUMMARY: CHECKED true lower-height receiving boundary produces an all-mark odd-dual reserve at low sending height, with its adverse even-curvature debit explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_lower_height_boundary_reserve.md`
+SOURCE_HASH: `8e1f2bca2d88a224346d3758657de60a1856ca31`
+SUMMARY: Constrained scalar minimizer, paired boundary reserve and full-stable affine-score constants checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_actual_gaussian_sender_score_boundary_coercivity.md`
+SOURCE_HASH: `20eff04ead412fc54526e35997dee7034c9e6a5c`
+SUMMARY: CHECKED actual Gaussian sender-score coercivity and partial copy payment on a low-height score core; reverse variance, even curvature and bad-height terms remain unpaid.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_gaussian_sender_boundary_coercivity.md`
+SOURCE_HASH: `27ed44ffbee74e0079c05f2bc1b3dd38323d42d5`
+SUMMARY: Actual semiconvex dual, native score reserve, exact Fisher decomposition and remaining error scope checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_vanishing_height_selector_independent_prior_obstruction.md`
+SOURCE_HASH: `65b4c8e2fafbd87da2c5dbfef52965b9b54653b1`
+SUMMARY: CHECKED common-field full-mark snapshot retains negative native current with vanishing normalized height oscillation and clock, from independent fixed prior oscillations. No authorized anchor or whole-future law.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/forecast_vanishing_height_selector_independent_prior_obstruction_v1.md`
+SOURCE_HASH: `8aa339098c801114ad64aa00cfa5b416fbe9d5da`
+SUMMARY: Earlier frozen proof preserved; v2 makes the rescaled selector denominator explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_review_vanishing_height_selector.md`
+SOURCE_HASH: `7a05183c191010c2f98ed5a157ed835e73e36b5e`
+SUMMARY: Exact smooth rows and clocks, fixed-p leading coefficient, ordered Euclidean limits and actual seed independently checked; static scope retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/root_small_power_rare_height_moment_obstruction.md`
+SOURCE_HASH: `8175b4f45b0c4fea4d8116ff7aaf6de31e4d2b6c`
+SUMMARY: CHECKED finite positive-channel counterexample: bounded ordinary height means and a vanishing input flag do not force first-variation height entropy to vanish with the color exponent. Not a kinetic example.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_review_rare_height_power_limit.md`
+SOURCE_HASH: `c2c16321586143e04ad811f0e6e60879c23b3ba8`
+SUMMARY: Two-site masses, positive-channel limit, nonzero first-variation entropy and restricted scope checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_student_reset_to_gaussian_bounded_jump_graph.md`
+SOURCE_HASH: `7bddf8446f0da8f6241d5a385b9bf5856389ba5e`
+SUMMARY: Actual NRS/RGL Student product birth reaches the Gaussian bounded-jump class by a mean-one initial tilt and finite big-mark deletion; fixed graph and incoming colors preserved, without a shrinking-mark trace theorem.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/audits/root_audit_student_gaussian_graph_interface.md`
+SOURCE_HASH: `bb9b357171505baa80a1519365146251aeaf4f4e`
+SUMMARY: Initial Gaussian tilt, conditional martingale normalization, finite-channel deletion and exact conditional covariance checked, assuming the quoted audited NRS/RGL inputs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_review_higher_power_height_native_entropy.md`
+SOURCE_HASH: `9a386e210a4ec1518ff0d31872122eb3a693a0d9`
+SUMMARY: Independent HPC review now includes the finite-slot version, exact entropy and Gaussian score coefficients, and DFG latent star slot; no Gaussian-copy absorption claimed.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact hypotheses and source dependencies in the file; unrestricted target and actual moderate-risk gate OM0 remain open.
+READ_NEXT: The theorem statement, proof of the new interface, and final scope section.
+
+FILE: `README.md`
+SOURCE_HASH: `61d8bd28637a4bdd83aa83eccdb8ab69e99d525a`
+SUMMARY: Current one-page overview of exact target, strongest full-class regimes, new proper-class theorem and unresolved actual-time gate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original unrestricted target remains open.
+READ_NEXT: Current milestone and next executable action.
+
+FILE: `checkpoint.md`
+SOURCE_HASH: `17b189aae5731e56733cb3a2950bfa424de2e0fc`
+SUMMARY: Active thirteenth checkpoint with the unchanged fixed deadline and complete verbatim target.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original unrestricted target remains open.
+READ_NEXT: Current milestone and next executable action.
+
+FILE: `research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md`
+SOURCE_HASH: `f78f09e6c692793091e4f98dd74f39567f2108ef`
+SUMMARY: Current proof and audit index including exact hashes for HAO/HMC/HFC/RPC, reserves and method obstructions.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original unrestricted target remains open.
+READ_NEXT: Current milestone and next executable action.
+

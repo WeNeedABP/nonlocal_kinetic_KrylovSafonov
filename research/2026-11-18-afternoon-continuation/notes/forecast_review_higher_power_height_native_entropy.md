@@ -102,3 +102,34 @@ factor. It also does not absorb the moderate-risk Gaussian copy.
 In particular a weighted use of the age-channel production identity
 has its additional integrating-by-parts coefficient, as the source
 correctly records. Faster fine decay alone is not a closure.
+
+## 5. Audit extension to version 2
+
+Version 2, \`d3e1281e8def0675a9b9af092ca315310d6608a9\`, appends
+Section 8. I separately reconstructed its finite-slot formulas;
+Sections 1–7 retain the audited mathematical statements.
+
+For each slot \(j\), endpoint Holder gives
+\[
+ \int\nu_jC_j e^{\omega_jP_j}
+ \le M_j^{\omega_j}\prod_{k\ne j}V_k^{\omega_k}.
+\]
+After Jensen and the weighted slot sum, every \(\log V_k\) occurs
+exactly \(N-1\) times and \(-\log E\) occurs \(N\) times.
+This proves (21), including its lack of an inverse minimum exponent.
+For the Gaussian score, the enlarged-covariance factor is
+\(2^{n\omega_j/2}\). The weighted sum of its constant terms is
+\(2n\log2\), whereas its likelihood-entropy terms contribute
+\(4N\log(V_{\rm geom}/E)\). Thus (22) is correct. The actual reverse
+posterior identity and the full-mark integration remain unchanged.
+
+For the DFG star slot, the original tag and height stay latent in
+\(\nu_*=\nu_0+\nu_1\). Its source-free clock and receiving value are
+therefore applied separately to each genuine record. No artificial
+single phase height or row is introduced. Normalizing the total
+original mass to at most one makes the stated mass hypothesis
+literal.
+
+**Version-2 verdict: NO_GAP_FOUND in the appended finite-slot
+negative native bound.** It does not supply the missing
+native-reserve/copy comparison.
