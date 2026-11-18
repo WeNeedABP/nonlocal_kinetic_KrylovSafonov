@@ -1,3 +1,17 @@
+# Third afternoon milestone: actual jump escape and optimized native gradients
+
+The unrestricted target remains **UNRESOLVED**, and the fixed eight-hour window remains active until **2026-11-18 22:15:50 UTC**. [Current source and audit index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md).
+
+- **JEP30 v2, CHECKED:** real jumps from a declared conditional graph/plane force escape intervals. The intervals pack across all jump scales because later eligible sending marks are excluded pathwise. A divergent \(\int h(r)r^{-1-\sigma}dr\) rules out that occupation. The proof covers critical kinetic and specified logarithmic moduli in every dimension; arbitrary measurable conditional planes are not covered.
+- **TGE30 v2, CHECKED:** an actual thin-tube sending gate gives quantitative reciprocal-logarithmic, or endpoint reciprocal-double-logarithmic, occupation decay. Genuine live weights are allowed, with the original continuation retained after each mark. Combined with PWI this gives a conditional projected-UI theorem under uniformly material-regular covariance planes.
+- **FGH30, independently audited conditional reduction:** its source, true receiver, moment, coarse/fine and weighted time-face calculations have NO_GAP_FOUND. FGH26 itself remains an unproved signed native comparison.
+- **FKG30, CHECKED auxiliary estimates:** exact KKT balance controls powered-loss gradients without a normalization or rare-channel blowup. Legal finite raw moments give static clipping/bit estimates. A compatible Gramian places dilation in the real mark directions, and its far fast-noise contribution is negligible on the declared schedule. Moderate-noise dilation remains unpaid.
+- **SGC30 v2, structural calibration:** bounded classical acceleration and zero jumps can produce singular monokinetic occupation with the same noisy-observation scale form as NGB. It blocks an inference from moment-current structure alone, not the actual stable-source problem.
+
+The next derivation concerns a log-fast observation and the exact signed derivative of a native accumulated-curvature potential. A proposal or a small static potential is not a completed current estimate. The active working versions and review status are recorded in the checkpoint.
+
+## Second milestone, retained verbatim
+
 # Second afternoon milestone: all-order preparation and a native powered-loss reduction
 
 The unrestricted target is **UNRESOLVED**. This eight-hour research window remains active until **2026-11-18 22:15:50 UTC**. The exact target is unchanged. The complete source and review map is the [afternoon index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md).

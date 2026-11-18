@@ -12,8 +12,13 @@ Fixed eight-hour window: **14:15:50–22:15:50 UTC** (15:15:50–23:15:50 Europe
 | TVC30 v2 | [Genuine short-age total-variation calibration](notes/communication_true_short_age_total_variation_calibration.md) | Author proof; independent audit pending | Refutes a TV-convergence shortcut, not positive common meet |
 | PFE30 v2 | [Prepared-cohort energy obstruction](notes/forecast_prepared_cohort_energy_obstruction.md) | [Root audit](audits/root_audit_prepared_cohort_energy_obstruction.md), NO_GAP_FOUND for reduction from HFP/HFL | Whole-cohort energy above the projection threshold can fail; a large good component or native-field argument remains possible |
 | FNH30 | [Power-hinge full-mark Fenchel current](notes/forecast_native_power_hinge_fenchel_full_marks.md) | [Root audit](audits/root_audit_native_power_hinge_fenchel_full_marks.md), NO_GAP_FOUND under declared premises | Fast observation's complete auxiliary dilation current remains unpaid |
-| FGH30 | [Growing powers, actual faces and dilation residual](notes/forecast_native_growing_power_faces_and_dilation_residual.md) | Conditional reduction; independent audit in progress | Prove the single signed native reserve-minus-dilation estimate FGH26 |
+| FGH30 | [Growing powers, actual faces and dilation residual](notes/forecast_native_growing_power_faces_and_dilation_residual.md) | [Independent audit](audits/communication_audit_native_growing_power_faces.md), NO_GAP_FOUND in the conditional reduction | Prove the single signed native reserve-minus-dilation estimate FGH26 |
 | MSR30 v2 | [Recovered singular spatial-time affine velocity support](notes/scalar_singular_spatial_time_affine_velocity_support.md) | [Root audit](audits/root_audit_singular_spatial_time_affine_velocity_support.md), NO_GAP_FOUND | Inherited PSH/PWI theorem independently reconstructed; **not new mathematical progress**. Actual jump-to-occupation rigidity remains open |
+
+| JEP30 v2 | [Genuine jump escape and Dini packing](notes/scalar_native_jump_escape_packing_and_dini_graph_exclusion.md) | [Independent audit](audits/communication_audit_jump_escape_dini_packing.md), NO_GAP_FOUND | Excludes scalar graphs and all-dimensional affine support with the declared critical/logarithmic material modulus; arbitrary conditional planes have no proved such modulus |
+| TGE30 v2 | [Quantitative thin tubes and conditional covariance tails](notes/communication_quantitative_jump_escape_tubes_and_covariance.md) | [Independent audit](notes/scalar_review_communication_thin_tube_packing.md), NO_GAP_FOUND | Gives logarithmic tube decay and conditional projected uniform integrability under uniform regularity of actual covariance planes |
+| FKG30 | [Native KKT gradients and compatible kernel geometry](notes/forecast_kkt_gradient_compatible_fast_kernel.md) | [Root audit](audits/root_audit_kkt_gradient_compatible_fast_kernel.md), NO_GAP_FOUND | Static gradients and fast-noise tail are paid; the signed moderate-noise native dilation remains open |
+| SGC30 v2 | [Singular-graph noisy-observation calibration](notes/scalar_singular_graph_gaussian_current_calibration.md) | Author proof; root read and reconstructed | A bounded-drift, zero-jump calibration. It blocks an inference from finite currents plus noisy observations, and is not an admissible stable-noise counterexample |
 
 ## Frozen source versions
 
@@ -33,6 +38,15 @@ Fixed eight-hour window: **14:15:50–22:15:50 UTC** (15:15:50–23:15:50 Europe
 - [audits/root_audit_prepared_cohort_energy_obstruction.md](audits/root_audit_prepared_cohort_energy_obstruction.md) — `06c3fd7c4c7ae8482759b6f884bf1d0f49017aee`
 - [audits/root_audit_native_power_hinge_fenchel_full_marks.md](audits/root_audit_native_power_hinge_fenchel_full_marks.md) — `37320b0c4f5d8bb74170697bc8c2011d12fcb959`
 - [audits/root_audit_singular_spatial_time_affine_velocity_support.md](audits/root_audit_singular_spatial_time_affine_velocity_support.md) — `32ad1c77041774aabe38559adc0d0198ebae6c36`
+
+- [notes/scalar_singular_graph_gaussian_current_calibration.md](notes/scalar_singular_graph_gaussian_current_calibration.md) — `3d55ec80ff949b85ebf50f16ea723c796e980413`
+- [notes/scalar_native_jump_escape_packing_and_dini_graph_exclusion.md](notes/scalar_native_jump_escape_packing_and_dini_graph_exclusion.md) — `ee2cc5575d57d705d54e0a8999ab05e560e390d3`
+- [audits/communication_audit_jump_escape_dini_packing.md](audits/communication_audit_jump_escape_dini_packing.md) — `2211ac8e1f51100c643fcf0a9ab0a1f4c9c8a70d`
+- [notes/communication_quantitative_jump_escape_tubes_and_covariance.md](notes/communication_quantitative_jump_escape_tubes_and_covariance.md) — `8df689d6506d6a3af9e0d34f9d4d87c1bf14427e`
+- [notes/scalar_review_communication_thin_tube_packing.md](notes/scalar_review_communication_thin_tube_packing.md) — `614b15e4ad548579626a30c88e4a91465084a9f0`
+- [audits/communication_audit_native_growing_power_faces.md](audits/communication_audit_native_growing_power_faces.md) — `9195f98a42d3814e7257944aebb5d30a1a111f78`
+- [notes/forecast_kkt_gradient_compatible_fast_kernel.md](notes/forecast_kkt_gradient_compatible_fast_kernel.md) — `c8b280815e3e4b819260dc09a2addd6345481ed4`
+- [audits/root_audit_kkt_gradient_compatible_fast_kernel.md](audits/root_audit_kkt_gradient_compatible_fast_kernel.md) — `ad00c95d8508d6874f17d92628801f094295ba0e`
 
 - DCO30 source: `1876859cd15bda6de1fd77c91fd9cb5f4a83778b`; root audit: `b46601b0572591fd953fb4393f7ff6ebde2300d2`.
 - Recovered PSH theorem: `cbaf64d3d6e6802eb2ecc393ba7c44533eaeee07`; PWI interface: `1d762b3b0f152ea96e8d4ef8a0125599f144223c`.
