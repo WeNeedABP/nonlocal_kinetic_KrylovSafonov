@@ -1,3 +1,20 @@
+# Fourth afternoon milestone: native clock amplification and exact receiving energy
+
+The unrestricted target remains **UNRESOLVED**. The eight-hour window is active until **2026-11-18 22:15:50 UTC**, unchanged across resumptions. Last checkpoint clock: **15:52:21 UTC**, elapsed **01:36:31**. [Complete current source and audit index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md).
+
+- **WFC30 / FLG30:** checked finite-power original-clock budgets, stopped higher moments, risk-sensitive gradient estimates and correctly weighted faces of an actual inward-clock potential. No derivative is inferred merely from small endpoints.
+- **SAC30 / PCM30 / HKS30:** one exact augmented loss has cutoff-uniform values and true receiver costs, an explicit amplified native clock, and genuine added stops with paid outer-one horizon debits. The relative gain covers every positive retained hinge. The signed dilation comparison remains open.
+- **FQS30:** a deterministic slowly varying log-fast profile keeps the loss power fixed. Its entire mark integral, coarse and fine faces, original source and true tails are checked. This turns native first-moment prices into \(C_q/A\), while preserving the separate dilation obligation.
+- **GBC30:** a decision-uniform convex test pays the full original receiving Bregman measure. Exact paired Gaussian algebra produces a native error without any extra age singularity. The resulting conditional closure requires a full frozen exponent below one.
+- **GCO30:** an exact scalar Cauchy computation shows that this Gaussian premise fails with a uniform gap for every amplitude, even for a constant row. This is a profile obstruction, not a target counterexample.
+- **LTF30:** transverse tails likewise prohibit the proposed uniform frozen-current shortcut for fixed-exponent log-fast kernels. The integrated native estimate is not excluded.
+- **DTC30:** the true upper-capped folded and raw brackets have the improved small-gray work bound. The untruncated bracket can be larger, and the nonzero early-gray receiving sink is retained.
+- **Provenance correction:** the focal lift of AVS was already established in FTS/TFO. It is recovered evidence about fixed-time spatial laws, not a new occupation theorem.
+
+The next action is the actual signed FQS/PCM current comparison, with one optimizer, genuine \(\pm w\) pairing, full receivers and the same original law. All current positive statements above have independent written reviews; their unresolved premises have not been promoted to conclusions.
+
+## Third milestone, retained verbatim
+
 # Third afternoon milestone: actual jump escape and optimized native gradients
 
 The unrestricted target remains **UNRESOLVED**, and the fixed eight-hour window remains active until **2026-11-18 22:15:50 UTC**. [Current source and audit index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md).

@@ -6,7 +6,7 @@
 
 Repository: `lukasniebel/nonlocal_kinetic_KrylovSafonov`, the sole connected name match and the repository identified in the original launch. Branch: `main`; configured upstream: `origin/main`. Starting head: `9a9cb4ac2eaa2b0860680c54e1589aa3c5a7866d`, original complete tree `fe6e455addc1f6a6a5b1d3774983b41c18676264`. No prior local edits were present.
 
-The first reviewed milestone was committed and pushed as `1f13b5484308417a151a2928cad77351d61a67ac`, and the second as `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`. It preserves the old checkpoint, README and SUMMARY in `research/2026-11-18-afternoon-continuation/inherited/`. The present checkpoint accompanies the next atomic non-force publication of the current notes and audits; its own commit identity is available from Git history.
+The first reviewed milestone was committed and pushed as `1f13b5484308417a151a2928cad77351d61a67ac`, the second as `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`, and the third as `5d2ae5fd7aec1f5b8a934a75274aeae9fe74bbe2`. It preserves the old checkpoint, README and SUMMARY in `research/2026-11-18-afternoon-continuation/inherited/`. The present checkpoint accompanies the next atomic non-force publication of the current notes and audits; its own commit identity is available from Git history.
 
 A verified sparse local checkout was created at `/workspace/scratch/a51326dfa0ef/nonlocal_kinetic_KrylovSafonov`, preserving the original complete index/tree. The execution filesystem became unavailable around 14:38–14:39 UTC. This did **not** end execution: clock, GitHub read/write and research tools remained available, and work continued through them. Unavailable local predecessor bytes are not represented as recovered: PFE30 v2 and RSC30 v3 explicitly identify their reconstruction. All current published results are attached to repository trees through the functioning connector. Ordinary task-owned commits and non-force pushes are authorized.
 
@@ -18,7 +18,7 @@ The inherited strongest full-class theorem covers \(\sigma=2s\le c_d(\lambda/\La
 
 ## Current checked and conditional mathematics
 
-Last recorded clock before this checkpoint: **2026-11-18 15:18:38 UTC**, elapsed **01:02:48**. Research continues within the unchanged window.
+Last recorded clock before this checkpoint: **2026-11-18 15:52:21 UTC**, elapsed **01:36:31**. Research continues within the unchanged window.
 
 - **DCO30:** one genuine record pairing pays the whole nested dyadic clock-overlap sum. A uniform nonsummable native lower series would close the sharp-profile contradiction; no such series is yet proved.
 - **BCP30:** a universal integrable forecast barrier gives genuine broad cohorts a two-scale concentration estimate and a positive Riesz exponent at every fixed order and contrast. Two separate written reviews found no gap. In dimension one this clears the projection energy threshold, but it does not pay the original clock/slack comparison.
@@ -38,12 +38,28 @@ Last recorded clock before this checkpoint: **2026-11-18 15:18:38 UTC**, elapsed
 
 See `research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md` for precise frozen versions, audits and scope.
 
+## Fourth milestone: exact native clock and observation work
+
+All sources and reviews are in the current source index.
+
+- **WFC30, CHECKED:** finite polynomial raw-overshoot weights preserve the full original folded clock and its absolute transport/generator budget. The extra concavity remainder is also paid. Only weighted first moments are inferred.
+- **FLG30 v2, CHECKED auxiliary statements:** the log-fast profile, risk-sensitive KKT estimate and stopped higher clock moments give small, correctly weighted faces for an actual inward-height envelope potential. Subtracting separate one-sided current bounds remains invalid.
+- **SAC30 and PCM30, CHECKED exact currents:** a single convex augmented loss uses continuous accumulated curvature as a history label. Positive finite mixtures of shifts have cutoff-independent values, source slopes, KKT constants and true receiver tails. They amplify the actual clock only through the displayed saturation coefficient.
+- **HKS30, CHECKED:** a genuine additional clock stop and phase fence have paid true receiving debits for outer power one and an integrable horizon weight. On that retained law the PCM gain is uniform relative to every positive hinge, including arbitrarily small hinges. It does not create curvature where none is present.
+- **FQS30, CHECKED observation lemma:** fix a sufficiently large structural integer \(q\), let \(A\to\infty\), \(A=o(\log(1/\alpha))\), and use \(b_A=1+c/\log A\), \(\delta\asymp\alpha A\). The full-mark split at \(\log|w|=A^2\) is uniform for both neighboring powers. The fine rate can be chosen by selecting \(q\) first. Native first-moment prices are \(C_q/A\). A fixed observation amplitude makes the inverse-kernel mark exponent integrable; it does not pay dilation.
+- **GBC30, CHECKED conditional comparison:** a single convex test bounds all decision-specific Bregman energies by an actual finite measure of mass \(C_q\alpha/\delta\). An exact paired Gaussian identity yields a full current with no extra age factor on this measure at outer power one. Its closure requires a separate full frozen exponent \(\gamma<1\).
+- **GCO30, CHECKED obstruction:** that Gaussian exponent has an amplitude-independent gap above one already for \(d=1,\sigma=1\) and a constant row. The GBC current remains valid, but Gaussian amplitude tuning cannot satisfy its premise.
+- **LTF30, CHECKED obstruction:** for a fixed log-fast exponent \(1<b<2\), a transverse-tail calculation rules out a uniform pointwise frozen-current bound. It does not rule out a native integrated signed estimate.
+- **DTC30 v2, CHECKED:** tangent-linear tests pay upper-capped folded and raw own-bit brackets by \(C(\alpha g+\alpha^2)\), retaining all true final marks. The full bracket need not have this bound, and an early gray stop still removes a nonzero actual receiver loss.
+- A proposed focal AVS lift was checked against the archive and found already proved in **FTS/TFO**. It is recovered support, not new progress. FTS gives fixed-time spatial singularity; it does not prove singular ordinary spatial-time occupation or refute the classical Hölder target.
+
 ## Next executable action and active work
 
-The active positive route is the exact native powered-loss current. A new schedule using a fast kernel with logarithmic exponent \(1<b<2\) is being derived: its proposed full-mark condition is \(D^{b-1}=o(q)\), with interval gap \(\delta\asymp\alpha qD\), and the actual stopped curvature clock has proposed moments \(EK^r\lesssim\alpha\delta^{r-1}\). These newer statements are under review and are not yet treated as a solved current.
+The active positive route now uses **FQS + PCM + HKS** on the original classical law. At the one actual minimizing decision, derive a valid lower bound for the horizon-weighted sum of amplified native curvature and full receiving reserve minus compatible auxiliary dilation. Keep the actual \(\pm w\) pair: CPB controls paired second differences, not a possibly divergent absolute first-increment integral. A static small excess, a small inverse-mark coefficient, or a small endpoint probability does not pay an unsigned age integral.
 
-The forecast worker is differentiating an inward folded-height shift \(H\mapsto H+\theta K\) through genuine minimized risks. The communication worker is checking a distinct exact-envelope/current implementation and weighted actual-clock estimates. The scalar worker is independently checking the log-fast/clock interface and the remaining geometric approximation threshold. Root owns independent reviews, the exact target, navigation and atomic publication. The critical risk is an uncharged active-decision derivative or an age-dependent multiplier on the native curvature clock; static smallness alone cannot pay either.
-The decisive remaining obligation is a valid native communication or signed current estimate strong enough to force the original sharp-profile contradiction. Generic phase density, future-conditioned replacement laws, uncharged receiver tails, or old local Brownian entropy formulas cannot be substituted. Continue substantive research until a complete candidate passes audit, the fixed deadline arrives, or a genuine execution boundary occurs. A context compaction is not such a boundary.
+The forecast and communication workers are deriving complementary exact paired-current estimates. The scalar worker is auditing the new interfaces and investigating an independent implication of the inherited singularity constructions. Root maintains independent checks, the exact target and atomic publication while continuing the direct mathematical analysis.
+
+The decisive target obligation is still a native communication or signed-current estimate strong enough to contradict the exact sharp-failure profile. No generic phase density, copied future law, uncharged receiver tail, or local Brownian formula may replace it. Continue substantive research until a complete candidate passes audit, the fixed deadline arrives, or a genuine execution boundary occurs. Context compaction and the earlier local-filesystem disconnection are not such a boundary while the remaining tools function.
 
 ## Exact target (verbatim)
 

@@ -53,3 +53,50 @@ Fixed eight-hour window: **14:15:50–22:15:50 UTC** (15:15:50–23:15:50 Europe
 - PFE30 v2 and RSC30 v3 transparently reconstruct their arguments after the execution workspace disconnected. They do not claim byte-for-byte restoration of their unavailable local predecessors.
 
 Inherited proofs and audits remain in the [morning source index](../2026-11-18-morning-continuation/SOURCE_INDEX.md). The original checkpoint, README and SUMMARY bytes remain in [inherited](inherited/).
+
+## Fourth milestone: native clock, fixed powers and exact errors
+
+| Claim | Source | Independent review | Scope / remaining obligation |
+|---|---|---|---|
+| WFC30 | [Finite-power folded clock](notes/communication_finite_power_weighted_fold_clock.md) | [Root](audits/root_audit_finite_power_weighted_fold_clock.md), NO_GAP_FOUND | Weighted first moments, not arbitrary decision-weighted higher work |
+| FLG30 v2 | [Log-fast observation and inward clock potential](notes/forecast_logfast_observation_stopped_clock_potential.md) | [Scalar](notes/scalar_review_logfast_stopped_clock_potential.md), NO_GAP_FOUND | Exact small potential faces; dynamic signed comparison open |
+| SAC30 | [Single saturating augmented current](notes/communication_saturating_clock_augmented_native_current.md) | [Forecast](notes/forecast_audit_saturating_clock_augmented_current.md), NO_GAP_FOUND | Full true-receiver identity; dilation remains |
+| PCM30 | [Power-law finite shift mixture](notes/communication_power_law_clock_mixture_uniform_faces.md) | [Forecast](notes/forecast_audit_power_law_clock_mixture.md), NO_GAP_FOUND | Cutoff-uniform loss and localized clock amplification |
+| HKS30 | [Honest extra stops and relative gain](notes/communication_honest_clock_stops_uniform_relative_gain.md) | [Forecast](notes/forecast_audit_honest_clock_stopping_and_caps.md), NO_GAP_FOUND | True receiver payment at fixed \(q\), outer one and integrable age weight |
+| FQS30 | [Fixed-power variable log-fast profile](notes/forecast_fixed_power_variable_logfast_profile.md) | [Root](audits/root_audit_fixed_power_variable_logfast_profile.md), NO_GAP_FOUND | All marks and both faces paid; compatible dilation is separate |
+| GBC30 | [Gaussian comparison and universal native energy](notes/forecast_gaussian_bregman_comparison_native_error.md) | [Scalar](notes/scalar_review_gaussian_bregman_comparison.md), NO_GAP_FOUND | No-extra-age-factor error at outer one; closure conditional on full \(\gamma<1\) |
+| DTC30 v2 | [Early-gray cap work and exact receivers](notes/scalar_early_gray_truncated_native_work_and_receivers.md) | [Root](audits/root_audit_early_gray_truncated_native_work.md) and [forecast](notes/forecast_audit_honest_clock_stopping_and_caps.md), NO_GAP_FOUND | Capped work only; early nonzero receiving loss remains |
+| LTF30 | [Transverse log-fast frozen-current obstruction](notes/root_logfast_transverse_frozen_current_obstruction.md) | [Scalar](notes/scalar_review_logfast_transverse_frozen_current.md), NO_GAP_FOUND | Fixed-exponent profile obstruction, not target disproof |
+| GCO30 | [Cauchy-order Gaussian clock obstruction](notes/communication_gaussian_frozen_clock_cauchy_obstruction.md) | [Scalar](notes/scalar_review_cauchy_gaussian_clock_obstruction.md), NO_GAP_FOUND | Full Gaussian exponent has a uniform gap above one at a constant scalar Cauchy row |
+
+### Fourth-milestone frozen blobs
+
+- [notes/communication_finite_power_weighted_fold_clock.md](notes/communication_finite_power_weighted_fold_clock.md) — `609928baa2f39b5307d6e4d15a1f5f7ae8c82a90`
+- [audits/root_audit_finite_power_weighted_fold_clock.md](audits/root_audit_finite_power_weighted_fold_clock.md) — `cb1ff01cf8e63ad22f842bafc410bebb16a26ee0`
+- [notes/forecast_logfast_observation_stopped_clock_potential.md](notes/forecast_logfast_observation_stopped_clock_potential.md) — `9a49d2ac18389fc7bc1c1ce48535ac1b0d012f5a`
+- [notes/scalar_review_logfast_stopped_clock_potential.md](notes/scalar_review_logfast_stopped_clock_potential.md) — `60395f07f8af67014675f7c65f2900f02d5b7f52`
+- [notes/communication_saturating_clock_augmented_native_current.md](notes/communication_saturating_clock_augmented_native_current.md) — `a6c7255273ce317e5358d7fc85952b039c59ecef`
+- [notes/forecast_audit_saturating_clock_augmented_current.md](notes/forecast_audit_saturating_clock_augmented_current.md) — `a8a86cc8a1f951e1a0dda614fa8744d337a26075`
+- [notes/root_logfast_transverse_frozen_current_obstruction.md](notes/root_logfast_transverse_frozen_current_obstruction.md) — `895e448ec1707f5a82faa42c710cf28903b77ee6`
+- [notes/scalar_review_logfast_transverse_frozen_current.md](notes/scalar_review_logfast_transverse_frozen_current.md) — `b64fe2dfb6f3c87838c646a3030722a376f36860`
+- [notes/communication_power_law_clock_mixture_uniform_faces.md](notes/communication_power_law_clock_mixture_uniform_faces.md) — `9bbea091aa535bb5df6aa661aa952f50c62ba3b1`
+- [notes/forecast_audit_power_law_clock_mixture.md](notes/forecast_audit_power_law_clock_mixture.md) — `e0b4c792ea8c0c849827eef84d091429847c582e`
+- [notes/communication_honest_clock_stops_uniform_relative_gain.md](notes/communication_honest_clock_stops_uniform_relative_gain.md) — `6530a02272d4911661cf1c7526ca4187ebf4bc43`
+- [notes/forecast_audit_honest_clock_stopping_and_caps.md](notes/forecast_audit_honest_clock_stopping_and_caps.md) — `201d059d0f6d376f25acbe3209aa2650e170983f`
+- [notes/forecast_fixed_power_variable_logfast_profile.md](notes/forecast_fixed_power_variable_logfast_profile.md) — `39c3b06d8d93225dcef4cca9979c689f843f0c6a`
+- [audits/root_audit_fixed_power_variable_logfast_profile.md](audits/root_audit_fixed_power_variable_logfast_profile.md) — `14a2719585fc4a8417a114399c27d18d943d2fc0`
+- [notes/forecast_gaussian_bregman_comparison_native_error.md](notes/forecast_gaussian_bregman_comparison_native_error.md) — `75938f0c5391498ee283f78d9a18ec1b32963c8e`
+- [notes/scalar_review_gaussian_bregman_comparison.md](notes/scalar_review_gaussian_bregman_comparison.md) — `e22841bd989f1385b09309903fb13bfd1103a985`
+- [notes/scalar_early_gray_truncated_native_work_and_receivers.md](notes/scalar_early_gray_truncated_native_work_and_receivers.md) — `df2d855408a27eff36a79821b439058ea22c5eb8`
+- [audits/root_audit_early_gray_truncated_native_work.md](audits/root_audit_early_gray_truncated_native_work.md) — `8993bc93129ad636d2007209751b5aa6cc582311`
+- [notes/communication_gaussian_frozen_clock_cauchy_obstruction.md](notes/communication_gaussian_frozen_clock_cauchy_obstruction.md) — `24bfb13a356b6e36926b9f3892e70440313743b3`
+- [notes/scalar_review_cauchy_gaussian_clock_obstruction.md](notes/scalar_review_cauchy_gaussian_clock_obstruction.md) — `c4524aaacb5eabe5980b69bbdf47c9567880c233`
+
+### Recovered focal singularity, not new progress
+
+The AVS focal lift is already contained in FTS,
+[comm_focal_terminal_spatial_singularity.md](../2026-11-03-evening/comm_focal_terminal_spatial_singularity.md),
+blob `cfc07cc3f7c3f9502dc48a2ccc82f1123bc5bc0a`.
+TFO v1.1, blob `2c661d07d3a1d3753fcc3ae0facc5486e2877924`,
+also records product births and a fixed-time refresh obstruction.
+These results do not establish singular ordinary spatial-time occupation or defeat every positive classical Hölder exponent at one tuple.
