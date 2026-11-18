@@ -1,5 +1,58 @@
 # Third-milestone route decisions — 17 November evening
 
+## Ninth milestone: positive channels and the exact remaining covariance current
+
+The exact target remains UNRESOLVED. Research remains ACTIVE within the
+fixed window ending 2026-11-18 04:39:15 UTC.
+
+PCE now realizes the entropy-weighted approximation with a constant full
+stable baseline and finitely many NONNEGATIVE scalar channels. Its source
+cost is C_T Z[tau+epsilon B^(3-sigma)+B^(-sigma)], with polynomial channel
+count and a fixed latent dictionary. CAC gives the exact finite-channel
+current: nonnegative common Bregman terms, a shared nonhomogeneous Euler
+defect, and the signed coefficient-bit covariance term. Deactivating whole
+shells below r_h=tau^(1/(2-sigma))/kappa_h pays the shared defect by
+C delta Z tau^(-sigma/(2-sigma)), with no channel-rank multiplier. A smaller
+polynomial delta is compatible with the already checked source gates.
+
+The remaining current is exactly (r/2) times the integral of the paired
+increments of Z_delta=(P1^delta-P0^delta)/delta and W=P u(1-u)(A1-A0),
+summed over the actual positive channels. Its sign/payment is UNPROVED.
+The full kinetic commutator, copy and time faces must also be retained.
+No subtraction of unpolarized PEA inequalities supplies this current.
+
+KPF verifies fixed copies conditional on ONE original bit, the true
+axis-supported product jump measure, stable-observation fine faces and
+R_H,k squared = k R_H squared. Fixed sufficiently many copies pay the
+polynomial coefficient-potential boundary costs. CCG nevertheless gives
+a full Cauchy stable example with coarse entropy of order one and current
+debit of order square root of k; one-bit information alone does not give
+a copy-count independent clock.
+
+CSE isolates the density-score term. PSO proves an obstruction to a local
+ALL-GRADIENT positive zero-pure-axis scalar potential over arbitrarily
+long log-density strips. SCB and SCG extend that precise ansatz to bounded
+coarse bands and universal constant-posterior Gaussian coarse tests.
+These results do NOT exclude an arbitrary signed spatially integrated,
+explicitly observation-dependent or native-history identity. RRC checks
+the latter possibility: a relative reference changes the raw score to a
+relative score, while a changed reference speed adds a real score term;
+a constant reference has a nonvanishing coarse dilation face.
+
+The native route has a sharper communication criterion. OCC's bounded
+hinges give optional phase-approach capacity and a bound on the common
+submeasure of the two ACTUAL conditional terminal phase laws. A true
+position crossing already has paid native feature deficits, but a full
+phase overlap lower bound remains missing. A fixed-terminal coupling may
+be noncoadapted; a new random meeting-time argument needs the joint native
+submartingale property. SBE's signed-reservoir boundary test is now checked
+only in its declared combined first-variation sense.
+
+Next work is a genuine native finite-time covariance or communication
+estimate, or a signed integrated/reference current with its full faces.
+The exact target, its quantifiers and the fixed deadline are unchanged.
+
+
 ## Eighth milestone: exact native terminal tests and paid finite-factor sources
 
 The exact target remains UNRESOLVED. The fixed eight-hour window remains

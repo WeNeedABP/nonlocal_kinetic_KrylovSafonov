@@ -47,59 +47,58 @@ values, law/profile identity, structural constant dependencies and limiting orde
 
 ## Current evidence and next executable research
 
-Target v1 remains UNRESOLVED. The eighth milestone is described in README.md,
+Target v1 remains UNRESOLVED. The ninth milestone is described in README.md,
 SUMMARY.md and docs/research/CURRENT_STATE.md. Exact checked proof/review bytes
 are indexed in research/2026-11-17-evening-continuation/SOURCE_INDEX.md.
 
-FIO/CTI now defeat a GENERIC instantaneous full-interval current for every
-bounded positive even auxiliary row and fixed smooth convex coordinate
-changes. LZR gives exact localized-risk true-sink/copy identities, while
-LPC defeats that risk's generic instantaneous relative clock. None is a
-full native near-bit history or an original-target counterexample.
+PCE/CAC now give a positive-channel observed approximation and exact current
+split. Both whole-shell masks change only c_h; the latent vector b is fixed.
+Core, cell and true one-sided tail errors vanish with polynomial factor
+radius. The shared Euler defect is paid with a smaller polynomial density
+exponent and no channel-rank multiplier. The leading signed current is
+(r/2) sum_j integral delta_w Z_delta times delta_w(P C_j), with
+Z_delta=(P1^delta-P0^delta)/delta and C_j=u(1-u)(A1,j-A0,j).
+Its full signed payment is still missing, as are any omitted kinetic/copy/
+time faces. Unpolarized PEA inequalities cannot be subtracted.
 
-NTE/EGE provide exact native compensator and full Euler-test entropy bounds.
-SER/DCS retain the true stopped reservoir but continue the SAME physical
-phase and original bit, giving one current covariance and the actual full
-terminal Euler mass. The fixed-test linear PKC discount is retained.
-Moving tests, the negative carrier and the signed dynamic current remain.
+KPF checks the one-original-bit fixed-copy law, true axis-supported marks,
+R_H,k squared=k R_H squared, and polynomial stable fine boundaries. CCG's
+full Cauchy example rules out a copy-count independent coarse current.
+CSE/PSO/SCB/SCG retain precise local all-gradient potential obstructions;
+they are not general signed-integral or native-history impossibility
+theorems. RRC retains the exact reference score and coarse dilation.
 
-The finite-factor route now has two checked source repairs in every d and
-sigma. CSP's concave binary test has a small density correction, a fixed-
-floor monotone repair and an exact nonhomogeneous Euler defect. MOM uses
-bounded high-moment mark factors; EWR uses logarithmic color gradients and
-joint Gaussian-mixture entropy. Both pay the bulk, paired core and true
-one-sided large tail with polynomial factor radius. Only c_h activates
-whole shells; the latent vector b is fixed throughout the auxiliary flow.
-The original process is unchanged. RQP's earlier crude precision feedback
-is a certificate limitation, explicitly repaired by these sharper sources.
+OCC checks optional native phase-approach capacity and actual conditional
+terminal common-submeasure bounds. At a true position crossing the native
+deficits are already paid. Full phase overlap or vertical invariance on
+that crossing law remains unproved. Fixed-terminal couplings need only
+the actual marginals; a newly chosen random meeting time needs an admitted
+joint filtration. SBE's combined first-variation audit is now complete.
 
-Next executable work:
-1. Derive the COMPLETE finite-factor signed binary physical current and
-   coefficient-potential boundaries. Unpolarized PEA inequalities cannot
-   be subtracted. Keep the exact CSP Euler defect and tail direction.
-2. Verify a fixed-k common-original-bit product law, axis-supported jumps,
-   factor-radius scaling and stable-observation fine boundary. Polynomial
-   factor costs alone do not establish the tensor current.
-3. Continue the native signed-history route with the real near-bit initial
-   law, true stopped reservoir values and common phase continuation. Keep
-   the actual terminal-test clock and all negative post-stop carriers.
+The earlier BSH/SAC/SBR native laws and exact reservoirs, NTE/EGE terminal
+entropy, DCS continued-phase interface, MOM/EWR all-dimensional source
+repairs, and FLC CONDITIONAL fractional-current closure remain valid at
+their written scopes. No full native current is inferred from NFS's
+near-cap part, and no generic phase absolute continuity is available.
 
-FLC28 v2 still gives the complete conditional logarithmic covariance
-propagation and endpoint contradiction from a FULL fractional source-score
-current and its exact integrating-factor payment. NFS/ECS alone supply
-only the near-cap contribution, and the generic low term is not positive.
+Next executable actions:
+1. Pay the exact CAC covariance sum using actual native time history, or
+   a signed spatially integrated potential with all reference/copy faces.
+2. Test actual fixed-terminal phase overlap from equal positions and
+   differing velocities; preserve full rows and true reset/exit laws.
+3. Check a spatial-only moment/entropy identity as a separate alternative,
+   retaining stable moment limitations and finite-activity countertests.
 
-Publications one through six remain in their saved receipts. Publication
-seven is bca4d5faf084bb3331c782f20faf97f1ce3eba21, tree
-ce4de16ff71ff665d9d8b1afda859467454ac185. All 7,909 remote leaf paths were
-verified at 2026-11-18 01:46:22 UTC; local HEAD/index match publication seven.
-Publication eight is being prepared from that full tree while research
+Publication eight is afdc7d99461cb236e67ed665a764ad1fbfe3d272, tree
+1bdc5810f8ddf1842a11ded4a3a9f9cde400fd9b. All 7,946 remote leaf paths
+were verified at 2026-11-18 02:29:44 UTC; local HEAD/index match it.
+Publication nine is being prepared from that full tree while research
 continues. No execution boundary has occurred.
 
-Latest observed clock: 2026-11-18 02:21:28 UTC, elapsed 5:42:13.
+Latest observed clock: 2026-11-18 02:54:50 UTC, elapsed 6:15:35.
 Research remains ACTIVE. Fixed deadline: 2026-11-18 04:39:15 UTC.
-Three actual workers continue alongside root on the finite-factor binary
-current, its common-bit tensor interface and exact scoped stress tests.
+Three actual workers continue alongside root. The later primary-source
+scope recheck is saved and supplies no theorem covering the exact target.
 
 ## Exact target (verbatim)
 

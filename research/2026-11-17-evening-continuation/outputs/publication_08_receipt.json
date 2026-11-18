@@ -1,0 +1,367 @@
+{
+  "publication": 8,
+  "parent_sha": "bca4d5faf084bb3331c782f20faf97f1ce3eba21",
+  "commit_sha": "afdc7d99461cb236e67ed665a764ad1fbfe3d272",
+  "tree_sha": "1bdc5810f8ddf1842a11ded4a3a9f9cde400fd9b",
+  "remote_leaf_paths": 7946,
+  "local_leaf_paths": 7946,
+  "all_paths_modes_types_hashes_match": true,
+  "verified_utc": "2026-11-18 02:29:44 UTC",
+  "target_verbatim_verified": true,
+  "manifest": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ee9dde001d69c1fac6e0524876e576840328322",
+      "size": 3419,
+      "known_remote_blob": false
+    },
+    {
+      "path": "SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d86b0ae599497af0e2cb985c4d107886e1906e2",
+      "size": 222193,
+      "known_remote_blob": false
+    },
+    {
+      "path": "checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcf06b9b0fc3b8dab09dfc531ed46788d8588e1c",
+      "size": 7645,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf47725b4a6170490113207ea86182e0f54c65ef",
+      "size": 85629,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "598e5c686ef45ab022f1fd55d330d6d327fc87a7",
+      "size": 167223,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a742e7146cab3a3acdda0b2c794e7e48abbea91b",
+      "size": 83991,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/SOURCE_INDEX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c42b7c60ca5f5d67d3e162879894d52159dfaa3",
+      "size": 57633,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_concave_signed_binary_density_power.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe2c0b38e06370d7710af32bd14600a37aae89f6",
+      "size": 4075,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_continued_phase_terminal_interface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c91e6682f39ae538d35b4ee9431dc50d22f1ffcc",
+      "size": 4217,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_full_interval_nonpositive_cost_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14e7e64109ebf11d7a58e7c01370e190982b36d0",
+      "size": 6064,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_gaussian_interval_translation_duality.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b60d9464faadad973082672a92e667f71bdbe22",
+      "size": 4220,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_bounded_power_factor_precision_feedback.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36472133b960cb999f138e2fee188e9d654da2a8",
+      "size": 5099,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_full_interval_nonpositive_cost_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "202231bb1fefb5863eb2bd029d512cdc80a388b0",
+      "size": 5089,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_high_moment_bounded_mark_factorization.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24f502223e78d3ca3475c1b17213d2cdfd7ad776",
+      "size": 6203,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_localized_risk_true_sinks_gaussian_copy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d8907ee49d4ec7a807dafea793815f6c6b76220",
+      "size": 4448,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_binary_power_euler_terminal_entropy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b840e9f83c4fddcf05a64f7ef42d9e94d8b4c471",
+      "size": 3732,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_convex_transformed_interval_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74774cd591648738090ecf3ace07acf331bd9609",
+      "size": 4962,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_entropy_weighted_mark_residual.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9db81169296e1f79c639257d25de417ddd445adf",
+      "size": 9821,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_localized_reservoir_near_cancellation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83ec2f1a43ba636163a3c0b7a6a352e5957d7935",
+      "size": 6360,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_signed_euler_true_receiving_reservoir.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88ba20eacb1a0a2d1a719a4e9e4e72b01f225517",
+      "size": 4145,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_three_height_full_interval_sign_row.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb4fbf96d978a12b79f3a934e77f7791b13cb3e8",
+      "size": 3598,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/root_audit_native_compensator_terminal_entropy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfdbcecfec60f254428c8c370537469af421314d",
+      "size": 3105,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_binary_power_euler_gradient_terminal_entropy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32b8f595131a6c3a2f670c681406d44cdedff045",
+      "size": 5093,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_high_moment_bounded_mark_factorization.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce55e32a8b50e593893916261fbb5f8dfbb0be6f",
+      "size": 11388,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_signed_euler_reservoir_and_true_receivers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45f9b6d416c4bb2c961f6db35cb2b7f3188280c6",
+      "size": 6546,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_concave_signed_binary_power_and_small_density_correction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63c7990674ab58bf8a66cecf64aeb09c3c618a56",
+      "size": 10157,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_convex_transformed_interval_current_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f07a0a13f5fae3db010d87f0e8ee8cde3207d83",
+      "size": 7738,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_gaussian_interval_translation_duality_and_minimax.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da3fd1b359c637835e9a0ed875ad77878966ae4f",
+      "size": 8774,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_localized_reservoir_risk_near_cancellation_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3cf473ee802d3c3d3de5123484a0230967e74b8",
+      "size": 10642,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_continued_phase_stopped_reservoir_terminal_interface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a28ecbb34671788a92c89e0d0691d40242f7cd9b",
+      "size": 9484,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_full_interval_nonpositive_cost_current_obstruction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fddcd199f420b58d49f1ab9012341705d14391e5",
+      "size": 19586,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_localized_risk_true_sinks_and_gaussian_copy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ac8dcf64c8d7f5e12b830b94a311253ca73c6eb",
+      "size": 11949,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_signed_euler_boundary_full_mark_test.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cf65712b0477f56c25459337683a23b9e2e5d0d",
+      "size": 10414,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_bounded_power_residual_and_factor_precision_feedback.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62246ec1d8e1772094cf98426f5eef508fa34f3b",
+      "size": 9836,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_entropy_weighted_mark_residual_without_inverse_power.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "387989a2fc5d9c5fca1d5302bcd87f450345bf3a",
+      "size": 14560,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/outputs/publication_07_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95bbdc1d5b1de3adb2bc9d69e93a7105b533af31",
+      "size": 7731,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/product_concave_signed_binary_power_and_small_density_correction_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c20ea8de44fdd1740961d689447fe3e7a88d185",
+      "size": 8415,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/product_convex_transformed_interval_current_obstruction_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b31ae914a06743dd4c63bfaa08b7bf8d4e7e39a",
+      "size": 7517,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/receiving_audit_entropy_weighted_mark_residual_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9db0a654376c54e9b8c8c46a1ec3aaefd2bd8813",
+      "size": 9453,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/receiving_continued_phase_stopped_reservoir_terminal_interface_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e639e9bb9d6ba1bd18e340d0347d8061cef95374",
+      "size": 8811,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/receiving_full_interval_nonpositive_cost_current_obstruction_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c61ca2a50d8eb0af13049b1a35395316123637e",
+      "size": 18883,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/receiving_localized_risk_true_sinks_and_gaussian_copy_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "934ad1ec5dde8af3cb50bf3589ed88e103ebaf1b",
+      "size": 9947,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/receiving_signed_euler_boundary_full_mark_test_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b44ff1363ed831bc7480e112f4b94c62b7a02472",
+      "size": 9219,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/root_entropy_weighted_mark_residual_without_inverse_power_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03fe3e52fef89881215b191b9a3d433ff8e573dd",
+      "size": 13811,
+      "known_remote_blob": false
+    }
+  ],
+  "local_head_and_index_synchronized": true,
+  "window_remains_active": true
+}

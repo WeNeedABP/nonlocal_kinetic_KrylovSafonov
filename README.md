@@ -41,14 +41,24 @@ observed approximation sources in every dimension and stable order with
 polynomial factor radius. EWR uses a logarithmic color-gradient entropy
 bound; MOM uses bounded high-moment correction. Both retain the original
 law, fixed latent labels, true tails and the one-sided sign of the current.
+PCE simplifies the approximation to positive scalar channels. CAC pays
+their common Euler defect and isolates the exact signed coefficient-bit
+covariance term. KPF verifies the fixed-copy common-bit fine/rank bounds.
+OCC supplies actual stopping-time and terminal-overlap upper bounds.
 All checked statements have matching written reviews in the source index.
 
 ## Current bottleneck and next action
 
-Derive the finite-factor SIGNED BINARY physical current and its actual
-coefficient-potential faces; unpolarized PEA inequalities cannot be
-subtracted. Check the fixed-copy common-original-bit endpoint/rank algebra.
-In parallel, seek a native history-dependent signed reservoir current.
+Pay CAC's exact finite-channel covariance current, retaining the full
+kinetic/copy/time terms and actual potential faces. In parallel, prove a
+native finite-time communication or signed reservoir estimate. The fixed-
+copy endpoint/rank interface is now checked; it does not supply the current.
+
+PSO/SCB/SCG rule out specified local all-gradient potential ansatzes, not
+all integrated or native-history arguments. Explicit reference potentials
+retain RRC's reference score and coarse dilation terms. CCG excludes a
+copy-count independent coarse clock. OCC retains the genuine phase-overlap
+gate after a position crossing.
 
 FIO/CTI defeat the generic instantaneous interval current even after free
 auxiliary-row optimization and fixed smooth convex coordinate changes.

@@ -94,6 +94,18 @@ not formal verification or a complete target proof. Exact current bytes below.
 | MOM28 v1 | [material_high_moment_bounded_mark_factorization.md](notes/material_high_moment_bounded_mark_factorization.md)<br>`ce55e32a8b50e593893916261fbb5f8dfbb0be6f` | [product_audit_high_moment_bounded_mark_factorization.md](audits/product_audit_high_moment_bounded_mark_factorization.md)<br>`24f502223e78d3ca3475c1b17213d2cdfd7ad776` | CHECKED bounded high-moment factors, full stable-kernel derivative growth, fixed latent labels with active mark features, exponentially small bulk/core source and true one-sided tail. Polynomial factor cost pays the source for all d,sigma. |
 | EWR28 v2 | [root_entropy_weighted_mark_residual_without_inverse_power.md](notes/root_entropy_weighted_mark_residual_without_inverse_power.md)<br>`387989a2fc5d9c5fca1d5302bcd87f450345bf3a` | [receiving_audit_entropy_weighted_mark_residual.md](audits/receiving_audit_entropy_weighted_mark_residual.md)<br>`9db81169296e1f79c639257d25de417ddd445adf` | CHECKED joint Gaussian-mixture entropy bounds the actual logarithmic color gradient against derivative kernels. Positive Jackson bulk, paired core and true one-sided tail are paid without 1/delta, with polynomial factor radius in every d,sigma. |
 
+| KPF28 v1 | [material_common_bit_product_stable_fine_and_factor_interface.md](notes/material_common_bit_product_stable_fine_and_factor_interface.md)<br>`ce168742b3c4957b4f800b1abd6619c019708412` | [product_audit_common_bit_stable_product_factor_interface.md](audits/product_audit_common_bit_stable_product_factor_interface.md)<br>`0795c9b3383021289d75097845959613c78fe5ef` | CHECKED fixed-copy original-bit product, axis-supported stable marks, polynomial fine faces and R_H,k squared = k R_H squared. No signed-current tensor theorem. |
+| PCE28 v1 | [root_positive_cell_channels_entropy_weighted_source.md](notes/root_positive_cell_channels_entropy_weighted_source.md)<br>`559287ad7c3006b25da1517bcbae6aab5bd2a8d1` | [receiving_audit_positive_cell_entropy_weighted_source.md](audits/receiving_audit_positive_cell_entropy_weighted_source.md)<br>`1c0d9a4bbd1fb751ac7ff520fef8c9bc9a66dd58` | CHECKED positive scalar cell channels plus the full stable baseline; entropy-weighted source paid in every d,sigma with polynomial rank and fixed latent dictionary. |
+| CAC28 v1 | [product_positive_channel_covariance_current_decomposition.md](notes/product_positive_channel_covariance_current_decomposition.md)<br>`9a0eec6bfb74193c7f775e928a6df3f89bf89950` | [material_audit_positive_channel_covariance_current.md](audits/material_audit_positive_channel_covariance_current.md)<br>`1e2d2810add381796cfdf676f23e08bce70e30ca` | CHECKED exact positive-channel decomposition, nonnegative common Bregman terms, paid shared Euler defect and retained signed coefficient-bit covariance current. Lower whole-shell mask has no channel-rank loss. |
+| CSE28 v1 | [receiving_concave_binary_finite_edge_density_score_test.md](notes/receiving_concave_binary_finite_edge_density_score_test.md)<br>`12465788fe017c9f54ec3f781d947f972dedf161` | [product_audit_concave_binary_finite_edge_density_score.md](audits/product_audit_concave_binary_finite_edge_density_score.md)<br>`7f5e1271efd56c2ad00812144bd8366537963cb9` | CHECKED constant conditional-coefficient local density-score test; simple covariance gradients do not pay the missing radial term. No native-history impossibility. |
+| PSO28 v1 | [product_positive_scalar_potential_log_density_strip_obstruction.md](notes/product_positive_scalar_potential_log_density_strip_obstruction.md)<br>`0adc1c3371edbed97c45bb8f7a1e1aeb380d6795` | [receiving_audit_positive_scalar_log_strip_obstruction.md](audits/receiving_audit_positive_scalar_log_strip_obstruction.md)<br>`4aa6f1793bd48ce56fb61f37138cd6c944fa239c` | CHECKED long-strip obstruction to local ALL-GRADIENT positive zero-axis scalar potentials; explicit observation, spatial integration and native restrictions remain outside its scope. |
+| SCB28 v1 | [receiving_signed_coarse_band_log_density_obstruction.md](notes/receiving_signed_coarse_band_log_density_obstruction.md)<br>`81a187c270567df328330b03f636ca73277b942a` | [product_audit_signed_coarse_strip_and_gaussian_tests.md](audits/product_audit_signed_coarse_strip_and_gaussian_tests.md)<br>`c3b14a754ce911a4d51c7ec635684cf59597c91d` | CHECKED extension of the same all-gradient ansatz to a fixed coarse-band lower bound. It does not exclude every signed integrated current. |
+| SCG28 v2 | [receiving_signed_coarse_gaussian_integral_obstruction.md](notes/receiving_signed_coarse_gaussian_integral_obstruction.md)<br>`5fc9fc0ba2eddb1550ccf6668df5cd22a10d5d62` | [product_audit_signed_coarse_strip_and_gaussian_tests.md](audits/product_audit_signed_coarse_strip_and_gaussian_tests.md)<br>`c3b14a754ce911a4d51c7ec635684cf59597c91d` | CHECKED universal constant-posterior coarse Gaussian integral tests imply the strip obstruction; no transfer to a fixed separated native anchor class is asserted. |
+| RRC28 v1 | [root_relative_reference_entropy_current_calibration.md](notes/root_relative_reference_entropy_current_calibration.md)<br>`ea511f4b939e3d02e450b8ae4f74e8a8a1045c7e` | [product_audit_relative_reference_entropy_calibration.md](audits/product_audit_relative_reference_entropy_calibration.md)<br>`add1815b14aa0d31bc42506bc3a0f28a1f8e84e1` | CHECKED exact common-heat relative-reference identity, altered reference-speed score and constant-reference coarse dilation; no stable kinetic current inferred. |
+| CCG28 v2 | [receiving_common_bit_coarse_cauchy_current_growth.md](notes/receiving_common_bit_coarse_cauchy_current_growth.md)<br>`7e1c62c83e49b224a09321ee9e75b60f516fa8b4` | [material_audit_common_bit_coarse_cauchy_current.md](audits/material_audit_common_bit_coarse_cauchy_current.md)<br>`bdc521ce73b99c309472486912143957fb96be63` | CHECKED full sigma=1 vertical current with common-bit entropy bounded below but coefficient debit of order square root of k. A copy-count independent coarse clock is false. |
+| OCC28 v2 | [material_optional_phase_approach_and_crossing_capacity.md](notes/material_optional_phase_approach_and_crossing_capacity.md)<br>`00fbd8098b5e1de5db9ad162782bb52ec5c7c87c` | [root_audit_optional_phase_approach_and_crossing_capacity.md](audits/root_audit_optional_phase_approach_and_crossing_capacity.md)<br>`aed6ba8c3089654dd3cab09d0b24f8ff94c3d25a` | CHECKED native optional phase-approach capacity and conditional actual-terminal common-submeasure bound. Position crossing alone gives no full-phase overlap. |
+| SBE28 v2 | [receiving_signed_euler_boundary_full_mark_test.md](notes/receiving_signed_euler_boundary_full_mark_test.md)<br>`4cf65712b0477f56c25459337683a23b9e2e5d0d` | [product_audit_signed_euler_boundary_current.md](audits/product_audit_signed_euler_boundary_current.md)<br>`50916225c4a1399c82046f3dbb56a1dd13773480` | CHECKED combined full-mark first-variation boundary test with negative signed reservoir current. Separate infinite derivatives and a full native small-error history are not claimed. |
+
 ## Corrections, provenance and computations
 
 CER v1 and LLS v1 are preserved under versions/. PPC v1 is likewise preserved.
@@ -334,3 +346,55 @@ being checked to pay polynomial endpoint costs. In parallel, the native
 signed reservoir route still needs its genuine history-dependent current.
 FLC's conditional logarithmic propagation theorem remains available if a
 complete native fractional current with its weighted error is established.
+
+## Ninth milestone: positive channels and the exact remaining covariance current
+
+The exact target remains UNRESOLVED. Research remains ACTIVE within the
+fixed window ending 2026-11-18 04:39:15 UTC.
+
+PCE now realizes the entropy-weighted approximation with a constant full
+stable baseline and finitely many NONNEGATIVE scalar channels. Its source
+cost is C_T Z[tau+epsilon B^(3-sigma)+B^(-sigma)], with polynomial channel
+count and a fixed latent dictionary. CAC gives the exact finite-channel
+current: nonnegative common Bregman terms, a shared nonhomogeneous Euler
+defect, and the signed coefficient-bit covariance term. Deactivating whole
+shells below r_h=tau^(1/(2-sigma))/kappa_h pays the shared defect by
+C delta Z tau^(-sigma/(2-sigma)), with no channel-rank multiplier. A smaller
+polynomial delta is compatible with the already checked source gates.
+
+The remaining current is exactly (r/2) times the integral of the paired
+increments of Z_delta=(P1^delta-P0^delta)/delta and W=P u(1-u)(A1-A0),
+summed over the actual positive channels. Its sign/payment is UNPROVED.
+The full kinetic commutator, copy and time faces must also be retained.
+No subtraction of unpolarized PEA inequalities supplies this current.
+
+KPF verifies fixed copies conditional on ONE original bit, the true
+axis-supported product jump measure, stable-observation fine faces and
+R_H,k squared = k R_H squared. Fixed sufficiently many copies pay the
+polynomial coefficient-potential boundary costs. CCG nevertheless gives
+a full Cauchy stable example with coarse entropy of order one and current
+debit of order square root of k; one-bit information alone does not give
+a copy-count independent clock.
+
+CSE isolates the density-score term. PSO proves an obstruction to a local
+ALL-GRADIENT positive zero-pure-axis scalar potential over arbitrarily
+long log-density strips. SCB and SCG extend that precise ansatz to bounded
+coarse bands and universal constant-posterior Gaussian coarse tests.
+These results do NOT exclude an arbitrary signed spatially integrated,
+explicitly observation-dependent or native-history identity. RRC checks
+the latter possibility: a relative reference changes the raw score to a
+relative score, while a changed reference speed adds a real score term;
+a constant reference has a nonvanishing coarse dilation face.
+
+The native route has a sharper communication criterion. OCC's bounded
+hinges give optional phase-approach capacity and a bound on the common
+submeasure of the two ACTUAL conditional terminal phase laws. A true
+position crossing already has paid native feature deficits, but a full
+phase overlap lower bound remains missing. A fixed-terminal coupling may
+be noncoadapted; a new random meeting-time argument needs the joint native
+submartingale property. SBE's signed-reservoir boundary test is now checked
+only in its declared combined first-variation sense.
+
+Next work is a genuine native finite-time covariance or communication
+estimate, or a signed integrated/reference current with its full faces.
+The exact target, its quantifiers and the fixed deadline are unchanged.
