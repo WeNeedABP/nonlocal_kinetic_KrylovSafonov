@@ -17,7 +17,7 @@ Initial head was `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`. A concurrent main c
 
 ## Current bottleneck and next action
 
-The best checked gate is now **PES15**, or its explicitly changed-functional version **NLA11**, on the original only-box physical law. Periodizing only the independent full-stable output pays the COMMON TRUE unnoised logit; coarse/fine faces, actual receipts, full tails and the raw spatial replacement are also paid. The integrated spatial coefficient covariance must still be controlled by physical entropy production, with NLA's small paid compensator if used. The unperiodized OES17/OES18 and weighted alternatives remain distinct valid open gates. RTB's actual endpoints lead to an off-law bridge, not an authorized occupation substitution. FRC gives positive BV response currents but their common native fidelity/overlap is not proved; raw response UI is too strong. QHC's broad scalar cap-clock obstruction does not constrain shared-output actual-history cancellation.
+The original-law gates **PES15/CRV11** (or NLA11) have paid common true-logit tests, faces, receipts and raw replacement; their actual-history spatial covariance sign remains open. SHC/UCC now exclude a universal instantaneous Shannon closure from all the stated paid concave native corrections. The separate **SMF25/SMF35** true-position cofactor construction closes its smooth globally unique-minimizer comparison at one fixed spatial radius. **GPU31** proves that this uniqueness is an extra convexity premise, and identifies the exact noncontact receiving defect of completed gaps. A valid continuation must pay that defect using the original source, or retain common mass on a true-contact current; **JMA2--5** identify the Maxwell source/interface terms. RBA's Sobolev bridge is still off-law. None of these audited auxiliaries extends the unrestricted theorem range yet.
 
 ## Second milestone: common-law current and actual entropy
 
@@ -179,6 +179,24 @@ The eleventh milestone was verified published as `19fe9fd8675626ecfa9d2e3cce49c0
 | RTB31 | [Actual first-record material bridge](notes/alternative_actual_first_record_material_bridge.md) | [Independent audit](audits/communication_audit_actual_first_record_material_bridge.md), NO_GAP_FOUND | Endpoint errors paid; signed intermediate bridge remains off-law |
 | FRC31 v2 | [Unconditional fan response current](notes/communication_unconditional_fan_response_current.md) | [Independent audit](audits/alternative_audit_unconditional_fan_response_current.md), NO_GAP_FOUND | Smooth actual response gives positive BV current; native transfer and common overlap remain open |
 | QHC31 v3 | [Covariance-uniform cap-clock obstruction](notes/root_quantitative_high_power_cap_clock_obstruction.md) | [Independent audit](audits/alternative_audit_quantitative_cap_clock_obstruction.md), NO_GAP_FOUND | Separately minimized scalar method, all covariance shapes, every fixed convex radial profile; not an actual-history obstruction |
+
+## Thirteenth milestone: nonlinear reserves, Shannon calibration and true-position cofactor work
+
+The twelfth milestone was verified published as `cc507625c81a4651220c293c4192a277b61b82e3`. Work through **21:50:34 UTC**, 6 hours 30 minutes 43 seconds into the fixed window. Research continues.
+
+| Claim | Source | Review | Exact remaining scope |
+|---|---|---|---|
+| CRV31 | [Proof](notes/alternative_concave_native_reservoir_unweighted_entropy.md) | [Audit](audits/native_audit_concave_reservoir_unweighted_entropy.md), NO_GAP_FOUND at declared scope | Full nonlinear reserve on unweighted posterior; **CRV11** history sign open |
+| SHC31 v2 | [Proof](notes/root_periodic_shannon_frozen_selector_obstruction.md) | [Audit](audits/native_audit_periodic_shannon_frozen_selector.md), NO_GAP_FOUND at declared scope | True periodic Shannon frozen sign fails; inherited FHR proves template nonextension |
+| UCC31 | [Proof](notes/native_uniform_concave_reserve_frozen_obstruction.md) | [Audit](audits/alternative_audit_uniform_concave_frozen_reserve.md), NO_GAP_FOUND at declared scope | All paid alpha-dependent concave corrections remain negligible at the raised frozen birth |
+| RBA31 | [Proof](notes/alternative_first_record_bridge_spacetime_averaging.md) | [Audit](audits/communication_audit_first_record_bridge_spacetime_averaging.md), NO_GAP_FOUND at declared scope | Fractional spacetime regularity of genuine-record bridge; no occupation domination |
+| BRF31 | [Proof](notes/communication_bridge_fan_current_floor_and_native_comparison.md) | [Audit](audits/alternative_audit_bridge_fan_common_current.md), NO_GAP_FOUND at declared scope | Common completed response-current floor in smooth actual class; Gaussian price retained |
+| SMF31 v2 | [Proof](notes/communication_spatial_moreau_weighted_fan_source.md) | [Audit](audits/alternative_audit_spatial_moreau_cofactor_current.md), NO_GAP_FOUND at declared scope | True-Y cofactor height and receiving work paid at fixed radius; rough/nonunique passage open |
+| GPU31 v2 | [Proof](notes/alternative_global_proximal_uniqueness_scope.md) | [Audit](audits/native_audit_global_proximal_uniqueness_scope.md), NO_GAP_FOUND at declared scope | Global unique full prox implies extra convexity; exact completed-gap receiving defect |
+| JMA31 | [Proof](notes/communication_joint_prox_maxwell_source_alignment.md) | [Audit](audits/native_audit_joint_prox_maxwell_source_alignment.md), NO_GAP_FOUND at declared scope | Exact Maxwell source identities and focal-model payment; no general interface estimate |
+| NCB31 | [Proof](notes/native_powered_cap_clock_parameter_balance.md) | [Audit](audits/root_audit_powered_cap_clock_parameter_balance.md), NO_GAP_FOUND at declared scope | Failure of specified available cap certificate, not an actual-loss lower bound |
+| NCE31 | [Proof](notes/native_shrinking_annulus_history_entropy_calibration.md) | [Audit](audits/alternative_audit_shrinking_annulus_history_entropy.md), NO_GAP_FOUND at declared scope | Actual short annulus row-entropy obstruction; fixed-age score current still vanishes |
+| NDH31 | [Proof](notes/native_actual_tagged_grid_history_diagnostic.md) | [Audit](audits/communication_audit_actual_tagged_grid_history.md), NO_GAP_FOUND at declared scope | Finite-state adjoint/fold ledger and underresolved sampled entropy, no continuum claim |
 
 ## Source and audit hashes at this milestone
 
@@ -429,3 +447,34 @@ Original and concurrent navigation snapshots remain in [inherited](inherited/).
 - [versions/root_quantitative_high_power_cap_clock_obstruction_v1.md](versions/root_quantitative_high_power_cap_clock_obstruction_v1.md) — `d3821bd0023e7eee86e9fa52fa473fba46bd355a`
 - [versions/root_quantitative_high_power_cap_clock_obstruction_v2.md](versions/root_quantitative_high_power_cap_clock_obstruction_v2.md) — `b6a6ddd034ecd21b11b9540b226dadae666b44a7`
 - [versions/alternative_audit_quantitative_cap_clock_obstruction_v1.md](versions/alternative_audit_quantitative_cap_clock_obstruction_v1.md) — `c8bdcaefec52fceb55061d2d3dfe6ddaab35a23b`
+
+### Thirteenth-milestone exact source, version, audit and computation hashes
+
+- [notes/alternative_concave_native_reservoir_unweighted_entropy.md](notes/alternative_concave_native_reservoir_unweighted_entropy.md) — `44ce4acb1f8b4b1e97250d5e389d5e649c4f1526`
+- [notes/root_periodic_shannon_frozen_selector_obstruction.md](notes/root_periodic_shannon_frozen_selector_obstruction.md) — `21aae49dcf8b7b22babb691e41d8ce0396d68c4f`
+- [notes/native_uniform_concave_reserve_frozen_obstruction.md](notes/native_uniform_concave_reserve_frozen_obstruction.md) — `cf6da89a25752f505fb4ac1d6f5d39b54b9c029e`
+- [notes/alternative_first_record_bridge_spacetime_averaging.md](notes/alternative_first_record_bridge_spacetime_averaging.md) — `99762060dc50e6cbbd8d57d61656b58f39de2462`
+- [notes/communication_bridge_fan_current_floor_and_native_comparison.md](notes/communication_bridge_fan_current_floor_and_native_comparison.md) — `4fd0b42c08b10d3ecfb0f668307007a94e0646b6`
+- [notes/communication_spatial_moreau_weighted_fan_source.md](notes/communication_spatial_moreau_weighted_fan_source.md) — `9a9f6cdb777bab068a06433387de8bbd9e3ad9cb`
+- [notes/alternative_global_proximal_uniqueness_scope.md](notes/alternative_global_proximal_uniqueness_scope.md) — `080c1f0d5ec3fffe1b4c71dc7f9476ac6eaed0ac`
+- [notes/communication_joint_prox_maxwell_source_alignment.md](notes/communication_joint_prox_maxwell_source_alignment.md) — `c498c6c2fa2d7911d3fba414973ed4e188447731`
+- [notes/native_powered_cap_clock_parameter_balance.md](notes/native_powered_cap_clock_parameter_balance.md) — `0e4f422a84ba5a5e54f642f57f420f3d6bc16907`
+- [notes/native_shrinking_annulus_history_entropy_calibration.md](notes/native_shrinking_annulus_history_entropy_calibration.md) — `373c4e658976eccbae662c96076ea5469b225b4b`
+- [notes/native_actual_tagged_grid_history_diagnostic.md](notes/native_actual_tagged_grid_history_diagnostic.md) — `6738f94b9f432a2d67eafbb11f0997acbf3dc583`
+- [audits/native_audit_concave_reservoir_unweighted_entropy.md](audits/native_audit_concave_reservoir_unweighted_entropy.md) — `db51cb77744e740ef6bf41ba96e865e97bf2ef44`
+- [audits/native_audit_periodic_shannon_frozen_selector.md](audits/native_audit_periodic_shannon_frozen_selector.md) — `d3b8452fde36e43d59cf5d14e70f83d42b0f33bc`
+- [audits/alternative_audit_uniform_concave_frozen_reserve.md](audits/alternative_audit_uniform_concave_frozen_reserve.md) — `56ecb35fa824157576a797ff732904a4c5649c7c`
+- [audits/communication_audit_first_record_bridge_spacetime_averaging.md](audits/communication_audit_first_record_bridge_spacetime_averaging.md) — `7d99e4f40c9eee186b4a407e02f1b0f01167dc95`
+- [audits/alternative_audit_bridge_fan_common_current.md](audits/alternative_audit_bridge_fan_common_current.md) — `a5c81b7f601d93b68519eae7164fd2601f9a777d`
+- [audits/alternative_audit_spatial_moreau_cofactor_current.md](audits/alternative_audit_spatial_moreau_cofactor_current.md) — `c3812fa12dc375ff01e1239157535aa5812bf97a`
+- [audits/native_audit_global_proximal_uniqueness_scope.md](audits/native_audit_global_proximal_uniqueness_scope.md) — `d5c9851ed83cfcd27d7120a4dc7c0f8efe38947d`
+- [audits/native_audit_joint_prox_maxwell_source_alignment.md](audits/native_audit_joint_prox_maxwell_source_alignment.md) — `ced52c6218042e8c8ab381dab9d75ca6fb1a52cd`
+- [audits/root_audit_powered_cap_clock_parameter_balance.md](audits/root_audit_powered_cap_clock_parameter_balance.md) — `e6129e23f535d05865789d473c1a236a30ae78a1`
+- [audits/alternative_audit_shrinking_annulus_history_entropy.md](audits/alternative_audit_shrinking_annulus_history_entropy.md) — `3dd7aa873b3675a6d0f70bd580f11634f89e7ad7`
+- [audits/communication_audit_actual_tagged_grid_history.md](audits/communication_audit_actual_tagged_grid_history.md) — `fc663ae6c795ffcaf1817a79c423b6e17abfba1b`
+- [versions/root_periodic_shannon_frozen_selector_obstruction_v1.md](versions/root_periodic_shannon_frozen_selector_obstruction_v1.md) — `9d5559e84f37fd9e54437872f622801bd219b6d2`
+- [versions/native_audit_periodic_shannon_frozen_selector_v1.md](versions/native_audit_periodic_shannon_frozen_selector_v1.md) — `7061952f82a5920979d7dd38788c131c7c758aa9`
+- [versions/communication_spatial_moreau_weighted_fan_source_v1.md](versions/communication_spatial_moreau_weighted_fan_source_v1.md) — `e91d205b76f126d373aa024622ab7b1684478c63`
+- [versions/alternative_global_proximal_uniqueness_scope_v1.md](versions/alternative_global_proximal_uniqueness_scope_v1.md) — `0829972601c7e1292d588af8426c30fe534c3315`
+- [computations/native_tagged_adjoint_history_probe.py](computations/native_tagged_adjoint_history_probe.py) — `f51eb4f4fd74110e301d6920ba01f433fc205046`
+- [computations/native_tagged_adjoint_history_results.json](computations/native_tagged_adjoint_history_results.json) — `db0e49ef3fc03c081ea7067ab4a136eda5063e2c`
