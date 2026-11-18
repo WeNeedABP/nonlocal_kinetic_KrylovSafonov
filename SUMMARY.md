@@ -1,3 +1,15 @@
+# 18 November 2026, ninth active milestone
+
+At the observed checkpoint clock 18:29:57 UTC, elapsed 04:14:07, the authorized eight-hour window remains active through 22:15:50 UTC. **The unrestricted target is OPEN.**
+
+The positive-polynomial frozen estimate is now complete (EXF), and TPG supplies exact pure-color and gray zero for all true heights. CRF proves a convex high root of the WHOLE loss. BGS gives an actual source-free modified height, literal zero at every true box exit, and a complete all-mark stopping ledger. RSD/REF remove the former artificial high noise-moment requirement. These results have written independent reviews. A fixed-power schedule is therefore compatible without growing m.
+
+FPC records the resulting complete CONDITIONAL closure and its exact remaining NC inequality: sufficient optimized Fisher must survive the actual height/original-mark current after same-law horizon averaging. Its audit finds no missing non-native face; it does not prove NC. A full stable instantaneous calibration (TNC) shows that the local equation at the sending support, sharp same-time geometry and sending clocks alone cannot prove the hoped-for instantaneous inequality. It is not a target counterexample.
+
+The current substantive route retains the shared horizon structure. HAC proves the benefit in a two-atom local Gaussian calibration, TSCF supplies a simpler two-slot frozen framework, and KPM/GPM provide exact posterior-pair clock and score-moment interfaces. Finite all-mark native comparison and the full global field evolution remain the mathematical bottleneck. The executor returned at 18:26:52; preserved upstream work and early local drafts are being reconciled without resetting the window. [Current proofs, reviews and exact scopes](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md).
+
+---
+
 # 18 November 2026, eighth active milestone
 
 At 17:50:57 UTC the fixed eight-hour window has elapsed 03:35:07 and continues through 22:15:50 UTC. Target OPEN.

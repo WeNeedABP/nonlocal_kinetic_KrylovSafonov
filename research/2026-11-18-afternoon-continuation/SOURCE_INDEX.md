@@ -2,6 +2,45 @@
 
 Fixed eight-hour window: **14:15:50–22:15:50 UTC** (15:15:50–23:15:50 Europe/Zurich), including orientation. Starting commit `9a9cb4ac2eaa2b0860680c54e1589aa3c5a7866d`. Exact target: unchanged original launch and current checkpoint. **The unrestricted target remains unresolved; research is active.**
 
+## Ninth milestone: complete frozen loss, actual stopping, and the remaining integrated current
+
+The former high-seed-moment restriction and componentwise low-order-root warning are superseded by RSD/REF and CRF, respectively. FPC is a checked conditional implication; its NC inequality remains OPEN. TNC is only a pure-Gaussian local-current obstruction, not a target counterexample. Every statement retains its own scope.
+
+| Claim | Frozen source | Scope / review |
+|---|---|---|
+| RSD30 | [root_rare_seed_subdensity_power_current_without_high_moments.md](notes/root_rare_seed_subdensity_power_current_without_high_moments.md) — `b97930a089b458deb5f6abd4ed54e82bea59f1c8` | Rare subdensity pays the actual seed transport and new-Poisson current without a high noise moment. |
+| RSD audit | [scalar_review_rare_seed_subdensity_power_currents.md](notes/scalar_review_rare_seed_subdensity_power_currents.md) — `30082401f6cafa0f6ee901dfde3b14ed340f6cc7` | NO_GAP_FOUND. |
+| NPF30 | [forecast_nonpositive_profile_finite_fisher_core.md](notes/forecast_nonpositive_profile_finite_fisher_core.md) — `0ce3f065e91395dcafdf3862f8a4e01ab3eef34e` | Conditional nonpositive-profile finite Fisher core; its all-output dominance condition is superseded by EXF. |
+| NPF audit | [communication_review_nonpositive_profile_finite_fisher_core.md](notes/communication_review_nonpositive_profile_finite_fisher_core.md) — `e9a9177b0de7535332096f697292b41091876226` | NO_GAP_FOUND in the declared conditional scope. |
+| EXF30 | [forecast_excess_hinge_nonpositive_full_frozen_clock.md](notes/forecast_excess_hinge_nonpositive_full_frozen_clock.md) — `6fe0555e0dee5c89d2d8d5bba56a63417317ba65` | Complete all-mark frozen positive-polynomial Fisher estimate, with clock Gamma p m^2. |
+| EXF audit | [communication_review_excess_hinge_full_frozen_clock.md](notes/communication_review_excess_hinge_full_frozen_clock.md) — `c0ea72588d7c95715ae2212aec9255afaf740c7f` | NO_GAP_FOUND in the frozen scope. |
+| TPG30 v2 | [forecast_tapered_negative_part_positive_polynomial_loss.md](notes/forecast_tapered_negative_part_positive_polynomial_loss.md) — `4de55ba963b0333d122f9bd733ddb7a8ed5baca5` | Positive decision polynomial for all heights, exact pure-color zero and common gray zero. |
+| CRF30 | [forecast_convex_root_full_receiver_fenchel.md](notes/forecast_convex_root_full_receiver_fenchel.md) — `6155d58c3a40212084c9c2c6780911535a878a0e` | Whole-loss convex root and true-receiver identity with both positive remainders. |
+| CRF audit | [scalar_review_convex_root_full_receiver_fenchel.md](notes/scalar_review_convex_root_full_receiver_fenchel.md) — `aa49e690e3cf0c40871af6c882a7f2f2c32254be` | NO_GAP_FOUND. |
+| REF30 v2 | [communication_rare_noise_flag_excess_risk_without_high_moments.md](notes/communication_rare_noise_flag_excess_risk_without_high_moments.md) — `379379cf0fa5064782958c4bd77341b3e287677f` | Actual first-variation rare-flag modulus with exponent p/[m(1-p)+p]. |
+| REF audit | [forecast_review_rare_flag_excess_first_variations.md](notes/forecast_review_rare_flag_excess_first_variations.md) — `6da04301da7b1606faf3c3b747aeb4871b46e3ed` | NO_GAP_FOUND; v2 corrects provenance and superseded warning only. |
+| BGS30 v2 | [communication_coercive_free_flight_barrier_gray_box_ledger.md](notes/communication_coercive_free_flight_barrier_gray_box_ledger.md) — `3731817f0b410dea1d7c3945bef981f0535c2523` | Source-free actual height, true box and gray zero, opposite-kill fold payment, full even-row inverse retained. |
+| BGS audit | [scalar_review_coercive_barrier_gray_box_ledger.md](notes/scalar_review_coercive_barrier_gray_box_ledger.md) — `f05cbe990d2018987136806a6d39061034ed4ae5` | NO_GAP_FOUND in the exact native source/stop ledger. |
+| COV second audit | [forecast_review_initial_coarse_growing_powers.md](notes/forecast_review_initial_coarse_growing_powers.md) — `daf5c1730dc82d9a37f216585314792bab4cc9f5` | Independent audit of actual initial compact-source coarse supply. |
+| SCF30 | [communication_sharp_contact_gaussian_fisher_calibration.md](notes/communication_sharp_contact_gaussian_fisher_calibration.md) — `3401120582cbbfda9dae3f79984671181e4d4796` | Sharp-contact Gaussian local calibration; unequal slopes can cancel at one horizon. |
+| SCF audit | [scalar_review_sharp_contact_gaussian_fisher.md](notes/scalar_review_sharp_contact_gaussian_fisher.md) — `40153f988fe9abd024d8e0ac8c1a47868f205ee9` | NO_GAP_FOUND in the local calibration. |
+| ODP30 | [scalar_near_contact_odd_sine_gradient_obstruction.md](notes/scalar_near_contact_odd_sine_gradient_obstruction.md) — `492b024c441655f0726463aa7a54f4a01cd3dc2e` | Pointwise near-contact gradient shortcut refuted; no global PDE counterexample. |
+| FDI30 | [scalar_finite_deficit_fold_correction_stable_interpolation.md](notes/scalar_finite_deficit_fold_correction_stable_interpolation.md) — `977b5938228944b1e44f5541c70f5695bb578180` | True folded finite mismatch and all-order stable interpolation with a declared genuine reserve. |
+| TPG/ODP/FDI audit | [root_audit_gray_polynomial_and_finite_contact_diagnostics.md](audits/root_audit_gray_polynomial_and_finite_contact_diagnostics.md) — `4c39693b73636fd0a0ddcf41491799c061235e1a` | NO_GAP_FOUND in their precise auxiliary scopes. |
+| FPC30 | [root_fixed_power_conditional_native_closure.md](notes/root_fixed_power_conditional_native_closure.md) — `59ab65b8053452e6887e471fbdaec349f38619a3` | Complete compatible fixed-power schedule, CONDITIONAL on integrated native inequality NC (26). |
+| FPC audit | [forecast_review_fixed_power_conditional_closure.md](notes/forecast_review_fixed_power_conditional_closure.md) — `9e512e319e9e96e85dcc2317db720fffd4ca3df1` | NO_GAP_FOUND in the conditional reduction; NC remains unproved. |
+| HAC30 | [forecast_horizon_averaged_affine_native_cancellation.md](notes/forecast_horizon_averaged_affine_native_cancellation.md) — `c2fe564e6dccbd79b345dd53fe6240a75e1872eb` | Same-horizon weighted variance defeats affine cancellation in a two-atom Gaussian calibration. |
+| HAC audit | [scalar_review_horizon_averaged_affine_cancellation.md](notes/scalar_review_horizon_averaged_affine_cancellation.md) — `ebd956afa6b3941bae0443d6534983c28e0942e2` | NO_GAP_FOUND in its local Gaussian calibration. |
+| JGH30 | [communication_joint_convex_gray_obstruction_and_unshifted_reserve.md](notes/communication_joint_convex_gray_obstruction_and_unshifted_reserve.md) — `bb49cb12cab1ac5e0af58cb4fd8d0276f78a4c4f` | Common gray-zero joint-convexity obstruction; exact untapered native reserve and baseline budget. Untapered gray receipts remain open. |
+| KPM30 | [scalar_polynomial_kkt_pair_marginal_clock_domination.md](notes/scalar_polynomial_kkt_pair_marginal_clock_domination.md) — `5c078b6e6eb418d0112b90297bb52d1a292aab30` | Actual polynomial KKT pair marginals are controlled by the original weighted native clock. |
+| GPM30 | [communication_polynomial_kkt_gaussian_pair_moments.md](notes/communication_polynomial_kkt_gaussian_pair_moments.md) — `a8ba46a62451d5af59a57945cf31a827d6235362` | Gaussian posterior score-gap moments: epsilon Fisher plus C p clock. Native representation remains open. |
+| TSCF30 | [forecast_two_slot_polynomial_clock_and_native_identity.md](notes/forecast_two_slot_polynomial_clock_and_native_identity.md) — `dd10608b49a555db23ca074d8d8cd01980cc0523` | Two-slot geometric positive-polynomial frozen theorem and exact native joint remainder. |
+| TSCF audit | [communication_review_two_slot_polynomial_clock.md](notes/communication_review_two_slot_polynomial_clock.md) — `3df54071041154fd562fa07315d946b60100fbf3` | NO_GAP_FOUND; two-slot framework removes the star-posterior bias. |
+| TNC30 | [scalar_full_stable_tapered_instantaneous_cancellation.md](notes/scalar_full_stable_tapered_instantaneous_cancellation.md) — `581a2701155bca3f570573272914737005521438` | Full-stable instantaneous obstruction for a pure-Gaussian observation and a common local field; not a target counterexample. |
+| TNC audit | [root_audit_full_stable_instantaneous_tapered_calibration.md](audits/root_audit_full_stable_instantaneous_tapered_calibration.md) — `0816a85b59543446677b4377e896bd217eefdff5` | NO_GAP_FOUND in its pure-Gaussian local-current scope. |
+
+## Earlier milestones and their preserved scopes
+
 | Claim | Source | Review / status | Exact remaining obligation |
 |---|---|---|---|
 | DCO30 | [Nested clock-overlap budget](notes/communication_dyadic_clock_overlap_budget.md) | [Root audit](audits/root_audit_dyadic_clock_overlap_budget.md), NO_GAP_FOUND | A native nonsummable lower series for the same real marked experiment |
