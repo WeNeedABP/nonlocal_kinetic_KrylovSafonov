@@ -17,7 +17,7 @@ Initial head was `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`. A concurrent main c
 
 ## Current bottleneck and next action
 
-**EMB16** remains the strongest sufficient interface, with FSO's full stable observer and RSD's sharp raw spatial decoder. RWT pays signed material work against the actual moving immutable-bit posterior tests. NGC shows that no universal frozen coercivity estimate from the listed local ingredients can settle the covariance. Use actual time history and the original receiving equation, retaining EMB/NPS's positive terms. RRT pays the finite receiving marks and isolates the inner-mark issue; PHJ pays the proximal material defect but not native inverse capture. Absolute material variation and the signed covariance gate remain unproved.
+**EMB16/NSH21** are the current sufficient interfaces. NSH's logarithmic risk now has a complete vanishing-source diagonal, while RWT pays its moving-posterior weak material tests. An actual-history lower bound for the remaining raw spatial covariance is still missing. NGC blocks a frozen sign argument; FHR rules out its transported template as a fixed-time small-work history. Use the original receiving equation and genuine records without assigning native budgets to artificial bridges. BSC's amplified-center positive-work gain leaves its mixed score/inverse capture open. Two-focus probes must retain one actual row and ordinary time.
 
 ## Second milestone: common-law current and actual entropy
 
@@ -131,6 +131,17 @@ The seventh milestone was verified published as `0106a5da8dd3c98e94c702dbb3966e3
 | NGC31 | [Negative full-output selector snapshot](notes/native_full_output_selector_snapshot_obstruction.md) | [Independent audit](audits/alternative_audit_full_output_selector_snapshot.md), NO_GAP_FOUND | One frozen birth/local source, not a full native future or target counterexample |
 | RRT31 | [Receiving equation and inner-mark defect](notes/alternative_raw_receiver_equation_and_inner_mark_defect.md) | [Independent audit](audits/communication_audit_raw_receiver_inner_mark_defect.md), NO_GAP_FOUND | Actual finite-mark payment; static inner-mark countercalibration does not satisfy all receiver equations |
 | PHJ31 | [Proximal material defect and compression](notes/communication_proximal_material_defect_and_compression.md) | [Independent audit](audits/alternative_audit_proximal_material_defect.md), NO_GAP_FOUND | Same original proximal law; general native inverse capture remains open |
+
+## Ninth milestone: logarithmic entropy and actual-history constraints
+
+The eighth milestone was verified published as `80968c569ccda2bfafaffbdae76fefbf2b7de03e`. Work through **20:22:08 UTC**, 5 hours 2 minutes 17 seconds into the fixed window. Research continues.
+
+| Claim | Source | Review | Exact remaining scope |
+|---|---|---|---|
+| NSH31 v2 | [Noisy Shannon mass-padded current](notes/root_noisy_shannon_mass_padded_current.md) | [Independent audit](audits/native_audit_noisy_shannon_mass_padded_current.md), NO_GAP_FOUND | Logarithmic debit and complete diagonal; **NSH21** actual-history sign remains open |
+| FHR31 | [Common forecast receipt and history work](notes/alternative_forecast_receiving_record_history_obstruction.md) | [Independent audit](audits/native_audit_forecast_receiving_record_history.md), NO_GAP_FOUND | Actual NGC history obstruction; general native receiving forecast defect unpaid |
+| BSC31 | [Broad scales and positive material work](notes/communication_broad_scales_and_positive_material_work.md) | [Independent audit](audits/alternative_audit_broad_scales_positive_material_work.md), NO_GAP_FOUND | Original proximal law; conditional entropy's mixed score and native capture unproved |
+| TFL31 | [Two-forecast carrier and band budget](notes/communication_two_forecast_carrier_and_band_budget.md) | [Independent audit](audits/native_audit_two_forecast_carrier_band_budget.md), NO_GAP_FOUND | Conditional common-law geometry and scoped obstructions; no target counterexample |
 
 ## Source and audit hashes at this milestone
 
@@ -310,3 +321,16 @@ Original and concurrent navigation snapshots remain in [inherited](inherited/).
 - [audits/alternative_audit_proximal_material_defect.md](audits/alternative_audit_proximal_material_defect.md) — `fe8c073f604e96a3f799d5175f5d7bf783ca50f4`
 - [versions/root_full_stable_posterior_weak_transport_v1.md](versions/root_full_stable_posterior_weak_transport_v1.md) — `6dd50217e719326ad05a094d25835193c321d84c`
 - [versions/root_full_stable_posterior_weak_transport_v2.md](versions/root_full_stable_posterior_weak_transport_v2.md) — `2b95949af710698ea8db4eefb2e1c02129f22b98`
+
+### Ninth-milestone exact source, version and audit hashes
+
+- [notes/root_noisy_shannon_mass_padded_current.md](notes/root_noisy_shannon_mass_padded_current.md) — `09a66294463a1802aef7e5267ec3742a895b5cf4`
+- [notes/alternative_forecast_receiving_record_history_obstruction.md](notes/alternative_forecast_receiving_record_history_obstruction.md) — `d6a8bbb834c7aa901b4dc058dcfe8e0b396f942d`
+- [notes/communication_broad_scales_and_positive_material_work.md](notes/communication_broad_scales_and_positive_material_work.md) — `d7ac993709eb01ddea91d1eb726114624cca5700`
+- [notes/communication_two_forecast_carrier_and_band_budget.md](notes/communication_two_forecast_carrier_and_band_budget.md) — `f4dd801229fd12c6e00e8c2b0729173a2896617a`
+- [audits/native_audit_noisy_shannon_mass_padded_current.md](audits/native_audit_noisy_shannon_mass_padded_current.md) — `e5afa47d6d38761550eb32063e6f573414d29b38`
+- [audits/native_audit_forecast_receiving_record_history.md](audits/native_audit_forecast_receiving_record_history.md) — `2c6216a53de815092893610246339297a3fde028`
+- [audits/alternative_audit_broad_scales_positive_material_work.md](audits/alternative_audit_broad_scales_positive_material_work.md) — `339e55b81e0527572f742d711c38b78370837a5e`
+- [audits/native_audit_two_forecast_carrier_band_budget.md](audits/native_audit_two_forecast_carrier_band_budget.md) — `26a8e8ca0bf1fda0c941bf610cf9dac4c1d6f061`
+- [versions/root_noisy_shannon_mass_padded_current_v1.md](versions/root_noisy_shannon_mass_padded_current_v1.md) — `51db81ca43b2159be6b41fd84d9fe9e6b5b758a2`
+- [versions/native_audit_noisy_shannon_mass_padded_current_v1.md](versions/native_audit_noisy_shannon_mass_padded_current_v1.md) — `a224f2cad1ddb4b688fdc107541f41cd2da61bf5`
