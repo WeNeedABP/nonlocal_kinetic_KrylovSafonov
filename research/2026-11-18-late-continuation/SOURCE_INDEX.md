@@ -17,7 +17,7 @@ Initial head was `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`. A concurrent main c
 
 ## Current bottleneck and next action
 
-The cleanest checked gate is now **OES17/OES18**, on the original only-box law. The true or separately adaptive Shannon current has paid faces, actual receipts, complete tails and full-mark raw spatial replacement; the integrated spatial covariance sign remains unproved. UAS's noise-uniform raw replacement improves the older AGE payment. True zero-noise material tests remain matching-tag in the unperiodized full-output results; common noisy log odds are paid. A compact observer-output construction is pending audit. DRS/SFT still leave an off-law receiving trace, DTO excludes a generic phase-density shortcut, EGM excludes a constant relative endpoint-generator shortcut, and WHS leaves only more structured paired/unconditional proximal closure routes.
+The best checked gate is now **PES15**, or its explicitly changed-functional version **NLA11**, on the original only-box physical law. Periodizing only the independent full-stable output pays the COMMON TRUE unnoised logit; coarse/fine faces, actual receipts, full tails and the raw spatial replacement are also paid. The integrated spatial coefficient covariance must still be controlled by physical entropy production, with NLA's small paid compensator if used. The unperiodized OES17/OES18 and weighted alternatives remain distinct valid open gates. RTB's actual endpoints lead to an off-law bridge, not an authorized occupation substitution. FRC gives positive BV response currents but their common native fidelity/overlap is not proved; raw response UI is too strong. QHC's broad scalar cap-clock obstruction does not constrain shared-output actual-history cancellation.
 
 ## Second milestone: common-law current and actual entropy
 
@@ -166,6 +166,19 @@ The tenth milestone was verified published as `21814fcb66d69f4a8f78d66086aee4169
 | WHS31 | [Warm height with full bounded source](notes/communication_warm_height_storage_full_source.md) | [Independent audit](audits/alternative_audit_warm_height_full_source.md), NO_GAP_FOUND | One-field warm height and conditional capture obstruction; no native pair or unconditional overlap failure |
 | EGM31 | [Endpoint stable generator growth](notes/root_endpoint_stable_generator_growth.md) | [Independent audit](audits/alternative_audit_endpoint_stable_generator_growth.md), NO_GAP_FOUND | Scalar kernel obstruction to constant global relative generator bound; not a target counterexample |
 | FHC31 | [Controlled history diagnostic](notes/root_fold_control_history_diagnostic.md) | [Focused audit](audits/native_audit_fold_control_history_diagnostic.md) | Convex update checks; low-rate layer and hard selector unresolved, no continuum certificate |
+
+## Twelfth milestone: true periodic entropy and the original native reserve
+
+The eleventh milestone was verified published as `19fe9fd8675626ecfa9d2e3cce49c0d1a1d4bf00`. Work through **21:33:14 UTC**, 6 hours 13 minutes 23 seconds into the fixed window. Research continues.
+
+| Claim | Source | Review | Exact remaining scope |
+|---|---|---|---|
+| PES31 | [Periodized true-entropy common logit](notes/alternative_periodized_true_entropy_common_material_test.md) | [Independent audit](audits/native_audit_periodized_true_entropy_common_material.md), NO_GAP_FOUND | Output only periodized; common true material test paid; **PES15** history sign open |
+| NLA31 | [Negative-fold native reserve](notes/native_negative_fold_augmentation_of_true_entropy.md) | [Independent audit](audits/alternative_audit_negative_fold_entropy_augmentation.md), NO_GAP_FOUND | Paid functional change, true fold receipts favorable; **NLA11** open |
+| HLV31 | [High-order common-logit regular variation](notes/root_high_order_common_logit_variation.md) | [Independent audit](audits/alternative_audit_high_order_common_logit_variation.md), NO_GAP_FOUND | Scalar sigma>1, regular generator only; arbitrary removal measure not paid |
+| RTB31 | [Actual first-record material bridge](notes/alternative_actual_first_record_material_bridge.md) | [Independent audit](audits/communication_audit_actual_first_record_material_bridge.md), NO_GAP_FOUND | Endpoint errors paid; signed intermediate bridge remains off-law |
+| FRC31 v2 | [Unconditional fan response current](notes/communication_unconditional_fan_response_current.md) | [Independent audit](audits/alternative_audit_unconditional_fan_response_current.md), NO_GAP_FOUND | Smooth actual response gives positive BV current; native transfer and common overlap remain open |
+| QHC31 v3 | [Covariance-uniform cap-clock obstruction](notes/root_quantitative_high_power_cap_clock_obstruction.md) | [Independent audit](audits/alternative_audit_quantitative_cap_clock_obstruction.md), NO_GAP_FOUND | Separately minimized scalar method, all covariance shapes, every fixed convex radial profile; not an actual-history obstruction |
 
 ## Source and audit hashes at this milestone
 
@@ -396,3 +409,23 @@ Original and concurrent navigation snapshots remain in [inherited](inherited/).
 - [computations/fold_control_finer_velocity.json](computations/fold_control_finer_velocity.json) — `b118f0b893da62e041057634e9a3e151c5b3761a`
 - [computations/fold_control_finer_spatial.json](computations/fold_control_finer_spatial.json) — `0dabe4a7287ab655ca1f5351d3b8eba9581ca331`
 - [computations/fold_control_finer_time.json](computations/fold_control_finer_time.json) — `79e65bb0cd043f78c2a30c01fa0b7ae001c1bd70`
+
+### Twelfth-milestone exact source, version and audit hashes
+
+- [notes/alternative_periodized_true_entropy_common_material_test.md](notes/alternative_periodized_true_entropy_common_material_test.md) — `210c6c8c7e9a2eee279b6496916faa87397e9b4e`
+- [notes/native_negative_fold_augmentation_of_true_entropy.md](notes/native_negative_fold_augmentation_of_true_entropy.md) — `3496e52bfaae51a775143461d22c7d444f065bd0`
+- [notes/root_high_order_common_logit_variation.md](notes/root_high_order_common_logit_variation.md) — `cc27fd4d5c83ee2927dff995a2a3446d0384419f`
+- [notes/alternative_actual_first_record_material_bridge.md](notes/alternative_actual_first_record_material_bridge.md) — `1d6941e6cf4c455ff34e16eb791e6a6266a8f81c`
+- [notes/communication_unconditional_fan_response_current.md](notes/communication_unconditional_fan_response_current.md) — `0160af071617e7290ebbe6492c7bc359d8d25603`
+- [notes/root_quantitative_high_power_cap_clock_obstruction.md](notes/root_quantitative_high_power_cap_clock_obstruction.md) — `74f6a9b538c5a9d186131d20dc2ddbe329e92b85`
+- [audits/native_audit_periodized_true_entropy_common_material.md](audits/native_audit_periodized_true_entropy_common_material.md) — `ad3a3f7deb0bcd523c306b7798faa0e9cb1b2476`
+- [audits/alternative_audit_negative_fold_entropy_augmentation.md](audits/alternative_audit_negative_fold_entropy_augmentation.md) — `55121d0a30d0690c540f00a8f832dca97c2545f4`
+- [audits/alternative_audit_high_order_common_logit_variation.md](audits/alternative_audit_high_order_common_logit_variation.md) — `dd65ca461fdf1d112cfbb3debdd23b75ad510998`
+- [audits/communication_audit_actual_first_record_material_bridge.md](audits/communication_audit_actual_first_record_material_bridge.md) — `045dceba03ae2d015d48d53178d9a219e831b3f6`
+- [audits/alternative_audit_unconditional_fan_response_current.md](audits/alternative_audit_unconditional_fan_response_current.md) — `839e38fe75ca57a0c633a6b16e4a31388053e15d`
+- [audits/alternative_audit_quantitative_cap_clock_obstruction.md](audits/alternative_audit_quantitative_cap_clock_obstruction.md) — `16c0073b52a6500b85a9c3a86b385c8d5d348ee4`
+- [versions/communication_unconditional_fan_response_current_v1.md](versions/communication_unconditional_fan_response_current_v1.md) — `c049b335bfb9e0eefb7c440a8d42b8ea8ff0c115`
+- [versions/alternative_audit_unconditional_fan_response_current_v1.md](versions/alternative_audit_unconditional_fan_response_current_v1.md) — `4948dfec30c4322de6f7fe8b52f502fd24b7076c`
+- [versions/root_quantitative_high_power_cap_clock_obstruction_v1.md](versions/root_quantitative_high_power_cap_clock_obstruction_v1.md) — `d3821bd0023e7eee86e9fa52fa473fba46bd355a`
+- [versions/root_quantitative_high_power_cap_clock_obstruction_v2.md](versions/root_quantitative_high_power_cap_clock_obstruction_v2.md) — `b6a6ddd034ecd21b11b9540b226dadae666b44a7`
+- [versions/alternative_audit_quantitative_cap_clock_obstruction_v1.md](versions/alternative_audit_quantitative_cap_clock_obstruction_v1.md) — `c8bdcaefec52fceb55061d2d3dfe6ddaab35a23b`
