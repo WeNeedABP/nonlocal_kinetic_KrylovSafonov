@@ -1,66 +1,40 @@
-# Nonlocal kinetic Krylov--Safonov research
+# Nonlocal kinetic Krylov–Safonov research
 
-**Exact target unresolved. Eight-hour research window ACTIVE:**
-17 November 2026 **20:39:15 UTC** to 18 November **04:39:15 UTC**.
-The deadline remains fixed across resumptions of this run.
+**The unrestricted Euclidean Hölder estimate remains unresolved.** The current
+window runs from 18 November 2026 06:25:20 to 14:25:20 UTC. The exact problem
+concerns bounded classical solutions with arbitrary measurable, increment-even
+velocity kernels comparable to `|w|^(-d-2s)`. A refutation requires one
+fixed tuple defeating every positive exponent. [Original target](docs/research/TARGET.md)
 
-## Problem and evidence map
-
-Prove or refute a uniform interior Euclidean Holder estimate for bounded
-classical kinetic solutions with arbitrary measurable increment-even,
-stable-comparable velocity kernels. Complete authority:
-[launch_message.txt](launch_message.txt), retained verbatim in
-[TARGET.md](docs/research/TARGET.md) and [checkpoint.md](checkpoint.md).
-A refutation must fix one parameter tuple and defeat every positive exponent.
-
-| File | Purpose |
+| File | What to use it for |
 |---|---|
-| [Checkpoint](checkpoint.md) | Exact target, fixed timing, Git status and next actions |
-| [Current source index](research/2026-11-17-evening-continuation/SOURCE_INDEX.md) | Exact proof/review hashes and scoped status |
-| [Current state](docs/research/CURRENT_STATE.md) and [summary](SUMMARY.md) | Current results with earlier milestones preserved |
-| [Morning source index](research/2026-11-17-morning-continuation/SOURCE_INDEX.md) | Inherited CPB/SGC/SFF and supporting arguments |
-| [Open problems](docs/research/OPEN_PROBLEMS.md), [approaches](docs/research/APPROACHES.md) | Remaining obligations and tested failures |
+| [Checkpoint](checkpoint.md) | Verbatim target, clock, evidence and next action |
+| [Current proofs and reviews](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | Checked versions, candidate versions and exact scopes |
+| [Previous source index](research/2026-11-17-evening-continuation/SOURCE_INDEX.md) | BRC28, SAC28, FLC28, IWI28 and their audits |
+| [Summary](SUMMARY.md), [current state](docs/research/CURRENT_STATE.md) | Earlier results and their dependencies |
+| [Approaches](docs/research/APPROACHES.md), [open problems](docs/research/OPEN_PROBLEMS.md) | Tested routes, counterchecks and missing steps |
 
-## Strongest established results
+**Spatial communication.** For every existing predictable even stable law in
+SFB29, a radius-`r` ball receives at least `c r^(d+σ−ε)` probability
+on a fixed compact velocity path, uniformly over the specified starts and
+targets. Two starting populations consequently have common blurred spatial
+mass at least `c r^(σ−ε)` on the stated observation. The proof retains the
+true tails. [Proof and review](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
 
-**Full rough-row entropy inequality (BRC).** SKR checks a precise primary
-kernel theorem for FRA's auxiliary stable convolution, giving pointwise
-relative derivatives and translations. BRC then bounds the actual full-mark
-coefficient-bit covariance by C B/h, where B is original-bit Brier overlap.
-The exact kinetic identity gives partial_t E>=partial_h E-C B/h for Shannon
-entropy; CSP adds its explicitly small radial defect. There is no finite-rank
-hypothesis. The quantitative time/scale rectangle still does not close.
+**Entropy.** BRC28 pays the rough-row covariance by the original-bit Brier
+overlap divided by auxiliary time. NPR29 gives its signed Rényi form. OPS29
+controls the original common-bit copies using the actual oblique Poisson
+kernel. Each physical-time face and the sharp-family floor restriction remain.
+[Current proofs and reviews](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
 
-**Summable sources (IWI/HWI).** Fixed copies conditional on ONE original bit
-give integrable Shannon width. The monotone CSP correction costs delta Z^2.
-Relative approximation errors now permit factor radius squared at most
-Z times a power of log Z. Growing horizons retain their full time weight.
-MOM/EWR/PCE remain valid earlier source repairs at their stated scopes.
+**Classical features.** SAC28 pays absolute paired curvature on one
+stopped law. UPC29 gives a full Gaussian current with a low-feature error
+exponentially small in the feature power. The integrating factor also depends
+on that power. RER29 identifies the exact receiving loss under a finite
+removal. [Sources and review status](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
 
-**Native coordinates and true receivers.** BSH/SAC/SBR give bounded native
-coordinates, exact reservoirs and strict curvature drift. WRD/WMT give exact
-wide-row source ratios and a same-row majority transfer. NTE/EGE and PTH
-pay genuine future-test compensators; the actual discount, marked receivers
-and original full terminal population cannot be dropped. OCC bounds native
-phase-approach and actual conditional-terminal overlap from above.
-
-**Conditional closure.** NFS/ECS supply the near-cap fractional reserve.
-FLC proves the complete logarithmic propagation and endpoint contradiction
-IF its full signed current and precise weighted error are established.
-All checked statements have matching written reviews in the source index.
-
-## Current bottleneck and next action
-
-Compare BRC's accumulated Brier loss with the genuine coarse entropy and
-both time faces using the actual native history. A finite logarithmic-width
-bound alone does not force a contradiction. In parallel, seek a true marked
-receiver or signed-reservoir estimate with its actual terminal population.
-
-NAC/NDS/SHC exclude proposed short-step budget-only payments. PCS/CCG exclude
-specified generic copy-clock improvements. PTH/MNR retain the full/alive and
-true-event distinctions. CCK's centered reference still has ellipticity and
-signed-potential gates. These auxiliary tests do not refute the target.
-Earlier FIO/CTI/LPC and PSO/SCB/SCG exclude their stated instantaneous or
-local all-gradient ansatzes, not all native-history or integrated methods.
-General phase absolute continuity is false. CHECKED means independent
-written review, not formal verification.
+**Frontier.** A spatial upper estimate of order `r^σ` for the same
+decoder would contradict SFB29. The entropy route needs a signed or
+source-relative payment strong enough for the full integrating factor.
+Finite logarithmic width, a rare jump probability, and a fixed terminal
+phase trace each leave one of these comparisons open. [Checkpoint](checkpoint.md)
