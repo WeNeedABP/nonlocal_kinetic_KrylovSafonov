@@ -47,55 +47,53 @@ values, law/profile identity, structural constant dependencies and limiting orde
 
 ## Current evidence and next executable research
 
-Target v1 remains UNRESOLVED. The sixth milestone is described in README.md,
+Target v1 remains UNRESOLVED. The seventh milestone is described in README.md,
 SUMMARY.md and docs/research/CURRENT_STATE.md. Exact checked proof/review bytes
 are indexed in research/2026-11-17-evening-continuation/SOURCE_INDEX.md.
 
-BSH/SFR/SAC provide one actual outward law with bounded disjoint hinges,
-zero true box receivers, original-bit fidelity, an exact positive bracket
-reservoir, and strict full absolute paired-curvature drift. NFS now uses
-that strict drift to prove a full d-dimensional stable fractional Gaussian
-score reserve at every source sufficiently close to the cap. ECS gives an
-explicit structural cap slack and constants for squares. Root's NFS review
-and product_current's ECS review found no gap in their stated scopes.
+FLC28 v2 completes the conditional logarithmic kinetic covariance clock and
+endpoint contradiction from a FULL fractional source-score current, with its
+exact integrating-factor payment condition. NFS/ECS provide only near-cap
+power-channel reserve. Their low-source term remains an actual obligation.
 
-The complete live current is still unproved. NFS keeps every low-amplitude
-source contribution. LHM shows that such a contribution can be genuinely
-negative at the fractional score scale even with zero paired curvature at
-the senders and all marks included. FSC rules out the stronger instantaneous
-quadratic reserve at cap sources. These are one-time diagnostics; actual
-future evolution and the original near-bit initial law remain material.
+SBR28 puts the barrier inside a new shifted-field selector and pays it using
+the ORIGINAL comparison bounds. At fixed alpha its arbitrary finite auxiliary
+rates preserve initial O(alpha) error, bounded submartingales and the exact
+reservoir. No old-law raw fold/work estimate is imported.
 
-MBH's same-bound row and terminal-martingale repair, BMA majority copies,
-LMF Gaussian score moments, OEC conditional normalized-clock implication,
-and the PAG/PBF counterchecks are also reviewed and indexed. Their law and
-scope restrictions are explicit. PKC and the earlier exact receiving faces
-remain valid. The local Aleksandrov source check and saved Riesz flux do
-not replace the nonlocal target by a local finite-matrix equation.
+IKT/OIC prove full interval KKT identities and a COMPLETE two-source fractional
+reserve, including arbitrary priors and true dominant-source kink slopes.
+RLC proves a threshold-layer identity and an additive-law Bayes monotonicity
+theorem; the hidden-state-independent increment is essential. Its transfer of
+FLC to the interval observable remains conditional on the general current.
+
+THI28 has now been independently checked: three heights on the fixed SBR
+qlo-at-zero selector can have polynomial negative full-stable current and
+exponentially small risk. This blocks an instantaneous generalization on that
+selector. It does not construct a full native strip, defeat every auxiliary
+row, or refute the original target. The full interval optimizer is distinct
+from the LHM/ZLC powered-coordinate examples.
 
 Next executable work:
-1. Prove or falsify a native whole-strip bound for NFS's complete low-source
-   term, using actual conditional future evolution and the original bit.
-2. Complete and audit the deterministic logarithmic covariance-clock
-   implication from a FULL fractional score reserve, retaining the missing
-   low-source premise and all receiving/copy terms.
-3. Test an exact joint entropy/reservoir or future-gradient formulation;
-   a posterior supremum, omitted threshold receiver, or raw 1/k coefficient
-   is not a replacement for its normalized current.
+1. Check the actual general KKT/material current under a genuinely output-
+   selected auxiliary row; include all marks and common field receivers.
+2. If the generic instantaneous route fails, use the true near-bit initial
+   law, native future lifetime and exact positive reservoir in a signed
+   integrated payment. The FLC integrating factor cannot be dropped.
+3. Test a localized positive-part entropy minus native reservoir, with its
+   real physical, copy, corner and threshold-receiver terms all included.
 
-Publication one: f7093103f522d668024c90de9cb2f4cfde015d07 (7,741 leaves).
-Publication two: a0ca8df1d4628e91074a240526b6194ebd3a0ff4 (7,773 leaves).
-Publication three: dfbacb57218779ae50c0bf31cece0d18e1303a93 (7,809 leaves).
-Publication four: 06d644470fe15c36cc18c7804a4ddb34e77e7c57 (7,840 leaves).
-Publication five: e9f7edc13787865f51b37dfd2151f1edf819f512 (7,864 leaves),
-fully verified at 2026-11-18 00:33:31 UTC. Local HEAD/index match publication
-five. Publication six is being prepared from that full tree while research
-continues; no execution boundary has occurred.
+Publications one through five remain in their saved receipts. Publication
+six is fc7bb303bc91a0dcfdc958567b7d0549001d17c7, tree
+11ac5af4634cb76919053aed7683db8246a5e196. All 7,889 remote leaf paths were
+verified at 2026-11-18 01:10:09 UTC; local HEAD/index match that publication.
+Publication seven is being prepared from that full tree while research
+continues. No execution boundary has occurred.
 
-Latest observed clock: 2026-11-18 01:01:41 UTC, elapsed 4:22:26.
-Research remains ACTIVE. The fixed deadline 2026-11-18 04:39:15 UTC is
-unchanged. Three actual workers continue on the native low-source gate,
-fractional-current refinements and the conditional covariance clock.
+Latest observed clock: 2026-11-18 01:37:35 UTC, elapsed 4:58:20.
+Research remains ACTIVE. Fixed deadline: 2026-11-18 04:39:15 UTC.
+Three actual workers continue alongside root on the outstanding native
+current, its sharp multilevel counterchecks and possible signed repairs.
 
 ## Exact target (verbatim)
 

@@ -70,6 +70,16 @@ not formal verification or a complete target proof. Exact current bytes below.
 | LHM28 v1 | [root_low_amplitude_all_mark_harmonic_mean_test.md](notes/root_low_amplitude_all_mark_harmonic_mean_test.md)<br>`cf74daa22f8bcb06fd119c48394acf1e1a721c1c` | [material_audit_low_amplitude_harmonic_mean.md](audits/material_audit_low_amplitude_harmonic_mean.md)<br>`2b3bc17a89ed6a5b3c3b789aef839e04cc219722` | CHECKED one-time common-field, full-stable negative fractional current at low-amplitude sources whose paired curvature is exactly zero. It does not satisfy the original near-bit whole-strip premises. |
 | ECS28 v1 | [root_explicit_square_cap_slack_fractional_reserve.md](notes/root_explicit_square_cap_slack_fractional_reserve.md)<br>`8b3374ca86c29596af140f8a53919350cdd5a0e3` | [product_audit_explicit_square_cap_slack_fractional_reserve.md](audits/product_audit_explicit_square_cap_slack_fractional_reserve.md)<br>`012311f3fef4e28144fd4eb9d3feb744abe0184a` | CHECKED exact n=2 cap minimum, explicit structural cap slack, and explicit full-mark fractional reserve constants; the same low-source gate remains. |
 
+| FLC28 v2 | [receiving_fractional_score_logarithmic_covariance_closure.md](notes/receiving_fractional_score_logarithmic_covariance_closure.md)<br>`293c164493fe52c2a5ad313c9d32cfc1dc6e42a0` | [material_audit_fractional_score_log_covariance_closure.md](audits/material_audit_fractional_score_log_covariance_closure.md)<br>`84d7a673687351f9e1b50bdb792747681648f70a` | CHECKED CONDITIONAL logarithmic kinetic Gramian and endpoint contradiction from a COMPLETE fractional source-score current with its exact weighted error. NFS alone does not supply that premise. |
+| ZLC28 v1 | [product_full_mark_zero_cost_low_amplitude_current.md](notes/product_full_mark_zero_cost_low_amplitude_current.md)<br>`116eb49d31e8cb43a4c536d86531ba46de722484` | [receiving_audit_zero_cost_low_amplitude_full_marks.md](audits/receiving_audit_zero_cost_low_amplitude_full_marks.md)<br>`af390bb92d8a4b43553c28eb75d7b8be4ace0207` | CHECKED two-powered-feature all-mark zero-receiving-cost construction with negative original tangent; an instantaneous scoped test, not a whole native strip or full-interval theorem. |
+| SBR28 v1 | [root_shifted_barrier_inside_wide_row_selector.md](notes/root_shifted_barrier_inside_wide_row_selector.md)<br>`9cebeda3f0951d201b2f6ed53ee7a56c8be97306` | [material_audit_shifted_barrier_wide_row_selector.md](audits/material_audit_shifted_barrier_wide_row_selector.md)<br>`84a55a28180ad3febf1032cba2d0e2d95837fa20` | CHECKED new actual continuous shifted-field row: original-row barrier payment keeps initial error, bounded submartingales and full reservoir uniform in arbitrary finite fixed-alpha auxiliary rates. |
+| IKT28 v1 | [receiving_interval_optimizer_kkt_two_source_current.md](notes/receiving_interval_optimizer_kkt_two_source_current.md)<br>`0a198ac6b3e9c6d9287ebe4e779022cd0bef0828` | [product_audit_interval_optimizer_kkt_two_source_current.md](audits/product_audit_interval_optimizer_kkt_two_source_current.md)<br>`edacf61d536b7ee662a1b9220c89760bcbadcf22` | CHECKED full interval KKT balance and exact equal-two-source fractional reserve, retaining dominant-source kink tangents and all marks. No general-population extrapolation. |
+| OIC28 v1 | [product_outward_interval_two_source_fractional_current.md](notes/product_outward_interval_two_source_fractional_current.md)<br>`fc03d505f744b2256b97706c4003babb44bb4435` | [receiving_audit_outward_interval_two_source_fractional_current.md](audits/receiving_audit_outward_interval_two_source_fractional_current.md)<br>`4e2dc47d1c85bfafecc075427bcb6bf57c8c8840` | CHECKED complete unequal-two-source interval reserve on the shifted outward row with fixed bounds; arbitrary positive priors and all original-k tangents retained. |
+| RLC28 v1 | [root_interval_risk_layer_identity_and_additive_monotonicity.md](notes/root_interval_risk_layer_identity_and_additive_monotonicity.md)<br>`44fb5911d5e5bb8cbd486ddece4d769bcc45f75b` | [material_audit_interval_layers_additive_clock.md](audits/material_audit_interval_layers_additive_clock.md)<br>`9fa78dedcf6faf2cde097e51ea0523f9ee04bd23` | CHECKED exact threshold-layer identity, finite-step additive-law Bayes monotonicity, and CONDITIONAL transfer of FLC to full interval risk with common envelope selection. |
+| THI28 v1 | [material_three_height_full_interval_sign_row_test.md](notes/material_three_height_full_interval_sign_row_test.md)<br>`72b2d6f8f7870d7d76a555e15165f5b5c9c6fdbf` | [root_audit_three_height_interval_sign_selector.md](audits/root_audit_three_height_interval_sign_selector.md)<br>`7acfdfe1a5a4d233e4e6c045ffb92e398cdb4b65` | CHECKED full-stable three-height diagnostic defeats a relative instantaneous interval current on the specific qlo-at-zero SBR selector. It does not rule out every auxiliary law or a native integrated estimate. |
+
+| IBP28 v1 | [material_inverse_backprojection_global_exponent_test.md](notes/material_inverse_backprojection_global_exponent_test.md)<br>`c0118d5ed015c1d11ee42761a13c6073e177e278` | [product_audit_inverse_backprojection_global_exponent.md](audits/product_audit_inverse_backprojection_global_exponent.md)<br>`d6db161e7f23cda80d783c7ac9c27bd9f5092aee` | CHECKED full-mark inverse-backprojection powered-feature diagnostic: relative defect grows faster than any finite exponent-speed source, while absolute current vanishes. Not a full interval or native-strip counterexample. |
+
 ## Corrections, provenance and computations
 
 CER v1 and LLS v1 are preserved under versions/. PPC v1 is likewise preserved.
@@ -227,3 +237,39 @@ the unchanged scopes are in this window's source index.
 
 - ASC28 v1: `notes/root_local_aleksandrov_source_and_riesz_interface_check.md`, blob `597b7a7e4caa00927dc96026bb6837629023bf57`. Primary local Aleksandrov mechanism checked against the exact nonlocal target and saved PRF/audit bytes; no new nonlocal theorem.
 - PBF exact symbolic script: `notes/receiving_paired_baseline_symbolic_check.py`, blob `e464c6906b4847303fd7a8ca54e3f58f4f82c353`; scoped by the PBF proof and audit above.
+
+## Seventh milestone: the full interval risk and its multilevel boundary
+
+The exact target remains UNRESOLVED and the fixed eight-hour window remains
+ACTIVE. FLC28 now proves the complete conditional propagation theorem from
+a full fractional Gaussian-source current. Its deterministic logarithmic
+kinetic Gramian gives a lower bound exp[-C(log(1/r))^(2/sigma)], which the
+actual fine Gaussian face would contradict. The missing current and exact
+weighted source condition are retained, not inferred from NFS's near-cap part.
+
+SBR28 places the deterministic range barrier INSIDE a new one-sided row
+selector. The original comparison upper bound pays that barrier, so arbitrary
+finite auxiliary lower/upper rates at fixed alpha preserve the O(alpha)
+initial error, bounded submartingales and exact bracket reservoir. No old-law
+global fold or raw-work estimate is silently transferred to this law.
+
+The FULL interval Bayes risk has a different optimizer from fixed powered
+feature minima. IKT28 retains its balanced KKT tail slopes and dominant-source
+kinks. OIC28 proves a complete all-mark fractional source-score reserve for
+two endpoint sources with arbitrary positive priors on the outward row.
+RLC28 gives the exact threshold-layer identity, an additive-law finite-step
+monotonicity theorem, and the conditional transfer of FLC to this risk.
+
+This is not yet a general-population theorem. THI28 constructs three heights
+whose complete stable current on the fixed qlo-at-zero SBR selector is
+negative at polynomial order while the interval risk is exponentially small.
+All occupied original coordinates can be near the cap. The exact optimizer,
+original material tangent and full receiving tails are included. This
+invalidates a generic instantaneous extension on that selector, without
+constructing a whole native strip or refuting the target.
+
+The next work is to determine whether a genuinely output-selected auxiliary
+row has a full KKT current, or to use the actual near-bit initial law and
+future evolution to pay the multilevel contribution. A localized native
+reservoir is also under test. ZLC remains a separate powered-feature
+countercheck; its scope must not be substituted for the full interval risk.

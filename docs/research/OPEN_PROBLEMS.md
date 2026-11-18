@@ -1,5 +1,42 @@
 # Third-milestone open obligations — 17 November evening
 
+## Seventh milestone: the full interval risk and its multilevel boundary
+
+The exact target remains UNRESOLVED and the fixed eight-hour window remains
+ACTIVE. FLC28 now proves the complete conditional propagation theorem from
+a full fractional Gaussian-source current. Its deterministic logarithmic
+kinetic Gramian gives a lower bound exp[-C(log(1/r))^(2/sigma)], which the
+actual fine Gaussian face would contradict. The missing current and exact
+weighted source condition are retained, not inferred from NFS's near-cap part.
+
+SBR28 places the deterministic range barrier INSIDE a new one-sided row
+selector. The original comparison upper bound pays that barrier, so arbitrary
+finite auxiliary lower/upper rates at fixed alpha preserve the O(alpha)
+initial error, bounded submartingales and exact bracket reservoir. No old-law
+global fold or raw-work estimate is silently transferred to this law.
+
+The FULL interval Bayes risk has a different optimizer from fixed powered
+feature minima. IKT28 retains its balanced KKT tail slopes and dominant-source
+kinks. OIC28 proves a complete all-mark fractional source-score reserve for
+two endpoint sources with arbitrary positive priors on the outward row.
+RLC28 gives the exact threshold-layer identity, an additive-law finite-step
+monotonicity theorem, and the conditional transfer of FLC to this risk.
+
+This is not yet a general-population theorem. THI28 constructs three heights
+whose complete stable current on the fixed qlo-at-zero SBR selector is
+negative at polynomial order while the interval risk is exponentially small.
+All occupied original coordinates can be near the cap. The exact optimizer,
+original material tangent and full receiving tails are included. This
+invalidates a generic instantaneous extension on that selector, without
+constructing a whole native strip or refuting the target.
+
+The next work is to determine whether a genuinely output-selected auxiliary
+row has a full KKT current, or to use the actual near-bit initial law and
+future evolution to pay the multilevel contribution. A localized native
+reservoir is also under test. ZLC remains a separate powered-feature
+countercheck; its scope must not be substituted for the full interval risk.
+
+
 ## Sixth milestone: a full-stable fractional score reserve near the cap
 
 Target v1 remains UNRESOLVED. The fixed 20:39:15--04:39:15 UTC window is

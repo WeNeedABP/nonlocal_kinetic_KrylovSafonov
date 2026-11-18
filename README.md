@@ -23,37 +23,34 @@ A refutation must fix one parameter tuple and defeat every positive exponent.
 
 ## Strongest established results
 
-**BSH28 constructs exactly bounded, disjoint native submartingales a0,a1**
-on an explicitly declared common row. A kinetic cutoff makes both true exit
-values zero. The positive reservoir J=delta^2-a0^2-a1^2 pays both full jump
-brackets and starts with expectation O(alpha delta). Original-bit fidelity
-is proved on that law. SFR preserves a compatible global fold/flip ledger;
-SAC strengthens each hinge drift to pay its full absolute paired curvature.
+BSH/SFR/SAC give bounded disjoint native coordinates, true zero box receivers,
+an exact positive bracket reservoir and strict paired-curvature drift on
+their declared law. SBR gives a NEW shifted-field selector whose initial
+error and reservoir stay uniform in arbitrary finite fixed-alpha auxiliary
+rates; its barrier is paid under the original comparison rows.
 
-**NFS28 now proves a full-stable fractional Gaussian-score reserve at near-cap
-senders.** All marks, Gaussian damping and positive outer first variations
-are retained. ECS supplies explicit structural constants for squares.
-The complete signed contribution of senders below the cap threshold remains
-uncontrolled; it is not replaced by an unweighted small-population estimate.
+NFS/ECS prove a full-stable fractional Gaussian-score reserve at near-cap
+senders for powered feature channels. The low-source signed current remains
+unpaid. FLC proves a COMPLETE CONDITIONAL logarithmic covariance propagation
+and endpoint contradiction from the missing full-current premise.
 
-PKC28 proves the complete frozen-label Gaussian clock. SGS, UHB, CHM and POR
-give scored compensation, uniform hinge brackets, compensator moments and an
-actual future-count resolvent. MBH gives a bounded terminal martingale repair
-on a separate same-bound row; BMA gives majority amplification on full copies.
-Their distinct law, clock and receiving scopes are preserved in the index.
+For the FULL interval risk, IKT/OIC retain the exact optimizer kink slopes
+and prove a complete fractional reserve for two sources with arbitrary
+positive priors. RLC proves the exact threshold-layer identity, additive-law
+Bayes monotonicity and a conditional transfer of FLC to that observable.
+Each result and its matching written audit is in the current source index.
 
 ## Current bottleneck and next action
 
-Derive the complete signed current using actual native future evolution to
-pay NFS's low-amplitude source term and supply the full required score moment.
-A conditional logarithmic covariance clock is being developed for precisely
-that premise. LMF and OEC already check Gaussian logarithmic Fisher bounds
-and the exact final clock normalization. None proves the missing premise.
+The evolving population has more than two endpoint heights. THI proves that
+the generic instantaneous interval current fails for the fixed qlo-at-zero
+SBR selector: its adverse full-stable current can be polynomial while risk
+is exponentially small. This is a one-time method test, not a target
+counterexample. Test the full output-selected KKT current and a native
+time-integrated payment using the original near-bit launch law. A localized
+reservoir is another active proposal, not an established estimate.
 
-LHM supplies an all-mark negative fractional current at low sources, and FSC
-excludes a uniform instantaneous quadratic Gaussian reserve at the cap.
-TCQ, OBC and PBF exclude specific convexity, row-optimization and baseline
-shortcuts. These are scoped method tests, not target counterexamples.
-Earlier normal-trace and covariance-flow approaches retain their unresolved
-premises; full phase absolute continuity cannot be assumed. CHECKED means
-written review, not formal verification or a complete target resolution.
+LHM/ZLC/FSC and earlier convexity, row-optimization and four-channel tests
+retain their distinct scopes. PKC's frozen clock and earlier exact receiving
+faces remain valid. Full phase absolute continuity cannot be assumed.
+CHECKED means a written review, not formal verification or target resolution.

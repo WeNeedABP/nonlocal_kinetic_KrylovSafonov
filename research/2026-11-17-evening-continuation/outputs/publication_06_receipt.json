@@ -1,0 +1,278 @@
+{
+  "publication": 6,
+  "parent_sha": "e9f7edc13787865f51b37dfd2151f1edf819f512",
+  "commit_sha": "fc7bb303bc91a0dcfdc958567b7d0549001d17c7",
+  "tree_sha": "11ac5af4634cb76919053aed7683db8246a5e196",
+  "remote_leaf_paths": 7889,
+  "all_paths_modes_types_hashes_match": true,
+  "verified_utc": "2026-11-18 01:10:09 UTC",
+  "manifest": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "502fa06f70ee8b509aa5f1464657f4fb451ce5f7",
+      "size": 3514,
+      "known_remote_blob": false
+    },
+    {
+      "path": "SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b662569ae2661370b2e92cda2d3eac14f643ab35",
+      "size": 217045,
+      "known_remote_blob": false
+    },
+    {
+      "path": "checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a2242f78aba4517408cc4b5acf73915bf351632",
+      "size": 7441,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f1d4450d452f9fff401da17144f5ffbb8bbb310",
+      "size": 80481,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "849d99c5be67d8af623feeecfd3770530d9a9868",
+      "size": 162075,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5591b79eac9b991af32ddfe02cc765d2388fd872",
+      "size": 78843,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/SOURCE_INDEX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3bfb9f12140ccdabd8d039bbe359e9550221532",
+      "size": 41024,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_bounded_hinge_majority_amplification.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b896379295957f0f8fde828df2472ef7050d09b",
+      "size": 6093,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_low_amplitude_harmonic_mean.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b3bc17a89ed6a5b3c3b789aef839e04cc219722",
+      "size": 4384,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_osgood_endpoint_covariance_scale.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6f726564755fc96871268b0f1fa7442efb4cc68",
+      "size": 5149,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_same_bound_martingale_hinges.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0bc907cae35b8fa8dcdaee2b4776d26a962b0742",
+      "size": 5951,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_explicit_square_cap_slack_fractional_reserve.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "012311f3fef4e28144fd4eb9d3feb744abe0184a",
+      "size": 3145,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_paired_baseline_four_channel_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4dcdeb2f230ffa0cad6f573ec0eb6d4b572840c",
+      "size": 3595,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_pivotal_outer_power_rare_channel.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04a7d117b6f459db73d1f05a36cedfe353b7e370",
+      "size": 3009,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_full_stable_capped_power_gaussian_reserve.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c12f6ac86f3650221c7c0e1291c3e65ee1a403d7",
+      "size": 4393,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_gaussian_score_mgf_log_fisher.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c1ddd416d613dd8b852aa9e263ffa80a86d1696",
+      "size": 3182,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_strict_bounded_hinge_curvature.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "539e560a1b1e04893140762c71634ad041a85843",
+      "size": 3212,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/root_audit_near_cap_fractional_gaussian_score.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ccfb17c7f494ee78616703d65bea6612d786e3b",
+      "size": 4147,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_gaussian_score_mgf_logarithmic_fisher.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36e5a1ec5d4304dfe30944af96d68133f232db53",
+      "size": 7927,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_bounded_hinge_majority_native_amplification.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7212a3e3057e89d7ae34a8fdab0a908ca942835",
+      "size": 8162,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_bounded_hinges_on_same_bound_martingale_row.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "072c669347fa61c169ac385316850b074375b551",
+      "size": 8602,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_full_stable_capped_power_gaussian_reserve_test.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b8eaa03182ebb940a753563da674428693d82cf",
+      "size": 8199,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_near_cap_fractional_gaussian_score_reserve.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9495f8d5f316ed7a139eb4075090b355b61a8dbe",
+      "size": 8905,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_osgood_clock_endpoint_closure_and_covariance_scale.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00ebffbf1b26c5ea025fd2f4bb6caa95e07f4dc9",
+      "size": 9341,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_paired_baseline_four_channel_current_test.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbdd21671139edd748e0a772e2d1b3ffb08f0c97",
+      "size": 11068,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_paired_baseline_symbolic_check.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e464c6906b4847303fd7a8ca54e3f58f4f82c353",
+      "size": 1115,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_pivotal_amplification_outer_power_rare_channel.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2896742dc613e5627d6068b0c97fbc2d18d9169",
+      "size": 7628,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_explicit_square_cap_slack_fractional_reserve.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b3374ca86c29596af140f8a53919350cdd5a0e3",
+      "size": 3891,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_local_aleksandrov_source_and_riesz_interface_check.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "597b7a7e4caa00927dc96026bb6837629023bf57",
+      "size": 3175,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_low_amplitude_all_mark_harmonic_mean_test.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf74daa22f8bcb06fd119c48394acf1e1a721c1c",
+      "size": 6321,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/outputs/publication_05_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbc4a759e90b720a0382a036caa0610093fad54b",
+      "size": 9184,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/product_bounded_hinge_majority_native_amplification_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e09304d4ede08c44222653a8ca04d2a71f22b0b4",
+      "size": 7815,
+      "known_remote_blob": true
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/receiving_osgood_clock_endpoint_closure_and_covariance_scale_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a1bbb5221f4a7a03d041e76261a623c1cdc0d1d",
+      "size": 8981,
+      "known_remote_blob": false
+    }
+  ],
+  "target_verbatim_verified": true,
+  "local_head_and_index_synchronized": true,
+  "window_remains_active": true
+}
