@@ -1,0 +1,57 @@
+# Characteristic first-mark resampling and two-sided small-mark curvature on every value strip
+
+**CFM29 v1, 18 November 2026.** In \(d=1\) two true first-velocity-jump records can share an exact **free kinetic characteristic** and the exact postvelocity, with positive mass in any two prescribed time windows. Both actual times are retained in the records and may differ. A sharp native classical family must consequently have unbounded Lebesgue spacetime integral of both signs of its material derivative, restricted to any fixed subinterval of field values strictly between its anchors. Both signs of its original paired curvature already diverge on every fixed small-mark range. We also compare this exact divergence to the shifted SBR15 original-law budget.
+
+## The bent actual phase of a genuine first mark
+
+Take the normalized true laws and finite symmetric first tag of ACR29 `0814c0635459d5a4c966c81b67a8e61aff1ade2e`, with forward flight \(X'=V\). Fix a bounded time strip, compact initial data, bounded output intervals \(K,J\) with nonempty interior, a positive-length observation window \(I\), and a bounded common reference time \(t_0\). The true first-tag record before compact exit has submarginal
+\[
+  (\;X_\tau-(\tau-t_0)V_\tau,\ V_\tau\;)_\#\mathcal R_I
+                          \ \ge\ c_I1_{K\times J}(y,v')\,dy\,dv'.  \tag{1}
+\]
+Here physical time and all prestates remain part of the original marked record. The tag and compact gate can be chosen uniformly over each fixed finite family of windows. The assertion also holds conditionally from each eligible beginning history in kinetic units as in ACR29. For reversed orientation reverse the shear sign in elapsed time.
+
+To prove (1), extract an even finite increment tag \(j1_{\{|w|<R\}}dw\), leaving a full \(\lambda/2\)-comparable even row under its survival measure. For the original first tag, the exact record formula is (2) of ACR29 with integrand \(f(X_l-(l-t_0)v',v')\), integrated in \(v'\in J\) at constant density \(j\). For **each fixed** \(v'\), take the path \(l\mapsto X_l-(l-t_0)v'\). At two prescribed interior times \(l_-<l_+\) in \(I\), use conditional genuine SFB29 steering to position balls strictly on opposite sides of \(\inf K+(l_--t_0)v'\) and \(\sup K+(l_+-t_0)v'\), with compactness through \(l_+\). The floors and speed bound are uniform in \(v'\in J\) by boundedness of its target centers; choose these first for all allowable survival rows, and only then choose \(R\) and \(j\). On this event the displayed scalar path covers all of \(K\) with Lipschitz constant \(B+\sup_J|v'|\). Its time occupation dominates \(1_Kdy/(B+\sup_J|v'|)\), with its original physical time window still recorded. Taking expectations, then integrating in \(v'\) in the genuine first-tag formula proves (1). No postvelocity is given to the preceding path or used to change its row. The successful subset can depend on \(v'\) inside this lower-bound calculation.
+
+Couple the two flat \((y,v')\) submarginals from (1), using their separate original marked records conditionally over that coordinate. The actual postphases now satisfy \(V_{\tau_i}^i=v'\), \(X_{\tau_i}^i=y+(\tau_i-t_0)v'\). Thus they lie on the same physical free characteristic. The two marginals are dominated by the respective original stopping records, including when arbitrary nonnegative stopped costs are tested. Rare full-path deletion loses at most its actual probability from each submarginal, by ACR29.
+
+For the local classical application the initial and receiving phases can stay inside the half comparison box. In the backward chart of TPR29 `c1ac9c91a7304ccbcf8e3ff98a5e70454419296c` use any finite family \(I_n\subset(1/2,2/3)\), \(\Delta=\min|I_n|>0\),
+\[
+ K_0=(1/16-1/512,1/16+1/512),\qquad J=(-1/64,1/64).
+\]
+Then (1) holds uniformly from \(C_\rho\) with output \((y_\tau+a_\tau z_\tau,z_\tau)\) on the **fixed** \(K_0\times J\); \(a=-s\) is physical age. Only the lower constant \(c_N\) and the inner radius \(\rho\) can decrease with the windows. Cover \(K_0\) by finitely many pieces of length at most \(\Delta/100\). For piece center \(b'\), window midpoint \(m\), and each \(z'\in J\), choose the steering postvelocity
+\[
+                 z_{\rm steer}=-(b'-m z')/(m-1/8).
+\]
+Its magnitude is uniformly between \(0.09\) and \(0.21\) and the bent path moves positively with speed \(-z_{\rm steer}+z'>0.07\). It crosses the piece with margins of order \(\Delta\) between \(m-|I_n|/4\) and \(m+|I_n|/4\). The ideal trajectory stays inside \(|y|,|z|<1/3\) through the crossing. From TPR29's in-box steering proof, a genuine jump near age \(1/8\) with increment near \(z_{\rm steer}-z_{\rm start}\), and small remaining motion, has uniformly positive probability under the unchanged survival row. Choose \(\rho\) and tolerances compared to \(\Delta\). Apply its actual finite exterior likelihood and inner squared maximal estimate, including all true tails. These time and mark widths are uniform over \(b'\) and \(z'\). The pathwise Lipschitz bound holds for \(y_l+l z'\); hence the first-tag identity dominates \(dy\,dz'\) on each piece. Use disjoint output pieces and the minimum of the constants. This maintains fixed output volume as the number of windows varies. Interior clipping, the fixed classical small-cutoff law, and true exit conventions are those of TPR29. The chart identity \(x=x_c+(t-t_c)v_c+r^{1+\sigma}y,\ v=v_c+rz\) shows that a fixed \(y+a z,z\) means precisely an original free characteristic with its own physical velocity.
+
+## Divergence of the material derivative and of both physical curvature signs
+
+Use the BSH28 original native population, stopped fields and deterministic classical approximation `7f2970c0ef95bd764a1ccb81b0e7c92ca98228b3` as in ACR29 §3. Condition on its two original birth colors with their unchanged positive masses. Keep the full required compacts inside the expanding classical region and use the physical points \((t,y+(t-t_0)v,v)\). For any fixed finite list of \(N\) disjoint positive windows inside a fixed compact time interval \(I_0\subset(0,H)\), and fixed \(0<\eta<\delta\), apply (1) and optional sampling just as in ACR29. Outside a subset of \(K\times J\) of Lebesgue measure at most \(C_{N,\eta,H}\alpha+o_j(1)\), the **same** function
+\[
+                  w_{j,y,v}(t)=W_j(t,y+(t-t_0)v,v)
+\]
+has values below \(\eta\) and above \(1-\eta\) in every window. The constants and true compact may depend on the list; \(K,J,I_0\) remain fixed. The functions are classical there. No equality of the two genuine times was used.
+
+Let \(0<u_0<u_1<1\), choose \(\eta<\min(\delta,u_0,1-u_1)\), and write \({\cal C}=\{t\in I_0,\ (x-(t-t_0)v,v)\in K\times J\}\). The derivative of the clipped scalar \(H(w)=\min(u_1-u_0,(w-u_0)_+)\) along each characteristic is \(1_{\{u_0<W_j<u_1\}}(\partial_t+v\partial_x)W_j\) a.e. On each good line its variation is at least \(u_1-u_0\) in each of the \(N\) windows. On the full containing interval the signed integral of this derivative lies between \(-(u_1-u_0)\) and \(u_1-u_0\). Its positive and negative integrals are therefore both at least \((N-1)(u_1-u_0)/2\). The phase shear has Jacobian one for each \(t\). For **either** sign,
+\[
+ \liminf_{\alpha\downarrow0}\liminf_{j\to\infty}
+ \int_{\mathcal C}1_{\{u_0<W_j<u_1\}}
+          [(\partial_t+v\partial_x)W_j]_\pm\,dx\,dv\,dt=\infty .    \tag{2}
+\]
+Indeed the lower bound obtained with each fixed \(N\) is \(|K||J|(N-1)(u_1-u_0)/2\) after these limits. This does not require a uniform estimate on \(c_N\) as \(N\to\infty\).
+
+In the classical box use the original comparison row in SBR1, \(T W_j+L_{k_j}W_j=e_j,\ |e_j|\le h_j\to0,\ k_j\le\Lambda\), \(T=\partial_t+v\partial_x\). The positive part of \(TW_j\) is bounded above by \(h_j+(\Lambda/2)\int(\delta_w^2 W_j)_-\,d\nu\), and the negative part by the corresponding integral of the positive part. Moreover every fixed exterior \(|w|\ge r>0\) has uniformly bounded absolute contribution on \(\mathcal C\). DFB28 v2 `9c1127952e835436345db351fdbb8f8df5760c76`, (DFB1), bounds the raw field by \(C_H(1+|w|)^{2\alpha_0}\) at such receivers still inside the approximation box, for all sufficiently small \(\alpha\le\alpha_0<\sigma/2\). This absorbs its logarithm since \(\alpha\log R\,R^\alpha\le C R^{2\alpha}\). For receivers outside the box, \(|w|\gtrsim R_j\) at compact senders, and the global \(M_j\le C_H(1+R_j)^\alpha\) obeys the same bound. Integration against \(|w|^{-1-\sigma}dw\) on the fixed exterior is thus uniformly finite. Consequently for each \(r>0\) and either sign the conclusion (2) also holds with integrand
+\[
+              1_{\{u_0<W_j<u_1\}}\int_{0<|w|<r}
+                                      (\delta_w^2 W_j)_\pm\,d\nu(w).
+                                                                    \tag{3}
+\]
+
+## Comparison with the actual SBR15 budget
+
+SBR28 `9cebeda3f0951d201b2f6ed53ee7a56c8be97306` uses a separate shifted-row selector. To compare both claims on its actual law fix, for example, \(q_{\rm lo}=\lambda/2\), \(q_{\rm hi}=2\Lambda\) before the limits. SBR17–18 give its own original two stopped hinges the same initial \(O_H(\alpha)+o_j(1)\) deficits; (1) applies to these **same** concrete laws with uniform structural bounds. Its active states again give the required raw near-level values, so (2) and (3) are recovered separately for this selector. The fixed parameter choice avoids an \(\alpha\)-dependent degeneration of the genuine crossing floor.
+
+On compact \(\mathcal C\), the SBR range shift \(B_j\) is \(O_H(\alpha)+o_j(1)\). Its absolute full paired curvature there is at most \(C_H\alpha+o_j(1)\) by DFB7 and the explicit \(O(M_jR^{-\sigma})\) cutoff bound. If \(0<u_0<u_1<\delta\), this raw strip is inside the active \(a_0\) region for small \(\alpha\) and large \(j\). For \(1-\delta<u_0<u_1<1\) it is inside the active \(a_1\) region. Since \(|a_\pm-b_\pm|\le|a-b|\), both Lebesgue divergences (3) persist for the exact shifted sign integrands \((\delta_w^2 g_i)_\pm\), \(g_0=W_j+B_j,\ g_1=1-W_j+B_j\), with signs interchanged for \(g_1\). Yet SBR15 and SBR18 bound the integrals of precisely these active nonnegative signed terms, with fixed coefficients, by \(C_H\alpha+o_j(1)\) under the native stopped **sender occupation** \(E[1_{\{t<\tau_{\rm exit}\}}1_{\{a_i>0\}}\cdot]\,dt\). The ledger therefore produces a quantitative disparity between sampling measures even after localizing the *same* integrands and the *same* selector. It supplies no Lebesgue spacetime upper bound by this reasoning.
+
+The absence of such a measure implication can be exhibited directly even when each separate time window has an exact phase minorization. On the time and scalar-phase unit tori take \(dt\sum_{n\ge1}2^{-n}\delta_{p=t+\xi_n\bmod1}\) with a dense sequence \(\xi_n\). Its two marginals are Haar. Each positive open time window projects to a phase density bounded below by a positive constant depending on the window: finitely many of its translates cover the compact circle. The joint measure is nevertheless carried by countably many graphs of product Lebesgue measure zero. An independent uniform extra velocity coordinate can be adjoined. This is a measure-theoretic check of what follows from such marginal data, not a claim that this toy measure has kinetic jump characteristics. An upper trace estimate on the actual field's high-curvature sets would be an additional input. No unrestricted classical conclusion is deduced here.

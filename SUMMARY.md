@@ -1,12 +1,12 @@
 # 18 November 2026 continuation
 
-The all-contrast classical estimate now applies when only the velocity-exchange defect is controlled on critical phase sets. Actual scalar zero-lag crossings and a cap-pressure inequality preserve further information for the unrestricted problem, which remains open. [Overview](README.md) · [Checkpoint](checkpoint.md) · [Proof and review index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
+A true positive-time porous-set estimate gives the classical Hölder conclusion under a kinetic tube-volume bound on the velocity-exchange defect. Signed mark discrepancies yield a separate theorem. True characteristic records and their actual time costs strengthen the necessary conditions on unrestricted sharp families. [Overview](README.md) · [Checkpoint](checkpoint.md) · [Proof and review index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
 
 | Current navigation | Git blob |
 |---|---|
-| [README.md](README.md) | `e0ca8927d6260bb798931166d49af3ec81a23fdd` |
-| [checkpoint.md](checkpoint.md) | `f09368887b5ea42c607cb4e44a0e489cf82cdd3a` |
-| [research/2026-11-18-morning-continuation/SOURCE_INDEX.md](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | `684337fd5d089481e7cc932b56954d58e52984f1` |
+| [README.md](README.md) | `a29c12a64839d6add0fb9b79facdf7fd70ad2763` |
+| [checkpoint.md](checkpoint.md) | `b0b0600483fec1126b9a579def0df18000d9be21` |
+| [research/2026-11-18-morning-continuation/SOURCE_INDEX.md](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | `5ef4561d6ca8162933d8d33d7e489d9c740be16c` |
 
 ## Previous window, historical record
 
