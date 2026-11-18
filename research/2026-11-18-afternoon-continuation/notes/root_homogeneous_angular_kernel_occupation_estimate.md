@@ -1,8 +1,11 @@
 # HAO30 — A Gaussian amplitude cascade for homogeneous angular stable kernels
 
 Date: 2026-11-18. **CHECKED restricted-class theorem.**
-Version 2 adds the moment-free weak-chain-rule details below; the mathematical
-estimates (2)--(18) are unchanged. Three separate agents reconstructed version
+Version 3 makes the pure-jump, zero-drift convention explicit and records
+the recovered AHE/AWH precedence. Version 2 (blob
+`1ea2739e3064b519b0eebe5ff54d780806b3b267`) added the moment-free
+weak-chain-rule details below. The mathematical estimates (2)--(18) are
+unchanged in both revisions. Three separate agents reconstructed version
 1 (blob `0cb62d1a2a6a0c079fcea5fadec94d11fc82d9a1`) and found no gap:
 SC-HAO30-A1 `c68ea545825407fd904e2f0e9c8b33a9217c6c9b`,
 FE-HAO30-A1 `a526d5f015ca033bc5e0982604ee6aec52f1a927`, and
@@ -17,6 +20,18 @@ That paper does not supply the nonlocal theorem here. The nonlocal
 comparable-density estimate, finite Gaussian bridge, and discrete
 amplitude cascade below are proved explicitly.
 
+The repository already contained AHE, `research/2026-10-28-continuation/
+row_angular_hilbert_remainder_entropy.md`, blob
+`bb5dd8a68045c68edd1230d1c2add19aca887eea`, with audit
+`3cb462fbc1216085e84b1124bf59507840214851`. It proves an angular/Hilbert
+occupation estimate in L log L with a finite initial fractional moment,
+and also permits a weighted-square radial remainder. AWH, blob
+`0b64fc679584db026487d014aca8e9a77b1a8181`, with whole-chain audit
+`594d54a21e0ccaf56b9eae7f1e95897979a083b9`, supplies the associated
+proper-class Holder theorem. The new quantitative conclusion here is
+L^gamma occupation for some gamma>1 without ANY initial moment. This
+is not a first angular-occupation or first angular-Holder claim.
+
 ## 1. Statement and conventions
 
 Fix d>=1, 0<sigma<2 and 0<lambda<=Lambda. Let (X_t,V_t) be a kinetic
@@ -26,8 +41,9 @@ jump compensator is
   a_t(omega) |w|^(-d-sigma) dw dt,    omega=w/|w|,
 
 where a_t(omega) is predictable, even in omega and satisfies
-lambda<=a_t(omega)<=Lambda. There is no velocity drift, in the usual
-symmetric principal-value/truncation convention. Dependence on the
+lambda<=a_t(omega)<=Lambda. There is no continuous velocity martingale
+part and no velocity drift, in the usual symmetric principal-value/
+truncation convention. Dependence on the
 entire preceding history is allowed. In particular this includes
 arbitrary Borel a(t,x,v,omega) with these bounds. Initial law is any
 probability law.
@@ -375,9 +391,11 @@ Every small and large stable mark is included through exact subordination.
 The unrestricted target permits independent radial oscillations of
 the row. The same coefficient feature is then unavailable in (8)--(16).
 Inherited full-phase occupation counterexamples also prohibit simply
-claiming (1) for that full class. A rigorous Hölder deduction for this
-proper class would additionally have to state its local exit/hitting
-and nonlocal exterior-tail steps; those are not silently supplied here.
+claiming (1) for that full class. The separate HMC30 proof, blob
+`184e39a61669320a86be09b4da6d97b60743d16f`, supplies the local
+exit/hitting, class-preserving selector, and nonlocal exterior-tail
+steps for the proper-class classical Holder deduction. They are not
+silently included in the occupation calculation itself.
 
 The independent audits specifically reconstructed (4)--(8), the true
 Gaussian-copy coefficient in (10), the infinite-cascade limit in

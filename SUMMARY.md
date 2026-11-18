@@ -3381,3 +3381,255 @@ SUMMARY: Current proof and audit index including exact hashes for HAO/HMC/HFC/RP
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original unrestricted target remains open.
 READ_NEXT: Current milestone and next executable action.
 
+
+
+## 2026-11-18, fourteenth afternoon milestone — moment-free occupation and precise actual-law gates
+
+Target v1 remains OPEN. The fixed deadline remains 22:15:50 UTC and research continues. HBP/HBS complete the anchored Hilbert-ball extension and exact selector. GHR/GMR supply stronger weighted-radial-error occupation theorems, including a capped rare-label norm on the actual law. GAT, GMI and RHE are audited scoped consequences. Recovered AHE/AWH already contain the qualitative angular/Hilbert and positive-radial-power Holder scope; the present gain is Lgamma integrability without initial moments. RCU/RCT identify the exact normal trace missing from the graph route, and ACI/VFD/HSX identify source, future-fiber and intrinsic coefficient-budget obligations. No unrestricted resolution is claimed.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/root_homogeneous_angular_kernel_occupation_estimate.md`
+SOURCE_HASH: `76724138506cf16803e04fc7a75944d89e85531f`
+SUMMARY: Pure-jump convention and recovered AHE/AWH precedence made explicit; Lgamma/no-initial-moment proof unchanged.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_anchored_hilbert_feature_occupation.md`
+SOURCE_HASH: `d3f7122132df16179a50cae55ad02bc1c5fd9ab0`
+SUMMARY: CHECKED dimension-free Hilbert-ball feature occupation. Anchoring by a fixed coordinate gives the uniform finite Bregman gap; no initial moments. AHE/AWH precedence retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_review_anchored_hilbert_occupation.md`
+SOURCE_HASH: `8c91c741054d41627a9d29c59b056b1641a86f69`
+SUMMARY: Independent reconstruction of anchored Bregman inequality, Gaussian bridge, cascade and strict separation from summable coordinate boxes.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_occupation_scope_and_provenance_versions.md`
+SOURCE_HASH: `ca68d1ba21dd55074311f8a25e0200eb8b4208f0`
+SUMMARY: Certifies unchanged estimates and correct pure-jump and inherited-result scope in the latest versions.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_hilbert_ball_profiles_classical_holder.md`
+SOURCE_HASH: `fcdca8a6350786339706a20cbee3cba3725e2f1c`
+SUMMARY: CHECKED full Hilbert-ball class-preserving selector and classical Holder bridge, with structural constants and exact inherited dependencies; prior AHE/AWH scope credited.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_hilbert_ball_holder_selector.md`
+SOURCE_HASH: `1805bf4ce626a561bd5f8966fa6d94e8bef628aa`
+SUMMARY: Bochner-integral selector, true finite-interlacing laws, projected occupation and full inherited Holder interface checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_radial_holder_hilbert_feature_corollary.md`
+SOURCE_HASH: `80da75321451b2ec4a9ad8114316c441c14b7d9c`
+SUMMARY: CHECKED radial Cbeta factorization for beta>1/2 and explicit large-mark source. An alternative route, not new qualitative scope beyond AWH, which covers every positive radial power.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_radial_holder_feature_corollary.md`
+SOURCE_HASH: `f0c12f333416edf6d95dd26674aa22b737456537`
+SUMMARY: Faber-Schauder weights, full feature-box ellipticity, scaling and true exterior source checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_hilbert_radial_provenance_addenda.md`
+SOURCE_HASH: `ba2f0ca70859405e1a6ffae81baa071b766785d5`
+SUMMARY: Verifies explicit AHE/AWH attribution and unchanged mathematical claims in the latest versions.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_angular_reference_quadratic_action_transfer.md`
+SOURCE_HASH: `64f85db4317229fea48bb2b009cd7e4f062144de`
+SUMMARY: CHECKED genuine same-path jump-likelihood transfer of HAO to finite quadratic-action perturbations; p=2gamma/(gamma+1), no initial moments, exact proper-class selector.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/root_review_finite_action_transfer.md`
+SOURCE_HASH: `03777d05d0ee4161916e593b27dd7002e05e1886`
+SUMMARY: Likelihood positivity, inverse moment, zero drift correction, time exponent, actual-law construction and scope independently checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/root_gaussian_hellinger_radial_remainder_occupation.md`
+SOURCE_HASH: `7568d58d1b17c1d1cb00f7ad35dca6bf70ead9d2`
+SUMMARY: CHECKED moment-free Lgamma occupation for an angular/Hilbert reference plus a deterministic weighted-square radial remainder. Exact joint/posterior Hellinger identity and physical-age integration.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_gaussian_hellinger_radial_remainder.md`
+SOURCE_HASH: `5bd0cdcae8e4eb8da65f05c268c6202b0534c68b`
+SUMMARY: Full Gaussian posterior identity, age powers and caps, anchored feature debit, complete amplitude cascade and actual-law scope checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_review_gaussian_hellinger_radial_remainder.md`
+SOURCE_HASH: `bc702823a18d206d81d823c4f9ee13245952876d`
+SUMMARY: Independent covariance, weighted mark integrability, positive radial power example and no-moment limit audit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/root_rare_label_gaussian_remainder_occupation.md`
+SOURCE_HASH: `fe2c365ba0b30b0a3c7dbbf0ee457f969ed67447`
+SUMMARY: CHECKED stronger same-law moment criterion: rare-label Gaussian bridge costs M times min(1, leverage times [1+log(E0 squared/M)]). Its capped integrated remainder norm gives Lgamma occupation without moments.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_rare_label_gaussian_remainder.md`
+SOURCE_HASH: `710267c1ce2c0d917a2b80e87cbaff7f961bf66f`
+SUMMARY: Rank-one overlap, score entropy tilt, exact heat derivative, both age caps, kappa monotonicity and true-copy cascade checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_review_rare_label_gaussian_remainder.md`
+SOURCE_HASH: `97a384bdd1b654ad365ad1c518e96221acfbacf5`
+SUMMARY: Independent full rare-label proof reconstruction, including no latent moments and no automatic restart inference.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_actual_label_moment_gaussian_remainder.md`
+SOURCE_HASH: `0f11a07d970d98d2a180a05cfb3aa812528df3e1`
+SUMMARY: CHECKED weaker actual-moment interpolation and canonical-reference one-mode calibration. Correct capped-norm monotonicity; native work alone leaves a critical divergent integral.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_actual_label_moment_interpolation.md`
+SOURCE_HASH: `9929c234b0667f43a97525810b601c2ce7078732`
+SUMMARY: Exact minimum bound, fixed-kappa input, actual-time norm, critical endpoint and limited canonical-reference calibration checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_reset_ball_borel_trace_criterion.md`
+SOURCE_HASH: `988de9b1070187afb02e2716e7f0484f55284b7d`
+SUMMARY: CHECKED conditional same-path Borel birth trace from UI of normalized actual cone descendants. One reset ball then rules out a nonzero ordinary affine velocity normal. UI remains unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_reset_ball_borel_trace.md`
+SOURCE_HASH: `560ced6cd77f1b37ccfcf08d25bf989d51f7f982`
+SUMMARY: Actual Palm law, Lusin/UI transfer, affine normal argument and failure of Poisson/label-width numeric controls checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_reset_trace_cadlag_representative_and_label_scope.md`
+SOURCE_HASH: `aa5af821c4becb0a935b30dc90bfc8d924253014`
+SUMMARY: CHECKED exact reset trace equals jumps of a cadlag representative. Immutable-bit trace is already zero; the normal trace is separate. Genuine finite-activity calibration retains martingale bracket and two labels, but lacks the stable floor.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_reset_cadlag_trace_and_label_scope.md`
+SOURCE_HASH: `47c8d56b5f37c24bd75b88aeb17bdb9292469cea`
+SUMMARY: Predictable pre-jump birth value, actual post-jump descendant limit and compatible finite-activity obstruction independently checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_angular_contact_envelope_source_interface.md`
+SOURCE_HASH: `24e659d24516e5728b6b85f8c781940508091718`
+SUMMARY: CHECKED radial cancellation defect and full-phase convex-envelope interface. Source is transported barycentrically from active contacts; a bounded example refutes contact-indicator localization.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_angular_contact_envelope_interface.md`
+SOURCE_HASH: `fff3f3803ae10cb06b29142fb0800714ff909987`
+SUMMARY: Angular clipping, transport commutator, active-contact identities, true large-mark source and countercalibration checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_variable_row_periodic_future_fiber_defect.md`
+SOURCE_HASH: `26f033fc8d3178b38bb2fcd1688f08d901b9ba91`
+SUMMARY: CHECKED genuine arbitrary-row periodic future oscillation inequality from one finite original mark channel. The global velocity-fiber defect remains unpaid.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_variable_row_future_fiber_defect.md`
+SOURCE_HASH: `4b75c31cc35f463e087320bc9faefdbba527d8c0`
+SUMMARY: Finite-channel rate, full extrema signs, integrated future estimate and defect/lifetime scope checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_small_work_selected_row_hilbert_complexity.md`
+SOURCE_HASH: `c6898e71fe80970d1a7b543641127421af7fdae3`
+SUMMARY: CHECKED smooth lacunary snapshot with tiny height/material/curvature work and N radial sign columns. Every angular-plus-Hilbert-plus-uniform-log-square factorization has budget at least cN; no full future or anchors.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/root_review_small_work_radial_complexity.md`
+SOURCE_HASH: `fb4e387b23e486cb804233f696e8dcd9aa951414`
+SUMMARY: Mode dominance, positive-measure sign cells, exact selected clocks and intrinsic centered-column lower bound independently checked; actual-law and future limits explicit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/root_homogeneous_angular_kernel_occupation_estimate_v2.md`
+SOURCE_HASH: `1ea2739e3064b519b0eebe5ff54d780806b3b267`
+SUMMARY: Exact prior frozen version preserved; see current proof and explicit version/audit record.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/scalar_anchored_hilbert_feature_occupation_v1.md`
+SOURCE_HASH: `aeeb6264a2e1b75bce992bd4bc507c186fc17df9`
+SUMMARY: Exact prior frozen version preserved; see current proof and explicit version/audit record.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/scalar_anchored_hilbert_feature_occupation_v2.md`
+SOURCE_HASH: `57031d3a3b7f1aea83aec39792d3c71b42963e1f`
+SUMMARY: Exact prior frozen version preserved; see current proof and explicit version/audit record.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/communication_hilbert_ball_profiles_classical_holder_v1.md`
+SOURCE_HASH: `4255189839d9837d41f14aaf7f08cece25716038`
+SUMMARY: Exact prior frozen version preserved; see current proof and explicit version/audit record.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/communication_hilbert_ball_profiles_classical_holder_v2.md`
+SOURCE_HASH: `822787cb7747353ba04a502926dc71f2e081a98e`
+SUMMARY: Exact prior frozen version preserved; see current proof and explicit version/audit record.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/forecast_radial_holder_hilbert_feature_corollary_v1.md`
+SOURCE_HASH: `58b56b5f50fbe115ff28b8b693a6c08f3be8075e`
+SUMMARY: Exact prior frozen version preserved; see current proof and explicit version/audit record.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/forecast_radial_holder_hilbert_feature_corollary_v2.md`
+SOURCE_HASH: `31aa8e2b81cbcb34707706e3bc6db0111407135a`
+SUMMARY: Exact prior frozen version preserved; see current proof and explicit version/audit record.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/scalar_angular_reference_quadratic_action_transfer_v1.md`
+SOURCE_HASH: `23ae5559987817a66c74d988acfe7c9b173f9be7`
+SUMMARY: Exact prior frozen version preserved; see current proof and explicit version/audit record.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/forecast_actual_label_moment_gaussian_remainder_v1.md`
+SOURCE_HASH: `ab459387ae7b75c36040c1fc48d20f4454f44bb6`
+SUMMARY: Exact prior frozen version preserved; see current proof and explicit version/audit record.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact theorem and scope in the source; unrestricted target, OM0 and actual normal trace remain open.
+READ_NEXT: Statement, proof of the new estimate, independent audit and scope section.
+
+FILE: `README.md`
+SOURCE_HASH: `7d1ab6374b62422491c0af9ae8d3a005c740f861`
+SUMMARY: Updated navigation and precise fourteenth milestone, retaining complete authoritative target.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target remains open; fixed window still active.
+READ_NEXT: Current mathematical bottleneck and next executable action.
+
+FILE: `checkpoint.md`
+SOURCE_HASH: `cfcc63948c2c35afd978ad4271b584a45e5889d5`
+SUMMARY: Updated navigation and precise fourteenth milestone, retaining complete authoritative target.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target remains open; fixed window still active.
+READ_NEXT: Current mathematical bottleneck and next executable action.
+
+FILE: `research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md`
+SOURCE_HASH: `65655dc700e05ef20e92c28c1ea3cf66b496ecda`
+SUMMARY: Updated navigation and precise fourteenth milestone, retaining complete authoritative target.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target remains open; fixed window still active.
+READ_NEXT: Current mathematical bottleneck and next executable action.
+
