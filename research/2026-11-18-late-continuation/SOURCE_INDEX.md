@@ -17,7 +17,7 @@ Initial head was `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`. A concurrent main c
 
 ## Current bottleneck and next action
 
-**EMB16/NSH21** are the current sufficient interfaces. NSH's logarithmic risk now has a complete vanishing-source diagonal, while RWT pays its moving-posterior weak material tests. An actual-history lower bound for the remaining raw spatial covariance is still missing. NGC blocks a frozen sign argument; FHR rules out its transported template as a fixed-time small-work history. Use the original receiving equation and genuine records without assigning native budgets to artificial bridges. BSC's amplified-center positive-work gain leaves its mixed score/inverse capture open. Two-focus probes must retain one actual row and ordinary time.
+The original-law unweighted true Shannon gate **NUS21** is now fully specified, with paid faces, unbounded receipts and raw spatial replacement. Its integrated coefficient covariance sign is unproved. **AGE15/NSH21/EMB16** remain weighted alternatives with their own actual laws, stops and retained source reserves. AGE pays common noisy log odds; NUT's zero-noise result is matching-tag only. NGC/FHR require genuine time history. DRS/SFT's receiving material trace is off the native occupation, and DTO's actual singular free phase forbids a generic density shortcut. The scalar mixed-score/inverse-capture route remains open as well.
 
 ## Second milestone: common-law current and actual entropy
 
@@ -142,6 +142,17 @@ The eighth milestone was verified published as `80968c569ccda2bfafaffbdae76fefbf
 | FHR31 | [Common forecast receipt and history work](notes/alternative_forecast_receiving_record_history_obstruction.md) | [Independent audit](audits/native_audit_forecast_receiving_record_history.md), NO_GAP_FOUND | Actual NGC history obstruction; general native receiving forecast defect unpaid |
 | BSC31 | [Broad scales and positive material work](notes/communication_broad_scales_and_positive_material_work.md) | [Independent audit](audits/alternative_audit_broad_scales_positive_material_work.md), NO_GAP_FOUND | Original proximal law; conditional entropy's mixed score and native capture unproved |
 | TFL31 | [Two-forecast carrier and band budget](notes/communication_two_forecast_carrier_and_band_budget.md) | [Independent audit](audits/native_audit_two_forecast_carrier_band_budget.md), NO_GAP_FOUND | Conditional common-law geometry and scoped obstructions; no target counterexample |
+
+## Tenth milestone: unnoised entropy and actual horizon integration
+
+The ninth milestone was verified published as `3a36ffaed49ee323f1e97387678c657eb400b24c`. Work through **20:41:23 UTC**, 5 hours 21 minutes 32 seconds into the fixed window. Research continues.
+
+| Claim | Source | Review | Exact remaining scope |
+|---|---|---|---|
+| NUS31 | [Stopped true Shannon history current](notes/native_stopped_unnoised_shannon_history_current.md) | [Independent audit](audits/alternative_audit_stopped_unnoised_shannon_current.md), NO_GAP_FOUND | **NUS21** integrated spatial sign; no native source reserve in this unweighted identity |
+| AGE31 v2 | [Age-adaptive Shannon current](notes/root_age_adaptive_shannon_current.md) | [Independent audit](audits/alternative_audit_age_adaptive_shannon_current.md), NO_GAP_FOUND | Exact horizon-paid padding/receipts and common noisy log odds; **AGE15** remains open |
+| NUT31 v2 | [Uniform actual logarithmic material tests](notes/native_uniform_log_score_material_transport.md) | [Independent audit](audits/alternative_audit_uniform_log_score_material_transport.md), NO_GAP_FOUND | True zero-noise OWN-tag scores; common unnoised log odds excluded |
+| DTO31 | [One actual dual-forecast ordinary carrier](notes/communication_dual_forecast_ordinary_carriers.md) | [Independent audit](audits/alternative_audit_dual_forecast_ordinary_carriers.md), NO_GAP_FOUND | Singular ordinary free phase and finite-approximation UI failure; not spacetime singularity or target counterexample |
 
 ## Source and audit hashes at this milestone
 
@@ -334,3 +345,17 @@ Original and concurrent navigation snapshots remain in [inherited](inherited/).
 - [audits/native_audit_two_forecast_carrier_band_budget.md](audits/native_audit_two_forecast_carrier_band_budget.md) — `26a8e8ca0bf1fda0c941bf610cf9dac4c1d6f061`
 - [versions/root_noisy_shannon_mass_padded_current_v1.md](versions/root_noisy_shannon_mass_padded_current_v1.md) — `51db81ca43b2159be6b41fd84d9fe9e6b5b758a2`
 - [versions/native_audit_noisy_shannon_mass_padded_current_v1.md](versions/native_audit_noisy_shannon_mass_padded_current_v1.md) — `a224f2cad1ddb4b688fdc107541f41cd2da61bf5`
+
+### Tenth-milestone exact source, version and audit hashes
+
+- [notes/native_stopped_unnoised_shannon_history_current.md](notes/native_stopped_unnoised_shannon_history_current.md) — `2278621ded344fc5c70cff66594ce163b0b58183`
+- [notes/root_age_adaptive_shannon_current.md](notes/root_age_adaptive_shannon_current.md) — `7bc93131c84e6cd1bd49d26b0595a0e4621e9e67`
+- [notes/native_uniform_log_score_material_transport.md](notes/native_uniform_log_score_material_transport.md) — `0e5e21bdc202c6d480e0237768b1288a84c3af6e`
+- [notes/communication_dual_forecast_ordinary_carriers.md](notes/communication_dual_forecast_ordinary_carriers.md) — `84abd23a3aef10667e6ee28b67b54776fedc3238`
+- [audits/alternative_audit_stopped_unnoised_shannon_current.md](audits/alternative_audit_stopped_unnoised_shannon_current.md) — `8b90ef167b012b09fab44ac2109a86d75d22bc49`
+- [audits/alternative_audit_age_adaptive_shannon_current.md](audits/alternative_audit_age_adaptive_shannon_current.md) — `976832fef7642fd37e3aa4ebecb60072d838cbe2`
+- [audits/alternative_audit_uniform_log_score_material_transport.md](audits/alternative_audit_uniform_log_score_material_transport.md) — `a9d82c1bc6d40ecfbc358e1ee841769ba88c3793`
+- [audits/alternative_audit_dual_forecast_ordinary_carriers.md](audits/alternative_audit_dual_forecast_ordinary_carriers.md) — `180213ce708db31f50fb43e548390ef63b916fc3`
+- [versions/root_age_adaptive_shannon_current_v1.md](versions/root_age_adaptive_shannon_current_v1.md) — `17a04ece0a415d7aaea191e47235938523099775`
+- [versions/alternative_audit_age_adaptive_shannon_current_v1.md](versions/alternative_audit_age_adaptive_shannon_current_v1.md) — `f75443b58a66f1e82858dc88c3667809b8abfa6d`
+- [versions/native_uniform_log_score_material_transport_v1.md](versions/native_uniform_log_score_material_transport_v1.md) — `f6dcd08943f238f9951ad36df511a4ef1321eff7`
