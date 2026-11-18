@@ -17,7 +17,7 @@ Initial head was `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`. A concurrent main c
 
 ## Current bottleneck and next action
 
-**EMB16** is the strongest current sufficient interface, with FSO31's full stable observer. NPS retains exact shared-output entropy surplus; DPR/RSD pay the full-mark reduction to one sharp raw spatial decoder on an actual fixed-stop subpopulation. Bound its signed spatial covariance with the retained half physical square, native curvature and half exponential source. The actual material derivative and native inverse capture remain unproved. Small native errors now have NFE's vanishing mixed-fiber norm; the main covariance is not such an error.
+**EMB16** remains the strongest sufficient interface, with FSO's full stable observer and RSD's sharp raw spatial decoder. RWT pays signed material work against the actual moving immutable-bit posterior tests. NGC shows that no universal frozen coercivity estimate from the listed local ingredients can settle the covariance. Use actual time history and the original receiving equation, retaining EMB/NPS's positive terms. RRT pays the finite receiving marks and isolates the inner-mark issue; PHJ pays the proximal material defect but not native inverse capture. Absolute material variation and the signed covariance gate remain unproved.
 
 ## Second milestone: common-law current and actual entropy
 
@@ -120,6 +120,17 @@ The sixth milestone was verified published as `3fb575b2d3e47560d3cc3212f3a208db0
 | RAC31 | [Sharp anchor remote cost](notes/communication_sharp_anchor_remote_receiver_cost.md) | [Independent audit](audits/alternative_audit_sharp_anchor_remote_receiver_cost.md), NO_GAP_FOUND | Static two-fiber jets; not an ancient or classical solution |
 | PFO31 | [Periodic focal transfer budget](notes/communication_periodic_crossing_focus_occupation_budget.md) | [Root audit](audits/root_audit_native_error_energy_and_periodic_foci.md), NO_GAP_FOUND | Absolute terminal transfer; modular coincidences and arbitrary multiplicity excluded |
 | FME31 additional audit | [Free-fan diagnostic](notes/alternative_free_fan_mixed_energy_endpoint_test.md) | [Independent audit](audits/communication_audit_free_fan_mixed_energy.md), NO_GAP_FOUND | Generic source calibration only |
+
+## Eighth milestone: moving-posterior weak transport and actual history
+
+The seventh milestone was verified published as `0106a5da8dd3c98e94c702dbb3966e3b44c82694`. Work through **19:59:11 UTC**, 4 hours 39 minutes 20 seconds into the fixed window. Research continues.
+
+| Claim | Source | Review | Exact remaining scope |
+|---|---|---|---|
+| RWT31 v3 | [Actual moving-posterior weak transport](notes/root_full_stable_posterior_weak_transport.md) | [Independent audit](audits/alternative_audit_full_stable_posterior_weak_transport.md), NO_GAP_FOUND | Signed tests only; complete positive source retained; no g-posterior substitution or covariance sign |
+| NGC31 | [Negative full-output selector snapshot](notes/native_full_output_selector_snapshot_obstruction.md) | [Independent audit](audits/alternative_audit_full_output_selector_snapshot.md), NO_GAP_FOUND | One frozen birth/local source, not a full native future or target counterexample |
+| RRT31 | [Receiving equation and inner-mark defect](notes/alternative_raw_receiver_equation_and_inner_mark_defect.md) | [Independent audit](audits/communication_audit_raw_receiver_inner_mark_defect.md), NO_GAP_FOUND | Actual finite-mark payment; static inner-mark countercalibration does not satisfy all receiver equations |
+| PHJ31 | [Proximal material defect and compression](notes/communication_proximal_material_defect_and_compression.md) | [Independent audit](audits/alternative_audit_proximal_material_defect.md), NO_GAP_FOUND | Same original proximal law; general native inverse capture remains open |
 
 ## Source and audit hashes at this milestone
 
@@ -286,3 +297,16 @@ Original and concurrent navigation snapshots remain in [inherited](inherited/).
 - [versions/communication_audit_full_stable_mass_padded_observer_v2.md](versions/communication_audit_full_stable_mass_padded_observer_v2.md) — `859e1b218332e4d3b79e122deaedc51b9cb0b5e9`
 - [versions/root_full_stable_observer_mass_padded_current_v1.md](versions/root_full_stable_observer_mass_padded_current_v1.md) — `683c7535c2e69261ecf3f1c7a16330c3ba92b298`
 - [versions/root_full_stable_observer_mass_padded_current_v2.md](versions/root_full_stable_observer_mass_padded_current_v2.md) — `a780613890a6940da3722fef03645527c2a8dadc`
+
+### Eighth-milestone exact source, version and audit hashes
+
+- [notes/root_full_stable_posterior_weak_transport.md](notes/root_full_stable_posterior_weak_transport.md) — `6e7ac0164355263ec1f7467ffa4e264466315ad6`
+- [notes/native_full_output_selector_snapshot_obstruction.md](notes/native_full_output_selector_snapshot_obstruction.md) — `3dcf64a90d5c76ea2d2901f02f65e3953930d6be`
+- [notes/alternative_raw_receiver_equation_and_inner_mark_defect.md](notes/alternative_raw_receiver_equation_and_inner_mark_defect.md) — `a504f5509198d111e0b72e993b2f274202bb13f8`
+- [notes/communication_proximal_material_defect_and_compression.md](notes/communication_proximal_material_defect_and_compression.md) — `6691808b01027be07e08548011abd78644948d47`
+- [audits/alternative_audit_full_stable_posterior_weak_transport.md](audits/alternative_audit_full_stable_posterior_weak_transport.md) — `de2314c08fb4e12403f286345e89b2f71b416d73`
+- [audits/alternative_audit_full_output_selector_snapshot.md](audits/alternative_audit_full_output_selector_snapshot.md) — `0c23f6c37e18b693f5d34b8b50a4d2e4dbfb902d`
+- [audits/communication_audit_raw_receiver_inner_mark_defect.md](audits/communication_audit_raw_receiver_inner_mark_defect.md) — `b866260cebd53d2e0512ae30a9a795d2dd453061`
+- [audits/alternative_audit_proximal_material_defect.md](audits/alternative_audit_proximal_material_defect.md) — `fe8c073f604e96a3f799d5175f5d7bf783ca50f4`
+- [versions/root_full_stable_posterior_weak_transport_v1.md](versions/root_full_stable_posterior_weak_transport_v1.md) — `6dd50217e719326ad05a094d25835193c321d84c`
+- [versions/root_full_stable_posterior_weak_transport_v2.md](versions/root_full_stable_posterior_weak_transport_v2.md) — `2b95949af710698ea8db4eefb2e1c02129f22b98`
