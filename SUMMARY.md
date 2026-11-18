@@ -1,5 +1,53 @@
 # Active continuation — 17 November 2026 evening
 
+## Eighth milestone: exact native terminal tests and paid finite-factor sources
+
+The exact target remains UNRESOLVED. The fixed eight-hour window remains
+ACTIVE, ending 2026-11-18 04:39:15 UTC. No execution boundary has occurred.
+
+The full interval diagnostic is now stronger than the earlier fixed-row
+test. FIO28 has nonpositive receiving cost at EVERY mark and a polynomial
+negative original material current for every bounded positive even auxiliary
+row. CTI retains that obstruction under fixed smooth convex coordinate
+changes, including their true original-row convex births. These are one-time
+classical snapshots, not full near-bit future histories or target
+counterexamples. LZR proves the exact true-sink and Gaussian-copy algebra
+for the localized reservoir; LPC rules out its generic instantaneous
+relative-current shortcut. GTD retains the exact row-weighted KKT defect.
+
+NTE proves native conditional compensator moments and a terminal-entropy
+payment for genuine future submartingale tests. EGE proves that the COMPLETE
+degree-one Euler gradient has no reciprocal-power terminal entropy loss.
+SER gives the exact signed finite-removal correction. DCS stops only the
+reservoir at its TRUE receiver while the SAME original-bit phase law
+continues: this gives one current covariance and the exact full terminal
+Euler mass. Its real linear PKC discount remains; it does not become the
+optimized small-power clock. The signed dynamic current is still unproved.
+
+The older finite-factor route has a substantive new source interface. RQP
+makes its safe PEA exponent and precision/factor feedback explicit. CSP
+repairs the binary density power's radial convexity with a small signed
+density correction, then makes it monotone on the declared finite floor.
+Its exact nonhomogeneous Euler defect is retained.
+
+Two independently checked constructions now pay the observed approximation
+source in EVERY d>=1 and 0<sigma<2 with polynomial factor radius. MOM uses
+a bounded high-moment correction and exponentially small bulk/core errors.
+EWR uses the actual logarithmic color gradient and joint Gaussian-mixture
+entropy to pay derivative kernels without a reciprocal density exponent.
+Both keep one fixed latent coefficient dictionary; only the frozen-h mark
+features activate whole shells. Both preserve all true large-tail gains and
+charge only their literal one-sided loss. The actual law is unchanged.
+
+The principal new obligation is a full FINITE-FACTOR SIGNED BINARY current
+and its coefficient-potential boundaries. One cannot subtract the three
+unpolarized PEA inequalities. A fixed-copy original-bit tensor interface is
+being checked to pay polynomial endpoint costs. In parallel, the native
+signed reservoir route still needs its genuine history-dependent current.
+FLC's conditional logarithmic propagation theorem remains available if a
+complete native fractional current with its weighted error is established.
+
+
 ## Seventh milestone: the full interval risk and its multilevel boundary
 
 The exact target remains UNRESOLVED and the fixed eight-hour window remains

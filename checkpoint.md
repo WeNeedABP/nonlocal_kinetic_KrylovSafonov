@@ -47,53 +47,59 @@ values, law/profile identity, structural constant dependencies and limiting orde
 
 ## Current evidence and next executable research
 
-Target v1 remains UNRESOLVED. The seventh milestone is described in README.md,
+Target v1 remains UNRESOLVED. The eighth milestone is described in README.md,
 SUMMARY.md and docs/research/CURRENT_STATE.md. Exact checked proof/review bytes
 are indexed in research/2026-11-17-evening-continuation/SOURCE_INDEX.md.
 
-FLC28 v2 completes the conditional logarithmic kinetic covariance clock and
-endpoint contradiction from a FULL fractional source-score current, with its
-exact integrating-factor payment condition. NFS/ECS provide only near-cap
-power-channel reserve. Their low-source term remains an actual obligation.
+FIO/CTI now defeat a GENERIC instantaneous full-interval current for every
+bounded positive even auxiliary row and fixed smooth convex coordinate
+changes. LZR gives exact localized-risk true-sink/copy identities, while
+LPC defeats that risk's generic instantaneous relative clock. None is a
+full native near-bit history or an original-target counterexample.
 
-SBR28 puts the barrier inside a new shifted-field selector and pays it using
-the ORIGINAL comparison bounds. At fixed alpha its arbitrary finite auxiliary
-rates preserve initial O(alpha) error, bounded submartingales and the exact
-reservoir. No old-law raw fold/work estimate is imported.
+NTE/EGE provide exact native compensator and full Euler-test entropy bounds.
+SER/DCS retain the true stopped reservoir but continue the SAME physical
+phase and original bit, giving one current covariance and the actual full
+terminal Euler mass. The fixed-test linear PKC discount is retained.
+Moving tests, the negative carrier and the signed dynamic current remain.
 
-IKT/OIC prove full interval KKT identities and a COMPLETE two-source fractional
-reserve, including arbitrary priors and true dominant-source kink slopes.
-RLC proves a threshold-layer identity and an additive-law Bayes monotonicity
-theorem; the hidden-state-independent increment is essential. Its transfer of
-FLC to the interval observable remains conditional on the general current.
-
-THI28 has now been independently checked: three heights on the fixed SBR
-qlo-at-zero selector can have polynomial negative full-stable current and
-exponentially small risk. This blocks an instantaneous generalization on that
-selector. It does not construct a full native strip, defeat every auxiliary
-row, or refute the original target. The full interval optimizer is distinct
-from the LHM/ZLC powered-coordinate examples.
+The finite-factor route now has two checked source repairs in every d and
+sigma. CSP's concave binary test has a small density correction, a fixed-
+floor monotone repair and an exact nonhomogeneous Euler defect. MOM uses
+bounded high-moment mark factors; EWR uses logarithmic color gradients and
+joint Gaussian-mixture entropy. Both pay the bulk, paired core and true
+one-sided large tail with polynomial factor radius. Only c_h activates
+whole shells; the latent vector b is fixed throughout the auxiliary flow.
+The original process is unchanged. RQP's earlier crude precision feedback
+is a certificate limitation, explicitly repaired by these sharper sources.
 
 Next executable work:
-1. Check the actual general KKT/material current under a genuinely output-
-   selected auxiliary row; include all marks and common field receivers.
-2. If the generic instantaneous route fails, use the true near-bit initial
-   law, native future lifetime and exact positive reservoir in a signed
-   integrated payment. The FLC integrating factor cannot be dropped.
-3. Test a localized positive-part entropy minus native reservoir, with its
-   real physical, copy, corner and threshold-receiver terms all included.
+1. Derive the COMPLETE finite-factor signed binary physical current and
+   coefficient-potential boundaries. Unpolarized PEA inequalities cannot
+   be subtracted. Keep the exact CSP Euler defect and tail direction.
+2. Verify a fixed-k common-original-bit product law, axis-supported jumps,
+   factor-radius scaling and stable-observation fine boundary. Polynomial
+   factor costs alone do not establish the tensor current.
+3. Continue the native signed-history route with the real near-bit initial
+   law, true stopped reservoir values and common phase continuation. Keep
+   the actual terminal-test clock and all negative post-stop carriers.
 
-Publications one through five remain in their saved receipts. Publication
-six is fc7bb303bc91a0dcfdc958567b7d0549001d17c7, tree
-11ac5af4634cb76919053aed7683db8246a5e196. All 7,889 remote leaf paths were
-verified at 2026-11-18 01:10:09 UTC; local HEAD/index match that publication.
-Publication seven is being prepared from that full tree while research
+FLC28 v2 still gives the complete conditional logarithmic covariance
+propagation and endpoint contradiction from a FULL fractional source-score
+current and its exact integrating-factor payment. NFS/ECS alone supply
+only the near-cap contribution, and the generic low term is not positive.
+
+Publications one through six remain in their saved receipts. Publication
+seven is bca4d5faf084bb3331c782f20faf97f1ce3eba21, tree
+ce4de16ff71ff665d9d8b1afda859467454ac185. All 7,909 remote leaf paths were
+verified at 2026-11-18 01:46:22 UTC; local HEAD/index match publication seven.
+Publication eight is being prepared from that full tree while research
 continues. No execution boundary has occurred.
 
-Latest observed clock: 2026-11-18 01:37:35 UTC, elapsed 4:58:20.
+Latest observed clock: 2026-11-18 02:21:28 UTC, elapsed 5:42:13.
 Research remains ACTIVE. Fixed deadline: 2026-11-18 04:39:15 UTC.
-Three actual workers continue alongside root on the outstanding native
-current, its sharp multilevel counterchecks and possible signed repairs.
+Three actual workers continue alongside root on the finite-factor binary
+current, its common-bit tensor interface and exact scoped stress tests.
 
 ## Exact target (verbatim)
 

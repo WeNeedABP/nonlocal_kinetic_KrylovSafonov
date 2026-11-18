@@ -80,6 +80,20 @@ not formal verification or a complete target proof. Exact current bytes below.
 
 | IBP28 v1 | [material_inverse_backprojection_global_exponent_test.md](notes/material_inverse_backprojection_global_exponent_test.md)<br>`c0118d5ed015c1d11ee42761a13c6073e177e278` | [product_audit_inverse_backprojection_global_exponent.md](audits/product_audit_inverse_backprojection_global_exponent.md)<br>`d6db161e7f23cda80d783c7ac9c27bd9f5092aee` | CHECKED full-mark inverse-backprojection powered-feature diagnostic: relative defect grows faster than any finite exponent-speed source, while absolute current vanishes. Not a full interval or native-strip counterexample. |
 
+| GTD28 v1 | [product_gaussian_interval_translation_duality_and_minimax.md](notes/product_gaussian_interval_translation_duality_and_minimax.md)<br>`da3fd1b359c637835e9a0ed875ad77878966ae4f` | [material_audit_gaussian_interval_translation_duality.md](audits/material_audit_gaussian_interval_translation_duality.md)<br>`3b60d9464faadad973082672a92e667f71bdbe22` | CHECKED exact common-translation convex remainder and conjugate comparison. A sender-dependent row leaves a genuine weighted KKT term. |
+| FIO28 v2 | [receiving_full_interval_nonpositive_cost_current_obstruction.md](notes/receiving_full_interval_nonpositive_cost_current_obstruction.md)<br>`fddcd199f420b58d49f1ab9012341705d14391e5` | [material_audit_full_interval_nonpositive_cost_current.md](audits/material_audit_full_interval_nonpositive_cost_current.md)<br>`14e7e64109ebf11d7a58e7c01370e190982b36d0` | CHECKED full interval snapshot with nonpositive receiving cost at every mark and negative original material current for EVERY bounded positive even auxiliary row. No full native future strip or target counterexample. |
+| CTI28 v2 | [product_convex_transformed_interval_current_obstruction.md](notes/product_convex_transformed_interval_current_obstruction.md)<br>`7f07a0a13f5fae3db010d87f0e8ee8cde3207d83` | [receiving_audit_convex_transformed_interval_current.md](audits/receiving_audit_convex_transformed_interval_current.md)<br>`74774cd591648738090ecf3ace07acf331bd9609` | CHECKED fixed smooth convex coordinate changes retain the FIO obstruction after the true original-row convex birth is included; post-averaging localization is separate. |
+| LZR28 v2 | [receiving_localized_risk_true_sinks_and_gaussian_copy.md](notes/receiving_localized_risk_true_sinks_and_gaussian_copy.md)<br>`7ac8dcf64c8d7f5e12b830b94a311253ca73c6eb` | [product_audit_localized_risk_true_sinks_gaussian_copy.md](audits/product_audit_localized_risk_true_sinks_gaussian_copy.md)<br>`1d8907ee49d4ec7a807dafea793815f6c6b76220` | CHECKED favorable true low-coordinate removal and exact Gaussian-copy decomposition, including the adverse outer zero gate. Small reservoir value is not variation control. |
+| LPC28 v1 | [product_localized_reservoir_risk_near_cancellation_current.md](notes/product_localized_reservoir_risk_near_cancellation_current.md)<br>`e3cf473ee802d3c3d3de5123484a0230967e74b8` | [receiving_audit_localized_reservoir_near_cancellation.md](audits/receiving_audit_localized_reservoir_near_cancellation.md)<br>`83ec2f1a43ba636163a3c0b7a6a352e5957d7935` | CHECKED two-source near-cancellation current test defeats a generic instantaneous relative clock for the specified localized risk. No vanishing-initial-error future history is constructed. |
+| NTE28 v1 | [material_native_compensator_terminal_entropy_payment.md](notes/material_native_compensator_terminal_entropy_payment.md)<br>`2e852ea208ba6e584b5c29e85033314994668c4b` | [root_audit_native_compensator_terminal_entropy.md](audits/root_audit_native_compensator_terminal_entropy.md)<br>`cfdbcecfec60f254428c8c370537469af421314d` | CHECKED conditional native compensator moments and entropy payment for a GENUINE future submartingale test; its terminal mass must be the actual one. |
+| EGE28 v1 | [material_binary_power_euler_gradient_terminal_entropy.md](notes/material_binary_power_euler_gradient_terminal_entropy.md)<br>`32b8f595131a6c3a2f670c681406d44cdedff045` | [receiving_audit_binary_power_euler_terminal_entropy.md](audits/receiving_audit_binary_power_euler_terminal_entropy.md)<br>`b840e9f83c4fddcf05a64f7ef42d9e94d8b4c471` | CHECKED complete degree-one Euler gradient has terminal entropy without a reciprocal-power loss, plus a critical moment bound. The source-test continuation still needs proof. |
+| SER28 v1 | [material_signed_euler_reservoir_and_true_receivers.md](notes/material_signed_euler_reservoir_and_true_receivers.md)<br>`45f9b6d416c4bb2c961f6db35cb2b7f3188280c6` | [receiving_audit_signed_euler_true_receiving_reservoir.md](audits/receiving_audit_signed_euler_true_receiving_reservoir.md)<br>`88ba20eacb1a0a2d1a719a4e9e4e72b01f225517` | CHECKED true finite-removal secant and signed Euler reservoir. Moving optimizer, negative carrier and dynamic current remain real obligations. |
+| DCS28 v2 | [receiving_continued_phase_stopped_reservoir_terminal_interface.md](notes/receiving_continued_phase_stopped_reservoir_terminal_interface.md)<br>`a28ecbb34671788a92c89e0d0691d40242f7cd9b` | [material_audit_continued_phase_terminal_interface.md](audits/material_audit_continued_phase_terminal_interface.md)<br>`c91e6682f39ae538d35b4ee9431dc50d22f1ffcc` | CHECKED stop only the true reservoir while the SAME original-bit phase law continues; common current covariance and full terminal Euler mass give the exact discounted NTE payment. No small-power clock transfer. |
+| RQP28 v1 | [root_bounded_power_residual_and_factor_precision_feedback.md](notes/root_bounded_power_residual_and_factor_precision_feedback.md)<br>`62246ec1d8e1772094cf98426f5eef508fa34f3b` | [product_audit_bounded_power_factor_precision_feedback.md](audits/product_audit_bounded_power_factor_precision_feedback.md)<br>`36472133b960cb999f138e2fee188e9d654da2a8` | CHECKED bounded superlinear tests, stable-smoother approximation and explicit safe PEA exponent; the crude normalized L1 certificate has a precision/factor feedback, now separately repaired by MOM/EWR. |
+| CSP28 v2 | [product_concave_signed_binary_power_and_small_density_correction.md](notes/product_concave_signed_binary_power_and_small_density_correction.md)<br>`63c7990674ab58bf8a66cecf64aeb09c3c618a56` | [material_audit_concave_signed_binary_density_power.md](audits/material_audit_concave_signed_binary_density_power.md)<br>`fe2c0b38e06370d7710af32bd14600a37aae89f6` | CHECKED globally concave signed binary power, vanishing density correction, exact Euler defect and fixed-floor monotone repair. No variable-row physical-current inequality follows from concavity alone. |
+| MOM28 v1 | [material_high_moment_bounded_mark_factorization.md](notes/material_high_moment_bounded_mark_factorization.md)<br>`ce55e32a8b50e593893916261fbb5f8dfbb0be6f` | [product_audit_high_moment_bounded_mark_factorization.md](audits/product_audit_high_moment_bounded_mark_factorization.md)<br>`24f502223e78d3ca3475c1b17213d2cdfd7ad776` | CHECKED bounded high-moment factors, full stable-kernel derivative growth, fixed latent labels with active mark features, exponentially small bulk/core source and true one-sided tail. Polynomial factor cost pays the source for all d,sigma. |
+| EWR28 v2 | [root_entropy_weighted_mark_residual_without_inverse_power.md](notes/root_entropy_weighted_mark_residual_without_inverse_power.md)<br>`387989a2fc5d9c5fca1d5302bcd87f450345bf3a` | [receiving_audit_entropy_weighted_mark_residual.md](audits/receiving_audit_entropy_weighted_mark_residual.md)<br>`9db81169296e1f79c639257d25de417ddd445adf` | CHECKED joint Gaussian-mixture entropy bounds the actual logarithmic color gradient against derivative kernels. Positive Jackson bulk, paired core and true one-sided tail are paid without 1/delta, with polynomial factor radius in every d,sigma. |
+
 ## Corrections, provenance and computations
 
 CER v1 and LLS v1 are preserved under versions/. PPC v1 is likewise preserved.
@@ -273,3 +287,50 @@ row has a full KKT current, or to use the actual near-bit initial law and
 future evolution to pay the multilevel contribution. A localized native
 reservoir is also under test. ZLC remains a separate powered-feature
 countercheck; its scope must not be substituted for the full interval risk.
+
+## Eighth milestone: exact native terminal tests and paid finite-factor sources
+
+The exact target remains UNRESOLVED. The fixed eight-hour window remains
+ACTIVE, ending 2026-11-18 04:39:15 UTC. No execution boundary has occurred.
+
+The full interval diagnostic is now stronger than the earlier fixed-row
+test. FIO28 has nonpositive receiving cost at EVERY mark and a polynomial
+negative original material current for every bounded positive even auxiliary
+row. CTI retains that obstruction under fixed smooth convex coordinate
+changes, including their true original-row convex births. These are one-time
+classical snapshots, not full near-bit future histories or target
+counterexamples. LZR proves the exact true-sink and Gaussian-copy algebra
+for the localized reservoir; LPC rules out its generic instantaneous
+relative-current shortcut. GTD retains the exact row-weighted KKT defect.
+
+NTE proves native conditional compensator moments and a terminal-entropy
+payment for genuine future submartingale tests. EGE proves that the COMPLETE
+degree-one Euler gradient has no reciprocal-power terminal entropy loss.
+SER gives the exact signed finite-removal correction. DCS stops only the
+reservoir at its TRUE receiver while the SAME original-bit phase law
+continues: this gives one current covariance and the exact full terminal
+Euler mass. Its real linear PKC discount remains; it does not become the
+optimized small-power clock. The signed dynamic current is still unproved.
+
+The older finite-factor route has a substantive new source interface. RQP
+makes its safe PEA exponent and precision/factor feedback explicit. CSP
+repairs the binary density power's radial convexity with a small signed
+density correction, then makes it monotone on the declared finite floor.
+Its exact nonhomogeneous Euler defect is retained.
+
+Two independently checked constructions now pay the observed approximation
+source in EVERY d>=1 and 0<sigma<2 with polynomial factor radius. MOM uses
+a bounded high-moment correction and exponentially small bulk/core errors.
+EWR uses the actual logarithmic color gradient and joint Gaussian-mixture
+entropy to pay derivative kernels without a reciprocal density exponent.
+Both keep one fixed latent coefficient dictionary; only the frozen-h mark
+features activate whole shells. Both preserve all true large-tail gains and
+charge only their literal one-sided loss. The actual law is unchanged.
+
+The principal new obligation is a full FINITE-FACTOR SIGNED BINARY current
+and its coefficient-potential boundaries. One cannot subtract the three
+unpolarized PEA inequalities. A fixed-copy original-bit tensor interface is
+being checked to pay polynomial endpoint costs. In parallel, the native
+signed reservoir route still needs its genuine history-dependent current.
+FLC's conditional logarithmic propagation theorem remains available if a
+complete native fractional current with its weighted error is established.

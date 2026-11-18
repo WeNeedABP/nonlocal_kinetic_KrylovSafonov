@@ -1,0 +1,231 @@
+{
+  "publication": 7,
+  "parent_sha": "fc7bb303bc91a0dcfdc958567b7d0549001d17c7",
+  "commit_sha": "bca4d5faf084bb3331c782f20faf97f1ce3eba21",
+  "tree_sha": "ce4de16ff71ff665d9d8b1afda859467454ac185",
+  "remote_leaf_paths": 7909,
+  "local_leaf_paths": 7909,
+  "all_paths_modes_types_hashes_match": true,
+  "verified_utc": "2026-11-18 01:46:22 UTC",
+  "manifest": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "001658531db06c7f9abe0ab2a9568e5f0c19b5f9",
+      "size": 3238,
+      "known_remote_blob": false
+    },
+    {
+      "path": "SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e553f8134c405e9e6d6d11bb07eb9ab45c8cf29",
+      "size": 219264,
+      "known_remote_blob": false
+    },
+    {
+      "path": "checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9a0b606ed8598066a9f0f270d34b97e4c5fc281",
+      "size": 7235,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0852f8b96724c9ece0196d8a93e226195357080d",
+      "size": 82700,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d50a04cedffd6b655287f8475eed518c832e129b",
+      "size": 164294,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "748271469c472f40a24d99ac58fe17a86a57ddd2",
+      "size": 81062,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/SOURCE_INDEX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d1e087f1547b42ec6f32cf337445a1113bcefbd",
+      "size": 47582,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_fractional_score_log_covariance_closure.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84d7a673687351f9e1b50bdb792747681648f70a",
+      "size": 5666,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_interval_layers_additive_clock.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fa78dedcf6faf2cde097e51ea0523f9ee04bd23",
+      "size": 4713,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_shifted_barrier_wide_row_selector.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84a55a28180ad3febf1032cba2d0e2d95837fa20",
+      "size": 6099,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_interval_optimizer_kkt_two_source_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "edacf61d536b7ee662a1b9220c89760bcbadcf22",
+      "size": 4204,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_inverse_backprojection_global_exponent.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6db161e7f23cda80d783c7ac9c27bd9f5092aee",
+      "size": 2522,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_outward_interval_two_source_fractional_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e2dc47d1c85bfafecc075427bcb6bf57c8c8840",
+      "size": 4281,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_zero_cost_low_amplitude_full_marks.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af390bb92d8a4b43553c28eb75d7b8be4ace0207",
+      "size": 3650,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/root_audit_three_height_interval_sign_selector.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7acfdfe1a5a4d233e4e6c045ffb92e398cdb4b65",
+      "size": 3939,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_inverse_backprojection_global_exponent_test.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0118d5ed015c1d11ee42761a13c6073e177e278",
+      "size": 6855,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_native_compensator_terminal_entropy_payment.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e852ea208ba6e584b5c29e85033314994668c4b",
+      "size": 7154,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_three_height_full_interval_sign_row_test.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72b2d6f8f7870d7d76a555e15165f5b5c9c6fdbf",
+      "size": 11391,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_full_mark_zero_cost_low_amplitude_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "116eb49d31e8cb43a4c536d86531ba46de722484",
+      "size": 8405,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_outward_interval_two_source_fractional_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc03d505f744b2256b97706c4003babb44bb4435",
+      "size": 10248,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_fractional_score_logarithmic_covariance_closure.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "293c164493fe52c2a5ad313c9d32cfc1dc6e42a0",
+      "size": 15083,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_interval_optimizer_kkt_two_source_current.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a198ac6b3e9c6d9287ebe4e779022cd0bef0828",
+      "size": 12110,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_interval_zero_cost_probe.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e228f9a6065e3ef74a702726417894341b2df0b",
+      "size": 3251,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_interval_risk_layer_identity_and_additive_monotonicity.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44fb5911d5e5bb8cbd486ddece4d769bcc45f75b",
+      "size": 8989,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_shifted_barrier_inside_wide_row_selector.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cebeda3f0951d201b2f6ed53ee7a56c8be97306",
+      "size": 10324,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/outputs/publication_06_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba7054a4ca483273a9dedcd1f53a3fa937a7834e",
+      "size": 9407,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/receiving_fractional_score_logarithmic_covariance_closure_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f44c1f0fb5e4fa5d446cf2ad92a6a287f4efec6c",
+      "size": 14384,
+      "known_remote_blob": false
+    }
+  ],
+  "target_verbatim_verified": true,
+  "local_head_and_index_synchronized": true,
+  "window_remains_active": true
+}
