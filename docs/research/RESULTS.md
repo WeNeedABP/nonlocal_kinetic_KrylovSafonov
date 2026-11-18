@@ -4,6 +4,12 @@
 
 The fifteen-regime inventory below retains the earlier proofs and their scope. The auxiliary and conditional results from the recovered 5–6 November continuation are reconciled here through commit `b84ef4c26ed4f389b0c84f55ad7003303ccbf232`, as of 6 November 2026. This is a curated map, not a new mathematical certification or an exhaustive list of every auxiliary lemma. Exact source statements, dependency versions, and review scope govern; [claims.json](claims.json) records 54 structured source/audit records, including all 29 earlier records and 25 recovered records.
 
+## 18 November 2026. The full one-dimensional class at small orders
+
+For \(d=1\), \(\sigma=2s\), and \(0<\sigma<c\,\lambda/\Lambda\) with a universal constant \(c>0\), the original Euclidean interior estimate holds for every measurable increment-even kernel admitted by the target. There is no restriction on its dependence on time, position, velocity, mark direction or size beyond the original bounds and evenness. Two independently reconstructed proofs of the central time comparison use an actual conditional martingale and a deterministic viscosity envelope. The matching lower measure consists of genuine first-jump records on a continuum of remote velocities. Its gain scales as \(\lambda\alpha H/\sigma^3\), while the upper cost scales as \(C(1+\Lambda)\alpha H/\sigma^2\), before normalizing the coefficient scale.
+
+[Small-order proof](../../research/2026-11-18-morning-continuation/notes/native_one_dimensional_small_order_holder.md) · [Martingale and normalization audit](../../research/2026-11-18-morning-continuation/audits/audit_entropy_one_dimensional_small_order_holder.md) · [Viscosity and receipt audit](../../research/2026-11-18-morning-continuation/audits/audit_receiver_one_dimensional_small_order_holder.md) · [Fixed exponent and higher-dimensional partially regular class](../../research/2026-11-18-morning-continuation/notes/root_quantitative_low_order_and_partial_spatial_regularity.md)
+
 ## How to read the status
 
 The fifteen rows below are **reported proved in their stated scope**. Repository reviews are separate written mathematical reconstructions, generally by collaborating LLM agents. They are neither formal verification nor external peer review. “Proper regime” includes restrictions on parameters, coefficients, or solutions; these are different kinds of additional information.

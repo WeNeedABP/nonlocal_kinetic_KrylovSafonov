@@ -1,3 +1,11 @@
+# Open obligations, 18 November 2026
+
+The one-dimensional full coefficient class is resolved at sufficiently small order for every fixed contrast. The previously established near-order-two and small-contrast regimes also remain in force. The unrestricted target still requires the remaining parameter tuples, including intermediate orders in one dimension and the unresolved multidimensional orders. An alternative refutation must defeat every positive exponent at a single fixed tuple.
+
+At a common first-mark velocity the scalar free intercept gives exact comparison on one transport line. The clock gap is inverse in the large receiving speed. In several spatial dimensions the other components of the intercept still differ. Test whether two or more actual marks, with jointly controlled residual motion, give a sufficiently large common observation in every spatial coordinate. At intermediate orders in one dimension, test whether another real stopping experiment can improve the first-receipt budget. Generic external forecast horizons and transverse crossing costs do not themselves provide the required physical-time comparison.
+
+[One-dimensional theorem](../../research/2026-11-18-morning-continuation/notes/native_one_dimensional_small_order_holder.md) · [Transverse hypothesis](../../research/2026-11-18-morning-continuation/notes/root_quantitative_low_order_and_partial_spatial_regularity.md) · [Forecast-horizon bounds](../../research/2026-11-18-morning-continuation/notes/root_discretized_furstenberg_true_kinetic_phase_dimension.md)
+
 # Third-milestone open obligations — 17 November evening
 
 ## Tenth milestone: a full rough-row current with an explicit Brier loss

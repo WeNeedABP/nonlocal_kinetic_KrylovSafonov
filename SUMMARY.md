@@ -1,12 +1,12 @@
 # 18 November 2026 continuation
 
-The current window established all-contrast proper coefficient classes, true endpoint restrictions, quantitative concentration bounds for the ordinary free phase, and a one-dimensional transverse crossing trace for a hypothetical sharp family. The unrestricted comparison remains open. [Overview](README.md) · [Checkpoint](checkpoint.md) · [Proof and review index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
+A new unrestricted-row theorem settles the exact question in one dimension at sufficiently small orders for every fixed contrast. The work also establishes a quantitative exponent, a partially regular higher-dimensional extension, and lower Hausdorff dimension and external-horizon density for true phase occupations. Remaining orders and dimensions are open. [Overview](README.md) · [Checkpoint](checkpoint.md) · [Proof and review index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
 
 | Current navigation | Git blob |
 |---|---|
-| [README.md](README.md) | `356f74032ab084530393be8c81ad7feff2108a8a` |
-| [checkpoint.md](checkpoint.md) | `35d11f8ac175c2d74cc2f79caf85213047d1218a` |
-| [research/2026-11-18-morning-continuation/SOURCE_INDEX.md](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | `14c90c24629503111f920ca6fbdb129981b671e2` |
+| [README.md](README.md) | `e2a4bd4c6fa07389e8616f7cc1f5afc350b5eda4` |
+| [checkpoint.md](checkpoint.md) | `5c9bfa8c9f6e9312029466806ffb9070e149b321` |
+| [research/2026-11-18-morning-continuation/SOURCE_INDEX.md](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | `1c4a988e2c41dacae67b15be7c6d8c4dee8111dc` |
 
 ## Previous window, historical record
 
