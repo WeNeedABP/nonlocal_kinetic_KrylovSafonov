@@ -36,7 +36,6 @@ not formal verification or a complete target proof. Exact current bytes below.
 | RQC28 v1 | [root_binary_power_quadratic_coefficient_concavity.md](notes/root_binary_power_quadratic_coefficient_concavity.md)<br>`35435e1b5910b09b08fff3457643ef8870ab779a` | [material_audit_binary_power_quadratic_coefficient_concavity.md](audits/material_audit_binary_power_quadratic_coefficient_concavity.md)<br>`9097e8e88db7b9f8c2c33b6e4ac3cd7b475bd778` | CHECKED sharp joint-concavity constants (2-p)M^2/p and 2(1+p)M^2/p for the specified quadratic coefficient corrections. No general nonlinear-correction impossibility is claimed. |
 | RAC28 v1 | [receiving_repeated_stable_cohorts_defeat_mass_power_debit.md](notes/receiving_repeated_stable_cohorts_defeat_mass_power_debit.md)<br>`52f50677d54392159186a21ec925c4d30cadb197` | [material_audit_repeated_stable_cohort_debits.md](audits/material_audit_repeated_stable_cohort_debits.md)<br>`65fdb8035621de0e9458e26fe53e5eb54a34daba` | CHECKED one full constant-stable kinetic law with vanishing delayed-entry removal mass and divergent averaged summed power debits. Not a native immediate-gray-stop or target counterexample. |
 | ASC28 v1 | [root_averaged_variance_source_absorption.md](notes/root_averaged_variance_source_absorption.md)<br>`9870481175f86d9f21dc627b0c05ac9355f09d49` | [material_audit_averaged_variance_source_absorption.md](audits/material_audit_averaged_variance_source_absorption.md)<br>`60cb0086cb213a9f28cd95bf150f978395e3a530` | CHECKED sender-averaged source absorption improves the bracket loss to epsilon^(p-1), without Gaussian leverage. True exit and endpoint baseline still require payment. |
-
 | EQT28 v1 | [receiving_endpoint_powers_with_quadratic_continuation.md](notes/receiving_endpoint_powers_with_quadratic_continuation.md)<br>`c684a95b39398b361f545001e32f50c3ea6afc6c` | [product_audit_endpoint_powers_quadratic_continuation.md](audits/product_audit_endpoint_powers_quadratic_continuation.md)<br>`f5e323a163da6f898f3d006d754f239eb282b61c` | CHECKED convex endpoint powers with quadratic raw-tail continuation and exact static faces; no mixed-source reserve is supplied. |
 | BIR28 v2 | [receiving_interval_bayes_risk_faces_and_live_source.md](notes/receiving_interval_bayes_risk_faces_and_live_source.md)<br>`8b97810a7ae47aa189bde262b54da20a8afab857` | [product_audit_interval_bayes_risk_faces_and_sources.md](audits/product_audit_interval_bayes_risk_faces_and_sources.md)<br>`7fd4253d3eab9918608882c5aa3588782c2dcfa6` | CHECKED interval Bayes-risk quantile formula, coarse/fine faces and exact live supporting-loss algebra. Complete live current remains open. |
 | ZGR28 v1 | [receiving_weighted_interval_risk_zero_gray_sink.md](notes/receiving_weighted_interval_risk_zero_gray_sink.md)<br>`1ac090b95d678a648471b4ceec9014a8aed818aa` | [root_audit_interval_risk_native_interfaces.md](audits/root_audit_interval_risk_native_interfaces.md)<br>`d51512823f4cf5f6a404f411d0a97dfbbb455663` | CHECKED literal zero removal cost for actual common-middle receivers under the declared fixed-weight risk; all label-current terms remain. |
@@ -48,6 +47,17 @@ not formal verification or a complete target proof. Exact current bytes below.
 | LHC28 v1 | [receiving_degree_one_interval_large_horizon_interface.md](notes/receiving_degree_one_interval_large_horizon_interface.md)<br>`0b8fd498fd8458e503a34f96b17d8a9e6a24310c` | [root_audit_interval_risk_native_interfaces.md](audits/root_audit_interval_risk_native_interfaces.md)<br>`d51512823f4cf5f6a404f411d0a97dfbbb455663` | CHECKED large FIXED-horizon flattening for degree-one potentials with a uniform modulus, and p=1/joint-convexity interfaces. No covariance-flow side control is inferred. |
 | TCB28 v1 | [receiving_clock_compatible_timed_fold_correction.md](notes/receiving_clock_compatible_timed_fold_correction.md)<br>`2ec49a40bc72a85aa9a84865c764afa0f9173765` | [root_audit_interval_risk_native_interfaces.md](audits/root_audit_interval_risk_native_interfaces.md)<br>`d51512823f4cf5f6a404f411d0a97dfbbb455663` | CHECKED clock-compatible subtraction of a positive height, favorable true-kill term and floor-independent new error. Its extra reserve weakens with age and is not a proved absorption. |
 | BLC28 v1 | [receiving_box_only_interval_risk_and_capped_fold.md](notes/receiving_box_only_interval_risk_and_capped_fold.md)<br>`719feb83e363a7c1cfd8ea3d7a8793c931f2bb98` | [root_audit_interval_risk_native_interfaces.md](audits/root_audit_interval_risk_native_interfaces.md)<br>`d51512823f4cf5f6a404f411d0a97dfbbb455663` | CHECKED box-only continuation of actual live raw labels, nonnegative complete central arrivals, and capped positive-fold reserve on every active tail. No gray or opposite sink is needed. |
+
+| SGS28 v1 | [root_scored_gaussian_squared_loss_compensation.md](notes/root_scored_gaussian_squared_loss_compensation.md)<br>`fa1231816ea54067088e3007fc58c480fcb75fef` | [product_audit_scored_gaussian_squared_loss_compensation.md](audits/product_audit_scored_gaussian_squared_loss_compensation.md)<br>`a9520f3e6fc740b8f28bc664ae48e2c0a29d5d10` | CHECKED exact full-mark Gaussian squared-loss compensation. The score averages without a width factor; its native quadratic debt is retained. |
+| UHB28 v1 | [receiving_uniform_extreme_hinge_native_bracket.md](notes/receiving_uniform_extreme_hinge_native_bracket.md)<br>`052809bb28b70a95f4f37f0e74ced2d013d557e7` | [material_audit_uniform_extreme_hinge_native_bracket.md](audits/material_audit_uniform_extreme_hinge_native_bracket.md)<br>`c32190d98f7cf5174420b7a1870b532ead19c870` | CHECKED all-real uniform domination by two extreme hinges and O(alpha delta) native quadratic variation, including output-selected decisions. |
+| POR28 v2 | [material_native_poisson_resolvent_odd_increment.md](notes/material_native_poisson_resolvent_odd_increment.md)<br>`3cf41c2f31e6ffb9922e5cbbe6b4eb8c113cf2b2` | [receiving_audit_native_poisson_resolvent_odd_increment.md](audits/receiving_audit_native_poisson_resolvent_odd_increment.md)<br>`7c370affae18019af8dd2724d07715053b53ae37` | CHECKED actual future Poisson-count resolvent with the correct lambda/2 channel and Bennett error. No weighted rare-posterior closure follows. |
+| CHM28 v1 | [material_capped_fold_and_hinge_compensator_second_moments.md](notes/material_capped_fold_and_hinge_compensator_second_moments.md)<br>`8c5a339cd04d3cebe85fabf9aed0010d67f08d86` | [receiving_audit_capped_fold_hinge_second_moments.md](audits/receiving_audit_capped_fold_hinge_second_moments.md)<br>`01db894ed8efa828225af128d9dbb6a0503613ac` | CHECKED O(alpha g+alpha^2) second moment of the actual capped compensator and O(alpha delta+alpha^2) for fixed hinge compensators. |
+| OHR28 v2 | [product_outward_raw_row_and_two_hinge_risk.md](notes/product_outward_raw_row_and_two_hinge_risk.md)<br>`c2f42ef9e90a6543b4bff4cf436664d85c125702` | [material_audit_outward_raw_row_two_hinge_risk.md](audits/material_audit_outward_raw_row_two_hinge_risk.md)<br>`97cf9d13d431421e2e4126febdf2a150c09ab92a` | CHECKED explicitly NEW continuous outward row, global raw hinge submartingales, O(alpha delta) bracket and two-coordinate fine face; no old-law fidelity is imported. |
+| TCQ28 v1 | [product_two_color_convex_birth_quadratic_obstruction.md](notes/product_two_color_convex_birth_quadratic_obstruction.md)<br>`69fb5269ecd20649d25372794ee161f3ea216877` | [root_audit_two_color_convex_birth_obstruction.md](audits/root_audit_two_color_convex_birth_obstruction.md)<br>`3c6c9ced2c856b4d0f175298c148ead0541c8498` | CHECKED exact local quadratic criterion and zero-axis obstruction for a pure two-powered-population entropy. Additional native curvature/time structure is outside its scope. |
+| QBR28 v1 | [material_outward_quadratic_bracket_reservoir.md](notes/material_outward_quadratic_bracket_reservoir.md)<br>`e4ed05d63e1c9db71cbfa14a058bc88de2456720` | [receiving_audit_outward_smooth_fold_and_quadratic_reservoir.md](audits/receiving_audit_outward_smooth_fold_and_quadratic_reservoir.md)<br>`37414669c7fec3dfd20ee5262dcbe41538888e7e` | CHECKED unshifted outward-row quadratic reservoir with explicit positive deterministic correction and full two-hinge bracket payment. |
+| SFR28 v1 | [material_smooth_fold_and_outward_hinges_common_row.md](notes/material_smooth_fold_and_outward_hinges_common_row.md)<br>`b3463c7ec530b48965e3a94d01c6c2ec6dc478bc` | [receiving_audit_outward_smooth_fold_and_quadratic_reservoir.md](audits/receiving_audit_outward_smooth_fold_and_quadratic_reservoir.md)<br>`37414669c7fec3dfd20ee5262dcbe41538888e7e` | CHECKED one newly declared row preserving the outward hinges and a global smooth-fold/flip ledger; only slope-weighted raw curvature is asserted. |
+| BSH28 v1 | [root_bounded_shifted_hinges_exact_reservoir.md](notes/root_bounded_shifted_hinges_exact_reservoir.md)<br>`7f2970c0ef95bd764a1ccb81b0e7c92ca98228b3` | [material_audit_bounded_shifted_hinges_exact_reservoir.md](audits/material_audit_bounded_shifted_hinges_exact_reservoir.md)<br>`2e0717261d34640a93379c52ba4ab33c4f29ea4a` | CHECKED exactly bounded disjoint submartingales, kinetic cutoff with zero true receiving values, new-law original-bit fidelity, and exact positive reservoir paying both full brackets. |
+| OBC28 v1 | [receiving_optimized_backprojection_finite_population_tests.md](notes/receiving_optimized_backprojection_finite_population_tests.md)<br>`4ac49a73e5f7ca7e0181b43c849fdb0b28baa7ed` | [product_audit_optimized_backprojection_finite_population_tests.md](audits/product_audit_optimized_backprojection_finite_population_tests.md)<br>`edcc9b96ea8d4a6d7409cb877b827fb2c5e4c3ce` | CHECKED output-integrated finite-mark counterconfigurations to the proposed optimized-row shortcut, including a persistent original-contrast term. Not a full stable/native counterexample. |
 
 ## Corrections, provenance and computations
 
@@ -134,3 +144,36 @@ a new quantitative native signed trace. Stronger future-time/count estimates,
 the optimized decision-current calculation and covariance-flow alternatives are
 active work; unreviewed notes are not counted as CHECKED. The unrestricted
 Holder target remains UNRESOLVED, and the fixed eight-hour window stays ACTIVE.
+
+## Fifth milestone: exact bounded hinges and a positive bracket reservoir
+
+Target v1 remains UNRESOLVED. The fixed 20:39:15--04:39:15 UTC window is
+ACTIVE; this milestone is not a handoff.
+
+OHR declares a new outward row and proves two global raw hinge submartingales.
+BSH moves a deterministic timed range barrier INSIDE both hinges. Its kinetic
+cutoff has vanishing prelimit transport/generator cost and makes both actual
+receiving values zero at the true box exit. The resulting a0,a1 are bounded by
+delta, have disjoint supports, and are exact submartingales. The positive
+J=delta^2-a0^2-a1^2 pays both complete jump brackets, with initial expectation
+O(alpha delta). Future fidelity to the original bit is proved on this new law.
+SFR places a smooth fold slope inside the selector so that the global fold/flip
+ledger and these endpoint hinges hold under one declared common row.
+
+SGS proves exact scored Gaussian compensation with a width-independent native
+quadratic cost. UHB supplies uniform extreme-hinge domination before output
+integration; CHM gives sharper actual compensator second moments; POR uses the
+correct lower Poisson channel and retains the actual future drift remainder.
+
+The remaining task is the complete signed physical-plus-observation current.
+An absolute O(alpha/delta) bracket bound is not enough at the shrinking fine
+scale. TCQ rules out paying every two-color zero-axis entropy through separate
+convex births alone. OBC rules out the proposed pointwise optimizing-row shortcut
+even after output integration; its finite-mark examples do not refute a native
+whole-strip bound. Weighted future buffers, full-mark bounded-amplitude effects,
+and an observed reservoir correction are the active precise tests.
+
+All exact checked proof/review pairs appear in this source index. SAC strict
+curvature and BMA majority amplification are active follow-ups until their own
+matching reviews are recorded. A targeted primary-source check found no usable
+kinetic two-phase ACF theorem; no general literature-status conclusion is inferred.

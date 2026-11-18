@@ -1,7 +1,7 @@
 # A native Poisson resolvent controls time-integrated odd increments
 
 Date: 2026-11-17 UTC. Author: `/root/material_time`.
-Identifier: **POR28**, version 1.
+Identifier: **POR28**, version 2.
 Status: complete proposed auxiliary estimate; independent audit requested.
 It improves a genuine integrated native first-difference bound. It does
 not close the optimized hinge commutator or the unrestricted target.
@@ -71,7 +71,11 @@ native estimates POR5 are retained, including its true receiving value.
 No endpoint label is reset in this theorem.
 
 Select the genuine lower annular channel A_r={r<|w|<2r} with rate
-a_r=lambda nu(A_r), mark law pi_r and mean recent count c=a_r h.
+a_r=ell nu(A_r), mark law pi_r and mean recent count c=a_r h.
+Here ell=lambda/2 is the ACTUAL lower bound of the CPB folded row,
+whose interval is [lambda/2,Lambda+lambda/2]. Selecting rate lambda
+would not be valid for that folded row. All estimates use the fixed
+structural ell and unchanged actual paths.
 Let a_s(w) be any predictable score with |a_s(w)|<=1 and
 int a_s(w)pi_r(dw)=0. Set it to zero outside 0<=s<=T and after the
 actual stopping time. Its source-averaged true receiving response is
@@ -152,7 +156,7 @@ E[count A_W]<=c E A_W.
 
 Take the predictable odd score
 
-    a_s(w)=1_(s<tau_j)
+    a_s(w)=1_(s<=tau_j)
        sign[W_j(s,X_s,V_(s-)+w)-W_j(s,X_s,V_(s-)-w)].
 
 Its mark mean is zero. Symmetry of pi_r gives
@@ -172,6 +176,9 @@ The receiving values are the true classical field values, including a
 source jump that triggers the actual exit. The field and coefficients
 may vary with j. This is a uniform integrated result that the isolated
 pointwise A_W bound does not supply.
+The pre-alive indicator 1_(s<=tau_j) is predictable and includes the
+triggering jump. Its ordinary ds version equals 1_(s<tau_j) almost
+everywhere, which explains the indicator in the compensated formula.
 
 For 0<r<=1 there is also the simpler normalized bound C_H alpha.
 To verify it, put Y_I=I+(1-2I)W at each source and receiver. Then
@@ -192,10 +199,14 @@ into half an odd difference plus half a second difference gives
        <=C_H alpha min(r^(-sigma),
                          sqrt(L_alpha)r^(-sigma/2))+o_j(1). (POR12)
 
-The error is sent to zero at each fixed alpha and r before summing or
-passing to a declared mark limit. Uniform finite-annulus bounds plus
-monotone convergence give the corresponding weighted integrals when
-the displayed dyadic majorant is summable.
+At each fixed alpha, j can first be enlarged so all native moment errors
+are bounded by the corresponding alpha or alpha^2 budgets in POR5.
+Those bounds are uniform in r; the small-receiver range argument also
+holds uniformly for r<=1 once R_j>2. Thus the displayed majorant holds
+with a common enlarged constant for all sufficiently large j at fixed
+alpha. Finite-annulus bounds and monotone convergence give the weighted
+integrals whenever that dyadic majorant is summable, followed by the
+declared fixed-alpha classical limit.
 
 ## 6. Exact current use and remaining loss
 
@@ -247,3 +258,10 @@ its global first-variation bound. POR13 is not a claimed closing gate.
 All stochastic estimates are derived for the genuine selected marks
 of the unchanged actual law. No generic normal-field trace, phase
 density, or target solution is inferred.
+
+Version provenance: exact version 1 is preserved at
+`../versions/material_native_poisson_resolvent_odd_increment_v1.md`,
+blob `1833489b2cf59dd3e0a4298a15e011d5f8448b11`. Version 2 corrects the
+CPB selected-channel constant to its actual lower bound ell=lambda/2,
+as requested by receiving_exit's independent audit. The identities,
+exponents and stated remaining normalization loss are unchanged.

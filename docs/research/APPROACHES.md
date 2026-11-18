@@ -1,5 +1,39 @@
 # Third-milestone route decisions — 17 November evening
 
+## Fifth milestone: exact bounded hinges and a positive bracket reservoir
+
+Target v1 remains UNRESOLVED. The fixed 20:39:15--04:39:15 UTC window is
+ACTIVE; this milestone is not a handoff.
+
+OHR declares a new outward row and proves two global raw hinge submartingales.
+BSH moves a deterministic timed range barrier INSIDE both hinges. Its kinetic
+cutoff has vanishing prelimit transport/generator cost and makes both actual
+receiving values zero at the true box exit. The resulting a0,a1 are bounded by
+delta, have disjoint supports, and are exact submartingales. The positive
+J=delta^2-a0^2-a1^2 pays both complete jump brackets, with initial expectation
+O(alpha delta). Future fidelity to the original bit is proved on this new law.
+SFR places a smooth fold slope inside the selector so that the global fold/flip
+ledger and these endpoint hinges hold under one declared common row.
+
+SGS proves exact scored Gaussian compensation with a width-independent native
+quadratic cost. UHB supplies uniform extreme-hinge domination before output
+integration; CHM gives sharper actual compensator second moments; POR uses the
+correct lower Poisson channel and retains the actual future drift remainder.
+
+The remaining task is the complete signed physical-plus-observation current.
+An absolute O(alpha/delta) bracket bound is not enough at the shrinking fine
+scale. TCQ rules out paying every two-color zero-axis entropy through separate
+convex births alone. OBC rules out the proposed pointwise optimizing-row shortcut
+even after output integration; its finite-mark examples do not refute a native
+whole-strip bound. Weighted future buffers, full-mark bounded-amplitude effects,
+and an observed reservoir correction are the active precise tests.
+
+All exact checked proof/review pairs appear in this source index. SAC strict
+curvature and BMA majority amplification are active follow-ups until their own
+matching reviews are recorded. A targeted primary-source check found no usable
+kinetic two-phase ACF theorem; no general literature-status conclusion is inferred.
+
+
 ## 17 November evening, fourth milestone: native interval-risk reduction
 
 Target v1 is UNRESOLVED. The fixed 20:39:15--04:39:15 UTC eight-hour window is

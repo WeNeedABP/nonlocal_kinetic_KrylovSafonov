@@ -1,0 +1,319 @@
+{
+  "publication": 4,
+  "parent_sha": "dfbacb57218779ae50c0bf31cece0d18e1303a93",
+  "commit_sha": "06d644470fe15c36cc18c7804a4ddb34e77e7c57",
+  "tree_sha": "461871ce02ee2ec566a0ed043256a111a01ae074",
+  "remote_leaf_paths": 7840,
+  "all_leaf_paths_modes_types_hashes_match": true,
+  "remote_truncated": false,
+  "verified_utc": "2026-11-17 23:51:31 UTC",
+  "manifest": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "730f03f7cb0951c129a6535693b90f579a88a0d8",
+      "size": 3463,
+      "known_remote_blob": false
+    },
+    {
+      "path": "SUMMARY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1297a0797c2c4442b04cad002a7129cd28419ee0",
+      "size": 212818,
+      "known_remote_blob": false
+    },
+    {
+      "path": "checkpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c110902dfc9df3bf137141d7338ea54b155b7f06",
+      "size": 7110,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/APPROACHES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d185c8f5f98a3dd79746359cae498ec7c6de495c",
+      "size": 76254,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/CURRENT_STATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ac80b0c4af4f833798b2826b2074b4898aac8ff",
+      "size": 157848,
+      "known_remote_blob": false
+    },
+    {
+      "path": "docs/research/OPEN_PROBLEMS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d327ed34904259fad15a68d4c4eb446023cbf144",
+      "size": 74616,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/SOURCE_INDEX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6cbb99c1fc86a427341c98fb8bd4c4adcc7ae68",
+      "size": 25465,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_positive_sublinear_gaussian_kernel_clock.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39f9e70268b476522b5e9b6c4a75ca15a7dc2fa5",
+      "size": 8418,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/material_audit_raw_expanded_hinge_native_faces_and_exits.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8097c88e0ec4f3275ecc2d448f3566360e0f30e",
+      "size": 8313,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_conditional_hinge_gaussian_closure.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6800ffb61b465d9a39ea32181b58206bacd920b1",
+      "size": 5780,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_endpoint_powers_quadratic_continuation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5e323a163da6f898f3d006d754f239eb282b61c",
+      "size": 3765,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/product_audit_interval_bayes_risk_faces_and_sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fd4253d3eab9918608882c5aa3588782c2dcfa6",
+      "size": 5265,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_deterministic_fold_range_barrier.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10433ee44ea33eec7b3570378d3e63d401cf2357",
+      "size": 5878,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_native_colored_signed_mark_trace.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d123f7a4db2da66800e74ccc5d49e07f975ac3f9",
+      "size": 4368,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/receiving_audit_positive_sublinear_gaussian_kernel_clock.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36f3ccc073f68c37aaea63a20e17e55c8e06b833",
+      "size": 5673,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/root_audit_interval_risk_native_interfaces.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d51512823f4cf5f6a404f411d0a97dfbbb455663",
+      "size": 8417,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/audits/root_audit_positive_sublinear_gaussian_kernel_clock.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ded94b046801a4759b9d64bd6fc2469d74b2c196",
+      "size": 7260,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_deterministic_fold_range_barrier.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c1127952e835436345db351fdbb8f8df5760c76",
+      "size": 11782,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_native_colored_count_and_signed_mark_trace.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39b6bfcc2f35c4bd30ec30441b9aa81e1a350a06",
+      "size": 9095,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/material_native_poisson_resolvent_odd_increment.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d3bba3bb934dcdb57df65276cbdf8309b045930",
+      "size": 11114,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_gaussian_covariance_coefficient_derivative_calibration.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45b9ff22b491c545eec6294f583c47fbddc6e4df",
+      "size": 6243,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_nonlinear_coefficient_split_potential_and_leak.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bd20a21d2eafae5b3baf000ae6eee866516401f",
+      "size": 5671,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/product_positive_sublinear_gaussian_kernel_clock.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a2f08e4b985937f2b112bac7dd6f3323ccc9841",
+      "size": 13495,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_box_only_interval_risk_and_capped_fold.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "719feb83e363a7c1cfd8ea3d7a8793c931f2bb98",
+      "size": 7212,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_clock_compatible_timed_fold_correction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ec49a40bc72a85aa9a84865c764afa0f9173765",
+      "size": 6277,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_conditional_hinge_gaussian_closure_parameters.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d556e8392e794dd2b93f87667571e98fc1be79d0",
+      "size": 12060,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_degree_one_interval_large_horizon_interface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b8fd498fd8458e503a34f96b17d8a9e6a24310c",
+      "size": 10329,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_interval_bayes_risk_faces_and_live_source.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b97810a7ae47aa189bde262b54da20a8afab857",
+      "size": 10965,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_raw_expanded_hinge_native_drift_and_true_exits.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b8cb6108da54d0dbe763823c233e2c02f381f58",
+      "size": 13301,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/receiving_weighted_interval_risk_zero_gray_sink.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ac090b95d678a648471b4ceec9014a8aed818aa",
+      "size": 6995,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/notes/root_scored_gaussian_squared_loss_compensation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa1231816ea54067088e3007fc58c480fcb75fef",
+      "size": 6272,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/outputs/publication_03_receipt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b47b2fa5e84a788df716b5c89a47121a51595601",
+      "size": 12315,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/material_audit_positive_sublinear_gaussian_kernel_clock_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5be40a73086b53240f6200ce2952238eaa6ce449",
+      "size": 7725,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/material_deterministic_fold_range_barrier_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7597a8e7aba8a05a98f00ea3113374b22d27cd9e",
+      "size": 10059,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/product_audit_interval_bayes_risk_faces_and_sources_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f14a9682bafcdbbe8970b956b37781921622569",
+      "size": 4947,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/product_positive_sublinear_gaussian_kernel_clock_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27a38abc1f9594c70b6a1950e00adc8fae608483",
+      "size": 12571,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/receiving_audit_deterministic_fold_range_barrier_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ccfad20c76b4415d9ec0a3eb14d2cf122c0bc7c9",
+      "size": 5095,
+      "known_remote_blob": false
+    },
+    {
+      "path": "research/2026-11-17-evening-continuation/versions/receiving_interval_bayes_risk_faces_and_live_source_v1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f59459350ce0fd5b7e4113fff00d34dcf270f4d",
+      "size": 10325,
+      "known_remote_blob": false
+    }
+  ],
+  "target_verbatim_verified": true,
+  "local_head_and_index_synchronized": true,
+  "window_remains_active": true
+}

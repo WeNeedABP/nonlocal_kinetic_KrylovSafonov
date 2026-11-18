@@ -47,47 +47,47 @@ values, law/profile identity, structural constant dependencies and limiting orde
 
 ## Current evidence and next executable research
 
-Target v1 remains UNRESOLVED. The fourth milestone is described in README.md,
-SUMMARY.md and docs/research/CURRENT_STATE.md. Exact checked proof and review
-bytes are indexed in research/2026-11-17-evening-continuation/SOURCE_INDEX.md.
+Target v1 remains UNRESOLVED. The fifth milestone is described in README.md,
+SUMMARY.md and docs/research/CURRENT_STATE.md. Exact checked proof/review bytes
+are indexed in research/2026-11-17-evening-continuation/SOURCE_INDEX.md.
 
-PKC28 v2 proves a complete frozen-label full-stable Gaussian clock with explicit
-kinetic covariance and exponent Cp. RHI28 v1 gives a native expanded raw interval
-risk, favorable same-output hinge drift, arbitrary polynomial-log fine rate and
-true receiver bounds. BLC28 v1 removes the optional own-gray stop: use the same
-live raw field until only its true box exit, keeping all direct endpoint jumps
-and the original immutable bit. Central complete arrivals are nonnegative.
+The active native construction is BSH28 v1 on the explicitly new OHR/SFR row.
+Its deterministic inside-shift and kinetic cutoff give two exactly bounded
+disjoint submartingales a0,a1, zero true box receiving values, and the exact
+positive reservoir J=delta^2-a0^2-a1^2. The reservoir pays both full jump
+brackets and has initial expectation O(alpha delta). Original-bit fidelity is
+proved on this actual new law. SFR retains a global smooth-fold/flip ledger
+under one compatible row. No old-law native estimate is silently transferred.
 
-DFB28 v2 supplies a positive timed raw-fold barrier with nonpositive combined
-drift. TCB28 gives an exact clock-compatible subtraction and once-available
-native reserves. NCT28 proves native counted/signed traces; stronger future-time
-estimates are active. LHC28 proves a scoped coarse Gaussian flattening lemma.
-Earlier GFC/RBD/DFG, GMC/MSC/ASC and all supporting arguments are preserved.
+PKC28 v2's complete frozen-label Gaussian clock and the checked RHI/BLC/HGC
+raw interval route remain valid. SGS28 gives exact Gaussian compensation;
+UHB28, CHM28 and POR28 give uniform hinge brackets, compensator moments and
+the actual future-count primitive. The combined live-current obligation has
+NOT been discharged. Absolute bracket payment followed by Gronwall is too weak.
 
-The exact remaining gate is HGC11, with BLC's box-only refinement: the weighted
-combined signed tail mixed current must have vanishing negative total after
-adding only the legitimate native/convex reserves. It is NOT proved by the
-frozen clock, same-output drift, a generic mass estimate, or a pointwise A_W
-bound. Isolated fast odd profiles only diagnose that last shortcut; they are
-not native full-time or target counterexamples.
+TCQ28's exact quadratic obstruction and OBC28's fully output-integrated
+finite-mark tests rule out specific algebraic shortcuts. They do not refute a
+full stable/native time-strip current or the authoritative target. SAC strict
+curvature and BMA majority refinements are being independently reviewed.
 
 Next executable work:
-1. Full optimized interval-decision algebra on the actual row, including the
-   q-weighted centering defect and positive joint convexity remainder.
-2. Actual future-time/annular primitive using native near-bit errors, the
-   positive capped fold and all original prelimit source/receiver terms.
-3. If using a covariance auxiliary current, control its actual matrix flow,
-   partially fine sides and weights. A coarse amplitude-band estimate alone
-   is insufficient; generic full phase AC remains unavailable.
+1. Weighted future-buffer estimate on the bounded actual hinges, using
+   Q^(p-1) S<=S^p when S<=Q, instead of taking beta_max. Retain original
+   source weights, time buffers and the one actual law.
+2. Full-mark bounded-amplitude comparison: the finite-mark bad receivers need
+   a shrinking cap buffer. Determine whether all remaining marks and strict
+   native curvature pay the total signed current.
+3. Three-channel observed reservoir potential, with its negative first
+   variation and all covariance/interface terms calculated explicitly.
 
-Publication one: f7093103f522d668024c90de9cb2f4cfde015d07, all 7,741 leaf paths
-verified. Publication two: a0ca8df1d4628e91074a240526b6194ebd3a0ff4, all 7,773
-leaf paths verified. Publication three: dfbacb57218779ae50c0bf31cece0d18e1303a93,
-all 7,809 leaf paths verified at 2026-11-17 23:06:05 UTC. Local HEAD/index are
-synchronized to publication three. Publication four is being prepared from
-that complete tree while mathematical work continues.
+Publication one: f7093103f522d668024c90de9cb2f4cfde015d07 (7,741 leaf paths).
+Publication two: a0ca8df1d4628e91074a240526b6194ebd3a0ff4 (7,773 leaf paths).
+Publication three: dfbacb57218779ae50c0bf31cece0d18e1303a93 (7,809 leaf paths).
+Publication four: 06d644470fe15c36cc18c7804a4ddb34e77e7c57 (7,840 leaf paths),
+all verified at 2026-11-17 23:51:31 UTC. Local HEAD/index match publication
+four. Publication five is being prepared from that full tree while work continues.
 
-Latest observed clock: 2026-11-17 23:36:11 UTC, elapsed 2:56:56.
+Latest observed clock: 2026-11-18 00:21:31 UTC, elapsed 3:42:16.
 Research remains ACTIVE. This is not an execution boundary or final handoff.
 The fixed 2026-11-18 04:39:15 UTC deadline is unchanged.
 
