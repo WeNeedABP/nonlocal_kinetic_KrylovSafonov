@@ -17,7 +17,7 @@ Initial head was `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`. A concurrent main c
 
 ## Current bottleneck and next action
 
-The original-law unweighted true Shannon gate **NUS21** is now fully specified, with paid faces, unbounded receipts and raw spatial replacement. Its integrated coefficient covariance sign is unproved. **AGE15/NSH21/EMB16** remain weighted alternatives with their own actual laws, stops and retained source reserves. AGE pays common noisy log odds; NUT's zero-noise result is matching-tag only. NGC/FHR require genuine time history. DRS/SFT's receiving material trace is off the native occupation, and DTO's actual singular free phase forbids a generic density shortcut. The scalar mixed-score/inverse-capture route remains open as well.
+The cleanest checked gate is now **OES17/OES18**, on the original only-box law. The true or separately adaptive Shannon current has paid faces, actual receipts, complete tails and full-mark raw spatial replacement; the integrated spatial covariance sign remains unproved. UAS's noise-uniform raw replacement improves the older AGE payment. True zero-noise material tests remain matching-tag in the unperiodized full-output results; common noisy log odds are paid. A compact observer-output construction is pending audit. DRS/SFT still leave an off-law receiving trace, DTO excludes a generic phase-density shortcut, EGM excludes a constant relative endpoint-generator shortcut, and WHS leaves only more structured paired/unconditional proximal closure routes.
 
 ## Second milestone: common-law current and actual entropy
 
@@ -153,6 +153,19 @@ The ninth milestone was verified published as `3a36ffaed49ee323f1e97387678c657eb
 | AGE31 v2 | [Age-adaptive Shannon current](notes/root_age_adaptive_shannon_current.md) | [Independent audit](audits/alternative_audit_age_adaptive_shannon_current.md), NO_GAP_FOUND | Exact horizon-paid padding/receipts and common noisy log odds; **AGE15** remains open |
 | NUT31 v2 | [Uniform actual logarithmic material tests](notes/native_uniform_log_score_material_transport.md) | [Independent audit](audits/alternative_audit_uniform_log_score_material_transport.md), NO_GAP_FOUND | True zero-noise OWN-tag scores; common unnoised log odds excluded |
 | DTO31 | [One actual dual-forecast ordinary carrier](notes/communication_dual_forecast_ordinary_carriers.md) | [Independent audit](audits/alternative_audit_dual_forecast_ordinary_carriers.md), NO_GAP_FOUND | Singular ordinary free phase and finite-approximation UI failure; not spacetime singularity or target counterexample |
+
+## Eleventh milestone: original-law entropy and checked shortcut obstructions
+
+The tenth milestone was verified published as `21814fcb66d69f4a8f78d66086aee41690970091`. Work through **21:14:42 UTC**, 5 hours 54 minutes 51 seconds into the fixed window. Research continues.
+
+| Claim | Source | Review | Exact remaining scope |
+|---|---|---|---|
+| OES31 v2 | [Original-law entropy without added stops](notes/alternative_original_law_entropy_without_added_stops.md) | [Independent audit](audits/native_audit_original_law_entropy_without_added_stops.md), [root audit](audits/root_audit_original_law_entropy_without_added_stops.md), NO_GAP_FOUND | **OES17/OES18** signed history gates remain open; all analytical cutoffs leave the law unchanged |
+| SDS31 | [Static bad-flag Shannon face](notes/alternative_static_bad_flag_original_shannon_current.md) | [Independent audit](audits/native_audit_static_bad_flag_original_shannon.md), NO_GAP_FOUND | Credits inherited HGF classifier; no fold/branch killing |
+| UAS31 v2 | [Unweighted adaptive common-logit current](notes/native_unweighted_adaptive_shannon_common_logit.md) | [Root audit](audits/root_audit_unweighted_adaptive_shannon_current.md), NO_GAP_FOUND | Common positive-noise weak test, 0<kappa<1; true unnoised cross-tag test not asserted |
+| WHS31 | [Warm height with full bounded source](notes/communication_warm_height_storage_full_source.md) | [Independent audit](audits/alternative_audit_warm_height_full_source.md), NO_GAP_FOUND | One-field warm height and conditional capture obstruction; no native pair or unconditional overlap failure |
+| EGM31 | [Endpoint stable generator growth](notes/root_endpoint_stable_generator_growth.md) | [Independent audit](audits/alternative_audit_endpoint_stable_generator_growth.md), NO_GAP_FOUND | Scalar kernel obstruction to constant global relative generator bound; not a target counterexample |
+| FHC31 | [Controlled history diagnostic](notes/root_fold_control_history_diagnostic.md) | [Focused audit](audits/native_audit_fold_control_history_diagnostic.md) | Convex update checks; low-rate layer and hard selector unresolved, no continuum certificate |
 
 ## Source and audit hashes at this milestone
 
@@ -359,3 +372,27 @@ Original and concurrent navigation snapshots remain in [inherited](inherited/).
 - [versions/root_age_adaptive_shannon_current_v1.md](versions/root_age_adaptive_shannon_current_v1.md) — `17a04ece0a415d7aaea191e47235938523099775`
 - [versions/alternative_audit_age_adaptive_shannon_current_v1.md](versions/alternative_audit_age_adaptive_shannon_current_v1.md) — `f75443b58a66f1e82858dc88c3667809b8abfa6d`
 - [versions/native_uniform_log_score_material_transport_v1.md](versions/native_uniform_log_score_material_transport_v1.md) — `f6dcd08943f238f9951ad36df511a4ef1321eff7`
+
+### Eleventh-milestone exact source, version, audit and computation hashes
+
+- [notes/alternative_original_law_entropy_without_added_stops.md](notes/alternative_original_law_entropy_without_added_stops.md) — `7a0e0fe823b11deef7f60e57adfbed7641a76e51`
+- [notes/alternative_static_bad_flag_original_shannon_current.md](notes/alternative_static_bad_flag_original_shannon_current.md) — `3fa5176e568d62024d6fe3031aefb3d31e3fc7e5`
+- [notes/native_unweighted_adaptive_shannon_common_logit.md](notes/native_unweighted_adaptive_shannon_common_logit.md) — `08a1a8bfff8b737f793099c2e2a567273f37dae7`
+- [notes/communication_warm_height_storage_full_source.md](notes/communication_warm_height_storage_full_source.md) — `d1394d9d8ac10a0054d9e22d08430a3eee2b6cc1`
+- [notes/root_endpoint_stable_generator_growth.md](notes/root_endpoint_stable_generator_growth.md) — `697bb5860f26a438aceb0eec0dac7e37b2a68fc8`
+- [notes/root_fold_control_history_diagnostic.md](notes/root_fold_control_history_diagnostic.md) — `17a8085c08a83504fbed6a952da212225a05ac4e`
+- [audits/native_audit_original_law_entropy_without_added_stops.md](audits/native_audit_original_law_entropy_without_added_stops.md) — `c4849d50f1e9d4970cf73add97036ee5a476e708`
+- [audits/root_audit_original_law_entropy_without_added_stops.md](audits/root_audit_original_law_entropy_without_added_stops.md) — `2baa17cc87f468b9e6831ad8f28833bd7960085d`
+- [audits/native_audit_static_bad_flag_original_shannon.md](audits/native_audit_static_bad_flag_original_shannon.md) — `3099f71524aeb1eb9a59356428d59fb72e0dd879`
+- [audits/root_audit_unweighted_adaptive_shannon_current.md](audits/root_audit_unweighted_adaptive_shannon_current.md) — `a4d37b729729e84aa9e15e0bb0446153cd5ecb2a`
+- [audits/alternative_audit_warm_height_full_source.md](audits/alternative_audit_warm_height_full_source.md) — `7fcd18d9709d63265cb550b3b97979494cecfe47`
+- [audits/alternative_audit_endpoint_stable_generator_growth.md](audits/alternative_audit_endpoint_stable_generator_growth.md) — `df760ac86b086c991f398e584455b64ed5280eaa`
+- [audits/native_audit_fold_control_history_diagnostic.md](audits/native_audit_fold_control_history_diagnostic.md) — `14da2d64f20a16b33b11edb00f4b8b21d98f4ef2`
+- [versions/alternative_original_law_entropy_without_added_stops_v1.md](versions/alternative_original_law_entropy_without_added_stops_v1.md) — `e708ab9761f6540f4f279835a135a069b8ad7a7d`
+- [versions/native_unweighted_adaptive_shannon_common_logit_v1.md](versions/native_unweighted_adaptive_shannon_common_logit_v1.md) — `a7862651a2ecf58f4b7192e8ab49f5b8bcdd8054`
+- [computations/fold_control_history_probe.py](computations/fold_control_history_probe.py) — `89cbf6c8c79a713f7ab193fcb017160ce687cb4a`
+- [computations/fold_control_sigma1_history.json](computations/fold_control_sigma1_history.json) — `d8b2e0275488d60a0e81c38b94c80fe0da724c2a`
+- [computations/fold_control_other_orders.json](computations/fold_control_other_orders.json) — `189c2654e8427ca96286d7317ef318aa36b564fd`
+- [computations/fold_control_finer_velocity.json](computations/fold_control_finer_velocity.json) — `b118f0b893da62e041057634e9a3e151c5b3761a`
+- [computations/fold_control_finer_spatial.json](computations/fold_control_finer_spatial.json) — `0dabe4a7287ab655ca1f5351d3b8eba9581ca331`
+- [computations/fold_control_finer_time.json](computations/fold_control_finer_time.json) — `79e65bb0cd043f78c2a30c01fa0b7ae001c1bd70`

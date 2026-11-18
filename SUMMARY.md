@@ -1,5 +1,10 @@
 # Research summary
 
+## 2026-11-18 late continuation, eleventh milestone: entropy on the original law
+
+The target remains open and the fixed **15:19:51--22:19:51 UTC** window remains active, through **21:14:42 UTC** at this update. Independently checked **OES31 v2** eliminates added fold/branch/velocity stops using analytical tails and a slow diagonal; its true Shannon and separate vanishing-noise current gates **OES17/OES18** remain unproved. **UAS31 v2** gives common noisy-logit weak tests and a noise-uniform full-mark replacement. **SDS31** credits and extends the inherited static classifier to full stable Shannon entropy. **WHS31** supplies a globally bounded full-source one-field calibration against warm-height decay and universal conditional capture, without a complementary native pair. **EGM31** rigorously excludes a constant relative endpoint-generator bound. **FHC31** records controlled finite-grid histories and their unresolved low-rate resolution and midpoint-selector errors; no continuum claim follows. [Exact sources and audits](research/2026-11-18-late-continuation/SOURCE_INDEX.md).
+
+
 ## 2026-11-18 late continuation, tenth milestone: stopped Shannon history and true horizon costs
 
 The unrestricted target remains unresolved; the fixed **15:19:51--22:19:51 UTC** window continues, with this milestone through **20:41:23 UTC**. Independently checked **NUS31** gives an unweighted original-law true Shannon current with paid unbounded actual receipts, full-stable fine face and O(alpha log-squared) raw spatial replacement. **NUS21** remains a signed integrated covariance premise; no native source is silently reinserted. **AGE31 v2** pays changing logarithmic padding, de-noising and common noisy log-odds tests through the real horizon integral. **NUT31 v2** pays true zero-noise matching-tag scores, with the cross-tag limitation explicit. **DTO31** constructs a real simultaneous two-forecast ordinary carrier and singular free-phase occupation at fixed contrast, but not singular spacetime occupation or an admissible target counterexample. [Exact sources and audits](research/2026-11-18-late-continuation/SOURCE_INDEX.md).
