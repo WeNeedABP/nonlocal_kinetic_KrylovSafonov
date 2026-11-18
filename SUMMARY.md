@@ -1,5 +1,12 @@
 # Third afternoon milestone: actual jump escape and optimized native gradients
 
+## 2026-11-18 late continuation, second milestone: common-law exponentials and paid forward entropy
+
+The exact unrestricted target remains open. CFR31 now places a globally bounded folded exponential on the original common CPB law for both colors. Its full receivers, source, true exits and endpoint faces are independently checked; the precise signed gate is CFR17. JFR31 splits each genuine shared receiving remainder into a backprojected Fenchel term and a nonnegative output/horizon Jensen term, with the exact cancellation that prevents double spending. DBC31 constructs an actual common Doob probability with a bounded density, the initial tilt and literal true receiver retained; it pays forward jump entropy and small-mark drift/bracket bounds on that explicitly changed law. NEX v1 remains withdrawn, while its corrected v2, NWB31 and NBL31 conditional interfaces are reviewed.
+
+Scalar FTL31/RTI31 improve the true full-tail matching lag to an explicit receipt-interval distribution. CLR31 v2 closes the unbounded-profile optional-sampling interface and isolates the full logarithmic waiting cost; a high-contrast obstruction applies only to the specified envelope certificates. CPO31 uses genuine stable laws to disprove a uniform modulus for all actual covariance planes on a fixed rectangle, while explicitly retaining the small-time-layer limitation. NLC31's native Lipschitz fiber-curve selection has passed independent review. [All sources and audits](research/2026-11-18-late-continuation/SOURCE_INDEX.md).
+
+
 ## 2026-11-18 late continuation: genuine scalar retries and native ledger refinements
 
 New fixed seven-hour window begins 15:19:51 UTC and ends 22:19:51 UTC. The full exact target remains unresolved. Concurrent main `5d2ae5f` was preserved; this run uses branch `research/2026-11-18-late-continuation`. [Source index](research/2026-11-18-late-continuation/SOURCE_INDEX.md).
