@@ -3002,3 +3002,189 @@ PRC-T v1 and NTS v1/v2 remain byte-exact in versions/. Source and audit files ar
 The exact dynamic transport calculation returns the weighted risk endpoint balance; it does not prove a dissipative sign. See [the final sign check](research/2026-11-13-continuation/notes/final_dynamic_transport_risk_identity_and_nonclosure.md), blob 2170e8d1ddc908a99320fff397189c8e05f7ad7f. The exact small-mark PCC6 obligation remains unproved. The original local audit was recovered byte-exact; all known research notes are preserved.
 
 Historical 13 November window: its authorized eight hours ended at the fixed 17:14:57 UTC deadline; closing clock 2026-11-13 17:15:06 UTC. The NEW active 14 November window and its fixed deadline are recorded at the top of this file and in the current checkpoint. PCC6 and the new precisely stated alternatives remain open.
+
+## 18 November afternoon, milestone eleven: own-tag moderate-risk reduction
+
+Exact target remains unresolved. Fixed run deadline remains 2026-11-18 22:15:50 UTC. This is an active milestone, not an execution boundary.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_review_unweighted_exponential_conditional_closure.md`
+SOURCE_HASH: `1fc472c77927818edb8579863d870e721e7c9a4e`
+SUMMARY: Conditional EN0 closure checked; EN0 is not proved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_common_fold_stop_and_fine_label_error.md`
+SOURCE_HASH: `32dd047ff6201b77ace7f1e2a243c7536514d221`
+SUMMARY: Common-fold stop and actual fine-label estimate checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_own_tag_exponential_complementary_height_interface.md`
+SOURCE_HASH: `22396f724ac817ea087d852d3bdc975b38d33e93`
+SUMMARY: Actual extended-state own-tag law, source-free complementary heights, all no-gray interfaces; no native coercivity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_own_tag_exponential_interface.md`
+SOURCE_HASH: `f6e04c98fae651f0fff1f6edb284ba92e0a2a417`
+SUMMARY: Own-tag law and interfaces checked without transfer from folded law.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_actual_gaussian_score_weighted_height_tails.md`
+SOURCE_HASH: `a2fe314a692fe2958f16d5e988589b23226fb020`
+SUMMARY: Actual Gaussian score-weighted height tails, with real seed and separate own heights.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/scalar_actual_gaussian_score_weighted_height_tails_v1.md`
+SOURCE_HASH: `52e211c9a9a11b2fb334c7de3a8f819c73b06d5e`
+SUMMARY: Earlier frozen version retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_review_gaussian_score_weighted_height_tails.md`
+SOURCE_HASH: `76fd2be21d98a9fa267c0d2eb50b9254b5e4c432`
+SUMMARY: Score/height moment and uniform-p tail normalization checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_finite_conditional_native_split_and_gaussian_fisher.md`
+SOURCE_HASH: `82e47253d6f5345d321d971d4ae1b11bd085ead9`
+SUMMARY: Exact actual output and sender-dependent age Jensen gaps, signed row contrast, Gaussian Fisher identity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/audits/root_audit_finite_conditional_native_split.md`
+SOURCE_HASH: `e1935f1065a654d2b64a0e4b0d475b841a3b8daf`
+SUMMARY: Finite conditional identities checked; no contrast payment asserted.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_finite_native_conditional_split.md`
+SOURCE_HASH: `b441fa58d45fa88b1d322e49caf08445c9770c5a`
+SUMMARY: Exact identities checked; arbitrary-prior coercivity remains absent.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_asymmetric_common_age_native_clock_obstruction.md`
+SOURCE_HASH: `55ed9f562ff7b41afd73b2e3ff9a4a92f7cf7bf7`
+SUMMARY: Smooth common-age asymmetric snapshot obstruction to a proposed static clock; not an attainable whole-future PDE counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_review_asymmetric_common_age_obstruction.md`
+SOURCE_HASH: `921511d0bc21296dfdd76fcb081e6d9470d27fe5`
+SUMMARY: Two-stage Laplace limit, full periodic tails and finite Euclidean approximation checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_own_height_age_decay_and_gaussian_copy.md`
+SOURCE_HASH: `0cc83971bd68d383e4a5af2fba6ef5ba9265dc20`
+SUMMARY: Actual risk and Gaussian-copy age powers; every fixed age weight after fixed c, retaining c-dependent fine cutoff.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_review_own_height_age_and_copy_decay.md`
+SOURCE_HASH: `fb5c858f01e2aed02372c01088077397e8dd244a`
+SUMMARY: Positive subchannel score lemma and actual seeded fine-age estimates checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_gray_killed_two_atom_horizon_current.md`
+SOURCE_HASH: `3ce0a60f6632c1009feda40e0a5760e76a415b7f`
+SUMMARY: Finite low-height gray-killed two-atom extension; auxiliary candidate, separate from general populations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_disjoint_stripe_priors_horizon_minimum_obstruction.md`
+SOURCE_HASH: `6f52f28a721a219a1f1e5dd909447e27339eb5a3`
+SUMMARY: HGO diagnostic extends to disjoint spatial stripe priors; no true native/PDE counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_review_disjoint_stripe_horizon_obstruction.md`
+SOURCE_HASH: `59fc9e956601362ae8939ea7dd2a2b0947cf1de1`
+SUMMARY: Uniform Gaussian homogenization and sharp-field scope checked; bounded-U claim excluded.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_common_receiver_graph_and_reciprocal_height_reserves.md`
+SOURCE_HASH: `a7a235af107b99c5641faa48eea28534c9bb41eb`
+SUMMARY: Exact common-receiver finite-flux Jensen reserve and complementary own-weight minimizer; full-time bridge open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_material_transport_compensation_unweighted_current_stability.md`
+SOURCE_HASH: `663ec6c341155ddf4063b650fac89c33f2dc96d7`
+SUMMARY: Original-sender transport compensation and complete unweighted current comparison; lost clock sign explicit; review pending.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_relative_gaussian_score_entropy_and_native_range_clock.md`
+SOURCE_HASH: `66a010624f69a32bda49b54b3affccc564a20843`
+SUMMARY: Uniform-p Gaussian score entropy, fixed-covariance relative core and full range native entropy; cutoff dependence retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_range_semiconvex_native_entropy_low_risk_ages.md`
+SOURCE_HASH: `4ca0de1988aad792de38da0a1d82f4e17e2cfc2b`
+SUMMARY: Complete seed-uniform native entropy lower bound and unweighted low-risk-age payment; moderate-risk current open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/versions/communication_range_semiconvex_native_entropy_low_risk_ages_v1.md`
+SOURCE_HASH: `d9d89e626ee43231f2849e34f79695d2c80f86f6`
+SUMMARY: Valid earlier common-p moment bound retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_range_entropy_and_low_risk_ages.md`
+SOURCE_HASH: `3fdb75050277392ab9d316e5f45f3d25f03590b3`
+SUMMARY: Full-mark negative part, uniform-p entropy, actual Markov-age copy and seed payment checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_weighted_sign_fine_age_temperature_obstruction.md`
+SOURCE_HASH: `faf419e0599df2e5044650b9e19c8c024f39c7fb`
+SUMMARY: Favorable age-weight sign but exact Gaussian calibration blocks the proposed worst-age clock shortcut.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/audits/root_audit_own_tag_age_decay_and_entropy_current.md`
+SOURCE_HASH: `dcec666527febe00687bb0f31d29fbe375550a4a`
+SUMMARY: Scopes, actual-law identities, uniformity, limiting order and parameter obstruction checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/communication_own_tag_moderate_risk_conditional_closure.md`
+SOURCE_HASH: `60c6a006114ce2baba946160c0ee4ba83b4ed126`
+SUMMARY: Conditional original-target closure reduced to the integrated actual moderate-risk premise OM0; every low-risk age and auxiliary face paid.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/audits/root_audit_own_tag_moderate_risk_conditional_closure.md`
+SOURCE_HASH: `83e4a0aa464d02c2fabd64ae821ceab34ebda028`
+SUMMARY: Exact risk partition, fixed-c constant order, true seed and box terms, and conditional contradiction checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/forecast_review_own_tag_moderate_risk_conditional_closure.md`
+SOURCE_HASH: `b878f2a51ac9e0c7c072493ef7a100157c25f542`
+SUMMARY: NO_GAP_FOUND for the conditional reduction; OM0 remains unproved.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact declared source hypotheses; the unrestricted target and actual moderate-risk premise OM0 remain open.
+READ_NEXT: Complete source statement, its receiving/clock assumptions, and its matching review.
+
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_material_transport_current_stability.md`
+SOURCE_HASH: `a3efa2e93392e753d1a48b49b3b8ba2af34ea4cd`
+SUMMARY: Exact original-sender gate and signed complete-current comparison checked under declared weak balances; history dependence and possible lost clock retained.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original frozen source; actual moderate-risk coercivity OM0 remains open.
+READ_NEXT: Scope and lost-clock/history qualifications.
+
+FILE: `research/2026-11-18-afternoon-continuation/notes/scalar_review_common_receiver_graph_reserves.md`
+SOURCE_HASH: `04cd0fc904ae8b96e4c068bb7388181c3191fbdb`
+SUMMARY: Finite incoming-flux disintegration, shared-receiver reserve, reciprocal-height minimization and signed-term limitations checked.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original frozen source; actual moderate-risk coercivity OM0 remains open.
+READ_NEXT: Scope and lost-clock/history qualifications.
+
