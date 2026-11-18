@@ -1,6 +1,6 @@
 # 18 November 2026 continuation
 
-The unrestricted problem remains open. The [maintained overview](../../README.md) and [checkpoint](../../checkpoint.md) contain the current result and its exact scope. The [dated source index](../../research/2026-11-18-morning-continuation/SOURCE_INDEX.md) lists the logarithmic-deficit Hölder theorem, the high-contrast occupation obstruction, and the actual conditional entropy comparisons with their immutable proofs and reviews.
+The unrestricted target remains open. The new positive results allow phase-dependent exceptional mark radii or a sparse set of exceptional times. Forecast overlap now survives a quantified entropy cost at fixed positive lag. High-contrast branching excludes some candidate occupation exponents. [Overview](../../README.md) · [Checkpoint](../../checkpoint.md) · [Proof and review index](../../research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
 
 ## Previous window, historical record
 

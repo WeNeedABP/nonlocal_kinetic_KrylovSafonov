@@ -1,6 +1,6 @@
 # A self-similar light-tailed kinetic horizon with a bounded logarithmic gradient
 
-**TKH29 v1.** 18 November 2026. The constructed stochastic observation
+**TKH29 v2.** 18 November 2026. The constructed stochastic observation
 is a deterministic subkernel of the original velocity marks along
 each decreasing-width horizon. It has an exponential moment in the
 kinetic scales and a uniform small-shift log-density bound. Thus the
@@ -140,6 +140,20 @@ one Lebesgue point extend to all points. Thus
 $$
    e^{-C|\delta|}\le K(z+\delta)/K(z)\le e^{C|\delta|}.                \tag{5}
 $$
+The same proof gives every fixed higher derivative required on a
+positive floor. Each derivative of the packet profile $\rho$ is
+bounded by a constant (depending on its fixed order) times $\rho$,
+since all positive-order derivatives of $\sqrt{1+|w|^2}$ are bounded.
+Conditional on two separated timestamps the full-dimensional joint
+packet density consequently has $|D^\alpha f_{\mathbf n}|\le
+C_\alpha 2^{j|\alpha|}f_{\mathbf n}$, preserved by convolution and
+timestamp mixing. Iteration of (4) gives
+$\sum_j2^{j|\alpha|} f_j\le C_\alpha K$. Differentiating the mixture
+in distributions yields $|D^\alpha K|\le C_\alpha K$ and $K\in
+W^{n,1}$ for each fixed $n$. In particular its small-mark centered
+second differences are integrable against the full stable row at
+each positive floor, including $\sigma\ge1$.
+
 In physical units a mark at $L_t$ is a pure velocity increment at time
 $t$, so $\eta=h^{-1/\sigma}|w|$ gives exactly PBS29's bound (1).
 A common deterministic physical-row subtraction cannot affect it.
@@ -177,7 +191,9 @@ cap within its certified positive support separation range. For a
 supermajority needing at least $l$ mistakes this gives
 $\binom{k}{l}[C\exp(-c\exp(c'z))]^l$ up to its declared combinatorial
 constant. In particular any prescribed exponential in $kz$ is
-available for fixed sufficiently large starting scale. The original
+available at fixed $k,l$ for sufficiently large starting scale. A
+starting scale uniform in $k$ follows when $l\ge c_0 k$ for fixed
+$c_0>0$, as for the declared three-quarter supermajority. The original
 real stochastic paths and their receivers have not been changed by
 the deterministic future-reference observation.
 
@@ -211,6 +227,8 @@ paired entropy square; BRC28 v1 ea7e5c9007b96aa5216c747a94e20e286222abe1
 for original-law localization; OTR29 v1
 28004b5d430372115f827be856dee0fe159d54aa and NST29 v2
 a0fbac212c45452d907074e56c23cd70ff49eb03 for the stopped support
-experiment; GTR29 v1 for the optional broad free-phase reference.
+experiment; GTR29
+v1 ea80aaf701aa8819c1ae91c52b792d6c55d5f1bc for the optional broad
+free-phase reference.
 The inhomogeneous Poisson observer and its dense-scale log-gradient
 argument above are elementary and use no original-row heat kernel.
