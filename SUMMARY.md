@@ -1,5 +1,14 @@
 # Third afternoon milestone: actual jump escape and optimized native gradients
 
+## 2026-11-18 late continuation: genuine scalar retries and native ledger refinements
+
+New fixed seven-hour window begins 15:19:51 UTC and ends 22:19:51 UTC. The full exact target remains unresolved. Concurrent main `5d2ae5f` was preserved; this run uses branch `research/2026-11-18-late-continuation`. [Source index](research/2026-11-18-late-continuation/SOURCE_INDEX.md).
+
+GLR31 gives scalar genuine stopped-record matching with power decay of unmatched mass and Lyapunov moment. GTM31 gives sharp lag-moment regimes and complete global matching at finite own stopping times. Their independent audits preserve the crucial scope: common characteristic labels can occur at different physical times. A target contraction is still missing. NPF31 replaces the old logarithmic fine-floor schedule by an explicit alpha-power schedule, paying all FGH30 faces and sources while leaving signed FGH26 open. DSB31/SEB31 provide deterministic singular-occupation calibrations, not stable-noise counterexamples. FGH30 and TVC30 v2 gained independent scope audits.
+
+NEX31 v1's nonlocal drift shortcut was withdrawn after a root audit. V2 explicitly builds different sign-controlled laws for the two immutable colors, then proposes a truncated-exponential full-mark current with opposite-tilt product estimates and fast-reference true-exit payment. Its conditional reduction is under audit; its signed reserve-minus-dilation gate is unproved. All source versions and reviews are retained. No unrestricted resolution is claimed.
+
+
 The unrestricted target remains **UNRESOLVED**, and the fixed eight-hour window remains active until **2026-11-18 22:15:50 UTC**. [Current source and audit index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md).
 
 - **JEP30 v2, CHECKED:** real jumps from a declared conditional graph/plane force escape intervals. The intervals pack across all jump scales because later eligible sending marks are excluded pathwise. A divergent \(\int h(r)r^{-1-\sigma}dr\) rules out that occupation. The proof covers critical kinetic and specified logarithmic moduli in every dimension; arbitrary measurable conditional planes are not covered.
