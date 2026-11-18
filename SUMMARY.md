@@ -1,4 +1,11 @@
-# Third afternoon milestone: actual jump escape and optimized native gradients
+# Research summary
+
+## 2026-11-18 late continuation, third milestone: a direct-law signed current
+
+The unrestricted target remains open; this run continues within its fixed **15:19:51--22:19:51 UTC** window. DQC31 gives an audited current on the actual bounded-likelihood Doob law. The exact tempered observer removes its shape generator and forward entropy pays the full asymmetric perturbation. The initial tilt, coarse/fine faces and true box are controlled without a clock exit. Its exact signed coefficient-covariance condition **DQC16** remains open. NDT31 retains small actual native drift and bracket, including the changed compensated drift. SCE31 gives a same-source coefficient-energy estimate and states its scale loss. CST/NCC remain a distinct original-law formulation with a paid clock stop and a favorable reserve.
+
+VMR/AVM extend actual one-shell velocity-moment response and covariance-tail control to every dimension, including full spatial-occupation convergence after velocity truncation. BTR identifies a whole-block entropy-tail obligation and a growing-block proper class. NSC calibrates small-amplitude selector contrast. FCT and the independently reviewed CFS give actual crossing-density obstructions, including a singular joint crossing flux with bounded time marginal. The vector weak-endpoint operator construction is pending audit. [Sources, exact hashes and reviews](research/2026-11-18-late-continuation/SOURCE_INDEX.md).
+
 
 ## 2026-11-18 late continuation, second milestone: common-law exponentials and paid forward entropy
 
@@ -15,6 +22,10 @@ GLR31 gives scalar genuine stopped-record matching with power decay of unmatched
 
 NEX31 v1's nonlocal drift shortcut was withdrawn after a root audit. V2 explicitly builds different sign-controlled laws for the two immutable colors, then proposes a truncated-exponential full-mark current with opposite-tilt product estimates and fast-reference true-exit payment. Its conditional reduction is under audit; its signed reserve-minus-dilation gate is unproved. All source versions and reviews are retained. No unrestricted resolution is claimed.
 
+
+## Inherited concurrent afternoon summary (historical)
+
+The following text records a separate earlier launch. Its clock does not replace the current run's deadline.
 
 The unrestricted target remains **UNRESOLVED**, and the fixed eight-hour window remains active until **2026-11-18 22:15:50 UTC**. [Current source and audit index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md).
 
