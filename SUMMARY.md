@@ -1,5 +1,12 @@
 # Research summary
 
+## 2026-11-18 late continuation, fifth milestone: common power-reservoir current
+
+The exact target remains unresolved. The fixed **15:19:51--22:19:51 UTC** window remains active; this continuing milestone records work through **18:11:06 UTC**. **NPR31 v2**, independently and root checked, retains a positive deformation of the complete shared-output Brier square after paying the exact power-feature source/cross. That square pays the genuine tempered observer at every mark. The native coarse/fine faces and literal box receivers are all paid without cap/branch sinks, a changed law, or a singular age clock. Its exact remaining signed coefficient-covariance gate is **NPR27**, not yet proved.
+
+NLG31 gives an audited full-source Gaussian inequality with an explicit critical height weight. NSG31 proves a finite super-Gaussian clock for sigma>1, but no sufficient subunit coefficient; NHP31 rules out a particular fixed-profile high-power shortcut. Numerical scans remain diagnostics, with rejected feasibility output preserved. SOP/AIR prove new signed-moment spatial translation and full-inner-tail primitive-TV comparisons while crediting inherited clocks and density facts. SCV31 gives all-order Borel graph-tube dispersion and time-erased phase energy above dimension one. They do not provide arbitrary physical-time occupation regularity. BPF/TCS give audited generic endpoint/crossing interface obstructions, not native classical counterexamples. [Sources, versions and audits](research/2026-11-18-late-continuation/SOURCE_INDEX.md).
+
+
 ## 2026-11-18 late continuation, fourth milestone: original-law folded stopping
 
 The target remains unresolved and the fixed **15:19:51--22:19:51 UTC** research window remains active. SFC31 v2 is independently checked: the positive folded supermartingale gives a genuine `O(1/log(1/alpha))` stop, quantitative separation of opposite live labels, and an arbitrarily small polynomial fine floor. The complete current is on the original common even law, with all receiving mass and the full positive reference square retained. Its exact **SFC20** signed covariance gate remains open. NFC31 proves strict absolute-curvature drift for the same common fold and every bounded exponential after enlarging only the deterministic barrier. NPT31 pays moving-posterior calibration errors while recording the remaining integration-by-parts circularity.

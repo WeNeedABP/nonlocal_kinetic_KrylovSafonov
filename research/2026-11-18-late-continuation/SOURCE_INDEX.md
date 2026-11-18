@@ -17,7 +17,7 @@ Initial head was `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`. A concurrent main c
 
 ## Current bottleneck and next action
 
-The simplest current is now **SFC20** on the original common even law, with a genuine logarithmic folded stop and an arbitrarily small polynomial fine floor. Its signed coefficient covariance remains unpaid. NFC31 supplies strict common-field curvature for a new observer comparison; NPT pays moving-test errors but not the main energy derivative. DQC16 and NCC19 remain distinct valid alternatives. The parallel routes require actual infinite-shell or refractory-block mismatch control, not generic marginal regularity.
+**NPR27** is now the strongest native conditional interface: the original common law, a positive power reservoir, a retained deformed Brier square that pays the genuine copy, and fully paid initial/fine/true-box faces. Its signed coefficient covariance remains unpaid. Use the actual selector and native material-bit work without spending the retained square or curvature twice. SFC20, DQC16 and NCC19 remain distinct alternatives. The occupation route still lacks physical-time concentration control; primitive and time-erased results do not supply it.
 
 ## Second milestone: common-law current and actual entropy
 
@@ -72,21 +72,97 @@ The third milestone was verified published as `60a7302f61dc1570fd6fde656a0f3532b
 | KWC31 | [Vector weak-endpoint failure](notes/alternative_projected_vector_weak_endpoint_counterexample.md) | [Independent audit](audits/communication_audit_projected_vector_weak_endpoint.md), NO_GAP_FOUND | Generic source only; actual kinetic source restrictions absent |
 | FVK31 | [Bounded-marginal free-fan refinement](notes/alternative_velocity_marginal_endpoint_counterexample.md) | [Independent audit](audits/communication_audit_velocity_marginal_endpoint.md), NO_GAP_FOUND | Exact free transport, but not the original full jump equation |
 
+## Fifth milestone: the power-reservoir current and actual occupation refinements
+
+The fourth milestone was verified published as `72cfb2ba7a7ebebd215f16301abc33e4f203478b`. This update records work through **18:11:06 UTC**, 2 hours 51 minutes 15 seconds into the fixed window. Research continues.
+
+| Claim | Source | Review and exact scope | Remaining obligation |
+|---|---|---|---|
+| NPR31 v2 | [Power-reservoir shared current](notes/native_power_reservoir_shared_brier_current.md) | [Independent](audits/alternative_audit_native_power_reservoir_shared_current.md) and [root](audits/root_audit_power_reservoir_shared_brier_current.md) audits, NO_GAP_FOUND | **NPR27** signed covariance against the specific retained square/native source; all faces paid |
+| NLG31 | [Complete logarithmic-receiver score](notes/native_logarithmic_receiver_full_source_score.md) | [Root audit](audits/root_audit_logarithmic_receiver_full_source_score.md), NO_GAP_FOUND | Explicit source-height clock is still critical |
+| NSG31 | [Super-Gaussian ordinary clock](notes/native_supergaussian_near_cap_clock.md) | [Root audit](audits/root_audit_supergaussian_near_cap_clock.md), NO_GAP_FOUND | Finite gamma for sigma>1; gamma<1 not proved |
+| NHP31 | [Fixed-profile high-power obstruction](notes/native_fixed_profile_high_power_clock_obstruction.md) | [Root audit](audits/root_audit_fixed_profile_high_power_clock.md), NO_GAP_FOUND | Only separate sourcewise minimization at fixed shape/slack |
+| NSD31 | [Numerical diagnostic record](notes/native_supergaussian_clock_diagnostic_record.md) | Reproducible scripts/data; no certified bound | Invalid v1 mixture feasibility and v2 placeholder output preserved and rejected |
+| SOP31 v3 | [Scalar moment primitives](notes/alternative_scalar_occupation_primitives_full_tail.md) | [Independent audit](audits/communication_audit_scalar_occupation_primitives.md), NO_GAP_FOUND | New translation/Besov and full-inner-tail TV; inherited refresh/density explicitly credited |
+| AIR31 v2 | [Arbitrary-outer independent-inner comparison](notes/alternative_arbitrary_outer_inner_refresh_approximation.md) | [Root audit](audits/root_audit_arbitrary_outer_inner_refresh.md), NO_GAP_FOUND | Original outer history/same stop retained; common state row and native fidelity not transferred |
+| SCV31 v3 | [Spatial-clock conditional velocity energy](notes/alternative_spatial_clock_conditional_velocity_energy.md) | [Independent audit](audits/communication_audit_spatial_clock_conditional_velocity_energy.md), NO_GAP_FOUND | Borel b(x), averaged time-erased phase energy; general b(t,x) remains open |
+| BPF31 v3 | [Brownian proximal feedback jump](notes/communication_brownian_proximal_feedback_parameter_jump.md) | [Independent audit](audits/alternative_audit_brownian_proximal_feedback_jump.md), NO_GAP_FOUND | Generic one-sided source interface; complementary native field absent |
+| TCS31 v2 | [Singular transverse crossing times](notes/communication_singular_transverse_crossing_times.md) | [Independent audit](audits/alternative_audit_singular_transverse_crossing_times.md), NO_GAP_FOUND | Actual fixed-contrast row, but no classical native target counterexample |
+
+The new spatial-clock identifier is **SCV31**; its earlier draft identifier SCE31 collided with the distinct same-source coefficient-energy result above. Exact older versions remain preserved. Numerical outputs never serve as theorem certificates.
+
 ## Source and audit hashes at this milestone
 
-Hashes identify exact reviewed versions or explicitly pending drafts. Written
-NO_GAP_FOUND reviews do not constitute formal verification or a target certificate.
+Hashes identify exact reviewed versions or explicitly scoped written/diagnostic work. Written NO_GAP_FOUND reviews are not formal verification or target certificates.
 
+- [audits/alternative_audit_brownian_proximal_feedback_jump.md](audits/alternative_audit_brownian_proximal_feedback_jump.md) — `ed0a92b71fb9812ed6864f39dcf9c65e7729b84c`
+- [audits/alternative_audit_compensator_clock_forward_entropy.md](audits/alternative_audit_compensator_clock_forward_entropy.md) — `0fc5416910f5f0cd006090217155466e47ec3813`
+- [audits/alternative_audit_complete_match_logarithmic_ledger_v2.md](audits/alternative_audit_complete_match_logarithmic_ledger_v2.md) — `eee22c6e16c3e5310ac11e1ebbc81f8a6cd0e875`
+- [audits/alternative_audit_direct_doob_tempered_current.md](audits/alternative_audit_direct_doob_tempered_current.md) — `2f55bdc63f980d12237337f81b8e7a22693a057c`
+- [audits/alternative_audit_full_tail_lag_minorant.md](audits/alternative_audit_full_tail_lag_minorant.md) — `6ba91a32f3f5abf1a82f31e18aa2a5441f043086`
+- [audits/alternative_audit_geometric_clock_lag_moments.md](audits/alternative_audit_geometric_clock_lag_moments.md) — `ac21fd406d9bd384528320e0169ee9681dfd880c`
+- [audits/alternative_audit_geometric_clock_lyapunov_retry.md](audits/alternative_audit_geometric_clock_lyapunov_retry.md) — `8152156c9943b9117fa614ab60838d5c23bf95d3`
+- [audits/alternative_audit_native_lipschitz_fiber_curves.md](audits/alternative_audit_native_lipschitz_fiber_curves.md) — `c3e9a1a65168411594b399631de048ba095a0c8f`
+- [audits/alternative_audit_native_power_reservoir_shared_current.md](audits/alternative_audit_native_power_reservoir_shared_current.md) — `c0d8d9235886e69cb1cc334d7344cb06ffc09123`
+- [audits/alternative_audit_shared_receiver_fenchel_jensen.md](audits/alternative_audit_shared_receiver_fenchel_jensen.md) — `6b0bc8477b39783f95dc9940d38e4338d66c7523`
+- [audits/alternative_audit_singular_transverse_crossing_flux.md](audits/alternative_audit_singular_transverse_crossing_flux.md) — `a7a96c3c7c272e7958a778134bf91f0be5eaeb83`
+- [audits/alternative_audit_singular_transverse_crossing_times.md](audits/alternative_audit_singular_transverse_crossing_times.md) — `f74305669530cbd73afc1109a02a4dc908cc541d`
+- [audits/alternative_audit_stopped_fold_original_current.md](audits/alternative_audit_stopped_fold_original_current.md) — `0e9cea437f03119f0982f5a47deebf09cab087e1`
+- [audits/alternative_audit_tempered_common_brier_current.md](audits/alternative_audit_tempered_common_brier_current.md) — `3f6469981b31592feca3fc59ef8de32a3c985640`
+- [audits/alternative_audit_transverse_crossing_focus.md](audits/alternative_audit_transverse_crossing_focus.md) — `b7500450ec3749b0ef5ab50c846c82b16a485d23`
+- [audits/alternative_audit_truncated_exponential_full_mark_v2.md](audits/alternative_audit_truncated_exponential_full_mark_v2.md) — `a70bc0385d1a1b4d87f81e4d290ecd9f6ec606d7`
+- [audits/communication_audit_all_dimensional_velocity_moment_response.md](audits/communication_audit_all_dimensional_velocity_moment_response.md) — `204361b36f9570e589df1bf2d5875e8dd5f20dc5`
+- [audits/communication_audit_full_tail_receipt_time_intervals.md](audits/communication_audit_full_tail_receipt_time_intervals.md) — `c70085b33646e9bbebe2f0067135a59eee1b3278`
+- [audits/communication_audit_projected_vector_weak_endpoint.md](audits/communication_audit_projected_vector_weak_endpoint.md) — `3ebbe0dbdff62cbd652e520d02617b73367382c6`
+- [audits/communication_audit_scalar_occupation_primitives.md](audits/communication_audit_scalar_occupation_primitives.md) — `1a9ecbb7d12c64e322b86cc3394d172a4269827f`
+- [audits/communication_audit_spatial_clock_conditional_velocity_energy.md](audits/communication_audit_spatial_clock_conditional_velocity_energy.md) — `3777d0cb84c47494fb8c187872aaf7e5d9a05f9b`
+- [audits/communication_audit_true_short_age_total_variation.md](audits/communication_audit_true_short_age_total_variation.md) — `32a6dca6d32d8963c697f65a404da740d41fd07e`
+- [audits/communication_audit_velocity_marginal_endpoint.md](audits/communication_audit_velocity_marginal_endpoint.md) — `9b749163a3aef1a3e70261395fedb03a51c86adc`
+- [audits/communication_audit_velocity_moment_shell_operator.md](audits/communication_audit_velocity_moment_shell_operator.md) — `784d6e62d7a968627c433a5882af18207c1db956`
+- [audits/native_audit_bounded_common_doob_law.md](audits/native_audit_bounded_common_doob_law.md) — `48076fef6b1af61a1f5e0c1b47930e051668c79c`
+- [audits/native_audit_common_fold_bounded_exponential.md](audits/native_audit_common_fold_bounded_exponential.md) — `b4df9a238e781eeabe75caded527fa910d27fd3b`
+- [audits/native_audit_growing_power_faces.md](audits/native_audit_growing_power_faces.md) — `bc26dc8cc023f789a60e3ea346dfc9097ceca8df`
+- [audits/native_audit_source_weighted_coefficient_energy.md](audits/native_audit_source_weighted_coefficient_energy.md) — `07ed44f88177ff2b2ceb56d790d867a35f237e26`
+- [audits/root_audit_actual_covariance_plane_oscillations.md](audits/root_audit_actual_covariance_plane_oscillations.md) — `b40b24ac53c39d0cf526451580eec7de3ecdafa1`
+- [audits/root_audit_arbitrary_outer_inner_refresh.md](audits/root_audit_arbitrary_outer_inner_refresh.md) — `dd420af2893937574fc34ffcabf4d1e6478d0125`
+- [audits/root_audit_averaged_plane_refractory_ledger.md](audits/root_audit_averaged_plane_refractory_ledger.md) — `a764ebdb72f72911ec4f052046447a92ece61467`
+- [audits/root_audit_common_fold_strict_curvature.md](audits/root_audit_common_fold_strict_curvature.md) — `d4a0ebc8f1b84ad955f2840d9d3daa0eea5940ef`
+- [audits/root_audit_doob_native_drift_transfer.md](audits/root_audit_doob_native_drift_transfer.md) — `e832c6bf03e4c2c582b9ba319c1bd497bbabf121`
+- [audits/root_audit_fixed_profile_high_power_clock.md](audits/root_audit_fixed_profile_high_power_clock.md) — `8b9c7cf9bcea32d980e456cd0e337ba10931e51d`
+- [audits/root_audit_geometric_clock_retry_and_scope.md](audits/root_audit_geometric_clock_retry_and_scope.md) — `f84508b82d5efa2e373745d9ac03700cac637419`
+- [audits/root_audit_logarithmic_receiver_full_source_score.md](audits/root_audit_logarithmic_receiver_full_source_score.md) — `aa2a7163a0fa9fb021163bd23a744e13c1bffe8d`
+- [audits/root_audit_nonnegative_barrier_exponential_ledger.md](audits/root_audit_nonnegative_barrier_exponential_ledger.md) — `004816b9cf6b49f149c700a928bbf26160811246`
+- [audits/root_audit_posterior_covariance_material_test.md](audits/root_audit_posterior_covariance_material_test.md) — `5ad48c9200585aee036ade45ad27b8b7cb4dc0e4`
+- [audits/root_audit_power_law_fine_floor.md](audits/root_audit_power_law_fine_floor.md) — `0691c01e78770efcec788238c4b6cc493f96786e`
+- [audits/root_audit_power_reservoir_shared_brier_current.md](audits/root_audit_power_reservoir_shared_brier_current.md) — `7dcbd2394fd412893f7cb21175ee10424fe078f9`
+- [audits/root_audit_singular_beam_calibrations.md](audits/root_audit_singular_beam_calibrations.md) — `dc8e20619d17c4caff351dbc1b6491b747e8d78d`
+- [audits/root_audit_small_amplitude_selector.md](audits/root_audit_small_amplitude_selector.md) — `5ed8f2fe6a795cbb00c1e77d179f12d212c75da9`
+- [audits/root_audit_supergaussian_near_cap_clock.md](audits/root_audit_supergaussian_near_cap_clock.md) — `89d2a52823b88fe55c8dba7410fa318605e68dc0`
+- [audits/root_audit_tempered_common_current.md](audits/root_audit_tempered_common_current.md) — `2899bb3aa01e5cc2b2666251e5bcb552bca5a368`
+- [audits/root_audit_velocity_moment_response.md](audits/root_audit_velocity_moment_response.md) — `945561997107cee86ed9a4b8f630f4552d5d82ea`
+- [audits/root_audit_weighted_brier_compatible_current.md](audits/root_audit_weighted_brier_compatible_current.md) — `3144867a84226fb4c8fc698ab0b04caf22261843`
+- [computations/native_supergaussian_clock_probe.json](computations/native_supergaussian_clock_probe.json) — `35edce63d64e01e6e24e8c0ab48dba14e334d6b1`
+- [computations/native_supergaussian_clock_probe.py](computations/native_supergaussian_clock_probe.py) — `18825c8d38627a1bab02d777a7084ee7c58b7d87`
+- [computations/native_supergaussian_mixture_probe.json](computations/native_supergaussian_mixture_probe.json) — `d0c640e9e11adb6a481ae5616d3706f7b1228ba2`
+- [computations/native_supergaussian_mixture_probe.py](computations/native_supergaussian_mixture_probe.py) — `31e84dd0e91e8e16360804870eac654a5a139432`
+- [computations/native_supergaussian_power_probe.json](computations/native_supergaussian_power_probe.json) — `06df847517ef9a42d03824b1b53cab6f3104fe02`
+- [computations/native_supergaussian_power_probe.py](computations/native_supergaussian_power_probe.py) — `2b95e4446d9b4a2aa4966a6cd92d080a74d8bd37`
+- [computations/native_supergaussian_zero_cross_probe.json](computations/native_supergaussian_zero_cross_probe.json) — `b62193583b989d7c13f85e8081a6eb67a5f4e514`
+- [computations/native_supergaussian_zero_cross_probe.py](computations/native_supergaussian_zero_cross_probe.py) — `b6fec9b8c297dd13e705553b2ca6702f0640511d`
 - [notes/alternative_actual_covariance_plane_oscillations.md](notes/alternative_actual_covariance_plane_oscillations.md) — `8c0a384e1fe653f3657c015182a07248aad782db`
 - [notes/alternative_all_dimensional_velocity_moment_response.md](notes/alternative_all_dimensional_velocity_moment_response.md) — `72a6b97900fd1a065977e2107f039cd38cc7e7b6`
+- [notes/alternative_arbitrary_outer_inner_refresh_approximation.md](notes/alternative_arbitrary_outer_inner_refresh_approximation.md) — `ced193e256ef08c074835bb9ad3253448bb1ad6a`
 - [notes/alternative_divergence_free_singular_beams.md](notes/alternative_divergence_free_singular_beams.md) — `b28af22df7099b0ba911d68647f1c0531763a72f`
 - [notes/alternative_full_tail_receipt_time_intervals.md](notes/alternative_full_tail_receipt_time_intervals.md) — `22aada2c303a7074e1aeb9b0e5f94672b5f83172`
 - [notes/alternative_multiscale_shared_source_entropy.md](notes/alternative_multiscale_shared_source_entropy.md) — `16f194d91993101bbd13563a888afcb3fb41c2d1`
 - [notes/alternative_projected_vector_weak_endpoint_counterexample.md](notes/alternative_projected_vector_weak_endpoint_counterexample.md) — `3bb57be01bfb16048926639263453e406d6a7121`
+- [notes/alternative_scalar_occupation_primitives_full_tail.md](notes/alternative_scalar_occupation_primitives_full_tail.md) — `854c4e42b4e2fb1e5de1c2acfbffe1fd572a92c3`
 - [notes/alternative_smooth_entrance_small_drift_beams.md](notes/alternative_smooth_entrance_small_drift_beams.md) — `5e99d8a33921f9b585fc29dd3ae88589c745a365`
+- [notes/alternative_spatial_clock_conditional_velocity_energy.md](notes/alternative_spatial_clock_conditional_velocity_energy.md) — `0ba8c16d1bab6d95ce97c156c8d8a0efb0d0d6bb`
 - [notes/alternative_velocity_marginal_endpoint_counterexample.md](notes/alternative_velocity_marginal_endpoint_counterexample.md) — `9682b58c2b28279eb5a478b70cda357ca2b556e7`
 - [notes/alternative_velocity_moment_shell_response.md](notes/alternative_velocity_moment_shell_response.md) — `2bf7abb926820e40dbe04412ee5fe4e3ce945a88`
 - [notes/communication_averaged_plane_variation_refractory_ledger.md](notes/communication_averaged_plane_variation_refractory_ledger.md) — `e5deeeb8f281eba1615489008e3fe0462ca2122b`
+- [notes/communication_brownian_proximal_feedback_parameter_jump.md](notes/communication_brownian_proximal_feedback_parameter_jump.md) — `61d7cd74763a7cad02ebc896b4ed8b8d2f617fb8`
 - [notes/communication_complete_match_logarithmic_ledger.md](notes/communication_complete_match_logarithmic_ledger.md) — `794a3c983baa85e13552cd3e61f5c0104e62ee7e`
 - [notes/communication_complete_match_logarithmic_ledger_v2.md](notes/communication_complete_match_logarithmic_ledger_v2.md) — `8ddf0b41071b4d007790f510596351a71de656d1`
 - [notes/communication_full_tail_lag_minorant.md](notes/communication_full_tail_lag_minorant.md) — `cdfb1cfe575b51a297e2842734fbb6f6020c8980`
@@ -94,14 +170,20 @@ NO_GAP_FOUND reviews do not constitute formal verification or a target certifica
 - [notes/communication_geometric_clock_lyapunov_retry.md](notes/communication_geometric_clock_lyapunov_retry.md) — `8de2b9001d96e8e82d6328403cdba1079d772ecd`
 - [notes/communication_native_lipschitz_fiber_curves.md](notes/communication_native_lipschitz_fiber_curves.md) — `bc137c1267b37d7832845475b10e794c115a5cec`
 - [notes/communication_singular_transverse_crossing_flux.md](notes/communication_singular_transverse_crossing_flux.md) — `75d6a6af54c88be020b046ddbe47b5825607b126`
+- [notes/communication_singular_transverse_crossing_times.md](notes/communication_singular_transverse_crossing_times.md) — `d50046ea64d7bc0a0215c92f3780d1c4554818f6`
 - [notes/communication_transverse_crossing_focus.md](notes/communication_transverse_crossing_focus.md) — `8c0a78c7f2c8aadba16beb878be3a01b1be78347`
 - [notes/native_common_fold_strict_curvature_near_cap.md](notes/native_common_fold_strict_curvature_near_cap.md) — `56d129073524b79e267918b34ce2af341689fe97`
 - [notes/native_doob_clipped_drift_and_bracket_transfer.md](notes/native_doob_clipped_drift_and_bracket_transfer.md) — `d1c353c52cdd3d31b3d178b70bc654b97038c5ce`
+- [notes/native_fixed_profile_high_power_clock_obstruction.md](notes/native_fixed_profile_high_power_clock_obstruction.md) — `84d21297422aea14c95130d3bc3b3b9f8bd3bbb9`
+- [notes/native_logarithmic_receiver_full_source_score.md](notes/native_logarithmic_receiver_full_source_score.md) — `081592e541b4c937c4023bae92010bd1c17f4404`
 - [notes/native_nonnegative_barrier_exponential_ledger.md](notes/native_nonnegative_barrier_exponential_ledger.md) — `44420c59906d769e7c42df891bcd838bf6ba6009`
 - [notes/native_posterior_covariance_and_material_test_control.md](notes/native_posterior_covariance_and_material_test_control.md) — `63dad1856cec0e5bc8ef8281d73c9754c26355cf`
 - [notes/native_power_law_fine_floor.md](notes/native_power_law_fine_floor.md) — `d44cd255e1b42db325046ea44cac471035b684b2`
+- [notes/native_power_reservoir_shared_brier_current.md](notes/native_power_reservoir_shared_brier_current.md) — `6701e4b48e0e6bda299adf99c30bd9d35faebad4`
 - [notes/native_selector_small_amplitude_conditional_contrast.md](notes/native_selector_small_amplitude_conditional_contrast.md) — `39ae1b235c0ea72cb27f4847828fd749e0ef315d`
 - [notes/native_stable_observation_fine_face_and_clock_limit.md](notes/native_stable_observation_fine_face_and_clock_limit.md) — `a1c2e8e5d8908d5d925dcc3d518297cc7b6c9b6e`
+- [notes/native_supergaussian_clock_diagnostic_record.md](notes/native_supergaussian_clock_diagnostic_record.md) — `dbadcb07c484cfd82b5e0234f0c61e3a458d37e5`
+- [notes/native_supergaussian_near_cap_clock.md](notes/native_supergaussian_near_cap_clock.md) — `5d8a6aeeaa2817bcc368e81c5416fb669339b3a2`
 - [notes/native_tempered_brier_cross_entropy_current.md](notes/native_tempered_brier_cross_entropy_current.md) — `fe1416b5a55596e687969b27c7a6159c5e568210`
 - [notes/native_truncated_exponential_full_mark_ledger.md](notes/native_truncated_exponential_full_mark_ledger.md) — `e8a992132cb017d23a6b8964dc206e2e3069eff5`
 - [notes/native_weighted_brier_compatible_exponential_current.md](notes/native_weighted_brier_compatible_exponential_current.md) — `56e5a7abd02430d8fe7b1b2e9c7132370c17b117`
@@ -112,43 +194,25 @@ NO_GAP_FOUND reviews do not constitute formal verification or a target certifica
 - [notes/root_shared_receiver_fenchel_jensen_decomposition.md](notes/root_shared_receiver_fenchel_jensen_decomposition.md) — `d5296d9044b43a88d21bf6321aec3f7378963195`
 - [notes/root_source_weighted_coefficient_energy.md](notes/root_source_weighted_coefficient_energy.md) — `d79e7a08f0a453dcaf0d99c7ff1513bb1598351b`
 - [notes/root_stopped_fold_original_law_brier_current.md](notes/root_stopped_fold_original_law_brier_current.md) — `fd11b574902e2ad5e14f024ed8f0aa09d5845363`
-- [audits/alternative_audit_compensator_clock_forward_entropy.md](audits/alternative_audit_compensator_clock_forward_entropy.md) — `0fc5416910f5f0cd006090217155466e47ec3813`
-- [audits/alternative_audit_complete_match_logarithmic_ledger_v2.md](audits/alternative_audit_complete_match_logarithmic_ledger_v2.md) — `eee22c6e16c3e5310ac11e1ebbc81f8a6cd0e875`
-- [audits/alternative_audit_direct_doob_tempered_current.md](audits/alternative_audit_direct_doob_tempered_current.md) — `2f55bdc63f980d12237337f81b8e7a22693a057c`
-- [audits/alternative_audit_full_tail_lag_minorant.md](audits/alternative_audit_full_tail_lag_minorant.md) — `6ba91a32f3f5abf1a82f31e18aa2a5441f043086`
-- [audits/alternative_audit_geometric_clock_lag_moments.md](audits/alternative_audit_geometric_clock_lag_moments.md) — `ac21fd406d9bd384528320e0169ee9681dfd880c`
-- [audits/alternative_audit_geometric_clock_lyapunov_retry.md](audits/alternative_audit_geometric_clock_lyapunov_retry.md) — `8152156c9943b9117fa614ab60838d5c23bf95d3`
-- [audits/alternative_audit_native_lipschitz_fiber_curves.md](audits/alternative_audit_native_lipschitz_fiber_curves.md) — `c3e9a1a65168411594b399631de048ba095a0c8f`
-- [audits/alternative_audit_shared_receiver_fenchel_jensen.md](audits/alternative_audit_shared_receiver_fenchel_jensen.md) — `6b0bc8477b39783f95dc9940d38e4338d66c7523`
-- [audits/alternative_audit_singular_transverse_crossing_flux.md](audits/alternative_audit_singular_transverse_crossing_flux.md) — `a7a96c3c7c272e7958a778134bf91f0be5eaeb83`
-- [audits/alternative_audit_stopped_fold_original_current.md](audits/alternative_audit_stopped_fold_original_current.md) — `0e9cea437f03119f0982f5a47deebf09cab087e1`
-- [audits/alternative_audit_tempered_common_brier_current.md](audits/alternative_audit_tempered_common_brier_current.md) — `3f6469981b31592feca3fc59ef8de32a3c985640`
-- [audits/alternative_audit_transverse_crossing_focus.md](audits/alternative_audit_transverse_crossing_focus.md) — `b7500450ec3749b0ef5ab50c846c82b16a485d23`
-- [audits/alternative_audit_truncated_exponential_full_mark_v2.md](audits/alternative_audit_truncated_exponential_full_mark_v2.md) — `a70bc0385d1a1b4d87f81e4d290ecd9f6ec606d7`
-- [audits/communication_audit_all_dimensional_velocity_moment_response.md](audits/communication_audit_all_dimensional_velocity_moment_response.md) — `204361b36f9570e589df1bf2d5875e8dd5f20dc5`
-- [audits/communication_audit_full_tail_receipt_time_intervals.md](audits/communication_audit_full_tail_receipt_time_intervals.md) — `c70085b33646e9bbebe2f0067135a59eee1b3278`
-- [audits/communication_audit_projected_vector_weak_endpoint.md](audits/communication_audit_projected_vector_weak_endpoint.md) — `3ebbe0dbdff62cbd652e520d02617b73367382c6`
-- [audits/communication_audit_true_short_age_total_variation.md](audits/communication_audit_true_short_age_total_variation.md) — `32a6dca6d32d8963c697f65a404da740d41fd07e`
-- [audits/communication_audit_velocity_marginal_endpoint.md](audits/communication_audit_velocity_marginal_endpoint.md) — `9b749163a3aef1a3e70261395fedb03a51c86adc`
-- [audits/communication_audit_velocity_moment_shell_operator.md](audits/communication_audit_velocity_moment_shell_operator.md) — `784d6e62d7a968627c433a5882af18207c1db956`
-- [audits/native_audit_bounded_common_doob_law.md](audits/native_audit_bounded_common_doob_law.md) — `48076fef6b1af61a1f5e0c1b47930e051668c79c`
-- [audits/native_audit_common_fold_bounded_exponential.md](audits/native_audit_common_fold_bounded_exponential.md) — `b4df9a238e781eeabe75caded527fa910d27fd3b`
-- [audits/native_audit_growing_power_faces.md](audits/native_audit_growing_power_faces.md) — `bc26dc8cc023f789a60e3ea346dfc9097ceca8df`
-- [audits/native_audit_source_weighted_coefficient_energy.md](audits/native_audit_source_weighted_coefficient_energy.md) — `07ed44f88177ff2b2ceb56d790d867a35f237e26`
-- [audits/root_audit_actual_covariance_plane_oscillations.md](audits/root_audit_actual_covariance_plane_oscillations.md) — `b40b24ac53c39d0cf526451580eec7de3ecdafa1`
-- [audits/root_audit_averaged_plane_refractory_ledger.md](audits/root_audit_averaged_plane_refractory_ledger.md) — `a764ebdb72f72911ec4f052046447a92ece61467`
-- [audits/root_audit_common_fold_strict_curvature.md](audits/root_audit_common_fold_strict_curvature.md) — `d4a0ebc8f1b84ad955f2840d9d3daa0eea5940ef`
-- [audits/root_audit_doob_native_drift_transfer.md](audits/root_audit_doob_native_drift_transfer.md) — `e832c6bf03e4c2c582b9ba319c1bd497bbabf121`
-- [audits/root_audit_geometric_clock_retry_and_scope.md](audits/root_audit_geometric_clock_retry_and_scope.md) — `f84508b82d5efa2e373745d9ac03700cac637419`
-- [audits/root_audit_nonnegative_barrier_exponential_ledger.md](audits/root_audit_nonnegative_barrier_exponential_ledger.md) — `004816b9cf6b49f149c700a928bbf26160811246`
-- [audits/root_audit_posterior_covariance_material_test.md](audits/root_audit_posterior_covariance_material_test.md) — `5ad48c9200585aee036ade45ad27b8b7cb4dc0e4`
-- [audits/root_audit_power_law_fine_floor.md](audits/root_audit_power_law_fine_floor.md) — `0691c01e78770efcec788238c4b6cc493f96786e`
-- [audits/root_audit_singular_beam_calibrations.md](audits/root_audit_singular_beam_calibrations.md) — `dc8e20619d17c4caff351dbc1b6491b747e8d78d`
-- [audits/root_audit_small_amplitude_selector.md](audits/root_audit_small_amplitude_selector.md) — `5ed8f2fe6a795cbb00c1e77d179f12d212c75da9`
-- [audits/root_audit_tempered_common_current.md](audits/root_audit_tempered_common_current.md) — `2899bb3aa01e5cc2b2666251e5bcb552bca5a368`
-- [audits/root_audit_velocity_moment_response.md](audits/root_audit_velocity_moment_response.md) — `945561997107cee86ed9a4b8f630f4552d5d82ea`
-- [audits/root_audit_weighted_brier_compatible_current.md](audits/root_audit_weighted_brier_compatible_current.md) — `3144867a84226fb4c8fc698ab0b04caf22261843`
+- [versions/alternative_arbitrary_outer_inner_refresh_approximation_v1.md](versions/alternative_arbitrary_outer_inner_refresh_approximation_v1.md) — `4c61803e18b0e9631664db14fc28221eebd86313`
+- [versions/alternative_audit_singular_transverse_crossing_times_v1.md](versions/alternative_audit_singular_transverse_crossing_times_v1.md) — `0bdbfe3b723394307b0e91a6ae19213ca6d14acd`
+- [versions/alternative_scalar_occupation_primitives_full_tail_v1.md](versions/alternative_scalar_occupation_primitives_full_tail_v1.md) — `9975e5026ae4fc3a438d0ea0140becbee37f67f2`
+- [versions/alternative_scalar_occupation_primitives_full_tail_v2.md](versions/alternative_scalar_occupation_primitives_full_tail_v2.md) — `ad2bd7b215a66271f5cb93e1a6cbe6d97defc876`
+- [versions/alternative_spatial_clock_conditional_velocity_energy_v1.md](versions/alternative_spatial_clock_conditional_velocity_energy_v1.md) — `d79d6b62346a62c43cefd7a7630512b4d7a01ad0`
+- [versions/alternative_spatial_clock_conditional_velocity_energy_v2.md](versions/alternative_spatial_clock_conditional_velocity_energy_v2.md) — `e7cd74b2517cfe11d2d874a0e88598fc2b37e7ec`
+- [versions/communication_audit_spatial_clock_conditional_velocity_energy_v1.md](versions/communication_audit_spatial_clock_conditional_velocity_energy_v1.md) — `486c590ffbb1717e3a6b3c901f1a034854a332c9`
+- [versions/communication_brownian_proximal_feedback_parameter_jump_v1.md](versions/communication_brownian_proximal_feedback_parameter_jump_v1.md) — `a937e634ad8b82065cf6646a1f125b9348d35c75`
+- [versions/communication_brownian_proximal_feedback_parameter_jump_v2.md](versions/communication_brownian_proximal_feedback_parameter_jump_v2.md) — `841f71f1ffca629c14aae2957f7886194394f312`
+- [versions/communication_singular_transverse_crossing_times_v1.md](versions/communication_singular_transverse_crossing_times_v1.md) — `7f2a9dfd13b21a6fe7b9cc474b0b7ceca1974c8a`
+- [versions/native_power_reservoir_shared_brier_current_v1.md](versions/native_power_reservoir_shared_brier_current_v1.md) — `d27fffd2d0604a5d9e4f087ebf9c39338475d78c`
+- [versions/native_supergaussian_clock_probe_v1.json](versions/native_supergaussian_clock_probe_v1.json) — `274bfee95ec58597a96ec56ef84dba56ec791b72`
+- [versions/native_supergaussian_clock_probe_v1.py](versions/native_supergaussian_clock_probe_v1.py) — `49d06f274e0bb203ea16bb4c4865847d17597416`
+- [versions/native_supergaussian_mixture_probe_v1.json](versions/native_supergaussian_mixture_probe_v1.json) — `3b9b072fd8180f065d81de9888966e8dcf13b286`
+- [versions/native_supergaussian_mixture_probe_v1.py](versions/native_supergaussian_mixture_probe_v1.py) — `8b09ed95ca7485a70564612354488bda4dfc1aa6`
+- [versions/native_supergaussian_mixture_probe_v2.json](versions/native_supergaussian_mixture_probe_v2.json) — `4ab2e5db0f1bc49b49e9da0f38ec777b1ecf052f`
+- [versions/native_supergaussian_mixture_probe_v2.py](versions/native_supergaussian_mixture_probe_v2.py) — `14deaab2b47c5757d19c741850e26ed65958dce4`
 - [versions/native_truncated_exponential_full_mark_ledger_v1.md](versions/native_truncated_exponential_full_mark_ledger_v1.md) — `c81f473ef73fdc0ac9e30899a39b644d8f503a8e`
+- [versions/root_audit_arbitrary_outer_inner_refresh_v1.md](versions/root_audit_arbitrary_outer_inner_refresh_v1.md) — `37651b976e6ad1be1c31c58367f0dcd8d08f6855`
 - [versions/root_stopped_fold_original_law_brier_current_v1.md](versions/root_stopped_fold_original_law_brier_current_v1.md) — `24bd3f7d59611b6ee95cb570e597268a128a5a6a`
 
 Original and concurrent navigation snapshots remain in [inherited](inherited/).
