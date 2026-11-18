@@ -1,3 +1,20 @@
+# Second afternoon milestone: all-order preparation and a native powered-loss reduction
+
+The unrestricted target is **UNRESOLVED**. This eight-hour research window remains active until **2026-11-18 22:15:50 UTC**. The exact target is unchanged. The complete source and review map is the [afternoon index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md).
+
+- **BCP30, CHECKED:** a universal integrable forecast barrier proves two-scale spatial concentration and positive Riesz potential bounds for genuine first-tag cohorts at every fixed tuple. Independent root and communication reviews found no gap. It gives no density or common-time meet.
+- **RSC30 v3, CHECKED:** accepted support cancels from the exact stopped-law ledger. Unmatched support excess has a uniform small-mass bound. **DRS30** adds the sharper two-scale survivor potential and a real scalar retry rate; the certified short-window supply does not yield near-complete matching.
+- **PFE30 v2, CHECKED reduction:** high-contrast focusing can make a genuine prepared cohort's ordinary-time energy infinite above the multidimensional projection threshold. Large retained components and native sharp-field constraints remain possible.
+- **FNH30, CHECKED under declared premises:** power-hinge Fenchel algebra retains the full original receiver and material tangent; the fast-plus-polynomial mixture admits a uniform complete stable-mark bound. Its auxiliary dilation is unpaid.
+- **FGH30, CONDITIONAL, audit in progress:** specialization to the actual RHI nonnegative linear hinge supplies a proposed legal growing-power face/source/true-exit schedule and isolates the signed native dilation-reserve criterion FGH26. That criterion is unproved.
+- **TVC30 v2, audit pending:** genuine fixed-mass first tags can have vanishing birth-time lag while their common-endpoint laws remain separated in total variation. Positive common meet is not refuted.
+- **MSR30 v2 is inherited PSH/PWI, not a new theorem:** the singular spatial-time affine-velocity support interface was independently reconstructed and reviewed. Its missing jump-to-occupation rigidity remains open.
+- **CCD30 remains conditional:** actual scalar spatial-time \(L^p,\ p>2\), or the specified critical uniform integrability is not proved.
+
+The execution filesystem disconnected around 14:38–14:39 UTC, but clock and GitHub research/publication continued. Reconstructed note versions explicitly preserve their provenance. No final execution boundary has occurred.
+
+## Earlier afternoon milestone, retained verbatim
+
 # Afternoon continuation, 18 November 2026
 
 The exact unrestricted target remains unresolved. DCO30 proves a stronger genuine-record clock budget: the whole dyadic sum is bounded uniformly in the sharp exponent. A uniform nonsummable lower series is the new explicit open gate. [Current source index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md)

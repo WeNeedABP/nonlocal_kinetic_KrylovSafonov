@@ -1,26 +1,43 @@
 # Research checkpoint, 18 November 2026 afternoon
 
-**Target v1 remains unresolved. Research active.** New authorized eight-hour window observed at **2026-11-18 14:15:50 UTC**, fixed deadline **2026-11-18 22:15:50 UTC** (15:15:50–23:15:50 Europe/Zurich). This explicit new eight-hour budget governs the conflicting generic four-hour wording. The deadline remains fixed across resumptions of this run.
+**Target v1 remains unresolved. Research active.** The authorized new eight-hour window began at the observed clock **2026-11-18 14:15:50 UTC**, with fixed deadline **2026-11-18 22:15:50 UTC** (15:15:50–23:15:50 Europe/Zurich). The explicit eight-hour budget governs the generic four-hour wording. Do not reset this deadline on resumption.
 
-## Recovered state and current action
+## Repository and preservation state
 
-Repository `lukasniebel/nonlocal_kinetic_KrylovSafonov`, the sole connected name match and repository in the original launch; the current user supplied `kinetic_krzlovSafonov`. Branch `main`, upstream `origin/main`, verified starting head `9a9cb4ac2eaa2b0860680c54e1589aa3c5a7866d`, complete tree `fe6e455addc1f6a6a5b1d3774983b41c18676264`. No prior local work was present. Direct Git HTTPS requires unavailable CLI credentials; the authorized GitHub connector works. A local sparse working copy preserves the complete original index and verified tree objects; selected blobs are materialized on demand. Ordinary task-owned commits and non-force publication are authorized. Current edits are initially local and uncommitted.
+Repository: `lukasniebel/nonlocal_kinetic_KrylovSafonov`, the sole connected name match and the repository identified in the original launch. Branch: `main`; configured upstream: `origin/main`. Starting head: `9a9cb4ac2eaa2b0860680c54e1589aa3c5a7866d`, original complete tree `fe6e455addc1f6a6a5b1d3774983b41c18676264`. No prior local edits were present.
 
-Exact target authority: `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, matching `docs/research/TARGET.md` and the marked block retained below. Original checkpoint, README and index are preserved in `research/2026-11-18-afternoon-continuation/inherited/`.
+The first reviewed milestone was committed and pushed as `1f13b5484308417a151a2928cad77351d61a67ac`. It preserves the old checkpoint, README and SUMMARY in `research/2026-11-18-afternoon-continuation/inherited/`. The present checkpoint accompanies the next atomic non-force publication of the current notes and audits; its own commit identity is available from Git history.
 
-The proof obligation is a positive Euclidean exponent and finite uniform constant at every fixed structural tuple; a disproof must defeat every positive exponent at one fixed tuple. Keep paired principal values, increment evenness distinct from source–receiver symmetry, full exterior receiving tails, classical-solution admissibility, genuine marked laws and individual observation clocks.
+A verified sparse local checkout was created at `/workspace/scratch/a51326dfa0ef/nonlocal_kinetic_KrylovSafonov`, preserving the original complete index/tree. The execution filesystem became unavailable around 14:38–14:39 UTC. This did **not** end execution: clock, GitHub read/write and research tools remained available, and work continued through them. Unavailable local predecessor bytes are not represented as recovered: PFE30 v2 and RSC30 v3 explicitly identify their reconstruction. All current published results are attached to repository trees through the functioning connector. Ordinary task-owned commits and non-force pushes are authorized.
 
-The inherited record establishes small-order full-kernel ranges, near-order-two and small-contrast ranges; its current bottleneck is unrestricted intermediate orders. Before relying on an inherited theorem, inspect its precise proof and matching audit. The latest complete small-order proof and review are `research/2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md` and its matching audit. The present first action is to examine whether the full-intercept marked overlap can be upgraded to a common physical clock or its order-dependent forecast energy bound replaced. Parallel derivations and version-specific audits will be recorded in the afternoon directory.
+## Exact target and inherited results
 
-## Current mathematical milestone
+Authority: unchanged `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`, matching `docs/research/TARGET.md` and the full marked block below. Preserve every hypothesis and quantifier. The desired exponent is positive at **every fixed** structural tuple; a disproof must defeat **every** positive exponent at **one fixed** tuple. Increment evenness is not source–receiver symmetry. Keep paired principal values, all exterior receivers, classical admissibility, true individual clocks, and genuine-law characteristics.
 
-Observed clock: 2026-11-18 14:27:19 UTC, elapsed 00:11:29. Research remains active; the fixed deadline is unchanged.
+The inherited strongest full-class theorem covers \(\sigma=2s\le c_d(\lambda/\Lambda)^2\) in every dimension and the stronger linear-contrast small-order range in dimension one. Near-order-two and small-contrast regimes are also established. The latest small-order proof and its matching audit are linked from README and the morning source index. These restricted theorems do not cover every intermediate order.
 
-DCO30 is a new checked auxiliary theorem: for one pair of genuine marked record measures with identical full intercept/velocity labels, a finite-tree subcoupling simultaneously maximizes every nested time-cell agreement. The original two separate nonnegative marginal slacks bound the sum of these overlaps over order 1/alpha resolutions, uniformly in the sharp exponent. Source and separate root audit are linked in `research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md`. This does not establish any native lower series.
+## Current checked and conditional mathematics
 
-**Next action:** derive a uniform nonsummable lower bound for the actual nested clock overlaps of one marked experiment. Parallel tasks investigate scalar genuine-crossing trace payment and whether a large retained prepared spatial component has sufficient energy after arbitrary-row focusing. A positive full-time meet would suffice but is stronger than needed. Existing geometric power lower bounds have summable dyadic series and do not close the contradiction.
+Last recorded clock before this checkpoint: **2026-11-18 14:55:00 UTC**, elapsed **00:39:10**. Research continues within the unchanged window.
 
-The full prepared-population Riesz extension has a new high-contrast countertest under development; it is an auxiliary method obstruction, not a classical target counterexample. Root owns checkpoint/navigation/publication; three named mathematical workers are active on clock communication, scalar crossings and forecast energy. All work is stored under the afternoon directory, and inherited sources remain frozen.
+- **DCO30:** one genuine record pairing pays the whole nested dyadic clock-overlap sum. A uniform nonsummable native lower series would close the sharp-profile contradiction; no such series is yet proved.
+- **BCP30:** a universal integrable forecast barrier gives genuine broad cohorts a two-scale concentration estimate and a positive Riesz exponent at every fixed order and contrast. Two separate written reviews found no gap. In dimension one this clears the projection energy threshold, but it does not pay the original clock/slack comparison.
+- **RSC30 v3:** accepted support growth cancels exactly; only the complete actual unmatched margins remain. Their normalized support excess is uniformly integrable with a small-mass bound. Achieving sufficiently small unmatched cost at a fixed small absolute lag remains open.
+- **DRS30:** the two-scale potential has a sharper mass-sensitive bound for actual survivors, and a real scalar first-tag retry has an explicit retained mass and lag. Its certified supply loses a power of short stage duration; arbitrary repetition does not automatically close RSC.
+- **PFE30 v2:** a genuine broad first cohort can inherit infinite ordinary-time spatial energy above the needed multidimensional projection threshold at suitable fixed high contrast. The reduction was checked against complete HFP/HFL source. This blocks a whole-cohort extension, not a large-good-component or native-field estimate.
+- **FNH30:** exact full receiving-mark Fenchel algebra and a fast-plus-polynomial mixture bound are independently checked under their declared premises. The auxiliary dilation term is explicitly unresolved.
+- **FGH30:** a new conditional native specialization to the original RHI linear hinge claims growing-power moment, source, true-exit and both-face payment, leaving the signed reserve-minus-dilation integral FGH26. Independent audit is in progress; do not promote that conditional reduction to a proved theorem.
+- **TVC30 v2:** a genuine fixed-mass first-tag calibration obstructs total-variation convergence from a vanishing birth-time lag alone. Independent audit is pending. It does not rule out positive common mass.
+- **MSR30 v2:** the singular spatial-time affine-velocity theorem is a recovered PSH/PWI result, independently reconstructed and audited here. It is **not new mathematical progress**. No jump-to-occupation rigidity or density estimate has been established.
+- **CCD30:** the scalar crossing criterion still has its explicit \(L^p,\ p>2\), or critical uniform-integrability premise. That premise remains unproved.
+
+See `research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md` for precise frozen versions, audits and scope.
+
+## Next executable action and active work
+
+Root is checking the exact native faces and full-mark current against RHI/AHB and preserving each reviewed milestone. The forecast worker is deriving or countertesting FGH26 using the actual paired curvature, fold and power-Fenchel reserves. The communication worker is independently auditing FGH30 after preserving DRS/TVC. The scalar worker is checking whether any actual-law argument goes beyond the inherited PSH/PWI/NGB singular-support interface.
+
+The decisive remaining obligation is a valid native communication or signed current estimate strong enough to force the original sharp-profile contradiction. Generic phase density, future-conditioned replacement laws, uncharged receiver tails, or old local Brownian entropy formulas cannot be substituted. Continue substantive research until a complete candidate passes audit, the fixed deadline arrives, or a genuine execution boundary occurs. A context compaction is not such a boundary.
 
 ## Exact target (verbatim)
 
