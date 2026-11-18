@@ -15,9 +15,11 @@ Initial head was `b48a1cd266b85235dcc1f7f1ba929b809ab02f40`. A concurrent main c
 | FGH30 | [Inherited growing-power reduction](../2026-11-18-afternoon-continuation/notes/forecast_native_growing_power_faces_and_dilation_residual.md) | [New independent audit](audits/native_audit_growing_power_faces.md): NO_GAP_FOUND for its conditional scope | FGH26 remains open |
 | TVC30 v2 | [Inherited true short-age calibration](../2026-11-18-afternoon-continuation/notes/communication_true_short_age_total_variation_calibration.md) | [New independent audit](audits/communication_audit_true_short_age_total_variation.md): NO_GAP_FOUND | Rules out a total-variation convergence shortcut, not common meet or the target |
 
-## Current bottleneck and next action
+## Current bottleneck and next action — window closed
 
-The unrestricted target remains OPEN. **PES15/CRV11** retain the actual-history coefficient-covariance sign as the sufficient original-law entropy gate. **RAP/LAP** now provide actual full stable source laws for nonsmooth compatible envelopes, including local source regions and honest exits; **CCB/CCR** preserve original reserves and receivers through capping. **UFP31** gives a common two-field row with conditional tag retention. The next concrete task is a complete native instantiation of that common law, followed by a source-paid actual-history or simultaneous-receiving comparison. For **PRM/PRD**, the true physical lag/material transfer between different velocity carriers is unpaid. The Gaussian **SMF** common-current route separately lacks its nonunique/off-contact passage. No range of the unrestricted target was enlarged.
+The exact unrestricted target remains OPEN. The fixed 15:19:51--22:19:51 UTC research window is closed. **RAP/LAP/CCB/CCR** provide actual nonsmooth-envelope source laws and original receiver accounting at their precise bounded/capped/local scopes. **UFP31** supplies a common two-field row and conditional tag retention. For the CAPPED union use **CCF31**: preserved ORIGINAL curvature pays direct low-to-low flips; UFP's global uncapped receiver domination cannot be silently transferred to a cap.
+
+The next concrete action is the full native instantiation recorded in the checkpoint, followed by a genuine simultaneous-receiving or actual-history covariance comparison on that same common law. **PES15/CRV11** remain the open original-law signed gates. **PRM/PRD/CCR** retain the genuine physical lag and the distinction between bounded-velocity decoder records and high-speed candidates. The separate Gaussian **SMF** common-current passage still requires its nonunique/off-contact proof. No unrestricted theorem range was enlarged.
 
 ## Second milestone: common-law current and actual entropy
 
@@ -570,3 +572,12 @@ Original and concurrent navigation snapshots remain in [inherited](inherited/).
 - [versions/native_audit_common_two_envelope_label_retention_v1.md](versions/native_audit_common_two_envelope_label_retention_v1.md) — `5c0513ecb9e4f166990dfc02e857fd0214627fec`
 - [versions/native_rough_compatible_proximal_annulus_law_v1.md](versions/native_rough_compatible_proximal_annulus_law_v1.md) — `c36219c1b3a1268f013533646b0dfad25025a5e7`
 - [versions/root_common_two_envelope_label_retention_v1.md](versions/root_common_two_envelope_label_retention_v1.md) — `1f0c20074ade73e1e869712c181b5af0c9413e81`
+
+## Final boundary composition check
+
+The fifteenth milestone was verified pushed as `8a74901985d13002f5e982183f5bca55456c8caa`. The research window is closed. [CCF31](notes/alternative_capped_union_color_flip_curvature.md) has a [root audit](audits/root_audit_capped_union_color_flip_curvature.md), NO_GAP_FOUND in its stated conditional actual-law scope. Its exact low-flip charge is original paired curvature, with `g_3=1-3alpha H-omega(D_H)>0`. It does not supply a new law, automatic native source/exits, common receiving mass or a history sign.
+
+### Final exact source and audit hashes
+
+- [audits/root_audit_capped_union_color_flip_curvature.md](audits/root_audit_capped_union_color_flip_curvature.md) — `e68f91053ba3f0ef6967d5750c6028b4d23e38d1`
+- [notes/alternative_capped_union_color_flip_curvature.md](notes/alternative_capped_union_color_flip_curvature.md) — `80f5db92c2fa78b7f3865cd4917a416bec0a3982`

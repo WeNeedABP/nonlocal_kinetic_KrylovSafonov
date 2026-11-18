@@ -2,6 +2,8 @@
 
 **The unrestricted Hölder question remains open.** The problem asks for uniform interior Euclidean Hölder regularity for bounded classical solutions with an arbitrary measurable, increment-even velocity kernel comparable to the stable kernel. A disproof must exclude every positive exponent at one fixed structural tuple. [Exact original problem](docs/research/TARGET.md)
 
+**Latest window:** 18 November 2026, 15:19:51–22:19:51 UTC, now closed. The exact target remains open. The final capped-union composition uses original curvature to pay color flips; capped far receivers do not inherit the uncapped color bound. [Final checkpoint](checkpoint.md)
+
 | File | Contents |
 |---|---|
 | [Checkpoint](checkpoint.md) | Exact target, research clock and next mathematical action |

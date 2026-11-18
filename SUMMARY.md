@@ -1,5 +1,10 @@
 # Research summary
 
+## 2026-11-18 late continuation: seven-hour window CLOSED
+
+Fixed window **15:19:51--22:19:51 UTC**; final observed boundary **2026-11-18 22:19:53 UTC**, 7 hours 0 minutes 2 seconds elapsed. The unrestricted target remains OPEN and no theorem range was enlarged. The latest actual source-law and conditional color-retention results are **RAP/LAP/CCB/CCR/UFP**. Final **CCF31** corrects the capped composition: pay direct flips by ORIGINAL curvature, not by an uncapped color inequality falsely imposed on capped far receivers. Its source and root audit are saved. Positive simultaneous communication and **PES15/CRV11** remain unproved. [Final exact checkpoint](checkpoint.md) and [sources/audits](research/2026-11-18-late-continuation/SOURCE_INDEX.md). No background work continues.
+
+
 ## 2026-11-18 late continuation, fifteenth milestone and final review
 
 The exact target remains OPEN; no unrestricted theorem range or target counterexample was added. Work through **22:16:00 UTC**, 6 hours 56 minutes 9 seconds into the fixed **15:19:51--22:19:51 UTC** window, now enters final dependency/preservation review. **RAP/LAP** construct actual nonsmooth-envelope full stable source laws, with honest local exits taken after the full limit. **CCB/CCR** preserve a full original reserve through capping and pay uncapped receivers. **UFP31 v2** adds a common two-field row and conditional tag retention, paying direct jump flips by their true gap. **PRD** distinguishes raw-decoder and high-velocity receiving carriers. Actual common mass and **PES15/CRV11** remain unproved. [Exact sources, assumptions and audits](research/2026-11-18-late-continuation/SOURCE_INDEX.md).
