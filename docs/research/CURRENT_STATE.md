@@ -4,7 +4,7 @@ The exact target remains unresolved. The [current overview](../../README.md)
 and [checkpoint](../../checkpoint.md) supersede historical active-window
 text below. Current proof versions, matching reviews and open obligations
 are listed in the [dated source index](../../research/2026-11-18-morning-continuation/SOURCE_INDEX.md),
-Git blob `63d7300ea0dc59ac72e21352795ff232346f9fa8`. SFB29 improves a spatial receiving
+Git blob `70492205bc03dba1f38dce7630fbe975e797bfd3`. SFB29 improves a spatial receiving
 exponent. NPR29 and OPS29 control the original-prior entropy currents.
 UPC29 bounds the full Gaussian current with an explicit absolute error.
 

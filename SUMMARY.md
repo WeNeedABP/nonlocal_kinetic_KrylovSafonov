@@ -4,15 +4,15 @@ The exact target remains unresolved. The [current overview](README.md)
 and [checkpoint](checkpoint.md) supersede historical active-window
 text below. Current proof versions, matching reviews and open obligations
 are listed in the [dated source index](research/2026-11-18-morning-continuation/SOURCE_INDEX.md),
-Git blob `63d7300ea0dc59ac72e21352795ff232346f9fa8`. SFB29 improves a spatial receiving
+Git blob `70492205bc03dba1f38dce7630fbe975e797bfd3`. SFB29 improves a spatial receiving
 exponent. NPR29 and OPS29 control the original-prior entropy currents.
 UPC29 bounds the full Gaussian current with an explicit absolute error.
 
 | Current navigation | Git blob |
 |---|---|
-| [README.md](README.md) | `12a12e4e487822c96e301bb9a2e0d643dcdc6b69` |
-| [checkpoint.md](checkpoint.md) | `60365589909d2abf282493a9d32293326334a51f` |
-| [research/2026-11-18-morning-continuation/SOURCE_INDEX.md](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | `63d7300ea0dc59ac72e21352795ff232346f9fa8` |
+| [README.md](README.md) | `c9bc9e688e959dd94faba26722de99e39b358319` |
+| [checkpoint.md](checkpoint.md) | `c6ea54be3ef68d2584fc727bf1095f2786a4a973` |
+| [research/2026-11-18-morning-continuation/SOURCE_INDEX.md](research/2026-11-18-morning-continuation/SOURCE_INDEX.md) | `70492205bc03dba1f38dce7630fbe975e797bfd3` |
 
 ## Previous window, historical record
 

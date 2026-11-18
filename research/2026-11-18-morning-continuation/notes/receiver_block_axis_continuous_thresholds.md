@@ -1,6 +1,6 @@
 # Continuous threshold receivers for block-axis stable marks
 
-18 November 2026. Claim BAC29 v1. Written auxiliary proof. The WMT28 continuous trace now covers every order. The large actual jump trace is a separate measure.
+18 November 2026. Claim BAC29 v2. Written auxiliary proof. The WMT28 continuous trace now covers every order. The large actual jump trace is a separate measure.
 
 ## The local assertion
 
@@ -9,7 +9,7 @@ Let a càdlàg velocity `V=(V_1,...,V_k)` with blocks of dimension d have only c
     q_j(t,w) |w|^(-d-sigma) dw dt,
     0<lambda_0<=q_j<=Lambda_0,    q_j(t,w)=q_j(t,-w).
 
-Coefficients may depend on the complete past. Let `X'=V`. Suppose `f(t,X,V)` is locally C1 in (t,X), C2 in V, with continuous indicated derivatives. For `1<=sigma<2`, at first entrance into `{f>=a}` starting below a fixed level a, the probability of a hit continuous in V with `grad_V f!=0` is zero. The same holds after a stopping time. This assertion concerns the fixed classical process, with constants allowed to depend on its chart, the endpoints and k.
+Coefficients may depend on the complete past. Let `X'=V`. Suppose `f(t,X,V)` is locally C1 in (t,X), C2 in V, with continuous indicated derivatives. For `1<=sigma<2`, at first entrance into `{f>=a}` strictly before the finite horizon H, starting below a fixed level a, the probability of a hit continuous in V with `grad_V f!=0` is zero. The same holds after a stopping time. This assertion concerns the fixed classical process, with constants allowed to depend on its chart, the endpoints and k.
 
 Fix an inner compact chart with positive margin to a larger chart and to the end of the observation strip. For some block j and unit direction e, suppose
 

@@ -1,6 +1,6 @@
 # Nested native caps and the moving Shannon entropy of true receivers
 
-18 November 2026. Claim NST29 v1. An auxiliary stopped-law entropy rectangle for the sharp classical family. It preserves both time faces and retains the covariance loss; the target is unresolved.
+18 November 2026. Claim NST29 v2. An auxiliary stopped-law entropy rectangle for the sharp classical family. It preserves both time faces and retains the covariance loss; the target is unresolved.
 
 ## 1. One comparison row for an interval of amplitudes
 
@@ -24,7 +24,7 @@ At the *fixed* cap r_0 one additionally recovers the raw-bit input for this very
 
 The first inequality uses SBR's global range barrier, including when W_j lies outside [0,1]. At or after an individual true box exit the right side interpreted as one minus the stopped normalized hinge is one, dominating any continuation of f_j in [0,1]. Use the positive-part hinge at r_0 and optional sampling to obtain
 
-    sup_(t<=H) E_i|f_j(t,Z_t)-i| <= C_H alpha + o_j(1). (2)
+    sup_(t<=H) E_i|f_j(t,Z_t)-i| <= [C_H alpha + o_j(1)]/r_0. (2)
 
 The conditional probability of any individual true box exit by H is at most the same bound, but need not converge to zero at fixed alpha from this estimate alone. The actual bounded upper row, compact anchors and the growing box additionally make its exit probability tend to zero with j at fixed alpha by the maximal inequality in §3. The raw same-time classical modulus is inherited inside the approximation box and is independent of the auxiliary row. Thus the hypotheses of KPF28 §§1–3 for the raw classifier hold directly on this particular row. No estimate of the auxiliary generator of the barrier, raw absolute transport, reciprocal density, or unverified old-law fidelity is used.
 
@@ -64,7 +64,7 @@ Let A be any subevent of the true first receipt, of probability m; let `Y=Z_tau+
 
 In fact `E[1_A log(1+|Y|)] <= m beta^(-1) log(C_k/m)` by the preceding moments. This is valid for the actual moving observation gradient without constructing any future martingale; it is a direct receiving-bound estimate for the Shannon gradient only. It includes true jumps, continuous receivers, overshoots and time atoms. At a time atom use the exact finite entropy decrement via the integral of the secant gradients, each satisfying (4). Formula (5) concerns the loss measure with actual K_h blur at the receiving time, and does not move the killing to a different time, velocity or posterior.
 
-For constant h down to `exp(-sigma Z)`, (5) costs at most `C_k m(1+Z+log(1/m))`. For an h-independent event and population, integrating (5) in ordinary dh over `(0,1]` costs only `C_k m(1+log(1/m))`, since `int_0^1 |log h|dh=1`. Similarly an integrable fractional time-edge weight on positive bounded horizons permits an integrable logarithm, provided the same event/populations and actual h are used. No analogous claim for an integrand `dh/h` or a nonintegrable time-edge weight is implicit.
+For constant h down to `exp(-sigma Z)`, (5) costs at most `C_k m(1+Z+log(1/m))`. For an h-independent event and population, integrating (5) in ordinary dh over `(0,1]` costs only `C_k m(1+log(1/m))`, since `int_0^1 |log h|dh=1`. More explicitly, let the same actual receipt A and stopping time tau be independent of a deterministic horizon parameter T integrated against Lebesgue measure. Put h=T-tau and restrict to 0<h<=1. With uniformly retained compact masses, for any 0<=gamma_e<1 the integral in dT of the receipt in (5) weighted by h^(-gamma_e) is at most C_(k,gamma_e) m[1+log(1/m)]. Apply (4) first conditional on the actual receiving path. The integrated kernel factor is bounded by int_0^1 u^(-gamma_e)(1+|log u|)du, and the conditional observation-noise log moment is uniformly finite. Jensen bounds the remaining event-weighted path log moment as before. This is a statement about Lebesgue integration of T after the true receipt, including a possible time atom at tau. No analogous claim for an integrand `dh/h`, a nonintegrable time-edge weight or a general singular horizon/exit-time measure is implicit.
 
 ## 4. A scale-dependent killed BRC rectangle with the correct jump sign
 

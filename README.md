@@ -33,8 +33,10 @@ exponentially small in the feature power. The integrating factor also depends
 on that power. RER29 identifies the exact receiving loss under a finite
 removal. [Sources and review status](research/2026-11-18-morning-continuation/SOURCE_INDEX.md)
 
-**Frontier.** A spatial upper estimate of order `r^σ` for the same
-decoder would contradict SFB29. The entropy route needs a signed or
+**Frontier.** The upper spatial estimate is now summable at order `r^σ`
+for senders with low original future cost (JOC29). The ball lower bound
+applies before this restriction. Controlling the high-cost part of the
+same matched spatial mass would connect the two. The entropy route needs a signed or
 source-relative payment strong enough for the full integrating factor.
 Finite logarithmic width, a rare jump probability, and a fixed terminal
 phase trace each leave one of these comparisons open. [Checkpoint](checkpoint.md)

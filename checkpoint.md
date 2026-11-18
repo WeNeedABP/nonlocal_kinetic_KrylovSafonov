@@ -3,7 +3,7 @@
 **Target v1 remains unresolved.** New fixed eight-hour window, 06:25:20 to
 14:25:20 UTC on 18 November (07:25:20 to 15:25:20 Europe/Zurich). The
 explicit eight-hour project budget governs the conflicting four-hour wording.
-Last clock observation 2026-11-18 07:06:24 UTC, elapsed 0:41:04. Research is active at
+Last clock observation 2026-11-18 07:48:46 UTC, elapsed 1:23:26. Research is active at
 this checkpoint. The deadline stays fixed over any resumption of this run.
 
 ## Repository and exact contract
@@ -15,7 +15,7 @@ this checkpoint. The deadline stays fixed over any resumption of this run.
   8,012 initial leaves. The fresh sparse checkout verified the exact commit,
   every tree object and its initially clean index. Prior versions of the
   [checkpoint and overview](research/2026-11-18-morning-continuation/inherited/) retain their original bytes.
-- Last synchronized parent at this writing is `80892999d77bab892ae27066df7dc2370a22041e`.
+- Last synchronized parent at this writing is `f46eaae68568de5550e7a166b7393afb856f5dd5`.
   Publication records and externally verified head are reported separately.
 - Authority `launch_message.txt`, blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`.
   The full marked block below agrees byte-for-byte with
@@ -46,10 +46,17 @@ mathematical reviews. The previous investigations remain preserved.
 - UPC29 controls all Gaussian source heights with uniform power-dependent
   coefficients. Its absolute low-source term is exponentially small before
   propagation. FLC28 still needs smallness after its integrating factor.
+- FEF29 matches true ordinary-time receivers exactly in forecast coordinates.
+  JOC29 uses the original PCL future-cost potential to bound the full dyadic
+  sum of the restricted matched overlaps by its actual jump bracket. Ordinary
+  time, the two label conditionals and the restriction to cheap senders are
+  explicit. FPH29 rules out a uniform flat-volume lower bound at every
+  specified Cauchy focus, even on a single fixed actual row.
 
-**Next executable action.** On the same actual weighted spatial decoder,
-derive an upper noise increment of order `r^σ` and compare directly with
-the SFB29 lower bound. On the Gaussian route test the signed low-source
+**Next executable action.** Control the high-future-cost fraction of the
+FEF29 matched mass, or supply SFB29-like lower mass on JOC29's precise cheap
+subpopulations, so that its summable upper bound tests the same pair.
+On the Gaussian route test the signed low-source
 term in UPC29 against the remaining high-source reserve using the same
 time-dependent covariance. Discarding the time faces, changing the
 population, or recording only an unweighted small error cannot close either route.
