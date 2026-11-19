@@ -721,13 +721,31 @@ NQF32 also has [root review](audits/root_audit_nonstable_causal_factor.md); HLS3
 - Scope: Actual finite reset tubes give an explicit nonoptimal small-time weighted overlap lower bound: c*T^(1+d*kappa)*exp[-C*T^(-Q)*(1+log(1/T))], kappa=(1+sigma)/sigma, Q=max((d+1)*kappa,d*(1+sigma)). No original-source upper bound or optimality is inferred.
 - Independent review: [audits/native_audit_quantitative_forecast_overlap_scale.md](audits/native_audit_quantitative_forecast_overlap_scale.md), blob `9a37f779e49f8649137c5b69b77e5dcc9d487339`. **NO_GAP_FOUND in the stated scope.**
 
+### CBO32
+
+- Proof: [notes/native_causal_baseline_observer_and_bridge_source.md](notes/native_causal_baseline_observer_and_bridge_source.md), blob `4521078e76cea3c694e0b62808872d4efd39381a`.
+- Scope: The exact causal observer is realized on the SAME actual ODP path by future increments of a deterministically split baseline. Initial enlargement has a true full bridge correction; same-output averaging gives exactly Gamma_beta(g_i,A_i), with no factor one half. The current loss is not thereby a terminal predictor, and no source sign is claimed.
+- Independent review: [audits/alternative_audit_causal_baseline_bridge_source.md](audits/alternative_audit_causal_baseline_bridge_source.md), blob `2cfa3263962ecd51daf4f56e6e25315e557b1d9d`. **NO_GAP_FOUND in the stated scope.**
+
+### PRF32
+
+- Proof: [notes/receiving_two_reset_polynomial_spatial_overlap.md](notes/receiving_two_reset_polynomial_spatial_overlap.md), blob `2fe7af6a15423793a9d6baa98e517cdb3e1b04d3`.
+- Scope: Two genuine even reserved channels on the SAME actual finite-interlacing forecast laws yield spatial overlap c*T^(d+2sigma+2), uniformly in inner cutoffs and between different rows. Rare-event errors are relative, and future NDF smoothing pays the pre-reset position error. Compact terminal cohorts give weighted ordinary-time overlap c*T^(d+2sigma+3). The source upper gate remains open.
+- Independent review: [audits/alternative_audit_two_reset_polynomial_spatial_overlap.md](audits/alternative_audit_two_reset_polynomial_spatial_overlap.md), blob `52f38c6f4e30f6217c67a05dfc46a6226f2b164f`. **NO_GAP_FOUND in the stated scope.**
+
+### RWO32
+
+- Proof: [notes/receiving_two_reset_width_optimized_source_margin.md](notes/receiving_two_reset_width_optimized_source_margin.md), blob `2690a16b0a29e95b0edc4a8928441a64d3ffb101`.
+- Scope: Allowing a second reset of width T^(−a) and retaining its common large free flight and full receiving-rate cost improves the source margin to c*T^P with P=3+2sigma+min(d,sigma). Every actual channel, terminal restriction, exit and source term is retained. A same-history defect upper bound o(T^P), in the declared native order, is sufficient but unproved.
+- Independent review: [audits/native_audit_reset_width_optimized_source_margin.md](audits/native_audit_reset_width_optimized_source_margin.md), blob `1c407dc5026e9dfe89ddcf3473a834f4e2b6514f`. **NO_GAP_FOUND in the stated scope.**
+
 ## Live obligations and next work
 
 AFC/FSW/GFI/FHP/FPN/GPI enlarge the PROVED proper coefficient classes at every order. They do not enlarge the order/contrast ranges for completely arbitrary measurable x,v dependence. GFI permits infinitely many forecast segments under its uniform good-interval condition; the original source law, complete receivers and both limits remain explicit.
 
 For the unrestricted target, SHF and SFS reduce the communication argument to ONE NET own-history source defect stopped at the first genuine hinge-height exit. SFS permits two separate forecast laws and removes between-tag conditional cancellation; NDF gives a uniform positive original-position common part for those two different conservative families. The exact gate SFS15 (or common-law SHF13) remains unproved. The favorable original source reserve and the full exterior difference are retained in its explicit dual. FCF/GND remain valid stronger intermediate reductions.
 
-ODP/ZDH retain a different actual drift-preserving law, zero births, full convex capacity and original-position receiving cost. BCT prices the complete causal current by that SAME-law capacity, with an explicit tradeoff. Its static lower bound and Bihari calculation exclude closing the strict-soft observer by total capacity plus worst-age weighting alone. ETC improves large-fixed-testing-parameter total capacity to a polynomial, without removing age or physical integrating factors. CCP now gives conditional remaining capacity and exponential tails on the actual law, but its terminal-predictor/maximal condition is unproved for the current posterior. ETO/ERK give an exact exponential observer and a true logarithmic risk clock at sigma>1. EDO forces its generic coefficient above the kinetic fine-noise threshold, ruling out the stated scalar Osgood/radial-cutoff route. Positive reserves and actual time/source correlation remain necessary. WFM/QFM quantify the actual forecast overlap and persistent source margin; a two-reset polynomial improvement is being checked. No source estimate may be moved to another feedback history.
+ODP/ZDH retain a different actual drift-preserving law, zero births, full convex capacity and original-position receiving cost. BCT prices the complete causal current by that SAME-law capacity, with an explicit tradeoff. Its static lower bound and Bihari calculation exclude closing the strict-soft observer by total capacity plus worst-age weighting alone. ETC improves large-fixed-testing-parameter total capacity to a polynomial, without removing age or physical integrating factors. CCP now gives conditional remaining capacity and exponential tails on the actual law, but its terminal-predictor/maximal condition is unproved for the current posterior. ETO/ERK give an exact exponential observer and a true logarithmic risk clock at sigma>1. EDO forces its generic coefficient above the kinetic fine-noise threshold, ruling out the stated scalar Osgood/radial-cutoff route. Positive reserves and actual time/source correlation remain necessary. WFM/PRF/RWO now prove an actual polynomial source margin with exponent P=3+2sigma+min(d,sigma), using two genuinely reserved resets and future NDF smoothing, including separate rows. The exact next task is an incompatible upper bound D(T)<=omega(T)T^P+native_errors on those SAME histories, with omega(T)->0. CBO identifies the causal-baseline bridge correction as the original live product term; it supplies no free terminal-predictor or filtration transfer. No source estimate may be moved to another feedback history.
 
 The exact signed gates ECF22/FPR25 and mixed zero-age normalization remain open. No target counterexample meets the fixed-tuple/every-exponent quantifiers.
 
@@ -739,4 +757,4 @@ The [targeted primary-source recheck](notes/root_primary_source_scope_recheck.md
 
 ## Preservation
 
-Eleven milestones are pushed on `research/2026-11-19-morning-continuation`, latest `a57b8886a9d9c7ac886ec913e8bf88a51dd7f386`. The twelfth ordinary milestone is being prepared from **118 checked entries**. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.
+Twelve milestones are pushed on `research/2026-11-19-morning-continuation`, latest `3ba9dce8e3edb692a1300f3f1a7cb73b4a03e750`. The thirteenth ordinary milestone is being prepared from **121 checked entries**. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.

@@ -24,9 +24,9 @@ The immediate chain is RAP/LAP (actual nonsmooth compatible full stable envelope
 
 PES31/CRV31 provide a true periodic Shannon current with paid common material tests, fine/coarse faces, tails, literal exits and optional nonlinear native reserves. The exact signed actual-history gates PES15/CRV11 remain OPEN. PRM/PRD/CCR retain the physical receiving-time lag and the distinction between bounded-velocity raw decoders and matched high-speed receivers. Source/audit inspection precedes reliance.
 
-## Current checked milestone — 12:54:36 UTC
+## Current checked milestone — 13:03:56 UTC
 
-The exact unrestricted target remains **OPEN**. The [current source index](research/2026-11-19-morning-continuation/SOURCE_INDEX.md) records **118 checked entries** with exact proof/audit hashes and scopes. Eleven ordinary milestones are pushed, latest `a57b8886a9d9c7ac886ec913e8bf88a51dd7f386`, with the local HEAD matching the remote object. The twelfth milestone is being prepared. Historical supporting sources remain unchanged.
+The exact unrestricted target remains **OPEN**. The [current source index](research/2026-11-19-morning-continuation/SOURCE_INDEX.md) records **121 checked entries** with exact proof/audit hashes and scopes. Twelve ordinary milestones are pushed, latest `3ba9dce8e3edb692a1300f3f1a7cb73b4a03e750`, with the local HEAD matching the remote object. The thirteenth milestone is being prepared. Historical supporting sources remain unchanged.
 
 ### New unconditional proper-class results
 
@@ -55,23 +55,24 @@ Numerical diagnostics retain their original-action tangent failures and continuu
 - **CCP32:** every stopping time on the SAME ODP/ZDH law has a remaining-capacity bound by the current bounded-feature slack plus the remaining source allowance. Factorial moments and exponential tails retain the small initial mean. An adapted maximal embedding and a terminal-predictor criterion are proved. Current-state posterior losses are not known to satisfy that criterion; predictable capacity tails do not become exponential tails for realized receiving jumps.
 - **ETO32/ERK32:** for sigma>1, exact exponential tempering is permitted in the full causal observer. At m=0 the true endpoint has a direct optimized `E log(C/E)/h` bound and an explicit Osgood lower floor, with source and padding retained.
 - **EDO32:** a general relative-entropy dilation argument forces any GENERIC endpoint logarithmic coefficient to be at least `(1+sigma)/sigma`. Actual exponential tail lower bounds show the fixed-coarse scalar Osgood plus radial-noise-cutoff proof cannot close. This does not exclude a stronger true-optimizer estimate or the complete positive-reserve current.
-- **WFM32/QFM32:** weighted NDF inversion removes the velocity-tail parameter from the source margin; genuine first-height losses remain in the net debt at every later horizon. An explicit nonoptimal small-time overlap scale is proved. A sharper two-reserved-reset polynomial lower bound is currently under construction, and is not yet promoted here.
+- **WFM32/PRF32/RWO32:** weighted NDF inversion and TWO genuine reserved resets now give a polynomial communication/source margin on the SAME actual forecast histories. The first reset creates a common smooth macroscopic free-flight component; a second actual velocity reset makes future dynamics independent of past position, and NDF translation smoothing pays the earlier residual displacement. All errors are relative to the rare event mass. Optimizing the second reset width while retaining the complete receiving cost gives **P=3+2sigma+min(d,sigma)** in the source lower margin `c*T^P`. This supersedes QFM's weaker quantitative guarantee. It still supplies no upper bound on the native conditional curvature defect.
+- **CBO32:** the causal observer can be realized through future increments of a genuine deterministic baseline split on the same ODP path. Enlarging the filtration introduces an actual bridge-source correction; averaging against the SAME output decision gives exactly `Gamma_beta(g_i,A_i)`. The original source/capacity budget cannot be reused under that enlargement without paying this term.
 
 ## Exact remaining mathematical obligations
 
-1. Prove **SFS15**, the vanishing scalar NET defect on the two actual first-height-stopped forecast histories, or **SHF13** on its single common history. Use the exact original source reserves and time-integrated curvature imbalance, without moving an occupation bound between laws. These are sufficient, explicitly constructed closure gates; no proof of smallness is supplied.
+1. Prove **SFS15** or **SHF13**, the vanishing scalar NET defect on the actual first-height-stopped forecast histories. The now quantitative sufficient alternative is **RWO11--12**: on ONE maximal-horizon causal feedback family prove `D_(alpha,j)(T)<=omega(T)*T^P+e_(alpha,j)(T)`, where `P=3+2sigma+min(d,sigma)`, `omega(T)->0`, and the errors vanish first in j then alpha at each fixed T. Choose a fixed small T before those limits. The actual reset/receiver construction gives the incompatible lower margin. The ORIGINAL source reserves, full exterior term and within-tag hidden-velocity conditional curvature must supply the upper bound. No such estimate is proved.
 2. Alternatively pay **ECF22/FPR25** on the SAME realized source history and declared age family. BCT excludes the generic strict-soft total-capacity/worst-age route. Conditional time-distribution or a sharper endpoint observer estimate must retain actual age/source correlations and every boundary term.
 3. Obtain positive original-position receiving overlap directly on ODP/ZDH, or resolve mixed zero-age normalization in VSG/PAF. Exact constant-mode installation, nonsharp inner marks and receipt-time traces are genuine remaining obligations.
 4. A negative resolution must still construct bounded classical solutions at ONE fixed structural tuple defeating EVERY positive exponent. None of the scoped calibrations does so.
 
 ## Active work and next executable actions
 
-- Root: test/preserve the actual source margin and exact positive-reserve alternatives; the scalar endpoint-only route now has a proved kinetic obstruction.
-- `receiving`: construct a polynomial original-position overlap using two actual reserved reset channels and NDF smoothing after the second reset, with every conditioning cost relative to its actual event mass.
-- `alternative`: independently audit that two-reset construction and its true original-position source consequence.
-- `native_law`: test the causal future-baseline observation representation against the conditional-capacity/terminal-predictor interface, without anticipating the original source filtration.
+- Root and agents: test the exact RWO same-history net-source upper bound against the original positive reserves and first-height chronology; the communication half is now quantitative and independently reviewed.
+- Keep the source law, true first-height and box exits, entire original receiving fibers, and fixed maximal-horizon causal selector unchanged. Neither a small-time continuity claim, optional later time, generic finite-cutoff likelihood, nor a full forecast-history control proves the upper bound.
+- The alternative causal route must pay `Gamma_beta(g_i,A_i)` or prove CCP's terminal-predictor/maximal condition for the actual current loss, including its filtration correction.
+- Complete final dependency and preservation review at the fixed deadline. No unrestricted solution or admissible target counterexample has emerged.
 
-At the displayed observation **6 hours 38 minutes 51 seconds** have elapsed. The fixed deadline remains **13:15:45 UTC**, and foreground research is continuing. New work belongs to `research/2026-11-19-morning-continuation/`. The exact target below has not changed.
+At the displayed observation **6 hours 48 minutes 11 seconds** have elapsed. The fixed deadline remains **13:15:45 UTC**, and foreground research is continuing. New work belongs to `research/2026-11-19-morning-continuation/`. The exact target below has not changed.
 
 ## Exact target (verbatim)
 
