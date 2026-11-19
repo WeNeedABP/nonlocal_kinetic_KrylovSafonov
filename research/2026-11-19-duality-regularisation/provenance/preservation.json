@@ -193,6 +193,56 @@
       "object_type": "blob",
       "size_bytes": 27834,
       "reason": "Exact third published duality milestone navigation before density-weighted current-position and inverse-Gramian results"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-four/README.md",
+      "source_commit": "80237b359d834e39e104409ee699fb9034ac2376",
+      "git_blob_sha": "d05597781a630c5a0afc64c99ec7607f3799217b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4253,
+      "reason": "Exact fourth published duality milestone navigation before killed-cohort entropy and common-row focusing results"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-four/SUMMARY.md",
+      "source_commit": "80237b359d834e39e104409ee699fb9034ac2376",
+      "git_blob_sha": "47f83fb1bf6ee3e5be1d5da46c1d4e301cc24094",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7568,
+      "reason": "Exact fourth published duality milestone navigation before killed-cohort entropy and common-row focusing results"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-four/checkpoint.md",
+      "source_commit": "80237b359d834e39e104409ee699fb9034ac2376",
+      "git_blob_sha": "8a22f2e9484aa99d3832375ceddb6671ba88bd78",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9877,
+      "reason": "Exact fourth published duality milestone navigation before killed-cohort entropy and common-row focusing results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-four/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "80237b359d834e39e104409ee699fb9034ac2376",
+      "git_blob_sha": "81996be3d437ca92926cd5c886f4fc2112d66084",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5293,
+      "reason": "Exact fourth published duality milestone navigation before killed-cohort entropy and common-row focusing results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-four/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "80237b359d834e39e104409ee699fb9034ac2376",
+      "git_blob_sha": "4c3fa20992f4dbe598e8d71028055a39477f305f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 44577,
+      "reason": "Exact fourth published duality milestone navigation before killed-cohort entropy and common-row focusing results"
     }
   ]
 }

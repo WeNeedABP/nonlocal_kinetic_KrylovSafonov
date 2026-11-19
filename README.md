@@ -1,63 +1,61 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**The unrestricted Hölder theorem remains open.** The complete authoritative
-[target](docs/research/TARGET.md) is copied verbatim in the [checkpoint](checkpoint.md).
-Increment evenness is not source–receiver symmetry.
+**The unrestricted Hölder theorem remains open.** Read the complete
+[authoritative target](docs/research/TARGET.md), retained verbatim in the
+[checkpoint](checkpoint.md). Increment evenness is not receiver symmetry.
 
-## Current continuation — duality and kinetic regularisation
+## Active duality and regularisation continuation
 
 Fixed authorized window: **19 November 2026, 14:59:36–21:59:36 UTC**
 (15:59:36–22:59:36 Europe/Zurich). Branch:
-`research/2026-11-19-duality-regularisation`, based on integrated main `e06c2ac`.
+`research/2026-11-19-duality-regularisation`, from integrated main `e06c2ac`.
 The [window overview](research/2026-11-19-duality-regularisation/README.md)
 and [exact source/audit index](research/2026-11-19-duality-regularisation/SOURCE_INDEX.md)
-locate the supporting arguments and earlier milestones.
+locate the complete proofs, reviews, and preserved versions.
 
-The strongest current dual result is a **relative density-weighted gap at
-the ordinary current position**. For every existing conservative original
-kinetic law, every fixed p>=1 and h no larger than its elapsed age, observe
-X with Gaussian width `L h^(1+1/sigma)`. Under the normalized density-power
-weight rho^p, a structural fraction of the conditional original velocity
-laws spreads away from EVERY hyperplane at scale `h^(1/sigma)`. There is
-no velocity moment assumption. The [complete theorem](research/2026-11-19-duality-regularisation/notes/duality_raw_position_density_weighted_gap.md)
-and [independent audit](research/2026-11-19-duality-regularisation/audits/challenge_audit_raw_position_density_weighted_gap.md)
-retain the exact law, past-cohort restriction and signed-source limitations.
+- **Original-law density-weighted spread:** the
+  [current-position theorem](research/2026-11-19-duality-regularisation/notes/duality_raw_position_density_weighted_gap.md)
+  gives a structural all-normal velocity-spread gap under rho^p at Gaussian
+  width `L h^(1+1/sigma)`, for every fixed p>=1 and every existing original
+  law, without initial moments. A moving focus cancels transport exactly.
+- **Honest stopped cohorts:** the [true-exit/pressure ledger](research/2026-11-19-duality-regularisation/notes/challenge_large_mark_killing_relative_gap_and_affine_pressure.md)
+  and [Student-observed moments](research/2026-11-19-duality-regularisation/notes/duality_student_observed_relative_cohort_moments.md)
+  pay relative exits and give every-output conditional moment bounds. The
+  [pointwise gap](research/2026-11-19-duality-regularisation/notes/duality_student_killed_pointwise_deficit_gap.md)
+  gives a matching covariance floor. Fresh-cohort pressure has a sharp
+  scale loss; it does not remove the spatial blur.
+- **Bounded entropy:** [density localization](research/2026-11-19-duality-regularisation/notes/duality_bounded_density_localization_and_auxiliary_entropy.md),
+  its [physical transport/Fisher identity](research/2026-11-19-duality-regularisation/notes/duality_bounded_entropy_physical_transport_fisher.md),
+  and the [outer-deficit collision estimate](research/2026-11-19-duality-regularisation/notes/root_bounded_outer_deficit_collision.md)
+  now use compatible, explicitly paid original carriers. Polynomial kinetic
+  tails [improve the reverse Fisher comparison](research/2026-11-19-duality-regularisation/notes/duality_kinetic_cauchy_reverse_carrier_budget.md);
+  the physical fine-scale boundary still needs a proof.
+- **A common focusing row:** the [remaining-time stable regularisation](research/2026-11-19-duality-regularisation/notes/mollification_remaining_time_stable_smoothing.md)
+  retains full receivers and has an integrable source. [Relative sign smoothing](research/2026-11-19-duality-regularisation/notes/mollification_relative_sign_path_equivalence.md)
+  gives preterminal path equivalence and a common terminal phase component
+  for two entrances using the SAME union row. [Colour retention](research/2026-11-19-duality-regularisation/notes/mollification_focusing_union_colour_retention.md)
+  transfers averaged original receiving work to actual centre flips.
+  Its explicit source-versus-common-mass gate is conditional and unclosed.
 
-- The [weighted original collision estimate](research/2026-11-19-duality-regularisation/notes/duality_density_weighted_adaptive_deficit.md)
-  is combined with a [moving-focus density-power ledger](research/2026-11-19-duality-regularisation/notes/root_moving_forecast_density_power_bound.md).
-  Moving the forecast as c=t_final-t cancels transport exactly; at the
-  final time the observation is of current X. Earlier unweighted noisy
-  hyperplane bounds were already present in the repository.
-- [Small-floor exact-anchor barriers](research/2026-11-19-duality-regularisation/notes/root_small_floor_barriers_and_two_colour_contact_compactness.md),
-  the existing cone gap, and [original own-law witnesses](research/2026-11-19-duality-regularisation/notes/mollification_original_law_small_height_witnesses.md)
-  now give uniform-in-alpha confinement of sufficiently small-height
-  native contacts on bounded forecast strips through a structural short time.
-- An [inverse kinetic Gramian](research/2026-11-19-duality-regularisation/notes/challenge_inverse_gramian_concave_metric.md)
-  aligns the entire growing contact penalty with actual jump directions.
-  Concavity pays its critical logarithmic clock while both phase contacts
-  focus. This is an audited analytic result; its terminal-law and common-label
-  interfaces retain their separately stated obligations.
+**Next:** close either a source-correct spatial entropy boundary estimate,
+or the displayed same-union-row retention/overlap inequality. The original
+positive source, observation scale, true exits, and limiting order remain.
+General full-phase adjoint Lq/LlogL is excluded by HPS; a single prescribed
+focal time may have singular spatial law. Neither is a target counterexample.
 
-**Current bottleneck:** remove the positive spatial observation scale using
-a paid Fisher/pressure estimate, or obtain same-history communication for
-the sharpened native contacts. Density-power spread does not by itself give
-an unsmoothed spatial occupation bound. General full-phase adjoint Lq/LlogL
-is ruled out by the inherited HPS example. Its focal example also prevents
-importing an away-from-focus spatial overlap theorem at the focus.
-
-## Retained integrated state
+## Preserved prior research
 
 The [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md)
 and [preservation report](docs/research/integration-2026-11-19/README.md)
-retain all earlier research and exact versions. Proper-class theorems keep
-their additional premises. The morning RWO32 lower margin remains `c T^P`,
-`P=3+2sigma+min(d,sigma)`; its same-history upper gate `o(T^P)` is unproved.
-Keep that gate's fixed-T, classical-index, then outer-alpha limiting order.
+retain earlier results and exact versions. NGB/KCS/MAL already established
+related noisy-position spread; GHO and TSA already used polynomial/stable
+observers. Current work extends precise interfaces, not those general ideas.
+The inherited RWO32 margin is `c T^P`, `P=3+2sigma+min(d,sigma)`; its
+same-history upper gate remains unproved. Keep fixed T, then classical j,
+then outer alpha for that route.
 
 [Summary](SUMMARY.md) · [Current state](docs/research/CURRENT_STATE.md) ·
 [Open obligations](docs/research/OPEN_PROBLEMS.md) ·
-[Approaches](docs/research/APPROACHES.md) ·
-[Historical catalog](docs/research/catalog-2026-11-19-integrated/README.md)
-
-Written audits apply only to their named versions and scopes. They are
-additional mathematical scrutiny, not formal verification of the target.
+[Historical catalog](docs/research/catalog-2026-11-19-integrated/README.md).
+Written audits apply only to their named versions and scopes; they are not
+formal verification of the target.

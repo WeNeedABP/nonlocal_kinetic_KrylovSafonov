@@ -67,14 +67,14 @@ SUMMARY: All-dimensional small-order full-class results and their original assum
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read exact sources and matching audits; unrestricted intermediate-order target remains open.
 
 FILE: research/2026-11-19-duality-regularisation/README.md
-SOURCE_HASH: 81996be3d437ca92926cd5c886f4fc2112d66084
+SOURCE_HASH: 40c8ef756a5092dab5d68b8bdf9fb6bda222bb50
 STATUS: ACTIVE_RESEARCH_INDEX
-SUMMARY: Audited density-weighted current-position gap, exact moving-focus ledger, uniform native small-height contacts and inverse-Gramian metric payment; exact target remains open.
+SUMMARY: Original-law density-weighted gap, honest killed/Student cohort estimates, bounded entropy and a common focusing-row retention gate; source-versus-overlap and spatial fine-face closure remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
 
 FILE: research/2026-11-19-duality-regularisation/SOURCE_INDEX.md
-SOURCE_HASH: 4c3fa20992f4dbe598e8d71028055a39477f305f
+SOURCE_HASH: 67ab6ddd0e28053f0254844b38b7c4716ee4af82
 STATUS: ACTIVE_RESEARCH_INDEX
-SUMMARY: Audited density-weighted current-position gap, exact moving-focus ledger, uniform native small-height contacts and inverse-Gramian metric payment; exact target remains open.
+SUMMARY: Original-law density-weighted gap, honest killed/Student cohort estimates, bounded entropy and a common focusing-row retention gate; source-versus-overlap and spatial fine-face closure remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
 

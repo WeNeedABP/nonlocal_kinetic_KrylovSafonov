@@ -600,3 +600,173 @@ STATUS: PRESERVED_SOURCE_VERSION
 SUMMARY: A terminal focal law for one concavely transformed forecast envelope. Complete statement and version-matched review govern; no target closure is inferred.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
 
+## Fifth milestone: honest cohorts, bounded entropy and one common focusing law
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_birth_cell_pressure_and_frostman_threshold.md
+SOURCE_HASH: 67a0b75eb62f1d68c336b6ee040753a95e18a5e8
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Birth-cell chronology: an exact label tensor and the pressure interpolation threshold. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_full_phase_ptc_cohort_pressure_comparison.md
+SOURCE_HASH: 78a606cfafea8e71ccbc507bc287cbf2da4ddc3d
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Full birth-phase PTC: a propagated density ceiling and the exact pressure comparison. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_large_mark_killing_relative_gap_and_affine_pressure.md
+SOURCE_HASH: 53f86b5832e0701e60a8f23cdbc1385388faf3ae
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Large-mark killing preserves the relative gap: exact cohort pressure and scaling. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_bounded_density_localization_and_auxiliary_entropy.md
+SOURCE_HASH: 2a6ee3a3b7b6122b53bd7e9b89723665b355f978
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Bounded density localization and a coercive auxiliary spatial entropy. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_bounded_entropy_physical_transport_fisher.md
+SOURCE_HASH: a05f02b63c31b004a8515f623612d08cbdb1e325
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Physical transport against the bounded density entropy: the exact Fisher leg. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_kinetic_cauchy_reverse_carrier_budget.md
+SOURCE_HASH: 4a9168ad1eb25196cc028315b507eab448b079a3
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A kinetic Cauchy observer repairs the auxiliary reverse-carrier budget. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_student_killed_pointwise_deficit_gap.md
+SOURCE_HASH: 5a3b1f2763a069d56cbe84c3d8d6daf82438089a
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A pointwise Student-observed deficit gap on the honest killed cohort. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_student_observed_relative_cohort_moments.md
+SOURCE_HASH: 53de48491cca197fec21a7b1fc1d045650522173
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Student observations give relative conditional moments on the honest small-mark cohort. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_focusing_union_colour_retention.md
+SOURCE_HASH: 24a8a7425d007f8800d4ca643237b09bca4a0370
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Averaged original receivers pay centre colour flips on the focusing union law. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_relative_sign_path_equivalence.md
+SOURCE_HASH: 5769a666ea8dd0ae5c56fc226b76b6c9ae0417be
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Relative sign smoothing gives all-order preterminal path equivalence. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_remaining_time_stable_smoothing.md
+SOURCE_HASH: c4d19502b439f8e5c936203ae15d5316093458c6
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Remaining-time kinetic stable smoothing of a focusing source envelope. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_bessel_shift_entropy_and_matrix_flux.md
+SOURCE_HASH: 04f50447e017d1ab0a5c87a19d530bab9ce2c115
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A bounded Bessel shift entropy pays the matrix-flux score mismatch. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_bounded_outer_deficit_collision.md
+SOURCE_HASH: 6d2f815040fbba8a4739572c414d2f0b36c97bcc
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: The bounded outer entropy has an original-row collision deficit. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_subscale_kinetic_cauchy_entropy_payment.md
+SOURCE_HASH: d0821129d649ddee93f9388dbfb7c63505110de8
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Subscale kinetic Cauchy entropy is integrable even in the adverse auxiliary direction. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_bounded_density_auxiliary_entropy.md
+SOURCE_HASH: 1b08747261e650da5ef65f6cc2dbcc4ad2b67104
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of bounded density localization and auxiliary entropy. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_remaining_time_stable_smoothing.md
+SOURCE_HASH: 90f82f2b13da1e0808a9772a3ac2674f6fb60d85
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: shrinking stable smoothing and its actual source law. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_root_bessel_shift_reconstruction.md
+SOURCE_HASH: b83d5fb8be497ad2f999b891b3fcf479584f0513
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of the Bessel shift-entropy reconstruction. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_student_pointwise_deficit_gap.md
+SOURCE_HASH: f61c498672edfb2ac9ff46f918600328262d39ea
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: pointwise Student-observed killed-cohort deficit. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_large_mark_relative_killing.md
+SOURCE_HASH: b414519d473f8a3444a11af50136d993164fbe8f
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Audit of the relative true-exit debit and killed adaptive gap. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_relative_sign_path_equivalence.md
+SOURCE_HASH: d662cc0fd125bcf101d499e26033a43c634b999b
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: relative sign action and a common terminal component. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_terminal_focal_single_law.md
+SOURCE_HASH: a1f400cf2ab0ecd31da9f46d42f3e87673f7a420
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Audit of the terminal focal law for one concave envelope. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_bounded_entropy_transport_fisher.md
+SOURCE_HASH: 40a4fb2989c83cf22b8cdb01e24e4d86cdebd670
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Audit of the bounded-entropy physical transport and Fisher leg. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_bounded_outer_deficit_collision.md
+SOURCE_HASH: 3915f6a9f826d79eab338007d7714f1af0ad82b2
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Audit of the bounded outer deficit and original collision. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_student_relative_cohort_moments.md
+SOURCE_HASH: 46a244223a33e76a3b7efbf2b3b72f497788e31f
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Audit of Student-observed relative moments on the actual alive cohort. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_focusing_union_colour_retention.md
+SOURCE_HASH: 8322ba0785cc525f583e853b745cb3ec2fdee62f
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of averaged-receiver colour retention. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_large_mark_affine_pressure.md
+SOURCE_HASH: e28ae5b36406a2226ad0ba921389c1f458e4b2d0
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of the killed-cohort affine pressure estimate. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/versions/root_bessel_shift_entropy_and_matrix_flux_74dc324.md
+SOURCE_HASH: 74dc324683e44ee46485688237fcb1f15681381e
+STATUS: PRESERVED_SOURCE_VERSION
+SUMMARY: A bounded Bessel shift entropy pays the matrix-flux score mismatch. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+
+FILE: research/2026-11-19-duality-regularisation/versions/root_bessel_shift_entropy_and_matrix_flux_84cbd65.md
+SOURCE_HASH: 84cbd65b60eea5a89723f2507767c4eb00c14353
+STATUS: PRESERVED_SOURCE_VERSION
+SUMMARY: A bounded Bessel shift entropy pays the matrix-flux score mismatch. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
+

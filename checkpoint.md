@@ -1,140 +1,162 @@
 # Research checkpoint — duality and kinetic regularisation, 19 November 2026
 
-**OPEN_TARGET; ACTIVE. This is an interim checkpoint, not a closeout.**
+**OPEN_TARGET; ACTIVE. Interim checkpoint, not a closeout.**
 
-## Execution, repository, and preservation
+## Fixed execution contract and publication
 
-- Observed start: **2026-11-19 14:59:36 UTC** (15:59:36 Europe/Zurich).
-- Fixed deadline: **2026-11-19 21:59:36 UTC** (22:59:36 Europe/Zurich).
-- Authorized budget: seven hours, replacing inherited four-hour wording.
-  Latest observation for this checkpoint: **17:20:16 UTC**, about 2h21m elapsed.
-  Continue substantive work; more than four and a half hours remain.
-- Repository: `lukasniebel/nonlocal_kinetic_KrylovSafonov`, branch
-  `research/2026-11-19-duality-regularisation`, from main
+- Start: **2026-11-19 14:59:36 UTC** (15:59:36 Europe/Zurich).
+- Deadline: **2026-11-19 21:59:36 UTC** (22:59:36 Europe/Zurich).
+- Seven hours authorized by the current launch. Latest observation for this
+  checkpoint: **17:59:43 UTC**, about **3h00m elapsed**. Four hours remain;
+  continue actual substantive work while the environment permits it.
+- Repository `lukasniebel/nonlocal_kinetic_KrylovSafonov`; branch
+  `research/2026-11-19-duality-regularisation`; initial main
   `e06c2ac8a80f0848d37235abcea25d49100bca60`. GIT_SYNC: COMMIT_AND_PUSH.
 - Local selective materialization:
   `/workspace/scratch/2dcb3b2f1e65/nonlocal_kinetic_KrylovSafonov`.
-  Shell clone lacks credentials; the authenticated GitHub connector reads
-  and writes exact Git objects. No unrelated initial local work was present.
+  Authenticated GitHub tools preserve and extend the complete remote tree.
 - Published milestones: `f0961997949bb9dda96f571684bf03a46fcebff8`,
-  `1621445263feae351fd02d9adc64a16a71757bb9`, and most recently
-  `a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6` at 16:45:03 UTC.
-  This fourth bundle is being verified and published; the actual remote
-  branch and commit receipts determine its final publication status.
-- Each edited navigation version has an exact hash-specific archive under
-  `docs/research/archive/2026-11-19-duality-milestone-*`. Full historical
-  research, catalogs, target, tree identities and source ancestry remain
-  unchanged. Third-milestone verification is in this window's provenance.
+  `1621445263feae351fd02d9adc64a16a71757bb9`,
+  `a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6`, and
+  **`80237b359d834e39e104409ee699fb9034ac2376`**, pushed at 17:27:09 UTC.
+  This fifth bundle is being prepared/verified; the actual Git receipts
+  determine whether its commit and branch update have occurred.
+- Every changed navigation version is archived under
+  `docs/research/archive/2026-11-19-duality-milestone-*`. Fourth-milestone
+  verification is in this window's provenance. Historical research,
+  authoritative target, catalogs and integrated-source ancestry remain intact.
 
 ## Exact mathematical contract
 
-For every fixed `(d,s,lambda,Lambda)`, prove the requested uniform
-Euclidean interior Holder estimate for every bounded classical solution
-and every increment-even comparable kernel. A refutation must fix ONE
-tuple and defeat EVERY positive exponent and finite constant. Preserve
-arbitrary measurable base dependence, full receivers and tails, original
-equation/exterior values, source norm and exact quantifiers. Increment
-evenness does not imply source-receiver symmetry. The target is OPEN.
+For every fixed (d,s,lambda,Lambda), prove the requested uniform EUCLIDEAN
+interior Holder estimate for all bounded classical solutions and all
+increment-even comparable kernels with arbitrary measurable base dependence.
+A refutation must fix ONE tuple and defeat EVERY positive exponent and finite
+constant. Preserve original equation/exterior values, full receivers/tails,
+source norm and quantifiers. Increment evenness is not receiver symmetry.
+The exact target, copied below, remains OPEN.
 
-## Strongest established current results
+## Strongest supported results and evidence
 
-All paths below are relative to `research/2026-11-19-duality-regularisation/`.
-The source/review index supplies the complete exact-version inventory.
+All short paths are relative to `research/2026-11-19-duality-regularisation/`.
+The complete current source/review index records hashes and exact audit scope.
 
-1. **Relative current-position density-power gap:**
-   `notes/duality_raw_position_density_weighted_gap.md`,
-   `1cc36f4d05e436ae240cd07092f0a5e73a20cf4c`, independently audited at
-   `f309740cca195f6ebc0b654ce0bf31365443d348`. For every existing
-   conservative predictable even stable kinetic law, every fixed p>=1
-   and h<=elapsed age, with epsilon=h^(1/sigma), delta=L h epsilon,
-   `D_p>=gamma_p F_delta integral rho_X^p`. Adaptive measurable normals
-   are permitted. A structural fraction of rho_X^p mass has truncated
-   original-velocity spread in EVERY normal at scale epsilon. No moments.
-   Past-cohort weighting is legal; terminal rare-event conditioning is not.
-2. **Exact proof interfaces:** weighted collision/chain rule
-   `duality_density_weighted_adaptive_deficit.md` at
-   `57e9e47ff52ad02ae0ad31d81cbf8d525e0978fd`, audit `effe4c64...`;
-   denominator `root_moving_forecast_density_power_bound.md` at
-   `cc6ab22c6c96a8f65c7b07a3d7188a8a9ca15f06`, audit `b387cf93...`.
-   Taking c(s)=t_final-s cancels transport exactly and ends at current X.
-   Both bounds retain original histories, all marks and exact signed sources.
-3. **Uniform native low-contact compactness:** small-floor barriers
-   `root_small_floor_barriers_and_two_colour_contact_compactness.md`,
-   `dbcd04ebd430f3ff726be9009ba895f32bc24c99`, audit `a2f7f5d3...`;
-   original own-law witness corollary
-   `mollification_original_law_small_height_witnesses.md`,
-   `160ab4889cfff91ce76e7036d9d4f425e398cf55`, audit `93758234...`.
-   The old cone gap is fixed BEFORE choosing the new small barrier floor.
-   All sufficiently small-height contacts on bounded forecast strips are
-   uniformly confined as alpha decreases through a structural short horizon.
-   This is not relative control of a rare communication cohort.
-4. **Exact inverse kinetic Gramian payment:**
-   `challenge_inverse_gramian_concave_metric.md`,
-   `b4de799641688913e86d9eed0c8eb0ff447a529f`, audit `e395e3d8...`.
-   Sigma(c)=D0+integral_0^c rho(s)J_s J_s^T ds, H=Sigma^-1,
-   gives H'=rho H J_c J_c^T H and exact metric charge rho K P_J.
-   Concavity pays it with integrable clock
-   `C Q0^(-sigma/(2-sigma)) c^-1 log(eT/c)^(-p sigma/(2-sigma))`.
-   D0=0 focuses BOTH original contacts at the actual phase center.
-   This is an analytic theorem, not automatic terminal-law or label closure.
-5. Earlier actual-law forecast gap, source-safe reciprocal Bessel estimate,
-   fixed-m entropy ledgers, native unpenalized/constant-row sources and
-   full receiving reserves remain valid in their audited scopes. The exact
-   previous progress is retained in the third-milestone checkpoint archive.
+1. **Original current-position density-weighted gap:**
+   `duality_raw_position_density_weighted_gap.md`,
+   `1cc36f4d05e436ae240cd07092f0a5e73a20cf4c`, audit
+   `f309740cca195f6ebc0b654ce0bf31365443d348`. For every existing original
+   predictable even law, fixed p>=1, epsilon=h^(1/sigma), delta=Lh epsilon,
+   the exact adaptive deficit is >=gamma F int rho_X^p. No initial moments.
+   The denominator and original collision are separately audited. Only
+   past-measurable cohort weighting is free; future selection is not.
+2. **Honest killed-cohort closure at positive blur:**
+   `challenge_large_mark_killing_relative_gap_and_affine_pressure.md`,
+   `53f86b5832e0701e60a8f23cdbc1385388faf3ae`; focused audits
+   `b414519d473f8a3444a11af50136d993164fbe8f` and
+   `e28ae5b36406a2226ad0ba921389c1f458e4b2d0` cover its entire scope.
+   The full generator minus TRUE postjump exit is exactly equivalent to
+   the small-mark generator plus sending kill. Relative gap survives,
+   actual rescaled moments exist, and affine Serre pressure loses precisely
+   epsilon^(-1) on a fresh h-long cohort. That loss is sharp.
+3. **Every-output conditional moments and covariance:**
+   Student moment note `53de48491cca197fec21a7b1fc1d045650522173`, audit
+   `46a244223a33e76a3b7efbf2b3b72f497788e31f`; pointwise killed-gap note
+   `5a3b1f2763a069d56cbe84c3d8d6daf82438089a`, audit
+   `f61c498672edfb2ac9ff46f918600328262d39ea`. Arbitrary initial X tails,
+   predictable histories, all finite conditional moments and extra spatial
+   heat are allowed in the exact h-long velocity-cell cohort. The covariance
+   is between structural multiples of epsilon squared at each output.
+   This pays the relative moment premise in the bounded entropy.
+4. **Compatible bounded entropy interfaces:** soft-density localization
+   `2a6ee3a3b7b6122b53bd7e9b89723665b355f978` (audit `1b087472...`),
+   complete physical Hessian/transport `a05f02b63c31b004a8515f623612d08cbdb1e325`
+   (audit `40a4fb29...`), and outer deficit `6d2f815040fbba8a4739572c414d2f0b36c97bcc`
+   (audit `3915f6a9...`). The same H=int G(rho)(1+beta)^2 has auxiliary
+   coercivity and an original-row near-maximum collision estimate. No
+   Borel normal field is differentiated. A fixed positive base blur remains.
+5. **Focusing source and one common law:** inverse Gramian `b4de7996...`,
+   remaining-time stable smoothing `c4d19502b439f8e5c936203ae15d5316093458c6`
+   (audit `90f82f2b13da1e0808a9772a3ac2674f6fb60d85`), and relative sign
+   path equivalence `5769a666ea8dd0ae5c56fc226b76b6c9ae0417be`
+   (audit `d662cc0fd125bcf101d499e26033a43c634b999b`). Every receiver and
+   the noncompact-copy source are paid. The SAME union row has preterminal
+   likelihood equivalence and unique common continuation, which propagates
+   a positive common PHASE mass to T without requiring terminal density.
+6. **A concrete conditional contradiction gate:** colour retention
+   `24a8a7425d007f8800d4ca643237b09bca4a0370`, root audit
+   `8322ba0785cc525f583e853b745cb3ec2fdee62f`. The SAME copy shift at both
+   endpoints turns averaged original receiving work into a relative rate
+   of actual centre colour flips. At the fixed classical stage its C17
+   would contradict the sharp native failure IF the displayed fixed
+   parameters made the source/retention loss smaller than the common mass.
+   No such parameter choice is proved.
 
-## Conditional work and exact remaining obligations
+## New analytic reopening and exact unresolved obligations
 
-- The new current-X estimate is at positive blur and natural velocity
-  scale epsilon. Derive a paid spatial Fisher/pressure or unsmoothing
-  estimate that improves to actual spatial communication. A covariance
-  floor of order epsilon squared alone has a scale debt.
-- An auxiliary spatial-heat identity for the adaptive deficit has mixed
-  density/conditional gradients. Borel normal fields cannot be
-  differentiated. A convex subcaloric envelope or exact finite-normal
-  passage is needed; no mixed term has been declared harmless.
-- The terminal single-law source construction
-  `mollification_terminal_focal_single_law.md` (current revision
-  `8d018e78ec1e1dc60097557ee1a3cf06bc04395b`) has its stated regularity,
-  honest low-strip exits and nonnegative-cost passage under review.
-  Earlier `0224cc3...` bytes are preserved. The inverse-Gramian extension
-  still needs its actual terminal-law implementation and same-history
-  communication, not only its analytic penalty calculation.
-- One common row for two immutable labels can add a nonintegrable
-  conditional-label Jensen cost. The integrable metric reaction does not
-  pay it. PRF/RWO spatial overlap requires a bounded chart AWAY from focus;
-  its constants cannot be imported at the terminal focus or for arbitrary
-  full-phase-dependent selected rows.
-- The inherited RWO32 gate remains `D(T)=o(T^P)`,
-  `P=3+2sigma+min(d,sigma)`, on its SAME original source histories with
-  all exits and errors. Keep fixed small T, then classical j, then alpha.
+- The kinetic-Cauchy observer `duality_kinetic_cauchy_reverse_carrier_budget.md`,
+  frozen `4a9168ad1eb25196cc028315b507eab448b079a3`, proves all-prior reverse
+  entropy O(log(1/h)), hence correct-potential-carrier Gaussian relative
+  Fisher with EVERY positive auxiliary weight. Its proof/audit status is
+  determined by its matching current receipt. This changes the observer,
+  not the carrier inside the old false Gaussian-only estimate.
+- Root's `root_subscale_kinetic_cauchy_entropy_payment.md`,
+  `d0821129d649ddee93f9388dbfb7c63505110de8`, pays adverse SINGLE-DENSITY
+  Cauchy entropy in the useful negative auxiliary direction if a>1/sigma.
+  It does not pay a power-pair or a moving sheared-Bessel term. Independent
+  review is underway at this checkpoint.
+- The fixed-m shift-entropy/flux theorem was already proved by challenge
+  at `17c91d6757853117d5e2172c1a5c98baca459756`, audit
+  `14a388026adaf092c727cce19af2234ab1682278`. Root's parallel reconstruction
+  is credited as a reconstruction, with a simpler Lp proof of kernel-entropy
+  finiteness. Do not double-count it as a new matrix-flux result.
+- A complete spatial entropy rectangle still needs the correct physical
+  flux carrier, actual source and auxiliary fine-face sign. The sheared
+  Bessel observation cancels transport but creates a noncommon moving
+  carrier; polynomial tails improve its entropy comparison without
+  automatically paying that derivative. A changing Bessel scale also
+  changes the Stein numerator and cannot be called a passive label.
+- Fresh-cohort pressure and Student covariance floors do not unsmooth X.
+  The full-PTC birth-cell pressure interpolation is dominated by the direct
+  same-premise birth-focal ceiling; no exponent bootstrap survives. Paying
+  order 1/h fresh birth faces retains that extra factor.
+- For the native common-row gate, the source retains (ST)^beta and the
+  explicit overlap certificate deteriorates exponentially in the full
+  likelihood action. Larger height, sharper metric or smaller mollifier
+  alone does not close this loop. Need a relative communicating-cohort
+  source estimate, stronger overlap, or a proved compatible parameter choice.
 
-## Important negative results and antecedents
+## Antecedents and constraints
 
-HPS rules out universal full-phase adjoint Lq/LlogL; its focal example
-also permits singular spatial marginals at one prescribed time. Neither
-is a classical target counterexample. The reverse Bessel-carrier Fisher
-swap and universal collision-only small-power monotonicity are disproved
-in their exact auxiliary scopes. Old NGB/KCS/MAL already give noisy
-hyperplane/covariance bounds; the new weighted functional must not be
-reported as the first noisy-spread result. An O(T) source cannot simply
-be subtracted from a T^P rare cohort. Every original receiver is retained.
+NGB/KCS/MAL already established related noisy hyperplane/covariance bounds.
+GHO (`7a6bd2f51cba276795072c1a020949ff80f05ae9`) already used Gaussian plus
+small polynomial infinitely divisible tails; TSA/TAF already used stable
+auxiliary flows. The new claims are their explicitly proved interfaces.
+HPS excludes general full-phase adjoint Lq/LlogL and permits a singular
+spatial law at one focal time; these are not target counterexamples.
+CFE (`5e552aedd18d52465cb0d19f1b5f94a84f65d5f5`) refutes generic one-contact
+Jacobian entropy, even for bounded-source smooth constant-row solutions;
+its examples do not contain the required opposing sharp extrema.
 
-## Active workers and next executable action
+The earlier RWO32 gate is still o(T^P), P=3+2sigma+min(d,sigma), on the SAME
+source histories. Its PRF coefficient class is position independent in a
+nondegenerate forecast chart, so it cannot be imported at focus or for a
+full-phase-dependent row. Keep fixed small T, then classical j, then alpha.
 
-Root owns navigation/publication, the denominator, new barriers and the
-overall target bridge. `adjoint_duality` is deriving the auxiliary
-spatial-heat Hessian and conditional-ratio entropy. `regularisation_challenge`
-is testing the moment/large-mark-killing pressure interface against the
-precise earlier PWI/FPI results. `kinetic_mollification` is auditing the
-terminal source passage and testing a remaining-time stable mollifier
-whose generator is paid by an actual additional row.
+## Active continuation
 
-**Next action:** combine the density-weighted current-X gap with an exact
-auxiliary dissipation or spacetime moment identity, retaining its mixed
-term, scale factors and literal source. If that fails, isolate the exact
-failed absorption and continue the native kinetic-metric source route.
-Continue until the fixed deadline, a complete audited resolution, or an
-actual execution boundary. No background work is claimed after a final reply.
+Root owns navigation/publication, cross-route synthesis and the adverse
+Cauchy charge. Adjoint is deriving the polynomial-observer/sheared-potential
+comparison and exact moving derivative. Challenge audits that observer and
+is testing a genuine source-correct physical fine-face estimate. Kinetic
+is testing the common-union-row C17 gate and sharper retention/overlap.
+
+**Next executable action:** write the exact original-mass background entropy
+and/or sheared-Bessel rectangle with the new reverse-carrier budget, showing
+the power on EVERY coefficient-label and relative-Fisher error; alternatively
+obtain a relative source bound on the actual common component for C17.
+Continue until the fixed deadline, an audited complete resolution, or an
+actual execution boundary. No background continuation is claimed after a
+final reply.
 
 ## Exact target
 
