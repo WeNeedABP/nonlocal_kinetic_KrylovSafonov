@@ -14,7 +14,7 @@ Read the [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRO
 | Late continuation | `58482afd6e5d44c392ac7366aed5ec78f7a97da8` | Full compatible-source laws, capping and original receivers, common-row conditional retention, physical-time and signed-current gaps |
 | Morning continuation | `393ad2a2350cc0a40926cce1cfc1db86b02f1de3` | Forecast coefficient classes, quantitative communication lower margin, unresolved same-history source upper bound, posterior-law and causal-observer routes |
 
-The afternoon and late windows are closed. Morning's latest recorded observation is 19 November 13:03:56 UTC (14:03:56 Europe/Zurich), with a commit at 13:05:54 UTC. No morning closeout is recorded. Its README and milestone wording lag the final available commit; those historical versions are kept unchanged. No timed mathematical work is authorized by this organizational checkpoint.
+The afternoon and late windows are closed. Morning's latest recorded observation is 19 November 13:03:56 UTC (14:03:56 Europe/Zurich), with a commit at 13:05:54 UTC. No morning closeout is recorded. Its README and milestone wording lag the final available commit; those historical versions are kept unchanged. Those historical records do not authorize a window; the new active window above is authorized by the current user launch.
 
 ## Claim and evidence discipline
 
@@ -67,14 +67,14 @@ SUMMARY: All-dimensional small-order full-class results and their original assum
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read exact sources and matching audits; unrestricted intermediate-order target remains open.
 
 FILE: research/2026-11-19-duality-regularisation/README.md
-SOURCE_HASH: 00233e750142c0002e9e176fbff8d8d8d0c505f8
+SOURCE_HASH: 81996be3d437ca92926cd5c886f4fc2112d66084
 STATUS: ACTIVE_RESEARCH_INDEX
-SUMMARY: Audited actual-law forecast power gap, moment-free original-history chain rule, source-safe Bessel estimates and native forecast receivers; exact target remains open.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Convert repeated power nonmaximality into a spatial or same-history native overlap estimate; exact source and audit versions govern.
+SUMMARY: Audited density-weighted current-position gap, exact moving-focus ledger, uniform native small-height contacts and inverse-Gramian metric payment; exact target remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
 
 FILE: research/2026-11-19-duality-regularisation/SOURCE_INDEX.md
-SOURCE_HASH: fed1a08975aeba6459e039b72a02754a186fd107
+SOURCE_HASH: 4c3fa20992f4dbe598e8d71028055a39477f305f
 STATUS: ACTIVE_RESEARCH_INDEX
-SUMMARY: Audited actual-law forecast power gap, moment-free original-history chain rule, source-safe Bessel estimates and native forecast receivers; exact target remains open.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Convert repeated power nonmaximality into a spatial or same-history native overlap estimate; exact source and audit versions govern.
+SUMMARY: Audited density-weighted current-position gap, exact moving-focus ledger, uniform native small-height contacts and inverse-Gramian metric payment; exact target remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
 

@@ -400,3 +400,203 @@ STATUS: PRESERVED_SOURCE_VERSION
 SUMMARY: Relative contact costs and one-reset forecast communication.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete named source, hypotheses and matching review govern; no unrestricted target closure is inferred.
 
+## Fourth milestone: density-weighted current-position gap and kinetic metric
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_adaptive_normal_forecast_collision.md
+SOURCE_HASH: 6131e5f1148e904ea850258aa46e565b4fc030ab
+STATUS: AUXILIARY_RESEARCH_SOURCE
+SUMMARY: Forecast collision coercivity with an arbitrary measurable posterior normal. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_inverse_gramian_concave_metric.md
+SOURCE_HASH: b4de799641688913e86d9eed0c8eb0ff447a529f
+STATUS: AUXILIARY_RESEARCH_SOURCE
+SUMMARY: An inverse kinetic Gramian pays the whole metric charge. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_natural_scale_current_position_posterior_spread.md
+SOURCE_HASH: 64493204eeffdcab6fa4045c30a818d167c74725
+STATUS: AUXILIARY_CANDIDATE_REVIEW_SCOPE_REQUIRED
+SUMMARY: From the forecast envelope to ordinary noisy-position posterior spread. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_actual_adaptive_envelope_chain_rule.md
+SOURCE_HASH: 2c16ebffa3b13144ac117bfb19867b119ac20687
+STATUS: AUXILIARY_RESEARCH_SOURCE
+SUMMARY: Actual-law maximum gap for the adaptive posterior-normal envelope. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_conditional_cohort_observation_bound.md
+SOURCE_HASH: cff425112c5ef4cb4d162e2c87bf4cccf7bfb460
+STATUS: AUXILIARY_RESEARCH_SOURCE
+SUMMARY: Conditional cohorts: a linear observation bound and the remaining composition interface. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_density_weighted_adaptive_deficit.md
+SOURCE_HASH: 57e9e47ff52ad02ae0ad31d81cbf8d525e0978fd
+STATUS: AUXILIARY_RESEARCH_SOURCE
+SUMMARY: Density-weighted adaptive deficits: original collision and a moving-focus ledger. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_raw_position_density_weighted_gap.md
+SOURCE_HASH: 1cc36f4d05e436ae240cd07092f0a5e73a20cf4c
+STATUS: AUXILIARY_RESEARCH_SOURCE
+SUMMARY: A relative density-weighted gap at the ordinary current position. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_concave_metric_payment.md
+SOURCE_HASH: d85d2f59f7b635d8ed00986321c704eb4a6d58da
+STATUS: AUXILIARY_RESEARCH_SOURCE
+SUMMARY: Concave jump dissipation pays a growing forecast metric. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_full_phase_concave_metric.md
+SOURCE_HASH: 8762a2589b94759d5548b838952e428a7dc15fb6
+STATUS: AUXILIARY_RESEARCH_SOURCE
+SUMMARY: Full phase concave metric payment: fixed velocity precision and a signed Riccati option. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_lower_tail_and_constant_row_sources.md
+SOURCE_HASH: 7c7daba997c1f990183ee446e49e7ab7639f378b
+STATUS: AUXILIARY_RESEARCH_SOURCE
+SUMMARY: Lower tails and explicit constant-row forecast sources. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_original_law_small_height_witnesses.md
+SOURCE_HASH: 160ab4889cfff91ce76e7036d9d4f425e398cf55
+STATUS: AUXILIARY_RESEARCH_SOURCE
+SUMMARY: Original own-law witnesses give uniform small-height contact confinement. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_quantitative_velocity_cone_gap.md
+SOURCE_HASH: 4a6711adc189d4be761ff27f1fc9906d98a22a21
+STATUS: AUXILIARY_RESEARCH_SOURCE
+SUMMARY: A quantitative velocity-cone gap and its precise contact consequence. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_terminal_focal_single_law.md
+SOURCE_HASH: 8d018e78ec1e1dc60097557ee1a3cf06bc04395b
+STATUS: AUXILIARY_CANDIDATE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A terminal focal law for one concavely transformed forecast envelope. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_directional_deficit_and_posterior_spread.md
+SOURCE_HASH: 077a7a8085ac5b6ba6514fa86e40f015aefa9e65
+STATUS: AUXILIARY_RESEARCH_SOURCE
+SUMMARY: Directional point deficits control posterior hyperplane concentration. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_moving_forecast_density_power_bound.md
+SOURCE_HASH: cc6ab22c6c96a8f65c7b07a3d7188a8a9ca15f06
+STATUS: AUXILIARY_RESEARCH_SOURCE
+SUMMARY: Density powers along a moving forecast: exact transport cancellation and relative growth. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_small_floor_barriers_and_two_colour_contact_compactness.md
+SOURCE_HASH: dbcd04ebd430f3ff726be9009ba895f32bc24c99
+STATUS: AUXILIARY_RESEARCH_SOURCE
+SUMMARY: Small-floor anchor barriers and uniform future two-colour contact compactness. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_actual_adaptive_envelope_chain_rule.md
+SOURCE_HASH: 1f541b939da56b29b99e1a5879171717c7746285
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: actual adaptive-normal envelope maximum gap. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_concave_metric_payment.md
+SOURCE_HASH: 791df38959f2dc8b880b307d65b0e464dc742423
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of concave payment for a growing forecast metric. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_density_weighted_adaptive_deficit.md
+SOURCE_HASH: effe4c64a1e547537b6a49a33dab396a96b3efe3
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of density-weighted adaptive deficits. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_directional_deficit_posterior_spread.md
+SOURCE_HASH: b3f0fe700bbd1bb80e2eda7522541bc55793d306
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: directional deficit and posterior hyperplane spread. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_full_phase_concave_metric.md
+SOURCE_HASH: cb6bbd07ac460dd9f540ac7a558b9dd66ed165e7
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent analytic audit of full phase concave metric payment. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_native_unpenalized_forecast_source.md
+SOURCE_HASH: 6386d807dc0e68947c5c8aeb3d55803c31379c04
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: native unpenalized forecast source. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_original_law_small_height_witnesses.md
+SOURCE_HASH: 937582341da038e30e2da40131f142a7f2b60576
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of original-law small-height witnesses. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_quantitative_velocity_cone_gap.md
+SOURCE_HASH: b086cdd1f707c991b7d5205d074340bf8fbc441d
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: quantitative native velocity-cone gap. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_raw_position_density_weighted_gap.md
+SOURCE_HASH: f309740cca195f6ebc0b654ce0bf31365443d348
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of the raw-position density-weighted gap. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_adaptive_normal_collision.md
+SOURCE_HASH: d4a7ea1ae46cd616d6b212aa8180050e7789133f
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: arbitrary posterior-normal forecast collision. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_lower_tail_constant_row_sources.md
+SOURCE_HASH: 18993bcc2888de494da2e07a03f0a9383823e36a
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: lower tails and constant-row forecast sources. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_moving_forecast_density_power.md
+SOURCE_HASH: b387cf934ca246d1b2858f67c23d501d071045e5
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of the moving-forecast density-power denominator. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_conditional_cohort_bound.md
+SOURCE_HASH: 3cc7bf5124fc28944ce89f21f99ea30073c12402
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: conditional-cohort observation norm. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_inverse_gramian_metric.md
+SOURCE_HASH: e395e3d832681cd6d38b039db6c435f0b3586766
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: inverse kinetic Gramian contact metric. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_small_floor_contact_compactness.md
+SOURCE_HASH: a2f7f5d3756943d43e8cb45be70758c25189965f
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: small-floor barriers and future two-colour compactness. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_adaptive_normal_forecast_collision.md
+SOURCE_HASH: ce5fec094ce4c03f4e960e1c72191713f4e85de6
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Audit: collision coercivity for measurable adaptive normal fields. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+
+FILE: research/2026-11-19-duality-regularisation/versions/mollification_terminal_focal_single_law_0224cc3.md
+SOURCE_HASH: 0224cc3c5bae660860b5608200f4567bfc05aa78
+STATUS: PRESERVED_SOURCE_VERSION
+SUMMARY: A terminal focal law for one concavely transformed forecast envelope. Complete statement and version-matched review govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain exact original-law, observation-scale, source, stopping and limiting-order premises in the linked source.
+

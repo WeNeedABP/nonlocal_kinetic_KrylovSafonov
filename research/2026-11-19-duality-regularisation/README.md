@@ -3,89 +3,82 @@
 **ACTIVE; OPEN_TARGET.** Fixed window: 14:59:36–21:59:36 UTC
 (15:59:36–22:59:36 Europe/Zurich). The explicit new seven-hour authorization
 replaces expired windows and inherited four-hour wording.
+The complete [target](../../docs/research/TARGET.md) is unchanged and copied
+verbatim in the [checkpoint](../../checkpoint.md). Work continues on
+`research/2026-11-19-duality-regularisation` from integrated main `e06c2ac`.
 
-The complete [target](../../docs/research/TARGET.md) is unchanged and is
-copied verbatim in the root [checkpoint](../../checkpoint.md). The branch
-`research/2026-11-19-duality-regularisation` continues integrated main `e06c2ac`.
+## Strongest dual result
 
-## Strongest established result
+The [ordinary-position density-weighted gap](notes/duality_raw_position_density_weighted_gap.md)
+holds for every existing conservative original law with predictable even
+stable rows, arbitrary initial tails, every fixed p>=1, and no moments.
+[Independent audit](audits/challenge_audit_raw_position_density_weighted_gap.md).
+For `epsilon=h^(1/sigma)`, `delta=L h epsilon`, and
+`rho=G_(delta^2)*Law(X_t)`, it gives
 
-The [actual-law forecast power theorem](notes/challenge_actual_law_forecast_power_gap.md)
-now gives a quantitative gap below an exact point-prior maximum for every
-existing conservative kinetic law with predictable increment-even stable
-rows. It permits q=2 and arbitrary initial laws without moments.
-[Independent audit](audits/root_audit_actual_forecast_power_gap.md).
+`D_p >= gamma_p F_delta integral rho^p`.
 
-For observation scale h, set epsilon=h^(1/sigma). Observe
-`(X+cV,V)` with independent Gaussian widths `h epsilon,epsilon`, apply the
-fixed velocity Bessel potential J, and average the sharp perspective over
-`c=hu`, with `omega(u)=(15/16)(1-u^2)^2` on [-1,1]. If Fbar is this
-functional, F_delta its exact unit point value, and M the original mass,
-then structural constants eta,nu>0 give
+Here D_p is the rho^p-weighted deficit from the exact scalar point maximum,
+maximized over arbitrary measurable posterior normal fields. The geometric
+corollary gives a structural fraction of the rho^p mass with truncated
+original-velocity spread in every direction at scale epsilon. Conditional
+covariance has the corresponding lower bound when its second moment exists.
 
-`1-Fbar_h(mu_t)/(M F_delta(h)) >= min{eta,nu t/(2h)}`.
+The proof combines the [adaptive original collision](notes/challenge_adaptive_normal_forecast_collision.md),
+its [actual-history envelope chain rule](notes/duality_actual_adaptive_envelope_chain_rule.md),
+the [density-weighted version](notes/duality_density_weighted_adaptive_deficit.md),
+and the [individual moving-focus denominator estimate](notes/root_moving_forecast_density_power_bound.md).
+Taking c(s)=t-s cancels free transport exactly and ends at c=0. No averaging
+or noisy-forecast-to-current-position transfer is needed for this theorem.
+The [point-deficit geometry](notes/root_directional_deficit_and_posterior_spread.md)
+uses truncated distances, so it has no hidden moment assumption.
 
-The proof has three separately reviewed components:
+Historical NGB/KCS/MAL already contain noisy-position slab/covariance results.
+The current contribution is the explicit actual-law weighted functional and
+its relative source/normalization ledger, not a claim that noisy spread was
+previously unknown. Every true signed source remains a separate exact term.
 
-1. [Original collision coercivity](notes/duality_forecast_average_collision_coercivity.md)
-   bounds the full original collision by `[-nu C0 M+B Dbar]/h`.
-2. [Forecast averaging](notes/root_forecast_averaged_power_ledger.md)
-   bounds transport by `sqrt(10 M F_delta Dbar)/h`; the moving-scale
-   forecast term has the analogous constant sqrt5.
-3. [The same-history chain rule](notes/duality_actual_history_forecast_chain_rule.md)
-   keeps the original jump compensator, including heavy tails. A separate
-   killed-law argument retains the literal exit receiver and quantitative
-   logarithmic source charge before removing the stop.
+## Native contacts and kinetic regularisation
 
-This is an observation nonconcentration theorem, not a full-phase density
-estimate or a proof of the target Holder bound. Its conversion into a
-spatial result remains the central task.
+- [Small-floor barriers](notes/root_small_floor_barriers_and_two_colour_contact_compactness.md)
+  choose their floor AFTER the old quantitative cone gap is fixed, avoiding
+  a circular constant choice. [Original own-law witnesses](notes/mollification_original_law_small_height_witnesses.md)
+  supply unconditional small-height contact confinement, uniform as alpha
+  decreases, through one structural short horizon. It is not a rare-cohort bound.
+- [Pure-forecast native sources](notes/mollification_native_unpenalized_forecast_source.md)
+  remove the explicit velocity-penalty debit. [Constant-row refinements](notes/mollification_lower_tail_and_constant_row_sources.md)
+  retain every receiver and make outer-tail charges proportional to actual
+  height rather than to a cap. The original normalized source remains.
+- [Concavity](notes/mollification_concave_metric_payment.md), the
+  [full-phase extension](notes/mollification_full_phase_concave_metric.md), and
+  the [inverse Gramian](notes/challenge_inverse_gramian_concave_metric.md)
+  give an integrable critical logarithmic metric charge. In the zero terminal
+  inverse-covariance case, both original contact coordinates converge to the
+  actual center. The [terminal-law construction](notes/mollification_terminal_focal_single_law.md)
+  is separately stated and reviewed; its declared continuity/source/stop
+  scope must be checked before reuse.
 
-## Supporting results and obstructions
+## Retained results, obstructions, and next action
 
-- [All-order positive Bessel matrix potential](notes/challenge_all_order_bessel_matrix_potential.md),
-  [pair ledger](notes/challenge_physical_auxiliary_bessel_pair_ledger.md),
-  and [reciprocal source estimate](notes/root_bessel_reciprocal_source_bound.md)
-  preserve the exact original/observed mass distinction. Finite signed
-  sources have an integrable logarithmic auxiliary charge.
-- [Shift entropy](notes/challenge_bessel_shift_entropy_flux_coercivity.md)
-  and [bounded conditional entropy](notes/challenge_bounded_conditional_entropy_budget.md)
-  pay their specified score carriers. The physical covariance current is
-  explicit; it cannot be discarded.
-- [Thin-fiber coercivity](notes/duality_sharp_power_thin_fiber_collision.md)
-  survives [small arbitrary contamination](notes/challenge_thin_bulk_collision_stability.md).
-  [General source deficits](notes/duality_general_prior_collision_deficit_bound.md)
-  and [near-maximality](notes/duality_near_maximum_collision_coercivity.md)
-  lead to the forecast collision estimate above.
-- [Polynomial-tail priors](notes/duality_polynomial_tail_small_power_obstruction.md)
-  rigorously defeat universal collision-only small-power negativity at one
-  fixed contrast. A [Gaussian focusing diagnostic](notes/challenge_gaussian_intermediate_focus_diagnostic.md)
-  identifies a separate fixed-observation obstruction (see its review status).
-  The [computations](computations/README.md) are exploratory and not proofs.
-- [Fractional](notes/mollification_fractional_forecast_penalty.md),
-  [bounded](notes/mollification_bounded_forecast_penalty.md), and
-  [actual-velocity-centered](notes/mollification_actual_velocity_centered_own_envelopes.md)
-  envelope penalties have exact full-tail ledgers.
-  [Signed receiving reserves](notes/mollification_signed_receiving_reserve.md)
-  and [whole near-focus receiver regions](notes/mollification_near_focus_shared_receivers.md)
-  retain original profiles and avoid an artificial small-volume loss.
+The earlier [forecast-average actual-law gap](notes/challenge_actual_law_forecast_power_gap.md),
+[Bessel source bound](notes/root_bessel_reciprocal_source_bound.md), exact
+[physical/auxiliary ledger](notes/challenge_physical_auxiliary_bessel_pair_ledger.md),
+and [conditional entropy](notes/challenge_bounded_conditional_entropy_budget.md)
+remain available with their matching audits. The
+[reverse-carrier](notes/duality_relative_fisher_carrier_obstruction.md) and
+[collision-only](notes/duality_polynomial_tail_small_power_obstruction.md)
+obstructions remain material. [Numerical probes](computations/README.md)
+are diagnostics, not proof certificates.
 
-The [source/review index](SOURCE_INDEX.md) records exact hashes and pending
-reviews. The [primary-source check](notes/mollification_primary_sources_and_earlier_routes.md)
-explains which local Aleksandrov/Niebel mechanisms transfer and which do not.
+Next: derive the auxiliary spatial-heat/moment energy for the relative
+current-X gap, retaining mixed currents, density weights and real exits;
+or match the focusing contact law to a valid same-history communication
+estimate. The inverse-Gramian metric does not pay the generally divergent
+common-label Jensen debit. PRF/RWO require a nondegenerating forecast chart
+and cannot simply be applied at its focus. The unrestricted target is open.
 
-## Next mathematical actions
-
-Convert the actual-law gap at repeated scales into a spatial capacity,
-projection, or native two-population estimate. Do not infer density merely
-from a uniform nonmaximality constant. In parallel, use the audited
-envelope identities to pay native normalization and rare-cohort losses on
-the same original histories. Fixed-exponent contact compactness has a separate passing audit; it is
-not an exponent-uniform receiving radius.
-
-## Preservation
-
-Previous navigation versions, all historical research, catalogs, and exact
-superseded note versions are retained. [Execution metadata](provenance/execution.json)
-keeps the fixed clock and branch. Connector commits preserve the complete
-remote tree and update only task-owned paths with non-force ref updates.
+The [exact source/review index](SOURCE_INDEX.md) lists every current proof,
+audit, preserved revision and its scope. Historical sources, previous
+navigation and all numerical raw bytes remain preserved. The fixed clock
+is in [execution metadata](provenance/execution.json); publication uses the
+complete remote tree and non-force branch updates.

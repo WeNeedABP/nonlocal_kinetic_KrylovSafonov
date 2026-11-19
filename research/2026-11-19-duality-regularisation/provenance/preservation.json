@@ -143,6 +143,56 @@
       "object_type": "blob",
       "size_bytes": 10009,
       "reason": "Exact second published duality milestone navigation before the forecast-average actual-law result"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-three/README.md",
+      "source_commit": "a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6",
+      "git_blob_sha": "edde0bcca6c9894e887758bd32804b78dc66cbed",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4213,
+      "reason": "Exact third published duality milestone navigation before density-weighted current-position and inverse-Gramian results"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-three/SUMMARY.md",
+      "source_commit": "a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6",
+      "git_blob_sha": "1a88d5fab52899dc356943e19b27f2ef125cfe3b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7452,
+      "reason": "Exact third published duality milestone navigation before density-weighted current-position and inverse-Gramian results"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-three/checkpoint.md",
+      "source_commit": "a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6",
+      "git_blob_sha": "961264cc31e0ca067b742732171937b46e0a4290",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10619,
+      "reason": "Exact third published duality milestone navigation before density-weighted current-position and inverse-Gramian results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-three/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6",
+      "git_blob_sha": "00233e750142c0002e9e176fbff8d8d8d0c505f8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5281,
+      "reason": "Exact third published duality milestone navigation before density-weighted current-position and inverse-Gramian results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-three/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6",
+      "git_blob_sha": "fed1a08975aeba6459e039b72a02754a186fd107",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 27834,
+      "reason": "Exact third published duality milestone navigation before density-weighted current-position and inverse-Gramian results"
     }
   ]
 }
