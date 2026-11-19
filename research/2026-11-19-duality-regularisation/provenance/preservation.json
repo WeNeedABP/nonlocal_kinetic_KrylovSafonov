@@ -343,6 +343,56 @@
       "object_type": "blob",
       "size_bytes": 77748,
       "reason": "Exact sixth published duality milestone navigation before the source-paid Krylov, exponential Doob and actual-clock remaining-risk estimates"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-seven/README.md",
+      "source_commit": "6645943edf6940049c3c4f32518c53ecdedf0e22",
+      "git_blob_sha": "329a94b7b6dc93e2ef730a312c16fef529842036",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4619,
+      "reason": "Exact seventh published navigation before receiver-relative sources and coherent characteristic bridge regularisation"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-seven/SUMMARY.md",
+      "source_commit": "6645943edf6940049c3c4f32518c53ecdedf0e22",
+      "git_blob_sha": "d3e76f379f16c1ad804c7b465f9d7db89321fa02",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7714,
+      "reason": "Exact seventh published navigation before receiver-relative sources and coherent characteristic bridge regularisation"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-seven/checkpoint.md",
+      "source_commit": "6645943edf6940049c3c4f32518c53ecdedf0e22",
+      "git_blob_sha": "67d2fd4afeed6e4532ef8b351eb58deed2cd77cf",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 19441,
+      "reason": "Exact seventh published navigation before receiver-relative sources and coherent characteristic bridge regularisation"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-seven/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "6645943edf6940049c3c4f32518c53ecdedf0e22",
+      "git_blob_sha": "a17f951473446ab0d43eb0180df49d3e9fba7650",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8226,
+      "reason": "Exact seventh published navigation before receiver-relative sources and coherent characteristic bridge regularisation"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-seven/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "6645943edf6940049c3c4f32518c53ecdedf0e22",
+      "git_blob_sha": "8701b211ae542de96ecd40c7d6cbe6ec7be3bd19",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 96357,
+      "reason": "Exact seventh published navigation before receiver-relative sources and coherent characteristic bridge regularisation"
     }
   ]
 }

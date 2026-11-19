@@ -67,14 +67,14 @@ SUMMARY: All-dimensional small-order full-class results and their original assum
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read exact sources and matching audits; unrestricted intermediate-order target remains open.
 
 FILE: research/2026-11-19-duality-regularisation/README.md
-SOURCE_HASH: a17f951473446ab0d43eb0180df49d3e9fba7650
+SOURCE_HASH: 02e08eaa56d4a1edc631092df00356a108dd71cc
 STATUS: ACTIVE_RESEARCH_INDEX
-SUMMARY: Audited source-paid phase/spatial Krylov estimates, upper/lower exponential Doob ledgers, native soft pair separation and an actual-clock remaining-risk Fisher band theorem; original-position communication and the unrestricted target remain open.
+SUMMARY: Audited source-paid phase/spatial Krylov, receiver-relative log/power ledgers, contact cooling and coherent characteristic square-root current estimates; across-history transport, original-position communication and the exact target remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
 
 FILE: research/2026-11-19-duality-regularisation/SOURCE_INDEX.md
-SOURCE_HASH: 8701b211ae542de96ecd40c7d6cbe6ec7be3bd19
+SOURCE_HASH: 3900d9742cf97045d842d190e01477435d72e913
 STATUS: ACTIVE_RESEARCH_INDEX
-SUMMARY: Audited source-paid phase/spatial Krylov estimates, upper/lower exponential Doob ledgers, native soft pair separation and an actual-clock remaining-risk Fisher band theorem; original-position communication and the unrestricted target remain open.
+SUMMARY: Audited source-paid phase/spatial Krylov, receiver-relative log/power ledgers, contact cooling and coherent characteristic square-root current estimates; across-history transport, original-position communication and the exact target remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
 

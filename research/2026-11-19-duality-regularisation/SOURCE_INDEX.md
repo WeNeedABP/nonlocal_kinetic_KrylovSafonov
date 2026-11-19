@@ -1140,3 +1140,167 @@ STATUS: PRESERVED_SOURCE_VERSION
 SUMMARY: A constant-upper reference Doob law with one source, reserve, and entropy ledger. Complete statement and version-matched audit govern; no target closure is inferred.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
 
+## Eighth milestone: receiver-relative source and coherent characteristic regularisation
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_precurrent_alive_frame_and_fixed_birth_carrier.md
+SOURCE_HASH: 2a0e722fd93c537ff5de89abc5c92e11671144bd
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A pre-current alive cohort, its full current bridge, and a fixed birth carrier. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_quadratic_weighted_stein_currents.md
+SOURCE_HASH: 3ae3d26ac5e716c49ea0f886889981985a5e7a92
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Quadratic weighted Stein currents under arbitrary observation. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_student_conditional_frostman_and_fourier_frame.md
+SOURCE_HASH: 32e1a4957bc5cf07352ae829217f1745716d6db2
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Every-output conditional velocity concentration and a fractional Fourier frame. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_characteristic_square_root_features_and_once_paid_current.md
+SOURCE_HASH: 56f9d01231e3a51fda00c6efa620b396ecaf9e06
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Characteristic square-root features: homogeneous Brier current and a once-paid source window. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_source_relative_overlap_and_joint_colour_criterion.md
+SOURCE_HASH: 509c2275b94f4739f12c04d90243fa63213e85c7
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Source-relative overlap: exact receiver loss and a joint entropy/colour criterion. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_spatial_gaussian_amplitude_comparison_and_surviving_current.md
+SOURCE_HASH: 34b4cb10f71d5bf731f3bf70ee5b822f6b32ea45
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Spatial Gaussian amplitude comparison: exact average and the surviving current. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_annealed_metric_contact_source.md
+SOURCE_HASH: 84065e3eeb06e7b711b1620b00f6953387ac74e4
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Cooling the original contact height while increasing the metric amplitude. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_gaussian_amplitude_band_spike_counterexamples.md
+SOURCE_HASH: 34969583cbef43867c378adc178389e84dff8402
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Conditional information can have an arbitrarily narrow Gaussian-amplitude spike. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_velocity_enlarged_barriers_forecast_fibre_gap.md
+SOURCE_HASH: ee167dae433c3a9e5faa803e038b65f3ae69fb4b
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Velocity-enlarged barriers separate forecast fibres for a pure spatial pair. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_gaussian_posterior_stein_birth_payment.md
+SOURCE_HASH: cad5458f4a16e48daa8c27e8ccce0d8fb85a44bb
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Gaussian posterior secants pay squared-feature bridge currents in their own carrier. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_receiver_weighted_power_source.md
+SOURCE_HASH: 58694b27feab8f6f015cf683a92ea1c3e80d2e7d
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: The positive perspective family behind the receiver-weighted logarithm. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_receiver_weighted_relative_log_source.md
+SOURCE_HASH: bbca53f83c37f8be46bdf38c0aadc28d4f451c8c
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A receiver-weighted relative logarithm pays the overlap-conditioning current. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_characteristic_square_root_features.md
+SOURCE_HASH: 6e739f782d1de93f9a72a658926fb3c978a9e197
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of characteristic square-root feature chronology. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_gaussian_posterior_stein_birth.md
+SOURCE_HASH: 4a9ec24696e5339d1acec783ef92f527a7445908
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of Gaussian posterior Stein birth payment. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_gaussian_amplitude_spike_counterexamples.md
+SOURCE_HASH: 4927c0676a326a3523ef52bfd9e191a045e9792b
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: fixed-family Gaussian amplitude spikes. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_quadratic_weighted_stein_currents.md
+SOURCE_HASH: 4ea7308dd8118dad53bef43d0829173db7f479f2
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: arbitrary-observer quadratic Stein currents. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_receiver_weighted_log_and_power_sources.md
+SOURCE_HASH: 2a6d42c720337747fb7ee7006371964f891fce54
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: receiver-weighted logarithmic and power sources. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_narrower_class_exponential_step.md
+SOURCE_HASH: d56fad54e43d75d6f37b7a040f2d97d2deedf05f
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of the narrower-class exponential step. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_precurrent_alive_frame_birth_carrier.md
+SOURCE_HASH: fd3ec181d7a8be2a450bb7a7ffb04fc4b854da4f
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of the pre-current frame and fixed birth carrier. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_student_frostman_fourier_frame.md
+SOURCE_HASH: 9429942b2bf5dd53e868ba84b4f08348cba476b6
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of every-output Frostman and Fourier estimates. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_annealed_metric_contact_source.md
+SOURCE_HASH: 4bf8eecb149e64bc1a6829c7cb5922859e90990b
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: deterministic cooling of the original contact height. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_conditional_frostman_fourier_frame.md
+SOURCE_HASH: 15bcaefe565703392e73d9e4cb75c4901d199e64
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Audit: conditional Student concentration and the directional Fourier frame. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_projected_two_clock_rectangle.md
+SOURCE_HASH: 45e9985db4a9e09c70308b0d7e2ae1ca3908c349
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Audit of the projected two-clock rectangle and its retained covariance debt. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_quadratic_weighted_stein_currents.md
+SOURCE_HASH: 7be8c4bef324cdd144ea775d70e859f7631026ce
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: arbitrary-observer quadratic Stein currents. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_source_relative_overlap_and_joint_gate.md
+SOURCE_HASH: dc341d01368e12601116e9b4d060c7e2ad3ecdb8
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: positive actual-activity overlap and the joint entropy gate. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/versions/duality_source_relative_overlap_and_joint_colour_criterion_41885f1.md
+SOURCE_HASH: 41885f125ad21bfa9293d693ca9d3cd44e2a6a29
+STATUS: PRESERVED_SOURCE_VERSION
+SUMMARY: Source-relative overlap: exact receiver loss and a joint entropy/colour criterion. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+
+FILE: research/2026-11-19-duality-regularisation/versions/root_gaussian_posterior_stein_birth_payment_78c8ad5.md
+SOURCE_HASH: 78c8ad5cc29c69a956bffe379c759ae8b85d3830
+STATUS: PRESERVED_SOURCE_VERSION
+SUMMARY: Gaussian posterior secants pay squared-feature bridge currents in their own carrier. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
+

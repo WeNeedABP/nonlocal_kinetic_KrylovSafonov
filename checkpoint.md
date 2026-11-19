@@ -7,7 +7,7 @@
 - Start: **2026-11-19 14:59:36 UTC** (15:59:36 Europe/Zurich).
 - Deadline: **2026-11-19 21:59:36 UTC** (22:59:36 Europe/Zurich).
 - Seven hours authorized by the current launch. Latest observation for this
-  checkpoint: **19:23:51 UTC**, about **4h24m elapsed**. About 2h36m remain;
+  checkpoint: **2026-11-19 20:16:49 UTC**. The fixed deadline remains 21:59:36 UTC;
   continue actual substantive work while the environment permits it.
 - Repository `lukasniebel/nonlocal_kinetic_KrylovSafonov`; branch
   `research/2026-11-19-duality-regularisation`; initial main
@@ -20,11 +20,12 @@
   `a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6`, and
   `80237b359d834e39e104409ee699fb9034ac2376`, and
   `f8e599959f07fb68ef39932d18d2ee3de38cbabb`, and
-  **`a3a125846f189bd63bc3bb2d98255bbca44f75ac`**, pushed at 18:53:45 UTC.
-  This seventh bundle is being prepared/verified; the actual Git receipts
+  `a3a125846f189bd63bc3bb2d98255bbca44f75ac`, and
+  **`6645943edf6940049c3c4f32518c53ecdedf0e22`**, pushed at 19:28:31 UTC.
+  This eighth bundle is being prepared/verified; the actual Git receipts
   determine whether its commit and branch update have occurred.
 - Every changed navigation version is archived under
-  `docs/research/archive/2026-11-19-duality-milestone-*`. Sixth-milestone
+  `docs/research/archive/2026-11-19-duality-milestone-*`. Seventh-milestone
   verification is in this window's provenance. Historical research,
   authoritative target, catalogs and integrated-source ancestry remain intact.
 
@@ -37,6 +38,55 @@ A refutation must fix ONE tuple and defeat EVERY positive exponent and finite
 constant. Preserve original equation/exterior values, full receivers/tails,
 source norm and quantifiers. Increment evenness is not receiver symmetry.
 The exact target, copied below, remains OPEN.
+
+## Eighth-milestone leading results and current bottleneck
+
+All paths below are in `research/2026-11-19-duality-regularisation`.
+
+- Receiver comparison `509c2275b94f4739f12c04d90243fa63213e85c7`, root audit
+  `dc341d01368e12601116e9b4d060c7e2ad3ecdb8`, identifies the exact original
+  receiver loss of a specified reference common component. Relative log
+  `bbca53f83c37f8be46bdf38c0aadc28d4f451c8c` and power
+  `58694b27feab8f6f015cf683a92ea1c3e80d2e7d`, audited at
+  `2a6d42c720337747fb7ee7006371964f891fce54`, pay the conditioning current
+  while retaining actual source, rarity and low-height deletion costs.
+- Annealed contact source `84065e3eeb06e7b711b1620b00f6953387ac74e4`, root
+  audit `4bf8eecb149e64bc1a6829c7cb5922859e90990b`, proves a genuine
+  logarithmic small-source improvement on one fixed reference. Generic
+  deterministic cooling cannot improve its scalar order; the native
+  small-time source/common-mass certificate remains insufficient.
+- Arbitrary-observer quadratic current `3ae3d26ac5e716c49ea0f886889981985a5e7a92`,
+  root audit `7be8c4bef324cdd144ea775d70e859f7631026ce`, controls the
+  squared-feature current in its OWN carrier by square-root energy.
+  Gaussian posterior refinement `cad5458f4a16e48daa8c27e8ccce0d8fb85a44bb`,
+  audit `4a9ec24696e5339d1acec783ef92f527a7445908`, gives a pointwise
+  birth payment. Positive birth is favourable in the lower-risk
+  orientation and remains a cost in an upper Fisher estimate.
+- Characteristic source-window theorem `56f9d01231e3a51fda00c6efa620b396ecaf9e06`,
+  audit `6e739f782d1de93f9a72a658926fb3c978a9e197`, uses
+  `H_i^tau=E[sqrt(g_i(tau))|operational past, complete clock]`,
+  `tau=t(u)+r`. It pays all target-window bridge corrections by
+  `C R[K_A+2c(T+R)]` and transfers the original fine feature with
+  `C sqrt(T r[K_A+2cT])`. Source estimates are always averaged back
+  over the actual clocks. No unproved complete-clock compensator
+  identity or fresh per-lag law is used.
+- Same-cohort conditional Frostman/frame `32e1a4957bc5cf07352ae829217f1745716d6db2`
+  and pre-current/birth-carrier extension
+  `2a0e722fd93c537ff5de89abc5c92e11671144bd` retain their actual
+  physical-time and observation hypotheses. They do not yet pay a
+  moving weighted Fourier frame or the changing future covariance.
+- Amplitude spike diagnostic `34969583cbef43867c378adc178389e84dff8402`
+  refutes a fixed Gaussian amplitude-band bound for pointwise
+  conditional Fisher. It retains compact priors and includes balanced
+  Brier, interior-posterior Shannon and Hellinger variants. It is not
+  a target counterexample. Its complete proof and computation are saved.
+
+**Unpaid interface:** the across-history innovation current, changing
+spatial forecast projection and physical entropy faces still have to
+produce original-position communication. The coherent target construction
+repairs terminal/source chronology; it does not supply that positive face.
+An alternative is to make the exact relative receiver-loss or joint
+entropy/retention criterion strict at native parameters.
 
 ## Seventh-milestone leading results and precise open interfaces
 
@@ -272,19 +322,19 @@ full-phase-dependent row. Keep fixed small T, then classical j, then alpha.
 
 ## Active continuation
 
-Root owns synthesis, exact navigation/publication, and independent audits.
-Adjoint is testing whether expected activity or forward entropy can be
-charged to the actual failed-colour population in a relative communication
-bound. Kinetic is testing the true contact identity
-`g_contact=U_Q-Q partial_Q U_Q`, with its changing-law score retained.
-Challenge is seeking an actual chronological positive face for the new
-remaining-risk band theorem, possibly using the same all-normal spread.
+Root owns synthesis, full-tree preservation/publication and independent
+audits, and is testing the remaining original-history transport current.
+Adjoint is assembling the characteristic family with a spatial-only
+amplitude/projection identity. Challenge is checking the correct-carrier
+currents and conditional velocity frames. Kinetic is testing actual
+contact and observer-amplitude refinements, with its rare-mixture
+diagnostic excluding the false pointwise Gaussian shortcut.
 
-**Next executable action:** derive a source-relative common-component
-estimate, or a signed macroscopic current controlled by the new actual
-clock-band Fisher budget without an inverse h loss. The existing generic
-source/overlap numerical gates remain open. A positive band lower bound
-cannot be asserted from a static frozen prior or mere topological support.
+**Next executable action:** derive an integrated current or spatial frame
+bound on the SAME characteristic family, keeping the target-label and
+projection derivatives. A genuine amplitude average is still allowed;
+a uniform pointwise-to-band Fisher conversion is not. Keep the exact
+receiver-relative source comparison available as the other main route.
 
 Continue until 21:59:36 UTC, an audited complete resolution, or an actual
 execution boundary. This is an interim checkpoint, not a closeout.
