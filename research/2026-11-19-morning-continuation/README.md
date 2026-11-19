@@ -1,16 +1,18 @@
-# Morning research continuation, 19 November 2026
+# 19 November 2026 morning continuation
 
-The exact original problem remains open. This run continues from commit
-`58482afd6e5d44c392ac7366aed5ec78f7a97da8`; the fixed new window is
-**06:15:45–13:15:45 UTC**. The explicit seven-hour budget controls residual
-four-hour wording in the launch.
+**Active; exact unrestricted target open.** Fixed clock: 06:15:45–13:15:45 UTC.
 
-Read the [current source index](SOURCE_INDEX.md), [root checkpoint](../../checkpoint.md)
-and [authoritative target](../../docs/research/TARGET.md). Prior checkpoint and
-overview are preserved byte-for-byte in `inherited/`.
+Use the [root overview](../../README.md), [checkpoint](../../checkpoint.md), and
+[current source/audit index](SOURCE_INDEX.md). The exact target is preserved in
+the checkpoint and `docs/research/TARGET.md`.
 
-New work covers an uncapped actual native union source law, source-paid
-common-time receiving packets, exact stable observer comparisons, and coefficient
-Bregman/score estimates. Every result retains its declared scope and audit.
-The missing actual-history or quantitative common-receiving comparison remains
-visible; none of these reductions alone is a solution.
+The main current advances are the uncapped native law (UGL/NUI), genuine
+receiver synchronization (SRS), powered triangular observer and full-tail
+kernel estimates (HAT/HTK), global coefficient paths (GCE/RPI), selector
+regularity (FSR/SDO), and scale-free native Brier source payment (NBC).
+The actual signed covariance history and quantitative native receiving
+comparison remain open. MEB/SDC/ARH retain explicit method calibrations.
+
+`notes/` contains complete arguments, `audits/` their separate reviews,
+`inherited/` the exact preceding overview/checkpoint, and `run_clock.json`
+the fixed run contract. Historical supporting sources are unchanged.

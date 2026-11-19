@@ -1,3 +1,15 @@
+## 19 November 2026 — second active milestone
+
+HAT32/HTK32 combine sharp stable horizon amplification with a transport-paid
+auxiliary generator and global relative derivatives. GCE32/RPI32 remove
+fixed-feature coefficient/prior losses; NBC32 pays live native Brier-source
+terms without an observer-scale factor. FSR32/SDO32 certify restricted
+height-cutoff selector laws below the stated order thresholds. The exact
+signed covariance history and quantitative receiving comparison remain
+open; MEB32/SDC32/ARH32 give actual scoped calibrations against generic
+substitutes. All current reviewed versions are in the [source index](research/2026-11-19-morning-continuation/SOURCE_INDEX.md).
+Fixed deadline remains 13:15:45 UTC; active foreground research continues.
+
 # Research summary
 
 ## 2026-11-19 morning continuation — active new seven-hour window
