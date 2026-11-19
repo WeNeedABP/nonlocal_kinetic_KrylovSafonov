@@ -523,16 +523,84 @@ NQF32 also has [root review](audits/root_audit_nonstable_causal_factor.md); HLS3
 - Scope: One ACTUAL untagged posterior law carries two globally bounded endogenous exponential features, compares to the same original PDE row, and earns a full-curvature gain after one declared age integral. All-order coarse/fine/true-box faces are paid without fidelity or folded-selector debt. The single signed same-history condition ECF22 remains open.
 - Independent review: [audits/alternative_audit_endogenous_exponential_feedback_current.md](audits/alternative_audit_endogenous_exponential_feedback_current.md), blob `bfffc79532c982ca8283c32a058c77fb4932c044`. **NO_GAP_FOUND in the stated scope.**
 
+### ODP32
+
+- Proof: [notes/alternative_original_drift_preserving_feedback_history.md](notes/alternative_original_drift_preserving_feedback_history.md), blob `9edd85a43b8cd33bbb186cfeefc1c6de509875ac`.
+- Scope: One actual posterior feedback law preserves the ORIGINAL field drift up to paid annular errors. Its exact source-constrained selector dual, nonnegative field heights, all-horizon fidelity and quadratic variation bounds are proved; its signed endpoint payment remains open.
+- Independent/root review: [audits/root_audit_original_drift_preserving_feedback_history.md](audits/root_audit_original_drift_preserving_feedback_history.md), blob `4d77393a6e47ee354cca60ccb995266238744f68`. **NO_GAP_FOUND in the stated scope.**
+
+### FPR32
+
+- Proof: [notes/native_full_population_raw_hinge_causal_mixture.md](notes/native_full_population_raw_hinge_causal_mixture.md), blob `aa56cb291299923189e7b32dcdafb0b28a13f3ef`.
+- Scope: A genuine soft-plus-polynomial causal observer gives the full inverse-power clock and a complete raw-hinge current on the whole source population, with only true-box exits. All sources and faces are paid; FPR25 is the remaining signed reserve-minus-endpoint gate.
+- Independent/root review: [audits/alternative_audit_full_population_raw_hinge_causal_mixture.md](audits/alternative_audit_full_population_raw_hinge_causal_mixture.md), blob `5a9d87d9526b8def98c0fbe9b4322aba9a363a30`. **NO_GAP_FOUND in the stated scope.**
+
+### OAC32
+
+- Proof: [notes/native_own_amplitude_endpoint_comparison_calibration.md](notes/native_own_amplitude_endpoint_comparison_calibration.md), blob `59b177240a99ab66b44aa179abd97c577d1784e0`.
+- Scope: For ONE fixed weighted soft observer and balanced true Brier priors, endpoint divided by own-amplitude dissipation is unbounded along a subsequence. This excludes a generic own-amplitude replacement, not a source-sensitive complete-history inequality.
+- Independent/root review: [audits/alternative_audit_own_amplitude_endpoint_calibration.md](audits/alternative_audit_own_amplitude_endpoint_calibration.md), blob `c44a03f30c1039b0742456d2c3eb7ac887cd277c`. **NO_GAP_FOUND in the stated scope.**
+
+### SBB32
+
+- Proof: [notes/alternative_sharp_birth_curvature_and_shear_budget.md](notes/alternative_sharp_birth_curvature_and_shear_budget.md), blob `f5401f8c96399cd869676458e39f58be575f96b9`.
+- Scope: The original equation at an exact classical sharp birth bounds full absolute curvature by O(alpha) plus the explicit mixed shear. A nonsharp defect creates an unpriced inner-mark term; no later-time curvature estimate is claimed.
+- Independent/root review: [audits/root_audit_sharp_birth_and_capped_normalization.md](audits/root_audit_sharp_birth_and_capped_normalization.md), blob `15c107f62f0d5c0f92d6706ea470b3615c6c6c93`. **NO_GAP_FOUND in the stated scope.**
+
+### CSN32
+
+- Proof: [notes/native_capped_spatial_normalization_scope.md](notes/native_capped_spatial_normalization_scope.md), blob `71ab5032da3760c8e38dc3ebf9a1896ca3e4feef`.
+- Scope: Capped spatial normalization removes the scale-selection penalty, a floor does not recover it, and a local patch needs an actual source/receiving certificate. These are exact scope checks on the proposed normalization repairs.
+- Independent/root review: [audits/root_audit_sharp_birth_and_capped_normalization.md](audits/root_audit_sharp_birth_and_capped_normalization.md), blob `15c107f62f0d5c0f92d6706ea470b3615c6c6c93`. **NO_GAP_FOUND in the stated scope.**
+
+### ZDH32
+
+- Proof: [notes/native_zero_birth_drift_preserving_exponential_history.md](notes/native_zero_birth_drift_preserving_exponential_history.md), blob `5fcd0ff1ad0dec78abb7b96852d4e9f9d7622c78`.
+- Scope: On one actual drift-preserving law, opposite-anchor fields have zero limiting birth height, retain both exponential feature masses, and bound the full convex remainder by O(theta*T). Original finite-channel receiving heights cost O(alpha*T); the common part of the time-retaining original-position feature occupations is therefore O(alpha*T). A positive lower overlap remains unproved.
+- Independent/root review: [audits/receiving_audit_zero_birth_drift_preserving_history.md](audits/receiving_audit_zero_birth_drift_preserving_history.md), blob `f0bdedf6d0fd5249df991880470d19b92fd414cc`. **NO_GAP_FOUND in the stated scope.**
+
+### ZBT32
+
+- Proof: [notes/native_zero_birth_initial_receiver_tangent.md](notes/native_zero_birth_initial_receiver_tangent.md), blob `2d3abdf135c44a4660e00e345c87c8d1b40096fd`.
+- Scope: A true reserved constant-core receipt and the zero-birth source bound yield the full stable receiver tangent at a continuous native anchor, with j taken first. Hence full original absolute curvature is O(alpha) at birth without transferring classical derivatives. Later positive-height states remain outside the claim.
+- Independent/root review: [audits/alternative_audit_zero_birth_initial_receiver_tangent.md](audits/alternative_audit_zero_birth_initial_receiver_tangent.md), blob `84fdcb138153eed52a6b35c9cb846bc412ac9469`. **NO_GAP_FOUND in the stated scope.**
+
+### TFB32
+
+- Proof: [notes/alternative_two_fiber_sharp_birth_action_calibration.md](notes/alternative_two_fiber_sharp_birth_action_calibration.md), blob `6b3eee5199fa3404e09793c487084ae1192520f5`.
+- Scope: An exact global metric extension has a nonconstant sharp two-fiber birth and equal original actions at every strict row contrast. All full stable integrals are controlled. No smooth original PDE history or negative current is asserted.
+- Independent/root review: [audits/root_audit_two_fiber_sharp_birth.md](audits/root_audit_two_fiber_sharp_birth.md), blob `b23d6ba8363c5ec356c141e2acfefe4f12c878aa`. **NO_GAP_FOUND in the stated scope.**
+
+### CIS32
+
+- Proof: [notes/alternative_common_transverse_injection_singular_flow.md](notes/alternative_common_transverse_injection_singular_flow.md), blob `92e89e78aaab82ff928c4a5a5fa19e8748f537f7`.
+- Scope: An explicit single bounded-speed noncrossing Borel semiflow makes the whole occupation of a continuously injected transverse family singular. This is a one-injection countercalibration, not an all-history or native kinetic counterexample.
+- Independent/root review: [audits/root_audit_singular_injection_and_constant_return.md](audits/root_audit_singular_injection_and_constant_return.md), blob `63a9b682b1726cfaa2d000f69cf5b106c33678d3`. **NO_GAP_FOUND in the stated scope.**
+
+### CRM32
+
+- Proof: [notes/alternative_constant_return_mode_two_switch_overlap.md](notes/alternative_constant_return_mode_two_switch_overlap.md), blob `4c7abd8c23625300ee222e7e304fa3d3325fe8c3`.
+- Scope: One exact constant return mode and one uniformly transverse rough mode yield an explicit common spacetime density after two true switches. Nonnegative height weights retain it at small fixed testing theta. Installing the exact mode inside a native source-preserving law remains open.
+- Independent/root review: [audits/root_audit_singular_injection_and_constant_return.md](audits/root_audit_singular_injection_and_constant_return.md), blob `63a9b682b1726cfaa2d000f69cf5b106c33678d3`. **NO_GAP_FOUND in the stated scope.**
+
+### EJC32
+
+- Proof: [notes/receiving_endogenous_joint_current_fixed_clock_calibration.md](notes/receiving_endogenous_joint_current_fixed_clock_calibration.md), blob `42d141f9289e5ee63cecdf15dc866ca875d9f8b9`.
+- Scope: ONE fixed soft observer, ONE smooth bounded field, exact linked exponential features, the true Brier optimizer, full physical receivers, full best row gain and own-amplitude dissipation can have a combined signed current divided by risk tending to minus infinity. This excludes a generic static combined inverse-age clock. The native sharp modulus, original equation, actual law history and ZDH source/capacity premises are not supplied.
+- Independent review: [audits/alternative_audit_endogenous_combined_clock_calibration.md](audits/alternative_audit_endogenous_combined_clock_calibration.md), blob `23cc8a76ddc5190b9ed36d39ba6a764b7a3f9b86`. **NO_GAP_FOUND in the stated scope.**
+
 ## Live obligations and next work
 
-The all-order STC observer and the complete CFE/ACE causal ledger now pay the original full-tail logarithmic clock and every declared native face. ECF gives the strongest current actual-law formulation: two endogenous bounded exponential features on ONE realized posterior feedback law, without a tag-fidelity or folded-selector residual. The precise remaining condition is ECF22, an integrated comparison of the original-row positive remainder plus same-history aggregate curvature gain and optional own-amplitude dissipation against the genuine endpoint.
+STC provides the full-tail causal observer at every order. ECF retains the complete source/face ledger with two linked endogenous features, while ODP now realizes feedback that also preserves the ORIGINAL field drift. ZDH strengthens the latter to zero births, small convex-remainder capacity, and an O(alpha) upper bound for common ORIGINAL-position occupation through true receiving marks. ZBT and SBB enforce the native sharp-birth tangent; generic static populations do not automatically satisfy it.
 
-SBC rules out bounding that endpoint alone by C times risk divided by age, even for the true optimized Brier risk with balanced compactly supported priors. DTC excludes the corresponding generic hard-cap Osgood/fine-tail certificate. They are scoped method obstructions, not native-history or target counterexamples. HTF/RRM/THL retain alternative actual raw-hinge feedback, regularized optimizer estimates, and a rigorously scoped weighted Hellinger limit; a limiting Young measure cannot silently inherit an original receiver identity.
+The remaining signed actual-history gates are ECF22 and FPR25. Alternatively, establish positive common original-position occupation on a source-preserving law, contradicting ZDH's upper bound. A forecast-coordinate conjugacy and its common-row source feasibility are being tested. CRM gives a proved two-switch overlap mechanism with an EXACT constant return mode; that mode is not yet installed by the native construction. CIS excludes using a single transverse injection as an automatic density argument. The mixed zero-age normalization shear remains a separate open geometric route.
 
-The geometric alternative remains VSG/PAF: sufficiently small original spatial gaps and every strictly positive focus age are excluded in their exact sharp families at all orders. MSE/QAF/ITS retain the unpaid mixed zero-age entrance shear. General exact normalization is still open. Original finite-domain propagation and quantitative source-sensitive spatial communication remain other routes.
+SBC and OAC rule out isolated endpoint or own-amplitude substitutes. EJC further excludes a generic combined inverse-age clock even after all static linked-feature reserves and the full best row gain are retained. A successful comparison must use the original native history or sharp geometry substantively. TFB shows that unequal original rows permit nontrivial exact sharp-birth geometry. None is a target counterexample. No unrestricted theorem range has been enlarged.
 
-Next: prove ECF22 using the original equation throughout the ACTUAL history, or resolve the mixed zero-age normalization. Static linked-feature optimization alone is insufficient. The finite-grid ESD diagnostic is documented in [notes/root_static_endogenous_current_diagnostic.md](notes/root_static_endogenous_current_diagnostic.md), with its full code/results and explicit non-native scope; it is not counted as a checked continuum theorem.
+## Reproducible numerical diagnostics
+
+ESD's proxy scan, SCD's actual-STC finite-periodic scan and MCD's weighted-observer follow-up are saved with full code and outputs. SCD's negative snapshots fail the original sharp-birth tangent. MCD's three accepted weighted snapshots have positive complete gates, but fail that same native tangent and do not prove a continuum inequality. The rejected nonpositive Fourier inversion was not clipped. Continuous inner marks, global native histories and rigorous numerical error certificates are absent. See [SCD scope review](audits/root_audit_soft_causal_snapshot_scope.md) and [MCD scope review](audits/root_audit_weighted_causal_snapshot_scope.md). Numerical diagnostics are not counted as checked continuum arguments.
 
 ## Preservation
 
-Seven milestones are pushed on `research/2026-11-19-morning-continuation`, latest `ee207c98a47d1b05bb2843e892535f3f1d92e281`. The eighth ordinary milestone is being prepared from these checked arguments. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.
+Eight milestones are pushed on `research/2026-11-19-morning-continuation`, latest `a2650626f20105b95a8bf127b85afb7d4a5ce2f9`. The ninth ordinary milestone is being prepared from **96 checked entries**. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.
