@@ -17,7 +17,9 @@ Neither ingredient is automatically a theorem for conditional Brier Fisher, a sp
 
 ## 2. The valid fixed-family Gaussian amplitude identity
 
-Fix two finite nonnegative spatial measures nu_0,nu_1, a positive scalar covariance H, and any fixed additional convolution kernel K. At amplitude theta>0 put
+Throughout this note `G_h(x)=(4pi h)^(-d/2)exp(-|x|²/(4h))` is the heat kernel, with ACTUAL covariance `2h I` and `partial_h G_h=Delta G_h`. Thus h and H below are heat parameters, not literal covariance entries. This differs from the explicitly literal covariance S used in the single-bridge formula C8 of the characteristic-feature note.
+
+Fix two finite nonnegative spatial measures nu_0,nu_1, a positive scalar heat parameter H, and any fixed additional convolution kernel K. At amplitude theta>0 put
 
     n_i^theta=G_(theta H)*K*nu_i,
     p^theta=n_0^theta+n_1^theta,

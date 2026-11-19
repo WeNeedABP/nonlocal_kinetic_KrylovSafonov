@@ -393,6 +393,56 @@
       "object_type": "blob",
       "size_bytes": 96357,
       "reason": "Exact seventh published navigation before receiver-relative sources and coherent characteristic bridge regularisation"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-eight/README.md",
+      "source_commit": "b55cc5e072ca6a21efb34e06cf4e329314cae0a0",
+      "git_blob_sha": "651ec23dc9d81f177e4425c500c28c9ca9607223",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4527,
+      "reason": "Exact eighth-milestone navigation before the later clock and positive-matrix research results"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-eight/SUMMARY.md",
+      "source_commit": "b55cc5e072ca6a21efb34e06cf4e329314cae0a0",
+      "git_blob_sha": "6a09b9e3b4c1417cc2b145129ccc8422f933e638",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7712,
+      "reason": "Exact eighth-milestone navigation before the later clock and positive-matrix research results"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-eight/checkpoint.md",
+      "source_commit": "b55cc5e072ca6a21efb34e06cf4e329314cae0a0",
+      "git_blob_sha": "b58cd46d22ff55f84dcfb053bfc52dc6f0d39d42",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 22534,
+      "reason": "Exact eighth-milestone navigation before the later clock and positive-matrix research results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-eight/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "b55cc5e072ca6a21efb34e06cf4e329314cae0a0",
+      "git_blob_sha": "02e08eaa56d4a1edc631092df00356a108dd71cc",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 12366,
+      "reason": "Exact eighth-milestone navigation before the later clock and positive-matrix research results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-eight/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "b55cc5e072ca6a21efb34e06cf4e329314cae0a0",
+      "git_blob_sha": "3900d9742cf97045d842d190e01477435d72e913",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 113570,
+      "reason": "Exact eighth-milestone navigation before the later clock and positive-matrix research results"
     }
   ]
 }

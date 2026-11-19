@@ -7,7 +7,7 @@
 - Start: **2026-11-19 14:59:36 UTC** (15:59:36 Europe/Zurich).
 - Deadline: **2026-11-19 21:59:36 UTC** (22:59:36 Europe/Zurich).
 - Seven hours authorized by the current launch. Latest observation for this
-  checkpoint: **2026-11-19 20:16:49 UTC**. The fixed deadline remains 21:59:36 UTC;
+  checkpoint: **2026-11-19 21:24:13 UTC**. The fixed deadline remains 21:59:36 UTC;
   continue actual substantive work while the environment permits it.
 - Repository `lukasniebel/nonlocal_kinetic_KrylovSafonov`; branch
   `research/2026-11-19-duality-regularisation`; initial main
@@ -22,8 +22,10 @@
   `f8e599959f07fb68ef39932d18d2ee3de38cbabb`, and
   `a3a125846f189bd63bc3bb2d98255bbca44f75ac`, and
   **`6645943edf6940049c3c4f32518c53ecdedf0e22`**, pushed at 19:28:31 UTC.
-  This eighth bundle is being prepared/verified; the actual Git receipts
-  determine whether its commit and branch update have occurred.
+  Eighth milestone b55cc5e072ca6a21efb34e06cf4e329314cae0a0 was pushed
+  at 20:18:15 UTC, tree 5e06f25561945a354afd763014a0ccaa4bdfdc3f.
+  This ninth bundle is being prepared; the actual Git receipts determine
+  its commit and non-force branch update.
 - Every changed navigation version is archived under
   `docs/research/archive/2026-11-19-duality-milestone-*`. Seventh-milestone
   verification is in this window's provenance. Historical research,
@@ -39,7 +41,71 @@ constant. Preserve original equation/exterior values, full receivers/tails,
 source norm and quantifiers. Increment evenness is not receiver symmetry.
 The exact target, copied below, remains OPEN.
 
-## Eighth-milestone leading results and current bottleneck
+## Ninth-milestone frontier and exact next action
+
+The current positive matrix lemma is `3c2c2d115d14b0a7ea09f0dfe0fb458bf1744cd5`,
+root audit `f567f3972a8b28f07617e2b52a4e7257bd70456c`.
+It retains a positive original conditional Fisher term at a sufficiently
+small fixed Gaussian amplitude, and pays its coefficient/score remainder
+by Gaussian leverage times Brier risk and one logarithm. Its exact
+mirror-endpoint fraction carrier is `log(1+bqell)/(2b)`.
+
+The random-future coherent transfer is now proved at
+`3d8fb266a0362c27cb970028b09d70b6c4cca9eb`, independently audited at
+`23d5ee1be752c1ba483f8e4a2ad8b6b2477f7b0c`. A finite-range clock-block
+argument gives the actual weighted-clock mean and variance. Delaying the
+weight to t+r makes it adapted to the ORIGINAL profile martingale.
+Its whole-age error vanishes at a polynomial native fine scale.
+
+Other exact leading results are the logarithmic-clock source freezing
+`7550048d9589a9076fed0208ce08f53d25b799b0` (audit
+`aa042de49ee2e576a0bf608cfbdf6e4816bd81f7`), quantitative native Palm
+risk `0962ea5bcd74e03339553d9e16c45013a9ecc175` (root audit
+`14eb9f096275146e0a5e534448e8bdf49da24715`), and sublinear prescribed
+Gaussian-amplitude Fisher `2ca5fc374ea577b8e3f6d1b3c46c62013cb0a367`
+(audit `586ae8d2a8b4057834851a795f7c221fc9a05543`).
+The full-phase original-bit history theorem
+`f6fc988984a0e66f1d371c4c5d73feb1272dadf9` and pure-Gaussian source-only
+transfer `a48791003474bfaa7613c26a05aea724baad88e6` retain their exact
+carriers and audit scopes.
+
+The increasing-amplitude copy diagnostic
+`5290ce9abd85b73f285e7d89ee61e7b30f3af515` (audit
+`fa5b34018e1a3daebfd5adc7836907f3f47489e0`) exhibits an order-N copy
+bank on the same family with order-N coarse/fine faces. This blocks an
+attempted bounded-potential shortcut; it is NOT a target counterexample.
+
+**Exact remaining obligation:** prove a strict communication inequality
+after integrating the positive original-matrix action with the SAME
+mirror-endpoint observer, original full rows, coherent bracket and all
+physical faces. Current history bounds and positive diffusion alone do
+not establish that strict inequality. The receiver-relative alternative
+still needs its original receiver-loss bound.
+
+**Next executable mathematical action:** use a weighted exponential-feature
+classifier, with its actual full-phase Gaussian mirror carrier, to test
+whether the whole risk-log history cost can be made smaller than a
+certified coarse overlap after the source and terminal-target costs are
+included. Check the complete signed rectangle before any target claim.
+The fixed deadline remains 21:59:36 UTC; this is still an active checkpoint.
+
+A runtime interruption made the scratch workspace unavailable and then
+removed its materialization. Exact new proof blobs were recovered through
+the GitHub connector. The complete published trees, current verifiers,
+catalogs, manifests and navigation have been restored in a retained
+execution session for the candidate checks. No historical source was
+deleted or replaced by a reconstruction. One redundant unpublished root
+audit of 755004 was not recovered byte-for-byte; the exact proof and its
+matching independent audit aa042 are preserved. No missing audit bytes
+are represented as an exact recovered file.
+
+## Eighth-milestone results retained below
+
+The following leading account is the previous milestone's record. The
+ninth-milestone estimates above advance some of its named unpaid terms;
+all surviving premises and source/communication obligations remain.
+
+
 
 All paths below are in `research/2026-11-19-duality-regularisation`.
 

@@ -1,63 +1,63 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**The unrestricted Hölder theorem remains open.** Read the complete
-[authoritative target](docs/research/TARGET.md), retained verbatim in the
+**The unrestricted Hölder theorem remains open.** Its complete
+[authoritative statement](docs/research/TARGET.md), including the Euclidean
+norm, all quantifiers and full receiving tails, is retained verbatim in the
 [checkpoint](checkpoint.md). Increment evenness is not receiver symmetry.
 
-## Active duality and regularisation continuation
+## Current duality and regularisation continuation
 
-Fixed window: **19 November 2026, 14:59:36–21:59:36 UTC**.
-Branch: `research/2026-11-19-duality-regularisation`, from integrated main
-`e06c2ac`. The [window overview](research/2026-11-19-duality-regularisation/README.md)
-and [exact-version source/audit index](research/2026-11-19-duality-regularisation/SOURCE_INDEX.md)
-locate the proofs and their reviewed hypotheses.
+Fixed authorized window: **19 November 2026, 14:59:36–21:59:36 UTC**.
+Branch: `research/2026-11-19-duality-regularisation`.
+The [window overview](research/2026-11-19-duality-regularisation/README.md) and
+[exact source/audit index](research/2026-11-19-duality-regularisation/SOURCE_INDEX.md) locate the proofs.
 
-- **Original-clock regularisation:** the new [characteristic terminal family](research/2026-11-19-duality-regularisation/notes/duality_characteristic_square_root_features_and_once_paid_current.md)
-  retains the original native fine face, pays bridge corrections once on
-  each source window, and transfers to that face with a square-root lag
-  error. The [quadratic current theorem](research/2026-11-19-duality-regularisation/notes/challenge_quadratic_weighted_stein_currents.md)
-  works under arbitrary observation. Its [Gaussian refinement](research/2026-11-19-duality-regularisation/notes/root_gaussian_posterior_stein_birth_payment.md)
-  pays within-component corrections locally by the actual positive birth,
-  in the same possibly small feature carrier. Across-history transport
-  and a positive original-position communication face remain open.
-- **Receiver-relative duality:** a [positive first-added-mark comparison](research/2026-11-19-duality-regularisation/notes/duality_source_relative_overlap_and_joint_colour_criterion.md)
-  identifies the exact loss of a reference common component. The
-  [relative logarithm](research/2026-11-19-duality-regularisation/notes/root_receiver_weighted_relative_log_source.md)
-  pays its conditioning current with retained dissipation; the
-  [positive power family](research/2026-11-19-duality-regularisation/notes/root_receiver_weighted_power_source.md)
-  survives a vanishing source floor. Genuine source, rarity and low-height
-  deletion costs remain in the native comparison.
-- **Source-paid occupation:** the [phase-time theorem](research/2026-11-19-duality-regularisation/notes/duality_source_paid_finite_activity_krylov_estimate.md)
-  and [spatial projection](research/2026-11-19-duality-regularisation/notes/duality_source_paid_projected_krylov_estimate.md)
-  give endpoint weak and subendpoint strong Krylov estimates linear in
-  actual expected row activity, without velocity moments. They apply to
-  their declared source-compatible class, not all measurable rows.
-- **Contact-sensitive source:** [deterministic cooling](research/2026-11-19-duality-regularisation/notes/mollification_annealed_metric_contact_source.md)
-  improves the constant-reference bound logarithmically as the genuine
-  source tends to zero. Its optimized native small-time certificate still
-  cannot beat the hard-pair overlap scale. The earlier static metric,
-  exponential Doob, soft pair-gap and joint failure results remain valid
-  conditional interfaces.
+- **Positive original diffusion:** the [matrix Brier estimate](research/2026-11-19-duality-regularisation/notes/challenge_positive_matrix_brier_risk_log_coercivity.md)
+  ([independent reconstruction](research/2026-11-19-duality-regularisation/audits/root_audit_positive_matrix_brier_coercivity.md))
+  retains a positive conditional Fisher term at a small Gaussian
+  amplitude. Its error is Gaussian leverage times remaining binary risk
+  and one logarithm. The original coefficient may depend on the whole
+  latent history. The exact mirror-endpoint clock weight is retained.
+- **Actual-clock feature transfer:** the [delayed future-Gramian theorem](research/2026-11-19-duality-regularisation/notes/root_delayed_future_gramian_clock_and_coherent_transfer.md)
+  ([audit](research/2026-11-19-duality-regularisation/audits/challenge_audit_delayed_future_gramian_clock.md))
+  pays coherent terminal features on their random future-clock carrier.
+  Over a whole age range its native error vanishes at a polynomial fine
+  scale. [Source-only freezing](research/2026-11-19-duality-regularisation/notes/challenge_logarithmic_clock_weighted_feature_freezing.md)
+  separately gives summable square-root-lag errors without that stronger
+  original-profile premise.
+- **Quantitative history estimates:** the [spatial Palm classifier](research/2026-11-19-duality-regularisation/notes/challenge_quantitative_native_palm_history_risk.md)
+  ([audit](research/2026-11-19-duality-regularisation/audits/root_audit_quantitative_native_palm_history_risk.md))
+  gives an explicit inverse-square-root logarithmic rate for the actual
+  Student/future-Gaussian observer. The [full-phase calculation](research/2026-11-19-duality-regularisation/notes/mollification_full_phase_actual_clock_history_risk.md)
+  uses an invertible shear and the complete radial measure; its exact
+  current carrier and audit scope must be kept in any application.
+- **Gaussian amplitude control:** the [sublinear Fisher bridge](research/2026-11-19-duality-regularisation/notes/mollification_sublinear_gaussian_amplitude_bridge.md)
+  ([audit](research/2026-11-19-duality-regularisation/audits/duality_audit_sublinear_gaussian_amplitude_bridge.md))
+  holds for every exponent below one without density floors or prior
+  moments. A [balanced-atom diagnostic](research/2026-11-19-duality-regularisation/notes/duality_increasing_amplitude_face_and_copy_balance.md)
+  shows that an increasing-amplitude copy bank can still be of order N,
+  matching its N coarse faces. Neither that diagnostic nor the earlier
+  rare-mixture spikes refutes the target theorem.
 
-**Current bottleneck:** control the across-history current, changing
-kinetic projection and observer boundaries on this same characteristic
-family, or prove the missing relative receiver-loss comparison. A
-[rare-mixture diagnostic](research/2026-11-19-duality-regularisation/notes/mollification_gaussian_amplitude_band_spike_counterexamples.md)
-rules out paying pointwise conditional Fisher by a fixed Gaussian
-amplitude band, including balanced labels and Hellinger alternatives.
-It is a method obstruction, not a target counterexample.
+**Current bottleneck:** integrate the positive original-matrix inequality
+on the same kinetic rectangle and prove that its complete history,
+bracket and boundary costs are strictly below a genuine communication
+margin. Small-band convergence, finite total costs and bounded auxiliary
+potentials do not supply that strict inequality.
+
+The [earlier source-relative duality](research/2026-11-19-duality-regularisation/notes/duality_source_relative_overlap_and_joint_colour_criterion.md),
+source-paid Krylov estimates, annealed contact source and coherent
+characteristic bracket remain valid in their stated scopes. Their
+unresolved receiver/source gates are retained in the window index.
 
 ## Preserved earlier work
 
 The [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md)
 and [preservation report](docs/research/integration-2026-11-19/README.md)
-retain the original ODP/ZDH common-row route, small-contrast theorem,
-source and receiver lemmas, and historical failures. HPS excludes blanket
-full-phase adjoint integrability. Honest killed cohorts, conditional
-Frostman/Fourier frames and the actual-clock vanishing-band result keep
-their exact scopes. Full receivers, true exits, law/profile identity and
-the fixed-T/classical-first native order remain mandatory.
+locate the inherited restricted theorems and failed approaches. Full
+receivers, true exits, original law/profile identity and the classical-first
+native limit remain mandatory. HPS excludes blanket full-phase adjoint
+integrability; no such assertion is made here.
 
-[Summary](SUMMARY.md) · [Current state](docs/research/CURRENT_STATE.md) ·
-[Open obligations](docs/research/OPEN_PROBLEMS.md) ·
+[Summary](SUMMARY.md) · [Checkpoint](checkpoint.md) ·
 [Historical catalog](docs/research/catalog-2026-11-19-integrated/README.md).

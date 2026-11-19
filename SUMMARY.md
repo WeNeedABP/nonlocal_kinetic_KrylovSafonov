@@ -6,6 +6,19 @@
 
 Read the [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md) for the substantive synthesis and exact supporting proof/audit versions. The [integration report](docs/research/integration-2026-11-19/README.md) records the preservation and ancestry evidence. This current summary replaces an append-only root index whose historical repeated paths and backticked hashes no longer met the repository's current-summary verifier. Every original byte remains in the archives below; no historical claim or index entry is discarded.
 
+## Latest auxiliary progress
+
+A positive original-matrix Brier estimate now retains conditional Fisher
+coercivity at a small fixed Gaussian amplitude. Its complete score error
+has the necessary risk-log factor and the exact mirror-endpoint carrier.
+The delayed future-Gramian theorem pays coherent terminal-feature transfer
+on that random carrier, and the spatial Palm classifier supplies an
+explicit native logarithmic rate. The sublinear prescribed-amplitude
+Fisher theorem holds for every exponent below one; the increasing-amplitude
+diagnostic shows why a genuinely order-N copy bank still cannot be discarded.
+These results and their exact matching audits are in the current window
+index. The strict communication/source comparison remains OPEN.
+
 ## Three independent records
 
 | Record | Source tip | Scope preserved |
@@ -67,13 +80,13 @@ SUMMARY: All-dimensional small-order full-class results and their original assum
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read exact sources and matching audits; unrestricted intermediate-order target remains open.
 
 FILE: research/2026-11-19-duality-regularisation/README.md
-SOURCE_HASH: 02e08eaa56d4a1edc631092df00356a108dd71cc
+SOURCE_HASH: bdb574d605cc36e027bc4f89d924727cf7ef7e23
 STATUS: ACTIVE_RESEARCH_INDEX
 SUMMARY: Audited source-paid phase/spatial Krylov, receiver-relative log/power ledgers, contact cooling and coherent characteristic square-root current estimates; across-history transport, original-position communication and the exact target remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
 
 FILE: research/2026-11-19-duality-regularisation/SOURCE_INDEX.md
-SOURCE_HASH: 3900d9742cf97045d842d190e01477435d72e913
+SOURCE_HASH: df7a7819a554d3877b14fefe1dcee91cb22ca092
 STATUS: ACTIVE_RESEARCH_INDEX
 SUMMARY: Audited source-paid phase/spatial Krylov, receiver-relative log/power ledgers, contact cooling and coherent characteristic square-root current estimates; across-history transport, original-position communication and the exact target remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.

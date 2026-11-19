@@ -5,65 +5,71 @@ The seven-hour authorization supersedes inherited four-hour wording.
 The [complete target](../../docs/research/TARGET.md) is unchanged and copied
 verbatim in the [checkpoint](../../checkpoint.md).
 
-## Eighth milestone: source-relative duality and coherent bridge features
+## Ninth milestone: actual-clock risk and a positive matrix principal part
 
-The exact theorem remains OPEN. The following are auxiliary results with
-their own matching written audits, not a completed proof.
+The unrestricted theorem remains **OPEN**. The original target and fixed
+21:59:36 UTC deadline have not changed.
 
-1. [Positive overlap comparison](notes/duality_source_relative_overlap_and_joint_colour_criterion.md)
-   ([root audit](audits/root_audit_source_relative_overlap_and_joint_gate.md)):
-   the actual one-sided finite activity yields a common path submeasure
-   `exp(-A)Q<=P`. Loss of a reference component is the exact original
-   receiver-weighted integral, and a joint entropy/failure criterion keeps
-   the whole source reserve rather than spending it twice.
-2. [Relative log source](notes/root_receiver_weighted_relative_log_source.md)
-   and [positive perspective powers](notes/root_receiver_weighted_power_source.md)
-   ([joint audit](audits/duality_audit_receiver_weighted_log_and_power_sources.md)):
-   retained logarithmic jump dissipation pays the overlap-conditioning
-   current. The log's adverse deletion term is confined to low relative
-   height; the positive power identity retains all costs through a zero
-   source floor on the same law. Rarity and actual source remain.
-3. [Annealed metric source](notes/mollification_annealed_metric_contact_source.md)
-   ([audit](audits/root_audit_annealed_metric_contact_source.md)):
-   `g_contact=U_Q-Q partial_Q U_Q`; deterministic cooling pays that true
-   contact height on one constant reference. Its optimized certificate is
-   of order `A+X/log(e+X/A)^p`, with `A=ST`, `X=Q T^(2/sigma)` and
-   `p=(2-sigma)/sigma`. Arbitrary deterministic cooling schedules have
-   the same scalar order. The hard spatial pair still blocks small-time
-   closure of this particular certificate.
-4. [Quadratic terminal-weight currents](notes/challenge_quadratic_weighted_stein_currents.md)
-   ([root audit](audits/root_audit_quadratic_weighted_stein_currents.md)):
-   arbitrary-observer covariance and weighted Stein currents are paid by
-   the unweighted square-root Dirichlet energy in their own feature mass.
-   Forward entropy is unnecessary. The [Gaussian posterior secant](notes/root_gaussian_posterior_stein_birth_payment.md)
-   ([audit](audits/challenge_audit_gaussian_posterior_stein_birth.md)) sharpens
-   this to a pointwise payment by the positive squared-martingale birth.
-   Both lower-risk and upper-Fisher signs are retained explicitly.
-5. [Characteristic target family](notes/duality_characteristic_square_root_features_and_once_paid_current.md)
-   ([audit](audits/challenge_audit_characteristic_square_root_features.md)):
-   use terminal target `tau=t(u)+r`, fixed along the kinetic characteristic.
-   The whole bridge correction on an unweighted lag rectangle is bounded
-   by `C R[K_A+c(T+R)]`; source-window counting is essential. Fine-frame
-   transfer costs `C sqrt(T r[K_A+cT])`, summable in `dr/r`. No original
-   compensator is assumed unchanged after revealing the complete clock.
-6. [Conditional Frostman/Fourier frame](notes/challenge_student_conditional_frostman_and_fourier_frame.md)
-   and its [pre-current extension](notes/challenge_precurrent_alive_frame_and_fixed_birth_carrier.md)
-   retain physical cohort killing, the full current mark and a fixed birth
-   carrier. No terminal-survival condition is inserted inside an
-   unrevealed bridge. Moving forecast weights and future covariance are
-   still separate debts.
+The [positive matrix Brier lemma](notes/challenge_positive_matrix_brier_risk_log_coercivity.md)
+and [root audit](audits/root_audit_positive_matrix_brier_coercivity.md) give
+a positive original-diffusion Fisher term when the Gaussian amplitude is
+small relative to the actual Stein ellipticity. Its score error is
+`q kappa B log(eM/B)`; the stronger linear-risk error is not asserted.
+The actual fraction integral is `log(1+b q ell)/(2b)`, so its factor
+`1/b` and mirror-endpoint dependence cannot be dropped.
 
-The [Gaussian amplitude spike examples](notes/mollification_gaussian_amplitude_band_spike_counterexamples.md)
-exclude a fixed-band bound for pointwise conditional Fisher, including
-balanced/interior label variants. This invalidates that proposed shortcut
-without invalidating genuine amplitude integration or actual-history
-estimates. The specialised velocity-enlarged barrier note keeps its
-pure-spatial-anchor restriction and its growing true source.
+The [delayed future-Gramian clock](notes/root_delayed_future_gramian_clock_and_coherent_transfer.md)
+([audit](audits/challenge_audit_delayed_future_gramian_clock.md)) has mean
+`C(T/r)b^(-a)` and variance at most
+`C(T/r)[b^(-a)+b^(-2a)]`, with `a=sigma/2`.
+Although its weight uses future clock marks, it is known at the delayed
+time `t+r`. Testing the original profile martingale there pays the
+coherent wrong-feature mass. The whole-age native transfer costs
+`C alpha log(R/epsilon)+C sqrt(alpha R)` at fixed parameters, and
+vanishes for polynomial `epsilon` in the original j-first order.
 
-**Next executable step:** pay the across-history current and changing
-spatial projection for the coherent target family, keeping physical faces
-and any observer-amplitude derivative. The source-relative receiver gate
-is the alternative concrete route. Continue to the fixed deadline.
+The [logarithmic-clock freezing theorem](notes/challenge_logarithmic_clock_weighted_feature_freezing.md)
+([audit](audits/duality_audit_logarithmic_clock_weighted_feature_freezing.md))
+pays a different, generic source-only replacement with summable
+`sqrt(h) log(1/h)` band error. Its
+[pure-Gaussian extension](notes/duality_gaussian_future_leverage_source_freezing.md)
+uses inverse-Gramian tails and retains the complete future covariance.
+The [spatial native classifier](notes/challenge_quantitative_native_palm_history_risk.md)
+([audit](audits/root_audit_quantitative_native_palm_history_risk.md)) supplies
+a same-observer logarithmic rate without a fixed order-theta floor.
+The [full-phase original-bit calculation](notes/mollification_full_phase_actual_clock_history_risk.md)
+pays its stated logarithmic-width history integral, with the radial
+coefficient labels still attached to their original marks.
+
+The [sublinear amplitude theorem](notes/mollification_sublinear_gaussian_amplitude_bridge.md)
+([audit](audits/duality_audit_sublinear_gaussian_amplitude_bridge.md)) proves
+`tF(t)<=C_beta M^(1-beta)[V(t/2)-V(2t)]^beta` for every
+`0<beta<1`, including ordered covariance families and summable label
+replacement errors. The exponent-one version fails.
+The [increasing-amplitude diagnostic](notes/duality_increasing_amplitude_face_and_copy_balance.md)
+([audit](audits/challenge_audit_increasing_amplitude_copy_balance.md))
+shows an exact order-N copy payment for order-N coarse/fine faces.
+A bounded Brier potential cannot erase that payment.
+
+The [endpoint-birth identity](notes/duality_square_root_endpoint_birth_and_literal_sender_source.md)
+([audit](audits/root_audit_square_root_endpoint_birth.md)) pays accepted
+births by their actual accepted mass, with no rare-acceptance logarithm.
+For an existing native feature its signed sender correction remains
+explicit. The [specialized enlarged-velocity geometry](notes/mollification_velocity_enlarged_barriers_forecast_fibre_gap.md)
+now has an [independent audit](audits/root_audit_velocity_enlarged_forecast_fibre_gap.md);
+it still requires pure spatial anchors and pays its growing source.
+
+**Next executable step:** match the positive matrix inequality to its
+mirror-endpoint carrier, coherent feature transfer and true physical
+faces; then establish a strict coarse-overlap/source inequality.
+A weighted exponential-feature classifier is being tested to improve
+the immutable-bit logarithmic history budget. Its success must be
+judged against the actual coarse overlap, not just summability.
+
+A runtime interruption removed the scratch materialization. The exact
+new proof blobs were recovered through GitHub, and the unchanged
+repository verifiers and full tree inputs were rematerialized in a
+retained execution session. Published historical trees are preserved.
 
 ## 1. Source-paid actual-law Krylov estimates
 

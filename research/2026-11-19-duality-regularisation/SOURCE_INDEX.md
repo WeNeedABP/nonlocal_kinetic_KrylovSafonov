@@ -1173,7 +1173,7 @@ SUMMARY: Source-relative overlap: exact receiver loss and a joint entropy/colour
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
 
 FILE: research/2026-11-19-duality-regularisation/notes/duality_spatial_gaussian_amplitude_comparison_and_surviving_current.md
-SOURCE_HASH: 34b4cb10f71d5bf731f3bf70ee5b822f6b32ea45
+SOURCE_HASH: c3c29f162c73219b5f4a898f085c817c734077d3
 STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
 SUMMARY: Spatial Gaussian amplitude comparison: exact average and the surviving current. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
@@ -1304,3 +1304,117 @@ STATUS: PRESERVED_SOURCE_VERSION
 SUMMARY: Gaussian posterior secants pay squared-feature bridge currents in their own carrier. Complete hypotheses and version-matched audit govern; no unrestricted target closure is inferred.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the same actual law, full receivers, true exits, source window, conditional-clock averaging and native limit order. Across-history/spatial communication or the relative receiver-loss gate remains open.
 
+
+FILE: research/2026-11-19-duality-regularisation/versions/duality_spatial_gaussian_amplitude_comparison_34b4cb1.md
+SOURCE_HASH: 34b4cb10f71d5bf731f3bf70ee5b822f6b32ea45
+STATUS: PRESERVED_VERSION
+SUMMARY: Spatial Gaussian amplitude comparison: exact average and the surviving current.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_logarithmic_clock_weighted_feature_freezing.md
+SOURCE_HASH: aa042de49ee2e576a0bf608cfbdf6e4816bd81f7
+STATUS: WRITTEN_AUDIT
+SUMMARY: Audit: source freezing under the actual logarithmic clock carrier.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_sublinear_gaussian_amplitude_bridge.md
+SOURCE_HASH: 586ae8d2a8b4057834851a795f7c221fc9a05543
+STATUS: WRITTEN_AUDIT
+SUMMARY: Audit: every sublinear Gaussian-amplitude band bound.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_sublinear_gaussian_amplitude_bridge.md
+SOURCE_HASH: 2ca5fc374ea577b8e3f6d1b3c46c62013cb0a367
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Every sublinear power controls a prescribed Gaussian-amplitude Fisher.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/versions/duality_square_root_endpoint_birth_8b3a2a6.md
+SOURCE_HASH: 8b3a2a68586bc29304f86746f0c992db3609c1e7
+STATUS: PRESERVED_VERSION
+SUMMARY: Square-root endpoint births: finite mass, finite energy, and the literal sender correction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_square_root_endpoint_birth_and_literal_sender_source.md
+SOURCE_HASH: e9dc71a33a7e8d0e469b9fce080e7cac1088e179
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Square-root endpoint births: finite mass, finite energy, and the literal sender correction.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_increasing_amplitude_face_and_copy_balance.md
+SOURCE_HASH: 5290ce9abd85b73f285e7d89ee61e7b30f3af515
+STATUS: CHECKED_METHOD_OBSTRUCTION
+SUMMARY: Increasing Gaussian amplitudes: an N-sized face and an equally large copy.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_logarithmic_clock_weighted_feature_freezing.md
+SOURCE_HASH: 7550048d9589a9076fed0208ce08f53d25b799b0
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Logarithmic clock weights permit a genuine current-feature freezing estimate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_quantitative_native_palm_history_risk.md
+SOURCE_HASH: 0962ea5bcd74e03339553d9e16c45013a9ecc175
+STATUS: CHECKED_AUXILIARY
+SUMMARY: A quantitative native classifier on the actual Palm history carrier.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_quantitative_native_palm_history_risk.md
+SOURCE_HASH: 14eb9f096275146e0a5e534448e8bdf49da24715
+STATUS: WRITTEN_AUDIT
+SUMMARY: Independent audit: quantitative native Palm history risk.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_velocity_enlarged_forecast_fibre_gap.md
+SOURCE_HASH: 66790887808d98cc288a5818684f2d5518df8086
+STATUS: WRITTEN_AUDIT
+SUMMARY: Independent audit: velocity-enlarged barriers and forecast fibres.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_square_root_endpoint_birth.md
+SOURCE_HASH: ab7ad884e17ca003e60efa8a45035fe632a187c4
+STATUS: WRITTEN_AUDIT
+SUMMARY: Independent audit: square-root endpoint births and the literal sender.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_delayed_future_gramian_clock_and_coherent_transfer.md
+SOURCE_HASH: 3d8fb266a0362c27cb970028b09d70b6c4cca9eb
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Delayed future-Gramian clocks and coherent-feature transfer.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_delayed_future_gramian_clock.md
+SOURCE_HASH: 23d5ee1be752c1ba483f8e4a2ad8b6b2477f7b0c
+STATUS: WRITTEN_AUDIT
+SUMMARY: Independent audit: delayed future-Gramian clock and coherent transfer.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_increasing_amplitude_copy_balance.md
+SOURCE_HASH: fa5b34018e1a3daebfd5adc7836907f3f47489e0
+STATUS: WRITTEN_AUDIT
+SUMMARY: Independent audit: increasing-amplitude face and copy balance.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_full_phase_actual_clock_history_risk.md
+SOURCE_HASH: f6fc988984a0e66f1d371c4c5d73feb1272dadf9
+STATUS: WRITTEN_AUXILIARY_AUDIT_PENDING
+SUMMARY: Full-phase native history risk under the actual Gaussian clock weight.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_gaussian_future_leverage_source_freezing.md
+SOURCE_HASH: a48791003474bfaa7613c26a05aea724baad88e6
+STATUS: WRITTEN_AUXILIARY_AUDIT_PENDING
+SUMMARY: Source-only feature freezing under a random full-phase Gaussian leverage.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_positive_matrix_brier_risk_log_coercivity.md
+SOURCE_HASH: 3c2c2d115d14b0a7ea09f0dfe0fb458bf1744cd5
+STATUS: CHECKED_AUXILIARY
+SUMMARY: A positive original-matrix Brier action with a risk-log Gaussian score debit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_positive_matrix_brier_coercivity.md
+SOURCE_HASH: f567f3972a8b28f07617e2b52a4e7257bd70456c
+STATUS: WRITTEN_AUDIT
+SUMMARY: Independent audit: positive matrix Brier action.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
