@@ -1,5 +1,9 @@
 # Research summary
 
+## 2026-11-19 morning continuation — active new seven-hour window
+
+Observed start **06:15:45 UTC**, fixed deadline **13:15:45 UTC**. The exact target remains OPEN. The uncapped UGL32/NUI32 original-native source law and SRS32 actual common-time receiving packets now have written independent/root reviews. SLO32/ESA32/CPE32 give exact auxiliary observer and coefficient comparisons with their physical-current limitations retained. No new unrestricted range or admissible target counterexample is claimed. [Current checkpoint](checkpoint.md) · [Exact sources and audits](research/2026-11-19-morning-continuation/SOURCE_INDEX.md).
+
 ## 2026-11-18 late continuation: seven-hour window CLOSED
 
 Fixed window **15:19:51--22:19:51 UTC**; final observed boundary **2026-11-18 22:19:53 UTC**, 7 hours 0 minutes 2 seconds elapsed. The unrestricted target remains OPEN and no theorem range was enlarged. The latest actual source-law and conditional color-retention results are **RAP/LAP/CCB/CCR/UFP**. Final **CCF31** corrects the capped composition: pay direct flips by ORIGINAL curvature, not by an uncapped color inequality falsely imposed on capped far receivers. Its source and root audit are saved. Positive simultaneous communication and **PES15/CRV11** remain unproved. [Final exact checkpoint](checkpoint.md) and [sources/audits](research/2026-11-18-late-continuation/SOURCE_INDEX.md). No background work continues.
