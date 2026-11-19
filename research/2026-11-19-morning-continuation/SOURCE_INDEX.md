@@ -457,16 +457,82 @@ NQF32 also has [root review](audits/root_audit_nonstable_causal_factor.md); HLS3
 - Scope: The REAL constrained raw optimizer has uniform derivative moments at every fixed power below two. The same-prior endpoint is finite and bounded by C B(1+log(C/B))/h. Its own-noise exponential scale has critical vertical rate sigma; a complete signed physical-history estimate is still open.
 - Independent review: [audits/root_audit_subquadratic_raw_optimizer_endpoint.md](audits/root_audit_subquadratic_raw_optimizer_endpoint.md), blob `26bd8398fc6972b9d5899fc18bd3939173bf0bd1`. **NO_GAP_FOUND in the stated scope.**
 
+### DTC32
+
+- Proof: [notes/alternative_diagonal_endpoint_tilt_and_osgood_floor.md](notes/alternative_diagonal_endpoint_tilt_and_osgood_floor.md), blob `bf6979c40926628fab74874d5d7a3b9e9b7f30ca`.
+- Scope: A diagonal tilt strengthens the hard-cap endpoint critical rate to (1+sigma)/sigma and excludes the generic endpoint-only Osgood/fine-tail certificate; no native-history failure follows.
+- Independent review: [audits/root_audit_diagonal_endpoint_and_osgood_floor.md](audits/root_audit_diagonal_endpoint_and_osgood_floor.md), blob `093d269a867eef65155366e40d2d1d0379885bce`. **NO_GAP_FOUND in the stated scope.**
+
+### HTF32
+
+- Proof: [notes/native_hinge_safe_row_tube_posterior_feedback.md](notes/native_hinge_safe_row_tube_posterior_feedback.md), blob `8c359688b21e016dd83c601d166f294e15687eb4`.
+- Scope: One actual finite-proposal posterior law stays in a source-safe row tube for every raw hinge and the common fold, retaining a same-history aggregate curvature gain. Endpoint absorption remains open.
+- Independent review: [audits/receiving_audit_hinge_safe_row_tube_feedback.md](audits/receiving_audit_hinge_safe_row_tube_feedback.md), blob `5ec3d051e7b8ebd15bb7f56d786a81ae516d9903`. **NO_GAP_FOUND in the stated scope.**
+
+### RRM32
+
+- Proof: [notes/receiving_centered_regularizer_raw_optimizer_moments.md](notes/receiving_centered_regularizer_raw_optimizer_moments.md), blob `6c0ef92df3af1975757bd1196617c513974a4245`.
+- Scope: Any centered convex output regularizer preserves the real optimizer subquadratic moment and first-variation estimates. Its own current and faces remain explicit.
+- Independent review: [audits/alternative_audit_centered_regularizer_optimizer_moments.md](audits/alternative_audit_centered_regularizer_optimizer_moments.md), blob `ca1c90b245604fb3237d205c3ce2a1f181b60297`. **NO_GAP_FOUND in the stated scope.**
+
+### MSE32
+
+- Proof: [notes/alternative_mixed_zero_age_actual_entrance_ledger.md](notes/alternative_mixed_zero_age_actual_entrance_ledger.md), blob `07d2757fed50731745e2a321bcbe216f1a71077e`.
+- Scope: The exact shifted-age entrance budget retains the mixed shear divided by alpha. Actual synchronous accounting shows why spending that same source to pay the entrance is circular.
+- Independent review: [audits/root_audit_mixed_zero_age_entrance_ledger.md](audits/root_audit_mixed_zero_age_entrance_ledger.md), blob `955c48533a8aec8f98a4f23a65aa1c1fd2fe85a4`. **NO_GAP_FOUND in the stated scope.**
+
+### THL32
+
+- Proof: [notes/native_triangular_raw_hinge_hellinger_limit.md](notes/native_triangular_raw_hinge_hellinger_limit.md), blob `1542d61528aea33e707581a49ae033f849dd0dc0`.
+- Scope: A polynomial triangular limit gives weighted Hellinger risk and source-weighted backprojection L2 bounds without assuming prelimit exponential moments. The limiting phase-height measure need not be a graph, and the signed-current limit remains open.
+- Independent review: [audits/receiving_audit_triangular_raw_hinge_hellinger_limit.md](audits/receiving_audit_triangular_raw_hinge_hellinger_limit.md), blob `5b695f5be907b5884ff64a9b9f9841f3c0121994`. **NO_GAP_FOUND in the stated scope.**
+
+### GSI32
+
+- Proof: [notes/root_global_log_score_increment_and_full_mark_clock.md](notes/root_global_log_score_increment_and_full_mark_clock.md), blob `c8a39c5babd390fd6c587c8fe13705981fc08d17`.
+- Scope: A uniform saddlepoint increment estimate gives the full original-mark logarithmic clock for the hard-cap observer when sigma>1. The isolated logarithmic tail diverges at sigma<=1; the complete current is not thereby refuted.
+- Independent review: [audits/alternative_audit_global_log_score_and_full_mark_clock.md](audits/alternative_audit_global_log_score_and_full_mark_clock.md), blob `d0fb911b034c1c64eb2ec378302e2a86ce5ef20f`. **NO_GAP_FOUND in the stated scope.**
+
+### STC32
+
+- Proof: [notes/alternative_soft_tempered_causal_log_kernel.md](notes/alternative_soft_tempered_causal_log_kernel.md), blob `b6bc8cd06a7b3428bcdbbf7f2278c0a88e8d29ce`.
+- Scope: A positive causal soft-tempered observer has all relative derivatives, a full original-row inverse-age logarithmic clock, exact causal transport identities, and stretched-exponential own-noise tails for EVERY 0<sigma<2. The true endpoint is retained.
+- Independent review: [audits/native_audit_soft_tempered_causal_log_kernel.md](audits/native_audit_soft_tempered_causal_log_kernel.md), blob `6effb67ad4b72e054f5b62e0d5daab10b97b2d48`. **NO_GAP_FOUND in the stated scope.**
+
+### CFE32
+
+- Proof: [notes/receiving_causal_common_folded_exponential_current.md](notes/receiving_causal_common_folded_exponential_current.md), blob `8ca53466ad626f46891cafc082e67213e77e2d1b`.
+- Scope: The original common folded law has a complete bounded-exponential current, shared-receiver reserve and paid faces for the hard-cap observer at sigma>1. Its signed reserve-minus-endpoint gate remains open.
+- Independent review: [audits/alternative_audit_causal_common_folded_exponential_current.md](audits/alternative_audit_causal_common_folded_exponential_current.md), blob `5e2b5a1cfb02fc73ace559ce99cd5dabe91e3750`. **NO_GAP_FOUND in the stated scope.**
+
+### ACE32
+
+- Proof: [notes/receiving_all_order_causal_folded_exponential_corollary.md](notes/receiving_all_order_causal_folded_exponential_corollary.md), blob `07e00e12029b08a2f0f8244532a56dbfbd87ec05`.
+- Scope: STC extends the complete original common-fold current and paid native faces to all stable orders. ACE6 is the exact remaining same-history signed gate.
+- Independent review: [audits/alternative_audit_all_order_causal_folded_reduction.md](audits/alternative_audit_all_order_causal_folded_reduction.md), blob `d1bb21acdb7771a81a84633fb88bc0dc809929bc`. **NO_GAP_FOUND in the stated scope.**
+
+### SBC32
+
+- Proof: [notes/alternative_soft_endpoint_brier_clock_calibration.md](notes/alternative_soft_endpoint_brier_clock_calibration.md), blob `9452ce0c485fbc8b9e25409b83e4ab1e8c1cdd1c`.
+- Scope: For the actual soft observer and genuine optimized Brier risk, balanced priors on one fixed compact physical support have unbounded h times endpoint/risk. This excludes an isolated linear clock only, not the complete physical-history gate.
+- Independent review: [audits/native_audit_soft_endpoint_brier_clock_calibration.md](audits/native_audit_soft_endpoint_brier_clock_calibration.md), blob `9965d4fb7a3da431a342f97a19398d90267442c6`. **NO_GAP_FOUND in the stated scope.**
+
+### ECF32
+
+- Proof: [notes/receiving_endogenous_exponential_full_curvature_feedback.md](notes/receiving_endogenous_exponential_full_curvature_feedback.md), blob `3a84d5367bb3d220339101375361627eabb25540`.
+- Scope: One ACTUAL untagged posterior law carries two globally bounded endogenous exponential features, compares to the same original PDE row, and earns a full-curvature gain after one declared age integral. All-order coarse/fine/true-box faces are paid without fidelity or folded-selector debt. The single signed same-history condition ECF22 remains open.
+- Independent review: [audits/alternative_audit_endogenous_exponential_feedback_current.md](audits/alternative_audit_endogenous_exponential_feedback_current.md), blob `bfffc79532c982ca8283c32a058c77fb4932c044`. **NO_GAP_FOUND in the stated scope.**
+
 ## Live obligations and next work
 
-VSG now proves an all-order contradiction for sufficiently small original spatial gaps in the exact zero-birth native family. PAF extends the focused branch to every strictly positive selected age, even with no positive lower bound. A general normalization still may select a mixed zero-age pair: QAF identifies its unpaid linear shear coefficient, and ITS checks that an interior time maximum does not supply the missing upper bound.
+The all-order STC observer and the complete CFE/ACE causal ledger now pay the original full-tail logarithmic clock and every declared native face. ECF gives the strongest current actual-law formulation: two endogenous bounded exponential features on ONE realized posterior feedback law, without a tag-fidelity or folded-selector residual. The precise remaining condition is ECF22, an integrated comparison of the original-row positive remainder plus same-history aggregate curvature gain and optional own-amplitude dissipation against the genuine endpoint.
 
-HCE gives the complete immutable-label current and all faces. LHE retains the LIVE raw hinge endpoint and proves the fixed-clock outer-power-one fine schedule. RMO gives true optimizer moments below two and a finite SAME-prior endpoint with a logarithmic risk cost. The complete signed physical reserve minus endpoint, with all full marks and the native fine schedule, is OPEN. Its generic exponential endpoint tail is critical and cannot simply be replaced by a stronger tail certificate.
+SBC rules out bounding that endpoint alone by C times risk divided by age, even for the true optimized Brier risk with balanced compactly supported priors. DTC excludes the corresponding generic hard-cap Osgood/fine-tail certificate. They are scoped method obstructions, not native-history or target counterexamples. HTF/RRM/THL retain alternative actual raw-hinge feedback, regularized optimizer estimates, and a rigorously scoped weighted Hellinger limit; a limiting Young measure cannot silently inherit an original receiver identity.
 
-VSL's common original-position source law, the ambiguity-weighted NCR/PFC/ATF feedback, and EPI's original finite-domain propagation remain alternative routes. UCP controls only its declared core, and pointwise LBE/PEB or raw-moment CMM calibrations are not counterexamples to actual native history or to the target PDE.
+The geometric alternative remains VSG/PAF: sufficiently small original spatial gaps and every strictly positive focus age are excluded in their exact sharp families at all orders. MSE/QAF/ITS retain the unpaid mixed zero-age entrance shear. General exact normalization is still open. Original finite-domain propagation and quantitative source-sensitive spatial communication remain other routes.
 
-Next: use actual native source/optimizer balance to pay the combined physical current, or resolve the mixed zero-age normalization term. Exact conditional statements and all limiting orders remain in the linked proofs.
+Next: prove ECF22 using the original equation throughout the ACTUAL history, or resolve the mixed zero-age normalization. Static linked-feature optimization alone is insufficient. The finite-grid ESD diagnostic is documented in [notes/root_static_endogenous_current_diagnostic.md](notes/root_static_endogenous_current_diagnostic.md), with its full code/results and explicit non-native scope; it is not counted as a checked continuum theorem.
 
 ## Preservation
 
-Six milestones are pushed on `research/2026-11-19-morning-continuation`, latest `931b58e575e691bc6f37878c88aecffb90f1c8c2`. The seventh ordinary milestone is being prepared from these checked arguments. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.
+Seven milestones are pushed on `research/2026-11-19-morning-continuation`, latest `ee207c98a47d1b05bb2843e892535f3f1d92e281`. The eighth ordinary milestone is being prepared from these checked arguments. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.
