@@ -1,3 +1,22 @@
+# Integrated result ledger — 19 November 2026
+
+The unrestricted target remains OPEN. This section updates the historical ledger below; every theorem retains its extra hypotheses and every conditional result retains its missing premise. Exact sources, matching written audits and Git hashes are in the [integrated frontier](integration-2026-11-19/RESEARCH_FRONTIER.md).
+
+| Window and classification | Recorded result | Scope that must be retained |
+|---|---|---|
+| Afternoon: auxiliary occupation and proper Hölder classes | HAO/HBP/HBS, GHR/GMR | Angular/Hilbert coefficient structure or the stated radial norm on the same actual law; uniform restart is not inferred from an unconditional bound |
+| Afternoon: conditional reduction and correction | OMC/OM0, CCF30/CFR30; SFI30 v3/VHC30 v4 | True receiving current and source law; saved selector `psi(s)=s/sqrt(1+s²)`; one-height obstruction is not a target counterexample |
+| Late: source laws and conditional retention | RAP31/LAP31, CCB31/CCR31, UFP31/CCF31 | Global bounded-classical or safe-contact hypotheses, original uncapped curvature/receivers, source exits, initial errors and common-law budgets |
+| Morning: proper Hölder coefficient classes | AFC/UFC32, FSW/GFI32, FHP/FPN/GPI32 | Scalar affine forecast coordinates; finite-switch count or quantitative good-interval fraction; full unweighted stable relative-square perturbation integral over every mark |
+| Morning: auxiliary lower margin | WFM/PRF/RWO32 | Sufficient source-margin scale `T^[3+2sigma+min(d,sigma)]` for the declared actual two-reset construction; its same-history source upper bound is unproved |
+| Morning: posterior-law and observer identities | ODP/ZDH/CCP/CBO32 | Same posterior law, genuine finite-channel receiving costs and full filtration correction; common-position occupation and predictor criterion still missing |
+
+The written reviews are version-specific. Proper-class assumptions are not removed by this synthesis, and the latest two branch windows do not enlarge the existing full-class parameter ranges. Numerical records remain diagnostics. See [open obligations](OPEN_PROBLEMS.md) and the [new complete inventory](catalog-2026-11-19-integrated/README.md).
+
+---
+
+## Earlier scoped results
+
 # Established results and their exact scope
 
 **The unrestricted target remains unresolved.** This registry identifies substantial regimes already covered by repository proofs, so a research AI can reuse them without silently removing their assumptions. Read the [authoritative problem](../../launch_message.txt), [current state](CURRENT_STATE.md), and [open obligations](OPEN_PROBLEMS.md) alongside this page.
@@ -93,4 +112,3 @@ An audit applies to its named source and scope. The PSH, NFH, QPU, HHC and DVS a
 A proof header saying “audit requested” can coexist with a completed later audit. Conversely, one source index may list the same path at several milestone hashes. Use the selected tree for current bytes and preserve the reviewed hashes as provenance; do not select the first index match automatically.
 
 Before applying a row, identify whether its restriction concerns the solution, coefficient, parameter range, or chosen reference law. Retain every additional constant and verify the actual classical/source/tail interface. Consult the [approach ledger](APPROACHES.md) before trying to remove an assumption: several tempting extensions already have explicit obstructions. A restricted theorem, a counterexample to a method, and a refutation of the unrestricted target are distinct outcomes.
-

@@ -1,3 +1,19 @@
+# Current integration provenance — 19 November 2026
+
+The [integration report](integration-2026-11-19/README.md), [input snapshot](integration-2026-11-19/snapshot.json), [602-file addition manifest](integration-2026-11-19/files.jsonl), and [exact version overlay](integration-2026-11-19/preservation.json) record all five branch tips inspected for this merge.
+
+The full original main tree is the preservation base. New research subtrees keep their exact Git objects, paths and modes. Main's independent afternoon window is retained. Each replaced main navigation/tool version, both research-tip root navigation sets, and the older afternoon index inherited by both research branches have explicit archival destinations. Merge parents retain all original commits; no history is squashed or force-updated.
+
+The existing 6 November catalog had seven historical navigation versions without recognized mappings after later work. Their exact source blobs are now explicitly archived and mapped from the already recorded recovery integration tip `cb6e8a7`; the old catalog bytes remain unchanged. Original main SUMMARY's append-only repeated/backticked records are preserved whole, while the new current SUMMARY uses unique valid paths/hashes required by the existing recovery verifier.
+
+The [19 November catalog](catalog-2026-11-19-integrated/README.md) names its immutable input payload. All older catalogs and the 54-claim 6 November claims.json retain their historical scope. New source-reported summaries are imported into the dated catalog, including the morning proof/scope/review format; no written review is promoted to formal verification.
+
+The older deleted-branch recovery boundary below remains a separate historical limitation. This integration covers every branch tip visible in the recorded snapshot; it cannot establish the existence or contents of unknown deleted commits or unpublished local work. Existing branch refs are left for the user's later deletion after the published ancestry verification.
+
+---
+
+## Earlier preservation record
+
 # Provenance and preservation
 
 ## Latest recovery — 6 November 2026
@@ -182,4 +198,3 @@ Use the maintained [research navigation](README.md) and
 [current state](CURRENT_STATE.md) to select a route, then inspect the complete
 source and its relevant audit. The catalog retains provenance so those
 judgments remain reviewable.
-

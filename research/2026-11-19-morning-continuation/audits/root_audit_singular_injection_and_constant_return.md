@@ -1,0 +1,13 @@
+# Root audit: singular first injection and constant return
+
+Date: 19 November 2026 UTC. Reviewer: `/root`.
+
+Reviewed CIS32, `notes/alternative_common_transverse_injection_singular_flow.md`, blob `92e89e78aaab82ff928c4a5a5fa19e8748f537f7`, and CRM32, `notes/alternative_constant_return_mode_two_switch_overlap.md`, blob `4c7abd8c23625300ee222e7e304fa3d3325fe8c3`.
+
+**Verdict: NO_GAP_FOUND in the stated common-semiflow and switching-law scopes. Neither result installs a native kinetic source law.**
+
+For CIS, the stage map stops at the lower grid point and satisfies the semigroup law. The nested-grid entrance formula agrees at both ends of every stage. Its displacement is at most y/C and its path speed is bounded by 1/C, despite the countably atomic image at every positive height. Concatenation from a positive starting height has finitely many stages; the explicit entrance formula supplies compatibility from zero. The time change has derivative in [3/8,1/2], so its physical inverse is bi-Lipschitz along each path, with the claimed drift in [1,5/3]. The carrier consists of countably many affine lines in (t,y), and the invertible change to (t,x) preserves null sets. One shared Borel selected semiflow is used throughout. No continuity in the initial point is assumed. The exact positive density of the first switch merely reweights this carrier.
+
+For CRM, on the selected two-switch event the intermediate coordinate Y=X-bt increases with speed in [a,A]. The stated common interval ensures that its hitting time precedes 3T/4 for every first receipt in (0,T/4). The inverse receipt map has derivative at least 1/A. The product of both true receipt densities and the no-third-receipt probability is bounded below by q0*q1*exp(-qmax*T). Integration over the first-receipt interval gives exactly the displayed density. This calculation needs no derivative in the initial point of the rough flow. Integrating in observation time preserves a common spacetime strip. The loss on inserting nonnegative exponential height weights is bounded by theta times the actual height occupation; subtracting both losses from the common component gives the claimed lower bound.
+
+CIS does not refute repeated-switch communication: its particular constant return mode creates an absolutely continuous component at the second receipt. CRM explains this phenomenon and keeps the exact constant-mode hypothesis. An approximately constant drift only provides proximity to a density, which does not imply common mass. Installing an exact return mode while retaining the original nonlocal source and receiving ledger remains a separate, unproved native requirement.

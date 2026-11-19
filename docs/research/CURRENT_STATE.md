@@ -1,3 +1,17 @@
+# Current integrated state — 19 November 2026
+
+**OPEN_TARGET.** The [integrated frontier](integration-2026-11-19/RESEARCH_FRONTIER.md) reconciles the independent afternoon main, late continuation and morning continuation, with exact proof/audit versions. This dated section is current; older sections below retain their historical clocks and descriptions.
+
+Main's afternoon occupation and restricted Hölder results, corrected SFI30/VHC30 exact selector, and CFR30 Shannon color-to-field replacement remain part of the frontier. Late compatible-source laws and original-curvature capping give conditional retention but leave actual exits, common receiving mass, receipt-time transfer and PES15/CRV11 explicit. Morning scalar affine forecast classes and their quantitative good-interval/full relative-square extensions are proper-class results. None resolves the unrestricted intermediate-order question.
+
+RWO32 now supplies the quantitative communication lower margin `T^P`, `P=3+2sigma+min(d,sigma)`. The same-history upper source-defect estimate with an `o(T^P)` leading term remains open; use fixed `T`, inner `j`, then outer `alpha`. This does not settle afternoon OM0 or transfer source costs between laws. ODP/ZDH common-position occupation and CCP/CBO causal-observer conditions remain separate routes. See the [six-route obligation map](integration-2026-11-19/RESEARCH_FRONTIER.md#6-integrated-obligations-and-safe-reuse).
+
+The morning record ends at commit `393ad2a` after a 13:03:56 UTC observation; no closeout was found. Afternoon and late windows are closed. The [dated catalog](catalog-2026-11-19-integrated/README.md) includes every imported file and preserves historical summaries without adopting their verdicts.
+
+---
+
+## Earlier state records, preserved in context
+
 # 18 November 2026 continuation
 
 The exact original estimate now holds for sufficiently small orders in every dimension and at every fixed ellipticity contrast. The new proof gives a dimensional ratio-dependent range and a positive exponent. Intermediate orders at unrestricted contrast remain open. [Overview](../../README.md) · [Checkpoint](../../checkpoint.md) · [Proof and review index](../../research/2026-11-18-morning-continuation/SOURCE_INDEX.md)

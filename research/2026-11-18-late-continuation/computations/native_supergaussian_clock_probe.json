@@ -1,0 +1,2882 @@
+[
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 16.33945911532923,
+    "physical_scale": 0.2808393899376032,
+    "worst_output": [
+      1.4175233149570025e-16,
+      2.3149912545297755
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 5.432698090516948,
+    "physical_scale": 0.28990508207252125,
+    "worst_output": [
+      7.423112089300064e-17,
+      1.2122862027595749
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 3.878836864795399,
+    "physical_scale": 0.3222673332793719,
+    "worst_output": [
+      2.2569495904978947,
+      0.5151340160586656
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 6.129301632697368,
+    "physical_scale": 0.39971959583718086,
+    "worst_output": [
+      0.33775266702547635,
+      0.5375302902739922
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 16.374205330658942,
+    "physical_scale": 0.2811610716553607,
+    "worst_output": [
+      2.8720858596675223,
+      0.0
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 5.445553923126774,
+    "physical_scale": 0.29023811673007177,
+    "worst_output": [
+      7.423112089300064e-17,
+      1.2122862027595749
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 3.890978769512174,
+    "physical_scale": 0.32263777987611175,
+    "worst_output": [
+      0.17525883008346496,
+      0.7678591055089038
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 6.143439579172757,
+    "physical_scale": 0.4001788430362703,
+    "worst_output": [
+      0.33775266702547635,
+      0.5375302902739922
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 54.38273597137868,
+    "physical_scale": 0.2790024622924021,
+    "worst_output": [
+      1.7586453774591026e-16,
+      2.8720858596675223
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 19.587402693456546,
+    "physical_scale": 0.2884621952008597,
+    "worst_output": [
+      9.209458232159186e-17,
+      1.5040186670264715
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 11.912796474618126,
+    "physical_scale": 0.32109384441167993,
+    "worst_output": [
+      5.983261088898365e-17,
+      0.9771406895545955
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 13.574180255784782,
+    "physical_scale": 0.3984375604721905,
+    "worst_output": [
+      0.08818389687608527,
+      0.7826537317146751
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 54.500459894575215,
+    "physical_scale": 0.27936335669457607,
+    "worst_output": [
+      1.7586453774591026e-16,
+      2.8720858596675223
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 19.62685869555754,
+    "physical_scale": 0.28883932949624386,
+    "worst_output": [
+      9.209458232159186e-17,
+      1.5040186670264715
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 11.938091442779541,
+    "physical_scale": 0.3215136392929065,
+    "worst_output": [
+      2.2569495904978947,
+      0.5151340160586656
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 13.60368383488429,
+    "physical_scale": 0.39895796416765733,
+    "worst_output": [
+      0.08818389687608527,
+      0.7826537317146751
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 237.4710060918369,
+    "physical_scale": 0.2748757452406166,
+    "worst_output": [
+      2.1818572795411723e-16,
+      3.563243346669858
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 91.03479627257903,
+    "physical_scale": 0.2849909800465509,
+    "worst_output": [
+      2.854026786613347,
+      0.3215715886013927
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 52.79444262364028,
+    "physical_scale": 0.31877286191416354,
+    "worst_output": [
+      2.8000766707725955,
+      0.6390992278959412
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 51.55811489457113,
+    "physical_scale": 0.39583039521511254,
+    "worst_output": [
+      2.4318645996418606,
+      1.5280418038492474
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 238.07953133244155,
+    "physical_scale": 0.27536058912577466,
+    "worst_output": [
+      3.563243346669858,
+      0.0
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 91.30628399505636,
+    "physical_scale": 0.2854914085488586,
+    "worst_output": [
+      1.4175233149570025e-16,
+      2.3149912545297755
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 52.94303513719336,
+    "physical_scale": 0.3193399630745449,
+    "worst_output": [
+      2.8000766707725955,
+      0.6390992278959412
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 51.69472101710497,
+    "physical_scale": 0.3965349991811058,
+    "worst_output": [
+      7.423112089300064e-17,
+      1.2122862027595749
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 727.4690581689429,
+    "physical_scale": 0.2706157258180854,
+    "worst_output": [
+      2.706913655989472e-16,
+      4.420725482439722
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 277.26300944818036,
+    "physical_scale": 0.2819207758105481,
+    "worst_output": [
+      1.7586453774591026e-16,
+      2.8720858596675223
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 155.43116732980207,
+    "physical_scale": 0.31540251553345655,
+    "worst_output": [
+      3.4739053965646187,
+      0.7928962374146001
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 146.0390500863792,
+    "physical_scale": 0.3916982502416197,
+    "worst_output": [
+      3.0170843693645466,
+      1.8957597568582218
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 730.1767695616727,
+    "physical_scale": 0.2713083742462962,
+    "worst_output": [
+      4.420725482439722,
+      0.0
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 278.4351244441166,
+    "physical_scale": 0.2826383537709781,
+    "worst_output": [
+      1.7586453774591026e-16,
+      2.8720858596675223
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 156.03363368648115,
+    "physical_scale": 0.3162163589484536,
+    "worst_output": [
+      3.4739053965646187,
+      0.7928962374146001
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 146.5694746779918,
+    "physical_scale": 0.39271078532963566,
+    "worst_output": [
+      3.0170843693645466,
+      1.8957597568582218
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 16.91459315598547,
+    "physical_scale": 0.2037214489644346,
+    "worst_output": [
+      1.1425682370085536e-16,
+      1.8659555355945145
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 4.846111358497382,
+    "physical_scale": 0.2163705013267257,
+    "worst_output": [
+      5.983261088898365e-17,
+      0.9771406895545955
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 3.7225638489841284,
+    "physical_scale": 0.24261311864936155,
+    "worst_output": [
+      0.9526417323753693,
+      0.21743425884640566
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 5.968493545675239,
+    "physical_scale": 0.2992882092232525,
+    "worst_output": [
+      1.0264720642670984,
+      0.644975145785069
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 16.953797550842637,
+    "physical_scale": 0.20394803360742353,
+    "worst_output": [
+      1.1425682370085536e-16,
+      1.8659555355945145
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 4.857951738792943,
+    "physical_scale": 0.21661889714752888,
+    "worst_output": [
+      5.983261088898365e-17,
+      0.9771406895545955
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 3.7327946046707265,
+    "physical_scale": 0.24289513072694036,
+    "worst_output": [
+      0.9526417323753693,
+      0.21743425884640566
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 5.982741288660039,
+    "physical_scale": 0.29963198209557496,
+    "worst_output": [
+      1.0264720642670984,
+      0.644975145785069
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 55.94990743385915,
+    "physical_scale": 0.19515473590007987,
+    "worst_output": [
+      1.8659555355945145,
+      0.0
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 18.096054400170644,
+    "physical_scale": 0.2091900088443461,
+    "worst_output": [
+      7.423112089300064e-17,
+      1.2122862027595749
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 10.26018532677381,
+    "physical_scale": 0.23645067787542595,
+    "worst_output": [
+      0.08818389687608527,
+      0.7826537317146751
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 11.88658932518035,
+    "physical_scale": 0.2935487101808008,
+    "worst_output": [
+      1.0264720642670984,
+      0.644975145785069
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 56.09750293948446,
+    "physical_scale": 0.19540103374977838,
+    "worst_output": [
+      1.8659555355945145,
+      0.0
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 18.133095197731663,
+    "physical_scale": 0.20946006594365288,
+    "worst_output": [
+      7.423112089300064e-17,
+      1.2122862027595749
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 10.28624751497029,
+    "physical_scale": 0.2367531792112255,
+    "worst_output": [
+      1.1818916566232232,
+      0.2697590580604145
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 11.918724535157981,
+    "physical_scale": 0.29392081778005913,
+    "worst_output": [
+      1.0264720642670984,
+      0.644975145785069
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 260.0137941300327,
+    "physical_scale": 0.1829198121255104,
+    "worst_output": [
+      2.3149912545297755,
+      0.0
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 85.84335878118509,
+    "physical_scale": 0.19844272825706014,
+    "worst_output": [
+      1.1425682370085536e-16,
+      1.8659555355945145
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 46.63853797169016,
+    "physical_scale": 0.22523421872556112,
+    "worst_output": [
+      1.4663097789266073,
+      0.33467563847446147
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 44.30591700303535,
+    "physical_scale": 0.2815390016745467,
+    "worst_output": [
+      1.3550739957349456,
+      0.6525692429520511
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 260.8583614891577,
+    "physical_scale": 0.18323321987497007,
+    "worst_output": [
+      2.3149912545297755,
+      0.0
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 86.1366927362701,
+    "physical_scale": 0.19878022360982825,
+    "worst_output": [
+      1.854222798838154,
+      0.20892073397490704
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 46.76877551535734,
+    "physical_scale": 0.22561326916165833,
+    "worst_output": [
+      7.423112089300064e-17,
+      1.2122862027595749
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 44.42191734563097,
+    "physical_scale": 0.28202345556650227,
+    "worst_output": [
+      5.983261088898365e-17,
+      0.9771406895545955
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 776.9110841091679,
+    "physical_scale": 0.17322208808935988,
+    "worst_output": [
+      2.1818572795411723e-16,
+      3.563243346669858
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 252.58129235089473,
+    "physical_scale": 0.18821865759618855,
+    "worst_output": [
+      2.300435075422313,
+      0.2591967829971657
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 140.2584989812831,
+    "physical_scale": 0.21685579535578012,
+    "worst_output": [
+      1.8191721345412766,
+      0.4152141685014462
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 127.03763267818917,
+    "physical_scale": 0.2710808141797665,
+    "worst_output": [
+      1.681167846460842,
+      0.8096077648108538
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 780.7079608342174,
+    "physical_scale": 0.17360346100713883,
+    "worst_output": [
+      2.3149912545297755,
+      0.0
+    ],
+    "min_gramian_eig": 0.028645656346822895,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 253.9794624652095,
+    "physical_scale": 0.18868457500145674,
+    "worst_output": [
+      1.4175233149570025e-16,
+      2.3149912545297755
+    ],
+    "min_gramian_eig": 0.025603104773365803,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 140.81721230490183,
+    "physical_scale": 0.21738346872041855,
+    "worst_output": [
+      1.8191721345412766,
+      0.4152141685014462
+    ],
+    "min_gramian_eig": 0.017979993629525487,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.25,
+    "p": 7.0,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 127.50224811310594,
+    "physical_scale": 0.2717572464994925,
+    "worst_output": [
+      1.681167846460842,
+      0.8096077648108538
+    ],
+    "min_gramian_eig": 0.010332787263233417,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 4.643581971056037,
+    "physical_scale": 0.16048537536835697,
+    "worst_output": [
+      2.1818572795411723e-16,
+      3.563243346669858
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 1.6424561794402877,
+    "physical_scale": 0.1749673358983194,
+    "worst_output": [
+      9.209458232159186e-17,
+      1.5040186670264715
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 1.8580405465209147,
+    "physical_scale": 0.19568143264625595,
+    "worst_output": [
+      0.5719667130487275,
+      0.27544465180703603
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 2.7567186161811126,
+    "physical_scale": 0.231949973305999,
+    "worst_output": [
+      0.5569215669352188,
+      0.5569215669352187
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 4.7547386413957895,
+    "physical_scale": 0.1622183102106548,
+    "worst_output": [
+      1.8659555355945145,
+      0.0
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 1.6996591517406898,
+    "physical_scale": 0.17695727594858715,
+    "worst_output": [
+      9.209458232159186e-17,
+      1.5040186670264715
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 1.9157098470877139,
+    "physical_scale": 0.19810152316268687,
+    "worst_output": [
+      0.5719667130487275,
+      0.27544465180703603
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 2.827786894406961,
+    "physical_scale": 0.23463788322479243,
+    "worst_output": [
+      0.5569215669352188,
+      0.5569215669352187
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 14.954527125200343,
+    "physical_scale": 0.15025780971979288,
+    "worst_output": [
+      2.706913655989472e-16,
+      4.420725482439722
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 6.9243118825783085,
+    "physical_scale": 0.16036190039126566,
+    "worst_output": [
+      2.300435075422313,
+      0.2591967829971657
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 4.680733688881921,
+    "physical_scale": 0.17839425270656592,
+    "worst_output": [
+      0.13573298957924432,
+      1.2046636015673047
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 5.09478946246958,
+    "physical_scale": 0.20562098203440657,
+    "worst_output": [
+      1.681167846460842,
+      0.8096077648108538
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 15.291132426195702,
+    "physical_scale": 0.1523467873315559,
+    "worst_output": [
+      2.706913655989472e-16,
+      4.420725482439722
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 7.112492166474851,
+    "physical_scale": 0.16261747770986093,
+    "worst_output": [
+      2.300435075422313,
+      0.2591967829971657
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 4.816514804258239,
+    "physical_scale": 0.18092835006929012,
+    "worst_output": [
+      0.13573298957924432,
+      1.2046636015673047
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 5.237807752204948,
+    "physical_scale": 0.20855340697431016,
+    "worst_output": [
+      1.681167846460842,
+      0.8096077648108538
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 56.32234095264039,
+    "physical_scale": 0.13871427317539683,
+    "worst_output": [
+      3.563243346669858,
+      0.0
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 27.76751162724736,
+    "physical_scale": 0.14795184843792716,
+    "worst_output": [
+      2.854026786613347,
+      0.3215715886013927
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 18.925562945938328,
+    "physical_scale": 0.16464961237519393,
+    "worst_output": [
+      2.8000766707725955,
+      0.6390992278959412
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 18.154542682141734,
+    "physical_scale": 0.19017397994801225,
+    "worst_output": [
+      9.209458232159186e-17,
+      1.5040186670264715
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 58.245679490650446,
+    "physical_scale": 0.14170113842592108,
+    "worst_output": [
+      4.1664917981184575e-16,
+      6.804397481819789
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 28.792455637571607,
+    "physical_scale": 0.15114680113733195,
+    "worst_output": [
+      2.854026786613347,
+      0.3215715886013927
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 19.57289935848031,
+    "physical_scale": 0.16842317738587134,
+    "worst_output": [
+      1.1425682370085536e-16,
+      1.8659555355945145
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 18.785051346583213,
+    "physical_scale": 0.19455965056980756,
+    "worst_output": [
+      9.209458232159186e-17,
+      1.5040186670264715
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 145.97765833312724,
+    "physical_scale": 0.13042342857963163,
+    "worst_output": [
+      5.484557716035945,
+      0.0
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 73.86941289277411,
+    "physical_scale": 0.1395286346801402,
+    "worst_output": [
+      2.706913655989472e-16,
+      4.420725482439722
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 49.1853936726352,
+    "physical_scale": 0.1554581646650339,
+    "worst_output": [
+      1.7586453774591026e-16,
+      2.8720858596675223
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 45.990400028126814,
+    "physical_scale": 0.17986778014631558,
+    "worst_output": [
+      3.2103713241099694,
+      1.5460333466388794
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 154.02756055245482,
+    "physical_scale": 0.13534851877555523,
+    "worst_output": [
+      5.169143578569329e-16,
+      8.441852103264857
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 78.1033640759872,
+    "physical_scale": 0.14478355815715693,
+    "worst_output": [
+      4.392928888486547,
+      0.49496421263790635
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 52.129018378177506,
+    "physical_scale": 0.16117797707062242,
+    "worst_output": [
+      1.7586453774591026e-16,
+      2.8720858596675223
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 48.722281349658346,
+    "physical_scale": 0.18656711906863777,
+    "worst_output": [
+      3.2103713241099694,
+      1.5460333466388794
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 7.513821128023032,
+    "physical_scale": 0.09312256051373274,
+    "worst_output": [
+      1.2122862027595749,
+      0.0
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 2.520098654658785,
+    "physical_scale": 0.11670144988794418,
+    "worst_output": [
+      0.7826537317146751,
+      0.08818389687608523
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 2.2377973205250137,
+    "physical_scale": 0.14432053858684463,
+    "worst_output": [
+      0.4829823076647301,
+      0.16900281888052202
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 3.1378019972200115,
+    "physical_scale": 0.17180837928123982,
+    "worst_output": [
+      0.44889624471856787,
+      0.4488962447185678
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 7.659238356714326,
+    "physical_scale": 0.09406606840439065,
+    "worst_output": [
+      1.2122862027595749,
+      0.0
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 2.602330534525148,
+    "physical_scale": 0.11782944398906373,
+    "worst_output": [
+      0.7826537317146751,
+      0.08818389687608523
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 2.302356498775847,
+    "physical_scale": 0.14625678869004394,
+    "worst_output": [
+      0.4829823076647301,
+      0.16900281888052202
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 3.218881430214064,
+    "physical_scale": 0.17392170055248926,
+    "worst_output": [
+      0.44889624471856787,
+      0.4488962447185678
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 22.459019935650474,
+    "physical_scale": 0.07868662048688543,
+    "worst_output": [
+      1.7586453774591026e-16,
+      2.8720858596675223
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 8.237156912946354,
+    "physical_scale": 0.09431853993101467,
+    "worst_output": [
+      1.1425682370085536e-16,
+      1.8659555355945145
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 4.724933868645088,
+    "physical_scale": 0.11391636475800306,
+    "worst_output": [
+      0.9526417323753693,
+      0.21743425884640566
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 4.963646302583043,
+    "physical_scale": 0.13335247229329486,
+    "worst_output": [
+      0.17525883008346496,
+      0.7678591055089038
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 22.904998908695205,
+    "physical_scale": 0.07963603400272375,
+    "worst_output": [
+      1.7586453774591026e-16,
+      2.8720858596675223
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 8.479605458322787,
+    "physical_scale": 0.09548334529352552,
+    "worst_output": [
+      1.2046636015673047,
+      0.13573298957924423
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 4.867089536149141,
+    "physical_scale": 0.11547068126891062,
+    "worst_output": [
+      0.9526417323753693,
+      0.21743425884640566
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 5.1082614773400365,
+    "physical_scale": 0.13524003864218945,
+    "worst_output": [
+      0.17525883008346496,
+      0.7678591055089038
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 82.33721783489693,
+    "physical_scale": 0.06250072241624702,
+    "worst_output": [
+      1.8659555355945145,
+      0.0
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 31.923447544613012,
+    "physical_scale": 0.07503146913801255,
+    "worst_output": [
+      1.494561713331564,
+      0.1683966621032143
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 18.334399295373487,
+    "physical_scale": 0.09069050975309195,
+    "worst_output": [
+      1.4663097789266073,
+      0.33467563847446147
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 15.99820014719753,
+    "physical_scale": 0.10660015946995655,
+    "worst_output": [
+      7.423112089300064e-17,
+      1.2122862027595749
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 85.12793090691383,
+    "physical_scale": 0.06346906560010408,
+    "worst_output": [
+      1.8659555355945145,
+      0.0
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 32.946164292526916,
+    "physical_scale": 0.07635818591578249,
+    "worst_output": [
+      1.4175233149570025e-16,
+      2.3149912545297755
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 19.036470720153716,
+    "physical_scale": 0.0926160961874854,
+    "worst_output": [
+      9.209458232159186e-17,
+      1.5040186670264715
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 16.623888213116444,
+    "physical_scale": 0.10894060112189226,
+    "worst_output": [
+      1.3550739957349456,
+      0.6525692429520511
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 213.19224253136701,
+    "physical_scale": 0.05323990332728184,
+    "worst_output": [
+      2.3149912545297755,
+      0.0
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 83.93674662093122,
+    "physical_scale": 0.06382877289884097,
+    "worst_output": [
+      1.7586453774591026e-16,
+      2.8720858596675223
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 47.80097867133594,
+    "physical_scale": 0.07769502906085804,
+    "worst_output": [
+      1.1425682370085536e-16,
+      1.8659555355945145
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 40.60587958035408,
+    "physical_scale": 0.0914633630057351,
+    "worst_output": [
+      1.681167846460842,
+      0.8096077648108538
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 225.3896455797585,
+    "physical_scale": 0.05456813493061312,
+    "worst_output": [
+      2.3149912545297755,
+      0.0
+    ],
+    "min_gramian_eig": 0.040115139858902776,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 88.17688797774213,
+    "physical_scale": 0.06563390980599909,
+    "worst_output": [
+      1.7586453774591026e-16,
+      2.8720858596675223
+    ],
+    "min_gramian_eig": 0.03674789660110683,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 50.55955191285585,
+    "physical_scale": 0.08034551604304671,
+    "worst_output": [
+      1.1425682370085536e-16,
+      1.8659555355945145
+    ],
+    "min_gramian_eig": 0.028306622992108288,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.5,
+    "p": 5.0,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 42.98142859939757,
+    "physical_scale": 0.09472122971684027,
+    "worst_output": [
+      1.681167846460842,
+      0.8096077648108538
+    ],
+    "min_gramian_eig": 0.019831915263418903,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 1.7312491426020635,
+    "physical_scale": 0.07664432812637155,
+    "worst_output": [
+      2.706913655989472e-16,
+      4.420725482439722
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 0.8252781523071555,
+    "physical_scale": 0.09179938515199351,
+    "worst_output": [
+      0.7678591055089038,
+      0.1752588300834649
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 1.030598267448436,
+    "physical_scale": 0.1071452496084087,
+    "worst_output": [
+      0.6157751924889387,
+      0.4910643295438685
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 1.4766454117792691,
+    "physical_scale": 0.11568985516411381,
+    "worst_output": [
+      0.6157751924889387,
+      0.4910643295438685
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 2.541168071204602,
+    "physical_scale": 0.08816209029768989,
+    "worst_output": [
+      1.5040186670264715,
+      0.0
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 1.405232083842131,
+    "physical_scale": 0.10507071776321626,
+    "worst_output": [
+      0.20892073397490712,
+      1.854222798838154
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 1.64745169016415,
+    "physical_scale": 0.11662814631891444,
+    "worst_output": [
+      0.7096085160293346,
+      0.34172945060940285
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 2.171176924769478,
+    "physical_scale": 0.12906864730000908,
+    "worst_output": [
+      0.6092372549185011,
+      0.7639593538943024
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 5.9219603011386255,
+    "physical_scale": 0.06626320870224671,
+    "worst_output": [
+      3.358323025841169e-16,
+      5.484557716035945
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 3.2080543261826264,
+    "physical_scale": 0.07271090099014656,
+    "worst_output": [
+      1.854222798838154,
+      0.20892073397490704
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 2.4473320326219303,
+    "physical_scale": 0.0815169960470465,
+    "worst_output": [
+      0.13573298957924432,
+      1.2046636015673047
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 2.707400405564982,
+    "physical_scale": 0.09143998001936902,
+    "worst_output": [
+      1.2734890014623803,
+      0.8001861745359222
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 8.323280153297688,
+    "physical_scale": 0.08094655268011978,
+    "worst_output": [
+      2.3149912545297755,
+      0.0
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 4.866388954795525,
+    "physical_scale": 0.0892832732562261,
+    "worst_output": [
+      1.854222798838154,
+      0.20892073397490704
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 3.798275426728143,
+    "physical_scale": 0.10048506361285293,
+    "worst_output": [
+      0.16839666210321438,
+      1.494561713331564
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 4.0754803467526095,
+    "physical_scale": 0.1133210304823319,
+    "worst_output": [
+      0.13573298957924432,
+      1.2046636015673047
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 20.25264098215007,
+    "physical_scale": 0.057060075727478975,
+    "worst_output": [
+      3.563243346669858,
+      0.0
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 12.341879153642893,
+    "physical_scale": 0.061984650730849966,
+    "worst_output": [
+      2.854026786613347,
+      0.3215715886013927
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 9.283667676261182,
+    "physical_scale": 0.06873079923198457,
+    "worst_output": [
+      1.1425682370085536e-16,
+      1.8659555355945145
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 9.162639384215568,
+    "physical_scale": 0.07726552280391959,
+    "worst_output": [
+      2.0857350497976928,
+      1.0044370615398257
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 35.700403678837375,
+    "physical_scale": 0.08467397261425272,
+    "worst_output": [
+      3.563243346669858,
+      0.0
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 22.429339669510767,
+    "physical_scale": 0.09226829943166126,
+    "worst_output": [
+      2.706913655989472e-16,
+      4.420725482439722
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 17.20741951193281,
+    "physical_scale": 0.10346455734250692,
+    "worst_output": [
+      1.4175233149570025e-16,
+      2.3149912545297755
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 16.81819889368385,
+    "physical_scale": 0.11656498388206248,
+    "worst_output": [
+      1.1425682370085536e-16,
+      1.8659555355945145
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 47.519078936400945,
+    "physical_scale": 0.05143429078658827,
+    "worst_output": [
+      6.413080027646036e-16,
+      10.473354492268419
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 29.158873818152756,
+    "physical_scale": 0.055704272606119286,
+    "worst_output": [
+      2.706913655989472e-16,
+      4.420725482439722
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 22.3626929514772,
+    "physical_scale": 0.06163000665207713,
+    "worst_output": [
+      1.7586453774591026e-16,
+      2.8720858596675223
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 21.43807394947894,
+    "physical_scale": 0.06923477929260408,
+    "worst_output": [
+      1.4175233149570025e-16,
+      2.3149912545297755
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 161.51214968113004,
+    "physical_scale": 0.12487847094618768,
+    "worst_output": [
+      6.804397481819789,
+      0.0
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 101.16080758429257,
+    "physical_scale": 0.1360993625510368,
+    "worst_output": [
+      5.450071968289114,
+      0.6140756313343193
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 77.76331521837946,
+    "physical_scale": 0.15077998849762067,
+    "worst_output": [
+      2.706913655989472e-16,
+      4.420725482439722
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 74.22416829694126,
+    "physical_scale": 0.16994477969982233,
+    "worst_output": [
+      3.982936033221092,
+      1.9180809019332177
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 5.245645090240439,
+    "physical_scale": 0.033557438552722196,
+    "worst_output": [
+      0.9771406895545955,
+      0.0
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 1.9128360913695124,
+    "physical_scale": 0.0481977898694714,
+    "worst_output": [
+      0.7826537317146751,
+      0.08818389687608523
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 1.4767508715508024,
+    "physical_scale": 0.06707853025843405,
+    "worst_output": [
+      0.4988677283647968,
+      0.11386330358310277
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 1.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 1.967703631560444,
+    "physical_scale": 0.0760318448018403,
+    "worst_output": [
+      0.4963341122167226,
+      0.3958132464874091
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 7.089653263403516,
+    "physical_scale": 0.03732067008877459,
+    "worst_output": [
+      1.2122862027595749,
+      0.0
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 2.8403327234061644,
+    "physical_scale": 0.05411254055721036,
+    "worst_output": [
+      0.7826537317146751,
+      0.08818389687608523
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 2.292357003134419,
+    "physical_scale": 0.07722556275780915,
+    "worst_output": [
+      0.13573298957924432,
+      1.2046636015673047
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 2.823499860095999,
+    "physical_scale": 0.08624673807646574,
+    "worst_output": [
+      0.5375302902739922,
+      0.33775266702547635
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 13.760874962392379,
+    "physical_scale": 0.02546761420953551,
+    "worst_output": [
+      2.1818572795411723e-16,
+      3.563243346669858
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 5.231093169012388,
+    "physical_scale": 0.03455930188976163,
+    "worst_output": [
+      1.4175233149570025e-16,
+      2.3149912545297755
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 3.048550688338099,
+    "physical_scale": 0.04463136051579433,
+    "worst_output": [
+      0.7678591055089038,
+      0.1752588300834649
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 2.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 3.0938267493241316,
+    "physical_scale": 0.05251275946819699,
+    "worst_output": [
+      0.7434082055291276,
+      0.26012978181500324
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 19.58413685637411,
+    "physical_scale": 0.02974667478887728,
+    "worst_output": [
+      1.5040186670264715,
+      0.0
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 7.9657856997468635,
+    "physical_scale": 0.040663704723351755,
+    "worst_output": [
+      1.2046636015673047,
+      0.13573298957924423
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 4.9155563427388,
+    "physical_scale": 0.05406079337741752,
+    "worst_output": [
+      0.9526417323753693,
+      0.21743425884640566
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 2.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 4.726888358111075,
+    "physical_scale": 0.06419857675676242,
+    "worst_output": [
+      0.7434082055291276,
+      0.26012978181500324
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 44.70680495329415,
+    "physical_scale": 0.018153062311395754,
+    "worst_output": [
+      1.8659555355945145,
+      0.0
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 18.384843803172664,
+    "physical_scale": 0.024280411630498506,
+    "worst_output": [
+      1.494561713331564,
+      0.1683966621032143
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 10.510650617944659,
+    "physical_scale": 0.03096634792156272,
+    "worst_output": [
+      1.1818916566232232,
+      0.2697590580604145
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 5.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 9.025815989320463,
+    "physical_scale": 0.036771055343500045,
+    "worst_output": [
+      1.1442567383475926,
+      0.4003927498686239
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 78.24777068693004,
+    "physical_scale": 0.02408437967062415,
+    "worst_output": [
+      2.3149912545297755,
+      0.0
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 32.434545651763756,
+    "physical_scale": 0.03284115208660888,
+    "worst_output": [
+      1.7586453774591026e-16,
+      2.8720858596675223
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 20.180705294407232,
+    "physical_scale": 0.04329963275039229,
+    "worst_output": [
+      1.4663097789266073,
+      0.33467563847446147
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 5.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 17.250964634317057,
+    "physical_scale": 0.05130957775171784,
+    "worst_output": [
+      1.1442567383475926,
+      0.4003927498686239
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.002,
+    "gamma_grid": 101.67614392297276,
+    "physical_scale": 0.01405368936149094,
+    "worst_output": [
+      4.1664917981184575e-16,
+      6.804397481819789
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.01,
+    "gamma_grid": 42.95007973278541,
+    "physical_scale": 0.01879779607596121,
+    "worst_output": [
+      1.854222798838154,
+      0.20892073397490704
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.03,
+    "gamma_grid": 24.58058281870168,
+    "physical_scale": 0.023946558536512088,
+    "worst_output": [
+      1.4663097789266073,
+      0.33467563847446147
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 10.0,
+    "cap": 1.0,
+    "epsilon": 0.05,
+    "gamma_grid": 20.94019099023518,
+    "physical_scale": 0.028549760486498543,
+    "worst_output": [
+      1.1425682370085536e-16,
+      1.8659555355945145
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.002,
+    "gamma_grid": 350.352443035537,
+    "physical_scale": 0.026391774541118143,
+    "worst_output": [
+      5.169143578569329e-16,
+      8.441852103264857
+    ],
+    "min_gramian_eig": 0.05227742454276263,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.01,
+    "gamma_grid": 150.74203745013858,
+    "physical_scale": 0.03629819646207315,
+    "worst_output": [
+      2.3149912545297755,
+      0.0
+    ],
+    "min_gramian_eig": 0.04864075816009397,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.03,
+    "gamma_grid": 89.45116463239515,
+    "physical_scale": 0.04744441287019096,
+    "worst_output": [
+      2.2569495904978947,
+      0.5151340160586656
+    ],
+    "min_gramian_eig": 0.03951931113798521,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  },
+  {
+    "sigma": 1.75,
+    "p": 4.333333333333334,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "epsilon": 0.05,
+    "gamma_grid": 76.19243654538771,
+    "physical_scale": 0.057386127791017955,
+    "worst_output": [
+      1.4175233149570025e-16,
+      2.3149912545297755
+    ],
+    "min_gramian_eig": 0.030354785989077815,
+    "note": "v2: stabilized ratios and analytic small-mark tail; grid diagnostic only, no interval certificate"
+  }
+]

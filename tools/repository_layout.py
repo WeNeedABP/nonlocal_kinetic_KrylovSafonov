@@ -25,7 +25,10 @@ REPO = Path(__file__).resolve().parents[1]
 MIGRATION = Path("docs/research/migration-2026-11-05")
 # Add a future, reviewed archival snapshot here explicitly. Do not discover
 # arbitrary JSON files or change the frozen migration manifest to track edits.
-PRESERVATION_MANIFESTS = (Path("docs/research/recovery-2026-11-06/preservation.json"),)
+PRESERVATION_MANIFESTS = (
+    Path("docs/research/recovery-2026-11-06/preservation.json"),
+    Path("docs/research/integration-2026-11-19/preservation.json"),
+)
 SHA = re.compile(r"[0-9a-f]{40}\Z")
 
 
