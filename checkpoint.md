@@ -1,18 +1,21 @@
 # Research checkpoint — duality and kinetic regularisation, 19 November 2026
 
-**OPEN_TARGET; ACTIVE. Interim checkpoint, not a closeout.**
+**OPEN_TARGET; WINDOW_CLOSED. The authorized seven-hour window has ended.**
 
 ## Fixed execution contract and publication
 
 - Start: **2026-11-19 14:59:36 UTC** (15:59:36 Europe/Zurich).
 - Deadline: **2026-11-19 21:59:36 UTC** (22:59:36 Europe/Zurich).
-- Seven hours authorized by the current launch. Latest observation for this
-  checkpoint: **2026-11-19 21:24:13 UTC**. The fixed deadline remains 21:59:36 UTC;
-  continue actual substantive work while the environment permits it.
+- Seven hours authorized by the current launch. Final closeout clock observation:
+  **2026-11-19 21:59:36 UTC**. The fixed research deadline was **21:59:36 UTC**.
+  Boundary reason: exhaustion of this newly authorized seven-hour window.
+  Final Git-object verification and non-force publication are completed at delivery;
+  their actual ref/commit receipts, rather than this file's self-reference, identify
+  the resulting commit. No background continuation is claimed.
 - Repository `lukasniebel/nonlocal_kinetic_KrylovSafonov`; branch
   `research/2026-11-19-duality-regularisation`; initial main
   `e06c2ac8a80f0848d37235abcea25d49100bca60`. GIT_SYNC: COMMIT_AND_PUSH.
-- Local selective materialization:
+- Former selective scratch materialization (unavailable after execution interruption):
   `/workspace/scratch/2dcb3b2f1e65/nonlocal_kinetic_KrylovSafonov`.
   Authenticated GitHub tools preserve and extend the complete remote tree.
 - Published milestones: `f0961997949bb9dda96f571684bf03a46fcebff8`,
@@ -24,12 +27,27 @@
   **`6645943edf6940049c3c4f32518c53ecdedf0e22`**, pushed at 19:28:31 UTC.
   Eighth milestone b55cc5e072ca6a21efb34e06cf4e329314cae0a0 was pushed
   at 20:18:15 UTC, tree 5e06f25561945a354afd763014a0ccaa4bdfdc3f.
-  This ninth bundle is being prepared; the actual Git receipts determine
-  its commit and non-force branch update.
+  Ninth milestone 0971e4fb52c447ab1da9d336980f7f503f6a05e7 was pushed
+  at 21:26:51 UTC, tree c582c81579ff145d5dc4e37a18ebd37c5fce4035.
+  Final publication is a non-force descendant of that exact head.
 - Every changed navigation version is archived under
   `docs/research/archive/2026-11-19-duality-milestone-*`. Seventh-milestone
   verification is in this window's provenance. Historical research,
   authoritative target, catalogs and integrated-source ancestry remain intact.
+
+## Verification after the second execution interruption
+
+A second execution-server disconnection was observed at 21:38:55 UTC.
+The last completed ORIGINAL Python verification suite applies exactly to
+commit 0971e4fb52c447ab1da9d336980f7f503f6a05e7, tree
+c582c81579ff145d5dc4e37a18ebd37c5fce4035: all five gates passed.
+Its full reports are saved in this research window's
+provenance/ninth-milestone-verification.json.
+The final bundle uses direct Git-object, source-index, archive, target,
+unchanged-tree and branch-parent checks through the still-working connector.
+The original Python suite could not be rerun on this final bundle after
+that interruption; do not report its earlier pass as a final-commit rerun.
+No research file depends on an unrecovered scratch-only proof.
 
 ## Exact mathematical contract
 
@@ -41,7 +59,84 @@ constant. Preserve original equation/exterior values, full receivers/tails,
 source norm and quantifiers. Increment evenness is not receiver symmetry.
 The exact target, copied below, remains OPEN.
 
-## Ninth-milestone frontier and exact next action
+## Latest exact results and continuation point
+
+The current window SOURCE_INDEX.md records all exact source/audit versions.
+The theorem is OPEN; no target counterexample has been established.
+
+- Positive original-matrix Brier coercivity: source 9f6b30714c5459e2fba91c0d312930702b77895d, unchanged mathematical core independently reconstructed in f567f3972a8b28f07617e2b52a4e7257bd70456c. The exact mirror factor 1/(2b) remains.
+- Exponential native-feature mirror history: 31c4716bdcd5fa6fab244a338ba2447c36b1d9fd, audit fdf5c9c861bac195f4f5e011285cffe66cef44ff. It removes logarithmic-width loss only in the declared finite native scale window.
+- Same-carrier source freezing: 6b85d200869d86f5cbca269169c408f7b0778c4c, audits b61a714237a69c57e2561056df20c49040a65014 and 8efd319216bde0d0cf9874cb6170591186b158d9. Dyadic lag errors are summable; no future-conditioned source compensator is asserted.
+- Signed positive rectangle: c3019458040517ac386910ddc28939904d3f36c8; terminal-age refinement 4756a47cfd8b93f1f3f12bdfa210636a7d77efc6; root audit 316a3d28998a548e32417f220d9b8fa5f4dd3272.
+- Weighted once-paid bracket and actual native source: cf5a8f8ad5cd56fa31327550d699433977397490, root audit b1632d7d5d0faad8733e01570d9f6f4d463ca799. With psi=exp(-t/(2R)), bracket is C[R delta+cR^2], trace is CR sqrt(delta+cR), and terminal tail is CR exp(-T/(2R)).
+- Exact full-phase clock leverage: bc4e8a54a6c2144e7844114d6adb77569137126c, audit b2e97dade73eb4ebc83a236777bac78c3890d836. The literal mean mirror carrier is (1+1/a)/(b r).
+- Receiver-relative coarse height: 58a99412c04d04225f8c64b44404dbeb9cf37496, audit 1126e9c03ce5bde1839a644f3eae27abb50fdd9c. Coarse overlap is at least (b_gamma/2)exp(-theta H_gamma), with the actual receiver-conditioned height.
+- Small-lag certificate limitation: 29561c7492246309cfb9f762a4009d031cbb0b58, audit 19e8001fe2e3526ebfc16f1505f60cef52d84d5a. Neither its noise power nor its source replacement is a strict relative coarse bound.
+
+The current-target replacement is now sharpened at
+fb1cd956d18fa29a9757b309fad01b079d7e3c70, review
+789f2bd33bd1f1d71d5c6faaaf508292391a4663: with A=M T_eff and actual
+capacity K, whole-lag L1 <= C sqrt(ARK)/b and risk-log replacement
+<= C sqrt(ARK)log(e+A/(RK))/b. Only the first capacity moment is used.
+The earlier complete proof fb3c03d3a34b956635e25dc33abc327007fb1076 and
+its audit 3ae7f843a1b0ede4b0dcba6f22943a49c2504937 remain preserved.
+
+Late nonlinear frame and anisotropic-tail results have their final exact
+source/audit hashes in the current index. The frame theorem includes the
+varying posterior first variation in the FEATURE measure and the exact
+finite entrance deficit. The sharp spatial tail uses half-clock decoupling
+under the literal inverse-Gramian weight. Their remaining native application
+premises are retained; no unrestricted theorem is inferred.
+
+**Exact remaining obligation:** prove that the SAME observed coarse
+communication term strictly dominates the mirror history, native source,
+actual frame and true physical/exterior costs. The weighted coherent
+rectangle is a checked conditional reduction. No parameter choice closing
+that strict gate has been established.
+
+**Next executable action:** use the favorable original weighted source in
+current-target rectangle e0760d554a5a740c958cd6a54bbcff8a82896431 to seek a
+source-relative history/frame bound. Complete its classical-to-native
+passage, preserving the actual Palm prior, compensated generator, true
+exits and all posterior changes. Current-target coarse factorization
+920564c37cea40c3e54feb10de2f30563d8104c1 removes an artificial rarity factor
+from the height denominator; its absolute error comparison remains open.
+Both conditional syntheses are reviewed at
+2e01529f7d9e43d7b715279777676b3b51495ca3.
+The mixed nonvertical barrier e490bce5ed335d2e6205f1741e1cb437ce70e5ba is
+independently reviewed at0b9e1fdeae7430e96a086466d160dc692fa6f901 and
+1cbabd362878aa9ab1622b7318f1d162eb33ae58, but its cone and source/height
+premises must still be made uniform before a target application.
+
+Future-event factorization is only a coarse lower-bound input. Conditioning
+the ENTIRE rectangle on a fixed rare clock event after its physical horizon
+is not free: even when the original current is set to zero as an identity
+diagnostic, D E=0 and coarse+initial_age=fine+terminal_age. The terminal
+face can consume all apparent artificial future-noise overlap. Moving the
+selected event into the actual history removes the claimed source
+independence. The next relative estimate must retain this boundary issue.
+
+A concrete next inequality to test is a NATIVE-feature relative bound
+for the entire history/frame/capacity debit by a strict fraction of the
+same coarse face plus the favorable original weighted source and Fisher.
+For example, after the current-target rectangle retains half its coarse
+face, a bound of the form
+
+    C H^psi + D_frame^psi + C R K_cap^psi
+      <= (1/4) C_coarse^psi + (1/2) S^psi
+           + (c lambda_*/2) F^psi + o_native(1)
+
+would leave a positive coarse term to compare with the genuine fine,
+terminal and exit errors. This is an UNPROVED test, not a claimed universal
+inequality. The immutable unequal-row Gaussian diagnostic9be10 shows why
+native source/history information is essential; a generic strict Fisher
+absorption is false. Keep all constants and the real finite-height/geometry
+requirements when testing this relative estimate.
+
+The verbatim target remains below. Earlier active sections record the
+development of this run and do not authorize work beyond its fixed deadline.
+
+## Ninth-milestone record retained
 
 The current positive matrix lemma is `3c2c2d115d14b0a7ea09f0dfe0fb458bf1744cd5`,
 root audit `f567f3972a8b28f07617e2b52a4e7257bd70456c`.
@@ -386,7 +481,7 @@ source histories. Its PRF coefficient class is position independent in a
 nondegenerate forecast chart, so it cannot be imported at focus or for a
 full-phase-dependent row. Keep fixed small T, then classical j, then alpha.
 
-## Active continuation
+## Earlier active continuation (superseded by the latest frontier)
 
 Root owns synthesis, full-tree preservation/publication and independent
 audits, and is testing the remaining original-history transport current.

@@ -249,8 +249,11 @@ This differs pointwise from the earlier carrier
 min(1,qs ell)/s. It is concentrated near the other endpoint.
 Nevertheless, after conditional Jensen moves a terminal wrong-feature
 upper bound outside the current fraction, the exact fraction integral
-P14 is bounded by a structural multiple of
-Psi(bq ell), where Psi(x)=x below one and 1+log x above one.
+P14 is bounded by Psi(bq ell)/(2b), where Psi(x)=x below one and
+1+log x above one. The explicit factor 1/(2b) is retained. It is a
+structural constant only after b has been fixed as a specified positive
+function of the ellipticity bounds (for example, b=lambda/16). There is
+no uniform bound as b decreases to zero.
 The delayed future-Gramian source theorem
 **3d8fb266a0362c27cb970028b09d70b6c4cca9eb** therefore pays that
 terminal feature-transfer part with its honest adaptation order.

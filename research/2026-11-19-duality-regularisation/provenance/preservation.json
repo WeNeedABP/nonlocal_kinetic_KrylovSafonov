@@ -443,6 +443,66 @@
       "object_type": "blob",
       "size_bytes": 113570,
       "reason": "Exact eighth-milestone navigation before the later clock and positive-matrix research results"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-nine/README.md",
+      "source_commit": "0971e4fb52c447ab1da9d336980f7f503f6a05e7",
+      "git_blob_sha": "00ca337d556561dc557d9737da7a0e76b5cd9683",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4578,
+      "reason": "Exact ninth-milestone navigation before the final source/frame, spatial-tail and weighted-rectangle results"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-nine/SUMMARY.md",
+      "source_commit": "0971e4fb52c447ab1da9d336980f7f503f6a05e7",
+      "git_blob_sha": "b24ab205612ca432cce3e4cfc906a2a84412f3fd",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8464,
+      "reason": "Exact ninth-milestone navigation before the final source/frame, spatial-tail and weighted-rectangle results"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-nine/checkpoint.md",
+      "source_commit": "0971e4fb52c447ab1da9d336980f7f503f6a05e7",
+      "git_blob_sha": "d32168167bd8413e6f36dc32883e1bd8ae35ecf8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 26115,
+      "reason": "Exact ninth-milestone navigation before the final source/frame, spatial-tail and weighted-rectangle results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-nine/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "0971e4fb52c447ab1da9d336980f7f503f6a05e7",
+      "git_blob_sha": "bdb574d605cc36e027bc4f89d924727cf7ef7e23",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 12342,
+      "reason": "Exact ninth-milestone navigation before the final source/frame, spatial-tail and weighted-rectangle results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-nine/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "0971e4fb52c447ab1da9d336980f7f503f6a05e7",
+      "git_blob_sha": "df7a7819a554d3877b14fefe1dcee91cb22ca092",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 122759,
+      "reason": "Exact ninth-milestone navigation before the final source/frame, spatial-tail and weighted-rectangle results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/notes/challenge_positive_matrix_brier_risk_log_coercivity.md",
+      "preserved_path": "research/2026-11-19-duality-regularisation/versions/challenge_positive_matrix_brier_risk_log_coercivity_3c2c2d1.md",
+      "source_commit": "0971e4fb52c447ab1da9d336980f7f503f6a05e7",
+      "git_blob_sha": "3c2c2d115d14b0a7ea09f0dfe0fb458bf1744cd5",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10237,
+      "reason": "Exact published positive matrix source before explicit inverse-amplitude carrier wording"
     }
   ]
 }

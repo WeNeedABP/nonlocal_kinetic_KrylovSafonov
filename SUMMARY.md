@@ -1,6 +1,6 @@
 # Research summary — 19 November 2026, duality continuation
 
-**OPEN_TARGET.** A newly authorized duality/kinetic-regularisation window is active from 14:59:36 to 21:59:36 UTC. Read the current [window overview](research/2026-11-19-duality-regularisation/README.md) and [source/review index](research/2026-11-19-duality-regularisation/SOURCE_INDEX.md) before the retained integration record below. Original root navigation is archived in this window's `provenance/`.
+**OPEN_TARGET; WINDOW_CLOSED.** The authorized seven-hour duality/kinetic-regularisation continuation ran from 14:59:36 to 21:59:36 UTC. Read the current [window overview](research/2026-11-19-duality-regularisation/README.md) and [source/review index](research/2026-11-19-duality-regularisation/SOURCE_INDEX.md) before the retained integration record below. Original root navigation is archived in this window's `provenance/`.
 
 **Inherited integration record.** The exact [target](docs/research/TARGET.md), full receiving tails, bounded classical-solution assumptions, Euclidean interior norm and fixed structural constants are unchanged. Increment evenness does not imply source–receiver symmetry. A refutation must defeat every positive exponent at one fixed tuple.
 
@@ -8,16 +8,14 @@ Read the [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRO
 
 ## Latest auxiliary progress
 
-A positive original-matrix Brier estimate now retains conditional Fisher
-coercivity at a small fixed Gaussian amplitude. Its complete score error
-has the necessary risk-log factor and the exact mirror-endpoint carrier.
-The delayed future-Gramian theorem pays coherent terminal-feature transfer
-on that random carrier, and the spatial Palm classifier supplies an
-explicit native logarithmic rate. The sublinear prescribed-amplitude
-Fisher theorem holds for every exponent below one; the increasing-amplitude
-diagnostic shows why a genuinely order-N copy bank still cannot be discarded.
-These results and their exact matching audits are in the current window
-index. The strict communication/source comparison remains OPEN.
+The window proves positive original-matrix Brier/Fisher coercivity,
+width-independent native exponential-feature history bounds, and summable
+coherent replacement on the same mirror clock carrier. The signed rectangle
+has checked terminal-age monotonicity and a weighted native source budget.
+A nonlinear current-target frame/entrance estimate and a sharp conditional
+spatial-tail theorem provide concrete new interfaces. The strict
+source/coarse inequality remains open. Exact statements, changed versions
+and matching written reviews are in the current window index.
 
 ## Three independent records
 
@@ -80,14 +78,14 @@ SUMMARY: All-dimensional small-order full-class results and their original assum
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read exact sources and matching audits; unrestricted intermediate-order target remains open.
 
 FILE: research/2026-11-19-duality-regularisation/README.md
-SOURCE_HASH: bdb574d605cc36e027bc4f89d924727cf7ef7e23
-STATUS: ACTIVE_RESEARCH_INDEX
+SOURCE_HASH: 0d63f7570886e2bab5596bc4f646cb29cbef947f
+STATUS: CURRENT_RESEARCH_INDEX
 SUMMARY: Audited source-paid phase/spatial Krylov, receiver-relative log/power ledgers, contact cooling and coherent characteristic square-root current estimates; across-history transport, original-position communication and the exact target remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
 
 FILE: research/2026-11-19-duality-regularisation/SOURCE_INDEX.md
-SOURCE_HASH: df7a7819a554d3877b14fefe1dcee91cb22ca092
-STATUS: ACTIVE_RESEARCH_INDEX
+SOURCE_HASH: 2ed307ce680241805c5543ed17095e771d71e28e
+STATUS: CURRENT_RESEARCH_INDEX
 SUMMARY: Audited source-paid phase/spatial Krylov, receiver-relative log/power ledgers, contact cooling and coherent characteristic square-root current estimates; across-history transport, original-position communication and the exact target remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
 

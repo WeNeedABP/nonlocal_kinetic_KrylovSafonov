@@ -1,9 +1,82 @@
 # Duality and kinetic regularisation — 19 November 2026
 
-**ACTIVE; OPEN_TARGET.** Fixed window: **14:59:36–21:59:36 UTC**.
+**WINDOW_CLOSED; OPEN_TARGET.** Fixed window: **14:59:36–21:59:36 UTC**.
 The seven-hour authorization supersedes inherited four-hour wording.
 The [complete target](../../docs/research/TARGET.md) is unchanged and copied
 verbatim in the [checkpoint](../../checkpoint.md).
+
+## Final mathematical frontier of this window
+
+The exact unrestricted target remains **OPEN**. These are auxiliary
+theorems or conditional interfaces, with precise versions and written
+audits in [SOURCE_INDEX.md](SOURCE_INDEX.md). Written review is not formal
+verification.
+
+1. [Positive matrix Brier coercivity](notes/challenge_positive_matrix_brier_risk_log_coercivity.md)
+   retains a positive original conditional Fisher term and pays its full
+   coefficient/score remainder by q kappa B log(eM/B).
+   Its mirror fraction integral is exactly log(1+q ell_0)/(2b).
+   [Exact clock leverage](notes/root_exact_full_phase_clock_leverage.md)
+   gives mean (1+1/a)/(b r), where a=sigma/2.
+2. [Native exponential-feature classification](notes/mollification_mirror_clock_exponential_feature_risk.md)
+   makes the mirror history integral uniformly bounded in the finite fine
+   logarithmic width. This is a finite-native-window theorem, not an
+   integral down to zero at fixed alpha.
+   [Mirror source freezing](notes/duality_mirror_gaussian_source_freezing.md)
+   pays the coherent/pre-current replacement with a summable square-root-lag
+   logarithmic error. No source is conditioned on the future clock.
+3. [The signed rectangle](notes/challenge_signed_positive_brier_clock_rectangle.md)
+   and [terminal-age comparison](notes/challenge_terminal_age_face_source_refinement.md)
+   preserve the exact positive principal sign and physical faces.
+   [Weighted bracket/source cancellation](notes/challenge_weighted_once_paid_bracket_and_native_source.md)
+   at weight exp(-t/(2R)) gives bracket cost C[R delta+c R^2],
+   trace cost C R sqrt(delta+cR), and terminal tail C R exp(-T/(2R)).
+   The true target horizon remains T+R.
+4. [The nonlinear current-target frame theorem](notes/duality_nonlinear_current_target_frame_capacity.md)
+   controls the covariance-dependent outer Brier first variation in its
+   actual feature measure. The finite entrance Bregman deficit and the
+   root-variance debit together are bounded by actual root-jump capacity.
+   The original compensated source and fixed Palm prior remain essential;
+   the static lemma alone is not a complete native application.
+5. The [transported mixed barrier](notes/mollification_transported_mixed_barrier_spatial_gap.md)
+   gives a finite-height spatial fibre gap for any stated nonvertical pair,
+   with explicit dependence on its geometry, floor and source scale.
+   A uniform native cone reduction is still required.
+   [The sharp spatial mirror tail](notes/mollification_spatial_fibre_gap_mirror_tail.md)
+   uses two independent half-clocks only as a proof decomposition.
+   Inverse-matrix monotonicity decouples the inverse-Gramian weight from
+   the spatial noise tail. Its improved classifier requires the declared
+   spatial fibre separation.
+
+The [coarse receiver-height criterion](notes/root_coarse_coherent_receiver_height_gate.md)
+retains (b_gamma/2) exp(-theta H_gamma) on the same observation.
+The [small-lag parameter diagnostic](notes/mollification_exponential_history_small_lag_parameter_test.md)
+explains why summability is insufficient: the generic full-phase noise
+bound has a power below one, and the generic source replacement has a
+square-root-lag price. Their upper certificates do not automatically
+dominate a rare coarse component. This is not a lower bound on actual
+error and not a target counterexample.
+
+**Next action:** use the favorable original weighted source in the
+[conditional current-target rectangle](notes/challenge_current_target_positive_rectangle_source_matching.md)
+to prove a source-relative history/frame estimate. The
+[current-target capacity transfer](notes/mollification_current_target_mirror_capacity_transfer.md)
+uses only the actual current root capacity. The
+[future-clock coarse factorization](notes/challenge_current_target_coarse_future_clock_factorization.md)
+removes future-event rarity from the current-height denominator.
+The full classical-to-native passage and the strict comparison remain open. The positive Fisher
+term must be used with its actual coefficient; a generic cancellation
+against a strict fraction of that term is not assumed.
+
+The strongest [current-target capacity sharpening](notes/mollification_current_target_capacity_direct_cauchy.md)
+uses only the first moment K of actual root-jump capacity. For A=M T_eff,
+its whole-lag population error is C sqrt(A R K)/b and risk-log replacement
+is C sqrt(A R K) log(e+A/(RK))/b. Its direct proof integrates the complete
+logarithm-squared mark weight; no higher source moment is needed.
+
+The following ninth-milestone and earlier sections preserve the historical
+development of this window. Their former next actions are superseded by
+this frontier; their complete proof scopes remain.
 
 ## Ninth milestone: actual-clock risk and a positive matrix principal part
 

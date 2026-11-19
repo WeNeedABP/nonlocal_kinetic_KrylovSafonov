@@ -1408,7 +1408,7 @@ SUMMARY: Source-only feature freezing under a random full-phase Gaussian leverag
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
 
 FILE: research/2026-11-19-duality-regularisation/notes/challenge_positive_matrix_brier_risk_log_coercivity.md
-SOURCE_HASH: 3c2c2d115d14b0a7ea09f0dfe0fb458bf1744cd5
+SOURCE_HASH: 9f6b30714c5459e2fba91c0d312930702b77895d
 STATUS: CHECKED_AUXILIARY
 SUMMARY: A positive original-matrix Brier action with a risk-log Gaussian score debit.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
@@ -1418,3 +1418,252 @@ SOURCE_HASH: f567f3972a8b28f07617e2b52a4e7257bd70456c
 STATUS: WRITTEN_AUDIT
 SUMMARY: Independent audit: positive matrix Brier action.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The complete exact source controls its original-law, observer, source and limit hypotheses. Matching audits are listed in this window; no unrestricted target closure is inferred.
+
+## Final-window source and review additions
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_full_phase_actual_clock_history_risk.md
+SOURCE_HASH: a67f9f83fe594b66b73292082f88104d3235cbad
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Audit: full-phase native history risk under the actual Gaussian clock weight.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_gaussian_future_leverage_source_freezing.md
+SOURCE_HASH: c7a6c76a0cdf21faa814d6bc46d93e05aca6245a
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Independent audit: source-only freezing with random Gaussian leverage.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_coarse_coherent_receiver_height.md
+SOURCE_HASH: 1126e9c03ce5bde1839a644f3eae27abb50fdd9c
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Independent audit: receiver-relative coherent coarse height.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_mirror_clock_exponential_feature_risk.md
+SOURCE_HASH: 31c4716bdcd5fa6fab244a338ba2447c36b1d9fd
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Exact mirror normalization and exponential native-feature classifier remove finite logarithmic-width history loss; fixed-alpha zero-lag claim excluded..
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_mirror_gaussian_source_freezing.md
+SOURCE_HASH: 6b85d200869d86f5cbca269169c408f7b0778c4c
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Honest-source freezing for literal mirror weight with fixed small Gaussian amplitude, all marks and actual pre/post root jump included..
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_exact_full_phase_clock_leverage.md
+SOURCE_HASH: b2e97dade73eb4ebc83a236777bac78c3890d836
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Independent audit: exact full-phase stable-clock leverage.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_mirror_gaussian_source_freezing.md
+SOURCE_HASH: b61a714237a69c57e2561056df20c49040a65014
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Independent audit: source freezing on the mirror Gaussian carrier.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/versions/challenge_signed_positive_brier_clock_rectangle_dcf5ed1.md
+SOURCE_HASH: dcf5ed1b368154216ee3ae531cc4ee82fa6d315c
+STATUS: PRESERVED_EXACT_VERSION
+SUMMARY: The signed positive Brier rectangle on the actual completed clock.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_signed_positive_brier_clock_rectangle.md
+SOURCE_HASH: c3019458040517ac386910ddc28939904d3f36c8
+STATUS: CHECKED_AUXILIARY
+SUMMARY: The signed positive Brier rectangle on the actual completed clock.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_mirror_exponential_feature_risk.md
+SOURCE_HASH: fdf5c9c861bac195f4f5e011285cffe66cef44ff
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Audit: mirror-clock risk of the native exponential features.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_mirror_gaussian_source_freezing.md
+SOURCE_HASH: 8efd319216bde0d0cf9874cb6170591186b158d9
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Independent audit: source-only mirror Gaussian freezing.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_terminal_age_face_source_refinement.md
+SOURCE_HASH: 4756a47cfd8b93f1f3f12bdfa210636a7d77efc6
+STATUS: CHECKED_AUXILIARY
+SUMMARY: A monotone frozen-current comparison for the adverse terminal age face.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_weighted_once_paid_bracket_and_native_source.md
+SOURCE_HASH: cf5a8f8ad5cd56fa31327550d699433977397490
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Weighted once-paid bracket and native mass cancellation yield R delta+cR^2, with the true future target horizon retained..
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_exponential_history_small_lag_parameter_test.md
+SOURCE_HASH: 19e8001fe2e3526ebfc16f1505f60cef52d84d5a
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Audit: small-lag parameter certificate and constant-row birth calibration.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_nonlinear_current_target_frame_capacity.md
+SOURCE_HASH: 78bc79df5242b181c9a7e40f82e1e0dfdca98abe
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Full changing Gaussian Brier first variation in the actual feature measure; exact constant-one finite entrance capacity and all-mark frame payment..
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/versions/duality_nonlinear_current_target_frame_capacity_cde2474.md
+SOURCE_HASH: cde24743b01fb487ae154baf4e62a03116d84bae
+STATUS: PRESERVED_EXACT_VERSION
+SUMMARY: The nonlinear current-target frame is paid in the feature carrier.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_nonlinear_current_target_frame.md
+SOURCE_HASH: 16930966edcd5fb8abc6d08b90dd7043012e91ab
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Independent audit: nonlinear current-target frame and sharp entrance debit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_spatial_fibre_gap_mirror_tail.md
+SOURCE_HASH: 0e8c8374715f94f7442e09ef3f80c9defdb05dac
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Half-clock inverse-matrix decoupling proves sharp spatial stable tail under the literal mirror weight; improved history requires a proved spatial fibre gap..
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_transported_mixed_barrier_spatial_gap.md
+SOURCE_HASH: e490bce5ed335d2e6205f1741e1cb437ce70e5ba
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Transported mixed barriers preserve nonvertical native births, pay the complete (-tw,w) source and prove a finite-height original-X fibre gap; uniform cone and source tradeoff remain..
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_fixed_test_current_target_frame_capacity.md
+SOURCE_HASH: aec388725c0d489ade58fc704d4674a0828b3301
+STATUS: CHECKED_AUXILIARY
+SUMMARY: A fixed-test current-target frame debit paid by actual root capacity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_current_target_positive_rectangle_source_matching.md
+SOURCE_HASH: e0760d554a5a740c958cd6a54bbcff8a82896431
+STATUS: CHECKED_CONDITIONAL_INTERFACE
+SUMMARY: Conditional current-target positive rectangle with actual Palm original-generator cancellation, favorable weighted source, exact lag monotonicity and explicit frame/capacity debits..
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_spatial_fibre_gap_mirror_tail.md
+SOURCE_HASH: 8a38ec322d6c735390f422cc28beeb71fb04886c
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Independent audit: spatial mirror tail and conditional fibre classifier.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_unequal_row_gaussian_current_diagnostic.md
+SOURCE_HASH: 9be10a771c666baaab4ca514bc77124a507b575e
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Exact unequal-row Gaussian current gives negative Brier derivative with zero immutable bridge births; rules out generic strict Fisher absorption, not the target..
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_current_target_coarse_future_clock_factorization.md
+SOURCE_HASH: 920564c37cea40c3e54feb10de2f30563d8104c1
+STATUS: CHECKED_CONDITIONAL_INTERFACE
+SUMMARY: Current-target future-event factorization removes rare-event probability from receiver-height loss; conditional past-core premise and absolute coarse gate remain..
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_transported_mixed_barriers.md
+SOURCE_HASH: 1cbabd362878aa9ab1622b7318f1d162eb33ae58
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Independent audit: transported mixed barriers.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_signed_rectangle_and_terminal_age_refinement.md
+SOURCE_HASH: 316a3d28998a548e32417f220d9b8fa5f4dd3272
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Independent audit of the signed positive rectangle and terminal-age refinement.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_weighted_bracket_and_native_source.md
+SOURCE_HASH: b1632d7d5d0faad8733e01570d9f6f4d463ca799
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Independent audit of weighted coherent brackets and native source cancellation.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_transported_mixed_barrier_spatial_gap.md
+SOURCE_HASH: 0b9e1fdeae7430e96a086466d160dc692fa6f901
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Independent audit of transported mixed barriers for nonvertical pairs.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_coarse_coherent_receiver_height_gate.md
+SOURCE_HASH: 58a99412c04d04225f8c64b44404dbeb9cf37496
+STATUS: CHECKED_AUXILIARY
+SUMMARY: A receiver-relative height criterion for the coarse coherent face.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_exact_full_phase_clock_leverage.md
+SOURCE_HASH: bc4e8a54a6c2144e7844114d6adb77569137126c
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Exact mean leverage of the full kinetic stable-clock Gramian.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_exponential_history_small_lag_parameter_test.md
+SOURCE_HASH: 29561c7492246309cfb9f762a4009d031cbb0b58
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Quantitative small-lag test for the exponential-feature history certificate.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/versions/challenge_positive_matrix_brier_risk_log_coercivity_3c2c2d1.md
+SOURCE_HASH: 3c2c2d115d14b0a7ea09f0dfe0fb458bf1744cd5
+STATUS: PRESERVED_EXACT_VERSION
+SUMMARY: A positive original-matrix Brier action with a risk-log Gaussian score debit.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/versions/duality_audit_transported_mixed_barriers_fe12f569.md
+SOURCE_HASH: fe12f569d3d11f2c1df0a3b5cf8c3d8d650346b6
+STATUS: PRESERVED_EXACT_VERSION
+SUMMARY: Independent audit: transported mixed barriers.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_current_target_mirror_capacity_transfer.md
+SOURCE_HASH: fb3c03d3a34b956635e25dc33abc327007fb1076
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Current-target mirror replacement from only the actual jump capacity.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_current_target_mirror_capacity.md
+SOURCE_HASH: 3ae7f843a1b0ede4b0dcba6f22943a49c2504937
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Independent audit: current-target mirror capacity transfer.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_unequal_row_gaussian_current.md
+SOURCE_HASH: 8f6ea701464b858ddba3bf3e6880ad1ebc5cef0e
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Independent audit: unequal-row Gaussian current diagnostic.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_current_target_rectangle_and_coarse_factorization.md
+SOURCE_HASH: 2e01529f7d9e43d7b715279777676b3b51495ca3
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Review of the current-target rectangle and future-clock coarse factorization.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_current_target_capacity_direct_cauchy.md
+SOURCE_HASH: fb1cd956d18fa29a9757b309fad01b079d7e3c70
+STATUS: CHECKED_AUXILIARY
+SUMMARY: Direct mark Cauchy removes the L1 logarithm: C sqrt(A R K)/b; risk-log transfer C sqrt(A R K) log(e+A/(RK))/b, using first current capacity moment only..
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_direct_current_capacity_cauchy.md
+SOURCE_HASH: 789f2bd33bd1f1d71d5c6faaaf508292391a4663
+STATUS: WRITTEN_REVIEW_EVIDENCE
+SUMMARY: Review of the direct current-capacity Cauchy sharpening.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read the complete exact source and matching audit in this index. Preserve its source/law, clock, geometry and native-limit premises; no unrestricted target closure is inferred.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_fixed_geometry_exponential_parameter_gate.md
+SOURCE_HASH: 52ddde97e5ebe8ae1f4deb94ff7147fc49d35ee9
+STATUS: CHECKED_PARAMETER_DIAGNOSTIC
+SUMMARY: Fixed-geometry source/history certificate has a positive infimum over the exponential parameter; this does not lower-bound actual error or refute the target.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact auxiliary scope only; the actual source/coarse comparison remains open.
+
+FILE: research/2026-11-19-duality-regularisation/versions/duality_nonlinear_current_target_frame_cde2474.md
+SOURCE_HASH: cde24743b01fb487ae154baf4e62a03116d84bae
+STATUS: PRESERVED_EXACT_VERSION
+SUMMARY: Exact agent-declared archive path for the earlier nonlinear frame theorem; identical source also retained under the longer capacity filename.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact auxiliary scope only; the actual source/coarse comparison remains open.
+
