@@ -679,13 +679,55 @@ NQF32 also has [root review](audits/root_audit_nonstable_causal_factor.md); HLS3
 - Scope: On ONE actual ODP/ZDH law, full Bregman capacities obey G_theta <= (theta/theta0)^2 G_theta0 for theta>=theta0. Optimizing the testing parameter gives polynomial large-fixed-theta total capacity. No age weights, feedback gain or law are transferred.
 - Independent review: [audits/native_audit_exponential_testing_capacity_comparison.md](audits/native_audit_exponential_testing_capacity_comparison.md), blob `4be6cbb3948fa034f51fba66b4ba3b9989780092`. **NO_GAP_FOUND in the stated scope.**
 
+### ETO32
+
+- Proof: [notes/native_exponential_tempered_causal_observer_endpoint.md](notes/native_exponential_tempered_causal_observer_endpoint.md), blob `c9866016b67dfda3a48b3d67e39fb32f3cf51401`.
+- Scope: For sigma>1, the genuine causal observer extends to exact exponential tempering. Full positive density, bounded relative derivatives, linear logarithmic increment, an integrable full physical logarithmic clock, exact age/transport and exponential own-noise moment are proved. No cutoff or generic phase density is inferred.
+- Independent review: [audits/alternative_audit_exponential_causal_observer_endpoint.md](audits/alternative_audit_exponential_causal_observer_endpoint.md), blob `6638bdd6c7b40d26703aa4b88d61ba2a2dcb997c`. **NO_GAP_FOUND in the stated scope.**
+
+### ERK32
+
+- Proof: [notes/native_exponential_observer_logarithmic_risk_clock.md](notes/native_exponential_observer_logarithmic_risk_clock.md), blob `223869adf863fdf10c981bca93d44ca80ecd050d`.
+- Scope: At m=0 the TRUE endpoint is an exact kinetic dilation/shear derivative. Its optimized risk is bounded by C E[1+log(C/E)]/h, retaining mass and padding. The actual scalar lower floor is exp(-C h^(-Gamma)), with its physical source term explicit; no native closure follows.
+- Independent review: [audits/alternative_audit_exponential_logarithmic_risk_clock.md](audits/alternative_audit_exponential_logarithmic_risk_clock.md), blob `1684747c350aca0a3cad10f436ed17097f2fc237`. **NO_GAP_FOUND in the stated scope.**
+
+### EDO32
+
+- Proof: [notes/root_entropy_dilation_endpoint_clock_obstruction.md](notes/root_entropy_dilation_endpoint_clock_obstruction.md), blob `217a770edfc356f8b13019f0456641bc1760038e`.
+- Scope: A relative-entropy dilation argument forces every generic endpoint logarithmic coefficient to be at least (1+sigma)/sigma, without tail asymptotics. True one-big-mark exponential tails then exclude the fixed-coarse scalar Osgood plus radial discarded-noise fine certificate. Actual optimized losses, positive reserves and different coarse families are not excluded.
+- Independent review: [audits/alternative_audit_entropy_dilation_endpoint_clock.md](audits/alternative_audit_entropy_dilation_endpoint_clock.md), blob `bccebff9cee367a29ffc19e6936efe39d47e1337`. **NO_GAP_FOUND in the stated scope.**
+
+### CCP32
+
+- Proof: [notes/receiving_conditional_convex_capacity_and_maximal_embedding.md](notes/receiving_conditional_convex_capacity_and_maximal_embedding.md), blob `75a96ee2c5b4177a8e13d84e6085c67cc70ae114`.
+- Scope: On ONE actual ODP/ZDH law, every stopping time has a conditional remaining-capacity bound retaining current slack. Factorial moments, exponential tails with small birth prefactor and an adapted maximal embedding follow. A terminal-predictor criterion pays delta log(1/delta); it is NOT established for the current-state posterior or realized jump heights.
+- Independent review: [audits/native_audit_conditional_capacity_maximal_embedding.md](audits/native_audit_conditional_capacity_maximal_embedding.md), blob `9a4ac9c155c6e0ba6726072a4f17549b50f38b3c`. **NO_GAP_FOUND in the stated scope.**
+
+### WFM32
+
+- Proof: [notes/alternative_weighted_forecast_overlap_and_source_margin.md](notes/alternative_weighted_forecast_overlap_and_source_margin.md), blob `f43407fab16c3ccc23b3dbecd9362e0802275c02`.
+- Scope: A smooth positive velocity weight and terminal-velocity-valued NDF inversion remove the receiver velocity-tail cutoff. The exact source margin is eta*m_psi(T)/(C+T), after true exits. First-height losses persist at every later horizon, so optional time choice does not erase the net debt.
+- Independent review: [audits/receiving_audit_weighted_forecast_overlap_margin.md](audits/receiving_audit_weighted_forecast_overlap_margin.md), blob `6a0b6a0078e7165e1b7e81e59bf52f75cd2572a8`. **NO_GAP_FOUND in the stated scope.**
+
+### GPI32
+
+- Proof: [notes/root_good_interval_relative_square_holder.md](notes/root_good_interval_relative_square_holder.md), blob `9c867dcd37dcd5afb1597f5eb9aabddca7d0e7ad`.
+- Scope: The exact target holds under a bounded FULL relative-square perturbation of a GFI good-interval reference, including suitable infinite switching. The exponent depends on structural data and theta, not M, and the estimate constant is at most C(1+M)^((1+sigma)*beta/sigma). Original laws, actual entrance restrictions and both common-submeasure limits are retained.
+- Independent review: [audits/native_audit_good_interval_relative_square_holder.md](audits/native_audit_good_interval_relative_square_holder.md), blob `26d292e1ad7bf2b0120b74551bc46364989c571d`. **NO_GAP_FOUND in the stated scope.**
+
+### QFM32
+
+- Proof: [notes/alternative_quantitative_forecast_overlap_time_scale.md](notes/alternative_quantitative_forecast_overlap_time_scale.md), blob `a78c3d0dcb9ab2d53086c514b5e2c9d2ab4592fc`.
+- Scope: Actual finite reset tubes give an explicit nonoptimal small-time weighted overlap lower bound: c*T^(1+d*kappa)*exp[-C*T^(-Q)*(1+log(1/T))], kappa=(1+sigma)/sigma, Q=max((d+1)*kappa,d*(1+sigma)). No original-source upper bound or optimality is inferred.
+- Independent review: [audits/native_audit_quantitative_forecast_overlap_scale.md](audits/native_audit_quantitative_forecast_overlap_scale.md), blob `9a37f779e49f8649137c5b69b77e5dcc9d487339`. **NO_GAP_FOUND in the stated scope.**
+
 ## Live obligations and next work
 
-AFC/FSW/GFI/FHP/FPN enlarge the PROVED proper coefficient classes at every order. They do not enlarge the order/contrast ranges for completely arbitrary measurable x,v dependence. GFI permits infinitely many forecast segments under its uniform good-interval condition; the original source law, complete receivers and both limits remain explicit.
+AFC/FSW/GFI/FHP/FPN/GPI enlarge the PROVED proper coefficient classes at every order. They do not enlarge the order/contrast ranges for completely arbitrary measurable x,v dependence. GFI permits infinitely many forecast segments under its uniform good-interval condition; the original source law, complete receivers and both limits remain explicit.
 
 For the unrestricted target, SHF and SFS reduce the communication argument to ONE NET own-history source defect stopped at the first genuine hinge-height exit. SFS permits two separate forecast laws and removes between-tag conditional cancellation; NDF gives a uniform positive original-position common part for those two different conservative families. The exact gate SFS15 (or common-law SHF13) remains unproved. The favorable original source reserve and the full exterior difference are retained in its explicit dual. FCF/GND remain valid stronger intermediate reductions.
 
-ODP/ZDH retain a different actual drift-preserving law, zero births, full convex capacity and original-position receiving cost. BCT prices the complete causal current by that SAME-law capacity, with an explicit tradeoff. Its static lower bound and Bihari calculation exclude closing the strict-soft observer by total capacity plus worst-age weighting alone. ETC improves large-fixed-testing-parameter total capacity to a polynomial, without removing age or physical integrating factors. Actual conditional/time-distributed capacity and the exponential-tail observer endpoint at sigma>1 are being tested. No source estimate may be moved to another feedback history.
+ODP/ZDH retain a different actual drift-preserving law, zero births, full convex capacity and original-position receiving cost. BCT prices the complete causal current by that SAME-law capacity, with an explicit tradeoff. Its static lower bound and Bihari calculation exclude closing the strict-soft observer by total capacity plus worst-age weighting alone. ETC improves large-fixed-testing-parameter total capacity to a polynomial, without removing age or physical integrating factors. CCP now gives conditional remaining capacity and exponential tails on the actual law, but its terminal-predictor/maximal condition is unproved for the current posterior. ETO/ERK give an exact exponential observer and a true logarithmic risk clock at sigma>1. EDO forces its generic coefficient above the kinetic fine-noise threshold, ruling out the stated scalar Osgood/radial-cutoff route. Positive reserves and actual time/source correlation remain necessary. WFM/QFM quantify the actual forecast overlap and persistent source margin; a two-reset polynomial improvement is being checked. No source estimate may be moved to another feedback history.
 
 The exact signed gates ECF22/FPR25 and mixed zero-age normalization remain open. No target counterexample meets the fixed-tuple/every-exponent quantifiers.
 
@@ -697,4 +739,4 @@ The [targeted primary-source recheck](notes/root_primary_source_scope_recheck.md
 
 ## Preservation
 
-Ten milestones are pushed on `research/2026-11-19-morning-continuation`, latest `fe9d81ce8c95867cad92d0ce1162beafa209f90e`. The eleventh ordinary milestone is being prepared from **111 checked entries**. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.
+Eleven milestones are pushed on `research/2026-11-19-morning-continuation`, latest `a57b8886a9d9c7ac886ec913e8bf88a51dd7f386`. The twelfth ordinary milestone is being prepared from **118 checked entries**. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.

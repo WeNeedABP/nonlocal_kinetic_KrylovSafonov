@@ -24,15 +24,17 @@ The immediate chain is RAP/LAP (actual nonsmooth compatible full stable envelope
 
 PES31/CRV31 provide a true periodic Shannon current with paid common material tests, fine/coarse faces, tails, literal exits and optional nonlinear native reserves. The exact signed actual-history gates PES15/CRV11 remain OPEN. PRM/PRD/CCR retain the physical receiving-time lag and the distinction between bounded-velocity raw decoders and matched high-speed receivers. Source/audit inspection precedes reliance.
 
-## Current checked milestone — 12:42:48 UTC
+## Current checked milestone — 12:54:36 UTC
 
-The exact unrestricted target remains **OPEN**. The [current source index](research/2026-11-19-morning-continuation/SOURCE_INDEX.md) records **111 checked entries** with exact proof/audit hashes and scopes. Ten ordinary milestones are pushed, latest `fe9d81ce8c95867cad92d0ce1162beafa209f90e`, with the local HEAD matching the remote object. The eleventh milestone is being prepared. Historical supporting sources remain unchanged.
+The exact unrestricted target remains **OPEN**. The [current source index](research/2026-11-19-morning-continuation/SOURCE_INDEX.md) records **118 checked entries** with exact proof/audit hashes and scopes. Eleven ordinary milestones are pushed, latest `a57b8886a9d9c7ac886ec913e8bf88a51dd7f386`, with the local HEAD matching the remote object. The twelfth milestone is being prepared. Historical supporting sources remain unchanged.
 
 ### New unconditional proper-class results
 
 - **AFC32/UFC32:** the exact target estimate holds at all stable orders and contrasts when the multiplier is an arbitrary measurable function of `t, b*x+(c-b*t)*v, w`, for real scalars `(b,c)` not both zero. Constants depend only on the original structural tuple and are UNIFORM over the pair and every focus location, including a focus inside the target or at its final edge. The key uniform chart is selected from two later fixed intervals. Original source laws, complete marks, the particular marked-channel residual, and both limits are audited.
 - **FSW32/GFI32:** finitely many temporal switches are allowed with constants depending on their number. More generally every original time interval may merely contain a forecast segment of length at least theta times its length, with constants depending on theta. This allows infinitely many segments under the stated quantitative condition; no minimum segment duration or focus-distance restriction is needed.
 - **FHP32/FPN32:** the estimate persists under a uniformly bounded FULL unweighted stable relative-square perturbation M of a finite-switch forecast reference. Actual likelihood moments or the exact vanishing blowup cost transfer overlap to the ORIGINAL residual law. The exponent beta depends only on structural data and the switch count N; the estimate constant is at most `C(1+M)^((1+sigma)*beta/sigma)`. Full receiving strips and final-time edges are retained.
+
+**GPI32** combines GFI and FHP/FPN: the same polynomial perturbation estimate holds for a uniformly available good-interval reference, including suitable infinite switching, with beta depending on theta instead of a switch count.
 
 These add coefficient hypotheses. No unrestricted order/contrast range has been enlarged.
 
@@ -48,6 +50,13 @@ These add coefficient hypotheses. No unrestricted order/contrast range has been 
 
 Numerical diagnostics retain their original-action tangent failures and continuum limitations. The primary-source recheck imports no inapplicable symmetric-kernel or local-diffusion theorem.
 
+### Further checked actual-history and observer results
+
+- **CCP32:** every stopping time on the SAME ODP/ZDH law has a remaining-capacity bound by the current bounded-feature slack plus the remaining source allowance. Factorial moments and exponential tails retain the small initial mean. An adapted maximal embedding and a terminal-predictor criterion are proved. Current-state posterior losses are not known to satisfy that criterion; predictable capacity tails do not become exponential tails for realized receiving jumps.
+- **ETO32/ERK32:** for sigma>1, exact exponential tempering is permitted in the full causal observer. At m=0 the true endpoint has a direct optimized `E log(C/E)/h` bound and an explicit Osgood lower floor, with source and padding retained.
+- **EDO32:** a general relative-entropy dilation argument forces any GENERIC endpoint logarithmic coefficient to be at least `(1+sigma)/sigma`. Actual exponential tail lower bounds show the fixed-coarse scalar Osgood plus radial-noise-cutoff proof cannot close. This does not exclude a stronger true-optimizer estimate or the complete positive-reserve current.
+- **WFM32/QFM32:** weighted NDF inversion removes the velocity-tail parameter from the source margin; genuine first-height losses remain in the net debt at every later horizon. An explicit nonoptimal small-time overlap scale is proved. A sharper two-reserved-reset polynomial lower bound is currently under construction, and is not yet promoted here.
+
 ## Exact remaining mathematical obligations
 
 1. Prove **SFS15**, the vanishing scalar NET defect on the two actual first-height-stopped forecast histories, or **SHF13** on its single common history. Use the exact original source reserves and time-integrated curvature imbalance, without moving an occupation bound between laws. These are sufficient, explicitly constructed closure gates; no proof of smallness is supplied.
@@ -57,12 +66,12 @@ Numerical diagnostics retain their original-action tangent failures and continuu
 
 ## Active work and next executable actions
 
-- Root: audit and preserve the scalar source reductions and exact proper-class extensions, then test conditional capacity against the remaining age/source deficit.
-- `receiving`: derive optional-stopping conditional capacity and its moment/tail consequences on the actual ZDH law, with source exits retained.
-- `native_law`: check the exponential-tempering endpoint `a=1` of the STC observer when sigma>1, including the exact full-mark clock.
-- `alternative`: independently audit that endpoint and test actual scalar net-source accumulation. No further frozen static examples are planned.
+- Root: test/preserve the actual source margin and exact positive-reserve alternatives; the scalar endpoint-only route now has a proved kinetic obstruction.
+- `receiving`: construct a polynomial original-position overlap using two actual reserved reset channels and NDF smoothing after the second reset, with every conditioning cost relative to its actual event mass.
+- `alternative`: independently audit that two-reset construction and its true original-position source consequence.
+- `native_law`: test the causal future-baseline observation representation against the conditional-capacity/terminal-predictor interface, without anticipating the original source filtration.
 
-At the displayed observation **6 hours 27 minutes 3 seconds** have elapsed. The fixed deadline remains **13:15:45 UTC**, and foreground research is continuing. New work belongs to `research/2026-11-19-morning-continuation/`. The exact target below has not changed.
+At the displayed observation **6 hours 38 minutes 51 seconds** have elapsed. The fixed deadline remains **13:15:45 UTC**, and foreground research is continuing. New work belongs to `research/2026-11-19-morning-continuation/`. The exact target below has not changed.
 
 ## Exact target (verbatim)
 
