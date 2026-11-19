@@ -373,16 +373,100 @@ NQF32 also has [root review](audits/root_audit_nonstable_causal_factor.md); HLS3
 - Scope: Global higher logarithmic derivatives, full-tail translation entropy and a prior-uniform lower logarithmic Hessian for the nonstable observer. The resulting complete nonnegative-loss jump bound has an explicit inverse-age cost; native boundary payment is not inferred.
 - Independent review: [audits/root_audit_hardcap_logarithmic_hessian.md](audits/root_audit_hardcap_logarithmic_hessian.md), blob `e1c8b3cf07f772f02ad68426c8ff3353fef76d80`. **NO_GAP_FOUND in the stated scope.**
 
+### HCE32
+
+- Proof: [notes/receiving_hardcap_complete_entropy_current_and_faces.md](notes/receiving_hardcap_complete_entropy_current_and_faces.md), blob `d81fc9f8e3fec2a53b71ff7ac65a43e5fb45d28b`.
+- Scope: Complete full-mark immutable-label Shannon current with explicit inverse-age loss and every rectangle face. The native fine entropy face remains unpaid; the inequality does not automatically extend to a live hinge.
+- Independent review: [audits/root_audit_complete_hardcap_entropy_current.md](audits/root_audit_complete_hardcap_entropy_current.md), blob `3026f86b1a5cc075c295f1fafa93fe3e2518e34c`. **NO_GAP_FOUND in the stated scope.**
+
+### LHE32
+
+- Proof: [notes/receiving_live_hinge_causal_endpoint_and_fine_floor.md](notes/receiving_live_hinge_causal_endpoint_and_fine_floor.md), blob `043c043acf9133656bee73882514d2e01e59097a`.
+- Scope: Exact LIVE raw-hinge causal endpoint regret, full physical power bracket, and an outer-power-one fine-floor schedule for every FIXED scalar clock. The signed physical reserve minus endpoint remains open.
+- Independent review: [audits/alternative_audit_live_hinge_causal_endpoint.md](audits/alternative_audit_live_hinge_causal_endpoint.md), blob `1fc0c25126e2d2325a7d68993350bac2606f1450`. **NO_GAP_FOUND in the stated scope.**
+
+### LBE32
+
+- Proof: [notes/alternative_live_power_endpoint_birth_obstruction.md](notes/alternative_live_power_endpoint_birth_obstruction.md), blob `a40dae60fe15b28fcb95907977764226501dfe61`.
+- Scope: A single source/output hard-cap calibration has exponentially growing endpoint birth and only polynomial complete physical current. It is not a shared optimizer or native-history counterexample.
+- Independent review: [audits/root_audit_live_power_endpoint_obstruction.md](audits/root_audit_live_power_endpoint_obstruction.md), blob `220641dfe82c4307e0d17fe8d54361d73aa1aad3`. **NO_GAP_FOUND in the stated scope.**
+
+### ZLC32
+
+- Proof: [notes/native_zero_birth_logarithmic_coupling_criterion.md](notes/native_zero_birth_logarithmic_coupling_criterion.md), blob `d23872f480152c99aa8d4c422cbd7185b41868a7`.
+- Scope: Actual zero-birth source laws pay every original endpoint subcoupling logarithm and same-time shared-velocity receiving comparison. Positive common mass is not constructed; inherited CPB/SRS mechanisms are credited.
+- Independent review: [audits/root_audit_zero_birth_logarithmic_subcoupling.md](audits/root_audit_zero_birth_logarithmic_subcoupling.md), blob `0cf70e48b5dbd306def09a9055db7d309609bbb0`. **NO_GAP_FOUND in the stated scope.**
+
+### VSG32
+
+- Proof: [notes/native_velocity_only_synchronous_small_gap_gate.md](notes/native_velocity_only_synchronous_small_gap_gate.md), blob `d886512797f8cd866949ad27751d2138b5a099c5`.
+- Scope: A genuine joint constant-row law retains both original source budgets before the limit. It excludes every sufficiently small ORIGINAL spatial gap in the exact zero-birth unit-sharp native family at all stable orders.
+- Independent review: [audits/receiving_audit_velocity_only_synchronous_small_gap_gate.md](audits/receiving_audit_velocity_only_synchronous_small_gap_gate.md), blob `2ee4919e39d4481a94819263bb9b2916b7a5b219`. **NO_GAP_FOUND in the stated scope.**
+
+### PAF32
+
+- Proof: [notes/native_positive_focus_source_and_receiving_gate.md](notes/native_positive_focus_source_and_receiving_gate.md), blob `4eedf810cbf74603c5b38d880a1a2b2c89bec46a`.
+- Scope: Conditional exact-sharp focusing families at EVERY strictly positive focus age have a structural original source and a VSG receiving contradiction. Arbitrarily small positive age is allowed. General exact normalization and mixed zero-age selection remain open.
+- Independent review: [audits/alternative_audit_positive_focus_receiving_gate.md](audits/alternative_audit_positive_focus_receiving_gate.md), blob `1f7b85c4525cc99a474daa0de61d0ef7669616d1`. **NO_GAP_FOUND in the stated scope.**
+
+### QFA32
+
+- Proof: [notes/receiving_quadratic_focus_age_penalty.md](notes/receiving_quadratic_focus_age_penalty.md), blob `36606a2ef259af3169a07daa49c81c1df52f164a`.
+- Scope: Quadratic age penalty retains the favorable positive-age source sign and removes the age-penalty linear entrance term. It does not remove the general mixed-pair shear derivative.
+- Independent review: [audits/root_audit_quadratic_focus_and_time_sign.md](audits/root_audit_quadratic_focus_and_time_sign.md), blob `5e7681187cac1b2f86eeb442f13d805863bea582`. **NO_GAP_FOUND in the stated scope.**
+
+### QAF32
+
+- Proof: [notes/alternative_quadratic_focus_penalty_boundary_term.md](notes/alternative_quadratic_focus_penalty_boundary_term.md), blob `dd612080a9f6c85355ad096caeb410f610eb2e4b`.
+- Scope: Exact zero-age linear shear term and parameter audit. Boundary maximization gives its nonnegative sign, and currently proved small spatial fraction does not bound the product with the anisotropy factor.
+- Independent review: [audits/root_audit_quadratic_focus_and_time_sign.md](audits/root_audit_quadratic_focus_and_time_sign.md), blob `5e7681187cac1b2f86eeb442f13d805863bea582`. **NO_GAP_FOUND in the stated scope.**
+
+### ITS32
+
+- Proof: [notes/alternative_interior_sharp_pair_time_sign.md](notes/alternative_interior_sharp_pair_time_sign.md), blob `7267e72b1ebdb36101e4bb68ffa85173ea8f2297`.
+- Scope: The proposed interior-time repair has the wrong inequality sign: the original one-sided action estimates bound outgoing shear from below, not from above.
+- Independent review: [audits/root_audit_quadratic_focus_and_time_sign.md](audits/root_audit_quadratic_focus_and_time_sign.md), blob `5e7681187cac1b2f86eeb442f13d805863bea582`. **NO_GAP_FOUND in the stated scope.**
+
+### PEB32
+
+- Proof: [notes/native_polynomial_causal_endpoint_ratio_obstruction.md](notes/native_polynomial_causal_endpoint_ratio_obstruction.md), blob `e1b7ff24eaedcc924cf856b889cb708346d59495`.
+- Scope: Continuous causal slope laws with polynomial marks have an unbounded vertical endpoint generator ratio, including finite radial mixtures. This excludes a pointwise clock only, not integrated actual-history cancellation.
+- Independent review: [audits/alternative_audit_polynomial_endpoint_and_raw_hinge.md](audits/alternative_audit_polynomial_endpoint_and_raw_hinge.md), blob `f125d821835111dade0e0a57d637b0efbc9b0f43`. **NO_GAP_FOUND in the stated scope.**
+
+### RAH32
+
+- Proof: [notes/native_raw_hinge_curvature_and_endpoint_test.md](notes/native_raw_hinge_curvature_and_endpoint_test.md), blob `76d42e6b4b5b5b293dc52360addcb9c0d4610fbc`.
+- Scope: Every raw expanded hinge retains a structural absolute-curvature source reserve. Odd first differences and the pointwise live endpoint are not paid by this reserve alone.
+- Independent review: [audits/alternative_audit_polynomial_endpoint_and_raw_hinge.md](audits/alternative_audit_polynomial_endpoint_and_raw_hinge.md), blob `f125d821835111dade0e0a57d637b0efbc9b0f43`. **NO_GAP_FOUND in the stated scope.**
+
+### UCP32
+
+- Proof: [notes/alternative_semiconvex_prior_uphill_cone_paths.md](notes/alternative_semiconvex_prior_uphill_cone_paths.md), blob `84f68b5c380d4045665e93172d34e5ecc5db7077`.
+- Scope: Prior log semiconvexity gives genuine uphill two-cone paths and controls a core vertical energy by causal energies. The parameter-dependent exponential cost, endpoint annulus and power-regret conversion remain explicit.
+- Independent review: [audits/native_audit_semiconvex_uphill_cone_paths.md](audits/native_audit_semiconvex_uphill_cone_paths.md), blob `6474f6c1feb8b6787b0859b9b1688d9198d476e5`. **NO_GAP_FOUND in the stated scope.**
+
+### CMM32
+
+- Proof: [notes/receiving_centered_hinge_moments_and_raw_optimizer_boundary.md](notes/receiving_centered_hinge_moments_and_raw_optimizer_boundary.md), blob `42a830b2fbd09a3a6ce4c9d78db1fc79f3233988`.
+- Scope: Uniform centered power moments and the real optimizer first-variation source remove the alpha-power loss. A literal [0,1] raw range gives an L2 derivative bound, while an explicit all-moment overshoot calibration disproves its raw extension.
+- Independent review: [audits/alternative_audit_centered_hinge_optimizer_moments.md](audits/alternative_audit_centered_hinge_optimizer_moments.md), blob `b7f14ec696ff852fbae8c1af3366c905f11f30e2`. **NO_GAP_FOUND in the stated scope.**
+
+### RMO32
+
+- Proof: [notes/receiving_subquadratic_raw_optimizer_and_endpoint_log_bound.md](notes/receiving_subquadratic_raw_optimizer_and_endpoint_log_bound.md), blob `7b2db2463e6aa4e2fad6881c1396a8e98f831071`.
+- Scope: The REAL constrained raw optimizer has uniform derivative moments at every fixed power below two. The same-prior endpoint is finite and bounded by C B(1+log(C/B))/h. Its own-noise exponential scale has critical vertical rate sigma; a complete signed physical-history estimate is still open.
+- Independent review: [audits/root_audit_subquadratic_raw_optimizer_endpoint.md](audits/root_audit_subquadratic_raw_optimizer_endpoint.md), blob `26bd8398fc6972b9d5899fc18bd3939173bf0bd1`. **NO_GAP_FOUND in the stated scope.**
+
 ## Live obligations and next work
 
-VSL now gives a common full stable velocity-only envelope law at exact ORIGINAL position, with a sharp source independent of its velocity penalty. It keeps complete original curvature and receiving gaps, and its actual winner drift approaches the center velocity without an additional source price. Common communication exceeding the native retention error is still open. BPM/BPU/CSF provide a separate actual finite-mode system with precise radius costs; BDC and COS show why those costs and shared higher-switch history cannot be bypassed.
+VSG now proves an all-order contradiction for sufficiently small original spatial gaps in the exact zero-birth native family. PAF extends the focused branch to every strictly positive selected age, even with no positive lower bound. A general normalization still may select a mixed zero-age pair: QAF identifies its unpaid linear shear coefficient, and ITS checks that an interior time maximum does not supply the missing upper bound.
 
-NCR/PFC/ATF now give actual feedback laws and source-paid current errors at each fixed classical stage. The remaining debt is ORIGINAL negative curvature at genuinely ambiguous sending states. Its native integrated bound, full fine/coarse faces and uniform schedule remain unproved. NQF/WNC/HLS/OFD/NBC retain the nonstable observer and live-source tools.
+HCE gives the complete immutable-label current and all faces. LHE retains the LIVE raw hinge endpoint and proves the fixed-clock outer-power-one fine schedule. RMO gives true optimizer moments below two and a finite SAME-prior endpoint with a logarithmic risk cost. The complete signed physical reserve minus endpoint, with all full marks and the native fine schedule, is OPEN. Its generic exponential endpoint tail is critical and cannot simply be replaced by a stronger tail certificate.
 
-EPI reconstructs the inherited FLR original off-contact finite-locus reduction with a structural additive source, LRS every-time properness and OTM alignment. VPE/VCP preserve original spatial projections and true-path receiving fibers. Finite-domain propagation is still the inherited open obligation. LRS/SER's all-order same-position exact sharp-native exclusion remains valid, but no general zero-birth normalization follows.
+VSL's common original-position source law, the ambiguity-weighted NCR/PFC/ATF feedback, and EPI's original finite-domain propagation remain alternative routes. UCP controls only its declared core, and pointwise LBE/PEB or raw-moment CMM calibrations are not counterexamples to actual native history or to the target PDE.
 
-Next actions: a source-sensitive spatial/occupation comparison for VSL's genuinely common law, or a complete native ambiguity-weighted conflict estimate for ATF. Generic phase density, independent drift cones, one-switch common Jacobians and frozen current signs do not supply these conclusions.
+Next: use actual native source/optimizer balance to pay the combined physical current, or resolve the mixed zero-age normalization term. Exact conditional statements and all limiting orders remain in the linked proofs.
 
 ## Preservation
 
-Five milestones are pushed on `research/2026-11-19-morning-continuation`, latest `6fe631f77bcb38cac7ae9e4edb384711ced66956`. The sixth ordinary milestone is being prepared from these checked arguments and explicitly scoped probes. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.
+Six milestones are pushed on `research/2026-11-19-morning-continuation`, latest `931b58e575e691bc6f37878c88aecffb90f1c8c2`. The seventh ordinary milestone is being prepared from these checked arguments. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.

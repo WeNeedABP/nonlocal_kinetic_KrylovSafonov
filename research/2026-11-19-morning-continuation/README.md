@@ -4,10 +4,12 @@
 
 Use the [root overview](../../README.md), [checkpoint](../../checkpoint.md), and [source/audit index](SOURCE_INDEX.md). The exact target is preserved in the checkpoint and `docs/research/TARGET.md`.
 
-VSL32 now constructs a genuinely common full stable velocity-only source law at ORIGINAL position. Its source and full original curvature/gap budgets do not grow with the velocity penalty. Quantitative communication is still open. LRS32/SER32 retain the all-order exact same-position sharp-native exclusion. BPM32/BPU32/CSF32 provide an actual finite-mode alternative with explicit radius costs.
+VSG32 gives a genuine synchronous constant-row construction at ORIGINAL positions and excludes sufficiently small original spatial gaps in the exact zero-birth sharp family at every order. PAF32 supplies the focused source and receiving contradiction at every strictly positive age. QFA/QAF/ITS retain the exact remaining mixed zero-age shear obstruction and its signs.
 
-NCR32/PFC32/ATF32 construct actual same-history feedback laws and isolate an ambiguity-weighted original negative-curvature debt. Its native uniform payment and complete limiting schedule remain open. NQF/WNC/HLS/OFD/NBC retain the ordinary-scale nonstable observer and live-source tools. EPI32 explicitly credits FLR for the inherited original off-contact finite-locus mechanism and refines it with the current additive source, properness and time alignment. VCP retains actual path/fiber consequences without assuming a good crossing trace.
+HCE32 gives the complete immutable-label entropy current and faces; LHE32 gives the true LIVE hinge endpoint and a fixed-clock outer-power-one fine schedule. CMM32/RMO32 prove true optimizer source and subquadratic raw moment bounds. The SAME-prior endpoint is finite with a logarithmic risk loss. Its combined payment by the full physical reserve is still open. LBE/PEB are pointwise calibrations only; UCP pays only its declared causal core.
 
-No full-class theorem range has been enlarged. Five milestones are pushed through `6fe631f77bcb38cac7ae9e4edb384711ced66956`; the sixth is being prepared while research continues.
+VSL32 retains the common original-position full stable source law with source-independent velocity sharpening. NCR/PFC/ATF retain actual posterior feedback and its ambiguity-weighted debt. EPI/VPE/VCP retain the original finite-domain route; EPI credits the inherited FLR mechanism. BPM/BPU/CSF supply the separate finite-mode source law with its necessary radius costs.
+
+No full-class theorem range has been enlarged. Six milestones are pushed through `931b58e575e691bc6f37878c88aecffb90f1c8c2`; the seventh is being prepared while research continues. The index now has 74 checked entries.
 
 `notes/` contains arguments, `audits/` separate reviews, `experiments/` and `outputs/` executed probes, `inherited/` the exact preceding navigation, and `run_clock.json` the fixed contract. Historical supporting sources are unchanged.
