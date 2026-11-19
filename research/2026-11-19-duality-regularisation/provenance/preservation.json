@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
   "date": "2026-11-19",
-  "scope": "Hash-specific original integrated-main versions; historical research, catalogs and manifests remain unchanged",
+  "scope": "Hash-specific historical navigation versions; original research, catalogs and historical manifests remain unchanged",
   "archives": [
     {
       "original_path": "README.md",
@@ -93,6 +93,56 @@
       "object_type": "blob",
       "size_bytes": 4425,
       "reason": "Exact first published duality milestone navigation before the next substantive research update"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-two/README.md",
+      "source_commit": "1621445263feae351fd02d9adc64a16a71757bb9",
+      "git_blob_sha": "8a23b8299edd54b3d1878de6e30b9fc22261f8dd",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3691,
+      "reason": "Exact second published duality milestone navigation before the forecast-average actual-law result"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-two/SUMMARY.md",
+      "source_commit": "1621445263feae351fd02d9adc64a16a71757bb9",
+      "git_blob_sha": "98721a18beb25ff3d184a0ad3bf67b1edee442ef",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7414,
+      "reason": "Exact second published duality milestone navigation before the forecast-average actual-law result"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-two/checkpoint.md",
+      "source_commit": "1621445263feae351fd02d9adc64a16a71757bb9",
+      "git_blob_sha": "09942b7d065c390f014bd4da4d70b9bc19aba70d",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7709,
+      "reason": "Exact second published duality milestone navigation before the forecast-average actual-law result"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-two/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "1621445263feae351fd02d9adc64a16a71757bb9",
+      "git_blob_sha": "1a1129f96fdc8350c9b7e7e412cac353fda2e1a1",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4508,
+      "reason": "Exact second published duality milestone navigation before the forecast-average actual-law result"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-two/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "1621445263feae351fd02d9adc64a16a71757bb9",
+      "git_blob_sha": "f3f2729192925d8cda81f13a6826fc4f32364ea5",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10009,
+      "reason": "Exact second published duality milestone navigation before the forecast-average actual-law result"
     }
   ]
 }

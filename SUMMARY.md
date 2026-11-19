@@ -67,14 +67,14 @@ SUMMARY: All-dimensional small-order full-class results and their original assum
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read exact sources and matching audits; unrestricted intermediate-order target remains open.
 
 FILE: research/2026-11-19-duality-regularisation/README.md
-SOURCE_HASH: 1a1129f96fdc8350c9b7e7e412cac353fda2e1a1
+SOURCE_HASH: 00233e750142c0002e9e176fbff8d8d8d0c505f8
 STATUS: ACTIVE_RESEARCH_INDEX
-SUMMARY: Audited all-order Bessel pair/source estimates and carrier obstruction, fractional forecast penalties and signed receiving reserves; exact target remains open.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Physical transport/coercivity and same-history low-contact communication remain; exact source and audit versions govern.
+SUMMARY: Audited actual-law forecast power gap, moment-free original-history chain rule, source-safe Bessel estimates and native forecast receivers; exact target remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Convert repeated power nonmaximality into a spatial or same-history native overlap estimate; exact source and audit versions govern.
 
 FILE: research/2026-11-19-duality-regularisation/SOURCE_INDEX.md
-SOURCE_HASH: f3f2729192925d8cda81f13a6826fc4f32364ea5
+SOURCE_HASH: fed1a08975aeba6459e039b72a02754a186fd107
 STATUS: ACTIVE_RESEARCH_INDEX
-SUMMARY: Audited all-order Bessel pair/source estimates and carrier obstruction, fractional forecast penalties and signed receiving reserves; exact target remains open.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Physical transport/coercivity and same-history low-contact communication remain; exact source and audit versions govern.
+SUMMARY: Audited actual-law forecast power gap, moment-free original-history chain rule, source-safe Bessel estimates and native forecast receivers; exact target remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Convert repeated power nonmaximality into a spatial or same-history native overlap estimate; exact source and audit versions govern.
 

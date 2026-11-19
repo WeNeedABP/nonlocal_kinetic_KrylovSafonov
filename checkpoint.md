@@ -9,7 +9,7 @@
 - Authorized budget: seven hours; the explicit PROJECT_WINDOW_BUDGET and new-window authorization supersede inherited four-hour wording.
 - Repository: `lukasniebel/nonlocal_kinetic_KrylovSafonov`; observed main tip `e06c2ac8a80f0848d37235abcea25d49100bca60`.
 - Local materialization: `/workspace/scratch/2dcb3b2f1e65/nonlocal_kinetic_KrylovSafonov`. No existing local checkout or user work was present. Shell clone lacks credentials; the authenticated GitHub connector works. Reads are pinned to the observed main tip; writes will preserve the complete base tree through Git Data commits and non-force ref updates.
-- Research branch: `research/2026-11-19-duality-regularisation`, created from the observed main tip. GIT_SYNC: COMMIT_AND_PUSH, explicitly authorized. First research milestone was committed and pushed as `f0961997949bb9dda96f571684bf03a46fcebff8`. Subsequent milestone publication is performed only after preservation verification; the actual GitHub ref is authoritative.
+- Research branch: `research/2026-11-19-duality-regularisation`, created from the observed main tip. GIT_SYNC: COMMIT_AND_PUSH, explicitly authorized. First research milestone was committed and pushed as `f0961997949bb9dda96f571684bf03a46fcebff8`; the second milestone was committed, pushed and fully preservation-verified as `1621445263feae351fd02d9adc64a16a71757bb9`. Subsequent milestone publication is performed only after preservation verification; the actual GitHub ref is authoritative.
 - One complete untruncated remote tree inventory was retrieved (9,532 entries including trees). Historical mathematical files and catalogs remain frozen.
 
 ## Contract
@@ -20,7 +20,7 @@ For each fixed `(d,s,lambda,Lambda)`, prove the stated Euclidean interior Hölde
 
 The integrated frontier and complete target have been recovered. The unrestricted target remains open. Existing proper coefficient classes and source-law conditional gates retain their original scopes; no old result is imported without its exact proof and audit.
 
-User-directed route: adjoint duality plus kinetic regularisation/Hörmander mechanism, with a specific check of earlier Niebel/local kinetic Aleksandrov work before repeating an argument. Next action: derive the exact adjoint/mollifier commutator under source-increment symmetry and identify a norm in which regularisation can be paid without coefficient continuity.
+User-directed route: adjoint duality plus kinetic regularisation/Hörmander mechanism, with a specific check of earlier Niebel/local kinetic Aleksandrov work before repeating an argument. The initial commutator and source questions have produced the exact estimates below. Current action: turn the actual-law forecast power gap into a spatial or native overlap estimate, while preserving original source histories.
 
 Root owns this checkpoint and current navigation. Separate workers will own disjoint research/audit files.
 
@@ -43,6 +43,19 @@ Root owns this checkpoint and current navigation. Separate workers will own disj
 - Reverse-KL/Hellinger alternatives now have a separate passing audit. The two-focus receipt is recorded as review pending; it is not used to infer time-retaining communication.
 
 **Next executable actions:** test a shift-relative entropy of the Bessel observation as a legitimate variational-gradient correction; retain its principal transport sector. In parallel, examine whether the actual near-focus marked cohort pays the hidden-fiber receiver mismatch. The source-safe critical perspective remains a second candidate. No full-phase adjoint density assertion is allowed: the inherited HPS example rules it out.
+
+### Third substantive milestone, active at 16:34 UTC
+
+- **New actual-law estimate, separately audited:** the forecast-averaged sharp power perspective has a uniform gap below its exact point-prior maximum after a structural multiple of observation scale h. The primary fixed-h theorem takes q=2 and permits every existing conservative kinetic law with predictable increment-even stable rows, arbitrary initial law, and no moments. Exact source: `notes/challenge_actual_law_forecast_power_gap.md`, blob `313608cd14c93c4b315d7c86b9baedff3897aed7`; root audit `34e32f4cbc4c060fba0c4b3afc4e29806e2f3845` in this window.
+- Its original collision estimate is `Collision <= [-nu C0 M+B Dbar]/h`. Forecast averaging converts free transport into a weight derivative and bounds it by `sqrt(10 M F_delta Dbar)/h`. A separate same-original-history finite-jump chain rule removes moments without changing the feedback law. A second proof keeps literal killed receiver sources and removes the stop only after paying them.
+- The small-power thin-fiber collision gain extends to arbitrary small contaminating mass and to arbitrary priors sufficiently near the point maximum. These are auxiliary statements with structural thresholds and separate audits.
+- Fixed-m Bessel shift and conditional entropy budgets are now exact and audited. They retain the correct carrier, the marginal/current term, and their h weights. A polynomial-tail example proves that unrestricted collision-only negativity is false even for all sufficiently small powers at one fixed contrast; it is not a target counterexample.
+- Actual-velocity-centered envelopes have zero penalty source and an exact common-row conditional-Jensen budget. Whole near-focus receiver regions avoid a small spatial-volume loss. The original normalized barrier source and exponent-uniform contact control are still unpaid.
+- Exploratory mixture computations and decisive refinements are preserved under `computations/`; they have no rigorous interval enclosure. Their diagnostic signs are not used as proofs.
+
+**What remains open:** a uniform gap at every scale is not a summable information budget, a spatial density estimate, or native two-color communication. The inherited RWO32 same-history `o(T^P)` upper gate remains open. The exact target is unchanged.
+
+**Next executable actions:** seek a scale-contraction, spatial capacity, or two-color version of the actual-law gap; audit the fixed-exponent native-contact compactness bridge and keep its lack of an exponent-uniform radius explicit. Continue substantive research to the fixed 21:59:36 UTC deadline unless a complete audited solution or an actual execution limit occurs. This is an interim checkpoint, not the end of the authorized window.
 
 ## Exact target
 

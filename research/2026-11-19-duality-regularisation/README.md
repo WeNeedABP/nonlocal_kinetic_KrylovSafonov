@@ -1,72 +1,91 @@
 # Duality and kinetic regularisation — 19 November 2026
 
 **ACTIVE; OPEN_TARGET.** Fixed window: 14:59:36–21:59:36 UTC
-(15:59:36–22:59:36 Europe/Zurich). The user's explicit new seven-hour
-budget replaces expired historical windows and inherited four-hour wording.
+(15:59:36–22:59:36 Europe/Zurich). The explicit new seven-hour authorization
+replaces expired windows and inherited four-hour wording.
 
 The complete [target](../../docs/research/TARGET.md) is unchanged and is
-copied verbatim in the root [checkpoint](../../checkpoint.md). This window
-continues integrated main `e06c2ac8a80f0848d37235abcea25d49100bca60` on
-`research/2026-11-19-duality-regularisation`.
+copied verbatim in the root [checkpoint](../../checkpoint.md). The branch
+`research/2026-11-19-duality-regularisation` continues integrated main `e06c2ac`.
 
-## Current work and scope
+## Strongest established result
 
-The user requested adjoint duality with kinetic regularisation, informed by
-Hörmander, Niebel's mollification and the local kinetic Aleksandrov estimate.
-Earlier finite-rank entropy, two-slope smoothing, Bessel/Riesz potentials and
-phase-singularity obstructions were checked before developing this continuation.
-The primary-source applicability check is in
-[the source note](notes/mollification_primary_sources_and_earlier_routes.md).
+The [actual-law forecast power theorem](notes/challenge_actual_law_forecast_power_gap.md)
+now gives a quantitative gap below an exact point-prior maximum for every
+existing conservative kinetic law with predictable increment-even stable
+rows. It permits q=2 and arbitrary initial laws without moments.
+[Independent audit](audits/root_audit_actual_forecast_power_gap.md).
 
-1. [Fractional forecast penalty](notes/mollification_fractional_forecast_penalty.md)
-   extends the [quadratic calculation](notes/mollification_source_scaling_and_forecast_fibers.md).
-   Its full-tail source is `C b^(sigma/p)` for `sigma<p<=2`; choosing p
-   near sigma removes the quadratic certificate's order restriction.
-   [Independent audit](audits/duality_audit_fractional_forecast_envelope.md).
-   The [relative-cost note](notes/mollification_relative_contact_cost_and_forecast_coupling.md)
-   keeps the stronger source/contact requirement on rare communicating populations.
-2. [Critical-modulus graph exclusion](notes/duality_critical_modulus_adjoint_hyperplane_exclusion.md)
-   gives zero adjoint occupation on velocity graphs with spatial modulus
-   `o(r^(1/(1+sigma)))`, and an explicit logarithmic tube rate.
-   [Independent audit](audits/challenge_audit_critical_modulus_graph.md).
-   This does not furnish the requisite modulus for arbitrary envelope normals.
-3. [All-order Bessel matrix potential](notes/challenge_all_order_bessel_matrix_potential.md)
-   retains the exact original mass, positive finite-matrix flux, finite signed
-   remainder and mixed transport term. [Independent audit](audits/duality_audit_all_order_bessel_potential.md) found no gap in the stated auxiliary identities.
+For observation scale h, set epsilon=h^(1/sigma). Observe
+`(X+cV,V)` with independent Gaussian widths `h epsilon,epsilon`, apply the
+fixed velocity Bessel potential J, and average the sharp perspective over
+`c=hu`, with `omega(u)=(15/16)(1-u^2)^2` on [-1,1]. If Fbar is this
+functional, F_delta its exact unit point value, and M the original mass,
+then structural constants eta,nu>0 give
 
-4. [Pair relative entropy](notes/challenge_bessel_pair_kinetic_relative_entropy.md)
-   pays the original-carrier score under a separate kinetic heat flow. The
-   [carrier counterexample](notes/duality_relative_fisher_carrier_obstruction.md)
-   proves that this weight cannot be changed for free.
-5. [Reciprocal Bessel source bound](notes/root_bessel_reciprocal_source_bound.md)
-   gives a logarithmic, integrable charge for the exact common signed source,
-   including the critical power perspective at every stable order.
-   [Independent audit](audits/duality_audit_bessel_reciprocal_source_bound.md).
-   The [physical/auxiliary ledger](notes/challenge_physical_auxiliary_bessel_pair_ledger.md)
-   keeps all remaining mixed transport, reaction and boundary terms.
-6. [Signed receiving reserve](notes/mollification_signed_receiving_reserve.md)
-   pays high original contact receivers under the selected actual law.
-   [Independent audit](audits/duality_audit_forecast_reset_and_signed_reserve.md).
-   Low opposite contacts on different physical fibers remain unresolved.
+`1-Fbar_h(mu_t)/(M F_delta(h)) >= min{eta,nu t/(2h)}`.
 
-## Active mathematical obligations
+The proof has three separately reviewed components:
 
-The Bessel representation is an equation for the pair `(mu,Psi_m*mu)`.
-A local adjoint theorem cannot be invoked after replacing the first measure
-by the second. A combined physical/auxiliary-time entropy must retain that
-mismatch and pay its explicit transport sector. The common finite signed
-source is now paid logarithmically; physical coercivity remains unproved.
+1. [Original collision coercivity](notes/duality_forecast_average_collision_coercivity.md)
+   bounds the full original collision by `[-nu C0 M+B Dbar]/h`.
+2. [Forecast averaging](notes/root_forecast_averaged_power_ledger.md)
+   bounds transport by `sqrt(10 M F_delta Dbar)/h`; the moving-scale
+   forecast term has the analogous constant sqrt5.
+3. [The same-history chain rule](notes/duality_actual_history_forecast_chain_rule.md)
+   keeps the original jump compensator, including heavy tails. A separate
+   killed-law argument retains the literal exit receiver and quantitative
+   logarithmic source charge before removing the stop.
 
-For the forecast envelope, the original normalized barrier source remains
-`A0/H`; contact errors must be small relative to actual common mass. Full
-receiving fibers and true exits remain necessary. The improved penalty
-calculation alone proves neither requirement.
+This is an observation nonconcentration theorem, not a full-phase density
+estimate or a proof of the target Holder bound. Its conversion into a
+spatial result remains the central task.
 
-## Persistence and exact versions
+## Supporting results and obstructions
 
-[Source index](SOURCE_INDEX.md) records exact note/audit hashes.
-[Execution metadata](provenance/execution.json) retains the fixed clock,
-base commit and branch. Original root navigation is preserved in
-`provenance/*-before-run.md`; historical research is unchanged.
-The local materialization is selective. GitHub writes preserve the complete
-remote base tree and update only declared task-owned paths, without force.
+- [All-order positive Bessel matrix potential](notes/challenge_all_order_bessel_matrix_potential.md),
+  [pair ledger](notes/challenge_physical_auxiliary_bessel_pair_ledger.md),
+  and [reciprocal source estimate](notes/root_bessel_reciprocal_source_bound.md)
+  preserve the exact original/observed mass distinction. Finite signed
+  sources have an integrable logarithmic auxiliary charge.
+- [Shift entropy](notes/challenge_bessel_shift_entropy_flux_coercivity.md)
+  and [bounded conditional entropy](notes/challenge_bounded_conditional_entropy_budget.md)
+  pay their specified score carriers. The physical covariance current is
+  explicit; it cannot be discarded.
+- [Thin-fiber coercivity](notes/duality_sharp_power_thin_fiber_collision.md)
+  survives [small arbitrary contamination](notes/challenge_thin_bulk_collision_stability.md).
+  [General source deficits](notes/duality_general_prior_collision_deficit_bound.md)
+  and [near-maximality](notes/duality_near_maximum_collision_coercivity.md)
+  lead to the forecast collision estimate above.
+- [Polynomial-tail priors](notes/duality_polynomial_tail_small_power_obstruction.md)
+  rigorously defeat universal collision-only small-power negativity at one
+  fixed contrast. A [Gaussian focusing diagnostic](notes/challenge_gaussian_intermediate_focus_diagnostic.md)
+  identifies a separate fixed-observation obstruction (see its review status).
+  The [computations](computations/README.md) are exploratory and not proofs.
+- [Fractional](notes/mollification_fractional_forecast_penalty.md),
+  [bounded](notes/mollification_bounded_forecast_penalty.md), and
+  [actual-velocity-centered](notes/mollification_actual_velocity_centered_own_envelopes.md)
+  envelope penalties have exact full-tail ledgers.
+  [Signed receiving reserves](notes/mollification_signed_receiving_reserve.md)
+  and [whole near-focus receiver regions](notes/mollification_near_focus_shared_receivers.md)
+  retain original profiles and avoid an artificial small-volume loss.
+
+The [source/review index](SOURCE_INDEX.md) records exact hashes and pending
+reviews. The [primary-source check](notes/mollification_primary_sources_and_earlier_routes.md)
+explains which local Aleksandrov/Niebel mechanisms transfer and which do not.
+
+## Next mathematical actions
+
+Convert the actual-law gap at repeated scales into a spatial capacity,
+projection, or native two-population estimate. Do not infer density merely
+from a uniform nonmaximality constant. In parallel, use the audited
+envelope identities to pay native normalization and rare-cohort losses on
+the same original histories. Fixed-exponent contact compactness has a separate passing audit; it is
+not an exponent-uniform receiving radius.
+
+## Preservation
+
+Previous navigation versions, all historical research, catalogs, and exact
+superseded note versions are retained. [Execution metadata](provenance/execution.json)
+keeps the fixed clock and branch. Connector commits preserve the complete
+remote tree and update only task-owned paths with non-force ref updates.
