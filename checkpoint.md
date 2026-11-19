@@ -24,20 +24,19 @@ The immediate chain is RAP/LAP (actual nonsmooth compatible full stable envelope
 
 PES31/CRV31 provide a true periodic Shannon current with paid common material tests, fine/coarse faces, tails, literal exits and optional nonlinear native reserves. The exact signed actual-history gates PES15/CRV11 remain OPEN. PRM/PRD/CCR retain the physical receiving-time lag and the distinction between bounded-velocity raw decoders and matched high-speed receivers. Source/audit inspection precedes reliance.
 
-## Current checked milestone — 07:25:37 UTC
+## Current checked milestone — 08:20:16 UTC
 
-The exact unrestricted target remains **OPEN**. The [current source index](research/2026-11-19-morning-continuation/SOURCE_INDEX.md) records frozen proof/audit hashes and precise scopes. The first two milestones are pushed; latest commit `fa5862ece80da6a02a579eefadbaee871f09cf0a`, with local HEAD matching the remote object. The present results are being preserved in the third ordinary milestone. No historical supporting file has been modified.
+The exact unrestricted target remains **OPEN**. The [current source index](research/2026-11-19-morning-continuation/SOURCE_INDEX.md) records 41 checked entries with frozen proof/audit hashes and precise scopes. The first three milestones are pushed; latest commit `884f030cc2b64ddbaf6a6339170421a6e150c947`, with local HEAD matching that remote object. The present results are being preserved in the fourth ordinary milestone. Historical supporting files remain unchanged.
 
-- **NQF32:** the nonstable causal birth observer has ordinary kinetic scaling, an auxiliary-age generator fully paid by physical transport, and an exact strictly positive probability amplification factor. The factor is genuinely not infinitely divisible. Uniform coercivity under every real exponential tilt, exposed packets, and a global saddlepoint proof replace the numerical evidence. Two independent audits found no gap in this auxiliary theorem.
-- **HLS32/OFD32:** its relative derivatives grow logarithmically in normalized output; the noise score has a double-exponential tail. Same-prior, same-feature reverse-gradient and minimum-density finite-displacement bounds pay that growth by variance loss. Exact age telescopes cost logarithms of the logarithmic-age length, with all density-power and kinetic scale factors retained. These do not sum changing physical mark channels.
-- **ZBU32:** MAP29's exact opposite-anchor barriers give zero limiting entrance cost for the actual UGL union law and an O(T) source/gap budget. Corrected unequal-barrier color retention includes the literal exits and true original contacts.
-- **GDC32:** for sigma<1 the original selector, without the former height modification, has a source-paid critical square-Dini occupation estimate logarithmic in the sharp metric. Conditional past restarts are paid on the same law. Small unnormalized action does not imply shrinking-horizon TV closeness.
-- **NBC32:** actual native bracket, drift/BV and receiving terms in the Brier current remain paid without an observation-scale loss. The signed covariance over physical history is still unpaid.
-- **SRS32/RCL32/ARH32:** actual common-time receiving and randomized-level formulas retain their complete height, lag, density and success-mass costs. Generic rare receiving costs can be polynomial.
-- **CPO32/WFG32/MEB32/SDC32:** the stable-observer power tradeoff and fine-face failure, and the infinite same-mark obstructions, retain their precise scopes. NQF escapes the stable homogeneity premise, not the physical marked-current issue.
-- **SWC32:** a smooth periodic stable-row calibration excludes the two exact characteristic-function claims checked in arXiv:1108.3246v1. It does not refute the repository's Hölder target or every theorem in that external paper.
+- **NQF32/WNC32:** ordinary kinetic scaling, exact strictly positive non-ID probability amplification, fully paid physical transport, and a genuine weighted own-amplitude dissipation now coexist in one nonstable observer. The positive factor and weighted extension have independent reviews. Generic infinite physical-mark entry obstructions still survive.
+- **HLS32/OFD32/NBC32:** logarithmic score growth is paid by same-feature variance loss; the true native drift, bracket and receiving product are paid without an observation-scale source loss. The signed coefficient/label history is still open.
+- **SCM32/SDE32/SMU32:** for EVERY fixed sigma<2, compatible smoothing has an explicit uniform full-tail extremal Jensen defect with sublinear height dependence. An actual native smoothed union law retains averaged original work, literal exits, common low color across all offsets and source-paid pre-exit flips. Its own source budget pays critical square-Dini cost and phase-time LlogL. Smoothing birth and metric constants remain explicit; center entropy is not original-contact overlap.
+- **SER32:** the new record label is the actual receipt time and predicted free endpoint. Its common mass and its pre-receipt source both scale as eta h, removing a spurious inverse-eta or inverse-h height price at zero birth. Together with SXF, it excludes same-position anchors in the exact unit-sharp native family for sigma<1. It does not yet give the original velocity Holder estimate: the general sharp family can have a spatial anchor gap, and velocity-only normalization lacks the requisite zero-birth source.
+- **PSD32/QRP32:** an exact common-state selector dual quantifies the source cost of improving the complete Brier coefficient action. The one-sided repair isolates negative source curvature aligned with adverse risk curvature. The exact dual is reviewed; its native full-time gain and self-consistent feedback law remain open. The original live-label tangent is never replaced by that of the new row.
+- **SXF32/SFL32/OSF32/RFP32/RCS32:** actual spatial freezing and relative reserved-channel comparisons retain complete receiving heights, residual tails, physical clocks and exits. OSF preserves the original selector below sigma=2/3; RCS gives explicit fixed-metric two-jump phase packets below sigma=1/2. Their unit spatial-gap metric/retention competition remains.
+- **LSC32/SSD32/SCP32/ASP32:** generic one-field source bounds cannot remove logarithmic metric costs; the full radial regularizer optimization is exact; the scalar moving-curvature material commutator is explicit; anisotropic sharp selection has a quantified remaining barrier-source cost. These are scoped interface results, not target counterexamples.
 
-The prior UGL/NUI, GCE/RPI, HAT/HTK, FSR/SDO and inherited reductions remain available at their frozen audited versions. APD/AOC, adjacent-source notes, and newly written calibrations remain explicitly scoped or provisional until separately reviewed.
+ZBU's zero-birth original source law, the earlier observer/source comparisons, and all inherited full-class theorem ranges remain available at their frozen versions. This window has not enlarged the unrestricted theorem ranges. Numerical probes are provenance for NQF, whose proof is analytic.
 
 ## Actual remaining mathematical obligations
 
@@ -47,12 +46,14 @@ The prior UGL/NUI, GCE/RPI, HAT/HTK, FSR/SDO and inherited reductions remain ava
 
 ## Active work and next executable actions
 
-- Root: insert the nonstable observer and score/age estimates into the genuine signed native rectangle; audit precise inputs; preserve milestones.
-- `native_law`: source-sensitive common-mass comparison and the exact dependence of the native selector on its metric; a generic one-field lacunary calibration is newly written and awaits audit.
-- `receiving`: combine the signed covariance with the live jump product before estimating, retaining the literal receiving label; independent reviews.
-- `alternative`: use NQF/HLS/OFD on the actual physical history and retain the same-mark entry faces.
+- Root: check the all-order post-receipt smoothing/freezing calculation and the sharp-pair normalization chronology; audit exact inputs and preserve milestones.
+- `native_law`: investigate actual averaged-contact source and contact-map interfaces after SMU; do not transfer its occupation to a different Brownian fan.
+- `receiving`: extend SER to every sigma<2 by smoothing only AFTER a genuine receipt, so the added birth is multiplied by packet mass; retain literal contacts and source duration.
+- `alternative`: independently audit the new all-order native and receiving constructions; retain the exact posterior/source dual and focus-time barrier obligations.
 
-The fixed 7-hour deadline survives every resumption. At this observation **1 hour 9 minutes 52 seconds** have elapsed; the run is continuing, not ending at this checkpoint. New work belongs to `research/2026-11-19-morning-continuation/`. The exact target below has not changed.
+A concrete new calculation is in progress: the smoothed separate envelope has `|delta_w^2 V(x)-delta_w^2 V(xbar)|<=C r min(eta^(-2)|w|^2,1)` on low heights. Its inner frozen-source cost is finite for all sigma<kappa<2 because kappa+sigma<4. Applying this only after receipt may remove SER's order restriction without an eta^2/(eta_record h) entrance loss. It must be completed and audited before being used as a theorem.
+
+The fixed 7-hour deadline survives every resumption. At this observation **2 hours 4 minutes 31 seconds** have elapsed; the run is continuing, not ending at this checkpoint. New work belongs to `research/2026-11-19-morning-continuation/`. The exact target below has not changed.
 
 ## Exact target (verbatim)
 

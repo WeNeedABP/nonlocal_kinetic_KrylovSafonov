@@ -152,9 +152,10 @@ in the same regime has a nonzero limit proportional to
 
     A(tau)^2-A(tau)^4>0.                                       (NBR11)
 
-The fixed row (NBR7) nevertheless belongs to the finite Hilbert space
-`H=L2(min(1,|w|^2)nu(dw))`, since q is bounded and sigma<2.
-Thus the unnormalized fixed-Hilbert potential is bounded. Replacing
+The fixed row (NBR7) nevertheless has uniformly bounded norm in the
+Hilbert space `H=L2(min(1,|w|^2)nu(dw))`, whose defining measure is
+finite because sigma<2. The space is infinite-dimensional. Thus the
+unnormalized fixed-Hilbert potential is bounded. Replacing
 the physical coefficient energy by that one potential still introduces
 the scale factor h^(-2/sigma) and the mark cutoff |w|<=C h^(1/sigma).
 At a mark's entry age h_w comparable to |w|^sigma, the integrated

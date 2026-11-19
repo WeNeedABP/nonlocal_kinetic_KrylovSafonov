@@ -164,16 +164,106 @@ Prior proof/audit map: [18 November late source index](../2026-11-18-late-contin
 - Scope: Same-feature minimum-density displacement and reverse-gradient estimates pay unbounded scores by variance loss; exact age telescopes cost only logarithms of logarithmic-age length.
 - Independent review: [audits/receiving_audit_logarithmic_score_coefficient_difference.md](audits/receiving_audit_logarithmic_score_coefficient_difference.md), blob `ec48874e28b49d383c4bc58aff74948423719b3d`. **NO_GAP_FOUND in the stated scope.**
 
-NQF32 also has [root review](audits/root_audit_nonstable_causal_factor.md); HLS32 also has [root review](audits/root_audit_hardcap_logarithmic_scores.md). The initial CBF32 construction and executed FFT probes are preserved as provenance; the NQF positivity proof does not rely on their numerical signs. APD32/AOC32, the adjacent Ryu source check, and LSC32 retain their own provisional or source-check status until an exact-version review is indexed.
+NQF32 also has [root review](audits/root_audit_nonstable_causal_factor.md); HLS32 also has [root review](audits/root_audit_hardcap_logarithmic_scores.md). The initial CBF32 construction and executed FFT probes are preserved as provenance; the NQF positivity proof does not rely on their numerical signs. APD32/AOC32 and the adjacent Ryu source check retain their stated parameter-ledger or source-check scopes. LSC32 is now reviewed below. QRP32 and ASP32 are new scoped probes; their exact version and review status remain in their source headers until separately indexed.
+
+### WNC32
+
+- Proof: [notes/alternative_weighted_nonstable_causal_observer.md](notes/alternative_weighted_nonstable_causal_observer.md), blob `85a63eb7cddd28257d51c9645cc369ec78010a38`.
+- Scope: Weighted nonstable observers keep exact amplification and ordinary kinetic scaling while adding a genuine own-amplitude dissipation; no free large-m coercivity.
+- Independent review: [audits/root_audit_weighted_nonstable_observer.md](audits/root_audit_weighted_nonstable_observer.md), blob `9cc9887bd348fe6137ae44435117ad801653e467`. **NO_GAP_FOUND in the stated scope.**
+
+### NBR32
+
+- Proof: [notes/alternative_nonstable_native_brier_and_mark_entry.md](notes/alternative_nonstable_native_brier_and_mark_entry.md), blob `57cb11a6ec530d2500b5f8628c5ff5c62bd30e97`.
+- Scope: Exact nonstable native ledger; subtracting the deterministic endpoint row leaves covariance unchanged, and generic infinite mark-entry failure persists.
+- Independent review: [audits/native_audit_nonstable_brier_mark_entry.md](audits/native_audit_nonstable_brier_mark_entry.md), blob `e83625c6436c60951640b18f55ee9e6c0708cbf3`. **NO_GAP_FOUND in the stated scope.**
+
+### LSC32
+
+- Proof: [notes/native_lacunary_source_logarithmic_cost_calibration.md](notes/native_lacunary_source_logarithmic_cost_calibration.md), blob `8d851f5713b2dc7271bb23568cb0eed809e72a0d`.
+- Scope: A bounded one-field lacunary family realizes logarithmic selector cost under every actual law; not a complementary native counterexample.
+- Independent review: [audits/root_audit_lacunary_source_logarithmic_cost.md](audits/root_audit_lacunary_source_logarithmic_cost.md), blob `7b4de4ecf0141a2a704e3665490bbc279c1fd52f`. **NO_GAP_FOUND in the stated scope.**
+
+### SXF32
+
+- Proof: [notes/receiving_source_preserving_spatial_freeze.md](notes/receiving_source_preserving_spatial_freeze.md), blob `52c3503d3eecd72e8671396618aa92694e887f23`.
+- Scope: For sigma<1, a nearby position-independent frozen row has its own original-contact source certificate with full tails and an explicit actual upper-core law.
+- Independent review: [audits/alternative_audit_source_preserving_spatial_freeze.md](audits/alternative_audit_source_preserving_spatial_freeze.md), blob `16cd192a2046b2b5043728e25d7cb337590cdd6c`. **NO_GAP_FOUND in the stated scope.**
+
+### SFL32
+
+- Proof: [notes/native_spatial_freezing_last_block_regularization.md](notes/native_spatial_freezing_last_block_regularization.md), blob `f7d6044431f514ea99f848cbda509ac691efa745`.
+- Scope: For sigma<2/3, actual source laws have a fixed-metric spatial Besov density in the declared limits; neither phase density nor quantitative common color mass follows.
+- Independent review: [audits/receiving_audit_spatial_freezing_last_block.md](audits/receiving_audit_spatial_freezing_last_block.md), blob `f7e7520617a1d1e44ec9a3039911f9477427c145`. **NO_GAP_FOUND in the stated scope.**
+
+### SCP32
+
+- Proof: [notes/native_scalar_curvature_potential_interface.md](notes/native_scalar_curvature_potential_interface.md), blob `3ee458c1cdaf0e5ff6f00bc950e372b8f3d8a509`.
+- Scope: Exact scalar curvature-potential representation, a conditional fixed-measure domination result, and the unpaid moving material commutator.
+- Independent review: [audits/root_audit_scalar_curvature_potential_interface.md](audits/root_audit_scalar_curvature_potential_interface.md), blob `46309eb17bb281cae7a6d80229404e85882b5e50`. **NO_GAP_FOUND in the stated scope.**
+
+### SSD32
+
+- Proof: [notes/native_selector_source_cost_duality.md](notes/native_selector_source_cost_duality.md), blob `010a56aa1695bc9784d20d47b721096bec866468`.
+- Scope: Exact optimization over every radial regularizer preserves logarithmic certificate cost; source and metric comparisons are certificate constraints, not native lower bounds.
+- Independent review: [audits/root_audit_selector_source_cost_duality.md](audits/root_audit_selector_source_cost_duality.md), blob `b372b569fdba82fe411805c1ced1ccb7dc749bb0`. **NO_GAP_FOUND in the stated scope.**
+
+### PSD32
+
+- Proof: [notes/alternative_posterior_source_selector_exact_dual.md](notes/alternative_posterior_source_selector_exact_dual.md), blob `8599bc4a6f86d340695f19c5cda88bb15166295b`.
+- Scope: Exact common-state posterior-current/source knapsack dual, with full live-label tangent, per-state versus averaged budgets, and feedback-law existence left explicit.
+- Independent review: [audits/root_audit_posterior_source_selector_dual.md](audits/root_audit_posterior_source_selector_dual.md), blob `da8fce74225c3881297af30acfc8b69a4f19d7be`. **NO_GAP_FOUND in the stated scope.**
+
+### OSF32
+
+- Proof: [notes/native_original_selector_source_weighted_freeze.md](notes/native_original_selector_source_weighted_freeze.md), blob `7f2c7430ce2336c6fae9481dc4f597302ba64546`.
+- Scope: Below sigma=2/3, a source-weighted comparison retains the original selector with no final height modification; zero birth improves the small-time rate but not enough for unit-gap rare mass.
+- Independent review: [audits/receiving_audit_original_selector_source_weighted_freeze.md](audits/receiving_audit_original_selector_source_weighted_freeze.md), blob `da167f6ceaa7bf6fba39b4f7089bbd3e26209592`. **NO_GAP_FOUND in the stated scope.**
+
+### RFP32
+
+- Proof: [notes/receiving_rare_records_frozen_continuation_ledger.md](notes/receiving_rare_records_frozen_continuation_ledger.md), blob `282e8d17553d4456b897b92004ac8cc193740035`.
+- Scope: Actual receiver-born frozen futures retain source, height, lag, exit and contact-image costs; generic unit spatial-gap certificate competition remains.
+- Independent review: [audits/alternative_audit_rare_records_frozen_continuation.md](audits/alternative_audit_rare_records_frozen_continuation.md), blob `927c829e7e13f417553765bb9156837d0284a70f`. **NO_GAP_FOUND in the stated scope.**
+
+### RCS32
+
+- Proof: [notes/native_reserved_channel_relative_comparison.md](notes/native_reserved_channel_relative_comparison.md), blob `baf3fe1648d5ad71e5ab628e453aa08c0e0e0e7a`.
+- Scope: Conditioning only a state-independent reserved schedule gives a genuine relative comparison; explicit two-jump full-phase packets yield a fixed-metric result below sigma=1/2.
+- Independent review: [audits/alternative_audit_reserved_channel_relative_comparison.md](audits/alternative_audit_reserved_channel_relative_comparison.md), blob `2327f69d6a2c6abf2d32cccdb1a2dc3da985882c`. **NO_GAP_FOUND in the stated scope.**
+
+### SCM32
+
+- Proof: [notes/alternative_semiconcave_uniform_mollification_source.md](notes/alternative_semiconcave_uniform_mollification_source.md), blob `b4c68977385d1d6a635f03053c869feba41cf9d7`.
+- Scope: For every sigma<2, compatible smoothing has a uniform full-tail extremal Jensen defect with a sublinear height factor and explicit smoothing birth cost.
+- Independent review: [audits/root_audit_semiconcave_uniform_mollification_source.md](audits/root_audit_semiconcave_uniform_mollification_source.md), blob `e01046aaa6ef03592ea57990b0262d1ce1f4609a`. **NO_GAP_FOUND in the stated scope.**
+
+### SDE32
+
+- Proof: [notes/native_smoothed_envelope_all_order_dini_entropy.md](notes/native_smoothed_envelope_all_order_dini_entropy.md), blob `1a0d1f018dca1e6deb955d016ff10a3530c8b92e`.
+- Scope: On a legitimate smoothed source law, all-order critical square-Dini cost and EAD phase-time entropy follow from the same actual height budget; no endpoint density is asserted.
+- Independent review: [audits/root_audit_smoothed_envelope_all_order_entropy.md](audits/root_audit_smoothed_envelope_all_order_entropy.md), blob `5f5bd3ed95ce29e0bfe746d4dccafebae1d7b178`. **NO_GAP_FOUND in the stated scope.**
+
+### SMU32
+
+- Proof: [notes/native_smoothed_union_actual_law_and_color_retention.md](notes/native_smoothed_union_actual_law_and_color_retention.md), blob `9f224af52845aed9e6755efef01dd6abc2fea4f3`.
+- Scope: An actual all-order native smoothed union law retains averaged original work, literal exits, common low color across every offset, and source-paid strict pre-exit flips.
+- Independent review: [audits/alternative_audit_smoothed_native_union.md](audits/alternative_audit_smoothed_native_union.md), blob `9bf8edae2fc37d39d34659a4b66919609cfa9b22`. **NO_GAP_FOUND in the stated scope.**
+
+### SER32
+
+- Proof: [notes/receiving_same_time_endpoint_records_velocity_anchor_gate.md](notes/receiving_same_time_endpoint_records_velocity_anchor_gate.md), blob `ac9c1cc7ec2967fccf3eeb8ec680136c2337a38f`.
+- Scope: Same-time free-endpoint records have mass proportional to their source duration; they exclude same-position anchors in the exact unit-sharp native family for sigma<1. General normalization remains open.
+- Independent review: [audits/alternative_audit_same_time_endpoint_records.md](audits/alternative_audit_same_time_endpoint_records.md), blob `d5f6d09c8f4687a231fd0713ea4d31c08a2f4c8a`. **NO_GAP_FOUND in the stated scope.**
 
 ## Live obligations and next work
 
-The full native union law now has zero limiting birth cost and a source budget O(T) (ZBU). GDC bounds the original selector's occupation cost for sigma<1, but its logarithmic metric dependence remains; source-sensitive common receiving mass has not been proved. RCL pays randomized crossing receipts and retains their density/success costs.
+NQF/WNC/HLS/OFD now give ordinary kinetic scales, exact probability amplification, positive own-amplitude dissipation, and controlled logarithmic score prices. NBC pays the true live source. The actual signed coefficient/label current remains open; PSD and QRP identify common-row source-constrained alternatives without supplying their full native history or feedback existence.
 
-NQF/HLS/OFD remove the stable observer's scale/order conflict without a new inverse-age amplitude. They give actual probability factors and same-feature estimates with controlled logarithmic score prices. NBC pays live native source terms for any probability observation kernel. The exact signed coefficient--label covariance over actual physical history, and the infinitely many same-mark channels, remain unresolved. No established full-class theorem range has been enlarged.
+SCM/SDE/SMU extend the actual compatible-envelope source and phase-time entropy construction to every sigma<2, retaining averaged original contacts, smoothing birth, full exits, and fixed-metric color error. This does not prove a common component exceeding that error. The new SER endpoint label removes the rare height/source competition for same-position unit-sharp anchors below order one. The target may still have spatially separated sharp anchors, and a velocity-only normalization does not supply the required zero-birth source.
 
-Next action: insert the nonstable observer into the actual native rectangle, combining the literal receiving label with the original bracket/curvature before taking absolute values. In parallel, test common receiving mass against ZBU's exact O(T) retention error. Generic occupation density, frozen signs, and absolute coefficient summations are not substitutes.
+Next actions: develop and audit the all-order post-receipt smoothed freezing extension of SER; test a valid sharp-pair normalization with its full source chronology; exploit the posterior/source dual on actual native histories. Generic center density, unique contacts almost everywhere, frozen signs, and absolute coefficient sums do not close those gates.
 
 ## Preservation
 
-The first two milestones are pushed on `research/2026-11-19-morning-continuation`, latest `fa5862ece80da6a02a579eefadbaee871f09cf0a`. The next ordinary milestone preserves the present checked chain and all executed numerical probes. Historical supporting files remain unchanged. Fixed deadline: **13:15:45 UTC**; the run is continuing.
+The first three milestones are pushed on `research/2026-11-19-morning-continuation`, latest `884f030cc2b64ddbaf6a6339170421a6e150c947`. The fourth ordinary milestone preserves the present checked chain and scoped probes. Historical supporting files remain unchanged. Fixed deadline: **13:15:45 UTC**; the run is continuing.
