@@ -15,7 +15,9 @@ amplitude `b h^epsilon`, let a(h)>0 be C1 and define
 
     M_h=a(h) int_(-h)^0 (1+u/h)^m (D_u)_*nu du,   m>0. (AOC1)
 
-The transport commutator has positive part
+All assertions below are on one declared interval `0<h<=H`; take
+`sup_(0<h<=H)a(h)<lambda` when physical payment is invoked. The transport
+commutator has positive part
 
     C_h=(m a(h)/h) int_(-h)^0
                           (1+u/h)^(m-1)(D_u)_*nu du.
@@ -101,6 +103,15 @@ This verifies that the inverse-amplitude loss retained in HAT32's
 Section 6 is not merely an artifact of a canonical-path estimate.
 The same calibration works for every fixed power perspective since
 at P=1 its coefficient dissipation is exactly the squared increment.
+The periodic test is already enough to exclude a universal comparison
+that includes periodic inputs. A Euclidean version follows by using a
+fixed bounded trigonometric B and broad smooth probability densities
+`P_R(z)=R^(-2d)F(z/R)`, then dividing each energy by `int P_R^gamma`.
+At each fixed mark their normalized coefficient energies converge to
+the periodic means. The bounded mark tail is uniformly negligible after
+a large mark cutoff; the small-mark part is uniformly quadratically
+bounded using smooth F and B. Thus the same ratios in (AOC6) are limits
+of finite Euclidean input energies as well.
 
 Combining (AOC5) and (AOC7), a uniformly amplified fine-scale horizon
 order within this family necessarily entails at least the reciprocal

@@ -24,34 +24,35 @@ The immediate chain is RAP/LAP (actual nonsmooth compatible full stable envelope
 
 PES31/CRV31 provide a true periodic Shannon current with paid common material tests, fine/coarse faces, tails, literal exits and optional nonlinear native reserves. The exact signed actual-history gates PES15/CRV11 remain OPEN. PRM/PRD/CCR retain the physical receiving-time lag and the distinction between bounded-velocity raw decoders and matched high-speed receivers. Source/audit inspection precedes reliance.
 
-## Current checked milestone — 06:56:27 UTC
+## Current checked milestone — 07:25:37 UTC
 
-The exact unrestricted target remains **OPEN**. The [current source index](research/2026-11-19-morning-continuation/SOURCE_INDEX.md) records frozen proof/audit hashes and precise scopes. First task-owned milestone is committed and pushed at `446543bcb6354174c146dfc019d0da96862bab13`; local HEAD matches that exact remote object. Subsequent notes below are being preserved in the next ordinary milestone. No historical supporting file has been modified.
+The exact unrestricted target remains **OPEN**. The [current source index](research/2026-11-19-morning-continuation/SOURCE_INDEX.md) records frozen proof/audit hashes and precise scopes. The first two milestones are pushed; latest commit `fa5862ece80da6a02a579eefadbaee871f09cf0a`, with local HEAD matching the remote object. The present results are being preserved in the third ordinary milestone. No historical supporting file has been modified.
 
-- **UGL32/NUI32:** actual uncapped native common-envelope law, one original-row margin, full contact/receiving reserves and vanishing literal exits. Fixed-metric retention is constant-accuracy only; its error has not been beaten by a proved common-mass lower bound.
-- **SRS32/ARH32:** genuine common-time receiver continuations and their exact height-versus-log-distance criterion. An actual stable source family shows that polynomial rare-receiver height costs can be sharp. This calibration is not complementary native data.
-- **HAT32/HTK32:** a powered triangular stable observer simultaneously has sharp horizon/amplitude convolution order, a fixed-feature logarithmic telescope, and complete payment of its auxiliary directions by physical transport. Global relative derivatives and full-tail score bounds are proved. Its altered fine scaling and inverse-amplitude cost remain explicit.
-- **GCE32/RPI32:** global Hilbert coefficient coercivity and reverse-score inequalities, plus full-tail two-endpoint paths without prior moderation for a fixed feature. The old bounded-factor theorem is credited and is not newly claimed.
-- **MEB32/SDC32:** one fixed admissible row and fixed Euclidean prior exhibit genuine nonsummability of mark-entry and actual same-mark scalar coefficient energies. These are method calibrations, not target counterexamples.
-- **FSR32/SDO32:** the fractional selector preserves the complete source reserve, has a precise weighted spatial modulus at every order, finite full Hellinger action below sigma=2/3 after a height cutoff, and a critical square-Dini occupation bound below sigma=1. Comparison constants depend on the sharp metric. No unrestricted theorem range follows.
-- **NBC32:** live native bracket, drift/BV and receiving terms in the Brier current are paid with no observer-scale loss. The signed covariance over physical history remains the exact unpaid term.
+- **NQF32:** the nonstable causal birth observer has ordinary kinetic scaling, an auxiliary-age generator fully paid by physical transport, and an exact strictly positive probability amplification factor. The factor is genuinely not infinitely divisible. Uniform coercivity under every real exponential tilt, exposed packets, and a global saddlepoint proof replace the numerical evidence. Two independent audits found no gap in this auxiliary theorem.
+- **HLS32/OFD32:** its relative derivatives grow logarithmically in normalized output; the noise score has a double-exponential tail. Same-prior, same-feature reverse-gradient and minimum-density finite-displacement bounds pay that growth by variance loss. Exact age telescopes cost logarithms of the logarithmic-age length, with all density-power and kinetic scale factors retained. These do not sum changing physical mark channels.
+- **ZBU32:** MAP29's exact opposite-anchor barriers give zero limiting entrance cost for the actual UGL union law and an O(T) source/gap budget. Corrected unequal-barrier color retention includes the literal exits and true original contacts.
+- **GDC32:** for sigma<1 the original selector, without the former height modification, has a source-paid critical square-Dini occupation estimate logarithmic in the sharp metric. Conditional past restarts are paid on the same law. Small unnormalized action does not imply shrinking-horizon TV closeness.
+- **NBC32:** actual native bracket, drift/BV and receiving terms in the Brier current remain paid without an observation-scale loss. The signed covariance over physical history is still unpaid.
+- **SRS32/RCL32/ARH32:** actual common-time receiving and randomized-level formulas retain their complete height, lag, density and success-mass costs. Generic rare receiving costs can be polynomial.
+- **CPO32/WFG32/MEB32/SDC32:** the stable-observer power tradeoff and fine-face failure, and the infinite same-mark obstructions, retain their precise scopes. NQF escapes the stable homogeneity premise, not the physical marked-current issue.
+- **SWC32:** a smooth periodic stable-row calibration excludes the two exact characteristic-function claims checked in arXiv:1108.3246v1. It does not refute the repository's Hölder target or every theorem in that external paper.
 
-Each bullet has a complete written argument and an independent review at the exact source version indexed above. SLO/ESA/CPE and the prior source/entropy reductions remain available with their stated scopes.
+The prior UGL/NUI, GCE/RPI, HAT/HTK, FSR/SDO and inherited reductions remain available at their frozen audited versions. APD/AOC, adjacent-source notes, and newly written calibrations remain explicitly scoped or provisional until separately reviewed.
 
 ## Actual remaining mathematical obligations
 
-1. Prove a source-sensitive lower bound for the signed covariance integrated over the same actual native physical history, retaining the original row, priors, fine/coarse faces, and true exits. HAT changes the observer but does not supply this sign.
-2. Alternatively, prove common positive receiving mass or an occupation-dominated common-time crossing comparison that beats the metric-dependent NUI retention error. Synchronization alone still pays the real rare-height cost.
-3. A refutation would require actual bounded classical solutions at one fixed structural tuple defeating every exponent. None of the singular occupation, frozen-current, or feature-summation calibrations provides that family.
+1. Prove a source-sensitive lower bound for the signed covariance integrated over the same actual native physical history, retaining original rows and priors, all physical marks, fine/coarse faces and true exits. The new probability factor and score estimates remove an auxiliary obstruction but do not supply this current bound.
+2. Alternatively, prove common positive receiving mass or an occupation-dominated common-time comparison that beats ZBU's exact metric-dependent O(T) retention error. Its zero birth cost alone is insufficient for a unit spatial anchor gap.
+3. A refutation requires actual bounded classical solutions at one fixed structural tuple defeating every exponent. None of the singular occupations, frozen currents, source calibrations or external-source exclusions provides that family.
 
 ## Active work and next executable actions
 
-- Root: apply the exact powered-triangle scale/transport identities to the signed native-history current; reconcile coefficient and receiving alternatives; preserve milestones.
-- `native_law`: exploit the actual native source and selector structure; currently checking a specific external characteristic-function theorem against an elementary periodic coefficient example before any import.
-- `receiving`: test common-time crossing with actual occupation domination, respecting the archived singular-trace obstructions; independent audits.
-- `alternative`: classify the unavoidable amplitude/order tradeoff for transport-paid observers, and audit restricted selector/entropy interfaces.
+- Root: insert the nonstable observer and score/age estimates into the genuine signed native rectangle; audit precise inputs; preserve milestones.
+- `native_law`: source-sensitive common-mass comparison and the exact dependence of the native selector on its metric; a generic one-field lacunary calibration is newly written and awaits audit.
+- `receiving`: combine the signed covariance with the live jump product before estimating, retaining the literal receiving label; independent reviews.
+- `alternative`: use NQF/HLS/OFD on the actual physical history and retain the same-mark entry faces.
 
-The fixed 7-hour deadline above survives every resumption. At this observation about **40 minutes 42 seconds** have elapsed; the run is continuing, not ending at this checkpoint. New work belongs to `research/2026-11-19-morning-continuation/`. Do not turn an old unsuccessful trace, generic coefficient envelope, or off-law bridge into a proof by renaming it.
+The fixed 7-hour deadline survives every resumption. At this observation **1 hour 9 minutes 52 seconds** have elapsed; the run is continuing, not ending at this checkpoint. New work belongs to `research/2026-11-19-morning-continuation/`. The exact target below has not changed.
 
 ## Exact target (verbatim)
 

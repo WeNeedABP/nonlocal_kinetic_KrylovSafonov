@@ -110,14 +110,70 @@ Prior proof/audit map: [18 November late source index](../2026-11-18-late-contin
 - Scope: Elementary full-tail relative derivatives and half-amplitude reverse-score input for HAT32; all inverse scales explicit.
 - Independent review: [audits/receiving_audit_powered_triangle_relative_derivatives.md](audits/receiving_audit_powered_triangle_relative_derivatives.md), blob `675e2a57cbcddf588b08eca9e2f4f81b5b6322be`. **NO_GAP_FOUND in the stated scope.**
 
+### RCL32
+
+- Proof: [notes/receiving_randomized_crossing_level_source_domination.md](notes/receiving_randomized_crossing_level_source_domination.md), blob `aedc363fa189b64c09dce2145bec46da37557fa7`.
+- Scope: Actual randomized crossing-level receipts are dominated by original occupation; the density and success-mass costs remain explicit.
+- Independent review: [audits/alternative_audit_randomized_crossing_level_receipts.md](audits/alternative_audit_randomized_crossing_level_receipts.md), blob `41bbba71c6210f7708f6cd2df0d23952fd5198d1`. **NO_GAP_FOUND in the stated scope.**
+
+### CPO32
+
+- Proof: [notes/alternative_positive_transport_order_classification.md](notes/alternative_positive_transport_order_classification.md), blob `b9ad9bbab59ea8975b871e7d8005a2a24c18ca71`.
+- Scope: Positive transport-paid stable observers with exact amplified probability order must lose a fine-scale power; nonstable arbitrary factors are outside this classification.
+- Independent review: [audits/receiving_audit_positive_transport_order_classification.md](audits/receiving_audit_positive_transport_order_classification.md), blob `642df190d638c118164b7858bd2da9a20fe4f9a2`. **NO_GAP_FOUND in the stated scope.**
+
+### WFG32
+
+- Proof: [notes/alternative_powered_observer_weighted_fine_face_gate.md](notes/alternative_powered_observer_weighted_fine_face_gate.md), blob `9630d52138cd87b9581de51005c828a85d4621e0`.
+- Scope: The stated powered-stable parameter regime cannot pay a geometric fine-face error divided by its amplitude or age exponent.
+- Independent review: [audits/receiving_audit_weighted_fine_face_gate.md](audits/receiving_audit_weighted_fine_face_gate.md), blob `c7d46a27f678ce66648d30741c3fe56252e529a6`. **NO_GAP_FOUND in the stated scope.**
+
+### ZBU32
+
+- Proof: [notes/native_zero_birth_union_source_budget.md](notes/native_zero_birth_union_source_budget.md), blob `13364903477669cc33c67f721b252a011b191c57`.
+- Scope: Exact opposite-anchor barriers give zero limiting birth cost and O(T) original source work, with full exits and the corrected separate-barrier retention gap.
+- Independent review: [audits/receiving_audit_zero_birth_union_source.md](audits/receiving_audit_zero_birth_union_source.md), blob `8cdb95cbcb92dc3cb72bc585b2434829d8358900`. **NO_GAP_FOUND in the stated scope.**
+
+### GDC32
+
+- Proof: [notes/native_global_selector_logarithmic_dini_cost.md](notes/native_global_selector_logarithmic_dini_cost.md), blob `5e8c18538b2565a7d02e6f1447126a5ebef8e320`.
+- Scope: For sigma<1 the original selector itself has source-paid global critical square-Dini occupation cost logarithmic in metric stiffness; no height modification is needed.
+- Independent review: [audits/receiving_audit_global_selector_logarithmic_dini.md](audits/receiving_audit_global_selector_logarithmic_dini.md), blob `7169cc3866e969a9e125768a73101cb72201d721`. **NO_GAP_FOUND in the stated scope.**
+
+### SWC32
+
+- Proof: [notes/native_schilling_wang_characteristic_countercalibration.md](notes/native_schilling_wang_characteristic_countercalibration.md), blob `8a19fc3153d013548d3dc8c7f7a2ecd214c64441`.
+- Scope: A smooth periodic stable row contradicts two exact characteristic-function statements in the checked external arXiv v1; this excludes a shortcut, not the target.
+- Independent review: [audits/root_audit_schilling_wang_countercalibration.md](audits/root_audit_schilling_wang_countercalibration.md), blob `ba012954feac9f6b2665e6f2d16a6ca4d9866a42`. **NO_GAP_FOUND in the stated scope.**
+
+### NQF32
+
+- Proof: [notes/alternative_nonstable_causal_exact_convolution_factor.md](notes/alternative_nonstable_causal_exact_convolution_factor.md), blob `25eef00f7e38a093d58ed686a7d24bec6afdd986`.
+- Scope: A nonstable causal observer has ordinary kinetic scales, exact physical transport payment and an exact strictly positive non-ID amplification factor, proved by uniform tilted saddlepoints.
+- Independent review: [audits/receiving_audit_nonstable_causal_amplification.md](audits/receiving_audit_nonstable_causal_amplification.md), blob `6b48c9cec1c7ad7e96d0db59697733f9356059bc`. **NO_GAP_FOUND in the stated scope.**
+
+### HLS32
+
+- Proof: [notes/alternative_hardcap_logarithmic_relative_derivatives.md](notes/alternative_hardcap_logarithmic_relative_derivatives.md), blob `45888cc3a772c172f21c440acb256128158c01d1`.
+- Scope: All relative derivatives grow only as powers of a normalized logarithm; the actual noise score has a double-exponential tail, at ordinary kinetic age powers.
+- Independent review: [audits/receiving_audit_hardcap_logarithmic_relative_derivatives.md](audits/receiving_audit_hardcap_logarithmic_relative_derivatives.md), blob `2724fe8021c696b4f3627ba5314b95e8f0ddf627`. **NO_GAP_FOUND in the stated scope.**
+
+### OFD32
+
+- Proof: [notes/root_logarithmic_score_coefficient_difference.md](notes/root_logarithmic_score_coefficient_difference.md), blob `8a571023c07cec6fc9f53baef5310b5e0d315c8e`.
+- Scope: Same-feature minimum-density displacement and reverse-gradient estimates pay unbounded scores by variance loss; exact age telescopes cost only logarithms of logarithmic-age length.
+- Independent review: [audits/receiving_audit_logarithmic_score_coefficient_difference.md](audits/receiving_audit_logarithmic_score_coefficient_difference.md), blob `ec48874e28b49d383c4bc58aff74948423719b3d`. **NO_GAP_FOUND in the stated scope.**
+
+NQF32 also has [root review](audits/root_audit_nonstable_causal_factor.md); HLS32 also has [root review](audits/root_audit_hardcap_logarithmic_scores.md). The initial CBF32 construction and executed FFT probes are preserved as provenance; the NQF positivity proof does not rely on their numerical signs. APD32/AOC32, the adjacent Ryu source check, and LSC32 retain their own provisional or source-check status until an exact-version review is indexed.
+
 ## Live obligations and next work
 
-The actual uncapped native law is instantiated, but its common quantitative receiving mass has not been proved. SRS keeps the actual joint height/lag functional; ARH rules out replacing its generic rare-height debit by a logarithm. FSR/SDO certify only the modified selector, with metric-dependent comparison constants.
+The full native union law now has zero limiting birth cost and a source budget O(T) (ZBU). GDC bounds the original selector's occupation cost for sigma<1, but its logarithmic metric dependence remains; source-sensitive common receiving mass has not been proved. RCL pays randomized crossing receipts and retains their density/success costs.
 
-HAT/HTK resolve the former conflict between exact observer horizon amplification and unpaid transport directions. GCE removes the shifted-prior penalty for fixed-feature coefficient energies. MEB/SDC show why these cannot be combined with an unpriced infinite physical-mark diagonal. NBC pays the live native terms but leaves the signed covariance over actual physical history. The established full-class theorem ranges have not been enlarged.
+NQF/HLS/OFD remove the stable observer's scale/order conflict without a new inverse-age amplitude. They give actual probability factors and same-feature estimates with controlled logarithmic score prices. NBC pays live native source terms for any probability observation kernel. The exact signed coefficient--label covariance over actual physical history, and the infinitely many same-mark channels, remain unresolved. No established full-class theorem range has been enlarged.
 
-Next tests: a signed native history estimate in the powered triangular observer; genuinely occupation-dominated common-time crossing/receiving geometry; and source-sensitive use of selector regularity. Generic frozen signs and absolute coefficient summations are not substitutes.
+Next action: insert the nonstable observer into the actual native rectangle, combining the literal receiving label with the original bracket/curvature before taking absolute values. In parallel, test common receiving mass against ZBU's exact O(T) retention error. Generic occupation density, frozen signs, and absolute coefficient summations are not substitutes.
 
 ## Preservation
 
-First milestone pushed on `research/2026-11-19-morning-continuation`: `446543bcb6354174c146dfc019d0da96862bab13`. The exact preceding overview and checkpoint are in `inherited/`. Files written after this index snapshot retain their own provisional status until their reviews are entered.
+The first two milestones are pushed on `research/2026-11-19-morning-continuation`, latest `fa5862ece80da6a02a579eefadbaee871f09cf0a`. The next ordinary milestone preserves the present checked chain and all executed numerical probes. Historical supporting files remain unchanged. Fixed deadline: **13:15:45 UTC**; the run is continuing.

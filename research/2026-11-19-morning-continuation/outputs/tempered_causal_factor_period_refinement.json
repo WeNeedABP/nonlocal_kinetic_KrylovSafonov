@@ -1,0 +1,97 @@
+{
+  "definition": "Exploratory positivity tests for a NONSTABLE, transport-paid observer.\n\nThis is numerical evidence only, not a Bochner-positivity certificate.\nsigma=1, d=1, row birth b(s,w)=1_{|w|<=c*s}.\nM_h=int_0^h b(s,w) (D_(s-h))_* |w|^-2 dw ds.\nIt has ordinary kinetic scaling and a positive transport-paid age flow.\nWe test exp[-F_L + kappa*F_1], the only possible convolution factor.\n",
+  "results": [
+    {
+      "c": 0.03,
+      "L": 5.0,
+      "kappa": 2.0,
+      "grid": 1024,
+      "frequency_halfwidth": 20.0,
+      "gauss_legendre_order": 240,
+      "normalized_phase_spacing": 0.15707963267948966,
+      "normalized_phase_period": 160.8495438637974,
+      "minimum_exponent_difference": 0.0,
+      "maximum_factor_modulus": 1.0,
+      "factor_frequency_boundary_max": 7.29598849188024e-117,
+      "periodized_inverse_minimum": -4.394105896953015e-18,
+      "minimum_normalized_phase": [
+        -75.24114405347555,
+        -1.2566370614359172
+      ],
+      "periodized_negative_mass": 1.1279040733833718e-14,
+      "inverse_imaginary_sup": 7.853864934083454e-19,
+      "discrete_total_mass": 1.0,
+      "elapsed_seconds": 18.88354081199941,
+      "status": "EXPLORATORY_NOT_CERTIFIED"
+    },
+    {
+      "c": 1.0,
+      "L": 5.0,
+      "kappa": 2.0,
+      "grid": 1024,
+      "frequency_halfwidth": 20.0,
+      "gauss_legendre_order": 240,
+      "normalized_phase_spacing": 0.15707963267948966,
+      "normalized_phase_period": 160.8495438637974,
+      "minimum_exponent_difference": 0.0,
+      "maximum_factor_modulus": 1.0,
+      "factor_frequency_boundary_max": 7.366982327751271e-13,
+      "periodized_inverse_minimum": -4.536538525189506e-16,
+      "minimum_normalized_phase": [
+        0.3141592653589793,
+        34.40043955680824
+      ],
+      "periodized_negative_mass": 7.321735203721644e-14,
+      "inverse_imaginary_sup": 3.7135287380196733e-16,
+      "discrete_total_mass": 0.9999999999999999,
+      "elapsed_seconds": 22.17180928400012,
+      "status": "EXPLORATORY_NOT_CERTIFIED"
+    },
+    {
+      "c": 10.0,
+      "L": 5.0,
+      "kappa": 2.0,
+      "grid": 1024,
+      "frequency_halfwidth": 20.0,
+      "gauss_legendre_order": 240,
+      "normalized_phase_spacing": 0.15707963267948966,
+      "normalized_phase_period": 160.8495438637974,
+      "minimum_exponent_difference": 0.0,
+      "maximum_factor_modulus": 1.0,
+      "factor_frequency_boundary_max": 0.0004097352876936684,
+      "periodized_inverse_minimum": -7.718906229659985e-07,
+      "minimum_normalized_phase": [
+        0.3141592653589793,
+        24.03318379996192
+      ],
+      "periodized_negative_mass": 6.950614813395078e-05,
+      "inverse_imaginary_sup": 4.389337875807812e-07,
+      "discrete_total_mass": 0.9999999999999999,
+      "elapsed_seconds": 23.630747396000515,
+      "status": "EXPLORATORY_NOT_CERTIFIED"
+    },
+    {
+      "c": 100.0,
+      "L": 5.0,
+      "kappa": 2.0,
+      "grid": 1024,
+      "frequency_halfwidth": 20.0,
+      "gauss_legendre_order": 240,
+      "normalized_phase_spacing": 0.15707963267948966,
+      "normalized_phase_period": 160.8495438637974,
+      "minimum_exponent_difference": 0.0,
+      "maximum_factor_modulus": 1.0,
+      "factor_frequency_boundary_max": 0.10041223073328695,
+      "periodized_inverse_minimum": -0.028925051547242307,
+      "minimum_normalized_phase": [
+        -0.3141592653589793,
+        -0.15707963267948966
+      ],
+      "periodized_negative_mass": 0.12614503270871208,
+      "inverse_imaginary_sup": 0.00019027630331392334,
+      "discrete_total_mass": 0.9999999999999998,
+      "elapsed_seconds": 24.505420018000223,
+      "status": "EXPLORATORY_NOT_CERTIFIED"
+    }
+  ]
+}

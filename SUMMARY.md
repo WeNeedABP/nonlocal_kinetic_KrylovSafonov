@@ -1,3 +1,7 @@
+## 19 November 2026 — third active milestone
+
+NQF32 supplies a rigorously positive non-ID convolution factor for a nonstable causal observer, combining ordinary kinetic scales and exact transport payment. HLS32/OFD32 control its logarithmic scores and fixed-feature age costs. ZBU32 removes the native union law's limiting birth debit; GDC32 pays the original selector's logarithmic square-Dini occupation cost below order one. All have independent exact-version reviews. The unrestricted target remains OPEN: the actual signed marked covariance and a quantitative common receiving comparison remain unproved. Full proof, numerical provenance and audit hashes are in the [source index](research/2026-11-19-morning-continuation/SOURCE_INDEX.md). Fixed deadline **13:15:45 UTC**; foreground research continues.
+
 ## 19 November 2026 — second active milestone
 
 HAT32/HTK32 combine sharp stable horizon amplification with a transport-paid
