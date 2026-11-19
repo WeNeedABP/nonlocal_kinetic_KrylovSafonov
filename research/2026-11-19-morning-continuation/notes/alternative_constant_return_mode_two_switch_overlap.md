@@ -114,7 +114,12 @@ field drift and supplies (CRM6) for every testing theta.
 This matches the logical scope of ZDH32, frozen
 `5fcd0ff1ad0dec78abb7b96852d4e9f9d7622c78`: its own normalized heights
 have zero births and bounded expected source on any already
-constructed ODP law, and its exponential tests may use any fixed theta.
+constructed ODP law up to the honest source stop, and its exponential
+tests may use any fixed theta. In that specialization apply the height
+estimate to the stopped paths and subtract the bounded-weight loss of
+the actual source-exit event from the spacetime common component.
+ZDH's growing-box moment bound makes this exit loss vanish in the
+classical j limit; no unrestricted post-exit height estimate is used.
 If such a law ALSO admitted the exact mode geometry of Sections 1--2
 and the full original receiving estimate of ZDH16, (CRM8) would
 contradict that estimate as alpha decreases to zero. One first fixes

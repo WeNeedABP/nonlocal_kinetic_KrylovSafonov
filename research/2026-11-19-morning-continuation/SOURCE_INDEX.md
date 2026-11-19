@@ -579,9 +579,9 @@ NQF32 also has [root review](audits/root_audit_nonstable_causal_factor.md); HLS3
 
 ### CRM32
 
-- Proof: [notes/alternative_constant_return_mode_two_switch_overlap.md](notes/alternative_constant_return_mode_two_switch_overlap.md), blob `4c7abd8c23625300ee222e7e304fa3d3325fe8c3`.
+- Proof: [notes/alternative_constant_return_mode_two_switch_overlap.md](notes/alternative_constant_return_mode_two_switch_overlap.md), blob `8d153c08d3f34589471dfd3c9faa5763fc957265`.
 - Scope: One exact constant return mode and one uniformly transverse rough mode yield an explicit common spacetime density after two true switches. Nonnegative height weights retain it at small fixed testing theta. Installing the exact mode inside a native source-preserving law remains open.
-- Independent/root review: [audits/root_audit_singular_injection_and_constant_return.md](audits/root_audit_singular_injection_and_constant_return.md), blob `63a9b682b1726cfaa2d000f69cf5b106c33678d3`. **NO_GAP_FOUND in the stated scope.**
+- Independent/root review: [audits/native_audit_constant_return_two_switch_overlap.md](audits/native_audit_constant_return_two_switch_overlap.md), blob `6e45df186b71397b2faa43c7c263fa27fdd2c67a`. **NO_GAP_FOUND in the stated scope.**
 
 ### EJC32
 
@@ -589,18 +589,74 @@ NQF32 also has [root review](audits/root_audit_nonstable_causal_factor.md); HLS3
 - Scope: ONE fixed soft observer, ONE smooth bounded field, exact linked exponential features, the true Brier optimizer, full physical receivers, full best row gain and own-amplitude dissipation can have a combined signed current divided by risk tending to minus infinity. This excludes a generic static combined inverse-age clock. The native sharp modulus, original equation, actual law history and ZDH source/capacity premises are not supplied.
 - Independent review: [audits/alternative_audit_endogenous_combined_clock_calibration.md](audits/alternative_audit_endogenous_combined_clock_calibration.md), blob `23cc8a76ddc5190b9ed36d39ba6a764b7a3f9b86`. **NO_GAP_FOUND in the stated scope.**
 
+### EJS32
+
+- Proof: [notes/receiving_endogenous_counterprofile_native_source_cost.md](notes/receiving_endogenous_counterprofile_native_source_cost.md), blob `0d806ad68a590f3cbd751296e8d9122bbf13fd7b`.
+- Scope: The specific EJC bad family has a diverging true finite-channel native source cost at an exact zero birth. Its corresponding low-height receiving configurations have small ordinary-time occupation on the SAME ZDH law. Output/age-weighted endpoint absorption is not inferred.
+- Independent/root review: [audits/root_audit_endogenous_counterprofile_native_source_cost.md](audits/root_audit_endogenous_counterprofile_native_source_cost.md), blob `1be6fbda97d96982ef0319e00b90a1e7eee2d0cb`. **NO_GAP_FOUND in the stated scope.**
+
+### FCF32
+
+- Proof: [notes/native_forecast_source_feedback_and_communication.md](notes/native_forecast_source_feedback_and_communication.md), blob `84cefccbfd835d4aa7301ec3c83b4af1eb631d1d`.
+- Scope: An exact kinetic conjugacy gives uniform ORIGINAL-position communication for a common forecast row away from its focus. A four-test conditional dual and regularized finite-proposal fixed point realize one actual common forecast law. A vanishing integrated own-history dual defect would contradict the native receiving decoder; that defect remains unproved.
+- Independent/root review: [audits/alternative_audit_forecast_source_feedback_and_communication.md](audits/alternative_audit_forecast_source_feedback_and_communication.md), blob `60685c8901593f349f8cfa246e83d253ce6d35e4`. **NO_GAP_FOUND in the stated scope.**
+
+### UFC32
+
+- Proof: [notes/root_uniform_affine_forecast_chart_selection.md](notes/root_uniform_affine_forecast_chart_selection.md), blob `0824c99fb2cdc2892cfbbfee2130ed18bfbd4368`.
+- Scope: The affine forecast class is exactly closed under original blowups. One of two fixed later blocks has uniformly nonsingular coordinates, including either sign and an interior focus. The full transformed row and actual NDF spatial Fourier interface have uniform constants.
+- Independent/root review: [audits/receiving_audit_uniform_affine_forecast_chart.md](audits/receiving_audit_uniform_affine_forecast_chart.md), blob `6361ed992a332e785748f3d7547740cf85124b93`. **NO_GAP_FOUND in the stated scope.**
+
+### AFC32
+
+- Proof: [notes/native_affine_forecast_exact_holder_corollary.md](notes/native_affine_forecast_exact_holder_corollary.md), blob `ee68b97e9921d109508a817ad60aea49af8d21ed`.
+- Scope: NEWLY RECORDED PROPER-CLASS THEOREM: the exact target estimate holds at every stable order for arbitrary measurable rows depending on t, b*x+(c-b*t)*v and w, with real scalars (b,c) not both zero. Constants are structural and UNIFORM over the pair and all focus locations. The original source law and particular marked residual law are retained through both limits.
+- Independent/root review: [audits/alternative_audit_affine_forecast_holder_corollary.md](audits/alternative_audit_affine_forecast_holder_corollary.md), blob `fee682ef5b4107b46b41e0b310e6f7134311aa0b`. **NO_GAP_FOUND in the stated scope.**
+
+### FSW32
+
+- Proof: [notes/native_finite_forecast_switching_holder.md](notes/native_finite_forecast_switching_holder.md), blob `76ec3f849eb91a536934fba015a04d6d635d4979`.
+- Scope: The exact target estimate also holds with at most N deterministic temporal switches between arbitrary affine forecast rows, with constants depending on N but no minimum segment length or focus-distance restriction. A fixed finite list of later blocks supplies the common chart.
+- Independent/root review: [audits/receiving_audit_finite_forecast_switching.md](audits/receiving_audit_finite_forecast_switching.md), blob `f74fc90892efae90a15f0de2c49d31a8236545a7`. **NO_GAP_FOUND in the stated scope.**
+
+### FHP32
+
+- Proof: [notes/native_forecast_relative_square_perturbation_holder.md](notes/native_forecast_relative_square_perturbation_holder.md), blob `46fd1b7e58b7241903ba4a6913965de91fb85826`.
+- Scope: The exact target estimate survives a uniformly bounded FULL unweighted stable relative-square perturbation of a finite-switch forecast reference. Actual finite-stage reverse likelihood moments transfer positive common spatial mass to the original J-residual law; a separate vanishing-blowup-cost argument confirms the interface. The extra full small-mark norm is essential.
+- Independent/root review: [audits/alternative_audit_forecast_relative_square_holder.md](audits/alternative_audit_forecast_relative_square_holder.md), blob `a1b3a84519897d57da779c96ed18e72b56ea8b6d`. **NO_GAP_FOUND in the stated scope.**
+
+### FPN32
+
+- Proof: [notes/root_forecast_perturbation_scale_normalization.md](notes/root_forecast_perturbation_scale_normalization.md), blob `4ec35b79ab8766a8c044bd39eb6d1f3d80bf6a8e`.
+- Scope: The FHP Holder exponent can be chosen independently of perturbation size M. Its estimate constant is at most C(1+M)^((1+sigma)*beta/sigma), with beta and C depending on structural data and N. The exact local receiving domain and final-time edge are checked.
+- Independent/root review: [audits/native_audit_forecast_perturbation_scale_normalization.md](audits/native_audit_forecast_perturbation_scale_normalization.md), blob `f0e91aa85c378f768e882ea00edf002d9c1dbca6`. **NO_GAP_FOUND in the stated scope.**
+
+### RTO32
+
+- Proof: [notes/alternative_random_threshold_forecast_defect_obstruction.md](notes/alternative_random_threshold_forecast_defect_obstruction.md), blob `fb0b56d8546eb3380f1ddfb09eff801b66e1d19b`.
+- Scope: A frozen Gaussian population has a positive forecast source defect despite a whole threshold band with zero original kink reserve, small height/bracket, and strong joint spatial Fourier smoothing. No uniform native source history or sharp pair is provided.
+- Independent/root review: [audits/root_audit_random_threshold_forecast_defect.md](audits/root_audit_random_threshold_forecast_defect.md), blob `8036abe1789020fce067ac2e077d9ca9ba9e55c6`. **NO_GAP_FOUND in the stated scope.**
+
+### MFO32
+
+- Proof: [notes/root_all_forecast_directions_frozen_source_obstruction.md](notes/root_all_forecast_directions_frozen_source_obstruction.md), blob `09e03e8d9c3289c9ac1c93b1edfcf12c4cbe6496`.
+- Scope: A fixed finite family of dyadic phases gives one frozen smooth field/population with a positive global first-test source defect for EVERY scalar forecast direction and every threshold in a comparable band. Full marks, small bracket and uniform static joint smoothing are retained. Native time history remains absent.
+- Independent/root review: [audits/native_audit_all_forecast_frozen_source_obstruction.md](audits/native_audit_all_forecast_frozen_source_obstruction.md), blob `281cb6b3fb2b3058497a0d95afb235730d546440`. **NO_GAP_FOUND in the stated scope.**
+
 ## Live obligations and next work
 
-STC provides the full-tail causal observer at every order. ECF retains the complete source/face ledger with two linked endogenous features, while ODP now realizes feedback that also preserves the ORIGINAL field drift. ZDH strengthens the latter to zero births, small convex-remainder capacity, and an O(alpha) upper bound for common ORIGINAL-position occupation through true receiving marks. ZBT and SBB enforce the native sharp-birth tangent; generic static populations do not automatically satisfy it.
+AFC/FSW/FHP/FPN enlarge the PROVED proper coefficient classes at every order. They do not enlarge the order/contrast ranges for completely arbitrary measurable x,v dependence. UFC supplies the uniform across-focus chart; actual original source laws, marked receiving channels and both native limits remain explicit.
 
-The remaining signed actual-history gates are ECF22 and FPR25. Alternatively, establish positive common original-position occupation on a source-preserving law, contradicting ZDH's upper bound. A forecast-coordinate conjugacy and its common-row source feasibility are being tested. CRM gives a proved two-switch overlap mechanism with an EXACT constant return mode; that mode is not yet installed by the native construction. CIS excludes using a single transverse injection as an automatic density argument. The mixed zero-age normalization shear remains a separate open geometric route.
+For the unrestricted target, FCF now gives an ACTUAL common forecast feedback with an exact four-test source dual. Its own-history integrated defect FCF18 is sufficient for a contradiction but is not proved small. The next refinement is to impose only the global expectation constraints actually required by fidelity and the bracket reservoir, allowing cancellation across forecast values. RTO and MFO show that threshold averaging, a favorable scalar forecast direction, small squared work, and static joint smoothing do not by themselves settle even the global source issue. Time-integrated creation or persistence remains material.
 
-SBC and OAC rule out isolated endpoint or own-amplitude substitutes. EJC further excludes a generic combined inverse-age clock even after all static linked-feature reserves and the full best row gain are retained. A successful comparison must use the original native history or sharp geometry substantively. TFB shows that unequal original rows permit nontrivial exact sharp-birth geometry. None is a target counterexample. No unrestricted theorem range has been enlarged.
+ODP/ZDH retain a separate actual drift-preserving law, zero births, full convex capacity and original-position receiving cost. EJS quantifies why the EJC static bad family cannot be inserted into that native history without a diverging source cost. An output/age-weighted comparison with this actual capacity is being tested. The exact signed gates ECF22/FPR25 remain open, as does mixed zero-age normalization. No native law, energy or occupancy estimate may be transferred to a different feedback without proof.
 
-## Reproducible numerical diagnostics
+## Reproducible diagnostics and external scope checks
 
-ESD's proxy scan, SCD's actual-STC finite-periodic scan and MCD's weighted-observer follow-up are saved with full code and outputs. SCD's negative snapshots fail the original sharp-birth tangent. MCD's three accepted weighted snapshots have positive complete gates, but fail that same native tangent and do not prove a continuum inequality. The rejected nonpositive Fourier inversion was not clipped. Continuous inner marks, global native histories and rigorous numerical error certificates are absent. See [SCD scope review](audits/root_audit_soft_causal_snapshot_scope.md) and [MCD scope review](audits/root_audit_weighted_causal_snapshot_scope.md). Numerical diagnostics are not counted as checked continuum arguments.
+ESD, SCD and MCD retain their complete code and material outputs. The actual-STC snapshots fail the original sharp-birth tangent and are not native histories; the rejected coarse Fourier inverse was not clipped. See [SCD review](audits/root_audit_soft_causal_snapshot_scope.md) and [MCD review](audits/root_audit_weighted_causal_snapshot_scope.md). They are not counted as checked continuum arguments.
+
+The [targeted primary-source recheck](notes/root_primary_source_scope_recheck.md) distinguishes source--receiver symmetric nonlocal regularity from the target's increment-even class, and local second-order nondivergence results from the full stable problem. No external theorem is silently substituted for the missing unrestricted argument.
 
 ## Preservation
 
-Eight milestones are pushed on `research/2026-11-19-morning-continuation`, latest `a2650626f20105b95a8bf127b85afb7d4a5ce2f9`. The ninth ordinary milestone is being prepared from **96 checked entries**. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.
+Nine milestones are pushed on `research/2026-11-19-morning-continuation`, latest `abc8ce96c0b909e0bc2253041eb786456c43098d`. The tenth ordinary milestone is being prepared from **105 checked entries**. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.
