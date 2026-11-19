@@ -16,6 +16,7 @@ import json
 from pathlib import Path, PurePosixPath
 import posixpath
 import re
+import string
 import subprocess
 from urllib.parse import unquote, urlsplit
 
@@ -26,7 +27,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RECORDS = "docs/research/integration-2026-11-19"
 REPOSITORY = "lukasniebel/nonlocal_kinetic_KrylovSafonov"
 SHA = re.compile(r"[0-9a-f]{40}\Z")
-LINK = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
+LINK_START = re.compile(r"\[[^\]\n]*\]\(")
 
 
 def blob_hash(data: bytes) -> str:
@@ -57,13 +58,68 @@ def validate_sizes(tree: dict, label: str) -> None:
             raise ValueError("Missing or invalid blob size in " + label + ": " + path)
 
 
-def resolve_local_link(target: str, source: str) -> str | None:
-    """Resolve a local Markdown link; remote links and pure anchors are excluded."""
-    target = target.strip()
-    if target.startswith("<") and ">" in target:
-        target = target[1:target.index(">")]
+def markdown_links(text: str):
+    """Yield inline link spans, retaining balanced destinations and title text."""
+    offset = 0
+    while match := LINK_START.search(text, offset):
+        depth, angle, quote = 1, False, None
+        cursor = match.end()
+        while cursor < len(text):
+            char = text[cursor]
+            if char == "\\":
+                cursor += 2
+                continue
+            if angle:
+                if char == ">":
+                    angle = False
+            elif quote is not None:
+                if char == quote:
+                    quote = None
+            elif char == "<" and not text[match.end():cursor].strip():
+                angle = True
+            elif char in "\"'" and cursor > match.end() and text[cursor - 1].isspace():
+                quote = char
+            elif char == "(":
+                depth += 1
+            elif char == ")":
+                depth -= 1
+                if depth == 0:
+                    yield match.start(), cursor + 1, text[match.end():cursor]
+                    break
+            cursor += 1
+        offset = cursor + 1 if depth == 0 else match.end()
+
+
+def markdown_destination(raw: str) -> str | None:
+    """Reject bracketed mathematics with bare spaces, while accepting link titles.
+
+    CommonMark bare destinations contain no unescaped whitespace or controls;
+    angle destinations may contain spaces. Any following text must be a title.
+    """
+    raw = raw.strip()
+    if not raw:
+        return ""
+    if raw.startswith("<"):
+        match = re.match(r"<((?:\\.|[^<>\n\r])*)>(.*)\Z", raw, re.DOTALL)
     else:
-        target = target.split(' "', 1)[0].split(" '", 1)[0]
+        match = re.match(r"([^\s\x00-\x20<>]+)(.*)\Z", raw, re.DOTALL)
+    if match is None:
+        return None
+    destination, tail = match.groups()
+    if tail:
+        if not tail[0].isspace():
+            return None
+        title = tail.strip()
+        if title and not re.fullmatch(r'''"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|\((?:\\.|[^()\\])*\)''', title, re.DOTALL):
+            return None
+    return re.sub(r"\\([" + re.escape(string.punctuation) + r"])", r"\1", destination)
+
+
+def resolve_local_link(target: str, source: str) -> str | None:
+    """Resolve valid local Markdown links; syntax, remote URLs and anchors differ."""
+    target = markdown_destination(target)
+    if target is None:
+        return None
     parsed = urlsplit(target)
     if parsed.scheme or parsed.netloc or not parsed.path:
         return None
@@ -293,13 +349,13 @@ def verify(args) -> dict:
         text = candidate_text(index)
         citations = []
         for line_number, line in enumerate(text.splitlines(), 1):
-            matches = list(LINK.finditer(line))
+            matches = list(markdown_links(line))
             for number, link in enumerate(matches):
-                following = line[link.end():matches[number + 1].start() if number + 1 < len(matches) else len(line)]
+                following = line[link[1]:matches[number + 1][0] if number + 1 < len(matches) else len(line)]
                 digest = re.search(r"(?<![0-9a-f])[0-9a-f]{40}(?![0-9a-f])", following)
                 if not digest:
                     continue
-                path = resolve_local_link(link.group(1), index)
+                path = resolve_local_link(link[2], index)
                 if path is not None:
                     citations.append((path, digest.group(), line_number))
         blocks = list(re.finditer(r"(?m)^FILE:\s*(.+)$", text))
@@ -327,13 +383,13 @@ def verify(args) -> dict:
         raise ValueError("maintained_link_paths must be a list")
     for path in link_paths:
         text = without_fences(candidate_text(path))
-        for link in LINK.finditer(text):
-            destination = resolve_local_link(link.group(1), path)
+        for _, _, raw_target in markdown_links(text):
+            destination = resolve_local_link(raw_target, path)
             if destination is None:
                 continue
             checked_links += 1
             if destination != "." and destination not in candidate and not any(p.startswith(destination + "/") for p in candidate):
-                failures.append({"kind": "maintained_link_missing", "path": path, "target": link.group(1),
+                failures.append({"kind": "maintained_link_missing", "path": path, "target": raw_target,
                                  "resolved_path": destination})
 
     ancestry_checked = False
