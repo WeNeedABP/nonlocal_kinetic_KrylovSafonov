@@ -1,5 +1,11 @@
 # Organization and maintenance
 
+## Current inventory and preserved versions
+
+The current inventory is [catalog-2026-11-19-integrated](catalog-2026-11-19-integrated/README.md). Its exact immutable payload is recorded in snapshot.json. The [19 November integration](integration-2026-11-19/README.md) preserves all five input branch trees, 602 added research files, independent main research, all conflicting navigation versions and original commit ancestry. Its explicit preservation overlay supplements the frozen migration and recovery manifests. Use `python tools/verify_integration.py` in a normal full checkout, together with the existing checks below.
+
+The dated frontier distinguishes closed afternoon/late windows from the incomplete morning record. Historical catalogs and claims.json retain their dated scope. The new catalog imports the actual proof/scope/independent-review entry format as source-reported evidence; hashes establish byte identity, not mathematical validity.
+
 ## Design
 
 The repository has a large, interlinked historical record. Filenames, exact source hashes, proof/audit pairs, recovery copies and historical link context all carry evidence. The earlier physical cleanup preserved all information; the 6 November recovery adds the deleted-branch work within that structure. The [5 November migration](migration-2026-11-05/README.md) therefore moves existing blobs into a clear layout and records every original path and exact preserved destination. Earlier path-preserving navigation remains archived.
@@ -12,7 +18,7 @@ There are three complementary views:
 |---|---|---|
 | [Current state](CURRENT_STATE.md), [results](RESULTS.md), [open obligations](OPEN_PROBLEMS.md) | Learn the frontier and choose the next useful task. | Curated synthesis of cited sources; not a new proof. |
 | [Approach ledger](APPROACHES.md), [timeline](TIMELINE.md) | Learn what was attempted, what changed, and why a route stalled. | Historical evidence with explicit scope and reopening conditions. |
-| [Recovery catalog](catalog-2026-11-06-recovered/README.md), [claims.json](claims.json) | Retrieve exact files, versions, source/audit pairs, and preserved summaries. | Git byte identities plus separately labeled source-reported metadata. |
+| [Integrated catalog](catalog-2026-11-19-integrated/README.md), dated source indexes; historical [claims.json](claims.json) | Retrieve exact files, versions, source/audit pairs, and preserved summaries. | Git byte identities plus separately labeled source-reported metadata. |
 
 Maintained navigation and retrieval tools are updated for the new paths. Every edited existing file has an exact archival copy from the applicable cleanup or recovery baseline, and every file from the 5,267-file pre-cleanup baseline has an individual entry in the frozen migration manifest. Later recovered files and navigation versions are recorded in the recovery manifests. Mathematical source notes, computations, output files, old indexes, catalogs and existing branches retain their contents and identity. See [PROVENANCE](PROVENANCE.md).
 
@@ -51,7 +57,7 @@ For a negative finding, state whether it refutes a lemma, a particular construct
 
 When new work changes the frontier, update the relevant result/approach/open-obligation entry and the short root summary together. Do not copy an expired deadline forward. Keep the exact target block unchanged unless the user explicitly changes the mathematical task.
 
-The current integrated inventory is `docs/research/catalog-2026-11-06-recovered`. The recovered `docs/research/catalog-2026-11-05-milestone2` is an earlier historical snapshot. Both older catalogs retain their original bytes.
+The current integrated inventory is `docs/research/catalog-2026-11-19-integrated`. The 6 November recovered catalog is a frozen historical snapshot. The recovered `docs/research/catalog-2026-11-05-milestone2` is an earlier historical snapshot. Both older catalogs retain their original bytes.
 
 The frozen catalog at `docs/research/catalog` records the source tree at `63db8e10`. It deliberately excludes later organization files. It should remain available as an integrity baseline. A subsequent research session can build a new, explicitly dated snapshot in a new directory:
 
@@ -82,6 +88,8 @@ python tools/research_index.py verify
 python tools/research_index.py verify --catalog docs/research/catalog-2026-11-06-recovered
 python tools/repository_layout.py verify
 python tools/verify_recovery.py
+python tools/research_index.py verify --catalog docs/research/catalog-2026-11-19-integrated
+python tools/verify_integration.py
 ~~~
 
 This compares the frozen source inventory to the selected current Git tree. Every catalog source must retain its exact blob, mode and type at its original or explicitly mapped preservation path. The catalog's older original-navigation archives remain a separate hash-specific version layer. Run `python tools/repository_layout.py verify` as well: it checks all 5,267 pre-cleanup files, including navigation and tools, and reconstructs the immutable baseline tree from the manifest. The final organization verification additionally checks new document links, exact target equality, source/audit hashes, and the complete published tree.

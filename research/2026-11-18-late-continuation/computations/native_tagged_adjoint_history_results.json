@@ -1,0 +1,289 @@
+{
+  "scope": "Exact finite-state tagged-history diagnostic; not a continuum certificate.\n\nThe backward scalar update is the frozen root fold_control_history_probe\nscheme C_K T. We store that history. Its ORIGINAL forward adjoint is T* C_K*.\nFor this separate experiment we use a common extremal folded row q in\n[lower/2, upper+lower/2], selected from delta_v^2(T H(u_k)); this is a genuine\nfinite-state Markov chain and has an exact nonnegative fold debit. It is NOT\nasserted to be the continuum CPB row, nor a convergent CPB discretization.\n\nBoth immutable tags use this same chain. The observer is a fresh constant-row\ncopy of the SAME finite kinetic chain up to the common terminal index. Its\ncoefficient is lower/16, at most one eighth of the physical lower row. The\nobserver is discrete/periodic, not the continuum FSO/PES kernel. Recorded\nShannon entropy differences are exact finite-state history differences;\nthey are not separately identified with a continuum X, D or copy current.\n\nThe exact useful check is\n H(C_K T u_k) >= C_K T H(u_k) >= C_q T H(u_k),\nsince H=min(u,1-u) is concave and q chooses the minimum of each paired fold\nincrement over an interval containing every original K with margin lower/2.\nThus the live expected folded height decreases under the actual common\nadjoint, and its accumulated debit telescopes. There are no killed states.\n",
+  "runs": [
+    {
+      "nx": 128,
+      "nv": 64,
+      "sigma": 1.0,
+      "lower": 0.01,
+      "upper": 1.0,
+      "horizon": 2.0,
+      "mode": 4,
+      "nt": 136,
+      "dt": 0.014705882352941176,
+      "copy_coefficient": 0.000625,
+      "physical_row_interval": [
+        0.005,
+        1.005
+      ],
+      "initial_tag_states": [
+        [
+          -0.125,
+          0.0
+        ],
+        [
+          -0.375,
+          0.0
+        ]
+      ],
+      "initial_field_values": [
+        0.19703223282040666,
+        0.8029677660642
+      ],
+      "initial_expected_fold": 0.19703223337810336,
+      "lower_rate_velocity_resolution": 4.43113462726379,
+      "checks": {
+        "minimum_common_row_self_probability": 0.40891849868629715,
+        "minimum_exact_fold_debit": 0.0,
+        "maximum_forward_backward_duality_error": 1.1102230246251565e-16,
+        "maximum_tag_mass_error": 1.2212453270876722e-15,
+        "maximum_copy_fft_negative_roundoff": 0.0,
+        "final_fold_telescope_residual": -3.0531133177191805e-16
+      },
+      "records": [
+        {
+          "physical_time": 0.0,
+          "remaining_copy_steps": 136,
+          "observed_shannon_entropy": 0.011593017524091215,
+          "full_state_shannon_entropy": 0.0,
+          "expected_fold": 0.19703223337810336,
+          "original_bit_value_error": 0.19703223337810336,
+          "cumulative_exact_fold_debit": 0.0,
+          "fold_telescope_residual": 0.0,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.0015930175240912153
+        },
+        {
+          "physical_time": 0.25,
+          "remaining_copy_steps": 119,
+          "observed_shannon_entropy": 0.02082055688123261,
+          "full_state_shannon_entropy": 0.003142318609195981,
+          "expected_fold": 0.18798634382623128,
+          "original_bit_value_error": 0.19300449333355393,
+          "cumulative_exact_fold_debit": 0.009045889551871862,
+          "fold_telescope_residual": -2.220446049250313e-16,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.011279663972330396
+        },
+        {
+          "physical_time": 0.5,
+          "remaining_copy_steps": 102,
+          "observed_shannon_entropy": 0.032197498217806764,
+          "full_state_shannon_entropy": 0.015240340085337594,
+          "expected_fold": 0.175650413923057,
+          "original_bit_value_error": 0.18727890212209697,
+          "cumulative_exact_fold_debit": 0.021381819455046185,
+          "fold_telescope_residual": -1.6653345369377348e-16,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.02328269220299673
+        },
+        {
+          "physical_time": 0.75,
+          "remaining_copy_steps": 85,
+          "observed_shannon_entropy": 0.04859787859465141,
+          "full_state_shannon_entropy": 0.03376219580204147,
+          "expected_fold": 0.1513118169064985,
+          "original_bit_value_error": 0.17324202809958172,
+          "cumulative_exact_fold_debit": 0.045720416471604595,
+          "fold_telescope_residual": -2.498001805406602e-16,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.040918332242652636
+        },
+        {
+          "physical_time": 1.0,
+          "remaining_copy_steps": 68,
+          "observed_shannon_entropy": 0.06701831848511441,
+          "full_state_shannon_entropy": 0.054344822253014534,
+          "expected_fold": 0.11761791842261937,
+          "original_bit_value_error": 0.156176801060461,
+          "cumulative_exact_fold_debit": 0.07941431495548382,
+          "fold_telescope_residual": -1.6653345369377348e-16,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.061048842506180985
+        },
+        {
+          "physical_time": 1.25,
+          "remaining_copy_steps": 51,
+          "observed_shannon_entropy": 0.08288086578665828,
+          "full_state_shannon_entropy": 0.07290243110550848,
+          "expected_fold": 0.08167289070132863,
+          "original_bit_value_error": 0.1386165464709271,
+          "cumulative_exact_fold_debit": 0.11535934267677443,
+          "fold_telescope_residual": -3.0531133177191805e-16,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.07873571200643395
+        },
+        {
+          "physical_time": 1.5,
+          "remaining_copy_steps": 34,
+          "observed_shannon_entropy": 0.09968145930067768,
+          "full_state_shannon_entropy": 0.09247856382268639,
+          "expected_fold": 0.05198477634326201,
+          "original_bit_value_error": 0.12546513773202522,
+          "cumulative_exact_fold_debit": 0.145047457034841,
+          "fold_telescope_residual": -3.3306690738754696e-16,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.09704306986297062
+        },
+        {
+          "physical_time": 1.75,
+          "remaining_copy_steps": 17,
+          "observed_shannon_entropy": 0.11615506067164466,
+          "full_state_shannon_entropy": 0.11206226455987646,
+          "expected_fold": 0.03356278374191672,
+          "original_bit_value_error": 0.11691147263353782,
+          "cumulative_exact_fold_debit": 0.16346944963618631,
+          "fold_telescope_residual": -3.0531133177191805e-16,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.11445164478042294
+        },
+        {
+          "physical_time": 2.0,
+          "remaining_copy_steps": 0,
+          "observed_shannon_entropy": 0.1316282794509629,
+          "full_state_shannon_entropy": 0.1316282794509629,
+          "expected_fold": 0.025978356944237807,
+          "original_bit_value_error": 0.11507978702428459,
+          "cumulative_exact_fold_debit": 0.17105387643386524,
+          "fold_telescope_residual": -3.0531133177191805e-16,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.13030979686063537
+        }
+      ],
+      "elapsed_seconds": 0.8824736990009114
+    },
+    {
+      "nx": 128,
+      "nv": 64,
+      "sigma": 1.0,
+      "lower": 0.001,
+      "upper": 1.0,
+      "horizon": 2.0,
+      "mode": 4,
+      "nt": 136,
+      "dt": 0.014705882352941176,
+      "copy_coefficient": 6.25e-05,
+      "physical_row_interval": [
+        0.0005,
+        1.0005
+      ],
+      "initial_tag_states": [
+        [
+          -0.625,
+          0.0
+        ],
+        [
+          -0.875,
+          0.0
+        ]
+      ],
+      "initial_field_values": [
+        0.03284529182905493,
+        0.9671547068092566
+      ],
+      "initial_expected_fold": 0.03284529250989915,
+      "lower_rate_velocity_resolution": 14.012478040994822,
+      "checks": {
+        "minimum_common_row_self_probability": 0.41156513227426894,
+        "minimum_exact_fold_debit": 0.0,
+        "maximum_forward_backward_duality_error": 2.0816681711721685e-17,
+        "maximum_tag_mass_error": 1.3322676295501878e-15,
+        "maximum_copy_fft_negative_roundoff": 0.0,
+        "final_fold_telescope_residual": -9.020562075079397e-17
+      },
+      "records": [
+        {
+          "physical_time": 0.0,
+          "remaining_copy_steps": 136,
+          "observed_shannon_entropy": 0.001146227107386473,
+          "full_state_shannon_entropy": 0.0,
+          "expected_fold": 0.03284529250989915,
+          "original_bit_value_error": 0.03284529250989915,
+          "cumulative_exact_fold_debit": 0.0,
+          "fold_telescope_residual": 0.0,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": -0.008853772892613528
+        },
+        {
+          "physical_time": 0.25,
+          "remaining_copy_steps": 119,
+          "observed_shannon_entropy": 0.003383105638358312,
+          "full_state_shannon_entropy": 0.0015925435027849698,
+          "expected_fold": 0.031546029485823725,
+          "original_bit_value_error": 0.03417937004741186,
+          "cumulative_exact_fold_debit": 0.0012992630240753562,
+          "fold_telescope_residual": -6.938893903907228e-17,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": -0.006221323817191874
+        },
+        {
+          "physical_time": 0.5,
+          "remaining_copy_steps": 102,
+          "observed_shannon_entropy": 0.0058678118680954485,
+          "full_state_shannon_entropy": 0.004062098974157857,
+          "expected_fold": 0.02980274589020407,
+          "original_bit_value_error": 0.03429781678008383,
+          "cumulative_exact_fold_debit": 0.003042546619695021,
+          "fold_telescope_residual": -5.551115123125783e-17,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": -0.0032058615909617075
+        },
+        {
+          "physical_time": 0.75,
+          "remaining_copy_steps": 85,
+          "observed_shannon_entropy": 0.008917099353320112,
+          "full_state_shannon_entropy": 0.007297529395291084,
+          "expected_fold": 0.026447259786898665,
+          "original_bit_value_error": 0.033166235005301525,
+          "cumulative_exact_fold_debit": 0.0063980327230004136,
+          "fold_telescope_residual": -6.938893903907228e-17,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.0008650292495365024
+        },
+        {
+          "physical_time": 1.0,
+          "remaining_copy_steps": 68,
+          "observed_shannon_entropy": 0.012730362814124575,
+          "full_state_shannon_entropy": 0.011318648677040938,
+          "expected_fold": 0.022127674639210646,
+          "original_bit_value_error": 0.031656745252175954,
+          "cumulative_exact_fold_debit": 0.010717617870688437,
+          "fold_telescope_residual": -6.938893903907228e-17,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.005993423378270366
+        },
+        {
+          "physical_time": 1.25,
+          "remaining_copy_steps": 51,
+          "observed_shannon_entropy": 0.015778460544694728,
+          "full_state_shannon_entropy": 0.01464192231133077,
+          "expected_fold": 0.017831933899607577,
+          "original_bit_value_error": 0.03018476144776838,
+          "cumulative_exact_fold_debit": 0.01501335861029148,
+          "fold_telescope_residual": -9.020562075079397e-17,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.01034939216473335
+        },
+        {
+          "physical_time": 1.5,
+          "remaining_copy_steps": 34,
+          "observed_shannon_entropy": 0.01897045642421581,
+          "full_state_shannon_entropy": 0.018116339432249502,
+          "expected_fold": 0.014518625831410892,
+          "original_bit_value_error": 0.029376576772153343,
+          "cumulative_exact_fold_debit": 0.01832666667848816,
+          "fold_telescope_residual": -9.71445146547012e-17,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.014550149974810566
+        },
+        {
+          "physical_time": 1.75,
+          "remaining_copy_steps": 17,
+          "observed_shannon_entropy": 0.022132171622173482,
+          "full_state_shannon_entropy": 0.02162410380298598,
+          "expected_fold": 0.012575212981618622,
+          "original_bit_value_error": 0.02919033631917265,
+          "cumulative_exact_fold_debit": 0.020270079528280437,
+          "fold_telescope_residual": -9.020562075079397e-17,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.01830355204820299
+        },
+        {
+          "physical_time": 2.0,
+          "remaining_copy_steps": 0,
+          "observed_shannon_entropy": 0.025193282724075988,
+          "full_state_shannon_entropy": 0.025193282724075988,
+          "expected_fold": 0.011789398783137508,
+          "original_bit_value_error": 0.02984207412289518,
+          "cumulative_exact_fold_debit": 0.02105589372676155,
+          "fold_telescope_residual": -9.020562075079397e-17,
+          "augmented_entropy_epsilon_0_01_over_initial_fold": 0.021603910280647655
+        }
+      ],
+      "elapsed_seconds": 0.9022047260004911
+    }
+  ]
+}

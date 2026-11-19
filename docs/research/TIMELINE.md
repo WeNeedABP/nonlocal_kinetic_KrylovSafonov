@@ -1,3 +1,20 @@
+# Integrated chronology — 19 November 2026
+
+The dated catalog now spans all input branch tips. File counts below are artifact counts, not theorem counts. The exact [frontier](integration-2026-11-19/RESEARCH_FRONTIER.md) and [integration snapshot](integration-2026-11-19/snapshot.json) distinguish independent histories.
+
+| Record | Source tip | Outcome boundary |
+|---|---|---|
+| 18 November afternoon main | `da2eb315fe6bf071c5ed886ea092eadf9d1b9da7` | Closed at the observed 22:15:55 UTC boundary; 296 files absent from the research branches remain intact |
+| 18 November late continuation | `58482afd6e5d44c392ac7366aed5ec78f7a97da8` | 312 files; final checkpoint closed at 22:19:53 UTC; final commit 22:20:36 UTC |
+| 19 November morning continuation | `393ad2a2350cc0a40926cce1cfc1db86b02f1de3` | 290 further files and 13 commits after the late tip; observed 13:03:56 UTC, committed 13:05:54 UTC; no closeout recorded |
+| 19 November branch integration | [Preservation report](integration-2026-11-19/README.md) | Existing histories and all source versions reconciled; no new mathematical research or experiment execution |
+
+The late branch diverged from main at `5d2ae5fd7aec1f5b8a934a75274aeae9fe74bbe2`; main subsequently added 13 commits and the combined research branch 29. The later branch is not a replacement for those independent main commits. Both recovery tips were already ancestors of main.
+
+---
+
+## Historical chronology
+
 # Chronological map of the preserved research
 
 Use this map to locate the right window; use [CURRENT_STATE](CURRENT_STATE.md) for the latest frontier. An `initial_README.md` or `initial_checkpoint.md` records the state inherited at the start of a window. It need not describe that window's final results.

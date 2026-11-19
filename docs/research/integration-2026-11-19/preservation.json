@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "date": "2026-11-19",
+  "scope": "Exact original path, Git blob, mode, type and source commit; immutable historical manifests remain unchanged",
+  "archives": [
+    {
+      "original_path": "AGENTS.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-integration-main/AGENTS.md",
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "git_blob_sha": "a3d9506c223114ce58b7a9bcd1d7016980de525e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6319,
+      "reason": "Exact main version before integrated navigation/tool update"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-integration-main/README.md",
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "git_blob_sha": "c2632b99f81171a89d19199c787d031a415f3bcd",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4957,
+      "reason": "Exact main version before integrated navigation/tool update"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-integration-main/SUMMARY.md",
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "git_blob_sha": "e8e8d77b813b60c6d237a1fdd6afab3e79325390",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 339399,
+      "reason": "Exact main version before integrated navigation/tool update"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-integration-main/checkpoint.md",
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "git_blob_sha": "fc93d1e17de52b18d78457264c7987b40bae6c82",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 30727,
+      "reason": "Exact main version before integrated navigation/tool update"
+    },
+    {
+      "original_path": "docs/research/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-integration-main/docs/research/README.md",
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "git_blob_sha": "245c401f832a9f969b9d9f6c8ad8cf4f4267430d",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4319,
+      "reason": "Exact main version before integrated navigation/tool update"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-integration-main/docs/research/CURRENT_STATE.md",
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "git_blob_sha": "daeb8c9793feaaf6b7d5f707987a1f8dbcb2974d",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 174775,
+      "reason": "Exact main version before integrated navigation/tool update"
+    },
+    {
+      "original_path": "docs/research/RESULTS.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-integration-main/docs/research/RESULTS.md",
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "git_blob_sha": "1c8dd7c7c93d8be4a186006a33e364362cde412e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 34411,
+      "reason": "Exact main version before integrated navigation/tool update"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-integration-main/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "git_blob_sha": "bb70de09642b3e6c1227a983f0b2a6abf659b01c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 92608,
+      "reason": "Exact main version before integrated navigation/tool update"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-integration-main/docs/research/APPROACHES.md",
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "git_blob_sha": "8fbebd263ad114277977adb642f5c75112455249",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 92684,
+      "reason": "Exact main version before integrated navigation/tool update"
+    },
+    {
+      "original_path": "docs/research/TIMELINE.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-integration-main/docs/research/TIMELINE.md",
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "git_blob_sha": "6e7e42fe5a6c944bc2df26cc7f77b37adb9f1321",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9226,
+      "reason": "Exact main version before integrated navigation/tool update"
+    },
+    {
+      "original_path": "docs/research/PROVENANCE.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-integration-main/docs/research/PROVENANCE.md",
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "git_blob_sha": "c3ddd0b4d289d367adeb141923668942730370ac",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 12428,
+      "reason": "Exact main version before integrated navigation/tool update"
+    },
+    {
+      "original_path": "docs/research/ORGANIZATION.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-integration-main/docs/research/ORGANIZATION.md",
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "git_blob_sha": "2e7f19c5fe1e8801755ca105614ed372289b9acc",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9420,
+      "reason": "Exact main version before integrated navigation/tool update"
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-11-19-before-integration-main/tools/repository_layout.py",
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "git_blob_sha": "bea87caa67f103f1c953893b98897c9df295a926",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 24768,
+      "reason": "Exact main version before integrated navigation/tool update"
+    },
+    {
+      "original_path": "tools/research_index.py",
+      "preserved_path": "docs/research/archive/2026-11-19-before-integration-main/tools/research_index.py",
+      "source_commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+      "git_blob_sha": "e640566eef194152545d4fea070db97e944088f1",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 23373,
+      "reason": "Exact main version before integrated navigation/tool update"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-branch-tips/nov18/README.md",
+      "source_commit": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+      "git_blob_sha": "a9de91fd7f78549d7ae56bc688932f832b804488",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4897,
+      "reason": "Conflicting branch navigation or missing historical catalog version mapping"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-branch-tips/nov18/SUMMARY.md",
+      "source_commit": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+      "git_blob_sha": "8e299ad437f3ccfebcb74d897b6c31ac57dc48ec",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 255837,
+      "reason": "Conflicting branch navigation or missing historical catalog version mapping"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-branch-tips/nov18/checkpoint.md",
+      "source_commit": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+      "git_blob_sha": "efaf21a623a957b72adf81b8019b4b52b785b238",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 55352,
+      "reason": "Conflicting branch navigation or missing historical catalog version mapping"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-branch-tips/nov19/README.md",
+      "source_commit": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+      "git_blob_sha": "42646489442090a822c3659be85d60227d378acd",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5725,
+      "reason": "Conflicting branch navigation or missing historical catalog version mapping"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-branch-tips/nov19/SUMMARY.md",
+      "source_commit": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+      "git_blob_sha": "a958c42b282b50f61a031275c120298a6c625bfd",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 269490,
+      "reason": "Conflicting branch navigation or missing historical catalog version mapping"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-branch-tips/nov19/checkpoint.md",
+      "source_commit": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+      "git_blob_sha": "a06107fa50eccafa315bc6bed90fc05093d633a6",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 14831,
+      "reason": "Conflicting branch navigation or missing historical catalog version mapping"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-06-catalog-navigation/README.md",
+      "source_commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+      "git_blob_sha": "e1cfc8f7844faa02b7773eb01bf044b160e0d53f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7463,
+      "reason": "Conflicting branch navigation or missing historical catalog version mapping"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-06-catalog-navigation/SUMMARY.md",
+      "source_commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+      "git_blob_sha": "37dbf677800ac73558153f7cc1bd45d94a832e42",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 15318,
+      "reason": "Conflicting branch navigation or missing historical catalog version mapping"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-06-catalog-navigation/checkpoint.md",
+      "source_commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+      "git_blob_sha": "6065da244b230b2cde5161d306783035fa17e330",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6626,
+      "reason": "Conflicting branch navigation or missing historical catalog version mapping"
+    },
+    {
+      "original_path": "docs/research/APPROACHES.md",
+      "preserved_path": "docs/research/archive/2026-11-06-catalog-navigation/docs/research/APPROACHES.md",
+      "source_commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+      "git_blob_sha": "f132e2486ab8c96bfea4d1ea1241982233e65159",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 28335,
+      "reason": "Conflicting branch navigation or missing historical catalog version mapping"
+    },
+    {
+      "original_path": "docs/research/CURRENT_STATE.md",
+      "preserved_path": "docs/research/archive/2026-11-06-catalog-navigation/docs/research/CURRENT_STATE.md",
+      "source_commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+      "git_blob_sha": "a27e9fac9920cd7e37f96a957825f84ecfbd6d8f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 33699,
+      "reason": "Conflicting branch navigation or missing historical catalog version mapping"
+    },
+    {
+      "original_path": "docs/research/OPEN_PROBLEMS.md",
+      "preserved_path": "docs/research/archive/2026-11-06-catalog-navigation/docs/research/OPEN_PROBLEMS.md",
+      "source_commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+      "git_blob_sha": "c203eb5d498115ed9c7694e9b00dddbf7ee387fc",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 18969,
+      "reason": "Conflicting branch navigation or missing historical catalog version mapping"
+    },
+    {
+      "original_path": "docs/research/RESULTS.md",
+      "preserved_path": "docs/research/archive/2026-11-06-catalog-navigation/docs/research/RESULTS.md",
+      "source_commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+      "git_blob_sha": "7e04575bbd82cafb7e79c4e3bbd4d58e8a8f7f1e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 29392,
+      "reason": "Conflicting branch navigation or missing historical catalog version mapping"
+    },
+    {
+      "original_path": "research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-branch-tips/shared/research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md",
+      "source_commit": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+      "git_blob_sha": "9ca19429921cd4dc1ce3dce008ca49b3c56e63cb",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9473,
+      "reason": "Conflicting branch navigation or missing historical catalog version mapping"
+    },
+    {
+      "original_path": "research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-branch-tips/shared/research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md",
+      "source_commit": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+      "git_blob_sha": "9ca19429921cd4dc1ce3dce008ca49b3c56e63cb",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9473,
+      "reason": "The morning tip also carries the same inherited afternoon-index version; preserve its provenance at the same exact version destination"
+    }
+  ]
+}

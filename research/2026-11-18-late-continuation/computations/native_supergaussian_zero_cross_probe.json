@@ -1,0 +1,1010 @@
+[
+  {
+    "sigma": 1.25,
+    "p": 5.1,
+    "upper": 1.0,
+    "cap": 1.0,
+    "b": 3.214504923454459,
+    "physical_scale": 0.36171400000368126,
+    "gamma_grid": 3.3892992115537615,
+    "worst_output": [
+      5.696071736871599,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.1,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "b": 3.2139496017112745,
+    "physical_scale": 0.36209517864822843,
+    "gamma_grid": 3.398915576430544,
+    "worst_output": [
+      5.696071736871599,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.1,
+    "upper": 3.0,
+    "cap": 1.0,
+    "b": 4.471471761509517,
+    "physical_scale": 0.4398581409610473,
+    "gamma_grid": 20.267032273867176,
+    "worst_output": [
+      4.5309854743915146e-17,
+      0.7399660828813929
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.1,
+    "upper": 3.0,
+    "cap": 1.00001,
+    "b": 4.475235969547514,
+    "physical_scale": 0.4407405289952485,
+    "gamma_grid": 20.313039710950413,
+    "worst_output": [
+      5.696071736871599,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.1,
+    "upper": 10.0,
+    "cap": 1.0,
+    "b": 5.319450475252188,
+    "physical_scale": 0.49229765641497375,
+    "gamma_grid": 117.42773172577469,
+    "worst_output": [
+      5.696071736871599,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.1,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "b": 5.330303415415683,
+    "physical_scale": 0.4942571484473421,
+    "gamma_grid": 117.9067676918828,
+    "worst_output": [
+      7.256682542450504e-17,
+      1.185106195109135
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 1.0,
+    "cap": 1.0,
+    "b": 3.06933521468519,
+    "physical_scale": 0.30610890314776545,
+    "gamma_grid": 3.0710235658548983,
+    "worst_output": [
+      0.3948976425631874,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "b": 3.068980809593721,
+    "physical_scale": 0.3064418775409459,
+    "gamma_grid": 3.079988814690674,
+    "worst_output": [
+      2.220672636335276,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 3.0,
+    "cap": 1.0,
+    "b": 4.164233475180675,
+    "physical_scale": 0.3639201088767333,
+    "gamma_grid": 17.980767607413245,
+    "worst_output": [
+      4.5309854743915146e-17,
+      0.7399660828813929
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 3.0,
+    "cap": 1.00001,
+    "b": 4.1672416450631244,
+    "physical_scale": 0.3646180271466099,
+    "gamma_grid": 18.020357883100832,
+    "worst_output": [
+      4.5309854743915146e-17,
+      0.7399660828813929
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 10.0,
+    "cap": 1.0,
+    "b": 4.642447654509165,
+    "physical_scale": 0.38535950097319344,
+    "gamma_grid": 105.30761826845881,
+    "worst_output": [
+      3.039822165905867,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 5.5,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "b": 4.649849226498795,
+    "physical_scale": 0.38675192221333365,
+    "gamma_grid": 105.69867916102652,
+    "worst_output": [
+      3.039822165905867,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 6.5,
+    "upper": 1.0,
+    "cap": 1.0,
+    "b": 2.9495650819226573,
+    "physical_scale": 0.24334768805408713,
+    "gamma_grid": 2.993339823187096,
+    "worst_output": [
+      1.185106195109135,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 6.5,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "b": 2.949387000716031,
+    "physical_scale": 0.24362198009032854,
+    "gamma_grid": 3.0023638478062042,
+    "worst_output": [
+      1.185106195109135,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 6.5,
+    "upper": 3.0,
+    "cap": 1.0,
+    "b": 4.275689935261044,
+    "physical_scale": 0.29473444868271237,
+    "gamma_grid": 15.795653821993858,
+    "worst_output": [
+      1.622261661579374,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 6.5,
+    "upper": 3.0,
+    "cap": 1.00001,
+    "b": 4.278979185939613,
+    "physical_scale": 0.2953114245741161,
+    "gamma_grid": 15.831774490879353,
+    "worst_output": [
+      3.872673214540388e-17,
+      0.632455532033676
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 6.5,
+    "upper": 10.0,
+    "cap": 1.0,
+    "b": 4.6989909667481635,
+    "physical_scale": 0.30021578389728626,
+    "gamma_grid": 92.53365965569475,
+    "worst_output": [
+      1.8980284720849452,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.25,
+    "p": 6.5,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "b": 4.706545099789709,
+    "physical_scale": 0.3012930689308876,
+    "gamma_grid": 92.87605695767236,
+    "worst_output": [
+      7.256682542450504e-17,
+      1.185106195109135
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 1.0,
+    "cap": 1.0,
+    "b": 2.4873920238375375,
+    "physical_scale": 0.2132734178868874,
+    "gamma_grid": 1.3233042640626034,
+    "worst_output": [
+      8.490239524642141e-17,
+      1.3865613384289048
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "b": 2.487047786805101,
+    "physical_scale": 0.21570868729228868,
+    "gamma_grid": 1.3763632983019927,
+    "worst_output": [
+      8.490239524642141e-17,
+      1.3865613384289048
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 3.0,
+    "cap": 1.0,
+    "b": 3.1074331668429678,
+    "physical_scale": 0.23709873423545463,
+    "gamma_grid": 8.763589796795934,
+    "worst_output": [
+      4.1611350764343396,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 3.0,
+    "cap": 1.00001,
+    "b": 3.1234390625704185,
+    "physical_scale": 0.24200034403715798,
+    "gamma_grid": 8.993043259926637,
+    "worst_output": [
+      6.20235051897732e-17,
+      1.0129207087783414
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 10.0,
+    "cap": 1.0,
+    "b": 3.606544288352776,
+    "physical_scale": 0.25401859210076916,
+    "gamma_grid": 45.43789811996686,
+    "worst_output": [
+      6.664341882489634,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "b": 3.6718777700103393,
+    "physical_scale": 0.26705126427703774,
+    "gamma_grid": 47.88923818886202,
+    "worst_output": [
+      9.933487756163235e-17,
+      1.622261661579374
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 1.0,
+    "cap": 1.0,
+    "b": 2.4772231600365267,
+    "physical_scale": 0.18117754599662342,
+    "gamma_grid": 1.4852904411793568,
+    "worst_output": [
+      0.7399660828813929,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "b": 2.4779934511333614,
+    "physical_scale": 0.18338092203796375,
+    "gamma_grid": 1.539097376294938,
+    "worst_output": [
+      0.632455532033676,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 3.0,
+    "cap": 1.0,
+    "b": 3.2430087639758307,
+    "physical_scale": 0.18857234032733344,
+    "gamma_grid": 7.4055365282358725,
+    "worst_output": [
+      1.8980284720849452,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 3.0,
+    "cap": 1.00001,
+    "b": 3.262176972225506,
+    "physical_scale": 0.19254517933842405,
+    "gamma_grid": 7.61075370663107,
+    "worst_output": [
+      1.8980284720849452,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "cap": 1.0,
+    "b": 3.7497545755994577,
+    "physical_scale": 0.18805946067320237,
+    "gamma_grid": 37.883449046266975,
+    "worst_output": [
+      8.490239524642141e-17,
+      1.3865613384289048
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "b": 3.821342962213854,
+    "physical_scale": 0.19756281442740414,
+    "gamma_grid": 39.916084328060926,
+    "worst_output": [
+      3.039822165905867,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 1.0,
+    "cap": 1.0,
+    "b": 2.536485191682849,
+    "physical_scale": 0.14926216234495102,
+    "gamma_grid": 1.8208486914893172,
+    "worst_output": [
+      0.632455532033676,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "b": 2.5386738605704635,
+    "physical_scale": 0.1512697741265387,
+    "gamma_grid": 1.8818685081142428,
+    "worst_output": [
+      0.632455532033676,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 3.0,
+    "cap": 1.0,
+    "b": 3.375299619841281,
+    "physical_scale": 0.13758158725272826,
+    "gamma_grid": 6.68549549039291,
+    "worst_output": [
+      1.185106195109135,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 3.0,
+    "cap": 1.00001,
+    "b": 3.3985556817575917,
+    "physical_scale": 0.14065183794127714,
+    "gamma_grid": 6.886795002238822,
+    "worst_output": [
+      1.185106195109135,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 10.0,
+    "cap": 1.0,
+    "b": 3.9489742872825175,
+    "physical_scale": 0.1228206548862961,
+    "gamma_grid": 32.379273197628834,
+    "worst_output": [
+      1.622261661579374,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "b": 4.154444898519298,
+    "physical_scale": 0.13198485941349208,
+    "gamma_grid": 34.16625773731225,
+    "worst_output": [
+      1.8980284720849452,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 1.0,
+    "cap": 1.0,
+    "b": 2.2159376850930497,
+    "physical_scale": 0.11475941319231224,
+    "gamma_grid": 0.5494412405392222,
+    "worst_output": [
+      0.7399660828813929,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "b": 2.193655721478817,
+    "physical_scale": 0.12711679931090974,
+    "gamma_grid": 1.0549075259234042,
+    "worst_output": [
+      0.8657522562166116,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 3.0,
+    "cap": 1.0,
+    "b": 2.5494363633237405,
+    "physical_scale": 0.10928947782436113,
+    "gamma_grid": 4.956993246223395,
+    "worst_output": [
+      4.1611350764343396,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 3.0,
+    "cap": 1.00001,
+    "b": 2.5906006326735733,
+    "physical_scale": 0.14706468231830877,
+    "gamma_grid": 7.616375387708205,
+    "worst_output": [
+      4.1611350764343396,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 10.0,
+    "cap": 1.0,
+    "b": 2.6682080240427704,
+    "physical_scale": 0.1070152184556969,
+    "gamma_grid": 23.915964533155325,
+    "worst_output": [
+      7.797207405098145,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "b": 2.76364329547825,
+    "physical_scale": 0.29742423594227263,
+    "gamma_grid": 80.86906609147809,
+    "worst_output": [
+      1.861354242726897e-16,
+      3.039822165905867
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 1.0,
+    "cap": 1.0,
+    "b": 2.2514251996667523,
+    "physical_scale": 0.09647048124123175,
+    "gamma_grid": 0.7791059715901641,
+    "worst_output": [
+      9.933487756163235e-17,
+      1.622261661579374
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "b": 2.2594826942857913,
+    "physical_scale": 0.11341492817595941,
+    "gamma_grid": 1.3625975283343814,
+    "worst_output": [
+      0.7399660828813929,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 3.0,
+    "cap": 1.0,
+    "b": 2.7620502417207824,
+    "physical_scale": 0.08125276476600456,
+    "gamma_grid": 4.053643543245871,
+    "worst_output": [
+      1.622261661579374,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 3.0,
+    "cap": 1.00001,
+    "b": 2.83050751664566,
+    "physical_scale": 0.10935113971909712,
+    "gamma_grid": 6.480653972738052,
+    "worst_output": [
+      7.256682542450504e-17,
+      1.185106195109135
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "cap": 1.0,
+    "b": 3.1078787942101713,
+    "physical_scale": 0.07253678209615874,
+    "gamma_grid": 18.878770501992797,
+    "worst_output": [
+      8.490239524642141e-17,
+      1.3865613384289048
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "b": 3.228363908643207,
+    "physical_scale": 0.18494964478830694,
+    "gamma_grid": 64.70677791158502,
+    "worst_output": [
+      4.1611350764343396,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 1.0,
+    "cap": 1.0,
+    "b": 2.3395551595001245,
+    "physical_scale": 0.07328727544195421,
+    "gamma_grid": 1.2078463883446637,
+    "worst_output": [
+      0.5405653167810325,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "b": 2.3058753685426114,
+    "physical_scale": 0.07890825665602154,
+    "gamma_grid": 1.9451153605226574,
+    "worst_output": [
+      9.933487756163235e-17,
+      1.622261661579374
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 3.0,
+    "cap": 1.0,
+    "b": 3.0591723230012433,
+    "physical_scale": 0.057604247861894047,
+    "gamma_grid": 3.9624084651673255,
+    "worst_output": [
+      4.5309854743915146e-17,
+      0.7399660828813929
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 3.0,
+    "cap": 1.00001,
+    "b": 2.888945495919851,
+    "physical_scale": 0.0716899422165198,
+    "gamma_grid": 6.6567988017226245,
+    "worst_output": [
+      7.256682542450504e-17,
+      1.185106195109135
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 10.0,
+    "cap": 1.0,
+    "b": 3.66921260642391,
+    "physical_scale": 0.04505548280686496,
+    "gamma_grid": 16.512149398191973,
+    "worst_output": [
+      7.256682542450504e-17,
+      1.185106195109135
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "b": 3.46968216856395,
+    "physical_scale": 0.09471580883418042,
+    "gamma_grid": 58.91965939901955,
+    "worst_output": [
+      1.8980284720849452,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 1.0,
+    "cap": 1.0,
+    "b": 2.085750445894874,
+    "physical_scale": 0.046633147317874456,
+    "gamma_grid": 0.2438698387224898,
+    "worst_output": [
+      0.7399660828813929,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "b": 2.0986584148595884,
+    "physical_scale": 0.14460200459982306,
+    "gamma_grid": 5.683861153312076,
+    "worst_output": [
+      -0.40644220673752024,
+      2.5661750984168865
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 3.0,
+    "cap": 1.0,
+    "b": 2.2697678132035417,
+    "physical_scale": 0.04187443760448548,
+    "gamma_grid": 3.7675109362765373,
+    "worst_output": [
+      6.20235051897732e-17,
+      1.0129207087783414
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 3.0,
+    "cap": 1.00001,
+    "b": 2.052641578947368,
+    "physical_scale": 0.0,
+    "gamma_grid": 3415.844382632486,
+    "worst_output": [
+      20.0,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 10.0,
+    "cap": 1.0,
+    "b": 2.336675058602584,
+    "physical_scale": 0.03999485082759111,
+    "gamma_grid": 17.643279357317503,
+    "worst_output": [
+      1.359769818021055e-16,
+      2.220672636335276
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "b": 2.052641578947368,
+    "physical_scale": 0.0,
+    "gamma_grid": 3415.844382632486,
+    "worst_output": [
+      20.0,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 1.0,
+    "cap": 1.0,
+    "b": 2.1497378745415006,
+    "physical_scale": 0.03960548262717,
+    "gamma_grid": 0.4966019537390975,
+    "worst_output": [
+      9.933487756163235e-17,
+      1.622261661579374
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "b": 2.1287268364451575,
+    "physical_scale": 0.10701034085017075,
+    "gamma_grid": 7.223740514064884,
+    "worst_output": [
+      1.185106195109135,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 3.0,
+    "cap": 1.0,
+    "b": 2.5401285660866866,
+    "physical_scale": 0.030336750413336874,
+    "gamma_grid": 3.047998686615695,
+    "worst_output": [
+      1.622261661579374,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 3.0,
+    "cap": 1.00001,
+    "b": 2.052641578947368,
+    "physical_scale": 0.0,
+    "gamma_grid": 13382.462194044596,
+    "worst_output": [
+      20.0,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 10.0,
+    "cap": 1.0,
+    "b": 2.7817301972594013,
+    "physical_scale": 0.025140274480434523,
+    "gamma_grid": 13.554820439510552,
+    "worst_output": [
+      8.490239524642141e-17,
+      1.3865613384289048
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "b": 2.052641578947368,
+    "physical_scale": 0.0,
+    "gamma_grid": 13382.462194044596,
+    "worst_output": [
+      20.0,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 1.0,
+    "cap": 1.0,
+    "b": 2.2554429004228767,
+    "physical_scale": 0.028706003747759543,
+    "gamma_grid": 0.9707136362410843,
+    "worst_output": [
+      8.490239524642141e-17,
+      1.3865613384289048
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 1.0,
+    "cap": 1.00001,
+    "b": 2.2131000126881806,
+    "physical_scale": 0.06567242955121766,
+    "gamma_grid": 10.389764957308685,
+    "worst_output": [
+      1.0129207087783414,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 3.0,
+    "cap": 1.0,
+    "b": 2.8816134949149457,
+    "physical_scale": 0.020731747599680782,
+    "gamma_grid": 3.067989935827363,
+    "worst_output": [
+      5.301203647151363e-17,
+      0.8657522562166116
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 3.0,
+    "cap": 1.00001,
+    "b": 2.052641578947368,
+    "physical_scale": 0.0,
+    "gamma_grid": 370670.40552203666,
+    "worst_output": [
+      20.0,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 10.0,
+    "cap": 1.0,
+    "b": 3.0541456943267566,
+    "physical_scale": 0.013714592631849164,
+    "gamma_grid": 12.123554290960051,
+    "worst_output": [
+      7.256682542450504e-17,
+      1.185106195109135
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 10.0,
+    "cap": 1.00001,
+    "b": 2.052641578947368,
+    "physical_scale": 0.0,
+    "gamma_grid": 370670.40552203666,
+    "worst_output": [
+      20.0,
+      0.0
+    ],
+    "note": "grid diagnostic; no certificate of an upper bound or all-profile impossibility"
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 3.0,
+    "n": 2,
+    "b": 3.313774211598628,
+    "physical_scale": 0.2462389645573911,
+    "gamma_grid": 8.767723964720023,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 3.0,
+    "n": 4,
+    "b": 3.136700104228866,
+    "physical_scale": 0.20176657890390742,
+    "gamma_grid": 6.762799592950326,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 3.0,
+    "n": 16,
+    "b": 3.000367367945455,
+    "physical_scale": 0.16752644004199113,
+    "gamma_grid": 5.219170037479038,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 3.0,
+    "n": 64,
+    "b": 2.9812379922002434,
+    "physical_scale": 0.16272207316934056,
+    "gamma_grid": 5.002577379083038,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 3.0,
+    "n": "infinity",
+    "b": 2.9754414508116924,
+    "physical_scale": 0.16126626448044104,
+    "gamma_grid": 4.936945947844986,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 10.0,
+    "n": 2,
+    "b": 3.365458676723959,
+    "physical_scale": 0.2434967250467929,
+    "gamma_grid": 45.608316311664076,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 10.0,
+    "n": 4,
+    "b": 3.5919951350324233,
+    "physical_scale": 0.2143080214525311,
+    "gamma_grid": 36.24211634602935,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 10.0,
+    "n": 16,
+    "b": 3.3332744785781796,
+    "physical_scale": 0.17025654398752696,
+    "gamma_grid": 28.31284920644521,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 10.0,
+    "n": 64,
+    "b": 3.6391832356212817,
+    "physical_scale": 0.16442596567824116,
+    "gamma_grid": 25.11979927605564,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.1,
+    "upper": 10.0,
+    "n": "infinity",
+    "b": 3.5809932828605526,
+    "physical_scale": 0.15709898333617386,
+    "gamma_grid": 23.896460753859913,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 3.0,
+    "n": 2,
+    "b": 3.229994404865915,
+    "physical_scale": 0.18824784066458822,
+    "gamma_grid": 7.410195201586707,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 3.0,
+    "n": 4,
+    "b": 3.323676611102343,
+    "physical_scale": 0.1660796673821532,
+    "gamma_grid": 5.867566608680435,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 3.0,
+    "n": 16,
+    "b": 3.0119158337471696,
+    "physical_scale": 0.14246374072797036,
+    "gamma_grid": 5.040453893515579,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 3.0,
+    "n": 64,
+    "b": 3.002400134439379,
+    "physical_scale": 0.14046598493821205,
+    "gamma_grid": 4.9370519608581205,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 3.0,
+    "n": "infinity",
+    "b": 2.9993412168208216,
+    "physical_scale": 0.1398237861690828,
+    "gamma_grid": 4.903812365598963,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "n": 2,
+    "b": 3.5271281600580076,
+    "physical_scale": 0.18044897068203775,
+    "gamma_grid": 37.93692647788659,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "n": 4,
+    "b": 3.8230400464442833,
+    "physical_scale": 0.16317535229088645,
+    "gamma_grid": 30.408599040881544,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "n": 16,
+    "b": 3.538495608008179,
+    "physical_scale": 0.132007714677666,
+    "gamma_grid": 24.154660142211885,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "n": 64,
+    "b": 3.4542636308595753,
+    "physical_scale": 0.12278134654465381,
+    "gamma_grid": 22.303344258841378,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 3.5,
+    "upper": 10.0,
+    "n": "infinity",
+    "b": 3.4298860765086503,
+    "physical_scale": 0.12011114577010297,
+    "gamma_grid": 21.767555415989268,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 3.0,
+    "n": 2,
+    "b": 3.392557113308824,
+    "physical_scale": 0.1378001879196566,
+    "gamma_grid": 6.649671835471175,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 3.0,
+    "n": 4,
+    "b": 3.2666548580231742,
+    "physical_scale": 0.12142087812142625,
+    "gamma_grid": 5.5819271044934515,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 3.0,
+    "n": 16,
+    "b": 3.2114069320226863,
+    "physical_scale": 0.11423337465996257,
+    "gamma_grid": 5.113383616129176,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 3.0,
+    "n": 64,
+    "b": 3.205209253507765,
+    "physical_scale": 0.11342708492197957,
+    "gamma_grid": 5.060822694455555,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 3.0,
+    "n": "infinity",
+    "b": 3.2032367133993445,
+    "physical_scale": 0.1131704664408257,
+    "gamma_grid": 5.044094087786601,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 10.0,
+    "n": 2,
+    "b": 4.2122836085863815,
+    "physical_scale": 0.12969098883123703,
+    "gamma_grid": 32.41340931654099,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 10.0,
+    "n": 4,
+    "b": 3.866202296646538,
+    "physical_scale": 0.10580338086596217,
+    "gamma_grid": 26.01345374545217,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 10.0,
+    "n": 16,
+    "b": 3.636517012330865,
+    "physical_scale": 0.08994978855156646,
+    "gamma_grid": 21.76596749225418,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 10.0,
+    "n": 64,
+    "b": 3.585018149406762,
+    "physical_scale": 0.08639517694514072,
+    "gamma_grid": 20.81361778914988,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.5,
+    "p": 4.5,
+    "upper": 10.0,
+    "n": "infinity",
+    "b": 3.5676437474069913,
+    "physical_scale": 0.08519594170971216,
+    "gamma_grid": 20.492319305133226,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 3.0,
+    "n": 2,
+    "b": 2.533916799646743,
+    "physical_scale": 0.10889997021031379,
+    "gamma_grid": 4.955128941310392,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 3.0,
+    "n": 4,
+    "b": 2.5037583021627876,
+    "physical_scale": 0.10050161098156428,
+    "gamma_grid": 4.407732676459455,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 3.0,
+    "n": 16,
+    "b": 2.478325458444743,
+    "physical_scale": 0.0934192237417351,
+    "gamma_grid": 3.946110088556927,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 3.0,
+    "n": 64,
+    "b": 2.4745307533996015,
+    "physical_scale": 0.09159900801714069,
+    "gamma_grid": 3.82332085687536,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 3.0,
+    "n": "infinity",
+    "b": 2.4697898962656835,
+    "physical_scale": 0.09104229108992752,
+    "gamma_grid": 3.7911841059974223,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 10.0,
+    "n": 2,
+    "b": 2.740893137058124,
+    "physical_scale": 0.10867836574570182,
+    "gamma_grid": 23.871478144970244,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 10.0,
+    "n": 4,
+    "b": 2.691659082792416,
+    "physical_scale": 0.09973128461928689,
+    "gamma_grid": 21.729815757310025,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 10.0,
+    "n": 16,
+    "b": 2.645539416891921,
+    "physical_scale": 0.09135016714909133,
+    "gamma_grid": 19.723628063371887,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 10.0,
+    "n": 64,
+    "b": 2.627418177907327,
+    "physical_scale": 0.08805707667087659,
+    "gamma_grid": 18.935361150765885,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.4333333333333336,
+    "upper": 10.0,
+    "n": "infinity",
+    "b": 2.6195544762639185,
+    "physical_scale": 0.08662804187764607,
+    "gamma_grid": 18.593293159643743,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 3.0,
+    "n": 2,
+    "b": 2.7555080011809325,
+    "physical_scale": 0.08124257193619454,
+    "gamma_grid": 4.061050301644738,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 3.0,
+    "n": 4,
+    "b": 2.7170909728014796,
+    "physical_scale": 0.07614815617020364,
+    "gamma_grid": 3.6720266267069164,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 3.0,
+    "n": 16,
+    "b": 2.6993870521573737,
+    "physical_scale": 0.07380046983802963,
+    "gamma_grid": 3.492750806574481,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 3.0,
+    "n": 64,
+    "b": 2.6954400822634526,
+    "physical_scale": 0.07327706897899192,
+    "gamma_grid": 3.4527824696735654,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 3.0,
+    "n": "infinity",
+    "b": 2.6941617243585805,
+    "physical_scale": 0.07310754814565638,
+    "gamma_grid": 3.4398373900821113,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "n": 2,
+    "b": 2.9830339816322247,
+    "physical_scale": 0.07060768205863577,
+    "gamma_grid": 18.865392138387165,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "n": 4,
+    "b": 2.9175216486027935,
+    "physical_scale": 0.06510208636975026,
+    "gamma_grid": 17.227285302111206,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "n": 16,
+    "b": 2.9547404396810717,
+    "physical_scale": 0.06160424708641618,
+    "gamma_grid": 15.797036821747492,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "n": 64,
+    "b": 2.845663996323407,
+    "physical_scale": 0.059063235937953054,
+    "gamma_grid": 15.43051657179103,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 2.8333333333333335,
+    "upper": 10.0,
+    "n": "infinity",
+    "b": 2.8408111298386878,
+    "physical_scale": 0.058655405540812326,
+    "gamma_grid": 15.309172797320622,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 3.0,
+    "n": 2,
+    "b": 3.0730655971174072,
+    "physical_scale": 0.057743151925444984,
+    "gamma_grid": 3.950448492302835,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 3.0,
+    "n": 4,
+    "b": 3.028461360194698,
+    "physical_scale": 0.054974321759098284,
+    "gamma_grid": 3.658269629652858,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 3.0,
+    "n": 16,
+    "b": 2.892663480017789,
+    "physical_scale": 0.051946905335313556,
+    "gamma_grid": 3.546250841206133,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 3.0,
+    "n": 64,
+    "b": 2.849243267710636,
+    "physical_scale": 0.05108985841642907,
+    "gamma_grid": 3.526401247463978,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 3.0,
+    "n": "infinity",
+    "b": 2.835412766108942,
+    "physical_scale": 0.05081741565711696,
+    "gamma_grid": 3.5201577289736337,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 10.0,
+    "n": 2,
+    "b": 3.131109669176971,
+    "physical_scale": 0.03969698233001373,
+    "gamma_grid": 16.592409030972433,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 10.0,
+    "n": 4,
+    "b": 3.511098248501452,
+    "physical_scale": 0.04125705718360955,
+    "gamma_grid": 15.02092068237436,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 10.0,
+    "n": 16,
+    "b": 3.441667663335161,
+    "physical_scale": 0.03916349223319225,
+    "gamma_grid": 14.149954934339144,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 10.0,
+    "n": 64,
+    "b": 3.424366893876745,
+    "physical_scale": 0.03864181602282128,
+    "gamma_grid": 13.9329269836623,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.75,
+    "p": 3.8333333333333335,
+    "upper": 10.0,
+    "n": "infinity",
+    "b": 3.4186029259649944,
+    "physical_scale": 0.038468013063124626,
+    "gamma_grid": 13.860621405193019,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 3.0,
+    "n": 2,
+    "b": 2.2621661521154257,
+    "physical_scale": 0.04178573344719264,
+    "gamma_grid": 3.7651058310679275,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 3.0,
+    "n": 4,
+    "b": 2.256249157493764,
+    "physical_scale": 0.04060575652820024,
+    "gamma_grid": 3.600820193405203,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 3.0,
+    "n": 16,
+    "b": 2.251151727124554,
+    "physical_scale": 0.039589218476970965,
+    "gamma_grid": 3.45928979627063,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 3.0,
+    "n": 64,
+    "b": 2.249616263283897,
+    "physical_scale": 0.039283013721386054,
+    "gamma_grid": 3.4166575695576005,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 3.0,
+    "n": "infinity",
+    "b": 2.2490688423361167,
+    "physical_scale": 0.03917384612454746,
+    "gamma_grid": 3.4014584008534787,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 10.0,
+    "n": 2,
+    "b": 2.372398941920799,
+    "physical_scale": 0.04031571753304861,
+    "gamma_grid": 17.624362123103133,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 10.0,
+    "n": 4,
+    "b": 2.36276397670665,
+    "physical_scale": 0.03910095773892085,
+    "gamma_grid": 17.031471253705558,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 10.0,
+    "n": 16,
+    "b": 2.3535495359164536,
+    "physical_scale": 0.03793921693877105,
+    "gamma_grid": 16.464457498109528,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 10.0,
+    "n": 64,
+    "b": 2.350034128348965,
+    "physical_scale": 0.03749600041665155,
+    "gamma_grid": 16.248135694901116,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.2111111111111112,
+    "upper": 10.0,
+    "n": "infinity",
+    "b": 2.3484888045911534,
+    "physical_scale": 0.0373011686629111,
+    "gamma_grid": 16.153043670601463,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 3.0,
+    "n": 2,
+    "b": 2.5328498241216817,
+    "physical_scale": 0.030179232973252538,
+    "gamma_grid": 3.0267323384113,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 3.0,
+    "n": 4,
+    "b": 2.4237474161777683,
+    "physical_scale": 0.028716518767723184,
+    "gamma_grid": 2.929205035539673,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 3.0,
+    "n": 16,
+    "b": 2.51895593134933,
+    "physical_scale": 0.02930607367308893,
+    "gamma_grid": 2.8797738704049074,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 3.0,
+    "n": 64,
+    "b": 2.517905709049903,
+    "physical_scale": 0.0292400726334229,
+    "gamma_grid": 2.868665460204923,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 3.0,
+    "n": "infinity",
+    "b": 2.517566090451449,
+    "physical_scale": 0.02921872936105081,
+    "gamma_grid": 2.865073246722849,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 10.0,
+    "n": 2,
+    "b": 2.6951512802284756,
+    "physical_scale": 0.02464004801217175,
+    "gamma_grid": 13.563798321351545,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 10.0,
+    "n": 4,
+    "b": 2.6764475910958248,
+    "physical_scale": 0.023922778491386083,
+    "gamma_grid": 13.109205489980548,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 10.0,
+    "n": 16,
+    "b": 2.660411981998389,
+    "physical_scale": 0.023307827420971556,
+    "gamma_grid": 12.719460296363296,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 10.0,
+    "n": 64,
+    "b": 2.655951033114823,
+    "physical_scale": 0.023136754075746887,
+    "gamma_grid": 12.611037013170384,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 2.611111111111111,
+    "upper": 10.0,
+    "n": "infinity",
+    "b": 2.6546682494527096,
+    "physical_scale": 0.02308756048532362,
+    "gamma_grid": 12.579858979101235,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 3.0,
+    "n": 2,
+    "b": 2.819411461252871,
+    "physical_scale": 0.02027464015926125,
+    "gamma_grid": 3.0483593031693967,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 3.0,
+    "n": 4,
+    "b": 2.75449735048242,
+    "physical_scale": 0.019606895021070377,
+    "gamma_grid": 2.9640670334407444,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 3.0,
+    "n": 16,
+    "b": 2.698368481766655,
+    "physical_scale": 0.019161639514083756,
+    "gamma_grid": 2.9349694165510556,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 3.0,
+    "n": 64,
+    "b": 2.697954532917107,
+    "physical_scale": 0.01914935596857522,
+    "gamma_grid": 2.931772121050237,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 3.0,
+    "n": "infinity",
+    "b": 2.6978231732765092,
+    "physical_scale": 0.019145457993922015,
+    "gamma_grid": 2.9307575135973405,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 10.0,
+    "n": 2,
+    "b": 3.3733045989498245,
+    "physical_scale": 0.014949923968322162,
+    "gamma_grid": 12.152582638231738,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 10.0,
+    "n": 4,
+    "b": 3.3266728422985263,
+    "physical_scale": 0.014422055823908254,
+    "gamma_grid": 11.65100951413337,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 10.0,
+    "n": 16,
+    "b": 3.303533887647995,
+    "physical_scale": 0.014160124515028143,
+    "gamma_grid": 11.402125950530497,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 10.0,
+    "n": 64,
+    "b": 3.297809080724273,
+    "physical_scale": 0.014095320110798837,
+    "gamma_grid": 11.340549687919086,
+    "note": "optimistic exact cap; grid only"
+  },
+  {
+    "sigma": 1.9,
+    "p": 3.611111111111111,
+    "upper": 10.0,
+    "n": "infinity",
+    "b": 3.2959054805617716,
+    "physical_scale": 0.014073771493340582,
+    "gamma_grid": 11.320074484986474,
+    "note": "optimistic exact cap; grid only"
+  }
+]

@@ -1,3 +1,22 @@
+# Current approach ledger — 19 November 2026
+
+This update records three distinct research histories. Use the [integrated frontier](integration-2026-11-19/RESEARCH_FRONTIER.md) for exact statements, source/audit hashes and reopening conditions; earlier detailed attempt records are retained below.
+
+| Approach | Surviving advance | Boundary and next test |
+|---|---|---|
+| Afternoon actual Gaussian/entropy current | CFR30 pays immutable-color to clipped-field replacement for true seeded Shannon tests | Pay the remaining signed field/row covariance and complete native-minus-copy current on the original common law |
+| Afternoon individual-row decomposition | SFI30 v3/VHC30 v4 give a corrected exact-selector, actual-future intrinsic budget obstruction | Keep the two original anchors/complementary populations in any proposed repair; one near-constant height does not refute the target |
+| Late compatible envelopes and capping | RAP/LAP full stable source laws; CCB/CCR original receiver/curvature accounting; UFP/CCF31 conditional retention | Prove safe-contact survival, simultaneous common mass and actual-history or receipt-time comparison on the instantiated law |
+| Morning forecast communication | Scalar forecast proper classes and an optimized polynomial lower source margin | Bound the same-history original source defect by `o(T^P)` at the recorded order of limits |
+| Morning posterior law and causal observer | Source-preserving posterior identities and conditional capacities | Establish same-law spatial communication or the predictor criterion, retaining the full filtration product correction |
+| Numerical probes | Preserved finite-grid/finite-state outputs and matching limitations | Resolve discretization, low-rate layers and continuum scope before drawing any analytic consequence |
+
+The older NEX31 v1 receiving identity is withdrawn; BTR31 remains independently unaudited. RAP's audit explicitly extends to v2 even though its opening names v1. Morning's stale README and milestone wording are retained as provenance. No previous experiment or publication script was executed during integration.
+
+---
+
+## Earlier route decisions
+
 # Third-milestone route decisions — 17 November evening
 
 ## Tenth milestone: a full rough-row current with an explicit Brier loss

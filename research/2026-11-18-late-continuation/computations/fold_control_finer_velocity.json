@@ -1,0 +1,249 @@
+{
+  "scope": "A finite-grid fold-control history diagnostic, not a PDE certificate.\n\nThe x and v grids are periodic. Velocity-tail weights include every periodic\nalias, but the unresolved small core uses a nearest-neighbor Hessian proxy.\nTransport uses positive linear interpolation. The control chooses the lower\nrate for a paired increment pointing toward the middle of [0,1], and the\nupper rate for an increment pointing toward the nearer endpoint. This is a\ngenuine finite-state explicit convex update, not an asserted approximation\ntheorem for the unrestricted kinetic PDE. Periodic v transport is artificial.\n",
+  "runs": [
+    {
+      "nx": 512,
+      "nv": 256,
+      "sigma": 1.0,
+      "lower": 0.01,
+      "upper": 1.0,
+      "horizon": 2.0,
+      "mode": 4,
+      "velocity_period": 8.0,
+      "time_steps": 536,
+      "dt": 0.0037313432835820895,
+      "cfl": 0.5970089313994155,
+      "velocity_resolution_in_kinetic_units": 0.11077836568159474,
+      "checks": {
+        "range_violation": 0.0,
+        "half_wave_complement_error": 0.0002882517997191414,
+        "minimum_weight": 0.0024096016272019366,
+        "tail_aliases": "all, via Hurwitz difference"
+      },
+      "records": [
+        {
+          "time": 0.0,
+          "global_min": 0.010000000000000009,
+          "global_max": 0.99,
+          "interior_oscillation": 0.98,
+          "interior_rms": 0.3464823227814083,
+          "advection_only_interior_rms": 0.3464823227814083,
+          "center_velocity_oscillation": 0.98,
+          "mean": 0.5,
+          "maximum_x_slope_discrete": 6.15504906763141
+        },
+        {
+          "time": 0.25,
+          "global_min": 0.016396339904162095,
+          "global_max": 0.9836036601250449,
+          "interior_oscillation": 0.967192701374701,
+          "interior_rms": 0.33805592888697056,
+          "advection_only_interior_rms": 0.34173520052241724,
+          "center_velocity_oscillation": 0.967192701374701,
+          "mean": 0.5,
+          "maximum_x_slope_discrete": 7.4678690753598005
+        },
+        {
+          "time": 0.5,
+          "global_min": 0.03489593942744627,
+          "global_max": 0.9651040605594414,
+          "interior_oscillation": 0.9299594817368767,
+          "interior_rms": 0.3215110343045449,
+          "advection_only_interior_rms": 0.3370752862954258,
+          "center_velocity_oscillation": 0.9299594817368767,
+          "mean": 0.5,
+          "maximum_x_slope_discrete": 7.6119176185591755
+        },
+        {
+          "time": 0.75,
+          "global_min": 0.06405431360259048,
+          "global_max": 0.9359456863044839,
+          "interior_oscillation": 0.8711037930446653,
+          "interior_rms": 0.29805597870621975,
+          "advection_only_interior_rms": 0.33250094505804983,
+          "center_velocity_oscillation": 0.8711037930446653,
+          "mean": 0.5,
+          "maximum_x_slope_discrete": 7.35241740193338
+        },
+        {
+          "time": 1.0,
+          "global_min": 0.08907648280283549,
+          "global_max": 0.910923517190727,
+          "interior_oscillation": 0.7947469531269816,
+          "interior_rms": 0.2693193358119415,
+          "advection_only_interior_rms": 0.32801057182646093,
+          "center_velocity_oscillation": 0.7947469531269816,
+          "mean": 0.5,
+          "maximum_x_slope_discrete": 6.871487230895099
+        },
+        {
+          "time": 1.25,
+          "global_min": 0.11251198687781076,
+          "global_max": 0.8874880131370074,
+          "interior_oscillation": 0.7061293854870623,
+          "interior_rms": 0.23707885449771404,
+          "advection_only_interior_rms": 0.3236025911086035,
+          "center_velocity_oscillation": 0.7061293854870623,
+          "mean": 0.5,
+          "maximum_x_slope_discrete": 6.2365592688258715
+        },
+        {
+          "time": 1.5,
+          "global_min": 0.13651257759027516,
+          "global_max": 0.8634874224137397,
+          "interior_oscillation": 0.6110089557941925,
+          "interior_rms": 0.20322582190805905,
+          "advection_only_interior_rms": 0.31927545634887566,
+          "center_velocity_oscillation": 0.6110089557941925,
+          "mean": 0.5,
+          "maximum_x_slope_discrete": 5.463771156234245
+        },
+        {
+          "time": 1.75,
+          "global_min": 0.1603897852506655,
+          "global_max": 0.8396102147635435,
+          "interior_oscillation": 0.5148541367707817,
+          "interior_rms": 0.1695731677488556,
+          "advection_only_interior_rms": 0.3150276493840558,
+          "center_velocity_oscillation": 0.5148541367707817,
+          "mean": 0.5,
+          "maximum_x_slope_discrete": 4.66769557094328
+        },
+        {
+          "time": 2.0,
+          "global_min": 0.1848309092388625,
+          "global_max": 0.8151690907705204,
+          "interior_oscillation": 0.4228557557609202,
+          "interior_rms": 0.13785058067496544,
+          "advection_only_interior_rms": 0.31085767991025953,
+          "center_velocity_oscillation": 0.4228557557609202,
+          "mean": 0.5000000000000002,
+          "maximum_x_slope_discrete": 8.298628320989167
+        }
+      ],
+      "elapsed_seconds": 32.27477303299929
+    },
+    {
+      "nx": 512,
+      "nv": 256,
+      "sigma": 1.0,
+      "lower": 0.001,
+      "upper": 1.0,
+      "horizon": 2.0,
+      "mode": 4,
+      "velocity_period": 8.0,
+      "time_steps": 536,
+      "dt": 0.0037313432835820895,
+      "cfl": 0.5970089313994155,
+      "velocity_resolution_in_kinetic_units": 0.11077836568159474,
+      "checks": {
+        "range_violation": 0.0,
+        "half_wave_complement_error": 0.0002908722706256306,
+        "minimum_weight": 0.0024096016272019366,
+        "tail_aliases": "all, via Hurwitz difference"
+      },
+      "records": [
+        {
+          "time": 0.0,
+          "global_min": 0.010000000000000009,
+          "global_max": 0.99,
+          "interior_oscillation": 0.98,
+          "interior_rms": 0.3464823227814083,
+          "advection_only_interior_rms": 0.3464823227814083,
+          "center_velocity_oscillation": 0.98,
+          "mean": 0.5,
+          "maximum_x_slope_discrete": 6.15504906763141
+        },
+        {
+          "time": 0.25,
+          "global_min": 0.010646025009599614,
+          "global_max": 0.9893539749939765,
+          "interior_oscillation": 0.9787067275670998,
+          "interior_rms": 0.3418958098807589,
+          "advection_only_interior_rms": 0.34173520052241724,
+          "center_velocity_oscillation": 0.9787067275670998,
+          "mean": 0.49999999999998834,
+          "maximum_x_slope_discrete": 7.713929127310109
+        },
+        {
+          "time": 0.5,
+          "global_min": 0.012565018993811312,
+          "global_max": 0.9874349810064094,
+          "interior_oscillation": 0.9748450116454987,
+          "interior_rms": 0.33652724979133564,
+          "advection_only_interior_rms": 0.3370752862954258,
+          "center_velocity_oscillation": 0.9748450116454987,
+          "mean": 0.4999999999999903,
+          "maximum_x_slope_discrete": 8.368332436118934
+        },
+        {
+          "time": 0.75,
+          "global_min": 0.01574295720237848,
+          "global_max": 0.9842570427980054,
+          "interior_oscillation": 0.9684327398662551,
+          "interior_rms": 0.3305497954637698,
+          "advection_only_interior_rms": 0.33250094505804983,
+          "center_velocity_oscillation": 0.9684327398662551,
+          "mean": 0.4999999999999918,
+          "maximum_x_slope_discrete": 8.782383689834376
+        },
+        {
+          "time": 1.0,
+          "global_min": 0.0201598515763807,
+          "global_max": 0.9798401484180659,
+          "interior_oscillation": 0.95949258990736,
+          "interior_rms": 0.32414708835269956,
+          "advection_only_interior_rms": 0.32801057182646093,
+          "center_velocity_oscillation": 0.95949258990736,
+          "mean": 0.49999999999999223,
+          "maximum_x_slope_discrete": 9.102994978232843
+        },
+        {
+          "time": 1.25,
+          "global_min": 0.025781802414469583,
+          "global_max": 0.9742181975721002,
+          "interior_oscillation": 0.9480727506800813,
+          "interior_rms": 0.31731288319068474,
+          "advection_only_interior_rms": 0.3236025911086035,
+          "center_velocity_oscillation": 0.9480727506800813,
+          "mean": 0.4999999999999927,
+          "maximum_x_slope_discrete": 9.328028055860457
+        },
+        {
+          "time": 1.5,
+          "global_min": 0.03257143433617829,
+          "global_max": 0.9674285656284489,
+          "interior_oscillation": 0.9342520646584412,
+          "interior_rms": 0.31002855472986357,
+          "advection_only_interior_rms": 0.31927545634887566,
+          "center_velocity_oscillation": 0.9342520646584412,
+          "mean": 0.49999999999999273,
+          "maximum_x_slope_discrete": 9.396440696986303
+        },
+        {
+          "time": 1.75,
+          "global_min": 0.03971599109607584,
+          "global_max": 0.9602840089026342,
+          "interior_oscillation": 0.9181305082189894,
+          "interior_rms": 0.302238533961757,
+          "advection_only_interior_rms": 0.3150276493840558,
+          "center_velocity_oscillation": 0.9181305082189894,
+          "mean": 0.4999999999999929,
+          "maximum_x_slope_discrete": 9.37080861879663
+        },
+        {
+          "time": 2.0,
+          "global_min": 0.04311358758963003,
+          "global_max": 0.9568864124118508,
+          "interior_oscillation": 0.8998865748980968,
+          "interior_rms": 0.29422639900096137,
+          "advection_only_interior_rms": 0.31085767991025953,
+          "center_velocity_oscillation": 0.8998865748980968,
+          "mean": 0.499999999999993,
+          "maximum_x_slope_discrete": 12.04711702667052
+        }
+      ],
+      "elapsed_seconds": 30.79789003299993
+    }
+  ]
+}

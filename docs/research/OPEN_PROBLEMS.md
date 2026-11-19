@@ -1,3 +1,24 @@
+# Current open obligations — 19 November 2026
+
+**The exact unrestricted target remains OPEN.** Full-class small-order, near-order-two and small-contrast regimes are inherited. New forecast/perturbation theorems retain their proper coefficient assumptions. The [integrated frontier](integration-2026-11-19/RESEARCH_FRONTIER.md) provides exact supporting sources and distinct six-route obligations.
+
+| Route | Exact missing payment or theorem |
+|---|---|
+| Morning SHF/SFS/RWO32 forecast communication | On the same maximal-horizon causal feedback histories, `D_(alpha,j)(T) <= omega(T) T^P + native errors`, `omega(T)->0`, `P=3+2sigma+min(d,sigma)`; fixed small T, then j, then alpha. RWO supplies the lower margin only. |
+| Afternoon OMC and CCF30/CFR30 | Integrated actual moderate-risk native-minus-Gaussian bound OM0, or a signed clipped-field/row covariance payment retaining real receivers, clocks and copy terms |
+| Late PES31/CRV31 and capped union | Actual-history signed PES15/CRV11, quantitative common receiving mass, and a valid physical receipt-time/lag comparison on the same law; retain genuine exits and original curvature |
+| Morning ODP/ZDH posterior law | Positive common original-position occupation on that same source-preserving law; no transfer from a distinct forecast law |
+| Morning CCP/CBO observer route | Prove the actual terminal-predictor/maximal criterion with the full product correction; capacity tails alone do not give realized receiving-jump tails |
+| Afternoon RCU/RCT/NCV normal trace | Actual affine-normal trace or finite critical sigma-jump variation; immutable-label preservation already holds and is a different assertion |
+
+Mixed zero-age normalization, exact constant-mode installation, nonsharp inner marks and receipt-time material jets remain open at their precise scopes. BTR31's independent audit is pending. Source-law countercalibrations and failed budget mechanisms are not admissible target counterexamples.
+
+The original branch checkpoints remain archived. Historical 'ACTIVE' text below is a past record and does not authorize a new timed run.
+
+---
+
+## Earlier obligation records
+
 # Open obligations, 18 November 2026
 
 The full original class is now resolved in every dimension at sufficiently small orders, with \(\sigma=2s\le c_d(\lambda/\Lambda)^2\). In one dimension the range is at least \(c\,\lambda/\Lambda\). The previously established near-order-two and small-contrast theorems remain in force. A complete proof must still cover all intermediate orders at unrestricted contrast. A refutation would require examples violating every positive exponent at a single remaining fixed tuple.

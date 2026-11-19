@@ -173,6 +173,36 @@ def parse_index(index: str, content: str, tree: dict, layout=None,
         prose = re.sub(r"(?m)^- (File:|Git blob:).*\n?", "", body)
         add(fm.group(1), hm.group(1) if hm else None, prose, "heading: " + m.group(1), relative=True)
 
+    # Claim headings may instead use labeled Proof / Scope / review bullets.
+    # Keep each cited version and its source-reported scope/review together;
+    # the labels and review prose do not establish mathematical validity.
+    headings = list(re.finditer(r"(?m)^#{1,6}\s+(.+)$", content))
+    for n, m in enumerate(headings):
+        body = content[m.end():headings[n + 1].start() if n + 1 < len(headings) else len(content)]
+        first_line = content.count("\n", 0, m.end()) + 1
+        labeled = []
+        for offset, line in enumerate(body.splitlines()):
+            label = re.match(r"^- ([^:]+):\s*", line)
+            if label:
+                labeled.append((first_line + offset, label.group(1), line))
+        labels = {label.casefold() for _, label, _ in labeled}
+        if not {"proof", "scope"}.issubset(labels):
+            continue
+        scope = " ".join(line for _, label, line in labeled if label.casefold() == "scope")
+        cited = [(number, label, line) for number, label, line in labeled
+                 if label.casefold() == "proof" or "review" in label.casefold()]
+        summary = "Source-reported claim " + m.group(1) + ". " + scope + " " + " ".join(
+            line for _, _, line in cited)
+        for number, label, line in cited:
+            links = list(LINK.finditer(line))
+            for j, lm in enumerate(links):
+                following = line[lm.end():links[j + 1].start() if j + 1 < len(links) else len(line)]
+                hm = re.search(HASH, following)
+                if hm:
+                    add(lm.group(1), hm.group(), summary,
+                        "heading: " + m.group(1) + "; " + label + " line " + str(number),
+                        scope, relative=True)
+
     # Table formats may contain proof and audit links on the same row.
     for number, line in enumerate(content.splitlines(), 1):
         if not (line.startswith("|") or line.startswith("- [")):
