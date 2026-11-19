@@ -67,14 +67,14 @@ SUMMARY: All-dimensional small-order full-class results and their original assum
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read exact sources and matching audits; unrestricted intermediate-order target remains open.
 
 FILE: research/2026-11-19-duality-regularisation/README.md
-SOURCE_HASH: 0060d81eea4d8535562ef06321382f9da9d4c28c
+SOURCE_HASH: a17f951473446ab0d43eb0180df49d3e9fba7650
 STATUS: ACTIVE_RESEARCH_INDEX
-SUMMARY: An audited unsmoothed one-sided common law, same-row source passage, sublinear reserve payment and logarithmic source-Dini bound; the native source/common-mass gate and physical entropy boundary remain open.
+SUMMARY: Audited source-paid phase/spatial Krylov estimates, upper/lower exponential Doob ledgers, native soft pair separation and an actual-clock remaining-risk Fisher band theorem; original-position communication and the unrestricted target remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
 
 FILE: research/2026-11-19-duality-regularisation/SOURCE_INDEX.md
-SOURCE_HASH: bba8126d02904cb926db67db7b67e6e80f4ad1c5
+SOURCE_HASH: 8701b211ae542de96ecd40c7d6cbe6ec7be3bd19
 STATUS: ACTIVE_RESEARCH_INDEX
-SUMMARY: An audited unsmoothed one-sided common law, same-row source passage, sublinear reserve payment and logarithmic source-Dini bound; the native source/common-mass gate and physical entropy boundary remain open.
+SUMMARY: Audited source-paid phase/spatial Krylov estimates, upper/lower exponential Doob ledgers, native soft pair separation and an actual-clock remaining-risk Fisher band theorem; original-position communication and the unrestricted target remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
 

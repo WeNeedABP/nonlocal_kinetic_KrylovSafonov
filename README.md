@@ -1,64 +1,62 @@
 # Nonlocal kinetic Krylov–Safonov research
 
 **The unrestricted Hölder theorem remains open.** The complete
-[authoritative target](docs/research/TARGET.md) is retained verbatim in the
+[authoritative target](docs/research/TARGET.md) is copied verbatim in the
 [checkpoint](checkpoint.md). Increment evenness is not receiver symmetry.
 
 ## Active duality and regularisation continuation
 
-Fixed authorized window: **19 November 2026, 14:59:36–21:59:36 UTC**.
+Fixed window: **19 November 2026, 14:59:36–21:59:36 UTC**.
 Branch: `research/2026-11-19-duality-regularisation`, from integrated main
 `e06c2ac`. The [window overview](research/2026-11-19-duality-regularisation/README.md)
 and [source/audit index](research/2026-11-19-duality-regularisation/SOURCE_INDEX.md)
-locate complete arguments and exact reviewed versions.
+locate full arguments and the exact versions reviewed.
 
-- **A direct common selected law:** the [one-sided upper selector](research/2026-11-19-duality-regularisation/notes/root_one_sided_semiconcave_selector.md)
-  uses only upper curvature, with no extra observation width. It has finite
-  preterminal thinning, an actual density bound, and common mass
-  `exp(-A_prop) beta0` from a literal no-proposal event. The
-  [fixed-row source passage](research/2026-11-19-duality-regularisation/notes/duality_same_row_semiconcave_source_passage.md)
-  is independently audited and introduces no new Pucci Jensen error.
-- **A simpler finite-height version:** the [static full-metric theorem](research/2026-11-19-duality-regularisation/notes/mollification_static_metric_one_sided_retention.md)
-  uses already separated envelope low sets, so it needs no terminal
-  focusing. A linear cap removes metric reaction; the entire proposal
-  budget is finite for sigma<2. Its explicit source/overlap gate is open.
-- **Improved source and occupation estimates:** a [sublinear stopped budget](research/2026-11-19-duality-regularisation/notes/root_one_sided_sublinear_source_budget.md)
-  permits `sigma/2<beta<1` and controls the true endpoint plus the full
-  reserve without exponential amplification by the selector reaction.
-  A [logarithmic critical-Dini bound](research/2026-11-19-duality-regularisation/notes/root_logarithmic_dini_from_curvature_source.md)
-  uses the actual retained curvature source; its entropy consequence is
-  phase-time only. Both have matching written audits.
-- **Relative small-core regularisation:** the [stable same-kernel estimate](research/2026-11-19-duality-regularisation/notes/mollification_same_kernel_relative_small_core.md)
-  and [product-observer alternative](research/2026-11-19-duality-regularisation/notes/root_product_observer_relative_small_core.md)
-  absorb the core rounding cost into the same curvature reserve. The
-  stable route retains its Jensen source; the outer hard-sign action
-  does not acquire the relative selector's action estimate.
-- **Original-law spread and entropy:** current-position density-weighted
-  spread, honest killed cohorts, Student conditional moments, and bounded
-  entropy remain established in their exact scopes. Polynomial kinetic
-  tails pay improved reverse Fisher budgets. The original-mass physical
-  fine-scale boundary remains unclosed; the [entropy rectangle](research/2026-11-19-duality-regularisation/notes/challenge_original_mass_background_entropy_rectangle.md)
-  and [critical shear test](research/2026-11-19-duality-regularisation/notes/duality_oblique_bessel_scores_and_critical_shear_clock.md)
-  identify the remaining weights without assuming an unavailable estimate.
+- **Actual-law occupation estimates:** the [finite-activity dual estimate](research/2026-11-19-duality-regularisation/notes/duality_source_paid_finite_activity_krylov_estimate.md)
+  and its [spatial projection](research/2026-11-19-duality-regularisation/notes/duality_source_paid_projected_krylov_estimate.md)
+  give weak endpoint and strong subendpoint Krylov bounds, with LINEAR
+  dependence on expected jump activity. The same original source pays
+  that activity; no velocity moment is required. They concern occupation,
+  and do not by themselves imply overlap.
+- **A source-compatible common law:** the [one-sided selector](research/2026-11-19-duality-regularisation/notes/root_one_sided_semiconcave_selector.md)
+  has finite chronological thinning and an audited [same-row source passage](research/2026-11-19-duality-regularisation/notes/duality_same_row_semiconcave_source_passage.md).
+  A [static full metric](research/2026-11-19-duality-regularisation/notes/mollification_static_metric_one_sided_retention.md)
+  avoids terminal focusing; the whole reserve pays joint height/colour
+  failure. The explicit loss/common-mass comparison remains unclosed.
+- **Dual exponential comparisons:** the [constant-upper reference](research/2026-11-19-duality-regularisation/notes/duality_upper_reference_exponential_doob_source.md)
+  pays true stopped height, original reserve and forward relative entropy
+  in one ledger. The [lower-reference source](research/2026-11-19-duality-regularisation/notes/mollification_lower_reference_exponential_contact_source.md)
+  retains a cost vanishing at zero ORIGINAL contact height, and its
+  [Doob ledger](research/2026-11-19-duality-regularisation/notes/duality_lower_reference_doob_contact_ledger.md)
+  keeps that factor. A [soft pair gap](research/2026-11-19-duality-regularisation/notes/root_soft_native_envelope_pair_gap.md)
+  supplies logarithmic fixed-precision separation. None closes its source
+  gate at arbitrary contrast; small-contrast coverage was already known.
+- **Actual-clock regularisation:** a [polynomial observer](research/2026-11-19-duality-regularisation/notes/challenge_polynomial_observer_remaining_risk_current.md)
+  pays the Stein innovation current linearly by remaining binary risk.
+  The [actual clock-band theorem](research/2026-11-19-duality-regularisation/notes/challenge_actual_clock_band_fisher_under_segregation.md)
+  then proves a vanishing Fisher budget under conservative spatial
+  segregation, using the literal Palm measure and physical time faces.
+  A positive communication/coercivity face is still missing.
 
-**Current bottleneck:** the [colour-retention criterion](research/2026-11-19-duality-regularisation/notes/mollification_focusing_union_colour_retention.md)
-now has a direct source-compatible law and stronger loss bounds, but no
-fixed native parameter choice makes the loss smaller than the actual
-common mass. Next: source-correlated overlap/retention, or a source-correct
-physical entropy boundary from actual clock chronology. Keep every original
-receiver, true exit and the fixed-T/classical-first limiting order.
+**Current bottleneck:** turn these source and regularisation estimates into
+quantitative original-position communication, or a contradiction to the
+native two-colour limit. Next: a source-relative common-component estimate,
+or a signed chronological estimate transferring the new actual-clock band
+budget to macroscopic communication. Keep full receivers, true exits, the
+original law and the fixed-T/classical-first limiting order.
 
-## Preserved prior research
+## Preserved earlier work and scope
 
 The [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md)
 and [preservation report](docs/research/integration-2026-11-19/README.md)
-retain earlier results. FEC already used the upper small-core baseline;
-GHO/TSA already used heavy-tail observers. New claims concern the precise
-interfaces above. HPS excludes blanket full-phase adjoint integrability;
-singular focal laws and the contact-fan diagnostic are not target
-counterexamples. The inherited same-history RWO32 upper gate remains open.
+retain prior results. Relative small-core absorption, sublinear stopped
+source payment, logarithmic source-Dini control, original-position spread,
+honest killed cohorts and weighted entropy comparisons remain available.
+HPS excludes blanket full-phase adjoint integrability. Neither singular
+focal laws nor the contact-fan diagnostic refutes the target. The original
+common-row exponential route was already established by ODP/ZDH; it still
+needs original-position overlap. Written audits apply to their named scope.
 
 [Summary](SUMMARY.md) · [Current state](docs/research/CURRENT_STATE.md) ·
 [Open obligations](docs/research/OPEN_PROBLEMS.md) ·
 [Historical catalog](docs/research/catalog-2026-11-19-integrated/README.md).
-Written audits apply only to named versions and scopes.

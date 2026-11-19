@@ -7,7 +7,7 @@
 - Start: **2026-11-19 14:59:36 UTC** (15:59:36 Europe/Zurich).
 - Deadline: **2026-11-19 21:59:36 UTC** (22:59:36 Europe/Zurich).
 - Seven hours authorized by the current launch. Latest observation for this
-  checkpoint: **18:46:33 UTC**, about **3h47m elapsed**. About 3h13m remain;
+  checkpoint: **19:23:51 UTC**, about **4h24m elapsed**. About 2h36m remain;
   continue actual substantive work while the environment permits it.
 - Repository `lukasniebel/nonlocal_kinetic_KrylovSafonov`; branch
   `research/2026-11-19-duality-regularisation`; initial main
@@ -19,11 +19,12 @@
   `1621445263feae351fd02d9adc64a16a71757bb9`,
   `a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6`, and
   `80237b359d834e39e104409ee699fb9034ac2376`, and
-  **`f8e599959f07fb68ef39932d18d2ee3de38cbabb`**, pushed at 18:05:51 UTC.
-  This sixth bundle is being prepared/verified; the actual Git receipts
+  `f8e599959f07fb68ef39932d18d2ee3de38cbabb`, and
+  **`a3a125846f189bd63bc3bb2d98255bbca44f75ac`**, pushed at 18:53:45 UTC.
+  This seventh bundle is being prepared/verified; the actual Git receipts
   determine whether its commit and branch update have occurred.
 - Every changed navigation version is archived under
-  `docs/research/archive/2026-11-19-duality-milestone-*`. Fifth-milestone
+  `docs/research/archive/2026-11-19-duality-milestone-*`. Sixth-milestone
   verification is in this window's provenance. Historical research,
   authoritative target, catalogs and integrated-source ancestry remain intact.
 
@@ -37,7 +38,69 @@ constant. Preserve original equation/exterior values, full receivers/tails,
 source norm and quantifiers. Increment evenness is not receiver symmetry.
 The exact target, copied below, remains OPEN.
 
-## Leading new result and exact remaining gate
+## Seventh-milestone leading results and precise open interfaces
+
+The theorem remains OPEN. Paths below are relative to this research window.
+
+1. **Expected-activity Krylov:** `duality_source_paid_finite_activity_krylov_estimate.md`
+   `8496f62ba3df9bcec168bef774eea1199727b2ae`, audit
+   `8fb71327fd07fe8ffcc0f8730721475359b171cc`. The exact phase source has
+   variation <=2A_H, yielding phase-time weak endpoint exponent 1+1/Q,
+   Q=d+2d/sigma, and norm C(M+2A_H). Spatial projection
+   `70ad0bc556b6cc7a1e25472488fcf9438e8fa359`, root audit
+   `5633c056d2b4ec7ad810fb3ad2d0ad9790e32e60`, improves Q to d(1+1/sigma).
+   The original same-law source pays expected activity. No initial velocity
+   moment, product source or terminal-overlap assertion is used.
+2. **Exponential duality:** upper-reference source/Doob note
+   `f703ca48fd31206e10fc6d41f8283c43878b4954`, audit
+   `70da904ddfd15ca3e88d07e4c38cf81f90848adb`, keeps stopped height,
+   original reserve and forward entropy in one ledger. Its contrast defect
+   is C(Delta kappa K)^(sigma/2)B_Delta^(1-sigma/2). Lower-reference
+   contact source `2a172912cb70fa9ffb7fe7673eddb36bd0008b90`, audit
+   `ed99e59fb8a840d5da04ac9770dfb24134199952`, retains
+   min(kappa g_contact,1)^(1-sigma/2). The actual Doob ledger
+   `206af0f133baba6efee7659c496d7d5bc6e9cfee`, audit
+   `47858e2058d6e19ef5d93705a44e13a5639d1220`, preserves that true
+   contact factor. The changed row is asymmetric; its drift is explicit.
+3. **Soft geometry and sharper gates:** pair gap
+   `41136c02c99190b057d397bb0cfa26b599a7b54f`, audit
+   `5f656e55f3c660b94de698c5f3c2af0f003f64ed`, gives
+   W0+W1 >= [2(1+sigma)]^(-1)log Q-C at fixed Q in native order.
+   Forward entropy gate `f75446b77b73a807eee2b1c1e868a60b06a9bf1a`
+   has audited zero-failure threshold -2log(1-b/2), of order b.
+   The own-row ball gate and joint static failure budget are separately
+   recorded. None yet proves the needed strict source/communication
+   comparison. The narrower-class note `077f267b98ef773ad896fba0b8196aba7f5c14e8`
+   records a conditional perturbation interface; its exp(-C/b) certified
+   step size does not justify global continuation in ellipticity.
+4. **Remaining-risk current:** Gaussian note
+   `1d61449623eb0ddcda9c8e98b248b13a41f45d9d`, audit
+   `53400614f997e02077345d2c1865ba01c995e95c`, combines inherited ICE/FPL
+   into a zeta R log(eM/R) current charge. Polynomial observer
+   `7553bcb849a8ea7e2692c7c854558ac8c62280f9`, root audit
+   `43e694520098e5407922a089564c8482fb651779`, removes the risk logarithm
+   by a uniform component posterior-mean estimate. The Student width is
+   fixed during every differentiation; moving it is not free.
+5. **Actual-clock band theorem:**
+   `challenge_actual_clock_band_fisher_under_segregation.md`,
+   `1b70c4423dee1a631c938fa7a1dbc771107a183f`, audit
+   `77cefe69e02156466cbfdac962ab709772996706`, proves
+   E int_[h,2h]dr int a r^2 F_x du ->0 under conservative spatial
+   segregation. It uses the original Palm/history measure, finite rescaled
+   all-mark weight, original-space Lusin approximation, literal bdu=dt
+   faces and honest endpoint strips. No risk rate or positive clock moment
+   is assumed. The required positive communication/coercivity face is
+   NOT proved. Dividing this budget by h is not justified.
+
+The projected rectangle `2e9a6c758a531cf68273799bb1c338f41026ac1b` keeps
+the exact signed coefficient/velocity covariance when the projection
+changes. Its general nonlinear coefficient rectangle is still unpaid.
+The original common-row exponentials were already realized by ODP32
+`9edd85a43b8cd33bbb186cfeefc1c6de509875ac` and ZDH32
+`5fcd0ff1ad0dec78abb7b96852d4e9f9d7622c78`; new common-row support claims
+must address their missing original-position overlap, not repeat them.
+
+## Earlier direct common-law source frontier
 
 All short paths below are in this window. The original target remains OPEN.
 
@@ -209,22 +272,22 @@ full-phase-dependent row. Keep fixed small T, then classical j, then alpha.
 
 ## Active continuation
 
-Root owns navigation/publication and synthesis of the direct one-sided
-source and overlap. Adjoint is testing source-correlated inverse likelihood
-after the audited source bridge. Kinetic is checking the exact native
-retention gate and the hidden-velocity limits of forecast-only envelopes.
-Challenge is retaining the actual two-clock entropy calculation and its
-physical-trace requirement, and independently auditing new source estimates.
+Root owns synthesis, exact navigation/publication, and independent audits.
+Adjoint is testing whether expected activity or forward entropy can be
+charged to the actual failed-colour population in a relative communication
+bound. Kinetic is testing the true contact identity
+`g_contact=U_Q-Q partial_Q U_Q`, with its changing-law score retained.
+Challenge is seeking an actual chronological positive face for the new
+remaining-risk band theorem, possibly using the same all-normal spread.
 
-**Next executable action:** obtain an integrated relative source/common-mass
-estimate that improves the deterministic proposal loss, or close a physical
-entropy boundary using actual clock chronology. The straightforward local
-F-weighted inverse test must keep its exact upper-reference drift; a
-characteristic noise-only wedge does not by itself reach the physical b du
-trace. Neither point is a target counterexample.
+**Next executable action:** derive a source-relative common-component
+estimate, or a signed macroscopic current controlled by the new actual
+clock-band Fisher budget without an inverse h loss. The existing generic
+source/overlap numerical gates remain open. A positive band lower bound
+cannot be asserted from a static frozen prior or mere topological support.
 
-Continue until the fixed deadline, an audited complete resolution, or an
-actual execution boundary. This remains an interim checkpoint.
+Continue until 21:59:36 UTC, an audited complete resolution, or an actual
+execution boundary. This is an interim checkpoint, not a closeout.
 
 ## Exact target
 

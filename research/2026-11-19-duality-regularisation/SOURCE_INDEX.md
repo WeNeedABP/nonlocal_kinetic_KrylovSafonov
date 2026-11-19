@@ -958,3 +958,185 @@ STATUS: PRESERVED_SOURCE_VERSION
 SUMMARY: Static full-phase envelopes: linear-height retention and a finite full-horizon proposal budget. Complete statement and version-matched audit govern; no target closure is inferred.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
 
+## Seventh milestone: source-paid Krylov, exponential duality and actual-clock risk
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_actual_clock_band_fisher_under_segregation.md
+SOURCE_HASH: 1b70c4423dee1a631c938fa7a1dbc771107a183f
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Spatial segregation forces a genuine actual-clock band Fisher budget to vanish. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_binary_remaining_risk_stein_current.md
+SOURCE_HASH: 1d61449623eb0ddcda9c8e98b248b13a41f45d9d
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: The actual Stein increment current can be charged to remaining binary risk. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_polynomial_observer_remaining_risk_current.md
+SOURCE_HASH: 7553bcb849a8ea7e2692c7c854558ac8c62280f9
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A polynomial observation kernel gives a linear remaining-risk Stein current. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_projected_two_clock_entropy_rectangle.md
+SOURCE_HASH: 2e9a6c758a531cf68273799bb1c338f41026ac1b
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A projected two-clock entropy rectangle and its exact coefficient-current debt. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_uniform_ball_reachability_and_own_row_gate.md
+SOURCE_HASH: e055746f969d4bbf6971a9d7bc8e8f20b76b6935
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Uniform ball reachability and a separate-own-row native gate. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_forward_entropy_two_colour_gate.md
+SOURCE_HASH: f75446b77b73a807eee2b1c1e868a60b06a9bf1a
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A sharp two-colour gate using source-paid forward entropy. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_lower_reference_doob_contact_ledger.md
+SOURCE_HASH: 206af0f133baba6efee7659c496d7d5bc6e9cfee
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A lower-reference Doob ledger retaining the true contact-height potential. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_narrower_class_exponential_step_and_calibration.md
+SOURCE_HASH: 077f267b98ef773ad896fba0b8196aba7f5c14e8
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A narrower-class exponential step and its insufficient continuation calibration. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_source_paid_finite_activity_krylov_estimate.md
+SOURCE_HASH: 8496f62ba3df9bcec168bef774eea1199727b2ae
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Source-paid finite activity gives a quantitative kinetic occupation estimate. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_source_paid_projected_krylov_estimate.md
+SOURCE_HASH: 70ad0bc556b6cc7a1e25472488fcf9438e8fa359
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: The stronger spatial projection of the source-paid kinetic estimate. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_upper_reference_exponential_doob_source.md
+SOURCE_HASH: f703ca48fd31206e10fc6d41f8283c43878b4954
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A constant-upper reference Doob law with one source, reserve, and entropy ledger. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_angular_contact_cancellation_and_reserve.md
+SOURCE_HASH: 686fa6f222873044309a850836db8de10de15a3b
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Angular replacement at an original inf-contact: the exact radial cancellation charge. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_lower_reference_exponential_contact_source.md
+SOURCE_HASH: 2a172912cb70fa9ffb7fe7673eddb36bd0008b90
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A constant lower-reference exponential source paid by true contact height. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_static_metric_joint_failure_budget.md
+SOURCE_HASH: 500b84cbbb55486f965ba58da340e31857385f69
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Joint height/flip payment for the static-metric retention gate. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_soft_native_envelope_pair_gap.md
+SOURCE_HASH: 41136c02c99190b057d397bb0cfa26b599a7b54f
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A logarithmic pair gap for fixed-metric native envelopes. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_angular_contact_cancellation.md
+SOURCE_HASH: b97a7a076e332e4ee07ff5d71a651b38c1e93d12
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: angular contact cancellation and retained receiving reserve. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_forward_entropy_colour_gate.md
+SOURCE_HASH: 46957f388d7eac75ac3ba0fb97c6b5233d08f997
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: source-paid forward entropy two-colour gate. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_source_paid_finite_activity_krylov.md
+SOURCE_HASH: 8fb71327fd07fe8ffcc0f8730721475359b171cc
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: source-paid finite-activity kinetic occupation estimate. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_static_metric_retention.md
+SOURCE_HASH: 600dde34da6cbd76dd0e8e7f96c37d2f62f762f3
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: static metric and linear-height retention. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_upper_reference_exponential_doob.md
+SOURCE_HASH: 70da904ddfd15ca3e88d07e4c38cf81f90848adb
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: constant-upper exponential comparison and Doob source budget. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_actual_clock_band_fisher_under_segregation.md
+SOURCE_HASH: 77cefe69e02156466cbfdac962ab709772996706
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: actual-clock band Fisher under spatial segregation. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_lower_reference_contact_exponential.md
+SOURCE_HASH: ed99e59fb8a840d5da04ac9770dfb24134199952
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of the lower-reference contact exponential source. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_remaining_risk_stein_current.md
+SOURCE_HASH: 53400614f997e02077345d2c1865ba01c995e95c
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of the remaining-risk Stein increment current. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_inverse_likelihood_weight_diagnostic.md
+SOURCE_HASH: 78511d1f7c49b6fb4084a1b2fee795f21279724a
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: the local inverse-likelihood weight diagnostic. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_lower_reference_doob_contact.md
+SOURCE_HASH: 47858e2058d6e19ef5d93705a44e13a5639d1220
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: lower-reference Doob ledger with true contact potential. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_own_row_ball_reachability_gate.md
+SOURCE_HASH: 3c3861230908b738475e60c63920eb347a88867a
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: uniform ball reachability and the separate-own-row gate. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_soft_native_pair_gap.md
+SOURCE_HASH: 5f656e55f3c660b94de698c5f3c2af0f003f64ed
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: logarithmic native pair gap at a fixed metric. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_polynomial_observer_remaining_risk.md
+SOURCE_HASH: 43e694520098e5407922a089564c8482fb651779
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Audit: polynomial observations pay the actual innovation by remaining risk. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_source_paid_projected_krylov.md
+SOURCE_HASH: 5633c056d2b4ec7ad810fb3ad2d0ad9790e32e60
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Audit: the spatial projection keeps the actual phase source. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
+FILE: research/2026-11-19-duality-regularisation/versions/duality_upper_reference_exponential_doob_source_f2d57fd.md
+SOURCE_HASH: f2d57fdc3e8c976b72c15dfe0a9a53351f9bd692
+STATUS: PRESERVED_SOURCE_VERSION
+SUMMARY: A constant-upper reference Doob law with one source, reserve, and entropy ledger. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Keep actual histories, physical clock carriers, original receivers/source, honest exits and the native limiting order. A source/common-mass comparison or positive chronological communication face remains open.
+
