@@ -643,13 +643,51 @@ NQF32 also has [root review](audits/root_audit_nonstable_causal_factor.md); HLS3
 - Scope: A fixed finite family of dyadic phases gives one frozen smooth field/population with a positive global first-test source defect for EVERY scalar forecast direction and every threshold in a comparable band. Full marks, small bracket and uniform static joint smoothing are retained. Native time history remains absent.
 - Independent/root review: [audits/native_audit_all_forecast_frozen_source_obstruction.md](audits/native_audit_all_forecast_frozen_source_obstruction.md), blob `281cb6b3fb2b3058497a0d95afb235730d546440`. **NO_GAP_FOUND in the stated scope.**
 
+### GFI32
+
+- Proof: [notes/native_temporal_good_forecast_interval_holder.md](notes/native_temporal_good_forecast_interval_holder.md), blob `31f38c42c1e04fd0402540e0c30f777d0b1c02c7`.
+- Scope: The exact target holds if every original time interval contains an affine-forecast segment of at least a fixed fraction theta of its length. Constants depend only on the structural data and theta. Infinitely many segments are allowed; mere positive-measure good times are insufficient.
+- Independent review: [audits/receiving_audit_temporal_good_forecast_intervals.md](audits/receiving_audit_temporal_good_forecast_intervals.md), blob `1fe6c5eac2fa437be873ee98cfa4b49be65ad683`. **NO_GAP_FOUND in the stated scope.**
+
+### GND32
+
+- Proof: [notes/alternative_global_net_forecast_source_dual.md](notes/alternative_global_net_forecast_source_dual.md), blob `46e823cf5b30ee796925c1283e86fd4170c44aac`.
+- Scope: An exact four-vector NET source dual, with positive parts after all time/forecast integration, is realized by a causal finite-proposal construction followed by a finite-dimensional Brouwer fixed point. Its own-history smallness remains open; SHF/SFS subsequently reduce the needed source to one scalar.
+- Independent review: [audits/native_audit_global_net_forecast_source_dual.md](audits/native_audit_global_net_forecast_source_dual.md), blob `f3438534c14e9a1290f6af5d31c5107be4612942`. **NO_GAP_FOUND in the stated scope.**
+
+### SHF32
+
+- Proof: [notes/native_single_hinge_first_exit_forecast_source.md](notes/native_single_hinge_first_exit_forecast_source.md), blob `e2c12a59e6c07b3407c1b06bbd38066a7c866f74`.
+- Scope: One actual common forecast feedback maximizes a single conditional curvature action. One NET stopped hinge source controls honest first height exits and full bad-receiver compensators, without a separate squared-bracket reservoir. Vanishing SHF13 would contradict uniform original-position overlap; this scalar estimate is unproved.
+- Independent review: [audits/receiving_audit_single_hinge_first_exit_source.md](audits/receiving_audit_single_hinge_first_exit_source.md), blob `09674b32d36a88e327009b1dd26781bb572f9b34`. **NO_GAP_FOUND in the stated scope.**
+
+### SFS32
+
+- Proof: [notes/alternative_separate_forecast_first_exit_source.md](notes/alternative_separate_forecast_first_exit_source.md), blob `504fa52392d61ce52a0a3d96ffe4b67ec7a01015`.
+- Scope: The first-exit decoder permits two separately constructed forecast laws, each paying its own original source. Uniform NDF regularity/support gives overlap even for different rows. The exact summed source dual removes between-tag cancellation. Its actual-history smallness SFS15 remains open; comparisons of distinct realized occupations are not inferred.
+- Independent review: [audits/native_audit_separate_forecast_first_exit_source.md](audits/native_audit_separate_forecast_first_exit_source.md), blob `2a883058844c9d7561bd2337c7f9b908a676627d`. **NO_GAP_FOUND in the stated scope.**
+
+### BCT32
+
+- Proof: [notes/receiving_capacity_borrowing_complete_current_tradeoff.md](notes/receiving_capacity_borrowing_complete_current_tradeoff.md), blob `05cbe7f86b3c8ac91f23be57d4ab0b609589c82d`.
+- Scope: The complete signed soft-observer current is bounded below by minus epsilon times actual full convex capacity minus C(epsilon) times risk/age, with all paired marks and padding retained. A static EJC calibration forces a superlogarithmic tradeoff; total capacity combined with worst-age weighting has a Bihari blowup obstruction. Actual time/age-correlated payment is not excluded.
+- Independent review: [audits/alternative_audit_capacity_borrowing_tradeoff.md](audits/alternative_audit_capacity_borrowing_tradeoff.md), blob `1b3dbff06866ae03bc7a7a24002329bda4e71467`. **NO_GAP_FOUND in the stated scope.**
+
+### ETC32
+
+- Proof: [notes/root_comparison_of_exponential_testing_capacities.md](notes/root_comparison_of_exponential_testing_capacities.md), blob `4f1f4e8a067a043a2757291a27b319472587e0a4`.
+- Scope: On ONE actual ODP/ZDH law, full Bregman capacities obey G_theta <= (theta/theta0)^2 G_theta0 for theta>=theta0. Optimizing the testing parameter gives polynomial large-fixed-theta total capacity. No age weights, feedback gain or law are transferred.
+- Independent review: [audits/native_audit_exponential_testing_capacity_comparison.md](audits/native_audit_exponential_testing_capacity_comparison.md), blob `4be6cbb3948fa034f51fba66b4ba3b9989780092`. **NO_GAP_FOUND in the stated scope.**
+
 ## Live obligations and next work
 
-AFC/FSW/FHP/FPN enlarge the PROVED proper coefficient classes at every order. They do not enlarge the order/contrast ranges for completely arbitrary measurable x,v dependence. UFC supplies the uniform across-focus chart; actual original source laws, marked receiving channels and both native limits remain explicit.
+AFC/FSW/GFI/FHP/FPN enlarge the PROVED proper coefficient classes at every order. They do not enlarge the order/contrast ranges for completely arbitrary measurable x,v dependence. GFI permits infinitely many forecast segments under its uniform good-interval condition; the original source law, complete receivers and both limits remain explicit.
 
-For the unrestricted target, FCF now gives an ACTUAL common forecast feedback with an exact four-test source dual. Its own-history integrated defect FCF18 is sufficient for a contradiction but is not proved small. The next refinement is to impose only the global expectation constraints actually required by fidelity and the bracket reservoir, allowing cancellation across forecast values. RTO and MFO show that threshold averaging, a favorable scalar forecast direction, small squared work, and static joint smoothing do not by themselves settle even the global source issue. Time-integrated creation or persistence remains material.
+For the unrestricted target, SHF and SFS reduce the communication argument to ONE NET own-history source defect stopped at the first genuine hinge-height exit. SFS permits two separate forecast laws and removes between-tag conditional cancellation; NDF gives a uniform positive original-position common part for those two different conservative families. The exact gate SFS15 (or common-law SHF13) remains unproved. The favorable original source reserve and the full exterior difference are retained in its explicit dual. FCF/GND remain valid stronger intermediate reductions.
 
-ODP/ZDH retain a separate actual drift-preserving law, zero births, full convex capacity and original-position receiving cost. EJS quantifies why the EJC static bad family cannot be inserted into that native history without a diverging source cost. An output/age-weighted comparison with this actual capacity is being tested. The exact signed gates ECF22/FPR25 remain open, as does mixed zero-age normalization. No native law, energy or occupancy estimate may be transferred to a different feedback without proof.
+ODP/ZDH retain a different actual drift-preserving law, zero births, full convex capacity and original-position receiving cost. BCT prices the complete causal current by that SAME-law capacity, with an explicit tradeoff. Its static lower bound and Bihari calculation exclude closing the strict-soft observer by total capacity plus worst-age weighting alone. ETC improves large-fixed-testing-parameter total capacity to a polynomial, without removing age or physical integrating factors. Actual conditional/time-distributed capacity and the exponential-tail observer endpoint at sigma>1 are being tested. No source estimate may be moved to another feedback history.
+
+The exact signed gates ECF22/FPR25 and mixed zero-age normalization remain open. No target counterexample meets the fixed-tuple/every-exponent quantifiers.
 
 ## Reproducible diagnostics and external scope checks
 
@@ -659,4 +697,4 @@ The [targeted primary-source recheck](notes/root_primary_source_scope_recheck.md
 
 ## Preservation
 
-Nine milestones are pushed on `research/2026-11-19-morning-continuation`, latest `abc8ce96c0b909e0bc2253041eb786456c43098d`. The tenth ordinary milestone is being prepared from **105 checked entries**. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.
+Ten milestones are pushed on `research/2026-11-19-morning-continuation`, latest `fe9d81ce8c95867cad92d0ce1162beafa209f90e`. The eleventh ordinary milestone is being prepared from **111 checked entries**. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.
