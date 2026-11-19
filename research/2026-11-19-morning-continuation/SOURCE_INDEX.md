@@ -302,9 +302,10 @@ NQF32 also has [root review](audits/root_audit_nonstable_causal_factor.md); HLS3
 
 ### EPI32
 
-- Proof: [notes/native_extended_native_potential_supersolutions.md](notes/native_extended_native_potential_supersolutions.md), blob `5ff5bb53f8b2224129023dda5f0f5a8d09023981`.
-- Scope: Simultaneous spacetime Gamma limits retain the ORIGINAL full-tail lower-test supersolution equation, are proper on every interior time slice, and have disjoint finite domains. Original velocity fibers are finite almost everywhere at lower-test points. Transport propagation remains open.
+- Proof: [notes/native_extended_native_potential_supersolutions.md](notes/native_extended_native_potential_supersolutions.md), blob `8c218a21e0987fd8a33ace309f21f89b049754a7`.
+- Scope: Reconstructing the inherited FLR reduction with an additive source, simultaneous spacetime Gamma limits retain the ORIGINAL full-tail lower-test supersolution equation, are proper on every interior time slice, and have disjoint finite domains. Original velocity fibers are finite almost everywhere at lower-test points. Transport propagation remains open.
 - Independent review: [audits/root_audit_extended_native_potentials.md](audits/root_audit_extended_native_potentials.md), blob `cc1d437d9b1d20c843ca7087c823dc2bf2cda142`. **NO_GAP_FOUND in the stated scope.**
+- Provenance-only revision review: [audits/root_audit_epi_provenance_revision.md](audits/root_audit_epi_provenance_revision.md), blob `a6a3ca9ed55cb2fb73a525ae99fda5679cae1ab1`. The mathematical proof is unchanged; FLR already contained the original off-contact mechanism.
 
 ### VPE32
 
@@ -312,14 +313,76 @@ NQF32 also has [root review](audits/root_audit_nonstable_causal_factor.md); HLS3
 - Scope: Velocity-only infima preserve the exact ORIGINAL finite spatial projection. Lower tests inherit full original velocity curvature and the actual contact-velocity transport inequality; projected propagation is open.
 - Independent review: [audits/root_audit_velocity_only_envelope_projection.md](audits/root_audit_velocity_only_envelope_projection.md), blob `d38857da2bca9f5c873959816cf5158c43928662`. **NO_GAP_FOUND in the stated scope.**
 
+### VCP32
+
+- Proof: [notes/receiving_velocity_proximal_finite_domain_paths.md](notes/receiving_velocity_proximal_finite_domain_paths.md), blob `2cf0556cd4aa8f9ec357dc1e27e8d71b5031173a`.
+- Scope: Actual prelimit winner paths retain original curvature before Young-measure averaging. The original finite velocity fiber is full almost everywhere along each limiting path; an exceptional crossing remains possible.
+- Independent review: [audits/alternative_audit_velocity_proximal_finite_domain_paths.md](audits/alternative_audit_velocity_proximal_finite_domain_paths.md), blob `131320f583ff112ea3a53544f30252d6a15d3a28`. **NO_GAP_FOUND in the stated scope.**
+
+### BPM32
+
+- Proof: [notes/native_velocity_bump_ratio_positive_system.md](notes/native_velocity_bump_ratio_positive_system.md), blob `007a622276bde25c03554d27a083e2320602782a`.
+- Scope: Compact velocity-bump ratios keep original position, bound contact speed independently of height and yield a positive finite-mode transport system with full original curvature and gap reserves.
+- Independent review: [audits/root_audit_velocity_bump_positive_system.md](audits/root_audit_velocity_bump_positive_system.md), blob `591f9b26a0f6af757a0559e6fbc923415c53ac7b`. **NO_GAP_FOUND in the stated scope.**
+
+### BPU32
+
+- Proof: [notes/native_bump_union_mode_gap_and_color_retention.md](notes/native_bump_union_mode_gap_and_color_retention.md), blob `e7853fa8abb64a784d29e18fddd4497ec349c481`.
+- Scope: The native union pays both mode-color reselection and precolor receiving height. CSF supplies its fixed-stage common kernel; the explicit radius/height/communication comparison is unresolved.
+- Independent review: [audits/root_audit_bump_union_paid_mode_changes.md](audits/root_audit_bump_union_paid_mode_changes.md), blob `0fa3e8abf093a497a2c801b9dc7a528e403f5f45`. **NO_GAP_FOUND in the stated scope.**
+
+### CSF32
+
+- Proof: [notes/receiving_common_source_preserving_semiflow.md](notes/receiving_common_source_preserving_semiflow.md), blob `7deacba38263020664c093587e68cb0196f023f1`.
+- Scope: Every-subinterval source funnels admit one Borel semiflow with retained true-contact controls before tags are introduced. Finite-rate interlacing gives an actual common fixed-stage mode law.
+- Independent review: [audits/native_audit_common_source_preserving_semiflow.md](audits/native_audit_common_source_preserving_semiflow.md), blob `4e926a624486eb55e02ff297cb6157466f87df66`. **NO_GAP_FOUND in the stated scope.**
+
+### VSL32
+
+- Proof: [notes/native_velocity_only_sharp_source_actual_law.md](notes/native_velocity_only_sharp_source_actual_law.md), blob `51d899f1ed0c3ef13e630b2a9db9590206259829`.
+- Scope: A genuine common full stable law transports the ORIGINAL position by retained velocity-only winners. Its source, full curvature and gaps are independent of the velocity penalty. Quantitative communication remains open.
+- Independent review: [audits/receiving_audit_velocity_only_sharp_source_actual_law.md](audits/receiving_audit_velocity_only_sharp_source_actual_law.md), blob `765e50ceb01bad31ad4e69a5ca6b1923cc9ba130`. **NO_GAP_FOUND in the stated scope.**
+
+### ATF32
+
+- Proof: [notes/alternative_ambiguity_threshold_same_history_feedback.md](notes/alternative_ambiguity_threshold_same_history_feedback.md), blob `9422c40dec0fea0de14fb2f4de54b3f5cca60e23`.
+- Scope: Actual conditional live mass weights the feedback curvature threshold, paying current error only on the original live history. Remaining repair debt is confined to ambiguity-weighted negative curvature; the native fine-age estimate is open.
+- Independent review: [audits/native_audit_ambiguity_threshold_feedback.md](audits/native_audit_ambiguity_threshold_feedback.md), blob `84e404e777ed7923415adc27f5de35e0118c70df`. **NO_GAP_FOUND in the stated scope.**
+
+### COS32
+
+- Proof: [notes/alternative_common_flow_one_switch_separation.md](notes/alternative_common_flow_one_switch_separation.md), blob `94b4a1aab3eb394dc8d3be936f8a973798f30617`.
+- Scope: One genuinely common smooth ordered flow can make the two one-switch endpoint components have arbitrarily small overlap. Higher-switch histories and native source constraints are not covered.
+- Independent review: [audits/receiving_audit_common_flow_one_switch_separation.md](audits/receiving_audit_common_flow_one_switch_separation.md), blob `de2daf81e869ef546b7592074262e04635945e7f`. **NO_GAP_FOUND in the stated scope.**
+
+### BDC32
+
+- Proof: [notes/alternative_bump_diagonal_cost_necessity.md](notes/alternative_bump_diagonal_cost_necessity.md), blob `1ca5f0c434c3155b2012d5a41a9bdad7f0bf6bd1`.
+- Scope: A smooth exact constant-row solution shows that the bump diagonal cannot be replaced by a radius-independent source using only the same fixed separated modes. It is a local nonnative calibration.
+- Independent review: [audits/root_audit_bump_and_cone_calibrations.md](audits/root_audit_bump_and_cone_calibrations.md), blob `c277d5bbd8e8aadd18637d3e804dbd43b37672a3`. **NO_GAP_FOUND in the stated scope.**
+
+### ICG32
+
+- Proof: [notes/native_independent_cone_grid_occupation_calibration.md](notes/native_independent_cone_grid_occupation_calibration.md), blob `f71aa99d17c1cbe31f6bb63e836d624c4f0ba024`.
+- Scope: Two DIFFERENT bounded cone drifts with the same mode clocks concentrate occupation on disjoint moving grids. This does not refute a common drift or the native source constraints.
+- Independent review: [audits/root_audit_bump_and_cone_calibrations.md](audits/root_audit_bump_and_cone_calibrations.md), blob `c277d5bbd8e8aadd18637d3e804dbd43b37672a3`. **NO_GAP_FOUND in the stated scope.**
+
+### HLC32
+
+- Proof: [notes/alternative_hardcap_logarithmic_hessian_and_translation_entropy.md](notes/alternative_hardcap_logarithmic_hessian_and_translation_entropy.md), blob `1ebd563ca1b228bb7b1c50e4796836dd92aada3a`.
+- Scope: Global higher logarithmic derivatives, full-tail translation entropy and a prior-uniform lower logarithmic Hessian for the nonstable observer. The resulting complete nonnegative-loss jump bound has an explicit inverse-age cost; native boundary payment is not inferred.
+- Independent review: [audits/root_audit_hardcap_logarithmic_hessian.md](audits/root_audit_hardcap_logarithmic_hessian.md), blob `e1c8b3cf07f772f02ad68426c8ff3353fef76d80`. **NO_GAP_FOUND in the stated scope.**
+
 ## Live obligations and next work
 
-NQF/WNC/HLS/OFD give ordinary kinetic scales, exact probability amplification, positive own-amplitude dissipation and controlled logarithmic score prices. NBC pays the true live source. NCR isolates the original negative conflict curvature. PFC now constructs its regularized common feedback experiment at each fixed classical stage; the same-history conflict estimate, full faces and native uniform schedule remain open.
+VSL now gives a common full stable velocity-only envelope law at exact ORIGINAL position, with a sharp source independent of its velocity penalty. It keeps complete original curvature and receiving gaps, and its actual winner drift approaches the center velocity without an additional source price. Common communication exceeding the native retention error is still open. BPM/BPU/CSF provide a separate actual finite-mode system with precise radius costs; BDC and COS show why those costs and shared higher-switch history cannot be bypassed.
 
-SCM/SDE/SMU give an actual compatible-envelope source and phase-time entropy construction at every sigma<2. LRS now gives a simpler full constant-row source with a sublinear height debit; synchronous actual-record futures extend SER's same-position exact sharp-native exclusion to EVERY stable order. General sharp anchors may remain spatially separated, and a velocity-only normalization does not supply the required zero-birth source. FAN specifies the remaining focal-age and geometry issues. OTM supplies a one-sided fixed-metric time modulus for bounded envelope recoveries.
+NCR/PFC/ATF now give actual feedback laws and source-paid current errors at each fixed classical stage. The remaining debt is ORIGINAL negative curvature at genuinely ambiguous sending states. Its native integrated bound, full fine/coarse faces and uniform schedule remain unproved. NQF/WNC/HLS/OFD/NBC retain the nonstable observer and live-source tools.
 
-Next actions: prove a finiteness-domain propagation statement for EPI's checked ORIGINAL off-contact supersolutions, or a valid sharp-pair normalization; estimate NCR/PFC's conflict curvature over the actual native history. The general-record constant-future ledger remains a scoped probe. Generic center density, unique contacts almost everywhere, frozen signs and absolute coefficient sums do not close those gates.
+EPI reconstructs the inherited FLR original off-contact finite-locus reduction with a structural additive source, LRS every-time properness and OTM alignment. VPE/VCP preserve original spatial projections and true-path receiving fibers. Finite-domain propagation is still the inherited open obligation. LRS/SER's all-order same-position exact sharp-native exclusion remains valid, but no general zero-birth normalization follows.
+
+Next actions: a source-sensitive spatial/occupation comparison for VSL's genuinely common law, or a complete native ambiguity-weighted conflict estimate for ATF. Generic phase density, independent drift cones, one-switch common Jacobians and frozen current signs do not supply these conclusions.
 
 ## Preservation
 
-The first four milestones are pushed on `research/2026-11-19-morning-continuation`, latest `06587fb108d34a438cd47f35fed2f4a5ef481a04`. The fifth ordinary milestone is being prepared from the present checked chain and scoped probes. Historical supporting files remain unchanged. Fixed deadline: **13:15:45 UTC**; the run is continuing.
+Five milestones are pushed on `research/2026-11-19-morning-continuation`, latest `6fe631f77bcb38cac7ae9e4edb384711ced66956`. The sixth ordinary milestone is being prepared from these checked arguments and explicitly scoped probes. Historical supporting sources remain unchanged. Fixed deadline: **13:15:45 UTC**; foreground research continues.

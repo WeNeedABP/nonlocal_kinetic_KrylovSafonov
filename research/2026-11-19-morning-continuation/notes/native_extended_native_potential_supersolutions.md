@@ -403,8 +403,24 @@ The following relevant method obstructions were also read in full:
   in that window, blob `4d3f1b3d2852b2e2ba07cfad265f07edfae3f859`, audit
   `501f2ddf141ebe1765e15d5c29ccf86c0f177ff1`.
 
-The present contribution is the simultaneous original-field Gamma
-construction, the full-tail off-contact viscosity passage, its precise
-finite-domain separation through OTM, and the original lower-test
-velocity-fiber consequence. The final transport propagation is left
-as an explicit mathematical obligation.
+An additional exact provenance check was completed after writing the
+first version. The older FLR source,
+`research/2026-11-04-window/challenge_native_finite_locus_reduction.md`,
+blob `9b1d427185a693d19b7930ff652bf8a839cddb37`, and its audit
+`core_audit_native_finite_locus_reduction.md`, blob
+`ad0ad58a21bcd480dfd2a9079dfb11c8afd143a4`, were then read in full.
+FLR already proves synchronized common epigraph limits, finite-sublevel
+separation, the original full-tail lower-test/Fatou passage, and the
+almost-everywhere original receiving-fiber consequence. Its source
+has the form C_H H and its synchronization uses the earlier NET
+selected continuation. It already states essentially the same open
+finite-height propagation gate.
+
+Accordingly EPI32 reconstructs and refines that EXISTING reduction on
+the current ZBU/LRS/OTM chain: the structural ADDITIVE source is
+retained, LRS gives properness at every prescribed interior time, OTM
+gives an independent fixed-metric recovery-time alignment, and Section
+8 adds the stated deterministic envelope bounds. The off-contact
+viscosity and finite-fiber mechanism itself is not first introduced
+here. The final transport propagation remains the inherited explicit
+mathematical obligation.
