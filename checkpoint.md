@@ -7,7 +7,7 @@
 - Start: **2026-11-19 14:59:36 UTC** (15:59:36 Europe/Zurich).
 - Deadline: **2026-11-19 21:59:36 UTC** (22:59:36 Europe/Zurich).
 - Seven hours authorized by the current launch. Latest observation for this
-  checkpoint: **17:59:43 UTC**, about **3h00m elapsed**. Four hours remain;
+  checkpoint: **18:46:33 UTC**, about **3h47m elapsed**. About 3h13m remain;
   continue actual substantive work while the environment permits it.
 - Repository `lukasniebel/nonlocal_kinetic_KrylovSafonov`; branch
   `research/2026-11-19-duality-regularisation`; initial main
@@ -18,11 +18,12 @@
 - Published milestones: `f0961997949bb9dda96f571684bf03a46fcebff8`,
   `1621445263feae351fd02d9adc64a16a71757bb9`,
   `a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6`, and
-  **`80237b359d834e39e104409ee699fb9034ac2376`**, pushed at 17:27:09 UTC.
-  This fifth bundle is being prepared/verified; the actual Git receipts
+  `80237b359d834e39e104409ee699fb9034ac2376`, and
+  **`f8e599959f07fb68ef39932d18d2ee3de38cbabb`**, pushed at 18:05:51 UTC.
+  This sixth bundle is being prepared/verified; the actual Git receipts
   determine whether its commit and branch update have occurred.
 - Every changed navigation version is archived under
-  `docs/research/archive/2026-11-19-duality-milestone-*`. Fourth-milestone
+  `docs/research/archive/2026-11-19-duality-milestone-*`. Fifth-milestone
   verification is in this window's provenance. Historical research,
   authoritative target, catalogs and integrated-source ancestry remain intact.
 
@@ -36,7 +37,71 @@ constant. Preserve original equation/exterior values, full receivers/tails,
 source norm and quantifiers. Increment evenness is not receiver symmetry.
 The exact target, copied below, remains OPEN.
 
-## Strongest supported results and evidence
+## Leading new result and exact remaining gate
+
+All short paths below are in this window. The original target remains OPEN.
+
+1. `notes/root_one_sided_semiconcave_selector.md`,
+   `dc05113153b9880f6b186273d927c896046d660e`, audit
+   `e08eb8a1b837161d67ea25f8c3255eb15678e5a5`: an upper-baseline relative
+   selector uses only positive semiconcavity and has finite preterminal L1
+   row variation with no independent observation width. Actual thinning
+   gives uniqueness and density domination. Its independent no-proposal
+   event gives `omega>=exp(-A_prop) beta0`, and common continuation retains
+   that mass through the focus.
+2. The fixed SAME-q source passage is now proved, not an open premise:
+   `notes/duality_same_row_semiconcave_source_passage.md`,
+   `1a8d2f565af07108adc231acdea6e15f523a0f61`, audit
+   `e7e33c614041335970267ab7a6c159581aebb565`. Smooth the constant-upper-row
+   equation with its explicit finite perturbation; its commutator tends
+   uniformly to zero. Actual occupation AC and Fatou retain the reserve
+   from the point entrance. A smooth-log passage proves the conditional
+   source budget without assuming an unsmoothed generalized Ito identity.
+3. `notes/root_one_sided_sublinear_source_budget.md`,
+   `95bb324da3eef74d28c36e868023ae8310b75be7`, audit
+   `5b3e815acceab836813be95b892a0d9b46ece7ce`: without a stable copy, the
+   cap and inverse-Gramian argument allow sigma/2<beta<1. Keep local
+   curvature beta u^(beta-1)K. With r=sigma/(2beta), the source is
+   `a0 F+b F^(1-r)-R`, and a stopped Bihari estimate pays the endpoint
+   PLUS the entire reserve by
+   `B_sub=exp(A0)[(ST)^(sigma/2)+C Q0^(sigma/2)e0^(1-sigma/2)]^(2beta/sigma)`.
+   Every positive exponent k in e=e0(c/T)^k suffices for this source.
+   This removes exponential selector-reaction amplification from retention.
+4. `notes/root_logarithmic_dini_from_curvature_source.md`,
+   `a749e3ab9bd294653e0c1df1de3ae88b9f7b9329`, audit
+   `ab985cf072945fcca8fa8fe6a8fecaa5f9acbe64`: critical Dini cost is bounded
+   by `C log(1+R/(c_R e F))` on the actual source. The own-birth logarithmic
+   reserve starts with beta log2 at T/2, not log(M/ST). EAD applies to the
+   selected law's phase-time occupation. It gives no terminal overlap.
+
+The global guard (`8640beed...`, audit `f1e25fa7...`) keeps active original
+contacts in a fixed PDE buffer and retains R>=lambda/8 times full absolute
+curvature. The original colour receiving proof applies directly without
+copy matching. The remaining sufficient gate compares B_sub times its
+honest height/flip constants with common mass. Its proposal bound still has
+`A_prop<=C(beta Q0/(ST))^(sigma/2)e0^(-sigma/2)`. No native fixed parameters
+satisfying the strict comparison have been proved. Do not declare the
+theorem resolved from these improved interfaces.
+
+The same-kernel stable core (`d41d440...`, audits `01a3d445...`, `25722233...`)
+and product-observer alternative (`8e42b953...`, audit `e44290c...`) also
+absorb their small-core replacement into the SAME curvature reserve.
+Their remaining Jensen and outer-action costs are explicitly separate.
+
+The newest finite-height specialization is
+`notes/mollification_static_metric_one_sided_retention.md`,
+`a58053936244ec28ab656f8e226518220c6d3d8b`, root audit
+`ea8697baa49d5d180b975903cc1c95937494e915`. Two envelope low sets already
+suffice for terminal separation, so fixed full-phase H and the linear cap
+beta=1 remove the focusing reaction entirely. Constant e has finite full
+proposal integral proportional to `(K_*/(eS))^(sigma/2)T^(1-sigma/2)`.
+Its B16a retains both the true endpoint and all reserve; B19 is an explicit
+simpler conditional gate, still unproved. The inverse-likelihood diagnostic
+`58eacfc78b6a4b8d0bd32ef6114cd1826060a6f7` records that exponent-one tilting
+returns exactly the upper-reference drift; its local minimal-reserve
+countertest is not an obstruction to an integrated argument or the target.
+
+## Earlier established results and evidence
 
 All short paths are relative to `research/2026-11-19-duality-regularisation/`.
 The complete current source/review index records hashes and exact audit scope.
@@ -103,7 +168,7 @@ The complete current source/review index records hashes and exact audit scope.
   `d0821129d649ddee93f9388dbfb7c63505110de8`, pays adverse SINGLE-DENSITY
   Cauchy entropy in the useful negative auxiliary direction if a>1/sigma.
   It does not pay a power-pair or a moving sheared-Bessel term. Independent
-  review is underway at this checkpoint.
+  review is complete at audit `179bf97ec07b8727811f26079b2e49a7c9e50eca`.
 - The fixed-m shift-entropy/flux theorem was already proved by challenge
   at `17c91d6757853117d5e2172c1a5c98baca459756`, audit
   `14a388026adaf092c727cce19af2234ab1682278`. Root's parallel reconstruction
@@ -144,19 +209,22 @@ full-phase-dependent row. Keep fixed small T, then classical j, then alpha.
 
 ## Active continuation
 
-Root owns navigation/publication, cross-route synthesis and the adverse
-Cauchy charge. Adjoint is deriving the polynomial-observer/sheared-potential
-comparison and exact moving derivative. Challenge audits that observer and
-is testing a genuine source-correct physical fine-face estimate. Kinetic
-is testing the common-union-row C17 gate and sharper retention/overlap.
+Root owns navigation/publication and synthesis of the direct one-sided
+source and overlap. Adjoint is testing source-correlated inverse likelihood
+after the audited source bridge. Kinetic is checking the exact native
+retention gate and the hidden-velocity limits of forecast-only envelopes.
+Challenge is retaining the actual two-clock entropy calculation and its
+physical-trace requirement, and independently auditing new source estimates.
 
-**Next executable action:** write the exact original-mass background entropy
-and/or sheared-Bessel rectangle with the new reverse-carrier budget, showing
-the power on EVERY coefficient-label and relative-Fisher error; alternatively
-obtain a relative source bound on the actual common component for C17.
+**Next executable action:** obtain an integrated relative source/common-mass
+estimate that improves the deterministic proposal loss, or close a physical
+entropy boundary using actual clock chronology. The straightforward local
+F-weighted inverse test must keep its exact upper-reference drift; a
+characteristic noise-only wedge does not by itself reach the physical b du
+trace. Neither point is a target counterexample.
+
 Continue until the fixed deadline, an audited complete resolution, or an
-actual execution boundary. No background continuation is claimed after a
-final reply.
+actual execution boundary. This remains an interim checkpoint.
 
 ## Exact target
 

@@ -1,61 +1,64 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**The unrestricted Hölder theorem remains open.** Read the complete
-[authoritative target](docs/research/TARGET.md), retained verbatim in the
+**The unrestricted Hölder theorem remains open.** The complete
+[authoritative target](docs/research/TARGET.md) is retained verbatim in the
 [checkpoint](checkpoint.md). Increment evenness is not receiver symmetry.
 
 ## Active duality and regularisation continuation
 
-Fixed authorized window: **19 November 2026, 14:59:36–21:59:36 UTC**
-(15:59:36–22:59:36 Europe/Zurich). Branch:
-`research/2026-11-19-duality-regularisation`, from integrated main `e06c2ac`.
-The [window overview](research/2026-11-19-duality-regularisation/README.md)
-and [exact source/audit index](research/2026-11-19-duality-regularisation/SOURCE_INDEX.md)
-locate the complete proofs, reviews, and preserved versions.
+Fixed authorized window: **19 November 2026, 14:59:36–21:59:36 UTC**.
+Branch: `research/2026-11-19-duality-regularisation`, from integrated main
+`e06c2ac`. The [window overview](research/2026-11-19-duality-regularisation/README.md)
+and [source/audit index](research/2026-11-19-duality-regularisation/SOURCE_INDEX.md)
+locate complete arguments and exact reviewed versions.
 
-- **Original-law density-weighted spread:** the
-  [current-position theorem](research/2026-11-19-duality-regularisation/notes/duality_raw_position_density_weighted_gap.md)
-  gives a structural all-normal velocity-spread gap under rho^p at Gaussian
-  width `L h^(1+1/sigma)`, for every fixed p>=1 and every existing original
-  law, without initial moments. A moving focus cancels transport exactly.
-- **Honest stopped cohorts:** the [true-exit/pressure ledger](research/2026-11-19-duality-regularisation/notes/challenge_large_mark_killing_relative_gap_and_affine_pressure.md)
-  and [Student-observed moments](research/2026-11-19-duality-regularisation/notes/duality_student_observed_relative_cohort_moments.md)
-  pay relative exits and give every-output conditional moment bounds. The
-  [pointwise gap](research/2026-11-19-duality-regularisation/notes/duality_student_killed_pointwise_deficit_gap.md)
-  gives a matching covariance floor. Fresh-cohort pressure has a sharp
-  scale loss; it does not remove the spatial blur.
-- **Bounded entropy:** [density localization](research/2026-11-19-duality-regularisation/notes/duality_bounded_density_localization_and_auxiliary_entropy.md),
-  its [physical transport/Fisher identity](research/2026-11-19-duality-regularisation/notes/duality_bounded_entropy_physical_transport_fisher.md),
-  and the [outer-deficit collision estimate](research/2026-11-19-duality-regularisation/notes/root_bounded_outer_deficit_collision.md)
-  now use compatible, explicitly paid original carriers. Polynomial kinetic
-  tails [improve the reverse Fisher comparison](research/2026-11-19-duality-regularisation/notes/duality_kinetic_cauchy_reverse_carrier_budget.md);
-  the physical fine-scale boundary still needs a proof.
-- **A common focusing row:** the [remaining-time stable regularisation](research/2026-11-19-duality-regularisation/notes/mollification_remaining_time_stable_smoothing.md)
-  retains full receivers and has an integrable source. [Relative sign smoothing](research/2026-11-19-duality-regularisation/notes/mollification_relative_sign_path_equivalence.md)
-  gives preterminal path equivalence and a common terminal phase component
-  for two entrances using the SAME union row. [Colour retention](research/2026-11-19-duality-regularisation/notes/mollification_focusing_union_colour_retention.md)
-  transfers averaged original receiving work to actual centre flips.
-  Its explicit source-versus-common-mass gate is conditional and unclosed.
+- **A direct common selected law:** the [one-sided upper selector](research/2026-11-19-duality-regularisation/notes/root_one_sided_semiconcave_selector.md)
+  uses only upper curvature, with no extra observation width. It has finite
+  preterminal thinning, an actual density bound, and common mass
+  `exp(-A_prop) beta0` from a literal no-proposal event. The
+  [fixed-row source passage](research/2026-11-19-duality-regularisation/notes/duality_same_row_semiconcave_source_passage.md)
+  is independently audited and introduces no new Pucci Jensen error.
+- **A simpler finite-height version:** the [static full-metric theorem](research/2026-11-19-duality-regularisation/notes/mollification_static_metric_one_sided_retention.md)
+  uses already separated envelope low sets, so it needs no terminal
+  focusing. A linear cap removes metric reaction; the entire proposal
+  budget is finite for sigma<2. Its explicit source/overlap gate is open.
+- **Improved source and occupation estimates:** a [sublinear stopped budget](research/2026-11-19-duality-regularisation/notes/root_one_sided_sublinear_source_budget.md)
+  permits `sigma/2<beta<1` and controls the true endpoint plus the full
+  reserve without exponential amplification by the selector reaction.
+  A [logarithmic critical-Dini bound](research/2026-11-19-duality-regularisation/notes/root_logarithmic_dini_from_curvature_source.md)
+  uses the actual retained curvature source; its entropy consequence is
+  phase-time only. Both have matching written audits.
+- **Relative small-core regularisation:** the [stable same-kernel estimate](research/2026-11-19-duality-regularisation/notes/mollification_same_kernel_relative_small_core.md)
+  and [product-observer alternative](research/2026-11-19-duality-regularisation/notes/root_product_observer_relative_small_core.md)
+  absorb the core rounding cost into the same curvature reserve. The
+  stable route retains its Jensen source; the outer hard-sign action
+  does not acquire the relative selector's action estimate.
+- **Original-law spread and entropy:** current-position density-weighted
+  spread, honest killed cohorts, Student conditional moments, and bounded
+  entropy remain established in their exact scopes. Polynomial kinetic
+  tails pay improved reverse Fisher budgets. The original-mass physical
+  fine-scale boundary remains unclosed; the [entropy rectangle](research/2026-11-19-duality-regularisation/notes/challenge_original_mass_background_entropy_rectangle.md)
+  and [critical shear test](research/2026-11-19-duality-regularisation/notes/duality_oblique_bessel_scores_and_critical_shear_clock.md)
+  identify the remaining weights without assuming an unavailable estimate.
 
-**Next:** close either a source-correct spatial entropy boundary estimate,
-or the displayed same-union-row retention/overlap inequality. The original
-positive source, observation scale, true exits, and limiting order remain.
-General full-phase adjoint Lq/LlogL is excluded by HPS; a single prescribed
-focal time may have singular spatial law. Neither is a target counterexample.
+**Current bottleneck:** the [colour-retention criterion](research/2026-11-19-duality-regularisation/notes/mollification_focusing_union_colour_retention.md)
+now has a direct source-compatible law and stronger loss bounds, but no
+fixed native parameter choice makes the loss smaller than the actual
+common mass. Next: source-correlated overlap/retention, or a source-correct
+physical entropy boundary from actual clock chronology. Keep every original
+receiver, true exit and the fixed-T/classical-first limiting order.
 
 ## Preserved prior research
 
 The [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md)
 and [preservation report](docs/research/integration-2026-11-19/README.md)
-retain earlier results and exact versions. NGB/KCS/MAL already established
-related noisy-position spread; GHO and TSA already used polynomial/stable
-observers. Current work extends precise interfaces, not those general ideas.
-The inherited RWO32 margin is `c T^P`, `P=3+2sigma+min(d,sigma)`; its
-same-history upper gate remains unproved. Keep fixed T, then classical j,
-then outer alpha for that route.
+retain earlier results. FEC already used the upper small-core baseline;
+GHO/TSA already used heavy-tail observers. New claims concern the precise
+interfaces above. HPS excludes blanket full-phase adjoint integrability;
+singular focal laws and the contact-fan diagnostic are not target
+counterexamples. The inherited same-history RWO32 upper gate remains open.
 
 [Summary](SUMMARY.md) · [Current state](docs/research/CURRENT_STATE.md) ·
 [Open obligations](docs/research/OPEN_PROBLEMS.md) ·
 [Historical catalog](docs/research/catalog-2026-11-19-integrated/README.md).
-Written audits apply only to their named versions and scopes; they are not
-formal verification of the target.
+Written audits apply only to named versions and scopes.

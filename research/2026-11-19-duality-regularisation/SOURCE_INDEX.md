@@ -770,3 +770,191 @@ STATUS: PRESERVED_SOURCE_VERSION
 SUMMARY: A bounded Bessel shift entropy pays the matrix-flux score mismatch. Complete statement and version-matched audit govern; no target closure is inferred.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Retain the exact original-law, observation scale, physical source, true exit, common-row and auxiliary-boundary premises in the source.
 
+## Sixth milestone: an unsmoothed common law and sublinear source payment
+
+FILE: research/2026-11-19-duality-regularisation/notes/challenge_original_mass_background_entropy_rectangle.md
+SOURCE_HASH: 8a5b81f5933f96e5f5bd4b48c1a191ab48f2ff2a
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Original-mass background entropy: a coercive rectangle and its exact fine-face debt. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_conditional_log_action_inverse_overlap.md
+SOURCE_HASH: a4622146b1d5ee453cf5344b82a9c39ba67feadc
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Conditional log-action control yields an explicit inverse-likelihood overlap. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_inverse_likelihood_local_weight_diagnostic.md
+SOURCE_HASH: 58eacfc78b6a4b8d0bd32ef6114cd1826060a6f7
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Exact inverse-likelihood weights and their local first-order limitation. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_oblique_bessel_scores_and_critical_shear_clock.md
+SOURCE_HASH: 5c51a5f875dbea549353aca15a0fc4adcccf6376
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Oblique Bessel scores and the critical clock left by shear cancellation. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_same_row_semiconcave_source_passage.md
+SOURCE_HASH: 1a8d2f565af07108adc231acdea6e15f523a0f61
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Passing the semiconcave source to the same one-sided actual law. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/duality_sheared_bessel_cauchy_entropy_and_averaged_fisher.md
+SOURCE_HASH: 1bfbdaf90477b4718f982997fa7f79e58e9a8814
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Sheared Bessel carriers: logarithmic comparison and an averaged Fisher budget. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_global_height_guard_and_conditional_action.md
+SOURCE_HASH: 8640beed086a04e7a13c4191372426f749e8aa2b
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A bounded height guard makes the focusing source global and pays conditional row action. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_same_kernel_relative_small_core.md
+SOURCE_HASH: d41d440b1aee4ac2af1810e6693742dfc296e6ca
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A same-kinetic-kernel small-core estimate paid by full curvature. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/mollification_static_metric_one_sided_retention.md
+SOURCE_HASH: a58053936244ec28ab656f8e226518220c6d3d8b
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: Static full-phase envelopes: linear-height retention and a finite full-horizon proposal budget. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_logarithmic_dini_from_curvature_source.md
+SOURCE_HASH: a749e3ab9bd294653e0c1df1de3ae88b9f7b9329
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A logarithmic critical-Dini budget from the actual curvature source. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_one_sided_semiconcave_selector.md
+SOURCE_HASH: dc05113153b9880f6b186273d927c896046d660e
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A one-sided semiconcave selector with no observation-width loss. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_one_sided_sublinear_source_budget.md
+SOURCE_HASH: 95bb324da3eef74d28c36e868023ae8310b75be7
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A sublinear source budget for the one-sided selector. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/notes/root_product_observer_relative_small_core.md
+SOURCE_HASH: 8e42b95336c7a208ce2fd5ffe9b5061a0a537612
+STATUS: AUXILIARY_RESEARCH_SOURCE_REVIEW_SCOPE_REQUIRED
+SUMMARY: A product observation with a relative small-mark curvature bound. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_focusing_union_colour_retention.md
+SOURCE_HASH: 234a322b1ad2d390fa9a1df63ede8ea8aee2d1c7
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: focusing union colour retention. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_global_guard_conditional_action.md
+SOURCE_HASH: f1e25fa750647684ec760a00c74062c2bfa4cf96
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: global height guard and conditional action. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_kinetic_cauchy_reverse_carrier.md
+SOURCE_HASH: 4078b05850304751302387eb58609d5b50a1f765
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: kinetic Cauchy reverse-carrier budget. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_oblique_bessel_critical_clock.md
+SOURCE_HASH: 29116e51d16f4b4e03dfb02dc50217496dc3bd51
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: oblique Bessel scores and the critical shear clock. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_root_bessel_shift_bibliographic_amendment.md
+SOURCE_HASH: 0f74d02c8db3e9e7f92481a9d71e2fad4356bfc3
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Bessel reconstruction: exact bibliographic amendment receipt. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_same_kernel_small_core.md
+SOURCE_HASH: 25722233f0f56f144f11c4cf9aee077d324d7459
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: same-kernel relative small-core payment. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_same_row_semiconcave_source.md
+SOURCE_HASH: e7e33c614041335970267ab7a6c159581aebb565
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: same-row semiconcave source passage. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/challenge_audit_sublinear_one_sided_source.md
+SOURCE_HASH: 5b3e815acceab836813be95b892a0d9b46ece7ce
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: sublinear one-sided source budget. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_one_sided_semiconcave_selector.md
+SOURCE_HASH: e08eb8a1b837161d67ea25f8c3255eb15678e5a5
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of the one-sided semiconcave selector. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_original_mass_background_rectangle.md
+SOURCE_HASH: a2805d16c2baed8169cb07dc8221ca3226dfa626
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: original-mass entropy rectangle and its fine-face debt. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/duality_audit_product_observer_relative_core.md
+SOURCE_HASH: e44290c082af8ab9dd2319e3908408c38440f587
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: product observer and relative small-core payment. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_conditional_inverse_overlap.md
+SOURCE_HASH: e57b1693a5f4a03cf3f9c52b2559e4bb3105c21c
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: conditional log-action and inverse-likelihood overlap. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_sheared_cauchy_averaged_fisher.md
+SOURCE_HASH: 66a90c46610257771cd44912611902b30b12699f
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: sheared Cauchy carrier comparison and averaged Fisher. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_source_logarithmic_dini.md
+SOURCE_HASH: ab985cf072945fcca8fa8fe6a8fecaa5f9acbe64
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: logarithmic critical-Dini budget from curvature source. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/mollification_audit_subscale_kinetic_cauchy_entropy.md
+SOURCE_HASH: 179bf97ec07b8727811f26079b2e49a7c9e50eca
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit: subscale kinetic Cauchy single-density entropy payment. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_same_kernel_relative_small_core.md
+SOURCE_HASH: 01a3d445fe834955d4d0cb3fbe5bbc0d23c4f50f
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Independent audit of the same-kernel relative small-core theorem. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/audits/root_audit_static_metric_one_sided_retention.md
+SOURCE_HASH: ea8697baa49d5d180b975903cc1c95937494e915
+STATUS: WRITTEN_AUDIT_EXACT_SCOPE
+SUMMARY: Root audit of the static full-metric one-sided retention theorem. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+
+FILE: research/2026-11-19-duality-regularisation/versions/mollification_static_metric_one_sided_retention_v1.md
+SOURCE_HASH: f1b287344e4ee2492c9311ccc1ed91235cc2dedc
+STATUS: PRESERVED_SOURCE_VERSION
+SUMMARY: Static full-phase envelopes: linear-height retention and a finite full-horizon proposal budget. Complete statement and version-matched audit govern; no target closure is inferred.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Preserve actual original-law carriers, full receivers, true source and exits, and the native limiting order; the source/common-mass and physical fine-face gates remain open.
+

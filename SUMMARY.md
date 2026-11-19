@@ -67,14 +67,14 @@ SUMMARY: All-dimensional small-order full-class results and their original assum
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read exact sources and matching audits; unrestricted intermediate-order target remains open.
 
 FILE: research/2026-11-19-duality-regularisation/README.md
-SOURCE_HASH: 40c8ef756a5092dab5d68b8bdf9fb6bda222bb50
+SOURCE_HASH: 0060d81eea4d8535562ef06321382f9da9d4c28c
 STATUS: ACTIVE_RESEARCH_INDEX
-SUMMARY: Original-law density-weighted gap, honest killed/Student cohort estimates, bounded entropy and a common focusing-row retention gate; source-versus-overlap and spatial fine-face closure remain open.
+SUMMARY: An audited unsmoothed one-sided common law, same-row source passage, sublinear reserve payment and logarithmic source-Dini bound; the native source/common-mass gate and physical entropy boundary remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
 
 FILE: research/2026-11-19-duality-regularisation/SOURCE_INDEX.md
-SOURCE_HASH: 67ab6ddd0e28053f0254844b38b7c4716ee4af82
+SOURCE_HASH: bba8126d02904cb926db67db7b67e6e80f4ad1c5
 STATUS: ACTIVE_RESEARCH_INDEX
-SUMMARY: Original-law density-weighted gap, honest killed/Student cohort estimates, bounded entropy and a common focusing-row retention gate; source-versus-overlap and spatial fine-face closure remain open.
+SUMMARY: An audited unsmoothed one-sided common law, same-row source passage, sublinear reserve payment and logarithmic source-Dini bound; the native source/common-mass gate and physical entropy boundary remain open.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
 

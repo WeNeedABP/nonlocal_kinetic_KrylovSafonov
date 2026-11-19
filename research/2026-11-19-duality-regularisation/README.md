@@ -1,99 +1,100 @@
 # Duality and kinetic regularisation — 19 November 2026
 
-**ACTIVE; OPEN_TARGET.** Fixed window: 14:59:36–21:59:36 UTC
-(15:59:36–22:59:36 Europe/Zurich). The seven-hour authorization supersedes
-inherited four-hour wording. The complete [target](../../docs/research/TARGET.md)
-is unchanged and copied verbatim in the [checkpoint](../../checkpoint.md).
+**ACTIVE; OPEN_TARGET.** Fixed window: **14:59:36–21:59:36 UTC**.
+The seven-hour authorization supersedes inherited four-hour wording.
+The [complete target](../../docs/research/TARGET.md) is unchanged and copied
+verbatim in the [checkpoint](../../checkpoint.md).
 
-## Current original-law estimates
+## Current leading route: one common law on the original envelope
 
-The [current-position density-power gap](notes/duality_raw_position_density_weighted_gap.md)
-([audit](audits/challenge_audit_raw_position_density_weighted_gap.md)) gives
-`D_p>=gamma_p F integral rho^p` at `delta=Lh epsilon`, `epsilon=h^(1/sigma)`,
-for every existing original predictable even stable law and fixed p>=1.
-No initial moments are required. The [moving-focus denominator](notes/root_moving_forecast_density_power_bound.md)
-ends at ordinary X, and the [weighted collision](notes/duality_density_weighted_adaptive_deficit.md)
-retains the actual source derivative and every mark.
+The [global native-height guard](notes/mollification_global_height_guard_and_conditional_action.md)
+puts every active capped contact in a fixed original PDE buffer and
+retains a source paying the full absolute curvature. All original
+receivers remain. The [one-sided semiconcave selector](notes/root_one_sided_semiconcave_selector.md)
+([audit](audits/duality_audit_one_sided_semiconcave_selector.md)) uses
+`q=u-(u-ell)D_+/sqrt(D_+^2+e^2 F^2)`. Upper semiconcavity suffices:
+negative singular curvature is allowed, and no observation width enters.
 
-The [honest large-mark-killed extension](notes/challenge_large_mark_killing_relative_gap_and_affine_pressure.md)
-([exit/moment audit](audits/duality_audit_large_mark_relative_killing.md),
-[pressure audit](audits/root_audit_large_mark_affine_pressure.md)) has finite
-actual rescaled moments and affine pressure
-`int rho^((d+1)/d)<=C epsilon^(-1) M^((d+1)/d)` on its final half-age.
-The fresh-birth scaling example proves that this loss is real.
-[Student observation](notes/duality_student_observed_relative_cohort_moments.md)
-gives every-output moment upper bounds, uniformly under extra spatial heat;
-its [pointwise killed gap](notes/duality_student_killed_pointwise_deficit_gap.md)
-gives covariance between c epsilon squared and C epsilon squared.
-KCS/MAL antecedents and exact past-cohort restrictions remain explicit.
+On each preterminal interval it is a finite L1 perturbation of the upper
+additive law. Finite chronological thinning constructs its actual common
+Markov law, whose likelihood is bounded above. A literal no-proposal event
+gives common phase mass `omega>=exp(-A_prop) beta0`. Common continuation
+preserves it through the focus without a terminal density assertion.
+The [fixed-row source bridge](notes/duality_same_row_semiconcave_source_passage.md)
+([audit](audits/challenge_audit_same_row_semiconcave_source.md)) smooths the
+constant-row equation and passes the finite perturbation commutator on
+that SAME law. There is no reselected law or new Pucci Jensen source.
 
-## Entropy and the remaining spatial boundary
+The [sublinear source budget](notes/root_one_sided_sublinear_source_budget.md)
+([audit](audits/challenge_audit_sublinear_one_sided_source.md)) improves
+retention for `sigma/2<beta<1`:
 
-[Bounded soft density weights](notes/duality_bounded_density_localization_and_auxiliary_entropy.md)
-pay the mixed auxiliary Hessian without differentiating adaptive normals.
-The [actual transport identity](notes/duality_bounded_entropy_physical_transport_fisher.md)
-uses the full Hessian and the correct velocity carrier. Student moments
-close its relative moment premise for this honest observed cohort.
-The [bounded outer deficit](notes/root_bounded_outer_deficit_collision.md)
-has a positive exact first variation and an original-row collision gap,
-so auxiliary coercivity and physical collision now concern the same entropy.
+    E F_stopped + E int R <=
+       exp(A0)[(ST)^(sigma/2)+C Q0^(sigma/2)e0^(1-sigma/2)]^(2beta/sigma).
 
-The [fixed-Bessel shift entropy](notes/challenge_bessel_shift_entropy_flux_coercivity.md)
-already paid the matrix-flux score mismatch. Root's
-[reconstruction](notes/root_bessel_shift_entropy_and_matrix_flux.md) is
-credited as such, with a simpler kernel-integrability proof. The
-[kinetic Cauchy observer](notes/duality_kinetic_cauchy_reverse_carrier_budget.md)
-changes the reverse-carrier Gaussian threshold to every positive auxiliary
-power. The [adverse-direction single-density charge](notes/root_subscale_kinetic_cauchy_entropy_payment.md)
-is a separate candidate/checked lemma according to its exact matching audit.
-None controls the physical fine-auxiliary-age boundary by itself.
+It keeps the local height in the positive curvature bound and uses a
+stopped Bihari inequality retaining the entire reserve. Every positive
+focusing power k of e(c)=e0(c/T)^k suffices. The old copy moment restriction
+on beta is not imported into this unsmoothed construction.
 
-[Immutable birth-cell pressure](notes/challenge_birth_cell_pressure_and_frostman_threshold.md)
-and the [full-PTC comparison](notes/challenge_full_phase_ptc_cohort_pressure_comparison.md)
-retain the actual chronology and birth faces. The proposed exponent gain
-is dominated by the direct estimate from the same full-PTC premise; no
-bootstrap is claimed. These notes keep their pending/exact audit scopes.
+The [source-correlated critical-Dini estimate](notes/root_logarithmic_dini_from_curvature_source.md)
+([audit](audits/mollification_audit_source_logarithmic_dini.md)) gives
+`Dcrit<=C log(1+R/(c_R e F))`. At an own zero birth its preterminal log
+reserve starts with beta log2, not log(M/ST). The EAD consequence concerns
+phase-TIME occupation only. The separate [conditional inverse theorem](notes/duality_conditional_log_action_inverse_overlap.md)
+has its exact, potentially very small excess exponent; no unproved
+inverse bound is inferred from forward entropy.
 
-## Focusing source, one common law, and a concrete gate
+The [colour receiving theorem](notes/mollification_focusing_union_colour_retention.md)
+retains literal original contacts and paid jumps between opposite low
+colours. For the new direct field there is no copy identification error.
+Its strict source/common-mass gate remains UNPROVED: proposal cost still
+contains `(beta Q0/(ST))^(sigma/2)e0^(-sigma/2)`. Improving retention alone
+does not justify choosing incompatible constants.
 
-The earlier [small-floor barriers](notes/root_small_floor_barriers_and_two_colour_contact_compactness.md)
-and [own-law witnesses](notes/mollification_original_law_small_height_witnesses.md)
-give uniform native low-contact compacts. The [inverse Gramian](notes/challenge_inverse_gramian_concave_metric.md)
-aligns the full metric charge with jump directions and focuses both original
-coordinates. The [terminal source law](notes/mollification_terminal_focal_single_law.md)
-now has a matching [written audit](audits/duality_audit_terminal_focal_single_law.md).
+The [static full-metric specialization](notes/mollification_static_metric_one_sided_retention.md)
+([root audit](audits/root_audit_static_metric_one_sided_retention.md)) simplifies
+this finite-height question further. The two envelope low sets are already
+disjoint, so exact terminal contact fidelity is unnecessary. Fixed H removes
+metric reaction and allows beta=1. Constant e gives a finite FULL-horizon
+proposal budget, terminal density domination and the same direct minorization.
+Its B16a whole-reserve bound is the minimum of a linear ST integrating-factor
+bound and the beta=1 sublinear bound. The simpler native gate B19 is still open.
 
-The [remaining-time stable smoothing](notes/mollification_remaining_time_stable_smoothing.md)
-([audit](audits/challenge_audit_remaining_time_stable_smoothing.md)) pays its
-shrinking-kernel derivative by an actual added stable row, its full Jensen
-tail by an integrable power, and its noncompact copy by an inward-cutoff
-source repair. Its EAD consequence is phase-TIME, not a terminal trace.
+## Other established interfaces and exact limits
 
-The [relative sign selector](notes/mollification_relative_sign_path_equivalence.md)
-([audit](audits/duality_audit_relative_sign_path_equivalence.md)) has a
-multiplicative source and finite full likelihood action before the focus.
-For the SAME union row, unique common continuation propagates a positive
-preterminal phase component to T, even if its terminal image is singular.
-[Colour retention](notes/mollification_focusing_union_colour_retention.md)
-([audit](audits/root_audit_focusing_union_colour_retention.md)) uses the
-SAME copy shift at both receiving endpoints, so its good-copy probability
-multiplies the reserve rather than subtracting a rare-event error.
-Its C17 is an explicit sufficient native contradiction criterion, not a
-proved parameter choice. The original ST source and the worsening overlap
-certificate are the quantitative bottleneck.
+- [Same stable-kernel small-core absorption](notes/mollification_same_kernel_relative_small_core.md)
+  has [root](audits/root_audit_same_kernel_relative_small_core.md) and
+  [independent](audits/challenge_audit_same_kernel_small_core.md) audits.
+  The [product observer](notes/root_product_observer_relative_small_core.md)
+  has its own paid clock derivative and [audit](audits/duality_audit_product_observer_relative_core.md).
+  Neither gives the hard outer selector a relative-action estimate.
+- [Original current-position spread](notes/duality_raw_position_density_weighted_gap.md),
+  [true-exit cohorts and affine pressure](notes/challenge_large_mark_killing_relative_gap_and_affine_pressure.md),
+  [Student moments](notes/duality_student_observed_relative_cohort_moments.md)
+  and [pointwise covariance](notes/duality_student_killed_pointwise_deficit_gap.md)
+  remain valid. Fresh-cohort pressure has a sharp scale loss and does not
+  remove the spatial blur.
+- [Bounded entropy](notes/duality_bounded_density_localization_and_auxiliary_entropy.md),
+  [its physical Fisher ledger](notes/duality_bounded_entropy_physical_transport_fisher.md),
+  and [outer-deficit collision](notes/root_bounded_outer_deficit_collision.md)
+  have compatible original carriers. Kinetic Cauchy tails pay reverse
+  Fisher with every positive auxiliary weight. The [averaged sheared comparison](notes/duality_sheared_bessel_cauchy_entropy_and_averaged_fisher.md)
+  preserves the same weight restriction.
+- The [original-mass rectangle](notes/challenge_original_mass_background_entropy_rectangle.md)
+  and [critical oblique clock](notes/duality_oblique_bessel_scores_and_critical_shear_clock.md)
+  explain why the missing unweighted physical fine-face estimate cannot
+  be supplied by an arbitrary-prior Gaussian or moving-shear bound.
 
-## Continuation discipline
+## Next executable work
 
-Next: a paid physical spatial boundary estimate from the improved reverse
-carrier, or a relative source/overlap estimate satisfying C17. Do not
-promote a positive-blur covariance bound, phase-time entropy, initial
-smearing, or separate-row densities to the missing conclusion. HPS and
-the one-contact-fan entropy counterexample retain their exact scopes.
-PRF/RWO are away-from-focus coefficient-class theorems. All original
-receivers, true exits, shared-field identities and fixed-T/classical-first
-limits must survive the chosen route.
+Derive a relative source/common-component estimate on the selected law,
+or pay the original-mass physical trace using actual two-clock chronology.
+Local F-weighted inverse likelihood tests and the exact native parameter
+gate are active, not complete results. The full original source, true
+exits, original receiving fibres and classical-first limits remain.
+HPS, KES and the one-contact-fan counterexample retain their exact scopes.
 
-The [source/review index](SOURCE_INDEX.md) freezes the complete current
-inventory. Previous navigation is archived exactly; historical research
-and raw computations remain unchanged. Publication uses the complete
-remote tree, never the selective local materialization.
+The [source/review index](SOURCE_INDEX.md) freezes versions. Historical
+research and prior navigation are preserved exactly. Publication extends
+the complete remote tree rather than the selective local materialization.
