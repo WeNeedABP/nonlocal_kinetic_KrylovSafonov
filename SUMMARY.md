@@ -1,6 +1,8 @@
-# Integrated research summary — 19 November 2026
+# Research summary — 19 November 2026, duality continuation
 
-**OPEN_TARGET.** The exact [target](docs/research/TARGET.md), full receiving tails, bounded classical-solution assumptions, Euclidean interior norm and fixed structural constants are unchanged. Increment evenness does not imply source–receiver symmetry. A refutation must defeat every positive exponent at one fixed tuple.
+**OPEN_TARGET.** A newly authorized duality/kinetic-regularisation window is active from 14:59:36 to 21:59:36 UTC. Read the current [window overview](research/2026-11-19-duality-regularisation/README.md) and [source/review index](research/2026-11-19-duality-regularisation/SOURCE_INDEX.md) before the retained integration record below. Original root navigation is archived in this window's `provenance/`.
+
+**Inherited integration record.** The exact [target](docs/research/TARGET.md), full receiving tails, bounded classical-solution assumptions, Euclidean interior norm and fixed structural constants are unchanged. Increment evenness does not imply source–receiver symmetry. A refutation must defeat every positive exponent at one fixed tuple.
 
 Read the [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md) for the substantive synthesis and exact supporting proof/audit versions. The [integration report](docs/research/integration-2026-11-19/README.md) records the preservation and ancestry evidence. This current summary replaces an append-only root index whose historical repeated paths and backticked hashes no longer met the repository's current-summary verifier. Every original byte remains in the archives below; no historical claim or index entry is discarded.
 
@@ -63,3 +65,15 @@ SOURCE_HASH: 349d2ff4173fbb28c016c1c0823369718be70e39
 STATUS: INHERITED_INDEX
 SUMMARY: All-dimensional small-order full-class results and their original assumptions/reviews.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read exact sources and matching audits; unrestricted intermediate-order target remains open.
+
+FILE: research/2026-11-19-duality-regularisation/README.md
+SOURCE_HASH: 794700c33af5a63c7c920a070303f38e4903dc8a
+STATUS: ACTIVE_RESEARCH_INDEX
+SUMMARY: User-directed duality and kinetic regularisation; checked fractional-envelope and critical-graph auxiliary estimates, explicit Bessel matrix/mass interface; exact target open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original barrier source, relative contact losses, same-law communication, and the Bessel original/regularised mass mismatch remain.
+
+FILE: research/2026-11-19-duality-regularisation/SOURCE_INDEX.md
+SOURCE_HASH: 00d16c40247f06ef026fa030bd90b85ab617c553
+STATUS: ACTIVE_RESEARCH_INDEX
+SUMMARY: User-directed duality and kinetic regularisation; checked fractional-envelope and critical-graph auxiliary estimates, explicit Bessel matrix/mass interface; exact target open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original barrier source, relative contact losses, same-law communication, and the Bessel original/regularised mass mismatch remain.

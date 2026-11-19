@@ -1,32 +1,42 @@
-# Integrated repository checkpoint — 19 November 2026
+# Research checkpoint — duality and kinetic regularisation, 19 November 2026
 
-**The unrestricted target remains OPEN.** This is a preservation and navigation checkpoint combining all five branch tips listed in the [integration snapshot](docs/research/integration-2026-11-19/snapshot.json). It is not a new research window. Exact original checkpoints are preserved separately.
+**OPEN_TARGET; active newly authorized research window.** The preceding integrated checkpoint is preserved at `research/2026-11-19-duality-regularisation/provenance/checkpoint-before-run.md`.
 
-## Recorded research state
+## Execution and repository
 
-| Window | Available tip and final observation | Reading boundary |
-|---|---|---|
-| Afternoon main | `da2eb315fe6bf071c5ed886ea092eadf9d1b9da7`; 18 November 22:15:55 UTC | Closed; complete final exact-selector correction and Shannon replacement retained |
-| Late continuation | `58482afd6e5d44c392ac7366aed5ec78f7a97da8`; 18 November 22:19:53 UTC | Closed; original receivers, capping, conditional retention and same-law gaps retained |
-| Morning continuation | `393ad2a2350cc0a40926cce1cfc1db86b02f1de3`; checked 19 November 13:03:56 UTC, committed 13:05:54 UTC | Available record only; no final deadline closeout found |
+- Observed start: **2026-11-19 14:59:36 UTC** (15:59:36 Europe/Zurich).
+- Fixed deadline: **2026-11-19 21:59:36 UTC** (22:59:36 Europe/Zurich).
+- Authorized budget: seven hours; the explicit PROJECT_WINDOW_BUDGET and new-window authorization supersede inherited four-hour wording.
+- Repository: `lukasniebel/nonlocal_kinetic_KrylovSafonov`; observed main tip `e06c2ac8a80f0848d37235abcea25d49100bca60`.
+- Local materialization: `/workspace/scratch/2dcb3b2f1e65/nonlocal_kinetic_KrylovSafonov`. No existing local checkout or user work was present. Shell clone lacks credentials; the authenticated GitHub connector works. Reads are pinned to the observed main tip; writes will preserve the complete base tree through Git Data commits and non-force ref updates.
+- Research branch: `research/2026-11-19-duality-regularisation`, created from the observed main tip. GIT_SYNC: COMMIT_AND_PUSH, explicitly authorized. First research milestone is being prepared; publication status is recorded by the actual GitHub ref.
+- One complete untruncated remote tree inventory was retrieved (9,532 entries including trees). Historical mathematical files and catalogs remain frozen.
 
-Source times above are preserved in UTC; on these dates Europe/Zurich is one hour later. The morning index/checkpoint's 'thirteenth milestone being prepared' predates the commit containing it. The older window README reports an earlier state. Historical active text and launch instructions do not authorize further work.
+## Contract
 
-## Current supported conclusions and open gates
+For each fixed `(d,s,lambda,Lambda)`, prove the stated Euclidean interior Hölder bound uniformly over all increment-even kernels and bounded classical solutions. A refutation must fix one tuple and defeat every positive exponent and finite constant. Preserve full velocity tails, original equation/exterior values, arbitrary measurable base dependence, and all quantifiers. Increment evenness is not source–receiver symmetry.
 
-1. **Afternoon work stays independent.** HAO/HBP/GHR/GMR supply stronger occupation within their exact coefficient or actual-law remainder hypotheses. The complete main index, including SFI30 v3/VHC30 v4's corrected saved selector and CFR30's actual Shannon color-to-field replacement, is retained at its current path. OMC remains conditional on OM0; the signed clipped-field/row covariance and actual normal trace are still unpaid.
-2. **Late compatible-source work retains its scope.** RAP/LAP construct full stable nonsmooth compatible-source laws under their global bounded-classical or safe-contact local hypotheses. CCB/CCR preserve original curvature and original receivers through capping. UFP/CCF31 give a common row and conditional retained color, with real exits, initial errors and source-law premises. These do not establish positive common receiving mass, physical receipt-time transfer, or PES15/CRV11.
-3. **Morning proper classes are explicit.** AFC/UFC32 treat scalar affine forecast coordinates `bx+(c-bt)v`, not arbitrary independent position/velocity dependence. Switching and good-interval extensions retain their parameters. GPI32 retains the full unweighted stable relative-square perturbation norm over all marks and its extra constant dependence.
-4. **The strongest recorded quantitative communication gate is conditional.** RWO32 supplies a lower source-margin scale `T^P`, `P=3+2sigma+min(d,sigma)`. What is missing is `D_(alpha,j)(T) <= omega(T) T^P + native errors`, with `omega(T)->0`, on the SAME maximal-horizon causal feedback histories. Fix small `T`, then take the inner `j` limit, then the outer `alpha` limit. Separate actual forecast laws must each pay their own original source.
-5. **Separate alternatives remain separate.** ODP/ZDH's posterior law still needs positive common original-position occupation on that same law. CCP capacity tails do not imply realized-jump tails. CBO keeps the full filtration product correction. Static calibrations, finite simulations and one-height source-law examples are not target counterexamples.
+## Current results and active action
 
-The [full integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md) gives exact hypotheses, source/audit paths and blobs, corrections, and six distinct remaining routes. CHECKED/NO_GAP_FOUND mean written version-specific scrutiny, not formal verification. No historical experiment was rerun and no full dependency graph was re-proved in this integration.
+The integrated frontier and complete target have been recovered. The unrestricted target remains open. Existing proper coefficient classes and source-law conditional gates retain their original scopes; no old result is imported without its exact proof and audit.
 
-## Preservation and retrieval
+User-directed route: adjoint duality plus kinetic regularisation/Hörmander mechanism, with a specific check of earlier Niebel/local kinetic Aleksandrov work before repeating an argument. Next action: derive the exact adjoint/mollifier commutator under source-increment symmetry and identify a norm in which regularisation can be paid without coefficient continuity.
 
-All 602 new research files are at their original dated paths, all 296 main-only research files survive, and all previous branch commits remain connected through merge ancestry. Original navigation versions and the inherited earlier afternoon index are recorded by [preservation.json](docs/research/integration-2026-11-19/preservation.json). The [new catalog](docs/research/catalog-2026-11-19-integrated/README.md) has a precise immutable payload scope; older catalogs retain their original bytes. The [report](docs/research/integration-2026-11-19/README.md) records validation and boundary conditions for later branch deletion.
+Root owns this checkpoint and current navigation. Separate workers will own disjoint research/audit files.
 
-## Complete authoritative target
+
+### First substantive milestone
+
+- Fractional velocity penalties give full-tail forecast-envelope source `C b^(sigma/p)` and contact p-moment control for `sigma<p<=2`. A separate written audit found no gap at the stated stopped/conditional scope. Choosing p near sigma removes a quadratic certificate restriction, but does not make contact errors small relative to rare communication mass.
+- Critical little-Holder velocity graph exclusion and a logarithmic tube rate have a separate written audit; the premise is not supplied by semiconcavity alone.
+- An all-order positive Bessel matrix potential and exact scale/transport identities are written; a separate written audit found no gap in its auxiliary identities. They preserve the distinction between original mass mu and regularised mass Psi_m*mu.
+- Proofs, precise assumptions, exact hashes and audits: `research/2026-11-19-duality-regularisation/SOURCE_INDEX.md`. No auxiliary result is a theorem for the unrestricted target.
+
+**Next executable action:** derive a coercive dual estimate for the exact Bessel pair with its mixed transport term, and test cohort-relative source/contact payment in the fractional forecast envelope. Preserve the original law, full receiving marks, true exits, and fixed-T native limiting order.
+
+## Exact target
+
+Source: `docs/research/TARGET.md` (blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`), originally the marked block in `launch_message.txt` (blob `524f80602f92cc3a7529e4dff5a6d3a849de0c50`). Retained verbatim below.
 
 <TARGET_PROBLEM_BEGIN>
 
@@ -80,3 +90,4 @@ the stated hypotheses.
 ```
 
 <TARGET_PROBLEM_END>
+

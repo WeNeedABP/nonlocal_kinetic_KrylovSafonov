@@ -1,32 +1,56 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**The unrestricted Hölder question remains open.** This repository integrates the independent 18 November afternoon research on main, the 18 November late continuation, and the 19 November morning continuation through their exact recorded tips. The [authoritative target](docs/research/TARGET.md) is unchanged.
+**The unrestricted Hölder theorem remains open.** The complete authoritative
+problem is [TARGET.md](docs/research/TARGET.md); its hypotheses and quantifiers
+are unchanged. The exact target is also retained in the [checkpoint](checkpoint.md).
 
-| Start here | Purpose |
-|---|---|
-| [Checkpoint](checkpoint.md) | Combined frontier, exact target and next recorded obligations |
-| [Integrated research frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md) | Scoped findings, corrections, proof/audit versions and remaining gaps from all three windows |
-| [Summary](SUMMARY.md) | Short current map and exact source-index identities |
-| [Current state](docs/research/CURRENT_STATE.md), [results](docs/research/RESULTS.md), [open problems](docs/research/OPEN_PROBLEMS.md) | Current synthesis followed by preserved earlier research context |
-| [Integrated catalog](docs/research/catalog-2026-11-19-integrated/README.md) | Complete dated inventory with source-reported summaries and exact Git identities |
-| [Integration and preservation report](docs/research/integration-2026-11-19/README.md) | Input branch tips, original versions, ancestry and reproducible verification |
+## Current continuation — 19 November, duality and kinetic regularisation
 
-## Research windows
+The new user-authorized seven-hour window starts at 14:59:36 UTC and ends at
+21:59:36 UTC (15:59:36–22:59:36 Europe/Zurich). Work is on
+`research/2026-11-19-duality-regularisation`, based on integrated main `e06c2ac`.
+See the [window overview](research/2026-11-19-duality-regularisation/README.md)
+and [exact source/review index](research/2026-11-19-duality-regularisation/SOURCE_INDEX.md).
 
-| Window | Exact source index | Boundary |
-|---|---|---|
-| 18 November afternoon, original main | [Afternoon index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md) | Closed; final corrected selector and Shannon replacement retained |
-| 18 November late continuation | [Late index](research/2026-11-18-late-continuation/SOURCE_INDEX.md) | Closed at 22:19:53 UTC on 18 November; 312 files preserved |
-| 19 November morning continuation | [Morning index](research/2026-11-19-morning-continuation/SOURCE_INDEX.md) | Last checked observation 13:03:56 UTC, committed 13:05:54 UTC; 290 files preserved; no closeout found |
+The requested duality route was already explored in the saved investigation.
+Full phase-space adjoint integrability is ruled out by the inherited HPS
+singular-occupation construction. The present work targets spatial occupation,
+solution-dependent quantities, and exact kinetic regularisation identities.
 
-The two newer windows contribute **602 files**. All **296 research files unique to the original main** remain at their existing paths. The morning branch descends from the late branch; it does not supersede independent afternoon work. Historical active-window wording is preserved as provenance and does not authorize a continuation.
+- A fractional-power forecast envelope has a full-tail source bound
+  `C b^(sigma/p)`, for `sigma<p<=2`, and quantitative contact control. Its
+  auxiliary proof has a separate written audit. Original barrier sources,
+  honest contact stops, and actual receiving profiles remain explicit.
+- A critical little-Hölder graph exclusion strengthens an inherited adjoint
+  geometric estimate. It has a separate written audit; semiconcavity alone
+  does not supply its normal-modulus premise.
+- An all-order Bessel potential gives a positive finite-matrix flux and exact
+  transport/scale identities. A separate written audit found no gap at its auxiliary scope.
+  Physical transport still acts on the original measure, not its potential.
 
-## Current mathematical position
+**Current bottleneck:** obtain a coercive dual estimate while keeping the
+original/regularised mass distinction, or pay source and contact losses on
+the same actual communicating populations. Small unconditioned errors do
+not suffice when the available common mass is itself small.
 
-The established full-class small-order, near-order-two and small-contrast regimes remain in force; unrestricted intermediate orders remain open. Afternoon HAO/HBP/GHR/GMR strengthen occupation estimates within their stated coefficient or same-law remainder classes. SFI30 v3 and VHC30 v4 correct the saved-selector identity and give a scoped actual-future budget obstruction, without the two separated anchors required for a target counterexample.
+## Retained integrated state
 
-Late RAP/LAP/CCB/CCR/UFP/CCF31 give compatible-source laws, original-curvature accounting, capping and conditional color retention. Actual exits, safe contacts, receipt times and same-law signed-current obligations remain explicit. Morning AFC/UFC32 and their switching, good-interval and full relative-square perturbation extensions give proper coefficient-class Hölder results. Their extra hypotheses are not removed.
+The [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md)
+and [preservation report](docs/research/integration-2026-11-19/README.md)
+retain the independent afternoon, late and morning investigations. Their
+source files, historical indexes, catalogs and proofs are unchanged.
+The earlier unrestricted small-order, near-order-two and small-contrast
+regimes remain separately scoped; unrestricted intermediate orders remain open.
 
-The morning RWO32 communication construction yields a lower source margin of order `T^P`, with `P=3+2sigma+min(d,sigma)`. The same-history upper bound `D_(alpha,j)(T) <= omega(T) T^P + native errors`, with `omega(T) -> 0`, is still unproved. Choose fixed small `T` before the inner `j` limit and then the outer `alpha` limit. Afternoon OM0 and clipped-field/row covariance, late PES15/CRV11, and the separate posterior-law occupation/causal-observer routes retain their own laws and hypotheses. [Exact scopes, source/audit pairs and reopening tests](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md).
+The morning RWO32 lower source margin is `c T^P`,
+`P=3+2sigma+min(d,sigma)`. Its required same-history upper defect `o(T^P)`
+is unproved. The order is fixed small T, then the classical limit, then the
+outer sharp-family limit. Other source laws cannot be substituted.
 
-Written statuses such as CHECKED and NO_GAP_FOUND are version-specific research reviews, not formal verification. The integration preserves research records; it does not re-prove all notes or rerun experiments. Numerical outputs remain diagnostics within their recorded scope.
+[Summary](SUMMARY.md) · [Current-state ledger](docs/research/CURRENT_STATE.md) ·
+[Open obligations](docs/research/OPEN_PROBLEMS.md) ·
+[Approach ledger](docs/research/APPROACHES.md) ·
+[Historical integrated catalog](docs/research/catalog-2026-11-19-integrated/README.md)
+
+Written audits record the scope actually reconstructed. They are not formal
+verification, and auxiliary results are not a resolution of the exact target.

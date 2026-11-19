@@ -1,0 +1,16 @@
+{
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "base_branch": "main",
+  "base_commit": "e06c2ac8a80f0848d37235abcea25d49100bca60",
+  "base_tree": "ecc7121fa5255ddb492cfc2f3a8a5e2c98041880",
+  "research_branch": "research/2026-11-19-duality-regularisation",
+  "start_utc": "2026-11-19T14:59:36Z",
+  "deadline_utc": "2026-11-19T21:59:36Z",
+  "authorized_window_hours": 7,
+  "client_timezone": "Europe/Zurich",
+  "mode": "AUTO",
+  "git_sync": "COMMIT_AND_PUSH",
+  "access": "selective local materialization; authenticated GitHub Git Data writes; shell clone lacked credentials",
+  "state": "ACTIVE_OPEN_TARGET",
+  "historical_files": "unchanged; original current navigation archived under this window provenance/"
+}
