@@ -1,7 +1,7 @@
 # Anisotropic sharp-pair selection and the zero-birth transport gate
 
 Date: 19 November 2026 UTC. Author: `/root`.
-Identifier: **ASP32**, version 1.
+Identifier: **ASP32**, version 1.1.
 Status: elementary geometric selection bound and a scoped barrier-cost
 calculation. This is not a new velocity Holder theorem or a completed
 native sharp-profile normalization.
@@ -68,6 +68,12 @@ is permissible only after every relevant classical limit is specified.
 This selection calculation supplies no new source bound at that h.
 
 ## 3. The unsheared barrier has a real transport cost
+
+For the classical barrier claims in Sections 3--4, take N=8 (or a
+larger fixed smooth power). The geometric selection lemma in Section 2
+holds for every N>=2; that alone does not give C1 spatial regularity
+of the barrier away from its inner gauge smoothing when N/(1+sigma)<=1.
+With N=8 and sigma<2 the spatial power exceeds two, as needed here.
 
 Take the usual smoothed alpha-power barrier based on d_A, equal to
 d_A^alpha away from its fixed inner smoothing region. Its velocity

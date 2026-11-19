@@ -256,14 +256,70 @@ NQF32 also has [root review](audits/root_audit_nonstable_causal_factor.md); HLS3
 - Scope: Same-time free-endpoint records have mass proportional to their source duration; they exclude same-position anchors in the exact unit-sharp native family for sigma<1. General normalization remains open.
 - Independent review: [audits/alternative_audit_same_time_endpoint_records.md](audits/alternative_audit_same_time_endpoint_records.md), blob `d5f6d09c8f4687a231fd0713ea4d31c08a2f4c8a`. **NO_GAP_FOUND in the stated scope.**
 
+### LRS32
+
+- Proof: [notes/receiving_constant_lower_row_contact_source.md](notes/receiving_constant_lower_row_contact_source.md), blob `83d0d9c242c1f88cb2d42d2ff8632b2f689086c8`.
+- Scope: For every stable order, an actual constant lower row pays full original-contact curvature and gaps with a sublinear height debit. Synchronous genuine-record futures extend the same-position exact sharp-native exclusion to all orders.
+- Independent review: [audits/alternative_audit_constant_lower_row_contact_source.md](audits/alternative_audit_constant_lower_row_contact_source.md), blob `a65c0c3c9d87df9fcb88f97407fb570c4ab1df9a`. **NO_GAP_FOUND in the stated scope.**
+- Additional review: [audits/root_audit_constant_lower_row_contact_source.md](audits/root_audit_constant_lower_row_contact_source.md), blob `78446e4cd632a5e0e6e9e34ad49ba1d8ea3f7ab8`.
+
+### CMA32
+
+- Proof: [notes/receiving_averaged_contact_atomic_image_calibration.md](notes/receiving_averaged_contact_atomic_image_calibration.md), blob `b853a87db15dc59d73026461741965133d0e380d`.
+- Scope: A nonnative complementary calibration retains atomic averaged original contact images despite a full-phase-density center law; it does not have the native inverse-exponent height scale.
+- Independent review: [audits/alternative_audit_averaged_contact_atomic_image.md](audits/alternative_audit_averaged_contact_atomic_image.md), blob `755f263e406f9ecd3eb42913d743b7eae473c17d`. **NO_GAP_FOUND in the stated scope.**
+
+### CRS32
+
+- Proof: [notes/native_causal_reserved_schedule_entropy.md](notes/native_causal_reserved_schedule_entropy.md), blob `abb397cf4681be45e885d3cf2e08c0cb089bc543`.
+- Scope: Predictable projection of a predeclared reserved schedule extends fixed-metric original-law phase packets to sigma<2/3, and smoothed native packets to sigma<1 with their nonzero birth retained. The metric/retention comparison remains open.
+- Independent review: [audits/alternative_audit_causal_reserved_schedule_entropy.md](audits/alternative_audit_causal_reserved_schedule_entropy.md), blob `8627dc4ae8651f0e7a349c7ec5407a001a77d6eb`. **NO_GAP_FOUND in the stated scope.**
+
+### NCR32
+
+- Proof: [notes/alternative_native_conflict_curvature_history_interface.md](notes/alternative_native_conflict_curvature_history_interface.md), blob `7bcc66dbb9f1842c82728ef53a47f244c3ecb7a1`.
+- Scope: Posterior repair retains all three source reserves and charges only ORIGINAL negative curvature on the declared conflict set. Complete native label resources and current are conditional on paying that same-history debit.
+- Independent review: [audits/native_audit_negative_conflict_curvature_history.md](audits/native_audit_negative_conflict_curvature_history.md), blob `cce39815ab3d13cb533d3a9de4dbe10c11e5600e`. **NO_GAP_FOUND in the stated scope.**
+
+### FAN32
+
+- Proof: [notes/receiving_future_focus_normalization_ledger.md](notes/receiving_future_focus_normalization_ledger.md), blob `d35eba7d6717aad0fd4777f29a44164e2650a58b`.
+- Scope: A homogeneous focal-age penalty forces a small selected age, but neither a positive usable future interval nor the physical narrow-cone geometry. Exact coarse cutoffs and entrance/source costs are retained.
+- Independent review: [audits/root_audit_future_focus_normalization.md](audits/root_audit_future_focus_normalization.md), blob `e935650c6d857dcd32261c61e9fb50f60b266a2c`. **NO_GAP_FOUND in the stated scope.**
+- Additional review: [audits/alternative_audit_future_focus_normalization.md](audits/alternative_audit_future_focus_normalization.md), blob `93d82a7a57b1ab301b4a78ecb2e51edc0240bace`.
+
+### OTM32
+
+- Proof: [notes/root_constant_row_one_sided_time_modulus.md](notes/root_constant_row_one_sided_time_modulus.md), blob `d344d0ff20abe2b745d6ee49c3345c8176064325`.
+- Scope: At fixed metric and bounded entrance height, LRS gives a one-sided upper time modulus of exponent 1/(1+sigma), allowing common-time alignment of bounded recoveries. This is an envelope statement, not original Holder regularity.
+- Independent review: [audits/receiving_audit_one_sided_envelope_time_modulus.md](audits/receiving_audit_one_sided_envelope_time_modulus.md), blob `31af253520e51e6eb36cfee5cde95a3d93972736`. **NO_GAP_FOUND in the stated scope.**
+
+### PFC32
+
+- Proof: [notes/alternative_actual_padded_posterior_feedback_law.md](notes/alternative_actual_padded_posterior_feedback_law.md), blob `1564ce77441c9849912e893879daee284b4f9298`.
+- Scope: A positive finite-proposal renewal construction realizes a genuine common posterior-feedback law at each fixed classical stage. Padding, full baseline tails, conflict curvature and native limiting-order obligations are explicit.
+- Independent review: [audits/root_audit_actual_padded_posterior_feedback_law.md](audits/root_audit_actual_padded_posterior_feedback_law.md), blob `5226444e3d8c2fa842af184fc5bbc477eeef0107`. **NO_GAP_FOUND in the stated scope.**
+
+### EPI32
+
+- Proof: [notes/native_extended_native_potential_supersolutions.md](notes/native_extended_native_potential_supersolutions.md), blob `5ff5bb53f8b2224129023dda5f0f5a8d09023981`.
+- Scope: Simultaneous spacetime Gamma limits retain the ORIGINAL full-tail lower-test supersolution equation, are proper on every interior time slice, and have disjoint finite domains. Original velocity fibers are finite almost everywhere at lower-test points. Transport propagation remains open.
+- Independent review: [audits/root_audit_extended_native_potentials.md](audits/root_audit_extended_native_potentials.md), blob `cc1d437d9b1d20c843ca7087c823dc2bf2cda142`. **NO_GAP_FOUND in the stated scope.**
+
+### VPE32
+
+- Proof: [notes/alternative_velocity_only_envelope_original_projection.md](notes/alternative_velocity_only_envelope_original_projection.md), blob `dbe8949595b198bf16b926f677e2d84bd02cc431`.
+- Scope: Velocity-only infima preserve the exact ORIGINAL finite spatial projection. Lower tests inherit full original velocity curvature and the actual contact-velocity transport inequality; projected propagation is open.
+- Independent review: [audits/root_audit_velocity_only_envelope_projection.md](audits/root_audit_velocity_only_envelope_projection.md), blob `d38857da2bca9f5c873959816cf5158c43928662`. **NO_GAP_FOUND in the stated scope.**
+
 ## Live obligations and next work
 
-NQF/WNC/HLS/OFD now give ordinary kinetic scales, exact probability amplification, positive own-amplitude dissipation, and controlled logarithmic score prices. NBC pays the true live source. The actual signed coefficient/label current remains open; PSD and QRP identify common-row source-constrained alternatives without supplying their full native history or feedback existence.
+NQF/WNC/HLS/OFD give ordinary kinetic scales, exact probability amplification, positive own-amplitude dissipation and controlled logarithmic score prices. NBC pays the true live source. NCR isolates the original negative conflict curvature. PFC now constructs its regularized common feedback experiment at each fixed classical stage; the same-history conflict estimate, full faces and native uniform schedule remain open.
 
-SCM/SDE/SMU extend the actual compatible-envelope source and phase-time entropy construction to every sigma<2, retaining averaged original contacts, smoothing birth, full exits, and fixed-metric color error. This does not prove a common component exceeding that error. The new SER endpoint label removes the rare height/source competition for same-position unit-sharp anchors below order one. The target may still have spatially separated sharp anchors, and a velocity-only normalization does not supply the required zero-birth source.
+SCM/SDE/SMU give an actual compatible-envelope source and phase-time entropy construction at every sigma<2. LRS now gives a simpler full constant-row source with a sublinear height debit; synchronous actual-record futures extend SER's same-position exact sharp-native exclusion to EVERY stable order. General sharp anchors may remain spatially separated, and a velocity-only normalization does not supply the required zero-birth source. FAN specifies the remaining focal-age and geometry issues. OTM supplies a one-sided fixed-metric time modulus for bounded envelope recoveries.
 
-Next actions: develop and audit the all-order post-receipt smoothed freezing extension of SER; test a valid sharp-pair normalization with its full source chronology; exploit the posterior/source dual on actual native histories. Generic center density, unique contacts almost everywhere, frozen signs, and absolute coefficient sums do not close those gates.
+Next actions: prove a finiteness-domain propagation statement for EPI's checked ORIGINAL off-contact supersolutions, or a valid sharp-pair normalization; estimate NCR/PFC's conflict curvature over the actual native history. The general-record constant-future ledger remains a scoped probe. Generic center density, unique contacts almost everywhere, frozen signs and absolute coefficient sums do not close those gates.
 
 ## Preservation
 
-The first three milestones are pushed on `research/2026-11-19-morning-continuation`, latest `884f030cc2b64ddbaf6a6339170421a6e150c947`. The fourth ordinary milestone preserves the present checked chain and scoped probes. Historical supporting files remain unchanged. Fixed deadline: **13:15:45 UTC**; the run is continuing.
+The first four milestones are pushed on `research/2026-11-19-morning-continuation`, latest `06587fb108d34a438cd47f35fed2f4a5ef481a04`. The fifth ordinary milestone is being prepared from the present checked chain and scoped probes. Historical supporting files remain unchanged. Fixed deadline: **13:15:45 UTC**; the run is continuing.
