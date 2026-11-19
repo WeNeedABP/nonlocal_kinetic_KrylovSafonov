@@ -34,12 +34,28 @@ The primary-source applicability check is in
    retains the exact original mass, positive finite-matrix flux, finite signed
    remainder and mixed transport term. [Independent audit](audits/duality_audit_all_order_bessel_potential.md) found no gap in the stated auxiliary identities.
 
+4. [Pair relative entropy](notes/challenge_bessel_pair_kinetic_relative_entropy.md)
+   pays the original-carrier score under a separate kinetic heat flow. The
+   [carrier counterexample](notes/duality_relative_fisher_carrier_obstruction.md)
+   proves that this weight cannot be changed for free.
+5. [Reciprocal Bessel source bound](notes/root_bessel_reciprocal_source_bound.md)
+   gives a logarithmic, integrable charge for the exact common signed source,
+   including the critical power perspective at every stable order.
+   [Independent audit](audits/duality_audit_bessel_reciprocal_source_bound.md).
+   The [physical/auxiliary ledger](notes/challenge_physical_auxiliary_bessel_pair_ledger.md)
+   keeps all remaining mixed transport, reaction and boundary terms.
+6. [Signed receiving reserve](notes/mollification_signed_receiving_reserve.md)
+   pays high original contact receivers under the selected actual law.
+   [Independent audit](audits/duality_audit_forecast_reset_and_signed_reserve.md).
+   Low opposite contacts on different physical fibers remain unresolved.
+
 ## Active mathematical obligations
 
 The Bessel representation is an equation for the pair `(mu,Psi_m*mu)`.
 A local adjoint theorem cannot be invoked after replacing the first measure
 by the second. A combined physical/auxiliary-time entropy must retain that
-mismatch and pay its explicit transport sector.
+mismatch and pay its explicit transport sector. The common finite signed
+source is now paid logarithmically; physical coercivity remains unproved.
 
 For the forecast envelope, the original normalized barrier source remains
 `A0/H`; contact errors must be small relative to actual common mass. Full

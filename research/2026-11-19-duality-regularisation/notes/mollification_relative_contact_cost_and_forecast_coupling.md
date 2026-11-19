@@ -65,22 +65,29 @@ the actual original curvature reserve or cohort-conditioned payment.
 ## 3. A stronger communication scale exists for one common forecast row
 
 There is a useful difference between a common forecast row and the two
-separate rows permitted by SFS. Suppose one actual conservative
-consistent Markov family has forecast coordinate
+separate rows permitted by SFS. Assume an ACTUAL conservative consistent
+strong Markov transition family for the forecast coordinate Y, lifted
+to the full kinetic law, with
 
     Y=X+c(t)V,       c(t)=T_*-t,
     0<c_-<=c(t)<=c_+ on [0,T],
     ell<=q(t,Y,w)=q(t,Y,-w)<=U.
 
-Then Y itself is a nonkinetic Markov process. Its original physical
-mark w produces a Y jump `eta=c(t)w`, and its Y-jump density is between
+This premise is stronger than merely choosing a Markov family on the
+full phase space with a forecast-dependent coefficient: when the Y
+martingale problem is not unique, a full-phase selection could still
+depend on hidden V. Here the specified forecast transition family is
+part of the actual law, as in a legitimate NDF/FCF construction.
+
+Its original physical mark w produces a Y jump `eta=c(t)w`, and its
+Y-jump density is between
 
     ell c_-^sigma |eta|^(-d-sigma)
         and U c_+^sigma |eta|^(-d-sigma).             (R5)
 
-Assume the same actual Markov family is used after every marked jump;
-this is supplied by a legitimate finite-interlacing construction, not
-by uniqueness of an arbitrary Borel martingale problem.
+The same actual forecast transition kernel `P_(s,t)(u,dy)` is used after
+every marked jump. No uniqueness of an arbitrary Borel martingale
+problem or transfer to a reinterlaced selection is asserted.
 
 Fix a compact starting Y set. Choose R larger than that set by a fixed
 margin, and a smooth probability density r supported in a fixed ball.
@@ -96,22 +103,41 @@ positive half resets Y to an independent draw from r, while its
 negative half sends Y to the reflected draw. Outside the gate the
 proposal is rejected. This realizes (R6) exactly, preserving evenness.
 
-Couple two initial points in the compact set using the same proposal
-time, same reset sign, and same draw r. Before a successful positive
-reset their residual drivers can be independent. The residual rows
-retain a positive stable lower bound and the same upper bound. Their
-upper-row maximal estimate implies that both remain in the gate until
-the first proposal with probability at least 1-C T, uniformly over
-the initial points. For T sufficiently small, the event consisting
-of one proposal before T/2, no earlier proposal, a positive reset,
-and both pre-reset paths in the gate has probability at least cT.
+For a proof preserving the given actual law, independently MARK its
+jumps: a jump from y to u is marked positive-reset with probability
+`kappa 1_(|y|<=R) r(u)` divided by its actual Y-jump density at u-y.
+This probability is at most one. Let tau be the first such marked jump.
+Its predictable intensity is `kappa 1_(|Y_(s-)|<=R)`, and conditional
+on the pre-jump history and this mark the receiver has density r.
+Marking changes neither the physical row nor its actual selected law.
 
-After that reset the two Y values coincide. The SAME continuation
-family can be coupled identically thereafter. Consequently at every
-`t in [T/2,T]` the terminal forecast marginals have a common part of
-mass at least cT. Their time-retaining forecast occupations on that
-interval have common mass at least cT^2. These constants depend on
-the fixed chart, initial compact, stable bounds, and reset choice.
+For each allowed initial point i, the upper-row maximal estimate and
+`P_i(tau<=s)<=kappa s` imply
+
+    a_i(s):=P_i(tau>=s, |Y_(s-)|<=R)
+                  >=1-C s-kappa s>=1/2,  0<=s<=T/2,   (R7)
+
+for structurally small T. The pre-jump gate and survival in (R7) are
+predictable. The first-mark compensator, followed by the SAME actual
+strong Markov continuation from its receiving point, yields for every
+bounded nonnegative test phi and `t in [T/2,T]`
+
+    E_i[1_(tau<=T/2) phi(Y_t)]
+      =kappa int_0^(T/2) a_i(s)
+           int r(u) P_(s,t)phi(u)du ds.              (R8)
+
+No future gate event is inserted inside a compensator. Therefore every
+such terminal law dominates the common subprobability measure
+
+    mu_t(dy)=(kappa/2) int_0^(T/2)
+                       int r(u)P_(s,t)(u,dy)du ds.  (R9)
+
+Conservativity gives `|mu_t|=kappa T/4`. Integrating (R9) over
+`t in [T/2,T]` gives a common time-retaining forecast occupation of
+mass `kappa T^2/8`. The constants depend on the fixed chart, initial
+compact, stable bounds, and reset choice. This proves the comparison
+on the specified actual family without coupling a newly selected
+residual martingale problem.
 
 This elementary communication is in Y, not original X. It cannot be
 applied to separate rows q0 and q1 after reset: their future laws can

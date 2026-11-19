@@ -67,13 +67,14 @@ SUMMARY: All-dimensional small-order full-class results and their original assum
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read exact sources and matching audits; unrestricted intermediate-order target remains open.
 
 FILE: research/2026-11-19-duality-regularisation/README.md
-SOURCE_HASH: 794700c33af5a63c7c920a070303f38e4903dc8a
+SOURCE_HASH: 1a1129f96fdc8350c9b7e7e412cac353fda2e1a1
 STATUS: ACTIVE_RESEARCH_INDEX
-SUMMARY: User-directed duality and kinetic regularisation; checked fractional-envelope and critical-graph auxiliary estimates, explicit Bessel matrix/mass interface; exact target open.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original barrier source, relative contact losses, same-law communication, and the Bessel original/regularised mass mismatch remain.
+SUMMARY: Audited all-order Bessel pair/source estimates and carrier obstruction, fractional forecast penalties and signed receiving reserves; exact target remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Physical transport/coercivity and same-history low-contact communication remain; exact source and audit versions govern.
 
 FILE: research/2026-11-19-duality-regularisation/SOURCE_INDEX.md
-SOURCE_HASH: 00d16c40247f06ef026fa030bd90b85ab617c553
+SOURCE_HASH: f3f2729192925d8cda81f13a6826fc4f32364ea5
 STATUS: ACTIVE_RESEARCH_INDEX
-SUMMARY: User-directed duality and kinetic regularisation; checked fractional-envelope and critical-graph auxiliary estimates, explicit Bessel matrix/mass interface; exact target open.
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Original barrier source, relative contact losses, same-law communication, and the Bessel original/regularised mass mismatch remain.
+SUMMARY: Audited all-order Bessel pair/source estimates and carrier obstruction, fractional forecast penalties and signed receiving reserves; exact target remains open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Physical transport/coercivity and same-history low-contact communication remain; exact source and audit versions govern.
+

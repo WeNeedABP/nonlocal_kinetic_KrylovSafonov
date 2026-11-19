@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "date": "2026-11-19",
+  "scope": "Hash-specific original integrated-main versions; historical research, catalogs and manifests remain unchanged",
+  "archives": [
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-duality/README.md",
+      "source_commit": "e06c2ac8a80f0848d37235abcea25d49100bca60",
+      "git_blob_sha": "234400a394dc540d40c1cd73dce5f1e417803cf8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4075,
+      "reason": "Exact integrated-main navigation/tool version before the authorized duality research continuation"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-duality/SUMMARY.md",
+      "source_commit": "e06c2ac8a80f0848d37235abcea25d49100bca60",
+      "git_blob_sha": "4699b759e82986a45fffac9856c7965884ccf1f7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6035,
+      "reason": "Exact integrated-main navigation/tool version before the authorized duality research continuation"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-duality/checkpoint.md",
+      "source_commit": "e06c2ac8a80f0848d37235abcea25d49100bca60",
+      "git_blob_sha": "1f30add79adb75cce2c1ce84f3341e0894aad372",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6033,
+      "reason": "Exact integrated-main navigation/tool version before the authorized duality research continuation"
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-11-19-before-duality/tools/repository_layout.py",
+      "source_commit": "e06c2ac8a80f0848d37235abcea25d49100bca60",
+      "git_blob_sha": "eee7f0c71d5fdce3bb860cbfe10139b3c19ee23c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 24842,
+      "reason": "Exact integrated-main navigation/tool version before the authorized duality research continuation"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-one/README.md",
+      "source_commit": "f0961997949bb9dda96f571684bf03a46fcebff8",
+      "git_blob_sha": "0c9689e40c000b22d58ed24b21618d0d3df5919e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3265,
+      "reason": "Exact first published duality milestone navigation before the next substantive research update"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-one/SUMMARY.md",
+      "source_commit": "f0961997949bb9dda96f571684bf03a46fcebff8",
+      "git_blob_sha": "4e30932166f6bfebb80d7c3e6100014c1fb17f69",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7467,
+      "reason": "Exact first published duality milestone navigation before the next substantive research update"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-one/checkpoint.md",
+      "source_commit": "f0961997949bb9dda96f571684bf03a46fcebff8",
+      "git_blob_sha": "3d39f2f972e2bb2172e8735a88011e30df9fe249",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5713,
+      "reason": "Exact first published duality milestone navigation before the next substantive research update"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-one/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "f0961997949bb9dda96f571684bf03a46fcebff8",
+      "git_blob_sha": "794700c33af5a63c7c920a070303f38e4903dc8a",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3337,
+      "reason": "Exact first published duality milestone navigation before the next substantive research update"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-one/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "f0961997949bb9dda96f571684bf03a46fcebff8",
+      "git_blob_sha": "00d16c40247f06ef026fa030bd90b85ab617c553",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4425,
+      "reason": "Exact first published duality milestone navigation before the next substantive research update"
+    }
+  ]
+}

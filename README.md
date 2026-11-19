@@ -27,6 +27,13 @@ solution-dependent quantities, and exact kinetic regularisation identities.
 - An all-order Bessel potential gives a positive finite-matrix flux and exact
   transport/scale identities. A separate written audit found no gap at its auxiliary scope.
   Physical transport still acts on the original measure, not its potential.
+- A reciprocal-potential estimate now pays the exact common signed source
+  by a logarithmic auxiliary-scale bound for every stable order. Its audit
+  and the exact physical/auxiliary ledger retain the outstanding transport
+  and carrier obligations.
+- A signed receiving reserve pays high original contact receivers in the
+  forecast construction. Low contacts on different hidden fibers still
+  require a same-law argument.
 
 **Current bottleneck:** obtain a coercive dual estimate while keeping the
 original/regularised mass distinction, or pay source and contact losses on

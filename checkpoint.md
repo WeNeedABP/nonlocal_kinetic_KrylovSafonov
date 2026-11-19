@@ -9,7 +9,7 @@
 - Authorized budget: seven hours; the explicit PROJECT_WINDOW_BUDGET and new-window authorization supersede inherited four-hour wording.
 - Repository: `lukasniebel/nonlocal_kinetic_KrylovSafonov`; observed main tip `e06c2ac8a80f0848d37235abcea25d49100bca60`.
 - Local materialization: `/workspace/scratch/2dcb3b2f1e65/nonlocal_kinetic_KrylovSafonov`. No existing local checkout or user work was present. Shell clone lacks credentials; the authenticated GitHub connector works. Reads are pinned to the observed main tip; writes will preserve the complete base tree through Git Data commits and non-force ref updates.
-- Research branch: `research/2026-11-19-duality-regularisation`, created from the observed main tip. GIT_SYNC: COMMIT_AND_PUSH, explicitly authorized. First research milestone is being prepared; publication status is recorded by the actual GitHub ref.
+- Research branch: `research/2026-11-19-duality-regularisation`, created from the observed main tip. GIT_SYNC: COMMIT_AND_PUSH, explicitly authorized. First research milestone was committed and pushed as `f0961997949bb9dda96f571684bf03a46fcebff8`. Subsequent milestone publication is performed only after preservation verification; the actual GitHub ref is authoritative.
 - One complete untruncated remote tree inventory was retrieved (9,532 entries including trees). Historical mathematical files and catalogs remain frozen.
 
 ## Contract
@@ -33,6 +33,16 @@ Root owns this checkpoint and current navigation. Separate workers will own disj
 - Proofs, precise assumptions, exact hashes and audits: `research/2026-11-19-duality-regularisation/SOURCE_INDEX.md`. No auxiliary result is a theorem for the unrestricted target.
 
 **Next executable action:** derive a coercive dual estimate for the exact Bessel pair with its mixed transport term, and test cohort-relative source/contact payment in the fractional forecast envelope. Preserve the original law, full receiving marks, true exits, and fixed-T native limiting order.
+
+### Second substantive milestone, active at 15:38 UTC
+
+- The fixed-m original/Bessel pair has a proved weighted kinetic relative-Fisher estimate. An independently audited delta-prior example shows why changing its carrier from the original smoothed mass to the Bessel mass fails; at covariance Q_p the reverse-carrier threshold is theta>p.
+- A new reciprocal-potential lemma gives `Psi_m*(f/(Psi_m*f)) <= C(1+|log h|)` for kinetic Gaussian-smoothed priors, including the bounded and logarithmic Bessel kernel cases. Consequently the exact common-source derivative of `h^(pb(q-1)) integral f^q g^(1-q)` has logarithmic sup norm, and all finite signed sources are integrable in h for every sigma. Separate written audit: no gap found at this auxiliary scope.
+- The physical/auxiliary pair ledger is now exact at the natural p=2/sigma, with the critical reaction term and boundary face retained. It does not yet prove coercivity. The Bessel transport commutator is principal at kinetic scaling.
+- The forecast signed defect `e=(delta^2 U-delta^2 g)_+` is integrable over all marks and leaves paid curvature and original-receiver reserves. The corrected same-Y reset result and this reserve have a separate audit. The hidden-fiber low-receiver case is still open.
+- Reverse-KL/Hellinger alternatives now have a separate passing audit. The two-focus receipt is recorded as review pending; it is not used to infer time-retaining communication.
+
+**Next executable actions:** test a shift-relative entropy of the Bessel observation as a legitimate variational-gradient correction; retain its principal transport sector. In parallel, examine whether the actual near-focus marked cohort pays the hidden-fiber receiver mismatch. The source-safe critical perspective remains a second candidate. No full-phase adjoint density assertion is allowed: the inherited HPS example rules it out.
 
 ## Exact target
 
