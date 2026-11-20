@@ -4,89 +4,98 @@
 The complete [target](../../docs/research/TARGET.md) is unchanged.
 [Checkpoint](../../checkpoint.md) · [Exact source/review index](SOURCE_INDEX.md).
 
-## Main files and strongest checked results
+## Current finite-flux and triangular-observer chain
 
-- [SFC34](notes/mollification_strict_future_clock_marginal_rectangle.md)
-  uses the actual past marginal and an independent copy of only the
-  strictly future exogenous clock. Its finite-slab identity retains
-  outgoing concavity gaps as exact tested-source relative entropies.
-  [PSC34](notes/duality_passive_strict_future_rectangle.md) applies it
-  to immutable native cohorts: incoming heat cancels exactly, height
-  currents disappear, and the full Gaussian heat/concavity reserves stay.
-- [FCH34](notes/root_finite_common_channel_height_contraction.md),
-  [FCI34](notes/root_finite_gaussian_action_tempered_heat_gain.md), and
-  [CTA34](notes/challenge_capped_tempering_and_incoming_heat_absorption.md)
-  retain the complete finite receiving-height action and absorb the
-  incoming heat in the height-feature experiment. These reserves are
-  not added a second time to their tangent-action equivalents.
-- [VSB34 v2](notes/duality_slow_power_vanishing_tested_birth.md) uses
-  the exact opposite birth height 1/alpha to prove an O(p) full native
-  source budget. With p=c log L/L, L=log(1/alpha), already matched tested
-  births vanish despite fixed moderate cap losses. The physical action
-  still has its distinct centre-shift term.
-- [FFD34](notes/root_flexible_fine_age_and_source_separation.md) uses
-  low own-height cores and the actual stable observer to bound passive
-  fine overlap by C/sqrt(m) at age exp(-Bm). Taking m=log L permits
-  age exponent delta=c_w log(m)/m. The weighted fine face vanishes,
-  while p/delta^N tends to zero for every fixed N. True exits use j first.
-- [JKT34](notes/challenge_joint_source_measure_kl_transfer.md),
-  [JGA34](notes/challenge_finite_gaussian_action_joint_kl.md), and
-  [SET34](notes/challenge_strict_future_endpoint_tag_transfer.md) give
-  exact joint-source KL identities and bounded-tag transfers with the
-  original endpoint, source and mark attached.
-  [PFT34](notes/challenge_small_power_full_test_bregman_transfer.md)
-  pays the full same-channel test change with asymptotic cost one half
-  of the full height Bregman.
-- [FRC34](notes/challenge_full_row_clock_intrinsic_coherence.md) ties
-  transported scalar variance to the residual initial covariance over
-  the entire frozen row. [NWR34](notes/root_natural_clock_resolvent_and_fractional_weight.md)
-  supplies its natural stable-measure resolvent and an integrable
-  fractional weight with exponent greater than sigma/2.
-- [EBI34](notes/mollification_endpoint_balanced_intrinsic_potential.md)
-  and [ICT34](notes/mollification_initial_coefficient_trace_and_entrance_reserve.md)
-  supply endpoint-balanced intrinsic coefficient reserves and a true
-  entrance square, retaining their actual small amplitudes and critical
-  base debits. [SIM34](notes/mollification_signed_intrinsic_matrix_current_identity.md)
-  cancels a principal intrinsic matrix term before source completion;
-  its remaining incoming score is not declared integrable for free.
-- [CWT34](notes/duality_poisson_association_and_terminal_history_absorption.md)
-  uses Poisson association only on the monotone base overlap, and an
-  age weight to absorb the whole terminal region q<=vartheta c0.
-  [RGT34](notes/mollification_residual_bridge_common_gaussian_transfer.md)
-  and [GHP34](notes/duality_gaussian_bridge_history_domination_and_profile.md)
-  retain the exact Gaussian profile and its logarithmic action weight.
+1. [RFD34](notes/root_receiver_differentiable_positive_flux_gauge.md)
+   constructs an explicit positive PMG matrix gauge with first receiver
+   derivative and logarithmic derivative modulus. The full Riesz range
+   was already established by PMP; this is a regularity refinement.
+   [SFG34](notes/root_finite_mass_smooth_positive_flux_gauge.md) gives a
+   finite version for every d and sigma, with a positive physical tail,
+   uniform Besov translations and original-source commutators.
+2. [TCM34](notes/mollification_two_carrier_colour_entropy_and_zero_defect_test.md)
+   identifies the exact two-carrier quadratic colour balance. It exhibits
+   a zero-velocity-source example where phase observation still creates
+   a nonzero physical/potential ratio mismatch. The mismatch cannot
+   simply be deleted or paid by the native velocity source alone.
+3. [SDP34](notes/mollification_stable_dyadic_pearson_and_potential_mismatch.md)
+   supplies fixed-prior gradient/Hessian budgets from actual dyadic
+   Pearson drops. A higher soft cutoff gives full-tail relative
+   comparison of the potential and a stable observer.
+   [DPW34](notes/root_weighted_dyadic_colour_and_inner_flux_absorption.md)
+   converts those drops into coarse colour overlap plus delta times
+   the age bulk, retaining the favorable fine strip. It bounds BOTH
+   signed finite-flux covariance terms.
+4. [TDP34](notes/mollification_triangular_observer_dyadic_relative_estimates.md)
+   proves the same estimates for the previous TAF32 triangular observer
+   by factoring a genuine constant-weight stable slope interval.
+   [TQB34](notes/root_triangular_quadratic_balance_and_inner_absorption.md)
+   then gives the complete original-law balance and absorbs the two
+   inner errors at varrho^(4-2sigma) much smaller than delta.
+   It retains the common vertical action, own-observer amplitude
+   action, physical tail and every face/source term. Since the entropy
+   contains no flux radius, this particular argument has no flux-profile
+   derivative; other moving-coefficient potentials still do.
+5. [QFF34](notes/root_quadratic_colour_native_fine_face.md) gives quadratic
+   fine overlap C/m, rather than the Hellinger C/sqrt(m), and a
+   one-Lipschitz population transfer. The native slow-power diagonal
+   permits c_w B<1 for this face.
+   [QFC34](notes/duality_quadratic_finite_common_action_and_heat_gain.md)
+   retains a complete finite common-Gaussian action with an asymptotically
+   full frozen quadratic heat reserve.
 
-## Conditional frontier and concrete next action
+## Complementary checked tools
 
-The target still needs strict payment of the actual complementary
-signed matrix history on its SAME physical observer. Endpoint tag
-transfer is proved; an arbitrary interior PMG posterior is not thereby
-identified with that endpoint. The row-specific resolvent cannot be
-moved through a Q-dependent test without its true transformed weight.
+- [RGC34](notes/mollification_receiver_gradient_native_source_commutator.md)
+  pays the receiving matrix-current commutator by the original source.
+  [RCP34, native reduction](notes/challenge_native_initial_flux_covariance_source_reduction.md)
+  separates its small native initial covariance from the remaining
+  coefficient/colour mixing after observation.
+- [WGA34](notes/duality_weighted_gaussian_small_flux_approximation.md)
+  supplies a weighted Gaussian matrix approximation and the exact
+  source-side covariance scale ODE. [UFT34](notes/root_fixed_observer_finite_tail_density_power.md)
+  controls the actual uncoloured finite-tail density-power tangent.
+  Both keep their critical inverse-age debits; neither gives a generic
+  adjoint phase Lq theorem.
+- [NCC34](notes/mollification_noisy_coefficient_colour_covariance_gradient.md)
+  and [RCP34, moving covariance](notes/duality_relative_moving_covariance_scale_potential.md)
+  provide overlap-relative two-solution coefficient budgets. The latter
+  retains its actual O(epsilon M/h) profile source.
+- [BVT34](notes/duality_bridge_variation_and_signed_matrix_transfer.md),
+  [BVE34](notes/duality_nonterminal_intrinsic_energy_source_transfer.md)
+  and [EOT34](notes/mollification_early_operational_tag_source_lift.md)
+  strengthen actual operational/source transfers on their exact
+  Gaussian-clock carriers.
 
-[FPC34](notes/challenge_full_row_palm_heat_chart_and_profile.md) is a new
-exact chart, awaiting independent review: with physical remaining and
-elapsed variances q and ell, the full-row Palm normalisation cancels.
-Its heat integration by parts keeps a negative entrance trace and the
-actual profile derivative. Test this combination under the frozen
-physical-base dual tangent. A kernel-level split removes normalized
-Gaussian-subtraction derivatives but also loses FRC's scalar killing;
-that tradeoff is explicit, not a theorem shortcut.
+## Earlier Gaussian-clock chain and parked shortcuts
 
-The direct passive raw-state Gaussian action is small by
-[PCA34](notes/duality_passive_cohort_gaussian_action_and_spatial_gate.md),
-but adding spatial noise can increase that action. The inherited moving
-spatial-tag/no-segregation obligation remains. Generic phase Lq claims,
-PMG raw-posterior LSI, future-endpoint revelations, and whole-action
-bounded-parent reweighting are parked for documented obstructions.
+The [passive strict-future rectangle](notes/duality_passive_strict_future_rectangle.md)
+and its [marginal-law derivation](notes/mollification_strict_future_clock_marginal_rectangle.md)
+remain checked. Incoming heat cancels exactly. VSB/FFD, JKT/JGA/SET/PFT,
+FRC/NWR and EBI/ICT/CWT pay their declared sources, tags, clock variance
+and terminal region; the complementary matrix history stays open.
+The full-row physical-variance chart and fixed-variance candidate chart
+retain both branches and their actual entrance/profile terms.
 
-## Preservation and publication
+Generic phase Lq is ruled out by saved adjoint examples. Raw passive
+Gaussian action cannot be moved through spatial observation for free.
+Exponential finite action does not uniformly pay frozen heat (EFH34).
+Broad velocity noise does not create a positive local kinetic matrix
+(BVG34); the fixed-floor variants were already parked in earlier work.
+TAF32's same-mark coefficient-square obstruction SDC32 remains valid.
 
-Milestones 1, 2 and 3 are published, last commit
-f22192f4e6d37e32eb88fac9f4bcadb0e4b55493 at 07:42:39 UTC, tree
-69695e3e88bf181c5e3cac72b468631b38d99b86. All six required gates,
-complete-tree preservation and historical-tip ancestry passed. Receipts
-are under provenance. Exact changed bytes are archived before updates.
-This next coherent set is being prepared from milestone 3; the research
-window remains active. The source index distinguishes exact-version
-written reviews from unreviewed extensions and conditional conclusions.
+## Exact next action and publication
+
+Keep TQB34's signed tail and the same positive observer-amplitude action
+together; test a native source-relative or coefficient-colour potential
+before taking absolute values. In parallel settle the actual physical
+time/terminal/exit faces on the quadratic experiment. A small binary
+entropy degree is not the native height-power parameter, and its fine
+face cannot borrow the latter's parameter separation.
+
+Milestone 4: 02ea85ecebc54c554c0c2616e199220a2a5ece8f, 08:30:47 UTC;
+tree a5827403e20b89974d9461bccd5af8a45287b79e, 9,867 leaves.
+All six repository gates, complete-tree preservation and historical-tip
+ancestry were verified. Later work is local until the next expected-head
+publication succeeds. Exact published navigation and revised source
+bytes are archived before replacement.
