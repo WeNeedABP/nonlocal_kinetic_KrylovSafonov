@@ -1,7 +1,7 @@
 # Exact source and review index — duality-contact window
 
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed deadline 20 November 2026, 20:12:16 UTC.
-Frozen file identities at milestone 4 preparation are listed below. A source
+Frozen file identities at milestone 5 preparation are listed below. A source
 hash appearing in a review is a navigational association; the review's actual
 verdict and scope govern. The native alpha is a failure parameter.
 
@@ -38,6 +38,14 @@ SOURCE_HASH: a70297b878b12548ae5f27d0ff2e3d3bdaf0851e
 STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
 SUMMARY: ICG35 — Exact original curvature and genuine-map increments at kinetic inf-contacts
 REVIEW: research/2026-11-20-duality-contact/audits/envelope_audit_inf_contact_genuine_map_increments.md (b4fe5e6be7c523d352c18cbe618cc2a7776b4daa)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
+FILE: research/2026-11-20-duality-contact/notes/alternative_native_height_separation_and_recorded_exponential_tail.md
+SOURCE_HASH: 809ad71fadd6f63fecc7e025d53e942746e2c86e
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: HGR35 — Native height separation and the exact recorded exponential tail debit
+REVIEW: research/2026-11-20-duality-contact/audits/envelope_audit_native_height_recorded_exponential_tail.md (386f921382e2c741ee3dbd3d8fa7c0cb1d1c6a56)
+REVIEW: research/2026-11-20-duality-contact/audits/root_audit_native_height_separation_recorded_exponential_tail.md (163ff591af60df566b0980ac0ac9225496cc0493)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
 
 FILE: research/2026-11-20-duality-contact/notes/alternative_primal_feature_contact_kernel_and_compactness.md
@@ -84,6 +92,20 @@ REVIEW: research/2026-11-20-duality-contact/audits/root_audit_canonical_matrix_g
 REVIEW: research/2026-11-20-duality-contact/audits/root_audit_source_weighted_switching_and_gradient_stability.md (60ff6f6b41e974581b6c87242179816c053e872e)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
 
+FILE: research/2026-11-20-duality-contact/notes/alternative_supergaussian_full_tail_exponential_source.md
+SOURCE_HASH: 88d645f6966129d9a67eb34799b6825590334ef9
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: SXF35 — Full-tail exponential source coercivity for super-Gaussian observers
+REVIEW: research/2026-11-20-duality-contact/audits/original_audit_supergaussian_full_tail_exponential_source_v2.md (cc32942f52964ffed8e584ab6277708c1c0235c6)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
+FILE: research/2026-11-20-duality-contact/notes/alternative_supergaussian_full_tail_exponential_source_v2.md
+SOURCE_HASH: f497665753936711a9668db0f2a35b945e270f72
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: SXF35 — Full-tail exponential source coercivity for super-Gaussian observers
+REVIEW: research/2026-11-20-duality-contact/audits/original_audit_supergaussian_full_tail_exponential_source_v2.md (cc32942f52964ffed8e584ab6277708c1c0235c6)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
 FILE: research/2026-11-20-duality-contact/notes/alternative_velocity_posterior_moment_current_and_floor_clock.md
 SOURCE_HASH: a4b7267aceac9cda83ce6300d897cf158b60650f
 STATUS: WRITTEN_AUXILIARY_REVIEW_NOT_YET_REGISTERED
@@ -123,6 +145,13 @@ SOURCE_HASH: b85bd1f8afb0a48791968bac0898bf0c48431a60
 STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
 SUMMARY: DKN35 — A canonical normal carrier, exact dual transport, and original receivers
 REVIEW: research/2026-11-20-duality-contact/audits/alternative_audit_normalized_contacts_and_dual_carrier.md (977557d3824a475ebfc94e1cc16ef432ce83c5ba)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
+FILE: research/2026-11-20-duality-contact/notes/envelope_dynamic_moment_targets_and_synchronous_residual_current.md
+SOURCE_HASH: 79fd02a2ca2385fb08a6f745c8c6ab1846f75d01
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: DMT35 — Dynamic moment targets retain a genuine residual kinetic current
+REVIEW: research/2026-11-20-duality-contact/audits/root_audit_dynamic_moment_relaxation_and_complete_current.md (57f30636791ea6ca95fce3621180f3c184528d71)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
 
 FILE: research/2026-11-20-duality-contact/notes/envelope_exponential_tightening_and_logarithmic_deficit.md
@@ -237,6 +266,21 @@ REVIEW: research/2026-11-20-duality-contact/audits/alternative_audit_signed_raw_
 REVIEW: research/2026-11-20-duality-contact/audits/envelope_audit_canonical_normal_positive_matrix_current.md (91e23a70d9a316ee529bb3134219efb16e31b3e1)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
 
+FILE: research/2026-11-20-duality-contact/notes/envelope_signed_raw_union_full_tail_moment_ledger.md
+SOURCE_HASH: 7733e93c0d5b43fd3f96029f995422e885c72a3d
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: SRM35 — Signed raw-union moment dynamics with a logarithmic boundary price
+REVIEW: research/2026-11-20-duality-contact/audits/alternative_audit_signed_raw_union_full_tail_ledger.md (515aab7d9debb7a8a64a5e9d8a8a0758a6b95d3d)
+REVIEW: research/2026-11-20-duality-contact/audits/original_audit_signed_raw_union_full_tail_ledger.md (9d8156df471505d81e8f1ef93800deddb93e614a)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
+FILE: research/2026-11-20-duality-contact/notes/envelope_smooth_compatible_rows_and_hilbert_feedback_law.md
+SOURCE_HASH: 0c6c2769d3110a56bbf0b83ef4a869b6320e3755
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: SCR35 — Smooth compatible rows and an actual Hilbert-moment feedback law
+REVIEW: research/2026-11-20-duality-contact/audits/root_audit_smooth_rows_hilbert_feedback_full_tail.md (fdfbd1ab37bb289e0debd833c64e98210fa6910a)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
 FILE: research/2026-11-20-duality-contact/notes/envelope_transported_joint_moreau_original_row_regularization.md
 SOURCE_HASH: 631e8d6e33868325e2956ddf919b298034d8af0b
 STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
@@ -248,6 +292,7 @@ FILE: research/2026-11-20-duality-contact/notes/original_adaptive_label_penalty_
 SOURCE_HASH: 7136458b370f85662e77fcf0d62fdeb4aedbc09a
 STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
 SUMMARY: ASL35 — An adaptive-label convex-envelope ledger on the given original law
+REVIEW: research/2026-11-20-duality-contact/audits/alternative_audit_adaptive_original_subcritical_law.md (bb189b27ab8c5e7f504c8a00f5cf490abaafb362)
 REVIEW: research/2026-11-20-duality-contact/audits/envelope_audit_adaptive_original_subcritical_law.md (56a842b9e65c03bfbe92f4176e7ccfd8a3acf5b5)
 REVIEW: research/2026-11-20-duality-contact/audits/original_audit_joint_moreau_original_row_regularization.md (a6f873d52cfe0d3c8273ec01b1e591a651b3992f)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
@@ -294,6 +339,12 @@ SUMMARY: CFE35 — Cofactor label entropy leaves an explicit off-contact face tr
 REVIEW: research/2026-11-20-duality-contact/audits/envelope_audit_cofactor_label_faces_v2.md (acd7523043b6d6c9000f01f1b65c0e01a1afea4a)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
 
+FILE: research/2026-11-20-duality-contact/notes/original_complete_relative_moment_current_compactness.md
+SOURCE_HASH: 514d085bd9fa9b7d53f58effb5b1b75815b81f8c
+STATUS: WRITTEN_AUXILIARY_REVIEW_NOT_YET_REGISTERED
+SUMMARY: FMC35 — A complete genuine current from the relative-moment experiments
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
 FILE: research/2026-11-20-duality-contact/notes/original_contact_selection_time_variation_diagnostic.md
 SOURCE_HASH: aeca6d86bb315b2e8dc63bea0318bbaf18c72374
 STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
@@ -302,11 +353,26 @@ REVIEW: research/2026-11-20-duality-contact/audits/envelope_audit_canonical_norm
 REVIEW: research/2026-11-20-duality-contact/audits/envelope_audit_contact_selection_time_variation.md (98e17c9812dc364f66540afaa09966ef804f337d)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
 
+FILE: research/2026-11-20-duality-contact/notes/original_finite_polynomial_current_and_kinetic_gramian.md
+SOURCE_HASH: b79e4fc2a191ef0c2410b651815750ed7eb91d9e
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: PGM35 — Finite polynomial currents have a kinetic Gramian floor
+REVIEW: research/2026-11-20-duality-contact/audits/alternative_audit_same_degree_positive_polynomial_current.md (88663e88085960799d833230fe79f90a12b1452a)
+REVIEW: research/2026-11-20-duality-contact/audits/envelope_audit_polynomial_current_and_positive_cone.md (c84fc04b050c321523eb83a5949f11863438b9e7)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
 FILE: research/2026-11-20-duality-contact/notes/original_fixed_baseline_common_label_center_law.md
 SOURCE_HASH: 8d201a746e3f0ce1514e51191638212a3dd3bbf5
 STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
 SUMMARY: FBL35 — One fixed stable center law pays both label-penalized envelopes
 REVIEW: research/2026-11-20-duality-contact/audits/root_audit_fixed_baseline_common_label_center_law.md (dae17455575ddf0fc6fba407518a4c5509907ac5)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
+FILE: research/2026-11-20-duality-contact/notes/original_fixed_target_logarithmic_height_mixing_diagnostic.md
+SOURCE_HASH: b51af45e9852a278198da386e6b73ecc7540491a
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: FLM35 — Fixed-target mixing can survive vanishing phase variance
+REVIEW: research/2026-11-20-duality-contact/audits/root_audit_fixed_target_mixing_and_instantaneous_exposure.md (c252e4ba5b335853d3608ec1351b679fc0efe68a)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
 
 FILE: research/2026-11-20-duality-contact/notes/original_gauge_invariant_colour_current_and_interface_flux.md
@@ -350,12 +416,33 @@ STATUS: WRITTEN_AUXILIARY_REVIEW_NOT_YET_REGISTERED
 SUMMARY: PHI35 — Pathwise finite extended height and the remaining crossing trace
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
 
+FILE: research/2026-11-20-duality-contact/notes/original_plateau_covariance_and_dynamic_multiplier_localization.md
+SOURCE_HASH: d3cee0810869715bb79909b7dcfa985fc45a591b
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: PCM35 — Plateau covariance controls the genuine moment multipliers
+REVIEW: research/2026-11-20-duality-contact/audits/envelope_audit_plateau_covariance_multiplier_localization.md (9f7affcdfa519fd9a615880a5a898686a187397f)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
 FILE: research/2026-11-20-duality-contact/notes/original_raw_zero_source_canonical_atom_construction.md
 SOURCE_HASH: 1bcea6e89cf99394b62190af8ac76e575b32312b
 STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
 SUMMARY: RZA35 — Zero original source and zero receiving gap do not exclude a canonical spatial atom
 REVIEW: research/2026-11-20-duality-contact/audits/envelope_audit_raw_zero_source_canonical_atom.md (4aa83e5ff9bae7d9884a3fb8c2f5a961a707f463)
 REVIEW: research/2026-11-20-duality-contact/audits/original_audit_canonical_current_spatial_atom.md (3ac368cba3b39641f1f94e4e5a2fbda69c7381cb)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
+FILE: research/2026-11-20-duality-contact/notes/original_same_degree_positive_polynomial_current.md
+SOURCE_HASH: d5275122ef04ef979a22f7f7d7015d836ab68833
+STATUS: WRITTEN_AUXILIARY_REVIEW_NOT_YET_REGISTERED
+SUMMARY: NPG35 — Positive polynomials need no degree doubling
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
+FILE: research/2026-11-20-duality-contact/notes/original_same_degree_positive_polynomial_current_v2.md
+SOURCE_HASH: 6b90f51f0d2f73a055e7b095ad4dac4c11de7c99
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: NPG35 — Positive polynomials need no degree doubling
+REVIEW: research/2026-11-20-duality-contact/audits/alternative_audit_same_degree_positive_polynomial_current.md (88663e88085960799d833230fe79f90a12b1452a)
+REVIEW: research/2026-11-20-duality-contact/audits/envelope_audit_polynomial_current_and_positive_cone.md (c84fc04b050c321523eb83a5949f11863438b9e7)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
 
 FILE: research/2026-11-20-duality-contact/notes/original_scaled_envelope_height_compactness.md
@@ -379,6 +466,13 @@ SUMMARY: SCT35 — A genuine canonical Sobolev trace in d=1 and sigma>1
 REVIEW: research/2026-11-20-duality-contact/audits/envelope_audit_supercritical_canonical_trace_and_capacity.md (46e105ca8f5f52114036b1dfb0f628d07d49a206)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
 
+FILE: research/2026-11-20-duality-contact/notes/original_three_well_instantaneous_source_and_kinetic_exposure.md
+SOURCE_HASH: 29f8aaa53fe9fd25192e58ce1e3ee3a2a0e7b9a4
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: ISE35 — Three-well geometry survives an instantaneous source test
+REVIEW: research/2026-11-20-duality-contact/audits/root_audit_fixed_target_mixing_and_instantaneous_exposure.md (c252e4ba5b335853d3608ec1351b679fc0efe68a)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
 FILE: research/2026-11-20-duality-contact/notes/original_transported_quadratic_bounded_source_atom.md
 SOURCE_HASH: 7042c6517f4a38e4f9e250796bd77f36217f0d63
 STATUS: WRITTEN_AUXILIARY_REVIEW_NOT_YET_REGISTERED
@@ -390,6 +484,28 @@ SOURCE_HASH: 6a18a7a05dd1770eca8fc4bde50017a9e9b53711
 STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
 SUMMARY: CSD35 — A canonical positive current can have a spatial atom
 REVIEW: research/2026-11-20-duality-contact/audits/original_audit_canonical_current_spatial_atom.md (3ac368cba3b39641f1f94e4e5a2fbda69c7381cb)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
+FILE: research/2026-11-20-duality-contact/notes/root_covariance_constrained_native_contact_regularisation.md
+SOURCE_HASH: 74b3aaa0edf322c59a05fc06c8de1bfe024c6031
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: CGM35 — Covariance constraints with uniformly bounded native multipliers
+REVIEW: research/2026-11-20-duality-contact/audits/envelope_audit_covariance_constrained_contact_regularisation.md (1e7f179c2f55ea6ebb80517279d482a15d87f413)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
+FILE: research/2026-11-20-duality-contact/notes/root_dynamic_contact_current_hypoelliptic_covariance.md
+SOURCE_HASH: 11c8913cf564cec53292e92808da4afb71811d2d
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: HCV35 — Hypoelliptic covariance of the genuine dynamic contact current
+REVIEW: research/2026-11-20-duality-contact/audits/original_audit_dynamic_contact_hypoelliptic_covariance.md (5b32052950b889cf6b0c97086fa1ee5d25fef6ff)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
+
+FILE: research/2026-11-20-duality-contact/notes/root_full_tail_relative_moment_penalty.md
+SOURCE_HASH: 5969621aa0537aa79c0c861e09593b4d25d8e413
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: RTM35 — Relative moment penalties retain the full original stable tail
+REVIEW: research/2026-11-20-duality-contact/audits/alternative_audit_full_tail_relative_moment_penalty.md (f9cc99d8c0392696c53abc70a80809a2999086d3)
+REVIEW: research/2026-11-20-duality-contact/audits/alternative_audit_signed_raw_union_full_tail_ledger.md (515aab7d9debb7a8a64a5e9d8a8a0758a6b95d3d)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; original carriers, full receivers, true exits, source constants, legal contacts and ordered limits remain in force. Unrestricted target open.
 
 FILE: research/2026-11-20-duality-contact/notes/root_generic_features_actual_law_calculus.md
@@ -424,10 +540,22 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source and review scopes govern; origin
 
 ## Independent review files
 
+FILE: research/2026-11-20-duality-contact/audits/alternative_audit_adaptive_original_subcritical_law.md
+SOURCE_HASH: bb189b27ab8c5e7f504c8a00f5cf490abaafb362
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Scoped audit of ASL35: the adaptive label on the original subcritical law
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
 FILE: research/2026-11-20-duality-contact/audits/alternative_audit_averaged_fenchel_gradient_regularization.md
 SOURCE_HASH: badca080c8904b489a8c660a2f0f2f5e258aef74
 STATUS: WRITTEN_MATHEMATICAL_REVIEW
 SUMMARY: Scoped audit of AFG35: averaged Fenchel-gap regularization
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
+FILE: research/2026-11-20-duality-contact/audits/alternative_audit_dynamic_moment_source_ledger.md
+SOURCE_HASH: 157056e5a2412339c75d6309d45af5ca3e204403
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Scoped audit of DMT35: finite source, tail, and label ledger
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
 
 FILE: research/2026-11-20-duality-contact/audits/alternative_audit_envelope_comparison_and_deficit_propagation.md
@@ -452,6 +580,12 @@ FILE: research/2026-11-20-duality-contact/audits/alternative_audit_feature_selec
 SOURCE_HASH: 38d919692f1d0d8a68affcaa141d7edf9b434c7f
 STATUS: WRITTEN_MATHEMATICAL_REVIEW
 SUMMARY: Scoped audit of FNC35: feature-selected contact measures
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
+FILE: research/2026-11-20-duality-contact/audits/alternative_audit_full_tail_relative_moment_penalty.md
+SOURCE_HASH: f9cc99d8c0392696c53abc70a80809a2999086d3
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Independent audit — RTM35 version 4
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
 
 FILE: research/2026-11-20-duality-contact/audits/alternative_audit_harmonic_native_union_and_contacts.md
@@ -514,10 +648,22 @@ STATUS: WRITTEN_MATHEMATICAL_REVIEW
 SUMMARY: Independent scoped audit: plateau contact observation and flux
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
 
+FILE: research/2026-11-20-duality-contact/audits/alternative_audit_same_degree_positive_polynomial_current.md
+SOURCE_HASH: 88663e88085960799d833230fe79f90a12b1452a
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Independent audit — NPG35 version 2
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
 FILE: research/2026-11-20-duality-contact/audits/alternative_audit_signed_raw_height_duality.md
 SOURCE_HASH: 138a4724d806f78db4d69e0c8579a66b11132d3b
 STATUS: WRITTEN_MATHEMATICAL_REVIEW
 SUMMARY: Independent scoped audit: signed raw-height duality and logarithmic tails
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
+FILE: research/2026-11-20-duality-contact/audits/alternative_audit_signed_raw_union_full_tail_ledger.md
+SOURCE_HASH: 515aab7d9debb7a8a64a5e9d8a8a0758a6b95d3d
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Independent audit — SRM35 signed raw full-tail ledger
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
 
 FILE: research/2026-11-20-duality-contact/audits/alternative_audit_source_paid_label_penalty_and_reselection.md
@@ -550,6 +696,12 @@ STATUS: WRITTEN_MATHEMATICAL_REVIEW
 SUMMARY: Scoped audit of CST35: arbitrary active selection has no temporal-BV bound
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
 
+FILE: research/2026-11-20-duality-contact/audits/envelope_audit_covariance_constrained_contact_regularisation.md
+SOURCE_HASH: 1e7f179c2f55ea6ebb80517279d482a15d87f413
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Audit — CGM35 v2 covariance-constrained native contact regularization
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
 FILE: research/2026-11-20-duality-contact/audits/envelope_audit_gauge_invariant_colour_current_v2.md
 SOURCE_HASH: 92ce832783fb85023a12040ae2aab7943a97f00a
 STATUS: WRITTEN_MATHEMATICAL_REVIEW
@@ -566,6 +718,24 @@ FILE: research/2026-11-20-duality-contact/audits/envelope_audit_local_source_smo
 SOURCE_HASH: b6ddb0e2e4bd5cb3a8ef9c9ad5e9971743964931
 STATUS: WRITTEN_MATHEMATICAL_REVIEW
 SUMMARY: Scoped audit of LSS35
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
+FILE: research/2026-11-20-duality-contact/audits/envelope_audit_native_height_recorded_exponential_tail.md
+SOURCE_HASH: 386f921382e2c741ee3dbd3d8fa7c0cb1d1c6a56
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Independent audit of HGR35: the recorded live exponential tail
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
+FILE: research/2026-11-20-duality-contact/audits/envelope_audit_plateau_covariance_multiplier_localization.md
+SOURCE_HASH: 9f7affcdfa519fd9a615880a5a898686a187397f
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Audit — PCM35 plateau covariance and dynamic multiplier localization
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
+FILE: research/2026-11-20-duality-contact/audits/envelope_audit_polynomial_current_and_positive_cone.md
+SOURCE_HASH: c84fc04b050c321523eb83a5949f11863438b9e7
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Audit — PGM35 finite polynomial currents and NPG35 v2 positive-cone coercivity
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
 
 FILE: research/2026-11-20-duality-contact/audits/envelope_audit_primal_feature_contact_kernel.md
@@ -604,6 +774,12 @@ STATUS: WRITTEN_MATHEMATICAL_REVIEW
 SUMMARY: Independent audit of CSD35
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
 
+FILE: research/2026-11-20-duality-contact/audits/original_audit_dynamic_contact_hypoelliptic_covariance.md
+SOURCE_HASH: 5b32052950b889cf6b0c97086fa1ee5d25fef6ff
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Independent audit of HCV35 v2
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
 FILE: research/2026-11-20-duality-contact/audits/original_audit_generic_features_actual_law_calculus.md
 SOURCE_HASH: f5acf1b92f63e115e57468a986488ce7348a7c71
 STATUS: WRITTEN_MATHEMATICAL_REVIEW
@@ -634,10 +810,22 @@ STATUS: WRITTEN_MATHEMATICAL_REVIEW
 SUMMARY: Independent audit of SVM35
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
 
+FILE: research/2026-11-20-duality-contact/audits/original_audit_signed_raw_union_full_tail_ledger.md
+SOURCE_HASH: 9d8156df471505d81e8f1ef93800deddb93e614a
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Independent audit of SRM35
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
 FILE: research/2026-11-20-duality-contact/audits/original_audit_source_paid_label_penalty_and_reselection.md
 SOURCE_HASH: 9eee2ffdb7e3f8bf6a1ccc67ddc7acfd2798dde1
 STATUS: WRITTEN_MATHEMATICAL_REVIEW
 SUMMARY: Independent audit of LSP35 — Source-paid mean-label penalty
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
+FILE: research/2026-11-20-duality-contact/audits/original_audit_supergaussian_full_tail_exponential_source_v2.md
+SOURCE_HASH: cc32942f52964ffed8e584ab6277708c1c0235c6
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Independent audit of SXF35 v2
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
 
 FILE: research/2026-11-20-duality-contact/audits/original_audit_velocity_posterior_covariance.md
@@ -658,16 +846,34 @@ STATUS: WRITTEN_MATHEMATICAL_REVIEW
 SUMMARY: Independent audit of MPS35
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
 
+FILE: research/2026-11-20-duality-contact/audits/root_audit_dynamic_moment_relaxation_and_complete_current.md
+SOURCE_HASH: 57f30636791ea6ca95fce3621180f3c184528d71
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Independent audit of DMT35 v2 relaxation and complete-current passage
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
 FILE: research/2026-11-20-duality-contact/audits/root_audit_fixed_baseline_common_label_center_law.md
 SOURCE_HASH: dae17455575ddf0fc6fba407518a4c5509907ac5
 STATUS: WRITTEN_MATHEMATICAL_REVIEW
 SUMMARY: Independent audit of FBL35
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
 
+FILE: research/2026-11-20-duality-contact/audits/root_audit_fixed_target_mixing_and_instantaneous_exposure.md
+SOURCE_HASH: c252e4ba5b335853d3608ec1351b679fc0efe68a
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Independent audit of FLM35 and ISE35
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
 FILE: research/2026-11-20-duality-contact/audits/root_audit_gaussian_ordinary_colour_flux_and_current.md
 SOURCE_HASH: e6b33be6638a85852cf469e9b0b5cb902e804b48
 STATUS: WRITTEN_MATHEMATICAL_REVIEW
 SUMMARY: Independent audit of GFC35
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
+FILE: research/2026-11-20-duality-contact/audits/root_audit_native_height_separation_recorded_exponential_tail.md
+SOURCE_HASH: 163ff591af60df566b0980ac0ac9225496cc0493
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Independent audit of HGR35 live exponential large-mark debit
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
 
 FILE: research/2026-11-20-duality-contact/audits/root_audit_one_atom_barycentric_stable_law.md
@@ -686,6 +892,12 @@ FILE: research/2026-11-20-duality-contact/audits/root_audit_scaled_envelope_heig
 SOURCE_HASH: dd8bf0b23722d3cbc2a6c25dd64da04112ee7f9a
 STATUS: WRITTEN_MATHEMATICAL_REVIEW
 SUMMARY: Independent audit of EHT35
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
+
+FILE: research/2026-11-20-duality-contact/audits/root_audit_smooth_rows_hilbert_feedback_full_tail.md
+SOURCE_HASH: fdfbd1ab37bb289e0debd833c64e98210fa6910a
+STATUS: WRITTEN_MATHEMATICAL_REVIEW
+SUMMARY: Independent audit of SCR35 v2: compatible rows and actual Hilbert feedback
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Only explicitly identified source versions and scopes are reviewed; not formal verification.
 
 FILE: research/2026-11-20-duality-contact/audits/root_audit_source_weighted_canonical_pushforward_stability.md

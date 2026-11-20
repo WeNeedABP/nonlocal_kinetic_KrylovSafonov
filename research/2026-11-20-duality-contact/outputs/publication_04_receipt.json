@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "research/2026-11-20-duality-contact",
+  "commit": "2e315c96d1defc6e6df470c937be41dc8df55f64",
+  "tree": "c757bfbf34629987e87cc1b8df7c11a976262472",
+  "parent_commit": "41c1f6698a09deae1340229b2098de0f2bebd3f0",
+  "verified_at_utc": "2026-11-20 16:20:40 UTC",
+  "window_start_utc": "2026-11-20 13:12:16 UTC",
+  "fixed_deadline_utc": "2026-11-20 20:12:16 UTC",
+  "leaf_paths": 10328,
+  "notes": 58,
+  "audits": 47,
+  "changed_paths": 43,
+  "all_six_gates_passed": true,
+  "complete_remote_inventory_verified": true,
+  "head_verified": true,
+  "ancestry_comparisons": 9,
+  "complete_verification": true,
+  "mathematical_status": "OPEN_TARGET; scoped auxiliary results and independent reviews only",
+  "scope": "Repository identity, preservation and ancestry. Not formal mathematical verification."
+}

@@ -2,9 +2,9 @@
 
 ## State and fixed execution window
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** This is a newly authorized run. Start observed **2026-11-20 13:12:16 UTC** (14:12:16 Europe/Zurich); fixed deadline **2026-11-20 20:12:16 UTC** (21:12:16 Europe/Zurich). Seven-hour cap includes orientation. The explicit new budget controls over inherited four-hour prose and expired runs. Preserve this deadline across resumptions. Latest observed research clock **16:16:49 UTC**, elapsed **3 hours 4 minutes 33 seconds**; this is not an execution boundary. Milestone 4 is being prepared while research continues.
+**OPEN_TARGET; ACTIVE_RESEARCH.** This is a newly authorized run. Start observed **2026-11-20 13:12:16 UTC** (14:12:16 Europe/Zurich); fixed deadline **2026-11-20 20:12:16 UTC** (21:12:16 Europe/Zurich). Seven-hour cap includes orientation. The explicit new budget controls over inherited four-hour prose and expired runs. Preserve this deadline across resumptions. Latest observed research clock **17:10:42 UTC**, elapsed **3 hours 58 minutes 26 seconds**; this is not an execution boundary. The fixed seven-hour window remains open.
 
-Repository `lukasniebel/nonlocal_kinetic_KrylovSafonov`. Starting main commit `0a04d2e31ea495a6d9a360483f42154d694d959e`, complete tree `209c2d04f890b4857533c63340e6bfc2950658ae`. New branch `research/2026-11-20-duality-contact` was created at that exact base. Local selective materialization is `/workspace/scratch/1d3f8058bc49/nonlocal_kinetic_KrylovSafonov`; CLI clone lacks authentication, but GitHub connector read/tree/commit/ref tools work. No local .git checkout is claimed. GIT_SYNC=COMMIT_AND_PUSH uses non-force expected-head updates. Milestone 1 is committed and pushed as **d76fc3293c4e9a1032583205a92edc68e3f2c479**, tree **a7deca1ebf2e6aa645d128f81ff741f38b3a745b**. Its complete 10,204-leaf remote inventory, branch head, all six required checks and exact historical ancestry comparisons passed. Receipt: `research/2026-11-20-duality-contact/outputs/publication_01_receipt.json`, saved after that commit for inclusion in the successor. Milestone 2 is committed and pushed as **49f355b7bc68fe6e04ee64aafdd658757baa2b32**, tree **545c4de8226193bd1815535d050557368e62a439**, with 10,240 leaf paths. The full remote inventory, all six preservation/integration gates, current branch head, and eight exact ancestry comparisons passed; complete_verification=true. Receipt: research/2026-11-20-duality-contact/outputs/publication_02_receipt.json. Milestone 3 is committed and pushed as **41c1f6698a09deae1340229b2098de0f2bebd3f0**, tree **e46ee7ed177adcc31ac3f4c723a5f55804f9a232**, with 10,291 leaf paths. All six gates, the full exact remote inventory, current head and eight ancestry comparisons passed; complete_verification=true. Its receipt is outputs/publication_03_receipt.json in the current window. This post-publication receipt/navigation and newer audits are pending the successor; research continues.
+Repository `lukasniebel/nonlocal_kinetic_KrylovSafonov`. Starting main commit `0a04d2e31ea495a6d9a360483f42154d694d959e`, complete tree `209c2d04f890b4857533c63340e6bfc2950658ae`. New branch `research/2026-11-20-duality-contact` was created at that exact base. Local selective materialization is `/workspace/scratch/1d3f8058bc49/nonlocal_kinetic_KrylovSafonov`; CLI clone lacks authentication, but GitHub connector read/tree/commit/ref tools work. No local .git checkout is claimed. GIT_SYNC=COMMIT_AND_PUSH uses non-force expected-head updates. Milestone 1 is committed and pushed as **d76fc3293c4e9a1032583205a92edc68e3f2c479**, tree **a7deca1ebf2e6aa645d128f81ff741f38b3a745b**. Its complete 10,204-leaf remote inventory, branch head, all six required checks and exact historical ancestry comparisons passed. Receipt: `research/2026-11-20-duality-contact/outputs/publication_01_receipt.json`, saved after that commit for inclusion in the successor. Milestone 2 is committed and pushed as **49f355b7bc68fe6e04ee64aafdd658757baa2b32**, tree **545c4de8226193bd1815535d050557368e62a439**, with 10,240 leaf paths. The full remote inventory, all six preservation/integration gates, current branch head, and eight exact ancestry comparisons passed; complete_verification=true. Receipt: research/2026-11-20-duality-contact/outputs/publication_02_receipt.json. Milestone 3 is committed and pushed as **41c1f6698a09deae1340229b2098de0f2bebd3f0**, tree **e46ee7ed177adcc31ac3f4c723a5f55804f9a232**, with 10,291 leaf paths. All six gates, the full exact remote inventory, current head and eight ancestry comparisons passed; complete_verification=true. Its receipt is outputs/publication_03_receipt.json in the current window. Milestone 4 is committed and pushed as **2e315c96d1defc6e6df470c937be41dc8df55f64**, tree **c757bfbf34629987e87cc1b8df7c11a976262472**, with 10,328 leaf paths. All six gates, exact full remote inventory, current head and nine ancestry comparisons passed; complete_verification=true. Receipt: outputs/publication_04_receipt.json in this window. This post-publication receipt/navigation and subsequent research are pending the successor; research continues.
 
 ## Exact contract and evidence map
 
@@ -14,87 +14,85 @@ Current overview: `README.md`; current window overview and exact proof/review ma
 
 ## Strongest supported mathematical state
 
-Milestones 1--3 retain legal full-phase contact calculus, all-contact
-localization, original receiving and birth budgets, exact dual transport,
-native value traces, positive canonical currents, primal regularization
-and actual source-weighted fidelity. RZA35's h=0 uniformly Lipschitz
-classical family with a canonical spatial atom defeats a generic
-auxiliary-density inference, not the target. CFE/GCC retain the genuine
-differentiated face current and gauge-invariant signed branch transfer.
+Milestones 1--4 retain all earlier contact/source/canonical-current work,
+including HNU's literal harmonic union, full original birth and pure mean
+witnesses; GAC/JMR's all-order prescribed-law Moreau calculus; RHT's genuine
+receiving-height tightness; and GFC's exact coloured-flux derivatives.
+The current source index gives their exact versions and review scopes.
 
-The fourth milestone adds these scoped auxiliary advances:
+The fifth milestone adds these auxiliary advances:
 
-1. **SPS/MPS35:** source-weighted canonical graph continuity extends to
-   the COMPLETE matrix current with O(sqrt(epsilon)) fixed-smooth-test
-   error. Rank-one prox graphs and their own transformed source recover
-   every matrix entry. The singular completion retains filled face
-   segments; it is not a trace or rough-row convergence theorem.
-2. **LSP35:** a quadratic mean-label penalty pays genuine post-jump
-   contact reselection. Its global bounded hypotheses are explicit.
-   **HNU35** supplies a literal native harmonic union, full original
-   birth, pure phase-mean witnesses, compact EVERY-atom supports,
-   uniform endpoint multipliers, and all receiver/cutoff-tail prices.
-3. **FBL35:** both native endpoint penalties can be tested on one
-   fixed constant stable center law. The negative curvature of the
-   linear-minus-log penalty has a sublinear height bound at every order.
-   Two genuine atom kernels still differ despite equal center means.
-4. **GAC35:** small LINEAR generic features identify unique genuine
-   kernels on the actual occupation and receiving carriers of any
-   prescribed original law independent of the feature parameter. Joint
-   Moreau regularity plus a genuine Danskin time trace pass the smooth
-   Dynkin formula on that SAME law, even if its occupation is singular.
-5. **ASL/JMR35 v2:** this yields the self-target original-law ledger
-   for every 0<sigma<2. The phase-mean post-jump reselection costs
-   O(r J_sigma(r)), with J_sigma=1, 1+log(1/r), or r^(1-sigma)
-   in the three regimes. It tends to zero. The uniform mean-label
-   fidelity is on live buffered centers; actual exits use the full
-   ledger. Internal atom variance and its physical current are open.
-6. **GFC35:** the ordinary Gaussian coloured-flux derivative has the
-   exact common-score normalization. The resulting full physical
-   current retains positive small-mark kinetic and large-jump Fisher
-   terms, with a risk debit of exponent theta<1. Native separated
-   priors pay its fine-scale part; the coarse band/source remains.
-7. **RHT35:** concave truncation bounds original receiving-height
-   tails by C/R on finite mark channels without a height cutoff, and
-   gives every p<1 moment. Actual lower-height traces pass on those
-   same receiving carriers. This neither gives a first receiving
-   moment nor a crossing-time trace or original spatial overlap.
+1. **DMT v2 / SCR v2:** full separating moment targets, one unique optimizer,
+   and an actual weak feedback law for a changed smooth approximately
+   compatible row. Finite relaxed target jumps retain their control index.
+   Source cancellation has no growing-multiplier penalty. Full physical
+   current identification still has an explicit limiting scope.
+2. **RTM v4:** a relative sub-sigma moment cost and full stable reference
+   center retain ALL original marks. Approximating only shared baseline
+   noise gives an exact finite-activity source inequality, then positive-cost
+   Fatou gives the full original birth and residual receiver budget. No
+   far-mark cutoff or tail-dependent Gronwall coefficient is introduced.
+   The value is upper semiconcave, not jointly C1,1; continuous/lsc birth
+   certificates and regular honest stop passage are expressly required.
+3. **SRM:** signed raw-union full-tail source estimate, including the true
+   negative terminal floor. Natural T scaling gives budget
+   C[1+logT+log_+(1/a)+a]+epsilon T. The full original Borel tail is restored
+   through a whole-obstacle minorant, retaining eta dot delta-Psi and the
+   actual rare-center boundary-margin price. Physical scales grow with T.
+4. **HCV v2 / PGM / NPG v2:** whole-phase kinetic covariance and fixed-degree
+   polynomial Gramian spreading from genuine moment identities. Globally
+   nonnegative polynomial tests admit same-degree receiving domination.
+   The fixed-stage multiplier consequence does not erase native normalized
+   F_alpha or an unbounded non-polynomial label multiplier.
+5. **PCM / CGM v2:** plateau covariance controls specified finite multipliers.
+   Positive matrix covariance constraints plus soft mean constraints and
+   BOTH pure native Slater witness families instead give all large
+   multiplier bounds and EVERY-atom localization independently of penalties.
+   A small bounded separating term yields one actual finite-state compatible
+   feedback experiment with its real O(theta) source price. The enforced
+   kinetic covariance floor is not a conditional covariance at fixed x.
+6. **HGR / SXF v2:** own-height separation and full-tail clipped-Fenchel
+   super-Gaussian live-source coercivity. The exact clock still has a linear
+   logarithmic loss after its real kinetic age is used. The old power-height
+   and passive Gaussian clocks were checked, not repackaged as new.
+7. **FLM / ISE:** fixed-target logarithmic height mixing and a transported
+   instantaneous native profile isolate precise limits of those approaches.
+   Positive-time source exposure is retained; neither is a target refutation.
 
-The source index records exact versions and matching independent audits.
-BQC35 additionally distinguishes binary quadratic-before/after
-convexification and exposes the signed reserve difference. Its local
-heat-profile diagnostic does not satisfy a global native source premise.
-No complete target proof or counterexample is claimed.
+All candidate scopes and independent reviews govern over these summaries.
+There is no complete target proof, universal exponent, or valid counterexample.
 
 ## Exact remaining obligations and next executable actions
 
-The unrestricted target remains OPEN. Native colours still need
-same-time spatial communication with legal original rows, full receivers,
-true exits, real source constants and compatible physical carriers.
+The missing target implication remains native same-time spatial communication
+on genuine carriers, with original source/receiver terms and true exits.
 
-The current live tests are:
+* Complete the RTM/SRM physical-current compactness proof: fixed separating
+  physical tests, uniform target Hilbert tails, inverse moment-map compactness,
+  weak-star source-row occupations and actual annular Poisson identification.
+  Native labels vary separately; no rough original row is substituted at a
+  weakly moved source. Source legality and diagonal stage order remain exact.
+* Use the covariance-constraint construction's penalty-independent contact
+  box, but do not turn its full-phase covariance into an exact-x density.
+  Its small separating penalty does not make the physical reselection
+  current vanish by itself.
+* Derive finite-scale CONDITIONAL velocity covariance along transported
+  observations, retaining mean and mass, dual-field cross terms and all
+  receiving tails. A preliminary scale e^(2/(1+sigma)) is only a candidate
+  calculation until its full actual-carrier/source statement is audited.
+* The live source/clock comparison still needs a paid coarse/fine bridge.
+  An unweighted logarithmic height budget does not automatically control
+  a loss-selected source height; the real Euler logarithm remains.
 
-* Extend JMR's vanishing mean-reselection estimate to a full genuine
-  atom-distribution current. A self-target label can retain the original
-  irregularity because its target derivative is near one. Merely
-  differentiating a smooth lifted envelope does not remove that fact.
-* Combine HNU's SAME harmonic-union exponential weight for both live
-  colours with a positive Gaussian kernel clock, retaining every
-  receiving weight, source birth and true exit. The basic Gaussian
-  power clock was already established in PKC28 v2 and CGN15; it is not
-  new and alone does not settle the live-colour source term.
-* Use RHT's actual original receiving-height compactness to identify
-  precisely the needed spatial-overlap lemma for original laws.
-  Mutual singularity from disjoint finite domains is only one side
-  of the contradiction; positive overlap is still unproved.
+Generic adjoint density, generic canonical density and generic Sobolev traces
+remain unavailable in their unrestricted forms. MSR/NHC/SHP and the earlier
+power/Gaussian clocks were checked before reopening their interfaces.
 
-Generic full-phase adjoint Lq, generic canonical density, unproved
-rough-row substitution and generic H1 contact traces cannot be used.
-All four workers remain active. The fixed deadline is 20:12:16 UTC.
-Milestone 4 is being prepared and must pass complete-tree preservation,
-integration, remote-inventory and ancestry checks before being described
-as committed/pushed. Those checks certify repository identity and
-preservation, not mathematics. Continue research after publication.
+All four workers remain active. The deadline is fixed at 20:12:16 UTC.
+Milestone 5 is being prepared; it must pass all six preservation/integration
+gates, full exact remote inventory and exact ancestry checks before it is
+reported committed/pushed. These verify repository identity, not mathematics.
+Continue research after publication; this is not a closing boundary.
 
 <TARGET_PROBLEM_BEGIN>
 
