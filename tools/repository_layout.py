@@ -30,6 +30,7 @@ PRESERVATION_MANIFESTS = (
     Path("docs/research/integration-2026-11-19/preservation.json"),
     Path("research/2026-11-19-duality-regularisation/provenance/preservation.json"),
     Path("research/2026-11-20-duality-regularisation/provenance/preservation.json"),
+    Path("research/2026-11-20-duality-contact/provenance/preservation.json"),
 )
 SHA = re.compile(r"[0-9a-f]{40}\Z")
 

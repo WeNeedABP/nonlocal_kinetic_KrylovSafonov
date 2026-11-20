@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "archives": [
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-20-before-duality-contact/README.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "2e4199fdb1a488592b74a4c3cf09d6010ba8b49b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6650,
+      "reason": "Exact starting version before the newly authorized 20 November duality-contact research window"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-20-before-duality-contact/SUMMARY.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "c08471c47b3a89ad398a309f776aefff959350cb",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 251591,
+      "reason": "Exact starting version before the newly authorized 20 November duality-contact research window"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-20-before-duality-contact/checkpoint.md",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "a2d8597d1094cf59529d6f47643878d706dd4d86",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 22986,
+      "reason": "Exact starting version before the newly authorized 20 November duality-contact research window"
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-11-20-before-duality-contact/tools/repository_layout.py",
+      "source_commit": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+      "git_blob_sha": "dfb562bbeed19856f7261da33e568bf40e4fc60a",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 25825,
+      "reason": "Exact starting version before the newly authorized 20 November duality-contact research window"
+    }
+  ]
+}
