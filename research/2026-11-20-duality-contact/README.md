@@ -3,69 +3,72 @@
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed window: 20 November 2026,
 13:12:16–20:12:16 UTC (14:12:16–21:12:16 Europe/Zurich). Starting main
 `0a04d2e31ea495a6d9a360483f42154d694d959e`; branch
-`research/2026-11-20-duality-contact`. The complete unchanged target is
-[TARGET.md](../../docs/research/TARGET.md), also retained in the
-[checkpoint](../../checkpoint.md). No target Hölder exponent is proved.
+`research/2026-11-20-duality-contact`. The unchanged complete target is in
+[TARGET.md](../../docs/research/TARGET.md) and the [checkpoint](../../checkpoint.md).
+The alpha in the native estimates is a failure parameter, not a proved exponent.
 
-## Supported results
+## Supported research chain
 
-* **ECR35/DCP35, RCH35/NIC35, SBC35:** legal full-phase contact calculus,
-  deficit-dependent reference propagation, pointwise normalized height bounds,
-  localization of every genuine contact, and full original curvature/receiver
-  budgets. The nonnegative native barrier source C0 remains structural.
-* **DKN35, EHT35, PHI35:** exact full-normal dual transport, compact genuine
-  contact maps, strongly compact scaled envelope heights, and scoped maximal
-  traces on actual limiting paths. The path statement does not supply a
-  receiving trace at exceptional spatial crossings.
-* **SRD35/LTL35, ETQ35:** genuinely source-free signed raw duality with explicit
-  negative-tail cost; complete long-time scale accounting; logarithmically
-  vanishing contact displacement. None removes the common dual level or
-  compares changing original profiles at that displacement for free.
-* **PND35/FNC35:** an ordinary carrier in spatial normals and physical velocity,
-  an exact original-contact source identity, and H1 velocity regularity of
-  spatial means and feature moments. A common, source-paid generic feature
-  perturbation determines one genuine contact measure with at most d+1 atoms.
-  Its time/current law and spatial image regularity remain separate.
-* **SVM35/VPR35:** original square work controls velocity mollification and
-  posterior risk. Every original coloured-row covariance, including the full
-  mark tail, is paid. Both observed colours share one even admissible row and
-  the exact posterior mean transport velocity; its uncoloured correction is
-  retained. **VMI35** records the artificial-pressure cancellation and clock.
-* **NMC35/LPG35:** the normal-image occupation admits a positive matrix current;
-  primal properness removes its physical normal-cutoff vector term locally.
-  The constant reserve is a null cofactor current. **LFB35** proves that an
-  added binary-label normal has an exact face/boundary cancellation.
-* **CSD35/TQA35/RZA35:** explicit canonical spatial concentration. RZA35 uses
-  actual globally bounded, uniformly Lipschitz classical solutions, h=0,
-  fixed 1<=k<=3, genuine contacts everywhere, zero receiving gap, and bounded
-  velocity curvature. Its auxiliary normal images still acquire a spatial
-  atom. This excludes the proposed generic density inference, not the target.
-* **AFG35/ICG35:** averaged Fenchel losses control finite velocity increments
-  of genuine contact maps with the actual quadratic factor and s<sigma/2.
-  **HPE35** retains the rare-central-posterior alpha floor in higher entropies.
+* **ECR/DCP, RCH/NIC, SBC, DKN, EHT/PHI:** legal full-phase contact calculus,
+  improved reference propagation, localization of EVERY contact, full original
+  receiving/source budgets, canonical dual transport, and scoped height/path
+  traces. The nonnegative barrier source C0 remains real. **SRD/LTL/ETQ**
+  retain raw signed tails, common dual levels, and physical scale losses.
+* **PND/FNC/PFK/NLR:** partial-normal and full-primal convex-concave calculus,
+  unique feature-selected genuine kernels, H1 moment regularity and strong
+  joint compactness. NLR uses the actual union birth and pays same-colour
+  receiving heights; its Borel-exterior construction is version 2.
+* **PSG/NIT:** exact native plateau labels and O(alpha) original jump work,
+  deterministic all-contact separation, exponentially small joint Gaussian
+  risk, and an intrinsic native value trace on changing canonical images in
+  all dimensions/orders. Generic Sobolev capacity is not substituted for
+  these native structural inputs.
+* **SVM/VPR/VMI, SFM/AFV:** source-paid velocity posterior covariance with its
+  actual common drift; positive small-mark local matrices; the exact Gaussian
+  kinetic commutator; and an all-scale coloured annular Fisher identity whose
+  normalization debit is explicitly paid. Student and Gaussian estimates are
+  kept distinct. Exact large jumps remain in any physical equation.
+* **NMC/LPG, PMC, NMB/SWB:** positive canonical matrix currents; primal kinetic
+  smoothing with a genuine diffusion floor on its OWN canonical measure;
+  normal switching-band and perimeter bounds; source-weighted switching
+  fidelity and convex-gradient stability. The matrix and transport masses are
+  identified explicitly at every step. SPS's source-weighted pushforward
+  comparison is a written successor; consult its exact audit status in the index.
+* **SCT/CPO, JSF:** a generic H1 trace in d=1, sigma>1, corresponding capacity
+  obstructions elsewhere, and a joint canonical Fisher consequence in that
+  supercritical one-dimensional scope. PSG/NIT use extra native structure
+  and are separate all-order statements.
+* **CSD/TQA/RZA, LFB/CFE/GCC:** auxiliary canonical concentration, including
+  actual h=0 uniformly Lipschitz solutions with zero gap; exact label-face
+  balances; a small original-row colour commutator for the canonical defect;
+  and the surviving signed branch transfer. LSS pays full-phase smoothing
+  with the same original row and unchanged far tails at each finite stage.
+* **OAC/OLS:** a genuine all-order stable center law for one-atom convex moves,
+  using a linear-minus-log penalty and combined tail cancellation. Its
+  literal original candidate label work is paid; a smooth triangle example
+  leaves positive label variation from reselecting the contact kernel.
 
-The [source index](SOURCE_INDEX.md) supplies exact hypotheses, proof hashes,
-and matching written reviews. Written audits are not formal verification.
-The alpha in these notes is the native failure parameter, not a proved exponent.
+The [source index](SOURCE_INDEX.md) identifies exact source hashes and
+independent review files. Written audits are mathematical checks, not formal
+verification, and never enlarge the source's hypotheses.
 
-## Exact remaining obligation and live work
+## Exact open interface and current action
 
-The new estimates must still imply same-time spatial communication of the
-two native colours on compatible original carriers. A regular mean or a
-regular family of genuine contact moments is not an actual kinetic law.
-Generic canonical spatial density is now explicitly false, even with the
-raw equation and zero gap. Native complementarity remains essential.
+The original complementary colours still lack a proved same-time spatial
+communication theorem. In PMC the coloured current is exactly
 
-Current actions: derive the physical current for feature-selected contact
-kernels; split observed jumps into a positive small-mark local matrix flux
-and exact large jumps; carry the transport commutator through a kinetic
-regularisation. Gaussian transport and Student matrix-comparability facts
-must not be interchanged without proof. Any local Aleksandrov input must
-match the actual mass, matrix and boundary terms.
+    Y(b m)=div^2(b M)-2 div(M grad b)+delta^(-1) partial_eta(R m).
 
-Prior attempts were checked: generic Riesz-potential reduction has a mass
-mismatch; compatible proximal laws already exist but lack a common
-component; ordinary-time full curvature does not pay an exceptional crossing
-trace; long-time raw averaging loses physical scale factors. All historical
-versions remain preserved. The checkpoint records the verified publication
-status while this research window continues.
+Source-weighted binary fidelity is now paid on that SAME new carrier, but
+the differentiated feature flux and the off-contact cofactor matrix remain.
+Removing the null constant-cofactor gauge removes its accompanying entropy
+and part of the artificial floor. GCC identifies the real branch difference
+R0−R1 rather than the artificial sum. OAC has a distinct native globalization
+gate and a literal reselection term. Neither auxiliary construction closes
+the target by itself.
+
+Current actions: audit the source-weighted pushforward comparison; use it
+in the exact coloured current without importing rough-row evaluations;
+test the original off-contact gap equation; and examine a fractional-primal
+alternative only after checking the saved Riesz/fractional-envelope work.
+All prior windows and replaced navigation versions remain preserved.
