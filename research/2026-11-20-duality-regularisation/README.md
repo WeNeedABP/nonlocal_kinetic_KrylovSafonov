@@ -25,27 +25,46 @@ unchanged. [Checkpoint](../../checkpoint.md) · [Exact index](SOURCE_INDEX.md).
   spatial order s/(1+2s), and the stated L2_t Lp gains. Its coloured mild
   equation keeps the independent coefficient-row residual visible.
 
-The separate reviews of these statements are in the exact index. Written
-review is not formal verification. Hellinger endpoint and critical-activity
-extensions retain their additional hypotheses and audit scopes. The current
-finite-classical signed rectangle is a conditional synthesis under review;
-no complete unrestricted proof is asserted.
+- The [actual weak bridge](notes/duality_actual_semimartingale_height_bridge.md),
+  [signed rectangle](notes/duality_power_height_signed_rectangle.md), and
+  [scalar native passage](notes/duality_native_scalar_rectangle_passage.md)
+  now have version-specific independent reviews. The scalar passage avoids
+  assigning an unproved limiting rough generator or bridge law.
+- The [signed centered-score estimate](notes/duality_hellinger_centered_score_no_log.md)
+  removes the logarithm from the actual matrix history and retains the full
+  completed Fisher term. Its incoming heat history remains distinct.
+- [Trimmed clock geometry](notes/root_trimmed_clock_schur_noise_tail.md) and
+  the [complete mirror Schur bound](notes/mollification_mirror_schur_two_mark_geometry.md)
+  retain the two-contribution spatial noise scale. The
+  [reverse endpoint lemma](notes/duality_reverse_stein_endpoint_concentration.md)
+  and [receiver-core gain](notes/mollification_receiver_core_mirror_gain.md)
+  remove the intermediate-velocity cutoff and improve the difficult mixed
+  branch by an extra factor r^d at fixed physical cores.
+- The [full entrance Bregman identity](notes/challenge_base_frame_receiving_spatial_purification.md)
+  gives a source-paid near-position posterior-pair decomposition on its
+  exact physical-pre observer. Its transfer to either operational history
+  is explicitly unproved.
+
+The separate reviews and exact versions are in the source index. Written
+review is not formal verification. Compact conditional Stein minorization,
+hybrid exponential-power features and covariance potentials retain their
+own hypotheses and review scopes. No unrestricted proof is asserted.
 
 ## Exact remaining obligations
 
-1. Match the actual original semimartingale height bridge and physical Palm
-   source, without assuming Markovness of an arbitrarily selected limiting
-   bridge, and pass true exits/localization in the declared native order.
-2. Prove a strict comparison for the SAME coarse observer after the remaining
-   actual-bridge and frozen-pre-feature history terms are integrated. The
-   [coarse/scale calculation](notes/duality_power_coarse_receiver_and_scale_gate.md)
-   shows why the current absolute noise certificate alone does not close it.
+1. Prove a strict comparison for the SAME coarse observer after the actual
+   linear-overlap and frozen-pre heat histories are integrated, retaining
+   their actual source/Fisher/entrance reserves. Summability is insufficient.
+2. Pay near-position pairs and full receiver tails on the SAME singular
+   mirror/source carrier. Fixed-core Schur gains do not authorize dropping
+   these terms or an unpriced growth of the velocity core with inverse lag.
 3. In the direct PDE route, estimate the signed coloured row residual rather
    than infer it from the controlled feature-change current.
 
-Next executable task: establish the weak semimartingale height chain and
-combine the exact source, heat, history and physical faces; then seek a
-relative hypoelliptic payment using the retained source/Fisher terms.
+Next executable task: audit compact conditional Stein minorization; combine
+it and the receiver-core Schur gain with full entrance-source payment.
+Test finite broad-mark inequalities before replacing their signed action
+by a local absolute score bound.
 
 ## Preservation and provenance
 
@@ -55,3 +74,8 @@ unchanged. Initial root navigation is preserved byte-for-byte in
 [provenance/initial-navigation](provenance/initial-navigation). Current local
 files are a selective exact-file materialization; authenticated GitHub
 publication extends the complete remote tree non-forcibly.
+
+First milestone published as `89860633e60c2891617499e117ee00c588f2279e`
+at 06:12:37 UTC. Complete-tree preservation and all six required repository
+gates passed; full ancestry/source-tree checks are retained in provenance.
+This window remains active to its fixed deadline.

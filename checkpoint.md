@@ -13,6 +13,8 @@
 - Local root: /workspace/scratch/48212c33f541/nonlocal_kinetic_KrylovSafonov; selective exact-file materialization. Direct Git clone lacked command-line authentication; this is not a full checkout. No pre-existing local work was present. Complete remote base tree is retained for non-force connector publication. GIT_SYNC: COMMIT_AND_PUSH.
 - Initial complete remote inventory: 9,917 tree entries, untruncated. Prior root README, SUMMARY and checkpoint are preserved byte-for-byte in this window's provenance before replacement.
 - Active independent workers: duality_bridge, kinetic_mollification, native_challenge. Root alone maintains this checkpoint and publishes.
+- Observed checkpoint time: **2026-11-20 06:45:41 UTC**; elapsed **1:03:20**. This is an intermediate milestone, not the end of execution.
+- First milestone committed and pushed: **89860633e60c2891617499e117ee00c588f2279e**, tree **db7878f56810fc735a69374ed12c9af064896f30**, at 06:12:37 UTC. Its 39 task-owned changes preserve the complete original tree; all six repository gates passed. Full source-tree and GitHub ancestry checks are saved in this window's provenance. Subsequent notes are being assembled for the next non-force commit.
 
 ## Exact target and contract
 
@@ -43,27 +45,65 @@ research/2026-11-20-duality-regularisation/SOURCE_INDEX.md.
 
 Each result retains its stated classical/weak prerequisites and source law.
 The Hellinger and critical-activity extensions retain their separate scopes.
-The finite-classical signed rectangle is a conditional synthesis currently
-being checked. The actual semimartingale bridge argument now uses the original
-filtration and Kunita–Watanabe projection, including a possible initial-germ
-disclosure; its corrected source/limit passage is under independent review.
+The actual semimartingale bridge and finite-classical signed rectangle are
+now independently checked, including the initial filtration germ, exact
+positive source secants, full crossing marks and physical Palm cancellation.
+The scalar native passage is also checked under its declared classical
+extraction inputs: it takes numerical limsup/liminf of the proved finite
+inequalities and needs no limiting rough generator or bridge law.
 CST34 additionally proves the original-clock source-current estimate and a
 fully tagged rectangle total-variation bound for bounded tests. Its exact
 age envelope and unweighted source energy remain explicit; the favorable
 posterior-weighted source cannot simply be substituted for that energy.
 
+The strongest subsequent additions are:
+
+- **Signed centered posterior variance:** for a common Gaussian observer,
+  integral e(V0+V1)=2 Kappa E-2 integral e gg^T. Consequently the COMPLETE
+  matrix residual has signed pairing bounded by
+  2(Lambda_*-lambda_*)[tr(Kappa)E-integral e|g|^2]. The actual matrix
+  history is now linear in overlap, without a logarithm, inverse source
+  margin or Fisher loss. Exact source b4f1effbab70812ee7018ccef8cd7cf6eda44092;
+  root review 7b4da8abfd70adc964684096a75d24edea0e7f28.
+- **Full-phase clock geometry:** the spatial Schur variance is bounded by
+  r^2 times the stable clock with its largest atom removed. Its tail has
+  the sharp two-contribution power. The complete-current mirror estimate
+  retains both two-future and future-plus-current mechanisms, with exact
+  Palm normalization. MSG34 source 616a33b81a313985455bd5f4588a0ac6f3de2456
+  has two independent reviews. Root's shorter factorial-moment proof is
+  e013a9698eadfc8331986d956305bc6785bd3df7.
+- **Actual reverse bridge:** stationary reversibility gives a conditional
+  subGaussian bound for W_s-sW_1 with variance proxy C Q s(1-s), without
+  Markovness. This removes the intermediate-velocity cutoff. Retaining
+  the true bounded receiver's mass O(Q^(-d/2)) gives extra r^d in the
+  mixed branch, and extra r^(1+sigma) in the pure future branch, at fixed
+  physical cores and spatial separation. RCG34 source
+  6b55bc9f7bce0d1f69cb29620b80c5c61634ab29; root review
+  02765c6a20ea7bfcadc6eadb82d4e4cbd37512fc.
+- **Full entrance Bregman:** an exact physical-pre identity pays receiving
+  heights with the same base-frame posterior. It yields a near/far spatial
+  pair decomposition, but not its transfer to a different operational
+  history or an extra 1/r source weight. Source
+  5e6f7b056acabb79857de0c6b72867fdec6d4d52.
+- Compact conditional Stein minorization through the existing reversible
+  weak limit is written (d245328c462a8f2b396b2445610cc613b568b642) and under
+  independent review. It uses an ordinary local parabolic Harnack input,
+  not the unresolved kinetic theorem.
+
 ## Exact remaining obligations
 
-Prove that the SAME coarse communication term strictly dominates both
-surviving mirror history costs, fine/terminal faces and true physical/exterior
-costs, using the retained source/Fisher if necessary. The current absolute
-noise upper certificate remains too weak in its small-lag comparison; this
-is a certificate limitation, not a lower bound on the actual error.
+Prove that the SAME coarse communication term and retained positive reserves
+strictly dominate the actual LINEAR matrix history, the distinct frozen-pre
+incoming heat history and the weighted terminal face. The finite-classical
+Palm matching and scalar native fine/true-exit passage are checked under
+their declared inputs. The original common carrier remains mandatory.
 
-Complete the original physical height-generator/Palm matching and all native
-source/exit limits for the new arithmetic-height bridge. A common original
-carrier is necessary where the pointwise two-feature sum pays total source;
-two arbitrary own laws cannot be substituted at that step.
+The new receiver-core history is lower order only for fixed spatially
+separated physical cores. Pay near-position pairs and the full true receiver
+tails on the SAME source/output carrier, and price every core enlargement.
+The full base-frame entrance Bregman is available, but multiplying its
+receiving inequality by 1/r does not create a favorable 1/r-weighted reserve.
+One broad future mark cannot be silently relabeled as a physical source mark.
 
 In the direct PDE route, control the actual signed coloured coefficient-row
 residual; small feature energy controls only its genuine carré-current part.
@@ -73,11 +113,16 @@ residual; small feature energy controls only its genuine carré-current part.
 Generic adjoint Lq density, free future-clock conditioning of the whole
 rectangle, and generic strict Fisher absorption remain invalid substitutes.
 Increasing a feature power alone does not improve the noise-tail exponent.
+Adapted Gaussian covariance completion cancels its matrix work but spends
+the same Fisher and creates a fine/reset cost. Current transfer via its
+unweighted source energy restores the old square-root capacity debit.
+Neither is a completed replacement for the signed local source action.
 
-NEXT_ACTION: finish the independent audit of the actual semimartingale
-height-bridge product, initial disclosure and signed rectangle; use the
-retained original source/Fisher in a strict relative history/coarse estimate.
-Test the exact Hardy age norm and source weighting in CST34 on that rectangle.
+NEXT_ACTION: audit compact conditional Stein minorization and combine it
+with receiver-core Schur geometry to pay near-position overlap on the
+actual carrier. Test exact finite broad-mark inequalities, retaining the
+original linear height compensator and full entrance Bregman, before
+using an absolute local score estimate for those marks.
 ALTERNATIVE_ACTION: use the source-paid kinetic current estimate to isolate
 and regularize the true physical-time coefficient/transport commutator.
 

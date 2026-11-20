@@ -2,8 +2,8 @@
 
 Date: 20 November 2026. Author: `/root/duality_bridge`.
 
-Status: conditional integration theorem on the specified SAME original
-law and its classical/weak-chain stage. It combines the new local and
+Status: finite-classical integration theorem on the specified SAME
+original law, with its actual semimartingale weak chain supplied below. It combines the new local and
 finite-entrance identities. Unlike the previous rectangle it has no
 separate unweighted bracket, root-capacity, or square-root frame error.
 The strict communication inequality and a complete native weak passage
@@ -36,18 +36,28 @@ The following complete sources were read for this synthesis:
   `3a8436597b34cf9fcb7d5f9f0f3dd2e298701c33`;
 - native power/source hypotheses,
   `duality_power_height_native_entropy.md`,
-  `d5609347bbddf7baef85ad219a5af987d42c9116`.
+  `d5609347bbddf7baef85ad219a5af987d42c9116`;
+- actual-filtration/Kunita--Watanabe chain including the initial germ,
+  `duality_actual_semimartingale_height_bridge.md`,
+  `9bfb5918afe47d56e99dd4c26581d91708f5ecf4`;
+- intrinsic positive-lag regularisation and full crossing-mark Palm stop,
+  `duality_intrinsic_clock_floor_and_actual_graph.md`,
+  `e2d053193f77e647fc9b2984de007af672453310`.
 
 A finite-classical application here means: one given original kinetic
 jump law with the exact SLC mark lift; two nonnegative classical height
 fields on its source box with their original full-tail generator; the
-actual SDR bridge and its product-chain equations at the declared
-regularized/weak stage; a positive lag floor; and all needed spatial
-pairings, compensated sums and true exit operations justified by finite
-localization before their limits. The local bridge product chain is an
-explicit input, not a conclusion inferred merely from coefficient
-ellipticity. This theorem does not silently promote an unconditional
-native source estimate to a future-conditioned one.
+actual SDR bridge; a positive lag floor; and classical local derivatives
+with full subcritical polynomial tails needed for the original generator.
+First cap the ACTUAL heights as in M13--16 of the semimartingale note,
+keeping the entire original row and path law. Its actual-filtration KW
+proof supplies the weak product chain, without Markovness or a pointwise
+bridge-height gradient. The intrinsic clock note supplies positive-lag
+Gaussian regularisation and exact graph localization, including every
+crossing mark. Height caps are removed at fixed classical/source/lag
+parameters before the native limits. This theorem does not silently
+promote an unconditional native source estimate to a future-conditioned
+one, and it does not assert the later native family compactness.
 
 ## R2. ONE common original carrier and its height equation
 
@@ -72,12 +82,17 @@ The exact native source bound has e_i=0 and
 `a(t)=tau(A+eps_j/alpha)` at its fixed classical/native parameters.
 Keep a deterministic `c0>=p sup_t a(t)`.
 
-The pointwise native sum bound, if used, is
+At a bounded-height proof stage replace H_i by rho_M(H_i), where
+rho_M(h)=Mh/(M+h). Its source bound remains the same, with an additional
+favorable concave-chain drift included in v_i. The pointwise native sum
+bound, if used after the cap has been removed, is
 
     H_0+H_1>=S_alpha,
     g_0+g_1<=1+(1+tau S_alpha)^(-p)=:M_pair.             (R3)
 
-Because the carrier is COMMON, R3 implies a physical total feature mass
+At finite M replace S_alpha in R3 by rho_M(S_alpha); this nonzero
+M-dependent floor must not be taken through alpha->0. Because the
+carrier is COMMON, R3 implies a physical total feature mass
 bound M_pair times the original alive mass. The two arithmetic bridge
 heights also obey the same sum bound by conditional expectation of the
 same endpoint pair. Without a common carrier, R3 alone would not bound
@@ -110,14 +125,22 @@ current populations g_i(t)mu_t with forecast centre M_r Z_t and heat
 matrix `b Gamma_(t,r)`. At an actual physical Q-mark at time t, put
 
     U_i(s)=E[u_i(t,Z_post) | actual current Stein information at s,Q],
-    f_i(s)=p_s U_i(s)^(-p),
+    mu_i^s(dw)=E[U_i(s)^(-p); W_s in dw],
     C_s=b[Gamma_(t,r)+Q(1-s)D_r D_r^T],  0<=s<=1.       (R5)
+
+All expectations are on the same original incoming-history/Q fibre
+before averaging that history. If a state density is desired at s>0,
+it is `p_s(w) E[U_i(s)^(-p)|W_s=w]`, not generally
+`p_s(w)U_i(s,w)^(-p)`: the ACTUAL martingale need not be Markov.
 
 The independent Gaussian sample is unrevealed except through its output.
 The same current row, actual endpoint and original Q label appear in
 all parts of R5. The incoming height is u_i(t,Z_pre), whereas the bridge
-entrance height is `m_i=E[u_i(t,Z_post)|incoming history,Q]`. No future
-physical target height is used.
+entrance height at s=0- is
+`m_i=E[u_i(t,Z_post)|incoming history,Q]`. A possibly nontrivial initial
+filtration germ is then disclosed LATENTLY at s=0, centre W_0=0, creating
+the positive curvature `D_F(U_i(0),m_i)` and no changed channel. It is
+part of the local source below. No future physical target height is used.
 
 Let E(eta,r) be the complete Phi_k overlap of these two observed
 populations. On physical-only parts, forecast centre and future covariance
@@ -155,15 +178,20 @@ it is not E from R5. Both histories remain in the final bound.
 The local power-height action, if additionally
 `b<=delta lambda_*/8`, gives
 
-    partial_s E
-      >=c_F Q F_k(s)+(delta/4)S_T(s)
-              -C_act Q kappa_s E(s)log(eM/E(s)),
+    d_s E
+      >=c_F Q F_k(s)ds+(delta/4)dS_T(s)
+              -C_act Q kappa_s E(s)log(eM/E(s))ds,
     c_F=delta lambda_*/8.                               (R8)
 
-Here F_k is its unweighted-direction entropy Fisher, S_T is the actual
-height-curvature birth tested by its complete nonnegative first variations,
-and lambda_* is the actual lower SDR bridge covariance constant after
-normalizing by Q. No unweighted root bracket appears in R8.
+Here F_k is its unweighted-direction entropy Fisher. The absolutely
+continuous source is the actual height-curvature birth tested by the
+complete nonnegative first variations. Its continuous singular part
+uses the BV chain, and each positive population jump uses the EXACT
+entropy secant, including the initial-germ disclosure. Their sum is
+S_T; it is not a frozen old posterior weight at a jump. The actual
+KW chain proves R8 as a measure inequality. The constant lambda_* is
+the actual lower SDR covariance bound after normalizing by Q. No
+unweighted root bracket appears in R8.
 
 The main term in R6 is linear in m_i-u_i. Its actual inserted-atom
 identity is
@@ -223,14 +251,27 @@ The new positive transformed curvature satisfies the exact splitting
        =E F_p(u_post)-F_p(m)+D_p(m,u_pre),              (R13)
 
 so its total operational birth has the original nonnegative chain
-budget as a bound. This supplies finite source/energy localization for
-the product-chain passage; it is not paid again on the adverse side.
-The histories R7--8 are nonnegative and their finite native-window
-integrability is provided by the two direct classifiers. After the
-fixed classical/lag regularizations, the positive terms pass by lower
-semicontinuity/Tonelli and the paired signed term by R9--11. If an
-application lacks this exact weak-chain/source convergence, the present
-rectangle remains conditional on it, as stated in R1.
+budget as a bound. The first term on the right is the TOTAL bridge birth, including its
+initial-germ, continuous orthogonal and latent-jump parts. This supplies
+finite source/energy localization for the actual KW chain; it is not
+paid again on the adverse side. At a fixed positive lag floor, the
+intrinsic Gramian has all inverse moments uniformly on finite physical
+windows. Moreover `int Q kappa_s ds=(2b)^(-1)log(1+bQ ell)`, whose
+stable-mark integral is finite. These two facts give an M-independent
+integrable dominator for both histories before the cap limit. Their
+stronger finite native-window summability is provided by the two direct
+classifiers.
+
+Remove M first at fixed classical index, alpha, epsilon and R. Physical
+face features converge uniformly by M16; arithmetic-height bridge
+populations decrease by conditional monotone convergence; both histories
+converge by the preceding dominator; all positive source/Fisher/entrance
+reserves pass by lower semicontinuity. Pair the signed generator with
+its physical term by R9--11 BEFORE passing the cap. For the stated
+classical polynomial-tail fields, the original even-paired generator
+passes by its local second-derivative and full-tail bounds. This proves
+the finite-classical rectangle. The subsequent j/native limit is not
+part of that claim and remains an obligation below.
 
 At a true source-box exit, retain the original post-current endpoint
 height and the ENTIRE current bridge first. Remove the alive population
@@ -243,8 +284,13 @@ one valid total rectangle exit allowance is
 
 for a probability original carrier, since the physical weight below is
 at most one. True exterior values are never set to zero in L or R9.
-Any extra boundary operation or non-unit carrier must carry its actual
-mass debit. The source residual allowance is
+An optional honest past-clock stop sigma_N=inf{t:S_t>N} adds at most
+`2R P(S_T>N)` to this allowance. Its full crossing Q is retained before
+removal, so I7 of the intrinsic-clock note proves that R9--11 still use
+the full original row. The COMPLETE future observation clock is never
+stopped. Let N tend to infinity at fixed classical/lag parameters; this
+extra debit vanishes. Any other boundary operation or non-unit carrier
+must carry its actual mass debit. The source residual allowance is
 
     E_res^psi=E int_0^T psi(t)int_epsilon^R E_phys(t,r) dr dt.
                                                                (R15)
@@ -259,7 +305,7 @@ Fix gamma>0 and let psi(t)=exp(-gamma t). Define physical trace quantities
 
 Let F^psi be the expected sum over ACTUAL current marks and r,s of
 `psi(t_j) Q_j F_k`; let S^psi be the corresponding sum of
-`psi(t_j) S_T`; let B_ent^psi be the sum of the nonnegative margins R6;
+`psi(t_j) dS_T`, including its singular source atoms; let B_ent^psi be the sum of the nonnegative margins R6;
 and let R_phys^psi be the dt,dr integral of R_phys with psi. Finally set
 
     H_act^psi=E sum_j psi(t_j)int_epsilon^R int_0^1
@@ -322,7 +368,7 @@ all current-height/core premises.
 
 ## R8. Precise advancement and remaining obligations
 
-At the stated finite-classical/weak-chain scope, R20 has NO extra
+At the proved finite-classical actual-chain scope, R20 has NO extra
 `R K_cap`, `sqrt(R T K_cap)`, coherent-source-freezing or terminal
 trace-replacement debit. They have been replaced by two exact native
 history terms, a bounded physical height clock c0, and favorable source
@@ -331,8 +377,10 @@ full receiver tails and true exits remain explicit.
 
 R20 is still not a strict contradiction. A target application must:
 
-1. complete the original classical-to-native passage of the height bridge
-   and the paired source term, preserving its source law and limit order;
+1. complete the subsequent original classical-to-native passage of the
+   height bridge and paired source term, preserving the source law and
+   the order M->infinity first, then j at fixed alpha/positive lag, and
+   only then the native alpha/fine-window limit;
 2. make the fine, true exit and classical residual allowances vanish in
    that order;
 3. prove that the SAME coarse common component, together with an allowed

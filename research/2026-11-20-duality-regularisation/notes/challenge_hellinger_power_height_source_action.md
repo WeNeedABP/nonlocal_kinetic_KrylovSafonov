@@ -125,11 +125,21 @@ Consider the actual arithmetic-height bridge
 Let Q>0 be its genuine variance parameter and A its original bounded
 positive matrix: `lambda I<=A<=Lambda I`. The exact semimartingale
 source `duality_actual_semimartingale_height_bridge.md`, blob
-`9609018ea770666e2d330fd9f267b8d08c76126e`, M2--M5, supplies a
+`9bfb5918afe47d56e99dd4c26581d91708f5ecf4`, M2--M5, supplies a
 predictable vector eta_i with `d<U_i,W>=Q A eta_i ds`. It requires
 no Markovness or differentiability of U_i as a function of the current
 state. Any orthogonal continuous bracket or revelation jumps create
 additional NONNEGATIVE scalar convexity source.
+
+The actual initial filtration germ need not be trivial. As in M2a,
+start the observed height at the deterministic conditional endpoint mean
+m_i at time 0-minus, then add the possible hidden disclosure
+`m_i -> U_i,0`. Its curvature `D_F(U_i,0,m_i)>=0` is included in the
+bridge birth. Its output increment is positive because W_0=0 and the
+Gaussian channel is unchanged. Thus the total expected curvature is
+`E F(U_i,1)-F(m_i)`, including the initial germ; the singular-source
+secant rule below applies to this initial atom too. No zero-one law
+for the SDR initial germ is assumed.
 
 For the absolutely continuous part of that weak product rule,
 
