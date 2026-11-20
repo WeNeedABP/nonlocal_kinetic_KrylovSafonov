@@ -3,7 +3,7 @@
 OPEN_TARGET; ACTIVE_WINDOW. Fixed deadline 12:42:21 UTC. Hashes identify bytes, not mathematical validity. Written reviews apply only to their exact named source and declared scope.
 
 FILE: research/2026-11-20-duality-regularisation/README.md
-SOURCE_HASH: c9afd044d3cbce413d7a32706f6f2f1a540b16f5
+SOURCE_HASH: 2c600b86da1937c006c6311a951cd6eae6dbe46e
 STATUS: CURRENT_WINDOW_OVERVIEW
 SUMMARY: Current strongest supported chain, exact remaining gate, parked approaches and publication status.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
@@ -51,6 +51,13 @@ FILE: research/2026-11-20-duality-regularisation/notes/challenge_bounded_parent_
 SOURCE_HASH: e812b30d0f423d38f9ba2bbb9755af978857839f
 STATUS: WRITTEN_AUXILIARY_INSPECT_SCOPE_AND_REVIEW
 SUMMARY: Counterdiagnostic to bounded-parent reweighting of the whole Gaussian action; not a native target counterexample.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
+FILE: research/2026-11-20-duality-regularisation/notes/challenge_calibrated_height_occupation_time_cancellation.md
+SOURCE_HASH: a0b495d2af8a98c2cc487eaa21d068b4c97f3222
+STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
+SUMMARY: Calibrated height occupation sharpens the original-prefix comparison; full hypotheses, source laws and remaining lower-bound obligations retained.
+REVIEW: research/2026-11-20-duality-regularisation/audits/mollification_audit_calibrated_height_time_cancellation.md (7cb2a0ef6ccddcf816b9674187f380c11cbdfa17)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
 FILE: research/2026-11-20-duality-regularisation/notes/challenge_capped_tempering_and_incoming_heat_absorption.md
@@ -204,6 +211,12 @@ SUMMARY: Exact nonnegative original receiving-height remainder strengthens the s
 REVIEW: research/2026-11-20-duality-regularisation/audits/root_audit_small_clock_rectangle_and_large_height_gap.md (e3639aa280d3c3424ef75eb3d65f32c5d2f0227d)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
+FILE: research/2026-11-20-duality-regularisation/notes/challenge_late_window_source_contact_status.md
+SOURCE_HASH: 3a8e7a81842600b80c91e79551e70842c1f93e23
+STATUS: WRITTEN_AUXILIARY_INSPECT_SCOPE_AND_REVIEW
+SUMMARY: Late-window native source/contact status; inspect full hypotheses, proof and remaining obligations.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
 FILE: research/2026-11-20-duality-regularisation/notes/challenge_logconvex_exponential_power_height.md
 SOURCE_HASH: 05849fb276f73f7753f3a000b67ddba486132df4
 STATUS: WRITTEN_AUXILIARY_INSPECT_SCOPE_AND_REVIEW
@@ -282,8 +295,9 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the origin
 
 FILE: research/2026-11-20-duality-regularisation/notes/challenge_source_matched_contact_and_swap_value.md
 SOURCE_HASH: d1428e7924750c3e4a340ed02be04f51b50b05ec
-STATUS: WRITTEN_AUXILIARY_INSPECT_SCOPE_AND_REVIEW
-SUMMARY: Full stopped-source identity prices every operation by actual Bellman-defect and exit changes; conditional native swap yields sharp value parabola only with its stated source and multiplier premises.
+STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
+SUMMARY: Full stopped-source identity and proved fully priced native swap calibrate the nonlinear control value parabola; UET supplies the matched endpoint premise, while the positive common value survives.
+REVIEW: research/2026-11-20-duality-regularisation/audits/duality_audit_native_source_swap_value_calibration.md (9988f54a5f32fff365d6961fa1575a067954a54c)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
 FILE: research/2026-11-20-duality-regularisation/notes/challenge_strict_future_endpoint_tag_transfer.md
@@ -363,6 +377,13 @@ SUMMARY: Exact broad fixed-velocity observation bounds and quantitative 2x2 loca
 REVIEW: research/2026-11-20-duality-regularisation/audits/challenge_audit_broad_velocity_transport_balance.md (e74a0d2770653fe646649ec854dbc00c1373d898)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
+FILE: research/2026-11-20-duality-regularisation/notes/duality_calibrated_native_majority_sender_purification.md
+SOURCE_HASH: 75902ae8b2e1f86589aef94864a9748420ce5ddd
+STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
+SUMMARY: Native majority relabelling on the calibrated original sender carrier; full hypotheses, source laws and remaining lower-bound obligations retained.
+REVIEW: research/2026-11-20-duality-regularisation/audits/challenge_audit_native_majority_sender_purification.md (ac95069eaac3e9530b14122ff6c8742c16ed88ac)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
 FILE: research/2026-11-20-duality-regularisation/notes/duality_capped_source_freezing_full_tail_action.md
 SOURCE_HASH: a9c9753262eb1293720ed86f525a573c889c582e
 STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
@@ -412,8 +433,9 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the origin
 
 FILE: research/2026-11-20-duality-regularisation/notes/duality_finite_original_source_contact_entropy_comparison.md
 SOURCE_HASH: 95763b4ee3fc4e036cdf444bd51c67600a77b120
-STATUS: WRITTEN_AUXILIARY_INSPECT_SCOPE_AND_REVIEW
+STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
 SUMMARY: Finite original-source contact comparison without differentiating moving tests; inspect full hypotheses, proof and remaining obligations.
+REVIEW: research/2026-11-20-duality-regularisation/audits/challenge_audit_finite_original_source_contact_entropy.md (8a919180838798535016636f36342a4ee6cde456)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
 FILE: research/2026-11-20-duality-regularisation/notes/duality_fixed_core_small_multiplier_bound.md
@@ -421,6 +443,13 @@ SOURCE_HASH: 75ce5366c717b56e11421cf8a0343d5546aae833
 STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
 SUMMARY: Fixed height cores exclude small rescaled dual multipliers; inspect full hypotheses, proof and remaining obligations.
 REVIEW: research/2026-11-20-duality-regularisation/audits/challenge_audit_fixed_core_rescaled_multiplier.md (91898bf0e6ca2c73a79ba8e6312f4cd15c56ff0c)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
+FILE: research/2026-11-20-duality-regularisation/notes/duality_full_endpoint_union_test_gap_by_terminal_trimming.md
+SOURCE_HASH: 3f7eab01e1a0b6343ca928ed6cf3340c9c2e1bcb
+STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
+SUMMARY: Full-endpoint same-test union dual by trimming only the Taylor estimate; full hypotheses, source laws and remaining lower-bound obligations retained.
+REVIEW: research/2026-11-20-duality-regularisation/audits/challenge_audit_full_endpoint_union_test_trimming.md (e531faa4b39f9b8c2763d987a60743a97c34b698)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
 FILE: research/2026-11-20-duality-regularisation/notes/duality_full_height_constraint_and_one_sided_contact_budget.md
@@ -501,6 +530,13 @@ SOURCE_HASH: 28aea332673a59eed08dc214822927325e796e43
 STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
 SUMMARY: Nonterminal unbounded intrinsic energy transfers through actual source and moving-test bounds; terminal region handled separately.
 REVIEW: research/2026-11-20-duality-regularisation/audits/mollification_audit_nonterminal_intrinsic_energy_transfer.md (4c09bfce4f6ad7eeef89c465d7d4fe6750aa8a0a)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
+FILE: research/2026-11-20-duality-regularisation/notes/duality_original_prefix_and_one_jump_observation_match.md
+SOURCE_HASH: eaadfffa95acb776cd93e1bfa8fe92354ef3ce4d
+STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
+SUMMARY: The original-prefix comparison still needs a same-time communication lower bound; inspect full hypotheses, proof and remaining obligations.
+REVIEW: research/2026-11-20-duality-regularisation/audits/challenge_audit_original_prefix_observation_match.md (30b40b95effa5bbbf97979e36c0ee5c4e23d2d65)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
 FILE: research/2026-11-20-duality-regularisation/notes/duality_passive_cohort_gaussian_action_and_spatial_gate.md
@@ -697,6 +733,13 @@ SUMMARY: Weighted Gaussian approximation of complete positive hard-variance flux
 REVIEW: research/2026-11-20-duality-regularisation/audits/challenge_audit_weighted_gaussian_small_flux.md (cd34329360d59c5630f495867509d0a328ff1a6d)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
+FILE: research/2026-11-20-duality-regularisation/notes/mollification_absolute_height_activity_dual_and_reference_obstruction.md
+SOURCE_HASH: bcbfd8b917d143b6fb9406cc364c1f822552d8f5
+STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
+SUMMARY: Absolute-height activity: exact two-resource dual and its reference obstruction; full hypotheses, source laws and remaining lower-bound obligations retained.
+REVIEW: research/2026-11-20-duality-regularisation/audits/challenge_audit_absolute_height_activity_dual.md (af5f811d47847bc5f2e3507b4d7af87f2a7de5bf)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
 FILE: research/2026-11-20-duality-regularisation/notes/mollification_adapted_gaussian_completion_and_reset.md
 SOURCE_HASH: 3fd2b49cfab2c41890221c7e8453b9ba2663cdc8
 STATUS: WRITTEN_AUXILIARY_INSPECT_SCOPE_AND_REVIEW
@@ -879,6 +922,13 @@ SUMMARY: Fixed-prior bounded coefficient channel yields overlap-relative dyadic 
 REVIEW: research/2026-11-20-duality-regularisation/audits/challenge_audit_noisy_coefficient_covariance.md (505b3dee47a1fc48696b0ad142d6baa2212f3dca)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
+FILE: research/2026-11-20-duality-regularisation/notes/mollification_original_prefix_entropy_from_matched_union_value.md
+SOURCE_HASH: 4203c1cd4fdad49c601ca9c97866974e2b79ced2
+STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
+SUMMARY: Original-prefix entropy comparison from the matched union value; full hypotheses, source laws and remaining lower-bound obligations retained.
+REVIEW: research/2026-11-20-duality-regularisation/audits/challenge_audit_original_prefix_entropy_matched_union.md (5a4c69ca2d6962ea32a89126db918b45a5c55fa4)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
 FILE: research/2026-11-20-duality-regularisation/notes/mollification_parallel_fibre_rigidity_and_kinetic_flattening.md
 SOURCE_HASH: c4a31c4f62e1f4e3e0adf9e08c9aeda5859064f4
 STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
@@ -933,6 +983,13 @@ SOURCE_HASH: b59e8052e8ea0154f106f08572b0ac8d742162dd
 STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
 SUMMARY: Sharp observed height-overlap cost and a subcritical scalar multiplier; inspect full hypotheses, proof and remaining obligations.
 REVIEW: research/2026-11-20-duality-regularisation/audits/challenge_audit_sharp_height_overlap_multiplier.md (7ab35b0c22de2031e36400c8c9e8e2620c995266)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
+FILE: research/2026-11-20-duality-regularisation/notes/mollification_sharp_value_stability_and_coercive_resources.md
+SOURCE_HASH: 0ddfcfc7eb8586835fb960a6539e83c024688fa4
+STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
+SUMMARY: Sharp value stability restores coercive resources at growing allowance; inspect full hypotheses, proof and remaining obligations.
+REVIEW: research/2026-11-20-duality-regularisation/audits/challenge_audit_sharp_value_stability_coercive_resources.md (7127ef9a4f6d0d28a9aefb94cba5fbded7d1943c)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
 FILE: research/2026-11-20-duality-regularisation/notes/mollification_signed_intrinsic_matrix_current_identity.md
@@ -1000,8 +1057,9 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the origin
 
 FILE: research/2026-11-20-duality-regularisation/notes/mollification_union_value_gap_actual_jump_transfer.md
 SOURCE_HASH: ac5e9ed1f65ff7e9b55c7dbab424bbd80202a639
-STATUS: WRITTEN_AUXILIARY_INSPECT_SCOPE_AND_REVIEW
+STATUS: CHECKED_AUXILIARY_IN_DECLARED_SCOPE
 SUMMARY: Same-test union value gaps pay actual costate jump energy; inspect full hypotheses, proof and remaining obligations.
+REVIEW: research/2026-11-20-duality-regularisation/audits/challenge_audit_union_value_gap_actual_jump_transfer.md (90ead8f85fed449b35bf296d432b74204a297af5)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
 FILE: research/2026-11-20-duality-regularisation/notes/mollification_unweighted_native_wedge_and_current_budget.md
@@ -1150,6 +1208,12 @@ SUMMARY: Exact weighted dyadic colour telescope costs coarse overlap plus delta 
 REVIEW: research/2026-11-20-duality-regularisation/audits/challenge_audit_weighted_dyadic_inner_flux.md (ef25e423d217ce1a8a68e7011c2af1602a74a90f)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
+FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_absolute_height_activity_dual.md
+SOURCE_HASH: af5f811d47847bc5f2e3507b4d7af87f2a7de5bf
+STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
+SUMMARY: Independent audit of the absolute-height activity program; written review is not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
 FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_actual_mark_activity.md
 SOURCE_HASH: 221d49c536f117b139c49670d577065d32da18b5
 STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
@@ -1270,6 +1334,12 @@ STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
 SUMMARY: Independent audit of the finite common-channel height contraction; written review is not formal verification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
+FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_finite_original_source_contact_entropy.md
+SOURCE_HASH: 8a919180838798535016636f36342a4ee6cde456
+STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
+SUMMARY: Independent audit of the finite original-source contact comparison; written review is not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
 FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_finite_tempered_heat_gain.md
 SOURCE_HASH: 83b56845edb41eab12f9c627d76d96a5d1c11eae
 STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
@@ -1298,6 +1368,12 @@ FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_full_cur
 SOURCE_HASH: 5086e110c885abd6b03ab9ea706c842116aaea97
 STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
 SUMMARY: Independent audit of full-current regression dual invariance; written review is not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
+FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_full_endpoint_union_test_trimming.md
+SOURCE_HASH: e531faa4b39f9b8c2763d987a60743a97c34b698
+STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
+SUMMARY: Independent audit of the full-endpoint same-test union dual; written review is not formal verification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
 FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_full_height_one_sided_contact_budget.md
@@ -1372,6 +1448,12 @@ STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
 SUMMARY: Independent audit of the native initial swap and original-calendar copy; written review is not formal verification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
+FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_native_majority_sender_purification.md
+SOURCE_HASH: ac95069eaac3e9530b14122ff6c8742c16ed88ac
+STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
+SUMMARY: Independent audit of physical native-majority sender purification; written review is not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
 FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_native_one_centre_receiving_regularisation.md
 SOURCE_HASH: 85479861890242db95caa4bcf5bb43187ff612b0
 STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
@@ -1388,6 +1470,18 @@ FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_noisy_co
 SOURCE_HASH: 505b3dee47a1fc48696b0ad142d6baa2212f3dca
 STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
 SUMMARY: Independent audit of the noisy-coefficient covariance regularizer; written review is not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
+FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_original_prefix_entropy_matched_union.md
+SOURCE_HASH: 5a4c69ca2d6962ea32a89126db918b45a5c55fa4
+STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
+SUMMARY: Independent audit of the matched-union original-prefix entropy bound; written review is not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
+FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_original_prefix_observation_match.md
+SOURCE_HASH: 30b40b95effa5bbbf97979e36c0ee5c4e23d2d65
+STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
+SUMMARY: Independent audit of the original-prefix / one-jump observation distinction; written review is not formal verification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
 FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_parallel_fibres_kinetic_flattening.md
@@ -1474,6 +1568,12 @@ STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
 SUMMARY: Independent audit of the sharp height-overlap and scalar multiplier bound; written review is not formal verification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
+FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_sharp_value_stability_coercive_resources.md
+SOURCE_HASH: 7127ef9a4f6d0d28a9aefb94cba5fbded7d1943c
+STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
+SUMMARY: Independent audit of sharp-value coercive and posterior stability; written review is not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
 FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_signed_intrinsic_matrix_current.md
 SOURCE_HASH: bb7ecf255fe4d99a3b6780cdd61d5d206a1919f8
 STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
@@ -1538,6 +1638,12 @@ FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_two_carr
 SOURCE_HASH: 725a1b8a616100c74d77a0ead471e20c348e127f
 STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
 SUMMARY: Independent audit of the two-carrier colour balance and zero-source test; written review is not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
+FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_union_value_gap_actual_jump_transfer.md
+SOURCE_HASH: 90ead8f85fed449b35bf296d432b74204a297af5
+STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
+SUMMARY: Independent audit of the same-test union jump-energy transfer; written review is not formal verification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
 FILE: research/2026-11-20-duality-regularisation/audits/challenge_audit_unweighted_native_wedge_budget.md
@@ -1702,6 +1808,12 @@ STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
 SUMMARY: Audit of the complete-current mirror Schur geometry; written review is not formal verification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
+FILE: research/2026-11-20-duality-regularisation/audits/duality_audit_native_source_swap_value_calibration.md
+SOURCE_HASH: 9988f54a5f32fff365d6961fa1575a067954a54c
+STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
+SUMMARY: Independent audit of the source-matched contact and native swap value; written review is not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
 FILE: research/2026-11-20-duality-regularisation/audits/duality_audit_native_tail_regression_square.md
 SOURCE_HASH: 4f6a8782d28669353f21097a41c219882922bb5f
 STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
@@ -1754,6 +1866,12 @@ FILE: research/2026-11-20-duality-regularisation/audits/mollification_audit_boun
 SOURCE_HASH: 393a9501bd0234c1f597ed0759c640f6aaac7e75
 STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
 SUMMARY: Audit of bounded full-increment curvature rigidity; written review is not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
+FILE: research/2026-11-20-duality-regularisation/audits/mollification_audit_calibrated_height_time_cancellation.md
+SOURCE_HASH: 7cb2a0ef6ccddcf816b9674187f380c11cbdfa17
+STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
+SUMMARY: Audit of calibrated-height time cancellation; written review is not formal verification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
 FILE: research/2026-11-20-duality-regularisation/audits/mollification_audit_clock_rectangle_interface.md
@@ -1820,6 +1938,12 @@ FILE: research/2026-11-20-duality-regularisation/audits/mollification_audit_nati
 SOURCE_HASH: e3333d994b30b94c833962b70c1d730bd6f0fab6
 STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
 SUMMARY: Independent audit of the native initial flux-covariance reduction; written review is not formal verification.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
+FILE: research/2026-11-20-duality-regularisation/audits/mollification_audit_native_majority_sender_purification.md
+SOURCE_HASH: 2733b74074046ee57b4c6011b60d449ad4b73dde
+STATUS: WRITTEN_REVIEW_INSPECT_EXACT_NAMED_SOURCE_AND_SCOPE
+SUMMARY: Audit of calibrated native-majority sender purification; written review is not formal verification.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
 FILE: research/2026-11-20-duality-regularisation/audits/mollification_audit_nonterminal_intrinsic_energy_transfer.md
@@ -2098,6 +2222,12 @@ STATUS: PRESERVED_EXACT_VERSION
 SUMMARY: Exact predecessor bytes retained. Current claims and reviews must match the applicable source version.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
+FILE: research/2026-11-20-duality-regularisation/versions/duality_calibrated_majority_purification_192b095f.md
+SOURCE_HASH: 192b095f9f2588c29c289a1af9ce949f163ef5d2
+STATUS: PRESERVED_EXACT_VERSION
+SUMMARY: Exact predecessor bytes retained. Current claims and reviews must match the applicable source version.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
 FILE: research/2026-11-20-duality-regularisation/versions/duality_coherent_small_power_adapted_completion_c9ff411.md
 SOURCE_HASH: c9ff4113267ab2d5880ee80abfd58efbbc5799fb
 STATUS: PRESERVED_EXACT_VERSION
@@ -2140,6 +2270,12 @@ STATUS: PRESERVED_EXACT_VERSION
 SUMMARY: Exact predecessor bytes retained. Current claims and reviews must match the applicable source version.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
 
+FILE: research/2026-11-20-duality-regularisation/versions/duality_original_prefix_observation_match_51e70a00.md
+SOURCE_HASH: 51e70a00f721c37e6bb1794dd7bec3795487852a
+STATUS: PRESERVED_EXACT_VERSION
+SUMMARY: Exact predecessor bytes retained. Current claims and reviews must match the applicable source version.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
 FILE: research/2026-11-20-duality-regularisation/versions/duality_passive_cohort_gaussian_action_and_spatial_gate_bf9c38c.md
 SOURCE_HASH: bf9c38ce90c06044bf4856179254c2be683aad0d
 STATUS: PRESERVED_EXACT_VERSION
@@ -2166,6 +2302,12 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the origin
 
 FILE: research/2026-11-20-duality-regularisation/versions/duality_union_control_optimum_77db10d0.md
 SOURCE_HASH: 77db10d074f652ce0fd5e2080d3ca365309017d1
+STATUS: PRESERVED_EXACT_VERSION
+SUMMARY: Exact predecessor bytes retained. Current claims and reviews must match the applicable source version.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.
+
+FILE: research/2026-11-20-duality-regularisation/versions/mollification_absolute_height_activity_73743dd.md
+SOURCE_HASH: 73743dd96dd1798bd41aa3d8bdb173280b4b9ffd
 STATUS: PRESERVED_EXACT_VERSION
 SUMMARY: Exact predecessor bytes retained. Current claims and reviews must match the applicable source version.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unrestricted target open. Preserve the original physical law, same observer and test, full receiving tails, exact source/action allocation, real faces/exits and original limiting order.

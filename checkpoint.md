@@ -6,8 +6,8 @@
 
 - Window start: **2026-11-20 05:42:21 UTC** (06:42:21 CET).
 - Fixed deadline: **2026-11-20 12:42:21 UTC** (13:42:21 CET).
-- Last observed clock for this checkpoint: **2026-11-20 12:09:17 UTC**.
-- Measured elapsed: **6 hours 26 minutes 56 seconds**; remaining **33 minutes 4 seconds**.
+- Last observed clock for this checkpoint: **2026-11-20 12:25:46 UTC**.
+- Measured elapsed: **6 hours 43 minutes 25 seconds**; remaining **16 minutes 35 seconds**.
 - The new explicit seven-hour launch controls over inherited four-hour prose. Never reset this deadline on resumption.
 - No actual platform boundary has been reached. A publication or progress message is not a stopping reason.
 
@@ -23,16 +23,14 @@ Applicable AGENTS.md and the complete mathematical_research_goal.md were read at
 
 ## Latest fully verified publication
 
-Milestone 6 is published:
+Milestone 7 is published and fully verified:
 
-- Commit `20b227c8f11b72c24bc563d7fa90583aafb02013`.
-- Tree `5770d5a257e448702737acc13ccd9b4000b4f4da`.
-- Parent `c8308874ea7d3f87d2b7fd5f7ca26ce1593ef312`.
-- Commit time **2026-11-20 11:56:04 UTC**.
-- 57 task-owned changed files; 9,976 leaves; 10,235 untruncated tree entries; 9,919 prior leaves unchanged.
-- All six repository gates, exact target equality, remote changed hashes, unrelated leaves, no-force branch update, and all six historical-tip ancestries verified. The final integration report has complete_verification=true.
+- Commit `842f44aa2425a18453c7e62c7aad85ad4df21e72`, tree `a17538ce7ec603af76d8cb73822093a6e7ee060e`.
+- Parent `20b227c8f11b72c24bc563d7fa90583aafb02013`; commit time **2026-11-20 12:12:37 UTC**.
+- 113 task-owned changed files; 10,084 leaves; 10,346 untruncated tree entries; 9,971 prior leaves unchanged.
+- Six repository gates, exact target, remote hashes and preserved unrelated leaves, expected-head no-force ref update, six historical ancestries and complete integration verified.
 
-Its exact verification/ancestry receipts and five navigation files are preserved under the current window's provenance directory. This follow-up includes the newer reviewed mathematics. Subsequent receipts identify its actual commit; do not invent a self-referential publication hash.
+Its exact verification and ancestry receipts plus all five navigation files are preserved under this window's provenance directory. Subsequent publication receipts identify this follow-up without an invented self-referential hash.
 
 ## Strongest new supported result: global dual regularisation
 
@@ -48,7 +46,7 @@ With sigma=2s, complete nonnegative heights F_i, original k, bounded original so
 
 in the exact backward mild sense. Its exterior value is -tau chi F_i and terminal value is zero. No original source or true receiving exit is discarded.
 
-UCO34 (`c4f8463fba3cdaf25e23a1486ad0afadf7c4086a`, audit `67861dbc2ab043243cf3670ebed2a846a44b3d55`) supplies one actual finite near-optimal flow with small SAME-TEST global value gap against every faster finite control. Its Taylor/live-mass version uses an objective horizon strictly before the resource endpoint. A full-endpoint nonlinear value supergradient must not automatically be identified with this specific approximate multiplier construction.
+UCO34 (`c4f8463fba3cdaf25e23a1486ad0afadf7c4086a`, audit `67861dbc2ab043243cf3670ebed2a846a44b3d55`) supplies one actual finite near-optimal flow with small SAME-TEST global value gap against every faster finite control. Its Taylor/live-mass version uses an objective horizon strictly before the resource endpoint. UET now supplies a separate full-endpoint same-test argument by terminal trimming; use that proof, not an unqualified extension of the earlier-horizon statement.
 
 CHR34 (`4adc29c90fbab037f825ed741000e789417ba582`, audit `346e8f264f194562d30a38366afd9b816c6b54b7`) declares a sufficiently fine positive observer so J=O(alpha), tau=O(alpha), and obtains uniform sublinear full-receiver growth. Alpha here is the native small parameter. Testing the GLOBAL costate equation by a constant stable reference pays the nonnegative penalty P. Two explicit reference jumps give
 
@@ -79,6 +77,23 @@ WBC (`3714219baddafdc311954a4528458830a42f4392`, audit `4b0389e62a1fff9a04871690
 
 OHC removes hard height killing with the full occupation source and coercive P. DCC permits separate cohort rows and exact finite-history Markovization per cohort. KVC/JOC/OCC retain actual jump activity and nonlinear current through a completed population activity clock, including diffusion at zero marks, fast physical-time plateaus and full receiving-height price. These do not imply global receiving contact or the target sign. NCB's additional current resource belongs to its separately constructed law and must not be imported into GOC/UCO.
 
+## Latest matched original-source comparison
+
+[UET34](research/2026-11-20-duality-regularisation/notes/duality_full_endpoint_union_test_gap_by_terminal_trimming.md) closes the earlier objective/resource endpoint mismatch by trimming only the Taylor argument. True coercive exit bounds give an early-strip live-mass floor; the late strip is paid by the global Lipschitz estimate. The actual full-horizon tests have arbitrarily small union-value slack. [UJT34](research/2026-11-20-duality-regularisation/notes/mollification_union_value_gap_actual_jump_transfer.md) transfers finite-comparison costate jump energies to the same actual union near-optimizer with its complete Bellman slack.
+
+The fully priced [NSW34](research/2026-11-20-duality-regularisation/notes/duality_native_initial_swap_with_bounded_reference.md) now proves SCV's swap premise. [SCV34](research/2026-11-20-duality-regularisation/notes/challenge_source_matched_contact_and_swap_value.md), together with SHM, yields `V_alpha(d)=alpha d-alpha^2 d^2/T+O(alpha)` for `d` comparable to `alpha^(-kappa)`, `1/2<kappa<1`. UET supplies its actual same-test endpoint premise. The common positive value is a feature of the enlarged native control program, not a target counterexample.
+
+[SHS34](research/2026-11-20-duality-regularisation/notes/mollification_sharp_value_stability_and_coercive_resources.md) retains the equality deficits: the actual coercive occupation and frozen exit-height cost are structural, and the observed minority differs from `theta=alpha d/T` in weighted L2 by `O(sqrt(alpha))`. [OPE34](research/2026-11-20-duality-regularisation/notes/mollification_original_prefix_entropy_from_matched_union_value.md) uses the original bounded-row prefix, the same future observer, actual source traces and true exit costs to bound its entropy excess. [HAC34](research/2026-11-20-duality-regularisation/notes/challenge_calibrated_height_occupation_time_cancellation.md) proves `alpha ||H(t)-d/T||_L1<=C sqrt(alpha)`, cancels the constant in the exact smooth-time identity, and obtains
+
+    averaged original-prefix entropy excess
+      <= C_eta[alpha/h+h sqrt(alpha)+alpha+Delta].
+
+For `h=alpha^(1/4)` this is `O(alpha^(3/4))+Delta`, below `theta^2` when `kappa>5/8`. More generally a genuine gain `c theta h^m`, for fixed finite m, could be paid with a suitable slow polynomial h. No such lower gain is proved.
+
+[NMP34](research/2026-11-20-duality-regularisation/notes/duality_calibrated_native_majority_sender_purification.md) replaces the old minority honestly: threshold the native physical field on the same summed sender carrier, then freeze that tag before each original prefix. Its nonnegative cohorts have bounded own-height occupation and `O(alpha)` fine ambiguity. This is not signed subtraction from rate measures, and it does not transfer the old-label OPE excess. [OPJ34](research/2026-11-20-duality-regularisation/notes/duality_original_prefix_and_one_jump_observation_match.md) identifies the precise outstanding mismatch: OJD gives a time-erased spatial occupation floor; NMP/OPE retain time and velocity. Data processing cannot reverse this loss.
+
+[AHD34](research/2026-11-20-duality-regularisation/notes/mollification_absolute_height_activity_dual_and_reference_obstruction.md) records the alternative full absolute-height-activity constraint. Its exact bound `|C(q)|<=T(1+Lambda/ell) A_act(q)` forces bounded source allowance if activity is bounded. Its new multiplier leaves an unbounded negative baseline activity source in the costate equation. The previous constant-reference compactness theorem cannot be reused until that reference potential is paid on the new law.
+
 ## What remains, precisely
 
 The theorem is still open. The strongest global costate regularisation does not establish a zero dual value. Its limiting balance can have BOTH a nonzero time-only gauge and a phase-dependent nonnegative Bellman penalty defect.
@@ -89,9 +104,9 @@ THP's exact two-state calibration has J=T theta(1-theta), height cost d=LTtheta,
 
 with a genuine nonnegative phase-dependent defect. Its actual-source integral can vanish while the common level persists. It does NOT obey an assumed uniform original kinetic source bound and is NOT a native PDE counterexample.
 
-SCV gives the exact full-source operation identity: an improvement changes actual Bellman-defect occupation and true exit price; a phase relocation is not free. Audited NSW34 now proves its native swap premise with full source cost T/alpha+O(1), bounded original-reference continuation and unchanged calendar time. SCV's resulting nonlinear value parabola is supported; its full-endpoint approximate same-test multiplier still has an explicit additional slack premise. This calibrates the enlarged control value and proves that phase flattening alone cannot dispose of its positive common level. It does not prove cheap native communication.
+SCV gives the exact full-source operation identity: an improvement changes actual Bellman-defect occupation and true exit price; a phase relocation is not free. Audited NSW34 now proves its native swap premise with full source cost T/alpha+O(1), bounded original-reference continuation and unchanged calendar time. SCV's resulting nonlinear value parabola is supported; UET now proves the full-endpoint same-test construction with the required arbitrarily small slack. This calibrates the enlarged control value and proves that phase flattening alone cannot dispose of its positive common level. It does not prove cheap native communication.
 
-The next substantive obligation is an ORIGINAL kinetic source/contact estimate controlling that defect on a sufficiently covering carrier, or a direct sign estimate for FUC's finite positive multiplier regime. The natural finite-prefix entropy inequality must retain sender contact deficit divided by the prefix duration, the common time level, all true exits and the SAME future observer. Differentiating a rough bounded A_i or importing Euler cancellation onto a different population curve would be invalid.
+The next substantive obligation is the positive ORIGINAL-law same-time/full-phase gain in OPE/HAC, or a direct full-phase communication lower bound for NMP's honest newly tagged original prefixes. The alternative is a direct sign estimate for FUC's finite positive multiplier regime. The natural finite-prefix entropy inequality must retain sender contact deficit divided by the prefix duration, the common time level, all true exits and the SAME future observer. Differentiating a rough bounded A_i or importing Euler cancellation onto a different population curve would be invalid.
 
 ## Required order and failed shortcuts
 

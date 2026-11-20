@@ -2,6 +2,23 @@
 
 **OPEN_TARGET; ACTIVE_WINDOW.** Fixed start **05:42:21 UTC**, deadline **12:42:21 UTC**. The complete problem is [../../docs/research/TARGET.md](../../docs/research/TARGET.md); the current exact checkpoint is [../../checkpoint.md](../../checkpoint.md). The seven-hour launch controls over inherited four-hour prose. No full proof or counterexample has been obtained.
 
+## Latest matched original-source comparison
+
+[UET34](notes/duality_full_endpoint_union_test_gap_by_terminal_trimming.md) closes the earlier objective/resource endpoint mismatch by trimming only the Taylor argument. True coercive exit bounds give an early-strip live-mass floor; the late strip is paid by the global Lipschitz estimate. The actual full-horizon tests have arbitrarily small union-value slack. [UJT34](notes/mollification_union_value_gap_actual_jump_transfer.md) transfers finite-comparison costate jump energies to the same actual union near-optimizer with its complete Bellman slack.
+
+The fully priced [NSW34](notes/duality_native_initial_swap_with_bounded_reference.md) now proves SCV's swap premise. [SCV34](notes/challenge_source_matched_contact_and_swap_value.md), together with SHM, yields `V_alpha(d)=alpha d-alpha^2 d^2/T+O(alpha)` for `d` comparable to `alpha^(-kappa)`, `1/2<kappa<1`. UET supplies its actual same-test endpoint premise. The common positive value is a feature of the enlarged native control program, not a target counterexample.
+
+[SHS34](notes/mollification_sharp_value_stability_and_coercive_resources.md) retains the equality deficits: the actual coercive occupation and frozen exit-height cost are structural, and the observed minority differs from `theta=alpha d/T` in weighted L2 by `O(sqrt(alpha))`. [OPE34](notes/mollification_original_prefix_entropy_from_matched_union_value.md) uses the original bounded-row prefix, the same future observer, actual source traces and true exit costs to bound its entropy excess. [HAC34](notes/challenge_calibrated_height_occupation_time_cancellation.md) proves `alpha ||H(t)-d/T||_L1<=C sqrt(alpha)`, cancels the constant in the exact smooth-time identity, and obtains
+
+    averaged original-prefix entropy excess
+      <= C_eta[alpha/h+h sqrt(alpha)+alpha+Delta].
+
+For `h=alpha^(1/4)` this is `O(alpha^(3/4))+Delta`, below `theta^2` when `kappa>5/8`. More generally a genuine gain `c theta h^m`, for fixed finite m, could be paid with a suitable slow polynomial h. No such lower gain is proved.
+
+[NMP34](notes/duality_calibrated_native_majority_sender_purification.md) replaces the old minority honestly: threshold the native physical field on the same summed sender carrier, then freeze that tag before each original prefix. Its nonnegative cohorts have bounded own-height occupation and `O(alpha)` fine ambiguity. This is not signed subtraction from rate measures, and it does not transfer the old-label OPE excess. [OPJ34](notes/duality_original_prefix_and_one_jump_observation_match.md) identifies the precise outstanding mismatch: OJD gives a time-erased spatial occupation floor; NMP/OPE retain time and velocity. Data processing cannot reverse this loss.
+
+[AHD34](notes/mollification_absolute_height_activity_dual_and_reference_obstruction.md) records the alternative full absolute-height-activity constraint. Its exact bound `|C(q)|<=T(1+Lambda/ell) A_act(q)` forces bounded source allowance if activity is bounded. Its new multiplier leaves an unbounded negative baseline activity source in the costate equation. The previous constant-reference compactness theorem cannot be reused until that reference potential is paid on the new law.
+
 ## 1. The new global dual object
 
 [GOC34](notes/mollification_global_occupation_control_and_kinetic_costate.md) optimizes the actual observed quadratic overlap over separate cohort occupation/rate measures, subject to ONE linear full-height source constraint. Finite upper row and annulus, true source-box killing and the complete outside-annulus reference debt are fixed first. The feasible set is convex, an actual optimum is attained, and its scalar multiplier gives genuine dynamic optimality. This is stronger than a self-consistent optimization of a frozen current; its new law and source budget are proved afresh.
@@ -12,7 +29,7 @@ With complete nonnegative heights F_i, original row k, `A_i=(partial_t+v.grad_x+
       +(U-ell)/2 int_A (delta_w^2 psi_i)_+ nu(dw)
       +f_i+tau chi A_i-tau F_i=0.
 
-Its true exterior value is `-tau chi F_i`, and its terminal value is zero. The original kinetic source is retained. [UCO34](notes/duality_union_control_optimum_and_same_test_value_gap.md) supplies an actual finite near-optimizer whose SAME tests and multiplier have an arbitrarily small value gap against all faster finite controls. Its positive-live-mass Taylor estimate uses an objective interval strictly before the resource endpoint; do not silently extend that particular estimate to a full endpoint objective.
+Its true exterior value is `-tau chi F_i`, and its terminal value is zero. The original kinetic source is retained. [UCO34](notes/duality_union_control_optimum_and_same_test_value_gap.md) supplies an actual finite near-optimizer whose SAME tests and multiplier have an arbitrarily small value gap against all faster finite controls. Its original positive-live-mass Taylor estimate uses an earlier objective endpoint; the new UET terminal-trimming argument above supplies the full-endpoint version.
 
 ## 2. A checked dual regularisation theorem
 
@@ -36,7 +53,7 @@ The primary kernel input is the autonomous constant isotropic case of Hou–Zhan
 
 [SHM34](notes/mollification_sharp_height_overlap_and_subcritical_multiplier.md) retains the exact minority-posterior price and quadratic correction `J<=L-L^2/T`. On its newly declared growing allowance it gives a strict subunit normalized multiplier. [THP34](notes/duality_two_state_height_price_and_common_costate_level.md) shows that this is compatible with a positive common value. [POC34](notes/root_positive_observer_height_price_calibration.md) repeats the calibration with a genuine positive convolution and its actual tests: both colours satisfy `f_i-tau F_i=theta^2-P`, with a real nonnegative phase-dependent P. Its actual-source defect can tend to zero while the time level remains. These are method calibrations, not native PDE counterexamples.
 
-[SCV34](notes/challenge_source_matched_contact_and_swap_value.md) keeps the full source/exit identity for any proposed operation. An improvement must reduce an actual Bellman-defect or exit cost. [NSW34](notes/duality_native_initial_swap_with_bounded_reference.md) now supplies the native initial swap with its full height price and bounded original-reference continuation at the same calendar time. This supports SCV's nonlinear value parabola and positive common-level calibration. A full-horizon nonlinear value multiplier is still not automatically the earlier-horizon UCO multiplier; read the explicit endpoint qualification.
+[SCV34](notes/challenge_source_matched_contact_and_swap_value.md) keeps the full source/exit identity for any proposed operation. An improvement must reduce an actual Bellman-defect or exit cost. [NSW34](notes/duality_native_initial_swap_with_bounded_reference.md) now supplies the native initial swap with its full height price and bounded original-reference continuation at the same calendar time. This supports SCV's nonlinear value parabola and positive common-level calibration. UET now supplies the full-horizon same-test premise with explicitly chosen slack; the original earlier-horizon UCO argument alone did not.
 
 ## 4. The original native-current route remains a separate option
 
@@ -56,6 +73,6 @@ The original source term surviving the classical limit is real. The full native 
 
 ## 6. Exact next action and preservation
 
-Attack the original source/contact comparison with the common time level retained. In the global route, prove a quantitative source-matched finite entropy/contact inequality that controls the nonnegative Bellman defect on a sufficiently covering carrier. Keep the sender defect divided by its time increment, the SAME observation family, and the actual original-row prefix. In the fixed-row route, decide the scalar-current sign in the finite positive rescaled multiplier interval. Neither task is solved by phase flattening alone.
+Attack the quantitative original-prefix LOWER gain in OPE/HAC or the same-time/full-phase communication lower bound for the new NMP tags, retaining the common time level. The upper source/contact comparison is now proved, but it has no matching gain. Keep the sender defect divided by its time increment, the SAME observation family, and the actual original-row prefix. In the fixed-row route, decide the scalar-current sign in the finite positive rescaled multiplier interval. Neither task is solved by phase flattening alone.
 
-Read [SOURCE_INDEX.md](SOURCE_INDEX.md) for exact current hashes and version-specific written reviews. Such reviews are independent mathematical checks, not formal proof certificates. Published/reviewed predecessor bytes remain under versions/provenance. Milestone 6 is verified at `20b227c8f11b72c24bc563d7fa90583aafb02013`, tree `5770d5a257e448702737acc13ccd9b4000b4f4da`, with all six repository gates and historical ancestries checked. Its receipts and exact navigation snapshot are preserved. Continue until the fixed deadline.
+Read [SOURCE_INDEX.md](SOURCE_INDEX.md) for exact current hashes and version-specific written reviews. Such reviews are independent mathematical checks, not formal proof certificates. Published/reviewed predecessor bytes remain under versions/provenance. Milestone 7 is verified at `842f44aa2425a18453c7e62c7aad85ad4df21e72`, tree `a17538ce7ec603af76d8cb73822093a6e7ee060e`, with all six repository gates and historical ancestries checked. Its receipts and exact navigation snapshot are preserved. Continue until the fixed deadline.
