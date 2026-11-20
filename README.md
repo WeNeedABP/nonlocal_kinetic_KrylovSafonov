@@ -1,21 +1,69 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**OPEN TARGET — new seven-hour window active.** The universal interior Euclidean Hölder estimate for bounded classical solutions with arbitrary measurable, source-increment-even stable-comparable kernels is neither proved nor refuted. The complete unchanged problem is [docs/research/TARGET.md](docs/research/TARGET.md), retained verbatim in [checkpoint.md](checkpoint.md). No receiver symmetry, source continuity, small contrast, or factorization is assumed.
+**OPEN_TARGET; ACTIVE_RESEARCH.** The exact theorem concerns uniform Euclidean
+Hölder continuity of bounded classical kinetic solutions with a merely
+measurable, increment-even stable-comparable velocity kernel. The complete
+authoritative statement is [TARGET.md](docs/research/TARGET.md); its definitions,
+quantifiers and exterior conventions are retained verbatim in [checkpoint.md](checkpoint.md).
+No universal positive exponent or target counterexample has been established.
 
-Fixed new window: **20 November 2026, 13:12:16–20:12:16 UTC** (14:12:16–21:12:16 Europe/Zurich). Branch: `research/2026-11-20-duality-contact`, from main `0a04d2e31ea495a6d9a360483f42154d694d959e`. The previous expired window is preserved as history. This run remains active.
+The current authorized window is **20 November 2026, 13:12:16–20:12:16 UTC**
+(14:12:16–21:12:16 Europe/Zurich). This fixed seven-hour deadline includes
+orientation and survives resumptions. Work is on `research/2026-11-20-duality-contact`.
 
-## Strongest supported results
+## Where to look
 
-The [new window](research/2026-11-20-duality-contact/README.md) proves a full-tail kinetic comparison for a transported full-phase convex envelope. **DCP35** improves its curvature price to `C[d0+A T+q T^(2/sigma)]`. **RCH35/NIC35** then give a pointwise normalized deficit bound and structural localization, height, and gradient bounds for EVERY later genuine contact, independently of its weight. **SBC35** uses a strict reference floor to pay full original contact curvature and material derivative, with all receiving values retained.
+* [Current window](research/2026-11-20-duality-contact/README.md): a short map of
+  the duality and regularisation results and their remaining interfaces.
+* [Exact source and review index](research/2026-11-20-duality-contact/SOURCE_INDEX.md):
+  proof versions, Git blob hashes, and independent scoped audits.
+* [Checkpoint](checkpoint.md): exact target, live research actions, fixed timing,
+  and verified commit/push status. [SUMMARY.md](SUMMARY.md) indexes current sources.
+* [Prior integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md)
+  and [prior window index](research/2026-11-20-duality-regularisation/SOURCE_INDEX.md):
+  established native interfaces and approaches already tried. Historical windows
+  and their preservation catalogs remain frozen.
 
-**DKN35** constructs a canonical dual carrier: almost every normal selects one genuine original contact. The exact dual drift is `partial_t-p_x.grad_(p_v)`. Its original source inequality pays full velocity receivers on this same carrier and gives temporal BV and strong local finite-Lq compactness of the contact maps. **EHT35** gives strong `L1_time L-infinity_phase` compactness of scaled envelope heights and legitimate traces on changing original carriers; its curvature limit has disjoint native finite-height regions. These are auxiliary theorems, not the target Hölder estimate.
+## Strongest supported results in the active window
 
-**SVM35** gives ordinary velocity mollification with square work and collision cost paid at the SAME original source, plus a small weak material trace with its smooth-test norm retained. **SRD35** dualizes the signed raw native heights: their source truly tends to zero, while the global logarithmic negative tail is priced explicitly. The common dual time level and physical scale conversion are still obligations. Here alpha denotes the native small parameter, not a proved exponent.
+The full-phase envelope calculus retains genuine original contacts, full
+receivers, and the structural source cost. It gives improved deficit
+propagation, compact normalized heights with specified traces, a canonical
+full Legendre contact map, and exact source budgets on normal and physical
+velocity carriers. These statements are proved in ECR35/DCP35, RCH35/NIC35,
+SBC35, DKN35 and EHT35, with version-matched reviews in the index.
 
-Read the [exact source/review index](research/2026-11-20-duality-contact/SOURCE_INDEX.md) before using any result. Reviews are written mathematical checks, not formal verification. The [prior window index](research/2026-11-20-duality-regularisation/SOURCE_INDEX.md) retains the global occupation-control optimizer, source-matched costate compactness, and original CMF/SJE feature/current resources on which this continuation builds.
+The partial dual has convex spatial normals and concave physical velocity.
+This gives **H1 regularity in velocity of its spatial mean** (PND35). Small,
+explicitly source-paid feature perturbations select a unique probability
+measure supported on genuine contacts, with at most d+1 atoms; its smooth
+feature moments also have H1 velocity regularity (FNC35). A kinetic equation
+for that selected measure is still unproved.
 
-## Bottleneck and next concrete action
+Velocity-only observation on the **same original law** pays the full coloured
+row covariance by original jump square work (VPR35), improving the earlier
+row residual. The two observed equations share an admissible even row and a
+posterior mean transport velocity. Its common transport correction remains
+in the equation and can cancel an artificial observer bracket.
 
-The contact and original-source bounds do not yet imply same-time spatial communication. Arbitrary contact selection can oscillate in time; canonical map compactness alone does not pay a kinetic continuity equation. Even finite-height paths with time-integrated curvature can have an integrable layer at a spatial crossing. Generic full-phase adjoint Lq is already excluded by the saved AVS/HPS examples, and the positive Riesz-flux representation does not directly meet the local Aleksandrov theorem's mass equation.
+The canonical normal image has a local positive matrix-current identity
+(NMC35/LPG35). **RZA35 gives an exact zero-source classical solution family
+whose canonical image develops a spatial atom**, despite zero receiving gap,
+bounded original velocity curvature, and bounded auxiliary matrices with a
+velocity floor. The solutions are uniformly Lipschitz; this is a rigorous
+obstruction to a generic auxiliary-density inference, not to the target.
 
-Next, combine the canonical dual normal carrier with a source-paid kinetic regularisation that controls its physical spatial current, or use the SVM posterior covariance estimate to remove the original coloured coefficient residual. The exact target, full tails, true exits, original law/profile identity, and order of limits remain fixed. See [checkpoint.md](checkpoint.md) for current actions and publication status. Historical research and all replaced navigation bytes are preserved.
+## Bottleneck and next action
+
+The missing result is same-time spatial communication of the complementary
+native colours, with original sources, receivers and true exits retained.
+Contact moment regularity, positive matrix currents, and finite-height path
+traces do not supply it alone. Generic full-phase adjoint Lq is already ruled
+out by prior AVS/HPS examples; the local kinetic Aleksandrov theorem cannot be
+applied directly to the nonlocal Riesz flux with a different mass carrier.
+
+Current work tests a small-mark local matrix representation on the same
+observed mass, retaining large jumps and the exact kinetic transport
+commutator. A second line develops feature-selected genuine contact kernels
+without replacing them by filled-face means. Both retain the native
+complementarity that the auxiliary concentration examples lack.

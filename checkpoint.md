@@ -2,9 +2,9 @@
 
 ## State and fixed execution window
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** This is a newly authorized run. Start observed **2026-11-20 13:12:16 UTC** (14:12:16 Europe/Zurich); fixed deadline **2026-11-20 20:12:16 UTC** (21:12:16 Europe/Zurich). Seven-hour cap includes orientation. The explicit new budget controls over inherited four-hour prose and expired runs. Preserve this deadline across resumptions. Latest navigation update follows the observed clock **13:55:53 UTC**, elapsed **43 minutes 37 seconds**; this is not an execution boundary.
+**OPEN_TARGET; ACTIVE_RESEARCH.** This is a newly authorized run. Start observed **2026-11-20 13:12:16 UTC** (14:12:16 Europe/Zurich); fixed deadline **2026-11-20 20:12:16 UTC** (21:12:16 Europe/Zurich). Seven-hour cap includes orientation. The explicit new budget controls over inherited four-hour prose and expired runs. Preserve this deadline across resumptions. Latest observed research clock **14:38:06 UTC**, elapsed **1 hour 25 minutes 50 seconds**; this is not an execution boundary. Milestone 2 is being prepared while research continues.
 
-Repository `lukasniebel/nonlocal_kinetic_KrylovSafonov`. Starting main commit `0a04d2e31ea495a6d9a360483f42154d694d959e`, complete tree `209c2d04f890b4857533c63340e6bfc2950658ae`. New branch `research/2026-11-20-duality-contact` was created at that exact base. Local selective materialization is `/workspace/scratch/1d3f8058bc49/nonlocal_kinetic_KrylovSafonov`; CLI clone lacks authentication, but GitHub connector read/tree/commit/ref tools work. No local .git checkout is claimed. GIT_SYNC=COMMIT_AND_PUSH uses non-force expected-head updates. First research milestone is being prepared; no new research commit has yet been published at this checkpoint version.
+Repository `lukasniebel/nonlocal_kinetic_KrylovSafonov`. Starting main commit `0a04d2e31ea495a6d9a360483f42154d694d959e`, complete tree `209c2d04f890b4857533c63340e6bfc2950658ae`. New branch `research/2026-11-20-duality-contact` was created at that exact base. Local selective materialization is `/workspace/scratch/1d3f8058bc49/nonlocal_kinetic_KrylovSafonov`; CLI clone lacks authentication, but GitHub connector read/tree/commit/ref tools work. No local .git checkout is claimed. GIT_SYNC=COMMIT_AND_PUSH uses non-force expected-head updates. Milestone 1 is committed and pushed as **d76fc3293c4e9a1032583205a92edc68e3f2c479**, tree **a7deca1ebf2e6aa645d128f81ff741f38b3a745b**. Its complete 10,204-leaf remote inventory, branch head, all six required checks and exact historical ancestry comparisons passed. Receipt: `research/2026-11-20-duality-contact/outputs/publication_01_receipt.json`, saved after that commit for inclusion in the successor. Newer notes and this navigation update are currently pending the next commit; research continues.
 
 ## Exact contract and evidence map
 
@@ -14,26 +14,91 @@ Current overview: `README.md`; current window overview and exact proof/review ma
 
 ## New supported mathematical results
 
-1. **ECR35/DCP35:** finite-stage full-phase envelope contact calculus and an a.e. exact material identity, with original receivers and full tails. Deficit/source comparison improves the curvature price to `C[d0+A T+q T^(2/sigma)]`. Both exact v2 sources have scoped independent reviews.
-2. **RCH35/NIC35:** a proved killed constant-reference density lower bound plus semiconvex Jensen yields local pointwise `H/alpha` control. Normalized convexity localizes EVERY later contact in a structural compact and bounds original height/full phase gradients. Initial large contact legality must be established before this improvement is used. The normalized nonnegative-barrier source C0 remains nonzero in the native application.
-3. **SBC35:** choosing a strict reference floor below lambda retains negative curvature and Jensen gaps. The same reference/contact experiment pays full original exponential curvature, birth, receiving gap, and, on good contacts, original-height curvature and material derivative. No receiver exponential floor is needed for the inverse-chain estimate. Root independent review found no substantive gap in this scope.
-4. **DKN35:** the full Legendre dual selects a unique genuine original contact almost everywhere in normal space. Exact dual drift `partial_t-p_x.grad_(p_v)` gives a directly proved full-receiver budget on THIS canonical normal carrier, temporal BV, and strong local finite-Lq compactness of its contact maps. Alternative independent review found no gap within the retained premises. No kinetic equation for the pushed-forward map is asserted.
-5. **EHT35:** at fixed curvature, normalized envelope heights are compact in `L1_time L-infinity_phase`. Specified lower-semicontinuous one-sided traces transfer to changing original carriers; a common-majorant monotone curvature family yields extended heights whose two finite regions are disjoint. Root scoped audit completed. **PHI35** extends this to a maximal trace along actual limiting original paths, with its true-stop and convergence hypotheses explicit; its new crossing diagnostic is not a native PDE counterexample.
-6. **SVM35:** same-original-source velocity mollification retains full jump square work and yields `|L_k g_e|<=C e^(-sigma/2) sqrt(Gamma_k(g))`. Exact stopped product calculus gives a weak material trace against fixed smooth tests. Original-law independent review completed. An absolute material derivative or source-dependent decoder test is not obtained.
-7. **SRD35:** signed raw native heights retain their genuinely vanishing original source; global logarithmic lower tails can replace the nonnegative barrier inside full-phase duality. Contacts on scaled normal patches have bounded raw upper height, and the negative curvature price tends to zero. Independent review completed. The common dual time level and long-time physical scale losses are retained, not discarded. A separate long-time ledger is written and under review.
-8. **ETQ35:** exponential tightening yields a vanishing logarithmic contact-displacement bound with true early-exit parameters. Native changing profiles cannot be compared at that displacement from their alpha-Hölder modulus alone. **CST35** proves arbitrary contact selections can oscillate rapidly. **ADC35/CBD35** retain, respectively, the uncoloured density debit and the real fine-observer entropy price; neither closes the target.
+The first published milestone established ECR35/DCP35 contact calculus and
+deficit propagation; RCH35/NIC35 local normalized heights and all-contact
+localization; SBC35 full original curvature/receiver budgets; DKN35 canonical
+dual transport and compact contact maps; EHT35/PHI35 specified height and path
+traces; SVM35 same-source velocity mollification; and SRD35/LTL35 signed raw
+duality with complete tails and scale losses. All original C0 source terms,
+legal-domain prerequisites, and classical-stage order remain in force.
 
-Exact statements, dependencies, current hashes and matching audit hashes are in the source index; the summaries above are not substitutes for proofs.
+The new material for milestone 2 adds:
+
+1. **PND35:** the partial spatial dual is convex in spatial normals and
+   concave in physical velocity. Its ordinary dt dp dv carrier has an exact
+   original contact-mixture source identity and full receiver budget. A
+   convex-concave saddle identity gives H1 velocity regularity of its spatial
+   mean. That mean can lie in a filled face.
+2. **FNC35:** one common small smooth feature perturbation, with its full
+   source and receiver correction paid, selects a unique genuine-contact
+   probability kernel almost everywhere in the combined parameter carrier.
+   It has at most d+1 atoms; every declared feature moment is H1 in physical
+   velocity. Constants are feature-local and fixed-delta. No unsupported
+   native subsequence at a preselected feature parameter is asserted.
+3. **VPR35:** velocity-only posterior risk is at most C e^sigma E_g on the
+   same original law. It pays all-mark coloured-row covariance and the
+   coloured transport/current errors. The exact common transport velocity is
+   E[V_original|observation], not the observed velocity alone. **VMI35**
+   retains its artificial-pressure cancellation and the true fine clock.
+4. **NMC35/LPG35:** canonical normal images carry a local positive matrix
+   current; properness removes the physical normal-cutoff vector term.
+   The reserve C contributes a null cofactor matrix, not newly available
+   original diffusion. **LFB35** proves exact cancellation of binary-label
+   face production by the label-normal boundary flux.
+5. **CSD35/TQA35/RZA35:** explicit concentration diagnostics, culminating in
+   exact bounded classical h=0 solutions with fixed even rows 1<=k<=3,
+   bounded full velocity curvature, genuine contacts everywhere and zero
+   receiving gap, but a spatial atom in the canonical normal image. These
+   solutions are uniformly Lipschitz. Thus this refutes a generic auxiliary
+   density inference, emphatically not the target theorem.
+6. **AFG35/ICG35:** full receiver Fenchel loss controls genuine contact-map
+   velocity increments, with the actual quadratic factor and s<sigma/2.
+   **HPE35** shows higher posterior powers still retain a native alpha floor.
+   The scalar curvature-family diagnostic does not license recovery of a
+   changing original field from envelope inequalities alone.
+
+The source index records exact versions and scoped independent reviews.
+Statements there and in the complete proofs govern over this summary.
 
 ## Remaining obligations and live work
 
-The unrestricted theorem is still neither proved nor refuted. Main unresolved step: a quantitative or compactness-based SAME-TIME spatial communication result for the original native colours. Canonical normal-map compactness does not by itself pay its physical transport current; finite-height path traces do not automatically give full receiving-fibre traces at exceptional crossings. A smooth illustrative crossing can have integrable receiver height and full curvature for every sigma<2. Full original off-contact PDE information must still enter.
+The unrestricted theorem is still neither proved nor refuted. The central
+remaining obligation is same-time spatial communication of the complementary
+native colours, with compatible actual source laws, full receiving tails,
+true exits and legal classical contacts. Neither regular contact moments
+nor a positive canonical matrix current alone supplies it. RZA35 rules out
+generic canonical spatial nonconcentration even after adding the exact raw
+equation and zero gap; the native complementary structure must do more.
 
-Active next actions: (a) derive a hypoelliptic regularisation of the canonical dual contact map, using its positive original curvature/gap terms before converting to physical scales; (b) exploit SVM's same-source Bayes-risk/row-covariance estimate to control the original coloured row, retaining any uncoloured transport commutator; (c) test a symmetric entropy against the exact nonlocal covariance. A wave-cone/compensated-integrability route was recovered from prior work; its missing exact conditional velocity nondegeneracy is not assumed anew.
+The next executable actions are:
 
-Do not retry generic full-phase adjoint Lq: AVS/HPS already exclude it even at strict small contrast. Positive Riesz matrix flux is established prior work, but its diffusion acts on `I_(2-sigma) mu` while kinetic transport acts on mu. The local Aleksandrov theorem therefore cannot be inserted directly. The original nonnegative height source is structural, not a classical-stage error. Source-free raw heights require the new explicit signed-tail argument.
+* Develop the full-primal feature perturbation to control genuine contact
+  moments in both centre position and velocity, and derive its actual
+  material/source response without declaring it a kinetic path law.
+* Split original observed marks at the velocity observation width. Derive
+  a positive small-mark local matrix flux on the SAME observed mass, keep
+  the large jumps exact, and track the kinetic transport commutator through
+  a Niebel/local-Aleksandrov style regularisation. Student same-mass upper
+  bounds and Gaussian transport identities need separate proofs; they
+  cannot be silently combined.
+* Use native complementarity or a source-paid two-colour entropy to improve
+  the shared-current interface. Generic density claims are not the goal.
 
-Workers remain active: root, envelope, original_law, duality_alternative. All new work stays under `research/2026-11-20-duality-contact/`; historical windows are frozen. The base and historical verification inventories are complete and untruncated. The six required preservation/integration gates are being prepared against a full candidate tree, not misreported as whole-checkout tests. Continue substantive mathematics after publication; no work after the final response is implied.
+Inherited gates explicitly recovered: EPI32 already supplies extended
+lower-test raw supersolutions and disjoint finite domains; RAP31 already
+constructs compatible proximal centre laws. Adding local diffusion costs
+epsilon*c and a common-component estimate must survive the exponential
+finite-height separation. The older Riesz representation has a different
+diffusion mass from its transport mass. Generic full-phase adjoint Lq is
+already excluded by AVS/HPS. None of those missing steps is assumed anew.
+
+Workers remain active: root, envelope, original_law, duality_alternative.
+All new work stays under research/2026-11-20-duality-contact; earlier windows
+are frozen. Milestone 1 passed the complete-tree preservation/integration
+and ancestry checks. Milestone 2 requires the same gates before publication.
+These checks verify repository identity/preservation, not mathematical proof
+certification. Continue research after publication until the fixed deadline
+or a real execution boundary; no work after a final response is implied.
 
 <TARGET_PROBLEM_BEGIN>
 

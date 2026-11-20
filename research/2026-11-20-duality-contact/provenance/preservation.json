@@ -41,6 +41,56 @@
       "object_type": "blob",
       "size_bytes": 25825,
       "reason": "Exact starting version before the newly authorized 20 November duality-contact research window"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-01/checkpoint.md",
+      "source_commit": "d76fc3293c4e9a1032583205a92edc68e3f2c479",
+      "git_blob_sha": "e2665d750c2db70e0486e162c0c9b5b7791ac6b8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9537,
+      "reason": "Exact published milestone 1 navigation before active-run status update"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-01/SUMMARY.md",
+      "source_commit": "d76fc3293c4e9a1032583205a92edc68e3f2c479",
+      "git_blob_sha": "76f67513ba30c3eebf2ae30e3a16b371e134a236",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 16188,
+      "reason": "Exact published milestone 1 navigation before active-run status update"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-01/README.md",
+      "source_commit": "d76fc3293c4e9a1032583205a92edc68e3f2c479",
+      "git_blob_sha": "9585d822e697b9880e75b43daff803904999ee26",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3920,
+      "reason": "Exact published milestone 1 navigation before milestone 2 research update"
+    },
+    {
+      "original_path": "research/2026-11-20-duality-contact/README.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-01/research/2026-11-20-duality-contact/README.md",
+      "source_commit": "d76fc3293c4e9a1032583205a92edc68e3f2c479",
+      "git_blob_sha": "05f83d9815328a697a48d61e7058e0cc6a9f3e58",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4376,
+      "reason": "Exact published milestone 1 navigation before milestone 2 research update"
+    },
+    {
+      "original_path": "research/2026-11-20-duality-contact/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-20-duality-contact-milestone-01/research/2026-11-20-duality-contact/SOURCE_INDEX.md",
+      "source_commit": "d76fc3293c4e9a1032583205a92edc68e3f2c479",
+      "git_blob_sha": "220cef760204d6b1628a89149324074456bd444c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 14115,
+      "reason": "Exact published milestone 1 navigation before milestone 2 research update"
     }
   ]
 }
