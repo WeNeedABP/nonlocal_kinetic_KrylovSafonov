@@ -29,6 +29,7 @@ PRESERVATION_MANIFESTS = (
     Path("docs/research/recovery-2026-11-06/preservation.json"),
     Path("docs/research/integration-2026-11-19/preservation.json"),
     Path("research/2026-11-19-duality-regularisation/provenance/preservation.json"),
+    Path("research/2026-11-20-duality-regularisation/provenance/preservation.json"),
 )
 SHA = re.compile(r"[0-9a-f]{40}\Z")
 
@@ -186,11 +187,25 @@ class Layout:
             if not isinstance(r, dict):
                 raise ValueError("Invalid preservation archive record")
             old, saved = safe_path(r["original_path"]), safe_path(r["preserved_path"])
-            if not saved.startswith("docs/research/archive/") or old == saved:
-                raise ValueError("Preservation destination must be a distinct archive path: " + saved)
             for field in ("source_commit", "git_blob_sha"):
                 if not isinstance(r.get(field), str) or not SHA.fullmatch(r[field]):
                     raise ValueError("Invalid preservation " + field + ": " + old)
+            # Research windows also retain exact earlier proof versions beside
+            # their notes.  Keep the same-window, original-name and hash suffix
+            # requirements explicit; identity is still checked below against
+            # the complete candidate tree.
+            old_parts, saved_parts = Path(old).parts, Path(saved).parts
+            version_archive = (
+                len(old_parts) == 4 and old_parts[0] == "research"
+                and old_parts[2] == "notes" and len(saved_parts) == 4
+                and saved_parts[:2] == old_parts[:2]
+                and saved_parts[2] == "versions"
+                and saved_parts[3] == (
+                    Path(old).stem + "_" + r["git_blob_sha"][:7] + Path(old).suffix
+                )
+            )
+            if old == saved or not (saved.startswith("docs/research/archive/") or version_archive):
+                raise ValueError("Preservation destination must be a distinct exact-version archive path: " + saved)
             if (r.get("object_type"), r.get("mode")) not in (
                     ("blob", "100644"), ("blob", "100755"), ("blob", "120000"), ("commit", "160000")):
                 raise ValueError("Invalid preservation object type/mode: " + old)

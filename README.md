@@ -1,64 +1,32 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**The unrestricted Hölder theorem remains open.** Its complete
-[authoritative statement](docs/research/TARGET.md), including the Euclidean norm,
-all quantifiers and full receiving tails, is retained verbatim in the
-[checkpoint](checkpoint.md). Increment evenness is not receiver symmetry.
+**OPEN TARGET — seven-hour research window ended.** The universal interior Euclidean Hölder estimate for bounded classical solutions with arbitrary measurable, source-increment-even stable-comparable kernels is neither proved nor refuted. The complete unchanged problem is [docs/research/TARGET.md](docs/research/TARGET.md), retained verbatim in [checkpoint.md](checkpoint.md). No receiver symmetry, coefficient continuity, small contrast or factorization is assumed.
 
-## Current duality and regularisation results
+Fixed window: **20 November 2026, 05:42:21–12:42:21 UTC** (06:42:21–13:42:21 CET). The fixed deadline was reached; the observed closing clock was **2026-11-20 12:42:22 UTC**, elapsed **7 hours 0 minutes 1 second**. The boundary was expiration of the authorized window.
 
-Completed window: **19 November 2026, 14:59:36–21:59:36 UTC**.
-Branch: research/2026-11-19-duality-regularisation.
-The [window overview](research/2026-11-19-duality-regularisation/README.md)
-and [exact source/audit index](research/2026-11-19-duality-regularisation/SOURCE_INDEX.md)
-locate the complete proofs, assumptions and written reviews.
+## Strongest supported results
 
-- **Positive original diffusion.** The [matrix Brier estimate](research/2026-11-19-duality-regularisation/notes/challenge_positive_matrix_brier_risk_log_coercivity.md)
-  retains a positive conditional Fisher term for arbitrary permitted latent
-  matrix coefficients. Its error is the exact Gaussian leverage times
-  remaining binary risk and one logarithm; the inverse-amplitude factor remains.
-- **Summable history on the same clock.** The [exponential-feature classifier](research/2026-11-19-duality-regularisation/notes/mollification_mirror_clock_exponential_feature_risk.md)
-  removes the earlier logarithmic-width loss. The [mirror source-freezing theorem](research/2026-11-19-duality-regularisation/notes/duality_mirror_gaussian_source_freezing.md)
-  transfers this bound to coherent features on the literal random future-clock
-  carrier, with summable lag errors and all mark sizes included.
-- **A signed source-compatible rectangle.** The [positive rectangle](research/2026-11-19-duality-regularisation/notes/challenge_signed_positive_brier_clock_rectangle.md)
-  keeps the favorable initial face and original Fisher term.
-  [Terminal-face monotonicity](research/2026-11-19-duality-regularisation/notes/challenge_terminal_age_face_source_refinement.md)
-  and the [weighted native source ledger](research/2026-11-19-duality-regularisation/notes/challenge_weighted_once_paid_bracket_and_native_source.md)
-  replace a crude terminal loss by an exponentially suppressed tail and
-  explicit local source costs.
-- **A repaired current-target interface.** The [nonlinear frame-capacity theorem](research/2026-11-19-duality-regularisation/notes/duality_nonlinear_current_target_frame_capacity.md)
-  controls the changing Brier first variation in its feature-weighted measure.
-  Its exact entrance concavity loss is paid by square-root jump capacity.
-  The [current-target rectangle](research/2026-11-19-duality-regularisation/notes/challenge_current_target_positive_rectangle_source_matching.md)
-  records that source cancellation under explicit classical/weak premises.
-- **Sharper spatial noise, with a stated premise.** The [half-clock spatial-tail theorem](research/2026-11-19-duality-regularisation/notes/mollification_spatial_fibre_gap_mirror_tail.md)
-  gives an exact stable spatial tail under the inverse-Gramian weight.
-  Its improved classifier requires an actual spatial fibre gap; a general
-  native pair has not been silently replaced by a purely spatial pair.
+The user's duality/regularisation direction now has an actual global occupation-control optimizer and a source-matched backward kinetic costate. A constant stable reference pays its positive velocity curvature. The resulting dual regularisation gives **strong local spacetime L1 compactness** and localized translation orders `gamma` in velocity and `gamma/(1+sigma)` in position for every `gamma<min(sigma,1)`, `sigma=2s`. These are auxiliary costate estimates; they do not prove the target estimate for the original solution. Read [GOC34](research/2026-11-20-duality-regularisation/notes/mollification_global_occupation_control_and_kinetic_costate.md), [CHR34](research/2026-11-20-duality-regularisation/notes/mollification_costate_reference_curvature_and_hormander_rigidity.md), and [KPC34](research/2026-11-20-duality-regularisation/notes/mollification_global_dual_kinetic_potential_compactness.md).
 
-**Remaining obligation:** obtain a strict comparison between the same
-observed coarse overlap and all history, source, frame and boundary costs.
-The [receiver-height gate](research/2026-11-19-duality-regularisation/notes/root_coarse_coherent_receiver_height_gate.md)
-states one exact criterion. The [small-lag diagnostic](research/2026-11-19-duality-regularisation/notes/mollification_exponential_history_small_lag_parameter_test.md)
-shows why the generic upper certificates do not close it merely by shrinking
-the lag. This limits those bounds; it is not a target counterexample.
+The global control value is now sharply calibrated by a fully priced native swap. On a growing allowance `d=alpha^(-kappa)`, it equals `alpha d-alpha^2 d^2/T+O(alpha)`. This proves that a positive common time level really survives in that enlarged control problem. Full-endpoint same-test duality, actual-source traces, jump-energy transfer and equality stability are checked. Here alpha is the native small parameter, not a proved Hölder exponent.
 
-**Next executable step:** use the favorable weighted original source in the
-[current-target rectangle](research/2026-11-19-duality-regularisation/notes/challenge_current_target_positive_rectangle_source_matching.md)
-to seek a relative history/frame bound. The [future-clock coarse factorization](research/2026-11-19-duality-regularisation/notes/challenge_current_target_coarse_future_clock_factorization.md)
-removes an artificial rarity factor from the current-height budget, but
-does not yet make the absolute errors small relative to that component.
-Verify the complete classical-to-native passage with true exits and full tails.
+[OPE34](research/2026-11-20-duality-regularisation/notes/mollification_original_prefix_entropy_from_matched_union_value.md) compares an ORIGINAL bounded-row prefix against the actual optimizer using the SAME future full-phase observer, retaining all source and exit terms. [HAC34](research/2026-11-20-duality-regularisation/notes/challenge_calibrated_height_occupation_time_cancellation.md) sharpens its error to `C(alpha/h+h sqrt(alpha)+alpha+Delta)`. [NMP34](research/2026-11-20-duality-regularisation/notes/duality_calibrated_native_majority_sender_purification.md) constructs honest nonnegative majority tags with structural own-height and `O(alpha)` fine ambiguity on original prefixes.
 
-## Preserved earlier work
+The separate original-current route has an exact all-mark balance and source-paid finite-jump estimates confining its unresolved rescaled multiplier to a positive bounded interval at fixed auxiliary row bound. Its sign criterion remains open.
 
-The [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md)
-and [preservation report](docs/research/integration-2026-11-19/README.md)
-locate the inherited restricted theorems and failed approaches. The current
-window also preserves source-paid Krylov bounds, delayed future-clock
-martingale transfer and sublinear Gaussian-amplitude Fisher estimates.
-No blanket full-phase adjoint density estimate is asserted.
 
-[Summary](SUMMARY.md) · [Checkpoint](checkpoint.md) ·
-[Historical catalog](docs/research/catalog-2026-11-19-integrated/README.md).
+The final original-source refinement [CMF34](research/2026-11-20-duality-regularisation/notes/duality_common_bounded_majority_feature_on_original_prefix.md) constructs ONE bounded state feature on both original majority-prefix cohorts. On every declared compact source stop, its complete jump energy and total drift are `O_R(alpha)`. [SJE34](research/2026-11-20-duality-regularisation/notes/duality_squared_source_energy_finite_jump_comparison_limit.md) and SCT therefore give a same-feature signed kinetic current of size `O_R(sqrt(alpha))`, with velocity translation order `sigma/2` and position order `sigma/[2(1+sigma)]`. The original coefficient-row residual remains in the equation.
+
+[JPE34](research/2026-11-20-duality-regularisation/notes/mollification_joint_phase_envelope_final_check.md) recovers the already-tried full-phase convexification mechanism and adds a bound on EACH genuine contact in the transported quadratic metric. This can ensure legal contacts in an expanding source domain. A quantitative contact/normal-image estimate and return to the original oscillation remain unproved.
+
+
+[ACH34](research/2026-11-20-duality-regularisation/notes/mollification_actual_source_contact_height_transfer.md), the final source-to-contact refinement, uses the EXACT identity `1-U(z)=sum theta_i[1-G(z_i)]+(1/2)sum theta_i|Q_t^(1/2)(z_i-z)|^2`. Actual original-source own-height pays both contact loss and quadratic displacement by `O(alpha)`. With fixed positive Q and JPE's individual contact localization, the lifted genuine-contact law has structural own-height `O(1)`. It is an actual source-to-contact resource, not a contact-volume or receiving-law theorem. The exponential field also has the correct forward subsolution sign after explicit time reversal. A Q-dependent physical displacement bound must retain its smallest eigenvalue; taking Q small to reduce the collision price does not give uniformly small physical displacement for free.
+
+
+## Exact bottleneck and next action
+
+Prove a quantitative positive ORIGINAL-law gain for the same-time, full-phase comparison in OPE/HAC, or a full-phase communication lower bound for NMP's newly tagged original prefixes. The available one-jump lower bound is spatial and time-erased; concavity has the wrong direction for importing it. A finite change of jump intensity must reprove its height resource on the changed law. A fixed-stage estimate with constants exploding at the native fine observer is insufficient.
+
+The alternative absolute-height-activity constraint gives a genuinely bounded source allowance but changes the Bellman equation; its constant-reference potential is not yet paid. Phase flattening alone, generic adjoint Lq, and naive velocity convexification do not close the target. The saved AVS/TIP examples exclude the generic adjoint proposal, not this classical theorem.
+
+Read the [window overview](research/2026-11-20-duality-regularisation/README.md), [exact source/review index](research/2026-11-20-duality-regularisation/SOURCE_INDEX.md), and [checkpoint](checkpoint.md) for complete hypotheses, dependencies, failed probes and next steps. Reviews are written mathematical checks, not formal verification. The pre-close milestone 8 is fully verified at `17127a83124bc4ca0cbe6652a54448ff14afee82`; its exact receipts and navigation are preserved. The enclosing final commit contains this closeout and the final reviewed notes; its ref/tree verification is reported in the run handoff. Historical work and the authoritative target remain unchanged.

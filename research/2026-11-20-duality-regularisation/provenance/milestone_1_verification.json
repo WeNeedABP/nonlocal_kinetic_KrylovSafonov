@@ -1,0 +1,248 @@
+{
+  "published_commit": "89860633e60c2891617499e117ee00c588f2279e",
+  "published_tree": "db7878f56810fc735a69374ed12c9af064896f30",
+  "direct_parent": "67f603ab7a78ef6122432a831a8f25b6057f6be6",
+  "complete_remote_tree_checked": true,
+  "initial_inventory_gates": [
+    {
+      "command": "python tools/repository_layout.py verify --tree-json ../candidate_tree.json",
+      "report": {
+        "baseline_commit": "8a4de38661f3fbb25ac5ae613f63a1bc90751685",
+        "baseline_tree": "09727a198c0d232c3584ea1e38d64c674f5f6241",
+        "baseline_files": 5267,
+        "baseline_tree_reconstructed": true,
+        "independent_baseline_inventory_checked": false,
+        "candidate_files": 9716,
+        "candidate_tree": "db7878f56810fc735a69374ed12c9af064896f30",
+        "preserved_files": 5267,
+        "preserved_by_action": {
+          "archived-before-edit": 13,
+          "moved": 2109,
+          "unchanged": 3145
+        },
+        "preservation_overlay_records": 111,
+        "preserved_overlay_versions": 110,
+        "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+        "failures": []
+      }
+    },
+    {
+      "command": "python tools/research_index.py verify --catalog docs/research/catalog --tree-json ../candidate_tree.json",
+      "report": {
+        "snapshot_files": 5229,
+        "preserved_at_original_path": 3117,
+        "relocated_sources": 2109,
+        "replaced_navigation_preserved_in_archive": 3,
+        "migration_overlay": true,
+        "preservation_overlay": true,
+        "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+        "failures": []
+      }
+    },
+    {
+      "command": "python tools/research_index.py verify --catalog docs/research/catalog-2026-11-06-recovered --tree-json ../candidate_tree.json",
+      "report": {
+        "snapshot_files": 5458,
+        "preserved_at_original_path": 5444,
+        "relocated_sources": 14,
+        "replaced_navigation_preserved_in_archive": 0,
+        "migration_overlay": true,
+        "preservation_overlay": true,
+        "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+        "failures": []
+      }
+    },
+    {
+      "command": "python tools/research_index.py verify --catalog docs/research/catalog-2026-11-19-integrated --tree-json ../candidate_tree.json",
+      "report": {
+        "snapshot_files": 9291,
+        "preserved_at_original_path": 9287,
+        "relocated_sources": 4,
+        "replaced_navigation_preserved_in_archive": 0,
+        "migration_overlay": true,
+        "preservation_overlay": true,
+        "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+        "failures": []
+      }
+    },
+    {
+      "command": "python tools/verify_recovery.py --ref 67f603ab7a78ef6122432a831a8f25b6057f6be6 --tree-json ../candidate_tree.json --main-tree-json ../source_tree_c747b08b2d998cc936ae8bfee9d74942d7809563.json --recovered-tree-json ../source_tree_b84ef4c26ed4f389b0c84f55ad7003303ccbf232.json --skip-ancestry",
+      "report": {
+        "scope": "Exact Git identities, documented versions, current navigation and ancestry; not mathematical proof verification",
+        "organized_main_files": 5300,
+        "organized_main_preserved": 5300,
+        "recovered_tip_files": 5388,
+        "recovered_tip_preserved": 5388,
+        "recovered_additions_preserved_at_original_paths": 121,
+        "preserved_navigation_versions": 110,
+        "ancestry": "NOT CHECKED in tree-JSON mode; verify separately against GitHub",
+        "curated_claim_records": 54,
+        "current_summary_hash_entries": 29,
+        "target_blocks_equal": true,
+        "failures": []
+      }
+    },
+    {
+      "command": "python tools/verify_integration.py --ref 67f603ab7a78ef6122432a831a8f25b6057f6be6 --tree-json ../candidate_tree.json --skip-ancestry --source-tree da2eb315fe6bf071c5ed886ea092eadf9d1b9da7=../source_tree_da2eb315fe6bf071c5ed886ea092eadf9d1b9da7.json --source-tree cb6e8a7ba09fe00082f28f9e55929dcd68931331=../source_tree_cb6e8a7ba09fe00082f28f9e55929dcd68931331.json --source-tree b84ef4c26ed4f389b0c84f55ad7003303ccbf232=../source_tree_b84ef4c26ed4f389b0c84f55ad7003303ccbf232.json --source-tree 58482afd6e5d44c392ac7366aed5ec78f7a97da8=../source_tree_58482afd6e5d44c392ac7366aed5ec78f7a97da8.json --source-tree 393ad2a2350cc0a40926cce1cfc1db86b02f1de3=../source_tree_393ad2a2350cc0a40926cce1cfc1db86b02f1de3.json",
+      "report": {
+        "schema_version": 1,
+        "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "scope": "Complete source-tree identities, exact preservation, imported indexes, target and maintained links; not mathematical proof verification",
+        "mode": "complete-tree-json",
+        "candidate_ref": "67f603ab7a78ef6122432a831a8f25b6057f6be6",
+        "candidate_tree": "db7878f56810fc735a69374ed12c9af064896f30",
+        "candidate_files": 9716,
+        "expected_candidate_tree_checked": false,
+        "input_branches": [
+          {
+            "branch": "main",
+            "commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+            "source_files": 8655,
+            "preserved_files": 8655
+          },
+          {
+            "branch": "recovery/integrate-native-overlap-2026-11-06",
+            "commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+            "source_files": 5484,
+            "preserved_files": 5484
+          },
+          {
+            "branch": "recovery/native-overlap-2026-11-06",
+            "commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+            "source_files": 5388,
+            "preserved_files": 5388
+          },
+          {
+            "branch": "research/2026-11-18-late-continuation",
+            "commit": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+            "source_files": 8671,
+            "preserved_files": 8671
+          },
+          {
+            "branch": "research/2026-11-19-morning-continuation",
+            "commit": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+            "source_files": 8961,
+            "preserved_files": 8961
+          }
+        ],
+        "historical_provenance_source_trees": 0,
+        "integration_archive_records": 29,
+        "verified_integration_archive_records": 29,
+        "additions": [
+          {
+            "prefix": "research/2026-11-18-late-continuation/",
+            "files": 312
+          },
+          {
+            "prefix": "research/2026-11-19-morning-continuation/",
+            "files": 290
+          }
+        ],
+        "added_research_files": 602,
+        "existing_research_files_unchanged": 7771,
+        "main_only_research_files_retained": 296,
+        "target_blocks_checked": [
+          "launch_message.txt",
+          "checkpoint.md",
+          "docs/research/TARGET.md"
+        ],
+        "source_index_citations": [
+          {
+            "index": "research/2026-11-18-late-continuation/SOURCE_INDEX.md",
+            "exact_blob_citations": 307
+          },
+          {
+            "index": "research/2026-11-19-morning-continuation/SOURCE_INDEX.md",
+            "exact_blob_citations": 245
+          }
+        ],
+        "maintained_documents_checked": 15,
+        "maintained_local_links_checked": 656,
+        "ancestry": "NOT CHECKED in tree-JSON mode; verify every source tip separately against the published commit",
+        "ancestry_checked": false,
+        "complete_verification": false,
+        "failures": []
+      }
+    }
+  ],
+  "published_integration_gate": {
+    "schema_version": 1,
+    "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+    "scope": "Complete source-tree identities, exact preservation, imported indexes, target and maintained links; not mathematical proof verification",
+    "mode": "complete-tree-json",
+    "candidate_ref": "89860633e60c2891617499e117ee00c588f2279e",
+    "candidate_tree": "db7878f56810fc735a69374ed12c9af064896f30",
+    "candidate_files": 9716,
+    "expected_candidate_tree_checked": true,
+    "input_branches": [
+      {
+        "branch": "main",
+        "commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+        "source_files": 8655,
+        "preserved_files": 8655
+      },
+      {
+        "branch": "recovery/integrate-native-overlap-2026-11-06",
+        "commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+        "source_files": 5484,
+        "preserved_files": 5484
+      },
+      {
+        "branch": "recovery/native-overlap-2026-11-06",
+        "commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+        "source_files": 5388,
+        "preserved_files": 5388
+      },
+      {
+        "branch": "research/2026-11-18-late-continuation",
+        "commit": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+        "source_files": 8671,
+        "preserved_files": 8671
+      },
+      {
+        "branch": "research/2026-11-19-morning-continuation",
+        "commit": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+        "source_files": 8961,
+        "preserved_files": 8961
+      }
+    ],
+    "historical_provenance_source_trees": 0,
+    "integration_archive_records": 29,
+    "verified_integration_archive_records": 29,
+    "additions": [
+      {
+        "prefix": "research/2026-11-18-late-continuation/",
+        "files": 312
+      },
+      {
+        "prefix": "research/2026-11-19-morning-continuation/",
+        "files": 290
+      }
+    ],
+    "added_research_files": 602,
+    "existing_research_files_unchanged": 7771,
+    "main_only_research_files_retained": 296,
+    "target_blocks_checked": [
+      "launch_message.txt",
+      "checkpoint.md",
+      "docs/research/TARGET.md"
+    ],
+    "source_index_citations": [
+      {
+        "index": "research/2026-11-18-late-continuation/SOURCE_INDEX.md",
+        "exact_blob_citations": 307
+      },
+      {
+        "index": "research/2026-11-19-morning-continuation/SOURCE_INDEX.md",
+        "exact_blob_citations": 245
+      }
+    ],
+    "maintained_documents_checked": 15,
+    "maintained_local_links_checked": 656,
+    "ancestry": "Exact GitHub comparison receipt checked for every recorded input branch tip",
+    "ancestry_checked": true,
+    "complete_verification": true,
+    "failures": []
+  },
+  "note": "Inventory gates preserve the complete historical source trees. Exact GitHub comparisons independently establish ancestry. These are repository integrity checks, not mathematical proof verification."
+}
