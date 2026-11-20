@@ -1,0 +1,52 @@
+{
+  "scope": "Focused validation of the preservation-path repair; complete inventory gates are separately run.",
+  "tool_blob_sha": "dfb562bbeed19856f7261da33e568bf40e4fc60a",
+  "historical_valid_record": {
+    "original_path": "research/2026-11-19-duality-regularisation/notes/challenge_positive_matrix_brier_risk_log_coercivity.md",
+    "preserved_path": "research/2026-11-19-duality-regularisation/versions/challenge_positive_matrix_brier_risk_log_coercivity_3c2c2d1.md",
+    "source_commit": "0971e4fb52c447ab1da9d336980f7f503f6a05e7",
+    "git_blob_sha": "3c2c2d115d14b0a7ea09f0dfe0fb458bf1744cd5",
+    "mode": "100644",
+    "object_type": "blob",
+    "size_bytes": 10237,
+    "reason": "Exact published positive matrix source before explicit inverse-amplitude carrier wording"
+  },
+  "checks": [
+    {
+      "case": "exact same-window note version",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "case": "wrong hash suffix",
+      "expected": "reject",
+      "passed": true,
+      "message": "Preservation destination must be a distinct exact-version archive path: research/2026-11-19-duality-regularisation/versions/challenge_positive_matrix_brier_risk_log_coercivity_abcdef0.md"
+    },
+    {
+      "case": "different research window",
+      "expected": "reject",
+      "passed": true,
+      "message": "Preservation destination must be a distinct exact-version archive path: research/2026-11-20-duality-regularisation/versions/challenge_positive_matrix_brier_risk_log_coercivity_3c2c2d1.md"
+    },
+    {
+      "case": "same original destination",
+      "expected": "reject",
+      "passed": true,
+      "message": "Preservation destination must be a distinct exact-version archive path: research/2026-11-19-duality-regularisation/notes/challenge_positive_matrix_brier_risk_log_coercivity.md"
+    },
+    {
+      "case": "noncanonical path",
+      "expected": "reject",
+      "passed": true,
+      "message": "Unsafe or noncanonical repository path: '../research/2026-11-19-duality-regularisation/versions/challenge_positive_matrix_brier_risk_log_coercivity_3c2c2d1.md'"
+    },
+    {
+      "case": "invalid full object hash",
+      "expected": "reject",
+      "passed": true,
+      "message": "Invalid preservation git_blob_sha: research/2026-11-19-duality-regularisation/notes/challenge_positive_matrix_brier_risk_log_coercivity.md"
+    }
+  ],
+  "failures": []
+}
