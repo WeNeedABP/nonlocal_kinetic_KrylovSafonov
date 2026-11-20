@@ -14,55 +14,51 @@ Branch: `research/2026-11-20-duality-contact`.
 ## Evidence map
 
 * [Current window overview](research/2026-11-20-duality-contact/README.md)
-  groups the established results and the exact remaining interfaces.
+  groups the established results and exact remaining interfaces.
 * [Source and audit index](research/2026-11-20-duality-contact/SOURCE_INDEX.md)
-  identifies proof versions, Git blob hashes and scoped independent reviews.
-* [Checkpoint](checkpoint.md) records the exact target, fixed timing, live
-  actions and verified publication status. [SUMMARY.md](SUMMARY.md) indexes
-  current sources; the [previous window](research/2026-11-20-duality-regularisation/SOURCE_INDEX.md)
-  and [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md)
-  remain preserved.
+  identifies frozen proof versions, hashes and scoped independent reviews.
+* [Checkpoint](checkpoint.md) retains the exact target, timing, current
+  actions and publication status. [SUMMARY.md](SUMMARY.md) indexes current
+  sources. The [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md)
+  and all prior windows remain preserved.
 
 ## Strongest established results
 
-The legal full-phase envelope calculus retains every original receiving tail,
-genuine contacts and the real structural source constant. It supplies compact
-normalized heights, exact full-normal transport, and positive canonical matrix
-currents (ECR/DCP, NIC/SBC, DKN/EHT, NMC/LPG). PFK/NLR select genuine native
-contact kernels whose feature moments are H1 in both position and velocity,
-with strong joint compactness and full original birth/receiver budgets.
+Legal full-phase contact calculus pays original receiving tails and native
+birth sources and localizes EVERY retained atom (ECR/DCP, RCH/NIC, SBC).
+Exact plateau labels have small original jump work and separated supports.
+PSG/NIT identify their values on changing Gaussian/canonical carriers using
+native sublevels, without a generic Sobolev trace. PFK/NLR supply genuine
+feature-selected kernels with H1 feature moments under their stated scope.
 
-Exact plateau labels have O(alpha) original jump work. All retained contacts
-have bounded own height and opposite labels are separated. **PSG35** pays
-joint Gaussian label and small-mark flux fidelity in every dimension/order;
-**NIT35** passes actual label values on changing canonical images using the
-native closed sublevels. Neither is a derivative trace for a face current.
+**SPS/MPS35** now compare the complete source-weighted canonical graph
+matrix at order square-root of the potential error. Singular face segments
+are retained. **PMC/SWB** give primal regularization and actual source-weighted
+label fidelity. CFE/GCC identify the surviving differentiated face current;
+constant-cofactor gauge cancellation does not produce new dissipation.
 
-**SFM/AFV35** give a positive same-mass small-mark matrix and an exact
-annular variance/Fisher balance, including the normalization debit. **PMC35**
-instead smooths the primal potential and obtains a kinetic diffusion floor
-on its OWN canonical measure, with paid native label fidelity. **NMB/SWB35**
-control normal switching bands, including their actual source weight, and
-give fixed-parameter fidelity O(e log(1/e)) and source-weighted convex-gradient
-stability. Exact source versions and audit limits govern these statements.
+**LSP/HNU/FBL35** pay post-jump contact reselection by a quadratic label
+penalty, supply the literal native harmonic union and uniform all-atom
+compactness, and use one fixed stable center law for both endpoint penalties.
+The two genuine atom kernels can still differ. **GAC/JMR35** go further:
+generic LINEAR features and a joint Moreau envelope justify the calculus on
+a GIVEN original law, even with singular occupation measures. For every
+0<sigma<2, the phase-MEAN reselection error tends to zero with its explicit
+regularization price. This does not control the internal atom variance.
 
-Generic density shortcuts are false: **RZA35** has exact h=0 uniformly
-Lipschitz solutions whose canonical images develop spatial atoms. **CPO35**
-excludes generic H1 contact traces in its stated dimensions/orders, while
-**SCT35** proves such a trace for d=1, sigma>1. These are auxiliary results,
-not counterexamples to the target. **CFE/GCC35** expose the actual off-contact
-face terms and the gauge-invariant signed label transfer. **OAC/OLS35** give
-an all-order one-atom stable center law and show why reselecting its optimal
-contact representation creates a separate label-switch term.
+**RHT35** gives weak-L1 original receiving heights on every finite mark
+channel without a height cutoff. **GFC35** gives the ordinary Gaussian
+coloured-flux derivative and retains positive small- and large-jump currents,
+with a sublinear-risk debit. Neither supplies spatial overlap by itself.
+Exact source scopes and audits govern all these auxiliary statements.
 
 ## Bottleneck and next executable action
 
-The original native colours still need same-time spatial communication on
-compatible physical carriers. In PMC the exact coloured current retains
-delta^(-1) partial_eta(R m); a constant positive cofactor gauge cancels with
-its accompanying terms and cannot create new original dissipation. Weighted
-fidelity bounds undifferentiated mass; an order-one rescaled face current can
-survive. The live work compares source-weighted canonical carriers, retains
-the signed branch-difference transfer, and tests the ORIGINAL off-contact
-gap equation against it. No generic density claim or unproved exchange of
-mass carriers is used to declare this step complete.
+Native colours still need same-time spatial communication with the original
+sources and actual carriers. The active alternatives are: control full
+contact-distribution reselection beyond its mean; absorb live-colour Gaussian
+current errors in the harmonic-union birth reserve; or prove spatial overlap
+for the original laws using the new receiving-height tightness. The old
+Gaussian positive power clock has already been checked (PKC28/CGN15) and
+is not being claimed anew. Generic adjoint density and generic canonical
+density shortcuts fail in their stated examples; none refutes the target.
