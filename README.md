@@ -1,10 +1,11 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**The unrestricted Hölder theorem remains OPEN.** The exact statement is
-[docs/research/TARGET.md](docs/research/TARGET.md), retained verbatim in the
-[checkpoint](checkpoint.md). It asks for a structural Euclidean interior
-Hölder estimate for bounded classical solutions with arbitrary measurable,
-increment-even comparable kernels and full receiving velocity tails.
+**The unrestricted Hölder theorem remains OPEN.** The complete unchanged
+statement is [docs/research/TARGET.md](docs/research/TARGET.md), retained
+verbatim in the [checkpoint](checkpoint.md). It requires structural
+Euclidean interior Hölder continuity for bounded classical solutions,
+arbitrary measurable increment-even comparable kernels, and full receiving
+velocity tails. Increment evenness is not receiver symmetry.
 
 ## Active continuation: 20 November 2026
 
@@ -12,58 +13,46 @@ Fixed window: **05:42:21–12:42:21 UTC** (06:42:21–13:42:21 Europe/Zurich).
 Branch: `research/2026-11-20-duality-regularisation`, from main `67f603a`.
 The [window overview](research/2026-11-20-duality-regularisation/README.md)
 and [exact source/review index](research/2026-11-20-duality-regularisation/SOURCE_INDEX.md)
-contain the new proofs, conditions and version-specific written reviews.
+locate complete proofs, retained hypotheses and version-specific audits.
 
-The power-height mechanism now gives a checked finite-classical signed
-rectangle on the actual original law, including its semimartingale source,
-initial filtration germ, signed Palm cancellation and true exits. A checked
-[scalar native passage](research/2026-11-20-duality-regularisation/notes/duality_native_scalar_rectangle_passage.md)
-reduces the target application to one strict signed history/coarse comparison;
-it does not require constructing a limiting rough process.
+The strongest new closure is the
+[complete incoming heat absorption](research/2026-11-20-duality-regularisation/notes/challenge_capped_tempering_and_incoming_heat_absorption.md).
+A finite common Gaussian jump retains the full native height Bregman
+remainder and a positive channel gap. Its action controls Gaussian heat
+gain of a tempered pair, and a coupled small-power/cap choice upgrades
+this to the full frozen-feature heat gain. Exact stable mark rescaling
+then absorbs the ENTIRE incoming observer-frame debit. The
+[native diagonal](research/2026-11-20-duality-regularisation/notes/root_small_power_native_diagonal_and_heat_absorption.md)
+keeps a genuinely vanishing fine face and positive coarse overlap.
 
-For Hellinger overlap, the new
-[centered-score identity](research/2026-11-20-duality-regularisation/notes/duality_hellinger_centered_score_no_log.md)
-pays the complete signed matrix residual by a LINEAR overlap history,
-without losing Fisher to Young's inequality. The frozen incoming heat still
-has its own risk-log cost. The two histories are not identified.
+The new [residual bridge transfer](research/2026-11-20-duality-regularisation/notes/mollification_residual_bridge_common_gaussian_transfer.md)
+compares actual intermediate residual populations to a common Gaussian
+physical receiver on the SAME incoming parent and base observer. It
+leaves an explicit logarithmic clock weight; it is not strict absorption.
+The [global pair barrier](research/2026-11-20-duality-regularisation/notes/mollification_global_arithmetic_height_pair_barrier.md)
+retains every exterior receiver, and the
+[signed centered-score identity](research/2026-11-20-duality-regularisation/notes/duality_hellinger_centered_score_no_log.md)
+keeps positive Fisher while making the matrix history linear in overlap.
 
-The [full-phase Schur estimate](research/2026-11-20-duality-regularisation/notes/mollification_mirror_schur_two_mark_geometry.md)
-keeps the two-noise-contribution geometry of the stable clock. Reversibility
-of the actual Stein bridge removes an intermediate-velocity tail. Retaining
-the true receiver density then gives an
-[extra small-lag power](research/2026-11-20-duality-regularisation/notes/mollification_receiver_core_mirror_gain.md)
-for spatially separated physical cores. Near-position pairs and full true
-receiver tails remain source obligations; no global separation is assumed.
+**Remaining bottleneck:** pay the ACTUAL residual coefficient/matrix
+history by a strict fraction of the same coarse face and unspent
+Fisher, bridge-source, entrance and Gaussian-action reserves. The
+incoming heat is now paid on the stated cap/power diagonal. Generic
+phase-density bounds are contradicted by the repository's inherited
+examples; a physical-to-operational comparison must keep its exact
+clock weight. The separate direct PDE current route still has its
+coefficient-row remainder.
 
-A separate [source-paid current theorem](research/2026-11-20-duality-regularisation/notes/mollification_source_paid_carre_current_transfer.md)
-proves velocity Besov gain s and spatial gain s/(1+2s) in L2 physical time
-and L1 output for the exact original signed carré current. Its full coloured
-mild identity retains an unpaid coefficient-row residual. This is an
-auxiliary regularisation estimate, not a density theorem for the entire
-original law.
+**Next action:** combine the Gaussian bridge profile and its endpoint
+height reserve with the signed clock-shape/intrinsic-coefficient
+calculation. Preserve its actual source tests and mark rates; an
+unweighted bridge entropy budget cannot replace them.
 
-**Remaining bottleneck:** prove the strict signed comparison for the SAME
-coarse observer, using the actual Fisher, bridge-source and full entrance
-reserves. The native scalar limits and fine/true-exit passages are checked
-under their declared extraction inputs; the remaining histories are not
-yet paid. In particular a physical-pre receiving-source inequality cannot
-be transferred to a singular operational mirror carrier without proof.
-The coefficient-row residual in the direct PDE route also remains open.
-
-**Next action:** combine the receiver-core Schur gain with a same-carrier
-payment for near-position overlap and true receiver tails. Check the new
-compact conditional Stein minorization and test a full finite-mark
-organization where a local score bound overcharges broad current marks.
-
-## Prior results and approaches
-
-Yesterday already pursued duality, Gaussian/kinetic mollification, source
-freezing and native receiver estimates. Its [closed overview](research/2026-11-19-duality-regularisation/README.md)
-and [source index](research/2026-11-19-duality-regularisation/SOURCE_INDEX.md)
-remain unchanged. The [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md)
-locates the earlier restricted small-order, near-local, small-contrast and
-forecast-class results. Their additional premises are retained.
-Generic adjoint density bounds, free future-clock conditioning, and generic
-strict Fisher absorption are not valid substitutes for the missing gate.
+Prior duality and kinetic mollification work was already substantial.
+The [19 November overview](research/2026-11-19-duality-regularisation/README.md)
+and [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md)
+remain frozen. Restricted small-order, near-local, small-contrast and
+factorized-kernel results retain all extra assumptions. Written audits
+are mathematical scrutiny, not formal verification.
 
 [Summary](SUMMARY.md) · [Checkpoint](checkpoint.md).
