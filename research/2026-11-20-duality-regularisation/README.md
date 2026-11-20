@@ -1,101 +1,66 @@
-# Duality and kinetic regularisation — 20 November 2026
+# 20 November 2026 — duality and kinetic regularisation
 
-**ACTIVE_WINDOW; OPEN_TARGET.** Fixed deadline: 12:42:21 UTC, 13:42:21 CET.
-The complete [target](../../docs/research/TARGET.md) is unchanged.
-[Checkpoint](../../checkpoint.md) · [Exact source/review index](SOURCE_INDEX.md).
+**OPEN_TARGET; ACTIVE_WINDOW.** Fixed start **05:42:21 UTC**; fixed deadline **12:42:21 UTC** (06:42:21–13:42:21 CET). This is the newly authorized seven-hour launch, including orientation. Do not reset the deadline or stop at this checkpoint.
 
-## Current finite-flux and triangular-observer chain
+The exact target remains [../../docs/research/TARGET.md](../../docs/research/TARGET.md), blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`. Read [../../checkpoint.md](../../checkpoint.md) for the verbatim target and execution state. The current [SOURCE_INDEX.md](SOURCE_INDEX.md) maps exact source hashes to written independent reviews; a review applies only to its named version and scope.
 
-1. [RFD34](notes/root_receiver_differentiable_positive_flux_gauge.md)
-   constructs an explicit positive PMG matrix gauge with first receiver
-   derivative and logarithmic derivative modulus. The full Riesz range
-   was already established by PMP; this is a regularity refinement.
-   [SFG34](notes/root_finite_mass_smooth_positive_flux_gauge.md) gives a
-   finite version for every d and sigma, with a positive physical tail,
-   uniform Besov translations and original-source commutators.
-2. [TCM34](notes/mollification_two_carrier_colour_entropy_and_zero_defect_test.md)
-   identifies the exact two-carrier quadratic colour balance. It exhibits
-   a zero-velocity-source example where phase observation still creates
-   a nonzero physical/potential ratio mismatch. The mismatch cannot
-   simply be deleted or paid by the native velocity source alone.
-3. [SDP34](notes/mollification_stable_dyadic_pearson_and_potential_mismatch.md)
-   supplies fixed-prior gradient/Hessian budgets from actual dyadic
-   Pearson drops. A higher soft cutoff gives full-tail relative
-   comparison of the potential and a stable observer.
-   [DPW34](notes/root_weighted_dyadic_colour_and_inner_flux_absorption.md)
-   converts those drops into coarse colour overlap plus delta times
-   the age bulk, retaining the favorable fine strip. It bounds BOTH
-   signed finite-flux covariance terms.
-4. [TDP34](notes/mollification_triangular_observer_dyadic_relative_estimates.md)
-   proves the same estimates for the previous TAF32 triangular observer
-   by factoring a genuine constant-weight stable slope interval.
-   [TQB34](notes/root_triangular_quadratic_balance_and_inner_absorption.md)
-   then gives the complete original-law balance and absorbs the two
-   inner errors at varrho^(4-2sigma) much smaller than delta.
-   It retains the common vertical action, own-observer amplitude
-   action, physical tail and every face/source term. Since the entropy
-   contains no flux radius, this particular argument has no flux-profile
-   derivative; other moving-coefficient potentials still do.
-5. [QFF34](notes/root_quadratic_colour_native_fine_face.md) gives quadratic
-   fine overlap C/m, rather than the Hellinger C/sqrt(m), and a
-   one-Lipschitz population transfer. The native slow-power diagonal
-   permits c_w B<1 for this face.
-   [QFC34](notes/duality_quadratic_finite_common_action_and_heat_gain.md)
-   retains a complete finite common-Gaussian action with an asymptotically
-   full frozen quadratic heat reserve.
+## Strongest complete chain
 
-## Complementary checked tools
+1. **Original-kernel receiving flux and declared observation.** RFD/SFG give the explicit positive matrix flux, quantitative receiver derivatives and a positive finite tail. TDP factors a genuine constant stable interval from the prior TAF triangular observer and its dyadic increment. It supplies full-tail relative derivatives and shifts, including a valid positive-age L1 interpretation for every `0<sigma<2`.
+2. **Exact quadratic balance.** TQB retains the physical row, transport, all source/exit terms and time/age faces. DPW absorbs both small-flux covariance errors. The sharper **IFA34** uses componentwise positive-kernel bounds to pay the entire inner error without consuming any common stable action.
+3. **Native unweighted closure up to the current sign.** SWQ uses a shrinking age wedge, keeping positive initial overlap and a sloping upper face with no physical terminal face. HLC's *unweighted* height layer cake is finite under the actual own-height occupation bound. **UNW34** consequently permits `delta=0` and a fixed small split `kappa`, and forces a negative tested tail of fixed size on any native contradiction sequence.
+4. **Full-current formulation.** **FUC34** obtains `C_res(t,h)>=-C M(t,h)/h` and an absolute all-mark coefficient bound by `A_0+C M/h`. The exact unsplit triangular wedge therefore has a uniform native action/current budget and a fixed negative residual-current requirement. No split parameter is needed for this formulation.
+5. **A weaker actual source constraint.** PTS constructs a fresh law for the declared passive tail objective while retaining ODP's original pointwise drift equality. GOT replaces it by a one-sided mean constraint at each time. **GST34** further uses only one `(T-t)`-weighted constraint over all space-time. Its compact positive mild-map construction produces an actual common state-only law, and its one nonnegative global multiplier is an exact finite-stage dual variable.
+6. **Native resources on the new law.** **RPR34** proves the full raw-posterior jump-energy inequality by genuine forward Doob martingales and a partition/Fatou passage on the same finite-stage law. GST's occupation fidelity plus actual Markov data processing pays this energy on the earlier half-horizon. RSP gives original spatial purification. RPM gives genuine reverse-filtration maximal raw-posterior purity, with its essential-time/version scope.
+7. **Optional stronger source constraints.** TGS adds one global quadratic-drift inequality to restore original W square work. GBC instead adds one global untested transformed-height drift inequality to restore the full capped birth budget. These are separate reconstructed resources, not automatic consequences of GST.
+8. **Complete signed native tail transfer.** SFT uses the slower fine diagonal `m=sqrt(log L)`, `L=log(1/alpha)`, so native feature errors beat every fixed inverse-fine-age power. Finite receiver bands use QMT's nonlinear floor-free kernel lemma; the entire complementary stable tail is paid and then removed only in a numerical limiting bound. SFS freezes both genuine receiving features and their signed height source using the original full capped birth. GBC supplies precisely that birth and integrated feature fidelity on its own two-constraint law.
 
-- [RGC34](notes/mollification_receiver_gradient_native_source_commutator.md)
-  pays the receiving matrix-current commutator by the original source.
-  [RCP34, native reduction](notes/challenge_native_initial_flux_covariance_source_reduction.md)
-  separates its small native initial covariance from the remaining
-  coefficient/colour mixing after observation.
-- [WGA34](notes/duality_weighted_gaussian_small_flux_approximation.md)
-  supplies a weighted Gaussian matrix approximation and the exact
-  source-side covariance scale ODE. [UFT34](notes/root_fixed_observer_finite_tail_density_power.md)
-  controls the actual uncoloured finite-tail density-power tangent.
-  Both keep their critical inverse-age debits; neither gives a generic
-  adjoint phase Lq theorem.
-- [NCC34](notes/mollification_noisy_coefficient_colour_covariance_gradient.md)
-  and [RCP34, moving covariance](notes/duality_relative_moving_covariance_scale_potential.md)
-  provide overlap-relative two-solution coefficient budgets. The latter
-  retains its actual O(epsilon M/h) profile source.
-- [BVT34](notes/duality_bridge_variation_and_signed_matrix_transfer.md),
-  [BVE34](notes/duality_nonterminal_intrinsic_energy_source_transfer.md)
-  and [EOT34](notes/mollification_early_operational_tag_source_lift.md)
-  strengthen actual operational/source transfers on their exact
-  Gaussian-clock carriers.
+## The exact unresolved dual problem
 
-## Earlier Gaussian-clock chain and parked shortcuts
+On the fresh FULL-current GST law let `c` be the complete age-integrated paired passive current coefficient and
 
-The [passive strict-future rectangle](notes/duality_passive_strict_future_rectangle.md)
-and its [marginal-law derivation](notes/mollification_strict_future_clock_marginal_rectangle.md)
-remain checked. Incoming heat cancels exactly. VSB/FFD, JKT/JGA/SET/PFT,
-FRC/NWR and EBI/ICT/CWT pay their declared sources, tags, clock variance
-and terminal region; the complementary matrix history stays open.
-The full-row physical-variance chart and fixed-variance candidate chart
-retain both branches and their actual entrance/profile terms.
+    b_M=(T-t)(1-2r_M) delta_w^2 W_j.
 
-Generic phase Lq is ruled out by saved adjoint examples. Raw passive
-Gaussian action cannot be moved through spatial observation for free.
-Exponential finite action does not uniformly pay frozen heat (EFH34).
-Broad velocity noise does not create a positive local kinetic matrix
-(BVG34); the fixed-floor variants were already parked in earlier work.
-TAF32's same-mark coefficient-square obstruction SDC32 remains valid.
+With midpoint `m_c=(ell+U)/2`, radius `d_c=(U-ell)/2`, source allowance `d_alpha`, and the definitions in FUC, its exact optimal residual value is
 
-## Exact next action and publication
+    E_out + (m_c-lambda_b) C_A/2
+      + inf_(tau>=0) { tau(B_A/2+d_alpha)
+                       +(d_c/2) int |c-tau b_M| dM dt dnu }.
 
-Keep TQB34's signed tail and the same positive observer-amplitude action
-together; test a native source-relative or coefficient-colour potential
-before taking absolute values. In parallel settle the actual physical
-time/terminal/exit faces on the quadratic experiment. A small binary
-entropy degree is not the native height-power parameter, and its fine
-face cannot borrow the latter's parameter separation.
+Here `E_out>=0` and `C_A>=0` are genuine common-channel actions. A strict lower bound contradicting the necessary negative native current remains unproved. In particular a small original curvature does not bound the multiplier, and the original material W tangent cannot be deleted.
 
-Milestone 4: 02ea85ecebc54c554c0c2616e199220a2a5ece8f, 08:30:47 UTC;
-tree a5827403e20b89974d9461bccd5af8a45287b79e, 9,867 leaves.
-All six repository gates, complete-tree preservation and historical-tip
-ancestry were verified. Later work is local until the next expected-head
-publication succeeds. Exact published navigation and revised source
-bytes are archived before replacement.
+BCR proves an exact bounded-ratio all-increment rigidity theorem. PFR gives an explicit deterministic fibre-flattening and Hörmander bound for a full globally parallel mode under its stated complete-fibre/nonambiguity conditions. The missing step is quantitative: a weighted near-parallel residual on a potentially concentrating native carrier does not automatically give those global conditions. A killed live source box is also not a whole velocity fibre.
+
+## Laws and resources must not be mixed
+
+| Actual construction | Resources proved on that law |
+|---|---|
+| ODP / PTS original drift equality | Native own heights, original W square work and the stated original transformed-source budgets |
+| GOT per-time mean constraint | Deterministic-time stopped mean own height; no individual height subsolution is inferred |
+| GST one space-time constraint | Own-height occupation and the integrated fine face; raw-posterior energy follows on a shorter horizon by RPR |
+| GST + TGS quadratic constraint | Weighted original W square work; plain work only before a longer resource horizon ends |
+| GST + GBC birth constraint | Full untested capped birth and integrated feature/cohort fidelity, sufficient for SFT/SFS |
+
+No law optimized for one objective is declared to optimize a different age region, tail mask or full current.
+
+## Important exclusions and prior attribution
+
+The triangular observer and its positive own-amplitude commutator are prior TAF/TSA results. Positive full/finitely truncated flux factorization already appeared in PMP. The new work includes the quantitative receiving regularity, dyadic overlap payment, native unweighted allocation, weaker actual source constraints and matched source transfers.
+
+AVS/TIP exclude generic full-phase adjoint Lq, not the target Hölder theorem. The SDC same-mark coefficient example prevents a generic coefficient-square payment by scalar observed dissipation. Fixed velocity floors retain an unpaid kinetic commutator; raw Gaussian action cannot be transferred through spatial blur for free. The native normalized barrier source A survives the classical limit (HSP); only correctly tested transformed sources acquire their small parameter.
+
+Small-contrast regularity was already recorded in RESULTS.md; FUC is consistent with that theorem but it is not a new full-range result.
+
+## Preservation and continuation
+
+Published, fully verified milestones on `research/2026-11-20-duality-regularisation`:
+
+- M1 `89860633e60c2891617499e117ee00c588f2279e`.
+- M2 `c7440cf08cfba2cd29731bd719be04a671bcb38b`.
+- M3 `f22192f4e6d37e32eb88fac9f4bcadb0e4b55493`.
+- M4 `02ea85ecebc54c554c0c2616e199220a2a5ece8f`.
+- M5 `c8308874ea7d3f87d2b7fd5f7ca26ce1593ef312`, tree `fb6bc186486b708cb095d2e59072d111e8929a9a`, at 09:19:07 UTC.
+
+Each publication used the complete untruncated remote tree, all six repository gates, exact target preservation, unchanged unrelated leaves, ancestry verification and a no-force compare-and-swap ref update. Published navigation and revised proof bytes are preserved in provenance/versions. The local workspace is a selective exact materialization, not a full git checkout.
+
+Continue substantive mathematics until the fixed deadline or a real execution boundary. The next action is the original-source term in FUC's one-number dual, or the quantitative weighted-to-fibre step required by PFR. Do not report a complete theorem from these auxiliary reductions.

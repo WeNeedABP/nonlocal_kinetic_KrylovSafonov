@@ -1,68 +1,28 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**The unrestricted Hölder theorem remains OPEN.** The complete unchanged
-[target](docs/research/TARGET.md) is reproduced in the [checkpoint](checkpoint.md).
-It concerns structural Euclidean interior Hölder estimates for bounded
-classical solutions with arbitrary measurable increment-even comparable
-kernels and full receiving velocity tails.
+**OPEN TARGET — active research window.** Prove or refute the universal interior Euclidean Hölder estimate for bounded classical solutions with arbitrary measurable, source-increment-even kernels comparable to `|w|^(-d-2s)`. The complete unchanged statement is [docs/research/TARGET.md](docs/research/TARGET.md); it is retained verbatim in [checkpoint.md](checkpoint.md). No receiver symmetry, coefficient continuity, small contrast, or kernel factorization may be added.
 
-## Active continuation — 20 November 2026
+The new seven-hour window began **20 November 2026, 05:42:21 UTC** and ends **12:42:21 UTC**. The launch's explicit seven hours supersedes its inherited four-hour wording. The target is not solved and this window is still running.
 
-Fixed window: **05:42:21–12:42:21 UTC** (06:42:21–13:42:21 Europe/Zurich).
-Branch: research/2026-11-20-duality-regularisation.
-[Window overview](research/2026-11-20-duality-regularisation/README.md) ·
-[Exact source and review index](research/2026-11-20-duality-regularisation/SOURCE_INDEX.md).
+## Current mathematical position
 
-The current regularisation route has a concrete new reduction.
-[SFG34](research/2026-11-20-duality-regularisation/notes/root_finite_mass_smooth_positive_flux_gauge.md)
-represents the original generator by a positive finite matrix flux and
-a genuine positive finite-rate tail, in every dimension and order.
-It adds receiver derivatives, Besov translations and original-source
-commutator bounds to the earlier positive-factorisation result.
-The transported physical mass and the smoothed flux remain different.
+The user's duality/regularisation direction now has an exact native reduction with the real source, receiving tails and time boundaries retained. A triangular kinetic stable observation exposes a positive Hörmander action. The native height layer cake makes its critical unweighted overlap integral finite. This gives an **unweighted wedge identity**, a fixed-parameter finite-tail version, and a direct **full residual-current criterion** with a uniform actual coefficient budget.
 
-[SDP34](research/2026-11-20-duality-regularisation/notes/mollification_stable_dyadic_pearson_and_potential_mismatch.md)
-and [DPW34](research/2026-11-20-duality-regularisation/notes/root_weighted_dyadic_colour_and_inner_flux_absorption.md)
-give a same-prior two-solution derivative budget. Its weighted telescope
-costs coarse colour overlap plus the actual age bulk, rather than total
-mass. Both finite-flux covariance errors can then be absorbed.
-[TDP34](research/2026-11-20-duality-regularisation/notes/mollification_triangular_observer_dyadic_relative_estimates.md)
-extends these estimates to the repository's **existing** triangular stable
-observer; the positive transport identity is credited to TAF32/TSA.
+The old pointwise drift-preserving control has been weakened rigorously: a newly constructed law can preserve only one mean own-height occupation constraint over the entire time interval. Its exact dual has **one nonnegative global number**, rather than an arbitrary state-dependent multiplier. The sign of this remaining scalar-dual/current expression is **not proved**.
 
-[TQB34](research/2026-11-20-duality-regularisation/notes/root_triangular_quadratic_balance_and_inner_absorption.md)
-writes the complete original-law quadratic balance, with all faces,
-common velocity and observer-amplitude actions, and the signed physical
-tail. It applies the inner absorption without differentiating the
-radius-dependent flux: only the radius-free observed mass is differentiated.
-Its written combination and exact review status are indexed.
+## Read these files next
 
-[QFF34](research/2026-11-20-duality-regularisation/notes/root_quadratic_colour_native_fine_face.md)
-improves the native quadratic fine overlap to C/m and transfers the actual
-height-power populations by total variation.
-[QFC34](research/2026-11-20-duality-regularisation/notes/duality_quadratic_finite_common_action_and_heat_gain.md)
-provides an exact quadratic common-Gaussian action and a heat reserve
-tending to the full one on the native slow-power diagonal.
+- [Window overview](research/2026-11-20-duality-regularisation/README.md) and [exact source/review index](research/2026-11-20-duality-regularisation/SOURCE_INDEX.md): current chain and exact reviewed versions.
+- [FUC34](research/2026-11-20-duality-regularisation/notes/root_full_current_native_budget_and_scalar_dual.md): full current, uniform native budget, exact scalar dual and unresolved sign.
+- [GST34](research/2026-11-20-duality-regularisation/notes/root_single_spacetime_own_height_constraint.md): actual positive fixed-point law and the single occupation-source constraint.
+- [UNW34](research/2026-11-20-duality-regularisation/notes/mollification_unweighted_native_wedge_and_current_budget.md): the unweighted fixed-split tail criterion; [TQB34](research/2026-11-20-duality-regularisation/notes/root_triangular_quadratic_balance_and_inner_absorption.md) contains the original complete balance.
+- [RPR34](research/2026-11-20-duality-regularisation/notes/duality_raw_posterior_energy_and_regression_tail.md): same-law raw-posterior energy and a canonical nonnegative regression square.
+- [SFT34](research/2026-11-20-duality-regularisation/notes/root_slow_fine_diagonal_and_complete_signed_tail_transfer.md), [SFS34](research/2026-11-20-duality-regularisation/notes/duality_capped_source_freezing_full_tail_action.md), and [GBC34](research/2026-11-20-duality-regularisation/notes/challenge_global_birth_constraint_and_native_tail_action.md): complete native tail/source transfer, including the extra mean constraint needed on the new law.
 
-**Current bottleneck:** control the complete signed residual tail in TQB34
-on the same observer, together with its genuine physical source, terminal
-and exit terms. The tail rate is critical, proportional to
-varrho^(-sigma)/h. Positivity of a physical kernel does not make its
-phase-observed colour tangent nonnegative.
+## Boundaries and next action
 
-The earlier strict-future Gaussian-clock chain remains valid on its own
-experiment: [PSC34](research/2026-11-20-duality-regularisation/notes/duality_passive_strict_future_rectangle.md)
-cancels incoming heat, while original-source transfers and intrinsic
-potentials pay declared parts of its matrix history. The full history
-was not closed and its reserves are not added to TQB without a lawful
-comparison.
+Exact full-increment rigidity and a conditional deterministic Hörmander argument restrict a globally parallel dual mode. They do **not** yet turn a small residual measured against a concentrating native law into control on complete velocity fibres. A positive regression square also has no automatic favourable adjoint sign.
 
-Generic adjoint phase-density estimates, source-only removal of the
-two-carrier mismatch, free future-bracket conditioning, fixed broad
-velocity floors, and generic same-mark coefficient-square absorption
-are parked for explicit obstructions. None is a classical target
-counterexample.
+Generic full-phase adjoint `Lq` is excluded by the saved AVS/TIP counterexamples; those do not refute the classical target. Fixed velocity floors, unpriced coefficient-square energy, and replacement of physical mass by a flux potential remain invalid shortcuts. The local Aleksandrov theorem is not a theorem for these nonlocal rows.
 
-Milestone 4 is published and verified as 02ea85e; later work is being
-assembled for the next milestone. The [historical frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md)
-and all prior windows remain frozen. Written audits are not formal verification.
+**Next:** estimate the original source/transport contribution in FUC's exact scalar dual, or prove the missing quantitative passage from its weighted residual to the verified fibre/transport conditions. Milestone 5 is published and fully verified as `c8308874ea7d3f87d2b7fd5f7ca26ce1593ef312`; later publication receipts accompany the checkpoint.

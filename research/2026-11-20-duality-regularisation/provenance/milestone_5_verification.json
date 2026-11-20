@@ -1,0 +1,632 @@
+{
+  "schema_version": 1,
+  "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "candidate_commit": "c8308874ea7d3f87d2b7fd5f7ca26ce1593ef312",
+  "candidate_tree": "fb6bc186486b708cb095d2e59072d111e8929a9a",
+  "parent_commit": "02ea85ecebc54c554c0c2616e199220a2a5ece8f",
+  "committer_date": "2026-11-20T09:19:07Z",
+  "remote_full_tree_entries": 10180,
+  "remote_full_tree_truncated": false,
+  "changed_files": [
+    {
+      "path": "README.md",
+      "sha": "09a0b72eb8bb1f947cd5ead03ed2ae7719800a19",
+      "mode": "100644",
+      "size": 4169
+    },
+    {
+      "path": "SUMMARY.md",
+      "sha": "42295638c5c68e9dcee9736a314886ea9306cf71",
+      "mode": "100644",
+      "size": 125610
+    },
+    {
+      "path": "checkpoint.md",
+      "sha": "e6a660d8b7b6364411da2b2b4d0efb022922f623",
+      "mode": "100644",
+      "size": 13253
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/README.md",
+      "sha": "a534511a823013700ef6ee05da6544cb800d039d",
+      "mode": "100644",
+      "size": 6071
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/SOURCE_INDEX.md",
+      "sha": "d9fad8054a6386f5ec616a13a184d18e4112a7ae",
+      "mode": "100644",
+      "size": 123813
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_bridge_variation_signed_matrix_transfer.md",
+      "sha": "9d0a7face04320e9cd4ef1648811a74c72f68956",
+      "mode": "100644",
+      "size": 5018
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_broad_velocity_transport_balance.md",
+      "sha": "e74a0d2770653fe646649ec854dbc00c1373d898",
+      "mode": "100644",
+      "size": 2285
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_early_operational_tag_lift.md",
+      "sha": "9389aa2a04b067bf7b4e1682eaf2e0e35ef3fdcb",
+      "mode": "100644",
+      "size": 3411
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_fixed_observer_finite_tail_density_power.md",
+      "sha": "d5a600d773a8f97d6ed5360ff350ef5728aa8dca",
+      "mode": "100644",
+      "size": 2772
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_fixed_test_physical_variance_kernel.md",
+      "sha": "e10d6561424d8600442f7aaf342b4b523d04f102",
+      "mode": "100644",
+      "size": 4707
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_noisy_coefficient_covariance.md",
+      "sha": "505b3dee47a1fc48696b0ad142d6baa2212f3dca",
+      "mode": "100644",
+      "size": 2522
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_quadratic_finite_common_action.md",
+      "sha": "2cd835d2a36903923b12a18dbf7235ed34b1a44e",
+      "mode": "100644",
+      "size": 3774
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_quadratic_native_fine_face.md",
+      "sha": "63aacedac0d3f94980e67703e4196f68f9ff5a3f",
+      "mode": "100644",
+      "size": 2645
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_receiver_differentiable_flux_gauge.md",
+      "sha": "d776054e70acd947a61e53668aae8e465498df68",
+      "mode": "100644",
+      "size": 5038
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_receiving_gradient_source_commutator.md",
+      "sha": "3a32f70b5798a2897495d5cd75b234ad8541372d",
+      "mode": "100644",
+      "size": 2982
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_stable_dyadic_pearson_mismatch.md",
+      "sha": "4a63376a4a4b94c992696609ab37ada8f6699092",
+      "mode": "100644",
+      "size": 5156
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_triangular_quadratic_balance.md",
+      "sha": "2e8e69a1b0bd9b60375477c65948e902808733a4",
+      "mode": "100644",
+      "size": 3740
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_triangular_relative_dyadic_estimates.md",
+      "sha": "96bbb848913837de86f528bc9b39d296a33ce09e",
+      "mode": "100644",
+      "size": 3094
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_two_carrier_colour_balance.md",
+      "sha": "725a1b8a616100c74d77a0ead471e20c348e127f",
+      "mode": "100644",
+      "size": 3318
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_weighted_dyadic_inner_flux.md",
+      "sha": "ef25e423d217ce1a8a68e7011c2af1602a74a90f",
+      "mode": "100644",
+      "size": 3630
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/challenge_audit_weighted_gaussian_small_flux.md",
+      "sha": "cd34329360d59c5630f495867509d0a328ff1a6d",
+      "mode": "100644",
+      "size": 4112
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/duality_audit_finite_mass_smooth_positive_flux_gauge.md",
+      "sha": "2c82a3828f555fc6b1e0fb500a54f68250fdc09c",
+      "mode": "100644",
+      "size": 6220
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/duality_audit_fixed_variance_candidate_full_population.md",
+      "sha": "46b13ca3ce2be61efa7bfa351b8297b28d0dd35f",
+      "mode": "100644",
+      "size": 5648
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/mollification_audit_native_initial_flux_covariance_reduction.md",
+      "sha": "e3333d994b30b94c833962b70c1d730bd6f0fab6",
+      "mode": "100644",
+      "size": 3414
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/mollification_audit_nonterminal_intrinsic_energy_transfer.md",
+      "sha": "4c09bfce4f6ad7eeef89c465d7d4fe6750aa8a0a",
+      "mode": "100644",
+      "size": 4306
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/mollification_audit_passive_strict_future_rectangle.md",
+      "sha": "65ae22f98453cb2b164c13c629bf8184778f1fb9",
+      "mode": "100644",
+      "size": 4184
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/audits/mollification_audit_relative_moving_covariance_potential.md",
+      "sha": "84921b9ba412cd671c876f7af8011cafe0746c52",
+      "mode": "100644",
+      "size": 3956
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/challenge_fixed_variance_candidate_clock_and_full_population_chart.md",
+      "sha": "e516e0b29cc9e9a7205a5d48be25ff644547c55d",
+      "mode": "100644",
+      "size": 12204
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/challenge_native_initial_flux_covariance_source_reduction.md",
+      "sha": "5a8c9cc48e6fa57240c0f78e67c4f281c15ca5ee",
+      "mode": "100644",
+      "size": 8446
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/challenge_posterior_mean_positive_riesz_flux.md",
+      "sha": "9118ee3414d7ab4a1ebade973c811acc6a8279bc",
+      "mode": "100644",
+      "size": 9251
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/challenge_quadratic_height_layer_cake_and_signed_tail.md",
+      "sha": "645992ae10a2919df54b5c4b88b09a5caf52d58b",
+      "mode": "100644",
+      "size": 7269
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/duality_bridge_variation_and_signed_matrix_transfer.md",
+      "sha": "6f0cae330332ad429858616e5c58915dd793af89",
+      "mode": "100644",
+      "size": 11219
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/duality_broad_velocity_gaussian_transport_balance.md",
+      "sha": "a92df6658c3a6cf28499f95491e23d7913cb5b7a",
+      "mode": "100644",
+      "size": 5610
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/duality_exponential_feature_frozen_heat_limitation.md",
+      "sha": "d73595f2601a973cba42bf9d2ce025a9adcc9cf4",
+      "mode": "100644",
+      "size": 5816
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/duality_nonterminal_intrinsic_energy_source_transfer.md",
+      "sha": "28aea332673a59eed08dc214822927325e796e43",
+      "mode": "100644",
+      "size": 7542
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/duality_quadratic_finite_common_action_and_heat_gain.md",
+      "sha": "3cd104fadbbe9df03e9075dbdc5bfafec5161b74",
+      "mode": "100644",
+      "size": 10205
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/duality_quadratic_floor_free_current_and_common_action_transfer.md",
+      "sha": "7bf5c6334bb2b4c6e899d802caa505eacb2f694b",
+      "mode": "100644",
+      "size": 9691
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/duality_relative_moving_covariance_scale_potential.md",
+      "sha": "00b2e49648d58b660ca59df623696611eb96b7e6",
+      "mode": "100644",
+      "size": 12370
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/duality_weighted_gaussian_small_flux_approximation.md",
+      "sha": "d09617ec58fc9fa0ac515429574295336f209f24",
+      "mode": "100644",
+      "size": 12154
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/mollification_early_operational_tag_source_lift.md",
+      "sha": "6f9a083d4d0240ed5f76dff6210a9791336cf71f",
+      "mode": "100644",
+      "size": 8294
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/mollification_noisy_coefficient_colour_covariance_gradient.md",
+      "sha": "d6dab477799722eef0ca5d54075e8f8f1b171c90",
+      "mode": "100644",
+      "size": 7090
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/mollification_receiver_gradient_native_source_commutator.md",
+      "sha": "a47ba4fd2251f5514fc4b9310dd16af008b35851",
+      "mode": "100644",
+      "size": 8583
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/mollification_stable_dyadic_pearson_and_potential_mismatch.md",
+      "sha": "43a0b940e5202ef055057cb3d4a0ec0ec0901d2a",
+      "mode": "100644",
+      "size": 11667
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/mollification_triangular_observer_dyadic_relative_estimates.md",
+      "sha": "301a78ee51cf9631920dd14fe1927989dab99e2d",
+      "mode": "100644",
+      "size": 9264
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/mollification_two_carrier_colour_entropy_and_zero_defect_test.md",
+      "sha": "307fc8cd6a3eb7f8a852e707097c9946581b17b1",
+      "mode": "100644",
+      "size": 9391
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/root_finite_mass_smooth_positive_flux_gauge.md",
+      "sha": "e2ee7ca3bf540b79bc180e7ff3d541058da119d3",
+      "mode": "100644",
+      "size": 9949
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/root_fixed_observer_finite_tail_density_power.md",
+      "sha": "ae8a1a35e03fa520a57fafbe6f2c256c2a857ae5",
+      "mode": "100644",
+      "size": 5716
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/root_quadratic_colour_native_fine_face.md",
+      "sha": "949ea65754b77b3dd9e5481fa1a77b6ed45585e1",
+      "mode": "100644",
+      "size": 5538
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/root_receiver_differentiable_positive_flux_gauge.md",
+      "sha": "23960b06970d64b9cfc76a75f115405c27a212d2",
+      "mode": "100644",
+      "size": 10821
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/root_triangular_quadratic_balance_and_inner_absorption.md",
+      "sha": "c3d2ed820c3360dcb24e187763db23c14d3377d8",
+      "mode": "100644",
+      "size": 9244
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/notes/root_weighted_dyadic_colour_and_inner_flux_absorption.md",
+      "sha": "e9ccd673002837de9caf36ebe45a80c6c05b9b62",
+      "mode": "100644",
+      "size": 7956
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/provenance/milestone-4-navigation/README.md",
+      "sha": "b3bb528e56c686e727be9b772bc7974f8274fd32",
+      "mode": "100644",
+      "size": 3705
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/provenance/milestone-4-navigation/SUMMARY.md",
+      "sha": "4109994be723d9a9db792e79e1ffb1ce2402d72b",
+      "mode": "100644",
+      "size": 91674
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/provenance/milestone-4-navigation/checkpoint.md",
+      "sha": "71d5b520379a7c45564d484a2f054ebf4ae7cac9",
+      "mode": "100644",
+      "size": 11392
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/provenance/milestone-4-navigation/research/2026-11-20-duality-regularisation/README.md",
+      "sha": "7e37f4b7a0924bbabc2eb4c0532cfadf67839f5f",
+      "mode": "100644",
+      "size": 5640
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/provenance/milestone-4-navigation/research/2026-11-20-duality-regularisation/SOURCE_INDEX.md",
+      "sha": "afe9e9413515ac2abc9882e7ee221a601123e87a",
+      "mode": "100644",
+      "size": 89894
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/provenance/milestone_4_ancestry.json",
+      "sha": "91700b88f8ac397591b75fcfe6dfafba15ec43b3",
+      "mode": "100644",
+      "size": 6437
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/provenance/milestone_4_verification.json",
+      "sha": "fbe81e46c1808fd98c8bd181f9d07823e911e989",
+      "mode": "100644",
+      "size": 10652
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/versions/challenge_fixed_variance_candidate_clock_and_full_population_chart_1062dbb.md",
+      "sha": "1062dbbb264a23a2a075a0ec8653a7b840f31ded",
+      "mode": "100644",
+      "size": 11153
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/versions/mollification_stable_dyadic_pearson_and_potential_mismatch_7f003fe.md",
+      "sha": "7f003fe727d098bcdeb3708811eeb7e1602f1fdc",
+      "mode": "100644",
+      "size": 10427
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/versions/root_finite_mass_smooth_positive_flux_gauge_b715ed6.md",
+      "sha": "b715ed6c7c674e64fbdeef3a071d94cff10c7f6d",
+      "mode": "100644",
+      "size": 9889
+    },
+    {
+      "path": "research/2026-11-20-duality-regularisation/versions/root_receiver_differentiable_positive_flux_gauge_3ea84e9.md",
+      "sha": "3ea84e99bb34612af5c1c0ea6d17f156fe38d7c3",
+      "mode": "100644",
+      "size": 10487
+    }
+  ],
+  "preserved_previous_leaves_unchanged": 9862,
+  "gates": [
+    {
+      "cmd": "python tools/repository_layout.py verify --tree-json ../milestone_5_candidate_tree.json",
+      "exit_code": 0,
+      "report": {
+        "baseline_commit": "8a4de38661f3fbb25ac5ae613f63a1bc90751685",
+        "baseline_tree": "09727a198c0d232c3584ea1e38d64c674f5f6241",
+        "baseline_files": 5267,
+        "baseline_tree_reconstructed": true,
+        "independent_baseline_inventory_checked": false,
+        "candidate_files": 9924,
+        "candidate_tree": "fb6bc186486b708cb095d2e59072d111e8929a9a",
+        "preserved_files": 5267,
+        "preserved_by_action": {
+          "archived-before-edit": 13,
+          "moved": 2109,
+          "unchanged": 3145
+        },
+        "preservation_overlay_records": 111,
+        "preserved_overlay_versions": 110,
+        "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+        "failures": []
+      }
+    },
+    {
+      "cmd": "python tools/research_index.py verify --catalog docs/research/catalog --tree-json ../milestone_5_candidate_tree.json",
+      "exit_code": 0,
+      "report": {
+        "snapshot_files": 5229,
+        "preserved_at_original_path": 3117,
+        "relocated_sources": 2109,
+        "replaced_navigation_preserved_in_archive": 3,
+        "migration_overlay": true,
+        "preservation_overlay": true,
+        "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+        "failures": []
+      }
+    },
+    {
+      "cmd": "python tools/research_index.py verify --catalog docs/research/catalog-2026-11-06-recovered --tree-json ../milestone_5_candidate_tree.json",
+      "exit_code": 0,
+      "report": {
+        "snapshot_files": 5458,
+        "preserved_at_original_path": 5444,
+        "relocated_sources": 14,
+        "replaced_navigation_preserved_in_archive": 0,
+        "migration_overlay": true,
+        "preservation_overlay": true,
+        "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+        "failures": []
+      }
+    },
+    {
+      "cmd": "python tools/research_index.py verify --catalog docs/research/catalog-2026-11-19-integrated --tree-json ../milestone_5_candidate_tree.json",
+      "exit_code": 0,
+      "report": {
+        "snapshot_files": 9291,
+        "preserved_at_original_path": 9287,
+        "relocated_sources": 4,
+        "replaced_navigation_preserved_in_archive": 0,
+        "migration_overlay": true,
+        "preservation_overlay": true,
+        "scope": "Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits",
+        "failures": []
+      }
+    },
+    {
+      "cmd": "python tools/verify_recovery.py --ref 02ea85ecebc54c554c0c2616e199220a2a5ece8f --tree-json ../milestone_5_candidate_tree.json --main-tree-json ../source_tree_c747b08b2d998cc936ae8bfee9d74942d7809563.json --recovered-tree-json ../source_tree_b84ef4c26ed4f389b0c84f55ad7003303ccbf232.json --skip-ancestry",
+      "exit_code": 0,
+      "report": {
+        "scope": "Exact Git identities, documented versions, current navigation and ancestry; not mathematical proof verification",
+        "organized_main_files": 5300,
+        "organized_main_preserved": 5300,
+        "recovered_tip_files": 5388,
+        "recovered_tip_preserved": 5388,
+        "recovered_additions_preserved_at_original_paths": 121,
+        "preserved_navigation_versions": 110,
+        "ancestry": "NOT CHECKED in tree-JSON mode; verify separately against GitHub",
+        "curated_claim_records": 54,
+        "current_summary_hash_entries": 209,
+        "target_blocks_equal": true,
+        "failures": []
+      }
+    },
+    {
+      "cmd": "python tools/verify_integration.py --ref 02ea85ecebc54c554c0c2616e199220a2a5ece8f --tree-json ../milestone_5_candidate_tree.json --skip-ancestry --source-tree da2eb315fe6bf071c5ed886ea092eadf9d1b9da7=../source_tree_da2eb315fe6bf071c5ed886ea092eadf9d1b9da7.json --source-tree cb6e8a7ba09fe00082f28f9e55929dcd68931331=../source_tree_cb6e8a7ba09fe00082f28f9e55929dcd68931331.json --source-tree b84ef4c26ed4f389b0c84f55ad7003303ccbf232=../source_tree_b84ef4c26ed4f389b0c84f55ad7003303ccbf232.json --source-tree 58482afd6e5d44c392ac7366aed5ec78f7a97da8=../source_tree_58482afd6e5d44c392ac7366aed5ec78f7a97da8.json --source-tree 393ad2a2350cc0a40926cce1cfc1db86b02f1de3=../source_tree_393ad2a2350cc0a40926cce1cfc1db86b02f1de3.json",
+      "exit_code": 0,
+      "report": {
+        "schema_version": 1,
+        "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "scope": "Complete source-tree identities, exact preservation, imported indexes, target and maintained links; not mathematical proof verification",
+        "mode": "complete-tree-json",
+        "candidate_ref": "02ea85ecebc54c554c0c2616e199220a2a5ece8f",
+        "candidate_tree": "fb6bc186486b708cb095d2e59072d111e8929a9a",
+        "candidate_files": 9924,
+        "expected_candidate_tree_checked": false,
+        "input_branches": [
+          {
+            "branch": "main",
+            "commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+            "source_files": 8655,
+            "preserved_files": 8655
+          },
+          {
+            "branch": "recovery/integrate-native-overlap-2026-11-06",
+            "commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+            "source_files": 5484,
+            "preserved_files": 5484
+          },
+          {
+            "branch": "recovery/native-overlap-2026-11-06",
+            "commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+            "source_files": 5388,
+            "preserved_files": 5388
+          },
+          {
+            "branch": "research/2026-11-18-late-continuation",
+            "commit": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+            "source_files": 8671,
+            "preserved_files": 8671
+          },
+          {
+            "branch": "research/2026-11-19-morning-continuation",
+            "commit": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+            "source_files": 8961,
+            "preserved_files": 8961
+          }
+        ],
+        "historical_provenance_source_trees": 0,
+        "integration_archive_records": 29,
+        "verified_integration_archive_records": 29,
+        "additions": [
+          {
+            "prefix": "research/2026-11-18-late-continuation/",
+            "files": 312
+          },
+          {
+            "prefix": "research/2026-11-19-morning-continuation/",
+            "files": 290
+          }
+        ],
+        "added_research_files": 602,
+        "existing_research_files_unchanged": 7771,
+        "main_only_research_files_retained": 296,
+        "target_blocks_checked": [
+          "launch_message.txt",
+          "checkpoint.md",
+          "docs/research/TARGET.md"
+        ],
+        "source_index_citations": [
+          {
+            "index": "research/2026-11-18-late-continuation/SOURCE_INDEX.md",
+            "exact_blob_citations": 307
+          },
+          {
+            "index": "research/2026-11-19-morning-continuation/SOURCE_INDEX.md",
+            "exact_blob_citations": 245
+          }
+        ],
+        "maintained_documents_checked": 15,
+        "maintained_local_links_checked": 659,
+        "ancestry": "NOT CHECKED in tree-JSON mode; verify every source tip separately against the published commit",
+        "ancestry_checked": false,
+        "complete_verification": false,
+        "failures": []
+      }
+    }
+  ],
+  "complete_published_integration_report": {
+    "schema_version": 1,
+    "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+    "scope": "Complete source-tree identities, exact preservation, imported indexes, target and maintained links; not mathematical proof verification",
+    "mode": "complete-tree-json",
+    "candidate_ref": "c8308874ea7d3f87d2b7fd5f7ca26ce1593ef312",
+    "candidate_tree": "fb6bc186486b708cb095d2e59072d111e8929a9a",
+    "candidate_files": 9924,
+    "expected_candidate_tree_checked": true,
+    "input_branches": [
+      {
+        "branch": "main",
+        "commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+        "source_files": 8655,
+        "preserved_files": 8655
+      },
+      {
+        "branch": "recovery/integrate-native-overlap-2026-11-06",
+        "commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+        "source_files": 5484,
+        "preserved_files": 5484
+      },
+      {
+        "branch": "recovery/native-overlap-2026-11-06",
+        "commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+        "source_files": 5388,
+        "preserved_files": 5388
+      },
+      {
+        "branch": "research/2026-11-18-late-continuation",
+        "commit": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+        "source_files": 8671,
+        "preserved_files": 8671
+      },
+      {
+        "branch": "research/2026-11-19-morning-continuation",
+        "commit": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+        "source_files": 8961,
+        "preserved_files": 8961
+      }
+    ],
+    "historical_provenance_source_trees": 0,
+    "integration_archive_records": 29,
+    "verified_integration_archive_records": 29,
+    "additions": [
+      {
+        "prefix": "research/2026-11-18-late-continuation/",
+        "files": 312
+      },
+      {
+        "prefix": "research/2026-11-19-morning-continuation/",
+        "files": 290
+      }
+    ],
+    "added_research_files": 602,
+    "existing_research_files_unchanged": 7771,
+    "main_only_research_files_retained": 296,
+    "target_blocks_checked": [
+      "launch_message.txt",
+      "checkpoint.md",
+      "docs/research/TARGET.md"
+    ],
+    "source_index_citations": [
+      {
+        "index": "research/2026-11-18-late-continuation/SOURCE_INDEX.md",
+        "exact_blob_citations": 307
+      },
+      {
+        "index": "research/2026-11-19-morning-continuation/SOURCE_INDEX.md",
+        "exact_blob_citations": 245
+      }
+    ],
+    "maintained_documents_checked": 15,
+    "maintained_local_links_checked": 659,
+    "ancestry": "Exact GitHub comparison receipt checked for every recorded input branch tip",
+    "ancestry_checked": true,
+    "complete_verification": true,
+    "failures": []
+  }
+}
