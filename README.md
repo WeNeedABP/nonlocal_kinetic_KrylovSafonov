@@ -1,32 +1,64 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**The unrestricted Hölder question remains open.** This repository integrates the independent 18 November afternoon research on main, the 18 November late continuation, and the 19 November morning continuation through their exact recorded tips. The [authoritative target](docs/research/TARGET.md) is unchanged.
+**The unrestricted Hölder theorem remains open.** Its complete
+[authoritative statement](docs/research/TARGET.md), including the Euclidean norm,
+all quantifiers and full receiving tails, is retained verbatim in the
+[checkpoint](checkpoint.md). Increment evenness is not receiver symmetry.
 
-| Start here | Purpose |
-|---|---|
-| [Checkpoint](checkpoint.md) | Combined frontier, exact target and next recorded obligations |
-| [Integrated research frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md) | Scoped findings, corrections, proof/audit versions and remaining gaps from all three windows |
-| [Summary](SUMMARY.md) | Short current map and exact source-index identities |
-| [Current state](docs/research/CURRENT_STATE.md), [results](docs/research/RESULTS.md), [open problems](docs/research/OPEN_PROBLEMS.md) | Current synthesis followed by preserved earlier research context |
-| [Integrated catalog](docs/research/catalog-2026-11-19-integrated/README.md) | Complete dated inventory with source-reported summaries and exact Git identities |
-| [Integration and preservation report](docs/research/integration-2026-11-19/README.md) | Input branch tips, original versions, ancestry and reproducible verification |
+## Current duality and regularisation results
 
-## Research windows
+Completed window: **19 November 2026, 14:59:36–21:59:36 UTC**.
+Branch: research/2026-11-19-duality-regularisation.
+The [window overview](research/2026-11-19-duality-regularisation/README.md)
+and [exact source/audit index](research/2026-11-19-duality-regularisation/SOURCE_INDEX.md)
+locate the complete proofs, assumptions and written reviews.
 
-| Window | Exact source index | Boundary |
-|---|---|---|
-| 18 November afternoon, original main | [Afternoon index](research/2026-11-18-afternoon-continuation/SOURCE_INDEX.md) | Closed; final corrected selector and Shannon replacement retained |
-| 18 November late continuation | [Late index](research/2026-11-18-late-continuation/SOURCE_INDEX.md) | Closed at 22:19:53 UTC on 18 November; 312 files preserved |
-| 19 November morning continuation | [Morning index](research/2026-11-19-morning-continuation/SOURCE_INDEX.md) | Last checked observation 13:03:56 UTC, committed 13:05:54 UTC; 290 files preserved; no closeout found |
+- **Positive original diffusion.** The [matrix Brier estimate](research/2026-11-19-duality-regularisation/notes/challenge_positive_matrix_brier_risk_log_coercivity.md)
+  retains a positive conditional Fisher term for arbitrary permitted latent
+  matrix coefficients. Its error is the exact Gaussian leverage times
+  remaining binary risk and one logarithm; the inverse-amplitude factor remains.
+- **Summable history on the same clock.** The [exponential-feature classifier](research/2026-11-19-duality-regularisation/notes/mollification_mirror_clock_exponential_feature_risk.md)
+  removes the earlier logarithmic-width loss. The [mirror source-freezing theorem](research/2026-11-19-duality-regularisation/notes/duality_mirror_gaussian_source_freezing.md)
+  transfers this bound to coherent features on the literal random future-clock
+  carrier, with summable lag errors and all mark sizes included.
+- **A signed source-compatible rectangle.** The [positive rectangle](research/2026-11-19-duality-regularisation/notes/challenge_signed_positive_brier_clock_rectangle.md)
+  keeps the favorable initial face and original Fisher term.
+  [Terminal-face monotonicity](research/2026-11-19-duality-regularisation/notes/challenge_terminal_age_face_source_refinement.md)
+  and the [weighted native source ledger](research/2026-11-19-duality-regularisation/notes/challenge_weighted_once_paid_bracket_and_native_source.md)
+  replace a crude terminal loss by an exponentially suppressed tail and
+  explicit local source costs.
+- **A repaired current-target interface.** The [nonlinear frame-capacity theorem](research/2026-11-19-duality-regularisation/notes/duality_nonlinear_current_target_frame_capacity.md)
+  controls the changing Brier first variation in its feature-weighted measure.
+  Its exact entrance concavity loss is paid by square-root jump capacity.
+  The [current-target rectangle](research/2026-11-19-duality-regularisation/notes/challenge_current_target_positive_rectangle_source_matching.md)
+  records that source cancellation under explicit classical/weak premises.
+- **Sharper spatial noise, with a stated premise.** The [half-clock spatial-tail theorem](research/2026-11-19-duality-regularisation/notes/mollification_spatial_fibre_gap_mirror_tail.md)
+  gives an exact stable spatial tail under the inverse-Gramian weight.
+  Its improved classifier requires an actual spatial fibre gap; a general
+  native pair has not been silently replaced by a purely spatial pair.
 
-The two newer windows contribute **602 files**. All **296 research files unique to the original main** remain at their existing paths. The morning branch descends from the late branch; it does not supersede independent afternoon work. Historical active-window wording is preserved as provenance and does not authorize a continuation.
+**Remaining obligation:** obtain a strict comparison between the same
+observed coarse overlap and all history, source, frame and boundary costs.
+The [receiver-height gate](research/2026-11-19-duality-regularisation/notes/root_coarse_coherent_receiver_height_gate.md)
+states one exact criterion. The [small-lag diagnostic](research/2026-11-19-duality-regularisation/notes/mollification_exponential_history_small_lag_parameter_test.md)
+shows why the generic upper certificates do not close it merely by shrinking
+the lag. This limits those bounds; it is not a target counterexample.
 
-## Current mathematical position
+**Next executable step:** use the favorable weighted original source in the
+[current-target rectangle](research/2026-11-19-duality-regularisation/notes/challenge_current_target_positive_rectangle_source_matching.md)
+to seek a relative history/frame bound. The [future-clock coarse factorization](research/2026-11-19-duality-regularisation/notes/challenge_current_target_coarse_future_clock_factorization.md)
+removes an artificial rarity factor from the current-height budget, but
+does not yet make the absolute errors small relative to that component.
+Verify the complete classical-to-native passage with true exits and full tails.
 
-The established full-class small-order, near-order-two and small-contrast regimes remain in force; unrestricted intermediate orders remain open. Afternoon HAO/HBP/GHR/GMR strengthen occupation estimates within their stated coefficient or same-law remainder classes. SFI30 v3 and VHC30 v4 correct the saved-selector identity and give a scoped actual-future budget obstruction, without the two separated anchors required for a target counterexample.
+## Preserved earlier work
 
-Late RAP/LAP/CCB/CCR/UFP/CCF31 give compatible-source laws, original-curvature accounting, capping and conditional color retention. Actual exits, safe contacts, receipt times and same-law signed-current obligations remain explicit. Morning AFC/UFC32 and their switching, good-interval and full relative-square perturbation extensions give proper coefficient-class Hölder results. Their extra hypotheses are not removed.
+The [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md)
+and [preservation report](docs/research/integration-2026-11-19/README.md)
+locate the inherited restricted theorems and failed approaches. The current
+window also preserves source-paid Krylov bounds, delayed future-clock
+martingale transfer and sublinear Gaussian-amplitude Fisher estimates.
+No blanket full-phase adjoint density estimate is asserted.
 
-The morning RWO32 communication construction yields a lower source margin of order `T^P`, with `P=3+2sigma+min(d,sigma)`. The same-history upper bound `D_(alpha,j)(T) <= omega(T) T^P + native errors`, with `omega(T) -> 0`, is still unproved. Choose fixed small `T` before the inner `j` limit and then the outer `alpha` limit. Afternoon OM0 and clipped-field/row covariance, late PES15/CRV11, and the separate posterior-law occupation/causal-observer routes retain their own laws and hypotheses. [Exact scopes, source/audit pairs and reopening tests](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md).
-
-Written statuses such as CHECKED and NO_GAP_FOUND are version-specific research reviews, not formal verification. The integration preserves research records; it does not re-prove all notes or rerun experiments. Numerical outputs remain diagnostics within their recorded scope.
+[Summary](SUMMARY.md) · [Checkpoint](checkpoint.md) ·
+[Historical catalog](docs/research/catalog-2026-11-19-integrated/README.md).

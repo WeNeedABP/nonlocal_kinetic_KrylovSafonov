@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "observed_restart_utc": "2026-11-19 21:16:57 UTC",
+  "fixed_start_utc": "2026-11-19 14:59:36 UTC",
+  "fixed_deadline_utc": "2026-11-19 21:59:36 UTC",
+  "published_base_commit": "b55cc5e072ca6a21efb34e06cf4e329314cae0a0",
+  "published_base_tree": "5e06f25561945a354afd763014a0ccaa4bdfdc3f",
+  "scope": "Runtime recovery record, not a mathematical certificate",
+  "work_continued_during_interruption": "Original proofs, audits and exact GitHub blob preservation continued through the connector. The deadline was not extended.",
+  "recovery": "Complete published tree, exact new proof blobs, unchanged repository verifiers, catalogs, manifests and navigation rematerialized in a retained execution session.",
+  "unrecovered_redundant_unpublished_audit": {
+    "path": "research/2026-11-19-duality-regularisation/audits/root_audit_logarithmic_clock_feature_freezing.md",
+    "known_prior_local_sha": "22f971178c79d4316630da69b6b285b181b10e64",
+    "source_preserved_exactly": "7550048d9589a9076fed0208ce08f53d25b799b0",
+    "matching_independent_audit_preserved_exactly": "aa042de49ee2e576a0bf608cfbdf6e4816bd81f7"
+  },
+  "candidate_verification": "Run the original five preservation/index/integration/recovery gates against the candidate tree before its non-force branch update."
+}

@@ -1,0 +1,17 @@
+# Independent audit: fixed-family Gaussian amplitude spikes
+
+Date: 2026-11-19. Auditor: `/root/adjoint_duality`.
+
+Candidate: `../notes/mollification_gaussian_amplitude_band_spike_counterexamples.md`, frozen blob `34969583cbef43867c378adc178389e84dff8402`.
+
+**Verdict: NO_GAP_FOUND in the analytic counterexamples S1–S23.** The complete note was read and its exact integrals reconstructed. The numerical table is unnecessary for, and is not certified by, this analytic audit. The examples disprove the stated universal amplitude comparisons, not the kinetic target or an additional actual-history estimate.
+
+For the two-atom example, the posterior log odds under the rare component are exactly `-L+k+sqrt(2k)Z`, with `k=a²/(4t)`. Its spatial derivative is `a beta(1-beta)/(2t)`. These give `tF=k epsilon E[beta(1-beta)²]`. At k=L the Gaussian density change yields the prefactor `sqrt(L)/(2sqrt(pi))`; the remaining logistic integral is one half after substituting beta. The asymptotic constant and the lower bound by restriction to [-1,1] are correct. Since `beta²<=beta`, V is at most epsilon at every amplitude. The pointwise Fisher therefore exceeds even the entire available Brier-potential drop by an unbounded factor of order sqrt(L).
+
+The duplicated four-atom construction has exactly balanced colour masses. Revealing its block gives the displayed potential `1/2-epsilon+V_two`. The hidden-block variance is bounded by the threshold classifier error. At every amplitude up to `2t_L`, the nearest atom is distance3/2 from the threshold and the Gaussian variance is at most1/L, giving `exp(-9L/8)=o(epsilon)`. On the local interval around the rare first-block atom, the log odds lie in [-1/2,1/2], the posterior derivative is bounded below by cL, and the density is at least c epsilon sqrt(L). The other block is smaller by `O(exp(-8L))`, including the required derivative comparison. This proves both the O(epsilon) band debit and the c epsilon sqrt(L) Fisher lower bound.
+
+The fixed label-noise transform is affine in the posterior. Its Fisher and Brier-potential drop are both multiplied by `(1-2delta)²`; its posterior remains in the fixed interior interval. The heat chain rule for a homogeneous concave entropy is `E_eta'=int p(-eta'')(beta)|grad beta|²`. Shannon and Hellinger curvatures have the stated finite upper and lower bounds on that interval, so the mixed Brier/Shannon and Hellinger comparisons fail as claimed. The pure-label near-coincident-atom version follows by positive-time Gaussian convergence and preserves the compact local Fisher lower bound. It need not preserve a global posterior floor, and the note does not assert that it does.
+
+For the common-background affinity example, differentiating the heat equation gives `A'=(1/4)int sqrt(f0 f1)|grad log(f0/f1)|²`. Substitution of the rare Gaussian likelihood ratio gives S20 with its factor L epsilon/4. The integral in S21 is exactly `2/sqrt(1-epsilon)` after `y=exp(s)`. Its uniform integrable domination establishes the same asymptotic constant `1/(4sqrt(pi))`. The entire affinity increase is at most `1-sqrt(1-epsilon)<=epsilon`, so this is an independent direct counterexample.
+
+Gaussian preconvolution, effective-time recentering, and independent extra coordinates preserve the asserted failures. All source measures stay fixed during each amplitude comparison. The exact amplitude-integrated dissipation identity remains valid; only the proposed uniform recovery of prescribed-amplitude Fisher from a bounded amplitude drop is disproved.

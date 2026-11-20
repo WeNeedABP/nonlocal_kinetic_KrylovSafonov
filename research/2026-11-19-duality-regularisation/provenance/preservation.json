@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "date": "2026-11-19",
+  "scope": "Hash-specific historical navigation versions; original research, catalogs and historical manifests remain unchanged",
+  "archives": [
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-duality/README.md",
+      "source_commit": "e06c2ac8a80f0848d37235abcea25d49100bca60",
+      "git_blob_sha": "234400a394dc540d40c1cd73dce5f1e417803cf8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4075,
+      "reason": "Exact integrated-main navigation/tool version before the authorized duality research continuation"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-duality/SUMMARY.md",
+      "source_commit": "e06c2ac8a80f0848d37235abcea25d49100bca60",
+      "git_blob_sha": "4699b759e82986a45fffac9856c7965884ccf1f7",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6035,
+      "reason": "Exact integrated-main navigation/tool version before the authorized duality research continuation"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-before-duality/checkpoint.md",
+      "source_commit": "e06c2ac8a80f0848d37235abcea25d49100bca60",
+      "git_blob_sha": "1f30add79adb75cce2c1ce84f3341e0894aad372",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6033,
+      "reason": "Exact integrated-main navigation/tool version before the authorized duality research continuation"
+    },
+    {
+      "original_path": "tools/repository_layout.py",
+      "preserved_path": "docs/research/archive/2026-11-19-before-duality/tools/repository_layout.py",
+      "source_commit": "e06c2ac8a80f0848d37235abcea25d49100bca60",
+      "git_blob_sha": "eee7f0c71d5fdce3bb860cbfe10139b3c19ee23c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 24842,
+      "reason": "Exact integrated-main navigation/tool version before the authorized duality research continuation"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-one/README.md",
+      "source_commit": "f0961997949bb9dda96f571684bf03a46fcebff8",
+      "git_blob_sha": "0c9689e40c000b22d58ed24b21618d0d3df5919e",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3265,
+      "reason": "Exact first published duality milestone navigation before the next substantive research update"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-one/SUMMARY.md",
+      "source_commit": "f0961997949bb9dda96f571684bf03a46fcebff8",
+      "git_blob_sha": "4e30932166f6bfebb80d7c3e6100014c1fb17f69",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7467,
+      "reason": "Exact first published duality milestone navigation before the next substantive research update"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-one/checkpoint.md",
+      "source_commit": "f0961997949bb9dda96f571684bf03a46fcebff8",
+      "git_blob_sha": "3d39f2f972e2bb2172e8735a88011e30df9fe249",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5713,
+      "reason": "Exact first published duality milestone navigation before the next substantive research update"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-one/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "f0961997949bb9dda96f571684bf03a46fcebff8",
+      "git_blob_sha": "794700c33af5a63c7c920a070303f38e4903dc8a",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3337,
+      "reason": "Exact first published duality milestone navigation before the next substantive research update"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-one/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "f0961997949bb9dda96f571684bf03a46fcebff8",
+      "git_blob_sha": "00d16c40247f06ef026fa030bd90b85ab617c553",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4425,
+      "reason": "Exact first published duality milestone navigation before the next substantive research update"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-two/README.md",
+      "source_commit": "1621445263feae351fd02d9adc64a16a71757bb9",
+      "git_blob_sha": "8a23b8299edd54b3d1878de6e30b9fc22261f8dd",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 3691,
+      "reason": "Exact second published duality milestone navigation before the forecast-average actual-law result"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-two/SUMMARY.md",
+      "source_commit": "1621445263feae351fd02d9adc64a16a71757bb9",
+      "git_blob_sha": "98721a18beb25ff3d184a0ad3bf67b1edee442ef",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7414,
+      "reason": "Exact second published duality milestone navigation before the forecast-average actual-law result"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-two/checkpoint.md",
+      "source_commit": "1621445263feae351fd02d9adc64a16a71757bb9",
+      "git_blob_sha": "09942b7d065c390f014bd4da4d70b9bc19aba70d",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7709,
+      "reason": "Exact second published duality milestone navigation before the forecast-average actual-law result"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-two/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "1621445263feae351fd02d9adc64a16a71757bb9",
+      "git_blob_sha": "1a1129f96fdc8350c9b7e7e412cac353fda2e1a1",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4508,
+      "reason": "Exact second published duality milestone navigation before the forecast-average actual-law result"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-two/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "1621445263feae351fd02d9adc64a16a71757bb9",
+      "git_blob_sha": "f3f2729192925d8cda81f13a6826fc4f32364ea5",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10009,
+      "reason": "Exact second published duality milestone navigation before the forecast-average actual-law result"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-three/README.md",
+      "source_commit": "a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6",
+      "git_blob_sha": "edde0bcca6c9894e887758bd32804b78dc66cbed",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4213,
+      "reason": "Exact third published duality milestone navigation before density-weighted current-position and inverse-Gramian results"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-three/SUMMARY.md",
+      "source_commit": "a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6",
+      "git_blob_sha": "1a88d5fab52899dc356943e19b27f2ef125cfe3b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7452,
+      "reason": "Exact third published duality milestone navigation before density-weighted current-position and inverse-Gramian results"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-three/checkpoint.md",
+      "source_commit": "a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6",
+      "git_blob_sha": "961264cc31e0ca067b742732171937b46e0a4290",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10619,
+      "reason": "Exact third published duality milestone navigation before density-weighted current-position and inverse-Gramian results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-three/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6",
+      "git_blob_sha": "00233e750142c0002e9e176fbff8d8d8d0c505f8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5281,
+      "reason": "Exact third published duality milestone navigation before density-weighted current-position and inverse-Gramian results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-three/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "a94a5eaf3dbd5f85b652b04fef1a964026c5d0d6",
+      "git_blob_sha": "fed1a08975aeba6459e039b72a02754a186fd107",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 27834,
+      "reason": "Exact third published duality milestone navigation before density-weighted current-position and inverse-Gramian results"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-four/README.md",
+      "source_commit": "80237b359d834e39e104409ee699fb9034ac2376",
+      "git_blob_sha": "d05597781a630c5a0afc64c99ec7607f3799217b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4253,
+      "reason": "Exact fourth published duality milestone navigation before killed-cohort entropy and common-row focusing results"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-four/SUMMARY.md",
+      "source_commit": "80237b359d834e39e104409ee699fb9034ac2376",
+      "git_blob_sha": "47f83fb1bf6ee3e5be1d5da46c1d4e301cc24094",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7568,
+      "reason": "Exact fourth published duality milestone navigation before killed-cohort entropy and common-row focusing results"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-four/checkpoint.md",
+      "source_commit": "80237b359d834e39e104409ee699fb9034ac2376",
+      "git_blob_sha": "8a22f2e9484aa99d3832375ceddb6671ba88bd78",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 9877,
+      "reason": "Exact fourth published duality milestone navigation before killed-cohort entropy and common-row focusing results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-four/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "80237b359d834e39e104409ee699fb9034ac2376",
+      "git_blob_sha": "81996be3d437ca92926cd5c886f4fc2112d66084",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 5293,
+      "reason": "Exact fourth published duality milestone navigation before killed-cohort entropy and common-row focusing results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-four/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "80237b359d834e39e104409ee699fb9034ac2376",
+      "git_blob_sha": "4c3fa20992f4dbe598e8d71028055a39477f305f",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 44577,
+      "reason": "Exact fourth published duality milestone navigation before killed-cohort entropy and common-row focusing results"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-five/README.md",
+      "source_commit": "f8e599959f07fb68ef39932d18d2ee3de38cbabb",
+      "git_blob_sha": "80944d1c9479d072d99b710c73eaa11f5abc4609",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4504,
+      "reason": "Exact fifth published duality milestone navigation before the unsmoothed one-sided common law and sublinear source budget"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-five/SUMMARY.md",
+      "source_commit": "f8e599959f07fb68ef39932d18d2ee3de38cbabb",
+      "git_blob_sha": "294eaba416b3e4d36f9c071f9189ef1192c8e7a0",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7616,
+      "reason": "Exact fifth published duality milestone navigation before the unsmoothed one-sided common law and sublinear source budget"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-five/checkpoint.md",
+      "source_commit": "f8e599959f07fb68ef39932d18d2ee3de38cbabb",
+      "git_blob_sha": "01c8831922d2d9838465dcec57c028fe3b539098",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 11450,
+      "reason": "Exact fifth published duality milestone navigation before the unsmoothed one-sided common law and sublinear source budget"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-five/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "f8e599959f07fb68ef39932d18d2ee3de38cbabb",
+      "git_blob_sha": "40c8ef756a5092dab5d68b8bdf9fb6bda222bb50",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6276,
+      "reason": "Exact fifth published duality milestone navigation before the unsmoothed one-sided common law and sublinear source budget"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-five/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "f8e599959f07fb68ef39932d18d2ee3de38cbabb",
+      "git_blob_sha": "67ab6ddd0e28053f0254844b38b7c4716ee4af82",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 59822,
+      "reason": "Exact fifth published duality milestone navigation before the unsmoothed one-sided common law and sublinear source budget"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-six/README.md",
+      "source_commit": "a3a125846f189bd63bc3bb2d98255bbca44f75ac",
+      "git_blob_sha": "68220e75be33f99ad920ae5653a116a6036dbd57",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4704,
+      "reason": "Exact sixth published duality milestone navigation before the source-paid Krylov, exponential Doob and actual-clock remaining-risk estimates"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-six/SUMMARY.md",
+      "source_commit": "a3a125846f189bd63bc3bb2d98255bbca44f75ac",
+      "git_blob_sha": "2f60a6c757c6705c96097f89dd5c4741997e80fc",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7636,
+      "reason": "Exact sixth published duality milestone navigation before the source-paid Krylov, exponential Doob and actual-clock remaining-risk estimates"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-six/checkpoint.md",
+      "source_commit": "a3a125846f189bd63bc3bb2d98255bbca44f75ac",
+      "git_blob_sha": "e0e55b2ff19ce67bc1385a70353a0b36d99d598b",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 15620,
+      "reason": "Exact sixth published duality milestone navigation before the source-paid Krylov, exponential Doob and actual-clock remaining-risk estimates"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-six/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "a3a125846f189bd63bc3bb2d98255bbca44f75ac",
+      "git_blob_sha": "0060d81eea4d8535562ef06321382f9da9d4c28c",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 6357,
+      "reason": "Exact sixth published duality milestone navigation before the source-paid Krylov, exponential Doob and actual-clock remaining-risk estimates"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-six/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "a3a125846f189bd63bc3bb2d98255bbca44f75ac",
+      "git_blob_sha": "bba8126d02904cb926db67db7b67e6e80f4ad1c5",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 77748,
+      "reason": "Exact sixth published duality milestone navigation before the source-paid Krylov, exponential Doob and actual-clock remaining-risk estimates"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-seven/README.md",
+      "source_commit": "6645943edf6940049c3c4f32518c53ecdedf0e22",
+      "git_blob_sha": "329a94b7b6dc93e2ef730a312c16fef529842036",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4619,
+      "reason": "Exact seventh published navigation before receiver-relative sources and coherent characteristic bridge regularisation"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-seven/SUMMARY.md",
+      "source_commit": "6645943edf6940049c3c4f32518c53ecdedf0e22",
+      "git_blob_sha": "d3e76f379f16c1ad804c7b465f9d7db89321fa02",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7714,
+      "reason": "Exact seventh published navigation before receiver-relative sources and coherent characteristic bridge regularisation"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-seven/checkpoint.md",
+      "source_commit": "6645943edf6940049c3c4f32518c53ecdedf0e22",
+      "git_blob_sha": "67d2fd4afeed6e4532ef8b351eb58deed2cd77cf",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 19441,
+      "reason": "Exact seventh published navigation before receiver-relative sources and coherent characteristic bridge regularisation"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-seven/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "6645943edf6940049c3c4f32518c53ecdedf0e22",
+      "git_blob_sha": "a17f951473446ab0d43eb0180df49d3e9fba7650",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8226,
+      "reason": "Exact seventh published navigation before receiver-relative sources and coherent characteristic bridge regularisation"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-seven/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "6645943edf6940049c3c4f32518c53ecdedf0e22",
+      "git_blob_sha": "8701b211ae542de96ecd40c7d6cbe6ec7be3bd19",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 96357,
+      "reason": "Exact seventh published navigation before receiver-relative sources and coherent characteristic bridge regularisation"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-eight/README.md",
+      "source_commit": "b55cc5e072ca6a21efb34e06cf4e329314cae0a0",
+      "git_blob_sha": "651ec23dc9d81f177e4425c500c28c9ca9607223",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4527,
+      "reason": "Exact eighth-milestone navigation before the later clock and positive-matrix research results"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-eight/SUMMARY.md",
+      "source_commit": "b55cc5e072ca6a21efb34e06cf4e329314cae0a0",
+      "git_blob_sha": "6a09b9e3b4c1417cc2b145129ccc8422f933e638",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 7712,
+      "reason": "Exact eighth-milestone navigation before the later clock and positive-matrix research results"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-eight/checkpoint.md",
+      "source_commit": "b55cc5e072ca6a21efb34e06cf4e329314cae0a0",
+      "git_blob_sha": "b58cd46d22ff55f84dcfb053bfc52dc6f0d39d42",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 22534,
+      "reason": "Exact eighth-milestone navigation before the later clock and positive-matrix research results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-eight/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "b55cc5e072ca6a21efb34e06cf4e329314cae0a0",
+      "git_blob_sha": "02e08eaa56d4a1edc631092df00356a108dd71cc",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 12366,
+      "reason": "Exact eighth-milestone navigation before the later clock and positive-matrix research results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-eight/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "b55cc5e072ca6a21efb34e06cf4e329314cae0a0",
+      "git_blob_sha": "3900d9742cf97045d842d190e01477435d72e913",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 113570,
+      "reason": "Exact eighth-milestone navigation before the later clock and positive-matrix research results"
+    },
+    {
+      "original_path": "README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-nine/README.md",
+      "source_commit": "0971e4fb52c447ab1da9d336980f7f503f6a05e7",
+      "git_blob_sha": "00ca337d556561dc557d9737da7a0e76b5cd9683",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 4578,
+      "reason": "Exact ninth-milestone navigation before the final source/frame, spatial-tail and weighted-rectangle results"
+    },
+    {
+      "original_path": "SUMMARY.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-nine/SUMMARY.md",
+      "source_commit": "0971e4fb52c447ab1da9d336980f7f503f6a05e7",
+      "git_blob_sha": "b24ab205612ca432cce3e4cfc906a2a84412f3fd",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 8464,
+      "reason": "Exact ninth-milestone navigation before the final source/frame, spatial-tail and weighted-rectangle results"
+    },
+    {
+      "original_path": "checkpoint.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-nine/checkpoint.md",
+      "source_commit": "0971e4fb52c447ab1da9d336980f7f503f6a05e7",
+      "git_blob_sha": "d32168167bd8413e6f36dc32883e1bd8ae35ecf8",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 26115,
+      "reason": "Exact ninth-milestone navigation before the final source/frame, spatial-tail and weighted-rectangle results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/README.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-nine/research/2026-11-19-duality-regularisation/README.md",
+      "source_commit": "0971e4fb52c447ab1da9d336980f7f503f6a05e7",
+      "git_blob_sha": "bdb574d605cc36e027bc4f89d924727cf7ef7e23",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 12342,
+      "reason": "Exact ninth-milestone navigation before the final source/frame, spatial-tail and weighted-rectangle results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "preserved_path": "docs/research/archive/2026-11-19-duality-milestone-nine/research/2026-11-19-duality-regularisation/SOURCE_INDEX.md",
+      "source_commit": "0971e4fb52c447ab1da9d336980f7f503f6a05e7",
+      "git_blob_sha": "df7a7819a554d3877b14fefe1dcee91cb22ca092",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 122759,
+      "reason": "Exact ninth-milestone navigation before the final source/frame, spatial-tail and weighted-rectangle results"
+    },
+    {
+      "original_path": "research/2026-11-19-duality-regularisation/notes/challenge_positive_matrix_brier_risk_log_coercivity.md",
+      "preserved_path": "research/2026-11-19-duality-regularisation/versions/challenge_positive_matrix_brier_risk_log_coercivity_3c2c2d1.md",
+      "source_commit": "0971e4fb52c447ab1da9d336980f7f503f6a05e7",
+      "git_blob_sha": "3c2c2d115d14b0a7ea09f0dfe0fb458bf1744cd5",
+      "mode": "100644",
+      "object_type": "blob",
+      "size_bytes": 10237,
+      "reason": "Exact published positive matrix source before explicit inverse-amplitude carrier wording"
+    }
+  ]
+}

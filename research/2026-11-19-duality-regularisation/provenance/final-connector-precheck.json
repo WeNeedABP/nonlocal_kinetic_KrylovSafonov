@@ -1,0 +1,40 @@
+{
+  "checked_utc": "2026-11-19 21:56:59 UTC",
+  "base_commit": "0971e4fb52c447ab1da9d336980f7f503f6a05e7",
+  "base_tree": "c582c81579ff145d5dc4e37a18ebd37c5fce4035",
+  "base_blobs": 9633,
+  "expected_blobs": 9681,
+  "added": 48,
+  "changed": 7,
+  "deleted": 0,
+  "current_index_entries": 275,
+  "current_index_unique": 275,
+  "summary_entries": 7,
+  "preservation_records": 50,
+  "maintained_relative_links_checked": 106,
+  "exact_target_unchanged": true,
+  "all_candidate_content_hashes_match": true,
+  "unchanged_historical_and_unrelated_paths": true,
+  "errors": [],
+  "python_verification": "Five original gates passed on exact ninth milestone0971e4f. Final later bundle cannot rerun original Python after the execution server disconnected; these are independent connector/V8 checks, not that rerun.",
+  "verification_receipt_itself_included": true,
+  "agent_authored_tree_reconciliation": "All changed source objects in the four final agent trees are retained, including the additional fixed-geometry diagnostic and original agent archive pathname.",
+  "prepared_tree_readback": {
+    "tree": "8621d9ad17112d8784abd5167a594fd9c6e8f777",
+    "truncated": false,
+    "blobs": 9679,
+    "all_candidate_blobs_matched": true,
+    "subsequent_additions": 2
+  },
+  "original_verifiers_unchanged": true,
+  "historical_research_blobs_unchanged": 8374,
+  "closeout_clock_utc": "2026-11-19 21:59:36 UTC",
+  "fixed_deadline_utc": "2026-11-19 21:59:36 UTC",
+  "second_prepared_tree_readback": {
+    "tree": "7a7921458eaf3a88159f9905b17daf82b62a0675",
+    "blobs": 9681,
+    "truncated": false,
+    "mismatches": 0
+  },
+  "final_publication_check": "The final closeout metadata tree is read back in full and its commit parent and branch ref are checked before reporting publication. Original Python suite remains last run on0971e4f."
+}

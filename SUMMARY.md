@@ -1,8 +1,21 @@
-# Integrated research summary — 19 November 2026
+# Research summary — 19 November 2026, duality continuation
 
-**OPEN_TARGET.** The exact [target](docs/research/TARGET.md), full receiving tails, bounded classical-solution assumptions, Euclidean interior norm and fixed structural constants are unchanged. Increment evenness does not imply source–receiver symmetry. A refutation must defeat every positive exponent at one fixed tuple.
+**OPEN_TARGET; WINDOW_CLOSED.** The authorized seven-hour duality/kinetic-regularisation continuation ran from 14:59:36 to 21:59:36 UTC. Read the current [window overview](research/2026-11-19-duality-regularisation/README.md) and [source/review index](research/2026-11-19-duality-regularisation/SOURCE_INDEX.md) before the retained integration record below. Original root navigation is archived in this window's `provenance/`.
+
+**Inherited integration record.** The exact [target](docs/research/TARGET.md), full receiving tails, bounded classical-solution assumptions, Euclidean interior norm and fixed structural constants are unchanged. Increment evenness does not imply source–receiver symmetry. A refutation must defeat every positive exponent at one fixed tuple.
 
 Read the [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRONTIER.md) for the substantive synthesis and exact supporting proof/audit versions. The [integration report](docs/research/integration-2026-11-19/README.md) records the preservation and ancestry evidence. This current summary replaces an append-only root index whose historical repeated paths and backticked hashes no longer met the repository's current-summary verifier. Every original byte remains in the archives below; no historical claim or index entry is discarded.
+
+## Latest auxiliary progress
+
+The window proves positive original-matrix Brier/Fisher coercivity,
+width-independent native exponential-feature history bounds, and summable
+coherent replacement on the same mirror clock carrier. The signed rectangle
+has checked terminal-age monotonicity and a weighted native source budget.
+A nonlinear current-target frame/entrance estimate and a sharp conditional
+spatial-tail theorem provide concrete new interfaces. The strict
+source/coarse inequality remains open. Exact statements, changed versions
+and matching written reviews are in the current window index.
 
 ## Three independent records
 
@@ -12,7 +25,7 @@ Read the [integrated frontier](docs/research/integration-2026-11-19/RESEARCH_FRO
 | Late continuation | `58482afd6e5d44c392ac7366aed5ec78f7a97da8` | Full compatible-source laws, capping and original receivers, common-row conditional retention, physical-time and signed-current gaps |
 | Morning continuation | `393ad2a2350cc0a40926cce1cfc1db86b02f1de3` | Forecast coefficient classes, quantitative communication lower margin, unresolved same-history source upper bound, posterior-law and causal-observer routes |
 
-The afternoon and late windows are closed. Morning's latest recorded observation is 19 November 13:03:56 UTC (14:03:56 Europe/Zurich), with a commit at 13:05:54 UTC. No morning closeout is recorded. Its README and milestone wording lag the final available commit; those historical versions are kept unchanged. No timed mathematical work is authorized by this organizational checkpoint.
+The afternoon and late windows are closed. Morning's latest recorded observation is 19 November 13:03:56 UTC (14:03:56 Europe/Zurich), with a commit at 13:05:54 UTC. No morning closeout is recorded. Its README and milestone wording lag the final available commit; those historical versions are kept unchanged. Those historical records do not authorize a window; the new active window above is authorized by the current user launch.
 
 ## Claim and evidence discipline
 
@@ -63,3 +76,16 @@ SOURCE_HASH: 349d2ff4173fbb28c016c1c0823369718be70e39
 STATUS: INHERITED_INDEX
 SUMMARY: All-dimensional small-order full-class results and their original assumptions/reviews.
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Read exact sources and matching audits; unrestricted intermediate-order target remains open.
+
+FILE: research/2026-11-19-duality-regularisation/README.md
+SOURCE_HASH: 0d63f7570886e2bab5596bc4f646cb29cbef947f
+STATUS: CURRENT_RESEARCH_INDEX
+SUMMARY: Audited source-paid phase/spatial Krylov, receiver-relative log/power ledgers, contact cooling and coherent characteristic square-root current estimates; across-history transport, original-position communication and the exact target remain open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
+
+FILE: research/2026-11-19-duality-regularisation/SOURCE_INDEX.md
+SOURCE_HASH: 2ed307ce680241805c5543ed17095e771d71e28e
+STATUS: CURRENT_RESEARCH_INDEX
+SUMMARY: Audited source-paid phase/spatial Krylov, receiver-relative log/power ledgers, contact cooling and coherent characteristic square-root current estimates; across-history transport, original-position communication and the exact target remain open.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Remove the spatial observation scale through a paid Fisher/pressure estimate or close same-history native communication; exact source and audit versions govern.
+
