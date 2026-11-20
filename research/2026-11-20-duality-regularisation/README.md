@@ -1,66 +1,61 @@
-# 20 November 2026 — duality and kinetic regularisation
+# 20 November 2026: duality, native sources and kinetic regularisation
 
-**OPEN_TARGET; ACTIVE_WINDOW.** Fixed start **05:42:21 UTC**; fixed deadline **12:42:21 UTC** (06:42:21–13:42:21 CET). This is the newly authorized seven-hour launch, including orientation. Do not reset the deadline or stop at this checkpoint.
+**OPEN_TARGET; ACTIVE_WINDOW.** Fixed start **05:42:21 UTC**, deadline **12:42:21 UTC**. The complete problem is [../../docs/research/TARGET.md](../../docs/research/TARGET.md); the current exact checkpoint is [../../checkpoint.md](../../checkpoint.md). The seven-hour launch controls over inherited four-hour prose. No full proof or counterexample has been obtained.
 
-The exact target remains [../../docs/research/TARGET.md](../../docs/research/TARGET.md), blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`. Read [../../checkpoint.md](../../checkpoint.md) for the verbatim target and execution state. The current [SOURCE_INDEX.md](SOURCE_INDEX.md) maps exact source hashes to written independent reviews; a review applies only to its named version and scope.
+## 1. The new global dual object
 
-## Strongest complete chain
+[GOC34](notes/mollification_global_occupation_control_and_kinetic_costate.md) optimizes the actual observed quadratic overlap over separate cohort occupation/rate measures, subject to ONE linear full-height source constraint. Finite upper row and annulus, true source-box killing and the complete outside-annulus reference debt are fixed first. The feasible set is convex, an actual optimum is attained, and its scalar multiplier gives genuine dynamic optimality. This is stronger than a self-consistent optimization of a frozen current; its new law and source budget are proved afresh.
 
-1. **Original-kernel receiving flux and declared observation.** RFD/SFG give the explicit positive matrix flux, quantitative receiver derivatives and a positive finite tail. TDP factors a genuine constant stable interval from the prior TAF triangular observer and its dyadic increment. It supplies full-tail relative derivatives and shifts, including a valid positive-age L1 interpretation for every `0<sigma<2`.
-2. **Exact quadratic balance.** TQB retains the physical row, transport, all source/exit terms and time/age faces. DPW absorbs both small-flux covariance errors. The sharper **IFA34** uses componentwise positive-kernel bounds to pay the entire inner error without consuming any common stable action.
-3. **Native unweighted closure up to the current sign.** SWQ uses a shrinking age wedge, keeping positive initial overlap and a sloping upper face with no physical terminal face. HLC's *unweighted* height layer cake is finite under the actual own-height occupation bound. **UNW34** consequently permits `delta=0` and a fixed small split `kappa`, and forces a negative tested tail of fixed size on any native contradiction sequence.
-4. **Full-current formulation.** **FUC34** obtains `C_res(t,h)>=-C M(t,h)/h` and an absolute all-mark coefficient bound by `A_0+C M/h`. The exact unsplit triangular wedge therefore has a uniform native action/current budget and a fixed negative residual-current requirement. No split parameter is needed for this formulation.
-5. **A weaker actual source constraint.** PTS constructs a fresh law for the declared passive tail objective while retaining ODP's original pointwise drift equality. GOT replaces it by a one-sided mean constraint at each time. **GST34** further uses only one `(T-t)`-weighted constraint over all space-time. Its compact positive mild-map construction produces an actual common state-only law, and its one nonnegative global multiplier is an exact finite-stage dual variable.
-6. **Native resources on the new law.** **RPR34** proves the full raw-posterior jump-energy inequality by genuine forward Doob martingales and a partition/Fatou passage on the same finite-stage law. GST's occupation fidelity plus actual Markov data processing pays this energy on the earlier half-horizon. RSP gives original spatial purification. RPM gives genuine reverse-filtration maximal raw-posterior purity, with its essential-time/version scope.
-7. **Optional stronger source constraints.** TGS adds one global quadratic-drift inequality to restore original W square work. GBC instead adds one global untested transformed-height drift inequality to restore the full capped birth budget. These are separate reconstructed resources, not automatic consequences of GST.
-8. **Complete signed native tail transfer.** SFT uses the slower fine diagonal `m=sqrt(log L)`, `L=log(1/alpha)`, so native feature errors beat every fixed inverse-fine-age power. Finite receiver bands use QMT's nonlinear floor-free kernel lemma; the entire complementary stable tail is paid and then removed only in a numerical limiting bound. SFS freezes both genuine receiving features and their signed height source using the original full capped birth. GBC supplies precisely that birth and integrated feature fidelity on its own two-constraint law.
+With complete nonnegative heights F_i, original row k, `A_i=(partial_t+v.grad_x+L_k)F_i`, `chi=T_*-t`, actual first variations f_i and multiplier tau, the gauge `psi_i=v_i-tau chi F_i` satisfies the exact backward mild equation
 
-## The exact unresolved dual problem
+    (partial_t+v.grad_x+L_ell)psi_i
+      +(U-ell)/2 int_A (delta_w^2 psi_i)_+ nu(dw)
+      +f_i+tau chi A_i-tau F_i=0.
 
-On the fresh FULL-current GST law let `c` be the complete age-integrated paired passive current coefficient and
+Its true exterior value is `-tau chi F_i`, and its terminal value is zero. The original kinetic source is retained. [UCO34](notes/duality_union_control_optimum_and_same_test_value_gap.md) supplies an actual finite near-optimizer whose SAME tests and multiplier have an arbitrarily small value gap against all faster finite controls. Its positive-live-mass Taylor estimate uses an objective interval strictly before the resource endpoint; do not silently extend that particular estimate to a full endpoint objective.
 
-    b_M=(T-t)(1-2r_M) delta_w^2 W_j.
+## 2. A checked dual regularisation theorem
 
-With midpoint `m_c=(ell+U)/2`, radius `d_c=(U-ell)/2`, source allowance `d_alpha`, and the definitions in FUC, its exact optimal residual value is
+[CHR34](notes/mollification_costate_reference_curvature_and_hormander_rigidity.md) declares a sufficiently fine positive observer so that the native resource gives `J=O(alpha)` and `tau=O(alpha)`. Here alpha is the native contradiction parameter, not a newly established Hölder exponent. The complete receiving growth gives `|psi|+|g|<=C(1+|x|^beta+|v|^beta)` for `0<beta<min(1,sigma)`.
 
-    E_out + (m_c-lambda_b) C_A/2
-      + inf_(tau>=0) { tau(B_A/2+d_alpha)
-                       +(d_c/2) int |c-tau b_M| dM dt dnu }.
+The additive constant stable reference is legitimate because it tests the GLOBAL backward equation. It pays the positive curvature penalty P by its exact potential and true exit moment. Two independent finite reference jumps give compact Lebesgue source coverage, hence
 
-Here `E_out>=0` and `C_A>=0` are genuine common-channel actions. A strict lower bound contradicting the necessary negative native current remains unproved. In particular a small original curvature does not bound the multiplier, and the original material W tangent cannot be deleted.
+    (U-ell) int_K int_A (delta_w^2 psi)_+ nu <= C_K.
 
-BCR proves an exact bounded-ratio all-increment rigidity theorem. PFR gives an explicit deterministic fibre-flattening and Hörmander bound for a full globally parallel mode under its stated complete-fibre/nonambiguity conditions. The missing step is quantitative: a weighted near-parallel residual on a potentially concentrating native carrier does not automatically give those global conditions. A killed live source box is also not a whole velocity fibre.
+An expanding-control weak limit is concave in velocity. Two-sided sublinear growth makes it velocity independent, and the transport inequality makes it spatially independent. A common time function remains.
 
-## Laws and resources must not be mixed
+[KPC34](notes/mollification_global_dual_kinetic_potential_compactness.md), independently reviewed by root and the challenge agent, strengthens this to strong local spacetime L1 compactness. For a localized costate and every `gamma<min(sigma,1)`, it gives L1 velocity translation modulus `C|h|^gamma` and position modulus `C|h|^(gamma/(1+sigma))`. The proof retains the smoothed nonlocal cutoff commutator. Its near-lag costs are `epsilon`, `epsilon log(1/epsilon)`, and `epsilon^(1/sigma)` for sigma below, equal to, and above one. No regularity of the original rough row or generic phase-adjoint density has been assumed.
 
-| Actual construction | Resources proved on that law |
-|---|---|
-| ODP / PTS original drift equality | Native own heights, original W square work and the stated original transformed-source budgets |
-| GOT per-time mean constraint | Deterministic-time stopped mean own height; no individual height subsolution is inferred |
-| GST one space-time constraint | Own-height occupation and the integrated fine face; raw-posterior energy follows on a shorter horizon by RPR |
-| GST + TGS quadratic constraint | Weighted original W square work; plain work only before a longer resource horizon ends |
-| GST + GBC birth constraint | Full untested capped birth and integrated feature/cohort fidelity, sufficient for SFT/SFS |
+The primary kernel input is the autonomous constant isotropic case of Hou–Zhang, Theorem 1.1 and Remark 1.6; it is an existing heat-kernel theorem. The application to the full-source global costate, its reference budget and the exact cutoff ledger are the present results.
 
-No law optimized for one objective is declared to optimize a different age region, tail mask or full current.
+## 3. Actual source traces and the remaining time level
 
-## Important exclusions and prior attribution
+[TDM34](notes/duality_native_costate_translate_dilate_phase_modulus.md) translates and slightly dilates a controlled history, restores the lost stable baseline, and pays all real exit and cutoff terms. It gives a two-sided same-time phase modulus for the SAME union value, uniformly in its finite upper row. The original rough-source difference leaves an honest `O(tau)` floor.
 
-The triangular observer and its positive own-amplitude commutator are prior TAF/TSA results. Positive full/finitely truncated flux factorization already appeared in PMP. The new work includes the quantitative receiving regularity, dyadic overlap payment, native unweighted allocation, weaker actual source constraints and matched source transfers.
+[CTR34](notes/mollification_costate_compact_source_trace_from_phase_modulus.md) combines this with BV compactness of phase averages. At fixed native alpha and positive observer before the box limit, compact actual-source spacetime traces approach the phase-flat time function up to `O(tau)`. It does not give a prescribed initial-time trace or set that time function to zero. [CAT34](notes/mollification_costate_actual_collapse_and_one_sided_trace.md) and [CJE34](notes/mollification_costate_actual_jump_energy_and_receiving_capacity.md) give actual optimal-law collapse and source-relative receiving-velocity capacity in their attained finite-GOC scope.
 
-AVS/TIP exclude generic full-phase adjoint Lq, not the target Hölder theorem. The SDC same-mark coefficient example prevents a generic coefficient-square payment by scalar observed dissipation. Fixed velocity floors retain an unpaid kinetic commutator; raw Gaussian action cannot be transferred through spatial blur for free. The native normalized barrier source A survives the classical limit (HSP); only correctly tested transformed sources acquire their small parameter.
+[SHM34](notes/mollification_sharp_height_overlap_and_subcritical_multiplier.md) retains the exact minority-posterior price and quadratic correction `J<=L-L^2/T`. On its newly declared growing allowance it gives a strict subunit normalized multiplier. [THP34](notes/duality_two_state_height_price_and_common_costate_level.md) shows that this is compatible with a positive common value. [POC34](notes/root_positive_observer_height_price_calibration.md) repeats the calibration with a genuine positive convolution and its actual tests: both colours satisfy `f_i-tau F_i=theta^2-P`, with a real nonnegative phase-dependent P. Its actual-source defect can tend to zero while the time level remains. These are method calibrations, not native PDE counterexamples.
 
-Small-contrast regularity was already recorded in RESULTS.md; FUC is consistent with that theorem but it is not a new full-range result.
+[SCV34](notes/challenge_source_matched_contact_and_swap_value.md) keeps the full source/exit identity for any proposed operation. An improvement must reduce an actual Bellman-defect or exit cost. [NSW34](notes/duality_native_initial_swap_with_bounded_reference.md) now supplies the native initial swap with its full height price and bounded original-reference continuation at the same calendar time. This supports SCV's nonlinear value parabola and positive common-level calibration. A full-horizon nonlinear value multiplier is still not automatically the earlier-horizon UCO multiplier; read the explicit endpoint qualification.
 
-## Preservation and continuation
+## 4. The original native-current route remains a separate option
 
-Published, fully verified milestones on `research/2026-11-20-duality-regularisation`:
+[FUC34](notes/root_full_current_native_budget_and_scalar_dual.md) gives the all-mark triangular balance and uniform actual complete-coefficient budget. [GST34](notes/root_single_spacetime_own_height_constraint.md) constructs a law with one global mean own-height occupation constraint. [UNW34](notes/mollification_unweighted_native_wedge_and_current_budget.md) uses the finite native layer-cake bulk with an unweighted wedge and structural fixed flux split. The negative full-current/tail requirement is rigorous; its scalar-dual sign is not.
 
-- M1 `89860633e60c2891617499e117ee00c588f2279e`.
-- M2 `c7440cf08cfba2cd29731bd719be04a671bcb38b`.
-- M3 `f22192f4e6d37e32eb88fac9f4bcadb0e4b55493`.
-- M4 `02ea85ecebc54c554c0c2616e199220a2a5ece8f`.
-- M5 `c8308874ea7d3f87d2b7fd5f7ca26ce1593ef312`, tree `fb6bc186486b708cb095d2e59072d111e8929a9a`, at 09:19:07 UTC.
+[FHK34](notes/challenge_fixed_height_killing_and_fixed_age_dual.md) declares own-height stopping before selecting the law, pays the true sink, and localizes the negative current to a fixed positive age band. [FCM34](notes/duality_fixed_core_small_multiplier_bound.md) excludes a rescaled multiplier tending to zero. [FJR34](notes/mollification_finite_jump_native_curvature_lower_bound.md) excludes diverging rescaled multipliers: a finite change of original jump intensity and two common finite jumps contradict fixed-core separation if original absolute curvature divided by alpha tends to zero. Its constants depend on the fixed auxiliary upper row; it is not uniform as that row tends to infinity.
 
-Each publication used the complete untruncated remote tree, all six repository gates, exact target preservation, unchanged unrelated leaves, ancestry verification and a no-force compare-and-swap ref update. Published navigation and revised proof bytes are preserved in provenance/versions. The local workspace is a selective exact materialization, not a full git checkout.
+[BHK34](notes/challenge_birth_only_fixed_height_killing.md) and [WBC34](notes/challenge_weighted_birth_single_source_resources.md) reduce the fixed-core occupation/birth/sink resources to ONE weighted full-birth constraint. The full cap secant pays a true high overshoot. All allowances retain their real prices.
 
-Continue substantive mathematics until the fixed deadline or a real execution boundary. The next action is the original-source term in FUC's one-number dual, or the quantitative weighted-to-fibre step required by PFR. Do not report a complete theorem from these auxiliary reductions.
+[OHC34](notes/challenge_full_age_occupation_contact_without_height_killing.md) removes hard height killing using the full occupation source and coercive phase field. [DCC34](notes/challenge_separate_cohort_full_height_contact_and_markovization.md) permits separate cohort rows and proves exact finite-history Markovization per cohort. [KVC34](notes/challenge_killed_velocity_phase_test_time_compactness.md), [JOC34](notes/challenge_actual_jump_occupation_compactness_and_contact.md) and [OCC34](notes/duality_completed_operational_clock_and_entropy_secant.md) retain actual jump activity, phase-test time compactness and the nonlinear entropy/current through possible fast population bursts. The completed clock retains the full receiving-height price. None proves global receiving contact or the desired sign.
+
+## 5. Resource compatibility and parked shortcuts
+
+Different optimized laws cannot exchange their estimates. GOC/UCO's global overlap optimizer does not inherit FHC/NCB's additional current constraints. Separate-cohort controls do not automatically retain common-state-row raw-posterior identities. A fixed-U FJR bound cannot be used uniformly in the large-U contact limit. Strong Lebesgue convergence alone is not convergence against a changing concentrated source. A one-centre midpoint contact is not a global affine contact; naive velocity convexification fails even for a smooth constant-row source-zero field.
+
+The original source term surviving the classical limit is real. The full native receiving tails, caps and true exits are retained in every stated source balance. Generic full-phase adjoint Lq was already excluded by AVS/TIP. The local kinetic Aleksandrov papers do not cover the unrestricted nonlocal rows. Earlier triangular observers, small-contrast regularity and previously failed velocity-floor/coefficient-square routes remain prior work, not new resolutions.
+
+## 6. Exact next action and preservation
+
+Attack the original source/contact comparison with the common time level retained. In the global route, prove a quantitative source-matched finite entropy/contact inequality that controls the nonnegative Bellman defect on a sufficiently covering carrier. Keep the sender defect divided by its time increment, the SAME observation family, and the actual original-row prefix. In the fixed-row route, decide the scalar-current sign in the finite positive rescaled multiplier interval. Neither task is solved by phase flattening alone.
+
+Read [SOURCE_INDEX.md](SOURCE_INDEX.md) for exact current hashes and version-specific written reviews. Such reviews are independent mathematical checks, not formal proof certificates. Published/reviewed predecessor bytes remain under versions/provenance. Milestone 6 is verified at `20b227c8f11b72c24bc563d7fa90583aafb02013`, tree `5770d5a257e448702737acc13ccd9b4000b4f4da`, with all six repository gates and historical ancestries checked. Its receipts and exact navigation snapshot are preserved. Continue until the fixed deadline.
