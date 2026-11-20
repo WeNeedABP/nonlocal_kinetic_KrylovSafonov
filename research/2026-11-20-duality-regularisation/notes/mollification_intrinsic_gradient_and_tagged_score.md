@@ -1,7 +1,10 @@
 # Intrinsic coefficient derivatives and a tagged Gaussian score bound
 
 Date: 20 November 2026. Author: `/root/kinetic_mollification`.
-Identifier: **IGS34**.
+Identifier: **IGS34**, version 2. The exact first version is preserved at
+`versions/mollification_intrinsic_gradient_and_tagged_score_633fe73.md`,
+blob **633fe73f26857bf7469359df6eb11ee27b335b1b**. This version retains
+the reviewer-identified delta and coercivity constants in I6.
 Status: exact extension of WIP34 and an actual first-variation Gaussian
 moment estimate. The coefficient baseline and the signed incoming
 posterior are still retained.
@@ -63,10 +66,17 @@ the actual feature
 has both ORIGINAL physical mark faces, an observed original-source
 reserve, and the additional ACTUAL posterior-weighted reserve
 
-    epsilon q/(q+c0) sum_i int Ttilde_i(y)
-       E[gtilde_i (||grad J||^2+||J-I||^2/(1-s)+|b|^2)
+    delta epsilon q/(q+c0) sum_i int Ttilde_i(y)
+       E[gtilde_i (||grad J||^2
+                   +(c-2Lambda_J)||J-I||^2/(1-s)+c|b|^2)
                                            K_observer(y-V_s)]dy.
                                                                (I6)
+
+Here delta is the fixed source-retention parameter of WIP P9--11.
+Equivalently I6 is at least `c_intr delta epsilon` times the same
+weighted sum with all three coefficients one, where
+`c_intr=min(1,c-2Lambda_J,c)>0`. These constants are retained in any
+use that attempts to absorb a signed coefficient term.
 
 The added adverse term still has scalar weight
 `epsilon Q c0/(q+c0)^2`; WIP's bounded-multiplicity physical Gaussian
