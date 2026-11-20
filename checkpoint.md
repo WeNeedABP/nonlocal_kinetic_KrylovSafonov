@@ -2,14 +2,14 @@
 
 ## Status and fixed timing
 
-**OPEN_TARGET; ACTIVE_WINDOW.** The exact unrestricted theorem is neither proved nor refuted. This is an intermediate checkpoint; continue the authorized work.
+**OPEN_TARGET; WINDOW_ENDED.** The exact unrestricted theorem is neither proved nor refuted. The newly authorized seven-hour window reached its fixed deadline. This is the final research checkpoint for this run.
 
 - Window start: **2026-11-20 05:42:21 UTC** (06:42:21 CET).
 - Fixed deadline: **2026-11-20 12:42:21 UTC** (13:42:21 CET).
-- Last observed clock for this checkpoint: **2026-11-20 12:25:46 UTC**.
-- Measured elapsed: **6 hours 43 minutes 25 seconds**; remaining **16 minutes 35 seconds**.
+- Last observed clock for this checkpoint: **2026-11-20 12:42:22 UTC**.
+- Measured elapsed at the observed closing boundary: **7 hours 0 minutes 1 second**. The fixed authorized interval was seven hours.
 - The new explicit seven-hour launch controls over inherited four-hour prose. Never reset this deadline on resumption.
-- No actual platform boundary has been reached. A publication or progress message is not a stopping reason.
+- Actual boundary reason: expiration of the fixed authorized research window. Final publication and verification are closeout actions after this recorded research boundary; no background continuation is claimed.
 
 ## Exact target and access
 
@@ -23,14 +23,14 @@ Applicable AGENTS.md and the complete mathematical_research_goal.md were read at
 
 ## Latest fully verified publication
 
-Milestone 7 is published and fully verified:
+The pre-close milestone 8 is published and fully verified:
 
-- Commit `842f44aa2425a18453c7e62c7aad85ad4df21e72`, tree `a17538ce7ec603af76d8cb73822093a6e7ee060e`.
-- Parent `20b227c8f11b72c24bc563d7fa90583aafb02013`; commit time **2026-11-20 12:12:37 UTC**.
-- 113 task-owned changed files; 10,084 leaves; 10,346 untruncated tree entries; 9,971 prior leaves unchanged.
-- Six repository gates, exact target, remote hashes and preserved unrelated leaves, expected-head no-force ref update, six historical ancestries and complete integration verified.
+- Commit `17127a83124bc4ca0cbe6652a54448ff14afee82`, tree `f7ec0b9c79f44cb5ab5dc9539bc30e9b3a0ae33f`.
+- Parent `842f44aa2425a18453c7e62c7aad85ad4df21e72`; commit time **2026-11-20 12:27:42 UTC**.
+- 34 task-owned changed files; 10,113 leaves; 10,378 untruncated tree entries; 10,079 prior leaves unchanged.
+- Six repository gates, exact target, remote hashes/preserved unrelated leaves, expected-head no-force ref update, all six historical-tip ancestries and complete integration verified.
 
-Its exact verification and ancestry receipts plus all five navigation files are preserved under this window's provenance directory. Subsequent publication receipts identify this follow-up without an invented self-referential hash.
+Its exact receipts and five navigation files are preserved under this window's provenance directory. This final checkpoint and the last reviewed proofs are published in the enclosing closeout commit. The run handoff reports the exact resulting hash and final ref/tree verification; no self-referential hash is invented here.
 
 ## Strongest new supported result: global dual regularisation
 
@@ -94,6 +94,23 @@ For `h=alpha^(1/4)` this is `O(alpha^(3/4))+Delta`, below `theta^2` when `kappa>
 
 [AHD34](research/2026-11-20-duality-regularisation/notes/mollification_absolute_height_activity_dual_and_reference_obstruction.md) records the alternative full absolute-height-activity constraint. Its exact bound `|C(q)|<=T(1+Lambda/ell) A_act(q)` forces bounded source allowance if activity is bounded. Its new multiplier leaves an unbounded negative baseline activity source in the costate equation. The previous constant-reference compactness theorem cannot be reused until that reference potential is paid on the new law.
 
+## Final original-source and envelope refinements
+
+[SJE34](research/2026-11-20-duality-regularisation/notes/duality_squared_source_energy_finite_jump_comparison_limit.md) uses `G_i=exp(-alpha F_i/2)` on the frozen NMP tags. Concave exponential remainder pays the complete original jump energy; the convex exponential chain pays total drift, both `O(alpha)`. A nonnegative height supermartingale directly transfers bounded-feature constancy through each fixed finite change of jump intensity. That gives `alpha F` small, not a structural fixed-height bound.
+
+[CMF34](research/2026-11-20-duality-regularisation/notes/duality_common_bounded_majority_feature_on_original_prefix.md) removes the two-feature compatibility issue: `g=G_0/(G_0+G_1)` is ONE bounded state field on both original cohorts. Their complementary product is smooth on compacts; choosing receiving radius `alpha^(-1/sigma)` before the classical stage gives full `O_R(alpha)` jump energy and drift, with every receiver and true exit retained. On the respective cohorts it approaches the distinct constants `logistic(1/2)` and `logistic(-1/2)`. SCT yields the same-feature signed-current bound `O_R(sqrt(alpha))` and kinetic translation orders `sigma/2` and `sigma/[2(1+sigma)]`. The complete coefficient residual `g(k-ell)` remains of structural size; these are not original adjoint-density estimates.
+
+The final two-jump probe [MJT34](research/2026-11-20-duality-regularisation/notes/challenge_majority_two_jump_transfer_obligation.md) and SJE locate the failed transfer precisely. At a fixed retained small-mark radius epsilon, likelihood transfer is legitimate, but testing the merely close comparison/reference phases against the changing native field costs `epsilon^(c_sigma alpha)`. Making that small by the native modulus drives the available likelihood estimate beyond the proved source budget. No theorem that all couplings fail is asserted. The next action is a matched receiving/transport estimate paying that substitution or the original coloured-row residual, with the same time and full phase observation.
+
+[AHD34](research/2026-11-20-duality-regularisation/notes/mollification_absolute_height_activity_dual_and_reference_obstruction.md) now includes exact rough-reference compensation and the paired-height test. The conversion back to the additive reference leaves a nonnegative wrong-sign curvature term. Even an ideal phase-constant `F_0+F_1` leaves a signed contrast current in `psi_0-psi_1`; absolute activity prices add. The common-row restriction would require a new feasible-law/convexity argument.
+
+[JPE34](research/2026-11-20-duality-regularisation/notes/mollification_joint_phase_envelope_final_check.md) rereads the earlier JPF/ACI/CTB attempts. The affine transport cancellation was already known. The transported quadratic costs `C M[T/R_v^sigma+T^(1+sigma)/R_x^sigma]`. A new global sandwich `q-M<=Gamma<=q` gives the individual contact bound `|Q_t^(1/2)(z_i-z)|<=2 sqrt(2M)`. Thus a fixed globally bounded extension and fixed quadratic keep EVERY contact in a fixed ellipsoid, independently of its barycentric weight. Legal bounded original sources then remain bounded after barycentric transfer. The actual contact/normal-image, boundary and oscillation-recovery estimates remain open.
+
+
+[ACH34](research/2026-11-20-duality-regularisation/notes/mollification_actual_source_contact_height_transfer.md), the final source-to-contact refinement, uses the EXACT identity `1-U(z)=sum theta_i[1-G(z_i)]+(1/2)sum theta_i|Q_t^(1/2)(z_i-z)|^2`. Actual original-source own-height pays both contact loss and quadratic displacement by `O(alpha)`. With fixed positive Q and JPE's individual contact localization, the lifted genuine-contact law has structural own-height `O(1)`. It is an actual source-to-contact resource, not a contact-volume or receiving-law theorem. The exponential field also has the correct forward subsolution sign after explicit time reversal. A Q-dependent physical displacement bound must retain its smallest eigenvalue; taking Q small to reduce the collision price does not give uniformly small physical displacement for free.
+
+The final [scale ledger](research/2026-11-20-duality-regularisation/notes/root_contact_regularisation_scale_ledger.md) distinguishes the original O(alpha) source deficit from a subsequently propagated `alpha+q^(sigma/2)` bound. Dividing the latter by alpha or q carries its real height/displacement price. A concrete unproved next lemma is to extend JPF's smooth-face comparison at each finite classical stage: use the common-translation contact representation to obtain local phase semiconvexity, combine it with `D^2 U<=Q` for C1,1 control, then justify the almost-everywhere time/Danskin identity and the full-tail inequality. This remains a proposed next action, not a result of this run.
+
 ## What remains, precisely
 
 The theorem is still open. The strongest global costate regularisation does not establish a zero dual value. Its limiting balance can have BOTH a nonzero time-only gauge and a phase-dependent nonnegative Bellman penalty defect.
@@ -118,7 +135,7 @@ Generic full-phase adjoint Lq remains excluded by AVS/TIP. Midpoint source conta
 
 Keep all mathematical work, exact source checks and audits under research/2026-11-20-duality-regularisation. Preserve published/reviewed bytes before edits. Maintain README, SUMMARY, checkpoint and SOURCE_INDEX without erasing supporting arguments. Use the complete remote tree as publication base, preserve unrelated leaves, run all six gates, verify unchanged target and historical ancestry, create ordinary commits and update the research ref with expected_sha and force=false.
 
-Continue mathematical work until **12:42:21 UTC** or an actual earlier platform boundary. At the boundary close the checkpoint truthfully, publish the remaining task-owned work, verify it, and report outcome, exact remaining obligation, next action, measured time and commit/push state. A progress report is not completion.
+The authorized research window has ended at its fixed deadline. The exact target, all supporting notes, independently scoped reviews, failed probes and predecessor bytes are preserved. Final closeout publishes the complete remaining task-owned tree, verifies it, and reports its exact commit/ref state. A future launch should begin with CMF/SJE's matched receiving/current obligation and OPE/HAC's same-time full-phase lower-gain obligation; do not restart a generic adjoint-Lq or phase-flatness-only approach.
 
 <TARGET_PROBLEM_BEGIN>
 

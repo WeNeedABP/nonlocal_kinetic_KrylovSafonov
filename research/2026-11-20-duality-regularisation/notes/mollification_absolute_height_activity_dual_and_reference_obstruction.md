@@ -166,3 +166,115 @@ way to control the added A_F potential, or a regularization
 argument on its genuinely paid q_min carrier. The original
 unrestricted theorem and the existing original-prefix gain
 obligation remain unresolved by this finite variant.
+
+## 4. Exact rough-reference compensation and its remaining signed commutator
+
+For precision, the preceding rough-reference option can be
+carried one step further without changing laws silently. Its
+relative Bellman slack P_rel is nonnegative, and
+
+    (Y+L_qmin)psi+g-eta A_qmin+P_rel=0,
+    A_qmin=(1/2)int q_min|delta^2 F|nu<=U_0 A_F/2.
+
+Choose c>=2U_0/lambda and put Phi=psi+c eta F. The actual
+strict drift A2 then gives
+
+    (Y+L_qmin)Phi+g-c eta A_i+P_rel<=0.              (A8)
+
+At a finite reference annulus retain the already declared
+c eta times its omitted-curvature debt on the right. Thus
+there really is a compensated supersolution on the PAID rough
+reference carrier. Its source g-c eta A_i has the old sublinear
+growth when eta/alpha is bounded. This is not the additive
+reference equation required by KPC.
+
+The conversion to ell has the exact remaining commutator
+
+    (L_ell-L_qmin)Phi
+       =-(U_0-ell)/2 int_(delta^2 F<0) delta^2 Phi nu. (A9)
+
+For the finite-annulus reference, restrict the integral to that
+annulus. The activity resource controls delta^2 F on q_min's
+occupation; it does not control A9 on Lebesgue sources. Moreover,
+even if the fast-control contact constraint
+delta^2 psi<=eta|delta^2 F| has been obtained, then on this
+negative-F branch
+
+    delta^2 Phi<=-(c-1)eta|delta^2 F|<=0.
+
+Consequently A9 is NONNEGATIVE, the wrong sign for dropping it
+in KPC's negative-source/positive-penalty equation. Its magnitude
+also contains the unbounded negative curvature of psi. This
+explicitly locates the signed source/commutator left by the
+otherwise valid compensation A8.
+
+Version provenance for this last subsection: exact v2
+**bcbfd8b917d143b6fb9406cc364c1f822552d8f5**, independently
+audited at **af5f811d47847bc5f2e3507b4d7af87f2a7de5bf**, is
+preserved in `versions/mollification_absolute_height_activity_bcbfd8b.md`.
+The subsection is a new explicit refinement, not part of that
+earlier audit's byte version.
+
+## 5. The ideal complementary pair still has an unpaid contrast current
+
+The most favorable algebraic case already identifies the issue.
+Suppose F_0+F_1=S(t) is exactly phase constant. Write
+
+    c_w=delta_w^2 F_0=-delta_w^2 F_1,
+    Delta_q=U_0-ell,       q_bar=(ell+U_0)/2.
+
+Choose the two strict endpoint references with opposite signs.
+At c_w=0, choose both rows equal to q_bar; this harmless tie
+choice changes neither height drift nor activity. Then exactly
+
+    q_0+q_1=2 q_bar,
+    q_0-q_1=-Delta_q sign(c_w).
+
+Set u=psi_0+psi_1 and d_psi=psi_0-psi_1. Summing the two
+ROUGH-reference equations preceding A8 gives
+
+    (Y+L_qbar)u+g_0+g_1-eta q_bar A_(F_0)+P_rel,0+P_rel,1
+        -(Delta_q/4)int sign(c_w)delta_w^2 d_psi nu=0. (A10)
+
+Indeed L_q0 psi_0+L_q1 psi_1 equals L_qbar u plus
+(1/4)int(q_0-q_1)delta^2 d_psi nu. Meanwhile the two activity
+prices ADD to eta q_bar int|c_w|nu. Signed cancellation of
+delta^2(F_0+F_1) does not cancel their absolute values.
+
+Adding a multiple of eta(F_0+F_1) to u has no velocity curvature.
+Writing the separate compensated potentials changes their
+difference by a multiple of eta(F_0-F_1), but A10 still contains
+the unknown signed curvature of psi_0-psi_1. The individual
+fast-contact bounds delta^2 psi_i<=eta|c_w| give no two-sided
+bound for that difference: one increment may be arbitrarily
+negative while the other is zero, in either order. This is an
+algebraic limitation of the bounds, not an asserted native
+counterexample.
+
+For the actual quadratic tests,
+
+    T_0+T_1=1-2pi(1-pi),    T_0-T_1=2pi-1.
+
+After common backprojection these determine the reward sum and
+difference. They do not supply an identity between the backward
+value difference and F_0-F_1, so they do not price the contrast
+current in A10. Literal native S has structural curvature/source
+corrections, which have to be retained as additional terms; the
+unpaid term is already present in the ideal case.
+
+Requiring the two rows to be common would remove that contrast,
+but it is not an innocuous change. In the ideal case a common
+row cannot strictly decrease BOTH complementary full heights
+at every source: their source differences sum to zero, while
+both proposed strict curvature debits would be negative. In
+the occupation program the common-row condition is also the
+nonlinear relation m_0/mu_0=m_1/mu_1; the earlier product-set
+convexity and independent-cohort dynamic optimization no longer
+apply automatically. Thus no common-row cancellation is claimed
+without a new feasible-law and convexity argument.
+
+Version provenance: exact v3
+**ff58b11b5bcca627b5556369e45a9f5127629895**, with Section 4
+delta audit **cfdb928f847bdc5f662e6a19cf1c334c65e91723**, is
+preserved in `versions/mollification_absolute_height_activity_ff58b11.md`.
+Section 5 is a new explicit paired test beyond that audit.

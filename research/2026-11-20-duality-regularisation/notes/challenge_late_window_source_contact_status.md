@@ -1,6 +1,6 @@
 # Late-window native source/contact status
 
-Date: 20 November 2026, updated 12:19 UTC. Author: `/root/native_challenge`.
+Date: 20 November 2026, updated 12:33 UTC. Author: `/root/native_challenge`.
 This is a resumable agent status, not the end of the authorized window.
 The fixed window remains 05:42:21--12:42:21 UTC. The authoritative
 Hölder target in `docs/research/TARGET.md` remains **OPEN**.
@@ -54,11 +54,51 @@ time-averaged excess entropy is bounded by
 
     C_eta[tau/h+tau h(d+1)+tau+Delta].
 
-With h=d^(-1/2), d=alpha^(-kappa), kappa>2/3 and a sufficiently small
-same-test gap, this is o(alpha^2 d^2), below the common dual level.
-The proof uses actual backward slack, the uniform surviving O(tau)
-source trace, full prefix exits, and exact smooth-time height cancellation.
-It proves an upper bound, not the physical entropy-gain lower bound.
+HAC sharpens this by retaining the full actual height occupation rather
+than bounding it only by its total mass. SHS and the pointwise minority
+barrier give
+
+    alpha int_0^T |H(t)-d/T|dt <= C sqrt(alpha).
+
+The constant d/T annihilates the exact smooth time-shift integral.
+Consequently OPE's bound improves to
+
+    C_eta[alpha/h+h sqrt(alpha)+alpha+Delta].
+
+Choosing h=alpha^(1/4) gives O(alpha^(3/4))+Delta, below the common
+level alpha^2 d^2 when kappa>5/8. The proof uses actual backward slack,
+the uniform surviving O(tau) source trace, full prefix exits, and the
+calibrated full-height time cancellation. It is an upper bound, not the
+missing same-time full-phase entropy-gain lower bound. More generally
+HAC records compatible h choices for a hypothetical lower gain
+c(alpha d)h^m with finite m; it does not prove that gain.
+
+NMP also extracts genuine nonnegative PHYSICAL majority cohorts from
+the actual calibrated senders. Their own-height budget is structural,
+their fine observed ambiguity is O(alpha), and the same estimates
+persist on bounded-original-row prefixes with the tag frozen at restart.
+This is not a signed relabelling of the old entropy excess.
+
+The final SJE probe proves a further source-paid estimate: the bounded
+feature G=exp(-alpha F/2) has full original jump energy and convex birth
+O(alpha). Its exact signed carre current therefore has L2-time/L1-phase
+norm O(sqrt(alpha)) and kinetic translation orders sigma/2 in velocity
+and sigma/[2(1+sigma)] in position. A fixed finite jump-law change
+preserves feature constancy, using either this energy or the sharper
+nonnegative-height supermartingale bound. The complete coefficient row
+residual G(k-ell) remains, as does the substitution from the actual
+perturbed phase to the common pure two-jump reference phase. MJT gives
+an exact single-label calibration showing why structural height and
+small raw square activity alone do not supply FJR's different vanishing
+normalized absolute-curvature resource.
+
+The alternative AHD program has a feasible uniform absolute-height
+activity budget, which itself bounds the full source price. Its paid
+rough reference can be compensated exactly, but conversion to the
+constant additive reference leaves a nonnegative commutator with the
+wrong sign for KPC. Even ideal complementary heights retain an unpaid
+contrast current between the two backward values. These are exact
+remaining terms, not target counterexamples.
 
 ## Exact source/audit map for the latest chain
 
@@ -82,6 +122,12 @@ All paths below are relative to this research directory.
 | UJT same-actual-carrier union energy | `ac5e9ed1f65ff7e9b55c7dbab424bbd80202a639` | `90ead8f85fed449b35bf296d432b74204a297af5` |
 | FEC original-prefix contact entropy | `95763b4ee3fc4e036cdf444bd51c67600a77b120` | `8a919180838798535016636f36342a4ee6cde456` |
 | OPE matched-union original-prefix entropy | `4203c1cd4fdad49c601ca9c97866974e2b79ced2` | `5a4c69ca2d6962ea32a89126db918b45a5c55fa4` |
+| HAC calibrated full-height time cancellation | `a0b495d2af8a98c2cc487eaa21d068b4c97f3222` | `7cb2a0ef6ccddcf816b9674187f380c11cbdfa17` |
+| NMP physical majority purification | `75902ae8b2e1f86589aef94864a9748420ce5ddd` | `ac95069eaac3e9530b14122ff6c8742c16ed88ac` |
+| OPJ original-prefix / one-jump observation distinction | `eaadfffa95acb776cd93e1bfa8fe92354ef3ce4d` | `30b40b95effa5bbbf97979e36c0ee5c4e23d2d65` |
+| MJT majority / two-jump source obligation | `4915f15833cd42ba347c98474147aca155b9f0ae` | `a247bcd4a2c0d461e0b54ccb4728ca9e07a03aa0` |
+| SJE bounded native energy / finite jump comparison / kinetic current | `035e939159c15f5bb1ca0fa87d293f613691659d` | full predecessor `a429a1a0bdc325a19e54b3a86d326fe7a67b3dfd` plus exact delta `a442d5f3c31f5980a722b774b3739aafad492581` |
+| AHD absolute activity / compensated rough reference / pair contrast | `2391ef088c5a4c9b2dc55b623b58c496d1a59ef8` | full v2 `af5f811d47847bc5f2e3507b4d7af87f2a7de5bf`, Section 4 delta `cfdb928f847bdc5f662e6a19cf1c334c65e91723`, Section 5 delta `4d9aea5b924bed234474726f7c6e1f635b5639d9` |
 
 The old SCV **7354e44549f539a580a7642c342a5f7930dd857a** is preserved
 verbatim at `versions/challenge_source_matched_contact_and_swap_value_7354e445.md`.
@@ -101,12 +147,23 @@ gain that exceeds its retained common-level and source prices.
 FEC remains an exact conditional contact interface, but OPE now avoids
 its separate global-majorant premise by comparing the actual finite
 backward equation to an ORIGINAL-row prefix, with its same-test gap paid.
-The next executable action is therefore more precise: prove a positive
-lower entropy/communication gain for the exact original-prefix quantity
-on OPE's left side, at h=d^(-1/2), strong enough to contradict its
-o(alpha^2 d^2) upper bound. The future observation must remain the SAME
-full-phase observation; neither time erasure nor a spatial-only observer
-is an automatic substitute. Full receiving and true exit terms remain.
+The next executable action is therefore precise: prove a positive lower
+entropy/communication gain for the exact original-prefix quantity on
+OPE's left side, with h chosen against HAC's improved upper bound. The
+future observation must remain the SAME full-phase observation; neither
+time erasure nor a spatial-only observer is an automatic substitute.
+OPJ verifies the direction of both information losses. A fixed or slowly
+shrinking h and a genuine minority-independent increment gain are not
+excluded merely by the former choice h=d^(-1/2).
+
+For the two-jump version, SJE supplies the finite-change source estimate
+but only weak phase closeness of the actual and pure reference paths.
+The native alpha modulus converts that to epsilon^(c alpha); making it
+small by this bound conflicts with the available finite-likelihood
+price. The next step must be a receiving/transport estimate on the same
+source carrier that avoids testing a changing native field on a merely
+close reference phase, or must pay the signed row residual directly in
+the two-cohort entropy. Full receiving and true exit terms remain.
 Another phase modulus alone does not address this lower-bound gate.
 
 All work here is local task-owned research. Root owns commits, pushes,

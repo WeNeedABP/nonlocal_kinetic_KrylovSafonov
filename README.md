@@ -1,8 +1,8 @@
 # Nonlocal kinetic Krylov–Safonov research
 
-**OPEN TARGET — active seven-hour research window.** The universal interior Euclidean Hölder estimate for bounded classical solutions with arbitrary measurable, source-increment-even stable-comparable kernels is neither proved nor refuted. The complete unchanged problem is [docs/research/TARGET.md](docs/research/TARGET.md), retained verbatim in [checkpoint.md](checkpoint.md). No receiver symmetry, coefficient continuity, small contrast or factorization is assumed.
+**OPEN TARGET — seven-hour research window ended.** The universal interior Euclidean Hölder estimate for bounded classical solutions with arbitrary measurable, source-increment-even stable-comparable kernels is neither proved nor refuted. The complete unchanged problem is [docs/research/TARGET.md](docs/research/TARGET.md), retained verbatim in [checkpoint.md](checkpoint.md). No receiver symmetry, coefficient continuity, small contrast or factorization is assumed.
 
-Fixed window: **20 November 2026, 05:42:21–12:42:21 UTC** (06:42:21–13:42:21 CET). This is an intermediate publication.
+Fixed window: **20 November 2026, 05:42:21–12:42:21 UTC** (06:42:21–13:42:21 CET). The fixed deadline was reached; the observed closing clock was **2026-11-20 12:42:22 UTC**, elapsed **7 hours 0 minutes 1 second**. The boundary was expiration of the authorized window.
 
 ## Strongest supported results
 
@@ -14,10 +14,19 @@ The global control value is now sharply calibrated by a fully priced native swap
 
 The separate original-current route has an exact all-mark balance and source-paid finite-jump estimates confining its unresolved rescaled multiplier to a positive bounded interval at fixed auxiliary row bound. Its sign criterion remains open.
 
+
+The final original-source refinement [CMF34](research/2026-11-20-duality-regularisation/notes/duality_common_bounded_majority_feature_on_original_prefix.md) constructs ONE bounded state feature on both original majority-prefix cohorts. On every declared compact source stop, its complete jump energy and total drift are `O_R(alpha)`. [SJE34](research/2026-11-20-duality-regularisation/notes/duality_squared_source_energy_finite_jump_comparison_limit.md) and SCT therefore give a same-feature signed kinetic current of size `O_R(sqrt(alpha))`, with velocity translation order `sigma/2` and position order `sigma/[2(1+sigma)]`. The original coefficient-row residual remains in the equation.
+
+[JPE34](research/2026-11-20-duality-regularisation/notes/mollification_joint_phase_envelope_final_check.md) recovers the already-tried full-phase convexification mechanism and adds a bound on EACH genuine contact in the transported quadratic metric. This can ensure legal contacts in an expanding source domain. A quantitative contact/normal-image estimate and return to the original oscillation remain unproved.
+
+
+[ACH34](research/2026-11-20-duality-regularisation/notes/mollification_actual_source_contact_height_transfer.md), the final source-to-contact refinement, uses the EXACT identity `1-U(z)=sum theta_i[1-G(z_i)]+(1/2)sum theta_i|Q_t^(1/2)(z_i-z)|^2`. Actual original-source own-height pays both contact loss and quadratic displacement by `O(alpha)`. With fixed positive Q and JPE's individual contact localization, the lifted genuine-contact law has structural own-height `O(1)`. It is an actual source-to-contact resource, not a contact-volume or receiving-law theorem. The exponential field also has the correct forward subsolution sign after explicit time reversal. A Q-dependent physical displacement bound must retain its smallest eigenvalue; taking Q small to reduce the collision price does not give uniformly small physical displacement for free.
+
+
 ## Exact bottleneck and next action
 
 Prove a quantitative positive ORIGINAL-law gain for the same-time, full-phase comparison in OPE/HAC, or a full-phase communication lower bound for NMP's newly tagged original prefixes. The available one-jump lower bound is spatial and time-erased; concavity has the wrong direction for importing it. A finite change of jump intensity must reprove its height resource on the changed law. A fixed-stage estimate with constants exploding at the native fine observer is insufficient.
 
 The alternative absolute-height-activity constraint gives a genuinely bounded source allowance but changes the Bellman equation; its constant-reference potential is not yet paid. Phase flattening alone, generic adjoint Lq, and naive velocity convexification do not close the target. The saved AVS/TIP examples exclude the generic adjoint proposal, not this classical theorem.
 
-Read the [window overview](research/2026-11-20-duality-regularisation/README.md), [exact source/review index](research/2026-11-20-duality-regularisation/SOURCE_INDEX.md), and [checkpoint](checkpoint.md) for complete hypotheses, dependencies, failed probes and next steps. Reviews are written mathematical checks, not formal verification. Milestone 7 is fully verified at `842f44aa2425a18453c7e62c7aad85ad4df21e72`; its exact receipts and navigation are preserved. Historical work and the authoritative target remain unchanged.
+Read the [window overview](research/2026-11-20-duality-regularisation/README.md), [exact source/review index](research/2026-11-20-duality-regularisation/SOURCE_INDEX.md), and [checkpoint](checkpoint.md) for complete hypotheses, dependencies, failed probes and next steps. Reviews are written mathematical checks, not formal verification. The pre-close milestone 8 is fully verified at `17127a83124bc4ca0cbe6652a54448ff14afee82`; its exact receipts and navigation are preserved. The enclosing final commit contains this closeout and the final reviewed notes; its ref/tree verification is reported in the run handoff. Historical work and the authoritative target remain unchanged.
