@@ -1,86 +1,68 @@
-# Genuine receivers, native height weights, and causal observation
+# Actual receiving potentials and the native paired current
 
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed authorized window:
 2026-11-21 07:31:32–17:31:32 UTC. Complete target:
 [../../docs/research/TARGET.md](../../docs/research/TARGET.md).
-Exact candidate and review hashes: [SOURCE_INDEX.md](SOURCE_INDEX.md).
+Exact candidate/review hashes: [SOURCE_INDEX.md](SOURCE_INDEX.md).
 
-The first three verified publications are `92b36d8`, `f1cf9ed` and `af8af38`.
-Their complete inventories, target checks, preservation gates and source
-ancestry are recorded in `outputs/publication_01_receipt.json` and
-`outputs/publication_02_receipt.json`; the third receipt is
-`outputs/publication_03_receipt.json`. Later work remains pending until the
-next ref update and verification. Historical mathematics and exact previous
-navigation are preserved. This local workspace is a selective materialization.
+Four verified publications are `92b36d8`, `f1cf9ed`, `af8af38`, and
+`a9c4dfe`. Their complete inventories, unchanged-target checks, preservation
+gates and ancestry are in `outputs/publication_01_receipt.json` through
+`outputs/publication_04_receipt.json`. The latest additions remain pending
+until the next ref update and complete verification. Exact earlier navigation
+and mathematical versions are preserved. This local workspace is selective.
 
-## Mathematical state
+## Main current chain
 
-Actual HSP particles, their native own-height trace, and full physical rows
-support OFH/LFR/BRR/GRC's genuine receiving sources. BHR adds a conditional
-first-height bound on its specified source-position observer. FCH gives
-joint phase conditional positive moments for d=1, sigma>1. None identifies
-an exact-position receiver trace or permits an observer substitution.
+1. **NCE/EGB:** One native parameter sequence supplies the complete physical
+   and augmented-height current. Actual all-time own and dominated receiving
+   traces hold. Full contact-law limiting moments and Jensen preserve the
+   quantitative native logarithmic pair barrier, including the common-velocity
+   spatial version. The original even row and receiving tails remain whole.
+2. **DCP/DSP/TRP:** Inherited actual terminal-ball power pays a shrinking
+   fixed-centre receiver clock conditionally after every honest stop. One
+   terminal potential has exact negative receiving source, with bounded,
+   logarithmic or sublinear height cost. It needs no scale reset.
+3. **PMR/NGC:** The independent actual pair has a broad common midpoint
+   receiver. The post-total heights contain the unchanged companion baseline,
+   so one scalar tangent pays the full native spatial receiving gap. A native
+   spatial gate makes logarithmic selected count small on late tails. Exact
+   backward stitching gives one self-completed potential for every fixed eta,
+   retaining its true post-height and actual future.
+4. **PKH/BHC:** Complete pair-kernel and balanced Hellinger currents have
+   their own exact entropy/height ledgers, normalization and true faces. PKH
+   retains the adverse dimension drift. Output-indexed BHC uses the raw copy
+   derivative, not an invalid convolution square.
 
-CLC pays full unnormalized source-age copy currents. CBO pays a spatial
-Brier Dini integral; BSG separates that from Shannon Dini. NRL's exact
-positive-current lift retains the normalized ambiguity weight. CHQ now
-computes the centered live height quotient completely, including signed
-selection and full original-row mixed jumps, without proving their sign.
-PGS's predictable good sources have closed separated spatial supports;
-SCC gives a normalized-current estimate for fixed compact scalar priors
-with precisely that gap, but selection and propagation still have a cost.
+The remaining comparison is quantitative: the actual source has a soft
+far-relative-velocity factor, while the raw copy has a linear logarithmic
+risk cost. Neither arbitrary fixed eta nor positive coarse mass alone
+pays that difference. Spatial-gate leakage and true exits also remain.
 
-WTA is a new tail-integral stretched-exponential weight. Its exact
-receiving conjugate has positive affine cost for all original even rows
-at a structurally chosen exponent. WNC proves the nonaffine lower bound
-with explicit powers. Both have matching independent written reviews.
-The weight has arbitrarily high fixed native fine powers under the
-light-tail observation premise, and a small actual square-root reserve.
+## Other supported work and parked shortcuts
 
-The causal bounded-jump copy and its complete passive entropy current
-were already proved in CBF/NQF/HLS/HLC/HCE32; their recovery is not new
-mathematics. HHD36 strengthens the logarithmic Hessian estimate and has a matching independent written review. The live copied-height cross remains the
-precise open term. HCA's small reserve pays an independent age average
-with exponent below one, not a singular fixed-terminal diagonal.
+SRJ/RAC retain one-receiver Jensen information and common carriers at two
+comparable-risk ages. They do not establish global posterior uniform
+integrability. SMH retains an exact scalar Hellinger reserve. TRP/SRP/DRP
+keep their precise original/completed receiving and parameter distinctions.
 
-## New complete-construction and positive-current interfaces
+IAC/MLA/SAC pay a mixed-label action contact and both endpoint costates for
+sigma>1. Native geometry alone permits integrable costate reaction; it has
+not closed the scale comparison. TPC records why a terminal potential cancels
+from the old linear first-receipt ledger unless extra nonlinear information
+is used. GFO/LGO rule out an arbitrarily small velocity Sobolev loss. PSM/NPS
+rule out a generic singular normal-current chain rule, even with no spatial
+atoms; they lack the target's repeated diffuse stable receiving mechanism.
 
-NCE36 v2 closes the compatibility between the original native fields and
-one complete RTM/FMC/HCL/HAT/HSP sequence. Its pointwise epigraph comparison
-does not require genuine individual-envelope contacts. The actual receiving
-trace follows from the particle's all-time own epigraph and marked compensator,
-including possible simultaneous singular height activity. This does not
-give an all-velocity trace at a selected spatial crossing.
+Earlier actual receiver reservoirs, source-age budgets, WTA/WNC conjugates,
+FSP good-source gain and LAR risk-escape analysis are retained with exact
+proofs/reviews in the index. Inherited ASH small-order and near-local exact
+target sectors remain established; the unrestricted problem remains open.
 
-JRC36 keeps both actual common-velocity receiver heights in the conjugate
-reserve. ARC/TAR quantify actual annular weight retention. FSP36 uses a
-positive far-score packet from the full original row to pay the copy on
-good sources, retaining the exact bad posterior. LAR36 proves a finite
-pathwise logarithmic bad-age clock; risk uniform integrability would close
-that route but is not established. Its failure requires posterior escape
-to increasingly rare original paths.
+## Next executable work
 
-TCM36 v2 constructs fixed-curvature single-contact center laws with a
-deterministic one-sided receiving-height modulus and only downward collapsed
-height activity. Changing curvature and comparing the shrinking good-age
-interval to a coarse overlap remain separate costs. For sigma>1, LKA36's
-log-height kinetic action matches and pays its moving regularization debit
-by WTA's original-row affine gain at genuine product contacts. An arbitrary
-averaged current and the separate observation clock are not covered.
-
-## Next executable actions
-
-1. Use the actual joint receiving constraint to estimate the FSP bad
-   posterior, retaining its height slack, rate and normalization.
-2. Test LKA in a two-colour contact comparison with the entire material
-   derivative; no separate hard-cap clock is silently discarded.
-3. Continue the spatial occupation route only with a stronger genuine
-   current estimate: fixed-mode Fourier/slab decay alone does not give AC.
-
-The root overview now also restores the inherited all-order-near-two
-target theorem. Together with ASH's small-order theorem it gives two
-established endpoint sectors, not an unrestricted-order conclusion.
-
-HFC's exterior-receiver test prevents an unearned uniform all-atom compact.
-BST's flattening calculation retains the source/entrance tradeoff. The
-remaining diagnostic countermodels do not refute the original target.
+Use the native-gated pair source and actual receiving excess in the complete
+PKH balance. Check whether a power reservoir and a different height weight
+improve the far-velocity comparison. Test any coarse-pair construction with
+its actual conditioned heights and exit cost. Do not replace these by a
+static prior, a tilted elliptic row, or a formal contact-image path law.

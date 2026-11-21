@@ -364,6 +364,238 @@ Review: [direct_audit_native_plateau_label_weighted_receiver_payment.md](audits/
 
 Review: [current_audit_native_plateau_label_payment.md](audits/current_audit_native_plateau_label_payment.md), Git blob `9bcfc2dc080f380a0289f9210fd388561bf7fd00`.
 
+## Terminal potentials, paired sources, and checked obstructions
+
+### BHC36 — Balanced Hellinger current and an exact height/information ledger
+
+Source: [current_balanced_hellinger_physical_current_and_height_ledger.md](notes/current_balanced_hellinger_physical_current_and_height_ledger.md), Git blob `3b3dcbb7eef58f0e55df4acb19e052781353b0be`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: Balanced Hellinger has an exact KL/height ledger and complete raw-copy current, including output-indexed heights; its source/copy comparison remains open.
+
+Review: [direct_audit_balanced_hellinger_physical_current.md](audits/direct_audit_balanced_hellinger_physical_current.md), Git blob `dc8c362749598a57c07cd2ca497acc85716fa3b0`.
+
+### RAC36 — Bayes risk carriers overlap across ages with comparable risk
+
+Source: [current_bayes_age_carrier_and_receiver_coupling.md](notes/current_bayes_age_carrier_and_receiver_coupling.md), Git blob `66130f9d18fe61224befd3a70f0b5fb44c35424f`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: Comparable Bayes risks give a common latent carrier and a same-receiver two-age reserve. This is not global posterior uniform integrability or copy payment.
+
+Review: [root_audit_bayes_age_carrier_and_receiver_coupling.md](audits/root_audit_bayes_age_carrier_and_receiver_coupling.md), Git blob `ea9b1f060745638e10bc60c33713476ba6aa0eff`.
+
+### CSG36 — Completed receiving source plus the true scalar excess
+
+Source: [current_completed_receiver_source_and_scalar_excess_gain.md](notes/current_completed_receiver_source_and_scalar_excess_gain.md), Git blob `1e15da45db08bc3661f13af2582e653454f951b7`.
+
+Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+
+Scope: Exact source-plus-excess envelope and a high-height gain retain the true selected rate; independent review is pending.
+
+### PKH36 — Actual pair-kernel current with its exact normalization
+
+Source: [current_pair_kernel_current_and_normalized_entropy.md](notes/current_pair_kernel_current_and_normalized_entropy.md), Git blob `93c0a807fb631a29846ca93fb214029fc513394a`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: The actual pair has a normalized kernel/height entropy ledger, exact negative dimension drift, full original-row current and native fine cap. Far-velocity source loss remains.
+
+Review: [root_audit_pair_kernel_current_and_normalized_entropy.md](audits/root_audit_pair_kernel_current_and_normalized_entropy.md), Git blob `308a4f2f3b20d1d0791719abf5ef76e5dabcea5f`.
+
+### SRJ36 — Exact observer KL retained by one physical receiving height
+
+Source: [current_same_receiver_observer_jensen_gap.md](notes/current_same_receiver_observer_jensen_gap.md), Git blob `91938dc8f0d3c5d7d19e9561bda0be3855fd001d`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: One actual receiving height retains an exact Jensen/KL reserve across observers, with its boundary and all source weights. No automatic copy gain follows.
+
+Review: [particle_audit_same_receiver_observer_jensen_gap.md](audits/particle_audit_same_receiver_observer_jensen_gap.md), Git blob `47095a74bbf543fa3d43495f4666992af98ab750`.
+
+### SMH36 — The scalar minimum retains a weighted-rate Hellinger reserve
+
+Source: [current_scalar_minimum_rate_hellinger_excess.md](notes/current_scalar_minimum_rate_hellinger_excess.md), Git blob `f4dd134705fffd3a8ce2d75289a15a527539f608`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: The true excess above the exact scalar minimum controls a weighted-rate Hellinger reserve; the receiving boundary factor remains literal.
+
+Review: [root_audit_scalar_minimum_rate_hellinger_excess.md](audits/root_audit_scalar_minimum_rate_hellinger_excess.md), Git blob `51136084b67939299f4aa34bd57adab54221d4a2`.
+
+### DRP36 — The diagonal receiver resolvent and its fixed-terminal faces
+
+Source: [direct_diagonal_receiver_resolvent_and_parameter_faces.md](notes/direct_diagonal_receiver_resolvent_and_parameter_faces.md), Git blob `8f06a7fbc6ee17ca1c000f233912ff4b9dcebaf6`.
+
+Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+
+Scope: The ungated diagonal resolvent is constructed under eta times its conditional norm below one; fixed-terminal parameter faces and output dependence are explicit. Review pending.
+
+### LGO36 — Fixed-compact actual occupation has a positive negative-Sobolev threshold
+
+Source: [direct_local_occupation_geometric_fourier_obstruction.md](notes/direct_local_occupation_geometric_fourier_obstruction.md), Git blob `7c3c24b612927255f6c3f8873bc95534c9356009`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: Fixed smooth-start actual occupation on a fixed compact has a positive negative-Sobolev loss threshold. This rules out that proposed velocity regularity route, not the target.
+
+Review: [root_audit_local_occupation_geometric_fourier_obstruction.md](audits/root_audit_local_occupation_geometric_fourier_obstruction.md), Git blob `567d2150c4815bdec1b1fe5f492f9e638ae6d94d`.
+
+### MTP36 — Multiple true receipts and the number of free projection parameters
+
+Source: [direct_multiple_receipt_projection_geometry.md](notes/direct_multiple_receipt_projection_geometry.md), Git blob `715fba51e45d85f40f9910316aef6acd67310b38`.
+
+Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+
+Scope: Additional formal projection parameters are not independent of actual descendant amplitudes. Its geometric diagnostic is not an original-law obstruction; review pending.
+
+### GFO36 — Odd geometric shells rule out arbitrarily small L2-based velocity losses
+
+Source: [direct_odd_geometric_frequency_negative_sobolev_obstruction.md](notes/direct_odd_geometric_frequency_negative_sobolev_obstruction.md), Git blob `4bc2d6c0d313a9735507cfd9630ac6cb69b899d1`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: Odd geometric shell rows give a branching Fourier lower bound and a positive Sobolev-loss threshold. The singular stationary limit need not be purely singular.
+
+Review: [particle_audit_odd_geometric_frequency_obstruction.md](audits/particle_audit_odd_geometric_frequency_obstruction.md), Git blob `dcb68a2a6f425c2bf5f757e07dfad4da25ab370e`.
+
+### SRP36 — Self-completed actual receiving-height potentials
+
+Source: [direct_self_completed_receiver_potential.md](notes/direct_self_completed_receiver_potential.md), Git blob `39e9e09b630260025d87780473b27827a26996c5`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: A bounded-rate actual selected-mark Volterra potential pays its own completed receivers with logarithmic height growth; its original adaptation and true faces are retained.
+
+Review: [particle_audit_self_completed_receiver_potential.md](audits/particle_audit_self_completed_receiver_potential.md), Git blob `4062b9cf4094599ba43819cfb96734c62d222e8b`.
+
+### SAC36 — Slowing the action age retains a second costate and pays large curvature
+
+Source: [direct_slowed_action_two_costate_curvature_payment.md](notes/direct_slowed_action_two_costate_curvature_payment.md), Git blob `201cf67caf39c5d166416b43076035b09da1dd00`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: For sigma>1, a slowed directed action retains both endpoint costates and pays large curvature. The remaining constant-over-age and native scale comparison do not close.
+
+Review: [particle_audit_slowed_action_two_costate_payment.md](audits/particle_audit_slowed_action_two_costate_payment.md), Git blob `670e81c6dc170e2d22e17f5a5dfe3b04fdafe0c7`.
+
+### TPC36 — Exact cancellation in the linear first-receipt ledger
+
+Source: [direct_terminal_potential_cancellation_in_first_receipt_ledger.md](notes/direct_terminal_potential_cancellation_in_first_receipt_ledger.md), Git blob `88fe198452a301744b46ce32f7454a6a1a8c49be`.
+
+Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+
+Scope: An adapted terminal potential cancels exactly from the old linear first-receipt optional ledger; unmatched coupling mass is a retained nonnegative face. Review pending.
+
+### TRP36 — Terminal receiving-height potentials and the full native source
+
+Source: [direct_terminal_receiver_potential_and_full_native_source.md](notes/direct_terminal_receiver_potential_and_full_native_source.md), Git blob `19d876c7db0a17efe92ba46e5e345efd0ce9a63a`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: An original receiving-height potential creates a positive source seeing the full native common-receiver gap. Slab reset and discounted-resolvent costs remain explicit.
+
+Review: [particle_audit_terminal_receiver_potential.md](audits/particle_audit_terminal_receiver_potential.md), Git blob `cbda69429800de2378b7138f3338932836a859bf`.
+
+### DSP36 — A sublinear-height receiver potential from the diagonal clock
+
+Source: [particle_diagonal_clock_sublinear_height_potential.md](notes/particle_diagonal_clock_sublinear_height_potential.md), Git blob `297d6fd67064cc6734f4d5273e20cdb1598a88f1`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: Stopping-time Carleson and weak-L1 height estimates pay a power reservoir and one sublinear-height terminal potential. No normalized source mass is inferred.
+
+Review: [root_audit_diagonal_receiving_clock_and_power_potential.md](audits/root_audit_diagonal_receiving_clock_and_power_potential.md), Git blob `bd64a3c74729decf888e635e08b74cf7140577dc`.
+
+### DCP36 — A bounded diagonal receiving clock and one terminal height potential
+
+Source: [particle_fixed_centre_diagonal_receiving_clock_and_potential.md](notes/particle_fixed_centre_diagonal_receiving_clock_and_potential.md), Git blob `0aaec6250a661941ad25659646083c50f81902da`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: Inherited actual terminal power pays a fixed-centre shrinking receiver clock and one terminal potential without scale resets. A full conservative row is required.
+
+Review: [root_audit_diagonal_receiving_clock_and_power_potential.md](audits/root_audit_diagonal_receiving_clock_and_power_potential.md), Git blob `bd64a3c74729decf888e635e08b74cf7140577dc`.
+
+### IAC36 — The receiving conjugate for an action inside logarithmic height
+
+Source: [particle_inside_action_receiving_conjugate_and_coercivity.md](notes/particle_inside_action_receiving_conjugate_and_coercivity.md), Git blob `bdaaa2c025c1a3592b21c685b8b1f5d78bfa0c79`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: The action-inside-height receiving conjugate has original-row affine coercivity at its stated contacts. It does not supply the missing material comparison.
+
+Review: [direct_audit_inside_action_receiving_conjugate.md](audits/direct_audit_inside_action_receiving_conjugate.md), Git blob `02d12982c7006b7de151f1a7aa4d13df783ca8e9`.
+
+### MAG36 — Native separation gives a costate reaction, with a precise geometric limit
+
+Source: [particle_mixed_action_geometric_reaction_and_its_limit.md](notes/particle_mixed_action_geometric_reaction_and_its_limit.md), Git blob `e2af3be49721df10b5e4f012dea0fdec7cf1c22b`.
+
+Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+
+Scope: The native geometric reaction admits finite-contact asymptotics with only integrable costate energy; geometry alone cannot give the asserted logarithmic closure. Review pending.
+
+### MLA36 — The mixed-label action value retains the per-contact coercivity
+
+Source: [particle_mixed_label_action_contact_inequality.md](notes/particle_mixed_label_action_contact_inequality.md), Git blob `473e5d2ba9b388dc934bd1b56b87ebc512a14196`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: A fixed mixed-label mean retains per-contact coercivity with a common test constant and the true label-costate payment. The comparison remains open.
+
+Review: [current_audit_mixed_label_action_contact.md](audits/current_audit_mixed_label_action_contact.md), Git blob `276f9f6d5ea56f5555994a03bd1940610a4b02b4`.
+
+### NGC36 — A native spatial gate permits arbitrary fixed receiver completion
+
+Source: [particle_native_gated_arbitrary_gain_receiver_completion.md](notes/particle_native_gated_arbitrary_gain_receiver_completion.md), Git blob `29688d233c9a6a3a0f839ffb2cbb810f19e5c2bc`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: Native phase separation makes a spatially gated logarithmic selected clock small on late tails. One global actual self-completion exists for every fixed eta, without resets; gate/copy payment remains.
+
+Review: [direct_audit_native_gated_receiver_completion.md](audits/direct_audit_native_gated_receiver_completion.md), Git blob `e00ca356e079d39d948d9b7aa1cd85df3547f613`.
+
+### NPS36 — Removing spatial atoms from the purely singular martingale example
+
+Source: [particle_nonatomic_extension_of_singular_martingale_birth.md](notes/particle_nonatomic_extension_of_singular_martingale_birth.md), Git blob `42b1313402a7cb8b157d7f906ba22b13f78a71ae`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: A zero-dimensional independent translation removes every spatial atom while retaining singular occupation and positive quadratic production. Atomic finite jump marks remain, so this is not a target counterexample.
+
+Review: [root_audit_purely_singular_martingale_and_nonatomic_extension.md](audits/root_audit_purely_singular_martingale_and_nonatomic_extension.md), Git blob `a94bc05d9a41e4a9fd44b0c5667efbc6d10d08ea`.
+
+### PMR36 — A pair-height source with a broad midpoint receiver and a paid baseline
+
+Source: [particle_pair_height_midpoint_receiver_source.md](notes/particle_pair_height_midpoint_receiver_source.md), Git blob `696e3cf6b250f9253415e7c236845b269fcbb450`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: The independent actual pair has a broad legal midpoint receiver and one total-height tangent. Its receiving source contains the unchanged companion baseline and the full native spatial gap.
+
+Review: [root_audit_pair_height_midpoint_receiver_source.md](audits/root_audit_pair_height_midpoint_receiver_source.md), Git blob `4d99ebe5e4cf6a5ba81b694f900f4d9a3cc2da83`.
+
+### PSM36 — A purely singular planar kinetic occupation can have positive quadratic production
+
+Source: [particle_purely_singular_martingale_birth_chain_countertest.md](notes/particle_purely_singular_martingale_birth_chain_countertest.md), Git blob `4796b48efbe9738e6e407789db92748c74118d2d`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: A purely singular planar kinetic occupation with all moment currents singular can have positive quadratic production dominated by occupation. Generic Borel normal-current chain rules are insufficient.
+
+Review: [root_audit_purely_singular_martingale_and_nonatomic_extension.md](audits/root_audit_purely_singular_martingale_and_nonatomic_extension.md), Git blob `a94bc05d9a41e4a9fd44b0c5667efbc6d10d08ea`.
+
+### EGB36 — The full quantitative native barrier survives the envelope limit
+
+Source: [root_quantitative_extended_native_pair_barrier.md](notes/root_quantitative_extended_native_pair_barrier.md), Git blob `b8703617035141d548d25fde30cd7080bec2f708`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: Complete contact probabilities, truncated-height passage and Jensen preserve the full logarithmic native pair barrier in the extended fields; NCE transfers it to actual pairs and common receivers.
+
+Review: [particle_audit_quantitative_extended_native_pair_barrier.md](audits/particle_audit_quantitative_extended_native_pair_barrier.md), Git blob `01be26a59271416528884441eb9237e9f55a4e75`.
+
 ## Recovered positive theorems and exact older observer inputs
 
 ASH29 source [root_all_dimension_small_order_original_holder.md](../2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md), blob `4cb588b3b00b872aac4c22cea02941683ebfabaa`, proves the exact target for all d when sigma<=c_d(lambda/Lambda)^2. Its three matching reviews are `80966dfc690c4407777ee4ef92d834b16dd43209`, `9944aad3c34ab6fcdb9ee5343219789e03ce6b14`, and `97020c9945ed9b098b8fb2488cfc2ca93c847d0e`. Root read all four complete texts. The earlier concise overview omitted this theorem; its restoration is not new mathematics. LSH/RSO give a stronger linear-ratio sector in d=1. SPK29 `f8a562a19145681079b7d8df9257dab9020c3e22`, with review `ae8ec6ff9cd21f9e70b749517f82224164862494`, is an actual-law spatial occupation and overlap theorem at small contrast.
@@ -374,8 +606,10 @@ The exact causal bounded-jump copy is inherited CBF32 `5a96f340370216b76984fd1ae
 
 ## Preserved sources and publication
 
-Earlier versions remain under `versions/`. Exact prior navigation is preserved under the registered `docs/research/archive/` destinations. Published milestone 1 is `92b36d81e56bbe55c4770adac8e190c6ca14a58e`; milestone 2 is `f1cf9ed5d328473aa637b132a89e0dbddef32a62`. Milestone 3 is `af8af381abeab87387f6f082edc3ba23b7217068`. All three complete inventory and ancestry receipts are in `outputs/`. The present additions remain pending the next ref update and verification.
+Earlier versions remain under `versions/`. Exact prior navigation is preserved under the registered `docs/research/archive/` destinations. Published milestone 1 is `92b36d81e56bbe55c4770adac8e190c6ca14a58e`; milestone 2 is `f1cf9ed5d328473aa637b132a89e0dbddef32a62`. Milestone 3 is `af8af381abeab87387f6f082edc3ba23b7217068`. Milestone 4 is `a9c4dfe7cb5c8ba5760cc7a8d1735ddeca832ab6`. All four complete inventory and ancestry receipts are in `outputs/`. The present additions remain pending the next ref update and verification.
 
 ## Current gate
 
-The direct full-row ledger has a C D L/h observation clock, and HCC/DHC retain the own-noise fine ceiling. FSP now pays a positive original-row contribution on good sources, but its exact bad-source posterior is not controlled by the unnormalized activity budget. LAR characterizes the required risk escape; JRC keeps both actual receivers. The alternative LKA route pays a moving kinetic-action debit only at genuine contacts and must still close a two-colour comparison with its full material term. NCE closes the construction/native-trace compatibility, not spatial communication. All receivers, births/exits, source constants, normalization and time faces remain literal.
+DCP/DSP now pay one shrinking-channel terminal potential on the actual law. PMR retains one pair-height tangent and the unchanged-companion baseline. NGC makes the native-gated selected clock small on late tails and permits arbitrary fixed self-completion gain without resets. EGB proves the required quantitative native phase/receiver barrier from the exact EHT/NCE sequence. PKH gives the corresponding complete pair current, including its negative normalization drift and true faces. The current bottleneck is the original selected source's far-relative-velocity loss versus the raw copy term; gate leakage and coarse-to-fine face costs must also be paid. BHC's alternative balanced current and RAC/SRJ reserves retain their exact separate scope.
+
+GFO/LGO rule out an arbitrarily small velocity Sobolev loss under the original row assumptions. PSM/NPS rule out the proposed generic singular normal-current chain rule, even after removing spatial atoms; their finite atomic jump mechanisms do not refute the target. IAC/MLA/SAC retain a genuine action-contact route but its final scale comparison remains open. No method-specific obstruction is a target counterexample. All original receivers, source constants, true exits and time faces remain literal.

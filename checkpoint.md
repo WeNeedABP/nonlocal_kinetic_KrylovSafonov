@@ -5,7 +5,7 @@
 **OPEN_TARGET; ACTIVE_RESEARCH.** Newly authorized 10-hour project window.
 Observed start: **2026-11-21 07:31:32 UTC** (08:31:32 Europe/Zurich).
 Fixed deadline: **2026-11-21 17:31:32 UTC** (18:31:32 Europe/Zurich).
-Latest observed clock used here: **2026-11-21 09:59:20 UTC**.
+Latest observed clock used here: **2026-11-21 10:54:55 UTC**.
 The deadline is fixed across resumptions. Explicit PROJECT_WINDOW_BUDGET=10 hours
 controls over inherited four-hour wording. No execution boundary has occurred;
 this is a live resumable checkpoint and research continues.
@@ -40,10 +40,16 @@ window.
 `840e7e70b08e0f505b52a598e7125bc2caa05bcb`, receipt observed at 09:25:08 UTC.
 Its complete 10522-leaf inventory, unchanged target, eleven ancestry comparisons,
 and all six preservation gates passed. Integration reports complete verification.
-Receipt: `outputs/publication_03_receipt.json` in this window. This is the
-current remote branch tip. Newer work is pending the next publication.
-Exact milestone-1, milestone-2 and milestone-3 navigation/provenance bytes are
-registered archives; preservation.json now has 22 archive records.
+Receipt: `outputs/publication_03_receipt.json` in this window.
+**Published milestone 4:** commit
+`a9c4dfe7cb5c8ba5760cc7a8d1735ddeca832ab6`, tree
+`b92a7d86aeca32a4423995f7fcf14be8b8796e1d`, ref observed at 10:05:45 UTC,
+receipt at 10:06:09 UTC. Its complete 10553-leaf inventory, unchanged target,
+twelve ancestry comparisons and all six preservation gates passed, with
+complete integration verification. Receipt: `outputs/publication_04_receipt.json`.
+This is the current verified remote tip; newer work is pending publication.
+Exact milestone-1 through milestone-4 navigation/provenance bytes are
+registered archives; preservation.json now has 28 archive records.
 
 Authoritative target: `docs/research/TARGET.md`, Git blob
 `7cec0ec9965a2ec783f4c80b2af915ee29632f24`, from the complete original marked
@@ -311,23 +317,117 @@ support the stated full-phase occupation obstruction; it uses velocity
 concentration and does not refute spatial-only communication or the target.
 TPT/UPO and other method-specific obstructions keep their exact review status.
 
+## Terminal potentials, the paired source, and the exact native barrier
+
+**DCP/DSP36 (reviewed):** TPD26's actual conditional terminal-ball power
+pays the complete shrinking fixed-centre clock after every honest stop.
+The conditional norm is bounded, not uniformly vanishing. One bounded or
+logarithmic receiving potential therefore works to a fixed terminal time
+without resets. A stopping-time Carleson inequality plus the weak-L1 height
+maximum pays a power reservoir, giving P<=C(1+H)^a+C for 0<a<1. All actual
+receivers, vertical variation and true full conservative-row premises remain.
+
+**TRP/SRP/DRP36:** TRP creates the actual source paying ORIGINAL receiving
+heights; SRP self-completes it under bounded rates and retains logarithmic
+height growth. The ungated diagonal DRP uses a small operator-norm condition
+eta kappa<1. Its fixed-terminal/output parameter change has no hidden reset,
+but an output-indexed observation is generally not a convolution. DRP's own
+independent audit remains pending; TRP and SRP have matching reviews.
+
+**PMR36 (reviewed):** On the independent actual product, total S=H0+H1
+has source2A and relative velocity has an even [2lambda,2Lambda] row.
+Use common receiving radius R=h^(1/sigma)+|V0-V1| at the midpoint, with
+j=c R^(-sigma). Its combined actual count is conditionally bounded.
+The receiving source is EXACTLY j w(S)[S+E(Y0+Y1)], with the unchanged-
+companion baseline S and the full native common-u receiving gap. There
+is one total-height tangent, avoiding separate-colour coefficient imbalance.
+
+**NGC36 (reviewed):** Gate the receiver by |X0-X1|<=h^kappa and thin by
+1/(1+S). The native phase gap makes the late stopped-tail norm tend to
+zero. For every fixed eta, solve a tail contraction and the earlier
+bounded-rate Volterra equation with the ACTUAL cross-tail value. This is
+one global self-completion, not a reset. It satisfies P=K(S+eta P),
+P<=2log(1+S)+C_eta, and source2A-eta Bbar paying the true completed
+receivers. The native baseline survives. The constants may grow rapidly.
+
+**EGB36 v2 (reviewed):** Root derived the quantitative bridge from the
+exact EHT/NCE fields. Keep complete contact probabilities at fixed curvature;
+only after weak convergence do their truncated heights give first moments.
+The global native constraint passes, including sequences of coincident
+contacts. Jensen and vanishing contact variance give
+2(mathcalH0+mathcalH1)>=(-2c_bar-log d0)_+. The actual own traces cancel
+that factor2: S>=(-2c_bar-log d0(DeltaZ))_+. The common-u receiving
+version gives (-2c_bar-(1/(1+sigma))log|DeltaX|)_+. Fixed-curvature
+one-sided representatives extend the statement to every interior time.
+This verifies NGC's native prerequisites on the declared global comparison
+scope. It is not a contact-law/path-law identification or a crossing trace.
+
+**PKH36 and BHC36 v2 (reviewed):** PKH is the linear actual-pair observable
+D=h^q E[g(Sbar)K_h(DeltaZ)]/C_*, q=d(1+2/sigma). Its kernel/height
+entropy ledger, pointwise hard-cap density tail, full actual receiving
+remainder and adverse -qD/h normalization are explicit. The negative
+physical cost is C D L^theta/h, theta<1; raw copy is C D L/h.
+Its positive source retains (1+|DeltaV|/h^(1/sigma))^(-sigma). BHC gives
+balanced Hellinger bridge ledgers and full output-indexed raw-copy scope,
+including actual source atoms and secants. Neither current is closed.
+
+SMH/SRJ/RAC (reviewed) retain exact scalar and same-receiver reserves,
+including two-age common carrier mass. They do not give global posterior
+uniform integrability. CSG's source-plus-scalar-excess envelope is a new
+candidate with review pending. A proposed time-varying exponential and
+power receiver completion are active tests, not established closure.
+
+## New checked method obstructions and exact remaining obligations
+
+**GFO/LGO36 (reviewed):** Odd geometric shell rows create a branching
+Fourier lower bound with a positive H^-s/Besov loss threshold. LGO realizes
+this on a fixed compact actual spacetime occupation from one fixed smooth
+initial phase density, retaining all physical tails and commutators. Thus
+an arbitrarily small velocity negative-Sobolev loss is unavailable. These
+are not spatial-only obstructions or target counterexamples. The stationary
+singular limit is not asserted to be purely singular.
+
+**PSM/NPS36 (reviewed):** An explicit purely unrectifiable planar construction
+supports an entirely singular kinetic occupation, all moment currents
+singular, with positive quadratic production dominated by occupation.
+A zero-dimensional independent translation removes every spatial atom.
+Generic Borel normal-current chain rules therefore do not follow from those
+premises. The construction has finite atomic jumps and no repeated diffuse
+stable row, so it is not an example under the target hypotheses.
+
+IAC/MLA/SAC (reviewed) retain the exact action-inside-height conjugate,
+common mixed-label test and both endpoint costates, paying large curvature
+for sigma>1. MAG's geometric countertest and MTP's multiple-projection
+scope remain candidates. TPC's exact optional identity shows that adding
+a terminal potential to the old linear first-receipt ledger cancels its
+negative source against entrance/receiving faces; unmatched coupling
+potential is nonnegative and must remain. Its independent review is pending.
+
+**Next concrete mathematical action:** compare the actual PMR/NGC source
+and true receiving excess with PKH's raw copy on the SAME pair carrier.
+The far-relative-velocity soft loss, spatial-gate leakage, coarse mass and
+true exits are the exact open terms. Test the power-reservoir completion
+and a slowly varying exponential weight without assuming a typical
+posterior saddle. The old ASH/CRS record route must retain its conditioned
+height cap and source-versus-tail cost; d=1 already has all-order record
+regularity, so missing preparation energy is not its only bottleneck.
+
 ## Preservation and continuation
 
-No actual execution boundary has occurred. At the recorded clock the elapsed
-time is 2 hours 27 minutes 48 seconds; the deadline remains 17:31:32 UTC.
-Root maintains the exact target, reviews, navigation and publication. All
-three workers continue substantive research. Ordinary commits and pushes
-remain authorized.
+No actual execution boundary has occurred. At 10:54:55 UTC the measured
+elapsed time is 3 hours 23 minutes 23 seconds. The fixed deadline remains
+17:31:32 UTC. Root and all three workers continue substantive research;
+ordinary commits and pushes remain authorized.
 
-For milestone 4, freeze exact task-owned bytes over the COMPLETE milestone-3
-candidate/remote tree, run all six preservation gates, create a SHA-only tree
-and commit, and update the branch with expected_sha and force=false. Compare
-every published leaf, the unchanged literal target and source ancestry; include
-milestone 3's receipt. The stage base is
-`/workspace/scratch/f7bc6339b0ea/publication_03/candidate_tree.json`.
-Do not use the selective local inventory as the complete repository. Archive
-registration has already preserved the six exact milestone-3 navigation files.
-Research continues after publication. Compaction is not an execution boundary.
+For milestone5, freeze task-owned bytes over the COMPLETE milestone4 tree,
+run all six preservation gates, create a SHA-only tree and commit, and update
+the branch with expected_sha and force=false. Compare every published leaf,
+the unchanged literal target and all source ancestry. Include milestone4's
+receipt. Stage base:
+`/workspace/scratch/f7bc6339b0ea/publication_04/candidate_tree.json`.
+The six exact milestone4 navigation/provenance files are already archived.
+Do not use the selective local inventory as the complete repository.
+Research continues after publication; compaction is not an execution boundary.
 
 <TARGET_PROBLEM_BEGIN>
 

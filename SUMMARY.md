@@ -3,14 +3,15 @@
 **OPEN_TARGET; ACTIVE_RESEARCH.** Fixed 21 November 2026 window
 07:31:32–17:31:32 UTC. Read [README.md](README.md), [checkpoint.md](checkpoint.md)
 and the [current source/review index](research/2026-11-21-communication/SOURCE_INDEX.md).
-Actual receiving reservoirs, conditional height bounds, unnormalized currents,
-and new exact tail-weight conjugates are established in their stated scopes.
-The inherited small-order and near-local target sectors are explicitly restored
-in the overview. NCE supplies one compatible native complete-current sequence;
-FSP pays a positive original-row gain on good sources, while the bad posterior
-remains open. LKA pays a kinetic-action contact debit for sigma>1. The
-unrestricted target remains open. Publication receipts
-certify repository preservation only.
+DCP/DSP establish one actual shrinking-channel terminal potential; PMR adds
+a common pair-height source and its genuine companion baseline. NGC permits
+arbitrary fixed native-gated self-completion without scale resets. EGB
+preserves the quantitative native pair barrier through the envelope limit.
+PKH and BHC give complete normalized pair and balanced currents, respectively;
+the source versus raw-copy comparison remains open. GFO/LGO and PSM/NPS
+provide scoped obstructions to two proposed methods, not to the target.
+The inherited small-order and near-local target sectors remain established.
+Publication receipts certify repository preservation only.
 
 FILE: docs/research/TARGET.md
 SOURCE_HASH: 7cec0ec9965a2ec783f4c80b2af915ee29632f24
@@ -23,12 +24,12 @@ SUMMARY: Persistent Mathematical Research Goal
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
 FILE: checkpoint.md
-SOURCE_HASH: 207dbc750442cde681009a305eb8856cc6b99a35
+SOURCE_HASH: 5a2667c63d0a58eef11af0a90a91a4b1e3c51e1f
 SUMMARY: Research checkpoint — 21 November 2026, active communication continuation
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
 FILE: README.md
-SOURCE_HASH: 743052350060d3031185d5ef397c5d930791af1c
+SOURCE_HASH: 0eee74b1c51ba42a49039b2f0470dc50ea39e5b3
 SUMMARY: Nonlocal kinetic Krylov–Safonov research
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
@@ -1046,12 +1047,12 @@ REVIEW: research/2026-11-21-communication/audits/root_audit_optional_first_recei
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
 FILE: research/2026-11-21-communication/README.md
-SOURCE_HASH: 17febc1456110d7370142375f7b5f287f44c8c47
+SOURCE_HASH: cb047d4a074916ef63d6d89fee431b8663f2d8db
 SUMMARY: Genuine receiver cohorts and the native communication gate
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current navigation and exact claim scopes; target open.
 
 FILE: research/2026-11-21-communication/SOURCE_INDEX.md
-SOURCE_HASH: 5ca6da5cce07e8135813f0bb0587c37d1d4b985f
+SOURCE_HASH: 7d585d540669828eecd1d1bf48d60baeec90962a
 SUMMARY: Exact source and review index — 21 November communication window
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current navigation and exact claim scopes; target open.
 
@@ -1296,4 +1297,167 @@ SUMMARY: PLP36 — Full native plateau-label receiving correction at weighted co
 REVIEW: research/2026-11-21-communication/audits/direct_audit_native_plateau_label_weighted_receiver_payment.md (037df1745d6b083833a1ad42578e5218e19a8c33)
 REVIEW: research/2026-11-21-communication/audits/current_audit_native_plateau_label_payment.md (9bcfc2dc080f380a0289f9210fd388561bf7fd00)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: The weighted label correction is paid by the original harmonic birth at bounded total-height and costate contacts. Frozen-label action remainders and costate derivatives remain separate. Original target remains open.
+
+FILE: research/2026-11-21-communication/notes/current_balanced_hellinger_physical_current_and_height_ledger.md
+SOURCE_HASH: 3b3dcbb7eef58f0e55df4acb19e052781353b0be
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: BHC36 — Balanced Hellinger current and an exact height/information ledger
+REVIEW: research/2026-11-21-communication/audits/direct_audit_balanced_hellinger_physical_current.md (dc8c362749598a57c07cd2ca497acc85716fa3b0)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Balanced Hellinger has an exact KL/height ledger and complete raw-copy current, including output-indexed heights; its source/copy comparison remains open. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/current_bayes_age_carrier_and_receiver_coupling.md
+SOURCE_HASH: 66130f9d18fe61224befd3a70f0b5fb44c35424f
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: RAC36 — Bayes risk carriers overlap across ages with comparable risk
+REVIEW: research/2026-11-21-communication/audits/root_audit_bayes_age_carrier_and_receiver_coupling.md (ea9b1f060745638e10bc60c33713476ba6aa0eff)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Comparable Bayes risks give a common latent carrier and a same-receiver two-age reserve. This is not global posterior uniform integrability or copy payment. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/current_completed_receiver_source_and_scalar_excess_gain.md
+SOURCE_HASH: 1e15da45db08bc3661f13af2582e653454f951b7
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: CSG36 — Completed receiving source plus the true scalar excess
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source-plus-excess envelope and a high-height gain retain the true selected rate; independent review is pending. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/current_pair_kernel_current_and_normalized_entropy.md
+SOURCE_HASH: 93c0a807fb631a29846ca93fb214029fc513394a
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: PKH36 — Actual pair-kernel current with its exact normalization
+REVIEW: research/2026-11-21-communication/audits/root_audit_pair_kernel_current_and_normalized_entropy.md (308a4f2f3b20d1d0791719abf5ef76e5dabcea5f)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The actual pair has a normalized kernel/height entropy ledger, exact negative dimension drift, full original-row current and native fine cap. Far-velocity source loss remains. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/current_same_receiver_observer_jensen_gap.md
+SOURCE_HASH: 91938dc8f0d3c5d7d19e9561bda0be3855fd001d
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: SRJ36 — Exact observer KL retained by one physical receiving height
+REVIEW: research/2026-11-21-communication/audits/particle_audit_same_receiver_observer_jensen_gap.md (47095a74bbf543fa3d43495f4666992af98ab750)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: One actual receiving height retains an exact Jensen/KL reserve across observers, with its boundary and all source weights. No automatic copy gain follows. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/current_scalar_minimum_rate_hellinger_excess.md
+SOURCE_HASH: f4dd134705fffd3a8ce2d75289a15a527539f608
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: SMH36 — The scalar minimum retains a weighted-rate Hellinger reserve
+REVIEW: research/2026-11-21-communication/audits/root_audit_scalar_minimum_rate_hellinger_excess.md (51136084b67939299f4aa34bd57adab54221d4a2)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The true excess above the exact scalar minimum controls a weighted-rate Hellinger reserve; the receiving boundary factor remains literal. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/direct_diagonal_receiver_resolvent_and_parameter_faces.md
+SOURCE_HASH: 8f06a7fbc6ee17ca1c000f233912ff4b9dcebaf6
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: DRP36 — The diagonal receiver resolvent and its fixed-terminal faces
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The ungated diagonal resolvent is constructed under eta times its conditional norm below one; fixed-terminal parameter faces and output dependence are explicit. Review pending. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/direct_local_occupation_geometric_fourier_obstruction.md
+SOURCE_HASH: 7c3c24b612927255f6c3f8873bc95534c9356009
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: LGO36 — Fixed-compact actual occupation has a positive negative-Sobolev threshold
+REVIEW: research/2026-11-21-communication/audits/root_audit_local_occupation_geometric_fourier_obstruction.md (567d2150c4815bdec1b1fe5f492f9e638ae6d94d)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed smooth-start actual occupation on a fixed compact has a positive negative-Sobolev loss threshold. This rules out that proposed velocity regularity route, not the target. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/direct_multiple_receipt_projection_geometry.md
+SOURCE_HASH: 715fba51e45d85f40f9910316aef6acd67310b38
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: MTP36 — Multiple true receipts and the number of free projection parameters
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Additional formal projection parameters are not independent of actual descendant amplitudes. Its geometric diagnostic is not an original-law obstruction; review pending. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/direct_odd_geometric_frequency_negative_sobolev_obstruction.md
+SOURCE_HASH: 4bc2d6c0d313a9735507cfd9630ac6cb69b899d1
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: GFO36 — Odd geometric shells rule out arbitrarily small L2-based velocity losses
+REVIEW: research/2026-11-21-communication/audits/particle_audit_odd_geometric_frequency_obstruction.md (dcb68a2a6f425c2bf5f757e07dfad4da25ab370e)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Odd geometric shell rows give a branching Fourier lower bound and a positive Sobolev-loss threshold. The singular stationary limit need not be purely singular. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/direct_self_completed_receiver_potential.md
+SOURCE_HASH: 39e9e09b630260025d87780473b27827a26996c5
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: SRP36 — Self-completed actual receiving-height potentials
+REVIEW: research/2026-11-21-communication/audits/particle_audit_self_completed_receiver_potential.md (4062b9cf4094599ba43819cfb96734c62d222e8b)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A bounded-rate actual selected-mark Volterra potential pays its own completed receivers with logarithmic height growth; its original adaptation and true faces are retained. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/direct_slowed_action_two_costate_curvature_payment.md
+SOURCE_HASH: 201cf67caf39c5d166416b43076035b09da1dd00
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: SAC36 — Slowing the action age retains a second costate and pays large curvature
+REVIEW: research/2026-11-21-communication/audits/particle_audit_slowed_action_two_costate_payment.md (670e81c6dc170e2d22e17f5a5dfe3b04fdafe0c7)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: For sigma>1, a slowed directed action retains both endpoint costates and pays large curvature. The remaining constant-over-age and native scale comparison do not close. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/direct_terminal_potential_cancellation_in_first_receipt_ledger.md
+SOURCE_HASH: 88fe198452a301744b46ce32f7454a6a1a8c49be
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: TPC36 — Exact cancellation in the linear first-receipt ledger
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: An adapted terminal potential cancels exactly from the old linear first-receipt optional ledger; unmatched coupling mass is a retained nonnegative face. Review pending. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/direct_terminal_receiver_potential_and_full_native_source.md
+SOURCE_HASH: 19d876c7db0a17efe92ba46e5e345efd0ce9a63a
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: TRP36 — Terminal receiving-height potentials and the full native source
+REVIEW: research/2026-11-21-communication/audits/particle_audit_terminal_receiver_potential.md (cbda69429800de2378b7138f3338932836a859bf)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: An original receiving-height potential creates a positive source seeing the full native common-receiver gap. Slab reset and discounted-resolvent costs remain explicit. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_diagonal_clock_sublinear_height_potential.md
+SOURCE_HASH: 297d6fd67064cc6734f4d5273e20cdb1598a88f1
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: DSP36 — A sublinear-height receiver potential from the diagonal clock
+REVIEW: research/2026-11-21-communication/audits/root_audit_diagonal_receiving_clock_and_power_potential.md (bd64a3c74729decf888e635e08b74cf7140577dc)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Stopping-time Carleson and weak-L1 height estimates pay a power reservoir and one sublinear-height terminal potential. No normalized source mass is inferred. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_fixed_centre_diagonal_receiving_clock_and_potential.md
+SOURCE_HASH: 0aaec6250a661941ad25659646083c50f81902da
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: DCP36 — A bounded diagonal receiving clock and one terminal height potential
+REVIEW: research/2026-11-21-communication/audits/root_audit_diagonal_receiving_clock_and_power_potential.md (bd64a3c74729decf888e635e08b74cf7140577dc)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Inherited actual terminal power pays a fixed-centre shrinking receiver clock and one terminal potential without scale resets. A full conservative row is required. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_inside_action_receiving_conjugate_and_coercivity.md
+SOURCE_HASH: bdaaa2c025c1a3592b21c685b8b1f5d78bfa0c79
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: IAC36 — The receiving conjugate for an action inside logarithmic height
+REVIEW: research/2026-11-21-communication/audits/direct_audit_inside_action_receiving_conjugate.md (02d12982c7006b7de151f1a7aa4d13df783ca8e9)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The action-inside-height receiving conjugate has original-row affine coercivity at its stated contacts. It does not supply the missing material comparison. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_mixed_action_geometric_reaction_and_its_limit.md
+SOURCE_HASH: e2af3be49721df10b5e4f012dea0fdec7cf1c22b
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: MAG36 — Native separation gives a costate reaction, with a precise geometric limit
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The native geometric reaction admits finite-contact asymptotics with only integrable costate energy; geometry alone cannot give the asserted logarithmic closure. Review pending. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_mixed_label_action_contact_inequality.md
+SOURCE_HASH: 473e5d2ba9b388dc934bd1b56b87ebc512a14196
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: MLA36 — The mixed-label action value retains the per-contact coercivity
+REVIEW: research/2026-11-21-communication/audits/current_audit_mixed_label_action_contact.md (276f9f6d5ea56f5555994a03bd1940610a4b02b4)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A fixed mixed-label mean retains per-contact coercivity with a common test constant and the true label-costate payment. The comparison remains open. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_native_gated_arbitrary_gain_receiver_completion.md
+SOURCE_HASH: 29688d233c9a6a3a0f839ffb2cbb810f19e5c2bc
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: NGC36 — A native spatial gate permits arbitrary fixed receiver completion
+REVIEW: research/2026-11-21-communication/audits/direct_audit_native_gated_receiver_completion.md (e00ca356e079d39d948d9b7aa1cd85df3547f613)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Native phase separation makes a spatially gated logarithmic selected clock small on late tails. One global actual self-completion exists for every fixed eta, without resets; gate/copy payment remains. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_nonatomic_extension_of_singular_martingale_birth.md
+SOURCE_HASH: 42b1313402a7cb8b157d7f906ba22b13f78a71ae
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: NPS36 — Removing spatial atoms from the purely singular martingale example
+REVIEW: research/2026-11-21-communication/audits/root_audit_purely_singular_martingale_and_nonatomic_extension.md (a94bc05d9a41e4a9fd44b0c5667efbc6d10d08ea)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A zero-dimensional independent translation removes every spatial atom while retaining singular occupation and positive quadratic production. Atomic finite jump marks remain, so this is not a target counterexample. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_pair_height_midpoint_receiver_source.md
+SOURCE_HASH: 696e3cf6b250f9253415e7c236845b269fcbb450
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: PMR36 — A pair-height source with a broad midpoint receiver and a paid baseline
+REVIEW: research/2026-11-21-communication/audits/root_audit_pair_height_midpoint_receiver_source.md (4d99ebe5e4cf6a5ba81b694f900f4d9a3cc2da83)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The independent actual pair has a broad legal midpoint receiver and one total-height tangent. Its receiving source contains the unchanged companion baseline and the full native spatial gap. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_purely_singular_martingale_birth_chain_countertest.md
+SOURCE_HASH: 4796b48efbe9738e6e407789db92748c74118d2d
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: PSM36 — A purely singular planar kinetic occupation can have positive quadratic production
+REVIEW: research/2026-11-21-communication/audits/root_audit_purely_singular_martingale_and_nonatomic_extension.md (a94bc05d9a41e4a9fd44b0c5667efbc6d10d08ea)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A purely singular planar kinetic occupation with all moment currents singular can have positive quadratic production dominated by occupation. Generic Borel normal-current chain rules are insufficient. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/root_quantitative_extended_native_pair_barrier.md
+SOURCE_HASH: b8703617035141d548d25fde30cd7080bec2f708
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: EGB36 — The full quantitative native barrier survives the envelope limit
+REVIEW: research/2026-11-21-communication/audits/particle_audit_quantitative_extended_native_pair_barrier.md (01be26a59271416528884441eb9237e9f55a4e75)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete contact probabilities, truncated-height passage and Jensen preserve the full logarithmic native pair barrier in the extended fields; NCE transfers it to actual pairs and common receivers. Exact source and review scopes govern. Unrestricted target open.
 
