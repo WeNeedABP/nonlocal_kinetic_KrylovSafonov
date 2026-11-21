@@ -24,12 +24,12 @@ SUMMARY: Persistent Mathematical Research Goal
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
 FILE: checkpoint.md
-SOURCE_HASH: 5a2667c63d0a58eef11af0a90a91a4b1e3c51e1f
+SOURCE_HASH: a5a0961d0b6b27c687c0f21ddc81995bbb3bae4f
 SUMMARY: Research checkpoint — 21 November 2026, active communication continuation
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
 FILE: README.md
-SOURCE_HASH: 0eee74b1c51ba42a49039b2f0470dc50ea39e5b3
+SOURCE_HASH: 65a461bec0f5c066682e86ff7e1194a41c2114d0
 SUMMARY: Nonlocal kinetic Krylov–Safonov research
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
@@ -1047,12 +1047,12 @@ REVIEW: research/2026-11-21-communication/audits/root_audit_optional_first_recei
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
 FILE: research/2026-11-21-communication/README.md
-SOURCE_HASH: cb047d4a074916ef63d6d89fee431b8663f2d8db
+SOURCE_HASH: c6bbab3f4904ed23c1107bb4df38bf5f0232e870
 SUMMARY: Genuine receiver cohorts and the native communication gate
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current navigation and exact claim scopes; target open.
 
 FILE: research/2026-11-21-communication/SOURCE_INDEX.md
-SOURCE_HASH: 7d585d540669828eecd1d1bf48d60baeec90962a
+SOURCE_HASH: 18e18beabb17a4bb1b2f9407cdf2018cef81488c
 SUMMARY: Exact source and review index — 21 November communication window
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current navigation and exact claim scopes; target open.
 
@@ -1314,9 +1314,10 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Comparable Bayes risks give a common latent c
 
 FILE: research/2026-11-21-communication/notes/current_completed_receiver_source_and_scalar_excess_gain.md
 SOURCE_HASH: 1e15da45db08bc3661f13af2582e653454f951b7
-STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
 SUMMARY: CSG36 — Completed receiving source plus the true scalar excess
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source-plus-excess envelope and a high-height gain retain the true selected rate; independent review is pending. Exact source and review scopes govern. Unrestricted target open.
+REVIEW: research/2026-11-21-communication/audits/direct_audit_completed_receiver_scalar_excess.md (38a8b084665c2ccc828a6d0d5fabf0d6209774a0)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source-plus-excess envelope and a high-height gain retain the true selected rate; the direct independent audit has passed. Exact source and review scopes govern. Unrestricted target open.
 
 FILE: research/2026-11-21-communication/notes/current_pair_kernel_current_and_normalized_entropy.md
 SOURCE_HASH: 93c0a807fb631a29846ca93fb214029fc513394a
@@ -1460,4 +1461,93 @@ STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
 SUMMARY: EGB36 — The full quantitative native barrier survives the envelope limit
 REVIEW: research/2026-11-21-communication/audits/particle_audit_quantitative_extended_native_pair_barrier.md (01be26a59271416528884441eb9237e9f55a4e75)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete contact probabilities, truncated-height passage and Jensen preserve the full logarithmic native pair barrier in the extended fields; NCE transfers it to actual pairs and common receivers. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/current_time_weighted_exponential_pair_current_and_tail.md
+SOURCE_HASH: d4ab011d23a6f9fe8e8893ca6329ef7d9f4fb67c
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: TEX36 — Time-varying exponential current and its retained absolute tail
+REVIEW: research/2026-11-21-communication/audits/direct_audit_time_weighted_exponential_pair_current.md (4d9abd6a2bd5a46d1ae739129c30742ac3329bd1)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The exact time cost is p D L/tau; a power source pays a growing central copy region at all orders. The remaining absolute error admits a checked fast scalar branch and cannot be divided by D. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_native_gated_power_receiver_completion.md
+SOURCE_HASH: f4ca351eff04e3d9ca67568e0ff95bce361fd708
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: NGP36 — Native-gated power completion for every fixed gain
+REVIEW: research/2026-11-21-communication/audits/direct_audit_native_gated_power_completion.md (f80aecae127fb4fc480adfcef407afd2f3f76046)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Finite power iteration followed by the vanishing native tail clock gives one all-gain completed potential for every power below one. Its true receiver and gate costs remain. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_native_future_potential_lower_bound.md
+SOURCE_HASH: 4675c2eaa2226f979b21ffa0deab90dc7c6553e7
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: NFL36 — A lower bound for the same future receiving potential
+REVIEW: research/2026-11-21-communication/audits/root_audit_native_future_potential_lower_bound.md (1e853a3c30415a0644ac338db3d7c8eaec60bebf)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A genuine short future stable event gives a lower potential bound and strengthens the native fine upper face. It gives no relative tail bound or lower overlap. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_post_count_embedding_and_nonlinear_receiver_completion.md
+SOURCE_HASH: 845df07a93d80f66e8ab847cc3ed48d95fee1a1a
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: PCE36 — True post-count embedding and nonlinear receiver completion
+REVIEW: research/2026-11-21-communication/audits/direct_audit_post_count_nonlinear_completion.md (75c1b6d72366bede5a9452108b9f68fa1cb3db3b)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Unthinned true post-count powers obey a weak-L1 layer-cake bound. A nonlinear receiving-power completion exists for every fixed gain and retains the true completed receiving source. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_near_linear_completion_and_late_count_prices.md
+SOURCE_HASH: bcdeaadcaf662c9a2b9a630c58caf4fb7f3c9ac0
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: NLC36 — Near-linear completion and exact late-count prices
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A general concave post-count embedding gives near-linear completions and small late-count prices from a fixed earlier cohort. A constant-height calibration retains the distortion caused by a growing time gain. Review pending. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_zero_anchor_initialization_and_full_phase_receiver_price.md
+SOURCE_HASH: 8b278d134f60fb82c01b09d56282491317c723ed
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: NAI36 — Zero-anchor initialization and the full-phase receiver price
+REVIEW: research/2026-11-21-communication/audits/direct_audit_zero_anchor_full_phase_receiver_price.md (8e170a4c2d2753a376cf88ec509d348a3b120582)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The native current starts at its own zero-height anchors; positive good entrances have O(delta) height. A full-phase receiver needs no spatial gate and has count O(T^(1+sigma)) and true power price O(T^(1+sigma-a sigma)). Every coarse gain and weight price remains. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/direct_periodic_invariant_phase_backward_encoding_test.md
+SOURCE_HASH: 987cbc24d569c4fff6a5e119545a13e60a58cd21
+STATUS: RESTRICTED_TARGET_THEOREM_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: PBE36 — Fixed-period encodings satisfy the exact target
+REVIEW: research/2026-11-21-communication/audits/root_audit_periodic_invariant_phase_backward_encoding.md (79aefd1331467f80e263d6eedf92b8411a8f92a1)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A common fixed small velocity period of row and solution forces a spatial Lipschitz bound by literal transport subtraction. Ordinary nonkinetic parabolic regularity gives the target for this subclass; invariant-density peak forcing and backward/adjoint distinctions are explicit. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/direct_moving_period_and_single_chirp_backward_test.md
+SOURCE_HASH: 6eba0f200ce7e67dd57ef6c0963b385cf2db2585
+STATUS: RESTRICTED_TARGET_THEOREM_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: MBE36 — Moving periods and a single-chirp target estimate
+REVIEW: research/2026-11-21-communication/audits/root_audit_moving_period_single_chirp.md (fa12a509f915c8236c5606bba7786103ef865c7b)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The moving-period commutator is exact. In d=1 a single kinetic chirp with arbitrary C2 frequency and arbitrary admissible row satisfies the target for every gamma<sigma/(1+sigma), by its genuine source costs. Correlated multiphase profiles remain outside scope. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/direct_buffered_periodic_backward_encoding.md
+SOURCE_HASH: 96bd224f17860767ed10c01ae181820ee1b55996
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: BPE36 — Buffered velocity periodicity retains a target estimate
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The periodic transport subtraction survives a fixed velocity buffer: only a bounded full-tail commutator remains. This excludes a cutoff equal to one on that buffer, not a varying interior envelope. Review pending. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/current_two_receiver_product_and_separable_partner_gap.md
+SOURCE_HASH: c95ec5f2d758034032c85df4e3b65d2586024abd
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: JPS36 — Exact two-receiver constraint and the separable partner gap
+REVIEW: research/2026-11-21-communication/audits/particle_audit_two_receiver_product_and_partner_gap.md (7cd0c0a3b0e4839d1048891e5ebeeb37e80664df)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The full two-receiver scalar minimum retains its height boundaries and sending-potential subtraction. Individual heights yield an exact partner Jensen/KL correction; averaged individual sources retain their posterior-rarity cost. Chronological payment is open. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_large_cap_coarse_density_and_uniform_lower_log_remainder.md
+SOURCE_HASH: 81eba9001a276f2fb7853b41dc5e3156b7d9c4e9
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: LCD36 — Large positive cap improves the coarse density
+REVIEW: research/2026-11-21-communication/audits/root_audit_large_cap_coarse_density.md (249c8a07e215567348f9705b809c1e274afda6b3)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Positive convolution preserves a cap-independent lower log remainder and the sigma>1 physical-row bound. Two actual reference marks give a polynomial native coarse value with all height/gain costs. The full copy derivative is separate. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/current_large_cap_endpoint_ridge_and_offcone_copy_activity.md
+SOURCE_HASH: 6eeabb1a2b18628e27982db2aab622396c3eac35
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: RDC36 — Large-cap endpoint ridge and the off-cone copy bound
+REVIEW: research/2026-11-21-communication/audits/root_audit_large_cap_endpoint_ridge.md (72f0fb3b2a1abbe7634812d5b4315b482938980f)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The finite-cap endpoint density is R^(-d-sigma-1), while its positive boundary copy is R^(-d-sigma); a global entropy-clock constant must grow at least cap/log(cap). A spatially dominated off-cone region has a uniform relative activity bound. Exact source and review scopes govern. Unrestricted target open.
+
+FILE: research/2026-11-21-communication/notes/particle_bounded_recent_ridge_clock_and_potential.md
+SOURCE_HASH: 616ab8553e696b62425563e66f8bc9717fc017f1
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: BRC36 — Bounded conditional speed through the recent-jump ridge
+REVIEW: research/2026-11-21-communication/audits/current_audit_bounded_recent_ridge_clock.md (18786ce0cf0225a39c3fe1e7847c599dc2d6c717)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A bounded coordinate corrector and projected terminal concentration pay the fixed-width normalized ridge speed after every honest stop, all dimensions and orders. Its bounded potential pays that copy region at a theta-independent multiplicative price. Intermediate and far copy terms remain. Exact source and review scopes govern. Unrestricted target open.
 

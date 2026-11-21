@@ -390,9 +390,11 @@ Review: [root_audit_bayes_age_carrier_and_receiver_coupling.md](audits/root_audi
 
 Source: [current_completed_receiver_source_and_scalar_excess_gain.md](notes/current_completed_receiver_source_and_scalar_excess_gain.md), Git blob `1e15da45db08bc3661f13af2582e653454f951b7`.
 
-Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
 
-Scope: Exact source-plus-excess envelope and a high-height gain retain the true selected rate; independent review is pending.
+Scope: Exact source-plus-excess envelope and a high-height gain retain the true selected rate; the direct independent audit has passed.
+
+Review: [direct_audit_completed_receiver_scalar_excess.md](audits/direct_audit_completed_receiver_scalar_excess.md), Git blob `38a8b084665c2ccc828a6d0d5fabf0d6209774a0`.
 
 ### PKH36 — Actual pair-kernel current with its exact normalization
 
@@ -596,6 +598,132 @@ Scope: Complete contact probabilities, truncated-height passage and Jensen prese
 
 Review: [particle_audit_quantitative_extended_native_pair_barrier.md](audits/particle_audit_quantitative_extended_native_pair_barrier.md), Git blob `01be26a59271416528884441eb9237e9f55a4e75`.
 
+### TEX36 — Time-varying exponential current and its retained absolute tail
+
+Source: [current_time_weighted_exponential_pair_current_and_tail.md](notes/current_time_weighted_exponential_pair_current_and_tail.md), Git blob `d4ab011d23a6f9fe8e8893ca6329ef7d9f4fb67c`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: The exact time cost is p D L/tau; a power source pays a growing central copy region at all orders. The remaining absolute error admits a checked fast scalar branch and cannot be divided by D.
+
+Review: [direct_audit_time_weighted_exponential_pair_current.md](audits/direct_audit_time_weighted_exponential_pair_current.md), Git blob `4d9abd6a2bd5a46d1ae739129c30742ac3329bd1`.
+
+### NGP36 — Native-gated power completion for every fixed gain
+
+Source: [particle_native_gated_power_receiver_completion.md](notes/particle_native_gated_power_receiver_completion.md), Git blob `f4ca351eff04e3d9ca67568e0ff95bce361fd708`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: Finite power iteration followed by the vanishing native tail clock gives one all-gain completed potential for every power below one. Its true receiver and gate costs remain.
+
+Review: [direct_audit_native_gated_power_completion.md](audits/direct_audit_native_gated_power_completion.md), Git blob `f80aecae127fb4fc480adfcef407afd2f3f76046`.
+
+### NFL36 — A lower bound for the same future receiving potential
+
+Source: [particle_native_future_potential_lower_bound.md](notes/particle_native_future_potential_lower_bound.md), Git blob `4675c2eaa2226f979b21ffa0deab90dc7c6553e7`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: A genuine short future stable event gives a lower potential bound and strengthens the native fine upper face. It gives no relative tail bound or lower overlap.
+
+Review: [root_audit_native_future_potential_lower_bound.md](audits/root_audit_native_future_potential_lower_bound.md), Git blob `1e853a3c30415a0644ac338db3d7c8eaec60bebf`.
+
+### PCE36 — True post-count embedding and nonlinear receiver completion
+
+Source: [particle_post_count_embedding_and_nonlinear_receiver_completion.md](notes/particle_post_count_embedding_and_nonlinear_receiver_completion.md), Git blob `845df07a93d80f66e8ab847cc3ed48d95fee1a1a`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: Unthinned true post-count powers obey a weak-L1 layer-cake bound. A nonlinear receiving-power completion exists for every fixed gain and retains the true completed receiving source.
+
+Review: [direct_audit_post_count_nonlinear_completion.md](audits/direct_audit_post_count_nonlinear_completion.md), Git blob `75c1b6d72366bede5a9452108b9f68fa1cb3db3b`.
+
+### NLC36 — Near-linear completion and exact late-count prices
+
+Source: [particle_near_linear_completion_and_late_count_prices.md](notes/particle_near_linear_completion_and_late_count_prices.md), Git blob `bcdeaadcaf662c9a2b9a630c58caf4fb7f3c9ac0`.
+
+Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+
+Scope: A general concave post-count embedding gives near-linear completions and small late-count prices from a fixed earlier cohort. A constant-height calibration retains the distortion caused by a growing time gain. Review pending.
+
+### NAI36 — Zero-anchor initialization and the full-phase receiver price
+
+Source: [particle_zero_anchor_initialization_and_full_phase_receiver_price.md](notes/particle_zero_anchor_initialization_and_full_phase_receiver_price.md), Git blob `8b278d134f60fb82c01b09d56282491317c723ed`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: The native current starts at its own zero-height anchors; positive good entrances have O(delta) height. A full-phase receiver needs no spatial gate and has count O(T^(1+sigma)) and true power price O(T^(1+sigma-a sigma)). Every coarse gain and weight price remains.
+
+Review: [direct_audit_zero_anchor_full_phase_receiver_price.md](audits/direct_audit_zero_anchor_full_phase_receiver_price.md), Git blob `8e170a4c2d2753a376cf88ec509d348a3b120582`.
+
+### PBE36 — Fixed-period encodings satisfy the exact target
+
+Source: [direct_periodic_invariant_phase_backward_encoding_test.md](notes/direct_periodic_invariant_phase_backward_encoding_test.md), Git blob `987cbc24d569c4fff6a5e119545a13e60a58cd21`.
+
+Status: **RESTRICTED_TARGET_THEOREM_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: A common fixed small velocity period of row and solution forces a spatial Lipschitz bound by literal transport subtraction. Ordinary nonkinetic parabolic regularity gives the target for this subclass; invariant-density peak forcing and backward/adjoint distinctions are explicit.
+
+Review: [root_audit_periodic_invariant_phase_backward_encoding.md](audits/root_audit_periodic_invariant_phase_backward_encoding.md), Git blob `79aefd1331467f80e263d6eedf92b8411a8f92a1`.
+
+### MBE36 — Moving periods and a single-chirp target estimate
+
+Source: [direct_moving_period_and_single_chirp_backward_test.md](notes/direct_moving_period_and_single_chirp_backward_test.md), Git blob `6eba0f200ce7e67dd57ef6c0963b385cf2db2585`.
+
+Status: **RESTRICTED_TARGET_THEOREM_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: The moving-period commutator is exact. In d=1 a single kinetic chirp with arbitrary C2 frequency and arbitrary admissible row satisfies the target for every gamma<sigma/(1+sigma), by its genuine source costs. Correlated multiphase profiles remain outside scope.
+
+Review: [root_audit_moving_period_single_chirp.md](audits/root_audit_moving_period_single_chirp.md), Git blob `fa12a509f915c8236c5606bba7786103ef865c7b`.
+
+### BPE36 — Buffered velocity periodicity retains a target estimate
+
+Source: [direct_buffered_periodic_backward_encoding.md](notes/direct_buffered_periodic_backward_encoding.md), Git blob `96bd224f17860767ed10c01ae181820ee1b55996`.
+
+Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+
+Scope: The periodic transport subtraction survives a fixed velocity buffer: only a bounded full-tail commutator remains. This excludes a cutoff equal to one on that buffer, not a varying interior envelope. Review pending.
+
+### JPS36 — Exact two-receiver constraint and the separable partner gap
+
+Source: [current_two_receiver_product_and_separable_partner_gap.md](notes/current_two_receiver_product_and_separable_partner_gap.md), Git blob `c95ec5f2d758034032c85df4e3b65d2586024abd`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: The full two-receiver scalar minimum retains its height boundaries and sending-potential subtraction. Individual heights yield an exact partner Jensen/KL correction; averaged individual sources retain their posterior-rarity cost. Chronological payment is open.
+
+Review: [particle_audit_two_receiver_product_and_partner_gap.md](audits/particle_audit_two_receiver_product_and_partner_gap.md), Git blob `7cd0c0a3b0e4839d1048891e5ebeeb37e80664df`.
+
+### LCD36 — Large positive cap improves the coarse density
+
+Source: [particle_large_cap_coarse_density_and_uniform_lower_log_remainder.md](notes/particle_large_cap_coarse_density_and_uniform_lower_log_remainder.md), Git blob `81eba9001a276f2fb7853b41dc5e3156b7d9c4e9`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: Positive convolution preserves a cap-independent lower log remainder and the sigma>1 physical-row bound. Two actual reference marks give a polynomial native coarse value with all height/gain costs. The full copy derivative is separate.
+
+Review: [root_audit_large_cap_coarse_density.md](audits/root_audit_large_cap_coarse_density.md), Git blob `249c8a07e215567348f9705b809c1e274afda6b3`.
+
+### RDC36 — Large-cap endpoint ridge and the off-cone copy bound
+
+Source: [current_large_cap_endpoint_ridge_and_offcone_copy_activity.md](notes/current_large_cap_endpoint_ridge_and_offcone_copy_activity.md), Git blob `6eeabb1a2b18628e27982db2aab622396c3eac35`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: The finite-cap endpoint density is R^(-d-sigma-1), while its positive boundary copy is R^(-d-sigma); a global entropy-clock constant must grow at least cap/log(cap). A spatially dominated off-cone region has a uniform relative activity bound.
+
+Review: [root_audit_large_cap_endpoint_ridge.md](audits/root_audit_large_cap_endpoint_ridge.md), Git blob `72f0fb3b2a1abbe7634812d5b4315b482938980f`.
+
+### BRC36 — Bounded conditional speed through the recent-jump ridge
+
+Source: [particle_bounded_recent_ridge_clock_and_potential.md](notes/particle_bounded_recent_ridge_clock_and_potential.md), Git blob `616ab8553e696b62425563e66f8bc9717fc017f1`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: A bounded coordinate corrector and projected terminal concentration pay the fixed-width normalized ridge speed after every honest stop, all dimensions and orders. Its bounded potential pays that copy region at a theta-independent multiplicative price. Intermediate and far copy terms remain.
+
+Review: [current_audit_bounded_recent_ridge_clock.md](audits/current_audit_bounded_recent_ridge_clock.md), Git blob `18786ce0cf0225a39c3fe1e7847c599dc2d6c717`.
+
 ## Recovered positive theorems and exact older observer inputs
 
 ASH29 source [root_all_dimension_small_order_original_holder.md](../2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md), blob `4cb588b3b00b872aac4c22cea02941683ebfabaa`, proves the exact target for all d when sigma<=c_d(lambda/Lambda)^2. Its three matching reviews are `80966dfc690c4407777ee4ef92d834b16dd43209`, `9944aad3c34ab6fcdb9ee5343219789e03ce6b14`, and `97020c9945ed9b098b8fb2488cfc2ca93c847d0e`. Root read all four complete texts. The earlier concise overview omitted this theorem; its restoration is not new mathematics. LSH/RSO give a stronger linear-ratio sector in d=1. SPK29 `f8a562a19145681079b7d8df9257dab9020c3e22`, with review `ae8ec6ff9cd21f9e70b749517f82224164862494`, is an actual-law spatial occupation and overlap theorem at small contrast.
@@ -606,10 +734,23 @@ The exact causal bounded-jump copy is inherited CBF32 `5a96f340370216b76984fd1ae
 
 ## Preserved sources and publication
 
-Earlier versions remain under `versions/`. Exact prior navigation is preserved under the registered `docs/research/archive/` destinations. Published milestone 1 is `92b36d81e56bbe55c4770adac8e190c6ca14a58e`; milestone 2 is `f1cf9ed5d328473aa637b132a89e0dbddef32a62`. Milestone 3 is `af8af381abeab87387f6f082edc3ba23b7217068`. Milestone 4 is `a9c4dfe7cb5c8ba5760cc7a8d1735ddeca832ab6`. All four complete inventory and ancestry receipts are in `outputs/`. The present additions remain pending the next ref update and verification.
+Earlier versions remain under `versions/`. Exact prior navigation is preserved under the registered `docs/research/archive/` destinations. Published milestone 1 is `92b36d81e56bbe55c4770adac8e190c6ca14a58e`; milestone 2 is `f1cf9ed5d328473aa637b132a89e0dbddef32a62`. Milestone 3 is `af8af381abeab87387f6f082edc3ba23b7217068`. Milestone 4 is `a9c4dfe7cb5c8ba5760cc7a8d1735ddeca832ab6`. Milestone 5 is `9cdf4594c523033e3969e4c58816efc9d972b3e8`. All five complete inventory and ancestry receipts are in `outputs/`. The present additions remain pending the next ref update and verification.
 
 ## Current gate
 
-DCP/DSP now pay one shrinking-channel terminal potential on the actual law. PMR retains one pair-height tangent and the unchanged-companion baseline. NGC makes the native-gated selected clock small on late tails and permits arbitrary fixed self-completion gain without resets. EGB proves the required quantitative native phase/receiver barrier from the exact EHT/NCE sequence. PKH gives the corresponding complete pair current, including its negative normalization drift and true faces. The current bottleneck is the original selected source's far-relative-velocity loss versus the raw copy term; gate leakage and coarse-to-fine face costs must also be paid. BHC's alternative balanced current and RAC/SRJ reserves retain their exact separate scope.
+The exact native barrier and zero-own-height initialization are now reviewed.
+TEX's time-dependent exponential current pays a central region, but its
+absolute super-fine tail still admits a fast scalar branch. NAI retains the
+small receiving-power entrance price. LCD replaces the fixed-cap exponential
+coarse kernel price by a polynomial one. RDC isolates the large endpoint
+ridge and proves a relative off-cone activity bound; BRC pays the fixed-width
+ridge by a bounded actual-law potential. The full intermediate and far capped
+copy decomposition, on the same weighted carrier, remains open. A global
+cap-independent entropy clock is explicitly false.
 
-GFO/LGO rule out an arbitrarily small velocity Sobolev loss under the original row assumptions. PSM/NPS rule out the proposed generic singular normal-current chain rule, even after removing spatial atoms; their finite atomic jump mechanisms do not refute the target. IAC/MLA/SAC retain a genuine action-contact route but its final scale comparison remains open. No method-specific obstruction is a target counterexample. All original receivers, source constants, true exits and time faces remain literal.
+JPS's exact individual-partner correction offers a separate chronological
+route; its posterior-rarity cost has not been paid. PBE/MBE exclude concrete
+classical counterexample architectures. The one-spatial-mode reduction is
+inherited OSM31, not new here. Correlated multiple modes remain under test.
+No auxiliary obstruction has been promoted to a target counterexample.
+All original receivers, source constants, true exits and time faces remain.

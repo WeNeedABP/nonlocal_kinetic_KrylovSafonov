@@ -1,0 +1,925 @@
+{
+  "schema_version": 1,
+  "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+  "branch": "research/2026-11-21-communication",
+  "observed_at": "2026-11-21 11:06:04 UTC",
+  "window": {
+    "start": "2026-11-21 07:31:32 UTC",
+    "deadline": "2026-11-21 17:31:32 UTC",
+    "status": "ACTIVE_RESEARCH"
+  },
+  "manifest": {
+    "schema_version": 1,
+    "base_tree_sha": "b92a7d86aeca32a4423995f7fcf14be8b8796e1d",
+    "candidate_tree_sha": "02ead3884964cbbcb432362d8e92900d74fb8fcd",
+    "base_leaf_count": 10553,
+    "candidate_leaf_count": 10607,
+    "changes": [
+      {
+        "path": "README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0eee74b1c51ba42a49039b2f0470dc50ea39e5b3",
+        "size": 5142,
+        "upload_required": true
+      },
+      {
+        "path": "SUMMARY.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2e26904984953d05baf55a8887313d8c363d79a2",
+        "size": 124543,
+        "upload_required": true
+      },
+      {
+        "path": "checkpoint.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5a2667c63d0a58eef11af0a90a91a4b1e3c51e1f",
+        "size": 28001,
+        "upload_required": true
+      },
+      {
+        "path": "docs/research/archive/2026-11-21-communication-milestone-04/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "743052350060d3031185d5ef397c5d930791af1c",
+        "size": 5816,
+        "upload_required": false
+      },
+      {
+        "path": "docs/research/archive/2026-11-21-communication-milestone-04/SUMMARY.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a0b98522229173d325723010fa8b918f1046a0dc",
+        "size": 108071,
+        "upload_required": false
+      },
+      {
+        "path": "docs/research/archive/2026-11-21-communication-milestone-04/checkpoint.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "207dbc750442cde681009a305eb8856cc6b99a35",
+        "size": 21814,
+        "upload_required": false
+      },
+      {
+        "path": "docs/research/archive/2026-11-21-communication-milestone-04/research/2026-11-21-communication/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "17febc1456110d7370142375f7b5f287f44c8c47",
+        "size": 5007,
+        "upload_required": false
+      },
+      {
+        "path": "docs/research/archive/2026-11-21-communication-milestone-04/research/2026-11-21-communication/SOURCE_INDEX.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5ca6da5cce07e8135813f0bb0587c37d1d4b985f",
+        "size": 26381,
+        "upload_required": false
+      },
+      {
+        "path": "docs/research/archive/2026-11-21-communication-milestone-04/research/2026-11-21-communication/provenance/preservation.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "58f71b81eafd1d84eef22e59a78a587fd1a384db",
+        "size": 11148,
+        "upload_required": false
+      },
+      {
+        "path": "research/2026-11-21-communication/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cb047d4a074916ef63d6d89fee431b8663f2d8db",
+        "size": 4020,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/SOURCE_INDEX.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7d585d540669828eecd1d1bf48d60baeec90962a",
+        "size": 42618,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/current_audit_mixed_label_action_contact.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "276f9f6d5ea56f5555994a03bd1940610a4b02b4",
+        "size": 6958,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/direct_audit_balanced_hellinger_physical_current.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dc8c362749598a57c07cd2ca497acc85716fa3b0",
+        "size": 10009,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/direct_audit_inside_action_receiving_conjugate.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "02d12982c7006b7de151f1a7aa4d13df783ca8e9",
+        "size": 9121,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/direct_audit_native_gated_receiver_completion.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e00ca356e079d39d948d9b7aa1cd85df3547f613",
+        "size": 8179,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/particle_audit_odd_geometric_frequency_obstruction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dcb68a2a6f425c2bf5f757e07dfad4da25ab370e",
+        "size": 9420,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/particle_audit_quantitative_extended_native_pair_barrier.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "01be26a59271416528884441eb9237e9f55a4e75",
+        "size": 8101,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/particle_audit_same_receiver_observer_jensen_gap.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "47095a74bbf543fa3d43495f4666992af98ab750",
+        "size": 6095,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/particle_audit_self_completed_receiver_potential.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4062b9cf4094599ba43819cfb96734c62d222e8b",
+        "size": 7135,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/particle_audit_slowed_action_two_costate_payment.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "670e81c6dc170e2d22e17f5a5dfe3b04fdafe0c7",
+        "size": 5408,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/particle_audit_terminal_receiver_potential.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cbda69429800de2378b7138f3338932836a859bf",
+        "size": 7012,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/root_audit_bayes_age_carrier_and_receiver_coupling.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ea9b1f060745638e10bc60c33713476ba6aa0eff",
+        "size": 4113,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/root_audit_diagonal_receiving_clock_and_power_potential.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bd64a3c74729decf888e635e08b74cf7140577dc",
+        "size": 8418,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/root_audit_local_occupation_geometric_fourier_obstruction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "567d2150c4815bdec1b1fe5f492f9e638ae6d94d",
+        "size": 5243,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/root_audit_pair_height_midpoint_receiver_source.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4d99ebe5e4cf6a5ba81b694f900f4d9a3cc2da83",
+        "size": 6114,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/root_audit_pair_kernel_current_and_normalized_entropy.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "308a4f2f3b20d1d0791719abf5ef76e5dabcea5f",
+        "size": 6413,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/root_audit_purely_singular_martingale_and_nonatomic_extension.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a94bc05d9a41e4a9fd44b0c5667efbc6d10d08ea",
+        "size": 5864,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/audits/root_audit_scalar_minimum_rate_hellinger_excess.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "51136084b67939299f4aa34bd57adab54221d4a2",
+        "size": 4086,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/current_balanced_hellinger_physical_current_and_height_ledger.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3b3dcbb7eef58f0e55df4acb19e052781353b0be",
+        "size": 22542,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/current_bayes_age_carrier_and_receiver_coupling.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "66130f9d18fe61224befd3a70f0b5fb44c35424f",
+        "size": 11565,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/current_completed_receiver_source_and_scalar_excess_gain.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1e15da45db08bc3661f13af2582e653454f951b7",
+        "size": 8446,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/current_pair_kernel_current_and_normalized_entropy.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "93c0a807fb631a29846ca93fb214029fc513394a",
+        "size": 14775,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/current_same_receiver_observer_jensen_gap.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "91938dc8f0d3c5d7d19e9561bda0be3855fd001d",
+        "size": 12167,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/current_scalar_minimum_rate_hellinger_excess.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f4dd134705fffd3a8ce2d75289a15a527539f608",
+        "size": 9954,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/direct_diagonal_receiver_resolvent_and_parameter_faces.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8f06a7fbc6ee17ca1c000f233912ff4b9dcebaf6",
+        "size": 10299,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/direct_local_occupation_geometric_fourier_obstruction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7c3c24b612927255f6c3f8873bc95534c9356009",
+        "size": 11801,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/direct_multiple_receipt_projection_geometry.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "715fba51e45d85f40f9910316aef6acd67310b38",
+        "size": 11011,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/direct_odd_geometric_frequency_negative_sobolev_obstruction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4bc2d6c0d313a9735507cfd9630ac6cb69b899d1",
+        "size": 13690,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/direct_self_completed_receiver_potential.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "39e9e09b630260025d87780473b27827a26996c5",
+        "size": 12933,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/direct_slowed_action_two_costate_curvature_payment.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "201cf67caf39c5d166416b43076035b09da1dd00",
+        "size": 7574,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/direct_terminal_potential_cancellation_in_first_receipt_ledger.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "88fe198452a301744b46ce32f7454a6a1a8c49be",
+        "size": 5357,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/direct_terminal_receiver_potential_and_full_native_source.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "19d876c7db0a17efe92ba46e5e345efd0ce9a63a",
+        "size": 15588,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/particle_diagonal_clock_sublinear_height_potential.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "297d6fd67064cc6734f4d5273e20cdb1598a88f1",
+        "size": 8774,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/particle_fixed_centre_diagonal_receiving_clock_and_potential.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0aaec6250a661941ad25659646083c50f81902da",
+        "size": 12432,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/particle_inside_action_receiving_conjugate_and_coercivity.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bdaaa2c025c1a3592b21c685b8b1f5d78bfa0c79",
+        "size": 12381,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/particle_mixed_action_geometric_reaction_and_its_limit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e2af3be49721df10b5e4f012dea0fdec7cf1c22b",
+        "size": 9577,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/particle_mixed_label_action_contact_inequality.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "473e5d2ba9b388dc934bd1b56b87ebc512a14196",
+        "size": 12666,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/particle_native_gated_arbitrary_gain_receiver_completion.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "29688d233c9a6a3a0f839ffb2cbb810f19e5c2bc",
+        "size": 12757,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/particle_nonatomic_extension_of_singular_martingale_birth.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "42b1313402a7cb8b157d7f906ba22b13f78a71ae",
+        "size": 5394,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/particle_pair_height_midpoint_receiver_source.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "696e3cf6b250f9253415e7c236845b269fcbb450",
+        "size": 12015,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/particle_purely_singular_martingale_birth_chain_countertest.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4796b48efbe9738e6e407789db92748c74118d2d",
+        "size": 13535,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/notes/root_quantitative_extended_native_pair_barrier.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b8703617035141d548d25fde30cd7080bec2f708",
+        "size": 11013,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/outputs/publication_04_receipt.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "878fbb4e0c6b438c202db571b8133d4dfa87ccb9",
+        "size": 35854,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/provenance/preservation.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3f2b5d42490b0b168674cb46ee315efbd8fbb6d3",
+        "size": 14171,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/versions/current_balanced_hellinger_physical_current_and_height_ledger_v1.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "36d56d0cfcb04517bee2f14d2ddb11d382bf7fd4",
+        "size": 21452,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/versions/current_same_receiver_observer_jensen_gap_v1.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "70b389c7976cacac71feaa9b7e6e890488e2eed5",
+        "size": 11867,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/versions/direct_self_completed_receiver_potential_0638f593.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0638f5934b923b33478074f03b1ebc28b6d226e1",
+        "size": 11560,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/versions/direct_terminal_receiver_potential_and_full_native_source_bb6df3f0.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bb6df3f053cb3d9be4ff3d50714353ed6560762c",
+        "size": 15323,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/versions/particle_inside_action_receiving_conjugate_and_coercivity_c97e3b7e.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c97e3b7e820a8bf3f3ce93d7db9c62a7eb5492b0",
+        "size": 11855,
+        "upload_required": true
+      },
+      {
+        "path": "research/2026-11-21-communication/versions/root_quantitative_extended_native_pair_barrier_4a20ccf2.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4a20ccf240aa9b97d47ad981e051d935913b8aa9",
+        "size": 10856,
+        "upload_required": true
+      }
+    ]
+  },
+  "preflight": {
+    "commands": [
+      "python tools/research_index.py verify --tree-json /workspace/scratch/f7bc6339b0ea/publication_05/candidate_tree.json",
+      "python tools/research_index.py verify --catalog docs/research/catalog-2026-11-06-recovered --tree-json /workspace/scratch/f7bc6339b0ea/publication_05/candidate_tree.json",
+      "python tools/repository_layout.py verify --tree-json /workspace/scratch/f7bc6339b0ea/publication_05/candidate_tree.json --baseline-tree-json /workspace/scratch/f7bc6339b0ea/verification_inputs/8a4de38661f3fbb25ac5ae613f63a1bc90751685.json",
+      "python tools/verify_recovery.py --tree-json /workspace/scratch/f7bc6339b0ea/publication_05/candidate_tree.json --main-tree-json /workspace/scratch/f7bc6339b0ea/verification_inputs/c747b08b2d998cc936ae8bfee9d74942d7809563.json --recovered-tree-json /workspace/scratch/f7bc6339b0ea/verification_inputs/b84ef4c26ed4f389b0c84f55ad7003303ccbf232.json --skip-ancestry",
+      "python tools/research_index.py verify --catalog docs/research/catalog-2026-11-19-integrated --tree-json /workspace/scratch/f7bc6339b0ea/publication_05/candidate_tree.json",
+      "python tools/verify_integration.py --tree-json /workspace/scratch/f7bc6339b0ea/publication_05/candidate_tree.json --source-tree da2eb315fe6bf071c5ed886ea092eadf9d1b9da7=/workspace/scratch/f7bc6339b0ea/verification_inputs/da2eb315fe6bf071c5ed886ea092eadf9d1b9da7.json --source-tree cb6e8a7ba09fe00082f28f9e55929dcd68931331=/workspace/scratch/f7bc6339b0ea/verification_inputs/cb6e8a7ba09fe00082f28f9e55929dcd68931331.json --source-tree b84ef4c26ed4f389b0c84f55ad7003303ccbf232=/workspace/scratch/f7bc6339b0ea/verification_inputs/b84ef4c26ed4f389b0c84f55ad7003303ccbf232.json --source-tree 58482afd6e5d44c392ac7366aed5ec78f7a97da8=/workspace/scratch/f7bc6339b0ea/verification_inputs/58482afd6e5d44c392ac7366aed5ec78f7a97da8.json --source-tree 393ad2a2350cc0a40926cce1cfc1db86b02f1de3=/workspace/scratch/f7bc6339b0ea/verification_inputs/393ad2a2350cc0a40926cce1cfc1db86b02f1de3.json --skip-ancestry"
+    ],
+    "results": [
+      {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "8b2f46",
+          "wall_time_seconds": 0.625619539,
+          "exit_code": 0,
+          "original_token_count": 81,
+          "output": "{\n  \"snapshot_files\": 5229,\n  \"preserved_at_original_path\": 3117,\n  \"relocated_sources\": 2109,\n  \"replaced_navigation_preserved_in_archive\": 3,\n  \"migration_overlay\": true,\n  \"preservation_overlay\": true,\n  \"scope\": \"Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits\",\n  \"failures\": []\n}\n"
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "5f4c88",
+          "wall_time_seconds": 0.599706975,
+          "exit_code": 0,
+          "original_token_count": 81,
+          "output": "{\n  \"snapshot_files\": 5458,\n  \"preserved_at_original_path\": 5444,\n  \"relocated_sources\": 14,\n  \"replaced_navigation_preserved_in_archive\": 0,\n  \"migration_overlay\": true,\n  \"preservation_overlay\": true,\n  \"scope\": \"Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits\",\n  \"failures\": []\n}\n"
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "3674db",
+          "wall_time_seconds": 0.677495445,
+          "exit_code": 0,
+          "original_token_count": 166,
+          "output": "{\n  \"baseline_commit\": \"8a4de38661f3fbb25ac5ae613f63a1bc90751685\",\n  \"baseline_tree\": \"09727a198c0d232c3584ea1e38d64c674f5f6241\",\n  \"baseline_files\": 5267,\n  \"baseline_tree_reconstructed\": true,\n  \"independent_baseline_inventory_checked\": true,\n  \"candidate_files\": 10607,\n  \"candidate_tree\": \"02ead3884964cbbcb432362d8e92900d74fb8fcd\",\n  \"preserved_files\": 5267,\n  \"preserved_by_action\": {\n    \"archived-before-edit\": 13,\n    \"moved\": 2109,\n    \"unchanged\": 3145\n  },\n  \"preservation_overlay_records\": 163,\n  \"preserved_overlay_versions\": 162,\n  \"scope\": \"Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits\",\n  \"failures\": []\n}\n"
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "c74263",
+          "wall_time_seconds": 0.730213876,
+          "exit_code": 0,
+          "original_token_count": 141,
+          "output": "{\n  \"scope\": \"Exact Git identities, documented versions, current navigation and ancestry; not mathematical proof verification\",\n  \"organized_main_files\": 5300,\n  \"organized_main_preserved\": 5300,\n  \"recovered_tip_files\": 5388,\n  \"recovered_tip_preserved\": 5388,\n  \"recovered_additions_preserved_at_original_paths\": 121,\n  \"preserved_navigation_versions\": 162,\n  \"ancestry\": \"NOT CHECKED in tree-JSON mode; verify separately against GitHub\",\n  \"curated_claim_records\": 54,\n  \"current_summary_hash_entries\": 218,\n  \"target_blocks_equal\": true,\n  \"failures\": []\n}\n"
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "78c1b3",
+          "wall_time_seconds": 0.825957272,
+          "exit_code": 0,
+          "original_token_count": 81,
+          "output": "{\n  \"snapshot_files\": 9291,\n  \"preserved_at_original_path\": 9287,\n  \"relocated_sources\": 4,\n  \"replaced_navigation_preserved_in_archive\": 0,\n  \"migration_overlay\": true,\n  \"preservation_overlay\": true,\n  \"scope\": \"Committed Git tree or supplied complete tree JSON; not uncommitted working-tree edits\",\n  \"failures\": []\n}\n"
+        }
+      },
+      {
+        "status": "fulfilled",
+        "value": {
+          "chunk_id": "ab2fe3",
+          "wall_time_seconds": 1.39706219,
+          "exit_code": 0,
+          "original_token_count": 621,
+          "output": "{\n  \"schema_version\": 1,\n  \"repository\": \"lukasniebel/nonlocal_kinetic_KrylovSafonov\",\n  \"scope\": \"Complete source-tree identities, exact preservation, imported indexes, target and maintained links; not mathematical proof verification\",\n  \"mode\": \"complete-tree-json\",\n  \"candidate_ref\": \"HEAD\",\n  \"candidate_tree\": \"02ead3884964cbbcb432362d8e92900d74fb8fcd\",\n  \"candidate_files\": 10607,\n  \"expected_candidate_tree_checked\": false,\n  \"input_branches\": [\n    {\n      \"branch\": \"main\",\n      \"commit\": \"da2eb315fe6bf071c5ed886ea092eadf9d1b9da7\",\n      \"source_files\": 8655,\n      \"preserved_files\": 8655\n    },\n    {\n      \"branch\": \"recovery/integrate-native-overlap-2026-11-06\",\n      \"commit\": \"cb6e8a7ba09fe00082f28f9e55929dcd68931331\",\n      \"source_files\": 5484,\n      \"preserved_files\": 5484\n    },\n    {\n      \"branch\": \"recovery/native-overlap-2026-11-06\",\n      \"commit\": \"b84ef4c26ed4f389b0c84f55ad7003303ccbf232\",\n      \"source_files\": 5388,\n      \"preserved_files\": 5388\n    },\n    {\n      \"branch\": \"research/2026-11-18-late-continuation\",\n      \"commit\": \"58482afd6e5d44c392ac7366aed5ec78f7a97da8\",\n      \"source_files\": 8671,\n      \"preserved_files\": 8671\n    },\n    {\n      \"branch\": \"research/2026-11-19-morning-continuation\",\n      \"commit\": \"393ad2a2350cc0a40926cce1cfc1db86b02f1de3\",\n      \"source_files\": 8961,\n      \"preserved_files\": 8961\n    }\n  ],\n  \"historical_provenance_source_trees\": 0,\n  \"integration_archive_records\": 29,\n  \"verified_integration_archive_records\": 29,\n  \"additions\": [\n    {\n      \"prefix\": \"research/2026-11-18-late-continuation/\",\n      \"files\": 312\n    },\n    {\n      \"prefix\": \"research/2026-11-19-morning-continuation/\",\n      \"files\": 290\n    }\n  ],\n  \"added_research_files\": 602,\n  \"existing_research_files_unchanged\": 7771,\n  \"main_only_research_files_retained\": 296,\n  \"target_blocks_checked\": [\n    \"launch_message.txt\",\n    \"checkpoint.md\",\n    \"docs/research/TARGET.md\"\n  ],\n  \"source_index_citations\": [\n    {\n      \"index\": \"research/2026-11-18-late-continuation/SOURCE_INDEX.md\",\n      \"exact_blob_citations\": 307\n    },\n    {\n      \"index\": \"research/2026-11-19-morning-continuation/SOURCE_INDEX.md\",\n      \"exact_blob_citations\": 245\n    }\n  ],\n  \"maintained_documents_checked\": 15,\n  \"maintained_local_links_checked\": 659,\n  \"ancestry\": \"NOT CHECKED in tree-JSON mode; verify every source tip separately against the published commit\",\n  \"ancestry_checked\": false,\n  \"complete_verification\": false,\n  \"failures\": []\n}\n"
+        }
+      }
+    ]
+  },
+  "verified": {
+    "tree": "02ead3884964cbbcb432362d8e92900d74fb8fcd",
+    "head": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+    "leaves": 10607,
+    "target_unchanged": true,
+    "exact_inventory": true,
+    "ancestry_comparisons": 13
+  },
+  "ancestry": {
+    "candidate_commit": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+    "comparisons": [
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+        "head": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+        "status": "ahead",
+        "ahead_by": 65,
+        "behind_by": 0,
+        "total_commits": 65,
+        "too_large": null,
+        "base_commit": {
+          "sha": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/da2eb315fe6bf071c5ed886ea092eadf9d1b9da7"
+        },
+        "merge_base_commit": {
+          "sha": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/da2eb315fe6bf071c5ed886ea092eadf9d1b9da7"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+        "head": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+        "status": "ahead",
+        "ahead_by": 191,
+        "behind_by": 0,
+        "total_commits": 191,
+        "too_large": null,
+        "base_commit": {
+          "sha": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/cb6e8a7ba09fe00082f28f9e55929dcd68931331"
+        },
+        "merge_base_commit": {
+          "sha": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/cb6e8a7ba09fe00082f28f9e55929dcd68931331"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+        "head": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+        "status": "ahead",
+        "ahead_by": 195,
+        "behind_by": 0,
+        "total_commits": 195,
+        "too_large": null,
+        "base_commit": {
+          "sha": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232"
+        },
+        "merge_base_commit": {
+          "sha": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/b84ef4c26ed4f389b0c84f55ad7003303ccbf232"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+        "head": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+        "status": "ahead",
+        "ahead_by": 62,
+        "behind_by": 0,
+        "total_commits": 62,
+        "too_large": null,
+        "base_commit": {
+          "sha": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/58482afd6e5d44c392ac7366aed5ec78f7a97da8"
+        },
+        "merge_base_commit": {
+          "sha": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/58482afd6e5d44c392ac7366aed5ec78f7a97da8"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+        "head": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+        "status": "ahead",
+        "ahead_by": 49,
+        "behind_by": 0,
+        "total_commits": 49,
+        "too_large": null,
+        "base_commit": {
+          "sha": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/393ad2a2350cc0a40926cce1cfc1db86b02f1de3"
+        },
+        "merge_base_commit": {
+          "sha": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/393ad2a2350cc0a40926cce1cfc1db86b02f1de3"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+        "head": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+        "status": "ahead",
+        "ahead_by": 200,
+        "behind_by": 0,
+        "total_commits": 200,
+        "too_large": null,
+        "base_commit": {
+          "sha": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/c747b08b2d998cc936ae8bfee9d74942d7809563",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/c747b08b2d998cc936ae8bfee9d74942d7809563"
+        },
+        "merge_base_commit": {
+          "sha": "c747b08b2d998cc936ae8bfee9d74942d7809563",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/c747b08b2d998cc936ae8bfee9d74942d7809563",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/c747b08b2d998cc936ae8bfee9d74942d7809563"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "8a4de38661f3fbb25ac5ae613f63a1bc90751685",
+        "head": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+        "status": "ahead",
+        "ahead_by": 202,
+        "behind_by": 0,
+        "total_commits": 202,
+        "too_large": null,
+        "base_commit": {
+          "sha": "8a4de38661f3fbb25ac5ae613f63a1bc90751685",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/8a4de38661f3fbb25ac5ae613f63a1bc90751685",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/8a4de38661f3fbb25ac5ae613f63a1bc90751685"
+        },
+        "merge_base_commit": {
+          "sha": "8a4de38661f3fbb25ac5ae613f63a1bc90751685",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/8a4de38661f3fbb25ac5ae613f63a1bc90751685",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/8a4de38661f3fbb25ac5ae613f63a1bc90751685"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+        "head": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+        "status": "ahead",
+        "ahead_by": 5,
+        "behind_by": 0,
+        "total_commits": 5,
+        "too_large": null,
+        "base_commit": {
+          "sha": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/a2746f4ec8ccca01bb07594adb5ea683807063c0",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/a2746f4ec8ccca01bb07594adb5ea683807063c0"
+        },
+        "merge_base_commit": {
+          "sha": "a2746f4ec8ccca01bb07594adb5ea683807063c0",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/a2746f4ec8ccca01bb07594adb5ea683807063c0",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/a2746f4ec8ccca01bb07594adb5ea683807063c0"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "92b36d81e56bbe55c4770adac8e190c6ca14a58e",
+        "head": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+        "status": "ahead",
+        "ahead_by": 4,
+        "behind_by": 0,
+        "total_commits": 4,
+        "too_large": null,
+        "base_commit": {
+          "sha": "92b36d81e56bbe55c4770adac8e190c6ca14a58e",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/92b36d81e56bbe55c4770adac8e190c6ca14a58e",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/92b36d81e56bbe55c4770adac8e190c6ca14a58e"
+        },
+        "merge_base_commit": {
+          "sha": "92b36d81e56bbe55c4770adac8e190c6ca14a58e",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/92b36d81e56bbe55c4770adac8e190c6ca14a58e",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/92b36d81e56bbe55c4770adac8e190c6ca14a58e"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+        "head": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+        "status": "ahead",
+        "ahead_by": 3,
+        "behind_by": 0,
+        "total_commits": 3,
+        "too_large": null,
+        "base_commit": {
+          "sha": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/f1cf9ed5d328473aa637b132a89e0dbddef32a62"
+        },
+        "merge_base_commit": {
+          "sha": "f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/f1cf9ed5d328473aa637b132a89e0dbddef32a62",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/f1cf9ed5d328473aa637b132a89e0dbddef32a62"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+        "head": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+        "status": "ahead",
+        "ahead_by": 11,
+        "behind_by": 0,
+        "total_commits": 11,
+        "too_large": null,
+        "base_commit": {
+          "sha": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/0a04d2e31ea495a6d9a360483f42154d694d959e",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/0a04d2e31ea495a6d9a360483f42154d694d959e"
+        },
+        "merge_base_commit": {
+          "sha": "0a04d2e31ea495a6d9a360483f42154d694d959e",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/0a04d2e31ea495a6d9a360483f42154d694d959e",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/0a04d2e31ea495a6d9a360483f42154d694d959e"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "af8af381abeab87387f6f082edc3ba23b7217068",
+        "head": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+        "status": "ahead",
+        "ahead_by": 2,
+        "behind_by": 0,
+        "total_commits": 2,
+        "too_large": null,
+        "base_commit": {
+          "sha": "af8af381abeab87387f6f082edc3ba23b7217068",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/af8af381abeab87387f6f082edc3ba23b7217068",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/af8af381abeab87387f6f082edc3ba23b7217068"
+        },
+        "merge_base_commit": {
+          "sha": "af8af381abeab87387f6f082edc3ba23b7217068",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/af8af381abeab87387f6f082edc3ba23b7217068",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/af8af381abeab87387f6f082edc3ba23b7217068"
+        }
+      },
+      {
+        "repository_full_name": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+        "base": "a9c4dfe7cb5c8ba5760cc7a8d1735ddeca832ab6",
+        "head": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+        "status": "ahead",
+        "ahead_by": 1,
+        "behind_by": 0,
+        "total_commits": 1,
+        "too_large": null,
+        "base_commit": {
+          "sha": "a9c4dfe7cb5c8ba5760cc7a8d1735ddeca832ab6",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/a9c4dfe7cb5c8ba5760cc7a8d1735ddeca832ab6",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/a9c4dfe7cb5c8ba5760cc7a8d1735ddeca832ab6"
+        },
+        "merge_base_commit": {
+          "sha": "a9c4dfe7cb5c8ba5760cc7a8d1735ddeca832ab6",
+          "url": "https://api.github.com/repos/lukasniebel/nonlocal_kinetic_KrylovSafonov/commits/a9c4dfe7cb5c8ba5760cc7a8d1735ddeca832ab6",
+          "html_url": "https://github.com/lukasniebel/nonlocal_kinetic_KrylovSafonov/commit/a9c4dfe7cb5c8ba5760cc7a8d1735ddeca832ab6"
+        }
+      }
+    ]
+  },
+  "post_integration": {
+    "schema_version": 1,
+    "repository": "lukasniebel/nonlocal_kinetic_KrylovSafonov",
+    "scope": "Complete source-tree identities, exact preservation, imported indexes, target and maintained links; not mathematical proof verification",
+    "mode": "complete-tree-json",
+    "candidate_ref": "9cdf4594c523033e3969e4c58816efc9d972b3e8",
+    "candidate_tree": "02ead3884964cbbcb432362d8e92900d74fb8fcd",
+    "candidate_files": 10607,
+    "expected_candidate_tree_checked": true,
+    "input_branches": [
+      {
+        "branch": "main",
+        "commit": "da2eb315fe6bf071c5ed886ea092eadf9d1b9da7",
+        "source_files": 8655,
+        "preserved_files": 8655
+      },
+      {
+        "branch": "recovery/integrate-native-overlap-2026-11-06",
+        "commit": "cb6e8a7ba09fe00082f28f9e55929dcd68931331",
+        "source_files": 5484,
+        "preserved_files": 5484
+      },
+      {
+        "branch": "recovery/native-overlap-2026-11-06",
+        "commit": "b84ef4c26ed4f389b0c84f55ad7003303ccbf232",
+        "source_files": 5388,
+        "preserved_files": 5388
+      },
+      {
+        "branch": "research/2026-11-18-late-continuation",
+        "commit": "58482afd6e5d44c392ac7366aed5ec78f7a97da8",
+        "source_files": 8671,
+        "preserved_files": 8671
+      },
+      {
+        "branch": "research/2026-11-19-morning-continuation",
+        "commit": "393ad2a2350cc0a40926cce1cfc1db86b02f1de3",
+        "source_files": 8961,
+        "preserved_files": 8961
+      }
+    ],
+    "historical_provenance_source_trees": 0,
+    "integration_archive_records": 29,
+    "verified_integration_archive_records": 29,
+    "additions": [
+      {
+        "prefix": "research/2026-11-18-late-continuation/",
+        "files": 312
+      },
+      {
+        "prefix": "research/2026-11-19-morning-continuation/",
+        "files": 290
+      }
+    ],
+    "added_research_files": 602,
+    "existing_research_files_unchanged": 7771,
+    "main_only_research_files_retained": 296,
+    "target_blocks_checked": [
+      "launch_message.txt",
+      "checkpoint.md",
+      "docs/research/TARGET.md"
+    ],
+    "source_index_citations": [
+      {
+        "index": "research/2026-11-18-late-continuation/SOURCE_INDEX.md",
+        "exact_blob_citations": 307
+      },
+      {
+        "index": "research/2026-11-19-morning-continuation/SOURCE_INDEX.md",
+        "exact_blob_citations": 245
+      }
+    ],
+    "maintained_documents_checked": 15,
+    "maintained_local_links_checked": 659,
+    "ancestry": "Exact GitHub comparison receipt checked for every recorded input branch tip",
+    "ancestry_checked": true,
+    "complete_verification": true,
+    "failures": []
+  }
+}
+

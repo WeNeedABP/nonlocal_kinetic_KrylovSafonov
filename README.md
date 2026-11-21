@@ -3,13 +3,13 @@
 **OPEN_TARGET; ACTIVE_RESEARCH.** The complete unchanged problem is
 [TARGET.md](docs/research/TARGET.md): uniform interior Euclidean Hölder
 regularity for bounded classical solutions with merely measurable,
-increment-even, stable-comparable velocity kernels. There is no complete
-unrestricted proof or target counterexample.
+increment-even, stable-comparable velocity kernels. No complete unrestricted
+proof or target counterexample has been obtained.
 
 Fixed window: **21 November 2026, 07:31:32–17:31:32 UTC**
 (08:31:32–18:31:32 Europe/Zurich). Branch:
 `research/2026-11-21-communication`. Latest verified publication:
-`a9c4dfe7cb5c8ba5760cc7a8d1735ddeca832ab6`.
+`9cdf4594c523033e3969e4c58816efc9d972b3e8`.
 [Checkpoint](checkpoint.md) · [Exact proof/review index](research/2026-11-21-communication/SOURCE_INDEX.md)
 · [Current research directory](research/2026-11-21-communication/README.md).
 
@@ -21,65 +21,50 @@ Fixed window: **21 November 2026, 07:31:32–17:31:32 UTC**
 [Proof](research/2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md)
 and [review](research/2026-11-18-morning-continuation/audits/audit_all_dimension_small_order_original_holder.md).
 LSH/RSO give a stronger linear-ratio sector in d=1. **Near order two:**
-for every d and fixed contrast, the exact target holds when
-`s_bar(d,lambda,Lambda)<s<1`.
-[Corollary](research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md),
-[compactness proof](research/legacy-root/notes/2026-10-26b/near_local_weighted_holder_blowup_20261026b.md),
+for every d and fixed contrast, the exact target holds for s sufficiently
+close to one. [Corollary](research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md)
 and [chain review](research/legacy-root/notes/2026-10-26b/near_local_chain_independent_audit_20261026b.md).
-These are inherited results. Local openness in the order does not connect
-all remaining orders.
+These are inherited results. Local openness does not connect all orders.
 
-## Strongest supported current construction
+## Strongest current construction
 
-NCE36 supplies one compatible native complete-current/height sequence.
-Its actual particles have full original even rows, finite càdlàg heights,
-optional source budgets, and all-time native own-height and genuine
-receiving traces. **EGB36** now preserves the quantitative logarithmic pair
-barrier through the envelope limit, using full contact probabilities and
-Jensen. [EGB proof](research/2026-11-21-communication/notes/root_quantitative_extended_native_pair_barrier.md).
-It does not identify a common-noise contact process or an all-velocity trace
-at an independently chosen crossing.
+**NCE/EGB/NAI** give one complete native current, its actual finite-height
+particles and receivers, a quantitative logarithmic separation barrier, and
+initialization at the original zero-height anchors. Their spatial gap is
+structurally positive. A full-phase midpoint receiver has short expected count
+`O(T^(1+sigma))`; its true receiving-power price is explicit.
+[Native initialization and price](research/2026-11-21-communication/notes/particle_zero_anchor_initialization_and_full_phase_receiver_price.md).
+One global receiver potential retains all actual post-heights and time faces.
 
-**DCP/DSP36** use inherited actual terminal concentration to pay one
-shrinking-channel receiver potential, with bounded or sublinear height
-cost and no scale resets. **PMR36** works on the independent actual pair:
-a broad midpoint channel has one total-height tangent and a real unchanged-
-companion baseline in its receiving source. **NGC36** uses the native
-spatial gate to obtain an arbitrarily large fixed self-completion coefficient
-on one global potential. [Pair source](research/2026-11-21-communication/notes/particle_pair_height_midpoint_receiver_source.md)
-and [native-gated completion](research/2026-11-21-communication/notes/particle_native_gated_arbitrary_gain_receiver_completion.md).
+**TEX** gives an exact time-dependent exponential current and pays a growing
+central copy region at every order. Its remaining absolute tail still admits
+a fast scalar branch. **LCD/RDC** improve the initial observation price to a
+polynomial, and distinguish a controlled off-cone region from a large
+recent-jump endpoint ridge. A global cap-independent entropy clock is false.
+[Enlarged observer](research/2026-11-21-communication/notes/particle_large_cap_coarse_density_and_uniform_lower_log_remainder.md)
+and [ridge/off-cone comparison](research/2026-11-21-communication/notes/current_large_cap_endpoint_ridge_and_offcone_copy_activity.md).
 
-**PKH36** gives the corresponding normalized pair-kernel current, including
-its adverse dimension drift, kernel/height entropy, full original-row
-receiving excess and true faces. **BHC36** gives an alternative balanced
-Hellinger current, including output-indexed heights. Both retain the raw
-copy term. [Pair current](research/2026-11-21-communication/notes/current_pair_kernel_current_and_normalized_entropy.md).
-Earlier BRR/GRC/CLC, WTA/WNC, FSP and LAR provide paid receiver moments,
-unnormalized currents, exact conjugates and an original-row gain on good
-sources; their exact hypotheses and unpaid normalizations remain indexed.
+**BRC** pays the fixed-width ridge by a bounded actual-law crossing potential,
+after every honest stopping time, in all dimensions and orders. Its
+exponential-weight cost is independent of the height exponent and observer
+cap. [Proof](research/2026-11-21-communication/notes/particle_bounded_recent_ridge_clock_and_potential.md)
+and [independent review](research/2026-11-21-communication/audits/current_audit_bounded_recent_ridge_clock.md).
+The rest of the copy current remains open. JPS's individual-partner entropy
+identity is a separate chronological route, with its rarity cost retained.
 
-## Checked obstructions and conditional routes
+## Checked limits and current bottleneck
 
-GFO/LGO prove a positive negative-Sobolev loss threshold for actual velocity
-occupation, including fixed-compact occupation from a fixed smooth start.
-An arbitrarily small velocity regularity loss is unavailable. PSM/NPS show
-that even entirely singular planar occupation with nonatomic spatial laws
-can support positive quadratic production; generic Borel normal-current
-chain rules cannot close the spatial argument. Their atomic finite-jump
-mechanism is **not** a target counterexample.
+GFO/LGO rule out arbitrarily small velocity Sobolev loss; PSM/NPS rule out a
+generic singular normal-current chain rule. Neither is a target counterexample.
+PBE/MBE exclude shared-period classical encodings and a single changing
+kinetic chirp under their genuine bounded-source equations. The one-spatial-mode
+reduction was already established in OSM31. Correlated multiple modes remain
+under test.
 
-The IAC/MLA/SAC action-contact route retains both costates and pays large
-curvature for sigma>1, but its scale comparison remains open. A linear
-terminal-potential insertion cancels from the older ASH first-receipt ledger.
-No auxiliary counter-test has been promoted to a refutation of the target.
-
-## Current bottleneck and next action
-
-Compare the actual paired receiving source and true receiving excess with
-the complete raw copy current. The source still loses
-`(1+|V_0-V_1|/h^(1/sigma))^(-sigma)` at far relative velocities. A valid
-comparison must also pay spatial-gate leakage, coarse mass and true exits.
-The current concrete tests use the native-gated completion and a possible
-power reservoir; all source constants, receivers and time faces stay literal.
-Research is active within the fixed window; candidate/review status is exact
-in the source index.
+**Next action:** complete the intermediate and far copy decomposition outside
+BRC's fixed tube on the same weighted native carrier. Keep the enlarged
+observer's full far tail, initial price, true receivers and exits. Test the
+growing-width crossing potential and partner entropy chronology; independently
+test correlated classical modes against the exact fixed-tuple criterion.
+Candidate and review status is recorded in the source index. Research continues
+within the fixed window.

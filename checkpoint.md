@@ -5,7 +5,7 @@
 **OPEN_TARGET; ACTIVE_RESEARCH.** Newly authorized 10-hour project window.
 Observed start: **2026-11-21 07:31:32 UTC** (08:31:32 Europe/Zurich).
 Fixed deadline: **2026-11-21 17:31:32 UTC** (18:31:32 Europe/Zurich).
-Latest observed clock used here: **2026-11-21 10:54:55 UTC**.
+Latest observed clock used here: **2026-11-21 11:33:16 UTC**.
 The deadline is fixed across resumptions. Explicit PROJECT_WINDOW_BUDGET=10 hours
 controls over inherited four-hour wording. No execution boundary has occurred;
 this is a live resumable checkpoint and research continues.
@@ -47,9 +47,15 @@ Receipt: `outputs/publication_03_receipt.json` in this window.
 receipt at 10:06:09 UTC. Its complete 10553-leaf inventory, unchanged target,
 twelve ancestry comparisons and all six preservation gates passed, with
 complete integration verification. Receipt: `outputs/publication_04_receipt.json`.
+**Published milestone 5:** commit
+`9cdf4594c523033e3969e4c58816efc9d972b3e8`, tree
+`02ead3884964cbbcb432362d8e92900d74fb8fcd`, ref observed 11:04:57 UTC,
+receipt 11:06:04 UTC. Its complete 10607-leaf inventory, unchanged target,
+thirteen ancestry comparisons and all six preservation gates passed, with
+complete integration verification. Receipt: `outputs/publication_05_receipt.json`.
 This is the current verified remote tip; newer work is pending publication.
-Exact milestone-1 through milestone-4 navigation/provenance bytes are
-registered archives; preservation.json now has 28 archive records.
+Exact milestone-1 through milestone-5 navigation/provenance bytes are
+registered archives; preservation.json now has 34 archive records.
 
 Authoritative target: `docs/research/TARGET.md`, Git blob
 `7cec0ec9965a2ec783f4c80b2af915ee29632f24`, from the complete original marked
@@ -412,20 +418,89 @@ posterior saddle. The old ASH/CRS record route must retain its conditioned
 height cap and source-versus-tail cost; d=1 already has all-order record
 regularity, so missing preparation energy is not its only bottleneck.
 
+## Zero anchors, exact exponential current, and the enlarged observer
+
+**TEX36 (reviewed, d4ab011d23a6f9fe8e8893ca6329ef7d9f4fb67c):**
+g=exp(-tau^p U) has the exact adverse time face -p D L/tau. The full
+even original row has a score-free negative conjugate bound. A genuine
+power source pays a growing central region for a nonempty parameter
+interval at every order. The residual is ABSOLUTE, not relative to D.
+The scalar D=exp(-2 tau^(p+1)/sigma) satisfies the proved inequality;
+there is no closing conclusion from its small absolute error.
+NGP/PCE are reviewed all-gain constructions with distinct true sources.
+NFL's reviewed future lower bound strengthens the same fine upper face,
+but gives no lower overlap. NLC's near-linear extension remains a candidate.
+
+**NAI36 v2 (reviewed, 8b278d134f60fb82c01b09d56282491317c723ed):**
+The complete native current can start at each own zero-height sharp anchor.
+At a positive good entrance delta its height mean is O(delta); no HSP path
+at exactly zero is asserted. Original DSC already forces a structural
+positive spatial anchor gap. The full-phase midpoint radius
+h^(1/sigma)+|W|+|D|/h gives a genuine ungated receiver, count O(T^(1+sigma)),
+and uncompleted true post-power price O(T^(1+sigma-a sigma)). Its coarse
+bound retains theta*eta times this price. Merely comparing its exponent
+with 1+1/sigma does not close the copy/source inequality: the native
+sending floor is absent at the macroscopic spatial anchor.
+
+**LCD/RDC36 (reviewed):** Keeping copy amplitude fixed while enlarging its
+positive cap preserves the lower log remainder by convolution. For
+sigma>1 this gives a cap-independent physical L log K lower bound -C/h.
+Two actual reference marks give K_T(x,v)>=c T^(d+2sigma+2) on a fixed
+spatial annulus/bounded velocity, when cap>=L T^(-1-1/sigma). Thus the
+normalized native coarse value is polynomial in T, with its unchanged
+gain/height price. RDC proves a uniform off-cone relative activity bound,
+but also a sharp endpoint ridge: p_C(X,Rtheta)~R^(-d-sigma-1), whereas
+B_C p_C~R^(-d-sigma) for bounded X and R<=cap/2. The global entropy-clock
+constant must grow at least cap/log(cap). The primary Hou--Zhang theorem
+is used only for additive mark-only reference kernels, within its scope.
+
+**BRC36 (independently reviewed, 616ab8553e696b62425563e66f8bc9717fc017f1):**
+Root's bounded corrector phi(X_j)V_j/sqrt(r0^2+V_j^2), reconstructed by
+height and audited by current, pays the fixed-width recent-ridge speed
+after every honest stop, all d and all sigma. Its negative errors are
+projected soft TPD clocks; no first velocity moment is used. The bounded
+future potential P gives U=S+(gamma/theta)P and pays gamma times the
+ridge clock at the fixed coarse factor exp(-gamma K), independent of
+theta and cap. This does not pay the full intermediate or far capped tail.
+
+**JPS36 (reviewed):** The exact two-receiver constrained minimum retains
+its nonnegative boundaries and threshold e[L_native-S-2eta P]-log(r0r1).
+Separate individual heights permit a stronger partner Jensen/KL term;
+averaging individual channels preserves actual adaptation but introduces
+an explicit posterior-rarity comparison. Its chronological payment is open.
+
+**Classical counterexample lane:** PBE36 is independently reviewed: a
+shared fixed velocity period of row and solution forces a spatial
+Lipschitz bound and the target for that subclass. MBE36 is also reviewed:
+the exact moving-period commutator is retained, and a single chirp
+A(t)cos[eta(t)v-eta'(t)x] satisfies every gamma<sigma/(1+sigma) in d=1
+under its original bounded-source equation. BPE's fixed-buffer extension
+is written and review pending. The fresh one-mode convex reduction was
+identified as inherited OSM31 (314d6360dc0968ca75a4394183cc2532c122c668),
+not new progress. The actual remaining counterexample probe concerns
+correlated multiple spatial phases with a genuine bounded source.
+
+**Next executable actions:** complete the copy decomposition outside BRC's
+fixed tube, retaining the true large-cap far tail and SAME potential.
+Test a logarithmic growing-width crossing correction and the actual partner
+entropy chronology. Independently continue the correlated-mode inverse
+Pucci construction, with all velocity tails and the fixed-tuple/all-exponent
+criterion. No complete candidate exists yet; target remains OPEN_TARGET.
+
 ## Preservation and continuation
 
-No actual execution boundary has occurred. At 10:54:55 UTC the measured
-elapsed time is 3 hours 23 minutes 23 seconds. The fixed deadline remains
+No actual execution boundary has occurred. At 11:33:16 UTC the measured
+elapsed time is 4 hours 1 minute 44 seconds. The fixed deadline remains
 17:31:32 UTC. Root and all three workers continue substantive research;
 ordinary commits and pushes remain authorized.
 
-For milestone5, freeze task-owned bytes over the COMPLETE milestone4 tree,
+For milestone6, freeze task-owned bytes over the COMPLETE milestone5 tree,
 run all six preservation gates, create a SHA-only tree and commit, and update
 the branch with expected_sha and force=false. Compare every published leaf,
-the unchanged literal target and all source ancestry. Include milestone4's
+the unchanged literal target and all source ancestry. Include milestone5's
 receipt. Stage base:
-`/workspace/scratch/f7bc6339b0ea/publication_04/candidate_tree.json`.
-The six exact milestone4 navigation/provenance files are already archived.
+`/workspace/scratch/f7bc6339b0ea/publication_05/candidate_tree.json`.
+The six exact milestone5 navigation/provenance files are already archived.
 Do not use the selective local inventory as the complete repository.
 Research continues after publication; compaction is not an execution boundary.
 
