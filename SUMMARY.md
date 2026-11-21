@@ -20,12 +20,12 @@ SUMMARY: Persistent Mathematical Research Goal
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
 FILE: checkpoint.md
-SOURCE_HASH: a812c4098575864af8d8f1799d17f3cc510b31b3
+SOURCE_HASH: f0ab739178897dc3f7fbc6fc161bd8f0f658f69c
 SUMMARY: Research checkpoint — 20 November 2026, duality-contact continuation
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
 FILE: README.md
-SOURCE_HASH: 07aa2f1f8426d631d057ca83988e25d67c6821c1
+SOURCE_HASH: d69e461cb84905e9185fcc2a8a05e4fc22e18d45
 SUMMARY: Nonlocal kinetic Krylov–Safonov research
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
@@ -978,75 +978,154 @@ SOURCE_HASH: f000adfbd3344cefdd5206f777c8e76c522dc803
 STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
 SUMMARY: CPH36 — Conditional positive height moments at the natural kinetic observation scale
 REVIEW: research/2026-11-21-communication/audits/direct_audit_conditional_power_height.md (46a69e1f7a748cc42e117424c1affee657cc3dbb)
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
 FILE: research/2026-11-21-communication/notes/current_log_scale_classifier_and_cohort_budget.md
 SOURCE_HASH: 9a7f98efee6a63bcf729b46450ef0ff8543d3b41
-STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
 SUMMARY: CLC36 — Exact height tails pay the full unnormalized copy-current budget
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+REVIEW: research/2026-11-21-communication/audits/particle_audit_log_scale_classifier_and_cohort_budget.md (45c87f39e8101ef7985b63eedd00cc8d263dd394)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
 FILE: research/2026-11-21-communication/notes/direct_common_receiver_log_scale_brier_overlap.md
 SOURCE_HASH: cff69f993c07d0d5ea11845a2d0d7746cfda86fd
-STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
 SUMMARY: CBO36 — Actual common receivers pay the logarithmic scale integral of spatial Brier overlap
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+REVIEW: research/2026-11-21-communication/audits/root_audit_common_receiver_brier_overlap.md (bca30e5543e09b737357dc522b4da14cfc9f8037)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
 FILE: research/2026-11-21-communication/notes/direct_optional_survival_debit_and_sharp_birth_cost.md
 SOURCE_HASH: 1689b5f3cc5669909079f596661a32554b04c1f3
 STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
 SUMMARY: OSD36 — The survival endpoint pays disjoint first births, and its local loss can be order one
 REVIEW: research/2026-11-21-communication/audits/root_audit_survival_debit_sharp_cost.md (e6f2083939bf1f273ae7b157e0c921285ca93052)
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
 FILE: research/2026-11-21-communication/notes/particle_bounded_resolvent_receiver_and_inverse_rate.md
 SOURCE_HASH: ccdb94ff0fec0979e51eb7a9b05972db879b187a
 STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
 SUMMARY: BRR36 — Bounded height reservoirs and positive inverse-height sending rates
 REVIEW: research/2026-11-21-communication/audits/current_audit_bounded_resolvent_receiver.md (a8b6d886e2d317a744e27f431bd7a1772331534a)
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
 FILE: research/2026-11-21-communication/notes/particle_common_receiver_logarithmic_spatial_energy.md
 SOURCE_HASH: 61ef82b11e87c9b4edefaf3b185854f631b77df5
 STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
 SUMMARY: RLE36 — Common actual receivers give finite logarithmic spatial energy
 REVIEW: research/2026-11-21-communication/audits/direct_audit_common_receiver_logarithmic_energy.md (c5262da2407469b8378713c6e181796a6415fe36)
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
 FILE: research/2026-11-21-communication/notes/particle_full_student_receiving_channel.md
 SOURCE_HASH: b714ba4d29f3c1a5689aa7ed062452268f885747
 STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
 SUMMARY: STR36 — Full Student receivers preserve the bounded-resolvent budget
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
 FILE: research/2026-11-21-communication/notes/particle_general_bounded_reservoir_and_near_critical_rate.md
 SOURCE_HASH: f71ee2b694cfcf54b79bd6b98f7f640161193829
 STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
 SUMMARY: GRC36 — A sharp bounded reservoir and almost reciprocal-height source rates
 REVIEW: research/2026-11-21-communication/audits/root_audit_general_bounded_receiver_reservoir.md (58bf35664ff3fbafa6466bf18f329c6ac17cb26a)
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
 FILE: research/2026-11-21-communication/notes/particle_log_debit_fresh_receiver_reservoir.md
 SOURCE_HASH: 98452088618a025e8a070ea0b5568c8dba24ccfa
-STATUS: SCOPED_AUXILIARY_WITH_PARTLY_COAUTHORED_WRITTEN_REVIEW
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
 SUMMARY: LFR36 — A logarithmic debit creates actual fresh receivers with finite height
-REVIEW: research/2026-11-21-communication/audits/root_review_logarithmic_receiver_reservoir.md (fd315912da8add3df419a8da1432a9e40a154d23)
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+REVIEW: research/2026-11-21-communication/audits/direct_audit_logarithmic_receiver_reservoir.md (e8a6a1cf02f61b2c660e2978d6f57bda264cae17)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
 FILE: research/2026-11-21-communication/notes/particle_optional_first_receiver_with_original_height.md
 SOURCE_HASH: 645e4859cca9b40aeacf4b238c879fd7c1277f57
 STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
 SUMMARY: OFH36 — Optional first-receiver cohorts retain a finite original-height budget
 REVIEW: research/2026-11-21-communication/audits/root_audit_optional_first_receiver_height.md (1381848c110865c2ae4154354d86486134ada71c)
-DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
 FILE: research/2026-11-21-communication/README.md
-SOURCE_HASH: 4b1e92b4f188fd5e6ff1af7654f50cc1678efbf9
+SOURCE_HASH: 3c512c96a86aa9ca1415d92a8f29c8cd8cd70219
 SUMMARY: Genuine receiver cohorts and the native communication gate
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current navigation and exact claim scopes; target open.
 
 FILE: research/2026-11-21-communication/SOURCE_INDEX.md
-SOURCE_HASH: fc92e8936db5e38e65851d42304e45661fbee66e
+SOURCE_HASH: 762b80d81767cca304ac27147ae3b1646a5f87b9
 SUMMARY: Exact source and review index — 21 November communication window
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current navigation and exact claim scopes; target open.
+
+
+FILE: research/2026-11-21-communication/notes/current_bounded_reservoir_hellinger_receiver_bound.md
+SOURCE_HASH: 7946d585cb3342d6067c8f38df5ac217958a5248
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: BHR36 — Bounded reservoir and Hellinger payment of conditional receivers
+REVIEW: research/2026-11-21-communication/audits/root_audit_bounded_hellinger_receiver_reservoir.md (69ad525b0aabafe36f218f25c47104916b6583f4)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
+
+
+FILE: research/2026-11-21-communication/notes/current_conditional_receiver_height_forecast_reservoir.md
+SOURCE_HASH: 90656a8601bd80b27717fae33150dd76c5e40b40
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: CDR36 — A conditional receiving-height reservoir on the same fresh source
+REVIEW: research/2026-11-21-communication/audits/root_audit_conditional_receiver_forecast_reservoir.md (cb9c88b9a751693817aa8a1bb65f062716dbf26b)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
+
+
+FILE: research/2026-11-21-communication/notes/current_native_receiver_pair_lift_and_ambiguity_tilt.md
+SOURCE_HASH: 3e69607223177a83ac20a8cd11c244d4360b2bcf
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: NRL36 — The true-receiver lift of the positive binary current
+REVIEW: research/2026-11-21-communication/audits/root_audit_native_receiver_pair_lift.md (cde7853a7eea7d869fc3cb99af2692531ecc78a0)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
+
+
+FILE: research/2026-11-21-communication/notes/direct_brier_dini_does_not_imply_shannon_dini.md
+SOURCE_HASH: b1d333bcc2712310f5720ec433e47ab725997b53
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: BSG36 — The receiving first moment pays Brier Dini cost, but not Shannon Dini cost
+REVIEW: research/2026-11-21-communication/audits/root_audit_brier_shannon_height_gap.md (076162f580aa79298e1253516e7f15121585f5ca)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
+
+
+FILE: research/2026-11-21-communication/notes/direct_exact_signed_cauchy_current_and_zero_jump_debit.md
+SOURCE_HASH: 0d32f0fd9812af8065eef9e74e424f6cc782e05f
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: SCD36 — An exact signed Cauchy current and the missing chronological debit
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
+
+
+FILE: research/2026-11-21-communication/notes/direct_fixed_prior_normalized_current_spatial_multiscale.md
+SOURCE_HASH: 0e833ed4eefa809585cc031d2b9a25388f23fd11
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: FNC36 — A fixed spatially segregated prior has finite unnormalized current and divergent normalized current
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
+
+
+FILE: research/2026-11-21-communication/notes/direct_short_block_chirps_and_lacunary_spatial_readout.md
+SOURCE_HASH: f0e68f90905257b5975c9914026a18dcacf4931f
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: LCR36 — Short kinetic blocks, velocity chirps, and the CSI spatial readout test
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
+
+
+FILE: research/2026-11-21-communication/notes/particle_actual_crossing_receiver_mean_trace_test.md
+SOURCE_HASH: de2918c3a1148faffcd37038b8fac6ee9530950c
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: PXT36 — Actual stable jumps allow a logarithmically singular receiver mean
+REVIEW: research/2026-11-21-communication/audits/direct_audit_actual_crossing_receiver_mean.md (922ae485fc9d4ebffdaf19ef2996c2eba24cd6b5)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
+
+
+FILE: research/2026-11-21-communication/notes/particle_hnu_complete_feature_compactness_incompatibility.md
+SOURCE_HASH: 7f367f6deeef289bb0085154048f9ab82aefa361
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: HFC36 — Why HNU's uniform contact compact cannot survive the complete current
+REVIEW: research/2026-11-21-communication/audits/root_audit_hnu_complete_current_incompatibility.md (9da522c0e08e6a77623d10aaa882730362e70988)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
+
+
+FILE: research/2026-11-21-communication/notes/particle_predictable_receiver_mean_and_spatial_sublevels.md
+SOURCE_HASH: 2072c9abdaf9bcf1747f461bd4b986c62617695f
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: PGS36 — Predictable good receivers and separated spatial source sublevels
+REVIEW: research/2026-11-21-communication/audits/root_audit_predictable_receiving_mean_sublevels.md (3f32fd740c7f03085774b0eb3ec41757ff035e13)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 

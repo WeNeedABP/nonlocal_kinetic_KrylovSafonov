@@ -1,56 +1,61 @@
-# Genuine receiver cohorts and the native communication gate
+# Genuine receivers and the remaining native communication problem
 
-21 November 2026. Fixed 10-hour window: 07:31:32–17:31:32 UTC.
-**OPEN_TARGET; ACTIVE_RESEARCH.** This is not a closeout.
+**OPEN_TARGET; ACTIVE_RESEARCH.** The fixed authorized window is
+2026-11-21 07:31:32–17:31:32 UTC. The complete target is
+[../../docs/research/TARGET.md](../../docs/research/TARGET.md).
+The exact current proofs and review hashes are in [SOURCE_INDEX.md](SOURCE_INDEX.md).
 
-The authoritative [target](../../docs/research/TARGET.md) is unchanged.
-The selected base is a2746f4ec8ccca01bb07594adb5ea683807063c0 on
-research/2026-11-20-duality-contact, newer than merged main 0a04d2e.
-Its recovery note records an actual workspace interruption. Root navigation
-had not yet incorporated all recovered sources; this run does not treat its
-old ACTIVE label or deadline as current authorization.
+## Mathematical state
 
-## Supported chain
+The actual HSP particle supplies a finite cadlag auxiliary height and native
+own-point trace. OFH/LFR/BRR/GRC turn its physical velocity jumps into genuine
+common-density receivers with paid first heights. These operations preserve
+all original future jumps. GRC gives the sharp bounded-concavity payment;
+BHR adds an output-conditional version at the natural kinetic scale through
+a retained Hellinger debit. BHR is for the source-position observer specified
+in that proof, not an exact position or an arbitrary phase observation.
 
-HSP35's actual augmented law and complete physical current are the declared
-inputs. OFH36 extracts an optional first reserved receiving jump and retains
-its actual descendants. LFR36 uses a sender factor 1/(1+H) and the exact
-logarithmic jump remainder to pay all selected receiver heights once.
-BRR36 strengthens the extraction with the bounded height resolvent and its
-inverse-power source-rate bound: a finite-almost-sure height suffices to
-obtain a positive, finite-mean, unweighted velocity-product birth cohort.
+CLC proves that integrable first-height tails pay the full unnormalized
+marked copy current across birth, age, and logarithmic copy scale. CBO gives
+an exact maximal-overlap coupling of genuine source positions and a finite
+spatial Brier Dini integral. BSG shows why a Shannon Dini replacement needs
+more than one height moment. PGS retains predictable good receivers whose
+opposite spatial source supports are separated closed sets. PXT shows that
+an actual scalar-height clock alone need not have a finite trace at a
+selected transverse crossing; its countermodel lacks the native common fields.
 
-CPH36 uses a different calculation on that same type of actual law. The
-concave-power Young inequality prices the entire joint jump remainder
-against a sufficiently heavy Student observation kernel. At natural
-kinetic age it bounds positive conditional height moments; the inherited
-BSR velocity nonconcentration survives inside a bounded-height subset.
+NRL is the closest current interface: its pair measure has exactly the
+positive-before-mark current as marginal and uses the true receiving height.
+It retains both copy-noise displacements and the moving ambiguity multiplier
+`gamma_h/D(h)`. That multiplier is not controlled by BHR or CLC. SCD and FNC
+are frozen-prior diagnostics, with chronology and common-receiver limitations
+explicit. The short-block chirp note is a consequence of the recovered
+frequency/velocity-concentration estimates, not general spatial regularity.
 
-OSD36 separates survivor loss from the predictable optional debit. Its exact
-constant-stable auxiliary example shows that rare first births can carry
-order-one expected height even when their mass is order Delta and the
-predictable debit is zero. Thus optional height alone cannot erase the
-normalization cost. It does not satisfy the paired native failure geometry.
+HFC separately proves that the complete physical current cannot have the
+fixed all-atom compact support supplied by HNU's label-only construction.
+One exterior receiving feature forces its target to leave the compact moment
+set. Their individual valid conclusions cannot be merged into that stronger
+particle law.
 
-## Active mathematical action
+## Next executable actions
 
-Use finite first height on the same actual receiver/descendant populations
-to retain summable exact logarithmic-scale tails. Investigate the full
-unnormalized source-age current and a native transverse comparison. A
-positive overlap or crossing-law full receiving-fibre trace is still absent.
+1. Derive and audit the centered height-weighted Bayes quotient along the
+   actual cohort evolution, including signed physical selection and joint
+   receiving jumps. Determine whether the native geometry controls the
+   moving ambiguity weight rather than merely its unnormalized integral.
+2. Check the original native localization/barrier source term for a genuine
+   small-source limit with uniform entrance height and separation. Scaling
+   the height itself is already known to lose the needed gap.
+3. Continue the same-law spatial transport probe only outside the archive's
+   already settled lacunary and single-focus classes.
 
-Existing failed mechanisms were checked before reopening: generic adjoint
-Lq, the stable version of the Gaussian coefficient telescope, ordinary-time
-rank-plane information used as a singular-time trace, universal two-point
-coupling profiles, and zero-degree stationary counterexample profiles.
-The exact old scopes remain unchanged.
+## Preservation and publication
 
-## Evidence and preservation
-
-[SOURCE_INDEX.md](SOURCE_INDEX.md) lists exact new versions and review scopes.
-The 20 November source index remains historical and is not silently updated.
-Starting root navigation and the layout tool are preserved byte-for-byte
-under provenance/start and registered in provenance/preservation.json.
-The continuation is a selective local materialization, not a full checkout.
-Publication uses complete remote base trees, ordinary commits and non-force
-expected-head ref updates. Repository checks do not certify mathematics.
+The branch starts at `a2746f4ec8ccca01bb07594adb5ea683807063c0` and its
+first publication is `92b36d81e56bbe55c4770adac8e190c6ca14a58e`. The full
+remote inventory, source ancestry, exact target, and all six repository
+preservation gates passed; `outputs/publication_01_receipt.json` records
+the evidence. Exact previous navigation is archived and registered. The
+local workspace is a selective materialization, not a full Git checkout.
+Further publications preserve the complete remote base. Research continues.

@@ -6,64 +6,61 @@ regularity for bounded classical solutions with merely measurable,
 increment-even, stable-comparable velocity kernels. No unrestricted proof,
 universal exponent, or target counterexample has been obtained.
 
-New fixed window: **21 November 2026, 07:31:32–17:31:32 UTC**
+Fixed active window: **21 November 2026, 07:31:32–17:31:32 UTC**
 (08:31:32–18:31:32 Europe/Zurich). Branch:
-research/2026-11-21-communication. See the [checkpoint](checkpoint.md)
-and [current source/review index](research/2026-11-21-communication/SOURCE_INDEX.md).
+`research/2026-11-21-communication`. The first verified publication is
+`92b36d81e56bbe55c4770adac8e190c6ca14a58e`. See the [checkpoint](checkpoint.md)
+and [exact current source/review index](research/2026-11-21-communication/SOURCE_INDEX.md).
 
-## Recovered starting point
+## Recovered foundation
 
-This run continues the latest available branch tip a2746f4, including the
-20 November workspace-interruption recovery. Its root checkpoint was older
-than that recovery. In particular, FMC35 v3 already supplies the complete
-physical-current passage in its actual compatible-experiment scope.
-HSP35 v2 supplies an actual augmented particle and optional native own-height
-trace under its stated finite-stage hypotheses. These are auxiliary results;
-their exact sources and reviews govern. Historical files and prior navigation
-are preserved.
+The run resumes previous branch tip `a2746f4`, including its recovered
+20 November interruption work. FMC35 v3 gives a complete physical current
+for its actual compatible experiments. HSP35 v2 gives an actual augmented
+particle and optional native own-height trace under its stated hypotheses.
+Neither result asserts spatial communication. Historical proofs and prior
+navigation remain preserved.
 
-## Strongest new supported results
+## Strongest established progress in this window
 
-* **BRR36:** sender-only bounded-resolvent thinning selects genuine physical
-  jumps with a fixed, unweighted receiving velocity density. From any
-  finite-almost-sure HSP height it produces a positive birth cohort with a
-  finite first auxiliary-height moment, retaining its actual future law.
-  Its inverse-power rate estimate uses the full stable tails and the
-  favorable singular-height constraints. [Proof](research/2026-11-21-communication/notes/particle_bounded_resolvent_receiver_and_inverse_rate.md);
-  [independent review](research/2026-11-21-communication/audits/current_audit_bounded_resolvent_receiver.md).
-* **GRC36:** a general bounded concave reservoir sharpens the exact receiver
-  payment and permits almost reciprocal-height sender weights. Its log-convex
-  derivative retains a positive full-row source rate with no entrance moment.
-  [Proof](research/2026-11-21-communication/notes/particle_general_bounded_reservoir_and_near_critical_rate.md);
-  [independent review](research/2026-11-21-communication/audits/root_audit_general_bounded_receiver_reservoir.md).
-* **CPH36 v2:** at the natural kinetic observation scale
-  e=Delta^(1+1/sigma), every 0<p<sigma/(d+sigma) gives a conditional
-  positive p-moment bound for the actual height, uniformly in the noisy
-  spatial output. The full physical/height jump cross term is paid.
-  Together with BSR, a bounded-height portion retains the stated noisy
-  velocity dispersion. [Proof](research/2026-11-21-communication/notes/current_conditional_power_height_forecast_bound.md);
-  [independent review](research/2026-11-21-communication/audits/direct_audit_conditional_power_height.md).
-* **OFH/LFR36:** optional first births and one actual logarithmic jump
-  reservoir pay receiver heights without changing descendants. **OSD36**
-  gives the exact disjoint survival ledger and an auxiliary constant-stable
-  example proving that a short-strip conditional height cost can really
-  have order 1/Delta. The example is not a native target counterexample.
+* **GRC36 / BRR36:** bounded concave reservoirs select actual jumps with a
+  fixed, unweighted receiving velocity distribution, pay their first height
+  moment, and retain a positive birth rate from finite almost-sure entrance
+  height. Descendants keep their original physical law.
+* **BHR36:** a bounded reservoir and an exact Hellinger commutator estimate
+  control genuine receiving first heights after conditioning on the natural
+  source-position observation. Its denominator is the same actual birth
+  source; no positive-power restriction or entrance moment is needed.
+  [Proof](research/2026-11-21-communication/notes/current_bounded_reservoir_hellinger_receiver_bound.md);
+  [review](research/2026-11-21-communication/audits/root_audit_bounded_hellinger_receiver_reservoir.md).
+* **CLC36 / CBO36:** exact first-height tails pay logarithmic-scale Bayes
+  error and the full unnormalized source-age copy current. Common genuine
+  receivers also pay a spatial Brier-overlap Dini integral. These statements
+  are independently reviewed; they do not pay a normalized current.
+* **NRL36:** the exact positive binary current has a nonnegative lift to
+  genuine receiving points and opposite source posteriors. Native separation
+  then charges actual postjump heights and both copy-noise logarithms.
+  [Proof](research/2026-11-21-communication/notes/current_native_receiver_pair_lift_and_ambiguity_tilt.md);
+  [review](research/2026-11-21-communication/audits/root_audit_native_receiver_pair_lift.md).
+* **PGS36 / HFC36:** predictable receiving-mean cutoffs give separated closed
+  good-source supports. Independently, a positive exterior receiving test
+  proves that HNU's uniform all-atom compactness cannot survive unchanged
+  in the complete physical current. This closes a proposed shortcut.
 
-## Bottleneck and next action
+The source index gives exact hashes, reviews, and the remaining candidates.
+OSD, PXT, BSG, and the frozen-current tests isolate failures of auxiliary
+shortcuts; they are not counterexamples to the target.
 
-The missing implication is still same-time spatial communication of the
-two genuine native colours, or an equally strong paid receiving/current
-trace. Positive-age noisy dispersion does not give conditional covariance
-at an exact position. A scalar height budget alone does not price a
-selected crossing.
+## Bottleneck and next concrete action
 
-The current concrete test retains the **exact integrable first-height tail**
-of the new receiver cohorts: logarithmic phase separation may then give
-summable errors over logarithmic observation scales. Insert that quantity
-into the original source-age/current identity and identify whether it pays
-the previously divergent term. Do not replace the exact tail by a crude
-C/M bound or import a resource from another law.
+Same-time spatial communication of the two native populations remains
+unproved. In NRL36 the unpaid term is a genuine receiver debit weighted by
+`gamma_h/D(h)`, with a shifted full-phase posterior. BHR controls a different
+source observer and CLC controls an unnormalized current. Ordinary receiving
+mean bounds also do not supply a trace at a selected spatial crossing.
 
-The [window overview](research/2026-11-21-communication/README.md) records
-the active proofs, diagnostics and remaining obligations. Reviews are
-written mathematical checks, not formal verification.
+The next calculation centers a height-weighted Bayes risk along the actual
+source-age evolution, keeping its signed selection and mixed jump terms.
+In parallel, inspect whether the original native barrier can reduce its
+source constant without losing its entrance bounds or separation gap.
+Do not transfer conclusions between observers, laws, or contact constructions.
