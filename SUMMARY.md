@@ -1,12 +1,13 @@
-# Research summary — active duality-contact continuation
+# Research summary — active communication continuation
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed 20 November 2026 window
-13:12:16–20:12:16 UTC. Read [README.md](README.md), [checkpoint.md](checkpoint.md)
-and the [source/review index](research/2026-11-20-duality-contact/SOURCE_INDEX.md).
-Full-tail relative moment source estimates, signed native logarithmic budgets,
-finite polynomial spreading and covariance-constrained native contacts have
-been proved in their stated scopes. Actual spatial communication remains open. Historical work and exact target remain
-preserved. Publication receipts certify repository preservation only.
+**OPEN_TARGET; ACTIVE_RESEARCH.** Fixed 21 November 2026 window
+07:31:32–17:31:32 UTC. Read [README.md](README.md), [checkpoint.md](checkpoint.md)
+and the [current source/review index](research/2026-11-21-communication/SOURCE_INDEX.md).
+Actual sender-weighted receiver reservoirs and conditional noisy-height
+estimates are established in their stated scopes. Logarithmic scale overlap
+and source-age current consequences are being audited. Original spatial
+communication and the unrestricted target remain open. Publication receipts
+certify repository preservation only.
 
 FILE: docs/research/TARGET.md
 SOURCE_HASH: 7cec0ec9965a2ec783f4c80b2af915ee29632f24
@@ -19,12 +20,12 @@ SUMMARY: Persistent Mathematical Research Goal
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
 FILE: checkpoint.md
-SOURCE_HASH: b4126868f8b87e77ea2e7dd7cd363912895172a0
+SOURCE_HASH: a812c4098575864af8d8f1799d17f3cc510b31b3
 SUMMARY: Research checkpoint — 20 November 2026, duality-contact continuation
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
 FILE: README.md
-SOURCE_HASH: b8c45289f2165ccc2ec459b2dbed230eb65f8d41
+SOURCE_HASH: 07aa2f1f8426d631d057ca83988e25d67c6821c1
 SUMMARY: Nonlocal kinetic Krylov–Safonov research
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
@@ -971,4 +972,81 @@ FILE: research/2026-11-20-duality-contact/outputs/publication_04_receipt.json
 SOURCE_HASH: 73fb3a4050f6651144242f266119af12a1239b15
 SUMMARY: Verified repository publication receipt
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Repository identity, ancestry and preservation only.
+
+FILE: research/2026-11-21-communication/notes/current_conditional_power_height_forecast_bound.md
+SOURCE_HASH: f000adfbd3344cefdd5206f777c8e76c522dc803
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: CPH36 — Conditional positive height moments at the natural kinetic observation scale
+REVIEW: research/2026-11-21-communication/audits/direct_audit_conditional_power_height.md (46a69e1f7a748cc42e117424c1affee657cc3dbb)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+
+FILE: research/2026-11-21-communication/notes/current_log_scale_classifier_and_cohort_budget.md
+SOURCE_HASH: 9a7f98efee6a63bcf729b46450ef0ff8543d3b41
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: CLC36 — Exact height tails pay the full unnormalized copy-current budget
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+
+FILE: research/2026-11-21-communication/notes/direct_common_receiver_log_scale_brier_overlap.md
+SOURCE_HASH: cff69f993c07d0d5ea11845a2d0d7746cfda86fd
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: CBO36 — Actual common receivers pay the logarithmic scale integral of spatial Brier overlap
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+
+FILE: research/2026-11-21-communication/notes/direct_optional_survival_debit_and_sharp_birth_cost.md
+SOURCE_HASH: 1689b5f3cc5669909079f596661a32554b04c1f3
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: OSD36 — The survival endpoint pays disjoint first births, and its local loss can be order one
+REVIEW: research/2026-11-21-communication/audits/root_audit_survival_debit_sharp_cost.md (e6f2083939bf1f273ae7b157e0c921285ca93052)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+
+FILE: research/2026-11-21-communication/notes/particle_bounded_resolvent_receiver_and_inverse_rate.md
+SOURCE_HASH: ccdb94ff0fec0979e51eb7a9b05972db879b187a
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: BRR36 — Bounded height reservoirs and positive inverse-height sending rates
+REVIEW: research/2026-11-21-communication/audits/current_audit_bounded_resolvent_receiver.md (a8b6d886e2d317a744e27f431bd7a1772331534a)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+
+FILE: research/2026-11-21-communication/notes/particle_common_receiver_logarithmic_spatial_energy.md
+SOURCE_HASH: 61ef82b11e87c9b4edefaf3b185854f631b77df5
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: RLE36 — Common actual receivers give finite logarithmic spatial energy
+REVIEW: research/2026-11-21-communication/audits/direct_audit_common_receiver_logarithmic_energy.md (c5262da2407469b8378713c6e181796a6415fe36)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+
+FILE: research/2026-11-21-communication/notes/particle_full_student_receiving_channel.md
+SOURCE_HASH: b714ba4d29f3c1a5689aa7ed062452268f885747
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: STR36 — Full Student receivers preserve the bounded-resolvent budget
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+
+FILE: research/2026-11-21-communication/notes/particle_general_bounded_reservoir_and_near_critical_rate.md
+SOURCE_HASH: f71ee2b694cfcf54b79bd6b98f7f640161193829
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: GRC36 — A sharp bounded reservoir and almost reciprocal-height source rates
+REVIEW: research/2026-11-21-communication/audits/root_audit_general_bounded_receiver_reservoir.md (58bf35664ff3fbafa6466bf18f329c6ac17cb26a)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+
+FILE: research/2026-11-21-communication/notes/particle_log_debit_fresh_receiver_reservoir.md
+SOURCE_HASH: 98452088618a025e8a070ea0b5568c8dba24ccfa
+STATUS: SCOPED_AUXILIARY_WITH_PARTLY_COAUTHORED_WRITTEN_REVIEW
+SUMMARY: LFR36 — A logarithmic debit creates actual fresh receivers with finite height
+REVIEW: research/2026-11-21-communication/audits/root_review_logarithmic_receiver_reservoir.md (fd315912da8add3df419a8da1432a9e40a154d23)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+
+FILE: research/2026-11-21-communication/notes/particle_optional_first_receiver_with_original_height.md
+SOURCE_HASH: 645e4859cca9b40aeacf4b238c879fd7c1277f57
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: OFH36 — Optional first-receiver cohorts retain a finite original-height budget
+REVIEW: research/2026-11-21-communication/audits/root_audit_optional_first_receiver_height.md (1381848c110865c2ae4154354d86486134ada71c)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact actual-law, native trace, common receiving density, complete-tail and true-exit hypotheses remain in force. No source-age trace or unrestricted target conclusion follows without its separate proof.
+
+FILE: research/2026-11-21-communication/README.md
+SOURCE_HASH: 4b1e92b4f188fd5e6ff1af7654f50cc1678efbf9
+SUMMARY: Genuine receiver cohorts and the native communication gate
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current navigation and exact claim scopes; target open.
+
+FILE: research/2026-11-21-communication/SOURCE_INDEX.md
+SOURCE_HASH: fc92e8936db5e38e65851d42304e45661fbee66e
+SUMMARY: Exact source and review index — 21 November communication window
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current navigation and exact claim scopes; target open.
 

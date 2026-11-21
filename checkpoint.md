@@ -1,98 +1,157 @@
-# Research checkpoint — 20 November 2026, duality-contact continuation
+# Research checkpoint — 21 November 2026
 
 ## State and fixed execution window
 
-**OPEN_TARGET; ACTIVE_RESEARCH.** This is a newly authorized run. Start observed **2026-11-20 13:12:16 UTC** (14:12:16 Europe/Zurich); fixed deadline **2026-11-20 20:12:16 UTC** (21:12:16 Europe/Zurich). Seven-hour cap includes orientation. The explicit new budget controls over inherited four-hour prose and expired runs. Preserve this deadline across resumptions. Latest observed research clock **17:10:42 UTC**, elapsed **3 hours 58 minutes 26 seconds**; this is not an execution boundary. The fixed seven-hour window remains open.
+**OPEN_TARGET; ACTIVE_RESEARCH.** Newly authorized 10-hour project window.
+Observed start: **2026-11-21 07:31:32 UTC** (08:31:32 Europe/Zurich).
+Fixed deadline: **2026-11-21 17:31:32 UTC** (18:31:32 Europe/Zurich).
+Latest observed clock for this checkpoint: **2026-11-21 08:01:08 UTC**.
+The deadline is fixed across resumptions. Explicit PROJECT_WINDOW_BUDGET=10 hours
+controls over the inherited four-hour wording. Research continues; no execution
+boundary or background work is claimed here.
 
-Repository `lukasniebel/nonlocal_kinetic_KrylovSafonov`. Starting main commit `0a04d2e31ea495a6d9a360483f42154d694d959e`, complete tree `209c2d04f890b4857533c63340e6bfc2950658ae`. New branch `research/2026-11-20-duality-contact` was created at that exact base. Local selective materialization is `/workspace/scratch/1d3f8058bc49/nonlocal_kinetic_KrylovSafonov`; CLI clone lacks authentication, but GitHub connector read/tree/commit/ref tools work. No local .git checkout is claimed. GIT_SYNC=COMMIT_AND_PUSH uses non-force expected-head updates. Milestone 1 is committed and pushed as **d76fc3293c4e9a1032583205a92edc68e3f2c479**, tree **a7deca1ebf2e6aa645d128f81ff741f38b3a745b**. Its complete 10,204-leaf remote inventory, branch head, all six required checks and exact historical ancestry comparisons passed. Receipt: `research/2026-11-20-duality-contact/outputs/publication_01_receipt.json`, saved after that commit for inclusion in the successor. Milestone 2 is committed and pushed as **49f355b7bc68fe6e04ee64aafdd658757baa2b32**, tree **545c4de8226193bd1815535d050557368e62a439**, with 10,240 leaf paths. The full remote inventory, all six preservation/integration gates, current branch head, and eight exact ancestry comparisons passed; complete_verification=true. Receipt: research/2026-11-20-duality-contact/outputs/publication_02_receipt.json. Milestone 3 is committed and pushed as **41c1f6698a09deae1340229b2098de0f2bebd3f0**, tree **e46ee7ed177adcc31ac3f4c723a5f55804f9a232**, with 10,291 leaf paths. All six gates, the full exact remote inventory, current head and eight ancestry comparisons passed; complete_verification=true. Its receipt is outputs/publication_03_receipt.json in the current window. Milestone 4 is committed and pushed as **2e315c96d1defc6e6df470c937be41dc8df55f64**, tree **c757bfbf34629987e87cc1b8df7c11a976262472**, with 10,328 leaf paths. All six gates, exact full remote inventory, current head and nine ancestry comparisons passed; complete_verification=true. Receipt: outputs/publication_04_receipt.json in this window. This post-publication receipt/navigation and subsequent research are pending the successor; research continues.
+## Repository and exact target
 
-## Exact contract and evidence map
+Repository: lukasniebel/nonlocal_kinetic_KrylovSafonov.
+Current new branch: research/2026-11-21-communication, created at the exact latest
+available tip a2746f4ec8ccca01bb07594adb5ea683807063c0 of the previous
+research/2026-11-20-duality-contact branch; base tree
+0fe8b12e777bf9399758edd1bb5303d0ace82f64. Merged main was
+0a04d2e31ea495a6d9a360483f42154d694d959e.
+Local selective materialization: /workspace/scratch/f7bc6339b0ea/nonlocal_kinetic_KrylovSafonov. No full local Git checkout is claimed.
+GitHub read and Git-object/ref tools work. GIT_SYNC=COMMIT_AND_PUSH.
+The first task-owned commit is being prepared; it is not yet claimed published.
 
-Authoritative target: `docs/research/TARGET.md`, blob `7cec0ec9965a2ec783f4c80b2af915ee29632f24`, identical marked original launch `524f80602f92cc3a7529e4dff5a6d3a849de0c50`. Its COMPLETE unchanged block is retained below. For every fixed d,s,lambda,Lambda seek some universal positive Euclidean Hölder exponent and finite constant for bounded CLASSICAL solutions. Increment evenness is not source-receiver symmetry. No extra continuity, small contrast or factorization. A refutation must defeat every positive exponent for one fixed tuple.
+Authoritative target: docs/research/TARGET.md, Git blob
+7cec0ec9965a2ec783f4c80b2af915ee29632f24, from the complete marked original
+launch_message.txt block, blob 524f80602f92cc3a7529e4dff5a6d3a849de0c50.
+The exact block is retained below. It was read completely. For every fixed
+(d,s,lambda,Lambda), prove some universal positive Euclidean Hölder exponent
+and finite constant for every bounded classical solution under exactly the
+stated hypotheses. A refutation needs ONE fixed tuple defeating EVERY positive
+exponent and finite constant. Increment evenness is not source-receiver symmetry.
+Keep all receiving tails, true exits and constant dependencies. No coefficient
+continuity, small contrast, factorization or extra symmetry is available.
 
-Current overview: `README.md`; current window overview and exact proof/review map: `research/2026-11-20-duality-contact/README.md` and `SOURCE_INDEX.md`. Prior complete index remains frozen at `research/2026-11-20-duality-regularisation/SOURCE_INDEX.md`, blob `4c6bb16c4f0d1b26b6a22aae78ee054c309e5340`. All four replaced starting navigation/tool versions are preserved byte-for-byte in the new registered archival overlay; the original checkpoint/index are also in this window's `provenance/start/`.
+## Recovery reconciliation
 
-## Strongest supported mathematical state
+The prior branch's newest commit records recovery after a workspace interruption
+at 2026-11-20 18:18:06 UTC; its root checkpoint was still the 17:10:42 record.
+No completed seven-hour run or later undocumented progress is inferred.
+Read the recovered physical-current v3 and its exact fresh audit before reuse:
+FMC35 v3 discharges the old complete-current passage in its declared actual
+compatible-law scope. HSP35 v2 gives the conditional augmented-particle/optional
+own-height interface. DHR35 and the later receiver/forecast notes were also
+recovered. Their current bottleneck remains native spatial communication.
 
-Milestones 1--4 retain all earlier contact/source/canonical-current work,
-including HNU's literal harmonic union, full original birth and pure mean
-witnesses; GAC/JMR's all-order prescribed-law Moreau calculus; RHT's genuine
-receiving-height tightness; and GFC's exact coloured-flux derivatives.
-The current source index gives their exact versions and review scopes.
+Current overview: README.md. Current exact proof/review map:
+research/2026-11-21-communication/SOURCE_INDEX.md. Original main and old branch
+navigation/tool bytes are retained under provenance/start in this window.
+Historical mathematical sources have not been edited. Materialized historical
+files were checked against their remote blob identities; an added trailing
+newline was removed only when doing so exactly restored the canonical SHA.
 
-The fifth milestone adds these auxiliary advances:
+## New supported auxiliary mathematics
 
-1. **DMT v2 / SCR v2:** full separating moment targets, one unique optimizer,
-   and an actual weak feedback law for a changed smooth approximately
-   compatible row. Finite relaxed target jumps retain their control index.
-   Source cancellation has no growing-multiplier penalty. Full physical
-   current identification still has an explicit limiting scope.
-2. **RTM v4:** a relative sub-sigma moment cost and full stable reference
-   center retain ALL original marks. Approximating only shared baseline
-   noise gives an exact finite-activity source inequality, then positive-cost
-   Fatou gives the full original birth and residual receiver budget. No
-   far-mark cutoff or tail-dependent Gronwall coefficient is introduced.
-   The value is upper semiconcave, not jointly C1,1; continuous/lsc birth
-   certificates and regular honest stop passage are expressly required.
-3. **SRM:** signed raw-union full-tail source estimate, including the true
-   negative terminal floor. Natural T scaling gives budget
-   C[1+logT+log_+(1/a)+a]+epsilon T. The full original Borel tail is restored
-   through a whole-obstacle minorant, retaining eta dot delta-Psi and the
-   actual rare-center boundary-margin price. Physical scales grow with T.
-4. **HCV v2 / PGM / NPG v2:** whole-phase kinetic covariance and fixed-degree
-   polynomial Gramian spreading from genuine moment identities. Globally
-   nonnegative polynomial tests admit same-degree receiving domination.
-   The fixed-stage multiplier consequence does not erase native normalized
-   F_alpha or an unbounded non-polynomial label multiplier.
-5. **PCM / CGM v2:** plateau covariance controls specified finite multipliers.
-   Positive matrix covariance constraints plus soft mean constraints and
-   BOTH pure native Slater witness families instead give all large
-   multiplier bounds and EVERY-atom localization independently of penalties.
-   A small bounded separating term yields one actual finite-state compatible
-   feedback experiment with its real O(theta) source price. The enforced
-   kinetic covariance floor is not a conditional covariance at fixed x.
-6. **HGR / SXF v2:** own-height separation and full-tail clipped-Fenchel
-   super-Gaussian live-source coercivity. The exact clock still has a linear
-   logarithmic loss after its real kinetic age is used. The old power-height
-   and passive Gaussian clocks were checked, not repackaged as new.
-7. **FLM / ISE:** fixed-target logarithmic height mixing and a transported
-   instantaneous native profile isolate precise limits of those approaches.
-   Positive-time source exposure is retained; neither is a target refutation.
+**OFH36**, source 645e4859cca9b40aeacf4b238c879fd7c1277f57, root review
+1381848c110865c2ae4154354d86486134ada71c: an honest stopping-time first
+reserved receiver has exact unweighted velocity-product law and actual
+height moment at most H_S+A Delta before normalization. Descendants keep the
+same parent law and true heights. The actual birth probability must divide
+any conditional mean. The finite moment concerns actual limiting auxiliary H
+and its native lower trace, not prelimit receiver uniform integrability.
 
-All candidate scopes and independent reviews govern over these summaries.
-There is no complete target proof, universal exponent, or valid counterexample.
+**LFR36**, source 98452088618a025e8a070ea0b5568c8dba24ccfa: sender factor
+1/(1+H) preserves the receiving velocity product and lets one actual
+logarithmic jump-debit reservoir pay all selected receiver heights. Finite
+logarithmic height/velocity moments yield an explicit positive first birth
+mass. Root reconstructed the proof but contributed the global-rate/Jensen
+input; its review explicitly is not fully independent for that subsection.
 
-## Exact remaining obligations and next executable actions
+**BRR36**, source ccdb94ff0fec0979e51eb7a9b05972db879b187a, independent
+review a8b6d886e2d317a744e27f431bd7a1772331534a: bounded resolvent
+phi_R(h)=Rh/(R+h) and sender weight [R/(R+H)]^2 give selected receiver
+height sum at most 6R+(6A+2R c0)Delta. A joint inverse-power Young bound
+keeps the selected source rate positive from any finite-almost-sure HSP
+height, without an entrance moment. This yields a genuine positive
+finite-mean receiver cohort with unchanged actual descendants and exact rho
+receiving factor. Full tails and singular-control signs are retained.
 
-The missing target implication remains native same-time spatial communication
-on genuine carriers, with original source/receiver terms and true exits.
+**CPH36 v2**, source f000adfbd3344cefdd5206f777c8e76c522dc803, independent
+review 46a69e1f7a748cc42e117424c1affee657cc3dbb: for every
+0<p<sigma/(d+sigma), a Student spatial observer with d<m<=(1-p)(d+sigma)
+gives E[(1+H_t)^p | F_s,Y=y] <= C[(1+H_s)^p+A Delta] when
+Delta^(1+sigma)/e^sigma is bounded. The same law's BSR noisy velocity
+spread retains a bounded-height subset. It is NOT an exact-position
+conditional covariance estimate or a target regularity theorem. The first
+candidate's displayed missing U^p factor was repaired and exact old bytes
+preserved before review.
 
-* Complete the RTM/SRM physical-current compactness proof: fixed separating
-  physical tests, uniform target Hilbert tails, inverse moment-map compactness,
-  weak-star source-row occupations and actual annular Poisson identification.
-  Native labels vary separately; no rough original row is substituted at a
-  weakly moved source. Source legality and diagonal stage order remain exact.
-* Use the covariance-constraint construction's penalty-independent contact
-  box, but do not turn its full-phase covariance into an exact-x density.
-  Its small separating penalty does not make the physical reselection
-  current vanish by itself.
-* Derive finite-scale CONDITIONAL velocity covariance along transported
-  observations, retaining mean and mass, dual-field cross terms and all
-  receiving tails. A preliminary scale e^(2/(1+sigma)) is only a candidate
-  calculation until its full actual-carrier/source statement is audited.
-* The live source/clock comparison still needs a paid coarse/fine bridge.
-  An unweighted logarithmic height budget does not automatically control
-  a loss-selected source height; the real Euler logarithm remains.
+**OSD36**, source 1689b5f3cc5669909079f596661a32554b04c1f3, root review
+e6f2083939bf1f273ae7b157e0c921285ca93052: disjoint failed first-birth
+trials telescope against the actual survivor height. A genuine constant-
+stable physical law with a positive auxiliary height martingale shows the
+normalized first-birth cost can be of order 1/Delta with H_0=2 and A=0,
+even though every bounded concave height resolvent is a supermartingale.
+This only obstructs a scalar-height shortcut; it is NOT a native sharp-
+failure construction or target counterexample.
 
-Generic adjoint density, generic canonical density and generic Sobolev traces
-remain unavailable in their unrestricted forms. MSR/NHC/SHP and the earlier
-power/Gaussian clocks were checked before reopening their interfaces.
+**GRC36**, source f71ee2b694cfcf54b79bd6b98f7f640161193829, independent
+root audit58bf35664ff3fbafa6466bf18f329c6ac17cb26a: every bounded increasing
+concave phi with derivative w pays w(h)h_prime<=D_phi(h,h_prime)+sup phi.
+Actual receiver-height cost is E phi(H_S)+(A+c0 sup phi)Delta. A log-convex
+w with bounded logarithmic slope has a full-law positive source-rate bound.
+The explicit rate 1/[(1+H)(1+log(1+H))^(1+epsilon)] requires no entrance
+height moment and retains substantially more senders than the BRR square.
 
-All four workers remain active. The deadline is fixed at 20:12:16 UTC.
-Milestone 5 is being prepared; it must pass all six preservation/integration
-gates, full exact remote inventory and exact ancestry checks before it is
-reported committed/pushed. These verify repository identity, not mathematics.
-Continue research after publication; this is not a closing boundary.
+**RLE36 v2**, source61ef82b11e87c9b4edefaf3b185854f631b77df5, independent
+auditc5262da2407469b8378713c6e181796a6415fe36: actual compactly restricted
+common-rho receiving sources have finite cross logarithmic spatial energy
+under the stated native pair-separation and own-height trace hypotheses.
+It does not exclude transverse crossings. CBO and CLC strengthen the
+log-scale overlap/current bookkeeping and are presently under review;
+their exact versions are recorded in SOURCE_INDEX.md.
+
+All reviews are written checks at their declared scopes, not formal proof
+certificates. The exact unrestricted target remains unresolved.
+
+## Active obligations and next executable actions
+
+1. Use the finite FIRST receiver/descendant moment without replacing its
+   actual tail by C/M. It yields summability of P(H>c n) over logarithmic
+   observation scales. Establish a same-carrier phase Bayes-error or
+   logarithmic separation-energy bound, then insert it into the actual
+   unnormalized source-age/current identity. The previously normalized
+   T/D clock is not automatically paid by this integrability.
+2. Convert the resulting paid current into positive same-time ORIGINAL
+   spatial communication, a valid crossing-law receiving trace, or another
+   unconditional contradiction to paired native segregation. Keep the same
+   source law, complete receivers and true exits.
+3. Audit every new geometric or source-age lemma with its exact source hash.
+   A zero-degree stationary angular counterexample family and generic
+   decomposability-bundle endpoint trace are already treated in the archive;
+   do not repeat them as new results.
+
+The concrete unresolved term is still the source-to-receiving/transport
+comparison at a selected spatial observation or crossing. Ordinary-time
+rank-plane information and noisy finite-scale covariance do not identify an
+exceptional exact-position fibre. PHI35's geometric crossing diagnostic
+already has integrable curvature and logarithmic phase separation; any
+repair must use the actual-law/native source structure in addition.
+
+## Workers and persistence
+
+Root maintains checkpoint, overview, indexes, source identity and publication.
+height_particles owns actual sender-weighted sources and geometric consequences.
+contact_current owns conditional power-height, log-scale tail and source-age
+current calculations. direct_proof owns independent audits and the remaining
+native transverse-current challenge. All are active at this checkpoint.
+
+Before publication run the six repository preservation/integration gates
+against the complete candidate inventory, compare the published full tree,
+verify the unchanged target and exact input ancestry, and update the new
+branch with expected_sha and force=false. Initial historical verification
+inputs are being materialized; never describe that as a full checkout.
 
 <TARGET_PROBLEM_BEGIN>
 
@@ -146,4 +205,3 @@ the stated hypotheses.
 ```
 
 <TARGET_PROBLEM_END>
-
