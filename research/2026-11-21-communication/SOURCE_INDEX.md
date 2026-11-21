@@ -240,13 +240,17 @@ Review: [direct_audit_hardcap_hessian_decay.md](audits/direct_audit_hardcap_hess
 
 Source: [particle_double_exponential_height_conjugate_and_noise_cap.md](notes/particle_double_exponential_height_conjugate_and_noise_cap.md), Git blob `a2bf61c777c231a1b5c5f92b8d54f568c185e086`.
 
-Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [current_audit_double_exponential_height_conjugate.md](audits/current_audit_double_exponential_height_conjugate.md), Git blob `df59e3823658458ec4c20679d2920fcecbcc605b`.
 
 ### HCC36 — Complete self-information copy clock and its sharp passive noise-exponent obstruction
 
 Source: [direct_hardcap_copy_clock_and_native_noise_ceiling.md](notes/direct_hardcap_copy_clock_and_native_noise_ceiling.md), Git blob `4e832df0e8d5ec180915bb537d52f5bf02af307f`.
 
-Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+Status: **SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW**.
+
+Review: [root_audit_hardcap_copy_clock_and_noise_ceiling.md](audits/root_audit_hardcap_copy_clock_and_noise_ceiling.md), Git blob `ccb2e50f5bee8c1cb5896fce2f7dfcab8ce7f67f`.
 
 ### TPT36 — Terminal Pucci norm obstruction with explicit native-trace limitation
 
@@ -260,16 +264,118 @@ Source: [direct_supercritical_order_universal_pair_cost_obstruction.md](notes/di
 
 Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
 
-## Recovered positive theorem and exact older observer inputs
+### JRC36 — Joint actual common-velocity receiver reserve
+
+Source: [current_joint_receiver_constrained_height_reserve.md](notes/current_joint_receiver_constrained_height_reserve.md), Git blob `d183fe9f8597e295607b0f0462d148fdab738808`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [particle_audit_joint_receiver_constrained_reserve.md](audits/particle_audit_joint_receiver_constrained_reserve.md), Git blob `6459b23422e77f45d6a93176d010bc3111619648`.
+
+Scope: The two actual receiver heights constrain the excess above their separate conjugate minima. Tangent-weighted coupling retains its rate and normalization; no unrestricted current closure follows.
+
+### ARC36 — Actual annular height consistency and its retained relative activity
+
+Source: [particle_actual_receiver_annular_height_consistency.md](notes/particle_actual_receiver_annular_height_consistency.md), Git blob `68bd1d02038f387a3ab02e8ad6e334d7c266a85e`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [current_audit_actual_receiver_annular_consistency.md](audits/current_audit_actual_receiver_annular_consistency.md), Git blob `a46c42c852ad8f9699a6f0213c8fd78640805c33`.
+
+Scope: Finite actual square-root activity gives annular weight convergence. At natural observation scale the source-normalized activity ratio remains explicit.
+
+### FSP36 — Positive original-row far-score packet and the exact bad-posterior gate
+
+Source: [direct_original_row_far_score_packet_and_activity_gate.md](notes/direct_original_row_far_score_packet_and_activity_gate.md), Git blob `d2b9744e915a36cac07abac8cdf38f4420c0a508`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [particle_audit_original_row_far_score_packet.md](audits/particle_audit_original_row_far_score_packet.md), Git blob `69a943beae31c4c505323f9025597c366a8b0788`.
+
+Scope: The original lower row pays the far-score copy cost on good sources. The current retains D_bad and its conditional entropy; total unnormalized activity does not pay that posterior.
+
+### TAR36 — Tilted annular retention of actual receiving weights
+
+Source: [current_tilted_annular_receiver_preservation.md](notes/current_tilted_annular_receiver_preservation.md), Git blob `c17a4055ed514a31647d993d8132926d4b9b04d2`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [particle_audit_tilted_annular_receiver_preservation.md](audits/particle_audit_tilted_annular_receiver_preservation.md), Git blob `1040a0f74247e9dabc5c27c77d40d636432d965a`.
+
+Scope: A cap L2/L1 ratio improves tilted packet retention. Actual relative activity and height localization remain necessary.
+
+### LAR36 — Pathwise logarithmic bad-age activity and risk escape
+
+Source: [particle_pathwise_log_age_activity_and_risk_escape.md](notes/particle_pathwise_log_age_activity_and_risk_escape.md), Git blob `f4d077563fd7b46a5d47356ca8e95e0cfd034c41`.
+
+Status: **SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW**.
+
+Review: [root_audit_pathwise_log_age_and_risk_escape.md](audits/root_audit_pathwise_log_age_and_risk_escape.md), Git blob `d93d10658b0cf9f1ca2c6f15741a5815d68edfcc`.
+
+Scope: Each original path has finite bad-age logarithmic clock. Uniform integrability of the moving risk densities would close the stated conditional route; it is not established.
+
+### NCE36 — Common native complete-feature exhaustion and actual receiving trace, version 2
+
+Source: [current_native_complete_feature_exhaustion_and_receiving_trace.md](notes/current_native_complete_feature_exhaustion_and_receiving_trace.md), Git blob `c1b91533e5a557be125893483830a52a3f6c9c31`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [root_audit_native_complete_feature_exhaustion.md](audits/root_audit_native_complete_feature_exhaustion.md), Git blob `a8841f4b9ae61bd4d5d2ddca9c75d2ae484b3c9f`.
+
+Scope: One native sequence supplies the complete physical/height construction. The actual particle receiving trace follows from the all-time own epigraph, without identifying it with the ordinary-control joint height graph.
+
+### TCM36 — True-infimum center laws and one-sided physical receiving activity, version 2
+
+Source: [direct_true_infimum_center_laws_and_one_sided_activity.md](notes/direct_true_infimum_center_laws_and_one_sided_activity.md), Git blob `6053c6df65714f6b8a303012dfe47022b820d2f5`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [particle_audit_true_infimum_center_laws.md](audits/particle_audit_true_infimum_center_laws.md), Git blob `b54a70211a69a354ab56f0107502c941c1abbe11`.
+
+Scope: Fixed-curvature actual laws retain a receiving modulus and only downward collapsed height defects. The changing-curvature and coarse-to-fine risk costs are still open.
+
+### LKA36 — Log-height kinetic action pays its genuine contact debit for sigma>1
+
+Source: [particle_log_height_kinetic_action_and_matched_contact_debit.md](notes/particle_log_height_kinetic_action_and_matched_contact_debit.md), Git blob `3c68aa2f3b1c8b271671e6c2d0f4f05044bb4c5e`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Review: [current_audit_log_height_kinetic_action.md](audits/current_audit_log_height_kinetic_action.md), Git blob `7a08f32fb169aa558339bd93792ecd740cd4c5c3`.
+
+Scope: The directed kinetic action and logarithmic height transform match the original WTA coercivity at genuine product contacts. An averaged-current extension and the literal observation material derivative remain unpaid.
+
+### MPC36 — Maximal-product contact calculation with the full copy clock
+
+Source: [particle_maximal_product_contact_and_exact_copy_clock.md](notes/particle_maximal_product_contact_and_exact_copy_clock.md), Git blob `969dcbd8b3f37d7f658d76d65c786cfe64a8c697`.
+
+Status: **WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING**.
+
+Scope: The contact calculation eliminates the posterior activity factor but keeps a hard-cap material clock that the retained logarithmic score does not absorb.
+
+### PLP36 — Full native plateau-label receiving correction at weighted contacts
+
+Source: [particle_native_plateau_label_weighted_receiver_payment.md](notes/particle_native_plateau_label_weighted_receiver_payment.md), Git blob `a0e24bf207cfae93bd19134e40255927b2f4c8f2`.
+
+Status: **SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW**.
+
+Scope: The weighted label correction is paid by the original harmonic birth at bounded total-height and costate contacts. Frozen-label action remainders and costate derivatives remain separate.
+
+Review: [direct_audit_native_plateau_label_weighted_receiver_payment.md](audits/direct_audit_native_plateau_label_weighted_receiver_payment.md), Git blob `037df1745d6b083833a1ad42578e5218e19a8c33`.
+
+Review: [current_audit_native_plateau_label_payment.md](audits/current_audit_native_plateau_label_payment.md), Git blob `9bcfc2dc080f380a0289f9210fd388561bf7fd00`.
+
+## Recovered positive theorems and exact older observer inputs
 
 ASH29 source [root_all_dimension_small_order_original_holder.md](../2026-11-18-morning-continuation/notes/root_all_dimension_small_order_original_holder.md), blob `4cb588b3b00b872aac4c22cea02941683ebfabaa`, proves the exact target for all d when sigma<=c_d(lambda/Lambda)^2. Its three matching reviews are `80966dfc690c4407777ee4ef92d834b16dd43209`, `9944aad3c34ab6fcdb9ee5343219789e03ce6b14`, and `97020c9945ed9b098b8fb2488cfc2ca93c847d0e`. Root read all four complete texts. The earlier concise overview omitted this theorem; its restoration is not new mathematics. LSH/RSO give a stronger linear-ratio sector in d=1. SPK29 `f8a562a19145681079b7d8df9257dab9020c3e22`, with review `ae8ec6ff9cd21f9e70b749517f82224164862494`, is an actual-law spatial occupation and overlap theorem at small contrast.
+
+The near-local exact-target sector is inherited NTC `bb2b49a6f8421da2b1f8f40affb84e95fa748009`, NLB `2ff92ef6aa9d1194fdce93e7cd52a9d6e6b63879`, and local viscosity bridge VP `04ffb067a9eeee263f6c70ec7e6af0c090d9b868`, under `research/legacy-root/notes/2026-10-26b/`. The updated chain review is `513f18232b0e67e2e131d1d7666d28a6e4cff5c3`; the independent VP review is `b5b2c693f0253a75cc2defeb93b073b84b429ae0`. Root read these complete texts and the recovered chain record. The exact target holds for every d and fixed contrast at all s sufficiently close to one. QOC `a16a82478a9de4c5cff30a9a867580817b200959` does not turn local order openness into a global continuation theorem.
 
 The exact causal bounded-jump copy is inherited CBF32 `5a96f340370216b76984fd1ae61193d06bb373ba`; its factor and regularity inputs are NQF32 `25eef00f7e38a093d58ed686a7d24bec6afdd986`, HLS32 `45888cc3a772c172f21c440acb256128158c01d1`, and HLC32 `1ebd563ca1b228bb7b1c50e4796836dd92aada3a`. HCE32 `d81fc9f8e3fec2a53b71ff7ac65a43e5fb45d28b` gives its complete passive Bayes current. The new HHD source and review above explicitly strengthen the older Hessian estimate; they do not claim the copy construction is new.
 
 ## Preserved sources and publication
 
-Earlier versions remain under `versions/`. Exact prior navigation is preserved under the registered `docs/research/archive/` destinations. Published milestone 1 is `92b36d81e56bbe55c4770adac8e190c6ca14a58e`; milestone 2 is `f1cf9ed5d328473aa637b132a89e0dbddef32a62`. Their complete inventory and ancestry receipts are in `outputs/`. The present additions are pending milestone 3 until its ref update and verification.
+Earlier versions remain under `versions/`. Exact prior navigation is preserved under the registered `docs/research/archive/` destinations. Published milestone 1 is `92b36d81e56bbe55c4770adac8e190c6ca14a58e`; milestone 2 is `f1cf9ed5d328473aa637b132a89e0dbddef32a62`. Milestone 3 is `af8af381abeab87387f6f082edc3ba23b7217068`. All three complete inventory and ancestry receipts are in `outputs/`. The present additions remain pending the next ref update and verification.
 
 ## Current gate
 
-The exact copied-height residue remains after a residual-row split. HCA pays an independent age average only below exponent one, while the passive HCE coefficient need not be below one. Applying the full original receiving conjugate and subtracting the copy directly gives a valid alternative ledger, but the reference self-information clock and the hard-cap noise fine face have a matching leading exponent obstruction. A faster height weight alone cannot beat that noise cap. The next test retains a positive original-row contribution or proves a source-dependent discount of the complete copy current. True receiver heights, all births/exits, the original carrier and every time face must remain on the same law.
+The direct full-row ledger has a C D L/h observation clock, and HCC/DHC retain the own-noise fine ceiling. FSP now pays a positive original-row contribution on good sources, but its exact bad-source posterior is not controlled by the unnormalized activity budget. LAR characterizes the required risk escape; JRC keeps both actual receivers. The alternative LKA route pays a moving kinetic-action debit only at genuine contacts and must still close a two-colour comparison with its full material term. NCE closes the construction/native-trace compatibility, not spatial communication. All receivers, births/exits, source constants, normalization and time faces remain literal.

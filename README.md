@@ -9,7 +9,7 @@ problem has neither a complete proof nor a target counterexample.
 Fixed active window: **21 November 2026, 07:31:32–17:31:32 UTC**
 (08:31:32–18:31:32 Europe/Zurich). Branch:
 `research/2026-11-21-communication`. Latest verified publication:
-`f1cf9ed5d328473aa637b132a89e0dbddef32a62`. Read the
+`af8af381abeab87387f6f082edc3ba23b7217068`. Read the
 [checkpoint](checkpoint.md) and [exact source/review index](research/2026-11-21-communication/SOURCE_INDEX.md).
 
 ## Established partial target results and inherited foundation
@@ -23,7 +23,14 @@ Root has now checked this source and all three matching reviews. In d=1,
 LSH/RSO give the stronger range linear in lambda/Lambda. SPK29 separately
 proves actual spatial occupation bounds and overlap at small contrast;
 [proof and precise scope](research/2026-11-18-morning-continuation/notes/geometry_small_contrast_actual_spatial_krylov.md).
-These inherited results were missing from the preceding concise overview.
+The exact target is also established for all d and fixed contrast when
+`s_bar(d,lambda,Lambda)<s<1`:
+[near-local corollary](research/legacy-root/notes/2026-10-26b/near_local_exact_target_corollary_20261026b.md),
+[weighted compactness proof](research/legacy-root/notes/2026-10-26b/near_local_weighted_holder_blowup_20261026b.md),
+and [chain review](research/legacy-root/notes/2026-10-26b/near_local_chain_independent_audit_20261026b.md).
+Root checked the local viscosity bridge and the exact original normalization.
+These are inherited theorems. Quantitative openness in the order does not
+by itself connect the two established endpoint sectors.
 
 FMC35 supplies a complete current for its actual compatible experiments.
 HSP35 supplies an original-law augmented particle with optional height
@@ -47,10 +54,19 @@ None alone gives unrestricted spatial communication.
   retains explicit score, curvature and height powers.
   [WTA](research/2026-11-21-communication/notes/particle_weibull_tail_height_affine_coercivity.md);
   [WNC and review](research/2026-11-21-communication/notes/particle_weibull_nonaffine_original_row_cost.md).
-* **SCC36:** a compact scalar prior with a fixed spatial colour gap has an
-  integrable normalized positive-current budget. It is a frozen-prior
-  theorem. **HHD36** gives a stronger decay estimate for the bounded-jump
-  observer's logarithmic Hessian and now has a matching independent review.
+* **NCE36 v2:** one native parameter sequence supplies the complete physical
+  and height current. The native epigraph holds at arbitrary bounded-height
+  source points and then at every actual particle time and receiving jump.
+  The proof uses weighted tightness, not uniform all-atom compactness.
+* **FSP36:** the positive part of the ORIGINAL row pays the large-score
+  observation cost on sources with controlled relative receiving activity.
+  The exact remaining bad-source posterior is retained. **LAR36** shows
+  that failure of this route requires concentration on rarer original paths.
+* **TCM36 v2:** genuine single-contact infima give actual center laws with
+  a one-sided receiving-height modulus and path-carried downward defects.
+  Its activity bound is deterministic at fixed curvature and bounded height.
+  **LKA36** pays a moving kinetic-action regularization debit at genuine
+  product contacts for sigma>1; its ordinary current extension remains open.
 
 The exact index distinguishes reviewed results from candidates. HFC36
 excludes transferring HNU's uniform all-atom compactness to the complete
@@ -60,15 +76,14 @@ crossing and frozen-prior counter-tests have their stated auxiliary scope.
 
 ## Current bottleneck and next concrete calculation
 
-The leading route combines the actual HSP particle, WTA's fast native
-fine face, and the inherited causal bounded-jump copy. Its passive current
-has a structural loss `C_0 D/h`. HCA pays the live height cross in age
-averages only for weights `h^(-beta)` with beta<1; C_0 need not be below one.
-Direct receiving minimization also leaves the exact copied height cross.
-The next action is to estimate that term with its actual posterior factors
-and retained receiving reserve. HHD/WNC's improved nonaffine estimate is
-being tested in the same complete ledger. Direct full-row minimization gives
-another valid clock, but its noise fine face prevents a claimed closure
-without a positive original-row gain. All births, exits and time faces
-remain explicit. ASH's actual preparation-energy extension is a parallel
-positive route, not an already proved general-order result.
+The complete hard-cap copy costs `C D L/h`, where `L=1+log(m/D)`.
+Increasing the height weight cannot beat this clock alone: HCC/DHC retain
+the observation-noise ceiling and a passive calibration that rules out that
+claimed closure. FSP now supplies a positive original-row gain, but finite
+unnormalized activity does not control its normalized bad-source overlap.
+The next concrete work is to pay that posterior concentration using actual
+two-colour receiving constraints, or use LKA's paid kinetic action in a
+two-colour contact comparison without reintroducing the same clock.
+Fixed-curvature TCM bounds, frozen-prior SCC bounds, and one-sided velocity
+slab decay are useful but do not supply those missing comparisons. All
+original receiving marks, source constants, actual exits and time faces remain.

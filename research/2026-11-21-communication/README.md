@@ -5,10 +5,11 @@
 [../../docs/research/TARGET.md](../../docs/research/TARGET.md).
 Exact candidate and review hashes: [SOURCE_INDEX.md](SOURCE_INDEX.md).
 
-The first two verified publications are `92b36d8` and `f1cf9ed`.
+The first three verified publications are `92b36d8`, `f1cf9ed` and `af8af38`.
 Their complete inventories, target checks, preservation gates and source
 ancestry are recorded in `outputs/publication_01_receipt.json` and
-`outputs/publication_02_receipt.json`. Later work remains pending until the
+`outputs/publication_02_receipt.json`; the third receipt is
+`outputs/publication_03_receipt.json`. Later work remains pending until the
 next ref update and verification. Historical mathematics and exact previous
 navigation are preserved. This local workspace is a selective materialization.
 
@@ -42,14 +43,43 @@ mathematics. HHD36 strengthens the logarithmic Hessian estimate and has a matchi
 precise open term. HCA's small reserve pays an independent age average
 with exponent below one, not a singular fixed-terminal diagonal.
 
+## New complete-construction and positive-current interfaces
+
+NCE36 v2 closes the compatibility between the original native fields and
+one complete RTM/FMC/HCL/HAT/HSP sequence. Its pointwise epigraph comparison
+does not require genuine individual-envelope contacts. The actual receiving
+trace follows from the particle's all-time own epigraph and marked compensator,
+including possible simultaneous singular height activity. This does not
+give an all-velocity trace at a selected spatial crossing.
+
+JRC36 keeps both actual common-velocity receiver heights in the conjugate
+reserve. ARC/TAR quantify actual annular weight retention. FSP36 uses a
+positive far-score packet from the full original row to pay the copy on
+good sources, retaining the exact bad posterior. LAR36 proves a finite
+pathwise logarithmic bad-age clock; risk uniform integrability would close
+that route but is not established. Its failure requires posterior escape
+to increasingly rare original paths.
+
+TCM36 v2 constructs fixed-curvature single-contact center laws with a
+deterministic one-sided receiving-height modulus and only downward collapsed
+height activity. Changing curvature and comparing the shrinking good-age
+interval to a coarse overlap remain separate costs. For sigma>1, LKA36's
+log-height kinetic action matches and pays its moving regularization debit
+by WTA's original-row affine gain at genuine product contacts. An arbitrary
+averaged current and the separate observation clock are not covered.
+
 ## Next executable actions
 
-1. Keep the actual posterior factors on the copied-height cross and test
-   whether WTA's receiving reserve and HHD/WNC's nonaffine bound pay it
-   inside one complete current, including source and physical-time faces.
-2. Audit HHD and any candidate closure independently before using it.
-3. Extend the actual preparation-energy step of inherited ASH29, which
-   already proves the exact target in all dimensions at small order.
+1. Use the actual joint receiving constraint to estimate the FSP bad
+   posterior, retaining its height slack, rate and normalization.
+2. Test LKA in a two-colour contact comparison with the entire material
+   derivative; no separate hard-cap clock is silently discarded.
+3. Continue the spatial occupation route only with a stronger genuine
+   current estimate: fixed-mode Fourier/slab decay alone does not give AC.
+
+The root overview now also restores the inherited all-order-near-two
+target theorem. Together with ASH's small-order theorem it gives two
+established endpoint sectors, not an unrestricted-order conclusion.
 
 HFC's exterior-receiver test prevents an unearned uniform all-atom compact.
 BST's flattening calculation retains the source/entrance tradeoff. The

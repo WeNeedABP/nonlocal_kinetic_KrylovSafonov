@@ -5,9 +5,11 @@
 and the [current source/review index](research/2026-11-21-communication/SOURCE_INDEX.md).
 Actual receiving reservoirs, conditional height bounds, unnormalized currents,
 and new exact tail-weight conjugates are established in their stated scopes.
-The inherited all-dimensional small-order target theorem is explicitly restored
-in the overview. The current leading gate is a positive original-row gain
-against the causal copy current; the unrestricted target remains open. Publication receipts
+The inherited small-order and near-local target sectors are explicitly restored
+in the overview. NCE supplies one compatible native complete-current sequence;
+FSP pays a positive original-row gain on good sources, while the bad posterior
+remains open. LKA pays a kinetic-action contact debit for sigma>1. The
+unrestricted target remains open. Publication receipts
 certify repository preservation only.
 
 FILE: docs/research/TARGET.md
@@ -21,12 +23,12 @@ SUMMARY: Persistent Mathematical Research Goal
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
 FILE: checkpoint.md
-SOURCE_HASH: 32725989073fbafe038df4aadd4ba5370b4424f3
+SOURCE_HASH: 207dbc750442cde681009a305eb8856cc6b99a35
 SUMMARY: Research checkpoint — 21 November 2026, active communication continuation
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
 FILE: README.md
-SOURCE_HASH: cc62f119a59f7945cb12da45d7cc8b6b47664fd5
+SOURCE_HASH: 743052350060d3031185d5ef397c5d930791af1c
 SUMMARY: Nonlocal kinetic Krylov–Safonov research
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Complete exact statement and review scope govern; target open.
 
@@ -1044,12 +1046,12 @@ REVIEW: research/2026-11-21-communication/audits/root_audit_optional_first_recei
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact source scope governs. Actual-law, same-time, native gap, full receiver and true-exit premises must not be transferred to a different observer or law. Auxiliary diagnostics are not native counterexamples. The unrestricted target remains open.
 
 FILE: research/2026-11-21-communication/README.md
-SOURCE_HASH: e11547ebb36227333204124e97814e4cf2d10b64
+SOURCE_HASH: 17febc1456110d7370142375f7b5f287f44c8c47
 SUMMARY: Genuine receiver cohorts and the native communication gate
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current navigation and exact claim scopes; target open.
 
 FILE: research/2026-11-21-communication/SOURCE_INDEX.md
-SOURCE_HASH: 62e6d12d7fa17cbeb8ee0615b0937e072e86d484
+SOURCE_HASH: 5ca6da5cce07e8135813f0bb0587c37d1d4b985f
 SUMMARY: Exact source and review index — 21 November communication window
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Current navigation and exact claim scopes; target open.
 
@@ -1202,14 +1204,16 @@ DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern;
 
 FILE: research/2026-11-21-communication/notes/particle_double_exponential_height_conjugate_and_noise_cap.md
 SOURCE_HASH: a2bf61c777c231a1b5c5f92b8d54f568c185e086
-STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
 SUMMARY: DHC36 — Exact logarithmic receiving conjugate and the observation-noise cap
+REVIEW: research/2026-11-21-communication/audits/current_audit_double_exponential_height_conjugate.md (df59e3823658458ec4c20679d2920fcecbcc605b)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
 
 FILE: research/2026-11-21-communication/notes/direct_hardcap_copy_clock_and_native_noise_ceiling.md
 SOURCE_HASH: 4e832df0e8d5ec180915bb537d52f5bf02af307f
-STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
 SUMMARY: HCC36 — Complete self-information copy clock and its sharp passive noise-exponent obstruction
+REVIEW: research/2026-11-21-communication/audits/root_audit_hardcap_copy_clock_and_noise_ceiling.md (ccb2e50f5bee8c1cb5896fce2f7dfcab8ce7f67f)
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
 
 FILE: research/2026-11-21-communication/notes/direct_terminal_pucci_trace_obstruction_from_invariant_concentration.md
@@ -1223,3 +1227,73 @@ SOURCE_HASH: fade0675b9315a5b52613d4d788becdfcf5ab6c7
 STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
 SUMMARY: UPO36 — High-contrast obstruction to homogeneous difference-only coupling costs at sigma>1
 DEPENDENCIES_AND_OPEN_OBLIGATIONS: Exact written source and review scope govern; unchanged original law, full receivers, observer, source/exit terms and limit order must be retained. Unrestricted target open.
+FILE: research/2026-11-21-communication/notes/current_joint_receiver_constrained_height_reserve.md
+SOURCE_HASH: d183fe9f8597e295607b0f0462d148fdab738808
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: JRC36 — Joint actual common-velocity receiver reserve
+REVIEW: research/2026-11-21-communication/audits/particle_audit_joint_receiver_constrained_reserve.md (6459b23422e77f45d6a93176d010bc3111619648)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The two actual receiver heights constrain the excess above their separate conjugate minima. Tangent-weighted coupling retains its rate and normalization; no unrestricted current closure follows. Original target remains open.
+
+FILE: research/2026-11-21-communication/notes/particle_actual_receiver_annular_height_consistency.md
+SOURCE_HASH: 68bd1d02038f387a3ab02e8ad6e334d7c266a85e
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: ARC36 — Actual annular height consistency and its retained relative activity
+REVIEW: research/2026-11-21-communication/audits/current_audit_actual_receiver_annular_consistency.md (a46c42c852ad8f9699a6f0213c8fd78640805c33)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Finite actual square-root activity gives annular weight convergence. At natural observation scale the source-normalized activity ratio remains explicit. Original target remains open.
+
+FILE: research/2026-11-21-communication/notes/direct_original_row_far_score_packet_and_activity_gate.md
+SOURCE_HASH: d2b9744e915a36cac07abac8cdf38f4420c0a508
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: FSP36 — Positive original-row far-score packet and the exact bad-posterior gate
+REVIEW: research/2026-11-21-communication/audits/particle_audit_original_row_far_score_packet.md (69a943beae31c4c505323f9025597c366a8b0788)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The original lower row pays the far-score copy cost on good sources. The current retains D_bad and its conditional entropy; total unnormalized activity does not pay that posterior. Original target remains open.
+
+FILE: research/2026-11-21-communication/notes/current_tilted_annular_receiver_preservation.md
+SOURCE_HASH: c17a4055ed514a31647d993d8132926d4b9b04d2
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: TAR36 — Tilted annular retention of actual receiving weights
+REVIEW: research/2026-11-21-communication/audits/particle_audit_tilted_annular_receiver_preservation.md (1040a0f74247e9dabc5c27c77d40d636432d965a)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: A cap L2/L1 ratio improves tilted packet retention. Actual relative activity and height localization remain necessary. Original target remains open.
+
+FILE: research/2026-11-21-communication/notes/particle_pathwise_log_age_activity_and_risk_escape.md
+SOURCE_HASH: f4d077563fd7b46a5d47356ca8e95e0cfd034c41
+STATUS: SCOPED_AUXILIARY_WITH_WRITTEN_REVIEW
+SUMMARY: LAR36 — Pathwise logarithmic bad-age activity and risk escape
+REVIEW: research/2026-11-21-communication/audits/root_audit_pathwise_log_age_and_risk_escape.md (d93d10658b0cf9f1ca2c6f15741a5815d68edfcc)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Each original path has finite bad-age logarithmic clock. Uniform integrability of the moving risk densities would close the stated conditional route; it is not established. Original target remains open.
+
+FILE: research/2026-11-21-communication/notes/current_native_complete_feature_exhaustion_and_receiving_trace.md
+SOURCE_HASH: c1b91533e5a557be125893483830a52a3f6c9c31
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: NCE36 — Common native complete-feature exhaustion and actual receiving trace, version 2
+REVIEW: research/2026-11-21-communication/audits/root_audit_native_complete_feature_exhaustion.md (a8841f4b9ae61bd4d5d2ddca9c75d2ae484b3c9f)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: One native sequence supplies the complete physical/height construction. The actual particle receiving trace follows from the all-time own epigraph, without identifying it with the ordinary-control joint height graph. Original target remains open.
+
+FILE: research/2026-11-21-communication/notes/direct_true_infimum_center_laws_and_one_sided_activity.md
+SOURCE_HASH: 6053c6df65714f6b8a303012dfe47022b820d2f5
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: TCM36 — True-infimum center laws and one-sided physical receiving activity, version 2
+REVIEW: research/2026-11-21-communication/audits/particle_audit_true_infimum_center_laws.md (b54a70211a69a354ab56f0107502c941c1abbe11)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: Fixed-curvature actual laws retain a receiving modulus and only downward collapsed height defects. The changing-curvature and coarse-to-fine risk costs are still open. Original target remains open.
+
+FILE: research/2026-11-21-communication/notes/particle_log_height_kinetic_action_and_matched_contact_debit.md
+SOURCE_HASH: 3c68aa2f3b1c8b271671e6c2d0f4f05044bb4c5e
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: LKA36 — Log-height kinetic action pays its genuine contact debit for sigma>1
+REVIEW: research/2026-11-21-communication/audits/current_audit_log_height_kinetic_action.md (7a08f32fb169aa558339bd93792ecd740cd4c5c3)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The directed kinetic action and logarithmic height transform match the original WTA coercivity at genuine product contacts. An averaged-current extension and the literal observation material derivative remain unpaid. Original target remains open.
+
+FILE: research/2026-11-21-communication/notes/particle_maximal_product_contact_and_exact_copy_clock.md
+SOURCE_HASH: 969dcbd8b3f37d7f658d76d65c786cfe64a8c697
+STATUS: WRITTEN_AUXILIARY_CANDIDATE_REVIEW_PENDING
+SUMMARY: MPC36 — Maximal-product contact calculation with the full copy clock
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The contact calculation eliminates the posterior activity factor but keeps a hard-cap material clock that the retained logarithmic score does not absorb. Original target remains open.
+
+FILE: research/2026-11-21-communication/notes/particle_native_plateau_label_weighted_receiver_payment.md
+SOURCE_HASH: a0e24bf207cfae93bd19134e40255927b2f4c8f2
+STATUS: SCOPED_AUXILIARY_WITH_INDEPENDENT_WRITTEN_REVIEW
+SUMMARY: PLP36 — Full native plateau-label receiving correction at weighted contacts
+REVIEW: research/2026-11-21-communication/audits/direct_audit_native_plateau_label_weighted_receiver_payment.md (037df1745d6b083833a1ad42578e5218e19a8c33)
+REVIEW: research/2026-11-21-communication/audits/current_audit_native_plateau_label_payment.md (9bcfc2dc080f380a0289f9210fd388561bf7fd00)
+DEPENDENCIES_AND_OPEN_OBLIGATIONS: The weighted label correction is paid by the original harmonic birth at bounded total-height and costate contacts. Frozen-label action remainders and costate derivatives remain separate. Original target remains open.
+

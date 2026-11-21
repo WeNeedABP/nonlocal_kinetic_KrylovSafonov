@@ -5,7 +5,7 @@
 **OPEN_TARGET; ACTIVE_RESEARCH.** Newly authorized 10-hour project window.
 Observed start: **2026-11-21 07:31:32 UTC** (08:31:32 Europe/Zurich).
 Fixed deadline: **2026-11-21 17:31:32 UTC** (18:31:32 Europe/Zurich).
-Latest observed clock used here: **2026-11-21 09:10:40 UTC**.
+Latest observed clock used here: **2026-11-21 09:59:20 UTC**.
 The deadline is fixed across resumptions. Explicit PROJECT_WINDOW_BUDGET=10 hours
 controls over inherited four-hour wording. No execution boundary has occurred;
 this is a live resumable checkpoint and research continues.
@@ -34,9 +34,16 @@ verification. Receipt: `research/2026-11-21-communication/outputs/publication_01
 Its complete 10490-leaf inventory, unchanged target, ten ancestry comparisons,
 and all six preservation gates passed. Post-publication integration reported
 complete verification. Receipt: `outputs/publication_02_receipt.json` in this
-window. Newer work and this navigation are being prepared for milestone 3.
-Do not claim them published until its ref update and verification. Exact
-milestone-1 and milestone-2 navigation/provenance bytes are registered archives.
+window.
+**Published milestone 3:** commit
+`af8af381abeab87387f6f082edc3ba23b7217068`, tree
+`840e7e70b08e0f505b52a598e7125bc2caa05bcb`, receipt observed at 09:25:08 UTC.
+Its complete 10522-leaf inventory, unchanged target, eleven ancestry comparisons,
+and all six preservation gates passed. Integration reports complete verification.
+Receipt: `outputs/publication_03_receipt.json` in this window. This is the
+current remote branch tip. Newer work is pending the next publication.
+Exact milestone-1, milestone-2 and milestone-3 navigation/provenance bytes are
+registered archives; preservation.json now has 22 archive records.
 
 Authoritative target: `docs/research/TARGET.md`, Git blob
 `7cec0ec9965a2ec783f4c80b2af915ee29632f24`, from the complete original marked
@@ -83,6 +90,20 @@ other orders. LSH/RSO give a stronger linear-ratio sector in d=1. SPK29
 `ae8ec6ff9cd21f9e70b749517f82224164862494`, separately proves spatial occupation
 and overlap at small contrast. These major inherited results were missing
 from the prior concise overview; that omission is corrected, not new progress.
+
+Root also recovered and read the complete inherited near-local chain:
+NTC `bb2b49a6f8421da2b1f8f40affb84e95fa748009`, NLB
+`2ff92ef6aa9d1194fdce93e7cd52a9d6e6b63879`, updated chain review
+`513f18232b0e67e2e131d1d7666d28a6e4cff5c3`, and local viscosity bridge VP
+`04ffb067a9eeee263f6c70ec7e6af0c090d9b868` with independent review
+`b5b2c693f0253a75cc2defeb93b073b84b429ae0`. These live under
+`research/legacy-root/notes/2026-10-26b/`. They establish the EXACT target
+for every d and fixed contrast at all s sufficiently close to one. The
+weighted bad-pair selection supplies its own compactness; the local viscosity
+bridge and original unnormalized rescaling are explicit. QOC
+`a16a82478a9de4c5cff30a9a867580817b200959` gives a local quantitative order
+continuation radius, but its conservative step/exponent budget does not
+connect all orders. This overview correction is not a new target theorem.
 
 The terminal-age bounded-jump observer is also inherited: CBF32
 `5a96f340370216b76984fd1ae61193d06bb373ba`, NQF32
@@ -213,42 +234,100 @@ HHD36 source `6c2c71442085f65e08840812a61c60ee935cc464` proves decaying
 hard-cap log Hessians and arbitrary r>1 remainders; its independent review
 `3f0015fa819dc5cfb58f058dd3e896d74970be8d` found no gap in that scope.
 
-**Leading next action:** put WTA/WNC and HHD (if verified) into the complete
-HCE current. Direct receiving minimization leaves the literal auxiliary
-copy term; splitting original k into k-b and b leaves
- b[D_g B + Delta g Delta B]. This copied-height term must be paid with its
-actual posterior factors and retained reserve. HCA's beta<1 average does
-not by itself allow the necessary beta>C_0 when C_0>=1. Native fine decay,
-original laws, actual births/exits, and all physical-time faces stay in the
-same ledger. Root and all three workers continue substantive research.
+## New construction, activity, and contact advances
 
-A subsequent direct-copy calculation (HCC36) and logarithmic double-exponential
-conjugate (DHC36) are frozen candidates. They do not close the problem: the
-copy self-information clock is O(D L/h), L=1+log(m/D), and the hard-cap NOISE
-fine face caps the exponent obtainable by increasing the height weight. A
-passive separated-spatial-point calibration forces the universal copy-clock
-constant above 1+1/sigma. An actual positive original-row contribution or a
-same-prior discount is indispensable; omitting the noise term would falsely
-prove communication even for pure transport. This correction is retained.
+**NCE36 v2**, source `c1b91533e5a557be125893483830a52a3f6c9c31`, root review
+`a8841f4b9ae61bd4d5d2ddca9c75d2ae484b3c9f`, supplies one native complete
+RTM/FMC/HCL/HAT/HSP sequence. A bounded harmonic-union height with a pure
+label forces own original height F+o(1). EHT's obstacle bound is valid at
+EVERY original point, so its lower epigraph passes without individual-contact
+gradients or a uniform all-atom compact. The finite support radius is chosen
+before alpha and the late classical box. All exact tails and true exits are
+paid. The actual receiving trace follows from the particle's all-time own
+epigraph and actual marked compensator; it is NOT inferred by identifying
+that kernel with HSP's separate ordinary-control height graph. The singular
+height activity and the absence of an exceptional-time all-velocity trace remain.
 
-The ASH actual preparation-energy extension remains a parallel positive
-route. TPT/UPO and other frozen or method-specific obstructions retain their
-candidate/review status in SOURCE_INDEX; they are not target counterexamples.
+**DHC/HCC36** now have scoped written reviews. Direct full-row minimization
+and the complete copy derivative give a C D L/h clock with L=1+log(m/D).
+The hard-cap noise fine face caps the exponent from increasing the height
+weight; a passive spatial-point calibration forces the generic coefficient
+above 1+1/sigma. That attempted weight-only closure is rejected. HCC's root
+review discloses earlier co-development and does not claim blind independence.
+
+**FSP36**, source `d2b9744e915a36cac07abac8cdf38f4420c0a508`, review
+`69a943beae31c4c505323f9025597c366a8b0788`, retains a positive packet from the
+original lower row. On good sources h a_g/g<=gamma it pays the large-score
+copy. The remaining complete lower current has the explicit bad-source term
+D_bad[1+log(M_bad/D_bad)]/h in addition to the sublinear good-source term.
+Finite total original activity only bounds M_bad, not D_bad/D. ARC/TAR give
+actual annular and tilted packet retention, with this ratio still present.
+JRC keeps both common-velocity receiving heights in the conjugate reserve.
+
+**LAR36**, source `f4d077563fd7b46a5d47356ca8e95e0cfd034c41`, root review
+`d93d10658b0cf9f1ca2c6f15741a5815d68edfcc`, gives a finite logarithmic bad-age
+clock on each original finite-height path. EXTRA uniform integrability of the
+actual moving risk densities would make their bad-age fraction vanish and
+close the stated conditional FSP route. It is not proved. Without it, the
+native fine face forces risk escape onto progressively rarer original paths.
+
+**TCM36 v2**, source `6053c6df65714f6b8a303012dfe47022b820d2f5`, independent
+review `b54a70211a69a354ab56f0107502c941c1abbe11`, constructs actual genuine
+single-contact infimum center laws. At fixed curvature c they retain
+sqrt(H_post)<=sqrt(H_pre)+C sqrt(c)|w|, path-carried downward collapsed
+height activity, and a deterministic one-sided adverse weight activity on
+H<=M. Its native finite-c gap only reaches M of order log c. The coarse-risk
+entrance and any increasing-c derivative must still be paid.
+
+**LKA36**, source `3c68aa2f3b1c8b271671e6c2d0f4f05044bb4c5e`, independent
+review `7a08f32fb169aa558339bd93792ecd740cd4c5c3`, uses the directed kinetic
+control action with power sigma/(sigma-1), for sigma>1, on log(1+epsilon F).
+Returning to the original height scale gives an exact synchronous receiving
+comparison. At a genuine product maximum, the action's gradient debit has
+exactly the WTA positive affine height power and is fully absorbed by choosing
+its structural coefficient small. Its moving contacts retain the native gap
+at H<=kappa log(1/h). This does not construct an old-source optional cohort
+or pay an arbitrary Bayes current. The observer material derivative remains.
+
+**PLP36**, source `a0e24bf207cfae93bd19134e40255927b2f4c8f2`, has two
+independent scoped reviews, `037df1745d6b083833a1ad42578e5218e19a8c33` and
+`9bcfc2dc080f380a0289f9210fd388561bf7fd00`. At bounded plateau/costate contacts,
+every receiving label correction in the weighted product is paid by alpha
+times the actual full harmonic birth and then absorbed. It does not assign
+the exponentiated label height the old source. Frozen-label action remainders
+and derivatives of a moving costate remain explicit obligations.
+
+**Next concrete work:** use JRC's joint receiving constraint or a sharper
+conjugate excess to control the FSP posterior; test a mixed-label/two-colour
+LKA contact comparison with all material and costate terms; and test whether
+additional actual preparation/interception times can lower ASH's d-1 energy
+threshold. The Borel-normal spatial moment route still lacks a quantitative
+variance/normal-regularity bound. Fixed-mode decay, Lipschitz graph tubes and
+rank-one conditional convergence are already known and do not supply it.
+
+Root re-read the complete IM invariant-measure construction and CSI's fixed
+smooth-start extension. Their two-scale Fourier argument and uniform reset
+support the stated full-phase occupation obstruction; it uses velocity
+concentration and does not refute spatial-only communication or the target.
+TPT/UPO and other method-specific obstructions keep their exact review status.
 
 ## Preservation and continuation
 
-No actual execution boundary has occurred. At this clock the elapsed time is
-1 hour 39 minutes 8 seconds; the fixed deadline remains 17:31:32 UTC.
-Root maintains the complete target, reviews, navigation, and publication.
-The new sources, intermediate proofs, older versions and exact reviews stay
-in this repository. Ordinary commits and pushes are authorized.
+No actual execution boundary has occurred. At the recorded clock the elapsed
+time is 2 hours 27 minutes 48 seconds; the deadline remains 17:31:32 UTC.
+Root maintains the exact target, reviews, navigation and publication. All
+three workers continue substantive research. Ordinary commits and pushes
+remain authorized.
 
-For milestone 3, freeze exact task-owned bytes over the COMPLETE milestone-2
-remote tree, run all six preservation gates, create a SHA-only tree and commit,
-and update the branch with expected_sha and force=false. Compare every published
-leaf, the unchanged literal target and source ancestry. Include milestone 2's
-receipt. Do not loosen a preservation gate or use the selective local inventory
-as the complete repository. Research continues after that publication.
+For milestone 4, freeze exact task-owned bytes over the COMPLETE milestone-3
+candidate/remote tree, run all six preservation gates, create a SHA-only tree
+and commit, and update the branch with expected_sha and force=false. Compare
+every published leaf, the unchanged literal target and source ancestry; include
+milestone 3's receipt. The stage base is
+`/workspace/scratch/f7bc6339b0ea/publication_03/candidate_tree.json`.
+Do not use the selective local inventory as the complete repository. Archive
+registration has already preserved the six exact milestone-3 navigation files.
+Research continues after publication. Compaction is not an execution boundary.
 
 <TARGET_PROBLEM_BEGIN>
 
